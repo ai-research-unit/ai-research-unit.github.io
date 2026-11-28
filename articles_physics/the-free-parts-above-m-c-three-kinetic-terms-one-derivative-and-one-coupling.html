@@ -75,7 +75,7 @@
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}F_{\imath\jmath}F^{\imath\jmath},\qquad
-+\sum_{f=1}^{16}\bar\xi_{f}\,i\gamma_{\imath}D_{\imath}\xi_{f},\qquad
++\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
 +\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}\Xi\bigr).\;}
 $$</p>
 <p><strong>Three coefficients, $\tfrac14$, $1$ and $1$, and none of them is a choice.</strong> Each is fixed by the demand that one real component of one field propagate canonically, <strong>and the three numbers differ because the three fields carry different multiplicities of the trace</strong>: the curvature carries two generators, the fermion carries none, and the scalar carries one index of each kind.</p>
@@ -102,7 +102,7 @@ $$</p>
 </tr>
 <tr>
 <td>$2$</td>
-<td>$+\sum_f\bar\xi_i\gamma D\xi$</td>
+<td>$+\sum_f\bar\xi\bigl(-i\sum\varepsilon\gamma D\bigr)\xi$</td>
 <td>$1$</td>
 <td>sixteen Weyl fields</td>
 <td>$32$</td>
@@ -139,11 +139,12 @@ $$</p>
 <h2 id="row-2-the-fermion-and-why-there-is-no-half">Row 2: The Fermion, and Why There Is No Half</h2>
 <p><strong>A fermion has no $\tfrac12$ because it has no real component to halve.</strong> A real scalar needs $\tfrac12(\partial\phi)^{2}$ so that its conjugate momentum is $\dot\phi$; <strong>a Grassmann field's kinetic term already carries the right coefficient at $1$</strong>, and the two-component form makes the point in one line:</p>
 <p>$$
-+\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sigma^{\imath}D_{\imath}\,\xi_{f},
+-\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sigma^{\imath}D_{\imath}\,\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}A_{a,\imath}\bigl(t_{a}\otimes\mathbb 1_{2}\bigr)\xi_{f}.
 $$</p>
 <p><strong>The coefficient is one and the field is complex, and the two facts belong together</strong>: a complex field has two real components and a first-order equation, so the $\tfrac12$ that a real second-order field needs has nowhere to go.</p>
+<p><strong>The $-i$ and the weight are not decoration.</strong> They are <a href="index-and-notation-conventions.html">the Dirac operator</a> written with its sum out, $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}$, and the same operator stands in <a href="the-lagrangian-and-the-primordial-force.html">the primordial action</a> and in the strong sector. <strong>The overall sign is a convention and not a second theory</strong>: the other sign is reached by $\xi\mapsto\gamma^{5}\xi$ together with $g_{4}\mapsto-g_{4}$, and the free spectrum is $\pm\sqrt{k^{2}}$ under both. <strong>But the sign fixes the printed sign of the $\bar\xi A\xi$ vertex and of the fermion's term in $j_{a}$</strong>, so this block prints the one sign and no reader should flip it alone.</p>
 <p><strong>The sixteen are $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, and the covariant derivative is block-diagonal on that split.</strong> The quartet half carries $t_{a}\otimes\mathbb 1_{2}$ and the conjugate half carries $-t_{a}^{T}\otimes\mathbb 1_{2}$; <strong>the minus is not a convention</strong> — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^{3}$ index $+4$ instead of $0$. <strong>The copy index is untouched by every generator</strong>, which is the one structural statement the row makes: the algebra acts on the quartet index alone, and the commutant of that action is where the family lives.</p>
 <p><strong>What the row does not carry.</strong> No mass, no chirality projection, no second structure of any kind. <strong>A mass is $m\bar\xi\xi$, it is invariant because the content is vector-like, and it is row $12$ with a zero coefficient</strong> — <a href="the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html">the boundary</a> prices the decline. <strong>A kinetic term is not allowed to supply what a mass supplies</strong>, and a reader who expects the free parts to fix the fermion masses will find them in the Yukawa block instead, one scale later.</p>
 <h2 id="row-3-the-scalar-and-the-half-the-trace-supplies">Row 3: The Scalar, and the Half the Trace Supplies</h2>
@@ -183,7 +184,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\xi_{f}$, sixteen</td>
-<td>$i\xi^{\dagger}\bar\sigma^{\imath}\partial_{\imath}\xi$</td>
+<td>$-i\xi^{\dagger}\bar\sigma^{\imath}\partial_{\imath}\xi$</td>
 <td>$i\bar\sigma\cdot k/k^{2}$</td>
 </tr>
 <tr>
