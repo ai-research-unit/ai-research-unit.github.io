@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** Row $2$ is $\bar\xi\,i\gamma^{\imath}D_{\imath}\xi$ for sixteen Weyl fields. **What interaction does it produce, how many group components does that interaction have, and what does it leave alone?**
+**The question.** Row $2$ is $\bar\xi\,\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi$ for sixteen Weyl fields. **What interaction does it produce, how many group components does that interaction have, and what does it leave alone?**
 
 **The answer.** One Lorentz structure, two representation blocks, and the copy index untouched.
 

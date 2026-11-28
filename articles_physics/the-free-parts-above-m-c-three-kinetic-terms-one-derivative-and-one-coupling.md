@@ -8,7 +8,7 @@
 
 $$
 \boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}F_{\imath\jmath}F^{\imath\jmath},\qquad
-+\sum_{f=1}^{16}\bar\xi_{f}\,i\gamma_{\imath}D_{\imath}\xi_{f},\qquad
++\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
 +\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}\Xi\bigr).\;}
 $$
 
@@ -23,7 +23,7 @@ $$
 | row | piece | coefficient | propagates | real components |
 |---|---|---|---|---|
 | $1$ | $-\tfrac14\sum_a F_a F_a$ | $\tfrac14$ | fifteen vectors | $30$ |
-| $2$ | $+\sum_f\bar\xi_i\gamma D\xi$ | $1$ | sixteen Weyl fields | $32$ |
+| $2$ | $+\sum_f\bar\xi\bigl(-i\sum\varepsilon\gamma D\bigr)\xi$ | $1$ | sixteen Weyl fields | $32$ |
 | $3$ | $+\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ | $1$ | one Hermitian matrix | $16$ |
 
 **One coupling sits in all three**, because the covariant derivative sits in rows $2$ and $3$ and the curvature is the derivative of the connection in row $1$. **So the free parts already contain every interaction of the category that carries a derivative**, and the table is the reason [the audit](the-audit-above-m-c-every-constant-against-every-piece.html) finds $g_{4}$ in five of the seven vertex types.
@@ -61,12 +61,14 @@ $$
 **A fermion has no $\tfrac12$ because it has no real component to halve.** A real scalar needs $\tfrac12(\partial\phi)^{2}$ so that its conjugate momentum is $\dot\phi$; **a Grassmann field's kinetic term already carries the right coefficient at $1$**, and the two-component form makes the point in one line:
 
 $$
-+\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sigma^{\imath}D_{\imath}\,\xi_{f},
+-\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sigma^{\imath}D_{\imath}\,\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}A_{a,\imath}\bigl(t_{a}\otimes\mathbb 1_{2}\bigr)\xi_{f}.
 $$
 
 **The coefficient is one and the field is complex, and the two facts belong together**: a complex field has two real components and a first-order equation, so the $\tfrac12$ that a real second-order field needs has nowhere to go.
+
+**The $-i$ and the weight are not decoration.** They are [the Dirac operator](index-and-notation-conventions.html) written with its sum out, $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}$, and the same operator stands in [the primordial action](the-lagrangian-and-the-primordial-force.html) and in the strong sector. **The overall sign is a convention and not a second theory**: the other sign is reached by $\xi\mapsto\gamma^{5}\xi$ together with $g_{4}\mapsto-g_{4}$, and the free spectrum is $\pm\sqrt{k^{2}}$ under both. **But the sign fixes the printed sign of the $\bar\xi A\xi$ vertex and of the fermion's term in $j_{a}$**, so this block prints the one sign and no reader should flip it alone.
 
 **The sixteen are $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, and the covariant derivative is block-diagonal on that split.** The quartet half carries $t_{a}\otimes\mathbb 1_{2}$ and the conjugate half carries $-t_{a}^{T}\otimes\mathbb 1_{2}$; **the minus is not a convention** — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^{3}$ index $+4$ instead of $0$. **The copy index is untouched by every generator**, which is the one structural statement the row makes: the algebra acts on the quartet index alone, and the commutant of that action is where the family lives.
 
@@ -111,7 +113,7 @@ $$
 | field | quadratic part | propagator |
 |---|---|---|
 | $A_{a,\mu}$, fifteen | $-\tfrac14(\partial_{\mu}A_{a,\nu}-\partial_{\nu}A_{a,\mu})^{2}$ | $-i\delta_{\mu\nu}/k^{2}$ at $\zeta=1$ |
-| $\xi_{f}$, sixteen | $i\xi^{\dagger}\bar\sigma^{\imath}\partial_{\imath}\xi$ | $i\bar\sigma\cdot k/k^{2}$ |
+| $\xi_{f}$, sixteen | $-i\xi^{\dagger}\bar\sigma^{\imath}\partial_{\imath}\xi$ | $i\bar\sigma\cdot k/k^{2}$ |
 | $\chi_{a}$, fifteen | $\tfrac12(\partial\chi_{a})^{2}$ | $i/k^{2}$ |
 | $\tau=\operatorname{tr}\Xi/\sqrt2$ | $\tfrac12(\partial\tau)^{2}$ | $i/k^{2}$ |
 
