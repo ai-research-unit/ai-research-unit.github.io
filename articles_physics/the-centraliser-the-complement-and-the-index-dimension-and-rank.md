@@ -25,7 +25,7 @@ $$
 
 **Not established.** Anything about dynamics. Whether the index *arrives with* the condensation or is *required by* it is a question this article states and does not answer. **It distinguishes the two readings and refuses to blur them**, which is the most a structural article can do.
 
-**Where the rest is.** The restructuring is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The mechanism is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The theorem that forecloses the other route is [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The scales are [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
+**Where the rest is.** The restructuring is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The mechanism is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The theorem that forecloses the other route is [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The scales are [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
 
 ## The Three Operations, and What Each Requires
 
@@ -285,7 +285,7 @@ An index is not a sector. The whole economy of the construction is that the weak
 ## Further Reading
 
 - [Rank Five From Three: A Condensate Index, Five Ranks From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The construction this article supplies the grammar for.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The surviving and the broken pieces, computed.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The surviving and the broken pieces, computed.
 - [The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The second and third closures.
 - [The Commutation Table of the Fifteen Generators: 441 Entries, 164 Nonzero](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html). The brackets that the closure dimensions are read from.
 - [$\mathfrak{su}(4)$ as $\mathfrak{so}(4)$ and Nine More](../articles_internal/structures/structure-SU4-SO4-relations.html). The involution behind the twelve-and-nine split.

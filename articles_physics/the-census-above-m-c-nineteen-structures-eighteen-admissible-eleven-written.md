@@ -217,7 +217,7 @@ $$
 
 **Fifteen parameters are carried.** $g_{4}$; $\mu_{\Phi}^{2}$ and $\mu_{2}^{2}$; $\lambda_{1}$–$\lambda_{4}$; and eight in the Yukawa sector. **Sixteen including $\zeta$, which is a gauge parameter and not physical. Seventeen including $\theta_4$.**
 
-**The eight in the Yukawa sector are singular values, and the count is not four per matrix.** A single $2\times2$ matrix has eight real entries; **the copy basis removes six**, because a global $\mathrm{U}(2)$ on $\xi^{\alpha}$ and an independent one on $\bar\xi^{\alpha}$ act as $y\to W^{\dagger}yV$ and leave a generic $y$ alone only through the two diagonal phases. So one matrix carries $8-6=2$. **A count by phases alone removes four and reports four, and it double-counts**, because the copy basis is unobservable and the gauge group is blind to it. [The Yukawa sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html) states $8-6=2$ by the same route.
+**The eight in the Yukawa sector are singular values, and the count is not four per matrix.** A single $2\times2$ matrix has eight real entries; **the copy basis removes six**, because a global $\mathrm{U}(2)$ on $\xi^{\alpha}$ and an independent one on $\bar\xi^{\alpha}$ act as $y\to W^{\dagger}yV$ and leave a generic $y$ alone only through the two diagonal phases. So one matrix carries $8-6=2$. **A count by phases alone removes four and reports four, and it double-counts**, because the copy basis is unobservable and the gauge group is blind to it. [The Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) states $8-6=2$ by the same route.
 
 **Two matrices are not twice one, and the answer is eight and not four or ten.** Rows $10$ and $11$ transform under the same $\mathrm{U}(2)\times\mathrm{U}(2)$, so the pair is sixteen real numbers acted on by one group of eight. **A generic pair has no stabiliser** — the diagonalisation a single matrix admits is spent once, and the second matrix's rotation is then fixed — so $16-8=8$ survive. **They are the two singular values of $y$, the two of $y'$, and the four numbers in the relative unitary $y'y^{-1}$** — two magnitudes, one angle and three phases. **The corpus writes one matrix**, which is the tie $y'=\tfrac14y$, and the tie collapses the pair to a single matrix's two.
 
@@ -296,11 +296,11 @@ $$
 
 ## Further Reading
 
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The minimal reading of the same content, and the normalisation that fixes $\tfrac14$.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The minimal reading of the same content, and the normalisation that fixes $\tfrac14$.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The two quadratics and four quartics at working size, the boundedness cone, and the branch where the vacuum forms.
 - [The Lagrangian and the Scalar Matrix](the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics.html). Rows $3$–$9$ expanded, and the $120$ computed.
 - [The Lagrangian and the Sixteen](the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.html). Rows $2$ and $10$, the state count and the mass matrix after the condensate.
-- [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The interaction types at working size, and the two bases' normalisations.
+- [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The interaction types at working size, and the two bases' normalisations.
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html). Why the candidate space is finite, and the three reasons a row can fail.
 - [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html). Why no vector mass row exists.
 - [The Complete Lagrangian: Forty-Seven Terms](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The other side of the vacuum, counted by the same rule.

@@ -31,7 +31,7 @@ $$
 
 **Not established.** The numerical value of the mega coupling. **It is fixed by a boundary condition the corpus already says fails, and that is the corpus's defect rather than one introduced here.** The migration is about origins rather than about unification.
 
-**Where the rest is.** The construction that produces the group at $M_{\mathrm{VR}}$ is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The breaking that produces the group factor is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The sextet's mass and bound are [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). **Everything below the matching is the existing corpus**, beginning with §*The Scale Ledger* below and continuing with [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html).
+**Where the rest is.** The construction that produces the group at $M_{\mathrm{VR}}$ is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The breaking that produces the group factor is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The sextet's mass and bound are [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). **Everything below the matching is the existing corpus**, beginning with §*The Scale Ledger* below and continuing with [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html).
 
 ## The Interface: Four Quantities Cross, and One Number Is Matched
 
@@ -48,7 +48,7 @@ $$
 
 **The group has no width, and that is the article's one structural claim.** The vacuum that produces the two factors is a line in the carrier, $\operatorname{diag}(-3,1,1,1)$. **That one line is what makes the sextet heavy**, so the two-factor group and the mass of the six are the same event. **A stage of zero width is a description and not a threshold**: below $M_{\mathrm{VR}}$ the effective theory is the strong group and $B-L$, and the six are integrated out at the scale that produced them.
 
-**The nine massless vectors are exact in the same sense, and the count falls at $M_{\mathrm{VR}}$.** Above the restructuring the fifteen directions of $\mathfrak{su}(4)$ are all massless, no vacuum having formed. At $M_{\mathrm{VR}}$ the kernel is nine — eight gluons and $B'$, computed once in [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html) — while the other six, the sextet, take $32v_C^{2}$. **No further vectors arrive: the nine are the whole massless ledger at $M_{\mathrm{VR}}$.** The sextet is heavy on $v_C$, so the massless ledger is
+**The nine massless vectors are exact in the same sense, and the count falls at $M_{\mathrm{VR}}$.** Above the restructuring the fifteen directions of $\mathfrak{su}(4)$ are all massless, no vacuum having formed. At $M_{\mathrm{VR}}$ the kernel is nine — eight gluons and $B'$, computed once in [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html) — while the other six, the sextet, take $32v_C^{2}$. **No further vectors arrive: the nine are the whole massless ledger at $M_{\mathrm{VR}}$.** The sextet is heavy on $v_C$, so the massless ledger is
 
 $$
 15\ \longrightarrow\ 9 ,
@@ -166,9 +166,9 @@ $$
 | --- | --- |
 | the chain, the dimensions and the ranks | §*The Scale Ledger*, above: $15\to12\to9$ and $3\to5\to4\to3$ |
 | the sector separation, and $M_{\mathrm{VR}}>v$ | §*The Scale Ledger*, above, conditions (a) and (b) |
-| the nine that survive and the six that are eaten | [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html) |
-| the ledger of three readings | [Classification of the Bosons in the $\mathrm{SU}(4)$ Model](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) |
-| $32v^{2}$ on six planes, $0$ on nine, and the general vacuum | [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html) |
+| the nine that survive and the six that are eaten | [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html) |
+| the ledger of three readings | [Classification of the Bosons in the Primordial Model](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) |
+| $32v^{2}$ on six planes, $0$ on nine, and the general vacuum | [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html) |
 | the mass, the bound and the diquark fork | [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) |
 | the scalar that does the breaking | [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) |
 
@@ -229,6 +229,6 @@ The mass ledger is not a hierarchy problem. Every mass is at its own vacuum's sc
 ## Further Reading
 
 - [Rank Five From Three: A Condensate Index, Five Ranks From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The construction that makes the group appear at $M_{\mathrm{VR}}$.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The group factor and the nine vectors that cross the boundary.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The group factor and the nine vectors that cross the boundary.
 - [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). The photon and the mixing angle, both formed after the matching.
 - [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). The boundary condition and its four-decade failure.

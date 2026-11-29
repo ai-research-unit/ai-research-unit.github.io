@@ -16,7 +16,7 @@ $$
 
 **What this article does.** It writes both pieces, counts the states and the vertices, derives why the Yukawa operator needs the matrix index, extracts the mass matrix after the condensate, and computes the one ratio the sector predicts — the ratio that falsifies it.
 
-**What it does not do.** It does not diagonalise the Yukawa matrix or run the masses; that is [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html)'s, and this article stops where that one begins. **Nor does it repeat the masslessness argument**, which is [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html)'s.
+**What it does not do.** It does not diagonalise the Yukawa matrix or run the masses; that is [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)'s, and this article stops where that one begins. **Nor does it repeat the masslessness argument**, which is [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html)'s.
 
 ## The Kinetic Term
 
@@ -76,7 +76,7 @@ $$
 
 **The copy index is what the matrix $y$ acts on.** $\alpha,\beta$ run over the two values, and the sector is blind to them: no vertex in the kinetic term carries $\alpha$. **So the Yukawa matrix is the only place where the two copies mix**, and its diagonalisation is a change of basis that no connection interaction can see.
 
-**Two real parameters, and their count.** A $2\times2$ complex matrix has eight real entries. **The copy index carries no gauge quantum number** — every generator acts as $X\otimes\mathbb 1_2$ — so a global $\mathrm{U}(2)$ acts on $\xi^{\alpha}$ and an independent one on $\bar\xi^{\alpha}$, and the redefinition group is $\mathrm{U}(2)\times\mathrm{U}(2)$ with eight real parameters. **A generic $y$ is fixed by two of those eight** (the diagonal phases that leave it alone), so six are removed and **$8-6=2$ survive: the two singular values.** That is the singular-value decomposition, and it exists for every $2\times2$ matrix. **The count must not be made with phases alone**: rephasing removes four and stopping there leaves four, which double-counts, because the copy basis itself is unobservable. [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html) tabulates the same derivation step by step.
+**Two real parameters, and their count.** A $2\times2$ complex matrix has eight real entries. **The copy index carries no gauge quantum number** — every generator acts as $X\otimes\mathbb 1_2$ — so a global $\mathrm{U}(2)$ acts on $\xi^{\alpha}$ and an independent one on $\bar\xi^{\alpha}$, and the redefinition group is $\mathrm{U}(2)\times\mathrm{U}(2)$ with eight real parameters. **A generic $y$ is fixed by two of those eight** (the diagonal phases that leave it alone), so six are removed and **$8-6=2$ survive: the two singular values.** That is the singular-value decomposition, and it exists for every $2\times2$ matrix. **The count must not be made with phases alone**: rephasing removes four and stopping there leaves four, which double-counts, because the copy basis itself is unobservable. [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) tabulates the same derivation step by step.
 
 ## The Mass Matrix After the Condensate
 
@@ -162,7 +162,7 @@ $$
 
 ## Further Reading
 
-- [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The diagonalisation this article stops short of, and the falsification in full.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The diagonalisation this article stops short of, and the falsification in full.
 - [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why the content is massless above the restructuring, and what the vector-like pairing costs.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). Both pieces inside the full display.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). Both pieces inside the full display.
 - [The Primordial Coupling](the-primordial-coupling.html). $g_4$ at $M_X$, from which $v_{C}$ is computed here.

@@ -95,7 +95,7 @@ and the residual is $\frac{\epsilon}{|\mathcal M|}$, which was computed on one h
 |---|---|---|
 | QED | the action and its two classical equations; it states in as many words that it has no propagator and no vertex | [QED](the-lagrangian-and-quantum-electrodynamics.html) |
 | QCD | the quark, gluon and ghost propagators; the three- and four-gluon vertices and the ghost–gluon vertex | [QCD](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) |
-| $\mathrm{SU}(4)$ | the sixteen's propagators and the full vertex list: $120$ entries, $48+12$ per half | [the $\mathrm{SU}(4)$ rules](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html) |
+| $\mathrm{SU}(4)$ | the sixteen's propagators and the full vertex list: $120$ entries, $48+12$ per half | [the $\mathrm{SU}(4)$ rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html) |
 | electroweak | the five propagators and the $R_{\xi}$ family, $\frac{P}{\Pi-M^{2}}+\frac{\zeta L}{\Pi-\zeta M^{2}}$, with the $\zeta$-cancellation | [$R_{\xi}$](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html) |
 
 **Only the QCD and $\mathrm{SU}(4)$ articles carry vertex lists, and the table says so rather than pretending otherwise.** The QED article stops at the classical action; the $R_{\xi}$ article's subject is the propagator family and why the $\zeta$-dependent parts cancel, and its vertices appear only where the Ward identity needs them.
@@ -139,7 +139,7 @@ and the residual is $\frac{\epsilon}{|\mathcal M|}$, which was computed on one h
 
 - [The LSZ Reduction Formula in Biquaternionic Form](the-lsz-reduction-formula-in-biquaternionic-form.html), the four operations that turn a correlator into an amplitude.
 - [The Generating Functional and the Effective Action in Biquaternionic Form](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html), the three generating functionals and what each one's diagrams are.
-- [The Feynman Rules of the $\mathrm{SU}(4)$ Model: The Vertices of the Fifteen and the Sixteen](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html), the corpus's largest rule set.
+- [The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Sixteen](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), the corpus's largest rule set.
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html), the three- and four-gluon and ghost rules.
 - [Fixing the Representative in the Electroweak Theory: $R_{\xi}$ Conditions, Ghosts and the Goldstone Equivalence Theorem](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html), the propagator family and the $\zeta$ cancellation.
 - [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html), what the absorbed divergence defines.

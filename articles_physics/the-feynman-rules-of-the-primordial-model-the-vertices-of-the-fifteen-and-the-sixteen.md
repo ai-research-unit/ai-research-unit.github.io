@@ -1,4 +1,4 @@
-# __The Feynman Rules of the $\mathrm{SU}(4)$ Model: The Vertices of the Fifteen and the Sixteen__
+# __The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Sixteen__
 
 ## Introduction
 
@@ -25,15 +25,15 @@ which the permutation of $x,y,z$ permutes and whose sum is $D$; [The Symmetric D
 $$
 t_{j}=-\frac{A_{j}}{\sqrt8},\quad A_{j}=\sum_{k}M_{k}-2M_{j};\qquad t_{15}=-\frac{D}{\sqrt{24}},
 $$
-which replaces $t_{c_{3}}$ of the older passage and gives $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ on all fifteen, as [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html) states it. **The rules, the multiplicities and the $120$ entries do not move.**
+which replaces $t_{c_{3}}$ of the older passage and gives $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ on all fifteen, as [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) states it. **The rules, the multiplicities and the $120$ entries do not move.**
 
 ## Conventions
 
 **The coordinates, stated once.** The derivative is $\partial/\partial R_{\imath}$, the metric is $\delta_{\imath\jmath}=(1,1,1,1)$, and every index is low: a contraction is a plain sum, $\sum_{\imath}X_{\imath}Y_{\imath}$, with no sign hidden in the metric.
 
-**The quartet index runs over $(t,x,y,z)$**, and the three spatial lines are $x,y,z$ under the names $r,g,b$ used in [the fermion classification](classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp.html). **The two namings are one convention**, and this article writes $x,y,z$ when it reads an array and $r,g,b$ when it names a particle.
+**The quartet index runs over $(t,x,y,z)$**, and the three spatial lines are $x,y,z$ under the names $r,g,b$ used in [the fermion classification](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). **The two namings are one convention**, and this article writes $x,y,z$ when it reads an array and $r,g,b$ when it names a particle.
 
-**The generators are anti-Hermitian and traceless, and the arrays are read by columns.** The printed matrices are the $G_{a}$ of [the construction article](construction-of-the-axf-matrices-of-the-fifteen-generators.html); a matrix unit $E_{\imath\jmath}$ has a $1$ in row $\imath$, column $\jmath$. **The generators the rules are written in are Hermitian**, $t_{a}=iG_{a}/\sqrt{2n_{a}}$ with $n_{a}=\operatorname{tr}(G_{a}^{\dagger}G_{a})$ equal to $2$ for the thirteen planes and diagonals and $12$ for the corner, the spatial diagonal $c_{3}=d_{2}-d_{3}$ being taken at its own norm $6$, so that $t_{a}^{\dagger}=t_{a}$ and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html) fixes that passage once. **The printed arrays carry the anti-Hermitian convention and the $i$ that makes them Hermitian is one step, the trace-norm rescaling the other, and a vertex read off a printed array without both is wrong by the product.**
+**The generators are anti-Hermitian and traceless, and the arrays are read by columns.** The printed matrices are the $G_{a}$ of [the construction article](construction-of-the-axf-matrices-of-the-fifteen-generators.html); a matrix unit $E_{\imath\jmath}$ has a $1$ in row $\imath$, column $\jmath$. **The generators the rules are written in are Hermitian**, $t_{a}=iG_{a}/\sqrt{2n_{a}}$ with $n_{a}=\operatorname{tr}(G_{a}^{\dagger}G_{a})$ equal to $2$ for the thirteen planes and diagonals and $12$ for the corner, the spatial diagonal $c_{3}=d_{2}-d_{3}$ being taken at its own norm $6$, so that $t_{a}^{\dagger}=t_{a}$ and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) fixes that passage once. **The printed arrays carry the anti-Hermitian convention and the $i$ that makes them Hermitian is one step, the trace-norm rescaling the other, and a vertex read off a printed array without both is wrong by the product.**
 
 **The bookkeeping of the sixteen.** The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi^{i}$, and each comes in two copies labelled by an index the model does not representative. **Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.**
 
@@ -67,7 +67,7 @@ $$
 
 **The connection block is where the corpus is strongest and the fermion block is where it is thinnest**, and the rules inherit the asymmetry. **The three-connection vertices are exact**, computed from the bracket table; **the fermion–connection vertex is exact as a matrix and imported as a dynamical statement.**
 
-**The scalar is the Hermitian $4\times4$, and its size is the algebra's.** $\mathbf{15}\oplus\mathbf1$ is a traceless part of fifteen real entries plus a real trace: $15+1=16$ real components, and $\dim\mathrm{SU}(4)=15$ is where the fifteen comes from. The condensate is $\langleΞ\rangle=v\operatorname{diag}(-3,1,1,1)$, and $15-9=6$ of its components are eaten by the sextet. **The matrix index is not a choice**: $\bar\xiΞ\xi$ is a singlet only for $Ξ\in\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$, while $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$ has no $\bar{\mathbf4}$. The count is [the classification](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s, and [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census behind it.
+**The scalar is the Hermitian $4\times4$, and its size is the algebra's.** $\mathbf{15}\oplus\mathbf1$ is a traceless part of fifteen real entries plus a real trace: $15+1=16$ real components, and $\dim\mathrm{SU}(4)=15$ is where the fifteen comes from. The condensate is $\langleΞ\rangle=v\operatorname{diag}(-3,1,1,1)$, and $15-9=6$ of its components are eaten by the sextet. **The matrix index is not a choice**: $\bar\xiΞ\xi$ is a singlet only for $Ξ\in\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$, while $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$ has no $\bar{\mathbf4}$. The count is [the classification](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s, and [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census behind it.
 
 ## The Normalisation, Before Any Rule
 
@@ -186,7 +186,7 @@ $$
 
 **No $W$, no $Z$, no photon.** The model has one unbroken $\mathrm{U}(1)$ and, below $M_{\mathrm{VR}}$, eight gluons; **the electroweak connections arrive at $M_{\mathrm{VR}}$, and so do their vertices.** A rule set that printed a $Wff$ vertex would be printing a vertex of a different Lagrangian.
 
-**No fermion masses and no mixing angles.** The sixteen Weyl fields are massless above VR; the Yukawa matrix that masses them is made by the condensate and is [the Yukawa article](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html), in *Biquaternion Universe Vacuum Restructuring (VR)*. **No CKM matrix and no PMNS matrix**: both need two factors and a second condensate.
+**No fermion masses and no mixing angles.** The sixteen Weyl fields are massless above VR; the Yukawa matrix that masses them is made by the condensate and is [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html), in *Biquaternion Universe Vacuum Restructuring (VR)*. **No CKM matrix and no PMNS matrix**: both need two factors and a second condensate.
 
 **No value for $g_{4}$ and no loop correction.** The coupling is symbolic throughout. **The rules are tree level**: a one-loop statement would need a regulator, a renormalisation scheme, and a counterterm Lagrangian, and none of the three is in the corpus.
 
@@ -234,10 +234,10 @@ $$
 
 ## Further Reading
 
-- [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The group, the content, and the declaration this article transcribes.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The group, the content, and the declaration this article transcribes.
 - [The Commutation Table of the Fifteen Generators](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html). The $80$ nonzero brackets and the five rules that generate them.
 - [The Fifteen AXF Matrices of the Bosons in Detail](the-15-axf-matrices-of-the-bosons-in-detail.html). Every array, its entries, and its mass.
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The $120$ entries, one generator at a time.
-- [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). Where the fermion masses come from.
-- [Three Diagrams of the $\mathrm{SU}(4)$ Model](three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). Three rules from this list, drawn.
-- [The Classification of the Fermions](classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The sixteen, the $B-L$ column, and the two copies.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). Where the fermion masses come from.
+- [Three Diagrams of the Primordial Model](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). Three rules from this list, drawn.
+- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The sixteen, the $B-L$ column, and the two copies.

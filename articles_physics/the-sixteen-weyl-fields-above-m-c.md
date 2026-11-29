@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article is about a phase and not about a multiplet. *Classification of the Fermions* counts the sixteen, assigns $B-L$ off the grid and writes the conjugation as a permutation; *The $\mathrm{SU}(4)$ Model* declares the content and proves the anomaly cancels by counting. **Neither says what the sixteen does above $M_{\mathrm{VR}}$**, and the phase has three properties that no other article states together: the fields are massless, the content is vector-like in pairs, and both facts are consequences of the vacuum and not of the local symmetry.
+This article is about a phase and not about a multiplet. *Classification of the Fermions* counts the sixteen, assigns $B-L$ off the grid and writes the conjugation as a permutation; *The Primordial Model* declares the content and proves the anomaly cancels by counting. **Neither says what the sixteen does above $M_{\mathrm{VR}}$**, and the phase has three properties that no other article states together: the fields are massless, the content is vector-like in pairs, and both facts are consequences of the vacuum and not of the local symmetry.
 
 **The three claims, and one of them is uncomfortable.**
 
@@ -24,7 +24,7 @@ $$
 
 **The generators act on $\alpha$ and not on $i$**, so every array of the fifteen is $X\otimes\mathbb{1}_{2}$ on the sixteen: this is the two-index rule of *The Fermion–Connection vertex in the Quartet Basis*, and it is a consequence of the copy index being not made local.
 
-**The coupling.** One $g_4$, in the covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a}A_{a,\imath}t_{a}$, with the normalisation of *The Lagrangian and the Primordial Force*.
+**The coupling.** One $g_4$, in the covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a}A_{a,\imath}t_{a}$, with the normalisation of *The Lagrangian and the Primordial Model*.
 
 **The phase.** Above $M_{\mathrm{VR}}$ the scalar's expectation value vanishes, $\langleΞ\rangle=0$, so no Yukawa vertex can dress a fermion line and no invariant mass is generated dynamically. **The phase is defined by that vanishing and by nothing else.**
 
@@ -191,11 +191,11 @@ Above $M_{\mathrm{VR}}$ the sixteen are massless, vector-like and parity-symmetr
 
 ## Further Reading
 
-- [Classification of the Fermions in the $\mathrm{SU}(4)$ Model](classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The count, the two octets, the $B-L$ assignment and the conjugation as a permutation.
-- [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The declaration of vector-likeness and the anomaly count that this article reads as a phase statement.
-- [The Chiral Wall, Which Is Now a Theorem](the-su4-model-four-lines-fifteen-generators-one-declaration.html). §*The Chiral Wall* of the declaration article: why the model is not chiral where the symmetry acts, and where the chirality is instead.
+- [Classification of the Fermions in the Primordial Model](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The count, the two octets, the $B-L$ assignment and the conjugation as a permutation.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The declaration of vector-likeness and the anomaly count that this article reads as a phase statement.
+- [The Chiral Wall, Which Is Now a Theorem](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). §*The Chiral Wall* of the declaration article: why the model is not chiral where the symmetry acts, and where the chirality is instead.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The restructuring's single postulate — the two copies acted on by two different factors — which is what turns the label into chirality.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The action these sixteen fields sit in, and the place where $m_{ij}$ would have been written.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The action these sixteen fields sit in, and the place where $m_{ij}$ would have been written.
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The two-index rule $X\otimes\mathbb{1}_{2}$ that makes the copy index invisible.
 - [The Primordial Coupling](the-primordial-coupling.html). The coefficient whose fermion term counts the sixteen as eight Dirac fields, which is the pairing this article describes.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). Why $\theta_4$ is admissible, periodic, and redundant above $M_{\mathrm{VR}}$ — the argument that keeps this phase free of $CP$ violation.

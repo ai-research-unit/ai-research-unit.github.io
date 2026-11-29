@@ -18,7 +18,7 @@ $$
 \boxed{\;9\ \text{mass pieces},\qquad \text{the tenth has no dimension-four ancestor}\;}
 $$
 
-**The standing.** The nine masses are standard, and the diagonalisation that produces them is [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). What this article adds is the exact status of the tenth, stated as two tests so that a reader can see which one fails.
+**The standing.** The nine masses are standard, and the diagonalisation that produces them is [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). What this article adds is the exact status of the tenth, stated as two tests so that a reader can see which one fails.
 
 ## The Nine Pieces
 
@@ -113,7 +113,7 @@ The exclusion is therefore a statement about the unbroken theory and about the m
 
 ## Further Reading
 
-- [The Yukawa Sector of the $\mathrm{SU}(4)$ Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The diagonalisation that produces the nine.
+- [The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The diagonalisation that produces the nine.
 - [The CKM Matrix and CP Violation in Biquaternionic Form](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). The residue of the two diagonalisations.
 - [The Seesaw Mechanism and Majorana Mass in Biquaternionic Form](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html). The two standard extensions and their prices.
 - [The Neutrino and Majorana Fermions in Biquaternionic Form](the-neutrino-and-majorana-fermions-in-biquaternionic-form.html). The bilinear and its algebra.

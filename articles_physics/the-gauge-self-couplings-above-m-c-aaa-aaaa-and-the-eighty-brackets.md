@@ -66,7 +66,7 @@ $$
 
 **No $F^{3}$ and no Pauli term.** Both are dimension five or six and **the census stops at four**; [the boundary article](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices them.
 
-**No photon and no gluon.** Above $M_{\mathrm{VR}}$ there is one connection and no residual subgroup; **the eight gluons and the photon are what the restructuring leaves behind**, and [the force content](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) says which kernel produces which.
+**No photon and no gluon.** Above $M_{\mathrm{VR}}$ there is one connection and no residual subgroup; **the eight gluons and the photon are what the restructuring leaves behind**, and [the force content](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) says which kernel produces which.
 
 ## The Vertex Count in One Place
 
@@ -116,7 +116,7 @@ $$
 ## Further Reading
 
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). Row $1$ in the eleven.
-- [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The vertices as rules.
+- [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The vertices as rules.
 - [The Counts of the Fifteen](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html). The generator arithmetic.
-- [The Force Content of the $\mathrm{SU}(4)$ Model](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). Where the residual groups come from.
+- [The Force Content of the Primordial Model](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). Where the residual groups come from.
 - [The Audit Above $M_{\mathrm{VR}}$](the-audit-above-m-c-every-constant-against-every-piece.html). $g_{4}$'s five doors.

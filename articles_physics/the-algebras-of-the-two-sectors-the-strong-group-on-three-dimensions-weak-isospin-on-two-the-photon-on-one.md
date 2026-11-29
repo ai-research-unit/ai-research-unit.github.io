@@ -159,7 +159,7 @@ It is the unique direction annihilated by both vacuum lines, which is why it sur
 
 **7.1 The algebra and the module.** $\mathfrak{su}(2)_L$ and $\mathfrak{su}(2)_R$ are isomorphic; the sectors are not. Every statement that treats the two as interchangeable is a statement about the algebra alone and is silent about the physics.
 
-**7.2 Posited and derived.** The strong algebra is posited, the weak factors are read off the rotors, hypercharge and charge are derived from the two. Mixing these three provenances is the commonest error in reading the model, and the corpus's own summary of it is [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html).
+**7.2 Posited and derived.** The strong algebra is posited, the weak factors are read off the rotors, hypercharge and charge are derived from the two. Mixing these three provenances is the commonest error in reading the model, and the corpus's own summary of it is [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html).
 
 **7.3 $\mathfrak u(1)$ as a factor and $\mathfrak u(1)$ as a direction.** $B-L$ is a factor at $M_{\mathrm{VR}}$, where it is formed; below $M_{\mathrm{VR}}$ it is a global charge. $Y$ and $Q$ are never factors: they are directions in a product. A coupling can be assigned to a factor; a direction's coupling is a combination of the factors'.
 
@@ -195,4 +195,4 @@ It is the unique direction annihilated by both vacuum lines, which is why it sur
 - [The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html). Hypercharge as an anomaly problem rather than a combination.
 - [The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality](the-connection-below-the-breaking.html). The couplings these algebras carry.
 - [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated](quantum-chromodynamics-as-the-residual-of-su4.html). The strong sector as the stabiliser's algebra.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The dimension of the last residual algebra, counted as the massless spectrum.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The dimension of the last residual algebra, counted as the massless spectrum.

@@ -1,4 +1,4 @@
-# __The Restructuring of the Primordial Force: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks__
+# __The Restructuring of the Primordial Model: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks__
 
 ## Introduction
 
@@ -184,7 +184,7 @@ $$
 
 **Six planes heavy, nine directions massless, and no cross terms.** The matrix is already diagonal in the basis the algebra hands over, which is why no diagonalisation step appears — **and why the number $32$ can be read off a spectrum rather than solved for.**
 
-**The physical normalisation, so that the number can be compared with an experiment.** With $g_4$ the primordial-force coupling,
+**The physical normalisation, so that the number can be compared with an experiment.** With $g_4$ the primordial-model coupling,
 
 $$
 M_X^{2}=16\,g_4^{2}\,v_C^{2},
@@ -321,7 +321,7 @@ The rank is not reduced. Six dimensions leave and the torus stays; that is why t
 
 **The nine survive exactly.** Eight gluons and $B'$, the centraliser of the vacuum, massless and untouched.
 
-**The rank does not move.** $3\to2+1=3$: the breaking costs dimension and not rank. **That single line is why the weak force cannot come from here**, and it is where the next article begins.
+**The rank does not move.** $3\to3$: the breaking costs dimension and not rank. **That single line is why the weak force cannot come from here**, and it is where the next article begins.
 
 ## Summary of Notation
 

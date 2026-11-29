@@ -114,7 +114,7 @@ a divergence of a matrix-valued flux equated to a matrix-valued source. **It is 
 
 **The corpus's phrase for the result, quoted exactly.** The primordial fluid is "a fluid *on* the material sector and not *in* it." **The article's contribution is to say what *on* and *in* mean**: *on* because the frame and the densities are functions of the base point, so the fluid's variables live over the base; *not in* because none of them is a vector of the base, so the fluid has no direction and its equation is a balance.
 
-**What the phrase does not mean, and this is the article's warning.** *On* is not a demotion. The matrix rung's balance is the strongest statement the corpus makes about the primordial fluid's dynamics — it is the equation the whole primordial-force block is built around — and it is a balance because the physics is a balance. **A reader who reads "not in" as "not really a fluid" has read the location as a verdict**, and the two are different.
+**What the phrase does not mean, and this is the article's warning.** *On* is not a demotion. The matrix rung's balance is the strongest statement the corpus makes about the primordial fluid's dynamics — it is the equation the whole primordial-model block is built around — and it is a balance because the physics is a balance. **A reader who reads "not in" as "not really a fluid" has read the location as a verdict**, and the two are different.
 
 ## Objections
 

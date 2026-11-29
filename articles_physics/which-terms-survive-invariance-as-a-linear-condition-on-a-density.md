@@ -92,4 +92,4 @@ Invariance fixes the ratio structure of the admitted space and not its scale, no
 - [The Closure of the Term List: Dimension, Locality and the Count That Ends the Search](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html) — where the finite candidate list is shown to close.
 - [What Invariance Cannot Decide: Declared Coefficients, Signs and Normalisations](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html) — the residue.
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) — the sector sentence this article generalises.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html) — the declared coefficient that bounds this filter from the other side.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) — the declared coefficient that bounds this filter from the other side.

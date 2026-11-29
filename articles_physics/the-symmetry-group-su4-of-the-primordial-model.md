@@ -1,8 +1,8 @@
-# __The Symmetry Group SU(4) of the Primordial Force__
+# __The Symmetry Group SU(4) of the Primordial Model__
 
 ## Introduction
 
-The category *Biquaternion Universe Primordial Force* is the top rung of the series: one compact group, fifteen generators, one coupling, and the quartet of four lines above the restructuring scale $M_{\mathrm{VR}}$. The question this article answers is the one the block raises in its first sentence: **which group does the category carry?**
+The category *Biquaternion Universe Primordial Model* is the top rung of the series: one compact group, fifteen generators, one coupling, and the quartet of four lines above the restructuring scale $M_{\mathrm{VR}}$. The question this article answers is the one the block raises in its first sentence: **which group does the category carry?**
 
 $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(4),\qquad \dim\mathfrak{su}(4)=15,\qquad \operatorname{rank}=3\ }
@@ -20,7 +20,7 @@ What the category *gauges* is the fifteen, and the two rungs below it are the re
 
 **What "given the carrier" means, stated plainly at the outset.** The algebra derives the group *given* a formal copy of the carrier; it does not manufacture the carrier. The corpus's own sentence is that the algebra derives the group given the carrier, and the honesty of the article depends on keeping that qualifier. The group therefore has an **address** — it acts on a formal copy of the four-line carrier — and the algebra is not entered. §*Where the Group Lives* separates the two layers, because a reader who conflates them will find the block's other statements contradictory when they are not.
 
-- Companion article [*The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three*](the-su4-model-four-lines-fifteen-generators-one-declaration.html), for the group, the adjoint and the declaration that the algebra cannot make.
+- Companion article [*The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three*](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the group, the adjoint and the declaration that the algebra cannot make.
 - Companion article [*The Counts of the Fifteen*](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html), for the four distinct registers — sixteen cells, six pairs, twelve arrays, fifteen generators — and why none is the others.
 - Companion article [*Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$*](quantum-chromodynamics-as-the-residual-of-su4.html), for the rung below this one as a stabiliser.
 - Companion article [*Rank Five From Three: The Weak Factors as a Condensate Index*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), for the rank obstruction that keeps the weak factors out of the fifteen.
@@ -71,9 +71,9 @@ $$
 
 **Proposition (the rank obstruction).** The weak factors cannot be debris of the breaking, because the rank cannot rise.
 
-*Proof.* The rank of $\mathfrak{su}(4)$ is three, and a maximal torus of a subalgebra lies in a maximal torus of the algebra, so the rank of every subalgebra is at most three; the endpoint requires rank $2+1+1+1=5$ — the octet's two, the abelian $B-L$ direction, and the two weak factors' own — and no chain of breakings reaches five from three, in any order, at any temperature, with any dynamics. The weak factors therefore arrive as an *index* on the condensate that breaks the group and not as fragments of it. Verified by the rank lemma applied to $\mathfrak{su}(4)$ and to the endpoint algebra.
+*Proof.* The rank of $\mathfrak{su}(4)$ is three, and a maximal torus of a subalgebra lies in a maximal torus of the algebra, so the rank of every subalgebra is at most three; the endpoint requires rank $5$ — the three the kernel keeps, plus the two the weak factors bring on their own — and no chain of breakings reaches five from three, in any order, at any temperature, with any dynamics. The weak factors therefore arrive as an *index* on the condensate that breaks the group and not as fragments of it. Verified by the rank lemma applied to $\mathfrak{su}(4)$ and to the endpoint algebra.
 
-**Remark (what survives is $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$).** The kernel of the adjoint action of the vacuum on the fifteen is $\mathfrak{u}(3)$, so the degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and not into $\mathrm{SU}(3)$ alone. The extra direction is the sum of the three frame diagonals, and it is why the rank does not move in this step: $3\to2+1=3$. This is stated here because it is the precise sense in which the rung below is adjacent to this one; the abelian factor is a piece of *this* rung's bookkeeping and the strong article's concern.
+**Remark (what survives is $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$).** The kernel of the adjoint action of the vacuum on the fifteen is $\mathfrak{u}(3)$, so the degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and not into $\mathrm{SU}(3)$ alone. The extra direction is the sum of the three frame diagonals, and it is why the rank does not move in this step: $3\to3$, the same maximal torus, since every diagonal direction commutes with $D$. This is stated here because it is the precise sense in which the rung below is adjacent to this one; the abelian factor is a piece of *this* rung's bookkeeping and the strong article's concern.
 
 ## What the Category Does Not Supply
 
@@ -112,12 +112,12 @@ The fifteen are twelve line-mixing directions and three traceless diagonals, whi
 
 ## Further Reading
 
-- [*The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration*](the-su4-model-four-lines-fifteen-generators-one-declaration.html), for the group and the declaration.
+- [*The Primordial Model: Four Lines, Fifteen Generators, One Declaration*](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the group and the declaration.
 - [*The Counts of the Fifteen*](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html), for the four registers.
 - [*Construction of the AXF Matrices of the Fifteen Generators*](construction-of-the-axf-matrices-of-the-fifteen-generators.html), for the arrays themselves.
-- [*Classification of the Bosons*](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), for the nine-and-six split.
+- [*Classification of the Bosons*](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), for the nine-and-six split.
 - [*The Primordial Coupling*](the-primordial-coupling.html), for the one coupling.
 - [*Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$*](quantum-chromodynamics-as-the-residual-of-su4.html), for the rung below.
 - [*Rank Five From Three*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), for the rank obstruction.
-- [*The Restructuring of the Primordial Force*](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html), for the descent itself.
+- [*The Restructuring of the Primordial Model*](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), for the descent itself.
 - [*The Symmetry Group SU(3) of the Strong Force*](the-symmetry-group-su3-of-the-strong-force.html), [*The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force*](the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html), [*The Symmetry Group SU(1) of the Force-Free Case*](the-symmetry-group-su1-of-the-force-free-case.html), for the rungs below.

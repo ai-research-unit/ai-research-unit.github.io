@@ -134,5 +134,5 @@ so QCD's coupling reaches order one at $91.2\times e^{-6.71}=0.111\ \mathrm{GeV}
 
 - [The Primordial Coupling](the-primordial-coupling.html). The coefficient, the solution and the Landau pole this article's numbers come from.
 - [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The QCD comparison row, and the coefficient $11-\tfrac23N_f$ set beside $\tfrac{20}{3}$.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). What happens at $M_{\mathrm{VR}}$, where this article's phase ends.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). What happens at $M_{\mathrm{VR}}$, where this article's phase ends.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The non-perturbative effect that exists without confinement.

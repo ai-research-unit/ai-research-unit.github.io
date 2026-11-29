@@ -17,7 +17,7 @@ $$
 
 **And there is no third because the two are the whole of degree two.** The invariant ring of a Hermitian $4\times4$ matrix has exactly two quadratic monomials — $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ — and [the scalar article](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html) counts them as the $2$ in $1,2,3,5$. **A third quadratic would have to be built from the same two.**
 
-**What this article is not about.** These are masses of the phase and not of the broken one: **no field has a mass term with a vacuum expectation in it, no $W$ or $Z$ appears, and $\mu_{\Phi}^{2}$ is not $m_{h}^{2}$.** The masses of the six leptoquarks and the nine massless connections belong to [the restructuring](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html).
+**What this article is not about.** These are masses of the phase and not of the broken one: **no field has a mass term with a vacuum expectation in it, no $W$ or $Z$ appears, and $\mu_{\Phi}^{2}$ is not $m_{h}^{2}$.** The masses of the six leptoquarks and the nine massless connections belong to [the restructuring](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html).
 
 ## The Two Rows
 
@@ -70,7 +70,7 @@ $$
 m^{2}(X)=v^{2}\operatorname{tr}\bigl(X^{\dagger}[D,[D,X]]\bigr),
 $$
 
-**one number for the six that feel the vacuum and zero for the nine that do not**, and the $32v^{2}$ of the six is [the boson classification](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s. **Above $M_{\mathrm{VR}}$ there is no $v$, so there is no such form**: all fifteen are massless, exactly and not approximately, and the row is absent because invariance forbids it rather than because the corpus declined it.
+**one number for the six that feel the vacuum and zero for the nine that do not**, and the $32v^{2}$ of the six is [the boson classification](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s. **Above $M_{\mathrm{VR}}$ there is no $v$, so there is no such form**: all fifteen are massless, exactly and not approximately, and the row is absent because invariance forbids it rather than because the corpus declined it.
 
 ## The Fermion Mass That Is Declined
 

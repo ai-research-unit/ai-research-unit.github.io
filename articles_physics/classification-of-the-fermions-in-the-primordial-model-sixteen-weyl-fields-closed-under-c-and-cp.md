@@ -1,4 +1,4 @@
-# __Classification of the Fermions in the $\mathrm{SU}(4)$ Model: Sixteen Weyl Fields, Thirty-Two States, Closed Under $C$ and $CP$__
+# __Classification of the Fermions in the Primordial Model: Sixteen Weyl Fields, Thirty-Two States, Closed Under $C$ and $CP$__
 
 ## Introduction
 
@@ -134,7 +134,7 @@ $$
 
 **It does not reverse the triplet index.** The quartet and the antiquartet both carry the three cell labels, with opposite $B-L$. The representation of $\bar u$ is $\bar{\mathbf3}$, and its *label* is still one of the three. **A reader who expects $C$ to exchange $r$ with $\bar r$ has conflated the label with the representation.**
 
-**It does not give the mass.** $C$ is a symmetry of the content and not a mass term: a mass needs a scalar that converts $\mathbf4$ into $\bar{\mathbf4}$, which exists — the fourth-line scalar $Ξ$ — and whose vacuum is what breaks the group. **The Yukawa sector is [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html)**, and it is downstream of this count.
+**It does not give the mass.** $C$ is a symmetry of the content and not a mass term: a mass needs a scalar that converts $\mathbf4$ into $\bar{\mathbf4}$, which exists — the fourth-line scalar $Ξ$ — and whose vacuum is what breaks the group. **The Yukawa sector is [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)**, and it is downstream of this count.
 
 ## The Checks
 
@@ -185,8 +185,8 @@ Closed under $C$ is not the same as closed under $CP$. **This model has both, be
 
 ## Further Reading
 
-- [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). The cell picture the fermion labels use.
-- [The $\mathrm{SU}(4)$ Model](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The declaration, the group, and the fermion content stated as a principle.
-- [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The masses of these states.
+- [Classification of the Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). The cell picture the fermion labels use.
+- [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The declaration, the group, and the fermion content stated as a principle.
+- [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The masses of these states.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). Where $T_3$ comes from.
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html). Why the lepton line is minus the trace over the triplet index.

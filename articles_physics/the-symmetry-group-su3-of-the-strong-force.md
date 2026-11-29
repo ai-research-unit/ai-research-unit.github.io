@@ -24,7 +24,7 @@ The passage from fifteen to eight is the removal of the seven directions that mo
 - Companion article [*The Gluon: An Octet Outside the Biquaternion Algebra*](the-gluon-an-octet-outside-the-biquaternion-algebra.html), for the octet and its carrier.
 - Companion article [*The Eight AXF Matrices of the Gluons in Detail*](the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate.html), for the eight matrices.
 - Companion article [*The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge*](the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html), for the colour letters.
-- Companion article [*The Symmetry Group SU(4) of the Primordial Force*](the-symmetry-group-su4-of-the-primordial-force.html), for the rung above, of which this is a stabiliser.
+- Companion article [*The Symmetry Group SU(4) of the Primordial Model*](the-symmetry-group-su4-of-the-primordial-model.html), for the rung above, of which this is a stabiliser.
 - Companion article [*The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force*](the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html) and [*The Symmetry Group SU(1) of the Force-Free Case*](the-symmetry-group-su1-of-the-force-free-case.html), for the rungs below.
 
 ## The Eight, and Where They Come From
@@ -53,7 +53,7 @@ with $g_3$ the coupling. The *count* is $\dim\mathfrak{su}(3)=8$.
 
 **Proposition (the ninth slot).** What the breaking of the rung above supplies is $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$, so the strong sector arrives with one abelian direction beside it, $B-L$.
 
-*Proof.* The kernel of the adjoint action of the vacuum on the fifteen is $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)$, of dimension nine; the extra direction is the sum of the three frame diagonals, and it is why the rank does not move from the rung above: $3\to2+1=3$. The strong group is the traceless part, and the abelian part is the $B-L$ direction of the same breaking. Verified by decomposing the fifteen under the surviving algebra and counting nine.
+*Proof.* The kernel of the adjoint action of the vacuum on the fifteen is $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)$, of dimension nine; the extra direction is the sum of the three frame diagonals, and it is why the rank does not move from the rung above: $3\to3$, the same maximal torus. The strong group is the traceless part, and the abelian part is the $B-L$ direction of the same breaking. Verified by decomposing the fifteen under the surviving algebra and counting nine.
 
 **Remark (the group and the count are not the same object).** Eight is the count of generators; nine is the count of directions the kernel supplies; three is the count of colour lines; and the hadron spectrum's counts are different again. The block's articles keep these registers apart, and the article that mixes them is wrong even when every individual number is right.
 
@@ -101,5 +101,5 @@ The eight are two Cartan differences and six roots; the two are the nonzero diff
 - [*The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules*](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html), for the action.
 - [*Asymptotic Freedom and the Running of the Strong Coupling*](asymptotic-freedom-and-the-running-of-the-strong-coupling.html), for the imported beta coefficient.
 - [*Confinement and the Loss of Partonic Information*](confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html), for confinement as an information channel.
-- [*The Symmetry Group SU(4) of the Primordial Force*](the-symmetry-group-su4-of-the-primordial-force.html), for the rung above.
+- [*The Symmetry Group SU(4) of the Primordial Model*](the-symmetry-group-su4-of-the-primordial-model.html), for the rung above.
 - [*The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force*](the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html), [*The Symmetry Group SU(1) of the Force-Free Case*](the-symmetry-group-su1-of-the-force-free-case.html), for the rungs below.

@@ -6,7 +6,7 @@
 
 **The answer, in one line.** No instrument reads gravity as a force: an accelerometer in free fall reads zero, and a gravimeter reads the proper acceleration of an observer who is being *held up*. What survives when that holding is removed is curvature, and curvature is tidal — it is read by a gradiometer, not by an accelerometer.
 
-**What this article adds, and what it does not repeat.** [The Force Content of the Model](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) already argues from the model's own inventory that gravity has no slot in the connection, and that argument is not repeated here. This article is about the two descriptions themselves: what "not a force" means exactly, what an accelerometer and a gradiometer each measure, which number separates the two readings, why this framework lands on the geometric side for a reason of its own, and why it nevertheless contains a gauge connection that sits on the other side.
+**What this article adds, and what it does not repeat.** [The Force Content of the Model](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) already argues from the model's own inventory that gravity has no slot in the connection, and that argument is not repeated here. This article is about the two descriptions themselves: what "not a force" means exactly, what an accelerometer and a gradiometer each measure, which number separates the two readings, why this framework lands on the geometric side for a reason of its own, and why it nevertheless contains a gauge connection that sits on the other side.
 
 **The three positions, stated before they are judged.**
 
@@ -149,7 +149,7 @@ is one derivative of a connection, and it is the exact analogue of the Maxwell a
 
 **The count is a claim about fundamentality and not about nature.** If the metric is fundamental, gravity is the geometry of the arena and the forces are the three that push bodies off geodesics. If a quantum field on a fixed background is fundamental, gravity is the fourth force. If the fundamental object is neither, the distinction is emergent and the question loses its content.
 
-**What this framework would need in order to settle it, and does not have.** An exact action for the frame would make the geometric description the fundamental one and fix the count at three; a derivation of a spin-two quantum from the fifteen generators would make the force description the fundamental one and fix the count at four. The corpus has neither: the action is owed, as [the action article](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) records, and the graviton is absent from the adjoint, as [the force-content article](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) proves.
+**What this framework would need in order to settle it, and does not have.** An exact action for the frame would make the geometric description the fundamental one and fix the count at three; a derivation of a spin-two quantum from the fifteen generators would make the force description the fundamental one and fix the count at four. The corpus has neither: the action is owed, as [the action article](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) records, and the graviton is absent from the adjoint, as [the force-content article](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) proves.
 
 **A third possibility the corpus cannot exclude.** If the metric is not fundamental — if it is thermodynamic, or entanglement-derived, or a coarse-grained variable — then gravity is neither a force nor fundamental geometry, and both lists are bookkeeping at a level that is not the bottom. Nothing in the corpus bears on this, in either direction.
 
@@ -191,7 +191,7 @@ is one derivative of a connection, and it is the exact analogue of the Maxwell a
 
 ## Further Reading
 
-- [The Force Content of the $\mathrm{SU}(4)$ Model: One Connection, a Nine-Dimensional Kernel, and Rank Five](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html), for the inventory argument this article does not repeat: the graviton is not among the fifteen.
+- [The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html), for the inventory argument this article does not repeat: the graviton is not among the fifteen.
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for the connection, the curvature two-form, the two natural functionals and what separates them.
 - [The Newtonian Limit: Closing the Chain](the-newtonian-limit-closing-the-chain.html), for the potential as $h_{00}$, the calibration of $16\pi G/c^{4}$ and the value of $\gamma$.
 - [Matter Into the Frame: The Variation That Defines the Source](matter-into-the-frame-the-variation-that-defines-the-source.html), for the dictionary that needs no assumption about the matter Lagrangian, which is universal coupling read as a chain rule.

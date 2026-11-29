@@ -1,10 +1,10 @@
-# __The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PFEFT Rows at the Traceless Vacuum and Three Scalar Masses__
+# __The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses__
 
 ## Introduction
 
 **The question.** [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the whole Lagrangian of the phase once: eleven rows, seven vertex types, fifteen constants, plus a fixing, its ghosts and a vacuum angle outside the count. The case read here — the primordial rung at full relativistic quantum status, with neither the non-relativistic nor the classical limit taken — needs one thing from that article: **which Lagrangian does it use, and what of the general expression survives into it?**
 
-**The answer, in one sentence.** It uses the PFEFT expression **unchanged** — the same eleven rows, the same six scalar coefficients, the same six monomials, the same one $g_{4}$ — and what differs is not the Lagrangian but three things around it: **the vacuum** ($\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$ rather than $0$), **the Yukawa tie** ($y'=\tfrac14y$, which PFEFT itself declares and prices), and **the chart** (the polar decomposition of $\Xi$, which is an exact change of variables and not a restriction).
+**The answer, in one sentence.** It uses the PMEFT expression **unchanged** — the same eleven rows, the same six scalar coefficients, the same six monomials, the same one $g_{4}$ — and what differs is not the Lagrangian but three things around it: **the vacuum** ($\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$ rather than $0$), **the Yukawa tie** ($y'=\tfrac14y$, which PMEFT itself declares and prices), and **the chart** (the polar decomposition of $\Xi$, which is an exact change of variables and not a restriction).
 
 **So nothing at dimension four is dropped and no coefficient is set to zero.** The word for the relation is not *truncation* but *evaluation*: one expression, read at one point of field space and in one set of variables. The distinction is worth a section of its own (§*What Is Chosen and What Is Dropped*), because a reader who meets the fluid equations first will reasonably assume a model was cut down to produce them, and no model was.
 
@@ -14,7 +14,7 @@
 
 ## The Expression, Row by Row
 
-**The action, and it is the PFEFT display with one notational change.** With $\Xi$ the Hermitian $4\times4$ scalar, $\xi_{f}$ the sixteen Weyl fields and one covariant derivative,
+**The action, and it is the PMEFT display with one notational change.** With $\Xi$ the Hermitian $4\times4$ scalar, $\xi_{f}$ the sixteen Weyl fields and one covariant derivative,
 
 $$
 \mathcal{L}
@@ -28,7 +28,7 @@ with $D_{\imath}=\partial_{\imath}-ig_{4}\sum_{a}A_{a,\imath}t_{a}$ and $D_{\ima
 
 **The correspondence, and every row is accounted for.**
 
-| PFEFT row | what it is | in this case | equal? |
+| PMEFT row | what it is | in this case | equal? |
 | --- | --- | --- | --- |
 | $1$ | $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$ | the same term | identical |
 | $2$ | the sixteen's kinetic term | the same term | identical |
@@ -43,7 +43,7 @@ with $D_{\imath}=\partial_{\imath}-ig_{4}\sum_{a}A_{a,\imath}t_{a}$ and $D_{\ima
 
 ### The sign of the potential
 
-**The one place a careless reader sees a difference and there is none.** PFEFT prints rows $4$–$9$ with a minus, as Lagrangian rows; this article and the fluid one print $V$ with a plus, as a potential:
+**The one place a careless reader sees a difference and there is none.** PMEFT prints rows $4$–$9$ with a minus, as Lagrangian rows; this article and the fluid one print $V$ with a plus, as a potential:
 
 $$
 -V=\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
@@ -51,11 +51,11 @@ $$
 +\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}+\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}.
 $$
 
-**The six coefficients and the six monomials are PFEFT's, term for term; only the overall sign is absorbed.** The reason to absorb it is that the chart wants $V$ as a function to differentiate — its Hessian is the mass matrix and its gradient is the pressure — whereas the action wants it as a row to vary. **Both are the same object.**
+**The six coefficients and the six monomials are PMEFT's, term for term; only the overall sign is absorbed.** The reason to absorb it is that the chart wants $V$ as a function to differentiate — its Hessian is the mass matrix and its gradient is the pressure — whereas the action wants it as a row to vary. **Both are the same object.**
 
 ### The rows outside the count
 
-**The fixing and the ghosts are carried, and that is a choice with a content.** PFEFT carries them because a phase with no vacuum has no physical field basis and therefore cannot be written in unitary gauge; [the broken-phase expression](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) omits them because a broken phase has one. **This case stands at a vacuum and keeps them anyway**, and §*The Two Complete Expressions and the One That Is Missing* says why that is legitimate and what it costs.
+**The fixing and the ghosts are carried, and that is a choice with a content.** PMEFT carries them because a phase with no vacuum has no physical field basis and therefore cannot be written in unitary gauge; [the broken-phase expression](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) omits them because a broken phase has one. **This case stands at a vacuum and keeps them anyway**, and §*The Two Complete Expressions and the One That Is Missing* says why that is legitimate and what it costs.
 
 **$\theta_{4}$ is a parameter here as it is there.** Every invariant it multiplies is a total derivative, so the fourth census condition removed it before the row count began. In the chart it is the flow's helicity and it enters no equation of motion; the fluid article's §*The Helicity Term* states the qualification that its integral is quantised under standard boundary conditions and normalisation.
 
@@ -63,7 +63,7 @@ $$
 
 **Four choices, and the difference between a choice and a truncation is the whole of this section.** A truncation deletes a term; a choice fixes a value, a point of field space, or a set of variables. **Only the first can change a prediction, and none of these four is of the first kind.**
 
-| | PFEFT | this case | kind |
+| | PMEFT | this case | kind |
 | --- | --- | --- | --- |
 | vacuum | $\langle\Xi\rangle=0$ | $\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$ | a point of field space |
 | Yukawa | two structures, $y$ and $y'$ | the tie $y'=\tfrac14y$ | a value |
@@ -74,7 +74,7 @@ $$
 
 ### The two vacua, and the trace that does not matter
 
-**PFEFT is written at the symmetric minimum.** $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ put $\langle\Xi\rangle=0$, the group is exact and all fifteen directions are massless. **That is the phase above $M_{\mathrm{VR}}$, and it is the phase in which the eleven rows are counted**, because a row's coefficient is a parameter of the action and not of a vacuum.
+**PMEFT is written at the symmetric minimum.** $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ put $\langle\Xi\rangle=0$, the group is exact and all fifteen directions are massless. **That is the phase above $M_{\mathrm{VR}}$, and it is the phase in which the eleven rows are counted**, because a row's coefficient is a parameter of the action and not of a vacuum.
 
 **The broken branch is not simply the other sign of $\mu_{\Phi}^{2}$.** [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) shows that with the trace held near the origin the declared vacuum $\operatorname{diag}(-3,1,1,1)$ is the minimum in the branch $\lambda_{1}<0$, while the even split is the minimum in the branch $\lambda_{1}>0$. **So the shape is one sign and the trace is another**, and the case read here is the branch the corpus declares: $\lambda_{1}<0$, and the eigenvalues ordered so that the vacuum is $P_{0}=\operatorname{diag}(v,v,v,-3v)$.
 
@@ -84,7 +84,7 @@ $$
 
 ### The tie
 
-**PFEFT writes rows $10$ and $11$ as two structures and one vertex type**, and states that writing one matrix $y\,\bar\xi\Xi\xi$ sets $y'=\tfrac14y$. **The tie is a choice of coefficient and not a group-theoretic fact** — [the Yukawa block](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html) prices it as eight numbers against two — and this case inherits it. The reason is not that the tie is forced but that **nothing in the relativistic quantum reading depends on it**: rows $10$ and $11$ fix fermion masses, and no fluid object of this case is a fermion mass. The labels are the condensate's, and the source reaches the equation of motion only through the current $j_{a,\jmath}$, which the Yukawa rows do not touch. **So the tie is carried for consistency with PFEFT and is inert here.**
+**PMEFT writes rows $10$ and $11$ as two structures and one vertex type**, and states that writing one matrix $y\,\bar\xi\Xi\xi$ sets $y'=\tfrac14y$. **The tie is a choice of coefficient and not a group-theoretic fact** — [the Yukawa block](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html) prices it as eight numbers against two — and this case inherits it. The reason is not that the tie is forced but that **nothing in the relativistic quantum reading depends on it**: rows $10$ and $11$ fix fermion masses, and no fluid object of this case is a fermion mass. The labels are the condensate's, and the source reaches the equation of motion only through the current $j_{a,\jmath}$, which the Yukawa rows do not touch. **So the tie is carried for consistency with PMEFT and is inert here.**
 
 ### The chart
 
@@ -96,19 +96,19 @@ $$
 
 **A comparison of two expressions has to say what both omit, or the reader will read the omissions as this case's.**
 
-**No term above dimension four.** No $F^{3}$, no Pauli term, no four-fermion term. **The cut belongs to the census rule and applies to PFEFT and to this case alike**; [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices the first three.
+**No term above dimension four.** No $F^{3}$, no Pauli term, no four-fermion term. **The cut belongs to the census rule and applies to PMEFT and to this case alike**; [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices the first three.
 
-**No bare fermion mass.** It is invariant and admissible, and PFEFT declares it zero, so the condensate is the one source of fermion mass in either expression.
+**No bare fermion mass.** It is invariant and admissible, and PMEFT declares it zero, so the condensate is the one source of fermion mass in either expression.
 
 **No vector mass.** It is forbidden and not declined: a mass term for a connection in the adjoint of a simple group is not invariant. **The fifteen stay massless in the expression and become nine and six only at the vacuum** — which is this case's content and not a row's.
 
-**No cubic and no fifth quartic.** $\operatorname{tr}\Xi^{3}$ and $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ are invariant and allowed, and both are outside the six-term truncation that PFEFT declares. **That truncation is PFEFT's and is inherited unchanged**; this case adds no monomial and removes none, and the Hessian below is the Hessian of the same six terms.
+**No cubic and no fifth quartic.** $\operatorname{tr}\Xi^{3}$ and $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ are invariant and allowed, and both are outside the six-term truncation that PMEFT declares. **That truncation is PMEFT's and is inherited unchanged**; this case adds no monomial and removes none, and the Hessian below is the Hessian of the same six terms.
 
 **No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation, $M_{\mathrm{VR}}$ enters neither expression, and $v$ is a property of the vacuum rather than of a coefficient.
 
 ## The Mass Content of the Same Six Coefficients
 
-**One number follows from the choice of vacuum, and it is the only place this case departs from PFEFT's silence.** Above $M_{\mathrm{VR}}$ all sixteen scalar components are degenerate at $\mu_{\Phi}^{2}$ because the vacuum is the origin. At $P_{0}$ the six coefficients produce a spectrum, and the Hessian $\partial^{2}V/\partial\rho_{k}\partial\rho_{l}$ at $P_{0}$ is the matrix:
+**One number follows from the choice of vacuum, and it is the only place this case departs from PMEFT's silence.** Above $M_{\mathrm{VR}}$ all sixteen scalar components are degenerate at $\mu_{\Phi}^{2}$ because the vacuum is the origin. At $P_{0}$ the six coefficients produce a spectrum, and the Hessian $\partial^{2}V/\partial\rho_{k}\partial\rho_{l}$ at $P_{0}$ is the matrix:
 
 $$
 h_{44}=2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{2}^{2}+2\mu_{\Phi}^{2},
@@ -132,15 +132,15 @@ $$
 
 ## The Two Complete Expressions and the One That Is Missing
 
-**The corpus writes *complete at dimension four* twice, and neither time for this phase.** [PFEFT's](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) is the unbroken $\mathrm{SU}(4)$ expression, covariant gauge, eleven rows plus a fixing, ghosts and a vacuum angle. [The Standard Model's](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) is the broken phase at the bottom of the ladder, unitary gauge, forty-seven rows with the two vector masses outside and no fixing or ghosts. **The phase between them — $\mathrm{SU}(4)$ broken at $M_{\mathrm{VR}}$, above the restructuring — has no complete-expression article**, and this case is read from the PFEFT expression instead.
+**The corpus writes *complete at dimension four* twice, and neither time for this phase.** [PMEFT's](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) is the unbroken $\mathrm{SU}(4)$ expression, covariant gauge, eleven rows plus a fixing, ghosts and a vacuum angle. [The Standard Model's](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) is the broken phase at the bottom of the ladder, unitary gauge, forty-seven rows with the two vector masses outside and no fixing or ghosts. **The phase between them — $\mathrm{SU}(4)$ broken at $M_{\mathrm{VR}}$, above the restructuring — has no complete-expression article**, and this case is read from the PMEFT expression instead.
 
 **That is legitimate, and the reason is the one this article has been making.** An action does not depend on the vacuum: the eleven rows are the same functional at every configuration of the fields, and a vacuum is a point at which one evaluates it. **What a vacuum does change is which gauge is usable.** A broken phase admits unitary gauge, and [the corpus says so explicitly](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) — the choice is available below $M_{\mathrm{VR}}$ and not above it, because only a broken phase has a field basis in which the Goldstones are eaten. **Choosing the covariant form anyway** is what a calculation of a dynamical flow wants, since the chart's velocity is a covariant object and a gauge-fixed frame would freeze it.
 
-**The price is stated, not hidden.** The fixing brings one parameter $\zeta$ that cancels from every observable, and the ghosts bring a sector that belongs to $\zeta$'s row and not to the eleven. **Both are declared fluid-empty**: the chart reads the connection's curvature and the condensate's flow, and neither is a ghost. **So the expression this case uses is the PFEFT display with $\zeta$ and the ghosts present and unused**, which is exactly what "complete at dimension four, in covariant gauge" means.
+**The price is stated, not hidden.** The fixing brings one parameter $\zeta$ that cancels from every observable, and the ghosts bring a sector that belongs to $\zeta$'s row and not to the eleven. **Both are declared fluid-empty**: the chart reads the connection's curvature and the condensate's flow, and neither is a ghost. **So the expression this case uses is the PMEFT display with $\zeta$ and the ghosts present and unused**, which is exactly what "complete at dimension four, in covariant gauge" means.
 
 ## Summary
 
-**This case uses the PFEFT Lagrangian unchanged**: eleven rows, seven vertex types, fifteen constants, plus the fixing, the ghosts and the vacuum angle, with the six scalar monomials printed as $-V$. **Six of the eight ledger entries are identical, one is PFEFT's own declared tie $y'=\tfrac14y$, and one carries no row in either expression.** No coefficient is set to zero, no monomial is dropped, and no term above dimension four is either present or removed — those absences are PFEFT's and are inherited.
+**This case uses the PMEFT Lagrangian unchanged**: eleven rows, seven vertex types, fifteen constants, plus the fixing, the ghosts and the vacuum angle, with the six scalar monomials printed as $-V$. **Six of the eight ledger entries are identical, one is PMEFT's own declared tie $y'=\tfrac14y$, and one carries no row in either expression.** No coefficient is set to zero, no monomial is dropped, and no term above dimension four is either present or removed — those absences are PMEFT's and are inherited.
 
 **What differs is a point of field space, a value and a set of variables.** The vacuum is the traceless slice of the branch $\lambda_{1}<0$, $\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$, whose exact minimum carries a trace shift $c\,\mathbb 1$ that moves no splitting; the Yukawa is tied; and the variables are the polar chart, an exact reparametrisation with $16=4+12$.
 
@@ -152,7 +152,7 @@ $$
 
 | symbol | meaning |
 | --- | --- |
-| $\mathcal{L}$ | the PFEFT expression, used unchanged; eleven rows plus fixing, ghosts and $\theta_{4}$ |
+| $\mathcal{L}$ | the PMEFT expression, used unchanged; eleven rows plus fixing, ghosts and $\theta_{4}$ |
 | $\Xi$ | the Hermitian $4\times4$ scalar, sixteen real components |
 | $P=\operatorname{diag}(\rho_{k})$ | the eigenvalue matrix; the $\rho_{k}$ are signed eigenvalue labels, densities only on a $P\ge0$ branch |
 | $U_{\mathrm{frm}}$ | the frame of the polar decomposition; twelve physical parameters |

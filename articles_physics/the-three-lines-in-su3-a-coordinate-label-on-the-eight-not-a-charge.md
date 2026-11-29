@@ -133,7 +133,7 @@ $$
 | object | status below $M_{\mathrm{VR}}$ |
 | --- | --- |
 | the two-dimensional spatial-block Cartan | invariant |
-| the split $2+1$ | invariant |
+| the partition of the torus into a spatial plane and a sum | invariant |
 | the direction that leaves, $iD$ | invariant up to scale |
 | the pair $(d_{2},d_{3})$ | a by-product of the chain order |
 | the pair $(M_{x}-M_{y},\,M_{y}-M_{z})$ | the declared frame, restricted to the spatial block |
@@ -226,17 +226,17 @@ $$
 
 **The test is the one the companion article states, applied one size down.** Take a sentence carrying a line name, relabel the three lines, ask what survives. **The dimension, the rank, the exclusion of the singlet and the three Casimirs survive. The letters do not.**
 
-## The Rank Ledger: $3=2+1$
+## The Rank Ledger: $3=3$
 
-**"The rank drops from three to two" is true of the simple factor and false of the algebra**, and the difference is worth one paragraph because it is the commonest slip.
+**"The rank drops from three to two" is false of the algebra**, and the correction is worth one paragraph because the phrase is the commonest slip.
 
 $$
 \operatorname{rank}\mathfrak{su}(4)=3,
 \qquad
-\operatorname{rank}\bigl(\mathfrak{su}(3)\oplus\mathfrak u(1)\bigr)=2+1=3 .
+\operatorname{rank}\mathfrak{u}(3)=3 .
 $$
 
-**The total rank is preserved at this breaking.** One diagonal direction leaves the simple factor and becomes an abelian factor of its own, so the count of diagonal directions is the same before and after. **Rank is monotone downwards inside an algebra and additive across factors**, and this restructuring does both at once: $\mathfrak{su}(4)\to\mathfrak{su}(3)$ loses one, and $\mathfrak{su}(3)\to\mathfrak{su}(3)\oplus\mathfrak u(1)$ gains one back.
+**The rank is unchanged at this breaking, and no direction moves between factors.** All three diagonal directions commute with the vacuum $D$, so all three survive: the torus below the restructuring is the same maximal torus as above it. **Rank is monotone downwards inside an algebra**, and here it is simply conserved. **The kernel is one algebra, $\mathfrak{u}(3)$**, and the phrase *the octet plus an abelian direction* partitions it by the frame — it is not a statement of $\mathfrak{su}(4)$ and it is not a movement of Cartan directions.
 
 **The ledger closes at three, and it must.** A breaking that removed a diagonal direction and added nothing would leave a rank-two algebra with a rank-three's worth of Cartan directions, which is impossible. **The corner is where the third direction goes**, which is the same statement as the previous section's identification, read on the ranks instead of the cells.
 
@@ -251,8 +251,8 @@ $$
 | the diagonal cells | three cells, one trace removed | $2$ |
 | the dimension | $3^{2}-1$ | $8=\dim\mathfrak{su}(3)$ |
 | the rank | independent diagonal directions | $2$ |
-| the rank ledger | $2+1$ | $3=\operatorname{rank}\mathfrak{su}(4)$ |
-| the kernel at $M_{\mathrm{VR}}$ | six off-diagonal $+$ two diagonal $+$ the corner | $6+2+1=9=\dim\mathfrak u(3)$ |
+| the rank ledger | $3=3$ | unchanged across the restructuring |
+| the kernel at $M_{\mathrm{VR}}$ | the nine directions that do not move $e_t$ | $9=\dim\mathfrak u(3)$ |
 | the singlet's identity | $\operatorname{diag}(0,1,1,1)-\tfrac34\mathbb 1$ | $\tfrac14 D$ |
 | the eight's mass | $[D,X]=0$ on the spatial block | $0$, exact |
 | the sextet's mass | $D$ differs across the lepton line | $32v^{2}$ |
@@ -296,7 +296,7 @@ $$
 ## Further Reading
 
 - [The Three Lines in $\mathrm{SU}(4)$: A Coordinate Label on the Fifteen, Not a Charge](the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html), the first half: the fifteen flat labels and why none is a charge.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html), for $\operatorname{ad}(iD)$, its spectrum $0^{9}\oplus(\pm4i)^{3}$ and the kernel $\mathfrak u(3)$.
-- [Classification of the Bosons in the $\mathrm{SU}(4)$ Model](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), for the grid and the octet's $6+2$ read as cells.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), for $\operatorname{ad}(iD)$, its spectrum $0^{9}\oplus(\pm4i)^{3}$ and the kernel $\mathfrak u(3)$.
+- [Classification of the Bosons in the Primordial Model](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), for the grid and the octet's $6+2$ read as cells.
 - [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html), for what the corpus does and does not reach of QCD, and for the status of $N_c=3$ as imported.
 - [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html), for rank monotone downwards inside an algebra and additive across factors.

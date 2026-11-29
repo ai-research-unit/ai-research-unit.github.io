@@ -12,7 +12,7 @@ Both directions close. Every constant reaches a vertex; every vertex traces to a
 |---|---|---|
 | structures | $11$ written, $19$ admitted | the invariant ring |
 | constants | $15$ | [the coefficients](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html) |
-| vertex types | $7$ | [the Feynman rules](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html) |
+| vertex types | $7$ | [the Feynman rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html) |
 
 The sizes agree by no formula. Eleven rows give seven types because the four quartics are one type with four monomials; fifteen constants give seven types because eight Yukawa numbers are one type. Each list is derived independently, which is what makes their agreement evidence.
 
@@ -87,5 +87,5 @@ Fifteen constants, eleven structures, seven vertex types, and both directions of
 
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html)
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)
-- [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html)
+- [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html)
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html)

@@ -28,7 +28,7 @@ This rung is the second. It is reached from the third by the removal of the five
 - Companion article [*The Photon as the Unbroken Mixture*](the-photon-as-the-unbroken-mixture.html), for the unbroken $\mathrm{U}(1)_{\mathrm{em}}$.
 - Companion article [*Rank Five From Three: The Weak Factors as a Condensate Index*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), for why the factors are an index and not debris.
 - Companion article [*The Fourth Generator: The Abelian Factor on the Ladder*](the-fourth-generator-the-abelian-factor-on-the-ladder.html), for why this category carries four generators where the ladder carries three.
-- Companion article [*The Symmetry Group SU(3) of the Strong Force*](the-symmetry-group-su3-of-the-strong-force.html) and [*The Symmetry Group SU(4) of the Primordial Force*](the-symmetry-group-su4-of-the-primordial-force.html), for the rungs above.
+- Companion article [*The Symmetry Group SU(3) of the Strong Force*](the-symmetry-group-su3-of-the-strong-force.html) and [*The Symmetry Group SU(4) of the Primordial Model*](the-symmetry-group-su4-of-the-primordial-model.html), for the rungs above.
 
 ## The Four Generators
 
@@ -46,7 +46,7 @@ with $T^{1},T^{2},T^{3}$ the weak isospin generators and $Y$ the hypercharge. Th
 
 **Proposition (the rank, and why the endpoint needs five).** The rank of this rung is two, and the endpoint of the breaking needs rank five.
 
-*Proof.* $\operatorname{rank}\mathfrak{su}(2)+\operatorname{rank}\mathfrak{u}(1)=1+1=2$, and the endpoint algebra is $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}\oplus\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y$ of rank $2+1+1+1=5$. Since the rank of a subalgebra never exceeds that of the algebra and $\operatorname{rank}\mathfrak{su}(4)=3$, no chain of breakings reaches five from three; the two units of rank that this rung contributes are part of the five that cannot be produced by breaking, which is why the factors arrive as an index. Verified by the rank lemma applied to $\mathfrak{su}(4)$ and to the endpoint.
+*Proof.* $\operatorname{rank}\mathfrak{su}(2)+\operatorname{rank}\mathfrak{u}(1)=1+1=2$, and the endpoint algebra is $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}\oplus\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y$ of rank $5$ — the kernel's three, which the breaking leaves alone, plus the two the weak factors bring. Since the rank of a subalgebra never exceeds that of the algebra and $\operatorname{rank}\mathfrak{su}(4)=3$, no chain of breakings reaches five from three; the two units of rank that this rung contributes are part of the five that cannot be produced by breaking, which is why the factors arrive as an index. Verified by the rank lemma applied to $\mathfrak{su}(4)$ and to the endpoint.
 
 ## The Two Factors and the Lock
 
@@ -113,5 +113,5 @@ The three non-abelian generators are the weak isospin and the one abelian genera
 - [*The Photon as the Unbroken Mixture*](the-photon-as-the-unbroken-mixture.html), for $\mathrm{U}(1)_{\mathrm{em}}$.
 - [*Rank Five From Three*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), for the factors as an index.
 - [*Chiral Fermions in the Biquaternion Framework*](chiral-fermions-in-the-biquaternion-framework.html), for the chiral wall.
-- [*The Symmetry Group SU(3) of the Strong Force*](the-symmetry-group-su3-of-the-strong-force.html), [*The Symmetry Group SU(4) of the Primordial Force*](the-symmetry-group-su4-of-the-primordial-force.html), for the rungs above.
+- [*The Symmetry Group SU(3) of the Strong Force*](the-symmetry-group-su3-of-the-strong-force.html), [*The Symmetry Group SU(4) of the Primordial Model*](the-symmetry-group-su4-of-the-primordial-model.html), for the rungs above.
 - [*The Symmetry Group SU(1) of the Force-Free Case*](the-symmetry-group-su1-of-the-force-free-case.html), for the bottom of the ladder.

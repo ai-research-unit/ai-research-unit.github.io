@@ -14,7 +14,7 @@ exactly $1$ at tree level for the same reason both blocks are simple: no scalar 
 break that, and the bidoublet that would supply one is computed in §*The Bidoublet Extension* and excluded by the measured $\rho$.**
 
 **What this article is, and what it is not.** It is the weak half of [Classification of the
-Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), cut out so that the grid article stays
+Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), cut out so that the grid article stays
 about the grid. **It is not part of the model's connection content.** The model fixing conditions fifteen directions, all of them $\mathfrak{su}(4)$ (*The Mass Matrix of
 the Fifteen Connections*); six of the seven fields here arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate (*Rank Five From Three*) and are counted
 from there down.
@@ -318,7 +318,7 @@ what the doublet index supplies plus $B'$, counted from $M_{\mathrm{VR}}$ down.
 
 ## Further Reading
 
-- [Classification of the Bosons in the $\mathrm{SU}(4)$ Model](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html).
+- [Classification of the Bosons in the Primordial Model](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html).
 The grid, the ledger and the fates of all fifteen — the article this one is cut from.
 - [The Photon as the Unbroken Mixture: One Null Direction, Three Parents](the-photon-as-the-unbroken-mixture.html). The same null direction derived three
 ways.

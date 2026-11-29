@@ -1,4 +1,4 @@
-# __Lepton Flavour in the $\mathrm{SU}(4)$ Model: No Generator Joins the Two Copies__
+# __Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies__
 
 ## Introduction
 
@@ -57,7 +57,7 @@ $$
 
 **A flavour-changing channel needs two matrices that disagree, and this model has one.**
 
-**The Yukawa sector is one matrix $y$ on the copy index**, and after diagonalisation the mass matrix is $y_{\alpha\beta}vD_{\imath}\delta_{\imath\jmath}$ — **proportional to one matrix in the copy index and diagonal in the quartet index.** Two sectors would need two different matrices; one matrix is aligned with itself by construction, **so the mixing is the identity and the phase is absent** ([the Yukawa article](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html)).
+**The Yukawa sector is one matrix $y$ on the copy index**, and after diagonalisation the mass matrix is $y_{\alpha\beta}vD_{\imath}\delta_{\imath\jmath}$ — **proportional to one matrix in the copy index and diagonal in the quartet index.** Two sectors would need two different matrices; one matrix is aligned with itself by construction, **so the mixing is the identity and the phase is absent** ([the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)).
 
 **The prediction that follows is falsified, and that is the honest end of the argument.** $m_{\ell}=3m_{q}$ within a copy, against a measured $m_{e}/m_{d}=0.109$: **wrong by a factor $27$.** So the model's one matrix cannot be the whole story, and a second one is needed below $M_{\mathrm{VR}}$. **The corpus does not write that second matrix**, and an article that pretends otherwise is inventing a coefficient.
 
@@ -145,8 +145,8 @@ $$
 ## Further Reading
 
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The selection rule this article applies, and the $128$ entries behind it.
-- [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The one matrix, the aligned mass basis, and the factor three.
-- [The Classification of the Fermions](classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The sixteen, and the copy index that is not a generation.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The one matrix, the aligned mass basis, and the factor three.
+- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The sixteen, and the copy index that is not a generation.
 - [An Introduction to Flavour](an-introduction-to-flavour.html). Why an index the algebra cannot see is invisible to every symmetry measurement.
-- [Three Diagrams of the $\mathrm{SU}(4)$ Model](three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). The same operator, drawn, with the kaon rate and the group factor.
+- [Three Diagrams of the Primordial Model](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). The same operator, drawn, with the kaon rate and the group factor.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The sextet in full, with its quantum numbers and the bound.

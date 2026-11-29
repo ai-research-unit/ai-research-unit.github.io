@@ -23,7 +23,7 @@ $$
 
 **The two kinds of object are the two kinds of line, and nothing else appears.** This is the mechanical reason the output is a graph: the expansion produces points, and it produces pairings between points, and a set of points with pairings between them is a graph.
 
-**The factor $\frac{2\pi}{h}$ sits in the exponent and not in the vertex.** The corpus's weight is $\exp(i\theta_{\mathrm{act}})$ with $\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S$, so the general vertex carries $\frac{2\pi i}{h}$ times the monomial's coefficient. Since $\frac{2\pi}{h}=\frac{1}{\hbar}$, the corpus's exponent is the standard $S/\hbar$, and the sector articles that write $i\times$ coefficient are working in the units $\frac{h}{2\pi}=1$. This article states the general factor once and then uses those units, as the corpus's [QCD](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) and [$\mathrm{SU}(4)$](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html) rule articles do.
+**The factor $\frac{2\pi}{h}$ sits in the exponent and not in the vertex.** The corpus's weight is $\exp(i\theta_{\mathrm{act}})$ with $\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S$, so the general vertex carries $\frac{2\pi i}{h}$ times the monomial's coefficient. Since $\frac{2\pi}{h}=\frac{1}{\hbar}$, the corpus's exponent is the standard $S/\hbar$, and the sector articles that write $i\times$ coefficient are working in the units $\frac{h}{2\pi}=1$. This article states the general factor once and then uses those units, as the corpus's [QCD](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) and [$\mathrm{SU}(4)$](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html) rule articles do.
 
 ## One Monomial, One Vertex
 
@@ -60,7 +60,7 @@ and every odd moment vanishes. [The Wick Theorem in Biquaternionic Form](the-wic
 
 **The $1/n!$ and the $n!$ orderings cancel, and the leftover is the symmetry factor.** The expansion's $\frac{1}{n!}$ divides by the order of the vertices; a generic diagram is counted $n!$ times, once per ordering of its vertices, so the two cancel and the diagram's coefficient is one. A diagram with symmetries is counted fewer than $n!$ times, and the leftover is the symmetry factor: $n!$ divided by the diagram's automorphism count. The factor is a property of the graph, not of the field, and it is why the same vertex produces a factor $\frac12$ in one topology and $1$ in another.
 
-**The fermionic sign is a scalar and not an operator.** Every exchange of two fermionic fields in the pairing contributes $-1$, and the sign multiplies the diagram. [The Wick Theorem](the-wick-theorem-in-biquaternionic-form.html) records that the sign comes from the grading of the module and not from an extra convention; the corpus's [three-diagram article](three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html) draws diagrams in which it is explicit.
+**The fermionic sign is a scalar and not an operator.** Every exchange of two fermionic fields in the pairing contributes $-1$, and the sign multiplies the diagram. [The Wick Theorem](the-wick-theorem-in-biquaternionic-form.html) records that the sign comes from the grading of the module and not from an extra convention; the corpus's [three-diagram article](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html) draws diagrams in which it is explicit.
 
 ## The Count of Vertices Is the Power of the Coupling
 
@@ -89,7 +89,7 @@ and every odd moment vanishes. [The Wick Theorem in Biquaternionic Form](the-wic
 | a vertex native to $\mathbb{B}$ | nothing: the vertex is the interaction's coefficient, and the corpus's interactions are imported |
 | the Standard Model's vertex list | not the algebra: [the quantisation hub](the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html) is the ledger |
 
-**The vertex is not an algebraic object, and pretending otherwise would be the section's one overclaim.** The algebra hosts the pairing and grades the sign. The vertex is a number read from a density, and every density beyond the corpus's own scalar quartic is imported. A reader who wants the vertex list of the strong sector will find it transcribed in [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html), with the imported half marked.
+**The vertex is not an algebraic object, and pretending otherwise would be the section's one overclaim.** The algebra hosts the pairing and grades the sign. The vertex is a number read from a density, and every density beyond the corpus's own scalar quartic is imported. A reader who wants the vertex list of the strong sector will find it transcribed in [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), with the imported half marked.
 
 ## Summary
 
@@ -116,6 +116,6 @@ and every odd moment vanishes. [The Wick Theorem in Biquaternionic Form](the-wic
 - [The Wick Theorem in Biquaternionic Form](the-wick-theorem-in-biquaternionic-form.html), the pairing, the sign and the one-mode identity.
 - [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html), the quartic whose coefficient this article reads as a vertex.
 - [The Feynman Rules and the Diagram Expansion: Propagators, Vertices, Loops and Symmetry Factors](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html), the stage that reads the series this one produced.
-- [The Feynman Rules of the $\mathrm{SU}(4)$ Model: The Vertices of the Fifteen and the Sixteen](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html), the corpus's largest vertex list, transcribed.
-- [Three Diagrams of the SU(4) Model: The Kaon, the Proton Chain and a Gluon Exchange](three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html), the diagrams drawn, with the signs and the factors explicit.
+- [The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Sixteen](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), the corpus's largest vertex list, transcribed.
+- [Three Diagrams of the Primordial Model: The Kaon, the Proton Chain and a Gluon Exchange](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html), the diagrams drawn, with the signs and the factors explicit.
 - [The Quantisation Hub: The Sixteen Articles That Import the Promotion](the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html), the ledger of what the corpus transcribes.

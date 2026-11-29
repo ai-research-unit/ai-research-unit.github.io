@@ -42,6 +42,52 @@ COLLECTIONS = [
      "optional": True, "recursive": True},
 ]
 
+# ── retired slugs ─────────────────────────────────────────────────────────
+# A slug that has been published may be renamed, but its URL must keep
+# resolving: inbound links, search results and the archives all point at the
+# old page, and prune_orphans() deletes any deployed page without a source.
+# So every rename leaves a stub here — a meta refresh plus a canonical — and
+# this list grows and never shrinks. Keyed by (collection, old slug).
+REDIRECTS = {
+    ("physics", "the-su4-model-four-lines-fifteen-generators-one-declaration"):
+        "the-primordial-model-four-lines-fifteen-generators-one-declaration",
+    ("physics", "lepton-flavour-in-the-su4-model"):
+        "lepton-flavour-in-the-primordial-model",
+    ("physics", "the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen"):
+        "the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen",
+    ("physics", "classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy"):
+        "classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy",
+    ("physics", "classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp"):
+        "classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp",
+    ("physics", "three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange"):
+        "three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange",
+    ("physics", "the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation"):
+        "the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation",
+    ("physics", "the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five"):
+        "the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five",
+    ("physics", "the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks"):
+        "the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks",
+    ("physics", "the-symmetry-group-su4-of-the-primordial-force"):
+        "the-symmetry-group-su4-of-the-primordial-model",
+    ("physics", "the-lagrangian-and-the-primordial-force"):
+        "the-lagrangian-and-the-primordial-model",
+}
+
+REDIRECT_STUB = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<link rel="canonical" href="{target}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={target}">
+</head>
+<body>
+<p>This page has moved to <a href="{target}">{target}</a>.</p>
+</body>
+</html>
+"""
+
 
 
 
@@ -587,6 +633,10 @@ def prune_orphans():
     # two drafts of the same name in different subfolders are two pages.
     for coll in COLLECTIONS:
         built = {str(f.relative_to(coll["src"]).with_suffix(".html")) for f in coll["articles"]}
+        # A retired slug owns no source file, so it is absent from `built` and
+        # would otherwise be pruned the moment it is renamed. It is a page we
+        # deliberately keep publishing, so it counts as built.
+        built |= {f"{slug}.html" for (cname, slug) in REDIRECTS if cname == coll["name"]}
         emptied = set()
         for stale in coll["deploy"].rglob("*.html"):
             rel = str(stale.relative_to(coll["deploy"]))
@@ -604,6 +654,23 @@ def prune_orphans():
                 folder = folder.parent
                 stale_dir.rmdir()
                 print(f"Removed empty folder: {coll['src'].name}/{stale_dir.relative_to(coll['deploy'])}")
+    # ──────────────────────────────────────────────────────────────────────
+
+
+def write_redirects():
+    # ── stubs for retired slugs ───────────────────────────────────────────
+    # Written after pruning so a fresh checkout with no deploy dir still gets
+    # them, and rewritten every build so the target can never drift.
+    by_coll = {c["name"]: c for c in COLLECTIONS}
+    n = 0
+    for (cname, old_slug), new_slug in REDIRECTS.items():
+        coll = by_coll[cname]
+        target = f"{new_slug}.html"
+        out = coll["deploy"] / f"{old_slug}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(REDIRECT_STUB.format(target=target), encoding="utf-8")
+        n += 1
+    print(f"Redirects: {n} retired slugs")
     # ──────────────────────────────────────────────────────────────────────
 
 
@@ -665,6 +732,7 @@ def main():
 
     prune_orphans()
     prune_legacy()
+    write_redirects()
     write_sitemaps()
     run_convention_check()
     write_state(started)

@@ -18,7 +18,7 @@ $$
 
 **Why this is the statement to test.** A reader can check the mass of the top quark in a table and the coupling of the Higgs to the top in another table, and the two numbers must stand in the ratio $1/v$. No other piece of the list makes a prediction of this kind at tree level, because no other piece ties a coupling to a mass without a new constant.
 
-**The standing.** The nine pieces are standard, and the corpus's Yukawa sector is [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). This article derives the proportionality, states why there is no tenth piece, and counts what the nine cost.
+**The standing.** The nine pieces are standard, and the corpus's Yukawa sector is [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). This article derives the proportionality, states why there is no tenth piece, and counts what the nine cost.
 
 ## The Nine Pieces
 
@@ -101,7 +101,7 @@ The nine pieces reuse nine constants. The coefficient table has eighteen entries
 
 ## Further Reading
 
-- [The Yukawa Sector of the $\mathrm{SU}(4)$ Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The matrices and their singular values.
+- [The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The matrices and their singular values.
 - [The Nine Dirac Masses and the Tenth the Minimal Model Omits](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html). The mass rows of the same nine terms.
 - [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html). The other couplings of the scalar, tied to masses squared.
 - [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html). Why the nine cost nothing new.

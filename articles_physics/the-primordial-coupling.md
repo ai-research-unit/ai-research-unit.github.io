@@ -24,7 +24,7 @@ and then uses the value to turn the $K_L\to\mu e$ rate into a mass bound. **Noth
 
 ## Conventions
 
-**The group and the coupling.** $g_4$ multiplies every one of the fifteen generators in the single covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_{a}$, with $t_{a}$ Hermitian and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ fixed as in *The Lagrangian and the Primordial Force*. **The $i$ in the derivative and the Hermiticity are one convention**: the printed arrays $G_{a}$ of the boson block are anti-Hermitian, and $t_{a}=iG_{a}/\sqrt{2\operatorname{tr}(G_{a}^{\dagger}G_{a})}$ is what makes the kinetic term canonical, and §*The Normalisation* of the parent article is where the passage is made. **The normalisation matters here and only here**: it is what makes the coefficient below a number rather than a rescaling.
+**The group and the coupling.** $g_4$ multiplies every one of the fifteen generators in the single covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_{a}$, with $t_{a}$ Hermitian and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ fixed as in *The Lagrangian and the Primordial Model*. **The $i$ in the derivative and the Hermiticity are one convention**: the printed arrays $G_{a}$ of the boson block are anti-Hermitian, and $t_{a}=iG_{a}/\sqrt{2\operatorname{tr}(G_{a}^{\dagger}G_{a})}$ is what makes the kinetic term canonical, and §*The Normalisation* of the parent article is where the passage is made. **The normalisation matters here and only here**: it is what makes the coefficient below a number rather than a rescaling.
 
 **The expansion parameter.** $\alpha_4=g_4^{2}/4\pi$, so that $\alpha_4=\alpha_s$ at the matching scale and the two symbols carry one number there.
 
@@ -238,8 +238,8 @@ The model has one connection coupling and this article computes what it does abo
 ## Further Reading
 
 - [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). The boundary condition, the $\tfrac38$ arithmetic, and the $K_L\to\mu e$ bound that fixes $M_X$.
-- [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The content whose Dynkin indices the coefficient counts.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The action the coupling multiplies, and the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ this article assumes.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The content whose Dynkin indices the coefficient counts.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The action the coupling multiplies, and the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ this article assumes.
 - [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The same line for $\mathrm{SU}(3)$, whose coefficient $11-\tfrac23N_f$ this article's $b_0=\tfrac{26}{3}$ is set beside, and the QED Landau pole this article's pole is compared to.
 - [No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The mechanism, which cites this article for the number.
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). The census that fixes the scalar content the coefficient counts, and the article that establishes the multiplet is one Hermitian matrix and not a complex one.

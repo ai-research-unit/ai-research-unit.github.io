@@ -29,7 +29,7 @@ $$
 
 **What the article does not establish.** No dynamics and no decay rate. The proton's stability is treated in [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html), and the sphaleron statement in [Three Gaps in the Standard Model: Dark Matter, Baryogenesis and the Sphaleron](three-gaps-in-the-standard-model.html).
 
-**Where the masses are.** [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html) lists the bosons. This article is the same list read as charges.
+**Where the masses are.** [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html) lists the bosons. This article is the same list read as charges.
 
 ## The Criterion
 
@@ -114,7 +114,7 @@ $$
 
 **6.3 The warning.** An accidental charge has no reason to survive a change of content, and a model that relies on one is relying on the absence of a term rather than on a symmetry. **The proton's stability rests on one of these**, on $B$ below $M_{\mathrm{VR}}$, and §*$B$ and $L$ Separately* says why the resting is nevertheless firm: the forbidden vertex is forbidden by $B-L$, and $B-L$ is a direction of the symmetry group above the scale that would supply a diquark.
 
-**6.4 The flavour charges.** The generation numbers are accidental in the same sense, and their violation is the Yukawa sector's business: [The Yukawa Sector of the $\mathrm{SU}(4)$ Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html).
+**6.4 The flavour charges.** The generation numbers are accidental in the same sense, and their violation is the Yukawa sector's business: [The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html).
 
 ## The Anomalous Combination
 
@@ -174,7 +174,7 @@ $$
 
 ## Further Reading
 
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The same criterion read as a mass spectrum.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The same criterion read as a mass spectrum.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The $B-L$ of the leptoquarks and the absent diquark channel.
 - [Charge Quantisation from the Fourth Line: One Trace, One Third](charge-quantisation-from-the-fourth-line-one-trace-one-third.html). Where the charge lattice comes from.
 - [Three Gaps in the Standard Model: Dark Matter, Baryogenesis and the Sphaleron](three-gaps-in-the-standard-model.html). The anomalous combination and its consequences.

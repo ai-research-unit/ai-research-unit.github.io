@@ -1,4 +1,4 @@
-# __The Force Content of the $\mathrm{SU}(4)$ Model: One Connection, a Nine-Dimensional Kernel, and Rank Five__
+# __The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five__
 
 ## Introduction
 
@@ -70,7 +70,7 @@ and the six moved directions are the leptoquark sextet, $\mathbf3_{+4/3}\oplus\b
 
 **Three objections, and their answers.** The first is that QCD has its own angle. It has one, and the model does not supply it: $\theta_4$ is the topological angle of the fifteen, free in the Lagrangian and redundant above $M_{\mathrm{VR}}$ because the sixteen are massless and one chiral rotation removes it, and it is not the strong-$CP$ parameter $\bar\theta$ below the restructuring. So the model inherits the strong-$CP$ problem rather than solving it, and it does not explain the size of QCD's angle. The second is that confinement is a new phenomenon. It is a regime of the same coupling at long distance, not a second interaction, and the model has no confining phase above $M_{\mathrm{VR}}$ at all. The third is that $\Lambda_{\mathrm{QCD}}$ is a new scale. It is dimensional transmutation of the one coupling, and a scale is not an interaction.
 
-**One correction to the phrasing that *degenerates into the strong force* invites.** What survives is the strong group *and* one abelian factor, $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$. The degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$. The extra direction is the sum of the three frame diagonals, $iD=T_x+T_y+T_z$, and it is why the rank does not move: $3\to2+1=3$.
+**One correction to the phrasing that *degenerates into the strong force* invites.** What survives is the strong group *and* one abelian factor, $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$. The degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$. The extra direction is the sum of the three frame diagonals, $iD=T_x+T_y+T_z$, and it is why the rank does not move: $3\to3$.
 
 **The sentence to keep.** The strong force is the primordial force read through a vacuum that fixes nine of the fifteen directions. It is the same object in a lower phase, and calling that a degeneration is right if the word means exactly that.
 
@@ -88,7 +88,7 @@ and the six moved directions are the leptoquark sextet, $\mathbf3_{+4/3}\oplus\b
 
 | subgroup | structure | rank | what it buys |
 | --- | --- | --- | --- |
-| $\mathrm{U}(3)$ | $\mathrm{SU}(3)\times\mathrm{U}(1)$ | $2+1=3$ | the block and one abelian factor |
+| $\mathrm{U}(3)$ | one algebra, kernel of $\operatorname{ad}(iD)$ | $3$ | the kernel at the restructuring |
 | $\mathrm{S}(\mathrm{U}(2)\times\mathrm{U}(2))$ | $\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{U}(1)$ | $1+1+1=3$ | weak-times-weak and one abelian factor |
 
 The block needs two ranks and the weak pair needs two, and four exceeds three. **Two ways to spend three, not two halves of five.** The two rows cannot both be exact, because their brackets generate all fifteen and $\mathfrak{su}(4)$ is simple: a vacuum annihilated by both would break nothing.
@@ -278,7 +278,7 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 
 **The model writes one connection.** Fifteen generators, one bracket, one $g_4$ in the representative, fermion and scalar kinetic terms. The display is a transcription onto the algebra; the compact group of $\mathbb{B}$ is $\mathrm{U}(2)$, and the claim is about the model.
 
-**The strong group is the kernel and not a second connection.** $iD=\operatorname{diag}(-3i,i,i,i)$ gives $\operatorname{ad}(iD)$ the spectrum $0^{9}\oplus(\pm4i)^{3}$, so nine of the fifteen are fixed and six are moved. The kernel is $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, the strong group is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, and the coupling at the matching is the primordial one. The correct sentence is that the primordial force degenerates into the strong group *and* one abelian factor; the rank does not move, $3\to2+1=3$.
+**The strong group is the kernel and not a second connection.** $iD=\operatorname{diag}(-3i,i,i,i)$ gives $\operatorname{ad}(iD)$ the spectrum $0^{9}\oplus(\pm4i)^{3}$, so nine of the fifteen are fixed and six are moved. The kernel is $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, the strong group is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, and the coupling at the matching is the primordial one. The correct sentence is that the primordial force degenerates into $\mathfrak{u}(3)$; the rank does not move, $3\to3$.
 
 **The weak pair cannot be debris.** The rank lemma forbids rank five inside rank three, and the endpoint needs five. The two maximal-rank readings each spend exactly three, and the strong group plus weak needs four. The charge theorem forbids the sextet from reaching $Q=\pm1$: every member is at $\pm\tfrac23$, and the pair channel is neutral plus octet.
 
@@ -307,9 +307,9 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 
 ## Further Reading
 
-- [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The carrier, the declaration and the content.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The display, its variation, and the statement that it is a transcription.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The adjoint spectrum, the kernel and the sextet.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The carrier, the declaration and the content.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The display, its variation, and the statement that it is a transcription.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The adjoint spectrum, the kernel and the sextet.
 - [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The three words *survives*, *breaks* and *arrives*.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The rank lemma and the doublet index.
 - [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). Why the sextet cannot become the weak pair.

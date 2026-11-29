@@ -24,7 +24,7 @@ and the free layer is its bottom rung. A force, in this series, is a *gauged gen
 
 The rest of the article does four things. It says what the category's group indexes (§*What a Force Group Indexes*). It exhibits the ladder and locates the free layer on it with exact generator counts (§*The Ladder and the Bottom Rung*). It separates the rung from the arena, which is the correction the neighbour's consistency requires (§*Why the Norm's Unit Group Is Not the Rung*). And it states what the trivial rung still asserts, so that "trivial" is not read as "nothing" (§*What the Trivial Rung Still Asserts*).
 
-- Companion article [*The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration*](the-su4-model-four-lines-fifteen-generators-one-declaration.html), for the top rung and its count.
+- Companion article [*The Primordial Model: Four Lines, Fifteen Generators, One Declaration*](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the top rung and its count.
 - Companion article [*Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated*](quantum-chromodynamics-as-the-residual-of-su4.html), for the strong rung as a stabiliser of the rung above it.
 - Companion article [*Rank Five From Three: The Weak Factors as a Condensate Index*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) and [*The Photon as the Unbroken Mixture*](the-photon-as-the-unbroken-mixture.html), for the intermediate rungs.
 - Companion article [*The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*](the-compact-sector-of-the-biquaternions-is-u2.html), for the arena's compact group and the ceiling that keeps the upper rungs outside the algebra.
@@ -59,7 +59,7 @@ This is the definition the neighbouring categories use, and it is the only one t
 
 | Rung | Category | Group | Generators | $\dim=n^{2}-1$ |
 |---|---|---|---|---|
-| 4 | [primordial force](the-symmetry-group-su4-of-the-primordial-force.html) | $\mathrm{SU}(4)$ | $15$ | $16-1$ |
+| 4 | [primordial force](the-symmetry-group-su4-of-the-primordial-model.html) | $\mathrm{SU}(4)$ | $15$ | $16-1$ |
 | 3 | [strong force](the-symmetry-group-su3-of-the-strong-force.html) | $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$ | $8$ | $9-1$ |
 | 2 | [weak factors](the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html) | $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ (the simple rung, three, plus one abelian) | $3+1$ | $4$ |
 | 1 | Force-Free | $\mathrm{SU}(1)=\{e\}$ | $0$ | $1-1$ |
@@ -141,10 +141,10 @@ The ladder is nested, $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\
 
 ## Further Reading
 
-- [*The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration*](the-su4-model-four-lines-fifteen-generators-one-declaration.html), for the top rung.
+- [*The Primordial Model: Four Lines, Fifteen Generators, One Declaration*](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the top rung.
 - [*Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$*](quantum-chromodynamics-as-the-residual-of-su4.html), for the strong rung as a stabiliser.
 - [*Rank Five From Three*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) and [*The Photon as the Unbroken Mixture*](the-photon-as-the-unbroken-mixture.html), for the intermediate rungs.
-- [*The Restructuring of the Primordial Force*](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html), for the descent between rungs.
+- [*The Restructuring of the Primordial Model*](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), for the descent between rungs.
 - [*The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*](the-compact-sector-of-the-biquaternions-is-u2.html), for the arena's compact group and the ceiling on the upper rungs.
 - [*The Lorentz Group as Biquaternion Norm Automorphisms*](the-lorentz-group-as-biquaternion-norm-automorphisms.html), for the arena's kinematic group.
 - [*The Minimal Coupling in Biquaternionic Form*](the-minimal-coupling-in-biquaternionic-form.html), for the coupling whose vanishing defines this category.

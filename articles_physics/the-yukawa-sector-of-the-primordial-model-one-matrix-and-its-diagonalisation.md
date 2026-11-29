@@ -1,4 +1,4 @@
-# __The Yukawa Sector of the $\mathrm{SU}(4)$ Model: One Matrix and Its Diagonalisation__
+# __The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation__
 
 ## Introduction
 
@@ -165,9 +165,9 @@ $$
 
 ## Further Reading
 
-- [The $\mathrm{SU}(4)$ Model](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The content, the condensate, and the ledger this sector sits in.
-- [The Classification of the Fermions](classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp.html). Why the model is closed under $C$ and $CP$, and where the copy index sits.
+- [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The content, the condensate, and the ledger this sector sits in.
+- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). Why the model is closed under $C$ and $CP$, and where the copy index sits.
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The proof that no vertex carries the copy index, which is the reason no phase survives.
-- [The Feynman Rules](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The Lagrangian this sector is one line of.
+- [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The Lagrangian this sector is one line of.
 - [An Introduction to Flavour](an-introduction-to-flavour.html). What a generation index would have to supply, and why this model has none.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The same condensate, read on the connection side.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The same condensate, read on the connection side.

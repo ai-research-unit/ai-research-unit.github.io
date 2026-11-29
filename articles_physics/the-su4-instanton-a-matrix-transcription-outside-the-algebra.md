@@ -41,7 +41,7 @@ $$
 \frac{g_4^{2}}{32\pi^{2}}\int F_{a,\imath\jmath}\tilde F_{a,\imath\jmath}\in\mathbb{Z}
 $$
 
-with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ in the first form — **the normalisation the whole block uses**, on the Hermitian $t_{a}$ and not on the printed anti-Hermitian $G_{a}$ whose norms are $2$ and $12$, as [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html) fixes it. **Two conventions and one integer**: one BPST instanton gives $\int F_{a}\tilde F_{a}=32\pi^{2}/g_4^{2}$, so the sum-over-generators form integrates to $g_4^{2}/(32\pi^{2})\times32\pi^{2}/g_4^{2}=1$ and the trace form to $g_4^{2}/(16\pi^{2})\times\tfrac12\times32\pi^{2}/g_4^{2}=1$. **The factor of two between the two displays is the trace's, not the group's.** Dropping the $g_4^{2}$ while keeping the trace is the error that turns the integer $1$ into $1/g_4^{2}$.
+with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ in the first form — **the normalisation the whole block uses**, on the Hermitian $t_{a}$ and not on the printed anti-Hermitian $G_{a}$ whose norms are $2$ and $12$, as [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) fixes it. **Two conventions and one integer**: one BPST instanton gives $\int F_{a}\tilde F_{a}=32\pi^{2}/g_4^{2}$, so the sum-over-generators form integrates to $g_4^{2}/(32\pi^{2})\times32\pi^{2}/g_4^{2}=1$ and the trace form to $g_4^{2}/(16\pi^{2})\times\tfrac12\times32\pi^{2}/g_4^{2}=1$. **The factor of two between the two displays is the trace's, not the group's.** Dropping the $g_4^{2}$ while keeping the trace is the error that turns the integer $1$ into $1/g_4^{2}$.
 
 **The coefficient $\theta_4$ is free and the group does not fix it.** A total derivative does not affect the equations of motion, but it does affect the action of a configuration with nonzero winding, **so $\theta_4$ weights every winding sector and no argument in the group selects its value.** The $2\pi$ periodicity follows from the integrality above: a sector of winding $n$ carries the weight $e^{i\theta_4 n}$, and shifting $\theta_4$ by $2\pi$ multiplies it by $e^{2\pi i n}=1$, **for every integer $n$ at once — which is what makes the shift a symmetry of the whole sum and not of one term.**
 
@@ -125,7 +125,7 @@ $$
 
 **Two anomalies are usually run together here, and only the second one concerns this term.**
 
-- *The anomaly.* The triangle of three fixing condition currents vanishes for this content, because $\mathbf4$ and $\bar{\mathbf4}$ contribute oppositely and appear in equal number: $2A(\mathbf4)+2A(\bar{\mathbf4})=0$. **That is what makes the theory consistent**, and it is what *The $\mathrm{SU}(4)$ Model* proves by counting.
+- *The anomaly.* The triangle of three fixing condition currents vanishes for this content, because $\mathbf4$ and $\bar{\mathbf4}$ contribute oppositely and appear in equal number: $2A(\mathbf4)+2A(\bar{\mathbf4})=0$. **That is what makes the theory consistent**, and it is what *The Primordial Model* proves by counting.
 - *The axial anomaly.* The divergence of the axial current is proportional to $(g_4^{2}/16\pi^{2})\operatorname{tr}(F\tilde F)\sum_{f}2T(R_{f})$, **and every term in that sum is positive.** The two chiralities of a Dirac field add here instead of cancelling, so the coefficient is eight times a single fundamental Dirac field's, and it is not zero.
 
 **So a chiral rotation does shift $\theta_4$, and above $M_{\mathrm{VR}}$ the shift costs nothing.** The sixteen are massless there: no Yukawa, because $\langle\Xi\rangle=0$, and no mass term, because the model sets $m=0$. A rotation that multiplies the $\mathbf4$ by $e^{i\alpha}$ and the $\bar{\mathbf4}$ by $e^{-i\alpha}$ then changes nothing in the Lagrangian except $\theta_4\to\theta_4+c\alpha$ with $c\ne0$, and $\alpha$ can be chosen to carry $\theta_4$ to zero. **Above $M_{\mathrm{VR}}$, then, $\theta_4$ is a coefficient of the Lagrangian and not a parameter of the phase.** The invariant is $\bar\theta_4=\theta_4+\arg\det m$, and setting $m=0$ fixes $\bar\theta_4$ at zero.
@@ -175,7 +175,7 @@ $$
 
 ## Further Reading
 
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The term $\theta_4$ multiplies, and the trace-versus-pairing argument this article inherits.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The term $\theta_4$ multiplies, and the trace-versus-pairing argument this article inherits.
 - [The Primordial Coupling](the-primordial-coupling.html). The $\alpha_4$ from which the action is computed.
 - [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). The masslessness that makes $\theta_4$ removable, and the $m=0$ the removability is a statement about.
 - [The Axion and the Peccei–Quinn Mechanism](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html). The parameter $\theta_4$ is not.

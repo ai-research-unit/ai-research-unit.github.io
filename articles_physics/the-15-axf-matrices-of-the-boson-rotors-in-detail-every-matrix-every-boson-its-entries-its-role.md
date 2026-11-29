@@ -62,7 +62,7 @@ $$
 | $T^{c}_{3}$ | $d_{2}$ | two opposite phases | $t$, $z$ | $0$ | strong phase, red against green |
 | $T^{c}_{8}$ | $d_{3}$ | two opposite phases | $t$, $x$ | $0$ | strong phase, green against blue |
 
-**The fifth column is zero on every row, and that is the phase and not an omission.** Above $M_{\mathrm{VR}}$ there is no vacuum, so the spectrum of a rotor cannot depend on which array it is: **the fifteen are degenerate, and the column becomes informative only below $M_{\mathrm{VR}}$, where six rows take $32v^{2}$ and nine take $0$** — [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s computation.
+**The fifth column is zero on every row, and that is the phase and not an omission.** Above $M_{\mathrm{VR}}$ there is no vacuum, so the spectrum of a rotor cannot depend on which array it is: **the fifteen are degenerate, and the column becomes informative only below $M_{\mathrm{VR}}$, where six rows take $32v^{2}$ and nine take $0$** — [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s computation.
 
 **Fixed lines: fourteen rotors fix exactly two lines, and one fixes none.** The corner is the only rotor of the fifteen that touches all four lines, **and that is why it is the only one that can be central**: a rotor with a fixed line cannot be a multiple of the identity.
 
@@ -486,6 +486,6 @@ Sixteen recomputations, with the quartet ordered $(t,x,y,z)$ and $\theta$ one re
 - [Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html). Where the fifteen come from, in three steps.
 - [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html). Which space each rotor turns, and the proofs that none of them is a boost.
 - [The Commutation Table of the Fifteen Generators](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html). Every bracket quoted in the sections above, with its five rules.
-- [Classification of the Bosons in the $\mathrm{SU}(4)$ Model](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). The grid that names the cells, and the ledger the rows above are written in.
+- [Classification of the Bosons in the Primordial Model](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). The grid that names the cells, and the ledger the rows above are written in.
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html). The corner's relative phase, which the first section's display reproduces.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The mass form, the nine zeros, and the vacuum that decides which rotors are symmetries.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The mass form, the nine zeros, and the vacuum that decides which rotors are symmetries.

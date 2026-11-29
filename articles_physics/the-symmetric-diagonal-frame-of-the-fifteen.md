@@ -339,7 +339,7 @@ The cost of the choice is one rotation: the frame's three directions are not ort
 - `the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.md`
 - `the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.md`
 - `the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.md`
-- `the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.md`
+- `the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.md`
 - `charge-quantisation-from-the-fourth-line-one-trace-one-third.md`
-- `the-lagrangian-and-the-primordial-force.md`
-- `classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.md`
+- `the-lagrangian-and-the-primordial-model.md`
+- `classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.md`

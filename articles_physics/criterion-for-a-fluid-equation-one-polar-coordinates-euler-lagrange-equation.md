@@ -393,4 +393,4 @@ The primordial rung is the strong case because it is the same decomposition at $
 - [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html). The closure test's one failure.
 - [The Fluid–Wave Correspondence: Which Constant Each Field Carries](the-fluid-wave-correspondence-which-constant-each-field-carries.html) and [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html). Why the arrow back is the hard one.
 - [The SU(4) Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html). The strong case.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The action the strong case varies.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The action the strong case varies.

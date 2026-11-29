@@ -448,7 +448,7 @@ $$
 ## Further Reading
 
 
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The display these four steps support, and the article whose assumptions are discharged here.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The display these four steps support, and the article whose assumptions are discharged here.
 
 - [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html). The $\mathrm{SU}(2)$ action written in the algebra, against which the transcription of §*The Ceiling* is measured.
 
@@ -458,5 +458,5 @@ $$
 
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). Where the topological density, and the bundle it needs, are the subject.
 
-- [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The vertices read off the normalisation fixed in §*The Trace*.
+- [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The vertices read off the normalisation fixed in §*The Trace*.
 

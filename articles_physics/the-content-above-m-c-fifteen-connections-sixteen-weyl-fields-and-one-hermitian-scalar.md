@@ -24,7 +24,7 @@ $$
 
 **The connection is one field and not fifteen forces.** A local symmetry has one coupling per simple factor; $\mathrm{SU}(4)$ has one factor, so **one $g_{4}$ multiplies all fifteen.** The fifteen directions differ by what they act on and not by what they cost.
 
-**Masslessness is forced here, unlike the fermions.** The term $m^{2}\operatorname{tr}A_{\imath}A^{\imath}$ is a Lorentz scalar of dimension two, **and it is not invariant under the local transformation**: with $A_{\imath}\to UA_{\imath}U^{\dagger}+(i/g_{4})U\partial_{\imath}U^{\dagger}$ the shift contributes a piece linear in $A$ that no quadratic term can cancel. **So the vector mass is forbidden by local invariance and not declined by the author**, and [the force content](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) draws the consequence: the fifteen stay massless until a condensate supplies a direction and the gauge is fixed.
+**Masslessness is forced here, unlike the fermions.** The term $m^{2}\operatorname{tr}A_{\imath}A^{\imath}$ is a Lorentz scalar of dimension two, **and it is not invariant under the local transformation**: with $A_{\imath}\to UA_{\imath}U^{\dagger}+(i/g_{4})U\partial_{\imath}U^{\dagger}$ the shift contributes a piece linear in $A$ that no quadratic term can cancel. **So the vector mass is forbidden by local invariance and not declined by the author**, and [the force content](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) draws the consequence: the fifteen stay massless until a condensate supplies a direction and the gauge is fixed.
 
 **Two degrees of freedom each.** A massless vector in four dimensions carries two polarisations, so the connection contributes $15\times2=30$.
 
@@ -80,7 +80,7 @@ $$
 | scalar mass | **permitted**, two of them | $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ |
 | gravity | **absent** | no slot in the connection |
 
-**The vector mass's prohibition is a theorem and the fermion mass's absence is a choice.** A reader who treats them alike will think the model forbids $\bar\xi\xi$; **it does not, and [the Yukawa sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html) says what that costs.** The corpus omits the bare mass because the ledger carries one source of fermion mass and not two.
+**The vector mass's prohibition is a theorem and the fermion mass's absence is a choice.** A reader who treats them alike will think the model forbids $\bar\xi\xi$; **it does not, and [the Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) says what that costs.** The corpus omits the bare mass because the ledger carries one source of fermion mass and not two.
 
 **The scalar's two masses are the only dimensionful constants in the phase.** Combined with $g_{4}$ they give one scale and one ratio, and **no vacuum expectation value appears** — $v$ is what the restructuring creates, and above $M_{\mathrm{VR}}$ the potential's minimum is the symmetric point $\Xi=0$.
 
@@ -134,6 +134,6 @@ $$
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The nineteen structures this content admits.
 - [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why they are massless and what the choice costs.
 - [The Scalars, Two Indices and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). The index structure of the matrix.
-- [The Force Content of the $\mathrm{SU}(4)$ Model](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). What one connection means.
+- [The Force Content of the Primordial Model](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). What one connection means.
 - [The Canonical Basis Above $M_{\mathrm{VR}}$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The trace mode and the basis.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The fifteen constants the content carries.

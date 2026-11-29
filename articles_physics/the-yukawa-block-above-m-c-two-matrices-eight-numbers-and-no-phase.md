@@ -77,7 +77,7 @@ $$
 m_{\ell}=3m_{q}\quad\text{at equal singular value},
 $$
 
-**a factor of three from the lepton line against the spatial lines.** That ratio is the sector's whole quantitative content, **and [the Yukawa sector's article](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html) shows it to be wrong by a factor of twenty-seven against the electron and the down quark.**
+**a factor of three from the lepton line against the spatial lines.** That ratio is the sector's whole quantitative content, **and [the Yukawa sector's article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) shows it to be wrong by a factor of twenty-seven against the electron and the down quark.**
 
 **So the sector is falsified and says so.** That is not a defect of the counting; **it is the counting's consequence**, and the model's honesty about it is the reason the census is worth writing.
 
@@ -120,7 +120,7 @@ $$
 
 ## Further Reading
 
-- [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The $8-6=2$ derivation and the falsification.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The $8-6=2$ derivation and the falsification.
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). Rows $10$ and $11$ and the tie.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The eight numbers in the ledger.
 - [The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$](the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.html). Why $\alpha$ is inert.

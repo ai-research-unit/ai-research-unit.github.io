@@ -88,5 +88,5 @@ The count does not close everything and does not claim to. **Lower-dimension ter
 - [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) — the filter that runs on the counted list.
 - [One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html) — the exclusion that is invariance and not dimension.
 - [What Invariance Cannot Decide: Declared Coefficients, Signs and Normalisations](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html) — the residue the count leaves.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html) — the potential with cubics, and $\theta_4$ as a free parameter.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) — the potential with cubics, and $\theta_4$ as a free parameter.
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) — "the square shown to be the only dimension-four invariant".

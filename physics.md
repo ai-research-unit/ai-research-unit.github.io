@@ -486,7 +486,7 @@
      the strong sector, where the procedure is instantiated; the classical chain does not depend on any of them, and the
      dependency runs the other way. The $\mathrm{SU}(4)$ instance of the same machinery — the trace, the curvature and the
      ghosts — is stated once in *The Machinery Under the Primordial Action*,
-     in the category *Biquaternion Universe Primordial Force*, and is not repeated here. -->
+     in the category *Biquaternion Universe Primordial Model*, and is not repeated here. -->
 
 ### What May Be an Integrand
 
@@ -1364,7 +1364,7 @@
 <a href="articles_physics/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation.html">The Thermodynamics of a Quantum Fluid: Status of the Derivation</a>
 <!-- the ledger; framework content against the four transcription articles — the moving-frame partition function, the curved-spacetime KMS, the Tolman temperature and the causal dissipative fluid — which carry their source's argument and not this section's; the two modular-Hamiltonian articles, now one geometric and one gravitational, still unmerged; the questions the section leaves open, and why it stops where it does. -->
 
-## Biquaternion Universe Primordial Force
+## Biquaternion Universe Primordial Model
 
 <!-- **This block is the model above VR and above VR only.** $M_{\mathrm{VR}}$ is the energy of
      *Biquaternion Universe Vacuum Restructuring (VR)*, one category below: above it the gauge group is
@@ -1397,23 +1397,23 @@
      group, the four lines, the fifteen generators and their tables, the rotors, the sixteen Weyl
      fields, the scalar's two indices and the potential's one minimum. The worked articles — the
      Lagrangian, the variation, the rules, the one-loop and the fluid — sit in *Biquaternion Universe
-     Primordial Force Relativistic Quantum Theory*, below, because each of them reads that effective
+     Primordial Model Relativistic Quantum Theory*, below, because each of them reads that effective
      Lagrangian whole rather than in a limit, the effective Lagrangian being what
-     *Biquaternion Universe Primordial Force Effective Field Theory (PFEFT)* assembles and counts. **Nothing is lost by the split and no entry is rewritten**: an article keeps its
+     *Biquaternion Universe Primordial Model Effective Field Theory (PMEFT)* assembles and counts. **Nothing is lost by the split and no entry is rewritten**: an article keeps its
      address and its comment, and only its category changes. -->
 
 ### Generalities
 
-<a href="articles_physics/the-symmetry-group-su4-of-the-primordial-force.html">The Symmetry Group SU(4) of the Primordial Force</a>
+<a href="articles_physics/the-symmetry-group-su4-of-the-primordial-model.html">The Symmetry Group SU(4) of the Primordial Model</a>
 <!-- which group the category carries, answered as $\mathrm{SU}(4)$ of dimension fifteen and rank three; the count as twelve line-mixing directions plus three traceless diagonals, which is four diagonal cells minus the trace, so that $16=1+15$ replaces the older and wrong $24=16+4+4$; one group, one grid, one copy, with no second factor and no abelian direction of its own; the two layers of the claim, since no generator is an element of $\mathbb{B}$ and every generator is an endomorphism of a formal copy of the carrier, so that the group has an address and the algebra is not entered; the four lines $(t,x,y,z)$ as coordinates on the table and not charges, and the one thing the algebra cannot say, which is which line is the lepton; the unbroken phase above $M_{\mathrm{VR}}$ with all fifteen massless and the nine-and-six split below it; the rung below as a stabiliser, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, the descent removing the seven directions that move the line; and the rank obstruction, since $\operatorname{rank}\mathfrak{su}(4)=3$ cannot reach the endpoint's five, so the weak factors arrive as an index and not as debris; with the boundary, the lepton declaration, the chirality wall, the instanton outside the algebra, and no value. -->
 
 #### The group and its lines
 
-<a href="articles_physics/the-su4-model-four-lines-fifteen-generators-one-declaration.html">The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three</a>
+<a href="articles_physics/the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three</a>
 <!-- one compact group and nothing beside it: the quartet $(t,x,y,z)$ as four lines of one multiplet, the lepton line a declaration and no strong group made local above $M_{\mathrm{VR}}$, one generator or none per cell, fifteen generators with no weak pair, nine massless and six heavy, and one covariant derivative with one coupling; the fermion content $2\cdot4\oplus2\cdot\bar4$ vector-like and closed under $C$, the anomaly cancelled by counting, the scalar content deferred to the restructuring, where the quartet, its doublet and the nine eaten directions are counted; the restructuring to the weak pair as an index, marked downstream. -->
 
 <a href="articles_physics/the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html">The Three Lines in $\mathrm{SU}(4)$: A Coordinate Label on the Fifteen, Not a Charge</a>
-<!-- what a line letter means above $M_{\mathrm{VR}}$, printed flat before it is argued: the four lines $(\ell,r,g,b)$ as the carrier basis, with $x,y,z\to r,g,b$ a change of letter and $t\to\ell$ declaration (A); the fifteen labels with no broken-phase word among them, twelve ordered pairs $E_{ij}=i\bar j$ because columns are sources and rows are targets, and three diagonal directions because $\sum_i i\bar i=\mathbb 1$ is not a generator, so the diagonal is $4-1$; why the label is not a charge, twice — it rotates in the adjoint under a local transformation and the only basis-independent numbers are Casimirs, and above $M_{\mathrm{VR}}$ the adjoint mass matrix vanishes identically so all fifteen are degenerate and no rate distinguishes one label from another; the same arithmetic one size down, $4^{2}-1=15$ against $3^{2}-1=8$; what is real (the group, $15$, rank $3$, $m^{2}=0$ for all fifteen, the invariant $12+3$) against what is chosen (the letters, the declared line, the partition $8+1+6$, the words gluon and leptoquark), which change when the declaration changes while no number moves; and the letters as notation only, with a fourth line admitted as declaration (A) and nothing else. -->
+<!-- what a line letter means above $M_{\mathrm{VR}}$, printed flat before it is argued: the four lines $(\ell,r,g,b)$ as the carrier basis, with $x,y,z\to r,g,b$ a change of letter and $t\to\ell$ declaration (A); the fifteen labels with no broken-phase word among them, twelve ordered pairs $E_{ij}=i\bar j$ because columns are sources and rows are targets, and three diagonal directions because $\sum_i i\bar i=\mathbb 1$ is not a generator, so the diagonal is $4-1$; why the label is not a charge, twice — it rotates in the adjoint under a local transformation and the only basis-independent numbers are Casimirs, and above $M_{\mathrm{VR}}$ the adjoint mass matrix vanishes identically so all fifteen are degenerate and no rate distinguishes one label from another; the same arithmetic one size down, $4^{2}-1=15$ against $3^{2}-1=8$; what is real (the group, $15$, rank $3$, $m^{2}=0$ for all fifteen, the invariant $12+3$) against what is chosen (the letters, the declared line, the frame that partitions the nine, the words gluon and leptoquark), which change when the declaration changes while no number moves; and the letters as notation only, with a fourth line admitted as declaration (A) and nothing else. -->
 
 <a href="articles_physics/spin-content-of-m4c-under-its-two-su2-copies-and-su4.html">Spin Content of $M_4(\mathbb{C})$ Under Its Two $\mathrm{SU}(2)$ Copies and $\mathrm{SU}(4)$: Label $2$ Names a Composite, Label $\tfrac32$ Names a Module</a>
 <!-- the question answered rather than dismissed, because the mathematical corpus's $M_4(\mathbb{C})$ and this corpus's ambient $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ are one algebra; a spin as a pair of a group and a space, and the group restricted to the two actions the product supplies without a choice, left multiplication and conjugation; carrier against closure — real dimension $2s+1$ for the state space, complex dimension $2s+1$ for the smallest invariant space containing it — fixed once so that no count mixes the columns; two three-dimensional subalgebras of $\mathfrak{su}(4)$, and the group itself, cutting three different lists from one sixteen — the principal $\operatorname{Sym}^{3}$ with $7+5+3+1$ and the module $V_{3/2}$, the rotor copy with $\tfrac12\oplus\tfrac12$ on the same module and $4V_1\oplus4V_0$ on the operators, and the group with $1+15$ — each recomputed on the Casimir, with the spectra $\{\pm\tfrac12,\pm\tfrac32\}$ against $\{\pm\tfrac12,\pm\tfrac12\}$ showing the copies are not conjugate; the one true sense of $\tfrac32$ as the branch record $\mathbf4\downarrow=V_{3/2}$, $\mathbf{15}\downarrow=7+5+3$ with no singlet and $\mathbf1\downarrow=V_0$, with the quartet used at spin zero and spin $\tfrac12$ and never at $\tfrac32$; a branch is not a content, so the fifteen stay fifteen spin-one fields; the no-go stated the careful way — the invariant subspaces have complex dimensions $0,2,4$ under left multiplication and $0,1,3,4$ under conjugation, the dimension four is $\mathbb{B}$ itself and reducible in both, and under the principal copy $\mathbb{B}$ is irreducible $V_{3/2}$ but that copy needs extra data, is not gauged and has no field written on it, which is the corpus's own ground for the roster, $1+2+3=6$ against $\dim_{\mathbb{C}}\mathbb{B}=4$; the order-two case and why $M_4P$ is a left-module summand of the operator algebra and no subspace of $\mathbb{B}$; the imported Rarita–Schwinger $S\otimes V=4\oplus2$ with its constraint; spin two as the principal $V_2$ against the graviton's symmetric traceless square, one number and two objects in two algebras, and spin three with no counterpart; the numeral four in four places and the false sentences that merge them; what the block uses from the operator algebra and never uses; fifteen checks. -->
@@ -1450,7 +1450,7 @@
 #### The content
 
 <a href="articles_physics/the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html">The Counts of the Fifteen: Sixteen Cells, Six Pairs, Twelve Arrays, Fifteen Generators</a>
-<!-- the vocabulary of the boson block under one group: a cell is a position in the grid, $16$ of them; a plane is an unordered pair of indices, $6$ of them, three spatial and three mixed, carrying twelve arrays because each pair has a real and an imaginary one; an array is a printed $4\times4$ matrix, twelve of them, and a generator is one of the fifteen; the identities $16=1+12+3$, $12+3=15$ and rank $=15$; the trace norms $2$ and $12$; the two cuts $8+1+6$ of the fifteen; twelve checks. -->
+<!-- the vocabulary of the boson block under one group: a cell is a position in the grid, $16$ of them; a plane is an unordered pair of indices, $6$ of them, three spatial and three mixed, carrying twelve arrays because each pair has a real and an imaginary one; an array is a printed $4\times4$ matrix, twelve of them, and a generator is one of the fifteen; the identities $16=1+12+3$, $12+3=15$ and rank $=15$; the trace norms $2$ and $12$; the two blocks $9+6$ of the fifteen; twelve checks. -->
 
 <a href="articles_physics/construction-of-the-axf-matrices-of-the-fifteen-generators.html">Construction of the AXF Matrices of the Fifteen Generators: Fifteen Arrays and Six $\mathfrak{so}(4)$ Halves</a>
 <!-- the fifteen arrays built from the cells: the real planes $A_{jk}$, the imaginary planes $iS_{jk}$, the two spatial diagonals $d_2,d_3$ and the corner $iD$, all anti-Hermitian and traceless; the trace norms $2$ and $12$; the orthogonal basis after two rotations; the bracket norm $‖[A,B]‖^{2}=4‖A‖^{2}‖B‖^{2}-4\langle A,B\rangle^{2}$ used as a check on every entry; rank fifteen. -->
@@ -1471,7 +1471,7 @@
 
 #### The content
 
-<a href="articles_physics/classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp.html">Classification of the Fermions in the $\mathrm{SU}(4)$ Model: Sixteen Weyl Fields, Thirty-Two States, Closed Under $C$ and $CP$</a>
+<a href="articles_physics/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html">Classification of the Fermions in the Primordial Model: Sixteen Weyl Fields, Thirty-Two States, Closed Under $C$ and $CP$</a>
 <!-- the fermion side of the classification: the content $2\cdot4+2\cdot\bar4=16$ Weyl fields as a product over the quartet index and a copy index, thirty-two states, the sum of $B-L$ zero and the $\mathrm{SU}(4)^{3}$ anomaly cancelled by counting $2(+1)+2(-1)$; charge conjugation as a permutation of the sixteen with $C^{2}=1$, so the model is closed under $C$ and under $CP$ where the old chiral pair was closed under $CP$ only; $B-L$ fixed and $Q$ not fixed, because the copy index carries no $T_3$; eleven checks. -->
 
 ### Spin 0
@@ -1484,11 +1484,11 @@
 <a href="articles_physics/the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$</a>
 <!-- the potential of the unbroken phase and the one property the phase asserts of it: a minimum at the origin, so that the group is exact and every direction is massless; the contrast with the restructuring, where the vacuum $iD=\operatorname{diag}(-3,1,1,1)$ is forced by the lepton-line declaration and the trace condition, and where nine directions are eaten; why the nine belong to the restructuring and cannot be read backwards into this phase; the shape the potential must have for the symmetric minimum to be the ground state, and the coefficient that decides it; the limits, no breaking here, no Goldstone here, no mass here. -->
 
-## Biquaternion Universe Primordial Force Effective Field Theory (PFEFT)
+## Biquaternion Universe Primordial Model Effective Field Theory (PMEFT)
 
 <!-- **Above VR only, restated here because a census is where the regime is easiest to forget.** Every
      row, every constant and every zero in this category is a statement at $E>M_{\mathrm{VR}}$: the group
-     is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no direction carries a mass. **PFEFT is the
+     is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no direction carries a mass. **PMEFT is the
      effective field theory of the primordial force and therefore inherits the primordial force's
      domain** — the same energy interval, not a wider one.
      Then the unbroken phase enumerated as a census instead of quoted, and the counterpart of *Biquaternion
@@ -1673,7 +1673,7 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
      fact: **of the fifteen constants, exactly one — $g_{4}$ — multiplies a piece inside a row, and the other
      fourteen are the coefficients of rows.** That single fact decides which cases exist, which of them shorten
      the display, and why the force-free case is the only one that leaves the eleven rows standing. **The case it
-     points to is worked in the category below** — *Biquaternion Universe Primordial Force: Particular Cases*, under
+     points to is worked in the category below** — *Biquaternion Universe Primordial Model Force-Free*, under
      *The action* — where the adapted Lagrangian is written block by block.
      Then *The Approximations: What the Unbroken Lagrangian Does Not Contain*, to write, which lists the four
      absences in full — no electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale —
@@ -1722,7 +1722,7 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
 
 
 
-## Biquaternion Universe Primordial Force Relativistic Quantum Theory
+## Biquaternion Universe Primordial Model Relativistic Quantum Theory
 
 <!-- **Above VR only.** Nothing in this band is a limit: the relativity is kept, the quantum is kept, and
      the energy is above $M_{\mathrm{VR}}$, which is the only regime in which the object this band reads
@@ -1760,7 +1760,7 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
      is a below-VR object and belongs to *Biquaternion Universe Vacuum Restructuring (VR)* — the Yukawa
      tie $y'=\tfrac14y$, the polar chart $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with
      $16=4+12$, and the covariant gauge — a point of field space, a value, a set of variables and a
-     gauge, and not one of them deletes a term. **So the relation to PFEFT is evaluation and not
+     gauge, and not one of them deletes a term. **So the relation to PMEFT is evaluation and not
      case-selection**: the same functional, read at a configuration and in a basis. **What is not here,
      and must not be read as cut**: the tower above dimension four, the bare fermion mass, the cubic
      $\operatorname{tr}\Xi^{3}$ and the fifth quartic $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$,
@@ -1780,10 +1780,10 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
      Lagrangian in one display with its single $g_{4}$, then the sixteen's kinetic term and Yukawa
      coupling, the scalar matrix's one commutator and four quartics, and the Yukawa matrix's
      diagonalisation, which is where the tie and the vacuum start to bite. **Every one of these
-     writes PFEFT's display and states which of the four choices it takes** — the vacuum, the tie,
+     writes PMEFT's display and states which of the four choices it takes** — the vacuum, the tie,
      the chart or the gauge. -->
 
-<a href="articles_physics/the-lagrangian-and-the-primordial-force.html">The Lagrangian and the Primordial Force: The $\mathrm{SU}(4)$ Action, One Coupling on Fifteen Generators</a>
+<a href="articles_physics/the-lagrangian-and-the-primordial-model.html">The Lagrangian and the Primordial Model: The $\mathrm{SU}(4)$ Action, One Coupling on Fifteen Generators</a>
 <!-- the action in one display, the article the block exists for: $-\tfrac14\sum F_{\imath\jmath}F_{\imath\jmath}$ traced over the fifteen with one coupling, then the boson, fermion and scalar pieces together, read in the unbroken phase where every direction is massless; the variation giving $D_\imath F_{\imath\jmath}=J_\jmath$ with the fermion and scalar currents, the Gauss law per generator and the count of constraints, $3\times15$ first-class; the invariant density and the trace it needs, which is the matrix trace and not the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, the second not being cyclic and therefore not locally invariant, the distinction proved in *The Lagrangian and the Non-Abelian Connections* and cited here rather than repeated; the normalisation, the two trace norms $2$ and $12$, the rotation $c_2=d_2+d_3$, $c_3=d_2-d_3$ that makes $\mathfrak{su}(3)$ Cartan orthogonal, and the family rescaling $\tfrac12$ and $1/\sqrt{24}$ that the vertex article assumes, the two bases differing by the $i$ and by that rescaling in the bracket as well, $F^{c}{}_{ab}=\nu_{c}f^{c}{}_{ab}/\nu_{a}\nu_{b}$, so that $[A_{tx},A_{ty}]=-A_{xy}$ carries $f=-1$ printed and $F=-\tfrac12$ normalised; the sentence that fixes the article's status, that this is a matrix transcription and not an action on the algebra's own elements, the compact part of $\mathbb{B}$ having real dimension four, so that $\mathrm{SU}(4)$ stands with $\mathrm{SU}(3)$ on the transcribed side of the ceiling and not with $\mathrm{SU}(2)$; the boundary, no fixing, no ghost, no loop, no running, all three deferred to the general connection machinery and to *The Primordial Coupling*. -->
 
 <a href="articles_physics/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.html">The Lagrangian and the Sixteen: The Kinetic Term and the Yukawa Coupling</a>
@@ -1808,7 +1808,7 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
      that prints the fermion side entry by entry. **One parameter $\zeta$ and one ghost sector, both
      carried and both declared fluid-empty.** -->
 
-<a href="articles_physics/the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the $\mathrm{SU}(4)$ Model: The Vertices of the Fifteen and the Sixteen</a>
+<a href="articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Sixteen</a>
 <!-- the dictionary of the model: which of the fifteen couples to which pair of the sixteen, with what group factor, at what normalisation and with which sign; one covariant derivative with one symbolic coupling and four pieces, and a vertex budget of seven types; **the normalisation settled before any rule**, the two trace norms $2$ and $12$, and the fact the trace-norm table hides, that the printed fifteen is not an orthogonal basis either, the whole $15\times15$ Gram matrix carrying exactly one nonzero off-diagonal entry $\langle d_{2},d_{3}\rangle=-1$, so $\mathfrak{su}(3)$ Cartan needs one rotation before canonical normalisation, $c_{2}=d_{2}+d_{3}$ and $c_{3}=d_{2}-d_{3}$ of norms squared $2$ and $6$, and the family rescaling $\tfrac12$ and $1/\sqrt{24}$ with the corner weaker than a plane by $\sqrt{2/24}=0.2887$; **the propagators**, nine massless and six at $32v^{2}$ with no mixing matrix to invert, and the two different reasons for the nine; **the vertex list**, $48+8+8=64$ entries per half and $128$ in all, the two-index rule $X\otimes\mathbb 1_{2}$, and the $B-L$ arithmetic of the leptoquark vertex $-1=\tfrac13-\tfrac43$; **the three-connection vertices**, $80$ nonzero brackets of $105$ pairs and $29$ nonzero triples in the normalised basis, $31$ in the printed one, with six computed brackets including $[A_{tx},A_{ty}]=-A_{xy}$ and the two that show the $D$-grading, $[iD,A_{ta}]=-4iS_{ta}$ and $[iD,iS_{ta}]=-4iA_{ta}$; ghosts, fixing with one parameter, and the hermitean $4\times4$ scalar with six eaten components; **what the rules do not contain**, no $W$, no $Z$, no photon, no mixing angle, no coupling value, no loop; fourteen checks. -->
 
 <a href="articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html">The Fermion–Connection Vertex in the Quartet Basis: The Fifteen Read on the Sixteen</a>
@@ -1839,7 +1839,7 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
 <a href="articles_physics/su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity</a>
 <!-- the primordial action read as a fluid, the block's missing hydrodynamics: the four densities are the scalar matrix's eigenvalues and the velocity is its frame's covariant logarithmic derivative $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$, so the kinetic term decouples into the four densities' gradients plus the frame's rotation weighted by $(\rho_{k}-\rho_{l})^{2}$ — the connection reaching the frame and never the densities, and the $\mathrm{U}(1)$ direction invisible to a Hermitian condensate; the vorticity is the fifteen connections' curvature, a fundamental field with its own equation rather than the derived object it was at all eight matter rungs; continuity and Helmholtz covariant with the ordinary versions failing by one and the same term, the connection contracted with the field it transports, and no combination of the fifteen ordinarily conserved because a closed combination would be a central element of a simple algebra; the Gauss law as the constraint in place of an incompressibility, since the fifteen have no mass term; the six heavy vectors as the six frame directions the vacuum's eigenvalue splitting singles out, with mass $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$, the Higgs mechanism read as the frame's inertia against a density difference; $\theta_{4}$ as the flow's helicity, a total derivative absent from the equations -->
 
-## Biquaternion Universe Primordial Force: Particular Cases
+## Biquaternion Universe Primordial Model Force-Free
 
 <!-- **Above VR only**, like the band it serves: every article here is a value taken inside the primordial
      action and read at that value, and none of them leaves the SU(4) regime. **The rule is the strong sector's
@@ -1890,6 +1890,52 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
      field list. -->
 
 ### The field equation and its solutions
+
+<!-- three equations, and the reason the equations collapse the way the Lagrangian did. **The connection
+     equation** is the prototype's fifteen times: $\partial_{\imath}F_{a}^{\imath\jmath}=0$, linear, sourceless
+     (no current exists once $D\to\partial$), decoupled, superposable at any amplitude, the fifteen labels
+     exactly degenerate. **Its general solution** $A^{T}+\partial\alpha$ with $\partial\!\cdot\!A^{T}=\Box A^{T}
+     =\Box\alpha=0$ gives two polarisations per label and $30$ physical modes, and the longitudinal part is a
+     gauge orbit rather than a mode — **which is the no-Proca result read as a statement about the solution space**
+     rather than about a coefficient, and the reason no mass can be added without breaking the redundancy.
+     **The scalar equation** is one matrix equation, not sixteen, with the potential's gradient written out; its
+     linearisation about $\Xi=0$ gives $\mu_{\Phi}^{2}$ on the fifteen traceless modes and
+     $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the trace, **and the four is produced by taking the trace of the equation
+     itself, since $\operatorname{tr}\mathbb 1=4$** — the definitive settlement of the normalisation. The trace
+     *component* is not closed once the quartic is present (its trace contains $\operatorname{tr}\Xi^{3}$), while
+     the trace *direction* $\Xi\propto\mathbb 1$ is invariant, which is the only closed reduction the case has,
+     and on it the equation is an anharmonic oscillator with coefficient $\Lambda_{4}=\lambda_{1}+4\lambda_{2}
+     +16\lambda_{3}+64\lambda_{4}$. **The fermion equation** $(i\partial\!\!\!/\,+\mathbb M(\Xi))\xi=0$ has a
+     mass matrix $\mathbb M=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$ that **vanishes in the vacuum**, so above
+     VR the sixteen Weyl fields are massless even though the Yukawas are not zero: the apparatus for a mass exists
+     and has no expectation value to multiply. **Which families are exact**, since the Yukawa back-reacts: the
+     connections with $\Xi=\xi=0$ are exact at any amplitude, the scalar alone is exact and nonlinear, the
+     fermions in a prescribed $\Xi$ omit the $\bar\xi\xi$ source. **The dispersions** $k^{2}=0$,
+     $k^{2}+\mu_{\Phi}^{2}=0$, $k^{2}+m_{t}^{2}=0$; **the one closed-form nonlinear solution**, the elliptic
+     cosine $\tau=A\,\mathrm{cn}(\Omega t,\kappa)$ with $\Omega^{2}=m_{t}^{2}+\tfrac14\Lambda_{4}A^{2}$ and
+     $\kappa^{2}=\Lambda_{4}A^{2}/(8\Omega^{2})$, reducing to $\cos(m_{t}t)$ at small amplitude. And **the four
+     names that do not apply** — the connection equation is Maxwell-shaped but sourceless on one of fifteen, the
+     Proca form is what a condensate does to a connection, and the first-order and matrix equations are not the
+     four-component and single-scalar objects those names denote, all of which live below VR. -->
+
+<a href="articles_physics/the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">The Field Equations of the Case With No Force: Fifteen Free Connection Equations, One Matrix Wave Equation and Sixteen Massless Weyl Systems</a>
+<!-- the equations of the collapsed Lagrangian, and the test of whether the collapse was real. **Three equations
+     of three different kinds** — one linear and decoupled, one nonlinear and matrix-valued, one first-order and
+     linear in $\xi$ for a prescribed $\Xi$ — with a table of what each is coupled to, and the one word that
+     matters being *nothing* in the connection's column. **The connection sector**: the sourcelessness derived from
+     the absence of a current rather than asserted, the transverse-plus-gradient solution, the count $30=2\times15$
+     against the one gauge direction, exact superposition at any amplitude, exact fifteen-fold degeneracy, and the
+     two auxiliary terms that cannot touch the equation ($\zeta$ selects a representative, $\theta_{4}$ is a total
+     derivative). **The scalar sector**: the gradient of the four quartic monomials written out, the linearised
+     spectrum, the trace computation that forces the four, the distinction between the trace component and the
+     trace direction, $\Lambda_{4}$ and its powers of four, and the honest statement that no closed-form general
+     solution exists because the quartic couples the trace to the traceless part. **The fermion sector**: the
+     vanishing of $\mathbb M$ in the vacuum, the resolution of the apparent tension with "setting $y=0$ makes a
+     mass impossible", the constant-background diagonalisation, and why squaring closes only for constant $\Xi$.
+     **The four solution families** with which are exact for the coupled system; **the dispersion table**;
+     **the elliptic-cosine solution** with its three limits; and **the refusal of the three below-VR names**, each
+     with the shape conceded and the object distinguished. -->
+
 
 <!-- to write: *The Field Equation at $g_{4}=0$: Fifteen Abelian Connection Equations, Sixteen Massless Weyl
      Equations and Sixteen Massive Scalar Equations*. **Empty, and the reason is not that the equations are
@@ -1959,7 +2005,7 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
      governs which articles may print a number stands at the head of that category, in the tests the
      boundary imposes on a value. -->
 
-### From the SU(4) Model to the Standard Model
+### From the Primordial Model to the Standard Model
 
 <!-- one restructuring at M_{\mathrm{VR}}: the SU(4) group breaks into the four-factor group, which
      has no width, and the Standard Model is what remains below that scale once the heavy fields are
@@ -1971,13 +2017,13 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
 #### The Restructuring: One Vacuum, Four Factors, One Scale
 
 <a href="articles_physics/the-centraliser-the-complement-and-the-index-dimension-and-rank.html">The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival</a>
-<!-- the vocabulary of the restructuring, one verb per object: survives for a subalgebra the vacuum annihilates, breaks for a complement it does not commute with, arrives for a factor borne by an index; rank monotone downwards inside an algebra and additive across factors, with the ledger $3\to3$ at the breaking and $3\to5$ at the birth; the obstruction in its sharpest form, conjugation preserving brackets and therefore the dimension of the closure, with $\dim[\mathfrak m,\mathfrak m]=9$ against $\dim[\mathfrak{so}(4),\mathfrak{so}(4)]=6$, so no $g$ carries the sextet to the weak pair; the four dimensions that describe the relation, span $12$, intersection $4=\operatorname{span}\{A_{xy},A_{xz},A_{yz},iD\}$, joint closure $15$, defect $3$; why six keeps appearing, $8+1+6=8+1+3+3=15$ and closure as the whole difference; what an index is and why only a multiplet can carry a factor; and where the word "emergent" came from and why it was replaced, with the three-word table; ten checks. -->
+<!-- the vocabulary of the restructuring, one verb per object: survives for a subalgebra the vacuum annihilates, breaks for a complement it does not commute with, arrives for a factor borne by an index; rank monotone downwards inside an algebra and additive across factors, with the ledger $3\to3$ at the breaking and $3\to5$ at the birth; the obstruction in its sharpest form, conjugation preserving brackets and therefore the dimension of the closure, with $\dim[\mathfrak m,\mathfrak m]=9$ against $\dim[\mathfrak{so}(4),\mathfrak{so}(4)]=6$, so no $g$ carries the sextet to the weak pair; the four dimensions that describe the relation, span $12$, intersection $4=\operatorname{span}\{A_{xy},A_{xz},A_{yz},iD\}$, joint closure $15$, defect $3$; why six keeps appearing, $9+6=9+3+3=15$ and closure as the whole difference; what an index is and why only a multiplet can carry a factor; and where the word "emergent" came from and why it was replaced, with the three-word table; ten checks. -->
 
 <a href="articles_physics/the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame of the Fifteen: Rank Three, and the Fourth Line the Eight Lacks</a>
 <!-- the three diagonal generators chosen symmetric in the three vector units, $M_j=E_{jj}-E_{tt}$ with $G_j=iM_j$, closed under the six permutations of $x,y,z$ and of rank three, with the trace direction not a member of the frame but its sum, $\sum_jM_j=D$ with coefficient $+1$, so that below $M_{\mathrm{VR}}$ the lepton line appears as a recombination and not as a distinguished element; the obliqueness of the frame, Gram $2$ on the diagonal and $1$ off it, and its orthogonal sibling $A_j=W_{jj}=\sum_kM_k-2M_j$ with Gram $4\,\mathbb1$, the integer matrix $J-2\mathbb1$ between the two and the trace form diagonal only on the second; **why the construction needs a line outside the permutation**, the $-1$ on $\epsilon_t$ being what makes the triple traceless, so that in $\mathfrak{su}(3)$ the democratic triple $(1,1,-2)$ and its permutations sum to zero and have rank two, and the orthogonality of a size-three orbit reducing to $(v_t-3\beta)(v_t+\beta)=0$, whose two families are $A$ and $(3,-5,1,1)$; **why the eight cannot repeat it**, two independent proofs, by characters $\mathbf8=\mathbf1\oplus\mathbf1'\oplus3\cdot\mathbf2$ against $\mathbf{15}=4\cdot\mathbf1\oplus\mathbf1'\oplus5\cdot\mathbf2$ so that a permuted set of eight would be a single orbit and $S_3$ has no orbit of size eight, and by the diagonal alone, the invariant subspace being one-dimensional against four, with the orbit ledger $6+3+3+3=15$ matching $4\cdot\mathbf1\oplus\mathbf1'\oplus5\cdot\mathbf2$ exactly; what is broken and what is not, the representation intact and the frame moving in two steps from $S_3$ to $S_2$ when $D$ takes the invariant line, with no Goldstone boson because $S_3$ is not gauged; the twelve off-diagonal arrays and their sign, $A_{bc}\mapsto-A_{bc}$ under the transposition of its own pair, so that a fully symmetric fifteen exists only after the complex recombination $(1+i)E_{bc}-(1-i)E_{cb}$; the normalisation, $n_a=2$ for all fifteen in the frame and $\operatorname{tr}(t_{15}t_{15})=\tfrac12$ with $t_{15}=\tfrac{1}{\sqrt6}\sum_jt_j$, one rotation needed and nothing else changing, $|D|^{2}=12$, the spectrum $0^{9}\oplus(\pm4i)^{3}$, $32v^{2}$ and $M_X^{2}$ untouched; and fourteen checks. -->
 
-<a href="articles_physics/the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Force: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks</a>
-<!-- the restructuring as one line of spectral theory: the vacuum $iD=\operatorname{diag}(-3,1,1,1)$ forced by the lepton-line declaration and the trace condition up to scale; $\operatorname{ad}(iD)$ with spectrum $0^9\oplus(\pm4i)^3$ and therefore $15=9+3+3$; the kernel $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, dimension nine; the $\pm4i$ eigenspace as the leptoquark sextet $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ with $Q=\pm\frac23$; six of the scalar's sixteen real components eaten by the sextet, ten remaining, and six more eaten later by the weak factors, $16=6+10$, $8=6+2$, $15=9+6$; the mass matrix $M^2=2v^2[D,[D,\cdot]]=\operatorname{diag}(32v^2\,\text{six},\ 0\,\text{nine})$ and why $32=2(1-(-3))^2$; six planes heavy, nine directions massless, no cross terms, $M_X^2=\frac12g_4^2v_C^2$ as the physical normalisation; the nine as the centraliser, eight gluons and $B'$; the rank $3\to2+1=3$ and what that single line forbids; four rows of what breaks, what survives, what becomes heavy and what does not move; fourteen checks. -->
+<a href="articles_physics/the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks</a>
+<!-- the restructuring as one line of spectral theory: the vacuum $iD=\operatorname{diag}(-3,1,1,1)$ forced by the lepton-line declaration and the trace condition up to scale; $\operatorname{ad}(iD)$ with spectrum $0^9\oplus(\pm4i)^3$ and therefore $15=9+3+3$; the kernel $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, dimension nine; the $\pm4i$ eigenspace as the leptoquark sextet $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ with $Q=\pm\frac23$; six of the scalar's sixteen real components eaten by the sextet, ten remaining, and six more eaten later by the weak factors, $16=6+10$, $8=6+2$, $15=9+6$; the mass matrix $M^2=2v^2[D,[D,\cdot]]=\operatorname{diag}(32v^2\,\text{six},\ 0\,\text{nine})$ and why $32=2(1-(-3))^2$; six planes heavy, nine directions massless, no cross terms, $M_X^2=\frac12g_4^2v_C^2$ as the physical normalisation; the nine as the centraliser, eight gluons and $B'$; the rank $3\to3$ and what that single line forbids; four rows of what breaks, what survives, what becomes heavy and what does not move; fourteen checks. -->
 
 <a href="articles_physics/the-scalar-content-one-matrix-and-ten-survivors.html">The Scalar Content: One Matrix, Sixteen Components, Six Eaten and Ten Survivors</a>
 <!-- the census, counted once: $\Phi\in\mathbf{15}\oplus\mathbf1$ as a Hermitian $4\times4$ with $16$ real components, the six of the $\mathbf3\oplus\bar{\mathbf3}$ block eaten at $M_{\mathrm{VR}}$ and $10$ surviving (an octet, a singlet and the radial mode), so $16=6+10$; the representation argument that forces the matrix index, since $\bar\xi\Phi\xi$ needs $\Phi\in\bar{\mathbf4}\otimes\mathbf4$ and $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$; why the electroweak doublet $H$ is a separate field and cannot be a component of a matrix on the triplet; why no field carries both weak indices, which is why the charged block is diagonal and $\rho=1$ at tree level; and the price the sixteen costs. -->
@@ -1999,24 +2045,24 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
 
 #### Masses, Couplings and the Thresholds
 
-<a href="articles_physics/the-mass-matrix-of-the-fifteen-connections.html">The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel, Six Leptoquarks at $32v^{2}$, Rank Six</a>
-<!-- the fifteen sorted by the quantum numbers of the vacuum into eight spatial, one $B-L$ and six leptoquark, $8+1+6=15$, a split that is exact because every vacuum is a singlet of definite charge; the spatial block zero, a stabiliser statement; the $B-L$ row zero for the second reason, the vacuum being its own direction, so the kernel is the nine of $\mathfrak{u}(3)$; the leptoquark block $32v_C^2$ six times, $2\cdot4^2$ with $4=1-(-3)$; $\operatorname{ad}(iD)=0^9\oplus(-4i)^3\oplus(+4i)^3$; why the weak directions have no row, $W$, $Z$, $Z_R$ and the photon arriving at $M_{\mathrm{VR}}$ with the doublet index; what the article does not do; eight checks. -->
+<a href="articles_physics/the-mass-matrix-of-the-fifteen-connections.html">The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel and Six Leptoquarks at $32v^{2}$</a>
+<!-- the fifteen sorted by the quantum numbers of the vacuum into nine the vacuum does not move and six leptoquark, $9+6=15$, a split that is exact because every vacuum is a singlet of definite charge; the spatial block zero, a stabiliser statement; the $B-L$ row zero for the second reason, the vacuum being its own direction, so the kernel is the nine of $\mathfrak{u}(3)$; the leptoquark block $32v_C^2$ six times, $2\cdot4^2$ with $4=1-(-3)$; $\operatorname{ad}(iD)=0^9\oplus(-4i)^3\oplus(+4i)^3$; why the weak directions have no row, $W$, $Z$, $Z_R$ and the photon arriving at $M_{\mathrm{VR}}$ with the doublet index; what the article does not do; eight checks. -->
 
-<a href="articles_physics/classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons in the $\mathrm{SU}(4)$ Model: One Grid, Fifteen Generators, Nine Massless and Six Heavy</a>
-<!-- the boson side of the classification, one name in every cell: the $4\times4$ grid over $t,x,y,z$ with $B'$ in the corner, $X^{\alpha}$ and $\bar X^{\alpha}$ in the mixed band and $g_1\dots g_8$ in the spatial block; the blocks $1+6+9$ as cells and $1+6+8$ as generators, which is $15=8+1+6$ as a picture; the corner forced by tracelessness, which is charge quantisation in one line; the spectrum stated for both phases, **all fifteen massless above $M_{\mathrm{VR}}$ — the sextet's zero exact, not approximate — and $15=9+6$ below it**, the nine massless with two different reasons and the six at $32v^{2}$; and the names held on deposit, since no $\mathrm{SU}(3)$ is made local above $M_{\mathrm{VR}}$, so the eight are the six spatial–spatial off-diagonals plus the two spatial diagonals, the branching $15=\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ is the partition of a fixed fifteen, and "six lost and two gained" is a true count with a false picture, with the $8v^{2}$ of the coherent $\mathfrak{so}(4)$ arrays named as an artefact and not a mass; twenty-five checks. -->
+<a href="articles_physics/classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons in the Primordial Model: One Grid, Fifteen Generators, Nine Massless and Six Heavy</a>
+<!-- the boson side of the classification, one name in every cell: the $4\times4$ grid over $t,x,y,z$ with $B'$ in the corner, $X^{\alpha}$ and $\bar X^{\alpha}$ in the mixed band and $g_1\dots g_8$ in the spatial block; the blocks $1+6+9$ as cells, one trace removed for the generators, which is $15=9+6$ as a picture; the corner forced by tracelessness, which is charge quantisation in one line; the spectrum stated for both phases, **all fifteen massless above $M_{\mathrm{VR}}$ — the sextet's zero exact, not approximate — and $15=9+6$ below it**, the nine massless for one reason and the six at $32v^{2}$; and the names held on deposit, since no $\mathrm{SU}(3)$ is made local above $M_{\mathrm{VR}}$, so the eight are the six spatial–spatial off-diagonals plus the two spatial diagonals, the branching $15=\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ is the partition of a fixed fifteen, and "six lost and two gained" is a true count with a false picture, with the $8v^{2}$ of the coherent $\mathfrak{so}(4)$ arrays named as an artefact and not a mass; twenty-five checks. -->
 
 <a href="articles_physics/the-15-axf-matrices-of-the-bosons-in-detail.html">The Fifteen AXF Matrices of the Bosons in Detail: Every Matrix, Every Boson, Its Entries, Its Spectrum and Its Fate</a>
 <!-- the fifteen arrays one at a time, fifteen subsections, every title naming the boson before the array: its display, its cells, its spectrum and its fate; the twelve plane arrays and the two spatial diagonals of two cells at norm $2$ and spectrum $0,0,\pm i$, the corner $iD=\operatorname{diag}(-3i,i,i,i)$ at norm $12$; the exponentials, a real rotation of the quartet or a unitary with unit-modulus eigenvalues; the mass form $m^{2}(X)=v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$ and its two values $32v^{2}$ and $0$; sixteen checks. -->
 
-<a href="articles_physics/the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html">The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PFEFT Rows at the Traceless Vacuum and Three Scalar Masses</a>
+<a href="articles_physics/the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html">The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses</a>
 <!-- the Lagrangian settled before anything is derived from it: the seven-term display written and each
-     of PFEFT's eleven rows located in it, with a row-by-row ledger in which six of the eight entries are
+     of PMEFT's eleven rows located in it, with a row-by-row ledger in which six of the eight entries are
      identical, the seventh is the declared tie $y'=\tfrac14y$ and the eighth is $\theta_{4}$, which carries
      no row in either expression; **the sign of the potential** as the one place a difference is seen and
      there is none, rows $4$–$9$ being $-V$ in six coefficients and six monomials, the sign absorbed only so
      that the chart can differentiate it; **the distinction between a choice and a truncation** made the
      spine of the article, since a truncation deletes a term and a choice fixes a point of field space, a
-     value or a set of variables, and no coefficient here is set to zero; the two vacua, PFEFT's
+     value or a set of variables, and no coefficient here is set to zero; the two vacua, PMEFT's
      $\langle\Xi\rangle=0$ with $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ against the declared branch $\lambda_{1}<0$, and
      the honest caveat that the exact minimum carries a trace shift $c=-2\lambda_{1}\langle\operatorname{tr}\Xi_{0}^{3}\rangle/B$
      whose $c\,\mathbb 1$ adds the same number to all four eigenvalues and therefore moves no splitting, no
@@ -2032,13 +2078,13 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
      from six coefficients because $\lambda_{4}$ is invisible at a traceless vacuum and
      $\mu_{2}^{2}+12\lambda_{3}v^{2}$ is the one combination the block sees, with the vector masses
      $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ named as belonging to row $3$'s weight and not to the Hessian; and
-     **the two complete expressions of the corpus and the one that is missing**, PFEFT's above $M_{\mathrm{VR}}$ in
+     **the two complete expressions of the corpus and the one that is missing**, PMEFT's above $M_{\mathrm{VR}}$ in
      covariant gauge and the Standard Model's forty-seven rows below the restructuring in unitary gauge,
-     with the phase between them written nowhere, which is why this case is read from the PFEFT display —
+     with the phase between them written nowhere, which is why this case is read from the PMEFT display —
      legitimate because an action does not depend on a vacuum — and why the covariant gauge is kept
      although the phase is broken, the price being $\zeta$ and a ghost sector both declared fluid-empty. -->
 
-<a href="articles_physics/the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector of the $\mathrm{SU}(4)$ Model: One Matrix and Its Diagonalisation</a>
+<a href="articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation</a>
 <!-- one operator, one matrix, two masses, no phase: $\mathcal{L}_{Y}=y_{\alpha\beta}\bar\xi^{\alpha\dagger}\Phi\xi^{\beta}$ with $y$ a $2\times2$ complex matrix on the copy index and nothing else, invariant because $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ contains the identity; **the parameter count** $8-2-2-2=2$, rephasing and one $\mathrm{U}(2)$ rotation removing six and leaving the two eigenvalues; the mass matrix $M=y_{\alpha\beta}vD_{\imath}\delta_{\imath\jmath}$ diagonal in the quartet index and proportional to $y$ in the copy index, hence **the factor three** $m_{\ell}=3m_{q}$ because the condensate is $v\operatorname{diag}(-3,1,1,1)$, and the exact block degeneracy because the three spatial lines share the entry $+v$; four distinct masses from two numbers, $3v|y_{1}|$, $v|y_{1}|$, $3v|y_{2}|$, $v|y_{2}|$; **bi-unitary diagonalisation with no residue**, since $W^{\dagger}W=\mathbb 1$ and the phase a second matrix would leave has nothing to multiply, so $CP$ is conserved exactly and $J=\operatorname{Im}\det[y y^{\dagger},y y^{\dagger}]=0$; **the one ratio prediction** $m_{e}/m_{d}=3$ against the measured $0.109$, wrong by $27.4$, and the structural reason it cannot be repaired, the same $-3$ that makes the leptoquark heavy; the Dirac neutrino at $3v|y_{1}|$ with no Majorana term because $\mathbf4\otimes\mathbf4\not\supset\mathbf1$; **what the sector does not do**, no three generations, no loop, no running, no hadronic input; thirteen checks. -->
 
 <a href="articles_physics/the-one-coupling-that-returns-the-standard-model.html">The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement</a>
@@ -2054,7 +2100,7 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
 
 <!-- one connection, three statuses and one absence, argued from the tests rather than from the names: one $g_4$ in three kinetic terms as the content of the word *one*, with the transcription onto $\mathrm{SU}(4)$ stated as the price; the strong group as the kernel, $\operatorname{ad}(iD)$ with spectrum $0^9\oplus(\pm4i)^3$, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$, the coupling matched to $g_4$ at $M_{\mathrm{VR}}$, $\theta_4$ free and redundant above it and not $\bar\theta$ below, with the correction that the degeneracy is into the spatial block *and* one abelian factor and the rank does not move; the two theorems that foreclose the debris reading, the rank lemma $5>3$ with the two maximal-rank rows that each spend three, and the charge theorem with every sextet member at $Q=\pm\frac23$ and the pair channel $\mathbf1_0\oplus\mathbf8_0$; the index that replaces debris, $\Phi\in(\mathbf4,\mathbf1,\mathbf2)$ with rank additive across factors and the doublet index named as the one postulate; the two senses of *residual*, group-theoretic for the strong group and effective for the contact, with $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ accurate to $1.55\times10^{-6}$ at $100$ MeV and the disanalogy with the nuclear force stated; gravity outside the connection, curvature not in the algebra, the frame carrier and the counting $16=10+6$ against a biquaternion's eight, the quadratic action present and the dynamics absent; the three objections answered, *gravity is a gauge theory*, *the others are geometry too*, and *the graviton is a spin-two force*; the ledger $3\to5\to4\to3$ and the correction that four is a low-energy bookkeeping; the five gaps; and sixteen checks. -->
 
-<a href="articles_physics/the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html">The Force Content of the $\mathrm{SU}(4)$ Model: One Connection, a Nine-Dimensional Kernel, and Rank Five</a>
+<a href="articles_physics/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html">The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five</a>
 <!-- one connection, three statuses and one absence, argued from the tests rather than from the names: what
 *one* means in the display, and the price of transcribing it onto $\mathrm{SU}(4)$; the strong group as the kernel
 $\operatorname{ad}(iD)$, with the spectrum, the stabiliser reading, the coupling matched at $M_{\mathrm{VR}}$ and $\theta_4$
@@ -2068,10 +2114,10 @@ objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen c
 
 <!-- the two entries that use the six heavy directions as propagating states: both need the vacuum $iD$ and the mass $M_X^{2}=8g_4^{2}v^{2}$, so both sit below $M_{\mathrm{VR}}$ and neither is a statement about the unbroken phase. -->
 
-<a href="articles_physics/lepton-flavour-in-the-su4-model.html">Lepton Flavour in the $\mathrm{SU}(4)$ Model: No Generator Joins the Two Copies</a>
+<a href="articles_physics/lepton-flavour-in-the-primordial-model.html">Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies</a>
 <!-- why there is no flavour change, and why this model has no lepton flavour to change: the lepton is the temporal line $\mathbb C e_t$, the strong group is the eight generators of $\mathfrak{su}(3)$ that fix that line and rotate the spatial triple $B_V$, and of the fifteen generators of $\mathfrak{su}(4)$ none turns the lepton into a lepton, eight annihilating it, one phasing it and six taking it into the triple, so the space of generators acting inside the lepton line is one-dimensional and one dimension cannot make a second lepton; **what the model fixes about the operator**, equal chirality coefficients from one coupling, group factor one because both vertices sit on one spatial line, $M_X^{2}=8g_4^{2}v^{2}$ so the coefficient is $1/(16v^{2})$, and the $\Delta F=0$ shift of order $1/(8g_4^{2})$; **the matrix that would have to turn it**, and why this model has one matrix aligned with itself, hence $U=\mathbb 1$, no phase, and $m_{\ell}=3m_{q}$ falsified by $27$, so the channel $K_L\to\mu e$ is undecided and the quoted $M_X$ floor is an assumption with the mixing set to one; the $K_L$ selection rule and the $|\epsilon_K|^{2}$ suppression of the $K_S$ residue; the $M_X^{-4}$ shape that survives every assumption; thirteen checks. -->
 
-<a href="articles_physics/three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html">Three Diagrams of the $\mathrm{SU}(4)$ Model: The Kaon, the Proton Chain, and a Gluon Exchange</a>
+<a href="articles_physics/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html">Three Diagrams of the Primordial Model: The Kaon, the Proton Chain, and a Gluon Exchange</a>
 <!-- three diagrams, each exercising one part of the rules and each yielding a different kind of answer: **$K_L\to\mu e$** at tree level, two mixed-plane vertices joined by one heavy propagator, $d^{a}\to e^{-}$ and $s^{a}\to\mu^{-}$ on the same spatial line, hence the group factor one and not three because the propagator is diagonal in the triplet index and there is no sum to make, the rate $3.5\times10^{-12}$ at $M_X=4.01\times10^{-5}$ J against the measured $4.7\times10^{-12}$, with the assumption about the generation matrix named and not hidden; **the proton chain**, three mixed-plane vertices on three distinct spatial lines contracted with $\epsilon_{abc}$, no diquark coupling because the fifteen's triplets carry $\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, the power $M_X^{-10}$ from the dimension-nine operator against $M_X^{-4}$ for dimension six, and the conclusion that the connection sector is not bounded by proton stability; **the gluon exchange**, the eight corner arrays, the one Gram-matrix rotation $c_{2}=d_{2}+d_{3}$ and $c_{3}=d_{2}-d_{3}$, the sum of squares $-\tfrac43$, the completeness relation and $C_F=\tfrac43$ computed from the printed matrices rather than quoted; one coupling, so no ratio of couplings enters anywhere, and the only mass scale is $M_X^{2}=8g_4^{2}v^{2}$; fifteen checks. -->
 
 ### The Goldstone Mode
@@ -2156,7 +2202,7 @@ objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen c
 <!-- the strong-force counterpart of *The Fifteen AXF Matrices of the Bosons in Detail*, and one of the three articles where the retired word is discussed: the eight arrays of the $3\times3$ block one at a time, six planes in three pairs and two Cartan directions, with the address of each ($r\bar g$ and $g\bar r$ as the two signs of one entry, the two Cartans as differences of rows with the third left out); the entries, the spectrum $0,0,\pm i$ on all eight, the exponentials, and the mass $0$ at every step because $[g_a,D]=0$; the eight close, all $28$ brackets in the span, $27$ nonzero, $[g_4,g_5]=2(g_3+g_8)$ the one two-term entry, and $\operatorname{tr}(d_2d_3)=+1$ the one Gram entry that is not a delta; the ninth cell is not a ninth gluon, $\operatorname{diag}(0,1,1,1)=\tfrac34\mathbb 1+\tfrac14D$; and the letters read on the matrices with the three tests and the empirical ground. -->
 
 <a href="articles_physics/the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html">The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge</a>
-<!-- what a line letter means below $M_{\mathrm{VR}}$, the second half of the pair whose first half is *The Three Lines in $\mathrm{SU}(4)$*: why the residual is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$, since two diagonal bosons require rank two and a rank-one group has one; the strong group never broken, $[D,X]=0$ on the spatial block, so the eight are exact zeros of the mass matrix; the nine slots of $3\otimes\bar3=8\oplus1$ printed before anything is subtracted, six off-diagonal and three diagonal with the trace excluded, so $9\to8$ is the same arithmetic as the companion article's $16\to15$ applied one size down; the two diagonal gluons as a space and not a pair, the left-invariant statement being that the lepton-line entry is $-3ia$ so the spatial-block Cartan is exactly the span of $d_2,d_3$, with $d_2=i\lambda_3^{\mathrm{emb}}$ exactly, $d_3$ a unit combination of both, equal individual norms and therefore no rescaling, and a Gram $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ of determinant $3$ whose eigenvalues $1$ and $3$ say the pair is a basis but a sheared one, the corpus itself calling $\operatorname{tr}(d_2d_3)=+1$ the array form of the statement that a line basis is a choice and the algebra is not; the ninth slot occupied rather than empty, since $\operatorname{diag}(0,1,1,1)-\tfrac34\mathbb 1=\tfrac14D$ identifies the singlet with the corner, which is why fifteen generators and not sixteen, with the three properties that separate the singlet from the octet and the reason a ninth gluon would be the same error as a fourth weak boson; the labels still coordinates, the group now made local, so $C_F=4/3$, $C_A=3$ and $T_R=\tfrac12$ are measurable against the letters that are not; the rank ledger $3=2+1=3$, correcting "the rank drops" as true of the simple factor and false of the algebra; fifteen checks. -->
+<!-- what a line letter means below $M_{\mathrm{VR}}$, the second half of the pair whose first half is *The Three Lines in $\mathrm{SU}(4)$*: why the residual is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$, since two diagonal bosons require rank two and a rank-one group has one; the strong group never broken, $[D,X]=0$ on the spatial block, so the eight are exact zeros of the mass matrix; the nine slots of $3\otimes\bar3=8\oplus1$ printed before anything is subtracted, six off-diagonal and three diagonal with the trace excluded, so $9\to8$ is the same arithmetic as the companion article's $16\to15$ applied one size down; the two diagonal gluons as a space and not a pair, the left-invariant statement being that the lepton-line entry is $-3ia$ so the spatial-block Cartan is exactly the span of $d_2,d_3$, with $d_2=i\lambda_3^{\mathrm{emb}}$ exactly, $d_3$ a unit combination of both, equal individual norms and therefore no rescaling, and a Gram $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ of determinant $3$ whose eigenvalues $1$ and $3$ say the pair is a basis but a sheared one, the corpus itself calling $\operatorname{tr}(d_2d_3)=+1$ the array form of the statement that a line basis is a choice and the algebra is not; the ninth slot occupied rather than empty, since $\operatorname{diag}(0,1,1,1)-\tfrac34\mathbb 1=\tfrac14D$ identifies the singlet with the corner, which is why fifteen generators and not sixteen, with the three properties that separate the singlet from the octet and the reason a ninth gluon would be the same error as a fourth weak boson; the labels still coordinates, the group now made local, so $C_F=4/3$, $C_A=3$ and $T_R=\tfrac12$ are measurable against the letters that are not; the rank ledger $3=3$, correcting "the rank drops" as true of the simple factor and false of the algebra; fifteen checks. -->
 
 ### Spin 1/2
 
@@ -2567,7 +2613,7 @@ that fixes no row. -->
 
 <!-- to write: *The Fluid Equations of the Strong Sector*, which would read the chiral condensate as a
      density and the eight connections as a flow. **Empty, and not for want of a case**: the fluid
-     reading exists once, in *Biquaternion Universe Primordial Force Relativistic Quantum Theory*, and
+     reading exists once, in *Biquaternion Universe Primordial Model Relativistic Quantum Theory*, and
      no article descends it to $\mathrm{SU}(3)$ yet. -->
 
 ## Biquaternion Universe Electroweak Force: Particular Cases
@@ -2675,7 +2721,7 @@ that fixes no row. -->
 ### The fluid's equations and their solutions
 
 <!-- to write: the electroweak sector's fluid equations. **Empty**: the fluid reading exists once, in
-     *Biquaternion Universe Primordial Force Relativistic Quantum Theory*, and no article descends it
+     *Biquaternion Universe Primordial Model Relativistic Quantum Theory*, and no article descends it
      to $\mathrm{SU}(2)\times\mathrm{U}(1)$. -->
 
 

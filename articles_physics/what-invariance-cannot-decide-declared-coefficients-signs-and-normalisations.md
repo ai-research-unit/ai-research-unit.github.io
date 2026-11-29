@@ -98,6 +98,6 @@ The sign is fixed by positivity and not by symmetry, and since the printed sign 
 - [The Invariant Density: Which Pairing the Action Can Integrate](the-invariant-density-which-pairing-the-action-can-integrate.html) — the forced coefficients, the basis statement, and the sign as one statement with Hermiticity.
 - [The Closure of the Term List: Dimension, Locality and the Count That Ends the Search](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html) — the count against which a declaration is visible.
 - [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) — why the filter fixes ratios and never scale.
-- [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html) — the four-of-five quartics and the sentence this article generalises.
+- [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) — the four-of-five quartics and the sentence this article generalises.
 - [The Rung Dictionary: What the General Symbols Mean at Each Rung](the-rung-dictionary-what-the-general-symbols-mean-at-each-rung.html) — where the conventions are tabulated for each rung.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html) — the trace norms that force the rescaling.

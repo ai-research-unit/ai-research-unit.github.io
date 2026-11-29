@@ -1,4 +1,4 @@
-# __Classification of the Bosons in the $\mathrm{SU}(4)$ Model: One Grid, Fifteen Generators, Nine Massless and Six Heavy__
+# __Classification of the Bosons in the Primordial Model: One Grid, Fifteen Generators, Nine Massless and Six Heavy__
 
 ## Introduction
 
@@ -37,7 +37,7 @@ $$
 
 **The zero above $M_{\mathrm{VR}}$ is exact and not a truncation.** With no condensate there is no direction for the mass form $M^{2}=2v^{2}\bigl[D,[D,\cdot\,]\bigr]$ to act on, so it is the zero operator on all fifteen; and an unbroken local symmetry forbids a vector mass at every order, so no loop restores one. **A reader who quotes "nine massless" for the $\mathrm{SU}(4)$ phase has quoted the broken phase's number**, and §*The Sextet, Which Is the Six Cells of the Mixed Band* gives the restructuring that changes it.
 
-**The model.** One model: **the $\mathrm{SU}(4)$ model**, set out in [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). **The name is stated first because every name here belongs to that model and to nothing else.** It is not the Standard Model's particle list and not a general classification of everything the algebra could describe: **it is the boson content of one group, on one grid, with one declaration.**
+**The model.** One model: **the $\mathrm{SU}(4)$ model**, set out in [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). **The name is stated first because every name here belongs to that model and to nothing else.** It is not the Standard Model's particle list and not a general classification of everything the algebra could describe: **it is the boson content of one group, on one grid, with one declaration.**
 
 **What is not in this model.** There is no $2\times2$ grid because there is no weak factor, and the neutral mixing that produces the photon needs two more neutral directions and a second vacuum. **The photon, the $Z$, the $W$'s and the $Z_R$ arrive at $M_{\mathrm{VR}}$**, and their classification is in the next section of the corpus. **This article classifies fifteen fields and it is complete when it has done so.**
 
@@ -55,7 +55,7 @@ $$
 
 **Where the numbers come from, in one line each.** The dimension comes from the cells: $16-1$, because the trace is removed. **The rank comes from the torus**: $iD$ and the two spatial diagonals. **The six comes from the mixed band**: the $t$ row and column off the corner, six cells, six generators, two per plane.
 
-**What the rank controls.** The number of fields that stay massless when the group breaks is the dimension of the stabiliser, and a direction in the torus keeps the torus: **the rank does not move, $3\to2+1=3$**. After the restructuring the surviving algebra is $\mathfrak{u}(3)$ — one object, of dimension $9$ and rank three. **So nine directions are massless and six are heavy, and the nine is exactly that algebra's dimension.** That is the whole relation between the numbers, and it is stated once here because every later count uses it.
+**What the rank controls.** The number of fields that stay massless when the group breaks is the dimension of the stabiliser, and a direction in the torus keeps the torus: **the rank does not move, $3\to3$**. After the restructuring the surviving algebra is $\mathfrak{u}(3)$ — one object, of dimension $9$ and rank three. **So nine directions are massless and six are heavy, and the nine is exactly that algebra's dimension.** That is the whole relation between the numbers, and it is stated once here because every later count uses it.
 
 **The rank is why two weak factors cannot be a subgroup.** $\operatorname{rank}\mathfrak{su}(4)=3$ and the four-factor phase needs five. **A subalgebra never outranks its algebra**, and this article's spectrum is the reason that sentence is not abstract: **three is all the diagonal room there is.**
 
@@ -180,7 +180,7 @@ $$
 32=2\cdot4^{2},
 $$
 
-where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3$ and $+1$. **The number is not free and it is the same for all six**, because the six differ only in which spatial line they occupy. **The full matrix, its diagonal form and the eigenvalue count are [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)**, and the physics of the six — the $K_L\to\mu e$ bound at $250\ \mathrm{TeV}$ and why they are heavy rather than gone — is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
+where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3$ and $+1$. **The number is not free and it is the same for all six**, because the six differ only in which spatial line they occupy. **The full matrix, its diagonal form and the eigenvalue count are [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)**, and the physics of the six — the $K_L\to\mu e$ bound at $250\ \mathrm{TeV}$ and why they are heavy rather than gone — is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
 
 ## The Spectrum: Fifteen Generators, Fifteen Particles
 
@@ -265,7 +265,7 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 | $T^{R}_{x}$ | $A_{tx}$, $A_{yz}$ | $32v^{2}$, $0$ | no |
 | the other four | the same pattern | $32v^{2}$, $0$ | no |
 
-**A sum of a heavy and a massless state is a coherence, not a particle**, and that is why these six are absent from the spectrum table. **They are the six that the four-factor phase will name, and they are not six particles here.** The theorem is [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html); the reading is [The Real $\mathfrak{so}(4)$ Inside the Fifteen](the-su4-model-four-lines-fifteen-generators-one-declaration.html).
+**A sum of a heavy and a massless state is a coherence, not a particle**, and that is why these six are absent from the spectrum table. **They are the six that the four-factor phase will name, and they are not six particles here.** The theorem is [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html); the reading is [The Real $\mathfrak{so}(4)$ Inside the Fifteen](the-primordial-model-four-lines-fifteen-generators-one-declaration.html).
 
 ## Where the Five Names of the Corner Come From
 
@@ -406,9 +406,9 @@ Fifteen, and not twenty-one at this scale. **The four particles $W^{\pm}$, $Z$ a
 
 ## Further Reading
 
-- [The $\mathrm{SU}(4)$ Model](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The group, the declaration, and the real $\mathfrak{so}(4)$ inside the fifteen.
+- [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The group, the declaration, and the real $\mathfrak{so}(4)$ inside the fifteen.
 - [The Counts of the Fifteen](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html). The vocabulary: cell, pair, array, direction.
 - [Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html). Every generator printed.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). Where $32v^{2}$ on six planes comes from.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). Where $32v^{2}$ on six planes comes from.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six, their bound, and why they are heavy rather than gone.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). Where the four absent particles come from.

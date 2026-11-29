@@ -34,7 +34,7 @@ $$
 
 **What this article is not.** It is not a derivation of the weak force from $\mathrm{SU}(4)$. **It is a proof that the weak force cannot come from inside $\mathrm{SU}(4)$, together with a construction in which it comes from the outside at the restructuring.** The difference between those two sentences is the whole content of the migration.
 
-**Where the rest is.** The breaking that this article interprets is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The sextet whose closures are proved here is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) and [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The grammar of *survives*, *breaks* and *arrives* is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The scales are [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The internal working note with the full arithmetic is [Rank Five From Three](../articles_internal/structures/structure-weak-force-as-side-effect.html).
+**Where the rest is.** The breaking that this article interprets is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The sextet whose closures are proved here is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) and [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The grammar of *survives*, *breaks* and *arrives* is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The scales are [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The internal working note with the full arithmetic is [Rank Five From Three](../articles_internal/structures/structure-weak-force-as-side-effect.html).
 
 ## What a Restructuring Must Deliver
 
@@ -81,7 +81,7 @@ $$
 
 | subgroup | structure | rank | branching of the $\mathbf{15}$ |
 | --- | --- | --- | --- |
-| $\mathrm{U}(3)$ | $\mathrm{SU}(3)\times\mathrm{U}(1)$ | $2+1=3$ | $\mathbf 8_0\oplus\mathbf 1_0\oplus\mathbf 3_{+4}\oplus\bar{\mathbf 3}_{-4}$ |
+| $\mathrm{U}(3)$ | one algebra, kernel of $\operatorname{ad}(iD)$ | $3$ | $\mathbf{9}_0\oplus\mathbf{3}_{+4}\oplus\bar{\mathbf{3}}_{-4}$ |
 | $\mathrm{S}(\mathrm{U}(2)\times\mathrm{U}(2))$ | $\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{U}(1)$ | $1+1+1=3$ | $(\mathbf3,\mathbf1)_0\oplus(\mathbf1,\mathbf3)_0\oplus(\mathbf1,\mathbf1)_0\oplus(\mathbf2,\mathbf2)_{\pm2}$ |
 
 **Row one buys the spatial block plus one abelian factor. Row two buys weak-times-weak plus one abelian factor. Neither buys the spatial block *and* weak**, because the block needs two ranks and weak needs two, and four exceeds three. **Two ways to spend three ranks, not two halves of five.**
@@ -306,9 +306,9 @@ Two theorems are not one theorem twice. Charge closes the composite by quantum n
 
 ## Further Reading
 
-- [The Restructuring of the Primordial Force: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The theorem half of the restructuring.
+- [The Restructuring of the Primordial Model: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The theorem half of the restructuring.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six states, their mass, and the bound that fixes $M_{\mathrm{VR}}$.
 - [The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The identities, the mass table, and the two closures in full.
 - [The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The grammar this article uses.
 - [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The scale ledger and the interface with the left–right corpus.
-- [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The multiplet, and the sentence about the corpus having no algebraic guidance for it.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The multiplet, and the sentence about the corpus having no algebraic guidance for it.
