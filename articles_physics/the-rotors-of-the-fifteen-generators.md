@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Exponentiate a generator and the result is an element of the group. Whether that element is a **rotor** is a second question, and it has no answer until a real space and a form are named. This article names them, block by block, for the fifteen generators of the $\mathrm{SU}(4)$ model.
+Exponentiate a generator and the result is an element of the group. Whether that element is a **rotor** is a second question, and it has no answer until a real space and a form are named. This article names them, block by block, for the fifteen generators of the Primordial Model.
 
 **The answer, in three lines.** Three generators turn the carrier's three-space: their exponentials are rotors of ordinary space. Three turn the four-space of the quartet, mixing the lepton line with a spatial line: their exponentials are rotors of the quartet and not of space. Nine are not real matrices at all, so their exponentials move the real quartet off itself. And no generator of the fifteen has a Lorentz boost as its exponential, for a reason that fits in one line: a boost preserves the algebra's norm and is not unitary, and every element of the group is unitary.
 

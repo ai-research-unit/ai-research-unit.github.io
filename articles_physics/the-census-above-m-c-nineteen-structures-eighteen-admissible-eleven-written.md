@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The claim, and its scope.** In this corpus's $\mathrm{SU}(4)$ model — one connection, sixteen Weyl fields, one Hermitian $4\times4$ scalar, and the coefficient declarations the corpus makes — the group admits **nineteen** structures at dimension four or below. **Eighteen are admissible**, because the rule's fourth condition removes the total derivative. **Seventeen survive canonical normalisation**, which removes a second scalar kinetic term. **Eleven carry a nonzero coefficient**, and the other six are declared zero and printed with their warrants.
+**The claim, and its scope.** In this corpus's Primordial Model — one connection, sixteen Weyl fields, one Hermitian $4\times4$ scalar, and the coefficient declarations the corpus makes — the group admits **nineteen** structures at dimension four or below. **Eighteen are admissible**, because the rule's fourth condition removes the total derivative. **Seventeen survive canonical normalisation**, which removes a second scalar kinetic term. **Eleven carry a nonzero coefficient**, and the other six are declared zero and printed with their warrants.
 
 **Four numbers, and each one names a filter.** A number is a claim only when its filter is attached, and the corpus quotes different numbers at different rungs. **This article keeps the ladder explicit: candidates, admissible, canonical, written.** A reader who wants a different total can read the ladder at the rung that matches those conventions.
 

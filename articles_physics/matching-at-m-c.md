@@ -6,7 +6,7 @@
 
 **The scale, defined once.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, and the event it names is a switch: **above it the gauge group is $\mathrm{SU}(4)$ and the primordial force holds; below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Standard Model holds.** The two regimes do not overlap, and this article is the one place where both are written on the same page.
 
-**The question.** At what scale does the $\mathrm{SU}(4)$ model stop, what exactly is handed over at that scale, and where does each mass in the final spectrum come from?
+**The question.** At what scale does the Primordial Model stop, what exactly is handed over at that scale, and where does each mass in the final spectrum come from?
 
 **The answer.**
 

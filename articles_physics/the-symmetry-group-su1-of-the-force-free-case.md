@@ -43,7 +43,7 @@ $$
 $$
 with $T_{a}$ a basis of the group's Lie algebra and $\kappa$ the coupling. The *count* of the category is the number of these generators that the category gauges, $\dim\mathfrak{g}$.
 
-This is the definition the neighbouring categories use, and it is the only one that puts them on a common scale. The primordial force is fifteen generators because its connection has fifteen components, the strong force is eight because its connection has eight, and the count is what the phrase "the $\mathrm{SU}(4)$ model" and the phrase "the $\mathrm{SU}(3)$ wall" each report. A category is then characterised by its rung, and the rungs are ordered by the count.
+This is the definition the neighbouring categories use, and it is the only one that puts them on a common scale. The primordial force is fifteen generators because its connection has fifteen components, the strong force is eight because its connection has eight, and the count is what the phrase "the Primordial Model" and the phrase "the $\mathrm{SU}(3)$ wall" each report. A category is then characterised by its rung, and the rungs are ordered by the count.
 
 **Proposition (the free layer gauges nothing).** The free layer's coupling vanishes at every vertex, so its connection is absent and its count is zero.
 

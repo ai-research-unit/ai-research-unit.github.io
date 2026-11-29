@@ -102,7 +102,7 @@ with the axis taken along $\vec e_z$ for the check. It is idempotent, $\tilde\Pi
 
 ### The operator: the bosons of the connection
 
-**Vector bosons are the carrier read as a field.** The photon, $W^{+}$, $W^{-}$ and $Z$ are components of connections in $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$: the central slot carries the temporal component, $\mathfrak{k}$ the three spatial ones, and the transformation law is the conjugation above. In the $\mathrm{SU}(4)$ model the connection has fifteen directions, nine massless above $M_{\mathrm{VR}}$ and six heavy; the six are the leptoquarks, and the article that classifies them reads each of the fifteen as a cell of one grid. **The gluons enter as a residual reading of the same fifteen, and the three lines are a coordinate label on the fifteen rather than a charge.**
+**Vector bosons are the carrier read as a field.** The photon, $W^{+}$, $W^{-}$ and $Z$ are components of connections in $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$: the central slot carries the temporal component, $\mathfrak{k}$ the three spatial ones, and the transformation law is the conjugation above. In the Primordial Model the connection has fifteen directions, nine massless above $M_{\mathrm{VR}}$ and six heavy; the six are the leptoquarks, and the article that classifies them reads each of the fifteen as a cell of one grid. **The gluons enter as a residual reading of the same fifteen, and the three lines are a coordinate label on the fifteen rather than a charge.**
 
 **The mass of a vector is not a vector statement.** The Proca mass is an input, written $k_m$ and put in by hand; above $M_{\mathrm{VR}}$ the $\mathrm{SU}(4)$ mass form is the commutator double bracket $2v^{2}[D,[D,\cdot\,]]$, which vanishes when the condensate does. **The carrier supplies the three states and not their splitting, which is why the third polarization exists at every mass and why its energy depends on the mass.**
 
@@ -116,7 +116,7 @@ so spin two is built from the spin-one carrier by a symmetric square and a remov
 
 ### The state: the fermions
 
-**Fermions are the ideal read as a field.** Sixteen Weyl fields in the $\mathrm{SU}(4)$ model, the quarks and the leptons, the electron and the neutrinos. **Chirality is a property of the carrier and not of the algebra: left multiplication carries the chiral spinor $(\tfrac12,0)$, and its conjugate $(0,\tfrac12)$ is the conjugate module, with a conjugate-linear action, and not a complex module of $\mathbb{B}$ at all. The framework therefore has one chiral spinor carrier and reaches the other chirality by conjugation.**
+**Fermions are the ideal read as a field.** Sixteen Weyl fields in the Primordial Model, the quarks and the leptons, the electron and the neutrinos. **Chirality is a property of the carrier and not of the algebra: left multiplication carries the chiral spinor $(\tfrac12,0)$, and its conjugate $(0,\tfrac12)$ is the conjugate module, with a conjugate-linear action, and not a complex module of $\mathbb{B}$ at all. The framework therefore has one chiral spinor carrier and reaches the other chirality by conjugation.**
 
 **The statistics sign is a property of the carrier as well.** The exchange sign is $(-1)^{2s}$, and the algebra separates the two cases by the action of $-e_t$: it acts as $-1$ on the ideal and trivially on the centre and on $\mathfrak{k}$. **The module and the adjoint sector track the two integrality classes, so the sign is read off the carrier and the spin–statistics theorem is not needed to see which side a field is on.**
 

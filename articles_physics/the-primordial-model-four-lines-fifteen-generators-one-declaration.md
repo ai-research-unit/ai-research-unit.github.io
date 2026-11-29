@@ -313,7 +313,7 @@ $$
 
 of real dimension $4+4+16=24$, in blocks of size $2,2,4$. **Its automorphism group has Lie algebra $\mathfrak{su}(2)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(4)$, of dimension $3+3+15=21$** — three factors in all, and still not one group.
 
-**Why it is demoted, in one paragraph.** The theorem forces a **product group** in a representation the corpus does not use. **The model here is one simple group**, so a theorem that forces a product is a theorem about a different object. **It is neither evidence against the $\mathrm{SU}(4)$ model nor evidence for it**, and it is recorded so that the citation is not mistaken for support.
+**Why it is demoted, in one paragraph.** The theorem forces a **product group** in a representation the corpus does not use. **The model here is one simple group**, so a theorem that forces a product is a theorem about a different object. **It is neither evidence against the Primordial Model nor evidence for it**, and it is recorded so that the citation is not mistaken for support.
 
 **What survives from it, and is independent.** The Hermitian part of the corpus's operator layer is the single Jordan algebra $J_4(\mathbb C)$ of dimension sixteen, **whose derivation algebra is $\mathfrak{su}(4)$ of dimension fifteen.** That computation does not depend on the theorem: it is one Jordan algebra against four, and it is the corpus's own.
 

@@ -5,7 +5,7 @@
 **The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks.** The kernel's nine directions stay massless — $\mathfrak{u}(3)$, one object, not an octet beside an abelian direction;
 six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$.
 
-**The model.** One model: the $\mathrm{SU}(4)$ model, set out in [The Primordial Model: Four Lines, Fifteen Generators, Rank
+**The model.** One model, the Primordial Model, set out in [The Primordial Model: Four Lines, Fifteen Generators, Rank
 Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). **Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
 nothing else.** There is no weak factor in the algebra and no weak connection in the ledger: $W^{\pm}$, $Z$, $Z_R$ and the photon are not directions of this
 model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring, in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
