@@ -188,7 +188,7 @@ The count jumps at $M_{\mathrm{VR}}$ and falls twice, and the jump is the point:
 
 | check | computation | result |
 |---|---|---|
-| the connections | $15$ above, $8+1+3+3$ after $M_{\mathrm{VR}}$ | $15$, then $15$ |
+| the connections | $15$ above, $9+3+3$ after $M_{\mathrm{VR}}$ | $15$, then $15$ |
 | the couplings | one per simple factor | $1$ above; $4$ at $M_{\mathrm{VR}}$; $3$ between $M_{\mathrm{VR}}$ and $M_W$; $2$ below $M_W$ |
 | the orthogonality | $A_R^{2}+A_{B-L}^{2}=B'^{2}$ | gives $g_Y^{-2}=g_R^{-2}+(2g_{B-L})^{-2}$ |
 | the electromagnetic limit | $1/e^{2}=1/g^{2}+1/g_Y^{2}$ | reproduces $\tan\theta_W=g_Y/g$ |

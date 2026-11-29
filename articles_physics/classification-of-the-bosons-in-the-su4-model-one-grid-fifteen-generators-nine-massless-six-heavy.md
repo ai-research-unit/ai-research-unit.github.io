@@ -55,7 +55,7 @@ $$
 
 **Where the numbers come from, in one line each.** The dimension comes from the cells: $16-1$, because the trace is removed. **The rank comes from the torus**: $iD$ and the two spatial diagonals. **The six comes from the mixed band**: the $t$ row and column off the corner, six cells, six generators, two per plane.
 
-**What the rank controls.** The number of fields that stay massless when the group breaks is the dimension of the stabiliser, and a direction in the torus keeps the torus: **the rank does not move, $3\to2+1=3$**. After the restructuring the surviving algebra is the strong group plus one abelian direction, $\mathfrak{su}(3)\oplus\mathfrak{u}(1)=\mathfrak{u}(3)$, of dimension $8+1=9$ and rank three. **So nine directions are massless and six are heavy, and the nine is exactly that algebra's dimension.** That is the whole relation between the numbers, and it is stated once here because every later count uses it.
+**What the rank controls.** The number of fields that stay massless when the group breaks is the dimension of the stabiliser, and a direction in the torus keeps the torus: **the rank does not move, $3\to2+1=3$**. After the restructuring the surviving algebra is $\mathfrak{u}(3)$ — one object, of dimension $9$ and rank three. **So nine directions are massless and six are heavy, and the nine is exactly that algebra's dimension.** That is the whole relation between the numbers, and it is stated once here because every later count uses it.
 
 **The rank is why two weak factors cannot be a subgroup.** $\operatorname{rank}\mathfrak{su}(4)=3$ and the four-factor phase needs five. **A subalgebra never outranks its algebra**, and this article's spectrum is the reason that sentence is not abstract: **three is all the diagonal room there is.**
 
@@ -72,10 +72,10 @@ $$
 $$
 \underbrace{6}_{\text{mixed cells}}+\underbrace{9}_{3\times3}+\underbrace{1}_{(t,t)}=16 ,
 \qquad
-\underbrace{6}_{\text{move }e_t}+\underbrace{8}_{\text{fix }e_t}+\underbrace{1}_{B-L}=15 .
+\underbrace{6}_{\text{move }e_t}+\underbrace{9}_{\text{fix }e_t}=15 .
 $$
 
-**The second line counts cells, one generator per cell, and it is not a decomposition of the fifteen.** The notation invites the reading $15=8+1+6$, and the reading is wrong twice over. **First, $\mathfrak{su}(4)$ is simple**, so the fifteen have no blocks; a sum of blocks is a statement about a subgroup, and a subgroup is something a person names. **Second, the eight and the one close under brackets and the six do not**, so the summands are not even of one kind. **The line is a sorting of cells by whether the cell moves $e_t$.**
+**The line counts by one question: does the cell move $e_t$?** Six do and nine do not, and the nine is the stabiliser $\mathfrak{u}(3)$, one object. **It is not a decomposition of the fifteen**: $\mathfrak{su}(4)$ is simple, so the fifteen have no blocks, and a sum of blocks would be a statement about a subgroup. **Nor is the nine ever written above $M_{\mathrm{VR}}$ as an octet beside an abelian direction** — that split needs the frame $D$, and the frame is the restructuring. **The only decomposition the model uses is $15=9+6$.**
 
 **The three planes $\{r,g\},\{r,b\},\{g,b\}$ hold the six off-diagonal arrays of the spatial block, two per plane.** **The three mixed planes $\{t,r\},\{t,g\},\{t,b\}$ hold the six arrays that move $e_t$, two per plane.** The $3\times3$ block's diagonal and the $(t,t)$ corner together hold the three Cartan directions, and **no single generator holds the corner**: each of the three occupies the corner and one spatial cell, which is why there are four diagonal cells and three diagonal generators. **The sum of the three, $D=M_x+M_y+M_z$, is the direction that makes the trace vanish, and it is a sum and not a member.** **The words *gluon* and *leptoquark* are the broken phase's, and §*The Names, and Which Phase They Belong To* below says exactly what they are on deposit for.**
 
@@ -195,10 +195,10 @@ where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3
 | $X^{r},X^{g},X^{b}$ | $3$ | $\mathbf 3$ | $+\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ column, below the corner |
 | $\bar X^{r},\bar X^{g},\bar X^{b}$ | $3$ | $\bar{\mathbf 3}$ | $-\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ row, right of the corner |
 
-**The total, counted twice.** By particle the rows sum to $8+1+3+3=15$. **By fate** they sum to
+**The total, counted twice.** By particle the rows sum to $9+3+3=15$. **By fate** they sum to
 
 $$
-\underbrace{8+1}_{9\ \text{massless}}+\underbrace{3+3}_{6\ \text{heavy}}=15 .
+\underbrace{9}_{\text{massless}}+\underbrace{3+3}_{6\ \text{heavy}}=15 .
 $$
 
 **Two zeros and one reason.** The gluons and $B'$ are massless because **no vacuum of this model breaks the strong group or $B-L$**: the condensate that does the breaking carries $B-L=0$ on the spatial block and its action on the $(t,t)$ direction is the one it uses to eat the sextet. **Everything that ever gives $B'$ a mass happens downstream**, when a second vacuum mixes it with directions this model does not have. **A spectrum that gave two different reasons for the two zeros would be wrong about one of them**, and the honest statement is that both zeros are the same zero: the symmetric phase has fifteen massless fields and the restructuring gives mass to exactly six.
@@ -334,28 +334,28 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 | its diagonal cells | $4$ cells, one trace removed | $3$ generators |
 | its generators | $16-1$ | $15$ |
 | its four blocks | $6+9+1$ cells | $16$ |
-| its generators by block | $6+8+1$ | $15$ |
+| its generators by block | $6+9$ | $15$ |
 | the corner | $(t,t)$ entry against the trace over the triplet index | $-3$ against $1+1+1$ |
 | the trace over the quartet | $-3+1+1+1$ | $0$ |
 | the sextet | $3$ pairs $\times2$ directions | $6$ |
 | the sextet's charge | $\tfrac12\bigl(\tfrac13-(-1)\bigr)$ | $\pm\tfrac23$ |
 | the gluons | $6$ off-diagonal $+\,2$ Cartan | $8$ |
 | the mass eigenvalue | $2\bigl(-3-1\bigr)^{2}$ | $32$ |
-| the massless count | $8+1$ | $9$ |
+| the massless count | the nine, unsplit | $9$ |
 | the sextet's mass above $M_{\mathrm{VR}}$ | no vacuum, unbroken symmetry | $0$ |
 | the massless count above $M_{\mathrm{VR}}$ | all fifteen | $15$ |
 | the heavy count | $3+3$ | $6$ |
-| the spectrum by particle | $8+1+3+3$ | $15$ |
+| the spectrum by particle | $9+3+3$ | $15$ |
 | the spectrum by fate | $9+6$ | $15$ |
 | the cells touching $t$ | $1+3+3$ | $7$ |
 | the block that does not | $8$ | $8$ |
 | the eaten components of $Ξ$ | one per heavy generator | $6$ |
 | the rank | maximal torus | $3$ |
-| the surviving algebra after the restructuring | $\mathfrak{su}(3)\oplus\mathfrak u(1)$, $8+1$ | $9=\dim$ |
+| the surviving algebra after the restructuring | $\mathfrak u(3)$ | $9=\dim$ |
 | the heavy count as the complement | $15-9$ | $6$ |
 | the six $\mathfrak{so}(4)$ arrays on the grid | each half mixed, half spatial | no cells |
 | the off-diagonal and diagonal split | $12+3$ | $15$, the same in both phases |
-| the branching below $M_{\mathrm{VR}}$ | $\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ | $8+3+3+1=15$ |
+| the branching below $M_{\mathrm{VR}}$ | $\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ | $9+6=15$ |
 | the octet's composition | six spatial planes $+$ two Cartan | $8$ |
 | the vector count across the restructuring | $15$ massless, then $9+6$ | $15$, unchanged |
 | the Cartan charge of a diagonal direction | $[H,H']=0$ | $0$ |

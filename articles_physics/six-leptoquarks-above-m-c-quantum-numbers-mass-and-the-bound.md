@@ -67,8 +67,8 @@ $$
 **One block of the fifteen.** The decomposition of the adjoint under the stabiliser of the lepton line is
 
 $$
-\mathfrak{su}(4)=\underbrace{\mathfrak{su}(3)}_{\mathbf 8_0}\oplus\underbrace{\mathbb R\,iD}_{\mathbf 1_0}\oplus\underbrace{\mathfrak m}_{\mathbf 3_{4/3}\oplus\bar{\mathbf3}_{-4/3}},
-\qquad 15=8+1+6 .
+\mathfrak{su}(4)=\underbrace{\mathfrak{u}(3)}_{\mathbf 9_0}\oplus\underbrace{\mathfrak m}_{\mathbf 3_{4/3}\oplus\bar{\mathbf3}_{-4/3}},
+\qquad 15=9+6 .
 $$
 
 **The $B-L$ values are forced by the index structure.** A leptoquark plane carries one lepton index and one spatial index; the lepton has $B-L=-1$ and a spatial line has $B-L=+\tfrac13$, so the difference is

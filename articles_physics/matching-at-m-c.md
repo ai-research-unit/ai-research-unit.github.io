@@ -178,8 +178,8 @@ $$
 
 | claim | check | result |
 | --- | --- | --- |
-| the group at $M_{\mathrm{VR}}$ | dimension $8+1+3+3$ | $15$, rank $5$ |
-| the massless count at $M_{\mathrm{VR}}$ | $8+1$ | $9$ |
+| the group at $M_{\mathrm{VR}}$ | dimension $9+3+3$ | $15$, rank $5$ |
+| the massless count at $M_{\mathrm{VR}}$ | the nine, unsplit | $9$ |
 | the vector ledger | $15-6$ | $9$ |
 | the sextet's mass | $16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$ | bounded by $250$ TeV |
 | the ordering | one breaking, then the Standard Model's | $M_{\mathrm{VR}}>v$ |

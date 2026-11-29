@@ -160,9 +160,9 @@ $$
 **The coincidence, stated plainly.**
 
 $$
-\underbrace{15}_{\mathfrak{su}(4)}=\underbrace{8+1}_{9}+\underbrace{6}_{\mathfrak m},
+\underbrace{15}_{\mathfrak{su}(4)}=\underbrace{9}_{\mathfrak{u}(3)}+\underbrace{6}_{\mathfrak m},
 \qquad
-\underbrace{15}_{\text{endpoint}}=\underbrace{8+1}_{9}+\underbrace{3+3}_{6}.
+\underbrace{15}_{\text{endpoint}}=\underbrace{9}_{\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}}+\underbrace{3+3}_{6}.
 $$
 
 **The same fifteen, the same nine, and the same six — split two ways.** In the first split the six is a complement and is *not* closed; in the second the six is two factors and *is* closed. **The numbers agree and the algebra does not**, which is exactly the configuration that produces a plausible and wrong story.
@@ -237,7 +237,7 @@ $$
 | the two subgroups | $9+7-4$ | span $12$, intersection $4$ |
 | the intersection | $A_{xy},A_{xz},A_{yz},iD$ | group rotations plus $B-L$ |
 | the joint closure | span plus brackets | $15$, all of $\mathfrak{su}(4)$ |
-| the dimension coincidence | $8+1+6=8+1+3+3$ | $15=15$ |
+| the dimension coincidence | $9+6=9+3+3$ | $15=15$ |
 | the difference | closure of the six | open $9$ against closed $6$ |
 
 ## Distinctions That Are Easy to Lose

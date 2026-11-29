@@ -1665,11 +1665,24 @@ completeness claim. -->
 audit by rows instead of by the display, eleven rows against the numbers that fix them, and the two counts of
 the vertices and the blocks set side by side with the broken phase's fifty-three and twenty. -->
 
-### The Approximations
+### The Particular Cases and Approximations
 
-<!-- to write: *The Approximations: What the Unbroken Lagrangian Does Not Contain*, which lists the four absences — no
-electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale — and states for each what the
-phase would have to acquire for it to appear. -->
+<!-- two kinds of statement, and the difference is the difference between a value and an absence. **A particular
+     case** fixes a constant inside the eleven rows and moves no row; **an approximation** names what the return
+     to a limiting regime drops. **The one particular case of this phase is the no-force case, $g_{4}\to0$**, and
+     it stands in its own category, *Biquaternion Universe Primordial Force: Particular Cases*, immediately
+     below, under that category's *The action* — where the adapted Lagrangian is written row by row and the
+     counts $11\to11$, $7\to2$ and $15\to14$ are read off it. **The rule that separates the two categories**:
+     this band says what the phase *is* — the group, the fifteen, the sixteen, the eleven rows — and every
+     article that takes one value of a constant and reads the expression at that value stands in the
+     particular-cases category. **A particular case is not an approximation**, and the corpus keeps them apart
+     because an approximation has a truncation error and a value has none.
+
+     Then *The Approximations: What the Unbroken Lagrangian Does Not Contain*, to write, which lists the four
+     absences — no electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale — and
+     states for each what the phase would have to acquire for it to appear. -->
+
+
 
 ## Biquaternion Universe Primordial Force Relativistic Quantum Theory
 
@@ -1787,6 +1800,99 @@ phase would have to acquire for it to appear. -->
 
 <a href="articles_physics/su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity</a>
 <!-- the primordial action read as a fluid, the block's missing hydrodynamics: the four densities are the scalar matrix's eigenvalues and the velocity is its frame's covariant logarithmic derivative $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$, so the kinetic term decouples into the four densities' gradients plus the frame's rotation weighted by $(\rho_{k}-\rho_{l})^{2}$ — the connection reaching the frame and never the densities, and the $\mathrm{U}(1)$ direction invisible to a Hermitian condensate; the vorticity is the fifteen connections' curvature, a fundamental field with its own equation rather than the derived object it was at all eight matter rungs; continuity and Helmholtz covariant with the ordinary versions failing by one and the same term, the connection contracted with the field it transports, and no combination of the fifteen ordinarily conserved because a closed combination would be a central element of a simple algebra; the Gauss law as the constraint in place of an incompressibility, since the fifteen have no mass term; the six heavy vectors as the six frame directions the vacuum's eigenvalue splitting singles out, with mass $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$, the Higgs mechanism read as the frame's inertia against a density difference; $\theta_{4}$ as the flow's helicity, a total derivative absent from the equations -->
+
+## Biquaternion Universe Primordial Force: Particular Cases
+
+<!-- **Above VR only**, like the band it serves: every article here is a value taken inside the primordial
+     action and read at that value, and none of them leaves the SU(4) regime. **The rule is the strong sector's
+     rule**: the parent category says what the phase *is* — the group, the fifteen connections, the sixteen Weyl
+     fields, the eleven rows, the seven vertex types, the fifteen constants — and every article that **fixes one
+     constant and reads the expression at that value** stands here. **A case is a choice made inside the general
+     display**, and the choice is always a value and never a deletion: the row list is the same before and after,
+     and a truncation would be an approximation, which belongs one category up.
+     **What the category must not be confused with.** Below VR stands *Biquaternion Universe Vacuum Restructuring
+     (VR)*, where the vacuum is taken and masses appear; nothing here takes a vacuum, so nothing here has a
+     mass built from a coupling. **Above VR the only constants available to fix are the fifteen of the complete
+     Lagrangian**, and the first of them to be fixed is the coupling, which is why the category opens with the
+     no-force case. **One article so far**, and the four sections after it are empty with their reasons stated:
+     a case can be worked entirely in the action, and the field equation, the apparatus, the applications and
+     the fluid are what a *second* value would need in order to be followed that far. -->
+
+### The action
+
+<!-- one, and it is the whole reason the category exists: the complete Lagrangian of the phase with $g_{4}=0$
+     written out in full and read row by row. **The case is a substitution, not a rewrite**: $F$ loses its
+     commutator, the two covariant derivatives become ordinary ones, and the other eight rows are copied
+     character for character, so the display is the parent expression with three rows' insides changed and the
+     eleven rows are eleven before and after. **The counts are read off that one display** — $11\to11$ rows,
+     $7\to2$ interaction types, $15\to14=2+4+8$ constants, $4\to3$ blocks — and the article carries the table
+     that attributes each count to the row it comes from. **The point the case is made to show**: the move is a
+     point and not a ray, because above VR no mass is built from a coupling, so nothing has to be held while
+     $g_{4}$ goes to zero. **The two survivors are the two the derivative does not feed**, the quartic and the
+     Yukawa, which is why the case is force-free and not free; **and the names of the below-VR equations are
+     refused**: the structures that remain are a free abelian connection equation, a free massless Weyl equation
+     and a free real-scalar equation, and Maxwell, Dirac and Klein–Gordon denote particles that do not exist
+     above VR. **The no-Proca argument closes it**: a vector mass is not $\mathrm{SU}(4)$-invariant, the census
+     refuses the row, and a particular case cannot create a row it is not given. -->
+
+<a href="articles_physics/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Fifteen Constants to Fourteen and No Proca Equation</a>
+<!-- the complete Lagrangian with the one coupling set to zero, written once: the abelian curvature, the sixteen
+     free Weyl kinetic terms, the sixteen-component free scalar kinetic term, the two quadratics and four
+     quartics unchanged, the two Yukawa structures unchanged, the fixing, the free ghosts and the angle; then a
+     row-by-row table against the parent expression; then why the move is a point and not a ray ($\mu_{\Phi}^{2}$,
+     $\mu_{2}^{2}$, $\lambda_{1}$–$\lambda_{4}$, $y$, $y'$ are independent and no $m=gv$ exists above VR); then
+     what the value does to the algebra (structure constants leave the curvature, the local symmetry is fifteen
+     commuting phase rotations, global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting); then
+     the five types that die and the two that survive with the reason — the covariant derivative feeds five and
+     the quartic and Yukawa carry no derivative; then the four two-point equations at $g_{4}=0$ with their
+     counts and masses, the $M^{2}\operatorname{tr}A A$ objection answered by the census having been taken
+     before the move, and the refusal of the three below-VR equation names; then the counts $11\to11$,
+     $7\to2$, $15\to14$, $4\to3$ with the union check $2+4+8=14$; then what the case is not — not a switched-off
+     process, not a weak-coupling limit (the abelian algebra is not a finite-order statement), not a shorter
+     field list. -->
+
+### The field equation and its solutions
+
+<!-- to write: *The Field Equation at $g_{4}=0$: Fifteen Abelian Connection Equations, Sixteen Massless Weyl
+     Equations and Sixteen Massive Scalar Equations*. **Empty, and the reason is not that the equations are
+     unknown**: they are the four two-point structures tabulated in the action article, and writing them out is
+     transcription. What is missing is what an article would have to add — that the scalar equations are exact
+     and decouple in the trace and traceless parts *at every value of $g_{4}$*, so the solution set of the case
+     is not a limit of the general one; and that the fifteen connection equations have fifteen independent
+     currents, which are zero in the case and no longer zero at any $g_{4}\neq0$. **That second statement is the
+     one worth an article**, because it is where the case differs from the general display in a way a reader can
+     test. -->
+
+### The quantum apparatus
+
+<!-- to write: *The Feynman Rules at $g_{4}=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to
+     Satisfy*. **Empty, and the count is trivial on purpose** — the vertex list keeps rows $6$–$11$ and loses
+     the five gauge types, so the apparatus is two vertices and five propagators. **The interesting part is the
+     one this category would have to argue**: the Slavnov–Taylor identities of the case are those of fifteen
+     commuting phase rotations, and they are not the $g_{4}\to0$ limit of the $\mathrm{SU}(4)$ identities,
+     because the structure constants that appear in them vanish identically rather than approximately. **A
+     reader who wants the general rules reads them in the band above**, where they are written for $g_{4}\neq0$. -->
+
+### The applications
+
+<!-- to write: none, and the absence is the content. **An application needs a force**: the fifteen connections
+     carry no charge in this case, the fermions are massless, and the scalar's only coupling is its own quartic,
+     so there is no scattering, no bound state and no running to compute — the one loop of the abelian case is
+     free, and a free loop is a determinant rather than a prediction. **The section is kept because a second
+     particular case would fill it**, and because a reader looking for the primordial force's applications should
+     find the statement that they cannot exist at $g_{4}=0$ rather than an empty space. -->
+
+### The fluid's equations and their solutions
+
+<!-- to write: none, and for the same reason stated in the band above. **The fluid reading is the polar chart of
+     the action, and the chart does not need the coupling**: it is a reparametrisation of the sixteen real
+     components, so the transport identity, the four densities and the vorticity survive at $g_{4}=0$ unchanged.
+     What does not survive is the **vorticity's source**: $\Omega$ carries the connection, and with $g_{4}=0$ the
+     fifteen vorticities are gradients of fifteen phases and the flow is irrotational in every one of them.
+     **That statement is worth an article and is not written**, and it belongs here rather than in the band
+     above, because it is a property of the value and not of the phase. -->
+
+
 
 ## Biquaternion Universe Vacuum Restructuring (VR)
 
@@ -4168,13 +4274,13 @@ that fixes no row. -->
 ### Twistor Space as the Arena
 
 <a href="articles_physics/the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena.html">The Weyl Curvature Hypothesis and Twistor Space as the Arena</a>
-<!-- the hypothesis stated in its four claims and against inflation and against the generic BKL singularity; the split of the Riemann tensor and why only the trace-free part carries the arrow; the two exact computations, every Friedmann–Lemaître metric having all 256 components of the Weyl tensor identically zero while its Ricci part is $-3\ddot a/a$, and Schwarzschild having $C_{abcd}C^{abcd}=48M^{2}/r^{6}$; the framework's split verdict, the scale-factor route being conformally flat so that the hypothesis is true by construction and therefore empty, the frame route giving a Weyl tensor that is a functional of a frame field the algebra does not generate; the twistor programme as a different theory and not a reformulation, projective twistor space, the incidence relation, the Penrose transform, the nonlinear graviton and the Ward correspondence, and the googly problem as the exact place where a construction encoding one chirality cannot state a hypothesis about the whole tensor; the three senses of the word collected and distinguished; Penrose's fine-tuning estimate and the BKL contrast; and the checks, which are two metric computations and no twistor computation.
+<!-- the hypothesis stated in its four claims and against inflation and against the generic BKL singularity; the split of the Riemann tensor and why only the trace-free part carries the arrow; the two exact computations, every Friedmann–Lemaître metric having all 256 components of the Weyl tensor identically zero while its Ricci part is $-3\ddot a/a$, and Schwarzschild having $C_{abcd}C^{abcd}=48M^{2}/r^{6}$; the framework's split verdict, the scale-factor route being conformally flat so that the hypothesis is true by construction and therefore empty, the frame route giving a Weyl tensor that is a functional of a frame field the algebra does not generate; the twistor programme as a different theory and not a reformulation, projective twistor space, the incidence relation, the Penrose transform, the nonlinear graviton and the Ward correspondence, and the googly problem as the exact place where a construction encoding one chirality cannot state a hypothesis about the whole tensor; the three senses of the word collected and distinguished; Penrose's fine-tuning estimate and the BKL contrast; and the checks, which are two metric computations and no twistor computation. -->
 
 <a href="articles_physics/twistor-theory-and-biquaternions.html">Twistor Theory and Biquaternions</a>
 <!-- the twistor programme in outline; the shared foundation in the Weyl spinor and $SL(2,\mathbb{C})$; three module structures on $\mathbb{C}^4$; why there are two spaces — parity, which needs $S\oplus\bar S$ only for a Dirac field, and incidence, which needs a spinor and a co-spinor because $\omega$ is a transverse position and $\pi$ a null momentum, the two coinciding through $S^{*}\cong\bar S$ and held together by the Hermitian form $h$, whose Gram matrix has inertia $(2,2)$; the absence of any product on twistor space, the exterior square $\wedge^{2}T$ being the one operation that returns geometry, its image the Klein quadric, checked on a hundred random pairs against $\det(x-y)=0$; the reduced biquaternions as a module, $T\cong\mathbb{B}^{\mathrm{red}}\oplus\mathbb{B}^{\mathrm{red}}$ through the two characters $(\lambda,\mu)$, with both off-diagonal blocks $\Pi_2x\Pi_1=\Pi_1x\Pi_2$ vanishing so that the algebra supplies two scales, whose ratio is a dilation, and not the mixing; the null cone as a genuine agreement; where the aims diverge; two further senses of the word — the algebraic twistors of Alexeyeva, solutions of a biquaternionic biwave equation, their energy–momentum biquaternions including the bracket collision between the paper's three printed forms, and the congruence twistor field of Kassandrov, the Penrose incidence relation of a shear-free complex null congruence, whose multiplicity structure and particle vocabulary belong to *The Algebrodynamical Programme*. -->
 
 <a href="articles_physics/the-instanton-monad-the-euclidean-route-and-the-passages-moved-here.html">The Instanton Monad, the Euclidean Route, and the Passages Moved Here</a>
-<!-- the twistor material the rest of the corpus carried, moved here verbatim: the ADHM monad as the Penrose–Ward correspondence on the complex projective three-space, with $\mathbb{CP}^1\hookrightarrow\mathbb{CP}^3\to S^4$ and the bundle $\ker\beta/\mathrm{im}\,\alpha$; the Euclidean route of Woit, with the two $\mathrm{Spin}(4)$ factors made local and the internal $\mathrm{U}(1)\times\mathrm{SU}(3)$ of the projective space read as hypercharge and the strong group; the generation recomputed to sixteen Weyl components with the eight charges tabulated; and three paragraphs removed from their articles and kept whole, the conformal group on the new module with its Hermitian form of inertia $(2,2)$ against the symmetric bilinear norm, complexification as the arena, and the shared generating object. Each passage is attributed to its source, and the source articles keep their own results.
+<!-- the twistor material the rest of the corpus carried, moved here verbatim: the ADHM monad as the Penrose–Ward correspondence on the complex projective three-space, with $\mathbb{CP}^1\hookrightarrow\mathbb{CP}^3\to S^4$ and the bundle $\ker\beta/\mathrm{im}\,\alpha$; the Euclidean route of Woit, with the two $\mathrm{Spin}(4)$ factors made local and the internal $\mathrm{U}(1)\times\mathrm{SU}(3)$ of the projective space read as hypercharge and the strong group; the generation recomputed to sixteen Weyl components with the eight charges tabulated; and three paragraphs removed from their articles and kept whole, the conformal group on the new module with its Hermitian form of inertia $(2,2)$ against the symmetric bilinear norm, complexification as the arena, and the shared generating object. Each passage is attributed to its source, and the source articles keep their own results. -->
 
 <a href="articles_physics/congruence-twistors-and-the-fields-they-generate.html">Congruence Twistors and the Fields They Generate</a>
 <!-- the incidence relation as a point-is-a-line correspondence, and the null quadric of twistor space as the algebra's zero-divisor cone, checked on a hundred Hermitian coordinate matrices; the twistor surface $\Pi=0$ in projective twistor space, the congruence's spinor as the intersection of the surface with the point's line, the multivaluedness as Bézout's count of a line against a surface, and the singular locus as the tangency set; the pair of first-order relations $\partial\lambda/\partial w=G\,\partial\lambda/\partial\upsilon$, $\partial\lambda/\partial v=G\,\partial\lambda/\partial p$ obeyed by every function of the twistor, verified symbolically for an arbitrary generating function, with the complex eikonal from the product, the wave equation from the cross-differentiation for the functions of $G$ alone and the obstruction $\Box\lambda=4(\partial G/\partial\upsilon\,\partial\lambda/\partial p-\partial G/\partial p\,\partial\lambda/\partial\upsilon)$ computed and then reduced to its closed form $\Box\lambda=-(4/P)(\Pi_0\,\partial\lambda/\partial\kappa_1-\Pi_1\,\partial\lambda/\partial\kappa_0)$, a Jacobian in the two twistor components whose vanishing characterizes the harmonic twistor functions and which makes the twistor's own components fail in exact inverse proportion to the tangency function $P$, and the identity of the same pair with the constraint the programme imposes on its rescaling parameter; the rank-two Jacobian of the twistor field, verified at forty digits on a hundred points for each of three generating functions; the weakened symmetry group of twistor functions, its inverse requiring the parameter to be read on the projective twistor and not merely to be a function of the twistor, its orbit set as the projective twistor space, and the potential's shift by a gradient with an invariant field strength; the three fields from one function — the electromagnetic field as the second derivatives of $\ln G$ in the source's (64), the closed-form Yang–Mills triplet $\{-GF,iGF,-F\}$ whose modulus equals the abelian field because $G^2$ cancels $(iG)^2$, with the $\tfrac{1}{16}$ between the corpus's normalisation and the source's traced to the square of the trace coefficient, and the two-component spinor inside the four-potential, the representative $\xi_{0'}=1$ annihilating the first row of the array $\Phi_{B'A}$ by the source's (13), the surviving pair $\varphi_0=\partial\ln G/\partial w$, $\varphi_1=\partial\ln G/\partial v$ satisfying the Weyl relations, which carry the wave equation for $G$ beside an identity of mixed partials, with the corpus's second normalisation of the same field, the $\varphi_{\upsilon\upsilon},\varphi_{\upsilon w},\varphi_{ww}$ of the programme article's $(\upsilon,w)$ spinor, kept apart from the source's; the tangency locus of the static generator, itself the twistor function $G\kappa_0-\kappa_1+2iaG$, reducing exactly to $r_*^2=0$, so that the ring of the programme is the set of lines tangent to its twistor surface, with the printed form of (71) corrected from its own quoted root — the constant $2ia$ it prints sits where $2iaG$ is required, the residual $2ia(1-G)$ and the tangency value $-(x^2+y^2+z^2-2iaw)/w$ both recorded; the source's field formula from $\Pi$ checked against (64) on the static generator, where it collapses to the single correction term and fixes the corpus's $1/P$, together with the raising of both indices that crosses the diagonal and flips the mixed sign; and what the construction is not — not the Penrose transform, no cohomology, no action, with the particle reading left where the programme records it. -->

@@ -110,7 +110,7 @@ $$
 
 **And the block times weak needs five.** The endpoint's dimension is a sum of four positive ranks; the sum is five; the opening balance is three. **Therefore $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ is not a subgroup of $\mathrm{SU}(4)$, and no condensation will make it one.**
 
-**This is a different statement from the usual "the algebra is too small", and it is stronger.** The usual objection says there is not enough *dimension*; but dimension is not the obstacle — $15\ge 8+1+3+3=15$ exactly, so dimension is in fact sufficient. **What is insufficient is rank, and rank is conserved downwards.** That is why the obstruction survives every clever rearrangement of the breaking.
+**This is a different statement from the usual "the algebra is too small", and it is stronger.** The usual objection says there is not enough *dimension*; but dimension is not the obstacle — $15\ge 9+3+3=15$ exactly, so dimension is in fact sufficient. **What is insufficient is rank, and rank is conserved downwards.** That is why the obstruction survives every clever rearrangement of the breaking.
 
 ## Two Readings of One Barrier, and Which One the Corpus Uses
 
@@ -180,7 +180,7 @@ $$
 
 **"Arrives with the index" and "rank five from rank three" are the same statement in two vocabularies.** The first says where the group comes from; the second says what its rank must be; and the lemma says the two are only compatible if the group is not a subalgebra. **No construction satisfies the second without the first**, which is why the arrival reading is forced rather than chosen.
 
-**One check that the endpoint is a group and not a list.** The four factors are pairwise commuting and each is closed under brackets, so the product is a group of dimension $8+1+3+3=15$ and rank $5$. **Its dimension equals $\mathfrak{su}(4)$'s dimension and its rank exceeds $\mathfrak{su}(4)$'s rank.** Equal dimension with greater rank is possible exactly because the two are not related by inclusion — **which is the whole point in one arithmetic comparison.**
+**One check that the endpoint is a group and not a list.** The four factors are pairwise commuting and each is closed under brackets, so the product is a group of dimension $9+3+3=15$ and rank $5$. **Its dimension equals $\mathfrak{su}(4)$'s dimension and its rank exceeds $\mathfrak{su}(4)$'s rank.** Equal dimension with greater rank is possible exactly because the two are not related by inclusion — **which is the whole point in one arithmetic comparison.**
 
 ## The Price: One Postulate, in the Corpus's Own Currency
 
@@ -257,7 +257,7 @@ $$
 | the opening rank | $\operatorname{rank}\mathfrak{su}(4)$ | $3$ |
 | the endpoint rank | $2+1+1+1$ | $5$ |
 | the lemma | a torus of $\mathfrak h$ lies in a torus of $\mathfrak g$ | $\operatorname{rank}\mathfrak h\le\operatorname{rank}\mathfrak g$ |
-| the endpoint's dimension | $8+1+3+3$ | $15$, equal to $\mathfrak{su}(4)$'s |
+| the endpoint's dimension | $9+3+3$ | $15$, equal to $\mathfrak{su}(4)$'s |
 | dimension versus rank | equal dimension, rank $5$ against $3$ | only possible without inclusion |
 | the two maximal-rank rows | $\mathrm{U}(3)$ and $\mathrm{S}(\mathrm{U}(2)\times\mathrm{U}(2))$ | both rank $3$ |
 | their joint closure | brackets generate all fifteen | simple, so both cannot be exact |

@@ -18,7 +18,7 @@ $$
 
 $$
 \boxed{\;
-8+1+3+3=15\ \longrightarrow\ 8+3+1=12\ \longrightarrow\ 8+1=9,
+9+3+3=15\ \longrightarrow\ 9+3=12\ \longrightarrow\ 9,
 \qquad
 \mathfrak u(1)_Y=\left\langle T_{3R}+\tfrac12(B-L)\right\rangle,
 \quad
@@ -146,7 +146,7 @@ It is the unique direction annihilated by both vacuum lines, which is why it sur
 
 | check | computation | result |
 |---|---|---|
-| the dimensions | $8+1+3+3$ | $15$ |
+| the dimensions | $9+3+3$ | $15$ |
 | the second step | $15-3$ | $12$ |
 | the third step | $12-3$ | $9$ |
 | the rank | $\dim$ maximal torus | $3\to5\to4\to3$ |

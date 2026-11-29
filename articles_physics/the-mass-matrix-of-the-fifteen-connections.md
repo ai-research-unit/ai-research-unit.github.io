@@ -2,8 +2,8 @@
 
 ## Introduction
 
-**The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks.** Eight adjoint directions and one $B-L$ direction stay massless;
-six leptoquark directions take $32v^{2}$ at the restructuring. $8+1+6=15$.
+**The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks.** The kernel's nine directions stay massless — $\mathfrak{u}(3)$, one object, not an octet beside an abelian direction;
+six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$.
 
 **The model.** One model: the $\mathrm{SU}(4)$ model, set out in [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, Rank
 Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). **Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
@@ -33,7 +33,7 @@ $$
 | $B-L$ | $1$ | $\mathbf1$ | $0$ | $0$ at $M_{\mathrm{VR}}$ |
 | leptoquark | $6$ | $\mathbf3$ and $\bar{\mathbf3}$ | $\pm\tfrac23$ | $32v^{2}$ |
 
-$8+1+6=15$. **Two blocks, three rows**: the two massless rows are the kernel and they are counted separately because they are zero for two different reasons.
+$9+6=15$. **Two blocks, three rows**: the nine is the kernel and it is printed as two rows only below $M_{\mathrm{VR}}$, where the frame partitions it; the six is the sextet.
 
 **Why the split is exact.** A mass term is quadratic in two generators and linear in the vacuum that produces it. Every vacuum of the chain is a singlet
 with $Q=0$, so the mass term is invariant under the strong group and under electric charge, and it vanishes between two generators whose representations of the strong group or charges
@@ -130,15 +130,15 @@ Eight recomputations, at tree level.
 | the $B-L$ row | $\langle[D,[D,D]],D\rangle$ | $0$ exactly |
 | the leptoquark block | six planes through the lepton line | $32v^{2}$ six times |
 | the sextet's reason | $2\bigl(\lambda_{\text{lep}}-\lambda_{\text{col}}\bigr)^{2}$ | $2\cdot4^{2}=32$ |
-| the kernel | $8+1$ | $9=\dim\mathfrak{u}(3)$ |
+| the kernel | the nine, unsplit | $9=\dim\mathfrak{u}(3)$ |
 | the eigenvalues of $\operatorname{ad}(iD)$ | $\operatorname{diag}(-3,1,1,1)$ | $0^{9}\oplus(-4i)^{3}\oplus(+4i)^{3}$ |
-| the count | $8+1+6$ against $9+6$ | $15$ against $15$ |
+| the count | $9+6$ | $15$ |
 
 ## Summary
 
-**Two blocks.** The spatial block's $8$ and $B-L$ $1$ massless, leptoquark $6$ at $32v^{2}$; $8+1+6=15$, one scale, one list of fields.
+**Two blocks.** The kernel's nine directions massless, leptoquark $6$ at $32v^{2}$; $9+6=15$, one scale, one list of fields.
 
-**Nine zeros, two reasons.** The eight adjoint directions are a stabiliser of the vacuum; the $B-L$ direction is the vacuum itself. **The rank at the
+**Nine zeros, one reason.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the vacuum, and no vacuum of the chain breaks it: the octet is unbroken because it is the stabiliser and the abelian direction is the vacuum itself, so both zeros are one zero. **The rank at the
 restructuring is six**, and the kernel is the nine-dimensional $\mathfrak{u}(3)$.
 
 **The split is exact.** Every vacuum of the chain is a singlet of definite charge, so no mass crosses a block at any order.

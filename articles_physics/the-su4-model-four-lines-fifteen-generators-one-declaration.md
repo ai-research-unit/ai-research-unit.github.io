@@ -17,7 +17,7 @@ $$
 
 **Nothing in this article needs a line letter to be a charge.** The four lines are $(t,x,y,z)$; a direction of the group is a pair of lines or a trace-free diagonal, and that is the whole vocabulary. **A line letter has no physical reality behind it: it is a coordinate on the $4\times4$ table**, and [The Three Lines in $\mathrm{SU}(4)$](the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html) prints the test: a sentence that names a line is physics only if it survives a relabelling of the four lines. **The corpus's rule is to write *four lines* for $(t,x,y,z)$ and *twelve directions and three diagonal directions* for the fifteen**, and this article follows it, admitting a broken-phase word only with its phase named.
 
-**The fifteen do not split, and the article says so once and means it.** $\mathfrak{su}(4)$ is simple: every one of the fifteen generates all fifteen by brackets, so there is no factor, no ideal and no invariant subspace. **The sum $15=8+1+6$ names a degeneration of the fifteen, at one value of the frame's own parameter, where the rank drops from three to two** — it is the limit you reach by deleting a line of $\mathbb C^4$, and deleting a line is not a decomposition. §*The Eight Is a Degeneration, Not a Piece* states the parameter and the drop.
+**The fifteen do not split, and the article says so once and means it.** $\mathfrak{su}(4)$ is simple: every one of the fifteen generates all fifteen by brackets, so there is no factor, no ideal and no invariant subspace. **Writing the fifteen as an octet beside an abelian direction names a degeneration of the fifteen, at one value of the frame's own parameter, where the rank drops from three to two** — it is the limit you reach by deleting a line of $\mathbb C^4$, and deleting a line is not a decomposition. §*The Eight Is a Degeneration, Not a Piece* states the parameter and the drop.
 
 **One group, fifteen generators, one declaration.** There is one group, one adjoint and one coupling, and one thing the algebra does not say: **which of the four lines is the lepton.** That is the whole of the declaration. **It adds no block to the fifteen, and it moves no eigenvalue.** **The cell labels are coordinates on the table, and [The Three Lines in $\mathrm{SU}(4)$](the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html) prints all fifteen and shows why none of them is a charge.**
 
@@ -84,7 +84,7 @@ $$
 \dim\overline{\langle X\rangle}_{\text{Lie}}=15\qquad\text{for each of the fifteen }X .
 $$
 
-**So there is no proper ideal, no invariant subspace and no splitting to split along.** A sum $15=8+1+6$ is therefore not a statement about $\mathfrak{su}(4)$.
+**So there is no proper ideal, no invariant subspace and no splitting to split along.** A decomposition into an octet beside an abelian direction is therefore not a statement about $\mathfrak{su}(4)$.
 
 **Two. The diagonal frame is a family, and the eight is its degenerate member.** Take a diagonal with one odd entry on a vector line and equal entries on the other two,
 
@@ -121,7 +121,7 @@ $$
 
 **Four invariant directions against one.** The fifteen carry four $S_3$-invariant directions and the eight carry one; the three that are lost are exactly the directions along $t$. **A frame permuted by $S_3$ needs a line outside the permutation to absorb the trace, and the eight has no such line** — [The Symmetric Diagonal Frame of the Fifteen](the-symmetric-diagonal-frame-of-the-fifteen.html) proves this in two independent ways and is the reference for the whole section.
 
-**Five. What this means for the phrase $8+1+6$.** It names a **degeneration**, at one value of $v_t$, and writing it as a sum writes the limit as though it were a structure. **Above $M_{\mathrm{VR}}$ there is no $v_t$ to set and no line to delete**, so there is no eight: the fifteen are one adjoint, twelve planes and three diagonals, and this article is written entirely above that scale. **Below $M_{\mathrm{VR}}$ the vacuum itself picks the degenerate value**, and that is where the word *eight* earns its place.
+**Five. What this means for the split of the nine.** Partitioning $\mathfrak{u}(3)$ into an octet and an abelian direction names a **degeneration**, at one value of $v_t$, and writing the partition as though it were a structure writes the limit as though it were one. **Above $M_{\mathrm{VR}}$ there is no $v_t$ to set and no line to delete**, so there is no eight: the fifteen are one adjoint, twelve planes and three diagonals, and this article is written entirely above that scale. **Below $M_{\mathrm{VR}}$ the vacuum itself picks the degenerate value**, and that is where the word *eight* earns its place.
 
 ## The Sixteen, and the Copy Index
 

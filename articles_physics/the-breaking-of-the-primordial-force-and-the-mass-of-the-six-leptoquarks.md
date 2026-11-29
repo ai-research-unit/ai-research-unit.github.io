@@ -243,12 +243,12 @@ that is $8v^{2}$ six times, $32v^{2}$ four times, $72v^{2}$ twice and three zero
 | $iD=T_x+T_y+T_z$ | $1$ | $B'$, the sum of the surviving frame |
 | the three frame directions $T_j$ | $3$, of which two are in the eight | $B'$ is the sum; $\lambda_3,\lambda_8$ are the two differences |
 
-**Eight gluons and one abelian vector.** $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)$ is $8+1=9$, and the corpus's $B'$ is the abelian one — **the fourth-adjoint direction that survives because the strong group is a stabiliser and is therefore not broken.**
+**The kernel is one algebra, and one of its directions is abelian.** $\mathfrak{u}(3)$ is nine-dimensional, and the corpus's $B'$ is its abelian direction — **the fourth-adjoint direction that survives because the strong group is a stabiliser and is therefore not broken.**
 
 **The rank does not move, and this is the structural fact to carry forward.**
 
 $$
-\operatorname{rank}\mathfrak{su}(4)=3\ \longrightarrow\ \operatorname{rank}\bigl(\mathfrak{su}(3)\oplus\mathfrak{u}(1)\bigr)=2+1=3 .
+\operatorname{rank}\mathfrak{su}(4)=3\ \longrightarrow\ \operatorname{rank}\mathfrak{u}(3)=3 .
 $$
 
 **The breaking costs dimension and not rank.** A condensate chooses a direction inside the maximal torus, so the torus survives; **that is why the strong group plus one abelian factor is available as an endpoint and the block plus two weak factors is not.** The second is a rank-five statement, and rank five is not reachable from rank three by any breaking at all — **which is the content of the next two articles, and the reason the weak force cannot be a fragment of what breaks here.**

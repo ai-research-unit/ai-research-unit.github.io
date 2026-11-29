@@ -59,7 +59,7 @@ $$
 The kernel is the set of arrays the vacuum commutes with,
 
 $$
-\ker\operatorname{ad}(iD)=\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L},\qquad \dim=8+1=9 ,
+\ker\operatorname{ad}(iD)=\mathfrak{u}(3),\qquad \dim=9 ,
 $$
 
 and the six moved directions are the leptoquark sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, each at $32v^{2}=2\,(1-(-3))^{2}v^{2}$.
@@ -261,7 +261,7 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 | the rank | a maximal torus of $\mathfrak{su}(4)$ | $3$ |
 | the spectrum | $\operatorname{ad}(iD)$ on the fifteen, exact matrices | $0^{9}\oplus(\pm4i)^{3}$, residual $2.6\times10^{-15}$ |
 | the kernel | the multiplicity of $0$ | $9$ |
-| the kernel's shape | $\mathfrak{su}(3)\oplus\mathfrak{u}(1)$ | $8+1=9$ |
+| the kernel's shape | $\mathfrak{u}(3)$ | $9$ |
 | the multiplicities | $9+3+3$ | $15$ |
 | the trace | the spectrum is symmetric | $0$ |
 | the sextet's mass | $2\,(1-(-3))^{2}$ | $32v^{2}$ |
