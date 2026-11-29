@@ -7,16 +7,16 @@
 **The answer.**
 
 $$
-\boxed{\;g_{4}\to0:\qquad 11\ \text{rows}\to11,\qquad 7\ \text{types}\to2,\qquad 15\to14,\qquad \text{no vertex and no source on any of the fifteen connections}.\;}
+\boxed{\;g_{4}\to0:\qquad 11\ \text{rows}\to4\ \text{terms},\qquad 7\ \text{types}\to2,\qquad 15\to14,\qquad \text{one free connection}\times15\ \text{and one free Weyl field}\times16.\;}
 $$
 
-**One constant is set to zero, no row is deleted, five of the seven interaction types vanish, and the two that remain are the scalar quartic and the Yukawa coupling.** The fifteen connections lose every vertex and every source.
+**One constant is set to zero and the display collapses from eleven rows to four terms**: fifteen copies of one free abelian connection, sixteen copies of one free Weyl field, the scalar matrix with its six constants, and one Yukawa coupling with eight. **Five of the seven interaction types vanish**, and the two that remain are the quartic and the Yukawa — **the only two the covariant derivative never fed.**
 
 **The scope, because every number below depends on it.** This article is **above VR only**. $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*; above it the group is $\mathrm{SU}(4)$ and the vacuum is $\Xi=0$, below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$. **The case is taken inside the above-VR expression and read there.** What the corresponding move does below VR is a different calculation with a different answer, made in VR, and nothing in this article uses it.
 
 ## The Lagrangian of the Case
 
-**The case is written by substituting into the eleven rows, and the substitution touches three of them.** The curvature loses its commutator and the two covariant derivatives become ordinary ones:
+**The case is one substitution.** The curvature loses its commutator and the two covariant derivatives become ordinary derivatives:
 
 $$
 F_{a,\imath\jmath}\;\longrightarrow\;\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath},
@@ -24,46 +24,64 @@ F_{a,\imath\jmath}\;\longrightarrow\;\partial_{\imath}A_{a,\jmath}-\partial_{\jm
 D_{\imath}\;\longrightarrow\;\partial_{\imath}.
 $$
 
-**So the case is one expression, written once.**
+**And the expression collapses.** With the commutators gone, **nothing distinguishes the fifteen connections from one another and nothing distinguishes the sixteen Weyl fields.** Fifteen copies of one free abelian action is fifteen times that action. So the display that was eleven rows is four terms:
+
+$$
+\boxed{\;\mathcal{L}_{g_{4}=0}\;=\;15\,\mathcal{L}_{\mathrm{conn}}\;+\;16\,\mathcal{L}_{\mathrm{Weyl}}\;+\;\mathcal{L}_{\Xi}\;+\;\mathcal{L}_{Y}\;}
+$$
 
 $$
 \begin{aligned}
-\mathcal{L}_{g_{4}=0}={}&
--\tfrac14\sum_{a=1}^{15}\sum_{\imath,\jmath}\bigl(\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}\bigr)^{2}
-+\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}\bigr)\xi_{f}
-+\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl(\partial^{\imath}\Xi\bigr)\\[3pt]
-&{}-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}
--\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
--\lambda_{1}\operatorname{tr}\Xi^{4}
--\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
--\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
--\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}\\[3pt]
-&{}+y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}
-+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta}
-+\text{h.c.}\\[3pt]
-&{}-\frac{1}{2\zeta}\sum_{a=1}^{15}\bigl(\partial_{\imath}A_{a,\imath}\bigr)^{2}
--\sum_{a=1}^{15}\partial_{\imath}\bar c_{a}\,\partial^{\imath}c_{a}
-+\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda},
+\mathcal{L}_{\mathrm{conn}}&={}-\tfrac14\,F_{\imath\jmath}F^{\imath\jmath},
+\qquad F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}
+&&\text{one prototype connection}\\[2pt]
+\mathcal{L}_{\mathrm{Weyl}}&={}\bar\xi\,\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}\Bigr)\xi
+&&\text{one prototype Weyl field}\\[2pt]
+\mathcal{L}_{\Xi}&={}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl(\partial^{\imath}\Xi\bigr)
+-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
+-\sum_{k=1}^{4}\lambda_{k}\,\mathcal{O}_{k}(\Xi)
+&&6\ \text{constants}\\[2pt]
+\mathcal{L}_{Y}&={}y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}
+&&8\ \text{constants}
 \end{aligned}
 $$
 
-**with $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ and $F$ now the abelian two-form of $A$.**
+**This is the simplification, and it is a collapse rather than a deletion.** The eleven rows are still eleven structures, and the expression that carries them is now **two multiplicities, one matrix and one coupling**.
 
-**Read the display against the parent expression row by row, and nothing moves but three rows' insides.**
+| as written above VR | at $g_{4}=0$ |
+|---|---|
+| $-\tfrac14\sum_{a=1}^{15}F_{a}^{2}$ with $F=\mathrm{d}A+g_{4}[A,A]$ | $15\times\bigl(-\tfrac14F^{2}\bigr)$, one prototype |
+| $\sum_{f=1}^{16}\bar\xi_{f}\,i\partial\!\!\!/\xi_{f}$ with $D=\partial-ig_{4}A$ | $16\times\bigl(\bar\xi\,i\partial\!\!\!/\xi\bigr)$, one prototype |
+| $-\tfrac{1}{2\zeta}\sum_{a}(\partial\!\cdot\!A_{a})^{2}$ | $15\times\bigl(-\tfrac{1}{2\zeta}(\partial\!\cdot\!A)^{2}\bigr)$, one fixing |
+| $-\sum_{a}\partial\bar c_{a}\partial c_{a}$ with $gf_{abc}k$ | **dropped**: the ghosts are free, their determinant is a field-independent constant |
+| rows $4$–$9$, the masses and quartics | $\mathcal{L}_{\Xi}$, unchanged, six constants |
+| rows $10$, $11$, the two Yukawa structures | $\mathcal{L}_{Y}$, unchanged, eight constants |
+| $\theta_{4}$ | $15\times\theta_{4}\,F\tilde F$ per prototype; a total derivative either way |
 
-| row | before | after $g_{4}=0$ |
-|---|---|---|
-| $1$ | $-\tfrac14\sum F_{a}F_{a}$ with $F=\mathrm{d}A+g_{4}[A,A]$ | the same row with $F=\mathrm{d}A$; the propagator is untouched |
-| $2$ | $D_{\imath}=\partial_{\imath}-ig_{4}A_{a,\imath}(t_{a}\otimes\mathbb1_{2})$ | $\partial_{\imath}$; the kinetic term is untouched |
-| $3$ | $D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}A_{a,\imath}[t_{a},\Xi]$ | $\partial_{\imath}\Xi$; the kinetic term is untouched |
-| $4$–$9$ | two quadratics, four quartics | identical, character for character |
-| $10$, $11$ | two Yukawa structures | identical, character for character |
-| gf, gh | one fixing, one ghost row | the same two rows at $g_{4}=0$ |
-| $\theta_{4}$ | one angle, no row | identical |
+**So the count of written objects falls from eleven to four, and one row leaves for good.** The ghost row is the only row in the expression that a value can delete, and it is deleted here — not because $g_{4}$ owned it, but because a free ghost's determinant does not depend on the fields and therefore multiplies the path integral by a constant. **That is a fact about the determinant and not about the ledger**, and it is the one place where the case is smaller than the general display rather than merely simpler.
 
-**Eleven rows in, eleven rows out.** **No coefficient in the expression is $g_{4}$ or $1/v$**, so no row can be deleted by a value: $g_{4}$ sits inside rows $1$, $2$ and $3$ as a factor of their interaction pieces, and the seven remaining rows do not mention it.
+**What the collapse means in words.** Above VR the theory has one force because fifteen connections talk to each other through $g_{4}$. **At $g_{4}=0$ the fifteen are fifteen separate universes**, each with the same free action, and a multiplicity is the honest way to say it: **the gauge sector is one object counted fifteen times.**
 
-**The last line is the same last line, with one content change.** The gauge-fixing row is one abelian fixing per connection and still one parameter $\zeta$, because the fifteen fixings have the same form. **The ghost row survives as a free ghost row**: the ghost–connection vertex $g_{4}f_{abc}k_{\imath}$ is gone with $g_{4}$, and the fifteen ghosts propagate at $k^{2}=0$ and couple to nothing. **The angle $\theta_{4}$ still multiplies no row**, and its structure is now purely abelian and hence a total derivative, exactly as it was a total derivative before.
+## What Simplifies, Precisely
+
+**Four statements, and the fourth is the one that changes what the theory is.**
+
+**First, every commutator is gone.** Not one bracket survives: the curvature has none, the scalar derivative has none, the Yukawa rows never had one. **The action is written with ordinary derivatives throughout**, which is the largest algebraic simplification available without changing the field list.
+
+**Second, no vertex carries momentum.** The only interactions left are the scalar quartic and the Yukawa coupling, and both are written without a derivative. **So momentum enters the theory only through propagators**: every vertex is a constant in momentum space, and the momentum dependence of every amplitude is carried by the free propagators alone. A theory with momentum-independent vertices is the closest a four-dimensional field theory comes to a matrix model.
+
+**Third, the parameter content concentrates.** Six constants in $\mathcal{L}_{\Xi}$ and eight in $\mathcal{L}_{Y}$; **none in $\mathcal{L}_{\mathrm{conn}}$ and none in $\mathcal{L}_{\mathrm{Weyl}}$.** The gauge block and the fermion block hold no parameter at all, so **thirty-one of the thirty-two fields are copies of two free prototypes** and the scalar matrix is the only object in the case that is not a copy and the only one carrying a number.
+
+**Fourth, the theory factorises, and this is the real simplification.** Because $\mathcal{L}_{\mathrm{conn}}$ and $\mathcal{L}_{\mathrm{Weyl}}$ are free, **the fifteen connections decouple from everything and the sixteen Weyl fields couple only through $\mathcal{L}_{Y}$, bilinearly.** The path integral is
+
+$$
+Z=\Bigl[Z_{\mathrm{conn}}\Bigr]^{15}\Bigl[Z_{\mathrm{Weyl}}^{\,\text{free}}\Bigr]^{16}\!\!\int\!\mathcal{D}\Xi\;e^{\,i\!\int\mathcal{L}_{\Xi}}\;\times\;\bigl\langle e^{\,i\!\int\mathcal{L}_{Y}}\bigr\rangle_{\!\xi,\Xi},
+$$
+
+**with the first two factors constants.** So the S-matrix of the case is **the scalar sector's S-matrix, times free asymptotic states, times a number.** There are no ghost loops, no Ward identity to satisfy, no gauge-fixing dependence, and no running of a gauge coupling — because there is no gauge coupling.
+
+**What does not simplify, and the honest reason.** The row count of the ledger does not fall, because **$g_{4}$ is the only one of the fifteen constants that multiplies a piece inside a row instead of being a row's coefficient.** Rows $1$, $2$ and $3$ have coefficient $1$ each. **So the case cannot delete them — but it can and does collapse them**, from three written rows to two multiplicities.
+
 
 ## Why It Is a Point and Not a Ray
 
@@ -126,7 +144,9 @@ $$
 
 | count | before | at $g_{4}=0$ | why |
 |---|---|---|---|
+| admitted structures | $19$ | $19$ | the census is unchanged by a value |
 | written structures | $11$ | $11$ | no coefficient is $g_{4}$ or $1/v$ |
+| **written terms** | $11$ rows | **$4$** | fifteen identical copies collapse to a multiplicity; the free ghost drops |
 | admitted structures | $19$ | $19$ | the census is unchanged by a value |
 | interaction types | $7$ | $2$ | $g_{4}$ reaches five |
 | constants | $15=1+2+4+8$ | $14=2+4+8$ | only $g_{4}$ dies |
@@ -162,11 +182,23 @@ $$
 
 ## Summary
 
-**One constant to zero, and no row moves.** Above VR the coupling lives inside the three kinetic rows, so setting it to zero replaces two covariant derivatives by ordinary ones and one curvature by its abelian part: **eleven rows stay eleven, seven interaction types become two, fifteen constants become fourteen, four blocks become three.**
+**One constant to zero, and the display collapses from eleven rows to four terms.** Above VR the coupling lives inside the three kinetic rows, so setting it to zero makes the fifteen connections fifteen identical free abelian fields and the sixteen Weyl fields sixteen identical free fields:
+
+$$
+\mathcal{L}_{g_{4}=0}=15\,\mathcal{L}_{\mathrm{conn}}+16\,\mathcal{L}_{\mathrm{Weyl}}+\mathcal{L}_{\Xi}+\mathcal{L}_{Y},
+$$
+
+**with the first two terms carrying no parameter and the last two carrying six and eight.** Seven interaction types become two, fifteen constants become fourteen, four blocks become three.
+
+**The simplification is a collapse and a factorisation.** A multiplicity is the honest way to write fifteen identical copies, so the gauge sector becomes one object counted fifteen times and the fermion sector one object counted sixteen times. **Thirty-one of the thirty-two fields are copies of two free prototypes**; the scalar matrix is the only object that is not a copy and the only one carrying a number.
+
+**The theory then factorises.** The path integral is the scalar sector's, times fifteen free connection factors, times sixteen free Weyl factors, times one number — **so there are no ghost loops, no Ward identity, no gauge-fixing dependence and no running of a gauge coupling, because there is no gauge coupling.** The only interactions left are the quartic and the Yukawa, **both written without a derivative, so every vertex is momentum-independent and momentum lives only in the propagators.**
+
+**No row of the ledger is deleted, and the reason is structural.** $g_{4}$ is the only one of the fifteen constants that multiplies a piece inside a row instead of being a row's coefficient, so it empties three rows' interiors without removing the rows. **The ghost row is the one exception**, and it leaves because a free ghost's determinant is a field-independent constant rather than because $g_{4}$ owned it.
 
 **The five dying types are $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$ and $AA\Xi\Xi$; the two survivors are the scalar quartic and the Yukawa coupling.** So the case is force-free and not free: the scalar matrix still interacts with itself and still masses the fermions, while the fifteen connections lose every vertex, every source and every mass.
 
-**The remaining equations are the free equation of fifteen abelian connections, sixteen massless Weyl equations and sixteen massive scalar equations at two masses.** **No vector mass appears**, because a vector mass is not $\mathrm{SU}(4)$-invariant and the census refuses it; **and no Maxwell, Dirac or Klein–Gordon equation appears either**, because those are the names of below-VR particles and this article is above VR only.
+**No vector mass appears**, because a vector mass is not $\mathrm{SU}(4)$-invariant and the census refuses it; **and no Maxwell, Dirac or Klein–Gordon equation appears either**, because those are the names of below-VR particles and this article is above VR only.
 
 ## Summary of Notation
 

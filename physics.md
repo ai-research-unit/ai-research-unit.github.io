@@ -1667,20 +1667,58 @@ the vertices and the blocks set side by side with the broken phase's fifty-three
 
 ### The Particular Cases and Approximations
 
-<!-- two kinds of statement, and the difference is the difference between a value and an absence. **A particular
-     case** fixes a constant inside the eleven rows and moves no row; **an approximation** names what the return
-     to a limiting regime drops. **The one particular case of this phase is the no-force case, $g_{4}\to0$**, and
-     it stands in its own category, *Biquaternion Universe Primordial Force: Particular Cases*, immediately
-     below, under that category's *The action* — where the adapted Lagrangian is written row by row and the
-     counts $11\to11$, $7\to2$ and $15\to14$ are read off it. **The rule that separates the two categories**:
-     this band says what the phase *is* — the group, the fifteen, the sixteen, the eleven rows — and every
-     article that takes one value of a constant and reads the expression at that value stands in the
-     particular-cases category. **A particular case is not an approximation**, and the corpus keeps them apart
-     because an approximation has a truncation error and a value has none.
-
+<!-- two kinds of statement, and the difference is the difference between a value and a regime. **A particular
+     case** fixes a constant inside the eleven rows; **an approximation** names a regime and carries a truncation
+     error. **The article below is the band's account of both halves**, and its load-bearing result is a placement
+     fact: **of the fifteen constants, exactly one — $g_{4}$ — multiplies a piece inside a row, and the other
+     fourteen are the coefficients of rows.** That single fact decides which cases exist, which of them shorten
+     the display, and why the force-free case is the only one that leaves the eleven rows standing. **The case it
+     points to is worked in the category below** — *Biquaternion Universe Primordial Force: Particular Cases*, under
+     *The action* — where the adapted Lagrangian is written block by block.
      Then *The Approximations: What the Unbroken Lagrangian Does Not Contain*, to write, which lists the four
-     absences — no electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale — and
-     states for each what the phase would have to acquire for it to appear. -->
+     absences in full — no electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale —
+     and states for each what the phase would have to acquire for it to appear. **The article below carries a
+     first pass at all four**, in its closing sections, so that a reader is not left with an empty slot. -->
+
+<a href="articles_physics/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
+<!-- the band's account of what a case is, and the placement argument every case in the category below rests on.
+     **The distinction first**: a case fixes a value and is exact, an approximation names a regime and has a
+     remainder, and the testable difference is what is missing and why — nothing in a case that a constant did not
+     carry, and a small ratio's worth in an approximation. **Where each of the fifteen sits**, on one table: $g_{4}$
+     inside rows $1$, $2$, $3$, whose coefficient is $1$; $\mu_{\Phi}^{2}$ and $\mu_{2}^{2}$ the coefficients of
+     rows $4$ and $5$; the four quartics of rows $6$–$9$; the eight Yukawa numbers of rows $10$ and $11$; $\zeta$ on
+     the fixing row and $\theta_{4}$ on no row. **What zeroing a coefficient does**, with the table of deletions:
+     the two masses, the four quartics and the eight Yukawa numbers each delete the rows they own, and $g_{4}$
+     deletes none while killing five of the seven types. **The one case that empties the force**, summarised in
+     three results — the row list cannot shrink, the simplification is a factorisation into four blocks of which
+     only the Yukawa carries two fields, and the algebra changes while the content does not — with the counts
+     $11\to11$, $7\to2$, $15\to14$, $4\to3$. **The four absences, which are approximations and not cases**,
+     each stated as what the phase would have to acquire, and the test that separates them from cases: no value of
+     any constant reaches a $W$, an octet, a second Yukawa matrix or a scale. And **the ledger of cases**, six
+     rows, two of them marked not worth taking because $\zeta$ is a gauge choice and $\theta_{4}$ an exact form. -->
+
+<a href="articles_physics/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Fifteen Constants to Fourteen and No Proca Equation</a>
+<!-- the special case itself, standing beside the placement argument that produced it: **the complete Lagrangian**
+     of the phase with the one coupling set to zero, written in full and then collapsed to four terms —
+     $\mathcal{L}=15\,\mathcal{L}_{\mathrm{conn}}+16\,\mathcal{L}_{\mathrm{Weyl}}+\mathcal{L}_{\Xi}+\mathcal{L}_{Y}$,
+     because with the commutators gone nothing distinguishes the fifteen connections or the sixteen Weyl fields,
+     so an enumeration becomes a multiplicity. **The substitution** $F\to\mathrm{d}A$ and $D\to\partial$ in rows
+     $1$, $2$ and $3$, with a row-by-row table against the parent expression and eleven rows in, eleven out.
+     **What simplifies**: every commutator gone, every vertex momentum-independent, and the parameter content
+     concentrated into two blocks — six constants in $\mathcal{L}_{\Xi}$, eight in $\mathcal{L}_{Y}$, none in the
+     gauge and fermion blocks, so thirty-one of the thirty-two fields are copies of two free prototypes. **The
+     path integral factorises** into a scalar-sector integral times constants, so no ghost loop, no Ward identity,
+     no gauge-fixing dependence and no gauge-coupling running. **Why it is a point and not a ray**: above VR
+     $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$, the four quartics and the eight Yukawa numbers are independent and no mass
+     is built from a coupling, so nothing has to be held while $g_{4}\to0$. **What the value does to the algebra**:
+     the structure constants leave the curvature, the local symmetry becomes fifteen commuting phase rotations,
+     and global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting in rows $2$, $3$, $10$, $11$.
+     **The five types that die and the two that survive**, $\Xi\Xi\Xi\Xi$ and $\bar\xi\xi\Xi$, which are the two
+     the covariant derivative never fed — so the case is force-free and not free. **The four two-point structures**
+     that remain, with their counts and masses, the $M^{2}\operatorname{tr}AA$ objection answered by the census
+     having been taken before the move, and the refusal of the three below-VR equation names, since the photon,
+     the electron and the Higgs do not exist above VR. And **the counts** $11\to4$ terms, $7\to2$, $15\to14$,
+     $4\to3$, with the union check $2+4+8=14$. -->
 
 
 
