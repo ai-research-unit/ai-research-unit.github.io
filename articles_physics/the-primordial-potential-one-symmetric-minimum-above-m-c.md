@@ -1,6 +1,8 @@
-# __The Primordial Potential: One Symmetric Minimum Above $M_C$__
+# __The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$__
 
 ## Introduction
+
+**The domain.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, and **this article's potential is the primordial force's, which exists above VR only.** Above VR the minimum sits at $\Xi=0$ and the group is exact; the sign flip studied here is what happens *at* VR, and the vacuum it produces belongs to the category below.
 
 **The question.** What must the potential of the unbroken phase look like for the group to be exact, and what does the same potential do when the sign of its quadratic term flips?
 
@@ -71,7 +73,7 @@ $$
 | the number of massless vectors | no vacuum | $15$ |
 | the leptoquark sextet's mass | no vacuum | $0$ |
 
-**The last two rows are the phase's defining property.** Fifteen massless vectors, sixteen massive scalars, and no scale in the sector at all: **the unbroken phase has no $M_C$ in it**, and $M_C$ is the scale at which the vacuum forms. **The second row is the consequence a reader is likeliest to forget: the six leptoquarks are among the fifteen**, so in this phase they are massless — exactly, and not approximately — and the mass $32v^{2}$ they carry below $M_C$ is made by the vacuum and by nothing else.
+**The last two rows are the phase's defining property.** Fifteen massless vectors, sixteen massive scalars, and no scale in the sector at all: **the unbroken phase has no $M_{\mathrm{VR}}$ in it**, and $M_{\mathrm{VR}}$ is the scale at which the vacuum forms. **The second row is the consequence a reader is likeliest to forget: the six leptoquarks are among the fifteen**, so in this phase they are massless — exactly, and not approximately — and the mass $32v^{2}$ they carry below $M_{\mathrm{VR}}$ is made by the vacuum and by nothing else.
 
 ## The Boundedness Cone
 
@@ -161,11 +163,11 @@ the difference $\tfrac{7}{12}-\tfrac14=\tfrac13$ divided by the cubic's advantag
 | $>0$ | $Ξ=0$ | $\mathrm{SU}(4)$, exact | $15$ massless | $16$ massive, degenerate |
 | $<0$ | $\lvertΞ\rvert=v_C$, $\lambda_{1}<0$ | $\mathrm{U}(3)$, nine massless vectors | $6$ massive | $10$ massive plus $6$ eaten |
 
-**Whether $M_C$ is a temperature is not settled here, and the article says which reading it uses.** The potential fixes a sign and a direction and carries no scale: the symmetric phase has no $M_C$ in it, and the broken phase's $v_C$ is a ratio of parameters. **A thermal reading would need the finite-temperature effective potential, with a critical temperature of order $\mu_{\Phi}$ and a barrier or none depending on the cubic; a zero-temperature reading takes $M_C$ from the matching.** The block uses the second, which is where its numbers come from, and the first is the question the restructuring leaves open.
+**Whether $M_{\mathrm{VR}}$ is a temperature is not settled here, and the article says which reading it uses.** The potential fixes a sign and a direction and carries no scale: the symmetric phase has no $M_{\mathrm{VR}}$ in it, and the broken phase's $v_C$ is a ratio of parameters. **A thermal reading would need the finite-temperature effective potential, with a critical temperature of order $\mu_{\Phi}$ and a barrier or none depending on the cubic; a zero-temperature reading takes $M_{\mathrm{VR}}$ from the matching.** The block uses the second, which is where its numbers come from, and the first is the question the restructuring leaves open.
 
 **The boundary is $\mu_{\Phi}^{2}=0$, where the mass vanishes and the one-loop correction decides.** That is [The One-Loop Effective Potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html)'s question, and it is the reason the classical statement "the symmetric phase is a region" has an edge that is not classical.
 
-**Nothing in the potential fixes $v_C$.** It is $\sqrt{-\mu_{\Phi}^{2}/(2c)}$ with $c$ the quartic coefficient of the chosen direction, so $v_C$ is a ratio of parameters and no more. **The corpus's values of $M_C$ and $v_C$ come from the leptoquark bound and from the matching, not from here**, and this article does not pretend otherwise.
+**Nothing in the potential fixes $v_C$.** It is $\sqrt{-\mu_{\Phi}^{2}/(2c)}$ with $c$ the quartic coefficient of the chosen direction, so $v_C$ is a ratio of parameters and no more. **The corpus's values of $M_{\mathrm{VR}}$ and $v_C$ come from the leptoquark bound and from the matching, not from here**, and this article does not pretend otherwise.
 
 ## The Checks
 
@@ -175,7 +177,7 @@ the difference $\tfrac{7}{12}-\tfrac14=\tfrac13$ divided by the cubic's advantag
 | the mass at the origin | $\partial^{2}V/\partial\chi^{2}$ at $0$ | $\mu_{\Phi}^{2}$ on $15$, $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the trace |
 | the trace's quadratic coefficient | $(\operatorname{tr}\mathbb 1)^{2}/\operatorname{tr}\mathbb 1^{2}$ | $4$ |
 | the degeneracy group at the origin | the quadratic form | $\mathrm{U}(4)$ for $\mu_{2}^{2}\neq0$; $\mathrm{O}(16)$ only at $\mu_{2}^{2}=0$ |
-| the Goldstone count above $M_C$ | broken generators | $0$ |
+| the Goldstone count above $M_{\mathrm{VR}}$ | broken generators | $0$ |
 | the boundedness cone, traceless | $\frac14x^{2}\le s_{2}\le x^{2}$ | $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$ |
 | the trace-channel conditions | the identity and a single entry | $\tfrac14\lambda_{1}+\lambda_{2}+4\lambda_{3}+16\lambda_{4}\ge0$, $\lambda_{1}+\lambda_{2}+\lambda_{3}+\lambda_{4}\ge0$ |
 | the cone's scope | the fifth quartic set to zero | the conditions hold for $\lambda_{5}=0$; a nonzero $\lambda_{5}$ needs its own row |
@@ -205,13 +207,13 @@ A bounded potential is not a stable one. Boundedness is a statement about $V_{4}
 
 **The declared vacuum is the minimum in one branch of this potential.** On the hyperplane $\operatorname{tr}Ξ=0$ the ratio $\operatorname{tr}Ξ^{4}/\operatorname{tr}Ξ^{2}$ ranges over $[\tfrac14,\tfrac{7}{12}]$ with the maximum at $D$, so $\lambda_{1}<0$ selects $D$ and $\lambda_{1}>0$ selects the even split $\tfrac12\operatorname{diag}(1,1,-1,-1)$. **Two signs and no cubic are the whole of it**, and the trace sign is what makes the hyperplane the right one to compare on.
 
-**And the phase itself needs none of this.** Above $M_C$ the statement is two signs and two masses: no vacuum, no Goldstone, fifteen massless vectors, sixteen massive scalars with the fifteen degenerate, and a group that is exact.
+**And the phase itself needs none of this.** Above $M_{\mathrm{VR}}$ the statement is two signs and two masses: no vacuum, no Goldstone, fifteen massless vectors, sixteen massive scalars with the fifteen degenerate, and a group that is exact.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
-| $\mu_{\Phi}^{2}$ | the quadratic coefficient of $\operatorname{tr}Ξ^{2}$; positive above $M_C$ |
+| $\mu_{\Phi}^{2}$ | the quadratic coefficient of $\operatorname{tr}Ξ^{2}$; positive above $M_{\mathrm{VR}}$ |
 | $\mu_{2}^{2}$ | the quadratic coefficient of $(\operatorname{tr}Ξ)^{2}$; positive, and that sign is what puts the vacuum on the traceless hyperplane |
 | $\lambda_{1}$, $\lambda_{2}$ | the two quartic coefficients of the traceless channel |
 | $\lambda_{3}$, $\lambda_{4}$ | the two quartic coefficients that carry the trace |

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The layer.** The vacuum restructuring at $M_C$ has two operations, and this article states the first: the breaking. Its Layer-A content is one diagonal element and its adjoint action. Nothing here needs a potential, a temperature, or a cosmological history: **the breaking of the primordial force is the adjoint action of one direction on fifteen arrays, and everything else is arithmetic on its spectrum.**
+**The layer.** The vacuum restructuring at $M_{\mathrm{VR}}$ has two operations, and this article states the first: the breaking. Its Layer-A content is one diagonal element and its adjoint action. Nothing here needs a potential, a temperature, or a cosmological history: **the breaking of the primordial force is the adjoint action of one direction on fifteen arrays, and everything else is arithmetic on its spectrum.**
 
 **The question.** What exactly does the condensation do to $\mathrm{SU}(4)$, which generators does it remove from the spectrum, and what do those generators weigh once they are gone?
 
@@ -37,9 +37,9 @@ $$
 
 **What "breaking" means here, stated before it is used.** Two things happen to the six generators at once, and they are the same event seen twice: **they are eaten** (each becomes the longitudinal mode of a now-massive vector) and **they become heavy** ($32v^{2}$ each). Neither is a destruction. **The six are absent from the spectrum below the restructuring and present in it above; that is what a condensate does to a redundant direction.**
 
-**And the mass they acquire is the mass they did not have, stated as plainly as the corpus can put it.** Above $M_C$ the six are **massless** — exactly zero, not small — because the operator whose spectrum is the mass matrix, $M^{2}=2v^{2}[D,[D,\cdot]]$, has nothing to act on until $D$ is the condensate's direction, and because the local symmetry is unbroken there and forbids a mass to every order. **Nothing in $\mathrm{SU}(4)$ makes the sextet heavy.** The number $32v^{2}$ in the box above is produced by the vacuum at $M_C$ and does not exist before it. **So "the leptoquarks are heavy" is a statement about the broken phase, and the unbroken phase has fifteen massless vectors, all of them.**
+**And the mass they acquire is the mass they did not have, stated as plainly as the corpus can put it.** Above $M_{\mathrm{VR}}$ the six are **massless** — exactly zero, not small — because the operator whose spectrum is the mass matrix, $M^{2}=2v^{2}[D,[D,\cdot]]$, has nothing to act on until $D$ is the condensate's direction, and because the local symmetry is unbroken there and forbids a mass to every order. **Nothing in $\mathrm{SU}(4)$ makes the sextet heavy.** The number $32v^{2}$ in the box above is produced by the vacuum at $M_{\mathrm{VR}}$ and does not exist before it. **So "the leptoquarks are heavy" is a statement about the broken phase, and the unbroken phase has fifteen massless vectors, all of them.**
 
-**Where the rest is.** The mass matrix is derived in §*The Mass the Six Acquire*, together with the basis question. The six states are [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html), which owns their mass relation and their experimental bound. The scalar that condenses is the line in the centre, fixed in §*The Condensate*. **What the six cannot do — become the weak bosons — is [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)**, and it is the reason the next article is about an index rather than about debris.
+**Where the rest is.** The mass matrix is derived in §*The Mass the Six Acquire*, together with the basis question. The six states are [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html), which owns their mass relation and their experimental bound. The scalar that condenses is the line in the centre, fixed in §*The Condensate*. **What the six cannot do — become the weak bosons — is [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)**, and it is the reason the next article is about an index rather than about debris.
 
 ## The Condensate: One Direction, Chosen From the Carrier
 
@@ -65,7 +65,7 @@ $$
 D=\operatorname{diag}(-3,1,1,1),\qquad iD=\operatorname{diag}(-3i,i,i,i).
 $$
 
-**The vacuum is a recombination of the three diagonal generators, and this is the one place where that fact has content.** Above $M_C$ the three diagonals are declared symmetric in the three vector units,
+**The vacuum is a recombination of the three diagonal generators, and this is the one place where that fact has content.** Above $M_{\mathrm{VR}}$ the three diagonals are declared symmetric in the three vector units,
 $$
 T_x=i\bigl(E_{xx}-E_{tt}\bigr),\qquad T_y=i\bigl(E_{yy}-E_{tt}\bigr),\qquad T_z=i\bigl(E_{zz}-E_{tt}\bigr),
 $$
@@ -272,11 +272,11 @@ $$
 
 **Nothing in this article removes a generator from the model.** The fifteen arrays are the same fifteen above and below the restructuring; what changes is which of them the ground state commutes with. **A condensate is a property of the vacuum, so the restructuring is a property of one phase of the theory and not of its Lagrangian**, and the Lagrangian is one $\mathrm{SU}(4)$ theory at every scale.
 
-**So the primordial force is not gone, and the word for what happens to it is restructuring: a breaking of the group into nine plus six, and an arrival of the weak factors beside it.** Above $M_C$ the condensate is absent, the fifteen directions are all massless redundant directions, and the group is one simple factor. Below $M_C$ the same fifteen are read through a vacuum that commutes with nine of them and not with six. **The two descriptions are one theory in two phases**, and the passage between them is the vanishing of one scalar expectation value.
+**So the primordial force is not gone, and the word for what happens to it is restructuring: a breaking of the group into nine plus six, and an arrival of the weak factors beside it.** Above $M_{\mathrm{VR}}$ the condensate is absent, the fifteen directions are all massless redundant directions, and the group is one simple factor. Below $M_{\mathrm{VR}}$ the same fifteen are read through a vacuum that commutes with nine of them and not with six. **The two descriptions are one theory in two phases**, and the passage between them is the vanishing of one scalar expectation value.
 
-**What would restore it, stated as a reading and not as a result.** A condensate that vanishes restores the symmetry. Three routes do that: a temperature of order $M_C$; a field excursion that carries the scalar to the origin; or a region in which the scalar never condensed. **The corpus derives none of the three**, because the scalar potential is not in it. What the corpus establishes is the spectrum on either side of the restructuring, and that is enough to say what restoration would look like and what it would cost.
+**What would restore it, stated as a reading and not as a result.** A condensate that vanishes restores the symmetry. Three routes do that: a temperature of order $M_{\mathrm{VR}}$; a field excursion that carries the scalar to the origin; or a region in which the scalar never condensed. **The corpus derives none of the three**, because the scalar potential is not in it. What the corpus establishes is the spectrum on either side of the restructuring, and that is enough to say what restoration would look like and what it would cost.
 
-**The observable is the sextet.** No generator of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ carries a quark into a lepton: triality and $B-L$ are both conserved by the residual group, and the sextet is the only place in the fifteen where the two are traded. **So a leptoquark seen is not a particle added to the model; it is one of the fifteen acting**, and its rate is set by the coupling the model already has. The null searches at [the threshold article](the-threshold-scales.html) bound $M_C$ from below, and **that bound is the statement that the unbroken phase has not yet been reached.**
+**The observable is the sextet.** No generator of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ carries a quark into a lepton: triality and $B-L$ are both conserved by the residual group, and the sextet is the only place in the fifteen where the two are traded. **So a leptoquark seen is not a particle added to the model; it is one of the fifteen acting**, and its rate is set by the coupling the model already has. The null searches at [the threshold article](the-threshold-scales.html) bound $M_{\mathrm{VR}}$ from below, and **that bound is the statement that the unbroken phase has not yet been reached.**
 
 ## The Checks
 
@@ -339,5 +339,5 @@ The rank is not reduced. Six dimensions leave and the torus stays; that is why t
 
 ## Further Reading
 
-- [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The mass relation, the $K_L\to\mu e$ bound, and the diquark fork.
+- [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The mass relation, the $K_L\to\mu e$ bound, and the diquark fork.
 - [The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). Why the six cannot become the weak pair.

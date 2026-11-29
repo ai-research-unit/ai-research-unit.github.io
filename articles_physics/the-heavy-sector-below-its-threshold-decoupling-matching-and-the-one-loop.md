@@ -30,7 +30,7 @@ $$
 
 **1.2 The truncation.** At energies far below $M$, a field of mass $M$ cannot be produced, so it is removed from the list of dynamical fields. This is approximate: the removal changes the predictions by terms of order $E^{2}/M^{2}$, and the expansion in those terms is the effective Lagrangian.
 
-**1.3 The confusion.** "Below $M_C$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$" is exact. "Below $M_C$ a leptoquark does not exist" is shorthand for "the leptoquark is not a dynamical field of the truncated description". The first is a statement about the vacuum; the second about the description. Merging them produces the false claim that the breaking is approximate.
+**1.3 The confusion.** "Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$" is exact. "Below $M_{\mathrm{VR}}$ a leptoquark does not exist" is shorthand for "the leptoquark is not a dynamical field of the truncated description". The first is a statement about the vacuum; the second about the description. Merging them produces the false claim that the breaking is approximate.
 
 **1.4 Why the distinction has teeth.** If breaking were an approximation, the low-energy theory would be a fit with the breaking scale as a parameter. It is not: the low-energy group is fixed by the vacuum, and the only free parameters are the two scales and the couplings.
 
@@ -40,7 +40,7 @@ $$
 
 **2.1 The statement.** Take a renormalisable theory with a heavy field of mass $M$ and a light sector. At energies $E\ll M$ every Green's function of light fields is reproduced, to any fixed order in $E/M$, by a local Lagrangian built from light fields only, with coefficients that depend on $M$ and on the heavy couplings.
 
-**2.2 The form.** The coefficients are $c_n/M^{n-4}$ for an operator of dimension $n$. Dimension six gives $1/M^{2}$: the four-fermion terms left by the leptoquarks. Dimension five gives $1/M$: the Majorana mass of the neutrino, from the right doublet's vacuum at $M_C$.
+**2.2 The form.** The coefficients are $c_n/M^{n-4}$ for an operator of dimension $n$. Dimension six gives $1/M^{2}$: the four-fermion terms left by the leptoquarks. Dimension five gives $1/M$: the Majorana mass of the neutrino, from the right doublet's vacuum at $M_{\mathrm{VR}}$.
 
 **2.3 The caveat.** Decoupling as stated requires that the heavy mass comes from a vacuum and not from a hierarchy of couplings. Here it does: every heavy mass is a coupling times a vacuum value. A theory whose heavy mass came from a small coupling at a high scale would not decouple in this form, and that is the trap the phrase "the heavy fields decouple" hides.
 
@@ -52,32 +52,32 @@ $$
 
 | threshold | what leaves | what remains of it | status of the removal |
 |---|---|---|---|
-| $M_C$ | six leptoquarks, the non-singlet components of $Ξ$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_C^{2}$ corrections to $W$ couplings | one breaking at one scale, truncated effects |
+| $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $Ξ$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^{2}$ corrections to $W$ couplings | one breaking at one scale, truncated effects |
 | $M_W$ | $W^{\pm}$, $Z$, the top, the Higgses | the four-fermion charged-current and neutral-current operators of the Fermi theory | exact breaking, slowly converging truncation |
 
-**3.1 The restructuring.** The leptoquarks leave and their exchange becomes contact interactions. The same vacuum removes the six leptoquarks, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw. The bound on $M_C$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay — with a suppression that makes it harmless, as [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) shows.
+**3.1 The restructuring.** The leptoquarks leave and their exchange becomes contact interactions. The same vacuum removes the six leptoquarks, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw. The bound on $M_{\mathrm{VR}}$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay — with a suppression that makes it harmless, as [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) shows.
 
-**3.2 Why one removal and not two.** The leptoquarks and the Majorana mass leave at $M_C$ and not at a scale of their own, because the vacuum that gives them their mass is the vacuum that breaks the strong group. **A reader who expects two removals will look for a second threshold that the content does not have.**
+**3.2 Why one removal and not two.** The leptoquarks and the Majorana mass leave at $M_{\mathrm{VR}}$ and not at a scale of their own, because the vacuum that gives them their mass is the vacuum that breaks the strong group. **A reader who expects two removals will look for a second threshold that the content does not have.**
 
 **3.3 The electroweak threshold.** The bosons leave and the theory becomes Fermi's. The removal is the most familiar and the least clean, because the top is close in mass.
 
-**3.4 The order of the thresholds is the order of the chain.** The removals are nested: what leaves at $M_C$ is gone at $v$ too, and the description at $v$ is built from what survived the first removal. This nesting is why the chain reads as a descent and not as two parallel truncations.
+**3.4 The order of the thresholds is the order of the chain.** The removals are nested: what leaves at $M_{\mathrm{VR}}$ is gone at $v$ too, and the description at $v$ is built from what survived the first removal. This nesting is why the chain reads as a descent and not as two parallel truncations.
 
 ## Matching: Tree Level and One Loop
 
 **Where the two descriptions are made to agree.** Three statements of increasing precision.
 
-**4.1 Tree level.** The couplings are equated at the threshold. At $M_C$ the single $\mathrm{SU}(4)$ coupling becomes two, the strong one and the $B-L$ one, both equal to $g_4$:
+**4.1 Tree level.** The couplings are equated at the threshold. At $M_{\mathrm{VR}}$ the single $\mathrm{SU}(4)$ coupling becomes two, the strong one and the $B-L$ one, both equal to $g_4$:
 
 $$
-g_s(M_C)=g_4(M_C),
+g_s(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),
 \qquad
-g_{B-L}(M_C)=g_4(M_C),
+g_{B-L}(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),
 \qquad
-g(M_C)=g_L(M_C).
+g(M_{\mathrm{VR}})=g_L(M_{\mathrm{VR}}).
 $$
 
-At the same scale the two neutral couplings combine into hypercharge by the orthogonality relation of [The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality](the-connection-below-the-breaking.html). **Both steps are at $M_C$: the group factor and the hypercharge factor are made by the same vacuum.** No correction, no logarithm: at tree level a coupling passes through a threshold unchanged.
+At the same scale the two neutral couplings combine into hypercharge by the orthogonality relation of [The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality](the-connection-below-the-breaking.html). **Both steps are at $M_{\mathrm{VR}}$: the group factor and the hypercharge factor are made by the same vacuum.** No correction, no logarithm: at tree level a coupling passes through a threshold unchanged.
 
 **4.2 One loop.** The equality acquires a finite shift,
 
@@ -95,7 +95,7 @@ $$
 
 with $n_f$ and $n_s$ the number of Dirac fermions and real scalars in the representation, and $C_2(G)$ the Casimir of the group.
 
-**4.4 The composition.** Running from $M_W$ to $M_C$ with the Standard Model's coefficients, matching at $M_C$, running above it with the $\mathrm{SU}(4)$ content: the composition is the prediction. Each of the three steps is exact at its order, and the prediction's accuracy is limited by the order kept, not by the truncations.
+**4.4 The composition.** Running from $M_W$ to $M_{\mathrm{VR}}$ with the Standard Model's coefficients, matching at $M_{\mathrm{VR}}$, running above it with the $\mathrm{SU}(4)$ content: the composition is the prediction. Each of the three steps is exact at its order, and the prediction's accuracy is limited by the order kept, not by the truncations.
 
 **4.5 The assumption that is not a computation.** $g_4=g_L=g_R$ at one scale is an assumption of the model, not a result of the matching. It is what turns three independent couplings into one, and it is the statement the running then tests.
 
@@ -105,7 +105,7 @@ with $n_f$ and $n_s$ the number of Dirac fermions and real scalars in the repres
 
 **5.1 The two truncations.** The decoupling expansion in $E/M$, and the loop expansion. The first is controlled by the ratio of the energy to the lowest removed mass; the second by the coupling.
 
-**5.2 The size.** At the $Z$ pole, $E/M_W\approx1$, so the electroweak truncation is not a small expansion; at $M_C$, $E/M_C\ll1$, so the leptoquark truncation is excellent. The model's predictions at low energy are therefore mostly insensitive to $M_C$, which is exactly why $M_C$ has to be bounded by a rare process rather than by a precision observable.
+**5.2 The size.** At the $Z$ pole, $E/M_W\approx1$, so the electroweak truncation is not a small expansion; at $M_{\mathrm{VR}}$, $E/M_{\mathrm{VR}}\ll1$, so the leptoquark truncation is excellent. The model's predictions at low energy are therefore mostly insensitive to $M_{\mathrm{VR}}$, which is exactly why $M_{\mathrm{VR}}$ has to be bounded by a rare process rather than by a precision observable.
 
 **5.3 What the truncation cannot hide.** A mismatch of the *slopes* between thresholds is not a truncation effect: it is a statement about the content. If the content is wrong, the running misses by an amount that does not shrink as the truncation is improved. This is the failure of §*The Failure of the Minimal Content*.
 
@@ -115,7 +115,7 @@ with $n_f$ and $n_s$ the number of Dirac fermions and real scalars in the repres
 
 **One statement, no numbers.** The numbers are elsewhere by design.
 
-**6.1 The failure.** With the minimal content — one $(\mathbf{15}\oplus\mathbf1)$ and the Standard Model fermions — the running from $M_C$ down to $M_W$ does not reproduce the measured $\sin^{2}\theta_W$ and the measured $\alpha_s$ simultaneously. The size and the sign are computed in [The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement](the-one-coupling-that-returns-the-standard-model.html).
+**6.1 The failure.** With the minimal content — one $(\mathbf{15}\oplus\mathbf1)$ and the Standard Model fermions — the running from $M_{\mathrm{VR}}$ down to $M_W$ does not reproduce the measured $\sin^{2}\theta_W$ and the measured $\alpha_s$ simultaneously. The size and the sign are computed in [The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement](the-one-coupling-that-returns-the-standard-model.html).
 
 **6.2 Why the minimal content is the hardest case.** It has the fewest fields above $M_W$ and the fewest thresholds, so it has the least freedom to bend the slopes. Adding content adds freedom and also adds constraints, because every new field changes both $\alpha_s$ and $\sin^{2}\theta_W$.
 
@@ -132,8 +132,8 @@ with $n_f$ and $n_s$ the number of Dirac fermions and real scalars in the repres
 | the tree matching | a coupling through a threshold | unchanged |
 | the one-loop shift | finite, no logarithm | the logarithm cancels across the threshold |
 | the beta coefficient | $b$ changes at each threshold | one value per stage |
-| the operator dimensions | $1/M$ from the right vacuum, $1/M^{2}$ from the sextet, both at $M_C$ | dimension five and six |
-| the error estimate | $E/M$ at each threshold | small at $M_C$, of order one at $M_W$ |
+| the operator dimensions | $1/M$ from the right vacuum, $1/M^{2}$ from the sextet, both at $M_{\mathrm{VR}}$ | dimension five and six |
+| the error estimate | $E/M$ at each threshold | small at $M_{\mathrm{VR}}$, of order one at $M_W$ |
 
 ## Distinctions That Are Easy to Lose
 
@@ -149,9 +149,9 @@ with $n_f$ and $n_s$ the number of Dirac fermions and real scalars in the repres
 
 **Two operations.** Breaking, exact, a fact about the vacuum; truncation, approximate, a statement about the field list.
 
-**Decoupling.** Removed fields become local operators of dimension five (the right vacuum) and six (the sextet), both at $M_C$.
+**Decoupling.** Removed fields become local operators of dimension five (the right vacuum) and six (the sextet), both at $M_{\mathrm{VR}}$.
 
-**Two thresholds.** $M_C$: the leptoquarks, the Majorana mass. $M_W$: $W$, $Z$, the top.
+**Two thresholds.** $M_{\mathrm{VR}}$: the leptoquarks, the Majorana mass. $M_W$: $W$, $Z$, the top.
 
 **Matching.** Tree level equalities; one-loop finite shifts; logarithms cancel.
 
@@ -167,13 +167,13 @@ with $n_f$ and $n_s$ the number of Dirac fermions and real scalars in the repres
 | $b$ | the one-loop beta coefficient |
 | $n_f$, $n_s$ | the numbers of Dirac fermions and real scalars |
 | $C_2(G)$, $T_F$, $T_S$ | the Casimir and the index factors |
-| $M_C$, $M_W$ | the two thresholds |
+| $M_{\mathrm{VR}}$, $M_W$ | the two thresholds |
 
 ## Further Reading
 
 - [The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement](the-one-coupling-that-returns-the-standard-model.html). The running, the failure and its size.
 - [The Threshold Scales: One Restructuring, the Bound from $K_L\to\mu e$, and Four Routes to a Value](the-threshold-scales.html). The scales this article matches at.
 - [The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality](the-connection-below-the-breaking.html). The couplings that are matched.
-- [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The dimension-six operators of the first threshold.
-- [The Seesaw Mechanism and Majorana Mass in Biquaternionic Form](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html). The dimension-five operator made at $M_C$.
+- [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The dimension-six operators of the first threshold.
+- [The Seesaw Mechanism and Majorana Mass in Biquaternionic Form](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html). The dimension-five operator made at $M_{\mathrm{VR}}$.
 - [The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form](the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html). The loop machinery used here, with its coefficient.

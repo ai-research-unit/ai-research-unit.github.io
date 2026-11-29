@@ -17,7 +17,7 @@ $$
 
 $$
 \boxed{\;
-m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_C\gtrsim250\ \mathrm{TeV}
+m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}
 \quad\Longrightarrow\quad \text{no }80\ \mathrm{GeV}\text{ composite} ;
 \;}
 $$
@@ -28,7 +28,7 @@ $$
 
 **Not established.** Nothing positive. **This article is the negative half of the migration and it contains no construction**; the construction is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), and its whole point is that it does not need the sextet.
 
-**Where the rest is.** The sextet's identity and mass are [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The rank argument that runs alongside these two closures is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The positive construction is the article named above.
+**Where the rest is.** The sextet's identity and mass are [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The rank argument that runs alongside these two closures is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The positive construction is the article named above.
 
 ## The Charge Theorem
 
@@ -176,7 +176,7 @@ $$
 **In this model the confinement scale is fixed by experiment.** The sextet's own bound is
 
 $$
-M_X=M_C\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
+M_X=M_{\mathrm{VR}}\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
 $$
 
 **from $K_L\to\mu e$ and not from proton decay**, because $B$ moves in thirds and the leading operator is dimension nine.
@@ -185,7 +185,7 @@ $$
 
 **Two numbers, because the scale has a floor and a preference.**
 
-| where $M_C$ sits | $M_C/M_W$ | decades |
+| where $M_{\mathrm{VR}}$ sits | $M_{\mathrm{VR}}/M_W$ | decades |
 | --- | --- | --- |
 | the flavour floor, $2.5\times10^{5}$ GeV | $3.1\times10^{3}$ | $3.49$ |
 | the unification preference, $\sim10^{13}$ GeV | $1.2\times10^{11}$ | $11.1$ |
@@ -218,7 +218,7 @@ $$
 | the identity's angle | equal coefficients | $45^\circ$, $\sin^{2}=0.5$ |
 | the measured angle | $\sin^{2}\theta_W$ | $0.23122$ |
 | the discrepancy | $0.5/0.23122$ | $2.16$ |
-| the confinement bound | $M_C/M_W$ | $3.49$ at the floor, $11.1$ at $10^{13}$ GeV |
+| the confinement bound | $M_{\mathrm{VR}}/M_W$ | $3.49$ at the floor, $11.1$ at $10^{13}$ GeV |
 | the pair's closure | $[\mathfrak m,\mathfrak m]$ | $\mathfrak u(3)$, dimension $9$ |
 
 ## Distinctions That Are Easy to Lose
@@ -257,13 +257,13 @@ Six for six is a coincidence of dimension. It says nothing about charge, spin, t
 | $T^{L}_{a},T^{R}_{a}$ | the six halves, half leptoquark and half spatial |
 | $n,m$ | numbers of sextet and anti-sextet constituents |
 | $k$ | half the triality count, $n-m=3k$ |
-| $M_C$ | the restructuring scale, $\gtrsim250$ TeV |
+| $M_{\mathrm{VR}}$ | the Vacuum Restructuring energy, $\gtrsim250$ TeV |
 | $\sin^{2}\theta_W$ | the measured electroweak mixing, $0.23122$ |
 
 ## Further Reading
 
-- [Six Leptoquarks Above $M_C$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The sextet's identity, mass and bound.
+- [Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The sextet's identity, mass and bound.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The construction that does not need the sextet.
 - [The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The closure argument that runs beside the charge argument.
 - [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). Where $32v^{2}$ and $0$ come from, and the warning about the half in $T^{L}_{x}$.
-- [The Weak Sector Below $M_C$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). Where the electroweak mixing is actually computed.
+- [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). Where the electroweak mixing is actually computed.

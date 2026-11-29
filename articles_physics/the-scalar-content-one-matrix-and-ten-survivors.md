@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** What carries the vacuum at $M_C$, how many real components does it have, how many are eaten, and how many survive?
+**The question.** What carries the vacuum at $M_{\mathrm{VR}}$, how many real components does it have, how many are eaten, and how many survive?
 
 **The answer.**
 
@@ -21,7 +21,7 @@ $$
 
 **What it does not establish.** A potential, a mass for any survivor, or a Yukawa matrix. It is a census, and the articles that need the numbers cite it rather than recounting them.
 
-**Where the neighbours are.** The breaking that eats the six is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The restructuring is [The Matching at $M_C$](matching-at-m-c.html). The field that waits for the electroweak scale is [The Weak Sector Below $M_C$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). The operator the matrix index makes possible is [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html).
+**Where the neighbours are.** The breaking that eats the six is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The restructuring is [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The field that waits for the electroweak scale is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). The operator the matrix index makes possible is [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html).
 
 ## The Field
 
@@ -87,7 +87,7 @@ $$
 
 **Six is the count of broken generators, and the two routes agree.** Fifteen generators, nine of which commute with $D$, so six are broken; and the $\mathbf3\oplus\bar{\mathbf3}$ block has exactly six real components. **The Goldstone theorem is the statement that these are the same count**, and here it can be read off the matrix.
 
-**The octet loses nothing.** The vacuum is a singlet, so no generator acting on the $\mathbf8_0$ block is broken, and all eight real octet components survive. **They are octets with $B-L=0$**, and they are heavy at $M_C$ because their mass is the condensate's scale.
+**The octet loses nothing.** The vacuum is a singlet, so no generator acting on the $\mathbf8_0$ block is broken, and all eight real octet components survive. **They are octets with $B-L=0$**, and they are heavy at $M_{\mathrm{VR}}$ because their mass is the condensate's scale.
 
 **And the two singlets are one radial mode and one physical scalar.** The vacuum lies along one combination of the two singlet directions, and the mode along the vacuum is the radial excitation; the combination orthogonal to it is a physical scalar. **So the ten are $8+1+1$: an octet, a singlet, and the radial mode.**
 
@@ -96,12 +96,12 @@ $$
 **One scale, one subtraction.**
 
 $$
-\underbrace{16}_{\Phi}=\underbrace{6}_{\text{eaten at }M_C}+\underbrace{10}_{\text{surviving}} .
+\underbrace{16}_{\Phi}=\underbrace{6}_{\text{eaten at }M_{\mathrm{VR}}}+\underbrace{10}_{\text{surviving}} .
 $$
 
 **The ten split as eight octet, one singlet, one radial.** No other scalar exists in the content at this scale, and any count that reports a different total has doubled an index that no generator acts on.
 
-**The doublet is a different field.** The electroweak doublet $H$ that the weak sector uses is blind to the block, four real components, three of them eaten at $v$ and one the Higgs. **It is not part of this matrix and it is not counted here**; it is counted in [The Weak Sector Below $M_C$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
+**The doublet is a different field.** The electroweak doublet $H$ that the weak sector uses is blind to the block, four real components, three of them eaten at $v$ and one the Higgs. **It is not part of this matrix and it is not counted here**; it is counted in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
 
 **Why the doublet cannot be a component of $Ξ$.** $Ξ$ carries two indices and no left index, so its survivors are octets and singlets, and **a singlet is neutral under the left factor**. The standard Higgs mechanism needs a field that transforms under the left factor and carries hypercharge, and no component of a spatial matrix does.
 
@@ -109,9 +109,9 @@ $$
 
 **The number is a liability and it is stated before the article's checks.**
 
-- *A octet of eight real scalars.* It survives $M_C$ and couples to two gluons through the kinetic term. **Its mass is the condensate's scale times a quartic coefficient**, so it is heavy by construction; the model cannot say why beyond that, because the only scale available is $M_C$.
+- *A octet of eight real scalars.* It survives $M_{\mathrm{VR}}$ and couples to two gluons through the kinetic term. **Its mass is the condensate's scale times a quartic coefficient**, so it is heavy by construction; the model cannot say why beyond that, because the only scale available is $M_{\mathrm{VR}}$.
 - *One extra singlet.* It mixes with the doublet below $v$, so the lightest neutral scalar is a mixture and not $H$ alone. **The corpus's "one doublet that waits" describes the breaking correctly and the spectrum only approximately.**
-- *Proton decay.* The dangerous block is the $\mathbf3\oplus\bar{\mathbf3}$, and it is eaten at $M_C$. **The octet adds loop-level channels**, and none is computed here.
+- *Proton decay.* The dangerous block is the $\mathbf3\oplus\bar{\mathbf3}$, and it is eaten at $M_{\mathrm{VR}}$. **The octet adds loop-level channels**, and none is computed here.
 
 **What a smaller sector would need.** A singlet scalar would decouple from the strong sector entirely and could form no Yukawa operator for these fermions. **The sixteen is the price of the mass operator**, and it is paid here rather than in a later article.
 
@@ -122,9 +122,9 @@ $$
 | the dimension of the algebra | $4^{2}-1$ | $15$ |
 | the count of $Ξ$ | $15+1$ | $16$ real |
 | the blocks | $8+6+1+1$ | $16$ |
-| the eaten count at $M_C$ | six of the $\mathbf3\oplus\bar{\mathbf3}$ | $6$ |
+| the eaten count at $M_{\mathrm{VR}}$ | six of the $\mathbf3\oplus\bar{\mathbf3}$ | $6$ |
 | the same from generators | $15-9$ | $6$ |
-| the massless vectors at $M_C$ | $15-6$ | $9=\dim\mathfrak{u}(3)$ |
+| the massless vectors at $M_{\mathrm{VR}}$ | $15-6$ | $9=\dim\mathfrak{u}(3)$ |
 | the survivors | $16-6$ | $10$ |
 | the block sum | $8+1+1$ | $10$ |
 | the Yukawa | $\bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4\supset\mathbf1$ | one contraction per block, so two operators |
@@ -134,9 +134,9 @@ $$
 
 ## Distinctions That Are Easy to Lose
 
-A breaking is not a deletion. The six vectors eaten at $M_C$ are rotations of the condensate; the vectors that swallow them are what the rotations become (*The Restructuring of the Primordial Force*).
+A breaking is not a deletion. The six vectors eaten at $M_{\mathrm{VR}}$ are rotations of the condensate; the vectors that swallow them are what the rotations become (*The Restructuring of the Primordial Force*).
 
-A survivor is not a light field. All ten survivors of $Ξ$ are heavy at $M_C$, because their mass is the condensate's scale.
+A survivor is not a light field. All ten survivors of $Ξ$ are heavy at $M_{\mathrm{VR}}$, because their mass is the condensate's scale.
 
 A Hermitian matrix is not half a complex one. $\mathbf{15}\oplus\mathbf1$ is sixteen real, and the sixteen is $15+1$, not $32$.
 

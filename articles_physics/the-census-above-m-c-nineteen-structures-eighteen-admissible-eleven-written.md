@@ -1,4 +1,4 @@
-# __The Census Above $M_C$: Nineteen Structures, Eighteen Admissible and Eleven Written__
+# __The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written__
 
 ## Introduction
 
@@ -35,7 +35,7 @@ $$
 
 ## The Rule
 
-**Four conditions define admissibility, and the fourth is the one that removes $\theta_4$.** A structure is admissible if it is a Lorentz scalar, invariant under the local $\mathrm{SU}(4)$, of dimension four or below, and **not a total derivative**. **The rule is [the census rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) applied to a smaller content, and the fourth condition is applied here exactly as the broken phase applies it**: there, $\theta_{\mathrm{QCD}}$ is "present as a parameter and absent as a row", and $\theta_4$ is that same object above $M_C$.
+**Four conditions define admissibility, and the fourth is the one that removes $\theta_4$.** A structure is admissible if it is a Lorentz scalar, invariant under the local $\mathrm{SU}(4)$, of dimension four or below, and **not a total derivative**. **The rule is [the census rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) applied to a smaller content, and the fourth condition is applied here exactly as the broken phase applies it**: there, $\theta_{\mathrm{QCD}}$ is "present as a parameter and absent as a row", and $\theta_4$ is that same object above $M_{\mathrm{VR}}$.
 
 **The corpus's rule includes canonical normalisation among its conditions, and this article splits that rule in two on purpose.** The four invariance, dimension and derivative conditions decide what the group admits; **the normalisation condition decides what is written of what the group admits.** Splitting costs nothing and buys the ladder. **A reader who keeps the rule whole gets seventeen directly and loses the ability to say which of the eighteen the one removal was.**
 
@@ -49,15 +49,15 @@ $$
 
 ## The Content
 
-| field | multiplicity | mass above $M_C$ |
+| field | multiplicity | mass above $M_{\mathrm{VR}}$ |
 |---|---|---|
 | the connection $A_{a,\imath}$ | fifteen, $30$ degrees of freedom | $0$, exactly |
 | the Weyl fields $\xi_{f}$ | sixteen, $32$ states | $0$, by declaration |
 | the scalar $\Xi$ | sixteen real | $\mu_{\Phi}^{2}$ on $15$; $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the trace |
 
-**The phase is not a massless phase.** It has no vector mass and no fermion mass, and it has sixteen scalar masses. **"Above $M_C$ everything is massless" is true of the fifteen directions and false of the scalar.**
+**The phase is not a massless phase.** It has no vector mass and no fermion mass, and it has sixteen scalar masses. **"Above $M_{\mathrm{VR}}$ everything is massless" is true of the fifteen directions and false of the scalar.**
 
-**The three counts add to seventy-eight.** $30+32+16$. **The vectors are massless because a mass term for a connection is not invariant**, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_C$.
+**The three counts add to seventy-eight.** $30+32+16$. **The vectors are massless because a mass term for a connection is not invariant**, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_{\mathrm{VR}}$.
 
 **One fermion kinetic structure and not two, and the reason is chirality and not a coefficient.** A kinetic term with $\gamma_{\imath}\gamma_{5}$ differs from the vector one by $\gamma_{5}$, which acts as $\pm1$ on a Weyl field; **so the two are the same row up to a sign on each chirality, and the row counts once.**
 
@@ -146,7 +146,7 @@ $$
 
 **The four is $\operatorname{tr}\mathbb 1$**, since along $\Xi=c\,\mathbb 1$ the ratio $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}$ is $16/4=4$. **The Hessian is the mass squared in this normalisation**, because $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12\sum_{a}(\partial\chi_{a})^{2}$ on generators with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ — already canonical, so no factor of two enters.
 
-**Both coefficients are positive above $M_C$, and that is a region and not a tuning.** The symmetric minimum needs $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$; every value in that region is a phase. The full spectrum, the boundedness cone and the branch where the sign flips are [the primordial potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html)'s.
+**Both coefficients are positive above $M_{\mathrm{VR}}$, and that is a region and not a tuning.** The symmetric minimum needs $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$; every value in that region is a phase. The full spectrum, the boundedness cone and the branch where the sign flips are [the primordial potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html)'s.
 
 **No vector mass row exists, and no fermion mass row carries a coefficient.** A vector mass fails invariance and cannot be written. **A fermion mass is invariant** — the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, vector-like, so $\bar{\mathbf4}\otimes\mathbf4$ contains a singlet — **and row $12$ is that term with a zero coefficient. One is forbidden and the other is declined**, and a reader who hears "massless fermions" will otherwise conclude that the group forbids the mass.
 
@@ -156,7 +156,7 @@ $$
 
 | row | structure | dimension | warrant for the zero |
 |---|---|---|---|
-| $12$ | $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}$ | $3$ | declined: the phase has no vacuum, and the masses are made below $M_C$ |
+| $12$ | $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}$ | $3$ | declined: the phase has no vacuum, and the masses are made below $M_{\mathrm{VR}}$ |
 | $13$ | $c\,\operatorname{tr}\Xi$ | $1$ | **forced**: a linear term is not stationary at $\Xi=0$, so a symmetric vacuum sets it to zero |
 | $14$ | $c_{1}\operatorname{tr}\Xi^{3}$ | $3$ | declared: evenness under $\Xi\to-\Xi$ |
 | $15$ | $c_{2}\operatorname{tr}\Xi^{2}\operatorname{tr}\Xi$ | $3$ | declared: evenness under $\Xi\to-\Xi$ |
@@ -240,13 +240,13 @@ $$
 
 ## What Is Not in It
 
-**No electroweak sector.** No $W$, no $Z$, no photon, no mixing angle, no Fermi constant, no $v$. **The phase has no scale in it**: $\mu_{\Phi}$ is a mass and not a vacuum expectation, and $M_C$ is where the vacuum forms.
+**No electroweak sector.** No $W$, no $Z$, no photon, no mixing angle, no Fermi constant, no $v$. **The phase has no scale in it**: $\mu_{\Phi}$ is a mass and not a vacuum expectation, and $M_{\mathrm{VR}}$ is where the vacuum forms.
 
 **No strong sector.** No $\mathrm{SU}(3)$, no confinement, no gluon. **The phase distinguishes no direction among the fifteen**: the eight that the restructuring will call colour are eight of the fifteen here, massless with the other seven and equal to them in every coupling. **That is a statement about the restructuring and not a result of the count** — nothing in this article names the eight, and [no confinement](no-confinement-above-m-c.html) states the negative.
 
 **No flavour structure beyond two matrices.** No CKM, no PMNS, no Jarlskog invariant. **The copy index is a commutant**: every generator acts as $X\otimes\mathbb 1_{2}$, so no boson changes it and the whole of flavour sits in $y$ and $y'$.
 
-**Not Pati–Salam.** Pati–Salam gauges $\mathrm{SU}(4)\times\mathrm{SU}(2)_{L}\times\mathrm{SU}(2)_{R}$ and puts $B-L$ inside the four as a fourth colour. **This theory gauges one simple factor and nothing beside it**: rank three, one coupling, no second factor to break, no $B-L$ boson. The four lines $(t,x,y,z)$ are coordinates on one multiplet and the lepton line is a declaration. **The $\mathrm{SU}(3)$ below $M_C$ is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb C e_{t})$ and not a factor of a product**, and the $B-L$ the corpus uses is a number the cells carry, computed entry by entry. **Rank three cannot reach the endpoint's five**, which is why the weak factors arrive as a copy index and not as debris. **A Pati–Salam reader will look for $\mathrm{SU}(2)_{R}$ and find an index in its place.**
+**Not Pati–Salam.** Pati–Salam gauges $\mathrm{SU}(4)\times\mathrm{SU}(2)_{L}\times\mathrm{SU}(2)_{R}$ and puts $B-L$ inside the four as a fourth colour. **This theory gauges one simple factor and nothing beside it**: rank three, one coupling, no second factor to break, no $B-L$ boson. The four lines $(t,x,y,z)$ are coordinates on one multiplet and the lepton line is a declaration. **The $\mathrm{SU}(3)$ below $M_{\mathrm{VR}}$ is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb C e_{t})$ and not a factor of a product**, and the $B-L$ the corpus uses is a number the cells carry, computed entry by entry. **Rank three cannot reach the endpoint's five**, which is why the weak factors arrive as a copy index and not as debris. **A Pati–Salam reader will look for $\mathrm{SU}(2)_{R}$ and find an index in its place.**
 
 ## Checks
 

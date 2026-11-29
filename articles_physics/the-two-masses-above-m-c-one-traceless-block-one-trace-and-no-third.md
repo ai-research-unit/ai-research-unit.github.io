@@ -1,4 +1,4 @@
-# __The Two Masses Above $M_C$: One Traceless Block, One Trace and No Third__
+# __The Two Masses Above $M_{\mathrm{VR}}$: One Traceless Block, One Trace and No Third__
 
 ## Introduction
 
@@ -25,7 +25,7 @@ $$
 \mathcal{L}_{\text{quad}}=-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}.
 $$
 
-**Both signs are negative and both coefficients are positive above $M_C$.** A positive coefficient with a negative sign gives a minimum at $\Xi=0$, which is the symmetric phase; **a negative coefficient would give a maximum and there would be no phase to describe at all.** The region is $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$, [the primordial potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) gives the cone and the branch where a sign flips, and **the region is a region and not a tuning**: every point in it is a phase.
+**Both signs are negative and both coefficients are positive above $M_{\mathrm{VR}}$.** A positive coefficient with a negative sign gives a minimum at $\Xi=0$, which is the symmetric phase; **a negative coefficient would give a maximum and there would be no phase to describe at all.** The region is $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$, [the primordial potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) gives the cone and the branch where a sign flips, and **the region is a region and not a tuning**: every point in it is a phase.
 
 **The rows are one quadratic form read in two blocks, and the decomposition is orthogonal.** With $s\equiv\operatorname{tr}\Xi$ and $\Xi_{0}=\Xi-\tfrac14 s\,\mathbb 1$,
 
@@ -64,17 +64,17 @@ $$
 
 **A mass term for a connection is invariant under the group and not under the gauge.** $\operatorname{tr}A_{\mu}A^{\mu}$ is untouched by $A\mapsto UAU^{\dagger}$, **and destroyed by $A\mapsto UAU^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$**: the cross term is linear in the derivative and is not a total derivative. **So the obstruction is locality and not invariance**, and that distinction is the whole reason a massive vector needs a scalar.
 
-**Which is why the mass of the fifteen is a broken-phase object with a vacuum in it.** Below $M_C$ the mass form is
+**Which is why the mass of the fifteen is a broken-phase object with a vacuum in it.** Below $M_{\mathrm{VR}}$ the mass form is
 
 $$
 m^{2}(X)=v^{2}\operatorname{tr}\bigl(X^{\dagger}[D,[D,X]]\bigr),
 $$
 
-**one number for the six that feel the vacuum and zero for the nine that do not**, and the $32v^{2}$ of the six is [the boson classification](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s. **Above $M_C$ there is no $v$, so there is no such form**: all fifteen are massless, exactly and not approximately, and the row is absent because invariance forbids it rather than because the corpus declined it.
+**one number for the six that feel the vacuum and zero for the nine that do not**, and the $32v^{2}$ of the six is [the boson classification](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s. **Above $M_{\mathrm{VR}}$ there is no $v$, so there is no such form**: all fifteen are massless, exactly and not approximately, and the row is absent because invariance forbids it rather than because the corpus declined it.
 
 ## The Fermion Mass That Is Declined
 
-**A fermion mass is invariant and is not written.** The content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, vector-like, so $\bar{\mathbf4}\otimes\mathbf4$ contains a singlet and $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$ exists; **it is row $12$, its coefficient is zero, and the zero is a decline**. [The boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) gives the warrant: **the phase has no vacuum, and the masses are made below $M_C$ by the Yukawa matrix.**
+**A fermion mass is invariant and is not written.** The content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, vector-like, so $\bar{\mathbf4}\otimes\mathbf4$ contains a singlet and $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$ exists; **it is row $12$, its coefficient is zero, and the zero is a decline**. [The boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) gives the warrant: **the phase has no vacuum, and the masses are made below $M_{\mathrm{VR}}$ by the Yukawa matrix.**
 
 **The two zeros are not the same zero and this is the place they are easiest to confuse.** The vector mass is a zero that invariance forces — **no coefficient would make it a row**. The fermion mass is a zero the author chooses — **every coefficient would make it a row**, and the choice buys a Yukawa sector with one matrix index instead of a bare mass with none.
 
@@ -92,7 +92,7 @@ $$
 
 **is the traceless part of the symmetric sum of the three diagonal generators** — the three diagonal words $iM_{x},iM_{y},iM_{z}$ of [the fifteen](the-15-axf-matrices-of-the-bosons-in-detail.html), whose sum is diagonal with one line distinguished, up to the trace that is removed and the factor the sum carries. **Its norm $12$ is the number that reappears as the vacuum direction's trace norm**, and it is the direction the restructuring will pick.
 
-**The free parts cannot name it.** A massless connection propagates in every direction of the adjoint equally, and the degeneracy of the fifteen at $\mu_{\Phi}^{2}$ is the scalar image of the same fact. **So this article stops at the algebra**: the direction becomes an object only at $M_C$, where a vacuum sets one component of $\Xi$ and the fifteen split into nine and six. **Above $M_C$ the number $12$ is a property of an array, not a mass.**
+**The free parts cannot name it.** A massless connection propagates in every direction of the adjoint equally, and the degeneracy of the fifteen at $\mu_{\Phi}^{2}$ is the scalar image of the same fact. **So this article stops at the algebra**: the direction becomes an object only at $M_{\mathrm{VR}}$, where a vacuum sets one component of $\Xi$ and the fifteen split into nine and six. **Above $M_{\mathrm{VR}}$ the number $12$ is a property of an array, not a mass.**
 
 ## What the Two Masses Are Not
 
@@ -108,13 +108,13 @@ $$
 
 **No third mass exists and two are absent for different reasons.** The vector mass is forbidden by local invariance — the quadratic form is globally invariant, which is why a scalar is needed — and the fermion mass is declined, with row $12$ carrying the zero.
 
-**And no direction is distinguished among the fifteen**, which is the same fact as the missing vector mass, and which is why the corner $iD$ at trace norm $12$ is an array above $M_C$ and a vacuum below it.
+**And no direction is distinguished among the fifteen**, which is the same fact as the missing vector mass, and which is why the corner $iD$ at trace norm $12$ is an array above $M_{\mathrm{VR}}$ and a vacuum below it.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | the two dimensionful constants, both positive above $M_C$ |
+| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | the two dimensionful constants, both positive above $M_{\mathrm{VR}}$ |
 | $\Xi_{0}$ | the traceless part, $\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ |
 | $s$, $\tau$ | $s=\operatorname{tr}\Xi$; $\tau=s/\sqrt2$, the canonical trace field |
 | $m^{2}(X)$ | $v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$, the broken-phase mass form |

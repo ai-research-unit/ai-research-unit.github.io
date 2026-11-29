@@ -1,12 +1,12 @@
-# __The Sixteen Weyl Fields Above $M_C$: Vector-Like by Theorem, Massless by Assumption, Anomaly-Free by Counting__
+# __The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Theorem, Massless by Assumption, Anomaly-Free by Counting__
 
 ## Introduction
 
-This article is about a phase and not about a multiplet. *Classification of the Fermions* counts the sixteen, assigns $B-L$ off the grid and writes the conjugation as a permutation; *The $\mathrm{SU}(4)$ Model* declares the content and proves the anomaly cancels by counting. **Neither says what the sixteen does above $M_C$**, and the phase has three properties that no other article states together: the fields are massless, the content is vector-like in pairs, and both facts are consequences of the vacuum and not of the local symmetry.
+This article is about a phase and not about a multiplet. *Classification of the Fermions* counts the sixteen, assigns $B-L$ off the grid and writes the conjugation as a permutation; *The $\mathrm{SU}(4)$ Model* declares the content and proves the anomaly cancels by counting. **Neither says what the sixteen does above $M_{\mathrm{VR}}$**, and the phase has three properties that no other article states together: the fields are massless, the content is vector-like in pairs, and both facts are consequences of the vacuum and not of the local symmetry.
 
 **The three claims, and one of them is uncomfortable.**
 
-- *Massless* is asserted by the phase and **not protected by the group.** The boson sector's masslessness is protected: a mass term $\tfrac12m^{2}A_{a,\imath}A_{a,\imath}$ is not invariant, so local invariance forbids it and the fifteen must be massless until a vacuum forms. **The sixteen has no such protection.** $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$, the singlet is an invariant bilinear, and a mass term built from it is allowed at every scale. **So the fermions' masslessness above $M_C$ is a parameter set to zero and not a theorem.**
+- *Massless* is asserted by the phase and **not protected by the group.** The boson sector's masslessness is protected: a mass term $\tfrac12m^{2}A_{a,\imath}A_{a,\imath}$ is not invariant, so local invariance forbids it and the fifteen must be massless until a vacuum forms. **The sixteen has no such protection.** $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$, the singlet is an invariant bilinear, and a mass term built from it is allowed at every scale. **So the fermions' masslessness above $M_{\mathrm{VR}}$ is a parameter set to zero and not a theorem.**
 - *Vector-like* is a theorem: the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, so each representation appears with its conjugate in equal number.
 - *What it costs* is the whole of §*What the Phase Cannot Do*: a local vector-like sector cannot tell left from right, so the phase has no parity violation and no $CP$ violation from the sector, and the restructuring is what supplies both.
 
@@ -26,7 +26,7 @@ $$
 
 **The coupling.** One $g_4$, in the covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a}A_{a,\imath}t_{a}$, with the normalisation of *The Lagrangian and the Primordial Force*.
 
-**The phase.** Above $M_C$ the scalar's expectation value vanishes, $\langleΞ\rangle=0$, so no Yukawa vertex can dress a fermion line and no invariant mass is generated dynamically. **The phase is defined by that vanishing and by nothing else.**
+**The phase.** Above $M_{\mathrm{VR}}$ the scalar's expectation value vanishes, $\langleΞ\rangle=0$, so no Yukawa vertex can dress a fermion line and no invariant mass is generated dynamically. **The phase is defined by that vanishing and by nothing else.**
 
 **The indices.** All low, all sums weighted, as everywhere in the series. **The copy index $i$ is a label and not a frame slot**: it counts two and it never contracts with a spacetime index. **It is not a spinor index, not a index and not a generation index**: it doubles the content *within* one generation, and the number of generations is a separate input the corpus does not derive.
 
@@ -34,7 +34,7 @@ $$
 
 **Four statements, and the fourth is the one that needs care.**
 
-| statement | why it holds above $M_C$ |
+| statement | why it holds above $M_{\mathrm{VR}}$ |
 |---|---|
 | every fermion is massless | $\langleΞ\rangle=0$, so the Yukawa contributes nothing |
 | every fermion is in a definite chirality | a Weyl field is, by construction, at every scale |
@@ -51,7 +51,7 @@ $$
 
 with $m$ a $2\times2$ matrix in the copy index and the contraction over $\alpha$ the singlet of $\mathbf4\otimes\bar{\mathbf4}$. **Nothing in the group forbids it.** **The setting is more than one number and fewer than four.** $m$ carries four complex entries, but the copy index is not made local and rotates freely, so a rotation of the two $\mathbf4$ copies against the two $\bar{\mathbf4}$ copies brings $m$ to a diagonal with two positive entries — its singular values. **The physical content of $m=0$ is therefore two masses set to zero**, and no symmetry of the phase protects either of them.
 
-The model sets $m=0$ above $M_C$, and the setting is of the same kind as $\mu_{\Phi}^{2}>0$ in the potential: **a coefficient the group does not fix, chosen so that the phase has the spectrum the block describes.**
+The model sets $m=0$ above $M_{\mathrm{VR}}$, and the setting is of the same kind as $\mu_{\Phi}^{2}>0$ in the potential: **a coefficient the group does not fix, chosen so that the phase has the spectrum the block describes.**
 
 **Why the choice is not arbitrary.** Three reasons, in order of strength.
 
@@ -69,7 +69,7 @@ The model sets $m=0$ above $M_C$, and the setting is of the same kind as $\mu_{\
 | the sixteen | $m_{ij}\bar\xi_{i}\xi_{j}$ | **yes** | assumed |
 | the scalar | $m^{2}\operatorname{tr}Ξ^{2}$ | yes | assumed |
 
-**Two of the three sectors have an assumed masslessness and only one has a protected one.** The boson sector is the exception because a connection's mass term breaks the symmetry that defines it, and that is the only structural protection in the model. **A reader who takes "all fifteen directions are massless above $M_C$" as a theorem should take "the sixteen are massless" as an assumption**, and the two sentences sit in the same paragraph of the declaration article without that distinction being drawn.
+**Two of the three sectors have an assumed masslessness and only one has a protected one.** The boson sector is the exception because a connection's mass term breaks the symmetry that defines it, and that is the only structural protection in the model. **A reader who takes "all fifteen directions are massless above $M_{\mathrm{VR}}$" as a theorem should take "the sixteen are massless" as an assumption**, and the two sentences sit in the same paragraph of the declaration article without that distinction being drawn.
 
 ## Vector-Like, and What the Anomaly Count Buys
 
@@ -84,7 +84,7 @@ the cubic index $+1$ on the $\mathbf4$ and $-1$ on the $\bar{\mathbf4}$, so the 
 **What the count buys, item by item.**
 
 - *No anomaly condition on the spectrum.* The content is fixed by the group and not by a cancellation requirement. **Compare the Standard Model**, where $\operatorname{tr}Y=0$, $\operatorname{tr}Y^{3}=0$ and the even doublet count are conditions on the hypercharges and a wrong assignment would break the theory. Here there is nothing to satisfy.
-- *No global anomaly, and the reason is the group and not the count.* $\pi_{4}(\mathrm{SU}(4))=0$, so the Witten $\mathbb{Z}_{2}$ obstruction that an $\mathrm{SU}(2)$ with an odd number of doublets carries has nothing to attach to above $M_C$; below it the weak factor carries the Standard Model's even doublet count. **The sixteen is what cancels the triangle, and the group is what removes the global obstruction** — two different facts that a single word, anomaly-free, would run together.
+- *No global anomaly, and the reason is the group and not the count.* $\pi_{4}(\mathrm{SU}(4))=0$, so the Witten $\mathbb{Z}_{2}$ obstruction that an $\mathrm{SU}(2)$ with an odd number of doublets carries has nothing to attach to above $M_{\mathrm{VR}}$; below it the weak factor carries the Standard Model's even doublet count. **The sixteen is what cancels the triangle, and the group is what removes the global obstruction** — two different facts that a single word, anomaly-free, would run together.
 - *No Green–Schwarz mechanism.* No axion, no Wess–Zumino term, no anomaly inflow. **The question does not arise**, and its absence is not a gap.
 - *No constraint on the number of generations.* Three generations give $6(+1)+6(-1)=0$; so does any number. **The generation count is therefore unexplained by the anomaly**, which is the honest statement and the one the corpus makes about flavour generally.
 
@@ -101,7 +101,7 @@ the cubic index $+1$ on the $\mathbf4$ and $-1$ on the $\bar{\mathbf4}$, so the 
 
 **The arithmetic is the same and the physics is not.** A massless Weyl field has two helicities and no rest frame; a massive Dirac field has two spin states and two antiparticle states and always has a rest frame. **So the state count is not a test of masslessness**, and any argument that infers the phase from the multiplicity is wrong.
 
-**What does distinguish them is the dispersion.** Above $M_C$ every mode has $\omega=\lvert\vec k\rvert$, so no mode can be brought to rest, no longitudinal polarisation exists, and the sixteen fields propagate at one speed. **Below $M_C$ the same sixteen fields split into eight massive Dirac fields and the dispersion acquires eight masses.** The count is invariant; the dispersion is not.
+**What does distinguish them is the dispersion.** Above $M_{\mathrm{VR}}$ every mode has $\omega=\lvert\vec k\rvert$, so no mode can be brought to rest, no longitudinal polarisation exists, and the sixteen fields propagate at one speed. **Below $M_{\mathrm{VR}}$ the same sixteen fields split into eight massive Dirac fields and the dispersion acquires eight masses.** The count is invariant; the dispersion is not.
 
 **Consequence for the thermal history, stated as a limit.** A phase with thirty-two massless fermionic states and thirty massless representative states is a radiation-dominated plasma with
 
@@ -116,14 +116,14 @@ $$
 
 **Six things, and each is a consequence of one fact: the local sector is vector-like.**
 
-- *No parity violation.* A connection interaction that treats the two copies equally cannot produce a parity-odd rate. **Every tree-level process above $M_C$ is parity-symmetric**, and the asymmetry the weak sector shows below $M_C$ has no counterpart above it.
+- *No parity violation.* A connection interaction that treats the two copies equally cannot produce a parity-odd rate. **Every tree-level process above $M_{\mathrm{VR}}$ is parity-symmetric**, and the asymmetry the weak sector shows below $M_{\mathrm{VR}}$ has no counterpart above it.
 - *No $C$ violation from the connection.* The content is closed under $C$ as a permutation of the field set — $C$ carries $2\cdot\mathbf4$ to $2\cdot\bar{\mathbf4}$, **and the $\bar{\mathbf4}$ fields are already there, which is what vector-like means** — and a symmetry of the content that the interaction also respects gives no asymmetric rate.
-- *No $CP$ violation above $M_C$.* With $C$ and $P$ each respected by the sector, the product is. **The observed $CP$ violation is therefore a statement about the phase below $M_C$**, and it is not in the primordial sector at all.
-- *And the $\theta_4$ term does not reopen it.* $\theta_4\operatorname{tr}(F\tilde F)$ is $P$-odd and $C$-even, so the product argument does not reach it; **what removes it is the masslessness.** The axial rotation shifts $\theta_4$ and costs nothing above $M_C$, because no mass term is there to absorb the shift, so the angle is **redundant rather than merely suppressed** — [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html) carries that argument. **The statement is exact, and not an estimate at $e^{-S}$.**
+- *No $CP$ violation above $M_{\mathrm{VR}}$.* With $C$ and $P$ each respected by the sector, the product is. **The observed $CP$ violation is therefore a statement about the phase below $M_{\mathrm{VR}}$**, and it is not in the primordial sector at all.
+- *And the $\theta_4$ term does not reopen it.* $\theta_4\operatorname{tr}(F\tilde F)$ is $P$-odd and $C$-even, so the product argument does not reach it; **what removes it is the masslessness.** The axial rotation shifts $\theta_4$ and costs nothing above $M_{\mathrm{VR}}$, because no mass term is there to absorb the shift, so the angle is **redundant rather than merely suppressed** — [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html) carries that argument. **The statement is exact, and not an estimate at $e^{-S}$.**
 - *No left–right asymmetry in the spectrum.* The two copies have the same mass, the same couplings and the same dispersion, because the only thing that could differ between them is the mass matrix $m_{ij}$, and it is zero.
-- *No distinction between the copies at all.* Nothing in the connection Lagrangian refers to $i$ except the fermion's own label; **the mass term would, and it is set to zero.** **The copy index is invisible to every interaction above $M_C$**, and that invisibility is what makes the doubling exact rather than approximate.
+- *No distinction between the copies at all.* Nothing in the connection Lagrangian refers to $i$ except the fermion's own label; **the mass term would, and it is set to zero.** **The copy index is invisible to every interaction above $M_{\mathrm{VR}}$**, and that invisibility is what makes the doubling exact rather than approximate.
 
-**One thing the phase can do, and it is the reason the restructuring exists at all.** The copy index is not made local above $M_C$ and made local below it. **The index does not change; its status does.** At $M_C$ the two copies are separated — one couples to the $L$ factor and one to the $R$ — and the same sixteen fields, with the same labels, become chiral. **That separation is a postulate and not a derivation**: a single factor acting on the copy index would leave the content vector-like, since $(\mathbf4,\mathbf2)\oplus(\bar{\mathbf4},\mathbf2)$ is its own conjugate, so what a chiral content needs is the two copies acted on by **two different factors**, $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$. **That is one choice of representation, and [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) carries it as the restructuring's single postulate and spends it there.** **What the restructuring supplies is therefore the status of the index and the mechanism that assigns the two factors; the assignment itself is declared.**
+**One thing the phase can do, and it is the reason the restructuring exists at all.** The copy index is not made local above $M_{\mathrm{VR}}$ and made local below it. **The index does not change; its status does.** At $M_{\mathrm{VR}}$ the two copies are separated — one couples to the $L$ factor and one to the $R$ — and the same sixteen fields, with the same labels, become chiral. **That separation is a postulate and not a derivation**: a single factor acting on the copy index would leave the content vector-like, since $(\mathbf4,\mathbf2)\oplus(\bar{\mathbf4},\mathbf2)$ is its own conjugate, so what a chiral content needs is the two copies acted on by **two different factors**, $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$. **That is one choice of representation, and [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) carries it as the restructuring's single postulate and spends it there.** **What the restructuring supplies is therefore the status of the index and the mechanism that assigns the two factors; the assignment itself is declared.**
 
 **Where the corpus says the same thing more sharply.** *The Chiral Wall* states it as a theorem: the model is not chiral where it fixing conditions, and the chirality sits entirely in a label. **This article's contribution is the ledger that goes with it** — what the non-chirality forbids, item by item, and why the forbiddance is a property of the phase rather than of the group.
 
@@ -133,7 +133,7 @@ $$
 
 | item | what it is | sign |
 |---|---|---|
-| no chiral connection coupling | parity and $CP$ respected above $M_C$ | cost |
+| no chiral connection coupling | parity and $CP$ respected above $M_{\mathrm{VR}}$ | cost |
 | no anomaly condition | content fixed by the group alone | benefit |
 | no generation constraint | three generations unexplained | **neither** |
 | assumed fermion masslessness | two masses set to zero, not a theorem | cost |
@@ -167,7 +167,7 @@ $$
 
 ## Summary
 
-Above $M_C$ the sixteen are massless, vector-like and parity-symmetric, and the three properties have three different grounds. **Masslessness is assumed**: $\mathbf4\otimes\bar{\mathbf4}$ contains a singlet, so an invariant mass exists and the model sets its two physical masses — the singular values of $m_{ij}$ — to zero, exactly as it sets $\mu_{\Phi}^{2}>0$. **Vector-like is a theorem**: the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ and each representation appears with its conjugate in equal number. **Parity symmetry is a consequence of vector-likeness**: a sector that treats the copies equally cannot produce a parity-odd rate.
+Above $M_{\mathrm{VR}}$ the sixteen are massless, vector-like and parity-symmetric, and the three properties have three different grounds. **Masslessness is assumed**: $\mathbf4\otimes\bar{\mathbf4}$ contains a singlet, so an invariant mass exists and the model sets its two physical masses — the singular values of $m_{ij}$ — to zero, exactly as it sets $\mu_{\Phi}^{2}>0$. **Vector-like is a theorem**: the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ and each representation appears with its conjugate in equal number. **Parity symmetry is a consequence of vector-likeness**: a sector that treats the copies equally cannot produce a parity-odd rate.
 
 **The anomaly cancels by counting and costs nothing.** $2(+1)+2(-1)=0$, no mixed coefficient exists because there is one factor, and no condition is imposed on the spectrum, the hypercharges or the number of generations. **That is the benefit side of vector-likeness and it is real**, not a consolation.
 
@@ -181,8 +181,8 @@ Above $M_C$ the sixteen are massless, vector-like and parity-symmetric, and the 
 |---|---|
 | $\xi^{\alpha}_{i}$, $\bar\xi^{\alpha}_{i}$ | Fermion field, quartet index $\alpha$, copy index $i$ |
 | $\mathbf{16}$ | $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ |
-| $i$ | The copy index, $i=1,2$; a label, not made local above $M_C$ |
-| $m_{ij}$ | The invariant mass matrix in the copy index; set to zero above $M_C$ |
+| $i$ | The copy index, $i=1,2$; a label, not made local above $M_{\mathrm{VR}}$ |
+| $m_{ij}$ | The invariant mass matrix in the copy index; set to zero above $M_{\mathrm{VR}}$ |
 | $T_{a}\otimes\mathbb{1}_{2}$ | Every generator's action on the sixteen; the two-index rule |
 | $g_4$ | The one coupling, the same on both copies |
 | $g_{*}$ | $58$ for the phase, from $30$ representative and $28$ fermionic states |
@@ -198,5 +198,5 @@ Above $M_C$ the sixteen are massless, vector-like and parity-symmetric, and the 
 - [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The action these sixteen fields sit in, and the place where $m_{ij}$ would have been written.
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The two-index rule $X\otimes\mathbb{1}_{2}$ that makes the copy index invisible.
 - [The Primordial Coupling](the-primordial-coupling.html). The coefficient whose fermion term counts the sixteen as eight Dirac fields, which is the pairing this article describes.
-- [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). Why $\theta_4$ is admissible, periodic, and redundant above $M_C$ — the argument that keeps this phase free of $CP$ violation.
+- [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). Why $\theta_4$ is admissible, periodic, and redundant above $M_{\mathrm{VR}}$ — the argument that keeps this phase free of $CP$ violation.
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). The vacuum whose vanishing makes the Yukawa contribute nothing.

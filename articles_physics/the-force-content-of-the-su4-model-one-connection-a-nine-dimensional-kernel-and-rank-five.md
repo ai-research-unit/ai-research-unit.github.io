@@ -8,7 +8,7 @@
 
 | object | where it lives | status | test |
 | --- | --- | --- | --- |
-| the primordial force | the fifteen, above $M_C$ | the one connection | one $g_4$ in three kinetic terms |
+| the primordial force | the fifteen, above $M_{\mathrm{VR}}$ | the one connection | one $g_4$ in three kinetic terms |
 | the strong group | the kernel of $\operatorname{ad}(iD)$ | survives | $[iD,X]=0$ on the eight |
 | $B-L$ | the kernel, ninth direction | survives | the same test |
 | the weak pair | an index on the condensate | arrives | rank $3+1+1=5$ |
@@ -64,11 +64,11 @@ $$
 
 and the six moved directions are the leptoquark sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, each at $32v^{2}=2\,(1-(-3))^{2}v^{2}$.
 
-**The strong group is therefore a stabiliser, and the corpus has a name for it.** $\mathrm{SU}(3)_c$ is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$. The word is *residual*, and it is already used that way for QCD. Nothing new is switched on at $M_C$: the eight arrays are the same eight matrices that were among the fifteen above the restructuring, the bracket is the same bracket, and the coupling at the matching is the same number. Above the restructuring they are eight directions of one multiplet and not an octet, which is why the corpus keeps the word *gluon* for the phase below it.
+**The strong group is therefore a stabiliser, and the corpus has a name for it.** $\mathrm{SU}(3)_c$ is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$. The word is *residual*, and it is already used that way for QCD. Nothing new is switched on at $M_{\mathrm{VR}}$: the eight arrays are the same eight matrices that were among the fifteen above the restructuring, the bracket is the same bracket, and the coupling at the matching is the same number. Above the restructuring they are eight directions of one multiplet and not an octet, which is why the corpus keeps the word *gluon* for the phase below it.
 
-**The coupling, followed across the boundary.** At $M_C$ the strong coupling is matched to the primordial one, $g_3(M_C)=g_4$. The matching is a boundary condition taken from experiment and not a prediction, and the corpus records the tension in it; what matters here is that it is one number and not two. Below the restructuring the same number runs with a different coefficient, because the content that screens it has changed: eight Dirac fermions and one Hermitian $\mathbf{15}\oplus\mathbf1$ above, quarks and gluons below. So $\alpha_s$ is not a second constant of nature in this model. It is $g_4$ read at a lower scale with a different beta function.
+**The coupling, followed across the boundary.** At $M_{\mathrm{VR}}$ the strong coupling is matched to the primordial one, $g_3(M_{\mathrm{VR}})=g_4$. The matching is a boundary condition taken from experiment and not a prediction, and the corpus records the tension in it; what matters here is that it is one number and not two. Below the restructuring the same number runs with a different coefficient, because the content that screens it has changed: eight Dirac fermions and one Hermitian $\mathbf{15}\oplus\mathbf1$ above, quarks and gluons below. So $\alpha_s$ is not a second constant of nature in this model. It is $g_4$ read at a lower scale with a different beta function.
 
-**Three objections, and their answers.** The first is that QCD has its own angle. It has one, and the model does not supply it: $\theta_4$ is the topological angle of the fifteen, free in the Lagrangian and redundant above $M_C$ because the sixteen are massless and one chiral rotation removes it, and it is not the strong-$CP$ parameter $\bar\theta$ below the restructuring. So the model inherits the strong-$CP$ problem rather than solving it, and it does not explain the size of QCD's angle. The second is that confinement is a new phenomenon. It is a regime of the same coupling at long distance, not a second interaction, and the model has no confining phase above $M_C$ at all. The third is that $\Lambda_{\mathrm{QCD}}$ is a new scale. It is dimensional transmutation of the one coupling, and a scale is not an interaction.
+**Three objections, and their answers.** The first is that QCD has its own angle. It has one, and the model does not supply it: $\theta_4$ is the topological angle of the fifteen, free in the Lagrangian and redundant above $M_{\mathrm{VR}}$ because the sixteen are massless and one chiral rotation removes it, and it is not the strong-$CP$ parameter $\bar\theta$ below the restructuring. So the model inherits the strong-$CP$ problem rather than solving it, and it does not explain the size of QCD's angle. The second is that confinement is a new phenomenon. It is a regime of the same coupling at long distance, not a second interaction, and the model has no confining phase above $M_{\mathrm{VR}}$ at all. The third is that $\Lambda_{\mathrm{QCD}}$ is a new scale. It is dimensional transmutation of the one coupling, and a scale is not an interaction.
 
 **One correction to the phrasing that *degenerates into the strong force* invites.** What survives is the strong group *and* one abelian factor, $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$. The degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$. The extra direction is the sum of the three frame diagonals, $iD=T_x+T_y+T_z$, and it is why the rank does not move: $3\to2+1=3$.
 
@@ -76,7 +76,7 @@ and the six moved directions are the leptoquark sextet, $\mathbf3_{+4/3}\oplus\b
 
 ## Why the Weak Pair Cannot Be Debris: Two Theorems
 
-**The natural guess.** Six vectors are moved out of the spectrum at $M_C$. The weak pair needs six generators. The guess writes itself: the debris becomes the weak force.
+**The natural guess.** Six vectors are moved out of the spectrum at $M_{\mathrm{VR}}$. The weak pair needs six generators. The guess writes itself: the debris becomes the weak force.
 
 **The guess is false, and it is false before any dynamics is chosen.** Two theorems close it, and they close different halves.
 
@@ -119,7 +119,7 @@ so the same object breaks the primordial force and announces a two-dimensional s
 
 **The price, in one word.** The doublet index is a postulate. Why the condensate carries it is not derived. Why it splits into two chiral factors rather than one is a second assumption, inherited from the corpus. The dynamics of the condensation is not derived either, for any sector.
 
-**Rank five has no width.** The group at $M_C$ is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, exact at rank five and dimension fifteen. The same vacuum that produces it makes the right-handed vectors heavy, so the stage lasts no interval of energy. Below $M_C$ the description is the Standard Model's, and the left factor's three vectors plus the abelian $B'$ are what recombine at $v$ into $W^{\pm}$, $Z$ and the photon.
+**Rank five has no width.** The group at $M_{\mathrm{VR}}$ is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, exact at rank five and dimension fifteen. The same vacuum that produces it makes the right-handed vectors heavy, so the stage lasts no interval of energy. Below $M_{\mathrm{VR}}$ the description is the Standard Model's, and the left factor's three vectors plus the abelian $B'$ are what recombine at $v$ into $W^{\pm}$, $Z$ and the photon.
 
 **What the algebra supplies for the weak vertex.** The chiral vertex is one basis operator. With $\Gamma_{\imath}$ the frame basis operator and $\xi$ the chirality operator,
 
@@ -142,7 +142,7 @@ so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ an
 | a chiral connection action | gap |
 | generations, mixing, $CP$ | outside |
 
-**So *not fundamental* means one thing and not another.** It means the weak pair is not in the Lagrangian above $M_C$. It does not mean the weak pair is made of the primordial force. The pair arrives beside the breaking, and it arrives with a strength the model does not predict.
+**So *not fundamental* means one thing and not another.** It means the weak pair is not in the Lagrangian above $M_{\mathrm{VR}}$. It does not mean the weak pair is made of the primordial force. The pair arrives beside the breaking, and it arrives with a strength the model does not predict.
 
 ## Two Senses of *Residual*, and Why the Weak Force Fits Only One
 
@@ -229,15 +229,15 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 
 | stage | what is present | rank | coupling |
 | --- | --- | --- | --- |
-| above $M_C$ | $\mathrm{SU}(4)$, fifteen directions, all massless | $3$ | $g_4$ |
-| at $M_C$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, nine massless; the weak pair arrives; the sextet and the right vectors heavy | $5$, no width | $g_4$ matched |
+| above $M_{\mathrm{VR}}$ | $\mathrm{SU}(4)$, fifteen directions, all massless | $3$ | $g_4$ |
+| at $M_{\mathrm{VR}}$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, nine massless; the weak pair arrives; the sextet and the right vectors heavy | $5$, no width | $g_4$ matched |
 | between $M_W$ and $v$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the weak vectors heavy | $3$ conserved | $g_4$ run |
 | below $M_W$ | the same, plus the four-fermion contact | $3$ | $G_{\mathrm F}$ from $g$ and $M_W$ |
 | all scales | the frame and the metric | — | not fixed by the algebra |
 
 **The rank chain reads $3\to5\to4\to3$.** Three above, five at the arrival, four once the right factor is broken in the same vacuum, three at the bottom. The two middle numbers are the two different operations: rank rises at an arrival and falls inside a breaking.
 
-**On counting four forces.** Before any breaking the Standard Model has three group factors and two couplings, so the number four is not a count of couplings. After breaking it has two unbroken factors, and the weak channel exists because the $W$ and $Z$ are heavy and not because a fourth group survives. **The count four is a low-energy bookkeeping of interaction channels, not a list of fundamental connections.** In this model the bookkeeping is even shorter: above $M_C$ there is one connection, and at the bottom there are two unbroken factors plus one frame.
+**On counting four forces.** Before any breaking the Standard Model has three group factors and two couplings, so the number four is not a count of couplings. After breaking it has two unbroken factors, and the weak channel exists because the $W$ and $Z$ are heavy and not because a fourth group survives. **The count four is a low-energy bookkeeping of interaction channels, not a list of fundamental connections.** In this model the bookkeeping is even shorter: above $M_{\mathrm{VR}}$ there is one connection, and at the bottom there are two unbroken factors plus one frame.
 
 **What the ledger says in one sentence.** One connection is written; the breaking leaves a kernel; an index arrives; a mass makes the arriving pair short-ranged; and gravity was never in the connection.
 
@@ -292,7 +292,7 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 
 | symbol | meaning |
 | --- | --- |
-| $g_4$ | the one connection coupling of the fifteen above $M_C$ |
+| $g_4$ | the one connection coupling of the fifteen above $M_{\mathrm{VR}}$ |
 | $iD=\operatorname{diag}(-3i,i,i,i)$ | the condensate direction, $T_x+T_y+T_z$ |
 | $\operatorname{ad}(iD)$ | $X\mapsto[iD,X]$, whose spectrum squares into the mass matrix |
 | $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$ | the kernel of $\operatorname{ad}(iD)$, dimension $9$ |
@@ -319,4 +319,4 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 - [Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html). Curvature outside the algebra, and the frame route.
 - [Linearized Gravity in Biquaternionic Form](linearized-gravity-in-biquaternionic-form.html). The counting $16=10+6$ and the single-element obstruction.
 - [The Lagrangian and Linearised Gravity](the-lagrangian-and-linearised-gravity.html). The quadratic action and its gaps.
-- [No Confinement Above $M_C$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The weakly coupled phase and the two mechanisms kept apart.
+- [No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The weakly coupled phase and the two mechanisms kept apart.

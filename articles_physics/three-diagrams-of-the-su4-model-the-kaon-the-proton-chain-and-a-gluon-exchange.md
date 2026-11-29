@@ -144,7 +144,7 @@ $$
 
 **They do not establish a mass.** $M_X$ enters every formula as a free parameter, and the model supplies one value for it: $M_X^{2}=32v^{2}=16g_4^{2}v_C^{2}$ from the adjoint mass matrix, **the only mass scale the model has**. A reader who wants $v$ has to take it from outside, and the kaon number uses the corner of parameter space as well.
 
-**They do not establish a hierarchy, because there is none to establish.** The three diagrams have three different strong behaviours and one coupling, and **a single coupling cannot produce a ratio of couplings**: $g_4$, $g_s$ and $g_L$ are one symbol here, and the mismatch they would carry belongs to the spectrum below $M_C$.
+**They do not establish a hierarchy, because there is none to establish.** The three diagrams have three different strong behaviours and one coupling, and **a single coupling cannot produce a ratio of couplings**: $g_4$, $g_s$ and $g_L$ are one symbol here, and the mismatch they would carry belongs to the spectrum below $M_{\mathrm{VR}}$.
 
 **And they do not close the loop.** Every one is tree level. **The muon channels need a loop, a chirality flip and a GIM sum, and the corpus states the result without computing the coefficient**, which is the honest ceiling of the sector at present.
 
@@ -200,7 +200,7 @@ $$
 - [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The vertices these three diagrams use, and the normalisation that produced $C_F$.
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The matrices behind the two leptoquark vertices, with their charges.
 - [Lepton Flavour in the $\mathrm{SU}(4)$ Model: No Generator Joins the Two Copies](lepton-flavour-in-the-su4-model.html). The operator, the rate, the $K_L$–$K_S$ selection and the assumption about $U$ in full.
-- [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six states, the $B-L=\pm\tfrac43$, and the dimension-nine argument.
+- [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six states, the $B-L=\pm\tfrac43$, and the dimension-nine argument.
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html). The $C_F$, $T_R$, $N_c$ bookkeeping in its own setting.
 - [The S-Matrix in Biquaternionic Form](the-s-matrix-in-biquaternionic-form.html). The contraction that turns a vertex into an amplitude.
 - [The Feynman Propagator in Biquaternionic Form](the-feynman-propagator-in-biquaternionic-form.html). The heavy limit used at every leptoquark line.

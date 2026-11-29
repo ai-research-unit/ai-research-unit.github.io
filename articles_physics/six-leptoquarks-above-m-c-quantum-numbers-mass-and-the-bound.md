@@ -1,4 +1,4 @@
-# __Six Leptoquarks Above $M_C$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$__
+# __Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$__
 
 ## Introduction
 
@@ -26,13 +26,13 @@ $$
 
 **So the six are not destroyed by the vacuum restructuring — they are made heavy by it, and heavy in a way that a flavour-changing decay forbids them to escape.** The phrase *integrated out* is precise: **absent from the asymptotic spectrum, present in the theory, and bounded from below.**
 
-**And before the restructuring the six are massless.** This is stated in the introduction because it is the fact a reader is most likely to get wrong, and it is not a convention or an approximation: above $M_C$ there is no condensate, so the sextet's mass is exactly zero, and an unbroken local symmetry keeps it zero to every order in perturbation theory. **The mass $M_X$ below is created by the breaking and does not exist before it**, so "the leptoquarks are heavy" is a statement about the phase this article is about, not about $\mathrm{SU}(4)$.
+**And before the restructuring the six are massless.** This is stated in the introduction because it is the fact a reader is most likely to get wrong, and it is not a convention or an approximation: above $M_{\mathrm{VR}}$ there is no condensate, so the sextet's mass is exactly zero, and an unbroken local symmetry keeps it zero to every order in perturbation theory. **The mass $M_X$ below is created by the breaking and does not exist before it**, so "the leptoquarks are heavy" is a statement about the phase this article is about, not about $\mathrm{SU}(4)$.
 
 **What this article establishes.** The sextet's quantum numbers and its fate; its mass as a function of the one vacuum it eats; the bound that fixes the scale of the restructuring at two hundred and fifty teraelectronvolts; why proton decay does not bite although $B$ is violated in thirds; and the precise sense in which a state can be integrated out without being removed.
 
 **Not established.** The bound is a coupling statement and its coefficient is uncertain by a factor of a few. The states have not been seen, which is the weakest kind of failure and the most persistent. **And — the point of the article — nothing here produces a weak boson.** The six cannot: the charge theorem of [the companion article](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html) rules it out, and this article records that the sextet's role is to break and to be heavy, not to give birth.
 
-**Where the rest is.** The restructuring that eats them is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). Their mass relation and their bound in full are §*The Mass, and the Ratio That Comes With It* and §*The Bound: Two Hundred and Fifty Teraelectronvolts* below. Their place in the ledger is [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). **What the restructuring passes down instead of them is [The Matching at $M_C$](matching-at-m-c.html).**
+**Where the rest is.** The restructuring that eats them is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). Their mass relation and their bound in full are §*The Mass, and the Ratio That Comes With It* and §*The Bound: Two Hundred and Fifty Teraelectronvolts* below. Their place in the ledger is [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). **What the restructuring passes down instead of them is [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).**
 
 ## What "Integrated Out" Means, in Three Registers
 
@@ -40,7 +40,7 @@ $$
 
 | register | statement | wrong reading it excludes |
 | --- | --- | --- |
-| spectral | the six are not asymptotic states below $M_C$ | they are still in the spectrum |
+| spectral | the six are not asymptotic states below $M_{\mathrm{VR}}$ | they are still in the spectrum |
 | dynamical | the six are longitudinal modes of six massive vectors | they are absorbed and gone |
 | effective | the six can return as virtual quanta in propagators | they are unphysical and can be dropped from every calculation |
 
@@ -95,7 +95,7 @@ $$
 M_X^{2}=16\,g_4^{2}\,v_C^{2}.
 $$
 
-**One mass, one vacuum, one coupling.** No second particle sits between the condensate and the sextet: **the bound on $M_X$ is a bound on $M_C$, and nothing else enters.**
+**One mass, one vacuum, one coupling.** No second particle sits between the condensate and the sextet: **the bound on $M_X$ is a bound on $M_{\mathrm{VR}}$, and nothing else enters.**
 
 **Three things the relation is not.** It is not a group identity — a $(\mathbf{15},\mathbf2,\mathbf2)$ with a vacuum expectation value splits the six among themselves. It is not exact — $g_4/g_R$ is a free ratio. And it is not a prediction of a number: **it converts one unknown into another and then hands the pair to experiment.**
 
@@ -176,7 +176,7 @@ $$
 | the $B-L$ value | $(-1)-(+\tfrac13)$ | $\pm\tfrac43$ |
 | the charge | $\tfrac12(\pm\tfrac43)$ | $\pm\tfrac23$ |
 | the mass | $(\Delta d)^{2}=(1-(-3))^{2}$, times the $\tfrac12M^{2}A^{2}$ factor | $M_X^{2}=16g_4^{2}v_C^{2}$ |
-| the mass above $M_C$ | no vacuum, unbroken symmetry | $0$, exact to every order |
+| the mass above $M_{\mathrm{VR}}$ | no vacuum, unbroken symmetry | $0$, exact to every order |
 | the flavour bound | $3.69\times10^{-5}$ J, rounded | $2.5\times10^{2}$ TeV |
 | the proton's dimension | three vertices, $\Delta B=\tfrac13$ each | $9$, rate $\propto M^{-10}$ |
 | the diquark's absence | $\pm\tfrac43$ against a $qq$ pair's $+\tfrac23$ | no coupling in the fifteen |
@@ -198,9 +198,9 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 
 ## Summary
 
-**Identity.** $\mathfrak m=\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$: six states, $Q=\pm\tfrac23$, triplet or antitriplet, $B-L=\pm\tfrac43$. Forced by the local fourth line, and the only non-singlet massive vectors in the theory — massive below $M_C$.
+**Identity.** $\mathfrak m=\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$: six states, $Q=\pm\tfrac23$, triplet or antitriplet, $B-L=\pm\tfrac43$. Forced by the local fourth line, and the only non-singlet massive vectors in the theory — massive below $M_{\mathrm{VR}}$.
 
-**Fate.** Massless above $M_C$, eaten at the restructuring, heavy below it. Two registers of one event, not two claims.
+**Fate.** Massless above $M_{\mathrm{VR}}$, eaten at the restructuring, heavy below it. Two registers of one event, not two claims.
 
 **Mass.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$; the $16$ is $(\Delta d)^{2}=(1-(-3))^{2}$ and not a fit, and there is no second heavy mass in the minimal content to compare it with.
 
@@ -224,4 +224,4 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 
 - [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The restructuring that eats the six.
 - [The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The theorem behind *What the Sextet Does Not Do*.
-- [The Matching at $M_C$](matching-at-m-c.html). What the restructuring gives the left–right model instead of a recombination.
+- [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). What the restructuring gives the left–right model instead of a recombination.

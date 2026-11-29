@@ -1,4 +1,4 @@
-# __The Free Parts Above $M_C$: Three Kinetic Terms, One Derivative and One Coupling__
+# __The Free Parts Above $M_{\mathrm{VR}}$: Three Kinetic Terms, One Derivative and One Coupling__
 
 ## Introduction
 
@@ -16,7 +16,7 @@ $$
 
 **What "free" means here, and what it does not.** A free part is the quadratic piece of a row — the part that produces a propagator and no vertex. **Rows $1$ and $3$ are not free in that sense**: the same two rows produce the $AAA$, $AAAA$, $A\Xi\Xi$ and $AA\Xi\Xi$ vertices, which [the covariant-derivative article](the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi.html) and [the gauge article](the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets.html) count. **This article reads only the quadratic part of each**, and the interactions are those articles' subject.
 
-**The scope sentence.** Above $M_C$ there is no vacuum, so no field has a mass, and "free" therefore means *kinetic*. **A free part with a mass term in it is a broken-phase object**, and [the two masses](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html) is where the three quadratic potentials of this phase are read.
+**The scope sentence.** Above $M_{\mathrm{VR}}$ there is no vacuum, so no field has a mass, and "free" therefore means *kinetic*. **A free part with a mass term in it is a broken-phase object**, and [the two masses](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html) is where the three quadratic potentials of this phase are read.
 
 ## The Three Rows
 
@@ -139,8 +139,8 @@ $$
 
 ## Further Reading
 
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The eleven rows and the rungs that produce them.
-- [The Content Above $M_C$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). The fields these rows propagate.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The eleven rows and the rungs that produce them.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). The fields these rows propagate.
 - [The Canonical Basis](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The rescaling that removes the second kinetic term and the four costs.
 - [The Gauge Self-Couplings](the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets.html). What row $1$ contains beyond its propagator.
 - [The Two Masses](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). The quadratic potential, which is where the $\sqrt2$ pays off.

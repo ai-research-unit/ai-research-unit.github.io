@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The category *Biquaternion Universe Strong Force* is the rung below the primordial one: the strong sector as the residual of the group above $M_C$, and the sector where the algebra meets its wall. The question this article answers is: **which group does the category carry?**
+The category *Biquaternion Universe Strong Force* is the rung below the primordial one: the strong sector as the residual of the group above $M_{\mathrm{VR}}$, and the sector where the algebra meets its wall. The question this article answers is: **which group does the category carry?**
 
 $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(3),\qquad \dim\mathfrak{su}(3)=8,\qquad \operatorname{rank}=2\ }
@@ -64,7 +64,7 @@ with $g_3$ the coupling. The *count* is $\dim\mathfrak{su}(3)=8$.
 **Not supplied.** Five boundaries, stated as boundaries.
 
 - *The group from the algebra alone.* Three colour lines, the beta coefficient and the parton densities are data; the block imports them and says so. Nothing in the series derives the dimension three, the group $\mathrm{SU}(3)$, or the reason the factor should exist at all, and the corpus states plainly that an article which quietly assumes a strong group has fabricated its premise.
-- *Confinement.* The mechanism is not derived; the block reads confinement as a loss of partonic information and states that no confinement mechanism is available on the present construction. Above $M_C$ there is no confinement at all.
+- *Confinement.* The mechanism is not derived; the block reads confinement as a loss of partonic information and states that no confinement mechanism is available on the present construction. Above $M_{\mathrm{VR}}$ there is no confinement at all.
 - *Asymptotic freedom.* The beta coefficient is imported as data, not computed from the framework; the one-loop coefficients are transcribed.
 - *A value.* No strong coupling value, no $\Lambda_{\mathrm{QCD}}$. The article fixes the group and its count and no number.
 - *A different arena.* The kinematic group is the same at every rung; this category supplies the strong rung and not a new spacetime.

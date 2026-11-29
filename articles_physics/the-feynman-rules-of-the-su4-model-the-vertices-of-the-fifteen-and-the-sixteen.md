@@ -103,22 +103,18 @@ so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071
 
 ## Propagators
 
-**Nine massless and six massive, and no mixing anywhere.** The mass matrix of the fifteen is $m^{2}(X)=v^{2}\operatorname{tr}\bigl(X^{\dagger}[D,[D,X]]\bigr)$ with $D=\operatorname{diag}(-3,1,1,1)$, and its two eigenvalues are $0$ and $32v^{2}$, with multiplicities nine and six.
+**Fifteen massless vectors, sixteen massless fermions, sixteen massless scalars, fifteen massless ghosts, and no mixing anywhere.** Above VR the vacuum is $\Xi=0$, so no direction of the adjoint is distinguished, $D$ does not exist, and $m^{2}(X)=v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$ has nothing to act with: **every propagator in this section is the massless one, and the fifteen are degenerate.**
 
 | field | count | $m^{2}$ | propagator |
 | --- | --- | --- | --- |
-| the eight gluons, $\mathfrak{su}(3)$ | $8$ | $0$ | $i\delta_{ab}(-g_{\imath\jmath}+k_{\imath}k_{\jmath}/k^{2})/(k^{2}+i\epsilon)$ |
-| $B'$, the corner direction | $1$ | $0$ | the same form, no index |
-| the sextet $X^{\alpha}$, $\bar X^{\alpha}$ | $6$ | $32v^{2}$ | $i\delta_{ab}(-g_{\imath\jmath}+k_{\imath}k_{\jmath}/m^{2})/(k^{2}-m^{2}+i\epsilon)$ |
-| the fifteen ghosts | $15$ | $0$ on nine, $\xi\,32v^{2}$ on six | $i\delta_{ab}/(k^{2}-\xi m^{2}+i\epsilon)$ |
+| the fifteen connections | $15$ | $0$ | $i\delta_{ab}(-g_{\imath\jmath}+k_{\imath}k_{\jmath}/k^{2})/(k^{2}+i\epsilon)$ |
+| the fifteen ghosts | $15$ | $0$ | $i\delta_{ab}/k^{2}$ |
 | the sixteen fermions | $16$ | $0$ | $i\bar\sigma^{\imath}k_{\imath}/k^{2}$ per Weyl field |
-| $Ξ$'s ten surviving components | $10$ | $2\lambda_{1}v^{2}$ on the radial mode at $\lambda_{2}=0$ | $i/(k^{2}-m^{2}+i\epsilon)$ |
+| $\Xi$'s sixteen components | $16$ | $0$ | $i/k^{2}$ per real component |
 
-**There is no mixing matrix to invert.** A four-factor propagator section would have to rotate four neutral fields and produce a photon and a $Z$; **here the mass matrix is already diagonal in the basis of planes, and the rotation is the identity.** The mixing below $M_C$ is downstream, and it is not in this Lagrangian.
+**There is no mixing matrix to invert, and the reason is stronger here than below VR.** A four-factor propagator section would have to rotate four neutral fields and produce a photon and a $Z$; **here there is one factor, no rotation, and no mixing at all** — not because a mass matrix came out diagonal, but because there is no mass matrix.
 
-**Two of the nine are massless for two different reasons, and the difference is not cosmetic.** The eight of the spatial block are massless because their generators commute with $D$, which is an exact statement about the stabiliser; **below $M_C$ those eight are the gluons, and above it they are eight directions and the word is not used**. **The corner is massless because it is $D$ itself**: $[D,[D,iD]]=0$ for any diagonal, so the direction of the condensate cannot be lifted by the condensate. **A ninth massless field that is massless for a different reason is the one place where a counting argument can go wrong.**
-
-**The sextet's mass is the same number for all six.** $32v^{2}$ comes from $2(1-(-3))^{2}=(4)^{2}\cdot2$: a plane that carries one $t$ index costs $2(1+3)^{2}$ and a plane that carries two indices costs zero. **The value is verified per plane** in [the detail article](the-15-axf-matrices-of-the-bosons-in-detail.html).
+**The degeneracy is the statement, and it is exact.** All fifteen sit at $k^{2}=0$ because the vacuum is symmetric: **a split here would be a vacuum in disguise.** The nine-and-six split at $32v^{2}$ is made by the condensate and belongs to [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html), in *Biquaternion Universe Vacuum Restructuring (VR)*; **no value in this section is below VR, and that article is where every mass in the corpus is computed.**
 
 ## The Vertex List
 
@@ -142,9 +138,9 @@ so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071
 
 | family | the array | the lines it joins | the charge it carries |
 | --- | --- | --- | --- |
-| planes $A_{ab}$, $a,b$ both spatial | $2$ entries, spatial–spatial | quark to quark | a gluon below $M_C$, $B-L=0$ |
+| planes $A_{ab}$, $a,b$ both spatial | $2$ entries, spatial–spatial | quark to quark | a gluon below $M_{\mathrm{VR}}$, $B-L=0$ |
 | planes $A_{ta}$, $iS_{ta}$ | $2$ entries, $t$ to spatial | lepton to quark | $B-L=\mp\tfrac43$, $Q=\mp\tfrac23$ |
-| spatial-block diagonals | $2$ entries, spatial–spatial | quark to quark | a gluon below $M_C$, $B-L=0$ |
+| spatial-block diagonals | $2$ entries, spatial–spatial | quark to quark | a gluon below $M_{\mathrm{VR}}$, $B-L=0$ |
 | the corner $iD$ | $4$ entries, diagonal | lepton to lepton, quark to quark | $B-L=0$ |
 
 **The leptoquark vertex conserves $B-L$ exactly, and the arithmetic is one line.** The lepton line carries $B-L=-1$, the spatial line $+\tfrac13$, and the boson $-\tfrac43$: $-1=\tfrac13-\tfrac43$. **The charge is read off the commutator** $[iD,E_{ta}]=-4iE_{ta}$, so the boson's $D$-eigenvalue is $-4$ and its $B-L$ is $-4/3$ under $B-L=\tfrac13D$.
@@ -178,19 +174,19 @@ $$
 
 ## Ghosts, Choice of Representative and the Scalar Vertices
 
-**One fixing parameter, because there is one group.** The Feynman–'t Hooft choice $\mathcal{L}_{\mathrm{gf}}=-\tfrac{1}{2\xi}\sum_{a}(\partial_{\imath}A_{a,\imath})^{2}$ gives fifteen ghosts, one per generator, with masses $0$ on the nine and $\xi\,32v^{2}$ on the six. **A second fixing parameter would be a symptom of a second factor**, and the model has none.
+**One fixing parameter, because there is one group.** The Feynman–'t Hooft choice $\mathcal{L}_{\mathrm{gf}}=-\tfrac{1}{2\xi}\sum_{a}(\partial_{\imath}A_{a,\imath})^{2}$ gives fifteen ghosts, one per generator, **all fifteen massless above VR**, since no gauge direction carries a mass there. **A second fixing parameter would be a symptom of a second factor**, and the model has none. **The $\xi$-dependent masses the ghosts acquire below VR are RG's, not this section's**: they are $\xi\,32v^{2}$ on six and read in [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html).
 
 **The ghost–connection vertex is $g_{4}f_{abc}k_{\imath}$**, with the momentum on the outgoing ghost. **The count of nonzero vertices is again $29$ triples**, and the vanishing ones vanish for the same reason.
 
-**The scalar vertices come from the kinetic term and the potential, and the model fixes neither coupling.** The representative–scalar two-point vertex is the mass matrix restricted to the six eaten directions; the three-point vertex is $-2ig_{4}$ times $\operatorname{tr}(\partial_{\imath}Ξ[t_{a},Ξ])$, **with the $2$ from the commutator's two orderings and the $i$ from the covariant derivative** — a vertex quoted as $g_4$ times the commutator is off by that factor. **The potential $V(Ξ)$ is written with two quadratics and four quartics, and the model predicts none of them**: $v$ is a ratio of coefficients, and the radial mass is the second derivative of $V$ along the condensate (*The Primordial Potential*). **The two quadratics that carry the trace shift no vector mass**, because the identity commutes with all fifteen generators.
+**The scalar vertices come from the kinetic term and the potential, and the model fixes neither coupling.** **The two-point vertex is the kinetic term alone above VR** — there is no mass matrix to restrict, since $\Xi=0$ is the vacuum — and the three-point vertex is $-2ig_{4}$ times $\operatorname{tr}(\partial_{\imath}Ξ[t_{a},Ξ])$, **with the $2$ from the commutator's two orderings and the $i$ from the covariant derivative** — a vertex quoted as $g_4$ times the commutator is off by that factor. **The potential $V(Ξ)$ is written with two quadratics and four quartics, and the model predicts none of them**: the two quadratics are $\mu_{\Phi}^{2}$ and $\mu_{2}^{2}$ and both are above-VR parameters. **The two quadratics that carry the trace shift no vector mass**, because the identity commutes with all fifteen generators.
 
-**The eaten six and the surviving ten.** Six components of $Ξ$ become the longitudinal polarisations of the sextet; **the remaining ten are physical here**, one radial mode and nine orthogonal to the vacuum. **An eaten component has no propagator of its own**, and a table that lists sixteen scalar propagators is listing six that do not exist.
+**Nothing is eaten above VR, and the count is sixteen.** Sixteen real components of $Ξ$ all propagate, because there is no condensate to absorb one into a longitudinal polarisation. **The $16=6+10$ split is VR's**, and a table that lists sixteen scalar propagators is right here and wrong below VR.
 
 ## What the Rules Do Not Contain
 
-**No $W$, no $Z$, no photon.** The model has one unbroken $\mathrm{U}(1)$ and, below $M_C$, eight gluons; **the electroweak connections arrive at $M_C$, and so do their vertices.** A rule set that printed a $Wff$ vertex would be printing a vertex of a different Lagrangian.
+**No $W$, no $Z$, no photon.** The model has one unbroken $\mathrm{U}(1)$ and, below $M_{\mathrm{VR}}$, eight gluons; **the electroweak connections arrive at $M_{\mathrm{VR}}$, and so do their vertices.** A rule set that printed a $Wff$ vertex would be printing a vertex of a different Lagrangian.
 
-**No fermion masses and no mixing angles.** The sixteen Weyl fields are massless until the condensate gives them a Yukawa matrix, and that matrix is [the Yukawa article](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). **No CKM matrix and no PMNS matrix**: both need two factors and a second condensate.
+**No fermion masses and no mixing angles.** The sixteen Weyl fields are massless above VR; the Yukawa matrix that masses them is made by the condensate and is [the Yukawa article](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html), in *Biquaternion Universe Vacuum Restructuring (VR)*. **No CKM matrix and no PMNS matrix**: both need two factors and a second condensate.
 
 **No value for $g_{4}$ and no loop correction.** The coupling is symbolic throughout. **The rules are tree level**: a one-loop statement would need a regulator, a renormalisation scheme, and a counterterm Lagrangian, and none of the three is in the corpus.
 
@@ -208,16 +204,15 @@ $$
 | off-diagonal Gram | three pairs, $\langle M_{j},M_{k}\rangle=+1$ | $+1$ |
 | orthogonal basis | $A_{j}=\sum_{k}M_{k}-2M_{j}$ | norm $4$ each |
 | diagonal rescaling | $1/\sqrt8$ against $1/2$ | $0.707$ |
-| spectrum | $15=9+6$ | nine at $0$, six at $32v^{2}$ |
-| stabiliser | $[D,t_{a}]=0$ on the nine | $9$ |
+| spectrum above VR | $15$ degenerate | fifteen at $0$ |
 | nonzero brackets | of $105$ pairs | $80$ |
 | nonzero three-connection triples | antisymmetric $f_{abc}$, orthonormal basis | $29$ ($31$ printed) |
 | ghost count | one per generator | $15$ |
-| eaten scalars | $\dim$ coset $=15-9$ | $6$ |
+| eaten scalars above VR | no condensate | $0$ |
 
 ## Summary
 
-**One covariant derivative, one coupling, fifteen fields, sixteen fermions.** The fermion–connection vertex is $X\otimes\mathbb 1_{2}$ and has $120$ nonzero entries; the three-connection vertex is $f_{abc}$ with $29$ nonzero triples; the spectrum is nine massless and six at $32v^{2}$; and the scalar is a $4\times4$ Hermitian matrix with sixteen real components, six of them eaten by the sextet. **No copy index acts on the scalar**: the copy index is a fermion label, so it eats nothing.
+**One covariant derivative, one coupling, fifteen fields, sixteen fermions.** The fermion–connection vertex is $X\otimes\mathbb 1_{2}$ and has $120$ nonzero entries; the three-connection vertex is $f_{abc}$ with $29$ nonzero triples; the spectrum above VR is fifteen degenerate at $k^{2}=0$; and the scalar is a $4\times4$ Hermitian matrix with sixteen real components, **all sixteen propagating**, since no condensate eats one. **No copy index acts on the scalar**: the copy index is a fermion label, so it eats nothing.
 
 **The normalisation is the only place a convention can go wrong**, and it is fixed by two lengths: the corner is $\sqrt6$ longer than a plane and $c_{3}$ is $\sqrt3$ longer, so their couplings are $0.4082$ and $0.5774$ of a plane's after a canonical kinetic term.
 

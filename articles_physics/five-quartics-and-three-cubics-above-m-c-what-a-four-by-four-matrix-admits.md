@@ -1,4 +1,4 @@
-# __Five Quartics and Three Cubics Above $M_C$: What a $4\times4$ Matrix Admits and a Doublet Does Not__
+# __Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$: What a $4\times4$ Matrix Admits and a Doublet Does Not__
 
 ## Introduction
 
@@ -115,6 +115,6 @@ $$
 
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The potential at working size.
 - [The Lagrangian and the Scalar Matrix](the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics.html). The quartics in components and the boundedness cone.
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The eleven potential rows.
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The four quartics in the ledger.
-- [The Canonical Basis Above $M_C$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). Why the zeros are basis statements.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The eleven potential rows.
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The four quartics in the ledger.
+- [The Canonical Basis Above $M_{\mathrm{VR}}$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). Why the zeros are basis statements.

@@ -1,4 +1,4 @@
-# __The Fermion–Connection Pieces Above $M_C$: One Lorentz Structure, Two Blocks and One Untouched Index__
+# __The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$: One Lorentz Structure, Two Blocks and One Untouched Index__
 
 ## Introduction
 
@@ -59,7 +59,7 @@ $$
 
 **First, the Yukawa matrix can live on $\alpha$ and nowhere else.** It cannot carry a quartet index (invariance), it cannot carry a momentum (locality), **and it can carry $\alpha$ because $\alpha$ is the one label the group does not touch.** That is why the Yukawa block is a $2\times2$ matrix and not a $16\times16$ one.
 
-**Second, flavour has no gauge quantum number above $M_C$.** The two copies are degenerate in every gauge interaction, **so the fermion–connection vertex is diagonal in $\alpha$** and the only place flavour appears is the Yukawa.
+**Second, flavour has no gauge quantum number above $M_{\mathrm{VR}}$.** The two copies are degenerate in every gauge interaction, **so the fermion–connection vertex is diagonal in $\alpha$** and the only place flavour appears is the Yukawa.
 
 **Third, the copy basis is unobservable.** A $\mathrm{U}(2)$ acting on $\alpha$ is a symmetry of the whole Lagrangian except the Yukawa, **and it is what removes six of a Yukawa matrix's eight entries.** [The coefficients article](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html) does that subtraction.
 
@@ -91,7 +91,7 @@ $$
 
 **Row $2$ produces one vertex: $\bar\xi A\xi$, with one Lorentz structure, two representation blocks and the coupling $g_{4}$ in both.** The fifteen generators act on the quartet index; **the copy index $\alpha$ is a commutant that no generator sees.**
 
-**That inertness is what the rest of the category rests on.** It is why the Yukawa matrix is $2\times2$, why flavour has no gauge quantum number above $M_C$, **and why six of a Yukawa matrix's eight entries are removable.**
+**That inertness is what the rest of the category rests on.** It is why the Yukawa matrix is $2\times2$, why flavour has no gauge quantum number above $M_{\mathrm{VR}}$, **and why six of a Yukawa matrix's eight entries are removable.**
 
 **The current is covariantly conserved and not ordinarily conserved**, so this phase has no conserved gauge charge — the difference from the Standard Model that follows from having one connection and no residual group.
 
@@ -109,5 +109,5 @@ $$
 - [The Fermion–Connection Vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The same vertex read component by component.
 - [The Lagrangian and the Sixteen](the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.html). The kinetic term and the Yukawa operator.
 - [The Scalars, Two Indices and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). Why the copy index is a commutant.
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The six removed entries.
-- [The Content Above $M_C$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). The sixteen fields themselves.
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The six removed entries.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). The sixteen fields themselves.

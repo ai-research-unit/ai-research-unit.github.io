@@ -1,4 +1,4 @@
-# __The Content Above $M_C$: Fifteen Connections, Sixteen Weyl Fields and One Hermitian Scalar__
+# __The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Sixteen Weyl Fields and One Hermitian Scalar__
 
 ## Introduction
 
@@ -51,7 +51,7 @@ j^{\xi}_{a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 D^{\imath}j^{\xi}_{a,\imath}=0 .
 $$
 
-**No conserved charge exists in this phase**, and the corpus's conserved charges are properties of the residual group below $M_C$.
+**No conserved charge exists in this phase**, and the corpus's conserved charges are properties of the residual group below $M_{\mathrm{VR}}$.
 
 ## The Scalar
 
@@ -67,7 +67,7 @@ $$
 
 **The scalar is not a doublet and the difference is a factor of eight.** A doublet has four real components and two invariants at degree two; **this matrix has sixteen and needs a partition count to enumerate its potential** — $1,2,3,5$ monomials at degrees one to four, eleven in all. **That eleven is the reason this phase's census is not shorter than the broken phase's.**
 
-**Sixteen degrees of freedom and no eaten ones.** Above $M_C$ there is no condensate, so **no Goldstone is absorbed and no scalar is subtracted**; the sixteen are all physical, and the count $30+32+16=78$ is the count of propagating modes.
+**Sixteen degrees of freedom and no eaten ones.** Above $M_{\mathrm{VR}}$ there is no condensate, so **no Goldstone is absorbed and no scalar is subtracted**; the sixteen are all physical, and the count $30+32+16=78$ is the count of propagating modes.
 
 ## What the Content Forbids, Declines and Permits
 
@@ -82,7 +82,7 @@ $$
 
 **The vector mass's prohibition is a theorem and the fermion mass's absence is a choice.** A reader who treats them alike will think the model forbids $\bar\xi\xi$; **it does not, and [the Yukawa sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html) says what that costs.** The corpus omits the bare mass because the ledger carries one source of fermion mass and not two.
 
-**The scalar's two masses are the only dimensionful constants in the phase.** Combined with $g_{4}$ they give one scale and one ratio, and **no vacuum expectation value appears** — $v$ is what the restructuring creates, and above $M_C$ the potential's minimum is the symmetric point $\Xi=0$.
+**The scalar's two masses are the only dimensionful constants in the phase.** Combined with $g_{4}$ they give one scale and one ratio, and **no vacuum expectation value appears** — $v$ is what the restructuring creates, and above $M_{\mathrm{VR}}$ the potential's minimum is the symmetric point $\Xi=0$.
 
 ## The Ledger
 
@@ -107,7 +107,7 @@ $$
 4. The degrees of freedom. $30+32+16=78$.
 5. The generator normalisation. $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$.
 6. The mass verdicts. Vector forbidden, fermion declined, scalar permitted twice.
-7. The minimum. $\Xi=0$ above $M_C$; the condensate is the restructuring's.
+7. The minimum. $\Xi=0$ above $M_{\mathrm{VR}}$; the condensate is the restructuring's.
 
 ## Summary
 
@@ -131,9 +131,9 @@ $$
 
 ## Further Reading
 
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The nineteen structures this content admits.
-- [The Sixteen Weyl Fields Above $M_C$](the-sixteen-weyl-fields-above-m-c.html). Why they are massless and what the choice costs.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The nineteen structures this content admits.
+- [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why they are massless and what the choice costs.
 - [The Scalars, Two Indices and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). The index structure of the matrix.
 - [The Force Content of the $\mathrm{SU}(4)$ Model](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). What one connection means.
-- [The Canonical Basis Above $M_C$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The trace mode and the basis.
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The fifteen constants the content carries.
+- [The Canonical Basis Above $M_{\mathrm{VR}}$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The trace mode and the basis.
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The fifteen constants the content carries.

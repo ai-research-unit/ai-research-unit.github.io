@@ -1,4 +1,4 @@
-# __The Yukawa Block Above $M_C$: Two Matrices, Eight Numbers and No Phase__
+# __The Yukawa Block Above $M_{\mathrm{VR}}$: Two Matrices, Eight Numbers and No Phase__
 
 ## Introduction
 
@@ -83,7 +83,7 @@ $$
 
 ## What the Block Does Not Contain
 
-**No generation mixing.** There is no generation index; **the copy index is a two-valued degeneracy**, so there is no CKM matrix and no PMNS matrix above $M_C$.
+**No generation mixing.** There is no generation index; **the copy index is a two-valued degeneracy**, so there is no CKM matrix and no PMNS matrix above $M_{\mathrm{VR}}$.
 
 **No right-handed neutrino mass.** A Majorana mass would need a symmetric contract of $\bar\xi\bar\xi$, **which the corpus declines**, and there is no singlet fermion to carry it.
 
@@ -121,7 +121,7 @@ $$
 ## Further Reading
 
 - [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The $8-6=2$ derivation and the falsification.
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). Rows $10$ and $11$ and the tie.
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The eight numbers in the ledger.
-- [The Fermion–Connection Pieces Above $M_C$](the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.html). Why $\alpha$ is inert.
-- [The Canonical Basis Above $M_C$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). How $y'$ moves under the trace shift.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). Rows $10$ and $11$ and the tie.
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The eight numbers in the ledger.
+- [The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$](the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.html). Why $\alpha$ is inert.
+- [The Canonical Basis Above $M_{\mathrm{VR}}$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). How $y'$ moves under the trace shift.

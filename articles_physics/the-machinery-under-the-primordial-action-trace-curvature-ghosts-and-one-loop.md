@@ -153,7 +153,7 @@ which follows from $[D_{\imath},[D_{\jmath},D_{\kappa}]]+\text{cyclic}=0$ and th
 **The Gauss law.** The $\imath=t$ component of the field equation contains no second time derivative of $A_{a,t}$, because $\mathbb{F}_{tt}=0$ identically. **It fixes $A_{a,t}$ in terms of the other fields rather than propagating it**, one constraint per generator, fifteen in all, and each is first class. That is the count's first line: $4\times15=60$ components of the fifteen, less two per first-class constraint, gives $30$.
 
 
-**Covariant conservation.** $\sum_{\imath}\varepsilon_{\imath}D_{\imath}\mathbb{F}_{\imath\jmath}$ is not divergenceless in the ordinary sense, so the current it equals is conserved only with the connection term. **The conserved object is the covariant divergence, and above $M_{C}$ there is no charge**, only a current, because the charge is defined by a residual symmetry and the symmetry is broken.
+**Covariant conservation.** $\sum_{\imath}\varepsilon_{\imath}D_{\imath}\mathbb{F}_{\imath\jmath}$ is not divergenceless in the ordinary sense, so the current it equals is conserved only with the connection term. **The conserved object is the covariant divergence, and above $M_{\mathrm{VR}}$ there is no charge**, only a current, because the charge is defined by a residual symmetry and the symmetry is broken.
 
 
 **Why no component of $\mathbb{F}_{\imath\jmath}$ is a number.** The six components mix under the adjoint action, so a statement about one of them is a statement in one representative. **This is what forces every vertex and every mass to be read from invariants**, and it is the reason the block never quotes a single $F_{a,\imath\jmath}$ as a physical field.

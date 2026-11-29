@@ -1,4 +1,4 @@
-# __The Audit Above $M_C$: Every Constant Against Every Piece__
+# __The Audit Above $M_{\mathrm{VR}}$: Every Constant Against Every Piece__
 
 ## Introduction
 
@@ -85,7 +85,7 @@ Fifteen constants, eleven structures, seven vertex types, and both directions of
 
 ## Further Reading
 
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html)
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html)
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)
 - [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html)
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html)

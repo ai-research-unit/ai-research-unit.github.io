@@ -1,4 +1,4 @@
-# __The Complete Lagrangian Above $M_C$: Eleven Structures, Seven Vertex Types and Fifteen Constants__
+# __The Complete Lagrangian Above $M_{\mathrm{VR}}$: Eleven Structures, Seven Vertex Types and Fifteen Constants__
 
 ## Introduction
 
@@ -89,7 +89,7 @@ $$
 +\underbrace{\tfrac14g_{4}^{2}\operatorname{tr}[A_{\imath},A_{\jmath}][A^{\imath},A^{\jmath}]}_{AAAA}.
 $$
 
-**The triple vertex is one Lorentz structure and the count of nonzero structure constants.** $\mathrm{SU}(4)$ has $\binom{15}{2}=105$ pairs and **eighty of them do not commute**; the other twenty-five do. **The quartic is the square of the commutator**, so it exists because the triple does and its strength is fixed once the triple's is. **A theory with no triple vertex has no quartic one**, which is why the abelian factor below $M_C$ has neither.
+**The triple vertex is one Lorentz structure and the count of nonzero structure constants.** $\mathrm{SU}(4)$ has $\binom{15}{2}=105$ pairs and **eighty of them do not commute**; the other twenty-five do. **The quartic is the square of the commutator**, so it exists because the triple does and its strength is fixed once the triple's is. **A theory with no triple vertex has no quartic one**, which is why the abelian factor below $M_{\mathrm{VR}}$ has neither.
 
 **Row $2$ carries one gamma structure, and hence one vertex shape.** At dimension four the fermion bilinear can carry $\gamma^{\imath}$ and nothing else; the Pauli term is dimension five and belongs to the tower the census cuts off. **So the vertex is $\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f}$ with $f$ summed and the copy index absent.**
 
@@ -154,7 +154,7 @@ $$
 
 **No vector mass.** It is forbidden and not declined: **a mass term for a connection in the adjoint of a simple group is not invariant.** The fifteen stay massless until a vacuum picks a direction, which is the restructuring's work and not this phase's.
 
-**No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation. **$M_C$ enters the expression nowhere**; it is the scale at which the Lagrangian above stops being the right description.
+**No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation. **$M_{\mathrm{VR}}$ enters the expression nowhere**; it is the scale at which the Lagrangian above stops being the right description.
 
 ## Summary
 
@@ -181,11 +181,11 @@ $$
 
 ## Further Reading
 
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder that produces the eleven, and the row numbering used here.
-- [The Audit Above $M_C$](the-audit-above-m-c-every-constant-against-every-piece.html). The same closure read by rows, with the failure modes.
-- [The Gauge Self-Couplings Above $M_C$](the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets.html). Row $1$ expanded, and the eighty brackets.
-- [The Covariant Derivative Pieces Above $M_C$](the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi.html). Row $3$ expanded, and the $120$.
-- [The Fermion–Connection Pieces Above $M_C$](the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.html). Row $2$, the two blocks and the inert copy index.
-- [The Free Parts Above $M_C$](the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling.html). Rows $1$, $2$ and $3$ as propagators, and the three coefficients that are not parameters.
-- [The Two Masses Above $M_C$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). Rows $4$ and $5$, the $\sqrt2$ of the trace mode, and the two masses that are absent.
-- [The Boundary of the List Above $M_C$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). What the list leaves out, and which omission is a theorem.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder that produces the eleven, and the row numbering used here.
+- [The Audit Above $M_{\mathrm{VR}}$](the-audit-above-m-c-every-constant-against-every-piece.html). The same closure read by rows, with the failure modes.
+- [The Gauge Self-Couplings Above $M_{\mathrm{VR}}$](the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets.html). Row $1$ expanded, and the eighty brackets.
+- [The Covariant Derivative Pieces Above $M_{\mathrm{VR}}$](the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi.html). Row $3$ expanded, and the $120$.
+- [The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$](the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.html). Row $2$, the two blocks and the inert copy index.
+- [The Free Parts Above $M_{\mathrm{VR}}$](the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling.html). Rows $1$, $2$ and $3$ as propagators, and the three coefficients that are not parameters.
+- [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). Rows $4$ and $5$, the $\sqrt2$ of the trace mode, and the two masses that are absent.
+- [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). What the list leaves out, and which omission is a theorem.

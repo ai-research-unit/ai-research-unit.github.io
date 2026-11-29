@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Above $M_C$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the whole Lagrangian of the phase once: eleven rows, seven vertex types, fifteen constants, plus a fixing, its ghosts and a vacuum angle outside the count. The case read here — the primordial rung at full relativistic quantum status, with neither the non-relativistic nor the classical limit taken — needs one thing from that article: **which Lagrangian does it use, and what of the general expression survives into it?**
+**The question.** [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the whole Lagrangian of the phase once: eleven rows, seven vertex types, fifteen constants, plus a fixing, its ghosts and a vacuum angle outside the count. The case read here — the primordial rung at full relativistic quantum status, with neither the non-relativistic nor the classical limit taken — needs one thing from that article: **which Lagrangian does it use, and what of the general expression survives into it?**
 
 **The answer, in one sentence.** It uses the PFEFT expression **unchanged** — the same eleven rows, the same six scalar coefficients, the same six monomials, the same one $g_{4}$ — and what differs is not the Lagrangian but three things around it: **the vacuum** ($\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$ rather than $0$), **the Yukawa tie** ($y'=\tfrac14y$, which PFEFT itself declares and prices), and **the chart** (the polar decomposition of $\Xi$, which is an exact change of variables and not a restriction).
 
@@ -74,7 +74,7 @@ $$
 
 ### The two vacua, and the trace that does not matter
 
-**PFEFT is written at the symmetric minimum.** $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ put $\langle\Xi\rangle=0$, the group is exact and all fifteen directions are massless. **That is the phase above $M_C$, and it is the phase in which the eleven rows are counted**, because a row's coefficient is a parameter of the action and not of a vacuum.
+**PFEFT is written at the symmetric minimum.** $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ put $\langle\Xi\rangle=0$, the group is exact and all fifteen directions are massless. **That is the phase above $M_{\mathrm{VR}}$, and it is the phase in which the eleven rows are counted**, because a row's coefficient is a parameter of the action and not of a vacuum.
 
 **The broken branch is not simply the other sign of $\mu_{\Phi}^{2}$.** [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) shows that with the trace held near the origin the declared vacuum $\operatorname{diag}(-3,1,1,1)$ is the minimum in the branch $\lambda_{1}<0$, while the even split is the minimum in the branch $\lambda_{1}>0$. **So the shape is one sign and the trace is another**, and the case read here is the branch the corpus declares: $\lambda_{1}<0$, and the eigenvalues ordered so that the vacuum is $P_{0}=\operatorname{diag}(v,v,v,-3v)$.
 
@@ -104,11 +104,11 @@ $$
 
 **No cubic and no fifth quartic.** $\operatorname{tr}\Xi^{3}$ and $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ are invariant and allowed, and both are outside the six-term truncation that PFEFT declares. **That truncation is PFEFT's and is inherited unchanged**; this case adds no monomial and removes none, and the Hessian below is the Hessian of the same six terms.
 
-**No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation, $M_{C}$ enters neither expression, and $v$ is a property of the vacuum rather than of a coefficient.
+**No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation, $M_{\mathrm{VR}}$ enters neither expression, and $v$ is a property of the vacuum rather than of a coefficient.
 
 ## The Mass Content of the Same Six Coefficients
 
-**One number follows from the choice of vacuum, and it is the only place this case departs from PFEFT's silence.** Above $M_C$ all sixteen scalar components are degenerate at $\mu_{\Phi}^{2}$ because the vacuum is the origin. At $P_{0}$ the six coefficients produce a spectrum, and the Hessian $\partial^{2}V/\partial\rho_{k}\partial\rho_{l}$ at $P_{0}$ is the matrix:
+**One number follows from the choice of vacuum, and it is the only place this case departs from PFEFT's silence.** Above $M_{\mathrm{VR}}$ all sixteen scalar components are degenerate at $\mu_{\Phi}^{2}$ because the vacuum is the origin. At $P_{0}$ the six coefficients produce a spectrum, and the Hessian $\partial^{2}V/\partial\rho_{k}\partial\rho_{l}$ at $P_{0}$ is the matrix:
 
 $$
 h_{44}=2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{2}^{2}+2\mu_{\Phi}^{2},
@@ -132,9 +132,9 @@ $$
 
 ## The Two Complete Expressions and the One That Is Missing
 
-**The corpus writes *complete at dimension four* twice, and neither time for this phase.** [PFEFT's](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) is the unbroken $\mathrm{SU}(4)$ expression, covariant gauge, eleven rows plus a fixing, ghosts and a vacuum angle. [The Standard Model's](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) is the broken phase at the bottom of the ladder, unitary gauge, forty-seven rows with the two vector masses outside and no fixing or ghosts. **The phase between them — $\mathrm{SU}(4)$ broken at $M_C$, above the restructuring — has no complete-expression article**, and this case is read from the PFEFT expression instead.
+**The corpus writes *complete at dimension four* twice, and neither time for this phase.** [PFEFT's](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) is the unbroken $\mathrm{SU}(4)$ expression, covariant gauge, eleven rows plus a fixing, ghosts and a vacuum angle. [The Standard Model's](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) is the broken phase at the bottom of the ladder, unitary gauge, forty-seven rows with the two vector masses outside and no fixing or ghosts. **The phase between them — $\mathrm{SU}(4)$ broken at $M_{\mathrm{VR}}$, above the restructuring — has no complete-expression article**, and this case is read from the PFEFT expression instead.
 
-**That is legitimate, and the reason is the one this article has been making.** An action does not depend on the vacuum: the eleven rows are the same functional at every configuration of the fields, and a vacuum is a point at which one evaluates it. **What a vacuum does change is which gauge is usable.** A broken phase admits unitary gauge, and [the corpus says so explicitly](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) — the choice is available below $M_C$ and not above it, because only a broken phase has a field basis in which the Goldstones are eaten. **Choosing the covariant form anyway** is what a calculation of a dynamical flow wants, since the chart's velocity is a covariant object and a gauge-fixed frame would freeze it.
+**That is legitimate, and the reason is the one this article has been making.** An action does not depend on the vacuum: the eleven rows are the same functional at every configuration of the fields, and a vacuum is a point at which one evaluates it. **What a vacuum does change is which gauge is usable.** A broken phase admits unitary gauge, and [the corpus says so explicitly](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) — the choice is available below $M_{\mathrm{VR}}$ and not above it, because only a broken phase has a field basis in which the Goldstones are eaten. **Choosing the covariant form anyway** is what a calculation of a dynamical flow wants, since the chart's velocity is a covariant object and a gauge-fixed frame would freeze it.
 
 **The price is stated, not hidden.** The fixing brings one parameter $\zeta$ that cancels from every observable, and the ghosts bring a sector that belongs to $\zeta$'s row and not to the eleven. **Both are declared fluid-empty**: the chart reads the connection's curvature and the condensate's flow, and neither is a ghost. **So the expression this case uses is the PFEFT display with $\zeta$ and the ghosts present and unused**, which is exactly what "complete at dimension four, in covariant gauge" means.
 
@@ -165,9 +165,9 @@ $$
 
 ## Further Reading
 
-- [The Complete Lagrangian Above $M_C$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows, the seven types and the fifteen constants that this case uses unchanged.
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder that produces the eleven, and the row numbering used above.
+- [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows, the seven types and the fifteen constants that this case uses unchanged.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder that produces the eleven, and the row numbering used above.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The two signs — the shape's and the trace's — and the trace shift $c$ that the traceless slice omits.
-- [The Boundary of the List Above $M_C$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). The cubics, the fifth quartic and $\theta_{4}$: what both expressions leave out.
+- [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). The cubics, the fifth quartic and $\theta_{4}$: what both expressions leave out.
 - [The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html). The chart this Lagrangian is read in, the fifteen vorticities, and the symbolic Hessian of Appendix B.
-- [The Complete Lagrangian: Forty-Seven Terms](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The other complete expression, in unitary gauge, and why that gauge is available only below $M_C$.
+- [The Complete Lagrangian: Forty-Seven Terms](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The other complete expression, in unitary gauge, and why that gauge is available only below $M_{\mathrm{VR}}$.

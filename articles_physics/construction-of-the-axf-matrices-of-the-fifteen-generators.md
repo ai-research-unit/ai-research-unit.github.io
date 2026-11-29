@@ -22,7 +22,7 @@ R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\,\tilde Q\bigr]_{\ima
 $$
 **The order is $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product is $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ is the matrix unit in that order.** The scalar unit $e_t$ is the identity of the algebra, so $e_t\vec X=\vec Xe_t=\vec X$: the temporal line is the lepton line of the model, and that is the whole of the identification.
 
-**Two words that name a side and not a chirality.** $L$ and $R$ name the side of the multiplication in the algebra, left or right. **They do not name group factor of this model**: the six arrays they index are a real basis of $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, and no fermion chirality is assigned to a side here. **The chirality assignment is a declaration made below $M_C$**, in the next section of the corpus.
+**Two words that name a side and not a chirality.** $L$ and $R$ name the side of the multiplication in the algebra, left or right. **They do not name group factor of this model**: the six arrays they index are a real basis of $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, and no fermion chirality is assigned to a side here. **The chirality assignment is a declaration made below $M_{\mathrm{VR}}$**, in the next section of the corpus.
 
 ## Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays
 
@@ -363,8 +363,8 @@ with $\operatorname{tr}(T^{L}_{a}T^{L}_{b})=-\delta_{ab}$ and $\operatorname{tr}
 | block | cells | arrays | bosons |
 | --- | --- | --- | --- |
 | the $t$ row and column, off the corner | $6$ | $A_{ta}$, $iS_{ta}$ | the leptoquark sextet $X^{a}$, $\bar X^{a}$ |
-| the $3\times3$ spatial block, off the diagonal | $6$ | $A_{bc}$, $iS_{bc}$ | six spatial–spatial arrays: the off-diagonal gluons below $M_C$ |
-| the diagonal frame | $4$ cells, $3$ generators | $iM_j$ | the frame; below $M_C$ the two differences $T^{c}_{3}$, $T^{c}_{8}$ and the sum $B'$ |
+| the $3\times3$ spatial block, off the diagonal | $6$ | $A_{bc}$, $iS_{bc}$ | six spatial–spatial arrays: the off-diagonal gluons below $M_{\mathrm{VR}}$ |
+| the diagonal frame | $4$ cells, $3$ generators | $iM_j$ | the frame; below $M_{\mathrm{VR}}$ the two differences $T^{c}_{3}$, $T^{c}_{8}$ and the sum $B'$ |
 | the corner cell | $1$ | none: the trace | not a generator, and $iD$ is the sum of the frame |
 | not on the grid | — | $T^{L}_{a}$ | no particle: half heavy, half massless |
 | not on the grid | — | $T^{R}_{a}$ | no particle: half heavy, half massless |
@@ -376,9 +376,9 @@ $$
 \underbrace{6}_{\text{mixed cells}}+\underbrace{9}_{3\times3}+\underbrace{1}_{(t,t)}=16 .
 $$
 
-**One array per generator, one boson per array.** The identification, with the cells each array moves and the mass each boson gets at tree level. **The names *gluon* and *leptoquark* in the last column are the broken phase's**, and [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s §*The Names, and Which Phase They Belong To* says exactly what each is on deposit for: above $M_C$ no $\mathrm{SU}(3)$ is made local, and the eight are named by the lines they connect.
+**One array per generator, one boson per array.** The identification, with the cells each array moves and the mass each boson gets **below VR** at tree level. **Above VR every entry in the last column is $0$**, because no vacuum has formed and the mass matrix has nothing to act with; the non-zero entries are the condensate's and are read in *Biquaternion Universe Vacuum Restructuring (VR)*. **The names *gluon* and *leptoquark* in the last column are the broken phase's**, and [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s §*The Names, and Which Phase They Belong To* says exactly what each is on deposit for: above $M_{\mathrm{VR}}$ no $\mathrm{SU}(3)$ is made local, and the eight are named by the lines they connect.
 
-| array | the cells it moves | the boson | mass |
+| array | the cells it moves | the boson | mass below VR |
 | --- | --- | --- | --- |
 | $A_{tx}$, $iS_{tx}$ | $(t,x)$ and $(x,t)$ | $X^{r}$ and $\bar X^{r}$, one per amplitude | $32v^{2}$ |
 | $A_{ty}$, $iS_{ty}$ | $(t,y)$ and $(y,t)$ | $X^{g}$ and $\bar X^{g}$ | $32v^{2}$ |
@@ -386,7 +386,7 @@ $$
 | $A_{xy}$, $iS_{xy}$ | $(x,y)$ and $(y,x)$ | the gluon pair $g_{1}$, $g_{2}$ | $0$ |
 | $A_{xz}$, $iS_{xz}$ | $(x,z)$ and $(z,x)$ | the gluon pair $g_{4}$, $g_{5}$ | $0$ |
 | $A_{yz}$, $iS_{yz}$ | $(y,z)$ and $(z,y)$ | the gluon pair $g_{6}$, $g_{7}$ | $0$ |
-| $iM_j$, $j=x,y,z$ | the diagonal, four cells | the frame: above $M_C$ three symmetric directions | $0$ |
+| $iM_j$, $j=x,y,z$ | the diagonal, four cells | the frame: above $M_{\mathrm{VR}}$ three symmetric directions | $0$ |
 | $d_2=\tfrac i2(M_x-M_y)$, $d_3=\tfrac i2(M_y-M_z)$ | combinations of the frame | $T^{c}_{3}$, $T^{c}_{8}$ | $0$ |
 | $iD=i\sum_jM_j$ | the sum of the frame | $B'$ | $0$ at the first breaking; an ingredient of $\gamma$, $Z$, $Z_R$ |
 | $T^{L}_{a}$, $T^{R}_{a}$ | four cells each: one mixed plane and one spatial plane | **no boson** | $32v^{2}$ on one half, $0$ on the other |

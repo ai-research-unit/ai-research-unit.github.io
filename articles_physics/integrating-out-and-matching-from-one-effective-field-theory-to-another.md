@@ -6,7 +6,7 @@
 
 **The derivation is one of two routes to a member, and the article states both.** The route just described runs from a parent down and needs the parent. The other writes the most general density the symmetries admit and measures its coefficients, and it needs no parent at all. Where both are available they must agree, and the agreement is the strongest check in the corpus. The two are stated in fixed order below, because the second is unintelligible until the first has said what a coefficient is.
 
-**Why this is the section's load-bearing article.** Without it, every rung of the corpus is an independent postulate that happens to agree with its neighbours, and the agreement is a coincidence. With it, the rungs are a chain, and the chain is checkable: the derived coefficients are computed from the parent and compared with the measured ones, and the comparison is the falsifiable content of the reduction. [Matching at $M_C$](matching-at-m-c.html) is the corpus doing exactly this at its own threshold, and the count of conditions it performs is the craft this article states in general.
+**Why this is the section's load-bearing article.** Without it, every rung of the corpus is an independent postulate that happens to agree with its neighbours, and the agreement is a coincidence. With it, the rungs are a chain, and the chain is checkable: the derived coefficients are computed from the parent and compared with the measured ones, and the comparison is the falsifiable content of the reduction. [Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) is the corpus doing exactly this at its own threshold, and the count of conditions it performs is the craft this article states in general.
 
 **The strongest objection.** *If the reduced density is derived, it says nothing the parent does not.* That is right, and it is the point. A derived rung is not new physics; it is the parent's physics re-expressed in a parameter that is actually small in the regime. What it buys is calculability, not content. Any difference between the two is an error in one of them, and finding that error is the use of the reduction.
 
@@ -47,7 +47,7 @@ $$
 - **Matching is order by order, and the orders must be aligned.** A coefficient matched at one order in the parent must be matched at the corresponding order in the reduced density. Misaligning the orders produces an answer that is wrong by a finite amount and looks entirely reasonable.
 - **Matching is done at a label, and the label must be the same on both sides.** The coefficient fixed here is the coefficient at this label; using it at another label requires [the running](renormalisation-as-an-operation-the-arbitrary-scale.html).
 
-**The count in the corpus is four.** [Matching at $M_C$](matching-at-m-c.html) fixes four quantities at the threshold and reads every mass from the vacuum that made it. The number four is the "from above" side of the squeeze in [the parameterised action](the-parameterised-action-an-ordered-family-of-effective-field-theories.html): it is as many conditions as the application can supply at that label.
+**The count in the corpus is four.** [Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) fixes four quantities at the threshold and reads every mass from the vacuum that made it. The number four is the "from above" side of the squeeze in [the parameterised action](the-parameterised-action-an-ordered-family-of-effective-field-theories.html): it is as many conditions as the application can supply at that label.
 
 ## The Other Route to the Same Member
 
@@ -133,5 +133,5 @@ $$
 - [The Parameterised Action: An Ordered Family of Effective Field Theories](the-parameterised-action-an-ordered-family-of-effective-field-theories.html), the family between whose members this article moves.
 - [Renormalisation as an Operation: The Arbitrary Scale](renormalisation-as-an-operation-the-arbitrary-scale.html), the third operation and the count of conditions it shares with matching.
 - [The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop](the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html), the corpus's integration worked at its own threshold.
-- [Matching at $M_C$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It](matching-at-m-c.html), the count of four conditions, worked.
+- [Matching at $M_{\mathrm{VR}}$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It](matching-at-m-c.html), the count of four conditions, worked.
 - [The Generating Functional and the Exact Gaussian: The Quadratic Part Inverted into the Propagator](the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator.html), the Gaussian that the integration of a heavy field reuses.

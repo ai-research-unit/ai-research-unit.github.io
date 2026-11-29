@@ -31,7 +31,7 @@ g=g_L,
 \;}
 $$
 
-**The single idea.** The covariant derivative is not rewritten; it is *restricted*. Above $M_C$ it carries fifteen connections and one coupling, because there is one group. Between $M_C$ and $M_W$ it carries twelve connections and three couplings, because the factors the restructuring leaves carry one each; below $M_W$, nine of those connections are massless and two couplings act on them. **The couplings belong to the factors, and the factors change exactly once: at $M_C$, where one group becomes four.** Hypercharge's coupling is then not a fourth coupling but a combination of two of them, and the factor of two in that combination is the same $\tfrac12$ that appears in $Y=T_{3R}+\tfrac12(B-L)$.
+**The single idea.** The covariant derivative is not rewritten; it is *restricted*. Above $M_{\mathrm{VR}}$ it carries fifteen connections and one coupling, because there is one group. Between $M_{\mathrm{VR}}$ and $M_W$ it carries twelve connections and three couplings, because the factors the restructuring leaves carry one each; below $M_W$, nine of those connections are massless and two couplings act on them. **The couplings belong to the factors, and the factors change exactly once: at $M_{\mathrm{VR}}$, where one group becomes four.** Hypercharge's coupling is then not a fourth coupling but a combination of two of them, and the factor of two in that combination is the same $\tfrac12$ that appears in $Y=T_{3R}+\tfrac12(B-L)$.
 
 **What the article establishes.** The derivative at the top; its restriction at each step; the table of what each surviving piece multiplies; the two matching relations with their factors of two; the reason there are three couplings and not four; and where the heavy pieces go when they are removed.
 
@@ -43,7 +43,7 @@ $$
 
 **Fifteen connections, one coupling.** The count is the first thing to get right.
 
-**1.1 The object.** Above $M_C$ there is one group and one derivative,
+**1.1 The object.** Above $M_{\mathrm{VR}}$ there is one group and one derivative,
 
 $$
 D_\mu=\partial_\mu-i g_4\,A^{A}_{\mu}T^{A},
@@ -54,7 +54,7 @@ with $T^{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $
 
 **1.2 Fifteen and one.** Fifteen connections, because there are fifteen generators. One coupling, because there is one simple factor. A simple group has one coupling by definition — the generators of $\mathrm{SU}(4)$ cannot carry different couplings without breaking the invariance that makes them a basis of one algebra.
 
-**1.3 Why "fifteen and one" matters.** Any statement that separates couplings above $M_C$ — "the leptoquark coupling is different from the gluon coupling", "the weak coupling is a second parameter" — is false, because there is one parameter. **Below $M_C$ the four factors are not equal in status.** The strong group and $B-L$ are subalgebras of the algebra that carried $g_4$, so their couplings are $g_4$ by inheritance, exactly. The weak pair is not a subalgebra: it is born at $M_C$ with the index, and its two couplings are free parameters whose equality to $g_4$ is the corpus's threshold assumption and not a derivation — [The Matching at $M_C$](matching-at-m-c.html) says where that assumption fails.
+**1.3 Why "fifteen and one" matters.** Any statement that separates couplings above $M_{\mathrm{VR}}$ — "the leptoquark coupling is different from the gluon coupling", "the weak coupling is a second parameter" — is false, because there is one parameter. **Below $M_{\mathrm{VR}}$ the four factors are not equal in status.** The strong group and $B-L$ are subalgebras of the algebra that carried $g_4$, so their couplings are $g_4$ by inheritance, exactly. The weak pair is not a subalgebra: it is born at $M_{\mathrm{VR}}$ with the index, and its two couplings are free parameters whose equality to $g_4$ is the corpus's threshold assumption and not a derivation — [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) says where that assumption fails.
 
 **1.4 The reality condition.** Each connection is real, each generator anti-Hermitian in the physicists' convention or Hermitian with the $i$ absorbed, and the whole expression is anti-Hermitian: $D^\dagger=-D$. That is what makes $D_\mu$ a derivative rather than a field, and it is the reason the algebra's anti-Hermitian subspace is the one that carries the connection.
 
@@ -62,7 +62,7 @@ with $T^{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $
 
 **No new object: a change of basis, applied twice.** The derivative is restricted, and the restriction is exact.
 
-**2.1 After $M_C$.** Split the fifteen into the eight $\mathfrak{su}(3)$ directions, the one $B-L$ direction and the six leptoquark directions:
+**2.1 After $M_{\mathrm{VR}}$.** Split the fifteen into the eight $\mathfrak{su}(3)$ directions, the one $B-L$ direction and the six leptoquark directions:
 
 $$
 g_4A^{A}T^{A}\ \longrightarrow\
@@ -71,9 +71,9 @@ $$
 
 where $T^{a}_{t}$ are the six mixed generators. The gluon piece and the $B-L$ piece are the residual ones; the mixed piece is heavy. Note that all three carry the same $g_4$: the split is a split of generators, not of couplings.
 
-**The weak pieces are not a split of the fifteen.** They are new connections, and they appear because the two copies of $\mathrm{SU}(2)$ arrive at $M_C$ with the index that the breaking object carries — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). **So the derivative below $M_C$ is the restriction of the one above it plus six connections whose couplings are not inherited:** $g_L$ and $g_R$ are free parameters, matched to $g_4$ only by the threshold assumption. The six mixed generators $T^{a}_{t}$ are a different object: they are inside the fifteen, they are the ones that became heavy, and their coupling is $g_4$ like the rest.
+**The weak pieces are not a split of the fifteen.** They are new connections, and they appear because the two copies of $\mathrm{SU}(2)$ arrive at $M_{\mathrm{VR}}$ with the index that the breaking object carries — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). **So the derivative below $M_{\mathrm{VR}}$ is the restriction of the one above it plus six connections whose couplings are not inherited:** $g_L$ and $g_R$ are free parameters, matched to $g_4$ only by the threshold assumption. The six mixed generators $T^{a}_{t}$ are a different object: they are inside the fifteen, they are the ones that became heavy, and their coupling is $g_4$ like the rest.
 
-**2.2 At $M_C$.** The right triplet splits into a surviving $\mathrm{U}(1)_R$ and two heavy directions, and the surviving piece combines with $B-L$ into hypercharge:
+**2.2 At $M_{\mathrm{VR}}$.** The right triplet splits into a surviving $\mathrm{U}(1)_R$ and two heavy directions, and the surviving piece combines with $B-L$ into hypercharge:
 
 $$
 g_4\,B\,T^{15}+g_R\,V^{3}\frac{\sigma^{3}}{2}\ \longrightarrow\
@@ -107,7 +107,7 @@ with $Q=T_{3L}+Y$ and $A$ the photon. The angle here is $\theta_W$.
 
 **3.2 The left piece.** The weak piece multiplies the doublet index and is absent on right-handed fields, because the right block has no $L$ index. That absence is what "the weak interaction is chiral" means at the level of the derivative: a right-handed singlet has no $\tau^{a}$ to multiply.
 
-**3.3 The hypercharge piece.** It multiplies a number, not an index, and it acts on every field of the generation. That is why $Y$ can distinguish $u_R$ from $d_R$ while the strong group cannot, and why the two right-handed states that were degenerate above $M_C$ split below it.
+**3.3 The hypercharge piece.** It multiplies a number, not an index, and it acts on every field of the generation. That is why $Y$ can distinguish $u_R$ from $d_R$ while the strong group cannot, and why the two right-handed states that were degenerate above $M_{\mathrm{VR}}$ split below it.
 
 **3.4 The three heavy pieces, for contrast.** The leptoquark piece multiplies a index and a lepton index at once; the $W_R$ piece multiplies only the $R$ index; the heavy neutral pieces multiply the two combinations orthogonal to $Y$ and to $Q$. None appears in the table because none survives.
 
@@ -115,7 +115,7 @@ with $Q=T_{3L}+Y$ and $A$ the photon. The angle here is $\theta_W$.
 
 **Where the factors of two come from.** This is the section that most often goes wrong, and the factor has a visible origin.
 
-**4.1 The one relation that is an equality.** $g_s=g_{B-L}=g_4$ at the matching scale, because $\mathfrak{su}(3)$ and the $B-L$ direction are subalgebras of $\mathfrak{su}(4)$: the generators are literally the same generators, so no normalisation enters. **The weak pair is not in this class.** $\mathrm{SU}(2)_L$ and $\mathrm{SU}(2)_R$ are not subalgebras of $\mathrm{SU}(4)$ — they arrive with the index — so $g=g_L$ below $M_C$ names a free parameter, and its equality to $g_4$ is the threshold assumption of §4.5.
+**4.1 The one relation that is an equality.** $g_s=g_{B-L}=g_4$ at the matching scale, because $\mathfrak{su}(3)$ and the $B-L$ direction are subalgebras of $\mathfrak{su}(4)$: the generators are literally the same generators, so no normalisation enters. **The weak pair is not in this class.** $\mathrm{SU}(2)_L$ and $\mathrm{SU}(2)_R$ are not subalgebras of $\mathrm{SU}(4)$ — they arrive with the index — so $g=g_L$ below $M_{\mathrm{VR}}$ names a free parameter, and its equality to $g_4$ is the threshold assumption of §4.5.
 
 **4.2 The second relation is a combination.** Hypercharge is $Y=T_{3R}+\tfrac12(B-L)$, so the field $B'$ is a unit vector in the plane of the two neutral fields, and its component along each is fixed by the coupling:
 
@@ -155,18 +155,18 @@ and the angle is a rotation of the basis, not a coupling. The corpus's statement
 
 **One relation, one counting argument.** Both say the same thing.
 
-**5.1 The relation.** $g_Y$ is determined by $g_R$ and $g_{B-L}$ at the matching scale, so the coupling is not carried below $M_C$: the low-energy theory has three where the group at the restructuring had four.
+**5.1 The relation.** $g_Y$ is determined by $g_R$ and $g_{B-L}$ at the matching scale, so the coupling is not carried below $M_{\mathrm{VR}}$: the low-energy theory has three where the group at the restructuring had four.
 
 **5.2 The counting statement.** The count of independent couplings runs $1\to4\to3\to2$:
 
 | stage | factors | independent couplings |
 |---|---|---|
-| above $M_C$ | $\mathrm{SU}(4)$ | $g_4$ |
-| at $M_C$ | $\mathrm{SU}(3)$, $\mathrm{U}(1)_{B-L}$, $\mathrm{SU}(2)_L$, $\mathrm{SU}(2)_R$ | $g_s$, $g_{B-L}$, $g_L$, $g_R$ |
-| between $M_C$ and $M_W$ | $\mathrm{SU}(3)$, $\mathrm{SU}(2)_L$, $\mathrm{U}(1)_Y$ | $g_s$, $g$, $g_Y$ |
+| above $M_{\mathrm{VR}}$ | $\mathrm{SU}(4)$ | $g_4$ |
+| at $M_{\mathrm{VR}}$ | $\mathrm{SU}(3)$, $\mathrm{U}(1)_{B-L}$, $\mathrm{SU}(2)_L$, $\mathrm{SU}(2)_R$ | $g_s$, $g_{B-L}$, $g_L$, $g_R$ |
+| between $M_{\mathrm{VR}}$ and $M_W$ | $\mathrm{SU}(3)$, $\mathrm{SU}(2)_L$, $\mathrm{U}(1)_Y$ | $g_s$, $g$, $g_Y$ |
 | below $M_W$ | $\mathrm{SU}(3)$, $\mathrm{U}(1)_{\mathrm{em}}$ | $g_s$, $e$ |
 
-The count jumps at $M_C$ and falls twice, and the jump is the point: one factor becoming four leaves four couplings where there was one. **They are four values at the threshold, not four independent inputs**, and two of them — $g_s$ and $g_{B-L}$ — are fixed by inheritance rather than assumed. A counting that reads the four factors back above $M_C$ gets the first step wrong, and gets it wrong in the direction of more parameters than the model has.
+The count jumps at $M_{\mathrm{VR}}$ and falls twice, and the jump is the point: one factor becoming four leaves four couplings where there was one. **They are four values at the threshold, not four independent inputs**, and two of them — $g_s$ and $g_{B-L}$ — are fixed by inheritance rather than assumed. A counting that reads the four factors back above $M_{\mathrm{VR}}$ gets the first step wrong, and gets it wrong in the direction of more parameters than the model has.
 
 **5.3 The consequence for a fit.** A fit to the low-energy data determines $g$ and $g_Y$; the model then predicts $g_R$ and $g_{B-L}$ through the relation, given the scale. That prediction is the model's content, and it is the one the running tests.
 
@@ -174,9 +174,9 @@ The count jumps at $M_C$ and falls twice, and the jump is the point: one factor 
 
 **The heavy pieces are removed, not deleted.** The distinction is the subject of the next article in the block.
 
-**6.1 The removal.** Below $M_C$ the leptoquark piece is absent from the derivative. Fields coupled by it are no longer coupled: the lepton and the quark do not share a connection, and the local symmetry that would have related them is gone.
+**6.1 The removal.** Below $M_{\mathrm{VR}}$ the leptoquark piece is absent from the derivative. Fields coupled by it are no longer coupled: the lepton and the quark do not share a connection, and the local symmetry that would have related them is gone.
 
-**6.2 What remains of it.** The removal leaves operators: four-fermion terms with coefficients $\sim g_4^{2}/M_X^{2}$, which is why the leptoquarks can be bounded without being produced. That is the effective-Lagrangian statement, and the bound is in [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
+**6.2 What remains of it.** The removal leaves operators: four-fermion terms with coefficients $\sim g_4^{2}/M_X^{2}$, which is why the leptoquarks can be bounded without being produced. That is the effective-Lagrangian statement, and the bound is in [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
 
 **6.3 The correction to the light couplings.** The removal also shifts the light couplings by finite amounts, which is the matching computation of [The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop](the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html). At tree level the shifts are zero; at one loop they are not.
 
@@ -188,8 +188,8 @@ The count jumps at $M_C$ and falls twice, and the jump is the point: one factor 
 
 | check | computation | result |
 |---|---|---|
-| the connections | $15$ above, $8+1+3+3$ after $M_C$ | $15$, then $15$ |
-| the couplings | one per simple factor | $1$ above; $4$ at $M_C$; $3$ between $M_C$ and $M_W$; $2$ below $M_W$ |
+| the connections | $15$ above, $8+1+3+3$ after $M_{\mathrm{VR}}$ | $15$, then $15$ |
+| the couplings | one per simple factor | $1$ above; $4$ at $M_{\mathrm{VR}}$; $3$ between $M_{\mathrm{VR}}$ and $M_W$; $2$ below $M_W$ |
 | the orthogonality | $A_R^{2}+A_{B-L}^{2}=B'^{2}$ | gives $g_Y^{-2}=g_R^{-2}+(2g_{B-L})^{-2}$ |
 | the electromagnetic limit | $1/e^{2}=1/g^{2}+1/g_Y^{2}$ | reproduces $\tan\theta_W=g_Y/g$ |
 | the chirality | $L$ piece absent on right singlets | the $R$ block has no $L$ index |
@@ -203,15 +203,15 @@ The count jumps at $M_C$ and falls twice, and the jump is the point: one factor 
 
 **7.2 The mixing angle and a coupling.** $\theta_W$ is a rotation of the neutral basis, fixed by the ratio of two couplings. It is not a third coupling and it does not run independently.
 
-**7.3 The threshold and the bottom.** Four couplings exist *at* $M_C$ and nowhere else: they are the boundary values the matching reads, and the residual algebra that carries them has no width. Below $M_C$ three remain, because $Y$ is a direction and not a factor. **A counting that keeps four over a range is counting a stage the model does not have.**
+**7.3 The threshold and the bottom.** Four couplings exist *at* $M_{\mathrm{VR}}$ and nowhere else: they are the boundary values the matching reads, and the residual algebra that carries them has no width. Below $M_{\mathrm{VR}}$ three remain, because $Y$ is a direction and not a factor. **A counting that keeps four over a range is counting a stage the model does not have.**
 
 ## Summary
 
-**One derivative.** Fifteen connections and one coupling at the top; twelve connections, three pieces and three couplings between $M_C$ and $M_W$; nine massless connections and two couplings below $M_W$.
+**One derivative.** Fifteen connections and one coupling at the top; twelve connections, three pieces and three couplings between $M_{\mathrm{VR}}$ and $M_W$; nine massless connections and two couplings below $M_W$.
 
 **The three pieces.** The strong group on the triplet, weak isospin on the left doublet, hypercharge on the number $Y$.
 
-**The two relations.** $g_s=g_{B-L}=g_4$ by identity of generators; $g_Y^{-2}=g_R^{-2}+(2g_{B-L})^{-2}$ by orthogonality of fields. **And one assumption:** $g_4=g_L=g_R$ at $M_C$, which the running tests.
+**The two relations.** $g_s=g_{B-L}=g_4$ by identity of generators; $g_Y^{-2}=g_R^{-2}+(2g_{B-L})^{-2}$ by orthogonality of fields. **And one assumption:** $g_4=g_L=g_R$ at $M_{\mathrm{VR}}$, which the running tests.
 
 **The angle.** $\tan\theta_W=g_Y/g$, a rotation and not a coupling.
 
@@ -225,7 +225,7 @@ The count jumps at $M_C$ and falls twice, and the jump is the point: one factor 
 |---|---|
 | $D_\mu$ | the covariant derivative |
 | $g_4$, $g_L$, $g_R$ | the couplings of the three simple factors |
-| $g_{B-L}$ | the coupling of the $B-L$ factor at $M_C$ |
+| $g_{B-L}$ | the coupling of the $B-L$ factor at $M_{\mathrm{VR}}$ |
 | $g_s$, $g$, $g_Y$, $e$ | the low-energy couplings of the strong group, of isospin, of hypercharge and of electromagnetism |
 | $T^{A}$, $T^{a}$ | the fifteen $\mathrm{SU}(4)$ generators and the eight of the spatial block |
 | $\tau^{a}$, $\sigma^{a}$ | the left and right isospin generators |

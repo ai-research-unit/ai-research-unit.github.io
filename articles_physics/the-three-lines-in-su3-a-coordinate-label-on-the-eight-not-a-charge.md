@@ -2,15 +2,15 @@
 
 ## Introduction
 
-**The question.** Below $M_C$ the corpus writes $r\bar g$ on eight gluons and calls them line names. **What are they, and why eight?**
+**The question.** Below $M_{\mathrm{VR}}$ the corpus writes $r\bar g$ on eight gluons and calls them line names. **What are they, and why eight?**
 
 **The answer.** The labels are still coordinates, and for the first time they are coordinates of a group that is made local. **Eight is $3^{2}-1$, the rank is two, and the ninth triplet–antitriplet slot is not a missing gluon.** It is the $B-L$ vector, and this model already contains it.
 
 **What this article establishes.** Why the residual group is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$. The nine slots and the eight. The two diagonal gluons and the basis among them. That the excluded singlet is occupied, by the corner. And the four facts that are measurable against the labels that are not.
 
-**What it does not establish.** That the strong group exists above $M_C$ — **it does not, and the companion article *The Three Lines in $\mathrm{SU}(4)$* is the half that says so**. Nor that the group is derived: the residual is $\mathrm{SU}(3)$ given the quartet, with $N_c=4-1=3$, and the measurement that confirms three is not this article's business.
+**What it does not establish.** That the strong group exists above $M_{\mathrm{VR}}$ — **it does not, and the companion article *The Three Lines in $\mathrm{SU}(4)$* is the half that says so**. Nor that the group is derived: the residual is $\mathrm{SU}(3)$ given the quartet, with $N_c=4-1=3$, and the measurement that confirms three is not this article's business.
 
-**The relation between the two articles in one line.** Above $M_C$ there are fifteen coordinates and no group to be charged under. **Below it there are eight coordinates and a group.** The coordinates did not change their nature; what changed is that there is now something for them to be coordinates of.
+**The relation between the two articles in one line.** Above $M_{\mathrm{VR}}$ there are fifteen coordinates and no group to be charged under. **Below it there are eight coordinates and a group.** The coordinates did not change their nature; what changed is that there is now something for them to be coordinates of.
 
 ## The Group Is $\mathrm{SU}(3)$, and the Rank Says So
 
@@ -30,7 +30,7 @@ $$
 [D,X]=0\quad\text{for every }X\text{ of the block} .
 $$
 
-**That one line is why the eight are exactly massless below $M_C$ and not merely light.** The mass form $M^{2}_{XY}=\operatorname{tr}([X,D]^{\dagger}[Y,D])$ vanishes on all eight, and the vanishing is a symmetry statement rather than a numerical accident.
+**That one line is why the eight are exactly massless below $M_{\mathrm{VR}}$ and not merely light.** The mass form $M^{2}_{XY}=\operatorname{tr}([X,D]^{\dagger}[Y,D])$ vanishes on all eight, and the vanishing is a symmetry statement rather than a numerical accident.
 
 **And it is why the residual is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$.** The rank of a group is the number of independent diagonal generators, and the two numbers differ:
 
@@ -124,13 +124,13 @@ $$
 
 **An orthogonal pair is one rotation away, and the rotation is free.** $G$ is positive definite and $2\times2$, so a single rotation diagonalises it; the result is $(\lambda_{3},\lambda_{8})$ up to signs and order. **Nothing computed from the octet depends on which of the two pairs a calculation starts from**, because both span the same two-dimensional space and the Casimirs are traces over the whole algebra.
 
-### What Is Less Certain Below $M_C$, Said Plainly
+### What Is Less Certain Below $M_{\mathrm{VR}}$, Said Plainly
 
-**The construction above $M_C$ is uniform, and that is why the labels there are unambiguous.** One rule, $W_{\mu\nu}=\ell_{\mu}r_{\nu}$, produces one word per generator; the planes are sums and differences of words; **every one of the fifteen is exactly one word or one combination of two, and the rule never consults a basis of the Cartan.** That is what makes "cell $(i,j)$" a well-defined address above $M_C$.
+**The construction above $M_{\mathrm{VR}}$ is uniform, and that is why the labels there are unambiguous.** One rule, $W_{\mu\nu}=\ell_{\mu}r_{\nu}$, produces one word per generator; the planes are sums and differences of words; **every one of the fifteen is exactly one word or one combination of two, and the rule never consults a basis of the Cartan.** That is what makes "cell $(i,j)$" a well-defined address above $M_{\mathrm{VR}}$.
 
-**Below $M_C$ the octet inherits a basis that was chosen for a different purpose.** The pair $(d_{2},d_{3})$ exists because the spatial block is chained $x\to y\to z$ and the two successive differences were taken. **Chain it $z\to y\to x$ and you get another non-orthogonal pair spanning the same plane.** So:
+**Below $M_{\mathrm{VR}}$ the octet inherits a basis that was chosen for a different purpose.** The pair $(d_{2},d_{3})$ exists because the spatial block is chained $x\to y\to z$ and the two successive differences were taken. **Chain it $z\to y\to x$ and you get another non-orthogonal pair spanning the same plane.** So:
 
-| object | status below $M_C$ |
+| object | status below $M_{\mathrm{VR}}$ |
 | --- | --- |
 | the two-dimensional spatial-block Cartan | invariant |
 | the split $2+1$ | invariant |
@@ -146,7 +146,7 @@ $$
 
 **One asymmetry is worth naming, because it is why the corpus's choice looks half-familiar.** $d_{2}$ is exactly $i\lambda_{3}^{\mathrm{emb}}$: the chain starts at the $x$–$y$ difference, and that difference *is* Gell-Mann's third generator. **$d_{3}$ is where the shear enters**, because it takes the difference of the next pair rather than the trace-orthogonal complement. **A reader who checks only $d_{2}$ against $\lambda_{3}$ will conclude the two conventions agree, and will be right about that entry and wrong about the pair.**
 
-**And this is the sense in which the two phases differ in kind.** Above $M_C$ the labels are addresses in a grid whose construction never needed a Cartan basis, so the question "which pair?" does not arise. **Below $M_C$ the group is unbroken and its adjoint is split into an octet and a singlet, and that split forces a choice of Cartan basis on us.** The choice is free; the split is not.
+**And this is the sense in which the two phases differ in kind.** Above $M_{\mathrm{VR}}$ the labels are addresses in a grid whose construction never needed a Cartan basis, so the question "which pair?" does not arise. **Below $M_{\mathrm{VR}}$ the group is unbroken and its adjoint is split into an octet and a singlet, and that split forces a choice of Cartan basis on us.** The choice is free; the split is not.
 
 ## The Ninth Slot Is the $B-L$ Vector, and That Is Why the Grid Closes
 
@@ -169,7 +169,7 @@ $$
 | --- | --- | --- |
 | the algebra | non-abelian, self-coupling | abelian, no self-coupling |
 | the coupling | the strong coupling | its own, and it mixes downstream |
-| the fate below $M_C$ | massless, and it stays massless | massless until a second vacuum mixes it |
+| the fate below $M_{\mathrm{VR}}$ | massless, and it stays massless | massless until a second vacuum mixes it |
 
 **And the words matter here.** The singlet is a connection of the unbroken strong group in the same sense that the eight are — **but it is not a gluon**, because a gluon is a boson of the non-abelian factor. **Calling it a ninth gluon would be the same error as calling the photon a fourth weak boson**: the count of the factor's adjoint is eight, and the ninth slot belongs to a different factor.
 
@@ -177,7 +177,7 @@ $$
 
 ## The Labels Are Coordinates Here Too
 
-**Nothing about the previous article's argument changes at $M_C$.** The connection is still $A_\mu=\sum_{a}A^{a}_\mu t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
+**Nothing about the previous article's argument changes at $M_{\mathrm{VR}}$.** The connection is still $A_\mu=\sum_{a}A^{a}_\mu t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
 
 $$
 A_\mu\ \longmapsto\ U A_\mu U^{\dagger}+\tfrac{i}{g_3}U\partial_\mu U^{\dagger},
@@ -187,7 +187,7 @@ $$
 
 **A field carrying $r\bar g$ in one representative carries a combination of all eight in another.** The label is a coordinate on the adjoint, and **a coordinate that a symmetry rotates away is not a property of a particle.**
 
-**What changed at $M_C$ is not the status of the label. It is the status of the group.** Above the restructuring the coordinates were coordinates of a basis with no factor attached; below it they are coordinates of a factor that is made local and unbroken. **The map became a map of something.**
+**What changed at $M_{\mathrm{VR}}$ is not the status of the label. It is the status of the group.** Above the restructuring the coordinates were coordinates of a basis with no factor attached; below it they are coordinates of a factor that is made local and unbroken. **The map became a map of something.**
 
 **And that is why the QCD transcription may name the eight at all.** The coordinate is conventional; the structure it coordinatises is measured. **The invariants are the measurable part**, and each is computed from the dimension and the rank with no reference to a letter:
 
@@ -252,7 +252,7 @@ $$
 | the dimension | $3^{2}-1$ | $8=\dim\mathfrak{su}(3)$ |
 | the rank | independent diagonal directions | $2$ |
 | the rank ledger | $2+1$ | $3=\operatorname{rank}\mathfrak{su}(4)$ |
-| the kernel at $M_C$ | six off-diagonal $+$ two diagonal $+$ the corner | $6+2+1=9=\dim\mathfrak u(3)$ |
+| the kernel at $M_{\mathrm{VR}}$ | six off-diagonal $+$ two diagonal $+$ the corner | $6+2+1=9=\dim\mathfrak u(3)$ |
 | the singlet's identity | $\operatorname{diag}(0,1,1,1)-\tfrac34\mathbb 1$ | $\tfrac14 D$ |
 | the eight's mass | $[D,X]=0$ on the spatial block | $0$, exact |
 | the sextet's mass | $D$ differs across the lepton line | $32v^{2}$ |
@@ -270,13 +270,13 @@ $$
 
 **Eight, rank two, singlet excluded.** The phrase *one fewer on the diagonal* is the arithmetic $9\to8$, and it is the same arithmetic as the companion article's $16\to15$ applied one size down. **The dimension, the rank and the exclusion are invariant; the letters and the choice of basis are not.**
 
-**The residual is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$, and the rank is the test.** Two diagonal bosons require rank two, and a rank-one group has one. **The strong group is never broken at $M_C$**, which is why the eight are exact zeros of the mass matrix rather than small ones.
+**The residual is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$, and the rank is the test.** Two diagonal bosons require rank two, and a rank-one group has one. **The strong group is never broken at $M_{\mathrm{VR}}$**, which is why the eight are exact zeros of the mass matrix rather than small ones.
 
 **The ninth slot is occupied.** The spatial-block identity, completed tracelessly in four dimensions, is the corner $D/4$; the singlet is therefore the $B-L$ vector and not a missing gluon. **That identification is why fifteen generators and not sixteen**, and it is the sharpest link between the two articles.
 
 **The two diagonal gluons are a space, not a pair.** The Cartan directions inside the spatial block are exactly those with zero lepton-line entry, so the space is two-dimensional and that is invariant; the pair $(d_{2},d_{3})$ is a non-orthogonal basis of it, with $\operatorname{tr}(d_{2}^{\dagger}d_{3})=-1$ and Gram eigenvalues $1$ and $3$. **$d_{2}$ is exactly $i\lambda_{3}^{\mathrm{emb}}$ and the norms agree term by term**, so the conventions differ by a shear and not by a rescaling — a fact that misleads anyone who checks only the first entry.
 
-**The labels are coordinates below $M_C$ as they were above it.** What changed is that the group is now made local, so the invariants computed from the coordinates are measurable. **The map became a map of something, and the territory is the group.**
+**The labels are coordinates below $M_{\mathrm{VR}}$ as they were above it.** What changed is that the group is now made local, so the invariants computed from the coordinates are measurable. **The map became a map of something, and the territory is the group.**
 
 ## Summary of Notation
 

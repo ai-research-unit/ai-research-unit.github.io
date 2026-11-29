@@ -25,21 +25,21 @@ $$
 \;}
 $$
 
-**That box is the spectrum *below* $M_C$, and the article states the phase above it before using either.** In the unbroken phase every one of the fifteen vectors is massless, the six leptoquarks among them; the six are not born heavy, they are made heavy. In one line, and this is the sentence a reader should carry away:
+**That box is the spectrum *below* $M_{\mathrm{VR}}$, and the article states the phase above it before using either.** In the unbroken phase every one of the fifteen vectors is massless, the six leptoquarks among them; the six are not born heavy, they are made heavy. In one line, and this is the sentence a reader should carry away:
 
 $$
 \boxed{\;
-\text{above }M_C:\ 15\ \text{massless vectors, the sextet included};
+\text{above }M_{\mathrm{VR}}:\ 15\ \text{massless vectors, the sextet included};
 \qquad
-\text{below }M_C:\ 9\ \text{massless}+6\ \text{at }32v^{2} .
+\text{below }M_{\mathrm{VR}}:\ 9\ \text{massless}+6\ \text{at }32v^{2} .
 \;}
 $$
 
-**The zero above $M_C$ is exact and not a truncation.** With no condensate there is no direction for the mass form $M^{2}=2v^{2}\bigl[D,[D,\cdot\,]\bigr]$ to act on, so it is the zero operator on all fifteen; and an unbroken local symmetry forbids a vector mass at every order, so no loop restores one. **A reader who quotes "nine massless" for the $\mathrm{SU}(4)$ phase has quoted the broken phase's number**, and §*The Sextet, Which Is the Six Cells of the Mixed Band* gives the restructuring that changes it.
+**The zero above $M_{\mathrm{VR}}$ is exact and not a truncation.** With no condensate there is no direction for the mass form $M^{2}=2v^{2}\bigl[D,[D,\cdot\,]\bigr]$ to act on, so it is the zero operator on all fifteen; and an unbroken local symmetry forbids a vector mass at every order, so no loop restores one. **A reader who quotes "nine massless" for the $\mathrm{SU}(4)$ phase has quoted the broken phase's number**, and §*The Sextet, Which Is the Six Cells of the Mixed Band* gives the restructuring that changes it.
 
 **The model.** One model: **the $\mathrm{SU}(4)$ model**, set out in [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). **The name is stated first because every name here belongs to that model and to nothing else.** It is not the Standard Model's particle list and not a general classification of everything the algebra could describe: **it is the boson content of one group, on one grid, with one declaration.**
 
-**What is not in this model.** There is no $2\times2$ grid because there is no weak factor, and the neutral mixing that produces the photon needs two more neutral directions and a second vacuum. **The photon, the $Z$, the $W$'s and the $Z_R$ arrive at $M_C$**, and their classification is in the next section of the corpus. **This article classifies fifteen fields and it is complete when it has done so.**
+**What is not in this model.** There is no $2\times2$ grid because there is no weak factor, and the neutral mixing that produces the photon needs two more neutral directions and a second vacuum. **The photon, the $Z$, the $W$'s and the $Z_R$ arrive at $M_{\mathrm{VR}}$**, and their classification is in the next section of the corpus. **This article classifies fifteen fields and it is complete when it has done so.**
 
 **The structure.**
 
@@ -132,17 +132,17 @@ and the vanishing of the trace is the same statement as the four diagonal entrie
 
 ## The Names, and Which Phase They Belong To
 
-**Every word in this grid is a name held on deposit, and the article says what each is on deposit for.** The cells are labelled *gluon* and *leptoquark* from the first display onward, and **no $\mathrm{SU}(3)$ is made local above $M_C$**: the group is one simple factor, $\mathrm{SU}(4)$, and a subalgebra of a simple group is not a factor of the theory. **So above $M_C$ the fifteen have no group to be the connections of except $\mathrm{SU}(4)$ itself**, and "this gluon carries $r\bar g$" is not yet a statement about a charge.
+**Every word in this grid is a name held on deposit, and the article says what each is on deposit for.** The cells are labelled *gluon* and *leptoquark* from the first display onward, and **no $\mathrm{SU}(3)$ is made local above $M_{\mathrm{VR}}$**: the group is one simple factor, $\mathrm{SU}(4)$, and a subalgebra of a simple group is not a factor of the theory. **So above $M_{\mathrm{VR}}$ the fifteen have no group to be the connections of except $\mathrm{SU}(4)$ itself**, and "this gluon carries $r\bar g$" is not yet a statement about a charge.
 
-**What is true above $M_C$, stated only in $\mathrm{SU}(4)$ terms.**
+**What is true above $M_{\mathrm{VR}}$, stated only in $\mathrm{SU}(4)$ terms.**
 
 $$
 15=\underbrace{12}_{\text{off-diagonal: each connects two distinct lines}}+\underbrace{3}_{\text{diagonal: each weights the four lines}} ,
 $$
 
-**and the only charge any of the fifteen carries is the adjoint's, the $\mathbf{15}$.** An off-diagonal direction moves one line into another, so it moves two line numbers by $\pm1$ and is charged under the Cartan; **the three diagonal directions commute with one another and therefore carry zero Cartan charge.** That is the whole pre-breaking charge statement, and it is complete: no boson above $M_C$ is a triplet, a octet, or anything else with an $\mathrm{SU}(3)$ label.
+**and the only charge any of the fifteen carries is the adjoint's, the $\mathbf{15}$.** An off-diagonal direction moves one line into another, so it moves two line numbers by $\pm1$ and is charged under the Cartan; **the three diagonal directions commute with one another and therefore carry zero Cartan charge.** That is the whole pre-breaking charge statement, and it is complete: no boson above $M_{\mathrm{VR}}$ is a triplet, a octet, or anything else with an $\mathrm{SU}(3)$ label.
 
-**The eight are nevertheless well defined above $M_C$, and it is by their action rather than by a group.** The eight directions that annihilate the lepton line — the six spatial–spatial off-diagonals and the two spatial diagonals — are a set the algebra hands over before any vacuum forms, **because the lepton line is declared and not chosen by the breaking**. [The Rotors in Detail](the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role.html) takes exactly that set as its definition of the strong group, and it is available at every scale. **What the breaking adds is the group factor, not the set.**
+**The eight are nevertheless well defined above $M_{\mathrm{VR}}$, and it is by their action rather than by a group.** The eight directions that annihilate the lepton line — the six spatial–spatial off-diagonals and the two spatial diagonals — are a set the algebra hands over before any vacuum forms, **because the lepton line is declared and not chosen by the breaking**. [The Rotors in Detail](the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role.html) takes exactly that set as its definition of the strong group, and it is available at every scale. **What the breaking adds is the group factor, not the set.**
 
 **What the breaking changes is a partition of a fixed fifteen.**
 
@@ -156,15 +156,15 @@ $$
 
 **Read the branching together with the grid and the arithmetic is the one worth stating carefully.** Six of the twelve off-diagonal directions are spatial–spatial and six are mixed; the octet takes the first six plus the two spatial diagonals, and the sextet takes the last six. **Nothing is created and nothing is destroyed**: it is the same fifteen, and the restructuring moves six of them from massless to $32v^{2}$.
 
-**So "six are lost and two are gained" is a true count and a false picture.** True: the octet is $6+2$ rather than eight off-diagonal, and the six mixed directions lie outside it. False in three ways: **the six mixed directions were never in the octet** — they are the mixed band, and they remain directions of the same algebra; **the two diagonals were always two of the fifteen**, and no direction joins anything; **and the count of vectors does not move at all**, fifteen massless above $M_C$ against nine and six below. What does change for the two diagonals is their status: below $M_C$ they are two of the eight connections of an unbroken factor, and above it they are two Cartan directions of a simple group. **That is a change of what a boson belongs to, and not a change in what exists.**
+**So "six are lost and two are gained" is a true count and a false picture.** True: the octet is $6+2$ rather than eight off-diagonal, and the six mixed directions lie outside it. False in three ways: **the six mixed directions were never in the octet** — they are the mixed band, and they remain directions of the same algebra; **the two diagonals were always two of the fifteen**, and no direction joins anything; **and the count of vectors does not move at all**, fifteen massless above $M_{\mathrm{VR}}$ against nine and six below. What does change for the two diagonals is their status: below $M_{\mathrm{VR}}$ they are two of the eight connections of an unbroken factor, and above it they are two Cartan directions of a simple group. **That is a change of what a boson belongs to, and not a change in what exists.**
 
-**And this is why the grid's $r\bar g$ is a cell label and not a charge label.** Cell $(x,y)$ means *moves the $y$ line into the $x$ line*: the entry names two lines, not two charges. **Below $M_C$ the same entry reads as the triplet–antitriplet pair of a gluon, and that reading is available only there.**
+**And this is why the grid's $r\bar g$ is a cell label and not a charge label.** Cell $(x,y)$ means *moves the $y$ line into the $x$ line*: the entry names two lines, not two charges. **Below $M_{\mathrm{VR}}$ the same entry reads as the triplet–antitriplet pair of a gluon, and that reading is available only there.**
 
 ## The Sextet, Which Is the Six Cells of the Mixed Band
 
 **Three planes, two cells each, two particles each.**
 
-| plane | the two cells | the two particles | $Q$ | $B-L$ | mass below $M_C$ |
+| plane | the two cells | the two particles | $Q$ | $B-L$ | mass below $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- | --- | --- |
 | $\{t,r\}$ | $(t,r)$ and $(r,t)$ | $\bar X^{r}$ and $X^{r}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
 | $\{t,g\}$ | $(t,g)$ and $(g,t)$ | $\bar X^{g}$ and $X^{g}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
@@ -180,7 +180,7 @@ $$
 32=2\cdot4^{2},
 $$
 
-where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3$ and $+1$. **The number is not free and it is the same for all six**, because the six differ only in which spatial line they occupy. **The full matrix, its diagonal form and the eigenvalue count are [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)**, and the physics of the six — the $K_L\to\mu e$ bound at $250\ \mathrm{TeV}$ and why they are heavy rather than gone — is [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
+where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3$ and $+1$. **The number is not free and it is the same for all six**, because the six differ only in which spatial line they occupy. **The full matrix, its diagonal form and the eigenvalue count are [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)**, and the physics of the six — the $K_L\to\mu e$ bound at $250\ \mathrm{TeV}$ and why they are heavy rather than gone — is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
 
 ## The Spectrum: Fifteen Generators, Fifteen Particles
 
@@ -192,8 +192,8 @@ where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3
 | --- | --- | --- | --- | --- | --- | --- |
 | $g_{1}\dots g_{8}$ | $8$ | $\mathbf 8$ | $0$ | $0$ | exact | the six off-diagonal cells of the $3\times3$ block and two of its diagonal cells |
 | $B'$ | $1$ | $\mathbf 1$ | $0$ | $0$ | exact | the $(t,t)$ corner |
-| $X^{r},X^{g},X^{b}$ | $3$ | $\mathbf 3$ | $+\tfrac23$ | $32v^{2}$ | $M_C$ | the $t$ column, below the corner |
-| $\bar X^{r},\bar X^{g},\bar X^{b}$ | $3$ | $\bar{\mathbf 3}$ | $-\tfrac23$ | $32v^{2}$ | $M_C$ | the $t$ row, right of the corner |
+| $X^{r},X^{g},X^{b}$ | $3$ | $\mathbf 3$ | $+\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ column, below the corner |
+| $\bar X^{r},\bar X^{g},\bar X^{b}$ | $3$ | $\bar{\mathbf 3}$ | $-\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ row, right of the corner |
 
 **The total, counted twice.** By particle the rows sum to $8+1+3+3=15$. **By fate** they sum to
 
@@ -238,7 +238,7 @@ so with the normalisation $\operatorname{tr}(X^{\dagger}Y)=2\delta$, **exactly h
 - $T^{L}_{a}$ and $T^{R}_{a}$ have the **same** mixed half, so $T^{L}_{a}-T^{R}_{a}$ is pure spatial and no band direction is owed to either of them;
 - the six composites therefore span only **three** of the six band directions. **A redundant basis reads the six twice; it adds nothing to the fifteen.**
 
-**The qualifier matters, and it is where the corpus changes register.** Inside $\mathfrak{su}(4)$ the composites are not new directions, and the algebra stays fifteen-dimensional. **At $M_C$ they are new fields all the same**, six redundant directions born with the copy index while the six leptoquarks acquire mass — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). So the count of massless vectors does not fall at the restructuring: six leave the kernel of $\operatorname{ad}(iD)$ and six arrive beside it.
+**The qualifier matters, and it is where the corpus changes register.** Inside $\mathfrak{su}(4)$ the composites are not new directions, and the algebra stays fifteen-dimensional. **At $M_{\mathrm{VR}}$ they are new fields all the same**, six redundant directions born with the copy index while the six leptoquarks acquire mass — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). So the count of massless vectors does not fall at the restructuring: six leave the kernel of $\operatorname{ad}(iD)$ and six arrive beside it.
 
 **What is left of the sentence, and it is the useful part.** Three of the six are the weak isospin the Standard Model keeps, and three belong to a factor the Standard Model does not keep, one direction of which is the raw material of hypercharge. **That sentence is about the four-factor phase, not about the fifteen**, and it is stated in [The Algebra of the Two Sectors](the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html).
 
@@ -295,7 +295,7 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 
 **Six of $Ξ$'s sixteen components are eaten by the sextet.** The condensate is $\langleΞ\rangle=v\operatorname{diag}(-3,1,1,1)$ in the Hermitian matrix, and the six leptoquarks that acquire $32v^{2}$ acquire it by eating the six components that point along their own planes. **The count is forced by the coset**: $15-9=6$, one real component per broken generator. **An eaten component has no name of its own: it is the third polarisation of the boson that ate it**, which is why the eaten six reappear on the connection grid and not in the scalar list.
 
-**The other ten components of $Ξ$ survive here.** One is the radial mode of the condensate, at $2\lambda v^{2}$; the other nine are the components orthogonal to the vacuum in the Hermitian matrix, and they are the ones the Higgs sector below $M_C$ is built from. **[The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census of that ledger.** **The corpus's one caveat stands and governs this article too**: the scalar content is the one place in the frame with no algebraic guidance at all.
+**The other ten components of $Ξ$ survive here.** One is the radial mode of the condensate, at $2\lambda v^{2}$; the other nine are the components orthogonal to the vacuum in the Hermitian matrix, and they are the ones the Higgs sector below $M_{\mathrm{VR}}$ is built from. **[The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census of that ledger.** **The corpus's one caveat stands and governs this article too**: the scalar content is the one place in the frame with no algebraic guidance at all.
 
 **The word to avoid is "the Higgs coupling".** This model leaves the connection coupling symbolic and predicts none of it, fixes no scalar multiplet, and has no coupling claim in this sector to patch. **A sentence such as "the minimal sector gives $m_d=m_e$" imports the Pati–Salam literature's condition into a model whose ledger refuses it.**
 
@@ -304,7 +304,7 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 | the collision | what it hides | the fix |
 | --- | --- | --- |
 | "the six" | the sextet's six cells against the six $\mathfrak{so}(4)$ arrays; not the same six | *the leptoquark sextet*, *the six planes of $\mathfrak{so}(4)$* |
-| "neutral" | the $B'$ direction against the three neutral directions below $M_C$ | *the $B'$ direction*, *the neutral sector* (below $M_C$ only) |
+| "neutral" | the $B'$ direction against the three neutral directions below $M_{\mathrm{VR}}$ | *the $B'$ direction*, *the neutral sector* (below $M_{\mathrm{VR}}$ only) |
 | the retired word, [Conceptual Conventions](conceptual-conventions.html) | the four labels, the lepton line, the three, and "triplet" | *the four*, *the fourth line*, *the three*, *triplet* |
 | "mass" | the quaternionic norm, the finite mass $m$, an eigenvalue, and a scale | name which of the four |
 | "$X$" | six particles in two charge classes | $X^{\alpha}$ and $\bar X^{\alpha}$ |
@@ -342,8 +342,8 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 | the gluons | $6$ off-diagonal $+\,2$ Cartan | $8$ |
 | the mass eigenvalue | $2\bigl(-3-1\bigr)^{2}$ | $32$ |
 | the massless count | $8+1$ | $9$ |
-| the sextet's mass above $M_C$ | no vacuum, unbroken symmetry | $0$ |
-| the massless count above $M_C$ | all fifteen | $15$ |
+| the sextet's mass above $M_{\mathrm{VR}}$ | no vacuum, unbroken symmetry | $0$ |
+| the massless count above $M_{\mathrm{VR}}$ | all fifteen | $15$ |
 | the heavy count | $3+3$ | $6$ |
 | the spectrum by particle | $8+1+3+3$ | $15$ |
 | the spectrum by fate | $9+6$ | $15$ |
@@ -355,12 +355,12 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 | the heavy count as the complement | $15-9$ | $6$ |
 | the six $\mathfrak{so}(4)$ arrays on the grid | each half mixed, half spatial | no cells |
 | the off-diagonal and diagonal split | $12+3$ | $15$, the same in both phases |
-| the branching below $M_C$ | $\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ | $8+3+3+1=15$ |
+| the branching below $M_{\mathrm{VR}}$ | $\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ | $8+3+3+1=15$ |
 | the octet's composition | six spatial planes $+$ two Cartan | $8$ |
 | the vector count across the restructuring | $15$ massless, then $9+6$ | $15$, unchanged |
 | the Cartan charge of a diagonal direction | $[H,H']=0$ | $0$ |
 
-**The neutral sector's checks are not here, because the neutral sector is not here.** The mixing of three neutral directions, its rank two and its null direction belong to [The Weak Sector Below $M_C$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html), which is a statement about the four-factor phase.
+**The neutral sector's checks are not here, because the neutral sector is not here.** The mixing of three neutral directions, its rank two and its null direction belong to [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html), which is a statement about the four-factor phase.
 
 ## Distinctions That Are Easy to Lose
 
@@ -370,7 +370,7 @@ A plane is not an array. Three geometric pairs carry six arrays; the sextet is t
 
 A name is not a direction. The six $\mathfrak{so}(4)$ arrays are names on a rotated basis of a six-dimensional subspace, and they have no cells.
 
-A name is not a charge. *Gluon* names a boson of the $\mathrm{SU}(3)$ factor, and that factor is made local only below $M_C$; above it the same eight are directions of $\mathfrak{su}(4)$, named by the lines they move. **The label $r\bar g$ on a cell is an index statement in both phases and a triplet–antitriplet statement in one.**
+A name is not a charge. *Gluon* names a boson of the $\mathrm{SU}(3)$ factor, and that factor is made local only below $M_{\mathrm{VR}}$; above it the same eight are directions of $\mathfrak{su}(4)$, named by the lines they move. **The label $r\bar g$ on a cell is an index statement in both phases and a triplet–antitriplet statement in one.**
 
 Massless is not unbroken forever. The nine are massless in this model; **$B'$ acquires a mass downstream, and the gluons never do.**
 
@@ -382,9 +382,9 @@ Fifteen, and not twenty-one at this scale. **The four particles $W^{\pm}$, $Z$ a
 
 **The corner is forced and that is charge quantisation.** $B-L=\tfrac13\operatorname{diag}(-3,1,1,1)$, with $-3$ equal to minus the trace over the triplet index, and the vanishing trace is the same statement.
 
-**The spectrum is nine and six below $M_C$, and fifteen and zero above it.** Eight gluons and $B'$ massless, six leptoquarks at $32v^{2}$, once the condensate exists. **Before it, the count is fifteen massless and not nine**, the six leptoquarks included, and **two zeros with one reason**: the symmetric phase has fifteen massless fields and the restructuring gives mass to exactly six.
+**The spectrum is nine and six below $M_{\mathrm{VR}}$, and fifteen and zero above it.** Eight gluons and $B'$ massless, six leptoquarks at $32v^{2}$, once the condensate exists. **Before it, the count is fifteen massless and not nine**, the six leptoquarks included, and **two zeros with one reason**: the symmetric phase has fifteen massless fields and the restructuring gives mass to exactly six.
 
-**And the names belong to the second phase.** *Gluon* names a boson of an unbroken $\mathrm{SU}(3)$ factor, which exists only below $M_C$; above it the eight are the six spatial–spatial off-diagonals and the two spatial diagonals, named by what they connect and not by a group. **The octet is $6+2$, nothing is created at the restructuring, and the one thing that changes for the two diagonals is which group they belong to.**
+**And the names belong to the second phase.** *Gluon* names a boson of an unbroken $\mathrm{SU}(3)$ factor, which exists only below $M_{\mathrm{VR}}$; above it the eight are the six spatial–spatial off-diagonals and the two spatial diagonals, named by what they connect and not by a group. **The octet is $6+2$, nothing is created at the restructuring, and the one thing that changes for the two diagonals is which group they belong to.**
 
 **The photon, the $Z$, the $W$'s and the $Z_R$ are absent, and their absence is the frame.** They need two weak factors, three neutral directions, a second vacuum and a mixing angle — **all of them born at the restructuring, none of them a cell of this grid.**
 
@@ -402,7 +402,7 @@ Fifteen, and not twenty-one at this scale. **The four particles $W^{\pm}$, $Z$ a
 | $T^{c}_{3}$, $T^{c}_{8}$ | the two $\mathfrak{su}(3)$ Cartans |
 | $\mathfrak m$ | the sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ |
 | $Ξ$ | the fourth-line scalar, $16$ real components |
-| $32v^{2}$ | the sextet's mass eigenvalue below $M_C$; above $M_C$ the sextet's mass is $0$ |
+| $32v^{2}$ | the sextet's mass eigenvalue below $M_{\mathrm{VR}}$; above $M_{\mathrm{VR}}$ the sextet's mass is $0$ |
 
 ## Further Reading
 
@@ -410,5 +410,5 @@ Fifteen, and not twenty-one at this scale. **The four particles $W^{\pm}$, $Z$ a
 - [The Counts of the Fifteen](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html). The vocabulary: cell, pair, array, direction.
 - [Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html). Every generator printed.
 - [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). Where $32v^{2}$ on six planes comes from.
-- [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six, their bound, and why they are heavy rather than gone.
+- [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six, their bound, and why they are heavy rather than gone.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). Where the four absent particles come from.

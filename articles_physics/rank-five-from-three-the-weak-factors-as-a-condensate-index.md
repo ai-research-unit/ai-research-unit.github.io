@@ -34,7 +34,7 @@ $$
 
 **What this article is not.** It is not a derivation of the weak force from $\mathrm{SU}(4)$. **It is a proof that the weak force cannot come from inside $\mathrm{SU}(4)$, together with a construction in which it comes from the outside at the restructuring.** The difference between those two sentences is the whole content of the migration.
 
-**Where the rest is.** The breaking that this article interprets is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The sextet whose closures are proved here is [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) and [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The grammar of *survives*, *breaks* and *arrives* is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The scales are [The Matching at $M_C$](matching-at-m-c.html). The internal working note with the full arithmetic is [Rank Five From Three](../articles_internal/structures/structure-weak-force-as-side-effect.html).
+**Where the rest is.** The breaking that this article interprets is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The sextet whose closures are proved here is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) and [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The grammar of *survives*, *breaks* and *arrives* is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The scales are [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The internal working note with the full arithmetic is [Rank Five From Three](../articles_internal/structures/structure-weak-force-as-side-effect.html).
 
 ## What a Restructuring Must Deliver
 
@@ -88,7 +88,7 @@ $$
 
 **And the two rows cannot both be exact.** Their Lie bracket generates all fifteen generators of $\mathfrak{su}(4)$, which is simple, so a vacuum annihilated by both would break nothing. **The model must choose, and the corpus chooses the first row — that is what the restructuring is.**
 
-**The endpoint is the group at $M_C$, and it is the same group below.** The vacuum that produces the two factors is the lepton line $\operatorname{diag}(-3,1,1,1)$, and it is exact at the restructuring. **The rank is three above and three below**, and the effective theory below is the same group with the sextet removed.
+**The endpoint is the group at $M_{\mathrm{VR}}$, and it is the same group below.** The vacuum that produces the two factors is the lepton line $\operatorname{diag}(-3,1,1,1)$, and it is exact at the restructuring. **The rank is three above and three below**, and the effective theory below is the same group with the sextet removed.
 
 ## The Lemma: A Subalgebra Never Outranks Its Algebra
 
@@ -193,7 +193,7 @@ $$
 | object | needed? | why not |
 | --- | --- | --- |
 | a new symmetry group | **no** | the endpoint is $\mathrm{SU}(3)\times\mathrm{U}(1)\times\mathrm{SU}(2)\times\mathrm{SU}(2)$ |
-| a new scale $\Lambda$ | **no** | the scales are $M_C$ and $v$, both of them the corpus's |
+| a new scale $\Lambda$ | **no** | the scales are $M_{\mathrm{VR}}$ and $v$, both of them the corpus's |
 | a new confining dynamics | **no** | no bound state is built |
 | a matching rule for $W^{3}_L,W^{3}_R$ | **no** | they are the Cartans of factors that exist from the restructuring on |
 | a new vacuum | **no** | $iD=\operatorname{diag}(-3i,i,i,i)$ is the corpus's |
@@ -215,12 +215,12 @@ $$
 **with $v_C$ the condensate that drives the restructuring and $v$ the electroweak value.** The chain therefore reads
 
 $$
-M_C\ >\ v .
+M_{\mathrm{VR}}\ >\ v .
 $$
 
 | scale | what happens | who gets mass |
 | --- | --- | --- |
-| $M_C\gtrsim250\ \mathrm{TeV}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
+| $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
 | $v=246\ \mathrm{GeV}$ | electroweak breaking | $W$, $Z$ |
 
 **The arrival brings in the group and the first vacuum kills the right half of it.** No object is built from parts a thousand times heavier than itself, and the left half waits for its own vacuum.
@@ -234,7 +234,7 @@ $$
 **Both theorems that close it are proved in [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)**, with the mass table and the six bracket identities beside them, and repeating the proofs here would be repeating them for the third time in the corpus. In one line each:
 
 - **Charge.** Every sextet member has $Q=\pm\tfrac23$, so two of them bind to $Q\in\{0,\pm\tfrac43\}$ and never to $\pm1$; the $\mathrm{SU}(4)$ singlet is neutral identically. **Six neutral vectors and no charged one, against the observed four charged and two neutral.**
-- **Size.** A bound state weighs at least its confinement scale, and here that scale is $M_C\gtrsim250$ TeV, so an $80$ GeV composite is out by more than three orders of magnitude.
+- **Size.** A bound state weighs at least its confinement scale, and here that scale is $M_{\mathrm{VR}}\gtrsim250$ TeV, so an $80$ GeV composite is out by more than three orders of magnitude.
 
 **Two theorems and not one, because they are independent.** A repair of the charge problem leaves the mass problem, and the other way round. **A route closed twice is closed in a way that a better calculation cannot reopen**, which is what makes this a closure rather than an objection — and the point that matters *here* is only that the route is closed before the arrival is spent on it.
 
@@ -263,8 +263,8 @@ $$
 | their joint closure | brackets generate all fifteen | simple, so both cannot be exact |
 | the sextet's charges | $Q=\pm\frac23$ | sums give $\{0,\pm\frac43\}$, never $\pm1$ |
 | the singlet channel | $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$ | neutral identically |
-| the confinement scale | $M_C\gtrsim250$ TeV | $\gg80$ GeV |
-| the mass ledger | $m_W\sim gv$, $v=246$ GeV | from $v$, not from $M_C$ |
+| the confinement scale | $M_{\mathrm{VR}}\gtrsim250$ TeV | $\gg80$ GeV |
+| the mass ledger | $m_W\sim gv$, $v=246$ GeV | from $v$, not from $M_{\mathrm{VR}}$ |
 
 ## Distinctions That Are Easy to Lose
 
@@ -276,7 +276,7 @@ The index is not the debris. The weak force is born from a representation the co
 
 Postulating an index is not postulating a sector. The corpus already declares its scalar content underivable; the construction spends that same debt and no other (*The Price*).
 
-The weak masses are not all at $M_C$. The right half is at $M_C$ and the left at $v$; the corpus already says so, and the construction only has to not contradict it (*The Mass Ledger*).
+The weak masses are not all at $M_{\mathrm{VR}}$. The right half is at $M_{\mathrm{VR}}$ and the left at $v$; the corpus already says so, and the construction only has to not contradict it (*The Mass Ledger*).
 
 Two theorems are not one theorem twice. Charge closes the composite by quantum numbers, the confinement scale closes it by size; both are proved in *The Charge Theorem*, and this article only spends the conclusion (*The Other Route*).
 
@@ -290,7 +290,7 @@ Two theorems are not one theorem twice. Charge closes the composite by quantum n
 
 **The sextet cannot do it, twice over.** Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the singlet is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $250$ TeV. Both proofs are [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)'s. **Neither closure can be repaired by dynamics.**
 
-**The price is one postulate, paid in a currency the corpus already spends**, and the mass ledger stays the corpus's: $M_C>v$, with the sextet at $M_C$ and $W$ at $v$.
+**The price is one postulate, paid in a currency the corpus already spends**, and the mass ledger stays the corpus's: $M_{\mathrm{VR}}>v$, with the sextet at $M_{\mathrm{VR}}$ and $W$ at $v$.
 
 ## Summary of Notation
 
@@ -300,15 +300,15 @@ Two theorems are not one theorem twice. Charge closes the composite by quantum n
 | $\mathfrak m$ | the leptoquark sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\frac23$ |
 | $iD$ | the condensate $\operatorname{diag}(-3,1,1,1)$; $\operatorname{ad}(iD)$ has spectrum $0^{9},(\pm4i)^{3}$ |
 | $Ξ$ | the restructuring's scalar, $(\mathbf{15}\oplus\mathbf1)$, $16$ real components |
-| $M_C$ | the first breaking scale, $\gtrsim250$ TeV from $K_L\to\mu e$ |
+| $M_{\mathrm{VR}}$ | the first breaking scale, $\gtrsim250$ TeV from $K_L\to\mu e$ |
 | $v_C,v$ | the restructuring and electroweak vacuum values, $v=246$ GeV |
-| $\Lambda_{\text{confine}}$ | the scale a bound state weighs at least, $=M_C$ here |
+| $\Lambda_{\text{confine}}$ | the scale a bound state weighs at least, $=M_{\mathrm{VR}}$ here |
 
 ## Further Reading
 
 - [The Restructuring of the Primordial Force: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The theorem half of the restructuring.
-- [Six Leptoquarks Above $M_C$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six states, their mass, and the bound that fixes $M_C$.
+- [Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The six states, their mass, and the bound that fixes $M_{\mathrm{VR}}$.
 - [The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The identities, the mass table, and the two closures in full.
 - [The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The grammar this article uses.
-- [The Matching at $M_C$](matching-at-m-c.html). The scale ledger and the interface with the left–right corpus.
+- [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The scale ledger and the interface with the left–right corpus.
 - [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The multiplet, and the sentence about the corpus having no algebraic guidance for it.

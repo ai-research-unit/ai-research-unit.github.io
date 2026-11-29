@@ -66,7 +66,7 @@ $$
 
 **The interval between the two is the domain in which the method is useful.** When the interval is empty — when the label needed for accuracy retains more coefficients than can be measured — the application has no valid member at that location, and the remedy is not a better calculation. It is a different member, or a different grading, or a different method. [The limits of the expansion](the-limits-of-the-expansion-gauge-fixing-asymptotic-series-and-strong-coupling.html) names the third response.
 
-**The corpus states the same squeeze in its own terms at the vacuum restructuring.** [Matching at $M_C$](matching-at-m-c.html) fixes four quantities at one label; the count of conditions there is the "from above" constraint, and the requirement that the matching reproduce the low-energy numbers is the "from below" constraint.
+**The corpus states the same squeeze in its own terms at the vacuum restructuring.** [Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) fixes four quantities at one label; the count of conditions there is the "from above" constraint, and the requirement that the matching reproduce the low-energy numbers is the "from below" constraint.
 
 ## The Two Constructions of a Member
 
@@ -123,4 +123,4 @@ $$
 - [Renormalisation as an Operation: The Arbitrary Scale](renormalisation-as-an-operation-the-arbitrary-scale.html), the translation of coefficients between labels.
 - [Power Counting on a Frame](power-counting-on-a-frame.html), the degrees that make the sort computable.
 - [Ostrogradsky, or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html), the corpus's rungs as truncations.
-- [Matching at $M_C$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It](matching-at-m-c.html), the two-sided squeeze worked at the corpus's own threshold.
+- [Matching at $M_{\mathrm{VR}}$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It](matching-at-m-c.html), the two-sided squeeze worked at the corpus's own threshold.

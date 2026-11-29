@@ -1,4 +1,4 @@
-# __The Weak Sector Below $M_C$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level__
+# __The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level__
 
 ## Introduction
 
@@ -16,7 +16,7 @@ break that, and the bidoublet that would supply one is computed in §*The Bidoub
 **What this article is, and what it is not.** It is the weak half of [Classification of the
 Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), cut out so that the grid article stays
 about the grid. **It is not part of the model's connection content.** The model fixing conditions fifteen directions, all of them $\mathfrak{su}(4)$ (*The Mass Matrix of
-the Fifteen Connections*); six of the seven fields here arrive at $M_C$ with the doublet index of the condensate (*Rank Five From Three*) and are counted
+the Fifteen Connections*); six of the seven fields here arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate (*Rank Five From Three*) and are counted
 from there down.
 
 ## What Arrives, and Why It Is Not in the Group
@@ -107,7 +107,7 @@ $$
 At equal couplings, with $g_Y^2=\tfrac35g^2$ from the matching relation, the predicted value is $\tfrac14(g_L^2+g_Y^2)v^2=\tfrac25g^2v^2$, and the light
 eigenvalue of $\mathcal M^2$ is $0.4\,g^2v^2$. The two are the same number, and that is the check: the normalisations entering $a_1$ and $a_2$ reproduce
 the Standard Model's relation $M_Z^2=\tfrac14(g_L^2+g_Y^2)v^2$ and not merely its group. The agreement is the leading term in $v/v_C$ — the eigenvalue is
-$0.3986\,g^2v^2$ at $v/v_C=10^{-1}$ — which is the sense in which the Standard Model is recovered below $M_C$, at tree level.
+$0.3986\,g^2v^2$ at $v/v_C=10^{-1}$ — which is the sense in which the Standard Model is recovered below $M_{\mathrm{VR}}$, at tree level.
 
 **The heavy neutral.** Its coefficient is $\tfrac58$.
 
@@ -117,7 +117,7 @@ $$
 
 The heavy eigenvalue at $v\to0$ is $0.625\,g^2v_C^2=\tfrac58g^2v_C^2$, and the $\tfrac58$ is nothing but $|a_1|^2=\tfrac14+\tfrac38$: one quarter from
 $T_{3R}$ and three eighths from the $B-L$ normalisation. At $v=0$ the matrix is rank one, so the other two eigenvalues vanish there: the $Z_R$ mass is
-entirely $M_C$'s, and the light neutral's comes entirely from $v$. The $Z_R$ is therefore heavier than the $W_R$ by the ratio of the two coefficients,
+entirely $M_{\mathrm{VR}}$'s, and the light neutral's comes entirely from $v$. The $Z_R$ is therefore heavier than the $W_R$ by the ratio of the two coefficients,
 $\sqrt{(5/8)/(1/4)}=\sqrt{5/2}\simeq1.58$ at equal couplings; with the couplings split the squared ratio is $1+\tfrac32(g_4/g_R)^2$, which carries
 $g_4/g_R$ and is the coupling article's business.
 
@@ -247,7 +247,7 @@ breaks the strong group directly; then the spatial block is no longer zero and t
 
 **It does not fix a coupling.** $g_L$, $g_R$ and $g_Y$ are symbolic, and so is the matching that produces $g_Y$.
 
-**It does not compute the masses beyond tree level.** Threshold corrections at $M_C$ are the effective-potential article's.
+**It does not compute the masses beyond tree level.** Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
 
 **It does not derive the weak factors.** That they arrive with the doublet index rather than emerge from the breaking is [Rank Five From
 Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s one postulate, and this article uses it.
@@ -297,7 +297,7 @@ mixing is $\pi/4$ at equal couplings, and its $\rho=1-\sin2\beta$ is $0.8013$ at
 content the model does not have.**
 
 **Seven vectors below the restructuring under five names, six of them arriving.** The fifteen are nine massless and six at $32v_C^{2}$; the weak sector is
-what the doublet index supplies plus $B'$, counted from $M_C$ down.
+what the doublet index supplies plus $B'$, counted from $M_{\mathrm{VR}}$ down.
 
 ## Summary of Notation
 

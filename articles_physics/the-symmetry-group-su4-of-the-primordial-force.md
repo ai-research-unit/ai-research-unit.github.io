@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The category *Biquaternion Universe Primordial Force* is the top rung of the series: one compact group, fifteen generators, one coupling, and the quartet of four lines above the restructuring scale $M_C$. The question this article answers is the one the block raises in its first sentence: **which group does the category carry?**
+The category *Biquaternion Universe Primordial Force* is the top rung of the series: one compact group, fifteen generators, one coupling, and the quartet of four lines above the restructuring scale $M_{\mathrm{VR}}$. The question this article answers is the one the block raises in its first sentence: **which group does the category carry?**
 
 $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(4),\qquad \dim\mathfrak{su}(4)=15,\qquad \operatorname{rank}=3\ }
@@ -53,9 +53,11 @@ with $g_4$ the single coupling. The *count* of the category is $\dim\mathfrak{g}
 
 **The one thing the algebra cannot say.** Which of the four lines is the lepton. That is the whole of the declaration, and it is stated as a declaration because no theorem in the algebra fixes it. It adds no block to the fifteen and moves no eigenvalue; it is the one piece of the model that is a choice, and naming it as a choice is what keeps the rest a derivation.
 
-**Proposition (the unbroken phase, and the split below it).** Above $M_C$ all fifteen directions are massless and the group is $\mathrm{SU}(4)$ acting on the quartet. Below the restructuring the frame is fixed and the fifteen separate.
+**The domain, stated before the proposition.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*. **The group written in this article exists above VR only**: below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this article's fifteen generators are not the gauge algebra any more. **There is no energy at which both hold.**
 
-*Proof.* Above $M_C$ the vacuum is symmetric, so no direction of the adjoint is distinguished and the mass operator is proportional to the identity on the fifteen; hence every direction is massless. Once the frame $D$ is fixed by the vacuum, the adjoint decomposes and the diagonal frame's differences become the Cartan of the surviving octet while the sum becomes the abelian direction $B-L$; the six directions that move the distinguished line acquire mass. The count is then nine massless and six heavy. Verified by the decomposition of the adjoint under the surviving subgroup and by the spectrum of $\operatorname{ad}(iD)$.
+**Proposition (the unbroken phase, and the split below it).** Above $M_{\mathrm{VR}}$ all fifteen directions are massless and the group is $\mathrm{SU}(4)$ acting on the quartet. Below the restructuring the frame is fixed and the fifteen separate.
+
+*Proof.* Above $M_{\mathrm{VR}}$ the vacuum is symmetric, so no direction of the adjoint is distinguished and the mass operator is proportional to the identity on the fifteen; hence every direction is massless. **The second half of the proposition is not a statement of this article.** Once a frame $D$ is fixed by a condensate, the adjoint decomposes, the diagonal frame's differences become the Cartan of the surviving octet while the sum becomes the abelian direction $B-L$, and the six directions that move the distinguished line acquire mass — **the count is then nine massless and six heavy, and that computation belongs to *Biquaternion Universe Vacuum Restructuring (VR)***, where it is verified by the decomposition of the adjoint under the surviving subgroup and by the spectrum of $\operatorname{ad}(iD)$. **Above VR there is no $D$, no decomposition and no split: fifteen and fifteen.**
 
 ## The Rung Below, and the Rank Obstruction
 
@@ -75,7 +77,7 @@ $$
 
 ## What the Category Does Not Supply
 
-**Supplied.** The group and its count, the adjoint and its decomposition, the single coupling $g_4$, the unbroken phase above $M_C$, the descent to the strong rung as a stabiliser, and the rank obstruction that places the weak factors outside the fifteen.
+**Supplied.** The group and its count, the adjoint and its decomposition, the single coupling $g_4$, the unbroken phase above $M_{\mathrm{VR}}$, the descent to the strong rung as a stabiliser, and the rank obstruction that places the weak factors outside the fifteen.
 
 **Not supplied.** Four boundaries, stated as boundaries.
 
@@ -92,7 +94,7 @@ $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(4),\quad \dim=15=12+3,\quad \operatorname{rank}=3,\quad \text{one coupling } g_4\ }
 $$
 
-The fifteen are twelve line-mixing directions and three traceless diagonals, which is four diagonal cells minus the trace; one group, one grid, one copy. The group acts on a formal copy of the four-line carrier and not inside the algebra, so its generators are endomorphisms of $\mathbb{B}$ and the algebra is not entered. Above $M_C$ all fifteen are massless; below it the frame splits them nine and six. The rung below is the stabiliser of a line, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, and the descent removes the seven directions that move it. The rank cannot rise from three, so the weak factors of the rung below arrive as an index and not as debris — the obstruction that makes the ladder a ladder and not a tree.
+The fifteen are twelve line-mixing directions and three traceless diagonals, which is four diagonal cells minus the trace; one group, one grid, one copy. The group acts on a formal copy of the four-line carrier and not inside the algebra, so its generators are endomorphisms of $\mathbb{B}$ and the algebra is not entered. Above $M_{\mathrm{VR}}$ all fifteen are massless; below it the frame splits them nine and six. The rung below is the stabiliser of a line, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, and the descent removes the seven directions that move it. The rank cannot rise from three, so the weak factors of the rung below arrive as an index and not as debris — the obstruction that makes the ladder a ladder and not a tree.
 
 ## Summary of Notation
 
@@ -103,7 +105,7 @@ The fifteen are twelve line-mixing directions and three traceless diagonals, whi
 | $g_4$ | The single coupling of the category |
 | $(t,x,y,z)$ | The four lines of the carrier; coordinates on the table, not charges |
 | $16=1+15$ | Sixteen cells, one trace, fifteen generators |
-| $M_C$ | The restructuring scale; above it the phase is unbroken |
+| $M_{\mathrm{VR}}$ | The restructuring scale; above it the phase is unbroken |
 | $\operatorname{ad}(iD)$ | The adjoint action of the vacuum frame; its kernel is the surviving algebra |
 | $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$ | The rung below, as a stabiliser of a line |
 | $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$ | What the kernel supplies; the ninth direction is the frame-diagonal sum |

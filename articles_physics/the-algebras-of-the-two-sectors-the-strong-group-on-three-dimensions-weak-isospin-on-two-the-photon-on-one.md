@@ -47,7 +47,7 @@ $$
 | electroweak, hypercharge | $\mathfrak u(1)_Y$ | $1$ | the whole generation | derived: $T_{3R}+\tfrac12(B-L)$ |
 | electromagnetic | $\mathfrak u(1)_{\mathrm{em}}$ | $1$ | one dimension per charge | derived: $T_{3L}+Y$ |
 
-**The reading of the table.** The strong sector is $\mathfrak{su}(3)\oplus\mathfrak u(1)_{B-L}$ at $M_C$ and $\mathfrak{su}(3)$ alone at the bottom, because $B-L$ is absorbed into hypercharge by the same restructuring that broke it. The electroweak sector is $\mathfrak{su}(2)_L\oplus\mathfrak{su}(2)_R\oplus\mathfrak u(1)_{B-L}$ at $M_C$ and $\mathfrak{su}(2)_L\oplus\mathfrak u(1)_Y$ at the bottom. The electromagnetic sector is one $\mathfrak u(1)$.
+**The reading of the table.** The strong sector is $\mathfrak{su}(3)\oplus\mathfrak u(1)_{B-L}$ at $M_{\mathrm{VR}}$ and $\mathfrak{su}(3)$ alone at the bottom, because $B-L$ is absorbed into hypercharge by the same restructuring that broke it. The electroweak sector is $\mathfrak{su}(2)_L\oplus\mathfrak{su}(2)_R\oplus\mathfrak u(1)_{B-L}$ at $M_{\mathrm{VR}}$ and $\mathfrak{su}(2)_L\oplus\mathfrak u(1)_Y$ at the bottom. The electromagnetic sector is one $\mathfrak u(1)$.
 
 ## The Strong Group: $\mathfrak{su}(3)$ on Three Dimensions
 
@@ -104,7 +104,7 @@ so $\mathfrak u(1)_Y$ is a one-dimensional subspace of $\mathfrak{su}(2)_R\oplus
 | $W^{1}_L,W^{2}_L,W^{3}_L$ | $3$ | $\mathrm{SU}(2)_L$, as a factor |
 | $Y$ | $1$ | one direction of $\mathrm{SU}(2)_R$ and one of $\mathrm{SU}(4)$, mixed |
 
-The surplus is not an error in the count. The two neutral raw directions span a plane; $Y$ is one direction in it; **the orthogonal direction is a physical state, the $Z_R$, which becomes massive at $M_C$.** The step $5\to4$ is therefore the step in which one connection acquires a mass, and it happens entirely inside that plane.
+The surplus is not an error in the count. The two neutral raw directions span a plane; $Y$ is one direction in it; **the orthogonal direction is a physical state, the $Z_R$, which becomes massive at $M_{\mathrm{VR}}$.** The step $5\to4$ is therefore the step in which one connection acquires a mass, and it happens entirely inside that plane.
 
 **And the vacuum is a vector, not a line.** $T_{3R}$ gives $+\tfrac12$ on $v_C e_\uparrow$ and $B-L$ gives $-1$, so neither annihilates it; the kernel is the single combination $Y$. **The line count and the generator count disagree and both are right**: a doublet has one line up to phase, so the line stabiliser is $\mathrm{U}(1)_R$ and the step reads $3\to1$; the generator that survives is one of the four directions of $\mathfrak{su}(2)_R\oplus\mathfrak u(1)_{B-L}$, so the step reads $4\to1$. A stabiliser of a vector is smaller than the stabiliser of its line, and a scalar vacuum is a vector.
 
@@ -116,7 +116,7 @@ $$
 
 It is the unique direction annihilated by both vacuum lines, which is why it survives: the two conditions $QΞ_0=0$ and $QH_0=0$ leave exactly one dimension among the five Cartan directions of $B-L$, $T_{3L}$ and $T_{3R}$.
 
-**4.4 The rank budget, read as an algebra statement.** $3\to5\to4\to3$: the Cartan rank of the residual algebra, computed as the dimension of the maximal torus that survives. **The first step adds two directions**, because the two weak $\mathrm{SU}(2)$ factors arrive with the doublet index at $M_C$ and bring their Cartans with them, while the sextet that leaves is off-diagonal and removes no torus direction. **The second removal is in the same vacuum as the first**: the right factor is broken by the doublet index of the same field, so the rank is five at $M_C$ and four immediately below it. The third removes $T_{3L}$ and $Y$ and keeps their sum, at $v$.
+**4.4 The rank budget, read as an algebra statement.** $3\to5\to4\to3$: the Cartan rank of the residual algebra, computed as the dimension of the maximal torus that survives. **The first step adds two directions**, because the two weak $\mathrm{SU}(2)$ factors arrive with the doublet index at $M_{\mathrm{VR}}$ and bring their Cartans with them, while the sextet that leaves is off-diagonal and removes no torus direction. **The second removal is in the same vacuum as the first**: the right factor is broken by the doublet index of the same field, so the rank is five at $M_{\mathrm{VR}}$ and four immediately below it. The third removes $T_{3L}$ and $Y$ and keeps their sum, at $v$.
 
 ## The Photon on One Dimension
 
@@ -134,11 +134,11 @@ It is the unique direction annihilated by both vacuum lines, which is why it sur
 
 **6.1 The first loss: triplet–lepton mixing.** The six leptoquark directions of $\mathfrak{su}(4)/\left(\mathfrak{su}(3)\oplus\mathfrak u(1)\right)$ are the endomorphisms that map the lepton line to the triplet and back. They carry a triplet index, they carry $B-L=\pm\tfrac43$, and no residual algebra contains them. Their module structure under the residual group is a non-singlet pair, which is why they can be integrated out covariantly rather than dropped: they form a module, not a set.
 
-**6.2 The second loss: the right-handed charged pair.** $\mathfrak{su}(2)_R/\mathfrak u(1)_R$ is two-dimensional and carries $T_{3R}=\pm1$ in the adjoint. Below $M_C$ there is no operator that rotates the members of a right doublet into each other, so no mass term can be forbidden by that symmetry, and the observed splitting of the members is allowed.
+**6.2 The second loss: the right-handed charged pair.** $\mathfrak{su}(2)_R/\mathfrak u(1)_R$ is two-dimensional and carries $T_{3R}=\pm1$ in the adjoint. Below $M_{\mathrm{VR}}$ there is no operator that rotates the members of a right doublet into each other, so no mass term can be forbidden by that symmetry, and the observed splitting of the members is allowed.
 
 **6.3 The third loss: the left-handed charged pair and the neutral mixing.** $\left(\mathfrak{su}(2)_L\oplus\mathfrak u(1)_Y\right)/\mathfrak u(1)_{\mathrm{em}}$ is four-dimensional: the two $W^{\pm}$ and the two directions that become $Z$ and the photon. The one that survives is the combination annihilating both vevs.
 
-**6.4 What is not lost.** $\mathfrak{su}(3)$ and $\mathfrak u(1)_{\mathrm{em}}$ are subalgebras at every stage, and $B-L$ is a factor at $M_C$ — absorbed into hypercharge by the same vacuum, so it survives no interval of its own. The corpus's claim that the strong group is a stabiliser at every scale is exactly the statement that $\mathfrak{su}(3)\subset\mathfrak h_i$ for all three $\mathfrak h_i$.
+**6.4 What is not lost.** $\mathfrak{su}(3)$ and $\mathfrak u(1)_{\mathrm{em}}$ are subalgebras at every stage, and $B-L$ is a factor at $M_{\mathrm{VR}}$ — absorbed into hypercharge by the same vacuum, so it survives no interval of its own. The corpus's claim that the strong group is a stabiliser at every scale is exactly the statement that $\mathfrak{su}(3)\subset\mathfrak h_i$ for all three $\mathfrak h_i$.
 
 ## The Checks
 
@@ -161,7 +161,7 @@ It is the unique direction annihilated by both vacuum lines, which is why it sur
 
 **7.2 Posited and derived.** The strong algebra is posited, the weak factors are read off the rotors, hypercharge and charge are derived from the two. Mixing these three provenances is the commonest error in reading the model, and the corpus's own summary of it is [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html).
 
-**7.3 $\mathfrak u(1)$ as a factor and $\mathfrak u(1)$ as a direction.** $B-L$ is a factor at $M_C$, where it is formed; below $M_C$ it is a global charge. $Y$ and $Q$ are never factors: they are directions in a product. A coupling can be assigned to a factor; a direction's coupling is a combination of the factors'.
+**7.3 $\mathfrak u(1)$ as a factor and $\mathfrak u(1)$ as a direction.** $B-L$ is a factor at $M_{\mathrm{VR}}$, where it is formed; below $M_{\mathrm{VR}}$ it is a global charge. $Y$ and $Q$ are never factors: they are directions in a product. A coupling can be assigned to a factor; a direction's coupling is a combination of the factors'.
 
 ## Summary
 

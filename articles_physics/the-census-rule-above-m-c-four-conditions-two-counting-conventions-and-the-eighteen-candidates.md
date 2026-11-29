@@ -1,4 +1,4 @@
-# __The Census Rule Above $M_C$: Four Conditions, Two Counting Conventions and the Eighteen Candidates__
+# __The Census Rule Above $M_{\mathrm{VR}}$: Four Conditions, Two Counting Conventions and the Eighteen Candidates__
 
 ## Introduction
 
@@ -23,7 +23,7 @@ $$
 | dimension $\le4$ | higher-dimension operators | $F^{3}$, the Pauli term |
 | **not a total derivative** | surface terms | $\theta_4$ |
 
-**The fourth condition is the one that does work here.** The first three are shared with every effective field theory; **the fourth is what makes the census a list of operators rather than a list of integrands**, and it is applied identically above and below $M_C$.
+**The fourth condition is the one that does work here.** The first three are shared with every effective field theory; **the fourth is what makes the census a list of operators rather than a list of integrands**, and it is applied identically above and below $M_{\mathrm{VR}}$.
 
 **Dimension four or below, and the bound is a counting fact.** A derivative has dimension one, a vector field one, a scalar one, a fermion $\tfrac32$. **With $d\le4$ the field count is bounded**, and [the closure article](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html) shows the candidate set to be finite.
 
@@ -71,7 +71,7 @@ $$
 
 **It is a Lorentz scalar, it is invariant, and it is dimension four.** It is also **a total derivative, so it integrates to a surface term**, and a surface term is a boundary condition and not a coupling.
 
-**The broken phase does exactly the same thing with $\theta_{\mathrm{QCD}}$.** There, the parameter is "present as a parameter and absent as a row"; **$\theta_4$ is that object above $M_C$**, and the phrase transfers unchanged.
+**The broken phase does exactly the same thing with $\theta_{\mathrm{QCD}}$.** There, the parameter is "present as a parameter and absent as a row"; **$\theta_4$ is that object above $M_{\mathrm{VR}}$**, and the phrase transfers unchanged.
 
 **So the parameter stays and the row goes, and the two statements are consistent.** A reader who asks "where did $\theta_4$ go" is answered by [the coefficients article](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html): **it is one of the parameters and none of the rows.**
 
@@ -79,7 +79,7 @@ $$
 
 **A temptation, and why it is refused.** One could add a fifth condition — "not a topological term" — or subtract the fourth — "total derivatives allowed". **Both would produce a different census, and neither would be this one.**
 
-**The rule is stated once and applied twice.** Above $M_C$ and below it, **the same four conditions run on different content**, and the difference in the answer comes from the content and not from the rule. **That is what makes the two censuses comparable**, and a rule that changed with the phase would make them incomparable.
+**The rule is stated once and applied twice.** Above $M_{\mathrm{VR}}$ and below it, **the same four conditions run on different content**, and the difference in the answer comes from the content and not from the rule. **That is what makes the two censuses comparable**, and a rule that changed with the phase would make them incomparable.
 
 **The rule's provenance is the broken phase's, and the article says so rather than deriving it again.** A derivation would be a derivation of the census rule as such, **and that article already exists**; this one applies it.
 
@@ -91,7 +91,7 @@ $$
 4. The removal. $\theta_4$ is a total derivative and the fourth condition excludes it.
 5. The one removal. $19-1=18$.
 6. The potential. $1,2,3,5$ for degrees $1,2,3,4$, so $11$.
-7. The parallel. $\theta_4$ above $M_C$ is $\theta_{\mathrm{QCD}}$ below it.
+7. The parallel. $\theta_4$ above $M_{\mathrm{VR}}$ is $\theta_{\mathrm{QCD}}$ below it.
 
 ## Summary
 
@@ -113,8 +113,8 @@ $$
 
 ## Further Reading
 
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The full ladder from nineteen to eleven.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The full ladder from nineteen to eleven.
 - [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html). The broken phase's statement of the same rule.
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html). Why the candidate set is finite.
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). $\theta_4$ as a parameter with no row.
-- [The Canonical Basis Above $M_C$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). Why the second kinetic term is admissible and still removed.
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). $\theta_4$ as a parameter with no row.
+- [The Canonical Basis Above $M_{\mathrm{VR}}$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). Why the second kinetic term is admissible and still removed.

@@ -105,9 +105,9 @@ $$
 
 **The factor $2$ is the commutator's two orderings and the $i$ is the one in the covariant derivative.** The derivative of the kinetic term with respect to $A_{a,t}$ is $-2ig_4\operatorname{tr}((D_{t}Ξ)[t_{a},Ξ])$: the two cross terms are equal and add rather than cancel, **because $(D_{t}Ξ)^{\dagger}=D_{t}Ξ$: the dagger flips the sign of the anti-Hermitian factor $[t_{a},Ξ]$ and leaves the Hermitian one alone, so both terms read $-ig_4\operatorname{tr}((D_{t}Ξ)[t_{a},Ξ])$.** **The product is purely imaginary, since $(D_{t}Ξ)$ is Hermitian and $[t_{a},Ξ]$ is anti-Hermitian, so the current is real and the $i$ is not a sign error.** A current written with one $i$, one power of $g_4$ and no $2$ is off by a factor two on every emission.
 
-**The scalar current is quadratic in $Ξ$ above $M_C$ and linear below it**, because only below the restructuring is there a $\langleΞ\rangle$ to split off. **That shift is the whole mechanism of the vector masses**: with $Ξ=Ξ_{0}+\delta Ξ$ the quadratic term produces a piece linear in $\delta Ξ$, and a piece linear in the fluctuation is what a mass term is.
+**The scalar current is quadratic in $Ξ$ above $M_{\mathrm{VR}}$ and linear below it**, because only below the restructuring is there a $\langleΞ\rangle$ to split off. **That shift is the whole mechanism of the vector masses**: with $Ξ=Ξ_{0}+\delta Ξ$ the quadratic term produces a piece linear in $\delta Ξ$, and a piece linear in the fluctuation is what a mass term is.
 
-**The current is conserved covariantly and not ordinarily.** $D_{\imath}j_{\imath}=0$ follows from the invariance of the action; $\partial_{\imath}j_{\imath}=0$ does not, because of the $[A_{\imath},j_{\imath}]$ term. **So no symmetry charge exists above $M_C$**, exactly as in the strong sector, and the corpus's charge theorem below $M_C$ is a statement about the residual group and not about this one.
+**The current is conserved covariantly and not ordinarily.** $D_{\imath}j_{\imath}=0$ follows from the invariance of the action; $\partial_{\imath}j_{\imath}=0$ does not, because of the $[A_{\imath},j_{\imath}]$ term. **So no symmetry charge exists above $M_{\mathrm{VR}}$**, exactly as in the strong sector, and the corpus's charge theorem below $M_{\mathrm{VR}}$ is a statement about the residual group and not about this one.
 
 ## The Count of Components Against the Count of Equations
 
@@ -121,7 +121,7 @@ $$
 
 **The reason there is nothing to halve is Hermiticity.** The field is Hermitian, so varying with respect to $Ξ$ and varying with respect to $Ξ^{\dagger}$ give the *same* equation and not a conjugate pair; the sixteen equations are sixteen and not half of thirty-two. **A complex matrix would have needed the dagger to be tracked separately**, and that is one more reason the physical field is the Hermitian one.
 
-**Below $M_C$ the count changes and the arithmetic is the census's.** Six components become the longitudinal modes of six vectors, and the count of physical scalars falls to ten. **The two numbers, sixteen and ten, are the same field counted in two phases**, and [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) does the second count.
+**Below $M_{\mathrm{VR}}$ the count changes and the arithmetic is the census's.** Six components become the longitudinal modes of six vectors, and the count of physical scalars falls to ten. **The two numbers, sixteen and ten, are the same field counted in two phases**, and [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) does the second count.
 
 ## The Vector Mass Matrix, Read as a Gram Matrix
 
@@ -160,9 +160,9 @@ $$
 | quadrilinear vertices | symmetric pairs $(a,b)$ | $120$ |
 | the derivative of the potential | a matrix with $Ξ$'s indices | entry by entry |
 | real equations | one per real component | $16$ |
-| on-shell real scalars above $M_C$ | $16-0$ | $16$ |
+| on-shell real scalars above $M_{\mathrm{VR}}$ | $16-0$ | $16$ |
 | the vector mass matrix | a Gram matrix of $[t_{a},D]$ | rank $6$ |
-| massless vectors at $M_C$ | $15-\operatorname{rank}$ | $9$ |
+| massless vectors at $M_{\mathrm{VR}}$ | $15-\operatorname{rank}$ | $9$ |
 | the kernel | $\ker\operatorname{ad}(D)$, closed by Jacobi | a subalgebra |
 | the trace normalisation | corner direction, trace norm $12$ | coefficient fixed, no parameter |
 
@@ -172,7 +172,7 @@ $$
 
 **Four numbers come out of the piece and not out of a diagram**: fifteen trilinear vertices, one hundred and twenty quadrilinear ones, sixteen independent real equations, and a vector mass matrix of rank six whose kernel is nine-dimensional and closed.
 
-**The scalar current is quadratic above $M_C$ and linear below it**, and that change of degree is the mechanism of the vector masses: a term linear in the fluctuation of the vacuum is what a mass term is, and above the restructuring there is no fluctuation to be linear in.
+**The scalar current is quadratic above $M_{\mathrm{VR}}$ and linear below it**, and that change of degree is the mechanism of the vector masses: a term linear in the fluctuation of the vacuum is what a mass term is, and above the restructuring there is no fluctuation to be linear in.
 
 ## Summary of Notation
 

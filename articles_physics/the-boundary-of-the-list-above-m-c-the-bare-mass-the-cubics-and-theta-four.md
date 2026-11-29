@@ -1,4 +1,4 @@
-# __The Boundary of the List Above $M_C$: The Bare Mass, the Cubics and $\theta_4$__
+# __The Boundary of the List Above $M_{\mathrm{VR}}$: The Bare Mass, the Cubics and $\theta_4$__
 
 ## Introduction
 
@@ -36,7 +36,7 @@ $$
 
 **The reason is local invariance.** Under $A_{\imath}\to UA_{\imath}U^{\dagger}+(i/g_{4})U\partial_{\imath}U^{\dagger}$ the field shifts by a derivative of the gauge function, **and a term quadratic in $A$ with no derivative cannot be invariant**: the shift produces a piece linear in $A$ and a piece quadratic in $\partial U$, **and nothing in $m^{2}\operatorname{tr}A^{2}$ cancels either.**
 
-**So the vector mass is absent by the group's structure and not by anyone's choice.** It becomes possible only when a condensate supplies a direction, **and below $M_C$ the Proca terms appear exactly because $\langle\Xi\rangle\neq0$**, which is the restructuring's work and not this phase's.
+**So the vector mass is absent by the group's structure and not by anyone's choice.** It becomes possible only when a condensate supplies a direction, **and below $M_{\mathrm{VR}}$ the Proca terms appear exactly because $\langle\Xi\rangle\neq0$**, which is the restructuring's work and not this phase's.
 
 **This is a theorem and can be stated as one.** *In a phase with no condensate, a connection in the adjoint of a simple group has no mass term.* **It is the statement that the fifteen stay massless until the vacuum picks a direction.**
 
@@ -80,7 +80,7 @@ $$
 =\theta_{4}\,\partial_{\imath}K^{\imath},
 $$
 
-**so it integrates to a surface term and the fourth condition removes it before any coefficient is consulted.** It survives as a parameter and not as a row, **exactly as $\theta_{\mathrm{QCD}}$ does below $M_C$.**
+**so it integrates to a surface term and the fourth condition removes it before any coefficient is consulted.** It survives as a parameter and not as a row, **exactly as $\theta_{\mathrm{QCD}}$ does below $M_{\mathrm{VR}}$.**
 
 **So the count of absences is seven and the count of zero rows is six.** A reader who conflated them would ask why the ledger says six and the boundary lists seven; **the answer is that one of the seven was never a row.**
 
@@ -127,8 +127,8 @@ $$
 
 ## Further Reading
 
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The six declared zeros and their warrants.
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The seven sleeping constants.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The six declared zeros and their warrants.
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The seven sleeping constants.
 - [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). What the bare mass's absence costs.
-- [The Content Above $M_C$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). Why the vector mass is forbidden.
-- [The Census Rule Above $M_C$](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). $\theta_4$'s exclusion.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). Why the vector mass is forbidden.
+- [The Census Rule Above $M_{\mathrm{VR}}$](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). $\theta_4$'s exclusion.

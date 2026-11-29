@@ -1,4 +1,4 @@
-# __The Gauge Self-Couplings Above $M_C$: $AAA$, $AAAA$ and the Eighty Brackets__
+# __The Gauge Self-Couplings Above $M_{\mathrm{VR}}$: $AAA$, $AAAA$ and the Eighty Brackets__
 
 ## Introduction
 
@@ -66,7 +66,7 @@ $$
 
 **No $F^{3}$ and no Pauli term.** Both are dimension five or six and **the census stops at four**; [the boundary article](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices them.
 
-**No photon and no gluon.** Above $M_C$ there is one connection and no residual subgroup; **the eight gluons and the photon are what the restructuring leaves behind**, and [the force content](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) says which kernel produces which.
+**No photon and no gluon.** Above $M_{\mathrm{VR}}$ there is one connection and no residual subgroup; **the eight gluons and the photon are what the restructuring leaves behind**, and [the force content](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) says which kernel produces which.
 
 ## The Vertex Count in One Place
 
@@ -102,7 +102,7 @@ $$
 
 **Both counts are realisation counts and neither is a count of couplings.** There is one coupling, **and the quartic's strength is the cube's squared** — which is what makes the connection a gauge field rather than three unrelated interactions.
 
-**The eighty is $\mathrm{SU}(4)$'s fingerprint, and the absence of a photon and a gluon above $M_C$ is the statement that no residual subgroup has formed yet.**
+**The eighty is $\mathrm{SU}(4)$'s fingerprint, and the absence of a photon and a gluon above $M_{\mathrm{VR}}$ is the statement that no residual subgroup has formed yet.**
 
 ## Summary of Notation
 
@@ -115,8 +115,8 @@ $$
 
 ## Further Reading
 
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). Row $1$ in the eleven.
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). Row $1$ in the eleven.
 - [The Feynman Rules of the $\mathrm{SU}(4)$ Model](the-feynman-rules-of-the-su4-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The vertices as rules.
 - [The Counts of the Fifteen](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html). The generator arithmetic.
 - [The Force Content of the $\mathrm{SU}(4)$ Model](the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). Where the residual groups come from.
-- [The Audit Above $M_C$](the-audit-above-m-c-every-constant-against-every-piece.html). $g_{4}$'s five doors.
+- [The Audit Above $M_{\mathrm{VR}}$](the-audit-above-m-c-every-constant-against-every-piece.html). $g_{4}$'s five doors.

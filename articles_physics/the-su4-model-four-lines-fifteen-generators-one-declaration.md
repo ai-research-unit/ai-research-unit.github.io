@@ -29,7 +29,7 @@ $$
 
 **What it does not establish.** That the algebra derives the group — it derives the group *given* the carrier. That the lepton line is $e_t$ and not another line — that is declaration (A). That the model is chiral where the symmetry acts — **it is not, and §*The Chiral Wall* shows that this is now a theorem about the model rather than a caveat about a representation.**
 
-**What is absent here.** No weak pair, no hypercharge, no photon, no $W$, no $Z$, no rank five. **Those arrive at $M_C$, where the octet, one abelian factor and two weak factors describe what the vacuum leaves**, and that is the subject of the next section of the corpus. This article is the connection content of the model above that scale, and it is complete as a statement of that content: **the scalar sector is [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html), and the fermion masses are [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html), whose verdict is that the ratio $m_\ell=3m_q$ is falsified.**
+**What is absent here.** No weak pair, no hypercharge, no photon, no $W$, no $Z$, no rank five. **Those arrive at $M_{\mathrm{VR}}$, where the octet, one abelian factor and two weak factors describe what the vacuum leaves**, and that is the subject of the next section of the corpus. This article is the connection content of the model above that scale, and it is complete as a statement of that content: **the scalar sector is [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html), and the fermion masses are [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html), whose verdict is that the ratio $m_\ell=3m_q$ is falsified.**
 
 **Where the rest is.** The counts and the arrays are [The Counts of the Fifteen](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html) and [The Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). The restructuring is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). What the weak force is, and why it is not a piece of the fifteen, is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The couplings are [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html).
 
@@ -121,7 +121,7 @@ $$
 
 **Four invariant directions against one.** The fifteen carry four $S_3$-invariant directions and the eight carry one; the three that are lost are exactly the directions along $t$. **A frame permuted by $S_3$ needs a line outside the permutation to absorb the trace, and the eight has no such line** — [The Symmetric Diagonal Frame of the Fifteen](the-symmetric-diagonal-frame-of-the-fifteen.html) proves this in two independent ways and is the reference for the whole section.
 
-**Five. What this means for the phrase $8+1+6$.** It names a **degeneration**, at one value of $v_t$, and writing it as a sum writes the limit as though it were a structure. **Above $M_C$ there is no $v_t$ to set and no line to delete**, so there is no eight: the fifteen are one adjoint, twelve planes and three diagonals, and this article is written entirely above that scale. **Below $M_C$ the vacuum itself picks the degenerate value**, and that is where the word *eight* earns its place.
+**Five. What this means for the phrase $8+1+6$.** It names a **degeneration**, at one value of $v_t$, and writing it as a sum writes the limit as though it were a structure. **Above $M_{\mathrm{VR}}$ there is no $v_t$ to set and no line to delete**, so there is no eight: the fifteen are one adjoint, twelve planes and three diagonals, and this article is written entirely above that scale. **Below $M_{\mathrm{VR}}$ the vacuum itself picks the degenerate value**, and that is where the word *eight* earns its place.
 
 ## The Sixteen, and the Copy Index
 
@@ -159,7 +159,7 @@ $$
 
 **Zero by pairing, not by a numerical accident.** The spectrum is vector-like in pairs, so the anomaly cancels identically — and so does every mixed coefficient, because there is only one factor and nothing to mix with.
 
-**The cancellation here costs no trace computation**, because the spectrum is vector-like in pairs. **The three hypercharge traces are conditions elsewhere**: hypercharge and the weak factors enter at $M_C$, and $\operatorname{tr}Y=0$, $\operatorname{tr}Y^{3}=0$ and the even doublet count become conditions on the spectrum below that scale.
+**The cancellation here costs no trace computation**, because the spectrum is vector-like in pairs. **The three hypercharge traces are conditions elsewhere**: hypercharge and the weak factors enter at $M_{\mathrm{VR}}$, and $\operatorname{tr}Y=0$, $\operatorname{tr}Y^{3}=0$ and the even doublet count become conditions on the spectrum below that scale.
 
 **One remark, kept because it is a real computation.** The left-handed quartet gave $\operatorname{tr}Y^{3}=-\tfrac29$, computed as
 
@@ -189,19 +189,19 @@ $$
 
 **What the fifteen fields are, with no block structure imposed.**
 
-| the arrays | count | mass above $M_C$ | mass below $M_C$ |
+| the arrays | count | mass above $M_{\mathrm{VR}}$ | mass below $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- |
 | $A_{ta}$, $iS_{ta}$, $a=x,y,z$ | $6$ | $0$ | $32v^{2}$ |
 | $A_{bc}$, $iS_{bc}$, $b<c$ in $x,y,z$ | $6$ | $0$ | $0$ |
 | $iM_{x}$, $iM_{y}$, $iM_{z}$ | $3$ | $0$ | $0$ |
 
-**The table is by array and not by block, because the blocks are a choice.** Above $M_C$ all fifteen are massless: no vacuum has formed, so there is no $D$ and $M^{2}=2v^{2}[D,[D,\cdot\,]]$ has nothing to act with. **Below $M_C$ six of them are heavy and nine are massless, and the six are the ones that touch the lepton line.** A reader who sorts the fifteen into three blocks before reading this table has made the choice $D$ makes, one section early.
+**The table is by array and not by block, because the blocks are a choice.** Above $M_{\mathrm{VR}}$ all fifteen are massless: no vacuum has formed, so there is no $D$ and $M^{2}=2v^{2}[D,[D,\cdot\,]]$ has nothing to act with. **Below $M_{\mathrm{VR}}$ six of them are heavy and nine are massless, and the six are the ones that touch the lepton line.** A reader who sorts the fifteen into three blocks before reading this table has made the choice $D$ makes, one section early.
 
 **The nine massless split further only after $D$ is fixed, and by then the split is a statement about the phase.** Two differences of the diagonal frame become the Cartan of the octet that survives, the sum becomes the $B-L$ direction, and the six planes of the spatial block become the rest of the octet. **That is the broken phase's bookkeeping.** It is stated in [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) and [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html), with the vacuum in hand.
 
-**No $W$, no $Z$ and no photon in this list**: those need the weak factors, which arrive at $M_C$ in the same condensation that gives the right-handed pair its mass, and they become massive at $M_W$. **The scalar sector is not in this table**: it is sixteen real components in *The Scalar Content*, six of them eaten by these six heavy vectors.
+**No $W$, no $Z$ and no photon in this list**: those need the weak factors, which arrive at $M_{\mathrm{VR}}$ in the same condensation that gives the right-handed pair its mass, and they become massive at $M_W$. **The scalar sector is not in this table**: it is sixteen real components in *The Scalar Content*, six of them eaten by these six heavy vectors.
 
-**What the model does not tie.** One connection coupling above $M_C$, so there is no ratio between connection couplings to fix. **That is not the absence of a matching problem; it turns the matching into a prediction**: the three couplings below $M_C$, and the four decades between the strong and the electroweak scales, are what one $g_4$ runs into, and they are treated in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). **The scalar and Yukawa couplings are separate parameters and this article fixes none of them.**
+**What the model does not tie.** One connection coupling above $M_{\mathrm{VR}}$, so there is no ratio between connection couplings to fix. **That is not the absence of a matching problem; it turns the matching into a prediction**: the three couplings below $M_{\mathrm{VR}}$, and the four decades between the strong and the electroweak scales, are what one $g_4$ runs into, and they are treated in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). **The scalar and Yukawa couplings are separate parameters and this article fixes none of them.**
 
 ## The Real $\mathfrak{so}(4)$ Inside the Fifteen
 
@@ -281,7 +281,7 @@ $$
 | --- | --- | --- | --- |
 | central $\mathrm{U}(1)$ | yes, $\mathbb R(ie_t)$ | $1$ | $L_{e_t}R_{e_t}$ |
 | the six sides $\mathfrak k_L\oplus\mathfrak k_R$ | no | $1$ | $L_{\vec e_a}R_{e_t}$, $L_{e_t}R_{\vec e_a}$ |
-| $\mathrm{SU}(3)$, below $M_C$ | no | $2$ on seven, $3$ on $\operatorname{diag}(0,1,1,-2)$ | off-diagonal pairs of $B_V$, and the Cartan |
+| $\mathrm{SU}(3)$, below $M_{\mathrm{VR}}$ | no | $2$ on seven, $3$ on $\operatorname{diag}(0,1,1,-2)$ | off-diagonal pairs of $B_V$, and the Cartan |
 | $\mathrm{SU}(4)$ | no | $1$ on the six unscaled words, $2$ or $3$ on the other named generators, $4$ generic | all fifteen |
 | $B-L$ | no | $3$ | $i\sum_a L_{\vec e_a}R_{\vec e_a}$ |
 
@@ -297,7 +297,7 @@ $$
 
 **$\mathrm{SO}(10)$.** Rank five, and it contains $\mathrm{SU}(4)$ — **but its spinor is a $\mathbf{16}$ obtained by a Clifford algebra the corpus does not otherwise use**, and containment is not a derivation. It is recorded and refused.
 
-**The four-factor group is the group at $M_C$.** The octet, one abelian factor and the two weak factors are what the vacuum of the primordial force leaves, and the weak factors arrive at that scale. **It is a step of the restructuring, not a rival candidate**: an alternative would be a group chosen instead, and this one is arrived at.
+**The four-factor group is the group at $M_{\mathrm{VR}}$.** The octet, one abelian factor and the two weak factors are what the vacuum of the primordial force leaves, and the weak factors arrive at that scale. **It is a step of the restructuring, not a rival candidate**: an alternative would be a group chosen instead, and this one is arrived at.
 
 **The one-line reason the group is $\mathrm{SU}(4)$.** The full group of a four-dimensional complex carrier is $\mathrm{SU}(4)$, and the subgroup that fixes one line in it is $\mathrm{SU}(3)\times\mathrm{U}(1)$ modulo a discrete factor. **The stabiliser is a subgroup of $\mathrm{SU}(4)$, not an alternative to it** — it is what acts once the fourth direction is frozen out, and which of the two describes the world is a question about physics. **Whether the fourth direction is made local is that question, and this model answers that it is.**
 
@@ -356,7 +356,7 @@ $$
 \bigl[D,T^{R}_{x}\bigr]=2\bigl(E_{tx}+E_{xt}\bigr)\ne0 ,
 $$
 
-**so $\mathfrak{k}_R$ is broken at $M_C$, and its three directions are not mass eigenstates either** — they are the half-sum of a $32v^{2}$ direction and a $0$ direction, exactly as the plane arrays are. **So the commutant supplies a distinguished $\mathfrak{su}(2)$ and not a weak factor**, which is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s point: the weak factors arrive beside the group and not inside it.
+**so $\mathfrak{k}_R$ is broken at $M_{\mathrm{VR}}$, and its three directions are not mass eigenstates either** — they are the half-sum of a $32v^{2}$ direction and a $0$ direction, exactly as the plane arrays are. **So the commutant supplies a distinguished $\mathfrak{su}(2)$ and not a weak factor**, which is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s point: the weak factors arrive beside the group and not inside it.
 
 ## The Chiral Wall, Which Is Now a Theorem
 
@@ -412,15 +412,15 @@ A subalgebra is not a factor. The eight is closed under brackets and is a genuin
 
 The copy index is not a group factor. It labels two copies of the quartet and carries no coupling; it becomes a factor only at the restructuring, and **the split of that factor into two weak factors is the restructuring's postulate and not this article's** (*The Sixteen*, *The Chiral Wall*).
 
-Vector-like is not a defect. It is why the anomaly vanishes by counting, and it is why the model has no chiral connection coupling — the second being what the restructuring to $M_C$ exists to fix (*The Chiral Wall*).
+Vector-like is not a defect. It is why the anomaly vanishes by counting, and it is why the model has no chiral connection coupling — the second being what the restructuring to $M_{\mathrm{VR}}$ exists to fix (*The Chiral Wall*).
 
-One coupling is not a simplification of three. It is the absence of the two factors that carried the other two, and it turns the three low-energy couplings into a prediction: the matching at $M_C$ becomes a computation rather than a fit (*One Covariant Derivative*).
+One coupling is not a simplification of three. It is the absence of the two factors that carried the other two, and it turns the three low-energy couplings into a prediction: the matching at $M_{\mathrm{VR}}$ becomes a computation rather than a fit (*One Covariant Derivative*).
 
 A theorem about another group is not evidence about this one. The Boyle–Farnsworth result forces a product group in a representation this frame does not use (*The Uniqueness Result, Demoted*).
 
 ## Summary
 
-**One group.** $\mathrm{SU}(4)$, fifteen real dimensions, rank three, one connection coupling. **No product, no second factor, and no rank five anywhere above $M_C$** — the four factors and the rank five are what the vacuum leaves at that scale, and they are not a piece of this group.
+**One group.** $\mathrm{SU}(4)$, fifteen real dimensions, rank three, one connection coupling. **No product, no second factor, and no rank five anywhere above $M_{\mathrm{VR}}$** — the four factors and the rank five are what the vacuum leaves at that scale, and they are not a piece of this group.
 
 **The count is fifteen, and the construction is not a sum.** Twelve plane arrays and three diagonals, from six pairs of indices and one trace removed; or sixteen cells minus the trace. **There is no eight in the construction and no eight in the algebra**: the fifteen are one simple adjoint, and the eight is a degeneration that appears only when a line of $\mathbb C^4$ is deleted. **The symmetric frame is three diagonals permuted by $S_3$, summing to $D$, and the eight cannot repeat it because it has no fourth line to absorb the trace.**
 

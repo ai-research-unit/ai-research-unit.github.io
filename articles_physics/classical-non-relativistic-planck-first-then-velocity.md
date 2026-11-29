@@ -129,6 +129,7 @@ Its error is $10^{-5}$ from the coordinate it moves, $10^{-9}$ from the next ord
 
 ## Further Reading
 
+- [Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html). The same corner carried into the rest of the physics, in the category's *Generalities*: the terminal corner, the three collapses, and $g=2$ derived as a ratio.
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). Step one of this arrow.
 - [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other order, which keeps the loop.
 - [Thomas Precession as a Biquaternion Rotor Effect](thomas-precession-as-a-biquaternion-rotor-effect.html). The half, computed.

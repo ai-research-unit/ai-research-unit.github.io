@@ -106,15 +106,15 @@ with three numbers that the corpus does not fix: $\Lambda$, $\alpha$, $\beta$.
 
 ## Observability, and Why the Corpus Can Postpone It
 
-The curvature squares are suppressed relative to $R$ by two powers of the ratio of the field's curvature scale to the scale at which the terms are generated, and the corpus has such a scale in $M_{C}$, the scale above which the cell labels are dropped.
+The curvature squares are suppressed relative to $R$ by two powers of the ratio of the field's curvature scale to the scale at which the terms are generated, and the corpus has such a scale in $M_{\mathrm{VR}}$, the scale above which the cell labels are dropped.
 
-**What that buys.** Any prediction that depends on $\alpha$ or $\beta$ is suppressed by $(E/M_{C})^{2}$ at energies $E$, so a corpus whose stated domain is below $M_{C}$ can set them to zero without contradicting itself, provided it says that setting them to zero is what it is doing. That is the difference between an approximation and a claim, and the articles that use the Hilbert action should be read as making the first.
+**What that buys.** Any prediction that depends on $\alpha$ or $\beta$ is suppressed by $(E/M_{\mathrm{VR}})^{2}$ at energies $E$, so a corpus whose stated domain is below $M_{\mathrm{VR}}$ can set them to zero without contradicting itself, provided it says that setting them to zero is what it is doing. That is the difference between an approximation and a claim, and the articles that use the Hilbert action should be read as making the first.
 
 **What it costs.** One observable is lost. A theory with curvature squares predicts a different gravitational-wave dispersion and a different scalar sector's conformal coupling; the corpus predicts neither, and it cannot be tested against the measurements that constrain them. That is a real cost and it is worth stating once rather than in every article.
 
 ## What Is Open
 
-**Three items, and they are small ones.** First, the count above is for the field content the corpus has; adding a right-handed neutrino, an axion, or a second doublet lengthens the table, and the lengthening is mechanical. Second, the suppression argument needs the matching calculation that connects $\alpha$ and $\beta$ at $M_{C}$ to their low-energy values, and the corpus has no matching. Third, the cosmological constant's value is measured and unexplained, which is the same position every framework occupies.
+**Three items, and they are small ones.** First, the count above is for the field content the corpus has; adding a right-handed neutrino, an axion, or a second doublet lengthens the table, and the lengthening is mechanical. Second, the suppression argument needs the matching calculation that connects $\alpha$ and $\beta$ at $M_{\mathrm{VR}}$ to their low-energy values, and the corpus has no matching. Third, the cosmological constant's value is measured and unexplained, which is the same position every framework occupies.
 
 **One item that is not small.** The frame-letter form of $R^{2}$ and $R_{\imath\jmath}R^{\imath\jmath}$ has the same defect as the frame-letter form of $R$: the two-derivative term's variation is owed, and the four-derivative terms' variations are owed twice over, because each curvature already carries two derivatives of the frame. If the exact functional is out of reach, the curvature squares are further out.
 

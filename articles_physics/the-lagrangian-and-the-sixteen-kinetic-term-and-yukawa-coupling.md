@@ -16,7 +16,7 @@ $$
 
 **What this article does.** It writes both pieces, counts the states and the vertices, derives why the Yukawa operator needs the matrix index, extracts the mass matrix after the condensate, and computes the one ratio the sector predicts — the ratio that falsifies it.
 
-**What it does not do.** It does not diagonalise the Yukawa matrix or run the masses; that is [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html)'s, and this article stops where that one begins. **Nor does it repeat the masslessness argument**, which is [The Sixteen Weyl Fields Above $M_C$](the-sixteen-weyl-fields-above-m-c.html)'s.
+**What it does not do.** It does not diagonalise the Yukawa matrix or run the masses; that is [The Yukawa Sector](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html)'s, and this article stops where that one begins. **Nor does it repeat the masslessness argument**, which is [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html)'s.
 
 ## The Kinetic Term
 
@@ -40,7 +40,7 @@ with $t_{a}$ the fifteen generators in whichever representation the field sits i
 | $\bar{\mathbf4}$ | $2$ per copy value | $8$ | $-t_{a}^{T}$, $4\times4$ |
 | **total** | $16$ | $\mathbf{32}$ | |
 
-**Thirty-two states, sixteen fields, and the pair is what makes a mass possible.** A Dirac mass needs a left-handed and a right-handed field of the same charge, and the content supplies them in conjugate pairs — **which is why the corpus's choice not to write a bare mass is a choice and not a prohibition.** [The Sixteen Weyl Fields Above $M_C$](the-sixteen-weyl-fields-above-m-c.html) states what that choice costs.
+**Thirty-two states, sixteen fields, and the pair is what makes a mass possible.** A Dirac mass needs a left-handed and a right-handed field of the same charge, and the content supplies them in conjugate pairs — **which is why the corpus's choice not to write a bare mass is a choice and not a prohibition.** [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html) states what that choice costs.
 
 **The current the kinetic term produces.**
 
@@ -48,7 +48,7 @@ $$
 j^{\xi}_{a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 $$
 
-**a vector current, bilinear in the fields, and the only source of the connection above $M_C$ apart from the scalar's.** Its ordinary divergence is not zero; its covariant divergence is. **So no symmetry charge exists in this phase**, and the corpus's conserved charges are properties of the residual group below $M_C$.
+**a vector current, bilinear in the fields, and the only source of the connection above $M_{\mathrm{VR}}$ apart from the scalar's.** Its ordinary divergence is not zero; its covariant divergence is. **So no symmetry charge exists in this phase**, and the corpus's conserved charges are properties of the residual group below $M_{\mathrm{VR}}$.
 
 **The vertices, counted.** Each of the fifteen generators gives one vertex per Weyl field it acts on, and the count is read off the representation:
 
@@ -70,7 +70,7 @@ $$
 \bar{\mathbf4}\otimes\bigl(\mathbf{15}\oplus\mathbf1\bigr)\otimes\mathbf4\supset\mathbf1 .
 $$
 
-**The singlet exists for the whole matrix, and what is unique is the pairing.** $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ is exactly the space $Ξ$ occupies, so $\bar\xi^{\alpha}\Xi\xi^{\beta}$ is invariant for all sixteen components — the trace and the fifteen traceless ones alike, the traceless ones being the part the condensate uses, since $\operatorname{tr}D=0$ and the mass matrix below is $y\,v_C D$. **One $\bar\xi$ and one $\xi$ admit one contraction**, so the operator carries no index beyond the copy pair, and the Yukawa matrix is $2\times2$ rather than a matrix per block. **What the group does not do is tie the two pieces together**: written in terms of $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, the term $y\,\bar\xi\Xi\xi$ is the pair $y\,\bar\xi\Xi_{0}\xi+\tfrac14y(\operatorname{tr}\Xi)\bar\xi\xi$, and an independent coefficient on the second piece is invariant. **This article writes one, which is the choice $y'=\tfrac14y$**, and [the census above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) counts the two structures separately so that the choice is visible.
+**The singlet exists for the whole matrix, and what is unique is the pairing.** $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ is exactly the space $Ξ$ occupies, so $\bar\xi^{\alpha}\Xi\xi^{\beta}$ is invariant for all sixteen components — the trace and the fifteen traceless ones alike, the traceless ones being the part the condensate uses, since $\operatorname{tr}D=0$ and the mass matrix below is $y\,v_C D$. **One $\bar\xi$ and one $\xi$ admit one contraction**, so the operator carries no index beyond the copy pair, and the Yukawa matrix is $2\times2$ rather than a matrix per block. **What the group does not do is tie the two pieces together**: written in terms of $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, the term $y\,\bar\xi\Xi\xi$ is the pair $y\,\bar\xi\Xi_{0}\xi+\tfrac14y(\operatorname{tr}\Xi)\bar\xi\xi$, and an independent coefficient on the second piece is invariant. **This article writes one, which is the choice $y'=\tfrac14y$**, and [the census above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) counts the two structures separately so that the choice is visible.
 
 **The quartet would have given nothing at all.** $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has no singlet because $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$, and neither summand is $\bar{\mathbf4}$. **A scalar in the fundamental has no Yukawa coupling to these sixteen fermions**, so the operator's existence is an argument for the matrix index and not a convention about it.
 
@@ -163,6 +163,6 @@ $$
 ## Further Reading
 
 - [The Yukawa Sector of the $\mathrm{SU}(4)$ Model](the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation.html). The diagonalisation this article stops short of, and the falsification in full.
-- [The Sixteen Weyl Fields Above $M_C$](the-sixteen-weyl-fields-above-m-c.html). Why the content is massless above the restructuring, and what the vector-like pairing costs.
+- [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why the content is massless above the restructuring, and what the vector-like pairing costs.
 - [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). Both pieces inside the full display.
 - [The Primordial Coupling](the-primordial-coupling.html). $g_4$ at $M_X$, from which $v_{C}$ is computed here.

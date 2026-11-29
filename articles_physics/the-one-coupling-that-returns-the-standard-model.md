@@ -5,23 +5,23 @@
 **One coupling.** The coupling that returns the Standard Model is a single equation. It is the matching of hypercharge to the two abelian factors above it:
 
 $$
-\boxed{\;\frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2}\quad\text{at }M_C\;}
+\boxed{\;\frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2}\quad\text{at }M_{\mathrm{VR}}\;}
 $$
 
 **One equation.** It is enough to recover the Standard Model's three measured couplings. That is the claim of this article, and it is arithmetic on the group's own normalisations rather than a hope.
 
-**Three declarations.** The equation is the first. The second is a scale, $M_C$, at which the equation is imposed. The third is a content statement: below $M_C$ the matter is exactly the Standard Model's, three generations with one doublet. An equation without a scale is not a statement, and a scale without content is not a prediction. The three are listed together because two of them alone prove nothing.
+**Three declarations.** The equation is the first. The second is a scale, $M_{\mathrm{VR}}$, at which the equation is imposed. The third is a content statement: below $M_{\mathrm{VR}}$ the matter is exactly the Standard Model's, three generations with one doublet. An equation without a scale is not a statement, and a scale without content is not a prediction. The three are listed together because two of them alone prove nothing.
 
 ## What "Returns the Standard Model" Means
 
 **One thing.** It is worth separating from two things it does not mean.
 
-**1.1 A recovery, not a derivation.** Below $M_C$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
+**1.1 A recovery, not a derivation.** Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
 
 **1.2 It fixes no number by itself.** The equation has two unknowns, $g_R$ and $g_{B-L}$, against one measured $g_Y$, and one further relation above supplies the second: the normalisation
 
 $$
-g_{B-L}^2=\tfrac38\,g_4^2\quad\text{at }M_C ,
+g_{B-L}^2=\tfrac38\,g_4^2\quad\text{at }M_{\mathrm{VR}} ,
 $$
 
 which is a trace identity, $\operatorname{tr}(T^{15})^2=\tfrac12$, and not a dynamical statement. With that identity in place the system closes, and what comes out is a value for $g_R$.
@@ -92,7 +92,7 @@ $$
 **3.2 The output moves.** Solving the matching equation at a chosen pair of scales gives
 
 $$
-\frac{1}{g_R^2}=\frac{1}{g_Y^2(M_C)}-\frac{1}{4\,g_{B-L}^2(M_C)},
+\frac{1}{g_R^2}=\frac{1}{g_Y^2(M_{\mathrm{VR}})}-\frac{1}{4\,g_{B-L}^2(M_{\mathrm{VR}})},
 $$
 
 and the solution exists only while the bracket is positive. Two consequences follow at once:
@@ -104,7 +104,7 @@ and the solution exists only while the bracket is positive. Two consequences fol
 
 ### The One Number a Coupling Produces
 
-**One contact with a measurement.** Above the $W_R$ floor, the model's single contact with data is $K_L\to\mu e$. The operator is $g_4^2/(2M_X^2)$ times $U_{de}U_{s\imath}^{*}$ times a hadronic matrix element, the rate scales as $M_X^{-4}$, and the coupling is fixed by the first matching relation $g_3=g_4$ at $M_C$:
+**One contact with a measurement.** Above the $W_R$ floor, the model's single contact with data is $K_L\to\mu e$. The operator is $g_4^2/(2M_X^2)$ times $U_{de}U_{s\imath}^{*}$ times a hadronic matrix element, the rate scales as $M_X^{-4}$, and the coupling is fixed by the first matching relation $g_3=g_4$ at $M_{\mathrm{VR}}$:
 
 $$
 g_4^2=4\pi\,\alpha_s(M_X),\qquad
@@ -142,25 +142,25 @@ The two scales are four decades apart, and no single scale is both. That is the 
 
 **One repair.** It does not work.
 
-**5.1 The proposal.** Add a scale above the restructuring: impose $g_4=g_L=g_R$ at $M_{U}>M_C$ and change nothing below. Two conditions on two scales is a curve, not a point, so the variant is not empty. What it does not do is close the gap.
+**5.1 The proposal.** Add a scale above the restructuring: impose $g_4=g_L=g_R$ at $M_{U}>M_{\mathrm{VR}}$ and change nothing below. Two conditions on two scales is a curve, not a point, so the variant is not empty. What it does not do is close the gap.
 
-**5.2 The obstruction.** Above $M_C$ the content is parity-symmetric, so every $\mathrm{SU}(2)_L$ multiplet has an $\mathrm{SU}(2)_R$ partner of the same dimension:
+**5.2 The obstruction.** Above $M_{\mathrm{VR}}$ the content is parity-symmetric, so every $\mathrm{SU}(2)_L$ multiplet has an $\mathrm{SU}(2)_R$ partner of the same dimension:
 
 $$
 c_{2L}=c_{2R}\quad\Longrightarrow\quad
 \frac{1}{\alpha_L(M_{U})}-\frac{1}{\alpha_R(M_{U})}
-=\frac{1}{\alpha_L(M_C)}-\frac{1}{\alpha_R(M_C)} .
+=\frac{1}{\alpha_L(M_{\mathrm{VR}})}-\frac{1}{\alpha_R(M_{\mathrm{VR}})} .
 $$
 
-Equal coefficients transport the gap unchanged, so the condition at $M_{U}$ is a condition at $M_C$.
+Equal coefficients transport the gap unchanged, so the condition at $M_{U}$ is a condition at $M_{\mathrm{VR}}$.
 
 $$
-g_L(M_{U})=g_R(M_{U})\iff g_L(M_C)=g_R(M_C) .
+g_L(M_{U})=g_R(M_{U})\iff g_L(M_{\mathrm{VR}})=g_R(M_{\mathrm{VR}}) .
 $$
 
 **5.3 What that means in words.** The extra scale moves the meeting of $g_4$ with $g_L$, because $c_4\ne c_2$. It does nothing to the meeting of $g_R$ with $g_L$, because parity makes their running identical. The extra running fixes exactly the half that was not the problem.
 
-**5.4 What closing the gap would take.** Only breaking parity above $M_C$ lets the gap run, and the gap is $44.6$ in inverse-coupling units against $27$ e-folds to the strong-group meeting:
+**5.4 What closing the gap would take.** Only breaking parity above $M_{\mathrm{VR}}$ lets the gap run, and the gap is $44.6$ in inverse-coupling units against $27$ e-folds to the strong-group meeting:
 
 $$
 \Delta c_2\simeq2\pi\frac{44.6}{27}\simeq10 .
@@ -207,7 +207,7 @@ The last column is where the scale enters, and it enters twice: once in the rati
 
 ## What the Relation Does and Does Not Fix
 
-**What it is.** A single relation, derived twice, that ties the hypercharge coupling at $M_C$ to the $\mathrm{SU}(4)$ coupling at the same scale; a scale at which the relation is imposed; a content statement below the scale; and a statement of what the relation does not fix.
+**What it is.** A single relation, derived twice, that ties the hypercharge coupling at $M_{\mathrm{VR}}$ to the $\mathrm{SU}(4)$ coupling at the same scale; a scale at which the relation is imposed; a content statement below the scale; and a statement of what the relation does not fix.
 
 **What it is not.** It is not a unification. The three couplings are not required to be equal anywhere, and the model's own position is that they are not. It is not a prediction of $\alpha_{\mathrm{em}}$, $\alpha_s$ or $\sin^2\theta_W$: those are measured at $M_Z$ and the relation is imposed on top of them. And it is not a claim that the model is confirmed by the agreement it manufactures.
 
@@ -224,7 +224,7 @@ The last column is where the scale enters, and it enters twice: once in the rati
 | the $\tfrac38$ scale | running the measured pair up | $1.63\times10^{3}$ J |
 | the $g_4=g_L$ scale | running the measured pair up | $1.57\times10^{7}$ J |
 | the separation | the two scales | four decades, so no single scale is both |
-| the parity freeze | $c_{2L}$ against $c_{2R}$ above $M_C$ | equal, so the gap does not run |
+| the parity freeze | $c_{2L}$ against $c_{2R}$ above $M_{\mathrm{VR}}$ | equal, so the gap does not run |
 | the required asymmetry | $2\pi\times44.6/27$ | about $10$, or thirty doublets |
 | the ratio of masses | $8\,g_4/g_R$ | $12$ to $18$ |
 
@@ -236,7 +236,7 @@ The output is not a prediction: $g_R$ moves with the chosen scales, between $0.6
 
 $\tfrac38$ is not a prediction of the unified case: it holds at $1.63\times10^{3}$ J, where the strong coupling is $13\%$ short (*The Boundary Condition, and Why It Fails*).
 
-The failure of the unified case is not arithmetic: the equality is not preserved by the matter content between $M_Z$ and $M_C$ (*The Boundary Condition, and Why It Fails*).
+The failure of the unified case is not arithmetic: the equality is not preserved by the matter content between $M_Z$ and $M_{\mathrm{VR}}$ (*The Boundary Condition, and Why It Fails*).
 
 The extra-scale variant is not a repair: parity makes the two $\mathrm{SU}(2)$ coefficients equal, so the extra scale cannot move the gap (*The Extra-Scale Variant, and Why It Does Not Rescue It*).
 
@@ -244,7 +244,7 @@ The scalar sector's defect is not a numerical mismatch: it is one matrix serving
 
 ## Summary
 
-The Standard Model is recovered from the fourth line by one equation, $\frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2}$ at $M_C$, together with one scale and one statement of content below it.
+The Standard Model is recovered from the fourth line by one equation, $\frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2}$ at $M_{\mathrm{VR}}$, together with one scale and one statement of content below it.
 
 The arithmetic is exact and short. The denominators are $1$, $1$ and $\tfrac23$; they sum to $\tfrac83$; the angle at the threshold is $\tfrac38$; and the same sum read from the generator algebra gives the identical result.
 
@@ -263,11 +263,11 @@ The Yukawa sector answers the same question by counting. The one-bidoublet condi
 | $g_4$ | the $\mathrm{SU}(4)$ coupling, tied to $g_3$ at the restructuring |
 | $g_L$, $g_R$ | the $\mathrm{SU}(2)_L$ and $\mathrm{SU}(2)_R$ couplings |
 | $g_{B-L}$ | the abelian coupling of the fifteenth Cartan, $g_{B-L}^2=\tfrac38g_4^2$ |
-| $g_Y$ | the hypercharge coupling below $M_C$ |
+| $g_Y$ | the hypercharge coupling below $M_{\mathrm{VR}}$ |
 | $e$ | the electromagnetic coupling, the mixture of the three neutral fields |
 | $\sin^2\theta_W$ | $e^2/g_L^2$, the mixing angle written as a ratio |
-| $M_C$ | the restructuring scale |
-| $M_{U}$ | the extra scale of the variant, above $M_C$ |
+| $M_{\mathrm{VR}}$ | the restructuring scale |
+| $M_{U}$ | the extra scale of the variant, above $M_{\mathrm{VR}}$ |
 | $c_2$, $c_4$ | the one-loop coefficients of the two factors, $\tfrac{19}{6}$ and $\tfrac{32}{3}$ |
 | $T^{15}$ | the fifteenth $\mathrm{SU}(4)$ Cartan, the $B-L$ generator |
 | $M_X$ | the leptoquark mass, $4g_4v_C$ |
@@ -275,7 +275,7 @@ The Yukawa sector answers the same question by counting. The one-bidoublet condi
 ## Further Reading
 
 - [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The group, the sixteen, the chain and the declarations, with no coupling value.
-- [The Matching at $M_C$](matching-at-m-c.html). The chain as three stabilisers, and the dimension budget that fixes the count of states.
+- [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The chain as three stabilisers, and the dimension budget that fixes the count of states.
 - [The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators](the-weinberg-angle-and-the-three-neutral-states.html). The angle as a ratio, and the neutral current written symbolically.
 - [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html). The multiplet list and the states, with the mass ratios referred here.
 - [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). What the recovery recovers, counted.

@@ -4,17 +4,17 @@
 
 **The question.** The corpus writes $r\bar g$, $r\bar b$ and $b\bar\ell$ on the fifteen connections, and it calls them line names. **Are they charges?**
 
-**The answer.** No. **They are coordinates in a $4\times4$ table.** Above $M_C$ the group is one simple factor and no $\mathrm{SU}(3)$ is made local, so a line letter names a slot and nothing else. **It is not an eigenvalue, not a conserved number, and not an observable.**
+**The answer.** No. **They are coordinates in a $4\times4$ table.** Above $M_{\mathrm{VR}}$ the group is one simple factor and no $\mathrm{SU}(3)$ is made local, so a line letter names a slot and nothing else. **It is not an eigenvalue, not a conserved number, and not an observable.**
 
-**What this article establishes.** The fifteen flat labels, with no broken-phase word among them: twelve ordered pairs and three diagonal directions. Why the labels mix under a local transformation. Why nothing can measure them above $M_C$. And the four facts that are real — the group, its dimension, its rank, and the common mass.
+**What this article establishes.** The fifteen flat labels, with no broken-phase word among them: twelve ordered pairs and three diagonal directions. Why the labels mix under a local transformation. Why nothing can measure them above $M_{\mathrm{VR}}$. And the four facts that are real — the group, its dimension, its rank, and the common mass.
 
-**What it does not establish.** That the strong group exists anywhere. **The $\mathrm{SU}(3)$ content — eight, rank two, the singlet excluded — belongs to the phase below $M_C$**, and the companion article [The Three Lines in $\mathrm{SU}(3)$](the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html) carries it. This article is the first half, and it stops at the restructuring.
+**What it does not establish.** That the strong group exists anywhere. **The $\mathrm{SU}(3)$ content — eight, rank two, the singlet excluded — belongs to the phase below $M_{\mathrm{VR}}$**, and the companion article [The Three Lines in $\mathrm{SU}(3)$](the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html) carries it. This article is the first half, and it stops at the restructuring.
 
 **Why the flat list comes first.** A claim that "the labels are bookkeeping" is worth nothing until the bookkeeping is printed. **So the article prints all fifteen labels before it argues anything about them.**
 
 ## The Four Lines, and the Two Things the Renaming Does
 
-**The carrier above $M_C$ is a four-dimensional complex space, and its basis is written $(t,x,y,z)$.** The line-letter notation writes the same four lines as $(\ell,r,g,b)$.
+**The carrier above $M_{\mathrm{VR}}$ is a four-dimensional complex space, and its basis is written $(t,x,y,z)$.** The line-letter notation writes the same four lines as $(\ell,r,g,b)$.
 
 **Two separate acts sit inside that renaming, and only one of them carries content.**
 
@@ -96,7 +96,7 @@ $$
 
 ### Nothing Measures It: the Fifteen Are Degenerate
 
-**Above $M_C$ the scalar has no vacuum value, so the adjoint mass matrix vanishes identically.** With the mass form
+**Above $M_{\mathrm{VR}}$ the scalar has no vacuum value, so the adjoint mass matrix vanishes identically.** With the mass form
 
 $$
 M^{2}_{XY}=\operatorname{tr}\bigl([X,\Xi_0]^{\dagger}[Y,\Xi_0]\bigr),
@@ -106,9 +106,9 @@ $$
 
 **So all fifteen are massless, with one coupling, in one degenerate multiplet.** A mass would be the one invariant label that could separate a direction from its neighbours, and there is none. **No cross-section, no decay rate and no spectrum can tell $E_{b\ell}$ from $E_{br}$**: every basis rotation is a symmetry of the numbers, and a label a symmetry can rotate away is not a property of anything.
 
-**This is the sharpest form of the claim.** Below $M_C$ the degeneracy lifts — six of the fifteen take $32v^{2}$ and nine stay at zero — and that split is observable. **Above $M_C$ there is nothing to lift, and therefore nothing for a name to attach to.**
+**This is the sharpest form of the claim.** Below $M_{\mathrm{VR}}$ the degeneracy lifts — six of the fifteen take $32v^{2}$ and nine stay at zero — and that split is observable. **Above $M_{\mathrm{VR}}$ there is nothing to lift, and therefore nothing for a name to attach to.**
 
-**The strongest objection, named before it is answered.** *QCD's triplet labels are basis labels too, and its eight gluons are physical.* **True, and it is the point.** Even below $M_C$, $r\bar g$ is a coordinate on the adjoint of $\mathrm{SU}(3)$; what is physical there is the group, the dimension eight, the rank two, the exclusion of the singlet, and the invariant rates computed from them. **The letters are never physics at either scale.** What changes between the scales is not that the letters become real. **It is that below $M_C$ there is a group for the coordinates to be coordinates of, and above it there is not.**
+**The strongest objection, named before it is answered.** *QCD's triplet labels are basis labels too, and its eight gluons are physical.* **True, and it is the point.** Even below $M_{\mathrm{VR}}$, $r\bar g$ is a coordinate on the adjoint of $\mathrm{SU}(3)$; what is physical there is the group, the dimension eight, the rank two, the exclusion of the singlet, and the invariant rates computed from them. **The letters are never physics at either scale.** What changes between the scales is not that the letters become real. **It is that below $M_{\mathrm{VR}}$ there is a group for the coordinates to be coordinates of, and above it there is not.**
 
 ## What Is Real, and What Is Chosen
 
@@ -119,7 +119,7 @@ $$
 G=\mathrm{SU}(4),\qquad
 \dim_{\mathbb R}\mathfrak g=15,\qquad
 \operatorname{rank}\mathfrak g=3,\qquad
-m^{2}=0\ \text{for all fifteen above }M_C
+m^{2}=0\ \text{for all fifteen above }M_{\mathrm{VR}}
 \;}
 $$
 
@@ -142,7 +142,7 @@ $$
 
 ## One Statement That Must Not Be Carried Upward
 
-**The phrase that reads the labels as four group members is to be avoided.** It reads as a group with four lines, and above $M_C$ there is no strong group — there are four lines of one multiplet. **The correct pre-breaking sentence is: fifteen directions of one simple group, of which twelve move a line and three weight the lines.**
+**The phrase that reads the labels as four group members is to be avoided.** It reads as a group with four lines, and above $M_{\mathrm{VR}}$ there is no strong group — there are four lines of one multiplet. **The correct pre-breaking sentence is: fifteen directions of one simple group, of which twelve move a line and three weight the lines.**
 
 **"The fourth line" is a different phrase with a different status**, and the difference is worth keeping. It is shorthand for declaration (A), the statement that $e_t$ is the lepton line, and the corpus states it as one declaration rather than as a result. **A reader may keep the phrase provided the word *declaration* stays beside it.** Its content is which line is which; no measurement inside this article's scope decides that, and the algebra does not either.
 
@@ -160,14 +160,14 @@ $$
 | minus the singlet | $-1$ | $3$ |
 | roots and Cartan | $12+3$ | $15=\dim\mathfrak{su}(4)$ |
 | rank | independent diagonal directions | $3$ |
-| mass of every direction above $M_C$ | $\Xi_0=0$ | $0$ |
+| mass of every direction above $M_{\mathrm{VR}}$ | $\Xi_0=0$ | $0$ |
 | the two branchings of the same arithmetic | $4^{2}-1$, $3^{2}-1$ | $15$, $8$ |
 | the partition with the declaration | $8+1+6$, at the degenerate value of the frame | $15$ |
 | the partition without it | $12+3$ | $15$ |
 
 ## Summary
 
-**The fifteen labels are twelve ordered pairs and three diagonal directions, and none of them is a charge.** A pair names the two lines a direction connects; a diagonal names the weighting of a line. **The table is a chart of sixteen slots with the trace removed, and that is the whole of what the label means above $M_C$.**
+**The fifteen labels are twelve ordered pairs and three diagonal directions, and none of them is a charge.** A pair names the two lines a direction connects; a diagonal names the weighting of a line. **The table is a chart of sixteen slots with the trace removed, and that is the whole of what the label means above $M_{\mathrm{VR}}$.**
 
 **The labels are unobservable for two independent reasons.** They mix under a local transformation, so no invariant operator carries one; and the fifteen are exactly degenerate, so no rate or mass distinguishes one label from another. **A label a symmetry can rotate away is notation.**
 
@@ -179,15 +179,15 @@ $$
 
 | symbol | meaning |
 | --- | --- |
-| $(t,x,y,z)$ | the carrier basis above $M_C$ |
+| $(t,x,y,z)$ | the carrier basis above $M_{\mathrm{VR}}$ |
 | $(\ell,r,g,b)$ | the same four lines in line letters |
 | $E_{ij}$ | the direction moving line $j$ into line $i$, with $i\ne j$ |
 | $i\bar j$ | the cell label of $E_{ij}$ |
 | $iM_j$, $j=x,y,z$ | the three trace-free diagonal directions, the symmetric frame |
 | $iD$ | $i\sum_jM_j$, the trace direction, not one of the fifteen |
-| $D$ | $\operatorname{diag}(-3,1,1,1)$ up to normalisation, the direction the vacuum takes below $M_C$ |
-| $\Xi_0$ | the scalar's vacuum value, zero above $M_C$ |
-| $M_C$ | the scale of the restructuring |
+| $D$ | $\operatorname{diag}(-3,1,1,1)$ up to normalisation, the direction the vacuum takes below $M_{\mathrm{VR}}$ |
+| $\Xi_0$ | the scalar's vacuum value, zero above $M_{\mathrm{VR}}$ |
+| $M_{\mathrm{VR}}$ | the scale of the restructuring |
 | declaration (A) | the statement that $e_t$ is the lepton line |
 
 ## Further Reading

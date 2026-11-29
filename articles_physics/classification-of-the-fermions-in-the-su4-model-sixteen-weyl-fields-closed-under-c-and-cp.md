@@ -18,7 +18,7 @@ sixteen fields, thirty-two states, **closed under $C$ and, since $P$ maps the li
 
 **What this article is.** The fermion side of the classification and its conjugation: the count, the two octets, the $B-L$ assignment read off the grid, the anomaly cancellation as a count, and the conjugation as a permutation of the field set.
 
-**What this article is not.** It is not a flavour article and it says nothing about why there are three generations. Nor does it assign electric charge: **$Q$ needs the splitting of the copy index, which needs a weak factor and is therefore a statement about $M_C$**, and §*The Charge the Model Does Not Fix* says so explicitly.
+**What this article is not.** It is not a flavour article and it says nothing about why there are three generations. Nor does it assign electric charge: **$Q$ needs the splitting of the copy index, which needs a weak factor and is therefore a statement about $M_{\mathrm{VR}}$**, and §*The Charge the Model Does Not Fix* says so explicitly.
 
 ## The Count Is a Product, Not a Sum of Squares
 
@@ -60,7 +60,7 @@ $$
 
 **Three remarks about the pairing.**
 
-- **The two copies carry the same $B-L$ and the same triplet index.** That is the definition of an index: $\imath=1,2$ is a label the group does not see, so it cannot change an eigenvalue. **The splitting of the two copies happens below $M_C$**, and it is where the up/down and the neutrino/electron distinction is made.
+- **The two copies carry the same $B-L$ and the same triplet index.** That is the definition of an index: $\imath=1,2$ is a label the group does not see, so it cannot change an eigenvalue. **The splitting of the two copies happens below $M_{\mathrm{VR}}$**, and it is where the up/down and the neutrino/electron distinction is made.
 - **A massive fermion needs both halves.** $\mathbf4$ and $\bar{\mathbf4}$ are one Dirac field read twice; the electron is the pair, not either row alone. **So a count of fields is sixteen and a count of particles is fewer.**
 - **Three generations multiply the table by three**: forty-eight Weyl fields and ninety-six states. **The number of generations is not fixed by the grid.**
 
@@ -76,7 +76,7 @@ $$
 Q=T_3+\tfrac12\bigl(B-L\bigr),
 $$
 
-and the familiar charges come back — $0$ and $-1$ on the lepton line, $+\tfrac23$ and $-\tfrac13$ on each spatial line. **That equation belongs below $M_C$ and not here**: it is written where the weak factor is born as a side effect, and it is not used in this article's tables.
+and the familiar charges come back — $0$ and $-1$ on the lepton line, $+\tfrac23$ and $-\tfrac13$ on each spatial line. **That equation belongs below $M_{\mathrm{VR}}$ and not here**: it is written where the weak factor is born as a side effect, and it is not used in this article's tables.
 
 **Why the distinction is worth a section.** A table of $Q$ values in an $\mathrm{SU}(4)$-only article would be a table of charges that this model does not carry. **The honest column is the one above, and its fourth entry reads "not fixed".**
 
@@ -168,7 +168,7 @@ Closed under $C$ is not the same as closed under $CP$. **This model has both, be
 
 **Charge conjugation is a permutation of the sixteen, not an enlargement of them**, and $C^{2}=\mathbb 1$. **The content is vector-like, so the model is closed under $C$ and under $CP$** — a chiral pair would be closed under $CP$ only.
 
-**The model fixes $B-L$ and does not fix $Q$.** The Standard Model's charge table needs the splitting of the copy index, which the weak factor at $M_C$ supplies — and printing it here would be printing numbers this model does not carry.
+**The model fixes $B-L$ and does not fix $Q$.** The Standard Model's charge table needs the splitting of the copy index, which the weak factor at $M_{\mathrm{VR}}$ supplies — and printing it here would be printing numbers this model does not carry.
 
 **Three generations multiply the table by three, and the grid does not fix the number.**
 

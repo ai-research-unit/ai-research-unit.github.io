@@ -147,6 +147,7 @@ Its error is $\alpha/\pi$ for the electroweak sector and $\alpha_s/\pi$ for the 
 
 ## Further Reading
 
+- [Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html). The same corner for one carrier at a time, in the category's *Generalities*: why the cut falls on the amplitude's gradient, and why the ledger does not move.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements this article applies to itself.
 - [Classical Non-Relativistic: $\hbar\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The next move, and the one where the order matters.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Why $g-2$ is the commutator of two corners.

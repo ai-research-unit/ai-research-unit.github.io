@@ -10,7 +10,7 @@ $$
 g_4^{2}=4\pi\,\alpha_s(M_X) ,
 $$
 
-and then uses the value to turn the $K_L\to\mu e$ rate into a mass bound. **Nothing in the corpus integrates the same coupling upward.** Above $M_C$ the group is $\mathrm{SU}(4)$, the content is the fifteen connections, the sixteen Weyl fields and the scalar, and the coefficient that governs the coupling there is written nowhere. That coefficient is a two-line computation and its absence left the phase described but not computed.
+and then uses the value to turn the $K_L\to\mu e$ rate into a mass bound. **Nothing in the corpus integrates the same coupling upward.** Above $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(4)$, the content is the fifteen connections, the sixteen Weyl fields and the scalar, and the coefficient that governs the coupling there is written nowhere. That coefficient is a two-line computation and its absence left the phase described but not computed.
 
 **What this article supplies.**
 
@@ -46,21 +46,21 @@ $$
 
 **$g_4$ is one number for the whole group.** Three consequences follow and each is a departure from what a reader expects:
 
-- *No ratio to fix.* With one coupling there is no $\alpha_1/\alpha_2$ to match and no unification condition to impose; the matching at $M_C$ is a set of equalities among derived couplings and not a constraint on $g_4$.
+- *No ratio to fix.* With one coupling there is no $\alpha_1/\alpha_2$ to match and no unification condition to impose; the matching at $M_{\mathrm{VR}}$ is a set of equalities among derived couplings and not a constraint on $g_4$.
 - *No free parameter in the connection.* The value enters every vertex and every rate, so a measurement of any one of them fixes it. The corpus uses $K_L\to\mu e$, because it is the one channel the model predicts at tree level with no unknown matrix beyond the generation entries.
 - *Nothing for it to protect.* $\rho=1$ at tree level is unaffected by the value of $g_4$ and is not a relation among couplings; it is a property of the scalar sector, and [The Custodial Symmetry and the $\rho$ Parameter](custodial-symmetry-and-the-rho-parameter.html) owns that argument and states what it does and does not establish.
 
-**The value is imported, and the import is not a derivation.** $\alpha_s(M_X)$ is obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content. **That running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s**, so the identification $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching statement: it says the two theories are the same theory at $M_X$. **The corpus imposes it at $M_X$ while a strict matching is at $M_C$**, and the two differ by one interval of running.
+**The value is imported, and the import is not a derivation.** $\alpha_s(M_X)$ is obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content. **That running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s**, so the identification $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching statement: it says the two theories are the same theory at $M_X$. **The corpus imposes it at $M_X$ while a strict matching is at $M_{\mathrm{VR}}$**, and the two differ by one interval of running.
 
-**How large the difference is.** Between $M_C$ and $M_X$ the strong coupling runs with $b_0=7$ at six flavours and the primordial coupling with $b_0=\tfrac{26}{3}$, so the two inverse couplings separate by
+**How large the difference is.** Between $M_{\mathrm{VR}}$ and $M_X$ the strong coupling runs with $b_0=7$ at six flavours and the primordial coupling with $b_0=\tfrac{26}{3}$, so the two inverse couplings separate by
 
 $$
-\Delta\Bigl(\frac{1}{\alpha}\Bigr)=\frac{\tfrac{26}{3}-7}{2\pi}\ln\frac{M_X}{M_C}=0.265\,\ln\frac{M_X}{M_C} .
+\Delta\Bigl(\frac{1}{\alpha}\Bigr)=\frac{\tfrac{26}{3}-7}{2\pi}\ln\frac{M_X}{M_{\mathrm{VR}}}=0.265\,\ln\frac{M_X}{M_{\mathrm{VR}}} .
 $$
 
-**The size, in three cases.** At the corpus's own pair, $M_X=2.33\times10^{5}\ \mathrm{GeV}$ and $M_C=2.5\times10^{5}\ \mathrm{GeV}$, $\lvert\ln(M_X/M_C)\rvert=0.071$, so the shift is $0.019$ against $1/\alpha_4\approx17.2$, a tenth of a per cent. **For a factor of two it is $0.18$, or one per cent**, and for $M_C$ a decade above $M_X$ it is $0.61$, or $3.5$ per cent. **The sign is not fixed, because the ordering of the two scales is not**: the first two cases are smaller than the two-loop term the article omits and the third is comparable to it. The corpus's choice of scale is therefore consistent with its own truncation, and it is stated here so that no later article has to guess which scale the identification uses.
+**The size, in three cases.** At the corpus's own pair, $M_X=2.33\times10^{5}\ \mathrm{GeV}$ and $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$, $\lvert\ln(M_X/M_{\mathrm{VR}})\rvert=0.071$, so the shift is $0.019$ against $1/\alpha_4\approx17.2$, a tenth of a per cent. **For a factor of two it is $0.18$, or one per cent**, and for $M_{\mathrm{VR}}$ a decade above $M_X$ it is $0.61$, or $3.5$ per cent. **The sign is not fixed, because the ordering of the two scales is not**: the first two cases are smaller than the two-loop term the article omits and the third is comparable to it. The corpus's choice of scale is therefore consistent with its own truncation, and it is stated here so that no later article has to guess which scale the identification uses.
 
-## The Coefficient Above $M_C$
+## The Coefficient Above $M_{\mathrm{VR}}$
 
 **One formula, three contributions, and the answer is a simple fraction.**
 
@@ -77,7 +77,7 @@ with $C_{A}=N=4$ for $\mathrm{SU}(4)$, $T_{R}=\tfrac12$ for a fundamental fermio
 | the scalar | $T_{S}=4$ | $\mathbf{15}\oplus\mathbf1$, sixteen real | $-\tfrac{2}{3}=-0.667$ |
 | **total** | | | $\mathbf{\tfrac{26}{3}=8.667}$ |
 
-**Why the fermion count is eight and not sixteen.** A Weyl field contributes half a Dirac field's screening, and the sixteen Weyl fields are eight Dirac fields once the copies are paired. **The pairing is exact above $M_C$**, because the content is vector-like there and a Dirac field is what a pair of conjugate Weyl fields is. The count is explicit: the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, so the two quartets and the two antiquartets pair as $2\times(\mathbf4+\bar{\mathbf4})=8$, each Dirac field being one $\mathbf4$ Weyl field and one $\bar{\mathbf4}$ Weyl field. **Below $M_C$ the count changes** and the same sixteen fields are counted with the Standard Model's hypercharges; that running is the coupling article's and not this one's.
+**Why the fermion count is eight and not sixteen.** A Weyl field contributes half a Dirac field's screening, and the sixteen Weyl fields are eight Dirac fields once the copies are paired. **The pairing is exact above $M_{\mathrm{VR}}$**, because the content is vector-like there and a Dirac field is what a pair of conjugate Weyl fields is. The count is explicit: the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, so the two quartets and the two antiquartets pair as $2\times(\mathbf4+\bar{\mathbf4})=8$, each Dirac field being one $\mathbf4$ Weyl field and one $\bar{\mathbf4}$ Weyl field. **Below $M_{\mathrm{VR}}$ the count changes** and the same sixteen fields are counted with the Standard Model's hypercharges; that running is the coupling article's and not this one's.
 
 **Why the scalar term is two thirds.** The scalar is $\mathbf{15}\oplus\mathbf1$ in the indices, so its Dynkin index is that of the adjoint, $T_{S}=C_{A}=4$, plus the singlet's zero:
 
@@ -106,7 +106,7 @@ $$
 **Three quantities the representation decides and $b_0$ does not see.**
 
 - *How the connection acts on $Ξ$*: the commutator $[T_{a},Ξ]$, fixed by the matrix index, and not a multiplication.
-- *How many directions are eaten at $M_C$*: six, one per broken generator of $\mathrm{SU}(4)$.
+- *How many directions are eaten at $M_{\mathrm{VR}}$*: six, one per broken generator of $\mathrm{SU}(4)$.
 - *How many components survive*: ten, of which eight are a octet.
 
 **All three are the scalar articles' and none of them enters the running.** This article computes the coefficient, states which content it counts, and cites the census for everything else.
@@ -139,7 +139,7 @@ $$
 
 **Every entry is the line evaluated, not a fit.** The slope between any two rows is $1.379$, and the fall from $0.058$ to $0.0165$ over fourteen decades is the whole content of the coefficient.
 
-**Going down instead of up, and why the table stops at $M_X$.** The same line continued downward gives a *larger* coupling, and at $1\ \mathrm{TeV}$ it gives $\alpha_4=0.103$ — **a forbidden extrapolation, quoted only to show the direction, because below $M_C$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's.** The line is drawn only where the phase it belongs to exists.
+**Going down instead of up, and why the table stops at $M_X$.** The same line continued downward gives a *larger* coupling, and at $1\ \mathrm{TeV}$ it gives $\alpha_4=0.103$ — **a forbidden extrapolation, quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's.** The line is drawn only where the phase it belongs to exists.
 
 ## What the Running Says About the Phase
 
@@ -147,10 +147,10 @@ $$
 
 - *The phase is weakly coupled at the restructuring.* $\alpha_4(M_X)=0.058$, so $\alpha_4/\pi=0.018$ and the one-loop expansion is good to a few per cent. **The two-loop term is about two per cent of the change**: one loop misses two by ten per cent at $\alpha_s\approx0.3$, the relative size scales as $\alpha$, and $10\%\times0.058/0.3\approx2\%$. **This is what makes the tree-level rates of the Feynman-rules article legitimate**, and it is the reason no resummation appears anywhere in the primordial block.
 - *The phase is asymptotically free.* $b_0=\tfrac{26}{3}>0$, so $\alpha_4\to0$ as $\mu\to\infty$. The primordial force does not grow at short distances, and no Landau-pole cosmology is available to it: an asymptotically free sector cannot be strongly coupled in the early universe, so it can drive neither a confining restructuring nor a thermal relic abundance through its own connection interactions.
-- *The coupling is weakest where the content is heaviest.* Antiscreening wins because the matter above $M_C$ is more than the Standard Model's per connection, and the coupling at $M_P$ is under a third of its value at $M_X$. **A unified description at a high scale would therefore be a weakly coupled one**, which is the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
-- *Nothing confines, and the coefficient is why.* A confining phase needs the coupling to grow at long distances; here it grows downward only, and the phase ends at $M_C$ before the growth matters. **This is the quantitative half of *No Confinement Above $M_C$: Eleven E-Folds of Perturbative Coupling***, which supplies the mechanism and cites this article for the number.
+- *The coupling is weakest where the content is heaviest.* Antiscreening wins because the matter above $M_{\mathrm{VR}}$ is more than the Standard Model's per connection, and the coupling at $M_P$ is under a third of its value at $M_X$. **A unified description at a high scale would therefore be a weakly coupled one**, which is the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
+- *Nothing confines, and the coefficient is why.* A confining phase needs the coupling to grow at long distances; here it grows downward only, and the phase ends at $M_{\mathrm{VR}}$ before the growth matters. **This is the quantitative half of *No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling***, which supplies the mechanism and cites this article for the number.
 
-**What the running does not say.** It does not say that the three Standard Model couplings meet. **They do not, and the meeting is not a goal of the model**: $g_4$ is one number and the three below $M_C$ are derived from it by the matching relations, so a "unification" statement would be a statement about the matching and not about a crossing of lines. The corpus's coupling article draws the same distinction from the other side.
+**What the running does not say.** It does not say that the three Standard Model couplings meet. **They do not, and the meeting is not a goal of the model**: $g_4$ is one number and the three below $M_{\mathrm{VR}}$ are derived from it by the matching relations, so a "unification" statement would be a statement about the matching and not about a crossing of lines. The corpus's coupling article draws the same distinction from the other side.
 
 ## The Pole Below the Restructuring
 
@@ -165,8 +165,8 @@ $$
 
 **The pole is real arithmetic and not a physical object.** Three sentences fix its status:
 
-- *It lies below $M_C$.* $M_C\gtrsim2.5\times10^{5}\ \mathrm{GeV}$ by the leptoquark bound, five and a half decades above the pole.
-- *Below $M_C$ the coefficient is neither $\tfrac{26}{3}$ nor constant.* It is the Standard Model's, $7$ with six flavours and $5$ with five, and the line of this article is not the line the theory follows.
+- *It lies below $M_{\mathrm{VR}}$.* $M_{\mathrm{VR}}\gtrsim2.5\times10^{5}\ \mathrm{GeV}$ by the leptoquark bound, five and a half decades above the pole.
+- *Below $M_{\mathrm{VR}}$ the coefficient is neither $\tfrac{26}{3}$ nor constant.* It is the Standard Model's, $7$ with six flavours and $5$ with five, and the line of this article is not the line the theory follows.
 - *So the pole is a boundary of the description.* It marks where the primordial phase would become strong if it were extended, and the theory does not extend it. **It is the same kind of object as the Landau pole of QED, which the asymptotic-freedom article puts at $1.6\times10^{270}\ \mathrm{J}$**: a zero of a one-loop line, at a scale the truncation abandoned long before. **It is not the same kind of object as QCD's coupling reaching order one at $0.111\ \mathrm{GeV}$**: that one is physical, because the strong sector confines and the scale measures it, and nothing here does.
 
 **What would be wrong is to read the pole as a prediction of new physics.** A confining or strong-coupling regime at $885\ \mathrm{MeV}$ is excluded by the Standard Model's own success there, and the exclusion is a statement that the primordial phase has already ended, not a tension in the model.
@@ -183,7 +183,7 @@ $$
 | $\alpha_4(M_P)=0.0165$ | computed, one logarithm from the imported value |
 | the pole at $885\ \mathrm{MeV}$ | computed arithmetic, with no physical reading |
 
-**Only one line is data.** The article's claim is not that the primordial coupling is predicted; it is that, given the one imported number, everything else about the coupling above $M_C$ follows and nothing else is free. **That is the difference between a coupling and a parameter**, and it is the sense in which the model has one of the first and not one of the second.
+**Only one line is data.** The article's claim is not that the primordial coupling is predicted; it is that, given the one imported number, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free. **That is the difference between a coupling and a parameter**, and it is the sense in which the model has one of the first and not one of the second.
 
 ## The Checks
 
@@ -203,19 +203,19 @@ $$
 | $1/\alpha_4(M_P)$ at $1.22\times10^{19}\ \mathrm{GeV}$ | $60.79$ |
 | $\mu_{\mathrm{pole}}$ | $885\ \mathrm{MeV}$ |
 
-**The sum $14.667-5.333-0.667=8.667$ is the check that matters**, because each of the three terms is computed from a Dynkin index and a count rather than quoted. **The scalar term is the one that has changed** with the model's content, and the table of §*The Coefficient Above $M_C$* shows the three candidates side by side so that the difference is visible rather than asserted.
+**The sum $14.667-5.333-0.667=8.667$ is the check that matters**, because each of the three terms is computed from a Dynkin index and a count rather than quoted. **The scalar term is the one that has changed** with the model's content, and the table of §*The Coefficient Above $M_{\mathrm{VR}}$* shows the three candidates side by side so that the difference is visible rather than asserted.
 
 ## Summary
 
-The model has one connection coupling and this article computes what it does above $M_C$. **$b_0=\tfrac{26}{3}$**, from $\tfrac{44}{3}$ for the fifteen connections, $-\tfrac{16}{3}$ for the sixteen Weyl fields read as eight Dirac fields, and $-\tfrac23$ for the scalar, the last of which is the adjoint Dynkin index of a sixteen-component Hermitian multiplet taken at the weight of a real field.
+The model has one connection coupling and this article computes what it does above $M_{\mathrm{VR}}$. **$b_0=\tfrac{26}{3}$**, from $\tfrac{44}{3}$ for the fifteen connections, $-\tfrac{16}{3}$ for the sixteen Weyl fields read as eight Dirac fields, and $-\tfrac23$ for the scalar, the last of which is the adjoint Dynkin index of a sixteen-component Hermitian multiplet taken at the weight of a real field.
 
 **The running faces up.** $b_0>0$, so $\alpha_4$ falls from $0.0581$ at $M_X$ to $0.0165$ at the Planck scale, and the primordial phase is asymptotically free and weakly coupled everywhere it exists. **That is what makes the tree-level rates of the block legitimate and what forbids a confining primordial phase.**
 
 **The coefficient is a diagnostic of the scalar sector.** Sixteen real components give $\tfrac{26}{3}$; a complex matrix doubles the term and gives $8$; a further label doubles it again and gives $\tfrac{20}{3}$. **Each doubling doubles the scalar term**, by $\tfrac23$ and then by $\tfrac43$, which is larger than the two-loop term the article omits, so the scalar count is not decoration in this section.
 
-**The value is imported and the running is computed.** $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching to measured data; the coefficient, the solution and the numbers are not. **The import is exact at $M_X$ and approximate as a matching at $M_C$**, by a tenth of a per cent at the corpus's own pair of scales and by one per cent for a factor of two between them, which is far inside the truncation the article already declares.
+**The value is imported and the running is computed.** $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching to measured data; the coefficient, the solution and the numbers are not. **The import is exact at $M_X$ and approximate as a matching at $M_{\mathrm{VR}}$**, by a tenth of a per cent at the corpus's own pair of scales and by one per cent for a factor of two between them, which is far inside the truncation the article already declares.
 
-**The Landau pole at $885\ \mathrm{MeV}$ is arithmetic and not physics.** It lies five and a half decades below $M_C$, where the coefficient is the Standard Model's and the line of this article is not the line the theory follows.
+**The Landau pole at $885\ \mathrm{MeV}$ is arithmetic and not physics.** It lies five and a half decades below $M_{\mathrm{VR}}$, where the coefficient is the Standard Model's and the line of this article is not the line the theory follows.
 
 ## Summary of Notation
 
@@ -230,7 +230,7 @@ The model has one connection coupling and this article computes what it does abo
 | $N_{f}=8$ | Dirac fermions, the sixteen Weyl fields paired |
 | $n_{s}=1$ | Real scalar multiplet, the Hermitian $\mathbf{15}\oplus\mathbf1$ of sixteen real components |
 | $M_X$ | The leptoquark scale, $\gtrsim3.7\times10^{-5}\ \mathrm{J}=2.3\times10^{5}\ \mathrm{GeV}$ |
-| $M_C$ | The restructuring scale, above the leptoquark bound |
+| $M_{\mathrm{VR}}$ | The restructuring scale, above the leptoquark bound |
 | $M_{P}$ | $1.22\times10^{19}\ \mathrm{GeV}$, used only as a far end |
 | $\mu_{\mathrm{pole}}$ | $885\ \mathrm{MeV}$, the zero of the extended one-loop line |
 | $\zeta$ | The fixing parameter of the corpus's propagators; absent from everything in this article, which needs no fixing the representative |
@@ -241,7 +241,7 @@ The model has one connection coupling and this article computes what it does abo
 - [The $\mathrm{SU}(4)$ Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-su4-model-four-lines-fifteen-generators-one-declaration.html). The content whose Dynkin indices the coefficient counts.
 - [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The action the coupling multiplies, and the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ this article assumes.
 - [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The same line for $\mathrm{SU}(3)$, whose coefficient $11-\tfrac23N_f$ this article's $b_0=\tfrac{26}{3}$ is set beside, and the QED Landau pole this article's pole is compared to.
-- [No Confinement Above $M_C$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The mechanism, which cites this article for the number.
+- [No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The mechanism, which cites this article for the number.
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). The census that fixes the scalar content the coefficient counts, and the article that establishes the multiplet is one Hermitian matrix and not a complex one.
 - [The Custodial Symmetry and the $\rho$ Parameter](custodial-symmetry-and-the-rho-parameter.html). What $\rho=1$ does and does not rest on here, which is a statement about the scalar sector and not about $g_4$.
-- [The Threshold Scales: $M_C$, $M_W$ and What Would Fix Them](the-threshold-scales.html). The free scale this article takes from the leptoquark bound.
+- [The Threshold Scales: $M_{\mathrm{VR}}$, $M_W$ and What Would Fix Them](the-threshold-scales.html). The free scale this article takes from the leptoquark bound.

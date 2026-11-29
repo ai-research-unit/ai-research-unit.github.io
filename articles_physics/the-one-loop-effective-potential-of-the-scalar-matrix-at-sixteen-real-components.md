@@ -161,7 +161,7 @@ $$
 
 **The comparison with the doublet is the article's useful output.** A claim that the matrix sector is "bigger" becomes a number: three, from sixteen components instead of four and mass ratios of three halves against three and one.
 
-**And the boundary is stated rather than crossed.** The coefficient is computed at one background direction, at one loop, without resummation, and the phase's actual restructuring is many orders of magnitude away in field. **The number is a coefficient and not a prediction of $M_C$.**
+**And the boundary is stated rather than crossed.** The coefficient is computed at one background direction, at one loop, without resummation, and the phase's actual restructuring is many orders of magnitude away in field. **The number is a coefficient and not a prediction of $M_{\mathrm{VR}}$.**
 
 ## Summary of Notation
 

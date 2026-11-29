@@ -1,4 +1,4 @@
-# __The Canonical Basis Above $M_C$: One Rescaling, Three Costs and the Numbers That Are Not Invariants__
+# __The Canonical Basis Above $M_{\mathrm{VR}}$: One Rescaling, Three Costs and the Numbers That Are Not Invariants__
 
 ## Introduction
 
@@ -128,7 +128,7 @@ One rescaling of the trace mode costs the kinetic coefficient a factor $(1+4b)^{
 
 ## Further Reading
 
-- [The Census Above $M_C$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)
-- [The Coefficients Above $M_C$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html)
+- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html)
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html)
 - [The Lagrangian and the Scalar Matrix](the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics.html)

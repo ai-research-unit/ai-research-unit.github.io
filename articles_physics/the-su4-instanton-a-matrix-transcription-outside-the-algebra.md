@@ -13,13 +13,13 @@ e^{-S}=1.1\times10^{-47},\qquad
 \theta_{4}\ \text{periodic with period }2\pi .\;}
 $$
 
-**The instanton exists, is enormous, and is transcribed rather than derived.** Its action is fixed by the same coupling that runs in [The Primordial Coupling](the-primordial-coupling.html), and the $\theta_4$ that weights it is a free coefficient of the Lagrangian — **and, as the last section shows, a redundant one above $M_C$, where the sixteen are massless.**
+**The instanton exists, is enormous, and is transcribed rather than derived.** Its action is fixed by the same coupling that runs in [The Primordial Coupling](the-primordial-coupling.html), and the $\theta_4$ that weights it is a free coefficient of the Lagrangian — **and, as the last section shows, a redundant one above $M_{\mathrm{VR}}$, where the sixteen are massless.**
 
 **Why "outside the algebra" and not merely "hard".** The instanton is a configuration of a connection on a four-dimensional space whose second Chern number is one. **Its existence is a statement about a $4\times4$ matrix field and about $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$**, and the algebra $\mathbb{B}$ has compact group $\mathrm{U}(2)$ of real dimension four — far too small to contain fifteen generators, let alone a winding sector of them. **The instanton therefore stands exactly where the action stands: on the transcribed side of the ceiling**, and this article is where that placement is made explicit.
 
 **What this article does.** It writes the topological term, computes the action and the suppression, counts the moduli, states the size-modulus cutoff, and locates the whole construction relative to the algebra.
 
-**What it does not do.** It does not compute the $\theta_4$ dependence of any observable, does not build a dilute-gas model, and does not discuss the strong-$CP$ problem except to say why it does not arise above $M_C$.
+**What it does not do.** It does not compute the $\theta_4$ dependence of any observable, does not build a dilute-gas model, and does not discuss the strong-$CP$ problem except to say why it does not arise above $M_{\mathrm{VR}}$.
 
 ## The Topological Term
 
@@ -45,7 +45,7 @@ with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ in the first form — *
 
 **The coefficient $\theta_4$ is free and the group does not fix it.** A total derivative does not affect the equations of motion, but it does affect the action of a configuration with nonzero winding, **so $\theta_4$ weights every winding sector and no argument in the group selects its value.** The $2\pi$ periodicity follows from the integrality above: a sector of winding $n$ carries the weight $e^{i\theta_4 n}$, and shifting $\theta_4$ by $2\pi$ multiplies it by $e^{2\pi i n}=1$, **for every integer $n$ at once — which is what makes the shift a symmetry of the whole sum and not of one term.**
 
-**Whether that weight is observable is a separate question**, and it is the one the last section answers: the term is present in the Lagrangian and, above $M_C$, removable from the phase.
+**Whether that weight is observable is a separate question**, and it is the one the last section answers: the term is present in the Lagrangian and, above $M_{\mathrm{VR}}$, removable from the phase.
 
 **Why the trace is the matrix trace and not a sum over generators.** $\operatorname{tr}(\mathbb{F}\tilde{\mathbb{F}})=\frac12F_{a}\tilde F_{a}$ by the normalisation, so the two agree as densities; **but the integrality statement is about the matrix trace of a bundle, and the sum over generators carries no bundle.** The distinction is the same one the parent article makes about the action's density, and it is sharper here: **a sum over fifteen generators of fifteen numbers is not a Chern class.**
 
@@ -74,14 +74,14 @@ $$
 **So smaller instantons have larger action and are more suppressed**, and the density $dn\sim d\rho\,\rho^{-5}e^{-S(\rho)}$ is dominated by the largest allowed size. **The largest allowed size is set by the phase's own end:**
 
 $$
-\rho_{\mathrm{inst}}\lesssim\frac{1}{M_C},
+\rho_{\mathrm{inst}}\lesssim\frac{1}{M_{\mathrm{VR}}},
 $$
 
 **because an instanton larger than the restructuring scale would have to live in a phase that does not exist there.** That is the cutoff, and it is a statement about the model and not about the integral.
 
-**What the number means, stated without inflation.** $1.1\times10^{-47}$ per unit four-volume in units of $M_C$ is not zero, and in a cosmological setting it would matter; **inside the phase, no observable of the block depends on it at any accuracy the block claims, and the warrant is one line: every instanton-induced quantity carries at least one factor of $e^{-S}$, and $10^{-47}$ is forty-five orders below the few per cent at which the one-loop running is known.** The article's point is not that the effect is negligible but that it is computable and large, **which is the opposite of the usual situation in a strongly coupled theory where the semi-classical expansion fails.**
+**What the number means, stated without inflation.** $1.1\times10^{-47}$ per unit four-volume in units of $M_{\mathrm{VR}}$ is not zero, and in a cosmological setting it would matter; **inside the phase, no observable of the block depends on it at any accuracy the block claims, and the warrant is one line: every instanton-induced quantity carries at least one factor of $e^{-S}$, and $10^{-47}$ is forty-five orders below the few per cent at which the one-loop running is known.** The article's point is not that the effect is negligible but that it is computable and large, **which is the opposite of the usual situation in a strongly coupled theory where the semi-classical expansion fails.**
 
-**The value at the restructuring, for completeness.** $S(M_C)=2\pi/\alpha_4(M_C)=2\pi/0.05776=108.8$, **six tenths larger than at $M_X$**, because the coupling has barely moved over the interval between them. **The suppression is the same to two significant figures everywhere in the phase**, which is why the article quotes one number.
+**The value at the restructuring, for completeness.** $S(M_{\mathrm{VR}})=2\pi/\alpha_4(M_{\mathrm{VR}})=2\pi/0.05776=108.8$, **six tenths larger than at $M_X$**, because the coupling has barely moved over the interval between them. **The suppression is the same to two significant figures everywhere in the phase**, which is why the article quotes one number.
 
 ## The Moduli
 
@@ -119,7 +119,7 @@ $$
 - *It is free in the Lagrangian.* No argument in the corpus fixes $\theta_4$; the group admits the term and nothing selects its coefficient.
 - *It is not the strong-$CP$ parameter.* QCD's $\bar\theta$ is bounded below $10^{-10}$ by the neutron's electric dipole moment; **$\theta_4$ has no such measurement because the phase is not the one we live in**, and the two parameters are unrelated.
 - *It is unobservable in this phase.* The phase does not extend to any scale at which it is measured — **and, more strongly, it is removable there**, which is what the next subsection shows.
-- *There is no axion in the model, and none is needed.* A Peccei–Quinn field would be a new scalar at a new scale and the content is fixed at two fields; **but the absence is not a price paid, because the parameter such a field would relax is not physical above $M_C$.**
+- *There is no axion in the model, and none is needed.* A Peccei–Quinn field would be a new scalar at a new scale and the content is fixed at two fields; **but the absence is not a price paid, because the parameter such a field would relax is not physical above $M_{\mathrm{VR}}$.**
 
 ### The Anomaly Makes $\theta_4$ Removable, Not Physical
 
@@ -128,11 +128,11 @@ $$
 - *The anomaly.* The triangle of three fixing condition currents vanishes for this content, because $\mathbf4$ and $\bar{\mathbf4}$ contribute oppositely and appear in equal number: $2A(\mathbf4)+2A(\bar{\mathbf4})=0$. **That is what makes the theory consistent**, and it is what *The $\mathrm{SU}(4)$ Model* proves by counting.
 - *The axial anomaly.* The divergence of the axial current is proportional to $(g_4^{2}/16\pi^{2})\operatorname{tr}(F\tilde F)\sum_{f}2T(R_{f})$, **and every term in that sum is positive.** The two chiralities of a Dirac field add here instead of cancelling, so the coefficient is eight times a single fundamental Dirac field's, and it is not zero.
 
-**So a chiral rotation does shift $\theta_4$, and above $M_C$ the shift costs nothing.** The sixteen are massless there: no Yukawa, because $\langle\Xi\rangle=0$, and no mass term, because the model sets $m=0$. A rotation that multiplies the $\mathbf4$ by $e^{i\alpha}$ and the $\bar{\mathbf4}$ by $e^{-i\alpha}$ then changes nothing in the Lagrangian except $\theta_4\to\theta_4+c\alpha$ with $c\ne0$, and $\alpha$ can be chosen to carry $\theta_4$ to zero. **Above $M_C$, then, $\theta_4$ is a coefficient of the Lagrangian and not a parameter of the phase.** The invariant is $\bar\theta_4=\theta_4+\arg\det m$, and setting $m=0$ fixes $\bar\theta_4$ at zero.
+**So a chiral rotation does shift $\theta_4$, and above $M_{\mathrm{VR}}$ the shift costs nothing.** The sixteen are massless there: no Yukawa, because $\langle\Xi\rangle=0$, and no mass term, because the model sets $m=0$. A rotation that multiplies the $\mathbf4$ by $e^{i\alpha}$ and the $\bar{\mathbf4}$ by $e^{-i\alpha}$ then changes nothing in the Lagrangian except $\theta_4\to\theta_4+c\alpha$ with $c\ne0$, and $\alpha$ can be chosen to carry $\theta_4$ to zero. **Above $M_{\mathrm{VR}}$, then, $\theta_4$ is a coefficient of the Lagrangian and not a parameter of the phase.** The invariant is $\bar\theta_4=\theta_4+\arg\det m$, and setting $m=0$ fixes $\bar\theta_4$ at zero.
 
 **What would make it physical is the mass term the phase does not write.** With massive fermions the rotation moves the phases of $m$ instead of removing $\theta_4$, and $\bar\theta_4$ becomes a genuine parameter — **that is QCD's situation and not this phase's.** Even then its effects would be weighted by $e^{-S}=1.1\times10^{-47}$, the estimate the previous section supplies.
 
-**Two consequences, and both simplify the list above.** The unobservability is exact rather than an estimate: there is no $\theta_4$ dependence to suppress at $10^{-47}$. **And the missing axion is a non-issue rather than a cost** — a Peccei–Quinn field exists to relax a parameter, and this phase has none to relax. **The corpus does not thereby solve the strong-$CP$ problem**: $\theta_4$ above $M_C$ is not $\bar\theta$ below it, and the Standard Model's is the axion article's subject.
+**Two consequences, and both simplify the list above.** The unobservability is exact rather than an estimate: there is no $\theta_4$ dependence to suppress at $10^{-47}$. **And the missing axion is a non-issue rather than a cost** — a Peccei–Quinn field exists to relax a parameter, and this phase has none to relax. **The corpus does not thereby solve the strong-$CP$ problem**: $\theta_4$ above $M_{\mathrm{VR}}$ is not $\bar\theta$ below it, and the Standard Model's is the axion article's subject.
 
 ## The Checks
 
@@ -142,11 +142,11 @@ $$
 | the action | $8\pi^{2}/g_4^{2}$ | $108.2$ |
 | the same from $\alpha_4$ | $2\pi/\alpha_4(M_X)$ | $108.2$ |
 | the suppression | $e^{-108.2}$ | $1.1\times10^{-47}$ |
-| the action at $M_C$ | $2\pi/\alpha_4(M_C)$ at $0.05776$ | $108.8$ |
+| the action at $M_{\mathrm{VR}}$ | $2\pi/\alpha_4(M_{\mathrm{VR}})$ at $0.05776$ | $108.8$ |
 | the moduli | $4N$ with $N=4$ | $16=4+1+11$ |
 | the orientation count | $15-\dim[\mathrm{SU}(2)^{2}\times\mathrm{U}(1)]+3$ | $15-7+3=11$ |
 | the excited generators | an $\mathrm{su}(2)$ inside $\mathrm{su}(4)$ | $3$ of $15$, in one representative |
-| the size cutoff | the phase's end | $\rho\lesssim1/M_C$ |
+| the size cutoff | the phase's end | $\rho\lesssim1/M_{\mathrm{VR}}$ |
 | the $\theta_4$ period | $e^{2\pi i n}=1$ for integer $n$ | $2\pi$ |
 | the anomaly | $2A(\mathbf4)+2A(\bar{\mathbf4})$ | $0$ |
 | the axial coefficient | one per Weyl pair, all positive | $8$, not $0$ |
@@ -155,9 +155,9 @@ $$
 
 **The primordial phase has instantons with action $108.2$, and the exponential is $1.1\times10^{-47}$.** The number is fixed by the same coupling that runs in the rest of the block, and it is the largest exponent the block contains.
 
-**Sixteen moduli, eleven of them orientation**, because the solution is an $\mathrm{SU}(2)$ inside $\mathrm{SU}(4)$ and excites three generators at a time, in the representative that shows it. **The size modulus is cut off at $1/M_C$**, by the phase ending and not by the integral.
+**Sixteen moduli, eleven of them orientation**, because the solution is an $\mathrm{SU}(2)$ inside $\mathrm{SU}(4)$ and excites three generators at a time, in the representative that shows it. **The size modulus is cut off at $1/M_{\mathrm{VR}}$**, by the phase ending and not by the integral.
 
-**$\theta_4$ is free in the Lagrangian with a $2\pi$ period, and redundant above $M_C$**: the anomaly cancels, the axial one does not, and massless fermions let the rotation remove the angle. **The strong-$CP$ problem is neither solved nor inherited** — $\theta_4$ is not $\bar\theta$, and the Standard Model's is another article's.
+**$\theta_4$ is free in the Lagrangian with a $2\pi$ period, and redundant above $M_{\mathrm{VR}}$**: the anomaly cancels, the axial one does not, and massless fermions let the rotation remove the angle. **The strong-$CP$ problem is neither solved nor inherited** — $\theta_4$ is not $\bar\theta$, and the Standard Model's is another article's.
 
 **And the whole construction is transcribed.** Winding numbers need a group with a three-sphere's worth of topology; $\mathrm{U}(2)$ has dimension four and fifteen generators do not fit in it. **The instanton is the clearest case in the corpus of a transcribed object with no derived counterpart**, and stating that is more useful than deriving a number that the algebra cannot hold.
 
@@ -167,7 +167,7 @@ $$
 | --- | --- |
 | $\mathbb{F}_{\imath\jmath}$ | $\sum_{a}F_{a,\imath\jmath}t_{a}$, the matrix-valued curvature, Hermitian |
 | $\tilde{\mathbb{F}}$ | its dual, $\tfrac12\varepsilon\,\mathbb{F}$ |
-| $\theta_{4}$ | the coefficient of the topological term: free in the Lagrangian, period $2\pi$, redundant above $M_C$ |
+| $\theta_{4}$ | the coefficient of the topological term: free in the Lagrangian, period $2\pi$, redundant above $M_{\mathrm{VR}}$ |
 | $\bar\theta_4$ | $\theta_4+\arg\det m$, the rotation-invariant combination, zero here because $m=0$ |
 | $S_{\mathrm{inst}}$ | $8\pi^{2}/g_4^{2}$, the instanton action |
 | $\rho$ | the instanton's size modulus |
@@ -177,7 +177,7 @@ $$
 
 - [The Lagrangian and the Primordial Force](the-lagrangian-and-the-primordial-force.html). The term $\theta_4$ multiplies, and the trace-versus-pairing argument this article inherits.
 - [The Primordial Coupling](the-primordial-coupling.html). The $\alpha_4$ from which the action is computed.
-- [The Sixteen Weyl Fields Above $M_C$](the-sixteen-weyl-fields-above-m-c.html). The masslessness that makes $\theta_4$ removable, and the $m=0$ the removability is a statement about.
+- [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). The masslessness that makes $\theta_4$ removable, and the $m=0$ the removability is a statement about.
 - [The Axion and the Peccei–Quinn Mechanism](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html). The parameter $\theta_4$ is not.
-- [No Confinement Above $M_C$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The perturbative phase this non-perturbative sector sits in without changing.
+- [No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The perturbative phase this non-perturbative sector sits in without changing.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The ceiling this article places the instanton under.

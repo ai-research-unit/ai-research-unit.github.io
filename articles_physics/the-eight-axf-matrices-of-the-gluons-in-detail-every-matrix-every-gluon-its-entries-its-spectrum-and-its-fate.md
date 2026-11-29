@@ -14,7 +14,7 @@ $$
 
 **Every array printed below is anti-Hermitian and traceless**, so every one of them is a direction of $\mathfrak{su}(4)$ and not an operator on a complex vector space that happens to have the right size. **That is the whole reason the eight can be printed at all**: they are directions of the algebra the model has, and [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html) is where the carrier's ceiling is stated.
 
-**What this article does not claim.** The eight are directions of $\mathfrak{su}(4)$ at every scale. **Above $M_C$ no $\mathrm{SU}(3)$ is a factor**, so the eight are eight directions and there is no group for them to be the adjoint of; **below $M_C$ the first breaking leaves the spatial block's eight directions as the connections of a real factor**, and *gluon* is a fair name for them there. **Nothing in this article derives that factor, and nothing here builds a three-dimensional module for it** — that absence is [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html)'s subject, and this article does not soften it. **What is derived is the arithmetic of the eight arrays, and the arithmetic is complete.**
+**What this article does not claim.** The eight are directions of $\mathfrak{su}(4)$ at every scale. **Above $M_{\mathrm{VR}}$ no $\mathrm{SU}(3)$ is a factor**, so the eight are eight directions and there is no group for them to be the adjoint of; **below $M_{\mathrm{VR}}$ the first breaking leaves the spatial block's eight directions as the connections of a real factor**, and *gluon* is a fair name for them there. **Nothing in this article derives that factor, and nothing here builds a three-dimensional module for it** — that absence is [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html)'s subject, and this article does not soften it. **What is derived is the arithmetic of the eight arrays, and the arithmetic is complete.**
 
 **One of three places where the word is discussed.** The corpus retires the word from its vocabulary and keeps it in exactly three articles; **this is the third of them, and its subject is the matrix.** **The three places are**: [Conceptual Conventions](conceptual-conventions.html), which states the rule and the empirical ground; [The Fifteen AXF Matrices of the Bosons in Detail](the-15-axf-matrices-of-the-bosons-in-detail.html), where a reader meets the four line letters for the first time; and this article, where a reader who wants to know what a letter *addresses* on a matrix must be able to read the matrix. **§6 states the discussion in full, and every other article of the corpus uses the vocabulary of §6 without repeating it.**
 
@@ -22,7 +22,7 @@ $$
 
 **The eight, indexed.**
 
-| gluon | what it does to the three lines | array | cells | spectrum | $m^{2}$ above $M_C$ |
+| gluon | what it does to the three lines | array | cells | spectrum | $m^{2}$ above $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- | --- | --- |
 | $g_{1}$ | real turn of the red–green plane | $A_{xy}$ | $(x,y)$, $(y,x)$ | $0,0,\pm i$ | $0$ |
 | $g_{2}$ | complex turn of the red–green plane | $iS_{xy}$ | $(x,y)$, $(y,x)$ | $0,0,\pm i$ | $0$ |
@@ -57,7 +57,7 @@ and at $\theta=0.4$ the image of $e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$. **Real a
 
 **The address.** The plane's two cells are the two orientations of one pair of rows, **and a real plane is antisymmetric, so the pair of oriented cells is one rotation and not two particles.** The address is written $r\bar g$ on one cell and $g\bar r$ on the other, **and the two writings are the two signs of the same entry** — which is the whole content of "a gluon carries a pair of indices": a pair, and not an ordered pair.
 
-**The boson, and the mass.** $g_{1}$ is the first of the eight, **massless at every step of the chain because $[A_{xy},D]=0$**: the block's three diagonal entries of $D$ are equal, the plane's two eigenvalues are equal, and the mass form vanishes. **Below $M_C$ the eight are the connections of the factor the first breaking leaves**, and the rotor of $A_{xy}$ is one of its local transformations. **Above $M_C$ there is no such factor, so the array is a direction and the name is held on deposit** — [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) prints the deposit.
+**The boson, and the mass.** $g_{1}$ is the first of the eight, **massless at every step of the chain because $[A_{xy},D]=0$**: the block's three diagonal entries of $D$ are equal, the plane's two eigenvalues are equal, and the mass form vanishes. **Below $M_{\mathrm{VR}}$ the eight are the connections of the factor the first breaking leaves**, and the rotor of $A_{xy}$ is one of its local transformations. **Above $M_{\mathrm{VR}}$ there is no such factor, so the array is a direction and the name is held on deposit** — [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) prints the deposit.
 
 ### $g_{2}$: $iS_{xy}$, the complex turn of the same plane
 
@@ -223,11 +223,11 @@ Four lines, four letters, one object. **$E_{ij}$ moves line $j$ into line $i$, a
 | --- | --- | --- |
 | relabelling | does the sentence survive a permutation of $x,y,z$? | the letters do not; the count $8$ does |
 | basis rotation | is the label invariant under a local transformation? | no — $r\bar g$ rotates into combinations of the other addresses, and the eight rotate among themselves |
-| degeneracy | does anything distinguish one address above $M_C$? | no — all eight are massless and no factor is local there |
+| degeneracy | does anything distinguish one address above $M_{\mathrm{VR}}$? | no — all eight are massless and no factor is local there |
 
 **The octet's own numbers, read off the tests.** $8=3^{2}-1$ is the count that survives; **the addresses do not**, because a local transformation moves one address into another and only the dimension is invariant. **That is the precise sense in which the word is a name for a basis and not for a property**, and it is why the strong sector's *observable* content is the group's dimension, its rank two, and the exclusion of the singlet.
 
-**Why three lines and not four, and it is not a colour statement.** The spatial block is three rows because the quartet is four and one of the four is the lepton line. **The count of spatial letters is three because one of the four is the temporal line**, and that is declaration (A) — the model's one input about which line is which. **No $\mathrm{SU}(3)$ is a factor of the theory above $M_C$**: a subalgebra of a simple group is not a factor, and nothing makes it local there.
+**Why three lines and not four, and it is not a colour statement.** The spatial block is three rows because the quartet is four and one of the four is the lepton line. **The count of spatial letters is three because one of the four is the temporal line**, and that is declaration (A) — the model's one input about which line is which. **No $\mathrm{SU}(3)$ is a factor of the theory above $M_{\mathrm{VR}}$**: a subalgebra of a simple group is not a factor, and nothing makes it local there.
 
 **The empirical ground, and it is the strongest of the three.** A colour is never observed in nature. **Confinement, imported as standard physics, keeps every non-singlet state out of the asymptotic spectrum**: no isolated quark and no isolated gluon is observed, and every particle that is returned by a detector is a singlet. **So no measurement returns a colour** — the measurements fix the count, three, and the dimension of the group, eight, and nothing else. **A colour is not a property that a detector can report; it is an address on a table.** [Confinement and the Loss of Partonic Information](confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html) states the same fact as the reason the asymptotic algebra is the singlet projection.
 
@@ -265,7 +265,7 @@ Four lines, four letters, one object. **$E_{ij}$ moves line $j$ into line $i$, a
 15. **The addresses.** Six planes give six addresses in three pairs; the two Cartans give two differences; no address is used twice and none is missing.
 16. **The dimension.** $\dim\mathrm{SU}(3)=8$ equals the count, and the equality is a dimension count and not a derivation of the group.
 
-**What the sixteen do not show, and the article says so once.** They do not show that a local $\mathrm{SU}(3)$ exists above $M_C$ — it does not; they do not build a three-dimensional module — the carrier's modules have even complex dimension; and they do not confine anything — confinement is imported. **What they show is that the eight arrays are eight, that they close, that they are massless, and that the address of each is a pair of rows.** **The rest is the strong sector's business, and [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html) is where the business is stated.**
+**What the sixteen do not show, and the article says so once.** They do not show that a local $\mathrm{SU}(3)$ exists above $M_{\mathrm{VR}}$ — it does not; they do not build a three-dimensional module — the carrier's modules have even complex dimension; and they do not confine anything — confinement is imported. **What they show is that the eight arrays are eight, that they close, that they are massless, and that the address of each is a pair of rows.** **The rest is the strong sector's business, and [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html) is where the business is stated.**
 
 ## Further Reading
 

@@ -4,7 +4,7 @@
 
 Three of the fifteen generators are diagonal. Up to this point they have been written as one trace direction and two differences, $iD$, $d_2$ and $d_3$. That choice singles out one spatial line and then chains the other two, so it is not symmetric in the three vector units.
 
-A different triple is available above $M_C$, and it is symmetric. It is written
+A different triple is available above $M_{\mathrm{VR}}$, and it is symmetric. It is written
 
 $$
 M_x=E_{xx}-E_{tt},\qquad M_y=E_{yy}-E_{tt},\qquad M_z=E_{zz}-E_{tt},
@@ -213,7 +213,7 @@ The statements that follow from the two sections above are narrower than the phr
 
 The adjoint representation is not broken by the permutation. $\mathbf 8=\mathbf 1\oplus\mathbf 1'\oplus 3\cdot\mathbf 2$ is a decomposition into genuine submodules, and the relabelling of lines is a symmetry of the algebra throughout. Nothing forbids it and nothing removes it.
 
-The frame is what changes, and it changes in two steps. Above $M_C$ the frame is $M$, symmetric in $x,y,z$, and the permutation acts on it without a fixed element: no member names the lepton line. Below $M_C$ the vacuum is the direction $D$, which lies on the invariant line, so it is fixed by the whole permutation. The frame adapted to the broken phase is $\{D,T^c_3,T^c_8\}$, symmetric only under the transposition of two spatial lines, that is under $S_2$. The passage from $S_3$ to $S_2$ is therefore the frame's motion, and it is the content of the breaking in the diagonal sector.
+The frame is what changes, and it changes in two steps. Above $M_{\mathrm{VR}}$ the frame is $M$, symmetric in $x,y,z$, and the permutation acts on it without a fixed element: no member names the lepton line. Below $M_{\mathrm{VR}}$ the vacuum is the direction $D$, which lies on the invariant line, so it is fixed by the whole permutation. The frame adapted to the broken phase is $\{D,T^c_3,T^c_8\}$, symmetric only under the transposition of two spatial lines, that is under $S_2$. The passage from $S_3$ to $S_2$ is therefore the frame's motion, and it is the content of the breaking in the diagonal sector.
 
 No Goldstone boson follows. $S_3$ is not gauged, so its loss removes no continuous symmetry and produces no massless mode. The eleven massless generators of the broken phase come from $\operatorname{ad}(D)$ and its kernel, not from this discussion.
 
@@ -305,13 +305,13 @@ Every number in this article was recomputed exactly, in integer and rational ari
 
 ## Summary
 
-Three of the fifteen generators are diagonal, and above $M_C$ they can be chosen symmetric in the three vector units:
+Three of the fifteen generators are diagonal, and above $M_{\mathrm{VR}}$ they can be chosen symmetric in the three vector units:
 
 $$
 M_j=E_{jj}-E_{tt},\qquad G_j=iM_j,\qquad \sum_jM_j=D .
 $$
 
-The trace direction is not a member of the frame. It is the sum, with coefficient $+1$, so the element that carries the broken direction appears below $M_C$ as a recombination of the three and not as a distinguished member. The frame is independent, of rank three, and its Gram is $2$ on the diagonal and $1$ off it; the orthogonal sibling is the integer image $A_j=\sum_kM_k-2M_j$, with Gram $4\,\mathbb 1$ and the same sum.
+The trace direction is not a member of the frame. It is the sum, with coefficient $+1$, so the element that carries the broken direction appears below $M_{\mathrm{VR}}$ as a recombination of the three and not as a distinguished member. The frame is independent, of rank three, and its Gram is $2$ on the diagonal and $1$ off it; the orthogonal sibling is the integer image $A_j=\sum_kM_k-2M_j$, with Gram $4\,\mathbb 1$ and the same sum.
 
 The construction needs a line outside the permutation. In $\mathfrak{su}(4)$ the fourth line supplies the $-1$ that tracelessness requires, and the triple is a basis. In $\mathfrak{su}(3)$ there is no fourth line, the democratic triple sums to zero, and its rank is two. This is not an accident of one choice: the eight has one invariant direction, so a permuted set of eight would be a single orbit, and $S_3$ has no orbit of size eight. The fifteen has four invariant directions and splits as $6+3+3+3$, which is why it can be permuted and the eight cannot.
 

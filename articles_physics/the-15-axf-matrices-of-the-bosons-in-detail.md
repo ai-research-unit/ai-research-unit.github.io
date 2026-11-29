@@ -18,11 +18,11 @@ $$
 
 **A basis that contains $iD$ is a legitimate basis**, and it is the one in which the broken phase names its bosons: $iD$ together with $d_{2}=\tfrac i2(M_y-M_x)$ and $d_{3}=\tfrac i2(M_z-M_y)$ spans the same three dimensions. **It is not the declared basis**, and the difference shows in one place: in the frame each leptoquark plane closes with a single diagonal array, $[A_{tj},iS_{tj}]=-2iM_{j}$, while in the broken-phase basis it closes with a combination. **Every other number — entries, spectra, trace norms, masses — is identical in the two bases**, because the two differ by an invertible integer rotation of a three-dimensional space.
 
-**Why an array and not a name.** An array is a matrix; a boson is a particle. **The passage from one to the other is the article's subject, and it is short**: the entries say which cells the generator moves, the spectrum says what its exponential does to the quartet, and the mass says what the vacuum does to it — **which above $M_C$ is nothing, for all fifteen.** **Each subsection makes those three statements and stops.**
+**Why an array and not a name.** An array is a matrix; a boson is a particle. **The passage from one to the other is the article's subject, and it is short**: the entries say which cells the generator moves, the spectrum says what its exponential does to the quartet, and the mass says what the vacuum does to it — **which above $M_{\mathrm{VR}}$ is nothing, for all fifteen.** **Each subsection makes those three statements and stops.**
 
 **The fifteen, indexed.**
 
-| boson | kind | array | cells moved | $m^{2}$ above $M_C$ |
+| boson | kind | array | cells moved | $m^{2}$ above $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- | --- |
 | $B'$ | the corner direction, the sum of the three diagonal arrays | $iD=i(M_x+M_y+M_z)$ | the four diagonal cells | $0$ |
 | $\bar X^{r}$ | the red leptoquark, charge $-\tfrac23$ | $A_{tx}$ | $(t,x)$ and $(x,t)$ | $0$ |
@@ -41,19 +41,19 @@ $$
 | $iM_{y}$ | the frame direction weighting the green line against the lepton line | $iM_{y}$ | $(t,t)$ and $(y,y)$ | $0$ |
 | $iM_{z}$ | the frame direction weighting the blue line against the lepton line | $iM_{z}$ | $(t,t)$ and $(z,z)$ | $0$ |
 
-**One array per boson, fifteen arrays, fifteen generators, and the ledger is a bijection.** The fifteen sections below are the twelve planes and the three $iM_{j}$; **$B'$ stands above them because it is their sum and not a member**, printed first because it is the one array with an entry of modulus three. There is no name in the fifteen that is a combination of other names, and no direction of the algebra that is missing from them. **The mass column is the spectrum above $M_C$, and above $M_C$ it is zero on all sixteen rows**; the column below $M_C$ takes two values, and it is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s.
+**One array per boson, fifteen arrays, fifteen generators, and the ledger is a bijection.** The fifteen sections below are the twelve planes and the three $iM_{j}$; **$B'$ stands above them because it is their sum and not a member**, printed first because it is the one array with an entry of modulus three. There is no name in the fifteen that is a combination of other names, and no direction of the algebra that is missing from them. **The mass column is the spectrum above $M_{\mathrm{VR}}$, and above $M_{\mathrm{VR}}$ it is zero on all sixteen rows**; the column below $M_{\mathrm{VR}}$ takes two values, and it is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s.
 
-**None of the fifteen is a gluon above $M_C$, and none carries a colour.** The group there is one simple factor and no $\mathrm{SU}(3)$ is made local, so the words *gluon* and *colour* name cells of the grid and nothing that exists. **They are held on deposit for the phase below $M_C$**, where the eight directions of the $3\times3$ block are the connections of an unbroken factor; above it the words carry no content, and [Conceptual Conventions](conceptual-conventions.html) states the rule. **What exists above $M_C$ is fifteen directions, one coupling, and no invariant that separates one direction from another.** **That is the difference the model makes**: a ledger with more names than dimensions is a ledger of a bigger algebra read in a redundant basis, and this one is neither.
+**None of the fifteen is a gluon above $M_{\mathrm{VR}}$, and none carries a colour.** The group there is one simple factor and no $\mathrm{SU}(3)$ is made local, so the words *gluon* and *colour* name cells of the grid and nothing that exists. **They are held on deposit for the phase below $M_{\mathrm{VR}}$**, where the eight directions of the $3\times3$ block are the connections of an unbroken factor; above it the words carry no content, and [Conceptual Conventions](conceptual-conventions.html) states the rule. **What exists above $M_{\mathrm{VR}}$ is fifteen directions, one coupling, and no invariant that separates one direction from another.** **That is the difference the model makes**: a ledger with more names than dimensions is a ledger of a bigger algebra read in a redundant basis, and this one is neither.
 
 ## What Every Subsection Uses, and Where It Comes From
 
 **The properties are in the family table of the construction article, and they are not printed a second time.** [The Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html) gives, for each of the six families, the entries, the number of cells, the norm $\operatorname{tr}(X^{\dagger}X)$ and the spectrum. **This article uses those numbers and adds the two things the family table does not carry**: the mass form of a single array, and the Hodge star.
 
-**The mass form, and why it vanishes here.** Above $M_C$ there is no condensate: $Ξ_0=0$ and
+**The mass form, and why it vanishes here.** Above $M_{\mathrm{VR}}$ there is no condensate: $Ξ_0=0$ and
 $$
 m^{2}(X)=\operatorname{tr}\bigl([X,Ξ_0]^{\dagger}[X,Ξ_0]\bigr)=0
 $$
-for each of the fifteen, because the commutator with zero vanishes. **The fifteen are exactly degenerate above $M_C$, and the degeneracy is a property of the algebra and not of a scale.** **Below $M_C$ the same trace is taken with $Ξ_0=vD$, $D=\operatorname{diag}(-3,1,1,1)$, and it gives $32v^{2}$ on six arrays and $0$ on nine**; that computation, with the coherent $\mathfrak{so}(4)$ sums that give $16v^{2}$ and the reason $16v^{2}$ is not a mass, is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s and is not repeated here. **The $v$ is the $\mathrm{SU}(4)$-breaking value**, and it is the only breaking value this model has.
+for each of the fifteen, because the commutator with zero vanishes. **The fifteen are exactly degenerate above $M_{\mathrm{VR}}$, and the degeneracy is a property of the algebra and not of a scale.** **Below $M_{\mathrm{VR}}$ the same trace is taken with $Ξ_0=vD$, $D=\operatorname{diag}(-3,1,1,1)$, and it gives $32v^{2}$ on six arrays and $0$ on nine**; that computation, with the coherent $\mathfrak{so}(4)$ sums that give $16v^{2}$ and the reason $16v^{2}$ is not a mass, is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s and is not repeated here. **The $v$ is the $\mathrm{SU}(4)$-breaking value**, and it is the only breaking value this model has.
 
 **The star.** On the real antisymmetric arrays the Hodge star of $\mathbb{R}^4$ acts, $\star(dt\wedge dx)=dy\wedge dz$ and cyclically, with $\star^{2}=+1$. **It gives $\star T^{L}_{a}=+T^{L}_{a}$ and $\star T^{R}_{a}=-T^{R}_{a}$** on the six $\mathfrak{so}(4)$ arrays, and on the six real planes $\star A_{tx}=+A_{yz}$, $\star A_{ty}=-A_{xz}$, $\star A_{tz}=+A_{xy}$. **The star is not defined on the nine imaginary arrays**, which are not two-forms.
 
@@ -63,15 +63,15 @@ for each of the fifteen, because the commutator with zero vanishes. **The fiftee
 
 **The six.** $T^{L}_{a}=\tfrac12 L_{\mathrm{axf}}(\vec e_a)$ and $T^{R}_{a}=\tfrac12 R_{\mathrm{axf}}(\vec e_a)$, $a=x,y,z$. Each is half a sum or a difference of two planes, $T^{L}_{a}=-\tfrac12(A_{ta}+A_{bc})$ and $T^{R}_{a}=-\tfrac12(A_{ta}-A_{bc})$ with $(a,b,c)$ cyclic. **They span $\mathfrak{so}(4)$, six real dimensions inside the fifteen, and they are not independent directions of the algebra.**
 
-**Why they get no subsection.** A subsection in this article states four things: the entries, the spectrum, the plane the array turns, and the boson it is. **The first three hold for the six and are the first three of the plane arrays they are made of. The fourth fails**, and above $M_C$ the reason is a count: $T^{L}_{a}=-\tfrac12(A_{ta}+A_{bc})$ is a sum of two of the fifteen, so it spans no direction the fifteen do not already span. **A sixteenth row in the ledger would name a combination, and a combination is not a boson.**
+**Why they get no subsection.** A subsection in this article states four things: the entries, the spectrum, the plane the array turns, and the boson it is. **The first three hold for the six and are the first three of the plane arrays they are made of. The fourth fails**, and above $M_{\mathrm{VR}}$ the reason is a count: $T^{L}_{a}=-\tfrac12(A_{ta}+A_{bc})$ is a sum of two of the fifteen, so it spans no direction the fifteen do not already span. **A sixteenth row in the ledger would name a combination, and a combination is not a boson.**
 
-**Below $M_C$ a second reason appears, and it is spectral.** There the two halves of $T^{L}_{a}$ take different masses and the sum is a coherence,
+**Below $M_{\mathrm{VR}}$ a second reason appears, and it is spectral.** There the two halves of $T^{L}_{a}$ take different masses and the sum is a coherence,
 
 $$
 m^{2}\bigl(T^{L}_{a}\bigr)=\tfrac12\bigl(32v^{2}\bigr)+\tfrac12\bigl(0\bigr)=16v^{2},
 $$
 
-**and $16v^{2}$ is not a mass**, because no term of the mass matrix is diagonal in it. **That sentence belongs to the broken phase and is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s**; above $M_C$ there is nothing for it to say, since all fifteen are degenerate.
+**and $16v^{2}$ is not a mass**, because no term of the mass matrix is diagonal in it. **That sentence belongs to the broken phase and is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s**; above $M_{\mathrm{VR}}$ there is nothing for it to say, since all fifteen are degenerate.
 
 **What the six do carry, and it is not nothing.** They are the arrays in which the real $\mathfrak{so}(4)$ of the quartet is visible: $T^{L}$ closes with $+\epsilon_{abc}$, $T^{R}$ with $-\epsilon_{abc}$, and the two triples commute. **That is a true statement about a subalgebra and it is not a particle content.** The corpus keeps the computation in [Construction of the AXF Matrices](construction-of-the-axf-matrices-of-the-fifteen-generators.html) and in [The Commutation Table](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html).
 
@@ -95,9 +95,9 @@ At $\theta=0.4$ the lepton phase is $0.3624-0.9320i$ and each strong phase is $0
 
 **What the vacuum does not see.** $[iD,Ξ_0]=0$, so this array is invisible to the first breaking — and it is not alone: nine directions commute with $D$, the eight of the spatial block and $B'$ itself. **The unique statement is narrower and it is the one that matters here**: of the nine arrays that involve the $t$ line, six move it and three weight it, and **$B'$ is the one combination of the three that is blind to which spatial line it weights** — the three weights are equal, and that equality is what makes the corner entry $-3$.
 
-**Its mass depends on which vacuum is assumed, and the two descriptions differ.** If the first breaking is by a direction that commutes with it — an adjoint-type vev along the lepton line — $B'$ stays massless down to $v$. On the minimal content of the corpus, one breaking at $v_C$ carrying the line and a right doublet, it does not: [The Weak Sector Below $M_C$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html) gives it a diagonal entry $\tfrac38g^2v_C^2$ and a share $\tfrac35$ of the $Z_R$, whose mass is $\tfrac58g^2v_C^2$. **So "massless until the weak breaking" is true in the first description and false in the second, and the corpus uses the second.**
+**Its mass depends on which vacuum is assumed, and the two descriptions differ.** If the first breaking is by a direction that commutes with it — an adjoint-type vev along the lepton line — $B'$ stays massless down to $v$. On the minimal content of the corpus, one breaking at $v_C$ carrying the line and a right doublet, it does not: [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html) gives it a diagonal entry $\tfrac38g^2v_C^2$ and a share $\tfrac35$ of the $Z_R$, whose mass is $\tfrac58g^2v_C^2$. **So "massless until the weak breaking" is true in the first description and false in the second, and the corpus uses the second.**
 
-**Downstream, after a mixing this model does not contain, it is one of the three ingredients of $\gamma$, $Z$ and $Z_R$**, with the share $\tfrac16$ that $Q$ gives it in the basis where $Q=T_3+\tfrac16D$, and it supplies the hypercharge coupling $g_{\mathrm Y}$. [The Matching at $M_C$](matching-at-m-c.html) has the stabilisers and [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) has the ledger.
+**Downstream, after a mixing this model does not contain, it is one of the three ingredients of $\gamma$, $Z$ and $Z_R$**, with the share $\tfrac16$ that $Q$ gives it in the basis where $Q=T_3+\tfrac16D$, and it supplies the hypercharge coupling $g_{\mathrm Y}$. [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) has the stabilisers and [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) has the ledger.
 
 **The address.** The corner weighs the three spatial lines equally, and that equality is what the entry $-3$ means; **no letter is singled out here**, so the address is the three rows at once.
 
@@ -117,7 +117,7 @@ $$
 $$
 and at $\theta=0.4$ the image of $e_t$ is $(0.9211,\,-0.3894,\,0,\,0)$. **Real and orthogonal, so it is a rotation of the quartet** and not a boost: [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves that no exponential of the fifteen arrays is a boost. **The star carries it to the spatial plane**, $\star A_{tx}=+A_{yz}$, and that is why the self-dual combination $A_{tx}+A_{yz}=-2T^{L}_{x}$ is a half.
 
-**The boson.** $\bar X^{r}$ is a leptoquark: **the array moves the lepton line into the red line and back**, which is the definition of a leptoquark and the reason the cell $(t,x)$ sits in the mixed band. Charge $-\tfrac23$, $B-L=-\tfrac43$, the red line. **Mass $0$ above $M_C$**, as for all fifteen: no condensate exists there to give the plane a mass. **Below $M_C$ it takes $32v^{2}=2v^{2}(1-(-3))^{2}$**, twice the square of the lepton-minus-spatial difference of $D$, and that value is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s. **The bracket with its partner is exact**, $[A_{tx},iS_{tx}]=2i(E_{tt}-E_{xx})=-2iM_{x}$, so the plane's two arrays and one frame direction close into an $\mathfrak{su}(2)$, with no combination needed. [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) owns the sector.
+**The boson.** $\bar X^{r}$ is a leptoquark: **the array moves the lepton line into the red line and back**, which is the definition of a leptoquark and the reason the cell $(t,x)$ sits in the mixed band. Charge $-\tfrac23$, $B-L=-\tfrac43$, the red line. **Mass $0$ above $M_{\mathrm{VR}}$**, as for all fifteen: no condensate exists there to give the plane a mass. **Below $M_{\mathrm{VR}}$ it takes $32v^{2}=2v^{2}(1-(-3))^{2}$**, twice the square of the lepton-minus-spatial difference of $D$, and that value is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s. **The bracket with its partner is exact**, $[A_{tx},iS_{tx}]=2i(E_{tt}-E_{xx})=-2iM_{x}$, so the plane's two arrays and one frame direction close into an $\mathfrak{su}(2)$, with no combination needed. [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) owns the sector.
 
 **The address.** The two cells are $\ell\bar r$ and $r\bar\ell$: **red is the row $x$**, a coordinate of the table and not a property of the array.
 
@@ -135,7 +135,7 @@ $$
 $$
 giving $(0.9211,\,0.3894i,\,0,\,0)$ at $\theta=0.4$. **Unitary and not orthogonal**: the image of a real unit vector has an imaginary component, so this exponential does not act on the real quartet at all. **That is the $6+9$ split read on one plane**, and it is why the article separates the arrays that rotate from the arrays that phase.
 
-**The boson.** $X^{r}$ is the other amplitude of the same complex leptoquark field as $\bar X^{r}$. **Charge $+\tfrac23$, $B-L=+\tfrac43$, mass $0$ above $M_C$**, from the same plane and the same degeneracy. **The pair is one complex field and the two arrays are its real and imaginary parts**, which the corpus states as a convention: calling the real array the particle and the imaginary one the antiparticle is the $i$ convention and not a physical distinction. **What is not a convention is that both arrays are supported on the same two cells**, and therefore that the particle and the antiparticle of a plane come in one pair of mirrored cells.
+**The boson.** $X^{r}$ is the other amplitude of the same complex leptoquark field as $\bar X^{r}$. **Charge $+\tfrac23$, $B-L=+\tfrac43$, mass $0$ above $M_{\mathrm{VR}}$**, from the same plane and the same degeneracy. **The pair is one complex field and the two arrays are its real and imaginary parts**, which the corpus states as a convention: calling the real array the particle and the imaginary one the antiparticle is the $i$ convention and not a physical distinction. **What is not a convention is that both arrays are supported on the same two cells**, and therefore that the particle and the antiparticle of a plane come in one pair of mirrored cells.
 
 **The address.** The same address as $\bar X^{r}$: **the second amplitude of one cell pair**, and the letter names a row for the pair and not for the amplitude.
 
@@ -149,7 +149,7 @@ $$
 
 **The exponential.** $\exp(\theta A_{ty})e_t=\cos\theta\,e_t-\sin\theta\,e_y$, with $e_x$ and $e_z$ fixed. **The star gives $\star A_{ty}=-A_{xz}$**, the minus being the orientation of the complementary pair $(x,z)$ against the order of the quartet, and the same minus appears in the recombination $A_{xz}=+(T^{L}_{y}-T^{R}_{y})$.
 
-**The boson.** $\bar X^{g}$, charge $-\tfrac23$, $B-L=-\tfrac43$, triplet $\bar{\mathbf3}$ in the green line. **Mass $0$ above $M_C$, and the same bracket structure**: $[A_{ty},iS_{ty}]=2i(E_{tt}-E_{yy})=-2iM_{y}$. **The three mixed planes are three copies of one computation**, and the sign differences between them are the $\epsilon$ of the pair resolution, not three physics.
+**The boson.** $\bar X^{g}$, charge $-\tfrac23$, $B-L=-\tfrac43$, triplet $\bar{\mathbf3}$ in the green line. **Mass $0$ above $M_{\mathrm{VR}}$, and the same bracket structure**: $[A_{ty},iS_{ty}]=2i(E_{tt}-E_{yy})=-2iM_{y}$. **The three mixed planes are three copies of one computation**, and the sign differences between them are the $\epsilon$ of the pair resolution, not three physics.
 
 **The address.** $\ell\bar g$ and $g\bar\ell$: **green is the row $y$**, a coordinate and not a charge.
 
@@ -163,7 +163,7 @@ $$
 
 **The exponential.** $\exp(\theta\, iS_{ty})e_t=\cos\theta\,e_t+i\sin\theta\,e_y$, the same form as the red plane with $y$ in place of $x$.
 
-**The boson.** $X^{g}$, charge $+\tfrac23$, the particle of the green plane, mass $0$ above $M_C$. **All six mixed planes are degenerate with the other nine directions and with each other**, and the reason is the same one: above $M_C$ there is one mass, zero, so no spatial line can split anything. **Below $M_C$ the six share one value because $D$ is a multiple of the identity on the spatial triple**, and that is the breaking article's sentence.
+**The boson.** $X^{g}$, charge $+\tfrac23$, the particle of the green plane, mass $0$ above $M_{\mathrm{VR}}$. **All six mixed planes are degenerate with the other nine directions and with each other**, and the reason is the same one: above $M_{\mathrm{VR}}$ there is one mass, zero, so no spatial line can split anything. **Below $M_{\mathrm{VR}}$ the six share one value because $D$ is a multiple of the identity on the spatial triple**, and that is the breaking article's sentence.
 
 **The address.** The same address as $\bar X^{g}$, the second amplitude; **one letter, two amplitudes, one address**.
 
@@ -177,7 +177,7 @@ $$
 
 **The exponential.** $\exp(\theta A_{tz})e_t=\cos\theta\,e_t-\sin\theta\,e_z$, with $e_x$ and $e_y$ fixed. **The star gives $\star A_{tz}=+A_{xy}$**, so the self-dual completion of this plane is the half $-2T^{L}_{z}$.
 
-**The boson.** $\bar X^{b}$, charge $-\tfrac23$, triplet $\bar{\mathbf3}$ in the blue line, mass $0$ above $M_C$. **The bracket is $[A_{tz},iS_{tz}]=2i(E_{tt}-E_{zz})=-2iM_{z}$**, the third of the three ways a leptoquark plane closes on a frame direction.
+**The boson.** $\bar X^{b}$, charge $-\tfrac23$, triplet $\bar{\mathbf3}$ in the blue line, mass $0$ above $M_{\mathrm{VR}}$. **The bracket is $[A_{tz},iS_{tz}]=2i(E_{tt}-E_{zz})=-2iM_{z}$**, the third of the three ways a leptoquark plane closes on a frame direction.
 
 **The address.** $\ell\bar b$ and $b\bar\ell$: **blue is the row $z$**, and the three leptoquark planes are the three addresses of the mixed band.
 
@@ -191,7 +191,7 @@ $$
 
 **The exponential.** $\exp(\theta\, iS_{tz})e_t=\cos\theta\,e_t+i\sin\theta\,e_z$, complex and not orthogonal.
 
-**The boson.** $X^{b}$, charge $+\tfrac23$, the particle of the blue plane, mass $0$ above $M_C$. **With it the mixed band is complete**: six arrays, six cells, one mass — zero — three spatial lines, and the six charges sum to zero. **Below $M_C$ these six take one common value and are the only set that does**, and that is where the scale enters at which the spatial lines stop being the whole story: [The Matching at $M_C$](matching-at-m-c.html).
+**The boson.** $X^{b}$, charge $+\tfrac23$, the particle of the blue plane, mass $0$ above $M_{\mathrm{VR}}$. **With it the mixed band is complete**: six arrays, six cells, one mass — zero — three spatial lines, and the six charges sum to zero. **Below $M_{\mathrm{VR}}$ these six take one common value and are the only set that does**, and that is where the scale enters at which the spatial lines stop being the whole story: [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
 
 **The address.** The same address as $\bar X^{b}$, the second amplitude; **the mixed band has three addresses and six amplitudes**, which is the $6$ of $15=6+6+3$.
 
@@ -209,7 +209,7 @@ $$
 $$
 At $\theta=0.4$ the image of $e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$. **The array is a rotation of the quartet that leaves the lepton line alone**, which is the geometric content of the statement that the strong group is a stabiliser, and it is the reason [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) counts it among the three that turn space.
 
-**The name, and the mass.** $g_{1}$ is a cell of the red–green plane, and **above $M_C$ it is a direction and not a particle**: no $\mathrm{SU}(3)$ is local there, so *gluon* is a name held on deposit for the phase below. **Its mass is zero at every step of the chain, exactly**, because $D$ is a multiple of the identity on the three spatial lines: the plane's two eigenvalues of $D$ are equal, the difference is zero, and the mass form above vanishes. **The same computation in the array language is one line**, $[A_{xy},D]=0$.
+**The name, and the mass.** $g_{1}$ is a cell of the red–green plane, and **above $M_{\mathrm{VR}}$ it is a direction and not a particle**: no $\mathrm{SU}(3)$ is local there, so *gluon* is a name held on deposit for the phase below. **Its mass is zero at every step of the chain, exactly**, because $D$ is a multiple of the identity on the three spatial lines: the plane's two eigenvalues of $D$ are equal, the difference is zero, and the mass form above vanishes. **The same computation in the array language is one line**, $[A_{xy},D]=0$.
 
 **The star.** $\star A_{xy}=+A_{tz}$: the red–green spatial plane and the blue leptoquark plane are one pair under the star, and that pairing is why the six planes split into three spatial and three mixed.
 
@@ -285,7 +285,7 @@ $$
 
 **The exponential.** $\exp(\theta\, iS_{yz})e_y=\cos\theta\,e_y+i\sin\theta\,e_z$, complex and not orthogonal.
 
-**The mass.** $g_{7}$, the second cell of the green–blue plane, massless. **The six off-diagonal arrays $g_{1},g_{2},g_{4},g_{5},g_{6},g_{7}$ plus the two diagonal directions of the spatial block are the eight**: the grid's $3\times3$ block has nine cells, the trace is removed, and eight derived directions remain. **Below $M_C$ those eight are the connections of an unbroken $\mathrm{SU}(3)$ and the word for them is gluon; above it the eight is a set of directions and no group is local.**
+**The mass.** $g_{7}$, the second cell of the green–blue plane, massless. **The six off-diagonal arrays $g_{1},g_{2},g_{4},g_{5},g_{6},g_{7}$ plus the two diagonal directions of the spatial block are the eight**: the grid's $3\times3$ block has nine cells, the trace is removed, and eight derived directions remain. **Below $M_{\mathrm{VR}}$ those eight are the connections of an unbroken $\mathrm{SU}(3)$ and the word for them is gluon; above it the eight is a set of directions and no group is local.**
 
 **The address.** The same address as $g_{6}$, the second phase; **with it the block's three addresses are complete**.
 
@@ -372,11 +372,11 @@ Nineteen recomputations, at $\operatorname{tr}$ in the fundamental, the quartet 
 
 **Two spectra.** $0,0,+i,-i$ on all fifteen, and $-3i,i,i,i$ on their sum, the corner. **Nothing else appears**, and that is why every exponential in the article has a closed form.
 
-**One mass, and it is zero.** $0$ on all fifteen above $M_C$, and on the corner that is their sum, because there is no condensate to break the degeneracy. **Below $M_C$ six take $32v^{2}$ and nine take $0$**, and the $32$ is twice the square of the lepton-minus-spatial difference of $D$; **that column, with the $16v^{2}$ that is not a mass, is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s.**
+**One mass, and it is zero.** $0$ on all fifteen above $M_{\mathrm{VR}}$, and on the corner that is their sum, because there is no condensate to break the degeneracy. **Below $M_{\mathrm{VR}}$ six take $32v^{2}$ and nine take $0$**, and the $32$ is twice the square of the lepton-minus-spatial difference of $D$; **that column, with the $16v^{2}$ that is not a mass, is [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html)'s.**
 
 **Every plane closes with its partner, and in the frame the closure is exact and single.** $[A_{jk},iS_{jk}]=2i(E_{jj}-E_{kk})$ holds on all six planes: in the spatial block it gives $2i(M_{x}-M_{y})$, $2i(M_{x}-M_{z})$ and $2i(M_{y}-M_{z})$, and each leptoquark plane gives one frame direction with no combination, $[A_{tj},iS_{tj}]=-2iM_{j}$. **Nothing closes at the corner**, which is the sum and not a member.
 
-**The six absent matrices are absent because they are sums.** Each is a combination of two of the fifteen, so it spans nothing new above $M_C$; below $M_C$ each is half heavy and half massless, and the coherence argument is the breaking article's. **A ledger of coherences would have fifteen more rows and no more particles.**
+**The six absent matrices are absent because they are sums.** Each is a combination of two of the fifteen, so it spans nothing new above $M_{\mathrm{VR}}$; below $M_{\mathrm{VR}}$ each is half heavy and half massless, and the coherence argument is the breaking article's. **A ledger of coherences would have fifteen more rows and no more particles.**
 
 ## Summary of Notation
 
@@ -393,7 +393,7 @@ Nineteen recomputations, at $\operatorname{tr}$ in the fundamental, the quartet 
 | $\star$ | the Hodge star of $\mathbb{R}^4$ with the Euclidean metric, $\star^2=+1$ |
 | $m^{2}(X)$ | $\operatorname{tr}([X,Ξ_0]^{\dagger}[X,Ξ_0])$, the diagonal entry of the mass matrix |
 | $X^{a}$, $\bar X^{a}$ | the two leptoquark amplitudes on line $a$ |
-| $g_{1}\dots g_{7}$ | the six spatial-plane arrays, named by the cell they occupy: gluons below $M_C$ and directions above it |
+| $g_{1}\dots g_{7}$ | the six spatial-plane arrays, named by the cell they occupy: gluons below $M_{\mathrm{VR}}$ and directions above it |
 | $T^{c}_{3}$, $T^{c}_{8}$ | the broken phase's names for the spatial block's two Cartan directions |
 | $v$ | the $\mathrm{SU}(4)$-breaking value, the only breaking value of this model |
 
@@ -411,7 +411,7 @@ Four lines, four letters, one object. **$E_{ij}$ moves line $j$ into line $i$, a
 
 **A letter is a coordinate of the table, and a colour is what the word would name if a letter named a property.** The table has sixteen cells, the trace removes one direction, and fifteen remain. **The letters name rows and columns. They are not eigenvalues, not conserved numbers, and not observables**, and each of the sixteen remarks above says which two rows of that array the letters address.
 
-**Why four.** Because the carrier is four-dimensional and the group is one factor acting on it. **Three-line language belongs to the strong phase, and no $\mathrm{SU}(3)$ is a factor of the theory above $M_C$**: a subalgebra of a simple group is not a factor, and nothing makes it local there. **The count of spatial letters is three because one of the four lines is the lepton line**, not because a group carries three members. That is declaration (A), and it is the model's one input about which line is which.
+**Why four.** Because the carrier is four-dimensional and the group is one factor acting on it. **Three-line language belongs to the strong phase, and no $\mathrm{SU}(3)$ is a factor of the theory above $M_{\mathrm{VR}}$**: a subalgebra of a simple group is not a factor, and nothing makes it local there. **The count of spatial letters is three because one of the four lines is the lepton line**, not because a group carries three members. That is declaration (A), and it is the model's one input about which line is which.
 
 **Three tests, and a charge fails all three.**
 
@@ -419,15 +419,15 @@ Four lines, four letters, one object. **$E_{ij}$ moves line $j$ into line $i$, a
 | --- | --- | --- |
 | relabelling | does the sentence survive a permutation of $x,y,z$? | the letters do not; the count $12+3$ does |
 | basis rotation | is the label invariant under a local transformation? | no — the components rotate among the fifteen |
-| degeneracy | does anything distinguish one label above $M_C$? | no — all fifteen are massless there |
+| degeneracy | does anything distinguish one label above $M_{\mathrm{VR}}$? | no — all fifteen are massless there |
 
 **So no charge follows from the letters.** To read one is to hear a group with four members where there is one simple group on four lines. **The correct sentence is: fifteen directions of one simple group, of which twelve move a line and three weight the lines.** *The fourth line* is a shorter phrase with a narrower status: it is shorthand for the one declaration of the model, and it is written with the word *declaration* beside it or not at all.
 
-**The empirical ground, and it is the strongest of the three.** **A colour is never observed in nature.** Confinement, imported as standard physics, keeps every non-singlet state out of the asymptotic spectrum: no isolated quark and no isolated gluon is observed, and every particle that comes back from a detector is a singlet. **So no measurement returns a colour**: the measurements fix the count, three, and the dimension of the group below $M_C$, eight, and nothing else. **The word is a name for an address, and an address is not a property that a detector can report.** [Confinement and the Loss of Partonic Information](confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html) states the same fact as the reason the asymptotic algebra is the singlet projection.
+**The empirical ground, and it is the strongest of the three.** **A colour is never observed in nature.** Confinement, imported as standard physics, keeps every non-singlet state out of the asymptotic spectrum: no isolated quark and no isolated gluon is observed, and every particle that comes back from a detector is a singlet. **So no measurement returns a colour**: the measurements fix the count, three, and the dimension of the group below $M_{\mathrm{VR}}$, eight, and nothing else. **The word is a name for an address, and an address is not a property that a detector can report.** [Confinement and the Loss of Partonic Information](confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html) states the same fact as the reason the asymptotic algebra is the singlet projection.
 
 **What the letters buy, and it is real.** They make the grid readable in one glance: **the six leptoquarks are the cells that touch the lepton row, the six spatial planes are the cells of the $3\times3$ block, and the three frame directions weight one spatial line against the lepton line.** That is the picture of $15=6+6+3$, and it is the fastest way to see which array does what. **A picture is not a charge.**
 
-**Below $M_C$ the letters acquire a group, and still not a charge.** The first breaking leaves $\mathrm{SU}(3)\times\mathrm U(1)$ local, so the eight directions of the $3\times3$ block are the connections of a real factor, and *gluon* is a fair name for them there. **Even there a letter pair is a coordinate on the adjoint of $\mathrm{SU}(3)$: what is physical is the group, its dimension eight, its rank two, the exclusion of the singlet, and the rates computed from them.** [The Eight AXF Matrices of the Gluons in Detail](the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate.html) prints the eight one at a time; [The Three Lines in $\mathrm{SU}(3)$](the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html) carries the argument to the end.
+**Below $M_{\mathrm{VR}}$ the letters acquire a group, and still not a charge.** The first breaking leaves $\mathrm{SU}(3)\times\mathrm U(1)$ local, so the eight directions of the $3\times3$ block are the connections of a real factor, and *gluon* is a fair name for them there. **Even there a letter pair is a coordinate on the adjoint of $\mathrm{SU}(3)$: what is physical is the group, its dimension eight, its rank two, the exclusion of the singlet, and the rates computed from them.** [The Eight AXF Matrices of the Gluons in Detail](the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate.html) prints the eight one at a time; [The Three Lines in $\mathrm{SU}(3)$](the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html) carries the argument to the end.
 
 **The ledger of the letters.**
 
@@ -437,7 +437,7 @@ Four lines, four letters, one object. **$E_{ij}$ moves line $j$ into line $i$, a
 | the letters $\ell,r,g,b$ | notation |
 | a cell label $i\bar j$ | a coordinate |
 | the twelve-and-three split | invariant: twelve roots, rank three |
-| the eight below $M_C$ | the adjoint of a group factor |
+| the eight below $M_{\mathrm{VR}}$ | the adjoint of a group factor |
 | a colour as a property | never observed, and not claimed |
 | the phrase "four colours" | a misnomer: four lines of one multiplet, not four group members |
 
@@ -451,9 +451,9 @@ Four lines, four letters, one object. **$E_{ij}$ moves line $j$ into line $i$, a
 - [The Fifteen AXF Matrices of the Boson Rotors in Detail](the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role.html). The same closed forms read one boson at a time: the entries, the fixed lines, and the role of each matrix.
 - [The Commutation Table of the Fifteen Generators](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html). Every bracket of every array with every other, which is where each fate in the last column of the family table comes from.
 - [The Restructuring of the Primordial Force](the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks.html), for the operator behind the $32v^{2}$, the nine zeros, and the general vacuum.
-- [The Weak Sector Below $M_C$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html), for the charged block and the mixing the two weak triples undergo.
+- [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html), for the charged block and the mixing the two weak triples undergo.
 - [Classification of the Bosons](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), for the grid that names the cells and the ledger.
 - [Classification of the Bosons in the $\mathrm{SU}(4)$ Model](classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), which joins this article's fifteen subsections to the classification's cells in one ledger, names every array printed here, and reads the ledger three ways.
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html), which reads the corner entry of $iD$ as the quark–lepton relation: $-3+1+1+1=0$, and where *the fourth line* is read as the declaration it is.
 - [The Three Lines in $\mathrm{SU}(4)$: A Coordinate Label on the Fifteen, Not a Charge](the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html), the argument behind the last section, and [The Symmetric Diagonal Frame](the-symmetric-diagonal-frame-of-the-fifteen.html), for the frame printed in the diagonal sections.
-- [Six Leptoquarks Above $M_C$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) and [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html), for the two sectors the third part supplies.
+- [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) and [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html), for the two sectors the third part supplies.
