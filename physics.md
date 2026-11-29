@@ -2622,9 +2622,9 @@ infinite. -->
 <!-- four omissions, each with the reason the list supplies: the ghosts of a general gauge, the vacuum
 angle, the Majorana mass, and gravity. Absent as pieces, and in one case present as a parameter. -->
 
-### The Complete Lagrangian
+### The Complete Lagrangian Density of the Standard Model
 
-<a href="articles_physics/the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters</a>
+<a href="articles_physics/the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters</a>
 <!-- the numbered table, rows $1$ to $47$, with the two Proca rows as $48$ and $49$; the four counting
 rules; and then the complete broken-phase Lagrangian, written once as one equation of eight lines with
 every one of the forty-nine rows labelled on the equation by its number, so that the count can be made by
@@ -2636,6 +2636,16 @@ deliberately absent (no gauge fixing, no ghosts, no $\theta$ term, no higher-dim
 <!-- the same content as *The Coefficients*, read by rows instead of by columns: all forty-nine rows
 against the numbers that fix them, seventeen canonical and thirty-two parameter rows, and the one number
 that fixes no row. -->
+
+### The Complete Action of the Standard Model
+
+<a href="articles_physics/the-complete-action-of-the-standard-model-the-integral-of-the-density.html">The Complete Action of the Standard Model: The Integral of the Density</a>
+<!-- the density raised to an integral: $S\equiv\int d^{4}x\,\mathcal L$ over a region $\Omega$, and why $[S]=\text{action}=[\hbar]$;
+that the measure carries $M^{-4}$ and the density $M^{4}$, so every term of the action is dimensionless in units where $\hbar=1$;
+that linearity preserves every count of the density — forty-seven terms, fifty-three vertices, twenty blocks, nineteen parameters —
+while the integration adds a functional, a variational principle $\delta S=0$, the phase $e^{iS/\hbar}$ and the boundary data;
+the vacuum angle as the one parameter with no row, whose integral is $\theta_{\mathrm{QCD}}n$; the zero of the action;
+and the tower above dimension four, which changes the value of the action and not its dimension. -->
 
 ### The Particular Cases and Approximations
 

@@ -146,7 +146,7 @@ What separates this sector from the free layer is one vertex, and the separation
 ## Further Reading
 
 - [The Electromagnetic Projection: Nineteen Parameters to Ten](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The move itself, row by row, with the rows that go and the parameters that survive.
-- [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The general case, with the row numbers this article quotes.
+- [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The general case, with the row numbers this article quotes.
 - [A Particular Case of the SMEFT Lagrangian](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html). What the display is the leading term of.
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The other specialisation, and the free layer that this sector's vertex would restore.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). The six expansions this sector's faces compose with.

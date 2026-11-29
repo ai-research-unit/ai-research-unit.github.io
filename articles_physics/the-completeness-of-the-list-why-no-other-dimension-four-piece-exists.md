@@ -119,7 +119,7 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 5. The neutrino row against the Weinberg operator. The dimension-five operator is the only ancestor, and it requires a right-handed neutrino or an inverse scale; either way it is absent from a renormalisable symmetric phase.
 6. The $hF\tilde F$ row against the CP-odd inventory. The three CP-odd dimension-four objects of the unbroken group are all total derivatives, so the family has no ancestor.
 7. The four-fermion row. Every monomial has dimension six, since $4\times\tfrac32=6$.
-8. Consistency with the assembly. The six ancestors of [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) are all dimension four, and every admitted row of this article's tables is an image of one of them.
+8. Consistency with the assembly. The six ancestors of [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) are all dimension four, and every admitted row of this article's tables is an image of one of them.
 
 ## Summary
 

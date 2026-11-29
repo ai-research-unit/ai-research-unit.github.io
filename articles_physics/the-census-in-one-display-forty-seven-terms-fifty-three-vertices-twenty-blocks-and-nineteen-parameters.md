@@ -1,4 +1,4 @@
-# __The Complete Lagrangian: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters__
+# __The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters__
 
 ## Introduction
 

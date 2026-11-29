@@ -120,7 +120,7 @@ No row is unfixed, and one number fixes no row. The single exception is the vacu
 ## Further Reading
 
 - [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html). The transposed table.
-- [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The counts in one place.
+- [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The counts in one place.
 - [Nineteen and Nineteen](nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html). The audit against the unbroken phase.
 - [What the List Omits](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html). The exception: the vacuum angle and the measure.
 - [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html). Why there is no fiftieth row.

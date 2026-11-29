@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The claim.** [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) writes the complete Lagrangian in eight lines. That expression is one point in a space of theories, and every calculable statement in physics is a different point, reached from it by shrinking one or more of six independent expansion parameters. A limit is legitimate when three things are said before the result: which coordinates were moved, how far, and what error the movement incurred.
+**The claim.** [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) writes the complete Lagrangian in eight lines. That expression is one point in a space of theories, and every calculable statement in physics is a different point, reached from it by shrinking one or more of six independent expansion parameters. A limit is legitimate when three things are said before the result: which coordinates were moved, how far, and what error the movement incurred.
 
 **The answer.**
 
@@ -142,7 +142,7 @@ The rest of this section is one article per corner, each with the four requireme
 ## Further Reading
 
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, applied to every corner.
-- [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The origin: the eight-line Lagrangian.
+- [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The origin: the eight-line Lagrangian.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html). The whole lattice on one page, with errors.
 - [Thomas Precession as a Biquaternion Rotor Effect](thomas-precession-as-a-biquaternion-rotor-effect.html). The first non-commutation, computed.
 - [The Non-Relativistic Limit of Relativistic Mechanics](the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html). The second coordinate, in the corpus's variables.
