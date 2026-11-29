@@ -298,7 +298,7 @@ $$
 S_{\mathrm{PM}}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)}_{\mathrm{PMEFT}},
 $$
 
-an integral of eleven structures, seven vertex types and fifteen constants, with its own vacuum angle in place of the theta angle. **Not one step of this article differs between the two instances**, and that is the test of whether the article is general: every sentence above holds of both, and each model supplies only its rows.
+an integral of eleven structures, seven vertex types and fifteen constants, with its own vacuum angle in place of the theta angle. **Not one step of this article differs between the two instances**, and that is the test of whether the article is general: every sentence above holds of both, and each model supplies only its rows. **Each instance also carries what only an instance can** — the integrand written once, the dimension checked row by row against its own fields, its own angle and its own tower — and neither repeats the definition, the measure, the boundary argument or the zero, which are this article's.
 
 ## Five Checks
 

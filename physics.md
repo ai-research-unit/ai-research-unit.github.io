@@ -1740,7 +1740,8 @@ that $[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]$, the measure carrying $
 that linearity preserves every count of the density — eleven rows, seven vertex types, fifteen constants, seventeen parameters of which fifteen multiply a row, $19=11+6+1+1$ against $19=11+6+2$ — while the integration adds a functional, a variational principle $\delta S=0$, the phase $2\pi S/h$ and the boundary data;
 that the expression inside the integral has thirteen rows where the ledger has eleven, since a phase with no vacuum has no field basis and so must carry the fixing and its ghosts, which the broken-phase expression does not;
 the vacuum angle as the one parameter with no row, whose integral counts a winding and which a chiral rotation of the sixteen removes above $M_{\mathrm{VR}}$; the zero of the action;
-and the tower above dimension four, whose operators carry coefficients of dimension $4-d$ and so change the value of the action and not its dimension. -->
+and the tower above dimension four, whose operators carry coefficients of dimension $4-d$ and so change the value of the action and not its dimension.
+**The general statements it uses — the definition, the measure, the dimensional identity, the boundary and the zero — are *The Complete Action of a Model*'s, and this article cites them rather than repeating them**: what is kept here is the integrand, the row-by-row dimension check against this model's own fields, and the model's own angle. -->
 
 ### The Particular Cases and Approximations
 
@@ -2675,7 +2676,8 @@ that the measure carries $L^{4}$ and the density $ML^{-1}T^{-2}$, the conversion
 that linearity preserves every count of the density — forty-seven terms, fifty-three vertices, twenty blocks, nineteen parameters —
 while the integration adds a functional, a variational principle $\delta S=0$, the phase $2\pi S/h$ and the boundary data;
 the vacuum angle as the one parameter with no row, whose integral is $\theta_{\mathrm{QCD}}n$; the zero of the action;
-and the tower above dimension four, which changes the value of the action and not its dimension. -->
+and the tower above dimension four, which changes the value of the action and not its dimension.
+**The general statements it uses — the definition, the measure, the dimensional identity, the boundary and the zero — are *The Complete Action of a Model*'s, and this article cites them rather than repeating them**: what is kept here is the integrand, the row-by-row dimension check against this model's own fields, and the model's own angle. -->
 
 ### The Particular Cases and Approximations
 
