@@ -67,7 +67,7 @@ $$
 
 the middle step by centrality of $a$.
 
-**Remark (a corrected statement of the linearity).** The operator is $A$-linear in the **argument** and picks up $\sigma$ in the **parameter**; it is not $\sigma$-semilinear in the argument. An earlier draft of *Hermitian Algebras* claimed that $\mathrm{Sd}_x$ is $\sigma$-semilinear in $y$, and that claim is false. Over $\mathbb{C}$ let $A = \mathbb{C}$ with complex conjugation, let $V$ be one-dimensional with $e^{2} = -1$, and put $x = 2 + ie$, $a = i$, $y = 1$. Then
+**Remark (a corrected statement of the linearity).** The operator is $A$-linear in the **argument** and picks up $\sigma$ in the **parameter**; it is not $\sigma$-semilinear in the argument. The claim that $\mathrm{Sd}_x$ is $\sigma$-semilinear in $y$ is false. Over $\mathbb{C}$ let $A = \mathbb{C}$ with complex conjugation, let $V$ be one-dimensional with $e^{2} = -1$, and put $x = 2 + ie$, $a = i$, $y = 1$. Then
 
 $$
 \mathrm{Sd}_x(ay) = i\,x\,x^{\dagger} = 5i - 4e, \qquad \mathrm{Sd}_x(y) = x\,x^{\dagger} = 5 + 4ie,

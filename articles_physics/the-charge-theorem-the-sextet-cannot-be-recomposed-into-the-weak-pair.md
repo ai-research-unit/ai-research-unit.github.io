@@ -190,7 +190,7 @@ $$
 | the flavour floor, $2.5\times10^{5}$ GeV | $3.1\times10^{3}$ | $3.49$ |
 | the unification preference, $\sim10^{13}$ GeV | $1.2\times10^{11}$ | $11.1$ |
 
-**Both close the route, and the floor is the number quoted above**, because the floor holds whatever one believes about unification. **Twenty-two was an earlier draft's error**: it came from a $10^{15}$ GeV proton-decay bound that this sector does not carry.
+**Both close the route, and the floor is the number quoted above**, because the floor holds whatever one believes about unification. **Twenty-two is sometimes quoted**, from a $10^{15}$ GeV proton-decay bound that this sector does not carry.
 
 ## What the Identities Establish
 

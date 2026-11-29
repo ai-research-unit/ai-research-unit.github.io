@@ -2,7 +2,7 @@
 
 > **Scope.** This article is a chart of the action **above VR**: the polar decomposition $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ is a reparametrisation of the sixteen real components and holds wherever $\Xi$ is defined, so the Euler equation, the covariant continuity and the vorticity identity below are statements of the primordial force and of nothing else. **Every place this article evaluates at $P_{0}=\operatorname{diag}(v,v,v,-3v)$ — the four densities, the six heavy vectors, the four pressures — is a below-VR illustration borrowed from *Biquaternion Universe Vacuum Restructuring (VR)*, where the condensate is taken and the pairs split.** Above VR the same chart reads $\rho_{k}=0$ on all four labels and the split is absent; the pattern is what survives, not the numbers.
 
-> **Status of this revision.** This is a **fluid-like chart** of the $\mathrm{SU}(4)$ action — an exact algebraic re-charting — **not** a hydrodynamic limit and **not** a derivation of Euler's equation. Throughout, "Euler equation" is shorthand for the Yang–Mills equation and carries the scare quotes; the velocity is an *internal* frame derivative, so there is no material derivative $d/ds$ and the force slot is a momentum balance, not a force law. Six claims of the first version are corrected here, each at the section named: (i) the four eigenvalues are **signed labels, not densities**, and the frame weights $(\rho_{k}-\rho_{l})^{2}$ are **not** invariant under flipping the sign of one of them (§*Densities, Signed Labels, and the Weight*); (ii) the frame is **dynamical**, with the second-order equation of the off-diagonal scalar modes, not an algebraic constraint, and $\Omega$ is $\mathfrak{u}(4)$-valued with sixteen (not twelve) real components (§*The Rung's Mark*); (iii) covariant continuity is an **on-shell** consequence of the Yang–Mills equation, not an off-shell identity (§*The Euler Equation, and the Continuity That Is Covariant*); (iv) "$\mathbb{F}$ is fundamental" is replaced by "$\mathbb{F}$ obeys an equation first order in $\mathbb{F}$," the second-order formulation being the one used (§*The Rung's Mark*); (v) the mode count is stated in **both** phases (§*Objections*); (vi) the ordinary divergence of the current carries the real coefficient $-g_{4}$, not $+ig_{4}$ — the apparent "$-i$" belongs to the commutator form and is not a second term (§*Appendix A*). A **second pass**, after a further report, additionally: (vii) states $\Omega_{\imath}$ as *covariant* ($\Omega\to W^{\dagger}\Omega W$), with only the weighted sum $\sum|\Omega_{kl}|^{2}(\rho_{k}-\rho_{l})^{2}$ invariant, not $\Omega$ itself (§*Conventions*); (viii) fixes the terminology once — **eigenvalue labels**, with “density” reserved for the $P\ge0$ branch (§*Conventions*, and the section titles and Summary); (ix) states that the Hessian and sound-speed discussion uses the **six-term truncation** explicitly (§*The Equation of State*); and (x) qualifies “vorticity is initial data” as a **Palatini** statement, since in second order the electric part is momentum and the magnetic part is fixed by $A$ (§*The Rung's Mark*, §*The Equation of State*). A convention check (§*Appendix A*), a symbolic Hessian check (§*Appendix B*) and a two-round response to the referee (§*Appendix C*) close the article.
+> **What this chart is, and is not.** This is a **fluid-like chart** of the $\mathrm{SU}(4)$ action — an exact algebraic re-charting — **not** a hydrodynamic limit and **not** a derivation of Euler's equation. Throughout, "Euler equation" is shorthand for the Yang–Mills equation and carries the scare quotes; the velocity is an *internal* frame derivative, so there is no material derivative $d/ds$ and the force slot is a momentum balance, not a force law. **A convention check (§*Appendix A*) and a symbolic Hessian check (§*Appendix B*) close the article.**
 
 ## Introduction
 
@@ -127,7 +127,7 @@ $$
 
 The middle expression is manifestly the adjoint commutator $\sum_{\imath}\varepsilon_{\imath}[A_{\imath},j_{\imath}]$ read in components, times $i g_{4}$; the right-hand expression is the same object in structure constants, where the $i$ has cancelled against the $i$ inside $[t_{b},t_{c}]=if_{bc}{}^{d}t_{d}$ (Appendix A, step by step). **The fluid exchanges charge with its own flow**, and the exchange term is not small: it is the same order as the current.
 
-*The failure is the same term as the vorticity's extra stress.* Compare the displays in *structure-constant form*: the vorticity's ordinary divergence carries $-g_{4}f_{abc}A_{b}F_{c}$, the current's $-g_{4}f_{abc}A_{b}j_{c}$. **One object, two occurrences, one reason**: the connection is charged under itself. **The two coefficients are the same real number $-g_{4}$.** The first version printed $+ig_{4}$ for the current and spoke of a "factor $-i$"; that was an artefact of keeping the $i$ of the *commutator* form while writing the *structure-constant* form. Written consistently, the two transports are literally the same term, so the "one object" thesis is stronger than the draft claimed, not weaker. (An anti-Hermitian normalisation $j\to ij$ would restore a printed $i$ in the structure-constant display, but the overall phase of $j$ is a convention and does not touch the physics; Appendix A fixes the real, Hermitian convention used here.)
+*The failure is the same term as the vorticity's extra stress.* Compare the displays in *structure-constant form*: the vorticity's ordinary divergence carries $-g_{4}f_{abc}A_{b}F_{c}$, the current's $-g_{4}f_{abc}A_{b}j_{c}$. **One object, two occurrences, one reason**: the connection is charged under itself. **The two coefficients are the same real number $-g_{4}$.** **The $i$ belongs to the commutator form alone**: keeping it while writing the structure-constant form is what manufactures a spurious extra factor, and that is the whole of the apparent "$-i$". Written consistently, the two transports are literally the same term, which is the "one object" thesis. (An anti-Hermitian normalisation $j\to ij$ would restore a printed $i$ in the structure-constant display, but the overall phase of $j$ is a convention and does not touch the physics; Appendix A fixes the real, Hermitian convention used here.)
 
 ## The Fifteen Divergences Are One Object, and There Is No Charge
 
@@ -209,7 +209,7 @@ $$
 (\rho_{1}-\rho_{4})^{2}=(v-(-3v))^{2}=16v^{2}
 \quad\text{but}\quad (v-3v)^{2}=4v^{2}.
 $$
-**The first version's claim that the Hessian and the weights are "the same on either branch" is wrong.** The physical mass is $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ with the *signed* eigenvalues — so $g_{4}^{2}\cdot16v^{2}$ on the signed branch, not $g_{4}^{2}\cdot4v^{2}$; the $4v^{2}$ is what one gets by taking absolute values without also changing $P$, which changes the physics. The fluid reading must therefore carry $|\rho_{k}|$ as the density together with a sign label that enters the weight, or give up calling all four eigenvalues "densities." **What survives automatically is only the *pattern* of vanishing** — hence the eating count — not the numbers. (§*Appendix B* reproduces the weights and the Hessian symbolically.)
+**The Hessian and the weights are not "the same on either branch."** The physical mass is $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ with the *signed* eigenvalues — so $g_{4}^{2}\cdot16v^{2}$ on the signed branch, not $g_{4}^{2}\cdot4v^{2}$; the $4v^{2}$ is what one gets by taking absolute values without also changing $P$, which changes the physics. The fluid reading must therefore carry $|\rho_{k}|$ as the density together with a sign label that enters the weight, or give up calling all four eigenvalues "densities." **What survives automatically is only the *pattern* of vanishing** — hence the eating count — not the numbers. (§*Appendix B* reproduces the weights and the Hessian symbolically.)
 
 **The identification.** The six split directions are the six that acquire a mass from the gauge-kinetic term: with $Ω=U_{\mathrm{frm}}^{\dagger}\partial U_{\mathrm{frm}}-ig_{4}U_{\mathrm{frm}}^{\dagger}AU_{\mathrm{frm}}$, the weight multiplies $g_{4}^{2}|(U^{\dagger}AU)_{kl}|^{2}$, so the off-diagonal connection components acquire the coefficient $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$. **The coefficient is schematic**: the weight times $g_{4}^{2}$ with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, the exact mass matrix being *The Restructuring of the Primordial Model*'s. **What the chart owns is the weight and its vanishing on the degenerate pairs**, not the number. **So the six heavy vectors and the six eaten directions are the same six, and the mass is the fluid's stratification stiffness.** The arithmetic — sixteen real scalars, six eaten, ten surviving — is in the chart: $4$ eigenvalue labels $+\ 6$ degenerate frame directions $=\ 10$. **The six are heavy below VR and massless above it**, and [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html) in VR is where their masses are computed.
 
@@ -336,7 +336,7 @@ The constraint is the Gauss law and not incompressibility: the fifteen have no m
 
 ## Appendix A: Convention Check of the Two Transport Terms
 
-**Purpose.** The referee, and any careful reader, is right to want the sign and the $i$ checked once, explicitly, against the stated conventions. This appendix does it in four steps and settles the factor that was said to separate the vorticity's transport from the current's.
+**Purpose.** The sign and the $i$ of the two transport terms are checked once, explicitly, against the stated conventions, in four steps; the check settles the factor that appears to separate the vorticity's transport from the current's.
 
 **Conventions.** $[t_{a},t_{b}]=if_{abc}t_{c}$ with $f$ real and totally antisymmetric; $D_{\mu}=\partial_{\mu}-ig_{4}A_{\mu}$; $A_{\mu}$ Hermitian; the current $j_{a,\mu}$ real (checked at the end).
 
@@ -356,13 +356,13 @@ $$
 $$
 \partial_{\mu}j^{\mu}_{a}=-g_{4}f_{abc}A^{b}j^{c}=i\,g_{4}[A_{\mu},j^{\mu}]_{a}.
 $$
-**This is the whole of the apparent "$-i$."** Read as a commutator, the exchange carries $+ig_{4}$; read in structure constants it is real, $-g_{4}$; and they are the same term, the $i$ being the one inside $[t_{b},t_{c}]=if_{bc}{}^{d}t_{d}$, which multiplies the $-ig_{4}$ of $D$ to give $-i\cdot i=+1$. The first version's $+ig_{4}f_{abc}A_{b}j_{c}$ kept the commutator's $i$ while writing the structure-constant form — an artefact, now corrected.
+**This is the whole of the apparent "$-i$."** Read as a commutator, the exchange carries $+ig_{4}$; read in structure constants it is real, $-g_{4}$; and they are the same term, the $i$ being the one inside $[t_{b},t_{c}]=if_{bc}{}^{d}t_{d}$, which multiplies the $-ig_{4}$ of $D$ to give $-i\cdot i=+1$. **Writing $+ig_{4}f_{abc}A_{b}j_{c}$ keeps the commutator's $i$ while using the structure-constant form**, and that is the only "factor $-i$" there is.
 
 **Step 4 — the Euler side, for comparison.** The same cancellation acts on the field strength, $D_{\mu}F_{a}=\partial_{\mu}F_{a}+g_{4}f_{abc}A^{b}F^{c}$, so $\varepsilon D F=g_{4}j$ rearranges to
 $$
 \partial_{\mu}F_{a,\mu\nu}=-g_{4}f_{abc}A_{b,\mu}F_{c,\mu\nu}+g_{4}j_{a,\nu}.
 $$
-Thus *both* transports are the same real structure-constant term $-g_{4}f_{abc}A^{b}(\cdot)^{c}$, which is exactly what "one object, two occurrences" should mean. The "factor $-i$" of the first version does not exist.
+Thus *both* transports are the same real structure-constant term $-g_{4}f_{abc}A^{b}(\cdot)^{c}$, which is exactly what "one object, two occurrences" should mean.
 
 **Reality of $j$.** The fermion bilinear $\bar\xi\gamma_{\mu}t_{a}\xi$ is real. The condensate piece $2i\operatorname{tr}\bigl((D_{\mu}\Xi)[t_{a},\Xi]\bigr)$: $D_{\mu}\Xi$ is Hermitian, $[t_{a},\Xi]$ is anti-Hermitian, and the trace of Hermitian $\times$ anti-Hermitian is purely imaginary, so $2i\times$ imaginary is real. Hence $j_{a,\mu}$ is real and the structure-constant display carries no $i$. **If one instead normalises $j\to ij$ (anti-Hermitian), the printed $+ig_{4}$ returns; the overall phase of $j$ is a convention and the physics is untouched.** The convention used throughout is the real, Hermitian one.
 
@@ -388,35 +388,9 @@ $$
 $$
 These agree with the text, entry by entry.
 
-**The referee's concern, resolved.** The referee expected $h_{4\Sigma}$ *not* to carry $\mu_{2}^{2}$, on the ground that $\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$ "contributes only diagonally." It does not: $\partial^{2}u_{1}^{2}/\partial\rho_{i}\partial\rho_{j}=2$ for **every** $i,j$, so $\mu_{2}^{2}u_{1}^{2}$ adds $2\mu_{2}^{2}$ to all sixteen entries of the raw Hessian. The factors $\sqrt3$ (off-diagonal) and $3$ (diagonal) are the Gram matrix of the non-orthonormal basis, since $\Sigma$ has norm $\sqrt3$: $h_{4\Sigma}=\tfrac{1}{\sqrt3}\sum_{j\le3}H_{4j}$ and $h_{\Sigma\Sigma}=\tfrac{1}{3}\sum_{i,j\le3}H_{ij}$. **So the displayed block is correct as written**; the only thing it was missing was the statement of the basis, now added.
+**A natural expectation, and why it fails.** $h_{4\Sigma}$ might be expected *not* to carry $\mu_{2}^{2}$, on the ground that $\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$ "contributes only diagonally." **It does carry it:** $\partial^{2}u_{1}^{2}/\partial\rho_{i}\partial\rho_{j}=2$ for **every** $i,j$, so $\mu_{2}^{2}u_{1}^{2}$ adds $2\mu_{2}^{2}$ to all sixteen entries of the raw Hessian. The factors $\sqrt3$ (off-diagonal) and $3$ (diagonal) are the Gram matrix of the non-orthonormal basis, since $\Sigma$ has norm $\sqrt3$: $h_{4\Sigma}=\tfrac{1}{\sqrt3}\sum_{j\le3}H_{4j}$ and $h_{\Sigma\Sigma}=\tfrac{1}{3}\sum_{i,j\le3}H_{ij}$. **So the displayed block is correct as written**, in the basis stated above.
 
 **Also verified.** $\lambda_{4}$ drops out at the traceless $P_{0}$ (its second derivative carries $(\operatorname{tr}\Xi)^{2}$, which the vacuum sends to zero), and $\mu_{2}^{2},\lambda_{3}$ enter the block only through $\mu_{2}^{2}+12\lambda_{3}v^{2}$ — both as the text states. The weights are *not* sign-invariant: $(v-(-3v))^{2}=16v^{2}$ while $(v-3v)^{2}=4v^{2}$, so the physical mass is $g_{4}^{2}\cdot16v^{2}$ on the signed branch, while the eating *pattern* (three split pairs, three degenerate) is unchanged.
-
-## Appendix C: Response to the Referee
-
-| point | verdict | where addressed |
-| --- | --- | --- |
-| 1. Negative eigenvalue; weights/Hessian not branch-invariant | **Adopted** | §*Densities, Signed Labels, and the Weight*; Appendix B |
-| 2. Frame is dynamical; $\Omega$ has 16, not 12, components | **Adopted** | §*The Rung's Mark*; §*Conventions*; §*Objections* |
-| 3. Covariant continuity is on shell | **Adopted** | §*The Euler Equation*; §*The Fifteen Divergences* |
-| 4a. Potential incomplete ($\operatorname{tr}\Xi\operatorname{tr}\Xi^{3}$ allowed) | **Adopted** | §*The Equation of State* |
-| 4b. Hessian off-diagonal should not carry $\mu_{2}^{2}$ | **Not borne out** | Appendix B (verified symbolically) |
-| 5. Gauss law: constraint, not elliptic fixing of $A_{0}$ | **Adopted** | §*The Gauss Law* |
-| 6. "Vorticity fundamental" misleading | **Adopted** | §*Introduction*; §*The Rung's Mark*; §*Summary* |
-| 7. Mode count 30 vs 36 after breaking | **Adopted** | §*Objections* (both phases, total 78) |
-| $-i$ factor and sign in $\partial\cdot j$ | **Checked, corrected** | Appendix A |
-| "Euler equation" as rhetorical | **Kept, quoted** | §*Status of this revision* |
-| "current is the only place the two meet" | **Qualified** | §*The Rung's Mark* |
-| helicity "quantised" | **Qualified** (boundary conditions) | §*The Helicity Term* |
-| "fluid equations" vs "fluid-like chart" | **Reframed** | §*Status of this revision* |
-| **Second report** | | |
-| 1. $\Omega$ is not invariant under constant relabelling; only the weighted sum is | **Adopted** | §*Conventions* |
-| 2. "densities" terminology inconsistent | **Adopted** | §*Conventions*; section titles; Summary |
-| 3. Hessian section should state the six-term truncation | **Adopted** | §*The Equation of State* |
-| 4. "vorticity is initial data" needs a Palatini qualification | **Adopted** | §*The Rung's Mark*; §*The Equation of State* |
-| 5. "current is the only place they meet" qualification | **Already qualified**, no action | §*The Rung's Mark* |
-
-**On the reviewer's bottom line.** The referee's recommendation — reframe as an exact chart/transcription rather than a derivation of hydrodynamics — is accepted and is now the article's stated status. Points 1, 2, 3, 5, 6 and 7 were genuine overstatements and are corrected in place; point 4a is a real omission, now flagged; point 4b is the one item where the referee's reasoning does not hold, and Appendix B settles it symbolically. With these changes the article stands as what it always was at bottom — a fluid-like *chart* of a transcribed action, whose content is the location of each object in a term — and no longer claims a hydrodynamic limit it does not supply. The **second report's** four remaining items — $\Omega$'s covariance, the “densities” terminology, the six-term-truncation caveat and the Palatini qualification of “initial data” — are adopted in the table above; the single point still contested, the first report's 4b, remains settled in the article's favour by the symbolic check of Appendix B.
 
 ## Further Reading
 
