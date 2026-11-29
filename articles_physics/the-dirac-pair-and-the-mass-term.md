@@ -39,7 +39,7 @@ The survey states the point in one sentence: the framework carries a Dirac pair 
 ### The Direct Sum
 
 $$
-\Psi=\begin{pmatrix}\xi\\ \upsilon_{\mathrm{spr}}\end{pmatrix},
+\Xi_{\mathrm{sp}}=\begin{pmatrix}\xi\\ \upsilon_{\mathrm{spr}}\end{pmatrix},
 \qquad
 \xi\in(\tfrac12,0),\quad \upsilon_{\mathrm{spr}}\in(0,\tfrac12),
 $$
@@ -70,19 +70,19 @@ with the $2\times2$ blocks acting on the two spinors. The chiral basis is the on
 
 ### The Verification
 
-The chiral algebra is checked directly: $\{\gamma_5,\gamma_{\imath}\}=0$ for all four $\mu$, $\gamma_{5}^{2}=1$, and $\gamma_{5}$ is diagonal with eigenvalues $(-1,-1,+1,+1)$ — the upper block of $\Psi$ carrying $-1$ and the lower block $+1$ in the convention of this article. All three statements hold exactly in the $4\times4$ realisation.
+The chiral algebra is checked directly: $\{\gamma_5,\gamma_{\imath}\}=0$ for all four $\mu$, $\gamma_{5}^{2}=1$, and $\gamma_{5}$ is diagonal with eigenvalues $(-1,-1,+1,+1)$ — the upper block of $\Xi_{\mathrm{sp}}$ carrying $-1$ and the lower block $+1$ in the convention of this article. All three statements hold exactly in the $4\times4$ realisation.
 
 ## The Mass Term
 
 ### The Coupling
 
 $$
-m\,\Psi^{\dagger}\gamma_{0}\Psi
+m\,\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}
 =m\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}+\upsilon_{\mathrm{spr}}^{\dagger}\xi\bigr)
 =2m\,\mathrm{Re}\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}\bigr).
 $$
 
-The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and it never pairs a half with itself. The verification: with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$ the bilinear $\Psi^{\dagger}\gamma_{0}\Psi$ is $0.600000000$, and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ is $0.600000000$.
+The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and it never pairs a half with itself. The verification: with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$ the bilinear $\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}$ is $0.600000000$, and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ is $0.600000000$.
 
 So the mass is a **coupling** and not a self-energy: it has no diagonal part at all.
 
@@ -119,9 +119,9 @@ $$
 and
 
 $$
-P_{+}\Psi=\begin{pmatrix}0\\ \upsilon_{\mathrm{spr}}\end{pmatrix},
+P_{+}\Xi_{\mathrm{sp}}=\begin{pmatrix}0\\ \upsilon_{\mathrm{spr}}\end{pmatrix},
 \qquad
-P_{-}\Psi=\begin{pmatrix}\xi\\ 0\end{pmatrix}
+P_{-}\Xi_{\mathrm{sp}}=\begin{pmatrix}\xi\\ 0\end{pmatrix}
 $$
 
 in the convention above. The projectors are the chirality projectors, and their eigenvalues $\pm1$ are the chirality.
@@ -147,7 +147,7 @@ A Dirac field describes two spin states of a particle and two of its antiparticl
 A Majorana spinor is one that equals its own charge conjugate:
 
 $$
-\Psi=\Psi_{c},
+\Xi_{\mathrm{sp}}=\Xi_{\mathrm{sp},c},
 $$
 
 which is a **reality condition** and therefore antilinear. It reduces the four complex components to four real ones, and it is available only when the conjugation is an involution on the field's space and commutes with the equation.
@@ -174,18 +174,18 @@ This article stops at the carrier and the coupling. The equation itself — the 
 
 ## Summary
 
-A Weyl spinor is one chirality; the Dirac spinor is the direct sum of the two inequivalent spinor representations and is, in the algebra, the algebra itself as a four-dimensional complex space. The mass term is the off-diagonal bilinear $m\Psi^{\dagger}\gamma_{0}\Psi=2m\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, verified to vanish on the diagonal and to pair the two halves, and it is parity-allowed because parity exchanges the halves. In the field equations the mass is the coefficient at which one chirality converts into the other, and the massless limit decouples the two. Chirality is the $\gamma_{5}$ eigenvalue and coincides with helicity only for a massless particle. The Majorana option is the antilinear self-pairing, available for a single Weyl spinor and physically realised, and it is a different pairing from the Dirac one, built on a different real structure.
+A Weyl spinor is one chirality; the Dirac spinor is the direct sum of the two inequivalent spinor representations and is, in the algebra, the algebra itself as a four-dimensional complex space. The mass term is the off-diagonal bilinear $m\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}=2m\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, verified to vanish on the diagonal and to pair the two halves, and it is parity-allowed because parity exchanges the halves. In the field equations the mass is the coefficient at which one chirality converts into the other, and the massless limit decouples the two. Chirality is the $\gamma_{5}$ eigenvalue and coincides with helicity only for a massless particle. The Majorana option is the antilinear self-pairing, available for a single Weyl spinor and physically realised, and it is a different pairing from the Dirac one, built on a different real structure.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
 | $\xi\in(\tfrac12,0)$, $\upsilon_{\mathrm{spr}}\in(0,\tfrac12)$ | the two Weyl spinors |
-| $\Psi=(\xi,\upsilon_{\mathrm{spr}})$ | the Dirac pair |
+| $\Xi_{\mathrm{sp}}=(\xi,\upsilon_{\mathrm{spr}})$ | the Dirac pair |
 | $\gamma_{5}$ | the chirality grading, $\mathrm{diag}(-1,-1,+1,+1)$ |
 | $P_{\pm}=\tfrac12(1\pm\gamma_{5})$ | the chirality projectors |
 | $m$ | the mass, the coefficient that pairs the two chiralities |
-| $\Psi_{c}$ | the charge conjugate |
+| $\Xi_{\mathrm{sp},c}$ | the charge conjugate |
 
 ## Further Reading
 

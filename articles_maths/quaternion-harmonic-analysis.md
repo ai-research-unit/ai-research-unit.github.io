@@ -147,13 +147,13 @@ $$
 \exp(-2\pi \vec e_x \omega_1 q_x)\exp(-2\pi \vec e_y \omega_2 q_y) = \cos c_1\cos c_2 - \vec e_x\sin c_1\cos c_2 - \vec e_y\cos c_1\sin c_2 + \vec e_z\sin c_1\sin c_2,
 $$
 
-and the transform is the sum $\mathcal{F}(f) = \Phi_0 + \Phi_1 + \Phi_2 + \Phi_3$ of the four integrals over $[a,b]^2$
+and the transform is the sum $\mathcal{F}(f) = \digamma_{\mathrm{qtr},0} + \digamma_{\mathrm{qtr},1} + \digamma_{\mathrm{qtr},2} + \digamma_{\mathrm{qtr},3}$ of the four integrals over $[a,b]^2$
 
 $$
-\Phi_0 = \int f\cos c_1\cos c_2, \qquad \Phi_1 = -\int f \vec e_x\sin c_1\cos c_2,
+\digamma_{\mathrm{qtr},0} = \int f\cos c_1\cos c_2, \qquad \digamma_{\mathrm{qtr},1} = -\int f \vec e_x\sin c_1\cos c_2,
 $$
 $$
-\Phi_2 = -\int f \vec e_y\cos c_1\sin c_2, \qquad \Phi_3 = \int f \vec e_z\sin c_1\sin c_2.
+\digamma_{\mathrm{qtr},2} = -\int f \vec e_y\cos c_1\sin c_2, \qquad \digamma_{\mathrm{qtr},3} = \int f \vec e_z\sin c_1\sin c_2.
 $$
 
 Each term multiplies the whole of the $\mathbb{H}$-valued $f$ on the right by $1$, $\vec e_x$, $\vec e_y$ or $\vec e_z$: the four terms are the four components of one $\mathbb{H}$-valued transform, not four real transforms.
@@ -176,18 +176,18 @@ where the right-hand side is the kernel-left form at $(-\omega_1,-\omega_2)$.
 
 | Combination | Equals |
 |---|---|
-| $\mathcal{F}(\omega_1,\omega_2)+\mathcal{F}(\omega_1,-\omega_2)$ | $2(\Phi_0+\Phi_1)$ |
-| $\mathcal{F}(\omega_1,\omega_2)-\mathcal{F}(\omega_1,-\omega_2)$ | $2(\Phi_2+\Phi_3)$ |
-| $\mathcal{F}(\omega_1,\omega_2)+\mathcal{F}(-\omega_1,\omega_2)$ | $2(\Phi_0+\Phi_2)$ |
-| $\mathcal{F}(\omega_1,\omega_2)-\mathcal{F}(-\omega_1,\omega_2)$ | $2(\Phi_1+\Phi_3)$ |
-| $\mathcal{F}(\omega_1,\omega_2)+\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\Phi_0+\Phi_3)$ |
-| $\mathcal{F}(\omega_1,\omega_2)-\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\Phi_1+\Phi_2)$ |
-| $\mathcal{F}(\omega_1,-\omega_2)+\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\Phi_0-\Phi_2)$ |
-| $\mathcal{F}(\omega_1,-\omega_2)-\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\Phi_1-\Phi_3)$ |
-| $\mathcal{F}(-\omega_1,\omega_2)+\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\Phi_0-\Phi_1)$ |
-| $\mathcal{F}(-\omega_1,\omega_2)-\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\Phi_2-\Phi_3)$ |
+| $\mathcal{F}(\omega_1,\omega_2)+\mathcal{F}(\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},0}+\digamma_{\mathrm{qtr},1})$ |
+| $\mathcal{F}(\omega_1,\omega_2)-\mathcal{F}(\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},2}+\digamma_{\mathrm{qtr},3})$ |
+| $\mathcal{F}(\omega_1,\omega_2)+\mathcal{F}(-\omega_1,\omega_2)$ | $2(\digamma_{\mathrm{qtr},0}+\digamma_{\mathrm{qtr},2})$ |
+| $\mathcal{F}(\omega_1,\omega_2)-\mathcal{F}(-\omega_1,\omega_2)$ | $2(\digamma_{\mathrm{qtr},1}+\digamma_{\mathrm{qtr},3})$ |
+| $\mathcal{F}(\omega_1,\omega_2)+\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},0}+\digamma_{\mathrm{qtr},3})$ |
+| $\mathcal{F}(\omega_1,\omega_2)-\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},1}+\digamma_{\mathrm{qtr},2})$ |
+| $\mathcal{F}(\omega_1,-\omega_2)+\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},0}-\digamma_{\mathrm{qtr},2})$ |
+| $\mathcal{F}(\omega_1,-\omega_2)-\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},1}-\digamma_{\mathrm{qtr},3})$ |
+| $\mathcal{F}(-\omega_1,\omega_2)+\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},0}-\digamma_{\mathrm{qtr},1})$ |
+| $\mathcal{F}(-\omega_1,\omega_2)-\mathcal{F}(-\omega_1,-\omega_2)$ | $2(\digamma_{\mathrm{qtr},2}-\digamma_{\mathrm{qtr},3})$ |
 
-All ten hold to round-off. They are the parity bookkeeping of the kernel: reversal of $\omega_2$ flips the terms built on $\sin c_2$, that is $\Phi_2$ and $\Phi_3$; reversal of $\omega_1$ flips $\Phi_1$ and $\Phi_3$; the two reversals together flip $\Phi_1$ and $\Phi_2$; and adding and subtracting the resulting pairs separates the four terms.
+All ten hold to round-off. They are the parity bookkeeping of the kernel: reversal of $\omega_2$ flips the terms built on $\sin c_2$, that is $\digamma_{\mathrm{qtr},2}$ and $\digamma_{\mathrm{qtr},3}$; reversal of $\omega_1$ flips $\digamma_{\mathrm{qtr},1}$ and $\digamma_{\mathrm{qtr},3}$; the two reversals together flip $\digamma_{\mathrm{qtr},1}$ and $\digamma_{\mathrm{qtr},2}$; and adding and subtracting the resulting pairs separates the four terms.
 
 **The Side of the Kernel Is Not Optional.** The reversal relation $\mathcal{F}(f)(-\omega_1,-\omega_2) = \mathcal{F}_{\mathrm{l}}(f)(\omega_1,\omega_2)$ is often printed, and it is derived by replacing $\exp(2\pi \vec e_x\omega_1q_x)\exp(2\pi \vec e_y\omega_2q_y)$ with $\exp(-2\pi \vec e_y\omega_2q_y)\exp(-2\pi \vec e_x\omega_1q_x)$. That replacement is invalid: the two are conjugates, as the identity above shows. Numerically, on a $10\times10$ grid at $(\omega_1,\omega_2) = (0.09,0.13)$ the two sides differ by about $10$ for $f \equiv 1$ and by about $12$ for a general quaternionic $f$.
 
@@ -591,7 +591,7 @@ The section on the structure principle states what organises the subject: whenev
 | $\chi_\zeta(\tilde q) = \exp(2\pi \omega \operatorname{Re}(\zeta^{\natural} \tilde q))$ | Quaternion character |
 | $\mathcal F f$ | Quaternion Fourier transform |
 | $\mathcal{F}(f)(\omega_1,\omega_2)$ | Two-dimensional quaternion Fourier transform, one unit per variable |
-| $\Phi_0,\dots,\Phi_3$ | The four terms of the two-dimensional kernel |
+| $\digamma_{\mathrm{qtr},0},\dots,\digamma_{\mathrm{qtr},3}$ | The four terms of the two-dimensional kernel |
 | $\mathcal{F}_{\mathrm{r}}(\mu), \mathcal{F}_{\mathrm{l}}(\mu)$ | Transform of a finite positive measure $\mu$, kernel right and kernel left |
 | $f * g$ | Convolution |
 | $\delta$ | delta distribution |

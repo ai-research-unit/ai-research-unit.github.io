@@ -21,15 +21,15 @@
 **One functional carries the theory.** With the source $J$ coupled to the field,
 
 $$
-Z[J]=\int\mathcal D\phi\;\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),\qquad
-\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S[\phi],\qquad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\phi,
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),\qquad
+\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S[\Xi],\qquad
+\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\Xi,
 $$
 
 and the correlators are its derivatives,
 
 $$
-\bigl\langle\phi(r_{1})\cdots\phi(r_{n})\bigr\rangle
+\bigl\langle\Xi(r_{1})\cdots\Xi(r_{n})\bigr\rangle
 =\frac{1}{Z[0]}\Bigl(\frac{h}{2\pi i}\Bigr)^{n}
 \frac{\delta^{n}Z[J]}{\delta J(r_{1})\cdots\delta J(r_{n})}\Biggr|_{J=0}.
 $$
@@ -40,12 +40,12 @@ $$
 
 ## The Split and the Shift
 
-**Two lines turn a non-Gaussian integral into a Gaussian one times an operator.** Write $S=S_{2}+S_{\mathrm{int}}$, shift the integration variable by the classical response to the source, and note that a functional derivative in $J$ is a multiplication by $\phi$ inside the integral. Then
+**Two lines turn a non-Gaussian integral into a Gaussian one times an operator.** Write $S=S_{2}+S_{\mathrm{int}}$, shift the integration variable by the classical response to the source, and note that a functional derivative in $J$ is a multiplication by $\Xi$ inside the integral. Then
 
 $$
 Z[J]=\exp\Bigl(iS_{\mathrm{int}}\bigl[\tfrac{\delta}{i\delta J}\bigr]\Bigr)\,Z_{0}[J],
 \qquad
-Z_{0}[J]=\int\mathcal D\phi\;\exp\Bigl(i\theta_{2}+i\int J\phi\Bigr).
+Z_{0}[J]=\int\mathcal D\Xi\;\exp\Bigl(i\theta_{2}+i\int J\Xi\Bigr).
 $$
 
 **The identity is exact and it is the whole content of "perturbation theory".** No approximation has been made. The non-Gaussian part has been moved out of the integral and into an operator acting on the Gaussian's value. Everything after this line is either the evaluation of $Z_{0}$ or the expansion of that operator.

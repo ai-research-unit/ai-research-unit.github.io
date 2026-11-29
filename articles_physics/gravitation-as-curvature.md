@@ -20,7 +20,7 @@
 
 ## Conventions
 
-The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $\hat e_{\hat t}=f^{-1/2}\partial_{t}$, $\hat e_{\hat r}=f^{1/2}\partial_{r}$, $\hat e_{\hat\theta}=r^{-1}\partial_{\theta}$, $\hat e_{\hat\phi}=(r\sin\theta)^{-1}\partial_{\phi}$.
+The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $\hat e_{\hat t}=f^{-1/2}\partial_{t}$, $\hat e_{\hat r}=f^{1/2}\partial_{r}$, $\hat e_{\hat\theta}=r^{-1}\partial_{\theta}$, $\hat e_{\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.
 
 **Two objects are used throughout, and the distinction between them is the article.** The electric part of the curvature is $E_{\hat\imath\hat\jmath}=R_{\hat\imath\hat t\hat\jmath\hat t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
 
@@ -80,16 +80,16 @@ which is the active gravitational mass density and is zero in vacuum. Two conseq
 
 ## The Curvature That Remains Is the Tidal Field, and the Correspondence Is Exact
 
-**Component for component, the two descriptions coincide in the static field.** The Newtonian tidal tensor of $\Phi=-M/r$ is $\partial_{\imath}\partial_{\jmath}\Phi$, and on the same Schwarzschild solution the electric part is the same array:
+**Component for component, the two descriptions coincide in the static field.** The Newtonian tidal tensor of $\xi_{\mathrm{grv}}=-M/r$ is $\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}$, and on the same Schwarzschild solution the electric part is the same array:
 
 $$
-E_{\hat\imath\hat\jmath}=\partial_{\imath}\partial_{\jmath}\Phi
+E_{\hat\imath\hat\jmath}=\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}
 =\operatorname{diag}\!\left(-\frac{2M}{r^{3}},\ \frac{M}{r^{3}},\ \frac{M}{r^{3}}\right),
 \qquad
-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} \partial_{\imath}\Phi=0 .
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} \partial_{\imath}\xi_{\mathrm{grv}}=0 .
 $$
 
-**This was verified on both sides, symbolically, and the equality is exact.** The Newtonian side gives $-2M/r^{3}$ along the radial direction and $+M/r^{3}$ in the two tangential directions, with zero trace because $\nabla^{2}\Phi=0$ outside the source; the relativistic side gives the same three numbers from the Riemann tensor. So the tensor that Newtonian theory calls the tidal field and the tensor that general relativity calls the electric part of the curvature are, in this regime, one object written twice.
+**This was verified on both sides, symbolically, and the equality is exact.** The Newtonian side gives $-2M/r^{3}$ along the radial direction and $+M/r^{3}$ in the two tangential directions, with zero trace because $\nabla^{2}\xi_{\mathrm{grv}}=0$ outside the source; the relativistic side gives the same three numbers from the Riemann tensor. So the tensor that Newtonian theory calls the tidal field and the tensor that general relativity calls the electric part of the curvature are, in this regime, one object written twice.
 
 **What follows for the taxonomy, and it is narrower than either side usually claims.** In the regime where both descriptions are testable, "gravity is a force" and "gravity is curvature" are not competing theories; they are one tensor expressed in two languages. The disagreement is therefore about which description to regard as fundamental, and a disagreement of that kind cannot be settled by an experiment that both descriptions predict identically.
 
@@ -167,7 +167,7 @@ is one derivative of a connection, and it is the exact analogue of the Maxwell a
 
 **The equivalence principle removes the term and leaves the tensor.** Normal coordinates set the connection to zero at a point, exactly as an inertial frame removes centrifugal terms. What survives is the electric part of the curvature, which for Schwarzschild is $\operatorname{diag}(-2M/r^{3},\,M/r^{3},\,M/r^{3})$ with zero trace and zero magnetic part, verified symbolically in $M$ and $r$.
 
-**That tensor is the Newtonian tidal field, exactly.** The electric part equals $\partial_{\imath}\partial_{\jmath}\Phi$ component for component in the static weak field, so the force description and the geometric description are one object written twice wherever both are testable, and the disagreement is about fundamentality rather than about prediction.
+**That tensor is the Newtonian tidal field, exactly.** The electric part equals $\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}$ component for component in the static weak field, so the force description and the geometric description are one object written twice wherever both are testable, and the disagreement is about fundamentality rather than about prediction.
 
 **The framework lands on the geometric side for its own reason.** The metric is the Gram matrix of the legs, so universal coupling is the absence of a second object, the potential is a clock rate, and there is no charge to switch off. This is a statement about the framework's variables and not a proof about nature.
 
@@ -185,7 +185,7 @@ is one derivative of a connection, and it is the exact analogue of the Maxwell a
 | $a_{\mu}$ | four-acceleration $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$, what an accelerometer reads |
 | $E_{\hat\imath\hat\jmath}$ | electric part of the curvature, $R_{\hat\imath\hat t\hat\jmath\hat t}$ |
 | $B_{\hat\imath\hat\jmath}$ | magnetic part, the dual of the same Riemann tensor |
-| $\Phi$ | Newtonian potential, $-M/r$ |
+| $\xi_{\mathrm{grv}}$ | Newtonian potential, $-M/r$ |
 | $\vec\Gamma_{\imath}$, $\tilde F_{\imath\jmath}$ | the $\mathbb{B}$-valued connection and its curvature two-form |
 | $C^{2}$ | square of the Weyl tensor |
 

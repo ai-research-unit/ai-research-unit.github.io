@@ -31,7 +31,7 @@ $$
 +\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
 &+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
 +\frac{2M_W^2}{v}h\,W_{+}W_{-}+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
-&+\sum_f\bar\psi_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f
+&+\sum_f\bar{\tilde\Xi}_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\tilde\Xi_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f
 \end{aligned}
 $$
 
@@ -40,14 +40,14 @@ $$
 $$
 \sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu},\qquad
 \sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu},\qquad
-\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f-\tfrac{m_f}{v}h\bigr)\psi_f=0,
+\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f-\tfrac{m_f}{v}h\bigr)\tilde\Xi_f=0,
 $$
 
 $$
 \bigl(\Box+m_h^2\bigr)h=-\frac{3m_h^2}{2v}h^2-\frac{m_h^2}{2v^2}h^3
 +\frac{2M_W^2}{v}W_{+}_\mu W^{-\mu}+\frac{2M_W^2}{v^2}h\,W_{+}W_{-}
 +\frac{M_Z^2}{v}Z^2+\frac{M_Z^2}{v^2}h\,Z^2
--\sum_f\frac{m_f}{v}\bar\psi_f\psi_f .
+-\sum_f\frac{m_f}{v}\bar{\tilde\Xi}_f\tilde\Xi_f .
 $$
 
 **The last line is a nonlinear Klein–Gordon equation, and its nonlinearity is the difference between this corner and the free one.** Every term on its right is a surviving row, and the $\hbar$ limit does not touch any of them.
@@ -66,13 +66,13 @@ $$
 
 ### The scalar sector becomes Hamilton–Jacobi
 
-**The amplitude and the phase.** For a complex scalar, writing $\phi=\sqrt\rho\,e^{iS/\hbar}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\hbar^2\Box\sqrt\rho/\sqrt\rho$. Send $\hbar\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
+**The amplitude and the phase.** For a complex scalar, writing $\Xi=\sqrt\rho\,e^{iS/\hbar}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\hbar^2\Box\sqrt\rho/\sqrt\rho$. Send $\hbar\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
 
 **In this category the scalar is real.** The single $h$ has no phase, so the branch above does not run through the $h$ row: the real scalar's classical equation is $\Box h+V'(h)=0$, a nonlinear Klein–Gordon equation with the cubic and quartic self-couplings. The Hamilton–Jacobi reading is a statement about the *complex* scalar, and in the corpus it belongs to [The Reverse Madelung Map](the-reverse-madelung-map-fluid-to-nonlinear-wave.html) and to the fluid articles. Stating this instead of pretending otherwise is the first requirement of [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) applied to the article itself.
 
 ### The fermion sector becomes a spinning particle
 
-**The Dirac equation survives; the interpretation changes.** $\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m\bigr)\psi=0$ is unchanged by $\hbar\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\psi$ is the four-velocity, the axial current $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\gamma_5\psi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation
+**The Dirac equation survives; the interpretation changes.** $\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m\bigr)\tilde\Xi=0$ is unchanged by $\hbar\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi$ is the four-velocity, the axial current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\gamma_5\tilde\Xi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation
 
 $$
 \frac{ds_{\mu}}{d\tau}=\frac{e}{m}\Bigl[\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}s_\nu+\frac{g}{2}\Bigl(\sum_{\nu}\varepsilon_{\nu}\sum_{\rho}\varepsilon_{\rho}s_{\nu} F_{\nu\rho}u_{\rho}\Bigr)u_\mu\Bigr]+\cdots

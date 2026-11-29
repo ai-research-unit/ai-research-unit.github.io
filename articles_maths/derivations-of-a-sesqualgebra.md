@@ -82,40 +82,40 @@ The sets are written $\operatorname{Der}_{*}(A)$ and $\operatorname{Der}_{\mathr
 
 **Proposition (the conjugate derivation).** For a derivation $D$ put
 $$
-\Phi(D)(x) = D(x^{*})^{*} .
+\digamma_{\mathrm{drv}}(D)(x) = D(x^{*})^{*} .
 $$
-Then $\Phi(D)$ is a derivation, $\Phi$ is an additive map of order two on $\operatorname{Der}(A)$, and $D$ is a $*$-derivation exactly when $\Phi(D) = D$ and an anti-Hermitian derivation exactly when $\Phi(D) = -D$.
+Then $\digamma_{\mathrm{drv}}(D)$ is a derivation, $\digamma_{\mathrm{drv}}$ is an additive map of order two on $\operatorname{Der}(A)$, and $D$ is a $*$-derivation exactly when $\digamma_{\mathrm{drv}}(D) = D$ and an anti-Hermitian derivation exactly when $\digamma_{\mathrm{drv}}(D) = -D$.
 
-**Proof.** Additivity and $R$-linearity are clear, using $\varsigma^{2} = \mathrm{id}$ for the scalars. For the Leibniz rule, $\Phi(D)(xy) = D(y^{*}x^{*})^{*} = \bigl(D(y^{*})x^{*} + y^{*}D(x^{*})\bigr)^{*} = x\Phi(D)(y) + \Phi(D)(x)y$, the anti-multiplicativity and additivity of $*$ giving the last step. The order two is $\Phi(\Phi(D))(x) = \Phi(D)(x^{*})^{*} = D(x)^{**}$, which is $D(x)$. The two identifications are the definitions read back.
+**Proof.** Additivity and $R$-linearity are clear, using $\varsigma^{2} = \mathrm{id}$ for the scalars. For the Leibniz rule, $\digamma_{\mathrm{drv}}(D)(xy) = D(y^{*}x^{*})^{*} = \bigl(D(y^{*})x^{*} + y^{*}D(x^{*})\bigr)^{*} = x\digamma_{\mathrm{drv}}(D)(y) + \digamma_{\mathrm{drv}}(D)(x)y$, the anti-multiplicativity and additivity of $*$ giving the last step. The order two is $\digamma_{\mathrm{drv}}(\digamma_{\mathrm{drv}}(D))(x) = \digamma_{\mathrm{drv}}(D)(x^{*})^{*} = D(x)^{**}$, which is $D(x)$. The two identifications are the definitions read back.
 
-**Remark.** The map $\Phi$ is the conjugation of a derivation by the involution, and it is an involution of the space $\operatorname{Der}(A)$ rather than of $A$; it is the analogue of the map $D \mapsto \sigma D \sigma$ of *Star-Derivations and the Anti-Hermitian Derivations*, and it is an automorphism of the Lie algebra, as the next proposition shows.
+**Remark.** The map $\digamma_{\mathrm{drv}}$ is the conjugation of a derivation by the involution, and it is an involution of the space $\operatorname{Der}(A)$ rather than of $A$; it is the analogue of the map $D \mapsto \sigma D \sigma$ of *Star-Derivations and the Anti-Hermitian Derivations*, and it is an automorphism of the Lie algebra, as the next proposition shows.
 
 ### The Decomposition and the Graded Structure
 
-**Proposition.** The map $\Phi$ is an automorphism of the Lie algebra $\operatorname{Der}(A)$, that is $\Phi([D,E]) = [\Phi(D),\Phi(E)]$; the $*$-derivations are its fixed part and the anti-Hermitian derivations its anti-fixed part.
+**Proposition.** The map $\digamma_{\mathrm{drv}}$ is an automorphism of the Lie algebra $\operatorname{Der}(A)$, that is $\digamma_{\mathrm{drv}}([D,E]) = [\digamma_{\mathrm{drv}}(D),\digamma_{\mathrm{drv}}(E)]$; the $*$-derivations are its fixed part and the anti-Hermitian derivations its anti-fixed part.
 
-**Proof.** For the automorphism, $[\Phi(D),\Phi(E)](x) = \Phi(D)(\Phi(E)(x)) - \Phi(E)(\Phi(D)(x)) = D(E(x^{*}))^{*} - E(D(x^{*}))^{*} = [D,E](x^{*})^{*}$, which is $\Phi([D,E])(x)$; the last two statements are the previous proposition.
+**Proof.** For the automorphism, $[\digamma_{\mathrm{drv}}(D),\digamma_{\mathrm{drv}}(E)](x) = \digamma_{\mathrm{drv}}(D)(\digamma_{\mathrm{drv}}(E)(x)) - \digamma_{\mathrm{drv}}(E)(\digamma_{\mathrm{drv}}(D)(x)) = D(E(x^{*}))^{*} - E(D(x^{*}))^{*} = [D,E](x^{*})^{*}$, which is $\digamma_{\mathrm{drv}}([D,E])(x)$; the last two statements are the previous proposition.
 
 **Theorem (the decomposition).** Suppose $2$ is invertible in $R$. Then every derivation decomposes uniquely as
 $$
-\boxed{\;D = D_{+} + D_{-}, \qquad D_{+} = \tfrac{1}{2}\bigl(D + \Phi(D)\bigr), \quad D_{-} = \tfrac{1}{2}\bigl(D - \Phi(D)\bigr)\;},
+\boxed{\;D = D_{+} + D_{-}, \qquad D_{+} = \tfrac{1}{2}\bigl(D + \digamma_{\mathrm{drv}}(D)\bigr), \quad D_{-} = \tfrac{1}{2}\bigl(D - \digamma_{\mathrm{drv}}(D)\bigr)\;},
 $$
 with $D_{+}$ a $*$-derivation and $D_{-}$ an anti-Hermitian derivation.
 
-**Proof.** The two parts are derivations by the closure under addition and under the scalars of $R^{\varsigma}$, the scalar $\tfrac{1}{2}$ lying in $R^{\varsigma}$ because $\varsigma(1) = 1$; then $\Phi(D_{+}) = \tfrac{1}{2}(\Phi(D) + \Phi^{2}(D)) = D_{+}$ and $\Phi(D_{-}) = \tfrac{1}{2}(\Phi(D) - \Phi^{2}(D)) = -D_{-}$, so they are a $*$-derivation and an anti-Hermitian derivation; they sum to $D$, and the decomposition is unique because a derivation that is both is zero when $2 \neq 0$.
+**Proof.** The two parts are derivations by the closure under addition and under the scalars of $R^{\varsigma}$, the scalar $\tfrac{1}{2}$ lying in $R^{\varsigma}$ because $\varsigma(1) = 1$; then $\digamma_{\mathrm{drv}}(D_{+}) = \tfrac{1}{2}(\digamma_{\mathrm{drv}}(D) + \digamma_{\mathrm{drv}}^{2}(D)) = D_{+}$ and $\digamma_{\mathrm{drv}}(D_{-}) = \tfrac{1}{2}(\digamma_{\mathrm{drv}}(D) - \digamma_{\mathrm{drv}}^{2}(D)) = -D_{-}$, so they are a $*$-derivation and an anti-Hermitian derivation; they sum to $D$, and the decomposition is unique because a derivation that is both is zero when $2 \neq 0$.
 
 **Corollary (the graded structure).** The $*$-derivations form a Lie subalgebra of $\operatorname{Der}(A)$, and the bracket is graded by the two classes:
 $$
 [\operatorname{Der}_{*}, \operatorname{Der}_{*}] \subseteq \operatorname{Der}_{*}, \qquad [\operatorname{Der}_{*}, \operatorname{Der}_{\mathrm{anti}}] \subseteq \operatorname{Der}_{\mathrm{anti}}, \qquad [\operatorname{Der}_{\mathrm{anti}}, \operatorname{Der}_{\mathrm{anti}}] \subseteq \operatorname{Der}_{*} .
 $$
 
-**Proof.** For derivations with $\Phi(D) = \varepsilon D$ and $\Phi(E) = \delta E$, with $\varepsilon, \delta \in \{1,-1\}$, the automorphism property gives $\Phi([D,E]) = [\Phi(D),\Phi(E)] = \varepsilon\delta\,[D,E]$. The three inclusions are the three sign combinations, and the first is the closure of the $*$-derivations.
+**Proof.** For derivations with $\digamma_{\mathrm{drv}}(D) = \varepsilon D$ and $\digamma_{\mathrm{drv}}(E) = \delta E$, with $\varepsilon, \delta \in \{1,-1\}$, the automorphism property gives $\digamma_{\mathrm{drv}}([D,E]) = [\digamma_{\mathrm{drv}}(D),\digamma_{\mathrm{drv}}(E)] = \varepsilon\delta\,[D,E]$. The three inclusions are the three sign combinations, and the first is the closure of the $*$-derivations.
 
 ### The Scalars on the Star-Derivations
 
-**Proposition.** The conjugate map satisfies $\Phi(\lambda D) = \varsigma(\lambda)\Phi(D)$; it is $\varsigma$-semilinear and $R^{\varsigma}$-linear. Consequently $\operatorname{Der}_{*}(A)$ and $\operatorname{Der}_{\mathrm{anti}}(A)$ are stable under the scalars of $R^{\varsigma}$, and under all the scalars of $R$ in the bilinear case only.
+**Proposition.** The conjugate map satisfies $\digamma_{\mathrm{drv}}(\lambda D) = \varsigma(\lambda)\digamma_{\mathrm{drv}}(D)$; it is $\varsigma$-semilinear and $R^{\varsigma}$-linear. Consequently $\operatorname{Der}_{*}(A)$ and $\operatorname{Der}_{\mathrm{anti}}(A)$ are stable under the scalars of $R^{\varsigma}$, and under all the scalars of $R$ in the bilinear case only.
 
-**Proof.** $\Phi(\lambda D)(x) = (\lambda D)(x^{*})^{*} = \bigl(\lambda D(x^{*})\bigr)^{*} = \varsigma(\lambda)D(x^{*})^{*} = \varsigma(\lambda)\Phi(D)(x)$, so $\Phi$ is $\varsigma$-semilinear and is linear over the scalars it fixes. The fixed part and the anti-fixed part of an $R^{\varsigma}$-linear involution are $R^{\varsigma}$-stable, and $R^{\varsigma} = R$ exactly when $\varsigma = \mathrm{id}$.
+**Proof.** $\digamma_{\mathrm{drv}}(\lambda D)(x) = (\lambda D)(x^{*})^{*} = \bigl(\lambda D(x^{*})\bigr)^{*} = \varsigma(\lambda)D(x^{*})^{*} = \varsigma(\lambda)\digamma_{\mathrm{drv}}(D)(x)$, so $\digamma_{\mathrm{drv}}$ is $\varsigma$-semilinear and is linear over the scalars it fixes. The fixed part and the anti-fixed part of an $R^{\varsigma}$-linear involution are $R^{\varsigma}$-stable, and $R^{\varsigma} = R$ exactly when $\varsigma = \mathrm{id}$.
 
 **Remark.** The fixed ring appears here and in the scalar closure of the derivations above, for the same reason, the $\varsigma$-semilinearity of the product in its second slot; it does not govern the centre, which is closed under every scalar. A scalar with $\varsigma(\lambda) \neq \lambda$ sends a $*$-derivation to $\varsigma(\lambda)D$, which is not a $*$-derivation unless it is not a derivation at all, since $\varsigma(\lambda)D = \lambda D$ would force $(\lambda - \varsigma(\lambda))A\cdot D(A) = 0$ by the previous section.
 
@@ -135,15 +135,15 @@ if and only if $D$ is a $*$-derivation.
 
 ### The Twisted Derivation
 
-**Proposition.** Let $D$ be an additive $R$-linear map, and use the conjugate $\Phi(D)(x) = D(x^{*})^{*}$ of the previous section. Then $D$ satisfies the **twisted rule**
+**Proposition.** Let $D$ be an additive $R$-linear map, and use the conjugate $\digamma_{\mathrm{drv}}(D)(x) = D(x^{*})^{*}$ of the previous section. Then $D$ satisfies the **twisted rule**
 $$
-D(x \star y) = D(x) \star y + x \star \Phi(D)(y) \qquad \text{for all } x, y
+D(x \star y) = D(x) \star y + x \star \digamma_{\mathrm{drv}}(D)(y) \qquad \text{for all } x, y
 $$
 if and only if $D$ satisfies the ordinary Leibniz rule $D(xy) = D(x)y + xD(y)$.
 
-**Proof.** Since $x \star \Phi(D)(y) = x\,\Phi(D)(y)^{*} = xD(y^{*})$, the twisted rule reads $D(xy^{*}) = D(x)y^{*} + xD(y^{*})$. As $y^{*}$ runs over all of $A$, this is the ordinary rule read at the pair $(x, y^{*})$.
+**Proof.** Since $x \star \digamma_{\mathrm{drv}}(D)(y) = x\,\digamma_{\mathrm{drv}}(D)(y)^{*} = xD(y^{*})$, the twisted rule reads $D(xy^{*}) = D(x)y^{*} + xD(y^{*})$. As $y^{*}$ runs over all of $A$, this is the ordinary rule read at the pair $(x, y^{*})$.
 
-**Remark.** The two propositions together say that, among the derivations of the algebra, exactly the $*$-derivations satisfy the plain $\star$-rule, while every derivation satisfies the twisted one, and that the twist $\Phi$ is trivial exactly on the $*$-derivations. The failure of the plain rule and the twisted rule that restores it are the sesquilinear form of the passage, in *Star-Derivations and the Anti-Hermitian Derivations*, from a derivation to its conjugate.
+**Remark.** The two propositions together say that, among the derivations of the algebra, exactly the $*$-derivations satisfy the plain $\star$-rule, while every derivation satisfies the twisted one, and that the twist $\digamma_{\mathrm{drv}}$ is trivial exactly on the $*$-derivations. The failure of the plain rule and the twisted rule that restores it are the sesquilinear form of the passage, in *Star-Derivations and the Anti-Hermitian Derivations*, from a derivation to its conjugate.
 
 ## The Inner Derivations
 
@@ -242,7 +242,7 @@ which is nonzero for a $\lambda$ with $\varsigma(\lambda) \neq \lambda$, because
 
 ## Summary
 
-A derivation of a sesqualgebra is an additive $R$-linear map with $D(xy) = D(x)y + xD(y)$; the untwisted scalar condition is the one compatible with both scalar rules of the product, and the derivations form the $R^{\varsigma}$-module $\operatorname{Der}(A)$ (an $R$-module in the bilinear case), closed under the commutator, which makes it a Lie algebra with no associativity assumed, and a module over the centre when $A$ is associative and the product is bilinear. The conjugate $\Phi(D)(x) = D(x^{*})^{*}$ is an involutive automorphism of that Lie algebra; its fixed part is the $*$-derivations and its anti-fixed part the anti-Hermitian derivations, which decompose every derivation when $2$ is invertible and carry a graded bracket. The Leibniz rule does not transfer from an associative algebra to its derived operation $x \star y = xy^{*}$: among the derivations of the algebra it holds exactly for the $*$-derivations, and the twisted rule, in which the conjugate of the derivation acts on the second factor, holds exactly for the ordinary derivations. The inner maps $\mathrm{ad}_a(x) = ax - xa$ are derivations when $A$ is associative, when they are $R$-linear and when the associators obey the cyclic identity; for an associative $A$ in the bilinear case with $2$ invertible they satisfy $[\mathrm{ad}_a,\mathrm{ad}_b] = \mathrm{ad}_{ab-ba}$ and their kernel is the centre, so the inner derivations are the algebra modulo its centre, and the anti-Hermitian elements map onto the inner $*$-derivations, which by the transfer proposition are derivations of the derived operation as well.
+A derivation of a sesqualgebra is an additive $R$-linear map with $D(xy) = D(x)y + xD(y)$; the untwisted scalar condition is the one compatible with both scalar rules of the product, and the derivations form the $R^{\varsigma}$-module $\operatorname{Der}(A)$ (an $R$-module in the bilinear case), closed under the commutator, which makes it a Lie algebra with no associativity assumed, and a module over the centre when $A$ is associative and the product is bilinear. The conjugate $\digamma_{\mathrm{drv}}(D)(x) = D(x^{*})^{*}$ is an involutive automorphism of that Lie algebra; its fixed part is the $*$-derivations and its anti-fixed part the anti-Hermitian derivations, which decompose every derivation when $2$ is invertible and carry a graded bracket. The Leibniz rule does not transfer from an associative algebra to its derived operation $x \star y = xy^{*}$: among the derivations of the algebra it holds exactly for the $*$-derivations, and the twisted rule, in which the conjugate of the derivation acts on the second factor, holds exactly for the ordinary derivations. The inner maps $\mathrm{ad}_a(x) = ax - xa$ are derivations when $A$ is associative, when they are $R$-linear and when the associators obey the cyclic identity; for an associative $A$ in the bilinear case with $2$ invertible they satisfy $[\mathrm{ad}_a,\mathrm{ad}_b] = \mathrm{ad}_{ab-ba}$ and their kernel is the centre, so the inner derivations are the algebra modulo its centre, and the anti-Hermitian elements map onto the inner $*$-derivations, which by the transfer proposition are derivations of the derived operation as well.
 
 ## Summary of Notation
 
@@ -253,7 +253,7 @@ A derivation of a sesqualgebra is an additive $R$-linear map with $D(xy) = D(x)y
 | $\operatorname{Der}(A)$ | the $R^{\varsigma}$-module and the Lie algebra of the derivations |
 | $[D,E] = DE - ED$ | the commutator, a derivation for derivations $D, E$ |
 | $Z(A)$ | the centre, the kernel of the inner derivations |
-| $\Phi(D)(x) = D(x^{*})^{*}$ | the conjugate derivation, an involution of $\operatorname{Der}(A)$ |
+| $\digamma_{\mathrm{drv}}(D)(x) = D(x^{*})^{*}$ | the conjugate derivation, an involution of $\operatorname{Der}(A)$ |
 | $\operatorname{Der}_{*}(A)$ | the $*$-derivations, $D(x^{*}) = D(x)^{*}$ |
 | $\operatorname{Der}_{\mathrm{anti}}(A)$ | the anti-Hermitian derivations, $D(x^{*}) = -D(x)^{*}$ |
 | $R^{\varsigma} = \{\lambda : \varsigma(\lambda) = \lambda\}$ | the fixed ring of $\varsigma$, the scalars acting on $\operatorname{Der}(A)$ |

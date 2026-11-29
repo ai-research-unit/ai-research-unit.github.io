@@ -52,31 +52,31 @@ and they sum to $512$.
 
 ## The Model Operator
 
-**Definition.** For a pair $A,B$ let $\Phi_{A,B}$ be the operator $X\mapsto AXB$.
+**Definition.** For a pair $A,B$ let $\digamma_{\mathrm{symm},A,B}$ be the operator $X\mapsto AXB$.
 
-**Proposition.** $\Phi_{A,B}^{\mathrm{plain}}=\Phi_{B,A}$ and $\Phi_{A,B}^{\ast}=\Phi_{A^{\ast},B^{\ast}}$.
+**Proposition.** $\digamma_{\mathrm{symm},A,B}^{\mathrm{plain}}=\digamma_{\mathrm{symm},B,A}$ and $\digamma_{\mathrm{symm},A,B}^{\ast}=\digamma_{\mathrm{symm},A^{\ast},B^{\ast}}$.
 
-**Proof.** Both are the two-sided adjoint computations of the previous article, read as statements about the single operator $\Phi_{A,B}$.
+**Proof.** Both are the two-sided adjoint computations of the previous article, read as statements about the single operator $\digamma_{\mathrm{symm},A,B}$.
 
-**Corollary.** $\Phi_{A,B}$ is self-adjoint for the plain pairing exactly when $A=B$, and self-adjoint for the Hilbert–Schmidt pairing exactly when $B=A^{\ast}$.
+**Corollary.** $\digamma_{\mathrm{symm},A,B}$ is self-adjoint for the plain pairing exactly when $A=B$, and self-adjoint for the Hilbert–Schmidt pairing exactly when $B=A^{\ast}$.
 
 **Proof.** The two formulas and the independence of the indices.
 
-**Corollary.** The four eigenspaces meet the family $\{\Phi_{A,B}\}$ in four subfamilies, each parametrised by the single element $A$: the conditions are $B=A$, $B=-A$, $B=A^{\ast}$ and $B=-A^{\ast}$.
+**Corollary.** The four eigenspaces meet the family $\{\digamma_{\mathrm{symm},A,B}\}$ in four subfamilies, each parametrised by the single element $A$: the conditions are $B=A$, $B=-A$, $B=A^{\ast}$ and $B=-A^{\ast}$.
 
 **Proof.** The two involutions act on the pair of indices by $B\mapsto A$ for the plain transpose and $B\mapsto A^{\ast}$ for the Hilbert–Schmidt adjoint.
 
-**The commutator as a model.** The operator $T\mapsto[A,T]$ is $\Phi_{A,\mathrm I}-\Phi_{\mathrm I,A}$, so it is the difference of two model operators.
+**The commutator as a model.** The operator $T\mapsto[A,T]$ is $\digamma_{\mathrm{symm},A,\mathrm I}-\digamma_{\mathrm{symm},\mathrm I,A}$, so it is the difference of two model operators.
 
 **Proof.** $AT-\mathrm I\,T = AT - TA$.
 
-**Corollary.** Its plain adjoint is $\Phi_{\mathrm I,A}-\Phi_{A,\mathrm I}=-T\mapsto[A,T]$, so the commutator operator is plain anti-self-adjoint.
+**Corollary.** Its plain adjoint is $\digamma_{\mathrm{symm},\mathrm I,A}-\digamma_{\mathrm{symm},A,\mathrm I}=-T\mapsto[A,T]$, so the commutator operator is plain anti-self-adjoint.
 
 **Proof.** The adjoint of a difference is the difference of the adjoints.
 
 **Corollary.** Its Hilbert–Schmidt adjoint is $T\mapsto[A^{\ast},T]$, so the commutator operator is anti-Hermitian exactly when $A$ is anti-Hermitian up to a scalar.
 
-**Proof.** $\Phi_{A,I}^{\ast}-\Phi_{I,A}^{\ast}=\Phi_{A^{\ast},I}-\Phi_{I,A^{\ast}}$, and $\operatorname{ad}_{A^{\ast}}=-\operatorname{ad}_A$ forces $A^{\ast}+A$ to be a scalar.
+**Proof.** $\digamma_{\mathrm{symm},A,I}^{\ast}-\digamma_{\mathrm{symm},I,A}^{\ast}=\digamma_{\mathrm{symm},A^{\ast},I}-\digamma_{\mathrm{symm},I,A^{\ast}}$, and $\operatorname{ad}_{A^{\ast}}=-\operatorname{ad}_A$ forces $A^{\ast}+A$ to be a scalar.
 
 ## The Commutator
 
@@ -140,7 +140,7 @@ The two scales must be kept apart: the halves of the algebra are a ten and a six
 | $\sigma$ | the plain transpose involution, complex-linear |
 | $\tau$ | the Hilbert–Schmidt adjoint, antilinear |
 | $136$, $120$ | the complex dimensions of the two linear halves |
-| $\Phi_{A,B}(X)=AXB$ | the model operator |
+| $\digamma_{\mathrm{symm},A,B}(X)=AXB$ | the model operator |
 | $\operatorname{ad}_A(T)=[A,T]$ | the commutator operator |
 | $\kappa=\sigma\tau$ | the coefficient conjugation |
 

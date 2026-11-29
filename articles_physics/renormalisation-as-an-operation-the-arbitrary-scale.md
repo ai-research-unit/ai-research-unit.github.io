@@ -15,7 +15,7 @@
 **A truncated density is a family, and the label of the family is a scale.** The corpus's density at a truncation is
 
 $$
-\mathcal L_\Lambda=\sum_{d_i\le d_{\max}(\Lambda)} g_i(\Lambda)\,\mathcal O_i[\Phi] ,
+\mathcal L_\Lambda=\sum_{d_i\le d_{\max}(\Lambda)} g_i(\Lambda)\,\mathcal O_i[\Xi] ,
 $$
 
 and the coefficients $g_i(\Lambda)$ are not the coefficients of anything else. Each one absorbs the effect of the operators that were discarded at that truncation, so a coefficient quoted without its scale is an incomplete statement in the same way that a length quoted without units is incomplete.

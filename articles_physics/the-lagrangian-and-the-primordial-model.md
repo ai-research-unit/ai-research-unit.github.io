@@ -81,7 +81,7 @@ so $-\tfrac12\operatorname{tr}(\sum FF)=-\tfrac14\sum_{a}FF$. **The coefficient 
 **The fermion piece in the corpus's coordinates.** The kinetic term is
 
 $$
-\mathcal{L}_{\psi}=\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f},
+\mathcal{L}_{\xi}=\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_4\sum_{a}A_{a,\imath}\,\begin{pmatrix}t_{a}\otimes\mathbb{1}_{2}&0\\0&-t_{a}^{T}\otimes\mathbb{1}_{2}\end{pmatrix}\xi_{f},
 $$

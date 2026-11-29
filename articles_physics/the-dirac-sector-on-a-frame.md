@@ -24,16 +24,16 @@ $$
 
 with $\tilde F_{\Phi,\imath}$ the dual frame and $\vec\Gamma_{\imath}$ the spin connection valued in the six-dimensional Lie subspace. **This is the third route**: the dual frame's presence is the frame entering through the inverse metric, and $\vec\Gamma_{\imath}$'s presence is the frame entering through a connection that $g_{\imath\jmath}$ alone does not determine.
 
-**The comparison, transcribed into the corpus's display.** The check is a transcription and not a change of content: $\eta_{ab}=\varepsilon_{a}\delta_{ab}$ with $\varepsilon=(1,-1,-1,-1)$, every index low, and every contraction a sum with the weight. The Clifford algebra is then $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$; a plane wave is $\psi=u\,e^{-ik\cdot x}$ with $\left(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}k_{\imath}-m\right)u=0$; the canonical stress is
+**The comparison, transcribed into the corpus's display.** The check is a transcription and not a change of content: $\eta_{ab}=\varepsilon_{a}\delta_{ab}$ with $\varepsilon=(1,-1,-1,-1)$, every index low, and every contraction a sum with the weight. The Clifford algebra is then $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$; a plane wave is $\tilde\Xi=u\,e^{-ik\cdot x}$ with $\left(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}k_{\imath}-m\right)u=0$; the canonical stress is
 
 $$
-T_{\mathrm{can},\imath\jmath}=\tfrac{i}{2}\bar\psi\gamma_{\imath}\partial_{\jmath}\psi-\tfrac{i}{2}\left(\partial_{\jmath}\bar\psi\right)\gamma_{\imath}\psi,
+T_{\mathrm{can},\imath\jmath}=\tfrac{i}{2}\bar{\tilde\Xi}\gamma_{\imath}\partial_{\jmath}\tilde\Xi-\tfrac{i}{2}\left(\partial_{\jmath}\bar{\tilde\Xi}\right)\gamma_{\imath}\tilde\Xi,
 $$
 
 and the spin tensor and its generator are
 
 $$
-S_{c\imath\jmath}=\bar\psi\,\gamma_{c}\,\Sigma_{\imath\jmath}\,\psi,
+S_{c\imath\jmath}=\bar{\tilde\Xi}\,\gamma_{c}\,\Sigma_{\imath\jmath}\,\tilde\Xi,
 \qquad
 \Sigma_{\imath\jmath}=\tfrac{i}{2}\left[\gamma_{\imath},\gamma_{\jmath}\right].
 $$
@@ -102,7 +102,7 @@ That division is the sector's contribution to the section: **the frame variation
 
 The corpus carries the spin tensor as twenty-four components cut to twelve by the Frenkel condition, and it carries the torque as a commutator. This article quotes those results rather than re-deriving them, and records how they sit against the frame variation.
 
-**The count.** $S_{k\imath\jmath}$ is antisymmetric in its last two indices, so $4\times6=24$ components; the Frenkel condition $\sum_{\imath}\varepsilon_{\imath}S_{k\imath\jmath}u_{\imath}=0$ removes twelve; the remaining twelve are the spin density and its flux. Equivalently, $\Sigma_{\imath\jmath}$ has six independent entries and $\gamma_{c}$ four, so the bilinear $\bar\psi\gamma_{c}\Sigma_{\imath\jmath}\psi$ spans at most twenty-four, and the corpus's point is that one algebra element — eight real dimensions — holds only the density slice.
+**The count.** $S_{k\imath\jmath}$ is antisymmetric in its last two indices, so $4\times6=24$ components; the Frenkel condition $\sum_{\imath}\varepsilon_{\imath}S_{k\imath\jmath}u_{\imath}=0$ removes twelve; the remaining twelve are the spin density and its flux. Equivalently, $\Sigma_{\imath\jmath}$ has six independent entries and $\gamma_{c}$ four, so the bilinear $\bar{\tilde\Xi}\gamma_{c}\Sigma_{\imath\jmath}\tilde\Xi$ spans at most twenty-four, and the corpus's point is that one algebra element — eight real dimensions — holds only the density slice.
 
 **The Frenkel condition on a frame.** It is the vanishing of the scalar part of the spin current along the flow, and *Spin Conservation and the Frenkel Condition* derives it as exactly that. On a frame it is a condition on the dual frame's contraction with the spin current, so it inherits the frame's six-dimensional redundancy in the same way the source does.
 
@@ -149,7 +149,7 @@ The sector's gap is the connection. The form of the antisymmetric part is comput
 | $\tilde F_{\Phi,\imath}D_{\imath}$ | frame's first-order operator, dual frame times covariant derivative |
 | $\vec\Gamma_{\imath},\ \vec\Omega_{\imath}$ | spin connection and rotor logarithmic derivative |
 | $T_{\mathrm{can},\imath\jmath}$ | canonical energy–momentum tensor |
-| $S_{c\imath\jmath}=\bar\psi\gamma_{c}\Sigma_{\imath\jmath}\psi$ | spin current |
+| $S_{c\imath\jmath}=\bar{\tilde\Xi}\gamma_{c}\Sigma_{\imath\jmath}\tilde\Xi$ | spin current |
 | $\Sigma_{\imath\jmath}=\tfrac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$ | Lorentz generator |
 | $\Theta_{\mathrm{sym}},\ \Xi$ | symmetric and antisymmetric parts of the frame variation |
 | $S_{k\imath\jmath}$ | the corpus's spin tensor, twenty-four components, twelve after Frenkel |

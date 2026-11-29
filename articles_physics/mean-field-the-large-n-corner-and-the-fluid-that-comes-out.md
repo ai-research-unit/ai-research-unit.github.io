@@ -14,7 +14,7 @@ $$
 
 ## The Lagrangian of the Corner
 
-**The amplitude–phase split is exact; the corner's one deletion is the quantum potential.** Substituting $\psi=\sqrt\rho\,e^{iS/\hbar}$ into the general Schrödinger-type row gives, identically and with no approximation,
+**The amplitude–phase split is exact; the corner's one deletion is the quantum potential.** Substituting $\Xi=\sqrt\rho\,e^{iS/\hbar}$ into the general Schrödinger-type row gives, identically and with no approximation,
 
 $$
 \mathcal L=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{\hbar^2}{8m}\frac{(\nabla\rho)^2}{\rho},
@@ -44,7 +44,7 @@ with the quantised circulation $\oint\mathbf u\cdot d\mathbf l=2\pi\hbar n/m$ th
 
 **Three steps, and the third one is the truncation.**
 
-**Step one: the amplitude–phase split.** Write the wavefunction or the field as $\psi=\sqrt\rho\,e^{iS/\hbar}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
+**Step one: the amplitude–phase split.** Write the wavefunction or the field as $\Xi=\sqrt\rho\,e^{iS/\hbar}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
 
 **Step two: the quantum potential.** The real part of the equation produces
 

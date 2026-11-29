@@ -120,19 +120,19 @@ The canonical factor is the piecewise-constant function that carries the coeffic
 
 ### The reduction to the trivial jump
 
-**Theorem (the transformation).** Let $Y$ be a canonical factor for $B$ and let $f$ be sectionally regular. Set $\Phi=fY^{-1}$, the right inverse being taken pointwise. Then $f$ solves the Riemann problem with coefficient $B$ and free term $h$ in the class $\mathcal{R}_k$ if and only if $\Phi$ is sectionally regular, lies in $\mathcal{R}_k$, and solves the trivial jump
+**Theorem (the transformation).** Let $Y$ be a canonical factor for $B$ and let $f$ be sectionally regular. Set $\digamma_{\mathrm{slv}}=fY^{-1}$, the right inverse being taken pointwise. Then $f$ solves the Riemann problem with coefficient $B$ and free term $h$ in the class $\mathcal{R}_k$ if and only if $\digamma_{\mathrm{slv}}$ is sectionally regular, lies in $\mathcal{R}_k$, and solves the trivial jump
 
 $$
-\Phi^+-\Phi^-=h\,B^{-1}.
+\digamma_{\mathrm{slv}}^+-\digamma_{\mathrm{slv}}^-=h\,B^{-1}.
 $$
 
-*Proof.* One has $\Phi^\pm=f^\pm (Y^\pm)^{-1}$, so by $Y^+=Y^-B$,
+*Proof.* One has $\digamma_{\mathrm{slv}}^\pm=f^\pm (Y^\pm)^{-1}$, so by $Y^+=Y^-B$,
 
 $$
-\Phi^+-\Phi^-=f^+B^{-1}-f^-=\bigl(f^-B+h\bigr)B^{-1}-f^-=f^-+hB^{-1}-f^-=hB^{-1},
+\digamma_{\mathrm{slv}}^+-\digamma_{\mathrm{slv}}^-=f^+B^{-1}-f^-=\bigl(f^-B+h\bigr)B^{-1}-f^-=f^-+hB^{-1}-f^-=hB^{-1},
 $$
 
-using $f^+=f^-B+h$. The converse is the same computation read backwards: $\Phi^+-\Phi^-=hB^{-1}$ gives $f^+B^{-1}=f^-+hB^{-1}$, that is $f^+=f^-B+h$. The factor $Y$ is bounded and invertible away from $\Gamma$, so it does not change the class.
+using $f^+=f^-B+h$. The converse is the same computation read backwards: $\digamma_{\mathrm{slv}}^+-\digamma_{\mathrm{slv}}^-=hB^{-1}$ gives $f^+B^{-1}=f^-+hB^{-1}$, that is $f^+=f^-B+h$. The factor $Y$ is bounded and invertible away from $\Gamma$, so it does not change the class.
 
 **Corollary (the solution).** In the class $\mathcal{R}_{-1}$ the Riemann problem with constant coefficient $B$ and free term $h$ has the unique solution
 
@@ -148,7 +148,7 @@ $$
 
 with $C\in A$ an arbitrary constant. Written out on the two sides, with $H=\mathcal{C}(hB^{-1})$, the $\mathcal{R}_0$ solution is $f=HB+CB$ on $\Omega^+$ and $f=H+C$ on $\Omega^-$, so its value at infinity is $C$.
 
-*Proof.* By the theorem, $\Phi$ solves the trivial jump with density $hB^{-1}$, so $\Phi=\mathcal{C}(hB^{-1})+R$; the class fixes $R$ by the trivial-jump theorem, and $f=\Phi Y$.
+*Proof.* By the theorem, $\digamma_{\mathrm{slv}}$ solves the trivial jump with density $hB^{-1}$, so $\digamma_{\mathrm{slv}}=\mathcal{C}(hB^{-1})+R$; the class fixes $R$ by the trivial-jump theorem, and $f=\digamma_{\mathrm{slv}} Y$.
 
 **Remark (the order of the factors).** The source of the corpus's Clifford material states this solution with the canonical factor on the left, $f=Y(H+C)$. The two forms agree when $B$ commutes with $H+C$ and differ otherwise, and the correct order is the one above. With $f=Y(H+C)$ the boundary values are $f^+=B(H^++C)$ and $f^-=H^-+C$, and the jump condition $f^+=f^-B+h$ becomes
 
@@ -191,21 +191,21 @@ so on the two eigenspaces of $S$ the operator is right multiplication by the two
 
 ### The equivalence with the Riemann problem
 
-**Theorem (the equivalence).** For $f\in H(\Gamma,\beta)$ the singular integral equation with data $a,b,g$ holds if and only if $\Phi=\mathcal{C}f$ solves the Riemann problem
+**Theorem (the equivalence).** For $f\in H(\Gamma,\beta)$ the singular integral equation with data $a,b,g$ holds if and only if $\digamma_{\mathrm{slv}}=\mathcal{C}f$ solves the Riemann problem
 
 $$
-\Phi^+=\Phi^-B+h, \qquad B=(a-b)(a+b)^{-1}, \qquad h=g(a+b)^{-1},
+\digamma_{\mathrm{slv}}^+=\digamma_{\mathrm{slv}}^-B+h, \qquad B=(a-b)(a+b)^{-1}, \qquad h=g(a+b)^{-1},
 $$
 
 in the class $\mathcal{R}_{-1}$.
 
-*Proof.* By the Plemelj theorem, applied to $f$ as the density of its Cauchy transform, $f=\Phi^+-\Phi^-$ and $Sf=\Phi^++\Phi^-$. Substituting,
+*Proof.* By the Plemelj theorem, applied to $f$ as the density of its Cauchy transform, $f=\digamma_{\mathrm{slv}}^+-\digamma_{\mathrm{slv}}^-$ and $Sf=\digamma_{\mathrm{slv}}^++\digamma_{\mathrm{slv}}^-$. Substituting,
 
 $$
-Kf=\Phi^+(a+b)+\Phi^-(b-a),
+Kf=\digamma_{\mathrm{slv}}^+(a+b)+\digamma_{\mathrm{slv}}^-(b-a),
 $$
 
-so $Kf=g$ is $\Phi^+(a+b)=g+\Phi^-(a-b)$, that is $\Phi^+=\Phi^-B+h$ with the stated $B$ and $h$. The transform of an integrable density vanishes at infinity, so the class is $\mathcal{R}_{-1}$, and the passage is reversible because every sectionally regular $\Phi\in\mathcal{R}_{-1}$ is the transform of the density $\Phi^+-\Phi^-$.
+so $Kf=g$ is $\digamma_{\mathrm{slv}}^+(a+b)=g+\digamma_{\mathrm{slv}}^-(a-b)$, that is $\digamma_{\mathrm{slv}}^+=\digamma_{\mathrm{slv}}^-B+h$ with the stated $B$ and $h$. The transform of an integrable density vanishes at infinity, so the class is $\mathcal{R}_{-1}$, and the passage is reversible because every sectionally regular $\digamma_{\mathrm{slv}}\in\mathcal{R}_{-1}$ is the transform of the density $\digamma_{\mathrm{slv}}^+-\digamma_{\mathrm{slv}}^-$.
 
 ### The solution
 
@@ -259,7 +259,7 @@ $$
 X(z)=\begin{cases}\exp(\Gamma_0(z)), & z\in\Omega^+,\\[2pt] z^{-\kappa}\,\exp(\Gamma_0(z)), & z\in\Omega^-\end{cases}
 $$
 
-is sectionally regular, nowhere zero, and satisfies $X^+=GX^-$. It reduces the problem to the trivial jump exactly as the piecewise-constant factor did in the constant case: $\Phi=f/X$ has $\Phi^+-\Phi^-=g/(GX^-)$, so $\Phi=\mathcal{C}\bigl(g/(GX^-)\bigr)+Q$ with $Q$ a polynomial, and $f=X\Phi$.
+is sectionally regular, nowhere zero, and satisfies $X^+=GX^-$. It reduces the problem to the trivial jump exactly as the piecewise-constant factor did in the constant case: $\digamma_{\mathrm{slv}}=f/X$ has $\digamma_{\mathrm{slv}}^+-\digamma_{\mathrm{slv}}^-=g/(GX^-)$, so $\digamma_{\mathrm{slv}}=\mathcal{C}\bigl(g/(GX^-)\bigr)+Q$ with $Q$ a polynomial, and $f=X\digamma_{\mathrm{slv}}$.
 
 ### The counting
 
@@ -299,7 +299,7 @@ For the Clifford algebra $\mathrm{Cl}_{0,m}$ the theory is the Clifford analysis
 
 ## Summary
 
-The **Riemann boundary value problem** for an elliptic hypercomplex system $(A,D)$ asks for a sectionally regular function with $f^+=f^-B+h$ on the boundary $\Gamma$, in a prescribed class $\mathcal{R}_k$ of order at infinity. For a **constant coefficient** $B\in A^\times$ the canonical factor is the piecewise-constant function $Y=B$ on $\Omega^+$ and $Y=1$ on $\Omega^-$, it satisfies $Y^+=Y^-B$, and the substitution $\Phi=fY^{-1}$ carries the problem to the trivial jump $\Phi^+-\Phi^-=hB^{-1}$. The solution is $f=\mathcal{C}(hB^{-1})Y$ in the class $\mathcal{R}_{-1}$, unique, and $f=(\mathcal{C}(hB^{-1})+C)Y$ in the class $\mathcal{R}_0$, a one-parameter family whose parameter is the value at infinity. The order of the factors is forced: the canonical factor multiplies on the right, because the coefficient multiplies $f^-$ on the right, and the source's left-hand form is correct only when $B$ commutes with the transform.
+The **Riemann boundary value problem** for an elliptic hypercomplex system $(A,D)$ asks for a sectionally regular function with $f^+=f^-B+h$ on the boundary $\Gamma$, in a prescribed class $\mathcal{R}_k$ of order at infinity. For a **constant coefficient** $B\in A^\times$ the canonical factor is the piecewise-constant function $Y=B$ on $\Omega^+$ and $Y=1$ on $\Omega^-$, it satisfies $Y^+=Y^-B$, and the substitution $\digamma_{\mathrm{slv}}=fY^{-1}$ carries the problem to the trivial jump $\digamma_{\mathrm{slv}}^+-\digamma_{\mathrm{slv}}^-=hB^{-1}$. The solution is $f=\mathcal{C}(hB^{-1})Y$ in the class $\mathcal{R}_{-1}$, unique, and $f=(\mathcal{C}(hB^{-1})+C)Y$ in the class $\mathcal{R}_0$, a one-parameter family whose parameter is the value at infinity. The order of the factors is forced: the canonical factor multiplies on the right, because the coefficient multiplies $f^-$ on the right, and the source's left-hand form is correct only when $B$ commutes with the transform.
 
 The **singular integral equation of Cauchy type** is $fa+(Sf)b=g$, with $S$ the singular operator of the Cauchy kernel and $a\pm b$ invertible. Its operator factors as $Kf=(P_+f)(a+b)+(P_-f)(a-b)$ through the Plemelj projectors $P_\pm=\tfrac12(I\pm S)$ on the right, and it is equivalent to the Riemann problem with $B=(a-b)(a+b)^{-1}$ and $h=g(a+b)^{-1}$ in the class $\mathcal{R}_{-1}$. It has the unique solution $f=(P_+g)(a+b)^{-1}+(P_-g)(a-b)^{-1}$, with no kernel and no free constant, equivalently $f=\tfrac12\bigl(Sd(B-1)+d(B+1)\bigr)$ with $d=g(a-b)^{-1}$; the degenerate coefficients $b=0$ and $a=0$ recover $f=ga^{-1}$ and $f=S(gb^{-1})$.
 

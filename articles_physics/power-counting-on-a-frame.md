@@ -15,14 +15,14 @@ An action is a sum of terms of dimension four, each multiplied by a coupling wit
 | operator | derivatives | content | in frame letters |
 | --- | --- | --- | --- |
 | $\Lambda$ | 0 | a number | the scalar part |
-| $\phi^{\dagger}\phi$ (mass) | 0 | scalar bilinear | the scalar sector |
-| $\phi^{4}$ | 0 | scalar quartic | the scalar sector |
-| $(\bar\psi\psi)^{2}$ | 0 | fermion quartic | contact terms |
-| $\bar\psi\,\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}\psi$ | 1 | fermion kinetic | the Dirac sector |
-| $\bar\psi\psi\,\phi$ | 0 | Yukawa | the mass terms |
-| $\sum_{\imath}\varepsilon_{\imath}D_{\imath}\phi\,D_{\imath}\phi^{\dagger}$ | 2 | scalar kinetic | the scalar sector |
+| $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ (mass) | 0 | scalar bilinear | the scalar sector |
+| $\Xi_{\mathrm{Hig}}^{4}$ | 0 | scalar quartic | the scalar sector |
+| $(\bar{\tilde\Xi}\tilde\Xi)^{2}$ | 0 | fermion quartic | contact terms |
+| $\bar{\tilde\Xi}\,\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}\tilde\Xi$ | 1 | fermion kinetic | the Dirac sector |
+| $\bar{\tilde\Xi}\tilde\Xi\,\Xi_{\mathrm{Hig}}$ | 0 | Yukawa | the mass terms |
+| $\sum_{\imath}\varepsilon_{\imath}D_{\imath}\Xi_{\mathrm{Hig}}\,D_{\imath}\Xi_{\mathrm{Hig}}^{\dagger}$ | 2 | scalar kinetic | the scalar sector |
 | $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$ | 2 | gauge kinetic | the Maxwell sector |
-| $\xi\,R\,\phi^{\dagger}\phi$ | 2 | conformal coupling | needs $R$ |
+| $\xi\,R\,\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ | 2 | conformal coupling | needs $R$ |
 | $R$ | 2 | gravitational kinetic | the trace of the squared Dirac operator |
 | $R^{2}$ | 4 | curvature squared | two curvatures multiplied |
 | $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}$ | 4 | Ricci squared | two curvatures multiplied |
@@ -55,7 +55,7 @@ $$
 **Both identities were verified exactly, not to a tolerance.** The metric chosen is the one family that carries all four invariants at once, Schwarzschild–de Sitter,
 
 $$
-ds^{2}=-f\,dt^{2}+\frac{dr^{2}}{f}+r^{2}d\theta^{2}+r^{2}\sin^{2}\theta\,d\phi^{2},\qquad f=1-\frac{2M}{r}+\frac{r^{2}}{L^{2}},
+ds^{2}=-f\,dt^{2}+\frac{dr^{2}}{f}+r^{2}d\theta^{2}+r^{2}\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2},\qquad f=1-\frac{2M}{r}+\frac{r^{2}}{L^{2}},
 $$
 
 and the computation was done symbolically in $M$, $L$, $r$ and $\theta$, so the result holds for every value of the parameters and not at a point. The four invariants come out in closed form:
@@ -131,4 +131,4 @@ Nothing in the menu is unwritable in the algebra's operations, and nothing in th
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for Lovelock's theorem, the argument that no algebra counts derivatives, and the ledger of which sectors have an action.
 - [The Variation in Frame Letters](the-variation-in-frame-letters.html), for why the frame variation of $R^{2}$ is further out of reach than the frame variation of $R$.
 - [The Lagrangian and Linearised Gravity](the-lagrangian-and-linearised-gravity.html), for the quadratic action, its surface term, and the coefficient $16\pi G/c^{4}$ calibrated by the Newtonian limit.
-- [The Scalar Sector on a Frame](the-scalar-sector-on-a-frame.html), for the conformal coupling $\xi R\phi^{\dagger}\phi$ and the frame in which $\rho$ and $p$ are read.
+- [The Scalar Sector on a Frame](the-scalar-sector-on-a-frame.html), for the conformal coupling $\xi R\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ and the frame in which $\rho$ and $p$ are read.

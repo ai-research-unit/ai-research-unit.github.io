@@ -17,7 +17,7 @@
 **Split the fields into the ones kept and the ones removed, the removed ones being those whose characteristic scale lies beyond the regime.**
 
 $$
-e^{\,iS_{\mathrm{eff}}[\phi]}=\int\mathcal D\chi\;e^{\,iS[\phi,\chi]} .
+e^{\,iS_{\mathrm{eff}}[\Xi]}=\int\mathcal D\chi\;e^{\,iS[\Xi,\chi]} .
 $$
 
 **Three features of the operation are structural, and each is a statement about the method.**
@@ -121,9 +121,9 @@ $$
 
 | symbol | meaning |
 |---|---|
-| $\phi$ | the field kept in the reduced density |
+| $\Xi$ | the field kept in the reduced density |
 | $\chi$ | the field integrated out |
-| $S_{\mathrm{eff}}[\phi]$ | the density produced by the integration |
+| $S_{\mathrm{eff}}[\Xi]$ | the density produced by the integration |
 | $\Gamma^{(n)}$ | the one-particle-irreducible functional at $n$ legs |
 | $\Lambda$ | the truncation label, at which matching is performed |
 | $\beta_i$ | the running of the coefficient $g_i$ |

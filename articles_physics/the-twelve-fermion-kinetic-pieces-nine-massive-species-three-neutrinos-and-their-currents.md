@@ -5,9 +5,9 @@
 **The claim.** The list has twelve fermion kinetic pieces, one per species: six quarks summed over colour, three charged leptons, three neutrinos.
 
 $$
-\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar\psi_f\gamma_\mu\partial_\mu\psi_f ,
+\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f ,
 \qquad
-\psi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
+\tilde\Xi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
 $$
 
 **Why twelve and not nine.** Nine species have a mass and three do not. All twelve propagate. A list that gives a field a coupling to a current and no free term is not a Lagrangian, and the count of kinetic pieces is the count of fields and not the count of masses.
@@ -40,7 +40,7 @@ $$
 **The nine are Dirac, the three are Weyl.**
 
 $$
-i\bar\psi_f\gamma_\mu\partial_\mu\psi_f
+i\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f
 \qquad\text{and}\qquad
 i\sum_{\mu}\varepsilon_{\mu}\bar\nu_{L}\gamma_{\mu}\partial_{\mu}\nu_{L}=\tfrac12\,i\sum_{\mu}\varepsilon_{\mu}\bar\nu\gamma_{\mu}(1-\gamma_5)\partial_{\mu}\nu .
 $$
@@ -56,9 +56,9 @@ $$
 **Vector and axial.**
 
 $$
-j_{V,f,\mu}=\bar\psi_f\gamma_\mu\psi_f ,
+j_{V,f,\mu}=\bar{\tilde\Xi}_f\gamma_\mu\tilde\Xi_f ,
 \qquad
-j_{A,f,\mu}=\bar\psi_f\gamma_\mu\gamma_5\psi_f .
+j_{A,f,\mu}=\bar{\tilde\Xi}_f\gamma_\mu\gamma_5\tilde\Xi_f .
 $$
 
 **Eleven and one.** A Dirac species defines both. A left-handed neutrino defines one combination only, $j_V-j_A$, because $(1-\gamma_5)$ acting on a left-handed field returns twice the field. The count of independent currents is therefore
@@ -69,7 +69,7 @@ $$
 
 **Why the currents matter here rather than in the interaction articles.** Each interaction piece of the list couples one of these currents to one connection: the photon to $j_V$ with the charge as coefficient, the gluon to the colour current, the $Z$ to a fixed combination of $j_V$ and $j_A$, and the $W$ to the left-handed charged current. The kinetic pieces are what make the currents conserved, and current conservation is what the Ward identities of the gauge sector need.
 
-**The axial current is not conserved by the mass.** $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar\psi_f\gamma_5\psi_f$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
+**The axial current is not conserved by the mass.** $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
 
 ## Why the Pieces Are Not Nine
 
@@ -83,12 +83,12 @@ $$
 
 1. The count. $6+3+3=12$.
 2. The colour sum. Three colours inside one quark piece, and one coefficient for all three.
-3. The dimension. $\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi$ has dimension $3+1=4$.
-4. The Hermiticity. $i\bar\psi\gamma_\mu\partial_\mu\psi$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
+3. The dimension. $\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi$ has dimension $3+1=4$.
+4. The Hermiticity. $i\bar{\tilde\Xi}\gamma_\mu\partial_\mu\tilde\Xi$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
 5. The projector. $\bigl[\tfrac12(1-\gamma_5)\bigr]^2=\tfrac12(1-\gamma_5)$, so the Weyl piece is written once with a factor $\tfrac12$.
 6. The current count. $9\times2+3\times1=21$.
-7. The axial divergence. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar\psi_f\gamma_5\psi_f$, nonzero exactly for the nine massive species.
-8. The equation of motion. $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f=0$ for the three neutrinos and $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f=m_f\psi_f$ for the nine, which is the content of the twelve pieces alone.
+7. The axial divergence. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$, nonzero exactly for the nine massive species.
+8. The equation of motion. $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=0$ for the three neutrinos and $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=m_f\tilde\Xi_f$ for the nine, which is the content of the twelve pieces alone.
 9. The parameter independence. The twelve pieces carry one coefficient between them, and it is not one of the eighteen.
 10. The corpus's writing. $\bar{\tilde\Xi}i\tilde\nabla_\Phi\tilde\Xi$ per Weyl field, forty-five of them, which is the same count as twelve Dirac species plus three left-handed neutrinos.
 
@@ -106,7 +106,7 @@ The three neutrino kinetic pieces are in the list because a field that is couple
 
 | Symbol | Meaning |
 |---|---|
-| $\psi_f$ | A Dirac species, summed over colour where it has colour |
+| $\tilde\Xi_f$ | A Dirac species, summed over colour where it has colour |
 | $\nu_{L}$ | A left-handed neutrino, one Weyl field |
 | $\gamma_\mu$, $\gamma_5$ | The Dirac matrices of the frame |
 | $j_{V,f,\mu}$, $j_{A,f,\mu}$ | Vector and axial currents |

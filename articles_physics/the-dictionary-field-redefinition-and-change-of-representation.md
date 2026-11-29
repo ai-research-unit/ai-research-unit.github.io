@@ -15,14 +15,14 @@
 **Everything in this article follows from one line: the functional integral is invariant under a change of integration variable, up to its Jacobian.**
 
 $$
-\int\mathcal D\Phi\;e^{\,iS[\Phi]}
+\int\mathcal D\Xi\;e^{\,iS[\Xi]}
 =
-\int\mathcal D\Phi'\;\Bigl|\frac{\mathcal D\Phi}{\mathcal D\Phi'}\Bigr|\,e^{\,iS[\Phi(\Phi')]} .
+\int\mathcal D\Xi'\;\Bigl|\frac{\mathcal D\Xi}{\mathcal D\Xi'}\Bigr|\,e^{\,iS[\Xi(\Xi')]} .
 $$
 
 **Two cases, and the whole article is their separation.**
 
-- **The Jacobian is trivial.** For a linear change, or a change whose Jacobian is field-independent, only the density changes, and the change is a rewriting: $S'[\Phi']=S[\Phi(\Phi')]$. The diagram series computed from $S'$ in the primed variables is the same series, and the change is *innocent*.
+- **The Jacobian is trivial.** For a linear change, or a change whose Jacobian is field-independent, only the density changes, and the change is a rewriting: $S'[\Xi']=S[\Xi(\Xi')]$. The diagram series computed from $S'$ in the primed variables is the same series, and the change is *innocent*.
 - **The Jacobian is not trivial.** The change contributes a term to the density, and that term must be kept. Omitting it is the standard source of an anomaly, and the corpus states its anomalies in exactly this way: as a term the transformation produces and the naive transcription drops.
 
 **The measure is therefore not a technicality.** A representation change that preserves the action but alters the measure is not a rewriting, and the alteration is physics. The corpus's own convention that the algebra supplies "the central scalar that makes the cutoff sector-blind" is a statement about the measure, and it is the reason the corpus can compare rungs at all.
@@ -32,7 +32,7 @@ $$
 **The most important class is the shift by the equation of motion.**
 
 $$
-\Phi\;\to\;\Phi+\delta\Phi,\qquad \delta\Phi\propto\frac{\delta S}{\delta\Phi} .
+\Xi\;\to\;\Xi+\delta\Xi,\qquad \delta\Xi\propto\frac{\delta S}{\delta\Xi} .
 $$
 
 **Three consequences, and the third is the one usually forgotten.**
@@ -105,8 +105,8 @@ $$
 | $D$ | the dictionary, the map between the two representations |
 | $O$ | an operation of the method, one of the stages or the reduction |
 | $T$ | a truncation |
-| $\Phi$, $\Phi'$ | the field in the two representations |
-| $\delta\Phi$ | a shift proportional to the equation of motion |
+| $\Xi$, $\Xi'$ | the field in the two representations |
+| $\delta\Xi$ | a shift proportional to the equation of motion |
 
 ## Further Reading
 

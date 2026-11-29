@@ -7,18 +7,18 @@ The preceding article fixed the source: the derivative of a matter action with r
 The chain has four links and one break, and the break is at the front.
 
 $$
-\underbrace{\rho}_{\text{a density}}\;\longrightarrow\;\underbrace{\bar h_{00}=\frac{4GM}{c^{2}r}}_{\text{the transcribed equation}}\;\longrightarrow\;\underbrace{g_{00}=-\left(1-\frac{r_{s}}{r}\right)}_{\text{trace reversal}}\;\longrightarrow\;\underbrace{\Phi=-\frac{GM}{r}}_{\text{the interval}}\;\longrightarrow\;\underbrace{\ddot{\vec r}=-\nabla\Phi}_{\text{free fall}}
+\underbrace{\rho}_{\text{a density}}\;\longrightarrow\;\underbrace{\bar h_{00}=\frac{4GM}{c^{2}r}}_{\text{the transcribed equation}}\;\longrightarrow\;\underbrace{g_{00}=-\left(1-\frac{r_{s}}{r}\right)}_{\text{trace reversal}}\;\longrightarrow\;\underbrace{\xi_{\mathrm{grv}}=-\frac{GM}{r}}_{\text{the interval}}\;\longrightarrow\;\underbrace{\ddot{\vec r}=-\nabla\xi_{\mathrm{grv}}}_{\text{free fall}}
 $$
 
 Everything from the first arrow onward is computed here and is standard. The break is the arrow's *source*: the equation $\Box_{\Phi}\bar h_{\imath\jmath}=-\tfrac{16\pi G}{c^{4}}T_{\imath\jmath}$ is transcribed into the framework's letters, not derived from an algebra action, and no article of the corpus claims otherwise. The word "closing" in this article's title refers to the chain, and not to that break.
 
 Three results, and they are of three different strengths.
 
-**The chain runs, and its output is the observed potential.** A static density $\rho$ produces $\bar h_{00}=4GM/(c^{2}r)$, the trace reversal turns that into $h_{00}=r_{s}/r$, the interval becomes $g_{00}=-(1-r_{s}/r)$, and the potential read off it is $\Phi=-GM/r$ with $r_{s}=2GM/c^{2}$. The constant $16\pi G/c^{4}$ is not chosen: it is what makes the chain end at the measured $G$.
+**The chain runs, and its output is the observed potential.** A static density $\rho$ produces $\bar h_{00}=4GM/(c^{2}r)$, the trace reversal turns that into $h_{00}=r_{s}/r$, the interval becomes $g_{00}=-(1-r_{s}/r)$, and the potential read off it is $\xi_{\mathrm{grv}}=-GM/r$ with $r_{s}=2GM/c^{2}$. The constant $16\pi G/c^{4}$ is not chosen: it is what makes the chain end at the measured $G$.
 
 **The spatial part is fixed by the same step, and it is $\gamma=1$.** The trace reversal is a single operation applied once, and it gives $h_{ij}=(r_{s}/r)\delta_{ij}$ with no further choice. The parameter $\gamma$ of the parametrised post-Newtonian form is therefore *one*, which is general relativity's value, and it is a consequence of the transcribed equation rather than a separate posit. This is the sharpest available statement of the framework's empirical equivalence in the static weak field.
 
-**Matter falls with the potential it produced.** The potential in $g_{00}$ is the potential in the geodesic equation, and the two are the same function because they are the same component of the same array. The chain therefore closes on itself: a density sources $\Phi$ and a test mass responds to $\Phi$ with $\ddot{\vec r}=-\nabla\Phi$. That self-consistency is what makes the Newtonian limit a *test* of the framework rather than a restatement of it, and it is what a theory with two independent halves — a source side and a response side — has to demonstrate.
+**Matter falls with the potential it produced.** The potential in $g_{00}$ is the potential in the geodesic equation, and the two are the same function because they are the same component of the same array. The chain therefore closes on itself: a density sources $\xi_{\mathrm{grv}}$ and a test mass responds to $\xi_{\mathrm{grv}}$ with $\ddot{\vec r}=-\nabla\xi_{\mathrm{grv}}$. That self-consistency is what makes the Newtonian limit a *test* of the framework rather than a restatement of it, and it is what a theory with two independent halves — a source side and a response side — has to demonstrate.
 
 **What is not established is repeated at the end, not softened.** The chain closes given the equation. The equation is not derived. The non-linear completion is not reached. The cosmological constant has no reading here. None of those absences is repaired by anything below.
 
@@ -82,12 +82,12 @@ g_{00}=-1+\frac{r_{s}}{r}=-\left(1-\frac{r_{s}}{r}\right),
 g_{ij}=\left(1+\frac{r_{s}}{r}\right)\delta_{ij}.
 $$
 
-Comparing with the Newtonian form $g_{00}=-(1+2\Phi/c^{2})$,
+Comparing with the Newtonian form $g_{00}=-(1+2\xi_{\mathrm{grv}}/c^{2})$,
 
 $$
-\frac{2\Phi}{c^{2}}=-\frac{r_{s}}{r}=-\frac{2GM}{c^{2}r}
+\frac{2\xi_{\mathrm{grv}}}{c^{2}}=-\frac{r_{s}}{r}=-\frac{2GM}{c^{2}r}
 \qquad\Longrightarrow\qquad
-\Phi=-\frac{GM}{r}.
+\xi_{\mathrm{grv}}=-\frac{GM}{r}.
 $$
 
 The chain ends on Newton's potential, and nothing was inserted between the density and the potential except the transcribed equation and one trace reversal.
@@ -101,14 +101,14 @@ The coefficient $\kappa^{2}=16\pi G/c^{4}$ deserves separate treatment, because 
 **It is fixed by the chain.** Carry $\kappa^{2}$ through as an unknown. The Poisson equation becomes $\Delta_{\Phi}\bar h_{00}=-\kappa^{2}\rho c^{2}$, whose solution is $\bar h_{00}=\kappa^{2}Mc^{2}/(4\pi r)$, and the potential read off at the end is
 
 $$
-\Phi=-\frac{\kappa^{2}Mc^{4}}{16\pi r},
+\xi_{\mathrm{grv}}=-\frac{\kappa^{2}Mc^{4}}{16\pi r},
 $$
 
-the factor sixteen rather than eight coming from the trace reversal, which halves the time-time entry at this order: $\bar h_{00}=2h_{00}$, and $\Phi$ reads $h_{00}$ and not $\bar h_{00}$. Matching $\Phi=-GM/r$ then gives $\kappa^{2}=16\pi G/c^{4}$ — one equation, one unknown, and the transcribed value is the only one that ends at the measured potential. The check that matters is not the arithmetic of the factor but its *uniqueness*: $\Phi$ is linear in $\kappa^{2}$ and the mass is fixed, so no other value produces $-\nabla\Phi$ with the measured $G$.
+the factor sixteen rather than eight coming from the trace reversal, which halves the time-time entry at this order: $\bar h_{00}=2h_{00}$, and $\xi_{\mathrm{grv}}$ reads $h_{00}$ and not $\bar h_{00}$. Matching $\xi_{\mathrm{grv}}=-GM/r$ then gives $\kappa^{2}=16\pi G/c^{4}$ — one equation, one unknown, and the transcribed value is the only one that ends at the measured potential. The check that matters is not the arithmetic of the factor but its *uniqueness*: $\xi_{\mathrm{grv}}$ is linear in $\kappa^{2}$ and the mass is fixed, so no other value produces $-\nabla\xi_{\mathrm{grv}}$ with the measured $G$.
 
 **It is not fixed by the algebra, and that is the corpus's position.** The field-equations article lists this as an open item in exactly these terms: the coupling constant is transcribed, and whether any normalisation intrinsic to the algebra — a preferred trace identity, a bilinear, an inner product on the Lie subspace — fixes it, is not known. Nothing in this article contradicts that. What the article adds is the *reason the question is not urgent*: a theory that fixes the form of the response and leaves one constant to be measured is in the same position as general relativity, whose $G$ is also measured. The framework's gap is that it has not shown its constant to be forced; it is not that the constant is arbitrary.
 
-**One honesty clause, because the alternative is tempting.** A derivation of $\kappa^{2}$ from the algebra would be a genuine result and would make the framework predictive rather than transcriptionally faithful. The Newtonian limit cannot produce it, because $\Phi$ is linear in $\kappa^{2}$: any value reproduces *some* $G$-like constant, and only the measured $G$ picks out the physical one. A derivation must come from the action, and the action is absent.
+**One honesty clause, because the alternative is tempting.** A derivation of $\kappa^{2}$ from the algebra would be a genuine result and would make the framework predictive rather than transcriptionally faithful. The Newtonian limit cannot produce it, because $\xi_{\mathrm{grv}}$ is linear in $\kappa^{2}$: any value reproduces *some* $G$-like constant, and only the measured $G$ picks out the physical one. A derivation must come from the action, and the action is absent.
 
 ## The Spatial Part, and $\gamma=1$ for Free
 
@@ -159,28 +159,28 @@ $$
 \qquad
 \tilde E_{\Phi,\theta}=r\,\vec e_\theta,
 \qquad
-\tilde E_{\Phi,\phi}=r\sin\theta\,\vec e_\phi,
+\tilde E_{\Phi,\theta_{\mathrm{azm}}}=r\sin\theta\,\vec e_{\theta_{\mathrm{azm}}},
 $$
 
-with $\vec e_r,\vec e_\theta,\vec e_\phi$ the unit vectors of the spherical frame expanded in $\vec e_x,\vec e_y,\vec e_z$ by the ordinary rotation. The Gram matrix is $\mathrm{diag}\big(-f^{2},\,1/f^{2},\,r^{2},\,r^{2}\sin^{2}\theta\big)$, and the point of writing it is that the radial leg is *free*: it is $1/f$, not $f$, and the freedom is exactly the one the parent article identifies as the difference between a metric class that can hold a vacuum solution and one that cannot.
+with $\vec e_r,\vec e_\theta,\vec e_{\theta_{\mathrm{azm}}}$ the unit vectors of the spherical frame expanded in $\vec e_x,\vec e_y,\vec e_z$ by the ordinary rotation. The Gram matrix is $\mathrm{diag}\big(-f^{2},\,1/f^{2},\,r^{2},\,r^{2}\sin^{2}\theta\big)$, and the point of writing it is that the radial leg is *free*: it is $1/f$, not $f$, and the freedom is exactly the one the parent article identifies as the difference between a metric class that can hold a vacuum solution and one that cannot.
 
-**The check.** The exact frame was evaluated at $r=3r_{s}$ and $r=10r_{s}$ with $\theta=0.9$, $\phi=1.3$. The diagonal entries reproduce $-f^{2}$, $1/f^{2}$ and $r^{2}$ to machine precision, and the largest off-diagonal entry at $r=10r_{s}$ is $3.5\times10^{-8}$ against $g_{\theta\theta}=8.7\times10^{8}$ — a relative $4\times10^{-17}$, which is the round-off of the arithmetic and not a residual of the frame.
+**The check.** The exact frame was evaluated at $r=3r_{s}$ and $r=10r_{s}$ with $\theta=0.9$, $\theta_{\mathrm{azm}}=1.3$. The diagonal entries reproduce $-f^{2}$, $1/f^{2}$ and $r^{2}$ to machine precision, and the largest off-diagonal entry at $r=10r_{s}$ is $3.5\times10^{-8}$ against $g_{\theta\theta}=8.7\times10^{8}$ — a relative $4\times10^{-17}$, which is the round-off of the arithmetic and not a residual of the frame.
 
 ## Matter Falls With the Potential It Made
 
-The chain so far runs from $\rho$ to $\Phi$. The last link runs from $\Phi$ back to matter, and it is what makes the whole thing a theory rather than a parametrisation.
+The chain so far runs from $\rho$ to $\xi_{\mathrm{grv}}$. The last link runs from $\xi_{\mathrm{grv}}$ back to matter, and it is what makes the whole thing a theory rather than a parametrisation.
 
-**The geodesic.** For the static weak metric, $\Gamma_{k,00}=-\tfrac12\partial_k g_{00}=\partial_k\Phi/c^{2}$ to first order, and the geodesic equation for a slow test mass, with $x^{0}=ct$ and $dx^{0}/d\tau\approx c$,
+**The geodesic.** For the static weak metric, $\Gamma_{k,00}=-\tfrac12\partial_k g_{00}=\partial_k\xi_{\mathrm{grv}}/c^{2}$ to first order, and the geodesic equation for a slow test mass, with $x^{0}=ct$ and $dx^{0}/d\tau\approx c$,
 
 $$
-\frac{d^{2}x_{k}}{d\tau^{2}}=-\Gamma_{k,00}\left(\frac{dx^{0}}{d\tau}\right)^{2}\approx-\partial_{k}\Phi ,
+\frac{d^{2}x_{k}}{d\tau^{2}}=-\Gamma_{k,00}\left(\frac{dx^{0}}{d\tau}\right)^{2}\approx-\partial_{k}\xi_{\mathrm{grv}} ,
 $$
 
-so $\ddot{\vec r}=-\nabla\Phi$: a test mass accelerates toward the source with the potential the source produced.
+so $\ddot{\vec r}=-\nabla\xi_{\mathrm{grv}}$: a test mass accelerates toward the source with the potential the source produced.
 
-**The same function, and why that is the content.** The $\Phi$ in the acceleration is the $\Phi$ in $g_{00}$, and $g_{00}$ is the component the density produced. There is no second potential and no second constant. A framework whose source side and whose force side were independent would have to show that they agree; this one shows it in one line, because both read the same entry of the same array.
+**The same function, and why that is the content.** The $\xi_{\mathrm{grv}}$ in the acceleration is the $\xi_{\mathrm{grv}}$ in $g_{00}$, and $g_{00}$ is the component the density produced. There is no second potential and no second constant. A framework whose source side and whose force side were independent would have to show that they agree; this one shows it in one line, because both read the same entry of the same array.
 
-**The conservation statement behind it.** The same conclusion follows from the source side alone, and the corpus's *Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form* records the identity: the divergence of the symmetric stress vanishes on shell, $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$, as the Noether statement of translation invariance. For dust, $T_{\imath\jmath}=\rho u_{\imath}u_{\jmath}$, the time component is the continuity equation and the spatial components give Euler's equation with $\dot{\vec u}=-\nabla\Phi$. The conservation law and the geodesic equation are the same statement in two vocabularies, and in a frame formulation that is not an accident: the frame that is sourced and the frame that is followed are the same field.
+**The conservation statement behind it.** The same conclusion follows from the source side alone, and the corpus's *Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form* records the identity: the divergence of the symmetric stress vanishes on shell, $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$, as the Noether statement of translation invariance. For dust, $T_{\imath\jmath}=\rho u_{\imath}u_{\jmath}$, the time component is the continuity equation and the spatial components give Euler's equation with $\dot{\vec u}=-\nabla\xi_{\mathrm{grv}}$. The conservation law and the geodesic equation are the same statement in two vocabularies, and in a frame formulation that is not an accident: the frame that is sourced and the frame that is followed are the same field.
 
 ## What the Chain Closes and What It Does Not
 
@@ -196,7 +196,7 @@ so $\ddot{\vec r}=-\nabla\Phi$: a test mass accelerates toward the source with t
 
 ## Summary
 
-The chain from a static density to Newton's potential runs, and it runs entirely inside the framework's letters. A density $\rho$ gives $\bar h_{00}=4GM/(c^{2}r)$ through the transcribed equation; the trace reversal gives $h_{00}=r_{s}/r$ and, in the same step, $h_{ij}=(r_{s}/r)\delta_{ij}$; the interval gives $g_{00}=-(1-r_{s}/r)$ and $\Phi=-GM/r$; and the geodesic of that interval gives $\ddot{\vec r}=-\nabla\Phi$. One equation, one trace reversal, one identification.
+The chain from a static density to Newton's potential runs, and it runs entirely inside the framework's letters. A density $\rho$ gives $\bar h_{00}=4GM/(c^{2}r)$ through the transcribed equation; the trace reversal gives $h_{00}=r_{s}/r$ and, in the same step, $h_{ij}=(r_{s}/r)\delta_{ij}$; the interval gives $g_{00}=-(1-r_{s}/r)$ and $\xi_{\mathrm{grv}}=-GM/r$; and the geodesic of that interval gives $\ddot{\vec r}=-\nabla\xi_{\mathrm{grv}}$. One equation, one trace reversal, one identification.
 
 The constant $16\pi G/c^{4}$ is calibrated by the chain and not chosen by it: the potential is linear in it, so the measured $G$ fixes it uniquely, and no other value reproduces Newton. It is not fixed by the algebra, and the article says so in the corpus's own terms rather than claiming a derivation.
 
@@ -217,7 +217,7 @@ The head of the chain is the break. The field equation is transcribed, and no ac
 | $\kappa^{2}=16\pi G/c^{4}$ | coupling constant of the transcribed equation |
 | $r_{s}=2GM/c^{2}$ | the length the chain produces |
 | $f^{2}=1-r_{s}/r$ | lapse function of the exact static frame |
-| $\Phi$ | Newtonian potential, $\Phi=-GM/r$ |
+| $\xi_{\mathrm{grv}}$ | Newtonian potential, $\xi_{\mathrm{grv}}=-GM/r$ |
 | $\gamma$ | post-Newtonian spatial parameter, equal to one here |
 | $\Gamma_{k,00}$ | the connection entry that gives the Newtonian acceleration |
 

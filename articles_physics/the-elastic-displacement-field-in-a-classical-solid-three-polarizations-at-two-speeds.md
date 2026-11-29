@@ -105,7 +105,7 @@ $$
 =\bigl(\lambda+\mu\bigr)\nabla(\nabla\cdot\vec u)+\mu\,\nabla^{2}\vec u .
 $$
 
-The equation is second order in time, and its symbol carries two branches. The Helmholtz decomposition $\vec u=\nabla\phi+\nabla\times\vec A$ with $\nabla\cdot\vec A=0$ separates them: the scalar potential obeys $\rho\ddot\phi=(K+\tfrac43\mu)\nabla^{2}\phi$ and the vector potential obeys $\rho\ddot{\vec A}=\mu\nabla^{2}\vec A$. A single branch would need one modulus; the isotropic solid has two, and it has two branches.
+The equation is second order in time, and its symbol carries two branches. The Helmholtz decomposition $\vec u=\nabla\xi_{\mathrm{scl}}+\nabla\times\vec A$ with $\nabla\cdot\vec A=0$ separates them: the scalar potential obeys $\rho\ddot\xi_{\mathrm{scl}}=(K+\tfrac43\mu)\nabla^{2}\xi_{\mathrm{scl}}$ and the vector potential obeys $\rho\ddot{\vec A}=\mu\nabla^{2}\vec A$. A single branch would need one modulus; the isotropic solid has two, and it has two branches.
 
 ### The Plane Wave
 

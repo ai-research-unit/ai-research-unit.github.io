@@ -5,7 +5,7 @@
 
 Let $V$ be a complex vector space, $E = \operatorname{End}_{\mathbb C}(V)$ its endomorphism algebra, and $\alpha$ a **grade involution** of $E$: an automorphism of order two, given concretely by $\alpha(X) = TXT$ for a linear involution $T$ of $V$. The **unsigned two-sided operator** is the two-sided multiplication
 $$
-\Phi_{a,b}(X) = aXb,
+\digamma_{\mathrm{tsd},a,b}(X) = aXb,
 $$
 and the **signed two-sided operator** is its twist by the grade involution,
 $$
@@ -15,23 +15,23 @@ The signed two-sided operator is the most general operator built from two one-si
 
 The article has three sections: the two-sided operator and its composition laws; the reflections and the isometries it realises; and the relation to the unsigned two-sided operator and the degenerate cases. The unsigned and signed two-sided operators, their laws and the associated involutive-subspace theory are *The Signed Two-Sided Operator on a Linear Space*, *Involutive Linear Spaces* and *Involutive Algebras*; the endomorphism algebra, the double centraliser and the trace are *Algebras of Endomorphisms*; the Hermitian form, the unitary group and the involution are *The Unitary and Symplectic Groups*, *Hermitian Geometry and the Unitary Group* and *The Left and Right Multiplication Operators on a Complex Vector Space*, the previous article of this group. The correspondence between reflections and the elements acting by an involution is *Reflections as Signed Two-Sided Operators on a Complex Vector Space*, and the adjoint of the signed two-sided operator is *The Signed Adjoint Two-Sided Operator on a Complex Vector Space*, both of this group.
 
-Throughout, $V$ is a finite-dimensional complex vector space of dimension $n$ with a positive-definite Hermitian form $h$, $E = \operatorname{End}_{\mathbb C}(V)$, $A^{\dagger}$ is the adjoint for $h$, $T$ is a unitary self-adjoint involution of $V$, $\alpha(X) = TXT$ is the grade involution it defines, $\Phi_{a,b}$ and $\mathrm{Sd}^{\alpha}_{a,b}$ are the unsigned and signed two-sided operators on $E$, and $\langle X, Y\rangle = \operatorname{tr}(X^{\dagger}Y)$ is the Hermitian trace form of $E$. The characteristic is zero throughout, so $2 \neq 0$ and no collapse of the sign occurs.
+Throughout, $V$ is a finite-dimensional complex vector space of dimension $n$ with a positive-definite Hermitian form $h$, $E = \operatorname{End}_{\mathbb C}(V)$, $A^{\dagger}$ is the adjoint for $h$, $T$ is a unitary self-adjoint involution of $V$, $\alpha(X) = TXT$ is the grade involution it defines, $\digamma_{\mathrm{tsd},a,b}$ and $\mathrm{Sd}^{\alpha}_{a,b}$ are the unsigned and signed two-sided operators on $E$, and $\langle X, Y\rangle = \operatorname{tr}(X^{\dagger}Y)$ is the Hermitian trace form of $E$. The characteristic is zero throughout, so $2 \neq 0$ and no collapse of the sign occurs.
 
 ## The Two-Sided Operator and Its Composition Laws
 
 **Definition.** For $a, b \in E$ the **unsigned two-sided operator** and the **signed two-sided operator** are
 $$
-\Phi_{a,b}(X) = aXb, \qquad \mathrm{Sd}^{\alpha}_{a,b}(X) = a\,\alpha(X)\,b .
+\digamma_{\mathrm{tsd},a,b}(X) = aXb, \qquad \mathrm{Sd}^{\alpha}_{a,b}(X) = a\,\alpha(X)\,b .
 $$
-The signed two-sided operator is the composite $\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{a,b}\circ\alpha = \alpha\circ\Phi_{\alpha(a),\alpha(b)}$, and the involution $\alpha$ is the only difference between the two families.
+The signed two-sided operator is the composite $\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},a,b}\circ\alpha = \alpha\circ\digamma_{\mathrm{tsd},\alpha(a),\alpha(b)}$, and the involution $\alpha$ is the only difference between the two families.
 
 **Proposition (composition).** For all $a,b,c,d \in E$,
 $$
 \boxed{\;\mathrm{Sd}^{\alpha}_{a,b}\,\mathrm{Sd}^{\alpha}_{c,d} = \mathrm{Sd}^{\alpha}_{a\alpha(c),\,\alpha(d)b}, \qquad
-\Phi_{a,b}\,\mathrm{Sd}^{\alpha}_{c,d} = \mathrm{Sd}^{\alpha}_{ac,\,db}, \qquad
-\mathrm{Sd}^{\alpha}_{a,b}\,\Phi_{c,d} = \mathrm{Sd}^{\alpha}_{a\alpha(d),\,\alpha(c)b}\;}.
+\digamma_{\mathrm{tsd},a,b}\,\mathrm{Sd}^{\alpha}_{c,d} = \mathrm{Sd}^{\alpha}_{ac,\,db}, \qquad
+\mathrm{Sd}^{\alpha}_{a,b}\,\digamma_{\mathrm{tsd},c,d} = \mathrm{Sd}^{\alpha}_{a\alpha(d),\,\alpha(c)b}\;}.
 $$
-Thus the set of signed two-sided operators is closed under composition, and each product of a signed and an unsigned two-sided operator is again a signed two-sided operator; the unsigned two-sided operators are closed among themselves, $\Phi_{a,b}\Phi_{c,d} = \Phi_{ac,db}$.
+Thus the set of signed two-sided operators is closed under composition, and each product of a signed and an unsigned two-sided operator is again a signed two-sided operator; the unsigned two-sided operators are closed among themselves, $\digamma_{\mathrm{tsd},a,b}\digamma_{\mathrm{tsd},c,d} = \digamma_{\mathrm{tsd},ac,db}$.
 
 **Proof.** Direct computation: $\mathrm{Sd}^{\alpha}_{a,b}(\mathrm{Sd}^{\alpha}_{c,d}(X)) = a\alpha(c\alpha(X)d)b = a\,\alpha(c)\,\alpha(\alpha(X))\,\alpha(d)\,b = a\alpha(c)X\alpha(d)b = \mathrm{Sd}^{\alpha}_{a\alpha(c),\alpha(d)b}(X)$, using that $\alpha$ is an algebra automorphism with $\alpha^2 = \mathrm{id}$; the other two are the same computation with one factor unsigned, and the unsigned law is associativity.
 
@@ -40,7 +40,7 @@ $$
 \boxed{\;\bigl(\mathrm{Sd}^{\alpha}_{a,b}\bigr)^{-1} = \mathrm{Sd}^{\alpha}_{\alpha(a^{-1}),\,\alpha(b^{-1})}\;} .
 $$
 
-**Proof.** Invertibility follows from the factorisation $\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{a,b}\circ\alpha$ and the invertibility of $\alpha$. The inverse is checked by the composition law: with $c = \alpha(a^{-1})$ and $d = \alpha(b^{-1})$ one has $a\alpha(c) = a\alpha(\alpha(a^{-1})) = aa^{-1} = \mathrm{id}$ and $\alpha(d)b = \alpha(\alpha(b^{-1}))b = b^{-1}b = \mathrm{id}$, so the composite is $\mathrm{Sd}^{\alpha}_{\mathrm{id},\mathrm{id}} = \mathrm{id}$, and likewise on the other side.
+**Proof.** Invertibility follows from the factorisation $\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},a,b}\circ\alpha$ and the invertibility of $\alpha$. The inverse is checked by the composition law: with $c = \alpha(a^{-1})$ and $d = \alpha(b^{-1})$ one has $a\alpha(c) = a\alpha(\alpha(a^{-1})) = aa^{-1} = \mathrm{id}$ and $\alpha(d)b = \alpha(\alpha(b^{-1}))b = b^{-1}b = \mathrm{id}$, so the composite is $\mathrm{Sd}^{\alpha}_{\mathrm{id},\mathrm{id}} = \mathrm{id}$, and likewise on the other side.
 
 **Definition.** The **inner signed two-sided operator** of an invertible $a$ is
 $$
@@ -79,13 +79,13 @@ and it is an involution exactly when $u\alpha(u)$ is central. If moreover $\alph
 
 ## The Relation to the Unsigned Two-Sided Operator and the Degenerate Cases
 
-**Proposition (the unsigned two-sided operator as the trivial involution).** The signed two-sided operator with $\alpha = \mathrm{id}$ is the unsigned two-sided operator, $\mathrm{Sd}_{\mathrm{id},\mathrm{id},a,b} = \Phi_{a,b}$; for the general grade involution,
+**Proposition (the unsigned two-sided operator as the trivial involution).** The signed two-sided operator with $\alpha = \mathrm{id}$ is the unsigned two-sided operator, $\mathrm{Sd}_{\mathrm{id},\mathrm{id},a,b} = \digamma_{\mathrm{tsd},a,b}$; for the general grade involution,
 $$
-\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{a,b}\circ\alpha = \alpha\circ\Phi_{\alpha(a),\alpha(b)},
+\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},a,b}\circ\alpha = \alpha\circ\digamma_{\mathrm{tsd},\alpha(a),\alpha(b)},
 $$
 so the signed family is the unsigned family composed with the involution $\alpha$, and the diagonal case $b = a^{-1}$ is the inner signed two-sided operator $\mathrm{Sd}^{\alpha}_{a,a^{-1}} = \mathrm{Ad}_a\circ\alpha$, an inner automorphism followed by the involution.
 
-**Proof.** The identity $\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{a,b}\circ\alpha$ is the definition: $\Phi_{a,b}(\alpha(X)) = a\alpha(X)b$. For the second, $\alpha\circ\Phi_{\alpha(a),\alpha(b)}(X) = \alpha(\alpha(a)X\alpha(b)) = a\alpha(X)b = \mathrm{Sd}^{\alpha}_{a,b}(X)$, using $\alpha^2 = \mathrm{id}$. The diagonal case follows on setting $b = a^{-1}$.
+**Proof.** The identity $\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},a,b}\circ\alpha$ is the definition: $\digamma_{\mathrm{tsd},a,b}(\alpha(X)) = a\alpha(X)b$. For the second, $\alpha\circ\digamma_{\mathrm{tsd},\alpha(a),\alpha(b)}(X) = \alpha(\alpha(a)X\alpha(b)) = a\alpha(X)b = \mathrm{Sd}^{\alpha}_{a,b}(X)$, using $\alpha^2 = \mathrm{id}$. The diagonal case follows on setting $b = a^{-1}$.
 
 **Remark (the failure in the degenerate cases).** Two degenerations break the correspondence between the signed two-sided operator and the geometry. When $\alpha = \mathrm{id}$ the signed and unsigned two-sided operators coincide and the family carries no sign at all; this is the collapse of the $\mathbb Z/2$-grading, and the reflections are then ordinary conjugations. When the Hermitian form $h$ is degenerate, or when the vector $u$ is **isotropic**, $h(u,u) = 0$, the formula for $\rho_u$ is undefined and there is no unitary reflection in $u$; the signed two-sided operator by such an element still exists as an operator on $E$ but realises no reflection of $V$, so the correspondence between the elements acting by an involution and the reflections of the space fails exactly where the chosen form degenerates.
 
@@ -93,13 +93,13 @@ so the signed family is the unsigned family composed with the involution $\alpha
 
 ## Summary
 
-On the endomorphism algebra $E = \operatorname{End}_{\mathbb C}(V)$ of a complex vector space the signed two-sided operator $\mathrm{Sd}^{\alpha}_{a,b}(X) = a\alpha(X)b$ is the twist of the two-sided multiplication by the grade involution $\alpha(X) = TXT$, with the composition laws $\mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{c,d} = \mathrm{Sd}^{\alpha}_{a\alpha(c),\alpha(d)b}$, $\Phi_{a,b}\mathrm{Sd}^{\alpha}_{c,d} = \mathrm{Sd}^{\alpha}_{ac,db}$ and $\Phi_{a,b}\Phi_{c,d} = \Phi_{ac,db}$, and with inverse $(\mathrm{Sd}^{\alpha}_{a,b})^{-1} = \mathrm{Sd}^{\alpha}_{\alpha(a^{-1}),\alpha(b^{-1})}$. The inner signed two-sided operator $\mathrm{Sd}^{\alpha}_{a,a^{-1}} = \mathrm{Ad}_a\circ\alpha$ has square $\mathrm{Ad}_{a\alpha(a)}$, so it is an involution exactly when $a\alpha(a)$ is central, and when $T$ is unitary and self-adjoint and $u$ is unitary it preserves the Hermitian trace form $\langle X,Y\rangle = \operatorname{tr}(X^\dagger Y)$; the unitary reflections $\rho_u(v) = v - 2h(v,u)h(u,u)^{-1}u$ of the Hermitian space are the elements whose conjugations are the realised involutions, and each reflection is fixed by its own signed inner conjugation. The signed family is the unsigned family $\Phi_{a,b}(X) = aXb$ composed with $\alpha$, the case $\alpha = \mathrm{id}$ being the unsigned one; the correspondence with the reflections fails when $\alpha = \mathrm{id}$ and when the form is degenerate or the vector isotropic. The laws, the involutive-subspace theory and the reflections are *The Signed Two-Sided Operator on a Linear Space*, *Involutive Linear Spaces* and *Reflections as Signed Two-Sided Operators on a Complex Vector Space*; the adjoint is *The Signed Adjoint Two-Sided Operator on a Complex Vector Space*.
+On the endomorphism algebra $E = \operatorname{End}_{\mathbb C}(V)$ of a complex vector space the signed two-sided operator $\mathrm{Sd}^{\alpha}_{a,b}(X) = a\alpha(X)b$ is the twist of the two-sided multiplication by the grade involution $\alpha(X) = TXT$, with the composition laws $\mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{c,d} = \mathrm{Sd}^{\alpha}_{a\alpha(c),\alpha(d)b}$, $\digamma_{\mathrm{tsd},a,b}\mathrm{Sd}^{\alpha}_{c,d} = \mathrm{Sd}^{\alpha}_{ac,db}$ and $\digamma_{\mathrm{tsd},a,b}\digamma_{\mathrm{tsd},c,d} = \digamma_{\mathrm{tsd},ac,db}$, and with inverse $(\mathrm{Sd}^{\alpha}_{a,b})^{-1} = \mathrm{Sd}^{\alpha}_{\alpha(a^{-1}),\alpha(b^{-1})}$. The inner signed two-sided operator $\mathrm{Sd}^{\alpha}_{a,a^{-1}} = \mathrm{Ad}_a\circ\alpha$ has square $\mathrm{Ad}_{a\alpha(a)}$, so it is an involution exactly when $a\alpha(a)$ is central, and when $T$ is unitary and self-adjoint and $u$ is unitary it preserves the Hermitian trace form $\langle X,Y\rangle = \operatorname{tr}(X^\dagger Y)$; the unitary reflections $\rho_u(v) = v - 2h(v,u)h(u,u)^{-1}u$ of the Hermitian space are the elements whose conjugations are the realised involutions, and each reflection is fixed by its own signed inner conjugation. The signed family is the unsigned family $\digamma_{\mathrm{tsd},a,b}(X) = aXb$ composed with $\alpha$, the case $\alpha = \mathrm{id}$ being the unsigned one; the correspondence with the reflections fails when $\alpha = \mathrm{id}$ and when the form is degenerate or the vector isotropic. The laws, the involutive-subspace theory and the reflections are *The Signed Two-Sided Operator on a Linear Space*, *Involutive Linear Spaces* and *Reflections as Signed Two-Sided Operators on a Complex Vector Space*; the adjoint is *The Signed Adjoint Two-Sided Operator on a Complex Vector Space*.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\Phi_{a,b}(X) = aXb$ | the unsigned two-sided operator |
+| $\digamma_{\mathrm{tsd},a,b}(X) = aXb$ | the unsigned two-sided operator |
 | $\mathrm{Sd}^{\alpha}_{a,b}(X) = a\alpha(X)b$ | the signed two-sided operator |
 | $\alpha(X) = TXT$ | the grade involution, $T$ a unitary self-adjoint involution |
 | $\mathrm{Sd}^{\alpha}_{a,a^{-1}} = \mathrm{Ad}_a\circ\alpha$ | the inner signed two-sided operator |

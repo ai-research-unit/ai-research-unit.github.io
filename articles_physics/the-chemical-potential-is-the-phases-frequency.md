@@ -8,7 +8,7 @@
 
 **The identification is general; the count is the scalar column's.** $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a statement about a phase, so it applies wherever the word has one — and a word with several phases has several potentials. **The matrix rung's word carries four diagonal phases and therefore four chemical potentials**, which is the chemical-potential row of [The Rung Dictionary](the-rung-dictionary-what-the-general-symbols-mean-at-each-rung.html); the count three that this article justifies is the one-component column's. **A reader who needs the multi-component case reads the four potentials as the same identification applied four times**, and the reason the count still adds no independent field is unchanged: each potential is a rate of a phase, not a field.
 
-**What is not new.** That a condensate's chemical potential is the frequency of its phase is standard — it is the statement $\psi=\sqrt ne^{-i\mu t/\hbar}$ in every treatment of the Gross–Pitaevskii equation. **What the corpus adds is the bookkeeping**: which constant sits between the frequency and the energy, why the count of local data survives, and the reading of $\mu$ as a holonomy that unifies the real-time and imaginary-time statements of the same object.
+**What is not new.** That a condensate's chemical potential is the frequency of its phase is standard — it is the statement $\Xi=\sqrt ne^{-i\mu t/\hbar}$ in every treatment of the Gross–Pitaevskii equation. **What the corpus adds is the bookkeeping**: which constant sits between the frequency and the energy, why the count of local data survives, and the reading of $\mu$ as a holonomy that unifies the real-time and imaginary-time statements of the same object.
 
 **Where it sits.** After [the local thermal state](the-local-thermal-state-of-a-fluid.html), whose list of three fields this article justifies, and before [the free-energy functional](the-free-energy-functional-at-finite-temperature.html), which uses $\mu$ as the Lagrange multiplier of a charge constraint. **The three articles are one chain**: the state's data, the potential conjugate to the charge among them, and the functional that generates all of them.
 
@@ -147,7 +147,7 @@ The identification gives no equation of state, no value, no new conservation law
 
 ## Further Reading
 
-- Lev P. Pitaevskii and Sandro Stringari, *Bose–Einstein Condensation* (Oxford University Press, 2003), for the condensate's chemical potential as the phase's frequency, $\psi=\sqrt n\,e^{-i\mu t/\hbar}$, and the identification's use in the Gross–Pitaevskii equation.
+- Lev P. Pitaevskii and Sandro Stringari, *Bose–Einstein Condensation* (Oxford University Press, 2003), for the condensate's chemical potential as the phase's frequency, $\Xi=\sqrt n\,e^{-i\mu t/\hbar}$, and the identification's use in the Gross–Pitaevskii equation.
 - Alexander L. Fetter and John Dirk Walecka, *Quantum Theory of Many-Particle Systems* (McGraw-Hill, 1971), for the grand-canonical weight, the fugacity and the Matsubara frequency shift at finite chemical potential.
 - Joseph I. Kapusta and Charles Gale, *Finite-Temperature Field Theory* (2nd ed., Cambridge University Press, 2006), for the twisted boundary condition, the Polyakov loop and the holonomy reading of $\mu$.
 - L. D. Landau and E. M. Lifshitz, *Statistical Physics, Part 1* (3rd ed., Pergamon, 1980), §24, for the Euler and Gibbs–Duhem relations and the homogeneity argument.

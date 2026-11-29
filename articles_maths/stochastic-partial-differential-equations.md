@@ -47,23 +47,23 @@ the series converging almost surely in $H$; it is a Gaussian process with mean z
 
 **Definition.** Let $U$ and $H$ be separable Hilbert spaces. A bounded operator $T : U\to H$ is **Hilbert–Schmidt** if $\langle T\rangle_* = \sum_k\|Te_k\|^2<\infty$ for an orthonormal basis $(e_k)$ of $U$; the sum is independent of the basis, and the space of such operators, with the inner product $\langle S,T\rangle_{\mathrm{HS}}=\sum_k\langle Se_k,Te_k\rangle$, is a Hilbert space $L_2(U,H)$.
 
-**Definition.** Let $\Sigma$ be trace class on $U$ with $\Sigma^{1/2}$ its positive square root and let $\Phi$ be a progressively measurable $L_2(\Sigma^{1/2}U,H)$-valued process with $\mathbb{E}\int_0^T\|\Phi_s\|_{\mathrm{HS}(\Sigma^{1/2}U,H)}^2ds<\infty$. The **stochastic integral** $\int_0^T\Phi_s\,dW^\Sigma_s$ is defined by approximation from elementary integrands, with the isometry
+**Definition.** Let $\Sigma$ be trace class on $U$ with $\Sigma^{1/2}$ its positive square root and let $\digamma_{\mathrm{igr}}$ be a progressively measurable $L_2(\Sigma^{1/2}U,H)$-valued process with $\mathbb{E}\int_0^T\|\digamma_{\mathrm{igr},s}\|_{\mathrm{HS}(\Sigma^{1/2}U,H)}^2ds<\infty$. The **stochastic integral** $\int_0^T\digamma_{\mathrm{igr},s}\,dW^\Sigma_s$ is defined by approximation from elementary integrands, with the isometry
 
 $$
-\mathbb{E}\left\|\int_0^T\Phi_s\,dW^\Sigma_s\right\|_H^2 = \mathbb{E}\int_0^T\bigl\|\Phi_s\Sigma^{1/2}\bigr\|_{\mathrm{HS}(U,H)}^2ds ,
+\mathbb{E}\left\|\int_0^T\digamma_{\mathrm{igr},s}\,dW^\Sigma_s\right\|_H^2 = \mathbb{E}\int_0^T\bigl\|\digamma_{\mathrm{igr},s}\Sigma^{1/2}\bigr\|_{\mathrm{HS}(U,H)}^2ds ,
 $$
 
-and it is a continuous $H$-valued martingale with $\mathbb{E}\int_0^T\Phi_s\,dW^\Sigma_s=0$.
+and it is a continuous $H$-valued martingale with $\mathbb{E}\int_0^T\digamma_{\mathrm{igr},s}\,dW^\Sigma_s=0$.
 
-*Proof.* The construction follows the finite-dimensional one: for $\Phi=\sum_i\Phi_i\mathbf{1}_{(t_i,t_{i+1}]}$ with $\Phi_i$ taking finitely many values in $L_2(\Sigma^{1/2}U,H)$ the sum $\sum_i\Phi_i(W^\Sigma_{t_{i+1}}-W^\Sigma_{t_i})$ is well defined, and the isometry is verified from the covariance of the increments; the extension to the general class is by the isometry and the completeness of $L^2(\Omega;H)$.
+*Proof.* The construction follows the finite-dimensional one: for $\digamma_{\mathrm{igr}}=\sum_i\digamma_{\mathrm{igr},i}\mathbf{1}_{(t_i,t_{i+1}]}$ with $\digamma_{\mathrm{igr},i}$ taking finitely many values in $L_2(\Sigma^{1/2}U,H)$ the sum $\sum_i\digamma_{\mathrm{igr},i}(W^\Sigma_{t_{i+1}}-W^\Sigma_{t_i})$ is well defined, and the isometry is verified from the covariance of the increments; the extension to the general class is by the isometry and the completeness of $L^2(\Omega;H)$.
 
-**Proposition (the cylindrical case).** Let $\Sigma=I$ and let $(e_k)$ be an orthonormal basis. For an $L_2(H,H)$-valued integrand $\Phi$, the integral against the cylindrical process is defined by
+**Proposition (the cylindrical case).** Let $\Sigma=I$ and let $(e_k)$ be an orthonormal basis. For an $L_2(H,H)$-valued integrand $\digamma_{\mathrm{igr}}$, the integral against the cylindrical process is defined by
 
 $$
-\int_0^T\Phi_s\,dW_s = \sum_{k\ge1}\int_0^T\Phi_se_k\,d\beta_k(s),
+\int_0^T\digamma_{\mathrm{igr},s}\,dW_s = \sum_{k\ge1}\int_0^T\digamma_{\mathrm{igr},s}e_k\,d\beta_k(s),
 $$
 
-the series converging in $L^2(\Omega;H)$ exactly when $\mathbb{E}\int_0^T\langle \Phi_s\rangle_*ds<\infty$; the isometry $\mathbb{E}\|\int\Phi\,dW\|^2=\mathbb{E}\int\langle \Phi\rangle_*ds$ holds.
+the series converging in $L^2(\Omega;H)$ exactly when $\mathbb{E}\int_0^T\langle \digamma_{\mathrm{igr},s}\rangle_*ds<\infty$; the isometry $\mathbb{E}\|\int\digamma_{\mathrm{igr}}\,dW\|^2=\mathbb{E}\int\langle \digamma_{\mathrm{igr}}\rangle_*ds$ holds.
 
 ## Stochastic Evolution Equations
 
@@ -81,21 +81,21 @@ $$
 
 A **strong solution** is an $H$-valued process with $X_t\in D(A)$ for almost every $t$ and the integral equation satisfied in the Itô sense, and a **weak solution** is a solution of the associated martingale problem, tested against smooth functions.
 
-**Theorem (the stochastic convolution).** Let $\Phi$ be progressively measurable with $\sup_{t\le T}\mathbb{E}\|\Phi_t\|_{\mathrm{HS}(\Sigma^{1/2}U,H)}^2<\infty$. Then the process
+**Theorem (the stochastic convolution).** Let $\digamma_{\mathrm{igr}}$ be progressively measurable with $\sup_{t\le T}\mathbb{E}\|\digamma_{\mathrm{igr},t}\|_{\mathrm{HS}(\Sigma^{1/2}U,H)}^2<\infty$. Then the process
 
 $$
-\boxed{\;W_A(t) = \int_0^tS(t-s)\Phi_s\,dW^\Sigma_s , \qquad t\in[0,T]\;},
+\boxed{\;W_A(t) = \int_0^tS(t-s)\digamma_{\mathrm{igr},s}\,dW^\Sigma_s , \qquad t\in[0,T]\;},
 $$
 
-is well defined, has continuous paths in $H$, and in the case of a deterministic $\Phi$ is Gaussian of mean zero with covariance operator
+is well defined, has continuous paths in $H$, and in the case of a deterministic $\digamma_{\mathrm{igr}}$ is Gaussian of mean zero with covariance operator
 
 $$
-\Sigma_t = \int_0^tS(t-s)\Phi_s\Sigma\Phi_s^*S(t-s)^*\,ds ;
+\Sigma_t = \int_0^tS(t-s)\digamma_{\mathrm{igr},s}\Sigma\digamma_{\mathrm{igr},s}^*S(t-s)^*\,ds ;
 $$
 
 it satisfies $\sup_{t\le T}\mathbb{E}\|W_A(t)\|_H^2 = \sup_{t\le T}\operatorname{tr}\Sigma_t<\infty$.
 
-*Proof.* For a fixed $t$, the isometry gives $\mathbb{E}\|W_A(t)\|^2=\int_0^t\langle S(t-s)\Phi_s\Sigma^{1/2}\rangle_*ds=\operatorname{tr}\Sigma_t$, which is finite by the hypothesis and the boundedness of the semigroup on compact time intervals. The continuity of the paths is Kolmogorov's continuity criterion applied to the increments, using the Gaussian moments of the stochastic integral; the covariance is computed from the isometry and the polarisation identity.
+*Proof.* For a fixed $t$, the isometry gives $\mathbb{E}\|W_A(t)\|^2=\int_0^t\langle S(t-s)\digamma_{\mathrm{igr},s}\Sigma^{1/2}\rangle_*ds=\operatorname{tr}\Sigma_t$, which is finite by the hypothesis and the boundedness of the semigroup on compact time intervals. The continuity of the paths is Kolmogorov's continuity criterion applied to the increments, using the Gaussian moments of the stochastic integral; the covariance is computed from the isometry and the polarisation identity.
 
 **Theorem (existence and uniqueness for Lipschitz coefficients).** Let $F$ and $B$ satisfy a Lipschitz condition in the state variable, $\|F(x)-F(y)\|+\langle B(x)-B(y)\rangle_*^{1/2}\le C\|x-y\|$, and suppose $X_0\in L^2(\Omega;H)$ and $\sup_{t\le T}\|S(t)\|<\infty$. Then the stochastic evolution equation has a unique mild solution on $[0,T]$ with $\sup_{t\le T}\mathbb{E}\|X_t\|^2<\infty$.
 
@@ -201,7 +201,7 @@ a linear stochastic partial differential equation whose solution is a measure-va
 
 ## Summary
 
-A stochastic partial differential equation is an evolution equation $dX_t=(AX_t+F(X_t))dt+B(X_t)dW^\Sigma_t$ in a Hilbert space, driven by a cylindrical or $\Sigma$-Wiener process, with $A$ the generator of a strongly continuous semigroup and the noise coefficient Hilbert–Schmidt relative to the covariance $\Sigma$. The stochastic integral against the $\Sigma$-Wiener process is defined by the isometry $\mathbb{E}\|\int\Phi\,dW^\Sigma\|^2=\mathbb{E}\int\langle \Phi \Sigma^{1/2}\rangle_*ds$, and the solution is the mild solution expressed through the stochastic convolution $W_A(t)=\int_0^tS(t-s)\Phi_s\,dW^\Sigma_s$, which is Gaussian with covariance $\int_0^tS(t-s)\Phi_s\Sigma\Phi_s^*S(t-s)^*ds$ and has continuous paths. Lipschitz coefficients give existence and uniqueness of the mild solution by Picard iteration; the infinite-dimensional Itô formula carries the trace correction $\frac12\operatorname{Tr}(B\Sigma B^*\partial^2f)$ and defines the Kolmogorov operator, whose transition semigroup has the expectations as its solutions and whose $L^2$ theory is the infinite-dimensional backward equation; the Wong–Zakai theorem identifies the Stratonovich formulation of the limit of smooth approximations. The stochastic heat equation is the prototype, the Hilbert–Schmidt condition holds for cylindrical noise in one dimension — where the trace converges with large-time value $1/12$ for the Dirichlet interval — and fails logarithmically in two dimensions; the linear equation has the Gaussian invariant measure $\mathcal{N}(0,\Sigma_\infty)$ with $\Sigma_\infty$ solving the Lyapunov equation. The stochastic Burgers, Navier–Stokes and Zakai equations illustrate the range of the theory, and the singular equations of the regularity-structures theory show the limit of the classical methods and the place of renormalisation.
+A stochastic partial differential equation is an evolution equation $dX_t=(AX_t+F(X_t))dt+B(X_t)dW^\Sigma_t$ in a Hilbert space, driven by a cylindrical or $\Sigma$-Wiener process, with $A$ the generator of a strongly continuous semigroup and the noise coefficient Hilbert–Schmidt relative to the covariance $\Sigma$. The stochastic integral against the $\Sigma$-Wiener process is defined by the isometry $\mathbb{E}\|\int\digamma_{\mathrm{igr}}\,dW^\Sigma\|^2=\mathbb{E}\int\langle \digamma_{\mathrm{igr}} \Sigma^{1/2}\rangle_*ds$, and the solution is the mild solution expressed through the stochastic convolution $W_A(t)=\int_0^tS(t-s)\digamma_{\mathrm{igr},s}\,dW^\Sigma_s$, which is Gaussian with covariance $\int_0^tS(t-s)\digamma_{\mathrm{igr},s}\Sigma\digamma_{\mathrm{igr},s}^*S(t-s)^*ds$ and has continuous paths. Lipschitz coefficients give existence and uniqueness of the mild solution by Picard iteration; the infinite-dimensional Itô formula carries the trace correction $\frac12\operatorname{Tr}(B\Sigma B^*\partial^2f)$ and defines the Kolmogorov operator, whose transition semigroup has the expectations as its solutions and whose $L^2$ theory is the infinite-dimensional backward equation; the Wong–Zakai theorem identifies the Stratonovich formulation of the limit of smooth approximations. The stochastic heat equation is the prototype, the Hilbert–Schmidt condition holds for cylindrical noise in one dimension — where the trace converges with large-time value $1/12$ for the Dirichlet interval — and fails logarithmically in two dimensions; the linear equation has the Gaussian invariant measure $\mathcal{N}(0,\Sigma_\infty)$ with $\Sigma_\infty$ solving the Lyapunov equation. The stochastic Burgers, Navier–Stokes and Zakai equations illustrate the range of the theory, and the singular equations of the regularity-structures theory show the limit of the classical methods and the place of renormalisation.
 
 ## Summary of Notation
 
@@ -215,7 +215,7 @@ A stochastic partial differential equation is an evolution equation $dX_t=(AX_t+
 | $S(t)$, $A$ | Semigroup and its generator |
 | $F$, $B$ | Drift nonlinearity and noise coefficient |
 | $dX=(AX+F)dt+B\,dW^\Sigma$ | Stochastic evolution equation |
-| $W_A(t)$ | Stochastic convolution $\int_0^tS(t-s)\Phi_s\,dW^\Sigma_s$ |
+| $W_A(t)$ | Stochastic convolution $\int_0^tS(t-s)\digamma_{\mathrm{igr},s}\,dW^\Sigma_s$ |
 | $\Sigma_t$, $\Sigma_\infty$ | Convolution covariance; invariant covariance |
 | $\mathcal{L}$ | Kolmogorov operator with the trace correction |
 | $\zeta$ | Space-time white noise |

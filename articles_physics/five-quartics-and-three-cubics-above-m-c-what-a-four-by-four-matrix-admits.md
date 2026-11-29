@@ -59,14 +59,14 @@ $$
 
 ## What a Doublet Admits and This Does Not
 
-**A doublet's potential has two monomials at degree four or below: $\phi^{\dagger}\phi$ and $(\phi^{\dagger}\phi)^{2}$.**
+**A doublet's potential has two monomials at degree four or below: $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ and $(\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}})^{2}$.**
 
 | object | degree $2$ | degree $4$ | total to degree $4$ |
 |---|---|---|---|
 | doublet | $1$ | $1$ | $2$ |
 | $4\times4$ Hermitian | $2$ | $5$ | $7$ (+$1$+$3$ at degrees $1$ and $3$) |
 
-**The difference is the number of independent traces.** A doublet's invariant is one real number $\phi^{\dagger}\phi$; **a matrix's invariants are traces of powers, and there are as many as there are partitions.**
+**The difference is the number of independent traces.** A doublet's invariant is one real number $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$; **a matrix's invariants are traces of powers, and there are as many as there are partitions.**
 
 **This is why eleven of the nineteen candidates are scalar monomials.** The scalar is not a bigger version of a doublet; **it is a different kind of object with a richer invariant ring**, and the census's size follows from that and not from adding fields.
 

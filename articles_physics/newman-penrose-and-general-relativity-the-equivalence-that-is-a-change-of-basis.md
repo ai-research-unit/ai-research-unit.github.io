@@ -16,7 +16,7 @@ In tensor general relativity the local geometry of a spacetime is carried by the
 
 **The Weyl tensor becomes five complex Weyl scalars.** $\tilde{Ξ}_{0},\dots,\tilde{Ξ}_{4}$ are the contractions of the Weyl tensor with the tetrad legs, one scalar per distinct pattern of legs. They carry the same content as the ten real components of the Weyl tensor.
 
-**The Ricci tensor becomes four real and three complex scalars.** $\Phi_{00},\Phi_{11},\Phi_{22}$ and the curvature scalar $\Lambda$ are real; $\Phi_{01},\Phi_{02},\Phi_{12}$ are complex and their conjugates supply the remaining entries. Ten real numbers in total, the dimension of the Ricci tensor.
+**The Ricci tensor becomes four real and three complex scalars.** $\digamma_{\mathrm{npo},00},\digamma_{\mathrm{npo},11},\digamma_{\mathrm{npo},22}$ and the curvature scalar $\Lambda$ are real; $\digamma_{\mathrm{npo},01},\digamma_{\mathrm{npo},02},\digamma_{\mathrm{npo},12}$ are complex and their conjugates supply the remaining entries. Ten real numbers in total, the dimension of the Ricci tensor.
 
 That is the whole of the formalism's apparatus. Nothing is added to general relativity, and nothing is taken away.
 
@@ -28,7 +28,7 @@ The equivalences of the previous section are bijections, and the counting makes 
 
 **The connection bijection, twenty-four real to twelve complex.** A metric-compatible connection in a frame has coefficients $\Gamma_{abc}=(\nabla_a e_b)\cdot e_c$ antisymmetric in the last two indices, so six real numbers per tetrad direction and $4\times6=24$ in all, which is twelve complex. The same count comes from the values: the connection is valued in the six-real-dimensional Lorentz algebra, and a 1-form on four dimensions has four components, so $6\times4=24$. Twenty-four real either way, twelve complex either way.
 
-**The Ricci bijection, ten real to four real and three complex.** The Ricci tensor is symmetric, hence ten components. In the null basis these are $\Phi_{00},\Phi_{11},\Phi_{22},\Lambda$ real and $\Phi_{01},\Phi_{02},\Phi_{12}$ complex, which is $4+2\cdot3=10$.
+**The Ricci bijection, ten real to four real and three complex.** The Ricci tensor is symmetric, hence ten components. In the null basis these are $\digamma_{\mathrm{npo},00},\digamma_{\mathrm{npo},11},\digamma_{\mathrm{npo},22},\Lambda$ real and $\digamma_{\mathrm{npo},01},\digamma_{\mathrm{npo},02},\digamma_{\mathrm{npo},12}$ complex, which is $4+2\cdot3=10$.
 
 The three counts exhaust the twenty independent components of the Riemann tensor: $10$ Weyl, $9$ trace-free Ricci, $1$ scalar. The bookkeeping closes, which is what a change of basis means.
 

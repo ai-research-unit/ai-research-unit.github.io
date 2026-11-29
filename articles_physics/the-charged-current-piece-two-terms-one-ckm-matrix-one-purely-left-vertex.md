@@ -32,7 +32,7 @@ $$
 
 **The coupling, and where each factor comes from.** The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
 
-**The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar\psi_L\gamma_{\mu}\psi_L$ and that its conjugate is $\bar\psi_R\gamma_{\mu}\psi_R$. A vector current would be the sum of the two; the weak current is one of them.
+**The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar{\tilde\Xi}_L\gamma_{\mu}\tilde\Xi_L$ and that its conjugate is $\bar{\tilde\Xi}_R\gamma_{\mu}\tilde\Xi_R$. A vector current would be the sum of the two; the weak current is one of them.
 
 **The conjugate is inside the piece.** The $+\mathrm{h.c.}$ doubles the field content and not the piece count. Writing the two terms separately would give four rows, and the census of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts a term with its conjugate as one.
 
@@ -56,7 +56,7 @@ $$
 
 1. The count. Two rows, the twenty-seventh and twenty-eighth of the forty-seven.
 2. The coupling. $g/(2\sqrt2)$ per chirality in the projector form, which is $g/\sqrt2$ on the left-handed fields because $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$.
-3. The dimension. $\bar\psi\gamma_\mu\psi W_\mu$ has dimension four.
+3. The dimension. $\bar{\tilde\Xi}\gamma_\mu\tilde\Xi W_\mu$ has dimension four.
 4. The chirality. Left-handed fields only, and the conjugate couples right-handed ones.
 5. The mixing. $V_{\mathrm{CKM}}$ in the quark piece and the identity in the lepton piece.
 6. The parameters. Four in the quark piece, none in the lepton piece.

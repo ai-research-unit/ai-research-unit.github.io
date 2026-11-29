@@ -36,15 +36,15 @@ The Legendre transform $\pi_a=\partial\mathcal L/\partial\dot\xi_a$ is invertibl
 
 ## The Consistency Condition
 
-**A constraint must hold at every time, and that is a new equation.** If $\phi_a\approx0$ holds on the constraint surface, then its time derivative must vanish there too:
+**A constraint must hold at every time, and that is a new equation.** If $\digamma_{\mathrm{cns},a}\approx0$ holds on the constraint surface, then its time derivative must vanish there too:
 
 $$
-\dot\phi_a=\{\phi_a,H_T\}+\frac{\partial\phi_a}{\partial r'_t}\approx0 ,
+\dot\digamma_{\mathrm{cns},a}=\{\digamma_{\mathrm{cns},a},H_T\}+\frac{\partial\digamma_{\mathrm{cns},a}}{\partial r'_t}\approx0 ,
 $$
 
 with $H_T$ the total Hamiltonian — the canonical Hamiltonian plus a combination of the primary constraints with arbitrary multipliers. **This is the consistency condition**, and it has three outcomes:
 
-1. it is satisfied identically, and $\phi_a$ is a constraint and nothing more;
+1. it is satisfied identically, and $\digamma_{\mathrm{cns},a}$ is a constraint and nothing more;
 2. it determines one of the arbitrary multipliers, and the constraint is *second class* in embryo;
 3. it produces a new function of the fields, which must vanish, and that function is a **secondary constraint**.
 
@@ -68,10 +68,10 @@ the massive version, in which the constraint *determines* $A^0$ instead of restr
 
 ## First Class and Second Class
 
-**One bracket decides.** A constraint $\phi_a$ is **first class** when its bracket with every constraint vanishes on the constraint surface,
+**One bracket decides.** A constraint $\digamma_{\mathrm{cns},a}$ is **first class** when its bracket with every constraint vanishes on the constraint surface,
 
 $$
-\{\phi_a,\phi_b\}\approx0\quad\text{for all }b ,
+\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}\approx0\quad\text{for all }b ,
 $$
 
 and **second class** otherwise. **The definition is a statement about the constraint set and not about the constraint alone**: a function that is first class against one set may be second class against a larger one, which is why the split is performed after the list has closed.
@@ -86,10 +86,10 @@ and **second class** otherwise. **The definition is a statement about the constr
 
 ## The Dirac Bracket
 
-**The problem the second-class set creates.** If $\phi_a$ are second class, the matrix $C_{ab}:=\{\phi_a,\phi_b\}$ is invertible on the constraint surface, and the ordinary Poisson bracket is inconsistent with the constraints: $\{\phi_a,\text{anything}\}$ need not vanish, so a bracket computed on the constraint surface differs from the bracket computed off it and then restricted. **The Dirac bracket is the repair**:
+**The problem the second-class set creates.** If $\digamma_{\mathrm{cns},a}$ are second class, the matrix $C_{ab}:=\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}$ is invertible on the constraint surface, and the ordinary Poisson bracket is inconsistent with the constraints: $\{\digamma_{\mathrm{cns},a},\text{anything}\}$ need not vanish, so a bracket computed on the constraint surface differs from the bracket computed off it and then restricted. **The Dirac bracket is the repair**:
 
 $$
-\{A,B\}_{\mathrm D}:=\{A,B\}-\sum_{a,b}\{A,\phi_a\}\,(C^{-1})_{ab}\,\{\phi_b,B\},
+\{A,B\}_{\mathrm D}:=\{A,B\}-\sum_{a,b}\{A,\digamma_{\mathrm{cns},a}\}\,(C^{-1})_{ab}\,\{\digamma_{\mathrm{cns},b},B\},
 \qquad \sum_b C_{ab}(C^{-1})_{bc}=\delta_{ac} ,
 $$
 
@@ -163,10 +163,10 @@ It gives no transport equation, no gauge choice, no global statement and no quan
 | --- | --- |
 | $\xi_a$, $\pi_a$ | The configuration variables and their conjugate momenta, one pair per component |
 | $W_{ab}=\partial^2\mathcal L/\partial\dot\xi_a\partial\dot\xi_b$ | The Hessian of the density in the velocities; its singularity is the source of primary constraints |
-| $\phi_a\approx0$ | A constraint; $\approx$ is weak equality, on the constraint surface |
+| $\digamma_{\mathrm{cns},a}\approx0$ | A constraint; $\approx$ is weak equality, on the constraint surface |
 | $H_T$ | The total Hamiltonian, the canonical one plus primary constraints with multipliers |
 | $\{\cdot,\cdot\}$ | The Poisson bracket, and $\{\cdot,\cdot\}_{\mathrm D}$ the Dirac bracket |
-| $C_{ab}=\{\phi_a,\phi_b\}$ | The second-class matrix, invertible on the constraint surface |
+| $C_{ab}=\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}$ | The second-class matrix, invertible on the constraint surface |
 | $f$, $s$ | The numbers of first-class and second-class constraints per point |
 | $N_{\mathrm{phase}}$ | Phase-space components per point; $N_{\mathrm{dof}}=\tfrac12(N_{\mathrm{phase}}-2f-s)$ |
 | $\pi_\approx0$ | The Maxwell primary constraint; the secondary is $\mathrm{div}\,\vec\pi\approx0$ |

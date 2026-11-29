@@ -25,10 +25,10 @@ $$
 &+\tfrac12\,\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4\\
 &+\tfrac12M_W^2W_{+}_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
 &+\frac{2M_W^2}{v}h\,W_{+}_\mu W^{-\mu}+\frac{M_Z^2}{v}h\,\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}+\frac{M_W^2}{v^2}h^2W_{+}_\mu W^{-\mu}+\frac{M_Z^2}{2v^2}h^2\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}\\
-&+\sum_f\bar\psi_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f-\sum_fm_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f\\
-&-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq-e\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\psi\\
+&+\sum_f\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f-\sum_fm_f\bar{\tilde\Xi}_f\tilde\Xi_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f\\
+&-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi\\
 &-\frac{g}{\sqrt2}\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L-\frac{g}{\sqrt2}\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L+\mathrm{h.c.}\\
-&-\frac{g}{\cos\theta_W}\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\psi .
+&-\frac{g}{\cos\theta_W}\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde\Xi .
 \end{aligned}
 $$
 

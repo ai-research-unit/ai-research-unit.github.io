@@ -40,11 +40,11 @@ The tilde sits in the subscript because it belongs to the element, not to the op
 
 The gradient decides the case cleanly: $\tilde\nabla_\Phi$ is not pure, because its $e_t$ term carries $-i\,\partial/\partial r'_t$, while $\vec\nabla_\Phi$ is pure. The case follows the layer: a pure operator of the quaternion layer stays lower case, $\vec p$, and one of the biquaternion layer takes the upper case, $\vec P$; where the letter already names another object of the layer, a subscript fixes the operator.
 
-**The mark of a part, and the side carried by position.** The only arrow on a glyph is the short one, and it marks the **pure part**: $\vec e_x$, $\vec p$. The long arrow that sits over an operator is a different mark and not a second arrow of the same kind: it is the mark of the transposed reading, fixed in §*The Transposition of the Gradient*. The side of an action is not marked at all. It is carried by position, $b\psi$ against $\psi b$, the actor written on the side from which it acts, and position is unambiguous because the operand is itself a glyph.
+**The mark of a part, and the side carried by position.** The only arrow on a glyph is the short one, and it marks the **pure part**: $\vec e_x$, $\vec p$. The long arrow that sits over an operator is a different mark and not a second arrow of the same kind: it is the mark of the transposed reading, fixed in §*The Transposition of the Gradient*. The side of an action is not marked at all. It is carried by position, $b\tilde\Xi$ against $\tilde\Xi b$, the actor written on the side from which it acts, and position is unambiguous because the operand is itself a glyph.
 
 **What names a side where position is not enough.** Three signs, each of which the corpus needs for a purpose of its own.
 
-- $\natural$ marks the conjugation of an element, $a^{\natural}=(a_0,-a_1,-a_2,-a_3)$, and it is what carries a change of side, because it is an anti-automorphism: $(ab)^{\natural}=b^{\natural}a^{\natural}$, hence $(\psi D)^{\natural}=D^{\natural}\psi^{\natural}$, and a right action on $\psi$ is a left action on $\psi^{\natural}$. The theorem is below, §*The Two Sides and the Renaming Theorem*.
+- $\natural$ marks the conjugation of an element, $a^{\natural}=(a_0,-a_1,-a_2,-a_3)$, and it is what carries a change of side, because it is an anti-automorphism: $(ab)^{\natural}=b^{\natural}a^{\natural}$, hence $(\tilde\Xi D)^{\natural}=D^{\natural}\tilde\Xi^{\natural}$, and a right action on $\tilde\Xi$ is a left action on $\tilde\Xi^{\natural}$. The theorem is below, §*The Two Sides and the Renaming Theorem*.
 - $L_a$ and $R_a$ name a side outright when a statement is about operators rather than about fields, and the basis operator $L_{a}R_{b}$ prints both sides at once. The label of the side of a basis operator is the **operator chirality** — the left slot, the right slot, or both — fixed in *Operator Family Conventions*, §*The Slot Label, Which Is the Chirality*.
 - The superscript $R$ marks the one case that position alone leaves genuinely ambiguous: a derivative that differentiates the factor written to its left, $F\vec\nabla_\Phi^{R}=-i\,(\partial F/\partial r'_t)\,e_t+\sum_{k\in\{x,y,z\}}(\partial F/\partial r_k)\,\vec e_k$. It is used only inside a product of two distinct factors, which is where the theorem below does not reach.
 
@@ -56,23 +56,23 @@ The gradient decides the case cleanly: $\tilde\nabla_\Phi$ is not pure, because 
 
 ## The Two Sides and the Renaming Theorem
 
-**The statement.** With $L_D\psi:=D\psi$ and $R_D\psi:=\psi D$ on a field $\psi\in\mathbb{B}$,
+**The statement.** With $L_D\tilde\Xi:=D\tilde\Xi$ and $R_D\tilde\Xi:=\tilde\Xi D$ on a field $\tilde\Xi\in\mathbb{B}$,
 $$
 R_D=\natural\circ L_{D^{\natural}}\circ\natural,
 \qquad
 L_D=\natural\circ R_{D^{\natural}}\circ\natural,
 \qquad
-(\psi D)^{\natural}=D^{\natural}\,\psi^{\natural}.
+(\tilde\Xi D)^{\natural}=D^{\natural}\,\tilde\Xi^{\natural}.
 $$
 Three properties of $\natural$ carry it — involutive, $\mathbb{C}$-linear and an anti-automorphism — and the third does the work: the order of a product reverses.
 
-**A right action on $\psi$ is a left action on $\psi^{\natural}$.** The side is not a property of the equation. It is a property of the field the equation is written on.
+**A right action on $\tilde\Xi$ is a left action on $\tilde\Xi^{\natural}$.** The side is not a property of the equation. It is a property of the field the equation is written on.
 
 **What it does not say.** Not that the two operators are equal: on $D=-5e_t+3i\vec e_x$ the arrays $R_D$ and $L_{D^{\natural}}$ differ, and neither may be substituted for the other at sight. What is equal is the pair of solution sets after renaming.
 
-**Where it does not reach.** Three cases, and each is stated where it is used. With more than one field the anti-automorphism reverses the whole order, $(\psi D\chi)^{\natural}=\chi^{\natural}D^{\natural}\psi^{\natural}$, so the two fields exchange places and renaming alone does not move the side; the bilinear identities of the integration articles stand in this case, and it is why they carry the superscript $R$ on the derivative. On a column $\psi\in\mathbb{C}^{4}$ there is no quaternion conjugation, only the antilinear Dirac adjoint, and on a space of functions of two variables, as in a star product, $\natural$ is not the involution in play: the theorem is a theorem about fields valued in $\mathbb{B}$. And in a two-sided action $a\psi b$, the mirror coupling, or the exchange of the two slots of a basis operator, conjugating the field destroys what is being displayed; there both factors stay in place and the side is named by position, or by $L_a$ and $R_a$.
+**Where it does not reach.** Three cases, and each is stated where it is used. With more than one field the anti-automorphism reverses the whole order, $(\tilde\Xi D\tilde\chi)^{\natural}=\tilde\chi^{\natural}D^{\natural}\tilde\Xi^{\natural}$, so the two fields exchange places and renaming alone does not move the side; the bilinear identities of the integration articles stand in this case, and it is why they carry the superscript $R$ on the derivative. On a column $\tilde\Xi\in\mathbb{C}^{4}$ there is no quaternion conjugation, only the antilinear Dirac adjoint, and on a space of functions of two variables, as in a star product, $\natural$ is not the involution in play: the theorem is a theorem about fields valued in $\mathbb{B}$. And in a two-sided action $a\tilde\Xi b$, the mirror coupling, or the exchange of the two slots of a basis operator, conjugating the field destroys what is being displayed; there both factors stay in place and the side is named by position, or by $L_a$ and $R_a$.
 
-**The consequence for the corpus.** Every equation that acts on a single biquaternion field is written on the left. The ones that would read as acting on the right are the same equations on the conjugate field, and the chiral pair is the instance: with $\Phi=\tilde\Psi^{\natural}$, the pair $\tilde\nabla_\Phi\tilde\Psi_R=m\tilde\Psi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Psi_L=m\tilde\Psi_R$ is complete as written, both equations acting from the left, and $\natural$ is what separates them. No glyph names a side: the side is position, the conjugation is $\natural$, and the exchange is $N$.
+**The consequence for the corpus.** Every equation that acts on a single biquaternion field is written on the left. The ones that would read as acting on the right are the same equations on the conjugate field, and the chiral pair is the instance: with $\tilde\Xi^{\natural}$ the conjugate field, the pair $\tilde\nabla_\Phi\tilde\Xi_R=m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=m\tilde\Xi_R$ is complete as written, both equations acting from the left, and $\natural$ is what separates them. No glyph names a side: the side is position, the conjugation is $\natural$, and the exchange is $N$.
 
 ## Conventions for Derivation
 
@@ -150,7 +150,7 @@ Never a sign or a factor. The operators $-\Box_\Phi$ and $i\tilde\nabla_\Phi$ ar
 
 Never a subspace or a carrier. On a subspace the gradient is $\tilde\nabla_\Phi$ in the coordinates of that subspace, the coordinates being named in the display and not in the glyph; on $\mathbb{B}_{iH}$ it is $-i$ times the gradient of $\mathbb{B}_{H}$, which is a statement about a coefficient and not a new operator.
 
-Never a coordinate, a chart, a representation, or the variable the operator differentiates. The d'Alembertian is $\Box_\Phi$ and not $\Box_{\Phi,x}$, the covariant gradient is $\tilde\nabla_{\mathrm{gco},\Phi}$ for every field because the representation is a property of the field and is written on it, $\tilde\Xi_\psi$, and a Green's function says in words which of its arguments the operator acts on, $\Box_\Phi G(\tilde R_\Phi,\tilde R_{\Phi,2})$, rather than writing the argument in the slot, $\Box_{\tilde R_\Phi}$.
+Never a coordinate, a chart, a representation, or the variable the operator differentiates. The d'Alembertian is $\Box_\Phi$ and not $\Box_{\Phi,x}$, the covariant gradient is $\tilde\nabla_{\mathrm{gco},\Phi}$ for every field because the representation is a property of the field and is written on it, $\tilde\Xi_\Psi$, and a Green's function says in words which of its arguments the operator acts on, $\Box_\Phi G(\tilde R_\Phi,\tilde R_{\Phi,2})$, rather than writing the argument in the slot, $\Box_{\tilde R_\Phi}$.
 
 **A pair of mutual operators is two glyphs, never one glyph with a plus-or-minus.** A pair is written out, one operator at a time, and a formula that holds for both members is written twice: the source's bigradients are $\vec\nabla_{+} = i\tilde\nabla_\Phi$ and $\vec\nabla_{-} = i(\tilde\nabla_\Phi)^{\natural}$, and her wave operator is $\Box_A = \partial^2/\partial\tau^2-\Delta_\Phi$, in her letters and never wearing a $\Phi$ of its own. The rule governs the parameter shifts in the same way: $\tilde\nabla_\Phi+\kappa$ and $\tilde\nabla_\Phi-\kappa$ are two operators and both are written, and $\kappa$ itself is never a subscript.
 
@@ -245,19 +245,19 @@ The Krein norm of the gradient coincides with the plain norm. It is the indefini
 
 **The pair operator is not allowed.** The two chiral equations are two equations, and the series writes two equations. No letter gathers them into one object on $\mathbb{B}\oplus\mathbb{B}$: no $\mathbb{D}$, no two-by-two array and no subscripted glyph. The gathered letter hides the four statements that carry the algebra. Its adjoint is a single sign, so it cannot hold a derivative term that is anti-Hermitian and a mass term that is Hermitian, and $\mathbb{D}^{\dagger}=-\mathbb{D}$ covers the massless operator only. Its metric is chosen silently, diagonal on the two slots and never written. Its inertia is invisible, because the square reports one scalar for the two members. And its carrier is ambiguous, eight complex dimensions or four, with no mark to say which. The two equations state all four, one after the other.
 
-**The two equations.** For two elements $\Psi_R$ and $\Psi_L$ of the algebra and a real central parameter $m$, the pair is
+**The two equations.** For two elements $\tilde\Xi_{\mathrm{sp},R}$ and $\tilde\Xi_{\mathrm{sp},L}$ of the algebra and a real central parameter $m$, the pair is
 
 $$
-\tilde\nabla_\Phi\Psi_R=m\,\Psi_L,
+\tilde\nabla_\Phi\tilde\Xi_{\mathrm{sp},R}=m\,\tilde\Xi_{\mathrm{sp},L},
 \qquad
-(\tilde\nabla_\Phi)^{\natural}\Psi_L=m\,\Psi_R,
+(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{\mathrm{sp},L}=m\,\tilde\Xi_{\mathrm{sp},R},
 $$
 
 and the massless case is the same two lines at $m=0$. Every coordinate form written elsewhere in the corpus is a **coordinate form** of these two lines and not a second system.
 
 **The mass is the coupling.** Each line multiplies one chiral part and returns a multiple of the other. $m$ is real and central, it commutes with both gradients, and it is the only term of either line that names the other part.
 
-**The composition, and the reason for two lines.** $\tilde\nabla_\Phi^{2}$ is not $\Box_\Phi$: $e_t$ commutes with the three spatial units, so the mixed derivatives survive. Only the composition with the conjugate is scalar, $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$, so one gradient on one field cannot equal a second-order operator, and the mass is what needs the second field. Composing the two lines gives $(\Box_\Phi-m^{2})\Psi_R=0$ and $(\Box_\Phi-m^{2})\Psi_L=0$.
+**The composition, and the reason for two lines.** $\tilde\nabla_\Phi^{2}$ is not $\Box_\Phi$: $e_t$ commutes with the three spatial units, so the mixed derivatives survive. Only the composition with the conjugate is scalar, $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$, so one gradient on one field cannot equal a second-order operator, and the mass is what needs the second field. Composing the two lines gives $(\Box_\Phi-m^{2})\tilde\Xi_{\mathrm{sp},R}=0$ and $(\Box_\Phi-m^{2})\tilde\Xi_{\mathrm{sp},L}=0$.
 
 **The symbol.** On a mode of wave element $\tilde K=-p_t\,e_t+i\vec p$ the gradient is left multiplication by $\tilde K$, and the symbol of the two lines is $\tilde K\,w_R=m\,w_L$, $\tilde K^{\natural}\,w_L=m\,w_R$, singular exactly where $p_t^{2}-\lvert\vec p\rvert^{2}=m^{2}$.
 
@@ -297,15 +297,15 @@ $$
 
 **What it says.** A right action is the conjugation of a left action: conjugate the field, apply the conjugate gradient from the left, conjugate the result. In the notation of §*The Two Sides and the Renaming Theorem*, $R_{\tilde\nabla_\Phi}=\natural\circ L_{(\tilde\nabla_\Phi)^{\natural}}\circ\natural$, read on a differential operator rather than on a multiplication. The statement needs no equation, no mass, no chirality and no pair of fields. It is an identity between operators, true of any $\tilde Q_1$: a solution, a non-solution, a product, a constant.
 
-**The instance that hides the generality.** The chiral pair is the case usually quoted. From $(\tilde\nabla_\Phi)^{\natural}\Psi_L=m\Psi_R$, transposing with $\tilde Q_1=\Psi_L^{\natural}$ and using $m^{\natural}=m$,
+**The instance that hides the generality.** The chiral pair is the case usually quoted. From $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{\mathrm{sp},L}=m\tilde\Xi_{\mathrm{sp},R}$, transposing with $\tilde Q_1=\tilde\Xi_{\mathrm{sp},L}^{\natural}$ and using $m^{\natural}=m$,
 
 $$
-(\tilde\nabla_\Phi)^{\natural}\Psi_L=m\,\Psi_R
+(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{\mathrm{sp},L}=m\,\tilde\Xi_{\mathrm{sp},R}
 \qquad\Longrightarrow\qquad
-\Psi_L^{\natural}\overleftarrow{\tilde\nabla_\Phi}=m\,\Psi_R^{\natural},
+\tilde\Xi_{\mathrm{sp},L}^{\natural}\overleftarrow{\tilde\nabla_\Phi}=m\,\tilde\Xi_{\mathrm{sp},R}^{\natural},
 $$
 
-one line, with the derivative now written to the right of $\Psi_L^{\natural}$ and the same mass in place. Read alone, the pair suggests that the right action is a property of the Dirac equation. It is not: the two lines hold of $\tilde\nabla_\Phi\Psi_R=m\Psi_L$ as well, of a massless field, and of any equation in which one field stands to the right of a derivative. The equation supplies the right-hand side; the identity does not depend on it.
+one line, with the derivative now written to the right of $\tilde\Xi_{\mathrm{sp},L}^{\natural}$ and the same mass in place. Read alone, the pair suggests that the right action is a property of the Dirac equation. It is not: the two lines hold of $\tilde\nabla_\Phi\tilde\Xi_{\mathrm{sp},R}=m\tilde\Xi_{\mathrm{sp},L}$ as well, of a massless field, and of any equation in which one field stands to the right of a derivative. The equation supplies the right-hand side; the identity does not depend on it.
 
 **Why the superscript $R$ is nevertheless written.** The identity holds for a field, and a product of fields is a field. What it does not do is move the derivative off one factor of a product while the other stays. On $\tilde Q_1\tilde Q_2$ the Leibniz rule gives
 
@@ -341,7 +341,7 @@ An operator acting by multiplication **is** the element it multiplies by, so its
 | $\vec\nabla_{\Phi}$, $\Delta_{\Phi}$, $\Box_{\Phi}$ | The spatial gradient, the spatial Laplacian and the d'Alembertian of the corpus, $\vec\nabla_{\Phi}=\sum_{k\in\{x,y,z\}}\vec e_k\partial_{r_k}$ and $\Box_{\Phi}=\Delta_{\Phi}-\partial^2/\partial {r'_t}^2$ |
 | $\mathrm{fop}$ | The Fock-operator mark, the one exception to the element rule |
 | $^{\natural}$ | The quaternion conjugation, $a^{\natural}=(a_0,-a_1,-a_2,-a_3)$; an anti-automorphism, $(ab)^{\natural}=b^{\natural}a^{\natural}$ |
-| $(\psi D)^{\natural}=D^{\natural}\psi^{\natural}$ | The exchange of the two sides: a right action on $\psi$ is a left action on $\psi^{\natural}$ |
+| $(\tilde\Xi D)^{\natural}=D^{\natural}\tilde\Xi^{\natural}$ | The exchange of the two sides: a right action on $\tilde\Xi$ is a left action on $\tilde\Xi^{\natural}$ |
 | $\vec\nabla_\Phi^{R}$ | The right gradient, $F\vec\nabla_\Phi^{R}=-i\,(\partial F/\partial r'_t)\,e_t+\sum_{k\in\{x,y,z\}}(\partial F/\partial r_k)\,\vec e_k$; used only where a derivative meets two distinct factors |
 | $\overleftarrow{\ }$ | The long arrow over an operator: it acts on the factor written to its left, and the arrow points at that factor; it is not the short arrow of the pure part |
 | $\tilde Q_1\overleftarrow{\tilde\nabla_\Phi}$ | The same gradient transposed, $-i(\partial\tilde Q_1/\partial r'_t)e_t+\sum_{k\in\{x,y,z\}}(\partial\tilde Q_1/\partial r_k)\vec e_k$; the right action, equal to $\bigl((\tilde\nabla_\Phi)^{\natural}\tilde Q_1^{\natural}\bigr)^{\natural}$ |

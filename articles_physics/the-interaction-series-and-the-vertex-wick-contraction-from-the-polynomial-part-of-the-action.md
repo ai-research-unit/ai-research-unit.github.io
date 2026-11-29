@@ -27,7 +27,7 @@ $$
 
 ## One Monomial, One Vertex
 
-**A monomial is local, so its vertex is a point.** Let the interaction contain a monomial $c\prod_{i=1}^{m}\phi(r)$ for a single real field, with $c$ the coefficient exactly as the density writes it, sign and denominator included. The corresponding term in $iS_{\mathrm{int}}[\delta/i\delta J]$ is a product of $m$ derivatives all at the same $r$, and when they act on the Gaussian they produce a factor at $r$ and $m$ lines leaving $r$. The vertex is therefore
+**A monomial is local, so its vertex is a point.** Let the interaction contain a monomial $c\prod_{i=1}^{m}\Xi(r)$ for a single real field, with $c$ the coefficient exactly as the density writes it, sign and denominator included. The corresponding term in $iS_{\mathrm{int}}[\delta/i\delta J]$ is a product of $m$ derivatives all at the same $r$, and when they act on the Gaussian they produce a factor at $r$ and $m$ lines leaving $r$. The vertex is therefore
 
 $$
 \text{vertex}=i\,c\,M\,\times(\text{momentum conservation}),
@@ -37,11 +37,11 @@ with $M$ the number of complete assignments of the monomial's $m$ field slots to
 
 | interaction | coefficient | matchings | vertex |
 |---|---|---|---|
-| $-\frac{\lambda}{4!}\phi^{4}$ | $-\frac{\lambda}{24}$ | $24$ | $-i\lambda$ |
+| $-\frac{\lambda}{4!}\Xi^{4}$ | $-\frac{\lambda}{24}$ | $24$ | $-i\lambda$ |
 | $-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2}$, four legs on one component | $-\frac{\varpi_{\mathrm{cpl}}}{4}$ | $24$ | $-6i\varpi_{\mathrm{cpl}}$ |
 | $-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2}$, two legs on each of two components | $-\frac{\varpi_{\mathrm{cpl}}}{4}$ | $8$ | $-2i\varpi_{\mathrm{cpl}}$ |
 
-**The matching counts were computed, not guessed.** Differentiating $N^{2}$ four times symbolically on the corpus's own field, with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ written as a sum of eight real squares, gave $24$ for four legs on one component, $8$ for two legs on each of two components and $8$ for the crossed assignment. The fourth derivative of $\phi^{4}$ is $24$. The three rows are one rule and not three conventions.
+**The matching counts were computed, not guessed.** Differentiating $N^{2}$ four times symbolically on the corpus's own field, with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ written as a sum of eight real squares, gave $24$ for four legs on one component, $8$ for two legs on each of two components and $8$ for the crossed assignment. The fourth derivative of $\Xi^{4}$ is $24$. The three rows are one rule and not three conventions.
 
 **The corpus's $\frac14$ is fixed by the equation of motion, and the vertex inherits the consequence.** [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html) chooses $\frac{\varpi_{\mathrm{cpl}}}{4}$ so that the field equation's right side carries $\varpi_{\mathrm{cpl}}$ and not $2\varpi_{\mathrm{cpl}}$. The vertex is whatever the matching count then gives, which for four legs on one component is $-6i\varpi_{\mathrm{cpl}}$. A density written $-\frac{\varpi_{\mathrm{cpl}}}{24}N^{2}$ would give the vertex $-i\varpi_{\mathrm{cpl}}$ and the equation's right side $\frac{\varpi_{\mathrm{cpl}}}{6}N\tilde\Xi$; the two normalisations cannot be chosen independently, and this is the one place where the corpus's classical convention shows through into the diagrams.
 
@@ -50,7 +50,7 @@ with $M$ the number of complete assignments of the monomial's $m$ field slots to
 **Wick's theorem is the statement that a Gaussian's moments are the sum over pairings.** For a Gaussian of covariance $\Delta$,
 
 $$
-\bigl\langle\phi(r_{1})\cdots\phi(r_{2n})\bigr\rangle_{0}
+\bigl\langle\Xi(r_{1})\cdots\Xi(r_{2n})\bigr\rangle_{0}
 =\sum_{\text{pairings}}\prod_{\text{pairs}}\Delta(r_{i}-r_{j}),
 $$
 

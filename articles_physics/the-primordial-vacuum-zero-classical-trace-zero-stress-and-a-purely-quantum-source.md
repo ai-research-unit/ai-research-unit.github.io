@@ -165,10 +165,12 @@ $$
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}
-=-\bigl(\partial\Xi\bigr)^{2}-4V(\Xi)-\sum_{f}m_{f}\bar\psi_{f}\psi_{f}.
+=-\bigl(\partial\Xi\bigr)^{2}-4V(\Xi)-\sum_{f}m_{f}\bar{\tilde\Xi}_{f}\tilde\Xi_{f}.
 $$
 
-**The fermion term's sign is the all-low reading of the same convention as $\Theta_{\imath\jmath}$**, and it is the sign that makes a massive fermion contribute negatively to the vacuum energy, as a fermionic zero-point sum does. **The term is absent above VR because the fermions are massless there, and absent at the vacuum because $\langle\bar\psi\psi\rangle=0$**, so no conclusion here depends on the convention. At the vacuum the first two terms are absent as well. The gauge trace vanishes classically for every configuration, because $F_{\imath n}F_{\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F^{2}$ is traceless in four dimensions. **So the classical trace above VR is the scalar's alone, and at the vacuum the scalar's is zero.**
+The fermion field written ψ in the literature is $\tilde\Xi_f$ here, and its bilinear is $\bar{\tilde\Xi}_f\tilde\Xi_f$.
+
+**The fermion term's sign is the all-low reading of the same convention as $\Theta_{\imath\jmath}$**, and it is the sign that makes a massive fermion contribute negatively to the vacuum energy, as a fermionic zero-point sum does. **The term is absent above VR because the fermions are massless there, and absent at the vacuum because $\langle\bar{\tilde\Xi}\tilde\Xi\rangle=0$**, so no conclusion here depends on the convention. At the vacuum the first two terms are absent as well. The gauge trace vanishes classically for every configuration, because $F_{\imath n}F_{\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F^{2}$ is traceless in four dimensions. **So the classical trace above VR is the scalar's alone, and at the vacuum the scalar's is zero.**
 
 **The quantum trace is a different object, and it is not a vacuum source.** The trace anomaly is
 

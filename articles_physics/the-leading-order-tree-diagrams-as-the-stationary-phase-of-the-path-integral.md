@@ -15,22 +15,22 @@
 **The path integral is an oscillating integral with a large parameter, so its leading behaviour is its saddle.** With the corpus's weight,
 
 $$
-Z[J]=\int\mathcal D\phi\;\exp\Bigl(\frac{2\pi i}{h}S[\phi]+\frac{2\pi i}{h}\int J\phi\Bigr)
-=\int\mathcal D\phi\;\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\phi]+\!\int J\phi\bigr)\Bigr),
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}S[\Xi]+\frac{2\pi i}{h}\int J\Xi\Bigr)
+=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\Xi]+\!\int J\Xi\bigr)\Bigr),
 $$
 
 the stationary points solve
 
 $$
-\frac{\delta S}{\delta\phi}+J=0 ,
+\frac{\delta S}{\delta\Xi}+J=0 ,
 $$
 
 which is the Euler–Lagrange equation with the source. At $J=0$ the condition is $\delta S=0$, the classical equation of the corpus's [Klein–Gordon derivation](the-lagrangian-and-the-klein-gordon-equation.html).
 
-**The next order is the Gaussian about the saddle, and the next is the determinant of its second variation.** Writing $\phi=\phi_{\mathrm c}+\eta$ and expanding,
+**The next order is the Gaussian about the saddle, and the next is the determinant of its second variation.** Writing $\Xi=\Xi_{\mathrm{c}}+\eta$ and expanding,
 
 $$
-S[\phi]=S[\phi_{\mathrm c}]+\tfrac12\bigl\langle\eta,\,S^{(2)}[\phi_{\mathrm c}]\,\eta\bigr\rangle+O(\eta^{3}),
+S[\Xi]=S[\Xi_{\mathrm{c}}]+\tfrac12\bigl\langle\eta,\,S^{(2)}[\Xi_{\mathrm{c}}]\,\eta\bigr\rangle+O(\eta^{3}),
 $$
 
 so the leading term is the classical action and the first correction is the determinant of $S^{(2)}$. That determinant is [stage $2$'s leftover](the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator.html), and it is the one-loop term.
@@ -39,14 +39,14 @@ so the leading term is the classical action and the first correction is the dete
 
 ## The Tree Series and the Classical Solution
 
-**Expand the classical field in the coupling and the equation solves itself order by order.** With $S=S_{2}+gS_{\mathrm{int}}$ and $\phi_{\mathrm c}=\phi_{0}+g\phi_{1}+g^{2}\phi_{2}+\cdots$,
+**Expand the classical field in the coupling and the equation solves itself order by order.** With $S=S_{2}+gS_{\mathrm{int}}$ and $\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+g^{2}\Xi_{2}+\cdots$,
 
 $$
-S^{(2)}\phi_{1}=-S_{\mathrm{int}}^{(1)}[\phi_{0}],\qquad
-S^{(2)}\phi_{2}=-S_{\mathrm{int}}^{(2)}[\phi_{0},\phi_{1}],\qquad\dots
+S^{(2)}\Xi_{1}=-S_{\mathrm{int}}^{(1)}[\Xi_{0}],\qquad
+S^{(2)}\Xi_{2}=-S_{\mathrm{int}}^{(2)}[\Xi_{0},\Xi_{1}],\qquad\dots
 $$
 
-**Each equation is the free operator acting on the next term, with a source built from the previous terms.** That sentence is the whole correspondence: the free operator's inverse is the propagator, and the source built from previous terms is a vertex with earlier fields on its legs. So $\phi_{1}=\Delta\ast(\text{one vertex with }\phi_{0}\text{'s})$, and the tree diagram at order $g$ is $\phi_{1}$ amputated.
+**Each equation is the free operator acting on the next term, with a source built from the previous terms.** That sentence is the whole correspondence: the free operator's inverse is the propagator, and the source built from previous terms is a vertex with earlier fields on its legs. So $\Xi_{1}=\Delta\ast(\text{one vertex with }\Xi_{0}\text{'s})$, and the tree diagram at order $g$ is $\Xi_{1}$ amputated.
 
 **The running example makes the correspondence one line.** For the quartic, the first-order equation is
 
@@ -85,7 +85,7 @@ and the semiclassical expansion's $L$-th term is the $L$-th power of the action 
 | the equation route | the diagram route |
 |---|---|
 | $\delta S=0$ | the stationary point, order $\bigl(\frac{h}{2\pi}\bigr)^{0}$ |
-| $\phi_{\mathrm c}=\phi_{0}+g\phi_{1}+\cdots$ | the tree diagrams at $O(g^{n})$ |
+| $\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+\cdots$ | the tree diagrams at $O(g^{n})$ |
 | $S^{(2)}$ inverted once | the propagator, one line |
 | the source built from earlier terms | the vertex, one point |
 | the determinant of $S^{(2)}$ | the one-loop diagrams |
@@ -109,7 +109,7 @@ and the semiclassical expansion's $L$-th term is the $L$-th power of the action 
 
 | symbol | meaning |
 |---|---|
-| $\phi_{\mathrm c}$, $\phi_{n}$ | the classical field and its $n$-th term in the coupling |
+| $\Xi_{\mathrm{c}}$, $\Xi_{n}$ | the classical field and its $n$-th term in the coupling |
 | $S^{(2)}$ | the second variation, the quadratic operator of the fluctuation |
 | $L=I-V+1$ | the loop number of a connected graph |
 | $\frac{h}{2\pi}$ | the expansion parameter of the stationary-phase expansion |

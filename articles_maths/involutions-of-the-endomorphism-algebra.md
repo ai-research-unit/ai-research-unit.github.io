@@ -44,19 +44,19 @@ and the dimensions are $\dim_F E^{+} = n(n+1)/2$ and $\dim_F E^{-} = n(n-1)/2$ f
 
 ### The Matrix Form
 
-**Proposition.** Let $\Phi$ be the Gram matrix of $B$, $\Phi_{ij} = B(v_i,v_j)$, in a basis $v_1,\dots,v_n$. Then $\Phi$ is invertible and
+**Proposition.** Let $\digamma_{\mathrm{hrm}}$ be the Gram matrix of $B$, $\digamma_{\mathrm{hrm},ij} = B(v_i,v_j)$, in a basis $v_1,\dots,v_n$. Then $\digamma_{\mathrm{hrm}}$ is invertible and
 
 $$
-\boxed{\;[A^{*}] = \Phi^{-1}\,\overline{[A]}^{\mathsf{T}}\,\Phi\;} ,
+\boxed{\;[A^{*}] = \digamma_{\mathrm{hrm}}^{-1}\,\overline{[A]}^{\mathsf{T}}\,\digamma_{\mathrm{hrm}}\;} ,
 $$
 
 where the bar applies $\varsigma$ to each entry and the transpose is the matrix transpose. Consequently $\operatorname{tr}A^{*} = \varsigma(\operatorname{tr}A)$ and, in the bilinear case, $\det A^{*} = \det A$.
 
-**Proof.** Writing $B(x,y) = x^{\mathsf{T}}\Phi\overline{y}$ in coordinates and substituting the defining identity gives $A^{\mathsf{T}}\Phi\overline{y} = \Phi\overline{A^{*}y}$ for all $y$, hence $A^{*}= \Phi^{-1}A^{\mathsf{T}}\Phi$ up to the bar; the trace of $\Phi^{-1}A^{\mathsf{T}}\Phi$ is that of $A^{\mathsf{T}}$, and the determinant is the same because the conjugating factors cancel.
+**Proof.** Writing $B(x,y) = x^{\mathsf{T}}\digamma_{\mathrm{hrm}}\overline{y}$ in coordinates and substituting the defining identity gives $A^{\mathsf{T}}\digamma_{\mathrm{hrm}}\overline{y} = \digamma_{\mathrm{hrm}}\overline{A^{*}y}$ for all $y$, hence $A^{*}= \digamma_{\mathrm{hrm}}^{-1}A^{\mathsf{T}}\digamma_{\mathrm{hrm}}$ up to the bar; the trace of $\digamma_{\mathrm{hrm}}^{-1}A^{\mathsf{T}}\digamma_{\mathrm{hrm}}$ is that of $A^{\mathsf{T}}$, and the determinant is the same because the conjugating factors cancel.
 
-**Corollary (the involution is determined by $\Phi$).** Two non-degenerate reflexive pairings give conjugate involutions exactly when their Gram matrices are congruent, $\Phi' = C^{\mathsf{T}}\Phi\overline{C}$ for an invertible $C$; the involution is therefore a function of the congruence class of the pairing.
+**Corollary (the involution is determined by $\digamma_{\mathrm{hrm}}$).** Two non-degenerate reflexive pairings give conjugate involutions exactly when their Gram matrices are congruent, $\digamma_{\mathrm{hrm}}' = C^{\mathsf{T}}\digamma_{\mathrm{hrm}}\overline{C}$ for an invertible $C$; the involution is therefore a function of the congruence class of the pairing.
 
-**Remark (the classification).** Over a field, the involutions of the first kind of the matrix algebra $M_n(F)$ are exactly the maps $A \mapsto \Phi^{-1}A^{\mathsf{T}}\Phi$ with $\Phi$ the Gram matrix of a non-degenerate symmetric or antisymmetric pairing, in the two families **orthogonal** and **symplectic**; the involutions of the second kind arise from sesquilinear pairings and are classified over a field with an involution by the hermitian and the anti-Hermitian families. The classification is standard and is *Involutive Rings* and *Central Simple Algebras and the Brauer Group*.
+**Remark (the classification).** Over a field, the involutions of the first kind of the matrix algebra $M_n(F)$ are exactly the maps $A \mapsto \digamma_{\mathrm{hrm}}^{-1}A^{\mathsf{T}}\digamma_{\mathrm{hrm}}$ with $\digamma_{\mathrm{hrm}}$ the Gram matrix of a non-degenerate symmetric or antisymmetric pairing, in the two families **orthogonal** and **symplectic**; the involutions of the second kind arise from sesquilinear pairings and are classified over a field with an involution by the hermitian and the anti-Hermitian families. The classification is standard and is *Involutive Rings* and *Central Simple Algebras and the Brauer Group*.
 
 ## The Unitary Elements
 
@@ -80,7 +80,7 @@ and they form a subgroup $\mathrm{U}(V,B)$ of $E^{\times}$; in the bilinear symm
 
 ## Summary
 
-A non-degenerate reflexive pairing $B$ on a finite-dimensional space $V$ defines an involution $A \mapsto A^{*}$ of the endomorphism algebra $E = \operatorname{End}_F(V)$ by $B(Ax,y) = B(x,A^{*}y)$; the adjoint exists and is unique, and the assignment is an additive, anti-multiplicative, order-two map, $F$-linear for a bilinear pairing and $\varsigma$-semilinear for a sesquilinear one. Over a field with $2 \neq 0$ and a bilinear pairing the algebra is the direct sum of the self-adjoint and the anti-self-adjoint parts, of dimensions $n(n+1)/2$ and $n(n-1)/2$ for a symmetric pairing and exchanged for an antisymmetric one; in the sesquilinear case the fixed part is only $F^{\varsigma}$-linear. In a basis the involution is $A \mapsto \Phi^{-1}\overline{A}^{\mathsf{T}}\Phi$ with $\Phi$ the Gram matrix, so it depends on the congruence class of the pairing; the trace and, in the bilinear case, the determinant are preserved. The unitary elements, $A^{*}A = AA^{*} = \mathrm{id}$, are exactly the endomorphisms preserving $B$ and form a subgroup containing the appropriate scalars, with determinant satisfying $\det(A)^{2}=1$ in the symmetric bilinear case and $\det A = 1$ in the antisymmetric case. The classification of the involutions of the matrix algebra, the group structure of the unitary elements and the analytic theory of the forms belong to *Involutive Rings*, *Unitary Endomorphisms* and *Hilbert Algebras* respectively.
+A non-degenerate reflexive pairing $B$ on a finite-dimensional space $V$ defines an involution $A \mapsto A^{*}$ of the endomorphism algebra $E = \operatorname{End}_F(V)$ by $B(Ax,y) = B(x,A^{*}y)$; the adjoint exists and is unique, and the assignment is an additive, anti-multiplicative, order-two map, $F$-linear for a bilinear pairing and $\varsigma$-semilinear for a sesquilinear one. Over a field with $2 \neq 0$ and a bilinear pairing the algebra is the direct sum of the self-adjoint and the anti-self-adjoint parts, of dimensions $n(n+1)/2$ and $n(n-1)/2$ for a symmetric pairing and exchanged for an antisymmetric one; in the sesquilinear case the fixed part is only $F^{\varsigma}$-linear. In a basis the involution is $A \mapsto \digamma_{\mathrm{hrm}}^{-1}\overline{A}^{\mathsf{T}}\digamma_{\mathrm{hrm}}$ with $\digamma_{\mathrm{hrm}}$ the Gram matrix, so it depends on the congruence class of the pairing; the trace and, in the bilinear case, the determinant are preserved. The unitary elements, $A^{*}A = AA^{*} = \mathrm{id}$, are exactly the endomorphisms preserving $B$ and form a subgroup containing the appropriate scalars, with determinant satisfying $\det(A)^{2}=1$ in the symmetric bilinear case and $\det A = 1$ in the antisymmetric case. The classification of the involutions of the matrix algebra, the group structure of the unitary elements and the analytic theory of the forms belong to *Involutive Rings*, *Unitary Endomorphisms* and *Hilbert Algebras* respectively.
 
 ## Summary of Notation
 
@@ -93,8 +93,8 @@ A non-degenerate reflexive pairing $B$ on a finite-dimensional space $V$ defines
 | $A^{*}$ | the adjoint of $A$: $B(Ax,y)=B(x,A^{*}y)$ |
 | $(A^{*})^{*}=A$, $(AB)^{*}=B^{*}A^{*}$ | the involution laws |
 | $E^{+}$, $E^{-}$ | self-adjoint and anti-self-adjoint parts, $A^{*}=\pm A$ |
-| $\Phi_{ij}=B(v_i,v_j)$ | the Gram matrix |
-| $[A^{*}]=\Phi^{-1}\overline{[A]}^{\mathsf{T}}\Phi$ | the matrix form of the involution |
+| $\digamma_{\mathrm{hrm},ij}=B(v_i,v_j)$ | the Gram matrix |
+| $[A^{*}]=\digamma_{\mathrm{hrm}}^{-1}\overline{[A]}^{\mathsf{T}}\digamma_{\mathrm{hrm}}$ | the matrix form of the involution |
 | $\mathrm{U}(V,B)$ | the unitary elements, $A^{*}A=AA^{*}=\mathrm{id}$ |
 | $\varepsilon$ | the sign of the reflexive bilinear pairing, $B(y,x)=\varepsilon B(x,y)$ |
 

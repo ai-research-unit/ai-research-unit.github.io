@@ -141,7 +141,7 @@ For the timelike orbit the little group is compact, so its irreducible unitary r
 Choose a measurable section $s:\mathcal{O}\to G$, $s(p)\,p_{0}=p$, and let $\sigma$ be a representation of $G_{p_0}$ on a Hilbert space $V$. The induced module is the space of functions
 
 $$
-\Psi:G\to V,\qquad \Psi(g\,b)=\sigma(b)^{-1}\Psi(g)\ \ (b\in G_{p_0}),
+\digamma_{\mathrm{rep}}:G\to V,\qquad \digamma_{\mathrm{rep}}(g\,b)=\sigma(b)^{-1}\digamma_{\mathrm{rep}}(g)\ \ (b\in G_{p_0}),
 $$
 
 with the inner product integrated over the orbit. The Poincaré group acts by left multiplication, and the result is irreducible when $\sigma$ is.

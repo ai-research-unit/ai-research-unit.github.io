@@ -211,7 +211,7 @@ with $\mathcal G_{\imath\jmath}$ the Einstein tensor of the Gram metric. Given t
 
 ## The One Number That Is Not Free
 
-A constant of proportionality between $\mathcal G_{\imath\jmath}$ and $\Theta_{\imath\jmath}$ is not supplied by the algebra, and it is worth being clear that it need not be. Once the response of a frame to a source is fixed to be the Einstein tensor, the constant is calibrated by one observation, and the calibration is the Newtonian limit: a static weak source produces $\Phi=-GM/r$ with the measured $G$, and no other constant does.
+A constant of proportionality between $\mathcal G_{\imath\jmath}$ and $\Theta_{\imath\jmath}$ is not supplied by the algebra, and it is worth being clear that it need not be. Once the response of a frame to a source is fixed to be the Einstein tensor, the constant is calibrated by one observation, and the calibration is the Newtonian limit: a static weak source produces $\xi_{\mathrm{grv}}=-GM/r$ with the measured $G$, and no other constant does.
 
 That calibration is the subject of the companion article *The Newtonian Limit: Closing the Chain*, which carries the chain from a density $\rho$ through $\bar h_{00}=4GM/(c^{2}r)$ to $g_{00}=-(1-r_{s}/r)$ and reads $G$ off the result. The point belongs here in one sentence: **the framework's silence about the magnitude of $G$ is not a gap in the source side.** A theory that fixes the *form* of the response and leaves its normalisation to one measurement is in exactly the position general relativity is in, and it is the position the corpus's transcribed $8\pi G/c^{4}$ already occupies.
 
@@ -269,4 +269,4 @@ The half that is absent is the other term of the stationary condition: a functio
 - [Torsion, Contorsion and the Spin Connection in Biquaternionic Form](torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html), for the spin tensor that an antisymmetric frame variation would source.
 - [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the flat-space $\Theta$ that the sectoral articles carry onto a frame.
 - [The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap](the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.html), for the absent first term stated at length.
-- [The Newtonian Limit: Closing the Chain](the-newtonian-limit-closing-the-chain.html), for the calibration of the one constant and the chain to $\Phi=-GM/r$.
+- [The Newtonian Limit: Closing the Chain](the-newtonian-limit-closing-the-chain.html), for the calibration of the one constant and the chain to $\xi_{\mathrm{grv}}=-GM/r$.

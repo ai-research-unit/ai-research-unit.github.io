@@ -5,7 +5,7 @@
 **The claim.** Nine pieces of the list are mass terms, one per massive species, and the tenth candidate is excluded by a condition that is not the one usually quoted.
 
 $$
-\mathcal{L}_{\mathrm{mass},f}=-\sum_{f=1}^{9}m_f\bar\psi_f\psi_f ,
+\mathcal{L}_{\mathrm{mass},f}=-\sum_{f=1}^{9}m_f\bar{\tilde\Xi}_f\tilde\Xi_f ,
 \qquad
 m_f=\frac{y_fv}{\sqrt2} .
 $$
@@ -84,7 +84,7 @@ whose field content has dimension five: two lepton doublets and two scalars give
 1. The count. Nine mass pieces, and each of the twelve species has one except the three neutrinos.
 2. The singular values. A complex $3\times3$ matrix has nine real parameters; diagonalisation leaves three non-negative singular values and six angles, and the angles are basis choices.
 3. The positivity. A singular value is non-negative, and a sign can be removed by a chiral rotation.
-4. The dimension of the mass term. $\bar\psi\psi$ has dimension three, and the coefficient $m_f$ carries one unit.
+4. The dimension of the mass term. $\bar{\tilde\Xi}\tilde\Xi$ has dimension three, and the coefficient $m_f$ carries one unit.
 5. The dimension of the ancestor. Two lepton doublets and two scalars give $3+2=5$, and one power of $\Lambda$ makes the operator dimension four.
 6. The residual test. $\bar\nu^c_L\nu_L$ carries $Q=0$ and no colour, so it passes.
 7. The descent test. No dimension-four invariant of the unbroken group produces it, so it fails.
@@ -94,7 +94,7 @@ whose field content has dimension five: two lepton doublets and two scalars give
 
 ## Summary
 
-There are nine Dirac mass pieces, one per massive species, each of the form $-m_f\bar\psi_f\psi_f$ with $m_f=y_fv/\sqrt2$. The nine numbers are the singular values of three complex Yukawa matrices, and the rotations that produce them are absorbed into the mass-basis fields, leaving the CKM matrix as the only residue.
+There are nine Dirac mass pieces, one per massive species, each of the form $-m_f\bar{\tilde\Xi}_f\tilde\Xi_f$ with $m_f=y_fv/\sqrt2$. The nine numbers are the singular values of three complex Yukawa matrices, and the rotations that produce them are absorbed into the mass-basis fields, leaving the CKM matrix as the only residue.
 
 The tenth candidate, a neutrino mass, is excluded by two different conditions in its two forms. The Dirac form fails because the content has no right-handed neutrino. The Majorana form passes every test of residual invariance — it is dimension three, neutral under colour and electromagnetism — and fails only descent, because its sole ancestor is the dimension-five Weinberg operator.
 

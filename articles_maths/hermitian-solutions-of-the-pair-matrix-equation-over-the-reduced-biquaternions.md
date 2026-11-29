@@ -22,7 +22,7 @@ the square of the Frobenius norm of *Least Squares and Total Least Squares over 
 
 **The two devices that replace the reduction are the real representation and the half-vectorisation.** The real representation $M^{R}$ of *Least Squares and Total Least Squares over the Reduced Biquaternions* turns the pair into one real linear system, and the vectorisations $\mathrm{vec}_{S}$ and $\mathrm{vec}_{A}$ of the symmetric and the antisymmetric parts turn the Hermitian constraint into a linear parametrisation with $2n^{2}-n$ coordinates. The source's matrix $J$ passes from the row form of the real representation to its full form, and the matrices $Q$ and $R$ carry the compressed coordinates to the row form and to the four real blocks.
 
-**The results.** The residual identity $\langle (AXB-E,CXD-F)\rangle_*=\|PJQz-t\|^{2}$ holds for every Hermitian $X$, with $z$ the half-vectorisation and $P$, $J$, $Q$, $t$ of §*The Reduction to One Real System*; the least squares set is the set of Hermitian matrices whose four vecs are $R$ applied to the affine set of least squares solutions of $PJQz=t$, and its least-norm element in the compressed coordinates has the column $R(PJQ)_{\mathrm{MP}}t$ as its four vecs. The pair has a Hermitian solution exactly when the residual of $t$ against the projector of $PJQ$ vanishes, and the solution is unique exactly when $\operatorname{rank}(PJQ)=2n^{2}-n$. The complex field is the degenerate case $X_{2}=X_{3}=0$, with $n^{2}$ unknowns instead of $2n^{2}-n$, and the Hermitian partial inverse eigenvalue problem $M\Phi=\Phi\Lambda$ is the case $A=I_{n}$, $C=D=0$, $B=\Phi$, $E=\Phi\Lambda$, $F=0$ of the complex problem.
+**The results.** The residual identity $\langle (AXB-E,CXD-F)\rangle_*=\|PJQz-t\|^{2}$ holds for every Hermitian $X$, with $z$ the half-vectorisation and $P$, $J$, $Q$, $t$ of §*The Reduction to One Real System*; the least squares set is the set of Hermitian matrices whose four vecs are $R$ applied to the affine set of least squares solutions of $PJQz=t$, and its least-norm element in the compressed coordinates has the column $R(PJQ)_{\mathrm{MP}}t$ as its four vecs. The pair has a Hermitian solution exactly when the residual of $t$ against the projector of $PJQ$ vanishes, and the solution is unique exactly when $\operatorname{rank}(PJQ)=2n^{2}-n$. The complex field is the degenerate case $X_{2}=X_{3}=0$, with $n^{2}$ unknowns instead of $2n^{2}-n$, and the Hermitian partial inverse eigenvalue problem $M\digamma_{\mathrm{mtx}}=\digamma_{\mathrm{mtx}}\Lambda$ is the case $A=I_{n}$, $C=D=0$, $B=\digamma_{\mathrm{mtx}}$, $E=\digamma_{\mathrm{mtx}}\Lambda$, $F=0$ of the complex problem.
 
 ## The Pair Equation and the Hermitian Set
 
@@ -332,27 +332,27 @@ The complex theorems are the source's Theorems 4.1 and 4.2, with the consistency
 
 **The partial inverse eigenvalue problem prescribes part of the spectrum and asks for a Hermitian matrix carrying it.**
 
-**Problem.** Given $\Lambda=\operatorname{diag}(\lambda_{1},\dots,\lambda_{k})\in\mathbb{R}^{k\times k}$ and $\Phi=[u_{1},\dots,u_{k}]\in\mathbb{C}^{n\times k}$ with $k\le n$, find a Hermitian $M\in\mathbb{C}^{n\times n}$ with
+**Problem.** Given $\Lambda=\operatorname{diag}(\lambda_{1},\dots,\lambda_{k})\in\mathbb{R}^{k\times k}$ and $\digamma_{\mathrm{mtx}}=[u_{1},\dots,u_{k}]\in\mathbb{C}^{n\times k}$ with $k\le n$, find a Hermitian $M\in\mathbb{C}^{n\times n}$ with
 
 $$
-M\Phi=\Phi\Lambda .
+M\digamma_{\mathrm{mtx}}=\digamma_{\mathrm{mtx}}\Lambda .
 $$
 
-The columns of $\Phi$ are the prescribed eigenvectors and the diagonal entries of $\Lambda$ the prescribed eigenvalues.
+The columns of $\digamma_{\mathrm{mtx}}$ are the prescribed eigenvectors and the diagonal entries of $\Lambda$ the prescribed eigenvalues.
 
 ### The Criterion
 
 **The problem is the complex pair with $A=I_{n}$ and one equation, and its solvability is the range condition of the reduced system.**
 
-**Proposition.** The problem is the case $A=I_{n}$, $C=D=0$, $B=\Phi$, $E=\Phi\Lambda$, $F=0$ of the complex problem, and it is solvable exactly when
+**Proposition.** The problem is the case $A=I_{n}$, $C=D=0$, $B=\digamma_{\mathrm{mtx}}$, $E=\digamma_{\mathrm{mtx}}\Lambda$, $F=0$ of the complex problem, and it is solvable exactly when
 
 $$
 \operatorname{rank}(N)=\operatorname{rank}\bigl([N,t]\bigr),
 $$
 
-where $S_{\mathrm c}=(\Phi^{R})^{\mathsf T}\otimes[I_{n},0]$ is the coefficient matrix of the single equation, $[I_{n},0]$ being the row form of $I_{n}$, $N=S_{\mathrm c}J_{\mathrm c}Q_{\mathrm c}$ and $t=\mathrm{vec}(E^{R}_{r})$ with $E=\Phi\Lambda$.
+where $S_{\mathrm c}=(\digamma_{\mathrm{mtx}}^{R})^{\mathsf T}\otimes[I_{n},0]$ is the coefficient matrix of the single equation, $[I_{n},0]$ being the row form of $I_{n}$, $N=S_{\mathrm c}J_{\mathrm c}Q_{\mathrm c}$ and $t=\mathrm{vec}(E^{R}_{r})$ with $E=\digamma_{\mathrm{mtx}}\Lambda$.
 
-*Proof.* Substituting these matrices into the complex pair leaves the single equation $M\Phi=\Phi\Lambda$; the reduction of §*The Encodings and the Unknowns* applies, and a linear system is solvable exactly when the rank of its matrix equals the rank of the matrix augmented by the right-hand side.
+*Proof.* Substituting these matrices into the complex pair leaves the single equation $M\digamma_{\mathrm{mtx}}=\digamma_{\mathrm{mtx}}\Lambda$; the reduction of §*The Encodings and the Unknowns* applies, and a linear system is solvable exactly when the rank of its matrix equals the rank of the matrix augmented by the right-hand side.
 
 The criterion is the source's Corollary 4.3.
 
@@ -388,7 +388,7 @@ Two statements are the source's and were not recomputed here: the efficiency com
 
 ## Summary
 
-The pair equation $(AXB,CXD)=(E,F)$ over the reduced biquaternions imposes two equations on one unknown, and the unknown is taken in the Hermitian set $H(n)$ of the source, the set of matrices fixed by the transpose composed with the conjugation negating the three imaginary units. That conjugation is an involution and is not multiplicative, and the set is not the corpus's Hermitian plane, which is the fixed set of the star; in the two complex blocks the set is the product of the Hermitian and the antisymmetric complex matrices, $U^{\mathsf T}=\bar U$ and $V^{\mathsf T}=-V$, of real dimension $2n^{2}-n$. The set is not closed under multiplication by $i$ or by $j$, so it is not a module over the algebra and not a structure of entry type, and the idempotent reduction of the sibling articles does not apply; in the idempotent coordinates the condition is the two coupled equations $q_{1}^{\mathsf T}+q_{1}=q_{2}^{\mathsf T}+q_{2}$ and $q_{1}^{\mathsf T}+q_{2}^{\mathsf T}=\bar q_{1}+\bar q_{2}$. The replacement is the real representation, whose row form carries the product, together with the half-vectorisation of the symmetric and the antisymmetric blocks; the signed selection $J$ passes from the row form to the full real representation, and the block diagonals $Q$ and $R$ carry the compressed coordinates $z$ to the row form and to the four blocks. The residual is then $\|PJQz-t\|^{2}$, the least squares set is the set of Hermitian matrices whose four vecs are $R$ applied to the affine set of least squares solutions, the pair is solvable exactly when the residual of $t$ against the projector of $PJQ$ vanishes, and the solution is unique exactly when $\operatorname{rank}(PJQ)=2n^{2}-n$. The complex field is the degenerate case with two blocks and $n^{2}$ unknowns, and the Hermitian partial inverse eigenvalue problem is the complex case $A=I_{n}$, $C=D=0$, $B=\Phi$, $E=\Phi\Lambda$, $F=0$, solvable under the rank condition $\operatorname{rank}(N)=\operatorname{rank}([N,t])$ and not unique in general. The one correction the corpus records is the selection of the least-norm element: the pseudoinverse minimises the coordinate norm, and the Frobenius norm of $X$ is a weighted coordinate norm with the weight $2$ on every coordinate other than the diagonal of $X_{0}$, so the two selections need not coincide when the least squares set is not a point.
+The pair equation $(AXB,CXD)=(E,F)$ over the reduced biquaternions imposes two equations on one unknown, and the unknown is taken in the Hermitian set $H(n)$ of the source, the set of matrices fixed by the transpose composed with the conjugation negating the three imaginary units. That conjugation is an involution and is not multiplicative, and the set is not the corpus's Hermitian plane, which is the fixed set of the star; in the two complex blocks the set is the product of the Hermitian and the antisymmetric complex matrices, $U^{\mathsf T}=\bar U$ and $V^{\mathsf T}=-V$, of real dimension $2n^{2}-n$. The set is not closed under multiplication by $i$ or by $j$, so it is not a module over the algebra and not a structure of entry type, and the idempotent reduction of the sibling articles does not apply; in the idempotent coordinates the condition is the two coupled equations $q_{1}^{\mathsf T}+q_{1}=q_{2}^{\mathsf T}+q_{2}$ and $q_{1}^{\mathsf T}+q_{2}^{\mathsf T}=\bar q_{1}+\bar q_{2}$. The replacement is the real representation, whose row form carries the product, together with the half-vectorisation of the symmetric and the antisymmetric blocks; the signed selection $J$ passes from the row form to the full real representation, and the block diagonals $Q$ and $R$ carry the compressed coordinates $z$ to the row form and to the four blocks. The residual is then $\|PJQz-t\|^{2}$, the least squares set is the set of Hermitian matrices whose four vecs are $R$ applied to the affine set of least squares solutions, the pair is solvable exactly when the residual of $t$ against the projector of $PJQ$ vanishes, and the solution is unique exactly when $\operatorname{rank}(PJQ)=2n^{2}-n$. The complex field is the degenerate case with two blocks and $n^{2}$ unknowns, and the Hermitian partial inverse eigenvalue problem is the complex case $A=I_{n}$, $C=D=0$, $B=\digamma_{\mathrm{mtx}}$, $E=\digamma_{\mathrm{mtx}}\Lambda$, $F=0$, solvable under the rank condition $\operatorname{rank}(N)=\operatorname{rank}([N,t])$ and not unique in general. The one correction the corpus records is the selection of the least-norm element: the pseudoinverse minimises the coordinate norm, and the Frobenius norm of $X$ is a weighted coordinate norm with the weight $2$ on every coordinate other than the diagonal of $X_{0}$, so the two selections need not coincide when the least squares set is not a point.
 
 ## Summary of Notation
 
@@ -409,7 +409,7 @@ The pair equation $(AXB,CXD)=(E,F)$ over the reduced biquaternions imposes two e
 | $M_{\mathrm{MP}}$ | The Moore–Penrose inverse |
 | $\operatorname{rank}$, $\operatorname{diag}$ | The rank, and the block diagonal matrix |
 | $Q_{\mathrm c},R_{\mathrm c},P_{\mathrm c},S_{\mathrm c},J_{\mathrm c}$ | The complex versions of the encodings, of the selection and of the coefficient matrices |
-| $\Lambda$, $\Phi$ | The prescribed eigenvalues and eigenvectors |
+| $\Lambda$, $\digamma_{\mathrm{mtx}}$ | The prescribed eigenvalues and eigenvectors |
 
 ## Further Reading
 

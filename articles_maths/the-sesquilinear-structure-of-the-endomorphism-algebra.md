@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The endomorphism algebra of a module with a form carries an involution, the adjoint taken against the form, and that involution is the datum that turns the associative algebra of the endomorphisms into a sesqualgebra. The adjoint of an endomorphism $T$ is the endomorphism $T^{\dagger}$ defined by $\Phi(Tu,v)=\Phi(u,T^{\dagger}v)$; it is additive in $T$, it reverses the product, $ (ST)^{\dagger}=T^{\dagger}S^{\dagger}$, it is of order two, and it is **conjugate-linear** in the scalar, $(\lambda T)^{\dagger}=\varsigma(\lambda)T^{\dagger}$, because the form carries the involution in its second slot. The pair of the composition and the adjoint is therefore a sesqualgebra over the base ring, and its derived product is
+The endomorphism algebra of a module with a form carries an involution, the adjoint taken against the form, and that involution is the datum that turns the associative algebra of the endomorphisms into a sesqualgebra. The adjoint of an endomorphism $T$ is the endomorphism $T^{\dagger}$ defined by $\digamma_{\mathrm{sesq}}(Tu,v)=\digamma_{\mathrm{sesq}}(u,T^{\dagger}v)$; it is additive in $T$, it reverses the product, $ (ST)^{\dagger}=T^{\dagger}S^{\dagger}$, it is of order two, and it is **conjugate-linear** in the scalar, $(\lambda T)^{\dagger}=\varsigma(\lambda)T^{\dagger}$, because the form carries the involution in its second slot. The pair of the composition and the adjoint is therefore a sesqualgebra over the base ring, and its derived product is
 
 $$
 S\star T=S\,T^{\dagger} ,
@@ -12,13 +12,13 @@ the endomorphism version of the product $x\star y=xy^{*}$ of a sesqualgebra. The
 
 The subject belongs to the operator theory of the sesqualgebras, in the group *Operator Theory*. The adjoint operation itself, with its two rules and its parity obstruction, is *The Sesquilinear Adjoint Operator*; the form, its two slots and its sesqui-symmetry are *The Sesquilinear Product* and *Sesqualgebras*; the underlying associative algebra of the endomorphisms, its centre and its examples, is *The Endomorphism Algebra of a Module*; the unitary elements and the inner $*$-automorphisms of an algebra are *Invertibles and the Unitary Elements*; the involutions of the adjoint type are *The Involutions of a Sesqualgebra*; and the operators whose adjoints the family here generalises are *The Adjoint of the Sesquilinear Two-Sided Operator* and *The Sesquilinear Two-Sided Operator*.
 
-Throughout, $R$ is a commutative ring with $1$ without zero divisors, $\varsigma$ is an involution of $R$, and $M$ is a finitely generated free $R$-module of rank $n\ge 1$. The **form** is a map $\Phi:M\times M\to R$, additive in each variable, $R$-linear in the first and $\varsigma$-semilinear in the second,
+Throughout, $R$ is a commutative ring with $1$ without zero divisors, $\varsigma$ is an involution of $R$, and $M$ is a finitely generated free $R$-module of rank $n\ge 1$. The **form** is a map $\digamma_{\mathrm{sesq}}:M\times M\to R$, additive in each variable, $R$-linear in the first and $\varsigma$-semilinear in the second,
 
 $$
-\Phi(\lambda u,v)=\lambda\,\Phi(u,v),\qquad \Phi(u,\lambda v)=\varsigma(\lambda)\,\Phi(u,v) ,
+\digamma_{\mathrm{sesq}}(\lambda u,v)=\lambda\,\digamma_{\mathrm{sesq}}(u,v),\qquad \digamma_{\mathrm{sesq}}(u,\lambda v)=\varsigma(\lambda)\,\digamma_{\mathrm{sesq}}(u,v) ,
 $$
 
-sesqui-symmetric, $\Phi(v,u)=\varsigma\bigl(\Phi(u,v)\bigr)$, and **perfect**: the map $u\mapsto\Phi(u,\,\cdot\,)$ is a bijection of $M$ onto the dual of its conjugate. The endomorphism algebra is $E=\operatorname{End}_{R}(M)$, with the composition as its product and the identity $\mathrm{id}$ as its unit; the adjoint operation $T\mapsto T^{\dagger}$ is defined below, and juxtaposition denotes the composition. The centre of $E$ is $Z(E)$.
+sesqui-symmetric, $\digamma_{\mathrm{sesq}}(v,u)=\varsigma\bigl(\digamma_{\mathrm{sesq}}(u,v)\bigr)$, and **perfect**: the map $u\mapsto\digamma_{\mathrm{sesq}}(u,\,\cdot\,)$ is a bijection of $M$ onto the dual of its conjugate. The endomorphism algebra is $E=\operatorname{End}_{R}(M)$, with the composition as its product and the identity $\mathrm{id}$ as its unit; the adjoint operation $T\mapsto T^{\dagger}$ is defined below, and juxtaposition denotes the composition. The centre of $E$ is $Z(E)$.
 
 ## The Adjoint Involution on the Endomorphism Algebra
 
@@ -27,12 +27,12 @@ sesqui-symmetric, $\Phi(v,u)=\varsigma\bigl(\Phi(u,v)\bigr)$, and **perfect**: t
 **Definition.** For $T\in E$ the **adjoint** of $T$ is the endomorphism $T^{\dagger}\in E$ defined by
 
 $$
-\Phi(Tu,v)=\Phi(u,T^{\dagger}v)\qquad\text{for all }u,v\in M .
+\digamma_{\mathrm{sesq}}(Tu,v)=\digamma_{\mathrm{sesq}}(u,T^{\dagger}v)\qquad\text{for all }u,v\in M .
 $$
 
 **Proposition (existence and uniqueness).** For every $T\in E$ the adjoint $T^{\dagger}$ exists and is unique.
 
-**Proof.** Fix $v\in M$. The map $u\mapsto\Phi(Tu,v)$ is $R$-linear, because $T$ and the first slot of $\Phi$ are; and by the perfection of $\Phi$ the map $y\mapsto\Phi(\,\cdot\,,y)$ is an $R$-linear bijection of $M$ onto the dual of $M$. So there is a unique $y\in M$ with $\Phi(u,y)=\Phi(Tu,v)$ for all $u$, and $y$ is defined to be $T^{\dagger}v$. The assignment $v\mapsto T^{\dagger}v$ is additive and $R$-linear, because the right-hand side and the bijection are, so $T^{\dagger}$ is an endomorphism of $M$.
+**Proof.** Fix $v\in M$. The map $u\mapsto\digamma_{\mathrm{sesq}}(Tu,v)$ is $R$-linear, because $T$ and the first slot of $\digamma_{\mathrm{sesq}}$ are; and by the perfection of $\digamma_{\mathrm{sesq}}$ the map $y\mapsto\digamma_{\mathrm{sesq}}(\,\cdot\,,y)$ is an $R$-linear bijection of $M$ onto the dual of $M$. So there is a unique $y\in M$ with $\digamma_{\mathrm{sesq}}(u,y)=\digamma_{\mathrm{sesq}}(Tu,v)$ for all $u$, and $y$ is defined to be $T^{\dagger}v$. The assignment $v\mapsto T^{\dagger}v$ is additive and $R$-linear, because the right-hand side and the bijection are, so $T^{\dagger}$ is an endomorphism of $M$.
 
 ### The Involution
 
@@ -42,7 +42,7 @@ $$
 \boxed{\;(ST)^{\dagger}=T^{\dagger}S^{\dagger},\qquad (T^{\dagger})^{\dagger}=T,\qquad (\lambda T)^{\dagger}=\varsigma(\lambda)\,T^{\dagger},\qquad \mathrm{id}^{\dagger}=\mathrm{id}\;} .
 $$
 
-**Proof.** For the first, $\Phi(STu,v)=\Phi(Tu,S^{\dagger}v)=\Phi(u,T^{\dagger}S^{\dagger}v)$ shows that $T^{\dagger}S^{\dagger}$ satisfies the defining identity of $(ST)^{\dagger}$, and the adjoint is unique. For the second, read the defining identity with the roles of the two slots exchanged, $\Phi(Tv,u)=\Phi(v,T^{\dagger}u)$, and apply $\varsigma$; the sesqui-symmetry $\varsigma\bigl(\Phi(a,b)\bigr)=\Phi(b,a)$ turns the two sides into $\Phi(u,Tv)=\Phi(T^{\dagger}u,v)$, which is the defining identity of $(T^{\dagger})^{\dagger}$, so the two endomorphisms agree. For the third, $\Phi(\lambda Tu,v)=\lambda\,\Phi(Tu,v)=\lambda\,\Phi(u,T^{\dagger}v)$, and $\lambda\,\Phi(u,w)=\Phi\bigl(u,\varsigma(\lambda)w\bigr)$ by the second slot's rule, so $\varsigma(\lambda)T^{\dagger}$ is the adjoint of $\lambda T$. The last statement is $\Phi(u,v)=\Phi(u,\mathrm{id}\,v)$.
+**Proof.** For the first, $\digamma_{\mathrm{sesq}}(STu,v)=\digamma_{\mathrm{sesq}}(Tu,S^{\dagger}v)=\digamma_{\mathrm{sesq}}(u,T^{\dagger}S^{\dagger}v)$ shows that $T^{\dagger}S^{\dagger}$ satisfies the defining identity of $(ST)^{\dagger}$, and the adjoint is unique. For the second, read the defining identity with the roles of the two slots exchanged, $\digamma_{\mathrm{sesq}}(Tv,u)=\digamma_{\mathrm{sesq}}(v,T^{\dagger}u)$, and apply $\varsigma$; the sesqui-symmetry $\varsigma\bigl(\digamma_{\mathrm{sesq}}(a,b)\bigr)=\digamma_{\mathrm{sesq}}(b,a)$ turns the two sides into $\digamma_{\mathrm{sesq}}(u,Tv)=\digamma_{\mathrm{sesq}}(T^{\dagger}u,v)$, which is the defining identity of $(T^{\dagger})^{\dagger}$, so the two endomorphisms agree. For the third, $\digamma_{\mathrm{sesq}}(\lambda Tu,v)=\lambda\,\digamma_{\mathrm{sesq}}(Tu,v)=\lambda\,\digamma_{\mathrm{sesq}}(u,T^{\dagger}v)$, and $\lambda\,\digamma_{\mathrm{sesq}}(u,w)=\digamma_{\mathrm{sesq}}\bigl(u,\varsigma(\lambda)w\bigr)$ by the second slot's rule, so $\varsigma(\lambda)T^{\dagger}$ is the adjoint of $\lambda T$. The last statement is $\digamma_{\mathrm{sesq}}(u,v)=\digamma_{\mathrm{sesq}}(u,\mathrm{id}\,v)$.
 
 **Corollary (the involution, and the sesqualgebra).** The adjoint operation $T\mapsto T^{\dagger}$ is a $\varsigma$-semilinear anti-automorphism of order two of $E$; with it, $E$ is a sesqualgebra over $R$ with the base involution $\varsigma$, in the sense of *Sesqualgebras*. Its fixed elements are the **Hermitian endomorphisms**, $T^{\dagger}=T$, and the endomorphisms on which the adjoint acts as $-1$, $T^{\dagger}=-T$, are the **anti-Hermitian** ones.
 
@@ -50,7 +50,7 @@ $$
 
 ### The Conjugate-Linear Slot
 
-**Remark (where the twist sits).** The scalar law $(\lambda T)^{\dagger}=\varsigma(\lambda)T^{\dagger}$ is the trace of the form's second slot, and it is the whole difference between this involution and the conjugate of an ordinary bilinear adjoint. Read on the algebra, the involution is $\varsigma$-semilinear; read on the module, the adjoint value $T^{\dagger}$ is again an $R$-linear endomorphism, since $\Phi\bigl(u,T^{\dagger}(\lambda v)\bigr)=\Phi(Tu,\lambda v)=\varsigma(\lambda)\Phi(u,T^{\dagger}v)=\Phi(u,\lambda T^{\dagger}v)$ gives $T^{\dagger}(\lambda v)=\lambda T^{\dagger}v$, so it is the assignment $T\mapsto T^{\dagger}$ that carries the twist and not its values. The adjoint depends on the module together with the form, and not on the module alone. When $\varsigma=\mathrm{id}$ the twist disappears and the involution is $R$-linear, and then $E$ is an involutive algebra in the bilinear sense of *The Adjoint in an Involutive Algebra*.
+**Remark (where the twist sits).** The scalar law $(\lambda T)^{\dagger}=\varsigma(\lambda)T^{\dagger}$ is the trace of the form's second slot, and it is the whole difference between this involution and the conjugate of an ordinary bilinear adjoint. Read on the algebra, the involution is $\varsigma$-semilinear; read on the module, the adjoint value $T^{\dagger}$ is again an $R$-linear endomorphism, since $\digamma_{\mathrm{sesq}}\bigl(u,T^{\dagger}(\lambda v)\bigr)=\digamma_{\mathrm{sesq}}(Tu,\lambda v)=\varsigma(\lambda)\digamma_{\mathrm{sesq}}(u,T^{\dagger}v)=\digamma_{\mathrm{sesq}}(u,\lambda T^{\dagger}v)$ gives $T^{\dagger}(\lambda v)=\lambda T^{\dagger}v$, so it is the assignment $T\mapsto T^{\dagger}$ that carries the twist and not its values. The adjoint depends on the module together with the form, and not on the module alone. When $\varsigma=\mathrm{id}$ the twist disappears and the involution is $R$-linear, and then $E$ is an involutive algebra in the bilinear sense of *The Adjoint in an Involutive Algebra*.
 
 ## The Sesquilinear Structure
 
@@ -118,17 +118,17 @@ where $\alpha_{U^{2}}(T)=U^{2}\,T\,(U^{2})^{\dagger}$. Consequently $\sigma_{U}$
 
 ### The Complex Matrices
 
-Let $R=\mathbb{C}$ with $\varsigma$ the conjugation, $M=\mathbb{C}^{n}$ with the form $\Phi(u,v)=\sum_{i}u_{i}\overline{v_{i}}$, and $E=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{n})=M_{n}(\mathbb{C})$ with the composition of matrices. The form is perfect and sesqui-symmetric, and the adjoint defined by $\Phi(Tu,v)=\Phi(u,T^{\dagger}v)$ is the **conjugate transpose**, $T^{\dagger}=T^{*}$, because $\Phi(Tu,v)=(Tu)^{T}\overline{v}=u^{T}T^{T}\overline{v}$ while $\Phi(u,T^{*}v)=u^{T}\overline{T^{*}v}=u^{T}\overline{T^{*}}\,\overline{v}$ and $\overline{T^{*}}=T^{T}$. So the scalar law reads $(\lambda T)^{\dagger}=\overline{\lambda}\,T^{*}$: the involution on $M_{n}(\mathbb{C})$ is the conjugate transpose, the endomorphism algebra is the sesqualgebra $M_{n}(\mathbb{C})$ of *Matrix Sesqualgebras*, its derived product is $S\star T=ST^{*}$, and its adjoint-type involutions are $\sigma_{U}(T)=UT^{*}U^{*}$ for a unitary matrix $U$, an involution exactly when $U^{2}$ is a scalar matrix.
+Let $R=\mathbb{C}$ with $\varsigma$ the conjugation, $M=\mathbb{C}^{n}$ with the form $\digamma_{\mathrm{sesq}}(u,v)=\sum_{i}u_{i}\overline{v_{i}}$, and $E=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{n})=M_{n}(\mathbb{C})$ with the composition of matrices. The form is perfect and sesqui-symmetric, and the adjoint defined by $\digamma_{\mathrm{sesq}}(Tu,v)=\digamma_{\mathrm{sesq}}(u,T^{\dagger}v)$ is the **conjugate transpose**, $T^{\dagger}=T^{*}$, because $\digamma_{\mathrm{sesq}}(Tu,v)=(Tu)^{T}\overline{v}=u^{T}T^{T}\overline{v}$ while $\digamma_{\mathrm{sesq}}(u,T^{*}v)=u^{T}\overline{T^{*}v}=u^{T}\overline{T^{*}}\,\overline{v}$ and $\overline{T^{*}}=T^{T}$. So the scalar law reads $(\lambda T)^{\dagger}=\overline{\lambda}\,T^{*}$: the involution on $M_{n}(\mathbb{C})$ is the conjugate transpose, the endomorphism algebra is the sesqualgebra $M_{n}(\mathbb{C})$ of *Matrix Sesqualgebras*, its derived product is $S\star T=ST^{*}$, and its adjoint-type involutions are $\sigma_{U}(T)=UT^{*}U^{*}$ for a unitary matrix $U$, an involution exactly when $U^{2}$ is a scalar matrix.
 
 ### The Quaternion Matrices
 
 Let $\mathbb{H}$ be the division ring of the quaternions with its conjugation $\varsigma_{\mathbb{H}}$, and let the base be $R=\mathbb{R}$ with the trivial involution $\varsigma=\mathrm{id}$. The module is $\mathbb{H}^{n}$ read as a right $\mathbb{H}$-module, and the form is the $\mathbb{H}$-valued **quaternionic Hermitian form**
 
 $$
-\Phi(u,v)=\sum_{i}\overline{u_{i}}\,v_{i} ,
+\digamma_{\mathrm{sesq}}(u,v)=\sum_{i}\overline{u_{i}}\,v_{i} ,
 $$
 
-conjugate-linear in its first slot for $\varsigma_{\mathbb{H}}$ and $\mathbb{H}$-linear in its second, with $\Phi(v,u)=\overline{\Phi(u,v)}$. The form takes its values in $\mathbb{H}$ and not in the base ring, so this case sits outside the commutative framework of the article; it is the mirror of the convention used above, and over the noncommutative coefficients the mirror is forced: with the linearity in the first slot the two sides of the defining identity differ by the commutators of the entries of $T$ with the coordinates, whereas with the conjugate-linear first slot the identity holds term by term. The endomorphism algebra is $E=\operatorname{End}_{\mathbb{H}}(\mathbb{H}^{n})=M_{n}(\mathbb{H})$, and the adjoint is the **conjugate transpose**
+conjugate-linear in its first slot for $\varsigma_{\mathbb{H}}$ and $\mathbb{H}$-linear in its second, with $\digamma_{\mathrm{sesq}}(v,u)=\overline{\digamma_{\mathrm{sesq}}(u,v)}$. The form takes its values in $\mathbb{H}$ and not in the base ring, so this case sits outside the commutative framework of the article; it is the mirror of the convention used above, and over the noncommutative coefficients the mirror is forced: with the linearity in the first slot the two sides of the defining identity differ by the commutators of the entries of $T$ with the coordinates, whereas with the conjugate-linear first slot the identity holds term by term. The endomorphism algebra is $E=\operatorname{End}_{\mathbb{H}}(\mathbb{H}^{n})=M_{n}(\mathbb{H})$, and the adjoint is the **conjugate transpose**
 
 $$
 T^{\dagger}=\overline{T}^{T} .
@@ -138,7 +138,7 @@ The base involution is trivial, $\varsigma=\mathrm{id}$, so the scalar law is $(
 
 ### The Biquaternion Algebra
 
-Let $\mathbb{B}=\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}$ be the biquaternion algebra, a $\mathbb{C}$-algebra of complex rank four generated by $1,i,j,k$ with $i^{2}=j^{2}=k^{2}=-1$ and $ij=k$. With $R=\mathbb{C}$, $\varsigma$ the conjugation and the module $M=\mathbb{B}$ read over $\mathbb{C}$, let $*$ be the antilinear conjugation of $\mathbb{B}$, the one that negates $i,j,k$, and let $\tau$ be the trace functional with $\tau(\zeta^{*})=\varsigma\bigl(\tau(\zeta)\bigr)$, as in *The Sesquilinear Adjoint Operator*; then $\Phi(\zeta,\eta)=\tau(\zeta\eta^{*})$ is a perfect sesquilinear form, and the adjoint against it makes $E=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ a sesqualgebra over $\mathbb{C}$. The Hermitian form of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* is this same pairing with the two slots exchanged, conjugate-linear in the first rather than in the second; the exchange leaves the adjoint unchanged, both forms giving the conjugate transpose. The algebra $\mathbb{B}$ is isomorphic to the complex matrices $M_{2}(\mathbb{C})$, so the endomorphism algebra is the matrix algebra over the coordinate space of $\mathbb{B}$, and by *Introduction to the Algebra of Biquaternions* one has
+Let $\mathbb{B}=\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}$ be the biquaternion algebra, a $\mathbb{C}$-algebra of complex rank four generated by $1,i,j,k$ with $i^{2}=j^{2}=k^{2}=-1$ and $ij=k$. With $R=\mathbb{C}$, $\varsigma$ the conjugation and the module $M=\mathbb{B}$ read over $\mathbb{C}$, let $*$ be the antilinear conjugation of $\mathbb{B}$, the one that negates $i,j,k$, and let $\tau$ be the trace functional with $\tau(\zeta^{*})=\varsigma\bigl(\tau(\zeta)\bigr)$, as in *The Sesquilinear Adjoint Operator*; then $\digamma_{\mathrm{sesq}}(\zeta,\eta)=\tau(\zeta\eta^{*})$ is a perfect sesquilinear form, and the adjoint against it makes $E=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ a sesqualgebra over $\mathbb{C}$. The Hermitian form of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* is this same pairing with the two slots exchanged, conjugate-linear in the first rather than in the second; the exchange leaves the adjoint unchanged, both forms giving the conjugate transpose. The algebra $\mathbb{B}$ is isomorphic to the complex matrices $M_{2}(\mathbb{C})$, so the endomorphism algebra is the matrix algebra over the coordinate space of $\mathbb{B}$, and by *Introduction to the Algebra of Biquaternions* one has
 
 $$
 \operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_{4}(\mathbb{C}) ,
@@ -148,7 +148,7 @@ the complex matrices of order four. The sesquilinear structure of the case is th
 
 ## Summary
 
-The adjoint of an endomorphism of a module with a perfect sesquilinear form is defined by $\Phi(Tu,v)=\Phi(u,T^{\dagger}v)$; it exists and is unique, and it is a $\varsigma$-semilinear anti-automorphism of order two of the endomorphism algebra,
+The adjoint of an endomorphism of a module with a perfect sesquilinear form is defined by $\digamma_{\mathrm{sesq}}(Tu,v)=\digamma_{\mathrm{sesq}}(u,T^{\dagger}v)$; it exists and is unique, and it is a $\varsigma$-semilinear anti-automorphism of order two of the endomorphism algebra,
 
 $$
 (ST)^{\dagger}=T^{\dagger}S^{\dagger},\qquad (T^{\dagger})^{\dagger}=T,\qquad (\lambda T)^{\dagger}=\varsigma(\lambda)\,T^{\dagger} .
@@ -164,9 +164,9 @@ The worked cases are the complex matrices, where the adjoint is the conjugate tr
 
 | symbol | meaning |
 |---|---|
-| $\Phi(u,v)$ | the perfect sesquilinear form, $R$-linear in $u$, $\varsigma$-semilinear in $v$ |
+| $\digamma_{\mathrm{sesq}}(u,v)$ | the perfect sesquilinear form, $R$-linear in $u$, $\varsigma$-semilinear in $v$ |
 | $E=\operatorname{End}_{R}(M)$ | the endomorphism algebra of the module |
-| $T^{\dagger}$ | the adjoint, defined by $\Phi(Tu,v)=\Phi(u,T^{\dagger}v)$ |
+| $T^{\dagger}$ | the adjoint, defined by $\digamma_{\mathrm{sesq}}(Tu,v)=\digamma_{\mathrm{sesq}}(u,T^{\dagger}v)$ |
 | $(ST)^{\dagger}=T^{\dagger}S^{\dagger}$, $(T^{\dagger})^{\dagger}=T$ | the anti-automorphism law and the order two law |
 | $(\lambda T)^{\dagger}=\varsigma(\lambda)T^{\dagger}$ | the conjugate-linear slot |
 | $S\star T=ST^{\dagger}$ | the derived product |

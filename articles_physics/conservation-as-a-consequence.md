@@ -8,7 +8,7 @@ The corpus has a strong statement to make about conservation. *Energy and Inform
 
 **The difficulty is the word "divergence".** On the flat frame the two candidates coincide: the ordinary divergence $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}$ and the covariant one $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}$ are the same number, because the connection vanishes. On a curved frame they are not, and the corpus's identity, being a statement about $\partial$, gives the first. The first is not the conservation law. It is the force density.
 
-**The verification is quantitative.** For a static fluid in a weak field, with $\Phi=-GM/r$ and the pressure in hydrostatic balance, the ordinary divergence of the stress in the radial slot is $p'=-\rho\Phi'=-4.0\times10^{-4}$ at $r=0.5$ with $GM=10^{-3}$, while the covariant divergence is $2.4\times10^{-5}$ — a relative $6\times10^{-3}$, which is the size of $\Phi$ itself. So the covariant divergence vanishes at the order the fluid is balanced and the ordinary one does not, and the difference is the connection.
+**The verification is quantitative.** For a static fluid in a weak field, with $\xi_{\mathrm{grv}}=-GM/r$ and the pressure in hydrostatic balance, the ordinary divergence of the stress in the radial slot is $p'=-\rho\xi_{\mathrm{grv}}'=-4.0\times10^{-4}$ at $r=0.5$ with $GM=10^{-3}$, while the covariant divergence is $2.4\times10^{-5}$ — a relative $6\times10^{-3}$, which is the size of $\xi_{\mathrm{grv}}$ itself. So the covariant divergence vanishes at the order the fluid is balanced and the ordinary one does not, and the difference is the connection.
 
 **That is what this article resolves, and it does so without weakening the corpus.** In Riemann normal coordinates at a point the connection vanishes, so $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$ at that point *is* $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$. The corpus's identity is therefore pointwise correct, and the global statement needs the connection that the corpus does not derive. Conservation is a consequence — of the matter action's invariance — and the passage from consequence to law costs one object, the connection, which is the same object the gravitational half would supply.
 
@@ -63,9 +63,9 @@ So the corpus's conservation laws are *flat-frame* results, exact there and not 
 
 **The physical statement, first.** On a curved frame the ordinary divergence of the stress is not zero and should not be. It is the force density: the rate at which energy and momentum are exchanged with the gravitational field. A fluid in hydrostatic balance has a pressure gradient, and $\partial_{r}T_{rr}=p'$ is nonzero, and it must be — the pressure gradient is what holds the fluid up. The law that vanishes is the covariant one, $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$, whose radial component is the balance of the pressure gradient against the weight.
 
-**The verification.** A static, spherically symmetric fluid in the weak field, with $\Phi=-GM/r$, $g_{00}=-(1+2\Phi)$, $g_{\imath\jmath}=(1-2\Phi)\delta_{\imath\jmath}$, and a pressure in hydrostatic balance, $p'=-\rho\Phi'$:
+**The verification.** A static, spherically symmetric fluid in the weak field, with $\xi_{\mathrm{grv}}=-GM/r$, $g_{00}=-(1+2\xi_{\mathrm{grv}})$, $g_{\imath\jmath}=(1-2\xi_{\mathrm{grv}})\delta_{\imath\jmath}$, and a pressure in hydrostatic balance, $p'=-\rho\xi_{\mathrm{grv}}'$:
 
-| $r$ | $\Phi$ | $p'=-\rho\Phi'$ | $\partial\!\cdot T$ (radial slot) | $\nabla\!\cdot T$ (radial slot) | ratio |
+| $r$ | $\xi_{\mathrm{grv}}$ | $p'=-\rho\xi_{\mathrm{grv}}'$ | $\partial\!\cdot T$ (radial slot) | $\nabla\!\cdot T$ (radial slot) | ratio |
 | --- | --- | --- | --- | --- | --- |
 | $0.2$ | $-5.0\times10^{-3}$ | $-2.50\times10^{-2}$ | $-2.45\times10^{-2}$ | $3.8\times10^{-4}$ | $1.5\times10^{-2}$ |
 | $0.5$ | $-2.0\times10^{-3}$ | $-4.00\times10^{-3}$ | $-3.97\times10^{-3}$ | $2.4\times10^{-5}$ | $6.2\times10^{-3}$ |
@@ -73,9 +73,9 @@ So the corpus's conservation laws are *flat-frame* results, exact there and not 
 
 Two things in the table are worth reading.
 
-*The ordinary divergence is the pressure gradient.* Its value matches $p'=-\rho\Phi'$ to about one per cent, the residual being the $\mathcal{O}(\Phi)$ corrections to the metric's spatial part. So $\partial\!\cdot T$ is not small and is not an error: it is the force density, and on a curved frame the force it densities is gravity.
+*The ordinary divergence is the pressure gradient.* Its value matches $p'=-\rho\xi_{\mathrm{grv}}'$ to about one per cent, the residual being the $\mathcal{O}(\xi_{\mathrm{grv}})$ corrections to the metric's spatial part. So $\partial\!\cdot T$ is not small and is not an error: it is the force density, and on a curved frame the force it densities is gravity.
 
-*The covariant divergence is smaller by $|\Phi|$.* The ratio falls linearly as $GM$ is reduced — $6.5\times10^{-2}$, $6.2\times10^{-3}$, $7.0\times10^{-4}$, $1.6\times10^{-4}$ for $GM=10^{-2}$ down to $10^{-5}$ — which is exactly the behaviour of a quantity that vanishes at leading order and survives only at the next. So $\nabla\!\cdot T=0$ holds to the order at which the fluid is in balance, and $\partial\!\cdot T=0$ does not hold at any order.
+*The covariant divergence is smaller by $|\xi_{\mathrm{grv}}|$.* The ratio falls linearly as $GM$ is reduced — $6.5\times10^{-2}$, $6.2\times10^{-3}$, $7.0\times10^{-4}$, $1.6\times10^{-4}$ for $GM=10^{-2}$ down to $10^{-5}$ — which is exactly the behaviour of a quantity that vanishes at leading order and survives only at the next. So $\nabla\!\cdot T=0$ holds to the order at which the fluid is in balance, and $\partial\!\cdot T=0$ does not hold at any order.
 
 **The reading.** The corpus's identity $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$ is the statement that no force acts. On a flat frame that is the conservation law, because no force does act. On a curved frame a force does act — gravity — and the identity fails, not because the identity is wrong but because its hypothesis is. The covariant law is the statement that the *total* force including gravity vanishes, and it is a different statement with a different derivation.
 
@@ -96,7 +96,7 @@ So the corpus's identity, evaluated in Riemann normal coordinates at a point, *i
 
 *The identity is nevertheless the right statement for the source dictionary.* The first article's dictionary never used conservation. $\delta S/\delta E_{\imath a}=\sqrt{|g|}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ is an off-shell identity; it holds whether or not the matter is on shell and whether or not conservation holds. Conservation is a *consequence* of the matter action's symmetry, and the source is a derivative of the matter action; the two are independent, which is why the section's logic did not need this article until now.
 
-*The identity's failure on a frame is the framework's failure, restated in one line.* The corpus can write $\partial\!\cdot T=0$ and can verify it flat; it cannot derive $\nabla\!\cdot T=0$, because that needs either $\mathrm{Diff}(M)$ or the Bianchi identity, and it has neither. The table above is that sentence made numerical: the missing term is $6\times10^{-3}$ of the pressure gradient at $|\Phi|=2\times10^{-3}$, and it is the connection.
+*The identity's failure on a frame is the framework's failure, restated in one line.* The corpus can write $\partial\!\cdot T=0$ and can verify it flat; it cannot derive $\nabla\!\cdot T=0$, because that needs either $\mathrm{Diff}(M)$ or the Bianchi identity, and it has neither. The table above is that sentence made numerical: the missing term is $6\times10^{-3}$ of the pressure gradient at $|\xi_{\mathrm{grv}}|=2\times10^{-3}$, and it is the connection.
 
 ## The Four Laws and Their Frame Versions
 
@@ -120,8 +120,8 @@ Two entries deserve a sentence.
 **Established.**
 
 1. The corpus's conservation laws are Noether consequences of a single identity, and the hypothesis that identity uses is a *constant* translation — a symmetry of the flat frame and not of a general one.
-2. On a curved frame the ordinary divergence of the stress is the force density, not zero: verified at $p'=-\rho\Phi'$ to one per cent for a fluid in hydrostatic balance.
-3. The covariant divergence vanishes at the order the balance holds, with the residual a relative $|\Phi|$: verified across four decades of $GM$.
+2. On a curved frame the ordinary divergence of the stress is the force density, not zero: verified at $p'=-\rho\xi_{\mathrm{grv}}'$ to one per cent for a fluid in hydrostatic balance.
+3. The covariant divergence vanishes at the order the balance holds, with the residual a relative $|\xi_{\mathrm{grv}}|$: verified across four decades of $GM$.
 4. The two agree at a point in Riemann normal coordinates, so the corpus's identity is pointwise correct and globally insufficient.
 5. The four laws' frame versions differ from their flat forms in the connection, and two of them — translation and rotation — end at the same open object.
 
@@ -135,7 +135,7 @@ Two entries deserve a sentence.
 
 Conservation is a consequence, not an axiom: the corpus derives four laws from one identity, and the identity is the invariance of the matter action under a one-parameter family of transformations. That much is right and it is what allows the source dictionary to be stated without a conservation postulate.
 
-The hypothesis the identity uses is a constant translation, which is a symmetry of the flat frame only. On a curved frame the identity gives the ordinary divergence, and the ordinary divergence of a fluid's stress is its pressure gradient — the force density, not zero. Verified: $-3.97\times10^{-3}$ against the covariant $2.4\times10^{-5}$ at $|\Phi|=2\times10^{-3}$, the ratio being $|\Phi|$ itself and falling linearly as $GM$ is reduced.
+The hypothesis the identity uses is a constant translation, which is a symmetry of the flat frame only. On a curved frame the identity gives the ordinary divergence, and the ordinary divergence of a fluid's stress is its pressure gradient — the force density, not zero. Verified: $-3.97\times10^{-3}$ against the covariant $2.4\times10^{-5}$ at $|\xi_{\mathrm{grv}}|=2\times10^{-3}$, the ratio being $|\xi_{\mathrm{grv}}|$ itself and falling linearly as $GM$ is reduced.
 
 The two agree at a point in Riemann normal coordinates, so the corpus's statement is exact where the connection vanishes and needs the connection everywhere else. The covariant law is the one that holds, and it follows from either diffeomorphism invariance or the contracted Bianchi identity — both of which are on the gravitational side and both of which are absent.
 

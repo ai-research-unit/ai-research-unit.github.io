@@ -11,20 +11,20 @@ Two results, of different sizes.
 **The stress, and the equation of state as a ratio of squared leg norms.** For a homogeneous field on a frame,
 
 $$
-\Theta_{\imath\jmath}=\partial_{\imath}\phi\,\partial_{\jmath}\phi+G_{\imath\jmath}\mathcal L,
+\Theta_{\imath\jmath}=\partial_{\imath}\xi_{\mathrm{scl}}\,\partial_{\jmath}\xi_{\mathrm{scl}}+G_{\imath\jmath}\mathcal L,
 \qquad
-\rho=\tfrac12\dot\phi^{2}+V,
+\rho=\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V,
 \qquad
-p=\tfrac12\dot\phi^{2}-V,
+p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V,
 \qquad
-w=\frac{p}{\rho}=\frac{\dot\phi^{2}-2V}{\dot\phi^{2}+2V},
+w=\frac{p}{\rho}=\frac{\dot\xi_{\mathrm{scl}}^{2}-2V}{\dot\xi_{\mathrm{scl}}^{2}+2V},
 $$
 
-so that $w\to+1$ for a kinetic-dominated field and $w\to-1$ for a potential-dominated one, and $w$ passes through $+1/3$ exactly when $\dot\phi^{2}=4V$. The last value is where the corpus's trace collapse annihilates the source, and the scalar shows that this happens at one point of its trajectory and not on a set.
+so that $w\to+1$ for a kinetic-dominated field and $w\to-1$ for a potential-dominated one, and $w$ passes through $+1/3$ exactly when $\dot\xi_{\mathrm{scl}}^{2}=4V$. The last value is where the corpus's trace collapse annihilates the source, and the scalar shows that this happens at one point of its trajectory and not on a set.
 
 **The dictionary is confirmed on the sector that has no spin.** The frame derivative was computed by finite differences on a non-diagonal frame and agrees with $\sqrt{|g|}\,\sum_{\jmath}\varepsilon_{\jmath}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ to $1.3\times10^{-10}$ relative, with the antisymmetric part of the recovered tensor at $1.2\times10^{-10}$ — that is, zero to the accuracy of the difference quotient.
 
-The article also records what the scalar cannot settle. The potential $V$ is a free function; the coupling of $\phi$ to the frame is transcription; and the scalar's own action contains no term that the algebra generates, so the sector confirms the dictionary and adds nothing to the action problem.
+The article also records what the scalar cannot settle. The potential $V$ is a free function; the coupling of $\xi_{\mathrm{scl}}$ to the frame is transcription; and the scalar's own action contains no term that the algebra generates, so the sector confirms the dictionary and adds nothing to the action problem.
 
 ## Conventions
 

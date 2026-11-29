@@ -45,11 +45,11 @@ $$
 **The two limits act on one row, and the second is the one that deletes rather than corrects.**
 
 $$
-\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi
+\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
 \;\xrightarrow{\ \hbar\to0\ }\;
-\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi\Big|_{\text{tree}}
+\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
 \;\xrightarrow{\ v/c\to0\ }\;
-\psi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi .
+\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
 $$
 
 **The first arrow leaves a classical spinning particle**: a worldline, a four-velocity, a spin four-vector with $s\cdot u=0$, and the BMT equation for its precession. **The second expands the BMT equation and the spin** into powers of $v/c$, and the precession splits into two pieces with different origins and opposite signs:

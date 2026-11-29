@@ -38,16 +38,16 @@ $$
 B-L=\pm\tfrac43,\qquad Q=\tfrac12(B-L)=\pm\tfrac23 .
 $$
 
-**The theorem.** Let $\lvert\psi\rangle$ be any state with zero triality built from sextet states — in particular any singlet. Then
+**The theorem.** Let $\lvert\Xi\rangle$ be any state with zero triality built from sextet states — in particular any singlet. Then
 
 $$
-Q(\psi)\in2\mathbb Z .
+Q(\Xi)\in2\mathbb Z .
 $$
 
-**Proof.** Suppose $\psi$ contains $n$ sextet constituents of charge $+\tfrac23$ and $m$ of charge $-\tfrac23$. Its charge is
+**Proof.** Suppose $\Xi$ contains $n$ sextet constituents of charge $+\tfrac23$ and $m$ of charge $-\tfrac23$. Its charge is
 
 $$
-Q(\psi)=\tfrac23\,(n-m) .
+Q(\Xi)=\tfrac23\,(n-m) .
 $$
 
 **Strong-sector neutrality requires zero triality**, and each sextet member carries triality $+1$ or $-1$, so
@@ -59,7 +59,7 @@ $$
 **Substituting,**
 
 $$
-Q(\psi)=\tfrac23\cdot3k=2k\in2\mathbb Z . \qquad\square
+Q(\Xi)=\tfrac23\cdot3k=2k\in2\mathbb Z . \qquad\square
 $$
 
 **Read the theorem.** The smallest non-zero charges available to a singlet built from sextets are $\pm2$, $\pm4$, and so on. **The charge $\pm1$ is not merely difficult to reach; it is not in the arithmetic.**

@@ -148,7 +148,7 @@ The twelve algebraic structures carry no code at all. A product is written by it
 
 **The indexed form of λ is gone.** Every indexed λ that named a spectrum is now η, and every λ that named a scale or an operator is now a digamma with a long subscript. The letter λ is left with the wavelength, the Gell–Mann matrices, the Wolfenstein parameter and the spinor column, and nothing else.
 
-**The italic $\varphi$ and $\psi$ are not available for a scalar.** They are the material and the informational sector, and a sector is written as a subscript, $\tilde\Xi_\Phi$ and $\tilde\Xi_\Psi$, never as a bare scalar in a display. A phi or a psi standing alone in a formula is a defect.
+**The lowercase $\varphi$ and $\psi$ are not available for anything.** The two sectors are the uppercase $\Phi$ and $\Psi$, and a sector is written as a subscript, $\tilde{Ξ}_\Phi$ and $\tilde{Ξ}_\Psi$, never as a bare scalar in a display. A lowercase phi or psi standing alone in a formula is a defect, and so is a lowercase phi or psi anywhere, including in the slot of a sector.
 
 **A scalar with no name yet takes the same shape.** It takes $\digamma$ with a subscript that states its sense, and the subscript is written even when the sense seems obvious from the surrounding line. Two other letters are already committed and stay: $\iota$ is the abstract homomorphism $\iota_{\mathrm{Cl}}$, and $\varsigma$ alone is the second-slot conjugation, $\varsigma_{\imath}$.
 

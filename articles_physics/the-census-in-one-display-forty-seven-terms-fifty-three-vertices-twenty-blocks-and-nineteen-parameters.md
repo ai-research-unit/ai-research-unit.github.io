@@ -36,15 +36,15 @@ $$
 \underbrace{{}+\frac{M_Z^2}{v}h\,Z_\mu Z_\mu}_{8}
 \underbrace{{}+\frac{M_W^2}{v^2}h^2W_{+}_\mu W^{-\mu}}_{9}
 \underbrace{{}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu}_{10}\\[3pt]
-&{}+\underbrace{\sum_{f}\bar\psi_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f}_{13\text{–}24}
-\underbrace{{}-\sum_{f}m_f\bar\psi_f\psi_f}_{30\text{–}38}
-\underbrace{{}-\sum_{f}\frac{m_f}{v}h\,\bar\psi_f\psi_f}_{39\text{–}47}\\[3pt]
+&{}+\underbrace{\sum_{f}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f}_{13\text{–}24}
+\underbrace{{}-\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f}_{30\text{–}38}
+\underbrace{{}-\sum_{f}\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f}_{39\text{–}47}\\[3pt]
 &{}-\underbrace{g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq}_{25}
-\underbrace{{}-e\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\psi}_{26}\\[3pt]
+\underbrace{{}-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi}_{26}\\[3pt]
 &{}-\underbrace{\frac{g}{\sqrt2}\,\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L}_{27}
 \underbrace{{}-\frac{g}{\sqrt2}\,\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L}_{28}
 +\mathrm{h.c.}\\[3pt]
-&{}-\underbrace{\frac{g}{\cos\theta_W}\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\psi}_{29}.
+&{}-\underbrace{\frac{g}{\cos\theta_W}\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde\Xi}_{29}.
 \end{aligned}
 $$
 

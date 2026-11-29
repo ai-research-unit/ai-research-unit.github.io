@@ -37,7 +37,7 @@ $$
 $$
 and the form on the space of operators on operators is
 $$
-\langle\Phi,\Psi\rangle_{\mathcal{A}}=\operatorname{tr}\bigl(\Phi^{*}\Psi\bigr),
+\langle\digamma_{\mathrm{ope}},\digamma_{\mathrm{ope}}'\rangle_{\mathcal{A}}=\operatorname{tr}\bigl(\digamma_{\mathrm{ope}}^{*}\digamma_{\mathrm{ope}}'\bigr),
 $$
 with the adjoint taken with respect to the first form. The complex dimension is written $\dim_{\mathbb{C}}$, the rank of a matrix $\operatorname{rank}$, and the spectrum $\operatorname{spec}$.
 
@@ -51,7 +51,7 @@ with the adjoint taken with respect to the first form. The complex dimension is 
 |---|---|---|---|---|
 | elements | an element $Q$ of $\mathbb{B}$ | $4$ | $8$ | none; the element is a column |
 | operators | $S\in V$ | $16$ | $32$ | $4\times4$ in the words $L_\mu$, $R_\nu$ |
-| operators on operators | $\Phi\in\mathcal{A}$ | $256$ | $512$ | $16\times16$ in the sixteen words $W_{\mu\nu}$ |
+| operators on operators | $\digamma_{\mathrm{ope}}\in\mathcal{A}$ | $256$ | $512$ | $16\times16$ in the sixteen words $W_{\mu\nu}$ |
 
 **What the third level adds.** Two things, and nothing else. The first is size: an array of order sixteen has two hundred and fifty-six entries, and the product, the trace, the determinant and the spectrum of a two-sided operator follow the rules of the Kronecker product. The second is that the carrier now has an algebra structure of its own, so the operators on it include the regular representation, the derivations and the conjugations, and those three families have no counterpart at the level of the elements.
 
@@ -68,11 +68,11 @@ $$
 
 *Proof.* Two words whose nonzero positions differ are orthogonal, since no position carries two nonzero entries of the two, so every term of the trace vanishes. The sixteen words fall into four groups of four, one group for each possible support: the diagonal, and the three pairings of the four indices into two pairs. Within a group the four words differ only in the signs of the four positions, and the four sign vectors are pairwise orthogonal, which a check of the four groups settles. So distinct words are orthogonal, each word has norm four because it has four entries $\pm1$, and the sixteen independent elements of a space of dimension sixteen are a basis.
 
-**Definition (the array).** The **array** of an operator $\Phi$ on the operator space is the $16\times16$ matrix of its values on the words,
+**Definition (the array).** The **array** of an operator $\digamma_{\mathrm{ope}}$ on the operator space is the $16\times16$ matrix of its values on the words,
 $$
-[\Phi]_{(\mu\nu),(\rho\sigma)}=\tfrac14\operatorname{tr}\bigl(W_{\mu\nu}^{\mathsf T}\,\Phi(W_{\rho\sigma})\bigr),
+[\digamma_{\mathrm{ope}}]_{(\mu\nu),(\rho\sigma)}=\tfrac14\operatorname{tr}\bigl(W_{\mu\nu}^{\mathsf T}\,\digamma_{\mathrm{ope}}(W_{\rho\sigma})\bigr),
 $$
-so that $\Phi(W_{\rho\sigma})=\sum_{\mu\nu}[\Phi]_{(\mu\nu),(\rho\sigma)}W_{\mu\nu}$. The row index is the image and the column index the source.
+so that $\digamma_{\mathrm{ope}}(W_{\rho\sigma})=\sum_{\mu\nu}[\digamma_{\mathrm{ope}}]_{(\mu\nu),(\rho\sigma)}W_{\mu\nu}$. The row index is the image and the column index the source.
 
 **The reading.** The definition is the definition of a matrix in a basis, written with the Hilbert–Schmidt form because the words are orthogonal but not of unit norm. The factor $\tfrac14$ is the square of the norm of a word.
 
@@ -100,9 +100,9 @@ and it has four entries $\pm\tfrac12$ in each row and in each column.
 
 *Proof.* The inner product of two columns of $P$ is $\tfrac14\operatorname{tr}(W_{\mu\nu}^{\mathsf T}W_{\rho\sigma})=\delta$, by the orthogonality of the words; a square matrix with orthonormal columns is orthogonal, and then its rows are orthonormal too, so each row has four entries $\pm\tfrac12$, since the entries are $0$ and $\pm\tfrac12$ and the row norm is one.
 
-**Corollary (the two arrays of one operator).** For an operator $\Phi$ with array $[\Phi]_{E}$ in the matrix units and array $[\Phi]_{W}$ in the words,
+**Corollary (the two arrays of one operator).** For an operator $\digamma_{\mathrm{ope}}$ with array $[\digamma_{\mathrm{ope}}]_{E}$ in the matrix units and array $[\digamma_{\mathrm{ope}}]_{W}$ in the words,
 $$
-[\Phi]_{W}=C^{-1}[\Phi]_{E}\,C=P^{\mathsf T}[\Phi]_{E}P .
+[\digamma_{\mathrm{ope}}]_{W}=C^{-1}[\digamma_{\mathrm{ope}}]_{E}\,C=P^{\mathsf T}[\digamma_{\mathrm{ope}}]_{E}P .
 $$
 
 *Proof.* The columns of $C$ are the coordinates of the words in the unit basis, so the array changes by $C^{-1}(\cdot)C$. Since $C=2P$ and $P$ is orthogonal, the two scalings cancel and the expression in $P$ is the same.
@@ -202,7 +202,7 @@ of dimensions $225+15+15+1$. The left copy is the sum of the second summand and 
 
 **Proposition (the double centraliser).** The commutant of the left copy in $\mathcal{A}$ is the right copy, and conversely, so each family is the centraliser of the other.
 
-*Proof.* Let $\Phi$ commute with every $\Lambda_A$. Then $\Phi(AS)=A\Phi(S)$ for all $A$ and $S$, and the choice $A=S$ with $S$ replaced by the identity gives $\Phi(S)=S\,\Phi(\mathrm{I})$. So $\Phi=\Rho_B$ with $B=\Phi(\mathrm{I})$. The converse is the commutation $L_AR_B=R_BL_A$.
+*Proof.* Let $\digamma_{\mathrm{ope}}$ commute with every $\Lambda_A$. Then $\digamma_{\mathrm{ope}}(AS)=A\digamma_{\mathrm{ope}}(S)$ for all $A$ and $S$, and the choice $A=S$ with $S$ replaced by the identity gives $\digamma_{\mathrm{ope}}(S)=S\,\digamma_{\mathrm{ope}}(\mathrm{I})$. So $\digamma_{\mathrm{ope}}=\Rho_B$ with $B=\digamma_{\mathrm{ope}}(\mathrm{I})$. The converse is the commutation $L_AR_B=R_BL_A$.
 
 ## The Derivations and the Fifteen
 
@@ -275,7 +275,7 @@ $$
 $$
 five hundred and twelve real dimensions of endomorphisms of the operator space, two hundred and fifty-six of anti-Hermitian ones, thirty of derivations, and fifteen of anti-Hermitian derivations.
 
-*Proof.* The space $\mathcal{A}$ of complex dimension $256$ has real dimension $512$. An anti-Hermitian operator on it is a matrix of order sixteen with $\Phi^{*}=-\Phi$: the sixteen diagonal entries are purely imaginary and the one hundred and twenty off-diagonal pairs are conjugate, so the count is $16+2\cdot120=256$. The derivations of a full matrix algebra are the inner ones, $\mathrm{ad}_K$ with $K$ of order four, of complex dimension fifteen and real dimension thirty; the anti-Hermitian ones among them are the fifteen real dimensions of $\mathfrak{su}(4)$.
+*Proof.* The space $\mathcal{A}$ of complex dimension $256$ has real dimension $512$. An anti-Hermitian operator on it is a matrix of order sixteen with $\digamma_{\mathrm{ope}}^{*}=-\digamma_{\mathrm{ope}}$: the sixteen diagonal entries are purely imaginary and the one hundred and twenty off-diagonal pairs are conjugate, so the count is $16+2\cdot120=256$. The derivations of a full matrix algebra are the inner ones, $\mathrm{ad}_K$ with $K$ of order four, of complex dimension fifteen and real dimension thirty; the anti-Hermitian ones among them are the fifteen real dimensions of $\mathfrak{su}(4)$.
 
 ## The Generators in the Axis-Free Matrices $L$ and $R$
 
@@ -554,7 +554,7 @@ $$
 
 **Proposition (the length).** Every operator on the operator space is a sum of two-sided products, and the least number of them is the rank of its $16\times16$ array. So the length takes the values $1$ to $16$ and is a property of the array alone.
 
-*Proof.* An expansion $\Phi=\sum_k\Theta_{A_k,B_k}$ is an expansion of the array as $\sum_k A_k\otimes B_k^{\mathsf T}$, and the least number of terms in such an expansion of a tensor in $M_4\otimes M_4$ is the rank of the matricised tensor, which is the array itself.
+*Proof.* An expansion $\digamma_{\mathrm{ope}}=\sum_k\Theta_{A_k,B_k}$ is an expansion of the array as $\sum_k A_k\otimes B_k^{\mathsf T}$, and the least number of terms in such an expansion of a tensor in $M_4\otimes M_4$ is the rank of the matricised tensor, which is the array itself.
 
 **Corollary (the two invariants measure different things).** A single product has length one and rank $\operatorname{rank}A\cdot\operatorname{rank}B$, which runs over the nine nonzero values; so the length does not determine the rank. The identity has length one and rank sixteen, and a product of two projections of rank two has length one and rank four.
 
@@ -586,12 +586,12 @@ The ladder is $512\to256\to30\to15$. Every operator on the operator space is a s
 | $W_{\mu\nu}$ | the word $L_\mu R_\nu=T_{e_\mu,e_\nu}$ |
 | $E_{ij}$ | the matrix unit of order four, $i,j$ standing for $t,x,y,z$ |
 | $P$ | the orthogonal change of basis, $P_{(\mu\nu),(ij)}=\tfrac12(W_{\mu\nu})_{ij}$ |
-| $[\Phi]_{W}$, $[\Phi]_{E}$ | the array of $\Phi$ in the words and in the matrix units |
+| $[\digamma_{\mathrm{ope}}]_{W}$, $[\digamma_{\mathrm{ope}}]_{E}$ | the array of $\digamma_{\mathrm{ope}}$ in the words and in the matrix units |
 | $\Theta_{A,B}$ | the two-sided operator $S\mapsto ASB$ |
 | $\Lambda_A$, $\Rho_B$ | the left and the right multipliers $S\mapsto AS$ and $S\mapsto SB$ |
 | $\mathrm{ad}_K$ | the derivation $S\mapsto KS-SK$ |
 | $\langle S,T\rangle$ | the form $\operatorname{tr}(S^{*}T)$ on $V$ |
-| $\langle\Phi,\Psi\rangle_{\mathcal{A}}$ | the form $\operatorname{tr}(\Phi^{*}\Psi)$ on $\mathcal{A}$ |
+| $\langle\digamma_{\mathrm{ope}},\digamma_{\mathrm{ope}}'\rangle_{\mathcal{A}}$ | the form $\operatorname{tr}(\digamma_{\mathrm{ope}}^{*}\digamma_{\mathrm{ope}}')$ on $\mathcal{A}$ |
 | $G_a$, $a=1,\dots,15$ | the fifteen generators in the words basis |
 | $A_{jk}$, $iS_{jk}$ | the twelve off-diagonal generators of the plane basis |
 | $iD$, $d_2$, $d_3$ | the three diagonal generators of the plane basis |

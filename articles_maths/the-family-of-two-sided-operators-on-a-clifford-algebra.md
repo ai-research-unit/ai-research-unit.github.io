@@ -16,7 +16,7 @@ The Clifford algebra, the fundamental relation and the parity grading are from *
 **Definition.** Let $\mathrm{J}$ be an automorphism of $\mathrm{Cl}(V,\mathfrak{Q})$ and let $c$ be an anti-automorphism, so that $c(xz)=c(z)c(x)$ and $c(1)=1$. For $x\in\mathrm{Cl}(V,\mathfrak{Q})$ the **two-sided operator** attached to the pair $(\mathrm{J},c)$ is the map
 
 $$
-\boxed{\;\Phi^{\mathrm{J},c}_x:\mathrm{Cl}(V,\mathfrak{Q})\longrightarrow\mathrm{Cl}(V,\mathfrak{Q}),\qquad \Phi^{\mathrm{J},c}_x(y)=\mathrm{J}(x)\,y\,c(x)\;}.
+\boxed{\;\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x:\mathrm{Cl}(V,\mathfrak{Q})\longrightarrow\mathrm{Cl}(V,\mathfrak{Q}),\qquad \digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x(y)=\mathrm{J}(x)\,y\,c(x)\;}.
 $$
 
 The left factor carries the element and the right factor carries its conjugate. The pairing of the two factors is what makes the family closed under composition.
@@ -24,30 +24,30 @@ The left factor carries the element and the right factor carries its conjugate. 
 **Remark.** Let $L_a(y)=ay$ and $R_b(y)=yb$ be left and right multiplication. These commute, and
 
 $$
-\Phi^{\mathrm{J},c}_x=L_{\mathrm{J}(x)}\circ R_{c(x)}.
+\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x=L_{\mathrm{J}(x)}\circ R_{c(x)}.
 $$
 
 Every member of the family is thus the product of a left translation and a right translation, and each is an $F$-linear endomorphism of the algebra.
 
 ### Multiplicativity
 
-**Proposition.** Let $\mathrm{J}$ be an automorphism and $c$ an anti-automorphism. Then $\Phi^{\mathrm{J},c}_{xz}=\Phi^{\mathrm{J},c}_x\circ\Phi^{\mathrm{J},c}_z$ for all $x,z\in\mathrm{Cl}(V,\mathfrak{Q})$.
+**Proposition.** Let $\mathrm{J}$ be an automorphism and $c$ an anti-automorphism. Then $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_{xz}=\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x\circ\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_z$ for all $x,z\in\mathrm{Cl}(V,\mathfrak{Q})$.
 
 **Proof.** Evaluating the composition on $y$ and using the two defining properties of the pair,
 
 $$
-\Phi^{\mathrm{J},c}_x\bigl(\Phi^{\mathrm{J},c}_z(y)\bigr)=\mathrm{J}(x)\bigl(\mathrm{J}(z)\,y\,c(z)\bigr)c(x)=\mathrm{J}(xz)\,y\,\bigl(c(z)c(x)\bigr)=\mathrm{J}(xz)\,y\,c(xz).
+\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x\bigl(\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_z(y)\bigr)=\mathrm{J}(x)\bigl(\mathrm{J}(z)\,y\,c(z)\bigr)c(x)=\mathrm{J}(xz)\,y\,\bigl(c(z)c(x)\bigr)=\mathrm{J}(xz)\,y\,c(xz).
 $$
 
-**Remark.** The assignment $x\mapsto\Phi^{\mathrm{J},c}_x$ is a homomorphism from the multiplicative monoid of $\mathrm{Cl}(V,\mathfrak{Q})$ to the endomorphisms of $\mathrm{Cl}(V,\mathfrak{Q})$. When the right factor is the inverse the assignment is defined on the invertibles and is a homomorphism of the group of invertibles. It is the multiplicativity that lets a composite of two operators be read off from the product of the two elements: it is why the product of two reflections is computed from the product of the two reflecting vectors, and why the image of the group of invertibles is a group of isometries.
+**Remark.** The assignment $x\mapsto\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x$ is a homomorphism from the multiplicative monoid of $\mathrm{Cl}(V,\mathfrak{Q})$ to the endomorphisms of $\mathrm{Cl}(V,\mathfrak{Q})$. When the right factor is the inverse the assignment is defined on the invertibles and is a homomorphism of the group of invertibles. It is the multiplicativity that lets a composite of two operators be read off from the product of the two elements: it is why the product of two reflections is computed from the product of the two reflecting vectors, and why the image of the group of invertibles is a group of isometries.
 
 ### The Value at the Unit
 
 The members are told apart by their value on the algebra unit and by their behaviour on the parity.
 
-**Proposition.** For every $x$ one has $\Phi^{\mathrm{J},c}_x(1)=\mathrm{J}(x)\,c(x)$. In particular, for the members of the family,
+**Proposition.** For every $x$ one has $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x(1)=\mathrm{J}(x)\,c(x)$. In particular, for the members of the family,
 
-| member | $\Phi_x(1)$ |
+| member | $\digamma_{\mathrm{tsd},x}(1)$ |
 |---|---|
 | inner conjugation | $1$ |
 | signed inner conjugation | $+1$ on $\mathrm{Cl}^0$, $-1$ on $\mathrm{Cl}^1$ |
@@ -60,7 +60,7 @@ The members are told apart by their value on the algebra unit and by their behav
 
 ### The Parity
 
-**Proposition.** Each member of the family preserves the parity grading: $\Phi^{\mathrm{J},c}_x(\mathrm{Cl}^0)\subseteq\mathrm{Cl}^0$ and $\Phi^{\mathrm{J},c}_x(\mathrm{Cl}^1)\subseteq\mathrm{Cl}^1$.
+**Proposition.** Each member of the family preserves the parity grading: $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x(\mathrm{Cl}^0)\subseteq\mathrm{Cl}^0$ and $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x(\mathrm{Cl}^1)\subseteq\mathrm{Cl}^1$.
 
 **Proof.** The maps $\mathrm{id}$ and $\alpha$ preserve the grading, and so do the anti-involutions $r$ and $\bar\cdot$ because their signs on a blade depend only on the degree. A product of two factors of the same parity is even.
 
@@ -104,7 +104,7 @@ The two members with an anti-involution to the right are the ones that need no i
 
 The **reversion two-sided operator** $y\mapsto x\,y\,x^{r}$ is defined for every $x$, because reversion is defined on the whole algebra. It fixes the vectors: on $u\in V$ one has $u^{r}=u$. It is the member whose right factor is the identity on $V$.
 
-The **conjugation two-sided operator** $y\mapsto x\,y\,x^{\natural}$ is defined for every $x$. It negates the vectors, since $u^{\natural}=-u$ for $u\in V$, and its value on the unit is the Clifford norm, $\Phi(1)=x x^{\natural}=N(x)$.
+The **conjugation two-sided operator** $y\mapsto x\,y\,x^{\natural}$ is defined for every $x$. It negates the vectors, since $u^{\natural}=-u$ for $u\in V$, and its value on the unit is the Clifford norm, $\digamma_{\mathrm{tsd}}(1)=x x^{\natural}=N(x)$.
 
 **Proposition.** The reversion two-sided operator and the conjugation two-sided operator agree on the even part of the algebra and differ on the odd part by a sign. On the elements of the Clifford group the conjugation two-sided operator is the inner conjugation scaled by the norm.
 
@@ -121,7 +121,7 @@ The **Hermitian pair** $y\mapsto x\,y\,x^{\dagger}$ has the dagger to the right.
 A two-sided operator acts on the whole algebra, and the ones that carry geometric information are those that send the subspace of vectors into itself,
 
 $$
-\Phi^{\mathrm{J},c}_x(V)\subseteq V.
+\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x(V)\subseteq V.
 $$
 
 For the signed inner conjugation this condition is the definition of the Clifford group, and once it holds the restriction to $V$ is an isometry up to the scale that the Clifford norm records.
@@ -164,7 +164,7 @@ $$
 
 The four defined members act on the vector $e_1$ as follows.
 
-| member | $x\,e_1\,c(x)$ | $\Phi_x(1)$ |
+| member | $x\,e_1\,c(x)$ | $\digamma_{\mathrm{tsd},x}(1)$ |
 |---|---|---|
 | inner conjugation | $e_2$ | $1$ |
 | signed inner conjugation | $-e_2$ | $-1$ |
@@ -179,11 +179,11 @@ For the unit rotor $R=e_1e_2$ one has $N(R)=1$, so the norm-one slice applies: t
 
 ## Summary
 
-A **two-sided operator** on a Clifford algebra is the map $\Phi^{\mathrm{J},c}_x(y)=\mathrm{J}(x)\,y\,c(x)$ attached to an automorphism $\mathrm{J}$ and an anti-automorphism $c$. It is the product of a left translation and a right translation, it is $F$-linear in $y$, and it satisfies the composition law $\Phi_{xz}=\Phi_x\circ\Phi_z$, so that $x\mapsto\Phi_x$ is a homomorphism of the multiplicative monoid on the algebra and of the group of invertibles on the invertibles. Each member preserves the parity grading.
+A **two-sided operator** on a Clifford algebra is the map $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x(y)=\mathrm{J}(x)\,y\,c(x)$ attached to an automorphism $\mathrm{J}$ and an anti-automorphism $c$. It is the product of a left translation and a right translation, it is $F$-linear in $y$, and it satisfies the composition law $\digamma_{\mathrm{tsd},xz}=\digamma_{\mathrm{tsd},x}\circ\digamma_{\mathrm{tsd},z}$, so that $x\mapsto\digamma_{\mathrm{tsd},x}$ is a homomorphism of the multiplicative monoid on the algebra and of the group of invertibles on the invertibles. Each member preserves the parity grading.
 
 The family has five members, indexed by the right factor. The **inner conjugation** $x\,y\,x^{-1}$ and the **signed inner conjugation** $\alpha(x)\,y\,x^{-1}$ are defined on the invertibles and are the members that act on the quadratic space by isometries; they agree on the even part and differ on the odd part, which is why a reflection needs the graded form while a rotation does not. The **reversion two-sided operator** $x\,y\,x^{r}$ and the **conjugation two-sided operator** $x\,y\,x^{\natural}$ are defined on the whole algebra, need no invertibility, fix and negate the vectors respectively, and agree on the even part; the value of the conjugation two-sided operator at the unit is the Clifford norm. The **Hermitian pair** $x\,y\,x^{\dagger}$ requires an involution of the base and belongs to *Hilbert Algebras*.
 
-The members differ at the unit by a parity sign and a norm: the inner conjugation fixes $1$, the signed inner conjugation gives $\pm1$ according to parity, the reversion two-sided operator gives $x\,x^{r}$, and the conjugation two-sided operator gives $N(x)$. The operators that carry geometry are those with $\Phi_x(V)\subseteq V$, which for the signed inner conjugation is the defining condition of the Clifford group. On $\Gamma$ the conjugation two-sided operator is the inner conjugation scaled by the norm, $x\,y\,x^{\natural}=N(x)\,(x\,y\,x^{-1})$, so on the slice $N(x)=\pm1$ the two coincide and the odd and even elements give the reflections and the rotations. The scale must be a scalar and not merely central: in $\mathrm{Cl}_{3,0}$ the element $x=1+\omega$ has $x x^{\natural}=2\omega$ central and sends $e_1$ to the bivector $2e_2e_3$, so it is not in the Clifford group.
+The members differ at the unit by a parity sign and a norm: the inner conjugation fixes $1$, the signed inner conjugation gives $\pm1$ according to parity, the reversion two-sided operator gives $x\,x^{r}$, and the conjugation two-sided operator gives $N(x)$. The operators that carry geometry are those with $\digamma_{\mathrm{tsd},x}(V)\subseteq V$, which for the signed inner conjugation is the defining condition of the Clifford group. On $\Gamma$ the conjugation two-sided operator is the inner conjugation scaled by the norm, $x\,y\,x^{\natural}=N(x)\,(x\,y\,x^{-1})$, so on the slice $N(x)=\pm1$ the two coincide and the odd and even elements give the reflections and the rotations. The scale must be a scalar and not merely central: in $\mathrm{Cl}_{3,0}$ the element $x=1+\omega$ has $x x^{\natural}=2\omega$ central and sends $e_1$ to the bivector $2e_2e_3$, so it is not in the Clifford group.
 
 ## Summary of Notation
 
@@ -191,14 +191,14 @@ The members differ at the unit by a parity sign and a norm: the inner conjugatio
 |---|---|
 | $\mathrm{J}$ | Automorphism of $\mathrm{Cl}(V,\mathfrak{Q})$, the left factor's map |
 | $c$ | Anti-automorphism, $c(xz)=c(z)c(x)$, $c(1)=1$ |
-| $\Phi^{\mathrm{J},c}_x(y)=\mathrm{J}(x)\,y\,c(x)$ | Two-sided operator |
-| $L_a$, $R_b$ | Left and right translation, $\Phi^{\mathrm{J},c}_x=L_{\mathrm{J}(x)}R_{c(x)}$ |
+| $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x(y)=\mathrm{J}(x)\,y\,c(x)$ | Two-sided operator |
+| $L_a$, $R_b$ | Left and right translation, $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x=L_{\mathrm{J}(x)}R_{c(x)}$ |
 | $x\,y\,x^{-1}$ | Inner conjugation, defined on the invertibles |
 | $\alpha(x)\,y\,x^{-1}$ | Signed inner conjugation, defined on the invertibles |
 | $x\,y\,x^{r}$ | Reversion two-sided operator, defined for every $x$ |
 | $x\,y\,x^{\natural}$ | Conjugation two-sided operator, defined for every $x$ |
 | $x\,y\,x^{\dagger}$ | Hermitian pair, needs an involution of the base |
-| $\Gamma(V,\mathfrak{Q})$ | Clifford group, the $x$ with $\Phi_x(V)\subseteq V$ |
+| $\Gamma(V,\mathfrak{Q})$ | Clifford group, the $x$ with $\digamma_{\mathrm{tsd},x}(V)\subseteq V$ |
 | $N(x)=x x^{\natural}$ | Clifford norm, the value of the conjugation two-sided operator at $1$ |
 | $\rho_u$ | Reflection in $u^{\perp}$, a value of the signed inner conjugation |
 

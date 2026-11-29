@@ -19,7 +19,7 @@
 The input: one density, truncated at a stated degree.
 
 $$
-S[\phi]=\int\mathrm{d}^{4}r\;\mathcal L(\phi,\partial\phi),\qquad \mathcal L=\mathcal L_{2}+\mathcal L_{\ge3}.
+S[\Xi]=\int\mathrm{d}^{4}r\;\mathcal L(\Xi,\partial\Xi),\qquad \mathcal L=\mathcal L_{2}+\mathcal L_{\ge3}.
 $$
 
 **The density is cut, and the cut is an input.** No concrete $\mathcal L$ is complete: the filters of [stage $0$](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html) bound the list by a derivative and dimension bound, and the bound is a choice. What the method requires is not completeness but a *declared* incompleteness — which terms were cut, how large they are in the expansion parameter, and in which regime the estimate holds. A density supplied without those three statements is not an input; it is an assertion, and no later stage can supply the error bar it lacks.
@@ -27,9 +27,9 @@ $$
 Stage $1$ defines the object every later stage works on,
 
 $$
-Z[J]=\int\mathcal D\phi\;\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),\qquad
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),\qquad
 \theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S,\qquad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\phi ,
+\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\Xi ,
 $$
 
 and all physics is a derivative of $Z[J]$ with respect to the source.

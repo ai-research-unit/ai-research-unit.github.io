@@ -57,25 +57,25 @@ closed under the Jordan product, so that the order of a JB\*-algebra is a **Jord
 
 **Definition.** A **JC-algebra** is a norm-closed real Jordan subalgebra of the self-adjoint part of $B(H)$ for some Hilbert space $H$, closed under the Jordan product $\{a,b\} = \frac12(ab+ba)$; a **JC\*-algebra** is a norm-closed complex Jordan $\ast$-subalgebra of $B(H)$.
 
-**Theorem (Gelfand–Naimark for JB-algebras).** Every JB-algebra is isometrically isomorphic, as an ordered Jordan algebra, to a JC-algebra: there is a Hilbert space $H$, a norm-closed real Jordan subalgebra $J\subseteq B(H)_{\mathrm{sa}}$, and a bijective linear isomorphism $\Phi : A\to J$ with
+**Theorem (Gelfand–Naimark for JB-algebras).** Every JB-algebra is isometrically isomorphic, as an ordered Jordan algebra, to a JC-algebra: there is a Hilbert space $H$, a norm-closed real Jordan subalgebra $J\subseteq B(H)_{\mathrm{sa}}$, and a bijective linear isomorphism $\digamma_{\mathrm{jbi}} : A\to J$ with
 
 $$
-\boxed{\;\Phi(a\bullet b) = \{\Phi(a),\Phi(b)\}, \qquad \Phi(A_+) = J_+, \qquad \lVert\Phi(a)\rVert = \lVert a\rVert\;} ,
+\boxed{\;\digamma_{\mathrm{jbi}}(a\bullet b) = \{\digamma_{\mathrm{jbi}}(a),\digamma_{\mathrm{jbi}}(b)\}, \qquad \digamma_{\mathrm{jbi}}(A_+) = J_+, \qquad \lVert\digamma_{\mathrm{jbi}}(a)\rVert = \lVert a\rVert\;} ,
 $$
 
-so that $\Phi$ preserves the order, the order unit and the positive cone.
+so that $\digamma_{\mathrm{jbi}}$ preserves the order, the order unit and the positive cone.
 
-**Theorem (Gelfand–Naimark for JB\*-algebras).** Every JB\*-algebra is isometrically $\ast$-isomorphic to a JC\*-algebra: there is a Hilbert space $H$, a norm-closed complex Jordan $\ast$-subalgebra $A_0\subseteq B(H)$, and a bijective linear map $\Phi : A\to A_0$ with
+**Theorem (Gelfand–Naimark for JB\*-algebras).** Every JB\*-algebra is isometrically $\ast$-isomorphic to a JC\*-algebra: there is a Hilbert space $H$, a norm-closed complex Jordan $\ast$-subalgebra $A_0\subseteq B(H)$, and a bijective linear map $\digamma_{\mathrm{jbi}} : A\to A_0$ with
 
 $$
-\boxed{\;\Phi(a\bullet b) = \Phi(a)\bullet\Phi(b), \qquad \Phi(a^{*}) = \Phi(a)^{*}, \qquad \Phi(A_+) = A_{0+} , \qquad \lVert\Phi(a)\rVert = \lVert a\rVert\;} ,
+\boxed{\;\digamma_{\mathrm{jbi}}(a\bullet b) = \digamma_{\mathrm{jbi}}(a)\bullet\digamma_{\mathrm{jbi}}(b), \qquad \digamma_{\mathrm{jbi}}(a^{*}) = \digamma_{\mathrm{jbi}}(a)^{*}, \qquad \digamma_{\mathrm{jbi}}(A_+) = A_{0+} , \qquad \lVert\digamma_{\mathrm{jbi}}(a)\rVert = \lVert a\rVert\;} ,
 $$
 
 preserving the involution, the order, the cone and the norm.
 
-**Corollary (the order is the concrete one).** In a JB-algebra, $a\geq0$ if and only if $\Phi(a)\geq0$ as an operator, $a\geq b$ if and only if $\Phi(a)\geq\Phi(b)$ in the Loewner order, the order unit is the image of the identity, and the order is the operator order inherited from $B(H)$; consequently the order interval $[a,b]$, the order ideals and the order units are transported by $\Phi$, and every order-theoretic statement about a JB-algebra can be proved in the concrete Jordan algebra of a Hilbert space.
+**Corollary (the order is the concrete one).** In a JB-algebra, $a\geq0$ if and only if $\digamma_{\mathrm{jbi}}(a)\geq0$ as an operator, $a\geq b$ if and only if $\digamma_{\mathrm{jbi}}(a)\geq\digamma_{\mathrm{jbi}}(b)$ in the Loewner order, the order unit is the image of the identity, and the order is the operator order inherited from $B(H)$; consequently the order interval $[a,b]$, the order ideals and the order units are transported by $\digamma_{\mathrm{jbi}}$, and every order-theoretic statement about a JB-algebra can be proved in the concrete Jordan algebra of a Hilbert space.
 
-*Proof.* The preservation of the cone is the order statement, and it gives the order by definition; the preservation of the identity gives the order unit because $\Phi$ is unital (the representation is unital when the algebra is unital); the transport of the intervals and the ideals is the definition of an order isomorphism.
+*Proof.* The preservation of the cone is the order statement, and it gives the order by definition; the preservation of the identity gives the order unit because $\digamma_{\mathrm{jbi}}$ is unital (the representation is unital when the algebra is unital); the transport of the intervals and the ideals is the definition of an order isomorphism.
 
 **Corollary (the states and the order-unit norm).** The positive functionals, the states, the extreme points of the state space and the order-unit norm of a JB-algebra are the same as those of its JC-algebra image; the state space is the base of the dual cone at the order unit and is a compact convex set in the weak-$\ast$ topology.
 

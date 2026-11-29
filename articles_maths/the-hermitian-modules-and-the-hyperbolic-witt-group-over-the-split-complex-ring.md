@@ -12,7 +12,7 @@ The involution is *The Involutions, the Subspaces and the Idempotent Lines of th
 
 ### The Definition
 
-**Definition.** A **Hermitian module** over $(\mathbb{C}_{\mathrm{spl}},\bar\cdot)$ is a finitely generated module $M$ with a map $\Phi:M\times M\to\mathbb{C}_{\mathrm{spl}}$, linear in the first slot, conjugate-linear in the second, with $\Phi(x,y)=\overline{\Phi(y,x)}$.
+**Definition.** A **Hermitian module** over $(\mathbb{C}_{\mathrm{spl}},\bar\cdot)$ is a finitely generated module $M$ with a map $\digamma_{\mathrm{hrm}}:M\times M\to\mathbb{C}_{\mathrm{spl}}$, linear in the first slot, conjugate-linear in the second, with $\digamma_{\mathrm{hrm}}(x,y)=\overline{\digamma_{\mathrm{hrm}}(y,x)}$.
 
 The form $H(A,C)=A\bar C$ on the ring as a module over itself is the basic example, and it is the one of *The Two Forms and the Two Algebraic Norms of the Split-Complex Space*.
 
@@ -29,10 +29,10 @@ So the conjugation is not the identity on either component and does not act insi
 **Theorem.** A Hermitian form on $M=(V_+,V_-)$ is a real bilinear pairing $\beta:V_+\times V_-\to\mathbb{R}$, its two components being
 
 $$
-\Phi_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \Phi_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
+\digamma_{\mathrm{hrm}}_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \digamma_{\mathrm{hrm}}_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
 $$
 
-**Proof.** Write the form as a pair of real-valued forms, $\Phi=(\Phi_+,\Phi_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\Phi(x,\lambda\Pi_+y)=(0,\lambda\Phi_-(x,y))$, so $\Phi_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\Phi_+(x,y)=\Phi_-(y,x)$ identifies $\Phi_-$ as the transpose.
+**Proof.** Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}_+,\digamma_{\mathrm{hrm}}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}_-(x,y))$, so $\digamma_{\mathrm{hrm}}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}_+(x,y)=\digamma_{\mathrm{hrm}}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}_-$ as the transpose.
 
 The form is therefore not a pair of forms on the two components but a single pairing between them. The description "a pair of real forms" names the pair $(\beta,\beta^{\mathsf T})$, and the two members of that pair are one datum.
 
@@ -40,7 +40,7 @@ The form is therefore not a pair of forms on the two components but a single pai
 
 ### The Two Components Are Transposes
 
-A consequence of the proposition is that a Hermitian form has no freedom at the second component once the first is fixed. The pair $(\Phi_+,\Phi_-)$ is $(\beta,\beta^{\mathsf T})$, and an inertia of one is an inertia of the other. The two components of an isometry act on the two sides of $\beta$, so the isometry class of the form is the equivalence class of $\beta$ under
+A consequence of the proposition is that a Hermitian form has no freedom at the second component once the first is fixed. The pair $(\digamma_{\mathrm{hrm}}_+,\digamma_{\mathrm{hrm}}_-)$ is $(\beta,\beta^{\mathsf T})$, and an inertia of one is an inertia of the other. The two components of an isometry act on the two sides of $\beta$, so the isometry class of the form is the equivalence class of $\beta$ under
 
 $$
 \beta\ \longmapsto\ P_+^{\mathsf T}\beta\,P_-, \qquad P_\pm\ \text{real and invertible},
@@ -64,7 +64,7 @@ Over a field the classification is by the inertia, an integer, and over a produc
 
 ### The Realified Inertia
 
-**Theorem.** Regard $M$ as a real vector space of dimension $2n$ and $\operatorname{Re}\Phi$ as a real symmetric form. Its inertia is $(n,n)$ for every non-degenerate form.
+**Theorem.** Regard $M$ as a real vector space of dimension $2n$ and $\operatorname{Re}\digamma_{\mathrm{hrm}}$ as a real symmetric form. Its inertia is $(n,n)$ for every non-degenerate form.
 
 **Proof.** Each component is totally isotropic, since $V_+$ pairs with $V_-$ and not with itself, and both have dimension $n$. A non-degenerate real form on a space of dimension $2n$ with two complementary totally isotropic subspaces of dimension $n$ is hyperbolic, so its inertia is $(n,n)$.
 
@@ -86,7 +86,7 @@ The naive column is what a product of two fields with the identity involution gi
 
 ### The Standard Form Is Metabolic
 
-**Theorem.** The standard form on the free module of rank one, $\Phi(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_+$ is totally isotropic and of real dimension one, half of the dimension two.
+**Theorem.** The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_+$ is totally isotropic and of real dimension one, half of the dimension two.
 
 **Proof.** $H(\lambda\Pi_+,\mu\Pi_+)=\lambda\mu\Pi_+\Pi_-=0$, so $S_+$ is totally isotropic, and its real dimension is one, which is half of $2$.
 
@@ -142,7 +142,7 @@ Over $\mathbb{C}$ the inertia survives and the Witt group is $\mathbb{Z}$; over 
 
 | Symbol | Meaning |
 |---|---|
-| $\Phi(x,y)=\overline{\Phi(y,x)}$ | A Hermitian form over the split ring |
+| $\digamma_{\mathrm{hrm}}(x,y)=\overline{\digamma_{\mathrm{hrm}}(y,x)}$ | A Hermitian form over the split ring |
 | $\beta:V_+\times V_-\to\mathbb{R}$ | The real pairing, the whole of the form |
 | $(\beta,\beta^{\mathsf T})$ | The two components of the form |
 | $\beta\mapsto P_+^{\mathsf T}\beta P_-$ | The isometry, two-sided equivalence |

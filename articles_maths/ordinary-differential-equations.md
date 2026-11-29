@@ -169,23 +169,23 @@ The convergence and the algebraic properties used below are those of the exponen
 
 ### The Fundamental Matrix and Variation of Constants
 
-**Definition.** For a linear system $y' = A(t)y$ with $A : I \to B(X)$ continuous, a **fundamental matrix** at $t_0 \in I$ is the map $t \mapsto \Phi(t)$ of bounded operators solving
+**Definition.** For a linear system $y' = A(t)y$ with $A : I \to B(X)$ continuous, a **fundamental matrix** at $t_0 \in I$ is the map $t \mapsto \digamma_{\mathrm{fnd}}(t)$ of bounded operators solving
 
 $$
-\Phi'(t) = A(t)\Phi(t), \qquad \Phi(t_0) = I .
+\digamma_{\mathrm{fnd}}'(t) = A(t)\digamma_{\mathrm{fnd}}(t), \qquad \digamma_{\mathrm{fnd}}(t_0) = I .
 $$
 
-**Theorem.** For every $t_0 \in I$ the fundamental matrix exists on all of $I$, is unique, and is invertible for every $t$; when $A$ is constant, $\Phi(t) = \exp((t-t_0)A)$ and $\Phi$ is a one-parameter group.
+**Theorem.** For every $t_0 \in I$ the fundamental matrix exists on all of $I$, is unique, and is invertible for every $t$; when $A$ is constant, $\digamma_{\mathrm{fnd}}(t) = \exp((t-t_0)A)$ and $\digamma_{\mathrm{fnd}}$ is a one-parameter group.
 
-*Proof.* The columns of $\Phi$ are the solutions of the initial-value problems with initial data a basis of $X$, and the Picard–Lindelöf theorem gives them locally; the operator $\Phi(t)$ is invertible because $\Phi(t)\Phi(t)^{-1}$ solves the same linear equation as the identity, so if a solution of $y'=A(t)y$ vanished at one point it would vanish identically, and $\det\Phi \neq 0$ follows in finite dimension; equivalently $\Psi(t) = \Phi(t)^{-1}$ solves $\Psi' = -\Psi A(t)$ and a solution with $\Psi(t_0)=I$ exists on all of $I$ by the same theorem. The invertibility in general follows from the identity $\det \Phi(t) = \exp(\int_{t_0}^t \operatorname{tr}A(s)\,ds)$ in finite dimension, and from the group property when $A$ is constant.
+*Proof.* The columns of $\digamma_{\mathrm{fnd}}$ are the solutions of the initial-value problems with initial data a basis of $X$, and the Picard–Lindelöf theorem gives them locally; the operator $\digamma_{\mathrm{fnd}}(t)$ is invertible because $\digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(t)^{-1}$ solves the same linear equation as the identity, so if a solution of $y'=A(t)y$ vanished at one point it would vanish identically, and $\det\digamma_{\mathrm{fnd}} \neq 0$ follows in finite dimension; equivalently $\digamma_{\mathrm{ifn}}(t) = \digamma_{\mathrm{fnd}}(t)^{-1}$ solves $\digamma_{\mathrm{ifn}}' = -\digamma_{\mathrm{ifn}} A(t)$ and a solution with $\digamma_{\mathrm{ifn}}(t_0)=I$ exists on all of $I$ by the same theorem. The invertibility in general follows from the identity $\det \digamma_{\mathrm{fnd}}(t) = \exp(\int_{t_0}^t \operatorname{tr}A(s)\,ds)$ in finite dimension, and from the group property when $A$ is constant.
 
 **Theorem (variation of constants).** The solution of the inhomogeneous linear system $y' = A(t)y + b(t)$ with $y(t_0) = y_0$ is
 
 $$
-\boxed{\;y(t) = \Phi(t)y_0 + \int_{t_0}^{t}\Phi(t)\Phi(s)^{-1}b(s)\,ds\;} .
+\boxed{\;y(t) = \digamma_{\mathrm{fnd}}(t)y_0 + \int_{t_0}^{t}\digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(s)^{-1}b(s)\,ds\;} .
 $$
 
-*Proof.* Write $y(t) = \Phi(t)u(t)$; the product rule and $\Phi' = A\Phi$ give $\Phi u' = b$, so $u' = \Phi^{-1}b$ and $u(t) = y_0 + \int_{t_0}^t \Phi(s)^{-1}b(s)\,ds$.
+*Proof.* Write $y(t) = \digamma_{\mathrm{fnd}}(t)u(t)$; the product rule and $\digamma_{\mathrm{fnd}}' = A\digamma_{\mathrm{fnd}}$ give $\digamma_{\mathrm{fnd}} u' = b$, so $u' = \digamma_{\mathrm{fnd}}^{-1}b$ and $u(t) = y_0 + \int_{t_0}^t \digamma_{\mathrm{fnd}}(s)^{-1}b(s)\,ds$.
 
 When $A$ is constant the formula reads $y(t) = \exp((t-t_0)A)y_0 + \int_{t_0}^{t}\exp((t-s)A)b(s)\,ds$, the second term being the superposition of the responses to impulses at times $s$, which is the interpretation of the exponential as the kernel of the solution operator.
 
@@ -224,12 +224,12 @@ as one checks by splitting $A$ into the series of even and odd powers, using $A^
 **Theorem (Floquet).** Let $A : \mathbb{R} \to B(\mathbb{C}^n)$ be continuous and $T$-periodic. Then the fundamental matrix has the form
 
 $$
-\Phi(t) = P(t)\exp(tB),
+\digamma_{\mathrm{fnd}}(t) = P(t)\exp(tB),
 $$
 
-with $P$ $T$-periodic and invertible and $B$ a constant matrix, the **monodromy logarithm**; $B$ is determined by $\Phi(T) = \exp(TB)$ up to the choice of a branch of the logarithm, and the solutions are bounded for all $t$ exactly when the eigenvalues of $\Phi(T)$ have modulus at most $1$, those of modulus $1$ being simple.
+with $P$ $T$-periodic and invertible and $B$ a constant matrix, the **monodromy logarithm**; $B$ is determined by $\digamma_{\mathrm{fnd}}(T) = \exp(TB)$ up to the choice of a branch of the logarithm, and the solutions are bounded for all $t$ exactly when the eigenvalues of $\digamma_{\mathrm{fnd}}(T)$ have modulus at most $1$, those of modulus $1$ being simple.
 
-*Proof.* Quoted as standard. The matrix $C = \Phi(T)$ is invertible, so it has a logarithm $B$ with $\exp(TB)=C$; the product $P(t) = \Phi(t)\exp(-tB)$ satisfies $P(t+T) = \Phi(t)\Phi(T)\exp(-(t+T)B) = \Phi(t)\exp(-tB) = P(t)$, since $\Phi(t+T) = \Phi(t)\Phi(T)$.
+*Proof.* Quoted as standard. The matrix $C = \digamma_{\mathrm{fnd}}(T)$ is invertible, so it has a logarithm $B$ with $\exp(TB)=C$; the product $P(t) = \digamma_{\mathrm{fnd}}(t)\exp(-tB)$ satisfies $P(t+T) = \digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(T)\exp(-(t+T)B) = \digamma_{\mathrm{fnd}}(t)\exp(-tB) = P(t)$, since $\digamma_{\mathrm{fnd}}(t+T) = \digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(T)$.
 
 ## Boundary-Value Problems and Green's Functions
 
@@ -437,7 +437,7 @@ For a planar autonomous system $x' = \digamma_{\mathrm{map}}(x,y)$, $y' = Ξ_{\m
 
 An ordinary differential equation $y' = f(t,y)$ is equivalent to the integral equation $y(t) = y_0 + \int_{t_0}^t f(s,y(s))\,ds$, and if $f$ is continuous and locally Lipschitz in its second variable the Picard–Lindelöf theorem gives a unique local solution as the fixed point of the contraction $T$. Without the Lipschitz condition Peano's theorem still gives existence and uniqueness can fail. Every solution extends to a maximal open interval, at whose ends the solution either leaves every compact set or blows up in finite time, and the Gronwall inequality gives continuous dependence on the initial datum with an exponential estimate, hence uniqueness.
 
-A higher-order equation reduces to a first-order system, so the same theorems apply. For a linear system $y' = A(t)y$ the fundamental matrix exists on all of the interval and is invertible, the inhomogeneous equation is solved by the variation-of-constants formula $y = \Phi y_0 + \int \Phi(t)\Phi(s)^{-1}b(s)\,ds$, and for constant coefficients the exponential $\exp(tA)$ is computed from the Jordan form: every entry is a sum of terms $t^k\exp(\lambda t)$ over the eigenvalues $\lambda$, so the characteristic polynomial determines the solution completely and controls its stability. With periodic coefficients Floquet's theorem writes the fundamental matrix as a periodic factor times an exponential.
+A higher-order equation reduces to a first-order system, so the same theorems apply. For a linear system $y' = A(t)y$ the fundamental matrix exists on all of the interval and is invertible, the inhomogeneous equation is solved by the variation-of-constants formula $y = \digamma_{\mathrm{fnd}} y_0 + \int \digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(s)^{-1}b(s)\,ds$, and for constant coefficients the exponential $\exp(tA)$ is computed from the Jordan form: every entry is a sum of terms $t^k\exp(\lambda t)$ over the eigenvalues $\lambda$, so the characteristic polynomial determines the solution completely and controls its stability. With periodic coefficients Floquet's theorem writes the fundamental matrix as a periodic factor times an exponential.
 
 A linear boundary-value problem with only the trivial solution of its homogeneous part has a Green's function and is solved by $y(x) = \int G(x,s)f(s)\,ds$. A regular Sturm–Liouville problem is a self-adjoint operator with compact resolvent: its eigenvalues are real and simple, tend to infinity, and its eigenfunctions form a complete orthonormal basis of the weighted $L^2$ space, the one-dimensional instance of the spectral theorem. The eigenfunction expansion is the bridge to boundary-value problems for partial differential equations. Independent of the spectrum, the general solution of $(pu')' + qu = \omega^2u$ can be written as a power series in the spectral parameter $\omega$ generated from one bounded particular solution $g_0$ of the auxiliary equation $(pg_0')' + qg_0 = 0$ together with its reciprocal; the coefficients satisfy two interleaved integral recursions and do not depend on $\omega$, so a truncation is a polynomial in $\omega$ that serves every value of the parameter and turns a spectral problem into root-finding. The representation is classical, and the boundedness of $1/g_0$ is what makes it uniform up to the endpoints; it is the one-dimensional case of the reduction of $(\mathrm{div}\,p\,\mathrm{grad}+q)$ to the biquaternionic operator $D+M^{\vec\alpha}$ recorded in *Electromagnetism in Media: The Local Complex Structure at Work*.
 
@@ -457,9 +457,9 @@ For an autonomous system the equilibria are classified by the derivative at the 
 | $\digamma_{\mathrm{map},t}$ | Flow of an autonomous equation, $\digamma_{\mathrm{map},t}(y_0) = y(t)$ |
 | $A$, $A(t)$ | Bounded operator of a linear system $y' = Ay + b$ |
 | $\exp(tA)$ | Matrix (operator) exponential, the solution operator |
-| $\Phi(t)$ | Fundamental matrix, $\Phi' = A\Phi$, $\Phi(t_0) = I$ |
+| $\digamma_{\mathrm{fnd}}(t)$ | Fundamental matrix, $\digamma_{\mathrm{fnd}}' = A\digamma_{\mathrm{fnd}}$, $\digamma_{\mathrm{fnd}}(t_0) = I$ |
 | $p_A(\lambda) = \det(\lambda I - A)$ | Characteristic polynomial; $p_A(\lambda)=0$ the characteristic equation |
-| $B$ | Monodromy logarithm of a periodic system, $\Phi(t) = P(t)\exp(tB)$ |
+| $B$ | Monodromy logarithm of a periodic system, $\digamma_{\mathrm{fnd}}(t) = P(t)\exp(tB)$ |
 | $G(x,s)$ | Green's function of a linear boundary-value problem |
 | $p$, $q$, $w$ | Sturm–Liouville coefficient, potential and weight |
 | $\lambda_n$, $y_n$ | Sturm–Liouville eigenvalues and eigenfunctions |

@@ -263,7 +263,7 @@ $$
 \tilde Q_\Phi = iq'_t\,e_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z\in\mathbb{B}_{\Phi}.
 $$
 
-$\tilde Q_\Psi$ takes the real scalar slot with the imaginary vector slots, and $\tilde Q_\Phi$ the imaginary scalar slot with the real vector slots. The two tokens are those of the two sectors — $\psi$ informational, $\varphi$ material — and not two fields, so no label passes into the coefficients.
+$\tilde Q_\Psi$ takes the real scalar slot with the imaginary vector slots, and $\tilde Q_\Phi$ the imaginary scalar slot with the real vector slots. The two tokens are those of the two sectors — $\Psi$ informational, $\Phi$ material — and not two fields, so no label passes into the coefficients.
 
 ## The Conjugations
 

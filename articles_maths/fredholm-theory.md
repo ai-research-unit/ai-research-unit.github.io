@@ -59,7 +59,7 @@ $$
 \operatorname{ind}T=\dim\ker T-\dim\operatorname{coker}T, \qquad \operatorname{coker}T=Y/T(X).
 $$
 
-The set of Fredholm operators from $X$ to $Y$ is written $\Phi(X,Y)$, and $\Phi(X)=\Phi(X,X)$.
+The set of Fredholm operators from $X$ to $Y$ is written $\digamma_{\mathrm{frd}}(X,Y)$, and $\digamma_{\mathrm{frd}}(X)=\digamma_{\mathrm{frd}}(X,X)$.
 
 **Proposition.** (i) Every invertible operator is Fredholm of index $0$. (ii) If $K$ is compact then $I-K$ is Fredholm of index $0$. (iii) A finite-rank perturbation $T+F$ of a Fredholm operator is Fredholm, and its index equals that of $T$ by the stability theorem proved below.
 
@@ -89,14 +89,14 @@ $$
 ST=I-K_1, \qquad TS=I-K_2, \qquad K_1 \in \mathcal K(X),\ K_2 \in \mathcal K(Y).
 $$
 
-**Theorem (Atkinson).** $T \in \Phi(X,Y)$ if and only if $T$ has a parametrix.
+**Theorem (Atkinson).** $T \in \digamma_{\mathrm{frd}}(X,Y)$ if and only if $T$ has a parametrix.
 
 *Proof.* Let $T$ be Fredholm. Since $\ker T$ is finite-dimensional and $T(X)$ is closed with finite-dimensional complement, there are closed subspaces $X_0 \subseteq X$ and $Y_0 \subseteq Y$ with $X=\ker T\oplus X_0$, $Y=T(X)\oplus Y_0$, and $T$ maps $X_0$ bijectively onto $T(X)$; by the open mapping theorem of *Normed and Banach Spaces*, the inverse $T|_{X_0}^{-1}:T(X)\to X_0$ is bounded, and it extends to a bounded $S:Y \to X$ by setting $S=0$ on $Y_0$. Then $ST$ is the projection of $X$ onto $X_0$ along $\ker T$, so $ST=I-K_1$ with $K_1$ of finite rank, and $TS$ is the projection onto $T(X)$ along $Y_0$, so $TS=I-K_2$ with $K_2$ of finite rank; both are compact. Conversely, if $ST=I-K_1$, then $\ker T \subseteq \ker(ST)=\ker(I-K_1)$, which is finite-dimensional by Riesz–Schauder. Also $T(X)\supseteq TS(Y)=(I-K_2)(Y)$, a closed subspace of finite codimension in $Y$; a subspace containing a closed subspace of finite codimension is itself closed, since its image in the finite-dimensional quotient is a subspace and hence closed, so the range is closed, and $Y/T(X)$ is a quotient of $Y/(I-K_2)(Y)$, of dimension at most $\dim\ker(I-K_2)<\infty$, the kernel and the cokernel of the Riesz–Schauder operator $I-K_2$ having the same finite dimension.
 
 **Corollary (Calkin algebra).** Let $\mathcal K(X)$ be the closed two-sided ideal of compact operators on $X$. Then $T$ is Fredholm if and only if its class $[T]$ in the **Calkin algebra** $B(X)/\mathcal K(X)$ is invertible, and the index is a homomorphism from the group of invertible elements of the Calkin algebra to $\mathbb{Z}$,
 
 $$
-\operatorname{ind}:\Phi(X)/\!\sim\;\longrightarrow\mathbb{Z}, \qquad [T]\longmapsto\operatorname{ind}T,
+\operatorname{ind}:\digamma_{\mathrm{frd}}(X)/\!\sim\;\longrightarrow\mathbb{Z}, \qquad [T]\longmapsto\operatorname{ind}T,
 $$
 
 which does not depend on the choice of representative. The Calkin algebra is a $C^*$-algebra when $X$ is a Hilbert space; its structure and the theory of its invertible elements are those of *Operator Algebras*.
@@ -111,7 +111,7 @@ $$
 
 ### Additivity and Functoriality of the Index
 
-**Theorem.** Let $T \in \Phi(X,Y)$ and $S \in \Phi(Y,Z)$. Then $ST \in \Phi(X,Z)$ and
+**Theorem.** Let $T \in \digamma_{\mathrm{frd}}(X,Y)$ and $S \in \digamma_{\mathrm{frd}}(Y,Z)$. Then $ST \in \digamma_{\mathrm{frd}}(X,Z)$ and
 
 $$
 \boxed{\;\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T\;} .
@@ -131,7 +131,7 @@ $$
 
 which rearranges to $\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$.
 
-**Theorem.** For $T \in \Phi(X,Y)$, the transpose $T^*$ is Fredholm from $Y^*$ to $X^*$ and
+**Theorem.** For $T \in \digamma_{\mathrm{frd}}(X,Y)$, the transpose $T^*$ is Fredholm from $Y^*$ to $X^*$ and
 
 $$
 \operatorname{ind}T^*=-\operatorname{ind}T, \qquad \dim\operatorname{coker}T=\dim\ker T^* .
@@ -143,11 +143,11 @@ $$
 \operatorname{ind}T^*=\dim\ker T^*-\dim\operatorname{coker}T^*=\dim\operatorname{coker}T-\dim\ker T=-\operatorname{ind}T .
 $$
 
-**Corollary.** $\operatorname{ind}T=0$ for every $T \in \Phi(X)$ of the form $T=I-K$ with $K$ compact, in agreement with Riesz–Schauder; more generally, an operator is Fredholm if and only if it is a compact perturbation of an invertible operator of the same index.
+**Corollary.** $\operatorname{ind}T=0$ for every $T \in \digamma_{\mathrm{frd}}(X)$ of the form $T=I-K$ with $K$ compact, in agreement with Riesz–Schauder; more generally, an operator is Fredholm if and only if it is a compact perturbation of an invertible operator of the same index.
 
 ### Stability and Continuity of the Index
 
-**Theorem (openness).** $\Phi(X,Y)$ is open in $B(X,Y)$ and the index is constant on each connected component of $\Phi(X,Y)$; consequently the index is a homotopy invariant: if $t \mapsto T_t$ is a continuous path in $\Phi(X,Y)$ then $\operatorname{ind}T_t$ is independent of $t$.
+**Theorem (openness).** $\digamma_{\mathrm{frd}}(X,Y)$ is open in $B(X,Y)$ and the index is constant on each connected component of $\digamma_{\mathrm{frd}}(X,Y)$; consequently the index is a homotopy invariant: if $t \mapsto T_t$ is a continuous path in $\digamma_{\mathrm{frd}}(X,Y)$ then $\operatorname{ind}T_t$ is independent of $t$.
 
 *Proof.* Let $T$ be Fredholm with parametrix $S$, so $ST=I-K_1$ and $TS=I-K_2$ with $K_1,K_2$ compact. Let $\|A\|<\|S\|^{-1}$, so $\|SA\|<1$ and $I+SA$ is invertible with inverse given by the Neumann series. Then
 
@@ -155,14 +155,14 @@ $$
 S(T+A)=ST+SA=I+SA-K_1=(I+SA)\bigl(I-(I+SA)^{-1}K_1\bigr),
 $$
 
-and $(I+SA)^{-1}K_1$ is compact because the compact operators are an ideal; by Riesz–Schauder the factor $I-(I+SA)^{-1}K_1$ is Fredholm of index $0$, so $S(T+A)$ is Fredholm, and since $S$ is Fredholm with parametrix $T$, the class $[T+A]=[S]^{-1}[S(T+A)]$ is invertible in the Calkin algebra; hence $T+A$ is Fredholm. For the index, additivity applied to $S(T+A)$ gives $\operatorname{ind}(S(T+A))=0=\operatorname{ind}S+\operatorname{ind}(T+A)$, while additivity applied to $ST$ gives $\operatorname{ind}S+\operatorname{ind}T=0$; subtracting, $\operatorname{ind}(T+A)=\operatorname{ind}T$. The estimate is uniform on the ball of radius $\|S\|^{-1}$ about $T$, so the index is locally constant on $\Phi(X,Y)$ and hence constant on each connected component; a continuous path lies in one component.
+and $(I+SA)^{-1}K_1$ is compact because the compact operators are an ideal; by Riesz–Schauder the factor $I-(I+SA)^{-1}K_1$ is Fredholm of index $0$, so $S(T+A)$ is Fredholm, and since $S$ is Fredholm with parametrix $T$, the class $[T+A]=[S]^{-1}[S(T+A)]$ is invertible in the Calkin algebra; hence $T+A$ is Fredholm. For the index, additivity applied to $S(T+A)$ gives $\operatorname{ind}(S(T+A))=0=\operatorname{ind}S+\operatorname{ind}(T+A)$, while additivity applied to $ST$ gives $\operatorname{ind}S+\operatorname{ind}T=0$; subtracting, $\operatorname{ind}(T+A)=\operatorname{ind}T$. The estimate is uniform on the ball of radius $\|S\|^{-1}$ about $T$, so the index is locally constant on $\digamma_{\mathrm{frd}}(X,Y)$ and hence constant on each connected component; a continuous path lies in one component.
 
 **Corollary (invariance).** The index is invariant under compact perturbation, under finite-rank perturbation, under composition with invertible operators, $\operatorname{ind}(UTV)=\operatorname{ind}T$ for invertible $U,V$ of the appropriate spaces, and under transposition up to sign.
 
 **Corollary (essential spectrum).** For $T \in B(X)$ the **essential spectrum** is
 
 $$
-\sigma_{\mathrm{ess}}(T)=\{\lambda \in \mathbb{K}:T-\lambda \notin \Phi(X)\},
+\sigma_{\mathrm{ess}}(T)=\{\lambda \in \mathbb{K}:T-\lambda \notin \digamma_{\mathrm{frd}}(X)\},
 $$
 
 a closed subset of $\sigma(T)$. Every compact perturbation of $T$ has the same essential spectrum, because compact perturbations preserve Fredholmness and the index; this is Weyl's theorem. The index function $\lambda \mapsto \operatorname{ind}(T-\lambda)$ is constant on each component of the complement of $\sigma_{\mathrm{ess}}(T)$, and the study of this function is the starting point of the index theory of families of operators.
@@ -233,7 +233,7 @@ The structural theorem is **Atkinson's**: $T$ is Fredholm if and only if it has 
 | $T^*$, $T^{\dagger}$ | Banach transpose and Hilbert adjoint |
 | $N(T)=\ker T$, $R(T)=T(X)$ | kernel and range |
 | $\operatorname{coker}T=Y/T(X)$ | cokernel |
-| $\Phi(X,Y)$, $\Phi(X)$ | Fredholm operators |
+| $\digamma_{\mathrm{frd}}(X,Y)$, $\digamma_{\mathrm{frd}}(X)$ | Fredholm operators |
 | $\operatorname{ind}T$ | Fredholm index $\dim\ker T-\dim\operatorname{coker}T$ |
 | $S$, $K_1$, $K_2$ | parametrix and compact remainders |
 | $B(X)/\mathcal K(X)$ | Calkin algebra |

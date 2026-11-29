@@ -17,11 +17,11 @@ $$
 **Both limits act on one row, and the row is the fermion's.** The general fermion line reduces in two steps, and the second is the one that deletes a term rather than correcting a coefficient:
 
 $$
-\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi
+\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
 \;\xrightarrow{\ \hbar\to0\ }\;
-\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi\Big|_{\text{tree}}
+\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
 \;\xrightarrow{\ v/c\to0\ }\;
-\psi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi .
+\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
 $$
 
 **The corner's Lagrangian is the point-particle one, and the spin–orbit term is the whole content of the second arrow.**
@@ -33,7 +33,7 @@ $$
 **In field language the same expression is a Pauli density, and the gauge sector has shrunk to the Coulomb field.**
 
 $$
-\mathcal L_{\mathrm{corner}}=\psi^\dagger\Bigl(i\partial_0+\frac{\nabla^2}{2m}-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi-\tfrac12(\nabla A_0)^2
+\mathcal L_{\mathrm{corner}}=\tilde\Xi^\dagger\Bigl(i\partial_0+\frac{\nabla^2}{2m}-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi-\tfrac12(\nabla A_0)^2
 $$
 
 **What is deleted is the lower Dirac component, the magnetic field's radiation, and every $\mathcal O(v^4/c^4)$ term.** What is kept is one component, one scalar potential, and the $1/2$ in the spin–orbit coefficient — and that $1/2$ is the Thomas half, which is the reason this corner exists as a separate case: read the other way round, the coefficient comes out twice too large and the half has to be inserted by hand.

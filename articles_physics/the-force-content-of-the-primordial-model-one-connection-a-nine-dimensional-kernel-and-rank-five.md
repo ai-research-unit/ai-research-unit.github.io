@@ -110,10 +110,10 @@ and the singlet is neutral identically. No combination reaches $Q=\pm1$. The wea
 **The object that carries the index.** The restructuring's scalar is not only a $\mathrm{SU}(4)$ vector. It carries one index of the larger group and one doublet index,
 
 $$
-\Phi\in(\mathbf4,\mathbf1,\mathbf2),
+\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2),
 $$
 
-so the same object breaks the primordial force and announces a two-dimensional space. **That is the construction: the primordial force breaks, and the object that breaks it carries a doublet index.**
+and the literature writes this scalar Φ; the corpus writes the field family with the doublet label, so that the letter Φ stays the material sector. The same object breaks the primordial force and announces a two-dimensional space. **That is the construction: the primordial force breaks, and the object that breaks it carries a doublet index.**
 
 **The rank ledger.** $2+1$ from the kernel, plus $1+1$ from the arriving pair, is five. Rank rises at an arrival because rank is additive across independent factors; it falls inside an algebra because rank is monotone under inclusion. The two lines are different, and the whole migration lives in the difference.
 
@@ -282,7 +282,7 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 
 **The weak pair cannot be debris.** The rank lemma forbids rank five inside rank three, and the endpoint needs five. The two maximal-rank readings each spend exactly three, and the strong group plus weak needs four. The charge theorem forbids the sextet from reaching $Q=\pm1$: every member is at $\pm\tfrac23$, and the pair channel is neutral plus octet.
 
-**The weak pair arrives.** The condensate carries a doublet index, $\Phi\in(\mathbf4,\mathbf1,\mathbf2)$, and rank is additive across factors. The index is a postulate, and it is the one new assumption. What the framework supplies is the shape of the chiral vertex, exact and nilpotent at $|g_A|=|g_V|$; what it imports is the strength, the scale and the choice of the left half.
+**The weak pair arrives.** The condensate carries a doublet index, $\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2)$, and rank is additive across factors. The index is a postulate, and it is the one new assumption. What the framework supplies is the shape of the chiral vertex, exact and nilpotent at $|g_A|=|g_V|$; what it imports is the strength, the scale and the choice of the left half.
 
 **Two senses of residual, and only one applies.** The strong group is a residual in the group-theoretic sense. The weak contact is a residual in the effective sense: eliminating the $W$ gives $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$, accurate to a part per million at $100$ MeV, and the short range is a consequence of the breaking. The weak pair is not a fragment of the primordial force, and the analogy with the nuclear force holds for the contact and fails for the group.
 
@@ -298,7 +298,7 @@ equals the trace times the unit, so it is blind to the scalar-free part — whic
 | $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$ | the kernel of $\operatorname{ad}(iD)$, dimension $9$ |
 | $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$ | the stabiliser of the lepton line, that is $\mathrm{SU}(3)_c$ |
 | $32v^{2}=2\,(1-(-3))^{2}v^{2}$ | the sextet's mass, one number per plane |
-| $\Phi\in(\mathbf4,\mathbf1,\mathbf2)$ | the restructuring's scalar: one $\mathrm{SU}(4)$ index, one doublet index |
+| $\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2)$ | the restructuring's scalar: one $\mathrm{SU}(4)$ index, one doublet index; the literature writes Φ |
 | $3\to5\to4\to3$ | the rank of the conserved charge lattice along the chain |
 | $\Gamma_{\imath}(g_V-g_A\xi)$ | the chiral vertex; nilpotent iff $\lvert g_A\rvert=\lvert g_V\rvert$ |
 | $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$ | the contact coefficient |

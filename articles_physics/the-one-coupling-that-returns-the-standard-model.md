@@ -183,10 +183,12 @@ Neither survives as a statement about this model's couplings. They are the one-b
 **6.2 What survives.** One bidoublet carries one Yukawa matrix $\digamma_{\mathrm{yuk}}$ and applies it to both the down-type quarks and the charged leptons:
 
 $$
-\mathcal L_Y=\digamma_{\mathrm{yuk}}\,\bar{\Psi}_L H\,\Psi_R+\text{h.c.}
+\mathcal L_Y=\digamma_{\mathrm{yuk}}\,\bar{\tilde\Xi}_{L}H\,\tilde\Xi_{R}+\text{h.c.}
 \quad\Longrightarrow\quad
 M_d\propto M_e ,
 $$
+
+The fermion bidoublets written Ψ in the literature are $\tilde\Xi_{L}$ and $\tilde\Xi_{R}$ here; the letter Ψ is not used.
 
 and that is a statement about the number of matrices, not about any value. One matrix serving two sectors forces the two mass matrices to be proportional, and proportional matrices have proportional spectra. That is counting, and it is scale-free: it holds at every scale, in every scheme, with any normalisation.
 

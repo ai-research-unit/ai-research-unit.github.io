@@ -16,7 +16,7 @@ $$
 
 ## The Method
 
-**Two quantum numbers and one dimension.** Every candidate is classified by the number of fermion fields $n_F\in\{0,2,4\}$, by the number of derivatives $n_D\in\{0,1,2\}$, and by its mass dimension. With $[V_\mu]=1$, $[h]=1$, $[\psi]=\tfrac32$ and $[\partial]=1$, the dimension is
+**Two quantum numbers and one dimension.** Every candidate is classified by the number of fermion fields $n_F\in\{0,2,4\}$, by the number of derivatives $n_D\in\{0,1,2\}$, and by its mass dimension. With $[V_\mu]=1$, $[h]=1$, $[\tilde\Xi]=\tfrac32$ and $[\partial]=1$, the dimension is
 
 $$
 [\mathcal{O}]=n_V+n_h+\tfrac32n_F+n_D ,
@@ -68,13 +68,13 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 
 | Fields | $n_D$ | Dimension | In the list? | Reason |
 |---|---|---|---|---|
-| $\bar\psi\psi$ | $0$ | $3$ | nine of twelve | a mass; no ancestor for the neutrino |
-| $\bar\psi\psi h$ | $0$ | $4$ | nine | the Higgs–fermion pieces |
-| $\bar\psi\psi h$, pseudoscalar | $0$ | $4$ | no | removable by a chiral rotation |
-| $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\psi\,V_{\mu}$ | $0$ | $4$ | yes, five | QCD, QED, the two charged currents, the neutral current |
-| $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\psi\,\partial_{\mu}$ | $1$ | $4$ | yes, twelve | the kinetic pieces |
-| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar\psi\sigma_{\mu\nu}\psi\,V_{\mu\nu}$ | $0$ | $5$ | no | dimension; the dipole family |
-| $\bar\psi\psi\,h^2$ | $0$ | $5$ | no | dimension |
+| $\bar{\tilde\Xi}\tilde\Xi$ | $0$ | $3$ | nine of twelve | a mass; no ancestor for the neutrino |
+| $\bar{\tilde\Xi}\tilde\Xi h$ | $0$ | $4$ | nine | the Higgs–fermion pieces |
+| $\bar{\tilde\Xi}\tilde\Xi h$, pseudoscalar | $0$ | $4$ | no | removable by a chiral rotation |
+| $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi\,V_{\mu}$ | $0$ | $4$ | yes, five | QCD, QED, the two charged currents, the neutral current |
+| $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi\,\partial_{\mu}$ | $1$ | $4$ | yes, twelve | the kinetic pieces |
+| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}\sigma_{\mu\nu}\tilde\Xi\,V_{\mu\nu}$ | $0$ | $5$ | no | dimension; the dipole family |
+| $\bar{\tilde\Xi}\tilde\Xi\,h^2$ | $0$ | $5$ | no | dimension |
 
 **$n_F=4$.** Every four-fermion monomial has dimension six and is excluded by dimension alone. This is the class the effective field theory adds, and [What the List Omits](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html) records it.
 
@@ -90,7 +90,7 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 | $m_g^2\sum_{a}\sum_{\mu}\varepsilon_{\mu}G_{a,\mu}G_{a,\mu}$ | $2$ | forbidden, the same argument, colour adjoint |
 | $\tfrac12m_\nu\bar\nu^c_L\nu_L$ | $3$ | no dimension-four ancestor: the operator is dimension five before breaking |
 | $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$ | $5$ | dimension, and no ancestor; generated at one loop |
-| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar\psi\sigma_{\mu\nu}\psi F_{\mu\nu}$ | $5$ | dimension; the anomalous moment is a loop effect |
+| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}\sigma_{\mu\nu}\tilde\Xi F_{\mu\nu}$ | $5$ | dimension; the anomalous moment is a loop effect |
 
 **The neutrino mass deserves its own paragraph, because the residual criterion admits it.** $\tfrac12m_\nu\bar\nu^c_L\nu_L$ carries no colour, no charge and dimension three. It is a perfectly good invariant of $SU(3)_c\times U(1)_{\mathrm{em}}$, and a list built on residual invariance alone would contain it. It is excluded because the broken-phase term has to come from somewhere: its only ancestor is the Weinberg operator $\frac{c_{ab}}{\Lambda}(L^T i\tau_2H)(L^T i\tau_2H)$, of dimension five, which is not in the symmetric-phase list either. The absence is therefore a statement about the unbroken theory. It is not a statement that neutrinos are massless in nature, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) says so.
 
@@ -112,7 +112,7 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 
 ## Checks
 
-1. The dimension formula. Recomputed on each row: $[\sum_{\mu}\varepsilon_{\mu}V_{\mu}V_{\mu}]=2$, $[h^3]=3$, $[h^2V^2]=4$, $[\bar\psi\psi]=3$, $[\bar\psi\sigma\psi V]=5$, $[\bar\psi\psi h]=4$.
+1. The dimension formula. Recomputed on each row: $[\sum_{\mu}\varepsilon_{\mu}V_{\mu}V_{\mu}]=2$, $[h^3]=3$, $[h^2V^2]=4$, $[\bar{\tilde\Xi}\tilde\Xi]=3$, $[\bar{\tilde\Xi}\sigma\tilde\Xi V]=5$, $[\bar{\tilde\Xi}\tilde\Xi h]=4$.
 2. The class count. Five bosonic classes without derivatives, three with two derivatives, four two-fermion classes with an admitted member, and two excluded fermionic classes: nine rows carry a member of the list.
 3. The arithmetic of the list. The admitted rows of the tables give $2+1+1+2+2+4+4+1+1$ bosonic and $9+9+5+12$ fermionic pieces, which regroup into the ten groups of the summation.
 4. The vector-mass row against the obstruction. $\sum_{\mu}\varepsilon_{\mu}A_{\mu}A_{\mu}$ and $\sum_{a}\sum_{\mu}\varepsilon_{\mu}G_{a,\mu}G_{a,\mu}$ fail the invariance argument of [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html); $W$ and $Z$ do not, because their mass arrives through the scalar kinetic term.
@@ -136,7 +136,7 @@ Five candidates a reader looks for are absent for five different reasons: the ph
 | Symbol | Meaning |
 |---|---|
 | $n_F$, $n_D$ | Number of fermion fields and of derivatives in a candidate |
-| $[V_\mu]=1$, $[h]=1$, $[\psi]=\tfrac32$, $[\partial]=1$ | Mass dimensions |
+| $[V_\mu]=1$, $[h]=1$, $[\tilde\Xi]=\tfrac32$, $[\partial]=1$ | Mass dimensions |
 | $[\mathcal{O}]=n_V+n_h+\tfrac32n_F+n_D$ | The dimension formula |
 | $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}\tilde F_{\mu\nu}$ | The dual contraction, a total derivative |
 | $hF\tilde F$ | The CP-odd scalar–photon operator, excluded by descent |

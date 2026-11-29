@@ -20,7 +20,7 @@ Throughout, $A$ is a finite-dimensional real vector space, later a finite-dimens
 
 **The dual is not the space.** In finite dimension $A^{*}$ and $A$ have the same dimension, so they are isomorphic, and there are as many isomorphisms as there are invertible matrices. The choice of one is a choice, and different choices carry the same covector to different vectors. This is the precise sense in which the algebra alone does not determine the gradient.
 
-**Proposition (no canonical representative).** Let $A\neq\{0\}$ be a real vector space, let $\digamma_{\mathrm{map}}\in A^{*}$ be a nonzero functional, and let $v\in A$. Then there is a linear isomorphism $\Phi:A^{*}\to A$ with $\Phi(\digamma_{\mathrm{map}})=v$.
+**Proposition (no canonical representative).** Let $A\neq\{0\}$ be a real vector space, let $\digamma_{\mathrm{map}}\in A^{*}$ be a nonzero functional, and let $v\in A$. Then there is a linear isomorphism $\digamma_{\mathrm{rzz}}:A^{*}\to A$ with $\digamma_{\mathrm{rzz}}(\digamma_{\mathrm{map}})=v$.
 
 *Proof.* Extend $\digamma_{\mathrm{map}}$ to a basis $\digamma_{\mathrm{map}},Ξ_{\mathrm{wfn},2},\dots,Ξ_{\mathrm{wfn},m}$ of $A^{*}$, and extend $v$ to a basis $v,w_2,\dots,w_m$ of $A$. The linear map sending $\digamma_{\mathrm{map}}$ to $v$ and $Ξ_{\mathrm{wfn},i}$ to $w_i$ is an isomorphism, since it carries a basis to a basis. So every element of $A$ represents $\digamma_{\mathrm{map}}$ under some identification, and the vector-space structure alone singles out none of them.
 
@@ -35,19 +35,19 @@ Throughout, $A$ is a finite-dimensional real vector space, later a finite-dimens
 **Definition (the Riesz map).** The **Riesz map** of an inner product is
 
 $$
-\Phi:A\longrightarrow A^{*},\qquad \Phi(v)(h)=\langle h,v\rangle ,
+\digamma_{\mathrm{rzz}}:A\longrightarrow A^{*},\qquad \digamma_{\mathrm{rzz}}(v)(h)=\langle h,v\rangle ,
 $$
 
-the functional $\Phi(v)$ being the pairing with $v$ in the second slot. On a real space the order of the two arguments in the pairing is immaterial, since the form is symmetric; on a complex space it is not, and the order fixed here is the one of *Hilbert Spaces*. **The dual is the real dual throughout**, the space of real-linear functionals, since $F$ is real-valued and $A$ is read as a real space; a complex structure on $A^{*}$ is a further choice and is not used here.
+the functional $\digamma_{\mathrm{rzz}}(v)$ being the pairing with $v$ in the second slot. On a real space the order of the two arguments in the pairing is immaterial, since the form is symmetric; on a complex space it is not, and the order fixed here is the one of *Hilbert Spaces*. **The dual is the real dual throughout**, the space of real-linear functionals, since $F$ is real-valued and $A$ is read as a real space; a complex structure on $A^{*}$ is a further choice and is not used here.
 
-**Theorem (the Riesz map is an isomorphism).** For a nondegenerate symmetric form on a finite-dimensional $A$, in particular a real inner product, the map $\Phi$ is a linear isomorphism; for a nondegenerate Hermitian form on a finite-dimensional complex $A$, in particular a Hermitian inner product, it is a real-linear isomorphism, conjugate-linear in the scalar, $\Phi(\lambda v)=\bar\lambda\,\Phi(v)$.
+**Theorem (the Riesz map is an isomorphism).** For a nondegenerate symmetric form on a finite-dimensional $A$, in particular a real inner product, the map $\digamma_{\mathrm{rzz}}$ is a linear isomorphism; for a nondegenerate Hermitian form on a finite-dimensional complex $A$, in particular a Hermitian inner product, it is a real-linear isomorphism, conjugate-linear in the scalar, $\digamma_{\mathrm{rzz}}(\lambda v)=\bar\lambda\,\digamma_{\mathrm{rzz}}(v)$.
 
-*Proof.* Linearity in $v$ is the linearity of the form in its second slot in the real case and its conjugate-linearity in the complex case. If $\Phi(v)=0$ then $\langle h,v\rangle=0$ for every $h$, hence $v=0$ by nondegeneracy. The kernel is therefore zero, and an injective linear map between spaces of equal finite dimension is an isomorphism. **Definiteness is not used**: the argument needs nondegeneracy and nothing more. The conjugate-linearity is read on the scalar: $\Phi(\lambda v)(h)=\langle h,\lambda v\rangle=\bar\lambda\langle h,v\rangle$.
+*Proof.* Linearity in $v$ is the linearity of the form in its second slot in the real case and its conjugate-linearity in the complex case. If $\digamma_{\mathrm{rzz}}(v)=0$ then $\langle h,v\rangle=0$ for every $h$, hence $v=0$ by nondegeneracy. The kernel is therefore zero, and an injective linear map between spaces of equal finite dimension is an isomorphism. **Definiteness is not used**: the argument needs nondegeneracy and nothing more. The conjugate-linearity is read on the scalar: $\digamma_{\mathrm{rzz}}(\lambda v)(h)=\langle h,\lambda v\rangle=\bar\lambda\langle h,v\rangle$.
 
 **Definition (gradient).** Let $F:A\to\mathbb{R}$ be differentiable at $a$, and let the form be nondegenerate and symmetric, or nondegenerate and Hermitian in the complex case; an inner product is the special case. The **gradient** of $F$ at $a$ with respect to the form is
 
 $$
-\operatorname{grad}F(a)=\Phi^{-1}\bigl(DF(a)\bigr),
+\operatorname{grad}F(a)=\digamma_{\mathrm{rzz}}^{-1}\bigl(DF(a)\bigr),
 $$
 
 that is, the unique element of $A$ with
@@ -58,9 +58,9 @@ $$
 
 **Proposition (existence and uniqueness).** For a finite-dimensional $A$ with a nondegenerate symmetric form and $F$ differentiable at $a$, the gradient exists and is unique.
 
-*Proof.* The functional $DF(a)$ is an element of $A^{*}$, and $\Phi$ is a bijection by the theorem above; its inverse carries the functional to exactly one element. For uniqueness, if $g_1$ and $g_2$ both satisfy the identity then $\langle h,g_1-g_2\rangle=0$ for every $h$, hence $g_1-g_2=0$ by nondegeneracy.
+*Proof.* The functional $DF(a)$ is an element of $A^{*}$, and $\digamma_{\mathrm{rzz}}$ is a bijection by the theorem above; its inverse carries the functional to exactly one element. For uniqueness, if $g_1$ and $g_2$ both satisfy the identity then $\langle h,g_1-g_2\rangle=0$ for every $h$, hence $g_1-g_2=0$ by nondegeneracy.
 
-**Remark (nondegeneracy is the hypothesis; definiteness is extra).** The proof uses two properties and no more: linearity in one slot, and **nondegeneracy**, the statement that no nonzero vector pairs to zero with every vector. Nondegeneracy is exactly the injectivity of $\Phi$. Positive definiteness is stronger than needed for the definition, and it becomes necessary only for the reading of the gradient as the direction of steepest ascent (§*Definite and Indefinite Forms*). A nondegenerate symmetric bilinear form that is not definite therefore still defines a gradient, and this is the case of the split form on the complex plane.
+**Remark (nondegeneracy is the hypothesis; definiteness is extra).** The proof uses two properties and no more: linearity in one slot, and **nondegeneracy**, the statement that no nonzero vector pairs to zero with every vector. Nondegeneracy is exactly the injectivity of $\digamma_{\mathrm{rzz}}$. Positive definiteness is stronger than needed for the definition, and it becomes necessary only for the reading of the gradient as the direction of steepest ascent (§*Definite and Indefinite Forms*). A nondegenerate symmetric bilinear form that is not definite therefore still defines a gradient, and this is the case of the split form on the complex plane.
 
 **Remark (infinite dimension).** On an infinite-dimensional inner product space the argument fails at the last step, since injectivity no longer gives surjectivity. The representation of every bounded functional by an element is the Riesz representation theorem, and it holds exactly for the complete spaces, by *Hilbert Spaces*. On an incomplete inner product space a bounded functional need not be represented, and the gradient of a differentiable function need not exist. **Completeness, and not the form alone, is what makes the gradient exist in infinite dimension.**
 
@@ -266,11 +266,11 @@ So the algebra of the complex numbers admits no nonzero derivation, and it admit
 
 So $\mathbb{H}$ has both collections and $\mathbb{C}$ has only the second, and neither is a substitute for the other.
 
-**Remark (the conjugation between the two notions).** A derivation of a complex algebra is $\mathbb{C}$-linear, $D(\lambda a)=\lambda D(a)$. Give $A^{*}$ the complex structure $(\lambda\digamma_{\mathrm{map}})(h)=\lambda\digamma_{\mathrm{map}}(h)$; the Riesz map of a Hermitian form is then not $\mathbb{C}$-linear but conjugate-linear, and it carries $\lambda\digamma_{\mathrm{map}}$ to $\bar\lambda\,\Phi^{-1}(\digamma_{\mathrm{map}})$. A $\mathbb{C}$-linear identification of $A^{*}$ with $A$ is therefore not what a Hermitian form supplies, and a gradient is not a derivation with a form dropped in. The one conjugation is the algebraic trace of the difference, and it is the same conjugation that appears in $\operatorname{grad}u=\overline{df/dz}$ (§*Complex-Valued Functions*). **The gradient of a real-valued function on a complex algebra is a real object that lives one conjugation away from the complex structure.**
+**Remark (the conjugation between the two notions).** A derivation of a complex algebra is $\mathbb{C}$-linear, $D(\lambda a)=\lambda D(a)$. Give $A^{*}$ the complex structure $(\lambda\digamma_{\mathrm{map}})(h)=\lambda\digamma_{\mathrm{map}}(h)$; the Riesz map of a Hermitian form is then not $\mathbb{C}$-linear but conjugate-linear, and it carries $\lambda\digamma_{\mathrm{map}}$ to $\bar\lambda\,\digamma_{\mathrm{rzz}}^{-1}(\digamma_{\mathrm{map}})$. A $\mathbb{C}$-linear identification of $A^{*}$ with $A$ is therefore not what a Hermitian form supplies, and a gradient is not a derivation with a form dropped in. The one conjugation is the algebraic trace of the difference, and it is the same conjugation that appears in $\operatorname{grad}u=\overline{df/dz}$ (§*Complex-Valued Functions*). **The gradient of a real-valued function on a complex algebra is a real object that lives one conjugation away from the complex structure.**
 
 ## Summary
 
-A gradient is the representative of a differential under an inner product. The differential $DF(a)$ is a linear functional, intrinsic to $F$ and $a$; an inner product supplies the Riesz map $\Phi(v)(h)=\langle h,v\rangle$, which is an isomorphism of $A$ onto its real dual $A^{*}$ in finite dimension, and the gradient is $\Phi^{-1}(DF(a))$, the unique element with $DF(a)[h]=\langle h,\operatorname{grad}F(a)\rangle$ for every $h$.
+A gradient is the representative of a differential under an inner product. The differential $DF(a)$ is a linear functional, intrinsic to $F$ and $a$; an inner product supplies the Riesz map $\digamma_{\mathrm{rzz}}(v)(h)=\langle h,v\rangle$, which is an isomorphism of $A$ onto its real dual $A^{*}$ in finite dimension, and the gradient is $\digamma_{\mathrm{rzz}}^{-1}(DF(a))$, the unique element with $DF(a)[h]=\langle h,\operatorname{grad}F(a)\rangle$ for every $h$.
 
 In a real basis the gradient is $\sum_j(\sum_i(G^{-1})_{ji}\partial F/\partial q_i)b_j$, where $G_{ij}=\langle b_i,b_j\rangle$; the formula reduces to the sum of the partial derivatives times the basis vectors exactly when the basis is orthonormal, which is the case of the corpus's units. On $\mathbb{C}$ with the realified Hermitian form, $\operatorname{grad}F=\partial F/\partial q+i\,\partial F/\partial q'$, which is $\partial F/\partial\bar Q$ in the unhalved convention of the corpus and $2\partial F/\partial\bar z$ in the halved one; for holomorphic $f=u+iv$, $\operatorname{grad}u=\overline{df/dz}$ and $\operatorname{grad}v=i\overline{df/dz}$. On $\mathbb{H}$, $\operatorname{grad}\mathrm{Sc}(QQ^{*})=2Q$ and $\operatorname{grad}\operatorname{Re}(Q^{2})=2Q^{*}$; on $\mathbb{B}$ the same two functions give $2\tilde Q$ and $2\tilde Q^{*}$, the $*$ now conjugating the coefficients as well as reversing the three vector units. **The gradient of the square is the conjugate of the element**, in both algebras, and the conjugation reaches the coefficients in the second.
 
@@ -283,8 +283,8 @@ Two forms on one algebra give two gradients of one function, related by $v_2=G_2
 | $A$ | finite-dimensional real vector space, or an algebra read as one; $m=\dim_{\mathbb{R}}A$ |
 | $DF(a)\in A^{*}$ | Fréchet derivative of $F$ at $a$, a linear functional; $DF(a)[h]$ its value on $h$ |
 | $\langle h,v\rangle$ | the inner product, linear in the first slot and conjugate-linear in the second; in the real case symmetric |
-| $\Phi(v)(h)=\langle h,v\rangle$ | the Riesz map $A\to A^{*}$; linear in the real case, conjugate-linear in the complex case |
-| $\operatorname{grad}F(a)=\Phi^{-1}(DF(a))$ | the gradient; the unique element with $DF(a)[h]=\langle h,\operatorname{grad}F(a)\rangle$; on the unit metric it is $\tilde\nabla_\Phi F$ of the corpus |
+| $\digamma_{\mathrm{rzz}}(v)(h)=\langle h,v\rangle$ | the Riesz map $A\to A^{*}$; linear in the real case, conjugate-linear in the complex case |
+| $\operatorname{grad}F(a)=\digamma_{\mathrm{rzz}}^{-1}(DF(a))$ | the gradient; the unique element with $DF(a)[h]=\langle h,\operatorname{grad}F(a)\rangle$; on the unit metric it is $\tilde\nabla_\Phi F$ of the corpus |
 | $b_i$, $q_i$ | a real basis of $A$ and the real coordinates of $a=\sum_iq_ib_i$ |
 | $G_{ij}=\langle b_i,b_j\rangle$ | Gram matrix of the form in the basis; symmetric, invertible exactly when the form is nondegenerate |
 | $G^{-1}$ | inverse Gram matrix; $\operatorname{grad}F=\sum_j(\sum_i(G^{-1})_{ji}\partial F/\partial q_i)b_j$ |

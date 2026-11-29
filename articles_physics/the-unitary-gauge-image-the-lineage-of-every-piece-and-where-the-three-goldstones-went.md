@@ -33,7 +33,7 @@ $$
 | A | $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ | the gluon curvature | $1$ |
 | B | $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}$ | the electroweak curvatures | $3$ |
 | C | $-\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ | the scalar | $8$ |
-| D | $i\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}\psi$ over twelve species | the fermion kinetic term | $17$ |
+| D | $i\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}\tilde\Xi$ over twelve species | the fermion kinetic term | $17$ |
 | E | $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
 | — | $\theta_{\mathrm{QCD}}G\tilde G$ | the topological term | $0$ |
 

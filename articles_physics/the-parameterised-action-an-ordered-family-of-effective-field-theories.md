@@ -15,7 +15,7 @@
 **The density at a label $\Lambda$ is the list of operators whose degree does not exceed the label's bound.**
 
 $$
-\mathcal L_\Lambda=\sum_{d_i\le d_{\max}(\Lambda)} g_i(\Lambda)\,\mathcal O_i[\Phi] ,
+\mathcal L_\Lambda=\sum_{d_i\le d_{\max}(\Lambda)} g_i(\Lambda)\,\mathcal O_i[\Xi] ,
 \qquad d_1\le d_2\le\cdots
 $$
 
@@ -113,7 +113,7 @@ $$
 | $d_i$ | the degree of the operator $\mathcal O_i$ |
 | $d_{\max}(\Lambda)$ | the highest degree retained at the label $\Lambda$ |
 | $g_i(\Lambda)$ | the coefficient of $\mathcal O_i$ at the label $\Lambda$, the Wilson coefficient |
-| $\mathcal O_i[\Phi]$ | an operator built from the fields and their derivatives |
+| $\mathcal O_i[\Xi]$ | an operator built from the fields and their derivatives |
 
 ## Further Reading
 

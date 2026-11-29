@@ -5,7 +5,7 @@
 **The claim.** Nine pieces couple the scalar to a fermion bilinear, and each carries the mass of the same species:
 
 $$
-\mathcal{L}_{hff}=-\sum_{f=1}^{9}\frac{m_f}{v}\,h\,\bar\psi_f\psi_f .
+\mathcal{L}_{hff}=-\sum_{f=1}^{9}\frac{m_f}{v}\,h\,\bar{\tilde\Xi}_f\tilde\Xi_f .
 $$
 
 The coupling is not a new number. It is the mass divided by $v$, and that division is the mechanism's strongest structural statement.
@@ -25,8 +25,8 @@ $$
 **From the invariant term to the broken one.**
 
 $$
--\bar\psi\frac{y_fH}{\sqrt2}\psi+\mathrm{h.c.}\;\longrightarrow\;-\frac{y_f}{\sqrt2}(v+h)\bar\psi\psi
-=-\underbrace{m_f\bar\psi\psi}_{\text{mass piece}}-\underbrace{\frac{m_f}{v}h\bar\psi\psi}_{\text{this piece}} .
+-\bar{\tilde\Xi}\frac{y_fH}{\sqrt2}\tilde\Xi+\mathrm{h.c.}\;\longrightarrow\;-\frac{y_f}{\sqrt2}(v+h)\bar{\tilde\Xi}\tilde\Xi
+=-\underbrace{m_f\bar{\tilde\Xi}\tilde\Xi}_{\text{mass piece}}-\underbrace{\frac{m_f}{v}h\bar{\tilde\Xi}\tilde\Xi}_{\text{this piece}} .
 $$
 
 **One line, two pieces.** The same substitution produces the mass row and the coupling row, and the two share the number $y_f$. That is why the count of Yukawa pieces and the count of mass pieces are both nine: each species contributes one of each, from one term.

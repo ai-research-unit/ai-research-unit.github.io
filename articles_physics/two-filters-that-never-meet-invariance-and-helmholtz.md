@@ -27,7 +27,7 @@
 
 **The corpus's proof of blindness is its own quoted failure.** The damped oscillator fails condition 2 for every nonzero damping, and **the viscous fluid is the field version of the same failure** — one line, exact, and with no group anywhere in the neighbourhood. **If a group were what decides existence, a viscous fluid would have to be described by some group's theory and would fail for a group reason. It is not, and it does not.**
 
-**The converse blindness is the sharper one.** The same theorem passes for **every carrier the corpus uses** — spin $0$, $\tfrac12$ and $1$ at unit or at a constant local multiplier — **and it passes regardless of which group, if any, gauges them.** [The Helmholtz article](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html) records the reason: the Dirac operator is not self-adjoint in the ordinary pairing and becomes so in the one weighted by $\gamma_{0}$, which is the $\bar\psi$ of the Dirac density. **The $\gamma_{0}$ is a multiplier, and a multiplier knows nothing about $\mathrm{SU}(3)$.**
+**The converse blindness is the sharper one.** The same theorem passes for **every carrier the corpus uses** — spin $0$, $\tfrac12$ and $1$ at unit or at a constant local multiplier — **and it passes regardless of which group, if any, gauges them.** [The Helmholtz article](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html) records the reason: the Dirac operator is not self-adjoint in the ordinary pairing and becomes so in the one weighted by $\gamma_{0}$, which is the $\bar{\tilde\Xi}$ of the Dirac density. **The $\gamma_{0}$ is a multiplier, and a multiplier knows nothing about $\mathrm{SU}(3)$.**
 
 **So the second filter's output is one binary answer per equation, and the answer is the same across groups.** That is the sense in which it "does not know about groups" — not that it is ignorant of symmetry, but that a change of group cannot change its verdict.
 
@@ -93,7 +93,7 @@ Passing Helmholtz does not mean an admitted term exists. **A massless abelian ve
 |---|---|
 | $\mathcal D$, $\mathcal E$ | The densities and the equations; $\delta S/\delta$ maps the first onto the variational part of the second |
 | $DE=(DE)^\dagger$ | Helmholtz's test: self-adjointness of the linearisation |
-| $\gamma_{0}$ | The Dirac multiplier; $\psi^\dagger\gamma_{0}=\bar\psi$ |
+| $\gamma_{0}$ | The Dirac multiplier; $\tilde\Xi^\dagger\gamma_{0}=\bar{\tilde\Xi}$ |
 | $\delta_\alpha T$ | The invariance variation of a candidate term |
 | The four grades | unit multiplier invertible; variational not invertible; constant multiplier; not variational |
 

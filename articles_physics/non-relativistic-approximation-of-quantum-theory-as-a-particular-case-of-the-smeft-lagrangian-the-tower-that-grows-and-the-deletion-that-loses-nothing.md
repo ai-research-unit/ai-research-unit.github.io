@@ -53,11 +53,11 @@ $$
 **The velocity cut acts on the fermion row and produces a two-component field; the antiparticle does not vanish, it is integrated out.**
 
 $$
-\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi
+\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
 \;\xrightarrow{\ v/c\to0\ }\;
-\psi^\dagger\Bigl(iD_0+\frac{\mathbf D^{2}}{2m}+\frac{\mathbf D^{4}}{8m^{3}}
+\tilde\Xi^\dagger\Bigl(iD_0+\frac{\mathbf D^{2}}{2m}+\frac{\mathbf D^{4}}{8m^{3}}
 +c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
-+c_D\frac{e}{8m^{2}}\nabla\cdot\mathbf E\Bigr)\psi
++c_D\frac{e}{8m^{2}}\nabla\cdot\mathbf E\Bigr)\tilde\Xi
 $$
 
 **with $D_0=\partial_0+ieA_0$ and $\mathbf D=\nabla-ie\mathbf A$.** The field row passes untouched, **because Maxwell's density is already velocity-free** — which is why the electromagnetic corner keeps its radiation while the matter corner loses its pairs.

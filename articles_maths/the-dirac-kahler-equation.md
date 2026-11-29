@@ -8,10 +8,10 @@ The article is a self-contained treatment of the equation and its structure. The
 
 ## Differential Forms and the Laplace–de Rham Operator
 
-Let $M$ be a four-dimensional (pseudo-)Riemannian manifold with metric $g$ and local coordinates $x_\mu$, $\mu=1,\dots,4$. A **differential form of degree $h$** is a totally antisymmetric tensor field $\Phi_{\mu_1\dots\mu_h} = \Phi_{[\mu_1\dots\mu_h]}$, and a general form field is a sum over the sixteen ordered index sets $H$,
+Let $M$ be a four-dimensional (pseudo-)Riemannian manifold with metric $g$ and local coordinates $x_\mu$, $\mu=1,\dots,4$. A **differential form of degree $h$** is a totally antisymmetric tensor field $\Xi_{\mathrm{dkl},\mu_1\dots\mu_h} = \Xi_{\mathrm{dkl},[\mu_1\dots\mu_h]}$, and a general form field is a sum over the sixteen ordered index sets $H$,
 
 $$
-\Phi = \sum_H \Phi_H(x)\,dx_H,
+\tilde\Xi_{\mathrm{dkl}} = \sum_H \Xi_{\mathrm{dkl},H}(x)\,dx_H,
 \qquad
 dx_H = dx_{\mu_1}\wedge\cdots\wedge dx_{\mu_h},
 \qquad
@@ -51,7 +51,7 @@ $$
 so that the exterior algebra, equipped with $\vee$, is the Clifford algebra of the Euclidean form. With this product the Laplace–de Rham operator on a form field is
 
 $$
-(d-\delta)\Phi(x) = \sum_\mu dx_\mu \vee \partial\Phi/\partial x_\mu(x),
+(d-\delta)\tilde\Xi_{\mathrm{dkl}}(x) = \sum_\mu dx_\mu \vee \partial\tilde\Xi_{\mathrm{dkl}}/\partial x_\mu(x),
 $$
 
 which is the familiar form $\sum_\mu c(dx_\mu)\partial/\partial x_\mu$ of a Dirac-type operator, with the forms themselves playing the role of the Clifford generators. In Lorentzian signature the relation acquires a sign from the metric, as in *The Volume Element, Duality and the Hodge Star*; the Euclidean statement above is the one used for the lattice construction, and the Lorentzian version differs only in the signature of the Clifford relation.
@@ -61,13 +61,13 @@ which is the familiar form $\sum_\mu c(dx_\mu)\partial/\partial x_\mu$ of a Dira
 The **Dirac–Kähler equation** is
 
 $$
-\boxed{\;(d-\delta+m)\,\Phi = 0\;} .
+\boxed{\;(d-\delta+m)\,\tilde\Xi_{\mathrm{dkl}} = 0\;} .
 $$
 
 Applying the operator $d-\delta-m$ on the left and using $(d-\delta)^2 = \square$ gives
 
 $$
-\left(\square - m^2\right)\Phi = 0 ,
+\left(\square - m^2\right)\tilde\Xi_{\mathrm{dkl}} = 0 ,
 $$
 
 so that every component of the multivector field satisfies the Klein–Gordon equation of the same mass. This is the same second-order consequence that the Dirac equation has, and it holds for the same reason: the first-order operator squares to the wave operator. The equation is a first-order system of coupled partial differential equations of Dirac type; its principal symbol is the Clifford multiplication, so it is elliptic in the Euclidean signature and hyperbolic in the Lorentzian one.
@@ -89,13 +89,13 @@ $$
 which decomposes the Clifford product into **four irreducible copies** of the Dirac algebra: in this basis the product only mixes the column indices $a$. Writing the field in the new basis,
 
 $$
-\Phi = \sum_{ab}\Psi(x)_{ab}\,Z_{ab},
+\tilde\Xi_{\mathrm{dkl}} = \sum_{ab}\Xi_{\mathrm{dkl},ab}\,Z_{ab},
 $$
 
 the Dirac–Kähler equation becomes four Dirac equations, one for each value of the unimpaired index $b$,
 
 $$
-\boxed{\;\left(\sum_\mu c_\mu\,\partial/\partial x_\mu + m\right)\Psi(x)_b = 0\;} .
+\boxed{\;\left(\sum_\mu c_\mu\,\partial/\partial x_\mu + m\right)\Xi_{\mathrm{dkl},b} = 0\;} .
 $$
 
 Thus in flat space of signature $(1,3)$ the sixteen components of the multivector arrange into four four-component spinors, and the four copies transform into one another under the Lorentz group. The mechanism is an **internal symmetry** $\mathrm{SO}(2,4)$ acting on the multivector; its parameters are tensors rather than scalars, and it does not commute with the Lorentz transformations. Consequently the Lorentz group does not act independently on the four Dirac fields: it mixes components of different degrees, and the two-component fields are not strict half-integer representations of the Clifford algebra but coherent superpositions of forms of different degree. In $2^{2^n}$ dimensions the equation is equivalent to $2^{2^{n-1}}$ Dirac equations; in particular it is the four-dimensional case $d=4=2^2$ that gives the factor four used above.
@@ -105,32 +105,32 @@ Thus in flat space of signature $(1,3)$ the sixteen components of the multivecto
 Coupling to a connection field replaces the ordinary derivative by the covariant one, $\sum_\mu dx_\mu\vee\partial/\partial x_\mu \to \sum_\mu dx_\mu\vee D_\mu$, and the equation acquires a source:
 
 $$
-(d-\delta+m)\Phi = iA\vee\Phi ,
+(d-\delta+m)\tilde\Xi_{\mathrm{dkl}} = iA\vee\tilde\Xi_{\mathrm{dkl}} ,
 $$
 
 with the components of $A$ agreeing with the four-potential. In the abelian case $A = e\sum_\mu A_\mu dx_\mu$; in the non-abelian case there are additional internal indices. The Dirac–Kähler field then carries those indices, and formally corresponds to sections of the Whitney product of the Atiyah–Kähler bundle of differential forms with the vector bundle of local internal spaces. As in the flat uncharged case, the coupled equation is again equivalent to four copies of the corresponding coupled Dirac equation.
 
 ## Discretization and Staggered Fermions
 
-The exterior algebra corresponds to a simplicial complex, and this is what makes the equation naturally discretizable. A lattice is a simplicial complex whose $h$-simplices are the $h$-dimensional hypercubes $C^{(h)}_{x,H}$; an $h$-chain is a formal sum $C^{(h)} = \sum_{x,H}\alpha_{x,H}C^{(h)}_{x,H}$. The chain complex carries a **boundary** operator $\Delta$ lowering the degree and a **coboundary** operator $\nabla$ raising it. The dual objects, $h$-cochains $\Phi^{(h)}(C^{(h)})$, are linear functionals on chains, and the dual boundary and coboundary are defined by
+The exterior algebra corresponds to a simplicial complex, and this is what makes the equation naturally discretizable. A lattice is a simplicial complex whose $h$-simplices are the $h$-dimensional hypercubes $C^{(h)}_{x,H}$; an $h$-chain is a formal sum $C^{(h)} = \sum_{x,H}\alpha_{x,H}C^{(h)}_{x,H}$. The chain complex carries a **boundary** operator $\Delta$ lowering the degree and a **coboundary** operator $\nabla$ raising it. The dual objects, $h$-cochains $\tilde\Xi_{\mathrm{dkl}}^{(h)}(C^{(h)})$, are linear functionals on chains, and the dual boundary and coboundary are defined by
 
 $$
-(\hat\Delta\Phi)(C) = \Phi(\Delta C),
+(\hat\Delta\tilde\Xi_{\mathrm{dkl}})(C) = \tilde\Xi_{\mathrm{dkl}}(\Delta C),
 \qquad
-(\hat\nabla\Phi)(C) = \Phi(\nabla C).
+(\hat\nabla\tilde\Xi_{\mathrm{dkl}})(C) = \tilde\Xi_{\mathrm{dkl}}(\nabla C).
 $$
 
 Under the exterior-algebra/simplicial-complex correspondence, differential forms become cochains and the exterior derivative and codifferential become the dual boundary and coboundary. The Dirac–Kähler equation on the lattice is then
 
 $$
-(\hat\Delta - \hat\nabla + m)\,\Phi(C) = 0 .
+(\hat\Delta - \hat\nabla + m)\,\tilde\Xi_{\mathrm{dkl}}(C) = 0 .
 $$
 
 The resulting discrete field is equivalent, by an explicit change of basis, to the **staggered fermion** of lattice field theory; hence the continuum Dirac–Kähler field is the formal continuum limit of the staggered fermion. This is the mathematical reason the multivector form is the natural home of the staggered discretization, and it is the fact the companion article *Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form* draws on. The discretization reduces the number of doubler species but does not eliminate them: the Nielsen–Ninomiya obstruction applies to the discretized Dirac–Kähler theory as to any other local, hermitian lattice fermion.
 
 ## Zero Modes and Their Index
 
-The Dirac–Kähler operator has a distinctive feature in its zero modes. On a compact manifold, the equations $d\Phi = 0$ and $\delta\Phi = 0$ define the **harmonic forms**, and they exist whenever the relevant **Betti numbers** do not vanish: a nonzero cohomology class always contains a harmonic representative. Consequently the massless Dirac–Kähler operator always has zero modes on any compact manifold with nonzero Betti numbers, in contrast to the Dirac operator, which may have no zero modes at all on a positively curved manifold. The two operators therefore have different index-theoretic behaviour, even though they agree on a flat space: the Dirac–Kähler index is a topological datum of the manifold's cohomology, and the Dirac index is the Atiyah–Singer index of a spin Dirac operator. The companion article on fermion doubling records the two index facts that touch the biquaternion framework, the harmonic-form zero modes here and the anomalous Landau level at the Dirac point in graphene.
+The Dirac–Kähler operator has a distinctive feature in its zero modes. On a compact manifold, the equations $d\tilde\Xi_{\mathrm{dkl}} = 0$ and $\delta\tilde\Xi_{\mathrm{dkl}} = 0$ define the **harmonic forms**, and they exist whenever the relevant **Betti numbers** do not vanish: a nonzero cohomology class always contains a harmonic representative. Consequently the massless Dirac–Kähler operator always has zero modes on any compact manifold with nonzero Betti numbers, in contrast to the Dirac operator, which may have no zero modes at all on a positively curved manifold. The two operators therefore have different index-theoretic behaviour, even though they agree on a flat space: the Dirac–Kähler index is a topological datum of the manifold's cohomology, and the Dirac index is the Atiyah–Singer index of a spin Dirac operator. The companion article on fermion doubling records the two index facts that touch the biquaternion framework, the harmonic-form zero modes here and the anomalous Landau level at the Dirac point in graphene.
 
 ## Curved Lorentzian Manifolds
 
@@ -146,7 +146,7 @@ $$
 
 an eight-real-dimensional algebra whose two Peirce carriers, minimal left ideals here, are the framework's left and right Weyl spinors. The Dirac–Kähler field is a **full** multivector of $\mathrm{Cl}_{1,3}$, sixteen complex components, of which the even-grade part — one scalar, six bivectors, one pseudoscalar — is eight complex components and can be read as a pair of biquaternion fields. The relation is therefore one of **containment**, not identity: the biquaternion field is the even part of a Dirac–Kähler multivector, and the Dirac–Kähler field carries the odd part as well.
 
-This containment does not turn the Dirac–Kähler equation into a biquaternion equation. The operator $d-\delta$ is **odd**: the exterior derivative raises the degree and the codifferential lowers it, so $(d-\delta+m)\Phi=0$ couples the even and odd parts of $\Phi$ and does not restrict to either. A biquaternion-valued field alone does not satisfy the Dirac–Kähler equation; one must carry the odd components too. What the containment does give is a natural statement of *why* the framework's equation and the Dirac–Kähler equation are two readings of one geometric object: both are square roots of a Laplacian, and both are built from $\mathrm{Cl}_{1,3}$; the framework takes the Peirce carrier of the even part at a primitive idempotent, a minimal left ideal there, and calls it the Dirac field, while the Dirac–Kähler construction takes the whole multivector and recovers four Dirac fields from it by the basis change $Z$. The corpus's statement that spinors are elements of Peirce carriers, minimal left ideals in this case, and the Dirac–Kähler decomposition into four copies are the two extremes of the same Clifford structure, and their precise dictionary — which of the four Dirac–Kähler copies corresponds to the framework's field — is not fixed in the corpus and is collected among the open questions.
+This containment does not turn the Dirac–Kähler equation into a biquaternion equation. The operator $d-\delta$ is **odd**: the exterior derivative raises the degree and the codifferential lowers it, so $(d-\delta+m)\tilde\Xi_{\mathrm{dkl}}=0$ couples the even and odd parts of $\tilde\Xi_{\mathrm{dkl}}$ and does not restrict to either. A biquaternion-valued field alone does not satisfy the Dirac–Kähler equation; one must carry the odd components too. What the containment does give is a natural statement of *why* the framework's equation and the Dirac–Kähler equation are two readings of one geometric object: both are square roots of a Laplacian, and both are built from $\mathrm{Cl}_{1,3}$; the framework takes the Peirce carrier of the even part at a primitive idempotent, a minimal left ideal there, and calls it the Dirac field, while the Dirac–Kähler construction takes the whole multivector and recovers four Dirac fields from it by the basis change $Z$. The corpus's statement that spinors are elements of Peirce carriers, minimal left ideals in this case, and the Dirac–Kähler decomposition into four copies are the two extremes of the same Clifford structure, and their precise dictionary — which of the four Dirac–Kähler copies corresponds to the framework's field — is not fixed in the corpus and is collected among the open questions.
 
 ## The Legacy Pauli Gamma Formulation
 
@@ -168,7 +168,7 @@ The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{C
 
 ## Summary
 
-The Dirac–Kähler equation $(d-\delta+m)\Phi=0$ is the geometric analogue of the Dirac equation: it is an equation for a multivector field, defined on any pseudo-Riemannian manifold by the exterior calculus alone. The Laplace–de Rham operator $d-\delta$ is a square root of the Laplacian, $(d-\delta)^2=\square$, and the equation therefore implies the Klein–Gordon equation $(\square-m^2)\Phi=0$ componentwise. Equipping the exterior algebra with the Clifford product $dx_\mu\vee dx_\nu = dx_\mu\wedge dx_\nu + \delta_{\mu\nu}$ makes $d-\delta$ the Clifford multiplication $\sum_\mu dx_\mu\vee\partial/\partial x_\mu$.
+The Dirac–Kähler equation $(d-\delta+m)\tilde\Xi_{\mathrm{dkl}}=0$ is the geometric analogue of the Dirac equation: it is an equation for a multivector field, defined on any pseudo-Riemannian manifold by the exterior calculus alone. The Laplace–de Rham operator $d-\delta$ is a square root of the Laplacian, $(d-\delta)^2=\square$, and the equation therefore implies the Klein–Gordon equation $(\square-m^2)\tilde\Xi_{\mathrm{dkl}}=0$ componentwise. Equipping the exterior algebra with the Clifford product $dx_\mu\vee dx_\nu = dx_\mu\wedge dx_\nu + \delta_{\mu\nu}$ makes $d-\delta$ the Clifford multiplication $\sum_\mu dx_\mu\vee\partial/\partial x_\mu$.
 
 In four-dimensional flat space the basis change $Z_{ab}=\sum_H(-1)^{h(h-1)/2}(c_H)^T_{ab}dx_H$ turns the equation into four Dirac equations linked by an internal $\mathrm{SO}(2,4)$ symmetry that does not commute with the Lorentz group; the four copies are coherent superpositions of forms of different degree. Minimal coupling adds the connection field through $\sum_\mu dx_\mu\vee D_\mu$, and the coupled equation is again four coupled Dirac equations. The natural discretization on a simplicial complex is equivalent to the staggered fermion, making the continuum Dirac–Kähler field the continuum limit of the staggered lattice fermion; the Nielsen–Ninomiya obstruction still applies. The zero modes are the harmonic forms, guaranteed by cohomology and in contrast to the Dirac operator. On a curved Lorentzian manifold the fourfold split fails, and what survives is the square-root property, at the cost of Lorentz covariance suppressed by powers of the Planck mass. Finally, the biquaternion algebra is the even part of $\mathrm{Cl}_{1,3}$ and is contained in the Dirac–Kähler multivector, but the Dirac–Kähler operator is odd and does not restrict to a biquaternion equation.
 
@@ -176,7 +176,7 @@ In four-dimensional flat space the basis change $Z_{ab}=\sum_H(-1)^{h(h-1)/2}(c_
 
 | Symbol | Meaning |
 |---|---|
-| $\Phi=\sum_H\Phi_H dx_H$ | Multivector field; sums over the sixteen ordered index sets |
+| $\tilde\Xi_{\mathrm{dkl}}=\sum_H\Xi_{\mathrm{dkl},H} dx_H$ | Multivector field; sums over the sixteen ordered index sets |
 | $d$, $\delta$ | Exterior derivative and codifferential, $\delta=-\star d\star$ |
 | $d-\delta$ | Laplace–de Rham operator, $(d-\delta)^2=\square$ |
 | $\square$ | Laplace–de Rham (Laplace–Beltrami) operator |

@@ -81,7 +81,7 @@ $$
 |---|---|---|
 | $2$ | $-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}$ | *The Field-Strength Biquaternion*, *Maxwell's Equations in the Biquaternionic Formulation* |
 | $13$–$21$ | nine charged fermion kinetic terms | *The Lorentz Force*, *Radiation from Accelerated Charges* |
-| $26$ | $-e\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\psi$ | every article with a source: the retarded potentials, the moving charge, the radiation field |
+| $26$ | $-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi$ | every article with a source: the retarded potentials, the moving charge, the radiation field |
 | $30$–$38$ | nine fermion masses | the mass shell, the dispersion relation, the plane-wave articles |
 
 **Four groups and twenty rows, and the correspondence is one-to-one between a group and a kind of article.** The curvature is what the field *is*; the kinetic terms are what a source *is*; the vertex is the only place the two meet; the masses are what fixes the source's dispersion relation. **A category of electrodynamics needs exactly those four and nothing else**, and the display supplies exactly those four and nothing more once the projection is made.

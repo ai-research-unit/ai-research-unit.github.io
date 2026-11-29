@@ -58,7 +58,7 @@ $$
 
 ## Row 2: The Fermion, and Why There Is No Half
 
-**A fermion has no $\tfrac12$ because it has no real component to halve.** A real scalar needs $\tfrac12(\partial\phi)^{2}$ so that its conjugate momentum is $\dot\phi$; **a Grassmann field's kinetic term already carries the right coefficient at $1$**, and the two-component form makes the point in one line:
+**A fermion has no $\tfrac12$ because it has no real component to halve.** A real scalar needs $\tfrac12(\partial\xi_{\mathrm{scl}})^{2}$ so that its conjugate momentum is $\dot\xi_{\mathrm{scl}}$; **a Grassmann field's kinetic term already carries the right coefficient at $1$**, and the two-component form makes the point in one line:
 
 $$
 -\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} D_{\imath}\,\xi_{f},

@@ -21,13 +21,15 @@ $$
 
 **The content has a component that sees the frame and nothing else.** The scalar enters the gauge sector through the commutator $[t_{a},\Xi]$, and a commutator annihilates the identity. **So the trace direction of the scalar is invisible to the fifteen**, and its couplings are the frame's, the potential's and one Yukawa's, and no others. The fifteen and the sixteen Weyl fields, by contrast, are massless above VR and contribute nothing to the classical trace at all.
 
-**Three curvature couplings where the Standard Model has one, and the conformal condition is therefore a point and not a line.** $\xi_{1}R\operatorname{tr}\Xi^{2}$ and $\xi_{2}R(\operatorname{tr}\Xi)^{2}$ are different invariant channels, and $\xi_{R}R\operatorname{tr}\Xi$ is a third. Verified below: each is a total divergence in its own right, so no charge moves; the map $(\xi_{1},\xi_{2})\mapsto(\xi_{1}+4\xi_{2},\xi_{1})$ from the two coefficients to the singlet and traceless couplings is invertible, so the trace fixes both at the single point $(1/6,0)$ — **and only because $\operatorname{tr}\Xi^{2}$ retains a traceless piece**: a content with a singlet alone would give both channels the same functional and a line of solutions. At that point the on-shell trace stops seeing the field's motion and reduces to the potential's own trace $\sum_{i}\varphi_{i}\partial_{i}V-4V$, which is $-m^{2}\varphi^{2}$ for a mass and zero for a pure quartic. **And the numeral is not channel-independent**: $(\operatorname{tr}\Xi)^{2}$ weights the singlet by four, so the local redistribution is $0.50$ at an effective coupling of $1/6$ and $1.98$ at $2/3$.
+**Three curvature couplings where the Standard Model has one, and the conformal condition is therefore a point and not a line.** $\xi_{1}R\operatorname{tr}\Xi^{2}$ and $\xi_{2}R(\operatorname{tr}\Xi)^{2}$ are different invariant channels, and $\xi_{R}R\operatorname{tr}\Xi$ is a third. Verified below: each is a total divergence in its own right, so no charge moves; the map $(\xi_{1},\xi_{2})\mapsto(\xi_{1}+4\xi_{2},\xi_{1})$ from the two coefficients to the singlet and traceless couplings is invertible, so the trace fixes both at the single point $(1/6,0)$ — **and only because $\operatorname{tr}\Xi^{2}$ retains a traceless piece**: a content with a singlet alone would give both channels the same functional and a line of solutions. At that point the on-shell trace stops seeing the field's motion and reduces to the potential's own trace $\sum_{i}\Xi_{i}\partial_{i}V-4V$, which is $-m^{2}\Xi^{2}$ for a mass and zero for a pure quartic. **And the numeral is not channel-independent**: $(\operatorname{tr}\Xi)^{2}$ weights the singlet by four, so the local redistribution is $0.50$ at an effective coupling of $1/6$ and $1.98$ at $2/3$.
 
 **And the surprise: the odd channel moves the vacuum.** $\xi_{R}R\operatorname{tr}\Xi$ is dimension three, invariant, and the lowest-degree coupling of the content to curvature — **and the only relevant matter–curvature coupling in the corpus**, every other one being marginal or irrelevant, so its coefficient carries a power of mass and its effect is governed by $R/M_{\mathrm{VR}}^{2}$ and not by a small number. Being odd in the field it is a tadpole, and in a curved frame it displaces the trace direction to $\langle\operatorname{tr}\Xi\rangle=-2\xi_{R}R/(\mu_{\Phi}^{2}+4\mu_{2}^{2})$. **The displacement is along the identity, which commutes with all fifteen, so the group stays exact and the stabiliser is the whole of $\mathfrak{su}(4)$** — but the primordial potential's *minimum at $\Xi=0$* now holds only at $\xi_{R}=0$. **A claim the matter sector makes with one sign of one coefficient has become a claim that requires a gravitational coefficient to vanish.**
 
 ## Conventions
 
 The conventions are the companion article's and the primordial block's, and none is redefined. $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the material sector $\mathbb{B}_{\Phi}$ with $e_{0}=ie_{t}$, $e_{1}=\vec e_{x}$, $e_{2}=\vec e_{y}$, $e_{3}=\vec e_{z}$, the pairing $\langle\tilde Q_{1},\tilde Q_{2}\rangle_{\natural}=\mathrm{Sc}(\tilde Q_{1}\tilde Q_{2}^{\natural})$, and $(\digamma_{\mathrm{met}})_{ab}=\mathrm{diag}(-1,1,1,1)$.
+
+**The received letters, recorded once.** The literature writes the Higgs doublet Φ and the multiplet components φ; this article writes $\Xi_{\mathrm{Hig}}$ and the components $\Xi_i$ of the multiplet $\Xi$. The letter Φ is otherwise the material sector alone, in $\mathbb{B}_{\Phi}$ and $\tilde E_{\Phi,\imath}$.
 
 The frame is $\tilde E_{\Phi,\imath}$, its Gram matrix $g_{\imath\jmath}$, its inverse $G_{\imath\jmath}$, its dual $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$, and the volume density $\sqrt{|g|}$. The source is $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$; the Einstein tensor is $\mathcal G_{\imath\jmath}$; the bare $G$ is Newton's constant.
 
@@ -140,10 +142,10 @@ $$
 and the traces are the physics. **The fifteen are massless above VR and the sixteen Weyl fields are massless above VR, so neither contributes a classical trace**: a massless vector's source is traceless identically, and a massless fermion's is traceless on shell. **The whole classical trace of the primordial content is the scalar sector's.**
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{classical}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}-4V(\Xi),
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{classical}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\Xi_{i}\right)^{2}-4V(\Xi),
 $$
 
-with $\Xi=\sum_{i=1}^{16}\varphi_{i}T_{i}$ in a basis with $\operatorname{tr}(T_{i}T_{j})=\delta_{ij}$ and $T_{0}=\tfrac12\mathbb 1$, so that $\operatorname{tr}\Xi=2\varphi_{0}$, and with $\xi_{\mathrm{eff}}=\xi_{1}+4\xi_{2}$ on the singlet and $\xi_{1}$ on the fifteen others. **Two terms and not three: the improvement's and the potential's.** The sixteen masses are *inside* the second — $V$ expanded about the origin carries $\mu_{\Phi}^{2}$ on the fifteen traceless directions and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the singlet — and writing them as a third term would count them twice, since $-4V$ already contains them.
+with $\Xi=\sum_{i=1}^{16}\Xi_{i}T_{i}$ in a basis with $\operatorname{tr}(T_{i}T_{j})=\delta_{ij}$ and $T_{0}=\tfrac12\mathbb 1$, so that $\operatorname{tr}\Xi=2\Xi_{0}$, and with $\xi_{\mathrm{eff}}=\xi_{1}+4\xi_{2}$ on the singlet and $\xi_{1}$ on the fifteen others. **Two terms and not three: the improvement's and the potential's.** The sixteen masses are *inside* the second — $V$ expanded about the origin carries $\mu_{\Phi}^{2}$ on the fifteen traceless directions and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the singlet — and writing them as a third term would count them twice, since $-4V$ already contains them.
 
 **This is the sharpest difference from the Standard Model, and it is a difference of what gravitates.** Below VR the classical trace is the trace anomaly of the strong sector, and that anomaly is where ninety-nine per cent of ordinary mass comes from. **Above VR the trace is the potential alone, and the anomaly is a small correction** because the coupling is small: $b_{0}=26/3$ with $\alpha_{4}(M_{\mathrm{VR}})=0.058$ gives $b_{0}\alpha_{4}/2\pi=0.080$, against QCD's $0.56$ at a GeV. **So the two phases of this corpus do not merely have different groups; they have different gravitating objects**, and the change happens at the restructuring.
 
@@ -175,7 +177,7 @@ $$
 
 **Why three and not one.** The invariants of a Hermitian matrix under conjugation are generated by $\operatorname{tr}\Xi^{k}$, and $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ are different contractions of four indices — the same distinction the potential makes between $\lambda_{1}\operatorname{tr}\Xi^{4}$ and $\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$. **A doublet admits one channel, which is why the Standard Model's ledger has one $\xi$ and this one has three.**
 
-**The third is odd, and nothing above VR forbids it.** $\operatorname{tr}\Xi$ is a group singlet, so $R\operatorname{tr}\Xi$ is invariant; it is dimension three, so it is *below* the census's dimension-four ceiling and is not a suppressed correction to anything. **The Standard Model cannot write the analogue**: $R\Phi$ is not gauge invariant because $\Phi$ is a doublet, and the only invariant is $R\Phi^{\dagger}\Phi$. **The singlet direction is the difference, and the price of having it is a tadpole.**
+**The third is odd, and nothing above VR forbids it.** $\operatorname{tr}\Xi$ is a group singlet, so $R\operatorname{tr}\Xi$ is invariant; it is dimension three, so it is *below* the census's dimension-four ceiling and is not a suppressed correction to anything. **The Standard Model cannot write the analogue**: $R\Xi_{\mathrm{Hig}}$ is not gauge invariant because $\Xi_{\mathrm{Hig}}$ is a doublet, and the only invariant is $R\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$. **The singlet direction is the difference, and the price of having it is a tadpole.**
 
 **Each channel is a total divergence, verified.** With the improvement written channel by channel,
 
@@ -193,13 +195,13 @@ the divergence of each term vanishes identically, because $\partial_{\imath}(\di
 **The trace, written component by component.** The two channels weight the singlet by one and by four — $\operatorname{tr}\Xi^{2}=\sigma^{2}+\operatorname{tr}\Xi_{0}^{2}$ against $(\operatorname{tr}\Xi)^{2}=4\sigma^{2}$ — so the effective coupling is $\xi_{1}+4\xi_{2}$ on the singlet and $\xi_{1}$ on each of the fifteen traceless directions. **Off shell** the trace is the sum of one single-field trace per component,
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=\sum_{i}\left[\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}+6\xi_{\mathrm{eff},i}\,\varphi_{i}\,\Box\varphi_{i}\right]-4V,
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=\sum_{i}\left[\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\Xi_{i}\right)^{2}+6\xi_{\mathrm{eff},i}\,\Xi_{i}\,\Box\Xi_{i}\right]-4V,
 $$
 
-and **on shell**, with $\Box\varphi_{i}=\partial V/\partial\varphi_{i}$,
+and **on shell**, with $\Box\Xi_{i}=\partial V/\partial\Xi_{i}$,
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{on shell}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}+\sum_{i}6\xi_{\mathrm{eff},i}\,\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}-4V .
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{on shell}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\Xi_{i}\right)^{2}+\sum_{i}6\xi_{\mathrm{eff},i}\,\Xi_{i}\frac{\partial V}{\partial\Xi_{i}}-4V .
 $$
 
 **Both displays are verified symbolically on one singlet and one traceless direction coupled by a potential, so the sixteen-component case is checked in the only place a second component can differ.**
@@ -207,10 +209,10 @@ $$
 **What the derivative part fixes.** Setting every $\xi_{\mathrm{eff}}=1/6$ — the value at which $6\xi-1$ vanishes in four dimensions — leaves
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{on shell},\ \xi=\mathrm{conf}}=\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}-4V,
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{on shell},\ \xi=\mathrm{conf}}=\sum_{i}\Xi_{i}\frac{\partial V}{\partial\Xi_{i}}-4V,
 $$
 
-**which is the potential's response to a rescaling of the field and nothing else.** For a quadratic potential, $\sum_{i}\varphi_{i}\partial_{i}V=2V$ and the residue is $-2V$, that is $-m^{2}\varphi^{2}$ per direction; for a pure quartic it is identically zero. **So the correct statement is not that the trace vanishes at the conformal coupling** — as an identity in the fields it does not, and at $\xi_{\mathrm{eff}}=1/6$ it vanishes only where $\sum_{i}\varphi_{i}\partial_{i}V=4V$, which above VR is the minimum $\Xi=0$ and no other configuration. **The correct statement is that at the conformal coupling the trace stops measuring the field's motion and measures only the potential's departure from scale invariance**: zero exactly when the potential is a homogeneous quartic, and the sixteen scalar masses when it is not. **That is a sharper reading of the same point, and it survives the massive case that "the trace vanishes" does not.**
+**which is the potential's response to a rescaling of the field and nothing else.** For a quadratic potential, $\sum_{i}\Xi_{i}\partial_{i}V=2V$ and the residue is $-2V$, that is $-m^{2}\Xi^{2}$ per direction; for a pure quartic it is identically zero. **So the correct statement is not that the trace vanishes at the conformal coupling** — as an identity in the fields it does not, and at $\xi_{\mathrm{eff}}=1/6$ it vanishes only where $\sum_{i}\Xi_{i}\partial_{i}V=4V$, which above VR is the minimum $\Xi=0$ and no other configuration. **The correct statement is that at the conformal coupling the trace stops measuring the field's motion and measures only the potential's departure from scale invariance**: zero exactly when the potential is a homogeneous quartic, and the sixteen scalar masses when it is not. **That is a sharper reading of the same point, and it survives the massive case that "the trace vanishes" does not.**
 
 **The condition is two equations because the two channels are linearly independent functionals.** The map from coefficients to physical couplings,
 
@@ -244,7 +246,7 @@ $$
 \langle\operatorname{tr}\Xi\rangle=4c_{\min}=-\frac{2\xi_{R}R}{\mu_{\Phi}^{2}+4\mu_{2}^{2}} .
 $$
 
-**The coefficient is the only one of the three that carries a power of mass.** $\xi_{1}$ and $\xi_{2}$ are dimensionless, $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ being of dimension two; $\xi_{R}$ multiplies a dimension-three operator and so has dimension one. **In four dimensions that makes $\xi_{R}R\operatorname{tr}\Xi$ the only relevant matter–curvature coupling in the corpus**, against the marginal $\xi_{1}$, $\xi_{2}$ at dimension four, $R\,\bar\psi\psi$ at five and $RF^{2}$ at six. **A relevant operator is the one whose effect grows towards the infrared**, so this is the single term of the three that could act at low energy; and its natural size is the scale that generated it, $\xi_{R}\sim M_{\mathrm{VR}}$, which turns the shift into $\langle\operatorname{tr}\Xi\rangle\sim R/M_{\mathrm{VR}}$: **curvature over the restructuring scale, a property of the environment and not a small coupling.**
+**The coefficient is the only one of the three that carries a power of mass.** $\xi_{1}$ and $\xi_{2}$ are dimensionless, $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ being of dimension two; $\xi_{R}$ multiplies a dimension-three operator and so has dimension one. **In four dimensions that makes $\xi_{R}R\operatorname{tr}\Xi$ the only relevant matter–curvature coupling in the corpus**, against the marginal $\xi_{1}$, $\xi_{2}$ at dimension four, $R\,\bar\xi_{f}\xi_{f}$ at five and $RF^{2}$ at six. **A relevant operator is the one whose effect grows towards the infrared**, so this is the single term of the three that could act at low energy; and its natural size is the scale that generated it, $\xi_{R}\sim M_{\mathrm{VR}}$, which turns the shift into $\langle\operatorname{tr}\Xi\rangle\sim R/M_{\mathrm{VR}}$: **curvature over the restructuring scale, a property of the environment and not a small coupling.**
 
 **The group stays exact, and this is the one thing that makes the term survivable.** The displacement is along $\mathbb 1$, which commutes with all fifteen, so the stabiliser of the shifted vacuum is the whole of $\mathfrak{su}(4)$. **No generator is broken, no direction is eaten, no mass is generated for the fifteen.** The trace mode is displaced and its mass is unchanged at $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ to this order, because the shift is linear in $R$ and the curvature is small.
 
@@ -274,7 +276,7 @@ $$
 
 | | Standard Model below VR | primordial above VR |
 | --- | --- | --- |
-| curvature–scalar channels | $1$ ($R\Phi^{\dagger}\Phi$) | $3$ |
+| curvature–scalar channels | $1$ ($R\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$) | $3$ |
 | conformal condition | one equation, one unknown | two equations, invertible, one point |
 | lowest-degree curvature coupling | $4$, marginal | $3$, relevant, and odd |
 | does it move the vacuum? | no | yes, along the singlet |
@@ -293,7 +295,7 @@ $$
 3. The scalar's derivative is a commutator, so the trace direction is annihilated by all fifteen: **one component of the content sees the frame, the potential and one Yukawa, and nothing else.**
 4. The assembled source is $15+16+16$ contributions; the classical trace above VR is the scalar sector's alone, the fifteen and the sixteen being massless; the one-loop trace is the same $b_{0}=26/3$ that makes the force asymptotically free.
 5. Each curvature–scalar channel is a total divergence with all ten charges unchanged; verified symbolically in all four components and numerically, where $\int\Delta\Theta_{00}/\int\Theta_{00}<10^{-14}$.
-6. **At the conformal point the on-shell trace is the potential's own trace, $\sum_{i}\varphi_{i}\partial_{i}V-4V$** — zero for a homogeneous quartic and $-m^{2}\varphi^{2}$ for a mass. The conformal coupling is the choice at which the trace measures scale-invariance violation and not the field's motion; "the trace vanishes" is the massless special case and holds only at configurations where the fields and the potential both vanish.
+6. **At the conformal point the on-shell trace is the potential's own trace, $\sum_{i}\Xi_{i}\partial_{i}V-4V$** — zero for a homogeneous quartic and $-m^{2}\Xi^{2}$ for a mass. The conformal coupling is the choice at which the trace measures scale-invariance violation and not the field's motion; "the trace vanishes" is the massless special case and holds only at configurations where the fields and the potential both vanish.
 7. The conformal point is the single point $(1/6,0)$ because the map $(\xi_{1},\xi_{2})\mapsto(\xi_{1}+4\xi_{2},\xi_{1})$ is invertible, that is because $\operatorname{tr}\Xi^{2}$ retains a traceless piece. A singlet-only content would give a line of couplings describing one theory. The declared trace-free vacuum is the one on which the condition is silent.
 8. **The numeral is not channel-independent.** $(\operatorname{tr}\Xi)^{2}$ weights the singlet by four, so the local redistribution is $0.50$ at an effective coupling of $1/6$ and $1.98$ at $2/3$; a value of $\xi$ is a statement about the invariant it multiplies.
 9. $\xi_{R}R\operatorname{tr}\Xi$ is the only relevant matter–curvature coupling in the corpus (dimension three), displaces the vacuum along the singlet to $\langle\operatorname{tr}\Xi\rangle=-2\xi_{R}R/(\mu_{\Phi}^{2}+4\mu_{2}^{2})$, keeps $\mathrm{SU}(4)$ exact, and makes the symmetric minimum a statement that requires $\xi_{R}=0$.

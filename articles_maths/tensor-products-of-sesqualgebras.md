@@ -132,21 +132,21 @@ $$
 
 **Theorem (universal property of $A\otimes_R B$).** Let $A$, $B$, $C$ be sesqualgebras over $(R,\varsigma)$ whose products are associative and unital and which carry their involutions. There is a natural bijection between
 
-- morphisms $\Phi : A\otimes_R B\to C$ with $\Phi(\natural(x))=\Phi(x)^{*}$, the tensor product carrying the tensor involution $\natural$, and
+- morphisms $\digamma_{\mathrm{tsq}} : A\otimes_R B\to C$ with $\digamma_{\mathrm{tsq}}(\natural(x))=\digamma_{\mathrm{tsq}}(x)^{*}$, the tensor product carrying the tensor involution $\natural$, and
 - pairs of morphisms $f : A\to C$, $g : B\to C$ with $f(a^{*})=f(a)^{*}$, $g(b^{*})=g(b)^{*}$ and commuting images, $f(a)g(b)=g(b)f(a)$ for all $a$, $b$.
 
-The pair recovered from $\Phi$ is $f(a)=\Phi(a\otimes 1)$, $g(b)=\Phi(1\otimes b)$, and the morphism recovered from the pair is $\Phi(a\otimes b)=f(a)g(b)$.
+The pair recovered from $\digamma_{\mathrm{tsq}}$ is $f(a)=\digamma_{\mathrm{tsq}}(a\otimes 1)$, $g(b)=\digamma_{\mathrm{tsq}}(1\otimes b)$, and the morphism recovered from the pair is $\digamma_{\mathrm{tsq}}(a\otimes b)=f(a)g(b)$.
 
-*Proof.* Given $\Phi$, the maps $f$ and $g$ are morphisms and commute with the involution, and their images commute because $(a\otimes 1)(1\otimes b)=a\otimes b=(1\otimes b)(a\otimes 1)$. Conversely, given $f$ and $g$ with commuting images, $(a,b)\mapsto f(a)g(b)$ is additive in each variable, hence induces an additive $\Phi$; multiplicativity is
+*Proof.* Given $\digamma_{\mathrm{tsq}}$, the maps $f$ and $g$ are morphisms and commute with the involution, and their images commute because $(a\otimes 1)(1\otimes b)=a\otimes b=(1\otimes b)(a\otimes 1)$. Conversely, given $f$ and $g$ with commuting images, $(a,b)\mapsto f(a)g(b)$ is additive in each variable, hence induces an additive $\digamma_{\mathrm{tsq}}$; multiplicativity is
 
 $$
-\Phi\bigl((a\otimes b)(c\otimes d)\bigr) = \Phi(ac\otimes bd) = f(ac)g(bd) = f(a)f(c)g(b)g(d) = f(a)g(b)f(c)g(d) = \Phi(a\otimes b)\Phi(c\otimes d),
+\digamma_{\mathrm{tsq}}\bigl((a\otimes b)(c\otimes d)\bigr) = \digamma_{\mathrm{tsq}}(ac\otimes bd) = f(ac)g(bd) = f(a)f(c)g(b)g(d) = f(a)g(b)f(c)g(d) = \digamma_{\mathrm{tsq}}(a\otimes b)\digamma_{\mathrm{tsq}}(c\otimes d),
 $$
 
 where the middle equality is the commuting of the images; and compatibility with the involution is
 
 $$
-\Phi\bigl(\natural(a\otimes b)\bigr) = \Phi(a^{*}\otimes b^{*}) = f(a^{*})g(b^{*}) = f(a)^{*}g(b)^{*} = \bigl(f(a)g(b)\bigr)^{*} = \Phi(a\otimes b)^{*},
+\digamma_{\mathrm{tsq}}\bigl(\natural(a\otimes b)\bigr) = \digamma_{\mathrm{tsq}}(a^{*}\otimes b^{*}) = f(a^{*})g(b^{*}) = f(a)^{*}g(b)^{*} = \bigl(f(a)g(b)\bigr)^{*} = \digamma_{\mathrm{tsq}}(a\otimes b)^{*},
 $$
 
 the second-to-last equality again by the commuting of the images. The two constructions are inverse.
@@ -235,7 +235,7 @@ The worked cases are the complex matrices, where $M_m(\mathbb{C})\otimes_{\mathb
 | $x\star y=xy^{*}$ | the derived sesquilinear operation |
 | $\natural(x\star y)=y\star x$ | the involution transposes the sesquilinear product |
 | $\iota_A(a)=a\otimes 1$, $\iota_B(b)=1\otimes b$ | the canonical maps, with commuting images |
-| $\Phi(a\otimes b)=f(a)g(b)$ | the morphism of a pair with commuting images |
+| $\digamma_{\mathrm{tsq}}(a\otimes b)=f(a)g(b)$ | the morphism of a pair with commuting images |
 | $M_m(\mathbb{C})\otimes_{\mathbb{C}}M_n(\mathbb{C})\cong M_{mn}(\mathbb{C})$ | the Kronecker case |
 | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}=\mathbb{B}$ | the biquaternions |
 | $\mathbb{H}\otimes_{\mathbb{R}}\mathbb{H}\cong M_4(\mathbb{R})$ | the quaternion matrices, $\natural\mapsto{}^{\mathsf{T}}$ |
