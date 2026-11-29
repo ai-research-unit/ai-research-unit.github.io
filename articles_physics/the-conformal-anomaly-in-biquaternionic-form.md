@@ -362,7 +362,7 @@ The response is written as a sum over the diagonal of the matrix of components o
 ## Further Reading
 
 - S. L. Adler, "Axial-vector vertex in spinor electrodynamics," *Physical Review* **177** (1969) 2426–2438, for the axial anomaly and the origin of anomalous Ward identities.
-- J. S. Bell and R. Jackiw, "A PCAC puzzle: $\pi^0\to\gamma\gamma$ in the $\sigma$-model," *Il Nuovo Cimento A* **60** (1969) 47–61, for the independent discovery of the axial anomaly.
+- J. S. Bell and R. Jackiw, "A PCAC puzzle: $\pi_\to\gamma\gamma$ in the $\sigma$-model," *Il Nuovo Cimento A* **60** (1969) 47–61, for the independent discovery of the axial anomaly.
 - D. M. Capper and M. J. Duff, "Trace anomalies in dimensional regularization," *Il Nuovo Cimento A* **23** (1974) 173–183, for the anomaly in dimensional regularisation.
 - S. Deser, M. J. Duff and C. J. Isham, "Non-local conformal anomalies," *Nuclear Physics B* **111** (1976) 45–55, for the structure of the conformal anomaly.
 - M. J. Duff, "Twenty years of the Weyl anomaly," *Classical and Quantum Gravity* **11** (1994) 1387–1404, for the four-dimensional coefficients and their scheme independence.

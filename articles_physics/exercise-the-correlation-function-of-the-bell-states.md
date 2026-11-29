@@ -17,8 +17,8 @@ The conventions are those of the companion articles. The biquaternion algebra is
 Consider the four **Bell states** of two spin-$\tfrac{1}{2}$ particles:
 
 $$
-|Ξ^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
-|\tilde{Ξ}^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
+|Ξ_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
+|\tilde{Ξ}_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
 $$
 
 For two measurement directions $\vec u_x$ and $\vec u_y$, define the **spin correlation function**
@@ -44,20 +44,20 @@ and identify the $3\times 3$ matrix $T$ for each Bell state.
 The four Bell states are the maximally entangled two-qubit states
 
 $$
-|Ξ^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
-|\tilde{Ξ}^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
+|Ξ_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
+|\tilde{Ξ}_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
 $$
 
-They form an orthonormal basis of the two-qubit Hilbert space $\mathbb{C}^2\otimes\mathbb{C}^2$. The singlet $|\tilde{Ξ}^-\rangle$ was treated in Exercise: Two Spins in the Singlet State; the other three are its companions.
+They form an orthonormal basis of the two-qubit Hilbert space $\mathbb{C}^2\otimes\mathbb{C}^2$. The singlet $|\tilde{Ξ}_\rangle$ was treated in Exercise: Two Spins in the Singlet State; the other three are its companions.
 
 Each Bell state is a rank-one projector. Using the identity
 
 $$
-|Ξ^{\pm}\rangle\langleΞ^{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \mp \sigma_y\otimes\sigma_y + \sigma_z\otimes\sigma_z\right),
+|Ξ_{\pm}\rangle\langleΞ_{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \mp \sigma_y\otimes\sigma_y + \sigma_z\otimes\sigma_z\right),
 $$
 
 $$
-|\tilde{Ξ}^{\pm}\rangle\langle\tilde{Ξ}^{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \pm \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right),
+|\tilde{Ξ}_{\pm}\rangle\langle\tilde{Ξ}_{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \pm \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right),
 $$
 
 we may expand each Bell projector in the **Pauli-string basis** $\{I\otimes I, \sigma_j\otimes\sigma_{\imath}\}$. The Pauli strings are trace-orthogonal:
@@ -90,10 +90,10 @@ and $T_{j\imath}$ can be read off directly as the coefficient of $\sigma_j\otime
 
 ### Step 3: Computing $T$ for each Bell state
 
-**Singlet $|\tilde{Ξ}^-\rangle$.** The projector is
+**Singlet $|\tilde{Ξ}_\rangle$.** The projector is
 
 $$
-|\tilde{Ξ}^-\rangle\langle\tilde{Ξ}^-| = \tfrac{1}{4}\left(I\otimes I - \sigma_x\otimes\sigma_x - \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
+|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_| = \tfrac{1}{4}\left(I\otimes I - \sigma_x\otimes\sigma_x - \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
 $$
 
 Reading off the coefficients:
@@ -132,10 +132,10 @@ $$
 
 So $T_{Ξ^-} = \mathrm{diag}(-1,1,1)$, and $E = -a_1 b_1 + a_2 b_2 + a_3 b_3$.
 
-**State $|\tilde{Ξ}^+\rangle$.** The projector is
+**State $|\tilde{Ξ}_\rangle$.** The projector is
 
 $$
-|\tilde{Ξ}^+\rangle\langle\tilde{Ξ}^+| = \tfrac{1}{4}\left(I\otimes I + \sigma_x\otimes\sigma_x + \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
+|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_| = \tfrac{1}{4}\left(I\otimes I + \sigma_x\otimes\sigma_x + \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
 $$
 
 Reading off the coefficients:
@@ -152,10 +152,10 @@ The four Bell states give the four diagonal correlation matrices:
 
 | Bell state | $T = \mathrm{diag}(T_{11}, T_{22}, T_{33})$ | $E(\vec u_x, \vec u_y)$ |
 |---|---|---|
-| $|\tilde{Ξ}^-\rangle$ | $\mathrm{diag}(-1,-1,-1)$ | $-\vec u_x\cdot\vec u_y$ |
+| $|\tilde{Ξ}_\rangle$ | $\mathrm{diag}(-1,-1,-1)$ | $-\vec u_x\cdot\vec u_y$ |
 | $|Ξ^{+}\rangle$ | $\mathrm{diag}(+1,-1,+1)$ | $a_1 b_1 - a_2 b_2 + a_3 b_3$ |
 | $|Ξ^{-}\rangle$ | $\mathrm{diag}(-1,+1,+1)$ | $-a_1 b_1 + a_2 b_2 + a_3 b_3$ |
-| $|\tilde{Ξ}^+\rangle$ | $\mathrm{diag}(+1,+1,-1)$ | $a_1 b_1 + a_2 b_2 - a_3 b_3$ |
+| $|\tilde{Ξ}_\rangle$ | $\mathrm{diag}(+1,+1,-1)$ | $a_1 b_1 + a_2 b_2 - a_3 b_3$ |
 
 Each diagonal entry is $\pm 1$, and the product $T_{11}T_{22}T_{33}$ equals $-1$ in every case. Equivalently, writing $T_{jj} = -\epsilon_j$, the signs satisfy $\epsilon_1\epsilon_2\epsilon_3 = +1$. Only the singlet has $T = -I$, and hence the rotationally invariant correlation $E = -\vec u_x\cdot\vec u_y$.
 
@@ -175,10 +175,10 @@ where $\epsilon = (\epsilon_1, \epsilon_2, \epsilon_3)$ runs over the four sign 
 
 | State | $\epsilon = (\epsilon_1, \epsilon_2, \epsilon_3)$ | Biquaternion idempotent |
 |---|---|---|
-| $|\tilde{Ξ}^-\rangle$ | $(+1,+1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t + \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y + \vec e_z\otimes \vec e_z)$ |
+| $|\tilde{Ξ}_\rangle$ | $(+1,+1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t + \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y + \vec e_z\otimes \vec e_z)$ |
 | $|Ξ^{+}\rangle$ | $(-1,+1,-1)$ | $\tfrac{1}{4}(e_t\otimes e_t - \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z)$ |
 | $|Ξ^{-}\rangle$ | $(+1,-1,-1)$ | $\tfrac{1}{4}(e_t\otimes e_t + \vec e_x\otimes \vec e_x - \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z)$ |
-| $|\tilde{Ξ}^+\rangle$ | $(-1,-1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t - \vec e_x\otimes \vec e_x - \vec e_y\otimes \vec e_y + \vec e_z\otimes \vec e_z)$ |
+| $|\tilde{Ξ}_\rangle$ | $(-1,-1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t - \vec e_x\otimes \vec e_x - \vec e_y\otimes \vec e_y + \vec e_z\otimes \vec e_z)$ |
 
 *Idempotency.* The square of $\tilde\Pi_{\mathrm{id},\epsilon}$ is
 
@@ -272,10 +272,10 @@ Applying this formula to the four sign patterns:
 
 | Bell state | $\epsilon = (\epsilon_1,\epsilon_2,\epsilon_3)$ | $E(\vec u_x, \vec u_y)$ |
 |---|---|---|
-| $|\tilde{Ξ}^-\rangle$ | $(+1,+1,+1)$ | $-a_1 b_1 - a_2 b_2 - a_3 b_3 = -\vec u_x\cdot\vec u_y$ |
+| $|\tilde{Ξ}_\rangle$ | $(+1,+1,+1)$ | $-a_1 b_1 - a_2 b_2 - a_3 b_3 = -\vec u_x\cdot\vec u_y$ |
 | $|Ξ^{+}\rangle$ | $(-1,+1,-1)$ | $+a_1 b_1 - a_2 b_2 + a_3 b_3$ |
 | $|Ξ^{-}\rangle$ | $(+1,-1,-1)$ | $-a_1 b_1 + a_2 b_2 + a_3 b_3$ |
-| $|\tilde{Ξ}^+\rangle$ | $(-1,-1,+1)$ | $+a_1 b_1 + a_2 b_2 - a_3 b_3$ |
+| $|\tilde{Ξ}_\rangle$ | $(-1,-1,+1)$ | $+a_1 b_1 + a_2 b_2 - a_3 b_3$ |
 
 These match the standard results exactly.
 
@@ -285,7 +285,7 @@ Both formulations give the same results, and both give the same limits. The clea
 
 **Parallel measurements along a coordinate axis.** Set $\vec u_x = \vec u_y = \vec u_{\imath}$; the correlation is the diagonal entry $T_{\imath\imath}$:
 
-| Axis | $\tilde{Ξ}^-$ | $Ξ^{+}$ | $Ξ^{-}$ | $\tilde{Ξ}^+$ |
+| Axis | $\tilde{Ξ}_$ | $Ξ^{+}$ | $Ξ^{-}$ | $\tilde{Ξ}_$ |
 |---|---|---|---|---|
 | $k=x$ | $-1$ | $+1$ | $-1$ | $+1$ |
 | $k=y$ | $-1$ | $-1$ | $+1$ | $+1$ |
@@ -355,7 +355,7 @@ The correlation function is the object measured in Bell-inequality experiments, 
 | $\boldsymbol{\sigma} = (\sigma_1, \sigma_2, \sigma_3)$ | Pauli matrices |
 | $\boldsymbol{\sigma}_1 = \boldsymbol{\sigma}\otimes I$ | Spin operator on particle 1 |
 | $\boldsymbol{\sigma}_2 = I\otimes\boldsymbol{\sigma}$ | Spin operator on particle 2 |
-| $|Ξ^{\pm}\rangle_{*}, |\tilde{Ξ}^{\pm}\rangle$ | The four Bell states |
+| $|Ξ_{\pm}\rangle_{*}, |\tilde{Ξ}_{\pm}\rangle$ | The four Bell states |
 | $\tilde\Pi_{\mathrm{id},\epsilon} = \tfrac{1}{4}(e_t\otimes e_t + \sum_j \epsilon_j\,\vec e_j\otimes \vec e_j)$ | Bell idempotent, with $\epsilon_1\epsilon_2\epsilon_3 = +1$ |
 | $\tilde{H}_{\Psi,ab} = (i\vec u_x)\otimes(i\vec u_y)$ | Correlation observable |
 | $E(\vec u_x, \vec u_y) = 4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\epsilon}\tilde{H}_{\Psi,ab}^{*})$ | Correlation function, four times the scalar part |

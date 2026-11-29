@@ -129,7 +129,7 @@ $$
 so that $\{D_i, D_j\} = \epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ and $\{L_{\mathrm{orb},i}, D_j\} = \epsilon_{\imath\jmath\ell}D_{\imath}$. The six generators $\vec L, \vec D$ then form two commuting copies of $\mathrm{SU}(2)$. Define
 
 $$
-\vec S^{\pm}_{\mathrm{tot}} = \frac{1}{2}\left(\vec L \pm \vec D\right) .
+\vec S_{\pm,\mathrm{tot}} = \frac{1}{2}\left(\vec L \pm \vec D\right) .
 $$
 
 Using the brackets,
@@ -138,10 +138,10 @@ $$
 \boxed{\;\{\tilde S_{\Psi,\mathrm{tot},i}^{+}, \tilde S_{\Psi,\mathrm{tot},j}^{+}\} = \epsilon_{\imath\jmath\ell}\tilde S_{\Psi,\mathrm{tot},k}^{+}, \qquad \{\tilde S_{\Psi,\mathrm{tot},i}^{-}, \tilde S_{\Psi,\mathrm{tot},j}^{-}\} = \epsilon_{\imath\jmath\ell}\tilde S_{\Psi,\mathrm{tot},k}^{-}, \qquad \{\tilde S_{\Psi,\mathrm{tot},i}^{+}, \tilde S_{\Psi,\mathrm{tot},j}^{-}\} = 0\;},
 $$
 
-so that $\mathrm{SO}(4) \cong \mathrm{SU}(2)\oplus\mathrm{SU}(2)$ with generators $\vec S^+_{\mathrm{tot}}$ and $\vec S^-_{\mathrm{tot}}$. The numerical check confirms all three relations, and the two Casimirs are equal:
+so that $\mathrm{SO}(4) \cong \mathrm{SU}(2)\oplus\mathrm{SU}(2)$ with generators $\vec S_{+,\mathrm{tot}}$ and $\vec S_{-,\mathrm{tot}}$. The numerical check confirms all three relations, and the two Casimirs are equal:
 
 $$
-\boxed{\;\left(\vec S^+_{\mathrm{tot}}\right)^2 = \left(\vec S^-_{\mathrm{tot}}\right)^2 = \frac{1}{4}\left(L^2 + D^2\right) = \frac{1}{4}\left(L^2 + \frac{|\vec A|^2}{-2mE}\right) = \frac{m\kappa^2}{8|E|}\;},
+\boxed{\;\left(\vec S_{+,\mathrm{tot}}\right)^2 = \left(\vec S_{-,\mathrm{tot}}\right)^2 = \frac{1}{4}\left(L^2 + D^2\right) = \frac{1}{4}\left(L^2 + \frac{|\vec A|^2}{-2mE}\right) = \frac{m\kappa^2}{8|E|}\;},
 $$
 
 where the last equality uses $|\vec A|^2 = m^2\kappa^2 + 2mEL^2$. For the representative bound point used in the check, both Casimirs evaluate to $0.27982080$ while $m\kappa^2/(8|E|)$ evaluates to the same value to eight decimal places. The equality of the two Casimirs is what makes the bound-state representations balanced, and it is the algebraic statement that fixes the degeneracy.
@@ -168,7 +168,7 @@ The bound case is the one that bears on the hydrogen spectrum, and it is the cas
 
 ### Numerical Checks
 
-The bracket algebra was verified by central-difference evaluation of the Poisson brackets of the six generators at several representative bound phase-space points; the figures quoted are for the point with $Gm=\kappa$, in units of $Gm$, and $E = -0.446714$, and the identities reproduce at every bound point tested. The brackets $\{L_{\mathrm{orb},i},L_{\mathrm{orb},j}\} = \epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$, $\{L_{\mathrm{orb},i},A_j\} = \epsilon_{\imath\jmath\ell}A_{\imath}$ and $\{A_i,A_j\} = -2mE\,\epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ were all confirmed to a maximum deviation of order $10^{-11}$; the rescaled bracket $\{D_i,D_j\} = \epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ was confirmed to the same accuracy; and the two $\mathrm{SU}(2)$ relations $\{\tilde S_{\Psi,\mathrm{tot},i}^{\pm},\tilde S_{\Psi,\mathrm{tot},j}^{\pm}\} = \epsilon_{\imath\jmath\ell}\tilde S_{\Psi,\mathrm{tot},k}^{\pm}$ and $\{\tilde S_{\Psi,\mathrm{tot},i}^{+},\tilde S_{\Psi,\mathrm{tot},j}^{-}\} = 0$ were confirmed to order $10^{-11}$. The two Casimirs were found equal to eight decimal places, both equal to $0.27982080$, in agreement with $m\kappa^2/(8|E|)$; and the identities $\vec L\cdot\vec A = 0$ and $|\vec A|^2 = m^2\kappa^2 + 2mEL^2$ were confirmed to machine precision.
+The bracket algebra was verified by central-difference evaluation of the Poisson brackets of the six generators at several representative bound phase-space points; the figures quoted are for the point with $Gm=\kappa$, in units of $Gm$, and $E = -0.446714$, and the identities reproduce at every bound point tested. The brackets $\{L_{\mathrm{orb},i},L_{\mathrm{orb},j}\} = \epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$, $\{L_{\mathrm{orb},i},A_j\} = \epsilon_{\imath\jmath\ell}A_{\imath}$ and $\{A_i,A_j\} = -2mE\,\epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ were all confirmed to a maximum deviation of order $10^{-11}$; the rescaled bracket $\{D_i,D_j\} = \epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ was confirmed to the same accuracy; and the two $\mathrm{SU}(2)$ relations $\{\tilde S_{\Psi,\mathrm{tot},i,\pm},\tilde S_{\Psi,\mathrm{tot},j,\pm}\} = \epsilon_{\imath\jmath\ell}\tilde S_{\Psi,\mathrm{tot},k,\pm}$ and $\{\tilde S_{\Psi,\mathrm{tot},i}^{+},\tilde S_{\Psi,\mathrm{tot},j}^{-}\} = 0$ were confirmed to order $10^{-11}$. The two Casimirs were found equal to eight decimal places, both equal to $0.27982080$, in agreement with $m\kappa^2/(8|E|)$; and the identities $\vec L\cdot\vec A = 0$ and $|\vec A|^2 = m^2\kappa^2 + 2mEL^2$ were confirmed to machine precision.
 
 The algebra statements of the closing section were checked at the same time on the elements themselves. The material sector was confirmed closed under the commutator, with $[\mathbb{B}_{\Psi},\mathbb{B}_{\Psi}] \subseteq \mathbb{B}_{\Phi}$ and every element of $[\mathbb{B}_{\Phi},\mathbb{B}_{\Phi}]$ again anti-Hermitian; the scalar-free part was confirmed to close exactly on
 
@@ -184,7 +184,7 @@ The six maps $q\mapsto\vec e_{\imath} q$ and $q\mapsto q\vec e_{\imath}$ of left
 
 ### Balanced Representations
 
-The group $SO(4)$ generated by $\vec S^+_{\mathrm{tot}}$ and $\vec S^-_{\mathrm{tot}}$ has double cover $SU(2)\times SU(2)$, and its irreducible representations are the tensor products $\mathcal{D}^{s_+}\otimes\mathcal{D}^{s_-}$ of dimensions $(2s_+ + 1)(2s_- + 1)$. A conserved quantity that commutes with the Hamiltonian is a function of the Casimirs, so the energy is a function of $(\vec S^+_{\mathrm{tot}})^2$ and $(\vec S^-_{\mathrm{tot}})^2$; and since the two Casimirs are **equal** for the Coulomb problem, the representations that occur have $s_+ = s_- = s$, with dimension
+The group $SO(4)$ generated by $\vec S_{+,\mathrm{tot}}$ and $\vec S_{-,\mathrm{tot}}$ has double cover $SU(2)\times SU(2)$, and its irreducible representations are the tensor products $\mathcal{D}^{s_+}\otimes\mathcal{D}^{s_-}$ of dimensions $(2s_+ + 1)(2s_- + 1)$. A conserved quantity that commutes with the Hamiltonian is a function of the Casimirs, so the energy is a function of $(\vec S_{+,\mathrm{tot}})^2$ and $(\vec S_{-,\mathrm{tot}})^2$; and since the two Casimirs are **equal** for the Coulomb problem, the representations that occur have $s_+ = s_- = s$, with dimension
 
 $$
 \boxed{\;\dim = (2s+1)^2\;}.
@@ -197,7 +197,7 @@ The degeneracy of an energy level is therefore a **perfect square**, and the qua
 The value of the Casimir is fixed by the energy through
 
 $$
-\left(\vec S^\pm_{\mathrm{tot}}\right)^2 = \frac{m\kappa^2}{8|E|} ,
+\left(\vec S_{\pm,\mathrm{tot}}\right)^2 = \frac{m\kappa^2}{8|E|} ,
 $$
 
 so that specifying $E$ specifies $s$, and the level's orbital degeneracy is $(2s+1)^2$. When the classical functions are replaced by operators and the algebra is quantized, the Casimir takes the values $\frac{h^{2}\,(n^2-1)}{16\pi^{2}}$ for the hydrogen levels $n = 1, 2, 3, \dots$, so that $s = (n-1)/2$ and
@@ -300,7 +300,7 @@ $$
 \{L_{\mathrm{orb},i},L_{\mathrm{orb},j}\} = \epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}, \qquad \{L_{\mathrm{orb},i},A_j\} = \epsilon_{\imath\jmath\ell}A_{\imath}, \qquad \{A_i,A_j\} = -2mE\,\epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k} .
 $$
 
-Rescaling by the energy produces the hidden symmetry: for $E<0$, with $\vec D = \vec A/\sqrt{-2mE}$ and $\vec S^\pm_{\mathrm{tot}} = \tfrac12(\vec L\pm\vec D)$, the generators satisfy
+Rescaling by the energy produces the hidden symmetry: for $E<0$, with $\vec D = \vec A/\sqrt{-2mE}$ and $\vec S_{\pm,\mathrm{tot}} = \tfrac12(\vec L\pm\vec D)$, the generators satisfy
 
 $$
 \{\tilde S_{\Psi,\mathrm{tot},i}^{+},\tilde S_{\Psi,\mathrm{tot},j}^{+}\} = \epsilon_{\imath\jmath\ell}\tilde S_{\Psi,\mathrm{tot},k}^{+}, \qquad \{\tilde S_{\Psi,\mathrm{tot},i}^{-},\tilde S_{\Psi,\mathrm{tot},j}^{-}\} = \epsilon_{\imath\jmath\ell}\tilde S_{\Psi,\mathrm{tot},k}^{-}, \qquad \{\tilde S_{\Psi,\mathrm{tot},i}^{+},\tilde S_{\Psi,\mathrm{tot},j}^{-}\} = 0,
@@ -309,7 +309,7 @@ $$
 so that the symmetry algebra is $\mathrm{SO}(4)\cong\mathrm{SU}(2)\oplus\mathrm{SU}(2)$, with equal Casimirs
 
 $$
-\left(\vec S^+_{\mathrm{tot}}\right)^2 = \left(\vec S^-_{\mathrm{tot}}\right)^2 = \frac{m\kappa^2}{8|E|} .
+\left(\vec S_{+,\mathrm{tot}}\right)^2 = \left(\vec S_{-,\mathrm{tot}}\right)^2 = \frac{m\kappa^2}{8|E|} .
 $$
 
 The balanced representations of dimension $(2s+1)^2$ are the classical origin of the $n^2$ degeneracy of the hydrogen spectrum, with $2s+1 = n$ after quantization. For $E>0$ the algebra is $\mathrm{SO}(3,1)$ and for $E=0$ it is $\mathrm{E}(3)$.
@@ -337,8 +337,8 @@ The framework supplies the real three-space in which all six generators take the
 | $\{L_{\mathrm{orb},i},A_j\}=\epsilon_{\imath\jmath\ell}A_{\imath}$ | Vector transformation of $\vec A$ |
 | $\{A_i,A_j\}=-2mE\,\epsilon_{\imath\jmath\ell}L_{\mathrm{orb},k}$ | Energy-dependent bracket |
 | $\vec D = \vec A/\sqrt{-2mE}$ $(E<0)$ | Rescaled generator |
-| $\vec S^\pm_{\mathrm{tot}} = \tfrac12(\vec L\pm\vec D)$ | $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$ generators |
-| $(\vec S^\pm_{\mathrm{tot}})^2 = m\kappa^2/(8|E|)$ | Equal Casimirs |
+| $\vec S_{\pm,\mathrm{tot}} = \tfrac12(\vec L\pm\vec D)$ | $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$ generators |
+| $(\vec S_{\pm,\mathrm{tot}})^2 = m\kappa^2/(8|E|)$ | Equal Casimirs |
 | $E<0$ / $E=0$ / $E>0$ | $\mathrm{SO}(4)$ / $\mathrm{E}(3)$ / $\mathrm{SO}(3,1)$ |
 | $p = L^2/(m\kappa)$, $a = -\kappa/(2E)$ | Semi-latus rectum, semi-major axis |
 | $e = \sqrt{1 + 2EL^2/(m\kappa^2)}$ | Eccentricity |

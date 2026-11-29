@@ -119,7 +119,7 @@ so the same object breaks the primordial force and announces a two-dimensional s
 
 **The price, in one word.** The doublet index is a postulate. Why the condensate carries it is not derived. Why it splits into two chiral factors rather than one is a second assumption, inherited from the corpus. The dynamics of the condensation is not derived either, for any sector.
 
-**Rank five has no width.** The group at $M_{\mathrm{VR}}$ is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, exact at rank five and dimension fifteen. The same vacuum that produces it makes the right-handed vectors heavy, so the stage lasts no interval of energy. Below $M_{\mathrm{VR}}$ the description is the Standard Model's, and the left factor's three vectors plus the abelian $B'$ are what recombine at $v$ into $W^{\pm}$, $Z$ and the photon.
+**Rank five has no width.** The group at $M_{\mathrm{VR}}$ is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, exact at rank five and dimension fifteen. The same vacuum that produces it makes the right-handed vectors heavy, so the stage lasts no interval of energy. Below $M_{\mathrm{VR}}$ the description is the Standard Model's, and the left factor's three vectors plus the abelian $B'$ are what recombine at $v$ into $W_{\pm}$, $Z$ and the photon.
 
 **What the algebra supplies for the weak vertex.** The chiral vertex is one basis operator. With $\Gamma_{\imath}$ the frame basis operator and $\xi$ the chirality operator,
 

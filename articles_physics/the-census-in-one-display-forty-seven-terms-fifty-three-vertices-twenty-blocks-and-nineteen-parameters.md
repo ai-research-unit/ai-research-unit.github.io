@@ -30,11 +30,11 @@ $$
 \underbrace{{}-\tfrac12m_h^2h^2}_{6}
 \underbrace{{}-\frac{m_h^2}{2v}h^3}_{11}
 \underbrace{{}-\frac{m_h^2}{8v^2}h^4}_{12}\\[3pt]
-&{}+\underbrace{\tfrac12M_W^2W^+_\mu W^{-\mu}}_{48}
+&{}+\underbrace{\tfrac12M_W^2W_{+}_\mu W^{-\mu}}_{48}
 \underbrace{{}+\tfrac12M_Z^2Z_\mu Z_\mu}_{49}\\[3pt]
-&{}+\underbrace{\frac{2M_W^2}{v}h\,W^+_\mu W^{-\mu}}_{7}
+&{}+\underbrace{\frac{2M_W^2}{v}h\,W_{+}_\mu W^{-\mu}}_{7}
 \underbrace{{}+\frac{M_Z^2}{v}h\,Z_\mu Z_\mu}_{8}
-\underbrace{{}+\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}}_{9}
+\underbrace{{}+\frac{M_W^2}{v^2}h^2W_{+}_\mu W^{-\mu}}_{9}
 \underbrace{{}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu}_{10}\\[3pt]
 &{}+\underbrace{\sum_{f}\bar\psi_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f}_{13\text{–}24}
 \underbrace{{}-\sum_{f}m_f\bar\psi_f\psi_f}_{30\text{–}38}

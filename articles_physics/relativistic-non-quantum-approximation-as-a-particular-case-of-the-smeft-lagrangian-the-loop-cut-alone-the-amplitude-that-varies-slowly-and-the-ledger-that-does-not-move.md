@@ -34,7 +34,7 @@ $$
 
 **The two checks that fix the row and the column.**
 
-*The row.* No article here sets $v/c$ to zero as a definition. The Dirac equation is kept with $\gamma^0$ and $\gamma_i$ on the same footing, the Proca equation is kept with its four-vector, and the fluid articles keep the relativistic transport. A category that had cut the velocity would begin with the Pauli equation rather than end at it.
+*The row.* No article here sets $v/c$ to zero as a definition. The Dirac equation is kept with $\gamma_{0}$ and $\gamma_i$ on the same footing, the Proca equation is kept with its four-vector, and the fluid articles keep the relativistic transport. A category that had cut the velocity would begin with the Pauli equation rather than end at it.
 
 *The column.* Every result is at tree order. The anomalous moment is **zero** here against $1.1597\times10^{-3}$ measured, the couplings are constants rather than functions of scale, and the $h\to\gamma\gamma$ amplitude is exactly zero. **The absence of these three is the column's signature**, and no velocity cut produces it.
 

@@ -5,7 +5,7 @@
 **The claim.** The list has two pieces in which the scalar multiplies a pair of vectors,
 
 $$
-\mathcal{L}_{hVV}=-\frac{g^2v}{2}\,h\,W^+_\mu W^{-\mu}-\frac{(g^2+g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu .
+\mathcal{L}_{hVV}=-\frac{g^2v}{2}\,h\,W_{+}_\mu W^{-\mu}-\frac{(g^2+g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu .
 $$
 
 The two coefficients are $2M_W^2/v$ and $M_Z^2/v$, and the factor of two between them is the one this article is about. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the second reads $g_{hZZ}=2M_Z^2/v$. There is no $hAA$ piece and no $h\gamma Z$ piece at tree level.
@@ -13,7 +13,7 @@ The two coefficients are $2M_W^2/v$ and $M_Z^2/v$, and the factor of two between
 **The answer.**
 
 $$
-\boxed{\;\Bigl[\,hW^+W^-\,\Bigr]=\frac{2M_W^2}{v},\qquad \Bigl[\,hZZ\,\Bigr]=\frac{M_Z^2}{v},\qquad \frac{[hW^+W^-]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W\;}
+\boxed{\;\Bigl[\,hW^+W_{-}\,\Bigr]=\frac{2M_W^2}{v},\qquad \Bigl[\,hZZ\,\Bigr]=\frac{M_Z^2}{v},\qquad \frac{[hW^+W_{-}]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W\;}
 $$
 
 **Why the two coefficients look unequal in one reading and equal in the other.** This is the one place in the category where a normalisation convention creates an apparent physical discrepancy. Writing the $ZZ$ term with the conventional $\tfrac12$ puts a factor of two into the coupling, so both couplings read $2M_V^2/v$; writing it without the $\tfrac12$ takes the factor out, so the coefficients read $2$ and $1$. The corpus uses the first convention, and the section below separates the convention from the physics.
@@ -31,12 +31,12 @@ $$
 **The linear level of the square.** Writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
 
 $$
--\frac{vh}{4}\Bigl[2g^2W^+_\mu W^{-\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
+-\frac{vh}{4}\Bigl[2g^2W_{+}_\mu W^{-\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
 $$
 
-where $W_1^2+W_2^2=2W^+W^-$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.
+where $W_1^2+W_2^2=2W_{+}W_{-}$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.
 
-**Reading off the two couplings.** The charged piece is $-\frac{g^2v}{2}hW^+W^-$, so with the convention $\mathcal{L}\supset-g_{hWW}hW^+W^-$ the coupling is $g^2v/2$. The neutral piece is $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZ^2$, so with the convention $\mathcal{L}\supset-\frac12g_{hZZ}hZ^2$ the coupling is $\frac{(g^2+g_{\mathrm Y}^2)v}{2}$.
+**Reading off the two couplings.** The charged piece is $-\frac{g^2v}{2}hW^+W_{-}$, so with the convention $\mathcal{L}\supset-g_{hWW}hW^+W_{-}$ the coupling is $g^2v/2$. The neutral piece is $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZ^2$, so with the convention $\mathcal{L}\supset-\frac12g_{hZZ}hZ^2$ the coupling is $\frac{(g^2+g_{\mathrm Y}^2)v}{2}$.
 
 **Both are $2M_V^2/v$, and the arithmetic is one line each.**
 
@@ -52,12 +52,12 @@ $$
 
 **The two normalisations, stated once and kept apart.**
 
-| Reading | $hW^+W^-$ | $hZZ$ |
+| Reading | $hW^+W_{-}$ | $hZZ$ |
 |---|---|---|
 | coefficient in $\mathcal{L}$ | $2M_W^2/v$ | $M_Z^2/v$ |
 | coupling with $\tfrac12$ in $\mathcal{L}$ | $2M_W^2/v$ | $2M_Z^2/v$ |
 
-The charged row has no $\tfrac12$ because $W^+$ and $W^-$ are distinct fields, so the two ways of writing it coincide. The neutral row has one because $Z$ is its own conjugate, so the $\tfrac12$ convention and the coefficient convention differ by two.
+The charged row has no $\tfrac12$ because $W_{+}$ and $W_{-}$ are distinct fields, so the two ways of writing it coincide. The neutral row has one because $Z$ is its own conjugate, so the $\tfrac12$ convention and the coefficient convention differ by two.
 
 **Why the W's coefficient is twice the Z's.** In units of $M^2/v$ the two coefficients are $2$ and $1$. That is the factor of two this article's title names: it is not a discrepancy but the statement that the charged pair contributes two real fields to the square and the $Z$ contributes one.
 
@@ -76,7 +76,7 @@ The charged row has no $\tfrac12$ because $W^+$ and $W^-$ are distinct fields, s
 **One ratio, two readings.**
 
 $$
-\frac{[hW^+W^-]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W,\qquad
+\frac{[hW^+W_{-}]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W,\qquad
 \frac{g_{hWW}}{g_{hZZ}}=\frac{M_W^2}{M_Z^2}=\cos^2\theta_W .
 $$
 
@@ -101,7 +101,7 @@ The first compares the coefficients in $\mathcal{L}$; the second compares the $\
 
 ## Summary
 
-The two $hVV$ rows are $-\frac{g^2v}{2}hW^+W^-$ and $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZZ$. They come from the linear level of the square $(v+h)^2$ in the scalar kinetic term, and their coefficients are $2M_W^2/v$ and $M_Z^2/v$ — the second equal to $g_{hZZ}/2$ in the $\tfrac12$ convention.
+The two $hVV$ rows are $-\frac{g^2v}{2}hW^+W_{-}$ and $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZZ$. They come from the linear level of the square $(v+h)^2$ in the scalar kinetic term, and their coefficients are $2M_W^2/v$ and $M_Z^2/v$ — the second equal to $g_{hZZ}/2$ in the $\tfrac12$ convention.
 
 The apparent factor of two between the two couplings is a convention. The vertex from a term with $\tfrac12$ in front of $hZ^2$ carries twice the coefficient of a term without it, and the corpus writes the vertex coupling. The ratio $M_W^2/M_Z^2=\cos^2\theta_W$ is the same in either convention.
 

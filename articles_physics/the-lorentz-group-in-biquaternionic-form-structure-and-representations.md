@@ -219,14 +219,14 @@ $$
 
 The complexification of the real Lie algebra $\mathrm{G}$ splits. Let $\mathsf{i}$ denote the **complexification unit**, which is a formal scalar and is not the scalar imaginary $i\in\mathbb{B}$. Define
 $$
-N_{\imath}^{\pm}=\frac{1}{2}\bigl(\vec e_{\imath}\pm \mathsf{i}\,B_{\mathrm{boost},k}\bigr)
+N_{\imath,\pm}=\frac{1}{2}\bigl(\vec e_{\imath}\pm \mathsf{i}\,B_{\mathrm{boost},k}\bigr)
 =\frac{1}{2}\bigl(\vec e_{\imath}\pm \mathsf{i}\,(i \vec e_{\imath})\bigr),\qquad k=1,2,3 .
 $$
 A direct computation using the commutation relations above gives
 $$
-[N_j^+,N_{\imath}^+]=2\varepsilon_{j\imath l}N_l^+,\qquad
-[N_j^-,N_{\imath}^-]=2\varepsilon_{j\imath l}N_l^-,\qquad
-[N_j^+,N_{\imath}^-]=0 .
+[N_j_{+},N_{\imath,+}]=2\varepsilon_{j\imath l}N_l^+,\qquad
+[N_j_{-},N_{\imath}^-]=2\varepsilon_{j\imath l}N_l^-,\qquad
+[N_j_{+},N_{\imath}^-]=0 .
 $$
 Thus the complexified algebra is a direct sum of two commuting three-dimensional complex Lie algebras, each isomorphic to the complexification of $\mathrm{SU}(2)$:
 $$
@@ -236,19 +236,19 @@ $$
 $$
 The two summands are the **self-dual** and **anti-self-dual** halves of the complexified Lorentz algebra. The rotation generators are the diagonal combination,
 $$
-\vec e_{\imath}=N_{\imath}^++N_{\imath}^-,
+\vec e_{\imath}=N_{\imath,+}+N_{\imath}^-,
 $$
 and the boost generators are the off-diagonal combination,
 $$
-B_{\mathrm{boost},k}=\frac{1}{\mathsf{i}}\bigl(N_{\imath}^+-N_{\imath}^-\bigr).
+B_{\mathrm{boost},k}=\frac{1}{\mathsf{i}}\bigl(N_{\imath,+}-N_{\imath}^-\bigr).
 $$
 So a rotation is a simultaneous equal rotation in the two $\mathrm{SU}(2)$ factors, while a boost is a rotation in one factor and an opposite rotation in the other. This is the algebraic reason why the spatial rotation group is compact and the boosts are not: rotations act in the same sense in both factors, boosts in opposite senses.
 
 Two remarks belong here.
 
-**Complexification, not the algebra itself.** Unlike a real form such as $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$, the real algebra $\mathrm{G}$ is simple: it is not itself a sum of two ideals. The splitting occurs only after complexification. Concretely, an element of $\mathrm{G}\otimes_{\mathbb{R}}\mathbb{C}$ is a formal combination of $\vec e_{\imath}$ and $i \vec e_{\imath}$ with complex coefficients, and the combinations $N_{\imath}^\pm$ require the formal unit $\mathsf{i}$, which must be distinguished from the scalar imaginary $i$ already present in $\mathbb{B}$ and in the boost generators $B_{\mathrm{boost},k}=i\vec e_{\imath}$.
+**Complexification, not the algebra itself.** Unlike a real form such as $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$, the real algebra $\mathrm{G}$ is simple: it is not itself a sum of two ideals. The splitting occurs only after complexification. Concretely, an element of $\mathrm{G}\otimes_{\mathbb{R}}\mathbb{C}$ is a formal combination of $\vec e_{\imath}$ and $i \vec e_{\imath}$ with complex coefficients, and the combinations $N_{\imath,\pm}$ require the formal unit $\mathsf{i}$, which must be distinguished from the scalar imaginary $i$ already present in $\mathbb{B}$ and in the boost generators $B_{\mathrm{boost},k}=i\vec e_{\imath}$.
 
-**Parity.** The two factors are exchanged by parity, $N_{\imath}^+\leftrightarrow N_{\imath}^-$, which is an outer automorphism of the Lorentz group and not an element of $SO^+(1,3)$. Correspondingly, a representation labelled $(m,n)$ is sent to $(p,q)$ by parity. This is the algebraic origin of the chirality of the Weyl spinors.
+**Parity.** The two factors are exchanged by parity, $N_{\imath,+}\leftrightarrow N_{\imath}^-$, which is an outer automorphism of the Lorentz group and not an element of $SO^+(1,3)$. Correspondingly, a representation labelled $(m,n)$ is sent to $(p,q)$ by parity. This is the algebraic origin of the chirality of the Weyl spinors.
 
 ## Finite-Dimensional Representations
 
@@ -398,7 +398,7 @@ the double cover of $SO(1,2)$, generated in the algebra by the boost $B_{\mathrm
 
 **The three spaces, and the three spinor models.** Two groups and three transitive spaces are what a spinfoam boundary uses:
 $$
-S^2=SU(2)/\mathrm{U}(1),\qquad H^\pm=SU(1,1)/\mathrm{U}(1),\qquad H^{sl}\ (\text{stabiliser }SO(1,1)),
+S^2=SU(2)/\mathrm{U}(1),\qquad H_{\pm}=SU(1,1)/\mathrm{U}(1),\qquad H_{\mathrm{sl}}\ (\text{stabiliser }SO(1,1)),
 $$
 the sphere in $\mathbb{R}^3$ with $\delta^{(3)}=\mathrm{diag}(-1,-1,-1)$, and the two hyperboloids of $\mathbb{R}^{1,2}$ with $\delta^{(1,2)}=\mathrm{diag}(1,-1,-1)$ — the **two-sheeted** time-like one, $t^2-x^2-y^2=1$, whose compact stabiliser $\mathrm{U}(1)$ is what the discrete series attaches to, and the **one-sheeted** space-like one, $t^2-x^2-y^2=-1$, whose non-compact stabiliser is what the continuous series attaches to. Each is modelled on spinors of the defining module, and the models are the ones the external paper cited below constructs. With the indefinite pairing $[u\vert v]=u^{\dagger}\sigma_3v$, invariant under $SU(1,1)$ and not under all of $SL(2,\mathbb{C})$, and the triple
 $$
@@ -411,8 +411,8 @@ $$
 (verified here, as is the Hermiticity of $\sigma_3\varsigma_i$). The signs of the contraction are carried by $\delta^{(1,2)}_{\imath l}$, so the sum is written out; the vector maps are
 $$
 v_i=\langle z|\sigma_i|z\rangle\ \text{for }S^2,\qquad
-v_i=\tfrac12\,\langle z|\sigma_3\varsigma_i|z\rangle\ \text{for }H^\pm,\qquad
-v_i=\langle z_2|\sigma_3\varsigma_i|z_1\rangle\ \text{for }H^{sl},
+v_i=\tfrac12\,\langle z|\sigma_3\varsigma_i|z\rangle\ \text{for }H_{\pm},\qquad
+v_i=\langle z_2|\sigma_3\varsigma_i|z_1\rangle\ \text{for }H_{\mathrm{sl}},
 $$
 the first from one Weyl spinor with the definite pairing, the second from one Weyl spinor with the indefinite pairing, and the third from a **pair** of Majorana spinors with a real structure commuting with $SU(1,1)$ in place of the complex conjugation of the other two. The bilinears close, under a symplectic form on the spinor space, into the Poisson algebra of $\mathfrak{so}(1,2)\cong\mathfrak{su}(1,1)$, with the paper's form $\{v_i,v_j\}=-\sum_{\imath,l}\varepsilon_{\imath\jmath\ell}\delta_{\imath l}v_l$; the closure was recomputed here on generic elements.
 
@@ -432,7 +432,7 @@ about the axis $-\vec u_x\times\vec u_y$; the boost factor has the composite rap
 
 The real Lie algebra is $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$, spanned by rotations $\vec e_{\imath}$ and boosts $B_{\mathrm{boost},k}=i\vec e_{\imath}$, with $[B_{\mathrm{boost},j},B_{\mathrm{boost},k}]=-2\varepsilon_{j\imath l}\vec e_l$; its complexification splits into two commuting $\mathrm{SU}(2)$'s, the self-dual and anti-self-dual halves. The finite-dimensional irreducibles are the $(m,n)$, $m,n\in\tfrac12\mathbb{Z}_{\geq0}$, of dimension $(2m+1)(2n+1)$; the biquaternion algebra carries $(\tfrac12,\tfrac12)$ under conjugation. Representations with $m+n\in\mathbb{Z}$ descend to $SO^+(1,3)$; those with $m+n\in\tfrac12+\mathbb{Z}$ are genuine spin representations of the double cover.
 
-The group that carries the transformations is represented as follows. The group of invertibles is $\mathbb{B}^{\times}\cong GL_2(\mathbb{C})$, of real dimension $8$, with the unit-norm subgroup $SL(2,\mathbb{C})$, the maximal compact subgroups $\mathrm{U}(2)$ and $SU(2)$, and the finite-dimensional algebraic representations of $GL_2(\mathbb{C})$ parameterised by the highest weight $(\eta_1,\eta_2)$. The defining module $V_{1/2}=\mathbb{C}^2$ is self-dual, and its conjugate is the other chirality: the two are the Weyl spinors, their sum is the Dirac spinor and their tensor product the four-vector representation $(\tfrac12,\tfrac12)$; the adjoint representation is $(1,0)\oplus(0,1)$. Tensor products obey the Clebsch–Gordan rule, with the ballot numbers counting the total-spin sectors of the tensor powers of the spinor. Unitarity is preserved by complexification only for the compact subgroup $SU(2)$; the only finite-dimensional $*$-unitary representation of $SL(2,\mathbb{C})$ is the trivial one, and the $*$-unitary representations are the infinite-dimensional principal and complementary series, the mode content of a field on the mass shell. The subgroup fixing a space-like direction is $SU(1,1)\cong SL(2,\mathbb{R})\cong Sp(2,\mathbb{R})$, the double cover of $SO(1,2)$, whose $*$-unitary dual is the discrete and continuous series rather than the principal series of the full group; it acts on the sphere $S^2=SU(2)/\mathrm{U}(1)$ and on the two hyperboloids $H^\pm=SU(1,1)/\mathrm{U}(1)$ and $H^{sl}$, each modelled on one or two spinors of the defining module with the definite or the indefinite pairing.
+The group that carries the transformations is represented as follows. The group of invertibles is $\mathbb{B}^{\times}\cong GL_2(\mathbb{C})$, of real dimension $8$, with the unit-norm subgroup $SL(2,\mathbb{C})$, the maximal compact subgroups $\mathrm{U}(2)$ and $SU(2)$, and the finite-dimensional algebraic representations of $GL_2(\mathbb{C})$ parameterised by the highest weight $(\eta_1,\eta_2)$. The defining module $V_{1/2}=\mathbb{C}^2$ is self-dual, and its conjugate is the other chirality: the two are the Weyl spinors, their sum is the Dirac spinor and their tensor product the four-vector representation $(\tfrac12,\tfrac12)$; the adjoint representation is $(1,0)\oplus(0,1)$. Tensor products obey the Clebsch–Gordan rule, with the ballot numbers counting the total-spin sectors of the tensor powers of the spinor. Unitarity is preserved by complexification only for the compact subgroup $SU(2)$; the only finite-dimensional $*$-unitary representation of $SL(2,\mathbb{C})$ is the trivial one, and the $*$-unitary representations are the infinite-dimensional principal and complementary series, the mode content of a field on the mass shell. The subgroup fixing a space-like direction is $SU(1,1)\cong SL(2,\mathbb{R})\cong Sp(2,\mathbb{R})$, the double cover of $SO(1,2)$, whose $*$-unitary dual is the discrete and continuous series rather than the principal series of the full group; it acts on the sphere $S^2=SU(2)/\mathrm{U}(1)$ and on the two hyperboloids $H_{\pm}=SU(1,1)/\mathrm{U}(1)$ and $H_{\mathrm{sl}}$, each modelled on one or two spinors of the defining module with the definite or the indefinite pairing.
 
 ## Summary of Notation
 
@@ -455,7 +455,7 @@ The group that carries the transformations is represented as follows. The group 
 | $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | Cartan (polar) decomposition: boost times rotation |
 | $\vec e_{\imath}$, $B_{\mathrm{boost},k}=i\vec e_{\imath}$ | Rotation and boost generators |
 | $[\vec e_j,\vec e_{\imath}]=2\varepsilon_{j\imath l}\vec e_l$, $[\vec e_j,B_{\mathrm{boost},k}]=2\varepsilon_{j\imath l}B_{\mathrm{boost},l}$, $[B_{\mathrm{boost},j},B_{\mathrm{boost},k}]=-2\varepsilon_{j\imath l}\vec e_l$ | Lie brackets |
-| $N_{\imath}^\pm=\frac12(\vec e_{\imath}\pm\mathsf{i}(i\vec e_{\imath}))$ | Generators of the two $\mathrm{SU}(2)$ halves |
+| $N_{\imath,\pm}=\frac12(\vec e_{\imath}\pm\mathsf{i}(i\vec e_{\imath}))$ | Generators of the two $\mathrm{SU}(2)$ halves |
 | $(m,n)=V_m\boxtimes V_n$ | Irreducible representation, $\dim=(2m+1)(2n+1)$ |
 | $(\tfrac12,0)$, $(0,\tfrac12)$ | Left- and right-handed Weyl spinors |
 | $(\tfrac12,\tfrac12)$ | Four-vector (biquaternion algebra as module) |
@@ -467,7 +467,7 @@ The group that carries the transformations is represented as follows. The group 
 | $V_{1/2}^{\otimes N}$ | Ballot-number decomposition of the tensor powers of the spinor |
 | $\operatorname{Ind}_P^G(\xi_{m,\digamma_{\mathrm{par}}})$ | Principal series of $SL(2,\mathbb{C})$; $P=MAN$ the Borel subgroup |
 | $SU(1,1)\cong SL(2,\mathbb{R})\cong Sp(2,\mathbb{R})$ | Subgroup fixing a space-like direction; double cover of $SO(1,2)$ |
-| $S^2$, $H^\pm$, $H^{sl}$ | Sphere, two-sheeted time-like hyperboloid, one-sheeted hyperboloid |
+| $S^2$, $H_{\pm}$, $H_{\mathrm{sl}}$ | Sphere, two-sheeted time-like hyperboloid, one-sheeted hyperboloid |
 | $[u\vert v]=u^{\dagger}\sigma_3v$ | Indefinite $SU(1,1)$-invariant pairing |
 | $\varsigma_1=\sigma_3$, $\varsigma_2=i\sigma_2$, $\varsigma_3=-i\sigma_1$ | Triple of $SU(1,1)$ generators; $\varsigma_i\varsigma_j=\delta^{(1,2)}_{ij}-i\sum_{\imath,l}\varepsilon_{\imath\jmath\ell}\delta^{(1,2)}_{\imath l}\varsigma_l$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
@@ -482,7 +482,7 @@ The group that carries the transformations is represented as follows. The group 
 - William Fulton and Joe Harris, *Representation Theory: A First Course* (Springer, 1991), for $\mathrm{SL}(2,\mathbb{C})$ representations, the Clebsch–Gordan rule, and the highest-weight classification.
 - Anthony W. Knapp, *Representation Theory of Semisimple Groups: An Overview Based on Examples* (Princeton University Press, 1986), for the principal and complementary series and the $*$-unitary dual of $SL(2,\mathbb{C})$.
 - V. Bargmann, "Irreducible unitary representations of the Lorentz group," *Annals of Mathematics* **48** (1947) 568–640, for the classification of the $*$-unitary irreducible representations of $SL(2,\mathbb{C})$ and of its rank-one subgroups, including the discrete and continuous series.
-- J. D. Simão, "Biquaternions, Majorana spinors and time-like spin-foams," arXiv:2401.10324 [gr-qc] (2024), for the causal-character grading of a spinfoam boundary into $SU(2)$ and $SU(1,1)$ with the discrete and continuous series, the Weyl- and Majorana-spinor models of $S^2$, $H^\pm$ and $H^{sl}$, the $\varsigma$ triple, and the $\mathfrak{su}(1,1)$ closure of the bilinears. External; cited for the boundary only.
+- J. D. Simão, "Biquaternions, Majorana spinors and time-like spin-foams," arXiv:2401.10324 [gr-qc] (2024), for the causal-character grading of a spinfoam boundary into $SU(2)$ and $SU(1,1)$ with the discrete and continuous series, the Weyl- and Majorana-spinor models of $S^2$, $H_{\pm}$ and $H_{\mathrm{sl}}$, the $\varsigma$ triple, and the $\mathfrak{su}(1,1)$ closure of the bilinears. External; cited for the boundary only.
 - Companion article [The Harmonic Oscillator in Biquaternionic Form](the-harmonic-oscillator-in-biquaternionic-form.html), for the dynamical group $Sp(2,\mathbb{R})\cong SU(1,1)$ of the oscillator's squeezings and the $\mathfrak{su}(1,1)$ Lie algebra in a non-relativistic setting.
 - Brian C. Hall, *Lie Groups, Lie Algebras, and Representations* (Springer, 2015), for the Lie-algebra structure, the Killing form, and the complexification.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the Clifford-algebra origin of the spin group and the double cover of the Lorentz group.

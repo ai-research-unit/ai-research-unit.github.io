@@ -30,7 +30,7 @@ Three requirements, and one doublet satisfies all three. A scalar sector that br
 
 | Requirement | Why | What it excludes |
 |---|---|---|
-| The vacuum must not be invariant under $SU(2)_L$ | a symmetric vacuum gives no mass to $W^\pm$ | a singlet, which no group can break |
+| The vacuum must not be invariant under $SU(2)_L$ | a symmetric vacuum gives no mass to $W_{\pm}$ | a singlet, which no group can break |
 | The vacuum must be invariant under one abelian combination | the photon must stay massless | a vacuum charged under every combination |
 | The vacuum must carry $T=\tfrac12$ content | $\rho=1$ at tree level | larger multiplets, which shift $\rho$ |
 
@@ -188,7 +188,7 @@ $$
 M^2_{W_1}=M^2_{W^2}=\frac{g^2v^2}{4}=M_W^2 ,
 $$
 
-so the two real fields combine into $W^\pm=(W_1\mp iW_2)/\sqrt2$ of mass $M_W=gv/2$. The neutral block is a $2\times2$ matrix whose trace is $\tfrac{v^2}{4}(g^2+g_{\mathrm Y}^2)$ and whose determinant is zero, so its eigenvalues are $0$ and that trace:
+so the two real fields combine into $W_{\pm}=(W_1\mp iW_2)/\sqrt2$ of mass $M_W=gv/2$. The neutral block is a $2\times2$ matrix whose trace is $\tfrac{v^2}{4}(g^2+g_{\mathrm Y}^2)$ and whose determinant is zero, so its eigenvalues are $0$ and that trace:
 
 $$
 M^2_\gamma=0 ,
@@ -253,7 +253,7 @@ The count after. The same fields, now in the broken phase.
 | Object | Count | Degrees of freedom |
 |---|---|---|
 | photon, massless | $1$ | $2$ |
-| $W^+$, $W^-$, $Z$, massive | $3$ | $3\times3=9$ |
+| $W_{+}$, $W_{-}$, $Z$, massive | $3$ | $3\times3=9$ |
 | physical scalar $h$ | $1$ | $1$ |
 | **total** | | $\mathbf{12}$ |
 
@@ -265,7 +265,7 @@ Where each component went. The three eaten components are the two real parts of 
 
 | Component of $\omicron_{\mathrm{pot}}$ | Real fields | Charge | Fate |
 |---|---|---|---|
-| $\omicron_{\mathrm{pot}}^+$ | $2$ | $+1$ | the charged Goldstones, longitudinal $W^\pm$ |
+| $\omicron_{\mathrm{pot}}^+$ | $2$ | $+1$ | the charged Goldstones, longitudinal $W_{\pm}$ |
 | $\mathrm{Im}\,\omicron_{\mathrm{pot}}^0$ | $1$ | $0$ | the neutral Goldstone, longitudinal $Z$ |
 | $\mathrm{Re}\,\omicron_{\mathrm{pot}}^0$ after the shift | $1$ | $0$ | the physical scalar $h$ |
 
@@ -290,7 +290,7 @@ The spectrum. Five particles come out of the four connections and the four scala
 | Particle | Mass | Polarisations | Coupling to $h$ |
 |---|---|---|---|
 | $\gamma$ | $0$ | $2$ | none |
-| $W^\pm$ | $gv/2$ | $3$ | $2M_W^2/v$ |
+| $W_{\pm}$ | $gv/2$ | $3$ | $2M_W^2/v$ |
 | $Z$ | $\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ | $3$ | $2M_Z^2/v$ |
 | $h$ | $\sqrt{2\digamma_{\mathrm{qtc}}}\,v$ | $1$ | self-couplings below |
 

@@ -28,11 +28,11 @@ The Legendre transform $\pi_a=\partial\mathcal L/\partial\dot\xi_a$ is invertibl
 | --- | --- | --- |
 | central scalar, Klein–Gordon | $W=1$, invertible | none; the transform is regular |
 | Dirac spinor | first order in the time derivative, so $W=0$ in the spinor indices | $\pi-i\tilde\Xi^{\dagger}\approx0$, one per spinor component |
-| Maxwell connection | $W_{\imath\jmath}$ has the temporal row and column zero, because $F_{\imath\jmath}$ carries no $\dot A_t$ | $\pi^0\approx0$ |
+| Maxwell connection | $W_{\imath\jmath}$ has the temporal row and column zero, because $F_{\imath\jmath}$ carries no $\dot A_t$ | $\pi_\approx0$ |
 
 **The Dirac field is the extreme case and it is worth naming.** Its density is first order in the time derivative, so the Hessian vanishes identically and the momentum is not an independent variable at all: it is fixed by the field. **A first-order density has no velocity to invert**, which is why its constraint is not a restriction on a pair but the statement that the pair has half the components one expected.
 
-**The Maxwell case is the geometric one.** $\pi^0=0$ because the temporal component of the connection has no conjugate momentum: the curvature contains $\partial_tA_{\imath}$ only through the spatial components. **The constraint is the statement that $A_t$ is not a dynamical variable**, and every consequence of gauge theory follows from taking it seriously.
+**The Maxwell case is the geometric one.** $\pi_=0$ because the temporal component of the connection has no conjugate momentum: the curvature contains $\partial_tA_{\imath}$ only through the spatial components. **The constraint is the statement that $A_t$ is not a dynamical variable**, and every consequence of gauge theory follows from taking it seriously.
 
 ## The Consistency Condition
 
@@ -50,10 +50,10 @@ with $H_T$ the total Hamiltonian — the canonical Hamiltonian plus a combinatio
 
 **Iterate until the list closes.** Each new constraint is fed back into the consistency condition, and the process terminates for the theories the corpus uses. **The termination is the statement that the constraint surface is stable**, and a theory in which it does not terminate has an inconsistency rather than a constraint.
 
-**The secondary constraint is where the physics is.** For the Maxwell field, the consistency of $\pi^0\approx0$ gives
+**The secondary constraint is where the physics is.** For the Maxwell field, the consistency of $\pi_\approx0$ gives
 
 $$
-\{\pi^0,H_T\}=\mathrm{div}\,\vec\pi\approx0 ,
+\{\pi_,H_T\}=\mathrm{div}\,\vec\pi\approx0 ,
 $$
 
 which is Gauss's law. **It is secondary because it is not a restriction on the initial data of the transform but a consequence of the dynamics**, and it is the constraint that says the charge density is the divergence of the field momentum. For the Proca field the same step gives
@@ -76,7 +76,7 @@ $$
 
 and **second class** otherwise. **The definition is a statement about the constraint set and not about the constraint alone**: a function that is first class against one set may be second class against a larger one, which is why the split is performed after the list has closed.
 
-**What first class means.** A first-class constraint generates a transformation of the phase-space variables that leaves the constraint surface and the Hamiltonian invariant: it is a **redundancy of the description**, not a restriction on the physics. The Maxwell pair $\pi^0$ and $\partial_\imath\pi_{\imath}$ is first class, and together they generate the gauge transformation of $A_\imath$. **First class is gauge symmetry, stated in one bracket.**
+**What first class means.** A first-class constraint generates a transformation of the phase-space variables that leaves the constraint surface and the Hamiltonian invariant: it is a **redundancy of the description**, not a restriction on the physics. The Maxwell pair $\pi_$ and $\partial_\imath\pi_{\imath}$ is first class, and together they generate the gauge transformation of $A_\imath$. **First class is gauge symmetry, stated in one bracket.**
 
 **What second class means.** A second-class constraint does not generate a redundancy; it removes a pair of phase-space directions and leaves a bracket that must be modified. The Proca pair is second class, and so is the Dirac constraint. **Second class is a genuine restriction**, and the restriction is that the canonical pair is not canonical.
 
@@ -116,8 +116,8 @@ where $N_{\mathrm{phase}}$ is the number of phase-space components per point. **
 | rung | $N_{\mathrm{phase}}$ | primary | secondary | first class $f$ | second class $s$ | $N_{\mathrm{dof}}$ |
 | --- | --- | --- | --- | --- | --- | --- |
 | central scalar | $2$ (real $\xi$, $\pi$) | $0$ | $0$ | $0$ | $0$ | $1$ |
-| Maxwell | $8$ ($A_\imath$, $\vec\pi$) | $1$: $\pi^0$ | $1$: $\mathrm{div}\,\vec\pi$ | $2$ | $0$ | $2$ |
-| Proca | $8$ | $1$: $\pi^0$ | $1$: $\mathrm{div}\,\vec\pi+m^2A_t$ | $0$ | $2$ | $3$ |
+| Maxwell | $8$ ($A_\imath$, $\vec\pi$) | $1$: $\pi_$ | $1$: $\mathrm{div}\,\vec\pi$ | $2$ | $0$ | $2$ |
+| Proca | $8$ | $1$: $\pi_$ | $1$: $\mathrm{div}\,\vec\pi+m^2A_t$ | $0$ | $2$ | $3$ |
 | Dirac | $16$ (four complex $\xi$, four $\pi$) | $8$ real: $\pi-i\tilde\Xi^{\dagger}$ | $0$ | $0$ | $8$ | $4$ |
 | primordial | $60$ | $15$: the Gauss laws' primary halves | $15$: the Gauss laws | $15$ | $0$ | $15$ |
 
@@ -169,7 +169,7 @@ It gives no transport equation, no gauge choice, no global statement and no quan
 | $C_{ab}=\{\phi_a,\phi_b\}$ | The second-class matrix, invertible on the constraint surface |
 | $f$, $s$ | The numbers of first-class and second-class constraints per point |
 | $N_{\mathrm{phase}}$ | Phase-space components per point; $N_{\mathrm{dof}}=\tfrac12(N_{\mathrm{phase}}-2f-s)$ |
-| $\pi^0\approx0$ | The Maxwell primary constraint; the secondary is $\mathrm{div}\,\vec\pi\approx0$ |
+| $\pi_\approx0$ | The Maxwell primary constraint; the secondary is $\mathrm{div}\,\vec\pi\approx0$ |
 | $\mathrm{div}\,\vec\pi+m^2A_t\approx0$ | The Proca secondary constraint, which determines $A_t$ |
 | $\pi-i\tilde\Xi^{\dagger}\approx0$ | The Dirac field's second-class constraint, one per spinor component |
 | $U_{\mathrm{frm}}$, $U_{\mathrm{gau}}$ | The polar frame, physical and twelve-parameter; the gauge transformation, the redundancy |

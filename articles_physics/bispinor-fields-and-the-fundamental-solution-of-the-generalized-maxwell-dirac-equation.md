@@ -202,7 +202,7 @@ The plane harmonic waves are
 
 $$
 \boxed{\;
-\tilde{Ξ}_{\vec\zeta}^{\pm}(\tau,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \exp(i(\vec\zeta\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - (\rho \pm |\vec\zeta|)\tau)) ,
+\tilde{Ξ}_{\vec\zeta,\pm}(\tau,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \exp(i(\vec\zeta\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - (\rho \pm |\vec\zeta|)\tau)) ,
 \qquad \Longrightarrow \qquad
 \omega = \rho \pm |\vec\zeta|\;},
 $$
@@ -232,7 +232,7 @@ $$
 each line carrying one operator and one branch: the line with $\vec\nabla_{+}$ pairs with the branch whose bracket keeps $i+\vec u_\zeta$, the line with $\vec\nabla_{-}$ pairs with the branch whose bracket keeps $i-\vec u_\zeta$, and the branch label on $\tilde{Ξ}$ is the dispersion's own. The first pair is the diagonal pairing, the second the crossed one. Each prefactor is closed and null, of norm $\sqrt2|\vec\zeta|$, and each is a multiple of an idempotent's image: on the diagonal lines it is $\pm\,2|\vec\zeta|\,i\tilde\Pi_{\mathrm{id},2}(\vec u_\zeta)$, with the sign of the line, so that bispinor lies in $\mathbb{B}\tilde\Pi_{\mathrm{id},2}(\vec u_\zeta)$, the carrier of the corpus's idempotent; on the crossed line it is $\pm\,2|\vec\zeta|\,i\tilde\Pi_{\mathrm{id},1}(\vec u_\zeta)$, the other ideal of the pair. The source's harmonic bispinors are the diagonal line, applied to the two branches,
 
 $$
-S^{\pm}_{\vec\zeta} = \tfrac{1}{2}\bigl(i + \vec u_\zeta\bigr)\,\tilde{Ξ}_{\vec\zeta}^{\pm} ,
+S_{\pm,\vec\zeta} = \tfrac{1}{2}\bigl(i + \vec u_\zeta\bigr)\,\tilde{Ξ}_{\vec\zeta,\pm} ,
 $$
 
 and the identification is exact and worth writing without a factor of $i$ out of place:
@@ -316,7 +316,7 @@ The bispinors carry the algebra's own content. The amplitude of a plane-wave bis
 | $B = B_0 + (\vec\nabla_{-}+m)(F*\tilde{Ξ}_{m})$ | General solution of the inhomogeneous equation, $B_0$ solving the first-order equation |
 | $\tilde{Ξ}_{\rho} = (\vec\nabla_{-} + i\rho)\tilde{Ξ}_{\rho}$ | Bispinor of the scalar potential $\tilde{Ξ}_{\rho}$ (monogenic completion) |
 | $\omega = \rho \pm\lvert\vec\zeta\rvert$ | Exact linear dispersion of the plane-wave family; group velocity of unit magnitude |
-| $S^{\pm}_{\vec\zeta} = \tfrac12(i+\vec u_\zeta)\tilde{Ξ}_{\vec\zeta}^{\pm} = i\tilde\Pi_{\mathrm{id},2}(\vec u_\zeta)\tilde{Ξ}_{\vec\zeta}^{\pm}$ | Harmonic bispinor; null, in the minimal left ideal, in $\mathbb{B}_{\Phi}$ |
+| $S_{\pm,\vec\zeta} = \tfrac12(i+\vec u_\zeta)\tilde{Ξ}_{\vec\zeta,\pm} = i\tilde\Pi_{\mathrm{id},2}(\vec u_\zeta)\tilde{Ξ}_{\vec\zeta,\pm}$ | Harmonic bispinor; null, in the minimal left ideal, in $\mathbb{B}_{\Phi}$ |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$ | The corpus's idempotents: pure states, Hermitian, null |
 | $D_j$, $j=0,\dots,3$ | The source's $4\times4$ matrices: $D_0=I$, $D_j$ the matrix of left multiplication by $ie_j$; $D_j^2=I$ |
 | $\omega+\vec\nabla_\Phi$, $\omega-\vec\nabla_\Phi$, $2\pi\nu_{\mathrm{hel}} = \omega+\rho$ | Stationary (monochromatic) operators and wave number |

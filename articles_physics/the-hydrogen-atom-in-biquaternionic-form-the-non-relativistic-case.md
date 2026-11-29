@@ -123,10 +123,10 @@ A clarification is owed at this point, because the angular-momentum article intr
 The orbital angular momentum operators have the standard spherical-coordinate forms and spectra,
 
 $$
-L^2\,Y_l^{l_z} =\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)\,Y_{l}^{l_z}, \qquad L_{\mathrm{orb},z}\,Y_l^{l_z} =\frac{h}{2\pi}\,l_{z}\,Y_{l}^{l_z},
+L^2\,Y_{l,l_z} =\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)\,Y_{l,l_z}, \qquad L_{\mathrm{orb},z}\,Y_{l,l_z} =\frac{h}{2\pi}\,l_{z}\,Y_{l,l_z},
 $$
 
-with $Y_l^{l_z}$ the spherical harmonics. The spin operators satisfy $\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t$, which is $\frac{h^{2}}{4\pi^{2}}\,s\,(s+1)$ with $s=\tfrac12$, and their eigenstates are the idempotents: the projection of the spin along a unit direction $\vec u$ has the two eigenspaces
+with $Y_{l,l_z}$ the spherical harmonics. The spin operators satisfy $\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t$, which is $\frac{h^{2}}{4\pi^{2}}\,s\,(s+1)$ with $s=\tfrac12$, and their eigenstates are the idempotents: the projection of the spin along a unit direction $\vec u$ has the two eigenspaces
 
 $$
 \sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde S_{\Psi,k}\,\tilde\Pi_{\mathrm{id}}(\pm\vec u) = \pm\frac{h}{4\pi}\,\tilde\Pi_{\mathrm{id}}(\pm\vec u),
@@ -149,7 +149,7 @@ which is the standard spin-1/2 expectation value, written as the plain form of $
 Separate the field as
 
 $$
-\boxed{\;\tilde{Ξ}_{n l l_z s_z}(r,\theta,\theta_{\mathrm{azm}}) = R_{nl}(r)\,Y_l^{l_z}(\theta,\theta_{\mathrm{azm}})\,\xi_{s_z}\;},
+\boxed{\;\tilde{Ξ}_{n l l_z s_z}(r,\theta,\theta_{\mathrm{azm}}) = R_{nl}(r)\,Y_{l,l_z}(\theta,\theta_{\mathrm{azm}})\,\xi_{s_z}\;},
 \qquad \xi_{s_z}\in\mathbb{B}\tilde\Pi_{\mathrm{id}} ,
 $$
 
@@ -218,7 +218,7 @@ $$
 \qquad E_1=-\frac{\kappa}{2a_0},
 $$
 
-with $N_{100}^{2}=1/(\pi a_0^{3})$, the normalisation named through its square because a root of a volume is a half power of the base units; the state is a spinor field whose orbital factor is the familiar exponential and whose spin factor is any of the two idempotents $\tilde\Pi_{\mathrm{id}}(\pm \vec e_z)$. A complete eigenstate is the product $R_{nl}Y_l^{l_z}\xi_{s_z}$: the radial factor solves the radial equation, the angular factor is an eigenfunction of $L^2$ and $L_{\mathrm{orb},z}$ in the scalar slot, and the spin factor is an idempotent of the vector slot. The eigenvalue is $E_n$, independent of $l$, $m$ and $m_s$.
+with $N_{100}^{2}=1/(\pi a_0^{3})$, the normalisation named through its square because a root of a volume is a half power of the base units; the state is a spinor field whose orbital factor is the familiar exponential and whose spin factor is any of the two idempotents $\tilde\Pi_{\mathrm{id}}(\pm \vec e_z)$. A complete eigenstate is the product $R_{nl}Y_{l,l_z}\xi_{s_z}$: the radial factor solves the radial equation, the angular factor is an eigenfunction of $L^2$ and $L_{\mathrm{orb},z}$ in the scalar slot, and the spin factor is an idempotent of the vector slot. The eigenvalue is $E_n$, independent of $l$, $m$ and $m_s$.
 
 ## Correspondence with the Standard Solution
 
@@ -303,7 +303,7 @@ $$
 E_n = -\frac{m\,\kappa^{2}}{2\,\frac{h^{2}}{4\pi^{2}}\,n^{2}} = -\frac{\kappa}{2a_0n^2},
 $$
 
-the standard eigenstates $R_{nl}(r)Y_l^{l_z}(\theta,\theta_{\mathrm{azm}})\xi_{s_z}$, and the degeneracy $2n^2$, of which only the factor of two is algebraic, being the dimension of the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ together with $\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t$.
+the standard eigenstates $R_{nl}(r)Y_{l,l_z}(\theta,\theta_{\mathrm{azm}})\xi_{s_z}$, and the degeneracy $2n^2$, of which only the factor of two is algebraic, being the dimension of the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ together with $\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t$.
 
 The framework's contribution is therefore structural, not spectral. It identifies the kinetic term as a biquaternion-norm object, places the observable in $\mathbb{B}_{\Psi}$ and the generator in $\mathbb{B}_{\Phi}$ along $ie_t$, and separates orbital from spin degrees of freedom by slot. It does not supply the bound-state space, which is not a module over the finite-dimensional algebra; it does not supply a position–momentum pair in $\mathbb{B}_{\Psi}$; and it does not account for the $n^2$ degeneracy, whose $SO(4)$ origin remains an open question in the corpus. The spectrum and eigenstates are the standard ones, and no deviation is predicted. The relativistic case, where the spin couples and the degeneracy is lifted, is left to its own article.
 

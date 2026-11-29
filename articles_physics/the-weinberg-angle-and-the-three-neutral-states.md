@@ -127,7 +127,7 @@ The chiral decomposition. Because $T_3$ acts only on left-handed fields and $Q$ 
 $$
 J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}=\sum_f\bar f\gamma_{\imath}\Big[\big(T_{3f}-Q_f\sin^2\theta_W\big)P_L-Q_f\sin^2\theta_WP_R\Big]f ,
 \qquad
-P_{L,R}=\tfrac12\left(1\mp\gamma^5\right).
+P_{L,R}=\tfrac12\left(1\mp\gamma_{5}\right).
 $$
 
 The two coefficients are the left and right couplings, and their sum and difference are the vector and axial couplings:
@@ -144,7 +144,7 @@ $$
 
 The axial coupling is the isospin, exactly. The axial coupling is $T_3$ with no correction, because $\sin^2\theta_W$ multiplies $Q$ in both chiralities and cancels in the difference. That single fact is the reason the $Z$ pole measures isospin so cleanly, and it is why the neutrino's coupling is angle-free.
 
-The chiral form, the vector–axial form, and the factor of four. The Lagrangian above is written with the overall factor $g/\cos\theta_W$ and the bracket $g_LP_L+g_RP_R$. The same amplitude in vector and axial form uses $g_LP_L+g_RP_R=\tfrac12(g_V-g_A\gamma^5)$ with $g_V=g_L+g_R$ and $g_A=g_L-g_R$, which gives $\tfrac{g}{2\cos\theta_W}(g_V-g_A\gamma^5)$: the halving that the identity introduces is absorbed by the factor of two that $g/\cos\theta_W$ loses, and nothing else changes. A source that keeps the factor $\tfrac{g}{4\cos\theta_W}$ and writes the bracket with the doubled couplings, $v_f=2g_V$ and $a_f=2g_A$, has the same amplitude in a different notation; feeding those doubled couplings into the width formula below returns four times the width. That is where the factor four comes from — a bookkeeping of which factor sits in the vertex, not a different physics. This article uses $g_L$, $g_R$, $g_V=T_3-2Q\sin^2\theta_W$ and $g_A=T_3$, which is the convention in which the partial width is
+The chiral form, the vector–axial form, and the factor of four. The Lagrangian above is written with the overall factor $g/\cos\theta_W$ and the bracket $g_LP_L+g_RP_R$. The same amplitude in vector and axial form uses $g_LP_L+g_RP_R=\tfrac12(g_V-g_A\gamma_{5})$ with $g_V=g_L+g_R$ and $g_A=g_L-g_R$, which gives $\tfrac{g}{2\cos\theta_W}(g_V-g_A\gamma_{5})$: the halving that the identity introduces is absorbed by the factor of two that $g/\cos\theta_W$ loses, and nothing else changes. A source that keeps the factor $\tfrac{g}{4\cos\theta_W}$ and writes the bracket with the doubled couplings, $v_f=2g_V$ and $a_f=2g_A$, has the same amplitude in a different notation; feeding those doubled couplings into the width formula below returns four times the width. That is where the factor four comes from — a bookkeeping of which factor sits in the vertex, not a different physics. This article uses $g_L$, $g_R$, $g_V=T_3-2Q\sin^2\theta_W$ and $g_A=T_3$, which is the convention in which the partial width is
 
 $$
 \Gamma\left(Z\to f\bar f\right)=\frac{G_FM_Z^3}{6\sqrt2\,\pi}\left(g_{Vf}^2+g_{Af}^2\right)N_c\,\left(1+\frac{\alpha_s}{\pi}+\cdots\right) ,
@@ -189,14 +189,14 @@ $$
 \frac{g^2}{2M_Z^2\cos^2\theta_W}=\frac{4G_F}{\sqrt2}=2\sqrt2\,G_F ,
 $$
 
-using $G_F/\sqrt2=g^2/(8M_W^2)$ and $M_W=M_Z\cos\theta_W$. The $4$ in that coefficient is the bookkeeping of the table's normalisation, not a strength. The neutrino's couplings are $\tfrac12$ and $\tfrac12$, so the product $J^ZJ^Z$ for a neutrino–electron process carries $\tfrac12\cdot\tfrac12=\tfrac14$, and $\tfrac14\cdot4G_F/\sqrt2=G_F/\sqrt2$ — the coefficient the charged-current Fermi Lagrangian carries. The two currents therefore enter a low-energy calculation with equal strength; what differs is the shape, vector–axial here and purely left-handed there. That equality is what made the 1973 experiments interpretable: a neutral current weaker than the charged one by an unknown factor would have needed a second parameter, and it did not.
+using $G_F/\sqrt2=g^2/(8M_W^2)$ and $M_W=M_Z\cos\theta_W$. The $4$ in that coefficient is the bookkeeping of the table's normalisation, not a strength. The neutrino's couplings are $\tfrac12$ and $\tfrac12$, so the product $J_{Z}J_{Z}$ for a neutrino–electron process carries $\tfrac12\cdot\tfrac12=\tfrac14$, and $\tfrac14\cdot4G_F/\sqrt2=G_F/\sqrt2$ — the coefficient the charged-current Fermi Lagrangian carries. The two currents therefore enter a low-energy calculation with equal strength; what differs is the shape, vector–axial here and purely left-handed there. That equality is what made the 1973 experiments interpretable: a neutral current weaker than the charged one by an unknown factor would have needed a second parameter, and it did not.
 
 The effective Lagrangian. With the table's couplings,
 
 $$
-\mathcal{L}_{\mathrm{eff},\mathrm{NC}}=-\frac{4G_F}{\sqrt2}\sum_{f,f'}J^{Z}_{\imath,f}J^{Z}_{\imath,f'} ,
+\mathcal{L}_{\mathrm{eff},\mathrm{NC}}=-\frac{4G_F}{\sqrt2}\sum_{f,f'}J_{Z,\imath,f}J_{Z,\imath,f'} ,
 \qquad
-J^Z_{\imath,f}=\bar f\gamma_{\imath}\left(g_{Vf}+g_{Af}\gamma^5\right)f ,
+J_{Z,\imath,f}=\bar f\gamma_{\imath}\left(g_{Vf}+g_{Af}\gamma_{5}\right)f ,
 $$
 
 and every low-energy neutral-current experiment is a measurement of a product of these couplings.
@@ -206,13 +206,13 @@ Neutrino–electron scattering. The two processes ${\jmath}_ee\to\jmath_ee$ and 
 Neutrino–nucleon scattering and the Paschos–Wolfenstein relation. The classic measurement used deep inelastic scattering on an isoscalar target, and its strength is that it compares a difference of differences rather than a ratio of ratios. Define
 
 $$
-R^-=\frac{\sigma\left(\xi_{\mathrm{neu}} N\to\xi_{\mathrm{neu}} X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\bar\xi_{\mathrm{neu}} X\right)}{\sigma\left(\xi_{\mathrm{neu}} N\to\mu^-X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\mu^+X\right)} ,
+R_{-}=\frac{\sigma\left(\xi_{\mathrm{neu}} N\to\xi_{\mathrm{neu}} X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\bar\xi_{\mathrm{neu}} X\right)}{\sigma\left(\xi_{\mathrm{neu}} N\to\mu^-X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\mu^+X\right)} ,
 $$
 
 the neutral-current excess over the charged-current excess. In the parton model, with the target an equal mix of protons and neutrons and the sea neglected,
 
 $$
-R^-=g_L^2-g_R^2 ,
+R_{-}=g_L^2-g_R^2 ,
 \qquad
 g_L^2=\left(g_{L,u}\right)^2+\left(g_{L,d}\right)^2 ,
 \qquad
@@ -226,16 +226,16 @@ g_L^2=\frac12-\sin^2\theta_W+\frac59\sin^4\theta_W ,
 \qquad
 g_R^2=\frac59\sin^4\theta_W ,
 \qquad
-R^-=\frac12-\sin^2\theta_W .
+R_{-}=\frac12-\sin^2\theta_W .
 $$
 
-**The $\sin^4$ terms cancel, and that is the point of the construction.** Each of $g_L^2$ and $g_R^2$ carries $\tfrac59\sin^4\theta_W$, with the same coefficient and opposite signs, so the difference is linear in $\sin^2\theta_W$. A relation linear in the unknown needs no iteration and no second measurement to extract it, which is why this particular ratio, and not some other, is the one that turned the 1973 observation into a value for the angle. The $\sin^4$ terms are not small at $\sin^2\theta_W=0.23$: $\tfrac59\sin^4\theta_W=0.0297$, which is eleven per cent of $R^-=0.2688$. Their exact cancellation is therefore numerically essential and not a nicety, and it is a property of the doublet's charges: the coefficients $\tfrac49$ and $\tfrac19$ of the up and down right-handed couplings are fixed by $Q_u$ and $Q_d$, and any other assignment would leave a residual quadratic term in a relation that is quoted as linear.
+**The $\sin^4$ terms cancel, and that is the point of the construction.** Each of $g_L^2$ and $g_R^2$ carries $\tfrac59\sin^4\theta_W$, with the same coefficient and opposite signs, so the difference is linear in $\sin^2\theta_W$. A relation linear in the unknown needs no iteration and no second measurement to extract it, which is why this particular ratio, and not some other, is the one that turned the 1973 observation into a value for the angle. The $\sin^4$ terms are not small at $\sin^2\theta_W=0.23$: $\tfrac59\sin^4\theta_W=0.0297$, which is eleven per cent of $R_{-}=0.2688$. Their exact cancellation is therefore numerically essential and not a nicety, and it is a property of the doublet's charges: the coefficients $\tfrac49$ and $\tfrac19$ of the up and down right-handed couplings are fixed by $Q_u$ and $Q_d$, and any other assignment would leave a residual quadratic term in a relation that is quoted as linear.
 
 The parton distributions cancel because the numerator and the denominator are built from the same valence difference. Both excesses are proportional to the difference of the up and down valence distributions, so the ratio is independent of the nucleon's structure. That is what makes the relation a measurement of the angle rather than of the parton model, and it is why the early experiments could be interpreted before the parton distributions were known.
 
 The measurement that established the sector. The neutral current was observed at Gargamelle in 1973, as the elastic scattering of muon neutrinos off electrons and the deep inelastic scattering off nuclei with no muon in the final state. Before that observation the electroweak theory's neutral-current sector was an untested prediction, and the angle was a free parameter of a model with no empirical anchor. After it, the sector had a measured parameter and the theory had survived its first test that was not a charged-current one.
 
-The structure, in one line. The charged current is purely left-handed and measures one number; the neutral current has a left and a right part, and their difference is what $R^-$ isolates. The surviving $\tfrac12$ is the isoscalar bookkeeping of the doublet's two charges, and the surviving $-\sin^2\theta_W$ is a cross term: it is $-\big(\tfrac23+\tfrac13\big)\sin^2\theta_W$, the sum of $2T_3Q_f$ over the doublet's two members, so it comes from the *left-handed* couplings. The right-handed ones contribute nothing to it — their $\tfrac59\sin^4\theta_W$ cancels exactly — and $R^-$ subtracts the right-handed piece rather than measuring it. The relation is the low-energy form of what the $Z$ pole measures precisely, and the two agree.
+The structure, in one line. The charged current is purely left-handed and measures one number; the neutral current has a left and a right part, and their difference is what $R_{-}$ isolates. The surviving $\tfrac12$ is the isoscalar bookkeeping of the doublet's two charges, and the surviving $-\sin^2\theta_W$ is a cross term: it is $-\big(\tfrac23+\tfrac13\big)\sin^2\theta_W$, the sum of $2T_3Q_f$ over the doublet's two members, so it comes from the *left-handed* couplings. The right-handed ones contribute nothing to it — their $\tfrac59\sin^4\theta_W$ cancels exactly — and $R_{-}$ subtracts the right-handed piece rather than measuring it. The relation is the low-energy form of what the $Z$ pole measures precisely, and the two agree.
 
 What the low-energy measurements establish. That the neutral current exists, that it is chiral with the sign and the size the table predicts, and that its strength is the $Z$ exchange rather than something else. They do not measure the angle to the precision of the $Z$ pole, and they are not competitive with it; they are the confirmation that the sector is not an artefact of the resonance.
 
@@ -329,7 +329,7 @@ with $A_f$ the column of the table. Computed with $\sin^2\theta_{\mathrm{eff}}=0
 | Quantity | Computed | Measured | Pull |
 |---|---|---|---|
 | $A_{FB}^{0,e}$ | $0.0163$ | $0.0145\pm0.0025$ | $+0.7\sigma$ |
-| $A_{FB}^{0,\imath}$ | $0.0163$ | $0.0169\pm0.0013$ | $-0.5\sigma$ |
+| $A_{FB,0\imath}$ | $0.0163$ | $0.0169\pm0.0013$ | $-0.5\sigma$ |
 | $A_{FB}^{0,\tau}$ | $0.0163$ | $0.0188\pm0.0017$ | $-1.5\sigma$ |
 | $A_{FB}^{0,b}$ | $0.1034$ | $0.0992\pm0.0016$ | $+2.6\sigma$ |
 | $A_{FB}^{0,c}$ | $0.0738$ | $0.0707\pm0.0035$ | $+0.9\sigma$ |
@@ -347,7 +347,7 @@ R_b=\frac{\Gamma_{b\bar b}}{\Gamma_{\mathrm{had}}}=0.2197 ,
 R_c=\frac{\Gamma_{c\bar c}}{\Gamma_{\mathrm{had}}}=0.1704 ,
 $$
 
-against the measured $20.767$, $0.21629$ and $0.1721$. The $R_b$ value is the most informative, because the $b$ coupling is the one the top quark touches: the correction $\delta g_L^b\propto m_t^2$ is the largest vertex correction in the sector, and $R_b$ is the observable built to isolate it. The hadronic total in the denominator dilutes it, so the ratio's dependence on $m_t$ is only logarithmic; the top mass was pinned before 1995 by the oblique parameters and by $B^0$–$\bar B^0$ mixing, not here. What $R_b$ tests is the $b$ vertex itself, which is why a fourth generation or a non-standard $Zb\bar b$ coupling would show up in this line first.
+against the measured $20.767$, $0.21629$ and $0.1721$. The $R_b$ value is the most informative, because the $b$ coupling is the one the top quark touches: the correction $\delta g_{L,b}\propto m_t^2$ is the largest vertex correction in the sector, and $R_b$ is the observable built to isolate it. The hadronic total in the denominator dilutes it, so the ratio's dependence on $m_t$ is only logarithmic; the top mass was pinned before 1995 by the oblique parameters and by $B^0$–$\bar B^0$ mixing, not here. What $R_b$ tests is the $b$ vertex itself, which is why a fourth generation or a non-standard $Zb\bar b$ coupling would show up in this line first.
 
 The couplings the pole determines. From the widths and asymmetries the two couplings $g_{Vf}$ and $g_{Af}$ of each fermion family are extracted, and they agree with the table. The extraction is the operational meaning of the table: the $Z$ couplings are not theoretical constructs but measured quantities with errors in the fourth digit.
 
@@ -399,7 +399,7 @@ The neutral sector has two connections and one angle. Writing the physical field
 
 The chiral decomposition gives $g_L=T_3-Q\sin^2\theta_W$, $g_R=-Q\sin^2\theta_W$, $g_V=T_3-2Q\sin^2\theta_W$ and $g_A=T_3$. The axial coupling is the isospin exactly, because the mixing term cancels between chiralities, and that is why the neutrino's couplings are both $\tfrac12$ whatever the angle. At $\sin^2\theta_W=0.23122$ the electron's vector coupling is $-0.0376$, seven and a half per cent of its axial coupling, a near-cancellation that makes the leptonic asymmetries small; the up quark's is $+0.1917$ and the down quark's $-0.3459$.
 
-Below the $Z$ mass the current is a contact interaction of strength $4G_F/\sqrt2$ in the normalisation of the table's currents, which is $G_F/\sqrt2$ for a neutrino–electron amplitude once the $\tfrac12$ of the neutrino's couplings is included, and the classic measurements are neutrino–electron scattering and the Paschos–Wolfenstein ratio of differences, $R^-=\tfrac12-\sin^2\theta_W$, in which the parton distributions cancel. The neutral current was observed at Gargamelle in 1973, and the analyses that followed turned the angle from a free parameter into a measured one.
+Below the $Z$ mass the current is a contact interaction of strength $4G_F/\sqrt2$ in the normalisation of the table's currents, which is $G_F/\sqrt2$ for a neutrino–electron amplitude once the $\tfrac12$ of the neutrino's couplings is included, and the classic measurements are neutrino–electron scattering and the Paschos–Wolfenstein ratio of differences, $R_{-}=\tfrac12-\sin^2\theta_W$, in which the parton distributions cancel. The neutral current was observed at Gargamelle in 1973, and the analyses that followed turned the angle from a free parameter into a measured one.
 
 Three angles carry the name. The on-shell $1-M_W^2/M_Z^2=0.22305$, the $\overline{\mathrm{MS}}$ value $0.23122$ and the effective leptonic value from the asymmetries $0.23148$ differ by the radiative corrections themselves: $\kappa_{\mathrm{OS}}=0.9647$, a $3.5$ per cent deficit that is the residue of two larger effects — the running of $\alpha$ from $137.036$ to $127.95$ would give nine per cent, and the scheme corrections give back four and a half — and $\kappa_{\mathrm{eff}}=1.0011$, one part in a thousand, from top-dominated photon–$Z$ mixing and the vertex corrections. The first difference is thirty times the second, and quoting one angle against a measurement of another is the commonest error in the sector.
 
@@ -425,7 +425,7 @@ The framework has no route to the angle, and the companion article says so. The 
 | $A_{FB}^{0,f}$ | $\tfrac34A_eA_f$, the pole forward-backward asymmetry |
 | $A_{LR}$ | $A_e$, the left-right asymmetry |
 | $R_\ell$, $R_b$, $R_c$ | Ratios of $Z$ partial widths |
-| $R^-$ | $\tfrac12-\sin^2\theta_W$, the Paschos–Wolfenstein ratio of differences |
+| $R_{-}$ | $\tfrac12-\sin^2\theta_W$, the Paschos–Wolfenstein ratio of differences |
 | $\kappa_{\mathrm{OS}}$, $\kappa_{\mathrm{eff}}$ | $0.9647$ and $1.0011$, the ratios to the $\overline{\mathrm{MS}}$ angle |
 | $\delta r$ | $0.0355$, the correction relating $\alpha(0)$, $G_F$, $M_W$ and the angle |
 | $\delta\alpha$ | $1-\alpha(0)/\alpha(M_Z)=0.0663$, the running; $0.0315$ leptonic, $0.0277$ hadronic |

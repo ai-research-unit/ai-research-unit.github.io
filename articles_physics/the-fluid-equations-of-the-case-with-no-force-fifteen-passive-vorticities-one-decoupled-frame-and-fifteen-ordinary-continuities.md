@@ -62,7 +62,7 @@
 **The one term that dies, and it dies everywhere at once.** Wherever the parent writes a failure of an ordinary statement, the failure has the same shape:
 
 $$
--g_{4}\,f_{abc}\,A_{b}^{\ \imath}\,X_{c,\imath\jmath},
+-g_{4}\,f_{abc}\sum_{\imath}\varepsilon_{\imath}\,A_{b,\imath}\,X_{c,\imath\jmath},
 \qquad X\in\{F,\,j\},
 $$
 

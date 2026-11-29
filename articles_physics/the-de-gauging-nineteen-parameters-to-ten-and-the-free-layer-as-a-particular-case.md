@@ -104,7 +104,7 @@ $$
 -\tfrac14\sum_{a}\varepsilon_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}F_{a,\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
 +\sum_f\bar\psi_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f\bigr)\psi_f
-+\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
++\tfrac12M_W^2W_{+}_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
 $$
 
 **Four kinds of term and no vertex.** The first is the four curvatures of rows $1$–$4$, each now a free Maxwell term because the $AAA$ and $AAAA$ pieces inside them carried $g_s$ or $g$ and are gone. The second is rows $5$ and $6$. The third is rows $13$–$24$ with the covariant derivative replaced by the plain one, together with the nine mass rows $30$–$38$, which carry no derivative and pass through unchanged. The fourth is rows $48$ and $49$ at their held masses.
@@ -112,18 +112,18 @@ $$
 **The equations are four in kind, and the gauge sector splits into two classes rather than one.**
 
 $$
-\partial_\mu F^{a\mu\nu}=0\ \ (a=1,\dots,9),
+\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=0\ \ (a=1,\dots,9),
 \qquad
-\partial_\mu W_{\mu\nu}+M_W^2W_\nu=0\ \ (W^\pm,\,Z),
+\partial_\mu W_{\mu\nu}+M_W^2W_\nu=0\ \ (W_{\pm},\,Z),
 \qquad
 (\Box+m_h^2)h=0,
 \qquad
 (i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f)\psi_f=0 .
 $$
 
-**The nine massless generators are the eight gluons and the photon; the three massive ones are $W^\pm$ and $Z$.** Writing a single $\partial_\mu F^{a\mu\nu}=0$ over all twelve would hide that split, and the split is the whole content of rows $48$ and $49$: what the Proca mass does to a free equation is the one thing in this sector that the massless formula does not say.
+**The nine massless generators are the eight gluons and the photon; the three massive ones are $W_{\pm}$ and $Z$.** Writing a single $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=0$ over all twelve would hide that split, and the split is the whole content of rows $48$ and $49$: what the Proca mass does to a free equation is the one thing in this sector that the massless formula does not say.
 
-**What the display still carries is not the category, and the difference is a field count.** The layer has twelve vector fields — eight gluons, $W^\pm$, $Z$, and the photon — twelve Dirac fields, nine of them massive, and one real scalar. The category has one massless vector, one Proca field, one Dirac field, one scalar. So
+**What the display still carries is not the category, and the difference is a field count.** The layer has twelve vector fields — eight gluons, $W_{\pm}$, $Z$, and the photon — twelve Dirac fields, nine of them massive, and one real scalar. The category has one massless vector, one Proca field, one Dirac field, one scalar. So
 
 $$
 \mathcal L_{\mathrm{free}}\;\supsetneq\;\mathcal L_{\text{Force-Free}},

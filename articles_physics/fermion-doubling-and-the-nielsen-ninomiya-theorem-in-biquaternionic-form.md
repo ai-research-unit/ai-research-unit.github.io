@@ -49,13 +49,13 @@ $$
 The lattice gradient is the same gradient with these differences in place of the four derivatives,
 
 $$
-\tilde\nabla_\Phi^{L}=\sum_{\imath}e_{\imath} D_{\imath} ,
+\tilde\nabla_{\Phi,L}=\sum_{\imath}e_{\imath} D_{\imath} ,
 $$
 
 and the naive action is the scalar part of the field contracted with it,
 
 $$
-S_F^L[\tilde{Ξ}] = a^4\sum_n \mathrm{Sc}\bigl[\tilde{Ξ}_{n}^*\,\tilde\nabla_\Phi^{L}\tilde{Ξ}_{n}\bigr],
+S_{F,L}[\tilde{Ξ}] = a^4\sum_n \mathrm{Sc}\bigl[\tilde{Ξ}_{n}^*\,\tilde\nabla_{\Phi,L}\tilde{Ξ}_{n}\bigr],
 $$
 
 the action whose equation of motion is the massless limit of the pair. The mass is not a term of this one-field action: it is the second line of the pair, and its lattice form is the pair's. Each $D_{\imath}$ is anti-Hermitian up to the boundary term of summation by parts, exactly as $\partial/\partial R_{\imath}$ is, so the kinetic kernel meets the hermiticity hypothesis of §*The Nielsen–Ninomiya Theorem* in the same form as the standard discretization. The action reduces to $\int d^4r\,\mathrm{Sc}\bigl[\tilde{Ξ}^*\,\tilde\nabla_\Phi\tilde{Ξ}\bigr]$ as $a\to0$. It therefore looks like a theory of a single fermion. It is not.
@@ -69,7 +69,7 @@ the action whose equation of motion is the massless limit of the pair. The mass 
 $$
 \tilde\Upsilon_{\Phi}(p)=a^{-1}\sum_{\imath}\sin(p_{\imath} a)\,e_{\imath} ,
 \qquad
-\tilde\nabla_\Phi^{L}\ \longrightarrow\ 2\pi i\tilde\Upsilon_{\Phi}(p),
+\tilde\nabla_{\Phi,L}\ \longrightarrow\ 2\pi i\tilde\Upsilon_{\Phi}(p),
 $$
 
 displayed again in §*Discretizing the biquaternion gradient*. Left multiplication by a nonzero element of $\mathbb{B}$ is invertible over $\mathbb{C}$ unless the element is a **zero divisor**, and the test is the quaternion norm,
@@ -235,11 +235,11 @@ The biquaternion framework does not evade the obstruction. The doubling argument
 | $a$, $n$, $\vec u_{\imath}$ | Lattice spacing, site index, unit lattice vector in the direction $\mu$ |
 | $\tilde{Ξ}$ | The field, an element of $\mathbb{B}$; $\tilde{Ξ}$ its four-component coordinate column |
 | $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$, $\Box_\Phi$ | The biquaternionic gradient, its quaternion conjugate and the d'Alembertian, of *Operator and Calculus Conventions* |
-| $\tilde\nabla_\Phi^{L}$, $D_{\imath}$ | The lattice gradient $\sum_{\imath} e_{\imath} D_{\imath}$ and the symmetric difference replacing $\partial/\partial R_{\imath}$ |
-| $\tilde\Upsilon_{\Phi}(p)$ | The element symbol of the lattice gradient, $a^{-1}\sum_{\imath}\sin(p_{\imath} a)e_{\imath}$; the symbol of $\tilde\nabla_\Phi^{L}$ is $2\pi i\tilde\Upsilon_{\Phi}(p)$ |
+| $\tilde\nabla_{\Phi,L}$, $D_{\imath}$ | The lattice gradient $\sum_{\imath} e_{\imath} D_{\imath}$ and the symmetric difference replacing $\partial/\partial R_{\imath}$ |
+| $\tilde\Upsilon_{\Phi}(p)$ | The element symbol of the lattice gradient, $a^{-1}\sum_{\imath}\sin(p_{\imath} a)e_{\imath}$; the symbol of $\tilde\nabla_{\Phi,L}$ is $2\pi i\tilde\Upsilon_{\Phi}(p)$ |
 | $\xi$ | The chirality, $\xi\tilde Q=-i\tilde Q\vec e_z$, of spectrum $+1,+1,-1,-1$ |
 | $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The two values of the chirality subscript; these letters label chirality, not the multiplications $L_b$ and $R_b$ |
-| $S_F^L$ | Naive lattice fermion action |
+| $S_{F,L}$ | Naive lattice fermion action |
 | $\mathcal S(p)$ | Naive lattice propagator in the chiral-block form; its scalar denominator is the single-column propagator's |
 | $\pi_A$ | The sixteen sign patterns with entries $0$ or $\pi$ |
 | $D$ | Lattice Dirac operator of the Ginsparg–Wilson relation |

@@ -93,12 +93,12 @@ $$
 
 **If twistor space replaces spacetime as the arena, the result is not a reformulation of general relativity; it is a different theory.** That sentence is the reason this material sits in a section of its own. **A theory is its arena plus its fields plus its dynamics**, and a programme that changes the first changes the theory.
 
-**The object.** Twistor space is $T\cong\mathbb{C}^{4}$ with coordinates $Z_{\alpha}=(\omega^{A},\pi_{A'})$ — **two Weyl spinors of opposite chirality**, so $T=S\oplus\bar S$. **Projective twistor space is $\mathbb{PT}=\mathbb{CP}^{3}$**, the space of complex lines, and it carries a Hermitian form of inertia $(2,2)$ whose isometry group $\mathrm{SU}(2,2)$ is a **quadruple cover of the conformal group** $C(1,3)$ of compactified Minkowski space.
+**The object.** Twistor space is $T\cong\mathbb{C}^{4}$ with coordinates $Z_{\alpha}=(\omega_{A},\pi_{A'})$ — **two Weyl spinors of opposite chirality**, so $T=S\oplus\bar S$. **Projective twistor space is $\mathbb{PT}=\mathbb{CP}^{3}$**, the space of complex lines, and it carries a Hermitian form of inertia $(2,2)$ whose isometry group $\mathrm{SU}(2,2)$ is a **quadruple cover of the conformal group** $C(1,3)$ of compactified Minkowski space.
 
 **The correspondence, in one display.** A point of complexified Minkowski space is a $2\times2$ matrix $x_{A\bar A}$, and it defines a line in $\mathbb{PT}$ by the **incidence relation**
 
 $$
-\omega^{A}=i\,x^{A}{}_{\bar A}\,\pi^{\bar A}.
+\omega_{A}=i\,x_{A\bar A}\,\pi_{\bar A}.
 $$
 
 **Two points are null-separated exactly when their lines meet**, which happens exactly when $\det(x-y)=0$ — the Minkowski interval as the determinant of a $2\times2$ matrix. **Spacetime points become lines, and the light cone becomes incidence**: this is the Klein correspondence, and it is the geometric heart of the programme.
@@ -178,9 +178,9 @@ $$
 | $\lambda$ | the local scale factor of route one, $g=\lambda^{2}\eta$ |
 | $\tilde E_{\Phi,\mu}$ | the frame field of route two, $g_{\mu\nu}=\langle \tilde E_{\Phi,\mu},\tilde E_{\Phi,\nu}\rangle_{\natural}$ |
 | $T\cong\mathbb{C}^{4}$ | twistor space, $S\oplus\bar S$ |
-| $Z_{\alpha}=(\omega^{A},\pi_{A'})$ | a twistor, two Weyl spinors of opposite chirality |
+| $Z_{\alpha}=(\omega_{A},\pi_{A'})$ | a twistor, two Weyl spinors of opposite chirality |
 | $\mathbb{PT}=\mathbb{CP}^{3}$ | projective twistor space |
-| $\omega^{A}=i x^{A}{}_{\bar A}\pi^{\bar A}$ | the incidence relation |
+| $\omega_{A}=i x_{A\bar A}\pi_{\bar A}$ | the incidence relation |
 | $\mathrm{sym}^{4}S$ | the carrier of the Weyl spinor, complex dimension $5$ |
 | $\mathcal Z(\kappa)$ | the charge's complex world line in the algebrodynamical programme |
 | $\{\zeta,\tau\}$ | the congruence twistor field, $(Z-\mathcal Z)\zeta=0$, $\tau=Z\zeta$ |

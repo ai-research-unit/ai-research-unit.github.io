@@ -368,7 +368,7 @@ A **pure** state that is **not** a product state is called **entangled**. For mi
 The canonical examples of entangled states are the **Bell states** of two qubits:
 
 $$
-|Ξ^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|00\rangle \pm |11\rangle\right), \qquad |\tilde{Ξ}^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|01\rangle \pm |10\rangle\right).
+|Ξ_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|00\rangle \pm |11\rangle\right), \qquad |\tilde{Ξ}_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|01\rangle \pm |10\rangle\right).
 $$
 
 These are maximally entangled states. They violate Bell inequalities, and they cannot be written as a convex combination of product states.
@@ -463,7 +463,7 @@ The standard formalism has several open issues: the measurement problem, the axi
 | $K_i$, $Ξ$ | Kraus operators and the channel $Ξ(\rho) = \sum_i K_i \rho K_i^\dagger$ |
 | $\mathcal{H}_A \otimes \mathcal{H}_B$ | Tensor-product space of a bipartite system |
 | $\rho_A = \mathrm{Tr}_B(\rho)$ | Reduced state of subsystem $A$ |
-| $\lvertΞ^{\pm}\rangle$, $\lvert\tilde{Ξ}^{\pm}\rangle$ | Bell states of two qubits |
+| $\lvertΞ_{\pm}\rangle$, $\lvert\tilde{Ξ}_{\pm}\rangle$ | Bell states of two qubits |
 
 ## Further Reading
 

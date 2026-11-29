@@ -90,7 +90,7 @@ Here $\mathfrak{k}$ is the span of the $J$ and $\mathfrak{p}$ the span of the $K
 Write $[T_a,T_b]=f_{abc}T_c$ with $T_a$ running over $J_x,J_y,J_z,K_x,K_y,K_z$. The nonzero constants are
 
 $$
-f_{ij}{}^{k}=\epsilon_{\imath\jmath\ell},\qquad f_{i,j+3}{}^{k+3}=\epsilon_{\imath\jmath\ell},\qquad f_{i+3,j+3}{}^{k}=-\epsilon_{\imath\jmath\ell},
+f_{ijk}=\epsilon_{\imath\jmath\ell},\qquad f_{i,j+3,k+3}=\epsilon_{\imath\jmath\ell},\qquad f_{i+3,j+3,k}=-\epsilon_{\imath\jmath\ell},
 $$
 
 with $\epsilon_{\imath\jmath\ell}$ the Levi-Civita symbol and all indices cyclic in $x,y,z$. Two properties follow at once and are used in the invariant-form computation:

@@ -92,7 +92,7 @@ with $\tilde\nabla_\Phi_{ea}$ the derivative above carrying both insertions, the
 
 **Eliminating the auxiliary field.** Varying $H_{\imath}$ gives
 $$
-\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\tilde\nabla_{\Phi,\jmath}^{ea} G_{\imath}=-\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\tilde\nabla_{\Phi,\jmath}^{ea} H_{\imath} ,
+\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\tilde\nabla_{\Phi,ea,\jmath} G_{\imath}=-\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\tilde\nabla_{\Phi,ea,\jmath} H_{\imath} ,
 $$
 and substituting this back leaves the **Dirac Lagrangian** in the vector representation,
 $$
@@ -108,7 +108,7 @@ $$
 $$
 and substituting it back leaves a **second-order Lagrangian** for $H_{\imath}$ (sums over repeated indices, one $\epsilon$ per index),
 $$
-\mathcal{L}_H=\tfrac{1}{2(m-a)}\sum_{\imath,\jmath,k,\rho,\delta}\epsilon_{\imath}\epsilon_{\jmath}\epsilon_{\imath}\epsilon_\rho\epsilon_\delta\bigl(\check c_{\jmath\imath k}\tilde\nabla_{\Phi,\imath,ea} H_{\imath}\bigr)\bigl(\check c_{\jmath\rho\delta}\tilde\nabla_{\Phi,\rho}^{ea} H_\delta\bigr)+\tfrac12\sum_{\imath,\jmath,k}\epsilon_{\imath}\epsilon_{\jmath}\epsilon_{\imath} H^*_{\jmath}\,i\check c_{\jmath\imath k}\tilde\nabla_{\Phi,\imath,ea} H_{\imath}+\text{c.c.}+\partial Z_{0\imath}/\partial x_{\imath} ,
+\mathcal{L}_H=\tfrac{1}{2(m-a)}\sum_{\imath,\jmath,k,\rho,\delta}\epsilon_{\imath}\epsilon_{\jmath}\epsilon_{\imath}\epsilon_\rho\epsilon_\delta\bigl(\check c_{\jmath\imath k}\tilde\nabla_{\Phi,\imath,ea} H_{\imath}\bigr)\bigl(\check c_{\jmath\rho\delta}\tilde\nabla_{\Phi,ea,\rho} H_\delta\bigr)+\tfrac12\sum_{\imath,\jmath,k}\epsilon_{\imath}\epsilon_{\jmath}\epsilon_{\imath} H^*_{\jmath}\,i\check c_{\jmath\imath k}\tilde\nabla_{\Phi,\imath,ea} H_{\imath}+\text{c.c.}+\partial Z_{0\imath}/\partial x_{\imath} ,
 $$
 The first term is quadratic in the derivative and is the kinetic term; the second carries one derivative and no mass, and it is the **cubic (order-three) form** of the companion article. At $a=e=0$, and after the rescaling $H_{\imath}\mapsto bH_{\imath}$ that restores canonical normalisation, it reads
 $$
@@ -334,7 +334,7 @@ The parent actions and the eliminations are the source's; the algebraic identiti
 | $H_{\imath}$ | Dual (potential) field of the four-dimensional parent action, complex four-vector |
 | $B_{\imath}$ | Complex potential of the three-dimensional version, axial fixing condition $\sum_{\imath}\varepsilon_{\imath} B_{\imath} j_{\imath}=0$ |
 | $\xi$ | Complex scalar, $\xi=\sum_{\imath}\varepsilon_{\imath} G_{\imath} j_{\imath}$; $G_{\imath}=G_{\mathrm{tr},\imath}-j_{\imath}\xi$ with $G_{\mathrm{tr},\imath}=\sum_{\jmath}\varepsilon_{\jmath} p_{+,\imath\jmath}G_{\jmath}$ |
-| $p^\pm_{\imath\jmath}$ | Projectors; $p_{+,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}+j_{\imath} j_{\jmath}$, $p_{-,\imath\jmath}=-j_{\imath} j_{\jmath}$, $p_{+,\imath\jmath}+p_{-,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}$, with no sum on $\mu$ |
+| $p_{\pm,\imath\jmath}$ | Projectors; $p_{+,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}+j_{\imath} j_{\jmath}$, $p_{-,\imath\jmath}=-j_{\imath} j_{\jmath}$, $p_{+,\imath\jmath}+p_{-,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}$, with no sum on $\mu$ |
 | $A_{\imath}$ | Electromagnetic four-potential; it enters only the covariant derivative |
 | $B_{\imath}, N_{\imath}$ | Real and imaginary four-vectors of the field, $G=B+iN$ |
 | $u_{\imath}$, $j_{\imath}$ | Timelike and spacelike neutral vectors, units of $c$ and $\check c$ |

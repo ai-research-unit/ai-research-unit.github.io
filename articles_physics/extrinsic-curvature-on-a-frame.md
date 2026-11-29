@@ -39,7 +39,7 @@ Both are frame objects in the sense that matters here: they are built from the G
 Define
 
 $$
-K_{\imath\jmath}=\Theta_{\imath}{}^{k}\nabla_{k}n_{\jmath},
+K_{\imath\jmath}=\sum_{k}\varepsilon_{k}\Theta_{\imath k}\nabla_{k}n_{\jmath},
 $$
 
 the tangential derivative of the normal leg, with $\nabla$ the derivative the frame articles use. Two properties follow at once and neither has to be assumed.
@@ -61,13 +61,13 @@ The extrinsic curvature is never used alone. It appears as one half of a decompo
 **Gauss.** The intrinsic curvature of the boundary, computed from the induced Gram matrix $h$ and its own derivative, is the ambient curvature projected on the boundary plus a quadratic term in $K$:
 
 $$
-R^{(\Theta)}{}_{\imath\jmath k l}=\Theta_{\imath}{}^{a}\Theta_{\jmath}{}^{b}\Theta_{k}{}^{c}\Theta_{l}{}^{d}R_{abcd}+\epsilon\left(K_{\imath k}K_{\jmath l}-K_{\imath l}K_{\jmath k}\right).
+R^{(\Theta)}_{\imath\jmath k l}=\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}\Theta_{\imath a}\Theta_{\jmath b}\Theta_{k c}\Theta_{l d}R_{abcd}+\epsilon\left(K_{\imath k}K_{\jmath l}-K_{\imath l}K_{\jmath k}\right).
 $$
 
 **Codazzi.** The normal derivative of $K$ is not free; it is fixed by the ambient curvature's mixed components:
 
 $$
-D_{\imath}K_{\jmath k}-D_{\jmath}K_{\imath k}=\Theta_{\imath}{}^{a}\Theta_{\jmath}{}^{b}\Theta_{k}{}^{c}n^{d}R_{abcd}.
+D_{\imath}K_{\jmath k}-D_{\jmath}K_{\imath k}=\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}\Theta_{\imath a}\Theta_{\jmath b}\Theta_{k c}n_{d}R_{abcd}.
 $$
 
 **What the two together deliver, and it is the reason this article has two halves.** Gauss says the boundary's intrinsic scalar curvature is determined by $K$ and the ambient curvature, so a boundary term built from $K$ alone is not missing an independent ingredient — it is missing the induced Gram matrix needed to compute $R^{(\Theta)}$. Codazzi says the momentum carried by the boundary is fixed by the same ambient curvature, which is why the boundary term's variation produces the momentum constraint rather than an independent equation. Neither is derived here: both are transcribed identities of the tensor language, and a frame-letter derivation would need the second derivative of the frame, which is precisely what the variation article shows the corpus lacks. What is stated here is the consequence for the construction — that $K$ and $h$ are a pair, that $K$ alone is not the boundary geometry, and that the induced Gram matrix is not an optional refinement.
@@ -128,7 +128,7 @@ $$
 S_{\mathrm{GHY}}=\frac{1}{8\pi G}\int_{\partial}\sqrt{|\det h|}\,\epsilon\,K,
 $$
 
-and the determinant under the square root is that of the *induced* metric on the boundary, $h_{\imath\jmath}=\Theta_{\imath}{}^{k}\Theta_{\jmath}{}^{l}g_{kl}$, three-dimensional for a four-dimensional region. It is not $\det G$, which is four-dimensional.
+and the determinant under the square root is that of the *induced* metric on the boundary, $h_{\imath\jmath}=\sum_{k,l}\varepsilon_{k}\varepsilon_{l}\Theta_{\imath k}\Theta_{\jmath l}g_{kl}$, three-dimensional for a four-dimensional region. It is not $\det G$, which is four-dimensional.
 
 **So two determinants are in play, and the corpus has one.** Every volume element in the frame articles is $\sqrt{|\det G|}$. The boundary term needs $\sqrt{|\det h|}$, and $h$ is the Gram matrix of the three tangential legs alone. That object is constructible from the frame — it is the $3\times3$ block of $g$ in the tangential directions — but it has not been defined in this corpus, and the relation between the two determinants,
 

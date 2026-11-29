@@ -18,7 +18,7 @@ $$
 
 **The metric and the indices.** The standard reference writes these pieces with $g_{\mu\nu}=(1,-1,-1,-1)$ and one index raised. The corpus writes the same pieces with every index low and the weight written out, $\sum_{\mu}\varepsilon_{\mu}X_{\mu}Y_{\mu}$ with $\varepsilon=(1,-1,-1,-1)$; the dictionary is that one line, and it is stated in [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html).
 
-**The covariant derivative on the charged field.** On $W^+_\mu$,
+**The covariant derivative on the charged field.** On $W_{+}_\mu$,
 
 $$
 D_{\mu}W_{+,\nu}=\bigl(\partial_{\mu}+ieA_{\mu}+ig\cos\theta_{W}\,Z_{\mu}\bigr)W_{+,\nu} ,
@@ -60,7 +60,7 @@ W_{+,\mu\nu}=\partial_{\mu}W_{+,\nu}-\partial_{\nu}W_{+,\mu}+i g\bigl(W_{3,\mu}W
 W_{3,\mu\nu}=\partial_{\mu}W_{3,\nu}-\partial_{\nu}W_{3,\mu}+i g\bigl(W_{-,\mu}W_{+,\nu}-W_{+,\mu}W_{-,\nu}\bigr).
 $$
 
-**The second of these two lines is the one that is usually left out.** It carries the $W^+W^-$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_\mu W^+_\nu-D_\nu W^+_\mu|^2$ with an $A$–$Z$ background will miss the $W^+W^-W^+W^-$ structure entirely, because the structure comes from the neutral curvature and not from the charged one. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) enumerates all six.
+**The second of these two lines is the one that is usually left out.** It carries the $W_{+}W_{-}$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_\mu W_{+}_\nu-D_\nu W_{+}_\mu|^2$ with an $A$–$Z$ background will miss the $W_{+}W_{-}W_{+}W_{-}$ structure entirely, because the structure comes from the neutral curvature and not from the charged one. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) enumerates all six.
 
 **Why the $Z$ curvature has no commutator of its own and still produces self-interactions.** The neutral field's non-abelian self-coupling is carried by the covariant derivative of the charged field and by the commutator in $W_{3,\mu\nu}$. A commutator written directly in $Z_{\mu\nu}$ would require $Z$ to rotate into something, and in the mass basis the residual group is $U(1)_{\mathrm{em}}$, under which $Z$ is neutral and inert. The self-interactions are still there; they have moved into the charged sector.
 
@@ -94,7 +94,7 @@ $$
 
 The four kinetic pieces are the squared curvatures of the four gauge fields, with coefficients $-\tfrac14$ for the three real fields and $-\tfrac12$ for the complex pair. The gluon and the charged field have non-abelian curvatures; the photon and the $Z$ have linear ones, because the rotation to the mass basis is constant and the residual group is abelian.
 
-The charged curvature carries the $A$ and $Z$ couplings through a covariant derivative, and the neutral curvature carries a $W^+W^-$ bilinear. The second fact is the one a shortened treatment drops, and dropping it loses the four-$W$ vertex.
+The charged curvature carries the $A$ and $Z$ couplings through a covariant derivative, and the neutral curvature carries a $W_{+}W_{-}$ bilinear. The second fact is the one a shortened treatment drops, and dropping it loses the four-$W$ vertex.
 
 No cross term exists between the four pieces, for reasons of colour and charge. The absence of a $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}F_{\mu\nu}$ piece is the orthogonality of the rotation and not a separate assumption.
 
@@ -108,7 +108,7 @@ The four pieces are the first four rows of the forty-seven and the beginning of 
 | $F_{\mu\nu}$ | Photon curvature of $U(1)_{\mathrm{em}}$ |
 | $Z_{\mu\nu}$ | $Z$ curvature, linear in the mass basis |
 | $W_{\pm,\mu\nu}$ | Charged curvature, with the $A$ and $Z$ couplings |
-| $W_{3,\mu\nu}$ | Neutral $SU(2)$ curvature, carrying the $W^+W^-$ bilinear |
+| $W_{3,\mu\nu}$ | Neutral $SU(2)$ curvature, carrying the $W_{+}W_{-}$ bilinear |
 | $f_{abc}$, $\varepsilon_{abc}$ | Structure constants of the two non-abelian factors |
 | $\theta_W$ | The rotation angle between $(W_{3},B)$ and $(Z,A)$ |
 

@@ -216,7 +216,7 @@ $$
 so the state is reconstructed from three real numbers obtained by measuring the three Pauli observables. Equivalently, since
 
 $$
-p_{\imath}^{\pm} = \frac{\langle\tilde{Ϛ}_{\Psi},\tilde\Pi_{\mathrm{id},1,2}(\vec u_{\imath})\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}} = 2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},1,2}(\vec u_{\imath})^{*}\bigr) = \tfrac12\bigl(1 \pm r_{\imath}\bigr),
+p_{\imath,\pm} = \frac{\langle\tilde{Ϛ}_{\Psi},\tilde\Pi_{\mathrm{id},1,2}(\vec u_{\imath})\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}} = 2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},1,2}(\vec u_{\imath})^{*}\bigr) = \tfrac12\bigl(1 \pm r_{\imath}\bigr),
 $$
 
 the three pairs of outcome probabilities determine $\vec s_{\Psi}$ and hence the state; the scalar part $\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},1,2}(\vec u_{\imath}))$ is real and non-negative, the star being inert on $\mathbb{B}_{\Psi}$, and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$. This is the elementary tomographic completeness of the three coordinate measurements, and it is the module-level content of the mutually unbiased bases of a qubit. The module carries no further state parameters: it has complex dimension two, its rays are parametrized by two real angles, and its states by three real numbers.

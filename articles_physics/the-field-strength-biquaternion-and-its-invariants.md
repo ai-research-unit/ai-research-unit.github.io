@@ -219,7 +219,7 @@ Write the general polar decomposition of the field as
 $$
 \tilde F=\tilde F_H\tilde F_0,\qquad
 \tilde F_H=\sqrt{\tilde F\tilde F^{*}}\ge0,\qquad
-\tilde F_0=\tilde F_H^{+}\tilde F ,
+\tilde F_0=\tilde F_H_{+}\tilde F ,
 $$
 
 where ${}^{+}$ is the Moore–Penrose inverse, which is $\tilde F_H^{-1}$ where $\tilde F$ is invertible. The amplitude is Hermitian positive semidefinite and the phase is a partial isometry. Off the null cone the amplitude is positive definite and the phase is $*$-unitary, and the pair is the Cartan pairing; on the cone the same formulas give the generalized pair.

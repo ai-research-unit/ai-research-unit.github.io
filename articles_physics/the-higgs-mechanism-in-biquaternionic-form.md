@@ -196,7 +196,7 @@ A note on the Higgs mass. The radial mode's mass $m_h^2 = 2\beta v^2$ is a secon
 
 ## What the Framework Does Not Supply: The Non-Abelian and Electroweak Case
 
-The mechanism above is the abelian one. The physically realized Higgs mechanism of the Standard Model is non-abelian: it breaks $SU(2)_L\times \mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$, giving mass to the $W^\pm$ and $Z$ and leaving the photon massless. This section states, without smoothing it over, why the biquaternion framework as developed in the read list does not yet supply that structure. It is a gap, and leaving it labelled is the honest position.
+The mechanism above is the abelian one. The physically realized Higgs mechanism of the Standard Model is non-abelian: it breaks $SU(2)_L\times \mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$, giving mass to the $W_{\pm}$ and $Z$ and leaving the photon massless. This section states, without smoothing it over, why the biquaternion framework as developed in the read list does not yet supply that structure. It is a gap, and leaving it labelled is the honest position.
 
 The framework has a non-abelian algebra but not a settled non-abelian connection. *Non-Abelian Connections in Biquaternionic Form* shows that the vector part of the material sector, $\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, is $\mathrm{SU}(2)$ under the commutator, and that the material sector decomposes as $\mathbb{B}_{\Phi} = \mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$ — an abelian factor and a compact simple factor. But the reality condition on the *connection* is obstructed in the time direction by the $i r'_t$ derivative, and the representation carried by the matter field is not fixed. Until those are settled, a non-abelian covariant derivative on the scalar is not available to evaluate.
 
@@ -235,7 +235,7 @@ The striking sentence is the one about the electroweak sector: it is claimed to 
 
 The mechanism's character: parity violation, not a scalar. The source states its algebraic basis in one sentence, and it is worth keeping: "The generalization (9) is obtained by the substitution $Am\to AE$ in the Lagrangian leading to (1). Therefore, mass-generation is linked to a maximally parity violating field." The Einstein–Mayer–Lanczos Lagrangian is printed as their eq. (8), with an overall scalar-part bracket and the same $(\ldots)^{+}$ completion the corpus records for the Proca current and the energy–momentum tensor:
 
-$$L = \mathrm{S}\left[A^{+}\vec\nabla_\Phi A + B^{+}\vec\nabla_\Phi B - (A^{+}BE^{+} + B^{+}AE)\right] + (\ldots)^{+},$$
+$$L = \mathrm{S}\left[A^{+}\vec\nabla_\Phi A + B_{+}\vec\nabla_\Phi B - (A^{+}BE^{+} + B_{+}AE)\right] + (\ldots)^{+},$$
 
 giving the field equations $\vec\nabla_\Phi A = BE^{+}$ and $\vec\nabla_\Phi B = AE$, which collapse to Lanczos's $\vec\nabla_\Phi A = mB$, $\vec\nabla_\Phi B = mA$ at $E = m$. The parity asymmetry is visible in the printed equations themselves, not only in the commentary: the dagger sits on the $E$ of the first term and not on that of the second, so the mass is bought by a parity-violating insertion into the $A$–$B$ coupling rather than by a scalar expectation value. That is what this route offers this article — a vacuum expectation value replaced by a coefficient in the Lagrangian — and it is also its price: a parity-violating coupling at the level of the Lagrangian is a different object from a scalar field, and whether the two are equivalent in observable content is exactly what the four-page source does not show.
 

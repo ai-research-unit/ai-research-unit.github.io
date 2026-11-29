@@ -304,7 +304,7 @@ what the doublet index supplies plus $B'$, counted from $M_{\mathrm{VR}}$ down.
 | symbol | what it is |
 | --- | --- |
 | $W^3_L$, $W^3_R$ | the two neutral weak redundant directions |
-| $W^{\pm}_{L}$, $W^{\pm}_{R}$ | the charged connections of the two weak factors |
+| $W_{\pm,L}$, $W_{\pm,R}$ | the charged connections of the two weak factors |
 | $B'$ | the fifteenth $\mathrm{SU}(4)$ Cartan, the corner cell of the grid |
 | $T_{c,3}$, $T_{c,8}$ | the two $\mathfrak{su}(3)$ Cartans, removed by the first breaking |
 | $T^{15}$ | the corner generator, normalised by $\operatorname{tr}(T^{15})^{2}=\tfrac12$ |

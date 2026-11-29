@@ -374,7 +374,7 @@ A name is not a charge. *Gluon* names a boson of the $\mathrm{SU}(3)$ factor, an
 
 Massless is not unbroken forever. The nine are massless in this model; **$B'$ acquires a mass downstream, and the gluons never do.**
 
-Fifteen, and not twenty-one at this scale. **The four particles $W^{\pm}$, $Z$ and $Z_R$ are not in this model**, and their masslessness here is not a claim of this article.
+Fifteen, and not twenty-one at this scale. **The four particles $W_{\pm}$, $Z$ and $Z_R$ are not in this model**, and their masslessness here is not a claim of this article.
 
 ## Summary
 

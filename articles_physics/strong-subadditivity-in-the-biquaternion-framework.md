@@ -244,9 +244,9 @@ The table is the article's quantitative content. The GHZ deficit is one full bit
 
 The equality case is completely characterized, and the characterization is worth stating because the framework's Markov examples are its instances.
 
-> **Theorem (Hayden–Jozsa–Petz–Winter).** Strong subadditivity is saturated for $\rho_{ABC}$ if and only if the Hilbert space of $B$ decomposes as $\mathcal H_B=\bigoplus_{\imath}\mathcal H_{b_k^L}\otimes\mathcal H_{b_k^R}$ in such a way that
+> **Theorem (Hayden–Jozsa–Petz–Winter).** Strong subadditivity is saturated for $\rho_{ABC}$ if and only if the Hilbert space of $B$ decomposes as $\mathcal H_B=\bigoplus_{\imath}\mathcal H_{b_{k,L}}\otimes\mathcal H_{b_{k,R}}$ in such a way that
 > $$
-> \rho_{ABC}=\bigoplus_{\imath} p_{\imath}\ \rho_{A b_k^L}\otimes\rho_{b_k^R C},
+> \rho_{ABC}=\bigoplus_{\imath} p_{\imath}\ \rho_{A b_{k,L}}\otimes\rho_{b_{k,R} C},
 > \qquad p_{\imath}\ge0,\quad \sum_{\imath} p_{\imath}=1 .
 > $$
 > The state is then a **quantum Markov chain**: $B$ is a "bridge" whose left part $b_{\imath}^L$ carries the correlation to $A$ and whose right part $b_{\imath}^R$ carries it to $C$, with no correlation between $A$ and $C$ conditional on $B$.
@@ -313,7 +313,7 @@ The tensor power is not a subalgebra of $\mathbb{B}$, whose complex dimension is
 | $I(A:C|B)$ | Conditional mutual information; the deficit |
 | $Q_{ABC}$ | Reference operator, $8\,\mathrm{Sc}\,\tilde Q_{ABC}\le1$; its element reading is $\tilde Q_{ABC}=\exp(\log\tilde Q_{\mathrm{AB}}+\log\tilde Q_{\mathrm{BC}}-\log\tilde Q_{\mathrm B})$ on the lifts $\tilde Q_{\mathrm{AB}}=\rho_{AB}\otimes I_C$, $\tilde Q_{\mathrm{BC}}=I_A\otimes\rho_{BC}$ and $\tilde Q_{\mathrm B}=I_A\otimes\rho_B\otimes I_C$ |
 | $\Lambda$ | Completely positive trace-preserving map (e.g. $\mathrm{Tr}_C$) |
-| $\rho_{ABC}=\bigoplus_{\imath} p_{\imath}\,\rho_{Ab_k^L}\otimes\rho_{b_k^R C}$ | Quantum Markov chain (equality case) |
+| $\rho_{ABC}=\bigoplus_{\imath} p_{\imath}\,\rho_{Ab_{k,L}}\otimes\rho_{b_{k,R} C}$ | Quantum Markov chain (equality case) |
 
 ## Further Reading
 

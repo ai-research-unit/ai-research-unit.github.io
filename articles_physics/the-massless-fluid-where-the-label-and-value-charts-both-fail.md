@@ -201,12 +201,12 @@ At $k=1$ and $k=2.7$ the singular values of $L_{\tilde\Upsilon_\Phi}$ are $\{2,2
 A rank drop of four is not a catastrophe, and the label chart's residue is a number. The singular values of $L_{\tilde\Upsilon_\Phi}$ are $2\lvert k\rvert$ four times and zero four times, so the least-squares inverse exists, has rank four, and its norm is
 
 $$
-\bigl\lVert L_{\tilde\Upsilon_\Phi}^{+}\bigr\rVert=\frac{1}{2\lvert k\rvert} .
+\bigl\lVert L_{\tilde\Upsilon_\Phi,+}\bigr\rVert=\frac{1}{2\lvert k\rvert} .
 $$
 
 The least-squares problem therefore has a solution for every right-hand side, unique modulo the kernel and bounded by $\lVert W\rVert/(2\lvert k\rvert)$. The nonzero singular values are $2\lvert k\rvert$ and not $\lvert k\rvert$, so the factor of two is part of the algebra and not a normalisation: the row at $k=0.5$ is the check, its singular values being $1$ and its bound $1$, twice the frequency. Checked at four frequencies:
 
-| $k$ | nonzero singular values | $\lVert L^{+}\rVert$ | $1/(2k)$ |
+| $k$ | nonzero singular values | $\lVert L_{+}\rVert$ | $1/(2k)$ |
 | --- | --- | --- | --- |
 | $0.5$ | $1,1,1,1$ | $1.000000$ | $1.000000$ |
 | $1$ | $2,2,2,2$ | $0.500000$ | $0.500000$ |
@@ -435,7 +435,7 @@ Claim. The scalar symbol $\mathcal N(\tilde\Upsilon_\Phi)=\nu_t'{}^{2}-\lvert\ve
 | the mirror mismatch | $\tilde\Upsilon_\Phi\tilde\Pi_{\mathrm{id},-}$ against $2ik\tilde\Pi_{\mathrm{id},-}$ | $0$ |
 | the idempotent | $\tilde\Pi_{\mathrm{id}}^{2}-\tilde\Pi_{\mathrm{id}}$ | $0$ |
 | the containment | $\max\lvert N(\tilde\Pi_{\mathrm{id}}\tilde B)\rvert$ over $2000$ random $\tilde B$ | $9.2\times10^{-16}$ |
-| the least-squares inverse | $\lVert L^{+}\rVert$ against $1/(2k)$ at four frequencies | $0$ |
+| the least-squares inverse | $\lVert L_{+}\rVert$ against $1/(2k)$ at four frequencies | $0$ |
 | the KG symbol | $\mathcal N$ on the cone at $\nu_m\in\{0,0.5,2\}$ | $0$, $-0.25$, $-4$ |
 
 The proofs are the four claims above; the numbers confirm that the claims were transcribed into the corpus's conventions.

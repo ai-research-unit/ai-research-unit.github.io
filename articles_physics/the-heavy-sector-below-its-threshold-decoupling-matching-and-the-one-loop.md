@@ -53,7 +53,7 @@ $$
 | threshold | what leaves | what remains of it | status of the removal |
 |---|---|---|---|
 | $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $Ξ$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^{2}$ corrections to $W$ couplings | one breaking at one scale, truncated effects |
-| $M_W$ | $W^{\pm}$, $Z$, the top, the Higgses | the four-fermion charged-current and neutral-current operators of the Fermi theory | exact breaking, slowly converging truncation |
+| $M_W$ | $W_{\pm}$, $Z$, the top, the Higgses | the four-fermion charged-current and neutral-current operators of the Fermi theory | exact breaking, slowly converging truncation |
 
 **3.1 The restructuring.** The leptoquarks leave and their exchange becomes contact interactions. The same vacuum removes the six leptoquarks, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw. The bound on $M_{\mathrm{VR}}$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay — with a suppression that makes it harmless, as [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) shows.
 

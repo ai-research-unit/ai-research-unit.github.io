@@ -81,10 +81,10 @@ and it is not a one-field first-order equation: $\tilde\nabla_\Phi^2$ is not sca
 
 **The chirality.** Chirality is the subscript, and it takes two values. A field is written $\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$: $L$ is the minus value and $R$ the plus value, in the Dirac letters, and the split is unique, the two parts of the zero field being both zero (*Special Element Conventions*, §*The Chirality Convention* and §*The Spinor Convention*). The two values are the two eigenspaces of right multiplication by $-i\vec e_z$, the frame's chirality $\xi$; the body carries the subscript alone. A right multiplication commutes with every left multiplication, so the gradient commutes with $\xi$ and preserves each value: the frame's chirality is even on the operator, and it does not grade it.
 
-**The grading.** An index compares two kernel dimensions across a grading that the operator reverses, and this grading is not the algebra's. It belongs to the spinor factor of the twisted operator and is written $G_M$, with a capital to distinguish it from the frame's $\xi$; it anticommutes with the manifold Dirac operator, while the algebra acts on the fibre and commutes with $G_M$. On the two sides of $G_M$ the twisted operator is $\tilde D_R^{+}$ on the plus side and $\tilde D_R^{-}$ on the minus side, and
+**The grading.** An index compares two kernel dimensions across a grading that the operator reverses, and this grading is not the algebra's. It belongs to the spinor factor of the twisted operator and is written $G_M$, with a capital to distinguish it from the frame's $\xi$; it anticommutes with the manifold Dirac operator, while the algebra acts on the fibre and commutes with $G_M$. On the two sides of $G_M$ the twisted operator is $\tilde D_R_{+}$ on the plus side and $\tilde D_R_{-}$ on the minus side, and
 
 $$
-n_+=\dim\ker\tilde D_R^{+},\qquad n_-=\dim\ker\tilde D_R^{-}.
+n_+=\dim\ker\tilde D_R_{+},\qquad n_-=\dim\ker\tilde D_R_{-}.
 $$
 
 The two are adjoints of one another in the Hermitian form, because the conjugate of the gradient is the operator that form pairs with it, $\tilde\nabla_\Phi^{*}=(\tilde\nabla_\Phi)^{\natural}$ (*Operator and Calculus Conventions*, §*The Gradient*, the conjugates of the gradient); the integration by parts carries a sign, and a sign moves no kernel. Nothing forces the two dimensions to agree, and that asymmetry is what the index measures.
@@ -264,7 +264,7 @@ The index density is a total derivative whose integral equals the instanton char
 | $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The two values of the chirality subscript; $R$ is the plus value |
 | $\xi$ | Chirality of the frame: right multiplication by $-i\vec e_z$, whose two eigenspaces are $\mathbb B_L$ and $\mathbb B_R$ |
 | $G_M$ | Chirality of the manifold's spinor factor; the grading the twisted operator reverses |
-| $\tilde D_R^{\pm}$ | The twisted operator on the $G_M=\pm1$ side; the two are adjoint |
+| $\tilde D_R_{\pm}$ | The twisted operator on the $G_M=\pm1$ side; the two are adjoint |
 | $n_\pm$ | Dimensions of the kernel on the two sides of $G_M$ |
 | $\mathrm{ind}\,\tilde D_R=n_+-n_-$ | Index of the Dirac operator |
 | $A_{\mathrm{aro}}(TM)\wedge\mathrm{ch}(E_R)$ | Index density; $A_{\mathrm{aro}}=1$ on the flat slice |

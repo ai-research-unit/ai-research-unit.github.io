@@ -160,7 +160,7 @@ The cubic term is the one worth displaying, because it vanishes by cancellation 
 | Field | Multiplicity | Representation | Mass after breaking |
 |---|---|---|---|
 | gluons $G_{a,\imath}$ | $8$ | adjoint of $SU(3)_c$ | $0$, confined |
-| $W^\pm_{\imath}$ | $2$ | off-diagonal of $SU(2)_L$ | $M_W$ |
+| $W_{\pm,\imath}$ | $2$ | off-diagonal of $SU(2)_L$ | $M_W$ |
 | $Z_{\imath}$ | $1$ | neutral mixture | $M_Z$ |
 | $A_{\imath}$ (photon) | $1$ | the orthogonal mixture | $0$ |
 
@@ -170,13 +170,13 @@ The two neutral fields mix through the Weinberg angle, $Z_{\imath}=\cos\theta_W 
 
 | Component | Real fields | $T_3$ | $Y$ | $Ϙ$ | Fate after breaking |
 |---|---|---|---|---|---|
-| $\omicron_{\mathrm{hgs}}^+$ | $2$ | $+1/2$ | $1/2$ | $+1$ | the charged Goldstone, eaten by $W^+$ |
+| $\omicron_{\mathrm{hgs}}^+$ | $2$ | $+1/2$ | $1/2$ | $+1$ | the charged Goldstone, eaten by $W_{+}$ |
 | $\mathrm{Re}\,\omicron_{\mathrm{hgs}}^0$ after the shift | $1$ | $-1/2$ | $1/2$ | $0$ | the physical scalar $H$ |
 | $\mathrm{Im}\,\omicron_{\mathrm{hgs}}^0$ | $1$ | $-1/2$ | $1/2$ | $0$ | the neutral Goldstone, eaten by $Z$ |
 
 The three Goldstone fields are the two real components of $\omicron_{\mathrm{hgs}}^+$ and the imaginary part of $\omicron_{\mathrm{hgs}}^0$; the fourth real component is the scalar that remains.
 
-**The degree-of-freedom check.** The count closes before and after breaking. Before, twelve massless connections carry two polarisations each, twenty-four, and the doublet carries four, for twenty-eight. After, the eight gluons carry sixteen, the photon two, the three massive bosons three each, nine, and the physical scalar one, for twenty-eight. The three Goldstone degrees of freedom have become the longitudinal polarisations of $W^+$, $W^-$ and $Z$. The computation is the subject of [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html).
+**The degree-of-freedom check.** The count closes before and after breaking. Before, twelve massless connections carry two polarisations each, twenty-four, and the doublet carries four, for twenty-eight. After, the eight gluons carry sixteen, the photon two, the three massive bosons three each, nine, and the physical scalar one, for twenty-eight. The three Goldstone degrees of freedom have become the longitudinal polarisations of $W_{+}$, $W_{-}$ and $Z$. The computation is the subject of [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html).
 
 ## The Nineteen Parameters
 
@@ -251,7 +251,7 @@ The six entries sum to $9+4+3+1+1+1=19$.
 
 ## Summary
 
-The Standard Model is the connection theory of $SU(3)_c\times SU(2)_L\times \mathrm{U}(1)_Y$, with matter in the chiral representations of one generation — the quark doublet $Q_L$ of hypercharge $\tfrac16$, the two quark singlets $u_R$ and $d_R$ of hypercharge $\tfrac23$ and $-\tfrac13$, the lepton doublet $L_L$ of hypercharge $-\tfrac12$ and the charged-lepton singlet $e_R$ of hypercharge $-1$ — which is fifteen Weyl fields per generation and forty-five for three; a scalar doublet of hypercharge $\tfrac12$ with four real components; and twelve connections, eight gluons, $W^\pm$, $Z$ and the photon, which after breaking carry sixteen, nine and two polarisations against the twenty-four of the twelve massless fields.
+The Standard Model is the connection theory of $SU(3)_c\times SU(2)_L\times \mathrm{U}(1)_Y$, with matter in the chiral representations of one generation — the quark doublet $Q_L$ of hypercharge $\tfrac16$, the two quark singlets $u_R$ and $d_R$ of hypercharge $\tfrac23$ and $-\tfrac13$, the lepton doublet $L_L$ of hypercharge $-\tfrac12$ and the charged-lepton singlet $e_R$ of hypercharge $-1$ — which is fifteen Weyl fields per generation and forty-five for three; a scalar doublet of hypercharge $\tfrac12$ with four real components; and twelve connections, eight gluons, $W_{\pm}$, $Z$ and the photon, which after breaking carry sixteen, nine and two polarisations against the twenty-four of the twelve massless fields.
 
 The charge is not independent of the three labels. It is $Ϙ=Y+T_3$, and the table reproduces the seven observed charges from the five hypercharges. The five are constrained, not chosen: the four anomaly conditions, with the triplet condition and the weak condition and the gravitational condition linear and the cubic condition cubic, reduce through $Y_Q=\tfrac12(Y_u+Y_d)$, $Y_L=-\tfrac32(Y_u+Y_d)$ and $Y_e=-3(Y_u+Y_d)$ to the single equation $Y_u^3+Y_d^3=7(Y_u+Y_d)^3$, whose solutions form three rays, of which one carries the observed charges and one is excluded because it gives quark charges of $\pm\tfrac12$. The conditions were recomputed in exact rational arithmetic and vanish identically on the observed assignment; the overall scale is the normalisation and is fixed by the measured electron charge, not by the algebra.
 
@@ -271,7 +271,7 @@ The framework fixes none of the nineteen. Its own parameters — the charge $ϙ$
 | $Ϙ$ | Electric charge in units of the elementary charge |
 | $ϙ$ | The framework's charge parameter of the minimal coupling; the charge glyph of [Physics Units](physics-units-and-common-elements-conventions.html) |
 | $W_{a,\imath}$, $B_{\imath}$, $G_{a,\imath}$ | Weak, hypercharge and strong connections |
-| $W^\pm_{\imath}$, $Z_{\imath}$, $A_{\imath}$ | Charged, neutral massive and electromagnetic fields after mixing |
+| $W_{\pm,\imath}$, $Z_{\imath}$, $A_{\imath}$ | Charged, neutral massive and electromagnetic fields after mixing |
 | $\theta_W$ | Weinberg angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $v$, $M_W$, $M_Z$, $M_H$ | Electroweak scale and the three boson masses |
 | $\omicron_{\mathrm{hgs}}^\pm$, $\omicron_{\mathrm{hgs}}^0$ | Components of the scalar doublet of hypercharge $\tfrac12$ |

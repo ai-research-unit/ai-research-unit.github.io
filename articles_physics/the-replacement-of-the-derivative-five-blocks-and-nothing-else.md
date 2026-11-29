@@ -25,7 +25,7 @@ $$
 and in the mass basis, with $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
-D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ieQA_\mu-i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu-i\frac{g}{\sqrt2}\bigl(T_+W^+_\mu+T_-W^-_\mu\bigr).
+D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ieQA_\mu-i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu-i\frac{g}{\sqrt2}\bigl(T_+W_{+}_\mu+T_-W_{-}_\mu\bigr).
 $$
 
 **Each term in the derivative is one block.** Colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current. The scalar carries the same derivative and its block is the fifth.

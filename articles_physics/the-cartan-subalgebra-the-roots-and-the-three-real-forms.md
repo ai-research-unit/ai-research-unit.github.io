@@ -49,16 +49,16 @@ The set of roots is the root system, and the root spaces $E_\alpha$ are the eige
 
 ### The Four Roots
 
-With $J^\pm=J_x\pm iJ_y$ and $K^\pm=K_x\pm iK_y$, the brackets against the Cartan are
+With $J_{\pm}=J_x\pm iJ_y$ and $K_{\pm}=K_x\pm iK_y$, the brackets against the Cartan are
 
 $$
-[J_z,J^{\pm}]=\mp iJ^{\pm},\qquad
-[K_z,J^{\pm}]=\mp iK^{\pm},\qquad
-[J_z,K^{\pm}]=\mp iK^{\pm},\qquad
-[K_z,K^{\pm}]=\pm iJ^{\pm}.
+[J_z,J_{\pm}]=\mp iJ_{\pm},\qquad
+[K_z,J_{\pm}]=\mp iK_{\pm},\qquad
+[J_z,K_{\pm}]=\mp iK_{\pm},\qquad
+[K_z,K_{\pm}]=\pm iJ_{\pm}.
 $$
 
-The vectors $J^\pm$ and $K^\pm$ are therefore eigenvectors of $J_z$ but not of $K_z$, which mixes the two within each sign. The root vectors of the full Cartan are the combinations
+The vectors $J_{\pm}$ and $K_{\pm}$ are therefore eigenvectors of $J_z$ but not of $K_z$, which mixes the two within each sign. The root vectors of the full Cartan are the combinations
 
 $$
 E_1=J_{+}+iK^{+},\quad E_2=J_{+}-iK^{+},\quad
@@ -83,7 +83,7 @@ with $H_1=J_z$ and $H_2=K_z$. The $H_1$ entry is imaginary because $J_z$ is anti
 Each root space is one-dimensional, spanned by the root vector named above. The four vectors together with the two Cartan elements span the six-dimensional algebra, so the root decomposition is
 
 $$
-\mathfrak{so}(1,3)_{\mathbb{C}}=\mathfrak{h}\oplus\mathbb{C}J_{+}\oplus\mathbb{C}J_{-}\oplus\mathbb{C}K^{+}\oplus\mathbb{C}K^{-}.
+\mathfrak{so}(1,3)_{\mathbb{C}}=\mathfrak{h}\oplus\mathbb{C}J_{+}\oplus\mathbb{C}J_{-}\oplus\mathbb{C}K_{+}\oplus\mathbb{C}K_{-}.
 $$
 
 That is a direct sum of vector spaces and not of algebras: the root vectors do not commute with each other, and their brackets return Cartan elements.
@@ -286,7 +286,7 @@ The complexified Lorentz algebra has a two-dimensional Cartan subalgebra, four r
 |---|---|
 | $\mathfrak{h}$ | the Cartan subalgebra, spanned by $J_z$ and $K_z$ |
 | $\alpha,\beta$ | the two positive roots |
-| $J^\pm=J_x\pm iJ_y$, $K^\pm=K_x\pm iK_y$ | the $J_z$-eigenvectors; the roots are carried by $J^\pm\pm iK^\pm$ |
+| $J_{\pm}=J_x\pm iJ_y$, $K_{\pm}=K_x\pm iK_y$ | the $J_z$-eigenvectors; the roots are carried by $J_{\pm}\pm iK^\pm$ |
 | $A_1\times A_1$ | the root system, two orthogonal equal lines |
 | $W\cong\mathbb{Z}_2\times\mathbb{Z}_2$ | the Weyl group |
 | $\mathfrak{so}(4)$, $\mathfrak{so}(1,3)$, $\mathfrak{so}(2,2)$ | the three real forms |

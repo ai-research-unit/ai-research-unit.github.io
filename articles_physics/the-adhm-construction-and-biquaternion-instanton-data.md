@@ -20,12 +20,12 @@ The article proceeds in four steps. It writes the self-duality equation and iden
 The Hodge star on the Euclidean slice satisfies $\star^2=+1$ on two-forms, so its eigenvalues are $\pm1$ and every two-form splits into a self-dual and an anti-self-dual part,
 
 $$
-F=\underbrace{\tfrac12(F+\star F)}_{F^+}+\underbrace{\tfrac12(F-\star F)}_{F^-},
+F=\underbrace{\tfrac12(F+\star F)}_{F_{+}}+\underbrace{\tfrac12(F-\star F)}_{F_{-}},
 \qquad
-\star F^\pm=\pm F^\pm .
+\star F_{\pm}=\pm F_{\pm} .
 $$
 
-The self-duality equation is $F^-=0$, equivalently $F=\star F$, equivalently the three conditions
+The self-duality equation is $F_{-}=0$, equivalently $F=\star F$, equivalently the three conditions
 
 $$
 F_{12}=F_{34},\qquad F_{13}=-F_{24},\qquad F_{14}=F_{23},

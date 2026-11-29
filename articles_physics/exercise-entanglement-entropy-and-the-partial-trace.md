@@ -315,7 +315,7 @@ $$
 \tilde{Ϛ}_{\Psi,1}=\tfrac12 e_t,\qquad |\vec s_{\Psi,1}|=0,\qquad S(\tilde{Ϛ}_{\Psi,1})=\log2 .
 $$
 
-So the partial-trace entropy is maximal. But the joint state is **separable**. Using $\tilde\Pi_{\mathrm{id},Ξ^\pm}=\tfrac14(e_t\otimes e_t\mp \vec e_x\otimes \vec e_x\pm \vec e_y\otimes \vec e_y-\vec e_z\otimes \vec e_z)$, the mixture is
+So the partial-trace entropy is maximal. But the joint state is **separable**. Using $\tilde\Pi_{\mathrm{id},Ξ_{\pm}}=\tfrac14(e_t\otimes e_t\mp \vec e_x\otimes \vec e_x\pm \vec e_y\otimes \vec e_y-\vec e_z\otimes \vec e_z)$, the mixture is
 
 $$
 \tilde{Ϛ}_{\Psi,\mathrm{mix}}=\tfrac14\left(e_t\otimes e_t-\vec e_z\otimes \vec e_z\right)
@@ -331,7 +331,7 @@ The lesson is not that the reduction is wrong but that its entropy has two roles
 
 The following problems extend the exercise. They are left to the reader; the first three are routine applications of the methods above, the last three raise the questions the methods do not settle.
 
-**P1 (the other real family).** For $|\tilde{Ξ}\rangle=\cos\theta\,|\uparrow\downarrow\rangle+\sin\theta\,|\downarrow\uparrow\rangle$, compute $\rho_1$, $\rho_2$ and $S$. Show that $\rho_1$ and $S$ are *the same* as for the family of the worked solution, while $\rho_2$ has its two eigenvalues exchanged, so that the two families are indistinguishable by any measurement on the **first** particle, even though at $\theta=\tfrac{\pi}{4}$ they are the different Bell states $|\tilde{Ξ}^+\rangle$ and $|Ξ^{+}\rangle$. (Hint: the Schmidt coefficients are unchanged; the difference is in which factor carries which Schmidt vector, equivalently in the tensor terms of the idempotent.)
+**P1 (the other real family).** For $|\tilde{Ξ}\rangle=\cos\theta\,|\uparrow\downarrow\rangle+\sin\theta\,|\downarrow\uparrow\rangle$, compute $\rho_1$, $\rho_2$ and $S$. Show that $\rho_1$ and $S$ are *the same* as for the family of the worked solution, while $\rho_2$ has its two eigenvalues exchanged, so that the two families are indistinguishable by any measurement on the **first** particle, even though at $\theta=\tfrac{\pi}{4}$ they are the different Bell states $|\tilde{Ξ}_\rangle$ and $|Ξ^{+}\rangle$. (Hint: the Schmidt coefficients are unchanged; the difference is in which factor carries which Schmidt vector, equivalently in the tensor terms of the idempotent.)
 
 **P2 (general pure state).** For arbitrary $|\tilde{Ξ}\rangle=\sum_{ij}M_{ij}|i\rangle|j\rangle$, express $S$ in terms of $\det M$. Show $S=h\!\left(\tfrac{1+\sqrt{1-4|\det M|^2}}{2}\right)$ and hence that $S$ is determined by $|\det M|$ alone. (For two qubits $s_1^2s_2^2=|\det M|^2$.)
 

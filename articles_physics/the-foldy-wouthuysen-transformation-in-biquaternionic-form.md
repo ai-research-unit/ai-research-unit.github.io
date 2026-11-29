@@ -38,7 +38,7 @@ $$
 D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial}{\partial q_{\imath}}.
 $$
 
-Minimal coupling shifts each derivative, $\partial/\partial R_{\imath}\to\partial/\partial R_{\imath}-\frac{2\pi iϙA_{\imath}}{h}$, so the pure part becomes $D_3^A=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}(\partial/\partial q_{\imath}-\frac{2\pi iϙA_{\imath}}{h})$, and $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3}^{A}$ with $\pi_{\imath}=p_{\imath}-ϙA_{\imath}$ and $p_{\imath}=-i\,\frac{h}{2\pi}\partial/\partial q_{\imath}$. The charge is $ϙ$ and the four-potential is $A_{\imath}=(A_0,-\vec A)$.
+Minimal coupling shifts each derivative, $\partial/\partial R_{\imath}\to\partial/\partial R_{\imath}-\frac{2\pi iϙA_{\imath}}{h}$, so the pure part becomes $D_{3,A}=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}(\partial/\partial q_{\imath}-\frac{2\pi iϙA_{\imath}}{h})$, and $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3,A}$ with $\pi_{\imath}=p_{\imath}-ϙA_{\imath}$ and $p_{\imath}=-i\,\frac{h}{2\pi}\partial/\partial q_{\imath}$. The charge is $ϙ$ and the four-potential is $A_{\imath}=(A_0,-\vec A)$.
 
 **The two involutions.** The reduction needs two right multiplications of the algebra, written by position. The **mass grading** and the **chirality** are
 
@@ -478,7 +478,7 @@ The biquaternion interpretation turns on two splits that must not be conflated. 
 | $\tilde\nabla_\Phi=\sum_{\imath} e_{\imath}\partial/\partial R_{\imath}$ | Biquaternionic gradient; every derivative in the article |
 | $(\tilde\nabla_\Phi)^{\natural}=\sum_{\imath}\varepsilon_{\imath} e_{\imath}\partial/\partial R_{\imath}$ | Its conjugate, $\varepsilon=(1,-1,-1,-1)$ |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | The d'Alembertian, $\Delta_\Phi-\partial^2/\partial {r'_t}^2$ on the material sector |
-| $D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial q_{\imath}$ | Pure part of the gradient; $D_3^A$ its minimally coupled form |
+| $D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial q_{\imath}$ | Pure part of the gradient; $D_{3,A}$ its minimally coupled form |
 | $\beta F=iF\vec e_x$ | Mass grading, the right multiplication by $i\vec e_x$; $\beta^2=e_t$ |
 | $\Gamma F=-iF\vec e_z=iF\omega$ | Chirality, the right multiplication by $-i\vec e_z$; $\omega=-\vec e_z$ is the pseudoscalar, $\omega^2=-e_t$ |
 | $\beta\Gamma=-\Gamma\beta$ | The two involutions anticommute; no $*$-unitary diagonalises both |

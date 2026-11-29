@@ -20,7 +20,7 @@ $$
 
 A piece is admissible when it is a Lorentz scalar, invariant under the residual group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, of mass dimension at most four, and built from the fields the broken phase contains.
 
-The first two are symmetries. The third is renormalisability. The fourth is what makes this a broken-phase list rather than a symmetric-phase one: the fields are the mass eigenstates, so a piece is built from $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W^\pm_\mu$, $h$ and the twelve fermion species, and not from $W_{a,\mu}$, $B_\mu$ and the doublet.
+The first two are symmetries. The third is renormalisability. The fourth is what makes this a broken-phase list rather than a symmetric-phase one: the fields are the mass eigenstates, so a piece is built from $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W_{\pm}_\mu$, $h$ and the twelve fermion species, and not from $W_{a,\mu}$, $B_\mu$ and the doublet.
 
 **Why the broken phase.** Because the list is then one list. In the symmetric phase a piece may be built from a doublet, and the number of pieces depends on how the scalar is written, on whether the conjugate doublet is a second object, and on how many components are counted separately. In the broken phase every field has a definite mass, one scalar remains, and the residual group is a product of a colour factor and a phase. The pieces are then exactly the terms a calculator would use.
 
@@ -39,7 +39,7 @@ A count needs a convention as much as a criterion needs a rule. Four are used, a
 
 **The second convention is the one that decides the total.** The charged current has two terms, one with quarks and one with leptons, and they are two rows and not one. Its Hermitian conjugate is a third and a fourth term of the same two pieces.
 
-**The third convention is the one that decides between the two counts.** With the self-interactions folded into the curvatures the count is forty-seven. With them separated the count is fifty-three, and the six added structures are the two triple vertices $\gamma W^+W^-$ and $ZW^+W^-$ and the four quartic vertices $W^+W^-W^+W^-$, $W^+W^-AA$, $W^+W^-ZZ$ and $W^+W^-AZ$. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) counts the same six from the tensor structures. The category uses forty-seven for pieces and fifty-three for vertices.
+**The third convention is the one that decides between the two counts.** With the self-interactions folded into the curvatures the count is forty-seven. With them separated the count is fifty-three, and the six added structures are the two triple vertices $\gamma W_{+}W_{-}$ and $ZW^+W_{-}$ and the four quartic vertices $W_{+}W_{-}W_{+}W_{-}$, $W_{+}W_{-}AA$, $W_{+}W_{-}ZZ$ and $W_{+}W_{-}AZ$. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) counts the same six from the tensor structures. The category uses forty-seven for pieces and fifty-three for vertices.
 
 **The fourth convention is what keeps the count finite.** Nine $h\bar ff$ rows differ only by which species carries the coefficient; they are nine and not one, because the coefficients differ, and the convention that makes them nine is the convention that a piece is a monomial with definite field content.
 

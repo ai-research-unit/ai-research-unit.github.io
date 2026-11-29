@@ -28,10 +28,10 @@ which says exactly that $s^2(\Lambda x)=s^2(x)$ for every $x$. Every such map pr
 Why this group. The condition leaves the determinant free up to sign, $\det\Lambda=\pm1$, and the time-time entry satisfies
 
 $$
-\bigl(\Lambda^{0}{}_{0}\bigr)^2=1+\sum_i\bigl(\Lambda^{i}{}_{0}\bigr)^2\ \ge 1 ,
+\bigl(\Lambda_{00}\bigr)^2=1+\sum_{\imath}\bigl(\Lambda_{\imath 0}\bigr)^2\ \ge 1 ,
 $$
 
-so $\Lambda^{0}{}_{0}$ never vanishes and cannot change sign continuously. Two discrete signs are therefore available, and the restricted Lorentz group $\mathrm{SO}^{+}(1,3)$ is the part fixed by $\det\Lambda=+1$ and $\Lambda^{0}{}_{0}\ge1$. It is connected, it contains the identity, and no continuous motion of an observer leaves it.
+so $\Lambda_{00}$ never vanishes and cannot change sign continuously. Two discrete signs are therefore available, and the restricted Lorentz group $\mathrm{SO}^{+}(1,3)$ is the part fixed by $\det\Lambda=+1$ and $\Lambda_{00}\ge1$. It is connected, it contains the identity, and no continuous motion of an observer leaves it.
 
 Six parameters. The matrix $\Lambda$ has sixteen entries and the conditions form a symmetric $4\times4$ array, ten independent equations, so $16-10=6$ remain. Infinitesimally, with $\Lambda=I+\omega$,
 
@@ -119,7 +119,7 @@ The correspondence is one-to-one on operators. The two elements $\tilde U$ and $
 | the standard object | the algebra's object |
 |---|---|
 | the interval $s^2$ | the norm $N$ |
-| the conditions $\det\Lambda=1$ and $\Lambda^{0}{}_{0}\ge1$ | the condition $N=1$ |
+| the conditions $\det\Lambda=1$ and $\Lambda_{00}\ge1$ | the condition $N=1$ |
 | the two-to-one cover | the sign $\pm e_t$ |
 | the four-vector | an anti-Hermitian element |
 | the Lorentz transformation | the two-sided pair $\tilde U\tilde X\tilde U^{*}$ |

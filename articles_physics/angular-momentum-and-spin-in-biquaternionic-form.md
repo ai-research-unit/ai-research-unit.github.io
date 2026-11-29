@@ -145,10 +145,10 @@ L_{\mathrm{orb},z} = -i\,\frac{h}{2\pi}\partial/\partial\theta_{\mathrm{azm}}, \
 L^2 = -\frac{h^{2}}{4\pi^{2}}\left[\frac{1}{\sin\theta}\partial/\partial\theta\bigl(\sin\theta\,\partial/\partial\theta\bigr) + \frac{1}{\sin^2\theta}\partial^2/\partial{\theta_{\mathrm{azm}}}^2\right] ,
 $$
 
-with ladder combinations $L_\pm = L_{\mathrm{orb},1} \pm iL_{\mathrm{orb},2}$ acting on the spherical harmonics as $L_\pm Y_l^{l_z} =\frac{h}{2\pi}\sqrt{(l\mp l_z)(l\pm l_z+1)}\,Y_l^{l_z\pm1}$. The spectrum is the standard one,
+with ladder combinations $L_\pm = L_{\mathrm{orb},1} \pm iL_{\mathrm{orb},2}$ acting on the spherical harmonics as $L_\pm Y_{l,l_z} =\frac{h}{2\pi}\sqrt{(l\mp l_z)(l\pm l_z+1)}\,Y_{l,l_z\pm1}$. The spectrum is the standard one,
 
 $$
-L^2\,Y_l^{l_z} =\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)\,Y_{l}^{l_z}, \qquad L_{\mathrm{orb},z}\,Y_l^{l_z} =\frac{h}{2\pi}\,l_{z}\,Y_{l}^{l_z}.
+L^2\,Y_{l,l_z} =\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)\,Y_{l,l_z}, \qquad L_{\mathrm{orb},z}\,Y_{l,l_z} =\frac{h}{2\pi}\,l_{z}\,Y_{l,l_z}.
 $$
 
 These are the operators that a position-space treatment of the hydrogen atom requires: the radial equation is coupled to the angular problem only through the eigenvalues $\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)$ and the spin–orbit term defined in a later section.

@@ -79,7 +79,7 @@ a divergence of a matrix-valued flux equated to a matrix-valued source. **It is 
 
 ## The Discriminator Is Not Abelian-ness
 
-**The natural hypothesis — force laws are abelian, balances are non-abelian — is false, and the corpus has the counterexample in its own pages.** Wong's equations describe a particle with an $\mathrm{SU}(2)$ charge moving on the base, and they are a force law: $\dot u_{\imath}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}Q_{a}F_{a,\imath\jmath}u_{\jmath}$ with $\dot Q^{a}$ given by the bracket. **Non-abelian, and a law, because the velocity $u$ is a base vector and only the charge is internal.**
+**The natural hypothesis — force laws are abelian, balances are non-abelian — is false, and the corpus has the counterexample in its own pages.** Wong's equations describe a particle with an $\mathrm{SU}(2)$ charge moving on the base, and they are a force law: $\dot u_{\imath}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}Q_{a}F_{a,\imath\jmath}u_{\jmath}$ with $\dot Q_{a}$ given by the bracket. **Non-abelian, and a law, because the velocity $u$ is a base vector and only the charge is internal.**
 
 **The mirror-image counterexample is a $\mathrm{U}(1)$ connection and it is in the corpus's electromagnetism category.** A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity in the article's sense: one algebra element per base direction, values in $\mathfrak{u}(1)$. **Its equation is $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}F_{\nu\mu}=j_{\mu}$ — a balance — and not a force law.** Abelian, and a balance, because the velocity is internal.
 

@@ -156,7 +156,7 @@ $$
 
 The bound as a function of cutoff.
 
-| Cutoff $\Lambda$ | $\varpi_{\mathrm{cpl},\max}$ | $m_H$ ceiling (kg) | $m_H_{\text{meas}}/m_H^{\max}$ |
+| Cutoff $\Lambda$ | $\varpi_{\mathrm{cpl},\max}$ | $m_H$ ceiling (kg) | $m_{H,\text{meas}}/m_{H,\max}$ |
 |---|---|---|---|
 | $1.6\times10^{-7}$ J | $4.69$ | $1.344\times10^{-24}$ | $0.166$ |
 | $1.6\times10^{-6}$ J | $1.78$ | $8.270\times10^{-25}$ | $0.270$ |
@@ -360,7 +360,7 @@ The ledger.
 | $g_{\mathrm Y}(M_{\mathrm{Pl}})=0.476$ | **Computed** here |
 | $\Lambda_{\mathrm{pole}}(\varpi_{\mathrm{cpl}})=5.4\times10^{14}$ J | **Computed** here from $24\varpi_{\mathrm{cpl}}^2$ alone |
 | The triviality ceiling table, $2.567\times10^{-25}$ kg at the Planck scale | **Computed** here; the criterion stated |
-| $m_{\mathrm{meas},H}/m_H^{\max}=0.868$ | **Computed** here |
+| $m_{\mathrm{meas},H}/m_{H,\max}=0.868$ | **Computed** here |
 | The three couplings at $M_{\mathrm{Pl}}$, spread $0.028$ | **Computed** here |
 | $\beta_{\varpi_{\mathrm{cpl}}}$ decomposition, sum $-4.13$ | **Computed** here at one loop, convention stated |
 | $\varpi_{\mathrm{cpl}}=0$ at $1.6\times10^{1}$ J, $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$ | **Imported**, three loops; the one-loop value differs and is not printed |

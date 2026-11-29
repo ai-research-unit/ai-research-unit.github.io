@@ -51,7 +51,7 @@ the first being the reduction to be evaluated and the second the exact value on 
 In the four-component reading
 
 $$
-\sigma_{\mathrm{gco}}=-\pi^{2}\delta_{\imath\jmath}+\frac{2\pi i\varkappa}{h}F_{\Phi}{}^{\imath}{}_{\jmath}-\pi_{\imath}\pi_{\jmath} ,
+\sigma_{\mathrm{gco}}=-\pi^{2}\delta_{\imath\jmath}+\frac{2\pi i\varkappa}{h}F_{\Phi,\imath\jmath}-\pi_{\imath}\pi_{\jmath} ,
 $$
 
 which is a Hermitian matrix with a real symmetric part and an imaginary antisymmetric part. The real part is the free symbol at $\pi$; the imaginary part is the curvature; and the article's sections are the three statements that follow from that splitting.

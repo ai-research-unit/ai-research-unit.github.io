@@ -435,7 +435,7 @@ The first two say that the rotations close and that the boosts transform as a ve
 **The complexification and the two factors.** Complexifying the real Lie algebra and forming
 
 $$
-\mathcal{N}^{\pm}_{\imath} = \tfrac14\left(\mathcal{J}_{\imath} \pm \mathrm{i}\,\mathcal{K}_{\imath}\right),
+\mathcal{N}_{\pm,\imath} = \tfrac14\left(\mathcal{J}_{\imath} \pm \mathrm{i}\,\mathcal{K}_{\imath}\right),
 $$
 
 where $\mathrm{i}$ is the complexification unit — distinct from the algebra's own central $i$ — gives two commuting copies of the rotation algebra,
@@ -448,7 +448,7 @@ $$
 [\mathcal{N}^{+}_{\imath},\mathcal{N}^{-}_{\jmath}] = 0 .
 $$
 
-The factor $\tfrac14$ is forced by the normalization $[\mathcal{J}_{\imath},\mathcal{J}_{\jmath}] = 2\varepsilon_{\imath\jmath k}\mathcal{J}_{\imath}$. With $\mathcal{K}_{\imath} = i\vec e_{\imath}$ and $\mathrm{i}$ a second central imaginary unit, the combination can be written $\mathcal{N}^{\pm}_{\imath} = \tfrac14\left(1 \pm \mathrm{i} i\right)\vec e_{\imath}$, and its central factor is idempotent up to a factor two,
+The factor $\tfrac14$ is forced by the normalization $[\mathcal{J}_{\imath},\mathcal{J}_{\jmath}] = 2\varepsilon_{\imath\jmath k}\mathcal{J}_{\imath}$. With $\mathcal{K}_{\imath} = i\vec e_{\imath}$ and $\mathrm{i}$ a second central imaginary unit, the combination can be written $\mathcal{N}_{\pm,\imath} = \tfrac14\left(1 \pm \mathrm{i} i\right)\vec e_{\imath}$, and its central factor is idempotent up to a factor two,
 
 $$
 \left(1 \pm \mathrm{i} i\right)^2 = 2\left(1 \pm \mathrm{i} i\right),

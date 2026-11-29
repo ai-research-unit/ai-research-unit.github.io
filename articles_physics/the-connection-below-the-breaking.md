@@ -46,11 +46,11 @@ $$
 **1.1 The object.** Above $M_{\mathrm{VR}}$ there is one group and one derivative,
 
 $$
-D_\mu=\partial_\mu-i g_4\,A^{A}_{\mu}T^{A},
+D_\mu=\partial_\mu-i g_4\,A_{A,\mu}T_{A},
 \qquad A=1,\dots,15,
 $$
 
-with $T^{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $W$, no $V$, no $\tau_{a}$, no $\sigma_{a}$: none of those exists above the restructuring.**
+with $T_{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $W$, no $V$, no $\tau_{a}$, no $\sigma_{a}$: none of those exists above the restructuring.**
 
 **1.2 Fifteen and one.** Fifteen connections, because there are fifteen generators. One coupling, because there is one simple factor. A simple group has one coupling by definition — the generators of $\mathrm{SU}(4)$ cannot carry different couplings without breaking the invariance that makes them a basis of one algebra.
 
@@ -65,7 +65,7 @@ with $T^{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $
 **2.1 After $M_{\mathrm{VR}}$.** Split the fifteen into the eight $\mathfrak{su}(3)$ directions, the one $B-L$ direction and the six leptoquark directions:
 
 $$
-g_4A^{A}T^{A}\ \longrightarrow\
+g_4A_{A}T_{A}\ \longrightarrow\
 g_4\,\sum_{a}G_{a}T_{a}+g_4\,B\,T^{15}+g_4\left(\sum_{a}X_{a,\mu}\,T_{a,t}+\text{h.c.}\right),
 $$
 
@@ -227,7 +227,7 @@ The count jumps at $M_{\mathrm{VR}}$ and falls twice, and the jump is the point:
 | $g_4$, $g_L$, $g_R$ | the couplings of the three simple factors |
 | $g_{B-L}$ | the coupling of the $B-L$ factor at $M_{\mathrm{VR}}$ |
 | $g_s$, $g$, $g_Y$, $e$ | the low-energy couplings of the strong group, of isospin, of hypercharge and of electromagnetism |
-| $T^{A}$, $T_{a}$ | the fifteen $\mathrm{SU}(4)$ generators and the eight of the spatial block |
+| $T_{A}$, $T_{a}$ | the fifteen $\mathrm{SU}(4)$ generators and the eight of the spatial block |
 | $\tau_{a}$, $\sigma_{a}$ | the left and right isospin generators |
 | $Y$, $Q$ | hypercharge and electric charge |
 | $\theta_W$ | the weak mixing angle, $\tan\theta_W=g_Y/g$ |

@@ -25,12 +25,12 @@ $$
 **Written out.**
 
 $$
--\frac{g}{\sqrt2}\bar u_{L}\gamma_\mu V_{\mathrm{CKM}}d_{L}W^+_\mu+\mathrm{h.c.},
+-\frac{g}{\sqrt2}\bar u_{L}\gamma_\mu V_{\mathrm{CKM}}d_{L}W_{+}_\mu+\mathrm{h.c.},
 \qquad
--\frac{g}{\sqrt2}\bar\nu_{L}\gamma_\mu e_{L}W^+_\mu+\mathrm{h.c.}
+-\frac{g}{\sqrt2}\bar\nu_{L}\gamma_\mu e_{L}W_{+}_\mu+\mathrm{h.c.}
 $$
 
-**The coupling, and where each factor comes from.** The $W$ field is the combination $W^\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
+**The coupling, and where each factor comes from.** The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
 
 **The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar\psi_L\gamma_{\mu}\psi_L$ and that its conjugate is $\bar\psi_R\gamma_{\mu}\psi_R$. A vector current would be the sum of the two; the weak current is one of them.
 

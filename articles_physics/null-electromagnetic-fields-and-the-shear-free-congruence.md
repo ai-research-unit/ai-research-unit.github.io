@@ -75,7 +75,7 @@ Three properties follow, and all three are exact statements about the algebra, n
 A null two-form is **decomposable**: it is the exterior product of two one-forms, and its contraction with either of them vanishes. For the Bateman field this is immediate. With $k_\alpha$ and $k_\beta$ the two null vectors dual to the gradients,
 
 $$
-\sum_{\jmath} C_{\imath\jmath}\,k_\alpha^{\ \jmath}=0,\qquad \sum_{\jmath} C_{\imath\jmath}\,k_\beta^{\ \jmath}=0,
+\sum_{\jmath} C_{\imath\jmath}\,k_{\alpha,\jmath}=0,\qquad \sum_{\jmath} C_{\imath\jmath}\,k_{\beta,\jmath}=0,
 $$
 
 for every $\mu$, as one line of algebra shows: each term contains either $k_\alpha\cdot k_\alpha$, $k_\beta\cdot k_\beta$ or $k_\alpha\cdot k_\beta$, and the three vanish. The two vectors are the **legs** of $C$, and a two-form with two legs is said to be simple or decomposable.
@@ -114,7 +114,7 @@ $$
 G=\frac{x+iy}{z+r}=\tan\frac{\theta}{2}\,e^{i\theta_{\mathrm{azm}}},\qquad \beta=r'_t+r,\qquad C=dG\wedge d\beta .
 $$
 
-$G$ is the $f^+$ of the programme's fundamental static solution, the stereographic coordinate, written in the Cartesian form $f^+=(x_1+ix_2)/(r+x_3)$ there; and $\beta$ is an eikonal function with $\partial\beta\cdot\partial\beta=0$. The two gradients are
+$G$ is the $f_{+}$ of the programme's fundamental static solution, the stereographic coordinate, written in the Cartesian form $f_{+}=(x_1+ix_2)/(r+x_3)$ there; and $\beta$ is an eikonal function with $\partial\beta\cdot\partial\beta=0$. The two gradients are
 
 $$
 dG=\digamma_{\mathrm{amp}}\,(\vec u_\theta+i\vec u_{\mathrm{azm}}),\qquad \digamma_{\mathrm{amp}}=\frac{e^{i\theta_{\mathrm{azm}}}}{2r\cos^2(\theta/2)},\qquad d\beta=\vec u_t+\vec u_r .
@@ -193,7 +193,7 @@ The worked example, $C=dG\wedge d\beta$ with $G$ the stereographic coordinate an
 - [The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane](the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html), for the two halves of a complexified two-form, the projectors and the naming of the two signs.
 - [The Newman–Penrose Formalism in Biquaternionic Form](the-newman-penrose-formalism-in-biquaternionic-form.html), for the null tetrad as a frame of zero divisors, for the twelve spin coefficients $\kappa$ and $\sigma$ among them, and for the principal null directions as the roots of the Petrov quartic.
 - [The Differentiable Field: One Primary Equation and the Linear Sector of the Biquaternion Universe](the-differentiable-field-one-primary-equation-and-the-linear-sector.html), for the derivation route in which a differentiable function's null gradient generates the congruence, and where the theorem of this article is used as a classical link in the chain.
-- [The Algebrodynamical Programme](the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html), for the shear-free null congruences as the primary object, the Kerr congruence, the generating system, and the static eikonal solution $f^+$ that this article renames $G$.
+- [The Algebrodynamical Programme](the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html), for the shear-free null congruences as the primary object, the Kerr congruence, the generating system, and the static eikonal solution $f_{+}$ that this article renames $G$.
 - [Radiation from Accelerated Charges in Biquaternionic Form](radiation-from-accelerated-charges-in-biquaternionic-form.html), for the acceleration field that is null, transverse and a zero divisor, and for the retarded structure this article's static example does not have.
 - H. Bateman, *The Mathematical Analysis of Electrical and Optical Wave-Motion* (Cambridge University Press, 1915; Dover reprint 1955), for the representation of a null solution of Maxwell's equations as the exterior product of two eikonal gradients.
 - I. Robinson, "Null electromagnetic fields," *Journal of Mathematical Physics* **2** (1961) 290–291, and R. Penrose and W. Rindler, *Spinors and Space-Time*, Vol. 2 (Cambridge University Press, 1986), ch. 7, for the theorem that the principal null direction of a null field is geodesic and shear-free, known after Mariot and Robinson, and for its proof in the spinor calculus.

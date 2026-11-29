@@ -8,7 +8,7 @@ In the coupled theory the operator's symbol is the free symbol at a shifted four
 
 $$
 \sigma_{\mathrm{gco}}\bigl(\pi\bigr)=\underbrace{\bigl(-\pi^{2}\delta_{\imath\jmath}-\pi_{\imath}\pi_{\jmath}\bigr)}_{\text{the free symbol at }\pi}
-\;+\;\underbrace{\frac{i\varkappa}{h}\,F_{\Phi}{}^{\imath}{}_{\jmath}}_{\text{the obstruction}} ,
+\;+\;\underbrace{\frac{i\varkappa}{h}\,F_{\Phi,\imath\jmath}}_{\text{the obstruction}} ,
 \qquad
 \pi_{\imath}=h\nu_{\imath}-q A_{\imath} .
 $$
@@ -125,7 +125,7 @@ A two-form in four dimensions has rank four unless its invariants vanish, so the
 The coupled equation's symbol in the four-component reading is
 
 $$
-\sigma_{\mathrm{gco}}=\bigl(-\pi^{2}-4\pi^{2}\nu_m^{2}\bigr)\delta_{\imath\jmath}+\frac{i\varkappa}{h}F_{\Phi}{}^{\imath}{}_{\jmath}
+\sigma_{\mathrm{gco}}=\bigl(-\pi^{2}-4\pi^{2}\nu_m^{2}\bigr)\delta_{\imath\jmath}+\frac{i\varkappa}{h}F_{\Phi,\imath\jmath}
 -\pi_{\imath}\pi_{\jmath} ,
 $$
 

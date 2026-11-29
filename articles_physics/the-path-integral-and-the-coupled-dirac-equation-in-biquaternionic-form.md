@@ -82,9 +82,9 @@ with $\mathcal{F}$ the spin factor. The odd variables are integrated at fixed $x
 The two lines of the pair see conjugate connection terms. The $L$ line's operator is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$, whose connection entry is $\tilde A_\Phi^{\natural}=A_te_t-\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$. The two kernels therefore carry
 
 $$
-S_{\mathrm{gco}}^{R}[x]=-\!ϙ\!\int\bigl(A_t\,\mathrm{d}r'_t+\textstyle\sum_{\imath\in\{x,y,z\}} A_{\imath}\,\mathrm{d}r_{\imath}\bigr),
+S_{\mathrm{gco},R}[x]=-\!ϙ\!\int\bigl(A_t\,\mathrm{d}r'_t+\textstyle\sum_{\imath\in\{x,y,z\}} A_{\imath}\,\mathrm{d}r_{\imath}\bigr),
 \qquad
-S_{\mathrm{gco}}^{L}[x]=-\!ϙ\!\int\bigl(A_t\,\mathrm{d}r'_t-\textstyle\sum_{\imath\in\{x,y,z\}} A_{\imath}\,\mathrm{d}r_{\imath}\bigr),
+S_{\mathrm{gco},L}[x]=-\!ϙ\!\int\bigl(A_t\,\mathrm{d}r'_t-\textstyle\sum_{\imath\in\{x,y,z\}} A_{\imath}\,\mathrm{d}r_{\imath}\bigr),
 $$
 
 by the two definitions and nothing else. For a purely electric potential the two connection terms are equal, and the two lines accumulate the same phase. For a purely magnetic one they are opposite, and the two lines accumulate conjugate phases. The asymmetry is the conjugate operator's and not a choice, and it is the sum-over-histories reading of the element article's sentence that the conjugate entry is neither the negative of the entry nor a decomposition of it.
@@ -138,7 +138,7 @@ because each component of the connection is a central scalar and the two connect
 The kernel. Applying the identity to both lines of the pair gives
 
 $$
-\boxed{\;\mathcal S^{A}(x_f,x_i)=e^{-iϙ\tilde A_\Phi\cdot(\tilde R_{\Phi,f}-\tilde R_{\Phi,i})\frac{2\pi}{h}}\;\mathcal S^{0}(x_f,x_i)\;}
+\boxed{\;\mathcal S_{A}(x_f,x_i)=e^{-iϙ\tilde A_\Phi\cdot(\tilde R_{\Phi,f}-\tilde R_{\Phi,i})\frac{2\pi}{h}}\;\mathcal S_{0}(x_f,x_i)\;}
 $$
 
 for every constant potential, component by component, exactly. The result agrees with §*The One-Form and the Three Regimes*: a constant potential has zero field strength, its connection term is a boundary term along every path, and the boundary term is this phase. The two routes to the statement are independent — one differentiates the operator, the other sums over paths — and they agree, which is the consistency the two articles owe each other.
@@ -264,7 +264,7 @@ The curvature reaches the spin, and the semiclassical evaluation places it there
 | $F_{\imath\jmath}=\partial A_{\jmath}/\partial R_{\imath}-\partial A_{\imath}/\partial R_{\jmath}$ | Field strength; the curvature, and the only object that reaches the spin factor |
 | $\digamma_{\mathrm{flx}}$ | Flux through the loop two histories enclose |
 | $\mathcal S_L,\mathcal S_R$ | The two components of the coupled propagator, elements of $\mathbb{B}$ |
-| $\mathcal S^{A},\mathcal S^{0}$ | The kernels in a constant potential and in no potential |
+| $\mathcal S_{A},\mathcal S_{0}$ | The kernels in a constant potential and in no potential |
 | $\mathcal{F}[x]$ | Spin factor, the path-ordered algebra-valued weight |
 | $\Gamma$ | Real phase function; $\tilde A_\Phi=-\tilde\nabla_\Phi\Gamma$ for an exact potential |
 | $\theta_{\mathrm{cph}}=\frac{2\pi ϙ\Gamma}{h}$ | Connection angle |

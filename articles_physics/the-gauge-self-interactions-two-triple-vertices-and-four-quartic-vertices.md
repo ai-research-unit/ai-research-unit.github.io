@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\{3g,4g\}\subset-\tfrac14GG,\qquad\{\gamma WW,ZWW,W^4,WWAA,WWZZ,WWAZ\}\subset-\tfrac12W^+W^-\;}
+\boxed{\;\{3g,4g\}\subset-\tfrac14GG,\qquad\{\gamma WW,ZWW,W^4,WWAA,WWZZ,WWAZ\}\subset-\tfrac12W_{+}W_{-}\;}
 $$
 
 **Why eight and not six.** A count that begins at the electroweak sector finds six: two triple and four quartic. The gluon piece contributes two more, the three-gluon and four-gluon vertices, and they are the colour analogues of the first two. The census of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) separates the six electroweak structures, which is why the piece count is forty-seven, the family count four and the vertex count fifty-three.
@@ -62,12 +62,12 @@ with $c_{4V}$ one of the four entries of the table and the indices $\mu\nu$ on o
 
 | Structure | $c_{4V}$ | Written with $e$ and $\theta_W$ |
 |---|---|---|
-| $W^+W^-W^+W^-$ | $g^2$ | $e^2/\sin^4\theta_W$ is not the useful form; the coefficient is $g^2$ |
-| $W^+W^-AA$ | $e^2$ | $g^2\sin^2\theta_W$ |
-| $W^+W^-ZZ$ | $g^2\cos^2\theta_W$ | $e^2\cot^2\theta_W$ |
-| $W^+W^-AZ$ | $eg\cos\theta_W$ | $e^2\cot\theta_W$ |
+| $W_{+}W_{-}W_{+}W_{-}$ | $g^2$ | $e^2/\sin^4\theta_W$ is not the useful form; the coefficient is $g^2$ |
+| $W_{+}W_{-}AA$ | $e^2$ | $g^2\sin^2\theta_W$ |
+| $W_{+}W_{-}ZZ$ | $g^2\cos^2\theta_W$ | $e^2\cot^2\theta_W$ |
+| $W_{+}W_{-}AZ$ | $eg\cos\theta_W$ | $e^2\cot\theta_W$ |
 
-**The four coefficients are one product.** Each is the product of the two couplings that the corresponding pair of legs carries: the charged pair carries $g$ twice, through its two $W^3$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have. The $W^+W^-AZ$ entry is the cross term and carries one of each.
+**The four coefficients are one product.** Each is the product of the two couplings that the corresponding pair of legs carries: the charged pair carries $g$ twice, through its two $W^3$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have. The $W_{+}W_{-}AZ$ entry is the cross term and carries one of each.
 
 **The ratio test.** The four coefficients satisfy $c_{WWAA}c_{WWZZ}=c_{WWWZ}^2$, because the middle entry is a geometric mean. That identity is a one-line check that the four come from one square and not from four independent parameters.
 
@@ -112,7 +112,7 @@ with $c_{4V}$ one of the four entries of the table and the indices $\mu\nu$ on o
 
 ## Summary
 
-The four kinetic pieces contain eight interaction structures. The gluon piece contains the three-gluon and four-gluon vertices, with coefficients $g_s$ and $g_s^2$. The electroweak pieces contain the $\gamma W^+W^-$ and $ZW^+W^-$ triples, with $e$ and $g\cos\theta_W$, and the four quartics $W^4$, $WWAA$, $WWZZ$ and $WWAZ$, with $g^2$, $e^2$, $g^2\cos^2\theta_W$ and $eg\cos\theta_W$.
+The four kinetic pieces contain eight interaction structures. The gluon piece contains the three-gluon and four-gluon vertices, with coefficients $g_s$ and $g_s^2$. The electroweak pieces contain the $\gamma W_{+}W_{-}$ and $ZW^+W_{-}$ triples, with $e$ and $g\cos\theta_W$, and the four quartics $W^4$, $WWAA$, $WWZZ$ and $WWAZ$, with $g^2$, $e^2$, $g^2\cos^2\theta_W$ and $eg\cos\theta_W$.
 
 The eight are one family. The triples share a tensor structure and differ only in the coupling of the neutral leg; the quartics share a tensor structure and differ only in the product of the couplings of the two pairs. The four quartic coefficients satisfy a geometric-mean identity, which is the algebraic trace of their common origin in one square.
 

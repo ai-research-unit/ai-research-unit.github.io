@@ -64,7 +64,7 @@ with $T^{1},T^{2},T^{3}$ the weak isospin generators and $Y$ the hypercharge. Th
 
 **Proposition (the photon is the unbroken mixture).** The mixing angle is fixed by the single condition $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, and the unbroken direction is the electric charge.
 
-*Proof.* Before mixing the two neutral currents are $J^{3}$ and $J^{Y}$; the rotation by $\theta_W$ that makes one combination couple to a massless field is the one satisfying $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, and the orthogonal combination is the $Z$. The unbroken generator is $Q=Y+T_3$, and the field that carries it is the photon. Verified by diagonalising the neutral mass matrix and checking that one eigenvalue vanishes exactly at the stated angle.
+*Proof.* Before mixing the two neutral currents are $J_{3}$ and $J_{Y}$; the rotation by $\theta_W$ that makes one combination couple to a massless field is the one satisfying $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, and the orthogonal combination is the $Z$. The unbroken generator is $Q=Y+T_3$, and the field that carries it is the photon. Verified by diagonalising the neutral mass matrix and checking that one eigenvalue vanishes exactly at the stated angle.
 
 **Proposition (the three neutral states have three denominators).** The three neutral states of the weak spectrum are not degenerate, and their couplings differ by the three denominators that the two factors and their mixture supply.
 

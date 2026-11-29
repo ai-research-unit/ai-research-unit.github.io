@@ -47,10 +47,10 @@ $$
 
 with $s$ the lepton–proton centre-of-mass energy squared: $s=2ME$ for a fixed target, with $M$ the proton mass and $E$ the beam energy, and $s=4E_eE_p$ for a collider. The fixed-target form is therefore $Q^2=2MExy$, and it is the one to use below only when the target is at rest. The relation is worth keeping in mind because it is why a fixed-$x$ scan is a scan in $y$: raising $Q^2$ at fixed $x$ means raising the energy loss, and the kinematic ceiling is $y\le1$, hence $Q^2\le sx$ — the collider number in the next paragraph, not the fixed-target one, and the two differ by the factor $2E_p/M$.
 
-**Why $x$ is a fraction of null momentum.** Write the momenta in light-cone components, $p^\pm=(p^0\pm p^3)/\sqrt2$. A boost along the collision axis sends $p^+\to\digamma_{\mathrm{scl}} p^+$, $p^-\to\digamma_{\mathrm{scl}}^{-1}p^-$, and leaves $p\cdot q=p^+q^-+p^-q^+-\vec p_\perp\!\cdot\vec q_\perp$ unchanged. So $Q^2$ and the denominator $2p\cdot q$, and therefore $x$, are **invariant under the collinear boost**: $x$ does not care how fast the proton moves along the beam. That is the formal reason the parton picture is frame-independent, and the statement the parton model needs is that in a frame where $p^+$ is large, the struck parton carries a fraction $x$ of it,
+**Why $x$ is a fraction of null momentum.** Write the momenta in light-cone components, $p_{\pm}=(p^0\pm p^3)/\sqrt2$. A boost along the collision axis sends $p_{+}\to\digamma_{\mathrm{scl}} p_{+}$, $p_{-}\to\digamma_{\mathrm{scl}}^{-1}p_{-}$, and leaves $p\cdot q=p_{+}q^-+p_{-}q^+-\vec p_\perp\!\cdot\vec q_\perp$ unchanged. So $Q^2$ and the denominator $2p\cdot q$, and therefore $x$, are **invariant under the collinear boost**: $x$ does not care how fast the proton moves along the beam. That is the formal reason the parton picture is frame-independent, and the statement the parton model needs is that in a frame where $p_{+}$ is large, the struck parton carries a fraction $x$ of it,
 
 $$
-k^+=x\,p^+ ,
+k^+=x\,p_{+} ,
 \qquad\text{with}\qquad k^2\approx0 ,
 $$
 
@@ -218,7 +218,7 @@ $$
 \int_0^1\left(\bar u-\bar d\right)dx=\frac32\left(S_G-\frac13\right)=-0.147\pm0.039 ,
 $$
 
-that is, there is an excess of $\bar d$ over $\bar u$ of about $0.147$. This is a real result and not a failure of QCD: the asymmetry is what pion cloud models predict, since the proton can emit a $\pi^+$ (giving $\bar d$) more readily than a $\pi^-$ (giving $\bar u$). What fails is the *assumption* that the sea is symmetric, and the sum rule is the measurement that assumption was never entitled to.
+that is, there is an excess of $\bar d$ over $\bar u$ of about $0.147$. This is a real result and not a failure of QCD: the asymmetry is what pion cloud models predict, since the proton can emit a $\pi_{+}$ (giving $\bar d$) more readily than a $\pi_$ (giving $\bar u$). What fails is the *assumption* that the sea is symmetric, and the sum rule is the measurement that assumption was never entitled to.
 
 **What a failed sum rule is worth.** The Gottfried failure is the most useful kind of negative result: it does not weaken the framework, it measures a quantity the framework had assumed away. The article states it rather than quoting only the two sum rules that hold, because a list of confirmed predictions is not evidence unless the unconfirmed ones are listed beside them.
 
@@ -351,7 +351,7 @@ What factorisation does not say. It does not say the densities exist as probabil
 
 Three things, and two of them are negative.
 
-One: the null direction exists in the algebra. The whole construction rests on a light-cone decomposition, and a light-cone decomposition rests on a null direction. In $\mathbb{B}$ the null objects are the nilpotent elements, $\vec\Pi_{\mathrm{nil}}^2=0$, and their exponentials are exact unipotent elements, $\exp(h_t\vec\Pi_{\mathrm{nil}})=e_t+h_t\vec\Pi_{\mathrm{nil}}$ — the null rotations of [the photon article](the-photon-in-biquaternionic-form.html). So the algebra contains the collinear structure the parton model needs. The invariance of $x$ is a different element, though, and the distinction matters: $x$ is fixed by the collinear *dilation* $p^+\to\digamma_{\mathrm{cfm}} p^+$, which is the exponential of a bivector and a boost in the ordinary sense, while a null rotation rescales neither null component and leaves $x$ alone for the trivial reason. The parton model needs the dilation; the algebra has both. This is a real statement and it is small: the algebra hosts the kinematics.
+One: the null direction exists in the algebra. The whole construction rests on a light-cone decomposition, and a light-cone decomposition rests on a null direction. In $\mathbb{B}$ the null objects are the nilpotent elements, $\vec\Pi_{\mathrm{nil}}^2=0$, and their exponentials are exact unipotent elements, $\exp(h_t\vec\Pi_{\mathrm{nil}})=e_t+h_t\vec\Pi_{\mathrm{nil}}$ — the null rotations of [the photon article](the-photon-in-biquaternionic-form.html). So the algebra contains the collinear structure the parton model needs. The invariance of $x$ is a different element, though, and the distinction matters: $x$ is fixed by the collinear *dilation* $p_{+}\to\digamma_{\mathrm{cfm}} p_{+}$, which is the exponential of a bivector and a boost in the ordinary sense, while a null rotation rescales neither null component and leaves $x$ alone for the trivial reason. The parton model needs the dilation; the algebra has both. This is a real statement and it is small: the algebra hosts the kinematics.
 
 **Two, negative: it does not supply the constituents.** The triplet does not exist in $\mathbb{B}$, as [the ceiling article](the-compact-sector-of-the-biquaternions-is-u2.html) established and the QCD article restated. So the partons whose densities this article fits are not objects of the algebra at all. The densities are functions on $x$ that describe the distribution of things the algebra cannot host.
 
@@ -406,7 +406,7 @@ The framework supplies the null direction, and with it the light-cone decomposit
 | $y=p\cdot q/(p\cdot k)$ | Inelasticity, $Q^2=sxy$; $s=2ME$ fixed target, $4E_eE_p$ collider |
 | $e_f$ | Quark charge in units of $e$; the weight $e_f^2$ in $F_2$ |
 | $L_{\imath\jmath}$ | Lepton tensor, $2(\nu_{\imath} k'_{\jmath}+\nu_{\jmath} k'_{\imath}-g_{\imath\jmath}k\cdot k')$ |
-| $p^\pm=(p^0\pm p^3)/\sqrt2$ | Light-cone components; $x=k^+/p^+$ |
+| $p_{\pm}=(p^0\pm p^3)/\sqrt2$ | Light-cone components; $x=k^+/p_{+}$ |
 | $F_L=F_2\left(1+\tfrac{4M^2x^2}{Q^2}\right)-2xF_1$ | Longitudinal structure function; $R=F_L/(2xF_1)$, and $F_L=0$ for massless spin-$\tfrac12$ at leading order |
 | $z$, $\xi$ | Momentum fraction in the splitting ($z$) and in the convolution ($\xi$) |
 | $c_2$ | Two-loop coefficient of the Gross–Llewellyn Smith sum rule, $\tfrac{55}{12}-\tfrac13N_f$ |

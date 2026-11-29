@@ -63,7 +63,7 @@ and the replacement is the whole of the coupling.
 Varying $\theta_{\mathrm{pha}}$. The phase appears in the derivative term through the covariant gradient and in the mass term's invariant. The invariant is $\langle\tilde A\rangle_\natural=\tilde A\tilde A^{\natural}$, and a central phase leaves it unchanged: the conjugate carries the opposite phase and the two commute. So the shift of the phase is a symmetry of the action, with the connection shifted to compensate, and Noether's theorem gives a conserved current.
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}_{\mathrm{chg}}=0,
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath,\mathrm{chg}}=0,
 \qquad
 J_{\mathrm{chg}}\ \text{the phase's conjugate current}.
 $$

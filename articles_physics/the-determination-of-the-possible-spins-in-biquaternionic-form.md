@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The observed elementary particles carry spin $0$, $\tfrac12$ or $1$: the Higgs is a scalar, the quarks and leptons are spinors, and the photon, the $W^\pm$, the $Z$ and the gluons are vectors. No observed elementary particle carries another spin. This article asks what the biquaternion framework says about that list, and what it does not say.
+The observed elementary particles carry spin $0$, $\tfrac12$ or $1$: the Higgs is a scalar, the quarks and leptons are spinors, and the photon, the $W_{\pm}$, the $Z$ and the gluons are vectors. No observed elementary particle carries another spin. This article asks what the biquaternion framework says about that list, and what it does not say.
 
 The answer has two parts. The algebraic part is the companion article *From the Spin to the Carriers and the Closures*, which classifies the carriers, defines the spin and separates, in §*The Quadratic Element*, the definition from the two signs that go by the same name. It states that $\mathbb{B}$ carries exactly three carriers, of representation-space dimensions $1$, $2$ and $3$, distributed over **two** actions: the centre and the traceless part under conjugation, the ideals under left multiplication. The physical part is the interpretation of the three as the scalar, the spinor and the vector.
 
@@ -137,7 +137,7 @@ $$
 
 which give $C=2\,\frac{h^{2}}{4\pi^{2}}$ on all three states. The value is $\frac{h^{2}}{4\pi^{2}}\,s\,(s+1)$ at $s=1$. There are three states.
 
-**The physical interpretation.** A vector field. In the rest frame of a massive vector the three weights are the three polarizations. For a massless one the longitudinal state is removed and two helicities remain. The photon, the $W^\pm$, the $Z$ and the gluons are the observed instances.
+**The physical interpretation.** A vector field. In the rest frame of a massive vector the three weights are the three polarizations. For a massless one the longitudinal state is removed and two helicities remain. The photon, the $W_{\pm}$, the $Z$ and the gluons are the observed instances.
 
 **The massless count and the cone.** The two helicities are the self-dual and the anti-self-dual halves of the field strength, $\vec E+i c\vec B$ and $\vec E-i c\vec B$. The removed state is the longitudinal direction $\vec u_\Phi$, the unit vector along the momentum, which is the helicity-zero eigenvector. The algebra exhibits the third eigenvector; it does not remove it. The removal is a fixing condition, and the principle that fixes the representative is imported.
 

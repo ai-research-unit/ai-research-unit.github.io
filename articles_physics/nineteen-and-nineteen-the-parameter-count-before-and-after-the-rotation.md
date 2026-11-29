@@ -111,7 +111,7 @@ so the reformulation is not more parsimonious than the model it reformulates; it
 **Three ways a count can fail, and none of them happens here.**
 
 - A piece with no coefficient. Every quadratic piece carries one and every interaction carries one; [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) maps them.
-- A coefficient shared by two pieces in one description and not in the other. The $W^+W^-ZZ$ vertex is fixed by $e$ and $\theta_W$ in the broken phase and by $g$ and $g_{\mathrm Y}$ in the symmetric one; the sharing is the same sharing under the map.
+- A coefficient shared by two pieces in one description and not in the other. The $W_{+}W_{-}ZZ$ vertex is fixed by $e$ and $\theta_W$ in the broken phase and by $g$ and $g_{\mathrm Y}$ in the symmetric one; the sharing is the same sharing under the map.
 - A parameter multiplying nothing in one description and something in the other. $\theta_{\mathrm{QCD}}$ multiplies nothing in both, because the operator is a total derivative before and after the breaking.
 
 **The structural reason the counts agree.** The rotation is an invertible change of basis in the space of fields, and a change of basis cannot change the number of independent coefficients of a function of those fields. The count is a property of the function, and the two descriptions are two writings of one function.

@@ -209,13 +209,13 @@ Two remarks belong to the notation. The first is that the source's statement tha
 The source's equation (20) encodes the angular factor as one element. Its two coefficients are defined beside that equation as the radicals $C_{l1}=\sqrt{l\pm m_j+\tfrac12}$ and $C_{l2}=\sqrt{l\mp m_j+\tfrac12}$, and its equation (25) calls the $C_n$ the Clebsch–Gordan coefficients of the case; the prefactor is $1/\sqrt2$ where the standard harmonic carries $1/\sqrt{2l+1}$, so on normalised harmonics the source's angular element has squared norm $(2l+1)/2$ rather than $1$. With $C_1$ and $C_2$ left as the source's two numbers, the encoding is the single element
 
 $$
-\frac{1}{\sqrt2}\left(C_1Y_l^{s_{\mathrm{tot},r_z}-\frac12}e_t - iC_1Y_l^{s_{\mathrm{tot},r_z}-\frac12}\vec e_x - C_2Y_l^{s_{\mathrm{tot},r_z}+\frac12}\vec e_y - iC_2Y_l^{s_{\mathrm{tot},r_z}+\frac12}\vec e_z\right),
+\frac{1}{\sqrt2}\left(C_1Y_{l,s_{\mathrm{tot},r_z}-\frac12}e_t - iC_1Y_{l,s_{\mathrm{tot},r_z}-\frac12}\vec e_x - C_2Y_{l,s_{\mathrm{tot},r_z}+\frac12}\vec e_y - iC_2Y_{l,s_{\mathrm{tot},r_z}+\frac12}\vec e_z\right),
 $$
 
 that is, on any values of the two harmonics,
 
 $$
-C_1Y_l^{s_{\mathrm{tot},z}-\frac12}\,q_+ + C_2Y_l^{s_{\mathrm{tot},z}+\frac12}\,q_- ,
+C_1Y_{l,s_{\mathrm{tot},z}-\frac12}\,q_+ + C_2Y_{l,s_{\mathrm{tot},z}+\frac12}\,q_- ,
 $$
 
 the expansion of the angular element in the source's own two states, with the two components of the pair as its coefficients. So the encoding is faithful and its convention is the same one the states of the previous sections are written in.
@@ -248,10 +248,10 @@ Its closed-form solution is given by the source as Laguerre polynomials in $\rho
 
 $$
 \begin{aligned}
-\rho(\theta,\theta_{\mathrm{azm}})=\frac{1}{r^2}\Bigl(&C_1^2\left\lvert Y_{\imath}^{s_{\mathrm{tot},z}-\frac12}\right\rvert^2F(r)^2
-+C_2^2\left\lvert Y_{\imath}^{s_{\mathrm{tot},z}+\frac12}\right\rvert^2F(r)^2\\
-&+C_3^2\left\lvert Y_{-k}^{s_{\mathrm{tot},z}-\frac12}\right\rvert^2G(r)^2
-+C_4^2\left\lvert Y_{-k}^{s_{\mathrm{tot},z}+\frac12}\right\rvert^2G(r)^2\Bigr),
+\rho(\theta,\theta_{\mathrm{azm}})=\frac{1}{r^2}\Bigl(&C_1^2\left\lvert Y_{\imath,s_{\mathrm{tot},z}-\frac12}\right\rvert^2F(r)^2
++C_2^2\left\lvert Y_{\imath,s_{\mathrm{tot},z}+\frac12}\right\rvert^2F(r)^2\\
+&+C_3^2\left\lvert Y_{-k,s_{\mathrm{tot},z}-\frac12}\right\rvert^2G(r)^2
++C_4^2\left\lvert Y_{-k,s_{\mathrm{tot},z}+\frac12}\right\rvert^2G(r)^2\Bigr),
 \end{aligned}
 $$
 
@@ -409,7 +409,7 @@ The older formulation appears once, in §*The Legacy Pauli Gamma Formulation*. T
 | $\tfrac12(-\vec e_y - i\vec e_z)$ | The square-zero element $q_-/\sqrt2$ |
 | $D(n,\theta) = e_t\cos\frac{\theta}{2} - i(q_p\cdot n)\sin\frac{\theta}{2}$, $q_p\cdot n=-i(\vec e\cdot n)$ | The source's rotation operator; a unit-norm element |
 | $S_\pm = S_x \pm iS_y$ | The source's ladder operators; $S_- = S_+^{*}$ |
-| $Y_l^{s_{\mathrm{tot},z}\pm\frac12}$, $C_1, \dots, C_4$ | The angular harmonics and the source's coefficients, the radicals $C_{l1},C_{l2}$ beside its (20), called Clebsch–Gordan in its (25) |
+| $Y_{l,s_{\mathrm{tot},z}\pm\frac12}$, $C_1, \dots, C_4$ | The angular harmonics and the source's coefficients, the radicals $C_{l1},C_{l2}$ beside its (20), called Clebsch–Gordan in its (25) |
 | $\sqrt2\,q_+ = e_t - i\vec e_x$, $\sqrt2\,q_- = -\vec e_y - i\vec e_z$ | The two fixed elements in which the radial pair $(F,G)$ is borne |
 | $F(r), G(r)$ | Radial functions; closed forms recorded, not verified |
 | $k$, $za_0$, $a_0$, $\rho = Cr$, $s$ | Dirac–Coulomb quantum number, Coulomb coupling, its constant, radial variable and exponent |

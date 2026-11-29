@@ -76,7 +76,7 @@ What a history does not carry. The free polar article's placement table stands u
 The kernel is the free one times a central phase. The companion's §*The Exact Kernel in a Field-Free Potential* gives
 
 $$
-\mathcal S^{A}(x_f,x_i)=e^{-iϙ\tilde A_\Phi\cdot(\tilde R_{\Phi,f}-\tilde R_{\Phi,i})\frac{2\pi}{h}}\,\mathcal S^{0}(x_f,x_i)
+\mathcal S_{A}(x_f,x_i)=e^{-iϙ\tilde A_\Phi\cdot(\tilde R_{\Phi,f}-\tilde R_{\Phi,i})\frac{2\pi}{h}}\,\mathcal S_{0}(x_f,x_i)
 $$
 
 for every field-free potential, component by component and exactly. A central phase multiplies an element without touching its non-central part, so the word transforms as
@@ -219,7 +219,7 @@ The division of labour is the polar form's contribution: the charge enters the a
 | $S_{\mathrm{gco}}[x]=-ϙ\!\int\tilde A_\Phi\cdot\mathrm{d}\tilde R_\Phi$ | The connection term of the worldline action |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_\Phi$ | Covariant wavevector; the one that names the boost |
 | $\digamma_{\mathrm{flx}}$ | Flux through the loop two histories enclose |
-| $\mathcal S^{A}$, $\mathcal S^{0}$ | Kernel in a constant potential, and free kernel |
+| $\mathcal S_{A}$, $\mathcal S_{0}$ | Kernel in a constant potential, and free kernel |
 | $\mathcal{F}[x]$ | Spin factor, the path-ordered algebra-valued weight |
 | $e^{-\frac{2\pi iϙ\tilde A_\Phi\cdot\Delta_\Phi\tilde R_\Phi}{h}}$ | The central phase of a field-free potential; the whole of its effect |
 | $\theta_{\mathrm{act}}$ | Action over $\frac{h}{2\pi}$, reduced into the word's range |

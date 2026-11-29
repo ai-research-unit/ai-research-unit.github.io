@@ -178,7 +178,7 @@ $$
 
 an outer product of four vectors in three dimensions. Its rank is therefore at most three, and it is exactly three wherever the four vectors $\partial\vec A/\partial q_i$ span $\mathbb{R}^3$, which they do at a generic point of the branch. So there is one null direction, and the chart has one primary constraint.
 
-The null direction is the scalar potential. The four derivatives of $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}$ along the branch are not independent: the combination that changes $\varrho$ and $\theta_{\mathrm{rpd}}$ while holding the product $\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}$ fixed leaves $\vec A$ unchanged and changes $a'_t=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}$. That combination is the null vector, and it is exactly the direction in which the field changes by the gradient of a function of time — the primary constraint $\pi^0=0$ of the vector field, written in the chart's letters.
+The null direction is the scalar potential. The four derivatives of $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}$ along the branch are not independent: the combination that changes $\varrho$ and $\theta_{\mathrm{rpd}}$ while holding the product $\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}$ fixed leaves $\vec A$ unchanged and changes $a'_t=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}$. That combination is the null vector, and it is exactly the direction in which the field changes by the gradient of a function of time — the primary constraint $\pi_=0$ of the vector field, written in the chart's letters.
 
 The Lorenz condition is the secondary constraint. Preserving the primary constraint in time produces the Lorenz condition, which in the chart is the single scalar equation displayed in the polar article. So the pair is second class, the physical count is three, and the chart's four parameters lose one on shell. That is the same count as the polarizations, and the same count as the element form's.
 
@@ -188,7 +188,7 @@ No multipliers for the invertibles, and no escape from the constraint. The two s
 | --- | --- | --- | --- |
 | unit condition of the frame (velocity) | automatic | automatic, by the word | one multiplier |
 | unit spin direction | absent | absent | three multipliers $A_1,A_2,A_3$ |
-| primary constraint | $\pi^0=0$ | rank-three Hessian | rank-three Hessian |
+| primary constraint | $\pi_=0$ | rank-three Hessian | rank-three Hessian |
 | secondary constraint | Lorenz | Lorenz | Lorenz |
 
 The chart's gain is the first row: the boost is parametrized, not constrained, so its unit condition costs nothing, and the count it saves is one, not three. The second row is not a comparison at all — the material sector has no spin direction — and it is there exactly to say that the three multipliers usually quoted for Takabayasi are the price of a spin, not the price of a frame. The chart's non-gain is the third and fourth rows: the vector field's own constraints are untouched, and any claim that the polar form removes them would be false. This is the honest ledger, and it is the opposite of the Schrödinger case, where the *action* is first order and the constraints are the momenta's vanishing.

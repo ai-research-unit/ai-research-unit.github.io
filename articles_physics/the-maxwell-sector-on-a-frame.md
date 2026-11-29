@@ -14,7 +14,7 @@ Three findings, and the numbers are given below.
 
 **The trace is the diagnostic.** $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath} G_{\imath,\jmath}\Pi_{\imath\jmath}=2W$ in all three frames, independent of the frame, while the metric stress is traceless for any antisymmetric $F$ whatever the frame. An object whose $g$-trace is twice the energy density is not the electromagnetic stress; the departure is the leg-length factor, and it is invisible in the flat frame because there the legs are units.
 
-**What survives.** The covariant statement survives, and it is the metric formula $T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14 g_{\imath\jmath}\sum_{a,b}\varepsilon_{a}\varepsilon_{b}F_{a,b} F_{a,b}$, which needs $G$ and therefore lives in the frame's frame-measure and not in one algebra element. And the physics survives in a form worth stating: the electromagnetic stress is not a perfect fluid at all — it is a null dust with stress along the propagation direction and none across it — so the radiation equation of state $p=\rho/3$ is the isotropic average and not the local stress.
+**What survives.** The covariant statement survives, and it is the metric formula $T_{\imath\jmath}=F_{\imath a}\sum_{a}\varepsilon_{a}F_{\jmath a}-\tfrac14 g_{\imath\jmath}\sum_{a,b}\varepsilon_{a}\varepsilon_{b}F_{a,b} F_{a,b}$, which needs $G$ and therefore lives in the frame's frame-measure and not in one algebra element. And the physics survives in a form worth stating: the electromagnetic stress is not a perfect fluid at all — it is a null dust with stress along the propagation direction and none across it — so the radiation equation of state $p=\rho/3$ is the isotropic average and not the local stress.
 
 ## Conventions
 
@@ -89,7 +89,7 @@ Now replace the units by the frame's legs, $e_{\imath}\mapsto\tilde E_{\Phi,\ima
 
 *The ratio.* In the flat frame the ratio is exactly $\pm1$ in every entry: the construction is the stress up to the sign pattern of the dressing. In the diagonal frame $\lvert\Pi/T\rvert$ lies between $1.10$ and $1.65$; in the general frame it lies between $0.43$ and $1.94$, and two of the sixteen entries fall below $1$. The spread is not a numerical artefact — it is the leg scales entering — and on a frame far enough from orthonormal the ratio crosses $1$ downwards, so the bilinear is not even a uniform rescaling of the stress.
 
-*The trace.* The final column is $0$ in all three frames, and it is worth being clear about what that does and does not show. $T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14g_{\imath\jmath}F^{2}$ is traceless identically, for any antisymmetric $F$ in any frame, so the column certifies that the object compared against is the metric formula and nothing more. The evidence about the field is elsewhere: for a plane wave the eigenvalues are $(0,0,0,2W)$ and the rank is $1$. $\Pi$'s $g$-trace, by contrast, is $+1.84=2W$ in all three frames, unchanged by the frame — which is the level at which the two arrays are simply different objects.
+*The trace.* The final column is $0$ in all three frames, and it is worth being clear about what that does and does not show. $T_{\imath\jmath}=F_{\imath a}\sum_{a}\varepsilon_{a}F_{\jmath a}-\tfrac14g_{\imath\jmath}F^{2}$ is traceless identically, for any antisymmetric $F$ in any frame, so the column certifies that the object compared against is the metric formula and nothing more. The evidence about the field is elsewhere: for a plane wave the eigenvalues are $(0,0,0,2W)$ and the rank is $1$. $\Pi$'s $g$-trace, by contrast, is $+1.84=2W$ in all three frames, unchanged by the frame — which is the level at which the two arrays are simply different objects.
 
 *The symmetry.* $\Pi$ is not symmetric in any frame, including the flat one. The asymmetry is the dressing's, and it is a statement about index placement rather than about the frame.
 
@@ -104,7 +104,7 @@ whereas the stress involves the inverse metric and is not. The frame's legs are 
 **The repair, and it is not algebraic.** The object that transports is
 
 $$
-T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14\,g_{\imath\jmath}\,\sum_{a,b}\varepsilon_{a}\varepsilon_{b}F_{a,b} F_{a,b},
+T_{\imath\jmath}=F_{\imath a}\sum_{a}\varepsilon_{a}F_{\jmath a}-\tfrac14\,g_{\imath\jmath}\,\sum_{a,b}\varepsilon_{a}\varepsilon_{b}F_{a,b} F_{a,b},
 $$
 
 which is traceless identically — for any antisymmetric $F$, in any frame — and reduces to the corpus's bilinear on the orthonormal frame up to the sign pattern. It needs $G_{\imath\jmath}$ for the contractions, so it is a metric formula written in the frame's letters and not a single element's scalar part. The passage from the corpus's bilinear to it is the passage from one algebra element to a frame, which is the same passage that the count $10>8$ forces on the source in general.
@@ -115,7 +115,7 @@ which is traceless identically — for any antisymmetric $F$, in any frame — a
 
 1. The corpus's bigeneral bilinear is exactly the electromagnetic stress on an orthonormal frame, up to a fixed sign pattern of index placement: ratio $\pm1$ entrywise, verified.
 2. It does not transport. On a frame with leg scales $1.03$–$1.07$ the ratio's modulus spreads over $[1.10,1.65]$; on a general frame it spans $[0.43,1.94]$. $\Pi$'s $g$-trace stays $2W$ while the stress's is identically zero.
-3. The metric formula $T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14g_{\imath\jmath}F^{2}$ is the transporting object, is traceless in every frame tested, and agrees with the bilinear on the orthonormal frame.
+3. The metric formula $T_{\imath\jmath}=F_{\imath a}\sum_{a}\varepsilon_{a}F_{\jmath a}-\tfrac14g_{\imath\jmath}F^{2}$ is the transporting object, is traceless in every frame tested, and agrees with the bilinear on the orthonormal frame.
 4. The local electromagnetic stress is a null dust, rank one along the wave vector, and $p=\rho/3$ is its isotropic average.
 
 **Left open.**
@@ -143,7 +143,7 @@ The physics that survives the passage is worth more than the algebra that does n
 | $W$ | $\tfrac12(\epsilon E^{2}+\mu^{-1}B^{2})$, the energy density |
 | $\vec S$ | $\vec E\times\vec H$, the Poynting vector |
 | $\sigma_{\imath\jmath}$ | the Maxwell stress |
-| $T_{\imath\jmath}$ | $F_{\imath a}F_{\jmath}{}^{a}-\tfrac14g_{\imath\jmath}F^{2}$, the transporting stress |
+| $T_{\imath\jmath}$ | $F_{\imath a}\sum_{a}\varepsilon_{a}F_{\jmath a}-\tfrac14g_{\imath\jmath}F^{2}$, the transporting stress |
 | $g_{\imath\jmath},\ G_{\imath\jmath}$ | Gram matrix and its inverse |
 
 ## Further Reading

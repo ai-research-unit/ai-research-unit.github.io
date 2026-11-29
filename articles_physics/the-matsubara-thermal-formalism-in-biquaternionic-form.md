@@ -207,7 +207,7 @@ in which $A$ is the spectral function and the discrete frequencies $\omega_n$ ar
 
 **Continuation.** The retarded and advanced functions are the boundary values
 $$
-G^{R/A}(\omega) = G(\omega\pm i\epsilon),
+G_{R/A}(\omega) = G(\omega\pm i\epsilon),
 $$
 and the passage from the discrete grid to the real axis is the **analytic continuation** $i\omega_n\to\omega+i\epsilon$. The KMS relation is what makes the continuation well posed: it is the statement that $G(z)$ is analytic in the strip $0<\mathrm{Im}\,z<\beta$ up to the physical cut, and the strip's width is the thermal-circle circumference. In the framework the strip is a strip in the complexified material time, as in *The Unruh Effect in Biquaternionic Form*, and the continuation from the grid to the real axis is a movement within the material-sector complexification; the algebra supplies the direction, the standard theory supplies the theorem that the boundary value is the response function.
 

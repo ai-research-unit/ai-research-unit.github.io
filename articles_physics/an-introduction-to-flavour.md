@@ -197,7 +197,7 @@ The branching ratios are the fingerprint, and they are what a detector measures.
 
 The muon's single channel is why it is the cleanest laboratory in the model. One final state means one width, one lifetime, and no channel-dependent correction. Every precision statement about lepton universality is a statement about that single channel.
 
-Production is the other half of the pattern. Strong and electromagnetic production conserve the label, so a flavour is made in pairs: $e^+e^-\to\mu^+\mu^-$, $\to c\bar c$, $\to b\bar b$. A single muon cannot be produced without a $\mu^+$, which is why the thresholds that reveal a new flavour are pair thresholds.
+Production is the other half of the pattern. Strong and electromagnetic production conserve the label, so a flavour is made in pairs: $e^+e^-\to\mu^+\mu_{-}$, $\to c\bar c$, $\to b\bar b$. A single muon cannot be produced without a $\mu_{+}$, which is why the thresholds that reveal a new flavour are pair thresholds.
 
 ## How Each Handle Is Seen
 
@@ -218,13 +218,13 @@ That is the empirical shape of the tripling, and it matches *Why the Index Is In
 
 ## The One Sharp Prediction: Sameness
 
-Because the three columns couple identically, the $Z$ must decay into $e^+e^-$, $\mu^+\mu^-$ and $\tau^+\tau^-$ at the same rate. Measured at LEP:
+Because the three columns couple identically, the $Z$ must decay into $e^+e^-$, $\mu_{+}\mu_{-}$ and $\tau_{+}\tau_{-}$ at the same rate. Measured at LEP:
 
 | channel | width (J) | ratio to the electron channel |
 |---|---|---|
 | $Z\to e^+e^-$ | $1.3456\times10^{-11}$ | $1$ |
-| $Z\to\mu^+\mu^-$ | $1.3457\times10^{-11}$ | $1.00011$ |
-| $Z\to\tau^+\tau^-$ | $1.3472\times10^{-11}$ | $1.00121$ |
+| $Z\to\mu^+\mu_{-}$ | $1.3457\times10^{-11}$ | $1.00011$ |
+| $Z\to\tau^+\tau_{-}$ | $1.3472\times10^{-11}$ | $1.00121$ |
 
 Two parts in a thousand, on a quantity the model says is exactly equal. The residual is understood as mass-dependent radiation, so the agreement is complete.
 

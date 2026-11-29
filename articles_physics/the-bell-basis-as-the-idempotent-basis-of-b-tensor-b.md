@@ -86,8 +86,8 @@ This is a **vector-space** identification only: the algebra product on $\mathbb{
 |---|---|---|
 | $\lvertΞ^{+}\rangle$ | $\tfrac{1}{\sqrt2}(\lvert00\rangle+\lvert11\rangle)$ | $\tfrac{1}{\sqrt2}(e_t+\vec e_z)$ |
 | $\lvertΞ^{-}\rangle$ | $\tfrac{1}{\sqrt2}(\lvert00\rangle-\lvert11\rangle)$ | $\tfrac{1}{\sqrt2}(e_t-\vec e_z)$ |
-| $\lvert\tilde{Ξ}^+\rangle$ | $\tfrac{1}{\sqrt2}(\lvert01\rangle+\lvert10\rangle)$ | $\tfrac{1}{\sqrt2}(\vec e_x+\vec e_y)$ |
-| $\lvert\tilde{Ξ}^-\rangle$ | $\tfrac{1}{\sqrt2}(\lvert01\rangle-\lvert10\rangle)$ | $\tfrac{1}{\sqrt2}(\vec e_x-\vec e_y)$ |
+| $\lvert\tilde{Ξ}_\rangle$ | $\tfrac{1}{\sqrt2}(\lvert01\rangle+\lvert10\rangle)$ | $\tfrac{1}{\sqrt2}(\vec e_x+\vec e_y)$ |
+| $\lvert\tilde{Ξ}_\rangle$ | $\tfrac{1}{\sqrt2}(\lvert01\rangle-\lvert10\rangle)$ | $\tfrac{1}{\sqrt2}(\vec e_x-\vec e_y)$ |
 
 At the level of state vectors the four Bell states are therefore the four combinations $\tfrac{1}{\sqrt2}(e_{\imath}\pm e_{\jmath})$ for the unit pairs $\{e_t,\vec e_z\}$ and $\{\vec e_x,\vec e_y\}$. This is the form in which they arise from the division of one particle in the mereological interpretation of the companion article *Entangled Subsystems in the Biquaternion Framework*, where the state is created by a split and the split is a division in the sense of *Mereology and Collective Set Theory*.
 
@@ -108,8 +108,8 @@ and, when it is normalised, its concurrence is $2\lvert c_1c_4-c_2c_3\rvert$. Th
 In the standard Hilbert-space formulation, the four Bell states of two spin-$\tfrac{1}{2}$ particles are
 
 $$
-|Ξ^{\pm}\rangle=\frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle\pm|\downarrow\downarrow\rangle\right),\qquad
-|\tilde{Ξ}^{\pm}\rangle=\frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle\pm|\downarrow\uparrow\rangle\right).
+|Ξ_{\pm}\rangle=\frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle\pm|\downarrow\downarrow\rangle\right),\qquad
+|\tilde{Ξ}_{\pm}\rangle=\frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle\pm|\downarrow\uparrow\rangle\right).
 $$
 
 In the biquaternion formulation each is an idempotent of $\mathbb{B}\otimes\mathbb{B}$. Following *Exercise: The Correlation Function of the Bell States*, write
@@ -128,10 +128,10 @@ There are exactly four such triples, and they correspond to the four Bell states
 
 | Bell state | $\epsilon=(\epsilon_1,\epsilon_2,\epsilon_3)$ | Biquaternion idempotent $\tilde\Pi_{\mathrm{id},\epsilon}$ |
 |---|---|---|
-| $\lvert\tilde{Ξ}^-\rangle$ | $(+1,+1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t+\vec e_x\otimes \vec e_x+\vec e_y\otimes \vec e_y+\vec e_z\otimes \vec e_z)$ |
+| $\lvert\tilde{Ξ}_\rangle$ | $(+1,+1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t+\vec e_x\otimes \vec e_x+\vec e_y\otimes \vec e_y+\vec e_z\otimes \vec e_z)$ |
 | $\lvertΞ^{+}\rangle$ | $(-1,+1,-1)$ | $\tfrac{1}{4}(e_t\otimes e_t-\vec e_x\otimes \vec e_x+\vec e_y\otimes \vec e_y-\vec e_z\otimes \vec e_z)$ |
 | $\lvertΞ^{-}\rangle$ | $(+1,-1,-1)$ | $\tfrac{1}{4}(e_t\otimes e_t+\vec e_x\otimes \vec e_x-\vec e_y\otimes \vec e_y-\vec e_z\otimes \vec e_z)$ |
-| $\lvert\tilde{Ξ}^+\rangle$ | $(-1,-1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t-\vec e_x\otimes \vec e_x-\vec e_y\otimes \vec e_y+\vec e_z\otimes \vec e_z)$ |
+| $\lvert\tilde{Ξ}_\rangle$ | $(-1,-1,+1)$ | $\tfrac{1}{4}(e_t\otimes e_t-\vec e_x\otimes \vec e_x-\vec e_y\otimes \vec e_y+\vec e_z\otimes \vec e_z)$ |
 
 The first row is the singlet idempotent $\tilde\Pi_{\mathrm{id,singlet}}$ already fixed by the entangled-subsystems article; the other three rows are its companions. *Exercise: The Correlation Function of the Bell States* verified that each $\tilde\Pi_{\mathrm{id},\epsilon}$ with $\epsilon_1\epsilon_2\epsilon_3=+1$ is idempotent and of unit weight, so we do not repeat that computation. Two further properties are worth recording.
 
@@ -157,7 +157,7 @@ $$
 \tilde\Pi_{\mathrm{id},\epsilon}\;\longmapsto\;\tfrac{1}{4}\left(I\otimes I-\epsilon_1\,\sigma_1\otimes\sigma_1-\epsilon_2\,\sigma_2\otimes\sigma_2-\epsilon_3\,\sigma_3\otimes\sigma_3\right),
 $$
 
-which is exactly the standard Bell projector for the sign pattern in the table. For example, the singlet $\epsilon=(+1,+1,+1)$ gives $\tfrac14(I\otimes I-\sum_{\imath}\sigma_{\imath}\otimes\sigma_{\imath})$, the projector onto $|\tilde{Ξ}^-\rangle$, in agreement with the entangled-subsystems article. The general idempotency condition $\epsilon_1\epsilon_2\epsilon_3=+1$ is the algebraic reflection of the fact that there are exactly four Bell states.
+which is exactly the standard Bell projector for the sign pattern in the table. For example, the singlet $\epsilon=(+1,+1,+1)$ gives $\tfrac14(I\otimes I-\sum_{\imath}\sigma_{\imath}\otimes\sigma_{\imath})$, the projector onto $|\tilde{Ξ}_\rangle$, in agreement with the entangled-subsystems article. The general idempotency condition $\epsilon_1\epsilon_2\epsilon_3=+1$ is the algebraic reflection of the fact that there are exactly four Bell states.
 
 ## Orthogonality and Completeness
 
@@ -261,10 +261,10 @@ Equivalently, $\tilde\Pi_{\mathrm{id},\epsilon}$ is a joint eigen-idempotent of 
 
 | Bell state | $\epsilon=(\epsilon_1,\epsilon_2,\epsilon_3)$ | $S_1=-\vec e_x\otimes \vec e_x$ | $S_3=-\vec e_z\otimes \vec e_z$ |
 |---|---|---|---|
-| $\lvert\tilde{Ξ}^-\rangle$ | $(+1,+1,+1)$ | $-1$ | $-1$ |
+| $\lvert\tilde{Ξ}_\rangle$ | $(+1,+1,+1)$ | $-1$ | $-1$ |
 | $\lvertΞ^{+}\rangle$ | $(-1,+1,-1)$ | $+1$ | $+1$ |
 | $\lvertΞ^{-}\rangle$ | $(+1,-1,-1)$ | $-1$ | $+1$ |
-| $\lvert\tilde{Ξ}^+\rangle$ | $(-1,-1,+1)$ | $+1$ | $-1$ |
+| $\lvert\tilde{Ξ}_\rangle$ | $(-1,-1,+1)$ | $+1$ | $-1$ |
 
 The four eigenvalue pairs $(-\epsilon_1,-\epsilon_3)$ are all distinct, so the joint spectrum of $\{S_1,S_3\}$ is non-degenerate. In the language of quantum measurement, $\{S_1,S_3\}$ is a **complete set of commuting observables** (a CSCO), and the Bell idempotents are exactly the elements of its joint eigenbasis. The statement "the Bell basis is the eigenbasis of the stabiliser operators" is therefore not an analogy: it is the statement that a two-element CSCO of tensor-product observables has the four Bell idempotents as its spectral resolution.
 

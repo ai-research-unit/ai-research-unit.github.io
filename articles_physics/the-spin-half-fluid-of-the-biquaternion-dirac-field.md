@@ -206,7 +206,7 @@ $$
 \omega_{\imath\jmath}=\omega_{\mathrm{vrt},\imath\jmath}
 +\bigl(v_{\Phi,\imath}a_{\jmath}-v_{\Phi,\jmath}a_{\imath}\bigr),
 \qquad
-a_{\jmath}=v_{\Phi}^{\ \imath}\partial_{\imath} v_{\Phi,\jmath},
+a_{\jmath}=\sum_{\imath}\varepsilon_{\imath}v_{\Phi,\imath}\partial_{\imath}v_{\Phi,\jmath},
 $$
 
 with $a$ the acceleration and $\sum_{\imath}\varepsilon_{\imath} v_{\Phi,\imath}\omega_{\mathrm{vrt},\imath\jmath}=0$. The projected part annihilates the velocity, so it is a two-form on the three dimensions the rest space carries, and every two-form on three dimensions is simple: $\omega_{\mathrm{vrt}}\wedge\omega_{\mathrm{vrt}}=0$ identically. **The vorticity proper is therefore rank two for every solution, one Clebsch pair always represents it, and the rank-four row of [The Clebsch Potentials and the Rank of the Vorticity](the-clebsch-potentials-and-the-rank-of-the-vorticity.html) is not a property of the Dirac field.**

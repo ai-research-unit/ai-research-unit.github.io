@@ -181,7 +181,7 @@ $$
 
 | row | equation | count | masses |
 |---|---|---|---|
-| $1$ | $\partial_{\imath}F_{a}^{\imath\jmath}=0$ for each $a$ | $15$ | $0$ |
+| $1$ | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ for each $a$ | $15$ | $0$ |
 | $2$ | $i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} \partial_{\imath}\xi_{f}=0$ | $16$ | $0$ |
 | $3$–$5$ | $\bigl(\square+\mu_{\Phi}^{2}\bigr)$ on the traceless part | $15$ | $\mu_{\Phi}^{2}$ |
 | $3$–$5$ | $\bigl(\square+\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)$ on the trace | $1$ | $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ |
@@ -190,7 +190,7 @@ $$
 
 **No vector mass appears, and the reason is invariance rather than choice.** A term $M^{2}\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is not invariant under a local $\mathrm{SU}(4)$: the transformation $A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\tfrac{i}{g_{4}}U\partial_{\imath}U^{\dagger}$ turns the quadratic form into something else. **That is why the parent expression prints no such row, and why the census refuses one before this article's move is made.** The fifteen connections are massless above VR at every value of $g_{4}$.
 
-**The obvious objection is that abelian invariance might admit a mass, and it does not.** The temptation runs: *after $g_{4}=0$ the local symmetry is abelian, so $A_{a}^{\imath}A_{a,\imath}$ is invariant.* **It is not, and this is worth the computation because the answer is the article's title.**
+**The obvious objection is that abelian invariance might admit a mass, and it does not.** The temptation runs: *after $g_{4}=0$ the local symmetry is abelian, so $\sum_{\imath}\varepsilon_{\imath}A_{a,\imath}A_{a,\imath}$ is invariant.* **It is not, and this is worth the computation because the answer is the article's title.**
 
 $$
 A_{\imath}\ \mapsto\ A_{\imath}+\partial_{\imath}\alpha

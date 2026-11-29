@@ -28,7 +28,7 @@ $$
 \tfrac12\partial_\mu h\,\partial_\mu h
 $$
 
-with the coefficient fixed by the canonical commutator. The field $h$ is the one real component of the doublet that survives the gauge choice $G^\pm=G^0=0$, and its normalisation is the one that makes this coefficient $\tfrac12$.
+with the coefficient fixed by the canonical commutator. The field $h$ is the one real component of the doublet that survives the gauge choice $G_{\pm}=G^0=0$, and its normalisation is the one that makes this coefficient $\tfrac12$.
 
 **The mass piece.**
 

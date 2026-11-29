@@ -47,10 +47,10 @@ $$
 \qquad
 \vec A=\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath},
 \qquad
-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3}^{A},
+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3,A},
 $$
 
-with $\pi_{\imath}=p_{\imath}-qA_{\imath}$ and $D_3^A=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}(\partial/\partial r_{\imath}-\frac{2\pi iqA_{\imath}}{h})$ the pure part of the covariant gradient. The corpus names this family $\tilde\nabla_{\mathrm{gco},\Phi}$ in *The Covariant Derivative and the Connection in Biquaternionic Form*, where the potential is written $i\,a'_t\,e_t+\vec A$; the exercise keeps its own $\tilde A_{\Phi}=Ξ e_t-\vec A$ and writes the operator out rather than borrowing the name. A plane wave $\exp\!\bigl(i(\nu_t^{\prime}x_0-\vec\nu_\Phi\cdot\vec q)\bigr)$, with $x_0=r'_{t}$, replaces the gradient by the element
+with $\pi_{\imath}=p_{\imath}-qA_{\imath}$ and $D_{3,A}=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}(\partial/\partial r_{\imath}-\frac{2\pi iqA_{\imath}}{h})$ the pure part of the covariant gradient. The corpus names this family $\tilde\nabla_{\mathrm{gco},\Phi}$ in *The Covariant Derivative and the Connection in Biquaternionic Form*, where the potential is written $i\,a'_t\,e_t+\vec A$; the exercise keeps its own $\tilde A_{\Phi}=Ξ e_t-\vec A$ and writes the operator out rather than borrowing the name. A plane wave $\exp\!\bigl(i(\nu_t^{\prime}x_0-\vec\nu_\Phi\cdot\vec q)\bigr)$, with $x_0=r'_{t}$, replaces the gradient by the element
 
 $$
 -2\pi i\tilde\Upsilon_{\Phi}=2\pi\nu_t^{\prime}-2\pi i\vec\nu_\Phi,
@@ -132,7 +132,7 @@ $$i\,\frac{h}{2\pi}\,c\frac{\partial  F}{\partial  r'_t}=HF,
 \qquad
 H=\beta mc^2+O+qΞ,
 \qquad
-OF=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,F\,\vec e_y=-i\,\frac{h}{2\pi}\,c\bigl(D_3^AF\bigr)\vec e_y .
+OF=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,F\,\vec e_y=-i\,\frac{h}{2\pi}\,c\bigl(D_{3,A}F\bigr)\vec e_y .
 $$
 
 The mass term is the grading itself, multiplied by the mass. The kinetic operator $O$ is the pure part of the covariant gradient, multiplied on the right by $\vec e_y$. Both factors are present and both are needed: left multiplication by $\vec e_{\imath}$ with the derivative on one side, and the multiplier $\vec e_y$ on the other, so $O$ is a two-sided operator and not the left multiplication by an element. It is odd because $\vec e_y$ anticommutes with $\vec e_x$; it reverses the chirality because $\vec e_y$ anticommutes with $\vec e_z$ as well. The relations used below are four:
@@ -170,7 +170,7 @@ O=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_y\quad(
 E=qΞ\quad(\text{even},\ \beta E\beta=E),
 $$
 
-and the odd operator is the pure part of the covariant gradient, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3}^{A}$, multiplied on the right by $\vec e_y$. Writing it as $\frac{h}{2\pi}\,c\,\vec \pi$, that is as the left multiplication by an element, would make it even; the right multiplier $\vec e_y$ is what makes it odd, and it is also what reverses the chirality.
+and the odd operator is the pure part of the covariant gradient, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3,A}$, multiplied on the right by $\vec e_y$. Writing it as $\frac{h}{2\pi}\,c\,\vec \pi$, that is as the left multiplication by an element, would make it even; the right multiplier $\vec e_y$ is what makes it odd, and it is also what reverses the chirality.
 
 *Step 2: factoring out the rest energy.* Write $F=\exp(-i\theta_{\mathrm{rst}})\,G$ with $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$. The factor is the central element $\cos\theta_{\mathrm{rst}}-i\sin\theta_{\mathrm{rst}}$, which commutes with every operator of the reduction, so it can be cancelled on both sides. What is left of the mass term is $(\beta-1)mc^2$, which vanishes on the large part and is $-2mc^2$ on the small part, and the parent's two coupled equations follow:
 
@@ -206,10 +206,10 @@ and on the large part $O^2/(2mc^2)=(\vec\pi^2-\frac{h}{2\pi}\,q\,\boldsymbol{\si
 $$
 S_1=-\frac{i}{2\,m\,c^{2}}\,\beta O
 =-\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_z
-=\frac{i}{4\pi\nu_m}\bigl(D_3^A\cdot\bigr)\vec e_z .
+=\frac{i}{4\pi\nu_m}\bigl(D_{3,A}\cdot\bigr)\vec e_z .
 $$
 
-The second form is the first one after $\beta O=-ic\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_z$, the two multipliers of $\beta O$ being $i\vec e_x$ and $\vec e_y$, whose product is $i\vec e_z$; the third is the same operator written with the pure part of the covariant gradient, since $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3}^{A}$. The generator is two-sided as well, left by $\vec e_{\imath}$ and right by $\vec e_z$, and it is Hermitian, being the product of an anti-Hermitian left factor and an anti-Hermitian right multiplier with a Hermitian $\pi_{\imath}$ between them; so $iS_1$ is anti-Hermitian and the transformation is unitary. For static fields the generator is time-independent, and the transformed Hamiltonian is
+The second form is the first one after $\beta O=-ic\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_z$, the two multipliers of $\beta O$ being $i\vec e_x$ and $\vec e_y$, whose product is $i\vec e_z$; the third is the same operator written with the pure part of the covariant gradient, since $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3,A}$. The generator is two-sided as well, left by $\vec e_{\imath}$ and right by $\vec e_z$, and it is Hermitian, being the product of an anti-Hermitian left factor and an anti-Hermitian right multiplier with a Hermitian $\pi_{\imath}$ between them; so $iS_1$ is anti-Hermitian and the transformation is unitary. For static fields the generator is time-independent, and the transformed Hamiltonian is
 
 $$
 e^{iS_1}He^{-iS_1}
@@ -284,7 +284,7 @@ which is the Pauli equation exactly as the parent reports it. The coefficient $1
 $$i\,\frac{h}{2\pi}\,c\frac{\partial}{\partial  r'_t}\ \longrightarrow\ i\,\frac{h}{2\pi}\,c\frac{\partial}{\partial  r'_t}-qΞ ,
 $$
 
-and the spatial components give $\vec\pi=p-q\vec A$, that is the pure part of the gradient becomes $D_3^A$ with $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3}^{A}$. The electrostatic energy is collected in $V=qΞ$. The sign of the coupling is tied to the metric and to the convention for $A_{\imath}$; the mostly-plus convention often writes the opposite sign. Within this article the statement above is used throughout.
+and the spatial components give $\vec\pi=p-q\vec A$, that is the pure part of the gradient becomes $D_{3,A}$ with $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3,A}$. The electrostatic energy is collected in $V=qΞ$. The sign of the coupling is tied to the metric and to the convention for $A_{\imath}$; the mostly-plus convention often writes the opposite sign. Within this article the statement above is used throughout.
 
 *Step 2: the commutator of the kinetic momenta.* With $p=-i\,\frac{h}{2\pi}\nabla$ and $\vec\nabla_\Phi=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial r_{\imath}$ the pure part of the gradient,
 
@@ -512,7 +512,7 @@ Every term of the reduced, two-component Hamiltonian is Hermitian, hence every t
 | $O^2$ | $\vec e_j\vec e_{\imath}$, with $\pi_j\pi_{\imath}$ | $e_t$, the two $\vec e_y$ having collapsed | left multiplication by an element |
 | $\vec\pi^2$, $qΞ$, $\boldsymbol\sigma\cdot\vec B$, the $c^{-2}$ terms | an element of $\mathbb{B}_{\Psi}$ | $e_t$ | left multiplication by an element |
 
-No other right multiplication and no other differential operator occurs in the reduction: the only derivative is the pure part of the gradient, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3}^{A}$, and it always appears with the single left element $\vec e_{\imath}$ shown. The elements $\vec e_y$ and $\vec e_z$ that close $O$, $S_1$, $O_1$ and $S_2$ are the only right multipliers, and no symbol of the article stands for an operator whose sides are left unstated.
+No other right multiplication and no other differential operator occurs in the reduction: the only derivative is the pure part of the gradient, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{h}{2\pi}\,D_{3,A}$, and it always appears with the single left element $\vec e_{\imath}$ shown. The elements $\vec e_y$ and $\vec e_z$ that close $O$, $S_1$, $O_1$ and $S_2$ are the only right multipliers, and no symbol of the article stands for an operator whose sides are left unstated.
 
 ## Problem 5: The physical dimensions of each term
 
@@ -538,7 +538,7 @@ The non-relativistic limit of the biquaternion Dirac equation was carried throug
 The Foldy–Wouthuysen elimination of the small component, executed systematically with the generator
 
 $$
-S_1=-\frac{i}{2\,m\,c^{2}}\beta O=-\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_z=\frac{i}{4\pi\nu_m}\bigl(D_3^A\cdot\bigr)\vec e_z ,
+S_1=-\frac{i}{2\,m\,c^{2}}\beta O=-\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_z=\frac{i}{4\pi\nu_m}\bigl(D_{3,A}\cdot\bigr)\vec e_z ,
 $$
 
 produces the Pauli Hamiltonian $i\,\frac{h}{2\pi}\,c\partial\tilde{Ξ}_{\mathrm{evn}}/\partial r'_t=\bigl[\vec\pi^2 c/(2\,m\,c)+qΞ-(qc/\nu_m/2)\boldsymbol\sigma\cdot\vec B\bigr]\tilde{Ξ}_{\mathrm{evn}}$, reproducing the parent article. The minimal substitution in the gradient, $\tilde\nabla_\Phi\to\tilde\nabla_\Phi-\frac{2\pi i\,q\,\tilde{A}_{\Phi}}{h}$, gives $[\pi_i,\pi_j]=i\,\frac{h}{2\pi}\,q\,\epsilon_{\imath\jmath\ell}\,B_{\imath}$ and $(\boldsymbol\sigma\cdot\vec\pi)^2=\vec\pi^2-\frac{h}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B$, and the coefficient $1/2m$ produced by the elimination fixes $g=2$ and $\vec\mu=(q/m)\vec S$, hence $\mu_B=ec\dfrac{1}{4\pi\nu_{m_e}}$ for the electron. At the next order in $1/c$, the second-order term $-\tfrac12[S_1,[S_1,E]]$ of the first transformation gives the Darwin term $+\frac{h^{2}}{4\pi^{2}}\vec\nabla_\Phi^2 V/(8m^2c^2)=-(\frac{q}{8\,4\pi^{2}\nu_m^{2}})\vec\nabla_\Phi\cdot\vec E$ and the spin–orbit coupling $-(\frac{h\,q}{8\pi \,m^{2}\,c^{2}})\boldsymbol\sigma\cdot(\vec E\times\vec\pi)=(\frac{h}{8\pi \,m^{2}\,c^{2}})r^{-1}(dV/dr)\boldsymbol\sigma\cdot\vec L$, while the expansion of the free large-part energy gives the relativistic kinetic correction $-(\boldsymbol\sigma\cdot\vec\pi)^4/(8m^3c^2)$. The second transformation removes the residual odd term $O_1$ and adds no even term at this order. Summed, these reproduce the exact Dirac fine structure of hydrogenic ions for 36 levels with $n\le6$, with difference exactly zero.
@@ -555,12 +555,12 @@ Every term of the reduced Hamiltonian is Hermitian and therefore lies in $\mathb
 | $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\sigma_{\imath}\leftrightarrow i\vec e_{\imath}$ | Isomorphism, Pauli matrices |
 | $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ | The gradient and its conjugate, $\varepsilon=(1,-1,-1,-1)$ |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ | The d'Alembertian |
-| $D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial r_{\imath}$, $D_3^A$ | Pure part of the gradient, free and local |
+| $D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial r_{\imath}$, $D_{3,A}$ | Pure part of the gradient, free and local |
 | $\tilde\nabla_\Phi-\frac{2\pi i\,q\,\tilde{A}_{\Phi}}{h}$, $\tilde A_{\Phi}=Ξ e_t-\vec A$ | The covariant gradient; minimal substitution |
 | $-2\pi i\tilde\Upsilon_{\Phi}=2\pi\nu_t^{\prime}-2\pi i\vec\nu_\Phi$ | Symbol of the gradient on a plane wave; $(-2\pi i\tilde\Upsilon_{\Phi})^{\natural}(-2\pi i\tilde\Upsilon_{\Phi})=4\pi^{2}\nu_t^{\prime\,2}-\lvert2\pi\vec\nu_\Phi\rvert^2$ |
 | $F=F_L+F_R$; $\Gamma F=-iF\vec e_z$ | The field and its chirality, values $\mp1$ |
 | $\beta F=iF\vec e_x$, $\beta^2=1$, $\beta\Gamma=-\Gamma\beta$ | The mass grading; $\beta O=-O\beta$ |
-| $O=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_y=-i\,\frac{h}{2\pi}\,c\,D_{3}^{A}\,\vec e_{y}$ | The odd operator; $O^2=c^2(\vec\pi^2-i\,\frac{h}{2\pi}\,q\,\vec B)$ |
+| $O=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_y=-i\,\frac{h}{2\pi}\,c\,D_{3,A}\,\vec e_{y}$ | The odd operator; $O^2=c^2(\vec\pi^2-i\,\frac{h}{2\pi}\,q\,\vec B)$ |
 | $\omega=-\vec e_z$, $\omega^2=-e_t$ | The pseudoscalar of the frame |
 | $\vec\pi=p-q\vec A$ | Kinetic momentum |
 | $\vec B=\vec\nabla_\Phi\times\vec A$, $\vec E$ | Magnetic, electric fields |

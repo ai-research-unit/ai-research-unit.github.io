@@ -136,7 +136,7 @@ It is the unique direction annihilated by both vacuum lines, which is why it sur
 
 **6.2 The second loss: the right-handed charged pair.** $\mathfrak{su}(2)_R/\mathfrak u(1)_R$ is two-dimensional and carries $T_{3R}=\pm1$ in the adjoint. Below $M_{\mathrm{VR}}$ there is no operator that rotates the members of a right doublet into each other, so no mass term can be forbidden by that symmetry, and the observed splitting of the members is allowed.
 
-**6.3 The third loss: the left-handed charged pair and the neutral mixing.** $\left(\mathfrak{su}(2)_L\oplus\mathfrak u(1)_Y\right)/\mathfrak u(1)_{\mathrm{em}}$ is four-dimensional: the two $W^{\pm}$ and the two directions that become $Z$ and the photon. The one that survives is the combination annihilating both vevs.
+**6.3 The third loss: the left-handed charged pair and the neutral mixing.** $\left(\mathfrak{su}(2)_L\oplus\mathfrak u(1)_Y\right)/\mathfrak u(1)_{\mathrm{em}}$ is four-dimensional: the two $W_{\pm}$ and the two directions that become $Z$ and the photon. The one that survives is the combination annihilating both vevs.
 
 **6.4 What is not lost.** $\mathfrak{su}(3)$ and $\mathfrak u(1)_{\mathrm{em}}$ are subalgebras at every stage, and $B-L$ is a factor at $M_{\mathrm{VR}}$ — absorbed into hypercharge by the same vacuum, so it survives no interval of its own. The corpus's claim that the strong group is a stabiliser at every scale is exactly the statement that $\mathfrak{su}(3)\subset\mathfrak h_i$ for all three $\mathfrak h_i$.
 

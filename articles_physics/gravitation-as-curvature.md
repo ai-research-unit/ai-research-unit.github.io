@@ -30,10 +30,10 @@ The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle
 
 **Free fall is the zero of that instrument.** A body in free fall follows a geodesic, and along a geodesic $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}=0$ identically. An accelerometer released with the apple reads zero for the whole of its fall. This is not an idealisation: it is the operating principle of every drag-free satellite, and it is why a gravimeter in a falling lift reads nothing.
 
-**What a gravimeter reads instead.** A supported observer at fixed $r$ has $u=f^{-1/2}\partial_{t}$, so $u^{t}=f^{-1/2}$ and the only non-zero component is
+**What a gravimeter reads instead.** A supported observer at fixed $r$ has $u=f^{-1/2}\partial_{t}$, so $u_{t}=f^{-1/2}$ and the only non-zero component is
 
 $$
-a^{r}=\Gamma^{r}{}_{tt}\left(u^{t}\right)^{2}=\frac{M}{r^{2}},
+a^{r}=\Gamma_{rtt}\left(u_{t}\right)^{2}=\frac{M}{r^{2}},
 \qquad
 |a|=\sqrt{g_{rr}}\,a^{r}=\frac{M}{r^{2}\sqrt{f}}=\frac{M}{r^{2}}\left(1-\frac{2M}{r}\right)^{-1/2}.
 $$

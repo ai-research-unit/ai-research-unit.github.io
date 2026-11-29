@@ -82,7 +82,7 @@ which is a mass matrix for the four connections. It is rank three: one combinati
 The diagonalization. With
 
 $$
-W^{\pm}_{\imath}=\frac{1}{\sqrt2}\bigl(W_{1,\imath}\mp iW_{2,\imath}\bigr),
+W_{\pm,\imath}=\frac{1}{\sqrt2}\bigl(W_{1,\imath}\mp iW_{2,\imath}\bigr),
 \qquad
 Z_{\imath}=\cos\theta_W\,W_{3,\imath}-\sin\theta_W\,B_{\imath},
 \qquad
@@ -178,7 +178,7 @@ The currents of the global group. Before making local, the action is invariant u
 $$
 J_{a,\imath}=\frac{g}{2}\,\omicron_{\mathrm{hgs}}^{\dagger}\tau_{a} i\!\overleftrightarrow{D_{\imath}}\omicron_{\mathrm{hgs}}+\barΞ_{\mathrm{wfn}}\gamma_{\imath}\tau_{a}Ξ_{\mathrm{wfn}} ,
 \qquad
-J^{Y}_{\imath}=g_{\mathrm Y}\,Y_{\mathrm{hch}}\,\omicron_{\mathrm{hgs}}^{\dagger}i\!\overleftrightarrow{D_{\imath}}\omicron_{\mathrm{hgs}}+\barΞ_{\mathrm{wfn}}\gamma_{\imath} YΞ_{\mathrm{wfn}} ,
+J_{Y,\imath}=g_{\mathrm Y}\,Y_{\mathrm{hch}}\,\omicron_{\mathrm{hgs}}^{\dagger}i\!\overleftrightarrow{D_{\imath}}\omicron_{\mathrm{hgs}}+\barΞ_{\mathrm{wfn}}\gamma_{\imath} YΞ_{\mathrm{wfn}} ,
 $$
 
 which are exactly the sources in the equations of motion. The identification of the two is not a coincidence: it is the statement that making local a global symmetry makes its Noether current the source of the connection, and it is the reason the variation with respect to the connection and the Noether construction give the same object.
@@ -186,10 +186,10 @@ which are exactly the sources in the equations of motion. The identification of 
 The electromagnetic current. The combination that survives the breaking is
 
 $$
-J_{\mathrm{em},\imath}=J^3_{\imath}+J^{Y}_{\imath} ,
+J_{\mathrm{em},\imath}=J_{3,\imath}+J_{Y,\imath} ,
 $$
 
-with the charge operator $Q=T_3+Y$, and its conservation is exact because the unbroken generator annihilates the vacuum. The charged current $J^{\pm}_{\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ is conserved as an equation of motion but not as a symmetry of the vacuum, and that difference is the reason the $W$ is massive and the photon is not.
+with the charge operator $Q=T_3+Y$, and its conservation is exact because the unbroken generator annihilates the vacuum. The charged current $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ is conserved as an equation of motion but not as a symmetry of the vacuum, and that difference is the reason the $W$ is massive and the photon is not.
 
 The sign of the charge. The covariant derivative's sign convention $D_{\imath}=\partial_{\imath}+ig\tau_{a}W_{a,\imath}$ fixes the sign of the current, and the corpus's opposite-sign convention would reverse every current without changing the physics. The convention is declared once in *Conventions* so that the sign is checkable rather than inherited silently.
 
@@ -235,7 +235,7 @@ The boundary. Both lines are carried by the algebra, since the compact factor is
 | $\omicron_{\mathrm{hgs}}$ | scalar doublet, $Y_{\mathrm{hch}}=\tfrac12$ |
 | $v$ | vacuum value, $3.9449\times10^{-8}\ \mathrm{J}$ |
 | $\theta_W$ | $\arctan(g_{\mathrm Y}/g)$ |
-| $W^\pm_{\imath}$, $Z_{\imath}$, $A_{\imath}$ | mass eigenstates |
+| $W_{\pm,\imath}$, $Z_{\imath}$, $A_{\imath}$ | mass eigenstates |
 | $\rho$ | $M_W^2/(M_Z^2\cos^2\theta_W)$ |
 
 ## Further Reading

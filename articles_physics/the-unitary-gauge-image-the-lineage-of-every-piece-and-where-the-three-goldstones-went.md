@@ -18,7 +18,7 @@ $$
 
 **Before the rotation.** Eight gluons, four electroweak connections $W_{a,\mu}$ and $B_\mu$, a complex doublet with four real components, and the forty-five Weyl fields. Sixteen bosonic fields: twelve vector and four scalar.
 
-**After the rotation.** Eight gluons, $A_\mu$, $Z_\mu$, $W^\pm_\mu$, one scalar $h$, and the same forty-five Weyl fields. Thirteen bosonic fields: twelve vector and one scalar.
+**After the rotation.** Eight gluons, $A_\mu$, $Z_\mu$, $W_{\pm}_\mu$, one scalar $h$, and the same forty-five Weyl fields. Thirteen bosonic fields: twelve vector and one scalar.
 
 **The count that is conserved is the degree-of-freedom count.** Before, twelve massless vectors carry two polarisations each and the four scalars carry one each: $24+4=28$. After, the eight gluons and the photon carry two each, the three massive vectors carry three each, and the scalar carries one: $16+2+9+1=28$. The field count drops by three and the degree-of-freedom count does not change, because each missing scalar has become the third polarisation of one vector.
 
@@ -107,11 +107,11 @@ $$
 
 ## The Three Goldstones
 
-**Where they are, in the general gauge.** Expanding around a general direction, $H=(G^+/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G^+W^{-\mu}$ and $M_Z\partial_\mu G^0Z_\mu$. Those mixing terms are what the longitudinal polarisation is made of.
+**Where they are, in the general gauge.** Expanding around a general direction, $H=(G_{+}/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_{+}W^{-\mu}$ and $M_Z\partial_\mu G^0Z_\mu$. Those mixing terms are what the longitudinal polarisation is made of.
 
-**Where they are, in unitary gauge.** The choice $G^\pm=G^0=0$ removes them and the mixing terms with them. The three fields leave the content and their degrees of freedom appear as the third polarisation of $W^+$, $W^-$ and $Z$. Nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
+**Where they are, in unitary gauge.** The choice $G_{\pm}=G^0=0$ removes them and the mixing terms with them. The three fields leave the content and their degrees of freedom appear as the third polarisation of $W_{+}$, $W_{-}$ and $Z$. Nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
 
-**Why no piece is built from them.** The Goldstones carry no colour and no charge, so no piece of the forty-seven is built from them: a piece built from $G^+$ alone would violate $\mathrm{U}(1)_{\mathrm{em}}$. The only places they appear are the mixing terms and the quartic scalar couplings, and both are removed or absorbed by the same gauge choice.
+**Why no piece is built from them.** The Goldstones carry no colour and no charge, so no piece of the forty-seven is built from them: a piece built from $G_{+}$ alone would violate $\mathrm{U}(1)_{\mathrm{em}}$. The only places they appear are the mixing terms and the quartic scalar couplings, and both are removed or absorbed by the same gauge choice.
 
 **The general gauge is not a different list.** In an $R_\xi$ gauge the Goldstones stay, the mixing terms stay, and the gauge-fixing and ghost terms appear. The physical content is unchanged: the Goldstones and the third polarisations are two descriptions of one degree of freedom. [What the List Omits](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html) states what the ghosts are and why they are not pieces.
 
@@ -121,7 +121,7 @@ $$
 
 *First, the expansion is exhaustive.* Each ancestor is a polynomial in the fields and each is expanded around the vacuum. A polynomial of degree four produces terms of degree two, three and four, and the table lists all of them. No term is dropped in the expansion.
 
-*Second, the rotation is invertible.* The map from $(W_1,W_2,W_3,B)$ to $(W^+,W^-,Z,A)$ is a unitary change of basis on four real fields, and the map from $H$ to $(0,(v+h)/\sqrt2)$ plus three Goldstones is a change of coordinates on four real fields. Either map can be undone, so neither can lose information. A rotation in field space adds and loses nothing; it only changes which combinations are the rows.
+*Second, the rotation is invertible.* The map from $(W_1,W_2,W_3,B)$ to $(W_{+},W_{-},Z,A)$ is a unitary change of basis on four real fields, and the map from $H$ to $(0,(v+h)/\sqrt2)$ plus three Goldstones is a change of coordinates on four real fields. Either map can be undone, so neither can lose information. A rotation in field space adds and loses nothing; it only changes which combinations are the rows.
 
 *Third, the two lists have the same parameter count.* Nineteen in the symmetric phase and nineteen in the broken one, as [Nineteen and Nineteen](nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html) tabulates. A map that added or lost a piece would add or lose a coefficient, and the counts would differ.
 
@@ -138,10 +138,10 @@ $$
 **The couplings that are not masses.** The two $hVV$ rows are fixed by the same expansion:
 
 $$
-\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W^+_\mu W^{-\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
+\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+}_\mu W^{-\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
 $$
 
-so the coefficient of $hW^+W^-$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.
+so the coefficient of $hW^+W_{-}$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.
 
 **The mixing matrix has no relation of this kind.** It is what is left of the two Yukawa matrices after the two diagonalisations, and it is not a function of the masses. That is why the flavour sector contributes four parameters in both descriptions and why the map there is many-to-one rather than one-to-one.
 
@@ -173,7 +173,7 @@ The three fields missing from the broken content are the Goldstones. They are re
 | Symbol | Meaning |
 |---|---|
 | $H$ | The scalar doublet, in the unitary chart $(0,(v+h)/\sqrt2)$ |
-| $G^\pm$, $G^0$ | The three Goldstone fields, set to zero in unitary gauge |
+| $G_{\pm}$, $G^0$ | The three Goldstone fields, set to zero in unitary gauge |
 | A–E | The five invariant pieces, as in the table above |
 | $47$, $49$ | Rows with an ancestor term, and rows |
 | $53$ | Vertices, $47+6$ |

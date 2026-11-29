@@ -116,9 +116,9 @@ $$
 and the meson octets $B_0$ (spin $0$, negative parity) and $B_1$ (spin $1$, negative parity) reduce in the same pattern:
 
 $$
-Ξ_3=\{\pi^+,\pi^0,\pi^-\},\qquad
-Ξ_2=\{K^-,K^0\},\qquad
-Ξ^{*}_2=\{K^+,K^0\}\ \text{(conjugate)},\qquad
+Ξ_3=\{\pi_{+},\pi_,\pi_\},\qquad
+Ξ_2=\{K_{-},K^0\},\qquad
+Ξ^{*}_2=\{K_{+},K^0\}\ \text{(conjugate)},\qquad
 Ξ_0=\{\digamma_{\mathrm{mes}}\},
 $$
 

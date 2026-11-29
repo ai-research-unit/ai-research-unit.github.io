@@ -50,10 +50,10 @@ Four measurements, one conclusion. Each of the four sees $N_c$ in a different wa
 
 | Measurement | Dependence on $N_c$ | What is seen |
 |---|---|---|
-| $R=\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu^-)$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
-| $\Gamma(\pi^0\to\gamma\gamma)$ | $N_c^2$ | $1.2\times10^{-18}\ \mathrm{J}$, against $1.2\times10^{-18}\ \mathrm{J}$ predicted for $N_c=3$ |
+| $R=\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
+| $\Gamma(\pi_\to\gamma\gamma)$ | $N_c^2$ | $1.2\times10^{-18}\ \mathrm{J}$, against $1.2\times10^{-18}\ \mathrm{J}$ predicted for $N_c=3$ |
 | $\Gamma(Z\to\text{hadrons})/\Gamma(Z\to\ell^+\ell^-)$ | $N_c$ | $20.77$, the factor three times the coupling ratio |
-| Existence of $\mathcal{B}^{++}$ and $\Omega^-$ | rank of the antisymmetric invariant | three quarks in a totally antisymmetric triplet state |
+| Existence of $\mathcal{B}^{++}$ and $\Omega_{-}$ | rank of the antisymmetric invariant | three quarks in a totally antisymmetric triplet state |
 
 The $R$ ratio, written out. The cross section into hadrons is the cross section into quarks, and each quark flavour contributes its charge squared times the number of triplet states,
 
@@ -437,7 +437,7 @@ What the algebra can host, stated precisely. The projector structure of the prop
 
 The QCD Lagrangian is $-\frac14\sum GG$ plus a quark term plus fixing the representative plus ghosts, and the gluon's self-couplings follow from the commutator in $G_{a,\imath\jmath}$. The four pieces and the four vertices are standard theory, transcribed here in the corpus's coordinates, and every number in the Feynman rules was derived from that Lagrangian rather than quoted: the three-gluon rule has no explicit $i$ because its term carries one derivative, the four-gluon rule has one, and the two signs are tied to the same $g_s$.
 
-The count three is a measured fact, established four independent ways — the $R$ ratio, the $\pi^0$ width, the $Z$ hadronic width, and the existence of a three-quark baryon with a symmetric spin–flavour wavefunction. The last of these fixes the number exactly, because the only invariant that can make a baryon is the antisymmetric $\epsilon$ of rank $N_c$.
+The count three is a measured fact, established four independent ways — the $R$ ratio, the $\pi_$ width, the $Z$ hadronic width, and the existence of a three-quark baryon with a symmetric spin–flavour wavefunction. The last of these fixes the number exactly, because the only invariant that can make a baryon is the antisymmetric $\epsilon$ of rank $N_c$.
 
 The representations are the triplet, the antitriplet and the octet. The octet is forced twice over: a gluon carries a triplet index and an antitriplet index without a trace, and its field is real. Three decompositions carry the spectrum: $\mathbf{3}\otimes\bar{\mathbf{3}}=\mathbf{1}\oplus\mathbf{8}$ for mesons, $\mathbf{3}\otimes\mathbf{3}\otimes\mathbf{3}=\mathbf{1}\oplus\mathbf{8}\oplus\mathbf{8}\oplus\mathbf{10}$ for baryons, and $\mathbf{8}\otimes\mathbf{8}$, whose singlet is the glueball. The absence of a singlet in $\mathbf{3}\otimes\mathbf{3}=\bar{\mathbf{3}}\oplus\mathbf{6}$ is why a diquark is not an asymptotic state.
 
@@ -468,7 +468,7 @@ The framework supplies the sign rule and the projectors and nothing else. The gr
 | $\theta_{\mathrm{QCD}}$ | Coefficient of the $G\widetilde G$ term |
 | $N_c$ | The count of spatial lines, $3$, measured |
 | $N_f$ | Number of quark flavours active at a given scale |
-| $R$ | $\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu^-)$ |
+| $R$ | $\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ |
 | $\Pi_{\imath\jmath}(k)$ | $k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath}$, the tree inverse propagator |
 | $p_1,p_2,p_3$ | Incoming momenta of the three gluon legs, $p_1+p_2+p_3=0$ |
 | $\gamma_{\imath}$ | Dirac matrices, written low; the quark propagator is $i(m_f-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} k_{\imath})/(k^2-m_f^2+i\epsilon)$ |
@@ -476,7 +476,7 @@ The framework supplies the sign rule and the projectors and nothing else. The gr
 | $Q_f$ | Electric charge of flavour $f$, in units of $e$ |
 | $b_0$ | One-loop coefficient of the beta function, $b_0=\frac{11}{3}C_A-\frac43T_RN_f$ |
 | $\epsilon_{abc}$ | The totally antisymmetric rank-$N_c$ invariant; the only singlet in $\mathbf{3}^{\otimes N_c}$ |
-| $J$ | Spin of a hadron, $J=3/2$ for the $\mathcal{B}^{++}$ and the $\Omega^-$ |
+| $J$ | Spin of a hadron, $J=3/2$ for the $\mathcal{B}^{++}$ and the $\Omega_{-}$ |
 | $\kappa$ | Generator rescaling $T_{a}\to\kappa T_{a}$, under which $T_R\to\kappa^2T_R$ |
 | $\mathcal{L}_{\mathrm{gf}}$, $\mathcal{L}_{cG}$ | Fixing term and ghost–gluon interaction of the Lagrangian display |
 

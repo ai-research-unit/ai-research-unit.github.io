@@ -7,7 +7,7 @@ six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$.
 
 **The model.** One model, the Primordial Model, set out in [The Primordial Model: Four Lines, Fifteen Generators, Rank
 Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). **Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
-nothing else.** There is no weak factor in the algebra and no weak connection in the ledger: $W^{\pm}$, $Z$, $Z_R$ and the photon are not directions of this
+nothing else.** There is no weak factor in the algebra and no weak connection in the ledger: $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this
 model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring, in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
 
 **What the article computes, and what it borrows.** It states the two blocks, derives the sextet's mass from the adjoint action of the vacuum, and shows that
@@ -141,7 +141,7 @@ Eight recomputations, at tree level.
 
 **The split is exact.** Every vacuum of the chain is a singlet of definite charge, so no mass crosses a block at any order.
 
-**The weak directions are absent, and their absence is the model.** $W^{\pm}$, $Z$, $Z_R$ and the photon are not cells of this matrix: they arrive at $M_{\mathrm{VR}}$
+**The weak directions are absent, and their absence is the model.** $W_{\pm}$, $Z$, $Z_R$ and the photon are not cells of this matrix: they arrive at $M_{\mathrm{VR}}$
 with the doublet index of the condensate, and their masses are the weak sector's computation, not this one's.
 
 ## Summary of Notation

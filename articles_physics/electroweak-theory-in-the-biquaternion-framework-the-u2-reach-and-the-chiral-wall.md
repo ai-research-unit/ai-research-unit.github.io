@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Electroweak theory is the connection theory of the weak and electromagnetic interactions: a connection theory with group $SU(2)_L \times \mathrm{U}(1)_Y$, matter in chiral representations — left-handed quarks and leptons in $SU(2)_L$ doublets and their right-handed partners in singlets — a scalar doublet whose vacuum expectation value breaks the symmetry to the electromagnetic $\mathrm{U}(1)$, and massive $W^\pm$ and $Z$ bosons alongside the massless photon. Two features are structural rather than incidental. The symmetry group acts *inequivalently* on the two chiralities, so no bare fermion mass is invariant; and the fermion masses exist only because of the scalar sector, whose vacuum expectation value carries the charge the mass term lacks. This article's finding is that the framework reaches the general machinery of a Yang–Mills theory on a compact algebra of the right dimension, together with an exact chiral structure on the field, and stops before any chiral connection theory, any hypercharge assignment, or any scalar sector.
+Electroweak theory is the connection theory of the weak and electromagnetic interactions: a connection theory with group $SU(2)_L \times \mathrm{U}(1)_Y$, matter in chiral representations — left-handed quarks and leptons in $SU(2)_L$ doublets and their right-handed partners in singlets — a scalar doublet whose vacuum expectation value breaks the symmetry to the electromagnetic $\mathrm{U}(1)$, and massive $W_{\pm}$ and $Z$ bosons alongside the massless photon. Two features are structural rather than incidental. The symmetry group acts *inequivalently* on the two chiralities, so no bare fermion mass is invariant; and the fermion masses exist only because of the scalar sector, whose vacuum expectation value carries the charge the mass term lacks. This article's finding is that the framework reaches the general machinery of a Yang–Mills theory on a compact algebra of the right dimension, together with an exact chiral structure on the field, and stops before any chiral connection theory, any hypercharge assignment, or any scalar sector.
 
 The starting position is stated at the outset, because the finding depends on it and because it is easy to overstate.
 
@@ -291,7 +291,7 @@ The table collects the items of the article and sorts each into the three-way cl
 | Fixing the representative | No route yet | A biquaternionic fixing the representative functional selecting a section, or a proof that physical content is orbit-invariant |
 | Gribov copies of any fixing | No route yet | Follows the fixing principle; not addressed anywhere |
 | Anomaly cancellation | Computed in the series: boxed trace, axial density, the four Standard Model conditions recomputed exactly; the framework's own factors are anomaly-free identically | A framework-generated chiral spectrum for those conditions to constrain |
-| $W^\pm$, $Z$ spectrum and masses | Blocked | The scalar kinetic term in a fixed representative, or an invariant pole analysis |
+| $W_{\pm}$, $Z$ spectrum and masses | Blocked | The scalar kinetic term in a fixed representative, or an invariant pole analysis |
 | Empirical contact | Open | A prediction distinguishing the framework from standard electroweak theory |
 
 ## The Object Each Row Needs
@@ -356,7 +356,7 @@ The two upstream items are a chiral matter representation with a declared carrie
 | $Y$, $T_3$, $Q_{\mathrm{em}}=T_3+Y$ | Weak hypercharge, weak isospin, electric charge — no derivation of $Y$ |
 | $\theta_W$, $g$, $g_{\mathrm Y}$ | Weinberg angle and couplings — not fixed |
 | $H$, $v$, Yukawa couplings | Scalar doublet, vacuum expectation value, fermion masses — not constructed |
-| $W^\pm$, $Z$, photon | Massive and massless vector bosons — not identified |
+| $W_{\pm}$, $Z$, photon | Massive and massless vector bosons — not identified |
 
 ## Further Reading
 

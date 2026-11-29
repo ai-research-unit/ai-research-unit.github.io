@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In the electricity-and-magnetism subcategory the framework reaches the photon exactly: the massless, neutral, spin-one field is the self-dual part of the material bivector, and the companion article *The Photon in Biquaternionic Form* identifies it with the propagating solution of the biquaternionic Maxwell system. The W and Z are the other half of the same multiplet structure. They are the **massive** spin-one fields of the weak interaction: the charged $W^\pm$ and the neutral $Z$, with masses of order $1.43\times10^{-25}$ and $1.62\times10^{-25}$ kg, plus the massless photon with which the Z mixes in the neutral sector. This article asks what the framework has for them.
+In the electricity-and-magnetism subcategory the framework reaches the photon exactly: the massless, neutral, spin-one field is the self-dual part of the material bivector, and the companion article *The Photon in Biquaternionic Form* identifies it with the propagating solution of the biquaternionic Maxwell system. The W and Z are the other half of the same multiplet structure. They are the **massive** spin-one fields of the weak interaction: the charged $W_{\pm}$ and the neutral $Z$, with masses of order $1.43\times10^{-25}$ and $1.62\times10^{-25}$ kg, plus the massless photon with which the Z mixes in the neutral sector. This article asks what the framework has for them.
 
 The answer has three layers, and the article is organised around them. The first layer is **kinematic, and the framework reaches it.** A single W or Z is a massive spin-one field with three polarizations, and the massive spin-one field is the Proca field of the companion articles; its carrier in the framework is the material sector and its quantization is the Proca quantization. The charged and neutral *labels* are the eigenvalues of the Cartan generator of the compact factor acting by the adjoint action, so the framework's adjoint action on the material sector realizes the charges $\pm1$ and $0$ that the W and Z carry. The mixing of the Z with the photon is a rotation of the two commuting directions of $\mathrm{U}(2)$, which the algebra contains. The second layer is **mass generation, and the framework reaches only part of it.** The standard mass relations, $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, follow from a scalar multiplet that is a doublet of $SU(2)$ with hypercharge $1/2$; the framework's scalars are central, hence singlets, and the abelian Higgs mechanism it does support generates a mass only in the neutral, central direction. The third layer is **the chiral coupling, and the framework does not reach it.** The W couples to the $L$ part of a fermion field and not to the $R$ part, and the framework's connection actions on a field that carries a symmetry index are the central phase, the adjoint action on the material sector, and left multiplication on the algebra — none of which separates the two parts named by the subscript, because the adjoint is real and left multiplication keeps the letter, so the two parts of a field sit in one and the same representation: the rotor's spinor carrier is pseudoreal, $2\cong\bar 2$, and $\mathrm{SU}(2)$ has no independent conjugate spinor. The companion article *Chiral Fermions in the Biquaternion Framework* establishes that a central connection action cannot be chiral and records the non-central case as the open question; what the framework's available non-central actions do not supply is the asymmetric left/right assignment that the W requires.
 
@@ -41,7 +41,7 @@ The electroweak sector is the product group $SU(2)_L\times \mathrm{U}(1)_Y$, wit
 
 The W fields are charged under the electromagnetic subgroup and the physical charged combinations are
 $$
-W^\pm_{\imath}=\frac{1}{\sqrt{2}}\left(W_{\imath 1}\mp i W_{\imath 2}\right),
+W_{\pm,\imath}=\frac{1}{\sqrt{2}}\left(W_{\imath 1}\mp i W_{\imath 2}\right),
 \qquad
 W_{-,\imath}=(W_{+,\imath})^\dagger ,
 $$
@@ -109,7 +109,7 @@ v_f=T_{3f}-2Q_f\sin^2\theta_W ,
 $$
 the axial and vector couplings of the fermion $f$ to the Z; the measured left–right and forward–backward asymmetries, and the Z partial widths, determine the products $a_fv_f$, $v_f^2+a_f^2$ and hence an **effective** mixing angle at the Z pole,
 $$
-\sin^2\theta_{\rm eff}_{\rm lept}=0.23148\pm0.00016 ,
+\sin^2\theta_{\rm eff,\rm lept}=0.23148\pm0.00016 ,
 \qquad
 \sin^2\theta_{\mathrm{msb},W}(M_Z)=0.23122\pm0.00004 ,
 \qquad
@@ -155,7 +155,7 @@ $$
 +ie\Big[\big(W_{+,\imath\jmath}W_{-,\imath}-W_{-,\imath\jmath}W_{+,\imath}\big)A_{\jmath}+W_{+,\imath} W_{-,\jmath} A_{\imath\jmath}\Big],
 $$
 $$
-W^\pm_{\imath\jmath}=\frac{\partial W^\pm_{\jmath}}{\partial R_{\imath}}-\frac{\partial W^\pm_{\imath}}{\partial R_{\jmath}},
+W_{\pm,\imath\jmath}=\frac{\partial W_{\pm,\jmath}}{\partial R_{\imath}}-\frac{\partial W_{\pm,\imath}}{\partial R_{\jmath}},
 \qquad
 Z_{\imath\jmath}=\frac{\partial Z_{\jmath}}{\partial R_{\imath}}-\frac{\partial Z_{\imath}}{\partial R_{\jmath}},
 \qquad
@@ -176,7 +176,7 @@ every index is summed where it is written, and the second form splits the first 
 
 The compact factor of the algebra is $\mathrm{U}(2)=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$, of real dimension four, matching the four electroweak connections; at the level of Lie algebras $\mathfrak{u}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ is the electroweak algebra, and the global quotient that separates $\mathrm{U}(2)$ from $\mathrm{SU}(2)\times\mathrm{U}(1)$ is invisible to the algebra, which is why the group is listed as imported. Its Cartan subalgebra is two-dimensional, spanned by the central $ie_t$ and the material $\vec e_z$ (or $i\vec e_z$); the two commuting generators correspond to the two neutral fields, $B_{\imath}$ and $W_{\imath 3}$, before mixing. The off-diagonal generators are the charged combinations
 $$
-\boxed{\;W^\pm\;\longleftrightarrow\; \vec e_x\pm i \vec e_y\in\mathbb{B}\;},
+\boxed{\;W_{\pm}\;\longleftrightarrow\; \vec e_x\pm i \vec e_y\in\mathbb{B}\;},
 $$
 which are complex combinations of the two real material generators. The adjoint action of the Cartan generator $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}=\mathrm{ad}_{\,iT_3}$, with $iT_3=\tfrac12i\vec e_z$ the Hermitian partner of the material Cartan generator $T_3=\tfrac12\vec e_z$, is diagonal on them:
 $$
@@ -269,11 +269,11 @@ with the repeated ${\imath},\jmath$ summed, which are the three- and four-connec
 - **The vertices are those of the adjoint action.** The structure constants $f_{abc}$ of the compact factor are the ones read from the quaternion commutator, and the four-point vertex is built from their products. In the algebra the cubic and quartic interactions are the expansion of the commutator, so the connection self-couplings are a direct consequence of the non-commutativity of the generators in the material basis $e_a$.
 - **The abelian factor does not self-couple.** The central direction has vanishing structure constants, so the abelian hypercharge field has no self-coupling; the $BBB$ and $BBBB$ vertices are absent. This is the algebra's statement of the abelian nature of the hypercharge factor.
 
-**The ladder is the definition of $W^\pm$, not a check on it.** Write the generators as $\vec e_a$ and take the two combinations
+**The ladder is the definition of $W_{\pm}$, not a check on it.** Write the generators as $\vec e_a$ and take the two combinations
 $$
 \vec e_\pm=\tfrac12\bigl(\vec e_x\pm i\vec e_y\bigr),
 $$
-which satisfy $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$ and $[\vec e_+,\vec e_-]=-i\,\vec e_z$ — the ladder of a spin-one multiplet, with $\vec e_z$ the neutral direction. Then $W^\pm_{\imath}$ **is** the coefficient of $\vec e_\pm$ in the connection and $Z_{\imath}$ is the coefficient along the neutral combination; the factor $\sqrt2$ that appears in the charged current is the normalisation of these generators, $\vec e_+\vec e_-+\vec e_-\vec e_+=\tfrac12(\vec e_x^2+\vec e_y^2)= -e_t$, and nothing else. The names and the display-free form of the same three objects are fixed in [Representation Is a Function of Spin](representation-is-a-function-of-spin.html). With that reading in place, the four-boson vertices below are the Jacobi identity of the rotor's algebra written out and not a separate computation.
+which satisfy $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$ and $[\vec e_+,\vec e_-]=-i\,\vec e_z$ — the ladder of a spin-one multiplet, with $\vec e_z$ the neutral direction. Then $W_{\pm,\imath}$ **is** the coefficient of $\vec e_\pm$ in the connection and $Z_{\imath}$ is the coefficient along the neutral combination; the factor $\sqrt2$ that appears in the charged current is the normalisation of these generators, $\vec e_+\vec e_-+\vec e_-\vec e_+=\tfrac12(\vec e_x^2+\vec e_y^2)= -e_t$, and nothing else. The names and the display-free form of the same three objects are fixed in [Representation Is a Function of Spin](representation-is-a-function-of-spin.html). With that reading in place, the four-boson vertices below are the Jacobi identity of the rotor's algebra written out and not a separate computation.
 
 **The vertices are frame-connection vertices, and the identification is not decorative.** The compact factor is $SU(2)$, the rotation group $\mathrm{Spin}(3)=\mathrm{SU}(2)$, so its structure constants are those of the spatial rotations and the cubic vertex is a term in which two vector fields are acted on by the third through the rotation algebra. That is the shape of a spin connection: the field in the adjoint of $\mathrm{Spin}(3)$ is the spatial part of the tetrad spin connection, as [Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html) records and [Torsion, Contorsion and the Spin Connection in Biquaternionic Form](torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html) constructs. Read that way, the agreement of the self-couplings with the standard ones is not a coincidence of normalization: both are the same vertex, written once as a Yang–Mills interaction and once as a connection.
 
@@ -362,7 +362,7 @@ They are fixed by the weight, because a basis operator's square is: with $i^2=-1
 
 ## Summary
 
-The W and Z are the massive spin-one fields of the weak interaction, with $W^\pm$ of charge $\pm1$ and the neutral Z mixing with the photon through the Weinberg angle. The framework reaches their kinematics: a massive vector is a material-sector element subject to the Proca equation $(\Box_\Phi-\mu^2)\tilde{A}_{\Phi}=0$ with three polarizations; the charged W's are the off-diagonal components $\vec e_x\pm i\vec e_y$ of the compact factor, on which the adjoint action of $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}$ has eigenvalues $\pm1$; the neutral plane is the two-dimensional Cartan subalgebra of $\mathrm{U}(2)$, spanned by the central $ie_t$ and the material $\vec e_z$, and the Z–photon mixing is a rotation within it; and the trilinear and quartic self-couplings are the expansion of the quaternion commutator with $f_{abc}=2\varepsilon_{abc}$, which also shows that the central factor does not self-couple.
+The W and Z are the massive spin-one fields of the weak interaction, with $W_{\pm}$ of charge $\pm1$ and the neutral Z mixing with the photon through the Weinberg angle. The framework reaches their kinematics: a massive vector is a material-sector element subject to the Proca equation $(\Box_\Phi-\mu^2)\tilde{A}_{\Phi}=0$ with three polarizations; the charged W's are the off-diagonal components $\vec e_x\pm i\vec e_y$ of the compact factor, on which the adjoint action of $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}$ has eigenvalues $\pm1$; the neutral plane is the two-dimensional Cartan subalgebra of $\mathrm{U}(2)$, spanned by the central $ie_t$ and the material $\vec e_z$, and the Z–photon mixing is a rotation within it; and the trilinear and quartic self-couplings are the expansion of the quaternion commutator with $f_{abc}=2\varepsilon_{abc}$, which also shows that the central factor does not self-couple.
 
 The framework reaches the masses only through the abelian sector. The mass relations
 $$
@@ -396,7 +396,7 @@ The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Co
 | $f_{abc}=2\varepsilon_{abc}$ | Structure constants of the compact factor, in the unnormalized basis $e_a$ ($f_{abc}=\varepsilon_{abc}$ in the normalized basis $T_a=\tfrac12e_a$) |
 | $\kappa=\frac{2\pi ϙ}{h}$ | Framework connection coupling |
 | $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}=\mathrm{ad}_{\,iT_3}$, $iT_3=\tfrac12i\vec e_z$ | Cartan generator of the adjoint action |
-| $W^\pm\leftrightarrow \vec e_x\pm i\vec e_y$, $\tilde S_{\Psi,\mathrm{adj},3} W^\pm=\pm W^\pm$ | Charged directions and their eigenvalues |
+| $W_{\pm}\leftrightarrow \vec e_x\pm i\vec e_y$, $\tilde S_{\Psi,\mathrm{adj},3} W_{\pm}=\pm W_{\pm}$ | Charged directions and their eigenvalues |
 | $Z_{\imath}=\cos\theta_W W_{\imath 3}-\sin\theta_W B_{\imath}$, $A_{\imath}=\sin\theta_W W_{\imath 3}+\cos\theta_W B_{\imath}$ | Neutral mixing |
 | $\tan\theta_W=g_{\mathrm Y}/g$ | Weinberg angle |
 | $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_\gamma=0$ | Tree-level masses |
@@ -410,7 +410,7 @@ The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Co
 | $-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}-\tfrac12M^2\sum_{\imath} V_{\imath} V_{\imath}$ | Proca Lagrangian of a massive vector $V$; $\langle\tilde\nabla_\Phi,\tilde A_{\Phi}\rangle_{\natural}=0$ |
 | $\sum_r\varepsilon_{r\imath}\varepsilon_{r\jmath}=\mathcal{P}_{\imath\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/M^2$ | Polarization completeness, $\mathcal{P}$ the transverse sum |
 | $\delta_{\imath\jmath}$ | The unit metric of *Frame and Metric Conventions*, $(1,1,1,1)$ on the four $Q_{\imath}$, the one metric the displays use |
-| $W^\pm_{\imath\jmath}$, $Z_{\imath\jmath}$, $A_{\imath\jmath}$ | Field strengths of the charged, neutral massive and electromagnetic fields |
+| $W_{\pm,\imath\jmath}$, $Z_{\imath\jmath}$, $A_{\imath\jmath}$ | Field strengths of the charged, neutral massive and electromagnetic fields |
 | $a,b,c$; ${\imath},\jmath$ | Internal isospin and spacetime indices, written low; every contraction over them is an explicit sum |
 
 ## Further Reading

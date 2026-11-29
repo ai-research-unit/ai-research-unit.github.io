@@ -20,7 +20,7 @@ The order. $R$, then jets and why their definition matters, then the three-jet r
 The ratio. The cleanest strong-interaction observable is a ratio in which the electroweak coupling cancels,
 
 $$
-R=\frac{\sigma(e^+e^-\to\text{hadrons})}{\sigma(e^+e^-\to\mu^+\mu^-)}=N_c\sum_fQ_f^2\left[1+\frac{\alpha_s}{\pi}+c_2\left(\frac{\alpha_s}{\pi}\right)^2+\dots\right] ,
+R=\frac{\sigma(e^+e^-\to\text{hadrons})}{\sigma(e^+e^-\to\mu^+\mu_{-})}=N_c\sum_fQ_f^2\left[1+\frac{\alpha_s}{\pi}+c_2\left(\frac{\alpha_s}{\pi}\right)^2+\dots\right] ,
 $$
 
 with $N_c=3$ from [the QCD article](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) and the sum over the flavours that are kinematically open.
@@ -325,7 +325,7 @@ The framework supplies the null direction and the form of the interference, and 
 
 | Symbol | Meaning |
 |---|---|
-| $R$ | $\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu^-)$ |
+| $R$ | $\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ |
 | $R_0=3\sum_fQ_f^2$ | Born-level value |
 | $\sigma_0$ | Born cross section for $e^+e^-\to q\bar q$ |
 | $\sigma_3$ | Cross section for three-jet events at resolution $y$ |

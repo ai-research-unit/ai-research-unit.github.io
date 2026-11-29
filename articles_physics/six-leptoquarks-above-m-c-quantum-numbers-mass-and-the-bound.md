@@ -120,7 +120,7 @@ $$
 
 **The temptation.** A leptoquark converts quarks into leptons, so three of them destroy a proton. **If the operator were dimension six, the bound would be a thousand times stronger than the flavour bound and the model would be dead.**
 
-**The counting.** Each vertex converts one quark into one lepton, so $\Delta B=\pm\tfrac13$; a proton has $B=1$ and $e^{+}\pi^{0}$ has $B=0$; **destroying the proton therefore needs three vertices**, and three vertices make a dimension-nine operator:
+**The counting.** Each vertex converts one quark into one lepton, so $\Delta B=\pm\tfrac13$; a proton has $B=1$ and $e^{+}\pi_{0}$ has $B=0$; **destroying the proton therefore needs three vertices**, and three vertices make a dimension-nine operator:
 
 $$
 \mathcal O_9\sim\frac{1}{M_X^{5}}\,q^{3}\ell^{3},
@@ -128,7 +128,7 @@ $$
 \Gamma\propto\frac{m_p^{11}}{M_X^{10}} .
 $$
 
-**Six extra powers on the rate, and they are the whole of the model's survival.** The two-body mode $p\to e^{+}\pi^{0}$ has no connection contribution at any order, because its final state is two quarks and a lepton while the sector supplies one quark-to-lepton conversion at a time. **The channel to look for is $p\to e^{+}e^{+}e^{-}$, and it is far below reach.**
+**Six extra powers on the rate, and they are the whole of the model's survival.** The two-body mode $p\to e^{+}\pi_{0}$ has no connection contribution at any order, because its final state is two quarks and a lepton while the sector supplies one quark-to-lepton conversion at a time. **The channel to look for is $p\to e^{+}e^{+}e^{-}$, and it is far below reach.**
 
 **The one field that would change it.** An antitriplet coupling to two quarks — a diquark — gives dimension six from a single exchange. **The fifteen does not contain one**: its triplet carries $B-L=\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, so the coupling violates the local $B-L$. **A $(\mathbf{6},\mathbf1,\mathbf1)$ scalar would supply it, and the frame has none.** Add one and the bound becomes
 

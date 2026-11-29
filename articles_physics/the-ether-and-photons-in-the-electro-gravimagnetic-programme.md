@@ -170,7 +170,7 @@ both recomputed. The wave is a spherical EGM wave emitted by a point charge, pro
 of the field, decaying as $r^{-1}$; its density and tension amplitudes are proportional to its
 frequency; its energy density falls as $r^{-2}$ and the vector part of its energy–momentum
 biquaternion is radial along $\vec u_x$, both recomputed. The paper's energy–momentum display
-for it, $\tfrac12\tilde{Ξ}^{0}\tilde{Ξ}^{0{}^{*}} = w + i\vec P$, is
+for it, $\tfrac12\tilde{Ξ}_{0}\tilde{Ξ}^{0{}^{*}} = w + i\vec P$, is
 $w \propto \omega^{2} + 1/(2r^{2})$ and $i\vec P \propto i\omega^{2}\vec u_x$ under one
 shared prefactor, and that bracket is exactly the recomputed one; the overall prefactor is the
 paper's own and is not self-consistent between its two displays of the elementary photon, so the
@@ -247,7 +247,7 @@ Because the source enters linearly, the representations compose. Every emitted m
 a superposition of elementary photons weighted by the source,
 
 $$
-\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) = i\,\tilde J_{\Phi,\mathrm{eg}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) * \tilde{Ξ}^{0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega),
+\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) = i\,\tilde J_{\Phi,\mathrm{eg}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) * \tilde{Ξ}_{0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega),
 $$
 
 the convolution being over the spatial variables, so the elementary photon is the kernel of the map
@@ -417,7 +417,7 @@ clearest statement of what the programme assumes.
 | $\bigl(\omega-\vec\nabla_\Phi\bigr)\tilde{Ξ} = i\tilde J_{\Phi,\mathrm{eg}}$ | The photon equation |
 | $\bigl(\omega-\vec\nabla_\Phi\bigr)\circ\bigl(\omega+\vec\nabla_\Phi\bigr) = \omega^{2} + \Delta_\Phi$ | Helmholtz factorisation of the photon equation |
 | $\tilde{Ξ} = -\exp(\,i\omega r)/(4\pi r)$ | Outgoing Helmholtz kernel, radiation condition, $(\Delta_\Phi+\omega^{2})\tilde{Ξ} = \delta$ |
-| $\tilde{Ξ}^{0}$ | Elementary photon, the kernel of the source-to-field map |
+| $\tilde{Ξ}_{0}$ | Elementary photon, the kernel of the source-to-field map |
 | $\alpha_{0}$, $\tilde F_{0}$ | Scalar amplitude and field-strength amplitude of the elementary photon (the paper writes $\rho_{0}$ and $\|Ξ_{0}\|$) |
 | $\tilde{Ξ}_{\vec\nu_\Phi,j}$ | Free plane modes, $j = 0,1,2,3$ |
 | $\vec u_\Phi = 2\pi\vec\nu_\Phi/\omega$ | Unit wave direction, $\|2\pi\vec\nu_\Phi\| = \omega$ |

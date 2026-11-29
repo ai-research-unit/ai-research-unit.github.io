@@ -120,7 +120,7 @@ The wave-front condition implies that the jump $[\tilde{F}]_S$ has a specific st
 
 ### A Constant Zeroth-Order Term Does Not Change the Jump Condition
 
-The derivation above uses the homogeneous biquaternionic Maxwell equation: a first-order operator and no zeroth-order term. The biquaternionic wave equations of the electro-gravimagnetic programme carry one, and it is worth recording that a **constant** zeroth-order term leaves the jump condition untouched. Write the biwave equation as $D^+_F B = G$ with $D^+_F = \vec\nabla_{+} + f + F$, $\vec\nabla_{+} = \partial/\partial\tau + i\nabla$, $f$ a scalar and $F$ a constant vector, and $B = B H$ the field extended across the front by a step. Only the derivative produces a layer, because the zeroth-order term contains the field and not its derivative:
+The derivation above uses the homogeneous biquaternionic Maxwell equation: a first-order operator and no zeroth-order term. The biquaternionic wave equations of the electro-gravimagnetic programme carry one, and it is worth recording that a **constant** zeroth-order term leaves the jump condition untouched. Write the biwave equation as $D_{+}_F B = G$ with $D_{+}_F = \vec\nabla_{+} + f + F$, $\vec\nabla_{+} = \partial/\partial\tau + i\nabla$, $f$ a scalar and $F$ a constant vector, and $B = B H$ the field extended across the front by a step. Only the derivative produces a layer, because the zeroth-order term contains the field and not its derivative:
 
 $$
 \vec\nabla_{+} B = \{\vec\nabla_{+} B\} + \{n_0 + i\vec u\}\circ[B]_F\,\delta_F ,
@@ -183,7 +183,7 @@ $$
 \vec\nabla_\Phi\rho + \partial/\partial\tau\,\vec J - i\,\mathrm{rot}\,\vec J = 0,
 $$
 
-which is the scalar and vector part of $D^-\tilde J_{\Phi,\mathrm{eg}} = 0$, and whose characteristic equation — read off the three-vector part, the scalar part being a constraint on the divergence — is $\digamma_{\mathrm{wav},t}(\digamma_{\mathrm{wav},t}^2 - c^2\|\vec u_{\mathrm{sh}}\|^2) = 0$: the two speeds $\digamma_{\mathrm{wav},t} = \pm c\|\vec u_{\mathrm{sh}}\|$ together with the **simple** null root $\digamma_{\mathrm{wav},t} = 0$, so the characteristic cone is Maxwell's and the stationary surfaces are characteristic. The jump conditions across a front $F_\tau$ with unit normal $\vec m$ follow from the distributional form of the system:
+which is the scalar and vector part of $D_{-}\tilde J_{\Phi,\mathrm{eg}} = 0$, and whose characteristic equation — read off the three-vector part, the scalar part being a constraint on the divergence — is $\digamma_{\mathrm{wav},t}(\digamma_{\mathrm{wav},t}^2 - c^2\|\vec u_{\mathrm{sh}}\|^2) = 0$: the two speeds $\digamma_{\mathrm{wav},t} = \pm c\|\vec u_{\mathrm{sh}}\|$ together with the **simple** null root $\digamma_{\mathrm{wav},t} = 0$, so the characteristic cone is Maxwell's and the stationary surfaces are characteristic. The jump conditions across a front $F_\tau$ with unit normal $\vec m$ follow from the distributional form of the system:
 
 $$
 [\rho]_{F_\tau} = \big(\vec m, [\vec J]_{F_\tau}\big),

@@ -23,12 +23,12 @@ $$
 **Sixteen Weyl fields, two representations, one derivative.**
 
 $$
-D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_4A_{a,\imath}\bigl(t_{a}\bigr)_{i}{}^{j}\xi_{j},
+D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_4A_{a,\imath}\sum_{j}\bigl(t_{a}\bigr)_{ij}\xi_{j},
 \qquad
 D_{\imath}\bar\xi_{i}=\partial_{\imath}\bar\xi_{i}+ig_4A_{a,\imath}\sum_{j}\bar\xi_{j}\bigl(t_{a}\bigr)_{ji},
 $$
 
-with $t_{a}$ the fifteen generators in whichever representation the field sits in, and the sign difference the statement that one carries the index up and the other down.
+with $t_{a}$ the fifteen generators in whichever representation the field sits in, and the sign difference the statement that the two fields sit in conjugate representations.
 
 **Why the coupling is the same $g_4$ and not a second one.** A local symmetry has one coupling per simple factor, and $\mathrm{SU}(4)$ is one factor. **The identity of the coupling across representations is what makes the sector a sector**, and it is the sense in which the primordial force is one force.
 

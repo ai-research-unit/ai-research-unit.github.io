@@ -30,13 +30,13 @@ $$
 
 ## Diagram One: $K_L\to\mu e$
 
-**The external state.** $K_L$ is the odd combination of $K^{0}=d\bar s$ and $\bar K^{0}=\bar d s$, and the final state is $\mu^{-}e^{+}$ or $\mu^{+}e^{-}$. **The diagram has two quark legs in, two lepton legs out, and two leptoquark vertices joined by one propagator.**
+**The external state.** $K_L$ is the odd combination of $K^{0}=d\bar s$ and $\bar K^{0}=\bar d s$, and the final state is $\mu_{-}e^{+}$ or $\mu_{+}e^{-}$. **The diagram has two quark legs in, two lepton legs out, and two leptoquark vertices joined by one propagator.**
 
 **In the model's indices, and this is where the diagram becomes a matrix statement.** The $d$ and the $s$ are both spatial-line states with $B-L=+\tfrac13$; the $\mu$ and the $e$ are both lepton-line states with $B-L=-1$. **So each quark leg needs an entry that carries $\Delta(B-L)=-\tfrac43$ into the lepton, and the only entries with that value are the six mixed planes.** Two legs, two vertices, two entries, one index:
 
 $$
 d^{\,a}\ \xrightarrow{\ A_{ta}\ }\ e^{-},\qquad
-s^{\,a}\ \xrightarrow{\ A_{ta}\ }\ \mu^{-},
+s^{\,a}\ \xrightarrow{\ A_{ta}\ }\ \mu_{-},
 \qquad
 \text{the same }a\in\{r,g,b\}\ \text{for both},
 $$
@@ -91,7 +91,7 @@ $$
 
 **The consequence, and it is the reason proton decay does not bite.** At $M_X$ of order $10^{-5}$ J the three-vertex rate is unobservable at any conceivable experiment, so **the sector is not bounded by the proton's stability** — and the bound that does exist on $M_X$, the kaon one, comes from the two-vertex diagram above. **The corpus's strongest statement about the fourth line is therefore not a proton-decay bound, and a reader who looks for one will find a null result where they expected a constraint.**
 
-**The channel that the frame forbids, stated once more because it is the one a reader will ask about.** $p\to e^{+}\pi^{0}$ needs a $\pi^{0}$ in the final state, a $\pi^{0}$ is two quarks, and two quarks in the final state need a diquark coupling at one of the vertices. **No field in the frame supplies one**, so the channel has no connection contribution at any order, and the final state is three leptons.
+**The channel that the frame forbids, stated once more because it is the one a reader will ask about.** $p\to e^{+}\pi_{0}$ needs a $\pi_{0}$ in the final state, a $\pi_{0}$ is two quarks, and two quarks in the final state need a diquark coupling at one of the vertices. **No field in the frame supplies one**, so the channel has no connection contribution at any order, and the final state is three leptons.
 
 ## Diagram Three: Gluon Exchange, and the Group Factor
 
@@ -172,7 +172,7 @@ $$
 
 **Three diagrams and three different pieces of arithmetic.** The kaon diagram turns two leptoquark vertices and one heavy propagator into $3.5\times10^{-12}$, and it does so only if a generation matrix the frame never writes is maximal — so the number is a corner of parameter space and not a prediction. **Its group factor is one, for a reason that is easy to get wrong**: the two vertices sit on the same spatial line and there is no sum to make.
 
-**The proton chain turns three vertices and the absence of a diquark into $M_X^{-10}$.** Six powers beyond the dimension-six shape, and the six are the difference of the two operator dimensions, doubled on the rate. **The consequence is negative and it is the corpus's most useful negative statement**: the fourth line is not bounded by proton decay, and $p\to e^{+}\pi^{0}$ has no connection contribution at any order.
+**The proton chain turns three vertices and the absence of a diquark into $M_X^{-10}$.** Six powers beyond the dimension-six shape, and the six are the difference of the two operator dimensions, doubled on the rate. **The consequence is negative and it is the corpus's most useful negative statement**: the fourth line is not bounded by proton decay, and $p\to e^{+}\pi_{0}$ has no connection contribution at any order.
 
 **The gluon diagram turns the eight corner arrays into $C_F=\tfrac43$**, computed from the printed matrices after the one rotation the Gram matrix forces. **The factor is a check on the normalisation and not on the group**, and the rule that separates $C_F$, $T_R$ and $N_c$ is the one worth carrying away.
 

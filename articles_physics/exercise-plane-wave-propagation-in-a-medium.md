@@ -392,7 +392,7 @@ The exercise confirms the parent's plane-wave results on cases the parent did no
 | $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$ | Potential biquaternion |
 | $\vec j = Z\,\vec J_{\mathrm{e}} - i\,\vec J_{\mathrm{m}}$ | Complex current of the field equation, in $\mathrm{V\,m^{-2}}$ |
 | $2\pi\nu_{\Phi} = \omega/c=n(\omega)\omega/c_0$ | Wave number in the medium |
-| $\nu_{\Phi}^{\pm}=\nu_{\Phi}/(1\pm \nu_{\Phi}\beta)$ | The two chiral wave numbers; $\nu_{\Phi}^{s}$ with $s=\mp1$ |
+| $\nu_{\Phi,\pm}=\nu_{\Phi}/(1\pm \nu_{\Phi}\beta)$ | The two chiral wave numbers; $\nu_{\Phi}^{s}$ with $s=\mp1$ |
 | $Ξ, \tilde{Ξ}$ | Scalar and vector potentials of the stationary field |
 | $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$ | Four-current; the source is $Z\,\tilde J_{\Phi} = i\rho/\epsilon + Z\vec J$ |
 | $\vec N = \vec E + ic\vec B$, $\tilde{F} = i\,\vec N$ | Riemann–Silberstein vector and the field strength |

@@ -5,7 +5,7 @@
 **The claim.** Two pieces of the list give the vector fields their masses,
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2W^+_\mu W^{-\mu}-\tfrac12M_Z^2Z_\mu Z_\mu ,
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2W_{+}_\mu W^{-\mu}-\tfrac12M_Z^2Z_\mu Z_\mu ,
 $$
 
 and these two are the only rows of the forty-nine with no counterpart in the invariant enumeration of the unbroken theory. They are not added terms. They are what the scalar kinetic piece becomes when the scalar sits at its minimum, written in the gauge in which the Goldstones are zero.
@@ -25,10 +25,10 @@ $$
 **Written out.**
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W^+_\mu W^{-\mu}-\tfrac12\,M_Z^2\,Z_\mu Z_\mu .
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W_{+}_\mu W^{-\mu}-\tfrac12\,M_Z^2\,Z_\mu Z_\mu .
 $$
 
-**The factor of two is the reality of the neutral field.** $W^+_\mu W^{-\mu}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_\mu Z_\mu$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
+**The factor of two is the reality of the neutral field.** $W_{+}_\mu W^{-\mu}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_\mu Z_\mu$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
 
 **Why the photon and the gluon have no such row.** Their masses are zero. A piece $M_\gamma^2A_\mu A_\mu$ would break the $U(1)_{\mathrm{em}}$ that the photon gauges, and a piece $M_g^2\sum_{a}\sum_{\mu}\varepsilon_{\mu}G_{a,\mu}G_{a,\mu}$ would break colour. The two zeros are the statement that the vacuum is neutral under both groups.
 
@@ -38,19 +38,19 @@ $$
 
 **The resolution, restated in one line.** The mass term is not in the invariant Lagrangian. It is in the expansion of $-\sum_\mu(D_\mu H)^\dagger(D_\mu H)$ about $H=(0,(v+h)/\sqrt2)$, and the field that would have made it non-invariant — the Goldstone — has been removed by the gauge choice.
 
-**The two statements are one statement.** In a general gauge the mass term is accompanied by the mixing term $M_W\partial_\mu G^+W^{-\mu}$ and by the Goldstone's own kinetic term, and the combination is invariant. In unitary gauge the mixing term and the Goldstone are gone and the mass term stands alone, which is why it looks like a Proca term added by hand.
+**The two statements are one statement.** In a general gauge the mass term is accompanied by the mixing term $M_W\partial_\mu G_{+}W^{-\mu}$ and by the Goldstone's own kinetic term, and the combination is invariant. In unitary gauge the mixing term and the Goldstone are gone and the mass term stands alone, which is why it looks like a Proca term added by hand.
 
 **What a reader should not conclude.** That the two rows are exceptions to the audit of [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The audit is of the unbroken expression, where these two rows do not appear. The broken expression has them because it is a different basis for the same function.
 
 ## The Proca Equation and the Constraint
 
-**The variation.** Varying $W^+_\mu$ in the two pieces plus its kinetic piece gives
+**The variation.** Varying $W_{+}_\mu$ in the two pieces plus its kinetic piece gives
 
 $$
 \partial_\nu W^{+\nu\mu}+M_W^2W^{+\mu}=0 ,
 $$
 
-and taking the divergence gives $M_W^2\partial_\mu W^{+\mu}=0$, so $\partial\cdot W^+=0$. The constraint is what reduces four components to three.
+and taking the divergence gives $M_W^2\partial_\mu W^{+\mu}=0$, so $\partial\cdot W_{+}=0$. The constraint is what reduces four components to three.
 
 **Three polarisations, and where the third came from.** A massless vector has two transverse polarisations. The constraint removes the longitudinal one when $M=0$ and permits it when $M\ne0$. The permitted one is the Goldstone mode, and the count $2\to3$ is the count of the eaten scalar.
 
@@ -73,8 +73,8 @@ $$
 ## Checks
 
 1. The count. Two rows, numbered 48 and 49 in the display, and the only two outside the forty-seven.
-2. The dimensions. $M_W^2W^+W^-$ has dimension four: $2+1+1$.
-3. The factor of two. $W^+W^-$ is a modulus squared, $Z^2$ is a square, and the kinetic pieces carry the same $\tfrac12$ against $-\tfrac14$.
+2. The dimensions. $M_W^2W_{+}W_{-}$ has dimension four: $2+1+1$.
+3. The factor of two. $W_{+}W_{-}$ is a modulus squared, $Z^2$ is a square, and the kinetic pieces carry the same $\tfrac12$ against $-\tfrac14$.
 4. The constraint. The divergence of the Proca equation gives $\partial\cdot W=0$ for $M\ne0$.
 5. The polarisation count. $2\to3$ per massive vector, and the third is the eaten Goldstone.
 6. The ratio. $M_W^2/M_Z^2=\cos^2\theta_W$, recomputed from the two relations.
@@ -84,7 +84,7 @@ $$
 
 ## Summary
 
-The two vector mass pieces are $-M_W^2W^+_\mu W^{-\mu}$ and $-\tfrac12M_Z^2Z_\mu Z_\mu$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
+The two vector mass pieces are $-M_W^2W_{+}_\mu W^{-\mu}$ and $-\tfrac12M_Z^2Z_\mu Z_\mu$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
 
 The factor of two between them is the difference between a complex field and a real one, and it propagates into the $hVV$ couplings, the propagators and the polarisation sums.
 
@@ -100,7 +100,7 @@ The two masses are functions of three constants: $M_W=gv/2$ and $M_Z=M_W/\cos\th
 | $v$ | The vacuum value |
 | $g$, $g_{\mathrm Y}$, $\theta_W$ | The couplings and the mixing angle |
 | $\rho$ | $M_W^2/(M_Z^2\cos^2\theta_W)$, equal to one at tree level |
-| $G^\pm$, $G^0$ | The Goldstones, set to zero in unitary gauge |
+| $G_{\pm}$, $G^0$ | The Goldstones, set to zero in unitary gauge |
 
 ## Further Reading
 

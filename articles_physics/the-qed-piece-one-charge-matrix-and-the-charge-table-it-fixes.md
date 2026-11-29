@@ -91,5 +91,5 @@ The row is flavour-blind and diagonal, so it fixes no mass and no mixing. The ph
 - [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). Where the charge assignment comes from.
 - [The Neutral-Current Piece](the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same.html). The same table read through the $Z$.
 - [The Replacement of the Derivative](the-replacement-of-the-derivative-five-blocks-and-nothing-else.html). Where the row comes from.
-- [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html). The $\gamma W^+W^-$ vertex, which is not this row.
+- [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html). The $\gamma W_{+}W_{-}$ vertex, which is not this row.
 - [The Data Boundary](the-data-boundary.html). The value of $e$.

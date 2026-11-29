@@ -27,7 +27,7 @@
 
 **The corpus's proof of blindness is its own quoted failure.** The damped oscillator fails condition 2 for every nonzero damping, and **the viscous fluid is the field version of the same failure** — one line, exact, and with no group anywhere in the neighbourhood. **If a group were what decides existence, a viscous fluid would have to be described by some group's theory and would fail for a group reason. It is not, and it does not.**
 
-**The converse blindness is the sharper one.** The same theorem passes for **every carrier the corpus uses** — spin $0$, $\tfrac12$ and $1$ at unit or at a constant local multiplier — **and it passes regardless of which group, if any, gauges them.** [The Helmholtz article](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html) records the reason: the Dirac operator is not self-adjoint in the ordinary pairing and becomes so in the one weighted by $\gamma^0$, which is the $\bar\psi$ of the Dirac density. **The $\gamma^0$ is a multiplier, and a multiplier knows nothing about $\mathrm{SU}(3)$.**
+**The converse blindness is the sharper one.** The same theorem passes for **every carrier the corpus uses** — spin $0$, $\tfrac12$ and $1$ at unit or at a constant local multiplier — **and it passes regardless of which group, if any, gauges them.** [The Helmholtz article](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html) records the reason: the Dirac operator is not self-adjoint in the ordinary pairing and becomes so in the one weighted by $\gamma_{0}$, which is the $\bar\psi$ of the Dirac density. **The $\gamma_{0}$ is a multiplier, and a multiplier knows nothing about $\mathrm{SU}(3)$.**
 
 **So the second filter's output is one binary answer per equation, and the answer is the same across groups.** That is the sense in which it "does not know about groups" — not that it is ignorant of symmetry, but that a change of group cannot change its verdict.
 
@@ -54,7 +54,7 @@
 |---|---|---|
 | **variational at unit multiplier, invertible** | a density exists and propagates | Klein–Gordon, Proca |
 | **variational, not invertible** | a density exists and does not propagate without a fixing | Maxwell, Yang–Mills |
-| **variational at a constant local multiplier** | a density exists; the pairing is weighted | Dirac, with $\gamma^0$ |
+| **variational at a constant local multiplier** | a density exists; the pairing is weighted | Dirac, with $\gamma_{0}$ |
 | **not variational at any local multiplier** | no local density at all | the viscous term |
 
 **Only the fourth is Helmholtz's veto.** The second is gauge degeneracy, the third is a change of pairing, and the first is the ordinary case. **Reading the second as the fourth is the error this table exists to prevent**, and it is why gauge fixing must not be described as *repairing a missing action*.
@@ -81,7 +81,7 @@
 
 Invariance asks whether a term is allowed inside a density; Helmholtz asks whether an equation comes from any density at all. **Different objects, different mathematics, different verdicts, and no constraint of either on the other.**
 
-Helmholtz is **group-blind**: its hypothesis mentions no symmetry, its quoted failure — the damped oscillator and the viscous fluid — has no group in it, and its verdict is the same for every carrier the corpus uses, with the Dirac case passing at a constant local multiplier that is $\gamma^0$. **One interaction exists and is one-way**: invariance selects a subspace of densities, Helmholtz characterises their image, and narrowing the domain cannot enlarge the image — so a non-variational equation is non-variational in every sector.
+Helmholtz is **group-blind**: its hypothesis mentions no symmetry, its quoted failure — the damped oscillator and the viscous fluid — has no group in it, and its verdict is the same for every carrier the corpus uses, with the Dirac case passing at a constant local multiplier that is $\gamma_{0}$. **One interaction exists and is one-way**: invariance selects a subspace of densities, Helmholtz characterises their image, and narrowing the domain cannot enlarge the image — so a non-variational equation is non-variational in every sector.
 
 Passing Helmholtz does not mean an admitted term exists. **A massless abelian vector passes and its kernel is non-invertible**; that is gauge degeneracy, repaired by adding a term, where a non-variational equation is repaired by nothing. **The four grades — unit multiplier invertible, variational-not-invertible, constant multiplier, not variational — must be kept apart**, and only the last is Helmholtz's veto.
 
@@ -93,7 +93,7 @@ Passing Helmholtz does not mean an admitted term exists. **A massless abelian ve
 |---|---|
 | $\mathcal D$, $\mathcal E$ | The densities and the equations; $\delta S/\delta$ maps the first onto the variational part of the second |
 | $DE=(DE)^\dagger$ | Helmholtz's test: self-adjointness of the linearisation |
-| $\gamma^0$ | The Dirac multiplier; $\psi^\dagger\gamma^0=\bar\psi$ |
+| $\gamma_{0}$ | The Dirac multiplier; $\psi^\dagger\gamma_{0}=\bar\psi$ |
 | $\delta_\alpha T$ | The invariance variation of a candidate term |
 | The four grades | unit multiplier invertible; variational not invertible; constant multiplier; not variational |
 

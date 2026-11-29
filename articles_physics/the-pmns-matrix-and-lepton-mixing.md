@@ -145,9 +145,9 @@ T2K's phase is $89.6^\circ$. That is not a coincidence: the beamline and the off
 Why the solar case is different. Its phase is $2.8\times10^{6}$ radians, so the oscillation is averaged out entirely and the survival probability is the average, which depends on $\theta_{12}$ alone. That averaging is what makes the solar measurement a measurement of one angle rather than of a phase. And the matter effect — coherent forward scattering off electrons, which the electron flavour feels and the others do not — makes the high-energy survival tend to the *other* composition:
 
 $$
-\bar P_{ee}_{\text{vacuum}}=1-\frac12\sin^2 2\theta_{12}=0.578 ,
+\bar P_{ee,\text{vacuum}}=1-\frac12\sin^2 2\theta_{12}=0.578 ,
 \qquad
-P_{ee}_{\text{matter}}\to\lvert U_{e2}\rvert^2=0.296 .
+P_{ee,\text{matter}}\to\lvert U_{e2}\rvert^2=0.296 .
 $$
 
 Both numbers are measured: roughly $0.55$ for the low-energy $pp$ neutrinos and $0.30$ for the high-energy $^8$B ones. The measured difference between them is a measurement of the matter effect, and the fact that the two limits are $0.58$ and $0.30$ rather than, say, $0.5$ and $0.5$ is a measurement of $\theta_{12}$ being neither maximal nor zero.

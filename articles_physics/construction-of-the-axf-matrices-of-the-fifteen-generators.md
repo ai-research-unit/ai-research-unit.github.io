@@ -484,7 +484,7 @@ Twenty-nine recomputations, at $\operatorname{tr}$ in the fundamental, quartet o
 | $iD$ | $i\sum_jM_j$, the trace direction, not one of the fifteen |
 | $T_{L,a}=\tfrac12\ell_a$ | one of the three left halves, a plane of $\mathfrak{so}(4)$ |
 | $T_{R,a}=\tfrac12r_a$ | one of the three right halves, a plane of $\mathfrak{so}(4)$ |
-| $P^{\pm}_{\mu\nu}$ | half-sum and half-difference of a pair of words |
+| $P_{\pm,\mu\nu}$ | half-sum and half-difference of a pair of words |
 
 ## Further Reading
 

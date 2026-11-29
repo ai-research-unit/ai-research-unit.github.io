@@ -35,7 +35,7 @@ the element is $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\i
 **The product is the table, and the table is the algebra.**
 
 $$
-e_{\imath} e_{\jmath}=\sum_\rho\varepsilon_{\imath\jmath}^{\ \ \rho}\,e_\rho,\qquad \varepsilon_{\imath\jmath}^{\ \ \rho}\in\{0,+1,-1\} .
+e_{\imath} e_{\jmath}=\sum_\rho\varepsilon_{\imath\jmath\rho}\,e_\rho,\qquad \varepsilon_{\imath\jmath\rho}\in\{0,+1,-1\} .
 $$
 
 No complex number appears in it: $i$ is central and is carried by the coefficients.
@@ -765,7 +765,7 @@ Put the gamma form in one closing section, with the dictionary and no derivation
 | $L_{\mathrm{axf}}(\tilde Q)$, $R_{\mathrm{axf}}(\tilde Q)$ | the left and right matrices of $\tilde Q$ |
 | $L_{\mathrm{axf},e_{\imath}}$, $R_{\mathrm{axf},e_{\imath}}$ | the left and right matrices of the four units |
 | $\mathbb{B}_L$, $\mathbb{B}_R$ | the two four-dimensional families inside $M_4(\mathbb{C})$ |
-| $\varepsilon_{\imath\jmath}^{\ \ \rho}$ | the structure constants, the multiplication table of the units |
+| $\varepsilon_{\imath\jmath\rho}$ | the structure constants, the multiplication table of the units |
 | $D=\operatorname{diag}(1,-1,-1,-1)$ | the stitch, the Gram matrix of $\beta$, the matrix of $\natural$ |
 | $s_{\imath}$ | the sign of $e_{\imath}^{\natural}=s_{\imath} e_{\imath}$ |
 | $\mathsf C$ | the matrix of a change of frame |

@@ -70,21 +70,21 @@ Three things must be said about the hypothesis, and the corpus says them plainly
 The programme's generating device is a pair of first-order operators, called the **mutual complex gradients**,
 
 $$
-D^+ = \partial/\partial \tau + i\nabla,
+D_{+} = \partial/\partial \tau + i\nabla,
 \qquad
-D^- = \partial/\partial \tau - i\nabla,
+D_{-} = \partial/\partial \tau - i\nabla,
 \qquad
-\Box_\Phi = D^-D^+ = D^+D^- ,
+\Box_\Phi = D_{-}D_{+} = D_{+}D_{-} ,
 $$
 
-which the source calls $*$-unitary because each is fixed by the algebra's involution, $(D^\pm)^* = D^\pm$ — the elements with $F^* = F$ are the source's **$*$-unitary** biquaternions, exactly those of the form $f_1 + iF_2$, and they are the corpus's Hermitian subspace $\mathbb{B}_{\Psi}$. Applied repeatedly to the potential biquaternion in the Lorenz fixing condition they generate the field strength, the charge–current, the conservation law and the wave equation; the first-order equation $D^+\tilde F = -i\tilde J_{\Phi,\mathrm{eg}}$ is the source's symmetrized Maxwell system, and it reads the charge–current as the complex gradient of the field strength — charges and currents are, on this interpretation, simply the physical manifestation of that gradient.
+which the source calls $*$-unitary because each is fixed by the algebra's involution, $(D_{\pm})^* = D_{\pm}$ — the elements with $F^* = F$ are the source's **$*$-unitary** biquaternions, exactly those of the form $f_1 + iF_2$, and they are the corpus's Hermitian subspace $\mathbb{B}_{\Psi}$. Applied repeatedly to the potential biquaternion in the Lorenz fixing condition they generate the field strength, the charge–current, the conservation law and the wave equation; the first-order equation $D_{+}\tilde F = -i\tilde J_{\Phi,\mathrm{eg}}$ is the source's symmetrized Maxwell system, and it reads the charge–current as the complex gradient of the field strength — charges and currents are, on this interpretation, simply the physical manifestation of that gradient.
 
 The pair is not a new operator for the corpus; it is the corpus gradient in another sign convention. With the corpus's gradient $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \sum_{\imath} \vec e_{\imath}\partial/\partial R_{\imath}$ and its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$,
 
 | Source operator | Corpus operator | Composition |
 |---|---|---|
-| $D^+ = \partial/\partial \tau + i\nabla$ | $D^+ = i\,\tilde\nabla_\Phi$ | $D^-D^+ = \partial^2/\partial \tau^2 - \Delta_\Phi$ |
-| $D^- = \partial/\partial \tau - i\nabla$ | $D^- = i\,(\tilde\nabla_\Phi)^{\natural}$ | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= -\,D^-D^+$ |
+| $D_{+} = \partial/\partial \tau + i\nabla$ | $D_{+} = i\,\tilde\nabla_\Phi$ | $D_{-}D_{+} = \partial^2/\partial \tau^2 - \Delta_\Phi$ |
+| $D_{-} = \partial/\partial \tau - i\nabla$ | $D_{-} = i\,(\tilde\nabla_\Phi)^{\natural}$ | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= -\,D_{-}D_{+}$ |
 
 The sign in the last column is the whole of the difference: the corpus works in the $i r'_t$ (Euclidean) convention, where $\partial/\partial R_t = -i\,\partial/\partial \tau$ and $\Box_\Phi = \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ is elliptic, while the programme works in the $\tau = r'_{t}$ (hyperbolic) convention, where $\Box_\Phi = \partial^2/\partial \tau^2 - \Delta_\Phi$ is the wave operator. The two dictionaries differ by $i$ and by an overall sign; neither is more fundamental, but a formula copied from one into the other without the factor $i$ and the sign will fail.
 
@@ -101,7 +101,7 @@ with a **constant** structural coefficient $F = f + \vec F$, and it observes tha
 
 ## The Postulates, and the Classical Limit
 
-The 2016 *Law of Inertia* paper states its basis as **three postulates**, and it repays separating what each supplies. **Postulate 1** is the bigradiental connection $D^+\tilde F = -i\tilde J_{\Phi,\mathrm{eg}}$ established in the preceding section: charge and current are the complex gradient of the strength. Taken alone it is **not a closed system**, and the source says so explicitly — the one equation determines the field from the sources and the sources from the field, with nothing to decide between the two. **Postulate 2** adds the free-source law $D^-\tilde J_{\Phi,\mathrm{eg}} = 0$, the first Newton law of the next section, and it is what closes the pair. **Postulate 3** asserts that these two equations together describe the free charge–current and the EGM field it generates. The EGM equation is hyperbolic and its four-component system is connected, which the classical Maxwell system is not, and the source offers this as its reason for preferring the bigradiental form. The count and the numbering belong to this paper: the 2019 statement of the model keeps Postulate 1 as the same bigradiental connection but makes its Postulate 2 the action–reaction (third) law and its Postulate 3 the second law, so "the postulates" must be read with the paper they come from.
+The 2016 *Law of Inertia* paper states its basis as **three postulates**, and it repays separating what each supplies. **Postulate 1** is the bigradiental connection $D_{+}\tilde F = -i\tilde J_{\Phi,\mathrm{eg}}$ established in the preceding section: charge and current are the complex gradient of the strength. Taken alone it is **not a closed system**, and the source says so explicitly — the one equation determines the field from the sources and the sources from the field, with nothing to decide between the two. **Postulate 2** adds the free-source law $D_{-}\tilde J_{\Phi,\mathrm{eg}} = 0$, the first Newton law of the next section, and it is what closes the pair. **Postulate 3** asserts that these two equations together describe the free charge–current and the EGM field it generates. The EGM equation is hyperbolic and its four-component system is connected, which the classical Maxwell system is not, and the source offers this as its reason for preferring the bigradiental form. The count and the numbering belong to this paper: the 2019 statement of the model keeps Postulate 1 as the same bigradiental connection but makes its Postulate 2 the action–reaction (third) law and its Postulate 3 the second law, so "the postulates" must be read with the paper they come from.
 
 The source attaches a **remark** to the classical comparison, recorded here as the programme's. The ordinary Maxwell scalar equation, taken with a time-dependent charge, is in the author's interpretation incompatible with the wave character of the field; it holds only when the charges and currents are time-independent. The same restriction is said to apply to the gravitational Poisson equation, which holds only for static mass. On this interpretation the classical equations are the static limit of the EGM system rather than an equal partner of it, and the scalar field the bigradiental form retains is what that limit discards.
 
@@ -114,7 +114,7 @@ From the free-field and interaction equations the programme builds a law structu
 In the absence of other fields the force vanishes, and the interaction equation reduces to the inertia equation
 
 $$
-\boxed{\;D^-\tilde J_{\Phi,\mathrm{eg}} = (\partial/\partial \tau - i\nabla)\,\tilde J_{\Phi,\mathrm{eg}} = 0,
+\boxed{\;D_{-}\tilde J_{\Phi,\mathrm{eg}} = (\partial/\partial \tau - i\nabla)\,\tilde J_{\Phi,\mathrm{eg}} = 0,
 \qquad
 \tilde J_{\Phi,\mathrm{eg}} = i\rho + \vec J\;}
 $$
@@ -132,7 +132,7 @@ This is verified by expanding the product in the algebra; the scalar equation is
 
 ### The free source in components and as a spinor
 
-**A convention that has to be named here, because it is a unit choice and not a symmetry.** The programme's $\tau$ is the length $ct$, and its operators $D^\pm = \partial/\partial\tau \pm i\nabla$ put the time derivative and the spatial derivative on the same footing. That is the statement $c = 1$, with length and time measured in the same unit; it is why the source can write a time derivative of a volume density beside a divergence of a flux, in the vector equation above as much as in the pair below, and a relaxation law with no factor between them. In SI the same two equations do not carry the same $c$: the continuity equation reads $c\,\partial/\partial r'_t\,\rho_E + \mathrm{div}\,\vec j_E = 0$, the factor sitting on the time derivative, while the relaxation pair below closes as printed with $\partial/\partial r'_t$ a plain length derivative. The two cannot both hold under one reading of $\partial/\partial r'_t$, and that is exactly what the convention hides. The corpus keeps the source's displays in this block, marked as such, rather than silently inserting a $c$ in one line and not in the next. Nothing else in this article is written this way: the field strength, the charge, the current, the energy density, the flux, the stress pseudotensor and the wave table all carry their medium constants explicitly.
+**A convention that has to be named here, because it is a unit choice and not a symmetry.** The programme's $\tau$ is the length $ct$, and its operators $D_{\pm} = \partial/\partial\tau \pm i\nabla$ put the time derivative and the spatial derivative on the same footing. That is the statement $c = 1$, with length and time measured in the same unit; it is why the source can write a time derivative of a volume density beside a divergence of a flux, in the vector equation above as much as in the pair below, and a relaxation law with no factor between them. In SI the same two equations do not carry the same $c$: the continuity equation reads $c\,\partial/\partial r'_t\,\rho_E + \mathrm{div}\,\vec j_E = 0$, the factor sitting on the time derivative, while the relaxation pair below closes as printed with $\partial/\partial r'_t$ a plain length derivative. The two cannot both hold under one reading of $\partial/\partial r'_t$, and that is exactly what the convention hides. The corpus keeps the source's displays in this block, marked as such, rather than silently inserting a $c$ in one line and not in the next. Nothing else in this article is written this way: the field strength, the charge, the current, the energy density, the flux, the stress pseudotensor and the wave table all carry their medium constants explicitly.
 
 The free first-law equation can be split into its real electric and gravimagnetic parts, and the source also writes its general solution as a spinor. The split gives the four equations
 
@@ -148,23 +148,23 @@ $$
 \partial/\partial \tau\vec j_H = -Z\,\mathrm{rot}\,\vec j_E - c\,\mathrm{grad}\,\rho_H ,
 $$
 
-The first pair says that in a free field the electric and the gravimagnetic charge are separately conserved; the second says that each current is driven by the curl of the *other* current and by the gradient of its own charge. Both pairs were checked against the expansion of $D^-\tilde J_{\Phi,\mathrm{eg}}=0$, with residuals at machine precision ($5\times10^{-16}$).
+The first pair says that in a free field the electric and the gravimagnetic charge are separately conserved; the second says that each current is driven by the curl of the *other* current and by the gradient of its own charge. Both pairs were checked against the expansion of $D_{-}\tilde J_{\Phi,\mathrm{eg}}=0$, with residuals at machine precision ($5\times10^{-16}$).
 
 The source draws two further consequences for a free field, and the corpus records them as the programme's. The electric and the gravimagnetic charge density can each be of either sign; and under a **stationary vibration** — the monochromatic free solutions of the same law, developed in *Harmonic Elementary Particles and the Periodic System of Atoms* — the electric charge is said to pass into the gravimagnetic charge and back. The second claim sits in visible tension with the two separate conservation laws displayed just above, which forbid such an interchange in a free field; the source does not reconcile the two, and it gives no rate and no selection rule for the transfer.
 
-The source also writes the free charge–current as a **spinor**, $\tilde J_{\Phi,\mathrm{eg}} = D^-\theta_{\mathrm{rpd},0} + i\sum_{\imath} D^-(\theta_{\mathrm{rpd},\imath} \vec e_{\imath})$ with $\Box_\Phi\theta_{\mathrm{rpd},j} = 0$, naming a **pulsar** for a scalar potential and a **spinor** for a vector potential, and adding convolutions it calls **fibers**, **tissue** and **body** for matter on a line, on a surface and over a volume. That construction, its closed forms and its particle interpretation are developed in *Harmonic Elementary Particles and the Periodic System of Atoms*, which builds them from the same free-field law; the physical content of the free field recorded here is the pair of equations above.
+The source also writes the free charge–current as a **spinor**, $\tilde J_{\Phi,\mathrm{eg}} = D_{-}\theta_{\mathrm{rpd},0} + i\sum_{\imath} D_{-}(\theta_{\mathrm{rpd},\imath} \vec e_{\imath})$ with $\Box_\Phi\theta_{\mathrm{rpd},j} = 0$, naming a **pulsar** for a scalar potential and a **spinor** for a vector potential, and adding convolutions it calls **fibers**, **tissue** and **body** for matter on a line, on a surface and over a volume. That construction, its closed forms and its particle interpretation are developed in *Harmonic Elementary Particles and the Periodic System of Atoms*, which builds them from the same free-field law; the physical content of the free field recorded here is the pair of equations above.
 
 ### The second law: the interaction equation
 
 A field's charge–current is changed by the field of the other charges, in the direction of the power–force biquaternion. The proposed equations are
 
 $$
-\boxed{\;\kappa\,D^-\tilde J_{\Phi,\mathrm{eg}} = i\,\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2,
+\boxed{\;\kappa\,D_{-}\tilde J_{\Phi,\mathrm{eg}} = i\,\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2,
 \qquad
-\kappa\,D^-\tilde J_{\Phi,\mathrm{eg},2} = i\,\tilde J_{\Phi,\mathrm{eg},2}\circ\tilde F\;}
+\kappa\,D_{-}\tilde J_{\Phi,\mathrm{eg},2} = i\,\tilde J_{\Phi,\mathrm{eg},2}\circ\tilde F\;}
 $$
 
-together with the third-law relation below and the Maxwell equation $D^+\tilde F = -i\tilde J_{\Phi,\mathrm{eg}}$ for each field. Here $\kappa$ is a single dimensional coupling constant and $\tilde F$ is the field strength of that field. The system is closed and nonlinear, and its right-hand side is the force density of the *other* field — the model deliberately makes a field act on other charges, never on its own. When one field dominates, $W_2 \gg W$, the pair collapses to a single equation for the weaker field's charge–current with the stronger field's strength as a known input, which is the form in which the programme's applications are stated.
+together with the third-law relation below and the Maxwell equation $D_{+}\tilde F = -i\tilde J_{\Phi,\mathrm{eg}}$ for each field. Here $\kappa$ is a single dimensional coupling constant and $\tilde F$ is the field strength of that field. The system is closed and nonlinear, and its right-hand side is the force density of the *other* field — the model deliberately makes a field act on other charges, never on its own. When one field dominates, $W_2 \gg W$, the pair collapses to a single equation for the weaker field's charge–current with the stronger field's strength as a known input, which is the form in which the programme's applications are stated.
 
 The scalar part of the second-law equation, together with charge conservation, forces the source's conclusion $M = 0$, i.e.
 
@@ -373,7 +373,7 @@ For a Gaussian mass density of unit total mass, the Newtonian potential $\xi_{\m
 Summing the second-law equations over $M$ interacting fields cancels the force terms pairwise, because each pair contributes a force and its reaction. The total charge–current therefore satisfies
 
 $$
-D^-\Big(\sum_{k=1}^{M}\tilde J_{\Phi,\mathrm{eg},k}\Big) \equiv 0,
+D_{-}\Big(\sum_{k=1}^{M}\tilde J_{\Phi,\mathrm{eg},k}\Big) \equiv 0,
 $$
 
 so the **combined field is free**: all forces are internal, exactly as in the mechanics of interacting bodies. The author calls this the law of the single field.
@@ -422,25 +422,25 @@ The two papers' second-law postulates differ by the sign of $\tilde J_{\Phi,\mat
 
 The programme's conservation laws can be written in integral form, and the second law can be integrated over a fixed volume into a law for a body.
 
-The source's Theorem 1.1 states that a solution of the field equation satisfies $\partial/\partial \tau\rho + \mathrm{div}\,\vec J = 0$ and $\partial/\partial \tau W + \mathrm{div}\,\vec P = c^{-1}(\vec j_H\!\cdot\!\vec H - \vec j_E\!\cdot\!\vec E)$. The divergence theorem and Stokes' theorem then give the integral balances over a fixed domain $D^-$ with outward unit normal $\vec w$: the enclosed charge changes only through the flux of $\vec J$ across the boundary, the enclosed energy only through the flux of the Poynting vector plus the work of the currents on their own field, and two further relations express the field through its boundary values and its current,
+The source's Theorem 1.1 states that a solution of the field equation satisfies $\partial/\partial \tau\rho + \mathrm{div}\,\vec J = 0$ and $\partial/\partial \tau W + \mathrm{div}\,\vec P = c^{-1}(\vec j_H\!\cdot\!\vec H - \vec j_E\!\cdot\!\vec E)$. The divergence theorem and Stokes' theorem then give the integral balances over a fixed domain $D_{-}$ with outward unit normal $\vec w$: the enclosed charge changes only through the flux of $\vec J$ across the boundary, the enclosed energy only through the flux of the Poynting vector plus the work of the currents on their own field, and two further relations express the field through its boundary values and its current,
 
 $$
-\int_{D^-}\!\big(\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\tau)-\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,0)\big)\,dV + \int_0^\tau\! d\tau\!\int_{\partial D^-}\!(\vec w,\vec J)\,dS = 0,
+\int_{D_{-}}\!\big(\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\tau)-\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,0)\big)\,dV + \int_0^\tau\! d\tau\!\int_{\partial D_{-}}\!(\vec w,\vec J)\,dS = 0,
 $$
 
 $$
-\int_{D^-}\!\big(A(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\tau)-A(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,0)\big)\,dV + i\int_0^\tau\! d\tau\!\int_{\partial D^-}\![\vec w,A]\,dS + \int_0^\tau\! d\tau\!\int_{D^-}\!\vec J\,dV = 0 .
+\int_{D_{-}}\!\big(A(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\tau)-A(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,0)\big)\,dV + i\int_0^\tau\! d\tau\!\int_{\partial D_{-}}\![\vec w,A]\,dS + \int_0^\tau\! d\tau\!\int_{D_{-}}\!\vec J\,dV = 0 .
 $$
 
 The second is the integrated form of the field equation: the field in a volume is fixed by its earlier value, by its boundary values and by the current that has flowed through the volume.
 
-Integrating the second law over a fixed volume gives the momentum law. Write $m_{D^-}(r'_t)$ and $ϙ_{D^-}(r'_t)$ for the total gravimagnetic (mass) and electric charge in $D^-$. Using the divergence theorem, and taking the two field values on the right at a fixed point of $D^-$ by the mean-value theorem,
+Integrating the second law over a fixed volume gives the momentum law. Write $m_{D_{-}}(r'_t)$ and $ϙ_{D_{-}}(r'_t)$ for the total gravimagnetic (mass) and electric charge in $D_{-}$. Using the divergence theorem, and taking the two field values on the right at a fixed point of $D_{-}$ by the mean-value theorem,
 
 $$
-\kappa\,\partial/\partial \tau\!\int_{D^-}\!\vec j_H\,dV
-+ \kappa\!\int_{\partial D^-}\!\Big(c\,\rho_H\,\vec w + Z\,(\vec w,\vec j_E)\Big)dS(r_x)
-= ϙ_{D^-}\vec E_2 + m_{D^-}\vec H_2
-+ \int_{D^-}\!\big(\vec j_E\times\vec B_2 - \vec j_H\times\vec D_2\big)dV .
+\kappa\,\partial/\partial \tau\!\int_{D_{-}}\!\vec j_H\,dV
++ \kappa\!\int_{\partial D_{-}}\!\Big(c\,\rho_H\,\vec w + Z\,(\vec w,\vec j_E)\Big)dS(r_x)
+= ϙ_{D_{-}}\vec E_2 + m_{D_{-}}\vec H_2
++ \int_{D_{-}}\!\big(\vec j_E\times\vec B_2 - \vec j_H\times\vec D_2\big)dV .
 $$
 
 When the enclosed mass density and the electric current vanish on the boundary the surface term drops, and the relation becomes the programme's **rigid-body analogue of Newton's second law**: the rate of change of the total gravimagnetic momentum of the volume equals the total charge times the acting electric field, plus the total mass times the acting gravimagnetic field, plus the volume integral of the two current–current forces. It is the closest the programme comes to an equation of motion for matter, and it is a balance of the same kind as the others — obtained from the field and the assumed interaction equation rather than from a new dynamical principle.
@@ -452,9 +452,9 @@ The corpus's own conserved currents and their integral forms are in *Stress–En
 The 2009 paper reads its own second law as a momentum balance of a continuum. It introduces a **stress pseudotensor** for each half of the field,
 
 $$
-\sigma^{H}_{i\imath} = \kappa\,(\mathrm{Im}\,\rho)\,\delta_{i\imath} + (\mathrm{Re}\,\vec J)_l\,\epsilon_{i\imath l},
+\sigma_{H,i\imath} = \kappa\,(\mathrm{Im}\,\rho)\,\delta_{i\imath} + (\mathrm{Re}\,\vec J)_l\,\epsilon_{i\imath l},
 \qquad
-\sigma^{E}_{i\imath} = -\,\kappa\,(\mathrm{Re}\,\rho)\,\delta_{i\imath} + (\mathrm{Im}\,\vec J)_l\,\epsilon_{i\imath l},
+\sigma_{E,i\imath} = -\,\kappa\,(\mathrm{Re}\,\rho)\,\delta_{i\imath} + (\mathrm{Im}\,\vec J)_l\,\epsilon_{i\imath l},
 \qquad i,k,l = 1,2,3,
 $$
 
@@ -463,31 +463,31 @@ where $\mathrm{Im}\,\rho = -c\rho_H$ and $\mathrm{Re}\,\vec J = Z\vec j_E$, so e
 and writes the second law in the shape the momentum equation of a continuous medium has,
 
 $$
-\frac{\partial \sigma^{H}_{i\imath}}{\partial x_{\imath}} + F^{H}_i = \partial/\partial \tau \Pi^{H}_i,
+\frac{\partial \sigma_{H,i\imath}}{\partial x_{\imath}} + F_{H}_i = \partial/\partial \tau \Pi^{H}_i,
 \qquad
-\frac{\partial \sigma^{E}_{i\imath}}{\partial x_{\imath}} + F^{E}_i = \partial/\partial \tau \Pi^{E}_i,
+\frac{\partial \sigma_{E,i\imath}}{\partial x_{\imath}} + F_{E}_i = \partial/\partial \tau \Pi^{E}_i,
 $$
 
-with the density of mass forces $F^H$ the four-term half of the power–force biquaternion, a further resistance term when the scalar $a$ is present, and the momentum densities $\Pi^H = -\kappa\,\mathrm{Im}\,\vec J = \kappa\,\vec j_H$, $\Pi^E = \kappa\,\mathrm{Re}\,\vec J = \kappa Z\,\vec j_E$ as the second-law component form normalises them. With these entries each term of the momentum law is homogeneous: $\sigma$ carries the dimension of a squared field, its divergence and $\partial\Pi/\partial\tau$ that of a squared field over a length, and the force term the same. The object is a stress only up to the permittivity — a stress is a squared field multiplied by $\epsilon$ — and no $\epsilon$ appears in it, because its entries are built from the charges and currents rather than from the field strengths, whereas the energy density above does carry $\epsilon$. That asymmetry is the source's and is recorded, not repaired. The 2009 display prints a different coefficient on the right side, one of the discrepancies recorded in this article, and the corpus carries the second law's own normalization. Two structural features are worth recording, and they are the reason the object is called a *pseudotensor*.
+with the density of mass forces $F_{H}$ the four-term half of the power–force biquaternion, a further resistance term when the scalar $a$ is present, and the momentum densities $\Pi^H = -\kappa\,\mathrm{Im}\,\vec J = \kappa\,\vec j_H$, $\Pi^E = \kappa\,\mathrm{Re}\,\vec J = \kappa Z\,\vec j_E$ as the second-law component form normalises them. With these entries each term of the momentum law is homogeneous: $\sigma$ carries the dimension of a squared field, its divergence and $\partial\Pi/\partial\tau$ that of a squared field over a length, and the force term the same. The object is a stress only up to the permittivity — a stress is a squared field multiplied by $\epsilon$ — and no $\epsilon$ appears in it, because its entries are built from the charges and currents rather than from the field strengths, whereas the energy density above does carry $\epsilon$. That asymmetry is the source's and is recorded, not repaired. The 2009 display prints a different coefficient on the right side, one of the discrepancies recorded in this article, and the corpus carries the second law's own normalization. Two structural features are worth recording, and they are the reason the object is called a *pseudotensor*.
 
 The first is that it is **not symmetric**. The isotropic term is symmetric, and the antisymmetric part is entirely the current term,
 
 $$
-\tfrac{1}{2}\left(\sigma^{H}_{i\imath} - \sigma^{H}_{\imath i}\right) = (\mathrm{Re}\,\vec J)_l\,\epsilon_{i\imath l},
+\tfrac{1}{2}\left(\sigma_{H,i\imath} - \sigma_{H,\imath i}\right) = (\mathrm{Re}\,\vec J)_l\,\epsilon_{i\imath l},
 $$
 
 so the asymmetry is dual to a vector: the paper records only that the object is the analogue of the stress tensor of a liquid and that the traditional index symmetry $\sigma_{i\imath} \ne \sigma_{\imath i}$ fails, and the continuum-mechanics interpretation of the antisymmetric part is the corpus's — in a medium, an antisymmetric stress is the **torque (couple) density**, and a pseudotensor of this shape is the stress of a medium with couple stresses rather than of a simple fluid. The corpus's own electromagnetic stress–energy tensor, by contrast, is the *improved* one and is symmetric and traceless, so this object is not that tensor and cannot be obtained from it: it is a medium stress built from the charges and currents rather than from the field strengths, and the antisymmetric piece is what the improvement discards.
 
-The second is that the trace is fixed by the charge, $\mathrm{tr}\,\sigma^H = 3\kappa\,\mathrm{Im}\,\rho = -3\kappa c\,\rho_H$, so the isotropic term reads as a hydrostatic pressure proportional to the mass density — the pressure interpretation of a gravitational potential rather than a stress of the field.
+The second is that the trace is fixed by the charge, $\mathrm{tr}\,\sigma_{H} = 3\kappa\,\mathrm{Im}\,\rho = -3\kappa c\,\rho_H$, so the isotropic term reads as a hydrostatic pressure proportional to the mass density — the pressure interpretation of a gravitational potential rather than a stress of the field.
 
 **The coefficients are not carried.** The rewrite as a divergence is a *form*, and it does not reproduce the component form of the second law that the same paper prints a few sections earlier: recomputed term by term, the divergence form and the component form differ in the sign of the curl term and in the placement of $\kappa$, so no normalization of the two pseudotensors makes the displayed line an identity. What the corpus records is therefore the structure — a two-term medium stress, an antisymmetric piece dual to the electric current, a hydrostatic piece proportional to the mass density, and a momentum balance in continuum form — and not the coefficients, which is also the status of the force split it is built from.
 
 ## The Cauchy Problem and the Interaction as an Integral Equation
 
-The programme's differential algebra gives it a solution theory that is shorter than the field's. Because the wave operator factorises, $\Box_\Phi = D^-D^+ = D^+D^-$, the equation
+The programme's differential algebra gives it a solution theory that is shorter than the field's. Because the wave operator factorises, $\Box_\Phi = D_{-}D_{+} = D_{+}D_{-}$, the equation
 
 $$
-D^{\pm}K = G
+D_{\pm}K = G
 $$
 
 is solved by applying the conjugate bigradient to the source and convolving with the fundamental solution of the wave equation,
@@ -510,10 +510,10 @@ which is the Kirchhoff formula of the scalar wave equation written for the biqua
 The interaction is treated the same way and becomes a **system of integral equations**. Applying the inversion to the second law gives, for the source of one field,
 
 $$
-\kappa\,\tilde J_{\Phi,\mathrm{eg}} = D^{+}\!\left\{H(\tau)\tilde{\mathcal F} * \theta_{\mathrm{rpd}}\right\} + \tilde{\mathcal F}(0,\cdot) *_{x}\theta_{\mathrm{rpd}} + \kappa\,D^{+}\!\left\{\tilde J_{\Phi,\mathrm{eg},0} *_{x}\theta_{\mathrm{rpd}}\right\},
+\kappa\,\tilde J_{\Phi,\mathrm{eg}} = D_{+}\!\left\{H(\tau)\tilde{\mathcal F} * \theta_{\mathrm{rpd}}\right\} + \tilde{\mathcal F}(0,\cdot) *_{x}\theta_{\mathrm{rpd}} + \kappa\,D_{+}\!\left\{\tilde J_{\Phi,\mathrm{eg},0} *_{x}\theta_{\mathrm{rpd}}\right\},
 $$
 
-with the convolution taken over the spatial variables only and $H$ the Heaviside function. The right side contains $\tilde J_{\Phi,\mathrm{eg}}$ itself, through the force $\tilde{\mathcal F} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, so the equation is the integral form of the nonlinear second law and is solved by iteration; when one field dominates, the second field's equation is left out and the remaining one is linear in the weaker source, which is the form the programme's applications take. The corpus adds nothing here — the factorization $\Box_\Phi = D^-D^+$, the simple-layer kernel and the Kirchhoff formula are standard, and the corpus's own Cauchy and layer material is in the article just named — but the transfer is exact, and it shows that the programme's nonlinear law is an integral equation of the second kind rather than a new evolution equation.
+with the convolution taken over the spatial variables only and $H$ the Heaviside function. The right side contains $\tilde J_{\Phi,\mathrm{eg}}$ itself, through the force $\tilde{\mathcal F} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, so the equation is the integral form of the nonlinear second law and is solved by iteration; when one field dominates, the second field's equation is left out and the remaining one is linear in the weaker source, which is the form the programme's applications take. The corpus adds nothing here — the factorization $\Box_\Phi = D_{-}D_{+}$, the simple-layer kernel and the Kirchhoff formula are standard, and the corpus's own Cauchy and layer material is in the article just named — but the transfer is exact, and it shows that the programme's nonlinear law is an integral equation of the second kind rather than a new evolution equation.
 
 ## The Shock Waves of the Charge–Current Field
 
@@ -541,13 +541,13 @@ Hence the **shocks of the charge–current field are generally not transverse** 
 
 ## The General Front Condition of the Biwave Equation
 
-The two front systems above are specializations of one statement, and it is worth recording because it is the general theorem behind both. For an arbitrary bipotential $\tilde{Ξ}$ and source $\tilde G$ of the biwave equation $\tilde\nabla_\Phi^{\pm}\tilde{Ξ} = \tilde G$ — the equation the field strength and the charge–current field both satisfy — the layer calculus of *Distributions on Surfaces, Layers, and Jump Conditions* gives, for a field with a finite gap on a front $S$,
+The two front systems above are specializations of one statement, and it is worth recording because it is the general theorem behind both. For an arbitrary bipotential $\tilde{Ξ}$ and source $\tilde G$ of the biwave equation $\tilde\nabla_\Phi_{\pm}\tilde{Ξ} = \tilde G$ — the equation the field strength and the charge–current field both satisfy — the layer calculus of *Distributions on Surfaces, Layers, and Jump Conditions* gives, for a field with a finite gap on a front $S$,
 
 $$
-\tilde\nabla_\Phi^{\pm}\tilde{Ξ} = \tilde\nabla_\Phi^{\pm}\tilde{Ξ} + (n_{i r'_t} + \vec w)\circ[\tilde{Ξ}]_S\,\delta_S ,
+\tilde\nabla_\Phi_{\pm}\tilde{Ξ} = \tilde\nabla_\Phi_{\pm}\tilde{Ξ} + (n_{i r'_t} + \vec w)\circ[\tilde{Ξ}]_S\,\delta_S ,
 $$
 
-with $n_{i r'_t}$ the normal's time component and $\vec w$ its spatial part, in the corpus's $i r'_t$ normalization that the introduction records as $D^\pm$ up to $i$ and a sign. On a non-characteristic front the normal is invertible and the jump vanishes. On a **characteristic** front, $n_{i r'_t}^2 + \|\vec w\|^2 = 0$, the normal is a zero divisor and $(n_{i r'_t} + \vec w)\circ[\tilde{Ξ}]_S = 0$ has nontrivial solutions. Writing $\vec m = \vec w/\|\vec w\|$ for the unit spatial normal and $[\tilde{Ξ}]_S = [k]_S + [\vec K]_S$ for the scalar and vector parts of the jump, it is the null relation
+with $n_{i r'_t}$ the normal's time component and $\vec w$ its spatial part, in the corpus's $i r'_t$ normalization that the introduction records as $D_{\pm}$ up to $i$ and a sign. On a non-characteristic front the normal is invertible and the jump vanishes. On a **characteristic** front, $n_{i r'_t}^2 + \|\vec w\|^2 = 0$, the normal is a zero divisor and $(n_{i r'_t} + \vec w)\circ[\tilde{Ξ}]_S = 0$ has nontrivial solutions. Writing $\vec m = \vec w/\|\vec w\|$ for the unit spatial normal and $[\tilde{Ξ}]_S = [k]_S + [\vec K]_S$ for the scalar and vector parts of the jump, it is the null relation
 
 $$
 [\tilde{Ξ}]_S = i\,\vec m\circ[\tilde{Ξ}]_S ,
@@ -573,7 +573,7 @@ $$
 
 together with the two transverse relations. The normal (longitudinal) components of the electric and magnetic jumps are therefore exactly the jumps of the two real parts of the scalar field; when $[\alpha]=0$ both vanish and the fronts are transverse, which is the classical Maxwell case. The source reads this as the statement that the scalar field "describes the property of attraction–resistance of the EGM-field to the movement of external charges and currents", and the corpus keeps the name **attraction–resistance field** for it. This is the mirror of the $\tilde J_{\Phi,\mathrm{eg}}$-fronts: those are longitudinal when the charge jump is non-zero, and the field fronts are longitudinal when the scalar-field jump is non-zero.
 
-At the level of smooth solutions the programme constructs the corresponding waves from scalar plane potentials. Take $\theta_{\mathrm{rpd},j} = f(\upsilon_{\mathrm{rpd}})$ with $\upsilon_{\mathrm{rpd}} = (2\pi\vec\nu_\Phi,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega\tau$ and $\|2\pi\vec\nu_\Phi\| = \omega$, and $A = D^-\theta_{\mathrm{rpd},j}$. The amplitude of $f$ is normalised so that the entries carry no half power of the medium; in the source's amplitude the entries below are larger by the square root of the permittivity. The four modes are
+At the level of smooth solutions the programme constructs the corresponding waves from scalar plane potentials. Take $\theta_{\mathrm{rpd},j} = f(\upsilon_{\mathrm{rpd}})$ with $\upsilon_{\mathrm{rpd}} = (2\pi\vec\nu_\Phi,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \omega\tau$ and $\|2\pi\vec\nu_\Phi\| = \omega$, and $A = D_{-}\theta_{\mathrm{rpd},j}$. The amplitude of $f$ is normalised so that the entries carry no half power of the medium; in the source's amplitude the entries below are larger by the square root of the permittivity. The four modes are
 
 | Mode | Potential | $(\vec E,\vec\nu_\Phi)$ | $(\vec H,\vec\nu_\Phi)$ |
 |---|---|---|---|
@@ -582,7 +582,7 @@ At the level of smooth solutions the programme constructs the corresponding wave
 | Tesla's wave | $f \vec e_x$ | $-\omega k_1 \frac{df}{d\upsilon_{\mathrm{rpd}}}$ | $0$ |
 | Torsion wave | $if \vec e_x$ | $0$ | $-Z^{-1}\omega k_1 \frac{df}{d\upsilon_{\mathrm{rpd}}}$ |
 
-the first two being pure longitudinal electric and magnetic waves, and the last two the modes the source names after Etkin. Applying $D^-$ to the potential gives the field directly; the construction was checked, and the longitudinal properties of all four modes follow from it with residuals at machine precision, as do the exact components of the Tesla mode. The source attributes the physical longitudinal electromagnetic waves to Hvorostenko and to Etkin and offers the modes as their EGM explanation; the corpus records the construction and the attribution. One printed result does not reproduce: the torsion-mode components in the source disagree with the source's own construction in one sign and one omitted term, while the other three modes reproduce exactly, so a reader returning to the PDF should confirm that one line. The exact derived form is $A = \frac{df}{d\upsilon_{\mathrm{rpd}}}(-k_1 - i\omega \vec e_x + k_3 \vec e_y - k_2 \vec e_z)$.
+the first two being pure longitudinal electric and magnetic waves, and the last two the modes the source names after Etkin. Applying $D_{-}$ to the potential gives the field directly; the construction was checked, and the longitudinal properties of all four modes follow from it with residuals at machine precision, as do the exact components of the Tesla mode. The source attributes the physical longitudinal electromagnetic waves to Hvorostenko and to Etkin and offers the modes as their EGM explanation; the corpus records the construction and the attribution. One printed result does not reproduce: the torsion-mode components in the source disagree with the source's own construction in one sign and one omitted term, while the other three modes reproduce exactly, so a reader returning to the PDF should confirm that one line. The exact derived form is $A = \frac{df}{d\upsilon_{\mathrm{rpd}}}(-k_1 - i\omega \vec e_x + k_3 \vec e_y - k_2 \vec e_z)$.
 
 ## The Programme's Empirical Claims
 
@@ -601,7 +601,7 @@ The programme's later formulation goes further and reads the **monochromatic** s
 
 ## Summary
 
-The programme recorded here reads the field strength of the biquaternionic Maxwell equation as an electro-gravimagnetic field, under a hypothesis of its author: that magnetic charge density and gravitational mass density are the same thing. The interpretation gives the potential part of $\vec H$ to gravity and its solenoidal part to magnetism, and it is a hypothesis, not a consequence of the algebra. On that hypothesis the programme constructs a law structure: mutual complex gradients $D^\pm = \partial/\partial \tau \pm i\nabla$, which are the corpus gradient in the $i r'_t$ convention up to $i$ and a sign; field analogues of Newton's three laws, with a free field whose charges disperse, an interaction equation whose right side is the force from the other field, and a third law whose scalar part equates two power densities and is compared to Betti's reciprocity identity; a thermodynamic analogue for the current field with density $\mathcal{Q} = \tfrac{1}{2}\|\vec J\|^2$ and flux $\vec P_J = \tfrac{1}{2}i\,\vec J\times\vec J^*$, which in the free field becomes the decay $\partial/\partial \tau \mathcal{Q} = -\mathcal U$ with the source's asserted $\mathcal U \geq 0$; and a law of the single field, in which the sum of interacting fields is free and their interaction energy–momentum is the pairwise sum $\tilde\Pi_{\mathrm{id},k l} = \tfrac{1}{2}(\tilde F_{\imath}\circ\tilde F_l^* + \tilde F_l\circ\tilde F_{\imath}^*)$ (star = the source's conjugation $F^* = \bar f - \bar F$, the corpus's ${}^{*}$; the energy display's coefficient conjugate is a second use of the same symbol, and the two conventions must not be mixed). The 2009 revision moves that construction to the sources, $\tilde{\Sigma}_{\Psi,k l} = \tfrac{1}{2}(\tilde J_{\Phi,\mathrm{eg},k}\circ\tilde J_{\Phi,\mathrm{eg},l}^* + \tilde J_{\Phi,\mathrm{eg},l}\circ\tilde J_{\Phi,\mathrm{eg},k}^*)$, where for a purely electric charge and current the pair term collapses to the central scalar $\rho_{\imath}\rho_l - (\vec J_{\imath},\vec J_l)$, the Minkowski pairing of the two four-currents. The charge–current field also has shock waves, generally non-transverse, with the longitudinal current jump equal to the charge jump; and its solution theory is short — the first-order operator $D^\pm$ is inverted by $D^\mp$ followed by convolution with the simple layer on the light cone, and the interaction becomes a system of integral equations. The 2009 paper's continuum reading of the second law, with its non-symmetric stress pseudotensor whose antisymmetric part is dual to the electric current, is recorded with its structure but not with its coefficients, which do not close.
+The programme recorded here reads the field strength of the biquaternionic Maxwell equation as an electro-gravimagnetic field, under a hypothesis of its author: that magnetic charge density and gravitational mass density are the same thing. The interpretation gives the potential part of $\vec H$ to gravity and its solenoidal part to magnetism, and it is a hypothesis, not a consequence of the algebra. On that hypothesis the programme constructs a law structure: mutual complex gradients $D_{\pm} = \partial/\partial \tau \pm i\nabla$, which are the corpus gradient in the $i r'_t$ convention up to $i$ and a sign; field analogues of Newton's three laws, with a free field whose charges disperse, an interaction equation whose right side is the force from the other field, and a third law whose scalar part equates two power densities and is compared to Betti's reciprocity identity; a thermodynamic analogue for the current field with density $\mathcal{Q} = \tfrac{1}{2}\|\vec J\|^2$ and flux $\vec P_J = \tfrac{1}{2}i\,\vec J\times\vec J^*$, which in the free field becomes the decay $\partial/\partial \tau \mathcal{Q} = -\mathcal U$ with the source's asserted $\mathcal U \geq 0$; and a law of the single field, in which the sum of interacting fields is free and their interaction energy–momentum is the pairwise sum $\tilde\Pi_{\mathrm{id},k l} = \tfrac{1}{2}(\tilde F_{\imath}\circ\tilde F_l^* + \tilde F_l\circ\tilde F_{\imath}^*)$ (star = the source's conjugation $F^* = \bar f - \bar F$, the corpus's ${}^{*}$; the energy display's coefficient conjugate is a second use of the same symbol, and the two conventions must not be mixed). The 2009 revision moves that construction to the sources, $\tilde{\Sigma}_{\Psi,k l} = \tfrac{1}{2}(\tilde J_{\Phi,\mathrm{eg},k}\circ\tilde J_{\Phi,\mathrm{eg},l}^* + \tilde J_{\Phi,\mathrm{eg},l}\circ\tilde J_{\Phi,\mathrm{eg},k}^*)$, where for a purely electric charge and current the pair term collapses to the central scalar $\rho_{\imath}\rho_l - (\vec J_{\imath},\vec J_l)$, the Minkowski pairing of the two four-currents. The charge–current field also has shock waves, generally non-transverse, with the longitudinal current jump equal to the charge jump; and its solution theory is short — the first-order operator $D_{\pm}$ is inverted by $D^\mp$ followed by convolution with the simple layer on the light cone, and the interaction becomes a system of integral equations. The 2009 paper's continuum reading of the second law, with its non-symmetric stress pseudotensor whose antisymmetric part is dual to the electric current, is recorded with its structure but not with its coefficients, which do not close.
 
 The 2017 paper completes the programme's relativistic treatment on the equation side. It proves the charges–currents interaction system invariant under the Poincaré–Lorentz group and derives the four-vector transformation of the charge–current and of the power–force biquaternion, from which the electric and gravimagnetic density and current formulae follow. The invariance is of the *equations* and is compatible with the non-invariance of the *closedness condition* recorded in the revision, since the two are statements about different objects; whether the invariance theorem is meant for the modified, open system the paper does not say, and the corpus leaves the question open. The same paper imposes the Lorentz condition on the potential rather than treating it as a choice of representative, a difference of logical role from the corpus's own Maxwell article that is recorded above and not resolved.
 
@@ -616,10 +616,10 @@ The corpus's relation to the programme is the same as to every external completi
 | $\vec J = Z\,\vec j_E - i\,\vec j_H$ | Combined complex current |
 | $\rho = \rho_E/\epsilon - i\,c\,\rho_H$ | Combined complex charge density |
 | $\tilde J_{\Phi,\mathrm{eg}} = i\rho + \vec J$ | Charge–current biquaternion |
-| $D^\pm = \partial/\partial \tau \pm i\nabla$ | Mutual complex gradients |
-| $\Box_\Phi = D^-D^+ = D^+D^-$ | Wave operator of the programme |
-| $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \sum_{\imath} \vec e_{\imath}\partial/\partial R_{\imath}$ | Corpus gradient ($D^+ = i\tilde\nabla_\Phi$, $D^- = i(\tilde\nabla_\Phi)^{\natural}$) |
-| $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= -D^-D^+$ | Corpus d'Alembertian (sign-convention difference) |
+| $D_{\pm} = \partial/\partial \tau \pm i\nabla$ | Mutual complex gradients |
+| $\Box_\Phi = D_{-}D_{+} = D_{+}D_{-}$ | Wave operator of the programme |
+| $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \sum_{\imath} \vec e_{\imath}\partial/\partial R_{\imath}$ | Corpus gradient ($D_{+} = i\tilde\nabla_\Phi$, $D_{-} = i(\tilde\nabla_\Phi)^{\natural}$) |
+| $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= -D_{-}D_{+}$ | Corpus d'Alembertian (sign-convention difference) |
 | $\tilde{\mathcal F}$ | Power–force biquaternion of the programme |
 | $W = \tfrac{1}{2}\|\tilde F\|^2$ | Energy density |
 | $\vec P = \tfrac{1}{2}i\,\tilde F\times\tilde F^* = c^{-1}\vec E\times\vec H$ | Poynting vector |
@@ -629,7 +629,7 @@ The corpus's relation to the programme is the same as to every external completi
 | $\mathcal U$ | Free-field decay rate of $\mathcal{Q}$ (the source's $U$; $\partial/\partial \tau \mathcal{Q} = -\mathcal U$, $\mathcal U \geq 0$ asserted) |
 | $\tilde\Pi_{\mathrm{id},k l}$ | Interaction energy–momentum of a pair of fields (from the field strengths) |
 | $\tilde{\Sigma}_{\Psi,k l}$ | 2009 form of the same, from the charge–current biquaternions |
-| $\sigma^{H}_{i\imath},\ \sigma^{E}_{i\imath}$ | Stress pseudotensors of the gravimagnetic and electric halves |
+| $\sigma_{H,i\imath},\ \sigma_{E,i\imath}$ | Stress pseudotensors of the gravimagnetic and electric halves |
 | $\theta_{\mathrm{rpd}} = (4\pi\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)^{-1}\delta(\tau-\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|)$ | Simple layer on the light cone, fundamental solution of $\Box_\Phi$ |
 | $M, \vec F$ | Power density and force density (scalar and vector parts of $\tilde{\mathcal F}$) |
 | $U = \cosh\theta + i\sinh\theta\,\vec u$ | Boost biquaternion of the revision, $\theta$ the half-rapidity |
@@ -641,7 +641,7 @@ The corpus's relation to the programme is the same as to every external completi
 | $a(\tau,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ | Scalar resistance field of the 2009 revision (open system) |
 | $\alpha = \alpha_1 + i\alpha_2 = i\,a_1/\epsilon + a_2/\mu$ | Attraction–resistance scalar field of the EGM strength (source's real weights $a_1, a_2$) |
 | $G$ | Newton's gravitational constant (the source writes $\gamma$; $\mu = 1/(4\pi G)$ in the static limit) |
-| $m_{D^-},\ ϙ_{D^-}$ | Enclosed gravimagnetic mass and electric charge of a fixed volume |
+| $m_{D_{-}},\ ϙ_{D_{-}}$ | Enclosed gravimagnetic mass and electric charge of a fixed volume |
 
 ## Further Reading
 

@@ -52,7 +52,7 @@ $$
 
 $P=1$ for a fully polarized beam and $P=0$ for an unpolarized one. For a fully polarized beam the normalised Stokes vector $\vec u=\vec S/S_0$ is a unit vector, and the map $\vec J\mapsto\vec u$ sends rays to points of the unit sphere: the **Poincaré sphere**. Right and left circular polarizations are the poles, linear polarizations form the equator, and the antipode of a polarization is the orthogonal one.
 
-The quantity $\langle A|B\rangle=\vec J_A^\dagger\vec J_B$ is the overlap of two Jones vectors; its modulus is $\sqrt{S_0^AS_0^B}$ times the absolute value of the cosine of half the angle between the Poincaré points of the two beams, and it sets the visibility of the interference between them.
+The quantity $\langle A|B\rangle=\vec J_A^\dagger\vec J_B$ is the overlap of two Jones vectors; its modulus is $\sqrt{S_{0,A}S_{0,B}}$ times the absolute value of the cosine of half the angle between the Poincaré points of the two beams, and it sets the visibility of the interference between them.
 
 ## The Coherence Biquaternion and the Poincaré Sphere
 

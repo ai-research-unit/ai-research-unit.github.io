@@ -85,7 +85,7 @@ The set of phases is produced by the infinite-volume limit, and the limit is onl
 | $10^{-3}$ | $0.7120275770$ |
 | $10^{-6}$ | $0.7104134091$ |
 
-so the one-sided limits as $h\to0^{\pm}$ are $\pm0.7104118$, and the state at exactly zero field is the symmetric mixture with magnetization zero. Taking the volume to infinity first and then removing the field gives one of the two pure phases; removing the field first and then taking the volume gives the mixture. The two orders give different states of one model, and the difference is exactly the non-commutation.
+so the one-sided limits as $h\to0_{\pm}$ are $\pm0.7104118$, and the state at exactly zero field is the symmetric mixture with magnetization zero. Taking the volume to infinity first and then removing the field gives one of the two pure phases; removing the field first and then taking the volume gives the mixture. The two orders give different states of one model, and the difference is exactly the non-commutation.
 
 **What the mixture is.** The symmetric state is $\tfrac12(\omega_+ +\omega_-)$, an average of two extremal states. It is a perfectly good state, and its GNS representation is the direct sum of the two pure ones. That is the operational content of "the limit is only subsequential": the subsequence chooses which pure phase, and the mixture is what one gets without choosing.
 

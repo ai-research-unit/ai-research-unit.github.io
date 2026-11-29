@@ -26,11 +26,11 @@ An action is a sum of terms of dimension four, each multiplied by a coupling wit
 | $R$ | 2 | gravitational kinetic | the trace of the squared Dirac operator |
 | $R^{2}$ | 4 | curvature squared | two curvatures multiplied |
 | $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}$ | 4 | Ricci squared | two curvatures multiplied |
-| $R_{\imath\jmath k l}R^{\imath\jmath k l}$ | 4 | Riemann squared | two curvatures multiplied |
+| $R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}$ | 4 | Riemann squared | two curvatures multiplied |
 
 Thirteen entries, and the table is complete for this field content: the symmetries of the curvature tensor, the antisymmetry of the field strength, and the requirement that the term be a scalar exhaust the possibilities at each derivative order. Nothing in the algebra's multiplication table appears as a restriction, and nothing in it appears as a permission either — the list is the same list any framework would write.
 
-**The one entry that is not what it seems.** $R_{\imath\jmath k l}R^{\imath\jmath k l}$ looks independent of the other two curvature squares, and in five or more dimensions it is. In four it is not, and the reason is the next section.
+**The one entry that is not what it seems.** $R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}$ looks independent of the other two curvature squares, and in five or more dimensions it is. In four it is not, and the reason is the next section.
 
 ## The Identity That Trims the List
 
@@ -43,13 +43,13 @@ $$
 with $C$ the trace-free part. Squaring gives the algebraic identity
 
 $$
-C^{2}=R_{\imath\jmath k l}R^{\imath\jmath k l}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac{1}{3}R^{2},
+C^{2}=R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac{1}{3}R^{2},
 $$
 
 and hence the Gauss–Bonnet combination
 
 $$
-\mathrm{GB}=R_{\imath\jmath k l}R^{\imath\jmath k l}-4\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+R^{2}=C^{2}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac{2}{3}R^{2}.
+\mathrm{GB}=R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}-4\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+R^{2}=C^{2}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac{2}{3}R^{2}.
 $$
 
 **Both identities were verified exactly, not to a tolerance.** The metric chosen is the one family that carries all four invariants at once, Schwarzschild–de Sitter,
@@ -61,7 +61,7 @@ $$
 and the computation was done symbolically in $M$, $L$, $r$ and $\theta$, so the result holds for every value of the parameters and not at a point. The four invariants come out in closed form:
 
 $$
-R^{2}=\frac{144}{L^{4}},\qquad \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=\frac{36}{L^{4}},\qquad R_{\imath\jmath k l}R^{\imath\jmath k l}=\frac{48M^{2}}{r^{6}}+\frac{24}{L^{4}},\qquad C^{2}=\frac{48M^{2}}{r^{6}},
+R^{2}=\frac{144}{L^{4}},\qquad \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=\frac{36}{L^{4}},\qquad R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}=\frac{48M^{2}}{r^{6}}+\frac{24}{L^{4}},\qquad C^{2}=\frac{48M^{2}}{r^{6}},
 $$
 
 and substituting them makes both identities vanish identically: the first because $\frac{48M^{2}}{r^{6}}+\frac{24}{L^{4}}-\frac{72}{L^{4}}+\frac{48}{L^{4}}=\frac{48M^{2}}{r^{6}}$, the second because $-\frac{144}{L^{4}}+\frac{144}{L^{4}}=0$.
@@ -74,7 +74,7 @@ $$
 \{R^{2},\;\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\},
 $$
 
-with $R_{\imath\jmath k l}R^{\imath\jmath k l}$ fixed by the total derivative and the Euler density. In five dimensions the count changes and the third entry returns; in four, two is the number.
+with $R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}$ fixed by the total derivative and the Euler density. In five dimensions the count changes and the third entry returns; in four, two is the number.
 
 **Why the trim matters for the corpus.** A framework that can write two curvature squares and one topological density has written the whole four-derivative gravitational sector, with no gap. The gap is in the coefficients, and the coefficients are the next section.
 
@@ -122,7 +122,7 @@ The curvature squares are suppressed relative to $R$ by two powers of the ratio 
 
 The frame is dimensionless, so the operator menu at dimension four is finite and enumerable: thirteen entries for the corpus's field content, from the cosmological constant to the three curvature squares.
 
-The three curvature squares are not independent in four dimensions. The decomposition of the curvature into trace-free and trace parts gives $C^{2}=R_{\imath\jmath k l}R^{\imath\jmath k l}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac13R^{2}$ and $\mathrm{GB}=C^{2}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac23R^{2}$, both verified exactly on Schwarzschild–de Sitter, where the four invariants are $R^{2}=144/L^{4}$, $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=36/L^{4}$, $R_{\imath\jmath k l}R^{\imath\jmath k l}=48M^{2}/r^{6}+24/L^{4}$ and $C^{2}=48M^{2}/r^{6}$, so that both identities cancel term by term. Since the Gauss–Bonnet density is a total derivative in four dimensions, two combinations carry dynamics and the four-derivative gravitational menu is $\{R^{2},\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\}$.
+The three curvature squares are not independent in four dimensions. The decomposition of the curvature into trace-free and trace parts gives $C^{2}=R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac13R^{2}$ and $\mathrm{GB}=C^{2}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac23R^{2}$, both verified exactly on Schwarzschild–de Sitter, where the four invariants are $R^{2}=144/L^{4}$, $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=36/L^{4}$, $R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}=48M^{2}/r^{6}+24/L^{4}$ and $C^{2}=48M^{2}/r^{6}$, so that both identities cancel term by term. Since the Gauss–Bonnet density is a total derivative in four dimensions, two combinations carry dynamics and the four-derivative gravitational menu is $\{R^{2},\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\}$.
 
 Nothing in the menu is unwritable in the algebra's operations, and nothing in the algebra selects it. That is the correct reading: the algebra is not asked to count derivatives, because no algebra is, and the list it must write is finite. What the list costs is three coefficients — $\Lambda$, $\alpha$, $\beta$ — of which the corpus calibrates none and constrains one through the Newtonian limit.
 

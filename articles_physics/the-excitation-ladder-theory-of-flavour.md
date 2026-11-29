@@ -215,7 +215,7 @@ One statement would end the theory as written, and one would confirm it.
 
 A fourth family would end it, and that one is already excluded. The ladder is therefore a ladder of a medium and not of chiral families: it carries three rungs, and the exclusion of a fourth is a measured fact rather than a prediction of the theory.
 
-A deviation from QED in $e^+e^-\to\mu^+\mu^-$ would confirm a medium, since a structure of size $1/\Lambda$ gives
+A deviation from QED in $e^+e^-\to\mu^+\mu_{-}$ would confirm a medium, since a structure of size $1/\Lambda$ gives
 
 $$
 \sigma=\sigma_{\mathrm{QED}}\left(1+O\!\left(\frac{s}{\Lambda^{2}}\right)\right),

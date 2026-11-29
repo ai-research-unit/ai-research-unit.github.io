@@ -142,13 +142,13 @@ Three properties of this image are used constantly, and each is exact:
 The inner $2\times2$ blocks of the image carry the slice structure. For a real-quaternion array, whose coefficients are complex matrices with real entries only, the image takes the **time-reversal symmetric** block form
 
 $$
-\boxed{\;M^+ = \begin{pmatrix} A & B \ -B^{*} & A^{*} \end{pmatrix}, \qquad A = Q_t - iQ_z,\quad B = -iQ_x - Q_y\;},
+\boxed{\;M_{+} = \begin{pmatrix} A & B \ -B^{*} & A^{*} \end{pmatrix}, \qquad A = Q_t - iQ_z,\quad B = -iQ_x - Q_y\;},
 $$
 
 and for an antiquaternion array, whose coefficients are purely imaginary, the **time-reversal antisymmetric** form
 
 $$
-\boxed{\;M^- = \begin{pmatrix} G & H \ H^{*} & -G^{*} \end{pmatrix}, \qquad G = Q_t - iQ_z,\quad H = -iQ_x - Q_y\;}.
+\boxed{\;M_{-} = \begin{pmatrix} G & H \ H^{*} & -G^{*} \end{pmatrix}, \qquad G = Q_t - iQ_z,\quad H = -iQ_x - Q_y\;}.
 $$
 
 In the source's language the two forms are the objects of the two halves $\mathbb{H}_R$ and $i\mathbb{H}_R$ of the algebra, which are the corpus's $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$; the correspondence is with the two halves of the complex-conjugation split, and it is not the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ split, a point returned to below.
@@ -256,8 +256,8 @@ The split the arithmetic respects is $\mathbb{B} = \mathbb{B}_{H}\oplus \mathbb{
 | $8$ | the count on either half, $\mathbb{B}_{H}$ or $\mathbb{B}_{iH}$ |
 | $\tilde{Q}\in\mathbb{B}^{n\times m}$ | A matrix-valued biquaternion; four coefficient matrices of size $n\times m$ |
 | $M=I_n\otimes\mathsf{M}_2(Q_t)+\sum_{\imath\in\{x,y,z\}}\mathsf{M}_2(\vec e_{\imath})\otimes Q_{\imath}$ | The complex image, size $2n\times2m$ |
-| $M^+=\begin{pmatrix}A&B\\-B^{*}&A^{*}\end{pmatrix}$ | Image block of a real-quaternion array |
-| $M^-=\begin{pmatrix}G&H\\H^{*}&-G^{*}\end{pmatrix}$ | Image block of an antiquaternion array |
+| $M_{+}=\begin{pmatrix}A&B\\-B^{*}&A^{*}\end{pmatrix}$ | Image block of a real-quaternion array |
+| $M_{-}=\begin{pmatrix}G&H\\H^{*}&-G^{*}\end{pmatrix}$ | Image block of an antiquaternion array |
 | $U_\alpha=\frac{1}{\sqrt2}\begin{pmatrix}I&I\alpha I&-\alpha I\end{pmatrix}$ | Hadamard-type $*$-unitary, $|\alpha|=1$, $M$ block anti-diagonal |
 | $\alpha^{*}B=\alpha A$ | The condition for $U_\alpha^{\dagger}MU_\alpha$ to be block diagonal |
 | $G=VU^{\dagger}$ | The completing matrix from the SVD $A=U\Sigma V^{\dagger}$ |

@@ -319,9 +319,9 @@ a constant: at that frequency the operator loses its derivative altogether and t
 $$
 \left(1-\beta^2\epsilon\mu\,\omega^2\right)4\pi^{2}\nu_{\Phi}^2-2\tau\beta\epsilon\mu\,\omega^{2}\,4\pi\nu_{\Phi}-\epsilon\mu\,\omega^2=0 ,
 \qquad\text{i.e.}\qquad
-\boxed{\;n_\tau(\omega)=\frac{c\,2\pi\nu_{\Phi}^{\tau}}{\omega}=\frac{1}{1-\tau\beta\omega/c}\;}
+\boxed{\;n_\tau(\omega)=\frac{c\,2\pi\nu_{\Phi,\tau}}{\omega}=\frac{1}{1-\tau\beta\omega/c}\;}
 $$
-on the propagating branch, with $\nu_{\Phi}^{\tau}=\nu_{\Phi}/(1-\tau \nu_{\Phi}\beta)$; in this labelling $\tau=-1$ is the branch written $\nu_{\Phi}^+$ in *Maxwell’s Equations in Chiral Media*. Both were checked to $2.2\times10^{-16}$ against the wave equation evaluated on the corresponding circular polarisation, and at $\beta=0$ the two branches collapse to the single $2\pi\nu_{\Phi}=\sqrt{\epsilon\mu}\,\omega$ of the non-chiral medium. The two refractive indices are the optical activity, and they come with no free constant beyond the one $\beta$ that entered the constitutive relations.
+on the propagating branch, with $\nu_{\Phi,\tau}=\nu_{\Phi}/(1-\tau \nu_{\Phi}\beta)$; in this labelling $\tau=-1$ is the branch written $\nu_{\Phi}^+$ in *Maxwell’s Equations in Chiral Media*. Both were checked to $2.2\times10^{-16}$ against the wave equation evaluated on the corresponding circular polarisation, and at $\beta=0$ the two branches collapse to the single $2\pi\nu_{\Phi}=\sqrt{\epsilon\mu}\,\omega$ of the non-chiral medium. The two refractive indices are the optical activity, and they come with no free constant beyond the one $\beta$ that entered the constitutive relations.
 
 **The fundamental solution and the causality principle.** The source constructs the fundamental solution of $\mathcal{M}$ using quaternionic analysis. Writing
 $$
@@ -1039,7 +1039,7 @@ The equation that the reduction produces has a solution theory of its own, and i
 | $W=\tfrac{1}{2}(\epsilon\vec E^2+\mu\vec H^2)$ | Electromagnetic energy density |
 | $\vec S=\vec E\times\vec H$ | Poynting vector |
 | $\vec\nu_\Phi,\nu_{\Phi},\omega$ | Wavevector, its modulus and the angular frequency; $2\pi\nu_{\Phi}=\omega/c(\omega)$ is the wave number in the medium |
-| $\nu_{\Phi}^{\tau}=\nu_{\Phi}/(1-\tau \nu_{\Phi}\beta)$, $\tau=\pm1$ | The two chiral wave numbers, one per circular polarisation |
+| $\nu_{\Phi,\tau}=\nu_{\Phi}/(1-\tau \nu_{\Phi}\beta)$, $\tau=\pm1$ | The two chiral wave numbers, one per circular polarisation |
 | $\vec u_{\imath}=2\pi\vec\nu_\Phi/\lvert2\pi\vec\nu_\Phi\rvert$ | Unit wavevector |
 | $\beta$ | Chirality measure of a Drude–Born–Fedorov medium (a length) |
 | $D=\vec e_x\,\partial/\partial R_x+\vec e_y\,\partial/\partial R_y+\vec e_z\,\partial/\partial R_z$ | Moisil–Teodoresco operator, $D^2=-\Delta_\Phi$, the spatial part of $\tilde\nabla_\Phi$; used in every section from the chiral one onward |

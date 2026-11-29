@@ -308,7 +308,7 @@ $$
 **The result.** Boyle and Farnsworth ask which finite algebra carries the Standard-Model group as its inner automorphisms, in an $8\times8$ Hermitian block-diagonal representation commuting with the chirality. **The answer is unique**, and it is a sum of three simple Jordan algebras:
 
 $$
-\mathcal A_F=J_2^{L}(\mathbb C)\oplus J_2^{R}(\mathbb C)\oplus J_4(\mathbb C),
+\mathcal A_F=J_{2,L}(\mathbb C)\oplus J_{2,R}(\mathbb C)\oplus J_4(\mathbb C),
 $$
 
 of real dimension $4+4+16=24$, in blocks of size $2,2,4$. **Its automorphism group has Lie algebra $\mathfrak{su}(2)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(4)$, of dimension $3+3+15=21$** — three factors in all, and still not one group.

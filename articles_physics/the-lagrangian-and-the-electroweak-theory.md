@@ -42,7 +42,7 @@ $$
 (D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}\supset\frac{v^{2}}{8}\Bigl[g^{2}\bigl((W_{1,\imath})^{2}+(W_{2,\imath})^{2}\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^{2}\Bigr]+\frac{g^{2}v}{2}h\,W_{+}W_{-}+\cdots ,
 $$
 
-which is a mass term for the combinations $W^{\pm}=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$. The masses are $m_W=gv/2$, $m_Z=\sqrt{g^{2}+g_{\mathrm Y}^{2}}\,v/2$ and $m_A=0$.
+which is a mass term for the combinations $W_{\pm}=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$. The masses are $m_W=gv/2$, $m_Z=\sqrt{g^{2}+g_{\mathrm Y}^{2}}\,v/2$ and $m_A=0$.
 
 **What the display is not.** It is not a fixing term and not a quantisation. It is the same action, evaluated at a chosen vacuum, with the scalar's fluctuations kept. The chart is called unitary because it keeps only the physical scalar; the quantised theory's $R_\xi$ charts are a different construction and are not in this article.
 
@@ -53,7 +53,7 @@ Three variations and the constraint each produces. Varying $W_{a,\imath}$ and $B
 $$
 D_{\imath} W_{a,\imath\jmath}=J_{a,\jmath},
 \qquad
-\partial_{\imath} B_{\imath\jmath}=J^{Y}_{\jmath},
+\partial_{\imath} B_{\imath\jmath}=J_{Y,\jmath},
 $$
 
 with the covariant divergence on the left because the field strength is non-Abelian. Varying $\omicron_{\mathrm{hgs}}^{\dagger}$ gives the covariant Klein–Gordon equation with the potential's derivative,
@@ -72,7 +72,7 @@ The boundary term. Each variation is first or second order as its parent is; the
 
 ## The Constraints the Action Imposes
 
-Four Gauss laws, one per generator, and one orbit. The unbroken action's constraints are the four $\mu=0$ connection equations, $D_j W_{a,j0}=\rho_{a}$ and $\partial_j B^{j0}=\rho^{Y}$, conditions on the initial data for each generator. The orbit is the four-function local group, acting on the connections and the doublet together.
+Four Gauss laws, one per generator, and one orbit. The unbroken action's constraints are the four $\mu=0$ connection equations, $\sum_{j}\varepsilon_{j}D_{j}W_{a,j0}=\rho_{a}$ and $\sum_{j}\varepsilon_{j}\partial_{j}B_{j0}=\rho_{Y}$, conditions on the initial data for each generator. The orbit is the four-function local group, acting on the connections and the doublet together.
 
 The count, before and after. Before breaking: four connections, two polarisations each if massless — eight; one complex doublet, four real scalars; total twelve. After breaking: three massive vectors, three polarisations each — nine; one massless vector, two — two; one physical scalar — one; total twelve. The count is preserved, and the three that moved are the three would-be Goldstone modes, which became the longitudinal polarisations.
 
@@ -137,7 +137,7 @@ $$
 | $D_{\imath}\omicron_{\mathrm{hgs}}$ | Covariant derivative with both connections |
 | $V(\omicron_{\mathrm{hgs}})$ | $-\mu^{2}\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\digamma_{\mathrm{qtc}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^{2}$ |
 | $v=\sqrt{\mu^{2}/\digamma_{\mathrm{qtc}}}$ | Vacuum expectation value |
-| $W^{\pm},\ Z,\ A$ | Mass eigenstates of the neutral and charged sectors |
+| $W_{\pm},\ Z,\ A$ | Mass eigenstates of the neutral and charged sectors |
 | $m_W=gv/2,\ m_Z=\sqrt{g^{2}+g_{\mathrm Y}^{2}}v/2$ | Vector masses |
 | $Q=T_3+Y$ | Electric charge |
 | $h$ | Physical scalar fluctuation |

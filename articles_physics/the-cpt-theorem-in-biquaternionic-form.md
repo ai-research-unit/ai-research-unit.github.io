@@ -49,11 +49,11 @@ The division between what is established and what is only transcribed is kept ex
 
 - **Established, and recomputed below.** The field's conjugation is the algebra's conjugation of the coefficients, $J=\bar{\cdot}$, an anti-linear involution and an automorphism, $\overline{ab}=\bar a\,\bar b$, applied to the field value at each point. The three operations on the pair are
     $$
-    C[\tilde{Ξ}]=\bigl(-\tilde{Ξ}_{R}^J,\ \tilde{Ξ}_{L}^J\bigr),\qquad
+    C[\tilde{Ξ}]=\bigl(-\tilde{Ξ}_{R,J},\ \tilde{Ξ}_{L,J}\bigr),\qquad
     P[\tilde{Ξ}](r'_t,\vec r)=\bigl(\tilde{Ξ}_{R}(r'_t,-\vec r),\ \tilde{Ξ}_{L}(r'_t,-\vec r)\bigr),
     $$
     $$
-    T[\tilde{Ξ}](r'_t,\vec r)=\bigl(\tilde{Ξ}_{L}^J(-r'_t,\vec r),\ \tilde{Ξ}_{R}^J(-r'_t,\vec r)\bigr),
+    T[\tilde{Ξ}](r'_t,\vec r)=\bigl(\tilde{Ξ}_{L,J}(-r'_t,\vec r),\ \tilde{Ξ}_{R,J}(-r'_t,\vec r)\bigr),
     $$
     with $\vec r=r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$. $C$ and $P$ **exchange the two entries**; $T$ **keeps them**. The entries here are the two components of the pair, and "exchange" refers to their order in the composition; on the underlying chirality blocks $C$ does not exchange anything, it multiplies by the internal factor, so the block of a field survives it. That is the fact used in *Particle Classification*, where the antiparticle of a left-handed cell is left-handed, and the two statements are consistent because an exchange of entries and a sign on the blocks are different actions. $C$ carries the internal factor $\Gamma$ and $T$ carries none, so the factor belongs to the operation that conjugates and exchanges at once and not to the time reversal. Each operation maps every solution of the pair to a solution, verified on the differential equation itself at three on-shell momenta and on sixteen coefficient choices per momentum, at residual $7.6\times10^{-15}$ or smaller. $C$ and $T$ are anti-linear, $C[i\tilde{Ξ}]=-i\,C[\tilde{Ξ}]$ and $T[i\tilde{Ξ}]=-i\,T[\tilde{Ξ}]$, and $P$ is linear; the operator induced on the mode algebra by $T$ is anti-unitary and the one induced by $C$ is unitary, which is transcribed. The composition
     $$
@@ -121,7 +121,7 @@ Under the pointwise reading the arithmetic is short. On $e^{-i\theta_{\mathrm{pw
 
 Define
 $$
-C[\tilde{Ξ}]=\bigl(-\tilde{Ξ}_{R}^J,\ \tilde{Ξ}_{L}^J\bigr),
+C[\tilde{Ξ}]=\bigl(-\tilde{Ξ}_{R,J},\ \tilde{Ξ}_{L,J}\bigr),
 $$
 
 with $J=\bar{\cdot}$ the conjugation of the coefficients, applied pointwise. The equation is conjugated and the two entries are exchanged, and one sign rides on the entry that came from $\tilde{Ξ}_{R}$. The sign is computed, not chosen.
@@ -134,7 +134,7 @@ one sign short of the $+\nu_m\overline{\tilde{Ξ}_{R}}$ that the exchange alone 
 
 **The factor is the chirality.** The sign pattern is $-1$ on the left entry and $+1$ on the right, and that is the right multiplication by $\Gamma=-i\vec e_z$ read on the two eigenspaces of $R_\omega$. So $C$ carries the internal factor $\Gamma$, and $\Gamma$ is a multiplication by an element, on the right.
 
-Because $\tilde{Ξ}^J$ enters, $C$ is anti-linear, and the operator it induces on the mode algebra is unitary. It exchanges the two entries. Applied twice it returns the field with a minus,
+Because $\tilde{Ξ}_{J}$ enters, $C$ is anti-linear, and the operator it induces on the mode algebra is unitary. It exchanges the two entries. Applied twice it returns the field with a minus,
 $$
 C^2[\tilde{Ξ}]=-\tilde{Ξ},
 $$
@@ -142,7 +142,7 @@ verified at residual $0$. The sign is not a convention: an anti-linear map resca
 
 **The conjugation is the algebra's.** $\bar{\cdot}$ is an anti-linear automorphism of $\mathbb{B}$, $\overline{ab}=\bar a\,\bar b$, of order two, and it commutes with right multiplication by $\omega$, so it preserves the two eigenspaces of $R_\omega$. It is not the quaternion conjugate, which is linear and reverses the order of a product, and it is not the Hermitian conjugate, which is $\bar{\cdot}$ followed by ${}^{\natural}$ and reverses the order as well. Verified on a random pair of elements: order two, automorphism and anti-linearity at residual $0$, and $\natural=\bar{\cdot}\circ{}^{*}$ at residual $0$.
 
-**The representative depends on the conjugation.** The condition above fixes the internal factor only inside a choice of the anti-linear map that $\tilde{Ξ}^J$ denotes. This article's choice is the pointwise conjugation of the coefficients, and it is the one under which $C$ is a symmetry of the equation; read on the amplitudes with the basis held fixed, the same exchange needs no factor at all and the factor migrates to $T$. Neither formula may be carried across a change of conjugation, and the conjugation is therefore fixed once, here, and used everywhere below. The one statement that no choice touches is the composition, which is checked separately.
+**The representative depends on the conjugation.** The condition above fixes the internal factor only inside a choice of the anti-linear map that $\tilde{Ξ}_{J}$ denotes. This article's choice is the pointwise conjugation of the coefficients, and it is the one under which $C$ is a symmetry of the equation; read on the amplitudes with the basis held fixed, the same exchange needs no factor at all and the factor migrates to $T$. Neither formula may be carried across a change of conjugation, and the conjugation is therefore fixed once, here, and used everywhere below. The one statement that no choice touches is the composition, which is checked separately.
 
 ### Parity
 
@@ -159,14 +159,14 @@ Parity is linear, it keeps the positive-frequency branch positive-frequency and 
 
 Define
 $$
-T[\tilde{Ξ}](r'_t,\vec r)=\bigl(\tilde{Ξ}_{L}^J(-r'_t,\vec r),\ \tilde{Ξ}_{R}^J(-r'_t,\vec r)\bigr).
+T[\tilde{Ξ}](r'_t,\vec r)=\bigl(\tilde{Ξ}_{L,J}(-r'_t,\vec r),\ \tilde{Ξ}_{R,J}(-r'_t,\vec r)\bigr).
 $$
 
 The time derivative changes sign, the field is conjugated, and the two entries are **not** exchanged. No internal factor appears, and this is the point at which an article that carries over the basis operator formulation's assignments goes wrong: the source's frame factor sits with the wrong operation once the conjugation is applied pointwise.
 
 **Why no factor.** The conjugation and the reflection of $r'_t$ both reverse the sign of the $e_t$ term of the symbol, so the two reversals cancel and the reflected field stays on the branch with $\nu_t^{\prime}$ positive, carrying $2\pi i\tilde\Upsilon_{\Phi}^{\natural}$ where $\tilde\nabla_\Phi$ acts and $2\pi i\tilde\Upsilon_{\Phi}$ where $(\tilde\nabla_\Phi)^{\natural}$ acts. The two symbols are exchanged relative to the original equation, and since $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=\nu_m^{2}$ the second member is reproduced unchanged:
 $$
-T:\ (\tilde{Ξ}_{L},\tilde{Ξ}_{R})(r'_t,\vec r)\longmapsto\bigl(\tilde{Ξ}_{L}^J,\ \tilde{Ξ}_{R}^J\bigr)(-r'_t,\vec r),\qquad T^2=\mathrm{id}.
+T:\ (\tilde{Ξ}_{L},\tilde{Ξ}_{R})(r'_t,\vec r)\longmapsto\bigl(\tilde{Ξ}_{L,J},\ \tilde{Ξ}_{R,J}\bigr)(-r'_t,\vec r),\qquad T^2=\mathrm{id}.
 $$
 
 A relative sign is not available here. Putting $-1$ on the left entry leaves a residual of order $10^{1}$ at $2\pi\nu_m=3$ and $2\pi\vec\nu_\Phi=(1,2,2)$ in units of $\nu_m$; carrying no factor leaves $7.1\times10^{-15}$. The factor that the basis operator formulation attached to time reversal is the factor that pointwise conjugation has already spent, and the reader who keeps both ends up with two.
@@ -175,7 +175,7 @@ A relative sign is not available here. Putting $-1$ on the left entry leaves a r
 
 The conjugation in $T$ is not a calculational convenience; it is what makes the field map anti-linear, the classical counterpart of the anti-unitary operator. With $i$ the scalar imaginary and $J=\bar{\cdot}$,
 $$
-T[i\tilde{Ξ}]=T\bigl[(i\tilde{Ξ}_{L},\ i\tilde{Ξ}_{R})\bigr]=\bigl((-i)\tilde{Ξ}_{L}^J,\ (-i)\tilde{Ξ}_{R}^J\bigr)=-i\bigl(\tilde{Ξ}_{L}^J,\ \tilde{Ξ}_{R}^J\bigr)=-i\,T[\tilde{Ξ}].
+T[i\tilde{Ξ}]=T\bigl[(i\tilde{Ξ}_{L},\ i\tilde{Ξ}_{R})\bigr]=\bigl((-i)\tilde{Ξ}_{L,J},\ (-i)\tilde{Ξ}_{R,J}\bigr)=-i\bigl(\tilde{Ξ}_{L,J},\ \tilde{Ξ}_{R,J}\bigr)=-i\,T[\tilde{Ξ}].
 $$
 
 Both $C$ and $T$ are anti-linear, and both conjugate the scalar imaginary. The difference between them appears when the field map is promoted to an operator on the mode algebra: the operator induced by $T$ is anti-unitary, while the operator induced by $C$ is unitary. The reason is that $T$ reverses the sign of the evolution phase $e^{-iHt}$, and the conjugation is what turns the reversed evolution into a symmetry; $C$ only exchanges the particle and antiparticle labels at fixed energy, so its induced operator is linear. This article constructs the field maps, so it records the anti-linearity of both and leaves the mode operators aside. The framework's single scalar imaginary $i$ — the same $i$ that appears in the gradient through $Q_t=i q'_t$ and in the chirality $\Gamma=i\omega$ — is exactly what the conjugation negates. A time reversal written without the conjugation, as $\tilde{Ξ}\mapsto(-\tilde{Ξ}_{L},\tilde{Ξ}_{R})(-r'_t,\vec r)$, is a different, linear map, and is *not* a symmetry of the pair.
@@ -184,9 +184,9 @@ The three operations are collected below, together with the composition. The fou
 
 | Operation | Action on $(\tilde{Ξ}_{L},\tilde{Ξ}_{R})$ | Internal factor | Entries | Linear? |
 |---|---|---|---|---|
-| $C$ | $(-\tilde{Ξ}_{R}^J,\ \tilde{Ξ}_{L}^J)$ | $\Gamma$ | exchanges | anti-linear |
+| $C$ | $(-\tilde{Ξ}_{R,J},\ \tilde{Ξ}_{L,J})$ | $\Gamma$ | exchanges | anti-linear |
 | $P$ | $(\tilde{Ξ}_{R},\ \tilde{Ξ}_{L})(r'_t,-\vec r)$ | $1$ | exchanges | linear |
-| $T$ | $(\tilde{Ξ}_{L}^J,\ \tilde{Ξ}_{R}^J)(-r'_t,\vec r)$ | $1$ | keeps | anti-linear |
+| $T$ | $(\tilde{Ξ}_{L,J},\ \tilde{Ξ}_{R,J})(-r'_t,\vec r)$ | $1$ | keeps | anti-linear |
 | $\mathrm{CPT}=C\circ P\circ T$ | $(-\tilde{Ξ}_{L},\ \tilde{Ξ}_{R})(-x)$ | $\Gamma$ | keeps | linear |
 
 Two remarks on conventions. First, an overall scalar multiplying both entries is not fixed by the requirement that the pair be preserved, and no such scalar is written. Second, the individual factors of $C$ and $T$ are convention-dependent — they change places between the pointwise reading used here and the amplitude reading — while the factor of the composition and the entry pattern of the table are not. That is why the composition is verified separately, in the next section, and why its statement is the one to quote.
@@ -243,8 +243,8 @@ The anti-linear part of $C$ and of $T$ is exactly the algebra's conjugation of t
 Compose the three operations by applying $T$ first, then $P$, then $C$, and write $\mathrm{CPT}=C\circ P\circ T$. Because $C$ and $T$ are anti-linear, the composition must be evaluated as a composition, not by multiplying the three internal factors. Applied to a field $\tilde{Ξ}$,
 $$
 (\tilde{Ξ}_{L},\tilde{Ξ}_{R})
-\xrightarrow{\;T\;}\bigl(\tilde{Ξ}_{L}^J,\ \tilde{Ξ}_{R}^J\bigr)(-r'_t,\vec r)
-\xrightarrow{\;P\;}\bigl(\tilde{Ξ}_{R}^J,\ \tilde{Ξ}_{L}^J\bigr)(-r'_t,-\vec r)
+\xrightarrow{\;T\;}\bigl(\tilde{Ξ}_{L,J},\ \tilde{Ξ}_{R,J}\bigr)(-r'_t,\vec r)
+\xrightarrow{\;P\;}\bigl(\tilde{Ξ}_{R,J},\ \tilde{Ξ}_{L,J}\bigr)(-r'_t,-\vec r)
 \xrightarrow{\;C\;}\bigl(-\tilde{Ξ}_{L},\ \tilde{Ξ}_{R}\bigr)(-r_x),
 $$
 
@@ -253,7 +253,7 @@ $$
 \mathrm{CPT}[\tilde{Ξ}](x)=\bigl(-\tilde{Ξ}_{L},\tilde{Ξ}_{R}\bigr)(-x),
 $$
 
-with the sign $-1$ on the first entry and $+1$ on the second, which is the chirality $\Gamma$ read on the two eigenspaces of $R_\omega$: $-1$ on the eigenspace with eigenvalue $i$, $+1$ on the other. The internal factor is read off the composition, and its agreement with the product of the three internal factors, $1\cdot1\cdot\Gamma$, is an accident of this alignment and should not be taken as general: the free scalar phase of each operation enters the composition through the conjugation, which does not commute with the exchange of the parts. Under the equally admissible convention $T'\tilde{Ξ}=\bigl(\tilde{Ξ}_{L}^J,-\tilde{Ξ}_{R}^J\bigr)(-r'_t,\vec r)$, which differs from $T$ by the overall sign, the composition carries the internal factor $-\Gamma$ and the naive product gives $+\Gamma$: the two differ by a sign, and both map solutions to solutions. That is the concrete sense in which verifying $C$, $P$ and $T$ individually and multiplying is not the same as verifying $CPT$.
+with the sign $-1$ on the first entry and $+1$ on the second, which is the chirality $\Gamma$ read on the two eigenspaces of $R_\omega$: $-1$ on the eigenspace with eigenvalue $i$, $+1$ on the other. The internal factor is read off the composition, and its agreement with the product of the three internal factors, $1\cdot1\cdot\Gamma$, is an accident of this alignment and should not be taken as general: the free scalar phase of each operation enters the composition through the conjugation, which does not commute with the exchange of the parts. Under the equally admissible convention $T'\tilde{Ξ}=\bigl(\tilde{Ξ}_{L,J},-\tilde{Ξ}_{R,J}\bigr)(-r'_t,\vec r)$, which differs from $T$ by the overall sign, the composition carries the internal factor $-\Gamma$ and the naive product gives $+\Gamma$: the two differ by a sign, and both map solutions to solutions. That is the concrete sense in which verifying $C$, $P$ and $T$ individually and multiplying is not the same as verifying $CPT$.
 
 The composition has the following verified properties.
 
@@ -301,7 +301,7 @@ with the sign a free phase of the composition. This is the group-theoretic fact 
 
 **Established, and recomputed.**
 
-- The three operations $C[\tilde{Ξ}]=(-\tilde{Ξ}_{R}^J,\tilde{Ξ}_{L}^J)$ with $J=\bar{\cdot}$ pointwise, $P[\tilde{Ξ}](r'_t,\vec r)=(\tilde{Ξ}_{R},\tilde{Ξ}_{L})(r'_t,-\vec r)$ and $T[\tilde{Ξ}](r'_t,\vec r)=(\tilde{Ξ}_{L}^J,\tilde{Ξ}_{R}^J)(-r'_t,\vec r)$ each preserve the free chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, verified on the differential equation for three on-shell momenta, on the four basis polarizations of each part and on both frequency branches: eight solutions per momentum, three momenta, residual at most $1.8\times10^{-15}$.
+- The three operations $C[\tilde{Ξ}]=(-\tilde{Ξ}_{R,J},\tilde{Ξ}_{L,J})$ with $J=\bar{\cdot}$ pointwise, $P[\tilde{Ξ}](r'_t,\vec r)=(\tilde{Ξ}_{R},\tilde{Ξ}_{L})(r'_t,-\vec r)$ and $T[\tilde{Ξ}](r'_t,\vec r)=(\tilde{Ξ}_{L,J},\tilde{Ξ}_{R,J})(-r'_t,\vec r)$ each preserve the free chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, verified on the differential equation for three on-shell momenta, on the four basis polarizations of each part and on both frequency branches: eight solutions per momentum, three momenta, residual at most $1.8\times10^{-15}$.
 - $C$ and $T$ are anti-linear, $C[i\tilde{Ξ}]=-i\,C[\tilde{Ξ}]$ and $T[i\tilde{Ξ}]=-i\,T[\tilde{Ξ}]$, and $P$ is linear; the operator induced by $T$ is anti-unitary and the one induced by $C$ is unitary.
 - $C$ and $P$ exchange the two entries and $T$ keeps them, so the composition keeps them. The chirality is the right action $\tilde{Ξ}\mapsto\tilde{Ξ}\Gamma=-i\tilde{Ξ}\vec e_z$, and it is a single right multiplication; the two entries of the pair are **not** its eigenspaces, because a left action preserves both eigenspaces of any right multiplication, so an equation between the two would force $0=m\times(\text{nonzero})$. The eigenspaces of $R_\omega$, with eigenvalues $i$ and $-i$ for $\omega=-\vec e_z$, are what the source's basis operator formulation projected onto, and the projection is what the migration removes.
 - The composition $\mathrm{CPT}=C\circ P\circ T$ acts as $\mathrm{CPT}[\tilde{Ξ}](x)=(-\tilde{Ξ}_{L},\tilde{Ξ}_{R})(-x)$; it is complex-linear, reverses the argument, and its sign pattern $\mathrm{diag}(-1,+1)$ is the chirality $\Gamma$, up to the free scalar phase of the three operations. This is the one statement of the article that does not depend on the choice of conjugation.
@@ -368,10 +368,10 @@ The classification supplies a second reading of the same eight operations: they 
 | $\omega=-\vec e_z$, $\Gamma=i\omega=-i\vec e_z$ | $\omega^2=-e_t$; the chirality is the right action $\tilde{Ξ}\mapsto\tilde{Ξ}\Gamma=-i\tilde{Ξ}\vec e_z$, with $\Gamma^2=e_t$, equal to $-1$ on the eigenspace of $R_\omega$ with eigenvalue $i$ and $+1$ on the other |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The pair, written as two first-order equations; no single glyph gathers it |
 | $2\pi i\tilde\Upsilon_{\Phi}=-2\pi\nu_t^{\prime}e_t+2\pi i\vec\nu_\Phi$ | Symbol of $\tilde\nabla_\Phi$ on $e^{-i\theta_{\mathrm{pwp}}}$; $-\tilde\Upsilon_{\Phi}^{\natural}\tilde\Upsilon_{\Phi}=\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}=\nu_m^{2}$ |
-| $J=\bar{\cdot}$, $\tilde{Ζ}^{J}$ | The conjugation of the field: the coefficient conjugation applied at each point, anti-linear and an automorphism |
-| $C[\tilde{Ξ}]=(-\tilde{Ξ}_{R}^J,\tilde{Ξ}_{L}^J)$ | Charge conjugation (anti-linear, exchanges the entries, internal factor $\Gamma$, $C^2=-e_t$) |
+| $J=\bar{\cdot}$, $\tilde{Ζ}_{J}$ | The conjugation of the field: the coefficient conjugation applied at each point, anti-linear and an automorphism |
+| $C[\tilde{Ξ}]=(-\tilde{Ξ}_{R,J},\tilde{Ξ}_{L,J})$ | Charge conjugation (anti-linear, exchanges the entries, internal factor $\Gamma$, $C^2=-e_t$) |
 | $P[\tilde{Ξ}](r'_t,\vec r)=(\tilde{Ξ}_{R},\tilde{Ξ}_{L})(r'_t,-\vec r)$ | Parity (linear, exchanges the entries, no internal factor, $P^2=\mathrm{id}$) |
-| $T[\tilde{Ξ}](r'_t,\vec r)=(\tilde{Ξ}_{L}^J,\tilde{Ξ}_{R}^J)(-r'_t,\vec r)$ | Time reversal (anti-linear, keeps the entries, no internal factor, $T^2=\mathrm{id}$) |
+| $T[\tilde{Ξ}](r'_t,\vec r)=(\tilde{Ξ}_{L,J},\tilde{Ξ}_{R,J})(-r'_t,\vec r)$ | Time reversal (anti-linear, keeps the entries, no internal factor, $T^2=\mathrm{id}$) |
 | $\mathrm{CPT}=C\circ P\circ T$ | CPT composition; $\mathrm{CPT}[\tilde{Ξ}](x)=(-\tilde{Ξ}_{L},\tilde{Ξ}_{R})(-x)$, the sign pattern of $\Gamma$ |
 | $\{1,P,T,PT,C,CP,CT,CPT\}/\{\pm1\}\cong\mathbb{Z}_2^3$ | The group of the eight discrete operations, up to the sign of a product |
 

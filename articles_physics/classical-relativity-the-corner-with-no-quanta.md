@@ -30,7 +30,7 @@ $$
 -\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}
 +\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
 &+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
-+\frac{2M_W^2}{v}h\,W^+W^-+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
++\frac{2M_W^2}{v}h\,W_{+}W_{-}+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
 &+\sum_f\bar\psi_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f
 \end{aligned}
 $$
@@ -45,7 +45,7 @@ $$
 
 $$
 \bigl(\Box+m_h^2\bigr)h=-\frac{3m_h^2}{2v}h^2-\frac{m_h^2}{2v^2}h^3
-+\frac{2M_W^2}{v}W^+_\mu W^{-\mu}+\frac{2M_W^2}{v^2}h\,W^+W^-
++\frac{2M_W^2}{v}W_{+}_\mu W^{-\mu}+\frac{2M_W^2}{v^2}h\,W_{+}W_{-}
 +\frac{M_Z^2}{v}Z^2+\frac{M_Z^2}{v^2}h\,Z^2
 -\sum_f\frac{m_f}{v}\bar\psi_f\psi_f .
 $$

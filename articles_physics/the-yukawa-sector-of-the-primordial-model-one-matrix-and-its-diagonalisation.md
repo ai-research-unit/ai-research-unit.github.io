@@ -51,7 +51,7 @@ $$
 **The condensate is $v\operatorname{diag}(-3,1,1,1)$, and the mass matrix is the Yukawa matrix multiplied by the entry of the condensate that the fermion sits on.**
 
 $$
-M_{\alpha\beta}^{\ \ \ \imath\jmath}=y_{\alpha\beta}\,v\,D_{\imath}\,\delta_{\imath\jmath},
+M_{\alpha\beta,\imath\jmath}=y_{\alpha\beta}\,v\,D_{\imath}\,\delta_{\imath\jmath},
 \qquad D=\operatorname{diag}(-3,1,1,1).
 $$
 

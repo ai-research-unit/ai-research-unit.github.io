@@ -321,7 +321,7 @@ $$
 \tilde Q=\tilde Q_H\tilde Q_0,\qquad
 \tilde Q_H=\bigl(\tilde Q\tilde Q^{*}\bigr)^{1/2}=a\,e_t+\frac{i}{2a}\vec W,
 \qquad
-\tilde Q_0=\tilde Q_H^{+}\tilde Q,
+\tilde Q_0=\tilde Q_H_{+}\tilde Q,
 $$
 
 with $a=\sqrt{H(\tilde Q)/2}$ and $\lvert\vec W\rvert=2a^{2}$. The amplitude is Hermitian positive semidefinite of rank one, the frame is a partial isometry of rank one, and both are functions of the element. At the origin both vanish.

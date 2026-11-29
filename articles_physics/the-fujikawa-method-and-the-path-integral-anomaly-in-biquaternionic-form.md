@@ -410,7 +410,7 @@ the framework's own second invariant. The axial divergence is the ABJ form, with
 - B. S. DeWitt, *Dynamical Theory of Groups and Fields* (Gordon and Breach, 1965), for the Seeley–DeWitt heat-kernel expansion.
 - R. T. Seeley, "Complex powers of an elliptic operator," *Proceedings of Symposia in Pure Mathematics* **10** (1967) 288–307, for the heat-kernel coefficients used in the regulator.
 - M. F. Atiyah and I. M. Singer, "The index of elliptic operators: III," *Annals of Mathematics* **87** (1968) 546–604, for the index theorem behind the integrated anomaly.
-- S. L. Adler, "Axial-vector vertex in spinor electrodynamics," *Physical Review* **177** (1969) 2426–2438, and J. S. Bell and R. Jackiw, "A PCAC puzzle: $\pi^0\to$ two photons in the $\sigma$-model," *Nuovo Cimento A* **60** (1969) 47–61, for the diagrammatic result with which the Jacobian agrees.
+- S. L. Adler, "Axial-vector vertex in spinor electrodynamics," *Physical Review* **177** (1969) 2426–2438, and J. S. Bell and R. Jackiw, "A PCAC puzzle: $\pi_\to$ two photons in the $\sigma$-model," *Nuovo Cimento A* **60** (1969) 47–61, for the diagrammatic result with which the Jacobian agrees.
 - M. E. Peskin and D. V. Schroeder, *An Introduction to Quantum Field Theory* (Addison-Wesley, 1995), for the functional measure, the fermion determinant, and the chiral rotation.
 - S. Weinberg, *The Quantum Theory of Fields*, Vol. 2 (Cambridge, 1996), for the anomaly in the path-integral language and the role of the measure.
 - L. Alvarez-Gaumé and P. Ginsparg, "The structure of gauge and gravitational anomalies," *Annals of Physics* **161** (1985) 423–490, for the heat-kernel and index-theoretic treatment of anomalies.

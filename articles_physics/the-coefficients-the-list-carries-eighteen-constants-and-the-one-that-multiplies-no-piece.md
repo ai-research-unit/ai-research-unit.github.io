@@ -21,14 +21,14 @@ $$
 | Constant | Pieces it fixes | Rows |
 |---|---|---|
 | $g_s$ | gluon kinetic, QCD | $2$ |
-| $e$ | photon kinetic, QED, $\gamma W^+W^-$, $W^+W^-AA$ | $4$ |
+| $e$ | photon kinetic, QED, $\gamma W_{+}W_{-}$, $W_{+}W_{-}AA$ | $4$ |
 | $\theta_W$ | $Z$ kinetic, $ZWW$, $WWZZ$, $WWAZ$, neutral current, $hZZ$, $hhZZ$ | $7$ |
 | $v$ | $W$ and $Z$ masses, $hWW$, $hZZ$, $hhWW$, $hhZZ$, nine $h\bar ff$ | $15$ |
 | $m_h$ | Higgs mass, $h^3$, $h^4$ | $3$ |
 | $m_f$, one per species | that species' mass, that species' $h\bar ff$ | $18$ |
 | four mixing parameters | the two charged-current pieces | $2$ |
 
-**The rows are shared, and the column does not sum to forty-seven.** The $W^+W^-ZZ$ vertex needs both $e$ and $\theta_W$; a mass needs $v$ and the species' constant; a $h\bar ff$ piece needs $v$ and the species' mass. A map from parameters to rows is not a partition, and the article does not present it as one.
+**The rows are shared, and the column does not sum to forty-seven.** The $W_{+}W_{-}ZZ$ vertex needs both $e$ and $\theta_W$; a mass needs $v$ and the species' constant; a $h\bar ff$ piece needs $v$ and the species' mass. A map from parameters to rows is not a partition, and the article does not present it as one.
 
 **The nine masses are the nine Yukawa eigenvalues times the vacuum value.** Writing them as masses rather than as couplings is a choice, and it is the choice the broken phase makes: in the mass basis each of the nine rows carries one number, and the mixing is carried by the two charged-current pieces alone.
 
@@ -94,7 +94,7 @@ $$
 2. The invertibility. $(g,g_{\mathrm Y})\leftrightarrow(e,\theta_W)$ is two to two; $(\mu^2,\varpi_{\mathrm{cpl}})\leftrightarrow(v,m_h)$ is two to two; nine $y_f\leftrightarrow$ nine $m_f$ at fixed $v$.
 3. The dimensions. $m_f=y_fv/\sqrt2$ is a dimensionless number times a mass; $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ is dimensionless times a mass squared; $M_Z=M_W/\cos\theta_W$ is a ratio.
 4. The coverage. Each of the eighteen appears in at least one row of the first table, and every row of the forty-seven is fixed by at least one of them.
-5. The non-partition. $e$ and $\theta_W$ share the $W^+W^-ZZ$ row; $v$ and $m_f$ share every $h\bar ff$ row.
+5. The non-partition. $e$ and $\theta_W$ share the $W_{+}W_{-}ZZ$ row; $v$ and $m_f$ share every $h\bar ff$ row.
 6. The theta check. $G\tilde G$ is a total derivative, contributes no vertex, and is not removable by any field redefinition that preserves the rest of the list.
 7. The register. No numeric value of any of the eighteen appears in this article or in its companions; the values are the parameter table's.
 8. The symmetric-phase count. $g_s$, $g$, $g_{\mathrm Y}$, $\mu^2$, $\varpi_{\mathrm{cpl}}$, nine $y_f$ and four mixing parameters is $1+1+1+1+1+9+4=18$.

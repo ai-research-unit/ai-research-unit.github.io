@@ -62,7 +62,7 @@ SU(2)_L\times SU(2)_R \;\longrightarrow\; SU(2)_V ,
 \dim(G/H) = 6 - 3 = 3 ,
 $$
 
-and Goldstone's theorem gives three massless scalars, which are the three pions $\pi^\pm,\pi^0$. The nonzero quark masses break the symmetry explicitly, giving the pions a small mass and making them **pseudo-Goldstone** bosons; the explicit breaking is a perturbation, and the chiral Lagrangian organises its effects.
+and Goldstone's theorem gives three massless scalars, which are the three pions $\pi_\p,\pi_$. The nonzero quark masses break the symmetry explicitly, giving the pions a small mass and making them **pseudo-Goldstone** bosons; the explicit breaking is a perturbation, and the chiral Lagrangian organises its effects.
 
 **The framework's part.** The biquaternion framework does not contain the strong group and does not contain the quark condensate; those belong to the fermion sector. What the framework contains is the group $SU(2)$, realised as the unit real quaternions, and its adjoint action on the material sector. The unbroken isospin $SU(2)_V$ is exactly such a group, and the pion triplet transforms in its adjoint, so the framework supplies the correct transformation law of the pion under the unbroken symmetry. The axial generators that complete $G$ are not supplied by the centre. A central element commutes with the triplet, so its adjoint action is trivial; the isospin in use is the two-sided action $\vec\pi\mapsto g_V\vec\pi g_V^{*}$ of the non-central rotors, and that action has no axial partner in the algebra. The fifth basis operator of the frame is an operator of the frame and not a central element, and this is the boundary of the framework's reach; it is stated precisely in the section on currents below and in the reading section at the end.
 
@@ -211,10 +211,10 @@ $$
 and the three physical pion masses are exactly degenerate at this order, all three given by the one number
 
 $$
-m_{\pi^\pm}^2 = m_{\pi^0}^2 = B_0\left(m_u + m_d\right).
+m_{\pi_\p}^2 = m_{\pi_}^2 = B_0\left(m_u + m_d\right).
 $$
 
-The degeneracy is exact in the mass term, not merely as an isospin limit: the term depends only on $|\pi|$, so it cannot separate the neutral from the charged members even when $m_u\ne m_d$. The observed splitting $m_{\pi^\pm}-m_{\pi^0}\approx 8.20\times10^{-30}$ kg is the electromagnetic-plus-next-order effect, which this Lagrangian does not capture.
+The degeneracy is exact in the mass term, not merely as an isospin limit: the term depends only on $|\pi|$, so it cannot separate the neutral from the charged members even when $m_u\ne m_d$. The observed splitting $m_{\pi_\p}-m_{\pi_}\approx 8.20\times10^{-30}$ kg is the electromagnetic-plus-next-order effect, which this Lagrangian does not capture.
 
 **The Gell-Mann–Oakes–Renner relation.** Eliminating $B_0$ between the mass formula and its definition gives the GOR relation,
 
@@ -319,7 +319,7 @@ connects the nucleon axial charge, its mass and its pion coupling. The relation 
 
 1. **Does the framework constrain $f_\pi$?** The decay constant is the order parameter in units of the kinetic term, and the chiral Lagrangian normalises it but does not fix it. Whether the framework's plain form or biquaternion norm fixes a preferred relation between $f_\pi$ and the condensate scale $B_0$ is not shown.
 
-2. **The isospin-breaking corrections.** The leading-order Lagrangian gives a degenerate triplet; the observed $\pi^\pm$–$\pi^0$ splitting and the $\digamma_{\mathrm{mes}}$–$\pi$ mixing require the next order, whose coefficients (the Gasser–Leutwyler constants) are not computed here. Whether the framework constrains them is open.
+2. **The isospin-breaking corrections.** The leading-order Lagrangian gives a degenerate triplet; the observed $\pi_\p$–$\pi_$ splitting and the $\digamma_{\mathrm{mes}}$–$\pi$ mixing require the next order, whose coefficients (the Gasser–Leutwyler constants) are not computed here. Whether the framework constrains them is open.
 
 3. **The axial current's origin.** Whether the framework's fermion sector, once its two parts are assigned, produces the axial current and the anomaly coefficient — and hence the Wess–Zumino–Witten level — is the question that would close the gap. It belongs to the fermion and anomaly articles.
 
@@ -405,7 +405,7 @@ $$
 
 with the coefficient exactly one, fixed by $\mathrm{Sc}(T_jT_{\imath}) = \tfrac14\delta_{j\imath}$ for $T_{\imath} = \tfrac{i}{2}\vec e_{\imath}$, equivalently $\mathrm{Tr}\mathsf M_2(T_jT_{\imath}) = \tfrac12\delta_{j\imath}$ with $\mathrm{Tr}\mathsf M_2(\vec e_j\vec e_{\imath}) = -2\delta_{j\imath}$ and $\mathrm{Sc}(\vec e_j^{\natural}\vec e_{\imath}) = \delta_{j\imath}$. These identities were checked on generic elements of the algebra, and the kinetic coefficient was verified numerically on the expansion, coming out exactly $1$.
 
-The quark mass element adds the symmetry-breaking term $f_\pi^2B_0\,\mathrm{Sc}(M\tilde U + M^{*}\tilde U^{*})$ with $B_0 = -\langle\bar qq\rangle/f_\pi^2$, whose quadratic part gives the degenerate $m_{\pi^\pm}^2 = m_{\pi^0}^2 = B_0(m_u+m_d)$ and hence the Gell-Mann–Oakes–Renner relation $m_\pi^2 f_\pi^2 = -(m_u+m_d)\langle\bar qq\rangle$. For the inputs $m_\pi = 2.489\times10^{-28}$ kg, $f_\pi = 1.642\times10^{-28}$ kg, $m_u+m_d = 1.248\times10^{-29}$ kg, the relation gives $B_0 = 4.963\times10^{-27}$ kg and $|\langle\bar qq\rangle|^{1/3} = 5.115\times10^{-28}$ kg, of the standard order.
+The quark mass element adds the symmetry-breaking term $f_\pi^2B_0\,\mathrm{Sc}(M\tilde U + M^{*}\tilde U^{*})$ with $B_0 = -\langle\bar qq\rangle/f_\pi^2$, whose quadratic part gives the degenerate $m_{\pi_\p}^2 = m_{\pi_}^2 = B_0(m_u+m_d)$ and hence the Gell-Mann–Oakes–Renner relation $m_\pi^2 f_\pi^2 = -(m_u+m_d)\langle\bar qq\rangle$. For the inputs $m_\pi = 2.489\times10^{-28}$ kg, $f_\pi = 1.642\times10^{-28}$ kg, $m_u+m_d = 1.248\times10^{-29}$ kg, the relation gives $B_0 = 4.963\times10^{-27}$ kg and $|\langle\bar qq\rangle|^{1/3} = 5.115\times10^{-28}$ kg, of the standard order.
 
 The framework supplies the pion's adjoint isovector assignment, the geometric chiral field as a rotor, the decay-constant normalisation through its plain form, and the soft limit as a property of the derivative expansion. It does not supply the axial current, the anomaly, the Wess–Zumino–Witten term or the flavour-singlet mass, because its centre is vector-like; those are imported from the fermion and general-sectors, and the flavour-singlet and three-flavour extensions remain open.
 
@@ -454,7 +454,7 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 - J. Gasser and H. Leutwyler, "Chiral perturbation theory to one loop," *Annals of Physics* **158** (1984) 142–210, and "Chiral perturbation theory: expansions in the mass of the strange quark," *Nuclear Physics B* **250** (1985) 465–516, for the next-to-leading-order chiral Lagrangian and its low-energy constants.
 - J. F. Donoghue, E. Golowich, and B. R. Holstein, *Dynamics of the Standard Model* (Cambridge, 1992), for the chiral Lagrangian, PCAC, and the Goldberger–Treiman relation.
 - S. Scherer and M. R. Schindler, *A Primer for Chiral Perturbation Theory* (Springer, 2012), for the systematic construction of the chiral Lagrangian and its currents.
-- S. L. Adler, "Axial-vector vertex in spinor electrodynamics," *Physical Review* **177** (1969) 2426–2438, and J. S. Bell and R. Jackiw, "A PCAC puzzle: $\pi^0\to\gamma\gamma$ in the sigma model," *Il Nuovo Cimento A* **60** (1969) 47–61, for the axial anomaly.
+- S. L. Adler, "Axial-vector vertex in spinor electrodynamics," *Physical Review* **177** (1969) 2426–2438, and J. S. Bell and R. Jackiw, "A PCAC puzzle: $\pi_\to\gamma\gamma$ in the sigma model," *Il Nuovo Cimento A* **60** (1969) 47–61, for the axial anomaly.
 - J. Wess and B. Zumino, "Consequences of anomalous Ward identities," *Physics Letters B* **37** (1971) 95–97, and E. Witten, "Global aspects of current algebra," *Nuclear Physics B* **223** (1983) 422–432, for the Wess–Zumino–Witten term and the anomaly's topological content.
 - G. 't Hooft, "Symmetry breaking through Bell–Jackiw anomalies," *Physical Review Letters* **37** (1976) 8–11, and "Computation of the quantum effects due to a four-dimensional pseudoparticle," *Physical Review D* **14** (1976) 3432–3450, for the anomaly's role in the flavour-singlet mass.
 - S. Weinberg, *The Quantum Theory of Fields*, Vol. 2: *Modern Applications* (Cambridge, 1996), for the chiral Lagrangian and the current algebra.

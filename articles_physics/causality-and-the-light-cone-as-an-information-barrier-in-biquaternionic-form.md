@@ -346,18 +346,18 @@ Within the full Lorentz group, the proper orthochronous component is the one rea
 It is now possible to state the result in the language for which the article is named. Relative to an event $p$, define
 
 $$
-J^+(p) = \{\, q : p \preceq q \,\},
+J_{+}(p) = \{\, q : p \preceq q \,\},
 \qquad
-J^-(p) = \{\, q : q \preceq p \,\},
+J_{-}(p) = \{\, q : q \preceq p \,\},
 \qquad
-E(p) = \mathbb{B}_{\Phi} \setminus \big(J^+(p) \cup J^-(p)\big).
+E(p) = \mathbb{B}_{\Phi} \setminus \big(J_{+}(p) \cup J_{-}(p)\big).
 $$
 
-$J^+(p)$ and $J^-(p)$ are the **causal future** and **causal past** of $p$, and $E(p)$ is its **elsewhere**, the set of events with a spacelike separation from $p$. In terms of the displacement $\tilde{Q}_{qp}$, membership in $J^+(p)$ is the condition $\langle\tilde{Q}_{qp}\rangle_{\natural} \le 0$ with $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp}) \ge 0$; membership in $J^-(p)$ is the same norm condition with the opposite sign of the scalar part; and $E(p)$ is the set on which $\langle\tilde{Q}_{qp}\rangle_{\natural} > 0$. Each of the three sets is a union of orbits of $SU(2)$, and their common boundary is the light cone through $p$.
+$J_{+}(p)$ and $J_{-}(p)$ are the **causal future** and **causal past** of $p$, and $E(p)$ is its **elsewhere**, the set of events with a spacelike separation from $p$. In terms of the displacement $\tilde{Q}_{qp}$, membership in $J_{+}(p)$ is the condition $\langle\tilde{Q}_{qp}\rangle_{\natural} \le 0$ with $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp}) \ge 0$; membership in $J_{-}(p)$ is the same norm condition with the opposite sign of the scalar part; and $E(p)$ is the set on which $\langle\tilde{Q}_{qp}\rangle_{\natural} > 0$. Each of the three sets is a union of orbits of $SU(2)$, and their common boundary is the light cone through $p$.
 
 The information-theoretic content is the following pair of statements.
 
-**What can be exchanged.** A signal emitted at $p$ can be received exactly at the events of $J^+(p)$. Within that set the delay is bounded below by the straight-line light travel time, $\delta r'_t \ge |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|/c$, with equality exactly for a null displacement. For two events in $J^+(p)$ the relay of the transitivity section shows that a chain of causal segments is again a causal segment, so the reachable set is closed under relays. Nothing in this statement distinguishes one interaction from another: the reachable set is fixed by the causal order alone.
+**What can be exchanged.** A signal emitted at $p$ can be received exactly at the events of $J_{+}(p)$. Within that set the delay is bounded below by the straight-line light travel time, $\delta r'_t \ge |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|/c$, with equality exactly for a null displacement. For two events in $J_{+}(p)$ the relay of the transitivity section shows that a chain of causal segments is again a causal segment, so the reachable set is closed under relays. Nothing in this statement distinguishes one interaction from another: the reachable set is fixed by the causal order alone.
 
 **What cannot be exchanged.** No admissible signal connects $p$ to any event of $E(p)$. A process that starts inside the cone and is built from continuous causal steps remains inside the cone, as the connectivity and invariance arguments of the preceding sections show, so it cannot arrive at a spacelike-separated event. Equivalently, an influence that reached $E(p)$ would have to leave the cone at some intermediate event, which is the negation of the causal postulate.
 
@@ -399,7 +399,7 @@ The causal structure of the material sector $\mathbb{B}_{\Phi}$ is the structure
 
 8. **The uniqueness of the structure.** A causal bijection of Minkowski space is a Lorentz transformation composed with a translation, up to a positive dilation (Aleksandrov–Zeeman), so the cone and its time orientation characterize the relativity group rather than merely being preserved by it. The proper orthochronous component is the one realized by the rotor conjugation, and it preserves the time orientation.
 
-The information-theoretic interpretation is that $J^+(p)$ is the set of events that $p$ can signal, $J^-(p)$ the set that can signal $p$, and $E(p)$ the set that can neither signal $p$ nor be signalled by it. The algebra fixes the structure; the causal postulate that signals travel on or inside the cone makes the boundary of the reachable set an information barrier.
+The information-theoretic interpretation is that $J_{+}(p)$ is the set of events that $p$ can signal, $J_{-}(p)$ the set that can signal $p$, and $E(p)$ the set that can neither signal $p$ nor be signalled by it. The algebra fixes the structure; the causal postulate that signals travel on or inside the cone makes the boundary of the reachable set an information barrier.
 
 ## Summary of Notation
 
@@ -419,7 +419,7 @@ The information-theoretic interpretation is that $J^+(p)$ is the set of events t
 | $\mathrm{Sc}$ | Scalar projection of a biquaternion |
 | $\mathcal{Z}$ | Light cone: the $N=0$ locus of $\mathbb{B}_{\Phi}$, the material-sector part of the zero-divisor set of $\mathbb{B}$ |
 | $p \preceq q$ | Causal order: $\langle\tilde{Q}_{qp}\rangle_{\natural}\le 0$ and $\delta r'_t\ge 0$ |
-| $J^+(p)$, $J^-(p)$, $E(p)$ | Causal future, causal past, and elsewhere of $p$ |
+| $J_{+}(p)$, $J_{-}(p)$, $E(p)$ | Causal future, causal past, and elsewhere of $p$ |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=e_t$ | Boost rotor (unit-norm biquaternion) |
 | $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ | Four-velocity |

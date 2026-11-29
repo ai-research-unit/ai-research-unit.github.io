@@ -23,11 +23,11 @@ $$
 | $G_{a,\mu}$ | $8$ | $\mathbf8$ | $0$ | $0$ |
 | $A_\mu$ | $1$ | $\mathbf1$ | $0$ | $0$ |
 | $Z_\mu$ | $1$ | $\mathbf1$ | $0$ | $M_Z$ |
-| $W^+_\mu$, $W^-_\mu$ | $2$ | $\mathbf1$ | $\pm1$ | $M_W$ |
+| $W_{+}_\mu$, $W_{-}_\mu$ | $2$ | $\mathbf1$ | $\pm1$ | $M_W$ |
 
 **Why twelve and not eleven.** The eight gluons are the adjoint of $\mathrm{SU}(3)_c$; the photon, the $Z$ and the charged pair are four real fields. Eight plus four is twelve.
 
-**Four fields and eleven names is the same count.** Before the rotation there are four fields $W_1,W_2,W_3,B$; after it there are four fields $W^+,W^-,Z,A$. The rotation is orthogonal on the neutral pair and unitary on the charged pair, so it is invertible, and the number is four on both sides. [The Weinberg Angle and the Three Neutral States](the-weinberg-angle-and-the-three-neutral-states.html) states the rotation; this article states only that the count survives it.
+**Four fields and eleven names is the same count.** Before the rotation there are four fields $W_1,W_2,W_3,B$; after it there are four fields $W_{+},W_{-},Z,A$. The rotation is orthogonal on the neutral pair and unitary on the charged pair, so it is invertible, and the number is four on both sides. [The Weinberg Angle and the Three Neutral States](the-weinberg-angle-and-the-three-neutral-states.html) states the rotation; this article states only that the count survives it.
 
 **Why three of them are massive and one is not.** The scalar vacuum is neutral, so it can give a mass to the charged pair and to one neutral combination, and it cannot give one to the orthogonal neutral combination. That combination is the photon, and its masslessness is the statement that the vacuum is invariant under the $\mathrm{U}(1)$ the photon gauges. The two masses obey $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$, which is the $\rho=1$ relation of [Custodial Symmetry and the Rho Parameter](custodial-symmetry-and-the-rho-parameter.html).
 
@@ -115,7 +115,7 @@ The content has five absences, and each would add rows: no right-handed neutrino
 
 | Symbol | Meaning |
 |---|---|
-| $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W^\pm_\mu$ | The twelve gauge fields in the mass basis |
+| $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W_{\pm}_\mu$ | The twelve gauge fields in the mass basis |
 | $h$ | The one physical scalar |
 | slot | one chirality of one species |
 | $T_3$, $Y$, $Q=T_3+Y$ | Weak isospin, hypercharge and electric charge |
