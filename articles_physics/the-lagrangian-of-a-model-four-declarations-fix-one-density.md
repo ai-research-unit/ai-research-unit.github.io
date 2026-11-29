@@ -1,12 +1,16 @@
-# __The Relativistic Particle and the Lagrangian: The Stationary-Action Principle__
+# __The Lagrangian of a Model: Four Declarations Fix One Density__
 
 ## Introduction
+
+**What this article is, and why its title is about a model.** A model, in this corpus, is **four declarations and then a density**: the carrier roster it uses, the group and what that group accepts, the field content with its reality type, and the coefficients. [The Filters](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) then cut the candidate terms down, and what survives is **one real scalar density, of one shape, with a ceiling of two derivatives**. That is the whole of the general statement, and it is made in §*The Four Declarations*, §*The Shape* and §*The Order Bound*. **The rest of the article works the case every member of the category inherits** — the relativistic particle and the second-order field, in the scalar column — and §*The Five Rungs* says what each general symbol denotes at the other four columns, so that a one-carrier article elsewhere in the category can state its column and point here for the rest.
+
+**The companion.** A density is a model's rows; **an integral is what any rows become**, and that half belongs to [The Complete Action of a Model](the-complete-action-of-a-model-the-integral-of-any-density.html). The two articles are one statement cut in two: this one says what goes under the integral sign, and that one says what the integral sign does.
 
 The equations of the relativistic framework can be reached in two ways. They can be written down, as the operator article writes the d'Alembertian and the spin articles write their wave equations, or they can be **derived** from a single scalar functional by the requirement that it be stationary. This article takes the second route: it fixes the biquaternionic action, states the stationary-action principle in the form the algebra requires, and derives from it the free-particle worldline, the coupling to an external potential, the second-order field equation, and the Maxwell and first-order actions. The result is the variational counterpart of the operator article: where that article establishes the operator and its kernels, this one shows that the operator is what stationarity produces.
 
 Two features of the framework shape the principle. First, an action must be a **real scalar**, and a biquaternion-valued Lagrangian is not a scalar until it is paired. The pairings available are the ones the involution lattice supplies — the real part of the scalar part, $\mathrm{Re}\,\mathrm{Sc}$, for a bilinear invariant, and the Hermitian form $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$ for a complex field — and the choice of pairing is the choice of which equation the variation returns. Second, the free-particle action is built from the **biquaternion norm**, $S = -mc\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$, so that the invariant interval, the four-velocity normalisation, and the mass shell are all statements about $\langle\cdot\rangle_{\natural}$. The field action is built from the same biquaternion norm with the gradient inserted, $\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})]$, and this is why its Euler–Lagrange equation is the d'Alembertian equation of the operator article. The variational and the operator routes meet at the biquaternion norm.
 
-The scope is relativistic. The non-relativistic action belongs to the non-relativistic theory; the classical relativistic particle, its light cone, and the Lorentz group as biquaternion-norm automorphisms belong to the non-quantum relativistic theory; and the spin-specific equations belong to the spin articles. What is established here is the common functional apparatus: the free-particle action and its coupling, the real field Lagrangian, the biquaternionic Euler–Lagrange equation, and the symmetry statements. The conserved current and the stress–energy tensor that follow from the symmetries are developed in the companion article on Noether's theorem, which this article supplies the action for.
+**The scope of the worked case is relativistic.** §*The Four Declarations*, §*The Shape* and §*The Order Bound* have no scope: they hold of every rung, which is what makes them the general statement. What follows from here is the scalar column of a relativistic theory. The non-relativistic action belongs to the non-relativistic theory; the classical relativistic particle, its light cone, and the Lorentz group as biquaternion-norm automorphisms belong to the non-quantum relativistic theory; and the spin-specific equations belong to the spin articles. What is established here is the common functional apparatus of the scalar column: the free-particle action and its coupling, the real field Lagrangian, the biquaternionic Euler–Lagrange equation, and the symmetry statements. The conserved current and the stress–energy tensor that follow from the symmetries are developed in the companion article on Noether's theorem, which this article supplies the action for.
 
 - Companion article *Relativistic Mechanics in Biquaternionic Form*, for the four-position, four-velocity, four-momentum, mass shell, and the free-particle action in the $i r'_t$ convention.
 - Companion article *Noether's Theorem in Biquaternionic Form*, for the conserved current and the stress–energy tensor read off the Lagrangians fixed here.
@@ -47,7 +51,65 @@ $$
 | quaternionic, bilinear | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}\bigl(\tilde Q_1^{\natural}\tilde Q_2\bigr)$ | $N=\sum_{\imath}Q_{\imath}^{2}$ | $(4,4)$, indefinite |
 | Hermitian | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}\bigl(\tilde Q_1\tilde Q_2^{*}\bigr)$ | $H=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ | $(8,0)$, definite |
 
-**The units.** $m$ is a mass, $c$ a speed, $ϙ$ a charge, and $d^{4}r=dr'_t\,dx\,dy\,dz$. The mass enters the field theory as an inverse length, the **mass parameter** $m_0:=mc$, whose square carries the dimensions of the d'Alembertian, and the **mass wave number** $\nu_m:=m_0/(2\pi)$ counts the same parameter per radian, with inverse $1/m_0$ the reduced length. A plane wave carries a spatial wave number $\vec\nu_\Phi$ and an angular frequency $\omega$, and its angle is $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$, real because $\omega$ and $\vec\nu_\Phi$ are.
+**The units.** $m$ is a mass, $c$ a speed, $ϙ$ a charge, and $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, four lengths — **the fourth coordinate is the length $r'_{t}=ct'$ and not a time**, so a four-volume carries $L^{4}$ and the seconds enter once, in front, as $1/c$. The mass enters the field theory as an inverse length, the **mass parameter** $m_0:=mc$, whose square carries the dimensions of the d'Alembertian, and the **mass wave number** $\nu_m:=m_0/(2\pi)$ counts the same parameter per radian, with inverse $1/m_0$ the reduced length. A plane wave carries a spatial wave number $\vec\nu_\Phi$ and an angular frequency $\omega$, and its angle is $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$, real because $\omega$ and $\vec\nu_\Phi$ are.
+
+## The Four Declarations
+
+**A model is four declarations, and nothing else in it reaches the density.** Each row of the table fixes one thing, and each is stated in full in the article named in its last column; **what this section does is put them in order**, because the order is the reason a density can be written at all.
+
+| declaration | what it fixes | where it is stated |
+|---|---|---|
+| the carrier roster it uses | which of the three carriers appear: the line $\mathbb{R}e_t$, the plane $\Sigma(\vec u)$, the vector part $\mathfrak{k}$ | [The Carrier Roster: Three Spins and No Fourth](the-carrier-roster-three-spins-and-no-fourth.html) |
+| the group, and what it accepts | which carriers the group acts on, in what dimension and in what reality type | [What a Group Can Accept: A Carrier Must Transform in a Representation](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html) |
+| the field content and its reality type | the fields, their slots, and what each of the four conjugations does to them | each sector's *The Force Content of …* |
+| the coefficients | three kinds: forced by the basis, required by something outside invariance, declared | [What Invariance Cannot Decide: Declared Coefficients, Signs and Normalisations](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html) |
+
+**The fourth row is the one that is not a choice, and it is worth separating.** A coefficient is *forced* when the basis fixes it — a trace, a determinant, a normalisation that the algebra already carries. It is *required* when something other than invariance demands it, and the demand is stated as a demand: unitarity, a quantum, a measured mass. It is *declared* when nothing in the corpus fixes it, and a declared coefficient is labelled as one. **The three words are the corpus's whole account of where a number comes from**, and a coefficient that cannot be given one of the three labels is a coefficient that has not been understood.
+
+**Then the filters run, and there are three.**
+
+1. **Invariance, as a linear condition on a graded candidate space.** [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) writes the condition and solves it; what it returns is a subspace, not a list.
+2. **The closure count, which is what makes that space finite.** [The Closure of the Term List: Dimension, Locality and the Count That Ends the Search](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html) is the stop rule: dimension, locality and the count end the search, and without it "all the terms" is not a finite request.
+3. **The residue, which is the set of coefficients invariance cannot fix.** That residue is the fourth declaration's *declared* class, and [What Invariance Cannot Decide](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html) is where its members are named.
+
+**The output of the four declarations plus the three filters is one real scalar density $\mathcal L$ on the material frame, and that is all a model supplies.** No model declares its own integral, its own measure, its own dimension or its own zero: **not one of those belongs to a model**, and a model article that wrote them would be writing the companion's subject.
+
+**A model that cannot fill a row does not have that row's object.** The failing row is the obstruction, and the corpus states it as one: a rung that cannot fill *the unconstrained momentum* has a constraint in its place, and a rung that cannot fill *the base-valued flow* has a balance in its place. **Reading the table down a column is therefore a test of a rung**, and it is the test §*The Five Rungs* makes five times.
+
+## The Shape
+
+**Every density in this corpus has one shape, and the shape is this section's one claim:**
+
+$$
+\mathcal L=\underbrace{\text{the pairing of the field's derivatives against itself}}_{\text{kinetic}}\;-\;\underbrace{\text{one algebraic term}}_{\text{potential, mass, quartic}} .
+$$
+
+**Two parts, and the minus is the whole of the physics.** The first part is the gradient of the field contracted against itself through the pairing that the field's transformation law selects — the Hermitian form for a complex field, the quaternionic form for a real one — and §*The reality condition and the pairing* below is where that selection is made. The second part carries no derivative at all: it is a function of the field's value at the point, and its content is what decides which rung the density is describing.
+
+**Across the rungs, two things change and nothing else does.**
+
+| what changes | how it changes |
+|---|---|
+| the **order** of the kinetic term | second at Klein–Gordon, Proca and the matrix rung; first at Schrödinger and at the Dirac rung |
+| the **content** of the algebraic term | a potential at one rung, a mass at another, a quartic at a third — one term, of one degree, in each case |
+
+**Everything else in the display is invariant across the five rungs**: the minus, the pairing's role, the fact that the kinetic part carries the gradient and the algebraic part does not, and the fact that there is exactly one algebraic term. **So a reader who has one rung's density can write another's by answering two questions** — is the kinetic term first order or second, and what one algebraic term does the rung's physics supply — and the answer to those two questions is the whole of the difference between the columns of §*The Five Rungs* that concerns the density.
+
+**The sign convention is fixed once and inherited.** The kinetic term enters with the sign that makes the pairing positive on the Euclidean slice, the algebraic term with the opposite sign, and every rung then agrees on the sign of its own energy. **That convention is itself a declaration**, in the sense of §*The Four Declarations* — it is the fourth kind, the kind the corpus fixes rather than derives — and it is the one declaration made once for all rungs rather than once per model.
+
+**What the shape does not claim.** **It does not claim that the Lagrangian at any rung is unique**: the normalisation of the field and the overall sign of the density are conventions the corpus fixes, and two densities differing by either are the same physics. **It does not claim that the shape is deduced from anything more primitive than the symmetries the corpus asks of the density.** And it does not claim that one algebraic term is all a rung could have: it is what each rung in this category has, and the closure count of §*The Four Declarations* is why the claim is checkable in each case rather than assumed.
+
+**The one place the shape is not a single term is the coupling.** A gauge rung replaces the gradient by a covariant one, so the kinetic part carries the connection inside it and the expansion of that replacement produces the cubic and quartic terms a gauge theory needs. **The shape is unchanged by this**: the covariant gradient is still the field's derivative against itself through the pairing, and the terms that come out of expanding it are still what the kinetic part becomes once the connection is written in full.
+
+## The Order Bound
+
+**The kinetic term's order has a ceiling of two, and the ceiling is a theorem rather than a habit.** A density that carries a second derivative of the field returns, by the Legendre transform, a conjugate momentum that depends on the field's acceleration; the Hamiltonian is then linear in the momentum conjugate to the field's velocity, and a Hamiltonian linear in a momentum is unbounded below. **The energy of such a theory has no minimum, so the theory has no ground state**, and the instability is not a defect of a particular coefficient but of the order itself.
+
+**That is Ostrogradsky's theorem**, and its hypothesis is exactly the one a higher-derivative density meets: [Ostrogradsky: Or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html) states the hypothesis, the construction and the conclusion, and this section states only what the conclusion costs here. **Two consequences follow, and the second is the one worth carrying.**
+
+**The first is that the category has five rungs and not more.** Every density in it carries at most two derivatives of the field, so every rung's kinetic term is either first order or second, and §*The Shape*'s two-row table of what changes is complete because the ceiling forbids a third row. **A would-be sixth rung built on a third derivative would have no bounded energy**, and that is a reason to expect the corpus to have five rungs rather than a reason to have stopped looking.
+
+**The second is what the corpus does with the higher-derivative terms it does write.** Terms above the truncation carry more than two derivatives, and they are not admitted by relaxing the bound: each is written with the scale that suppresses it, so that the extra mode the term introduces sits far above the energies at which the truncation is read. **The bound is not evaded; it is made irrelevant at the scale of the truncation**, and the suppression is the statement of how far above.
 
 ## The Stationary-Action Principle
 
@@ -55,7 +117,7 @@ $$
 
 An action is a real functional of the fields,
 $$
-S[\tilde{Ξ}] = \int \mathcal{L}\bigl(\tilde{Ξ}, \partial/\partial R_{\imath}\tilde{Ξ}\bigr)\,d^4r ,
+S[\tilde{Ξ}] = \frac{1}{c}\int_{\Omega} \mathcal{L}\bigl(\tilde{Ξ}, \partial/\partial R_{\imath}\tilde{Ξ}\bigr)\,d^{4}r_{\Phi} ,
 $$
 and the principle is that the physical field is a stationary point,
 $$
@@ -109,7 +171,7 @@ together with the four equations obtained by varying $\Xi_\rho$ instead. Because
 **The compact form.** Every functional in this article is a sum of products of one factor in $\tilde\Xi$ or its gradient with one factor in $\tilde\Xi^{*}$ or its gradient, paired by $\mathrm{Sc}$. For such a functional the variation collapses to one scalar,
 
 $$
-\delta S=\int 2\,\mathrm{Re}\,\mathrm{Sc}\bigl[\delta\tilde\Xi^{*}\,\mathcal E\bigr]\,d^{4}r ,
+\delta S=\frac{1}{c}\int_{\Omega} 2\,\mathrm{Re}\,\mathrm{Sc}\bigl[\delta\tilde\Xi^{*}\,\mathcal E\bigr]\,d^{4}r_{\Phi} ,
 \qquad
 \mathcal E:=\frac{\partial}{\partial R_{\imath}}\frac{\partial\mathcal L}{\partial\bigl(\partial\tilde\Xi^{*}/\partial R_{\imath}\bigr)}-\frac{\partial\mathcal L}{\partial\tilde\Xi^{*}} ,
 $$
@@ -119,8 +181,8 @@ and stationarity for every $\delta\tilde\Xi^{*}$ is $\mathcal E=0$, because $\ma
 **The worked case.** For the quadratic functional of §*The relativistic field*, $\mathcal L=+\sum_{\imath}(\partial_{\imath}\xi^{*})(\partial_{\imath}\xi)+m_0^{2}\xi^{*}\xi$ with $m_0:=2\pi\nu_m$, the two steps are one derivative and one integration by parts,
 
 $$
-\delta S=\int d^{4}r\sum_{\imath}(\partial_{\imath}\delta\xi^{*})(\partial_{\imath}\xi)+m_0^{2}\int d^{4}r\,\delta\xi^{*}\xi
-=-\int d^{4}r\,\delta\xi^{*}\Bigl(\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi\Bigr) ,
+\delta S=\frac{1}{c}\int_{\Omega} d^{4}r_{\Phi}\sum_{\imath}(\partial_{\imath}\delta\xi^{*})(\partial_{\imath}\xi)+\frac{m_0^{2}}{c}\int_{\Omega} d^{4}r_{\Phi}\,\delta\xi^{*}\xi
+=-\frac{1}{c}\int_{\Omega} d^{4}r_{\Phi}\,\delta\xi^{*}\Bigl(\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi\Bigr) ,
 $$
 
 the second equality discarding the surface term of §*The boundary term*. So stationarity is $\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi=0$, that is $(\Box_\Phi-m_0^{2})\xi=0$ by the identification $\sum_{\imath}\partial_{\imath}^{2}=\Box_\Phi$ of the conventions. **Nothing else is used**: no assumption about the algebra beyond the product, and no sign that is not the i of the temporal coordinate.
@@ -147,7 +209,7 @@ The tensor is **not** $\delta_{\imath\jmath}\delta_{\rho\sigma}$, and §*The gen
 Carrying the integration by parts without discarding the surface term leaves
 
 $$
-\delta S=\int\bigl(\text{Euler–Lagrange}\bigr)\,\delta\tilde\Xi^{*}\,d^{4}r+\oint_{\partial\Omega}\sum_{\imath}\mathrm{Sc}\Bigl[\overline{\bigl(\partial\tilde\Xi/\partial R_{\imath}\bigr)}\,\delta\tilde\Xi^{*}\Bigr]n_{\imath}\,d\Sigma ,
+\delta S=\frac{1}{c}\int_{\Omega}\bigl(\text{Euler–Lagrange}\bigr)\,\delta\tilde\Xi^{*}\,d^{4}r_{\Phi}+\frac{1}{c}\oint_{\partial\Omega}\sum_{\imath}\mathrm{Sc}\Bigl[\overline{\bigl(\partial\tilde\Xi/\partial R_{\imath}\bigr)}\,\delta\tilde\Xi^{*}\Bigr]n_{\imath}\,d\Sigma ,
 $$
 
 and the two terms say different things: the first vanishes for interior variations and gives the equation, the second vanishes for the variations the problem admits and gives the boundary condition. **One word covers three different objects here, and they should be kept apart.**
@@ -257,7 +319,7 @@ The mass shell is the biquaternion-norm statement $\langle\tilde{P}_{\Phi}\rangl
 For a complex field the framework uses the Hermitian pairing, and the relativistic scalar field of the series is the complex biquaternion $\tilde{Ξ} = \xi\,e_t \in \mathbb{B}_{C}$. Its action is
 $$
 \boxed{\;
-S[\tilde{Ξ}] = \int\mathcal{L}\,d^4r ,
+S[\tilde{Ξ}] = \frac{1}{c}\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi} ,
 \qquad
 \mathcal{L} = +\,\mathrm{Sc}\!\left[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde{Ξ}\bigr)\right] + (2\pi\nu_m)^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]\;},
 $$
@@ -329,7 +391,7 @@ Three features of the sign structure are worth extracting. In the real coordinat
 
 For the electromagnetic field the action is the standard one,
 $$
-S_{\mathrm{Maxwell}} = -\frac14\int \sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\,d^4r ,
+S_{\mathrm{Maxwell}} = -\frac{1}{4c}\int_{\Omega} \sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\,d^{4}r_{\Phi} ,
 $$
 and in terms of the field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ of the companion *Maxwell's Equations in the Biquaternionic Formulation* its Lagrangian density is the biquaternion norm
 $$
@@ -342,7 +404,7 @@ so that the real and imaginary parts of the single complex invariant carry the t
 
 **The variation, with the two steps written out.** Since $\tilde F=c\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}\bigr)$ is linear in the potential, $\delta\mathcal L_{\mathrm{Maxwell}}=-\frac12\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta F_{\imath\jmath}$ and $\delta F_{\imath\jmath}=\partial_{\imath}\delta A_{\jmath}-\partial_{\jmath}\delta A_{\imath}$. One integration by parts gives
 $$
-\delta S_{\mathrm{Maxwell}}=\int\sum_{\imath,\jmath}\Bigl(\partial_{\imath} F_{\imath\jmath}\Bigr)\delta A_{\jmath}\,d^4r-\oint_{\partial\Omega}\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta A_{\jmath}\,n_{\imath}\,d\Sigma ,
+\delta S_{\mathrm{Maxwell}}=\frac{1}{c}\int_{\Omega}\sum_{\imath,\jmath}\Bigl(\partial_{\imath} F_{\imath\jmath}\Bigr)\delta A_{\jmath}\,d^{4}r_{\Phi}-\frac{1}{c}\oint_{\partial\Omega}\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta A_{\jmath}\,n_{\imath}\,d\Sigma ,
 $$
 so stationarity for variations vanishing on the surface is $\sum_{\imath}\partial_{\imath} F_{\imath\jmath}=0$: the inhomogeneous Maxwell pair with zero source. **The other pair is not an equation of motion.** $\partial_{\imath} F_{\jmath\sigma}+\partial_{\jmath} F_{\sigma\imath}+\partial_\sigma F_{\imath\jmath}=0$ is the Bianchi identity, and it holds because $\tilde F$ is a curl of $\tilde A_\Phi$ and not because of any stationarity — a fact the companion *The Minimal Coupling in Biquaternionic Form* states for the same reason. The surface term is the flux of the field through the boundary, and the data it fixes — the incoming and outgoing radiation — is the classical boundary condition of §*The stationary-action principle*.
 
@@ -350,7 +412,7 @@ so stationarity for variations vanishing on the surface is $\sum_{\imath}\partia
 
 The Dirac and massless Maxwell actions are first order, and their Lagrangians are built from the gradient rather than from the d'Alembertian. **The explicit functional is the companion's**, and it is worth writing here because it is the one place where the two parts of an element carry different derivatives:
 $$
-S_{\mathrm{Dirac}}=\mathcal{N}\int d^{4}r\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr] ,
+S_{\mathrm{Dirac}}=\frac{\mathcal{N}}{c}\int_{\Omega} d^{4}r_{\Phi}\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr] ,
 $$
 with $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ the two parts of one element. The prefactor $\mathcal{N}$ is an overall normalisation of the density: it multiplies the action and not the equation, and its value belongs to the quantum: it is fixed where the action quantum is declared, and nowhere earlier. The two kinetic terms are diagonal in the parts and carry conjugate gradients; the mass term is off-diagonal, which is what makes it a chirality flip rather than a modulus.
 
@@ -361,6 +423,46 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R ,
 $$
 whose massless limit is the pair $\tilde\nabla_\Phi\tilde\Xi_R=0$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$. **The kernel of the first-order action is the biquaternion-valued Green's function of the operator article**: the first-order action inverts $\tilde\nabla_\Phi$, the second-order action inverts $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and the two operators differ by one application of the conjugate gradient. What belongs to this article is that the first-order functionals are functionals of the gradient, that their Euler–Lagrange operators are the first-order kernels, and that the mass that can appear in them is off-diagonal; the solution theory is the companion's.
+
+## The Five Rungs
+
+**The article is general, and the worked case is the scalar.** That is not a defect — a general statement needs a first column — but it leaves a reader unable to tell, from the general statement alone, what its symbols denote at the other four rungs. **This section is the one table that answers the question**, and it is the table the category's one-carrier articles point at when they say *the scalar column is worked here*. It is the object side of the five-by-five matrix in [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html): that matrix is the fluid side, read across as five steps; this table is the object side, read across as five columns of one symbol.
+
+**What the table is for, in three uses.**
+
+1. **A general article says which column it works.** *"The scalar column is worked here; the other columns are in the dictionary"* is a complete scope sentence, and it is the sentence the one-carrier articles of this category were missing.
+2. **A reader substitutes a rung.** Take any general display, replace each symbol by its row entry at the rung of interest, and the display either parses or fails. **The failure is the information**: it names the object the rung does not have.
+3. **A new Lagrangian is placed.** A sixth column is filled by answering the same rows, and a row that cannot be filled is the rung's obstruction — the way the Proca rung cannot fill the *unconstrained momentum* row and the matrix rung cannot fill the *base-valued flow* row.
+
+**What the table is not.** It is not a derivation and it does not replace the band articles. **The entries state the *kind* of object each symbol denotes, not its formula**; the formulas live in the articles the last row names. A reader who wants the Klein–Gordon conjugate momentum in closed form goes to [Hamiltonian Field Theory in Biquaternionic Form](hamiltonian-field-theory-in-biquaternionic-form.html); a reader who wants to know what *the conjugate momentum* means at the Dirac rung reads the fourth column below.
+
+| symbol | Schrödinger | Klein–Gordon | Dirac | Proca | $\mathrm{SU}(4)$ |
+|---|---|---|---|---|---|
+| **the field (S2's word)** | $\varrho e^{i\theta}\varepsilon e_t$ | $\varrho e^{i\theta}\varepsilon e_t$ | $\varrho e^{i\theta}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | $\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ | $U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ |
+| **the invariant density** | $\lVert\tilde\Xi\rVert^{2}$; in the word, $2r^{2}\cosh\theta_{\mathrm{rpd}}$ | $\lVert\tilde\Xi\rVert^{2}$ | $\tilde\Xi^{\dagger}\tilde\Xi$: scalar part the number density, the rest the spin density | $\sum_{\imath}\varepsilon_{\imath}A^{*}_{\imath}A_{\imath}$ | the four eigenvalues $\rho_{1},\dots,\rho_{4}$ of $P$ |
+| **the flow** | $\vec\nabla_\Phi S/m$, a gradient | $\partial_{\imath}S/m$, a four-gradient | the frame's direction, transported by the rotor | the direction $u_{\imath}=A_{\imath}/\varrho$ | the internal $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ |
+| **the conjugate momentum** | $i\tilde\Xi^{*}$: no independent momentum | $\pi=\left(\partial\xi/\partial r'_t\right)^{*}$, an independent field | the first-order bilinear; $\pi-i\tilde\Xi^{\dagger}\approx0$ is a constraint | $\pi_{0}=0$; $\pi_{\imath}=-F_{0\imath}^{*}$, three independent components | $\Pi=\left(D_{t}\Xi\right)^{\dagger}$ in the matter directions; the connection's momenta constrained |
+| **the Legendre transform** | vanishing Hessian; the kinetic matrix replaces it | regular on the pair $(\xi,\pi)$ | vanishing Hessian; first order throughout | rank three of four: one primary constraint | regular in the matter directions, singular in the fifteen connection directions |
+| **the constraint count** | none; the four momenta $p_{r},p_{\theta_{\mathrm{rpd}}}$ vanish | none | eight second-class: four degrees of freedom | two second-class: three degrees of freedom | fifteen first-class: fifteen degrees of freedom |
+| **the bracket** | the canonical bracket on $(\tilde\Xi,i\tilde\Xi^{*})$ | the field Poisson bracket, integrated over space | the Dirac bracket, then the anticommutator | the Dirac bracket on the constrained surface | the bracket with the trace pairing, projected by the Gauss laws |
+| **the pressure** | $p(\rho_{\mathrm{num}},\beta)$ | $p(\rho_{\mathrm{num}},\beta)$ | the trace of the stress; the spin part is separate | the trace of the stress; the polarization part is separate | $\mathrm{Tr}$ of the matrix stress |
+| **the chemical potential** | $\mu_{\mathrm{chm}}=-\partial_{t'}S$ | $\mu_{\mathrm{chm}}=-\partial_{t'}S$ | $\mu_{\mathrm{chm}}$ plus the spin potential | $\mu_{\mathrm{chm}}$ plus the polarization potential | four, one per diagonal phase of $\mathrm{U}(1)^{4}$ |
+| **the independent thermal data** | $(\rho_{\mathrm{num}},\beta)$ | $(\rho_{\mathrm{num}},\beta)$ | density, spin polarization, $\beta$ | density, polarization, $\beta$ | four densities, the frame, $\beta$ |
+| **the force slot** | Euler, with the quantum force | Euler, with $\gamma^{-1}$ | the spin fluid's acceleration | Euler, projected onto two components | a momentum balance; the commutator, not a contraction |
+| **the pairing** | $\mathrm{Sc}(\tilde Q^{*}\tilde Q)$ | $\mathrm{Sc}(\tilde Q^{*}\tilde Q)$ | the spinor form $\tilde\Xi^{\dagger}\tilde\Xi$ | the vector form $\sum_{\imath}\varepsilon_{\imath}A^{*}_{\imath}A_{\imath}$ | $\mathrm{Tr}$ |
+| **where it is computed** | *Schrödinger fluid equations* | *Klein–Gordon fluid equations* | *Spin-half fluid equations* | *Charged spin-one fluid equations* | *The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action* |
+
+**Read a row and the rungs differ; read a column and it is one rung's data.** The two hardest rows are the two ends. **The flow row fails at the matrix rung for the reason S5 records**: the flow is internal, so it is a connection and not a velocity, and what the row's substitution produces is a balance. **The conjugate-momentum row fails at the Dirac and Proca rungs for the reason the Dirac–Bergmann algorithm records**: there is no unconstrained momentum to write, and what replaces it is a constraint plus a Dirac bracket.
+
+**How a general article uses the table.** **A universal article** — one whose stated result contains no carrier — uses the rows as definitions and needs no column. [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) is the model: the three requirements it states are requirements on the *pairing*, and the pairing row is filled differently at each rung without the requirements changing. **A one-carrier article** states its column and points here; *"the scalar column is worked here"* is accurate for the Hamiltonian, the Wigner function and the thermal state, and it is the sentence that turns an honest limitation into a usable general article. **An article that is a column by design** says so in its own title or first paragraph, and the table's last row points the reader to it: the two-fluid model, the spin fluid and the Frenkel condition are in this class, and they are not failures of generality but columns. **An article whose condition is a declared class** — a gauge connection, a spin-carrying fluid, a one-mode truncation, two dimensions — is general over that class, and the table does not apply to it row by row.
+
+**What the table does not decide, and the three limits are worth naming.**
+
+**It does not supply the matrix rung's thermodynamics.** The row entries name four densities, a frame and four potentials, and naming them is not an equation of state. **The matrix state's dynamics — how the four densities and the frame respond to a temperature — is a research problem and this table does not solve it.** It makes the problem visible, which is the reason the thermal section needs the table: the one-component articles can now say *which* column they are, and the matrix column is seen to be open rather than covered.
+
+**It does not unify the Proca and Dirac spin.** The two rows carry a polarization, and the two polarizations are not the same representation: the Dirac one is the rotor's, the Proca one is the vector's. A reader who copies the spin-half potential into the vector column gets an object of the wrong type, and the row's wording is what prevents the copy.
+
+**It does not decide which groups the algebra contains, and it does not fix the coefficients.** The density row is available for any compact group whose generators can be traced; whether $\mathbb{B}$ *contains* the group is the ceiling question, stated in [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) and not answered here. And the entries are kinds: the normalisations, the signs and the factors of $2\pi$ are the band articles' and are cited in the last row.
 
 ## Symmetries of the Action
 
@@ -438,7 +540,7 @@ The variational and the operator routes are two views of one structure. The acti
 
 ## Summary
 
-The relativistic action of the framework is a real scalar functional, $S = \int\mathcal{L}\,d^4r$, and the stationary-action principle, $\delta S = 0$ for variations vanishing on the boundary, derives the equations of motion from it. Reality and Lorentz invariance require the Lagrangian to be built from the framework's two invariant pairings, the bilinear $\mathrm{Sc}(\tilde Q_3^{\natural}\tilde{Q}_1) = \langle\tilde Q_3,\tilde{Q}_1\rangle_{\natural}$ and the Hermitian $\mathrm{Sc}(\tilde Q_3\tilde Q_1^{*})$; the elementary variation $\delta\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ}) = 2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Ξ}^{*}\delta\tilde{Ξ})$ was verified on random biquaternions.
+The relativistic action of the framework is a real scalar functional, $S = \frac{1}{c}\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$, and the stationary-action principle, $\delta S = 0$ for variations vanishing on the boundary, derives the equations of motion from it. Reality and Lorentz invariance require the Lagrangian to be built from the framework's two invariant pairings, the bilinear $\mathrm{Sc}(\tilde Q_3^{\natural}\tilde{Q}_1) = \langle\tilde Q_3,\tilde{Q}_1\rangle_{\natural}$ and the Hermitian $\mathrm{Sc}(\tilde Q_3\tilde Q_1^{*})$; the elementary variation $\delta\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ}) = 2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Ξ}^{*}\delta\tilde{Ξ})$ was verified on random biquaternions.
 
 **The principle is a system, not one equation.** Reality makes the Lagrangian a function of the field and its conjugate, so stationarity is a pair of conjugate equations read componentwise; for a central field the four components collapse to one, and for a general element they are four coupled equations with the constant tensor $\mathsf{K}$ between them. The Hermitian pairing is definite on the field; the kinetic term is nevertheless indefinite, because the contraction of two gradients carries the metric, and the overall minus in front of it is what leaves the energy positive. The boundary term selects the classical boundary condition and, with it, the causal kernels; the $i\epsilon$ prescription is a contour and not a fourth set of data.
 
@@ -451,7 +553,7 @@ whose four-velocity obeys $\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\t
 
 The field action is
 $$
-S = \int\left\{+\,\mathrm{Sc}\!\left[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde{Ξ}\bigr)\right] + (2\pi\nu_m)^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]\right\}d^4r ,
+S = \frac{1}{c}\int_{\Omega}\left\{+\,\mathrm{Sc}\!\left[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde{Ξ}\bigr)\right] + (2\pi\nu_m)^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]\right\}d^{4}r_{\Phi} ,
 $$
 whose Euler–Lagrange equation is $(\Box_\Phi - (2\pi\nu_m)^{2})\tilde{Ξ} = 0$ with $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, derived componentwise in §*The biquaternionic Euler–Lagrange equation* and checked on a discrete grid to second order, the residual falling by $4.00$ on the finest doubling. The Maxwell Lagrangian is the biquaternion norm of the field-strength biquaternion, $\mathcal{L}_{\mathrm{Maxwell}} = -\frac12\mathrm{Re}\,\mathrm{Sc}(\langle\tilde{F}\rangle_{\natural})$, whose one complex invariant carries both classical invariants, and the first-order Dirac and Maxwell actions are functionals of $(\tilde\nabla_\Phi)^{\natural}$ whose Euler–Lagrange operators are the first-order kernels of the operator article.
 
@@ -461,7 +563,10 @@ The symmetries of the action are the central phase, giving the material-sector c
 
 | Symbol | Meaning |
 |---|---|
-| $S = \int\mathcal{L}\,d^4r$ | Action; a real Lorentz scalar |
+| $S = \frac{1}{c}\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$ | Action; a real Lorentz scalar, of dimension $ML^{2}T^{-1}$ |
+| $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ | The measure: four lengths, of dimension $L^{4}$; the fourth coordinate is $r'_{t}=ct'$ and not a time |
+| $1/c$ | The conversion $TL^{-1}$ that stands once in front of the action and turns an energy times a length into an action |
+| $[\mathcal L]=ML^{-1}T^{-2}$ | The density's dimension: an energy per volume |
 | $\delta S = 0$ | Stationary-action principle; variations vanish on the boundary |
 | $\langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}$ | Quaternionic norm of the displacement; $=-dr'^2_t+d\vec r^{2}$ |
 | $S = -mc\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$ | Free relativistic particle action |
@@ -494,4 +599,7 @@ The symmetries of the action are the central phase, giving the material-sector c
 - James D. Bjorken and Sidney D. Drell, *Relativistic Quantum Fields* (McGraw–Hill, 1965), for the canonical stress–energy tensor and the conserved currents of the relativistic field theories.
 - Michael E. Peskin and Daniel V. Schroeder, *An Introduction to Quantum Field Theory* (Addison–Wesley, 1995), for the reality conditions on Lagrangians, the $i\epsilon$ prescription and its relation to the causal boundary conditions, and the Maxwell action.
 - Emmy Noether, "Invariante Variationsprobleme", *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen* (1918), for the original statement connecting the symmetries of an action to its conservation laws.
+- Companion articles of this series, for the two halves of the general statement: [The Complete Action of a Model](the-complete-action-of-a-model-the-integral-of-any-density.html), for the integral of any density — the measure, the conversion, the dimension, the zero and the five things the integral adds; and [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html), for which pairing the density may be written on.
+- Companion articles of this series, for the four declarations: [The Carrier Roster: Three Spins and No Fourth](the-carrier-roster-three-spins-and-no-fourth.html), [What a Group Can Accept: A Carrier Must Transform in a Representation](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html), [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html), [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html), and [What Invariance Cannot Decide](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html).
+- Companion articles of this series, for the order bound and the five rungs: [Ostrogradsky: Or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html), for the theorem and its proof; [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html), for the matrix this section's table is the object side of; and [Hamiltonian Field Theory in Biquaternionic Form](hamiltonian-field-theory-in-biquaternionic-form.html), for the conjugate momentum and the Legendre rows with the scalar column worked.
 - Companion articles of this series: [The Biquaternion D'Alembertian and Its Green's Functions](the-biquaternion-dalembertian-and-its-greens-functions.html), for the operator that the variation returns and for the several kernels that the boundary term selects; [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html), for the conserved currents and the stress–energy tensor that the symmetries of this action produce.

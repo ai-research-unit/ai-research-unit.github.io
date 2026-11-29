@@ -145,7 +145,7 @@ Note on the biquaternion expression. The component formula above is standard and
 
 ## The Action
 
-The action is one of the eight formulas listed at the end of this article and it is derived nowhere in it. The derivation, the variation that produces the worldline equation, and the Euler–Lagrange machinery are in [The Relativistic Particle and the Lagrangian: The Stationary-Action Principle](the-relativistic-particle-and-the-lagrangian-the-stationary-action-principle.html), §*The Relativistic Particle*. **Relativity states the objects and their motion; the action principle is apparatus**, and this article takes $\tilde P_{\Phi} = m\tilde V_{\Phi}$ as the definition of the four-momentum rather than as a consequence.
+The action is one of the eight formulas listed at the end of this article and it is derived nowhere in it. The derivation, the variation that produces the worldline equation, and the Euler–Lagrange machinery are in [The Relativistic Particle and the Lagrangian: The Stationary-Action Principle](the-lagrangian-of-a-model-four-declarations-fix-one-density.html), §*The Relativistic Particle*. **Relativity states the objects and their motion; the action principle is apparatus**, and this article takes $\tilde P_{\Phi} = m\tilde V_{\Phi}$ as the definition of the four-momentum rather than as a consequence.
 
 ## The Conserved Current
 

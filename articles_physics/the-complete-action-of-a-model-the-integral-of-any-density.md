@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The Lagrangian of a Model](the-relativistic-particle-and-the-lagrangian-the-stationary-action-principle.html) writes one real scalar density from a model's four declarations, and [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) says which pairing that density is written on. **What is added when the density is integrated over the four coordinates of the material four-position — and in what sense does the result carry the dimension of action, for any density and not for one model's?**
+**The question.** [The Lagrangian of a Model](the-lagrangian-of-a-model-four-declarations-fix-one-density.html) writes one real scalar density from a model's four declarations, and [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) says which pairing that density is written on. **What is added when the density is integrated over the four coordinates of the material four-position — and in what sense does the result carry the dimension of action, for any density and not for one model's?**
 
 **The answer.**
 
@@ -20,7 +20,7 @@ $$
 
 **Units.** Time, length and mass are kept as three separate dimensions, $M$, $L$ and $T$, and neither $c$ nor $h$ is set to one. **A dimension check made after setting $c=1$ and $h=2\pi$ is a check of the shortcut and not of the integral**, and the whole content of §*The Dimension of the Integral* would evaporate under it. The constant of action is written $\frac{h}{2\pi}$ and is never given a private name.
 
-**The metric and the weight.** The metric is the unit metric, $\delta_{\mu\nu}=(1,1,1,1)$, with four coefficients all $+1$. **The plain weight $\varepsilon=(1,-1,-1,-1)$ is a sign vector of the product and not a metric**: it stands inside every sum that contracts a four-vector with itself, it carries no inverse and no determinant, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$.
+**The metric and the weight.** The metric is the unit metric, $\delta_{\imath\jmath}=(1,1,1,1)$, with four coefficients all $+1$. **The plain weight $\varepsilon=(1,-1,-1,-1)$ is a sign vector of the product and not a metric**: it stands inside every sum that contracts a four-vector with itself, it carries no inverse and no determinant, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$.
 
 **The measure.** $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ is the product of the four coordinates of the material four-position
 
@@ -34,7 +34,7 @@ and each of the four is a length in metres. **The temporal coordinate is the len
 
 **The point.** The fields are read at the point $r$ — the four material coordinates that the measure integrates — so a density is $\mathcal L(r)$ and the integrand is a function of one point. **The corpus writes no $x$ for this point**: $x$ names one space coordinate, the fourth slot is $r'_{t}$, and it is never written $x^{0}$.
 
-**The four index letters.** $\mu$ and $\nu$ run over the four directions of the frame. **A derivative carries no subscript on its $\partial$**: every partial derivative is a fraction that names its variable, $\frac{\partial\mathcal L}{\partial r_{\mu}}$ or $\frac{\partial}{\partial r_{\mu}}\bigl(\frac{\partial\mathcal L}{\partial(\partial\tilde\Xi/\partial r_{\mu})}\bigr)$, with the index standing on the coordinate and never on the operator. Where a sum over $\mu$ needs one letter for all four denominators, the temporal one is written $r_{t}$ for the length $r'_{t}$, because the index names the direction and renames no coordinate.
+**The four index letters.** $\imath$ and $\jmath$ run over the four directions of the frame, as they do everywhere in the corpus. **A derivative carries no subscript on its $\partial$**: every partial derivative is a fraction that names its variable, $\frac{\partial\mathcal L}{\partial r_{\imath}}$ or $\frac{\partial}{\partial r_{\imath}}\bigl(\frac{\partial\mathcal L}{\partial(\partial\tilde\Xi/\partial r_{\imath})}\bigr)$, with the index standing on the coordinate and never on the operator. Where a sum over $\imath$ needs one letter for all four denominators, the temporal one is written $r_{t}$ for the length $r'_{t}$, because the index names the direction and renames no coordinate.
 
 **The brackets.** $[X]$ is the dimension of $X$. The same bracket over a field is a functional, $S[\tilde\Xi]$, and the two uses are told apart by what stands inside them.
 
@@ -183,17 +183,17 @@ so the equations of motion are the stationarity conditions of the integral and n
 **A variational principle.** Varying the field, $\tilde\Xi\mapsto\tilde\Xi+\delta\tilde\Xi$, and integrating by parts once,
 
 $$
-\delta S=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\left[\frac{\partial\mathcal L}{\partial\tilde\Xi}-\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\mu}}\bigr)}\right]\delta\tilde\Xi
-\;+\;\frac{1}{c}\int_{\partial\Omega}d^{3}\sigma_{\mu}\;n_{\mu}\,\varepsilon_{\mu}\,\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\mu}}\bigr)}\,\delta\tilde\Xi ,
+\delta S=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\left[\frac{\partial\mathcal L}{\partial\tilde\Xi}-\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\imath}}\bigr)}\right]\delta\tilde\Xi
+\;+\;\frac{1}{c}\int_{\partial\Omega}d^{3}\sigma_{\imath}\;n_{\imath}\,\varepsilon_{\imath}\,\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\imath}}\bigr)}\,\delta\tilde\Xi ,
 $$
 
-with $n_{\mu}$ the outward normal of the boundary and $d^{3}\sigma_{\mu}$ its surface element. **For variations that vanish on $\partial\Omega$ the surface term is zero**, and $\delta S=0$ for every such variation gives
+with $n_{\imath}$ the outward normal of the boundary and $d^{3}\sigma_{\imath}$ its surface element. **For variations that vanish on $\partial\Omega$ the surface term is zero**, and $\delta S=0$ for every such variation gives
 
 $$
-\frac{\partial\mathcal L}{\partial\tilde\Xi}-\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\mu}}\bigr)}=0 ,
+\frac{\partial\mathcal L}{\partial\tilde\Xi}-\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\imath}}\bigr)}=0 ,
 $$
 
-the Euler–Lagrange equation. **This is the step at which the density's own content becomes an equation**, and it is the only use the integral is put to classically. The derivation is [The Lagrangian of a Model](the-relativistic-particle-and-the-lagrangian-the-stationary-action-principle.html)'s, and it is repeated here in one display because the surface term is needed below.
+the Euler–Lagrange equation. **This is the step at which the density's own content becomes an equation**, and it is the only use the integral is put to classically. The derivation is [The Lagrangian of a Model](the-lagrangian-of-a-model-four-declarations-fix-one-density.html)'s, and it is repeated here in one display because the surface term is needed below.
 
 **A phase.** The quantum weight is $e^{2\pi iS/h}$, and it exists only for the integral: a density has no phase, so no local object can be weighted. **The two ways of reading the phase are the same statement**: as $2\pi S/h$ it counts cycles, as $iS/(h/2\pi)$ it is an imaginary action divided by a constant of the same dimension, and the equality of the two is $[S]=[h]$.
 
@@ -214,13 +214,13 @@ and the sum is exact because the integral is. **The density is additive pointwis
 **The identity.** If a group of rows is a divergence,
 
 $$
-\mathcal L_{\mathrm{div}}=\sum_{\mu}\varepsilon_{\mu}\frac{\partial V_{\mu}}{\partial r_{\mu}},
+\mathcal L_{\mathrm{div}}=\sum_{\imath}\varepsilon_{\imath}\frac{\partial V_{\imath}}{\partial r_{\imath}},
 $$
 
 then
 
 $$
-\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{\mathrm{div}}=\frac{1}{c}\int_{\partial\Omega}d^{3}\sigma_{\mu}\;n_{\mu}\,\varepsilon_{\mu}V_{\mu},
+\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{\mathrm{div}}=\frac{1}{c}\int_{\partial\Omega}d^{3}\sigma_{\imath}\;n_{\imath}\,\varepsilon_{\imath}V_{\imath},
 $$
 
 by Gauss, and the right-hand side is a functional of the boundary values only. **So a divergence can be added to a density without changing the equations of motion**, and two densities that differ by a divergence are called equivalent.
@@ -232,7 +232,7 @@ by Gauss, and the right-hand side is a functional of the boundary values only. *
 **The zero is not always free to be chosen arbitrarily, and that is the case worth stating.** Suppose a density's integral takes values in a discrete set rather than a continuum. Then the additive constant is fixed by the requirement that the set be the integers, and the one density that does this is the topological density,
 
 $$
-\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\sum_{\mu}\varepsilon_{\mu}\frac{\partial K_{\mu}}{\partial r_{\mu}}\;\propto\;n,
+\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\sum_{\imath}\varepsilon_{\imath}\frac{\partial K_{\imath}}{\partial r_{\imath}}\;\propto\;n,
 \qquad n\in\mathbb{Z},
 $$
 
@@ -340,7 +340,7 @@ $$
 | $\mathcal L$ | the Lagrangian density: one real scalar on the material frame, of dimension $ML^{-1}T^{-2}$, an energy per volume |
 | $S$, $S[\tilde\Xi]$ | the action: the integral of $\mathcal L$ over $\Omega$, of dimension $ML^{2}T^{-1}$; a functional of the configuration |
 | $r_{\Phi}=(r'_{t},r_{x},r_{y},r_{z})$ | the material four-position, four lengths; $r'_{t}=ct'$ is the fourth, and the corpus writes no $x$ and no $x^{0}$ for it |
-| $\Omega$, $\partial\Omega$ | the region integrated over and its boundary; $n_{\mu}$ the outward normal, $d^{3}\sigma_{\mu}$ the surface element |
+| $\Omega$, $\partial\Omega$ | the region integrated over and its boundary; $n_{\imath}$ the outward normal, $d^{3}\sigma_{\imath}$ the surface element |
 | $d^{4}r_{\Phi}$ | the measure, of dimension $L^{4}$, written $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ |
 | $1/c$ | the conversion carrying $TL^{-1}$; $c$ is never set to one, and it turns an energy times a length into an action |
 | $h$, $h/2\pi$ | the action quantum and the reduced action quantum, both $ML^{2}T^{-1}$; $2\pi S/h$ is a pure number |
@@ -352,7 +352,7 @@ $$
 
 ## Further Reading
 
-- [The Lagrangian of a Model](the-relativistic-particle-and-the-lagrangian-the-stationary-action-principle.html) — the density's four declarations, the shape every density has, and the Euler–Lagrange equation whose surface term §*What the Integral Adds* repeats.
+- [The Lagrangian of a Model](the-lagrangian-of-a-model-four-declarations-fix-one-density.html) — the density's four declarations, the shape every density has, and the Euler–Lagrange equation whose surface term §*What the Integral Adds* repeats.
 - [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) — which pairing the density is written on, and why the integral receives a real scalar and never an element.
 - [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html) and [The Complete Action of the Primordial Model](the-complete-action-of-the-primordial-model-the-integral-of-the-density.html) — the two instances worked through in full, each with its own rows and its own five checks.
 - [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) and [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) — the two densities this article integrates.

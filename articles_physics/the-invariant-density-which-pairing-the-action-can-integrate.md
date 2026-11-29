@@ -210,7 +210,7 @@ are both linear and both invertible, and they behave differently under the trace
 
 **What this article hands forward, in one sentence.** The pairing decides whether a density is a *scalar*; it does not decide whether a term is *allowed*, because a term can be perfectly integrable and still not be invariant — and that is [the next filter but one](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html)'s question. **The two questions are different, and the corpus's phrases for them have been running together.**
 
-**Where the article stood before the section existed.** It was the first entry inside *The Lagrangian*, and the reason it is now its own section's hub is that every claim here is a precondition of writing a Lagrangian rather than a property of one. **Nothing in the article changed when it moved except this section**, which exists to say what it is the hub of.
+**Where the article stood before the section existed.** It was the first entry inside the section now named *The Density and the Action*, and the reason it is now its own section's hub is that every claim here is a precondition of writing a Lagrangian rather than a property of one. **Nothing in the article changed when it moved except this section**, which exists to say what it is the hub of.
 
 ## Summary
 

@@ -458,7 +458,7 @@ The identity is the square of the chiral pair $\tilde\nabla_{\mathrm{gco},\Phi}\
 ## Further Reading
 
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) — the origin of the connection, the transformation law, the covariance, and the curvature identity inherited here.
-- [The Relativistic Particle and the Lagrangian: The Stationary-Action Principle](the-relativistic-particle-and-the-lagrangian-the-stationary-action-principle.html) — the Lagrangian that §*Does the Action Decide?* minimally couples and varies, with the sign convention used there.
+- [The Relativistic Particle and the Lagrangian: The Stationary-Action Principle](the-lagrangian-of-a-model-four-declarations-fix-one-density.html) — the Lagrangian that §*Does the Action Decide?* minimally couples and varies, with the sign convention used there.
 - [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html) — the current whose gauged version is the natural companion to this article, and the charge density $J_t=ic\rho$ whose reality is the same cancellation as the one-form's.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html) — the potential, the field strength, the scalar part $S$, and the Maxwell equation.
 - [The Field-Strength Biquaternion and Its Invariants](the-field-strength-biquaternion-and-its-invariants.html) — the invariant content of $\tilde{F}$, which this article uses but does not develop.

@@ -71,6 +71,10 @@ REDIRECTS = {
         "the-symmetry-group-su4-of-the-primordial-model",
     ("physics", "the-lagrangian-and-the-primordial-force"):
         "the-lagrangian-and-the-primordial-model",
+    ("physics", "the-relativistic-particle-and-the-lagrangian-the-stationary-action-principle"):
+        "the-lagrangian-of-a-model-four-declarations-fix-one-density",
+    ("physics", "the-rung-dictionary-what-the-general-symbols-mean-at-each-rung"):
+        "the-lagrangian-of-a-model-four-declarations-fix-one-density",
 }
 
 REDIRECT_STUB = """<!DOCTYPE html>
