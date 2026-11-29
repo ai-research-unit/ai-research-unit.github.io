@@ -77,6 +77,63 @@
 \boxed{\;\text{truncation with error}\;\to\;\text{arrow}\;\to\;\text{known check}\;\to\;\text{named failure}\;}
 $$</p>
 <p><strong>Why four and not one.</strong> An error bar alone says how wrong the answer might be; it does not say what the answer is. The arrow says what was discarded and therefore what the answer should be. The check says whether the arrow was drawn correctly, by comparing against a case that is already known independently. The failure says where the corner ends, which is the information a reader needs in order to know whether the corner applies to the problem in front of them.</p>
+<h2 id="the-operation-the-discipline-governs">The Operation the Discipline Governs</h2>
+<p><strong>The four requirements below all attach to one subtraction, printed before it is disciplined.</strong> The general display is $\mathcal L^{(4)}$ of <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">the lattice</a>, and every corner of this section is</p>
+<p>$$
+\mathcal L_{\mathrm{corner}}=\mathcal L^{(4)}-\mathcal L_{\mathrm{discarded}} .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>$\mathcal L_{\mathrm{discarded}}$</th>
+<th>$\mathcal L_{\mathrm{corner}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>nothing</td>
+<td>$\mathcal L^{(4)}$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>the loop sum $\sum_{n\ge1}\hbar^n\mathcal L_n$, which is not a set of terms of $\mathcal L$</td>
+<td>$\mathcal L^{(4)}$ at its tree value</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>the lower Dirac component and $\mathcal O(v^2/c^2)$ of the upper</td>
+<td>a Pauli row with spin–orbit</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>the antiparticle half and $\mathcal O(v^2/c^2)$</td>
+<td>$\mathcal L_{\mathrm{NRQED}}$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>everything off the extremal path</td>
+<td>the eikonal phase</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$\sum_{d\ge5}\Lambda^{4-d}C_i\mathcal O_i$</td>
+<td>$\mathcal L^{(4)}$</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$-\dfrac{\hbar^2}{8m}\dfrac{(\nabla\rho)^2}{\rho}$</td>
+<td>the fluid Lagrangian</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>the expansion itself, not a term</td>
+<td>$\mathcal L^{(4)}$, unexpanded</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Requirement one is a statement about the third column, and the two columns before it say why it cannot always be read the same way.</strong> The error is the size of what the second column holds, measured against what the third holds. For cases $3$–$7$ that is a ratio of terms and the error is a power of the corner's coordinate, which is what the article's error bars compute. For case $2$ the second column holds no term of $\mathcal L$ at all — a loop is a correction to a coefficient — so its error is a power of $\alpha$ and not the size of a deleted term. For case $8$ the second column is empty and the first requirement has nothing to attach to, which is why that corner's entry in the ledger is a refusal and not a number.</p>
 <h2 id="the-four-requirements">The Four Requirements</h2>
 <p><strong>Each requirement, and the failure mode it excludes.</strong></p>
 <div class="table-scroll"><table>

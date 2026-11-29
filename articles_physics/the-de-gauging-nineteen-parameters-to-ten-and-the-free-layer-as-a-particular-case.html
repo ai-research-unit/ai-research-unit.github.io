@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The Complete Lagrangian is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen parameters. The Approximation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case"><strong>De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> <a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian</a> is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen parameters. <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a> reaches its eight corners by moving six expansion coordinates, and every one of those moves preserves the parameter count. <em>Biquaternion Universe Force-Free</em> is reached by a move of a different kind — de-gauging, every coupling set to zero along the one ray that holds the masses — and that move does not preserve the count. It takes nineteen parameters to ten. <strong>The free layer is therefore a particular case of the general display, and not a corner of the lattice beside it.</strong></p>
+<p><strong>The general case has a name, and the name carries an order.</strong> The display is the dimension-four term of the SMEFT Lagrangian, so the sentence above is exact only once its order is printed: the free layer is a particular case of <strong>SMEFT at its leading order</strong>, reached by the ray from $\mathcal L^{(4)}$ and not from the tower. <a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian</a> states why the order is load-bearing — the tower above dimension four is blind to the couplings, so the truncation has to be taken first — and this article uses that result without restating it. <strong>"Particular case of the general display" and "particular case of SMEFT" are the same claim at two levels of naming</strong>, and the second is the one a reader arriving from the SMEFT category needs.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\kappa\to0\ \text{along}\ v\to\infty:\qquad 49\to29\ \text{rows},\quad 53\to0\ \text{vertices},\quad 20\to10\ \text{blocks},\quad 19\to10\ \text{parameters}\;}
+$$</p>
+<p><strong>The one-line statement.</strong> Four of the eight lines survive, and they are the four free Lagrangian <em>types</em>. The display that the ray leaves is not yet the category — it keeps the Standard Model's field multiplicities — so the article closes the gap with two further steps that change no parameter.</p>
+<p><strong>Why this article exists.</strong> The lattice's six coordinates are <em>expansions</em>: a ratio is small, a series is truncated, an error is a power of the ratio. De-gauging is not an expansion. Nothing is small, no series is truncated, and the error is not a power — it is the size of the interaction one has chosen to call zero. A reader who has been told that every particular case is a corner of the lattice will therefore look for the free layer in the lattice and not find it, and the two ways out of that are the two errors this article exists to prevent: calling the free layer a ninth corner, which it is not, or calling it a different theory, which it is not either.</p>
+<p><strong>What the article does.</strong> It separates the two kinds of move (§<em>Two Kinds of Move</em>). It states the limit and shows that it is a ray and not a projection (§<em>The Move, and Why It Is a Ray</em>). It runs the ray over all forty-nine rows and prints what survives and at what rate (§<em>The Four Counts</em>). It writes the layer's Lagrangian, states what the ray leaves in it, and closes the remaining distance to the category by a field-content truncation and the dictionary (§<em>The Lagrangian of the Layer</em>). It identifies the survivors as the four free Lagrangian types line by line, and states the one line on which the correspondence is inclusion rather than identity (§<em>Four of the Eight Lines</em>). It reconciles the parameter count against the corpus's own trichotomy (§<em>Nineteen to Ten</em>). It composes the move with each of the eight corners (§<em>Composition With Each Corner</em>). And it states what the layer cannot do, and what its radius is (§<em>What the Layer Cannot Do</em>).</p>
+<h2 id="two-kinds-of-move">Two Kinds of Move</h2>
+<p><strong>The lattice's own invariant is the number nineteen.</strong> <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a> states the reason in one sentence: every corner is reached by <em>discarding</em> — a loop, a component, a derivative, a non-perturbative sector — and discarding is the only operation that keeps the parameter count at nineteen. Discarding removes <em>terms from a computation</em>, never <em>constants from the theory</em>. Case 2 drops the loop and keeps all nineteen. Case 4 drops the positron and keeps all nineteen. Case 6 drops the tower above dimension four and keeps all nineteen. That invariance is what makes the eight corners one theory studied eight ways.</p>
+<p><strong>A move that changes nineteen cannot be a corner of the structure nineteen defines.</strong> De-gauging sets couplings to zero, and a coupling is one of the nineteen. The move is therefore not a discard inside the theory but a change of the theory's parameter space, and the two kinds must be kept apart on the page and not only in the reader's head.</p>
+<p><strong>The two kinds, side by side.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Expansion coordinate</th>
+<th>Specialisation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it moves</td>
+<td>a dimensionless ratio</td>
+<td>a parameter's value</td>
+</tr>
+<tr>
+<td>What it discards</td>
+<td>terms of a series</td>
+<td>a term of the Lagrangian</td>
+</tr>
+<tr>
+<td>Its error</td>
+<td>the first neglected term, a power of the ratio</td>
+<td>the size of the coefficient set to zero</td>
+</tr>
+<tr>
+<td>Its parameter count</td>
+<td>nineteen, unchanged</td>
+<td>changed</td>
+</tr>
+<tr>
+<td>Its name in the lattice</td>
+<td>a corner</td>
+<td>not a corner</td>
+</tr>
+<tr>
+<td>The corpus's instances</td>
+<td>the six coordinates</td>
+<td>de-gauging</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The six are not diminished by de-gauging.</strong> The lattice's arithmetic — six coordinates, eight corners, two pairs of limits that do not commute — is correct as it stands, and this article adds no coordinate to <em>it</em>. What it adds is the other axis, the one along which the general display is <em>specialised</em> rather than <em>expanded</em>, and the free layer is the point of that axis at the far end.</p>
+<p><strong>Why the free layer is the far end and not a middle value.</strong> A specialisation can be partial: one may set $\alpha_s$ to zero and keep $e$, and obtain a theory with electromagnetism and no strong force, which belongs to neither end. The free layer is the point at which <em>every</em> internal coupling is zero, and its own article states that as the definition: the category is the free layer of the series, "with every internal coupling set to zero." There is no further specialisation available along this axis, which is why the free layer is a face of the parameter space and not a point inside it.</p>
+<h2 id="the-move-and-why-it-is-a-ray">The Move, and Why It Is a Ray</h2>
+<p><strong>The naive form, and why it fails.</strong> The broken phase's internal couplings are $g_s$, $e$ and $\theta_W$ — or, in the symmetric parametrisation, $g_s$, $g$ and $g_{\mathrm Y}$. Set them to zero and read the display: rows $1$–$4$ keep their quadratic curvatures, rows $13$–$24$ keep their kinetics, and every coupling-proportional row dies. That much is right.</p>
+<p><strong>What fails is the masses, and it fails because in this phase they are not independent.</strong> The corpus prints the four relations:</p>
+<p>$$
+M_W=\frac{gv}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v,\qquad m_f=\frac{y_f v}{\sqrt2}.
+$$</p>
+<p><strong>At fixed $v$ and fixed $\varpi_{\mathrm{cpl}}$, sending the couplings to zero sends the masses to zero.</strong> The result is a <em>massless</em> free theory: free Maxwell, free Yang–Mills, free massless Dirac, free massless Klein–Gordon. That is not the free layer. The free layer has a free <strong>Proca</strong> equation and a free <strong>massive</strong> Dirac equation, and its own articles are built on $\nu_m=\frac{mc}{h}\neq0$ throughout.</p>
+<p><strong>So the limit is not a point but a ray.</strong> Send the couplings to zero <em>and</em> the vacuum value to infinity, at fixed masses:</p>
+<p>$$
+g,\;g_{\mathrm Y},\;y_f,\;\varpi_{\mathrm{cpl}}\longrightarrow0,
+\qquad
+v\longrightarrow\infty,
+\qquad
+\text{with}\quad gv,\quad y_fv,\quad \sqrt{\varpi_{\mathrm{cpl}}}\,v\ \ \text{held fixed}.
+$$</p>
+<p><strong>Every coefficient of every interaction is then a ratio of a held mass to a runaway $v$, and every one of them vanishes.</strong> The two-vector rows $48$ and $49$ hold because their coefficients are $M_W^2$ and $M_Z^2$, not $g^2$. The fermion masses hold because $m_f=y_fv/\sqrt2$ is the held combination. The Higgs mass holds because $m_h=\sqrt2\varpi_{\mathrm{cpl}}^{1/2}v$ is held.</p>
+<p><strong>The order of $g$ and $v$ is the whole difference, and this is the article's exact statement.</strong> Take $g\to0$ first at fixed $v$ and the Proca mass goes with it. Take $v\to\infty$ first at fixed $g$ and the theory does not exist, since $v$ is the scale of the condensate and the couplings have not been sent anywhere. Only the correlated path reaches the free layer, and the path is part of the result — the same lesson <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">the lattice</a> draws for its own two pairs of limits, arrived at a third way.</p>
+<p><strong>What the ray does to the condensate.</strong> In the limit the condensate's expectation value is infinite and its couplings are zero, so no condensate survives as a physical object: the layer has a mass parameter per field and no vacuum that produced it. That is why <a href="the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html">the unitary-gauge image</a> assigns rows $48$ and $49$ no ancestor term, and the free layer is the corner in which that assignment is visible as a statement about parameters rather than as a remark about lineage.</p>
+<h2 id="the-four-counts">The Four Counts</h2>
+<p><strong>Run the ray over all forty-nine rows, group by group.</strong> Each dying row is printed with its coefficient and the rate at which it goes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rows</th>
+<th>Piece</th>
+<th>Coefficient</th>
+<th>Under the ray</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$–$4$</td>
+<td>four curvatures</td>
+<td>$1$</td>
+<td><strong>survives</strong>, quadratically</td>
+</tr>
+<tr>
+<td>$5$, $6$</td>
+<td>$h$ kinetic, $h$ mass</td>
+<td>$1$, $m_h^2$</td>
+<td><strong>survives</strong></td>
+</tr>
+<tr>
+<td>$7$, $8$</td>
+<td>$hWW$, $hZZ$</td>
+<td>$2M_W^2/v$, $M_Z^2/v$</td>
+<td>dies, $\mathcal{O}(1/v)$</td>
+</tr>
+<tr>
+<td>$9$, $10$</td>
+<td>$hhWW$, $hhZZ$</td>
+<td>$M_W^2/v^2$, $M_Z^2/2v^2$</td>
+<td>dies, $\mathcal{O}(1/v^2)$</td>
+</tr>
+<tr>
+<td>$11$, $12$</td>
+<td>$h^3$, $h^4$</td>
+<td>$m_h^2/2v$, $m_h^2/8v^2$</td>
+<td>dies, $\mathcal{O}(1/v)$</td>
+</tr>
+<tr>
+<td>$13$–$24$</td>
+<td>twelve fermion kinetics</td>
+<td>$1$</td>
+<td><strong>survives</strong></td>
+</tr>
+<tr>
+<td>$25$</td>
+<td>QCD</td>
+<td>$g_s$</td>
+<td>dies, $\mathcal{O}(g_s)$</td>
+</tr>
+<tr>
+<td>$26$</td>
+<td>QED</td>
+<td>$e$</td>
+<td>dies, $\mathcal{O}(e)$</td>
+</tr>
+<tr>
+<td>$27$, $28$</td>
+<td>charged currents</td>
+<td>$g/\sqrt2$</td>
+<td>dies, $\mathcal{O}(g)$</td>
+</tr>
+<tr>
+<td>$29$</td>
+<td>neutral current</td>
+<td>$g/\cos\theta_W$</td>
+<td>dies, $\mathcal{O}(g)$</td>
+</tr>
+<tr>
+<td>$30$–$38$</td>
+<td>nine fermion masses</td>
+<td>$m_f$</td>
+<td><strong>survives</strong></td>
+</tr>
+<tr>
+<td>$39$–$47$</td>
+<td>nine $h\bar ff$</td>
+<td>$m_f/v$</td>
+<td>dies, $\mathcal{O}(1/v)$</td>
+</tr>
+<tr>
+<td>$48$, $49$</td>
+<td>$W$ and $Z$ masses</td>
+<td>$M_W^2$, $M_Z^2$</td>
+<td><strong>survives</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The survivors are $4+2+12+9+2=29$ and the casualties are $6+5+9=20$.</strong> The two add to $49$, which is the check that no row was counted twice and none was missed.</p>
+<p><strong>The vertices do not merely shrink; they are the rows.</strong> The six gauge structures counted inside the curvatures are the $AAA$ and $AAAA$ terms, whose coefficients are $g_s$, $g$ and $g^2$, and the ray sends all six to zero. Every other vertex of the list was already a row — $hVV$ and $hhVV$ at rows $7$–$10$, $h^3$ and $h^4$ at $11$–$12$, $fAf$ at $25$–$29$, $h\bar ff$ at $39$–$47$ — and every one of those dies with its row. <strong>So the fifty-three is zero in the layer, and what remains is two-point only.</strong> A list with no three-point and no four-point structure is precisely a free list, and that is the structural content of the word <em>free</em>.</p>
+<p><strong>The blocks follow.</strong> Twenty blocks are $47-27$, the three folded sums costing $11+8+8$. The ray deletes the nine $h\bar ff$ rows outright, so the nine blocks they carried go with them, and the survivors fold as $29-11-8=10$. <strong>Twenty becomes ten</strong>, and the ten are the four curvatures, the two scalar rows, the two Proca rows, one folded fermion kinetic and one folded fermion mass — which is to say, the free list written as compactly as the general one.</p>
+<p><strong>One count, four movements.</strong> Rows, vertices, blocks and parameters all change, and they change together. That is the signature of a specialisation and the reason no expansion coordinate can mimic it: an expansion leaves all four fixed.</p>
+<h2 id="the-lagrangian-of-the-layer">The Lagrangian of the Layer</h2>
+<p><strong>Deleting the twenty interacting rows from the general display leaves one expression, and it is the layer's whole Lagrangian.</strong></p>
+<p>$$
+\mathcal L_{\mathrm{free}}=
+-\tfrac14\sum_a F^a_{\mu\nu}F^{a\mu\nu}
++\tfrac12\partial_\mu h\,\partial^\mu h-\tfrac12m_h^2h^2
++\sum_f\bar\psi_f\bigl(i\slashed\partial-m_f\bigr)\psi_f
++\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z^\mu
+$$</p>
+<p><strong>Four kinds of term and no vertex.</strong> The first is the four curvatures of rows $1$–$4$, each now a free Maxwell term because the $AAA$ and $AAAA$ pieces inside them carried $g_s$ or $g$ and are gone. The second is rows $5$ and $6$. The third is rows $13$–$24$ with the covariant derivative replaced by the plain one, together with the nine mass rows $30$–$38$, which carry no derivative and pass through unchanged. The fourth is rows $48$ and $49$ at their held masses.</p>
+<p><strong>The equations are four in kind, and the gauge sector splits into two classes rather than one.</strong></p>
+<p>$$
+\partial_\mu F^{a\mu\nu}=0\ \ (a=1,\dots,9),
+\qquad
+\partial_\mu W^{\mu\nu}+M_W^2W^\nu=0\ \ (W^\pm,\,Z),
+\qquad
+(\Box+m_h^2)h=0,
+\qquad
+(i\slashed\partial-m_f)\psi_f=0 .
+$$</p>
+<p><strong>The nine massless generators are the eight gluons and the photon; the three massive ones are $W^\pm$ and $Z$.</strong> Writing a single $\partial_\mu F^{a\mu\nu}=0$ over all twelve would hide that split, and the split is the whole content of rows $48$ and $49$: what the Proca mass does to a free equation is the one thing in this sector that the massless formula does not say.</p>
+<p><strong>What the display still carries is not the category, and the difference is a field count.</strong> The layer has twelve vector fields — eight gluons, $W^\pm$, $Z$, and the photon — twelve Dirac fields, nine of them massive, and one real scalar. The category has one massless vector, one Proca field, one Dirac field, one scalar. So</p>
+<p>$$
+\mathcal L_{\mathrm{free}}\;\supsetneq\;\mathcal L_{\text{Force-Free}},
+$$</p>
+<p><strong>and de-gauging alone does not close the gap.</strong> It removes every vertex and leaves the multiplicities where the Standard Model put them. Reaching the category needs two steps after the ray, neither of which is de-gauging:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the ray</td>
+<td>$g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ at $v\to\infty$, masses held: <strong>every vertex to zero</strong></td>
+</tr>
+<tr>
+<td>the field-content truncation</td>
+<td>the gluon octet and the surplus copies set to zero, leaving one field per spin: <strong>twelve vectors to two, twelve fermions to one</strong></td>
+</tr>
+<tr>
+<td>the dictionary</td>
+<td>the surviving real $h$ and complex $W$ read as biquaternion elements: <strong>the transcription into $\mathbb B$</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The category is therefore a sub-case of the layer, and the layer a sub-case of the display.</strong> The chain is</p>
+<p>$$
+\mathcal L_{\mathrm{SMEFT}}\xrightarrow{\ p/\Lambda\to0\ }\mathcal L^{(4)}\;\xrightarrow{\ \text{ray}\ }\;\mathcal L_{\mathrm{free}}\;\xrightarrow{\ \text{truncation}\ +\ \text{dictionary}\ }\;\mathcal L_{\text{Force-Free}},
+$$</p>
+<p><strong>and the middle arrow is this article's subject because it is the one that changes the count.</strong> The leading arrow removes the tower's parameters and belongs to <a href="local-and-low-energy-the-derivative-cut.html">Case 6</a>; the middle arrow changes the surviving ones from nineteen to ten; the trailing arrow changes no parameter's kind — reducing twelve vectors to two and twelve fermions to one removes copies, not couplings — which is why the ten is fixed by the ray and the truncation only reduces the number of species the ten is spread over.</p>
+<p><strong>The leading arrow cannot be moved to the right of the middle one, and that is not a detail of exposition.</strong> De-gauging acts on four couplings, so a tower written by hand is blind to it: the contact operators keep their vertices and the Higgs-multiplicity operators diverge as $v\to\infty$. <a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian</a> proves the point and shows the one reading in which the two operations do commute, namely a tower generated by the display's own fields, whose coefficients carry $g^2$. <strong>The order of the arrows is therefore part of the claim, and the display above prints it.</strong></p>
+<p><strong>The consequence, stated once.</strong> <em>Every equation of the force-free category is an Euler–Lagrange equation of the dimension-four SMEFT Lagrangian after de-gauging, restricted to the fields the category keeps.</em> The restriction is a selection of terms from a sum, not a change of any coefficient, so no equation acquires or loses a parameter on the way. <strong>The force-free layer is therefore a consequence of that Lagrangian and not an independent construction</strong>, and the derivation runs one way: from $\mathcal L^{(4)}$, through the ray, to $\mathcal L_{\mathrm{free}}$, to the four free equations, with each step leaving either the count fixed or the parameters untouched.</p>
+<p><strong>What the consequence does not cover, stated in the same breath.</strong> It does not give the category's <em>content</em> beyond its equations: the polar forms, the momentum-space forms, the free fluid of each spin and the $\mathrm{SU}(1)$ reading are rewritings and readings of those equations, and they are the category's own work rather than consequences of the display. <strong>The display yields the equations; the category supplies their vocabulary.</strong></p>
+<p><strong>Nothing in the display is small.</strong> There is no coefficient left whose size could serve as an error, which is why the layer has no radius (§<em>What the Layer Cannot Do</em>), and it is why the layer cannot be a corner of an <em>expansion</em> lattice however the corner is chosen.</p>
+<h2 id="four-of-the-eight-lines">Four of the Eight Lines</h2>
+<p><strong>The display is written in eight lines, and the ray deletes four of them entire.</strong> What it keeps is the article's one-line statement, and it is worth printing as a table because the correspondence is exact.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Rows in it</th>
+<th>What survives</th>
+<th>The free Lagrangian it becomes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$1$–$4$</td>
+<td>the four quadratic curvatures</td>
+<td>the free electromagnetic action, $-\tfrac14\sum FF$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$5,6,11,12$</td>
+<td>$5$ and $6$ only</td>
+<td>the free Klein–Gordon action, on a <strong>real</strong> scalar</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$48,49$</td>
+<td>both</td>
+<td>the free Proca action</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$7$–$10$</td>
+<td>nothing</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$13$–$24$, $30$–$47$</td>
+<td>$13$–$24$ and $30$–$38$</td>
+<td>the free Dirac action</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$25,26$</td>
+<td>nothing</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$27,28$</td>
+<td>nothing</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$29$</td>
+<td>nothing</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Four lines survive and they are the four free Lagrangian <em>types</em>.</strong> The category's own definition names exactly four, and the table identifies each one with a line of the general display: curvatures to electromagnetism, the scalar's first two rows to Klein–Gordon, the two Proca rows to spin one, the surviving part of line five to spin half. <strong>No free Lagrangian type in the category is missing from the display, and no surviving line lacks one.</strong></p>
+<p><strong>The one mismatch is the scalar, and it is a mismatch of the field and not of the term.</strong> Rows $5$ and $6$ give a real $h$; the category's Klein–Gordon field is $\mathbb B$-valued, with a complex coefficient and four real components. The real field is a <strong>particular case</strong> of the category's, not the same object — the category's field has polar and momentum-space forms, a phase, and a free fluid that the real scalar cannot carry, and none of those is a row. <strong>So on this line the correspondence is inclusion and not identity</strong>, and the inclusion runs from the display to the category and not the other way.</p>
+<p><strong>The correspondence answers a question the category raises by keeping silent.</strong> Its four Lagrangians are usually presented as a list — electromagnetic, Proca, Dirac, Klein–Gordon — with no statement of why four and not five. The table gives the answer: four is the number of lines whose coefficients are masses or ones. A fifth free Lagrangian would need a fifth line of that kind, and the census says there is none.</p>
+<p><strong>What the free layer adds to the four, and what it does not add to the display.</strong> The category carries polar and momentum-space forms, propagators, the free fluid of each spin, and the trivial force group — none of which is a row. Each is a rewriting of a surviving line, and the corpus says so in each case: the Proca action's polar form is the same functional in other variables, and the free fluids are the fluids the surviving lines support. <strong>So the layer adds no term to the general display</strong>, which is the test <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">the discipline</a> imposes on any corner: an approximation that needs a term the eight lines do not contain is not a case of the lattice.</p>
+<h2 id="nineteen-to-ten">Nineteen to Ten</h2>
+<p><strong>The corpus already partitions the nineteen, and the partition is the one the ray needs.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Entries</th>
+<th>Count</th>
+<th>Under the ray</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>masses</td>
+<td>nine fermion masses and $m_h$</td>
+<td>$10$</td>
+<td><strong>survives</strong></td>
+</tr>
+<tr>
+<td>one scale</td>
+<td>$v$</td>
+<td>$1$</td>
+<td>goes to infinity; not a parameter of the layer</td>
+</tr>
+<tr>
+<td>dimensionless</td>
+<td>$g_s$, $e$, $\theta_W$, four mixing, $\theta_{\mathrm{QCD}}$</td>
+<td>$8$</td>
+<td>$g_s,e$ go to zero; $\theta_W$ survives determined; the mixing is removed; $\theta_{\mathrm{QCD}}$ multiplies nothing</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ten survive and nine do not, and the ten are the masses.</strong> A free theory's parameters are masses: a mass fixes a dispersion law, a propagator's pole, and a rest frame, and the layer's articles use exactly those. A coupling fixes a vertex, and the layer has none.</p>
+<p><strong>Two of the nine are worth naming individually, because they are not simply zeroed.</strong></p>
+<ul>
+<li><strong>$\theta_W$ does not become zero; it stops being free.</strong> The angle is fixed by the two held masses through $M_Z=M_W/\cos\theta_W$, so in the layer $\cos\theta_W=M_W/M_Z$ is a <em>determined</em> ratio, not an adjustable one. The field redefinition that would rotate $(W^3,B)$ into $(Z,A)$ is still available and still needed to write the display in mass eigenstates; what is gone is an independent number to choose. <strong>The layer has a $\theta_W$ and has no freedom in it</strong>, which is a sharper statement than either "$\theta_W=0$" or "no $\theta_W$" and the correct one.</li>
+<li><strong>$\theta_{\mathrm{QCD}}$ does not become zero either.</strong> Its row is absent in unitary gauge, and its coefficient multiplies $g_s^2G\tilde G$. With $g_s\to0$ the parameter remains in the display and multiplies nothing — which is the same status it holds in the general display, arrived at twice.</li>
+</ul>
+<p><strong>The four mixing parameters are removed rather than set to zero, and the mechanism is the absence of the vertex they rotate.</strong> In the layer no charged current remains, so the flavour basis is defined only up to a rephasing of each of the twelve Dirac fields; the four parameters are the coordinates of a rotation that no surviving term sees. They are therefore a redundancy of the description and not a parameter of the theory. <strong>$\theta_W$ differs: it survives as a determined ratio. $\theta_{\mathrm{QCD}}$ differs again: it survives as a coefficient on nothing.</strong> The three cases are distinct and the count is of parameters the theory <em>has</em>, not of parameters a measurement can reach.</p>
+<p><strong>Twelve mass numbers from ten parameters.</strong> The layer carries $M_W$ and $M_Z$ as independent Proca masses, and in the general display they are images of $g$, $g_{\mathrm Y}$ and $v$. So the layer prints twelve masses and counts ten independent ones, and the two extra are the ones the relations $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$ used to tie. <strong>The relations do not disappear; they lose their content</strong>, becoming the statement that the two vector masses are what they are.</p>
+<p><strong>This is the reason the move is not a corner, stated as arithmetic.</strong> A corner keeps nineteen and an expansion's error is a power. This move keeps ten, and its "error" is the coefficient one has declared zero. Both are legitimate, and neither is the other.</p>
+<h2 id="composition-with-each-corner">Composition With Each Corner</h2>
+<p><strong>De-gauging does not replace the six coordinates; it composes with them.</strong> Each corner is a place to stand, and de-gauging is the arrow from the general display to the free layer drawn at that place. The composition gives one particular case per corner, and they are not the same case.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>The corner</th>
+<th>Composed with $\kappa\to0$</th>
+<th>Is it Force-Free?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>none, the general display</td>
+<td>the free list itself</td>
+<td><strong>yes</strong>, and it is the layer's own definition</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\hbar\to0$</td>
+<td>free Maxwell, Proca, Dirac, Klein–Gordon</td>
+<td><strong>yes</strong>, the canonical case</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\hbar\to0$, then $v/c\to0$</td>
+<td>a free Newtonian particle with a spin that does not precess</td>
+<td><strong>yes</strong>, at $v/c\to0$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$v/c\to0$</td>
+<td>free Pauli, then free Schrödinger</td>
+<td><strong>yes</strong>, at $v/c\to0$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$\hbar\to0$, $\partial S$ large</td>
+<td>a straight-line phase with no potential</td>
+<td><strong>yes</strong>, kinematic face only</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$p/\Lambda\to0$</td>
+<td>the free $d\le4$ theory, with no contact term</td>
+<td><strong>yes</strong>, but the corner's own content dies</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$1/N\to0$, gradients</td>
+<td>the free-streaming relativistic spin fluid, $p=\varepsilon/3$</td>
+<td><strong>yes</strong>, the fluid face</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$\alpha_s$ large</td>
+<td>—</td>
+<td><strong>no</strong>, there is no expansion to compose with</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A "yes" in the last column means the layer, and the category is one step further in every row.</strong> The composition draws the arrow of §<em>The Lagrangian of the Layer</em> from that corner rather than from the general display; the field-content truncation and the dictionary are then applied exactly as they are at Case 1, and they are the same in all eight rows because they touch no coupling and no coordinate. So the column records which corners have a free limit at all, not which corners land on the category unaided.</p>
+<p><strong>Case 2 is the canonical one, and the reason is structural.</strong> It is the only corner whose own move already reaches the free <em>field equations</em>, so composing it with de-gauging yields the four free Lagrangians as equations rather than as a list of rows. Case 2 alone gives classical Yang–Mills, a nonlinear Klein–Gordon and a Dirac field coupled to a connection, all of which are interacting; de-gauging is what removes the interaction, and the composition is the layer proper.</p>
+<p><strong>Cases 3 and 4 land on the layer's non-relativistic faces, and that is a statement about the layer, not a failure of the composition.</strong> The free layer is relativistic; its $v/c\to0$ is free Newtonian mechanics and free Schrödinger, and those are particular cases <em>of the layer</em> rather than substitutes for it. The corpus keeps them in their own categories — <em>Biquaternion Universe Non Relativistic Non Quantum Approximation</em> and <em>Non Relativistic Approximation of Quantum Theory</em> — and files the relativistic free equations here, which is the same partition seen from the menu.</p>
+<p><strong>Case 6 is the composition that is well defined and empty.</strong> The Fermi theory's entire content is $G_F$, and $G_F/\sqrt2=g^2/8M_W^2$ goes to zero under the ray at fixed $M_W$. So the composition is the free $d\le4$ theory, which is Force-Free, and it is empty of the corner's characteristic result: the muon lifetime is not merely inaccurately predicted, it is not predicted. <strong>A composition can be correct and useless, and saying so is cheaper than hiding it.</strong></p>
+<p><strong>Case 7 is the composition that keeps something.</strong> A free relativistic gas has $p=\varepsilon/3$ from its stress tensor alone, so the free-streaming fluid is not pressureless and the layer's own fluid articles are its description. This is the one composition in which the corner's characteristic structure survives the ray.</p>
+<p><strong>Case 8 is the exception, and the exception is not a gap.</strong> The non-perturbative corner removes the expansion rather than a term, so there is no place in it to draw the arrow from: no order of its own machinery produces a zero coupling, and its objects — instantons of weight $e^{-2\pi/\alpha_s}$, confinement, the chiral condensate — are defined by the coupling being <em>large</em>. Composing it with de-gauging does not give the free layer; it gives nothing, because the composite requires simultaneously $\alpha_s\to0$ and $\alpha_s$ large.</p>
+<h2 id="what-the-layer-cannot-do">What the Layer Cannot Do</h2>
+<p><strong>No binding, and the failure is total rather than gradual.</strong> The hydrogen spectrum is $E_n=-\tfrac12\alpha^2m_e c^2/n^2$; the number $13.6\ \mathrm{eV}$ is proportional to $\alpha^2$, and the layer sets $\alpha=0$. So the layer does not predict the spectrum with an error — it predicts a continuum. <strong>A free theory has no bound states, and every number in chemistry is a bound-state number.</strong></p>
+<p><strong>No width and no decay.</strong> A decay is a three-point process, and the layer's vertex count is zero (§<em>The Four Counts</em>). The $W$, the $Z$, the Higgs and the top all have tree-level widths in <a href="classical-relativity-the-corner-with-no-quanta.html">Case 2</a>; in the layer they have none, and the loss is structural rather than numeric.</p>
+<p><strong>No running, no anomaly, no vacuum polarisation.</strong> A coupling that is zero at one scale is zero at every scale, and its beta function is identically zero. The layer cannot exhibit asymptotic freedom, the $\mathrm{U}(1)$ anomaly, or the screening of charge, and none of these is recoverable at any order.</p>
+<p><strong>No condensate, and this is the one that is easy to miss.</strong> The layer has a mass per field and no vacuum that produced it: the ray sends $v\to\infty$ at fixed masses, so the object that broke the symmetry is not a finite object in the limit. <strong>A reader who asks the layer why a fermion has the mass it has will be told that the mass is a parameter, and that the question belongs to the display.</strong></p>
+<p><strong>No force group.</strong> The layer's gauged group is $\mathrm{SU}(1)=\{e\}$, zero generators, and its own article proves why the triviality is a position on the ladder and not an absence from it. The norm's unit group $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$ acts on the layer at every rung and is the <em>arena</em>, not the rung — a distinction <a href="the-symmetry-group-su1-of-the-force-free-case.html">that article</a> makes and this one uses.</p>
+<p><strong>The radius, and why there is no error bar in the lattice's sense.</strong> Every corner of the lattice has a radius: the coordinate value beyond which the truncation error exceeds the effect being discussed. The layer has no such radius, because it has no expansion parameter — the quantity that would set the radius is the interaction's own strength, and it has been declared zero. <strong>The honest statement is therefore a comparison and not an error:</strong> the layer is exact where the interaction is exactly zero, and it is unusable where the interaction <em>is</em> the effect. For free propagation of a photon across a galaxy, the discarded term is negligible and the layer is exact. For the photon's own self-energy, the discarded term is the observable, and the layer has nothing to say.</p>
+<p><strong>This places the layer beside <a href="strong-field-the-non-perturbative-corner.html">Case 8</a> and not beside the other corners.</strong> Both have no error bar, for opposite reasons: Case 8 because there is no small parameter, the layer because there is no term left. The lattice's discipline, which requires a truncation with a size, is met by neither — and the honest move in both cases is to name the boundary rather than to invent a number.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The count of kinds. Two: expansion and specialisation, separated by whether the parameter count moves.</li>
+<li>The invariant. The six coordinates keep nineteen; every corner discards terms and keeps constants.</li>
+<li>The naive form. $g\to0$ at fixed $v$ gives a massless free theory, which is not the layer.</li>
+<li>The ray. $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $M_W$, $m_f$, $m_h$.</li>
+<li>The order. $g$ before $v$ loses the Proca mass; $v$ before $g$ is not a theory; only the correlated path lands on the layer.</li>
+<li>The rows. $29$ survive, $20$ die, and the sum is $49$.</li>
+<li>The rates. $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$; $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$; $\mathcal{O}(g)$ for the five gauge-fermion rows.</li>
+<li>The vertices. $53\to0$, and what remains is two-point only.</li>
+<li>The blocks. $20\to10$, as $29-11-8$.</li>
+<li>The lines. Four of eight survive and they are the four free Lagrangian types; the scalar line is inclusion, the display's real $h$ being a particular case of the category's $\mathbb B$-valued field.</li>
+<li>The parameters. $19\to10$, and the ten are the masses; $v$ and the eight dimensionless entries do not survive as free parameters.</li>
+<li>The three dimensionless cases, kept apart. $\theta_W$ survives determined by $\cos\theta_W=M_W/M_Z$; the four mixing parameters are removed by rephasing, the vertex they rotate being gone; $\theta_{\mathrm{QCD}}$ survives multiplying nothing.</li>
+<li>The field content. The layer carries twelve vectors, twelve fermions and one real scalar; the category carries one of each spin. So $\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$, and the gap is closed by a truncation and the dictionary, which change no parameter.</li>
+<li>The equations. Four in kind, with the gauge sector split nine massless against three Proca.</li>
+<li>The compositions. Cases $1$–$7$ give Force-Free particulars; case $6$ is well defined and empty; case $8$ has no expansion to compose with.</li>
+<li>The failures. No binding, no width, no running, no anomaly, no condensate, no force group.</li>
+<li>The radius. None in the lattice's sense, and the reason is the absence of a parameter to set one.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The general display has forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. Six expansion coordinates reach the eight corners of the lattice, and every one of them keeps nineteen. The force-free layer is reached by a move of another kind — de-gauging, the couplings to zero along the ray that holds the masses by sending the vacuum value to infinity — and the move changes the count on purpose: $49\to29$ rows, $53\to0$ vertices, $20\to10$ blocks, $19\to10$ parameters.</p>
+<p>The survivors are the four of the eight lines whose coefficients are ones and masses, and they are exactly the four free Lagrangian types the category is built on: curvatures to electromagnetism, the scalar's first two rows to Klein–Gordon, the two Proca rows to spin one, the surviving part of line five to spin half. No free Lagrangian type is missing and no surviving line is unaccounted for, with one qualification: the display's scalar is real and the category's is $\mathbb B$-valued, so on that line the correspondence is inclusion and runs from the display into the category.</p>
+<p><strong>The chain has three links and only the first changes the count.</strong> $\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}$ by the ray; $\mathcal L_{\mathrm{free}}\to\mathcal L_{\text{Force-Free}}$ by the field-content truncation and the dictionary. The second step removes copies of fields, not couplings, which is why the count is already final at ten when the ray is done.</p>
+<p>The layer is a particular case of the general display and not a corner beside it. It composes with every corner that has an expansion, gives the four free equations as equations at Case 2, the non-relativistic faces at Cases 3 and 4, the free fluid at Case 7, and nothing at Case 8. It cannot bind, cannot decay, cannot run and cannot remember the condensate that gave its masses — and it has no error bar, because the quantity that would set one is the one it set to zero.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>expansion coordinate</td>
+<td>one of the six; keeps the parameter count</td>
+</tr>
+<tr>
+<td>specialisation</td>
+<td>a parameter set to a value; changes the count</td>
+</tr>
+<tr>
+<td>de-gauging</td>
+<td>the specialisation $\kappa\to0$, taken along the mass-holding ray</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{SMEFT}}$</td>
+<td>the general case's full name: $\mathcal L^{(4)}$ plus the tower above dimension four</td>
+</tr>
+<tr>
+<td>$\mathcal L^{(4)}$</td>
+<td>SMEFT at its leading order, and the display this article specialises</td>
+</tr>
+<tr>
+<td>the ray</td>
+<td>$g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$, $v\to\infty$, $M_W,m_f,m_h$ fixed</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{free}}$</td>
+<td>the display after the ray: twenty-nine rows, no vertex, Standard Model multiplicities</td>
+</tr>
+<tr>
+<td>field-content truncation</td>
+<td>the step from $\mathcal L_{\mathrm{free}}$ to the category: one field per spin</td>
+</tr>
+<tr>
+<td>the dictionary</td>
+<td>the reading of the surviving real $h$ and complex $W$ as elements of $\mathbb B$</td>
+</tr>
+<tr>
+<td>$29$</td>
+<td>the surviving rows: $4+2+12+9+2$</td>
+</tr>
+<tr>
+<td>$20$</td>
+<td>the dying rows: $6+5+9$</td>
+</tr>
+<tr>
+<td>the four lines</td>
+<td>the surviving lines of the eight, and the four free Lagrangian types</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(1)$</td>
+<td>the layer's force group, one element, no generator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian</a>. The general case this article specialises.</li>
+<li><a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian</a>. The general case's name and order, and why the truncation is taken before the ray.</li>
+<li><a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a>. The six expansions, and why they leave the count at nineteen.</li>
+<li><a href="the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html">The Coefficients the List Carries</a>. The trichotomy $10+1+8$ that the ray acts on.</li>
+<li><a href="the-symmetry-group-su1-of-the-force-free-case.html">The Symmetry Group $\mathrm{SU}(1)$ of the Force-Free Case</a>. The rung the layer occupies, and why the triviality is a position.</li>
+<li><a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a>. The four requirements, and what a case does when it cannot meet the first.</li>
+<li><a href="strong-field-the-non-perturbative-corner.html">Strong Field: The Non-Perturbative Corner</a>. The other case with no error bar, and the opposite reason.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

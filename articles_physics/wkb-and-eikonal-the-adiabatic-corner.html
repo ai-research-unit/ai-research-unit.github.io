@@ -77,6 +77,23 @@
 \boxed{\;\psi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(\frac{i}{\hbar}\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds^\mu}{d\tau}=\text{BMT}\;}
 $$</p>
 <p><strong>Why this corner is separate from case 2.</strong> <a href="classical-relativity-the-corner-with-no-quanta.html">Classical Relativity</a> sends $\hbar\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the <em>stationary phase</em> of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.</p>
+<h2 id="the-lagrangian-of-the-corner">The Lagrangian of the Corner</h2>
+<p><strong>The corner does not delete a term from the density; it evaluates the density on one path and keeps the phase.</strong> Substituting $\phi=\sqrt\rho\,e^{iS/\hbar}$ into the general scalar row turns one complex row into two real equations:</p>
+<p>$$
+\tfrac12\partial_\mu\phi\,\partial^\mu\phi-\tfrac12m^2\phi^2
+\quad\longrightarrow\quad
+(\partial S)^2-m^2=0,\qquad
+\partial_\mu\bigl(\rho\,\partial^\mu S\bigr)=0 .
+$$</p>
+<p><strong>The modified object is therefore not a Lagrangian but its extremal value — the eikonal phase, which is the Lagrangian's action written on the one path the corner keeps:</strong></p>
+<p>$$
+S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,
+\qquad
+\chi(\mathbf b)=-\frac{1}{\hbar v}\int_{-\infty}^{\infty}V(\mathbf b,z)\,dz,
+\qquad
+\sigma=\frac{2}{\hbar v}\int V\,dz .
+$$</p>
+<p><strong>What is deleted is the transverse variation of the amplitude and the second functional derivative of the action.</strong> Those two carry interference and the $\mathcal O(\hbar^2)$ corrections that produce Airy and rainbow structure; what survives is one phase per trajectory and the spin that precesses along it. <strong>So the corner's "Lagrangian" is a number on a path and not a density on spacetime</strong>, and that is the sense in which it is the weakest of the seven — the smallest object any corner of the lattice retains.</p>
 <h2 id="the-arrow">The Arrow</h2>
 <p><strong>An ansatz, substituted into the wave equation, with the orders in $\hbar$ collected.</strong></p>
 <p><strong>Step one: the phase.</strong> Write $\psi=A\,e^{iS/\hbar}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\hbar$. At order $\hbar^0$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi. At order $\hbar^1$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial^\mu S)=0$, which is conservation of the current along the flow. The two together are the corner.</p>
