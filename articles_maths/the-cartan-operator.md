@@ -5,7 +5,7 @@
 
 A **Cartan subalgebra** of a semisimple Lie algebra $\mathrm{G}$ is a maximal abelian subalgebra consisting of elements that act diagonalisably, and the **root space decomposition** is the simultaneous eigenspace decomposition of the operators $\operatorname{ad}_h=[h,-]$ for $h$ in it. This article studies those operators. For $h\in\mathrm{H}$ the **Cartan operator** is $\operatorname{ad}_h$, and the article treats the family $\{\operatorname{ad}_h\}_{h\in\mathrm{H}}$ as a commuting family of diagonalisable operators, the root decomposition as its joint eigenspace decomposition, the roots as the eigenvalues, and the Killing form as the invariant pairing under which the whole adjoint representation consists of anti-self-adjoint operators. The Cartan subalgebra, the roots, the root system and the restriction of the Killing form to $\mathrm{H}$ are defined in *Root Systems and Classification*, and the Killing form, its invariance and its nondegeneracy are defined in *Structure of Lie Algebras*; nothing owned by those entries is re-derived.
 
-The article belongs to the operator theory of the category: the object is the operator $\operatorname{ad}_h$ and the consequences of its diagonalisability, not the classification of the root systems, which is *Root Systems and Classification*, nor the construction of the highest weight modules, which is *Representations of Lie Algebras*. The base is an algebraically closed field $K$ of characteristic zero and $\mathrm{G}$ is finite-dimensional and semisimple over $K$; the Cartan subalgebra is written $\mathrm{H}$, the root system $\Phi\subseteq\mathrm{H}^*$, the root space of $\alpha$ is $\mathrm{G}_\alpha$, and the Killing form is $\kappa$.
+The article belongs to the operator theory of the category: the object is the operator $\operatorname{ad}_h$ and the consequences of its diagonalisability, not the classification of the root systems, which is *Root Systems and Classification*, nor the construction of the highest weight modules, which is *Representations of Lie Algebras*. The base is an algebraically closed field $K$ of characteristic zero and $\mathrm{G}$ is finite-dimensional and semisimple over $K$; the Cartan subalgebra is written $\mathrm{H}$, the root system $\digamma_{\mathrm{rtsys}}\subseteq\mathrm{H}^*$, the root space of $\alpha$ is $\mathrm{G}_\alpha$, and the Killing form is $\kappa$.
 
 ## The Cartan Operators
 
@@ -51,7 +51,7 @@ $$
 
 ### The Action on the Root Spaces
 
-**Proposition.** The root spaces satisfy $[\mathrm{G}_\alpha,\mathrm{G}_\beta]\subseteq\mathrm{G}_{\alpha+\beta}$ with $\mathrm{G}_\gamma=0$ for $\gamma\notin\Phi\cup\{0\}$, and for $x\in\mathrm{G}_\alpha$ the operator $\operatorname{ad}_x$ raises the root by $\alpha$:
+**Proposition.** The root spaces satisfy $[\mathrm{G}_\alpha,\mathrm{G}_\beta]\subseteq\mathrm{G}_{\alpha+\beta}$ with $\mathrm{G}_\gamma=0$ for $\gamma\notin\digamma_{\mathrm{rtsys}}\cup\{0\}$, and for $x\in\mathrm{G}_\alpha$ the operator $\operatorname{ad}_x$ raises the root by $\alpha$:
 
 $$
 \operatorname{ad}_x(\mathrm{G}_\beta)\subseteq\mathrm{G}_{\alpha+\beta}.
@@ -136,7 +136,7 @@ The Killing form is invariant, and every adjoint operator is anti-self-adjoint w
 | $\mathrm{G}$ | finite-dimensional semisimple Lie algebra over $K$ |
 | $\mathrm{H}$ | a Cartan subalgebra, abelian and self-normalising |
 | $\operatorname{ad}_h$ | the Cartan operator attached to $h\in\mathrm{H}$ |
-| $\Phi\subseteq\mathrm{H}^*$ | the root system |
+| $\digamma_{\mathrm{rtsys}}\subseteq\mathrm{H}^*$ | the root system |
 | $\mathrm{G}_\alpha$ | the root space of $\alpha$, a joint eigenspace |
 | $\kappa$ | the Killing form, invariant and nondegenerate |
 | $t_\alpha$ | the element of $\mathrm{H}$ with $\kappa(t_\alpha,h)=\alpha(h)$ |

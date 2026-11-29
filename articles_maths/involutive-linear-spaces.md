@@ -204,15 +204,15 @@ where the sums are over the $j$ with $0 \leq j \leq q$ and $0 \leq k-j \leq p$. 
 
 ### The Endomorphism Space
 
-**Proposition.** If $T$ is a linear involution of $V$, then $\Phi_T(X) = T X T^{-1} = T X T$ is a linear involution of the space $\operatorname{End}_F(V)$, of dimension $n^2$, and it has type
+**Proposition.** If $T$ is a linear involution of $V$, then $\digamma_{\mathrm{cnj},T}(X) = T X T^{-1} = T X T$ is a linear involution of the space $\operatorname{End}_F(V)$, of dimension $n^2$, and it has type
 
 $$
-\bigl( p^2 + q^2, \ 2 p q \bigr), \qquad \text{with} \qquad \operatorname{tr}\Phi_T = (p - q)^2 .
+\bigl( p^2 + q^2, \ 2 p q \bigr), \qquad \text{with} \qquad \operatorname{tr}\digamma_{\mathrm{cnj},T} = (p - q)^2 .
 $$
 
-**Proof.** $\Phi_T$ is the conjugation by $T$ and it is linear in $X$ because multiplication is; $\Phi_T^2 = \mathrm{id}$ because $T^2 = \mathrm{id}$. In the basis $E_{ij}$ of the matrix units, $\Phi_T(E_{ij}) = \varepsilon_i \varepsilon_j E_{ij}$, where $\varepsilon_i = 1$ for $i \leq p$ and $\varepsilon_i = -1$ for $i > p$; so $\Phi_T$ is diagonal with eigenvalues $\varepsilon_i\varepsilon_j$, of which $n^2 + m^2$ are $1$, the pairs of equal sign, and $2nm$ are $-1$, the pairs of opposite sign.
+**Proof.** $\digamma_{\mathrm{cnj},T}$ is the conjugation by $T$ and it is linear in $X$ because multiplication is; $\digamma_{\mathrm{cnj},T}^2 = \mathrm{id}$ because $T^2 = \mathrm{id}$. In the basis $E_{ij}$ of the matrix units, $\digamma_{\mathrm{cnj},T}(E_{ij}) = \varepsilon_i \varepsilon_j E_{ij}$, where $\varepsilon_i = 1$ for $i \leq p$ and $\varepsilon_i = -1$ for $i > p$; so $\digamma_{\mathrm{cnj},T}$ is diagonal with eigenvalues $\varepsilon_i\varepsilon_j$, of which $n^2 + m^2$ are $1$, the pairs of equal sign, and $2nm$ are $-1$, the pairs of opposite sign.
 
-**Remark (the boundary).** The space $\operatorname{End}_F(V)$ also carries a multiplication, and $\Phi_T$ is not only a linear involution of that space but an algebra automorphism of it. That reading, together with the transpose, which is an algebra anti-automorphism, and the involutions of a general algebra over a field with an involution, belongs to *Involutive Algebras*, in the *Algebras* category, where the multiplication is available. Here only the linear-space statement is used, and the multiplication of endomorphisms is not.
+**Remark (the boundary).** The space $\operatorname{End}_F(V)$ also carries a multiplication, and $\digamma_{\mathrm{cnj},T}$ is not only a linear involution of that space but an algebra automorphism of it. That reading, together with the transpose, which is an algebra anti-automorphism, and the involutions of a general algebra over a field with an involution, belongs to *Involutive Algebras*, in the *Algebras* category, where the multiplication is available. Here only the linear-space statement is used, and the multiplication of endomorphisms is not.
 
 **Example.** For $n = 2$ and an involution of type $(1,1)$, the induced involution of the four-dimensional space $\operatorname{End}_F(V)$ has type $(2,2)$ and trace $0$: in the basis $E_{11}, E_{12}, E_{21}, E_{22}$ it is the diagonal operator with entries $1, -1, -1, 1$.
 
@@ -296,7 +296,7 @@ An involution propagates to direct sums, with the type adding; to the dual space
 | $(n,m)$ | the type, with $p = \dim V_+$ and $q = \dim V_-$ |
 | $T^*$ | the dual map $\digamma_{\mathrm{map}} \mapsto \digamma_{\mathrm{map}} \circ T$ on $V^*$ |
 | $V^{\otimes k}$, $S^kV$, $\Lambda^kV$ | tensor, symmetric and exterior powers |
-| $\Phi_T$ | conjugation by $T$ on $\operatorname{End}_F(V)$, $X \mapsto TXT$ |
+| $\digamma_{\mathrm{cnj},T}$ | conjugation by $T$ on $\operatorname{End}_F(V)$, $X \mapsto TXT$ |
 | $\varsigma$ | an involution of the field $F$ |
 | $\mathrm{J}$ | a $\varsigma$-semilinear map, with $\mathrm{J}^2 = \mathrm{id}$ when it is an involution |
 | $V^\mathrm{J}$ | the fixed set of an antilinear $\mathrm{J}$ over $\mathbb{C}$, a real subspace |

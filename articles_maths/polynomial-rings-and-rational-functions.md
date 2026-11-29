@@ -16,9 +16,9 @@ The ring-theoretic background is *Rings*, *Integral Domains*, *Unique Factorisat
 
 **Definition.** For a commutative ring $R$ the **polynomial ring** $R[x]$ is the set of formal sums $\sum_{k\geq0}a_kx^k$ with $a_k \in R$ and $a_k = 0$ for all but finitely many $k$, with the termwise addition and the multiplication given by the Cauchy rule $\left(\sum a_ix^i\right)\left(\sum b_jx^j\right) = \sum_k\left(\sum_{i+j=k}a_ib_j\right)x^k$. The **degree** of a nonzero polynomial is the largest $k$ with $a_k \neq 0$, and the **leading coefficient** is that $a_k$.
 
-**Theorem (universal property).** Let $R$ be commutative, $S$ a commutative ring and $\digamma_{\mathrm{map}} : R \to S$ a ring homomorphism. Then for every $s \in S$ there is exactly one ring homomorphism $\Phi : R[x] \to S$ with $\Phi(x) = s$ and $\Phi|_R = \digamma_{\mathrm{map}}$, given by $\Phi(\sum a_kx^k) = \sum\digamma_{\mathrm{map}}(a_k)s^k$. In particular the evaluation maps $\operatorname{ev}_s : R[x] \to R$ are the heart of the theory: a polynomial is determined by the functor it induces on the category of commutative $R$-rings.
+**Theorem (universal property).** Let $R$ be commutative, $S$ a commutative ring and $\digamma_{\mathrm{map}} : R \to S$ a ring homomorphism. Then for every $s \in S$ there is exactly one ring homomorphism $\digamma_{\mathrm{evl}} : R[x] \to S$ with $\digamma_{\mathrm{evl}}(x) = s$ and $\digamma_{\mathrm{evl}}|_R = \digamma_{\mathrm{map}}$, given by $\digamma_{\mathrm{evl}}(\sum a_kx^k) = \sum\digamma_{\mathrm{map}}(a_k)s^k$. In particular the evaluation maps $\operatorname{ev}_s : R[x] \to R$ are the heart of the theory: a polynomial is determined by the functor it induces on the category of commutative $R$-rings.
 
-**Proof.** Existence and uniqueness are checked on monomials, where the value of $\Phi$ is forced, and the Cauchy rule is exactly what makes $\Phi$ multiplicative.
+**Proof.** Existence and uniqueness are checked on monomials, where the value of $\digamma_{\mathrm{evl}}$ is forced, and the Cauchy rule is exactly what makes $\digamma_{\mathrm{evl}}$ multiplicative.
 
 **Theorem (elementary arithmetic).** Let $R$ be commutative.
 

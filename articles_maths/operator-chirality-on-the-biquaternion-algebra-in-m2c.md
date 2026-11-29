@@ -162,16 +162,16 @@ In the coefficient array the two summands are the symmetric and the antisymmetri
 
 ## Conjugation Exchanges the Sides
 
-**The map.** The quaternion conjugation is the matrix map $\Phi(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it is an anti-automorphism of the display. Conjugating an operator by it, $X\mapsto\Phi X\Phi$, exchanges the sides and moves the parameters:
+**The map.** The quaternion conjugation is the matrix map $\digamma_{\mathrm{chl}}(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it is an anti-automorphism of the display. Conjugating an operator by it, $X\mapsto\digamma_{\mathrm{chl}} X\digamma_{\mathrm{chl}}$, exchanges the sides and moves the parameters:
 
 $$
-\Phi\,L_A\,\Phi=R_{\Phi(A)},\qquad
-\Phi\,R_B\,\Phi=L_{\Phi(B)} .
+\digamma_{\mathrm{chl}}\,L_A\,\digamma_{\mathrm{chl}}=R_{\Phi(A)},\qquad
+\digamma_{\mathrm{chl}}\,R_B\,\digamma_{\mathrm{chl}}=L_{\Phi(B)} .
 $$
 
-*Proof.* Apply $\Phi$ to $L_A(\Phi(Y))=A\sigma_2Y^{\mathsf T}\sigma_2$: since $\Phi$ reverses products, the result is $Y\sigma_2A^{\mathsf T}\sigma_2=Y\Phi(A)=R_{\Phi(A)}(Y)$. The second identity is the same computation on the other side.
+*Proof.* Apply $\digamma_{\mathrm{chl}}$ to $L_A(\digamma_{\mathrm{chl}}(Y))=A\sigma_2Y^{\mathsf T}\sigma_2$: since $\digamma_{\mathrm{chl}}$ reverses products, the result is $Y\sigma_2A^{\mathsf T}\sigma_2=Y\digamma_{\mathrm{chl}}(A)=R_{\Phi(A)}(Y)$. The second identity is the same computation on the other side.
 
-**The two exchangers compared.** The swap keeps the parameters and exchanges the slots; the conjugation exchanges the slots after applying $\Phi$ to the parameters. They agree on a left multiplier exactly when $\Phi(A)=A$, that is when $A$ is a real linear combination of $\mathrm I_2$ and the three $-i\sigma_k$ with real coefficients, and they differ everywhere else. The difference is the entrywise conjugation of the coefficients, and it is the origin of every phase in the corpus that comes from a change of side.
+**The two exchangers compared.** The swap keeps the parameters and exchanges the slots; the conjugation exchanges the slots after applying $\digamma_{\mathrm{chl}}$ to the parameters. They agree on a left multiplier exactly when $\digamma_{\mathrm{chl}}(A)=A$, that is when $A$ is a real linear combination of $\mathrm I_2$ and the three $-i\sigma_k$ with real coefficients, and they differ everywhere else. The difference is the entrywise conjugation of the coefficients, and it is the origin of every phase in the corpus that comes from a change of side.
 
 **The division of labour.** The swap defines the label and needs no display. The conjugation explains when two operators of opposite slots have arrays that agree up to a sign, and it belongs to the display. Neither is inner, and neither replaces the other.
 
@@ -223,7 +223,7 @@ The two regular images are $\{\mathrm I_2\otimes A\}$ and $\{B^{\mathsf T}\otime
 
 The swap of the two sides is transposition of the coefficient array and, on the matrix, the transpose followed by the flip of the tensor factors, $\sigma(M)=FM^{\mathsf T}F$. It is an involution and an anti-automorphism, it is not inner, and it is the adjoint of the trace form $\beta(X,Y)=\tfrac12\operatorname{tr}(XY)$, whose Gram matrix is $E$. Its eigenspaces are the symmetric and antisymmetric arrays, of dimensions ten and six, a Jordan algebra under the anti-commutator and a Lie algebra under the commutator.
 
-The conjugation by $\natural$ is the matrix map $\Phi(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it exchanges the sides after moving the parameters. The label is not a grading: it is not additive and not closed under products, and the array shows that its four classes are a column, a row, a point and a complement.
+The conjugation by $\natural$ is the matrix map $\digamma_{\mathrm{chl}}(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it exchanges the sides after moving the parameters. The label is not a grading: it is not additive and not closed under products, and the array shows that its four classes are a column, a row, a point and a complement.
 
 ## Summary of Notation
 
@@ -235,7 +235,7 @@ The conjugation by $\natural$ is the matrix map $\Phi(A)=\sigma_2A^{\mathsf T}\s
 | $\sigma$ | the swap of the two sides |
 | $F$ | the flip of the two tensor factors |
 | $\beta(X,Y)=\tfrac12\operatorname{tr}(XY)$ | the trace form |
-| $\Phi(A)=\sigma_2A^{\mathsf T}\sigma_2$ | the quaternion conjugation in the display |
+| $\digamma_{\mathrm{chl}}(A)=\sigma_2A^{\mathsf T}\sigma_2$ | the quaternion conjugation in the display |
 | $\operatorname{Fix}(\sigma),\operatorname{Neg}(\sigma)$ | symmetric and antisymmetric arrays, dimensions $10$ and $6$ |
 | $E=\operatorname{diag}(1,-1,-1,-1)$ | Gram matrix of $\beta$ |
 

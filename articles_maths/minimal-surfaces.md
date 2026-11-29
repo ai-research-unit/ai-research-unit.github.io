@@ -27,9 +27,9 @@ $$
 
 where $g$ is the induced (first fundamental) metric. The **mean curvature vector** is the trace of the second fundamental form, $H = \sum_{i,j}(g^{-1})_{ij}\mathrm{II}_{ij}$, and $\digamma_{\mathrm{map}}$ is **minimal** if $H\equiv0$.
 
-**Definition.** A **variation** of $\digamma_{\mathrm{map}}$ is a $C^2$ map $\Phi : M\times(-\varepsilon,\varepsilon)\to\mathbb{R}^n$ with $\Phi(x,0)=\digamma_{\mathrm{map}}(x)$ for all $x$ and $\Phi(x,t)=\digamma_{\mathrm{map}}(x)$ for $x\in\partial M$ and all $t$; the associated **variational field** is $V(x) = \partial/\partial t\,\Phi(x,t)|_{t=0}$, a vector field along $\digamma_{\mathrm{map}}$ vanishing on $\partial M$. The variation is **normal** if $V$ is everywhere perpendicular to $\digamma_{\mathrm{map},*}TM$.
+**Definition.** A **variation** of $\digamma_{\mathrm{map}}$ is a $C^2$ map $\digamma_{\mathrm{vrt}} : M\times(-\varepsilon,\varepsilon)\to\mathbb{R}^n$ with $\digamma_{\mathrm{vrt}}(x,0)=\digamma_{\mathrm{map}}(x)$ for all $x$ and $\digamma_{\mathrm{vrt}}(x,t)=\digamma_{\mathrm{map}}(x)$ for $x\in\partial M$ and all $t$; the associated **variational field** is $V(x) = \partial/\partial t\,\digamma_{\mathrm{vrt}}(x,t)|_{t=0}$, a vector field along $\digamma_{\mathrm{map}}$ vanishing on $\partial M$. The variation is **normal** if $V$ is everywhere perpendicular to $\digamma_{\mathrm{map},*}TM$.
 
-**Theorem (first variation of area).** For every variation $\Phi$ of $\digamma_{\mathrm{map}}$,
+**Theorem (first variation of area).** For every variation $\digamma_{\mathrm{vrt}}$ of $\digamma_{\mathrm{map}}$,
 
 $$
 \boxed{\;\frac{d}{dt}A(\digamma_{\mathrm{map},t})\Bigr|_{t=0} = -\int_M V\cdot H\,dA\;} ,

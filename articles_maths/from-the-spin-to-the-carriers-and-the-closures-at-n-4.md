@@ -14,7 +14,7 @@
 
 ## The Closure
 
-**Definition.** For $X$ in the algebra, the **closure** of $X$ under the copy is the smallest invariant subspace containing $X$, that is the linear span of the orbit $\{\Phi_q(X):q\in SU(2)\}$.
+**Definition.** For $X$ in the algebra, the **closure** of $X$ under the copy is the smallest invariant subspace containing $X$, that is the linear span of the orbit $\{\digamma_{\mathrm{cnj},q}(X):q\in SU(2)\}$.
 
 **Proposition.** The closure of $X$ is invariant, it is the smallest invariant subspace containing $X$, and it is the sum of the isotypic components that meet the orbit of $X$.
 
@@ -114,7 +114,7 @@ Closure, span and algebra generation are three different operations: for $E_{03}
 
 | Symbol | Meaning |
 |---|---|
-| closure of $X$ | the span of the orbit $\Phi_q(X)$ |
+| closure of $X$ | the span of the orbit $\digamma_{\mathrm{cnj},q}(X)$ |
 | $E_{03},E_{02},E_{01},E_{00}$ | the four top weight vectors |
 | $7,5,3,1$ | the dimensions of the closures |
 | $1,4,9,16$ | the cumulative sums $(k+1)^{2}$ |

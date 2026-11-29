@@ -136,18 +136,18 @@ $$
 
 ### The Local Zeta Integral
 
-**Theorem.** Let $\Phi = \mathbf{1}_{\mathbb{Z}_p}$ and let $s$ be a complex variable with $\Re s > 0$. Then
+**Theorem.** Let $\digamma_{\mathrm{tst}} = \mathbf{1}_{\mathbb{Z}_p}$ and let $s$ be a complex variable with $\Re s > 0$. Then
 $$
-\int_{\mathbb{Q}_p^\times} \Phi(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \geq 0} p^{-ns} = \frac{1}{1 - p^{-s}} .
+\int_{\mathbb{Q}_p^\times} \digamma_{\mathrm{tst}}(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \geq 0} p^{-ns} = \frac{1}{1 - p^{-s}} .
 $$
 
-**Proof.** The support of $\Phi$ on $\mathbb{Q}_p^\times$ is $\mathbb{Z}_p \setminus \{0\} = \bigsqcup_{n \leq 0} p^n\mathbb{Z}_p^\times$. On the piece $p^n\mathbb{Z}_p^\times$ the integrand $\lvert x \rvert_p^s$ is constant with value $p^{-ns}$, and the multiplicative measure of the piece is $1$; adding the pieces,
+**Proof.** The support of $\digamma_{\mathrm{tst}}$ on $\mathbb{Q}_p^\times$ is $\mathbb{Z}_p \setminus \{0\} = \bigsqcup_{n \leq 0} p^n\mathbb{Z}_p^\times$. On the piece $p^n\mathbb{Z}_p^\times$ the integrand $\lvert x \rvert_p^s$ is constant with value $p^{-ns}$, and the multiplicative measure of the piece is $1$; adding the pieces,
 $$
-\int_{\mathbb{Q}_p^\times} \Phi(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \leq 0} p^{-ns} = \sum_{k \geq 0} p^{-ks},
+\int_{\mathbb{Q}_p^\times} \digamma_{\mathrm{tst}}(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \leq 0} p^{-ns} = \sum_{k \geq 0} p^{-ks},
 $$
 which converges exactly when $\lvert p^{-s} \rvert = p^{-\Re s} < 1$, that is when $\Re s > 0$, and then equals $1/(1-p^{-s})$.
 
-The integral is the **local zeta integral** at the place $p$, and its value is the local Euler factor of the Riemann zeta function. Its convergence half-plane and its meromorphic continuation to $s$ by the formula $1/(1-p^{-s})$ are the prototypes of the local computations, where the product of these factors over the places produces the global zeta function, and where the same integral with $\Phi$ replaced by a general test function defines the local functional equation.
+The integral is the **local zeta integral** at the place $p$, and its value is the local Euler factor of the Riemann zeta function. Its convergence half-plane and its meromorphic continuation to $s$ by the formula $1/(1-p^{-s})$ are the prototypes of the local computations, where the product of these factors over the places produces the global zeta function, and where the same integral with $\digamma_{\mathrm{tst}}$ replaced by a general test function defines the local functional equation.
 
 ## The Passage to the Adeles
 
@@ -181,7 +181,7 @@ The continuous dual of the space of continuous functions is the space of $p$-adi
 | $\lambda$, $\ell^\infty$ | A $p$-adic distribution, bounded sequences |
 | $A_\lambda(T)$ | Amice transform, $\int (1+T)^x d\lambda(x)$ |
 | $\Lambda = \mathbb{Z}_p[[T]]$ | Iwasawa algebra, algebra of $p$-adic measures |
-| $\Phi = \mathbf{1}_{\mathbb{Z}_p}$ | Standard test function |
+| $\digamma_{\mathrm{tst}} = \mathbf{1}_{\mathbb{Z}_p}$ | Standard test function |
 | $(1-p^{-s})^{-1}$ | Local zeta integral, the local Euler factor |
 
 

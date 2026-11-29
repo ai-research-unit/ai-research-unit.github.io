@@ -164,10 +164,10 @@ $$
 
 is a fundamental solution of $D$.
 
-*Proof.* Let $\Phi$ be the fundamental solution of the Laplacian, $\Phi(x) = \frac{1}{(2-m)\omega_{m-1}}|x|^{2-m}$ for $m \geq 3$ and $\Phi(x) = \frac{1}{\omega_1}\log|x|$ for $m = 2$. In both cases $\Delta \Phi = \delta_0$. By the theorem of *Regularity and the Cauchy–Riemann Operator*, $E = \bar D \Phi$ is a fundamental solution of $D$. Now $\partial/\partial x_\alpha|x|^{2-m} = (2-m)x_\alpha|x|^{-m}$ for $m\neq 2$ and $\partial/\partial x_\alpha\,\log|x| = x_\alpha|x|^{-2}$ for $m = 2$; in both cases
+*Proof.* Let $\digamma_{\mathrm{fnd}}$ be the fundamental solution of the Laplacian, $\digamma_{\mathrm{fnd}}(x) = \frac{1}{(2-m)\omega_{m-1}}|x|^{2-m}$ for $m \geq 3$ and $\digamma_{\mathrm{fnd}}(x) = \frac{1}{\omega_1}\log|x|$ for $m = 2$. In both cases $\Delta \digamma_{\mathrm{fnd}} = \delta_0$. By the theorem of *Regularity and the Cauchy–Riemann Operator*, $E = \bar D \digamma_{\mathrm{fnd}}$ is a fundamental solution of $D$. Now $\partial/\partial x_\alpha|x|^{2-m} = (2-m)x_\alpha|x|^{-m}$ for $m\neq 2$ and $\partial/\partial x_\alpha\,\log|x| = x_\alpha|x|^{-2}$ for $m = 2$; in both cases
 
 $$
-\bar D \Phi = \frac{1}{\omega_{m-1}}\sum_{\alpha}B_\alpha^{\natural}\, x_\alpha\,|x|^{-m} = \frac{x^{\natural}}{\omega_{m-1}|x|^m},
+\bar D \digamma_{\mathrm{fnd}} = \frac{1}{\omega_{m-1}}\sum_{\alpha}B_\alpha^{\natural}\, x_\alpha\,|x|^{-m} = \frac{x^{\natural}}{\omega_{m-1}|x|^m},
 $$
 
 where $\bar B_0 = 1$ and $\bar B_k = -B_k$.
@@ -416,7 +416,7 @@ In the **discrete case** the Fourier coefficients of a left regular function on 
 | $\mathcal{C}h$ | Cauchy transform of a boundary datum |
 | $E$ | Fundamental solution / Cauchy kernel |
 | $\mathcal F E$ | Fourier transform of the kernel, $\mathcal F E = \sigma_{\mathrm{refl}}/(i\sum_\alpha\zeta_\alpha^2)$ off $\operatorname{Char}(D)$ |
-| $\Phi$ | Fundamental solution of the Laplacian, $E = \bar D\Phi$ |
+| $\digamma_{\mathrm{fnd}}$ | Fundamental solution of the Laplacian, $E = \bar D\digamma_{\mathrm{fnd}}$ |
 | $x^{\natural} = x_0 - \sum_kB_kx_k$ | Clifford conjugate of the variable |
 | $\omega_{m-1} = 2\pi^{m/2}/\Gamma(m/2)$ | Surface area of the unit sphere in $\mathbb{R}^m$ |
 | $\mathcal{L}f$ | Laplace transform, $\mathcal{L}f(s) = \int_Af(x)\exp(-\langle s,x\rangle)dx$ |

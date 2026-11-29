@@ -137,7 +137,7 @@ The transpose is contravariant, $(fg)^{\mathrm{t}}=g^{\mathrm{t}}f^{\mathrm{t}}$
 
 ### The matrix form
 
-**Proposition.** Let $M=R^n$ with the standard pairing $\langle x,y\rangle=\sum_i x_iy_i$, and let $f$ have matrix $X$. Then $f^{*}$ has matrix $X^{\mathsf{T}}$. If instead the pairing has Gram matrix $\Phi$, then $[f^{*}]=\Phi^{-1}X^{\mathsf{T}}\Phi$.
+**Proposition.** Let $M=R^n$ with the standard pairing $\langle x,y\rangle=\sum_i x_iy_i$, and let $f$ have matrix $X$. Then $f^{*}$ has matrix $X^{\mathsf{T}}$. If instead the pairing has Gram matrix $\digamma_{\mathrm{pai}}$, then $[f^{*}]=\digamma_{\mathrm{pai}}^{-1}X^{\mathsf{T}}\digamma_{\mathrm{pai}}$.
 
 *Proof.* The identity $\langle Xx,y\rangle=\langle x,X^{\mathsf{T}}y\rangle$ is the definition of the transpose; conjugating by the Gram matrix replaces the standard pairing by a general one.
 
@@ -179,7 +179,7 @@ Thus for the pairings used here the words *left adjoint* and *right adjoint* nam
 
 ## Summary
 
-A $\sigma$-sesquilinear pairing between left $A$-modules $M$ and $N$ is a biadditive map with $\langle am,n\rangle=\langle m,\sigma(a)n\rangle$; it is non-degenerate when each module detects the other and reflexive when $\langle n,m\rangle=\varepsilon\langle m,n\rangle$. For an $A$-linear $f : M \to N$ the adjoint $f^{*} : N \to M$ is defined by $\langle f(m),n\rangle=\langle m,f^{*}(n)\rangle$; it exists and is unique when the pairing is non-degenerate and the functional is represented, and it is $A$-linear. The adjoint is additive, anti-multiplicative, $R$-linear and of order two, and it carries $L_a$ to $L_{\sigma(a)}$. It is described by the paired complements: $\ker f^{*}=(\operatorname{im}f)^{\mathrm{c}}$ and $\operatorname{im}f^{*}={}^{\mathrm{c}}(\ker f)$, so with a finite length function and a perfect pairing it preserves the lengths of the kernel, image and cokernel, and it preserves invertibility with $(f^{-1})^{*}=(f^{*})^{-1}$. In the bilinear case with the evaluation pairing the adjoint is the transpose, with matrix $X^{\mathsf{T}}$ for the standard pairing and $\Phi^{-1}X^{\mathsf{T}}\Phi$ for the pairing with Gram matrix $\Phi$. The left and the right adjoint coincide for a reflexive pairing and differ otherwise, the difference in the sesquilinear case being governed by $\sigma$. The involution the adjoint defines on $\operatorname{End}_A(M)$ is the subject of the next article.
+A $\sigma$-sesquilinear pairing between left $A$-modules $M$ and $N$ is a biadditive map with $\langle am,n\rangle=\langle m,\sigma(a)n\rangle$; it is non-degenerate when each module detects the other and reflexive when $\langle n,m\rangle=\varepsilon\langle m,n\rangle$. For an $A$-linear $f : M \to N$ the adjoint $f^{*} : N \to M$ is defined by $\langle f(m),n\rangle=\langle m,f^{*}(n)\rangle$; it exists and is unique when the pairing is non-degenerate and the functional is represented, and it is $A$-linear. The adjoint is additive, anti-multiplicative, $R$-linear and of order two, and it carries $L_a$ to $L_{\sigma(a)}$. It is described by the paired complements: $\ker f^{*}=(\operatorname{im}f)^{\mathrm{c}}$ and $\operatorname{im}f^{*}={}^{\mathrm{c}}(\ker f)$, so with a finite length function and a perfect pairing it preserves the lengths of the kernel, image and cokernel, and it preserves invertibility with $(f^{-1})^{*}=(f^{*})^{-1}$. In the bilinear case with the evaluation pairing the adjoint is the transpose, with matrix $X^{\mathsf{T}}$ for the standard pairing and $\digamma_{\mathrm{pai}}^{-1}X^{\mathsf{T}}\digamma_{\mathrm{pai}}$ for the pairing with Gram matrix $\digamma_{\mathrm{pai}}$. The left and the right adjoint coincide for a reflexive pairing and differ otherwise, the difference in the sesquilinear case being governed by $\sigma$. The involution the adjoint defines on $\operatorname{End}_A(M)$ is the subject of the next article.
 
 ## Summary of Notation
 
@@ -197,7 +197,7 @@ A $\sigma$-sesquilinear pairing between left $A$-modules $M$ and $N$ is a biaddi
 | $L_a$, $R_b$ | left and right multiplications |
 | $L_a^{*}=L_{\sigma(a)}$ | the adjoint of a left multiplication |
 | $f^{\mathrm{t}}$ | the transpose on the dual, for the evaluation pairing |
-| $\Phi$ | Gram matrix, $[f^{*}]=\Phi^{-1}X^{\mathsf{T}}\Phi$ |
+| $\digamma_{\mathrm{pai}}$ | Gram matrix, $[f^{*}]=\digamma_{\mathrm{pai}}^{-1}X^{\mathsf{T}}\digamma_{\mathrm{pai}}$ |
 | ${}^{*}f$ | the left adjoint, equal to $f^{*}$ for a reflexive pairing |
 
 ## Further Reading

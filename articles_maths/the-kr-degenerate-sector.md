@@ -64,9 +64,9 @@ Its elements are **isotropic**; the non-zero ones are the **Krein-null** element
 **Theorem (parametrisation).** The map
 
 $$
-\Psi:\mathbb{C}^{\times}\times S^5\longrightarrow\mathcal K\setminus\{0\},
+\digamma_{\mathrm{map}}:\mathbb{C}^{\times}\times S^5\longrightarrow\mathcal K\setminus\{0\},
 \qquad
-\Psi(Q_t,W)=Q_t(e_t+W),
+\digamma_{\mathrm{map}}(Q_t,W)=Q_t(e_t+W),
 $$
 
 with $S^5=\{W\in\mathbb{C}^3:\lVert W\rVert=1\}$, is a bijection. Hence $\mathcal K\setminus\{0\}$ is connected, of real dimension $7$, and homotopy equivalent to $S^1\times S^5$.
@@ -112,7 +112,7 @@ $$
 
 **Theorem (the two strata).** $\mathcal K=\mathcal K_{\mathrm d}\uplus\mathcal K_{\mathrm u}$. The doubly null set is closed in $\mathcal K$, of real dimension $4$; the isotropic units form its open dense complement, of real dimension $7$. The points of $\mathcal K_{\mathrm d}$ are the origin together with the zero divisors of $\mathcal K$; every point of $\mathcal K_{\mathrm u}$ is invertible.
 
-*Proof.* $\mathcal K_{\mathrm d}$ is the trace on $\mathcal K$ of the closed algebraic null cone, hence closed. On $\mathcal K$ the algebraic norm takes the values determined by the two parameters: in the parametrisation $\Psi$ one has $\langle\Psi(Q_t,W)\rangle_{\natural}=Q_t^2(1+B^2(W))$, which vanishes exactly when $B^2(W)=-1$. With $\lVert W\rVert=1$, writing $W=a+ib$ with $a,b\in\mathbb{R}^3$, the conditions $\lVert W\rVert=1$ and $B^2(W)=-1$ give $a\cdot b=0$, $|a|^2+|b|^2=1$ and $|a|^2-|b|^2=-1$, hence $a=0$ and $|b|=1$: the set is $\mathbb{C}^{\times}\times(e_t+iS^2)$, of real dimension $4$. An element with $\langle\tilde Q\rangle_{\natural}\neq0$ is not a zero divisor, and being non-zero it is invertible; at the origin the element is neither.
+*Proof.* $\mathcal K_{\mathrm d}$ is the trace on $\mathcal K$ of the closed algebraic null cone, hence closed. On $\mathcal K$ the algebraic norm takes the values determined by the two parameters: in the parametrisation $\digamma_{\mathrm{map}}$ one has $\langle\digamma_{\mathrm{map}}(Q_t,W)\rangle_{\natural}=Q_t^2(1+B^2(W))$, which vanishes exactly when $B^2(W)=-1$. With $\lVert W\rVert=1$, writing $W=a+ib$ with $a,b\in\mathbb{R}^3$, the conditions $\lVert W\rVert=1$ and $B^2(W)=-1$ give $a\cdot b=0$, $|a|^2+|b|^2=1$ and $|a|^2-|b|^2=-1$, hence $a=0$ and $|b|=1$: the set is $\mathbb{C}^{\times}\times(e_t+iS^2)$, of real dimension $4$. An element with $\langle\tilde Q\rangle_{\natural}\neq0$ is not a zero divisor, and being non-zero it is invertible; at the origin the element is neither.
 
 **Corollary (the split is the algebraic partition).** The two strata are exactly the traces on $\mathcal K$ of the three algebraic classes:
 

@@ -45,7 +45,7 @@ is the unit sphere of a real Euclidean space of dimension $n^{2}$, hence the sph
 **The splitting map is a linear homeomorphism.** The map
 
 $$
-\Phi:M_n(\mathbb{C})\to\operatorname{Herm}_n\oplus\mathfrak{u}(n),\qquad \Phi(A)=\Big(\tfrac12(A+A^{*}),\ \tfrac12(A-A^{*})\Big)
+\digamma_{\mathrm{dcm}}:M_n(\mathbb{C})\to\operatorname{Herm}_n\oplus\mathfrak{u}(n),\qquad \digamma_{\mathrm{dcm}}(A)=\Big(\tfrac12(A+A^{*}),\ \tfrac12(A-A^{*})\Big)
 $$
 
 is a linear bijection with inverse $(H,K)\mapsto H+K$, and both maps are continuous. The computation confirms the two identities at $n=3$ on random matrices, and it identifies the matrix space with the product of the two halves.
@@ -188,7 +188,7 @@ Each of the two halves is a real Euclidean space of dimension $n^{2}$, closed in
 |---|---|
 | $\operatorname{Herm}_n\cong\mathbb{R}^{n^{2}}$ | the Hermitian half as a Euclidean space |
 | $\mathfrak{u}(n)\cong\mathbb{R}^{n^{2}}$ | the anti-Hermitian half as a Euclidean space |
-| $\Phi(A)=(H,K)$ | the splitting map |
+| $\digamma_{\mathrm{dcm}}(A)=(H,K)$ | the splitting map |
 | $\|A\|_{\mathrm{HS}}^{2}=\|H\|_{\mathrm{HS}}^{2}+\|K\|_{\mathrm{HS}}^{2}$ | the Pythagorean identity |
 | $\operatorname{Herm}_n^{(p,q)}$ | the region of inertia $(p,q)$ |
 | $2nr-r^{2}$ | the dimension of the Hermitian rank $r$ stratum |

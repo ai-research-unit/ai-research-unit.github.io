@@ -24,12 +24,12 @@ $\mathrm{im}\,P = \ker(\mathrm{id} - P)$, and $\ker P = \mathrm{im}(\mathrm{id} 
 **Proposition (continuity of the summand projection).** Let $P \in \mathcal{L}(E)$ be idempotent. Then $\ker P$ and $\mathrm{im}\,P$ are closed, the map
 
 $$
-\boxed{\;\Phi : \ker P \times \mathrm{im}\,P \longrightarrow E, \qquad \Phi(u, v) = u + v\;} ,
+\boxed{\;\digamma_{\mathrm{map}} : \ker P \times \mathrm{im}\,P \longrightarrow E, \qquad \digamma_{\mathrm{map}}(u, v) = u + v\;} ,
 $$
 
 is a topological isomorphism, and $P$ is an open map onto its image. Conversely, if $E = M \oplus N$ is a topological direct sum, the projection onto $M$ along $N$ is continuous.
 
-**Proof.** The kernel of a continuous map is closed, and $\ker(\mathrm{id} - P) = \mathrm{im}\,P$ is closed for the same reason. The inverse of $\Phi$ is $x \mapsto (x - Px, Px)$, which is continuous, so $\Phi$ is a continuous bijection with continuous inverse. The restriction of $P$ to $E$ is the composite of $\Phi^{-1}$ and the projection onto the second factor, hence open onto its image. Conversely, the projection onto $M$ along $N$ is the composite of the inverse of the sum isomorphism and the projection of a product, hence continuous.
+**Proof.** The kernel of a continuous map is closed, and $\ker(\mathrm{id} - P) = \mathrm{im}\,P$ is closed for the same reason. The inverse of $\digamma_{\mathrm{map}}$ is $x \mapsto (x - Px, Px)$, which is continuous, so $\digamma_{\mathrm{map}}$ is a continuous bijection with continuous inverse. The restriction of $P$ to $E$ is the composite of $\digamma_{\mathrm{map}}^{-1}$ and the projection onto the second factor, hence open onto its image. Conversely, the projection onto $M$ along $N$ is the composite of the inverse of the sum isomorphism and the projection of a product, hence continuous.
 
 ## Complemented Subspaces
 
@@ -61,7 +61,7 @@ is a topological isomorphism, and $P$ is an open map onto its image. Conversely,
 
 **Theorem (closedness of a sum).** Let $X$ be a Banach space and let $M, N \subseteq X$ be closed subspaces with $M \cap N = \{0\}$. Then the algebraic sum $M + N$ is closed in $X$ if and only if the projection $P : M + N \to M$ along $N$ is continuous for the norm inherited from $X$; in that case $M + N$ is a topological direct sum and $M, N$ are complemented in $M + N$.
 
-**Proof.** Give $M \times N$ the sum norm, which is complete because $M$ and $N$ are, and consider the continuous bijection $\Phi : M \times N \to M + N$ onto the subspace $M + N$ with the norm of $X$. If $M + N$ is closed, it is a Banach space and the open mapping theorem makes $\Phi$ a topological isomorphism; then $P$ is the composite of $\Phi^{-1}$ with the projection of the product, hence continuous. Conversely, if $P$ is continuous, then $\mathrm{id} - P$ is the projection onto $N$ and $M + N$ is the image of the continuous idempotent $P$ read in the ambient space, hence closed; the topological direct-sum statement is the proposition above.
+**Proof.** Give $M \times N$ the sum norm, which is complete because $M$ and $N$ are, and consider the continuous bijection $\digamma_{\mathrm{map}} : M \times N \to M + N$ onto the subspace $M + N$ with the norm of $X$. If $M + N$ is closed, it is a Banach space and the open mapping theorem makes $\digamma_{\mathrm{map}}$ a topological isomorphism; then $P$ is the composite of $\digamma_{\mathrm{map}}^{-1}$ with the projection of the product, hence continuous. Conversely, if $P$ is continuous, then $\mathrm{id} - P$ is the projection onto $N$ and $M + N$ is the image of the continuous idempotent $P$ read in the ambient space, hence closed; the topological direct-sum statement is the proposition above.
 
 **Corollary (failure of closedness).** There exist closed subspaces $M, N$ of a Banach space with $M \cap N = \{0\}$ but $M + N$ not closed, so the sum map of a pair of closed subspaces need not be a topological isomorphism.
 

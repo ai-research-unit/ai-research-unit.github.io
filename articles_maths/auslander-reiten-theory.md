@@ -97,10 +97,10 @@ which has no projective summands when $M$ has none, and $\operatorname{Tr}$ is a
 
 **Theorem (Happel, for hereditary algebras).** Let $A=kQ$ be the path algebra of an acyclic quiver and let $C$ be the Cartan matrix, $C_{ij}=\dim_k\operatorname{Hom}_A(P_i,P_j)$, the number of paths from $j$ to $i$, as in *Quiver Representations and Representation Type*, so that the $j$-th column of $C$ is the dimension vector of $P_j$. Then the Auslander–Reiten translation acts on the dimension vectors of the modules without projective summands by
 $$
-\boxed{\;\underline{\dim}\,\tau M=-C^{\mathsf T}C^{-1}\,\underline{\dim}M=\Phi^{-\mathsf T}\,\underline{\dim}M,
-\qquad \Phi=-C^{-1}C^{\mathsf T}:\mathbb{Z}^{Q_0}\to\mathbb{Z}^{Q_0}\;},
+\boxed{\;\underline{\dim}\,\tau M=-C^{\mathsf T}C^{-1}\,\underline{\dim}M=\digamma_{\mathrm{cox}}^{-\mathsf T}\,\underline{\dim}M,
+\qquad \digamma_{\mathrm{cox}}=-C^{-1}C^{\mathsf T}:\mathbb{Z}^{Q_0}\to\mathbb{Z}^{Q_0}\;},
 $$
-so that the **Coxeter transformation** $\Phi$ and the matrix of the translation are inverse transposes of one another in this convention and therefore have the same order. For a Dynkin quiver $\Phi$ has finite order, equal to the Coxeter number of the diagram; for an affine quiver it has infinite order, and the periodic orbits of the translation are exactly the regular ones, whose dimension vectors are the positive multiples of the null root.
+so that the **Coxeter transformation** $\digamma_{\mathrm{cox}}$ and the matrix of the translation are inverse transposes of one another in this convention and therefore have the same order. For a Dynkin quiver $\digamma_{\mathrm{cox}}$ has finite order, equal to the Coxeter number of the diagram; for an affine quiver it has infinite order, and the periodic orbits of the translation are exactly the regular ones, whose dimension vectors are the positive multiples of the null root.
 
 *Proof (in outline).* The dimension vector of $\tau M$ is computed from the minimal projective presentation and the Cartan matrix: the syzygy and the transpose shift the dimension vector by multiplication by the inverse of the Cartan matrix and the transpose, and the duality contributes the sign, which is the formula above. The order statements for the Dynkin and affine cases are the corresponding facts about the Weyl group and the affine Weyl group, and periodicity in the tubes is the statement that $\tau^{r}$ fixes the vertices of a tube of rank $r$.
 
@@ -141,7 +141,7 @@ and the six irreducible morphisms occurring in them are the six arrows of the qu
 
 ## Summary
 
-An irreducible morphism between indecomposable finite-dimensional modules is a morphism in the radical but not in its square, and the quotient of the radical by its square measures the arrows of the Auslander–Reiten quiver. For every indecomposable non-projective module $N$ there is a unique almost split sequence $0\to\tau N\to M\to N\to0$, whose left term defines the Auslander–Reiten translation and whose middle term is the direct sum of the indecomposables occurring in the irreducible morphisms into $N$; dually for the injective end. The Auslander–Reiten formula $D\operatorname{Ext}^1_A(M,N)\cong\underline{\operatorname{Hom}}_A(N,\tau M)$ converts the extension theory into the representation theory, and the translation is computed by the transpose and the Nakayama functor, or on dimension vectors, for a hereditary algebra, by the Coxeter transformation $\Phi=-C^{-1}C^{\mathsf T}$.
+An irreducible morphism between indecomposable finite-dimensional modules is a morphism in the radical but not in its square, and the quotient of the radical by its square measures the arrows of the Auslander–Reiten quiver. For every indecomposable non-projective module $N$ there is a unique almost split sequence $0\to\tau N\to M\to N\to0$, whose left term defines the Auslander–Reiten translation and whose middle term is the direct sum of the indecomposables occurring in the irreducible morphisms into $N$; dually for the injective end. The Auslander–Reiten formula $D\operatorname{Ext}^1_A(M,N)\cong\underline{\operatorname{Hom}}_A(N,\tau M)$ converts the extension theory into the representation theory, and the translation is computed by the transpose and the Nakayama functor, or on dimension vectors, for a hereditary algebra, by the Coxeter transformation $\digamma_{\mathrm{cox}}=-C^{-1}C^{\mathsf T}$.
 
 The Auslander–Reiten quiver assembles this data into a translation quiver with the mesh relations, locally finite and possibly of several components; for a Dynkin quiver it is finite, for the Kronecker quiver it has a preprojective, a preinjective and a regular component, and for a self-injective algebra the stable category carrying the translation becomes triangulated. The stable categories $\underline{\mathrm{mod}}\,A$ and $\overline{\mathrm{mod}}\,A$ are exchanged by $\tau$, and the theory is the combinatorial backbone of the representation type developed in *Quiver Representations and Representation Type*; it feeds the tilting and cluster theories.
 
@@ -159,7 +159,7 @@ The Auslander–Reiten quiver assembles this data into a translation quiver with
 | $D=\operatorname{Hom}_k(-,k)$ | duality |
 | $\underline{\mathrm{mod}}\,A$, $\overline{\mathrm{mod}}\,A$ | stable categories modulo projectives, injectives |
 | $\Omega M$ | first syzygy of $M$ |
-| $\Phi=-C^{-1}C^{\mathsf T}$ | Coxeter transformation |
+| $\digamma_{\mathrm{cox}}=-C^{-1}C^{\mathsf T}$ | Coxeter transformation |
 | $C$ | Cartan matrix |
 | $S_i$, $P_i$, $I_i$ | simple, indecomposable projective, injective |
 

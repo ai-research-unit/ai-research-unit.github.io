@@ -231,12 +231,12 @@ is ordered lexicographically by the lowest-degree nonzero coefficient: $\sum a_k
 **Theorem.** Let $F$ be an Archimedean ordered field. Then the map
 
 $$
-\boxed{\;\Phi : F \to \mathbb{R}, \qquad \Phi(x) = \sup\{q \in \mathbb{Q} : q < x\}\;},
+\boxed{\;\digamma_{\mathrm{sup}} : F \to \mathbb{R}, \qquad \digamma_{\mathrm{sup}}(x) = \sup\{q \in \mathbb{Q} : q < x\}\;},
 $$
 
 is an injective order-preserving field homomorphism; hence $F$ is isomorphic, as an ordered field, to a subfield of $\mathbb{R}$.
 
-**Proof sketch.** The set on the right is a nonempty bounded-above subset of $\mathbb{Q}$ because $F$ is Archimedean, and it defines a real number; the map is order-preserving by construction, additive and multiplicative by the arithmetic of suprema of bounded sets of rationals, and its kernel is $0$ because $\Phi(x) = 0$ forces $\{q : q < x\}$ to be the nonpositive rationals, so $x = 0$.
+**Proof sketch.** The set on the right is a nonempty bounded-above subset of $\mathbb{Q}$ because $F$ is Archimedean, and it defines a real number; the map is order-preserving by construction, additive and multiplicative by the arithmetic of suprema of bounded sets of rationals, and its kernel is $0$ because $\digamma_{\mathrm{sup}}(x) = 0$ forces $\{q : q < x\}$ to be the nonpositive rationals, so $x = 0$.
 
 **Corollary.** Up to ordering-preserving isomorphism, the Archimedean ordered fields are exactly the subfields of $\mathbb{R}$, and $\mathbb{Q}$ is the smallest and $\mathbb{R}$ the largest: every Archimedean ordered field embeds as an ordered subfield of $\mathbb{R}$, and every ordered subfield of $\mathbb{R}$ is Archimedean.
 

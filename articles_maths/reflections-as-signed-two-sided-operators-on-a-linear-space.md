@@ -61,7 +61,7 @@ A reflection of $V$ is a linear involution of type $(n-1,1)$, an element $r \in 
 | $\alpha_r(X)=rXr$ | the grade involution of a reflection |
 | $\mathrm{Sd}^{\alpha}_{a,a^{-1}}=\mathrm{Ad}_a\circ\alpha$ | the signed inner conjugation |
 | $(\mathrm{Sd}^{\alpha}_{a,a^{-1}})^2=\mathrm{Ad}_{a\alpha(a)}$ | the square, an involution iff $a\alpha(a)$ central |
-| $\mathrm{Ad}_a=\Phi_{a,a^{-1}}$ | the inner automorphism |
+| $\mathrm{Ad}_a=\digamma_{\mathrm{tsd},a,a^{-1}}$ | the inner automorphism |
 
 ## Further Reading
 

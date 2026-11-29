@@ -84,12 +84,12 @@ as follows from $X^v_g = (dL_g)_e v$ and the flow computation of the next sectio
 **Theorem.** For every $v \in \mathrm{G}$ there is exactly one one-parameter subgroup $\gamma_v$ with $\gamma_v'(0) = v$, and it is the flow through $e$ of the left-invariant field $X^v$:
 
 $$
-\gamma_v(t) = \Phi^v_t(e),
+\gamma_v(t) = \digamma_{\mathrm{opg}}^v_t(e),
 $$
 
-where $\Phi^v$ is the flow of $X^v$.
+where $\digamma_{\mathrm{opg}}^v$ is the flow of $X^v$.
 
-**Proof.** The flow of a vector field is locally defined and unique; the left-invariant field is complete because its flow at time $s$ composed with the flow at time $t$ is the flow at time $s+t$ by the group property of left translations, so the local flow extends to all of $\mathbb{R}$. This gives a one-parameter group of diffeomorphisms, and $\gamma_v(t) = \Phi^v_t(e)$ satisfies $\gamma_v(s + t) = \gamma_v(s)\gamma_v(t)$ and $\gamma_v'(0) = X^v_e = v$. Uniqueness is the uniqueness of solutions of the ordinary differential equation $\gamma' = X^v \circ \gamma$ with $\gamma(0) = e$.
+**Proof.** The flow of a vector field is locally defined and unique; the left-invariant field is complete because its flow at time $s$ composed with the flow at time $t$ is the flow at time $s+t$ by the group property of left translations, so the local flow extends to all of $\mathbb{R}$. This gives a one-parameter group of diffeomorphisms, and $\gamma_v(t) = \digamma_{\mathrm{opg}}^v_t(e)$ satisfies $\gamma_v(s + t) = \gamma_v(s)\gamma_v(t)$ and $\gamma_v'(0) = X^v_e = v$. Uniqueness is the uniqueness of solutions of the ordinary differential equation $\gamma' = X^v \circ \gamma$ with $\gamma(0) = e$.
 
 **Corollary.** One-parameter subgroups of $G$ are in bijection with the vectors of $\mathrm{G}$.
 
@@ -105,7 +105,7 @@ $$
 \exp : \mathrm{G} \to G, \qquad \exp(v) = \gamma_v(1),
 $$
 
-the time-one value of the one-parameter subgroup with velocity $v$. Equivalently $\exp(v) = \Phi^v_1(e)$.
+the time-one value of the one-parameter subgroup with velocity $v$. Equivalently $\exp(v) = \digamma_{\mathrm{opg}}^v_1(e)$.
 
 **Theorem.** The exponential map is smooth, and for all $s, t \in \mathbb{R}$ and $v \in \mathrm{G}$:
 
@@ -300,7 +300,7 @@ The exponential map $\exp : \mathrm{G} \to G$ sends $v$ to the time-one value of
 | $d\digamma_{\mathrm{map},e}$ | Differential at the identity of a Lie group homomorphism; a Lie algebra homomorphism |
 | $\mathrm{GL}(n, \mathbb{K})$ | Matrix Lie algebra $\mathbb{K}^{n\times n}$; the ambient algebra of a matrix group |
 | $\gamma_v(t)$ | One-parameter subgroup with velocity $v$ |
-| $\exp : \mathrm{G} \to G$ | Exponential map, $\exp(v) = \gamma_v(1) = \Phi^v_1(e)$ |
+| $\exp : \mathrm{G} \to G$ | Exponential map, $\exp(v) = \gamma_v(1) = \digamma_{\mathrm{opg}}^v_1(e)$ |
 | $\exp((s+t)v) = \exp(sv)\exp(tv)$, $\digamma_{\mathrm{map}}(\exp_G v) = \exp_H(d\digamma_{\mathrm{map},e} v)$ | Functional properties of $\exp$ |
 | $\exp(A) = \sum_k A^k/k!$ | Matrix exponential; agrees with $\exp$ for matrix groups |
 | $\det(\exp(A)) = \exp(\operatorname{tr}A)$ | Determinant of a matrix exponential |

@@ -30,9 +30,9 @@ is a field of characteristic $0$.
 
 **Proof.** $\mathbb{Z}$ is an integral domain, so the relation $\sim$ is an equivalence relation and the displayed operations are well defined; the general construction of the fraction field is given in *Localization and the Fraction Field*. In $\mathbb{Q}$ the class of $\tfrac{r}{1}$ is nonzero whenever $r \neq 0$, and $r \cdot 1 = \tfrac{r}{1} \neq 0$ for every $r \geq 1$, so the characteristic is $0$.
 
-**Theorem (universal property).** Let $K$ be a field and let $\digamma_{\mathrm{map}} : \mathbb{Z} \to K$ be an injective ring homomorphism. Then there is a unique ring homomorphism $\Phi : \mathbb{Q} \to K$ with $\Phi(\tfrac{r}{1}) = \digamma_{\mathrm{map}}(r)$; it is injective, and its image is the prime field of $K$.
+**Theorem (universal property).** Let $K$ be a field and let $\digamma_{\mathrm{map}} : \mathbb{Z} \to K$ be an injective ring homomorphism. Then there is a unique ring homomorphism $\digamma_{\mathrm{emb}} : \mathbb{Q} \to K$ with $\digamma_{\mathrm{emb}}(\tfrac{r}{1}) = \digamma_{\mathrm{map}}(r)$; it is injective, and its image is the prime field of $K$.
 
-**Proof.** The map $\Phi(\tfrac{r}{s}) = \digamma_{\mathrm{map}}(r)\digamma_{\mathrm{map}}(s)^{-1}$ is well defined because $\digamma_{\mathrm{map}}(s) \neq 0$ for $s \neq 0$, and it is a ring homomorphism; uniqueness is forced because every rational is a quotient of images of integers. Injectivity: a field homomorphism is injective.
+**Proof.** The map $\digamma_{\mathrm{emb}}(\tfrac{r}{s}) = \digamma_{\mathrm{map}}(r)\digamma_{\mathrm{map}}(s)^{-1}$ is well defined because $\digamma_{\mathrm{map}}(s) \neq 0$ for $s \neq 0$, and it is a ring homomorphism; uniqueness is forced because every rational is a quotient of images of integers. Injectivity: a field homomorphism is injective.
 
 **Corollary.** $\mathbb{Q}$ is the prime field of characteristic $0$: it is the smallest subfield of any field of characteristic $0$, and every field of characteristic $0$ contains a copy of $\mathbb{Q}$ as its prime field. Up to isomorphism, $\mathbb{Q}$ is the only field of characteristic $0$ whose only subfield is itself, and it is the initial object in the category of fields of characteristic $0$.
 

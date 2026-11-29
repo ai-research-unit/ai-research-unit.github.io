@@ -51,7 +51,7 @@ A sheaf cohomology theory takes its coefficients in a sheaf of abelian groups on
 |---|---|---|
 | sheaf cohomology $H^i(X,\mathcal{F})$ | a sheaf of abelian groups $\mathcal{F}$; $H^0$ is the global sections, and flabby and soft resolutions compute | *Sheaf Cohomology* |
 | the comparison with singular cohomology | the constant sheaf $\underline{A}$ on a locally contractible paracompact space; $H^i(X,\underline{A}) \cong H^i(X;A)$ | *Sheaf Cohomology* |
-| cohomology with support | a family $\Phi$ of supports, in particular the compact supports $H^i_c$ | *Sheaf Cohomology* |
+| cohomology with support | a family $\digamma_{\mathrm{sup}}$ of supports, in particular the compact supports $H^i_c$ | *Sheaf Cohomology* |
 | higher direct images and the Leray spectral sequence | a sheaf $\mathcal{F}$ and a map $f$; $E_2^{n,m} = H^n(Y,R^qf_*\mathcal{F})$ | *Sheaf Cohomology*; *The Leray–Serre Spectral Sequence* |
 | Čech cohomology $\check H^n(X,\mathcal{F})$ | a sheaf $\mathcal{F}$; agrees with sheaf cohomology over a good cover by the Leray theorem | *Čech Cohomology* |
 | coherent sheaf cohomology $H^i(X,\mathcal{F})$ | a coherent $\mathcal{O}_X$-module on a scheme or a complex manifold | *Coherent Sheaves*; *Sheaves in Algebraic Geometry* |

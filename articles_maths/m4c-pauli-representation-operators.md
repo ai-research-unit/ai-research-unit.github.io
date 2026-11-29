@@ -335,8 +335,8 @@ four of the sixteen basis operators, with the momentum components as coefficient
 
 **The map.** The assignment
 $$
-\Phi:\mathbb{B}\times\mathbb{B}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),\qquad
-\Phi(\tilde Q,\tilde Q_2)=L_{\tilde Q}R_{\tilde Q_2}
+\digamma_{\mathrm{rep}}:\mathbb{B}\times\mathbb{B}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),\qquad
+\digamma_{\mathrm{rep}}(\tilde Q,\tilde Q_2)=L_{\tilde Q}R_{\tilde Q_2}
 $$
 is the factorisation map. Its image is the set of two-sided operators, and this section records what the factorisation does and does not imply.
 
@@ -864,7 +864,7 @@ In one line: every two-sided operator is a single product of one left and one ri
 | $\sigma_1,\sigma_2,\sigma_3$ | the Pauli matrices, $\mathsf M_2(\vec e_k)=-i\sigma_k$ |
 | $c(M)$ | the coefficient matrix, $c(M)_{\mu\nu}=\tfrac14\operatorname{Tr}((L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu})^{\dagger}M)$ |
 | $\ell(M)$ | the least number of products summing to $M$; equal to $\operatorname{rank}c(M)$ |
-| $\Phi(\tilde Q,\tilde Q_2)=L_{\tilde Q}R_{\tilde Q_2}$ | the factorisation map |
+| $\digamma_{\mathrm{rep}}(\tilde Q,\tilde Q_2)=L_{\tilde Q}R_{\tilde Q_2}$ | the factorisation map |
 | $\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$ | the quaternionic norm, $\det\mathsf M_2(\tilde Q)$ |
 | $\tilde Q^{\natural}=Q_t-\vec Q$ | the quaternion conjugate |
 | $\tilde Q^{*}=\bar{\tilde Q}^{\natural}$ | the Hermitian conjugate |

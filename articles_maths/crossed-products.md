@@ -184,10 +184,10 @@ and the two agree after the substitution $c'(\sigma,\tau) = t(\sigma)\alpha_\sig
 Let $L/F$ be a finite Galois extension with group $G$. For a factor set $c$ the algebra $L \rtimes_c G$ is central simple over $F$ of degree $\lvert G\rvert$, and it is split by $L$, because base change to $L$ gives $L \rtimes_c G \otimes_F L \cong M_{\lvert G\rvert}(L)$: over $L$ the grading becomes a decomposition into $\lvert G\rvert$ copies of $L$, which may be reorganised into a matrix algebra. Hence there is a well-defined map
 
 $$
-\Phi : H^2(G, L^\times) \longrightarrow \operatorname{Br}(L/F), \qquad [c] \longmapsto [L \rtimes_c G] .
+\digamma_{\mathrm{brw}} : H^2(G, L^\times) \longrightarrow \operatorname{Br}(L/F), \qquad [c] \longmapsto [L \rtimes_c G] .
 $$
 
-**Proposition.** The map $\Phi$ is a group homomorphism, where the group law on $H^2$ is addition of cocycles and the group law on $\operatorname{Br}(L/F)$ is the tensor product.
+**Proposition.** The map $\digamma_{\mathrm{brw}}$ is a group homomorphism, where the group law on $H^2$ is addition of cocycles and the group law on $\operatorname{Br}(L/F)$ is the tensor product.
 
 *Proof.* Let $A = L \rtimes_c G$ and $B = L \rtimes_{c'} G$. After base change to $L$ both become graded by $G$, with homogeneous components $L u_\sigma$ and $L v_\sigma$, and
 
@@ -195,11 +195,11 @@ $$
 (A \otimes_F B) \otimes_F L \;\cong\; (A \otimes_F L) \otimes_L (B \otimes_F L)
 $$
 
-is graded with homogeneous component $L(u_\sigma \otimes v_\sigma)$, whose product is governed by the factor set $\sigma,\tau \mapsto c(\sigma,\tau)c'(\sigma,\tau)$. Hence $A \otimes_F B$ is split by $L$ and its class is $\Phi([c][c'])$.
+is graded with homogeneous component $L(u_\sigma \otimes v_\sigma)$, whose product is governed by the factor set $\sigma,\tau \mapsto c(\sigma,\tau)c'(\sigma,\tau)$. Hence $A \otimes_F B$ is split by $L$ and its class is $\digamma_{\mathrm{brw}}([c][c'])$.
 
 ### The Noether–Deuring theorem
 
-**Theorem (Noether–Deuring, standard).** Let $L/F$ be a finite Galois extension with group $G$. The map $\Phi$ is an isomorphism
+**Theorem (Noether–Deuring, standard).** Let $L/F$ be a finite Galois extension with group $G$. The map $\digamma_{\mathrm{brw}}$ is an isomorphism
 
 $$
 \boxed{\;\operatorname{Br}(L/F) \;\cong\; H^2(G, L^\times)\;} .

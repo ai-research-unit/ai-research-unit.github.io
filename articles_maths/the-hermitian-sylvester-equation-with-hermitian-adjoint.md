@@ -9,7 +9,7 @@ $$
 X\,a + a^{\dagger}X = C
 $$
 
-for an unknown $X$ in the algebra, with $a$ and a right-hand side $C$ given. It is the equation whose solution operator is the two-sided operator $L_a(X) = a^{\dagger}X + Xa$, the sum of a left and a right multiplication, and it is the derivative of the Hermitian pair at the identity: the infinitesimal version of $x\mapsto \Phi(x)$ is a Sylvester operator with coefficient the element at which the derivative is taken. The equation is the Hermitian companion of the classical Sylvester equation $Xa - bX = C$ of linear algebra, and it inherits from the dagger a complete adjoint theory: the solution operator of the daggered coefficient is the adjoint, an equation with a self-adjoint coefficient has a self-adjoint solution operator, and a Hermitian right-hand side has a Hermitian solution.
+for an unknown $X$ in the algebra, with $a$ and a right-hand side $C$ given. It is the equation whose solution operator is the two-sided operator $L_a(X) = a^{\dagger}X + Xa$, the sum of a left and a right multiplication, and it is the derivative of the Hermitian pair at the identity: the infinitesimal version of $x\mapsto \digamma_{\mathrm{syl}}(x)$ is a Sylvester operator with coefficient the element at which the derivative is taken. The equation is the Hermitian companion of the classical Sylvester equation $Xa - bX = C$ of linear algebra, and it inherits from the dagger a complete adjoint theory: the solution operator of the daggered coefficient is the adjoint, an equation with a self-adjoint coefficient has a self-adjoint solution operator, and a Hermitian right-hand side has a Hermitian solution.
 
 The two structural facts are the adjunction $L_a^{*} = L_{a^{\dagger}}$, which is the abstract reason the Hermitian theory is consistent, and the preservation of the Hermitian part, $C^{*} = C\Rightarrow X^{*} = X$ when $L_a$ is invertible, which is the reason the equation is the one that occurs in the Cartan decomposition and in the theory of the Hermitian cone. The equation is treated here as an equation **on the Clifford algebra with the dagger**, so that its solution operator, its kernel, its positivity and its Hermitian solutions all carry the involution.
 
@@ -75,10 +75,10 @@ for $X$ self-adjoint, and $L_a$ is positive definite iff $a$ lies in the interio
 
 ## The Differential Interpretation
 
-**Proposition (the differential of the two-sided operator).** Let $\Phi(x) = x\,T\,x^{\dagger}$ be the Hermitian pair of *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint* with a fixed $T$, and let $x = x_0 + t\,h$ be a first-order variation. Then
+**Proposition (the differential of the two-sided operator).** Let $\digamma_{\mathrm{syl}}(x) = x\,T\,x^{\dagger}$ be the Hermitian pair of *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint* with a fixed $T$, and let $x = x_0 + t\,h$ be a first-order variation. Then
 
 $$
-\Phi(x_0 + th) = \Phi(x_0) + t\,\bigl(h\,T\,x_0^{\dagger} + x_0\,T\,h^{\dagger}\bigr) + O(t^{2}) ,
+\digamma_{\mathrm{syl}}(x_0 + th) = \digamma_{\mathrm{syl}}(x_0) + t\,\bigl(h\,T\,x_0^{\dagger} + x_0\,T\,h^{\dagger}\bigr) + O(t^{2}) ,
 $$
 
 so the derivative is the sum of the two one-sided terms $h\mapsto h\,T\,x_0^{\dagger}$ and $h\mapsto x_0\,T\,h^{\dagger}$. It is a **Sylvester-type operator**: a left multiplication by the coefficient $x_0T$ applied to one factor and a right multiplication by $Tx_0^{\dagger}$ applied to the daggered factor, and its adjoint is obtained by the dagger, which exchanges the two terms and is the operator-level reason for the adjunction $L_a^{*} = L_{a^{\dagger}}$. The linearisation of the two-sided operator is therefore a Sylvester operator, and it occurs whenever the two-sided operator is differentiated, in the Cartan decomposition and in the exponential map of the operator group.

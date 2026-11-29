@@ -233,7 +233,7 @@ $$
 
 is an isomorphism of Hopf modules. Consequently every Hopf module is free over $H$ on its coinvariants.
 
-*Proof.* The map is a Hopf module homomorphism by the compatibility axiom. Its inverse is built from the antipode: $\Phi(m) = m_{(-1)}S(m_{(-2)})\otimes m_{(0)}$, which lands in $H\otimes M_{\mathrm{co}}^H$ because the coaction on the first factor is balanced by $S$. Both composites are the identity by the antipode identity and the coassociativity and counit axioms.
+*Proof.* The map is a Hopf module homomorphism by the compatibility axiom. Its inverse is built from the antipode: $\digamma_{\mathrm{map}}(m) = m_{(-1)}S(m_{(-2)})\otimes m_{(0)}$, which lands in $H\otimes M_{\mathrm{co}}^H$ because the coaction on the first factor is balanced by $S$. Both composites are the identity by the antipode identity and the coassociativity and counit axioms.
 
 The theorem is the Hopf-algebraic form of the statement that a module over a group algebra is free over the coinvariants, and it is the engine of the **Galois theory** of Hopf algebras: a Hopf algebra $H$ acting on an algebra $A$ gives a Galois extension precisely when the comparison map $A\otimes_{A^H}A \to A\otimes_k H$ is an isomorphism, and the fundamental theorem of Hopf modules is what makes the coinvariants the correct "fixed algebra". This is the algebraic counterpart of the Galois descent of *Group Cohomology*.
 

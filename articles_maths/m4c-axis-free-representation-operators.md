@@ -524,8 +524,8 @@ so $c(M)=[Q][P]^{\mathsf T}$. The coefficient matrix of a product is a rank-one 
 
 **The map.** The assignment
 $$
-\Phi:\mathbb{B}\times\mathbb{B}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),\qquad
-\Phi(\tilde Q,\tilde Q_2)=L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)
+\digamma_{\mathrm{rep}}:\mathbb{B}\times\mathbb{B}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),\qquad
+\digamma_{\mathrm{rep}}(\tilde Q,\tilde Q_2)=L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)
 $$
 is the factorisation map. Its image is the set of two-sided operators, and this section records what the factorisation does and does not imply.
 
@@ -894,7 +894,7 @@ In one line: every two-sided operator is a single product of one left and one ri
 | $N_{jk}$ | $\ell_jr_k$, the nine products of two spatial units |
 | $c(M)$ | coefficient matrix, $c_{\mu\nu}=\frac14\operatorname{Tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$ |
 | $\ell(M)$ | length, the least number of products summing to $M$; equal to $\operatorname{rank}c(M)$ |
-| $\Phi(\tilde Q,\tilde Q_2)=L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)$ | factorisation map |
+| $\digamma_{\mathrm{rep}}(\tilde Q,\tilde Q_2)=L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)$ | factorisation map |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the squared vector part |
 | $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | quaternionic norm, the scalar of $\tilde Q\tilde Q^{\natural}$ |
 | $\tilde Q^{\natural}=Q_t-\vec Q$ | quaternion conjugation |

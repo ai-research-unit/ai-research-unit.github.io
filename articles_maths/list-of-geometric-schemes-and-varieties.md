@@ -82,7 +82,7 @@ A moduli space is the scheme or stack that parametrises a family of objects up t
 | a fine moduli space | a scheme representing the functor, with a universal family | *Moduli Spaces* |
 | a coarse moduli space | a space with a natural map from the functor, bijective on geometric points but without a universal family | *Moduli Spaces* |
 | the GIT quotient $X/\!/G$ | the quotient of the semistable locus by the group, the projective construction | *Moduli Spaces* |
-| the Hilbert scheme $\mathcal{H}ilb_S^\Phi$ | the scheme parametrising the subschemes with a fixed Hilbert polynomial | *Moduli Spaces* |
+| the Hilbert scheme $\mathcal{H}ilb_S^\digamma_{\mathrm{pol}}$ | the scheme parametrising the subschemes with a fixed Hilbert polynomial | *Moduli Spaces* |
 | the Quot scheme | the scheme parametrising the quotients of a fixed sheaf with a fixed Hilbert polynomial | *Moduli Spaces* |
 | the moduli space $M_g$ of curves | the coarse moduli space of the curves of genus $g$, of dimension $3g-3$ | *Moduli Spaces* |
 | the stable-curve compactification $\overline M_g$ | the projective compactification by the stable curves | *Moduli Spaces* |
@@ -121,7 +121,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 | $X\times_SY$, $X(T)$, $X_s$ | Fibre product, functor of points, fibre |
 | $k[X]$, $k(X)$, $I(X)$, $V(S)$ | Coordinate ring, function field, vanishing ideal, zero set |
 | $\Omega^1_{X/k}$, $H^i(X,\mathcal{F})$, $\chi(\mathcal{F})$ | Cotangent sheaf, cohomology, Euler characteristic |
-| $M_g$, $\overline M_g$, $M(r,d)$, $\mathcal{H}ilb_S^\Phi$ | Moduli spaces and Hilbert scheme |
+| $M_g$, $\overline M_g$, $M(r,d)$, $\mathcal{H}ilb_S^\digamma_{\mathrm{pol}}$ | Moduli spaces and Hilbert scheme |
 | $X/\!/G$ | GIT quotient |
 | $\mathbb{Z}$, $\mathbb{C}$ | The standard number systems of the corpus |
 | $\mathbb{P}^n_k$ | Projective space over $k$, the ambient of a projective variety |

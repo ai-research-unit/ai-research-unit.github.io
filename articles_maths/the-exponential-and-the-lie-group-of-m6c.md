@@ -192,13 +192,13 @@ and the exponential is the Lie group exponential.
 
 **Proof.** The tangent space of $GL_6$ at $I_6$ is $M_6(\mathbb{C})$; the bracket is the derivative of the commutator of the conjugation; the one-parameter subgroups are the exponentials.
 
-**Corollary (the functoriality).** For a homomorphism $\Phi:GL_6\to GL_6$, the derivative at the identity is a Lie algebra homomorphism, and
+**Corollary (the functoriality).** For a homomorphism $\digamma_{\mathrm{exp}}:GL_6\to GL_6$, the derivative at the identity is a Lie algebra homomorphism, and
 
 $$
-\Phi(e^X)=e^{d\Phi(X)}.
+\digamma_{\mathrm{exp}}(e^X)=e^{d\digamma_{\mathrm{exp}}(X)}.
 $$
 
-**Proof.** $\Phi$ sends one-parameter subgroups to one-parameter subgroups; differentiate.
+**Proof.** $\digamma_{\mathrm{exp}}$ sends one-parameter subgroups to one-parameter subgroups; differentiate.
 
 ## The Lie Algebras
 

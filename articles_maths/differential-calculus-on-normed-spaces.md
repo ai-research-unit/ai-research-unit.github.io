@@ -149,13 +149,13 @@ $$
 \|f(x)-f(y)\| \le M\|x-y\| \qquad \text{for all } x,y \in \Omega .
 $$
 
-*Proof.* Fix $x,y$, fix $\varepsilon>0$ and put $\digamma_{\mathrm{map}}(t)=f(x+t(y-x))$ for $t \in [0,1]$. Let $\Phi$ be the set of $t \in [0,1]$ such that $\|\digamma_{\mathrm{map}}(s)-\digamma_{\mathrm{map}}(0)\|\le(M+\varepsilon)s\|y-x\|$ for every $s \le t$. The set is nonempty, since $0 \in \Phi$, and closed by continuity. If $t \in \Phi$ with $t<1$, then differentiability at $t$ gives $\|\digamma_{\mathrm{map}}(t+h)-\digamma_{\mathrm{map}}(t)-\digamma_{\mathrm{map}}'(t)h\|\le\varepsilon h\|y-x\|$ for all sufficiently small $h>0$, and $\|\digamma_{\mathrm{map}}'(t)\|\le M\|y-x\|$, whence
+*Proof.* Fix $x,y$, fix $\varepsilon>0$ and put $\digamma_{\mathrm{map}}(t)=f(x+t(y-x))$ for $t \in [0,1]$. Let $\digamma_{\mathrm{set}}$ be the set of $t \in [0,1]$ such that $\|\digamma_{\mathrm{map}}(s)-\digamma_{\mathrm{map}}(0)\|\le(M+\varepsilon)s\|y-x\|$ for every $s \le t$. The set is nonempty, since $0 \in \digamma_{\mathrm{set}}$, and closed by continuity. If $t \in \digamma_{\mathrm{set}}$ with $t<1$, then differentiability at $t$ gives $\|\digamma_{\mathrm{map}}(t+h)-\digamma_{\mathrm{map}}(t)-\digamma_{\mathrm{map}}'(t)h\|\le\varepsilon h\|y-x\|$ for all sufficiently small $h>0$, and $\|\digamma_{\mathrm{map}}'(t)\|\le M\|y-x\|$, whence
 
 $$
 \|\digamma_{\mathrm{map}}(t+h)-\digamma_{\mathrm{map}}(0)\| \le (M+\varepsilon)t\|y-x\|+(M+\varepsilon)h\|y-x\|=(M+\varepsilon)(t+h)\|y-x\|,
 $$
 
-so $t+h \in \Phi$. Hence $\Phi$ is open in $[0,1]$ as well as closed and nonempty, so $\Phi=[0,1]$; taking $t=1$ and letting $\varepsilon \to 0$ gives the inequality.
+so $t+h \in \digamma_{\mathrm{set}}$. Hence $\digamma_{\mathrm{set}}$ is open in $[0,1]$ as well as closed and nonempty, so $\digamma_{\mathrm{set}}=[0,1]$; taking $t=1$ and letting $\varepsilon \to 0$ gives the inequality.
 
 **Corollary.** If $f$ is differentiable on a convex $\Omega$ with $Df=0$ there, then $f$ is constant. If $f$ and $g$ have the same derivative on a convex $\Omega$, they differ by a constant.
 
@@ -275,7 +275,7 @@ $$
 
 If $F$ is of class $C^k$ then so is $\digamma_{\mathrm{map}}$.
 
-*Proof.* Define $\Phi:W \to X \times Z$ by $\Phi(x,y)=(x,F(x,y))$; then $D\Phi(x_0,y_0)$ is invertible, with inverse $(u,v)\mapsto(u,(D_2F)^{-1}(v-D_1F\,u))$. The inverse function theorem applied to $\Phi$ gives a local inverse of the form $(x,z) \mapsto (x,Ξ_{\mathrm{wfn}}(x,z))$, and $\digamma_{\mathrm{map}}(x)=Ξ_{\mathrm{wfn}}(x,0)$ satisfies $F(x,\digamma_{\mathrm{map}}(x))=0$; uniqueness follows from the injectivity of $\Phi$ on the neighbourhood. Differentiating the identity $F(x,\digamma_{\mathrm{map}}(x))=0$ by the chain rule gives $D_1F+D_2F\circ D\digamma_{\mathrm{map}}=0$, whence the formula.
+*Proof.* Define $\digamma_{\mathrm{map}}:W \to X \times Z$ by $\digamma_{\mathrm{map}}(x,y)=(x,F(x,y))$; then $D\digamma_{\mathrm{map}}(x_0,y_0)$ is invertible, with inverse $(u,v)\mapsto(u,(D_2F)^{-1}(v-D_1F\,u))$. The inverse function theorem applied to $\digamma_{\mathrm{map}}$ gives a local inverse of the form $(x,z) \mapsto (x,Ξ_{\mathrm{wfn}}(x,z))$, and $\digamma_{\mathrm{map}}(x)=Ξ_{\mathrm{wfn}}(x,0)$ satisfies $F(x,\digamma_{\mathrm{map}}(x))=0$; uniqueness follows from the injectivity of $\digamma_{\mathrm{map}}$ on the neighbourhood. Differentiating the identity $F(x,\digamma_{\mathrm{map}}(x))=0$ by the chain rule gives $D_1F+D_2F\circ D\digamma_{\mathrm{map}}=0$, whence the formula.
 
 **Corollary (submersions and the rank theorem).** Let $F:W \to Z$ be $C^1$ and suppose $DF$ is surjective at $(x_0,y_0)$ with the kernel splitting; then there are local coordinates in which $F$ is the projection onto the first factor, so the level set $F^{-1}(F(x_0,y_0))$ is locally the graph of $\digamma_{\mathrm{map}}$ and is a $C^1$ submanifold modelled on $\ker DF$. This is the local form of the rank theorem; the global theory of such local models on manifolds is that of Part II and of *Smooth Manifolds and Differential Geometry*.
 

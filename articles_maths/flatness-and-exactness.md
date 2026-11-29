@@ -105,7 +105,7 @@ The adjunction explains the asymmetry: right exactness of $\otimes$ is the prese
 
 **Proposition.** Let $S \subseteq R$ be multiplicatively closed. The localisation $S^{-1}R$ is a flat $R$-module, and for every $R$-module $M$ the localisation $S^{-1}M$ is naturally isomorphic to $S^{-1}R \otimes_R M$.
 
-*Proof.* Localisation of a module is an exact functor: a fraction $m/s$ maps to zero in $S^{-1}(M/M')$ exactly when it lies in the image of $S^{-1}M'$, by the calculus of fractions. Definition of the isomorphism: the balanced map $S^{-1}R \times M \to S^{-1}M$, $(r/s,m) \mapsto rm/s$, induces $\Phi:S^{-1}R \otimes_R M \to S^{-1}M$, and $\Phi((1/s) \otimes m)=m/s$; the inverse sends $m/s$ to $(1/s) \otimes m$.
+*Proof.* Localisation of a module is an exact functor: a fraction $m/s$ maps to zero in $S^{-1}(M/M')$ exactly when it lies in the image of $S^{-1}M'$, by the calculus of fractions. Definition of the isomorphism: the balanced map $S^{-1}R \times M \to S^{-1}M$, $(r/s,m) \mapsto rm/s$, induces $\digamma_{\mathrm{loc}}:S^{-1}R \otimes_R M \to S^{-1}M$, and $\digamma_{\mathrm{loc}}((1/s) \otimes m)=m/s$; the inverse sends $m/s$ to $(1/s) \otimes m$.
 
 The identification $S^{-1}M \cong S^{-1}R \otimes_R M$ means localisation is an extension of scalars along $R \to S^{-1}R$, so it is a base change in the sense of the companion article on extension of scalars, and it is flat because $S^{-1}R$ is a flat $R$-module. This is the reason localisation preserves exactness while general base change does not: a localisation is a flat base change, and an arbitrary quotient $R \to R/I$ is not.
 

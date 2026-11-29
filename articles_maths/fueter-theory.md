@@ -87,7 +87,7 @@ $$
 
 is a fundamental solution of the Fueter operator, $\bar\partial E=\delta_0$, and it is the Cauchy kernel of the theory.
 
-*Proof.* The kernel is the case $m=3$ of the general kernel of *Clifford Analysis*: with $\Phi$ a fundamental solution of the Laplacian one has $\bar\partial(\partial\Phi)=\Delta\Phi=\delta_0$, so $\partial\Phi$ is a fundamental solution of $\bar\partial$, and the constant is fixed by $\omega_3=|S^3|=2\pi^2$ and by the homogeneity $-4$ of the kernel. Equivalently, one verifies directly that $\bar\partial E=0$ away from the origin and that the flux of $E$ through a small sphere about the origin is $1$.
+*Proof.* The kernel is the case $m=3$ of the general kernel of *Clifford Analysis*: with $\digamma_{\mathrm{fnd}}$ a fundamental solution of the Laplacian one has $\bar\partial(\partial\digamma_{\mathrm{fnd}})=\Delta\digamma_{\mathrm{fnd}}=\delta_0$, so $\partial\digamma_{\mathrm{fnd}}$ is a fundamental solution of $\bar\partial$, and the constant is fixed by $\omega_3=|S^3|=2\pi^2$ and by the homogeneity $-4$ of the kernel. Equivalently, one verifies directly that $\bar\partial E=0$ away from the origin and that the flux of $E$ through a small sphere about the origin is $1$.
 
 **Theorem (Cauchy–Fueter integral formula).** Let $\Omega\subseteq\mathbb{H}$ be a bounded domain with smooth boundary, let $\nu_B=\sum_{\mu\in\{t,x,y,z\}}\nu_\mu e_\mu$ where $(\nu_t,\dots,\nu_z)$ is the outward unit normal, and let $f$ be left regular on a neighbourhood of $\bar\Omega$. Then for $q\in\Omega$,
 

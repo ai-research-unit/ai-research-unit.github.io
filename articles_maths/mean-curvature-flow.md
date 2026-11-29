@@ -139,13 +139,13 @@ the equation of a surface that moves by homothetic contraction along the radial 
 **Theorem (Huisken's monotonicity).** For a mean curvature flow $F(\cdot,t)$ on $[0,T)$ and a point $x_0$ with $t_0>T$, the **Gaussian area**
 
 $$
-\Phi_{x_0,t_0}(t) = \int_M (4\pi(t_0-t))^{-n/2}\exp\left(-\frac{|F(x,t)-x_0|^2}{4(t_0-t)}\right)dA
+\digamma_{\mathrm{hkn},x_0,t_0}(t) = \int_M (4\pi(t_0-t))^{-n/2}\exp\left(-\frac{|F(x,t)-x_0|^2}{4(t_0-t)}\right)dA
 $$
 
 is nonincreasing in $t$, and it is constant exactly when the flow is a self-shrinker centred at $(x_0,t_0)$.
 
-*Proof.* Quoted as standard (Huisken). The derivative of $\Phi$ is a sum of a nonnegative term and a perfect square built from the self-shrinker equation; integrating by parts gives
-$\frac{d}{dt}\Phi_{x_0,t_0} = -\int_M\left|H-\frac{\langle F-x_0,\nu\rangle}{2(t_0-t)}\right|^2(4\pi(t_0-t))^{-n/2}\exp(-|F-x_0|^2/4(t_0-t))dA\le0$,
+*Proof.* Quoted as standard (Huisken). The derivative of $\digamma_{\mathrm{hkn}}$ is a sum of a nonnegative term and a perfect square built from the self-shrinker equation; integrating by parts gives
+$\frac{d}{dt}\digamma_{\mathrm{hkn},x_0,t_0} = -\int_M\left|H-\frac{\langle F-x_0,\nu\rangle}{2(t_0-t)}\right|^2(4\pi(t_0-t))^{-n/2}\exp(-|F-x_0|^2/4(t_0-t))dA\le0$,
 which also identifies the equality case.
 
 **Theorem (blow-up limits are self-shrinkers).** Let $F$ be a mean curvature flow that becomes singular at $T<\infty$, let $(x_j,t_j)$ be a sequence of points and times with $t_j\to T$ along which the curvature is maximal at the scale of the blow-up, and rescale the flow about $(x_j,t_j)$ by the factor $|A|(x_j,t_j)$. Then every smooth limit of the rescaled flows, after passing to a subsequence, is a self-shrinker (for a Type I singularity); for a Type II singularity the limit is an ancient solution which, in the generic case, is a translator.
@@ -200,7 +200,7 @@ Mean curvature flow moves a hypersurface in the direction of its normal with spe
 | $\Delta$ | Laplace–Beltrami operator of the evolving surface |
 | self-shrinker | $H-\frac12\langle x,\nu\rangle=0$; centre of self-similarity |
 | translator | $H+\langle b,\nu\rangle=0$ |
-| $\Phi_{x_0,t_0}$ | Huisken's Gaussian area, monotone in $t$ |
+| $\digamma_{\mathrm{hkn},x_0,t_0}$ | Huisken's Gaussian area, monotone in $t$ |
 | level-set equation | $\partial/\partial t w=|\nabla w|\operatorname{div}(\nabla w/|\nabla w|)$ |
 | Brakke flow | Varifold weak solution of the flow |
 

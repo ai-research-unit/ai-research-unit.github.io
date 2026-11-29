@@ -35,10 +35,10 @@ $$
 The minimal polynomial of $\omega$ over $\mathbb{Q}$ is the cyclotomic polynomial
 
 $$
-\Phi_5(x)=x^4+x^3+x^2+x+1,\qquad x^5-1=(x-1)\Phi_5(x).
+\digamma_{\mathrm{cyc},5}(x)=x^4+x^3+x^2+x+1,\qquad x^5-1=(x-1)\digamma_{\mathrm{cyc},5}(x).
 $$
 
-**Proof.** The modulus of $\omega$ is one and its argument is $2\pi/5$, so $\omega^5=e^{2\pi i}=1$ and $\omega\ne1$. The sum of the five roots is the sum of the roots of $x^5-1$, hence zero, because the coefficient of $x^4$ is zero. The inverse of $\omega_k$ is $\omega^{-(k-1)}$. The polynomial $x^5-1$ has the root $1$ and the quotient $\Phi_5$; the five roots are distinct because the derivative $5x^4$ does not vanish at a fifth root, and $\Phi_5$ is irreducible over $\mathbb{Q}$ by the Eisenstein criterion applied to $\Phi_5(x+1)$. $\Phi_5$ is therefore the minimal polynomial.
+**Proof.** The modulus of $\omega$ is one and its argument is $2\pi/5$, so $\omega^5=e^{2\pi i}=1$ and $\omega\ne1$. The sum of the five roots is the sum of the roots of $x^5-1$, hence zero, because the coefficient of $x^4$ is zero. The inverse of $\omega_k$ is $\omega^{-(k-1)}$. The polynomial $x^5-1$ has the root $1$ and the quotient $\digamma_{\mathrm{cyc},5}$; the five roots are distinct because the derivative $5x^4$ does not vanish at a fifth root, and $\digamma_{\mathrm{cyc},5}$ is irreducible over $\mathbb{Q}$ by the Eisenstein criterion applied to $\digamma_{\mathrm{cyc},5}(x+1)$. $\digamma_{\mathrm{cyc},5}$ is therefore the minimal polynomial.
 
 **Corollary.** The Vandermonde matrix
 
@@ -375,7 +375,7 @@ The root set is the homogeneous space $PGL_5/T$, of complex dimension $20$; the 
 | Symbol | Meaning |
 |---|---|
 | $\omega=e^{2\pi i/5}$, $\omega_k=\omega^{k-1}$ | The fifth roots of unity, $k\in\mathbb{Z}/5$ |
-| $\Phi_5(x)=x^4+x^3+x^2+x+1$ | The cyclotomic polynomial, $x^5-1=(x-1)\Phi_5$ |
+| $\digamma_{\mathrm{cyc},5}(x)=x^4+x^3+x^2+x+1$ | The cyclotomic polynomial, $x^5-1=(x-1)\digamma_{\mathrm{cyc},5}$ |
 | $\ell_k(x)$ | The Lagrange polynomial of the node $\omega_k$, $\ell_k(\omega_l)=\delta_{kl}$ |
 | $H$ | A root: $H^5=I$ with simple spectrum |
 | $L_k=\ker(H-\omega_kI)$ | The eigenline of eigenvalue $\omega_k$ |

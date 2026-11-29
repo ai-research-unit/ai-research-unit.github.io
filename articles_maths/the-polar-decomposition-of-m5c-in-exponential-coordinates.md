@@ -234,7 +234,7 @@ where $U,Q$ are $*$-unitary, $P$ is positive definite, $A$ is positive diagonal 
 **Theorem.** The map
 
 $$
-\Phi:i\mathfrak{u}(5)\times i\mathfrak{u}(5)\longrightarrow GL_5,\qquad (H,S)\longmapsto e^{iH}e^S
+\digamma_{\mathrm{plr}}:i\mathfrak{u}(5)\times i\mathfrak{u}(5)\longrightarrow GL_5,\qquad (H,S)\longmapsto e^{iH}e^S
 $$
 
 is surjective, smooth, and a local diffeomorphism at every point where the eigenvalues of $H$ have no differences in $2\pi\mathbb{Z}$; the fibre is the lattice of the $*$-unitary periods.
@@ -247,7 +247,7 @@ is surjective, smooth, and a local diffeomorphism at every point where the eigen
 
 ### The Jacobian
 
-**Proposition.** The derivative of $\Phi$ at $(H,S)$ in the directions $(\dot H,\dot S)$ is
+**Proposition.** The derivative of $\digamma_{\mathrm{plr}}$ at $(H,S)$ in the directions $(\dot H,\dot S)$ is
 
 $$
 \left(D\exp_{iH}(i\dot H)\right)e^S+e^{iH}\left(D\exp_S(\dot S)\right),

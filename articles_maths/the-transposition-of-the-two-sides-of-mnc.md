@@ -65,13 +65,13 @@ $$
 
 ## The Group Generated
 
-**The two actions.** For $G,H$ invertible let $\Phi_{G,H}$ be conjugation by $L_GR_{H^{-1}}$, the operator $T\mapsto L_GR_{H^{-1}}\,T\,R_HL_{G^{-1}}$. This is an algebra automorphism of $\operatorname{End}(M_n)$, and $\Phi_{G,H}\Phi_{G',H'}=\Phi_{GG',HH'}$; the kernel is the scalars.
+**The two actions.** For $G,H$ invertible let $\digamma_{\mathrm{tsd},G,H}$ be conjugation by $L_GR_{H^{-1}}$, the operator $T\mapsto L_GR_{H^{-1}}\,T\,R_HL_{G^{-1}}$. This is an algebra automorphism of $\operatorname{End}(M_n)$, and $\digamma_{\mathrm{tsd},G,H}\digamma_{\mathrm{tsd},G',H'}=\digamma_{\mathrm{tsd},GG',HH'}$; the kernel is the scalars.
 
-**Proposition (the flip normalises).** $F\Phi_{G,H}F=\Phi_{H^{-\mathsf T},G^{-\mathsf T}}$.
+**Proposition (the flip normalises).** $F\digamma_{\mathrm{tsd},G,H}F=\digamma_{\mathrm{tsd},H^{-\mathsf T},G^{-\mathsf T}}$.
 
 *Proof.* $FL_GR_{H^{-1}}F=R_{G^{\mathsf T}}L_{H^{-\mathsf T}}=L_{H^{-\mathsf T}}R_{G^{\mathsf T}}$, using that the two copies commute and $FL_GF=R_{G^{\mathsf T}}$. $\square$
 
-**The group.** The operators $\Phi_{G,H}$ and $F\Phi_{G,H}$ form the group
+**The group.** The operators $\digamma_{\mathrm{tsd},G,H}$ and $F\digamma_{\mathrm{tsd},G,H}$ form the group
 $$
 \bigl(GL_n\times GL_n\bigr)\rtimes\mathbb{Z}_2\big/ \mathbb{C}^{\times},
 $$

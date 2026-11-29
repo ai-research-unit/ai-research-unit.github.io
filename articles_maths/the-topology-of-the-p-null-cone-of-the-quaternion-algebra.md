@@ -12,7 +12,7 @@ The set is described in [The P-Degenerate Sector of the Quaternion Algebra](the-
 
 **Theorem (the product structure).** The map
 $$
-\Psi\colon S^2\times\mathbb{R}_{>0}\times\{\pm1\}\longrightarrow\mathcal N\setminus\{0\},\qquad(\vec n,\lambda,\epsilon)\longmapsto\epsilon\lambda\bigl(e_t+\vec n\bigr)
+\digamma_{\mathrm{map}}\colon S^2\times\mathbb{R}_{>0}\times\{\pm1\}\longrightarrow\mathcal N\setminus\{0\},\qquad(\vec n,\lambda,\epsilon)\longmapsto\epsilon\lambda\bigl(e_t+\vec n\bigr)
 $$
 is a homeomorphism.
 
@@ -137,7 +137,7 @@ The zero-divisor set of the algebra is empty, and the biquaternion null cone is 
 | Symbol | Meaning |
 |---|---|
 | $\mathcal N$ | the null cone $\{P=0\}$ |
-| $\Psi$ | the homeomorphism $S^2\times\mathbb{R}_{>0}\times\{\pm1\}\to\mathcal N\setminus\{0\}$ |
+| $\digamma_{\mathrm{map}}$ | the homeomorphism $S^2\times\mathbb{R}_{>0}\times\{\pm1\}\to\mathcal N\setminus\{0\}$ |
 | $L$ | the link $\mathcal N\cap S^3$, two two-spheres |
 | $h$ | the Hopf map $\tilde u\mapsto\tilde u\vec n_0\tilde u^{-1}$ |
 | $\vec n_0$ | the fixed unit direction of the Hopf map |

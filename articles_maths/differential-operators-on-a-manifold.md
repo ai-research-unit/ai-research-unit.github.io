@@ -130,24 +130,24 @@ For $k=1$ the sequence reads $0 \to T^*M \otimes E \to J^1E \to E \to 0$, and th
 
 ### Differential Operators as Bundle Maps
 
-**Theorem.** Let $P : \Gamma(E) \to \Gamma(F)$ be an $\mathbb{R}$-linear map. Then $P$ is a differential operator of order at most $k$ if and only if there is a bundle homomorphism $\Phi : J^kE \to F$ such that
+**Theorem.** Let $P : \Gamma(E) \to \Gamma(F)$ be an $\mathbb{R}$-linear map. Then $P$ is a differential operator of order at most $k$ if and only if there is a bundle homomorphism $\digamma_{\mathrm{dop}} : J^kE \to F$ such that
 
 $$
-\boxed{\;P(s)(x) = \Phi\bigl(j_k s(x)\bigr) \qquad \text{for all } s \in \Gamma(E),\ x \in M\;} .
+\boxed{\;P(s)(x) = \digamma_{\mathrm{dop}}\bigl(j_k s(x)\bigr) \qquad \text{for all } s \in \Gamma(E),\ x \in M\;} .
 $$
 
-The homomorphism $\Phi$ is unique, and the assignment $P \leftrightarrow \Phi$ is an isomorphism of $C^\infty(M)$-modules
+The homomorphism $\digamma_{\mathrm{dop}}$ is unique, and the assignment $P \leftrightarrow \digamma_{\mathrm{dop}}$ is an isomorphism of $C^\infty(M)$-modules
 
 $$
 D^k(E,F) \longrightarrow \Gamma\!\left(\operatorname{Hom}(J^kE, F)\right).
 $$
 
-*Proof.* If such a $\Phi$ exists, its expression in a chart and a frame is $\sum_{|\alpha|\le k} A_\alpha(x)\partial/\partial x_\alpha s(x)$ with $A_\alpha$ the matrix of $\Phi$ on the fibre coordinates, so $P$ has order at most $k$; and $\Phi$ is smooth because $P$ is. Conversely, if $P$ has order at most $k$, its local expression shows that $P(s)(x)$ depends on $s$ only through $j_k s(x)$: two sections agreeing to order $k$ at $x$ have the same $P$-image at $x$, by the shape of the expression in any chart. This defines a map $\Phi_x : J^k_xE \to F_x$ by choosing a section $s$ with the given jet — the Taylor polynomial of the coordinate expression realises every jet — and putting $\Phi_x(j_k s(x)) = P(s)(x)$; the map is linear because $P$ is, and it is smooth because it is given in coordinates by the coefficient matrices, which are smooth. Uniqueness is the surjectivity of $j_k$ on the fibres: a homomorphism vanishing on every jet vanishes on every fibre. The module structure is read from the composition with functions, which act on $J^kE$ through the coordinate functions of the jets.
+*Proof.* If such a $\digamma_{\mathrm{dop}}$ exists, its expression in a chart and a frame is $\sum_{|\alpha|\le k} A_\alpha(x)\partial/\partial x_\alpha s(x)$ with $A_\alpha$ the matrix of $\digamma_{\mathrm{dop}}$ on the fibre coordinates, so $P$ has order at most $k$; and $\digamma_{\mathrm{dop}}$ is smooth because $P$ is. Conversely, if $P$ has order at most $k$, its local expression shows that $P(s)(x)$ depends on $s$ only through $j_k s(x)$: two sections agreeing to order $k$ at $x$ have the same $P$-image at $x$, by the shape of the expression in any chart. This defines a map $\digamma_{\mathrm{dop},x} : J^k_xE \to F_x$ by choosing a section $s$ with the given jet — the Taylor polynomial of the coordinate expression realises every jet — and putting $\digamma_{\mathrm{dop},x}(j_k s(x)) = P(s)(x)$; the map is linear because $P$ is, and it is smooth because it is given in coordinates by the coefficient matrices, which are smooth. Uniqueness is the surjectivity of $j_k$ on the fibres: a homomorphism vanishing on every jet vanishes on every fibre. The module structure is read from the composition with functions, which act on $J^kE$ through the coordinate functions of the jets.
 
-**Corollary.** The principal symbol of $P$ is the composition of the bundle surjection $S^kT^*M \otimes E \to J^kE$ of the jet exact sequence with $\Phi$:
+**Corollary.** The principal symbol of $P$ is the composition of the bundle surjection $S^kT^*M \otimes E \to J^kE$ of the jet exact sequence with $\digamma_{\mathrm{dop}}$:
 
 $$
-\boxed{\;\sigma_k(P) : S^kT^*M \otimes E \longrightarrow J^kE \xrightarrow{\ \Phi\ } F\;} .
+\boxed{\;\sigma_k(P) : S^kT^*M \otimes E \longrightarrow J^kE \xrightarrow{\ \digamma_{\mathrm{dop}}\ } F\;} .
 $$
 
 In particular the symbol is the top-order part of the bundle map, it is tensorial, and it vanishes exactly when $P$ has order at most $k-1$.
@@ -205,7 +205,7 @@ The jet bundle $J^kE$ is the bundle of the $k$-jets of the sections, with the je
 | $j_k s(x)$ | $k$-jet of the section $s$ at $x$ |
 | $\pi_{k-1} : J^kE \to J^{k-1}E$ | Forgetting the derivatives of order exactly $k$ |
 | $0 \to S^kT^*M\otimes E \to J^kE \to J^{k-1}E \to 0$ | Jet exact sequence |
-| $P = \Phi \circ j_k$ | An operator of order at most $k$ is a bundle map $\Phi : J^kE \to F$ |
+| $P = \digamma_{\mathrm{dop}} \circ j_k$ | An operator of order at most $k$ is a bundle map $\digamma_{\mathrm{dop}} : J^kE \to F$ |
 | $d$, $\nabla_X$, $\mathcal{L}_X$ | The exterior, covariant and Lie derivatives; operators of order at most $1$ |
 | $\Delta = d\delta + \delta d$ | Laplace–de Rham operator; elliptic of order $2$ |
 | Complex $(E_\bullet, P_\bullet)$, elliptic complex | $P_iP_{i-1} = 0$, with exact symbol sequence off the zero section |

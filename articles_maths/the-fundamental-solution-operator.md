@@ -38,7 +38,7 @@ for every admissible $f$. Conversely, if $E$ and $E'$ are two fundamental soluti
 
 *Proof.* The first assertion is linearity: $L(E+h)=LE+Lh=\delta$. For the converse, $L(E-E')=\delta-\delta=0$ by linearity, so the difference solves the homogeneous equation. The selection of a special fundamental solution is the extra condition that picks the decay, the growth or the support.
 
-**Example (the Newtonian potential operator).** Let $L=-\Delta_\Phi$ and let $\Phi$ be the Newtonian potential of *Distributions and Fundamental Solutions*, $-\Delta_\Phi\Phi=\delta$. Then $T_\Phi f=\Phi*f$ solves $-\Delta_\Phi u=f$ for compactly supported $f$, and when $n\ge3$ it is the solution that vanishes at infinity; the general solution is $T_\Phi f+h$ with $h$ harmonic, and in the tempered class the ambiguity is exactly the harmonic polynomials. The operator $T_\Phi$ gains two derivatives: it maps the compactly supported distributions into $C^\infty$ away from the support of $f$, and it maps $H^s(\mathbb{R}^n)$ into $H^{s+2}_{\mathrm{loc}}(\mathbb{R}^n)$, so it inverts the Laplacian and improves regularity at the same time.
+**Example (the Newtonian potential operator).** Let $L=-\Delta_\Phi$ and let $\digamma_{\mathrm{fnd}}$ be the Newtonian potential of *Distributions and Fundamental Solutions*, $-\Delta_\Phi\digamma_{\mathrm{fnd}}=\delta$. Then $T_\Phi f=\digamma_{\mathrm{fnd}}*f$ solves $-\Delta_\Phi u=f$ for compactly supported $f$, and when $n\ge3$ it is the solution that vanishes at infinity; the general solution is $T_\Phi f+h$ with $h$ harmonic, and in the tempered class the ambiguity is exactly the harmonic polynomials. The operator $T_\Phi$ gains two derivatives: it maps the compactly supported distributions into $C^\infty$ away from the support of $f$, and it maps $H^s(\mathbb{R}^n)$ into $H^{s+2}_{\mathrm{loc}}(\mathbb{R}^n)$, so it inverts the Laplacian and improves regularity at the same time.
 
 **Example (the heat and wave operators).** Let $L=\partial/\partial t-\Delta_\Phi$ on $\mathbb{R}^n\times\mathbb{R}$ and let $E$ be the heat kernel of *Distributions and Fundamental Solutions*. Then $T_E$ is the **heat semigroup**: $(T_Ef)(x,t)=\int E(x-y,t)f(y)\,dy$ for $t>0$, $T_E$ is a strongly continuous semigroup of contractions on $L^{n}$, and it solves the Cauchy problem of the heat equation. For the wave operator $\Box_\Phi=\partial^2/\partial t^2-\Delta_x$ the fundamental solution supported in the forward cone defines the **wave propagator**, and its finite support is finite propagation speed. Both operators are convolution operators of *Convolution Operators*, and their semigroup and group properties are those of *Unbounded Operators and Spectral Measures*.
 
@@ -78,7 +78,7 @@ in the sense that the distribution $1/\sigma_L(\zeta)$ is the Fourier transform 
 
 | Operator $L$ | Fundamental solution $E$ | Multiplier $1/\sigma_L(\zeta)$ | Inverse on |
 |---|---|---|---|
-| $-\Delta_\Phi$ | Newtonian potential $\Phi$ | $1/|\zeta|^2$ | $\mathcal{S}$, up to harmonic term |
+| $-\Delta_\Phi$ | Newtonian potential $\digamma_{\mathrm{fnd}}$ | $1/|\zeta|^2$ | $\mathcal{S}$, up to harmonic term |
 | $\partial/\partial t-\Delta_\Phi$ | heat kernel | $1/(i\tau+|\zeta|^2)$ | causal $f$, $t>0$ |
 | $\Box_\Phi$ | cone-supported solution | $1/(\tau^2-|\zeta|^2)$ | causal $f$ |
 | $\partial/\partial x$ | Heaviside step | $1/(i\zeta)$ | $\mathcal{S}$ modulo constants |
@@ -143,10 +143,10 @@ where $S$ and $S'$ are smoothing operators, and on every Sobolev space of finite
 **Example (the method of images).** For the half-space $\Omega=\{x : x_n>0\}$ with the Dirichlet condition the Green function of $-\Delta_\Phi$ is
 
 $$
-G(x,y) = \Phi(x-y) - \Phi(x-y^*) , \qquad y^* = (y_1,\dots,y_{n-1},-y_n) ,
+G(x,y) = \digamma_{\mathrm{fnd}}(x-y) - \digamma_{\mathrm{fnd}}(x-y^*) , \qquad y^* = (y_1,\dots,y_{n-1},-y_n) ,
 $$
 
-where $\Phi$ is the Newtonian potential; the second term is the boundary correction and is the **image** of the fundamental solution reflected in the plane $x_n=0$. It vanishes on the boundary because $|x-y|=|x-y^*|$ for $x_n=0$, and it is harmonic in $y$ on the half-space because the reflected singularity $y^*$ lies outside it. This is the explicit instance of the correction theorem: the fundamental solution of the whole space, reflected once, produces the exact inverse under the boundary condition.
+where $\digamma_{\mathrm{fnd}}$ is the Newtonian potential; the second term is the boundary correction and is the **image** of the fundamental solution reflected in the plane $x_n=0$. It vanishes on the boundary because $|x-y|=|x-y^*|$ for $x_n=0$, and it is harmonic in $y$ on the half-space because the reflected singularity $y^*$ lies outside it. This is the explicit instance of the correction theorem: the fundamental solution of the whole space, reflected once, produces the exact inverse under the boundary condition.
 
 ## Summary
 
@@ -164,7 +164,7 @@ For an operator with variable coefficients the convolution reading fails and is 
 | $\delta$ | Delta distribution |
 | $S$, $S'$ | Smoothing remainders of the parametrix |
 | $\sigma_L(\zeta)$ | Symbol of $L$ |
-| $\Phi$ | Newtonian potential, fundamental solution of $-\Delta_\Phi$ |
+| $\digamma_{\mathrm{fnd}}$ | Newtonian potential, fundamental solution of $-\Delta_\Phi$ |
 | $\Box_\Phi$ | Wave operator $\partial^2/\partial t^2-\Delta_x$ |
 | $1/\sigma_L$ | Fourier multiplier of $T_E$ |
 | $E^{\dagger}(x)=\overline{E(-x)}$ | Reflected conjugate, fundamental solution of $L^{\dagger}$ |

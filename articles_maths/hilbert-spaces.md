@@ -90,13 +90,13 @@ $$
 \boxed{\;\digamma_{\mathrm{map}}(x)=\langle x,y\rangle\quad(x\in H),\qquad \|\digamma_{\mathrm{map}}\|=\|y\|\;} .
 $$
 
-The map $\Phi:H\to H^*$, $\Phi(y)=\langle\cdot,y\rangle$, is a conjugate-linear isometric bijection, and $H$ is reflexive.
+The map $\digamma_{\mathrm{rzs}}:H\to H^*$, $\digamma_{\mathrm{rzs}}(y)=\langle\cdot,y\rangle$, is a conjugate-linear isometric bijection, and $H$ is reflexive.
 
-*Proof.* If $\digamma_{\mathrm{map}}\neq0$ its kernel is a closed hyperplane, whose orthogonal complement is spanned by a unit vector $e$; then $y=\overline{\digamma_{\mathrm{map}}(e)}e$ represents $\digamma_{\mathrm{map}}$ and the norm identity follows from Cauchy–Schwarz with equality. Uniqueness is the nondegeneracy of the form, conjugate-linearity is the sesquilinearity, and reflexivity is the surjectivity of the map $H\to H^{**}$ obtained by iterating $\Phi$.
+*Proof.* If $\digamma_{\mathrm{map}}\neq0$ its kernel is a closed hyperplane, whose orthogonal complement is spanned by a unit vector $e$; then $y=\overline{\digamma_{\mathrm{map}}(e)}e$ represents $\digamma_{\mathrm{map}}$ and the norm identity follows from Cauchy–Schwarz with equality. Uniqueness is the nondegeneracy of the form, conjugate-linearity is the sesquilinearity, and reflexivity is the surjectivity of the map $H\to H^{**}$ obtained by iterating $\digamma_{\mathrm{rzs}}$.
 
-**Proposition (the form and the dual form).** The Riesz map $\Phi$ carries the inner product of $H$ to the dual pairing, so the form on $H^*$ defined by $\langle\Phi x,\Phi y\rangle=\overline{\langle x,y\rangle}$ makes $H^*$ a Hilbert space isometric to $H$ through a conjugate-linear map; in this sense a Hilbert space is its own dual, with the identification conjugate-linear rather than linear.
+**Proposition (the form and the dual form).** The Riesz map $\digamma_{\mathrm{rzs}}$ carries the inner product of $H$ to the dual pairing, so the form on $H^*$ defined by $\langle\digamma_{\mathrm{rzs}} x,\digamma_{\mathrm{rzs}} y\rangle=\overline{\langle x,y\rangle}$ makes $H^*$ a Hilbert space isometric to $H$ through a conjugate-linear map; in this sense a Hilbert space is its own dual, with the identification conjugate-linear rather than linear.
 
-*Proof.* Insert the definition of $\Phi$ and use the Hermitian symmetry; the induced norm on $H^*$ is the operator norm by the Riesz theorem, so the identification is isometric.
+*Proof.* Insert the definition of $\digamma_{\mathrm{rzs}}$ and use the Hermitian symmetry; the induced norm on $H^*$ is the operator norm by the Riesz theorem, so the identification is isometric.
 
 **Example (finite dimension).** For $H=\mathbb{K}^n$ with the standard form the Riesz map is $y\mapsto\langle\cdot,y\rangle$, the conjugation is the componentwise conjugation, and the projection theorem is the orthogonal decomposition of linear algebra. For the real Hilbert space $\mathbb{R}^n$ the conjugation is the identity and the form is symmetric.
 
@@ -117,7 +117,7 @@ A Hilbert space is an inner product space complete for the induced norm; the inn
 | $\{e_\alpha\}$, $\delta_{\alpha\beta}$ | orthonormal set and the Kronecker delta |
 | $J$, $J^2=I$ | conjugation, antiunitary involution |
 | $H_J=\{x:Jx=x\}$ | real form of the conjugation |
-| $\Phi(y)=\langle\cdot,y\rangle$ | Riesz map, conjugate-linear isometry $H\to H^*$ |
+| $\digamma_{\mathrm{rzs}}(y)=\langle\cdot,y\rangle$ | Riesz map, conjugate-linear isometry $H\to H^*$ |
 | $H^*\cong H$ | self-duality, conjugate-linear |
 
 ## Further Reading

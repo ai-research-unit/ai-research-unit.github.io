@@ -50,7 +50,7 @@ and the assignment $A \mapsto A^{*_B}$ transported to $V^{*}$ by the identificat
 
 **Proof.** The transposition is a contravariant functor, so $(A^{\mathsf{T}})^{\mathsf{T}} = A$ under the double-dual identification, and the adjoint is an involution; applying the previous proposition to the transpose and to the adjoint gives the displayed identity, and the transport statement is the definition of the involution transported by an isomorphism.
 
-**Corollary (the involutions correspond).** If $\Phi_{B}$ is the involution on $\operatorname{End}_F(V)$ with $\Phi_B(A) = A^{*_B}$ and $\Phi_{B^{*}}$ the corresponding involution on $\operatorname{End}_F(V^{*})$, then the isomorphism $V^{*}\cong V$ conjugates $\Phi_{B^{*}}$ into $\Phi_B$; the two have the same type in the sense of the involution of a linear space, and the same fixed part under the identification.
+**Corollary (the involutions correspond).** If $\digamma_{\mathrm{ivl},B}$ is the involution on $\operatorname{End}_F(V)$ with $\digamma_{\mathrm{ivl},B}(A) = A^{*_B}$ and $\digamma_{\mathrm{ivl},B^{*}}$ the corresponding involution on $\operatorname{End}_F(V^{*})$, then the isomorphism $V^{*}\cong V$ conjugates $\digamma_{\mathrm{ivl},B^{*}}$ into $\digamma_{\mathrm{ivl},B}$; the two have the same type in the sense of the involution of a linear space, and the same fixed part under the identification.
 
 **Proof.** Conjugation by an isomorphism preserves the order and the multiplication, hence the involutions; the fixed parts correspond because the isomorphism is bijective.
 
@@ -76,7 +76,7 @@ A non-degenerate reflexive pairing $B$ on $V$ induces a pairing $B^{*}$ on the d
 | $A^{\mathsf{T}}\ell = \ell A$ | the transpose on the dual |
 | $A^{*}$ | the $B$-adjoint on $V$ |
 | $(A^{\mathsf{T}})^{*_{B^{*}}}=(A^{*_B})^{\mathsf{T}}$ | commutation of the two dualities |
-| $\Phi_B, \Phi_{B^{*}}$ | the involutions on the two endomorphism algebras |
+| $\digamma_{\mathrm{ivl},B}, \digamma_{\mathrm{ivl},B^{*}}$ | the involutions on the two endomorphism algebras |
 
 ## Further Reading
 

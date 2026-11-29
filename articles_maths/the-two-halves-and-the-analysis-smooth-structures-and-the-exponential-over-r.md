@@ -15,10 +15,10 @@ The article proves that $\operatorname{Sym}_n$ and $\operatorname{Skew}_n$ are e
 **The sum map is a linear isomorphism.**
 
 $$
-\Phi:\operatorname{Sym}_n\oplus\operatorname{Skew}_n\to M_n(\mathbb{R}),\qquad \Phi(S,K)=S+K,
+\digamma_{\mathrm{dcm}}:\operatorname{Sym}_n\oplus\operatorname{Skew}_n\to M_n(\mathbb{R}),\qquad \digamma_{\mathrm{dcm}}(S,K)=S+K,
 $$
 
-with inverse $X\mapsto\bigl(\tfrac12(X+X^{\mathsf T}),\tfrac12(X-X^{\mathsf T})\bigr)$. So $\Phi$ is a diffeomorphism, and the two halves give a smooth product decomposition of the algebra.
+with inverse $X\mapsto\bigl(\tfrac12(X+X^{\mathsf T}),\tfrac12(X-X^{\mathsf T})\bigr)$. So $\digamma_{\mathrm{dcm}}$ is a diffeomorphism, and the two halves give a smooth product decomposition of the algebra.
 
 **The inverse formula is the projection onto each factor.** Write $\pi_{+}(X)=\tfrac12(X+X^{\mathsf T})$ and $\pi_{-}(X)=\tfrac12(X-X^{\mathsf T})$. Then $\pi_{+}$ and $\pi_{-}$ are linear, hence smooth, and they satisfy
 
@@ -117,7 +117,7 @@ $\operatorname{Sym}_n$ and $\operatorname{Skew}_n$ are embedded submanifolds of 
 | Symbol | Meaning |
 |---|---|
 | $\pi_{+},\pi_{-}$ | the symmetrisation and antisymmetrisation projections |
-| $\Phi$ | the linear isomorphism $\operatorname{Sym}_n\oplus\operatorname{Skew}_n\to M_n(\mathbb{R})$ |
+| $\digamma_{\mathrm{dcm}}$ | the linear isomorphism $\operatorname{Sym}_n\oplus\operatorname{Skew}_n\to M_n(\mathbb{R})$ |
 | $e^{S}$, $e^{K}$ | the stretch and the rotation parts of the exponential |
 | $\Theta(A)=(A^{\mathsf T})^{-1}$ | the Cartan involution of the group |
 | $\operatorname{ad}_S$ | the commutator operator used in dexp |

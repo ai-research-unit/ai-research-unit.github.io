@@ -166,7 +166,7 @@ $$
 \|x^{*}x\| = \|x\|^{2} \qquad \text{for every } x \in A ,
 $$
 
-where $x^{*}x$ is the Hermitian element $\Psi(x,x)$ of *Hermitian Forms on a Sesqualgebra*, §*The Diagonal*, that is, the diagonal value at $(x,x)$ of the $A$-valued form $\Psi$ of the involution.
+where $x^{*}x$ is the Hermitian element $\digamma_{\mathrm{qfm}}(x,x)$ of *Hermitian Forms on a Sesqualgebra*, §*The Diagonal*, that is, the diagonal value at $(x,x)$ of the $A$-valued form $\digamma_{\mathrm{qfm}}$ of the involution.
 
 **Theorem (the involution is isometric).** Let the object be normed by its form and let the $\mathrm{C}^*$-condition hold. Then
 

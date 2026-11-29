@@ -161,17 +161,17 @@ The involution on the endomorphism ring of a module is therefore not a new notio
 
 ### The involution is canonical for a fixed pairing
 
-**Proposition.** For a fixed pairing the involution ${}^{*}$ is independent of the basis: in a basis with Gram matrix $\Phi$ (so $\langle m,n\rangle=[m]^{\mathsf{T}}\Phi[n]$) the involution reads
+**Proposition.** For a fixed pairing the involution ${}^{*}$ is independent of the basis: in a basis with Gram matrix $\digamma_{\mathrm{pai}}$ (so $\langle m,n\rangle=[m]^{\mathsf{T}}\digamma_{\mathrm{pai}}[n]$) the involution reads
 
 $$
-[f^{*}]=\Phi^{-1}[f]^{\mathsf{T}}\Phi,
+[f^{*}]=\digamma_{\mathrm{pai}}^{-1}[f]^{\mathsf{T}}\digamma_{\mathrm{pai}},
 $$
 
 and a change of basis conjugates both $[f]$ and $[f^{*}]$ by the same matrix, so the assignment $f\mapsto f^{*}$ on $E$ is unchanged.
 
-*Proof.* $\langle f(m),n\rangle=[m]^{\mathsf{T}}[f]^{\mathsf{T}}\Phi[n]$ and $\langle m,f^{*}(n)\rangle=[m]^{\mathsf{T}}\Phi[f^{*}][n]$, so $\Phi[f^{*}]=[f]^{\mathsf{T}}\Phi$ and the formula follows; a change of basis replaces $[f]$ by $P^{-1}[f]P$ and $\Phi$ by $P^{\mathsf{T}}\Phi P$, and the two changes cancel in the formula.
+*Proof.* $\langle f(m),n\rangle=[m]^{\mathsf{T}}[f]^{\mathsf{T}}\digamma_{\mathrm{pai}}[n]$ and $\langle m,f^{*}(n)\rangle=[m]^{\mathsf{T}}\digamma_{\mathrm{pai}}[f^{*}][n]$, so $\digamma_{\mathrm{pai}}[f^{*}]=[f]^{\mathsf{T}}\digamma_{\mathrm{pai}}$ and the formula follows; a change of basis replaces $[f]$ by $P^{-1}[f]P$ and $\digamma_{\mathrm{pai}}$ by $P^{\mathsf{T}}\digamma_{\mathrm{pai}} P$, and the two changes cancel in the formula.
 
-Multiplying the pairing by an invertible element $\lambda$ also leaves the involution unchanged, since $(\lambda\Phi)^{-1}[f]^{\mathsf{T}}(\lambda\Phi)=\Phi^{-1}[f]^{\mathsf{T}}\Phi$: only the class of the pairing up to scalars matters.
+Multiplying the pairing by an invertible element $\lambda$ also leaves the involution unchanged, since $(\lambda\digamma_{\mathrm{pai}})^{-1}[f]^{\mathsf{T}}(\lambda\digamma_{\mathrm{pai}})=\digamma_{\mathrm{pai}}^{-1}[f]^{\mathsf{T}}\digamma_{\mathrm{pai}}$: only the class of the pairing up to scalars matters.
 
 ### Different pairings give different involutions
 

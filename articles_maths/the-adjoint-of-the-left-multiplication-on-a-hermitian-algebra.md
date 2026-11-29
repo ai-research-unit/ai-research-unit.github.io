@@ -42,9 +42,9 @@ so $\bar L_x\bar L_x^{*}$ and $\bar L_x^{*}\bar L_x$ are positive operators, and
 
 **Proof.** The two displays are the definition of the Hermitian adjoint.
 
-**Proposition (the adjoint is determined by the form).** If an antilinear map $\Phi$ of $A$ satisfies $L_{\Phi(x)} = L_x^{*}$ for every $x$ then $\Phi = \dagger$; the adjoint axiom therefore determines the involution and conversely.
+**Proposition (the adjoint is determined by the form).** If an antilinear map $\digamma_{\mathrm{adj}}$ of $A$ satisfies $L_{\Phi(x)} = L_x^{*}$ for every $x$ then $\digamma_{\mathrm{adj}} = \dagger$; the adjoint axiom therefore determines the involution and conversely.
 
-**Proof.** Evaluating at $1$ gives $\Phi(x) = \Phi(x)\cdot 1 = L_{\Phi(x)}1 = L_x^{*}1 = x^{\dagger}$ by the previous proposition.
+**Proof.** Evaluating at $1$ gives $\digamma_{\mathrm{adj}}(x) = \digamma_{\mathrm{adj}}(x)\cdot 1 = L_{\Phi(x)}1 = L_x^{*}1 = x^{\dagger}$ by the previous proposition.
 
 The **Tomita operator**, the **polar decomposition** $\bar S=J\Delta^{1/2}$, the **modular operator** and the completion-level self-adjointness and unitarity criteria are operator theory and are in *The Modular Structure of a Hermitian Algebra* (Part II).
 

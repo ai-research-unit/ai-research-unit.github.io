@@ -29,13 +29,13 @@ an algebra of complex dimension eight and real dimension sixteen. The superscrip
 **Proposition (the complexification is a direct sum).** The rules
 
 $$
-\Phi(x\otimes 1)=(x,\bar x),\qquad \Phi(x\otimes i)=(ix,i\bar x)
+\digamma_{\mathrm{map}}(x\otimes 1)=(x,\bar x),\qquad \digamma_{\mathrm{map}}(x\otimes i)=(ix,i\bar x)
 $$
 
 define an isomorphism of $\mathbb{C}$-algebras
 
 $$
-\Phi:\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}\longrightarrow \mathbb{B}\oplus\mathbb{B},
+\digamma_{\mathrm{map}}:\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}\longrightarrow \mathbb{B}\oplus\mathbb{B},
 $$
 
 where $\bar x$ is the coefficient conjugation of $\mathbb{B}$.
@@ -46,7 +46,7 @@ $$
 (x,\bar x)(y,\bar y)=(xy,\overline{xy}),\qquad (ix,i\bar x)(y,\bar y)=(ixy,i\overline{xy}),
 $$
 
-and the two remaining products follow from these by the commutation $x\otimes i=i(x\otimes1)$. A $\mathbb{C}$-linear multiplicative map of algebras is a homomorphism. For surjectivity, let $(u,v)$ be given and put $y=i(\bar v-u)/2$ and $x=u-iy$; then $x+iy=u$ and $\bar x+i\bar y=v$, so $(u,v)=\Phi(x\otimes1)+\Phi(y\otimes i)$. The two sides have complex dimension eight, so the surjective homomorphism is an isomorphism. ∎
+and the two remaining products follow from these by the commutation $x\otimes i=i(x\otimes1)$. A $\mathbb{C}$-linear multiplicative map of algebras is a homomorphism. For surjectivity, let $(u,v)$ be given and put $y=i(\bar v-u)/2$ and $x=u-iy$; then $x+iy=u$ and $\bar x+i\bar y=v$, so $(u,v)=\digamma_{\mathrm{map}}(x\otimes1)+\digamma_{\mathrm{map}}(y\otimes i)$. The two sides have complex dimension eight, so the surjective homomorphism is an isomorphism. ∎
 
 **The two copies.** Write
 
@@ -56,7 +56,7 @@ $$
 
 for the two embeddings of the complex form. They are the inclusions of the two summands, each is injective, and their images commute elementwise: $\iota_1(M)\iota_2(N)=0$ for all $M,N$.
 
-**Remark (the canonical real copy is slanted).** The first rule of $\Phi$ gives $\Phi(x\otimes1)=(x,\bar x)$, so the image of the real algebra itself in its complexification is the **slanted** copy $\{(x,\bar x):x\in\mathbb{B}\}$, not the diagonal $\{(x,x)\}$ and not a summand. That copy is a real form of the complexification, and the eighth section identifies it with the slanted form. Its existence is general: the complexification of a real algebra always contains the algebra, slanted by the conjugation of the scalars.
+**Remark (the canonical real copy is slanted).** The first rule of $\digamma_{\mathrm{map}}$ gives $\digamma_{\mathrm{map}}(x\otimes1)=(x,\bar x)$, so the image of the real algebra itself in its complexification is the **slanted** copy $\{(x,\bar x):x\in\mathbb{B}\}$, not the diagonal $\{(x,x)\}$ and not a summand. That copy is a real form of the complexification, and the eighth section identifies it with the slanted form. Its existence is general: the complexification of a real algebra always contains the algebra, slanted by the conjugation of the scalars.
 
 **Warning (the complex form is not the complexification).** The complex form of $\mathbb{B}_{\mathbb{R}}$ is $\mathbb{B}=M_2(\mathbb{C})$, of complex dimension four. The complexification is $M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, of complex dimension eight. The two objects are different, their subalgebra lattices are different, and a statement about one is not a statement about the other. This article develops the second. The first enters only through its two copies $\iota_1(\mathbb{B})$ and $\iota_2(\mathbb{B})$ inside the second.
 
@@ -401,9 +401,9 @@ so the two mixed structures are conjugate and give isomorphic algebras. The dist
 
 **Remark (a commonly quoted list of four, corrected).** A commonly quoted list names four real forms, $\mathbb{H}\oplus\mathbb{H}$, $M_2(\mathbb{R})\oplus M_2(\mathbb{R})$, $M_2(\mathbb{C})$ and $\mathbb{B}\oplus\bar{\mathbb{B}}$. The list omits the mixed pair $\mathbb{H}\oplus M_2(\mathbb{R})$ and counts the slanted form twice, since $\mathbb{B}\oplus\bar{\mathbb{B}}=\{(u,\bar u)\}$ is the slanted form already listed as $M_2(\mathbb{C})$. The correct count is five structures, four conjugacy classes and four algebras, and the mixed pair is not exotic: it is the complexification of the two real forms taken separately, and it appears whenever the two summands are used for different purposes.
 
-**Theorem (the diagonal correspondence).** For either real structure $\theta$ of $\mathbb{B}$, the map $x\mapsto\Phi(x\otimes1)=(x,\bar x)$ is an isomorphism of the real form $\mathbb{B}^{\theta}$ onto a copy of itself inside the pair form $\mathbb{B}^{\theta}\oplus\mathbb{B}^{\theta}$, and that copy lies inside the slanted form, which contains the two copies for the two choices of $\theta$.
+**Theorem (the diagonal correspondence).** For either real structure $\theta$ of $\mathbb{B}$, the map $x\mapsto\digamma_{\mathrm{map}}(x\otimes1)=(x,\bar x)$ is an isomorphism of the real form $\mathbb{B}^{\theta}$ onto a copy of itself inside the pair form $\mathbb{B}^{\theta}\oplus\mathbb{B}^{\theta}$, and that copy lies inside the slanted form, which contains the two copies for the two choices of $\theta$.
 
-*Proof.* Let $x\in\mathbb{B}^{\theta}$. Then $\theta(\bar x)=\overline{\theta(x)}=\bar x$, because the two real structures of $\mathbb{B}$ commute: $\sigma_{\mathrm{split}}=\operatorname{Ad}_{\vec e_y}\circ\sigma_1$ with $\sigma_1(\vec e_y)=\vec e_y$, and an inner automorphism by an element fixed by $\sigma_1$ commutes with $\sigma_1$. So $(x,\bar x)$ is fixed by $\theta\times\theta$. It is fixed by $\tau$ by construction. The map $x\mapsto(x,\bar x)$ is the restriction of the algebra isomorphism $\Phi$ and is therefore injective, and its image has real dimension four in each case. ∎
+*Proof.* Let $x\in\mathbb{B}^{\theta}$. Then $\theta(\bar x)=\overline{\theta(x)}=\bar x$, because the two real structures of $\mathbb{B}$ commute: $\sigma_{\mathrm{split}}=\operatorname{Ad}_{\vec e_y}\circ\sigma_1$ with $\sigma_1(\vec e_y)=\vec e_y$, and an inner automorphism by an element fixed by $\sigma_1$ commutes with $\sigma_1$. So $(x,\bar x)$ is fixed by $\theta\times\theta$. It is fixed by $\tau$ by construction. The map $x\mapsto(x,\bar x)$ is the restriction of the algebra isomorphism $\digamma_{\mathrm{map}}$ and is therefore injective, and its image has real dimension four in each case. ∎
 
 **Remark (the correspondence is diagonal, not bijective).** The two real forms of $\mathbb{B}$ give two of the five real structures of the complexification, and they give them twice: once inside their own pair form and once inside the slanted form, which contains both. The mixed pair form is not the image of anything in $\mathbb{B}$: it is the complexification of the two real forms used separately, and it has no counterpart in the classification of the real structures of $\mathbb{B}$. The direction of the correspondence is therefore one-way: every real form of $\mathbb{B}$ gives a real form of the complexification, and not every real form of the complexification comes from one.
 
@@ -569,7 +569,7 @@ is a surjective homomorphism onto $GL(2,\mathbb{C})$: every invertible matrix is
 
 ## Summary
 
-**The complex form and the complexification.** The complex form of $\mathbb{B}_{\mathbb{R}}$ is $\mathbb{B}=M_2(\mathbb{C})$, of complex dimension four; the complexification is $\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}=M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, of complex dimension eight, identified with the direct sum by $\Phi(x\otimes1)=(x,\bar x)$ and $\Phi(x\otimes i)=(ix,i\bar x)$. The image of the real algebra itself is the slanted copy $\{(x,\bar x)\}$ and not a summand. The complex form is simple; the complexification has the four ideals $0$, $\Pi_1$, $\Pi_2$ and the whole, and the two middle ones are simple.
+**The complex form and the complexification.** The complex form of $\mathbb{B}_{\mathbb{R}}$ is $\mathbb{B}=M_2(\mathbb{C})$, of complex dimension four; the complexification is $\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}=M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, of complex dimension eight, identified with the direct sum by $\digamma_{\mathrm{map}}(x\otimes1)=(x,\bar x)$ and $\digamma_{\mathrm{map}}(x\otimes i)=(ix,i\bar x)$. The image of the real algebra itself is the slanted copy $\{(x,\bar x)\}$ and not a summand. The complex form is simple; the complexification has the four ideals $0$, $\Pi_1$, $\Pi_2$ and the whole, and the two middle ones are simple.
 
 **The two central idempotents.** $\Pi_1=(I,0)$ and $\Pi_2=(0,I)$ are idempotent, orthogonal, central, sum to the identity, and are the only nonzero central idempotents. The Peirce decomposition relative to them has vanishing off-diagonal components, because the pair is central, so the algebra splits into the two blocks and nothing more; the non-central Peirce cut of each factor is the four-line decomposition of the companion article, and the contrast between the two cuts is the source of everything that follows.
 
@@ -596,7 +596,7 @@ is a surjective homomorphism onto $GL(2,\mathbb{C})$: every invertible matrix is
 | $\mathbb{B}$ | the complex form, $M_2(\mathbb{C})$ |
 | $\mathbb{B}_{\mathbb{R}}$ | the same algebra with real scalars |
 | $\mathbb{B}^{\oplus 2}_{\mathbb{C}}$ | the complexification, $\mathbb{B}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}$ |
-| $\Phi$ | the isomorphism onto $\mathbb{B}\oplus\mathbb{B}$ |
+| $\digamma_{\mathrm{map}}$ | the isomorphism onto $\mathbb{B}\oplus\mathbb{B}$ |
 | $\iota_1,\iota_2$ | the two inclusions of the complex form |
 | $\Pi_1,\Pi_2$ | the two central idempotents $(I,0)$ and $(0,I)$ |
 | $A_{ij}$ | the Peirce components $\Pi_iA\Pi_j$ |

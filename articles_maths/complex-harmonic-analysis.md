@@ -224,19 +224,19 @@ where $\bar{\zeta}$ is the complex conjugate of $\zeta$. The symbol vanishes on 
 The **fundamental solution** of the Laplacian on $\mathbb{C}$ is
 
 $$
-\Phi(Q) = \frac{1}{2\pi} \log \sqrt{\langle Q\rangle_{*}}.
+\digamma_{\mathrm{fnd}}(Q) = \frac{1}{2\pi} \log \sqrt{\langle Q\rangle_{*}}.
 $$
 
 It satisfies
 
 $$
-\Delta \Phi = \delta_0
+\Delta \digamma_{\mathrm{fnd}} = \delta_0
 $$
 
-in the sense of distributions. The Fourier transform of $\Phi$ is the tempered distribution
+in the sense of distributions. The Fourier transform of $\digamma_{\mathrm{fnd}}$ is the tempered distribution
 
 $$
-\hat{\Phi}(\zeta) = -\frac{1}{4\pi^2 |\zeta|^2},
+\hat{\digamma_{\mathrm{fnd}}}(\zeta) = -\frac{1}{4\pi^2 |\zeta|^2},
 $$
 
 which is defined by principal value.

@@ -65,7 +65,7 @@ and $Q_{\blacktriangle}\cdot\frac{-Q_{\blacktriangledown}}{Q_{\blacktriangle}^{2
 
 **Theorem (the structure of the group of invertibles).** The map
 $$
-\boxed{\; \Phi:{\mathbb{B}_{\mathrm{red}}}^{\times}\to\mathbb{C}^{\times}\times\mathbb{C}^{\times},\qquad \breve Q\mapsto(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown}) \;},
+\boxed{\; \digamma_{\mathrm{chr}}:{\mathbb{B}_{\mathrm{red}}}^{\times}\to\mathbb{C}^{\times}\times\mathbb{C}^{\times},\qquad \breve Q\mapsto(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown}) \;},
 $$
 is an isomorphism of groups.
 

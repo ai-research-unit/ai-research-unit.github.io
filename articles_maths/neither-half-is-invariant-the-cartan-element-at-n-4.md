@@ -44,9 +44,9 @@ The left side is the image of a symmetric matrix under the adjoint action of a g
 
 *Proof.* On a symmetric matrix with $J_z$ symmetric, $(J_zX-XJ_z)^{\mathsf T}=XJ_z-J_zX=-(J_zX-XJ_z)$, so the image is antisymmetric; the same computation with the signs reversed gives the other inclusion.
 
-**Corollary.** The copy does not preserve the splitting: the conjugated matrix $\Phi_q(E_{01}+E_{10})$ is not symmetric for $q$ whose generator has a nonzero $J_z$ component.
+**Corollary.** The copy does not preserve the splitting: the conjugated matrix $\digamma_{\mathrm{cnj},q}(E_{01}+E_{10})$ is not symmetric for $q$ whose generator has a nonzero $J_z$ component.
 
-*Proof.* The derivative at the identity of $q\mapsto\Phi_q(X)$ is $\operatorname{ad}_{\xi}X$ for $\xi$ in the Lie algebra; if the derivative is antisymmetric and nonzero, the curve leaves $\operatorname{Sym}$.
+*Proof.* The derivative at the identity of $q\mapsto\digamma_{\mathrm{cnj},q}(X)$ is $\operatorname{ad}_{\xi}X$ for $\xi$ in the Lie algebra; if the derivative is antisymmetric and nonzero, the curve leaves $\operatorname{Sym}$.
 
 **The reading.** The failure is not a failure of the group but a failure of the complexified action: the real Lie algebra preserves other splittings, and the complex-linear combinations of its elements do not preserve this one.
 

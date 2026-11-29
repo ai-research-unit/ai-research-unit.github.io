@@ -48,9 +48,9 @@ $$
 \boxed{\;E = E_0 \oplus E_1 , \qquad E_0 = \{X : \alpha X \alpha = X\} , \qquad E_1 = \{X : \alpha X \alpha = -X\}\;} .
 $$
 
-The conjugation $\Phi_\alpha(X) = \alpha X \alpha$ is an involution of the linear space $E$, equal to the grade involution of the grading $E = E_0 \oplus E_1$; its type is $(p^2+q^2, 2nm)$ with $p=\dim V_0$ and $q=\dim V_1$, and its trace is $(n-m)^2$.
+The conjugation $\digamma_{\mathrm{ivl},\alpha}(X) = \alpha X \alpha$ is an involution of the linear space $E$, equal to the grade involution of the grading $E = E_0 \oplus E_1$; its type is $(p^2+q^2, 2nm)$ with $p=\dim V_0$ and $q=\dim V_1$, and its trace is $(n-m)^2$.
 
-**Proof.** The decomposition of a matrix in a basis adapted to $V_0 \oplus V_1$ into its four blocks, and the grouping of the two diagonal blocks as even and the two off-diagonal blocks as odd, gives $E = E_0\oplus E_1$; the condition $\alpha X \alpha = X$ is exactly the preservation of the two parts, and $\alpha X \alpha = -X$ the exchange of them. The assertions about $\Phi_\alpha$ and its type are the computation of *Involutive Linear Spaces* for the involution $T=\alpha$: in the basis of matrix units $E_{ij}$, $\Phi_\alpha(E_{ij}) = \varepsilon_i\varepsilon_j E_{ij}$ with $\varepsilon_i = 1$ for the even indices and $-1$ for the odd ones, so the eigenvalue $1$ occurs $n^2+m^2$ times and $-1$ occurs $2nm$ times.
+**Proof.** The decomposition of a matrix in a basis adapted to $V_0 \oplus V_1$ into its four blocks, and the grouping of the two diagonal blocks as even and the two off-diagonal blocks as odd, gives $E = E_0\oplus E_1$; the condition $\alpha X \alpha = X$ is exactly the preservation of the two parts, and $\alpha X \alpha = -X$ the exchange of them. The assertions about $\digamma_{\mathrm{ivl},\alpha}$ and its type are the computation of *Involutive Linear Spaces* for the involution $T=\alpha$: in the basis of matrix units $E_{ij}$, $\digamma_{\mathrm{ivl},\alpha}(E_{ij}) = \varepsilon_i\varepsilon_j E_{ij}$ with $\varepsilon_i = 1$ for the even indices and $-1$ for the odd ones, so the eigenvalue $1$ occurs $n^2+m^2$ times and $-1$ occurs $2nm$ times.
 
 **Corollary (the multiplication without the sign).** The product of two even endomorphisms and the product of two odd endomorphisms are even, and the product of an even and an odd endomorphism is odd; hence $E_0E_0 \subseteq E_0$, $E_1E_1 \subseteq E_0$, $E_0E_1 \subseteq E_1$ and $E_1E_0 \subseteq E_1$. The **graded commutator** $[X,Y] = XY - (-1)^{|X||Y|}YX$, which uses the sign rule, is *Superalgebras and Graded Structures*, and only the parity of the products is used here.
 
@@ -82,7 +82,7 @@ and the grade involution of the tensor product is $\alpha_V \otimes \alpha_W$.
 
 ## Summary
 
-A $\mathbb{Z}/2$-grading $V = V_0\oplus V_1$ and a linear involution of $V$ are the same datum: the grade involution $\alpha$, equal to $+\mathrm{id}$ on $V_0$ and $-\mathrm{id}$ on $V_1$, has the grading as its eigenspace decomposition, and the eigenspace decomposition of any linear involution is a grading with that involution as its grade involution. The grade involution has type $(\dim V_0,\dim V_1)$ and projectors $\tfrac12(\mathrm{id}\pm\alpha)$. An endomorphism of a graded space is even or odd according to whether it preserves or exchanges the two parts; the endomorphism algebra decomposes as $E = E_0\oplus E_1$ with $E_0$ the even and $E_1$ the odd endomorphisms, the conjugation $\Phi_\alpha$ being the grade involution of that decomposition, of type $(p^2+q^2,2nm)$ and trace $(n-m)^2$. The dual is graded by the annihilators of the two parts with the transposed involution as grade involution, and the tensor product is graded by the parity of the sum of the parities, with $\alpha_V\otimes\alpha_W$ its grade involution. The sign rule on the flip, and the general theory of superalgebras, are *Superalgebras and Graded Structures*.
+A $\mathbb{Z}/2$-grading $V = V_0\oplus V_1$ and a linear involution of $V$ are the same datum: the grade involution $\alpha$, equal to $+\mathrm{id}$ on $V_0$ and $-\mathrm{id}$ on $V_1$, has the grading as its eigenspace decomposition, and the eigenspace decomposition of any linear involution is a grading with that involution as its grade involution. The grade involution has type $(\dim V_0,\dim V_1)$ and projectors $\tfrac12(\mathrm{id}\pm\alpha)$. An endomorphism of a graded space is even or odd according to whether it preserves or exchanges the two parts; the endomorphism algebra decomposes as $E = E_0\oplus E_1$ with $E_0$ the even and $E_1$ the odd endomorphisms, the conjugation $\digamma_{\mathrm{ivl},\alpha}$ being the grade involution of that decomposition, of type $(p^2+q^2,2nm)$ and trace $(n-m)^2$. The dual is graded by the annihilators of the two parts with the transposed involution as grade involution, and the tensor product is graded by the parity of the sum of the parities, with $\alpha_V\otimes\alpha_W$ its grade involution. The sign rule on the flip, and the general theory of superalgebras, are *Superalgebras and Graded Structures*.
 
 ## Summary of Notation
 
@@ -95,7 +95,7 @@ A $\mathbb{Z}/2$-grading $V = V_0\oplus V_1$ and a linear involution of $V$ are 
 | $P_0,P_1 = \tfrac12(\mathrm{id}\pm\alpha)$ | the projectors onto the two parts |
 | $E = \operatorname{End}_F(V)$ | the endomorphism algebra |
 | $E_0,E_1$ | the even and odd endomorphisms, $E=E_0\oplus E_1$ |
-| $\Phi_\alpha(X)=\alpha X\alpha$ | the grade involution of $E$ |
+| $\digamma_{\mathrm{ivl},\alpha}(X)=\alpha X\alpha$ | the grade involution of $E$ |
 | $(V^{*})_0,(V^{*})_1$ | the graded parts of the dual |
 | $\alpha_V\otimes\alpha_W$ | the grade involution of a tensor product |
 | $\tau$ | the flip, whose sign rule is deferred |

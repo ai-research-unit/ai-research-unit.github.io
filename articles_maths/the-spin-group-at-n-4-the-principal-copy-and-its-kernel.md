@@ -53,20 +53,20 @@ hold up to a residual of order $10^{-16}$, which is the rounding of the arithmet
 **Definition.** For $q\in SU(2)$ and $X\in M_4(\mathbb{C})$ let
 
 $$
-\Phi_q(X)=\rho(q)\,X\,\rho(q)^{-1},
+\digamma_{\mathrm{cnj},q}(X)=\rho(q)\,X\,\rho(q)^{-1},
 $$
 
 where $\rho(q)=\operatorname{Sym}^3 q$. This is the **conjugation action** of the principal copy on the algebra.
 
-**Proposition.** $\rho(q)$ is unitary for every $q$, that is, $\rho(q)^{\dagger}=\rho(q)^{-1}$, and $\Phi_q$ is an algebra automorphism with $\Phi_q\circ\Phi_{q'}=\Phi_{qq'}$.
+**Proposition.** $\rho(q)$ is unitary for every $q$, that is, $\rho(q)^{\dagger}=\rho(q)^{-1}$, and $\digamma_{\mathrm{cnj},q}$ is an algebra automorphism with $\digamma_{\mathrm{cnj},q}\circ\digamma_{\mathrm{cnj},q'}=\digamma_{\mathrm{cnj},qq'}$.
 
 *Proof.* A symmetric power of a unitary matrix is unitary in the orthonormal weight basis, and the transpose conjugate of $\operatorname{Sym}^3 q$ is $\operatorname{Sym}^3(q^{\dagger})=\operatorname{Sym}^3(q^{-1})$. Conjugation by an invertible element is an automorphism, and the composition law is associativity of the product.
 
-**Corollary.** $\Phi_q$ preserves the trace, the determinant, the rank and the spectrum of $X$.
+**Corollary.** $\digamma_{\mathrm{cnj},q}$ preserves the trace, the determinant, the rank and the spectrum of $X$.
 
 *Proof.* All four are invariants of similarity.
 
-**Corollary.** $\Phi_q$ is a unitary operator on the algebra for the Hilbert–Schmidt form, since $\operatorname{tr}\bigl(\Phi_q(X)^{\dagger}\Phi_q(Y)\bigr)=\operatorname{tr}(X^{\dagger}Y)$.
+**Corollary.** $\digamma_{\mathrm{cnj},q}$ is a unitary operator on the algebra for the Hilbert–Schmidt form, since $\operatorname{tr}\bigl(\digamma_{\mathrm{cnj},q}(X)^{\dagger}\digamma_{\mathrm{cnj},q}(Y)\bigr)=\operatorname{tr}(X^{\dagger}Y)$.
 
 *Proof.* Insert $\rho(q)^{\dagger}=\rho(q)^{-1}$ and use the cyclicity of the trace.
 
@@ -90,11 +90,11 @@ where $\rho(q)=\operatorname{Sym}^3 q$. This is the **conjugation action** of th
 
 ## The Kernel on the Algebra
 
-**Proposition.** $\Phi_{-\mathrm I}(X)=(-\mathrm I_4)X(-\mathrm I_4)^{-1}=X$ for every $X$, so $-\mathrm I_2$ lies in the kernel of the algebra action.
+**Proposition.** $\digamma_{\mathrm{cnj},-\mathrm I}(X)=(-\mathrm I_4)X(-\mathrm I_4)^{-1}=X$ for every $X$, so $-\mathrm I_2$ lies in the kernel of the algebra action.
 
 *Proof.* The two signs cancel, $(-1)\cdot(-1)=+1$.
 
-**Theorem.** The kernel of $q\mapsto\Phi_q$ is exactly $\{\pm\mathrm I_2\}$, and the image is isomorphic to $SU(2)/\{\pm\mathrm I_2\}\cong SO(3)$.
+**Theorem.** The kernel of $q\mapsto\digamma_{\mathrm{cnj},q}$ is exactly $\{\pm\mathrm I_2\}$, and the image is isomorphic to $SU(2)/\{\pm\mathrm I_2\}\cong SO(3)$.
 
 *Proof.* The proposition gives the inclusion of the centre in the kernel. For the converse, an element in the kernel acts trivially on the algebra, hence on the module, since the module is a quotient of the algebra as a module; by the previous section the kernel of the module action is the centre, so the kernel of the algebra action is contained in the centre. The quotient of $SU(2)$ by its centre is $SO(3)$, and the map to $GL(M_4)$ is injective on the quotient.
 
@@ -136,7 +136,7 @@ The factorisation through $SO(3)$ is the reason every label of a summand is an i
 | $\rho(q)=\operatorname{Sym}^3 q$ | the module representation |
 | $V=\operatorname{Sym}^3 S=V_{3/2}$ | the module of the copy |
 | $J_z,J_+,J_-$ | the three generators in the weight basis |
-| $\Phi_q(X)=\rho(q)X\rho(q)^{-1}$ | the conjugation action |
+| $\digamma_{\mathrm{cnj},q}(X)=\rho(q)X\rho(q)^{-1}$ | the conjugation action |
 | $V_k$ | the carrier of spin $k$, of dimension $2k+1$ |
 | $M_4P$ | a minimal left ideal |
 

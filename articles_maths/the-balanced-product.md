@@ -133,7 +133,7 @@ $$
 (M \otimes_R N) \otimes_R P \;\cong\; M \otimes_R (N \otimes_R P), \qquad (m \otimes n) \otimes p \longmapsto m \otimes (n \otimes p).
 $$
 
-*Proof.* Fix $p \in P$. The map $(m,n) \mapsto m \otimes (n \otimes p)$ is balanced in $m,n$, so it induces $M \otimes_R N \to M \otimes_R(N \otimes_R P)$ sending $m \otimes n$ to $m \otimes(n \otimes p)$; this is additive in $p$, so the map $\Psi:(M \otimes_R N) \times P \to M \otimes_R(N \otimes_R P)$, $(t,p) \mapsto \Psi_p(t)$, is balanced and induces a map on $(M \otimes_R N) \otimes_R P$ sending $(m \otimes n) \otimes p$ to $m \otimes(n \otimes p)$. The same construction in the other order gives an inverse, since the two agree on the generating elementary tensors.
+*Proof.* Fix $p \in P$. The map $(m,n) \mapsto m \otimes (n \otimes p)$ is balanced in $m,n$, so it induces $M \otimes_R N \to M \otimes_R(N \otimes_R P)$ sending $m \otimes n$ to $m \otimes(n \otimes p)$; this is additive in $p$, so the map $\digamma_{\mathrm{map}}:(M \otimes_R N) \times P \to M \otimes_R(N \otimes_R P)$, $(t,p) \mapsto \digamma_{\mathrm{map},p}(t)$, is balanced and induces a map on $(M \otimes_R N) \otimes_R P$ sending $(m \otimes n) \otimes p$ to $m \otimes(n \otimes p)$. The same construction in the other order gives an inverse, since the two agree on the generating elementary tensors.
 
 Associativity makes it meaningful to write $M_1 \otimes_R \cdots \otimes_R M_k$ without parentheses and to speak of the tensor product of a family; the general element is a sum of $k$-fold elementary tensors.
 

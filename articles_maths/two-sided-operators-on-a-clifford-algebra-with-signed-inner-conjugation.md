@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The family of two-sided operators of *The Family of Two-Sided Operators on a Clifford Algebra* is indexed by a pair: an automorphism $\theta$ of the Clifford algebra that acts on the left factor and an anti-automorphism $c$ that acts on the right one, the operator attached to $x$ being $\Phi^{\theta,c}_x(y)=\theta(x)\,y\,c(x)$. The present article singles out the member in which the right factor is the inverse and the left factor carries the grade involution,
+The family of two-sided operators of *The Family of Two-Sided Operators on a Clifford Algebra* is indexed by a pair: an automorphism $\theta$ of the Clifford algebra that acts on the left factor and an anti-automorphism $c$ that acts on the right one, the operator attached to $x$ being $\digamma_{\mathrm{tsd}}^{\theta,c}_x(y)=\theta(x)\,y\,c(x)$. The present article singles out the member in which the right factor is the inverse and the left factor carries the grade involution,
 
 $$
 x\,y\,x^{-1}\ \longmapsto\ \alpha(x)\,y\,x^{-1},

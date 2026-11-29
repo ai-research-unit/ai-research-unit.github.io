@@ -64,11 +64,11 @@ with $A : I \to B(X)$ continuous and $B_k \in B(X)$. Its **fundamental matrix** 
 **Theorem (product formula).** On the interval $(\tau_k,\tau_{k+1}]$ the fundamental matrix is obtained by multiplying the ordinary fundamental matrices and the jump factors:
 
 $$
-\boxed{\;W(t,\tau_k^+) = \Phi_k(t)\,\bigl(I + B_k\bigr), \qquad
-W(t,t_0) = \Phi_k(t)\,(I+B_k)\,\Phi_{k-1}(\tau_k)\cdots(I+B_1)\,\Phi_0(\tau_1)\,(I+B_0)\,\Phi_{t_0}(\tau_0)\;},
+\boxed{\;W(t,\tau_k^+) = \digamma_{\mathrm{fmx},k}(t)\,\bigl(I + B_k\bigr), \qquad
+W(t,t_0) = \digamma_{\mathrm{fmx},k}(t)\,(I+B_k)\,\digamma_{\mathrm{fmx},k-1}(\tau_k)\cdots(I+B_1)\,\digamma_{\mathrm{fmx},0}(\tau_1)\,(I+B_0)\,\digamma_{\mathrm{fmx},t_0}(\tau_0)\;},
 $$
 
-where $\Phi_j$ denotes the ordinary fundamental matrix of $y'=A(t)y$ on the relevant interval. When $A$ is constant and the jumps occur at equally spaced times $\tau_k = kT$, the one-period product is
+where $\digamma_{\mathrm{fmx},j}$ denotes the ordinary fundamental matrix of $y'=A(t)y$ on the relevant interval. When $A$ is constant and the jumps occur at equally spaced times $\tau_k = kT$, the one-period product is
 
 $$
 M = \exp(A(T-\tau))\,\bigl(I+B\bigr),
@@ -195,7 +195,7 @@ The measure-driven formulation $dy = F(t,y)\,d\mu$ replaces the discrete list of
 | $y(\tau_k^-)$, $y(\tau_k^+)$ | Pre-jump and post-jump values |
 | $\Delta y|_{\tau_k}$ | Jump $y(\tau_k^+)-y(\tau_k^-)$ |
 | $W(t,s)$ | Fundamental matrix of a linear impulsive system |
-| $\Phi_j$ | Ordinary fundamental matrix $y'=A(t)y$ between impulses |
+| $\digamma_{\mathrm{fmx},j}$ | Ordinary fundamental matrix $y'=A(t)y$ between impulses |
 | $M$ | Monodromy matrix over one period |
 | Floquet multipliers, exponents | Eigenvalues of $M$ and of its logarithm $C$ |
 | $\rho(M)$ | Spectral radius of the jump matrix, $\rho(M)=\lim_n\|M^n\|^{1/n}$ |

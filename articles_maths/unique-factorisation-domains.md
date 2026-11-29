@@ -184,23 +184,23 @@ $$
 
 the coefficients $4, 6, 4, 2$ are divisible by $2$, the leading coefficient $1$ is not, and the constant term $2$ is not divisible by $4$: so the translate is Eisenstein at $2$. Since $x \mapsto x+1$ is a ring automorphism of $\mathbb{Z}[x]$, irreducibility of the translate is equivalent to irreducibility of $x^4 + 1$.
 
-**Theorem (irreducibility of $\Phi_p$).** Let $p$ be a prime number and let
+**Theorem (irreducibility of $\digamma_{\mathrm{cyc},p}$).** Let $p$ be a prime number and let
 
 $$
-\Phi_p(x) = \frac{x^p - 1}{x - 1} = x^{p-1} + x^{p-2} + \cdots + x + 1 \in \mathbb{Z}[x].
+\digamma_{\mathrm{cyc},p}(x) = \frac{x^p - 1}{x - 1} = x^{p-1} + x^{p-2} + \cdots + x + 1 \in \mathbb{Z}[x].
 $$
 
-Then $\Phi_p$ is irreducible in $\mathbb{Z}[x]$.
+Then $\digamma_{\mathrm{cyc},p}$ is irreducible in $\mathbb{Z}[x]$.
 
 **Proof.** Substitute $x + 1$ for $x$:
 
 $$
-\Phi_p(x+1) = \frac{(x+1)^p - 1}{x} = \sum_{k=1}^{p} \binom{p}{k} x^{k-1} = x^{p-1} + p x^{p-2} + \cdots + p .
+\digamma_{\mathrm{cyc},p}(x+1) = \frac{(x+1)^p - 1}{x} = \sum_{k=1}^{p} \binom{p}{k} x^{k-1} = x^{p-1} + p x^{p-2} + \cdots + p .
 $$
 
-The coefficients $\binom{p}{k}$ with $1 \leq k \leq p-1$ are divisible by $p$, the leading coefficient $\binom{p}{p} = 1$ is not, and the constant term $\binom{p}{1} = p$ is not divisible by $p^2$. So $\Phi_p(x+1)$ is Eisenstein at $p$, hence irreducible in $\mathbb{Z}[x]$, and the substitution $x \mapsto x+1$ preserves irreducibility.
+The coefficients $\binom{p}{k}$ with $1 \leq k \leq p-1$ are divisible by $p$, the leading coefficient $\binom{p}{p} = 1$ is not, and the constant term $\binom{p}{1} = p$ is not divisible by $p^2$. So $\digamma_{\mathrm{cyc},p}(x+1)$ is Eisenstein at $p$, hence irreducible in $\mathbb{Z}[x]$, and the substitution $x \mapsto x+1$ preserves irreducibility.
 
-**Corollary.** $[\mathbb{Q}(\omega_p) : \mathbb{Q}] = p - 1$ for a primitive $p$-th root of unity $\omega_p$, since $\Phi_p$ is the minimal polynomial of $\omega_p$ over $\mathbb{Q}$; the theory of the cyclotomic fields is *Cyclotomic Fields*, later in this category.
+**Corollary.** $[\mathbb{Q}(\omega_p) : \mathbb{Q}] = p - 1$ for a primitive $p$-th root of unity $\omega_p$, since $\digamma_{\mathrm{cyc},p}$ is the minimal polynomial of $\omega_p$ over $\mathbb{Q}$; the theory of the cyclotomic fields is *Cyclotomic Fields*, later in this category.
 
 ---
 
@@ -250,7 +250,7 @@ with $c \in F^{\times}$ and the $p_i$ monic irreducible polynomials, and this fa
 
 A unique factorisation domain is an integral domain in which every nonzero non-invertible is a product of irreducibles and this factorisation is unique up to order and units. It is equivalently a domain satisfying the ascending chain condition on principal ideals in which every irreducible is prime, or a domain in which every irreducible is prime and factorisations exist. In such a ring the divisors of an element are read off from the exponents in its factorisation, and the gcd of two elements is the product of the common prime factors to the smaller exponent. Euclid's lemma, that a prime element dividing a product divides a factor, holds in every Bézout domain, where it follows from the Bézout combination $up + va = 1$; in a unique factorisation domain it is the definition of primality applied to irreducibles.
 
-The rung is strictly stronger than being a domain: $\mathbb{Z}[\sqrt{-5}]$ is a domain in which $6 = 2\cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5})$ are two inequivalent factorisations into irreducibles, so $2$ is irreducible and not prime. Over a unique factorisation domain the polynomial ring is again a unique factorisation domain, by Gauss's lemma: the content is multiplicative, a primitive polynomial is irreducible over the ring exactly when it is irreducible over the fraction field, and Eisenstein's criterion certifies irreducibility from the divisibility of the coefficients, as in the proof that $\Phi_p$ is irreducible. Over a field every polynomial factors uniquely into monic irreducibles.
+The rung is strictly stronger than being a domain: $\mathbb{Z}[\sqrt{-5}]$ is a domain in which $6 = 2\cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5})$ are two inequivalent factorisations into irreducibles, so $2$ is irreducible and not prime. Over a unique factorisation domain the polynomial ring is again a unique factorisation domain, by Gauss's lemma: the content is multiplicative, a primitive polynomial is irreducible over the ring exactly when it is irreducible over the fraction field, and Eisenstein's criterion certifies irreducibility from the divisibility of the coefficients, as in the proof that $\digamma_{\mathrm{cyc},p}$ is irreducible. Over a field every polynomial factors uniquely into monic irreducibles.
 
 ## Summary of Notation
 
@@ -267,7 +267,7 @@ The rung is strictly stronger than being a domain: $\mathbb{Z}[\sqrt{-5}]$ is a 
 | primitive | $c(f) \sim 1$ |
 | $F = \operatorname{Frac}(R)$ | Fraction field of $R$ |
 | $N(a + b\sqrt{-5}) = a^2 + 5b^2$ | Multiplicative norm on $\mathbb{Z}[\sqrt{-5}]$ |
-| $\Phi_p(x)$ | Cyclotomic polynomial $x^{p-1} + \cdots + x + 1$ |
+| $\digamma_{\mathrm{cyc},p}(x)$ | Cyclotomic polynomial $x^{p-1} + \cdots + x + 1$ |
 | $\omega_p$ | Primitive $p$-th root of unity |
 | PID | Principal ideal domain |
 

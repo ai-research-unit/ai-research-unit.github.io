@@ -100,10 +100,10 @@ If the dilation is required to be **minimal**, meaning $K$ is the closed linear 
 
 ## The Krein–Naimark Extension Theorem
 
-**Definition.** A **operator-valued measure** for a symmetric operator $T$ is a positive operator-valued measure $\Phi$ on the real line with
+**Definition.** A **operator-valued measure** for a symmetric operator $T$ is a positive operator-valued measure $\digamma_{\mathrm{spm}}$ on the real line with
 
 $$
-\langle TUx,Uy\rangle=\int\lambda\,d\langle\Phi(\lambda)Ux,Uy\rangle
+\langle TUx,Uy\rangle=\int\lambda\,d\langle\digamma_{\mathrm{spm}}(\lambda)Ux,Uy\rangle
 $$
 
 for $x,y$ in the domain of $T$ and $U$ an isometry of $H$ into a larger space; the measure is the **Krein–Naimark measure** of $T$.
@@ -130,7 +130,7 @@ A spectral measure, or projection-valued measure, assigns orthogonal projections
 | $K\supseteq H$, $V$ | dilating space and isometry |
 | $V^*\pi(a)V$ | Stinespring dilation |
 | minimality of the dilation | uniqueness up to unitary |
-| $\Phi$ for a symmetric operator | Krein–Naimark measure |
+| $\digamma_{\mathrm{spm}}$ for a symmetric operator | Krein–Naimark measure |
 | extension $\leftrightarrow$ dilation | Krein–Naimark theorem |
 
 ## Further Reading

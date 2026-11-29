@@ -149,7 +149,7 @@ The polar decomposition of $\mathbb{R}$ has no boundary: it holds on $\mathbb{R}
 **The parametrisation as a homeomorphism.** The parametrisation of the group of invertibles by the two factors,
 
 $$
-\Phi : \mathbb{R}_{>0} \times \{\pm1\} \longrightarrow \mathbb{R}^\times, \qquad \Phi(\varrho, \sigma) = \varrho\sigma,
+\digamma_{\mathrm{plr}} : \mathbb{R}_{>0} \times \{\pm1\} \longrightarrow \mathbb{R}^\times, \qquad \digamma_{\mathrm{plr}}(\varrho, \sigma) = \varrho\sigma,
 $$
 
 is a bijective local homeomorphism, and a homeomorphism onto $\mathbb{R}^\times$ because the sign coordinate is discrete and the map is continuous with continuous inverse $(|q|, \operatorname{sgn}q)$; its image is all of $\mathbb{R}^\times$. It fails to cover exactly the complement $\mathbb{R}\setminus\mathbb{R}^\times = \{0\}$, a single point rather than a hypersurface, and the sign group $\{\pm1\}$ is finite, so neither the scale variable nor the sign variable has a boundary. There is no set on which the parametrisation fails, because the norm is definite and the zero-divisor class is empty; the absence of a boundary is the mathematical content of the definiteness of $\mathbb{R}$.
@@ -266,7 +266,7 @@ The exponential of the real algebra is governed by the rule $\nu^2 = -1, 0, +1$:
 | $\{\pm1\} = O(1) \cong \mathbb{Z}/2$ | the sign group, the orthogonal group of the line |
 | $q = \varrho\sigma$ | the polar decomposition |
 | $q = \exp(t)\sigma$, $t = \ln\lvert q\rvert$ | the exponential form, with the sign carried separately |
-| $\Phi(\varrho,\sigma) = \varrho\sigma$ | the parametrisation of the group of invertibles by scale and sign |
+| $\digamma_{\mathrm{plr}}(\varrho,\sigma) = \varrho\sigma$ | the parametrisation of the group of invertibles by scale and sign |
 | $\nu$ | the exponent direction, classified by $\nu^2 = -e_t$, $0$ or $+e_t$ |
 | $\mathbb{R}^\times = \mathbb{R}_{>0}\sqcup\mathbb{R}_{<0}$ | the group of invertibles, two components |
 | $M_q = [q]$ | the $1\times1$ Cayley matrix of multiplication by $q$ |

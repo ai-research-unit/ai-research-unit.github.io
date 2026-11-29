@@ -40,7 +40,7 @@ $$
 \boxed{\;\bigl(\rho^{\alpha}_a\bigr)^{*} = \rho^{\alpha}_{\alpha(a)}\;} .
 $$
 
-*Proof.* The adjoint is anti-multiplicative, $(\Phi\circ\Psi)^{*} = \Psi^{*}\circ\Phi^{*}$, so $(\rho^{\alpha}_a)^{*} = (\rho_{L_a}\circ\alpha_M)^{*} = \alpha_M^{*}\circ\rho_{L_a}^{*} = \alpha_M\circ\rho_{L_a}$. Since the grade involution intertwines the multiplication operators by $\alpha_M\rho_{L_a}\alpha_M^{-1} = \rho_{L_{\alpha(a)}}$, one has $\alpha_M\circ\rho_{L_a} = \rho_{L_{\alpha(a)}}\circ\alpha_M = \rho^{\alpha}_{\alpha(a)}$.
+*Proof.* The adjoint is anti-multiplicative, $(\digamma_{\mathrm{opr}}\circ\digamma_{\mathrm{opr}}')^{*} = \digamma_{\mathrm{opr}}'^{*}\circ\digamma_{\mathrm{opr}}^{*}$, so $(\rho^{\alpha}_a)^{*} = (\rho_{L_a}\circ\alpha_M)^{*} = \alpha_M^{*}\circ\rho_{L_a}^{*} = \alpha_M\circ\rho_{L_a}$. Since the grade involution intertwines the multiplication operators by $\alpha_M\rho_{L_a}\alpha_M^{-1} = \rho_{L_{\alpha(a)}}$, one has $\alpha_M\circ\rho_{L_a} = \rho_{L_{\alpha(a)}}\circ\alpha_M = \rho^{\alpha}_{\alpha(a)}$.
 
 **Corollary (the sign rule).** The even elements of $J$ act by self-adjoint operators and the odd elements by anti-self-adjoint operators:
 

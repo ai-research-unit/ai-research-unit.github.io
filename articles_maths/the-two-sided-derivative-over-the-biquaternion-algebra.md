@@ -70,7 +70,7 @@ The table states what each definition demands and what it gives. The third row i
 
 | Definition | Condition | Linear in $F$? | Uses an inverse? | Solutions |
 |---|---|---|---|---|
-| Quotient | $dF=\Phi\,d\tilde Z$, one-sided | yes | yes, and it must exist | affine maps only |
+| Quotient | $dF=\digamma_{\mathrm{jcb}}\,d\tilde Z$, one-sided | yes | yes, and it must exist | affine maps only |
 | Operator | $\tilde\nabla_\Phi F=0$ | yes | no | a complex vector space, infinite-dimensional |
 | Two-sided | $dF=L\,dZ\,R$ | no | no | the eikonal's class, one twistor coordinate, with the four components sharing $L$ and $R$ |
 

@@ -126,7 +126,7 @@ where the convolution is on the additive group of the line. The criterion is the
 
 **Definition.** For real $\lambda$ let
 $$
-H_\lambda(u) = \int_0^\infty \exp(\lambda v^2)\,\Phi(v)\cos(uv)\,dv, \qquad \Phi(v) = \sum_{n\geq1}\bigl(2\pi^2n^4\exp(9v/2)-3\pi n^2\exp(5v/2)\bigr)\exp(-\pi n^2\exp(2v)) ,
+H_\lambda(u) = \int_0^\infty \exp(\lambda v^2)\,\digamma_{\mathrm{tst}}(v)\cos(uv)\,dv, \qquad \digamma_{\mathrm{tst}}(v) = \sum_{n\geq1}\bigl(2\pi^2n^4\exp(9v/2)-3\pi n^2\exp(5v/2)\bigr)\exp(-\pi n^2\exp(2v)) ,
 $$
 so that $H_0$ is the Riemann $Ζ$ function in the variable $u$; let $\Lambda_{\mathrm{nwn}}$ be the infimum of the $\lambda$ for which all the zeros of $H_\lambda$ are real.
 

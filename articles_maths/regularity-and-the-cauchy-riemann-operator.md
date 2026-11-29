@@ -241,15 +241,15 @@ $$
 
 using the divergence form of $D$ and $\partial/\partial x_\alpha(B_\alpha f) = B_\alpha \partial/\partial x_\alpha f$ because $B_\alpha$ is constant.
 
-**Theorem (a fundamental solution from the Laplacian).** Let $\Phi$ be a fundamental solution of the Laplacian on $\mathbb{R}^m$, so that $\Delta \Phi = \delta_0$ in the sense of distributions. Then
+**Theorem (a fundamental solution from the Laplacian).** Let $\digamma_{\mathrm{fnd}}$ be a fundamental solution of the Laplacian on $\mathbb{R}^m$, so that $\Delta \digamma_{\mathrm{fnd}} = \delta_0$ in the sense of distributions. Then
 
 $$
-E = \bar D \Phi = \partial/\partial x_t \Phi - \sum_{k\geq1} B_k\,\partial/\partial x_k \Phi
+E = \bar D \digamma_{\mathrm{fnd}} = \partial/\partial x_t \digamma_{\mathrm{fnd}} - \sum_{k\geq1} B_k\,\partial/\partial x_k \digamma_{\mathrm{fnd}}
 $$
 
 satisfies $D E = \delta_0$; thus $E$ is a fundamental solution of $D$, and $E(x - y)$ is a Cauchy kernel.
 
-*Proof.* Since $D\bar D = \Delta$ and the coefficients are constant, $D E = D\bar D \Phi = \Delta \Phi = \delta_0$, the operators acting on distributions by differentiation.
+*Proof.* Since $D\bar D = \Delta$ and the coefficients are constant, $D E = D\bar D \digamma_{\mathrm{fnd}} = \Delta \digamma_{\mathrm{fnd}} = \delta_0$, the operators acting on distributions by differentiation.
 
 **Theorem (Cauchy–Pompeiu, derived from the divergence theorem).** Let $E$ be a fundamental solution of $D$ as above and let $\Omega \subseteq A$ be a bounded domain with smooth boundary. Then for $f$ of class $C^1$ on $\bar\Omega$ and $x \in \Omega$,
 
@@ -273,7 +273,7 @@ $$
 f(x) = \int_{\partial\Omega} E(x-y)\,\nu_B(y)\,f(y)\,dS(y), \qquad x \in \Omega ,
 $$
 
-which is the general form of the Cauchy integral formula stated in *Hypercomplex Analysis*; the derivation above exhibits it as the case $Df = 0$ of the divergence theorem for $D$. Read through the operator, the formula says three things that its statement alone does not: the kernel is obtained from a fundamental solution of the Laplacian by applying the conjugate operator, $E = \bar D\Phi$, and it is a fundamental solution of $D$ itself, $DE = \delta_0$; ellipticity is exactly what supplies one, so no separate existence hypothesis is needed; and the one-sidedness of the product fixes the position of $E$ in the integrand, on the left for left regular $f$ and on the right for right regular $f$, with the order of the remaining factors reversed.
+which is the general form of the Cauchy integral formula stated in *Hypercomplex Analysis*; the derivation above exhibits it as the case $Df = 0$ of the divergence theorem for $D$. Read through the operator, the formula says three things that its statement alone does not: the kernel is obtained from a fundamental solution of the Laplacian by applying the conjugate operator, $E = \bar D\digamma_{\mathrm{fnd}}$, and it is a fundamental solution of $D$ itself, $DE = \delta_0$; ellipticity is exactly what supplies one, so no separate existence hypothesis is needed; and the one-sidedness of the product fixes the position of $E$ in the integrand, on the left for left regular $f$ and on the right for right regular $f$, with the order of the remaining factors reversed.
 
 **Remark (the hypotheses in operator terms).** Relative to the classical Cauchy formula, which asks for holomorphy on a simply connected domain, the hypotheses here are those the divergence theorem needs for $D$: a bounded domain with a sufficiently smooth oriented boundary, so that $\nu_B$ and $dS$ are defined; $f$ of class $C^1$ on the closure $\bar\Omega$; and, when $A$ has zero divisors, a boundary that avoids the set on which the kernel is undefined, since $E$ is built from the inverse of $\bar x$ up to a scalar. Simply connectedness is not required, and the classical case is recovered for $A = \mathbb{C}$ with $D = \partial/\partial x_t + i\partial/\partial x_1$, where $\partial\Omega$ is a closed contour traversed once and $E(z) = 1/(2\pi z)$.
 
@@ -320,8 +320,8 @@ The homogeneous polynomials organise under ellipticity through the **Fischer lem
 | $\nu_B = \sum_\alpha \nu_\alpha B_\alpha$ | Conormal element of a boundary |
 | $\partial\Omega, dS$ | Boundary of a domain, surface measure |
 | $f(x) = \int_{\partial\Omega} E(x-y)\nu_B(y)f(y)dS(y)$ | Cauchy integral formula for left regular $f$ |
-| $\Phi$ | Fundamental solution of the Laplacian, $\Delta\Phi = \delta_0$ |
-| $E = \bar D\Phi$ | Fundamental solution of $D$ built from $\Phi$ |
+| $\digamma_{\mathrm{fnd}}$ | Fundamental solution of the Laplacian, $\Delta\digamma_{\mathrm{fnd}} = \delta_0$ |
+| $E = \bar D\digamma_{\mathrm{fnd}}$ | Fundamental solution of $D$ built from $\digamma_{\mathrm{fnd}}$ |
 | $\rho$ | Involutive anti-automorphism exchanging the sides |
 | $\Delta$ | Laplacian, $D\bar D = \bar D D = \Delta$ |
 | $(A,D) \sim (A',D')$ | Equivalence of hypercomplex systems |

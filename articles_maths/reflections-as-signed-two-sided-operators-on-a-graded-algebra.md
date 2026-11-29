@@ -22,7 +22,7 @@ The base is a commutative ring $R$ with $1$, $A=A^0\oplus A^1$ is a $\mathbb{Z}/
 **Theorem.** Let $\mathrm{R}(A)$ be the set of invertibles $a$ with $a\,\alpha(a)=1$ and let $\mathrm{Ref}^{\alpha}(A)$ be the set of signed two-sided operators that are reflections. The map
 
 $$
-\Phi:\mathrm{R}(A)\longrightarrow\mathrm{Ref}^{\alpha}(A),\qquad \Phi(a)=\Sigma^{\alpha}_{a,\,a^{-1}},
+\digamma_{\mathrm{tsd}}:\mathrm{R}(A)\longrightarrow\mathrm{Ref}^{\alpha}(A),\qquad \digamma_{\mathrm{tsd}}(a)=\Sigma^{\alpha}_{a,\,a^{-1}},
 $$
 
 is well defined, and its image consists of reflections whose square is the identity:
@@ -53,7 +53,7 @@ so the signed reflections generate the group of the operators $\Sigma^{\alpha}_{
 
 **Definition.** The correspondence is **nondegenerate** at $a$ when $a$ is invertible with $a\alpha(a)=1$; it is **degenerate** when $a\alpha(a)$ is a non-invertible, and **totally degenerate** when $a\alpha(a)=0$.
 
-**Theorem.** The map $\Phi$ fails to be a correspondence in the degenerate cases: if $a\alpha(a)\neq1$ then $\Sigma^{\alpha}_{a,a^{-1}}$ is not a reflection, and if $a\alpha(a)=0$ then
+**Theorem.** The map $\digamma_{\mathrm{tsd}}$ fails to be a correspondence in the degenerate cases: if $a\alpha(a)\neq1$ then $\Sigma^{\alpha}_{a,a^{-1}}$ is not a reflection, and if $a\alpha(a)=0$ then
 
 $$
 \boxed{\;\Sigma^{\alpha}_{a,a^{-1}}\circ\Sigma^{\alpha}_{a,a^{-1}}=0\;} ,
@@ -74,7 +74,7 @@ Let $A=A^0\oplus A^1$ be a graded algebra in which some odd element $u$ is inver
 
 ## Summary
 
-A **reflection** of a graded algebra is an order-two two-sided operator. The **signed reflections** are the signed two-sided operators $\Sigma^{\alpha}_{a,a^{-1}}(x)=a\alpha(x)a^{-1}$, and they are reflections exactly when $a\,\alpha(a)=1$; the grade involution itself is $\Sigma^{\alpha}_{1,1}$, and the unsigned inner conjugation is the other kind of reflection. The map $\Phi(a)=\Sigma^{\alpha}_{a,a^{-1}}$ from the invertibles with $a\alpha(a)=1$ to the signed reflections is well defined and injective modulo central units, its image is closed under composition in the sense that the product of two signed reflections is again a signed two-sided operator of the same shape with $c=a\alpha(b)$, and the product is an involution only under the stated centrality condition. In the **degenerate cases** the correspondence fails: an element with $a\alpha(a)$ a non-invertible gives a non-reflection, an element with $a\alpha(a)=0$ gives a square-zero operator, and in the exterior algebra every nonzero odd element is totally degenerate because $v^2=0$, so the geometric reflections require a Clifford algebra, which is the model of the symmetric algebras and is not used here.
+A **reflection** of a graded algebra is an order-two two-sided operator. The **signed reflections** are the signed two-sided operators $\Sigma^{\alpha}_{a,a^{-1}}(x)=a\alpha(x)a^{-1}$, and they are reflections exactly when $a\,\alpha(a)=1$; the grade involution itself is $\Sigma^{\alpha}_{1,1}$, and the unsigned inner conjugation is the other kind of reflection. The map $\digamma_{\mathrm{tsd}}(a)=\Sigma^{\alpha}_{a,a^{-1}}$ from the invertibles with $a\alpha(a)=1$ to the signed reflections is well defined and injective modulo central units, its image is closed under composition in the sense that the product of two signed reflections is again a signed two-sided operator of the same shape with $c=a\alpha(b)$, and the product is an involution only under the stated centrality condition. In the **degenerate cases** the correspondence fails: an element with $a\alpha(a)$ a non-invertible gives a non-reflection, an element with $a\alpha(a)=0$ gives a square-zero operator, and in the exterior algebra every nonzero odd element is totally degenerate because $v^2=0$, so the geometric reflections require a Clifford algebra, which is the model of the symmetric algebras and is not used here.
 
 ## Summary of Notation
 
@@ -86,7 +86,7 @@ A **reflection** of a graded algebra is an order-two two-sided operator. The **s
 | $\Sigma^{\alpha}_{a,b}(x)=a\alpha(x)b$ | the signed two-sided operator |
 | $\Sigma_{a,b}(x)=axb$ | the unsigned two-sided operator |
 | $\mathrm{R}(A)=\{a\text{ invertible}:a\alpha(a)=1\}$ | the elements defining signed reflections |
-| $\Phi(a)=\Sigma^{\alpha}_{a,a^{-1}}$ | the correspondence to the signed reflections |
+| $\digamma_{\mathrm{tsd}}(a)=\Sigma^{\alpha}_{a,a^{-1}}$ | the correspondence to the signed reflections |
 | $\mathrm{Z}(A)$ | the centre |
 
 ## Further Reading

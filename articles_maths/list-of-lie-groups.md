@@ -48,7 +48,7 @@ The elementary Lie groups come from vector spaces, from their quotients by latti
 
 ## The Simple Groups and Their Lie Algebras by Type
 
-A semisimple complex Lie algebra is a direct sum of simple algebras, and the simple algebras correspond to the connected Dynkin diagrams; the rank is the dimension of a Cartan subalgebra and the dimension is $r + \lvert\Phi\rvert$ for the root system $\Phi$. The corresponding compact simply connected groups are the simply connected forms.
+A semisimple complex Lie algebra is a direct sum of simple algebras, and the simple algebras correspond to the connected Dynkin diagrams; the rank is the dimension of a Cartan subalgebra and the dimension is $r + \lvert\digamma_{\mathrm{rtsys}}\rvert$ for the root system $\digamma_{\mathrm{rtsys}}$. The corresponding compact simply connected groups are the simply connected forms.
 
 | Type | Lie algebra | Rank | Dimension of the algebra | Compact group | Introduced in |
 |---|---|---|---|---|---|
@@ -122,7 +122,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 | $[X,Y]$, $\operatorname{ad}_x$, $\operatorname{Ad}(g)$ | the bracket, the adjoint representation of the algebra, of the group |
 | $d\digamma_{\mathrm{map},e}$ | the differential of a homomorphism at the identity |
 | $\mathrm{SL}_n$, $\mathrm{SO}_n$, $\mathrm{Sp}_n$, $\mathrm{G}_2$, $\mathrm{F}_4$, $\mathrm{E}_6$, $\mathrm{E}_7$, $\mathrm{E}_8$ | the simple Lie algebras by type |
-| $A_n$, $B_n$, $C_n$, $D_n$, $G_2$, $F_4$, $E_6$, $E_7$, $E_8$ | the types of the classification, with $r$ the rank and $\Phi$ the root system |
+| $A_n$, $B_n$, $C_n$, $D_n$, $G_2$, $F_4$, $E_6$, $E_7$, $E_8$ | the types of the classification, with $r$ the rank and $\digamma_{\mathrm{rtsys}}$ the root system |
 | $GL_n(\mathbb{K})$, $SL_n(\mathbb{K})$, $O(n)$, $SO(n)$, $\mathrm{U}(n)$, $SU(n)$, $Sp(n)$, $Sp(2n,\mathbb{R})$ | the classical matrix groups |
 | $T^n = \mathrm{U}(1)^n$ | the maximal torus of the compact examples |
 | $\operatorname{Spin}(n)$ | the universal cover of $SO(n)$ for $n \geq 3$ |

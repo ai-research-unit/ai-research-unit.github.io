@@ -90,7 +90,7 @@ because the adjoint of $T_{a,b}$ is $T_{a^{*},b^{*}}$, the composite is $T_{e_\a
 
 **Theorem.** The linear map
 $$
-\Phi:\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}^{\mathrm{opp}}\longrightarrow\operatorname{End}(\mathbb{B}),\qquad \Phi(a\otimes b^{\mathrm{op}})=T_{a,b},
+\digamma_{\mathrm{map}}:\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}^{\mathrm{opp}}\longrightarrow\operatorname{End}(\mathbb{B}),\qquad \digamma_{\mathrm{map}}(a\otimes b^{\mathrm{op}})=T_{a,b},
 $$
 is an isomorphism of algebras.
 

@@ -20,10 +20,10 @@ Every numerical value displayed below was recomputed in double precision.
 
 The rule is the Idempotent Principle of *Split-Complex Elementary Functions*, §*The Idempotent Principle*, restated here for reference.
 
-**Theorem (Idempotent Principle).** Let $\Phi(x)=\sum_{n\geq0}c_nx^n$ be a real power series with radius of convergence $\rho$, and let $Q\in\mathbb{C}_{\mathrm{spl}}$ have eigenvalues $\lambda_\pm$ with $\lvert\lambda_\pm\rvert<\rho$. Then the series $\sum c_nQ^n$ converges and
+**Theorem (Idempotent Principle).** Let $\digamma_{\mathrm{fun}}(x)=\sum_{n\geq0}c_nx^n$ be a real power series with radius of convergence $\rho$, and let $Q\in\mathbb{C}_{\mathrm{spl}}$ have eigenvalues $\lambda_\pm$ with $\lvert\lambda_\pm\rvert<\rho$. Then the series $\sum c_nQ^n$ converges and
 
 $$
-\Phi(Q)=\Phi(\lambda_+)\Pi_++\Phi(\lambda_-)\Pi_-.
+\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-.
 $$
 
 For a function defined by an integral, an inverse or another real formula, the same display is the definition of its split-complex extension: the formula is applied to the two eigenvalues, and the value is defined exactly when the real formula is defined at both $\lambda_\pm$. The proof is in *Split-Complex Elementary Functions*, §*The Idempotent Principle*, and is not repeated.

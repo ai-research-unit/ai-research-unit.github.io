@@ -55,9 +55,9 @@ $$
 x^6-1=(x-1)(x+1)(x^2+x+1)(x^2-x+1),
 $$
 
-the four factors being the cyclotomic polynomials $\Phi_1,\Phi_2,\Phi_3,\Phi_6$. The minimal polynomial of $\omega$ over $\mathbb{Q}$ is $\Phi_6(x)=x^2-x+1$, of degree two.
+the four factors being the cyclotomic polynomials $\digamma_{\mathrm{cyc},1},\digamma_{\mathrm{cyc},2},\digamma_{\mathrm{cyc},3},\digamma_{\mathrm{cyc},6}$. The minimal polynomial of $\omega$ over $\mathbb{Q}$ is $\digamma_{\mathrm{cyc},6}(x)=x^2-x+1$, of degree two.
 
-**Proof.** The identity $x^6-1=(x^3-1)(x^3+1)$ and the factorisations $x^3-1=(x-1)(x^2+x+1)$, $x^3+1=(x+1)(x^2-x+1)$ give the product. The roots of $\Phi_6$ are the primitive sixth roots $\omega,\omega^5$, whose sum is $1$ and whose product is $1$; the polynomial $x^2-x+1$ has exactly those roots.
+**Proof.** The identity $x^6-1=(x^3-1)(x^3+1)$ and the factorisations $x^3-1=(x-1)(x^2+x+1)$, $x^3+1=(x+1)(x^2-x+1)$ give the product. The roots of $\digamma_{\mathrm{cyc},6}$ are the primitive sixth roots $\omega,\omega^5$, whose sum is $1$ and whose product is $1$; the polynomial $x^2-x+1$ has exactly those roots.
 
 The factorisation matters for the arithmetic of the root, not for the algebra over $\mathbb{C}$: over $\mathbb{C}$ the polynomial splits into six linear factors, and the idempotents below are the six factors evaluated at $H$.
 

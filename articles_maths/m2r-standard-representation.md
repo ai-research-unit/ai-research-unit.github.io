@@ -69,7 +69,7 @@ and in particular it is surjective.
 
 **Proof.** A faithful representation of degree $n$ embeds a four-dimensional algebra into $M_n(\mathbb{R})$ of dimension $n^2$, so $n^2\ge4$; $n=1$ is excluded because $M_1(\mathbb{R})$ is commutative and $\mathbb{H}_{\mathrm{spl}}$ is not; degree two is attained by $\mathsf{M}_2$.
 
-**Uniqueness up to conjugacy.** Every unital algebra homomorphism $\Psi:\mathbb{H}_{\mathrm{spl}}\to M_2(\mathbb{R})$ is an isomorphism, and there is $P\in GL_2(\mathbb{R})$ with $\Psi(\tilde q)=P\mathsf{M}_2(\tilde q)P^{-1}$ for every $\tilde q$. The kernel of $\Psi$ is a two-sided ideal, the algebra is simple, so the kernel is zero; then $\Psi\mathsf{M}_2^{-1}$ is an automorphism of $M_2(\mathbb{R})$, and by Skolem–Noether every such automorphism is inner. The consequence is the rule of the whole category: **one model, and it is unique**, so every statement below is a statement about the algebra and not about a choice.
+**Uniqueness up to conjugacy.** Every unital algebra homomorphism $\digamma_{\mathrm{rep}}:\mathbb{H}_{\mathrm{spl}}\to M_2(\mathbb{R})$ is an isomorphism, and there is $P\in GL_2(\mathbb{R})$ with $\digamma_{\mathrm{rep}}(\tilde q)=P\mathsf{M}_2(\tilde q)P^{-1}$ for every $\tilde q$. The kernel of $\digamma_{\mathrm{rep}}$ is a two-sided ideal, the algebra is simple, so the kernel is zero; then $\digamma_{\mathrm{rep}}\mathsf{M}_2^{-1}$ is an automorphism of $M_2(\mathbb{R})$, and by Skolem–Noether every such automorphism is inner. The consequence is the rule of the whole category: **one model, and it is unique**, so every statement below is a statement about the algebra and not about a choice.
 
 **The automorphisms.** The same argument gives
 

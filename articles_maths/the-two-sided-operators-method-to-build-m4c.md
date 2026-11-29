@@ -131,8 +131,8 @@ are a basis of $M_4(\mathbb{C})$. The dimension count is $4\cdot4=16$.
 
 **Proposition (the two-sided map is an isomorphism).** The map
 $$
-\Phi:\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}_{\mathrm{opp}}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),
-\qquad \Phi(a\otimes b_{\mathrm{opp}})=L_aR_b,
+\digamma_{\mathrm{tsd}}:\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}_{\mathrm{opp}}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),
+\qquad \digamma_{\mathrm{tsd}}(a\otimes b_{\mathrm{opp}})=L_aR_b,
 $$
 is an isomorphism of algebras. Hence
 $$
@@ -143,9 +143,9 @@ $$
 $$
 (a\otimes b_{\mathrm{opp}})(c\otimes d_{\mathrm{opp}})=ac\otimes(db)_{\mathrm{opp}},
 $$
-and $\Phi$ of this is $L_{ac}R_{db}=L_aL_cR_dR_b=L_aR_bL_cR_d$, which is the product of the images.
+and $\digamma_{\mathrm{tsd}}$ of this is $L_{ac}R_{db}=L_aL_cR_dR_b=L_aR_bL_cR_d$, which is the product of the images.
 
-Injectivity: choose a matrix-unit basis $F_{ij}$ of $\mathbb{B}\cong M_2(\mathbb{C})$. The elements $F_{ij}\otimes F_{\mathrm{opp},kl}$ are a basis of the tensor product, sixteen in number. Their images act by $X\mapsto F_{ij}XF_{kl}$, and since $F_{ij}F_{ab}F_{kl}=\delta_{ja}\delta_{bk}F_{il}$, the image is the matrix unit of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ that sends $F_{jk}$ to $F_{il}$ and the other $F_{ab}$ to $0$. The sixteen images are the sixteen matrix units of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ in the basis $\{F_{ab}\}$; they are linearly independent. So $\Phi$ is injective.
+Injectivity: choose a matrix-unit basis $F_{ij}$ of $\mathbb{B}\cong M_2(\mathbb{C})$. The elements $F_{ij}\otimes F_{\mathrm{opp},kl}$ are a basis of the tensor product, sixteen in number. Their images act by $X\mapsto F_{ij}XF_{kl}$, and since $F_{ij}F_{ab}F_{kl}=\delta_{ja}\delta_{bk}F_{il}$, the image is the matrix unit of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ that sends $F_{jk}$ to $F_{il}$ and the other $F_{ab}$ to $0$. The sixteen images are the sixteen matrix units of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ in the basis $\{F_{ab}\}$; they are linearly independent. So $\digamma_{\mathrm{tsd}}$ is injective.
 
 Dimensions: the domain has dimension $4\cdot4=16$, and the target has dimension $4^2=16$. An injective linear map between spaces of the same finite dimension is an isomorphism.
 

@@ -87,13 +87,13 @@ The pair is unique, with no sign ambiguity and no branch ambiguity. The two quat
 The group of invertibles of $\mathbb{H}$ is $\mathbb{H}^{\times}=\mathbb{H}\setminus\{0\}$. The polar decomposition read as a map
 
 $$
-\Phi : \mathbb{H}^{\times} \longrightarrow \mathbb{R}_{>0}\times S^3, \qquad \Phi(\tilde q) = \bigl(\sqrt{\langle\tilde q\rangle_{\natural}},\ \tilde q/\sqrt{\langle\tilde q\rangle_{\natural}}\bigr),
+\digamma_{\mathrm{plr}} : \mathbb{H}^{\times} \longrightarrow \mathbb{R}_{>0}\times S^3, \qquad \digamma_{\mathrm{plr}}(\tilde q) = \bigl(\sqrt{\langle\tilde q\rangle_{\natural}},\ \tilde q/\sqrt{\langle\tilde q\rangle_{\natural}}\bigr),
 $$
 
 is a group isomorphism. It is bijective, with inverse $(\varrho,\tilde u_{\mathrm r})\mapsto \varrho\tilde u_{\mathrm r}$, and it is a homomorphism, because the modulus is multiplicative and positive and because the scalar modulus is central:
 
 $$
-\Phi(\tilde q_1\tilde q_2) = \bigl(\sqrt{\langle\tilde q_1\rangle_{\natural}}\sqrt{\langle\tilde q_2\rangle_{\natural}},\ \tilde q_1\tilde q_2/(\sqrt{\langle\tilde q_1\rangle_{\natural}}\sqrt{\langle\tilde q_2\rangle_{\natural}})\bigr) = \Phi(\tilde q_1)\Phi(\tilde q_2).
+\digamma_{\mathrm{plr}}(\tilde q_1\tilde q_2) = \bigl(\sqrt{\langle\tilde q_1\rangle_{\natural}}\sqrt{\langle\tilde q_2\rangle_{\natural}},\ \tilde q_1\tilde q_2/(\sqrt{\langle\tilde q_1\rangle_{\natural}}\sqrt{\langle\tilde q_2\rangle_{\natural}})\bigr) = \digamma_{\mathrm{plr}}(\tilde q_1)\digamma_{\mathrm{plr}}(\tilde q_2).
 $$
 
 Hence

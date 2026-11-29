@@ -20,19 +20,19 @@ the **distance** is $d(Q_1,Q_2)=\lVert Q_1-Q_2\rVert$, and the **topology** is t
 
 **Proposition (the linear isometry).** The map
 $$
-\Phi:\mathbb{C}^2\longrightarrow\mathbb{R}^4,\qquad (Q_{\blacktriangle},Q_{\blacktriangledown})\longmapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}),
+\digamma_{\mathrm{map}}:\mathbb{C}^2\longrightarrow\mathbb{R}^4,\qquad (Q_{\blacktriangle},Q_{\blacktriangledown})\longmapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}),
 $$
 with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, is a linear isometry onto $\mathbb{R}^4$ with the Euclidean norm. Hence the topology of $\mathbb{C}^2$ is the Euclidean topology of $\mathbb{R}^4$, equivalently the product of the two Euclidean topologies of the coordinate planes.
 
 *Proof.* The map is bijective and real-linear, and
 $$
-\lVert Q\rVert^2=\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2=q_{\blacktriangle}^2+{q'_{\blacktriangle}}^2+q_{\blacktriangledown}^2+{q'_{\blacktriangledown}}^2=\lVert\Phi(Q)\rVert^2.
+\lVert Q\rVert^2=\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2=q_{\blacktriangle}^2+{q'_{\blacktriangle}}^2+q_{\blacktriangledown}^2+{q'_{\blacktriangledown}}^2=\lVert\digamma_{\mathrm{map}}(Q)\rVert^2.
 $$
 A linear isometry is a homeomorphism, and the Euclidean topology of $\mathbb{R}^4$ is the product topology of the four coordinates.
 
 **Proposition (the independence of the norm).** Any two norms on $\mathbb{C}^2$ are equivalent, so the topology does not depend on the choice of the norm.
 
-*Proof.* This is the finite-dimensional statement that all norms on $\mathbb{R}^n$ are equivalent, applied through the linear isomorphism $\Phi$.
+*Proof.* This is the finite-dimensional statement that all norms on $\mathbb{R}^n$ are equivalent, applied through the linear isomorphism $\digamma_{\mathrm{map}}$.
 
 **Theorem (contractibility).** The space $\mathbb{C}^2$ is contractible.
 
@@ -90,7 +90,7 @@ the closed ball of radius $R$. That ball is closed and bounded in $\mathbb{R}^4$
 
 **Corollary (Heine–Borel).** A subset of $\mathbb{C}^2$ is compact exactly when it is closed and bounded.
 
-*Proof.* This is Heine–Borel in $\mathbb{R}^4$ read through the isometry $\Phi$. The direct half is the theorem above: a bounded set lies in a closed ball, and a closed subset of a compact set is compact.
+*Proof.* This is Heine–Borel in $\mathbb{R}^4$ read through the isometry $\digamma_{\mathrm{map}}$. The direct half is the theorem above: a bounded set lies in a closed ball, and a closed subset of a compact set is compact.
 
 **Corollary (closed balls are compact).** For every $R\ge0$, the closed ball
 $$

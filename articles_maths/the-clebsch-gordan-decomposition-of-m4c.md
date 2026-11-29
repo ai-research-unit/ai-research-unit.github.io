@@ -34,13 +34,13 @@
 
 **Definition.** Let $U$ be an element of the spin group and let $\rho(U)$ be its matrix of label $\tfrac32$ on $V_{3/2}=\mathbb{C}^4$. The **Hermitian pair** of $\rho(U)$ is the pair $\bigl(\rho(U),\rho(U)^{\dagger}\bigr)$, read as two operators, one acting on the left of a matrix and one on the right. The pair acts on the algebra by
 $$
-\Phi_U:\ M\longmapsto \rho(U)\,M\,\rho(U)^{\dagger},\qquad M\in M_4(\mathbb{C}).
+\digamma_{\mathrm{cnj},U}:\ M\longmapsto \rho(U)\,M\,\rho(U)^{\dagger},\qquad M\in M_4(\mathbb{C}).
 $$
 The two members of the pair are Hermitian conjugates of each other, and each is unitary, so the pair is the operator and its inverse.
 
-**Proposition.** $\Phi_U$ is a linear map of the sixteen-dimensional space into itself, and it is invertible, with inverse $\Phi_{U^{\dagger}}$.
+**Proposition.** $\digamma_{\mathrm{cnj},U}$ is a linear map of the sixteen-dimensional space into itself, and it is invertible, with inverse $\digamma_{\mathrm{cnj},U^{\dagger}}$.
 
-*Proof.* Linearity in $M$ is clear. The product $\rho(U)\rho(U)^{\dagger}=I$ gives $\Phi_{U}\Phi_{U^{\dagger}}=\Phi_{U^{\dagger}}\Phi_U=\mathrm{id}$, because $\rho(U^{\dagger})=\rho(U)^{-1}=\rho(U)^{\dagger}$.
+*Proof.* Linearity in $M$ is clear. The product $\rho(U)\rho(U)^{\dagger}=I$ gives $\digamma_{\mathrm{cnj},U}\digamma_{\mathrm{cnj},U^{\dagger}}=\digamma_{\mathrm{cnj},U^{\dagger}}\digamma_{\mathrm{cnj},U}=\mathrm{id}$, because $\rho(U^{\dagger})=\rho(U)^{-1}=\rho(U)^{\dagger}$.
 
 **Proposition (one side is not enough).** The left multiplication $M\mapsto\rho(U)M$ alone is not a map of algebras, and the same for the right; the pair together is.
 
@@ -48,7 +48,7 @@ The two members of the pair are Hermitian conjugates of each other, and each is 
 
 **Theorem.** Under the identification $\operatorname{End}(V_{3/2})\cong V_{3/2}\otimes V_{3/2}^{*}$ of the first section, the pair is the tensor product of the matrix and the contragredient matrix,
 $$
-\Phi_U=\rho(U)\otimes\rho(U)^{*} .
+\digamma_{\mathrm{cnj},U}=\rho(U)\otimes\rho(U)^{*} .
 $$
 For $\mathrm{SU}(2)$ the contragredient is equivalent to the matrix itself, because the module carries an invariant alternating form; the pair is therefore, up to that equivalence, the tensor square $\rho(U)\otimes\rho(U)$ acting on $V_{3/2}\otimes V_{3/2}$.
 
@@ -58,13 +58,13 @@ For $\mathrm{SU}(2)$ the contragredient is equivalent to the matrix itself, beca
 
 *Proof.* The pair is a tensor product of two copies of the same irreducible module, so it commutes with the copy acting diagonally; a map commuting with the copy preserves the isotypic decomposition, and here each label occurs once.
 
-**Corollary (the pair is unitary on sixteen dimensions).** For the Hilbert–Schmidt form $\langle A,B\rangle=\operatorname{tr}(A^{\dagger}B)$ the map $\Phi_U$ is unitary; the sixteen-by-sixteen matrix of the pair is therefore an element of $U(16)$, and of $SU(16)$ because its determinant is one.
+**Corollary (the pair is unitary on sixteen dimensions).** For the Hilbert–Schmidt form $\langle A,B\rangle=\operatorname{tr}(A^{\dagger}B)$ the map $\digamma_{\mathrm{cnj},U}$ is unitary; the sixteen-by-sixteen matrix of the pair is therefore an element of $U(16)$, and of $SU(16)$ because its determinant is one.
 
-*Proof.* $\langle\Phi_U A,\Phi_U B\rangle=\operatorname{tr}(\rho(U)A^{\dagger}\rho(U)^{\dagger}\rho(U)B\rho(U)^{\dagger})=\operatorname{tr}(A^{\dagger}B)$. The determinant is one because the pair is a tensor product of two matrices of determinant one.
+*Proof.* $\langle\digamma_{\mathrm{cnj},U} A,\digamma_{\mathrm{cnj},U} B\rangle=\operatorname{tr}(\rho(U)A^{\dagger}\rho(U)^{\dagger}\rho(U)B\rho(U)^{\dagger})=\operatorname{tr}(A^{\dagger}B)$. The determinant is one because the pair is a tensor product of two matrices of determinant one.
 
 **Proposition (the pair has period $2\pi$ in the angle).** If $U$ is replaced by $-U$, the pair is unchanged, while $\rho(-U)=-\rho(U)$. So the pair has the period $2\pi$ of the rotation group and the matrix $\rho$ has the period $4\pi$ of the sphere.
 
-*Proof.* $\Phi_{-U}(M)=(-1)M(-1)=M$ for the factor in front and the factor behind, while $\rho(-U)=-\rho(U)$ because the exponential of a shift by $2\pi$ in the angle multiplies the matrix by $-1$.
+*Proof.* $\digamma_{\mathrm{cnj},-U}(M)=(-1)M(-1)=M$ for the factor in front and the factor behind, while $\rho(-U)=-\rho(U)$ because the exponential of a shift by $2\pi$ in the angle multiplies the matrix by $-1$.
 
 **Proposition (the infinitesimal pair).** At $U=e^{-i\vec\theta\cdot\vec J}$ the derivative of the pair at $\vec\theta=0$ is $M\mapsto-i[\vec\theta\cdot\vec J,M]$, that is $-i\operatorname{ad}_{\vec\theta\cdot\vec J}$. The Lie algebra of the pair is spanned by the three $\operatorname{ad}_{J_i}$, and the Casimir of the pair is $\sum_i\operatorname{ad}_{J_i}^{2}$.
 

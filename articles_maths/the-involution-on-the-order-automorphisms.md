@@ -44,10 +44,10 @@ and it is an involution of order two; the group $\operatorname{Aut}_o(A)$ is the
 **Proposition (the inner automorphisms).** For every **unitary** $a$ (that is, $a^{*}a = aa^{*} = 1$), the conjugation
 
 $$
-\boxed{\;\Phi_a : x\mapsto a\,x\,a^{-1}\;}
+\boxed{\;\digamma_{\mathrm{cnj},a} : x\mapsto a\,x\,a^{-1}\;}
 $$
 
-is an order automorphism; it is a \*-automorphism exactly when it commutes with the involution, $a x a^{-1} = (a x^{*} a^{-1})^{*}$ for every $x$, that is, when $a$ is **central** or the involution is **inner** in the appropriate sense; the map $a\mapsto\Phi_a$ is a homomorphism of the unitary group onto the inner automorphism group, with the central unitaries as kernel.
+is an order automorphism; it is a \*-automorphism exactly when it commutes with the involution, $a x a^{-1} = (a x^{*} a^{-1})^{*}$ for every $x$, that is, when $a$ is **central** or the involution is **inner** in the appropriate sense; the map $a\mapsto\digamma_{\mathrm{cnj},a}$ is a homomorphism of the unitary group onto the inner automorphism group, with the central unitaries as kernel.
 
 *Proof.* The conjugation by an invertible element is an algebra automorphism; it preserves the cone because $a$ and $a^{-1}$ preserve the cone as unitaries of the ordered involutive algebra; the \*-preservation is the displayed condition, which holds when the involution intertwines as indicated; the kernel is the set of the $a$ with $ax = xa$ for all $x$, the central unitaries.
 
@@ -111,7 +111,7 @@ the **positive order** of $\operatorname{Aut}_o(A)$ by the positivity of the "qu
 
 ### The Matrix Algebra
 
-Let $A = M_n(\mathbb{C})$ with the trace form and the Loewner order. The order automorphisms are the conjugations $\Phi_U : X\mapsto UXU^{*}$ by the unitaries, all of which are inner; the involution conjugation by $\alpha = $ the identity in the ungraded case, or by a self-adjoint unitary in a graded case, has the \*-commuting automorphisms as fixed points, and the adjoint of $\Phi_U$ is the conjugation by $U^{*}$. The positivity of the conjugations is the unitary invariance of the Loewner order. This is the finite-dimensional model.
+Let $A = M_n(\mathbb{C})$ with the trace form and the Loewner order. The order automorphisms are the conjugations $\digamma_{\mathrm{cnj},U} : X\mapsto UXU^{*}$ by the unitaries, all of which are inner; the involution conjugation by $\alpha = $ the identity in the ungraded case, or by a self-adjoint unitary in a graded case, has the \*-commuting automorphisms as fixed points, and the adjoint of $\digamma_{\mathrm{cnj},U}$ is the conjugation by $U^{*}$. The positivity of the conjugations is the unitary invariance of the Loewner order. This is the finite-dimensional model.
 
 ### The Self-Adjoint Operators
 
@@ -136,7 +136,7 @@ The **order automorphisms** of an ordered involutive algebra are the automorphis
 | $\alpha T = T\alpha$ | Fixed points: the \*-automorphisms |
 | $T\mapsto\alpha T^{*}\alpha$ | Involution on the order automorphisms |
 | $S\preceq T\iff S^{-1}T(A_+)\subseteq A_+$ | Positive order of the automorphism group |
-| $\Phi_a : x\mapsto axa^{-1}$ | Inner automorphism |
+| $\digamma_{\mathrm{cnj},a} : x\mapsto axa^{-1}$ | Inner automorphism |
 
 ## Further Reading
 

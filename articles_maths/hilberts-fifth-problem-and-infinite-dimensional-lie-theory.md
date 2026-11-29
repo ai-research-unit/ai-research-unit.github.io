@@ -191,7 +191,7 @@ The failure is the central obstruction to the classical correspondence: without 
 
 **Proof sketch.** The space $C^\infty(M, M)$ of smooth maps is a Fréchet manifold, and $\operatorname{Diff}(M)$ is an open subset of it because the invertible maps form an open set for the $C^1$ topology; the group operations are smooth because composition of smooth maps is smooth as a map of Fréchet spaces. The tangent space at the identity is the space of smooth vector fields, identified with the derivations of $C^\infty(M)$.
 
-**Definition.** The **exponential map** of $\operatorname{Diff}(M)$ sends a vector field $X$ to the time-one map of its flow, $\exp(X) = \Phi_X^1$. It is defined for all $X$ when $M$ is compact, because the flow of a smooth vector field on a compact manifold is complete.
+**Definition.** The **exponential map** of $\operatorname{Diff}(M)$ sends a vector field $X$ to the time-one map of its flow, $\exp(X) = \digamma_{\mathrm{opg},X}^1$. It is defined for all $X$ when $M$ is compact, because the flow of a smooth vector field on a compact manifold is complete.
 
 ### The Lie Algebra of Vector Fields
 
@@ -203,7 +203,7 @@ The failure is the central obstruction to the classical correspondence: without 
 
 **Proof sketch.** A nonzero vector field $X$ with a periodic flow of period $1$, for instance a constant vector field on the circle $S^1$, satisfies $\exp(X) = \mathrm{id}$; varying $X$ in the direction of the period leaves the time-one map trivial, so $d(\exp)_X$ has a nontrivial kernel. The failure of local surjectivity is established by exhibiting diffeomorphisms arbitrarily close to the identity that are not the time-one map of any flow; the argument counts the dimension available in the algebra against the degrees of freedom of the group near the identity.
 
-**Example.** On $M = S^1$, the vector field $X = \partial/\partial\theta$ has flow $\Phi_X^t(\theta) = \theta + t$, so $\exp(2\pi k\,\partial/\partial\theta) = \mathrm{id}$ for every integer $k$; the exponential is far from injective, and the Lie algebra $\mathrm{X}(S^1)$ is infinite-dimensional while the group is a union of finite-dimensional circles.
+**Example.** On $M = S^1$, the vector field $X = \partial/\partial\theta$ has flow $\digamma_{\mathrm{opg},X}^t(\theta) = \theta + t$, so $\exp(2\pi k\,\partial/\partial\theta) = \mathrm{id}$ for every integer $k$; the exponential is far from injective, and the Lie algebra $\mathrm{X}(S^1)$ is infinite-dimensional while the group is a union of finite-dimensional circles.
 
 ## Summary
 
@@ -225,7 +225,7 @@ In infinite dimensions the model space replaces local compactness. For Banach–
 | Fréchet–Lie group | Lie group modelled on a Fréchet space; $\exp$ need not be a local diffeomorphism |
 | $\mathrm{X}(M)$ | Lie algebra of smooth vector fields on $M$; bracket $[X,Y] = X\circ Y - Y\circ X$ |
 | $\operatorname{Diff}(M)$ | Fréchet–Lie group of diffeomorphisms of a compact manifold $M$ |
-| $\exp(X) = \Phi_X^1$ | Exponential of a vector field: time-one map of its flow |
+| $\exp(X) = \digamma_{\mathrm{opg},X}^1$ | Exponential of a vector field: time-one map of its flow |
 | Regular Lie group | The BCH product is defined and smooth; the group law is determined by the algebra |
 | Tame Fréchet space, tame map | Fréchet space and map with quantified loss-of-derivative estimates |
 | Nash–Moser | Inverse function theorem for tame maps; the Fréchet replacement for the classical theorem |

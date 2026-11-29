@@ -109,13 +109,13 @@ $$
 
 of rank one, while the Cayley array is $L_{\tilde q}R_{\tilde p}$, of rank four. The two arrays of a product are therefore maximally different: the first is a conformal matrix with all singular values $\sqrt{N(\tilde q)N(\tilde p)}$, the second an outer product.
 
-**Theorem (the two arrays are related by a fixed linear map).** There is a linear isomorphism $\Phi$ of $M_4(\mathbb{R})$ with itself, independent of the operator, such that
+**Theorem (the two arrays are related by a fixed linear map).** There is a linear isomorphism $\digamma_{\mathrm{rep}}$ of $M_4(\mathbb{R})$ with itself, independent of the operator, such that
 
 $$
-M=\Phi\bigl(c(M)\bigr)
+M=\digamma_{\mathrm{rep}}\bigl(c(M)\bigr)
 $$
 
-for every operator, and $\Phi$ is given in the two bases by the sixteen matrices $L_{e_\mu}R_{e_\nu}$ themselves.
+for every operator, and $\digamma_{\mathrm{rep}}$ is given in the two bases by the sixteen matrices $L_{e_\mu}R_{e_\nu}$ themselves.
 
 **Proof.** Both arrays are coordinate systems of the same sixteen-dimensional space, so the change of basis is a fixed linear map; its matrix has the sixteen Cayley arrays of the products as columns.
 
@@ -262,7 +262,7 @@ $$
 | $D$ | the sign matrix $\operatorname{diag}(1,-1,-1,-1)$ | this article |
 | $L_{\tilde q}R_{\tilde p}$ | $L_{\tilde q}R_{\tilde p}$, the operator $\tilde x\mapsto\tilde q\tilde x\tilde p$ | this article |
 | $c(M)$ | the coefficient array in the basis $L_{e_\mu}R_{e_\nu}$ | this article |
-| $\Phi$ | the fixed linear map taking $c(M)$ to the Cayley array of $M$ | this article |
+| $\digamma_{\mathrm{rep}}$ | the fixed linear map taking $c(M)$ to the Cayley array of $M$ | this article |
 | $\ell(M)$ | the length, equal to $\operatorname{rank}c(M)$ | this article |
 | $Q_8$ | the quaternion group of the eight signed units | *Quaternion Algebra* |
 | $SO(3)$ | the inner automorphisms, $\mathbb{H}^{\times}/\mathbb{R}^{\times}$ | *Quaternion Rotations and the Lorentz Group* |

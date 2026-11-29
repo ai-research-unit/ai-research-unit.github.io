@@ -12,15 +12,15 @@ It assumes *Rotors Acting on the Bivector Space: the Adjoint Action at $n=4$* an
 
 **Definition.** A **rotor** is an even product $\rho=v_1v_2\cdots v_{2m}$ of unit vectors of the algebra, and a **unit rotor** is one with $\rho\rho^{\natural}=e_t$.
 
-**Proposition.** For a unit rotor the map $\Phi_\rho(X)=\rho X\rho^{\natural}$ preserves the algebra, is real-linear, and preserves the norm $X X^{\natural}$.
+**Proposition.** For a unit rotor the map $\digamma_{\mathrm{cnj},\rho}(X)=\rho X\rho^{\natural}$ preserves the algebra, is real-linear, and preserves the norm $X X^{\natural}$.
 
-**Proof.** $\Phi_\rho(X)\Phi_\rho(X)^{\natural}=\rho X\rho^{\natural}\rho X^{\natural}\rho^{\natural}=\rho X X^{\natural}\rho^{\natural}$, which equals $XX^{\natural}$ when $\rho\rho^{\natural}=e_t$ and the scalar part is central.
+**Proof.** $\digamma_{\mathrm{cnj},\rho}(X)\digamma_{\mathrm{cnj},\rho}(X)^{\natural}=\rho X\rho^{\natural}\rho X^{\natural}\rho^{\natural}=\rho X X^{\natural}\rho^{\natural}$, which equals $XX^{\natural}$ when $\rho\rho^{\natural}=e_t$ and the scalar part is central.
 
-**Corollary.** $\Phi_\rho$ is an orthogonal transformation of the four-dimensional real space, and $\Phi_{\rho}\Phi_{\sigma}=\Phi_{\rho\sigma}$.
+**Corollary.** $\digamma_{\mathrm{cnj},\rho}$ is an orthogonal transformation of the four-dimensional real space, and $\digamma_{\mathrm{cnj},\rho}\digamma_{\mathrm{cnj},\sigma}=\digamma_{\mathrm{cnj},\rho\sigma}$.
 
 **Proof.** Preservation of the norm on a real space of dimension four gives orthogonality, and the composition law is associativity.
 
-**Theorem.** $\Phi_\rho=\Phi_{-\rho}$, so the two signs of a rotor give the same rotation.
+**Theorem.** $\digamma_{\mathrm{cnj},\rho}=\digamma_{\mathrm{cnj},-\rho}$, so the two signs of a rotor give the same rotation.
 
 **Proof.** $(-\rho)X(-\rho)^{\natural}=\rho X\rho^{\natural}$, since the two signs cancel.
 
@@ -28,15 +28,15 @@ It assumes *Rotors Acting on the Bivector Space: the Adjoint Action at $n=4$* an
 
 **Proof.** The kernel contains $\pm e_t$, which are distinct.
 
-**The square root.** If $\rho^{2}=\sigma$ then $\Phi_\rho^{2}=\Phi_\sigma$, so a rotor is a square root of the rotation it induces only when the induced rotation is the square of another; the useful statement is the other way round, that every rotation has a rotor and the rotor is unique up to sign.
+**The square root.** If $\rho^{2}=\sigma$ then $\digamma_{\mathrm{cnj},\rho}^{2}=\digamma_{\mathrm{cnj},\sigma}$, so a rotor is a square root of the rotation it induces only when the induced rotation is the square of another; the useful statement is the other way round, that every rotation has a rotor and the rotor is unique up to sign.
 
 **Proof.** The composition law and the theorem.
 
 ## The Two-Sided Action
 
-**Theorem.** Every element of $SO(4)$ is $\Phi_\rho$ for some unit rotor $\rho$, and the rotors form the group $\mathrm{Spin}(4)$.
+**Theorem.** Every element of $SO(4)$ is $\digamma_{\mathrm{cnj},\rho}$ for some unit rotor $\rho$, and the rotors form the group $\mathrm{Spin}(4)$.
 
-**Proof.** In the axis-free frame the four left multiplications and the four right multiplications generate a group of signed permutations containing $SO(4)$ in the sense of Lie algebras; at the level of the Lie algebra every antisymmetric matrix is $L_u+R_v$ with $u,v$ imaginary, and exponentiating gives $\Phi_{e^{u}e^{v}}$ with the two one-sided unit quaternions. The rotors form a group because the product of two rotors is a rotor.
+**Proof.** In the axis-free frame the four left multiplications and the four right multiplications generate a group of signed permutations containing $SO(4)$ in the sense of Lie algebras; at the level of the Lie algebra every antisymmetric matrix is $L_u+R_v$ with $u,v$ imaginary, and exponentiating gives $\digamma_{\mathrm{cnj},e^{u}e^{v}}$ with the two one-sided unit quaternions. The rotors form a group because the product of two rotors is a rotor.
 
 **Corollary.** $\mathrm{Spin}(4)\cong SU(2)\times SU(2)$, of real dimension $6$, equal to the dimension of $SO(4)$.
 
@@ -52,7 +52,7 @@ It assumes *Rotors Acting on the Bivector Space: the Adjoint Action at $n=4$* an
 
 ## The Double Cover
 
-**Theorem.** The map $\pi:\mathrm{Spin}(4)\to SO(4)$, $\rho\mapsto\Phi_\rho$, is a surjective Lie group homomorphism with kernel $\{\pm e_t\}$, hence a covering of degree two.
+**Theorem.** The map $\pi:\mathrm{Spin}(4)\to SO(4)$, $\rho\mapsto\digamma_{\mathrm{cnj},\rho}$, is a surjective Lie group homomorphism with kernel $\{\pm e_t\}$, hence a covering of degree two.
 
 **Proof.** Surjectivity is the theorem of the previous section; the kernel is the set of rotors acting trivially, which is $\pm e_t$ because the action is faithful up to sign and the representation is faithful; a homomorphism of Lie groups with discrete kernel of two elements is a covering.
 
@@ -135,7 +135,7 @@ $SO(4)$ is connected and $O(4)$ has two components, separated by the sign of the
 | Symbol | Meaning |
 |---|---|
 | $\rho$ | a unit rotor in the biquaternion algebra |
-| $\Phi_\rho(X)=\rho X\rho^{\natural}$ | the rotation induced by the rotor |
+| $\digamma_{\mathrm{cnj},\rho}(X)=\rho X\rho^{\natural}$ | the rotation induced by the rotor |
 | $\mathrm{Spin}(4)=SU(2)\times SU(2)$ | the group of rotors |
 | $T_{\mu\nu}$ | the sixteen signed permutations and their negatives |
 | $Q_8\circ Q_8$ | the central product of order $32$ |

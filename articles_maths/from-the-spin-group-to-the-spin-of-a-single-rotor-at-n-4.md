@@ -90,7 +90,7 @@ $$
 
 ## The Same Rotor on the Algebra
 
-**Proposition.** On the algebra the rotor acts by $\Phi_{R(\theta)}(X)=R(\theta)XR(\theta)^{-1}$, and at $\theta=2\pi$ this is the identity.
+**Proposition.** On the algebra the rotor acts by $\digamma_{\mathrm{cnj},R(\theta)}(X)=R(\theta)XR(\theta)^{-1}$, and at $\theta=2\pi$ this is the identity.
 
 *Proof.* Insert $R(2\pi)=-\mathrm I_4$ and compute $(-\mathrm I)X(-\mathrm I)^{-1}=(-\mathrm I)X(-\mathrm I)=X$, since $(-\mathrm I)^{-1}=-\mathrm I$ and the two signs multiply to $+1$.
 
@@ -134,7 +134,7 @@ At $n=2$ the module is two-dimensional and the same computation gives the quater
 | $R(\theta)=\exp(i\theta J_n)$ | the rotor of angle $\theta$ |
 | $m$ | a weight, one of $\pm\tfrac32,\pm\tfrac12$ |
 | $e^{im\theta}$ | the phase on the weight $m$ |
-| $\Phi_q(X)=qXq^{-1}$ | the conjugation action on the algebra |
+| $\digamma_{\mathrm{cnj},q}(X)=qXq^{-1}$ | the conjugation action on the algebra |
 | $2j$ | three, the parity that decides the sign |
 
 ## Further Reading

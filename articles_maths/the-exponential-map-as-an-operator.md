@@ -19,7 +19,7 @@ $$
 \exp : \mathrm{G} \to G, \qquad \exp(X) = \gamma_X(1),
 $$
 
-where $\gamma_X : \mathbb{R} \to G$ is the one-parameter subgroup with $\gamma_X'(0) = X$; equivalently $\exp X = \Phi_1^X(e)$, with $\Phi^X$ the flow of the left-invariant vector field $X_{\mathrm{lift}}$ of *Operators on a Lie Group*.
+where $\gamma_X : \mathbb{R} \to G$ is the one-parameter subgroup with $\gamma_X'(0) = X$; equivalently $\exp X = \digamma_{\mathrm{opg},1}^X(e)$, with $\digamma_{\mathrm{opg}}^X$ the flow of the left-invariant vector field $X_{\mathrm{lift}}$ of *Operators on a Lie Group*.
 
 **Proposition.** The map $\exp$ is smooth, $\exp(0) = e$, and for every $X$ the curve $t \mapsto \exp(tX)$ is the one-parameter subgroup with derivative $X$ at $0$; the differential of $\exp$ at the origin, $d_0\exp : \mathrm{G} \to T_eG = \mathrm{G}$, is the identity of $\mathrm{G}$.
 
@@ -39,7 +39,7 @@ $$
 
 commutes: $\exp(\digamma_{\mathrm{map},*}X) = \digamma_{\mathrm{map}}(\exp X)$ for every $X \in \mathrm{G}$. In particular the exponential commutes with the inner automorphisms, $\exp(\operatorname{Ad}_gX) = g(\exp X)g^{-1}$, with the adjoint representation of the group.
 
-*Proof.* The curve $t \mapsto \digamma_{\mathrm{map}}(\exp tX)$ is a one-parameter subgroup of $H$ with derivative $\digamma_{\mathrm{map},*}X$ at $0$, and the one-parameter subgroup is unique; the inner automorphism statement is the special case $\digamma_{\mathrm{map}} = \Psi_g$.
+*Proof.* The curve $t \mapsto \digamma_{\mathrm{map}}(\exp tX)$ is a one-parameter subgroup of $H$ with derivative $\digamma_{\mathrm{map},*}X$ at $0$, and the one-parameter subgroup is unique; the inner automorphism statement is the special case $\digamma_{\mathrm{map}} = \digamma_{\mathrm{cnj},g}$.
 
 ## The Differential and the Correction
 
@@ -97,7 +97,7 @@ $$
 
 as an identity of automorphisms of $\mathrm{G}$, and the derivative at the origin of $\operatorname{Ad} : G \to \operatorname{Aut}(\mathrm{G})$ is $\operatorname{ad}$.
 
-*Proof.* The naturality of the exponential applied to the inner automorphism $\Psi_{\exp X}$ gives $\exp(\operatorname{Ad}_{\exp X}Y) = \exp X\,\exp Y\,\exp(-X)$, whose differential at $Y = 0$ is $\operatorname{Ad}_{\exp X}$; expanding the right side by the product rule and the series of the group commutator gives $\exp(\operatorname{ad}_X)Y$, and the derivative statement is the first-order term.
+*Proof.* The naturality of the exponential applied to the inner automorphism $\digamma_{\mathrm{cnj},\exp X}$ gives $\exp(\operatorname{Ad}_{\exp X}Y) = \exp X\,\exp Y\,\exp(-X)$, whose differential at $Y = 0$ is $\operatorname{Ad}_{\exp X}$; expanding the right side by the product rule and the series of the group commutator gives $\exp(\operatorname{ad}_X)Y$, and the derivative statement is the first-order term.
 
 ## The Compact and Nilpotent Cases
 

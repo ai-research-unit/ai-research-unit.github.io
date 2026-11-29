@@ -47,7 +47,7 @@ and extended to all of $\mathcal D(X\times Y)$ by continuity and the density abo
 
 **Proposition.** The map $(u,v)\mapsto u\otimes v$ is bilinear, separately continuous, and injective; the linear span $\mathcal D'(X)\otimes\mathcal D'(Y)$ is dense in $\mathcal D'(X\times Y)$ for the weak-$*$ topology.
 
-**Example.** On $\mathbb{R}\times\mathbb{R}$ the tensor product of $\delta_0 \in \mathcal D'(\mathbb{R})$ with itself is the distribution $\delta_0\otimes\delta_0$, with $\langle\delta_0\otimes\delta_0,\Phi\rangle=\Phi(0,0)$; it is the two-dimensional delta at the origin and is not the same as the delta of the diagonal, which is the kernel of the identity below. The tensor product of a function of $x$ with a function of $y$ is the product function; the tensor product of $H(x)$ with $H(y)$ is $H(x)H(y)$.
+**Example.** On $\mathbb{R}\times\mathbb{R}$ the tensor product of $\delta_0 \in \mathcal D'(\mathbb{R})$ with itself is the distribution $\delta_0\otimes\delta_0$, with $\langle\delta_0\otimes\delta_0,\digamma_{\mathrm{dst}}\rangle=\digamma_{\mathrm{dst}}(0,0)$; it is the two-dimensional delta at the origin and is not the same as the delta of the diagonal, which is the kernel of the identity below. The tensor product of a function of $x$ with a function of $y$ is the product function; the tensor product of $H(x)$ with $H(y)$ is $H(x)H(y)$.
 
 ## Continuous Linear Maps and Their Transposes
 
@@ -83,7 +83,7 @@ For Fréchet spaces, separate continuity of a bilinear form implies joint contin
 
 **Theorem.** Let $E,F$ be Fréchet spaces and $B:E\times F \to \mathbb{K}$ separately continuous and bilinear. Then $B$ is continuous for the product topology.
 
-*Proof (sketch).* The associated linear map $\Phi:E\to F'$, $\Phi(x)=\langle x,\cdot\rangle$, has closed graph: if $x_k\to x$ in $E$ and $\Phi(x_k)\to f$ pointwise on $F$, then for each $y$ the continuity in the first variable gives $f(y)=\lim_kB(x_k,y)=B(x,y)$, so $f=\Phi(x)$; the closed graph theorem of *Normed and Banach Spaces* applied to $\Phi$, together with the continuity of the evaluation pairing, gives the joint continuity of $B$. The same conclusion follows from the Banach–Steinhaus theorem applied to the family of continuous functionals $\langle x_k,\cdot\rangle$.
+*Proof (sketch).* The associated linear map $\digamma_{\mathrm{dst}}:E\to F'$, $\digamma_{\mathrm{dst}}(x)=\langle x,\cdot\rangle$, has closed graph: if $x_k\to x$ in $E$ and $\digamma_{\mathrm{dst}}(x_k)\to f$ pointwise on $F$, then for each $y$ the continuity in the first variable gives $f(y)=\lim_kB(x_k,y)=B(x,y)$, so $f=\digamma_{\mathrm{dst}}(x)$; the closed graph theorem of *Normed and Banach Spaces* applied to $\digamma_{\mathrm{dst}}$, together with the continuity of the evaluation pairing, gives the joint continuity of $B$. The same conclusion follows from the Banach–Steinhaus theorem applied to the family of continuous functionals $\langle x_k,\cdot\rangle$.
 
 **Corollary.** Every $T \in \mathcal L(\mathcal D(X),\mathcal D'(Y))$ has a bilinear form $B_T$ that is separately continuous, and the joint continuity of $B_T$ on $\mathcal D(X)\times\mathcal D(Y)$ is equivalent to the existence of the kernel, since $(\digamma_{\mathrm{map}},Ξ_{\mathrm{wfn}})\mapstoΞ_{\mathrm{wfn}}\otimes\digamma_{\mathrm{map}}$ is continuous into $\mathcal D(Y\times X)$: if $B_T(\digamma_{\mathrm{map}},Ξ_{\mathrm{wfn}})=\langle K,Ξ_{\mathrm{wfn}}\otimes\digamma_{\mathrm{map}}\rangle$ it is jointly continuous, and conversely a jointly continuous form extends to the completed projective tensor product. For Fréchet spaces the equivalence of separate and joint continuity is the theorem above; for the LF space $\mathcal D(X)$ it is proved with the kernel theorem below rather than before it.
 
@@ -169,7 +169,7 @@ and $K\mapsto T$ is an isomorphism $\mathcal S'(\mathbb{R}^{m+n})\cong\mathcal L
 
 **Theorem.** On $X=Y=\mathbb{R}^n$ and with $\Delta=\{(x,x)\}\subseteq\mathbb{R}^n\times\mathbb{R}^n$:
 
-(i) the identity $T=I$ has kernel $\delta_\Delta=\delta(x-y)$, the **delta of the diagonal**, $\langle\delta(x-y),\Phi\rangle=\int_{\mathbb{R}^n}\Phi(x,x)\,dx$;
+(i) the identity $T=I$ has kernel $\delta_\Delta=\delta(x-y)$, the **delta of the diagonal**, $\langle\delta(x-y),\digamma_{\mathrm{dst}}\rangle=\int_{\mathbb{R}^n}\digamma_{\mathrm{dst}}(x,x)\,dx$;
 
 (ii) the derivative $T=\partial^\alpha$ has kernel $\partial^\alpha_y\delta(x-y)=(-1)^{|\alpha|}\partial^\alpha_x\delta(x-y)$;
 

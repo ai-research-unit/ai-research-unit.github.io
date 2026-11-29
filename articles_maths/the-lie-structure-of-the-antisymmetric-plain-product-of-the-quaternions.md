@@ -53,7 +53,7 @@ $$
 \boxed{\;\tilde q_1\wedge\bigl(\tilde q_2\wedge\tilde q_3\bigr)+\tilde q_2\wedge\bigl(\tilde q_3\wedge\tilde q_1\bigr)+\tilde q_3\wedge\bigl(\tilde q_1\wedge\tilde q_2\bigr)=0\;}
 $$
 
-*Proof.* By the corollary above, $\wedge$ is half the commutator of the associative parent. Write $\Phi(\tilde q_1,\tilde q_2,\tilde q_3)$ for the left side, multiplied by $8$; expanding in the parent gives a sum of twelve words, each a permutation of $\tilde q_1\tilde q_2\tilde q_3$ with a sign, and the twelve cancel in pairs: the word with the order $(1,2,3)$ appears twice with the signs $+$ and $-$. Associativity is what allows the twelve words to be collected into a single order. Verified exactly on all $64$ triples of the basis, where the identity is a check of the cross product, and on general triples with a residual of zero.
+*Proof.* By the corollary above, $\wedge$ is half the commutator of the associative parent. Write $\digamma_{\mathrm{map}}(\tilde q_1,\tilde q_2,\tilde q_3)$ for the left side, multiplied by $8$; expanding in the parent gives a sum of twelve words, each a permutation of $\tilde q_1\tilde q_2\tilde q_3$ with a sign, and the twelve cancel in pairs: the word with the order $(1,2,3)$ appears twice with the signs $+$ and $-$. Associativity is what allows the twelve words to be collected into a single order. Verified exactly on all $64$ triples of the basis, where the identity is a check of the cross product, and on general triples with a residual of zero.
 
 **Corollary (the algebra is a Lie algebra).** With the bracket $\wedge$, the space $\mathbb{H}$ is a Lie algebra over $\mathbb{R}$, and its derived algebra is the vector subspace.
 

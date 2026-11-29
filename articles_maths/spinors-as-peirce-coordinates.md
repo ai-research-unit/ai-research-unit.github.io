@@ -74,7 +74,7 @@ The condition of the previous section isolates one object. Two names are built o
 
 **Definition (elementary spinor).** An **elementary spinor** is an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta$ about $\vec u$ multiplies it by $e^{-i\theta\vec u\cdot\vec S}$.
 
-**Definition (Dirac spinor).** A **Dirac spinor** is an element $\tilde\Psi=\tilde\Psi_L+\tilde\Psi_R$ of $\mathbb{B}$, the two parts being its two components in the decomposition of $\mathbb{B}$ into minimal left ideals,
+**Definition (Dirac spinor).** A **Dirac spinor** is an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$, the two parts being its two components in the decomposition of $\mathbb{B}$ into minimal left ideals,
 
 $$
 \mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},-},\qquad
@@ -172,7 +172,7 @@ with two simple components, the two chiralities; a primitive idempotent of eithe
 
 A spinor is an element of the Peirce carrier $C(e)=Ae=eAe\oplus fAe$ of an idempotent $e$ when the half-root $\tfrac12h$, with $h=2e-1_A$, acts on $C(e)$ by left multiplication with the weights $+\tfrac12$ and $-\tfrac12$, each once over $D$. In coordinates over $D=eAe$ it is the vector $(d_0;d_1,\dots,d_s)$ with one diagonal entry and one entry for each of the $s$ companion directions. The definition uses an idempotent, a subspace, a square-zero corner and the weight condition; it does not use a matrix model or a column.
 
-Two names are built on it. An **elementary spinor** is an element of a complex two-dimensional carrier on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta$ about $\vec u$ multiplies it by $e^{-i\theta\vec u\cdot\vec S}$. A **Dirac spinor** is an element $\tilde\Psi=\tilde\Psi_L+\tilde\Psi_R$ of $\mathbb{B}$ whose two parts are its two components in the decomposition into minimal left ideals, with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ for a declared direction $\vec u$, and each part is an elementary spinor of complex dimension two. The two parts are the two lines of the multiplicity in $\mathbb{B}\cong\mathbb{C}^2\otimes\mathbb{C}^2$; the idempotent multiplies on the right, so no triple of left multipliers can tell the two parts apart, and the side of the multiplication is what does. The elementary spinor names no direction; the Dirac spinor names the direction that selects its two parts.
+Two names are built on it. An **elementary spinor** is an element of a complex two-dimensional carrier on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta$ about $\vec u$ multiplies it by $e^{-i\theta\vec u\cdot\vec S}$. A **Dirac spinor** is an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$ whose two parts are its two components in the decomposition into minimal left ideals, with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ for a declared direction $\vec u$, and each part is an elementary spinor of complex dimension two. The two parts are the two lines of the multiplicity in $\mathbb{B}\cong\mathbb{C}^2\otimes\mathbb{C}^2$; the idempotent multiplies on the right, so no triple of left multipliers can tell the two parts apart, and the side of the multiplication is what does. The elementary spinor names no direction; the Dirac spinor names the direction that selects its two parts.
 
 In a semisimple algebra the primitive idempotents are exactly the idempotents with irreducible carriers, and $D$ is a division ring, so the carrier is $D^{1+s}$. Without semisimplicity the equivalence fails: the upper triangular algebra has a primitive idempotent with a reducible carrier. Irreducibility is not the spinor condition; the weight string is. In $M_N(k)$ with a primitive idempotent, $s=N-1$ and the carrier has $N$ coordinates. The weight condition holds only for $N=2$, so the biquaternion is the only matrix case in which those coordinates are spinor coordinates; for $N>2$ the carrier is the spin-$(N-1)/2$ module and the coordinates are Peirce coordinates.
 
@@ -194,7 +194,7 @@ In a semisimple algebra the primitive idempotents are exactly the idempotents wi
 | $\tfrac12h$ with weights $\pm\tfrac12$ | The condition that makes $C(e)$ a spinor space |
 | elementary spinor | an element of a two-dimensional carrier satisfying that condition |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ | the idempotents of the declared direction $\vec u$, the two parts of a Dirac spinor |
-| Dirac spinor | an element $\tilde\Psi=\tilde\Psi_L+\tilde\Psi_R$ of $\mathbb{B}$, its two parts the two minimal left ideals |
+| Dirac spinor | an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$, its two parts the two minimal left ideals |
 
 ## Further Reading
 

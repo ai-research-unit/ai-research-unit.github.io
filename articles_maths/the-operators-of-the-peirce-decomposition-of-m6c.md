@@ -309,7 +309,7 @@ is exact, and $\operatorname{Der}(M_6)\cong\mathfrak{sl}_6$.
 $$
 \operatorname{Aut}(M_6)\cong PGL_6(\mathbb{C}),
 \qquad
-\Phi_a(X)=aXa^{-1}.
+\digamma_{\mathrm{cnj},a}(X)=aXa^{-1}.
 $$
 
 **Proof.** The algebra is a central simple algebra; an automorphism sends the minimal left ideal $M_6P$ to another minimal left ideal, and the induced map is implemented by an invertible matrix, unique up to the center. The center acts trivially, giving the projective quotient.
@@ -328,7 +328,7 @@ $$
 
 is an anti-automorphism of $M_6(\mathbb{C})$, not an automorphism; it is not inner.
 
-**Proof.** $(XY)^{\mathsf T}=Y^{\mathsf T}X^{\mathsf T}$, so the order is reversed. An inner automorphism $\Phi_a$ preserves products, $\Phi_a(XY)=\Phi_a(X)\Phi_a(Y)$; the transpose reverses them, so it is not an automorphism and hence not inner. It is an anti-automorphism.
+**Proof.** $(XY)^{\mathsf T}=Y^{\mathsf T}X^{\mathsf T}$, so the order is reversed. An inner automorphism $\digamma_{\mathrm{cnj},a}$ preserves products, $\digamma_{\mathrm{cnj},a}(XY)=\digamma_{\mathrm{cnj},a}(X)\digamma_{\mathrm{cnj},a}(Y)$; the transpose reverses them, so it is not an automorphism and hence not inner. It is an anti-automorphism.
 
 **Theorem (the automorphisms of the Lie algebra).** For $n=6$,
 
@@ -353,7 +353,7 @@ $$
 
 so $X\mapsto-X^{\mathsf T}$ is a Lie algebra automorphism. It is not inner for $n\ge3$.
 
-**Corollary (the two kinds).** The inner automorphisms are the conjugations $\Phi_a$; the outer one is the negative transpose. The associative algebra has only the inner automorphisms; the Lie algebra has the extra outer involution.
+**Corollary (the two kinds).** The inner automorphisms are the conjugations $\digamma_{\mathrm{cnj},a}$; the outer one is the negative transpose. The associative algebra has only the inner automorphisms; the Lie algebra has the extra outer involution.
 
 **Proof.** The first statement is Skolem–Noether; the second is the Dynkin diagram symmetry.
 
@@ -486,7 +486,7 @@ The derivations are the inner ones $\operatorname{ad}_a$, with kernel the scalar
 | $E_{rs}=L_{P_r}R_{P_s}$ | Peirce corner projector |
 | $\operatorname{Der}(M_6)$ | the derivations, isomorphic to $\mathfrak{sl}_6$ |
 | $\operatorname{Aut}(M_6)$ | the automorphisms, isomorphic to $PGL_6$ |
-| $\Phi_a$ | the inner automorphism $X\mapsto aXa^{-1}$ |
+| $\digamma_{\mathrm{cnj},a}$ | the inner automorphism $X\mapsto aXa^{-1}$ |
 
 ## Further Reading
 

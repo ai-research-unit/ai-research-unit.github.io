@@ -116,7 +116,7 @@ the set of $n\times m$ matrices $Z$ whose Hermitian square satisfies $Z^{\dagger
 **Theorem (bounded realisation).** The map
 
 $$
-\boxed{\;\Phi : \mathrm{U}(n,m)/K \longrightarrow D, \qquad gK \longmapsto Z = (g \cdot 0)\;},
+\boxed{\;\digamma_{\mathrm{map}} : \mathrm{U}(n,m)/K \longrightarrow D, \qquad gK \longmapsto Z = (g \cdot 0)\;},
 $$
 
 where $g = \begin{pmatrix} A & B \\ C & D\end{pmatrix}$ acts by the fractional linear transformation
@@ -160,7 +160,7 @@ The unitary group of the Hermitian form $h(z,w) = \sum_{i\le n}\overline{z_i}w_i
 | $X = \mathrm{U}(n,m)/K$ | the Hermitian symmetric space; the negative $m$-subspaces of $V$ |
 | $s_o(gK) = \mathrm{J}(g)K$ | the geodesic symmetry at the base point |
 | $D = \{Z : Z^{\dagger}Z < I_m\}$ | the matrix unit ball; the bounded realisation |
-| $\Phi$ | the Harish-Chandra embedding $X \to D$ |
+| $\digamma_{\mathrm{map}}$ | the Harish-Chandra embedding $X \to D$ |
 | $Z \mapsto (AZ+B)(CZ+D)^{-1}$ | the fractional linear action of $\mathrm{U}(n,m)$ on $D$ |
 
 ## Further Reading

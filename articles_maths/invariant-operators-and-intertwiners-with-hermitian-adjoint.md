@@ -67,7 +67,7 @@ So the group of unitary invariant operators on the regular module is a copy of t
 
 **Proof.** $R_b^{*}R_b = R_{b^{\dagger}}R_b = R_{bb^{\dagger}}$, and also $= R_{b^{\dagger}b}$; each equals $\mathrm{id}$ iff the corresponding product in $A$ is $1$, which is the definition of the slice.
 
-**Corollary (the slice acts by invariants of the adjoint action).** The operators $\rho(u)$ and $R_u$ commute with the action for $u\in U$, and the two-sided operators $\Phi_{u}(T) = \rho(u)T\rho(u)^{-1}$ of *The Family of Two-Sided Operators on a Clifford Algebra* map invariant operators to invariant operators and unitary invariants to unitary invariants; this is the action of the slice on the commutant, and its orbits are the conjugacy classes in the commutant.
+**Corollary (the slice acts by invariants of the adjoint action).** The operators $\rho(u)$ and $R_u$ commute with the action for $u\in U$, and the two-sided operators $\digamma_{\mathrm{cnj},u}(T) = \rho(u)T\rho(u)^{-1}$ of *The Family of Two-Sided Operators on a Clifford Algebra* map invariant operators to invariant operators and unitary invariants to unitary invariants; this is the action of the slice on the commutant, and its orbits are the conjugacy classes in the commutant.
 
 ## Worked Cases
 

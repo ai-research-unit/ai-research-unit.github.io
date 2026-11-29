@@ -277,7 +277,7 @@ $$
 
 of complex dimension thirty-two, with centre $\mathbb{C}\oplus\mathbb{C}$ and the two central idempotents $E_1=(\mathrm{I}_4,0)$ and $E_2=(0,\mathrm{I}_4)$.
 
-*Proof.* The rules $\Phi(X\otimes1)=(X,\bar X)$ and $\Phi(X\otimes i)=(iX,i\bar X)$, with the bar taken entrywise in a fixed frame, define an isomorphism onto the direct sum: they are $\mathbb{R}$-bilinear, multiplicative, and they carry $X\otimes\lambda$ for complex $\lambda$ to $\lambda$ times the pair. The centre of the direct sum is the direct sum of the centres, and the two idempotents are the identities of the two summands. ∎
+*Proof.* The rules $\digamma_{\mathrm{map}}(X\otimes1)=(X,\bar X)$ and $\digamma_{\mathrm{map}}(X\otimes i)=(iX,i\bar X)$, with the bar taken entrywise in a fixed frame, define an isomorphism onto the direct sum: they are $\mathbb{R}$-bilinear, multiplicative, and they carry $X\otimes\lambda$ for complex $\lambda$ to $\lambda$ times the pair. The centre of the direct sum is the direct sum of the centres, and the two idempotents are the identities of the two summands. ∎
 
 **Warning (the two complexifications are different objects).** The algebras
 

@@ -204,16 +204,16 @@ $$
 By *Dual-Numbers Matrix Element Representation* the algebra embeds faithfully in $M_2(\mathbb{R})$ through
 
 $$
-\Phi(q + \varepsilon q') = \begin{pmatrix} q & q' \\ 0 & q \end{pmatrix}.
+\digamma_{\mathrm{rep}}(q + \varepsilon q') = \begin{pmatrix} q & q' \\ 0 & q \end{pmatrix}.
 $$
 
-Worked, $\Phi(2 + 3\varepsilon) = \begin{pmatrix} 2 & 3 \\ 0 & 2 \end{pmatrix}$ and $\Phi(4 + 5\varepsilon) = \begin{pmatrix} 4 & 5 \\ 0 & 4 \end{pmatrix}$, and
+Worked, $\digamma_{\mathrm{rep}}(2 + 3\varepsilon) = \begin{pmatrix} 2 & 3 \\ 0 & 2 \end{pmatrix}$ and $\digamma_{\mathrm{rep}}(4 + 5\varepsilon) = \begin{pmatrix} 4 & 5 \\ 0 & 4 \end{pmatrix}$, and
 
 $$
-\Phi(2 + 3\varepsilon)\,\Phi(4 + 5\varepsilon) = \begin{pmatrix} 8 & 2\cdot 5 + 3\cdot 4 \\ 0 & 8 \end{pmatrix} = \begin{pmatrix} 8 & 22 \\ 0 & 8 \end{pmatrix} = \Phi(8 + 22\varepsilon),
+\digamma_{\mathrm{rep}}(2 + 3\varepsilon)\,\digamma_{\mathrm{rep}}(4 + 5\varepsilon) = \begin{pmatrix} 8 & 2\cdot 5 + 3\cdot 4 \\ 0 & 8 \end{pmatrix} = \begin{pmatrix} 8 & 22 \\ 0 & 8 \end{pmatrix} = \digamma_{\mathrm{rep}}(8 + 22\varepsilon),
 $$
 
-matching the coordinate product worked above. The matrix is upper triangular with equal diagonal entries, and $\Phi(1 + \varepsilon) = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$.
+matching the coordinate product worked above. The matrix is upper triangular with equal diagonal entries, and $\digamma_{\mathrm{rep}}(1 + \varepsilon) = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$.
 
 ### Multiplication by an Invertible Is a Shear
 
@@ -280,7 +280,7 @@ There is no third decomposition, and no nontrivial Peirce decomposition: the onl
 
 ## Summary
 
-The worked computations in the dual-number algebra are these. The two involutions are the identity and dual conjugation; the identity has fixed set all of $\mathbb{C}_{\mathrm{dln}}$, while dual conjugation has $+1$-eigenspace $R_{\mathbb{C}_{\mathrm{dln}}} = \mathbb{R}$ and $-1$-eigenspace $\varepsilon R_{\mathbb{C}_{\mathrm{dln}}} = \varepsilon\mathbb{R}$, meeting only in $0$. Every element of the maximal ideal is nilpotent of index two, $(\varepsilon q')^2 = 0$, while a mixed element has $(q + \varepsilon q')^n = q^n + n q^{n-1}\varepsilon q'$ and is never nilpotent unless $q = 0$. The zero divisors are the nonzero elements $\varepsilon q'$ of $\mathrm{M}$, and any two of them multiply to zero; for instance $(2\varepsilon)(5\varepsilon) = 0$. The criterion for an invertible element is $q \neq 0$, and the inverse is $q^{-1} - q^{-2}\varepsilon q'$; the check $(2 + 3\varepsilon)(\tfrac{1}{2} - \tfrac{3}{4}\varepsilon) = 1$ is the worked instance. Under the matrix model $\Phi(q + \varepsilon q') = \begin{pmatrix} q & q' \\ 0 & q \end{pmatrix}$ the worked product $\Phi(2 + 3\varepsilon)\Phi(4 + 5\varepsilon) = \Phi(8 + 22\varepsilon)$ reproduces the coordinate product, and multiplication by the unit $q(1 + s\varepsilon)$ acts as the dilation by $q$ followed by the shear $(q, q') \mapsto (q, q' + s q)$. The two decompositions of the algebra coincide, and no nontrivial Peirce decomposition exists.
+The worked computations in the dual-number algebra are these. The two involutions are the identity and dual conjugation; the identity has fixed set all of $\mathbb{C}_{\mathrm{dln}}$, while dual conjugation has $+1$-eigenspace $R_{\mathbb{C}_{\mathrm{dln}}} = \mathbb{R}$ and $-1$-eigenspace $\varepsilon R_{\mathbb{C}_{\mathrm{dln}}} = \varepsilon\mathbb{R}$, meeting only in $0$. Every element of the maximal ideal is nilpotent of index two, $(\varepsilon q')^2 = 0$, while a mixed element has $(q + \varepsilon q')^n = q^n + n q^{n-1}\varepsilon q'$ and is never nilpotent unless $q = 0$. The zero divisors are the nonzero elements $\varepsilon q'$ of $\mathrm{M}$, and any two of them multiply to zero; for instance $(2\varepsilon)(5\varepsilon) = 0$. The criterion for an invertible element is $q \neq 0$, and the inverse is $q^{-1} - q^{-2}\varepsilon q'$; the check $(2 + 3\varepsilon)(\tfrac{1}{2} - \tfrac{3}{4}\varepsilon) = 1$ is the worked instance. Under the matrix model $\digamma_{\mathrm{rep}}(q + \varepsilon q') = \begin{pmatrix} q & q' \\ 0 & q \end{pmatrix}$ the worked product $\digamma_{\mathrm{rep}}(2 + 3\varepsilon)\digamma_{\mathrm{rep}}(4 + 5\varepsilon) = \digamma_{\mathrm{rep}}(8 + 22\varepsilon)$ reproduces the coordinate product, and multiplication by the unit $q(1 + s\varepsilon)$ acts as the dilation by $q$ followed by the shear $(q, q') \mapsto (q, q' + s q)$. The two decompositions of the algebra coincide, and no nontrivial Peirce decomposition exists.
 
 ## Summary of Notation
 
@@ -292,7 +292,7 @@ The worked computations in the dual-number algebra are these. The two involution
 | $\bar{Q} = q - \varepsilon q'$ | Dual conjugation, the nontrivial involution |
 | $R_{\mathbb{C}_{\mathrm{dln}}}$, $\varepsilon R_{\mathbb{C}_{\mathrm{dln}}}$ | Real and infinitesimal submodules |
 | $\mathrm{M} = (\varepsilon)$ | Maximal ideal, $\mathrm{M}^2 = 0$ |
-| $\Phi(q + \varepsilon q') = \begin{pmatrix} q & q' \\ 0 & q \end{pmatrix}$ | The faithful matrix model |
+| $\digamma_{\mathrm{rep}}(q + \varepsilon q') = \begin{pmatrix} q & q' \\ 0 & q \end{pmatrix}$ | The faithful matrix model |
 | $q(1 + s\varepsilon)$ | Factorisation of an invertible element, $s = q'/q$ |
 | $(q, q') \mapsto (q, q' + s q)$ | The shear of multiplication by $1 + s\varepsilon$ |
 

@@ -124,11 +124,11 @@ $$
 $$
 whose real part is the Euclidean inner product of the two factors and whose diagonal is positive definite, $\langle X,X\rangle=\lvert x_{1}\rvert^{2}+\lvert x_{2}\rvert^{2}>0$ for $X\neq0$.
 
-**Theorem (the Bochner theorem).** A continuous function $\Phi:\mathbb{R}\to\mathbb{B}_{\mathrm{red}}$ is the transform of a finite positive measure if and only if it is **positive definite**, that is
+**Theorem (the Bochner theorem).** A continuous function $\digamma_{\mathrm{pdf}}:\mathbb{R}\to\mathbb{B}_{\mathrm{red}}$ is the transform of a finite positive measure if and only if it is **positive definite**, that is
 $$
-\sum_{j,r=1}^{n}\bigl\langle c_{j},\,c_{r}\bigr\rangle\,\Phi(\omega_{j}-\omega_{r})\ \ge\ 0
+\sum_{j,r=1}^{n}\bigl\langle c_{j},\,c_{r}\bigr\rangle\,\digamma_{\mathrm{pdf}}(\omega_{j}-\omega_{r})\ \ge\ 0
 $$
-in the sense that the sum lies in the closed positive cone of the pairing, for every finite set of frequencies and every choice of algebra coefficients; equivalently, each of the two idempotent coordinate functions of $\Phi$ is positive definite in the classical sense.
+in the sense that the sum lies in the closed positive cone of the pairing, for every finite set of frequencies and every choice of algebra coefficients; equivalently, each of the two idempotent coordinate functions of $\digamma_{\mathrm{pdf}}$ is positive definite in the classical sense.
 
 *Proof.* The kernel has coordinates $e^{-2\pi w_{j}\omega t}$ with $w_{j}\in\{i,-i\}$ of modulus one, so each coordinate of $\hat\mu$ is the transform of $\mu$ against a complex kernel of modulus one; by the classical Bochner theorem in one complex variable, the transform of a finite positive measure is exactly a continuous positive-definite function, and conversely every such function comes from a measure; the two coordinates share the measure $\mu$, and the classical positivity of the two coordinates reassembles as the positivity of the pairing, which is positive definite because the Euclidean form of the algebra is definite.
 

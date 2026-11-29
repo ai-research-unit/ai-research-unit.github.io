@@ -1243,7 +1243,7 @@ The sector retracts onto the scalar line, because the nilpotent part can be cont
 The group of invertibles is the $\natural$-regular set, $\mathbb B^{\times}=\mathbb B\setminus\mathcal N$, the complement of the zero-divisor cone. The decomposition read as a map
 
 $$
-\Phi:\mathbb B^{\times}\longrightarrow\mathcal H\times SL_2(\mathbb C),\qquad \Phi(\tilde Q)=(\varrho\,e^{i\theta_{\mathrm{pha}}},\tilde U),
+\digamma_{\mathrm{plr}}:\mathbb B^{\times}\longrightarrow\mathcal H\times SL_2(\mathbb C),\qquad \digamma_{\mathrm{plr}}(\tilde Q)=(\varrho\,e^{i\theta_{\mathrm{pha}}},\tilde U),
 $$
 
 is a bijection: it is injective by the uniqueness theorem, and it is surjective because for $(\varrho\,e^{i\theta_{\mathrm{pha}}},\tilde U)\in\mathcal H\times SL_2(\mathbb C)$ the element $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ has norm $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$, whose principal root is $\varrho\,e^{i\theta_{\mathrm{pha}}}$. Under the matrix model it is the factorisation of an invertible matrix into a complex scalar and a matrix of determinant one.

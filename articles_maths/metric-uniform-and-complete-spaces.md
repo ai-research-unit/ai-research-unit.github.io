@@ -141,7 +141,7 @@ $$
 
 **The embedding.** The map $\iota(x) = [(x, x, x, \ldots)]$ is an isometry, since constant sequences satisfy $\hat d(\iota x, \iota y) = d(x, y)$, and its image is dense: a class $[(x_n)]$ is the limit of the classes $\iota(x_k)$ as $k \to \infty$, because $d(x_n, x_k)$ is small for $n, k$ large.
 
-**Uniqueness.** Let $(\hat X', \iota')$ have the same properties. Define $\Phi : \hat X \to \hat X'$ by $\Phi(\lim \iota(x_n)) = \lim \iota'(x_n)$ for a Cauchy sequence $(x_n)$; the definition is forced, and the limits exist by completeness of $\hat X'$. The map is well defined and isometric because $\iota, \iota'$ are isometric and limits are unique, and it is surjective by density of $\iota'(X)$. Uniqueness of $\Phi$ is clear from the defining formula, since $X$ is dense.
+**Uniqueness.** Let $(\hat X', \iota')$ have the same properties. Define $\digamma_{\mathrm{map}} : \hat X \to \hat X'$ by $\digamma_{\mathrm{map}}(\lim \iota(x_n)) = \lim \iota'(x_n)$ for a Cauchy sequence $(x_n)$; the definition is forced, and the limits exist by completeness of $\hat X'$. The map is well defined and isometric because $\iota, \iota'$ are isometric and limits are unique, and it is surjective by density of $\iota'(X)$. Uniqueness of $\digamma_{\mathrm{map}}$ is clear from the defining formula, since $X$ is dense.
 
 ### The Universal Property
 

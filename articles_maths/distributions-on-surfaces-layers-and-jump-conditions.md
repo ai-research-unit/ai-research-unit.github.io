@@ -12,9 +12,9 @@ separates the classical derivative of a piecewise smooth function from the layer
 
 The article is organised as follows. The surface delta and the coarea formula are established first; the jump formula and its corollaries for the gradient, the divergence and the rotor follow; the layer expansion of a distribution supported on a surface is then given, with the single and double layers as its first terms. The surface differential operators and the two layer identities are treated next, and the article closes with the jump conditions of first- and second-order equations, with the Rankine–Hugoniot condition of a conservation law, and with the trace problem that decides when a restriction to the surface exists.
 
-Throughout, $S \subseteq \mathbb{R}^n$ is a hypersurface of class $C^2$, $n \ge 2$, described near a point by a defining function $\digamma_{\mathrm{map}}$ with $S = \{\digamma_{\mathrm{map}} = 0\}$ and $\tilde\nabla_\Phi\digamma_{\mathrm{map}} \neq 0$ on $S$. The unit normal is
+Throughout, $S \subseteq \mathbb{R}^n$ is a hypersurface of class $C^2$, $n \ge 2$, described near a point by a defining function $\digamma_{\mathrm{map}}$ with $S = \{\digamma_{\mathrm{map}} = 0\}$ and $\tilde\nabla_\Xi\digamma_{\mathrm{map}} \neq 0$ on $S$. The unit normal is
 $$
-n = \frac{\tilde\nabla_\Phi\digamma_{\mathrm{map}}}{|\tilde\nabla_\Phi\digamma_{\mathrm{map}}|},
+n = \frac{\tilde\nabla_\Xi\digamma_{\mathrm{map}}}{|\tilde\nabla_\Xi\digamma_{\mathrm{map}}|},
 $$
 oriented so that $\digamma_{\mathrm{map}}$ increases across $S$ in the direction of $n$. The **jump** of a function across $S$ is
 $$
@@ -38,28 +38,28 @@ A distribution of order zero supported on a hypersurface is integration against 
 
 ### The Coarea Formula
 
-**Proposition (the surface delta as a composed delta).** Let $\digamma_{\mathrm{map}}$ be a defining function of $S$ with $\tilde\nabla_\Phi\digamma_{\mathrm{map}} \neq 0$ on $S$. Then
+**Proposition (the surface delta as a composed delta).** Let $\digamma_{\mathrm{map}}$ be a defining function of $S$ with $\tilde\nabla_\Xi\digamma_{\mathrm{map}} \neq 0$ on $S$. Then
 $$
-\delta_S = |\tilde\nabla_\Phi\digamma_{\mathrm{map}}|\,\delta \circ \digamma_{\mathrm{map}},
+\delta_S = |\tilde\nabla_\Xi\digamma_{\mathrm{map}}|\,\delta \circ \digamma_{\mathrm{map}},
 $$
 where $\delta$ is the delta on the real line and $\delta \circ \digamma_{\mathrm{map}}$ is the distribution $Ξ_{\mathrm{wfn}} \mapsto \langle \delta, Ξ_{\mathrm{wfn}} \rangle$ composed with $\digamma_{\mathrm{map}}$.
 
 *Proof.* The coarea formula applied to the level sets of $\digamma_{\mathrm{map}}$ states that for $Ξ_{\mathrm{wfn}} \in C_c^\infty(\mathbb{R}^n)$
 $$
-\int_{\mathbb{R}^n} Ξ_{\mathrm{wfn}}(x)\,\delta(\digamma_{\mathrm{map}}(x))\,dx = \int_{\mathbb{R}} \delta(t)\left(\int_{\{\digamma_{\mathrm{map}} = t\}} \frac{Ξ_{\mathrm{wfn}}}{|\tilde\nabla_\Phi\digamma_{\mathrm{map}}|}\, dS_t\right) dt = \int_S \frac{Ξ_{\mathrm{wfn}}}{|\tilde\nabla_\Phi\digamma_{\mathrm{map}}|}\, dS,
+\int_{\mathbb{R}^n} Ξ_{\mathrm{wfn}}(x)\,\delta(\digamma_{\mathrm{map}}(x))\,dx = \int_{\mathbb{R}} \delta(t)\left(\int_{\{\digamma_{\mathrm{map}} = t\}} \frac{Ξ_{\mathrm{wfn}}}{|\tilde\nabla_\Xi\digamma_{\mathrm{map}}|}\, dS_t\right) dt = \int_S \frac{Ξ_{\mathrm{wfn}}}{|\tilde\nabla_\Xi\digamma_{\mathrm{map}}|}\, dS,
 $$
-because the coarea measure of the level set $\{\digamma_{\mathrm{map}} = t\}$ is $dS_t/|\tilde\nabla_\Phi\digamma_{\mathrm{map}}|$. Multiplying both sides by $|\tilde\nabla_\Phi\digamma_{\mathrm{map}}|$ gives the stated identity.
+because the coarea measure of the level set $\{\digamma_{\mathrm{map}} = t\}$ is $dS_t/|\tilde\nabla_\Xi\digamma_{\mathrm{map}}|$. Multiplying both sides by $|\tilde\nabla_\Xi\digamma_{\mathrm{map}}|$ gives the stated identity.
 
-The identity is the reason a surface is described by a distribution at all: it converts the codimension-one geometry into a one-dimensional delta composed with the defining function, and it is the form in which a surface is entered into a differential operator. Its normalisation is the thing to check: for the unit sphere in $\mathbb{R}^3$, with $\digamma_{\mathrm{map}}(x) = |x| - 1$ and $|\tilde\nabla_\Phi\digamma_{\mathrm{map}}| = 1$, the pairing of $\delta_S$ with the constant $1$ is the area $4\pi$.
+The identity is the reason a surface is described by a distribution at all: it converts the codimension-one geometry into a one-dimensional delta composed with the defining function, and it is the form in which a surface is entered into a differential operator. Its normalisation is the thing to check: for the unit sphere in $\mathbb{R}^3$, with $\digamma_{\mathrm{map}}(x) = |x| - 1$ and $|\tilde\nabla_\Xi\digamma_{\mathrm{map}}| = 1$, the pairing of $\delta_S$ with the constant $1$ is the area $4\pi$.
 
 ### The Chain Rule with the Heaviside Function
 
 **Proposition.** Let $H(t) = \mathbf{1}_{t>0}$ be the Heaviside function. Then, in $\mathcal{D}'(\mathbb{R}^n)$,
 $$
-\partial/\partial x_j H(\digamma_{\mathrm{map}}) = n_j\,\delta_S, \qquad \tilde\nabla_\Phi H(\digamma_{\mathrm{map}}) = n\,\delta_S .
+\partial/\partial x_j H(\digamma_{\mathrm{map}}) = n_j\,\delta_S, \qquad \tilde\nabla_\Xi H(\digamma_{\mathrm{map}}) = n\,\delta_S .
 $$
 
-*Proof.* The chain rule for the composition of a distribution with a smooth function whose gradient does not vanish gives $\partial/\partial x_j H(\digamma_{\mathrm{map}}) = \digamma_{\mathrm{map},j}\,(\delta \circ \digamma_{\mathrm{map}})$. By the proposition above, $\delta \circ \digamma_{\mathrm{map}} = \delta_S/|\tilde\nabla_\Phi\digamma_{\mathrm{map}}|$, so $\partial/\partial x_j H(\digamma_{\mathrm{map}}) = \digamma_{\mathrm{map},j} \delta_S/|\tilde\nabla_\Phi\digamma_{\mathrm{map}}| = n_j \delta_S$.
+*Proof.* The chain rule for the composition of a distribution with a smooth function whose gradient does not vanish gives $\partial/\partial x_j H(\digamma_{\mathrm{map}}) = \digamma_{\mathrm{map},j}\,(\delta \circ \digamma_{\mathrm{map}})$. By the proposition above, $\delta \circ \digamma_{\mathrm{map}} = \delta_S/|\tilde\nabla_\Xi\digamma_{\mathrm{map}}|$, so $\partial/\partial x_j H(\digamma_{\mathrm{map}}) = \digamma_{\mathrm{map},j} \delta_S/|\tilde\nabla_\Xi\digamma_{\mathrm{map}}| = n_j \delta_S$.
 
 Thus $H(\digamma_{\mathrm{map}})$ is the indicator of the side $\{\digamma_{\mathrm{map}} > 0\}$, its gradient is the **normal layer** $n\,\delta_S$, and the two-sided classical derivative of $H(\digamma_{\mathrm{map}})$ is zero. The layer is exactly the term produced by the discontinuity of the indicator, and the formula is the building block of the jump formula below.
 
@@ -94,7 +94,7 @@ The formula is the distributional content of the divergence theorem with a disco
 
 **Corollary.** For a piecewise smooth scalar $u$ and a piecewise smooth vector field $A$,
 $$
-\tilde\nabla_\Phi u = \{\tilde\nabla_\Phi u\} + [u]\,n\,\delta_S,
+\tilde\nabla_\Xi u = \{\tilde\nabla_\Xi u\} + [u]\,n\,\delta_S,
 $$
 $$
 \mathrm{div}\,A = \{\mathrm{div}\,A\} + (n \cdot [A])\,\delta_S,
@@ -127,7 +127,7 @@ There is no classical Leibniz rule for $[uv]$ alone, because the product rule in
 $$
 \langle g\,\delta_S, Ξ_{\mathrm{wfn}} \rangle = \int_S g\,Ξ_{\mathrm{wfn}}\, dS .
 $$
-The **double layer** of density $g$ is the distribution $g\,\partial/\partial n\delta_S$, where $\partial/\partial n = n \cdot \tilde\nabla_\Phi$ is the normal derivative, with
+The **double layer** of density $g$ is the distribution $g\,\partial/\partial n\delta_S$, where $\partial/\partial n = n \cdot \tilde\nabla_\Xi$ is the normal derivative, with
 $$
 \langle g\,\partial/\partial n\delta_S, Ξ_{\mathrm{wfn}} \rangle = -\int_S \bigl(g\,\partial/\partial n Ξ_{\mathrm{wfn}} + Ξ_{\mathrm{wfn}}\,\partial/\partial n g\bigr) dS .
 $$
@@ -154,12 +154,12 @@ The expansion is the surface analogue of the statement that a distribution suppo
 
 **Example.** Let $S = \{x_n = 0\}$ locally and let $u$ be piecewise smooth across it. Then
 $$
-\Delta_\Phi u = \{\Delta_\Phi u\} + [\partial/\partial n u]\,\delta_S + [u]\,\partial/\partial n\delta_S .
+\Delta_\Xi u = \{\Delta_\Xi u\} + [\partial/\partial n u]\,\delta_S + [u]\,\partial/\partial n\delta_S .
 $$
 
 *Proof.* Apply $\partial/\partial x_j$ to the jump formula and sum over $j$. The term $\partial/\partial x_j([u]n_j\delta_S)$ is $[u]\partial/\partial n\delta_S$ when the density $[u]$ is extended constantly along $n$, and the term $[\partial/\partial x_j u]n_j\delta_S$ is $[\partial/\partial n u]\delta_S$. The remaining contributions vanish in the flat coordinates in which $n$ is constant.
 
-This is the layer decomposition of a second-order operator. For $\Delta_\Phi u = f$ with $f$ continuous across $S$, the double-layer and single-layer coefficients must vanish separately, giving $[u] = 0$ and $[\partial/\partial n u] = 0$: a piecewise harmonic function with a continuous Laplacian is continuous together with its normal derivative. If $f = g\delta_S$ has a single-layer source, the double layer still vanishes and the single-layer condition reads $[\partial/\partial n u] = g$. This is the distributional form of the transmission conditions of an interface.
+This is the layer decomposition of a second-order operator. For $\Delta_\Xi u = f$ with $f$ continuous across $S$, the double-layer and single-layer coefficients must vanish separately, giving $[u] = 0$ and $[\partial/\partial n u] = 0$: a piecewise harmonic function with a continuous Laplacian is continuous together with its normal derivative. If $f = g\delta_S$ has a single-layer source, the double layer still vanishes and the single-layer condition reads $[\partial/\partial n u] = g$. This is the distributional form of the transmission conditions of an interface.
 
 ## Surface Differential Operators
 
@@ -167,7 +167,7 @@ This is the layer decomposition of a second-order operator. For $\Delta_\Phi u =
 
 **Definition.** The **tangential projection** at a point of $S$ is $P = \mathrm{I} - n \otimes n$, the orthogonal projection onto the tangent space. For a smooth function $f$ on a neighbourhood of $S$, the **tangential gradient** is
 $$
-\nabla_S f = P\,\tilde\nabla_\Phi f = \tilde\nabla_\Phi f - (\partial/\partial n f)\,n .
+\nabla_S f = P\,\tilde\nabla_\Xi f = \tilde\nabla_\Xi f - (\partial/\partial n f)\,n .
 $$
 For a vector field $a$ tangent to $S$ (so $a \cdot n = 0$), the **surface divergence** $\mathrm{div}_S\,a$ is the scalar function on $S$ defined by the integration by parts
 $$
@@ -255,7 +255,7 @@ where the displayed first term is the double layer. If $n$ is non-characteristic
 
 *Proof.* Apply $\partial^2/\partial x_j\partial x_k$ to the jump formula and contract with $a_{jk}$. The double layer $\partial/\partial n\delta_S$ arises from the second derivative of the single layer, and its coefficient is $\sum_{jk}a_{jk}n_jn_k[u] = \sigma_P(n)[u]$; the single layer $\delta_S$ collects the first derivatives of $u$ and the lower-order coefficients.
 
-The wave operator $\Box_\Phi = \partial^2/\partial t^2 - c^2\Delta_\Phi$ on $\mathbb{R} \times \mathbb{R}^3$ has $\sigma_{\Box_{\Phi}}(\nu) = \nu_t^2 - c^2|\nu|^2$, whose zero set is the null cone $|\nu_t| = c|\nu|$. A surface of constant phase is characteristic exactly when it moves at the speed $c$. On a non-characteristic surface a piecewise solution is continuous, with its normal derivative fixed by the source; on a characteristic surface the continuity is not forced at leading order, and the jumps are the waves that travel on the cone. The elliptic Laplacian has $\sigma_{\Delta_{\Phi}}(\nu) = |\nu|^2 \neq 0$ for every real $\nu \neq 0$, so every surface is non-characteristic and both $[u]$ and $[\partial/\partial n u]$ vanish for a continuous source; the example of the previous section is the flat-coordinate form of this statement.
+The wave operator $\Box_\Xi = \partial^2/\partial t^2 - c^2\Delta_\Xi$ on $\mathbb{R} \times \mathbb{R}^3$ has $\sigma_{\Box_{\Xi}}(\nu) = \nu_t^2 - c^2|\nu|^2$, whose zero set is the null cone $|\nu_t| = c|\nu|$. A surface of constant phase is characteristic exactly when it moves at the speed $c$. On a non-characteristic surface a piecewise solution is continuous, with its normal derivative fixed by the source; on a characteristic surface the continuity is not forced at leading order, and the jumps are the waves that travel on the cone. The elliptic Laplacian has $\sigma_{\Delta_{\Xi}}(\nu) = |\nu|^2 \neq 0$ for every real $\nu \neq 0$, so every surface is non-characteristic and both $[u]$ and $[\partial/\partial n u]$ vanish for a continuous source; the example of the previous section is the flat-coordinate form of this statement.
 
 ### The Rankine–Hugoniot Condition
 
@@ -320,15 +320,15 @@ The first-order systems of mathematical physics — the Maxwell system, the equa
 
 Everything so far is scalar-valued. Two of the corpus's articles that use this calculus — the shock article and the record of the electro-gravimagnetic programme — carry it with **biquaternion-valued** densities, and the algebra-valued theory is the scalar theory applied to each component with the product of the algebra carried along. It is worth one section, because the algebra adds exactly one new ingredient: the normal in the jump formula multiplies a biquaternion gap.
 
-**Test biquaternions and the dual.** A **test biquaternion** is $\Phi = \digamma_{\mathrm{map}} + \Phi_1\vec e_x + \Phi_2\vec e_y + \Phi_3\vec e_z$ with each of the four components in $\mathcal{D}(\mathbb{R}^4)$; call the space $\mathcal{B}(M)$, the algebra-valued analogue of $\mathcal{D}$. Its dual $\mathcal{B}'(M)$ is the space of continuous linear functionals on it, with the pairing
+**Test biquaternions and the dual.** A **test biquaternion** is $\Xi = \digamma_{\mathrm{map}} + \Xi_1\vec e_x + \Xi_2\vec e_y + \Xi_3\vec e_z$ with each of the four components in $\mathcal{D}(\mathbb{R}^4)$; call the space $\mathcal{B}(M)$, the algebra-valued analogue of $\mathcal{D}$. Its dual $\mathcal{B}'(M)$ is the space of continuous linear functionals on it, with the pairing
 $$
-(\hat F, \Phi) = (\hat f, \digamma_{\mathrm{map}}) + \sum_{j=1}^{3}(\hat F_j, \Phi_j),
+(\hat F, \Xi) = (\hat f, \digamma_{\mathrm{map}}) + \sum_{j=1}^{3}(\hat F_j, \Xi_j),
 $$
 each bracket being the scalar pairing of *Distributions and Fundamental Solutions*. A biquaternion-valued function $F$ defines a functional by integration against it, and a functional that cannot be so written is **singular**. The scalar distributions are the purely scalar elements of $\mathcal{B}'(M)$ and the vector distributions the purely vector ones, so the scalar theory sits inside this one and no statement above is lost.
 
 **Layers with biquaternion density.** The layer of order zero with density $F$ is integration over the surface,
 $$
-(F\delta_S, \Phi) = \int_S (F, \Phi)\,dS ,
+(F\delta_S, \Xi) = \int_S (F, \Xi)\,dS ,
 $$
 where the integrand is the algebra's scalar product, so the density may be any biquaternion and its four components integrate separately; $F\delta_S$ is the algebra-valued case of the surface delta of the earlier sections. This is the object from which the shock article's front sources and the electro-gravimagnetic record's surface terms are built.
 
@@ -354,7 +354,7 @@ where the product on the right is the algebra's and the transform is the coeffic
 
 ## Summary
 
-A distribution supported on a hypersurface $S$ is built from the surface delta $\delta_S$ and its normal derivatives. The surface delta is defined by integration over $S$ and equals $|\tilde\nabla_\Phi\digamma_{\mathrm{map}}|\,\delta\circ\digamma_{\mathrm{map}}$ for a defining function $\digamma_{\mathrm{map}}$, by the coarea formula; its normal derivative is the double layer, and every distribution supported on $S$ is locally a finite sum of layers $\partial^k/\partial n^k(g_k\delta_S)$, the single layer being the term of order zero and the double layer the term of order one.
+A distribution supported on a hypersurface $S$ is built from the surface delta $\delta_S$ and its normal derivatives. The surface delta is defined by integration over $S$ and equals $|\tilde\nabla_\Xi\digamma_{\mathrm{map}}|\,\delta\circ\digamma_{\mathrm{map}}$ for a defining function $\digamma_{\mathrm{map}}$, by the coarea formula; its normal derivative is the double layer, and every distribution supported on $S$ is locally a finite sum of layers $\partial^k/\partial n^k(g_k\delta_S)$, the single layer being the term of order zero and the double layer the term of order one.
 
 A piecewise smooth function $u$ has a classical derivative away from $S$ and a jump $[u]$ across it, and the jump formula $\partial/\partial x_j\,u = \{\partial/\partial x_j\,u\} + [u]n_j\delta_S$ relates them. Its corollaries are the layer decomposition of the gradient, of the divergence, $\mathrm{div}\,A = \{\mathrm{div}\,A\} + (n\cdot[A])\delta_S$, and of the rotor, $\mathrm{rot}\,A = \{\mathrm{rot}\,A\} + n\times[A]\delta_S$, together with the jump of a product $[uv] = u^{+}[v] + [u]v^{-}$. The divergence and the rotor see the normal and the tangential parts of the jump, and the singular parts are the surface charge and the surface current.
 
@@ -366,7 +366,7 @@ The jump conditions of a linear operator are read from the singular part of $Pu$
 
 | Symbol | Meaning |
 |---|---|
-| $S$, $\digamma_{\mathrm{map}}$, $n$ | hypersurface, defining function with $S = \{\digamma_{\mathrm{map}} = 0\}$, unit normal $\tilde\nabla_\Phi\digamma_{\mathrm{map}}/\lvert\nabla\digamma_{\mathrm{map}}\rvert$ |
+| $S$, $\digamma_{\mathrm{map}}$, $n$ | hypersurface, defining function with $S = \{\digamma_{\mathrm{map}} = 0\}$, unit normal $\tilde\nabla_\Xi\digamma_{\mathrm{map}}/\lvert\nabla\digamma_{\mathrm{map}}\rvert$ |
 | $H$ | Heaviside function, $H(t) = \mathbf{1}_{t>0}$ |
 | $\delta_S$ | surface delta, $\langle\delta_S,Ξ_{\mathrm{wfn}}\rangle = \int_SΞ_{\mathrm{wfn}}\,dS$; the single layer of unit density |
 | $\partial/\partial n$ | normal derivative, $\partial/\partial n = n\cdot\nabla$ |

@@ -25,18 +25,18 @@ Recall that $(M, g)$ is **symmetric** when it is connected and, for every $p$, t
 **Theorem.** Let $G = \operatorname{Isom}(M, g)^0$ be the identity component of the isometry group and $K = G_p$ the isotropy at $p$. The conjugation by the geodesic symmetry at $p$,
 
 $$
-\Phi : G \longrightarrow G, \qquad \Phi(g) = \sigma_p\,g\,\sigma_p,
+\digamma_{\mathrm{gds}} : G \longrightarrow G, \qquad \digamma_{\mathrm{gds}}(g) = \sigma_p\,g\,\sigma_p,
 $$
 
 is an involutive automorphism of $G$ whose fixed subgroup contains the identity component of $K$, and the differential at the identity,
 
 $$
-\mathrm{J} = d\Phi_e : \mathfrak{g} \longrightarrow \mathfrak{g},
+\mathrm{J} = d\digamma_{\mathrm{gds},e} : \mathfrak{g} \longrightarrow \mathfrak{g},
 $$
 
 is an involutive automorphism of the Lie algebra, the **Cartan involution** of the pair $(G, K)$.
 
-**Proof.** Since $\sigma_p$ is an involutive isometry, conjugation by it is an involutive automorphism of the group of isometries; it preserves $G$ because it is continuous and fixes the identity. If $g \in K$ then $g(p)=p$ and $\sigma_pg\sigma_p(p) = \sigma_pg(p) = \sigma_p(p) = p$, so $\Phi(g)\in K$; hence $\Phi$ preserves $K$ and its fixed subgroup contains the identity component of $K$, with equality when the pair is effective and the space is not of the Euclidean type. The differential of an involutive automorphism is an involutive automorphism of the Lie algebra, which is the definition of $\mathrm{J}$.
+**Proof.** Since $\sigma_p$ is an involutive isometry, conjugation by it is an involutive automorphism of the group of isometries; it preserves $G$ because it is continuous and fixes the identity. If $g \in K$ then $g(p)=p$ and $\sigma_pg\sigma_p(p) = \sigma_pg(p) = \sigma_p(p) = p$, so $\digamma_{\mathrm{gds}}(g)\in K$; hence $\digamma_{\mathrm{gds}}$ preserves $K$ and its fixed subgroup contains the identity component of $K$, with equality when the pair is effective and the space is not of the Euclidean type. The differential of an involutive automorphism is an involutive automorphism of the Lie algebra, which is the definition of $\mathrm{J}$.
 
 ## The Cartan Decomposition
 
@@ -113,8 +113,8 @@ The Cartan involution gives the **Cartan decomposition** $\mathfrak{g}=\mathfrak
 |---|---|
 | $\sigma_p$ | Geodesic symmetry at $p$; involutive isometry with $d\sigma_p=-\mathrm{id}$ |
 | $G$, $K=\operatorname{Isom}_p$ | Isometry group and isotropy; symmetric space $M=G/K$ |
-| $\Phi(g)=\sigma_pg\sigma_p$ | Involution of $G$ given by conjugation by the symmetry |
-| $\mathrm{J} = d\Phi_e$ | Cartan involution of the Lie algebra |
+| $\digamma_{\mathrm{gds}}(g)=\sigma_pg\sigma_p$ | Involution of $G$ given by conjugation by the symmetry |
+| $\mathrm{J} = d\digamma_{\mathrm{gds},e}$ | Cartan involution of the Lie algebra |
 | $\mathfrak{g}=\mathfrak{k}\oplus\mathfrak{p}$ | Cartan decomposition; $(+1)$ and $(-1)$ eigenspaces of $\mathrm{J}$ |
 | $[\mathfrak{k},\mathfrak{k}]\subseteq\mathfrak{k}$, $[\mathfrak{k},\mathfrak{p}]\subseteq\mathfrak{p}$, $[\mathfrak{p},\mathfrak{p}]\subseteq\mathfrak{k}$ | Bracket relations of the decomposition |
 | $\mathfrak{p}\cong T_pM$ | Tangent space at the base point |

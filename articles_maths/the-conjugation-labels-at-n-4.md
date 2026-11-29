@@ -8,23 +8,23 @@
 
 **It assumes** *The Spin Group at $n=4$: the Principal Copy, $\operatorname{Sym}^3$ and the Kernel $\{\pm\mathrm I\}$* for the copy, and *The Clebsch–Gordan Decomposition of $M_4(\mathbb{C})$*. The row at order two is *The Conjugation Labels Are Integer*.
 
-**The result in one line.** $\ker\Phi=\{\pm\mathrm I\}$, the conjugation action factors through $SO(3)$, and every label of an $SO(3)$-module is an integer, so the carriers have the labels $0,1,2,3$.
+**The result in one line.** $\ker\digamma_{\mathrm{cnj}}=\{\pm\mathrm I\}$, the conjugation action factors through $SO(3)$, and every label of an $SO(3)$-module is an integer, so the carriers have the labels $0,1,2,3$.
 
 **Boundaries.** The article uses the weights of the module without recomputing them, and it does not treat the spin group beyond the kernel; the double cover is the subject of the article on the spin group.
 
 ## The Kernel
 
-**Theorem.** $\ker\Phi=\{\pm\mathrm I\}$, where $\Phi_q(X)=\rho(q)X\rho(q)^{-1}$.
+**Theorem.** $\ker\digamma_{\mathrm{cnj}}=\{\pm\mathrm I\}$, where $\digamma_{\mathrm{cnj},q}(X)=\rho(q)X\rho(q)^{-1}$.
 
-*Proof.* If $\Phi_q$ is the identity then $\rho(q)$ commutes with every matrix, hence is a scalar $\lambda\mathrm I$. The eigenvalues of $\rho(q)$ are $\lambda^{2j},\lambda^{2j-2},\dots,\lambda^{-2j}$; all equal forces $\lambda^{2j}=\lambda^{2j-2}$, that is $\lambda^{2}=1$, so $\lambda=\pm1$. The scalars in the image of $\rho$ are therefore $\pm\mathrm I$, and $\rho(-1)=(-1)^{2j}\mathrm I=-\mathrm I$ at $2j=3$, so the kernel is exactly $\{\pm\mathrm I\}$.
+*Proof.* If $\digamma_{\mathrm{cnj},q}$ is the identity then $\rho(q)$ commutes with every matrix, hence is a scalar $\lambda\mathrm I$. The eigenvalues of $\rho(q)$ are $\lambda^{2j},\lambda^{2j-2},\dots,\lambda^{-2j}$; all equal forces $\lambda^{2j}=\lambda^{2j-2}$, that is $\lambda^{2}=1$, so $\lambda=\pm1$. The scalars in the image of $\rho$ are therefore $\pm\mathrm I$, and $\rho(-1)=(-1)^{2j}\mathrm I=-\mathrm I$ at $2j=3$, so the kernel is exactly $\{\pm\mathrm I\}$.
 
 **Corollary.** The kernel is the centre of the copy, and it has two elements.
 
 *Proof.* The centre of $SU(2)$ is $\{\pm\mathrm I\}$, and both elements act trivially by conjugation because a scalar commutes with everything.
 
-**Corollary.** $\Phi$ is not faithful, and $\rho$ is faithful at $n=4$ because $\rho(-1)=-\mathrm I\neq\mathrm I$.
+**Corollary.** $\digamma_{\mathrm{cnj}}$ is not faithful, and $\rho$ is faithful at $n=4$ because $\rho(-1)=-\mathrm I\neq\mathrm I$.
 
-*Proof.* The kernel of $\Phi$ is nontrivial and contains the kernel of $\rho$; $\rho(-1)=-\mathrm I$.
+*Proof.* The kernel of $\digamma_{\mathrm{cnj}}$ is nontrivial and contains the kernel of $\rho$; $\rho(-1)=-\mathrm I$.
 
 **The reading.** The loss of faithfulness is exactly the loss of the sign of a spinor: the copy and its quotient by $\pm1$ act alike on the algebra, and the module distinguishes them.
 
@@ -64,7 +64,7 @@
 
 ## The Odd Orders
 
-**Proposition.** At odd $n$ the module's label is an integer, $-\mathrm I$ acts trivially on the module, and the module descends to $SO(3)$; the kernel of $\Phi$ is still $\{\pm\mathrm I\}$.
+**Proposition.** At odd $n$ the module's label is an integer, $-\mathrm I$ acts trivially on the module, and the module descends to $SO(3)$; the kernel of $\digamma_{\mathrm{cnj}}$ is still $\{\pm\mathrm I\}$.
 
 *Proof.* $2j=n-1$ is even, so $\rho(-\mathrm I)=(-1)^{2j}\mathrm I=\mathrm I$ and the representation descends; the computation of the theorem does not use the parity of $2j$ and gives $\{\pm\mathrm I\}$ at every order.
 
@@ -108,8 +108,8 @@ At odd orders the module descends as well and is a carrier; the kernel remains $
 
 | Symbol | Meaning |
 |---|---|
-| $\Phi_q(X)=\rho(q)X\rho(q)^{-1}$ | the conjugation action |
-| $\ker\Phi=\{\pm\mathrm I\}$ | the kernel |
+| $\digamma_{\mathrm{cnj},q}(X)=\rho(q)X\rho(q)^{-1}$ | the conjugation action |
+| $\ker\digamma_{\mathrm{cnj}}=\{\pm\mathrm I\}$ | the kernel |
 | $SU(2)/\{\pm\mathrm I\}\cong SO(3)$ | the quotient |
 | $(-1)^{2j}$ | the sign by which $-\mathrm I$ acts on $V_j$ |
 | $0,1,2,3$ | the integer labels of the carriers |

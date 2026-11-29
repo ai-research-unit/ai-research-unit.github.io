@@ -18,7 +18,7 @@
 
 *Proof.* The scalars are invariant under conjugation and the Casimir acts on them by zero; the space of scalars is one complex dimensional, hence two real dimensional.
 
-**Corollary.** The carrier is the fixed space of the conjugation action: $\Phi_q(X)=X$ for all $q$ exactly when $X$ is a scalar.
+**Corollary.** The carrier is the fixed space of the conjugation action: $\digamma_{\mathrm{map},q}(X)=X$ for all $q$ exactly when $X$ is a scalar.
 
 *Proof.* A matrix commuting with all of $SU(2)$ commutes with all matrices and is a scalar.
 

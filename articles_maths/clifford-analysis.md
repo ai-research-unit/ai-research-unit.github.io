@@ -103,7 +103,7 @@ $$
 
 in the sense of distributions; consequently $E$ is a fundamental solution of $D$, and $E(x-y)$ is the **Cauchy kernel**.
 
-*Proof.* Let $\Phi$ be the fundamental solution of the Laplacian in $\mathbb{R}^{m+1}$, normalised so that $\Delta\Phi=\delta_0$; then $D\bar D = \Delta$ gives $D(\bar D\Phi) = \delta_0$, so $E = \bar D\Phi$ is a fundamental solution, and the computation of $\bar D\Phi$ for the radially symmetric $\Phi$ produces the displayed formula. In one dimension $E(x) = \frac{1}{2\pi}\frac{x^{\natural}}{|x|^2}$, which is the classical kernel $1/(2\pi z)$; for $m=2$ the kernel is $\frac{1}{4\pi}\frac{x^{\natural}}{|x|^3}$; and in general the homogeneity is $1-(m+1)$.
+*Proof.* Let $\digamma_{\mathrm{fnd}}$ be the fundamental solution of the Laplacian in $\mathbb{R}^{m+1}$, normalised so that $\Delta\digamma_{\mathrm{fnd}}=\delta_0$; then $D\bar D = \Delta$ gives $D(\bar D\digamma_{\mathrm{fnd}}) = \delta_0$, so $E = \bar D\digamma_{\mathrm{fnd}}$ is a fundamental solution, and the computation of $\bar D\digamma_{\mathrm{fnd}}$ for the radially symmetric $\digamma_{\mathrm{fnd}}$ produces the displayed formula. In one dimension $E(x) = \frac{1}{2\pi}\frac{x^{\natural}}{|x|^2}$, which is the classical kernel $1/(2\pi z)$; for $m=2$ the kernel is $\frac{1}{4\pi}\frac{x^{\natural}}{|x|^3}$; and in general the homogeneity is $1-(m+1)$.
 
 **Remark (verification in the quaternionic case).** The identity $DE=0$ off the origin is readily checked by direct computation for $m=2$: with the quaternion multiplication of $\mathrm{Cl}_{0,2}\cong\mathbb{H}$ and the finite-difference approximation of $D=\partial/\partial x_t+e_1\partial/\partial x_1+e_2\partial/\partial x_2$, the quantity $DE$ at the points $(0.3,0.4,0.5)$, $(1,-0.7,0.2)$ and $(0.11,0.22,-0.31)$ is zero to machine precision, and $Dx=-1=1-m$ at the same points, as the general formula requires.
 
@@ -527,13 +527,13 @@ f=f_++f_-,\qquad f_\pm=\mp\frac{1}{2\lambda}\,D_{\mp\lambda}f .
 $$
 *Proof.* The factorisation uses the centrality of $\lambda$, its constancy — which is what lets it pass through $D$ — and $D^2=-\Delta$; it shows that $\ker D_{\pm\lambda}\subseteq\ker(\Delta+\lambda^2)$. Conversely let $(\Delta+\lambda^2)f=0$. Then $D_\lambda D_{-\lambda}f=0$ and $D_{-\lambda}D_\lambda f=0$, so the two functions displayed satisfy $D_\lambda f_+=0$ and $D_{-\lambda}f_-=0$; and $f_++f_-=\frac{1}{2\lambda}(D_\lambda-D_{-\lambda})f=f$. The sum is direct, since $D_\lambda f=D_{-\lambda}f=0$ forces $2\lambda f=0$.
 
-**Remark (the shifted kernel).** The same factorisation produces the fundamental solution of $D_\lambda$ from that of the Helmholtz operator. If $(\Delta+\lambda^2)\Phi_\lambda=-\delta_0$ then
+**Remark (the shifted kernel).** The same factorisation produces the fundamental solution of $D_\lambda$ from that of the Helmholtz operator. If $(\Delta+\lambda^2)\digamma_{\mathrm{fnd},\lambda}=-\delta_0$ then
 $$
-E_\lambda=D_{-\lambda}\Phi_\lambda,
+E_\lambda=D_{-\lambda}\digamma_{\mathrm{fnd},\lambda},
 \qquad
-D_\lambda E_\lambda=D_\lambda D_{-\lambda}\Phi_\lambda=-(\Delta+\lambda^2)\Phi_\lambda=\delta_0 .
+D_\lambda E_\lambda=D_\lambda D_{-\lambda}\digamma_{\mathrm{fnd},\lambda}=-(\Delta+\lambda^2)\digamma_{\mathrm{fnd},\lambda}=\delta_0 .
 $$
-One further application of the conjugate operator, then, turns the Helmholtz kernel into the kernel of the shifted operator, and the shift leaves the normalisation of the kernel unchanged, because its contribution to the flux through a small sphere is of lower order in the radius and vanishes with it. In $\mathbb{R}^3$ the Helmholtz kernel is $\Phi_\lambda(x)=\exp(i\lambda|x|)/(4\pi|x|)$ with the outgoing branch selected by the radiation condition, and the construction yields the corresponding Helmholtz–Dirac kernel with its Borel–Pompeiu and Plemelj–Sokhotski formulas; those formulas belong to the articles that use them, *Electromagnetism in Media: The Local Complex Structure at Work* and *Maxwell's Equations in Chiral Media: The Quaternionic Reformulation*, and are not restated here.
+One further application of the conjugate operator, then, turns the Helmholtz kernel into the kernel of the shifted operator, and the shift leaves the normalisation of the kernel unchanged, because its contribution to the flux through a small sphere is of lower order in the radius and vanishes with it. In $\mathbb{R}^3$ the Helmholtz kernel is $\digamma_{\mathrm{fnd},\lambda}(x)=\exp(i\lambda|x|)/(4\pi|x|)$ with the outgoing branch selected by the radiation condition, and the construction yields the corresponding Helmholtz–Dirac kernel with its Borel–Pompeiu and Plemelj–Sokhotski formulas; those formulas belong to the articles that use them, *Electromagnetism in Media: The Local Complex Structure at Work* and *Maxwell's Equations in Chiral Media: The Quaternionic Reformulation*, and are not restated here.
 
 **Remark (the two towers).** The shift is the second way of building a higher-order theory out of the first-order operator. The first is the power, and it is the polymonogenic chain $D^kf=0$ of the preceding section, described by the Almansi representation. The shift produces the Helmholtz family, and at $\lambda=0$ its splitting degenerates: the two operators coincide, the projections are undefined, and the second-order equation of the family becomes $\Delta f=0$, whose solutions contain the monogenic ones as a proper subspace. The two constructions are genuinely different families, and the applications use the shifted one.
 
@@ -688,7 +688,7 @@ Clifford analysis is the function theory of the Cauchy–Riemann operator $D=\pa
 | $\mathcal{C}$, $H^2$ | Cauchy transform and monogenic Hardy space |
 | $D^kf=0$ | Polymonogenic of order $k$; Almansi representation |
 | $D_\lambda=D+\lambda$ | Shifted operator ($\lambda$ central, constant); $D_\lambda D_{-\lambda}=-(\Delta+\lambda^2)$ |
-| $E_\lambda=D_{-\lambda}\Phi_\lambda$ | Kernel of $D_\lambda$, from a fundamental solution of $-(\Delta+\lambda^2)$ |
+| $E_\lambda=D_{-\lambda}\digamma_{\mathrm{fnd},\lambda}$ | Kernel of $D_\lambda$, from a fundamental solution of $-(\Delta+\lambda^2)$ |
 | $X_0,\dots,X_3$ | The four Euclidean vectors; $X_r^2=-\lvert X\rvert^2$, $\{X_r,X_s\}=0$ |
 | $\partial/\partial X_0,\dots,\partial/\partial X_3$ | Their Fischer duals; $\partial^2/\partial X_r^2=-\Delta_{4n}$ |
 | $Z_0,\dots,Z_3$ | Hermitean variables, the four $X_0\pm iX_1\pm jX_2\pm kX_3$ |

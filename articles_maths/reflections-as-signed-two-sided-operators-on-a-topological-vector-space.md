@@ -49,9 +49,9 @@ $$
 \boxed{\;\mathrm{Sd}^{\alpha}_{r, r^{-1}} = \mathrm{Ad}_{r} \circ \alpha = \alpha \circ \mathrm{Ad}_{\alpha(r)}\;} ,
 $$
 
-and the inner conjugation $\Phi_{r, r^{-1}} = \mathrm{Ad}_{r}$ is the reflection itself; the signed two-sided operator is the composite of the reflection with the grade involution, and it reduces to $\mathrm{Ad}_{r}$ when $\alpha = \mathrm{id}$.
+and the inner conjugation $\digamma_{\mathrm{tsd},r, r^{-1}} = \mathrm{Ad}_{r}$ is the reflection itself; the signed two-sided operator is the composite of the reflection with the grade involution, and it reduces to $\mathrm{Ad}_{r}$ when $\alpha = \mathrm{id}$.
 
-**Proof.** This is the definition $\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{a,b}\alpha$ of the signed two-sided operator with $\Phi_{r,r^{-1}} = \mathrm{Ad}_{r}$, and the second form is the relation $\mathrm{Sd}^{\alpha}_{a,b} = \alpha\Phi_{\alpha(a),\alpha(b)}$.
+**Proof.** This is the definition $\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},a,b}\alpha$ of the signed two-sided operator with $\digamma_{\mathrm{tsd},r,r^{-1}} = \mathrm{Ad}_{r}$, and the second form is the relation $\mathrm{Sd}^{\alpha}_{a,b} = \alpha\digamma_{\mathrm{tsd},\alpha(a),\alpha(b)}$.
 
 **Corollary (the correspondence with the signed inner conjugations).** The map $r \mapsto \mathrm{Ad}_{r}$ from the involutions of $E$ to the involutive automorphisms is surjective onto the inner ones, with fibres the cosets of the centre; an involutive automorphism is inner exactly when it is $\mathrm{Ad}_{r}$ for some involution $r$, and then the corresponding signed inner conjugation is $\mathrm{Ad}_{r}\alpha$.
 
@@ -65,7 +65,7 @@ and the inner conjugation $\Phi_{r, r^{-1}} = \mathrm{Ad}_{r}$ is the reflection
 
 **Proposition (the degenerate cases).** A reflection $\alpha$ is the identity exactly when $E^{-} = 0$; it is minus the identity exactly when $E^{+} = 0$, which is impossible when $E$ is unital and $2 \neq 0$; and the two-sided signed two-sided operator of a reflection with a central involution reduces to the grade involution alone, $\mathrm{Sd}^{\alpha}_{z, z} = z^{2}\alpha = \alpha$ for central $z$ with $z^{2} = 1$. The reflection attached to an involution $r$ is trivial exactly when $r$ is central, in which case $\mathrm{Ad}_{r} = \mathrm{id}$ and the signed internal two-sided operator is the identity for that reason.
 
-**Proof.** $\alpha = \mathrm{id}$ is $E = E^{+}$, i.e. $E^{-} = 0$; $\alpha = -\mathrm{id}$ is $E = E^{-}$, which would give $1 = -1$ and hence $2 = 0$, excluded. For central $z$, $\Phi_{z,z}(x) = z^{2}x = x$ and $\mathrm{Sd}^{\alpha}_{z,z} = \Phi_{z,z}\alpha = \alpha$. If $r$ is central then $\mathrm{Ad}_{r} = \mathrm{id}$ by the kernel computation, and the converse is that $\mathrm{Ad}_{r} = \mathrm{id}$ iff $r$ is central.
+**Proof.** $\alpha = \mathrm{id}$ is $E = E^{+}$, i.e. $E^{-} = 0$; $\alpha = -\mathrm{id}$ is $E = E^{-}$, which would give $1 = -1$ and hence $2 = 0$, excluded. For central $z$, $\digamma_{\mathrm{tsd},z,z}(x) = z^{2}x = x$ and $\mathrm{Sd}^{\alpha}_{z,z} = \digamma_{\mathrm{tsd},z,z}\alpha = \alpha$. If $r$ is central then $\mathrm{Ad}_{r} = \mathrm{id}$ by the kernel computation, and the converse is that $\mathrm{Ad}_{r} = \mathrm{id}$ iff $r$ is central.
 
 ## Examples
 

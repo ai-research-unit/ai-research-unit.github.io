@@ -57,9 +57,9 @@ $$
 
 the sum being over representatives of the non-central conjugacy classes, for which $n_x < n$ and $n_x$ divides $n$.
 
-Suppose $n \geq 2$ and let $\Phi_n$ be the $n$-th cyclotomic polynomial. Since $n_x$ divides $n$ and $n_x < n$, the polynomial $\Phi_n$ divides $x^n - 1$ and also divides the quotient $(x^n - 1)/(x^{n_x} - 1)$, because $\Phi_n$ is the product of the linear factors of $x^n - 1$ belonging to the primitive $n$-th roots of unity and none of those is a root of $x^{n_x} - 1$. Hence $\Phi_n(q)$ divides $q^n - 1$ and each quotient $(q^n - 1)/(q^{n_x} - 1)$, and therefore divides $(q - 1)$, which is the difference of $q^n - 1$ and the sum of the quotients in the class equation.
+Suppose $n \geq 2$ and let $\digamma_{\mathrm{cyc},n}$ be the $n$-th cyclotomic polynomial. Since $n_x$ divides $n$ and $n_x < n$, the polynomial $\digamma_{\mathrm{cyc},n}$ divides $x^n - 1$ and also divides the quotient $(x^n - 1)/(x^{n_x} - 1)$, because $\digamma_{\mathrm{cyc},n}$ is the product of the linear factors of $x^n - 1$ belonging to the primitive $n$-th roots of unity and none of those is a root of $x^{n_x} - 1$. Hence $\digamma_{\mathrm{cyc},n}(q)$ divides $q^n - 1$ and each quotient $(q^n - 1)/(q^{n_x} - 1)$, and therefore divides $(q - 1)$, which is the difference of $q^n - 1$ and the sum of the quotients in the class equation.
 
-On the other hand $\Phi_n(q) = \prod (q - \omega)$, the product being over the primitive $n$-th roots of unity, and for each of them $q - \omega$ lies in the open half-plane $\operatorname{Re} z > q - 1$, so $|q - \omega| > q - 1$. Hence $|\Phi_n(q)| > (q-1)^{\digamma_{\mathrm{tot}}(n)} \geq q - 1$ for $n \geq 2$ and $q \geq 2$, contradicting the divisibility just proved. Therefore $n = 1$ and $D = F$: the division ring is a field.
+On the other hand $\digamma_{\mathrm{cyc},n}(q) = \prod (q - \omega)$, the product being over the primitive $n$-th roots of unity, and for each of them $q - \omega$ lies in the open half-plane $\operatorname{Re} z > q - 1$, so $|q - \omega| > q - 1$. Hence $|\digamma_{\mathrm{cyc},n}(q)| > (q-1)^{\digamma_{\mathrm{tot}}(n)} \geq q - 1$ for $n \geq 2$ and $q \geq 2$, contradicting the divisibility just proved. Therefore $n = 1$ and $D = F$: the division ring is a field.
 
 **Corollary.** Every finite skew field is a field, and the finite division rings are exactly the finite fields. In particular a finite division ring has $p^m$ elements for a prime $p$ and an integer $m \geq 1$.
 
@@ -178,7 +178,7 @@ A division ring, or skew field, is a ring with $1 \neq 0$ in which every nonzero
 | $\mathbb{H}$ | The quaternions $a + bi + cj + dk$ with $i^2 = j^2 = k^2 = ijk = -1$ |
 | $A_1(k)$, $D_1(k)$ | The Weyl algebra and the first Weyl field $\operatorname{Frac}(A_1(k))$ |
 | $q^n = |D|$, $q^{n_x} = |C_D(x)|$ | The orders used in the class equation of Wedderburn's theorem |
-| $\Phi_n$ | The $n$-th cyclotomic polynomial, used in the proof of Wedderburn's little theorem |
+| $\digamma_{\mathrm{cyc},n}$ | The $n$-th cyclotomic polynomial, used in the proof of Wedderburn's little theorem |
 | $M_n(D)$, $M_2(F)$ | The matrix ring over a division ring, prime and not a domain for $n \geq 2$ |
 | $\mathbb{Z}$, $k \times k$ | The witnesses of the strictness of the chain of classes |
 | $Q_8 \subseteq \mathbb{H}^{\times}$ | The quaternion group, a finite non-abelian subgroup of the invertibles of a division ring |

@@ -72,18 +72,18 @@ Over a general commutative ring only the inclusion is asserted here, because the
 
 **Theorem (universal property of $A \otimes_R B$).** Let $A$, $B$, $C$ be $R$-algebras, with $A$, $B$, $C$ associative and unital. There is a natural bijection between
 
-- algebra homomorphisms $\Phi : A \otimes_R B \to C$, and
+- algebra homomorphisms $\digamma_{\mathrm{map}} : A \otimes_R B \to C$, and
 - pairs of algebra homomorphisms $f : A \to C$, $g : B \to C$ whose images commute elementwise: $f(a)g(b) = g(b)f(a)$ for all $a \in A$, $b \in B$.
 
-The pair recovered from $\Phi$ is $f(a) = \Phi(a \otimes 1_B)$, $g(b) = \Phi(1_A \otimes b)$, and the homomorphism recovered from $(f,g)$ is $\Phi(a \otimes b) = f(a)g(b)$.
+The pair recovered from $\digamma_{\mathrm{map}}$ is $f(a) = \digamma_{\mathrm{map}}(a \otimes 1_B)$, $g(b) = \digamma_{\mathrm{map}}(1_A \otimes b)$, and the homomorphism recovered from $(f,g)$ is $\digamma_{\mathrm{map}}(a \otimes b) = f(a)g(b)$.
 
-*Proof.* Given $\Phi$, the maps $f$ and $g$ are algebra homomorphisms, and their images commute because $(a\otimes 1)(1\otimes b) = a \otimes b = (1 \otimes b)(a \otimes 1)$. Conversely, given $f$ and $g$ with commuting images, the map $A \times B \to C$, $(a,b) \mapsto f(a)g(b)$, is $R$-bilinear because $f$ and $g$ are linear and the product of $C$ is bilinear; it induces an $R$-linear $\Phi : A \otimes B \to C$. Multiplicativity is
+*Proof.* Given $\digamma_{\mathrm{map}}$, the maps $f$ and $g$ are algebra homomorphisms, and their images commute because $(a\otimes 1)(1\otimes b) = a \otimes b = (1 \otimes b)(a \otimes 1)$. Conversely, given $f$ and $g$ with commuting images, the map $A \times B \to C$, $(a,b) \mapsto f(a)g(b)$, is $R$-bilinear because $f$ and $g$ are linear and the product of $C$ is bilinear; it induces an $R$-linear $\digamma_{\mathrm{map}} : A \otimes B \to C$. Multiplicativity is
 
 $$
-\Phi\bigl((a\otimes b)(a'\otimes b')\bigr) = f(aa')g(bb') = f(a)f(a')g(b)g(b') = f(a)g(b)f(a')g(b') = \Phi(a\otimes b)\Phi(a'\otimes b'),
+\digamma_{\mathrm{map}}\bigl((a\otimes b)(a'\otimes b')\bigr) = f(aa')g(bb') = f(a)f(a')g(b)g(b') = f(a)g(b)f(a')g(b') = \digamma_{\mathrm{map}}(a\otimes b)\digamma_{\mathrm{map}}(a'\otimes b'),
 $$
 
-where the third equality uses that the images of $f$ and $g$ commute; unitality is $\Phi(1 \otimes 1) = 1_C$. The two constructions are inverse.
+where the third equality uses that the images of $f$ and $g$ commute; unitality is $\digamma_{\mathrm{map}}(1 \otimes 1) = 1_C$. The two constructions are inverse.
 
 **Corollary (coproduct of commutative algebras).** If $A$, $B$, $C$ are commutative, the commuting condition is automatic, and the theorem reads
 

@@ -187,7 +187,7 @@ $$
 K^\dagger(x,y)=\overline{K(y,x)} ,
 $$
 the conjugate being taken in the distributional sense,
-$\langle K^\dagger,\Phi\rangle=\overline{\langle K,\Phi^{\dagger}\rangle}$ for a test function $\Phi$, and
+$\langle K^\dagger,\digamma_{\mathrm{dst}}\rangle=\overline{\langle K,\digamma_{\mathrm{dst}}^{\dagger}\rangle}$ for a test function $\digamma_{\mathrm{dst}}$, and
 $T$ is self-adjoint exactly when $K$ is Hermitian as a distribution.
 
 **Proof.** The Schwartz kernel theorem of *The Schwartz Kernel Theorem*, later in this Part, provides the

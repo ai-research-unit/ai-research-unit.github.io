@@ -195,11 +195,11 @@ monogenic** if $fD=0$; for $m=1$ the two notions coincide. The left monogenic fu
 vector space closed under right multiplication by constants; the class is not closed under products,
 which is the non-commutative obstruction of *Hypercomplex Analysis*.
 
-**Theorem (the fundamental solution).** Let $\Phi$ be a fundamental solution of the Laplacian,
-$\Delta\Phi=\delta_0$ in the sense of distributions, and put
+**Theorem (the fundamental solution).** Let $\digamma_{\mathrm{fnd}}$ be a fundamental solution of the Laplacian,
+$\Delta\digamma_{\mathrm{fnd}}=\delta_0$ in the sense of distributions, and put
 
 $$
-E = \bar D\Phi .
+E = \bar D\digamma_{\mathrm{fnd}} .
 $$
 
 Then $DE=\delta_0$; explicitly
@@ -211,7 +211,7 @@ $$
 
 and $E(x-y)$ is the **Cauchy kernel** of the theory.
 
-*Proof.* $DE=D\bar D\Phi=\Delta\Phi=\delta_0$. The explicit computation of $\bar D\Phi$ for the
+*Proof.* $DE=D\bar D\digamma_{\mathrm{fnd}}=\Delta\digamma_{\mathrm{fnd}}=\delta_0$. The explicit computation of $\bar D\digamma_{\mathrm{fnd}}$ for the
 radially symmetric fundamental solution of the Laplacian produces the displayed homogeneity and the
 constant $\omega_m$, as in *Clifford Analysis*.
 
@@ -316,7 +316,7 @@ Differential Operators*. The kernel of $D$ is the class of monogenic functions, 
 polynomials by the Fischer decomposition
 $\mathcal{P}_k=\bigoplus_{j=0}^{k}(x^{\natural})^j\mathcal{M}_{k-j}$, with
 $\dim\mathcal{M}_k=\dim\mathcal{S}[\binom{m+k}{k}-\binom{m+k-1}{k-1}]$; the distributional inverse
-is produced from a fundamental solution $\Phi$ of the Laplacian by $E=\bar D\Phi$, and equals
+is produced from a fundamental solution $\digamma_{\mathrm{fnd}}$ of the Laplacian by $E=\bar D\digamma_{\mathrm{fnd}}$, and equals
 $\omega_m^{-1}x^{\natural}|x|^{-m-1}$ up to the normalisation, which is the Cauchy kernel of
 *Clifford Analysis*. The integral operator built from $E$ is *The Cauchy Integral Operator*, the
 operator of the Fischer decomposition is *The Fischer Operator*, the operators on a Clifford module
@@ -340,7 +340,7 @@ Twisted Cauchy–Riemann Operator*.
 | $D^{*}=-\bar D$ | Adjoint for the module form with anti-Hermitian vectors |
 | $D_{\mathrm{sa}}=\sum_{i\ge1}e_i\partial/\partial x_i$ | Self-adjoint vector part; $D_{\mathrm{sa}}^2=-\Delta$ |
 | $\mathcal{S}$-valued $\mathcal{P}_k$, $\mathcal M_k$ | Homogeneous polynomials of degree $k$; solid spherical monogenics |
-| $E=\bar D\Phi=\omega_m^{-1}x^{\natural}|x|^{-m-1}$ | Fundamental solution of $D$, the Cauchy kernel |
+| $E=\bar D\digamma_{\mathrm{fnd}}=\omega_m^{-1}x^{\natural}|x|^{-m-1}$ | Fundamental solution of $D$, the Cauchy kernel |
 | $\omega_m=|S^m|$ | Surface area of the unit sphere in $\mathbb{R}^{m+1}$ |
 | $\mathcal P_k=\bigoplus_{j}(x^{\natural})^j\mathcal M_{k-j}$ | Fischer decomposition |
 

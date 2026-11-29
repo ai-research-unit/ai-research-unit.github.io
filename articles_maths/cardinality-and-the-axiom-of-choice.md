@@ -47,13 +47,13 @@ The converse — that every infinite set is Dedekind-infinite — is not a theor
 
 **Theorem (Schröder–Bernstein).** Let $f : X \to Y$ and $g : Y \to X$ be injective. Then there is a bijection $X \to Y$, and hence $|X| = |Y|$.
 
-**Proof.** Define $\Phi : \mathcal{P}(X) \to \mathcal{P}(X)$ by
+**Proof.** Define $\digamma_{\mathrm{map}} : \mathcal{P}(X) \to \mathcal{P}(X)$ by
 
 $$
-\Phi(A) = X \setminus g\big(Y \setminus f(A)\big).
+\digamma_{\mathrm{map}}(A) = X \setminus g\big(Y \setminus f(A)\big).
 $$
 
-If $A \subseteq A'$ then $f(A) \subseteq f(A')$, so $Y \setminus f(A) \supseteq Y \setminus f(A')$, so $g(Y \setminus f(A)) \supseteq g(Y \setminus f(A'))$, and taking complements reverses again: $\Phi(A) \subseteq \Phi(A')$. Thus $\Phi$ is monotone, and by the Knaster–Tarski theorem of *Order Theory and Lattices* it has a greatest fixed point $C = \Phi(C)$, that is,
+If $A \subseteq A'$ then $f(A) \subseteq f(A')$, so $Y \setminus f(A) \supseteq Y \setminus f(A')$, so $g(Y \setminus f(A)) \supseteq g(Y \setminus f(A'))$, and taking complements reverses again: $\digamma_{\mathrm{map}}(A) \subseteq \digamma_{\mathrm{map}}(A')$. Thus $\digamma_{\mathrm{map}}$ is monotone, and by the Knaster–Tarski theorem of *Order Theory and Lattices* it has a greatest fixed point $C = \digamma_{\mathrm{map}}(C)$, that is,
 
 $$
 C = X \setminus g\big(Y \setminus f(C)\big), \quad \text{equivalently} \quad X \setminus C = g\big(Y \setminus f(C)\big).

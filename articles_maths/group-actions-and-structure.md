@@ -22,7 +22,7 @@ The stabiliser is a subgroup, and the relation $x \sim y$ if and only if $y \in 
 **Theorem (orbit–stabiliser).** For every $x \in X$ the map
 
 $$
-\Phi_x : G / \operatorname{Stab}(x) \longrightarrow \operatorname{Orb}(x), \qquad a \operatorname{Stab}(x) \longmapsto a \cdot x
+\digamma_{\mathrm{orb},x} : G / \operatorname{Stab}(x) \longrightarrow \operatorname{Orb}(x), \qquad a \operatorname{Stab}(x) \longmapsto a \cdot x
 $$
 
 is a well-defined bijection. Consequently, if $G$ is finite, then
@@ -33,7 +33,7 @@ $$
 
 so the size of every orbit divides $|G|$.
 
-**Proof.** If $b = a h$ with $h \in \operatorname{Stab}(x)$, then $b \cdot x = a \cdot (h \cdot x) = a \cdot x$, so $\Phi_x$ is well defined. It is surjective by definition of the orbit. If $a \cdot x = b \cdot x$, then $b^{-1} a \cdot x = x$, so $b^{-1} a \in \operatorname{Stab}(x)$ and hence $a \operatorname{Stab}(x) = b \operatorname{Stab}(x)$; so $\Phi_x$ is injective. When $G$ is finite, $G / \operatorname{Stab}(x)$ is a coset space of size $[G : \operatorname{Stab}(x)]$, which equals $|G| / |\operatorname{Stab}(x)|$ by *Groups*.
+**Proof.** If $b = a h$ with $h \in \operatorname{Stab}(x)$, then $b \cdot x = a \cdot (h \cdot x) = a \cdot x$, so $\digamma_{\mathrm{orb},x}$ is well defined. It is surjective by definition of the orbit. If $a \cdot x = b \cdot x$, then $b^{-1} a \cdot x = x$, so $b^{-1} a \in \operatorname{Stab}(x)$ and hence $a \operatorname{Stab}(x) = b \operatorname{Stab}(x)$; so $\digamma_{\mathrm{orb},x}$ is injective. When $G$ is finite, $G / \operatorname{Stab}(x)$ is a coset space of size $[G : \operatorname{Stab}(x)]$, which equals $|G| / |\operatorname{Stab}(x)|$ by *Groups*.
 
 The theorem is the workhorse of the subject. Two immediate consequences are used constantly. First, the orbit decomposition
 

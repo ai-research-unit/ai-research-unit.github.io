@@ -232,7 +232,7 @@ Examples: $\mathbb{C}/\mathbb{R}$ and $\mathbb{Q}(\sqrt2)/\mathbb{Q}$ have group
 
 The **$n$-th roots of unity** in $F$ are the roots of $x^n - 1$; they form a finite subgroup of $F^\times$, hence a cyclic group. Over $\mathbb{C}$ this group has order $n$, and a generator is a **primitive** $n$-th root $\omega_n$. The polynomial $x^n - 1$ is separable over $F$ exactly when $\operatorname{char} F \nmid n$.
 
-The **cyclotomic polynomial** $\Phi_n(x) = \prod_{\gcd(k,n)=1}(x - \omega_n^k)$ lies in $\mathbb{Z}[x]$, is irreducible over $\mathbb{Q}$, and has degree $\digamma_{\mathrm{tot}}(n)$.
+The **cyclotomic polynomial** $\digamma_{\mathrm{cyc},n}(x) = \prod_{\gcd(k,n)=1}(x - \omega_n^k)$ lies in $\mathbb{Z}[x]$, is irreducible over $\mathbb{Q}$, and has degree $\digamma_{\mathrm{tot}}(n)$.
 
 **Theorem.** For $n \geq 1$, the field $\mathbb{Q}(\omega_n)$ is the splitting field of $x^n - 1$ over $\mathbb{Q}$, and
 $$
@@ -240,7 +240,7 @@ $$
 $$
 where $a$ corresponds to the automorphism $\omega_n \mapsto \omega_n^a$. For $n \geq 3$ the real subfield $\mathbb{Q}(\cos(2\pi/n))$ has degree $\digamma_{\mathrm{tot}}(n)/2$ over $\mathbb{Q}$.
 
-Examples: $\mathbb{Q}(\omega_3)=\mathbb{Q}(\sqrt{-3})$ and $\mathbb{Q}(\omega_4)=\mathbb{Q}(i)$ have degree $2$; $\mathbb{Q}(\omega_5)$ has degree $4$ and $\mathbb{Q}(\omega_7)$ degree $6$. For prime $p$, $\Phi_p(x)=x^{p-1}+\cdots+x+1$ and $[\mathbb{Q}(\omega_p):\mathbb{Q}]=p-1$.
+Examples: $\mathbb{Q}(\omega_3)=\mathbb{Q}(\sqrt{-3})$ and $\mathbb{Q}(\omega_4)=\mathbb{Q}(i)$ have degree $2$; $\mathbb{Q}(\omega_5)$ has degree $4$ and $\mathbb{Q}(\omega_7)$ degree $6$. For prime $p$, $\digamma_{\mathrm{cyc},p}(x)=x^{p-1}+\cdots+x+1$ and $[\mathbb{Q}(\omega_p):\mathbb{Q}]=p-1$.
 
 ## Ordered and Real-Closed Fields
 

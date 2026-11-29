@@ -44,13 +44,13 @@ $$
 **Theorem.** There is a nonzero trilinear form, invariant under $\mathrm{Spin}(8)$,
 
 $$
-\Phi:8_v\otimes 8_s\otimes 8_c\longrightarrow\mathbb{R},
+\digamma_{\mathrm{tri}}:8_v\otimes 8_s\otimes 8_c\longrightarrow\mathbb{R},
 $$
 
 and it is unique up to a nonzero scalar; in the Clifford algebra it is given by
 
 $$
-\Phi(v,Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}})=\langle\,\gamma(v)Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}}\,\rangle
+\digamma_{\mathrm{tri}}(v,Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}})=\langle\,\gamma(v)Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}}\,\rangle
 $$
 
 for the pairing $\langle\cdot,\cdot\rangle$ of the spinor module with its dual, with the identifications of the three modules with their duals that the invariant forms provide.
@@ -108,7 +108,7 @@ $\mathrm{Spin}(7)$ being the isotropy in $\mathrm{Spin}(8)$ of a nonzero spinor 
 **Theorem (the octonionic model of triality, quoted).** Let $\mathbb{O}$ be the octonions with conjugation $x\mapsto x^{\natural}$ and inner product $\langle x,y\rangle=\mathrm{Re}(x y^{\natural})$. Then the trilinear form of triality is the real part of a product of three octonions,
 
 $$
-\Phi(x,y,z)=\langle xy,z\rangle=\mathrm{Re}\bigl((xy)\bar z\bigr),
+\digamma_{\mathrm{tri}}(x,y,z)=\langle xy,z\rangle=\mathrm{Re}\bigl((xy)\bar z\bigr),
 $$
 
 which is invariant under cyclic permutation of its three arguments; and the three legs of the form are the three products
@@ -157,7 +157,7 @@ $$
 \dim 8_v=\dim 8_s=\dim 8_c=8,
 $$
 
-and that coincidence of dimensions holds for $n=8$ alone among the even dimensions. The three modules are pairwise non-isomorphic, the centre of the spin group acting trivially on the vector module and by $-1$ on the two half-spinors, and the volume element separating the two half-spinors by the sign of its eigenvalue. There is a unique invariant trilinear form $\Phi:8_v\otimes8_s\otimes8_c\to\mathbb{R}$, the Clifford action composed with the invariant pairing, and it is the coupling of the three modules.
+and that coincidence of dimensions holds for $n=8$ alone among the even dimensions. The three modules are pairwise non-isomorphic, the centre of the spin group acting trivially on the vector module and by $-1$ on the two half-spinors, and the volume element separating the two half-spinors by the sign of its eigenvalue. There is a unique invariant trilinear form $\digamma_{\mathrm{tri}}:8_v\otimes8_s\otimes8_c\to\mathbb{R}$, the Clifford action composed with the invariant pairing, and it is the coupling of the three modules.
 
 The Dynkin diagram of $D_4$ has a central node joined to three end nodes, so its automorphism group is $S_3$; consequently $\mathrm{Out}(\mathrm{Spin}(8))\cong S_3$ and there is an outer automorphism $\tau$ of order three that permutes the three eight-dimensional representations cyclically. The fixed-point subgroup of $\tau$ is the exceptional group $G_2$ of dimension $14$, obtained by folding the diagram, and the resulting chain is $\mathrm{Spin}(8)\supset\mathrm{Spin}(7)\supset G_2$, with $\mathrm{Spin}(7)$ the isotropy of a nonzero spinor and $G_2$ the isotropy of a unit octonion, so that $\mathrm{Spin}(7)/G_2$ is the norm-one set of the octonions. In the octonionic model the three legs are the three products $xy$, $x^{\natural}y$ and $x y^{\natural}$, the trilinear form is the real part of a product of three octonions, and the failure of associativity is exactly the freedom that triality permutes, while the alternative laws hold for the octonion product alone. The permutation carries a half-spinor to the vector module, so chirality is a matter of the choice of a leg, and it acts trivially on the centre of the spin group. Triality is confined to dimension eight: no other Dynkin diagram of a simple Lie algebra has an automorphism of order three, and no other dimension has the three modules of equal dimension.
 
@@ -167,7 +167,7 @@ The Dynkin diagram of $D_4$ has a central node joined to three end nodes, so its
 |---|---|
 | $8_v$ | Vector representation of $SO(8)$ |
 | $8_s$, $8_c$ | The two half-spinor representations of $\mathrm{Spin}(8)$ |
-| $\Phi(v,Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}})=\langle\gamma(v)Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}}\rangle$ | The triality trilinear form |
+| $\digamma_{\mathrm{tri}}(v,Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}})=\langle\gamma(v)Ξ_{\mathrm{wfn}},\digamma_{\mathrm{map}}\rangle$ | The triality trilinear form |
 | $\tau$ | Triality automorphism, $\tau^3=1$ |
 | $\mathrm{Out}(\mathrm{Spin}(8))\cong S_3$ | Outer automorphism group |
 | $D_4$ | The Dynkin diagram whose three legs are permuted |

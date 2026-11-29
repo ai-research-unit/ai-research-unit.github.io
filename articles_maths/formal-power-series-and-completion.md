@@ -149,10 +149,10 @@ that is $F_i(G_1,\ldots,G_n) = x_i$ and $G_i(F_1,\ldots,F_n) = x_i$ for all $i$.
 Write $F(x) = Jx + N(x)$, where $N = (N_1,\ldots,N_n)$ has no terms of degree $0$ or $1$, and put $L = J^{-1}$. The equation $F(G) = x$ is equivalent to the fixed-point equation
 
 $$
-G = \Phi(G), \qquad \Phi(G) = L\bigl(x - N(G)\bigr).
+G = \digamma_{\mathrm{itn}}(G), \qquad \digamma_{\mathrm{itn}}(G) = L\bigl(x - N(G)\bigr).
 $$
 
-**Lemma.** The Newton step $\Phi$ gains one order on the $\mathrm{M}$-adic filtration: if $G \equiv G' \bmod \mathrm{M}^k$ then $\Phi(G) \equiv \Phi(G') \bmod \mathrm{M}^{k+1}$.
+**Lemma.** The Newton step $\digamma_{\mathrm{itn}}$ gains one order on the $\mathrm{M}$-adic filtration: if $G \equiv G' \bmod \mathrm{M}^k$ then $\digamma_{\mathrm{itn}}(G) \equiv \digamma_{\mathrm{itn}}(G') \bmod \mathrm{M}^{k+1}$.
 
 *Proof.* Since $N$ has no terms of degree at most $1$, every monomial of $N$ has degree at least $2$ and therefore contains at least one factor from the tuple's variables; hence
 
@@ -162,7 +162,7 @@ $$
 
 whenever $G_i - G'_i \in \mathrm{M}^k$ for all $i$, which is the gain of one order. Applying the linear map $-L$ preserves membership in $\mathrm{M}^{k+1}$.
 
-*Proof of the theorem.* Choose $G^{(0)} = Lx$, which has zero constant term and satisfies $F(G^{(0)}) \equiv x \bmod \mathrm{M}^2$ because $F(Lx) = JLx + N(Lx) = x + N(Lx)$ and $N(Lx) \in \mathrm{M}^2$. Set $G^{(r+1)} = \Phi(G^{(r)})$. By the lemma, $G^{(r+1)} - G^{(r)} \in \mathrm{M}^{r+1}$, so the terms from $G^{(r)}$ on are coherent modulo every $\mathrm{M}^k$ and define an element $G$, and $F(G) = x$ because $F$ respects the filtration. For uniqueness, suppose $F(G) = F(G') = x$. Then $J(G - G') + (N(G) - N(G')) = 0$, and $N(G) - N(G') \in \mathrm{M}\cdot(G-G')$, so $(J + M)(G - G') = 0$ with $M$ having entries in $\mathrm{M}$; since $J$ is invertible and $M$ is nilpotent modulo every $\mathrm{M}^k$, the element $J + M$ is invertible, whence $G = G'$. Finally, $G$ has Jacobian $L$ at the origin, also invertible, so the same argument applied to $G$ produces $H$ with $G\circ H = \mathrm{id}$; then
+*Proof of the theorem.* Choose $G^{(0)} = Lx$, which has zero constant term and satisfies $F(G^{(0)}) \equiv x \bmod \mathrm{M}^2$ because $F(Lx) = JLx + N(Lx) = x + N(Lx)$ and $N(Lx) \in \mathrm{M}^2$. Set $G^{(r+1)} = \digamma_{\mathrm{itn}}(G^{(r)})$. By the lemma, $G^{(r+1)} - G^{(r)} \in \mathrm{M}^{r+1}$, so the terms from $G^{(r)}$ on are coherent modulo every $\mathrm{M}^k$ and define an element $G$, and $F(G) = x$ because $F$ respects the filtration. For uniqueness, suppose $F(G) = F(G') = x$. Then $J(G - G') + (N(G) - N(G')) = 0$, and $N(G) - N(G') \in \mathrm{M}\cdot(G-G')$, so $(J + M)(G - G') = 0$ with $M$ having entries in $\mathrm{M}$; since $J$ is invertible and $M$ is nilpotent modulo every $\mathrm{M}^k$, the element $J + M$ is invertible, whence $G = G'$. Finally, $G$ has Jacobian $L$ at the origin, also invertible, so the same argument applied to $G$ produces $H$ with $G\circ H = \mathrm{id}$; then
 
 $$
 G \circ F = (G\circ F)\circ (G\circ H) = G \circ (F \circ G)\circ H = G\circ H = \mathrm{id},
@@ -266,7 +266,7 @@ where completion takes the inverse limit of the quotient algebras $A/I^k$. The f
 | $\hat A = \varprojlim A/I^k$ | $I$-adic completion of $A$ |
 | $\operatorname{gr}_{\mathrm{M}} A$ | Associated graded algebra |
 | $J = (\partial F_i/\partial x_j(0))$ | Jacobian matrix at the origin |
-| $\Phi(G) = L(x - N(G))$ | Newton-step operator, $L = J^{-1}$ |
+| $\digamma_{\mathrm{itn}}(G) = L(x - N(G))$ | Newton-step operator, $L = J^{-1}$ |
 | $\mathrm{M}/\mathrm{M}^2$ | Cotangent space at the origin |
 | $C_m = \frac{1}{m+1}\binom{2m}{m}$ | Catalan number, coefficients of the inverse of $x + x^2$ |
 | $a_{n+1} = a_n - f(a_n)\left(\frac{df}{dx}(a_n)\right)^{-1}$ | Newton step in Hensel's lemma |

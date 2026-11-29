@@ -20,7 +20,7 @@ It assumes *The Rotor as a Square Root of a Rotation: the Two Signs and the Doub
 
 **Proof.** The parity of the number of factors, and the fact that multiplying by one more vector switches parity.
 
-**Corollary.** A rotor acts on vectors by $\Phi_\rho(x)=\rho x\rho^{-1}$, and the action preserves the parity of the words it produces.
+**Corollary.** A rotor acts on vectors by $\digamma_{\mathrm{cnj},\rho}(x)=\rho x\rho^{-1}$, and the action preserves the parity of the words it produces.
 
 **Proof.** $\rho x\rho^{-1}$ is the product of an even, an odd and an even number of vectors, hence odd, hence a vector again when $\rho$ is invertible.
 

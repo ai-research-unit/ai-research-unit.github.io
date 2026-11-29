@@ -5,7 +5,7 @@
 The projective linear group $PGL_6(\mathbb{C})$ acts on $M_6(\mathbb{C})$ by conjugation,
 
 $$
-\Phi_g(A)=gAg^{-1},
+\digamma_{\mathrm{cnj},g}(A)=gAg^{-1},
 \qquad
 g\in GL_6(\mathbb{C}),
 $$
@@ -40,7 +40,7 @@ The article assumes the roots of *Roots of Unity and the Lagrange Idempotents of
 **Definition.** The **adjoint action** of $PGL_6(\mathbb{C})$ on $M_6(\mathbb{C})$ is
 
 $$
-\Phi_{\bar g}(A)=gAg^{-1},
+\digamma_{\mathrm{cnj},\bar g}(A)=gAg^{-1},
 $$
 
 where $\bar g$ is the class of $g\in GL_6$ modulo the scalars. On the Lie algebra $\mathfrak{sl}_6$ it is the adjoint representation
@@ -409,7 +409,7 @@ The flag variety $GL_6/B$ has dimension $15$; the Grassmannians have dimensions 
 
 | Symbol | Meaning |
 |---|---|
-| $\Phi_g$ | the conjugation $A\mapsto gAg^{-1}$ |
+| $\digamma_{\mathrm{cnj},g}$ | the conjugation $A\mapsto gAg^{-1}$ |
 | $\mathcal O_H$ | the orbit of the root $H$ |
 | $Z_{PGL_6}(A)$ | the stabilizer of $A$ |
 | $\mathcal F=GL_6/B$ | the full flag variety |

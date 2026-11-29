@@ -160,13 +160,13 @@ of rank four: the determinant of this integer array is $-33124$, so the array, o
 
 **The four blocks.** The left index of the array runs over the scalar line $e_t$ and the vector triple $e_x,e_y,e_z$, and so does the right index. The array therefore splits into four blocks: the corner $(t,t)$ of one entry, the two arms $(i,t)$ and $(t,j)$ of three entries each, and the vector square $(i,j)$ of nine.
 
-**Proposition (the four blocks are invariant).** Let $\tilde U$ be invertible and let $\Phi=L_{\tilde U}R_{\tilde U^{-1}}$, the conjugation $\tilde X\mapsto\tilde U\tilde X\tilde U^{-1}$. Let $\mathsf R$ be the matrix of that conjugation on the vector triple, $\tilde U e_i\tilde U^{-1}=\sum_k\mathsf R_{ki}e_k$. Then
+**Proposition (the four blocks are invariant).** Let $\tilde U$ be invertible and let $\digamma_{\mathrm{tsd}}=L_{\tilde U}R_{\tilde U^{-1}}$, the conjugation $\tilde X\mapsto\tilde U\tilde X\tilde U^{-1}$. Let $\mathsf R$ be the matrix of that conjugation on the vector triple, $\tilde U e_i\tilde U^{-1}=\sum_k\mathsf R_{ki}e_k$. Then
 $$
-c\bigl(\Phi M\Phi^{-1}\bigr)=\operatorname{diag}(1,\mathsf R)\,c(M)\,\operatorname{diag}(1,\mathsf R)^{\mathsf T}.
+c\bigl(\digamma_{\mathrm{tsd}} M\digamma_{\mathrm{tsd}}^{-1}\bigr)=\operatorname{diag}(1,\mathsf R)\,c(M)\,\operatorname{diag}(1,\mathsf R)^{\mathsf T}.
 $$
 Each block is carried into itself, the factor is complex orthogonal of determinant one, and the length is constant on the orbit.
 
-*Proof.* On a basis product, $\Phi T_{\mu\nu}\Phi^{-1}=T_{\tilde Ue_\mu\tilde U^{-1},\,\tilde Ue_\nu\tilde U^{-1}}$. The element $e_t$ is central, so the scalar slot is fixed and the vector slot is carried by $\mathsf R$; hence the diagonal form. The algebra automorphism preserves the trace, so the scalar part of an element is preserved and $\mathsf R$ acts inside the vector triple, and it preserves the norm form $\tilde v\bar{\tilde v}$, so $\mathsf R^{\mathsf T}\mathsf R=I$; the determinant is one because the conjugations form the connected group $SO(3,\mathbb{C})$. Congruence by invertible factors preserves the rank, hence, by the theorem on the length, the length. Checked on ten complex units: the residual of the congruence is $4\cdot10^{-14}$, and the entries outside a block vanish to the same order.
+*Proof.* On a basis product, $\digamma_{\mathrm{tsd}} T_{\mu\nu}\digamma_{\mathrm{tsd}}^{-1}=T_{\tilde Ue_\mu\tilde U^{-1},\,\tilde Ue_\nu\tilde U^{-1}}$. The element $e_t$ is central, so the scalar slot is fixed and the vector slot is carried by $\mathsf R$; hence the diagonal form. The algebra automorphism preserves the trace, so the scalar part of an element is preserved and $\mathsf R$ acts inside the vector triple, and it preserves the norm form $\tilde v\bar{\tilde v}$, so $\mathsf R^{\mathsf T}\mathsf R=I$; the determinant is one because the conjugations form the connected group $SO(3,\mathbb{C})$. Congruence by invertible factors preserves the rank, hence, by the theorem on the length, the length. Checked on ten complex units: the residual of the congruence is $4\cdot10^{-14}$, and the entries outside a block vanish to the same order.
 
 **The length inside a block.** An element whose array is supported in one block has the length of that block, since the rank of a matrix with support in one block is the rank of the block.
 

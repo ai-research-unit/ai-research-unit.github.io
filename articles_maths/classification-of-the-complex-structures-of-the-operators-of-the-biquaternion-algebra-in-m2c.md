@@ -4,7 +4,7 @@
 
 **The question.** Two scalar extensions act on the operator algebra: $\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$ and $\mathcal{E}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_8(\mathbb{C})$. This article classifies their real structures and real forms, and describes the layers above them.
 
-**Why it is the same statement.** This is the in-depth matrix reading of [Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups](classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra.html). The source proves the direct-sum splitting and counts the structures abstractly; the display writes the splitting as the rule $\Phi(A\otimes z)=(zA,\bar zA)$ on $4\times4$ matrices and computes every fixed set in coordinates. The statements are the same statements, and only the writing is new.
+**Why it is the same statement.** This is the in-depth matrix reading of [Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups](classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra.html). The source proves the direct-sum splitting and counts the structures abstractly; the display writes the splitting as the rule $\digamma_{\mathrm{map}}(A\otimes z)=(zA,\bar zA)$ on $4\times4$ matrices and computes every fixed set in coordinates. The statements are the same statements, and only the writing is new.
 
 **What the article proves.** In this order. The first complexification is the direct sum $M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, with an isomorphism that is real and not complex. The two central idempotents give a trivial Peirce cut, in contrast with the non-central cut of a rank-one projection, whose blocks have dimensions $1,3,3,9$. The sum has five real structures and four real algebras: the two unmixed sums, the mixed sum and the slanted realification. The second complexification $M_8(\mathbb{C})$ is simple and has two real forms. The diagonal correspondence is two into four. The associative layer is Goursat's theorem, the Lie layer carries the Killing inertias $(18,12)$, $(10,20)$, $(14,16)$, $(15,15)$, and the trace form does not separate the last two.
 
@@ -14,7 +14,7 @@
 
 **Boundaries.** The two-sided operators are [Operators Acting on Two Sides in $M_2(\mathbb{C})$](operators-acting-on-two-sides-in-m2c.html). The elements of the display and the four sectors are [Introduction to the Operators on the Four Sectors in $M_2(\mathbb{C})$](introduction-to-the-operators-on-the-four-sectors-in-m2c.html). The spin groups are [From the Spin Group to the Spin of a Single Rotor in $M_2(\mathbb{C})$](from-the-spin-group-to-the-spin-of-a-single-rotor-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
-**Letters.** $\Phi$ is the splitting isomorphism; $E_1,E_2$ the two central idempotents; $\iota_{\mathrm{sc}}$ and $\iota_{\mathrm{d}}$ the scalar and diagonal embeddings; $A_0$ a real form of $\mathcal{E}_{\mathbb{C}}$; $K$ the Killing form.
+**Letters.** $\digamma_{\mathrm{map}}$ is the splitting isomorphism; $E_1,E_2$ the two central idempotents; $\iota_{\mathrm{sc}}$ and $\iota_{\mathrm{d}}$ the scalar and diagonal embeddings; $A_0$ a real form of $\mathcal{E}_{\mathbb{C}}$; $K$ the Killing form.
 
 ## The Two Complexifications
 
@@ -24,7 +24,7 @@
 
 **Proposition (the splitting).** The rule
 $$
-\Phi(A\otimes z)=(zA,\ \bar zA)
+\digamma_{\mathrm{map}}(A\otimes z)=(zA,\ \bar zA)
 $$
 is an isomorphism of real algebras $\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\to\mathcal{E}_{\mathbb{C}}\oplus\mathcal{E}_{\mathbb{C}}$, verified as multiplicative on random $A,B,z,w$ to $6\cdot10^{-15}$.
 
@@ -221,7 +221,7 @@ verified on random real pairs to $4\cdot10^{-15}$.
 
 ## Summary
 
-The two complexifications are $\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, of complex dimension thirty-two, and $\mathcal{E}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_8(\mathbb{C})$, of dimension sixty-four. The splitting is $\Phi(A\otimes z)=(zA,\bar zA)$, an isomorphism of real algebras, verified multiplicative to $6\cdot10^{-15}$, and not an isomorphism of complex algebras, because the second summand carries the conjugate structure.
+The two complexifications are $\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, of complex dimension thirty-two, and $\mathcal{E}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_8(\mathbb{C})$, of dimension sixty-four. The splitting is $\digamma_{\mathrm{map}}(A\otimes z)=(zA,\bar zA)$, an isomorphism of real algebras, verified multiplicative to $6\cdot10^{-15}$, and not an isomorphism of complex algebras, because the second summand carries the conjugate structure.
 
 The first complexification has the two central idempotents $E_1=(\mathrm I_4,0)$ and $E_2=(0,\mathrm I_4)$, a trivial Peirce cut, and five real structures: the four preserving ones and the exchanging one. The four real algebras are $M_4(\mathbb{R})^{\oplus2}$, $M_2(\mathbb{H})^{\oplus2}$, the mixed sum and the slanted realification, with trace inertias $(20,12)$, $(12,20)$, $(16,16)$, $(16,16)$. The second complexification is simple, with the two real forms $M_8(\mathbb{R})$ and $M_4(\mathbb{H})$.
 
@@ -231,7 +231,7 @@ The diagonal correspondence $A_0\mapsto A_0\oplus A_0$ is two into four: the mix
 
 | Symbol | Meaning |
 |---|---|
-| $\Phi$ | the splitting $(A\otimes z)\mapsto(zA,\bar zA)$ |
+| $\digamma_{\mathrm{map}}$ | the splitting $(A\otimes z)\mapsto(zA,\bar zA)$ |
 | $E_1,E_2$ | the central idempotents of the sum |
 | $\tau_{\mathbb{R}},\tau_{\mathbb{H}}$ | the two real structures of a factor |
 | $\iota_{\mathrm{sc}},\iota_{\mathrm{d}}$ | the slanted and the diagonal embeddings |

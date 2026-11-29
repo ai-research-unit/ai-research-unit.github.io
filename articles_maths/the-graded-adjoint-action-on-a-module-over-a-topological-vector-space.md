@@ -27,7 +27,7 @@ $$
 
 so the adjoint action is **unitary** for the trace form and the adjoint operation is compatible with the inversion of the parameter; equivalently, $\mathrm{Ad}_{a}$ is an isometry of the trace form.
 
-**Proof.** $\mathrm{Ad}_{a} = \mathrm{Sd}^{\alpha}_{a,a^{-1}}$ with $\alpha = \mathrm{id}$, and the unsigned two-sided operator has adjoint $\Phi_{a^{-1},a} = \mathrm{Ad}_{a^{-1}}$ by *The Adjoint of the Left Multiplication on a Topological Vector Space*; since $\mathrm{Ad}_{a^{-1}} = (\mathrm{Ad}_{a})^{-1}$ and $(\mathrm{Ad}_{a})^{\dagger}\mathrm{Ad}_{a} = \mathrm{id}$, the action is unitary. Alternatively, $\langle axa^{-1}, y\rangle = \tau(axa^{-1}y) = \tau(xa^{-1}ya) = \langle x, a^{-1}ya\rangle$.
+**Proof.** $\mathrm{Ad}_{a} = \mathrm{Sd}^{\alpha}_{a,a^{-1}}$ with $\alpha = \mathrm{id}$, and the unsigned two-sided operator has adjoint $\digamma_{\mathrm{tsd},a^{-1},a} = \mathrm{Ad}_{a^{-1}}$ by *The Adjoint of the Left Multiplication on a Topological Vector Space*; since $\mathrm{Ad}_{a^{-1}} = (\mathrm{Ad}_{a})^{-1}$ and $(\mathrm{Ad}_{a})^{\dagger}\mathrm{Ad}_{a} = \mathrm{id}$, the action is unitary. Alternatively, $\langle axa^{-1}, y\rangle = \tau(axa^{-1}y) = \tau(xa^{-1}ya) = \langle x, a^{-1}ya\rangle$.
 
 **Proposition (the adjoint action preserves self-adjointness and unitarity).** Conjugation by an invertible element sends the $\dagger$-self-adjoint operators to $\dagger$-self-adjoint operators and the unitary operators to unitary operators of the trace form; for the adjoint action of $a$ the image of the involution is $S \mapsto aSa^{-1}$, and $(aSa^{-1})^{\dagger} = aS^{\dagger}a^{-1}$.
 

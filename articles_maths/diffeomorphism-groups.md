@@ -32,10 +32,10 @@ The boundary with the Parts is the one fixed for this block. There is **no measu
 **Definition.** The **Lie algebra of the vector fields** $\mathrm{X}(M) = \Gamma(TM)$ is the space of the smooth sections of the tangent bundle with the bracket $[X,Y] = X\circ Y - Y\circ X$ acting on $C^\infty(M)$: the vector fields are the derivations of the algebra of the smooth functions, and the bracket is their commutator. The **exponential map** of the diffeomorphism group is
 
 $$
-\exp : \mathrm{X}(M)\longrightarrow \mathrm{Diff}_0(M),\qquad \exp(X) = \Phi_X^1 ,
+\exp : \mathrm{X}(M)\longrightarrow \mathrm{Diff}_0(M),\qquad \exp(X) = \digamma_{\mathrm{opg},X}^1 ,
 $$
 
-the **time-one map** of the flow $\Phi_X^t$ of the vector field $X$; for $M$ compact every vector field is complete, so the flow is defined for all times, and $\exp$ is smooth with $d\exp_0 = \mathrm{id}$.
+the **time-one map** of the flow $\digamma_{\mathrm{opg},X}^t$ of the vector field $X$; for $M$ compact every vector field is complete, so the flow is defined for all times, and $\exp$ is smooth with $d\exp_0 = \mathrm{id}$.
 
 **Theorem (the failure of the Lie correspondence).** For a compact manifold $M$ the map $\exp$ is smooth with derivative the identity at $0$, and its image generates $\mathrm{Diff}_0(M)$ as a group, but $\exp$ is **not locally surjective** in general: there are diffeomorphisms isotopic to the identity and arbitrarily close to it in the $C^\infty$-topology which are not the time-one map of any vector field. Consequently the Lie functor $\mathrm{Diff}\mapsto\mathrm{X}$ is not an equivalence of categories in the smooth case, and the diffeomorphism groups are the classical counterexamples to the naive infinite-dimensional Lie theory; the discussion of the failure of the correspondence in infinite dimensions is that of *Hilbert's Fifth Problem and Infinite-Dimensional Lie Theory*.
 
@@ -182,7 +182,7 @@ The subgroups defined by structure are the orientation-preserving, the volume-pr
 | $\mathrm{Diff}^+(M)$ | Orientation-preserving diffeomorphisms |
 | $\mathrm{X}(M)$, $\mathrm{X}^k(M)$ | Smooth, resp. $C^k$, vector fields; Lie algebra |
 | $[X,Y] = XY-YX$ | Lie bracket of vector fields |
-| $\Phi_X^t$, $\exp$ | Flow of $X$; time-one map $X\mapsto\Phi_X^1$ |
+| $\digamma_{\mathrm{opg},X}^t$, $\exp$ | Flow of $X$; time-one map $X\mapsto\digamma_{\mathrm{opg},X}^1$ |
 | $\mathrm{Diff}(M,\Omega)$ | Volume-preserving group ($\Omega$ a volume form) |
 | $\operatorname{div}_\Omega$ | Divergence defined by $\mathcal{L}_X\Omega = (\operatorname{div}_\Omega X)\Omega$ |
 | $\mathrm{Symp}(M,\omega)$ | Symplectomorphism group |

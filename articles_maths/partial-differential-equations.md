@@ -95,19 +95,19 @@ where $\omega_{n-1}$ is the area of the unit sphere in $\mathbb{R}^n$. Conversel
 
 ### The Fundamental Solution and Green's Function
 
-**Definition.** A **fundamental solution** of the Laplacian on $\mathbb{R}^n$ is a function $\Phi$ with $\Delta\Phi = \delta_0$ in the distributional sense; for $n \ge 3$, and for $n=2$ with a logarithm,
+**Definition.** A **fundamental solution** of the Laplacian on $\mathbb{R}^n$ is a function $\digamma_{\mathrm{grn}}$ with $\Delta\digamma_{\mathrm{grn}} = \delta_0$ in the distributional sense; for $n \ge 3$, and for $n=2$ with a logarithm,
 
 $$
-\Phi(x) = \frac{1}{n(n-2)\omega_{n-1}}\frac{1}{|x|^{n-2}} \quad (n \ge 3), \qquad \Phi(x) = \frac{1}{2\pi}\log|x| \quad (n=2).
+\digamma_{\mathrm{grn}}(x) = \frac{1}{n(n-2)\omega_{n-1}}\frac{1}{|x|^{n-2}} \quad (n \ge 3), \qquad \digamma_{\mathrm{grn}}(x) = \frac{1}{2\pi}\log|x| \quad (n=2).
 $$
 
 **Theorem (Green's representation formula).** For $w \in C^2(\overline\Omega)$ and for each $x \in \Omega$, the second Green identity in the form
 
 $$
-w(x) = \int_{\partial\Omega}\Bigl(w(y)\,\frac{\partial\Phi}{\partial\nu}(x-y) - \Phi(x-y)\,\frac{\partial w}{\partial\nu}(y)\Bigr)dS(y) + \int_\Omega \Phi(x-y)\,\Delta w(y)\,dy
+w(x) = \int_{\partial\Omega}\Bigl(w(y)\,\frac{\partial\digamma_{\mathrm{grn}}}{\partial\nu}(x-y) - \digamma_{\mathrm{grn}}(x-y)\,\frac{\partial w}{\partial\nu}(y)\Bigr)dS(y) + \int_\Omega \digamma_{\mathrm{grn}}(x-y)\,\Delta w(y)\,dy
 $$
 
-expresses $w$ in terms of its boundary values, its normal derivative and its Laplacian. If $w$ is harmonic and $H(x,y)$ is the **harmonic corrector** solving the Dirichlet problem $\Delta_yH=0$ with $H(x,y) = \Phi(x-y)$ for $y \in \partial\Omega$, then with the **Green's function** $G(x,y) = \Phi(x-y) - H(x,y)$,
+expresses $w$ in terms of its boundary values, its normal derivative and its Laplacian. If $w$ is harmonic and $H(x,y)$ is the **harmonic corrector** solving the Dirichlet problem $\Delta_yH=0$ with $H(x,y) = \digamma_{\mathrm{grn}}(x-y)$ for $y \in \partial\Omega$, then with the **Green's function** $G(x,y) = \digamma_{\mathrm{grn}}(x-y) - H(x,y)$,
 
 $$
 w(x) = -\int_{\partial\Omega}w(y)\,\frac{\partial G}{\partial\nu}(x,y)\,dS(y),
@@ -115,7 +115,7 @@ $$
 
 so a harmonic function is determined by its boundary values alone.
 
-*Proof.* The second Green identity applied to $w$ and $\Phi(x-\cdot)$ on $\Omega \setminus B(x,\varepsilon)$, together with the behaviour of $\Phi$ at $x$ as $\varepsilon\to0$, gives the representation formula; the corrector has the same boundary values as $\Phi(x-\cdot)$ and is harmonic, so subtracting it removes the normal-derivative term and gives the Green formula.
+*Proof.* The second Green identity applied to $w$ and $\digamma_{\mathrm{grn}}(x-\cdot)$ on $\Omega \setminus B(x,\varepsilon)$, together with the behaviour of $\digamma_{\mathrm{grn}}$ at $x$ as $\varepsilon\to0$, gives the representation formula; the corrector has the same boundary values as $\digamma_{\mathrm{grn}}(x-\cdot)$ and is harmonic, so subtracting it removes the normal-derivative term and gives the Green formula.
 
 **Theorem (Poisson kernel for the ball).** For the ball $B(0,R)$ in $\mathbb{R}^n$,
 
@@ -251,7 +251,7 @@ with $d_k$ the coefficients of $g$, and $\partial/\partial t w$ obtained by term
 
 A second-order linear partial differential equation is classified at each point by its principal symbol $\sigma(x,\zeta) = \sum a_{ij}\zeta_i\zeta_j$ as elliptic, parabolic or hyperbolic according to the definiteness, degeneracy or hyperbolicity of that quadratic form, and in two variables by the sign of the discriminant $a_{12}^2-a_{11}a_{22}$. A quasilinear first-order equation is solved by the method of characteristics, its solution being constant along the characteristic curves; the characteristics may cross, and the classical solution then ceases to exist.
 
-The Laplace equation is the model elliptic equation. Its solutions are characterised by the mean value property, they obey the maximum principle, so the Dirichlet problem has at most one solution and depends uniformly on its data, and they are represented by the fundamental solution $\Phi$ and the Green function $G$; on a ball the representation is the Poisson kernel. The heat equation is the model parabolic equation: its Cauchy problem is solved by convolution with the heat kernel, its solutions are $C^\infty$ for positive time whatever the regularity of the data, the maximum principle gives uniqueness in a cylinder, and the backward problem is ill posed because the inverse multiplier $\exp(|\zeta|^2|t|)$ amplifies high frequencies without bound. The wave equation is the model hyperbolic equation: its one-dimensional solution is d'Alembert's formula, its energy is conserved and confined to the cone of influence, so information travels at speed $c$, and in three dimensions the Kirchhoff formula is supported on the sphere, which is Huygens' principle.
+The Laplace equation is the model elliptic equation. Its solutions are characterised by the mean value property, they obey the maximum principle, so the Dirichlet problem has at most one solution and depends uniformly on its data, and they are represented by the fundamental solution $\digamma_{\mathrm{grn}}$ and the Green function $G$; on a ball the representation is the Poisson kernel. The heat equation is the model parabolic equation: its Cauchy problem is solved by convolution with the heat kernel, its solutions are $C^\infty$ for positive time whatever the regularity of the data, the maximum principle gives uniqueness in a cylinder, and the backward problem is ill posed because the inverse multiplier $\exp(|\zeta|^2|t|)$ amplifies high frequencies without bound. The wave equation is the model hyperbolic equation: its one-dimensional solution is d'Alembert's formula, its energy is conserved and confined to the cone of influence, so information travels at speed $c$, and in three dimensions the Kirchhoff formula is supported on the sphere, which is Huygens' principle.
 
 Hadamard's notion of a well-posed problem — existence, uniqueness and continuous dependence — separates the types: the Dirichlet problem is well posed for the elliptic equation, the Cauchy problem forward in time for the parabolic equation, and the Cauchy problem for all time for the hyperbolic equation, whereas the Cauchy problem for an elliptic equation is ill posed, as Hadamard's example shows. Separation of variables reduces a boundary-value problem on a product domain to the Sturm–Liouville eigenfunction expansion of the transversal operator, and the resulting series solves the heat and wave equations mode by mode. The three model equations are unified by their fundamental solutions, which are the kernels of the inverse operators, and by the Green functions that incorporate the boundary conditions; the distributional treatment of the fundamental solutions, and the existence theory for data of low regularity, belong to the companion articles *Distributions and Fundamental Solutions* .
 
@@ -264,7 +264,7 @@ Hadamard's notion of a well-posed problem — existence, uniqueness and continuo
 | $\sigma(x,\zeta)$ | Principal symbol of a second-order operator |
 | $\Delta = a_{12}^2-a_{11}a_{22}$ | Discriminant classifying a planar equation |
 | elliptic, parabolic, hyperbolic | Types of the principal symbol |
-| $\Phi$ | Fundamental solution of the Laplacian |
+| $\digamma_{\mathrm{grn}}$ | Fundamental solution of the Laplacian |
 | $G(x,y)$, $H(x,y)$ | Green function and harmonic corrector |
 | $P(x,y)$ | Poisson kernel of a ball |
 | $K_t(x)$ | Heat kernel, $(4\pi t)^{-n/2}\exp(-|x|^2/4t)$ |

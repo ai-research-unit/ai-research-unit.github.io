@@ -44,7 +44,7 @@ the infimum over all metric spaces $Z$ in which both $X$ and $Y$ embed isometric
 **Theorem (the Kuratowski embedding).** Every separable metric space $(X, d)$ embeds isometrically into $\ell^\infty(X)$, the Banach space of bounded real functions on $X$ with the supremum norm, by the map
 
 $$
-\boxed{\;\Phi : X \to \ell^\infty(X), \qquad \Phi(x) = d(x, \cdot) - d(x_0, \cdot)\;}
+\boxed{\;\digamma_{\mathrm{emb}} : X \to \ell^\infty(X), \qquad \digamma_{\mathrm{emb}}(x) = d(x, \cdot) - d(x_0, \cdot)\;}
 $$
 
 for a fixed base point $x_0$. Consequently the Gromov–Hausdorff distance of two compact spaces may be computed by embedding both into a single Banach space, and
@@ -55,7 +55,7 @@ $$
 
 over the isometric embeddings into $\ell^\infty$.
 
-**Proof sketch.** The isometry of $\Phi$ is the triangle inequality in both directions: $|\Phi(x)(z) - \Phi(y)(z)| = |d(x,z) - d(y,z)| \leq d(x,y)$ with equality at $z = x$; the surjectivity of the infimum onto a single ambient space is a standard gluing argument, adjoining the two images along their common structure and then embedding the result.
+**Proof sketch.** The isometry of $\digamma_{\mathrm{emb}}$ is the triangle inequality in both directions: $|\digamma_{\mathrm{emb}}(x)(z) - \digamma_{\mathrm{emb}}(y)(z)| = |d(x,z) - d(y,z)| \leq d(x,y)$ with equality at $z = x$; the surjectivity of the infimum onto a single ambient space is a standard gluing argument, adjoining the two images along their common structure and then embedding the result.
 
 **Theorem.** On the class of compact metric spaces, $d_{GH}$ is a pseudometric: it is symmetric, vanishes on isometric spaces and satisfies the triangle inequality; it is a metric on the set of isometry classes of compact metric spaces, and the resulting metric space is complete. Moreover $d_{GH}(X, Y) = 0$ implies that $X$ and $Y$ are isometric.
 
@@ -148,7 +148,7 @@ The Gromov–Hausdorff distance is weaker than the Lipschitz distance and than a
 | $d_H^Z(A,B)$ | Hausdorff distance; least $\epsilon$ with each set in the other's $\epsilon$-neighbourhood |
 | $\mathcal{K}(Z)$ | Hyperspace of nonempty compact subsets with the Hausdorff metric |
 | $d_{GH}(X,Y)$ | Gromov–Hausdorff distance; infimum over common ambient spaces |
-| $\Phi(x) = d(x,\cdot) - d(x_0,\cdot)$ | Kuratowski embedding into $\ell^\infty$ |
+| $\digamma_{\mathrm{emb}}(x) = d(x,\cdot) - d(x_0,\cdot)$ | Kuratowski embedding into $\ell^\infty$ |
 | $\epsilon$-isometry, $\epsilon$-net | Approximate isometry; $\epsilon$-dense finite set |
 | $N(X,\epsilon)$ | Covering number; number of sets of diameter $\epsilon$ needed |
 | Uniformly totally bounded | Bounded diameters and uniform bound on the $\epsilon$-covering numbers |

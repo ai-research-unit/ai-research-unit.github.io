@@ -33,7 +33,7 @@ $$
 
 for all $x,y\in\mathrm{G}$, and $\iota$ is $R$-linear.
 
-**Theorem (the universal property).** Let $A$ be an associative $R$-algebra with identity and let $\digamma_{\mathrm{map}}:\mathrm{G}\to A$ be an $R$-linear map satisfying $\digamma_{\mathrm{map}}([x,y]) = \digamma_{\mathrm{map}}(x)\digamma_{\mathrm{map}}(y)-\digamma_{\mathrm{map}}(y)\digamma_{\mathrm{map}}(x)$. Then there is a unique $R$-algebra homomorphism $\Phi:\mathrm{U}(\mathrm{G})\to A$ with $\Phi\circ\iota = \digamma_{\mathrm{map}}$. Consequently the correspondence $\digamma_{\mathrm{map}}\mapsto\Phi$ is a natural bijection
+**Theorem (the universal property).** Let $A$ be an associative $R$-algebra with identity and let $\digamma_{\mathrm{map}}:\mathrm{G}\to A$ be an $R$-linear map satisfying $\digamma_{\mathrm{map}}([x,y]) = \digamma_{\mathrm{map}}(x)\digamma_{\mathrm{map}}(y)-\digamma_{\mathrm{map}}(y)\digamma_{\mathrm{map}}(x)$. Then there is a unique $R$-algebra homomorphism $\digamma_{\mathrm{rep}}:\mathrm{U}(\mathrm{G})\to A$ with $\digamma_{\mathrm{rep}}\circ\iota = \digamma_{\mathrm{map}}$. Consequently the correspondence $\digamma_{\mathrm{map}}\mapsto\digamma_{\mathrm{rep}}$ is a natural bijection
 
 $$
 \boxed{\;\operatorname{Hom}_{\mathsf{Lie}_R}(\mathrm{G},A_{\mathrm{Lie}}) \;\cong\; \operatorname{Hom}_{\mathsf{Alg}_R}\bigl(\mathrm{U}(\mathrm{G}),A\bigr)\;},
@@ -113,7 +113,7 @@ $$
 \boxed{\;\mathsf{Rep}_R(\mathrm{G}) \;\simeq\; \mathsf{Mod}_{\mathrm{U}(\mathrm{G})}\;},
 $$
 
-between the representations of the Lie algebra and the left modules over its enveloping algebra; the equivalence is the identity on the underlying $R$-modules and sends a representation $\rho$ to the module structure $u\cdot m = \Phi_\rho(u)m$ obtained from the universal property.
+between the representations of the Lie algebra and the left modules over its enveloping algebra; the equivalence is the identity on the underlying $R$-modules and sends a representation $\rho$ to the module structure $u\cdot m = \digamma_{\mathrm{rep},\rho}(u)m$ obtained from the universal property.
 
 *Proof.* Given a representation, the universal property applied to $\rho:\mathrm{G}\to\operatorname{End}_R(M)$ gives an algebra homomorphism $\mathrm{U}(\mathrm{G})\to\operatorname{End}_R(M)$, that is a module structure; conversely a module structure restricts to a representation, and the two constructions are mutually inverse because $\mathrm{G}$ generates $\mathrm{U}(\mathrm{G})$. Naturality is immediate.
 

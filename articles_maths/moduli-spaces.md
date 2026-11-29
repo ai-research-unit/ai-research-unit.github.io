@@ -53,19 +53,19 @@ is representable by the **Grassmannian** $\operatorname{Gr}_r(\mathcal{E})\to S$
 
 ## The Hilbert and Quot Schemes
 
-**Definition.** Let $S$ be a locally Noetherian scheme, $\mathcal{E}$ a coherent sheaf on $S$, and $\Phi$ a polynomial. The **Quot functor** is
+**Definition.** Let $S$ be a locally Noetherian scheme, $\mathcal{E}$ a coherent sheaf on $S$, and $\digamma_{\mathrm{pol}}$ a polynomial. The **Quot functor** is
 
 $$
-\mathcal{Q} uot_{\mathcal{E}/S}^{\Phi}(T) = \left\{\text{coherent quotients } \mathcal{E}_T\to\mathcal{F} \text{ flat over } T \text{ with Hilbert polynomial } \Phi\right\}\big/\cong,
+\mathcal{Q} uot_{\mathcal{E}/S}^{\digamma_{\mathrm{pol}}}(T) = \left\{\text{coherent quotients } \mathcal{E}_T\to\mathcal{F} \text{ flat over } T \text{ with Hilbert polynomial } \digamma_{\mathrm{pol}}\right\}\big/\cong,
 $$
 
-where the Hilbert polynomial is taken along the fibres. When $\mathcal{E} = \mathcal{O}_S$ and the quotient is required to be the structure sheaf of a closed subscheme, the functor is the **Hilbert functor** $\mathcal{H}ilb_S^\Phi$, whose values are the closed subschemes of $S\times T$ that are flat over $T$ with Hilbert polynomial $\Phi$.
+where the Hilbert polynomial is taken along the fibres. When $\mathcal{E} = \mathcal{O}_S$ and the quotient is required to be the structure sheaf of a closed subscheme, the functor is the **Hilbert functor** $\mathcal{H}ilb_S^\digamma_{\mathrm{pol}}$, whose values are the closed subschemes of $S\times T$ that are flat over $T$ with Hilbert polynomial $\digamma_{\mathrm{pol}}$.
 
-**Theorem (Grothendieck's representability theorem).** Let $S$ be a Noetherian scheme, $\mathcal{E}$ a coherent sheaf on $S$ and $\Phi$ a polynomial. Then:
+**Theorem (Grothendieck's representability theorem).** Let $S$ be a Noetherian scheme, $\mathcal{E}$ a coherent sheaf on $S$ and $\digamma_{\mathrm{pol}}$ a polynomial. Then:
 
-1. the Quot functor $\mathcal{Q} uot_{\mathcal{E}/S}^{\Phi}$ is representable by a projective $S$-scheme $\operatorname{Quot}_{\mathcal{E}/S}^{\Phi}$, and the Hilbert functor $\mathcal{H}ilb_S^\Phi$ by a closed subscheme $\operatorname{Hilb}_S^\Phi\subseteq\operatorname{Quot}$;
+1. the Quot functor $\mathcal{Q} uot_{\mathcal{E}/S}^{\digamma_{\mathrm{pol}}}$ is representable by a projective $S$-scheme $\operatorname{Quot}_{\mathcal{E}/S}^{\digamma_{\mathrm{pol}}}$, and the Hilbert functor $\mathcal{H}ilb_S^\digamma_{\mathrm{pol}}$ by a closed subscheme $\operatorname{Hilb}_S^\digamma_{\mathrm{pol}}\subseteq\operatorname{Quot}$;
 2. the representing object is constructed as a closed subscheme of a Grassmannian of quotients of a fixed vector bundle, the integer $m$ being chosen so that the Hilbert polynomial determines the quotient for all twists by $\mathcal{O}(m)$;
-3. for a closed subscheme $Z\in\operatorname{Hilb}_S^\Phi$ over a point, the tangent space of the Hilbert scheme at $Z$ is $H^0(Z,\mathcal{N}_{Z/X})$ and the obstructions to deforming $Z$ lie in $H^1(Z,\mathcal{N}_{Z/X})$, with $\mathcal{N}_{Z/X}$ the normal sheaf, and the deformation functor is pro-representable when those groups are finite-dimensional.
+3. for a closed subscheme $Z\in\operatorname{Hilb}_S^\digamma_{\mathrm{pol}}$ over a point, the tangent space of the Hilbert scheme at $Z$ is $H^0(Z,\mathcal{N}_{Z/X})$ and the obstructions to deforming $Z$ lie in $H^1(Z,\mathcal{N}_{Z/X})$, with $\mathcal{N}_{Z/X}$ the normal sheaf, and the deformation functor is pro-representable when those groups are finite-dimensional.
 
 *Proof.* (1) and (2): for $m$ large the functor $\mathcal{F}\mapsto\mathcal{F}(m)$ is represented by a quotient of a fixed finite-dimensional vector space, the map to the Grassmannian is a closed immersion, and the resulting subscheme of the Grassmannian represents the functor; the argument is Grothendieck's, and the flatness over $T$ is what makes the construction work in families. (3) is the identification of the first-order deformations of a closed immersion with the sections of the normal sheaf, computed from the exact sequence $0\to\mathcal{I}/\mathcal{I}^2\to\Omega^1_{X/S}|_Z\to\Omega^1_{Z/S}\to0$ and the cohomology of *Coherent Sheaves*, with the obstruction class in $H^1$ obtained from the same sequence; the relation to the deformation functors of Part I's *Deformation Theory* is that the functor is the one whose tangent space and obstruction space are these groups.
 
@@ -148,7 +148,7 @@ Applying the machinery, the moduli of curves of genus $g\geq2$ has a coarse modu
 | coarse moduli space | $M$ with $\mathcal{M}\to h_M$ initial and bijective on geometric points |
 | $h_M = \operatorname{Hom}_S(-,M)$ | functor of points of $M$ |
 | $X^{ss}$, $X^{s}$, $X/\!/G$ | semistable and stable loci; GIT quotient |
-| $\mathcal{H}ilb_S^\Phi$, $\operatorname{Quot}_{\mathcal{E}/S}^\Phi$ | Hilbert and Quot functors and their representing schemes |
+| $\mathcal{H}ilb_S^\digamma_{\mathrm{pol}}$, $\operatorname{Quot}_{\mathcal{E}/S}^\digamma_{\mathrm{pol}}$ | Hilbert and Quot functors and their representing schemes |
 | $\mathcal{N}_{Z/X}$, $\mathcal{I}/\mathcal{I}^2$ | normal sheaf and conormal sheaf; $T_Z\operatorname{Hilb} = H^0(Z,\mathcal{N}_{Z/X})$ |
 | $M_g$, $\overline M_g$ | coarse moduli of curves of genus $g$; stable-curve compactification; $\dim = 3g-3$ |
 | $M(r,d)$, $M^s(r,d)$ | coarse moduli of semistable and of stable bundles; $\dim = r^2(g-1)+1$ |

@@ -30,7 +30,7 @@
 
 ## The Action
 
-**Proposition.** The action $\Phi_q(X)=\rho(q)X\rho(q)^{-1}$ is a real-linear action of $SU(2)$ by complex-linear maps, and its kernel is $\{\pm\mathrm I\}$.
+**Proposition.** The action $\digamma_{\mathrm{cnj},q}(X)=\rho(q)X\rho(q)^{-1}$ is a real-linear action of $SU(2)$ by complex-linear maps, and its kernel is $\{\pm\mathrm I\}$.
 
 *Proof.* Conjugation by a matrix is complex-linear and invertible; it preserves the product, so it is an algebra automorphism; the kernel is computed as in *The Conjugation Labels Are Integer*.
 
@@ -118,7 +118,7 @@ The biquaternion algebra is four-real-dimensional, and its conjugation action gi
 |---|---|
 | $16$, $32$ | the complex and real dimensions of $M_4(\mathbb{C})$ |
 | $14,10,6,2$ | the real dimensions of the carriers |
-| $\Phi_q$ | the conjugation action |
+| $\digamma_{\mathrm{cnj},q}$ | the conjugation action |
 | $T_{A,B}$ | the two-sided operator $X\mapsto AXB$ |
 
 ## Further Reading

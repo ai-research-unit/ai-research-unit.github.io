@@ -111,10 +111,10 @@ so $\zeta(t)=1/(1-t-t^2)$, the fixed points of $\sigma^n$ number $\operatorname{
 
 ### Sliding Block Codes
 
-**Definition.** Let $X \subseteq\Sigma_{\mathcal A}$ and $Y \subseteq\Sigma_{\mathcal B}$ be subshifts. A **sliding block code** with memory $m$ and anticipation $a$ is a map $\digamma_{\mathrm{map}}:X\to Y$ given by a function $\Phi:\mathcal A^{m+a+1}\to\mathcal B$ such that
+**Definition.** Let $X \subseteq\Sigma_{\mathcal A}$ and $Y \subseteq\Sigma_{\mathcal B}$ be subshifts. A **sliding block code** with memory $m$ and anticipation $a$ is a map $\digamma_{\mathrm{map}}:X\to Y$ given by a function $\digamma_{\mathrm{map}}:\mathcal A^{m+a+1}\to\mathcal B$ such that
 
 $$
-\digamma_{\mathrm{map}}(x)_n=\Phi(x_{n-m}\cdots x_{n+a}) \qquad \text{for all } n ,
+\digamma_{\mathrm{map}}(x)_n=\digamma_{\mathrm{map}}(x_{n-m}\cdots x_{n+a}) \qquad \text{for all } n ,
 $$
 
 and a **block code** is the one-sided analogue. A **conjugacy** is a bijective sliding block code whose inverse is again a sliding block code, and a **factor map** is a surjective one.

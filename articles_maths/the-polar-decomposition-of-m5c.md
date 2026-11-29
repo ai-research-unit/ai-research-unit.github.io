@@ -146,7 +146,7 @@ $$
 **Theorem.** The polar map
 
 $$
-\Phi:U(5)\times\mathcal{P}\longrightarrow GL_5,\qquad (U,P)\longmapsto UP,
+\digamma_{\mathrm{plr}}:U(5)\times\mathcal{P}\longrightarrow GL_5,\qquad (U,P)\longmapsto UP,
 $$
 
 is a diffeomorphism, where $\mathcal{P}=\{P:P^*=P,\ P>0\}$ is the open cone of positive definite Hermitian matrices.

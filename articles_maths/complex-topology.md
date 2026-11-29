@@ -112,10 +112,10 @@ is a homeomorphism onto $\mathbb{C}^\times$ after the identification $(\theta + 
 The polar parametrisation of the group of invertibles,
 
 $$
-\Phi : \mathbb{R}_{>0} \times \mathbb{R} \longrightarrow \mathbb{C}^\times, \qquad \Phi(\varrho, \theta) = \varrho \exp(i\theta),
+\digamma_{\mathrm{plr}} : \mathbb{R}_{>0} \times \mathbb{R} \longrightarrow \mathbb{C}^\times, \qquad \digamma_{\mathrm{plr}}(\varrho, \theta) = \varrho \exp(i\theta),
 $$
 
-is a surjective local homeomorphism that is not injective: $\Phi(r, \theta) = \Phi(r, \theta + 2\pi k)$ and only these identifications occur. After the quotient by $2\pi\mathbb{Z}$ in the angular variable it descends to a homeomorphism $\mathbb{R}_{>0} \times (\mathbb{R}/2\pi\mathbb{Z}) \to \mathbb{C}^\times$, and its image is all of $\mathbb{C}^\times$.
+is a surjective local homeomorphism that is not injective: $\digamma_{\mathrm{plr}}(r, \theta) = \digamma_{\mathrm{plr}}(r, \theta + 2\pi k)$ and only these identifications occur. After the quotient by $2\pi\mathbb{Z}$ in the angular variable it descends to a homeomorphism $\mathbb{R}_{>0} \times (\mathbb{R}/2\pi\mathbb{Z}) \to \mathbb{C}^\times$, and its image is all of $\mathbb{C}^\times$.
 
 **There is no boundary of the polar decomposition in the complex case.** The parametrisation fails to cover exactly the complement $\mathbb{C} \setminus \mathbb{C}^\times = \{0\}$, which is a single point, not a hypersurface, and the circle $S^1$ is compact so the angular variable has no boundary either. The complex case has no boundary set, because the norm is definite and the zero-divisor class is empty; that absence is the mathematical content of the definiteness of $\mathbb{C}$.
 
@@ -144,7 +144,7 @@ The group of invertibles is the punctured plane $\mathbb{C}^\times = \mathbb{C}\
 | $\mathbb{C}^\times = \mathbb{C}\setminus\{0\}$ | the group of invertibles, the punctured plane; $\simeq S^1$ |
 | $\pi(Q) = Q/\sqrt{\langle Q\rangle_{*}}$ | the retraction; $H(t,Q) = Q/\bigl(\sqrt{\langle Q\rangle_{*}}\bigr)^{\,t}$ the deformation retraction |
 | $\pi_1(\mathbb{C}^\times) \cong \mathbb{Z}$ | the fundamental group, the winding number |
-| $\Phi(\varrho,\theta) = \varrho\exp(i\theta)$ | the polar parametrisation, covering $\mathbb{C}^\times$ |
+| $\digamma_{\mathrm{plr}}(\varrho,\theta) = \varrho\exp(i\theta)$ | the polar parametrisation, covering $\mathbb{C}^\times$ |
 | $\mathbb{C} \cup \{\infty\} \cong S^2$ | the one-point compactification, the Riemann sphere |
 | $\mathbb{R}_{\mathbb{C}}, i\mathbb{R}_{\mathbb{C}}$ | real and imaginary subspaces, contractible lines |
 

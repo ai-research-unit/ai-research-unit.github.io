@@ -46,7 +46,7 @@ Equivalently, with the two signs, $\tilde q=\lambda(e_t\pm\vec n)$ for $\lambda>
 
 **Theorem (the parametrisation).** The map
 $$
-\Phi\colon\mathbb{R}^{\times}\times S^2\longrightarrow\mathcal N\setminus\{0\},\qquad (\lambda,\vec n)\longmapsto\lambda\bigl(e_t+\vec n\bigr)
+\digamma_{\mathrm{map}}\colon\mathbb{R}^{\times}\times S^2\longrightarrow\mathcal N\setminus\{0\},\qquad (\lambda,\vec n)\longmapsto\lambda\bigl(e_t+\vec n\bigr)
 $$
 is a homeomorphism; equivalently $\mathcal N\setminus\{0\}\cong S^2\times\mathbb{R}_{>0}\times\{\pm1\}$.
 
@@ -145,7 +145,7 @@ As a level set the cone carries an induced form of rank two with radical the rul
 | $\vec n$ | a unit vector, the direction of a ruling |
 | $\lambda$ | the real scale of a ruling, the scalar part |
 | $\Pi_{\vec n}$ | the plane $\mathbb{R}e_t\oplus\mathbb{R}\vec n$ |
-| $\Phi$ | the parametrisation $\mathbb{R}^{\times}\times S^2\to\mathcal N\setminus\{0\}$ |
+| $\digamma_{\mathrm{map}}$ | the parametrisation $\mathbb{R}^{\times}\times S^2\to\mathcal N\setminus\{0\}$ |
 
 ## Further Reading
 

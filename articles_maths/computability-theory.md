@@ -68,7 +68,7 @@ the least $n$ with $g(\bar n, n) = 0$, is partial recursive; the search diverges
 $$ \boxed{\;\digamma_{\mathrm{fml},e}(n) \simeq U(\mu s\, T(e, n, s))\;},
 $$
 
-where $\simeq$ means equality of partial functions and the search diverges exactly when $\digamma_{\mathrm{fml},e}(n)$ diverges. In particular the enumeration $\digamma_{\mathrm{fml},e}$ is itself partial recursive, the universal function $\Phi(e,n) = \digamma_{\mathrm{fml},e}(n)$ being partial recursive and not total.
+where $\simeq$ means equality of partial functions and the search diverges exactly when $\digamma_{\mathrm{fml},e}(n)$ diverges. In particular the enumeration $\digamma_{\mathrm{fml},e}$ is itself partial recursive, the universal function $\digamma_{\mathrm{unv}}(e,n) = \digamma_{\mathrm{fml},e}(n)$ being partial recursive and not total.
 
 **Proof.** $T(e,n,s)$ asserts that $s$ codes a halting computation of the $e$-th machine on input $n$, and $U$ extracts the output; both are primitive recursive by the arithmetisation of *Formal Logic and Computability*, and the definition of $\digamma_{\mathrm{fml},e}$ is the displayed search. The universal function is partial recursive because it is defined by this formula, and not total because of the existence of a halting problem.
 

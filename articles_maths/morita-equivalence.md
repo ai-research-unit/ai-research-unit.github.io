@@ -38,17 +38,17 @@ Let $A$ be a unital ring and let $P=A^n$ be the free left $A$-module of rank $n$
 **Theorem.** The functor
 
 $$
-\boxed{\;\Phi = P \otimes_A - : \operatorname{Mod}(A) \longrightarrow \operatorname{Mod}(M_n(A))\;},
+\boxed{\;\digamma_{\mathrm{fct}} = P \otimes_A - : \operatorname{Mod}(A) \longrightarrow \operatorname{Mod}(M_n(A))\;},
 $$
 
 given on objects by $M \mapsto P \otimes_A M = A^n \otimes_A M$, is an equivalence of categories.
 
-*Pro.* First, $A^n \otimes_A M \cong M^n$ naturally in $M$, by the isomorphism $(a_1,\dots,a_n)\otimes m \mapsto (a_1 m,\dots,a_n m)$; so on objects $\Phi(M)=M^n$, the direct sum of $n$ copies of $M$. The $M_n(A)$-action is the evident one, matrices acting on the columns of $M^n$.
+*Pro.* First, $A^n \otimes_A M \cong M^n$ naturally in $M$, by the isomorphism $(a_1,\dots,a_n)\otimes m \mapsto (a_1 m,\dots,a_n m)$; so on objects $\digamma_{\mathrm{fct}}(M)=M^n$, the direct sum of $n$ copies of $M$. The $M_n(A)$-action is the evident one, matrices acting on the columns of $M^n$.
 
-The functor $\Phi$ has a right adjoint, namely
+The functor $\digamma_{\mathrm{fct}}$ has a right adjoint, namely
 
 $$
-\Psi = \operatorname{Hom}_{M_n(A)}(P,-) : \operatorname{Mod}(M_n(A)) \longrightarrow \operatorname{Mod}(A),
+\digamma_{\mathrm{fct}}' = \operatorname{Hom}_{M_n(A)}(P,-) : \operatorname{Mod}(M_n(A)) \longrightarrow \operatorname{Mod}(A),
 $$
 
 by the tensor–hom adjunction, applied to the bimodule ${}_{M_n(A)}P_A$. We show that the unit and counit of the adjunction are isomorphisms. For $M \in \operatorname{Mod}(A)$ the unit is the natural map
@@ -63,9 +63,9 @@ $$
 A^n \otimes_A \operatorname{Hom}_{M_n(A)}(A^n, N) \longrightarrow N,
 $$
 
-sending $(u,f)$ to $f(u)$; it is surjective because $A^n$ generates $\operatorname{Mod}(M_n(A))$, every module being a quotient of a direct sum of copies of the regular module $M_n(A)=A^n\oplus\cdots$ and each summand being reachable from $A^n$, and it is injective by the same description of $\operatorname{Hom}_{M_n(A)}(A^n,N)$. Hence $\Phi$ is an equivalence, with quasi-inverse $\Psi$.
+sending $(u,f)$ to $f(u)$; it is surjective because $A^n$ generates $\operatorname{Mod}(M_n(A))$, every module being a quotient of a direct sum of copies of the regular module $M_n(A)=A^n\oplus\cdots$ and each summand being reachable from $A^n$, and it is injective by the same description of $\operatorname{Hom}_{M_n(A)}(A^n,N)$. Hence $\digamma_{\mathrm{fct}}$ is an equivalence, with quasi-inverse $\digamma_{\mathrm{fct}}'$.
 
-The heart of the theorem is that the free module $A^n$ carries two endomorphism rings: as a left $A$-module its endomorphism ring is $M_n(A_{\mathrm{opp}})$, and as a left $M_n(A)$-module its endomorphism ring is $A_{\mathrm{opp}}$, the Morita theorem reading these as $M_n(A)\cong\operatorname{End}_A(A^n)_{\mathrm{opp}}$ and $A\cong\operatorname{End}_{M_n(A)}(A^n)_{\mathrm{opp}}$. When $A$ is commutative the two opposite rings coincide with $M_n(A)$ and $A$. The equivalence exchanges the regular module of $A$ for the module $A^n$ over $M_n(A)$: under $\Phi$, ${}_A A$ corresponds to $A^n$ as a left $M_n(A)$-module, which is the direct sum of $n$ copies of the defining module of $M_n(A)$ when $A$ is a field. This is why the defining module of $M_n(F)$ inherits the role of the regular module of $F$.
+The heart of the theorem is that the free module $A^n$ carries two endomorphism rings: as a left $A$-module its endomorphism ring is $M_n(A_{\mathrm{opp}})$, and as a left $M_n(A)$-module its endomorphism ring is $A_{\mathrm{opp}}$, the Morita theorem reading these as $M_n(A)\cong\operatorname{End}_A(A^n)_{\mathrm{opp}}$ and $A\cong\operatorname{End}_{M_n(A)}(A^n)_{\mathrm{opp}}$. When $A$ is commutative the two opposite rings coincide with $M_n(A)$ and $A$. The equivalence exchanges the regular module of $A$ for the module $A^n$ over $M_n(A)$: under $\digamma_{\mathrm{fct}}$, ${}_A A$ corresponds to $A^n$ as a left $M_n(A)$-module, which is the direct sum of $n$ copies of the defining module of $M_n(A)$ when $A$ is a field. This is why the defining module of $M_n(F)$ inherits the role of the regular module of $F$.
 
 ## Progenerators and the Morita Theorems
 

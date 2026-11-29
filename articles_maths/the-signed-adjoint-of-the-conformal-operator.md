@@ -60,7 +60,7 @@ which **exchanges the two parameters and applies the grade involution to each**,
 **Theorem.** The signed adjoint of the signed two-sided operator is the signed two-sided operator of the adjoint parameters, and it is a **sign-reversing** adjoint: on the even part of the algebra it is the ordinary adjoint, and on the odd part it is the negative of the ordinary adjoint. The signed adjoint is conjugate-linear, additive and anti-multiplicative,
 
 $$
-\boxed{\;(\Theta\Psi)^{\ddagger} = \Psi^{\ddagger}\Theta^{\ddagger}, \qquad (T^{\ddagger})^{\ddagger} = T\;} ,
+\boxed{\;(\Theta\digamma_{\mathrm{opr}})^{\ddagger} = \digamma_{\mathrm{opr}}^{\ddagger}\Theta^{\ddagger}, \qquad (T^{\ddagger})^{\ddagger} = T\;} ,
 $$
 
 and it is an involution of the algebra of the operators whenever the grade involution and the adjoint commute up to the sign of the grade.

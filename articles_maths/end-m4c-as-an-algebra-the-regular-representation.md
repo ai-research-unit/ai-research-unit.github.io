@@ -75,7 +75,7 @@ $$
 
 **Theorem.** The map
 $$
-\Phi:M_4(\mathbb{C})\otimes_{\mathbb{C}}M_4(\mathbb{C})^{\mathrm{op}}\longrightarrow\operatorname{End}_{\mathbb{C}}(M_4(\mathbb{C})),\qquad A\otimes B^{\mathrm{op}}\longmapsto\bigl(X\mapsto AXB\bigr),
+\digamma_{\mathrm{map}}:M_4(\mathbb{C})\otimes_{\mathbb{C}}M_4(\mathbb{C})^{\mathrm{op}}\longrightarrow\operatorname{End}_{\mathbb{C}}(M_4(\mathbb{C})),\qquad A\otimes B^{\mathrm{op}}\longmapsto\bigl(X\mapsto AXB\bigr),
 $$
 is an isomorphism of algebras.
 

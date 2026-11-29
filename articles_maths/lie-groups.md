@@ -29,7 +29,7 @@ are smooth. Its **dimension** is the dimension of the underlying manifold; the i
 For each $g$, left and right translations $L_g(h) = gh$ and $R_g(h) = hg$ are diffeomorphisms, with inverses $L_{g^{-1}}$ and $R_{g^{-1}}$. Conjugation
 
 $$
-\Psi_g = L_g \circ R_{g^{-1}} : h \mapsto ghg^{-1}
+\digamma_{\mathrm{tsd},g} = L_g \circ R_{g^{-1}} : h \mapsto ghg^{-1}
 $$
 
 is an automorphism of $G$ and a diffeomorphism; since it fixes $e$, its derivative at $e$ is an invertible linear map of $T_eG$, the source of the adjoint representation (*The Adjoint Representation*).
@@ -287,10 +287,10 @@ A compact connected Lie group has finite fundamental group exactly when its univ
 
 ## The Adjoint Representation
 
-For $g \in G$, conjugation $\Psi_g(h) = ghg^{-1}$ fixes $e$, so its derivative at $e$ is an invertible linear map
+For $g \in G$, conjugation $\digamma_{\mathrm{tsd},g}(h) = ghg^{-1}$ fixes $e$, so its derivative at $e$ is an invertible linear map
 
 $$
-\operatorname{Ad}_g = d(\Psi_g)_e \in GL(\mathrm{G}).
+\operatorname{Ad}_g = d(\digamma_{\mathrm{tsd},g})_e \in GL(\mathrm{G}).
 $$
 
 The map $\operatorname{Ad} : G \to GL(\mathrm{G})$, $g \mapsto \operatorname{Ad}_g$, is a smooth Lie group homomorphism, the **adjoint representation** of $G$; each $\operatorname{Ad}_g$ preserves the bracket, $\operatorname{Ad}_g[X,Y] = [\operatorname{Ad}_gX, \operatorname{Ad}_gY]$, and for a matrix group $\operatorname{Ad}_gX = gXg^{-1}$. Its derivative at the identity is the **adjoint representation of the Lie algebra**

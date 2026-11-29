@@ -38,12 +38,12 @@ $$
 and the two-sided operator of *The Family of Two-Sided Operators on a Clifford Algebra* is their product,
 
 $$
-\Phi^{\mathrm{J},c}_x = \Lambda^{\mathrm{J}}_x\circ\mathrm P^{c}_x = L_{\mathrm{J}(x)}\,R_{c(x)} .
+\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x = \Lambda^{\mathrm{J}}_x\circ\mathrm P^{c}_x = L_{\mathrm{J}(x)}\,R_{c(x)} .
 $$
 
 **Proof.** $(\mathrm{J}(x)y)c(z) = \mathrm{J}(x)(yc(z))$ by associativity, and the two-sided operator is the product by its definition.
 
-**Corollary (composition of two-sided operators, again).** The composition law $\Phi^{\mathrm{J},c}_{xz} = \Phi^{\mathrm{J},c}_x\circ\Phi^{\mathrm{J},c}_z$ follows from the two composition laws above and the commutation: $\Phi_x\Phi_z = \Lambda^{\mathrm{J}}_x\mathrm P^{c}_x\Lambda^{\mathrm{J}}_z\mathrm P^{c}_z = \Lambda^{\mathrm{J}}_{xz}\mathrm P^{c}_{xz} = \Phi_{xz}$. So the multiplicativity of the two-sided family is a consequence of the multiplicativity of its two one-sided factors, and the order of the factors in the composite is immaterial.
+**Corollary (composition of two-sided operators, again).** The composition law $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_{xz} = \digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x\circ\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_z$ follows from the two composition laws above and the commutation: $\digamma_{\mathrm{tsd},x}\digamma_{\mathrm{tsd},z} = \Lambda^{\mathrm{J}}_x\mathrm P^{c}_x\Lambda^{\mathrm{J}}_z\mathrm P^{c}_z = \Lambda^{\mathrm{J}}_{xz}\mathrm P^{c}_{xz} = \digamma_{\mathrm{tsd},xz}$. So the multiplicativity of the two-sided family is a consequence of the multiplicativity of its two one-sided factors, and the order of the factors in the composite is immaterial.
 
 ## The Hermitian Adjoint of a One-Sided Operator
 
@@ -159,7 +159,7 @@ an anti-self-adjoint involution; it is not unitary, and its action on the form r
 
 ## Summary
 
-A **one-sided operator** on a Clifford algebra is a left multiplication $\Lambda^{\mathrm{J}}_x(y) = \mathrm{J}(x)y$ or a right multiplication $\mathrm P^{c}_x(y) = y\,c(x)$ attached to an automorphism $\mathrm{J}$ and an anti-automorphism $c$. Both families are **multiplicative with the same order**, $\Lambda^{\mathrm{J}}_{xz} = \Lambda^{\mathrm{J}}_x\Lambda^{\mathrm{J}}_z$ and $\mathrm P^{c}_{xz} = \mathrm P^{c}_x\mathrm P^{c}_z$, because the reversal inside $c$ is cancelled by the reversal of the order of composition; left and right operators commute, and the two-sided operator is their product, $\Phi^{\mathrm{J},c}_x = \Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$, so the multiplicativity of the two-sided family is inherited from its factors.
+A **one-sided operator** on a Clifford algebra is a left multiplication $\Lambda^{\mathrm{J}}_x(y) = \mathrm{J}(x)y$ or a right multiplication $\mathrm P^{c}_x(y) = y\,c(x)$ attached to an automorphism $\mathrm{J}$ and an anti-automorphism $c$. Both families are **multiplicative with the same order**, $\Lambda^{\mathrm{J}}_{xz} = \Lambda^{\mathrm{J}}_x\Lambda^{\mathrm{J}}_z$ and $\mathrm P^{c}_{xz} = \mathrm P^{c}_x\mathrm P^{c}_z$, because the reversal inside $c$ is cancelled by the reversal of the order of composition; left and right operators commute, and the two-sided operator is their product, $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x = \Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$, so the multiplicativity of the two-sided family is inherited from its factors.
 
 With respect to the form $(x,y) = \mathrm{Sc}(x^{\dagger}y)$ the **adjoint of a one-sided operator is the one-sided operator of the dagger**, $L_a^{*} = L_{a^{\dagger}}$ and $R_b^{*} = R_{b^{\dagger}}$, whence a one-sided operator is self-adjoint, anti-self-adjoint or unitary exactly when its element is self-adjoint, anti-self-adjoint or in the unitary slice; every vector acts by an anti-self-adjoint operator, and in the positive case by an anti-self-adjoint unitary complex structure. The left multiplications give the **regular $*$-representation**, the right multiplications its commutant, and the two together generate the image of the enveloping algebra $\mathrm{Cl}\otimes_F\mathrm{Cl}_{\mathrm{opp}}$, which is all of $\mathrm{End}_F(\mathrm{Cl}(V,\mathfrak{Q}))$ exactly when the Clifford algebra is central simple and a proper subalgebra otherwise. Finally $L_a(1) = R_a(1) = a$, so both maps are injective; the kernel of a one-sided operator is an annihilator and its image an ideal, and the spinor module is the image of $R_\pi$ for a primitive idempotent $\pi$.
 
@@ -171,7 +171,7 @@ With respect to the form $(x,y) = \mathrm{Sc}(x^{\dagger}y)$ the **adjoint of a 
 | $\mathrm P^{c}_x(y) = y\,c(x)$ | Right one-sided operator |
 | $L_a$, $R_b$ | Ordinary left and right multiplication |
 | $\Lambda^{\mathrm{J}}_{xz} = \Lambda^{\mathrm{J}}_x\Lambda^{\mathrm{J}}_z$, $\mathrm P^{c}_{xz} = \mathrm P^{c}_x\mathrm P^{c}_z$ | Composition laws |
-| $\Phi^{\mathrm{J},c}_x = \Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$ | Two-sided operator as a product of one-sided ones |
+| $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x = \Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$ | Two-sided operator as a product of one-sided ones |
 | $L_a^{*} = L_{a^{\dagger}}$, $R_b^{*} = R_{b^{\dagger}}$ | Adjoints with respect to $\mathrm{Sc}(x^{\dagger}y)$ |
 | $\langle L_a, R_b\rangle = \mathrm{Im}(\mathrm{Cl}\otimes\mathrm{Cl}_{\mathrm{opp}})$ | Generated algebra; $=\mathrm{End}_F$ iff central simple |
 | $\mathrm{Cl}\cdot a$, $a\cdot\mathrm{Cl}$ | Left and right ideals, images of $R_a$ and $L_a$ |

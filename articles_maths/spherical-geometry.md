@@ -168,12 +168,12 @@ so that the diameter of elliptic space is $\pi/2$, half that of the sphere.
 **Theorem.** The unit sphere $S^3$, identified with the group of unit quaternions of *The Three Two-Dimensional Algebras and the Three Kinds of Rotation*, is a Lie group of dimension $3$ under quaternion multiplication, and the map
 
 $$
-\Phi : S^3 \longrightarrow SO(3), \qquad \Phi(q)(p) = qpq^{-1}, \quad p \in \operatorname{Im}\mathbb{H},
+\digamma_{\mathrm{cvr}} : S^3 \longrightarrow SO(3), \qquad \digamma_{\mathrm{cvr}}(q)(p) = qpq^{-1}, \quad p \in \operatorname{Im}\mathbb{H},
 $$
 
 is a surjective two-to-one Lie group homomorphism with kernel $\{\pm 1\}$. It identifies $S^3$ with $SU(2)$ and exhibits $S^3$ as the double cover of $SO(3)$.
 
-**Proof sketch.** Unit quaternions are closed under multiplication and the norm is multiplicative, so $S^3$ is a group; conjugation by a unit quaternion preserves the imaginary subspace and the norm, so $\Phi(q) \in SO(3)$; the kernel consists of the unit quaternions commuting with every imaginary quaternion, namely $\{\pm 1\}$; both sides have dimension three, so the differential is an isomorphism and the map is a covering.
+**Proof sketch.** Unit quaternions are closed under multiplication and the norm is multiplicative, so $S^3$ is a group; conjugation by a unit quaternion preserves the imaginary subspace and the norm, so $\digamma_{\mathrm{cvr}}(q) \in SO(3)$; the kernel consists of the unit quaternions commuting with every imaginary quaternion, namely $\{\pm 1\}$; both sides have dimension three, so the differential is an isomorphism and the map is a covering.
 
 **Corollary.** The fundamental group of $SO(3)$ is $\mathbb{Z}/2\mathbb{Z}$, and $S^3$ is simply connected; the two are the two-dimensional rotation groups that the quaternion algebra distinguishes.
 
@@ -189,7 +189,7 @@ using the identification of the imaginary subspace with $\mathbb{R}^3$ and restr
 
 **Theorem.** The Hopf map is a smooth submersion, its fibre over every point is a great circle of $S^3$, and it is a fibre bundle with structure group $\mathrm{U}(1) = S^1$; the sphere $S^3$ is the total space of a principal $S^1$-bundle over $S^2$.
 
-**Proof sketch.** The map $\Phi$ has image $SO(3)$ and the stabiliser of a point of $S^2$ is a circle $SO(2)$, so the preimage of a point under the quotient $S^3 \to SO(3) \to S^2$ is a coset of the circle $\{\exp(i\theta)\}$, a great circle. The local trivialisations come from local sections of the fibration, and the transition functions are circle-valued. The bundle theory is *Fibre Bundles, Connections and Curvature*.
+**Proof sketch.** The map $\digamma_{\mathrm{cvr}}$ has image $SO(3)$ and the stabiliser of a point of $S^2$ is a circle $SO(2)$, so the preimage of a point under the quotient $S^3 \to SO(3) \to S^2$ is a coset of the circle $\{\exp(i\theta)\}$, a great circle. The local trivialisations come from local sections of the fibration, and the transition functions are circle-valued. The bundle theory is *Fibre Bundles, Connections and Curvature*.
 
 **Corollary.** The Hopf fibration is the standard nontrivial principal circle bundle and the first example of the relation between the homotopy groups of spheres; it realises $S^3$ as the total space of a bundle whose base is $S^2$ and whose fibre is $S^1$, and it is the geometric form of the double cover $SU(2) \to SO(3)$.
 
@@ -233,7 +233,7 @@ The unit three-sphere is the group of unit quaternions, identified with $SU(2)$ 
 | Polar triangle | Triangle with sides $\pi - A$, etc.; realises the side–angle duality |
 | $\mathbb{E}^n = S^n/\{\pm 1\}$ | Elliptic space; $\mathbb{E}^2 = \mathbb{RP}^2$; curvature $+1$, diameter $\pi/2$ |
 | $C_m$, $D_m$, $A_4$, $S_4$, $A_5$ | Finite rotation groups of $S^2$ |
-| $\Phi : S^3 \to SO(3)$ | Two-to-one cover by the unit quaternions; $S^3 \cong SU(2)$ |
+| $\digamma_{\mathrm{cvr}} : S^3 \to SO(3)$ | Two-to-one cover by the unit quaternions; $S^3 \cong SU(2)$ |
 | $h : S^3 \to S^2$ | Hopf map; principal $S^1$-bundle with great-circle fibres |
 | Spherical space form | Complete constant-curvature $+1$ manifold $S^n/\Gamma$, $\Gamma$ finite acting freely |
 

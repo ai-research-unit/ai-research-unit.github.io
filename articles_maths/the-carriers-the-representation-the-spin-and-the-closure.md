@@ -331,13 +331,13 @@ so $L_X$ is multiplicative as an operator on the algebra exactly when $X=e_t$. O
 **The two two-sided operators.** Two of them occur, and they differ in the second factor:
 
 $$
-\Theta_Q(X)=QXQ^{*},\qquad \Phi_Q(X)=QXQ^{\natural}.
+\Theta_Q(X)=QXQ^{*},\qquad \digamma_{\mathrm{cnj},Q}(X)=QXQ^{\natural}.
 $$
 
 Both are multiplicative on the rotors. That is the content of *A.4*, and it is stated there once: for invertible $Q$,
 
 $$
-\Phi_Q=N(Q)\operatorname{Ad}_Q,\qquad \Theta_Q=\operatorname{Ad}_Q\iff Q^{*}Q\ \text{is central},
+\digamma_{\mathrm{cnj},Q}=N(Q)\operatorname{Ad}_Q,\qquad \Theta_Q=\operatorname{Ad}_Q\iff Q^{*}Q\ \text{is central},
 $$
 
 and on the group of invertibles, $Q^{*}=Q^{-1}$, both reduce to conjugation by the inverse. The second equivalence is the one that matters here: $\Theta_Q$ is conjugation by the inverse exactly on $G$, and it is not multiplicative off it.
@@ -352,7 +352,7 @@ $$
 N(\tilde U_{\mathrm b})=\cosh^{2}\tfrac\digamma_{\mathrm{map}}2-\sinh^{2}\tfrac\digamma_{\mathrm{map}}2=1,
 $$
 
-because $(i\vec n)^{2}=+e_t$ and the two squares therefore subtract. So $\tilde U_{\mathrm b}^{\natural}=\tilde U_{\mathrm b}^{-1}$, and the operator $\Phi$ is conjugation by the inverse on the boost sector as well. The operator that fails there is $\Theta$: its second factor is $\tilde U_{\mathrm b}$ and not $\tilde U_{\mathrm b}^{-1}$, and $\tilde U_{\mathrm b}^{*}\tilde U_{\mathrm b}=\tilde U_{\mathrm b}^{2}$ is not central, so $\Theta_{\tilde U_{\mathrm b}}$ is not multiplicative at all.
+because $(i\vec n)^{2}=+e_t$ and the two squares therefore subtract. So $\tilde U_{\mathrm b}^{\natural}=\tilde U_{\mathrm b}^{-1}$, and the operator $\digamma_{\mathrm{cnj}}$ is conjugation by the inverse on the boost sector as well. The operator that fails there is $\Theta$: its second factor is $\tilde U_{\mathrm b}$ and not $\tilde U_{\mathrm b}^{-1}$, and $\tilde U_{\mathrm b}^{*}\tilde U_{\mathrm b}=\tilde U_{\mathrm b}^{2}$ is not central, so $\Theta_{\tilde U_{\mathrm b}}$ is not multiplicative at all.
 
 The sentence to keep is this. The two-sided form is compulsory, and it is conjugation by the inverse exactly on the surface where the mark in use agrees with the inverse. On the rotor sphere the two marks coincide. On the boost sector they separate, and it is the star that separates them.
 
@@ -892,17 +892,17 @@ The eigenvalues are $-i,+i,0$ on the complexification of $\mathfrak{k}$, so the 
 
 ### A.4 The Correction on the Conjugation
 
-Two two-sided maps occur, and they differ. The **inner automorphism** is $\operatorname{Ad}_u(Y)=uYu^{-1}$, defined for every invertible element. The **conjugation with the star** is $\Psi_u(Y)=uYu^{*}$, defined for every element. They agree exactly on $G$:
+Two two-sided maps occur, and they differ. The **inner automorphism** is $\operatorname{Ad}_u(Y)=uYu^{-1}$, defined for every invertible element. The **conjugation with the star** is $\digamma_{\mathrm{cjs},u}(Y)=uYu^{*}$, defined for every element. They agree exactly on $G$:
 
 $$
-\Psi_u=\operatorname{Ad}_u\iff u^{*}=u^{-1}\iff uu^{*}=e_t .
+\digamma_{\mathrm{cjs},u}=\operatorname{Ad}_u\iff u^{*}=u^{-1}\iff uu^{*}=e_t .
 $$
 
-**Proposition (when the star conjugation is multiplicative).** Let $u$ be invertible. Then $\Psi_u$ is multiplicative exactly when $u^{*}u$ is central, in which case $u^{*}u=\mu e_t$ for a nonzero complex $\mu$ and $\Psi_u=\mu\operatorname{Ad}_u$.
+**Proposition (when the star conjugation is multiplicative).** Let $u$ be invertible. Then $\digamma_{\mathrm{cjs},u}$ is multiplicative exactly when $u^{*}u$ is central, in which case $u^{*}u=\mu e_t$ for a nonzero complex $\mu$ and $\digamma_{\mathrm{cjs},u}=\mu\operatorname{Ad}_u$.
 
-*Proof.* Compute $\Psi_u(X)\Psi_u(Y)=uX(u^{*}u)Yu^{*}$. If $u^{*}u=\mu e_t$ the middle factor is the scalar $\mu$, and the product is $\Psi_u(XY)$. If $u^{*}u$ is not central there is $Y$ with $[u^{*}u,Y]\ne0$, and then $\Psi_u(X)\Psi_u(Y)-\Psi_u(XY)=X[u^{*}u,Y]\ne0$ for $X=e_t$.
+*Proof.* Compute $\digamma_{\mathrm{cjs},u}(X)\digamma_{\mathrm{cjs},u}(Y)=uX(u^{*}u)Yu^{*}$. If $u^{*}u=\mu e_t$ the middle factor is the scalar $\mu$, and the product is $\digamma_{\mathrm{cjs},u}(XY)$. If $u^{*}u$ is not central there is $Y$ with $[u^{*}u,Y]\ne0$, and then $\digamma_{\mathrm{cjs},u}(X)\digamma_{\mathrm{cjs},u}(Y)-\digamma_{\mathrm{cjs},u}(XY)=X[u^{*}u,Y]\ne0$ for $X=e_t$.
 
-**Remark (invertible is not enough).** The hypothesis $N(u)\ne0$ does not imply $uu^{*}=e_t$. The central $u=2e_t$ has $N(u)=4$ and $\Psi_{2e_t}(Y)=4Y$: the product of two images is $16XY$, while the image of the product is $4XY$, so $\Psi_{2e_t}$ is not multiplicative. The same element is a perfectly good inner automorphism, since $\operatorname{Ad}_{2e_t}=\mathrm{id}$; the failure is in the star.
+**Remark (invertible is not enough).** The hypothesis $N(u)\ne0$ does not imply $uu^{*}=e_t$. The central $u=2e_t$ has $N(u)=4$ and $\digamma_{\mathrm{cjs},2e_t}(Y)=4Y$: the product of two images is $16XY$, while the image of the product is $4XY$, so $\digamma_{\mathrm{cjs},2e_t}$ is not multiplicative. The same element is a perfectly good inner automorphism, since $\operatorname{Ad}_{2e_t}=\mathrm{id}$; the failure is in the star.
 
 **Remark (a non-central invertible element does not preserve the pure part).** Write $u=\alpha e_t+\beta\vec u_{\mathrm r}$ at a unit real axis, with complex $\alpha,\beta$. Then $N(u)=\alpha^2+\beta^2$ and
 

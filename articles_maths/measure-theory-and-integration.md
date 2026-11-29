@@ -103,9 +103,9 @@ The example shows that a $\sigma$-algebra of measurable sets cannot be all of $\
 
 **(b)** if $(f_n)$ is measurable, then $\sup_n f_n$, $\inf_n f_n$, $\limsup_n f_n$, $\liminf_n f_n$ are measurable, and if $f_n \to f$ pointwise then $f$ is measurable;
 
-**(c)** if $f$ is measurable and $\Phi : \mathbb{K} \to \mathbb{K}$ is continuous, then $\Phi \circ f$ is measurable.
+**(c)** if $f$ is measurable and $\digamma_{\mathrm{map}} : \mathbb{K} \to \mathbb{K}$ is continuous, then $\digamma_{\mathrm{map}} \circ f$ is measurable.
 
-**Proof.** For (a) it suffices to show that $(f,g) : X \to \mathbb{K}^2$ is measurable: the preimage of a basic rectangle is the intersection of the preimages of the factors, and the open sets of $\mathbb{K}^2$ are countable unions of rectangles. Then use the continuity of $(x,y)\mapsto x+y$ and $(x,y)\mapsto xy$ and part (c). For (b), $\{\sup_n f_n \leq a\} = \bigcap_n \{f_n \leq a\}$ and $\{\limsup f_n \leq a\} = \bigcap_m \bigcup_n \bigcap_{k \geq n}\{f_k < a + 1/m\}$. For (c), $(\Phi \circ f)^{-1}(U) = f^{-1}(\Phi^{-1}(U))$ with $\Phi^{-1}(U)$ open.
+**Proof.** For (a) it suffices to show that $(f,g) : X \to \mathbb{K}^2$ is measurable: the preimage of a basic rectangle is the intersection of the preimages of the factors, and the open sets of $\mathbb{K}^2$ are countable unions of rectangles. Then use the continuity of $(x,y)\mapsto x+y$ and $(x,y)\mapsto xy$ and part (c). For (b), $\{\sup_n f_n \leq a\} = \bigcap_n \{f_n \leq a\}$ and $\{\limsup f_n \leq a\} = \bigcap_m \bigcup_n \bigcap_{k \geq n}\{f_k < a + 1/m\}$. For (c), $(\digamma_{\mathrm{map}} \circ f)^{-1}(U) = f^{-1}(\digamma_{\mathrm{map}}^{-1}(U))$ with $\digamma_{\mathrm{map}}^{-1}(U)$ open.
 
 **Definition.** A **simple function** is a finite linear combination $s = \sum_{i=1}^n c_i \mathbf{1}_{A_i}$ with $c_i \in \mathbb{K}$ and $A_i$ measurable; the canonical representation uses disjoint $A_i$ with distinct nonzero $c_i$. A property holds **almost everywhere** with respect to $\mu$ (abbreviated $\mu$-a.e.) if it fails only on a set of $\mu$-measure $0$. Two functions are **equal a.e.** if their difference is $0$ a.e.
 

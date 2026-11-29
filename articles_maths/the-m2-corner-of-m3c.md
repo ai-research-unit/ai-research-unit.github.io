@@ -33,7 +33,7 @@ $$
 **Theorem.** Let $P$ be a rank-two idempotent and $B=P M_{3}P$. The map
 
 $$
-\Phi:B\longrightarrow\operatorname{End}_{\mathbb{C}}(\operatorname{im}P),\qquad X\longmapsto X|_{\operatorname{im}P},
+\digamma_{\mathrm{map}}:B\longrightarrow\operatorname{End}_{\mathbb{C}}(\operatorname{im}P),\qquad X\longmapsto X|_{\operatorname{im}P},
 $$
 
 is an isomorphism of $\mathbb{C}$-algebras with unit $P\mapsto\mathrm{id}_{\operatorname{im}P}$. Consequently

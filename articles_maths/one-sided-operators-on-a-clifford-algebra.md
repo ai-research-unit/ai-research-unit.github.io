@@ -58,12 +58,12 @@ $$
 and the two-sided operator of *The Family of Two-Sided Operators on a Clifford Algebra* is their product,
 
 $$
-\Phi^{\mathrm{J},c}_x=\Lambda^{\mathrm{J}}_x\circ\mathrm P^{c}_x=L_{\mathrm{J}(x)}\,R_{c(x)} .
+\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x=\Lambda^{\mathrm{J}}_x\circ\mathrm P^{c}_x=L_{\mathrm{J}(x)}\,R_{c(x)} .
 $$
 
 **Proof.** $\bigl(\mathrm{J}(x)y\bigr)c(z)=\mathrm{J}(x)\bigl(y\,c(z)\bigr)$ by associativity, and the two-sided operator is the product by its definition.
 
-**Corollary (the composition law, again).** The law $\Phi^{\mathrm{J},c}_{xz}=\Phi^{\mathrm{J},c}_x\circ\Phi^{\mathrm{J},c}_z$ follows from the two one-sided laws: $\Phi_x\Phi_z=\Lambda^{\mathrm{J}}_x\mathrm P^{c}_x\Lambda^{\mathrm{J}}_z\mathrm P^{c}_z=\Lambda^{\mathrm{J}}_{xz}\mathrm P^{c}_{xz}=\Phi_{xz}$. So the multiplicativity of the two-sided family is inherited from the multiplicativity of its factors, and the commutation of the two factors is what makes the product unambiguous.
+**Corollary (the composition law, again).** The law $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_{xz}=\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x\circ\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_z$ follows from the two one-sided laws: $\digamma_{\mathrm{tsd},x}\digamma_{\mathrm{tsd},z}=\Lambda^{\mathrm{J}}_x\mathrm P^{c}_x\Lambda^{\mathrm{J}}_z\mathrm P^{c}_z=\Lambda^{\mathrm{J}}_{xz}\mathrm P^{c}_{xz}=\digamma_{\mathrm{tsd},xz}$. So the multiplicativity of the two-sided family is inherited from the multiplicativity of its factors, and the commutation of the two factors is what makes the product unambiguous.
 
 ### The Value at the Unit and the Parity
 
@@ -204,7 +204,7 @@ In $\mathrm{Cl}_{0,3}(\mathbb{R})\cong\mathbb{H}\oplus\mathbb{H}$ the maps $L_aR
 
 ## Summary
 
-A **one-sided operator** on a Clifford algebra is a left multiplication $\Lambda^{\mathrm{J}}_x(y)=\mathrm{J}(x)\,y$, attached to an automorphism $\mathrm{J}$, or a right multiplication $\mathrm P^{c}_x(y)=y\,c(x)$, attached to an anti-automorphism $c$. The two families **commute**, and the two-sided operator of *The Family of Two-Sided Operators on a Clifford Algebra* is their product, $\Phi^{\mathrm{J},c}_x=\Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$, so the composition law of the two-sided family is inherited from its factors. The left family and the twisted right family are **multiplicative in the same order**, because the reversal inside $c$ cancels the reversal of the order of composition; the **plain right multiplication is anti-multiplicative**, $R_{xz}=R_zR_x$, so $x\mapsto R_x$ is a representation of the opposite algebra. The members are separated by their value at the unit, $L_x(1)=R_x(1)=x$ and $L_{\alpha(x)}(1)=\alpha(x)$, $R_{x^{r}}(1)=x^{r}$, $R_{x^{\natural}}(1)=x^{\natural}$; a one-sided operator preserves the parity when its element is even and interchanges the two components when it is odd.
+A **one-sided operator** on a Clifford algebra is a left multiplication $\Lambda^{\mathrm{J}}_x(y)=\mathrm{J}(x)\,y$, attached to an automorphism $\mathrm{J}$, or a right multiplication $\mathrm P^{c}_x(y)=y\,c(x)$, attached to an anti-automorphism $c$. The two families **commute**, and the two-sided operator of *The Family of Two-Sided Operators on a Clifford Algebra* is their product, $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x=\Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$, so the composition law of the two-sided family is inherited from its factors. The left family and the twisted right family are **multiplicative in the same order**, because the reversal inside $c$ cancels the reversal of the order of composition; the **plain right multiplication is anti-multiplicative**, $R_{xz}=R_zR_x$, so $x\mapsto R_x$ is a representation of the opposite algebra. The members are separated by their value at the unit, $L_x(1)=R_x(1)=x$ and $L_{\alpha(x)}(1)=\alpha(x)$, $R_{x^{r}}(1)=x^{r}$, $R_{x^{\natural}}(1)=x^{\natural}$; a one-sided operator preserves the parity when its element is even and interchanges the two components when it is odd.
 
 The graded and twisted members are the conjugates of the plain multiplications by the intrinsic anti-involutions, $L_{\alpha(x)}=\alpha L_x\alpha$, $R_{x^{r}}=rL_xr$, $R_{x^{\natural}}=\bar\cdot\,L_x\,\bar\cdot$ and $L_{x^{r}}=rR_xr$. The maps $a\mapsto L_a$ and $a\mapsto R_a$ are injective, their kernels are the annihilators $\ell(a)$ and $r(a)$, and their images are the right ideal $a\cdot\mathrm{Cl}$ and the left ideal $\mathrm{Cl}\cdot a$; the spinor module is the image of $R_\pi$ for a primitive idempotent $\pi$. The left and right multiplications are **mutual commutants**, $\{L_a\}'=\{R_b\}$ and $\{R_b\}'=\{L_a\}$, and together they generate the image of the enveloping algebra $\mathrm{Cl}\otimes\mathrm{Cl}_{\mathrm{opp}}$, which is all of $\mathrm{End}_F(\mathrm{Cl})$ exactly when the Clifford algebra is **central simple** and is a proper subalgebra otherwise, of dimension half of $(\dim\mathrm{Cl})^2$ for $\mathrm{Cl}_{0,3}(\mathbb{R})$. Finally, the only left multiplications preserving the space of vectors are the scalars, so the geometry of $V$ requires the pairing of the two factors; the one-sided operators are the ones that act on the module, and their Hermitian adjoints belong to the Hermitian group.
 
@@ -218,7 +218,7 @@ The graded and twisted members are the conjugates of the plain multiplications b
 | $R_x=\mathrm P_{\mathrm{id},x}$, $R_{x^{r}}=\mathrm P^{r}_x$, $R_{x^{\natural}}=\mathrm P^{\bar\cdot}_x$ | Plain, reversion-twisted and conjugation-twisted right multiplication |
 | $\Lambda^{\mathrm{J}}_{xz}=\Lambda^{\mathrm{J}}_x\Lambda^{\mathrm{J}}_z$, $\mathrm P^{c}_{xz}=\mathrm P^{c}_x\mathrm P^{c}_z$ | Composition laws for the two families |
 | $R_{xz}=R_zR_x$ | Plain right multiplication is anti-multiplicative |
-| $\Phi^{\mathrm{J},c}_x=\Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$ | Two-sided operator as a product of one-sided ones |
+| $\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x=\Lambda^{\mathrm{J}}_x\mathrm P^{c}_x$ | Two-sided operator as a product of one-sided ones |
 | $L_{\alpha(x)}=\alpha L_x\alpha$, $R_{x^{r}}=rL_xr$, $R_{x^{\natural}}=\bar\cdot L_x\bar\cdot$ | The variants as conjugates by the anti-involutions |
 | $\ell(a)$, $r(a)$ | Left and right annihilator, the kernels of $L_a$ and $R_a$ |
 | $a\cdot\mathrm{Cl}$, $\mathrm{Cl}\cdot a$ | Right and left ideals, the images of $L_a$ and $R_a$ |

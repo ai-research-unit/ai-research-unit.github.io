@@ -7,7 +7,7 @@ A representation of a Lie algebra $\mathrm{G}$ is a linear action of $\mathrm{G}
 
 The universal enveloping algebra is the device that converts Lie algebra representations into associative algebra modules, and it makes available the algebra of the previous category. The Casimir element is the central element of that algebra that computes the best available invariant of a representation, its eigenvalue depends only on the highest weight, and it supplies the proof of Weyl's complete reducibility cited in the companion article *Structure of Lie Algebras*.
 
-Throughout, $K$ is an algebraically closed field of characteristic zero and $\mathrm{G}$ is a finite-dimensional semisimple Lie algebra over $K$; the case of the complex numbers is the guiding one, and no statement below depends on more than that. Fix a Cartan subalgebra $\mathrm{H}$, a root system $\Phi \subseteq \mathrm{H}^*$, a positive system $\Phi^+$ and the simple roots $\Pi = \{\alpha_1, \ldots, \alpha_r\}$, with the notation of *Root Systems and Classification*. Lie algebras are written in lowercase fraktur; the Killing form is $\kappa$ and the induced form on $\mathrm{H}^*$ is $(\cdot, \cdot)$. No physics is invoked.
+Throughout, $K$ is an algebraically closed field of characteristic zero and $\mathrm{G}$ is a finite-dimensional semisimple Lie algebra over $K$; the case of the complex numbers is the guiding one, and no statement below depends on more than that. Fix a Cartan subalgebra $\mathrm{H}$, a root system $\digamma_{\mathrm{rtsys}} \subseteq \mathrm{H}^*$, a positive system $\digamma_{\mathrm{rtsys}}^+$ and the simple roots $\Pi = \{\alpha_1, \ldots, \alpha_r\}$, with the notation of *Root Systems and Classification*. Lie algebras are written in lowercase fraktur; the Killing form is $\kappa$ and the induced form on $\mathrm{H}^*$ is $(\cdot, \cdot)$. No physics is invoked.
 
 ## Modules, Weights and the Enveloping Algebra
 
@@ -75,7 +75,7 @@ for every root $\alpha$, with the convention $V_\mu = 0$ if $\mu$ is not a weigh
 
 **Proof.** Since $\mathrm{H}$ is abelian and consists of commuting endomorphisms, $V$ decomposes into simultaneous generalised eigenspaces, and for a finite-dimensional module of a semisimple algebra the generalised eigenspaces coincide with the eigenspaces. The inclusion $\mathrm{G}_\alpha V_\lambda \subseteq V_{\lambda+\alpha}$ is the computation $h \cdot (x \cdot v) = [h, x] \cdot v + x \cdot (h \cdot v) = \alpha(h) x \cdot v + \lambda(h) x \cdot v$ for $x \in \mathrm{G}_\alpha$, $v \in V_\lambda$. Stability under the Weyl group follows from the $\mathrm{SL}(2)$-structure attached to each root.
 
-**Definition.** The **weight lattice** is $P = \{\lambda \in \mathrm{H}^* : \langle\lambda, \alpha^\vee\rangle \in \mathbb{Z} \text{ for all } \alpha \in \Phi\}$, and the **root lattice** is $Q = \mathbb{Z}\Phi \subseteq P$. The **fundamental weights** $\omega_1, \ldots, \omega_r$ are defined by $\langle\omega_i, \alpha_j^\vee\rangle = \delta_{ij}$, and they form a basis of $P$.
+**Definition.** The **weight lattice** is $P = \{\lambda \in \mathrm{H}^* : \langle\lambda, \alpha^\vee\rangle \in \mathbb{Z} \text{ for all } \alpha \in \digamma_{\mathrm{rtsys}}\}$, and the **root lattice** is $Q = \mathbb{Z}\digamma_{\mathrm{rtsys}} \subseteq P$. The **fundamental weights** $\omega_1, \ldots, \omega_r$ are defined by $\langle\omega_i, \alpha_j^\vee\rangle = \delta_{ij}$, and they form a basis of $P$.
 
 **Definition.** A weight $\lambda$ is **dominant integral** if $\langle\lambda, \alpha_i^\vee\rangle \in \mathbb{Z}_{\geq 0}$ for every simple root $\alpha_i$. The set of dominant integral weights is
 
@@ -95,7 +95,7 @@ $$
 \mathrm{G} = \mathrm{N}_- \oplus \mathrm{H} \oplus \mathrm{N}_+, \qquad \mathrm{N}_\pm = \bigoplus_{\alpha \in \Phi^\pm} \mathrm{G}_\alpha,
 $$
 
-where $\Phi^+$ is the positive system and $\Phi^- = -\Phi^+$.
+where $\digamma_{\mathrm{rtsys}}^+$ is the positive system and $\digamma_{\mathrm{rtsys}}^- = -\digamma_{\mathrm{rtsys}}^+$.
 
 **Definition.** A nonzero vector $v$ in a $\mathrm{G}$-module $V$ is a **highest weight vector** of weight $\lambda$ if
 
@@ -310,11 +310,11 @@ The irreducible finite-dimensional modules are exactly the modules $V(\lambda)$ 
 | $K$ | Algebraically closed field of characteristic zero |
 | $\mathrm{G}$ | Finite-dimensional semisimple Lie algebra over $K$ |
 | $\mathrm{H}, \mathrm{N}_\pm, \mathrm{B} = \mathrm{H}\oplus\mathrm{N}_+$ | Cartan, nilpotent, and Borel subalgebras |
-| $\Phi, \Phi^+, \Pi, W$ | Root system, positive roots, simple roots, Weyl group |
+| $\digamma_{\mathrm{rtsys}}, \digamma_{\mathrm{rtsys}}^+, \Pi, W$ | Root system, positive roots, simple roots, Weyl group |
 | $\mathrm{U}(\mathrm{G})$ | Universal enveloping algebra, $T(\mathrm{G})/(xy - yx - [x,y])$ |
 | $\operatorname{gr} \mathrm{U}(\mathrm{G}) \cong \operatorname{sym}(\mathrm{G})$ | Associated graded algebra; Poincaré–Birkhoff–Witt |
 | $V_\lambda$, $m_V(\lambda)$ | Weight space and its dimension, the multiplicity of $\lambda$ |
-| $P, Q$ | Weight lattice and root lattice, $Q = \mathbb{Z}\Phi \subseteq P$ |
+| $P, Q$ | Weight lattice and root lattice, $Q = \mathbb{Z}\digamma_{\mathrm{rtsys}} \subseteq P$ |
 | $\omega_i$ | Fundamental weights, $\langle\omega_i, \alpha_j^\vee\rangle = \delta_{ij}$ |
 | $P^+$ | Dominant integral weights; parametrise irreducible finite-dimensional modules |
 | $V(\lambda)$ | Irreducible module of highest weight $\lambda$, $\lambda \in P^+$ |

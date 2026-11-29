@@ -42,7 +42,7 @@ The definition, the countable stability, the product rules and the comparison wi
 
 **Theorem (the segment).** For $f(z) = z^2-2$ the Julia set is the segment $[-2,2]$ and $\dim_H J(f) = 1$, with $0 < \mathcal{H}^1(J) < \infty$.
 
-**Proof.** The map $z \mapsto z^2-2$ is the restriction of the squaring map under the Chebyshev identification: the map $\Phi(w) = w + w^{-1}$ satisfies $\Phi(w^2) = \Phi(w)^2 - 2$, so $f$ is conjugate by $\Phi$ to $w \mapsto w^2$ on the exterior of the unit disk, and the Julia set is the image of the unit circle under $\Phi$, which is the segment $[-2,2]$. A rectifiable curve has Hausdorff dimension one.
+**Proof.** The map $z \mapsto z^2-2$ is the restriction of the squaring map under the Chebyshev identification: the map $\digamma_{\mathrm{jkw}}(w) = w + w^{-1}$ satisfies $\digamma_{\mathrm{jkw}}(w^2) = \digamma_{\mathrm{jkw}}(w)^2 - 2$, so $f$ is conjugate by $\digamma_{\mathrm{jkw}}$ to $w \mapsto w^2$ on the exterior of the unit disk, and the Julia set is the image of the unit circle under $\digamma_{\mathrm{jkw}}$, which is the segment $[-2,2]$. A rectifiable curve has Hausdorff dimension one.
 
 **Remark.** The two cases are the exceptional quadratic parameters for which the Julia set is a rectifiable curve; for every other parameter the Julia set is not a curve and its dimension is strictly greater than one when the Julia set is connected, in the sense of the theorem of Ruelle and the dimension formula below. The two cases are exactly the parameters at which the family is "rigid"; whether they are the only quadratic parameters of dimension one is a question of the geometric measure theory of Part IV.
 

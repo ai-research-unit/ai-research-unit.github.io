@@ -6,7 +6,7 @@ The trace pairing of $E = \operatorname{End}_F(V)$ is invariant under the grade 
 
 *The Signed Two-Sided Operator on a Linear Space* and *The Signed Left Multiplication on a Linear Space* supply the operators, *The Adjoint of the Left Multiplication on a Linear Space* supplies the trace pairing and its compatibility with the element involution, and *The Adjoint of an Endomorphism* supplies the adjoint of a single endomorphism. The reflection case is *The Signed Adjoint of the Reflection on a Linear Space*, the one-sided case is *The Signed Adjoint of the Left Multiplication on a Linear Space*, and the module-level variant is *The Graded Adjoint Action on a Module over a Linear Space*. The forms are Part II.
 
-Throughout, $F$ is a field with $2 \neq 0$, $V$ is a finite-dimensional $F$-linear space, $E = \operatorname{End}_F(V)$, $\alpha$ is the grade involution of $E$, an algebra automorphism of order two with $\alpha(X)=TXT$, $T^2=\mathrm{id}$, and $\Phi_{a,b}(X)=aXb$, $\mathrm{Sd}^{\alpha}_{a,b}(X)=a\alpha(X)b$ are the two-sided operators, $\Lambda^{\alpha}_{a}(X)=a\alpha(X)$ the signed left multiplication. The trace pairing is $\langle X,Y\rangle=\operatorname{tr}(XY)$ and ${}^{\dagger}$ is its adjoint.
+Throughout, $F$ is a field with $2 \neq 0$, $V$ is a finite-dimensional $F$-linear space, $E = \operatorname{End}_F(V)$, $\alpha$ is the grade involution of $E$, an algebra automorphism of order two with $\alpha(X)=TXT$, $T^2=\mathrm{id}$, and $\digamma_{\mathrm{tsd},a,b}(X)=aXb$, $\mathrm{Sd}^{\alpha}_{a,b}(X)=a\alpha(X)b$ are the two-sided operators, $\Lambda^{\alpha}_{a}(X)=a\alpha(X)$ the signed left multiplication. The trace pairing is $\langle X,Y\rangle=\operatorname{tr}(XY)$ and ${}^{\dagger}$ is its adjoint.
 
 ## The Adjoint of a Signed Two-Sided Operator
 
@@ -23,9 +23,9 @@ $$
 
 **Proof.** $\langle\mathrm{Sd}^{\alpha}_{a,b}(X),Y\rangle = \operatorname{tr}(a\alpha(X)bY) = \operatorname{tr}(\alpha(X)\,bYa) = \langle\alpha(X),\,bYa\rangle = \langle X,\,\alpha(bYa)\rangle = \langle X,\,\alpha(b)\alpha(Y)\alpha(a)\rangle$, using the $\alpha$-invariance of the trace pairing in the middle and the multiplicativity $\alpha(bYa)=\alpha(b)\alpha(Y)\alpha(a)$; the adjoint is unique because the trace pairing is non-degenerate.
 
-**Corollary (the adjoint of the unsigned two-sided operator).** For $\alpha=\mathrm{id}$ the statement is $(\Phi_{a,b})^{\dagger}=\Phi_{b,a}$, the adjoint of an unsigned two-sided operator being the two-sided operator with the two factors exchanged; in particular the inner automorphism $\mathrm{Ad}_a=\Phi_{a,a^{-1}}$ has adjoint $\Phi_{a^{-1},a}=\mathrm{Ad}_{a^{-1}}$.
+**Corollary (the adjoint of the unsigned two-sided operator).** For $\alpha=\mathrm{id}$ the statement is $(\digamma_{\mathrm{tsd},a,b})^{\dagger}=\digamma_{\mathrm{tsd},b,a}$, the adjoint of an unsigned two-sided operator being the two-sided operator with the two factors exchanged; in particular the inner automorphism $\mathrm{Ad}_a=\digamma_{\mathrm{tsd},a,a^{-1}}$ has adjoint $\digamma_{\mathrm{tsd},a^{-1},a}=\mathrm{Ad}_{a^{-1}}$.
 
-**Proof.** Setting $\alpha=\mathrm{id}$ gives $\mathrm{Sd}_{\mathrm{id},\mathrm{id},b,a}=\Phi_{b,a}$; the inner case is $b=a^{-1}$.
+**Proof.** Setting $\alpha=\mathrm{id}$ gives $\mathrm{Sd}_{\mathrm{id},\mathrm{id},b,a}=\digamma_{\mathrm{tsd},b,a}$; the inner case is $b=a^{-1}$.
 
 **Corollary (self-adjointness).** $\mathrm{Sd}^{\alpha}_{a,b}$ is self-adjoint, $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}=\mathrm{Sd}^{\alpha}_{a,b}$, exactly when $b=\alpha(a)$; the self-adjoint signed two-sided operators are those of the form $\mathrm{Sd}^{\alpha}_{a,\alpha(a)}$.
 
@@ -42,7 +42,7 @@ $$
 
 **Proof.** The signed left multiplication is $\mathrm{Sd}^{\alpha}_{a,1}$, so the previous proposition gives the adjoint $\mathrm{Sd}^{\alpha}_{\alpha(1),\alpha(a)}=\mathrm{Sd}^{\alpha}_{1,\alpha(a)}$, whose value at $Y$ is $\alpha(Y)\alpha(a)$; this is the right multiplication by $\alpha(a)$ after the grade involution. For $\alpha=\mathrm{id}$ it is $R_a$, in agreement with $(L_a)^{\dagger}=R_a$ of *The Adjoint of the Left Multiplication on a Linear Space*.
 
-**Corollary (the unsigned case).** For $\alpha=\mathrm{id}$ the signed left multiplication is the left multiplication and the adjoint is the right multiplication, $(\Phi_{a,1})^{\dagger}=\Phi_{1,a}=R_a$; the signed case is the image of the unsigned one under the grade involution, $(\Lambda^{\alpha}_{a})^{\dagger}=\mathrm{Sd}^{\alpha}_{1,\alpha(a)}$.
+**Corollary (the unsigned case).** For $\alpha=\mathrm{id}$ the signed left multiplication is the left multiplication and the adjoint is the right multiplication, $(\digamma_{\mathrm{tsd},a,1})^{\dagger}=\digamma_{\mathrm{tsd},1,a}=R_a$; the signed case is the image of the unsigned one under the grade involution, $(\Lambda^{\alpha}_{a})^{\dagger}=\mathrm{Sd}^{\alpha}_{1,\alpha(a)}$.
 
 **Proof.** Immediate from the proposition and $\mathrm{Sd}_{\mathrm{id},\mathrm{id},a,1}=L_a$.
 
@@ -55,7 +55,7 @@ $$
 **Theorem (the unitarity criterion of a signed two-sided operator).** For all $a,b \in E$,
 
 $$
-\boxed{\;\bigl(\mathrm{Sd}^{\alpha}_{a,b}\bigr)^{\dagger}\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{u,u}, \qquad u = \alpha(b)\alpha(a)\;} ,
+\boxed{\;\bigl(\mathrm{Sd}^{\alpha}_{a,b}\bigr)^{\dagger}\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},u,u}, \qquad u = \alpha(b)\alpha(a)\;} ,
 $$
 
 so $\mathrm{Sd}^{\alpha}_{a,b}$ is unitary for the trace pairing — $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\mathrm{Sd}^{\alpha}_{a,b}=\mathrm{id}$ and the same on the other side — if and only if $u=\alpha(b)\alpha(a)$ is a central involution of $E$.
@@ -72,7 +72,7 @@ so $\mathrm{Sd}^{\alpha}_{a,b}$ is unitary for the trace pairing — $(\mathrm{S
 
 ## Summary
 
-The trace pairing of $E$ is invariant under the grade involution, $\operatorname{tr}(\alpha(X)Z)=\operatorname{tr}(X\alpha(Z))$, and computes the adjoints of the signed family: $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}=\mathrm{Sd}^{\alpha}_{\alpha(b),\alpha(a)}$, so the adjoint of a signed two-sided operator is a signed two-sided operator with the parameters exchanged and imaged under $\alpha$, and the unsigned case is $(\Phi_{a,b})^{\dagger}=\Phi_{b,a}$. The adjoint of the signed left multiplication is $(\Lambda^{\alpha}_{a})^{\dagger}=\mathrm{Sd}^{\alpha}_{1,\alpha(a)}=R_{\alpha(a)}\alpha$, whose unsigned case is $(L_a)^{\dagger}=R_a$. The self-adjoint signed two-sided operators are those with $b=\alpha(a)$, and a signed left multiplication is self-adjoint exactly for central even $a$. A signed two-sided operator is unitary exactly when $\alpha(b)\alpha(a)$ is a central involution, so a signed left multiplication is unitary exactly when $\alpha(a)$ is a central involution, and the signed inner conjugation is always unitary with adjoint the signed two-sided operator with the inverse of $\alpha(a)$. In the self-adjoint case the criterion is the element condition $u^{*}u=uu^{*}=1$.
+The trace pairing of $E$ is invariant under the grade involution, $\operatorname{tr}(\alpha(X)Z)=\operatorname{tr}(X\alpha(Z))$, and computes the adjoints of the signed family: $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}=\mathrm{Sd}^{\alpha}_{\alpha(b),\alpha(a)}$, so the adjoint of a signed two-sided operator is a signed two-sided operator with the parameters exchanged and imaged under $\alpha$, and the unsigned case is $(\digamma_{\mathrm{tsd},a,b})^{\dagger}=\digamma_{\mathrm{tsd},b,a}$. The adjoint of the signed left multiplication is $(\Lambda^{\alpha}_{a})^{\dagger}=\mathrm{Sd}^{\alpha}_{1,\alpha(a)}=R_{\alpha(a)}\alpha$, whose unsigned case is $(L_a)^{\dagger}=R_a$. The self-adjoint signed two-sided operators are those with $b=\alpha(a)$, and a signed left multiplication is self-adjoint exactly for central even $a$. A signed two-sided operator is unitary exactly when $\alpha(b)\alpha(a)$ is a central involution, so a signed left multiplication is unitary exactly when $\alpha(a)$ is a central involution, and the signed inner conjugation is always unitary with adjoint the signed two-sided operator with the inverse of $\alpha(a)$. In the self-adjoint case the criterion is the element condition $u^{*}u=uu^{*}=1$.
 
 ## Summary of Notation
 
@@ -86,8 +86,8 @@ The trace pairing of $E$ is invariant under the grade involution, $\operatorname
 | $\Lambda^{\alpha}_{a}(X)=a\alpha(X)$ | the signed left multiplication |
 | $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}=\mathrm{Sd}^{\alpha}_{\alpha(b),\alpha(a)}$ | the adjoint of a signed two-sided operator |
 | $(\Lambda^{\alpha}_{a})^{\dagger}=\mathrm{Sd}^{\alpha}_{1,\alpha(a)}$ | the adjoint of a signed left multiplication |
-| $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\mathrm{Sd}^{\alpha}_{a,b}=\Phi_{u,u}$, $u=\alpha(b)\alpha(a)$ | the unitarity criterion |
-| $(\Phi_{a,b})^{\dagger}=\Phi_{b,a}$ | the unsigned case |
+| $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\mathrm{Sd}^{\alpha}_{a,b}=\digamma_{\mathrm{tsd},u,u}$, $u=\alpha(b)\alpha(a)$ | the unitarity criterion |
+| $(\digamma_{\mathrm{tsd},a,b})^{\dagger}=\digamma_{\mathrm{tsd},b,a}$ | the unsigned case |
 
 ## Further Reading
 

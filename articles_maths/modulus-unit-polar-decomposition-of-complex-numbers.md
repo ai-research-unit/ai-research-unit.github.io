@@ -86,13 +86,13 @@ The pair $(\varrho,u)$ is unique, with no sign ambiguity and no branch ambiguity
 The group of invertibles of $\mathbb{C}$ is $\mathbb{C}^\times = \mathbb{C}\setminus\{0\}$. The polar decomposition read as a map
 
 $$
-\Phi : \mathbb{C}^\times \longrightarrow \mathbb{R}_{>0} \times \mathrm{U}(1), \qquad \Phi(Q) = \bigl(\sqrt{\langle Q\rangle_{*}},\ Q/\sqrt{\langle Q\rangle_{*}}\bigr),
+\digamma_{\mathrm{plr}} : \mathbb{C}^\times \longrightarrow \mathbb{R}_{>0} \times \mathrm{U}(1), \qquad \digamma_{\mathrm{plr}}(Q) = \bigl(\sqrt{\langle Q\rangle_{*}},\ Q/\sqrt{\langle Q\rangle_{*}}\bigr),
 $$
 
 is a group isomorphism. It is bijective, with inverse $(\varrho,u) \mapsto ru$, and it is a homomorphism, because
 
 $$
-\Phi(Q_1Q_2) = \bigl(\sqrt{\langle Q_1\rangle_{*}}\sqrt{\langle Q_2\rangle_{*}},\ Q_1Q_2/(\sqrt{\langle Q_1\rangle_{*}}\sqrt{\langle Q_2\rangle_{*}})\bigr) = \Phi(Q_1)\Phi(Q_2).
+\digamma_{\mathrm{plr}}(Q_1Q_2) = \bigl(\sqrt{\langle Q_1\rangle_{*}}\sqrt{\langle Q_2\rangle_{*}},\ Q_1Q_2/(\sqrt{\langle Q_1\rangle_{*}}\sqrt{\langle Q_2\rangle_{*}})\bigr) = \digamma_{\mathrm{plr}}(Q_1)\digamma_{\mathrm{plr}}(Q_2).
 $$
 
 Hence

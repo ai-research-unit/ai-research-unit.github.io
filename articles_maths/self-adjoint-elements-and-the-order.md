@@ -69,7 +69,7 @@ the map $a\mapsto L_a$ carries the order unit to the identity operator, the Jord
 
 **Proposition (self-adjointness and the order isomorphisms).** An order isomorphism of the self-adjoint part that commutes with the adjoint is a **self-adjoint order isomorphism**, and the order isomorphisms induced by the \*-automorphisms of the algebra are exactly the order isomorphisms of the form $L_a\circ R_{a^{-1}}$ for a unitary $a$ for which the conjugation is a \*-automorphism; the identity component of these is the group of the inner \*-automorphisms, and the order is preserved by the action.
 
-*Proof.* A \*-automorphism $\Phi$ of the algebra induces the order isomorphism $T\mapsto\Phi T\Phi^{-1}$ on the operators, and its restriction to the self-adjoint part is an order isomorphism commuting with the adjoint, which is the definition of a **self-adjoint order isomorphism**; the inner ones are the conjugations $L_aR_{a^{-1}}$ with $a^* = a^{-1}$, which is the unitarity, and this conjugation is a \*-automorphism exactly when it commutes with the involution, which holds for the unitaries of the connected component.
+*Proof.* A \*-automorphism $\digamma_{\mathrm{aut}}$ of the algebra induces the order isomorphism $T\mapsto\digamma_{\mathrm{aut}} T\digamma_{\mathrm{aut}}^{-1}$ on the operators, and its restriction to the self-adjoint part is an order isomorphism commuting with the adjoint, which is the definition of a **self-adjoint order isomorphism**; the inner ones are the conjugations $L_aR_{a^{-1}}$ with $a^* = a^{-1}$, which is the unitarity, and this conjugation is a \*-automorphism exactly when it commutes with the involution, which holds for the unitaries of the connected component.
 
 ## The Order and the Self-Adjoint Operators
 

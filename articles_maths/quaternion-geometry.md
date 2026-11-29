@@ -98,7 +98,7 @@ The bi-invariance of the metric says that the isometry group of $S^3$ contains t
 
 $$ \boxed{\; S^3 \cong SO(4)/SO(3) \cong (S^3\times S^3)/\Delta S^3, \qquad \Delta S^3 = \{(\tilde q,\tilde q) : \tilde q\in S^3\} \;} ,$$
 
-the quotient by the diagonal, which is the isotropy of the identity. The **isotropy representation** is the adjoint action $\operatorname{Ad}$ of $S^3$ on the tangent space $\operatorname{Im}\mathbb{H}$ at the identity, so the sphere is a symmetric space of rank one and the stabiliser of a point is the group $SO(3)$ of rotations of the tangent space. The scalar part of the two-sided action is trivial: since $\Phi_{(\tilde q_1,\tilde q_2)}(\tilde p) = \tilde q_1\tilde p \tilde q_2^{-1}$ fixes the scalar line when $\tilde q_1 = \tilde q_2$, the diagonal $S^3$ fixes the identity and acts on the tangent space by the adjoint action, as required.
+the quotient by the diagonal, which is the isotropy of the identity. The **isotropy representation** is the adjoint action $\operatorname{Ad}$ of $S^3$ on the tangent space $\operatorname{Im}\mathbb{H}$ at the identity, so the sphere is a symmetric space of rank one and the stabiliser of a point is the group $SO(3)$ of rotations of the tangent space. The scalar part of the two-sided action is trivial: since $\digamma_{\mathrm{rotn},(\tilde q_1,\tilde q_2)}(\tilde p) = \tilde q_1\tilde p \tilde q_2^{-1}$ fixes the scalar line when $\tilde q_1 = \tilde q_2$, the diagonal $S^3$ fixes the identity and acts on the tangent space by the adjoint action, as required.
 
 ## The Hopf Fibration
 

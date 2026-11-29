@@ -109,10 +109,10 @@ which is continuous, has the jump $\partial/\partial x\,G(y^-,y)-\partial/\parti
 **Example (the Dirichlet Laplacian).** For $-\Delta u=f$ on a bounded domain $\Omega$ with $u|_{\partial\Omega}=0$, the Green function is
 
 $$
-G(x,y) = \Phi(x-y) - H(x,y),
+G(x,y) = \digamma_{\mathrm{fnd}}(x-y) - H(x,y),
 $$
 
-where $\Phi$ is the fundamental solution of the Laplacian and $H(\cdot,y)$ is the harmonic corrector solving $\Delta_yH=0$ with $H(x,y)=\Phi(x-y)$ for $y\in\partial\Omega$; the subtraction removes the boundary value of $\Phi(x-\cdot)$ and is exactly the choice of the boundary condition. The construction and the Poisson kernel of the ball are those of *Partial Differential Equations*.
+where $\digamma_{\mathrm{fnd}}$ is the fundamental solution of the Laplacian and $H(\cdot,y)$ is the harmonic corrector solving $\Delta_yH=0$ with $H(x,y)=\digamma_{\mathrm{fnd}}(x-y)$ for $y\in\partial\Omega$; the subtraction removes the boundary value of $\digamma_{\mathrm{fnd}}(x-\cdot)$ and is exactly the choice of the boundary condition. The construction and the Poisson kernel of the ball are those of *Partial Differential Equations*.
 
 ## Construction and the Operator Calculus
 
@@ -170,7 +170,7 @@ On an interval the Green function is assembled from the two solutions of $Lu=0$ 
 | $G$ | Green operator, the inverse of $L$ under $B$ |
 | $G(x,y)$ | Green function, the kernel of $G$ |
 | $\delta$, $\delta_y$ | Delta distribution at the origin, respectively at $y$ |
-| $\Phi$ | Fundamental solution of the Laplacian |
+| $\digamma_{\mathrm{fnd}}$ | Fundamental solution of the Laplacian |
 | $H(x,y)$ | Harmonic corrector for the Dirichlet problem |
 | $u_<$, $u_>$ | Solutions of $Lu=0$ satisfying the condition at the left, respectively the right, end |
 | $W = u_<'u_>-u_<u_>'$ | Wronskian of $u_<,u_>$ |

@@ -108,7 +108,7 @@ The Cameron–Martin space is therefore a set of measure zero, and it is neverth
 
 ### The Cylindrical Wiener Process
 
-The Gaussian cylinder measure with $Q=I$ is the one that arises when a stochastic equation is driven by noise in a Hilbert space of infinite dimension, and its formal time integral is the **cylindrical Wiener process**: the series $W_t=\sum_k\beta_k(t)e_k$ with $(\beta_k)$ independent standard Brownian motions. The series does not converge in $H$, and the process is made sense of through the integrals $\int\Phi\,dW$ defined by the Hilbert–Schmidt isometry. This is the subject of *Stochastic Partial Differential Equations*, and it is the same failure of the trace-class condition, now in the noise index, that the corollary above records; the trace-class condition reappears there as the requirement that the noise covariance and the noise coefficient be Hilbert–Schmidt.
+The Gaussian cylinder measure with $Q=I$ is the one that arises when a stochastic equation is driven by noise in a Hilbert space of infinite dimension, and its formal time integral is the **cylindrical Wiener process**: the series $W_t=\sum_k\beta_k(t)e_k$ with $(\beta_k)$ independent standard Brownian motions. The series does not converge in $H$, and the process is made sense of through the integrals $\int\digamma_{\mathrm{rnd}}\,dW$ defined by the Hilbert–Schmidt isometry. This is the subject of *Stochastic Partial Differential Equations*, and it is the same failure of the trace-class condition, now in the noise index, that the corollary above records; the trace-class condition reappears there as the requirement that the noise covariance and the noise coefficient be Hilbert–Schmidt.
 
 ## The Wiener Measure
 

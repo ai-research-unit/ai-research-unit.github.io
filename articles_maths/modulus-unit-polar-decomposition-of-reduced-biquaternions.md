@@ -226,7 +226,7 @@ the union of the two complex lines $\mathbb{C}(1+j)$ and $\mathbb{C}(1-j)$, each
 The map
 
 $$
-\Phi:{\mathbb{B}_{\mathrm{red}}}^{\times}\longrightarrow P\times T^2,\qquad \Phi(\breve Q)=\bigl(\breve M_{\mathrm{mod}},u\bigr),
+\digamma_{\mathrm{mod}}:{\mathbb{B}_{\mathrm{red}}}^{\times}\longrightarrow P\times T^2,\qquad \digamma_{\mathrm{mod}}(\breve Q)=\bigl(\breve M_{\mathrm{mod}},u\bigr),
 $$
 
 is a group isomorphism. It is bijective by the theorem of §*Existence and Uniqueness*, with inverse $(\breve M_{\mathrm{mod}},u)\mapsto\breve M_{\mathrm{mod}} u$, and it is a homomorphism because the modulus of a product is the product of the moduli and the unit factor of a product is the product of the unit factors:

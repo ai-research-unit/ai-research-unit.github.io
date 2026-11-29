@@ -163,7 +163,7 @@ The unit sphere is thus a product of two copies of the quaternion unit sphere, a
 **Proposition.** The unit sphere acts on $\mathbb{B}_{\mathrm{spl}}$ by the two-sided action
 
 $$
-\Phi_{(\tilde S,\tilde Q_3)}(\tilde{Q}) = \tilde S\tilde{Q}\tilde Q_3^{-1},
+\digamma_{\mathrm{rotn},(\tilde S,\tilde Q_3)}(\tilde{Q}) = \tilde S\tilde{Q}\tilde Q_3^{-1},
 $$
 
 which preserves the split-biquaternion norm; the resulting homomorphism $S^3\times S^3\times S^3\times S^3\to GL_8(\mathbb{R})$ has image of dimension eight, and the restriction to the quaternion subspace $\mathbb{H}\subset\mathbb{B}_{\mathrm{spl}}$, on which the action is $\tilde{Q}\mapsto \tilde S_+\tilde{Q}\tilde S_-^{-1}$, realises $SO(4)$ on each idempotent component, as in *Quaternion Rotations and Reflections*.

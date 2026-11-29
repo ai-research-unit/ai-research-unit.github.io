@@ -51,12 +51,12 @@ $$
 **Theorem.** The two constructions produce isomorphic ordered fields, canonically: the map
 
 $$
-\boxed{\;\Phi : \mathcal{C} \to \mathcal{R}, \qquad \Phi[(a_n)] = \left\{q \in \mathbb{Q} : q + \epsilon < a_n \text{ for all sufficiently large } n \text{ and some rational } \epsilon > 0\right\}\;},
+\boxed{\;\digamma_{\mathrm{map}} : \mathcal{C} \to \mathcal{R}, \qquad \digamma_{\mathrm{map}}[(a_n)] = \left\{q \in \mathbb{Q} : q + \epsilon < a_n \text{ for all sufficiently large } n \text{ and some rational } \epsilon > 0\right\}\;},
 $$
 
 is an order-preserving field isomorphism.
 
-**Proof sketch.** The set displayed is a cut: it is nonempty and not all of $\mathbb{Q}$ because $(a_n)$ is Cauchy and hence bounded; it is downward closed, and it has no greatest element, because $q$ lies in it with gap $\epsilon$ precisely when $q + \epsilon/2$ lies in it with gap $\epsilon/2$; and it depends only on the class of $(a_n)$, since two equivalent Cauchy sequences are eventually within any prescribed rational distance of one another. The element $q$ lies in $\Phi[(a_n)]$ exactly when $q < a$, where $a$ is the limit of $(a_n)$ in the complete field $\mathcal{C}$: if $q < a$ then eventually $a_n \geq q + \epsilon$ for a rational $\epsilon$ with $q + \epsilon < a$, and conversely $q + \epsilon < a_n$ eventually gives $q < a$. Conversely every cut arises from a Cauchy sequence, for instance from an increasing sequence of rationals converging to the cut, which exists by density. The map is additive and multiplicative by the arithmetic of cuts, and it preserves the order by construction.
+**Proof sketch.** The set displayed is a cut: it is nonempty and not all of $\mathbb{Q}$ because $(a_n)$ is Cauchy and hence bounded; it is downward closed, and it has no greatest element, because $q$ lies in it with gap $\epsilon$ precisely when $q + \epsilon/2$ lies in it with gap $\epsilon/2$; and it depends only on the class of $(a_n)$, since two equivalent Cauchy sequences are eventually within any prescribed rational distance of one another. The element $q$ lies in $\digamma_{\mathrm{map}}[(a_n)]$ exactly when $q < a$, where $a$ is the limit of $(a_n)$ in the complete field $\mathcal{C}$: if $q < a$ then eventually $a_n \geq q + \epsilon$ for a rational $\epsilon$ with $q + \epsilon < a$, and conversely $q + \epsilon < a_n$ eventually gives $q < a$. Conversely every cut arises from a Cauchy sequence, for instance from an increasing sequence of rationals converging to the cut, which exists by density. The map is additive and multiplicative by the arithmetic of cuts, and it preserves the order by construction.
 
 **Corollary.** Any two order-complete ordered fields are isomorphic by a unique order-preserving isomorphism, by *Real-Closed and Complete Ordered Fields*; hence $\mathcal{R} \cong \mathcal{C} \cong \mathbb{R}$ and $\mathbb{R}$ is unique up to a unique ordered-field isomorphism.
 

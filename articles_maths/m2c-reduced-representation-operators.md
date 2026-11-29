@@ -192,19 +192,19 @@ so the two-sided operators are exactly the left multiplications by the squares, 
 
 **The modulus two-sided operator.** The bar-two-sided-operator
 $$
-\Phi_{\breve Q}(\breve X)=\breve Q\breve X\bar{\breve Q}
+\digamma_{\mathrm{rep},\breve Q}(\breve X)=\breve Q\breve X\bar{\breve Q}
 $$
 is the operator behind the modulus–unit polar decomposition. The element $\breve Q\bar{\breve Q}$ has the two idempotent coordinates $|Q_{+}|^{2}$ and $|Q_{-}|^{2}$, because the bar conjugates the two coordinates coefficientwise, so in the frame
 $$
-\Phi_{\breve Q}=L_{\breve Q\bar{\breve Q}}=\operatorname{diag}\bigl(|Q_{+}|^{2},|Q_{-}|^{2}\bigr),
+\digamma_{\mathrm{rep},\breve Q}=L_{\breve Q\bar{\breve Q}}=\operatorname{diag}\bigl(|Q_{+}|^{2},|Q_{-}|^{2}\bigr),
 $$
 which is a **positive** diagonal matrix in the frame, that is a self-adjoint member of the family with nonnegative eigenvalues. As a map of parameters it is two coordinates of modulus, so
 $$
-\Phi_{\breve Q}=\Phi_{\breve Q'}\iff |Q_{\pm}|=|Q'_{\pm}|,
+\digamma_{\mathrm{rep},\breve Q}=\digamma_{\mathrm{rep},\breve Q'}\iff |Q_{\pm}|=|Q'_{\pm}|,
 $$
 its kernel is the torus $T^{2}$ of the two phases, and its image is the **quadrant** of the two nonnegative reals in the frame, of real dimension two with a two-dimensional fibre: $4=2+2$ again. It is not a ray, as in the dual-number category, where the image of the analogous map was $q^{2}\in[0,\infty)$ and the parameter was killed only up to sign, but a genuine quadrant, and the parameter is recovered from the operator up to the two phases.
 
-**The image of the modulus two-sided operator is a cone.** The set $\{\Phi_{\breve Q}\}$ is a **convex cone** in the space of self-adjoint operators of the frame, closed under sums and under multiplication by nonnegative scalars, and it is the positive quadrant of the two idempotent coordinates. So this category has one cone of operators, the modulus cone, and it is the cone of the two-sided operator and not of the two-sided product: the two-sided product gives the subspace, the modulus two-sided operator gives the quadrant, and the two are different objects in the same ambient.
+**The image of the modulus two-sided operator is a cone.** The set $\{\digamma_{\mathrm{rep},\breve Q}\}$ is a **convex cone** in the space of self-adjoint operators of the frame, closed under sums and under multiplication by nonnegative scalars, and it is the positive quadrant of the two idempotent coordinates. So this category has one cone of operators, the modulus cone, and it is the cone of the two-sided operator and not of the two-sided product: the two-sided product gives the subspace, the modulus two-sided operator gives the quadrant, and the two are different objects in the same ambient.
 
 **The nilpotent scale is absent.** In the dual-number category the two-sided operator had a kernel of two parallel lines, $q=\pm1$, because the modulus was $q^{2}$ and the level set was $\pm1$; here the level set of a fixed operator is a torus $T^{2}$, of real dimension two, and the count $2+2=4$ is the dimension count of the parameter space. The change from two lines to a torus is the change from the dual numbers to the reduced biquaternions in a single line: a level set of a quadratic form of inertia $(1,1)$ against a level set of a positive definite quartic.
 
@@ -378,7 +378,7 @@ so the bicommutant theorem holds for a reason that has nothing to do with finite
 | $L_{e_{\mu}}R_{e_{\nu}}$ | the four basis products, with $L_{e_1}R_{e_1}=L_{e_2}R_{e_2}$ and $L_{e_1}R_{e_2}=L_{e_2}R_{e_1}$ | this article |
 | $\mathsf K(\breve Q,\breve P)$ | the Kronecker display $\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q)$ | this article |
 | $\mathrm{Sd}_{\breve Q}$ | the plain two-sided operator, $=L_{\breve Q^{2}}$ | this article |
-| $\Phi_{\breve Q}$ | the modulus two-sided operator, $=\operatorname{diag}(\lvert Q_{+}\rvert^{2},\lvert Q_{-}\rvert^{2})$ in the frame | this article |
+| $\digamma_{\mathrm{rep},\breve Q}$ | the modulus two-sided operator, $=\operatorname{diag}(\lvert Q_{+}\rvert^{2},\lvert Q_{-}\rvert^{2})$ in the frame | this article |
 | $\ell$ | the length, in $\{0,1\}$ inside the family and undefined outside | this article |
 | $J=\operatorname{diag}(1,-1)$ | the conjugating element realising the tessarine sign | *$M_{2}(\mathbb{C})$ Reduced Representation* |
 | $\sigma_{3},i\sigma_{2}$ | the traceless symmetric and antisymmetric directions of the ambient | this article |

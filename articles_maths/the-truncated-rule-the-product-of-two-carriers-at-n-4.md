@@ -18,7 +18,7 @@
 
 **Proposition.** If $U$ and $W$ are invariant under the conjugation action of the copy, then $UW$ is invariant.
 
-*Proof.* For $q$ in the copy, $\Phi_q(uw)=\Phi_q(u)\Phi_q(w)$, since $\Phi_q$ is an algebra automorphism. The right side lies in $UW$ because $\Phi_q(u)\in U$ and $\Phi_q(w)\in W$. Hence the whole span is carried into itself.
+*Proof.* For $q$ in the copy, $\digamma_{\mathrm{aut},q}(uw)=\digamma_{\mathrm{aut},q}(u)\digamma_{\mathrm{aut},q}(w)$, since $\digamma_{\mathrm{aut},q}$ is an algebra automorphism. The right side lies in $UW$ because $\digamma_{\mathrm{aut},q}(u)\in U$ and $\digamma_{\mathrm{aut},q}(w)\in W$. Hence the whole span is carried into itself.
 
 **Corollary.** The product of two carriers is a sum of carriers.
 

@@ -13,7 +13,7 @@ Three boundaries are held.
 - The **martingale theory** — the maximal inequalities of Doob, the optional stopping theorem, the martingale convergence theorem and the martingale central limit theorem — is the subject of this article, and the **functional limit theory** and the invariance principle are deferred; where a result belongs there it is named and deferred.
 - The **ergodic-theoretic form** of the law of large numbers — the convergence of the time averages of a measure-preserving transformation, with independent sequences as the special case of a Bernoulli shift — is treated here and the comparison is made in the prose rather than in the proofs. No physics is invoked.
 
-Throughout, $X_1, X_2, \dots$ are independent and identically distributed real random variables with mean $\mu = \mathbb{E}[X_1] \in \mathbb{R}$ and variance $\sigma^2 = \operatorname{Var}(X_1) \in (0,\infty)$ when the variance is finite; $S_n = X_1 + \cdots + X_n$ is the partial sum, $\bar X_n = S_n/n$ the sample mean, and $Z_n = (S_n - n\mu)/(\sigma\sqrt n)$ the standardised sum. The characteristic function is $\digamma_{\mathrm{map}}(t) = \mathbb{E}[\exp(itX_1)]$, the standard normal distribution is $N(0,1)$ with distribution function $\Phi$, and $X_n \xrightarrow{d} X$ denotes convergence in distribution.
+Throughout, $X_1, X_2, \dots$ are independent and identically distributed real random variables with mean $\mu = \mathbb{E}[X_1] \in \mathbb{R}$ and variance $\sigma^2 = \operatorname{Var}(X_1) \in (0,\infty)$ when the variance is finite; $S_n = X_1 + \cdots + X_n$ is the partial sum, $\bar X_n = S_n/n$ the sample mean, and $Z_n = (S_n - n\mu)/(\sigma\sqrt n)$ the standardised sum. The characteristic function is $\digamma_{\mathrm{map}}(t) = \mathbb{E}[\exp(itX_1)]$, the standard normal distribution is $N(0,1)$ with distribution function $\digamma_{\mathrm{cdf}}$, and $X_n \xrightarrow{d} X$ denotes convergence in distribution.
 
 ## Characteristic Functions and the Continuity Theorem
 
@@ -152,7 +152,7 @@ The Lindeberg condition says that the individual terms are asymptotically neglig
 **Theorem (Berry–Esseen).** Let $X_1, X_2, \dots$ be independent and identically distributed with mean $\mu$, variance $\sigma^2$ and finite third absolute moment $\rho = \mathbb{E}|X_1 - \mu|^3$. Then there is an absolute constant $C$ with
 
 $$
-\boxed{\;\sup_{x \in \mathbb{R}}\left|\mathbb{P}(Z_n \leq x) - \Phi(x)\right| \leq \frac{C\rho}{\sigma^3\sqrt n}\;}.
+\boxed{\;\sup_{x \in \mathbb{R}}\left|\mathbb{P}(Z_n \leq x) - \digamma_{\mathrm{cdf}}(x)\right| \leq \frac{C\rho}{\sigma^3\sqrt n}\;}.
 $$
 
 The theorem supplies the rate of the central limit theorem: the Kolmogorov distance between the law of the standardised sum and the normal is $O(n^{-1/2})$, with a constant depending only on the standardised third moment. The order $n^{-1/2}$ is optimal, and the best constant is known to lie between approximately $0.4$ and $0.5$; its exact value is not known. The proof is an application of the smoothing inequality, which compares two distribution functions through the integrals of their characteristic functions against a kernel, together with the estimate of the difference of the characteristic functions by the third-moment bound.
@@ -160,7 +160,7 @@ The theorem supplies the rate of the central limit theorem: the Kolmogorov dista
 **Theorem (Edgeworth expansion).** Under one extra moment condition the distribution function admits the asymptotic expansion
 
 $$
-\mathbb{P}(Z_n \leq x) = \Phi(x) + \frac{\lambda_3}{6\sqrt n}(x^2 - 1)\Phi'(x) + o\!\left(\frac{1}{\sqrt n}\right),
+\mathbb{P}(Z_n \leq x) = \digamma_{\mathrm{cdf}}(x) + \frac{\lambda_3}{6\sqrt n}(x^2 - 1)\digamma_{\mathrm{cdf}}'(x) + o\!\left(\frac{1}{\sqrt n}\right),
 $$
 
 where $\lambda_3 = \mathbb{E}[(X_1-\mu)^3]/\sigma^3$ is the standardised third cumulant, so that the leading correction to the normal is a signed term measuring the skewness and vanishing identically for a symmetric distribution.
@@ -241,7 +241,7 @@ The central limit theorem asserts that the standardised sums of independent iden
 | $\mu$, $\sigma^2$ | Mean and variance of $X_1$ |
 | $Z_n = (S_n - n\mu)/(\sigma\sqrt n)$ | Standardised sum |
 | $\digamma_{\mathrm{map}}(t) = \mathbb{E}[\exp(itX_1)]$ | Characteristic function |
-| $\Phi$, $N(0,1)$ | Standard normal distribution function and law |
+| $\digamma_{\mathrm{cdf}}$, $N(0,1)$ | Standard normal distribution function and law |
 | $\xrightarrow{\mathbb{P}}$, $\xrightarrow{d}$, a.s. | Convergence in probability, in distribution, almost surely |
 | $\bar X_n \to \mu$ | Weak and strong laws of large numbers |
 | Lindeberg condition | asymptotic negligibility of individual terms in a triangular array |

@@ -181,7 +181,7 @@ $$
 dX_t=AX_t\,dt+\sum_{j=1}^kB_jX_t\,dW_{j,t} ,
 $$
 
-with $A,B_j \in\mathrm{Mat}(d,\mathbb{R})$. Then the flow is the linear cocycle $X_t(\omega)=\Phi(t,\omega)x$ and the multiplicative ergodic theorem applies with the integrability automatic by the Gaussian tails; the Lyapunov exponents $\lambda_1>\cdots>\lambda_r$ are the almost-sure exponential rates of the flow, they are nonrandom, and the top exponent is given by the **Furstenberg–Khasminskii formula**,
+with $A,B_j \in\mathrm{Mat}(d,\mathbb{R})$. Then the flow is the linear cocycle $X_t(\omega)=\digamma_{\mathrm{coc}}(t,\omega)x$ and the multiplicative ergodic theorem applies with the integrability automatic by the Gaussian tails; the Lyapunov exponents $\lambda_1>\cdots>\lambda_r$ are the almost-sure exponential rates of the flow, they are nonrandom, and the top exponent is given by the **Furstenberg–Khasminskii formula**,
 
 $$
 \lambda_1=\int_{\mathbb{P}^{d-1}}Q(x)\,d\nu(x),
@@ -189,9 +189,9 @@ $$
 Q(x)=\langle Ax,x\rangle+\frac12\sum_{j=1}^k\bigl(\langle B_jx,B_jx\rangle-\langle B_jx,x\rangle^2\bigr),
 $$
 
-where $\nu$ is the invariant measure of the induced projective flow, $Q$ is the drift of $\log\|\Phi_tx\|$ at $t=0$ computed by the Itô formula, and the formula is the specialisation of the Furstenberg formula to the diffusive case.
+where $\nu$ is the invariant measure of the induced projective flow, $Q$ is the drift of $\log\|\digamma_{\mathrm{coc},t}x\|$ at $t=0$ computed by the Itô formula, and the formula is the specialisation of the Furstenberg formula to the diffusive case.
 
-*Proof (sketch).* The flow is linear by the linearity of the equation; the integrability of $\log^+\|\Phi(1,\omega)\|$ follows from the Gaussian moment bounds of the solution; the projective flow $\pi(X_t)$ is a diffusion on $\mathbb{P}^{d-1}$ whose generator is computed by the Itô formula applied to $u=X/\|X\|$, and the Furstenberg formula is the ergodic average of $\log(\|\Phi(1,\omega)x\|/\|x\|)$ against the invariant measure of that diffusion; the computation of the drift gives $Q(x)$ above, the term $-\frac12\sum\langle B_jx,x\rangle^2$ arising from the Itô correction in the change to the unit vector.
+*Proof (sketch).* The flow is linear by the linearity of the equation; the integrability of $\log^+\|\digamma_{\mathrm{coc}}(1,\omega)\|$ follows from the Gaussian moment bounds of the solution; the projective flow $\pi(X_t)$ is a diffusion on $\mathbb{P}^{d-1}$ whose generator is computed by the Itô formula applied to $u=X/\|X\|$, and the Furstenberg formula is the ergodic average of $\log(\|\digamma_{\mathrm{coc}}(1,\omega)x\|/\|x\|)$ against the invariant measure of that diffusion; the computation of the drift gives $Q(x)$ above, the term $-\frac12\sum\langle B_jx,x\rangle^2$ arising from the Itô correction in the change to the unit vector.
 
 **Corollary (stability and the random spectrum).** The trivial solution of the linear stochastic equation is almost surely exponentially stable if and only if $\lambda_1<0$, the decay being bounded by $\exp((\lambda_1+\epsilon)t)$ for large $t$ when $\epsilon>0$ is small; the exponents control the random version of the Lyapunov stability of *Smooth Dynamical Systems*, in which the deterministic Lyapunov function is replaced by the linearisation along the random orbit and the exponential rates are those of the multiplicative ergodic theorem. The random invariant manifolds of the previous section then give the nonlinear stability near a random equilibrium.
 
@@ -217,7 +217,7 @@ A **pullback attractor** is a random compact set attracting every bounded set in
 | $h_\mu$ | entropy of the skew product |
 | $\mathbb{P}^{d-1}$, $\nu$ | projective space and its invariant measure |
 | $W^s(\omega,x)$, $W^u(\omega,x)$ | random stable and unstable manifolds |
-| $\Phi(t,\omega)$ | fundamental matrix of a linear stochastic flow |
+| $\digamma_{\mathrm{coc}}(t,\omega)$ | fundamental matrix of a linear stochastic flow |
 | $\mathrm{J}_t$ | Wiener shift |
 
 

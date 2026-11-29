@@ -123,13 +123,13 @@ $$
 
 **Corollary (the two summands).** For $F$ symmetric, the isomorphism sends $\operatorname{sym}^2V$ onto the symmetric endomorphisms with respect to $F$, of dimension $3$, and $\Lambda^2V$ onto the anti-self-adjoint endomorphisms, of dimension $1$.
 
-*Proof.* The adjoint of the map $\Phi(u\otimes v):w\mapsto F(v,w)u$ with respect to $F$ is $\Phi(v\otimes u)$, because
+*Proof.* The adjoint of the map $\digamma_{\mathrm{tns}}(u\otimes v):w\mapsto F(v,w)u$ with respect to $F$ is $\digamma_{\mathrm{tns}}(v\otimes u)$, because
 $$
-F(\Phi(u\otimes v)x,y)=F(v,x)F(u,y)=F(x,\Phi(v\otimes u)y).
+F(\digamma_{\mathrm{tns}}(u\otimes v)x,y)=F(v,x)F(u,y)=F(x,\digamma_{\mathrm{tns}}(v\otimes u)y).
 $$
 Hence the fixed tensors of the swap correspond to the self-adjoint operators and the anti-fixed ones to the anti-self-adjoint operators. The dimensions are those of the two eigenspaces.
 
-**Remark (the alternating case).** For $F$ alternating, the adjoint of $\Phi(u\otimes v)$ is $-\Phi(v\otimes u)$; the symmetric tensors correspond to the operators that are anti-self-adjoint for $F$, the Lie algebra $\mathfrak{sp}(2)$ of dimension $3$, and the alternating tensors to the scalars. **The decomposition $3+1$ is the same, but its interpretation as symmetric and anti-self-adjoint operators depends on the symmetry of the form.**
+**Remark (the alternating case).** For $F$ alternating, the adjoint of $\digamma_{\mathrm{tns}}(u\otimes v)$ is $-\digamma_{\mathrm{tns}}(v\otimes u)$; the symmetric tensors correspond to the operators that are anti-self-adjoint for $F$, the Lie algebra $\mathfrak{sp}(2)$ of dimension $3$, and the alternating tensors to the scalars. **The decomposition $3+1$ is the same, but its interpretation as symmetric and anti-self-adjoint operators depends on the symmetry of the form.**
 
 **Remark (what the choice of form changes).** The isomorphism $V\otimes V\cong\operatorname{End}(V)$ depends on $F$: two forms give two isomorphisms, and their composite is not the identity on the square. **Without a form there is only the canonical isomorphism $V\otimes V^{*}\cong\operatorname{End}(V)$**, which uses the duality and not a metric.
 
@@ -148,7 +148,7 @@ $$
 $$
 where $(F^{-1})_{ij}$ is the inverse matrix of $F_{ij}=F(e_i,e_j)$. The algebra $(V\otimes V,\cdot_F)$ is isomorphic to $\operatorname{End}(V)$ by the map
 $$
-\Phi_F(u\otimes v)=\bigl(w\mapsto F(v,w)u\bigr).
+\digamma_{\mathrm{tns},F}(u\otimes v)=\bigl(w\mapsto F(v,w)u\bigr).
 $$
 
 *Proof.* Bilinearity is clear. For associativity, both products
@@ -163,9 +163,9 @@ coincide. For the identity, compute against a basis vector,
 $$
 1_F\cdot(e_k\otimes v)=\sum_{i,j}(F^{-1})_{ij}F(e_j,e_k)e_i\otimes v=\sum_i\delta_{ik}e_i\otimes v=e_k\otimes v,
 $$
-and the same on the other side. For the isomorphism, $\Phi_F$ is the composite of the theorem of the previous section, hence bijective, and it is multiplicative:
+and the same on the other side. For the isomorphism, $\digamma_{\mathrm{tns},F}$ is the composite of the theorem of the previous section, hence bijective, and it is multiplicative:
 $$
-\Phi_F\bigl((u\otimes v)(u'\otimes v')\bigr)=F(v,u')\Phi_F(u'\otimes v')=\Phi_F(u\otimes v)\Phi_F(u'\otimes v').
+\digamma_{\mathrm{tns},F}\bigl((u\otimes v)(u'\otimes v')\bigr)=F(v,u')\digamma_{\mathrm{tns},F}(u'\otimes v')=\digamma_{\mathrm{tns},F}(u\otimes v)\digamma_{\mathrm{tns},F}(u'\otimes v').
 $$
 
 **Corollary (the identity is the inverse form).** In the standard basis with $F=I$, the identity is $e_1\otimes e_1+e_2\otimes e_2$; it is the symmetric tensor that corresponds to the identity matrix.
@@ -174,7 +174,7 @@ $$
 
 **Corollary (the two summands are not subalgebras).** The symmetric square is not closed under the twisted product, and neither is the alternating square; the product of two symmetric tensors is symmetric only when the corresponding symmetric matrices commute.
 
-*Proof.* Under $\Phi_F$ with $F$ symmetric, the symmetric square corresponds to the symmetric matrices, and the product of two symmetric matrices is symmetric exactly when they commute: $(AC)^{T}=C^{T}A^{T}=CA$, which equals $AC$ exactly when $AC=CA$. It is not symmetric in general: for
+*Proof.* Under $\digamma_{\mathrm{tns},F}$ with $F$ symmetric, the symmetric square corresponds to the symmetric matrices, and the product of two symmetric matrices is symmetric exactly when they commute: $(AC)^{T}=C^{T}A^{T}=CA$, which equals $AC$ exactly when $AC=CA$. It is not symmetric in general: for
 $$
 A=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad C=\begin{pmatrix}0&1\\1&1\end{pmatrix},
 $$

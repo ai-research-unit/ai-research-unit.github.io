@@ -222,10 +222,10 @@ The inner derivations are the adjoint action of $\mathfrak{sl}_2$ on $M_2$; the 
 
 ## The Automorphisms
 
-**Definition.** An **automorphism** of $M_4$ is an invertible linear map $\Phi$ with
+**Definition.** An **automorphism** of $M_4$ is an invertible linear map $\digamma_{\mathrm{cnj}}$ with
 
 $$
-\Phi(XY)=\Phi(X)\Phi(Y).
+\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(X)\digamma_{\mathrm{cnj}}(Y).
 $$
 
 The automorphisms form the group $\operatorname{Aut}(M_4)$.
@@ -238,19 +238,19 @@ $$
 \dim_\mathbb{C}=15.
 $$
 
-**Proof.** The automorphism sends the matrix units to a set of matrix units of the same type: a complete system of $4\times4$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\Phi(X)=SXS^{-1}$ for some $S\in GL_4$, and the matrix $S$ is determined up to a scalar by the centre theorem. The group is $PGL_4$, of dimension $16-1=15$.
+**Proof.** The automorphism sends the matrix units to a set of matrix units of the same type: a complete system of $4\times4$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\digamma_{\mathrm{cnj}}(X)=SXS^{-1}$ for some $S\in GL_4$, and the matrix $S$ is determined up to a scalar by the centre theorem. The group is $PGL_4$, of dimension $16-1=15$.
 
 **The inner automorphisms.** The conjugation
 
 $$
-\Phi_S(X)=SXS^{-1}
+\digamma_{\mathrm{cnj},S}(X)=SXS^{-1}
 $$
 
-is an automorphism for every $S\in GL_4$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\Phi_S$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_4$.
+is an automorphism for every $S\in GL_4$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\digamma_{\mathrm{cnj},S}$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_4$.
 
 **There are no outer automorphisms.** For the complex algebra $M_4(\mathbb{C})$, the outer automorphism group is trivial. The "outer" operations that appear in the theory are not complex-linear automorphisms:
 
-- the **transpose** $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\Phi(XY)=\Phi(Y)\Phi(X)$;
+- the **transpose** $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(Y)\digamma_{\mathrm{cnj}}(X)$;
 - the **conjugate transpose** $X\mapsto X^*$ is a conjugate-linear anti-automorphism;
 - the **entrywise conjugation** $X\mapsto\bar X$ is a conjugate-linear automorphism.
 
@@ -282,7 +282,7 @@ $$
 L_{a}R_{a^{-1}}(X)=aXa^{-1}
 $$
 
-is the inner automorphism $\Phi_a$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners in general: it preserves each corner line exactly when $a$ is diagonal in the frame, and a permutation matrix permutes the spectral lines.
+is the inner automorphism $\digamma_{\mathrm{cnj},a}$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners in general: it preserves each corner line exactly when $a$ is diagonal in the frame, and a permutation matrix permutes the spectral lines.
 
 **The two-sided operator and the Peirce table.** The two-sided operator acts on the two-sided Peirce table of *The Rank-Two Split of $M_4(\mathbb{C})$* by transforming the row index with $a$ and the column index with $b$. For the rank-two split with $\Pi=P_+$, the two-sided operator with block-diagonal $a,b$ preserves the four corners; the two-sided operator with off-diagonal $a$ or $b$ mixes the corners. The mass block $\mathcal{B}$ is carried to the corner determined by the row of $a$ and the column of $b$.
 

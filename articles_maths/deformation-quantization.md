@@ -21,7 +21,7 @@ $$
 a *_h b = ab + \sum_{n\geq1} h^n\,\mu_n(a,b), \qquad \mu_n : A\times A \to A \ \text{bilinear},
 $$
 
-which is associative and has unit $1$. Two deformations $*_h$ and $*'_h$ are **equivalent** if there is a $k[[h]]$-linear algebra isomorphism $\Phi = \mathrm{id} + \sum_{n\geq1}h^n\digamma_{\mathrm{map},n}$ between them.
+which is associative and has unit $1$. Two deformations $*_h$ and $*'_h$ are **equivalent** if there is a $k[[h]]$-linear algebra isomorphism $\digamma_{\mathrm{qnt}} = \mathrm{id} + \sum_{n\geq1}h^n\digamma_{\mathrm{map},n}$ between them.
 
 **Definition.** The deformation is **trivial** if it is equivalent to the constant deformation $\mu_n = 0$ for $n\geq1$, and **infinitesimal** if it is truncated at first order, that is, if it is given by a single bilinear map $\mu_1$ on $A$.
 

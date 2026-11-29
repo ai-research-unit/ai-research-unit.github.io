@@ -74,9 +74,9 @@ and it is positive semidefinite exactly when $A$ and $B$ are both positive semid
 
 ## The Completely Positive Reading
 
-**The map.** For fixed $A$ the map $\Phi_A(X)=AXA^{*}$ is completely positive with the single Kraus operator $A$, and its Choi matrix has rank one.
+**The map.** For fixed $A$ the map $\digamma_{\mathrm{tsd},A}(X)=AXA^{*}$ is completely positive with the single Kraus operator $A$, and its Choi matrix has rank one.
 
-**The distinction that matters.** The Choi matrix of $\Phi_A$ and the Hilbert–Schmidt representative $T_{A,A^{*}}$ are different objects: they differ by a partial transpose and a realignment. The Choi matrix has rank one, the representative has rank $(\operatorname{rank}A)^2$, and the representative is generally not positive. Complete positivity of the map does not imply positivity of its Hilbert–Schmidt matrix.
+**The distinction that matters.** The Choi matrix of $\digamma_{\mathrm{tsd},A}$ and the Hilbert–Schmidt representative $T_{A,A^{*}}$ are different objects: they differ by a partial transpose and a realignment. The Choi matrix has rank one, the representative has rank $(\operatorname{rank}A)^2$, and the representative is generally not positive. Complete positivity of the map does not imply positivity of its Hilbert–Schmidt matrix.
 
 **The consequence.** The positive elements of the two-sided family are the Hermitian pairs $T_{A,B}$ with $A,B$ of the same sign, and they are not the Kraus-rank-one maps. The two notions coincide only in the scalar case.
 

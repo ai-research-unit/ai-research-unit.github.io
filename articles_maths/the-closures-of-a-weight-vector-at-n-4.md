@@ -14,7 +14,7 @@
 
 ## The Closure of a Weight Vector
 
-**Definition.** For a nonzero $X$ in the algebra, the closure is the span of the orbit $\{\Phi_q(X)\}$.
+**Definition.** For a nonzero $X$ in the algebra, the closure is the span of the orbit $\{\digamma_{\mathrm{cnj},q}(X)\}$.
 
 **Proposition.** If $X$ lies in $V_k$ and is nonzero, its closure is $V_k$, whatever its weight.
 
@@ -112,7 +112,7 @@ At order two there are two closures, of dimensions $1$ and $3$; the continuous f
 
 | Symbol | Meaning |
 |---|---|
-| closure of $X$ | the span of $\Phi_q(X)$ over the copy |
+| closure of $X$ | the span of $\digamma_{\mathrm{cnj},q}(X)$ over the copy |
 | $V_0\subset V_0\oplus V_1\subset\dots$ | the chain of sums |
 | $1,4,9,16$ | its dimensions |
 | $\mathbb{P}^{1}$, $\mathbb{P}^{3}$ | the parameters of the minimal left ideals |

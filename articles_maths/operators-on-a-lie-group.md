@@ -15,7 +15,7 @@ The article assumes the definition and the elementary structure of a Lie group f
 
 **Definition.** A **smooth operator** on $G$ is a smooth map $G \to G$. The smooth operators form a monoid under composition, and its group of invertibles is the group $\operatorname{Diff}(G)$ of diffeomorphisms of $G$ onto itself.
 
-**Proposition.** The left and the right translations $L_g(h) = gh$ and $R_g(h) = hg$ are diffeomorphisms, the inversion $\iota$ is a diffeomorphism, and the inner automorphisms $\Psi_g = L_gR_{g^{-1}}$ are diffeomorphisms and Lie group automorphisms.
+**Proposition.** The left and the right translations $L_g(h) = gh$ and $R_g(h) = hg$ are diffeomorphisms, the inversion $\iota$ is a diffeomorphism, and the inner automorphisms $\digamma_{\mathrm{tsd},g} = L_gR_{g^{-1}}$ are diffeomorphisms and Lie group automorphisms.
 
 *Proof.* These are the statements of *Lie Groups*; the inverse of $L_g$ is $L_{g^{-1}}$, and the smoothness of the group operations makes each map smooth with smooth inverse.
 
@@ -183,7 +183,7 @@ A Lie group carries the monoid of its smooth self-maps, whose units are the diff
 |---|---|
 | $G$, $e$, $\mathrm{G} = \operatorname{Lie}(G)$ | a Lie group, its identity and its Lie algebra |
 | $\operatorname{Diff}(G)$ | the group of diffeomorphisms of $G$ |
-| $L_g$, $R_g$, $\Psi_g = L_gR_{g^{-1}}$ | left translation, right translation and inner automorphism |
+| $L_g$, $R_g$, $\digamma_{\mathrm{tsd},g} = L_gR_{g^{-1}}$ | left translation, right translation and inner automorphism |
 | $C^\infty(G)$ | the algebra of smooth functions, with the action $L_gf(x) = f(g^{-1}x)$ |
 | $D_L(G)$, $D_R(G)$ | the left- and right-invariant operators |
 | $X_{\mathrm{lift}}$ | the left-invariant vector field determined by $X$ |

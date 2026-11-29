@@ -275,7 +275,7 @@ $$
 
 of complex dimension $24$.
 
-**Proof.** An automorphism sends the matrix units to a complete system of matrix units; any two complete systems are conjugate by an invertible matrix (Skolem–Noether for central simple algebras), so $\Phi(X)=gXg^{-1}$. The matrix $g$ is determined up to a scalar by the centre theorem, which gives $PGL_5$; the dimension is $25-1=24$.
+**Proof.** An automorphism sends the matrix units to a complete system of matrix units; any two complete systems are conjugate by an invertible matrix (Skolem–Noether for central simple algebras), so $\digamma_{\mathrm{cnj}}(X)=gXg^{-1}$. The matrix $g$ is determined up to a scalar by the centre theorem, which gives $PGL_5$; the dimension is $25-1=24$.
 
 **Corollary.** The inner automorphism by $g$ is the two-sided operator $L_{g}R_{g^{-1}}$; it sends the line $A_{kl}$ to the line $gA_{kl}g^{-1}$. It preserves each of the five Peirce lines only when $g$ is diagonal in the frame, and it permutes them when $g$ is monomial.
 

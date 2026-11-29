@@ -114,11 +114,11 @@ $$
 
 ## The Automorphisms
 
-**Theorem.** For $g\in\mathrm{O}(2)$ the map $\Phi_{g}(X)=gXg^{\mathsf T}$ is an automorphism of the Jordan algebra, and every automorphism is of this form.
+**Theorem.** For $g\in\mathrm{O}(2)$ the map $\digamma_{\mathrm{cnj},g}(X)=gXg^{\mathsf T}$ is an automorphism of the Jordan algebra, and every automorphism is of this form.
 
 **Proof.** The map is linear, respects the symmetrised product because $g$ is invertible, and multiplies the norm by $\det(g)^{2}=1$. For the converse, an automorphism preserves the unit and the trace form, hence permutes the idempotents and acts on the scalar-free plane as an orthogonal map, which gives $g$ up to sign.
 
-**Corollary.** $\operatorname{Aut}(\operatorname{Sym}_2)\cong\mathrm{O}(2)$, of dimension $1$, and the kernel of $g\mapsto\Phi_{g}$ is $\{\pm I\}$.
+**Corollary.** $\operatorname{Aut}(\operatorname{Sym}_2)\cong\mathrm{O}(2)$, of dimension $1$, and the kernel of $g\mapsto\digamma_{\mathrm{cnj},g}$ is $\{\pm I\}$.
 
 **Proof.** The two matrices $g$ and $-g$ give the same map, and every rotation and every reflection of the plane gives one automorphism.
 
@@ -158,7 +158,7 @@ In the coordinates $\alpha I+u$ the product is the spin factor product of the sc
 | $\operatorname{Sym}_2(\mathbb{R})$ | the symmetric matrices, a Jordan algebra |
 | $V$ | the traceless plane, the vector part of the spin factor |
 | $\operatorname{tr},\det$ | the generic trace and the generic norm |
-| $\Phi_{g}$ | the automorphism $X\mapsto gXg^{\mathsf T}$ |
+| $\digamma_{\mathrm{cnj},g}$ | the automorphism $X\mapsto gXg^{\mathsf T}$ |
 | $\mathrm{GO}(2)$ | the structure group, the conformal orthogonal group |
 | $e,f$ | a Jordan frame, $e+f=I$ |
 

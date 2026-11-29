@@ -234,7 +234,7 @@ so $\mathfrak{sl}_3\to\operatorname{Der}(M_3)$ is an isomorphism of Lie algebras
 
 ## The Automorphisms
 
-**Definition.** An **automorphism** of $M_3$ is an invertible linear map $\Phi$ with $\Phi(XY)=\Phi(X)\Phi(Y)$.
+**Definition.** An **automorphism** of $M_3$ is an invertible linear map $\digamma_{\mathrm{cnj}}$ with $\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(X)\digamma_{\mathrm{cnj}}(Y)$.
 
 **Theorem (Skolem–Noether).** Every automorphism of $M_3(\mathbb{C})$ is inner:
 
@@ -244,13 +244,13 @@ $$
 \dim_\mathbb{C}=8.
 $$
 
-**Proof.** The automorphism sends the matrix units to a complete system of $3\times3$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\Phi(X)=SXS^{-1}$ for some $S\in GL_3$, and $S$ is determined up to a scalar by the centre theorem. The group is $PGL_3$, of dimension $9-1=8$.
+**Proof.** The automorphism sends the matrix units to a complete system of $3\times3$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\digamma_{\mathrm{cnj}}(X)=SXS^{-1}$ for some $S\in GL_3$, and $S$ is determined up to a scalar by the centre theorem. The group is $PGL_3$, of dimension $9-1=8$.
 
-**The inner automorphisms.** The conjugation $\Phi_S(X)=SXS^{-1}$ is an automorphism for every $S\in GL_3$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\Phi_S$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_3$.
+**The inner automorphisms.** The conjugation $\digamma_{\mathrm{cnj},S}(X)=SXS^{-1}$ is an automorphism for every $S\in GL_3$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\digamma_{\mathrm{cnj},S}$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_3$.
 
 **There are no complex-linear outer automorphisms.** The "outer" operations that appear in the theory are not complex-linear automorphisms:
 
-- the **transpose** $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\Phi(XY)=\Phi(Y)\Phi(X)$;
+- the **transpose** $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(Y)\digamma_{\mathrm{cnj}}(X)$;
 - the **conjugate transpose** $X\mapsto X^*$ is a conjugate-linear anti-automorphism;
 - the **entrywise conjugation** $X\mapsto\bar X$ is a conjugate-linear automorphism.
 
@@ -282,7 +282,7 @@ $$
 L_{a}R_{a^{-1}}(X)=aXa^{-1}
 $$
 
-is the inner automorphism $\Phi_a$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners; it permutes the spectral lines only when $a$ is diagonal in the frame.
+is the inner automorphism $\digamma_{\mathrm{cnj},a}$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners; it permutes the spectral lines only when $a$ is diagonal in the frame.
 
 **The two-sided operator and the coarse Peirce table.** For the rank-two split with $\Pi=Q$, the two-sided operator with block-diagonal $a,b$ preserves the four corners; the two-sided operator with off-diagonal $a$ or $b$ mixes the corners. The mass block $uv$ is carried to the corner determined by the row of $a$ and the column of $b$.
 

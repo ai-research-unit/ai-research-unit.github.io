@@ -128,12 +128,12 @@ the null set is the radical, it is a subspace of $A$, and $h$ is positive defini
 **Theorem.** Let $\ell : A \to R$ be $R$-linear and let $h_{\ell}(x,y) = \ell(y^{*}x)$ be the corresponding compatible form. Then
 
 $$
-\boxed{\;h_{\ell}(x,x) = \ell(x^{*}x) = \ell(\Psi(x,x))\;} ,
+\boxed{\;h_{\ell}(x,x) = \ell(x^{*}x) = \ell(\digamma_{\mathrm{hfm}}(x,x))\;} ,
 $$
 
-with $\Psi$ the $A$-valued form of *Hermitian Forms on a Sesqualgebra*, and consequently $h_{\ell}$ is positive semi-definite if and only if $\ell$ is nonnegative on the algebraic cone $C(A)$ of the Hermitian squares, and positive definite if and only if $\ell$ is strictly positive on the nonzero elements of $C(A)$.
+with $\digamma_{\mathrm{hfm}}$ the $A$-valued form of *Hermitian Forms on a Sesqualgebra*, and consequently $h_{\ell}$ is positive semi-definite if and only if $\ell$ is nonnegative on the algebraic cone $C(A)$ of the Hermitian squares, and positive definite if and only if $\ell$ is strictly positive on the nonzero elements of $C(A)$.
 
-*Proof.* The diagonal is $h_{\ell}(x,x) = \ell(x^{*}x)$ by the definition, and $x^{*}x = \Psi(x,x)$ is the diagonal of the $A$-valued form. A finite sum $\sum_{i}x_{i}^{*}x_{i}$ of Hermitian squares has $\ell$-value $\sum_{i}\ell(x_{i}^{*}x_{i})$ by the additivity of $\ell$, so $\ell \geq 0$ on all the squares is equivalent to $\ell \geq 0$ on the cone they generate, which is the positive semi-definite case read at the two equal arguments. For the definite case, $h_{\ell}(x,x) > 0$ for every $x \neq 0$ says $\ell(x^{*}x) > 0$ for every $x \neq 0$; a nonzero element $c = \sum_i x_i^{*}x_i$ of the cone has at least one $x_i \neq 0$, so $\ell(c) \geq \ell(x_i^{*}x_i) > 0$, and conversely the strict positivity on the cone restricts to the nonzero squares.
+*Proof.* The diagonal is $h_{\ell}(x,x) = \ell(x^{*}x)$ by the definition, and $x^{*}x = \digamma_{\mathrm{hfm}}(x,x)$ is the diagonal of the $A$-valued form. A finite sum $\sum_{i}x_{i}^{*}x_{i}$ of Hermitian squares has $\ell$-value $\sum_{i}\ell(x_{i}^{*}x_{i})$ by the additivity of $\ell$, so $\ell \geq 0$ on all the squares is equivalent to $\ell \geq 0$ on the cone they generate, which is the positive semi-definite case read at the two equal arguments. For the definite case, $h_{\ell}(x,x) > 0$ for every $x \neq 0$ says $\ell(x^{*}x) > 0$ for every $x \neq 0$; a nonzero element $c = \sum_i x_i^{*}x_i$ of the cone has at least one $x_i \neq 0$, so $\ell(c) \geq \ell(x_i^{*}x_i) > 0$, and conversely the strict positivity on the cone restricts to the nonzero squares.
 
 ### The Properness Certificate
 

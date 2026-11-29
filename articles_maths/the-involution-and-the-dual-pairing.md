@@ -55,23 +55,23 @@ $$
 B(\mathrm{J} x, \mathrm{J} y) = B(x, y) \qquad (x, y \in E).
 $$
 
-When $B$ is non-degenerate it induces the operator $\Phi : E \to F$ by
+When $B$ is non-degenerate it induces the operator $\digamma_{\mathrm{pai}} : E \to F$ by
 
 $$
-B(x, y) = \langle x, \Phi y\rangle ,
+B(x, y) = \langle x, \digamma_{\mathrm{pai}} y\rangle ,
 $$
 
 and compatibility is the intertwining of the two involutions.
 
-**Theorem (compatibility is intertwining, linear case).** Let $\mathrm{J} = T$ be linear and let $B$ be a non-degenerate bilinear form on $E$ with induced isomorphism $\Phi : E \to F$, $B(x,y) = \langle x, \Phi y\rangle$. Then
+**Theorem (compatibility is intertwining, linear case).** Let $\mathrm{J} = T$ be linear and let $B$ be a non-degenerate bilinear form on $E$ with induced isomorphism $\digamma_{\mathrm{pai}} : E \to F$, $B(x,y) = \langle x, \digamma_{\mathrm{pai}} y\rangle$. Then
 
 $$
-\boxed{\;B(Tx, Ty) = B(x, y) \ \text{for all } x, y \iff \Phi\,T = T^{t}\,\Phi\;} ,
+\boxed{\;B(Tx, Ty) = B(x, y) \ \text{for all } x, y \iff \digamma_{\mathrm{pai}}\,T = T^{t}\,\digamma_{\mathrm{pai}}\;} ,
 $$
 
 so a bilinear form is $T$-compatible exactly when its induced operator intertwines $T$ with the transposed involution.
 
-**Proof.** $B(Tx, Ty) = \langle Tx, \Phi Ty\rangle = \langle x, T^{t}\Phi Ty\rangle$ by the defining relation of the transposed involution, and $B(x,y) = \langle x, \Phi y\rangle$; non-degeneracy of the pairing gives $T^{t}\Phi T = \Phi$, which, multiplied on the right by $T$ and using $T^{2} = \mathrm{id}$, is $\Phi T = T^{t}\Phi$.
+**Proof.** $B(Tx, Ty) = \langle Tx, \digamma_{\mathrm{pai}} Ty\rangle = \langle x, T^{t}\digamma_{\mathrm{pai}} Ty\rangle$ by the defining relation of the transposed involution, and $B(x,y) = \langle x, \digamma_{\mathrm{pai}} y\rangle$; non-degeneracy of the pairing gives $T^{t}\digamma_{\mathrm{pai}} T = \digamma_{\mathrm{pai}}$, which, multiplied on the right by $T$ and using $T^{2} = \mathrm{id}$, is $\digamma_{\mathrm{pai}} T = T^{t}\digamma_{\mathrm{pai}}$.
 
 **Remark (the antilinear case and Hermitian forms).** If $\mathrm{J}$ is antilinear then $\mathrm{J}^{t}$ is antilinear, and a bilinear form cannot be expressed by the intertwining above, because the relation would equate a linear and a conjugate-linear functional in each slot. The correct object in that case is a **sesquilinear** form $h$ on $E$, linear in the first argument and $\varsigma$-semilinear in the second, for which compatibility $h(\mathrm{J} x, \mathrm{J} y) = h(x, y)$ is equivalent to the induced semilinear map intertwining $\mathrm{J}$ with $\mathrm{J}^{t}$ up to the scalar involution. The sesquilinear and Hermitian forms are the subject of Part III and are named here, not developed.
 
@@ -108,8 +108,8 @@ For a dual pair $\langle E, F\rangle$ and a $\varsigma$-semilinear involution $\
 | $\langle\mathrm{J} x, \mathrm{J}^{t} y\rangle = \varsigma\langle x, y\rangle$ | Invariance of the pairing |
 | $E^{\mathrm{J}}$, $E^{-}$ | Fixed and negated parts |
 | $(E^{-})^{\circ}$, $(E^{\mathrm{J}})^{\circ}$ | Annihilators, the summands of $F$ |
-| $B$, $\Phi$ | Compatible form and its induced operator |
-| $\Phi T = T^{t}\Phi$ | Intertwining, compatibility of a bilinear form (linear case) |
+| $B$, $\digamma_{\mathrm{pai}}$ | Compatible form and its induced operator |
+| $\digamma_{\mathrm{pai}} T = T^{t}\digamma_{\mathrm{pai}}$ | Intertwining, compatibility of a bilinear form (linear case) |
 | $(\mathrm{J}^{t})^{t} = \mathrm{J}$ | Symmetry in the reflexive case |
 
 ## Further Reading

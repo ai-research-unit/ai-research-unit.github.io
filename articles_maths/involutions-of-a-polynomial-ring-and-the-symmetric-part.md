@@ -35,7 +35,7 @@ $$
 
 Conversely every pair $(a,b)$ with these two conditions and $\sigma^2 = \mathrm{id}$ determines an affine involution, $(\sum a_i x^i)^{\sigma,f} = \sum \sigma(a_i)(ax+b)^i$.
 
-**Proof.** Let $\Phi$ be the twisted evaluation. Then $\Phi^2(x) = \Phi(ax+b) = \sigma(a)\Phi(x)+\sigma(b) = \sigma(a)a\,x + \sigma(a)b + \sigma(b)$; the square is the identity on $x$ exactly when $\sigma(a)a = 1$ and $\sigma(a)b+\sigma(b) = 0$, and on the coefficients it is $\sigma^2 = \mathrm{id}$. The converse is the same computation.
+**Proof.** Let $\digamma_{\mathrm{ivl}}$ be the twisted evaluation. Then $\digamma_{\mathrm{ivl}}^2(x) = \digamma_{\mathrm{ivl}}(ax+b) = \sigma(a)\digamma_{\mathrm{ivl}}(x)+\sigma(b) = \sigma(a)a\,x + \sigma(a)b + \sigma(b)$; the square is the identity on $x$ exactly when $\sigma(a)a = 1$ and $\sigma(a)b+\sigma(b) = 0$, and on the coefficients it is $\sigma^2 = \mathrm{id}$. The converse is the same computation.
 
 **Corollary (the two basic affine cases).** The affine involution $x \mapsto -x+b$ is the case $a = -1$, for which $\sigma(a)b+\sigma(b) = -b+\sigma(b)$ vanishes exactly when $b$ is fixed; the identity is the case $a = 1$ and $b$ with $2b = 0$. When $2$ is invertible in $R$, the affine involutions are exactly $x \mapsto -x+b$ with $b \in R^\sigma$, together with the identity.
 

@@ -37,7 +37,7 @@ with $\dim M^{(\alpha)}=1$ for the $n(n-1)$ nontrivial characters. In the langua
 **The roots are the $n(n-1)$ differences of the coordinate characters, and they form the system $A_{n-1}$.** Write $\epsilon_i$ for the character $t\mapsto t_i$ and $\alpha_{ij}=\epsilon_i-\epsilon_j$. Then
 
 $$
-\Phi=\{\alpha_{ij}: i\ne j\},\qquad |\Phi|=n(n-1),\qquad \Phi^{+}=\{\alpha_{ij}: i<j\},\qquad |\Phi^{+}|=\frac{n(n-1)}{2}.
+\digamma_{\mathrm{rtsys}}=\{\alpha_{ij}: i\ne j\},\qquad |\digamma_{\mathrm{rtsys}}|=n(n-1),\qquad \digamma_{\mathrm{rtsys}}^{+}=\{\alpha_{ij}: i<j\},\qquad |\digamma_{\mathrm{rtsys}}^{+}|=\frac{n(n-1)}{2}.
 $$
 
 The roots are the weights of the adjoint action, and the root space of $\alpha_{ij}$ is $\mathbb{C}E_{ij}$. The system is irreducible of rank $n-1$, the Weyl group is the symmetric group $S_n$, and the positive roots are the ones with $i<j$ in the chosen order.
@@ -120,7 +120,7 @@ The diagonal subalgebra $\mathfrak{h}$ has dimension $n$ and is a maximal torus;
 | $\chi_{ij}(T)=t_i/t_j$ | the weight of the line $\mathbb{C}E_{ij}$ |
 | $M^{(\alpha)}$ | the weight space of the character $\alpha$ |
 | $\alpha_{ij}=\epsilon_i-\epsilon_j$ | a root, with $\epsilon_i$ the character $t\mapsto t_i$ |
-| $\Phi^{+}$ | the positive roots $\alpha_{ij}$ with $i<j$, $n(n-1)/2$ of them |
+| $\digamma_{\mathrm{rtsys}}^{+}$ | the positive roots $\alpha_{ij}$ with $i<j$, $n(n-1)/2$ of them |
 | $S_{ij}=E_{ij}+E_{ji}$ | the symmetric line of a transposed pair |
 | $K_{ij}=E_{ij}-E_{ji}$ | the antisymmetric line of a transposed pair |
 | $A_{kl}=P_kM_nP_l$ | the Peirce line, equal to $\mathbb{C}E_{kl}$ at the coordinate flag |

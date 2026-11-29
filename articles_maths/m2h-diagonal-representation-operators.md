@@ -134,7 +134,7 @@ the plain ($\sigma_{1}=\sigma_{2}=1$), quaternionic ($\sigma_{1}=\sigma_{2}=\nat
 
 **The quaternionic two-sided operator is conformal.** The main one is
 $$
-\Phi_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{\natural},
+\digamma_{\mathrm{cnj},\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{\natural},
 $$
 and it is blockwise the quaternionic two-sided operator $x\mapsto uxu^{\natural}$. Since $u^{\natural}u=N(u)$ is a real scalar,
 $$
@@ -144,7 +144,7 @@ so the operator is a **conformal** map of the quaternionic norm, with factor $N(
 
 **The invariant cone.** On the Hermitian subspace $\mathbb{B}_{\Psi}$ the Hermitian pair
 $$
-\Phi_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*},\qquad \tilde X^{*}=\tilde X,
+\digamma_{\mathrm{cnj},\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*},\qquad \tilde X^{*}=\tilde X,
 $$
 is again Hermitian, because $(\tilde Q\tilde X\tilde Q^{*})^{*}=\tilde Q\tilde X^{*}\tilde Q^{*}$, and positive definite when $\tilde Q$ is invertible, because each block is a positive quaternionic operator. So the group of invertibles acts on the open cone of positive Hermitian elements, and this action is the conformal action of the category on the Minkowski space of inertia $(1,3)$ of the norms section of the general article.
 
@@ -356,7 +356,7 @@ because one index can serve both blocks, and this is why the bound is four and n
 | $\mathsf K=\mathsf K_{+}\oplus\mathsf K_{-}$ | the Kronecker display, two $16\times16$ real blocks | this article |
 | $c$ | the coefficient array, block diagonal in the split index | this article |
 | $\ell(M)$ | the length, at most four | this article |
-| $\Phi_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{\natural}$ | the quaternionic two-sided operator, conformal | this article |
+| $\digamma_{\mathrm{cnj},\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{\natural}$ | the quaternionic two-sided operator, conformal | this article |
 | $N(u)=uu^{\natural}$ | the quaternion norm | *$M_{2}(\mathbb{H})$ Diagonal Representation* |
 | $\{\pm1,\pm j\}$ | the kernel of the two-sided operator | this article |
 | $\mathbb{B}_{\Psi}$ | the Hermitian subspace, the Minkowski space of inertia $(1,3)$ | *Split-Biquaternion Algebra* |
