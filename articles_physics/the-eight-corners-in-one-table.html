@@ -74,7 +74,7 @@
 <p><strong>The claim.</strong> The section has eight corners, and each is specified by the same four things: the coordinates moved and how far, the theory that results, the result it reproduces, and the effect it cannot produce. Written in one table, the lattice becomes a lookup: a reader with an observable in hand can read off which corner computes it and how large that corner's error is.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;8\ \text{corners},\quad 3\ \text{of them exact or near-exact},\quad 1\ \text{without an error bar},\quad \text{and } 2\ \text{pairs of limits that do not commute}\;}
+\boxed{\;8\ \text{corners},\quad 4\ \text{kinds of error bar},\quad 1\ \text{corner with none},\quad \text{and } 2\ \text{pairs of limits that do not commute}\;}
 $$</p>
 <p><strong>What the table is for.</strong> Not for reference alone. Two of the numbers in the last section of this article — the proton radius and the hadronic vacuum polarisation — show that a single measured quantity can require three or four corners at once, and that the accuracy of the answer is set by the <em>worst</em> corner used, not by the best.</p>
 <h2 id="the-table">The Table</h2>
@@ -100,7 +100,7 @@ $$</p>
 </tr>
 <tr>
 <td>2</td>
-<td>$\hbar\to0$</td>
+<td>$\frac{h}{2\pi}\to0$</td>
 <td>classical field equations; Dirac as a spinning particle</td>
 <td>$g=2$; Proca and KG dispersion; tree widths</td>
 <td>$\alpha/\pi\approx2.3\times10^{-3}$</td>
@@ -108,7 +108,7 @@ $$</p>
 </tr>
 <tr>
 <td>3</td>
-<td>$\hbar\to0$, then $v/c\to0$</td>
+<td>$\frac{h}{2\pi}\to0$, then $v/c\to0$</td>
 <td>Newton with spin; Pauli then Schrödinger</td>
 <td>Thomas factor $\tfrac12$; Bohr spectrum; $j$-splitting</td>
 <td>$10^{-5}$ from $v^2/c^2$, $10^{-3}$ from the loop</td>
@@ -119,16 +119,16 @@ $$</p>
 <td>$v/c\to0$</td>
 <td>NRQED</td>
 <td>Lamb shift; hyperfine; $a_e$ to twelve digits</td>
-<td>$(Z\alpha)^2$, beaten by $e^{-2mr}$</td>
+<td>$(Z\alpha)^2$ for the bound-state series, beaten by $e^{-2mr}$; $a_e$ is set by the $\alpha$ series</td>
 <td>pairs; positronium; running above $2m_e$</td>
 </tr>
 <tr>
 <td>5</td>
-<td>$\hbar\to0$, $\partial S$ large</td>
+<td>$\frac{h}{2\pi}\to0$, $\partial S$ large</td>
 <td>Hamilton–Jacobi with BMT; WKB; eikonal</td>
 <td>Bohr–Sommerfeld; Born limit; storage-ring precession</td>
 <td>$\epsilon\sim Z\alpha$</td>
-<td>tunnelling; non-stationary paths; caustics</td>
+<td>tunnelling; non-stationary paths; caustics beyond one Airy repair</td>
 </tr>
 <tr>
 <td>6</td>
@@ -156,35 +156,36 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
+<p><strong>Case 1's row is the display, and the section's Case 1 article is a restriction of it.</strong> The row says <em>everything</em> because the display is the whole theory. <a href="relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html">Relativistic Quantum Theory</a> takes Case 1's two expansions, moves neither coordinate, and cuts the field content to one species instead, so its own ledger reads five rows kept, three borrowed and forty-one absent, and its refusals are scope statements and not error bars. The two readings agree on the coordinates and differ on the content, which is the section's third kind of move.</p>
 <h2 id="the-eight-modified-lagrangians">The Eight Modified Lagrangians</h2>
 <p><strong>One display per case, each made from the general expression by the move in its row.</strong> The general object is $\mathcal L^{(4)}$ of <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">the lattice</a>, forty-nine rows in eight lines.</p>
 <p><strong>Case 1, nothing moved.</strong> The general display itself.</p>
 <p>$$
 \mathcal L_1=\mathcal L^{(4)}
 $$</p>
-<p><strong>Case 2, $\hbar\to0$.</strong> No term is deleted: the loop corrections, which are corrections to coefficients and to Green's functions, are set to zero, and the expression stands at its tree value.</p>
+<p><strong>Case 2, $\frac{h}{2\pi}\to0$.</strong> No term is deleted: the loop corrections, which are corrections to coefficients and to Green's functions, are set to zero, and the expression stands at its tree value.</p>
 <p>$$
 \mathcal L_2=\mathcal L^{(4)}\Big|_{\text{tree}},\qquad g=2,\quad \beta(g)=0,\quad h\to\gamma\gamma=0
 $$</p>
-<p><strong>Case 3, $\hbar\to0$ then $v/c\to0$.</strong> The Dirac row becomes a Pauli row and the spin–orbit term carries the Thomas half.</p>
+<p><strong>Case 3, $\frac{h}{2\pi}\to0$ then $v/c\to0$.</strong> The Dirac row becomes a Pauli row and the spin–orbit term carries the Thomas half.</p>
 <p>$$
-\mathcal L_3=\psi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi+\mathcal O(v^4/c^4)
+\mathcal L_3=\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi+\mathcal O(v^4/c^4)
 $$</p>
 <p><strong>Case 4, $v/c\to0$ alone.</strong> The general fermion row, with the antiparticle integrated out and the coefficients matched.</p>
 <p>$$
-\mathcal L_4=\mathcal L_{\mathrm{NRQED}}=\psi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}+c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B+c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\psi-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}
+\mathcal L_4=\mathcal L_{\mathrm{NRQED}}=\tilde\Xi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}+c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B+c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\tilde\Xi-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}
 $$</p>
-<p><strong>Case 5, $\hbar\to0$ and $\partial S$ large.</strong> The density becomes a phase on one path; the Lagrangian survives only through its extremal value.</p>
+<p><strong>Case 5, $\frac{h}{2\pi}\to0$ and $\partial S$ large.</strong> The density becomes a phase on one path; the Lagrangian survives only through its extremal value.</p>
 <p>$$
-\mathcal L_5\;\longrightarrow\;S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,\qquad \chi(\mathbf b)=-\frac{1}{\hbar v}\int V\,dz
+\mathcal L_5\;\longrightarrow\;S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,\qquad \chi(\mathbf b)=-\frac{2\pi}{h v}\int V\,dz
 $$</p>
 <p><strong>Case 6, $p/\Lambda\to0$.</strong> The tower is deleted and the heavy field is replaced by its contact term.</p>
 <p>$$
-\mathcal L_6=\mathcal L^{(4)}+\sum_{d\ge5}\frac{C_i}{\Lambda^{d-4}}\mathcal O_i\;\xrightarrow{\ p/\Lambda\to0\ }\;\mathcal L^{(4)},\qquad \mathcal L\supset-\frac{G_F}{\sqrt2}\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr)\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr)
+\mathcal L_6=\mathcal L^{(4)}+\sum_{d\ge5}\frac{C_i}{\Lambda^{d-4}}\mathcal O_i\;\xrightarrow{\ p/\Lambda\to0\ }\;\mathcal L^{(4)},\qquad \mathcal L\supset-\frac{G_F}{\sqrt2}\bigl(\bar{\tilde\Xi}\gamma_\mu(1-\gamma_5)\tilde\Xi\bigr)\bigl(\bar{\tilde\Xi}\gamma_\mu(1-\gamma_5)\tilde\Xi\bigr)
 $$</p>
 <p><strong>Case 7, $1/N\to0$ and small gradients.</strong> The amplitude–phase split is exact and the quantum-potential term is the only thing dropped.</p>
 <p>$$
-\mathcal L_7=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{\hbar^2}{8m}\frac{(\nabla\rho)^2}{\rho}\;\longrightarrow\;-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho)
+\mathcal L_7=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{h^{2}}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho}\;\longrightarrow\;-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho)
 $$</p>
 <p><strong>Case 8, no expansion.</strong> Nothing is deleted and nothing is expanded; the $\theta$ line, absent as a row in unitary gauge, is a row here.</p>
 <p>$$
@@ -279,7 +280,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The measured value is $a_\mu=116592059(22)\times10^{-11}$.</strong> The prediction is $116591810(43)\times10^{-11}$ when the hadronic vacuum polarisation is taken from $e^+e^-$ data, which is a $4.2\sigma$ difference; and it moves towards the measurement when the same quantity is taken from the lattice, reducing the difference to about $1\sigma$.</p>
+<p><strong>The measured value is $a_\mu=116592059(22)\times10^{-11}$.</strong> The prediction is $116591810(43)\times10^{-11}$ when the hadronic vacuum polarisation is taken from $e^+e^-$ data, which is a $5.2\sigma$ difference ($249$ against $\sqrt{22^2+43^2}=48$, added in quadrature); and it moves towards the measurement when the same quantity is taken from the lattice, reducing the difference to about $1\sigma$.</p>
 <p><strong>Why this is the section's closing example.</strong> The disagreement is not between theory and experiment in any single corner. It is between two determinations of one non-perturbative quantity — the hadronic vacuum polarisation — which is case 8, the corner with no error bar. The most precise measurement in the section is therefore limited by the least controlled corner in it, and the four-corner assembly is what makes that visible. A reader who computes the QED loops to five loops and stops has computed the easy part.</p>
 <h2 id="the-scoreboard">The Scoreboard</h2>
 <p><strong>Best accuracy achieved, by corner, against what sets it.</strong></p>
@@ -345,7 +346,7 @@ $$</p>
 <li>The radius. $0.84\ \mathrm{fm}$, measured, and it limits a twelve-digit prediction.</li>
 <li>The muon. Four corners in one number.</li>
 <li>The hadronic vacuum polarisation. $6.9\times10^{-8}$, and the two determinations disagree.</li>
-<li>The significance. $4.2\sigma$ with data-driven input, about $1\sigma$ with lattice input.</li>
+<li>The significance. $5.2\sigma$ with data-driven input, about $1\sigma$ with lattice input.</li>
 <li>The conclusion. The worst corner sets the accuracy of the assembly.</li>
 </ol>
 <h2 id="summary">Summary</h2>
@@ -385,7 +386,7 @@ $$</p>
 <li><a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a>. The four requirements, corner by corner.</li>
 <li><a href="local-and-low-energy-the-derivative-cut.html">Local and Low Energy: The Derivative Cut</a>. Case 6, which supplies the matching coefficients the others use.</li>
 <li><a href="strong-field-the-non-perturbative-corner.html">Strong Field: The Non-Perturbative Corner</a>. Case 8, and why its error bar is missing.</li>
-<li><a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian</a>. Case 1, the origin of every arrow.</li>
+<li><a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>. Case 1, the origin of every arrow.</li>
 </ul>
       </div>
     </main>

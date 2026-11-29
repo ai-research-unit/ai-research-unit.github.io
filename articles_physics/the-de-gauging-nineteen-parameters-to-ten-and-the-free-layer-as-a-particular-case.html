@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case — Biquaternion Universe</title>
-  <meta name="description" content="The claim. The Complete Lagrangian is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen parameters. The Approximation…">
+  <meta name="description" content="The claim. The Complete Lagrangian Density of the Standard Model is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -71,7 +71,7 @@
       <div class="article-body">
         <h1 id="de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case"><strong>De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The claim.</strong> <a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian</a> is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen parameters. <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a> reaches its eight corners by moving six expansion coordinates, and every one of those moves preserves the parameter count. <em>Biquaternion Universe Force-Free</em> is reached by a move of a different kind — de-gauging, every coupling set to zero along the one ray that holds the masses — and that move does not preserve the count. It takes nineteen parameters to ten. <strong>The free layer is therefore a particular case of the general display, and not a corner of the lattice beside it.</strong></p>
+<p><strong>The claim.</strong> <a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a> is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen parameters. <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a> reaches its eight corners by moving six expansion coordinates, and every one of those moves preserves the parameter count. <em>Biquaternion Universe Force-Free</em> is reached by a move of a different kind — de-gauging, every coupling set to zero along the one ray that holds the masses — and that move does not preserve the count. It takes nineteen parameters to ten. <strong>The free layer is therefore a particular case of the general display, and not a corner of the lattice beside it.</strong></p>
 <p><strong>The general case has a name, and the name carries an order.</strong> The display is the dimension-four term of the SMEFT Lagrangian, so the sentence above is exact only once its order is printed: the free layer is a particular case of <strong>SMEFT at its leading order</strong>, reached by the ray from $\mathcal L^{(4)}$ and not from the tower. <a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian</a> states why the order is load-bearing — the tower above dimension four is blind to the couplings, so the truncation has to be taken first — and this article uses that result without restating it. <strong>"Particular case of the general display" and "particular case of SMEFT" are the same claim at two levels of naming</strong>, and the second is the one a reader arriving from the SMEFT category needs.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
@@ -247,8 +247,8 @@ $$</p>
 \mathcal L_{\mathrm{free}}=
 -\tfrac14\sum_{a}\varepsilon_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}F_{a,\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
-+\sum_f\bar\psi_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f\bigr)\psi_f
-+\tfrac12M_W^2W_{+}_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
++\sum_f\bar{\tilde\Xi}_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f\bigr)\tilde\Xi_f
++\tfrac12M_W^2W_{+,\mu} W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
 $$</p>
 <p><strong>Four kinds of term and no vertex.</strong> The first is the four curvatures of rows $1$–$4$, each now a free Maxwell term because the $AAA$ and $AAAA$ pieces inside them carried $g_s$ or $g$ and are gone. The second is rows $5$ and $6$. The third is rows $13$–$24$ with the covariant derivative replaced by the plain one, together with the nine mass rows $30$–$38$, which carry no derivative and pass through unchanged. The fourth is rows $48$ and $49$ at their held masses.</p>
 <p><strong>The equations are four in kind, and the gauge sector splits into two classes rather than one.</strong></p>
@@ -259,7 +259,7 @@ $$</p>
 \qquad
 (\Box+m_h^2)h=0,
 \qquad
-(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f)\psi_f=0 .
+(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f)\tilde\Xi_f=0 .
 $$</p>
 <p><strong>The nine massless generators are the eight gluons and the photon; the three massive ones are $W_{\pm}$ and $Z$.</strong> Writing a single $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=0$ over all twelve would hide that split, and the split is the whole content of rows $48$ and $49$: what the Proca mass does to a free equation is the one thing in this sector that the massless formula does not say.</p>
 <p><strong>What the display still carries is not the category, and the difference is a field count.</strong> The layer has twelve vector fields — eight gluons, $W_{\pm}$, $Z$, and the photon — twelve Dirac fields, nine of them massive, and one real scalar. The category has one massless vector, one Proca field, one Dirac field, one scalar. So</p>
@@ -425,13 +425,13 @@ $$</p>
 </tr>
 <tr>
 <td>$2$</td>
-<td>$\hbar\to0$</td>
+<td>$\frac{h}{2\pi}\to0$</td>
 <td>free Maxwell, Proca, Dirac, Klein–Gordon</td>
 <td><strong>yes</strong>, the canonical case</td>
 </tr>
 <tr>
 <td>$3$</td>
-<td>$\hbar\to0$, then $v/c\to0$</td>
+<td>$\frac{h}{2\pi}\to0$, then $v/c\to0$</td>
 <td>a free Newtonian particle with a spin that does not precess</td>
 <td><strong>yes</strong>, at $v/c\to0$</td>
 </tr>
@@ -443,7 +443,7 @@ $$</p>
 </tr>
 <tr>
 <td>$5$</td>
-<td>$\hbar\to0$, $\partial S$ large</td>
+<td>$\frac{h}{2\pi}\to0$, $\partial S$ large</td>
 <td>a straight-line phase with no potential</td>
 <td><strong>yes</strong>, kinematic face only</td>
 </tr>
@@ -571,7 +571,7 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian</a>. The general case this article specialises.</li>
+<li><a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>. The general case this article specialises.</li>
 <li><a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian</a>. The general case's name and order, and why the truncation is taken before the ray.</li>
 <li><a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a>. The six expansions, and why they leave the count at nineteen.</li>
 <li><a href="the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html">The Coefficients the List Carries</a>. The trichotomy $10+1+8$ that the ray acts on.</li>
