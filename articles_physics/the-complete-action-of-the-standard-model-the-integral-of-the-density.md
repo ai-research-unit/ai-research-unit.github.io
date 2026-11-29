@@ -126,6 +126,16 @@ $$
 
 and the four-volume of the older writing is recovered as $\mathrm{m^{4}}\cdot\mathrm{s\,m^{-1}}=\mathrm{m^{3}\,s}$, one measure in two units, as $r'_{t}$ and $t'$ are one coordinate in two units. **The joule-second is the unit** in which both $h$ and $\frac{h}{2\pi}$ are quoted, differing by the $2\pi$ and by nothing else. **The statement $[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]$ is an identity of dimensions and not a convention of units.**
 
+**The integral before the division by $c$.** The $1/c$ stands in front of the action and is not part of the measure, so it is worth reading the integral without it, because that is the object four lengths and a density produce on their own:
+
+$$
+\int_{\Omega}d^{4}r_{\Phi}\,\mathcal L=c\,S,
+\qquad
+\left[\int d^{4}r_{\Phi}\,\mathcal L\right]=[c]\,[S]=LT^{-1}\cdot ML^{2}T^{-1}=ML^{3}T^{-2}.
+$$
+
+**That is the dimension of an action times a velocity**, $[h]\,[c]$, and the same exponent is reached three other ways: as an **energy times a length**, $ML^{2}T^{-2}\cdot L$; as a **mass times a velocity squared times a length**, $M\cdot L^{2}T^{-2}\cdot L$; and in SI units as a **joule-metre**, $\mathrm{J\,s}\cdot\mathrm{m\,s^{-1}}=\mathrm{J\,m}$. The three readings are one exponent written three ways, and none of them needs a new unit: the joule-metre is a joule-second with a length in place of a time. **The velocity in it is the speed of light and nothing else**, and that is exactly what the division by $c$ removes: $c$ is what turns the temporal coordinate $r'_{t}$ into a time, so integrating over four lengths gives an action times the very velocity that would have converted the fourth one. Divided by $hc$ the integral is $S/h$, a pure number, which is the statement $[S]=[h]$ with the velocity cancelled above and below.
+
 **The two constants of action differ by $2\pi$ and by nothing else.** Both $h$ and $\frac{h}{2\pi}$ carry $ML^{2}T^{-1}$, so
 
 $$
@@ -258,7 +268,7 @@ with $\Gamma_1$ dimensionless, so every term has the dimension of $h$. In a writ
 
 **1. The counting check.** Forty-seven terms in the display, two Proca rows outside it, twenty blocks, fifty-three vertices, nineteen parameters. Integrate term by term, and the same five numbers come out. Any integration that changed one of them would have to add or remove a term, and linearity forbids both.
 
-**2. The dimensional check.** $[\mathcal L]=ML^{-1}T^{-2}$, $[d^{4}r_{\Phi}]=L^{4}$ and $[1/c]=TL^{-1}$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. **If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four**, which is the same statement the census makes by counting.
+**2. The dimensional check.** $[\mathcal L]=ML^{-1}T^{-2}$, $[d^{4}r_{\Phi}]=L^{4}$ and $[1/c]=TL^{-1}$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. Read without the $1/c$ the integral is $ML^{3}T^{-2}$, an action times a velocity, which is an energy times a length and a mass times a velocity squared times a length. **If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four**, which is the same statement the census makes by counting.
 
 **3. The invariance check.** A gauge transformation is a field redefinition at each point, and the density is a scalar under it. The integral of a scalar over a region with a fixed metric is a scalar, because the measure is invariant. **Global symmetries integrate the same way**: a total derivative of a current integrates to a surface term, and that is Noether's theorem read as a statement about the action.
 
@@ -280,6 +290,8 @@ $$
 
 **The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region.** The counts belong to the density: forty-seven terms, fifty-three vertices, twenty blocks and nineteen parameters, with two Proca rows outside the display at dimension four in unitary gauge. **The dimension belongs to the action**: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. **What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a row.** The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no row and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.
 
+**Read without the $1/c$.** The integral itself, $\int d^{4}r_{\Phi}\,\mathcal L=c\,S$, then carries $ML^{3}T^{-2}$: an action times a velocity, an energy times a length, a mass times a velocity squared times a length. **The $1/c$ is what buys the missing time**, and it is the only thing between a joule-metre and a joule-second.
+
 **One sentence.** The Standard Model's content is the density, and the Standard Model's physics is the action — the same forty-nine rows, raised to a phase by one integration.
 
 ## Notation
@@ -292,6 +304,7 @@ $$
 | $\tilde{Ξ}$ | the generic field, the algebra-valued configuration the action is evaluated on; $S[\tilde{Ξ}]$ is the functional |
 | $\mathcal L_{\mathrm{SM}}^{(4)}$ | the broken-phase density, dimension $ML^{-1}T^{-2}$ |
 | $d^{4}r_{\Phi}$ | the measure read on the material sector, $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, the four coordinates of $\tilde R_\Phi$, dimension $L^{4}$; the action carries $1/c$ beside it, and $d^{4}r_{\Phi}/c$ is the four-volume of dimension $L^{3}T$ |
+| $\int d^{4}r_{\Phi}\,\mathcal L$ | the integral before the $1/c$, equal to $c\,S$; dimension $ML^{3}T^{-2}$, an action times a velocity, an energy times a length, a mass times a velocity squared times a length |
 | $\tilde R_\Phi$ | the material four-position, $i r'_{t}\,e_t+\vec r_\Phi$, four lengths; $r'_{t}=c\,t'$ is the temporal coordinate |
 | $c$ | the local speed of light, $TL^{-1}$; the conversion between $r'_{t}$ and $t'$, and the factor in front of the integral |
 | $\Omega$, $\partial\Omega$ | the integration region and its boundary |
