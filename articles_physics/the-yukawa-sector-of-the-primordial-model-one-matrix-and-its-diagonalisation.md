@@ -26,7 +26,7 @@
 **The operator, written with the indices visible.**
 
 $$
-\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}^{\dagger}_{\,i}\,Ξ_{ij}\,\xi_{\beta,j}+\text{h.c.},
+\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha,i}^{\dagger}\,Ξ_{ij}\,\xi_{\beta,j}+\text{h.c.},
 \qquad i,j\in\{t,x,y,z\},\quad \alpha,\beta\in\{1,2\}.
 $$
 

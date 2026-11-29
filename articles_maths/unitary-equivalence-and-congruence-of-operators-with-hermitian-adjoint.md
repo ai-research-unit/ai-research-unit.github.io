@@ -35,7 +35,7 @@ verified on the regular module. So on the slice the **involutive** equivalence (
 
 ### The Relation and Sylvester's Law
 
-**Definition.** Two elements $S,T$ of the algebra, or two Hermitian forms on a module, are **congruent** if $T = A^{\dagger}SA$ for some invertible $A$; the **Hermitian pair** $\digamma_{\mathrm{cng}}^{\dagger}_A(S) = A^{\dagger}SA$ is the general operator of the relation, and *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint* develops the family.
+**Definition.** Two elements $S,T$ of the algebra, or two Hermitian forms on a module, are **congruent** if $T = A^{\dagger}SA$ for some invertible $A$; the **Hermitian pair** $\digamma_{\mathrm{cng}}^{\dagger}{}_A(S) = A^{\dagger}SA$ is the general operator of the relation, and *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint* develops the family.
 
 **Theorem (Sylvester's law of inertia).** Let $S$ be Hermitian. Then the **inertia** of $S$, the triple
 $$
@@ -49,7 +49,7 @@ of the numbers of positive, negative and zero eigenvalues of the associated form
 
 **Proposition.** Congruence preserves positivity: if $S$ is positive (semi)definite then so is $A^{\dagger}SA$ for every $A$, since $s^{\dagger}A^{\dagger}SAs = (As)^{\dagger}S(As)\geq0$. The strictly positive elements are thus a saturated subset of the congruence classes, and the **Hermitian cone** of *Positivity and the Hermitian Cone of a Hermitian Algebra with Hermitian Adjoint* is the union of the congruence orbits of the strictly positive elements. This was checked on the regular module: $A^{\dagger}(M^{\dagger}M)A$ remained positive semidefinite for random $A$.
 
-**Corollary (the two-sided operator as a map on the cone).** The Hermitian pair $\digamma_{\mathrm{cng}}^{\dagger}_A$ maps the cone into itself and the interior of the cone into itself, for every invertible $A$; on the slice $U$ it is an automorphism of the cone, and its fixed elements are the central positive elements. The cone is the quotient of itself by the congruence action only after the inertia is fixed, which is the reason the cone is described by the signature and not by the spectrum.
+**Corollary (the two-sided operator as a map on the cone).** The Hermitian pair $\digamma_{\mathrm{cng}}^{\dagger}{}_A$ maps the cone into itself and the interior of the cone into itself, for every invertible $A$; on the slice $U$ it is an automorphism of the cone, and its fixed elements are the central positive elements. The cone is the quotient of itself by the congruence action only after the inertia is fixed, which is the reason the cone is described by the signature and not by the spectrum.
 
 ## The Two Classifications Compared
 

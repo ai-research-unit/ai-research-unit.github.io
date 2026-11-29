@@ -58,9 +58,9 @@ the union of the **positive region** $\mathbb{B}^{\natural*}_+=\{\langle\tilde Q
 **Theorem (the positive region).** The map
 
 $$
-\digamma_{\mathrm{map}}_+:\mathbb{C}^{\times}\times\mathbb{B}^6_1\longrightarrow\mathbb{B}^{\natural*}_+,
+\digamma_{\mathrm{map}}{}_+:\mathbb{C}^{\times}\times\mathbb{B}^6_1\longrightarrow\mathbb{B}^{\natural*}_+,
 \qquad
-\digamma_{\mathrm{map}}_+(Q_t,W)=Q_t(e_t+W),
+\digamma_{\mathrm{map}}{}_+(Q_t,W)=Q_t(e_t+W),
 $$
 
 with $\mathbb{B}^6_1=\{W\in\mathbb{C}^3:\lVert W\rVert<1\}$ the open unit ball, is a bijection. The positive region is therefore connected, of real dimension $8$, and homotopy equivalent to $S^1$.
@@ -70,9 +70,9 @@ with $\mathbb{B}^6_1=\{W\in\mathbb{C}^3:\lVert W\rVert<1\}$ the open unit ball, 
 **Theorem (the negative region).** The map
 
 $$
-\digamma_{\mathrm{map}}_-:\mathbb{R}_{>0}\times D^2\times S^5\longrightarrow\mathbb{B}^{\natural*}_-,
+\digamma_{\mathrm{map}}{}_-:\mathbb{R}_{>0}\times D^2\times S^5\longrightarrow\mathbb{B}^{\natural*}_-,
 \qquad
-\digamma_{\mathrm{map}}_-(r,w,W)=r(we_t+W),
+\digamma_{\mathrm{map}}{}_-(r,w,W)=r(we_t+W),
 $$
 
 with $D^2=\{w\in\mathbb{C}:|w|<1\}$ the open unit disk and $S^5=\{W\in\mathbb{C}^3:\lVert W\rVert=1\}$, is a bijection. The negative region is therefore connected, of real dimension $8$, and homotopy equivalent to $S^5$.

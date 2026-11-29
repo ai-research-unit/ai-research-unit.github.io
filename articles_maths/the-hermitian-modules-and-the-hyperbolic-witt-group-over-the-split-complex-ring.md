@@ -29,10 +29,10 @@ So the conjugation is not the identity on either component and does not act insi
 **Theorem.** A Hermitian form on $M=(V_+,V_-)$ is a real bilinear pairing $\beta:V_+\times V_-\to\mathbb{R}$, its two components being
 
 $$
-\digamma_{\mathrm{hrm}}_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \digamma_{\mathrm{hrm}}_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
+\digamma_{\mathrm{hrm}}{}_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \digamma_{\mathrm{hrm}}{}_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
 $$
 
-**Proof.** Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}_+,\digamma_{\mathrm{hrm}}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}_-(x,y))$, so $\digamma_{\mathrm{hrm}}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}_+(x,y)=\digamma_{\mathrm{hrm}}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}_-$ as the transpose.
+**Proof.** Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}{}_-(x,y))$, so $\digamma_{\mathrm{hrm}}{}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}{}_+(x,y)=\digamma_{\mathrm{hrm}}{}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}{}_-$ as the transpose.
 
 The form is therefore not a pair of forms on the two components but a single pairing between them. The description "a pair of real forms" names the pair $(\beta,\beta^{\mathsf T})$, and the two members of that pair are one datum.
 
@@ -40,7 +40,7 @@ The form is therefore not a pair of forms on the two components but a single pai
 
 ### The Two Components Are Transposes
 
-A consequence of the proposition is that a Hermitian form has no freedom at the second component once the first is fixed. The pair $(\digamma_{\mathrm{hrm}}_+,\digamma_{\mathrm{hrm}}_-)$ is $(\beta,\beta^{\mathsf T})$, and an inertia of one is an inertia of the other. The two components of an isometry act on the two sides of $\beta$, so the isometry class of the form is the equivalence class of $\beta$ under
+A consequence of the proposition is that a Hermitian form has no freedom at the second component once the first is fixed. The pair $(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$ is $(\beta,\beta^{\mathsf T})$, and an inertia of one is an inertia of the other. The two components of an isometry act on the two sides of $\beta$, so the isometry class of the form is the equivalence class of $\beta$ under
 
 $$
 \beta\ \longmapsto\ P_+^{\mathsf T}\beta\,P_-, \qquad P_\pm\ \text{real and invertible},
