@@ -22,7 +22,7 @@ $$
 
 **The sentence that is easy to lose.** *The primordial vacuum carries no classical stress at all.* The companion article's ledger states it as the row **classical vacuum stress: $0$ identically above VR, nonzero below**; this article is the row read from above. **The sharp difference between the two phases is not the trace anomaly against the potential. It is that the broken vacuum has a classical source and the primordial vacuum has none**, so above VR the vacuum's source is purely quantum.
 
-**What this article establishes.** That the minimum of the potential is at $\Xi=0$ for $\mu_{\Phi}^{2}>0$, $\mu_{2}^{2}>0$ with a bounded quartic; that $V(0)=0$ in the model's normalisation; that the stress of the matrix scalar vanishes at that minimum component by component; that the classical trace vanishes with it; that the trace anomaly is a quantum term proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and is therefore not a vacuum source; that the vacuum energy above VR is the zero-point sum at one loop, which the corpus does not compute; and that the direction $iD=\operatorname{diag}(-3i,i,i,i)$ is present in the algebra at $\operatorname{tr}D^{2}=12$ and absent from the vacuum, which selects no direction at all.
+**What this article establishes.** That the minimum of the potential is at $\Xi=0$ for $\mu_{\Phi}^{2}>0$, $\mu_{2}^{2}>0$ with a bounded quartic; that $V(0)=0$ in the model's normalisation; that the stress of the matrix scalar vanishes at that minimum component by component; that the classical trace vanishes with it; that the trace anomaly is a quantum term proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and is therefore not a vacuum source; that the vacuum energy above VR is the zero-point sum at one loop, which the corpus does not compute; and that the Hermitian direction $D=\operatorname{diag}(-3,1,1,1)$ is one the order parameter could take while the generator $iD=\operatorname{diag}(-3i,i,i,i)$ sits in the algebra at $\operatorname{tr}D^{2}=12$, and that the vacuum at the origin selects neither.
 
 **What this article does not establish.** It does not compute the one-loop vacuum energy, does not fix the cosmological constant, and does not derive the potential's coefficients. **It states what the vacuum is and what it sources, and it separates the classical statement from the quantum one.**
 
@@ -101,7 +101,7 @@ $$
 
 **Two objects, and the article keeps them apart.** **$D$ is the Hermitian order-parameter direction**: it is a possible value of $\Xi$, and below VR the vacuum takes it, $\langle\Xi\rangle=vD$. **$iD=\operatorname{diag}(-3i,i,i,i)$ is the anti-Hermitian generator direction**: it is an element of the Lie algebra $\mathfrak{su}(4)$, and it is the generator whose exponentiation moves the vacuum. **The order parameter selects $D$; the algebra contains $iD$; neither is a spacetime direction.** Above VR the value is zero, so **neither $D$ nor any other direction is selected**, and the generator $iD$ is in the algebra with nothing pointing along it.
 
-**But the potential is built from the trace, so it is invariant under the whole of $\mathrm{SU}(4)$ and distinguishes no generator.** The direction exists in the algebra and is invisible to the Lagrangian; above $M_{\mathrm{VR}}$ the number $12$ is a property of an array, not a mass. **The vacuum at $\Xi=0$ is invariant under every $U\in\mathrm{SU}(4)$**, so it selects no direction, no line, and no diagonal. **The direction is latent, not present.**
+**But the potential is built from the trace, so it is invariant under the whole of $\mathrm{SU}(4)$ and distinguishes no generator.** The direction exists in the algebra and is invisible to the Lagrangian; above $M_{\mathrm{VR}}$ the number $12$ is a property of an array, not a mass. **The vacuum at $\Xi=0$ is invariant under every $U\in\mathrm{SU}(4)$**, so it selects no direction, no line, and no diagonal. **The direction is in the algebra and not in the vacuum.**
 
 **This is the first half of the matrix-and-direction statement.** The vacuum is a matrix, and above VR the matrix is zero. **Every vector is an eigenvector of the zero matrix, with eigenvalue zero, so no direction is selected.** The direction that the broken phase will use is already in the algebra, but the vacuum does not point along it.
 
@@ -185,7 +185,7 @@ b_{0}=\frac{26}{3},\qquad
 \frac{b_{0}\alpha_{4}}{2\pi}=0.080,
 $$
 
-**against QCD's $0.56$ at a GeV.** The number is a measure of the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
+**against QCD's $0.56$ at a GeV.** The coefficient is quoted against $\tfrac14F^{2}$, so that the $\beta/(2g_{4})$ form above and the $b_{0}\alpha_{4}/2\pi$ form differ by exactly that factor of four and by nothing else, **and no second factor of two is hiding in the conversion**: the anomalous dimension enters once, through $\beta$, and the trace is the $F^{2}$ term of one loop. The number is a measure of the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
 
 **The vacuum's quantum source is the zero-point sum.** Above VR the content is fifteen gauge fields, sixteen Weyl fields and the sixteen real scalars of $\Xi$; the sum is over **degrees of freedom and not over fields**, so each bosonic state contributes $+\tfrac12\hbar\omega$ and each fermionic state $-\tfrac12\hbar\omega$, a massless vector counting two polarizations and a massive one three. **The counting sentence is therefore a statement about the content, not about the sum: the corpus does not compute the sum, and it does not fix the subtraction either.** [Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html) states the open item exactly: above VR the zero-point sum is the whole of the cosmological-constant problem, and no article of the block computes it. **That is the sense in which the primordial vacuum's source is purely quantum: the classical term is zero, and the quantum term is the zero-point sum, sign conventions and subtraction included.**
 
@@ -195,18 +195,19 @@ $$
 
 **The comparison that carries the article is a table, and one row in it is the sharp one.**
 
-| | Standard Model below VR | primordial above VR |
+| | broken below VR (both condensations) | primordial above VR |
 | --- | --- | --- |
 | vacuum matrix | $vD$ (matrix); $(0,v/\sqrt2)^{\mathsf T}$ (doublet) | $0$ |
-| direction | $iD=\operatorname{diag}(-3i,i,i,i)$ | none selected |
+| order-parameter direction | $D=\operatorname{diag}(-3,1,1,1)$; generator $iD$ | none selected |
 | potential at the vacuum | $V_{\min}<0$ | $V(0)=0$ |
 | classical vacuum energy | $V_{\min}<0$ | $0$ exactly |
+| quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | **classical vacuum stress** | $-V_{\min}\eta_{\imath\jmath}\neq0$ | $\mathbf{0}$ **identically** |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
 | quantum trace at nonzero $F$ | QCD anomaly, $0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $0.080$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
-**The last row is the article, and the row above it is why.** Above VR the classical stress is zero identically, so the vacuum's source is the zero-point sum and nothing else. Below VR the classical stress is nonzero, so the vacuum's source has a classical term and a quantum term. **The phase difference is categorical, and it is a difference in the presence of a classical source.**
+**The last row is the article, and the vacuum-stress row is why.** Above VR the classical stress is zero identically, so the vacuum's source is the zero-point sum and nothing else. Below VR the classical stress is nonzero, so the vacuum's source has a classical term and a quantum term. **The phase difference is categorical, and it is a difference in the presence of a classical source.**
 
 **One sign, stated once so the row cannot be misread.** The companion table writes the broken row as $\eta_{\imath\jmath}V_{\min}$. With $\Theta_{\imath\jmath}=\eta_{\imath\jmath}\mathcal L$ and $\mathcal L_{\mathrm{vac}}=-V_{\min}$, the tensor is $-\eta_{\imath\jmath}V_{\min}$; since $V_{\min}<0$, the coefficient is positive and the energy density $\Theta_{00}=V_{\min}$ is negative. **The nonzero is the statement; the sign is the bookkeeping of $\mathcal L=T-V$.** The row is right about the nonzero, and the companion article carries the component signs.
 
@@ -226,15 +227,15 @@ $$
 
 **It does not mean the symmetric phase is stable forever.** It is a region, and the boundary $\mu_{\Phi}^{2}=0$ is the restructuring; the one-loop potential can move the boundary. **The classical statement is exact at tree level, and the quantum corrections are the open item.**
 
-**It does not mean the algebra has no direction.** The direction $iD$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum does not select it. **The direction is latent, and the next section says what makes it physical.**
+**It does not mean the algebra has no direction.** The Hermitian $D$ is a value the order parameter could take and the generator $iD$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum selects neither. **The direction is latent above VR, and the next section says what makes it physical.**
 
 ## Why the Direction Is Not in the Vacuum
 
 **The algebra carries the direction, and the vacuum does not.** $iD=\operatorname{diag}(-3i,i,i,i)$ is the traceless part of the sum of the three symmetric diagonal generators, and its Hermitian representative has $\operatorname{tr}D^{2}=12$. **The potential is a function of the trace, so every direction in the fifteen is degenerate at $\mu_{\Phi}^{2}$; no direction is preferred, and the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$.**
 
-**The direction becomes physical when the quadratic sign flips.** At $M_{\mathrm{VR}}$ the coefficient $\mu_{\Phi}^{2}$ crosses zero and becomes negative; the origin becomes a maximum, and the minimum moves to a nonzero matrix. **The direction that the minimum takes is $D=\operatorname{diag}(-3,1,1,1)$**, forced by the lepton-line declaration and the trace condition up to scale. **The sign flip is the event that switches on the classical source**, and the companion article is the other side of it.
+**The direction becomes physical when the quadratic sign flips.** At $M_{\mathrm{VR}}$ the coefficient $\mu_{\Phi}^{2}$ crosses zero and becomes negative; the origin becomes a maximum, and the minimum moves to a nonzero matrix. **The direction that the minimum takes is $D=\operatorname{diag}(-3,1,1,1)$**, forced by the lepton-line declaration — the declaration that $e_t$ carries the lepton number — and the trace condition $\ell+3q=0$ up to scale; the companion article does the forcing. **The sign flip is the event that switches on the classical source**, and the companion article is the other side of it.
 
-**So the direction is not a choice above VR and not a gauge artefact below it.** Above VR there is no direction to choose; below VR the direction is fixed by the declaration and the trace, and the magnitude is the only free number. **The matrix is zero above and $vD$ below; the direction is not selected above and $iD$ below.** That is the whole of the transition, stated in the two objects the title asks for.
+**So the direction is not a choice above VR and not a gauge artefact below it.** Above VR there is no direction to choose; below VR the direction is fixed by the declaration and the trace, and the magnitude is the only free number. **The matrix is zero above and $vD$ below; nothing is selected above and $vD$ below.** That is the whole of the transition, stated in the two objects the title asks for.
 
 ## The Checks
 
@@ -246,8 +247,8 @@ $$
 | the stabiliser | every $U\in\mathrm{SU}(4)$ fixes $\Xi=0$ | the whole group |
 | the stress | every term at the vacuum | $\Theta_{\imath\jmath}=0$ |
 | the trace | sum of the diagonal entries | $0$ |
-| the direction | $\operatorname{tr}D^{2}$ | $12$, an array |
-| the anomaly coefficient | $b_{0}\alpha_{4}/2\pi$ | $0.080$ |
+| the direction | $D$ Hermitian, $iD$ anti-Hermitian, $\operatorname{tr}D^{2}=12$ | $12$, an array; nothing selects it |
+| the anomaly coefficient | $b_{0}\alpha_{4}/2\pi$ with $b_{0}=26/3$, $\alpha_{4}=0.058$ | $0.080$ |
 | the QCD comparison | $b_{0}\alpha_{s}/2\pi$ at a GeV | $0.56$ |
 | the vacuum energy | the zero-point sum | not computed in the corpus |
 | the algebraic vacuum | the minimal idempotent | a different object |
@@ -276,9 +277,9 @@ The row is not the prose. The ledger's vacuum-stress row is the sharp statement;
 
 **Its stress is zero identically.** $\Theta_{\imath\jmath}=\operatorname{tr}(D_{\imath}\Xi D_{\jmath}\Xi)+g_{\imath\jmath}\mathcal L_{\Xi}$ vanishes term by term at the vacuum: the gradient is zero, the potential is zero, the connection is zero, the fermions are zero. **The classical trace vanishes with it.**
 
-**Its source is purely quantum.** The zero-point sum of fifteen vectors, thirty-two fermion states and sixteen scalars is the vacuum energy above VR at one loop, and the corpus does not compute it. **The trace anomaly is a quantum trace at nonzero $F$, not a vacuum source.**
+**Its source is purely quantum.** The zero-point sum over the phase's degrees of freedom — fifteen gauge fields, sixteen Weyl fields, sixteen real scalars, bosons with a plus and fermions with a minus — is the vacuum energy above VR at one loop, and the corpus does not compute it. **The trace anomaly is a quantum trace at nonzero $F$, not a vacuum source.**
 
-**Its direction is none.** $iD=\operatorname{diag}(-3i,i,i,i)$ is in the algebra at $\operatorname{tr}D^{2}=12$, but the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$; the direction becomes physical when the sign of $\mu_{\Phi}^{2}$ flips at $M_{\mathrm{VR}}$.
+**Its direction is none.** $D=\operatorname{diag}(-3,1,1,1)$ is a Hermitian direction the order parameter could take and the generator $iD=\operatorname{diag}(-3i,i,i,i)$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$, so it selects neither. **The direction becomes physical when the sign of $\mu_{\Phi}^{2}$ flips at $M_{\mathrm{VR}}$.**
 
 **The sharp difference from the broken vacuum is the classical source, not the anomaly.** The broken vacuum carries $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}\neq0$; the primordial vacuum carries $\Theta_{\imath\jmath}=0$ identically. **The ledger's row is the statement; the prose's anomaly-versus-potential reading buried it, and this article restores it.**
 
@@ -293,10 +294,11 @@ The row is not the prose. The ledger's vacuum-stress row is the sharp statement;
 | $\Theta_{\imath\jmath}$ | the stress, $\partial_{\imath}\xi\partial_{\jmath}\xi+g_{\imath\jmath}\mathcal L$ in the all-low convention |
 | $\mathcal L$ | the Lagrangian density; at the vacuum $\mathcal L=-V$ |
 | $\eta_{\imath\jmath}$ | the flat metric $\operatorname{diag}(-1,1,1,1)$ |
-| $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the latent direction, $\operatorname{tr}D^{2}=12$ |
+| $D$ | $\operatorname{diag}(-3,1,1,1)$, the Hermitian order-parameter direction |
+| $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the anti-Hermitian generator direction, $\operatorname{tr}D^{2}=12$ |
 | $b_{0}$ | the one-loop coefficient $26/3$ |
 | $\alpha_{4}$ | the primordial coupling, $0.058$ at $M_{\mathrm{VR}}$ |
-| $\tilde\Pi_{\mathrm{id},+}$ | the algebraic one-mode vacuum, $\tfrac12(e_t+i\vec e_z)$ |
+| $\tilde\Pi_{\mathrm{id}}(\vec u)$ | the algebraic one-mode vacuum, $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$; the canonical frame's $\vec e_z$ is one axis of the orbit |
 
 ## Further Reading
 

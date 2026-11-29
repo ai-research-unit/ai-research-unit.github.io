@@ -22,6 +22,8 @@ $$
 
 **In the standard notation the second box reads $\Theta_{\mu\nu}=-V_{\min}\eta_{\mu\nu}\neq0$, with $\Theta_{00}=V_{\min}$ and $\Theta_{ii}=-V_{\min}$; the corpus writes $\imath\jmath$ for $\mu\nu$.**
 
+**Two objects in the first box, and the title names the second.** **$D=\operatorname{diag}(-3,1,1,1)$ is the Hermitian order-parameter direction**: it is the value $\Xi$ takes, and $\langle\Xi\rangle=vD$. **$iD=\operatorname{diag}(-3i,i,i,i)$ is the anti-Hermitian generator direction**: it is the element of $\mathfrak{su}(4)$ whose exponentiation moves the vacuum, $\exp(i\theta D)$. **The order parameter takes $D$; the algebra supplies $iD$; neither is a direction in spacetime.** The spectrum is organised by $\operatorname{ad}(D)$, the background stress by $V_{\min}$ alone.
+
 **The broken vacuum carries a classical source.** The stress is proportional to the metric, its proportionality constant is the depth of the potential, and the depth is negative. **This is the sharp difference from the primordial vacuum, and it is not the trace anomaly against the potential.** The primordial vacuum has no classical source at all; the broken vacuum has one. **The row of the ledger that says so is the row this article restores to the centre.**
 
 **What this article establishes.** That the vacuum matrix is $vD$ with $D=\operatorname{diag}(-3,1,1,1)$ and the direction $iD=\operatorname{diag}(-3i,i,i,i)$; that the direction is forced by the lepton-line declaration and the trace condition up to scale; that the minimum has $V_{\min}<0$ in the branch $\lambda_{1}<0$, $\mu_{2}^{2}>0$; that the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8$; that the stress at either minimum is $-V_{\min}\eta_{\imath\jmath}$, with $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}$; that the direction is in the spectrum and not in the background stress; and that the classical source, not the anomaly, is what the broken vacuum has and the primordial vacuum lacks.
@@ -121,7 +123,7 @@ $$
 \qquad \mu_{\Phi}^{2}>0,\ \mu_{2}^{2}>0,
 $$
 
-**and the quartic is the same four-coefficient quartic as above VR.** On the traceless hyperplane the quartic is $\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$; at fixed $X=\operatorname{tr}\Xi^{2}$ its coefficient is
+**and the quartic is the same four-coefficient quartic as above VR, in the same declared basis.** The odd terms are set to zero by declaration and not by a symmetry. **Three of them carry a factor $\operatorname{tr}\Xi$ and vanish on the traceless hyperplane, so they cannot touch the vacuum computed here; the fourth, $\operatorname{tr}\Xi^{3}$, does not vanish there** and would compete with $\operatorname{tr}\Xi^{4}$ in fixing the shape. **With it declared absent the shape is decided by $\lambda_{1}$ alone, which is the branch condition below.** On the traceless slice the quartic is $\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$; at fixed $X=\operatorname{tr}\Xi^{2}$ its coefficient is
 
 $$
 c=\frac{7}{12}\lambda_{1}+\lambda_{2},
@@ -163,7 +165,7 @@ $$
 \mathcal L=\tfrac12\dot\xi^{2}-V(\xi)
 $$
 
-**in the orthonormal frame, and at the vacuum $\partial_{\imath}\xi=0$, so**
+**in the all-low orthonormal frame, which is the reading in which $\rho$ and $p$ are the diagonal entries.** The definition behind it is the frame derivative $\Theta_{\imath\jmath}=2\lvert g\rvert^{-1/2}\delta S/\delta g_{\imath\jmath}$ of [Matter Into the Frame](matter-into-the-frame-the-variation-that-defines-the-source.html), and the sign of the gradient term is a signature convention there. **This article needs neither: at the vacuum $\partial_{\imath}\xi=0$, so the convention-bearing term is zero and the value below is convention-free.**
 
 $$
 \Theta_{\imath\jmath}=g_{\imath\jmath}\mathcal L_{\mathrm{vac}}
@@ -244,12 +246,13 @@ $$
 
 **The comparison is a table, and one row in it is the sharp one.**
 
-| | Standard Model below VR | primordial above VR |
+| | broken below VR (both condensations) | primordial above VR |
 | --- | --- | --- |
 | vacuum matrix | $vD$ (matrix); $(0,v/\sqrt2)^{\mathsf T}$ (doublet) | $0$ |
-| direction | $iD=\operatorname{diag}(-3i,i,i,i)$ | none selected |
+| order-parameter direction | $D=\operatorname{diag}(-3,1,1,1)$; generator $iD$ | none selected |
 | potential at the vacuum | $V_{\min}<0$ | $V(0)=0$ |
 | classical vacuum energy | $V_{\min}<0$ | $0$ exactly |
+| quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | **classical vacuum stress** | $-V_{\min}\eta_{\imath\jmath}\neq0$ | $\mathbf{0}$ **identically** |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
 | quantum trace at nonzero $F$ | QCD anomaly, $0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $0.080$ |
@@ -311,9 +314,11 @@ $$
 
 ## Distinctions That Are Easy to Lose
 
-The vacuum matrix is not the stress matrix. $\Xi$ has the direction $iD$; $\Theta_{\imath\jmath}$ is proportional to the metric and has no internal direction (*There are two matrices*).
+The vacuum matrix is not the stress matrix. The vacuum $vD$ carries the internal direction $D$; $\Theta_{\imath\jmath}$ is proportional to the metric and has no internal direction (*There are two matrices*).
 
-The direction is not the magnitude. $iD$ is fixed by the lepton line and the trace; $v$ is free and the sign is unobservable (*The Direction*).
+The order parameter is not the generator. $\Xi$ takes the Hermitian value $vD$; the algebra supplies the anti-Hermitian $iD=\operatorname{diag}(-3i,i,i,i)$, whose adjoint action gives the spectrum (*The Direction*).
+
+The direction is not the magnitude. $D$ is fixed by the lepton line and the trace; $v$ is free and the sign is unobservable (*The Direction*).
 
 The $\mathrm{SU}(4)$ vacuum is not the Higgs vacuum. The matrix $\Xi$ condenses at $M_{\mathrm{VR}}$; the doublet $H$ condenses at $v$; the first carries the matrix direction, the second does not (*Two Condensations*).
 
@@ -327,7 +332,7 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 
 ## Summary
 
-**The broken vacuum is the matrix $vD$, and its direction is $iD=\operatorname{diag}(-3i,i,i,i)$.** The shape $D=\operatorname{diag}(-3,1,1,1)$ is forced by the lepton-line declaration and the trace condition up to scale; the magnitude $v$ is free; the sign is unobservable.
+**The broken vacuum is the matrix $vD$, and its direction is $D=\operatorname{diag}(-3,1,1,1)$; the generator is $iD=\operatorname{diag}(-3i,i,i,i)$.** The shape is forced by the lepton-line declaration and the trace condition up to scale; the magnitude $v$ is free; the sign is unobservable.
 
 **The minimum is negative.** In the branch $\lambda_{1}<0$, $\mu_{2}^{2}>0$ the depth is $V_{\min}^{(\Xi)}=-\mu_{\Phi}^{4}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}>0$; the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$. **Both are classical and both are negative.**
 
@@ -342,8 +347,8 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 | symbol | meaning |
 | --- | --- |
 | $\Xi$ | the Hermitian $4\times4$ scalar; its vacuum is $vD$ |
-| $D$ | $\operatorname{diag}(-3,1,1,1)$, the vacuum shape |
-| $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the matrix direction, $\operatorname{tr}D^{2}=12$ |
+| $D$ | $\operatorname{diag}(-3,1,1,1)$, the Hermitian order-parameter direction |
+| $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the anti-Hermitian generator direction, $\operatorname{tr}D^{2}=12$ |
 | $v$ | the array-level vacuum magnitude |
 | $v_{C}$ | the condensate in the normalisation $\Xi_{0}=v_{C}D$, with $M_{X}^{2}=16g_{4}^{2}v_{C}^{2}=32v^{2}$ |
 | $V_{\min}^{(\Xi)}$ | $-\mu_{\Phi}^{4}/(4c)$, the matrix minimum's depth |
