@@ -201,6 +201,13 @@ $$</p>
 [S]=\mathrm{J\,s},
 $$</p>
 <p>and the four-volume of the older writing is recovered as $\mathrm{m^{4}}\cdot\mathrm{s\,m^{-1}}=\mathrm{m^{3}\,s}$, one measure in two units, as $r'_{t}$ and $t'$ are one coordinate in two units. <strong>The joule-second is the unit</strong> in which both $h$ and $\frac{h}{2\pi}$ are quoted, differing by the $2\pi$ and by nothing else. <strong>The statement $[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]$ is an identity of dimensions and not a convention of units.</strong></p>
+<p><strong>The integral before the division by $c$.</strong> The $1/c$ stands in front of the action and is not part of the measure, so it is worth reading the integral without it, because that is the object four lengths and a density produce on their own:</p>
+<p>$$
+\int_{\Omega}d^{4}r_{\Phi}\,\mathcal L=c\,S,
+\qquad
+\left[\int d^{4}r_{\Phi}\,\mathcal L\right]=[c]\,[S]=LT^{-1}\cdot ML^{2}T^{-1}=ML^{3}T^{-2}.
+$$</p>
+<p><strong>That is the dimension of an action times a velocity</strong>, $[h]\,[c]$, and the same exponent is reached three other ways: as an <strong>energy times a length</strong>, $ML^{2}T^{-2}\cdot L$; as a <strong>mass times a velocity squared times a length</strong>, $M\cdot L^{2}T^{-2}\cdot L$; and in SI units as a <strong>joule-metre</strong>, $\mathrm{J\,s}\cdot\mathrm{m\,s^{-1}}=\mathrm{J\,m}$. The three readings are one exponent written three ways, and none of them needs a new unit: the joule-metre is a joule-second with a length in place of a time. <strong>The velocity in it is the speed of light and nothing else</strong>, and that is exactly what the division by $c$ removes: $c$ is what turns the temporal coordinate $r'_{t}$ into a time, so integrating over four lengths gives an action times the very velocity that would have converted the fourth one. Divided by $hc$ the integral is $S/h$, a pure number, which is the statement $[S]=[h]$ with the velocity cancelled above and below.</p>
 <p><strong>The two constants of action differ by $2\pi$ and by nothing else.</strong> Both $h$ and $\frac{h}{2\pi}$ carry $ML^{2}T^{-1}$, so</p>
 <p>$$
 [S]=\left[h\right]=\left[\frac{h}{2\pi}\right],
@@ -342,7 +349,7 @@ $$</p>
 <p><strong>The row count is closed under integration.</strong> A closed list of forty-nine rows whose pieces are all dimension four integrates to a closed list of forty-nine integrals; there is no term of the action that is not the integral of a row or of a total derivative. <strong>A reader who wants to enumerate the action enumerates the density and writes an integral sign in front.</strong></p>
 <h2 id="five-checks">Five Checks</h2>
 <p><strong>1. The counting check.</strong> Forty-seven terms in the display, two Proca rows outside it, twenty blocks, fifty-three vertices, nineteen parameters. Integrate term by term, and the same five numbers come out. Any integration that changed one of them would have to add or remove a term, and linearity forbids both.</p>
-<p><strong>2. The dimensional check.</strong> $[\mathcal L]=ML^{-1}T^{-2}$, $[d^{4}r_{\Phi}]=L^{4}$ and $[1/c]=TL^{-1}$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. <strong>If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four</strong>, which is the same statement the census makes by counting.</p>
+<p><strong>2. The dimensional check.</strong> $[\mathcal L]=ML^{-1}T^{-2}$, $[d^{4}r_{\Phi}]=L^{4}$ and $[1/c]=TL^{-1}$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. Read without the $1/c$ the integral is $ML^{3}T^{-2}$, an action times a velocity, which is an energy times a length and a mass times a velocity squared times a length. <strong>If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four</strong>, which is the same statement the census makes by counting.</p>
 <p><strong>3. The invariance check.</strong> A gauge transformation is a field redefinition at each point, and the density is a scalar under it. The integral of a scalar over a region with a fixed metric is a scalar, because the measure is invariant. <strong>Global symmetries integrate the same way</strong>: a total derivative of a current integrates to a surface term, and that is Noether's theorem read as a statement about the action.</p>
 <p><strong>4. The boundary check.</strong> Two densities that differ by $\partial_\mu V^\mu$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The theta angle is the case where the difference is a parameter rather than a nuisance.</p>
 <p><strong>5. The reproduction check.</strong> The action reproduces the density's own results: the eight-line display integrates to the Standard Model action whose Feynman rules are the fifty-three vertices, whose parameters are the nineteen, and whose zeroth-order term in the constant of action is the classical theory. <strong>The loop terms are the corrections, and they are ordered by the same unit that $S$ is measured in.</strong></p>
@@ -356,6 +363,7 @@ S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L,
 [\mathcal L]=ML^{-1}T^{-2},\quad[d^{4}r_{\Phi}]=L^{4},\quad[1/c]=TL^{-1},\quad ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1}.
 $$</p>
 <p><strong>The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region.</strong> The counts belong to the density: forty-seven terms, fifty-three vertices, twenty blocks and nineteen parameters, with two Proca rows outside the display at dimension four in unitary gauge. <strong>The dimension belongs to the action</strong>: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. <strong>What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a row.</strong> The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no row and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.</p>
+<p><strong>Read without the $1/c$.</strong> The integral itself, $\int d^{4}r_{\Phi}\,\mathcal L=c\,S$, then carries $ML^{3}T^{-2}$: an action times a velocity, an energy times a length, a mass times a velocity squared times a length. <strong>The $1/c$ is what buys the missing time</strong>, and it is the only thing between a joule-metre and a joule-second.</p>
 <p><strong>One sentence.</strong> The Standard Model's content is the density, and the Standard Model's physics is the action — the same forty-nine rows, raised to a phase by one integration.</p>
 <h2 id="notation">Notation</h2>
 <div class="table-scroll"><table>
@@ -389,6 +397,10 @@ $$</p>
 <tr>
 <td>$d^{4}r_{\Phi}$</td>
 <td>the measure read on the material sector, $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, the four coordinates of $\tilde R_\Phi$, dimension $L^{4}$; the action carries $1/c$ beside it, and $d^{4}r_{\Phi}/c$ is the four-volume of dimension $L^{3}T$</td>
+</tr>
+<tr>
+<td>$\int d^{4}r_{\Phi}\,\mathcal L$</td>
+<td>the integral before the $1/c$, equal to $c\,S$; dimension $ML^{3}T^{-2}$, an action times a velocity, an energy times a length, a mass times a velocity squared times a length</td>
 </tr>
 <tr>
 <td>$\tilde R_\Phi$</td>
