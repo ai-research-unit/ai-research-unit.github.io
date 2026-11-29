@@ -259,7 +259,7 @@ $$
 
 ## Further Reading
 
-- [The Complete Action of a Model](the-complete-action-of-a-model-the-integral-of-any-density.html). The same integral for any density: the definition, the measure, the dimension, the boundary and the zero.
+- [The Complete Action of a Model](the-complete-action-of-a-model-the-integral-of-any-density.html) — the same integral for any density: the definition, the measure, the dimension, the boundary and the zero.
 - [The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) — the integrand, written once and counted.
 - [The Audit: Every Constant Against Every Piece](the-audit-every-constant-against-every-piece.html) — the same content read by rows.
 - [Minimal Coupling and the Total Action](minimal-coupling-and-the-total-action-with-the-standard-model.html) — the measure with $\sqrt{|g|}$, and what the frame does to the ledger.
