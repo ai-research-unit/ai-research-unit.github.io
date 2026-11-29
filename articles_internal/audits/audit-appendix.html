@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audit: Appendix Bookkeeping — Where the Edit Leaks Into the Article — Biquaternion Universe</title>
+  <meta name="description" content="Status of this file. Internal note, measured 2026-11-29, not an article. It is not in a menu, it is not built, and it is not published: articles_internal/…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="audit-appendix-bookkeeping-where-the-edit-leaks-into-the-article"><strong>Audit: Appendix Bookkeeping — Where the Edit Leaks Into the Article</strong></h1>
+<p><em>Status of this file.</em> <strong>Internal note, measured 2026-11-29, not an article.</strong> It is not in a menu, it is not built, and it is not published: <code>articles_internal/</code> sits outside git and outside the site. The measurement is <code>python3 _reserve/py/audit-appendix.py</code>; it exits 1 when a published corpus holds a violation, so it can be run before a build.</p>
+<h2 id="1-the-rule">1. The Rule</h2>
+<p><strong>An appendix may carry physics. It may not carry the edit.</strong></p>
+<p>An appendix is a <strong>section of the argument</strong>: a convention check, a derivation, a symbolic verification, a table of constants, a proof that a sign is what the text says it is. These earn their place because a reader can check them against the article's own displays.</p>
+<p>Bookkeeping is a <strong>section about the argument's history</strong>: a response to a referee, a verdict on a reviewer's points, a disposition table of findings, a revision log, a sentence about what an earlier draft got wrong. It fails the same test from the other side — <strong>the reader cannot check it</strong>, because the draft it refers to does not exist for them. All it can do is tell them the text in front of them is a correction of something they will never see.</p>
+<p><strong>The test, in one line.</strong> <em>Would this paragraph still make sense if the article had never had an earlier version and had never been reviewed?</em> If yes, it is an appendix. If no, it is bookkeeping.</p>
+<p><strong>Why the test is not a matter of taste.</strong> Three reasons, in order of weight:</p>
+<ol>
+<li><strong>A claim must stand alone.</strong> An article's status is not raised by its own admission that it used to be wrong; a reader who needs the correction needs the corrected statement, which the article already gives.</li>
+<li><strong>A revision log dates the article and orphans the reader.</strong> "Six claims of the first version are corrected here" invites the reader to look for a first version that is not published and will not be.</li>
+<li><strong>The corpus already has a place for the record.</strong> <code>articles_internal/audits/</code> is where review work lives — 44 files, none of them built into the site. The record is not destroyed by being moved there; it is filed where it can be read by the person who needs it and ignored by the person who does not.</li>
+</ol>
+<p><strong>What the rule does not forbid.</strong> It does not forbid the words <em>reviewed</em>, <em>checked</em>, <em>verified</em>, or <em>referee</em> in every context. It forbids the article <strong>speaking about its own editing</strong>: <em>the referee expected</em>, <em>the reviewer's bottom line</em>, <em>an earlier draft claimed</em>, <em>this appendix</em>, <em>not borne out</em>.</p>
+<h2 id="2-the-measurement">2. The Measurement</h2>
+<pre><code>python3 _reserve/py/audit-appendix.py            # one row per article
+python3 _reserve/py/audit-appendix.py --fine     # one line per hit, with advice
+python3 _reserve/py/audit-appendix.py --corpus maths
+</code></pre>
+<p>The script reads every <code>##</code>/<code>###</code> section of every article in <code>articles_physics/</code> and <code>articles_maths/</code>, and classifies:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>what it looks for</th>
+<th>sets exit 1?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>meta-appendix</code></td>
+<td>an appendix whose title or <strong>opening sentence</strong> names the editing</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>meta-heading</code></td>
+<td>a heading naming a review, referee, revision history, or editorial note</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>meta-section</code></td>
+<td>a short section that opens by talking about the review</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>meta-table</code></td>
+<td>a table headed <em>finding / severity / disposition</em>, or <em>point / verdict</em></td>
+<td>yes</td>
+</tr>
+<tr>
+<td>phrase violations</td>
+<td><em>the referee</em>, <em>the reviewer</em>, <em>was reviewed</em>, <em>disposition</em>, <em>first/second report</em>, <em>the draft</em>, <em>this appendix</em>, <em>not borne out</em></td>
+<td>yes</td>
+</tr>
+<tr>
+<td>advisories</td>
+<td><em>an earlier draft</em>, <em>severity</em>, TODO/FIXME, placeholders</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The opening-sentence rule is the one that matters.</strong> An appendix titled <em>Convention Check</em> is physics by name; if its first sentence is "the referee is right to want the sign checked", it is bookkeeping wearing a physics title, and it is reported. Title alone would have passed it.</p>
+<p><strong>Measured state, 2026-11-29:</strong> 16 violations in 1 article, 4 advisories in 4 articles, out of 3,468 published articles. The violation count is concentrated because the failure is not diffuse: it happens when one article is revised in public, and then it happens many times inside that one file.</p>
+<p><strong>After the cleanup of the same day: 0 violations, 2 advisories, and the 2 advisories are the word <em>severity</em> used as ordinary English. The script exits 0.</strong></p>
+<h2 id="3-findings-violations-all-now-removed">3. Findings — Violations, All Now Removed</h2>
+<p><strong>All 16 were in one article</strong>, <code>articles_physics/su4-fluid-equations-from-the-primordial-action.md</code>, grouped into <strong>five sites</strong>. All five were fixed on 2026-11-29; the article's word count fell from 9,789 to 8,700 and no result was lost. The dispositions below are what was done, not what was proposed.</p>
+<h3 id="site-1-the-status-note-l5-1-hit">Site 1 — the status note (L5), 1 hit</h3>
+<blockquote>
+<p>"Status of this revision. … <strong>Six claims of the first version are corrected here</strong>, each at the section named: (i) … (vi) …"</p>
+</blockquote>
+<p><strong>Done.</strong> Split the block. <strong>Kept</strong> the scope sentences — fluid-like chart, not a hydrodynamic limit, not a derivation of Euler's equations, the scare quotes, the internal frame derivative, the momentum balance — under the heading <strong>What this chart is, and is not.</strong> <strong>Deleted</strong> the ten-item revision list (two passes, items (i)–(x)). Each correction is stated in its section, in the corrected form; the list added the one thing a published article must not add, which is the shape of the error it replaced. 361 words became 89.</p>
+<h3 id="site-2-a-comparison-to-the-draft-l130-1-hit">Site 2 — a comparison to the draft (L130), 1 hit</h3>
+<blockquote>
+<p>"…so the 'one object' thesis is <strong>stronger than the draft claimed</strong>, not weaker."</p>
+</blockquote>
+<p><strong>Done.</strong> The clause is gone and the finding stands: <em>"Written consistently, the two transports are literally the same term, which is the 'one object' thesis."</em> The physics — that the two transports are the same term — is untouched.</p>
+<h3 id="site-3-appendix-a-the-framing-l337339-4-hits">Site 3 — Appendix A, the framing (L337–339), 4 hits</h3>
+<p>Title: <em>Convention Check of the Two Transport Terms</em> — <strong>physics</strong>. Opening: <em>"The referee, and any careful reader, is right to want the sign and the $i$ checked once, explicitly…"</em> — <strong>bookkeeping</strong>. Also <em>"this appendix"</em>, twice.</p>
+<p><strong>Done.</strong> <strong>Kept the appendix</strong>, which is the kind the rule permits: four steps, a stated convention, the $i$ and the sign settled against displays the reader can see. <strong>Deleted the addressee.</strong> It now opens <em>"The sign and the $i$ of the two transport terms are checked once, explicitly, against the stated conventions, in four steps."</em> The two later references were rewritten to speak of the check and the factor, not of a version that got them wrong: "the first version's $+ig_{4}f_{abc}A_bj_c$ … an artefact, now corrected" became "<strong>Writing $+ig_{4}f_{abc}A_bj_c$ keeps the commutator's $i$ while using the structure-constant form</strong>, and that is the only 'factor $-i$' there is"; and the closing "The 'factor $-i$' of the first version does not exist" was deleted, since the step has already shown it.</p>
+<h3 id="site-4-appendix-b-one-sentence-l391-2-hits">Site 4 — Appendix B, one sentence (L391), 2 hits</h3>
+<blockquote>
+<p>"<strong>The referee's concern, resolved.</strong> The referee expected $h_{4\Sigma}$ <em>not</em> to carry $\mu_{2}^{2}$… It does not: …"</p>
+</blockquote>
+<p><strong>Done.</strong> <strong>Kept the verification</strong>, which is symbolic and checkable. The two sentences are now mathematics: <em>"</em><em>A natural expectation, and why it fails.</em><em> $h_{4\Sigma}$ might be expected not to carry $\mu_{2}^{2}$, on the ground that $\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$ 'contributes only diagonally.' </em><em>It does carry it:</em><em> $\partial^{2}u_{1}^{2}/\partial\rho_{i}\partial\rho_{j}=2$ for every $i,j$…"</em> The $\sqrt3$, the sixteen entries and the conclusion are unchanged; only the authority went. The closing "the only thing it was missing was the statement of the basis, now added" also went — the basis is simply stated above.</p>
+<h3 id="site-5-appendix-c-entire-l395420-8-hits">Site 5 — Appendix C entire (L395–420), 8 hits</h3>
+<p>Title: <em>Response to the Referee</em>. Three tables: a verdict table of twelve points, a <em>Second report</em> block of five, and a closing paragraph on <em>"the reviewer's bottom line"</em>.</p>
+<p><strong>Done.</strong> <strong>Deleted the section in full</strong> — 494 words, the verdict table, the second-report block and the closing paragraph on the reviewer's bottom line. The record is filed as <strong><code>articles_internal/audits/audit-su4-fluid-referee.md</code></strong>, with a header saying what it is, why it was removed, and which sections now carry each adopted point. Nothing a reader needs was in it: every row's "where addressed" already named the section that states the corrected result.</p>
+<p><strong>The one row that needed checking</strong> was <em>"4b. Hessian off-diagonal should not carry $\mu_{2}^{2}$ — not borne out"</em>, the only place the verdict appeared. The argument is complete in Appendix B — the symbolic Hessian, the Gram factors and the sixteen entries — so the row was redundant, and the article's Appendix B now makes the argument without the verdict. <strong>No claim depended on the deleted table.</strong></p>
+<h2 id="4-findings-advisories">4. Findings — Advisories</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>article</th>
+<th>line</th>
+<th>what</th>
+<th>advice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>the-charge-theorem-…-weak-pair.md</code></td>
+<td>193</td>
+<td>"Twenty-two was <strong>an earlier draft's</strong> error"</td>
+<td><strong>fixed:</strong> "<strong>Twenty-two is sometimes quoted</strong>, from a $10^{15}$ GeV proton-decay bound that this sector does not carry"</td>
+</tr>
+<tr>
+<td><code>the-hermitian-pair-of-operators-…-hermitian-adjoint.md</code></td>
+<td>70</td>
+<td>"<strong>An earlier draft</strong> of <em>Hermitian Algebras</em> claimed…"</td>
+<td><strong>fixed:</strong> "The claim that $\mathrm{Sd}_x$ is $\sigma$-semilinear in $y$ is false" — the counterexample follows and does the work</td>
+</tr>
+<tr>
+<td><code>the-gap.md</code></td>
+<td>17</td>
+<td>"in increasing order of <strong>severity</strong>"</td>
+<td>physics — no action</td>
+</tr>
+<tr>
+<td><code>principal-ideal-domains.md</code></td>
+<td>158</td>
+<td>"the failures, in increasing order of <strong>severity</strong>"</td>
+<td>physics — no action</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why these are advisories and not violations.</strong> <em>Severity</em> is ordinary English for a ranking of failures, and both uses are that. <em>An earlier draft</em> is a violation only when the draft is unpublished; when it names another article in the corpus, the sentence is a correction whose provenance happens to be visible, and the fix is a citation rather than a deletion. The script cannot tell the two apart, so it reports and leaves the judgement — which is the right division of labour for a rule this narrow.</p>
+<h2 id="5-the-case-that-produced-this-audit">5. The Case That Produced This Audit</h2>
+<p>The article that prompted the rule was mine: <code>the-fluid-equations-of-the-case-with-no-force-…-continuities.md</code> carried an <strong>Appendix A: A Review of This Article</strong> — a 2,091-word record of three review rounds, sixteen findings, severities, dispositions, and a table of what a rewrite had broken. It was written in good faith and it is indefensible as an article: it told every reader that the text was a third revision, it named the bookkeeping of an edit the public cannot see, and it put the article's own quality control ahead of its claim.</p>
+<p><strong>Removed 2026-11-29.</strong> One sentence of it was worth keeping and was kept, restated as physics rather than as a review finding: the helicity identification is an identification and not a derivation, and what <em>is</em> derived is that the term is a total derivative, enters no equation, and splits into fifteen abelian Chern–Simons terms at $g_{4}=0$ — now a closing paragraph of §<em>Helmholtz, Restored in the Ordinary Sense</em>. Everything else was the edit talking about itself.</p>
+<p><strong>The lesson, and it is the reason this note exists.</strong> The same material is legitimate and useful in <code>articles_internal/audits/</code> — this file is an example of it. <strong>The failure was not writing the review; it was filing it in the article.</strong></p>
+<h2 id="6-the-removal-procedure">6. The Removal Procedure</h2>
+<p>For each violation, in this order:</p>
+<ol>
+<li><strong>Identify what is physics.</strong> The result, the sign, the factor, the count, the verification.</li>
+<li><strong>Restate it without the addressee.</strong> No referee, no reviewer, no draft, no "as noted above in review". A claim, its convention, and its check.</li>
+<li><strong>Move the record.</strong> Copy the disposition table and the reports it answers into <code>articles_internal/audits/audit-&lt;slug&gt;.md</code>, with the date and the command that measured the state. The internal note keeps the history; the article keeps the claim.</li>
+<li><strong>Delete the section from the article</strong>, and delete any cross-reference to it.</li>
+<li><strong>Re-run</strong> <code>python3 _reserve/py/audit-appendix.py</code>; the article must leave the violation list.</li>
+<li><strong>Re-run the structure lint</strong> of the article (balanced displays, no unpaired dollar signs, table columns), because deleting a section is the kind of edit that breaks a table's last row.</li>
+</ol>
+<p><strong>The check that closes it.</strong> After the removal, the article must pass the one-line test of §1 in reverse: <em>can a reader who has never seen a draft follow every sentence?</em> If a sentence survives only because of something that happened before publication, it is still bookkeeping, wherever it sits.</p>
+<h2 id="7-standing-use">7. Standing Use</h2>
+<ul>
+<li><strong>Before a build:</strong> <code>python3 _reserve/py/audit-appendix.py</code> must exit 0 for <code>articles_physics</code> and <code>articles_maths</code>.</li>
+<li><strong>After any review round:</strong> the review's own record goes to <code>articles_internal/audits/</code>, never into the article.</li>
+<li><strong>When adding an appendix:</strong> it must pass §1's test before it is written, not after.</li>
+</ul>
+<p><strong>Measured 2026-11-29, before:</strong> 16 violations, 1 article, 5 sites; 4 advisories, 4 articles, 2 of which need no action. <strong>After:</strong> 0 violations and 2 advisories, both the physics use of <em>severity</em>; <code>audit-appendix.py</code> exits 0 on both corpora. <strong>The corpus was otherwise clean throughout</strong> — 3,467 published articles carried no bookkeeping at all, which is the evidence that the rule is the corpus's own practice and that the exception was recent and mine.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

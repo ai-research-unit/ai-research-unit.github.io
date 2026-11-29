@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame and Fifteen Ordinary Continuities — Biquaternion Universe</title>
+  <meta name="description" content="The question. The fluid article reads the action above VR as one fluid: fifteen vorticity potentials, a four-component condensate whose frame is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities"><strong>The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame and Fifteen Ordinary Continuities</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ fluid article</a> reads the action above VR as one fluid: fifteen vorticity potentials, a four-component condensate whose frame is the velocity, and one covariant continuity whose ordinary version fails. <strong>What happens to that fluid when the coupling is set to zero?</strong></p>
+<p><strong>Two notations, fixed once.</strong> $\vec E_{a}$ is the electric field of the fifteen connections, $E_{a,\imath}=F_{a,\imath t}$, and $\partial\!\cdot\!X_{a}\equiv\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}X_{a,\imath}$ is the weighted divergence of the parent's conventions — the same contraction with $D_{\imath}$ in place of $\partial_{\imath}$ when it carries a $D$. <strong>Nothing else is notation that the parent does not already fix.</strong></p>
+<p><strong>The answer, in one table.</strong> The sections below unpack these seven rows; each carries its own two-column table, so the substitution can be read down one side of the page.</p>
+<p><strong>Two rows carry a caveat that is stated in full later and should not be lost here.</strong> <em>Continuity</em> and <em>charges</em> are exact for the <strong>condensate</strong>; for the <strong>source</strong> they hold only as far as the Yukawa is flavour-blind (§<em>The Charge That Returns</em>). <strong>The table states the condensate's case, which is unconditional.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>parent, $g_{4}\ne0$</th>
+<th>this case, $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>vorticity</strong></td>
+<td>self-transporting, sourced, nonlinear</td>
+<td><strong>passive</strong>: linear, sourceless</td>
+</tr>
+<tr>
+<td><strong>continuity</strong></td>
+<td>covariant only; the ordinary version fails</td>
+<td><strong>ordinary</strong>, for the condensate's fifteen</td>
+</tr>
+<tr>
+<td><strong>conserved charges</strong></td>
+<td>none — no combination of currents closes</td>
+<td><strong>fifteen</strong> — the condensate's, and nothing gauges them</td>
+</tr>
+<tr>
+<td><strong>frame velocity</strong></td>
+<td>frame part $+$ connection part</td>
+<td><strong>pure Maurer–Cartan</strong></td>
+</tr>
+<tr>
+<td><strong>Gauss law</strong></td>
+<td><strong>sourced, covariant</strong>: $\sum_{\imath}\varepsilon_{\imath}D_{\imath}E_{a,\imath}=g_{4}j_{a,t}$</td>
+<td><strong>source-free, ordinary</strong>: $\partial\!\cdot\!\vec E_{a}=0$</td>
+</tr>
+<tr>
+<td><strong>vector mass</strong></td>
+<td>$g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$</td>
+<td><strong>zero, identically</strong></td>
+</tr>
+<tr>
+<td><strong>sectors</strong></td>
+<td>one fluid with two objects</td>
+<td><strong>two</strong> off the vacuum, <strong>three</strong> in it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two rows of that table look contradictory and are not, so read them together.</strong> <em>Conserved charges: none</em> sits one line above <em>Gauss law: sourced, covariant</em>, and the pairing is the parent's whole dilemma rather than an inconsistency: <strong>the current exists and sources the field, and no combination of the currents closes</strong> — which is precisely <em>a current and no charge</em>. <strong>The two rows are the two halves of that sentence</strong>: the Gauss law row says the source is there, and the conserved-charges row says the charge is not. <strong>In the case both reverse together</strong> — the source is gone from the Gauss law, and fifteen conservations appear — <strong>so the pair becomes <em>charges and no gauge field</em>.</strong> Neither row uses <em>charge</em> in the sense of the slogan.</p>
+<p><strong>The thesis, in one sentence.</strong> In the fluid chart the case with no force is the case with <strong>no charge</strong> — and <em>charge</em> there means one specific thing, the <strong>connection's charge under itself</strong>: the single object that made continuity covariant, Helmholtz fail, the vorticity transport non-trivial and the Gauss law sourced. Setting $g_{4}=0$ deletes it by a factor, <strong>so four ordinary statements recover at once, and they recover because the thing they were about has gone.</strong></p>
+<p><strong>That is a distinction between <em>source</em> and <em>charge</em>, and it is not the last one needed.</strong> There is a second, between two senses of <em>charge</em> itself, and the slogan uses only the first of those. Separating them here is not pedantry: the headline result is about the second, and without the distinction the slogan reads as a contradiction of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sense of <em>charge</em></th>
+<th>what it is</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>the connection's charge under itself</strong></td>
+<td>the gauge field carrying the gauge charge — the non-abelian self-coupling</td>
+<td><strong>deleted</strong>; this is what the slogan denies</td>
+</tr>
+<tr>
+<td><strong>the matter's conserved charges</strong></td>
+<td>quantities conserving <em>ordinarily</em>, integrable over a slice</td>
+<td><strong>fifteen appear</strong>, where the parent had none</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The slogan is about the first row; the article's main result is about the second.</strong> They do not contradict, and the relation between them is the argument: <strong>the self-charge is precisely what made the matter's charges impossible, so deleting the one is what lets the other exist.</strong></p>
+<p><strong>Why it is a reversal and not a degeneration.</strong> A stronger coupling gives a richer fluid; a vanishing coupling should give a poorer one. <strong>It gives a different one.</strong> The vorticity stops stirring itself, four statements that failed come true, and fifteen conservations appear where the parent proved none could exist. <strong>Nothing got weaker; the fluid stopped interacting with itself.</strong></p>
+<p><strong>Scope, because every sentence below depends on it.</strong> This article is <strong>above VR only</strong>. $M_{\mathrm{VR}}$ is the energy of <em>Biquaternion Universe Vacuum Restructuring (VR)</em>; above it the group is $\mathrm{SU}(4)$ and the vacuum is $\Xi=0$. <strong>Nothing here is evaluated at a condensate</strong>, and the below-VR illustrations the parent article borrows — the four densities, the six heavy vectors, the six eaten directions — have no counterpart here, because at $g_{4}=0$ the stratification they describe costs nothing at all (§<em>The Constraint, and the Mass That Was Never There</em>).</p>
+<p><strong>Position.</strong> Third and last article of <em>Biquaternion Universe Primordial Model Force-Free</em>: <a href="the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">the action</a> sets the constant, <a href="the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">the field equations</a> solves it, and this article reads the solutions as a fluid. <strong>Its parent is the $\mathrm{SU}(4)$ fluid article, and most of what follows is that article with $g_{4}=0$ substituted</strong> — the vorticity equation, the constraint, the frame, the label chart. <strong>Two results are not substitutions and could not have been guessed from the parent: the count of charges goes from none to fifteen, and the count of topological invariants from one to fifteen.</strong> Both are consequences of the same vanished term, and both are stated as results rather than as rewritings.</p>
+<p><strong>What is not claimed.</strong> That this is a hydrodynamic limit, or that "Euler equation" names anything but the Yang–Mills equation. <strong>The parent's scare quotes are inherited unchanged</strong>: the velocity is an internal frame derivative on the fibre, the fluid lives <em>on</em> the base and not in it, and there is no material derivative $d/ds$ to write.</p>
+<h2 id="the-two-substitutions-and-the-one-term-they-delete">The Two Substitutions, and the One Term They Delete</h2>
+<p><strong>Setting $g_{4}=0$ does exactly two things.</strong> Everything else in the article follows from these two lines.</p>
+<ol>
+<li><strong>Covariant derivative $\to$ ordinary derivative</strong>, $D_{\imath}\to\partial_{\imath}$ — and the curvature with it, $F=\mathrm{d}A-ig_{4}[A,A]\to\mathrm{d}A$, <strong>since $F$ is built from $D$ and nothing else.</strong></li>
+<li><strong>The coupling in front of the source is set to zero.</strong> The current $j$ is untouched — indeed the article's main result is that it survives — and what vanishes is $g_{4}j$.</li>
+</ol>
+<p><strong>What survives untouched</strong> — and this list is why the case is a case rather than a truncation:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>piece</th>
+<th>changes?</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the potential $V$</td>
+<td><strong>no</strong></td>
+<td>built from invariants, never contained $g_{4}$</td>
+</tr>
+<tr>
+<td>the Yukawa block</td>
+<td><strong>no</strong></td>
+<td>carries $y,y'$ and not $g_{4}$</td>
+</tr>
+<tr>
+<td>the frame $U_{\mathrm{frm}}$</td>
+<td><strong>no</strong></td>
+<td>a decomposition of $\Xi$, not a coupling</td>
+</tr>
+<tr>
+<td>the label chart</td>
+<td><strong>no</strong></td>
+<td>four eigenvalues, four pressures, three sound speeds</td>
+</tr>
+<tr>
+<td>the fifteen curvatures</td>
+<td><strong>yes</strong></td>
+<td>$F=\mathrm{d}A$ instead of $\mathrm{d}A-ig_{4}[A,A]$</td>
+</tr>
+<tr>
+<td>the source <strong>term</strong> in the field equations</td>
+<td><strong>yes</strong></td>
+<td>its coefficient $g_{4}$ vanishes; <strong>the current $j$ is untouched</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The one term that dies, and it dies everywhere at once.</strong> Wherever the parent writes a failure of an ordinary statement, the failure has the same shape:</p>
+<p>$$
+-g_{4}\,f_{abc}\,A_{b}^{\ \imath}\,X_{c,\imath\jmath},
+\qquad X\in\{F,\,j\},
+$$</p>
+<p><strong>the connection contracted with the object it transports, in the adjoint representation, with one real coefficient.</strong> At $g_{4}=0$ it is zero for every $X$ and every field configuration — <strong>not small, not approximately zero, and not removable by a gauge choice: absent, because a factor is absent.</strong></p>
+<p><strong>Four statements, one term.</strong> The table is the article's spine; every later section is one row of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>parent's ordinary version</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>continuity</td>
+<td>$\partial\!\cdot\!j_{a}=-g_{4}f_{abc}A_{b}j_{c}\ne0$</td>
+<td>$\partial\!\cdot\!j_{a}\propto\bar\xi[\mathbb M,t_{a}]\xi$</td>
+</tr>
+<tr>
+<td>Helmholtz (Bianchi)</td>
+<td>the $\partial$-cyclic sum is $-g_{4}f_{abc}A_{b}F_{c}$, cyclically</td>
+<td>$\mathrm{d}F_{a}=0$ exactly</td>
+</tr>
+<tr>
+<td>vorticity transport</td>
+<td>$\partial\!\cdot\!F_{a}=-g_{4}f_{abc}A_{b}F_{c}+g_{4}j_{a}$</td>
+<td>$\partial\!\cdot\!F_{a}=0$</td>
+</tr>
+<tr>
+<td>Gauss law</td>
+<td>$\partial\!\cdot\!\vec E_{a}=-g_{4}f_{abc}A_{b,\imath}E_{c,\imath}+g_{4}j_{a,t}$</td>
+<td>$\partial\!\cdot\!\vec E_{a}=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Every entry in the middle column carries the same object</strong>, $-g_{4}f_{abc}A_{b}X_{c}$ with $X\in\{j,\,F,\,\vec E\}$, contracted divergently in the first, third and fourth rows and cyclically in the second — <strong>which is why the table is written in structure-constant form: the identity is a statement about the coefficient, and here the coefficient is visibly the same real number in all four rows.</strong> Read in commutator form the same term is $+i g_{4}[\cdot,\cdot]$, the $i$ belonging to the bracket and to nothing else (parent's Appendix A).</p>
+<p><strong>The continuity row is the only one carrying the fermion caveat</strong>: the residual shown is the source's, and it vanishes when $\mathbb M$ is flavour-blind. <strong>So that row recovers unconditionally for the condensate and conditionally for the source; the other three carry no caveat at all.</strong></p>
+<p><strong>Read the four rows as one equation at four index ranges.</strong> Continuity is the divergence of the current; transport is the divergence of the curvature; the Gauss law is transport's temporal component; Helmholtz is the same term contracted cyclically instead of divergently. <strong>So the rows are not four coincidences — they are one object counted four ways</strong>, which is why they fail together and recover together.</p>
+<p><strong>The fourth row is the third at $\jmath=t$, and that is where its self-interaction term comes from.</strong> Setting $\jmath=t$ in the third row gives the fourth verbatim — the commutator is present in the Gauss law because it is present in the transport, and <strong>a Gauss law written $\partial\!\cdot\!\vec E_{a}=g_{4}j_{a,t}$ alone would be a row of this table that is not the temporal component of the row above it.</strong> The parent's constraint is the covariant one, $\sum_{\imath}\varepsilon_{\imath}D_{\imath}E_{a,\imath}=g_{4}j_{a,t}$, and the case's is doubly simplified: <strong>the source goes and the covariant divergence becomes an ordinary one</strong> — one half from each of the two substitutions, which is why this row is the clearest place to see that there are only two.</p>
+<p><strong>The row's right-hand side is the source, so what the constraint loses is not a term but its source.</strong> What survives is the statement that the electric field is transverse — <strong>which is what a Gauss law becomes when there is nothing left to source it.</strong> The number of constraints does not change; only their content does (§<em>The Constraint</em>).</p>
+<p><strong>What this means in fluid language, stated before it is used.</strong> The parent's single failure is <em>exchange</em>: the fluid carries the charge it responds to, so it transports its own vorticity and its own current. <strong>At $g_{4}=0$ there is no charge to carry, and the exchange stops being approximately zero and becomes structurally zero.</strong></p>
+<h2 id="what-the-vanishing-means-four-readings-of-one-factor">What the Vanishing Means: Four Readings of One Factor</h2>
+<p><strong>The sentence to be unpacked.</strong> <em>One factor deletes one object and repairs four statements.</em> That is compact enough to be read as bookkeeping, and it is not: it says what a charge is in this corpus, what kind of zero $g_{4}=0$ is, and how a conservation law can survive the removal of the thing that made it fail.</p>
+<p><strong>The four readings, and what each establishes:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading</th>
+<th>the question it answers</th>
+<th>the answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. a charge is a closed combination</strong></td>
+<td>what <em>is</em> a charge, operationally?</td>
+<td>an ordinarily conserved combination — which is a condition on a divergence</td>
+</tr>
+<tr>
+<td><strong>2. the zero is structural</strong></td>
+<td>is this a cancellation or a deletion?</td>
+<td>a deletion: a factor, not a balance</td>
+</tr>
+<tr>
+<td><strong>3. the mechanism inverts</strong></td>
+<td>did the failure shrink?</td>
+<td>no — it lost its subject</td>
+</tr>
+<tr>
+<td><strong>4. conservation leaves the dynamics</strong></td>
+<td>what does the fluid lose?</td>
+<td>the loop between what is conserved and what moves</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reading-one-a-charge-is-a-closed-combination">Reading one: a charge is a closed combination</h3>
+<p><strong>The definition, and it is operational rather than verbal.</strong> A charge is a density that can be integrated over a spacelike slice and returns a constant, so a charge is an <em>ordinarily</em> conserved combination of the fifteen currents:</p>
+<p>$$
+Q[c]=\int_{\Sigma}\sum_{a}c_{a}\,j_{a}^{t}\,d^{3}r,
+\qquad
+\frac{dQ[c]}{dt}=0
+\iff
+\partial_{\imath}\Bigl(\sum_{a}c_{a}\,j_{a}^{\imath}\Bigr)=0 .
+$$</p>
+<p><strong>The word <em>ordinarily</em> is the whole content.</strong> Covariant conservation is automatic and is not by itself a charge: the covariant statement is precisely what makes the ordinary one fail, because $D_{\imath}j^{\imath}=0$ reads $\partial\!\cdot\!j=i g_{4}[A,j]$, and the right-hand side is not zero — in components $-g_{4}f_{abc}A_{b}j_{c}$ — the one term of §<em>The Two Substitutions</em> with $X=j$.</p>
+<p><strong>So the two slogans are one integral at two values.</strong> <em>A current and no charge</em> and <em>fifteen charges and no gauge field</em> are not two moods of one fact; <strong>they are the two values of the display above.</strong></p>
+<h3 id="reading-two-the-zero-is-structural-not-tuned">Reading two: the zero is structural, not tuned</h3>
+<p><strong>A term can be absent in two ways, and they are different physics.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>kind of zero</th>
+<th>survives what?</th>
+<th>can it be deleted?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a coefficient set to zero</td>
+<td>every field, every background, every gauge</td>
+<td><strong>yes</strong> — it is absent</td>
+</tr>
+<tr>
+<td>two finite pieces cancelling</td>
+<td>only the configuration it was arranged for</td>
+<td>no — it must be re-tuned</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>$g_{4}=0$ is the first kind</strong>, which is why the term may be <em>deleted</em> in the parent's displays rather than <em>neglected</em> in them, with no residual and no error estimate.</p>
+<p><strong>And the simultaneity is itself the evidence.</strong> A tuned cancellation would repair the one statement it was arranged for and leave the others failing. <strong>Four statements cannot be repaired by one cancellation unless the four failures are one term</strong> — and §<em>The Two Substitutions</em> shows that they are.</p>
+<p><strong>The corollary is a negative statement about experiment.</strong> Inside the case no measurement reveals the missing term, <strong>because there is no small parameter to expand in</strong>: the coupling is not small, it is zero, so <strong>the effect is not small — it is absent.</strong></p>
+<h3 id="reading-three-the-mechanism-of-conservation-inverts">Reading three: the mechanism of conservation inverts</h3>
+<p>$$
+\underbrace{\partial_{\imath}j_{a}^{\imath}=-g_{4}\,f_{abc}\,A_{b}^{\ \imath}\,j_{c}^{\imath}}_{\text{covariant only: a current and no charge}}
+\qquad\longrightarrow\qquad
+\underbrace{\partial_{\imath}j_{a}^{\imath}=0}_{\text{ordinary: fifteen charges}}
+$$</p>
+<p><strong>Read the arrow as a change of subject, not a change of size.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>what the divergence equals</td>
+<td>a transport term</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>what the fluid does with its charge</td>
+<td>carries it and cannot hold it</td>
+<td>holds it and cannot spend it</td>
+</tr>
+<tr>
+<td>what changed</td>
+<td>—</td>
+<td>a gauge field no longer stands between the current and its divergence</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A coefficient count would say the failure got smaller. The failure did not get smaller — it lost its subject.</strong> That is why the result is sharper than a count of terms.</p>
+<h3 id="reading-four-what-the-fluid-loses-and-what-it-cannot-lose">Reading four: what the fluid loses, and what it cannot lose</h3>
+<p><strong>A fluid's conservation laws normally feed its own dynamics.</strong> Mass conservation is the continuity equation; continuity constrains the velocity; the velocity carries the vorticity; and the loop closes.</p>
+<p><strong>Here the loop is cut in two places at once:</strong></p>
+<ul>
+<li>the fifteen conservation laws are about the <strong>matter</strong> and constrain nothing that moves;</li>
+<li>the vorticity is <strong>sourceless</strong>, so nothing that is conserved stirs it.</li>
+</ul>
+<p><strong>So the sharp statement is not <em>the fluid conserves more</em> but <em>the fluid's conservation laws have left its dynamics</em>.</strong> That is what <em>no force</em> means at the level of the equations: <strong>not that the forces became weak, but that the bookkeeping of what is conserved has been separated from the bookkeeping of what moves.</strong></p>
+<p><strong>And the fifteen charges are not free parameters — each rests on a structural fact that could fail.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>charge</th>
+<th>rests on</th>
+<th>fails if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar, fifteen</td>
+<td>$\nabla_{\Xi}V$ is a polynomial in $\Xi$, hence commutes with it</td>
+<td>$V$ contains a term like $\operatorname{tr}(M\Xi)$ for fixed $M$</td>
+</tr>
+<tr>
+<td>fermionic, fifteen</td>
+<td>$\mathbb M$ commutes with the generators</td>
+<td>the Yukawa is not flavour-blind</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two constraints on the matter sector, each falsifiable inside the case, and neither a consequence of the gauge sector's absence.</strong></p>
+<p><strong>The whole of the four readings, in one line.</strong> $g_{4}=0$ does not weaken the fluid's forces; <strong>it removes the field that could be acted on</strong>, and with it the transport that made four ordinary statements fail, the mass that made splitting heavy, and the distinction between a current and a charge.</p>
+<h2 id="the-vorticity-equation-fifteen-free-fields">The Vorticity Equation: Fifteen Free Fields</h2>
+<p><strong>The equation, and the whole of it.</strong></p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}\,\partial_{\imath}F_{a,\imath\jmath}=0,
+\qquad a=1,\dots,15,
+\qquad F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}.
+$$</p>
+<p><strong>Five properties, and each is the negation of a property the parent had.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>at $g_{4}\ne0$</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>linearity</td>
+<td>nonlinear, through $[A,F]$</td>
+<td><strong>linear</strong></td>
+</tr>
+<tr>
+<td>self-transport</td>
+<td>vorticity advected by the flow</td>
+<td><strong>none</strong> — it does not stir itself</td>
+</tr>
+<tr>
+<td>sourcing</td>
+<td>$+g_{4}j_{a}$</td>
+<td><strong>sourceless</strong></td>
+</tr>
+<tr>
+<td>superposition</td>
+<td>fails at order $g_{4}$</td>
+<td><strong>exact at any amplitude</strong></td>
+</tr>
+<tr>
+<td>label degeneracy</td>
+<td>the free operator is blind to $a$; the <strong>interaction and the source</strong> distinguish the labels</td>
+<td><strong>exact</strong> — the whole equation is label-blind</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>One row needs care, and it is the last.</strong> At either value of $g_{4}$ the free kinetic operator is the same for all fifteen labels — $\varepsilon\partial\partial$ carries no $a$ — so what the structure constants break at $g_{4}\ne0$ is the <em>interaction</em>, helped by a source that is label-dependent too. <strong>At $g_{4}=0$ neither survives, and the equation is label-blind in every one of its terms.</strong> That is the sense in which the degeneracy is exact, and it is stronger than "the same kinetic term".</p>
+<p><strong>The word for the resulting object is <em>passive</em>, and it is meant precisely.</strong> A passive field is one that neither stirs nor is stirred:</p>
+<ul>
+<li>it obeys a <strong>linear</strong> equation;</li>
+<li>it appears on the right-hand side of <strong>no other equation</strong>;</li>
+<li>and <strong>no other field</strong> appears on the right-hand side of its own.</li>
+</ul>
+<p><strong>In the parent article nothing was passive</strong> — the vorticity transported itself, the source stirred it, and the flow felt it through $\Omega$. <strong>Here all three couplings go at once</strong>, and the reason is the same factor in each.</p>
+<p><strong>Vortex lines, and how far <em>rigid</em> goes.</strong> $\mathrm{d}F_{a}=0$ holds exactly, so the vortex lines of each label cannot end; and the equation being linear, <strong>no term amplifies the vorticity</strong> — the stretching that in an ordinary fluid concentrates it is present in the parent as the $[A,F]$ transport, and it is absent here. <strong>What that says and does not say</strong>: a single plane-wave mode carries a pattern that translates at the wave speed, but a general solution is a superposition, <strong>so the lines of a general field are not rigid — they are superposable</strong>, which is both the stronger statement and the correct one. <strong>Nothing stirs the vorticity on its own behalf, and nothing else stirs it either.</strong></p>
+<p><strong>The fifteen are one field read fifteen times.</strong> Nothing in the equation refers to $a$; the labels differ by no coefficient, no mass and no coupling. <strong>So a solution of the prototype is a solution fifteen times over</strong> — the same statement <a href="the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">the action article</a> makes for the equations, restated as a statement about the fluid: <strong>fifteen vorticities that are one vorticity counted fifteen times.</strong></p>
+<p><strong>The mode count, which does not move.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>transverse fields</td>
+<td>$15$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>polarisations each</td>
+<td>$2$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td><strong>total</strong></td>
+<td><strong>$30$</strong></td>
+<td><strong>$30$</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The agreement is the check that nothing was eaten</strong>: at $g_{4}=0$ no direction acquires a mass, so no scalar is consumed and no third polarisation appears. <strong>The count is invariant under the substitution; the reason for it is not.</strong></p>
+<h2 id="the-charge-that-returns-and-the-source-that-decides">The Charge That Returns, and the Source That Decides</h2>
+<p><strong>The parent's negative result, in one line.</strong> Above VR there is a current and no charge: if a combination $\sum_{a}c_{a}j_{a,\imath}$ were ordinarily conserved, its failure term $-g_{4}\sum c_{a}f_{abc}A_{b}j_{c}$ would have to vanish for every field, so $\sum_{a}c_{a}f_{abc}=0$ for every pair, so $\sum_{a}c_{a}t_{a}$ would be central — <strong>and $\mathfrak{su}(4)$ is simple, so no such combination exists.</strong></p>
+<p><strong>At $g_{4}=0$ the answer reverses, and the reason is <em>not</em> that the algebra changed.</strong> $\mathfrak{su}(4)$ is still simple, the generators still do not commute, and the currents still transform in its adjoint; <strong>what vanished is the field that carried them.</strong> The parent's failure term is proportional to $A$, so with no $A$ in the equation the structure constants have nothing left to multiply:</p>
+<p>$$
+\partial_{\imath}j_{a}^{\imath}=-g_{4}f_{abc}A_{b}^{\ \imath}j_{c}^{\imath}
+\qquad\longrightarrow\qquad
+\partial_{\imath}j_{a}^{\imath}=0 .
+$$</p>
+<p><strong>So the condition the parent needed — $\sum_{a}c_{a}f_{abc}=0$ for every pair — is never imposed</strong>, because the term it constrained is gone rather than satisfied. Fifteen currents close separately, and every linear combination closes with them: <strong>fifteen conserved charges where there were none, and no privileged basis among them.</strong></p>
+<p><strong>The count is fifteen, not sixteen.</strong> $U(4)$ has sixteen generators, so the number needs a reason:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>fact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the symmetry of the scalar sector</td>
+<td>$\Xi\mapsto U\Xi U^{\dagger}$, $U\in\mathrm{U}(4)$</td>
+</tr>
+<tr>
+<td>the centre's action</td>
+<td>$e^{i\alpha}\Xi e^{-i\alpha}=\Xi$ — <strong>trivial</strong></td>
+</tr>
+<tr>
+<td>the faithful group</td>
+<td>$\mathrm{PU}(4)=\mathrm{U}(4)/\mathrm{U}(1)$</td>
+</tr>
+<tr>
+<td>the sixteenth current</td>
+<td>$[\mathbb 1,\Xi]=0$, so it vanishes identically</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Fifteen is the count of what a Hermitian matrix can be charged under, not the dimension of $U(4)$.</strong></p>
+<p><strong>The proof, and it has to come from the matter sector.</strong> At $g_{4}=0$ the covariant-divergence argument is degenerate — contracting $\partial\!\cdot\!F_{a}=0$ with $\partial$ returns $0=0$ and says nothing about $j$. <strong>So the conservation is computed from the currents themselves:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>current</th>
+<th>expression</th>
+<th>divergence</th>
+<th>closes?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>scalar</strong></td>
+<td>$j_{a}^{\mathrm{sc}}=2i\operatorname{tr}\bigl((\partial_{\imath}\Xi)[t_{a},\Xi]\bigr)$</td>
+<td>$2i\operatorname{tr}\bigl((\Box\Xi)[t_{a},\Xi]\bigr)+$ cyclic</td>
+<td><strong>yes</strong>, on shell, for any invariant $V$</td>
+</tr>
+<tr>
+<td><strong>fermion</strong></td>
+<td>$\bar\xi\gamma^{\imath}t_{a}\xi$</td>
+<td>$\propto\bar\xi\,[\mathbb M(\Xi),t_{a}]\,\xi$</td>
+<td><strong>only if</strong> $[\mathbb M,t_{a}]=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The scalar row, in full.</strong> The cyclic term vanishes by cyclicity of the trace; the first term vanishes <strong>on shell</strong>, because $\Box\Xi=-\tfrac12\nabla_{\Xi}V$ and $\nabla_{\Xi}V$ is a polynomial in $\Xi$ — the potential is built from the invariants $\operatorname{tr}\Xi^{n}$ — <strong>so it commutes with $\Xi$ and the trace of its commutator is zero.</strong> The fifteen scalar charges close exactly, for any potential the census admits, <strong>and the invariance of the potential under $\Xi\mapsto U\Xi U^{\dagger}$ is the whole of the reason.</strong></p>
+<p><strong>The fermion row, and it is a real constraint.</strong> The commutator is the whole of the structure and the sign a convention, so the divergence vanishes only for generators commuting with the mass matrix. <strong>With a flavour-blind Yukawa, $\mathbb M\propto\mathbb 1$ and all fifteen survive; with a general Yukawa matrix none does beyond the stabiliser of $y$ and $y'$.</strong> <strong>The fifteen charges return for the condensate, and the source decides whether they survive it.</strong></p>
+<p><strong>Three consequences, in order of how easy they are to overread.</strong></p>
+<ol>
+<li><strong>The charge is real and the gauge field is not.</strong> Fifteen currents are ordinarily conserved, <strong>and nothing is charged under them</strong>, because the field that would respond carries the coupling that has been set to zero. <strong>A conservation law with no gauge field on the other side of it</strong> — the reverse of the parent's <em>a current and no charge</em>.</li>
+<li><strong>Conservation is not conservation of anything the fluid transports.</strong> The parent's charge failed because the fluid carried it; here it is conserved because the fluid does not touch it. <strong>The mechanism inverted along with the result</strong>, which is why the count alone would mislead.</li>
+<li><strong>And it is on shell.</strong> Both halves close only after the matter equations are used, exactly as the parent's covariant continuity did. <strong>Nothing here is an off-shell identity.</strong></li>
+</ol>
+<h2 id="helmholtz-restored-in-the-ordinary-sense">Helmholtz, Restored in the Ordinary Sense</h2>
+<p><strong>The identity that failed is now an identity.</strong> The parent's ordinary Bianchi statement carries $-g_{4}f_{abc}$ times the cyclic sum of $A_{b}F_{c}$; <strong>at $g_{4}=0$ the right-hand side is zero and the cyclic sum of ordinary derivatives vanishes identically</strong>, for each of the fifteen.</p>
+<p><strong>Two of Helmholtz's statements follow, and the third does not.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>status at $g_{4}=0$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>vortex lines do not end</td>
+<td><strong>holds</strong> (away from sources)</td>
+<td>$F_{a}$ is a curl of a potential</td>
+</tr>
+<tr>
+<td>circulation is conserved</td>
+<td><strong>holds</strong></td>
+<td>the transport that changed it is deleted</td>
+</tr>
+<tr>
+<td>the loop is the fluid's own</td>
+<td><strong>fails</strong> — and fails worse</td>
+<td>$\Omega$ has no connection part left to relate them</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first row comes with a topological caveat.</strong> A field that is globally an exact two-form is the curl of a potential, and its lines are closed or run to infinity; but on a region with nontrivial second cohomology a closed $F_{a}$ need not be exact, and a monopole configuration — admitted here, since each field is free — has field-strength lines that terminate on the singularity. <strong>The identity is local and holds away from sources; the case forbids no source, because no field is charged.</strong></p>
+<p><strong>The third row is the one $g_{4}=0$ makes worse rather than better.</strong> The parent's circulation changed by the connection's transport; that transport is gone, so circulation is conserved — <strong>but the vorticity is now built from a field that has nothing whatever to do with the flow.</strong> <strong>The vorticity's lines are conserved and they are not the fluid's lines</strong> — and at $g_{4}=0$ they are not even coupled to them.</p>
+<p><strong>The helicity, and the one count that goes up.</strong> $\theta_{4}\operatorname{tr}(\mathbb{F}\wedge\mathbb{F})$ becomes, at $g_{4}=0$, the sum of fifteen abelian Chern–Simons total derivatives, $\sum_{a}\theta_{4}\,\mathrm{d}(A_{a}\wedge\mathrm{d}A_{a})$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>topological invariants</td>
+<td>$1$ (non-abelian instanton number)</td>
+<td>$15$ (abelian linkings)</td>
+</tr>
+<tr>
+<td>coefficients</td>
+<td>$1$ ($\theta_{4}$)</td>
+<td>$1$ ($\theta_{4}$)</td>
+</tr>
+<tr>
+<td>enters an equation?</td>
+<td>no</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The identification is an identification, not a derivation.</strong> That $\theta_{4}\operatorname{tr}(\mathbb{F}\wedge\mathbb{F})$ <em>is</em> the fluid's helicity is carried over from the parent, which labels it the same way; no derivation of that reading is offered here or there. <strong>What is derived, and all this article uses, is narrower</strong>: the term is a total derivative, it therefore enters no equation, and at $g_{4}=0$ it splits into fifteen abelian Chern–Simons terms.</p>
+<p><strong>Fifteen invariants, one parameter.</strong> The fifteen are independent <em>as functionals</em> — each is the integral of its own $A_{a}\wedge\mathrm{d}A_{a}$ — but they share the one coefficient, so what the action fixes is their sum and not fifteen separate couplings.</p>
+<h2 id="the-frame-leaves-the-connection">The Frame Leaves the Connection</h2>
+<p><strong>The velocity, before and after.</strong></p>
+<p>$$
+\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}\partial_{\imath}U_{\mathrm{frm}}-i\,g_{4}\,U_{\mathrm{frm}}^{\dagger}A_{\imath}U_{\mathrm{frm}}
+\qquad\longrightarrow\qquad
+\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}\partial_{\imath}U_{\mathrm{frm}} .
+$$</p>
+<p><strong>Two statements follow, and the second is the article's sharpest.</strong></p>
+<p><strong>One: the flow is now pure Maurer–Cartan.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>expression</td>
+<td>the frame's own logarithmic derivative</td>
+</tr>
+<tr>
+<td>Hermiticity</td>
+<td>anti-Hermitian, $\mathfrak{u}(4)$-valued</td>
+</tr>
+<tr>
+<td>depends on $A$?</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>physical parameters</td>
+<td>still $12$, a section of $\mathrm{U}(4)/\mathrm{U}(1)^{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The frame has simply stopped being coupled to anything</strong> — it keeps its velocity and loses its connection.</p>
+<p><strong>Two: the parent's two objects become two non-interacting fluids.</strong> The parent's mark was that velocity and vorticity come from different fields and the <em>coupling</em> relates them. At $g_{4}=0$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>equation</th>
+<th>contains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the vorticity equation</td>
+<td>no $\Xi$</td>
+</tr>
+<tr>
+<td>the condensate equation</td>
+<td>no $A$</td>
+</tr>
+<tr>
+<td>the frame's equation</td>
+<td>no $A$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So the fluid of this case is two fluids — a fifteen-fold free vorticity field and a self-interacting condensate — that happen to be written in one action.</strong></p>
+<p><strong>The centrifugal term survives, and it is now the frame's alone.</strong> In the eigenvalue chart the label equation carries</p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\partial_{\imath}\rho_{k}
+=-\tfrac12\frac{\partial V}{\partial\rho_{k}}
++2\sum_{l\ne k}\bigl(\rho_{k}-\rho_{l}\bigr)\sum_{\imath}\varepsilon_{\imath}\bigl|\Omega_{\imath,kl}\bigr|^{2},
+$$</p>
+<p><strong>unchanged in form</strong>, but with $\Omega$ evaluated at $g_{4}=0$: <strong>the labels are still pushed apart where the frame twists and the splitting is largest, and they no longer feel the connection at all.</strong> The identity direction is still invisible, still because the weight vanishes at $k=l$ — and now there is no second reason to check, because the connection's diagonal contribution no longer exists.</p>
+<p><strong>The frame's own equation is the off-diagonal projection of the matrix equation</strong> of <a href="the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">the field equations article</a>, <strong>and at $g_{4}=0$ that projection is free of $A$ by inspection.</strong> The frame remains dynamical — it is not an algebraic constraint and never was — and it is now dynamical with no connection to respond to.</p>
+<p><strong>"One force" becomes "no force", and the phrase's content has to be restated rather than repeated.</strong> The parent says $g_{4}$ appears twice in the fluid — in the commutator inside $\mathbb{F}$ and in the $\Omega$ of the frame — and that the identity of the two appearances is the whole content of <em>one force</em>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two appearances</td>
+<td>$g_{4}$ and $g_{4}$</td>
+<td>$0$ and $0$</td>
+</tr>
+<tr>
+<td>the identity of the two</td>
+<td>a constraint on the theory</td>
+<td><strong>vacuous</strong></td>
+</tr>
+<tr>
+<td>what it rules out</td>
+<td>an abelian limit at finite $g_{4}$</td>
+<td>nothing</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>This is weaker than the parent's statement and should be reported as weaker</strong> — the phrase survives as an identity of values, not as a constraint on the theory.</p>
+<h2 id="the-constraint-and-the-mass-that-was-never-there">The Constraint, and the Mass That Was Never There</h2>
+<p><strong>The Gauss law is now source-free.</strong></p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}\,\partial_{\imath}F_{a,\imath t}=0
+\qquad\Longleftrightarrow\qquad
+\partial\!\cdot\!\vec E_{a}=0,
+\qquad a=1,\dots,15 .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>number of constraints</td>
+<td>$15$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>first class?</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>canonical pairs removed</td>
+<td>$15$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>transverse modes</td>
+<td>$30$</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td><strong>what it sets</strong></td>
+<td>the <strong>covariant</strong> divergence of $\vec E$ <strong>to the charge</strong></td>
+<td>the <strong>ordinary</strong> divergence of $\vec E$ <strong>to zero</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count of constraints is unchanged, and that is why the mode count is unchanged.</strong> What changed is what the constraint <em>says</em>, and it changed twice: <strong>the right-hand side goes to zero, and the covariant divergence becomes an ordinary one.</strong> So the field's longitudinal part is set to zero rather than to the charge, and it is set there by the unadorned divergence — both halves are consequences of the same vanishing factor.</p>
+<p><strong>And this is where the fluid statement must be made carefully, because the obvious reading is wrong.</strong> It is tempting to say the fluid has become incompressible. <strong>It has not.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>claim</th>
+<th>true?</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fluid is incompressible</td>
+<td><strong>no</strong></td>
+<td>the divergence set to zero is $\vec E$'s, not the velocity's</td>
+</tr>
+<tr>
+<td>$\vec E$ is the velocity</td>
+<td><strong>no</strong></td>
+<td>it is the momentum conjugate to $A$</td>
+</tr>
+<tr>
+<td>the Gauss law constrains $\partial\!\cdot\!\Omega$</td>
+<td><strong>no</strong></td>
+<td>the frame's second-order equation may, but that is dynamics</td>
+</tr>
+<tr>
+<td>$\partial\!\cdot\!\vec A=0$ is a consequence</td>
+<td><strong>no</strong></td>
+<td>it remains a gauge choice</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The parent's distinction survives the case</strong>: a fluid can be <em>charge-constrained</em> without being <em>incompressible</em>, and what disappears here is the charge — so <strong>the constraint loses its source and the compressibility of the flow is exactly as unconstrained as it was.</strong> That is the parent's point that no mass term sets a divergence to zero.</p>
+<p><strong>The mass-like coefficient is the sharpest statement of the case, and it is identically zero.</strong></p>
+<p>$$
+m^{2}_{(k,l)}=g_{4}^{2}\bigl(\rho_{k}-\rho_{l}\bigr)^{2}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>at $g_{4}=0$, symmetric background</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>at $g_{4}=0$, <strong>any</strong> background</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>at $g_{4}=0$, <strong>any</strong> splitting</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>what carried the mass</td>
+<td>$g_{4}^{2}$, not the splitting</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>No amount of stratification can make a vector heavy when the charge is zero.</strong> That is the fluid statement of the sibling article's <em>no Proca equation</em>, and the two are the same computation read at two levels: <strong>the mass was never in the splitting; it was in $g_{4}^{2}$ times the splitting.</strong></p>
+<p><strong>The baroclinic torque still vanishes, and for the parent's reason.</strong> The potential carries no derivative and $p_{k}=\partial V/\partial\rho_{k}$ depends on the labels alone, <strong>so the pressure gradient and the label gradient are parallel in each label's own pair — and their cross product, which is the torque, is zero.</strong> <strong>At $g_{4}=0$ the question is doubly moot</strong>: the vorticity is not generated by the condensate, and now it is not generated by anything else either.</p>
+<h2 id="what-the-fluid-is-not">What the Fluid Is Not</h2>
+<p><strong>Five readings that the article refuses, each with its reason.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>tempting reading</th>
+<th>verdict</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a weak-coupling limit</td>
+<td><strong>no</strong></td>
+<td>the local gauge group is $[U(1)]^{15}$ at the value, and no power series reproduces that</td>
+</tr>
+<tr>
+<td>an incompressible fluid</td>
+<td><strong>no</strong></td>
+<td>the constrained divergence is the field's, not the velocity's</td>
+</tr>
+<tr>
+<td>a fluid with a charge it can use</td>
+<td><strong>no</strong></td>
+<td>the charges are conserved and inert — nothing is gauged</td>
+</tr>
+<tr>
+<td>three decoupled fluids</td>
+<td><strong>no, two</strong> — or three in the vacuum</td>
+<td>the condensate and the source keep their Yukawa</td>
+</tr>
+<tr>
+<td>a fluid with an Euler equation</td>
+<td><strong>no</strong> — still shorthand</td>
+<td>the velocity is internal and there is no material derivative</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first row, in one line.</strong> A limit takes $g_{4}\to0$ along a trajectory and keeps a leading term; <strong>this is the value</strong>, and the difference is <em>not</em> in the structure constants — <strong>those are unchanged, and that is the point</strong> — but in what they multiply: at $g_{4}=0$ the gauge transformations commute and the local group is $[U(1)]^{15}$. <strong>No power series in $g_{4}$ reproduces that</strong>, because every finite order still acts non-abelianly. <strong>So nothing here is a leading-order approximation to the parent's fluid</strong> — it is a different fluid, reached by a substitution and not by a truncation.</p>
+<p><strong>The fourth row needs the caveat stated.</strong> The connections decouple from everything, but the condensate and the source do not decouple from each other: <strong>the Yukawa survives</strong> (§<em>The Condensate and the Source Keep Their Coupling</em>), so the split is two off the vacuum. <strong>In the vacuum the fermions go free as well, and the count becomes three.</strong></p>
+<p><strong>And the names still do not apply.</strong> "Euler equation" remains shorthand for the Yang–Mills equation and keeps its scare quotes; <strong>Helmholtz's theorems are statements about a vorticity that is not the velocity's curl</strong>, as the parent says and as $g_{4}=0$ makes more acute rather than less.</p>
+<h2 id="the-condensate-and-the-source-keep-their-coupling">The Condensate and the Source Keep Their Coupling</h2>
+<p><strong>One sector is untouched, and saying which one is the article's scope check.</strong> $V$ is the same six-term truncation with the same six constants; the invariants are the same. <strong>So the following survive entire, with no substitution made:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+<th>changed by $g_{4}=0$?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the potential</td>
+<td>the six-term truncation</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the equation of state</td>
+<td>$V(\rho_{1},\dots,\rho_{4})$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the pressures</td>
+<td>four, $\partial V/\partial\rho_{k}$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the sound speeds</td>
+<td>three, one doubly degenerate</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the mixing angle</td>
+<td>one</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The label chart is the one place in the case where the fluid keeps its full content</strong>, and it keeps it because the potential never contained $g_{4}$.</p>
+<p><strong>The source stays attached to the condensate through the Yukawa block, and detached from the vorticity.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>couples to</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen vorticities</td>
+<td>nothing</td>
+<td>free, linear, passive</td>
+</tr>
+<tr>
+<td>condensate, sixteen real scalars</td>
+<td>itself (quartic) and the source (Yukawa)</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>sixteen Weyl fields</td>
+<td>the condensate (Yukawa)</td>
+<td>free in the vacuum, coupled off it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The middle row is why this is a case and not a truncation.</strong> Setting $g_{4}=0$ would be a much poorer theory if it also removed the potential; <strong>it removes exactly one thing — the coupling — and the fluid keeps its equation of state, its stratification and its source.</strong></p>
+<p><strong>And the source is massless in the vacuum</strong>, as the sibling article shows: $\mathbb M(0)=0$, so above VR the fermions are free even though the Yukawa is not zero.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>where</th>
+<th>sectors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>off the vacuum</td>
+<td><strong>two</strong> — {connections} and {condensate $+$ source}</td>
+</tr>
+<tr>
+<td>in the vacuum</td>
+<td><strong>three</strong> — connections, condensate, source</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The primary split is always two, {the fifteen connections} against {everything else}; in the vacuum that second block splits again.</strong> The count of sectors is two off the vacuum and three in it, and what makes the difference is the mass matrix alone.</p>
+<h2 id="objections">Objections</h2>
+<p><strong>The five strongest objections, with their short answers; the arguments follow.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>objection</th>
+<th>short answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"this is the free theory, so of course everything is conserved"</td>
+<td>the <strong>gauge</strong> sector is free; the matter sector is not</td>
+</tr>
+<tr>
+<td>"the charges are unobservable, so the result is empty"</td>
+<td>unobservable, yes; empty, no — that <strong>is</strong> the content</td>
+</tr>
+<tr>
+<td>"$U(4)$ has sixteen generators"</td>
+<td>the centre acts trivially; <strong>fifteen</strong> act</td>
+</tr>
+<tr>
+<td>"a zero coupling is a degenerate point"</td>
+<td>answered in <a href="the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">the action article</a></td>
+</tr>
+<tr>
+<td>"with the frame decoupled there is nothing flowing"</td>
+<td>the frame keeps twelve parameters and a second-order equation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>"This is the free theory, so of course everything is conserved."</strong> The gauge sector is free; the matter sector is not. The quartic is present, the Yukawa is present, and the scalar equation is nonlinear. <strong>The fifteen scalar charges are conserved because the potential is a function of invariants — a constraint on a nonzero potential, not the absence of one.</strong> Setting the quartics to zero would weaken the statement rather than strengthen it, since the charge would then rest on the free Lagrangian's symmetry alone.</p>
+<p><strong>"If nothing is charged under the fifteen, the charges are unobservable and the result is empty."</strong> Correct on the first half, and it is the content rather than an objection to it. <strong>The parent's claim is that above VR there is a current and no charge; this article supplies the complementary half — charges exist, and nothing gauges them.</strong> Observability is a below-VR question, and everything here is above VR only.</p>
+<p><strong>"$U(4)$ has sixteen generators, so the count should be sixteen."</strong> The centre acts trivially on $\Xi$, since $e^{i\alpha}\Xi e^{-i\alpha}=\Xi$, so the faithful group is $\mathrm{PU}(4)$; and the sixteenth current vanishes identically for any Hermitian $\Xi$. <strong>Fifteen is the count of what a Hermitian matrix can be charged under, not the dimension of $U(4)$</strong> — §<em>The Charge That Returns</em> computes the vanishing.</p>
+<p><strong>"A zero coupling is a degenerate point, so this is the theory's limit and not a theory."</strong> <a href="the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The action article</a> answers this and the answer is not repeated here: <strong>at the value the gauge transformations commute and no power series in $g_{4}$ reproduces that</strong>, since every finite order still carries the non-abelian structure. <strong>That argument is what files this as a case; this article only adds that the fluid's exhibits — passive vorticity, fifteen inert charges — are the same fact seen from the chart.</strong></p>
+<p><strong>"With the frame decoupled, the fluid language is empty — there is nothing flowing."</strong> The frame keeps twelve parameters and a second-order equation, the centrifugal drive survives in the label equation, and the label chart with its equation of state survives entire. <strong>What is gone is the coupling, not the flow.</strong></p>
+<h2 id="the-counts">The Counts</h2>
+<p><strong>The whole article, as a table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>parent, $g_{4}\ne0$</th>
+<th>this case, $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>vorticity equations</td>
+<td>$15$, nonlinear, self-transporting</td>
+<td>$15$, linear, passive</td>
+</tr>
+<tr>
+<td>constraints</td>
+<td>$15$ Gauss laws, <strong>sourced</strong></td>
+<td>$15$ Gauss laws, <strong>source-free</strong></td>
+</tr>
+<tr>
+<td>physical gauge modes</td>
+<td>$30$</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>ordinarily conserved currents</td>
+<td><strong>none</strong> (simple algebra)</td>
+<td>$15$ for the condensate; the source's depend on $y,y'$</td>
+</tr>
+<tr>
+<td>topological invariants</td>
+<td>$1$ (non-abelian instanton number)</td>
+<td>$15$ (abelian linkings)</td>
+</tr>
+<tr>
+<td>coupling constants</td>
+<td>$15$</td>
+<td>$14$</td>
+</tr>
+<tr>
+<td>condensate</td>
+<td>$16$ real, coupled to $A$ through $\Omega$</td>
+<td>$16$ real, $A$-free</td>
+</tr>
+<tr>
+<td>source</td>
+<td>rides the flow</td>
+<td>free in the vacuum, Yukawa to $\Xi$</td>
+</tr>
+<tr>
+<td>mass of a split pair</td>
+<td>$g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$</td>
+<td>$0$, identically</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Which rows move, and why.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>direction</th>
+<th>the reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>self-transport</td>
+<td>$1\to0$</td>
+<td>the term carries $A$</td>
+</tr>
+<tr>
+<td>charge count</td>
+<td>$0\to15$</td>
+<td>the same term carries $A$</td>
+</tr>
+<tr>
+<td>vector mass</td>
+<td>$\to0$</td>
+<td>it carries $g_{4}^{2}$</td>
+</tr>
+<tr>
+<td>coupling constants</td>
+<td>$15\to14$</td>
+<td>one constant set to zero</td>
+</tr>
+<tr>
+<td>modes</td>
+<td>$30\to30$</td>
+<td>the constraint count is unchanged</td>
+</tr>
+<tr>
+<td>invariants</td>
+<td>$1\to15$</td>
+<td>non-abelian Chern–Simons becomes abelian</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Everything that measured <em>exchange</em> collapses</strong> — self-transport, the transport of the current, the constant that did the transporting, the mass that measured its strength. <strong>Everything that measured <em>inventory</em> stays put or rises</strong> — the modes stay at $30$, and the topological invariants go from one to fifteen.</p>
+<p><strong>The case does not simplify what the fluid is made of; it simplifies what the fluid does to itself.</strong></p>
+<h2 id="checks">Checks</h2>
+<p><strong>Fourteen statements, each checkable from the displays above.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>what is checked</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>only two substitutions</td>
+<td>$D\to\partial$; the coefficient in front of the source; potential, Yukawa and label chart untouched, and the current itself survives</td>
+</tr>
+<tr>
+<td>2</td>
+<td>one term dies everywhere</td>
+<td>$-g_{4}f_{abc}A_{b}X_{c}$ gives continuity, Helmholtz, transport and Gauss their ordinary form at once</td>
+</tr>
+<tr>
+<td>3</td>
+<td>the vorticity</td>
+<td>linear, sourceless, superposable at any amplitude, fifteen-fold degenerate; $30$ modes</td>
+</tr>
+<tr>
+<td>4</td>
+<td>fifteen currents close</td>
+<td>the parent's obstruction carried $A$; $\mathfrak{su}(4)$ is still simple and non-abelian</td>
+</tr>
+<tr>
+<td>5</td>
+<td>the scalar current</td>
+<td>divergence $0$ on shell, for any potential built from invariants</td>
+</tr>
+<tr>
+<td>6</td>
+<td>the fermion current</td>
+<td>divergence $\propto\bar\xi[\mathbb M,t_{a}]\xi$; zero only for a flavour-blind Yukawa</td>
+</tr>
+<tr>
+<td>7</td>
+<td>$\mathrm{d}F_{a}=0$</td>
+<td>lines do not end, circulation conserved; the loops are still not the flow's own</td>
+</tr>
+<tr>
+<td>8</td>
+<td>the helicity</td>
+<td>fifteen abelian Chern–Simons total derivatives, one $\theta_{4}$, no equation affected</td>
+</tr>
+<tr>
+<td>9</td>
+<td>the frame</td>
+<td>keeps its $12$ parameters, loses its coupling, keeps the centrifugal term</td>
+</tr>
+<tr>
+<td>10</td>
+<td>the constraint</td>
+<td>fifteen first-class; no divergence condition on $\Omega$ is supplied in its place</td>
+</tr>
+<tr>
+<td>11</td>
+<td>the mass</td>
+<td>$g_{4}^{2}(\rho_{k}-\rho_{l})^{2}\equiv0$ — no Proca mass at any splitting</td>
+</tr>
+<tr>
+<td>12</td>
+<td>the sectors</td>
+<td>two off the vacuum, three in it</td>
+</tr>
+<tr>
+<td>13</td>
+<td>fifteen and not sixteen</td>
+<td>$\mathrm{PU}(4)$; $e^{i\alpha}\Xi e^{-i\alpha}=\Xi$ <strong>identically</strong>, so the centre's current vanishes identically and fifteen generators act</td>
+</tr>
+<tr>
+<td>14</td>
+<td>the charge is not a tautology</td>
+<td>$[\nabla_{\Xi}V,\Xi]=0$ <strong>identically</strong>, because $\nabla_{\Xi}V$ is a polynomial in $\Xi$ whenever $V$ is built from its traces; a term that is <em>not</em> an invariant has no such reason and its commutator does not vanish</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<p><strong>One sentence.</strong> The case with no force is, in the fluid chart, <strong>the case with no charge</strong> — the connection's charge under itself, which is what the four failures were about — and the identification is exact rather than rhetorical.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>what failed</td>
+<td>four ordinary statements</td>
+<td><strong>none of the four</strong></td>
+</tr>
+<tr>
+<td>why it failed</td>
+<td>the connection's charge under itself</td>
+<td>—</td>
+</tr>
+<tr>
+<td>the vorticity</td>
+<td>self-transporting, sourced, nonlinear</td>
+<td><strong>passive</strong></td>
+</tr>
+<tr>
+<td>the charges</td>
+<td>none</td>
+<td><strong>fifteen</strong> for the condensate, inert</td>
+</tr>
+<tr>
+<td>the frame</td>
+<td>frame $+$ connection</td>
+<td><strong>pure Maurer–Cartan</strong></td>
+</tr>
+<tr>
+<td>the vector mass</td>
+<td>$g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$</td>
+<td><strong>zero, identically</strong></td>
+</tr>
+<tr>
+<td>the equation of state</td>
+<td>four pressures, three speeds</td>
+<td><strong>unchanged</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What remains is a passive fifteen-fold vorticity.</strong> Linear, sourceless, superposable at any amplitude, exactly degenerate across its labels, with vortex lines that superpose rather than stretch and fifteen topological invariants where the parent had one. <strong>It is the only fluid object in the collection that neither stirs nor is stirred</strong>, and that is a property of the value and not of an approximation to it.</p>
+<p><strong>The charge returns, and it is inert.</strong> Fifteen currents close where the parent proved none could, <strong>because the premise that proof rested on — a gauge field standing between a current and its divergence — is what the substitution removes.</strong> The algebra is unchanged: $\mathfrak{su}(4)$ is still simple, and the currents still form its adjoint. <strong>They close for the condensate exactly, and for the source only as far as the Yukawa is flavour-blind</strong>; and nothing is charged under them, so they constrain matter and feed no dynamics.</p>
+<p><strong>The frame leaves the connection and keeps everything else.</strong> $\Omega$ becomes the pure Maurer–Cartan form, the labels keep their centrifugal drive and lose the force that drove it, and <strong>the mass that stratification would supply is identically zero — so no splitting can make a vector heavy.</strong> The equation of state survives entire, which is why this is a case and not a truncation.</p>
+<p><strong>The honest summary.</strong> The fluid is not a weaker fluid, but its forces are not weak — they are <strong>gone</strong>, and the conservation laws it keeps are conserved because <strong>nothing is charged under them</strong>.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Omega_{\imath}$</td>
+<td>frame velocity; at $g_{4}=0$ the pure Maurer–Cartan form $U^{\dagger}_{\mathrm{frm}}\partial_{\imath}U_{\mathrm{frm}}$, anti-Hermitian, $16$ real components per $\imath$</td>
+</tr>
+<tr>
+<td>$j_{a}^{\mathrm{sc}}$, $j_{a}$</td>
+<td>scalar current $2i\operatorname{tr}((\partial_{\imath}\Xi)[t_{a},\Xi])$, and the full current including the fermion bilinear</td>
+</tr>
+<tr>
+<td>$-g_{4}f_{abc}A_{b}X_{c}$</td>
+<td>the exchange term; zero at $g_{4}=0$, and the single source of all four ordinary-statement failures</td>
+</tr>
+<tr>
+<td>$m^{2}_{(k,l)}$</td>
+<td>$g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$, the stratification stiffness; identically zero here</td>
+</tr>
+<tr>
+<td>$\rho_{k}$</td>
+<td>the four eigenvalue labels of $\Xi$, $\rho_{1}\ge\dots\ge\rho_{4}$</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>coefficient of the helicity term; one constant, fifteen abelian invariants at $g_{4}=0$</td>
+</tr>
+<tr>
+<td>$Q[c]$</td>
+<td>$\int_{\Sigma}\sum_{a}c_{a}j_{a}^{t}$; a charge, and conserved exactly when $\partial\!\cdot\!(\sum_{a}c_{a}j_{a})=0$ ordinarily</td>
+</tr>
+<tr>
+<td>$\mathrm{PU}(4)$</td>
+<td>the faithful symmetry of the scalar sector; $U(4)$ modulo its centre, which acts trivially on Hermitian $\Xi$</td>
+</tr>
+<tr>
+<td>$F_{a,\imath\jmath}$</td>
+<td>$\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}$; at $g_{4}=0$ the whole curvature</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action</a></li>
+<li><a href="the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The Particular Case With No Force</a></li>
+<li><a href="the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">The Field Equations of the Case With No Force</a></li>
+<li><a href="particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Particular Cases and Approximations Above $M_{\mathrm{VR}}$</a></li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
