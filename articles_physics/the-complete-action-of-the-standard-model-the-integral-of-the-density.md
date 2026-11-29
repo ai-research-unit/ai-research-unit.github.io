@@ -32,7 +32,7 @@ and each of the four is a length in metres. The vector part is pure and carries 
 
 **The point.** The fields are read at the point $r$ — the four material coordinates $r'_{t},r_{x},r_{y},r_{z}$ that the measure integrates — so a density is $\mathcal L(r)$ and a functional derivative is taken at $r$. **The corpus writes no $x$ for this point**: $x$ names one space coordinate, and a four-slot label written $x$ would read as the space coordinate of that name, while the fourth slot is $r'_{t}$ and is never written $x^{0}$.
 
-**The four index letters.** The derivatives are written $\partial_{\mu}$ and the components of the connections $G_{a,\mu\nu}$, $W_{a,\mu\nu}$ and $B_{\mu\nu}$, with $\mu,\nu$ running over the four directions of the frame. **Every index is low and every sum names its index and its set**, as in $\sum_{a}\sum_{\mu}\varepsilon_{\mu}$, and no pair of equal indices is left to a summation convention. **The plain weight $\varepsilon$ rides on the contraction and on nothing else**: it is why the curvatures are contracted as $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ and why the measure, which multiplies four real lengths, carries no weight at all — a display that weights the measure has weighted the sum twice.
+**The four index letters.** $\mu$ and $\nu$ run over the four directions of the frame, and they index the components of the connections $G_{a,\mu\nu}$, $W_{a,\mu\nu}$ and $B_{\mu\nu}$ and nothing else. **A derivative carries no subscript on its $\partial$**: every partial derivative is a fraction that names its variable, $\frac{\partial h}{\partial r_{\mu}}$ or $\frac{\partial}{\partial r_{\mu}}\bigl(\bar c_aD_\mu c_a\bigr)$, with the index standing on the coordinate, and the compact $\partial_{\mu}$ is written nowhere in this article. **The four denominators are the four material parameters**, $r'_{t}$ and $r_{x},r_{y},r_{z}$; where a sum over $\mu$ needs one letter for all four, the temporal one is written $r_{t}$ for the length $r'_{t}$, because the index names the direction and renames no coordinate. **Every index is low and every sum names its index and its set**, as in $\sum_{a}\sum_{\mu}\varepsilon_{\mu}$, and no pair of equal indices is left to a summation convention. **The plain weight $\varepsilon$ rides on the contraction and on nothing else**: it is why the curvatures are contracted as $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ and why the measure, which multiplies four real lengths, carries no weight at all — a display that weights the measure has weighted the sum twice.
 
 **The superscript.** $\mathcal L_{\mathrm{SM}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its dimension is an energy per volume.
 
@@ -58,7 +58,7 @@ $$
 -\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}\\[3pt]
-&{}+\tfrac12\sum_{\mu}\varepsilon_{\mu}\partial_\mu h\,\partial_\mu h
+&{}+\tfrac12\sum_{\mu}\varepsilon_{\mu}\frac{\partial h}{\partial r_{\mu}}\frac{\partial h}{\partial r_{\mu}}
 -\tfrac12m_h^2h^2
 -\frac{m_h^2}{2v}h^3
 -\frac{m_h^2}{8v^2}h^4\\[3pt]
@@ -68,7 +68,7 @@ $$
 +\frac{M_Z^2}{v}h\sum_{\mu}\varepsilon_{\mu}Z_\mu Z_\mu
 +\frac{M_W^2}{v^2}h^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}
 +\frac{M_Z^2}{2v^2}h^2\sum_{\mu}\varepsilon_{\mu}Z_\mu Z_\mu\\[3pt]
-&{}+\sum_{f}\bar{\tilde{Ξ}}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde{Ξ}_f
+&{}+\sum_{f}\bar{\tilde{Ξ}}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\frac{\partial\tilde{Ξ}_f}{\partial r_{\mu}}
 -\sum_{f}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 -\sum_{f}\frac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f\\[3pt]
 &{}-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq
@@ -133,11 +133,11 @@ the scalar, the vacuum expectation value and the connection sharing one dimensio
 
 **The curvature row.** The connection of the display is the SI four-potential divided by $\sqrt{\mu_0}$ — **a normalization of the field and not a choice of units** — and that is why it carries a half: $[A_{a,\mu}]=[A^{\mathrm{SI}}_{\mu}]\,[\mu_0]^{-1/2}=MLT^{-1}Q^{-1}\cdot M^{-1/2}L^{-1/2}Q=M^{1/2}L^{1/2}T^{-1}$. Then $[G_{a,\mu\nu}]=[A]L^{-1}=M^{1/2}L^{-1/2}T^{-1}$, and $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is $ML^{-1}T^{-2}$. **It is the SI row $-\frac{1}{4\mu_0}F^{\mathrm{SI}}_{\mu\nu}F^{\mathrm{SI}}_{\mu\nu}$ with $F^{\mathrm{SI}}=\sqrt{\mu_0}\,G$**, and the $\sqrt{\mu_0}$ of the normalization is $1/(\sqrt{\epsilon_0}\,c)$, with $\mu_0=1/(\epsilon_0c^{2})$: that is where the $c$ of the curvature stands.
 
-**The scalar kinetic row.** $\tfrac12\sum_{\mu}\varepsilon_{\mu}\partial_\mu h\,\partial_\mu h$ gives $[h]^{2}L^{-2}=ML^{-1}T^{-2}$. **The $c$ is absent from the row because the derivative is taken against the length**: written against the time, the same row is $\frac{1}{2c^{2}}(\partial_{t'}h)^{2}-\frac12\lvert\nabla h\rvert^{2}$, and the $1/c^{2}$ is the square of the conversion $r'_{t}=ct'$ that the measure also carries. One $c$ per coordinate, and no second one.
+**The scalar kinetic row.** $\tfrac12\sum_{\mu}\varepsilon_{\mu}\frac{\partial h}{\partial r_{\mu}}\frac{\partial h}{\partial r_{\mu}}$ gives $[h]^{2}L^{-2}=ML^{-1}T^{-2}$. **The $c$ is absent from the row because the derivative is taken against the length**: written against the time, the same row is $\frac{1}{2c^{2}}\bigl(\frac{\partial h}{\partial t'}\bigr)^{2}-\frac12\lvert\nabla h\rvert^{2}$, and the $1/c^{2}$ is the square of the conversion $r'_{t}=ct'$ that the measure also carries. One $c$ per coordinate, and no second one.
 
 **The mass row.** $\tfrac12m_h^{2}h^{2}$ is an energy density when $m_h$ stands for the wave number of the mass, $\nu_{m_h}=m_hc/h$: then $[\nu_{m_h}]=L^{-1}$ and $\nu_{m_h}^{2}h^{2}=L^{-2}\cdot MLT^{-2}=ML^{-1}T^{-2}$. **A quadratic row carries an inverse length and not a mass** — the inverse Compton length $\nu_m$ of [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html) — and the difference between the two is exactly $c$ and $h$. The symbol in the display is the mass and the coefficient the row carries is $m_hc/h$; row $6$ and rows $30$–$38$ carry masses in this sense, and rows $7$–$10$ carry $M_W$ and $M_Z$ in the same one.
 
-**The fermion rows.** With $[\xi_f]=M^{1/2}T^{-1}$ the kinetic row $\bar\xi\,i\gamma\partial\xi$ is $MT^{-2}\cdot L^{-1}=ML^{-1}T^{-2}$, the mass row $\nu_f\bar\xi\xi$ is the same, and the gauge row $g\,\bar\xi\gamma A\xi$ is $[g]\cdot MT^{-2}\cdot M^{1/2}L^{1/2}T^{-1}$. **So the coupling of the display carries $[g]=M^{-1/2}L^{-3/2}T=1/\sqrt{\left[\frac{h}{2\pi}\,c\right]}$**, and $g\sqrt{\frac{h}{2\pi}\,c}$ is the dimensionless coupling of the theory. The check closes on that value: $\sqrt{\frac{2\pi}{h c}}\cdot MT^{-2}\cdot M^{1/2}L^{1/2}T^{-1}=ML^{-1}T^{-2}$.
+**The fermion rows.** With $[\xi_f]=M^{1/2}T^{-1}$ the kinetic row $\bar\xi\,i\gamma_{\mu}\frac{\partial\xi}{\partial r_{\mu}}$ is $MT^{-2}\cdot L^{-1}=ML^{-1}T^{-2}$, the mass row $\nu_f\bar\xi\xi$ is the same, and the gauge row $g\,\bar\xi\gamma A\xi$ is $[g]\cdot MT^{-2}\cdot M^{1/2}L^{1/2}T^{-1}$. **So the coupling of the display carries $[g]=M^{-1/2}L^{-3/2}T=1/\sqrt{\left[\frac{h}{2\pi}\,c\right]}$**, and $g\sqrt{\frac{h}{2\pi}\,c}$ is the dimensionless coupling of the theory. The check closes on that value: $\sqrt{\frac{2\pi}{h c}}\cdot MT^{-2}\cdot M^{1/2}L^{1/2}T^{-1}=ML^{-1}T^{-2}$.
 
 **So the display is not written in natural units.** Nothing is set to one. The three conversions a row needs are carried as symbols — the mass to its wave number, $c/h$, the coupling to $\sqrt{\frac{2\pi}{h c}}$, and the derivative's $c$ in the coordinate — and every other coefficient is the quantity it is named for: $v$ carries $[h]$, the quartics are dimensionless, and the mixing angles are pure numbers. **A row that is dimension four in the grading is an energy density in SI, and these four checks are what make the word dimension a statement about $M$, $L$ and $T$ rather than a count.**
 
@@ -203,7 +203,7 @@ so the classical equations of motion are the stationarity conditions of the inte
 $$
 \frac{\delta S}{\delta\tilde{Ξ}(r)}
 =\frac{\partial\mathcal L}{\partial\tilde{Ξ}}
--\sum_{\mu}\varepsilon_{\mu}\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\tilde{Ξ})}
+-\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\frac{\partial\mathcal L}{\partial\bigl(\partial\tilde{Ξ}/\partial r_{\mu}\bigr)}
 =0 .
 $$
 
@@ -220,7 +220,7 @@ The right-hand side is local and the left-hand side is an integral. The density 
 **A total derivative integrates to a surface term.** For any vector $V_\mu$ — the weight riding on the contraction —
 
 $$
-\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\,\sum_{\mu}\varepsilon_{\mu}\partial_\mu V_\mu=\oint_{\partial\Omega}\sum_{\mu}\varepsilon_{\mu}d\Sigma_\mu\,V_\mu ,
+\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\,\sum_{\mu}\varepsilon_{\mu}\frac{\partial V_\mu}{\partial r_{\mu}}=\oint_{\partial\Omega}\sum_{\mu}\varepsilon_{\mu}d\Sigma_\mu\,V_\mu ,
 $$
 
 so a term that is a total derivative contributes nothing to the equations of motion in the interior and contributes a boundary term to the action. The density's fourth census condition excludes such terms before the row count begins, and this is the reason: they add no piece to the physics of the interior. **The action is where the exclusion becomes visible as a boundary condition rather than as a deletion.**
@@ -232,7 +232,7 @@ $$
 \sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 $$
 
-and the density is a total derivative, $\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\sum_{\mu}\varepsilon_{\mu}\partial_\mu K_{a,\mu}$. So it is absent as a row, exactly as the census says, and present as a parameter. **But its integral need not vanish.** On a finite-action configuration the integral of the topological density is a count of quanta of action, the instanton number times $\frac{h}{2\pi}$, so in the standard normalisation
+and the density is a total derivative, $\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\sum_{\mu}\varepsilon_{\mu}\frac{\partial K_{a,\mu}}{\partial r_{\mu}}$. So it is absent as a row, exactly as the census says, and present as a parameter. **But its integral need not vanish.** On a finite-action configuration the integral of the topological density is a count of quanta of action, the instanton number times $\frac{h}{2\pi}$, so in the standard normalisation
 
 $$
 \frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\frac{g_s^{2}}{32\pi^{2}}
@@ -245,7 +245,7 @@ The constant of action is carried explicitly, and the phase is $e^{2\pi iS_\thet
 
 **The zero of the action is not fixed by the density.** Adding a constant $\Lambda$ to $\mathcal L$ changes the action by $\Lambda\int_{\Omega}d^{4}r_{\Phi}/c$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. [Minimal Coupling and the Total Action](minimal-coupling-and-the-total-action-with-the-standard-model.html) gives the ledger of what the frame does and does not fix. **So "the complete action" means complete at dimension four in the fields, and not complete in the zero.**
 
-**Gauge fixing and ghosts.** The density is written in unitary gauge and contains neither a fixing term nor a ghost. An action used in a path integral is usually written in a covariant gauge, with a fixing term $-\frac{1}{2\zeta}(\partial_\mu A_{a,\mu})^{2}$ and a ghost term $-\partial_\mu\bar c_a D_\mu c_a$. These are not rows of the physical density: they are the price of a gauge in which the propagator exists. The fixing makes the quadratic form invertible, and the ghost loop cancels the contribution of the two unphysical polarisations of the connection, so that no unphysical state and no row of the physical density is added. **Nothing cancels a term of the density**: what cancels is a degree of freedom. **The choice of unitary gauge is available here and not above $M_{\mathrm{VR}}$**, because a broken phase has a physical field basis and an unbroken one has none, which is why the PMEFT action carries a fixing and its ghosts and this one does not.
+**Gauge fixing and ghosts.** The density is written in unitary gauge and contains neither a fixing term nor a ghost. An action used in a path integral is usually written in a covariant gauge, with a fixing term $-\frac{1}{2\zeta}\bigl(\sum_{\mu}\varepsilon_{\mu}\frac{\partial A_{a,\mu}}{\partial r_{\mu}}\bigr)^{2}$ and a ghost term $-\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\bigl(\bar c_aD_\mu c_a\bigr)$. These are not rows of the physical density: they are the price of a gauge in which the propagator exists. The fixing makes the quadratic form invertible, and the ghost loop cancels the contribution of the two unphysical polarisations of the connection, so that no unphysical state and no row of the physical density is added. **Nothing cancels a term of the density**: what cancels is a degree of freedom. **The choice of unitary gauge is available here and not above $M_{\mathrm{VR}}$**, because a broken phase has a physical field basis and an unbroken one has none, which is why the PMEFT action carries a fixing and its ghosts and this one does not.
 
 ## The Action of the Truncation and the Tower
 
@@ -298,7 +298,7 @@ with $\Gamma_1$ dimensionless, so every term has the dimension of $h$. In a writ
 
 **3. The invariance check.** The density before a gauge is fixed is a gauge scalar: a gauge transformation is a field redefinition at each point and leaves it unchanged, and the integral over a region with a fixed metric is a scalar because the measure is invariant. **The display is written after the gauge is fixed**, in unitary gauge, so its gauge invariance is not manifest — it is one representative of the scalar and not the scalar itself, and its Goldstone fields have been eaten. The two statements agree because the physical content is the orbit: the unfixed density is constant along it, and the unitary-gauge density is one point of it, written once. The region and the boundary data are held fixed while the orbit is counted once, which is the same statement that Faddeev and Popov make with a fixing and a determinant. **Global symmetries integrate the same way**: a total derivative of a current integrates to a surface term, and that is Noether's theorem read as a statement about the action.
 
-**4. The boundary check.** Two densities that differ by $\sum_{\mu}\varepsilon_{\mu}\partial_\mu V_\mu$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The theta angle is the case where the difference is a parameter rather than a nuisance.
+**4. The boundary check.** Two densities that differ by $\sum_{\mu}\varepsilon_{\mu}\frac{\partial V_\mu}{\partial r_{\mu}}$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The theta angle is the case where the difference is a parameter rather than a nuisance.
 
 **5. The reproduction check.** The action reproduces the density's own results: the eight-line display integrates to the Standard Model action whose Feynman rules are the fifty-three vertices, whose parameters are the nineteen, and whose zeroth-order term in the constant of action is the classical theory. **The loop terms are the corrections, and they are ordered by the same unit that $S$ is measured in.**
 
@@ -333,6 +333,7 @@ $$
 | $\int d^{4}r_{\Phi}\,\mathcal L$ | the integral before the $1/c$, equal to $c\,S$; dimension $ML^{3}T^{-2}$, an action times a velocity, an energy times a length, a mass times a velocity squared times a length |
 | $\tilde R_\Phi$ | the material four-position, $i r'_{t}\,e_t+\vec r_\Phi$, four lengths; $r'_{t}=c\,t'$ is the temporal coordinate |
 | $r$ | the point the fields are read at, the four material coordinates the measure integrates; the label of a density $\mathcal L(r)$ and of a functional derivative |
+| $\frac{\partial f}{\partial r_{\mu}}$ | the derivative of $f$ against the material coordinate $\mu$ names, $r'_{t}$ or $r_{x},r_{y},r_{z}$; the index stands on $r$ and never on the $\partial$, $r_{t}$ is the length $r'_{t}$, and no compact $\partial_{\mu}$ is written |
 | $\delta_{\mu\nu}$, $\varepsilon$ | the unit metric, $(1,1,1,1)$, which raises nothing; and the plain weight, $(1,-1,-1,-1)$, a sign vector of the product that rides on a contraction |
 | $c$ | the local speed of light, $TL^{-1}$; the conversion between $r'_{t}$ and $t'$, and the factor in front of the integral |
 | $\Omega$, $\partial\Omega$ | the integration region and its boundary |
