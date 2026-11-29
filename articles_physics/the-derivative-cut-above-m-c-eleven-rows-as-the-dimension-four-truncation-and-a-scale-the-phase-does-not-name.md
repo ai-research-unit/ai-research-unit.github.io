@@ -37,7 +37,7 @@ $$
 
 **Rows $4$ and $5$ carry the only operators below four, and the row is still dimension four.** $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ are dimension two, and their coefficients $\mu_{\Xi}$ and $\mu_{s}$ are dimension two as well, so each row totals four. **The cut is a ceiling on the row's dimension and not a floor on the operator's**, and a mass term sits exactly at the ceiling rather than under it.
 
-**Everything the cut admits is written, and that is the claim the word "complete" makes.** [The complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) uses the word in exactly this sense: complete at dimension four, for this content.
+**Everything the cut admits is written, and that is the claim the word "complete" makes.** [The complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) uses the word in exactly this sense: complete at dimension four, for this content.
 
 ## The Tower the Census Excludes
 
@@ -134,6 +134,6 @@ What the corner buys is finiteness, and what it costs is the ability to state it
 
 - [The Census Rule Above $M_{\mathrm{VR}}$](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). The four conditions, of which the third is this corner.
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html). Why the count at dimension four is finite.
-- [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows the cut produces.
+- [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows the cut produces.
 - [Particular Cases and Approximations Above $M_{\mathrm{VR}}$](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The *no scale* absence that leaves $\Lambda$ unnamed.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The same corner below $M_{\mathrm{VR}}$, where $\Lambda$ has a floor.

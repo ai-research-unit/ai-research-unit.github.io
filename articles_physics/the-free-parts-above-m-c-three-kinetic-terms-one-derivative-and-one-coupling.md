@@ -54,7 +54,7 @@ $$
 
 **The basis in which the same physics needs $\tfrac18$.** Written with the printed arrays $G_{a}$ instead of the normalised $t_{a}$, the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, **so the coefficient is not $\tfrac14$ and not $\tfrac18$ uniformly**: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner. **That is why every vertex of this category is read from $t_{a}$**, and why [the primordial action](the-lagrangian-and-the-primordial-model.html) fixes the passage from the printed arrays to $t_{a}$ once, in one rescaling and one rotation of the diagonal frame.
 
-**What the row does not carry.** No mass: a term $\operatorname{tr}\sum_{\mu}\varepsilon_{\mu}A_{\mu} A_{\mu}$ is invariant under a global transformation and **not under a local one**, since $A_{\mu}\mapsto UA_{\mu}U^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$ turns the quadratic form into something else. **No cubic $F^{3}$**: the curvature carries dimension two, so the cube carries six. **No derivative of the curvature**: dimension five. **And no $\theta_{4}$**: the topological density is a total derivative and the fourth condition excluded it, which is why [the complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints it on the last line and not among the eleven.
+**What the row does not carry.** No mass: a term $\operatorname{tr}\sum_{\mu}\varepsilon_{\mu}A_{\mu} A_{\mu}$ is invariant under a global transformation and **not under a local one**, since $A_{\mu}\mapsto UA_{\mu}U^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$ turns the quadratic form into something else. **No cubic $F^{3}$**: the curvature carries dimension two, so the cube carries six. **No derivative of the curvature**: dimension five. **And no $\theta_{4}$**: the topological density is a total derivative and the fourth condition excluded it, which is why [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints it on the last line and not among the eleven.
 
 ## Row 2: The Fermion, and Why There Is No Half
 
@@ -102,7 +102,7 @@ $$
 
 **No mass, for any field.** The fifteen vectors cannot have one and the sixteen fermions decline one; the scalar's two masses are rows $4$ and $5$, and they are potential terms.
 
-**No ghost kinetic term among the eleven.** $-\partial\bar c Dc$ exists and is the ghost's, and it belongs to the gauge-fixing row that [the complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints on its last line. **A free part is a row of the eleven, and the ghost is not one.**
+**No ghost kinetic term among the eleven.** $-\partial\bar c Dc$ exists and is the ghost's, and it belongs to the gauge-fixing row that [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints on its last line. **A free part is a row of the eleven, and the ghost is not one.**
 
 **No $\tfrac12$ that is not a trace, and no $2$ that is not a $\mathrm{U}(1)$.** The three coefficients are $\tfrac14$, $1$, $1$; a display with $\tfrac12$ on the fermion, or with $\tfrac12$ on the scalar's trace mode, **has moved a normalisation into a coefficient**, and the count of parameters will not show it.
 
@@ -144,4 +144,4 @@ $$
 - [The Canonical Basis](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The rescaling that removes the second kinetic term and the four costs.
 - [The Gauge Self-Couplings](the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets.html). What row $1$ contains beyond its propagator.
 - [The Two Masses](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). The quadratic potential, which is where the $\sqrt2$ pays off.
-- [The Complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The three rows in place.
+- [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The three rows in place.

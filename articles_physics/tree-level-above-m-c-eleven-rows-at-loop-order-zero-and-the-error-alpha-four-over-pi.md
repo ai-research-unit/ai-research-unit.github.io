@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The claim.** [The classical corner of the approximation lattice](classical-relativity-the-corner-with-no-quanta.html) takes $\frac{h}{2\pi}\to0$ and moves nothing else. Above $M_{\mathrm{VR}}$ the move transfers, and it transfers in a form the broken phase does not have: **it deletes no row, no vertex and no field**, because no loop is written in the eleven rows of [the complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). What it deletes is the correction that is not a row — the running, the one-loop effective potential, the trace anomaly and the zero-point energy. **The primordial phase as written is already the tree-level corner, and the corner's error is $\alpha_4/\pi$.**
+**The claim.** [The classical corner of the approximation lattice](classical-relativity-the-corner-with-no-quanta.html) takes $\frac{h}{2\pi}\to0$ and moves nothing else. Above $M_{\mathrm{VR}}$ the move transfers, and it transfers in a form the broken phase does not have: **it deletes no row, no vertex and no field**, because no loop is written in the eleven rows of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). What it deletes is the correction that is not a row — the running, the one-loop effective potential, the trace anomaly and the zero-point energy. **The primordial phase as written is already the tree-level corner, and the corner's error is $\alpha_4/\pi$.**
 
 **The answer.**
 
@@ -12,7 +12,7 @@ $$
 
 **Why this is worth an article when nothing is deleted.** In the broken phase the corner is a choice: a reader may compute at tree level or at one loop, and [the discipline](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) asks him to say which. Above VR the choice has already been made, by the census, and it was made silently. **This article says what that silent choice costs and what it forbids.**
 
-**The scope.** Above $M_{\mathrm{VR}}$ only. The group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, the content is the fifteen connections, the sixteen Weyl fields and the Hermitian $\Xi$ of [the complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). **No condensate, no eaten component and no mass read off an expectation value appears anywhere below.**
+**The scope.** Above $M_{\mathrm{VR}}$ only. The group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, the content is the fifteen connections, the sixteen Weyl fields and the Hermitian $\Xi$ of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). **No condensate, no eaten component and no mass read off an expectation value appears anywhere below.**
 
 ## The Move, and Why It Deletes Nothing
 
@@ -113,7 +113,7 @@ The corner keeps the sixteen tree masses, the relation between the cubic and the
 
 ## Further Reading
 
-- [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows this corner reads.
+- [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows this corner reads.
 - [The Primordial Coupling](the-primordial-coupling.html). $b_0=\tfrac{26}{3}$ and the running the corner deletes.
 - [The One-Loop Effective Potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html). The correction the corner removes.
 - [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). Why the vacuum's source is purely quantum.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes one expression: eleven rows, seven interaction types, fifteen constants. **What is that expression's particular case with no force, $g_{4}=0$?**
+**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes one expression: eleven rows, seven interaction types, fifteen constants. **What is that expression's particular case with no force, $g_{4}=0$?**
 
 **The answer.**
 
@@ -291,7 +291,7 @@ $$
 
 ## Further Reading
 
-- [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html)
+- [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html)
 - [The Audit Above $M_{\mathrm{VR}}$](the-audit-above-m-c-every-constant-against-every-piece.html)
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html)
 - [The Free Parts Above $M_{\mathrm{VR}}$](the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling.html)

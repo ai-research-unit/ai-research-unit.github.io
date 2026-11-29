@@ -128,4 +128,4 @@ $$
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The symmetric minimum, the cone and the branch.
 - [Five Quartics and Three Cubics](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html). The invariant ring, degree by degree.
 - [The Boundary of the List](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). The warrants of the six zeros, row by row.
-- [The Complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). Rows $4$ and $5$ in place.
+- [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). Rows $4$ and $5$ in place.

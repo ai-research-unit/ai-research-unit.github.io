@@ -1,4 +1,4 @@
-# __The Complete Lagrangian Above $M_{\mathrm{VR}}$: Eleven Structures, Seven Vertex Types and Fifteen Constants__
+# __The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$__
 
 ## Introduction
 

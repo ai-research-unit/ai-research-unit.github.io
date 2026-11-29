@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the whole Lagrangian of the phase once: eleven rows, seven vertex types, fifteen constants, plus a fixing, its ghosts and a vacuum angle outside the count. The case read here — the primordial rung at full relativistic quantum status, with neither the non-relativistic nor the classical limit taken — needs one thing from that article: **which Lagrangian does it use, and what of the general expression survives into it?**
+**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the whole Lagrangian of the phase once: eleven rows, seven vertex types, fifteen constants, plus a fixing, its ghosts and a vacuum angle outside the count. The case read here — the primordial rung at full relativistic quantum status, with neither the non-relativistic nor the classical limit taken — needs one thing from that article: **which Lagrangian does it use, and what of the general expression survives into it?**
 
 **The answer, in one sentence.** It uses the PMEFT expression **unchanged** — the same eleven rows, the same six scalar coefficients, the same six monomials, the same one $g_{4}$ — and what differs is not the Lagrangian but three things around it: **the vacuum** ($\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$ rather than $0$), **the Yukawa tie** ($y'=\tfrac14y$, which PMEFT itself declares and prices), and **the chart** (the polar decomposition of $\Xi$, which is an exact change of variables and not a restriction).
 
@@ -165,7 +165,7 @@ $$
 
 ## Further Reading
 
-- [The Complete Lagrangian Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows, the seven types and the fifteen constants that this case uses unchanged.
+- [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows, the seven types and the fifteen constants that this case uses unchanged.
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder that produces the eleven, and the row numbering used above.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The two signs — the shape's and the trace's — and the trace shift $c$ that the traceless slice omits.
 - [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). The cubics, the fifth quartic and $\theta_{4}$: what both expressions leave out.
