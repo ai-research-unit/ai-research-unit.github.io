@@ -218,6 +218,19 @@ $$
 
 **A last caution, and it is the one a reader is most likely to need.** Helmholtz's conditions are *local* integrability conditions, and a system can satisfy them locally and fail to have a global action — the same distinction as a closed form that is not exact. **The corpus's actions are global by construction**, written down and integrated, so the local theorem is enough for every use here; a reader who applies the theorem to a patched object, such as a connection on a nontrivial bundle, must state which patch.
 
+## What the Algebra Supplies Here
+
+| The article needs | Where it comes from |
+|---|---|
+| the pairing in which the adjoint is taken | $\langle u,v\rangle=\int d^4r\sum_a u_av_a$ — the component sum, which is the algebra's own diagonal form on the four coefficients |
+| the linearisation and its adjoint | the ordinary calculus of variations on the density; the algebra supplies no new derivative, and the Helmholtz test is group-blind |
+| $\gamma_{0}$ as the Dirac case's multiplier | $\tilde\Xi^{\dagger}\gamma_{0}=\bar{\tilde\Xi}$: the multiplier is the Dirac adjoint's own matrix, a constant local $\mu$ |
+| the damped oscillator's multiplier | $e^{\gamma t/m}$, transcribed from the mechanical literature; the algebra plays no part |
+| the criterion's grade, multiplier one at one coordinate | the corpus's fluid reading, which the algebra supplies as a *choice of coordinate* and not as a symmetry |
+| **nothing about dissipation's direction or stability** | **not supplied.** A variational equation and a non-variational one are both allowed by the algebra; which one describes a given history is a requirement and not a theorem |
+
+**The last row is the article's point.** The algebra fixes the pairing and the Dirac multiplier, and it fixes nothing about which equations are variational — that is Helmholtz's question, asked of the equation and answered by differentiation.
+
 ## Summary
 
 An equation is some action's Euler–Lagrange equation exactly when its linearisation is self-adjoint in the pairing of the fields, and for a second-order system that is three conditions on the coefficients: the mass matrix is symmetric, the first-order part is the total derivative of the mass matrix, and the algebraic part is a gradient up to the antisymmetric piece the first-order part may carry. **The test is finite, local and checkable by differentiation.** The damped oscillator fails the second condition for every nonzero damping, which is the exact content of *the viscous term has no action*; a multiplier $e^{\gamma t/m}$ repairs the algebraic damping at the price of an explicit time dependence, and a damping that is a spatial operator demands a nonlocal multiplier and therefore a nonlocal action. **Rayleigh's function and viscosity are separated by exactly this difference.**

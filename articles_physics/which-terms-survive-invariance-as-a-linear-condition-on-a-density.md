@@ -132,6 +132,19 @@ fails: the inhomogeneous part of $A\mapsto\tilde gA\tilde g^{-1}+\tilde g\partia
 
 **And it does not reopen the earlier articles.** The carrier, the acceptance and the admissibility are decided; **this article is about the residue they leave**, and the residue is where a corpus's honesty is visible.
 
+## What the Algebra Supplies Here
+
+| The article needs | Where it comes from |
+|---|---|
+| a finite candidate space | the carrier's dimension and the pairing's density type — the roster and the hub, not the group |
+| the group's action on a term | the group's representation on the carrier; the algebra supplies the carrier and the trace, the group supplies the transformation |
+| cyclicity, so that $\operatorname{tr}\sum F_{\imath\jmath}F_{\imath\jmath}$ is invariant | the associativity of $\mathbb{B}$: $\operatorname{tr}(AB)=\operatorname{tr}(BA)$ is the matrix trace of the regular representation |
+| the forced $\tfrac12$ and $\tfrac14$ | $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ on the fourteen and $12$ on the corner — the array's own norm, computed once |
+| the reality type of each admitted term | the Hermiticity of the sector the term is built on: anti-Hermitian on $\mathbb{B}_{\Phi}$, Hermitian on $\mathbb{B}_{\Psi}$ |
+| **nothing about scale, sign or selection** | **not supplied.** Invariance is linear; the scale, the sign and the choice among surviving invariants come from normalisation, positivity and declaration |
+
+**The last row is the article's point.** The algebra supplies the basis that *forces* two coefficients and the sectors that *type* every term; it supplies no reason to prefer one admitted invariant to another, and the corpus's sentence about the primordial quartics — *a declared choice and not a symmetry the group supplies* — is the honest form of that gap.
+
 ## Summary
 
 With a carrier accepted and a pairing chosen, the candidate terms are graded finitely by dimension and derivative order, and pairs differing by a total derivative are one term. **A candidate is admitted exactly when its variation under every generator vanishes** — a set of linear conditions, so the admitted terms form a subspace, its rank is the obstruction, and admissibility is a computation.
