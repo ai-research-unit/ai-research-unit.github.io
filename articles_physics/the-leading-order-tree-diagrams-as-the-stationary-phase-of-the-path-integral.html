@@ -78,27 +78,27 @@
 <h2 id="the-stationary-phase">The Stationary Phase</h2>
 <p><strong>The path integral is an oscillating integral with a large parameter, so its leading behaviour is its saddle.</strong> With the corpus's weight,</p>
 <p>$$
-Z[J]=\int\mathcal D\phi\;\exp\Bigl(\frac{2\pi i}{h}S[\phi]+\frac{2\pi i}{h}\int J\phi\Bigr)
-=\int\mathcal D\phi\;\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\phi]+\!\int J\phi\bigr)\Bigr),
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}S[\Xi]+\frac{2\pi i}{h}\int J\Xi\Bigr)
+=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\Xi]+\!\int J\Xi\bigr)\Bigr),
 $$</p>
 <p>the stationary points solve</p>
 <p>$$
-\frac{\delta S}{\delta\phi}+J=0 ,
+\frac{\delta S}{\delta\Xi}+J=0 ,
 $$</p>
 <p>which is the Euler–Lagrange equation with the source. At $J=0$ the condition is $\delta S=0$, the classical equation of the corpus's <a href="the-lagrangian-and-the-klein-gordon-equation.html">Klein–Gordon derivation</a>.</p>
-<p><strong>The next order is the Gaussian about the saddle, and the next is the determinant of its second variation.</strong> Writing $\phi=\phi_{\mathrm c}+\eta$ and expanding,</p>
+<p><strong>The next order is the Gaussian about the saddle, and the next is the determinant of its second variation.</strong> Writing $\Xi=\Xi_{\mathrm{c}}+\eta$ and expanding,</p>
 <p>$$
-S[\phi]=S[\phi_{\mathrm c}]+\tfrac12\bigl\langle\eta,\,S^{(2)}[\phi_{\mathrm c}]\,\eta\bigr\rangle+O(\eta^{3}),
+S[\Xi]=S[\Xi_{\mathrm{c}}]+\tfrac12\bigl\langle\eta,\,S^{(2)}[\Xi_{\mathrm{c}}]\,\eta\bigr\rangle+O(\eta^{3}),
 $$</p>
 <p>so the leading term is the classical action and the first correction is the determinant of $S^{(2)}$. That determinant is <a href="the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator.html">stage $2$'s leftover</a>, and it is the one-loop term.</p>
 <p><strong>The expansion parameter is $\frac{h}{2\pi}$, and this is where a factor is easily lost.</strong> The corpus's exponent is $\frac{2\pi}{h}S$, so a term of order $\bigl(\frac{h}{2\pi}\bigr)^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is right up to the $2\pi$ and wrong by it in a comparison of numerical coefficients; the article therefore counts in $\frac{h}{2\pi}$ and calls it the action quantum.</p>
 <h2 id="the-tree-series-and-the-classical-solution">The Tree Series and the Classical Solution</h2>
-<p><strong>Expand the classical field in the coupling and the equation solves itself order by order.</strong> With $S=S_{2}+gS_{\mathrm{int}}$ and $\phi_{\mathrm c}=\phi_{0}+g\phi_{1}+g^{2}\phi_{2}+\cdots$,</p>
+<p><strong>Expand the classical field in the coupling and the equation solves itself order by order.</strong> With $S=S_{2}+gS_{\mathrm{int}}$ and $\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+g^{2}\Xi_{2}+\cdots$,</p>
 <p>$$
-S^{(2)}\phi_{1}=-S_{\mathrm{int}}^{(1)}[\phi_{0}],\qquad
-S^{(2)}\phi_{2}=-S_{\mathrm{int}}^{(2)}[\phi_{0},\phi_{1}],\qquad\dots
+S^{(2)}\Xi_{1}=-S_{\mathrm{int}}^{(1)}[\Xi_{0}],\qquad
+S^{(2)}\Xi_{2}=-S_{\mathrm{int}}^{(2)}[\Xi_{0},\Xi_{1}],\qquad\dots
 $$</p>
-<p><strong>Each equation is the free operator acting on the next term, with a source built from the previous terms.</strong> That sentence is the whole correspondence: the free operator's inverse is the propagator, and the source built from previous terms is a vertex with earlier fields on its legs. So $\phi_{1}=\Delta\ast(\text{one vertex with }\phi_{0}\text{'s})$, and the tree diagram at order $g$ is $\phi_{1}$ amputated.</p>
+<p><strong>Each equation is the free operator acting on the next term, with a source built from the previous terms.</strong> That sentence is the whole correspondence: the free operator's inverse is the propagator, and the source built from previous terms is a vertex with earlier fields on its legs. So $\Xi_{1}=\Delta\ast(\text{one vertex with }\Xi_{0}\text{'s})$, and the tree diagram at order $g$ is $\Xi_{1}$ amputated.</p>
 <p><strong>The running example makes the correspondence one line.</strong> For the quartic, the first-order equation is</p>
 <p>$$
 \bigl(\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}\bigr)\Xi_{1}=\varpi_{\mathrm{cpl}}\,N_{0}\,\Xi_{0},
@@ -154,7 +154,7 @@ $$</p>
 <td>the stationary point, order $\bigl(\frac{h}{2\pi}\bigr)^{0}$</td>
 </tr>
 <tr>
-<td>$\phi_{\mathrm c}=\phi_{0}+g\phi_{1}+\cdots$</td>
+<td>$\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+\cdots$</td>
 <td>the tree diagrams at $O(g^{n})$</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\phi_{\mathrm c}$, $\phi_{n}$</td>
+<td>$\Xi_{\mathrm{c}}$, $\Xi_{n}$</td>
 <td>the classical field and its $n$-th term in the coupling</td>
 </tr>
 <tr>

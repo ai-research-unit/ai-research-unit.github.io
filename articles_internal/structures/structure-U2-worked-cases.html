@@ -75,7 +75,7 @@
 <p><strong>The carrier.</strong> $\mathbb{B}$ has basis $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_x\vec e_y=\vec e_z$, cyclically, and $\vec e_k^{2}=-e_t$. An element is a column $\tilde Q=(Q_t,Q_x,Q_y,Q_z)$ of four complex numbers, the multiplicative norm is $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and the definite form is $\langle\tilde Q\rangle_{*}=|Q_t|^{2}+|Q_x|^{2}+|Q_y|^{2}+|Q_z|^{2}=\mathrm{Sc}(\tilde Q\tilde Q^{*})$.</p>
 <p><strong>The group.</strong> $\mathrm{U}(2)$ is the set of elements with $u^{*}u=e_t$, of the shape</p>
 <p>$$
-\tilde u=e^{i\alpha}\Bigl(\cos\tfrac{\varphi}{2}\,e_t+\sin\tfrac{\varphi}{2}\,\vec n\Bigr),\qquad \vec n\ \text{a real unit vector},\quad \alpha,\varphi\in\mathbb{R},
+\tilde u=e^{i\alpha}\Bigl(\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec n\Bigr),\qquad \vec n\ \text{a real unit vector},\quad \alpha,\theta_{\mathrm{axr}}\in\mathbb{R},
 $$</p>
 <p>four real parameters. The phase $\alpha$ is central <em>at the element level</em>: it multiplies by a scalar and commutes with everything, but it is not a scalar of the algebra, so it does change the arrays. The group enters the operators at three addresses, as before: $L_{\tilde u}$, $R_{\tilde u}$, and $\mathrm{Ad}_{\tilde u}=L_{\tilde u}R_{\tilde u^{-1}}$.</p>
 <p><strong>Four arrays, one element.</strong> Every case below reads whichever of the four carries the information it needs.</p>
@@ -222,7 +222,7 @@ $$</p>
 $$</p>
 <p><strong>What the case establishes.</strong> The phase is a direction of the group that acts on the algebra by a scalar and on the algebra's own operators by a scalar, and therefore acts <strong>not at all</strong> on the algebra by conjugation. It is the first element of the series with an address of length zero, and the address is the one that generates the rotations.</p>
 <h2 id="2-case-1-a-general-element-and-the-phase-in-front">2. Case 1: A General Element, and the Phase in Front</h2>
-<p><strong>The element.</strong> Take $\alpha=\tfrac{\pi}{4}$, $\varphi=\tfrac{\pi}{3}$ and $\vec n=(1,1,0)/\sqrt2$:</p>
+<p><strong>The element.</strong> Take $\alpha=\tfrac{\pi}{4}$, $\theta_{\mathrm{axr}}=\tfrac{\pi}{3}$ and $\vec n=(1,1,0)/\sqrt2$:</p>
 <p>$$
 \tilde u=e^{i\pi/4}\Bigl(\cos\tfrac{\pi}{6}\,e_t+\sin\tfrac{\pi}{6}\,\tfrac{\vec e_x+\vec e_y}{\sqrt2}\Bigr)
 =\bigl(\tfrac{\sqrt3}{2}+\tfrac{\sqrt3}{2}i\bigr)e_t+\bigl(\tfrac14+\tfrac14 i\bigr)\bigl(\vec e_x+\vec e_y\bigr),
@@ -407,24 +407,24 @@ $$</p>
 <p>$$
 e^{i\pi}e_t=-e_t,
 $$</p>
-<p>which is the element that the $\mathrm{SU}(2)$ note calls "the full turn": the rotor path $\varphi:0\to2\pi$ ends there. So <strong>the endpoint of the rotor's full turn is a point of the phase circle</strong>, and the loop that the rotor cannot close is closed by the phase. The rotor path is a path, the phase loop is a loop, and the second contains the endpoint of the first.</p>
+<p>which is the element that the $\mathrm{SU}(2)$ note calls "the full turn": the rotor path $\theta_{\mathrm{axr}}:0\to2\pi$ ends there. So <strong>the endpoint of the rotor's full turn is a point of the phase circle</strong>, and the loop that the rotor cannot close is closed by the phase. The rotor path is a path, the phase loop is a loop, and the second contains the endpoint of the first.</p>
 <p><strong>What the case establishes.</strong> The double-valuedness of $\mathrm{SU}(2)$ is not removed, it is <strong>absorbed</strong>: it becomes one point of a circle that $\mathrm{U}(2)$ carries, and the circle is the kernel of the conjugation. The price is that the loop does not contract, so the group is not simply connected; the rotor sphere inside it is.</p>
 <h2 id="6-case-5-a-general-element-spectrum-and-trace">6. Case 5: A General Element, Spectrum and Trace</h2>
-<p><strong>The claim.</strong> For every $\alpha,\varphi$ and real unit $\vec n$,</p>
+<p><strong>The claim.</strong> For every $\alpha,\theta_{\mathrm{axr}}$ and real unit $\vec n$,</p>
 <p>$$
 L^{\dagger}L=\mathrm I_4,\qquad \det L=\langle\tilde u\rangle_{\natural}^{2}=e^{4i\alpha},\qquad
-\operatorname{tr}L=4e^{i\alpha}\cos\tfrac{\varphi}{2},
+\operatorname{tr}L=4e^{i\alpha}\cos\tfrac{\theta_{\mathrm{axr}}}{2},
 $$</p>
 <p>$$
-\operatorname{spec}L=\Bigl\{e^{i(\alpha-\varphi/2)},\,e^{i(\alpha+\varphi/2)}\Bigr\}\ \text{twice},\qquad
-\operatorname{spec}\mathrm{Ad}=\Bigl\{1,\,1,\,e^{i\varphi},\,e^{-i\varphi}\Bigr\}.
+\operatorname{spec}L=\Bigl\{e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)}\Bigr\}\ \text{twice},\qquad
+\operatorname{spec}\mathrm{Ad}=\Bigl\{1,\,1,\,e^{i\theta_{\mathrm{axr}}},\,e^{-i\theta_{\mathrm{axr}}}\Bigr\}.
 $$</p>
 <p>All checked on fifty random elements; the unitary residual is $4.4\times10^{-16}$, the trace residual $5.9\times10^{-16}$ and the determinant residual $6.7\times10^{-16}$.</p>
 <p><strong>The table.</strong> With $\vec n=(1,2,3)/\sqrt{14}$ and $\alpha=\tfrac{\pi}{4}$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>$\varphi$</th>
+<th>$\theta_{\mathrm{axr}}$</th>
 <th>$\operatorname{tr}L$</th>
 <th>$\operatorname{spec}L$</th>
 <th>$\operatorname{spec}\mathrm{Ad}$</th>
@@ -458,7 +458,7 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>The reading.</strong> The half angle and the whole angle behave as in the $\mathrm{SU}(2)$ case, and the phase moves the whole spectrum by a constant rotation. In the conjugation the phase is gone; in the one-sided copies it is a common factor. <strong>One parameter, one factor, in two of the three addresses and in none of the third.</strong></p>
-<p><strong>The parameter count.</strong> $(\alpha,\varphi,\vec n)\mapsto\tilde u$ is four real dimensional, onto the unitary slice, and the chart has rank four. The four parameters are the four of $\mathfrak{u}(2)$; the group is a circle times a three-sphere with the sign identified.</p>
+<p><strong>The parameter count.</strong> $(\alpha,\theta_{\mathrm{axr}},\vec n)\mapsto\tilde u$ is four real dimensional, onto the unitary slice, and the chart has rank four. The four parameters are the four of $\mathfrak{u}(2)$; the group is a circle times a three-sphere with the sign identified.</p>
 <h2 id="7-case-6-finite-order-and-where-it-lives">7. Case 6: Finite Order, and Where It Lives</h2>
 <p><strong>The elements.</strong> Take $\tilde w=\tfrac12(e_t+\vec e_x+\vec e_y+\vec e_z)$, the order-three rotor of the $\mathrm{SU}(2)$ note, and multiply it by phases.</p>
 <div class="table-scroll"><table>
@@ -564,19 +564,19 @@ $$</p>
 $$</p>
 <p><strong>The three displays.</strong> For $\tilde u=e^{i\alpha}(c\,e_t+s\,\vec e_z)$,</p>
 <p>$$
-L_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{i(\alpha-\varphi/2)},\,e^{i(\alpha+\varphi/2)},\,e^{i(\alpha-\varphi/2)},\,e^{i(\alpha+\varphi/2)}\bigr),
+L_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)}\bigr),
 $$</p>
 <p>$$
-R_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{i(\alpha-\varphi/2)},\,e^{i(\alpha-\varphi/2)},\,e^{i(\alpha+\varphi/2)},\,e^{i(\alpha+\varphi/2)}\bigr),
+R_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)}\bigr),
 $$</p>
 <p>$$
-\mathrm{Ad}_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(1,\,e^{i\varphi},\,e^{-i\varphi},\,1\bigr),
+\mathrm{Ad}_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(1,\,e^{i\theta_{\mathrm{axr}}},\,e^{-i\theta_{\mathrm{axr}}},\,1\bigr),
 $$</p>
-<p>all exact at three parameter sets; at $\alpha=0.7$, $\varphi=1.1$ the four entries of $L$ are $0.9888+0.1494i$, $0.3153+0.9490i$, and their repeats. <strong>The conjugation is the rotor's diagonal, unchanged by the phase; the two one-sided copies are the rotor's diagonal with the phase added to every entry.</strong></p>
+<p>all exact at three parameter sets; at $\alpha=0.7$, $\theta_{\mathrm{axr}}=1.1$ the four entries of $L$ are $0.9888+0.1494i$, $0.3153+0.9490i$, and their repeats. <strong>The conjugation is the rotor's diagonal, unchanged by the phase; the two one-sided copies are the rotor's diagonal with the phase added to every entry.</strong></p>
 <p><strong>The doublet.</strong> On the left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, of dimension two,</p>
 <p>$$
-L_{\tilde u}\big|_{S_+}=\operatorname{diag}\bigl(e^{i(\alpha-\varphi/2)},\,e^{i(\alpha+\varphi/2)}\bigr),\qquad
-\det=e^{2i\alpha}=\langle\tilde u\rangle_{\natural},\qquad \text{ratio}=e^{i\varphi},
+L_{\tilde u}\big|_{S_+}=\operatorname{diag}\bigl(e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)}\bigr),\qquad
+\det=e^{2i\alpha}=\langle\tilde u\rangle_{\natural},\qquad \text{ratio}=e^{i\theta_{\mathrm{axr}}},
 $$</p>
 <p>exact. The two entries are the two phases of the doublet; their product is the determinant of the element and their ratio is the rotation.</p>
 <p><strong>The reading.</strong> A single complex number has one phase, and a pair has two. The pair's two phases are independent, and the group that produces them is four-dimensional: <strong>one parameter for the sum and one for the difference, plus the two of the axis</strong>, and the axis is what the difference needs in three dimensions. So</p>
@@ -798,13 +798,13 @@ $$</p>
 </tr>
 <tr>
 <td>spectrum of $L$</td>
-<td>$e^{\mp i\varphi/2}$, twice</td>
-<td>$e^{i(\alpha\mp\varphi/2)}$, twice</td>
+<td>$e^{\mp i\theta_{\mathrm{axr}}/2}$, twice</td>
+<td>$e^{i(\alpha\mp\theta_{\mathrm{axr}}/2)}$, twice</td>
 </tr>
 <tr>
 <td>on the doublet</td>
-<td>ratio $e^{i\varphi}$ only</td>
-<td>product $e^{2i\alpha}$ and ratio $e^{i\varphi}$</td>
+<td>ratio $e^{i\theta_{\mathrm{axr}}}$ only</td>
+<td>product $e^{2i\alpha}$ and ratio $e^{i\theta_{\mathrm{axr}}}$</td>
 </tr>
 <tr>
 <td>complex structures in the group</td>
@@ -846,7 +846,7 @@ $$</p>
 <td>$4.4\times10^{-16}$; $6.7\times10^{-16}$</td>
 </tr>
 <tr>
-<td>$\operatorname{tr}L=4e^{i\alpha}\cos\tfrac{\varphi}{2}$; $\operatorname{spec}L=\{e^{i(\alpha\mp\varphi/2)}\}$ twice</td>
+<td>$\operatorname{tr}L=4e^{i\alpha}\cos\tfrac{\theta_{\mathrm{axr}}}{2}$; $\operatorname{spec}L=\{e^{i(\alpha\mp\theta_{\mathrm{axr}}/2)}\}$ twice</td>
 <td>$5.9\times10^{-16}$</td>
 </tr>
 <tr>
@@ -882,7 +882,7 @@ $$</p>
 <td>classification and spot checks</td>
 </tr>
 <tr>
-<td>Peirce frame: $L$, $R$, $\mathrm{Ad}$ diagonal with $e^{i(\alpha\mp\varphi/2)}$ and $e^{\mp i\varphi}$</td>
+<td>Peirce frame: $L$, $R$, $\mathrm{Ad}$ diagonal with $e^{i(\alpha\mp\theta_{\mathrm{axr}}/2)}$ and $e^{\mp i\theta_{\mathrm{axr}}}$</td>
 <td>$1.1\times10^{-16}$ at three parameter sets</td>
 </tr>
 <tr>
@@ -922,7 +922,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\tilde u=e^{i\alpha}(c\,e_t+s\,\vec n)$</td>
-<td>a unitary element: phase $\alpha$, half angle $\varphi/2$</td>
+<td>a unitary element: phase $\alpha$, half angle $\theta_{\mathrm{axr}}/2$</td>
 </tr>
 <tr>
 <td>$L_{\tilde u}$, $R_{\tilde u}$, $L_{\mathrm{axf}}$, $R_{\mathrm{axf}}$</td>

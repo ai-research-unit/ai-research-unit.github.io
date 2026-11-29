@@ -98,19 +98,19 @@ and they sum to $512$.</p>
 <p><strong>The analogy with the algebra.</strong> The element space has dimensions $10$ and $6$, the operator space $136$ and $120$, and the ratio is the passage from $n=4$ to $n=16$.</p>
 <p><strong>Proof.</strong> $\tfrac{4\cdot5}{2}=10$ and $\tfrac{4\cdot3}{2}=6$; $\tfrac{16\cdot17}{2}=136$ and $\tfrac{16\cdot15}{2}=120$.</p>
 <h2 id="the-model-operator">The Model Operator</h2>
-<p><strong>Definition.</strong> For a pair $A,B$ let $\Phi_{A,B}$ be the operator $X\mapsto AXB$.</p>
-<p><strong>Proposition.</strong> $\Phi_{A,B}^{\mathrm{plain}}=\Phi_{B,A}$ and $\Phi_{A,B}^{\ast}=\Phi_{A^{\ast},B^{\ast}}$.</p>
-<p><strong>Proof.</strong> Both are the two-sided adjoint computations of the previous article, read as statements about the single operator $\Phi_{A,B}$.</p>
-<p><strong>Corollary.</strong> $\Phi_{A,B}$ is self-adjoint for the plain pairing exactly when $A=B$, and self-adjoint for the Hilbert–Schmidt pairing exactly when $B=A^{\ast}$.</p>
+<p><strong>Definition.</strong> For a pair $A,B$ let $\digamma_{\mathrm{symm},A,B}$ be the operator $X\mapsto AXB$.</p>
+<p><strong>Proposition.</strong> $\digamma_{\mathrm{symm},A,B}^{\mathrm{plain}}=\digamma_{\mathrm{symm},B,A}$ and $\digamma_{\mathrm{symm},A,B}^{\ast}=\digamma_{\mathrm{symm},A^{\ast},B^{\ast}}$.</p>
+<p><strong>Proof.</strong> Both are the two-sided adjoint computations of the previous article, read as statements about the single operator $\digamma_{\mathrm{symm},A,B}$.</p>
+<p><strong>Corollary.</strong> $\digamma_{\mathrm{symm},A,B}$ is self-adjoint for the plain pairing exactly when $A=B$, and self-adjoint for the Hilbert–Schmidt pairing exactly when $B=A^{\ast}$.</p>
 <p><strong>Proof.</strong> The two formulas and the independence of the indices.</p>
-<p><strong>Corollary.</strong> The four eigenspaces meet the family $\{\Phi_{A,B}\}$ in four subfamilies, each parametrised by the single element $A$: the conditions are $B=A$, $B=-A$, $B=A^{\ast}$ and $B=-A^{\ast}$.</p>
+<p><strong>Corollary.</strong> The four eigenspaces meet the family $\{\digamma_{\mathrm{symm},A,B}\}$ in four subfamilies, each parametrised by the single element $A$: the conditions are $B=A$, $B=-A$, $B=A^{\ast}$ and $B=-A^{\ast}$.</p>
 <p><strong>Proof.</strong> The two involutions act on the pair of indices by $B\mapsto A$ for the plain transpose and $B\mapsto A^{\ast}$ for the Hilbert–Schmidt adjoint.</p>
-<p><strong>The commutator as a model.</strong> The operator $T\mapsto[A,T]$ is $\Phi_{A,\mathrm I}-\Phi_{\mathrm I,A}$, so it is the difference of two model operators.</p>
+<p><strong>The commutator as a model.</strong> The operator $T\mapsto[A,T]$ is $\digamma_{\mathrm{symm},A,\mathrm I}-\digamma_{\mathrm{symm},\mathrm I,A}$, so it is the difference of two model operators.</p>
 <p><strong>Proof.</strong> $AT-\mathrm I\,T = AT - TA$.</p>
-<p><strong>Corollary.</strong> Its plain adjoint is $\Phi_{\mathrm I,A}-\Phi_{A,\mathrm I}=-T\mapsto[A,T]$, so the commutator operator is plain anti-self-adjoint.</p>
+<p><strong>Corollary.</strong> Its plain adjoint is $\digamma_{\mathrm{symm},\mathrm I,A}-\digamma_{\mathrm{symm},A,\mathrm I}=-T\mapsto[A,T]$, so the commutator operator is plain anti-self-adjoint.</p>
 <p><strong>Proof.</strong> The adjoint of a difference is the difference of the adjoints.</p>
 <p><strong>Corollary.</strong> Its Hilbert–Schmidt adjoint is $T\mapsto[A^{\ast},T]$, so the commutator operator is anti-Hermitian exactly when $A$ is anti-Hermitian up to a scalar.</p>
-<p><strong>Proof.</strong> $\Phi_{A,I}^{\ast}-\Phi_{I,A}^{\ast}=\Phi_{A^{\ast},I}-\Phi_{I,A^{\ast}}$, and $\operatorname{ad}_{A^{\ast}}=-\operatorname{ad}_A$ forces $A^{\ast}+A$ to be a scalar.</p>
+<p><strong>Proof.</strong> $\digamma_{\mathrm{symm},A,I}^{\ast}-\digamma_{\mathrm{symm},I,A}^{\ast}=\digamma_{\mathrm{symm},A^{\ast},I}-\digamma_{\mathrm{symm},I,A^{\ast}}$, and $\operatorname{ad}_{A^{\ast}}=-\operatorname{ad}_A$ forces $A^{\ast}+A$ to be a scalar.</p>
 <h2 id="the-commutator">The Commutator</h2>
 <p><strong>Theorem.</strong> For every $A$ the operator $\operatorname{ad}_A:T\mapsto[A,T]$ is a derivation of the algebra, and it is anti-self-adjoint for the trace pairing:
 $$
@@ -162,7 +162,7 @@ $$</p>
 <td>the complex dimensions of the two linear halves</td>
 </tr>
 <tr>
-<td>$\Phi_{A,B}(X)=AXB$</td>
+<td>$\digamma_{\mathrm{symm},A,B}(X)=AXB$</td>
 <td>the model operator</td>
 </tr>
 <tr>

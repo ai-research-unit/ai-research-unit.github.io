@@ -82,7 +82,7 @@
 <p><strong>The target is an equivalence, not an analogy.</strong> The tensor equations must be exactly equivalent to the Dirac equation. Every Dirac solution must give a tensor solution. Every tensor solution must give a Dirac solution, locally and up to one constant phase.</p>
 <p><strong>The count is the first constraint on the answer.</strong> A spinor has eight real components. A real tensor formulation must carry eight real functions. It may carry more components, provided the extra ones are removed by conditions. The construction below carries fourteen components and six conditions, leaving eight.</p>
 <h2 id="step-one-the-bilinears">Step One: The Bilinears</h2>
-<p><strong>The first move is to list the bilinear covariants.</strong> They are the sixteen quantities built from $\psi$ and the sixteen Dirac matrices. The paper calls them the quantities of the first kind. Each is a bilinear of the field at one event.</p>
+<p><strong>The first move is to list the bilinear covariants.</strong> They are the sixteen quantities built from $\digamma_{\mathrm{fer}}$ and the sixteen Dirac matrices. The paper calls them the quantities of the first kind. Each is a bilinear of the field at one event.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -96,31 +96,31 @@
 <tr>
 <td>scalar</td>
 <td>$\Omega$</td>
-<td>$\bar\psi\psi$</td>
+<td>$\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$</td>
 <td>scalar</td>
 </tr>
 <tr>
 <td>pseudoscalar</td>
 <td>$\hat\Omega$</td>
-<td>$i\bar\psi\gamma_5\psi$</td>
+<td>$i\bar\digamma_{\mathrm{fer}}\gamma_5\digamma_{\mathrm{fer}}$</td>
 <td>pseudoscalar</td>
 </tr>
 <tr>
 <td>vector</td>
 <td>$S_{\imath}$</td>
-<td>$i\bar\psi\gamma_{\imath}\psi$</td>
+<td>$i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\digamma_{\mathrm{fer}}$</td>
 <td>vector</td>
 </tr>
 <tr>
 <td>pseudovector</td>
 <td>$\hat S_{\imath}$</td>
-<td>$-i\bar\psi\gamma_{\imath}\gamma_5\psi$</td>
+<td>$-i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\gamma_5\digamma_{\mathrm{fer}}$</td>
 <td>pseudovector</td>
 </tr>
 <tr>
 <td>tensor</td>
 <td>$M_{{\imath}{\jmath}}$</td>
-<td>$-\bar\psi\sigma_{{\imath}{\jmath}}\psi$</td>
+<td>$-\bar\digamma_{\mathrm{fer}}\sigma_{{\imath}{\jmath}}\digamma_{\mathrm{fer}}$</td>
 <td>antisymmetric tensor</td>
 </tr>
 </tbody>
@@ -157,14 +157,14 @@ v_{\imath} w^{\imath}=0 .
 $$</p>
 <p><strong>The count is $16-9=7$.</strong> The same count reads $1+1+3+2=7$: one density, one angle, three components of the timelike unit vector, two components of the spacelike unit vector. The tensor is not an independent function; the identities express it through $\rho$, $v_{\imath}$, $w_{\imath}$, and $\theta$. The count is the first check that the variables are the right size. It is not yet the whole field.</p>
 <p><strong>The physical interpretation is immediate.</strong> $\rho$ is the particle density in the local rest frame. $v_{\imath}$ is the four-velocity. $w_{\imath}$ is the spin direction; the intrinsic angular momentum per particle is $(\frac{h}{2\pi 2})w_{\imath}$. The condition $w_{\imath} w^{\imath}=1$ says the spin has constant magnitude everywhere. $\theta$ is an internal angle that mixes the scalar and pseudoscalar densities.</p>
-<p><strong>A note on the pseudovector.</strong> The pseudovector is sometimes written as $-\bar\psi\gamma_{\imath}\psi$ without $\gamma_5$ and without the $i$. That object is a vector, not a pseudovector. The correct bilinear is $-i\bar\psi\gamma_{\imath}\gamma_5\psi$. The identities above hold only with the axial factor.</p>
+<p><strong>A note on the pseudovector.</strong> The pseudovector is sometimes written as $-\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\digamma_{\mathrm{fer}}$ without $\gamma_5$ and without the $i$. That object is a vector, not a pseudovector. The correct bilinear is $-i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\gamma_5\digamma_{\mathrm{fer}}$. The identities above hold only with the axial factor.</p>
 <h2 id="step-two-the-missing-phase">Step Two: The Missing Phase</h2>
 <p><strong>Seven is one short of eight.</strong> The bilinears do not capture the overall phase. A spinor has four complex components. Multiplying all four by $e^{i\alpha}$ changes none of the bilinears. The missing function is the overall phase, the common part of the four component phases.</p>
-<p><strong>The phase is not a bilinear.</strong> No product of $\psi$ and $\bar\psi$ can read it, because the phase cancels. It enters only through a derivative. Takabayasi introduces the second-kind quantities</p>
+<p><strong>The phase is not a bilinear.</strong> No product of $\digamma_{\mathrm{fer}}$ and $\bar\digamma_{\mathrm{fer}}$ can read it, because the phase cancels. It enters only through a derivative. Takabayasi introduces the second-kind quantities</p>
 <p>$$
-\delta_{\imath}(\bar\psi\tau^A\psi)
+\delta_{\imath}(\bar\digamma_{\mathrm{fer}}\tau^A\digamma_{\mathrm{fer}})
 =
-i\left(\partial_{\imath}\bar\psi\,\tau^A\psi-\bar\psi\tau^A\partial_{\imath}\psi\right).
+i\left(\partial_{\imath}\bar\digamma_{\mathrm{fer}}\,\tau^A\digamma_{\mathrm{fer}}-\bar\digamma_{\mathrm{fer}}\tau^A\partial_{\imath}\digamma_{\mathrm{fer}}\right).
 $$</p>
 <p>These are the bilinears of the derivative. They are the fluid's momentum and stress.</p>
 <p><strong>The vector that carries the phase gradient is $k_{\imath}$.</strong> Takabayasi builds it from the vector and axial second-kind currents:</p>
@@ -195,7 +195,7 @@ v^\alpha w^\beta
 $$</p>
 <p>with $\kappa=2\pi\nu_m$ the angular mass wave number, $\nu_m=\frac{mc}{h}$, and $\eta=e/(mc^2)$.</p>
 <p><strong>The condition is derived, not postulated.</strong> It follows from the Dirac equation and the definitions of the bilinears. The paper derives it in the section on the kinematics of the $k$ vector. The derivation is algebraic once the Dirac equation is used.</p>
-<p><strong>It is independent of the representative.</strong> The vector potential $A_{\imath}$ does not appear. Only the field strength $F_{{\imath}{\jmath}}$ appears. A local transformation changes the phase of $\psi$ and leaves the bilinears and $k_{\imath}$ invariant.</p>
+<p><strong>It is independent of the representative.</strong> The vector potential $A_{\imath}$ does not appear. Only the field strength $F_{{\imath}{\jmath}}$ appears. A local transformation changes the phase of $\digamma_{\mathrm{fer}}$ and leaves the bilinears and $k_{\imath}$ invariant.</p>
 <p><strong>It is the integrability condition for the phase.</strong> If $k_{\imath}$ were a pure gradient, its curl would vanish. The condition says the curl is a specific functional of the velocity and spin gradients, and it is not zero in general. The gradient part of $k_{\imath}$ remains free, and that free part is the phase. The condition is the local replacement for "$k_{\imath}$ is a gradient" when the phase is not globally defined.</p>
 <p><strong>The condition is consistent.</strong> The first term on the right is itself a curl. Its curl vanishes identically. The electromagnetic term is closed by the homogeneous Maxwell equation. Taking the curl of both sides gives $0=0$.</p>
 <p><strong>The six components are not six independent equations.</strong> The curl of a one-form has six components. The map from $k_{\imath}$ to its curl has rank three, because the Bianchi identity holds identically. The condition therefore reduces the four components of $k_{\imath}$ to one function. That is the count that makes the system close.</p>
@@ -499,7 +499,7 @@ $$</p>
 <p><strong>The bilinear identities were checked on 100 random spinors.</strong> The representation is the Dirac representation with $\gamma_0=\beta$ and $\gamma_k=\beta\alpha_k$, the metric $(+,-,-,-)$, and $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$. The definitions are those of the table. The largest residuals are $1.4\times10^{-13}$ for $S_{\imath} S^{\imath}=-\rho^2$, $6.0\times10^{-14}$ for $\hat S_{\imath}\hat S^{\imath}=\rho^2$, and $3.3\times10^{-14}$ for $S_{\imath}\hat S^{\imath}=0$.</p>
 <p><strong>The unit-vector conditions were checked on the same 100 spinors.</strong> The largest residuals are $5.0\times10^{-14}$ for $v_{\imath} v^{\imath}=-1$, $1.6\times10^{-14}$ for $w_{\imath} w^{\imath}=1$, and $1.4\times10^{-14}$ for $v_{\imath} w^{\imath}=0$.</p>
 <p><strong>The closure of the first term of the second subsidiary condition was checked on 100 random unit fields.</strong> The fields satisfy the three first subsidiary conditions at each point. The curl of the term is zero to the truncation error of the difference scheme; the largest value is $2.4\times10^{-5}$ with a step of $10^{-4}$. The term is a curl, so its curl vanishes identically.</p>
-<p><strong>The charge-conjugation rule was checked on random spinors.</strong> With $\psi_c=i\gamma_2\gamma_0\bar\psi^T$, both $\Omega$ and $\hat\Omega$ change sign. The angle therefore shifts by $\pi$, as stated.</p>
+<p><strong>The charge-conjugation rule was checked on random spinors.</strong> With $\digamma_{\mathrm{fer},c}=i\gamma_2\gamma_0\bar\digamma_{\mathrm{fer}}^T$, both $\Omega$ and $\hat\Omega$ change sign. The angle therefore shifts by $\pi$, as stated.</p>
 <p><strong>The counts were checked by arithmetic.</strong> The bilinear count is $16-9=7$. The effective-function count is $1+1+3+2+1=8$. The equation count is $1+1+1+1+2+2=8$.</p>
 <p><strong>The historical order was checked against the sources.</strong> The 1955 and 1956 short accounts, the 1956 variational paper, the 1956 seminar, and the 1957 paper are listed in <em>Further Reading</em>. The seminar's Part II §4 places the Lagrangian after the tensor variables and conditions.</p>
 <h2 id="summary">Summary</h2>
@@ -521,12 +521,12 @@ $$</p>
 <td>metric, $\mathrm{diag}(+1,-1,-1,-1)$; indices are raised and lowered with it</td>
 </tr>
 <tr>
-<td>$\psi$</td>
+<td>$\digamma_{\mathrm{fer}}$</td>
 <td>Dirac spinor, four complex components</td>
 </tr>
 <tr>
-<td>$\bar\psi$</td>
-<td>Dirac adjoint, $\psi^\dagger\gamma_0$</td>
+<td>$\bar\digamma_{\mathrm{fer}}$</td>
+<td>Dirac adjoint, $\digamma_{\mathrm{fer}}^\dagger\gamma_0$</td>
 </tr>
 <tr>
 <td>$\tau^A$</td>
@@ -546,23 +546,23 @@ $$</p>
 </tr>
 <tr>
 <td>$\Omega$</td>
-<td>scalar bilinear $\bar\psi\psi$</td>
+<td>scalar bilinear $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$</td>
 </tr>
 <tr>
 <td>$\hat\Omega$</td>
-<td>pseudoscalar bilinear $i\bar\psi\gamma_5\psi$</td>
+<td>pseudoscalar bilinear $i\bar\digamma_{\mathrm{fer}}\gamma_5\digamma_{\mathrm{fer}}$</td>
 </tr>
 <tr>
 <td>$S_{\imath}$</td>
-<td>vector bilinear $i\bar\psi\gamma_{\imath}\psi$</td>
+<td>vector bilinear $i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\digamma_{\mathrm{fer}}$</td>
 </tr>
 <tr>
 <td>$\hat S_{\imath}$</td>
-<td>pseudovector bilinear $-i\bar\psi\gamma_{\imath}\gamma_5\psi$</td>
+<td>pseudovector bilinear $-i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\gamma_5\digamma_{\mathrm{fer}}$</td>
 </tr>
 <tr>
 <td>$M_{{\imath}{\jmath}}$</td>
-<td>tensor bilinear $-\bar\psi\sigma_{{\imath}{\jmath}}\psi$</td>
+<td>tensor bilinear $-\bar\digamma_{\mathrm{fer}}\sigma_{{\imath}{\jmath}}\digamma_{\mathrm{fer}}$</td>
 </tr>
 <tr>
 <td>$\rho$</td>

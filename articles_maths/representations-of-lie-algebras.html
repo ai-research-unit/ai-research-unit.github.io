@@ -73,7 +73,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>A representation of a Lie algebra $\mathrm{G}$ is a linear action of $\mathrm{G}$ on a vector space in which the bracket acts as the commutator. For a semisimple Lie algebra over an algebraically closed field of characteristic zero the theory of finite-dimensional representations is completely solved: the representations are parametrised by their <strong>highest weights</strong>, the dominant integral weights of the root system of the companion article <em>Root Systems and Classification</em>, and the characters and dimensions of the representations are given by the formulas of Weyl and Kostant. This article develops that theory: the universal enveloping algebra and the theorem of Poincaré, Birkhoff and Witt, the weight decomposition, the theorem of the highest weight and the Verma modules, the model example of $\mathrm{SL}(2)$ with the Clebsch–Gordan decomposition, the character and multiplicity formulas, and the Casimir element.</p>
 <p>The universal enveloping algebra is the device that converts Lie algebra representations into associative algebra modules, and it makes available the algebra of the previous category. The Casimir element is the central element of that algebra that computes the best available invariant of a representation, its eigenvalue depends only on the highest weight, and it supplies the proof of Weyl's complete reducibility cited in the companion article <em>Structure of Lie Algebras</em>.</p>
-<p>Throughout, $K$ is an algebraically closed field of characteristic zero and $\mathrm{G}$ is a finite-dimensional semisimple Lie algebra over $K$; the case of the complex numbers is the guiding one, and no statement below depends on more than that. Fix a Cartan subalgebra $\mathrm{H}$, a root system $\Phi \subseteq \mathrm{H}^*$, a positive system $\Phi^+$ and the simple roots $\Pi = \{\alpha_1, \ldots, \alpha_r\}$, with the notation of <em>Root Systems and Classification</em>. Lie algebras are written in lowercase fraktur; the Killing form is $\kappa$ and the induced form on $\mathrm{H}^*$ is $(\cdot, \cdot)$. No physics is invoked.</p>
+<p>Throughout, $K$ is an algebraically closed field of characteristic zero and $\mathrm{G}$ is a finite-dimensional semisimple Lie algebra over $K$; the case of the complex numbers is the guiding one, and no statement below depends on more than that. Fix a Cartan subalgebra $\mathrm{H}$, a root system $\digamma_{\mathrm{rtsys}} \subseteq \mathrm{H}^*$, a positive system $\digamma_{\mathrm{rtsys}}^+$ and the simple roots $\Pi = \{\alpha_1, \ldots, \alpha_r\}$, with the notation of <em>Root Systems and Classification</em>. Lie algebras are written in lowercase fraktur; the Killing form is $\kappa$ and the induced form on $\mathrm{H}^*$ is $(\cdot, \cdot)$. No physics is invoked.</p>
 <h2 id="modules-weights-and-the-enveloping-algebra">Modules, Weights and the Enveloping Algebra</h2>
 <h3 id="representations-and-modules">Representations and Modules</h3>
 <p><strong>Definition.</strong> A <strong>representation</strong> of $\mathrm{G}$ on a $K$-vector space $V$ is a Lie algebra homomorphism $\pi : \mathrm{G} \to \mathrm{GL}(V)$, equivalently a bilinear map $\mathrm{G} \times V \to V$, $(x, v) \mapsto x \cdot v$, with</p>
@@ -113,7 +113,7 @@ $$</p>
 $$</p>
 <p>for every root $\alpha$, with the convention $V_\mu = 0$ if $\mu$ is not a weight.</p>
 <p><strong>Proof.</strong> Since $\mathrm{H}$ is abelian and consists of commuting endomorphisms, $V$ decomposes into simultaneous generalised eigenspaces, and for a finite-dimensional module of a semisimple algebra the generalised eigenspaces coincide with the eigenspaces. The inclusion $\mathrm{G}_\alpha V_\lambda \subseteq V_{\lambda+\alpha}$ is the computation $h \cdot (x \cdot v) = [h, x] \cdot v + x \cdot (h \cdot v) = \alpha(h) x \cdot v + \lambda(h) x \cdot v$ for $x \in \mathrm{G}_\alpha$, $v \in V_\lambda$. Stability under the Weyl group follows from the $\mathrm{SL}(2)$-structure attached to each root.</p>
-<p><strong>Definition.</strong> The <strong>weight lattice</strong> is $P = \{\lambda \in \mathrm{H}^* : \langle\lambda, \alpha^\vee\rangle \in \mathbb{Z} \text{ for all } \alpha \in \Phi\}$, and the <strong>root lattice</strong> is $Q = \mathbb{Z}\Phi \subseteq P$. The <strong>fundamental weights</strong> $\omega_1, \ldots, \omega_r$ are defined by $\langle\omega_i, \alpha_j^\vee\rangle = \delta_{ij}$, and they form a basis of $P$.</p>
+<p><strong>Definition.</strong> The <strong>weight lattice</strong> is $P = \{\lambda \in \mathrm{H}^* : \langle\lambda, \alpha^\vee\rangle \in \mathbb{Z} \text{ for all } \alpha \in \digamma_{\mathrm{rtsys}}\}$, and the <strong>root lattice</strong> is $Q = \mathbb{Z}\digamma_{\mathrm{rtsys}} \subseteq P$. The <strong>fundamental weights</strong> $\omega_1, \ldots, \omega_r$ are defined by $\langle\omega_i, \alpha_j^\vee\rangle = \delta_{ij}$, and they form a basis of $P$.</p>
 <p><strong>Definition.</strong> A weight $\lambda$ is <strong>dominant integral</strong> if $\langle\lambda, \alpha_i^\vee\rangle \in \mathbb{Z}_{\geq 0}$ for every simple root $\alpha_i$. The set of dominant integral weights is</p>
 <p>$$
 P^+ = \Bigl\{ \sum_{i=1}^{r} n_i \omega_i : n_i \in \mathbb{Z}_{\geq 0} \Bigr\}.
@@ -125,7 +125,7 @@ $$</p>
 <p>$$
 \mathrm{G} = \mathrm{N}_- \oplus \mathrm{H} \oplus \mathrm{N}_+, \qquad \mathrm{N}_\pm = \bigoplus_{\alpha \in \Phi^\pm} \mathrm{G}_\alpha,
 $$</p>
-<p>where $\Phi^+$ is the positive system and $\Phi^- = -\Phi^+$.</p>
+<p>where $\digamma_{\mathrm{rtsys}}^+$ is the positive system and $\digamma_{\mathrm{rtsys}}^- = -\digamma_{\mathrm{rtsys}}^+$.</p>
 <p><strong>Definition.</strong> A nonzero vector $v$ in a $\mathrm{G}$-module $V$ is a <strong>highest weight vector</strong> of weight $\lambda$ if</p>
 <p>$$
 \mathrm{N}_+ \cdot v = 0, \qquad h \cdot v = \lambda(h) v \ \text{for all } h \in \mathrm{H}.
@@ -271,7 +271,7 @@ $$</p>
 <td>Cartan, nilpotent, and Borel subalgebras</td>
 </tr>
 <tr>
-<td>$\Phi, \Phi^+, \Pi, W$</td>
+<td>$\digamma_{\mathrm{rtsys}}, \digamma_{\mathrm{rtsys}}^+, \Pi, W$</td>
 <td>Root system, positive roots, simple roots, Weyl group</td>
 </tr>
 <tr>
@@ -288,7 +288,7 @@ $$</p>
 </tr>
 <tr>
 <td>$P, Q$</td>
-<td>Weight lattice and root lattice, $Q = \mathbb{Z}\Phi \subseteq P$</td>
+<td>Weight lattice and root lattice, $Q = \mathbb{Z}\digamma_{\mathrm{rtsys}} \subseteq P$</td>
 </tr>
 <tr>
 <td>$\omega_i$</td>

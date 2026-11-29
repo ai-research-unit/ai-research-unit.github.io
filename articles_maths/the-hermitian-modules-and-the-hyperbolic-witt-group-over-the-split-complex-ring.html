@@ -76,7 +76,7 @@
 <p>The involution is <em>The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space</em>; the modules are <em>Modules over the Split-Complex Ring</em>; the rank-one case is the form $H$ of <em>The Hermitian Form, the Double Cone and the Reversed Cauchy-Schwarz Inequality</em>; the general theory of forms over a ring with involution is <em>Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint</em>, and the metabolic case there is the special case proved here.</p>
 <h2 id="the-hermitian-modules">The Hermitian Modules</h2>
 <h3 id="the-definition">The Definition</h3>
-<p><strong>Definition.</strong> A <strong>Hermitian module</strong> over $(\mathbb{C}_{\mathrm{spl}},\bar\cdot)$ is a finitely generated module $M$ with a map $\Phi:M\times M\to\mathbb{C}_{\mathrm{spl}}$, linear in the first slot, conjugate-linear in the second, with $\Phi(x,y)=\overline{\Phi(y,x)}$.</p>
+<p><strong>Definition.</strong> A <strong>Hermitian module</strong> over $(\mathbb{C}_{\mathrm{spl}},\bar\cdot)$ is a finitely generated module $M$ with a map $\digamma_{\mathrm{hrm}}:M\times M\to\mathbb{C}_{\mathrm{spl}}$, linear in the first slot, conjugate-linear in the second, with $\digamma_{\mathrm{hrm}}(x,y)=\overline{\digamma_{\mathrm{hrm}}(y,x)}$.</p>
 <p>The form $H(A,C)=A\bar C$ on the ring as a module over itself is the basic example, and it is the one of <em>The Two Forms and the Two Algebraic Norms of the Split-Complex Space</em>.</p>
 <h3 id="the-conjugation-exchanges-the-two-components">The Conjugation Exchanges the Two Components</h3>
 <p><strong>Proposition.</strong> $\overline{\Pi_+}=\Pi_-$ and $\overline{\Pi_-}=\Pi_+$; the conjugation exchanges the two components of every element, $Q_+\mapsto Q_-$.</p>
@@ -85,13 +85,13 @@
 <h3 id="a-module-is-a-pair-and-a-form-is-a-pairing">A Module Is a Pair and a Form Is a Pairing</h3>
 <p><strong>Theorem.</strong> A Hermitian form on $M=(V_+,V_-)$ is a real bilinear pairing $\beta:V_+\times V_-\to\mathbb{R}$, its two components being</p>
 <p>$$
-\Phi_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \Phi_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
+\digamma_{\mathrm{hrm}}{}_+(x,y)=x_+^{\mathsf T}\beta\, y_-, \qquad \digamma_{\mathrm{hrm}}{}_-(x,y)=x_-^{\mathsf T}\beta^{\mathsf T}y_+ .
 $$</p>
-<p><strong>Proof.</strong> Write the form as a pair of real-valued forms, $\Phi=(\Phi_+,\Phi_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\Phi(x,\lambda\Pi_+y)=(0,\lambda\Phi_-(x,y))$, so $\Phi_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\Phi_+(x,y)=\Phi_-(y,x)$ identifies $\Phi_-$ as the transpose.</p>
+<p><strong>Proof.</strong> Write the form as a pair of real-valued forms, $\digamma_{\mathrm{hrm}}=(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$. Conjugate-linearity in the second slot with the scalar $\lambda\Pi_+$ gives $\digamma_{\mathrm{hrm}}(x,\lambda\Pi_+y)=(0,\lambda\digamma_{\mathrm{hrm}}{}_-(x,y))$, so $\digamma_{\mathrm{hrm}}{}_+$ vanishes on the $+$-component of its second argument and pairs $V_+$ with $V_-$; the conjugate-symmetry $\digamma_{\mathrm{hrm}}{}_+(x,y)=\digamma_{\mathrm{hrm}}{}_-(y,x)$ identifies $\digamma_{\mathrm{hrm}}{}_-$ as the transpose.</p>
 <p>The form is therefore not a pair of forms on the two components but a single pairing between them. The description "a pair of real forms" names the pair $(\beta,\beta^{\mathsf T})$, and the two members of that pair are one datum.</p>
 <h2 id="the-form-as-one-real-matrix">The Form as One Real Matrix</h2>
 <h3 id="the-two-components-are-transposes">The Two Components Are Transposes</h3>
-<p>A consequence of the proposition is that a Hermitian form has no freedom at the second component once the first is fixed. The pair $(\Phi_+,\Phi_-)$ is $(\beta,\beta^{\mathsf T})$, and an inertia of one is an inertia of the other. The two components of an isometry act on the two sides of $\beta$, so the isometry class of the form is the equivalence class of $\beta$ under</p>
+<p>A consequence of the proposition is that a Hermitian form has no freedom at the second component once the first is fixed. The pair $(\digamma_{\mathrm{hrm}}{}_+,\digamma_{\mathrm{hrm}}{}_-)$ is $(\beta,\beta^{\mathsf T})$, and an inertia of one is an inertia of the other. The two components of an isometry act on the two sides of $\beta$, so the isometry class of the form is the equivalence class of $\beta$ under</p>
 <p>$$
 \beta\ \longmapsto\ P_+^{\mathsf T}\beta\,P_-, \qquad P_\pm\ \text{real and invertible},
 $$</p>
@@ -104,7 +104,7 @@ $$</p>
 <p>Over a field the classification is by the inertia, an integer, and over a product of two fields with the identity involution it would be by a pair of integers. Here it is by one integer and not by a pair, because the two components are transposes and a transpose has the same rank. The pair of signs that the product structure suggests is a pair $(s,s)$ of equal entries at best, and even that is not an invariant, since a form of rank $n$ may be carried to any form of rank $n$.</p>
 <h2 id="the-inertia">The Inertia</h2>
 <h3 id="the-realified-inertia">The Realified Inertia</h3>
-<p><strong>Theorem.</strong> Regard $M$ as a real vector space of dimension $2n$ and $\operatorname{Re}\Phi$ as a real symmetric form. Its inertia is $(n,n)$ for every non-degenerate form.</p>
+<p><strong>Theorem.</strong> Regard $M$ as a real vector space of dimension $2n$ and $\operatorname{Re}\digamma_{\mathrm{hrm}}$ as a real symmetric form. Its inertia is $(n,n)$ for every non-degenerate form.</p>
 <p><strong>Proof.</strong> Each component is totally isotropic, since $V_+$ pairs with $V_-$ and not with itself, and both have dimension $n$. A non-degenerate real form on a space of dimension $2n$ with two complementary totally isotropic subspaces of dimension $n$ is hyperbolic, so its inertia is $(n,n)$.</p>
 <p><strong>Corollary.</strong> No non-degenerate Hermitian form over $\mathbb{C}_{\mathrm{spl}}$ is definite, and every one is hyperbolic in the sense of admitting a Lagrangian submodule of half the dimension.</p>
 <p>This is the module-level form of the statement of <em>The Hermitian Form, the Double Cone and the Reversed Cauchy-Schwarz Inequality</em>: the form on the free module of rank one has inertia $(1,1)$ and the two null lines are its two Lagrangians.</p>
@@ -138,7 +138,7 @@ $$</p>
 <p>The naive column is what a product of two fields with the identity involution gives. The true column is what the exchange involution gives, and the exchange is forced: the conjugation of the algebra is $j\mapsto-j$, and it swaps the idempotents. A form over $\mathbb{C}_{\mathrm{spl}}$ does not see two independent real forms; it sees one real matrix.</p>
 <h2 id="the-hyperbolic-forms">The Hyperbolic Forms</h2>
 <h3 id="the-standard-form-is-metabolic">The Standard Form Is Metabolic</h3>
-<p><strong>Theorem.</strong> The standard form on the free module of rank one, $\Phi(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_+$ is totally isotropic and of real dimension one, half of the dimension two.</p>
+<p><strong>Theorem.</strong> The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_+$ is totally isotropic and of real dimension one, half of the dimension two.</p>
 <p><strong>Proof.</strong> $H(\lambda\Pi_+,\mu\Pi_+)=\lambda\mu\Pi_+\Pi_-=0$, so $S_+$ is totally isotropic, and its real dimension is one, which is half of $2$.</p>
 <p>A <strong>metabolic</strong> form is one with a totally isotropic submodule of half the dimension; a <strong>hyperbolic</strong> form is one isometric to a sum of the standard forms. By the classification the two notions coincide here, and every non-degenerate form is hyperbolic.</p>
 <h3 id="every-form-is-a-sum-of-standard-ones">Every Form Is a Sum of Standard Ones</h3>
@@ -174,7 +174,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\Phi(x,y)=\overline{\Phi(y,x)}$</td>
+<td>$\digamma_{\mathrm{hrm}}(x,y)=\overline{\digamma_{\mathrm{hrm}}(y,x)}$</td>
 <td>A Hermitian form over the split ring</td>
 </tr>
 <tr>

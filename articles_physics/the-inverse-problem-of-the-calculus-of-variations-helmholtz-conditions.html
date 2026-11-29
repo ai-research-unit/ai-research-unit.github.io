@@ -78,7 +78,7 @@
 <h2 id="the-problem">The Problem</h2>
 <p><strong>Stated once.</strong> Given a system of equations</p>
 <p>$$
-E_a\bigl(\xi,\partial_\imath\xi,\partial_\imath\partial_\jmath\xi\bigr)=0,\qquad a=1,\dots,N,
+E_a\bigl(\xi,\partial_{\imath}\xi,\partial_{\imath}\partial_{\jmath}\xi\bigr)=0,\qquad a=1,\dots,N,
 $$</p>
 <p>decide whether there is a density $\mathcal L$ with</p>
 <p>$$
@@ -90,7 +90,7 @@ $$</p>
 <h2 id="the-test">The Test</h2>
 <p><strong>The linearisation, and the pairing it must respect.</strong> Let $u_a$ be a variation and let $DE$ be the linearisation of $E$ at a configuration,</p>
 <p>$$
-(DE\,u)_a=\sum_b\Bigl(\frac{\partial E_a}{\partial\xi_b}u_b+\frac{\partial E_a}{\partial(\partial_\imath\xi_b)}\partial_\imath u_b+\frac{\partial E_a}{\partial(\partial_\imath\partial_\jmath\xi_b)}\partial_\imath\partial_\jmath u_b\Bigr),
+(DE\,u)_a=\sum_b\Bigl(\frac{\partial E_a}{\partial\xi_b}u_b+\frac{\partial E_a}{\partial(\partial_{\imath}\xi_b)}\partial_{\imath} u_b+\frac{\partial E_a}{\partial(\partial_{\imath}\partial_{\jmath}\xi_b)}\partial_{\imath}\partial_{\jmath} u_b\Bigr),
 $$</p>
 <p>and pair two variations by $\langle u,v\rangle=\int d^4r\,\sum_a u_a v_a$. <strong>The test is</strong></p>
 <p>$$
@@ -102,19 +102,19 @@ $$</p>
 <h2 id="the-three-conditions-for-a-second-order-system">The Three Conditions for a Second-Order System</h2>
 <p><strong>Written out, because they are checkable and the corpus checks one of them.</strong> For a system second order in the derivatives, define the <strong>mass matrix</strong> and two derived matrices,</p>
 <p>$$
-\Lambda_{ab}:=\frac{\partial E_a}{\partial(\partial_\imath\partial_\jmath\xi_b)}\quad(\text{symmetrised in }\imath,\jmath),\qquad
-A_{ab}:=\frac{\partial E_a}{\partial(\partial_\imath\xi_b)},\qquad
+\Lambda_{ab}:=\frac{\partial E_a}{\partial(\partial_{\imath}\partial_{\jmath}\xi_b)}\quad(\text{symmetrised in }\imath,\jmath),\qquad
+A_{ab}:=\frac{\partial E_a}{\partial(\partial_{\imath}\xi_b)},\qquad
 B_{ab}:=\frac{\partial E_a}{\partial\xi_b}.
 $$</p>
 <p>Then $E$ is variational at unit multiplier exactly when, for every $a,b$ and every direction $\imath$,</p>
 <ol>
 <li><strong>symmetry of the mass matrix</strong>, $\Lambda_{ab}=\Lambda_{ba}$;</li>
-<li><strong>the damping condition</strong>, $A_{ab}+A_{ba}=2\,\partial_\imath\Lambda_{ab}$;</li>
-<li><strong>the curl condition</strong>, $B_{ab}-B_{ba}=\tfrac12\,\partial_\imath\bigl(A_{ab}-A_{ba}\bigr)$.</li>
+<li><strong>the damping condition</strong>, $A_{ab}+A_{ba}=2\,\partial_{\imath}\Lambda_{ab}$;</li>
+<li><strong>the curl condition</strong>, $B_{ab}-B_{ba}=\tfrac12\,\partial_{\imath}\bigl(A_{ab}-A_{ba}\bigr)$.</li>
 </ol>
 <p><strong>Each condition has a one-line reading.</strong> The first says the second variation has a symmetric coefficient of the highest derivative, which is what a Hessian has. The second says the part of the equation that is first order in the velocity is the total derivative of the mass matrix — a term that can be removed by a total derivative in the density and cannot survive as a genuine damping. The third says the part that is algebraic in the field is a gradient, up to the antisymmetric piece that the first-order part is allowed to carry.</p>
 <p><strong>What the conditions are not.</strong> They are not equations of motion and they constrain no solution. They constrain the <em>form</em> of the equation, and a single counterexample to any of them settles the question for that equation with no search over candidate Lagrangians. That is the practical value: <strong>the test is finite, and it is a differentiation.</strong></p>
-<p><strong>In the field case the derivative is a divergence.</strong> Replace $d/dt$ by $\partial_\imath$ and sum over the four directions; the conditions are unchanged in form, and the total derivative in condition 2 becomes a four-divergence. Nothing in the theorem depends on there being one independent variable. <strong>A field equation and a mechanical equation are graded by the same list</strong>, which is why the corpus can apply the theorem to a fluid equation and to an oscillator with the same sentence.</p>
+<p><strong>In the field case the derivative is a divergence.</strong> Replace $d/dt$ by $\partial_{\imath}$ and sum over the four directions; the conditions are unchanged in form, and the total derivative in condition 2 becomes a four-divergence. Nothing in the theorem depends on there being one independent variable. <strong>A field equation and a mechanical equation are graded by the same list</strong>, which is why the corpus can apply the theorem to a fluid equation and to an oscillator with the same sentence.</p>
 <h2 id="the-failure-the-corpus-quotes-damping">The Failure the Corpus Quotes: Damping</h2>
 <p><strong>The damped oscillator, and the condition that fails.</strong> Take</p>
 <p>$$
@@ -226,11 +226,11 @@ $$</p>
 </tr>
 <tr>
 <td>$\Lambda_{ab}$</td>
-<td>The mass matrix, $\partial E_a/\partial(\partial_\imath\partial_\jmath\xi_b)$ symmetrised</td>
+<td>The mass matrix, $\partial E_a/\partial(\partial_{\imath}\partial_{\jmath}\xi_b)$ symmetrised</td>
 </tr>
 <tr>
 <td>$A_{ab}$</td>
-<td>$\partial E_a/\partial(\partial_\imath\xi_b)$, the first-order coefficient</td>
+<td>$\partial E_a/\partial(\partial_{\imath}\xi_b)$, the first-order coefficient</td>
 </tr>
 <tr>
 <td>$B_{ab}$</td>

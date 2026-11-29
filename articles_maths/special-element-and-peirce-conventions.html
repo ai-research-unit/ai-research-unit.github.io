@@ -254,9 +254,9 @@ $$</p>
 <p><strong>Coordinates and spinors.</strong> The <strong>Peirce coordinates</strong> of an element $Q\in A$ are the numbers $Q_{ij}$ in $Q=\sum_{i,j}Q_{ij}E_{ij}$. The coordinates carry the glyph of the element, by the case rule of the layer: $q_{ij}$ for a real element, $Q_{ij}$ for a complex one, $\tilde q_{ij}$ or $\tilde Q_{ij}$ for a quaternion, split-quaternion, biquaternion or split-biquaternion one. No separate letter is used for a coordinate.</p>
 <p>A <strong>spinor</strong> is the tuple of $n$ coordinates of one row of the table, at fixed left index,</p>
 <p>$$
-\psi=(\psi_1,\dots,\psi_n),\qquad \psi_j=Q_{ij}\ \text{for fixed } i .
+(Q_{i1},\dots,Q_{in})\quad\text{at fixed } i .
 $$</p>
-<p>When a spinor is treated as an object of its own, its entries are written $\psi_j$; they are the coordinates $Q_{ij}$ of one row. The frame group acts on a spinor by $\psi_j\mapsto t_j\psi_j$, up to the common factor $t_i$, which is its overall phase. The word at this level names the tuple and never an element of $A$; the carrier element is the elementary spinor of §<em>The Spinor Convention</em>, and the tuple is its coordinate form.</p>
+<p>When a spinor is treated as an object of its own, its entries are the coordinates $Q_{ij}$ of one row, in the glyph of the element. The frame group acts on a spinor by $Q_{ij}\mapsto t_jQ_{ij}$, up to the common factor $t_i$, which is its overall phase. The word at this level names the tuple and never an element of $A$; the carrier element is the elementary spinor of §<em>The Spinor Convention</em>, and the tuple is its coordinate form.</p>
 <p><strong>Glyphs of the invertibles.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -313,8 +313,8 @@ $$</p>
 <td>A matrix unit, only in $M_n$</td>
 </tr>
 <tr>
-<td>$Q_{ij}$, $\psi_j$</td>
-<td>A Peirce coordinate, and the entry of a spinor</td>
+<td>$Q_{ij}$</td>
+<td>A Peirce coordinate, the entry of a spinor</td>
 </tr>
 <tr>
 <td>$Ζ$</td>
@@ -351,9 +351,9 @@ $$</p>
 $$</p>
 <p>and the four complex numbers $\tilde Q_{ij}$ are its Peirce coordinates, carrying the glyph of the element, indexed by the left index first. A spinor is a pair of coordinates in one row:</p>
 <p>$$
-\psi_1=(\tilde Q_{11},\tilde Q_{12}),\qquad \psi_2=(\tilde Q_{21},\tilde Q_{22}).
+(\tilde Q_{11},\tilde Q_{12})\quad\text{and}\quad(\tilde Q_{21},\tilde Q_{22}).
 $$</p>
-<p>The frame group acts on a spinor by $\psi_j\mapsto t_j\psi_j$, up to the common factor $t_i$ of the row, which is its overall phase. The word spinor belongs to this level only.</p>
+<p>The frame group acts on a spinor by $\tilde Q_{ij}\mapsto t_j\tilde Q_{ij}$, up to the common factor $t_i$ of the row, which is its overall phase. The word spinor belongs to this level only.</p>
 <p><strong>Glyphs of the invertibles.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -416,8 +416,8 @@ $$</p>
 <td>A matrix unit, only in the matrix model</td>
 </tr>
 <tr>
-<td>$\tilde Q_{ij}$, $\psi_j$</td>
-<td>A Peirce coordinate, and the entry of a spinor</td>
+<td>$\tilde Q_{ij}$</td>
+<td>A Peirce coordinate, the entry of a spinor</td>
 </tr>
 <tr>
 <td>$t_1$, $t_2$</td>
@@ -434,7 +434,7 @@ $$
 s=\max\operatorname{spec}\bigl(\rho(\vec u\cdot\vec S)\bigr)\in\tfrac12\mathbb{Z}_{\ge0},
 $$
 a scalar label and not a vector. The generator is $\tilde S_k$, the label $s$, the projection $s_z$; a total of several parts carries the role subscript $s_{\mathrm{tot}}$ (<em>Index and Notation Conventions</em>, §<em>The Subscripts</em>).</p>
-<p><strong>The group.</strong> The rotation algebra is the Lie algebra of the <strong>rotor group</strong> $S^3=\mathrm{Spin}(3)$, the unit quaternions under quaternion multiplication. Its elements are the rotors. A rotor acts on space by the two-sided product $v\mapsto RvR^{-1}$, which is the spatial rotation, and on a carrier by the one-sided product $\psi\mapsto R\psi$, which is the spin action; the two actions use one rotor and are not the same representation. As groups $S^3=\mathrm{Spin}(3)\cong SU(2)$, and $SU(2)$ is the name of the standard $2\times2$ complex display, which is a choice of display and not a second group.</p>
+<p><strong>The group.</strong> The rotation algebra is the Lie algebra of the <strong>rotor group</strong> $S^3=\mathrm{Spin}(3)$, the unit quaternions under quaternion multiplication. Its elements are the rotors. A rotor acts on space by the two-sided product $v\mapsto RvR^{-1}$, which is the spatial rotation, and on a carrier by the one-sided product $\tilde\Xi_{\mathrm{sp}}\mapsto R\tilde\Xi_{\mathrm{sp}}$, which is the spin action; the two actions use one rotor and are not the same representation. As groups $S^3=\mathrm{Spin}(3)\cong SU(2)$, and $SU(2)$ is the name of the standard $2\times2$ complex display, which is a choice of display and not a second group.</p>
 <p><strong>Every spin of the biquaternion layer is the label of a carrier of this group</strong>: spin is the rotor action read on a carrier, and the rotor action is the quaternion product. The general case, where the rotor group of $\mathbb{R}^n$ is the larger $\mathrm{Spin}(n)$, is <em>Spin Geometry</em> of the Geometry part; the quaternion name and the $SU(2)$ name belong to $n=3$.</p>
 <p><strong>The two carriers of $\mathbb{B}$.</strong> The minimal left ideals are
 $$
@@ -444,12 +444,12 @@ for a unit real vector $\vec u$; each is a complex two-dimensional space on whic
 <h3 id="the-spinor-convention">The Spinor Convention</h3>
 <p><strong>Definition (elementary spinor).</strong> An <strong>elementary spinor</strong> is an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta$ about $\vec u$ multiplies it by $e^{-i\theta\vec u\cdot\vec S}$. In $\mathbb{B}$ such a space is a minimal left ideal $S_+(\vec u)$ or $S_-(\vec u)$, and the axis $\vec u$ is part of the datum.</p>
 <p><strong>The coordinates.</strong> An element of $S_+(\vec u)$ is $d_0\tilde\Pi_{\mathrm{id},+}(\vec u)+d_1\vec\pi_{\mathrm{nil}}(\vec u)$ with $d_0,d_1\in\mathbb{C}$ and $\vec\pi_{\mathrm{nil}}$ the companion nilpotent, so an elementary spinor is a pair $(d_0;d_1)$. A column of two components is that pair written in a chosen carrier and is not a second definition; the tuple of Peirce coordinates is its form at the array level, §<em>The General Peirce Convention</em>.</p>
-<p><strong>Definition (Dirac spinor).</strong> A <strong>Dirac spinor</strong> is an element $\tilde\Psi=\tilde\Psi_L+\tilde\Psi_R$ of $\mathbb{B}$, the two parts being its two components in the decomposition of $\mathbb{B}$ into minimal left ideals,
+<p><strong>Definition (Dirac spinor).</strong> A <strong>Dirac spinor</strong> is an element $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi_{\mathrm{sp},L}+\tilde\Xi_{\mathrm{sp},R}$ of $\mathbb{B}$, the two parts being its two components in the decomposition of $\mathbb{B}$ into minimal left ideals,
 $$
 \mathbb{B}=S_+(\vec u)\oplus S_-(\vec u),\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
 $$
 for a declared unit imaginary direction $\vec u$, and each part is an elementary spinor of complex dimension two.</p>
-<p><strong>The two parts carry the chirality letters.</strong> The decomposition is a decomposition into the two values of the chirality: the basis operator $-iR_{\vec u}$ is $-1$ on $S_+(\vec u)$ and $+1$ on $S_-(\vec u)$, so $\tilde\Psi_L\in S_+(\vec u)$ is the $L$ part and $\tilde\Psi_R\in S_-(\vec u)$ the $R$ part, in the letters of §<em>The Slot Label, Which Is the Chirality</em> of <em>Operator Family Conventions</em>. At $\vec u=\vec e_z$ the basis operator is $\mathsf{V}_{\mathrm{vol}}$. Exchanging the two letters is the substitution $\vec u\mapsto-\vec u$, because $\tilde\Pi_{\mathrm{id},+}(\vec u)=\tilde\Pi_{\mathrm{id},-}(-\vec u)$; the pair is unordered and the definition orders it only to name the parts.</p>
+<p><strong>The two parts carry the chirality letters.</strong> The decomposition is a decomposition into the two values of the chirality: the basis operator $-iR_{\vec u}$ is $-1$ on $S_+(\vec u)$ and $+1$ on $S_-(\vec u)$, so $\tilde\Xi_{\mathrm{sp},L}\in S_+(\vec u)$ is the $L$ part and $\tilde\Xi_{\mathrm{sp},R}\in S_-(\vec u)$ the $R$ part, in the letters of §<em>The Slot Label, Which Is the Chirality</em> of <em>Operator Family Conventions</em>. At $\vec u=\vec e_z$ the basis operator is $\mathsf{V}_{\mathrm{vol}}$. Exchanging the two letters is the substitution $\vec u\mapsto-\vec u$, because $\tilde\Pi_{\mathrm{id},+}(\vec u)=\tilde\Pi_{\mathrm{id},-}(-\vec u)$; the pair is unordered and the definition orders it only to name the parts.</p>
 <p><strong>What the three words do not name.</strong> No Clifford relation, no gamma basis operator, no Pauli array, no volume element and no second rotation triple. The elementary spinor names the axis that selects its carrier, the Dirac spinor names one axis and nothing else, and a change of axis changes the decomposition and nothing beside it.</p>
 <h2 id="summary">Summary</h2>
 <p>A <strong>root</strong> is an element with $\tilde{Ζ}^2=1$, or $\tilde{Ζ}^2=\lambda e_t$ for a central value $\lambda$, the square read in a named product. An <strong>idempotent</strong> is an element with $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, and the rank-one Hermitian ones of $\mathbb{B}_{\Psi}$ are the <strong>pure states</strong>. A <strong>nilpotent</strong> is an element whose square vanishes. Each glyph is split by the case rule, layer by layer, and the subscript counts when it distinguishes and names when it is a role. The <strong>Peirce convention</strong> fixes four levels — family, components, multiplication rule and array — the left index first, $A_{ij}A_{jq}\subseteq A_{iq}$. A <strong>spin</strong> is a scalar in $\tfrac12\mathbb{Z}_{\ge0}$, the carriers of $\mathbb{B}$ are the minimal left ideals $S_\pm(\vec u)$ of spin $\tfrac12$, and an element of one is an <strong>elementary spinor</strong>.</p>
@@ -519,7 +519,7 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 <td>The idempotents of the two carriers, at the declared axis $\vec u$</td>
 </tr>
 <tr>
-<td>$\tilde\Psi$, $\tilde\Psi_L$, $\tilde\Psi_R$</td>
+<td>$\tilde\Xi_{\mathrm{sp}}$, $\tilde\Xi_{\mathrm{sp},L}$, $\tilde\Xi_{\mathrm{sp},R}$</td>
 <td>A Dirac spinor and its two parts, the $L$ part in $S_+$ and the $R$ part in $S_-$</td>
 </tr>
 </tbody>

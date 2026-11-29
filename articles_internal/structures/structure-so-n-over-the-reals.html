@@ -271,7 +271,7 @@ $$</p>
 $$</p>
 <p>Three identities follow at once and are the whole arithmetic of the circle:</p>
 <p>$$
-R(\theta)R(\varphi)=R(\theta+\varphi),
+R(\theta)R(\theta_{\mathrm{axr}})=R(\theta+\theta_{\mathrm{axr}}),
 \qquad
 R(\theta)^{-1}=R(-\theta)=R(\theta)^{\mathsf T},
 \qquad
@@ -290,7 +290,7 @@ X=(\mathrm I-A)(\mathrm I+A)^{-1}=\frac{1}{1+a}\begin{pmatrix}0&amp;-b\\ b&amp;0
 $$</p>
 <p>which for a general $n$ sends the group onto the antisymmetric matrices by a rational map, defined on the open dense set $\{\det(\mathrm I+A)\ne0\}$ and therefore missing exactly the rotations with eigenvalue $-1$. The coordinate $t$ is $\tan(\theta/2)$, since $\sin\theta/(1+\cos\theta)=\tan(\theta/2)$. <em>Rational-Chart Polar Decomposition of Complex Numbers</em> works the same chart on the unit circle of $\mathbb{C}$, and the two charts are the same map read in two algebras.</p>
 <h3 id="the-group-is-abelian-and-every-element-is-its-own-class">The Group Is Abelian, and Every Element Is Its Own Class</h3>
-<p>$R(\theta)R(\varphi)=R(\theta+\varphi)=R(\varphi)R(\theta)$, so $\mathrm{SO}(2)$ is abelian. Three consequences follow, and all three are warnings to the reader who knows only dimension three.</p>
+<p>$R(\theta)R(\theta_{\mathrm{axr}})=R(\theta+\theta_{\mathrm{axr}})=R(\theta_{\mathrm{axr}})R(\theta)$, so $\mathrm{SO}(2)$ is abelian. Three consequences follow, and all three are warnings to the reader who knows only dimension three.</p>
 <p><strong>The centre is the whole group.</strong> There is no shortage of central elements; there are no others.</p>
 <p><strong>Every element is its own conjugacy class.</strong> Conjugation inside an abelian group is trivial, so the number of classes equals the number of elements and the class space is the circle itself. This is the exact opposite of dimension three, where the class space is the interval $[0,\pi]$.</p>
 <p><strong>No element has an axis in the sense of dimension three.</strong> The fixed set of $R(\theta)$ for $0&lt;\theta&lt;\pi$ is the origin alone, and there is no invariant line. The axis appears only from $n=3$ on.</p>
@@ -357,7 +357,7 @@ $$</p>
 <p>$$
 R(e_1,\pi)=\begin{pmatrix}1&amp;0&amp;0\\0&amp;-1&amp;0\\0&amp;0&amp;-1\end{pmatrix}.
 $$</p>
-<p>The three matrices $R(e_1,\theta)$, $R(e_2,\varphi)$, $R(e_3,\psi)$ are the elementary rotations, and the three angles are the Euler angles of the mechanics texts.</p>
+<p>The three matrices $R(e_1,\theta_{\mathrm{axr}})$, $R(e_2,\theta_{\mathrm{axr}}')$, $R(e_3,\theta_{\mathrm{axr}}'')$ are the elementary rotations, and the three angles are the Euler angles of the mechanics texts.</p>
 <h3 id="every-element-has-an-axis">Every Element Has an Axis</h3>
 <p><strong>Theorem.</strong> Every $A\in\mathrm{SO}(3)$ fixes a line, that is, there is a unit vector $u$ with $Au=u$.</p>
 <p><strong>Proof.</strong> The characteristic polynomial has real coefficients and odd degree three, so it has a real root $\lambda$. Orthogonality forces every root to have modulus one, so $\lambda=\pm1$. The determinant is the product of the three roots, and the other two are either real and equal or a conjugate pair, so the product of the other two is positive; since $\det A=1$ and the product is $\lambda$ times that positive number, $\lambda=1$. An eigenvector for the eigenvalue $1$ is the axis.</p>
@@ -491,10 +491,10 @@ Z(\mathrm{SO}(4))=\{\mathrm I,-\mathrm I\},
 $$</p>
 <p>a group of order two, because a central element must be a scalar matrix and the scalar must satisfy $\lambda^{4}=1$ together with $|\lambda|=1$. So the six dimensions do not decompose as a group: every element is a product of two isoclinic rotations, but the two angles of that product are the half-sum and the half-difference of the two plane angles. Explicitly, with the self-dual and anti-self-dual generators $X_{+}^{1}$ and $X_{-}^{1}$ of the previous subsection,</p>
 <p>$$
-R(\theta)\oplus R(\varphi)
-=\exp\Bigl(\tfrac{\theta+\varphi}{2}X^{1}_{+}+\tfrac{\theta-\varphi}{2}X^{1}_{-}\Bigr),
+R(\theta)\oplus R(\theta_{\mathrm{axr}})
+=\exp\Bigl(\tfrac{\theta+\theta_{\mathrm{axr}}}{2}X^{1}_{+}+\tfrac{\theta-\theta_{\mathrm{axr}}}{2}X^{1}_{-}\Bigr),
 $$</p>
-<p>which shows that the two isoclinic "angles" are $(\theta+\varphi)/2$ and $(\theta-\varphi)/2$ and that the planes of the two factors are tied to the decomposition of the two-form.</p>
+<p>which shows that the two isoclinic "angles" are $(\theta+\theta_{\mathrm{axr}})/2$ and $(\theta-\theta_{\mathrm{axr}})/2$ and that the planes of the two factors are tied to the decomposition of the two-form.</p>
 <h3 id="the-four-dimensional-matrices-of-math452">The Four-Dimensional Matrices of $\mathrm{Spin}(4)$</h3>
 <p>The universal cover is</p>
 <p>$$
@@ -787,17 +787,17 @@ $$</p>
 <h3 id="math713-inside-math714">$G_2$ inside $\mathrm{SO}(7)$</h3>
 <p>There is an exceptional group inside the rung, and it is the stabiliser of a three-form. On $\mathbb{R}^{7}$ with the basis $e_1,\dots,e_7$ put</p>
 <p>$$
-\varphi=e_{123}+e_{145}+e_{167}+e_{246}-e_{257}-e_{347}-e_{356},
+\digamma_{\mathrm{g2f}}=e_{123}+e_{145}+e_{167}+e_{246}-e_{257}-e_{347}-e_{356},
 $$</p>
 <p>where $e_{ijk}=e_i\wedge e_j\wedge e_k$. Then</p>
 <p>$$
-G_2=\operatorname{Stab}_{\mathrm{GL}(7)}(\varphi),
+G_2=\operatorname{Stab}_{\mathrm{GL}(7)}(\digamma_{\mathrm{g2f}}),
 \qquad
 \dim G_2=14,
 \qquad
 G_2\subset\mathrm{SO}(7).
 $$</p>
-<p><strong>The verification.</strong> The Leibniz condition on a matrix $X$, that the derivation $X\cdot\varphi$ vanish on every triple, is a linear system of $105$ equations in the $49$ entries of $X$. Its rank is $35$, so the stabiliser has dimension $49-35=14$, and the seven basis solutions are antisymmetric, with residual $5\times10^{-16}$. The inclusion $G_2\subset\mathrm{SO}(7)$ is therefore not an extra hypothesis: it follows from the form, because the stabiliser of a generic three-form is automatically orthogonal for the metric the form determines.</p>
+<p><strong>The verification.</strong> The Leibniz condition on a matrix $X$, that the derivation $X\cdot\digamma_{\mathrm{g2f}}$ vanish on every triple, is a linear system of $105$ equations in the $49$ entries of $X$. Its rank is $35$, so the stabiliser has dimension $49-35=14$, and the seven basis solutions are antisymmetric, with residual $5\times10^{-16}$. The inclusion $G_2\subset\mathrm{SO}(7)$ is therefore not an extra hypothesis: it follows from the form, because the stabiliser of a generic three-form is automatically orthogonal for the metric the form determines.</p>
 <p><strong>The quotient.</strong> The action of $G_2$ on the unit sphere is transitive with stabiliser $\mathrm{SU}(3)$, so</p>
 <p>$$
 S^{6}=G_{2}/\mathrm{SU}(3),
@@ -999,7 +999,7 @@ $$</p>
 <h3 id="reflections-and-the-cartandieudonne-count">Reflections and the Cartan–Dieudonné Count</h3>
 <p><strong>Theorem (Cartan–Dieudonné, special case).</strong> Every $A\in\mathrm{SO}(n)$ is a product of at most $n$ reflections, and the number of reflections in any such product is even.</p>
 <p><strong>Proof.</strong> The construction is the Householder elimination: find a reflection sending the first column of $A$ to the first basis vector, apply it, and continue on the block of size $n-1$; after at most $n-1$ steps the matrix is diagonal with entries $\pm1$, and the diagonal part is a product of as many reflections as it has $-1$ entries. The total parity is even because the determinant of a reflection is $-1$ and the determinant of $A$ is $1$.</p>
-<p><strong>The small cases.</strong> At $n=1$ the empty product is the identity, zero reflections. At $n=2$ every rotation is the product of exactly two reflections, $R(2\varphi)=\sigma_{\varphi}\sigma_{0}$, where $\sigma_{\varphi}$ is the reflection in the line at angle $\varphi$. At $n=3$ every rotation is the product of two half-turns about perpendicular axes, which is the composition theorem of the mechanics texts. The verification builds the factorisation for twenty random elements at $n=2,\dots,5$ and finds exactly two factors at $n=2$ and $n=3$, four at $n=4$ and $n=5$, always even, and reconstructs the matrix to machine accuracy.</p>
+<p><strong>The small cases.</strong> At $n=1$ the empty product is the identity, zero reflections. At $n=2$ every rotation is the product of exactly two reflections, $R(2\digamma_{\mathrm{g2f}})=\sigma_{\digamma_{\mathrm{g2f}}}\sigma_{0}$, where $\sigma_{\digamma_{\mathrm{g2f}}}$ is the reflection in the line at angle $\digamma_{\mathrm{g2f}}$. At $n=3$ every rotation is the product of two half-turns about perpendicular axes, which is the composition theorem of the mechanics texts. The verification builds the factorisation for twenty random elements at $n=2,\dots,5$ and finds exactly two factors at $n=2$ and $n=3$, four at $n=4$ and $n=5$, always even, and reconstructs the matrix to machine accuracy.</p>
 <p><strong>The minimal count is not the theorem.</strong> For a given element the minimal number of reflections can be smaller; the general lower bound is the codimension of the fixed space, and the even-parity constraint in $\mathrm{SO}(n)$ is the only obstruction beyond it.</p>
 <h3 id="the-pfaffian-in-even-dimension">The Pfaffian in Even Dimension</h3>
 <p>On the antisymmetric matrices of even size there is a polynomial whose square is the determinant, and it is the invariant that replaces the determinant on the algebra.</p>
@@ -1437,10 +1437,10 @@ $$</p>
 </tr>
 <tr>
 <td>$G_2$</td>
-<td>the automorphism group of the octonions, the stabiliser of $\varphi$</td>
+<td>the automorphism group of the octonions, the stabiliser of $\digamma_{\mathrm{g2f}}$</td>
 </tr>
 <tr>
-<td>$\varphi$</td>
+<td>$\digamma_{\mathrm{g2f}}$</td>
 <td>the $G_2$-invariant three-form $e_{123}+e_{145}+e_{167}+e_{246}-e_{257}-e_{347}-e_{356}$</td>
 </tr>
 <tr>
@@ -1589,7 +1589,7 @@ $$</p>
 <td>the identity on opposite three-spaces, cross terms $10^{-17}$</td>
 </tr>
 <tr>
-<td>$\operatorname{Stab}_{\mathrm{GL}(7)}(\varphi)$</td>
+<td>$\operatorname{Stab}_{\mathrm{GL}(7)}(\digamma_{\mathrm{g2f}})$</td>
 <td>the $105\times49$ Leibniz system</td>
 <td>rank $35$, dimension $14$, solutions anti-Hermitian to $5\times10^{-16}$</td>
 </tr>

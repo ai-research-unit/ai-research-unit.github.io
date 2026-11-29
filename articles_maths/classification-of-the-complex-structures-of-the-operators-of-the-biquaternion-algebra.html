@@ -97,24 +97,24 @@ $$</p>
 <p>The ground field of the tensor is $\mathbb{R}$ and not $\mathbb{C}$: the left factor is a complex algebra, but the tensor is taken over the reals, so the result is a complex algebra of complex dimension equal to the real dimension of $\mathcal{E}_{\mathbb{C}}$, that is thirty-two.</p>
 <p><strong>Proposition (the first complexification is a direct sum).</strong> The rule</p>
 <p>$$
-\Phi(A\otimes z)=\bigl(zA,\ \bar z A\bigr),\qquad z\in\mathbb{C},
+\digamma_{\mathrm{map}}(A\otimes z)=\bigl(zA,\ \bar z A\bigr),\qquad z\in\mathbb{C},
 $$</p>
 <p>defines an isomorphism of real algebras</p>
 <p>$$
-\Phi:\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\longrightarrow\mathcal{E}_{\mathbb{C}}\oplus\mathcal{E}_{\mathbb{C}},
+\digamma_{\mathrm{map}}:\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\longrightarrow\mathcal{E}_{\mathbb{C}}\oplus\mathcal{E}_{\mathbb{C}},
 $$</p>
-<p>with $\Phi(A\otimes1)=(A,A)$ and $\Phi(A\otimes i)=(iA,-iA)$, where $\bar z$ is the complex conjugate of the scalar.</p>
+<p>with $\digamma_{\mathrm{map}}(A\otimes1)=(A,A)$ and $\digamma_{\mathrm{map}}(A\otimes i)=(iA,-iA)$, where $\bar z$ is the complex conjugate of the scalar.</p>
 <p><em>Proof.</em> The rule is $\mathbb{R}$-bilinear, because both slots enter $\mathbb{R}$-linearly, so it defines an $\mathbb{R}$-linear map; and it is multiplicative:
 $$
-\Phi(A\otimes z)\Phi(B\otimes w)=(zA,\bar zA)(wB,\bar wB)=(zwAB,\overline{zw}AB)=\Phi(AB\otimes zw).
+\digamma_{\mathrm{map}}(A\otimes z)\digamma_{\mathrm{map}}(B\otimes w)=(zA,\bar zA)(wB,\bar wB)=(zwAB,\overline{zw}AB)=\digamma_{\mathrm{map}}(AB\otimes zw).
 $$
 For surjectivity, the images of the two families are $(A,A)$ and $(iB,-iB)$, and their sum is $(A+iB,A-iB)$; every pair $(U,V)$ is of that form with $A=\tfrac12(U+V)$ and $B=-\tfrac{i}{2}(U-V)$, since then $A+iB=U$ and $A-iB=V$. Both sides have real dimension sixty-four, so the surjective linear map is an isomorphism. ∎</p>
-<p><strong>Remark (the isomorphism is real and not complex).</strong> The complex structure of the tensor is carried by the second slot, $z\cdot(A\otimes w)=A\otimes(zw)$, and $\Phi$ transports it to
+<p><strong>Remark (the isomorphism is real and not complex).</strong> The complex structure of the tensor is carried by the second slot, $z\cdot(A\otimes w)=A\otimes(zw)$, and $\digamma_{\mathrm{map}}$ transports it to
 $$
 z*(U,V)=(zU,\ \bar z V),
 $$
-which is not the product complex structure of the direct sum. So $\Phi$ is an isomorphism of real algebras and not of complex algebras: the second summand carries the conjugate complex structure. The two summands are therefore $\mathcal{E}_{\mathbb{C}}$ and its conjugate $\overline{\mathcal{E}}_{\mathbb{C}}$, and since $M_4(\mathbb{C})$ is isomorphic to its conjugate by the transpose, the complexification is isomorphic, as a complex algebra, to $M_4(\mathbb{C})\oplus M_4(\mathbb{C})$. That last step is the only one that uses the specific algebra, and it is why the conclusion survives at every $n$.</p>
-<p><strong>Remark (diagonal and slanted, and which one the tensor produces).</strong> The first rule gives $\Phi(A\otimes1)=(A,A)$, so the copy of $\mathcal{E}_{\mathbb{C}}$ that the tensor produces is the <strong>diagonal</strong>, of real dimension thirty-two. The <strong>slanted</strong> copy $\{(A,\bar A):A\in\mathcal{E}_{\mathbb{C}}\}$ is a second real form, of the same dimension, and it is a subalgebra as well, since $(A,\bar A)(B,\bar B)=(AB,\overline{AB})$; it is the one the fourth section produces as the fixed set of the exchange structure. The diagonal and the slanted copy are different subalgebras and both are real forms, and the reader who has seen the slanted copy called "the image of the algebra" should read that phrase as "the image of the algebra under $A\mapsto(A,\bar A)$", not as the image of $A\otimes1$.</p>
+which is not the product complex structure of the direct sum. So $\digamma_{\mathrm{map}}$ is an isomorphism of real algebras and not of complex algebras: the second summand carries the conjugate complex structure. The two summands are therefore $\mathcal{E}_{\mathbb{C}}$ and its conjugate $\overline{\mathcal{E}}_{\mathbb{C}}$, and since $M_4(\mathbb{C})$ is isomorphic to its conjugate by the transpose, the complexification is isomorphic, as a complex algebra, to $M_4(\mathbb{C})\oplus M_4(\mathbb{C})$. That last step is the only one that uses the specific algebra, and it is why the conclusion survives at every $n$.</p>
+<p><strong>Remark (diagonal and slanted, and which one the tensor produces).</strong> The first rule gives $\digamma_{\mathrm{map}}(A\otimes1)=(A,A)$, so the copy of $\mathcal{E}_{\mathbb{C}}$ that the tensor produces is the <strong>diagonal</strong>, of real dimension thirty-two. The <strong>slanted</strong> copy $\{(A,\bar A):A\in\mathcal{E}_{\mathbb{C}}\}$ is a second real form, of the same dimension, and it is a subalgebra as well, since $(A,\bar A)(B,\bar B)=(AB,\overline{AB})$; it is the one the fourth section produces as the fixed set of the exchange structure. The diagonal and the slanted copy are different subalgebras and both are real forms, and the reader who has seen the slanted copy called "the image of the algebra" should read that phrase as "the image of the algebra under $A\mapsto(A,\bar A)$", not as the image of $A\otimes1$.</p>
 <p><strong>The second complexification.</strong> The complexification of the real algebra is</p>
 <p>$$
 \mathcal{E}_{\mathbb{R},\mathbb{C}}:=\mathcal{E}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_8(\mathbb{R})\otimes_{\mathbb{R}}\mathbb{C}\cong M_8(\mathbb{C}),
@@ -339,7 +339,7 @@ M_n(\mathbb{C})\otimes_{\mathbb{R}}\mathbb{C}\cong M_n(\mathbb{C})\oplus M_n(\ma
 \qquad
 M_n(\mathbb{C})\otimes_{\mathbb{C}}\mathbb{C}=M_n(\mathbb{C}).
 $$</p>
-<p><em>Proof.</em> The second identity is the unit of the tensor. The first is the proposition of the second section at $n=4$; the same construction, with $\Phi(A\otimes z)=(zA,\bar zA)$ and the identification of the conjugate summand with $M_n(\mathbb{C})$ by the transpose, proves it at every $n$, the two copies being the two eigenspaces of $J\otimes i$. ∎</p>
+<p><em>Proof.</em> The second identity is the unit of the tensor. The first is the proposition of the second section at $n=4$; the same construction, with $\digamma_{\mathrm{map}}(A\otimes z)=(zA,\bar zA)$ and the identification of the conjugate summand with $M_n(\mathbb{C})$ by the transpose, proves it at every $n$, the two copies being the two eigenspaces of $J\otimes i$. ∎</p>
 <p><strong>Remark (the correction of the source paper's §4.3).</strong> The source paper writes $L(\mathbb{B})\otimes\mathbb{C}\cong\mathfrak{gl}(2,\mathbb{C})\oplus\mathfrak{gl}(2,\mathbb{C})$ without a ground field. Over $\mathbb{R}$ the statement is true up to one slip: the algebra is $M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, which has the same underlying vector space as $\mathfrak{gl}(2,\mathbb{C})\oplus\mathfrak{gl}(2,\mathbb{C})$ and is not the same object, since one is an associative algebra and the other the Lie algebra of that associative algebra. Over $\mathbb{C}$ the statement is false: the tensor is $M_2(\mathbb{C})$, of complex dimension four, and the direct sum never appears. The two errors are of different kinds, a missing ground field and a missing distinction between an algebra and its Lie algebra, and both are corrected in every display of this article.</p>
 <p><strong>The base subspaces, and which of them are complex.</strong> The left multiplication is complex-linear, $L_{iX}=iL_X$, so a subspace of $\mathbb{B}$ closed under multiplication by $i$ has an image closed under multiplication by $i$. Two of the six remarkable subspaces are closed: the centre $\mathbb{B}_C=\mathbb{C}e_t$, of real dimension two and complex dimension one, and the pure part $\mathbb{B}_V$, of real dimension six and complex dimension three. The other four are not: $\mathbb{B}_H=\mathbb{H}$ is the real quaternions, and $i\mathbb{B}_H=\mathbb{B}_{iH}$ is a different four-dimensional space, so multiplication by the scalar carries the subspace out of itself. Their images $L(\mathbb{B}_H)$, $L(\mathbb{B}_{iH})$, $L(\mathbb{B}_\Psi)$ and $L(\mathbb{B}_\Phi)$ are therefore <strong>real</strong> subspaces of $\mathcal{E}_{\mathbb{C}}$, of real dimension four each, and they are not complex subspaces of complex dimension two. The real dimension alone would not reveal the difference, since a complex subspace of complex dimension two is a real subspace of real dimension four; it is the invariance of the subspace that decides, not its size. The table keeps the two notions in separate columns, and it records the statuses of the companion article, which are real-algebra statuses and are preserved by scalar extension.</p>
 <div class="table-scroll"><table>
@@ -440,7 +440,7 @@ $$</p>
 <p><strong>Warning (the complexified two-sided span is not the complexification).</strong> The two objects $\mathcal{E}(A_0)\otimes_{\mathbb{R}}\mathbb{C}=M_4(\mathbb{C})$ and $\mathcal{E}^{\oplus2}_{\mathbb{C}}=M_4(\mathbb{C})\oplus M_4(\mathbb{C})$ are different: different dimensions, sixteen against thirty-two; different centres, $\mathbb{C}$ against $\mathbb{C}\oplus\mathbb{C}$; different numbers of ideals, two against four; different real-form lattices, two real forms against four real algebras. The first is the scalar extension of one real form of the operator algebra; the second is the scalar extension of the complex operator algebra itself. A reader who identifies them will also identify their real forms, and will then believe that $M_4(\mathbb{R})\oplus M_2(\mathbb{H})$ is a real form of $M_4(\mathbb{C})$, which it is not.</p>
 <h2 id="the-diagonal-correspondence">The Diagonal Correspondence</h2>
 <p><strong>The two maps.</strong> Let $A_0$ be a real form of $\mathcal{E}_{\mathbb{C}}$, that is $M_4(\mathbb{R})$ or $M_2(\mathbb{H})$. There are two natural real embeddings of $A_0$ into the complexification, and they are different.</p>
-<p>The <strong>scalar-extension</strong> map is the restriction of $\Phi$:</p>
+<p>The <strong>scalar-extension</strong> map is the restriction of $\digamma_{\mathrm{map}}$:</p>
 <p>$$
 \iota_{\mathrm{sc}}:A_0\longrightarrow\mathcal{E}^{\oplus 2}_{\mathbb{C}},\qquad A\longmapsto(A,\bar A),
 $$</p>
@@ -1025,7 +1025,7 @@ because $\operatorname{ad}_X^{\mathbb{R}}$ is the realification of the complex o
 <td>the slanted form, fixed algebra of the exchange structure</td>
 </tr>
 <tr>
-<td>$\Phi$</td>
+<td>$\digamma_{\mathrm{map}}$</td>
 <td>the real-algebra isomorphism $\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\to\mathcal{E}_{\mathbb{C}}\oplus\mathcal{E}_{\mathbb{C}}$, $A\otimes z\mapsto(zA,\bar zA)$</td>
 </tr>
 <tr>

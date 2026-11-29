@@ -71,9 +71,9 @@
       <div class="article-body">
         <h1 id="the-signed-adjoint-two-sided-operator-on-a-topological-vector-space"><strong>The Signed Adjoint Two-Sided Operator on a Topological Vector Space</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The trace form of the category is invariant under the grade involution, $\langle\alpha(x), z\rangle = \langle x, \alpha(z)\rangle$, and that invariance computes the adjoint of every signed two-sided operator on a topological algebra: the adjoint of $\mathrm{Sd}^{\alpha}_{a,b}$ is the signed two-sided operator $\mathrm{Sd}^{\alpha}_{\alpha(b),\alpha(a)}$, obtained by applying the grade involution to both parameters and exchanging them. The adjoint of the signed left multiplication, which is the case $b = 1$, is therefore the signed right multiplication $\mathrm{Sd}^{\alpha}_{1,\alpha(a)}$, the unsigned case being the familiar adjointness of the left and right multiplications. The list includes a <strong>unitarity criterion:</strong> the two products of a signed two-sided operator with its adjoint are the unsigned inner conjugations $\Phi_{u,u}$ and $\Phi_{w,w}$ of the parameters $u = \alpha(b)\alpha(a)$ and $w = ab$, so the two-sided operator is unitary exactly when those parameters are central involutions, which is the signed form of the element condition $u^{*}u = uu^{*} = 1$.</p>
+<p>The trace form of the category is invariant under the grade involution, $\langle\alpha(x), z\rangle = \langle x, \alpha(z)\rangle$, and that invariance computes the adjoint of every signed two-sided operator on a topological algebra: the adjoint of $\mathrm{Sd}^{\alpha}_{a,b}$ is the signed two-sided operator $\mathrm{Sd}^{\alpha}_{\alpha(b),\alpha(a)}$, obtained by applying the grade involution to both parameters and exchanging them. The adjoint of the signed left multiplication, which is the case $b = 1$, is therefore the signed right multiplication $\mathrm{Sd}^{\alpha}_{1,\alpha(a)}$, the unsigned case being the familiar adjointness of the left and right multiplications. The list includes a <strong>unitarity criterion:</strong> the two products of a signed two-sided operator with its adjoint are the unsigned inner conjugations $\digamma_{\mathrm{tsd},u,u}$ and $\digamma_{\mathrm{tsd},w,w}$ of the parameters $u = \alpha(b)\alpha(a)$ and $w = ab$, so the two-sided operator is unitary exactly when those parameters are central involutions, which is the signed form of the element condition $u^{*}u = uu^{*} = 1$.</p>
 <p>This article develops the adjoint of the signed two-sided operator for the trace form. The signed two-sided operator and its composition law are <em>The Signed Two-Sided Operator on a Topological Vector Space</em>; the trace form and the adjoint of the unsigned two-sided operator are <em>The Adjoint of the Left Multiplication on a Topological Vector Space</em>; the module-level variant is <em>The Graded Adjoint Action on a Module over a Topological Vector Space</em>; the reflection case is <em>The Signed Adjoint of the Reflection on a Topological Vector Space</em>. The forms are Part III.</p>
-<p>Throughout, $E$ is a Hausdorff locally convex algebra over $\mathbb{K}$ with a unit and jointly continuous multiplication, $\tau$ is a continuous trace and $\langle x, y\rangle = \tau(xy)$ the trace form of the category, assumed non-degenerate, $\alpha$ is a continuous involutive algebra automorphism preserving the trace, $\Phi_{a,b}(x) = axb$ is the unsigned two-sided operator, $\mathrm{Sd}^{\alpha}_{a,b}(x) = a\alpha(x)b$ is the signed two-sided operator, and ${}^{\dagger}$ is the trace-adjoint. The grade invariance used throughout is</p>
+<p>Throughout, $E$ is a Hausdorff locally convex algebra over $\mathbb{K}$ with a unit and jointly continuous multiplication, $\tau$ is a continuous trace and $\langle x, y\rangle = \tau(xy)$ the trace form of the category, assumed non-degenerate, $\alpha$ is a continuous involutive algebra automorphism preserving the trace, $\digamma_{\mathrm{tsd},a,b}(x) = axb$ is the unsigned two-sided operator, $\mathrm{Sd}^{\alpha}_{a,b}(x) = a\alpha(x)b$ is the signed two-sided operator, and ${}^{\dagger}$ is the trace-adjoint. The grade invariance used throughout is</p>
 <p>$$
 \langle \alpha(x), z\rangle = \langle x, \alpha(z)\rangle ,
 $$</p>
@@ -93,15 +93,15 @@ $$</p>
 <p><strong>Proof.</strong> This is the theorem with $b = 1$, using $\alpha(1) = 1$ and the identification $\mathrm{Sd}^{\alpha}_{1,\alpha(a)}(x) = \alpha(x)\alpha(a)$.</p>
 <p><strong>Corollary (the unsigned case).</strong> When $\alpha = \mathrm{id}$ the signed two-sided operator is the unsigned two-sided operator and the adjoint computation reduces to</p>
 <p>$$
-(\Phi_{a,b})^{\dagger} = \Phi_{b,a} ,
+(\digamma_{\mathrm{tsd},a,b})^{\dagger} = \digamma_{\mathrm{tsd},b,a} ,
 $$</p>
 <p>in agreement with <em>The Adjoint of the Left Multiplication on a Topological Vector Space</em>; the signed case therefore specialises to the unsigned one, and the sign enters only through the two applications of $\alpha$ to the parameters.</p>
 <p><strong>Proof.</strong> Set $\alpha = \mathrm{id}$ in the theorem.</p>
 <h2 id="the-unitarity-criterion">The Unitarity Criterion</h2>
 <p><strong>Theorem (the products with the adjoint).</strong> For all $a, b \in E$ the two products of the signed two-sided operator with its adjoint are the unsigned inner conjugations</p>
 <p>$$
-\boxed{\;(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\,\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{u,u}, \qquad
-\mathrm{Sd}^{\alpha}_{a,b}\,(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger} = \Phi_{w,w}\;} ,
+\boxed{\;(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\,\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},u,u}, \qquad
+\mathrm{Sd}^{\alpha}_{a,b}\,(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger} = \digamma_{\mathrm{tsd},w,w}\;} ,
 $$</p>
 <p>with the parameters</p>
 <p>$$
@@ -112,8 +112,8 @@ $$</p>
 <p>$$
 \boxed{\;(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\mathrm{Sd}^{\alpha}_{a,b} = \mathrm{Sd}^{\alpha}_{a,b}(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger} = \mathrm{id}\;} ,
 $$</p>
-<p>exactly when the parameters $u = \alpha(b)\alpha(a)$ and $w = ab$ are central involutions of $E$; equivalently, when $\Phi_{u,u} = \Phi_{w,w} = \mathrm{id}$, that is when $u, w \in Z(E)$ and $u^{2} = w^{2} = 1$. In particular a signed two-sided operator with $u$ a central involution and $a, b$ commuting is unitary.</p>
-<p><strong>Proof.</strong> $\Phi_{c,c} = \mathrm{id}$ means $cxc = x$ for all $x$, that is $c \in Z(E)$ and $c^{2} = 1$; applying this to the two products of the theorem gives the criterion, and the sufficient condition follows because $ab = ba$ makes $\alpha(b)\alpha(a) = \alpha(ab)$ central together with $ab$ when the latter is.</p>
+<p>exactly when the parameters $u = \alpha(b)\alpha(a)$ and $w = ab$ are central involutions of $E$; equivalently, when $\digamma_{\mathrm{tsd},u,u} = \digamma_{\mathrm{tsd},w,w} = \mathrm{id}$, that is when $u, w \in Z(E)$ and $u^{2} = w^{2} = 1$. In particular a signed two-sided operator with $u$ a central involution and $a, b$ commuting is unitary.</p>
+<p><strong>Proof.</strong> $\digamma_{\mathrm{tsd},c,c} = \mathrm{id}$ means $cxc = x$ for all $x$, that is $c \in Z(E)$ and $c^{2} = 1$; applying this to the two products of the theorem gives the criterion, and the sufficient condition follows because $ab = ba$ makes $\alpha(b)\alpha(a) = \alpha(ab)$ central together with $ab$ when the latter is.</p>
 <p><strong>Corollary (the unitarity of the signed left multiplication).</strong> The signed left multiplication $\Lambda^{\alpha}_{a}$ is unitary exactly when $a$ is such that $\alpha(a)$ and $a$ are central involutions; in the unsigned case $\Lambda_{\mathrm{id},a} = L_{a}$ is unitary exactly when $a$ is a central involution, the operator-theoretic form of the element condition $a^{2} = 1$, $a \in Z(E)$.</p>
 <p><strong>Proof.</strong> Apply the criterion with $b = 1$: $u = \alpha(a)$ and $w = a$.</p>
 <h2 id="examples">Examples</h2>
@@ -121,7 +121,7 @@ $$</p>
 <p><strong>Example (the signed two-sided operator of a homogeneous pair).</strong> In a graded algebra with the grade involution and $a, b$ homogeneous and invertible, the parameters are $u = \alpha(b)\alpha(a) = (-1)^{p+q}ba$ and $w = ab$; the two-sided operator is unitary exactly when both are central involutions, which for central $a, b$ reduces to the single sign condition $(-1)^{p+q}(ab)^{2} = 1$.</p>
 <p><strong>Example (the finite-dimensional instance).</strong> For $E = \mathrm{End}_F(V)$ with $\operatorname{tr}$ the criterion becomes that the signed two-sided operator is unitary exactly when $\alpha(b)\alpha(a)$ and $ab$ are central involutions of the matrix algebra, that is scalar signs; the unitary group it defines is the group of signed two-sided operators with central-involution parameters.</p>
 <h2 id="summary">Summary</h2>
-<p>For the trace form of the category the grade invariance $\langle\alpha(x),z\rangle = \langle x,\alpha(z)\rangle$ computes the adjoint of the signed two-sided operator, $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger} = \mathrm{Sd}^{\alpha}_{\alpha(b),\alpha(a)}$, so the adjoint of a signed two-sided operator is the signed two-sided operator with the parameters imaged by the grade involution and exchanged; the unsigned case is $(\Phi_{a,b})^{\dagger} = \Phi_{b,a}$ and the signed left multiplication has adjoint $\mathrm{Sd}^{\alpha}_{1,\alpha(a)} = R_{\alpha(a)}\alpha$. The products of a signed two-sided operator with its adjoint are the unsigned inner conjugations $\Phi_{u,u}$ and $\Phi_{w,w}$ of $u = \alpha(b)\alpha(a)$ and $w = ab$, so the two-sided operator is unitary exactly when those parameters are central involutions, the signed form of $u^{*}u = uu^{*} = 1$; in particular the signed left multiplication is unitary exactly when $\alpha(a)$ and $a$ are central involutions. The inner conjugation of an involution is the basic self-adjoint unitary example. The reflection case is <em>The Signed Adjoint of the Reflection on a Topological Vector Space</em>, and the module-level variant is <em>The Graded Adjoint Action on a Module over a Topological Vector Space</em>.</p>
+<p>For the trace form of the category the grade invariance $\langle\alpha(x),z\rangle = \langle x,\alpha(z)\rangle$ computes the adjoint of the signed two-sided operator, $(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger} = \mathrm{Sd}^{\alpha}_{\alpha(b),\alpha(a)}$, so the adjoint of a signed two-sided operator is the signed two-sided operator with the parameters imaged by the grade involution and exchanged; the unsigned case is $(\digamma_{\mathrm{tsd},a,b})^{\dagger} = \digamma_{\mathrm{tsd},b,a}$ and the signed left multiplication has adjoint $\mathrm{Sd}^{\alpha}_{1,\alpha(a)} = R_{\alpha(a)}\alpha$. The products of a signed two-sided operator with its adjoint are the unsigned inner conjugations $\digamma_{\mathrm{tsd},u,u}$ and $\digamma_{\mathrm{tsd},w,w}$ of $u = \alpha(b)\alpha(a)$ and $w = ab$, so the two-sided operator is unitary exactly when those parameters are central involutions, the signed form of $u^{*}u = uu^{*} = 1$; in particular the signed left multiplication is unitary exactly when $\alpha(a)$ and $a$ are central involutions. The inner conjugation of an involution is the basic self-adjoint unitary example. The reflection case is <em>The Signed Adjoint of the Reflection on a Topological Vector Space</em>, and the module-level variant is <em>The Graded Adjoint Action on a Module over a Topological Vector Space</em>.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -152,11 +152,11 @@ $$</p>
 <td>the signed left multiplication</td>
 </tr>
 <tr>
-<td>$(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{u,u}$</td>
+<td>$(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger}\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},u,u}$</td>
 <td>$u = \alpha(b)\alpha(a)$</td>
 </tr>
 <tr>
-<td>$\mathrm{Sd}^{\alpha}_{a,b}(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger} = \Phi_{w,w}$</td>
+<td>$\mathrm{Sd}^{\alpha}_{a,b}(\mathrm{Sd}^{\alpha}_{a,b})^{\dagger} = \digamma_{\mathrm{tsd},w,w}$</td>
 <td>$w = ab$</td>
 </tr>
 <tr>

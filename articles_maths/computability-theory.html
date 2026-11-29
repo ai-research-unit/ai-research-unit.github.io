@@ -109,7 +109,7 @@ $$</p>
 <p><strong>Theorem (Kleene normal form).</strong> There is a primitive recursive predicate $T(e, n, s)$ and a primitive recursive function $U$ such that</p>
 <p>$$ \boxed{\;\digamma_{\mathrm{fml},e}(n) \simeq U(\mu s\, T(e, n, s))\;},
 $$</p>
-<p>where $\simeq$ means equality of partial functions and the search diverges exactly when $\digamma_{\mathrm{fml},e}(n)$ diverges. In particular the enumeration $\digamma_{\mathrm{fml},e}$ is itself partial recursive, the universal function $\Phi(e,n) = \digamma_{\mathrm{fml},e}(n)$ being partial recursive and not total.</p>
+<p>where $\simeq$ means equality of partial functions and the search diverges exactly when $\digamma_{\mathrm{fml},e}(n)$ diverges. In particular the enumeration $\digamma_{\mathrm{fml},e}$ is itself partial recursive, the universal function $\digamma_{\mathrm{unv}}(e,n) = \digamma_{\mathrm{fml},e}(n)$ being partial recursive and not total.</p>
 <p><strong>Proof.</strong> $T(e,n,s)$ asserts that $s$ codes a halting computation of the $e$-th machine on input $n$, and $U$ extracts the output; both are primitive recursive by the arithmetisation of <em>Formal Logic and Computability</em>, and the definition of $\digamma_{\mathrm{fml},e}$ is the displayed search. The universal function is partial recursive because it is defined by this formula, and not total because of the existence of a halting problem.</p>
 <h3 id="the-recursion-theorem">The Recursion Theorem</h3>
 <p><strong>Theorem (Kleene recursion theorem).</strong> For every total computable function $f : \mathbb{N} \to \mathbb{N}$ there is an index $e$ with</p>

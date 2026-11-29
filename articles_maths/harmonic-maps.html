@@ -159,14 +159,14 @@ $$</p>
 <h2 id="second-variation-and-stability">Second Variation and Stability</h2>
 <p><strong>Definition.</strong> Let $\digamma_{\mathrm{map}}$ be a harmonic map and let $V$ be a variational field along $\digamma_{\mathrm{map}}$ (a section of $\digamma_{\mathrm{map}}^*TN$). The <strong>index form</strong> or <strong>Hessian</strong> of the energy at $\digamma_{\mathrm{map}}$ is</p>
 <p>$$
-H_\digamma_{\mathrm{map}}(V,V) = \int_M\Bigl(|\nabla V|^2 - \sum_{i=1}^{m}h\bigl(R^N(V,d\digamma_{\mathrm{map}}(e_i))d\digamma_{\mathrm{map}}(e_i),V\bigr)\Bigr)dV_g ,
+H_{\digamma_{\mathrm{map}}}(V,V) = \int_M\Bigl(|\nabla V|^2 - \sum_{i=1}^{m}h\bigl(R^N(V,d\digamma_{\mathrm{map}}(e_i))d\digamma_{\mathrm{map}}(e_i),V\bigr)\Bigr)dV_g ,
 $$</p>
-<p>where $(e_i)$ is a $g$-orthonormal frame and $\nabla$ the connection along $\digamma_{\mathrm{map}}$. The map is <strong>stable</strong> if $H_\digamma_{\mathrm{map}}(V,V)\ge0$ for every compactly supported $V$, and the <strong>index</strong> is the number of negative directions in a maximal negative subspace.</p>
-<p><strong>Theorem (second variation).</strong> The second derivative of the energy along a variation with field $V$ is $\frac{d^2}{dt^2}E(\digamma_{\mathrm{map},t})|_{t=0} = H_\digamma_{\mathrm{map}}(V,V)$; consequently a stable harmonic map is a local minimum of the energy, and a harmonic map with negative index is not.</p>
+<p>where $(e_i)$ is a $g$-orthonormal frame and $\nabla$ the connection along $\digamma_{\mathrm{map}}$. The map is <strong>stable</strong> if $H_{\digamma_{\mathrm{map}}}(V,V)\ge0$ for every compactly supported $V$, and the <strong>index</strong> is the number of negative directions in a maximal negative subspace.</p>
+<p><strong>Theorem (second variation).</strong> The second derivative of the energy along a variation with field $V$ is $\frac{d^2}{dt^2}E(\digamma_{\mathrm{map},t})|_{t=0} = H_{\digamma_{\mathrm{map}}}(V,V)$; consequently a stable harmonic map is a local minimum of the energy, and a harmonic map with negative index is not.</p>
 <p><em>Proof.</em> Expanding the energy to second order in the variation and integrating by parts, the first-order term vanishes by harmonicity and the second-order term is the displayed quadratic form, the curvature term arising from the second derivative of the target metric along the geodesic from $\digamma_{\mathrm{map}}(x)$ in the direction $V(x)$.</p>
 <p><strong>Example (maps into a sphere).</strong> For $\digamma_{\mathrm{map}} : M \to S^n$ the second variation simplifies to</p>
 <p>$$
-H_\digamma_{\mathrm{map}}(V,V) = \int_M\Bigl(|\nabla V|^2 - |d\digamma_{\mathrm{map}}|^2|V|^2\Bigr)dV_g ,
+H_{\digamma_{\mathrm{map}}}(V,V) = \int_M\Bigl(|\nabla V|^2 - |d\digamma_{\mathrm{map}}|^2|V|^2\Bigr)dV_g ,
 $$</p>
 <p>with $V$ restricted to be perpendicular to $\digamma_{\mathrm{map}}$. The identity map of $S^m$ is unstable for every $m\ge2$: the variations induced by the conformal vector fields of the round sphere give null directions, and there are further directions of negative energy, so the index is positive. The computation is the harmonic-map analogue of the instability of a non-minimising geodesic and of the helicoid among minimal surfaces.</p>
 <h2 id="summary">Summary</h2>
@@ -221,12 +221,12 @@ $$</p>
 <td>Riemann curvature of the target, Ricci curvature of the source</td>
 </tr>
 <tr>
-<td>$H_\digamma_{\mathrm{map}}(V,V)$</td>
+<td>$H_{\digamma_{\mathrm{map}}}(V,V)$</td>
 <td>Index form (Hessian) of the energy at $\digamma_{\mathrm{map}}$</td>
 </tr>
 <tr>
 <td>index, stable</td>
-<td>Number of negative directions; $H_\digamma_{\mathrm{map}}\ge0$</td>
+<td>Number of negative directions; $H_{\digamma_{\mathrm{map}}}\ge0$</td>
 </tr>
 <tr>
 <td>$\Sigma$</td>

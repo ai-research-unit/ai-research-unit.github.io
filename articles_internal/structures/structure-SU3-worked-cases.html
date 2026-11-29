@@ -143,7 +143,7 @@ $$</p>
 </tr>
 <tr>
 <td>6</td>
-<td>$\exp(\theta A_a)$, $\exp(\phi S_{ab})$, $\exp(\psi h_a)$</td>
+<td>$\exp(\theta A_a)$, $\exp(\theta_{\mathrm{rpd}} S_{ab})$, $\exp(\theta_{\mathrm{phs}} h_a)$</td>
 <td>the eight one-parameter families, with their matrices</td>
 </tr>
 <tr>
@@ -168,7 +168,7 @@ $$</p>
 </tr>
 <tr>
 <td>11</td>
-<td>$b=\cosh\tfrac\phi2+i\sinh\tfrac\phi2\vec n$</td>
+<td>$b=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec n$</td>
 <td>a Hermitian element gives $SU(2,1)$, not $SU(3)$</td>
 </tr>
 <tr>
@@ -299,28 +299,28 @@ $$</p>
 \exp\bigl(\tfrac{\pi}{4}A_z\bigr)=\begin{pmatrix}1&amp;0&amp;0&amp;0\\0&amp;0&amp;-1&amp;0\\0&amp;1&amp;0&amp;0\\0&amp;0&amp;0&amp;1\end{pmatrix},
 $$</p>
 <p>the matrix of §1. At $\theta=\tfrac{\pi}{2}$: $\operatorname{diag}(1,-1,-1,1)$ of §3. At $\theta=\pi$: the identity, so the family is $\pi$-periodic in $\theta$ — verified, residual $2\times10^{-16}$. The length is one for every $\theta$, because $\exp(\theta A_z)=\mathrm{Ad}_a=\mathrm{Sd}_a$ for $a=\cos\theta\,e_t+\sin\theta\,\vec e_z$ (verified at $\theta=\tfrac{\pi}{4}$ to $6\times10^{-16}$). The half-angle is $\theta$ and not $\tfrac{\theta}{2}$: the rotor $a$ turns vectors by twice its own angle, and one side of the statement is in the rotor's angle while the other is in the operator's.</p>
-<p><strong>The three symmetric sums</strong> $\exp(\phi S_{ab})$. On the plane of $(a,b)$,</p>
+<p><strong>The three symmetric sums</strong> $\exp(\theta_{\mathrm{rpd}} S_{ab})$. On the plane of $(a,b)$,</p>
 <p>$$
-\exp(\phi S_{xy})\Big|_{\text{plane}}=\cos\phi\,\mathrm{I}_2+\sin\phi\begin{pmatrix}0&amp;i\\i&amp;0\end{pmatrix}
-=\begin{pmatrix}\cos\phi&amp;i\sin\phi\\ i\sin\phi&amp;\cos\phi\end{pmatrix},
+\exp(\theta_{\mathrm{rpd}} S_{xy})\Big|_{\text{plane}}=\cos\theta_{\mathrm{axr}}\,\mathrm{I}_2+\sin\theta_{\mathrm{axr}}\begin{pmatrix}0&amp;i\\i&amp;0\end{pmatrix}
+=\begin{pmatrix}\cos\theta_{\mathrm{axr}}&amp;i\sin\theta_{\mathrm{axr}}\\ i\sin\theta_{\mathrm{axr}}&amp;\cos\theta_{\mathrm{axr}}\end{pmatrix},
 $$</p>
-<p>the identity plus $i$ times the swap, and the identity on the two remaining coordinates $e_t,\vec e_z$. At $\phi=\tfrac{\pi}{4}$ the entries are $\tfrac{1}{\sqrt2}$ and $\tfrac{i}{\sqrt2}$. At $\phi=\tfrac{\pi}{2}$ the matrix is $\begin{pmatrix}0&amp;i\\i&amp;0\end{pmatrix}$ on the plane: the <em>$i$-swap</em>, which exchanges $\vec e_x$ and $\vec e_y$ and multiplies both by $i$. At $\phi=\pi$ the matrix is $\operatorname{diag}(1,-1,-1,1)$ again, and</p>
+<p>the identity plus $i$ times the swap, and the identity on the two remaining coordinates $e_t,\vec e_z$. At $\theta_{\mathrm{rpd}}=\tfrac{\pi}{4}$ the entries are $\tfrac{1}{\sqrt2}$ and $\tfrac{i}{\sqrt2}$. At $\theta_{\mathrm{rpd}}=\tfrac{\pi}{2}$ the matrix is $\begin{pmatrix}0&amp;i\\i&amp;0\end{pmatrix}$ on the plane: the <em>$i$-swap</em>, which exchanges $\vec e_x$ and $\vec e_y$ and multiplies both by $i$. At $\theta_{\mathrm{rpd}}=\pi$ the matrix is $\operatorname{diag}(1,-1,-1,1)$ again, and</p>
 <p>$$
 \exp(\pi S_{xy})=\mathrm{Ad}_{\vec e_z}=-e_z[\,]e_z ,
 $$</p>
-<p>an automorphism reached by a non-automorphism route. The length drops from four (at $\phi=\tfrac{\pi}{2}$) to one (at $\phi=\pi$). <strong>A one-parameter family can pass through the automorphism subgroup at isolated parameter values.</strong></p>
-<p><strong>The two diagonals</strong> $\exp(\psi h_a)$. These are phases on a pair of axes and nothing else:</p>
+<p>an automorphism reached by a non-automorphism route. The length drops from four (at $\theta_{\mathrm{rpd}}=\tfrac{\pi}{2}$) to one (at $\theta_{\mathrm{rpd}}=\pi$). <strong>A one-parameter family can pass through the automorphism subgroup at isolated parameter values.</strong></p>
+<p><strong>The two diagonals</strong> $\exp(\theta_{\mathrm{phs}} h_a)$. These are phases on a pair of axes and nothing else:</p>
 <p>$$
 h_x=\operatorname{diag}(0,0,-i,i),\qquad h_y=\operatorname{diag}(0,i,0,-i),\qquad h_z=\operatorname{diag}(0,-i,i,0),
 $$
 $$
-\exp(\psi h_x)=\operatorname{diag}\bigl(1,\,1,\,e^{-i\psi},\,e^{i\psi}\bigr),\qquad
-\exp(\psi h_y)=\operatorname{diag}\bigl(1,\,e^{i\psi},\,1,\,e^{-i\psi}\bigr),
+\exp(\theta_{\mathrm{phs}} h_x)=\operatorname{diag}\bigl(1,\,1,\,e^{-i\theta_{\mathrm{phs}}},\,e^{i\theta_{\mathrm{phs}}}\bigr),\qquad
+\exp(\theta_{\mathrm{phs}} h_y)=\operatorname{diag}\bigl(1,\,e^{i\theta_{\mathrm{phs}}},\,1,\,e^{-i\theta_{\mathrm{phs}}}\bigr),
 $$
 $$
-\exp(\psi h_z)=\operatorname{diag}\bigl(1,\,e^{-i\psi},\,e^{i\psi},\,1\bigr),
+\exp(\theta_{\mathrm{phs}} h_z)=\operatorname{diag}\bigl(1,\,e^{-i\theta_{\mathrm{phs}}},\,e^{i\theta_{\mathrm{phs}}},\,1\bigr),
 $$</p>
-<p>with $h_x+h_y+h_z=0$, so that the three are not independent and any two may be used. These are the only generators whose exponential is diagonal. For $\psi\notin\pi\mathbb{Z}$ the Conway array is diagonal with four non-zero entries, so the length is four; at $\psi=\pi$ the exponential collapses to $\operatorname{diag}(1,-1,-1,1)=\mathrm{Ad}_{\vec e_z}$ and the length is one, the same collapse as in the $S$ family. At $\psi=\tfrac{\pi}{3}$ the array is $\operatorname{diag}(0.75,\,-0.433i,\,0.433i,\,-0.25)$, of rank four.</p>
+<p>with $h_x+h_y+h_z=0$, so that the three are not independent and any two may be used. These are the only generators whose exponential is diagonal. For $\theta_{\mathrm{phs}}\notin\pi\mathbb{Z}$ the Conway array is diagonal with four non-zero entries, so the length is four; at $\theta_{\mathrm{phs}}=\pi$ the exponential collapses to $\operatorname{diag}(1,-1,-1,1)=\mathrm{Ad}_{\vec e_z}$ and the length is one, the same collapse as in the $S$ family. At $\theta_{\mathrm{phs}}=\tfrac{\pi}{3}$ the array is $\operatorname{diag}(0.75,\,-0.433i,\,0.433i,\,-0.25)$, of rank four.</p>
 <p><strong>The ninth direction.</strong> Adding $iP$, the projector onto $B_V$ times $i$, closes the eight into $\mathfrak{u}(3)$:</p>
 <p>$$
 iP=i\,\mathrm{diag}\bigl(0,\tfrac34,\tfrac14,\tfrac14,\tfrac14\bigr)
@@ -335,11 +335,11 @@ $$</p>
 <h2 id="8-case-7-a-general-element">8. Case 7: A General Element</h2>
 <p><strong>The construction.</strong> Every element is a product of the eight families. Take the angles</p>
 <p>$$
-(\theta_x,\theta_y,\theta_z,\psi_1,\psi_2,\phi_{xy},\phi_{xz},\phi_{yz})=(0.4,\,-0.7,\,0.3,\,0.9,\,-0.5,\,0.6,\,0.2,\,-0.8)
+(\theta_x,\theta_y,\theta_z,\theta_{\mathrm{phs},1},\theta_{\mathrm{phs},2},\theta_{\mathrm{axr},xy},\theta_{\mathrm{axr},xz},\theta_{\mathrm{axr},yz})=(0.4,\,-0.7,\,0.3,\,0.9,\,-0.5,\,0.6,\,0.2,\,-0.8)
 $$</p>
 <p>and</p>
 <p>$$
-g=\exp(\theta_xA_x)\exp(\theta_yA_y)\exp(\theta_zA_z)\exp(\psi_1H_1)\exp(\psi_2H_2)\exp(\phi_{xy}S_{xy})\exp(\phi_{xz}S_{xz})\exp(\phi_{yz}S_{yz}),
+g=\exp(\theta_xA_x)\exp(\theta_yA_y)\exp(\theta_zA_z)\exp(\theta_{\mathrm{phs},1}H_1)\exp(\theta_{\mathrm{phs},2}H_2)\exp(\theta_{\mathrm{axr},xy}S_{xy})\exp(\theta_{\mathrm{axr},xz}S_{xz})\exp(\theta_{\mathrm{axr},yz}S_{yz}),
 $$</p>
 <p><strong>The display.</strong> Numerically</p>
 <p>$$
@@ -492,9 +492,9 @@ $$</p>
 <h2 id="12-case-11-the-hermitian-elements">12. Case 11: The Hermitian Elements</h2>
 <p><strong>The element.</strong> The boost of the spin articles is Hermitian, not unitary:</p>
 <p>$$
-b=\cosh\tfrac{\phi}{2}\,e_t+i\sinh\tfrac{\phi}{2}\,\vec e_x,\qquad b^{*}=b\quad(\text{Hermitian}),\qquad N(b)=1 .
+b=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\,\vec e_x,\qquad b^{*}=b\quad(\text{Hermitian}),\qquad N(b)=1 .
 $$</p>
-<p><strong>The conjugation.</strong> With $\phi=0.8$, so that $\cosh\tfrac{\phi}{2}=1.0811$ and $\sinh\tfrac{\phi}{2}=0.4108$,</p>
+<p><strong>The conjugation.</strong> With $\theta_{\mathrm{rpd}}=0.8$, so that $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}=1.0811$ and $\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}=0.4108$,</p>
 <p>$$
 \mathrm{Ad}_b=\begin{pmatrix}
 1&amp;0&amp;0&amp;0\\
@@ -558,12 +558,12 @@ $$</p>
 <td>equals $\mathrm{Ad}_{\vec e_z}$</td>
 </tr>
 <tr>
-<td>$\exp(\phi h_a)$ for $\phi\notin\pi\mathbb{Z}$</td>
+<td>$\exp(\theta_{\mathrm{rpd}} h_a)$ for $\theta_{\mathrm{rpd}}\notin\pi\mathbb{Z}$</td>
 <td>$4$</td>
 <td>the Conway array is diagonal with four non-zero entries</td>
 </tr>
 <tr>
-<td>$\exp(\phi S_{xy})$ at $\phi=\tfrac{\pi}{2}$</td>
+<td>$\exp(\theta_{\mathrm{rpd}} S_{xy})$ at $\theta_{\mathrm{rpd}}=\tfrac{\pi}{2}$</td>
 <td>$4$</td>
 <td>the array has $\tfrac12$ on $e_t[\,]e_t$, $-\tfrac12$ on $e_z[\,]e_z$ and $-\tfrac{i}{2}$ on the two cross words $e_x[\,]e_y,e_y[\,]e_x$</td>
 </tr>

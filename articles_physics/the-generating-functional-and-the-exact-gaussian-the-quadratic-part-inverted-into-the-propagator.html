@@ -104,24 +104,24 @@
 <h2 id="the-generating-functional">The Generating Functional</h2>
 <p><strong>One functional carries the theory.</strong> With the source $J$ coupled to the field,</p>
 <p>$$
-Z[J]=\int\mathcal D\phi\;\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),\qquad
-\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S[\phi],\qquad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\phi,
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),\qquad
+\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S[\Xi],\qquad
+\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\Xi,
 $$</p>
 <p>and the correlators are its derivatives,</p>
 <p>$$
-\bigl\langle\phi(r_{1})\cdots\phi(r_{n})\bigr\rangle
+\bigl\langle\Xi(r_{1})\cdots\Xi(r_{n})\bigr\rangle
 =\frac{1}{Z[0]}\Bigl(\frac{h}{2\pi i}\Bigr)^{n}
 \frac{\delta^{n}Z[J]}{\delta J(r_{1})\cdots\delta J(r_{n})}\Biggr|_{J=0}.
 $$</p>
 <p><strong>The whole of the method is a statement about this one line.</strong> "What does the theory predict?" becomes "can this integral be computed?" The theory is not silent about the answer; it says that the answer is a derivative of an integral whose non-Gaussian part is a polynomial. That is the fact the next stage exploits.</p>
 <p><strong>The exponent's two parts are the corpus's own, and they must not be conflated.</strong> The real part of the action gives the phase $\theta_{\mathrm{act}}$, which is what oscillates and what makes the integral a stationary-phase problem. The imaginary part gives $\kappa_{\mathrm{act}}$, the damping that decides which configurations dominate. <a href="the-functional-integral-in-biquaternionic-form.html">The Functional Integral in Biquaternionic Form</a> states both, and states what the algebra supplies to each: the central imaginary supplies the phase, and the Wick rotation supplies the Euclidean weight. Neither is chosen by the algebra.</p>
 <h2 id="the-split-and-the-shift">The Split and the Shift</h2>
-<p><strong>Two lines turn a non-Gaussian integral into a Gaussian one times an operator.</strong> Write $S=S_{2}+S_{\mathrm{int}}$, shift the integration variable by the classical response to the source, and note that a functional derivative in $J$ is a multiplication by $\phi$ inside the integral. Then</p>
+<p><strong>Two lines turn a non-Gaussian integral into a Gaussian one times an operator.</strong> Write $S=S_{2}+S_{\mathrm{int}}$, shift the integration variable by the classical response to the source, and note that a functional derivative in $J$ is a multiplication by $\Xi$ inside the integral. Then</p>
 <p>$$
 Z[J]=\exp\Bigl(iS_{\mathrm{int}}\bigl[\tfrac{\delta}{i\delta J}\bigr]\Bigr)\,Z_{0}[J],
 \qquad
-Z_{0}[J]=\int\mathcal D\phi\;\exp\Bigl(i\theta_{2}+i\int J\phi\Bigr).
+Z_{0}[J]=\int\mathcal D\Xi\;\exp\Bigl(i\theta_{2}+i\int J\Xi\Bigr).
 $$</p>
 <p><strong>The identity is exact and it is the whole content of "perturbation theory".</strong> No approximation has been made. The non-Gaussian part has been moved out of the integral and into an operator acting on the Gaussian's value. Everything after this line is either the evaluation of $Z_{0}$ or the expansion of that operator.</p>
 <p><strong>The shift is where the source's meaning is fixed, and where the factor of $\frac{h}{2\pi}$ enters.</strong> Completing the square in $Z_{0}$ gives the exponent $-\frac{1}{2}\int J\Delta J$ with</p>

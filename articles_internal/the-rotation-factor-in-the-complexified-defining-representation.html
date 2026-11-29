@@ -140,17 +140,17 @@ $$</p>
 <h3 id="the-map">The Map</h3>
 <p><strong>Definition.</strong> Let $\tilde Q\in\mathbb{B}$ and let $\vec v\in\mathbb{B}_{V}$ be a vector. Put</p>
 <p>$$
-\Phi_{\tilde Q}(\vec v)=\tilde Q\,\vec v\,\tilde Q^{\natural}.
+\digamma_{\mathrm{rotn},\tilde Q}(\vec v)=\tilde Q\,\vec v\,\tilde Q^{\natural}.
 $$</p>
 <p>This is a $\mathbb{C}$-linear map on the three-dimensional complex space $\mathbb{B}_{V}$, because $\natural$ is $\mathbb{C}$-linear and the coefficients are central.</p>
 <p><strong>The scalar part vanishes.</strong> For every $\tilde Q$ and every $\vec v\in\mathbb{B}_{V}$,</p>
 <p>$$
 \operatorname{Sc}\bigl(\tilde Q\vec v\tilde Q^{\natural}\bigr)=\operatorname{Sc}\bigl(\tilde Q^{\natural}\tilde Q\vec v\bigr)=\operatorname{Sc}\bigl(\langle\tilde Q\rangle_{\natural}\vec v\bigr)=\langle\tilde Q\rangle_{\natural}\operatorname{Sc}(\vec v)=0,
 $$</p>
-<p>the first equality by the cyclic invariance of the scalar part, the second by $\tilde Q^{\natural}\tilde Q=\langle\tilde Q\rangle_{\natural}e_t$, the third by $\vec v$ being pure. So the image of $\mathbb{B}_{V}$ lies in $\mathbb{B}_{V}$, and $\Phi_{\tilde Q}$ is a map of $\mathbb{B}_{V}$ into itself.</p>
-<p><strong>Definition of the matrix.</strong> Write $T(\tilde Q)$ for the matrix of $\Phi_{\tilde Q}$ in the basis $(\vec e_x,\vec e_y,\vec e_z)$ of $\mathbb{B}_{V}$,</p>
+<p>the first equality by the cyclic invariance of the scalar part, the second by $\tilde Q^{\natural}\tilde Q=\langle\tilde Q\rangle_{\natural}e_t$, the third by $\vec v$ being pure. So the image of $\mathbb{B}_{V}$ lies in $\mathbb{B}_{V}$, and $\digamma_{\mathrm{rotn},\tilde Q}$ is a map of $\mathbb{B}_{V}$ into itself.</p>
+<p><strong>Definition of the matrix.</strong> Write $T(\tilde Q)$ for the matrix of $\digamma_{\mathrm{rotn},\tilde Q}$ in the basis $(\vec e_x,\vec e_y,\vec e_z)$ of $\mathbb{B}_{V}$,</p>
 <p>$$
-\Phi_{\tilde Q}(\vec v)=T(\tilde Q)\,\vec v,\qquad
+\digamma_{\mathrm{rotn},\tilde Q}(\vec v)=T(\tilde Q)\,\vec v,\qquad
 T(\tilde Q)\in M_3(\mathbb{C}).
 $$</p>
 <p>The matrix is complex, and it is the $3\times3$ array this article is about.</p>
@@ -158,7 +158,7 @@ $$</p>
 <p>$$
 T(\tilde Q_1\tilde Q_2)=T(\tilde Q_1)T(\tilde Q_2).
 $$</p>
-<p><em>Proof.</em> $(\tilde Q_1\tilde Q_2)\vec v(\tilde Q_1\tilde Q_2)^{\natural}=\tilde Q_1\tilde Q_2\vec v\tilde Q_2^{\natural}\tilde Q_1^{\natural}$, because $\natural$ reverses the order, and the right side is $\Phi_{\tilde Q_1}\bigl(\Phi_{\tilde Q_2}(\vec v)\bigr)$. Verified on one hundred random pairs with residual $5.1\times10^{-14}$.</p>
+<p><em>Proof.</em> $(\tilde Q_1\tilde Q_2)\vec v(\tilde Q_1\tilde Q_2)^{\natural}=\tilde Q_1\tilde Q_2\vec v\tilde Q_2^{\natural}\tilde Q_1^{\natural}$, because $\natural$ reverses the order, and the right side is $\digamma_{\mathrm{rotn},\tilde Q_1}\bigl(\digamma_{\mathrm{rotn},\tilde Q_2}(\vec v)\bigr)$. Verified on one hundred random pairs with residual $5.1\times10^{-14}$.</p>
 <p><strong>Homogeneity, and the reason the map is not an algebra representation.</strong> For a central scalar $\lambda$,</p>
 <p>$$
 T(\lambda\tilde Q)=\lambda^{2}T(\tilde Q),
@@ -175,7 +175,7 @@ b(\vec v_1,\vec v_2)=-\operatorname{Sc}(\vec v_1\vec v_2)=\vec v_1\cdot\vec v_2 
 $$</p>
 <p>which is positive definite on real vectors. Then</p>
 <p>$$
-b\bigl(\Phi(\vec v_1),\Phi(\vec v_2)\bigr)=-\operatorname{Sc}\bigl(\tilde u\vec v_1\vec v_2\tilde u^{-1}\bigr)=-\operatorname{Sc}\bigl(\vec v_1\vec v_2\bigr)=b(\vec v_1,\vec v_2),
+b\bigl(\digamma_{\mathrm{rotn}}(\vec v_1),\digamma_{\mathrm{rotn}}(\vec v_2)\bigr)=-\operatorname{Sc}\bigl(\tilde u\vec v_1\vec v_2\tilde u^{-1}\bigr)=-\operatorname{Sc}\bigl(\vec v_1\vec v_2\bigr)=b(\vec v_1,\vec v_2),
 $$</p>
 <p>by the cyclic invariance of the scalar part. A real matrix that preserves $\vec v_1\cdot\vec v_2$ is orthogonal. The determinant is multiplicative and equals $1$ at $\tilde u=e_t$; the versor sphere is connected, so the determinant is constant on it and equals $1$ everywhere.</p>
 <p><strong>The Rodrigues form.</strong> Write the rotor by its axis and angle,</p>
@@ -426,7 +426,7 @@ $$</p>
 <p>$$
 X\longmapsto\tilde Q\,X\,\tilde Q_2 .
 $$</p>
-<p>For the rotor the two-sided operator with $\tilde Q_2=\tilde u_{\mathrm r}^{\natural}$ is exactly the map $\Phi$ of §<em>The Vector Image of the Rotor</em>, extended to the whole algebra, and its matrix is</p>
+<p>For the rotor the two-sided operator with $\tilde Q_2=\tilde u_{\mathrm r}^{\natural}$ is exactly the map $\digamma_{\mathrm{rotn}}$ of §<em>The Vector Image of the Rotor</em>, extended to the whole algebra, and its matrix is</p>
 <p>$$
 L_{\mathrm{axf}}(\tilde u_{\mathrm r})\,R_{\mathrm{axf}}(\tilde u_{\mathrm r}^{\natural}).
 $$</p>
@@ -1042,7 +1042,7 @@ $$</p>
 <td>the $2\times2$ image of the element</td>
 </tr>
 <tr>
-<td>$\Phi_{\tilde Q}$</td>
+<td>$\digamma_{\mathrm{rotn},\tilde Q}$</td>
 <td>the map $\vec v\mapsto\tilde Q\vec v\tilde Q^{\natural}$</td>
 </tr>
 <tr>

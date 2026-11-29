@@ -216,9 +216,9 @@ $$</p>
 $$</p>
 <p>The inner derivations are the adjoint action of $\mathfrak{sl}_2$ on $M_2$; the kernel is the centre $\mathbb{C}I$, and the image is $\mathfrak{sl}_2$. There are no outer derivations.</p>
 <h2 id="the-automorphisms">The Automorphisms</h2>
-<p><strong>Definition.</strong> An <strong>automorphism</strong> of $M_4$ is an invertible linear map $\Phi$ with</p>
+<p><strong>Definition.</strong> An <strong>automorphism</strong> of $M_4$ is an invertible linear map $\digamma_{\mathrm{cnj}}$ with</p>
 <p>$$
-\Phi(XY)=\Phi(X)\Phi(Y).
+\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(X)\digamma_{\mathrm{cnj}}(Y).
 $$</p>
 <p>The automorphisms form the group $\operatorname{Aut}(M_4)$.</p>
 <p><strong>Theorem (Skolem–Noether).</strong> Every automorphism of $M_4(\mathbb{C})$ is inner:</p>
@@ -227,15 +227,15 @@ $$</p>
 \qquad
 \dim_\mathbb{C}=15.
 $$</p>
-<p><strong>Proof.</strong> The automorphism sends the matrix units to a set of matrix units of the same type: a complete system of $4\times4$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\Phi(X)=SXS^{-1}$ for some $S\in GL_4$, and the matrix $S$ is determined up to a scalar by the centre theorem. The group is $PGL_4$, of dimension $16-1=15$.</p>
+<p><strong>Proof.</strong> The automorphism sends the matrix units to a set of matrix units of the same type: a complete system of $4\times4$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\digamma_{\mathrm{cnj}}(X)=SXS^{-1}$ for some $S\in GL_4$, and the matrix $S$ is determined up to a scalar by the centre theorem. The group is $PGL_4$, of dimension $16-1=15$.</p>
 <p><strong>The inner automorphisms.</strong> The conjugation</p>
 <p>$$
-\Phi_S(X)=SXS^{-1}
+\digamma_{\mathrm{cnj},S}(X)=SXS^{-1}
 $$</p>
-<p>is an automorphism for every $S\in GL_4$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\Phi_S$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_4$.</p>
+<p>is an automorphism for every $S\in GL_4$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\digamma_{\mathrm{cnj},S}$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_4$.</p>
 <p><strong>There are no outer automorphisms.</strong> For the complex algebra $M_4(\mathbb{C})$, the outer automorphism group is trivial. The "outer" operations that appear in the theory are not complex-linear automorphisms:</p>
 <ul>
-<li>the <strong>transpose</strong> $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\Phi(XY)=\Phi(Y)\Phi(X)$;</li>
+<li>the <strong>transpose</strong> $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(Y)\digamma_{\mathrm{cnj}}(X)$;</li>
 <li>the <strong>conjugate transpose</strong> $X\mapsto X^*$ is a conjugate-linear anti-automorphism;</li>
 <li>the <strong>entrywise conjugation</strong> $X\mapsto\bar X$ is a conjugate-linear automorphism.</li>
 </ul>
@@ -256,7 +256,7 @@ $$</p>
 <p>$$
 L_{a}R_{a^{-1}}(X)=aXa^{-1}
 $$</p>
-<p>is the inner automorphism $\Phi_a$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners in general: it preserves each corner line exactly when $a$ is diagonal in the frame, and a permutation matrix permutes the spectral lines.</p>
+<p>is the inner automorphism $\digamma_{\mathrm{cnj},a}$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners in general: it preserves each corner line exactly when $a$ is diagonal in the frame, and a permutation matrix permutes the spectral lines.</p>
 <p><strong>The two-sided operator and the Peirce table.</strong> The two-sided operator acts on the two-sided Peirce table of <em>The Rank-Two Split of $M_4(\mathbb{C})$</em> by transforming the row index with $a$ and the column index with $b$. For the rank-two split with $\Pi=P_+$, the two-sided operator with block-diagonal $a,b$ preserves the four corners; the two-sided operator with off-diagonal $a$ or $b$ mixes the corners. The mass block $\mathcal{B}$ is carried to the corner determined by the row of $a$ and the column of $b$.</p>
 <h2 id="summary">Summary</h2>
 <p>The four operators on $M_4$ are the left multiplication $L_a(X)=aX$, the right multiplication $R_a(X)=Xa$, the two-sided operator $L_{a}R_{b}(X)=aXb$ and the adjoint $\operatorname{ad}_a(X)=[a,X]$. They satisfy $L_{a}R_{b}=R_bL_a$ and $\operatorname{ad}_a=L_a-R_a$. On the matrix units, $L_a$ moves the row index, $R_a$ moves the column index, $L_{a}R_{b}$ moves both, and $\operatorname{ad}_a$ is the difference. The matrices are $L_a=a\otimes I$, $R_b=I\otimes b^{\mathsf T}$, $L_{a}R_{b}=a\otimes b^{\mathsf T}$ and $\operatorname{ad}_a=a\otimes I-I\otimes a^{\mathsf T}$; the eigenvalues are the eigenvalues of $a$, of $b$, and the differences $\lambda_i-\lambda_j$. The derivations of $M_4$ are exactly the inner derivations, $\operatorname{Der}(M_4)\cong\mathfrak{sl}_4$, of dimension $15$; the automorphisms are exactly the inner automorphisms, $\operatorname{Aut}(M_4)\cong PGL_4$, of dimension $15$. There are no outer derivations and no complex-linear outer automorphisms; the transpose and the conjugations are anti-automorphisms or conjugate-linear maps. The two-sided operator is the corner map $A_{rs}\mapsto\sum a_{ir}b_{sl}A_{il}$; the elementary two-sided operator $L_{E_{ir}}R_{E_{sl}}$ carries the corner $A_{rs}$ to the corner $A_{il}$.</p>

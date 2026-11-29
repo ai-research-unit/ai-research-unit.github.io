@@ -173,11 +173,11 @@ $$</p>
 <h3 id="the-corpus-already-has-this-group">The Corpus Already Has This Group</h3>
 <p><strong>The two-sided action.</strong> The corpus writes the rotations of $\mathbb{R}^4\cong\mathbb{H}$ as</p>
 <p>$$
-\Phi_{(\tilde q,\tilde p)}(\tilde q_3)=\tilde q\,\tilde q_3\,\tilde p^{-1},
+\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}(\tilde q_3)=\tilde q\,\tilde q_3\,\tilde p^{-1},
 $$</p>
 <p>with $\tilde q,\tilde p$ unit quaternions. The corpus states it in <em>Four-Dimensional Rotations</em>, §<em>The Parametrising Pair</em>, and proves it in <em>Quaternion Rotations and Reflections</em>, §<em>The Two-Sided Action and SO(4)</em>: the kernel is $\{\pm(e_t,e_t)\}$, the image is $\mathrm{SO}(4)$, and the two factors are the two triples of this section. The left multiplication generates one $\mathrm{SU}(2)$ and the right multiplication generates the other.</p>
 <p><strong>The statement that the two factors commute.</strong> It is the statement that the two ideals commute, read on the group. Left and right multiplications commute because multiplication in $\mathbb{H}$ is associative: $\tilde q(\tilde q_3\tilde p^{-1})=(\tilde q\tilde q_3)\tilde p^{-1}$. The corpus records this as the commutativity of the two isoclinic spheres.</p>
-<p><strong>The check.</strong> With one hundred random pairs of unit quaternions, the matrix of $\Phi_{(\tilde q,\tilde p)}$ on $\mathbb{R}^4$ satisfies $R^{\mathsf T}R=\mathrm I_4$ and $\det R=1$ to $1.1\times10^{-15}$; the pair $(-\tilde q,-\tilde p)$ gives the same matrix exactly, and the two one-sided subgroups commute to $1.1\times10^{-16}$.</p>
+<p><strong>The check.</strong> With one hundred random pairs of unit quaternions, the matrix of $\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}$ on $\mathbb{R}^4$ satisfies $R^{\mathsf T}R=\mathrm I_4$ and $\det R=1$ to $1.1\times10^{-15}$; the pair $(-\tilde q,-\tilde p)$ gives the same matrix exactly, and the two one-sided subgroups commute to $1.1\times10^{-16}$.</p>
 <p><strong>What the corpus does not have.</strong> A matrix element. The corpus has the group, the covering, the two angles, the isoclinic families, the Hopf fibration and the trace, and it has no $D^{j}_{mm'}$. The rotor is a group element; the matrix element is a function on the group, and that function is the object the paper computes.</p>
 <h2 id="where-math109-sits-in-the-de-sitter-group">Where $\mathrm{SO}(4)$ Sits in the de Sitter Group</h2>
 <h3 id="the-iwasawa-decomposition-and-the-dimensions">The Iwasawa Decomposition and the Dimensions</h3>
@@ -242,21 +242,21 @@ $$</p>
 <h3 id="the-three-angles">The Three Angles</h3>
 <p><strong>The parameterisation.</strong> Every element of $\mathrm{SU}(2)$ is written in three angles,</p>
 <p>$$
-g(\varphi,\theta,\psi)=\exp\!\left(\tfrac{\varphi}{2}\,\vec e_z\right)\exp\!\left(\tfrac{\theta}{2}\,\vec e_x\right)\exp\!\left(\tfrac{\psi}{2}\,\vec e_z\right),
-\qquad 0\le\varphi&lt;2\pi,\ 0\le\theta\le\pi,\ 0\le\psi&lt;2\pi .
+g(\theta_{\mathrm{axr}},\theta,{\theta_{\mathrm{axr}}'})=\exp\!\left(\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec e_z\right)\exp\!\left(\tfrac{\theta}{2}\,\vec e_x\right)\exp\!\left(\tfrac{{\theta_{\mathrm{axr}}'}}{2}\,\vec e_z\right),
+\qquad 0\le\theta_{\mathrm{axr}}&lt;2\pi,\ 0\le\theta\le\pi,\ 0\le{\theta_{\mathrm{axr}}'}&lt;2\pi .
 $$</p>
 <p>This is the Euler parameterisation of the rotor, and it is the corpus's rotor with two extra angles: the middle factor is the rotor about the second axis, $\cos\tfrac{\theta}{2}e_t+\sin\tfrac{\theta}{2}\vec e_x$, and the two outer factors are rotations about the third.</p>
 <p><strong>All three factors are unit quaternions.</strong> Each exponential lies in $\mathrm{SU}(2)=S^3$, so the product does too, and the parameterisation is onto. It is not one-to-one, because the two ends $\theta=0$ and $\theta=\pi$ are degenerate: at each of them a one-parameter family of triples gives a single group element.</p>
 <p><strong>The measure.</strong> The bi-invariant metric of $\mathrm{SU}(2)$ gives the volume element</p>
 <p>$$
-d\mu=\sin\theta\,d\theta\,d\varphi\,d\psi,
+d\mu=\sin\theta\,d\theta\,d\theta_{\mathrm{axr}}\,d{\theta_{\mathrm{axr}}'},
 $$</p>
 <p>so the invariant integral of a function of $\theta$ alone carries the weight $\sin\theta$. The invariant measure is not the coordinate measure, and that is why the angular operator below has a first-order term with $\cot\theta$.</p>
 <h3 id="the-matrix-element">The Matrix Element</h3>
 <p><strong>Definition.</strong> For a representation of spin $j$ the matrix element is</p>
 <p>$$
-D^{j}_{mm'}(\varphi,\theta,\psi)=\langle j,m\rvert R(g)\lvert j,m'\rangle
-=e^{-im\varphi}\,d^{j}_{mm'}(\theta)\,e^{-im'\psi},
+D^{j}_{mm'}(\theta_{\mathrm{axr}},\theta,{\theta_{\mathrm{axr}}'})=\langle j,m\rvert R(g)\lvert j,m'\rangle
+=e^{-im\theta_{\mathrm{axr}}}\,d^{j}_{mm'}(\theta)\,e^{-im'{\theta_{\mathrm{axr}}'}},
 $$</p>
 <p>with $m,m'$ running over $-j,-j+1,\dots,j$. The reduced element $d^{j}_{mm'}$ is real, and the two phases carry the two angles that the representation diagonalises.</p>
 <p><strong>The reduced element is where the Jacobi polynomial lives.</strong> Nothing else in $D^{j}$ depends on $\theta$. The whole angular content of the representation is in one real function of one angle, for each pair of magnetic quantum numbers.</p>
@@ -265,7 +265,7 @@ $$</p>
 <p><strong>Definition.</strong> The Laplace–Beltrami operator of the bi-invariant metric, in these angles, is</p>
 <p>$$
 \Theta=\frac{\partial^2}{\partial\theta^2}+\cot\theta\,\frac{\partial}{\partial\theta}
-+\frac{1}{\sin^2\theta}\left(\frac{\partial^2}{\partial\varphi^2}+\frac{\partial^2}{\partial\psi^2}-2\cos\theta\,\frac{\partial^2}{\partial\varphi\partial\psi}\right).
++\frac{1}{\sin^2\theta}\left(\frac{\partial^2}{\partial\theta_{\mathrm{axr}}^2}+\frac{\partial^2}{\partial{\theta_{\mathrm{axr}}'}^{2}}-2\cos\theta\,\frac{\partial^2}{\partial\theta_{\mathrm{axr}}\partial{\theta_{\mathrm{axr}}'}}\right).
 $$</p>
 <p>The sign convention is the one in which the eigenvalue is negative, $\Theta D^{j}=-j(j+1)D^{j}$; the positive Laplacian is $-\Theta$ and has eigenvalue $j(j+1)$.</p>
 <p><strong>Why this operator.</strong> It is the Casimir operator of $\mathfrak{su}(2)$, read as a differential operator on the group. The corpus proves the general statement in <em>The Casimir Operator of a Lie Group</em>, §<em>The Casimir as a Laplacian</em>: for a compact semisimple group with a bi-invariant metric the Casimir operator is the Laplace–Beltrami operator of the metric, up to the normalisation of the form.</p>
@@ -410,7 +410,7 @@ d^{j_1}_{m_1m'_1}(\theta_1)\,d^{j_2}_{m_2m'_2}(\theta_2)
 P^{(m_1-m'_1,\,m_1+m'_1)}_{j_1-m_1}(\cos\theta_1)\,
 P^{(m_2-m'_2,\,m_2+m'_2)}_{j_2-m_2}(\cos\theta_2).
 $$</p>
-<p><strong>The six angles.</strong> The two Euler triples give six angles, and they are the double Euler angles of the paper's title. The measure is $\sin\theta_1\sin\theta_2\,d\theta_1d\theta_2\,d\varphi_1d\varphi_2d\psi_1d\psi_2$, and it is the product of the two measures, which is the statement that the metric of the bi-invariant form is orthogonal on the two ideals.</p>
+<p><strong>The six angles.</strong> The two Euler triples give six angles, and they are the double Euler angles of the paper's title. The measure is $\sin\theta_1\sin\theta_2\,d\theta_1d\theta_2\,d\theta_{\mathrm{axr},1}d\theta_{\mathrm{axr},2}d{\theta_{\mathrm{axr},1}}'d{\theta_{\mathrm{axr},2}}'$, and it is the product of the two measures, which is the statement that the metric of the bi-invariant form is orthogonal on the two ideals.</p>
 <p><strong>The Laplacian splits with the metric.</strong> Because the two ideals are orthogonal for the invariant form, the Laplace–Beltrami operator is the sum, $\Theta_{\mathrm{SO}(4)}=\Theta_1+\Theta_2$, and the eigenvalue adds. This is the one place where the group statement and the algebra statement have the same content: $3+3=6$ in the algebra, $\Theta_1+\Theta_2$ in the analysis.</p>
 <h3 id="the-dimension-and-the-eigenvalue">The Dimension and the Eigenvalue</h3>
 <p><strong>The count.</strong> The $(j_1,j_2)$ level holds $(2j_1+1)(2j_2+1)$ matrix elements, and summing over the level gives the dimension of the representation. The sum over all levels of the squared moduli of the matrix elements is the Peter–Weyl theorem, recorded in the corpus as <em>The Peter–Weyl Theorem</em>; the $\mathrm{SO}(4)$ case is the tensor product of two copies of the $\mathrm{SU}(2)$ case.</p>
@@ -562,7 +562,7 @@ $$</p>
 </tr>
 <tr>
 <td>$D^{j}_{mm'}$</td>
-<td>the matrix element of spin $j$, $e^{-im\varphi}d^{j}_{mm'}(\theta)e^{-im'\psi}$</td>
+<td>the matrix element of spin $j$, $e^{-im\theta_{\mathrm{axr}}}d^{j}_{mm'}(\theta)e^{-im'{\theta_{\mathrm{axr}}'}}$</td>
 </tr>
 <tr>
 <td>$d^{j}_{mm'}$</td>
@@ -597,7 +597,7 @@ $$</p>
 <td>the label of an irreducible representation of $\mathrm{SO}(4)$</td>
 </tr>
 <tr>
-<td>$\Phi_{(\tilde q,\tilde p)}$</td>
+<td>$\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}$</td>
 <td>the two-sided rotation $\tilde q_3\mapsto\tilde q\tilde q_3\tilde p^{-1}$</td>
 </tr>
 </tbody>

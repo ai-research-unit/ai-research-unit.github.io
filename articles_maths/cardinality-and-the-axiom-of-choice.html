@@ -93,11 +93,11 @@
 <p>The converse — that every infinite set is Dedekind-infinite — is not a theorem of the other axioms: it is equivalent to the axiom of countable choice, a weak form of the axiom of choice, and it is proved in the companion article. The distinction is the classical illustration that the theory of infinite sets is not a matter of definitions alone.</p>
 <h3 id="the-schroderbernstein-theorem">The Schröder–Bernstein Theorem</h3>
 <p><strong>Theorem (Schröder–Bernstein).</strong> Let $f : X \to Y$ and $g : Y \to X$ be injective. Then there is a bijection $X \to Y$, and hence $|X| = |Y|$.</p>
-<p><strong>Proof.</strong> Define $\Phi : \mathcal{P}(X) \to \mathcal{P}(X)$ by</p>
+<p><strong>Proof.</strong> Define $\digamma_{\mathrm{map}} : \mathcal{P}(X) \to \mathcal{P}(X)$ by</p>
 <p>$$
-\Phi(A) = X \setminus g\big(Y \setminus f(A)\big).
+\digamma_{\mathrm{map}}(A) = X \setminus g\big(Y \setminus f(A)\big).
 $$</p>
-<p>If $A \subseteq A'$ then $f(A) \subseteq f(A')$, so $Y \setminus f(A) \supseteq Y \setminus f(A')$, so $g(Y \setminus f(A)) \supseteq g(Y \setminus f(A'))$, and taking complements reverses again: $\Phi(A) \subseteq \Phi(A')$. Thus $\Phi$ is monotone, and by the Knaster–Tarski theorem of <em>Order Theory and Lattices</em> it has a greatest fixed point $C = \Phi(C)$, that is,</p>
+<p>If $A \subseteq A'$ then $f(A) \subseteq f(A')$, so $Y \setminus f(A) \supseteq Y \setminus f(A')$, so $g(Y \setminus f(A)) \supseteq g(Y \setminus f(A'))$, and taking complements reverses again: $\digamma_{\mathrm{map}}(A) \subseteq \digamma_{\mathrm{map}}(A')$. Thus $\digamma_{\mathrm{map}}$ is monotone, and by the Knaster–Tarski theorem of <em>Order Theory and Lattices</em> it has a greatest fixed point $C = \digamma_{\mathrm{map}}(C)$, that is,</p>
 <p>$$
 C = X \setminus g\big(Y \setminus f(C)\big), \quad \text{equivalently} \quad X \setminus C = g\big(Y \setminus f(C)\big).
 $$</p>

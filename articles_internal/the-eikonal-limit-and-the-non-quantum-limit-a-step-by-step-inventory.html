@@ -260,7 +260,7 @@ $$</p>
 \tilde\nabla_{\mathrm{gco},{\imath}}=\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ}{h}A_{{\imath}}
 =\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ\,\nu_{m}}{m\,c}A_{{\imath}},
 $$</p>
-<p>with $A_{t}=i\phi/c$ the temporal entry and $\vec A$ the three space entries; $ϙ$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.</p>
+<p>with $A_{t}=i\digamma_{\mathrm{pot}}/c$ the temporal entry and $\vec A$ the three space entries; $ϙ$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.</p>
 <p><strong>The two spellings are one, and the rule of §1.2 permits both.</strong> They agree because $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m\,c}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m\,c$ it absorbs, so the pair $\left(2\pi\nu_{m},m\,c\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m\,c}A_{{\imath}}$, and the identity $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m\,c}$ is exactly the statement that <strong>a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m\,c}$</strong>: one volt of potential is worth so many radians per metre. The article writes $\frac{2\pi 1}{h}$ when it is doing units and $\frac{2\pi\nu_{m}}{m\,c}$ when it is doing counting, and it never writes a third form.</p>
 <p>The coupling is central, so it commutes with every unit and the conjugation passes through it. The components do not commute:</p>
 <p>$$
@@ -657,7 +657,7 @@ $$</p>
 <p>With the potentials in, the conserved current is built from the mechanical four-momentum:</p>
 <p>$$
 \frac{\partial}{\partial t}\left(\frac{\rho\,\mathcal E}{c^{2}}\right)+\nabla\cdot\left(\rho\,\vec\pi\right)=0,\qquad
-\mathcal E=E-ϙ\phi,\qquad \vec\pi=\nabla S-ϙ\vec A .
+\mathcal E=E-ϙ\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-ϙ\vec A .
 $$</p>
 <p>This is the locally invariant form and the one to use with a field. Note what did not change: the form of the equation is invariant under minimal coupling, and only the current changed. That is the strongest evidence that this equation is structural and not an artifact of the expansion.</p>
 <h3 id="55-what-the-transport-equation-cannot-do">5.5 What the Transport Equation Cannot Do</h3>
@@ -869,15 +869,15 @@ $$</p>
 \frac{2\pi i}{h}\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right),
 \qquad
 \tilde P_{\Phi}=i\frac{E}{c}e_{t}+\vec p,\qquad
-\tilde A_{\Phi}=i\frac{\phi}{c}e_{t}-\vec A ,
+\tilde A_{\Phi}=i\frac{\digamma_{\mathrm{pot}}}{c}e_{t}-\vec A ,
 $$</p>
-<p>where $\tilde A_{\Phi}$ is written with the temporal entry $A_{t}=i\phi/c$ and the space entries $-\vec A$ because the mechanical combination subtracts the potential. The norm of <em>Norm and Unitary Conventions</em> is $\langle\tilde Q\rangle_{\natural}=Q_{t}^{2}+Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2}$, with no signs, so a temporal coefficient that is imaginary contributes a negative square. That single fact is what puts the minus sign in front of the energy and produces the Minkowski signature from a Euclidean-looking sum.</p>
+<p>where $\tilde A_{\Phi}$ is written with the temporal entry $A_{t}=i\digamma_{\mathrm{pot}}/c$ and the space entries $-\vec A$ because the mechanical combination subtracts the potential. The norm of <em>Norm and Unitary Conventions</em> is $\langle\tilde Q\rangle_{\natural}=Q_{t}^{2}+Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2}$, with no signs, so a temporal coefficient that is imaginary contributes a negative square. That single fact is what puts the minus sign in front of the energy and produces the Minkowski signature from a Euclidean-looking sum.</p>
 <h3 id="82-the-coupled-phase-equation">8.2 The Coupled Phase Equation</h3>
-<p>Compute the norm. From $\tilde P_{\Phi}-ϙ\tilde A_{\Phi}$, the temporal coefficient is $i\left(E/c-ϙ\phi/c\right)=-i\,\Pi_{t}/c$ with $\Pi_{t}:=\partial S/\partial t+ϙ\phi$, and the space coefficients are $\pi_{j}:=\partial S/\partial r_{j}-ϙA_{j}$. So</p>
+<p>Compute the norm. From $\tilde P_{\Phi}-ϙ\tilde A_{\Phi}$, the temporal coefficient is $i\left(E/c-ϙ\digamma_{\mathrm{pot}}/c\right)=-i\,\Pi_{t}/c$ with $\Pi_{t}:=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}$, and the space coefficients are $\pi_{j}:=\partial S/\partial r_{j}-ϙA_{j}$. So</p>
 <p>$$
 \left\langle\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right\rangle_{\natural}
 =-\frac{\Pi_{t}^{2}}{c^{2}}+\left\lvert\vec\pi\right\rvert^{2}
-=-\frac{1}{c^{2}}\left(\partial S/\partial t+ϙ\phi\right)^{2}+\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}.
+=-\frac{1}{c^{2}}\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}+\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}.
 $$</p>
 <p>The squared equation says that the norm of the symbol $i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\frac{1}{h}$ equals $\nu_{m}^{2}$. That symbol is a wave number: the $\frac{1}{h}$ is the conversion of §1.6 applied to momenta, and it is what lets a momentum be compared with $\nu_{m}$ at all. Multiplication by the central $i$ flips the sign of the norm, since every squared coefficient changes sign, so</p>
 <p>$$
@@ -889,12 +889,12 @@ $$</p>
 \boxed{\;\frac{\Pi_{t}^{2}}{c^{2}}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}c^{2}\;}
 $$</p>
 <p>The right side is $m^{2}c^{2}$ and not $h^{2}\nu_{m}^{2}$: the two are equal by the definition $\nu_{m}=\frac{m\,c}{h}$, so writing $h^{2}\nu_{m}^{2}$ would be a statement about units masquerading as a coefficient. The wave-number form is the one that carries information; the boxed form is the same equation in the units an experiment uses, and the change of units alters nothing but the letter on the right.</p>
-<p>Written out on the phase, and then on $\mathcal E$ and $\vec\pi$, the boxed equation is $\left(1/c^{2}\right)\left(\partial S/\partial t+ϙ\phi\right)^{2}-\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}=m^{2}c^{2}$ and $\mathcal E^{2}/c^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}c^{2}$, with</p>
+<p>Written out on the phase, and then on $\mathcal E$ and $\vec\pi$, the boxed equation is $\left(1/c^{2}\right)\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}=m^{2}c^{2}$ and $\mathcal E^{2}/c^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}c^{2}$, with</p>
 <p>$$
-\Pi_{t}=\partial S/\partial t+ϙ\phi,\qquad \vec\pi=\nabla S-ϙ\vec A,\qquad \mathcal E:=-\Pi_{t}=E-ϙ\phi .
+\Pi_{t}=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-ϙ\vec A,\qquad \mathcal E:=-\Pi_{t}=E-ϙ\digamma_{\mathrm{pot}} .
 $$</p>
 <p>This is the mass shell written on the mechanical rather than the canonical variables, and that is the content of the section: the canonical momentum is what the phase gives, the mechanical momentum is what the force acts on.</p>
-<p>The signs check in one line: $\Pi_{t}=-E+ϙ\phi=-\mathcal E$, so $\vec v=-c^{2}\vec\pi/\Pi_{t}=c^{2}\vec\pi/\mathcal E$.</p>
+<p>The signs check in one line: $\Pi_{t}=-E+ϙ\digamma_{\mathrm{pot}}=-\mathcal E$, so $\vec v=-c^{2}\vec\pi/\Pi_{t}=c^{2}\vec\pi/\mathcal E$.</p>
 <p>The amplitude equation, coupled, is §5.4: $\frac{\partial}{\partial t}\left(\rho\mathcal E/c^{2}\right)+\nabla\cdot\left(\rho\vec\pi\right)=0$.</p>
 <h3 id="83-local-invariance-forces-the-pairing">8.3 Local Invariance Forces the Pairing</h3>
 <div class="table-scroll"><table>
@@ -902,7 +902,7 @@ $$</p>
 <tr>
 <th>convention</th>
 <th>$S\mapsto$</th>
-<th>$\phi\mapsto$</th>
+<th>$\digamma_{\mathrm{pot}}\mapsto$</th>
 <th>$\vec A\mapsto$</th>
 <th>invariant pair</th>
 </tr>
@@ -911,21 +911,21 @@ $$</p>
 <tr>
 <td>as computed</td>
 <td>$S-ϙ\chi$</td>
-<td>$\phi-\partial\chi/\partial t$</td>
+<td>$\digamma_{\mathrm{pot}}-\partial\chi/\partial t$</td>
 <td>$\vec A+\nabla\chi$</td>
-<td>$\left(\partial S/\partial t-ϙ\phi\right)$, $\left(\nabla S+ϙ\vec A\right)$</td>
+<td>$\left(\partial S/\partial t-ϙ\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S+ϙ\vec A\right)$</td>
 </tr>
 <tr>
 <td>after $-ϙ\toϙ$</td>
 <td>$S-ϙ\chi$</td>
-<td>$\phi+\partial\chi/\partial t$</td>
+<td>$\digamma_{\mathrm{pot}}+\partial\chi/\partial t$</td>
 <td>$\vec A-\nabla\chi$</td>
-<td>$\left(\partial S/\partial t+ϙ\phi\right)$, $\left(\nabla S-ϙ\vec A\right)$</td>
+<td>$\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S-ϙ\vec A\right)$</td>
 </tr>
 </tbody>
 </table></div>
 <p>The relative sign is not free. In either row the two shifts must have opposite signs so that one representative function cancels both. The alternative, with both shifts the same sign, fails by $-2ϙ\,\partial\chi/\partial R_{{\imath}}$ and is not a symmetry. Which row is used is free, and it is the sign convention for the charge.</p>
-<p>The published article computes the first row and then writes $-ϙ$ for $ϙ$ so that the kinetic momentum has ordinary sign. This article follows it and uses the second row. A reader comparing an intermediate display carrying $\phi$ with a final one carrying $-\phi$ has met this relabelling, not an error.</p>
+<p>The published article computes the first row and then writes $-ϙ$ for $ϙ$ so that the kinetic momentum has ordinary sign. This article follows it and uses the second row. A reader comparing an intermediate display carrying $\digamma_{\mathrm{pot}}$ with a final one carrying $-\digamma_{\mathrm{pot}}$ has met this relabelling, not an error.</p>
 <p>The connection pairing is therefore fixed by the potential's four-vector structure, and the coupled mass shell of §8.2 is its consequence.</p>
 <h3 id="84-the-lorentz-force">8.4 The Lorentz Force</h3>
 <p>Start from the coupled mass shell, which is the order-zero equation with the potentials in:</p>
@@ -938,7 +938,7 @@ $$</p>
 \qquad\Longrightarrow\qquad
 \frac{\Pi_{t}}{c^{2}}\partial\Pi_{t}/\partial r_{i}=\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}.
 $$</p>
-<p>Step 2. Write the two derivatives out: $\partial\Pi_{t}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial t+ϙ\partial\phi/\partial r_{i}$ and $\partial\pi_{j}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial r_{j}-ϙ\partial A_{j}/\partial r_{i}$.</p>
+<p>Step 2. Write the two derivatives out: $\partial\Pi_{t}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}$ and $\partial\pi_{j}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial r_{j}-ϙ\partial A_{j}/\partial r_{i}$.</p>
 <p>Step 3. Replace the mixed derivatives of $S$ by derivatives of $\vec\pi$. From $\pi_{i}=\partial S/\partial r_{i}-ϙA_{i}$,</p>
 <p>$$
 \partial\pi_{i}/\partial t=\partial^{2}S/\partial t\partial r_{i}-ϙ\partial A_{i}/\partial t
@@ -952,7 +952,7 @@ $$</p>
 <p>The equality of the mixed derivatives is the first cancellation: it removes the second derivatives of the phase, and it holds because $\nabla S$ is a gradient.</p>
 <p>Step 4. Substitute into step 1:</p>
 <p>$$
-\frac{\Pi_{t}}{c^{2}}\left(\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\phi/\partial r_{i}\right)
+\frac{\Pi_{t}}{c^{2}}\left(\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}\right)
 =\sum_{j}\pi_{j}\partial\pi_{i}/\partial r_{j}+ϙ\sum_{j}\pi_{j}\left(\partial A_{i}/\partial r_{j}-\partial A_{j}/\partial r_{i}\right).
 $$</p>
 <p>Step 5. Use the flow. Since $\Pi_{t}=-\mathcal E=-\gamma mc^{2}$ and $\pi_{j}=\gamma mv_{j}$,</p>
@@ -964,7 +964,7 @@ $$</p>
 <p>This is the second cancellation, and the only place where the velocity enters. Without it one has a relation among fields, not an equation of motion.</p>
 <p>Step 6. Divide by $\Pi_{t}/c^{2}$ and use the same flow relation in the last term:</p>
 <p>$$
-\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\phi/\partial r_{i}
+\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}
 =-\sum_{j}v_{j}\partial\pi_{i}/\partial r_{j}-ϙ\sum_{j}v_{j}\left(\partial A_{i}/\partial r_{j}-\partial A_{j}/\partial r_{i}\right).
 $$</p>
 <p>Step 7. Identify the cross product. With $B_{k}=\sum_{l,m}\varepsilon_{klm}\partial A_{m}/\partial r_{l}$ and $\sum_{k}\varepsilon_{ijk}\varepsilon_{klm}=\delta_{il}\delta_{jm}-\delta_{im}\delta_{jl}$,</p>
@@ -974,7 +974,7 @@ $$</p>
 =\sum_{j}v_{j}\left(\frac{\partial A_{j}}{\partial r_{i}}-\frac{\partial A_{i}}{\partial r_{j}}\right)
 =-\sum_{j}v_{j}\left(\frac{\partial A_{i}}{\partial r_{j}}-\frac{\partial A_{j}}{\partial r_{i}}\right).
 $$</p>
-<p>Step 8. Collect. The left side plus the first term of the right side is the material derivative, and the remaining potential terms are $ϙ\left(-\partial\phi/\partial r_{i}-\partial A_{i}/\partial t\right)=ϙE_{i}$ with $\vec E=-\nabla\phi-\partial\vec A/\partial t$:</p>
+<p>Step 8. Collect. The left side plus the first term of the right side is the material derivative, and the remaining potential terms are $ϙ\left(-\partial\digamma_{\mathrm{pot}}/\partial r_{i}-\partial A_{i}/\partial t\right)=ϙE_{i}$ with $\vec E=-\nabla\digamma_{\mathrm{pot}}-\partial\vec A/\partial t$:</p>
 <p>$$
 \boxed{\;\frac{d\vec\pi}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right),\qquad \vec\pi=\gamma m\vec v\;}
 $$</p>
@@ -1248,8 +1248,8 @@ $$</p>
 <p>$$
 \frac{\Pi_{t}}{c^{2}}\partial\Pi_{t}/\partial r_{i}-\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}=\frac{\Pi_{t}}{c^{2}}\left[\frac{d\pi_{i}}{dt}-ϙ\left(\vec E+\vec v\times\vec B\right)_{i}\right]
 $$</p>
-<p>holds for arbitrary $S$, $\phi$, $\vec A$ with $\vec v=-c^{2}\vec\pi/\Pi_{t}$, $E_{i}=-\partial\phi/\partial r_{i}-\partial A_{i}/\partial t$ and $B_{k}=\sum_{l,m}\varepsilon_{klm}\partial A_{m}/\partial r_{l}$. The left side is half the gradient of the eikonal defect, so the display holds wherever that defect vanishes. It does <em>not</em> hold off shell, and no display in §8 claims that it does.</p>
-<p>Second, on two explicit on-shell families, after checking that the defect vanishes on each. One is a uniform magnetic field, $\vec B=B\hat z$, $\phi=0$, $\vec A=Bx\,\hat y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=E^{2}/c^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}c^{2}$. The other has both fields, $\phi=-E_{0}x$, $\vec A=Bx\,\hat y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=\left(E+ϙE_{0}x\right)^{2}/c^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}c^{2}$. On both, all three components of the force identity vanish identically in $x$ once the derivative of $\sigma$ is substituted.</p>
+<p>holds for arbitrary $S$, $\digamma_{\mathrm{pot}}$, $\vec A$ with $\vec v=-c^{2}\vec\pi/\Pi_{t}$, $E_{i}=-\partial\digamma_{\mathrm{pot}}/\partial r_{i}-\partial A_{i}/\partial t$ and $B_{k}=\sum_{l,m}\varepsilon_{klm}\partial A_{m}/\partial r_{l}$. The left side is half the gradient of the eikonal defect, so the display holds wherever that defect vanishes. It does <em>not</em> hold off shell, and no display in §8 claims that it does.</p>
+<p>Second, on two explicit on-shell families, after checking that the defect vanishes on each. One is a uniform magnetic field, $\vec B=B\hat z$, $\digamma_{\mathrm{pot}}=0$, $\vec A=Bx\,\hat y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=E^{2}/c^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}c^{2}$. The other has both fields, $\digamma_{\mathrm{pot}}=-E_{0}x$, $\vec A=Bx\,\hat y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=\left(E+ϙE_{0}x\right)^{2}/c^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}c^{2}$. On both, all three components of the force identity vanish identically in $x$ once the derivative of $\sigma$ is substituted.</p>
 <p><strong>Why the conditional form is the honest one.</strong> A reader who evaluates the force identity at a random point of momentum space, without imposing the eikonal there, finds a nonzero residual and has tested nothing: the defect is not zero at that point, so the hypothesis is absent and the identity has no claim to make.</p>
 <p>Numbers use thirty-digit arithmetic.</p>
 <h3 id="112-the-table">11.2 The Table</h3>
@@ -1320,7 +1320,7 @@ $$</p>
 <tr>
 <td>10</td>
 <td>the Lorentz identity of §11.1, conditional on the eikonal</td>
-<td>symbolic, three components, arbitrary $S$, $\phi$, $\vec A$</td>
+<td>symbolic, three components, arbitrary $S$, $\digamma_{\mathrm{pot}}$, $\vec A$</td>
 <td>$0,0,0$</td>
 </tr>
 <tr>
@@ -1356,7 +1356,7 @@ $$</p>
 <tr>
 <td>16</td>
 <td>the force of §8.4 with $\vec E$ and $\vec B$ both present</td>
-<td>same, with $\phi=-E_{0}x$</td>
+<td>same, with $\digamma_{\mathrm{pot}}=-E_{0}x$</td>
 <td>$0,0,0$</td>
 </tr>
 </tbody>
@@ -1516,7 +1516,7 @@ $$</p>
 <td>§1.6</td>
 </tr>
 <tr>
-<td>$A_{t}=i\phi/c$, $\vec A$</td>
+<td>$A_{t}=i\digamma_{\mathrm{pot}}/c$, $\vec A$</td>
 <td>the connection entries</td>
 <td>—</td>
 <td>§1.6</td>
@@ -1534,7 +1534,7 @@ $$</p>
 <td>§4.2</td>
 </tr>
 <tr>
-<td>$\Pi_{t}=\partial S/\partial t+ϙ\phi$</td>
+<td>$\Pi_{t}=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}$</td>
 <td>the canonical temporal entry</td>
 <td>—</td>
 <td>§8.2</td>
@@ -1546,7 +1546,7 @@ $$</p>
 <td>§8.2</td>
 </tr>
 <tr>
-<td>$\mathcal E=-\Pi_{t}=E-ϙ\phi$</td>
+<td>$\mathcal E=-\Pi_{t}=E-ϙ\digamma_{\mathrm{pot}}$</td>
 <td>the kinetic energy</td>
 <td>—</td>
 <td>§8.2</td>

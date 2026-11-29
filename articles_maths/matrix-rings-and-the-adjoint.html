@@ -71,54 +71,54 @@
       <div class="article-body">
         <h1 id="matrix-rings-and-the-adjoint"><strong>Matrix Rings and the Adjoint</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>When the endomorphism ring of <em>Involutions of the Endomorphism Ring</em> is a matrix ring, the adjoint becomes a concrete formula: with respect to a sesquilinear form with Gram matrix $\Phi$ and coefficient involution $\sigma$, the adjoint of a matrix $X$ is $\Phi^{-1}\sigma(X)^{\mathrm t}\Phi$, and with respect to the $\sigma$-twisted trace pairing of the category it is read off from the left and the right multiplications. Three objects come together in the matrix case and are easy to confuse: the <strong>adjoint involution</strong> $X \mapsto \Phi^{-1}\sigma(X)^{\mathrm t}\Phi$ defined by a form, the <strong>self-adjoint</strong> and <strong>anti-self-adjoint</strong> matrices it picks out, and the <strong>unitary group</strong> of the matrices with $X^{*}X = XX^{*} = I$, which are exactly the matrices preserving the form. This article computes the adjoint in the matrix ring, identifies the self-adjoint matrices and the unitary group, and relates them to the trace pairing of the ring.</p>
-<p>It assumes <em>Matrix Rings with an Involution</em>, <em>Involutions of the Endomorphism Ring</em> for the adjoint, and <em>The Transpose as an Adjoint</em> for the trace duality; the sesquilinear forms themselves and their classification are Part II, and the Gram matrix is used only as a matrix. Throughout, $R$ is a commutative ring with $1 \neq 0$ and an involution $\sigma$, $\Phi \in M_n(R)$ is a matrix with $\Phi$ invertible when it is used as a Gram matrix, $\tau$ is the matrix trace, and $X^{*} = \Phi^{-1}\sigma(X)^{\mathrm t}\Phi$.</p>
+<p>When the endomorphism ring of <em>Involutions of the Endomorphism Ring</em> is a matrix ring, the adjoint becomes a concrete formula: with respect to a sesquilinear form with Gram matrix $\digamma_{\mathrm{hrm}}$ and coefficient involution $\sigma$, the adjoint of a matrix $X$ is $\digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}$, and with respect to the $\sigma$-twisted trace pairing of the category it is read off from the left and the right multiplications. Three objects come together in the matrix case and are easy to confuse: the <strong>adjoint involution</strong> $X \mapsto \digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}$ defined by a form, the <strong>self-adjoint</strong> and <strong>anti-self-adjoint</strong> matrices it picks out, and the <strong>unitary group</strong> of the matrices with $X^{*}X = XX^{*} = I$, which are exactly the matrices preserving the form. This article computes the adjoint in the matrix ring, identifies the self-adjoint matrices and the unitary group, and relates them to the trace pairing of the ring.</p>
+<p>It assumes <em>Matrix Rings with an Involution</em>, <em>Involutions of the Endomorphism Ring</em> for the adjoint, and <em>The Transpose as an Adjoint</em> for the trace duality; the sesquilinear forms themselves and their classification are Part II, and the Gram matrix is used only as a matrix. Throughout, $R$ is a commutative ring with $1 \neq 0$ and an involution $\sigma$, $\digamma_{\mathrm{hrm}} \in M_n(R)$ is a matrix with $\digamma_{\mathrm{hrm}}$ invertible when it is used as a Gram matrix, $\tau$ is the matrix trace, and $X^{*} = \digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}$.</p>
 <h2 id="the-adjoint-defined-by-a-form">The Adjoint Defined by a Form</h2>
-<p><strong>Theorem.</strong> Let $\Phi$ be invertible and let the sesquilinear form be $\langle x,y\rangle = \sigma(x)^{\mathrm t}\Phi y$ on $R^n$. Then</p>
+<p><strong>Theorem.</strong> Let $\digamma_{\mathrm{hrm}}$ be invertible and let the sesquilinear form be $\langle x,y\rangle = \sigma(x)^{\mathrm t}\digamma_{\mathrm{hrm}} y$ on $R^n$. Then</p>
 <p>$$
-\boxed{\;\langle Xx,y\rangle = \langle x, X^{*}y\rangle , \qquad X^{*} = \Phi^{-1}\sigma(X)^{\mathrm t}\Phi\;} ,
+\boxed{\;\langle Xx,y\rangle = \langle x, X^{*}y\rangle , \qquad X^{*} = \digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}\;} ,
 $$</p>
-<p>so $X\mapsto X^{*}$ is the adjoint involution of $M_n(R)$ determined by $\Phi$ and $\sigma$; for $\Phi = I$ it is $X\mapsto \sigma(X)^{\mathrm t}$, and for $\sigma = \mathrm{id}$ and $\Phi = I$ it is the transpose.</p>
-<p><strong>Proof.</strong> $\langle Xx,y\rangle = \sigma(Xx)^{\mathrm t}\Phi y = \sigma(x)^{\mathrm t}\sigma(X)^{\mathrm t}\Phi y = \sigma(x)^{\mathrm t}\Phi(\Phi^{-1}\sigma(X)^{\mathrm t}\Phi)y = \langle x, X^{*}y\rangle$. The four laws are those of <em>Involutions of the Endomorphism Ring</em>.</p>
-<p><strong>Example (degree two).</strong> For $n = 2$, $\sigma$ the complex conjugation and $\Phi = \operatorname{diag}(1,-1)$, the adjoint of</p>
+<p>so $X\mapsto X^{*}$ is the adjoint involution of $M_n(R)$ determined by $\digamma_{\mathrm{hrm}}$ and $\sigma$; for $\digamma_{\mathrm{hrm}} = I$ it is $X\mapsto \sigma(X)^{\mathrm t}$, and for $\sigma = \mathrm{id}$ and $\digamma_{\mathrm{hrm}} = I$ it is the transpose.</p>
+<p><strong>Proof.</strong> $\langle Xx,y\rangle = \sigma(Xx)^{\mathrm t}\digamma_{\mathrm{hrm}} y = \sigma(x)^{\mathrm t}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} y = \sigma(x)^{\mathrm t}\digamma_{\mathrm{hrm}}(\digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}})y = \langle x, X^{*}y\rangle$. The four laws are those of <em>Involutions of the Endomorphism Ring</em>.</p>
+<p><strong>Example (degree two).</strong> For $n = 2$, $\sigma$ the complex conjugation and $\digamma_{\mathrm{hrm}} = \operatorname{diag}(1,-1)$, the adjoint of</p>
 <p>$$
 X=\begin{pmatrix}i&amp;1\\0&amp;2\end{pmatrix}
 $$</p>
 <p>is</p>
 <p>$$
-X^{*}=\Phi^{-1}\sigma(X)^{\mathrm t}\Phi
+X^{*}=\digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}
 =\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}\begin{pmatrix}-i&amp;0\\1&amp;2\end{pmatrix}\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}
 =\begin{pmatrix}-i&amp;0\\-1&amp;2\end{pmatrix},
 $$</p>
-<p>the middle factor being $\sigma(X)^{\mathrm t}$; and with $\Phi = I$ the same involution is the conjugate transpose, $X^{*} = \begin{pmatrix}-i&amp;0\\1&amp;2\end{pmatrix}$.</p>
-<p><strong>Proposition (self-adjoint and anti-self-adjoint).</strong> The <strong>self-adjoint</strong> matrices are those with $\sigma(X)^{\mathrm t}\Phi = \Phi X$, equivalently $X^{*} = X$; the <strong>anti-self-adjoint</strong> ones are those with $X^{*} = -X$. For $\Phi = \operatorname{diag}(1,-1)$ the self-adjoint matrices are $\begin{pmatrix}a&amp;b\\-\bar b&amp;d\end{pmatrix}$ with $a,d$ real, the matrix $\Phi$ itself among them. With $2$ invertible the ring is the sum of the two, and for $\Phi = I$ they are the matrices with $\sigma(X)^{\mathrm t} = \pm X$, the Hermitian and anti-Hermitian matrices of the coefficient involution.</p>
-<p><strong>Proof.</strong> $X^{*} = X$ is $\Phi^{-1}\sigma(X)^{\mathrm t}\Phi = X$, i.e. $\sigma(X)^{\mathrm t}\Phi = \Phi X$; the rest is <em>Involutive Rings</em> applied to the adjoint involution.</p>
+<p>the middle factor being $\sigma(X)^{\mathrm t}$; and with $\digamma_{\mathrm{hrm}} = I$ the same involution is the conjugate transpose, $X^{*} = \begin{pmatrix}-i&amp;0\\1&amp;2\end{pmatrix}$.</p>
+<p><strong>Proposition (self-adjoint and anti-self-adjoint).</strong> The <strong>self-adjoint</strong> matrices are those with $\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} = \digamma_{\mathrm{hrm}} X$, equivalently $X^{*} = X$; the <strong>anti-self-adjoint</strong> ones are those with $X^{*} = -X$. For $\digamma_{\mathrm{hrm}} = \operatorname{diag}(1,-1)$ the self-adjoint matrices are $\begin{pmatrix}a&amp;b\\-\bar b&amp;d\end{pmatrix}$ with $a,d$ real, the matrix $\digamma_{\mathrm{hrm}}$ itself among them. With $2$ invertible the ring is the sum of the two, and for $\digamma_{\mathrm{hrm}} = I$ they are the matrices with $\sigma(X)^{\mathrm t} = \pm X$, the Hermitian and anti-Hermitian matrices of the coefficient involution.</p>
+<p><strong>Proof.</strong> $X^{*} = X$ is $\digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} = X$, i.e. $\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} = \digamma_{\mathrm{hrm}} X$; the rest is <em>Involutive Rings</em> applied to the adjoint involution.</p>
 <p><strong>Proposition (the unitary group).</strong> The matrices with</p>
 <p>$$
-\boxed{\;X^{*}X = XX^{*} = I, \qquad \text{equivalently } \sigma(X)^{\mathrm t}\Phi X = \Phi\;} ,
+\boxed{\;X^{*}X = XX^{*} = I, \qquad \text{equivalently } \sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} X = \digamma_{\mathrm{hrm}}\;} ,
 $$</p>
-<p>form a subgroup $U_n(R,\Phi,\sigma)$ of $\mathrm{GL}_n(R)$ and are exactly the matrices preserving the form, $\langle Xx,Xy\rangle = \langle x,y\rangle$ for all $x,y$. For $\sigma = \mathrm{id}$ and $\Phi$ symmetric this is the orthogonal group, for $\Phi^{\mathrm t} = -\Phi$ the symplectic group, and for $R = \mathbb{C}$, $\sigma$ the conjugation and $\Phi = I$ the unitary group.</p>
-<p><strong>Proof.</strong> $\sigma(X)^{\mathrm t}\Phi X = \Phi$ is $X^{*}X = I$; multiplying by $X$ on the left gives $X X^{*} = I$ by the standard group argument, and the preservation is the unitary-element proposition of <em>Involutions of the Endomorphism Ring</em>.</p>
+<p>form a subgroup $U_n(R,\digamma_{\mathrm{hrm}},\sigma)$ of $\mathrm{GL}_n(R)$ and are exactly the matrices preserving the form, $\langle Xx,Xy\rangle = \langle x,y\rangle$ for all $x,y$. For $\sigma = \mathrm{id}$ and $\digamma_{\mathrm{hrm}}$ symmetric this is the orthogonal group, for $\digamma_{\mathrm{hrm}}^{\mathrm t} = -\digamma_{\mathrm{hrm}}$ the symplectic group, and for $R = \mathbb{C}$, $\sigma$ the conjugation and $\digamma_{\mathrm{hrm}} = I$ the unitary group.</p>
+<p><strong>Proof.</strong> $\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} X = \digamma_{\mathrm{hrm}}$ is $X^{*}X = I$; multiplying by $X$ on the left gives $X X^{*} = I$ by the standard group argument, and the preservation is the unitary-element proposition of <em>Involutions of the Endomorphism Ring</em>.</p>
 <h2 id="the-trace-pairing">The Trace Pairing</h2>
 <p><strong>Proposition.</strong> With the trace pairing $\beta(X,Y) = \tau(XY)$ of the ring, the adjoint of the left multiplication is the right multiplication, $L_X^{*} = R_X$, and the trace of the adjoint is the $\sigma$-image of the trace,</p>
 <p>$$
 \boxed{\;\tau(X^{*}) = \sigma(\tau(X))\;} .
 $$</p>
 <p>Hence the trace pairing is $\sigma$-semilinear in the appropriate sense and its restriction to the self-adjoint matrices is a symmetric bilinear form.</p>
-<p><strong>Proof.</strong> $\beta(L_XY,Z) = \tau(XYZ) = \tau(YZX) = \beta(Y,R_XZ)$ is <em>The Transpose as an Adjoint</em>; $\tau(X^{*}) = \tau(\Phi^{-1}\sigma(X)^{\mathrm t}\Phi) = \tau(\sigma(X)^{\mathrm t}) = \sigma(\tau(X))$, since the trace is invariant under conjugation by $\Phi$ and additive over the diagonal.</p>
-<p><strong>Corollary (the two involutions).</strong> The adjoint involution $X\mapsto\sigma(X)^{\mathrm t}$ of $\Phi = I$ and the transpose involution $X\mapsto X^{\mathrm t}$ of <em>Matrix Rings with an Involution</em> agree exactly when $\sigma = \mathrm{id}$; for a nontrivial $\sigma$ the adjoint involution is of the second kind and its self-adjoint matrices are the Hermitian ones.</p>
+<p><strong>Proof.</strong> $\beta(L_XY,Z) = \tau(XYZ) = \tau(YZX) = \beta(Y,R_XZ)$ is <em>The Transpose as an Adjoint</em>; $\tau(X^{*}) = \tau(\digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}) = \tau(\sigma(X)^{\mathrm t}) = \sigma(\tau(X))$, since the trace is invariant under conjugation by $\digamma_{\mathrm{hrm}}$ and additive over the diagonal.</p>
+<p><strong>Corollary (the two involutions).</strong> The adjoint involution $X\mapsto\sigma(X)^{\mathrm t}$ of $\digamma_{\mathrm{hrm}} = I$ and the transpose involution $X\mapsto X^{\mathrm t}$ of <em>Matrix Rings with an Involution</em> agree exactly when $\sigma = \mathrm{id}$; for a nontrivial $\sigma$ the adjoint involution is of the second kind and its self-adjoint matrices are the Hermitian ones.</p>
 <p><strong>Proof.</strong> Comparison of the two formulas; the kind is read off from the action on the centre $R\cdot I$, where $\sigma(X)^{\mathrm t}$ acts by $\sigma$ on the scalars.</p>
 <h2 id="examples">Examples</h2>
-<p><strong>(a) The real orthogonal case.</strong> $R = \mathbb{R}$, $\sigma = \mathrm{id}$, $\Phi = I$: $X^{*} = X^{\mathrm t}$, the self-adjoint matrices are the symmetric ones, $\begin{pmatrix}1&amp;2\\2&amp;3\end{pmatrix}$ among them against the anti-self-adjoint $\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$, and $U_n$ is the orthogonal group.</p>
-<p><strong>(b) The complex unitary case.</strong> $R = \mathbb{C}$, $\sigma$ the conjugation, $\Phi = I$: $X^{*} = \overline{X}^{\mathrm t}$, the self-adjoint matrices are the Hermitian ones, and $U_n$ is the unitary group. For $n = 2$ the Pauli matrix</p>
+<p><strong>(a) The real orthogonal case.</strong> $R = \mathbb{R}$, $\sigma = \mathrm{id}$, $\digamma_{\mathrm{hrm}} = I$: $X^{*} = X^{\mathrm t}$, the self-adjoint matrices are the symmetric ones, $\begin{pmatrix}1&amp;2\\2&amp;3\end{pmatrix}$ among them against the anti-self-adjoint $\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$, and $U_n$ is the orthogonal group.</p>
+<p><strong>(b) The complex unitary case.</strong> $R = \mathbb{C}$, $\sigma$ the conjugation, $\digamma_{\mathrm{hrm}} = I$: $X^{*} = \overline{X}^{\mathrm t}$, the self-adjoint matrices are the Hermitian ones, and $U_n$ is the unitary group. For $n = 2$ the Pauli matrix</p>
 <p>$$
 \sigma_3=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}
 $$</p>
 <p>is Hermitian, and $\tfrac{1}{\sqrt2}\begin{pmatrix}1&amp;-1\\1&amp;1\end{pmatrix}$ is unitary. The adjoint involution is of the second kind.</p>
-<p><strong>(c) The symplectic case.</strong> $\Phi = J$ with $J^{\mathrm t} = -J$, $J^2 = -1$, in the degree-two model $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$: $X^{*} = -JX^{\mathrm t}J$, the self-adjoint matrices are the scalar matrices, $-JX^{\mathrm t}J=X$ being equivalent to $X=\lambda I$, so that the matrix $J$ and its multiples are anti-self-adjoint, and $U_n$ is the symplectic group of <em>Matrix Rings with an Involution</em>.</p>
-<p><strong>(d) The indefinite case.</strong> $\Phi = \operatorname{diag}(1,\dots,1,-1,\dots,-1)$, in the degree-two model $\Phi=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}$: the self-adjoint matrices are the Hermitian matrices of a signature, and the unitary group is the corresponding indefinite unitary group; the signature is a Part II invariant and is only named here.</p>
+<p><strong>(c) The symplectic case.</strong> $\digamma_{\mathrm{hrm}} = J$ with $J^{\mathrm t} = -J$, $J^2 = -1$, in the degree-two model $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$: $X^{*} = -JX^{\mathrm t}J$, the self-adjoint matrices are the scalar matrices, $-JX^{\mathrm t}J=X$ being equivalent to $X=\lambda I$, so that the matrix $J$ and its multiples are anti-self-adjoint, and $U_n$ is the symplectic group of <em>Matrix Rings with an Involution</em>.</p>
+<p><strong>(d) The indefinite case.</strong> $\digamma_{\mathrm{hrm}} = \operatorname{diag}(1,\dots,1,-1,\dots,-1)$, in the degree-two model $\digamma_{\mathrm{hrm}}=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}$: the self-adjoint matrices are the Hermitian matrices of a signature, and the unitary group is the corresponding indefinite unitary group; the signature is a Part II invariant and is only named here.</p>
 <h2 id="summary">Summary</h2>
-<p>In the matrix ring with a coefficient involution $\sigma$ and an invertible Gram matrix $\Phi$, the adjoint is $X^{*} = \Phi^{-1}\sigma(X)^{\mathrm t}\Phi$, defined by the sesquilinear form $\langle x,y\rangle = \sigma(x)^{\mathrm t}\Phi y$; for $\Phi = I$ it is $\sigma(X)^{\mathrm t}$. The self-adjoint matrices satisfy $\sigma(X)^{\mathrm t}\Phi = \Phi X$, the anti-self-adjoint ones the same with the opposite sign, and the unitary group $U_n(R,\Phi,\sigma) = \{X : X^{*}X = XX^{*} = I\}$ is the group of matrices preserving the form; the transpose, the orthogonal, the symplectic and the unitary groups are the cases $\Phi = I$ with $\sigma = \mathrm{id}$, a symmetric $\Phi$, an antisymmetric $\Phi$, and $R = \mathbb{C}$ with the conjugation. Under the trace pairing $\beta(X,Y) = \tau(XY)$ the adjoint of the left multiplication is the right multiplication and $\tau(X^{*}) = \sigma(\tau(X))$, so the trace pairing restricts to a symmetric form on the self-adjoint part.</p>
+<p>In the matrix ring with a coefficient involution $\sigma$ and an invertible Gram matrix $\digamma_{\mathrm{hrm}}$, the adjoint is $X^{*} = \digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}$, defined by the sesquilinear form $\langle x,y\rangle = \sigma(x)^{\mathrm t}\digamma_{\mathrm{hrm}} y$; for $\digamma_{\mathrm{hrm}} = I$ it is $\sigma(X)^{\mathrm t}$. The self-adjoint matrices satisfy $\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} = \digamma_{\mathrm{hrm}} X$, the anti-self-adjoint ones the same with the opposite sign, and the unitary group $U_n(R,\digamma_{\mathrm{hrm}},\sigma) = \{X : X^{*}X = XX^{*} = I\}$ is the group of matrices preserving the form; the transpose, the orthogonal, the symplectic and the unitary groups are the cases $\digamma_{\mathrm{hrm}} = I$ with $\sigma = \mathrm{id}$, a symmetric $\digamma_{\mathrm{hrm}}$, an antisymmetric $\digamma_{\mathrm{hrm}}$, and $R = \mathbb{C}$ with the conjugation. Under the trace pairing $\beta(X,Y) = \tau(XY)$ the adjoint of the left multiplication is the right multiplication and $\tau(X^{*}) = \sigma(\tau(X))$, so the trace pairing restricts to a symmetric form on the self-adjoint part.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -129,27 +129,27 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\sigma$, $\Phi$</td>
+<td>$\sigma$, $\digamma_{\mathrm{hrm}}$</td>
 <td>Coefficient involution and invertible Gram matrix</td>
 </tr>
 <tr>
-<td>$\langle x,y\rangle = \sigma(x)^{\mathrm t}\Phi y$</td>
+<td>$\langle x,y\rangle = \sigma(x)^{\mathrm t}\digamma_{\mathrm{hrm}} y$</td>
 <td>Sesquilinear form</td>
 </tr>
 <tr>
-<td>$X^{*} = \Phi^{-1}\sigma(X)^{\mathrm t}\Phi$</td>
+<td>$X^{*} = \digamma_{\mathrm{hrm}}^{-1}\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}}$</td>
 <td>Adjoint of $X$</td>
 </tr>
 <tr>
-<td>$\sigma(X)^{\mathrm t}\Phi = \Phi X$</td>
+<td>$\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} = \digamma_{\mathrm{hrm}} X$</td>
 <td>Self-adjoint matrices</td>
 </tr>
 <tr>
 <td>$X^{*}X = XX^{*} = I$</td>
-<td>Unitary group $U_n(R,\Phi,\sigma)$</td>
+<td>Unitary group $U_n(R,\digamma_{\mathrm{hrm}},\sigma)$</td>
 </tr>
 <tr>
-<td>$\sigma(X)^{\mathrm t}\Phi X = \Phi$</td>
+<td>$\sigma(X)^{\mathrm t}\digamma_{\mathrm{hrm}} X = \digamma_{\mathrm{hrm}}$</td>
 <td>Preservation of the form</td>
 </tr>
 <tr>
@@ -161,7 +161,7 @@ $$</p>
 <td>Trace of the adjoint</td>
 </tr>
 <tr>
-<td>$\Phi = I$ / $J$ / indefinite</td>
+<td>$\digamma_{\mathrm{hrm}} = I$ / $J$ / indefinite</td>
 <td>Orthogonal / symplectic / indefinite unitary cases</td>
 </tr>
 </tbody>

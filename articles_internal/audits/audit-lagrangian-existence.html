@@ -98,11 +98,11 @@
 <p>$$
 \mathcal{L}=\underbrace{\mathcal{L}_{\mathrm{gauge}}}_{\text{connection alone}}+\underbrace{\mathcal{L}_{\mathrm{matter}}}_{\text{free carrier}}+\underbrace{\mathcal{L}_{\mathrm{coupling}}}_{\text{connection}\times\text{current}}
 $$</p>
-<p><strong>"Without the coupling" means deleting the third piece and nothing else</strong> — and what survives is a self-interacting gauge field plus a free, still-massive carrier, which is why that phrase caused so much trouble (§4). <strong>No line here is unchanged by its coupling.</strong> What the coupling generally does <em>not</em> do is create a mass: mass lives in the first two pieces, and only two mechanisms move it into the third — a vev multiplying $g^{2}A^{2}\lvert\phi\rvert^{2}$, and a vev multiplying a Yukawa.</p>
+<p><strong>"Without the coupling" means deleting the third piece and nothing else</strong> — and what survives is a self-interacting gauge field plus a free, still-massive carrier, which is why that phrase caused so much trouble (§4). <strong>No line here is unchanged by its coupling.</strong> What the coupling generally does <em>not</em> do is create a mass: mass lives in the first two pieces, and only two mechanisms move it into the third — a vev multiplying $g^{2}A^{2}\lvert\digamma_{\mathrm{scf}}\rvert^{2}$, and a vev multiplying a Yukawa.</p>
 <h2 id="2-lagrangian-action-equation-one-formula-used-three-ways">2. Lagrangian, action, equation: one formula, used three ways</h2>
 <p><strong>A Lagrangian is a density; an action is that density added up.</strong></p>
 <p>$$
-S[\phi]=\int_{\Omega}\mathrm{d}^{4}x\;\mathcal{L}\bigl(\phi,\partial\phi\bigr)
+S[\digamma_{\mathrm{scf}}]=\int_{\Omega}\mathrm{d}^{4}x\;\mathcal{L}\bigl(\digamma_{\mathrm{scf}},\partial\digamma_{\mathrm{scf}}\bigr)
 $$</p>
 <div class="table-scroll"><table>
 <thead>
@@ -406,7 +406,7 @@ $$</p>
 <tr>
 <td>$\mathcal{L}_{\mathrm{coupling}}$</td>
 <td>the interaction</td>
-<td>$gA_{\imath}j_{\imath}$, $g^{2}A^{2}\lvert\phi\rvert^{2}$, and — with no connection at all — the Yukawa</td>
+<td>$gA_{\imath}j_{\imath}$, $g^{2}A^{2}\lvert\digamma_{\mathrm{scf}}\rvert^{2}$, and — with no connection at all — the Yukawa</td>
 <td>both</td>
 </tr>
 </tbody>
@@ -464,19 +464,19 @@ $$</p>
 <td>Force-Free Proca only</td>
 </tr>
 <tr>
-<td>$\bar\psi\psi$, $\lvert\phi\rvert^{2}$, $\Xi^{*}\Xi$ — the field with its own conjugate or its chiral partner</td>
+<td>$\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$, $\lvert\digamma_{\mathrm{scf}}\rvert^{2}$, $\Xi^{*}\Xi$ — the field with its own conjugate or its chiral partner</td>
 <td>$\mathcal{L}_{\mathrm{matter}}$</td>
 <td>the representation: <strong>allowed if real, forbidden if chiral</strong></td>
 <td>electromagnetism, quark, gravity, every free row</td>
 </tr>
 <tr>
-<td>$\bar\psi\phi\psi$ — two fermions and a scalar</td>
+<td>$\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{scf}}\digamma_{\mathrm{fer}}$ — two fermions and a scalar</td>
 <td>$\mathcal{L}_{\mathrm{matter}}$ (a bare $\mu^{2}$) <strong>and</strong> $\mathcal{L}_{\mathrm{coupling}}$ (the Yukawa)</td>
 <td>allowed, but the value arrives only at a vev</td>
 <td>primordial, electroweak, Standard Model</td>
 </tr>
 <tr>
-<td>$g^{2}A^{2}\lvert\phi\rvert^{2}$ — the connection squared against a scalar</td>
+<td>$g^{2}A^{2}\lvert\digamma_{\mathrm{scf}}\rvert^{2}$ — the connection squared against a scalar</td>
 <td>$\mathcal{L}_{\mathrm{coupling}}$</td>
 <td>allowed; it becomes $\tfrac{v^{2}}{8}g^{2}A^{2}$ at a vev</td>
 <td>electroweak $W$ and $Z$</td>
@@ -501,7 +501,7 @@ $$</p>
 <tr>
 <td><strong>a term with no derivatives</strong></td>
 <td>the structural definition — it must pair the field with something</td>
-<td>$A^{2}$, $\lvert\phi\rvert^{2}$, $\bar\psi\psi$</td>
+<td>$A^{2}$, $\lvert\digamma_{\mathrm{scf}}\rvert^{2}$, $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$</td>
 </tr>
 <tr>
 <td><strong>the physical mass</strong></td>
@@ -511,7 +511,7 @@ $$</p>
 <tr>
 <td><strong>not a mass</strong></td>
 <td>things with the shape of one</td>
-<td>$\Lambda$ (an energy density), $\xi R\phi^{2}$ (a coupling), $\tfrac{1}{\nu_{m}}$ (an inverse mass in a normalisation), $\vec S\cdot\vec B$ (a spin coupling)</td>
+<td>$\Lambda$ (an energy density), $\xi R\digamma_{\mathrm{scf}}^{2}$ (a coupling), $\tfrac{1}{\nu_{m}}$ (an inverse mass in a normalisation), $\vec S\cdot\vec B$ (a spin coupling)</td>
 </tr>
 </tbody>
 </table></div>
@@ -594,7 +594,7 @@ $$</p>
 <p><strong>Every row is one carrier in one category, split three ways.</strong> <em>$\mathcal{L}_{\mathrm{gauge}}$</em> is the connection's density with no matter in it; <em>$\mathcal{L}_{\mathrm{matter}}$</em> is the carrier's density with $\partial_{\imath}$ everywhere and its own mass; <em>$\mathcal{L}_{\mathrm{coupling}}$</em> is what needs both. <strong>A <code>—</code> in the first column on a matter row is not an omission</strong>: the gauge piece of that sector is the vector row of the same section, and the cell says so.</p>
 <p><strong>Three reasons a $\mathcal{L}_{\mathrm{coupling}}$ cell is empty, and they are different statements.</strong> <em>Nothing is gauged</em> — $\mathrm{SU}(1)=\{e\}$ has no generator (§6.2, §6.9 vector, §6.11). <em>Nothing has a charge</em> — the carrier is uncharged but the group is not trivial; this happens only to the photon (§6.7 vector), because the photon <strong>is</strong> the connection. <em>The current is on another row</em> — the connection's own row cannot carry its own current (§6.3, §6.4 vector rows).</p>
 <p><strong>The two mass columns then ask one question of the same row, twice:</strong> what mass does the free density carry, and what mass is there once the third piece is in. They agree, differ by "yes", or differ by "re-described" — §4.3, and the three cases exhaust the ledger.</p>
-<p><strong>Read one row at a time and the audit's claim becomes checkable in a single line.</strong> Take the quark: a free massive fermion, plus one term $g_{s}\bar\Xi\gamma A t\Xi$. The coupling changed the Lagrangian and left the mass where it was. Take the $W$: a massless vector, plus $g^{2}A^{2}\lvert\phi\rvert^{2}$, which at the vev <strong>is</strong> the mass. Same structure, different answer, and both visible without prose.</p>
+<p><strong>Read one row at a time and the audit's claim becomes checkable in a single line.</strong> Take the quark: a free massive fermion, plus one term $g_{s}\bar\Xi\gamma A t\Xi$. The coupling changed the Lagrangian and left the mass where it was. Take the $W$: a massless vector, plus $g^{2}A^{2}\lvert\digamma_{\mathrm{scf}}\rvert^{2}$, which at the vev <strong>is</strong> the mass. Same structure, different answer, and both visible without prose.</p>
 <h3 id="61-action">6.1 Action</h3>
 <p><strong>The group:</strong> any $G$. <strong>Lines: 1</strong> (1 occupied, 0 empty). <em>The generic density, before any group is chosen.</em></p>
 <p><strong>Machinery, not a sector.</strong> Yang–Mills is the density every non-abelian line below specialises, written before a group is chosen: it is form-invariant on a connection in any matrix algebra, which is why it fixes no representation and no matter content. <strong>The category's remaining articles are arrows</strong> — from a density to an equation, and from that equation to a commutator — and an arrow is not an integrand. The article whose title carries both "the Lagrangian" and "second quantisation" therefore contributes no row: it describes a promotion, and a promotion has neither a Lagrangian nor an action.</p>
@@ -691,7 +691,7 @@ $$</p>
 <p><strong>The group:</strong> $\mathrm{SU}(4)$. $\dim=15$, rank $3$. <strong>Lines: 3</strong> (3 occupied, 0 empty). <em>The rung above the strong force; one coupling on fifteen generators.</em></p>
 <p><strong>One coupling, one connection, one scalar matrix.</strong> The sector is $\mathrm{SU}(4)$ with a single $g_4$ in the representative, fermion and scalar kinetic terms, and the scalar is a Hermitian $4\times4$ matrix — sixteen real scalars — and not a quartet.</p>
 <p><strong>Two structural facts decide the rows.</strong> <strong>No mass term is written for the connection</strong>: a bare mass breaks the invariance the curvature term rests on. And <strong>the sixteen Weyl fields carry no mass in $\mathcal{L}_\xi$</strong>; the mass is in the Yukawa, and above the condensation the minimum is symmetric, $\langle\Xi\rangle=0$, so the group is exact and the fermions are massless. That is why the scalar is the matrix and not the quartet: $\mathbf{4}\otimes\mathbf{4}=\mathbf{6}\oplus\mathbf{10}$ has no $\bar{\mathbf{4}}$, so a quartet scalar could not give the sixteen a mass even after condensing.</p>
-<p><strong>The scalar's own quadratic terms are a mass, and they break nothing.</strong> $\mu_\Phi^2$ and $\mu_2^2$ are both <strong>positive</strong> — the corpus is explicit that the origin is the minimum and the group is exact (<code>articles_physics/the-lagrangian-and-the-primordial-model.md:121</code>). A mass term with the sign that does not condense.</p>
+<p><strong>The scalar's own quadratic terms are a mass, and they break nothing.</strong> $\mu_{\Xi}$ and $\mu_2^2$ are both <strong>positive</strong> — the corpus is explicit that the origin is the minimum and the group is exact (<code>articles_physics/the-lagrangian-and-the-primordial-model.md:121</code>). A mass term with the sign that does not condense.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -737,9 +737,9 @@ $$</p>
 <td>$0$</td>
 <td>The Hermitian scalar matrix, four quartics</td>
 <td>—</td>
-<td>$\operatorname{tr}(\partial_{\imath}\Xi)^{\dagger}(\partial_{\imath}\Xi)-V(\Xi)$ with $V$ at $\mu_{\Phi}^{2}&gt;0$</td>
+<td>$\operatorname{tr}(\partial_{\imath}\Xi)^{\dagger}(\partial_{\imath}\Xi)-V(\Xi)$ with $V$ at $\mu_{\Xi}&gt;0$</td>
 <td>$-2g_{4}\operatorname{tr}\bigl((\partial_{\imath}\Xi)^{\dagger}[A_{a,\imath}t_{a},\Xi]\bigr)+g_{4}^{2}\operatorname{tr}\bigl([A_{a,\imath}t_{a},\Xi]^{\dagger}[A_{b,\imath}t_{b},\Xi]\bigr)$ — and the second term would be a vector mass <strong>if</strong> $\langle\Xi\rangle\neq0$</td>
-<td><strong>yes</strong> — $\mu_{\Phi}^{2},\mu_{2}^{2}$ on $\Xi^{2}$, both positive</td>
+<td><strong>yes</strong> — $\mu_{\Xi},\mu_{s}$ on $\Xi^{2}$, both positive</td>
 <td><strong>the same</strong> — no quadratic term appears while $\langle\Xi\rangle=0$</td>
 <td><strong>yes</strong></td>
 <td><strong>not a quartet Higgs</strong>: the field is the whole matrix, so 16 real scalars</td>
@@ -856,9 +856,9 @@ $$</p>
 <h3 id="65-electroweak">6.5 Electroweak</h3>
 <p><strong>The group:</strong> $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. $\dim=4=3+1$, rank $2=1+1$. <strong>Lines: 3</strong> (3 occupied, 0 empty). <em>Off the chain: the extra generator is hypercharge, an index on the condensate.</em></p>
 <p><strong>Two groups share one algebra, and only one is written here.</strong> The Standard Model's group is the product $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$: four generators, rank two. The algebra's own compact group is $\mathrm{U}(2)=(\mathrm{SU}(2)\times\mathrm{U}(1))/\mathbb{Z}_2$, of the same algebra, the same dimension and a <strong>different group</strong> — the quotient identifies $(-1,-1)$ with the identity and the product does not. The table writes the product, because the electroweak lines are the Standard Model's.</p>
-<p><strong>The vector mass is the one place in this audit where a mass sits on a connection — and it is not a bare mass.</strong> It arrives as $\tfrac{v^2}{8}g^2A_{\imath} A_{\imath}$ from $\lvert D\phi\rvert^2$ at the vev, so $M_W=\tfrac{gv}{2}$ is a scalar's number written in $v$. <strong>A Proca term written by hand would destroy the invariance; this term does not, because it is gauge invariant before the doublet is shifted.</strong> The contrast with the primordial and strong vector lines — both <code>no</code> — is the mass column's content.</p>
-<p><strong>The fermion mass is not in the density at all.</strong> A chiral mass term $\bar\psi\psi$ is not invariant, so the matter line carries <code>no</code> and the mass arrives through $Y_{ab}\langle\omicron_{\mathrm{hgs}}\rangle$ after breaking.</p>
-<p><strong>And the scalar's quadratic term has the sign that breaks.</strong> $-\mu^2\lvert\phi\rvert^2$ with $\mu^2&gt;0$ — the mirror image of the primordial $\mu_\Phi^2&gt;0$: same shape, opposite sign, opposite physics.</p>
+<p><strong>The vector mass is the one place in this audit where a mass sits on a connection — and it is not a bare mass.</strong> It arrives as $\tfrac{v^2}{8}g^2A_{\imath} A_{\imath}$ from $\lvert D\digamma_{\mathrm{scf}}\rvert^2$ at the vev, so $M_W=\tfrac{gv}{2}$ is a scalar's number written in $v$. <strong>A Proca term written by hand would destroy the invariance; this term does not, because it is gauge invariant before the doublet is shifted.</strong> The contrast with the primordial and strong vector lines — both <code>no</code> — is the mass column's content.</p>
+<p><strong>The fermion mass is not in the density at all.</strong> A chiral mass term $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$ is not invariant, so the matter line carries <code>no</code> and the mass arrives through $Y_{ab}\langle\omicron_{\mathrm{hgs}}\rangle$ after breaking.</p>
+<p><strong>And the scalar's quadratic term has the sign that breaks.</strong> $-\mu^2\lvert\digamma_{\mathrm{scf}}\rvert^2$ with $\mu^2&gt;0$ — the mirror image of the primordial $\mu_{\Xi}&gt;0$: same shape, opposite sign, opposite physics.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -894,7 +894,7 @@ $$</p>
 <td>—</td>
 <td>$\bar Q_{L}i\gamma_{\imath}\partial_{\imath}Q_{L}+\bar L_{L}i\gamma_{\imath}\partial_{\imath}L_{L}+\ldots$ — chiral and <strong>massless</strong></td>
 <td>the gauge currents $-g\bar Q\gamma W Q-g_{\mathrm{Y}}\bar Q\gamma B Q$ <strong>and</strong> the Yukawa $-\bar Q\omicron Y_{d}d-\ldots$, which is a different third piece acting on the same carriers</td>
-<td><strong>no</strong> — $\bar\psi\psi$ is not invariant</td>
+<td><strong>no</strong> — $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$ is not invariant</td>
 <td><strong>yes, but from the Yukawa and not the gauge current</strong>: $m_{f}=Y_{ab}v/\sqrt2$ after breaking</td>
 <td><strong>yes</strong></td>
 <td><strong>not a gauge-invariant Dirac mass</strong>: mass appears only through the Yukawa coupling after breaking</td>
@@ -974,7 +974,7 @@ $$</p>
 <h3 id="67-electromagnetism">6.7 Electromagnetism</h3>
 <p><strong>The group:</strong> $\mathrm{U}(1)_{\mathrm{em}}$. $\dim=1$, rank $1$. <strong>Lines: 3</strong> (3 occupied, 0 empty). <em>The unbroken mixture $Q=T_{3L}+\tfrac12Y$.</em></p>
 <p><strong>A mass on the matter and never on the connection.</strong> Maxwell's functional is one term, and the potential enters only inside $\tilde F$, which is what makes the shift a symmetry of the density. <strong>A Proca mass would break exactly that</strong>, which is why the spin-$1$ line is <code>no</code> and the photon mass is bounded by measurement rather than set by the action.</p>
-<p><strong>The matter masses are free parameters here, and that is not an oversight.</strong> A $\mathrm{U}(1)$ mass term $\bar\psi\psi$ is itself gauge invariant, so nothing forbids it — unlike the electroweak line, where the chiral structure makes the scalar mandatory. The electron mass is a number in the density, and its smallness has no explanation in this category.</p>
+<p><strong>The matter masses are free parameters here, and that is not an oversight.</strong> A $\mathrm{U}(1)$ mass term $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$ is itself gauge invariant, so nothing forbids it — unlike the electroweak line, where the chiral structure makes the scalar mandatory. The electron mass is a number in the density, and its smallness has no explanation in this category.</p>
 <p><strong>This is the category the first version of this audit declared empty at all three spins</strong>, on the ground that no article under the heading is called a Lagrangian. That was filing mistaken for existence: $S=\int\tfrac{\epsilon}{2}\operatorname{Re}\operatorname{Sc}(\tilde F\tilde F)$ varies to $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$ (<code>articles_physics/the-lagrangian-and-the-electromagnetic-field.md:158</code>).</p>
 <div class="table-scroll"><table>
 <thead>
@@ -1009,12 +1009,12 @@ $$</p>
 <td>$\tfrac12$</td>
 <td>Dirac with minimal coupling</td>
 <td>—</td>
-<td>$\bar\psi(i\gamma_{\imath}\partial_{\imath}-\nu_{m})\psi$ — free, with $\nu_{m}$</td>
-<td>$-q\bar\psi\gamma_{\imath}A_{\imath}\psi$ — the current times the connection; the photon's own $-\tfrac14FF$ is the row above</td>
+<td>$\bar\digamma_{\mathrm{fer}}(i\gamma_{\imath}\partial_{\imath}-\nu_{m})\digamma_{\mathrm{fer}}$ — free, with $\nu_{m}$</td>
+<td>$-q\bar\digamma_{\mathrm{fer}}\gamma_{\imath}A_{\imath}\digamma_{\mathrm{fer}}$ — the current times the connection; the photon's own $-\tfrac14FF$ is the row above</td>
 <td><strong>yes</strong> — $\nu_{m}$, $[\nu_{m}]=1$</td>
 <td><strong>the same</strong> — the coupling term carries a derivative</td>
 <td><strong>yes</strong></td>
-<td><strong>not a mass the gauge principle fixes</strong>: a $\mathrm{U}(1)$ mass term $\bar\psi\psi$ is itself gauge invariant, so the electron mass is a free parameter here — unlike the electroweak line, where the scalar is required</td>
+<td><strong>not a mass the gauge principle fixes</strong>: a $\mathrm{U}(1)$ mass term $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$ is itself gauge invariant, so the electron mass is a free parameter here — unlike the electroweak line, where the scalar is required</td>
 </tr>
 <tr>
 <td>$\mathrm{U}(1)_{\mathrm{em}}$</td>
@@ -1070,7 +1070,7 @@ $$</p>
 <td>Coupled Dirac; QED</td>
 <td>—</td>
 <td>the free Dirac density of §6.2, with $\nu_{m}$</td>
-<td>$-q\bar\psi\gamma_{\imath}A_{\imath}\psi$ — QED</td>
+<td>$-q\bar\digamma_{\mathrm{fer}}\gamma_{\imath}A_{\imath}\digamma_{\mathrm{fer}}$ — QED</td>
 <td><strong>yes</strong> — $\nu_{m}$</td>
 <td><strong>the same</strong></td>
 <td><strong>yes</strong></td>
@@ -1082,7 +1082,7 @@ $$</p>
 <td>Interacting scalar; coupled Klein–Gordon; Goldstone</td>
 <td>—</td>
 <td>the free Klein–Gordon density of §6.2</td>
-<td>the covariant gradient and $q^{2}A^{2}\lvert\phi\rvert^{2}$ — scalar QED</td>
+<td>the covariant gradient and $q^{2}A^{2}\lvert\digamma_{\mathrm{scf}}\rvert^{2}$ — scalar QED</td>
 <td><strong>yes</strong> — $\nu_{m}^{2}$</td>
 <td><strong>the same</strong>; the Goldstone carries none, every term being a derivative</td>
 <td><strong>yes</strong></td>
@@ -1269,7 +1269,7 @@ $$</p>
 <p><strong>The group:</strong> $\mathrm{Diff}(M)$, no internal group. $\dim=\infty$, <strong>Lines: 4</strong> (4 occupied, 0 empty). <em>The metric is its own connection; there is no internal index to gauge.</em></p>
 <p><strong>The metric is its own connection.</strong> There is no internal group, so the group column records the diffeomorphisms and the density is written with $\sqrt{\lvert\det G\rvert}$ and covariant derivatives. Four lines: the exact functional with its quadratic truncation, and Maxwell, Dirac and Klein–Gordon minimally coupled.</p>
 <p><strong>$\Lambda$ is not a mass.</strong> It has dimension four and enters as an energy density; calling it a mass would make the cosmological constant a particle. The spin-$2$ line is therefore <code>no</code> in the mass column despite being the one line where a constant with the units of curvature sits in the density.</p>
-<p><strong>$\xi R\phi^2$ is not a mass either.</strong> It has the shape of a mass term — field squared, no derivative of the field — and the coefficient of a coupling. The distinction is the one §4 draws twice: what pairs, and with what dimension — and whether the coupling touches it.</p>
+<p><strong>$\xi R\digamma_{\mathrm{scf}}^2$ is not a mass either.</strong> It has the shape of a mass term — field squared, no derivative of the field — and the coefficient of a coupling. The distinction is the one §4 draws twice: what pairs, and with what dimension — and whether the coupling touches it.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -1315,7 +1315,7 @@ $$</p>
 <td>$\tfrac12$</td>
 <td>Dirac, minimally coupled</td>
 <td>—</td>
-<td>$\bar\psi(i\gamma_{\imath}\partial_{\imath}-m)\psi$</td>
+<td>$\bar\digamma_{\mathrm{fer}}(i\gamma_{\imath}\partial_{\imath}-m)\digamma_{\mathrm{fer}}$</td>
 <td>the spin connection inside $D_{\imath}=\partial_{\imath}+\tfrac18\omega_{ab,\imath}[\gamma^{a},\gamma^{b}]$, and $\sqrt{\lvert\det G\rvert}$</td>
 <td><strong>yes</strong> — $m$</td>
 <td><strong>the same</strong></td>
@@ -1327,10 +1327,10 @@ $$</p>
 <td>$0$</td>
 <td>Klein–Gordon, minimally coupled</td>
 <td>—</td>
-<td>$\tfrac12\sum_{\imath}(\partial_{\imath}\phi)^{2}-\tfrac12m^{2}\phi^{2}$</td>
-<td>$\sqrt{\lvert\det G\rvert}$, $g^{\imath\jmath}$, and the coupling $\tfrac12\xi R\phi^{2}$ — a coupling, not a mass</td>
+<td>$\tfrac12\sum_{\imath}(\partial_{\imath}\digamma_{\mathrm{scf}})^{2}-\tfrac12m^{2}\digamma_{\mathrm{scf}}^{2}$</td>
+<td>$\sqrt{\lvert\det G\rvert}$, $g^{\imath\jmath}$, and the coupling $\tfrac12\xi R\digamma_{\mathrm{scf}}^{2}$ — a coupling, not a mass</td>
 <td><strong>yes</strong> — $m^{2}$</td>
-<td><strong>the same</strong> — $\xi R\phi^{2}$ is a coupling and not a mass</td>
+<td><strong>the same</strong> — $\xi R\digamma_{\mathrm{scf}}^{2}$ is a coupling and not a mass</td>
 <td><strong>yes</strong></td>
 <td><strong>not conformally invariant for arbitrary $\xi$</strong>: the $\xi R$ coupling is a free parameter</td>
 </tr>
@@ -1392,12 +1392,12 @@ $$</p>
 +\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)-V(Ξ)
 +\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}}
 $$</p>
-<p>with $V(\Xi)=\mu_\Phi^2\operatorname{tr}\Xi^2+\mu_2^2(\operatorname{tr}\Xi)^2+\lambda_1\operatorname{tr}\Xi^4+\lambda_2(\operatorname{tr}\Xi^2)^2+\lambda_3(\operatorname{tr}\Xi)^2\operatorname{tr}\Xi^2+\lambda_4(\operatorname{tr}\Xi)^4$. It gives one equation $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4j_{a,\jmath}$ and fifteen Gauss laws, with $15\times2$ connection degrees of freedom, $32$ fermion states and $16$ real scalars.</p>
+<p>with $V(\Xi)=\mu_{\Xi}\operatorname{tr}\Xi^2+\mu_2^2(\operatorname{tr}\Xi)^2+\lambda_1\operatorname{tr}\Xi^4+\lambda_2(\operatorname{tr}\Xi^2)^2+\lambda_3(\operatorname{tr}\Xi)^2\operatorname{tr}\Xi^2+\lambda_4(\operatorname{tr}\Xi)^4$. It gives one equation $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4j_{a,\jmath}$ and fifteen Gauss laws, with $15\times2$ connection degrees of freedom, $32$ fermion states and $16$ real scalars.</p>
 <p><strong>Electroweak, both phases in one density</strong>, since the second is the first with the vacuum inserted:</p>
 <p>$$
 \mathcal{L}_{\mathrm{EW}}=-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}
 +\bigl(D_{\imath}\omicron\bigr)^{\dagger}\bigl(D_{\imath}\omicron\bigr)-V(\omicron)
-+\sum_{f}\bar\psi_{f}\bigl(i\gamma_{\imath}D_{\imath}\bigr)\psi_{f}
++\sum_{f}\bar\digamma_{\mathrm{fer},f}\bigl(i\gamma_{\imath}D_{\imath}\bigr)\digamma_{\mathrm{fer},f}
 -\sum_{\alpha\beta}\Bigl(y^{u}_{\alpha\beta}\bar q_{\alpha}\tilde H u_{\beta}
 +y^{d}_{\alpha\beta}\bar q_{\alpha}H d_{\beta}
 +y^{e}_{\alpha\beta}\bar\ell_{\alpha}H e_{\beta}+\text{h.c.}\Bigr)
@@ -1422,15 +1422,15 @@ $$</p>
 <p>$$
 S_{\mathrm{Max}}=\int\tfrac{\epsilon}{2}\operatorname{Re}\operatorname{Sc}\bigl(\tilde F\tilde F\bigr)
 \qquad
-\mathcal{L}_{\mathrm{QED}}=\bar\psi\bigl(i\gamma_{\imath}D_{\imath}-m\bigr)\psi-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
+\mathcal{L}_{\mathrm{QED}}=\bar\digamma_{\mathrm{fer}}\bigl(i\gamma_{\imath}D_{\imath}-m\bigr)\digamma_{\mathrm{fer}}-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
 \qquad
-\mathcal{L}_{\mathrm{sQED}}=\bigl(D_{\imath}\varphi\bigr)^{\dagger}\bigl(D_{\imath}\varphi\bigr)-V(\varphi^{\dagger}\varphi)-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
+\mathcal{L}_{\mathrm{sQED}}=\bigl(D_{\imath}\digamma_{\mathrm{hgg}}\bigr)^{\dagger}\bigl(D_{\imath}\digamma_{\mathrm{hgg}}\bigr)-V(\digamma_{\mathrm{hgg}}^{\dagger}\digamma_{\mathrm{hgg}})-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
 $$</p>
 <p><strong>Klein–Gordon, Schrödinger, Yang–Mills</strong>, in their standard shapes:</p>
 <p>$$
-S_{\mathrm{KG}}=\int\Bigl[\tfrac12(\partial\varphi)^{2}-\tfrac12 m^{2}\varphi^{2}\Bigr]
+S_{\mathrm{KG}}=\int\Bigl[\tfrac12(\partial\digamma_{\mathrm{scf}})^{2}-\tfrac12 m^{2}\digamma_{\mathrm{scf}}^{2}\Bigr]
 \qquad
-S_{\mathrm{Sch}}=\int\mathrm{d}t\,\Bigl\langle\psi\Bigl|\,i\hbar\partial_t-H\,\Bigr|\psi\Bigr\rangle
+S_{\mathrm{Sch}}=\int\mathrm{d}t\,\Bigl\langle\digamma_{\mathrm{stt}}\Bigl|\,i\hbar\partial_t-H\,\Bigr|\digamma_{\mathrm{stt}}\Bigr\rangle
 \qquad
 S_{\mathrm{YM}}=-\tfrac12\int\mathrm{d}^{4}r\,\operatorname{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)
 $$</p>

@@ -117,10 +117,10 @@ $$</p>
 <h3 id="the-correspondence-with-left-invariant-fields">The Correspondence with Left-Invariant Fields</h3>
 <p><strong>Theorem.</strong> For every $v \in \mathrm{G}$ there is exactly one one-parameter subgroup $\gamma_v$ with $\gamma_v'(0) = v$, and it is the flow through $e$ of the left-invariant field $X^v$:</p>
 <p>$$
-\gamma_v(t) = \Phi^v_t(e),
+\gamma_v(t) = \digamma_{\mathrm{opg},t}^{v}(e),
 $$</p>
-<p>where $\Phi^v$ is the flow of $X^v$.</p>
-<p><strong>Proof.</strong> The flow of a vector field is locally defined and unique; the left-invariant field is complete because its flow at time $s$ composed with the flow at time $t$ is the flow at time $s+t$ by the group property of left translations, so the local flow extends to all of $\mathbb{R}$. This gives a one-parameter group of diffeomorphisms, and $\gamma_v(t) = \Phi^v_t(e)$ satisfies $\gamma_v(s + t) = \gamma_v(s)\gamma_v(t)$ and $\gamma_v'(0) = X^v_e = v$. Uniqueness is the uniqueness of solutions of the ordinary differential equation $\gamma' = X^v \circ \gamma$ with $\gamma(0) = e$.</p>
+<p>where $\digamma_{\mathrm{opg}}^v$ is the flow of $X^v$.</p>
+<p><strong>Proof.</strong> The flow of a vector field is locally defined and unique; the left-invariant field is complete because its flow at time $s$ composed with the flow at time $t$ is the flow at time $s+t$ by the group property of left translations, so the local flow extends to all of $\mathbb{R}$. This gives a one-parameter group of diffeomorphisms, and $\gamma_v(t) = \digamma_{\mathrm{opg},t}^{v}(e)$ satisfies $\gamma_v(s + t) = \gamma_v(s)\gamma_v(t)$ and $\gamma_v'(0) = X^v_e = v$. Uniqueness is the uniqueness of solutions of the ordinary differential equation $\gamma' = X^v \circ \gamma$ with $\gamma(0) = e$.</p>
 <p><strong>Corollary.</strong> One-parameter subgroups of $G$ are in bijection with the vectors of $\mathrm{G}$.</p>
 <p><strong>Example.</strong> For $G = GL_n(\mathbb{K})$ and a matrix $A$, the one-parameter subgroup with velocity $A$ is $\gamma_A(t) = \exp(tA)$, where $\exp(tA)$ is the matrix exponential. This is verified in the next section.</p>
 <h2 id="the-exponential-map">The Exponential Map</h2>
@@ -129,7 +129,7 @@ $$</p>
 <p>$$
 \exp : \mathrm{G} \to G, \qquad \exp(v) = \gamma_v(1),
 $$</p>
-<p>the time-one value of the one-parameter subgroup with velocity $v$. Equivalently $\exp(v) = \Phi^v_1(e)$.</p>
+<p>the time-one value of the one-parameter subgroup with velocity $v$. Equivalently $\exp(v) = \digamma_{\mathrm{opg},1}^{v}(e)$.</p>
 <p><strong>Theorem.</strong> The exponential map is smooth, and for all $s, t \in \mathbb{R}$ and $v \in \mathrm{G}$:</p>
 <p><strong>(a)</strong> $\exp(0) = e$ and $\exp((s+t)v) = \exp(sv)\exp(tv)$;</p>
 <p><strong>(b)</strong> $\exp(tv) = \gamma_v(t)$ and $\exp(-v) = \exp(v)^{-1}$;</p>
@@ -280,7 +280,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\exp : \mathrm{G} \to G$</td>
-<td>Exponential map, $\exp(v) = \gamma_v(1) = \Phi^v_1(e)$</td>
+<td>Exponential map, $\exp(v) = \gamma_v(1) = \digamma_{\mathrm{opg},1}^{v}(e)$</td>
 </tr>
 <tr>
 <td>$\exp((s+t)v) = \exp(sv)\exp(tv)$, $\digamma_{\mathrm{map}}(\exp_G v) = \exp_H(d\digamma_{\mathrm{map},e} v)$</td>

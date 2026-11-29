@@ -184,12 +184,12 @@ $$</p>
 <p><strong>Proof.</strong> For the tensor power, a basis vector of $V^{\otimes k}$ is a word in $k$ basis vectors, and $T^{\otimes k}$ multiplies it by the product of the corresponding eigenvalues; the product is $1$ exactly when the number $j$ of the negated factors is even, and the number of words with a prescribed $j$ is $\binom{k}{j}p^{k-j}q^{j}$. For the exterior power, the induced operator multiplies a wedge $e_{i_1} \wedge \cdots \wedge e_{i_k}$ of basis vectors by the product of the corresponding eigenvalues, and the number of the wedges with exactly $j$ of the $e_i$ from $V_-$ is $\binom{p}{k-j}\binom{q}{j}$. The trace is the difference of the two components of the type, and the case $k = n$ leaves only the wedge of a basis, multiplied by the product of all the eigenvalues, which is the determinant.</p>
 <p><strong>Remark.</strong> There is no such formula for the symmetric powers with all signs positive. On $S^k V$ the induced eigenvalue is the product of $k$ eigenvalues taken with repetition, so it is $1$ or $-1$ according to the parity of the number of negated factors counted with multiplicity, and the type is not a simple binomial sum; the case $k = 1$ returns $S^1 V = V$ and the involution $T$ itself, of type $(n,m)$, which already shows that no statement of the form "the symmetric power is fixed" can hold. The exterior powers are the well-behaved ones.</p>
 <h3 id="the-endomorphism-space">The Endomorphism Space</h3>
-<p><strong>Proposition.</strong> If $T$ is a linear involution of $V$, then $\Phi_T(X) = T X T^{-1} = T X T$ is a linear involution of the space $\operatorname{End}_F(V)$, of dimension $n^2$, and it has type</p>
+<p><strong>Proposition.</strong> If $T$ is a linear involution of $V$, then $\digamma_{\mathrm{cnj},T}(X) = T X T^{-1} = T X T$ is a linear involution of the space $\operatorname{End}_F(V)$, of dimension $n^2$, and it has type</p>
 <p>$$
-\bigl( p^2 + q^2, \ 2 p q \bigr), \qquad \text{with} \qquad \operatorname{tr}\Phi_T = (p - q)^2 .
+\bigl( p^2 + q^2, \ 2 p q \bigr), \qquad \text{with} \qquad \operatorname{tr}\digamma_{\mathrm{cnj},T} = (p - q)^2 .
 $$</p>
-<p><strong>Proof.</strong> $\Phi_T$ is the conjugation by $T$ and it is linear in $X$ because multiplication is; $\Phi_T^2 = \mathrm{id}$ because $T^2 = \mathrm{id}$. In the basis $E_{ij}$ of the matrix units, $\Phi_T(E_{ij}) = \varepsilon_i \varepsilon_j E_{ij}$, where $\varepsilon_i = 1$ for $i \leq p$ and $\varepsilon_i = -1$ for $i &gt; p$; so $\Phi_T$ is diagonal with eigenvalues $\varepsilon_i\varepsilon_j$, of which $n^2 + m^2$ are $1$, the pairs of equal sign, and $2nm$ are $-1$, the pairs of opposite sign.</p>
-<p><strong>Remark (the boundary).</strong> The space $\operatorname{End}_F(V)$ also carries a multiplication, and $\Phi_T$ is not only a linear involution of that space but an algebra automorphism of it. That reading, together with the transpose, which is an algebra anti-automorphism, and the involutions of a general algebra over a field with an involution, belongs to <em>Involutive Algebras</em>, in the <em>Algebras</em> category, where the multiplication is available. Here only the linear-space statement is used, and the multiplication of endomorphisms is not.</p>
+<p><strong>Proof.</strong> $\digamma_{\mathrm{cnj},T}$ is the conjugation by $T$ and it is linear in $X$ because multiplication is; $\digamma_{\mathrm{cnj},T}^2 = \mathrm{id}$ because $T^2 = \mathrm{id}$. In the basis $E_{ij}$ of the matrix units, $\digamma_{\mathrm{cnj},T}(E_{ij}) = \varepsilon_i \varepsilon_j E_{ij}$, where $\varepsilon_i = 1$ for $i \leq p$ and $\varepsilon_i = -1$ for $i &gt; p$; so $\digamma_{\mathrm{cnj},T}$ is diagonal with eigenvalues $\varepsilon_i\varepsilon_j$, of which $n^2 + m^2$ are $1$, the pairs of equal sign, and $2nm$ are $-1$, the pairs of opposite sign.</p>
+<p><strong>Remark (the boundary).</strong> The space $\operatorname{End}_F(V)$ also carries a multiplication, and $\digamma_{\mathrm{cnj},T}$ is not only a linear involution of that space but an algebra automorphism of it. That reading, together with the transpose, which is an algebra anti-automorphism, and the involutions of a general algebra over a field with an involution, belongs to <em>Involutive Algebras</em>, in the <em>Algebras</em> category, where the multiplication is available. Here only the linear-space statement is used, and the multiplication of endomorphisms is not.</p>
 <p><strong>Example.</strong> For $n = 2$ and an involution of type $(1,1)$, the induced involution of the four-dimensional space $\operatorname{End}_F(V)$ has type $(2,2)$ and trace $0$: in the basis $E_{11}, E_{12}, E_{21}, E_{22}$ it is the diagonal operator with entries $1, -1, -1, 1$.</p>
 <hr />
 <h2 id="involutions-and-the-scalars">Involutions and the Scalars</h2>
@@ -274,7 +274,7 @@ $$</p>
 <td>tensor, symmetric and exterior powers</td>
 </tr>
 <tr>
-<td>$\Phi_T$</td>
+<td>$\digamma_{\mathrm{cnj},T}$</td>
 <td>conjugation by $T$ on $\operatorname{End}_F(V)$, $X \mapsto TXT$</td>
 </tr>
 <tr>

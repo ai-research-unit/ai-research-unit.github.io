@@ -104,10 +104,10 @@ $$</p>
 <p>with $A : I \to B(X)$ continuous and $B_k \in B(X)$. Its <strong>fundamental matrix</strong> at $t_0$ is the solution of the matrix problem with $W(t_0) = I$, written $W(t,t_0)$ when both arguments are needed; it is <strong>causal</strong>, $W(t,s)W(s,r) = W(t,r)$ for $r \le s \le t$, and invertible, $W(t,s)^{-1} = W(s,t)$.</p>
 <p><strong>Theorem (product formula).</strong> On the interval $(\tau_k,\tau_{k+1}]$ the fundamental matrix is obtained by multiplying the ordinary fundamental matrices and the jump factors:</p>
 <p>$$
-\boxed{\;W(t,\tau_k^+) = \Phi_k(t)\,\bigl(I + B_k\bigr), \qquad
-W(t,t_0) = \Phi_k(t)\,(I+B_k)\,\Phi_{k-1}(\tau_k)\cdots(I+B_1)\,\Phi_0(\tau_1)\,(I+B_0)\,\Phi_{t_0}(\tau_0)\;},
+\boxed{\;W(t,\tau_k^+) = \digamma_{\mathrm{fmx},k}(t)\,\bigl(I + B_k\bigr), \qquad
+W(t,t_0) = \digamma_{\mathrm{fmx},k}(t)\,(I+B_k)\,\digamma_{\mathrm{fmx},k-1}(\tau_k)\cdots(I+B_1)\,\digamma_{\mathrm{fmx},0}(\tau_1)\,(I+B_0)\,\digamma_{\mathrm{fmx},t_0}(\tau_0)\;},
 $$</p>
-<p>where $\Phi_j$ denotes the ordinary fundamental matrix of $y'=A(t)y$ on the relevant interval. When $A$ is constant and the jumps occur at equally spaced times $\tau_k = kT$, the one-period product is</p>
+<p>where $\digamma_{\mathrm{fmx},j}$ denotes the ordinary fundamental matrix of $y'=A(t)y$ on the relevant interval. When $A$ is constant and the jumps occur at equally spaced times $\tau_k = kT$, the one-period product is</p>
 <p>$$
 M = \exp(A(T-\tau))\,\bigl(I+B\bigr),
 $$</p>
@@ -212,7 +212,7 @@ $$</p>
 <td>Fundamental matrix of a linear impulsive system</td>
 </tr>
 <tr>
-<td>$\Phi_j$</td>
+<td>$\digamma_{\mathrm{fmx},j}$</td>
 <td>Ordinary fundamental matrix $y'=A(t)y$ between impulses</td>
 </tr>
 <tr>

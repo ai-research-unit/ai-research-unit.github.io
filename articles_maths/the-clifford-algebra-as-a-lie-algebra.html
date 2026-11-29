@@ -97,7 +97,7 @@ $$</p>
 <p><strong>Definition.</strong> For $x \in \mathrm{Cl}(V, \mathfrak{Q})$ let $\operatorname{gr}(x) \in \Lambda(V)$ be its image in the associated graded algebra of the filtration, which is the exterior algebra by <em>Clifford Algebras</em>, a finite sum of multivectors; the <strong>degree</strong> of $x$ is the largest $p$ with a nonzero component of $\operatorname{gr}(x)$ in degree $p$, and $x$ is <strong>pure of degree $p$</strong> when $\operatorname{gr}(x)$ is homogeneous of that degree. A vector is pure of degree $1$ and a bivector is pure of degree $2$.</p>
 <p><strong>Proposition.</strong> Let $x$ and $y$ be pure of degrees $p, q \geq 1$. If $p$ or $q$ is even then $xy - yx$ has degree at most $p + q - 2$; if both are odd it has degree at most $p + q$, and its degree-$(p+q)$ part is twice the graded product $\operatorname{gr}(x)\operatorname{gr}(y)$.</p>
 <p><strong>Proof.</strong> The associated graded algebra $\Lambda(V)$ is graded-commutative, so $\operatorname{gr}(yx) = (-1)^{pq}\operatorname{gr}(x)\operatorname{gr}(y)$. Hence the degree-$(p+q)$ part of $xy - yx$ is $\bigl(1 - (-1)^{pq}\bigr)\operatorname{gr}(x)\operatorname{gr}(y)$, which vanishes when $pq$ is even and is twice the graded product when $pq$ is odd. Every degree occurring in $xy$ or in $yx$ is congruent to $p + q$ modulo $2$, so no term of degree $p + q - 1$ occurs, and the next possible degree below $p + q$ is $p + q - 2$.</p>
-<p><strong>Corollary.</strong> The anticommutator of two vectors is the scalar $\{u, v\} = uv + vu = 2B(u, v)\cdot 1$, their commutator $[u, v] = uv - vu$ is a bivector, the bracket of a vector with a bivector is a vector, and the bracket of two bivectors is a bivector: $[V, V] \subseteq B_2$, $[V, B_2] \subseteq V$ and $[B_2, B_2] \subseteq B_2$. Equivalently $[\Lambda^2 V, V] \subseteq V$ and $[\Lambda^2 V, \Lambda^2 V] \subseteq \Lambda^2 V$ under the identification $\Phi$.</p>
+<p><strong>Corollary.</strong> The anticommutator of two vectors is the scalar $\{u, v\} = uv + vu = 2B(u, v)\cdot 1$, their commutator $[u, v] = uv - vu$ is a bivector, the bracket of a vector with a bivector is a vector, and the bracket of two bivectors is a bivector: $[V, V] \subseteq B_2$, $[V, B_2] \subseteq V$ and $[B_2, B_2] \subseteq B_2$. Equivalently $[\Lambda^2 V, V] \subseteq V$ and $[\Lambda^2 V, \Lambda^2 V] \subseteq \Lambda^2 V$ under the identification $\digamma_{\mathrm{clf}}$.</p>
 <p><strong>Proof.</strong> The first statement is the defining relation. For $x = u$ and $y = v$ vectors the degrees are $1$ and $1$, so the proposition gives degree at most $2$, and the scalar part of $uv - vu = 2uv - 2B(u, v)\cdot 1$ vanishes because the scalar part of $uv$ is $B(u, v)$; hence the commutator is a sum of bivectors. For $x \in V$ and $y \in B_2$ the degrees are $1$ and $2$, so the degree is at most $1$; the bracket is the difference of two products of an odd and an even element, hence odd, and the odd part of $\mathrm{Cl}_{\leq 1}$ is $V$. For $x, y \in B_2$ the degrees are $2$ and $2$, so the bracket has degree at most $2$, and it is even. On the basis bivectors $[e_ie_j, e_ke_l]$ vanishes for disjoint pairs and equals $2a_j\,e_ie_l$ or $-2a_i\,e_je_l$ for pairs sharing one index, in both cases without a scalar part; the scalar part is bilinear in $x$ and $y$, so it vanishes for all bivectors and the bracket is a bivector.</p>
 <p>The filtration therefore computes degree as follows: the bracket of elements pure of degrees $p$ and $q$ has degree at most $p + q$, and the degree falls to at most $p + q - 2$ whenever one of the two degrees is even, because the leading products of $xy$ and of $yx$ then agree in the graded algebra and cancel. When both degrees are odd the leading term survives as twice the graded product, so the commutator bracket and the graded bracket of the exterior algebra differ already at leading order; the cases the bivector calculus uses are the even ones, $p = 1$, $q = 2$ and $p = q = 2$.</p>
 <h2 id="bivectors-and-the-orthogonal-lie-algebra">Bivectors and the Orthogonal Lie Algebra</h2>
@@ -108,64 +108,64 @@ B_2 = \operatorname{span}\{\,uv - vu : u, v \in V\,\} \subseteq \mathrm{Cl}^0(V,
 $$</p>
 <p>The element $uv - vu$ is alternating bilinear in $u, v$: it is $R$-bilinear in each argument, it changes sign when $u$ and $v$ are interchanged, and it vanishes on the diagonal, $uu - uu = 0$. Hence the assignment $u \wedge v \mapsto uv - vu$ factors through $\Lambda^2 V$, and $B_2$ is a quotient of $\Lambda^2 V$; it is the image of the linear map</p>
 <p>$$
-\Phi : \Lambda^2 V \longrightarrow \mathrm{Cl}^0(V, \mathfrak{Q}), \qquad \Phi(u \wedge v) = \tfrac{1}{4}(uv - vu).
+\digamma_{\mathrm{clf}} : \Lambda^2 V \longrightarrow \mathrm{Cl}^0(V, \mathfrak{Q}), \qquad \digamma_{\mathrm{clf}}(u \wedge v) = \tfrac{1}{4}(uv - vu).
 $$</p>
-<p>The factor $\tfrac{1}{4}$ is fixed so that the identification with $\mathrm{SO}(V, \mathfrak{Q})$ below is exactly the map $\digamma_{\mathrm{map}}$ of <em>The Orthogonal Lie Algebra</em>; in an orthogonal basis it gives $\Phi(e_i \wedge e_j) = \tfrac{1}{2}e_ie_j$.</p>
+<p>The factor $\tfrac{1}{4}$ is fixed so that the identification with $\mathrm{SO}(V, \mathfrak{Q})$ below is exactly the map $\digamma_{\mathrm{map}}$ of <em>The Orthogonal Lie Algebra</em>; in an orthogonal basis it gives $\digamma_{\mathrm{clf}}(e_i \wedge e_j) = \tfrac{1}{2}e_ie_j$.</p>
 <h3 id="the-lie-algebra-isomorphism">The Lie Algebra Isomorphism</h3>
 <p><strong>Theorem.</strong> Let $V$ be a space over a field of characteristic not $2$ with a non-degenerate form $\mathfrak{Q}$, let $\Lambda^2 V$ carry the bivector bracket transported from $\mathrm{SO}(V, \mathfrak{Q})$ by $\digamma_{\mathrm{map}}(u \wedge v)(x) = B(v, x)u - B(u, x)v$, and let $B_2$ carry the commutator. Then</p>
 <p>$$
-\boxed{\;\Phi : \Lambda^2 V \longrightarrow B_2, \qquad \Phi(u \wedge v) = \tfrac{1}{4}(uv - vu)\;}
+\boxed{\;\digamma_{\mathrm{clf}} : \Lambda^2 V \longrightarrow B_2, \qquad \digamma_{\mathrm{clf}}(u \wedge v) = \tfrac{1}{4}(uv - vu)\;}
 $$</p>
-<p>is an isomorphism of Lie algebras onto the bivectors, and $\digamma_{\mathrm{map}} \circ \Phi^{-1} : B_2 \to \mathrm{SO}(V, \mathfrak{Q})$ is an isomorphism of Lie algebras.</p>
+<p>is an isomorphism of Lie algebras onto the bivectors, and $\digamma_{\mathrm{map}} \circ \digamma_{\mathrm{clf}}^{-1} : B_2 \to \mathrm{SO}(V, \mathfrak{Q})$ is an isomorphism of Lie algebras.</p>
 <p><strong>Proof.</strong> Choose an orthogonal basis $e_1, \ldots, e_n$ of $V$, with $\mathfrak{Q}(e_i) = a_i \neq 0$. The wedges $e_i \wedge e_j$, $i &lt; j$, form a basis of $\Lambda^2 V$, and</p>
 <p>$$
-\Phi(e_i \wedge e_j) = \tfrac{1}{4}(e_ie_j - e_je_i) = \tfrac{1}{2}e_ie_j
+\digamma_{\mathrm{clf}}(e_i \wedge e_j) = \tfrac{1}{4}(e_ie_j - e_je_i) = \tfrac{1}{2}e_ie_j
 $$</p>
-<p>because orthogonal generators anticommute. It suffices to verify $[\Phi(X), \Phi(Y)] = \Phi([X, Y])$ on basis elements. There are three cases. If the two pairs are disjoint, all four generators are distinct, so $e_ie_j$ and $e_ke_l$ commute and both brackets vanish. If the pairs are equal, both brackets vanish. In the remaining case, write the pairs as $\{i, j\}$ and $\{j, l\}$ with $i, j, l$ distinct. Then</p>
+<p>because orthogonal generators anticommute. It suffices to verify $[\digamma_{\mathrm{clf}}(X), \digamma_{\mathrm{clf}}(Y)] = \digamma_{\mathrm{clf}}([X, Y])$ on basis elements. There are three cases. If the two pairs are disjoint, all four generators are distinct, so $e_ie_j$ and $e_ke_l$ commute and both brackets vanish. If the pairs are equal, both brackets vanish. In the remaining case, write the pairs as $\{i, j\}$ and $\{j, l\}$ with $i, j, l$ distinct. Then</p>
 <p>$$
 e_ie_j \cdot e_je_l = a_j\,e_ie_l, \qquad e_je_l \cdot e_ie_j = -a_j\,e_ie_l,
 $$</p>
 <p>the second identity because the generators are mutually orthogonal and the transposition of the two odd factors contributes a sign; hence</p>
 <p>$$
-[\Phi(e_i \wedge e_j), \Phi(e_j \wedge e_l)] = \tfrac{1}{4}[e_ie_j, e_je_l] = \tfrac{1}{4}\cdot 2a_j\,e_ie_l = \tfrac{a_j}{2}\,e_ie_l = \Phi(a_j\,e_i \wedge e_l).
+[\digamma_{\mathrm{clf}}(e_i \wedge e_j), \digamma_{\mathrm{clf}}(e_j \wedge e_l)] = \tfrac{1}{4}[e_ie_j, e_je_l] = \tfrac{1}{4}\cdot 2a_j\,e_ie_l = \tfrac{a_j}{2}\,e_ie_l = \digamma_{\mathrm{clf}}(a_j\,e_i \wedge e_l).
 $$</p>
 <p>On the other side, the anti-self-adjoint map $\digamma_{\mathrm{map}}(e_i \wedge e_j)$ sends $e_i \mapsto -a_ie_j$, $e_j \mapsto a_je_i$, and annihilates the other basis vectors, so</p>
 <p>$$
 [\digamma_{\mathrm{map}}(e_i \wedge e_j), \digamma_{\mathrm{map}}(e_j \wedge e_l)] = a_j\,\digamma_{\mathrm{map}}(e_i \wedge e_l),
 $$</p>
-<p>as one checks on the three basis vectors $e_i, e_j, e_l$. Therefore $\Phi$ carries the transported bracket to the commutator, and being injective on a basis it is a Lie algebra isomorphism onto its image, the bivectors.</p>
+<p>as one checks on the three basis vectors $e_i, e_j, e_l$. Therefore $\digamma_{\mathrm{clf}}$ carries the transported bracket to the commutator, and being injective on a basis it is a Lie algebra isomorphism onto its image, the bivectors.</p>
 <p><strong>Corollary.</strong> $\dim B_2 = \binom{n}{2} = \dim \mathrm{SO}(V, \mathfrak{Q})$, and the bivectors are a Lie subalgebra of $\mathrm{Cl}^0(V, \mathfrak{Q})$ isomorphic to $\mathrm{SO}(V, \mathfrak{Q})$.</p>
-<p><strong>Proof.</strong> The map $\Phi$ is injective because it is injective on the basis $e_i \wedge e_j$, whose images $\tfrac{1}{2}e_ie_j$ are linearly independent as part of the standard basis of the Clifford algebra; the dimension of $\Lambda^2 V$ is $\binom{n}{2}$ and that of $\mathrm{SO}(V, \mathfrak{Q})$ is $\binom{n}{2}$ by <em>The Orthogonal Lie Algebra</em>.</p>
+<p><strong>Proof.</strong> The map $\digamma_{\mathrm{clf}}$ is injective because it is injective on the basis $e_i \wedge e_j$, whose images $\tfrac{1}{2}e_ie_j$ are linearly independent as part of the standard basis of the Clifford algebra; the dimension of $\Lambda^2 V$ is $\binom{n}{2}$ and that of $\mathrm{SO}(V, \mathfrak{Q})$ is $\binom{n}{2}$ by <em>The Orthogonal Lie Algebra</em>.</p>
 <h3 id="the-defining-representation">The Defining Representation</h3>
-<p><strong>Theorem.</strong> For every $x \in \Lambda^2 V$ the adjoint action of the bivector $\Phi(x)$ on the vectors is the anti-self-adjoint map $\digamma_{\mathrm{map}}(x)$:</p>
+<p><strong>Theorem.</strong> For every $x \in \Lambda^2 V$ the adjoint action of the bivector $\digamma_{\mathrm{clf}}(x)$ on the vectors is the anti-self-adjoint map $\digamma_{\mathrm{map}}(x)$:</p>
 <p>$$
-\boxed{\;[\Phi(x), w] = \digamma_{\mathrm{map}}(x)(w) \qquad (w \in V)\;}.
+\boxed{\;[\digamma_{\mathrm{clf}}(x), w] = \digamma_{\mathrm{map}}(x)(w) \qquad (w \in V)\;}.
 $$</p>
-<p><strong>Proof.</strong> On basis elements, with $x = e_i \wedge e_j$ and $\Phi(x) = \tfrac{1}{2}e_ie_j$, compute</p>
+<p><strong>Proof.</strong> On basis elements, with $x = e_i \wedge e_j$ and $\digamma_{\mathrm{clf}}(x) = \tfrac{1}{2}e_ie_j$, compute</p>
 <p>$$
 [\tfrac{1}{2}e_ie_j, e_i] = -a_ie_j, \qquad [\tfrac{1}{2}e_ie_j, e_j] = a_je_i, \qquad [\tfrac{1}{2}e_ie_j, e_k] = 0 \quad (k \neq i, j),
 $$</p>
 <p>using $e_ie_je_i = -a_ie_j$ and $e_je_ie_j = -a_je_i$ for orthogonal generators. These are exactly the values $\digamma_{\mathrm{map}}(e_i \wedge e_j)(e_i) = -a_ie_j$, $\digamma_{\mathrm{map}}(e_i \wedge e_j)(e_j) = a_je_i$ and $\digamma_{\mathrm{map}}(e_i \wedge e_j)(e_k) = 0$.</p>
-<p>So the bivectors act on $V$ through the defining representation of $\mathrm{SO}(V, \mathfrak{Q})$: the bivector $\Phi(u \wedge v)$ is the infinitesimal rotation in the plane spanned by $u$ and $v$, with the magnitude and the sense determined by the form.</p>
+<p>So the bivectors act on $V$ through the defining representation of $\mathrm{SO}(V, \mathfrak{Q})$: the bivector $\digamma_{\mathrm{clf}}(u \wedge v)$ is the infinitesimal rotation in the plane spanned by $u$ and $v$, with the magnitude and the sense determined by the form.</p>
 <h3 id="decomposable-bivectors-and-their-squares">Decomposable Bivectors and Their Squares</h3>
 <p>The square of a bivector in the Clifford algebra records whether the bivector spans a single plane, and with what sign.</p>
 <p><strong>Proposition.</strong> For $u, v \in V$,</p>
 <p>$$
-\boxed{\;\Phi(u \wedge v)^2 = -\tfrac{1}{4}\bigl(\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u, v)^2\bigr) = -\tfrac{1}{4}\det \begin{pmatrix} \mathfrak{Q}(u) &amp; B(u,v) \\ B(u,v) &amp; \mathfrak{Q}(v)\end{pmatrix}\;},
+\boxed{\;\digamma_{\mathrm{clf}}(u \wedge v)^2 = -\tfrac{1}{4}\bigl(\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u, v)^2\bigr) = -\tfrac{1}{4}\det \begin{pmatrix} \mathfrak{Q}(u) &amp; B(u,v) \\ B(u,v) &amp; \mathfrak{Q}(v)\end{pmatrix}\;},
 $$</p>
 <p>a scalar. In particular the square is $-\mathfrak{Q}(u)\mathfrak{Q}(v)/4$ when $u$ and $v$ are orthogonal.</p>
 <p><strong>Proof.</strong> If $u$ and $v$ are linearly dependent the wedge vanishes and both sides are $0$. Otherwise write $u = \alpha e_1 + \beta e_2$, $v = \gamma e_1 + \delta e_2$ in an orthogonal basis $e_1, e_2$ of the plane when the plane is non-degenerate, which is possible by Gram–Schmidt; then $u \wedge v = (\alpha\delta - \beta\gamma)e_1 \wedge e_2$ and</p>
 <p>$$
-\Phi(u \wedge v)^2 = \tfrac{1}{4}(\alpha\delta - \beta\gamma)^2 (e_1e_2)^2 = -\tfrac{1}{4}(\alpha\delta - \beta\gamma)^2 a_1a_2,
+\digamma_{\mathrm{clf}}(u \wedge v)^2 = \tfrac{1}{4}(\alpha\delta - \beta\gamma)^2 (e_1e_2)^2 = -\tfrac{1}{4}(\alpha\delta - \beta\gamma)^2 a_1a_2,
 $$</p>
-<p>while $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = a_1a_2(\alpha\delta - \beta\gamma)^2$ by the same expansion as the two-by-two determinant. When the plane is degenerate, choose a basis $r, w$ with $r$ isotropic, $B(r, w) = 0$; then $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = 0$, and $\Phi(u \wedge v) = \tfrac{1}{2}(\alpha\delta - \beta\gamma)rw$ with $(rw)^2 = -r^2w^2 = 0$, so both sides vanish again.</p>
-<p><strong>Theorem.</strong> Let $X = \sum_{i&lt;j} c_{ij}\,e_i \wedge e_j \in \Lambda^2 V$ relative to an orthogonal basis, so that $\Phi(X) = \sum_{i&lt;j}\tfrac{1}{2}c_{ij}e_ie_j$.</p>
+<p>while $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = a_1a_2(\alpha\delta - \beta\gamma)^2$ by the same expansion as the two-by-two determinant. When the plane is degenerate, choose a basis $r, w$ with $r$ isotropic, $B(r, w) = 0$; then $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = 0$, and $\digamma_{\mathrm{clf}}(u \wedge v) = \tfrac{1}{2}(\alpha\delta - \beta\gamma)rw$ with $(rw)^2 = -r^2w^2 = 0$, so both sides vanish again.</p>
+<p><strong>Theorem.</strong> Let $X = \sum_{i&lt;j} c_{ij}\,e_i \wedge e_j \in \Lambda^2 V$ relative to an orthogonal basis, so that $\digamma_{\mathrm{clf}}(X) = \sum_{i&lt;j}\tfrac{1}{2}c_{ij}e_ie_j$.</p>
 <ol>
-<li>The scalar part of $\Phi(X)^2$ is $-\tfrac{1}{4}\sum_{i&lt;j}c_{ij}^2\,a_ia_j$.</li>
-<li>The bivector $X$ is decomposable, $X = u \wedge v$ for some $u, v$, exactly when $\Phi(X)^2$ is a scalar, and then $\Phi(X)^2 = -\tfrac{1}{4}(\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2)$.</li>
+<li>The scalar part of $\digamma_{\mathrm{clf}}(X)^2$ is $-\tfrac{1}{4}\sum_{i&lt;j}c_{ij}^2\,a_ia_j$.</li>
+<li>The bivector $X$ is decomposable, $X = u \wedge v$ for some $u, v$, exactly when $\digamma_{\mathrm{clf}}(X)^2$ is a scalar, and then $\digamma_{\mathrm{clf}}(X)^2 = -\tfrac{1}{4}(\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2)$.</li>
 </ol>
-<p><strong>Proof.</strong> For the first statement, expand the square: the products of a pair $\{i,j\}$ with itself contribute $\tfrac{1}{4}c_{ij}^2(e_ie_j)^2 = -\tfrac{1}{4}c_{ij}^2a_ia_j$, while a product of two distinct pairs has degree $2$ when the pairs share an index and degree $4$ when they are disjoint, so it contributes nothing to the scalar part. For the second statement, the forward implication is the proposition above. The converse is the classical criterion for bivectors: over a field of characteristic not $2$, a bivector is decomposable exactly when $X \wedge X = 0$ in $\Lambda^4 V$. A direct expansion of $\Phi(X)^2$ in the orthogonal basis shows that its degree-two part vanishes identically and that its degree-four part vanishes exactly when the Plücker relations $c_{ij}c_{kl} - c_{ik}c_{jl} + c_{il}c_{jk} = 0$ hold on the coefficients, which is the same condition as $X \wedge X = 0$; the criterion is cited as standard.</p>
-<p><strong>Remark.</strong> The square of a bivector therefore has a geometric reading. A decomposable bivector spans a plane, and $\Phi(u\wedge v)^2 = -\tfrac{1}{4}\det G$ is a negative multiple of the determinant of the form on that plane: a definite plane gives a negative square and an elliptic rotation, an indefinite plane a positive square and a hyperbolic one, and a degenerate plane gives square $0$, so that $1 + \Phi(u \wedge v)$ is a transvection. A non-decomposable bivector has a square with a non-scalar part, so it does not generate a commutative subalgebra and the group element it generates is not a rotation in a single plane.</p>
+<p><strong>Proof.</strong> For the first statement, expand the square: the products of a pair $\{i,j\}$ with itself contribute $\tfrac{1}{4}c_{ij}^2(e_ie_j)^2 = -\tfrac{1}{4}c_{ij}^2a_ia_j$, while a product of two distinct pairs has degree $2$ when the pairs share an index and degree $4$ when they are disjoint, so it contributes nothing to the scalar part. For the second statement, the forward implication is the proposition above. The converse is the classical criterion for bivectors: over a field of characteristic not $2$, a bivector is decomposable exactly when $X \wedge X = 0$ in $\Lambda^4 V$. A direct expansion of $\digamma_{\mathrm{clf}}(X)^2$ in the orthogonal basis shows that its degree-two part vanishes identically and that its degree-four part vanishes exactly when the Plücker relations $c_{ij}c_{kl} - c_{ik}c_{jl} + c_{il}c_{jk} = 0$ hold on the coefficients, which is the same condition as $X \wedge X = 0$; the criterion is cited as standard.</p>
+<p><strong>Remark.</strong> The square of a bivector therefore has a geometric reading. A decomposable bivector spans a plane, and $\digamma_{\mathrm{clf}}(u\wedge v)^2 = -\tfrac{1}{4}\det G$ is a negative multiple of the determinant of the form on that plane: a definite plane gives a negative square and an elliptic rotation, an indefinite plane a positive square and a hyperbolic one, and a degenerate plane gives square $0$, so that $1 + \digamma_{\mathrm{clf}}(u \wedge v)$ is a transvection. A non-decomposable bivector has a square with a non-scalar part, so it does not generate a commutative subalgebra and the group element it generates is not a rotation in a single plane.</p>
 <h3 id="the-trace-form-and-the-killing-form">The Trace Form and the Killing Form</h3>
 <p>The invariant bilinear forms of $\mathrm{SO}(V, \mathfrak{Q})$ have a direct Clifford description, because the scalar part of a Clifford product computes the trace of the corresponding endomorphism.</p>
 <p><strong>Proposition.</strong> In an orthogonal basis with $\mathfrak{Q}(e_i) = a_i$ the endomorphism $\digamma_{\mathrm{map}}(e_i \wedge e_j)$ has matrix $a_jE_{ij} - a_iE_{ji}$, where $E_{ij}$ is the matrix unit, and</p>
@@ -176,13 +176,13 @@ $$</p>
 <p><strong>Proof.</strong> The matrix of $\digamma_{\mathrm{map}}(e_i\wedge e_j)$ is read off from $\digamma_{\mathrm{map}}(e_i\wedge e_j)(e_i) = -a_ie_j$ and $\digamma_{\mathrm{map}}(e_i\wedge e_j)(e_j) = a_je_i$, with all other basis vectors annihilated. The trace formula follows from $\operatorname{tr}(E_{ab}E_{cd}) = \delta_{bc}\delta_{ad}$ by expanding the four terms. For the last statement, take $(k,l) = (i,j)$ in the formula to get $-2a_ia_j$, and expand the square of the sum, whose cross terms have vanishing trace by the same formula.</p>
 <p><strong>Theorem.</strong> For all $X, Y \in \Lambda^2 V$,</p>
 <p>$$
-\operatorname{tr}\bigl(\digamma_{\mathrm{map}}(X)\digamma_{\mathrm{map}}(Y)\bigr) = 8\,\mathrm{Sc}\bigl(\Phi(X)\Phi(Y)\bigr),
+\operatorname{tr}\bigl(\digamma_{\mathrm{map}}(X)\digamma_{\mathrm{map}}(Y)\bigr) = 8\,\mathrm{Sc}\bigl(\digamma_{\mathrm{clf}}(X)\digamma_{\mathrm{clf}}(Y)\bigr),
 $$</p>
 <p>where $\mathrm{Sc}$ denotes the scalar part in $\mathrm{Cl}(V,\mathfrak{Q})$.</p>
-<p><strong>Proof.</strong> Both sides are bilinear in $X$ and $Y$, so it suffices to compare them on pairs of basis wedges. For $X = e_i \wedge e_j$ and $Y = e_k \wedge e_l$ the left-hand side is the expression of the proposition. On the Clifford side, $\Phi(e_i \wedge e_j) = \tfrac{1}{2}e_ie_j$, and the scalar part of $e_ie_je_ke_l$ vanishes unless the two pairs coincide, when it equals $-a_ia_j$: a shared index leaves degree $2$ and disjoint pairs leave degree $4$. Comparing the two expressions in the three cases of equal, overlapping and disjoint pairs gives the identity.</p>
+<p><strong>Proof.</strong> Both sides are bilinear in $X$ and $Y$, so it suffices to compare them on pairs of basis wedges. For $X = e_i \wedge e_j$ and $Y = e_k \wedge e_l$ the left-hand side is the expression of the proposition. On the Clifford side, $\digamma_{\mathrm{clf}}(e_i \wedge e_j) = \tfrac{1}{2}e_ie_j$, and the scalar part of $e_ie_je_ke_l$ vanishes unless the two pairs coincide, when it equals $-a_ia_j$: a shared index leaves degree $2$ and disjoint pairs leave degree $4$. Comparing the two expressions in the three cases of equal, overlapping and disjoint pairs gives the identity.</p>
 <p><strong>Corollary.</strong> The trace form $\beta(X, Y) = \operatorname{tr}(\digamma_{\mathrm{map}}(X)\digamma_{\mathrm{map}}(Y))$ on $\Lambda^2 V$ is, up to the factor $8$, the scalar part of the Clifford product of the bivectors; by <em>The Orthogonal Lie Algebra</em> the Killing form is $\kappa = (n-2)\beta$, so</p>
 <p>$$
-\kappa\bigl(\digamma_{\mathrm{map}}(X), \digamma_{\mathrm{map}}(Y)\bigr) = 8(n-2)\,\mathrm{Sc}\bigl(\Phi(X)\Phi(Y)\bigr).
+\kappa\bigl(\digamma_{\mathrm{map}}(X), \digamma_{\mathrm{map}}(Y)\bigr) = 8(n-2)\,\mathrm{Sc}\bigl(\digamma_{\mathrm{clf}}(X)\digamma_{\mathrm{clf}}(Y)\bigr).
 $$</p>
 <p>For the standard form, where all $a_i = 1$, the identity $\operatorname{tr}(\digamma_{\mathrm{map}}(X)^2) = -2\sum_{i&lt;j}c_{ij}^2$ shows that the trace form is negative definite, which is the computation behind the negative definiteness of the trace form recorded there.</p>
 <h2 id="the-geometric-interpretation">The Geometric Interpretation</h2>
@@ -208,9 +208,9 @@ $$</p>
 <h3 id="the-plane">The Plane</h3>
 <p>For $V = F^2$ with the standard form, $\Lambda^2 V$ is one-dimensional, spanned by $e_1 \wedge e_2$, and</p>
 <p>$$
-\Phi(e_1 \wedge e_2) = \tfrac{1}{2}e_1e_2, \qquad (e_1e_2)^2 = -1,
+\digamma_{\mathrm{clf}}(e_1 \wedge e_2) = \tfrac{1}{2}e_1e_2, \qquad (e_1e_2)^2 = -1,
 $$</p>
-<p>so the bivector satisfies $[\Phi(e_1 \wedge e_2), \Phi(e_1 \wedge e_2)] = 0$: the Lie algebra is abelian, as $\mathrm{SO}(2)$ is. The element it generates is the polynomial</p>
+<p>so the bivector satisfies $[\digamma_{\mathrm{clf}}(e_1 \wedge e_2), \digamma_{\mathrm{clf}}(e_1 \wedge e_2)] = 0$: the Lie algebra is abelian, as $\mathrm{SO}(2)$ is. The element it generates is the polynomial</p>
 <p>$$
 \cos(\theta/2) + e_1e_2\sin(\theta/2),
 $$</p>
@@ -220,18 +220,18 @@ $$</p>
 <p>$$
 (e_1e_2)^2 = (e_2e_3)^2 = (e_3e_1)^2 = -1, \qquad [e_1e_2, e_2e_3] = 2e_1e_3 = -2e_3e_1,
 $$</p>
-<p>with the cyclic permutations. Under the correspondence $\Phi(e_1 \wedge e_2) \leftrightarrow -e_3$, $\Phi(e_2 \wedge e_3) \leftrightarrow -e_1$, $\Phi(e_3 \wedge e_1) \leftrightarrow -e_2$ — equivalently $e_1e_2 \leftrightarrow -2e_3$ and its cyclic permutations — the commutator of bivectors becomes the vector product of their images, so this correspondence is the isomorphism $\mathrm{SO}(3) \cong \mathbb{R}^3$ of <em>The Orthogonal Lie Algebra</em> transported into the Clifford algebra; the sign is the one carried there by $\digamma_{\mathrm{map}}(e_i \wedge e_j) = -L_k$. The bivectors span a three-dimensional Lie subalgebra isomorphic to $\mathrm{SO}(3)$, and the trivector $e_1e_2e_3$ is central by the previous proposition.</p>
+<p>with the cyclic permutations. Under the correspondence $\digamma_{\mathrm{clf}}(e_1 \wedge e_2) \leftrightarrow -e_3$, $\digamma_{\mathrm{clf}}(e_2 \wedge e_3) \leftrightarrow -e_1$, $\digamma_{\mathrm{clf}}(e_3 \wedge e_1) \leftrightarrow -e_2$ — equivalently $e_1e_2 \leftrightarrow -2e_3$ and its cyclic permutations — the commutator of bivectors becomes the vector product of their images, so this correspondence is the isomorphism $\mathrm{SO}(3) \cong \mathbb{R}^3$ of <em>The Orthogonal Lie Algebra</em> transported into the Clifford algebra; the sign is the one carried there by $\digamma_{\mathrm{map}}(e_i \wedge e_j) = -L_k$. The bivectors span a three-dimensional Lie subalgebra isomorphic to $\mathrm{SO}(3)$, and the trivector $e_1e_2e_3$ is central by the previous proposition.</p>
 <h3 id="a-non-definite-plane">A Non-Definite Plane</h3>
-<p>For $V = F^2$ with the form $\mathfrak{Q}(e_1) = 1$, $\mathfrak{Q}(e_2) = -1$, the bivector $\Phi(e_1 \wedge e_2) = \tfrac{1}{2}e_1e_2$ satisfies $(e_1e_2)^2 = -e_1^2e_2^2 = 1$, so $e_1e_2$ is a non-nilpotent element of square $1$, and</p>
+<p>For $V = F^2$ with the form $\mathfrak{Q}(e_1) = 1$, $\mathfrak{Q}(e_2) = -1$, the bivector $\digamma_{\mathrm{clf}}(e_1 \wedge e_2) = \tfrac{1}{2}e_1e_2$ satisfies $(e_1e_2)^2 = -e_1^2e_2^2 = 1$, so $e_1e_2$ is a non-nilpotent element of square $1$, and</p>
 <p>$$
 \cosh(\theta/2) + e_1e_2\sinh(\theta/2).
 $$</p>
 <p>The Lie algebra $\mathrm{SO}(1, 1)$ is again one-dimensional and abelian, and the element generated by its nonzero bivector is a hyperbolic rotation. For an orthogonal pair $e_i, e_j$ one has $(e_ie_j)^2 = -\mathfrak{Q}(e_i)\mathfrak{Q}(e_j)$, so the square of the bivector is the negative of the determinant of the form on the plane it spans: a definite plane gives a negative square and a periodic one-parameter group, an indefinite plane a positive square and a hyperbolic one.</p>
 <h2 id="summary">Summary</h2>
 <p>The Clifford algebra $\mathrm{Cl}(V, \mathfrak{Q})$ is a Lie algebra under the commutator $[x, y] = xy - yx$; the even part $\mathrm{Cl}^0$ is a Lie subalgebra, the parity grading satisfies $[\mathrm{Cl}^i, \mathrm{Cl}^j] \subseteq \mathrm{Cl}^{i+j}$, and every adjoint map $\operatorname{ad}_x$ is a derivation.</p>
-<p>The <strong>bivectors</strong> $\Phi(u \wedge v) = \tfrac{1}{4}(uv - vu)$ form a subspace $B_2$ of $\mathrm{Cl}^0$ of dimension $\binom{n}{2}$, and the map $\Phi$ is an isomorphism of Lie algebras from $\Lambda^2 V$ with its transported bracket onto $B_2$; equivalently, the bivectors with the commutator are isomorphic to the orthogonal Lie algebra $\mathrm{SO}(V, \mathfrak{Q})$. On the vectors the adjoint action is the defining representation, $[\Phi(x), w] = \digamma_{\mathrm{map}}(x)(w)$, so a bivector is an infinitesimal rotation in the plane of its two factors: vectors are directions, bivectors are infinitesimal rotations, and trivectors and higher multivectors complete the algebra. For elements pure of degrees $p$ and $q$ the commutator has degree at most $p + q$, falling to at most $p + q - 2$ whenever one of the two degrees is even; the leading term survives only when both degrees are odd, and it is twice the graded product.</p>
-<p>The square of a decomposable bivector is the scalar $\Phi(u \wedge v)^2 = -\tfrac{1}{4}\det G$, where $G$ is the Gram matrix of the form on the plane spanned by $u$ and $v$, and a bivector is decomposable exactly when its Clifford square is a scalar; in an orthogonal basis the scalar part of $\Phi(X)^2$ for $X = \sum c_{ij}e_i \wedge e_j$ is $-\tfrac{1}{4}\sum c_{ij}^2a_ia_j$. A definite plane therefore gives a negative square and an elliptic rotation, an indefinite plane a positive square and a hyperbolic one, and a degenerate plane square $0$, so that $1 + \Phi(u \wedge v)$ is a transvection.</p>
-<p>The invariant forms of the bivector Lie algebra are computed by the scalar part of the Clifford product: $\operatorname{tr}(\digamma_{\mathrm{map}}(X)\digamma_{\mathrm{map}}(Y)) = 8\,\mathrm{Sc}(\Phi(X)\Phi(Y))$ for bivectors $X, Y$, and since the Killing form of $\mathrm{SO}(V,\mathfrak{Q})$ is $\kappa = (n-2)\beta$ with $\beta$ the trace form, one has $\kappa(\digamma_{\mathrm{map}} X, \digamma_{\mathrm{map}} Y) = 8(n-2)\mathrm{Sc}(\Phi(X)\Phi(Y))$. In particular $\operatorname{tr}(\digamma_{\mathrm{map}}(X)^2) = -2\sum c_{ij}^2a_ia_j$, which is negative definite for the standard form and is the computation behind the negative definiteness of the trace form.</p>
+<p>The <strong>bivectors</strong> $\digamma_{\mathrm{clf}}(u \wedge v) = \tfrac{1}{4}(uv - vu)$ form a subspace $B_2$ of $\mathrm{Cl}^0$ of dimension $\binom{n}{2}$, and the map $\digamma_{\mathrm{clf}}$ is an isomorphism of Lie algebras from $\Lambda^2 V$ with its transported bracket onto $B_2$; equivalently, the bivectors with the commutator are isomorphic to the orthogonal Lie algebra $\mathrm{SO}(V, \mathfrak{Q})$. On the vectors the adjoint action is the defining representation, $[\digamma_{\mathrm{clf}}(x), w] = \digamma_{\mathrm{map}}(x)(w)$, so a bivector is an infinitesimal rotation in the plane of its two factors: vectors are directions, bivectors are infinitesimal rotations, and trivectors and higher multivectors complete the algebra. For elements pure of degrees $p$ and $q$ the commutator has degree at most $p + q$, falling to at most $p + q - 2$ whenever one of the two degrees is even; the leading term survives only when both degrees are odd, and it is twice the graded product.</p>
+<p>The square of a decomposable bivector is the scalar $\digamma_{\mathrm{clf}}(u \wedge v)^2 = -\tfrac{1}{4}\det G$, where $G$ is the Gram matrix of the form on the plane spanned by $u$ and $v$, and a bivector is decomposable exactly when its Clifford square is a scalar; in an orthogonal basis the scalar part of $\digamma_{\mathrm{clf}}(X)^2$ for $X = \sum c_{ij}e_i \wedge e_j$ is $-\tfrac{1}{4}\sum c_{ij}^2a_ia_j$. A definite plane therefore gives a negative square and an elliptic rotation, an indefinite plane a positive square and a hyperbolic one, and a degenerate plane square $0$, so that $1 + \digamma_{\mathrm{clf}}(u \wedge v)$ is a transvection.</p>
+<p>The invariant forms of the bivector Lie algebra are computed by the scalar part of the Clifford product: $\operatorname{tr}(\digamma_{\mathrm{map}}(X)\digamma_{\mathrm{map}}(Y)) = 8\,\mathrm{Sc}(\digamma_{\mathrm{clf}}(X)\digamma_{\mathrm{clf}}(Y))$ for bivectors $X, Y$, and since the Killing form of $\mathrm{SO}(V,\mathfrak{Q})$ is $\kappa = (n-2)\beta$ with $\beta$ the trace form, one has $\kappa(\digamma_{\mathrm{map}} X, \digamma_{\mathrm{map}} Y) = 8(n-2)\mathrm{Sc}(\digamma_{\mathrm{clf}}(X)\digamma_{\mathrm{clf}}(Y))$. In particular $\operatorname{tr}(\digamma_{\mathrm{map}}(X)^2) = -2\sum c_{ij}^2a_ia_j$, which is negative definite for the standard form and is the computation behind the negative definiteness of the trace form.</p>
 <p>The element generated by a bivector lies in $\mathrm{Cl}^0$, and its conjugation action is the corresponding rotation; this is the passage from the Lie algebra to the Clifford, Pin and Spin groups. In an odd-dimensional space the volume element is central, so the top-degree trivector commutes with every bivector; in the plane the product $e_1e_2$ squares to $-1$ for a definite form and to $+1$ for an indefinite one, and the element generated by the bivector is the trigonometric or the hyperbolic one accordingly.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -316,10 +316,10 @@ $$</p>
 </tr>
 <tr>
 <td>$B_2$</td>
-<td>Space of bivectors, image of $\Phi$</td>
+<td>Space of bivectors, image of $\digamma_{\mathrm{clf}}$</td>
 </tr>
 <tr>
-<td>$\Phi(u \wedge v) = \tfrac14(uv - vu)$</td>
+<td>$\digamma_{\mathrm{clf}}(u \wedge v) = \tfrac14(uv - vu)$</td>
 <td>Bivector map</td>
 </tr>
 <tr>

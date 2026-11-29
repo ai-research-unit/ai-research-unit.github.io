@@ -77,33 +77,33 @@
 <h2 id="the-two-two-sided-operators">The Two Two-Sided Operators</h2>
 <p><strong>Definition.</strong> For $a,b \in E$ the <strong>unsigned two-sided operator</strong> and the <strong>signed two-sided operator</strong> are the operators on $E$</p>
 <p>$$
-\Phi_{a,b}(X) = aXb, \qquad \mathrm{Sd}^{\alpha}_{a,b}(X) = a\,\alpha(X)\,b .
+\digamma_{\mathrm{tsd},a,b}(X) = aXb, \qquad \mathrm{Sd}^{\alpha}_{a,b}(X) = a\,\alpha(X)\,b .
 $$</p>
 <p><strong>Proposition (composition laws).</strong> For all $a,b,r,s \in E$,</p>
 <p>$$
-\boxed{\;\Phi_{a,b}\Phi_{r,s} = \Phi_{ar,sb}, \qquad \mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{r,s} = \mathrm{Sd}^{\alpha}_{a\alpha(r),\alpha(s)b}\;} .
+\boxed{\;\digamma_{\mathrm{tsd},a,b}\digamma_{\mathrm{tsd},r,s} = \digamma_{\mathrm{tsd},ar,sb}, \qquad \mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{r,s} = \mathrm{Sd}^{\alpha}_{a\alpha(r),\alpha(s)b}\;} .
 $$</p>
-<p><strong>Proof.</strong> $\Phi_{a,b}\Phi_{r,s}(X) = a(rXs)b = (ar)X(sb) = \Phi_{ar,sb}(X)$. For the signed case apply $\alpha$ in the middle: $\mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{r,s}(X) = a\alpha(r\alpha(X)s)b = a\alpha(s)\alpha(\alpha(X))\alpha(r)b = a\alpha(s)X\alpha(r)b$, so the composite is the signed two-sided operator with the pair $(a\alpha(r),\alpha(s)b)$. This is the twisted form of the unsigned rule $(a,b)(r,s)=(ar,sb)$, and it reduces to it when $\alpha=\mathrm{id}$.</p>
+<p><strong>Proof.</strong> $\digamma_{\mathrm{tsd},a,b}\digamma_{\mathrm{tsd},r,s}(X) = a(rXs)b = (ar)X(sb) = \digamma_{\mathrm{tsd},ar,sb}(X)$. For the signed case apply $\alpha$ in the middle: $\mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{r,s}(X) = a\alpha(r\alpha(X)s)b = a\alpha(s)\alpha(\alpha(X))\alpha(r)b = a\alpha(s)X\alpha(r)b$, so the composite is the signed two-sided operator with the pair $(a\alpha(r),\alpha(s)b)$. This is the twisted form of the unsigned rule $(a,b)(r,s)=(ar,sb)$, and it reduces to it when $\alpha=\mathrm{id}$.</p>
 <p><strong>Proposition (the signed two-sided operator is the unsigned one composed with $\alpha$).</strong> For all $a,b$,</p>
 <p>$$
-\boxed{\;\mathrm{Sd}^{\alpha}_{a,b} = \Phi_{a,b}\circ\alpha = \alpha\circ\Phi_{\alpha(a),\alpha(b)} , \qquad
-\Phi_{a,b} = \alpha\circ\mathrm{Sd}^{\alpha}_{\alpha(a),\alpha(b)} = \mathrm{Sd}^{\alpha}_{\alpha(a),\alpha(b)}\circ\alpha\;} .
+\boxed{\;\mathrm{Sd}^{\alpha}_{a,b} = \digamma_{\mathrm{tsd},a,b}\circ\alpha = \alpha\circ\digamma_{\mathrm{tsd},\alpha(a),\alpha(b)} , \qquad
+\digamma_{\mathrm{tsd},a,b} = \alpha\circ\mathrm{Sd}^{\alpha}_{\alpha(a),\alpha(b)} = \mathrm{Sd}^{\alpha}_{\alpha(a),\alpha(b)}\circ\alpha\;} .
 $$</p>
-<p><strong>Proof.</strong> $\Phi_{a,b}(\alpha(X)) = a\alpha(X)b = \mathrm{Sd}^{\alpha}_{a,b}(X)$, which is the first identity; $(\alpha\circ\Phi_{\alpha(a),\alpha(b)})(X) = \alpha(\alpha(a)X\alpha(b)) = a\alpha(X)b$ by the multiplicativity of $\alpha$, which is the second. Replacing $a,b$ by $\alpha(a),\alpha(b)$ in the first identity and composing with $\alpha$ gives the last, since $\alpha^2=\mathrm{id}$.</p>
+<p><strong>Proof.</strong> $\digamma_{\mathrm{tsd},a,b}(\alpha(X)) = a\alpha(X)b = \mathrm{Sd}^{\alpha}_{a,b}(X)$, which is the first identity; $(\alpha\circ\digamma_{\mathrm{tsd},\alpha(a),\alpha(b)})(X) = \alpha(\alpha(a)X\alpha(b)) = a\alpha(X)b$ by the multiplicativity of $\alpha$, which is the second. Replacing $a,b$ by $\alpha(a),\alpha(b)$ in the first identity and composing with $\alpha$ gives the last, since $\alpha^2=\mathrm{id}$.</p>
 <p><strong>Corollary (the sign on homogeneous elements).</strong> If $X$ is homogeneous then</p>
 <p>$$
-\boxed{\;\mathrm{Sd}^{\alpha}_{a,b}(X) = \varepsilon_X\,\Phi_{a,b}(X)\;} ,
+\boxed{\;\mathrm{Sd}^{\alpha}_{a,b}(X) = \varepsilon_X\,\digamma_{\mathrm{tsd},a,b}(X)\;} ,
 $$</p>
 <p>so the signed two-sided operator differs from the unsigned one by the parity sign of the element acted on; in particular the two agree on the fixed part of $\alpha$ and are opposite on the negated part.</p>
 <p><strong>Proof.</strong> $\alpha(X)=\varepsilon_X X$ for homogeneous $X$, so $a\alpha(X)b=\varepsilon_X aXb$.</p>
 <h2 id="invertibility-and-the-inner-conjugations">Invertibility and the Inner Conjugations</h2>
-<p><strong>Proposition.</strong> $\Phi_{a,b}$ is invertible if and only if $a$ and $b$ are invertible, and then $\Phi_{a,b}^{-1}=\Phi_{b^{-1},a^{-1}}$; $\mathrm{Sd}^{\alpha}_{a,b}$ is invertible if and only if $a$ and $b$ are invertible.</p>
-<p><strong>Proof.</strong> If $a,b$ are invertible, $\Phi_{b^{-1},a^{-1}}\Phi_{a,b}=\Phi_{b^{-1}a,ba^{-1}}=\Phi_{\mathrm{id},\mathrm{id}}=\mathrm{id}$ and likewise on the other side; if $\Phi_{a,b}$ is invertible, then $X \mapsto aXb$ is injective, which forces $a$ and $b$ to be injective: if $aX=0$ for some $X\neq0$ then $\Phi_{a,b}$ kills $Xb'$ for suitable $b'$, and similarly for $b$. The signed case follows from $\mathrm{Sd}^{\alpha}_{a,b}=\Phi_{a,b}\alpha$ and the invertibility of $\alpha$.</p>
-<p><strong>Definition.</strong> The <strong>inner conjugation</strong> of an invertible $a$ is $\Phi_{a,a^{-1}}$, also written $\mathrm{Ad}_a$; the <strong>signed inner conjugation</strong> is $\mathrm{Sd}^{\alpha}_{a,a^{-1}} = \mathrm{Ad}_a\circ\alpha$.</p>
+<p><strong>Proposition.</strong> $\digamma_{\mathrm{tsd},a,b}$ is invertible if and only if $a$ and $b$ are invertible, and then $\digamma_{\mathrm{tsd},a,b}^{-1}=\digamma_{\mathrm{tsd},b^{-1},a^{-1}}$; $\mathrm{Sd}^{\alpha}_{a,b}$ is invertible if and only if $a$ and $b$ are invertible.</p>
+<p><strong>Proof.</strong> If $a,b$ are invertible, $\digamma_{\mathrm{tsd},b^{-1},a^{-1}}\digamma_{\mathrm{tsd},a,b}=\digamma_{\mathrm{tsd},b^{-1}a,ba^{-1}}=\digamma_{\mathrm{tsd},\mathrm{id},\mathrm{id}}=\mathrm{id}$ and likewise on the other side; if $\digamma_{\mathrm{tsd},a,b}$ is invertible, then $X \mapsto aXb$ is injective, which forces $a$ and $b$ to be injective: if $aX=0$ for some $X\neq0$ then $\digamma_{\mathrm{tsd},a,b}$ kills $Xb'$ for suitable $b'$, and similarly for $b$. The signed case follows from $\mathrm{Sd}^{\alpha}_{a,b}=\digamma_{\mathrm{tsd},a,b}\alpha$ and the invertibility of $\alpha$.</p>
+<p><strong>Definition.</strong> The <strong>inner conjugation</strong> of an invertible $a$ is $\digamma_{\mathrm{tsd},a,a^{-1}}$, also written $\mathrm{Ad}_a$; the <strong>signed inner conjugation</strong> is $\mathrm{Sd}^{\alpha}_{a,a^{-1}} = \mathrm{Ad}_a\circ\alpha$.</p>
 <p><strong>Proposition.</strong> $\mathrm{Ad}_a$ is the inner automorphism of the algebra $E$ determined by $a$, and the signed inner conjugation is an automorphism of $E$; the group $\{\mathrm{Ad}_a : a \in E^{\times}\}$ is isomorphic to $E^{\times}/Z(E)^{\times}$, and its order-two automorphisms are the $\mathrm{Ad}_a$ with $a^2$ central.</p>
 <p><strong>Proof.</strong> $\mathrm{Ad}_a(XY) = aXYa^{-1} = (aXa^{-1})(aYa^{-1})$, so $\mathrm{Ad}_a$ is an automorphism with inverse $\mathrm{Ad}_{a^{-1}}$; the kernel of $a\mapsto\mathrm{Ad}_a$ is the centre $Z(E)$; $\mathrm{Ad}_a^2=\mathrm{Ad}_{a^2}$, which is the identity exactly when $a^2$ is central, and this is the criterion of <em>Algebras of Endomorphisms</em>.</p>
 <h2 id="summary">Summary</h2>
-<p>On $E = \operatorname{End}_F(V)$ the unsigned two-sided operator $\Phi_{a,b}(X)=aXb$ composes by $\Phi_{a,b}\Phi_{r,s}=\Phi_{ar,sb}$, and the signed two-sided operator $\mathrm{Sd}^{\alpha}_{a,b}(X)=a\alpha(X)b$, formed with the grade involution $\alpha$, composes by the twisted rule $\mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{r,s}=\mathrm{Sd}^{\alpha}_{a\alpha(r),\alpha(s)b}$; the two families are related by $\mathrm{Sd}^{\alpha}_{a,b}=\Phi_{a,b}\circ\alpha=\alpha\circ\Phi_{\alpha(a),\alpha(b)}$, and on a homogeneous element the signed two-sided operator is the unsigned one multiplied by the parity sign. Both are invertible exactly when $a$ and $b$ are, with $\Phi_{a,b}^{-1}=\Phi_{b^{-1},a^{-1}}$; the inner conjugations $\Phi_{a,a^{-1}}$ are the inner automorphisms of $E$, and the signed inner conjugations $\mathrm{Sd}^{\alpha}_{a,a^{-1}}=\mathrm{Ad}_a\circ\alpha$ are the composites of an inner automorphism with the grade involution. The reflections realised by the signed two-sided operators, the one-sided signed action, and the adjoint with respect to the trace pairing are the subjects of the three companion articles.</p>
+<p>On $E = \operatorname{End}_F(V)$ the unsigned two-sided operator $\digamma_{\mathrm{tsd},a,b}(X)=aXb$ composes by $\digamma_{\mathrm{tsd},a,b}\digamma_{\mathrm{tsd},r,s}=\digamma_{\mathrm{tsd},ar,sb}$, and the signed two-sided operator $\mathrm{Sd}^{\alpha}_{a,b}(X)=a\alpha(X)b$, formed with the grade involution $\alpha$, composes by the twisted rule $\mathrm{Sd}^{\alpha}_{a,b}\mathrm{Sd}^{\alpha}_{r,s}=\mathrm{Sd}^{\alpha}_{a\alpha(r),\alpha(s)b}$; the two families are related by $\mathrm{Sd}^{\alpha}_{a,b}=\digamma_{\mathrm{tsd},a,b}\circ\alpha=\alpha\circ\digamma_{\mathrm{tsd},\alpha(a),\alpha(b)}$, and on a homogeneous element the signed two-sided operator is the unsigned one multiplied by the parity sign. Both are invertible exactly when $a$ and $b$ are, with $\digamma_{\mathrm{tsd},a,b}^{-1}=\digamma_{\mathrm{tsd},b^{-1},a^{-1}}$; the inner conjugations $\digamma_{\mathrm{tsd},a,a^{-1}}$ are the inner automorphisms of $E$, and the signed inner conjugations $\mathrm{Sd}^{\alpha}_{a,a^{-1}}=\mathrm{Ad}_a\circ\alpha$ are the composites of an inner automorphism with the grade involution. The reflections realised by the signed two-sided operators, the one-sided signed action, and the adjoint with respect to the trace pairing are the subjects of the three companion articles.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -130,7 +130,7 @@ $$</p>
 <td>the sign of a homogeneous $X$, $+1$ or $-1$</td>
 </tr>
 <tr>
-<td>$\Phi_{a,b}(X)=aXb$</td>
+<td>$\digamma_{\mathrm{tsd},a,b}(X)=aXb$</td>
 <td>the unsigned two-sided operator</td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@ $$</p>
 <td>the signed two-sided operator</td>
 </tr>
 <tr>
-<td>$\Phi_{a,b}\Phi_{r,s}=\Phi_{ar,sb}$</td>
+<td>$\digamma_{\mathrm{tsd},a,b}\digamma_{\mathrm{tsd},r,s}=\digamma_{\mathrm{tsd},ar,sb}$</td>
 <td>the composition law</td>
 </tr>
 <tr>
@@ -146,7 +146,7 @@ $$</p>
 <td>the signed composition law</td>
 </tr>
 <tr>
-<td>$\mathrm{Ad}_a=\Phi_{a,a^{-1}}$</td>
+<td>$\mathrm{Ad}_a=\digamma_{\mathrm{tsd},a,a^{-1}}$</td>
 <td>the inner conjugation</td>
 </tr>
 </tbody>

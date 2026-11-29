@@ -225,18 +225,18 @@ $$</p>
 <p><strong>Worked example.</strong> For $a=\operatorname{diag}(1,2,4)$ the adjoint has rank $6$ and kernel the diagonal matrices, of dimension $3$. The image is the six-dimensional space of matrices with zero diagonal, the span of the six off-diagonal units. The element $a$ is regular semisimple: its centraliser is the diagonal torus, and the derivation reaches every off-diagonal direction. For $a=I$ the adjoint is zero and the kernel is the whole algebra.</p>
 <p><strong>The biquaternion case.</strong> For $M_2(\mathbb{C})$ the same theorem gives $\operatorname{Der}(M_2)\cong\mathfrak{sl}_2(\mathbb{C})$, of dimension $3$. The passage from $n=2$ to $n=3$ raises the derivation dimension from $3$ to $8$.</p>
 <h2 id="the-automorphisms">The Automorphisms</h2>
-<p><strong>Definition.</strong> An <strong>automorphism</strong> of $M_3$ is an invertible linear map $\Phi$ with $\Phi(XY)=\Phi(X)\Phi(Y)$.</p>
+<p><strong>Definition.</strong> An <strong>automorphism</strong> of $M_3$ is an invertible linear map $\digamma_{\mathrm{cnj}}$ with $\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(X)\digamma_{\mathrm{cnj}}(Y)$.</p>
 <p><strong>Theorem (Skolem–Noether).</strong> Every automorphism of $M_3(\mathbb{C})$ is inner:</p>
 <p>$$
 \operatorname{Aut}(M_3)\cong PGL_3(\mathbb{C})=GL_3(\mathbb{C})/\mathbb{C}^\times I,
 \qquad
 \dim_\mathbb{C}=8.
 $$</p>
-<p><strong>Proof.</strong> The automorphism sends the matrix units to a complete system of $3\times3$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\Phi(X)=SXS^{-1}$ for some $S\in GL_3$, and $S$ is determined up to a scalar by the centre theorem. The group is $PGL_3$, of dimension $9-1=8$.</p>
-<p><strong>The inner automorphisms.</strong> The conjugation $\Phi_S(X)=SXS^{-1}$ is an automorphism for every $S\in GL_3$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\Phi_S$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_3$.</p>
+<p><strong>Proof.</strong> The automorphism sends the matrix units to a complete system of $3\times3$ matrix units. By the Skolem–Noether theorem for central simple algebras, any two complete systems of matrix units are conjugate by an invertible matrix. Hence $\digamma_{\mathrm{cnj}}(X)=SXS^{-1}$ for some $S\in GL_3$, and $S$ is determined up to a scalar by the centre theorem. The group is $PGL_3$, of dimension $9-1=8$.</p>
+<p><strong>The inner automorphisms.</strong> The conjugation $\digamma_{\mathrm{cnj},S}(X)=SXS^{-1}$ is an automorphism for every $S\in GL_3$. It preserves the trace, the determinant, the characteristic polynomial, the rank and the Jordan type. The kernel of $S\mapsto\digamma_{\mathrm{cnj},S}$ is the centre $\mathbb{C}^\times I$, so the automorphism group is $PGL_3$.</p>
 <p><strong>There are no complex-linear outer automorphisms.</strong> The "outer" operations that appear in the theory are not complex-linear automorphisms:</p>
 <ul>
-<li>the <strong>transpose</strong> $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\Phi(XY)=\Phi(Y)\Phi(X)$;</li>
+<li>the <strong>transpose</strong> $X\mapsto X^{\mathsf T}$ is an anti-automorphism, $\digamma_{\mathrm{cnj}}(XY)=\digamma_{\mathrm{cnj}}(Y)\digamma_{\mathrm{cnj}}(X)$;</li>
 <li>the <strong>conjugate transpose</strong> $X\mapsto X^*$ is a conjugate-linear anti-automorphism;</li>
 <li>the <strong>entrywise conjugation</strong> $X\mapsto\bar X$ is a conjugate-linear automorphism.</li>
 </ul>
@@ -257,7 +257,7 @@ $$</p>
 <p>$$
 L_{a}R_{a^{-1}}(X)=aXa^{-1}
 $$</p>
-<p>is the inner automorphism $\Phi_a$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners; it permutes the spectral lines only when $a$ is diagonal in the frame.</p>
+<p>is the inner automorphism $\digamma_{\mathrm{cnj},a}$. On the corners, it sends $A_{rs}$ to a linear combination of the corners $A_{il}$ with coefficients $a_{ir}(a^{-1})_{sl}$. The inner automorphism preserves the trace and the determinant but not the individual corners; it permutes the spectral lines only when $a$ is diagonal in the frame.</p>
 <p><strong>The two-sided operator and the coarse Peirce table.</strong> For the rank-two split with $\Pi=Q$, the two-sided operator with block-diagonal $a,b$ preserves the four corners; the two-sided operator with off-diagonal $a$ or $b$ mixes the corners. The mass block $uv$ is carried to the corner determined by the row of $a$ and the column of $b$.</p>
 <p><strong>The operators span the endomorphisms.</strong> The two-sided operators $L_{a}R_{b}$ span the space of linear maps $X\mapsto aXb$: the nine-by-nine matrix $a\otimes b^{\mathsf T}$ ranges over a space of dimension $81$, which is the whole $\operatorname{End}(M_3)$. The left and right multiplications alone span the subspace of maps that move only one index, of dimension $18$; the two-sided operators add the mixed moves.</p>
 <h2 id="summary">Summary</h2>

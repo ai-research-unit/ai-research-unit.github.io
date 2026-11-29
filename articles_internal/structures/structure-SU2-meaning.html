@@ -87,7 +87,7 @@ L(\mathfrak{k})\oplus R(\mathfrak{k})=\mathfrak{so}(4),\qquad
 \mathrm{ad}(\mathfrak{k})=\mathfrak{su}(3)\cap\mathfrak{so}(4)\;}
 $$</p>
 <p>with $\mathfrak{k}=\mathrm{span}_{\mathbb{R}}(\vec e_x,\vec e_y,\vec e_z)$ the vector part and $\ell$ the length of <em>Operators Acting on Two Sides</em>. The three addresses are the left multiplication, the right multiplication and the derivation. The first two are transverse to the octet; the third is the octet's rotation subalgebra, the $\mathfrak{so}(3)$ that the $\mathrm{SU}(3)$ note already isolated as its $\mathfrak{k}$.</p>
-<p><strong>What the word "rotor" adds.</strong> The group is the group of the rotor: an element is $\tilde u=\cos\tfrac{\varphi}{2}+\sin\tfrac{\varphi}{2}\vec u$ with $\vec u$ a unit real axis, and it acts on the vector part by the sandwich, turning it through the whole angle $\varphi$. The three addresses are three ways of saying "the rotor acts": on the left, on the right, and on both sides at once. The name $\mathrm{SU}(2)$ is the name of the group; the element is the rotor; the address says which operator.</p>
+<p><strong>What the word "rotor" adds.</strong> The group is the group of the rotor: an element is $\tilde u=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u$ with $\vec u$ a unit real axis, and it acts on the vector part by the sandwich, turning it through the whole angle $\theta_{\mathrm{axr}}$. The three addresses are three ways of saying "the rotor acts": on the left, on the right, and on both sides at once. The name $\mathrm{SU}(2)$ is the name of the group; the element is the rotor; the address says which operator.</p>
 <p><strong>Why the statement is needed.</strong> Three sentences of the corpus point at this group and none of them assembles it. The naming rule of <code>SU2-migration</code> fixes the word and refuses the matrix display. <em>The Spin Group via $4\times4$ Real Matrices</em> computes the left-regular display and warns that the group is $S^3$ and not a set of matrices. <em>The Endomorphisms of the Biquaternion Algebra</em> proves that the derivations are inner and of complex dimension three. This note joins the three: the algebra carries the group, the left and right regular families carry it into $\mathrm{End}_{\mathbb{C}}(\mathbb{B})$, and the derivations are its diagonal.</p>
 <p><strong>What is claimed, and what is not.</strong> Claimed: the three copies exist, their dimensions are three, their lengths are $1,1,2$, their bracket constants are $2\varepsilon_{abc}$ with the sign reversed on the right, and every statement below is verified numerically. Not claimed: that weak isospin is derived. The group is the group of the spatial rotations; it does not commute with the boosts, and §<em>The Boundary</em> states the consequence.</p>
 <h2 id="the-carrier-the-words-and-the-two-conditions">The Carrier, the Words, and the Two Conditions</h2>
@@ -126,13 +126,13 @@ $$</p>
 \mathrm{SU}(2)=\{u:u^{*}u=e_t,\ \langle u\rangle_{\natural}=e_t\}=\{\tilde u\in\mathbb{H}:\langle\tilde u\rangle_{\natural}=1\}=S^3,
 $$</p>
 <p>by the norm map with kernel $\mathrm{SU}(2)$: real dimension three. The second description is the corpus's, the unit real quaternions; the first is the one the operator level repeats. They are the same group, and the real slice and the determinant condition agree coefficient by coefficient.</p>
-<p><strong>The rotor, and half the angle.</strong> For a unit real axis $\vec u$ and a real angle $\varphi$ put $\tilde u=\cos\tfrac{\varphi}{2}+\sin\tfrac{\varphi}{2}\vec u$. Three statements, and they must not be mixed:</p>
+<p><strong>The rotor, and half the angle.</strong> For a unit real axis $\vec u$ and a real angle $\theta_{\mathrm{axr}}$ put $\tilde u=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u$. Three statements, and they must not be mixed:</p>
 <ul>
-<li>the sandwich $\mathrm{Sd}_{\tilde u}(\vec v)=\tilde u\vec v\tilde u^{*}$ turns the vector part through the angle $\varphi$ about $\vec u$, and it is the rotation, verified against Rodrigues;</li>
-<li>the left multiplication $L_{\tilde u}$ has the two eigenvalues $e^{-i\varphi/2}$ and $e^{+i\varphi/2}$, each twice, so its blocks carry half the angle;</li>
+<li>the sandwich $\mathrm{Sd}_{\tilde u}(\vec v)=\tilde u\vec v\tilde u^{*}$ turns the vector part through the angle $\theta_{\mathrm{axr}}$ about $\vec u$, and it is the rotation, verified against Rodrigues;</li>
+<li>the left multiplication $L_{\tilde u}$ has the two eigenvalues $e^{-i\theta_{\mathrm{axr}}/2}$ and $e^{+i\theta_{\mathrm{axr}}/2}$, each twice, so its blocks carry half the angle;</li>
 <li>neither statement is a statement about the other map, and §<em>What the Left Copy Does</em> says where each one lives.</li>
 </ul>
-<p><strong>One sentence the level forbids.</strong> "The rotor turns the vector part by half its angle" is false: the vector part moves by the whole $\varphi$ under the sandwich, and $L_{\tilde u}$ does not even preserve it. The half angle is real, and it is paid for by the carrier on which the multiplication is read.</p>
+<p><strong>One sentence the level forbids.</strong> "The rotor turns the vector part by half its angle" is false: the vector part moves by the whole $\theta_{\mathrm{axr}}$ under the sandwich, and $L_{\tilde u}$ does not even preserve it. The half angle is real, and it is paid for by the carrier on which the multiplication is read.</p>
 <h2 id="three-addresses-one-group">Three Addresses, One Group</h2>
 <p><strong>The table.</strong> Each row is a real three-dimensional subspace of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, closed under the bracket, isomorphic to $\mathfrak{su}(2)$.</p>
 <div class="table-scroll"><table>
@@ -203,13 +203,13 @@ $$</p>
 <p><strong>The floor of two, and why it does not apply.</strong> The $\mathrm{SU}(3)$ note proves that no single word lies in $\mathfrak{su}(3)$, because a single word that kills the unit has rank at most one and the corner has no rank-one element. The hypothesis of that theorem is the condition $Xe_t=0$, and $L_a$ violates it at the first test, $L_a(e_t)=a$. So the floor of two is a floor on the corner of $\mathfrak{su}(4)$ and not on $\mathfrak{su}(4)$, and the two copies that escape the corner pay nothing.</p>
 <p><strong>What the copy commutes with.</strong> Every left multiplication commutes with every right multiplication, $[L_a,R_b]=0$, and the double centraliser theorem of <em>The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure</em> says that the commutant of one family is the other. Two consequences, and both are physical. The left copy is the algebra acting on itself, so it acts on every $\mathbb{B}$-module by multiplication, with no obstruction and no length to pay. And it is not $\mathbb{B}$-linear in the sense of the corner: the $\mathbb{B}$-linear maps of $\mathbb{B}$ are the right multiplications, and a left multiplication is one of them only at a central scalar, so $\mathfrak{su}(2)_L\cap R(\mathbb{B})=0$. The $\mathrm{SU}(3)$ note's boundary paragraph and this one are the same statement seen from two sides.</p>
 <h2 id="what-the-left-copy-does">What the Left Copy Does</h2>
-<p><strong>The spectrum.</strong> For $\tilde u=\cos\tfrac{\varphi}{2}+\sin\tfrac{\varphi}{2}\vec u$ the left multiplication is a real orthogonal matrix of determinant one with spectrum $\{e^{-i\varphi/2},e^{+i\varphi/2}\}$, each eigenvalue twice. The determinant is one at every rotor, $L(\mathrm{SU}(2))\subset\mathrm{SU}(4)$ as well as inside $\mathrm{SO}(4)$, and the two inclusions are the same statement read over $\mathbb{C}$ and over $\mathbb{R}$.</p>
+<p><strong>The spectrum.</strong> For $\tilde u=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u$ the left multiplication is a real orthogonal matrix of determinant one with spectrum $\{e^{-i\theta_{\mathrm{axr}}/2},e^{+i\theta_{\mathrm{axr}}/2}\}$, each eigenvalue twice. The determinant is one at every rotor, $L(\mathrm{SU}(2))\subset\mathrm{SU}(4)$ as well as inside $\mathrm{SO}(4)$, and the two inclusions are the same statement read over $\mathbb{C}$ and over $\mathbb{R}$.</p>
 <p><strong>The half angle, on the ideal.</strong> Let $\Pi_{\mathrm{id},+}(\vec u)=\tfrac12(e_t+i\vec u)$ be the Peirce idempotent of the axis and $S_+(\vec u)=\mathbb{B}\Pi_{\mathrm{id},+}(\vec u)$ the minimal left ideal it generates, of complex dimension two. In the basis $(\Pi_{\mathrm{id},+},\vec e_x\Pi_{\mathrm{id},+})$ — the axis is $\vec e_z$ here — the left multiplication is diagonal,</p>
 <p>$$
-L_{\tilde u}\big|_{S_+}=\operatorname{diag}\bigl(e^{-i\varphi/2},\,e^{+i\varphi/2}\bigr)\in\mathrm{SU}(2),
+L_{\tilde u}\big|_{S_+}=\operatorname{diag}\bigl(e^{-i\theta_{\mathrm{axr}}/2},\,e^{+i\theta_{\mathrm{axr}}/2}\bigr)\in\mathrm{SU}(2),
 $$</p>
 <p>of determinant one and of unit columns. This is the carrier that the electroweak section calls the doublet, and the phase is the whole content of the half angle.</p>
-<p><strong>What the left copy does not do.</strong> It does not preserve the vector part: $L_{\vec e_z}(e_t)=\vec e_z$, and at the axis itself $L_{\tilde u}(\vec u)=\cos\tfrac{\varphi}{2}\vec u-\sin\tfrac{\varphi}{2}e_t$, a Hermitian component that no rotation produces. So the left copy carries the spinor and not the triplet, and the sentences that mix the two maps are the error that <code>SU2-migration</code> was written to remove.</p>
+<p><strong>What the left copy does not do.</strong> It does not preserve the vector part: $L_{\vec e_z}(e_t)=\vec e_z$, and at the axis itself $L_{\tilde u}(\vec u)=\cos\tfrac{\theta_{\mathrm{axr}}}{2}\vec u-\sin\tfrac{\theta_{\mathrm{axr}}}{2}e_t$, a Hermitian component that no rotation produces. So the left copy carries the spinor and not the triplet, and the sentences that mix the two maps are the error that <code>SU2-migration</code> was written to remove.</p>
 <p><strong>The carrier, not the space.</strong> The left copy is one operator family and it acts on many carriers: it does not fix the line $\mathbb{R}e_t$, since $L_{\tilde u}(e_t)=\tilde u$; on $S_+(\vec u)$, one per axis, it is the half-angle phase; on the algebra as a whole it is irreducible, by the left-ideal argument of <em>The Spin Group via $4\times4$ Real Matrices</em>. A statement about the copy must therefore name the carrier, and the corpus does so at every use.</p>
 <h2 id="the-right-copy-is-an-anti-homomorphism">The Right Copy Is an Anti-Homomorphism</h2>
 <p><strong>The law.</strong> Right multiplication reverses the order, $R_aR_b=R_{ba}$, and therefore</p>
@@ -364,15 +364,15 @@ $$</p>
 <td>$100$ of $100$</td>
 </tr>
 <tr>
-<td>$\mathrm{Ad}$ rotation by the whole angle, trace of the $B_V$ block $1+2\cos\varphi$</td>
+<td>$\mathrm{Ad}$ rotation by the whole angle, trace of the $B_V$ block $1+2\cos\theta_{\mathrm{axr}}$</td>
 <td>$&lt;10^{-15}$</td>
 </tr>
 <tr>
-<td>spectrum of $L_{\tilde u}$: $e^{\pm i\varphi/2}$, each twice</td>
+<td>spectrum of $L_{\tilde u}$: $e^{\pm i\theta_{\mathrm{axr}}/2}$, each twice</td>
 <td>exact</td>
 </tr>
 <tr>
-<td>$L_{\tilde u}$ on $S_+$: $\operatorname{diag}(e^{-i\varphi/2},e^{+i\varphi/2})$, determinant $1$</td>
+<td>$L_{\tilde u}$ on $S_+$: $\operatorname{diag}(e^{-i\theta_{\mathrm{axr}}/2},e^{+i\theta_{\mathrm{axr}}/2})$, determinant $1$</td>
 <td>$&lt;10^{-8}$</td>
 </tr>
 <tr>

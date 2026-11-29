@@ -481,7 +481,7 @@ $$</p>
 <h3 id="the-root-system-of-type-math391">The Root System of Type $A_{n-1}$</h3>
 <p><strong>The roots are the differences of the diagonal functionals,</strong></p>
 <p>$$
-\Phi=\{\varepsilon_{i}-\varepsilon_{j}:i\neq j\},\qquad |\Phi|=n(n-1),\qquad |\Phi^{+}|=\frac{n(n-1)}{2},
+\digamma_{\mathrm{rtsys}}=\{\varepsilon_{i}-\varepsilon_{j}:i\neq j\},\qquad |\digamma_{\mathrm{rtsys}}|=n(n-1),\qquad |\digamma_{\mathrm{rtsys}}^{+}|=\frac{n(n-1)}{2},
 $$</p>
 <p>and $E_{ij}$ spans the root space of $\varepsilon_{i}-\varepsilon_{j}$, because $[H,E_{ij}]=(c_{i}-c_{j})E_{ij}$ for $H=\operatorname{diag}(c_{1},\dots,c_{n})$.</p>
 <p><strong>The simple roots are the consecutive differences $\alpha_{i}=\varepsilon_{i}-\varepsilon_{i+1}$, and the positive roots are the partial sums $\alpha_{i}+\alpha_{i+1}+\cdots+\alpha_{j-1}$.</strong> The number of positive roots is the number of intervals, $\binom{n}{2}$.</p>
@@ -499,12 +499,12 @@ $$</p>
 <h3 id="the-weight-spaces">The Weight Spaces</h3>
 <p><strong>The adjoint module has weight $0$ of multiplicity $n-1$ and each root of multiplicity $1$.</strong></p>
 <p>$$
-\mathfrak{sl}_n=\mathfrak{h}\oplus\bigoplus_{\alpha\in\Phi}\mathfrak{g}_{\alpha},\qquad n^{2}-1=(n-1)+n(n-1).
+\mathfrak{sl}_n=\mathfrak{h}\oplus\bigoplus_{\alpha\in\digamma_{\mathrm{rtsys}}}\mathfrak{g}_{\alpha},\qquad n^{2}-1=(n-1)+n(n-1).
 $$</p>
 <p><strong>The standard module has $n$ weights of multiplicity one,</strong> the functionals $\varepsilon_{1},\dots,\varepsilon_{n}$, and after projecting off the diagonal direction they are the vertices of a regular $(n-1)$-simplex: $n$ points, mutually equidistant, centred at the origin. At $n=2$ the simplex is a segment, at $n=3$ a triangle, at $n=4$ a tetrahedron.</p>
 <p><strong>The Weyl dimension formula gives every irreducible module,</strong></p>
 <p>$$
-\dim V_{\lambda}=\prod_{\alpha\in\Phi^{+}}\frac{\langle\lambda+\rho,\alpha^{\vee}\rangle}{\langle\rho,\alpha^{\vee}\rangle}=\prod_{1\le i&lt;j\le n}\frac{\lambda_{i}-\lambda_{j}+j-i}{j-i},
+\dim V_{\lambda}=\prod_{\alpha\in\digamma_{\mathrm{rtsys}}^{+}}\frac{\langle\lambda+\rho,\alpha^{\vee}\rangle}{\langle\rho,\alpha^{\vee}\rangle}=\prod_{1\le i&lt;j\le n}\frac{\lambda_{i}-\lambda_{j}+j-i}{j-i},
 $$</p>
 <p>with $\lambda=\sum a_{k}\omega_{k}$ and $\rho$ the half-sum of the positive roots. The small values at $n=4$ are $1,4,6,4,10,15,20$, as in the previous article.</p>
 <p><strong>The two basic modules are the standard one and its dual,</strong> of dimensions $n$ each; they are non-isomorphic for $n\ge2$ and exchanged by the diagram automorphism when $n\ge3$.</p>

@@ -102,7 +102,7 @@
 <h2 id="the-dictionary-and-the-two-sides">The Dictionary and the Two Sides</h2>
 <h3 id="the-base-the-star-and-the-real-half">The Base, the Star and the Real Half</h3>
 <p><strong>What is taken as known.</strong> The base, the six subspaces and the four conjugations are <em>Algebra and Element Conventions</em>. The $2\times2$ image and its forcing are <em>$M_2(\mathbb{C})$ Pauli Representation</em>. The two-sided operator and its kernel are <em>The Hermitian Pair of Operators Acting on Two Sides</em>. The identification of the left and the right families with $\mathbb{B}_L$ and its commutant is <em>Families of Matrix Representations</em>, §<em>The Two Sides</em> and §<em>What the Laws Give the Two Families</em>. The identity $[\vec e_j,\tilde Q]=2\,\vec e_j\times\vec Q$ is <em>Left and Right Actions of Operators</em>, §<em>The Commutator of a Unit with an Element</em>. None of these is reproved here.</p>
-<p><strong>The one fact used throughout.</strong> The star is the dagger, $\mathsf{M}_2(\tilde Q^{*})=\mathsf{M}_2(\tilde Q)^{\dagger}$, so the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ is the algebra name of $\mathfrak{u}(2)$, and the real pure quaternions $\mathbb{B}_{\Phi}\cap\mathbb{B}_{V}$ are the algebra name of $\mathfrak{su}(2)$ (<em>$\mathfrak{su}(2)$, $\mathfrak{su}(n)$ and the Anti-Hermitian Question in Biquaternion Language</em>, §<em>$\mathfrak{su}(2)$ as a Subspace of the Algebra</em>).</p>
+<p><strong>The one fact used throughout.</strong> The star is the dagger, $\mathsf{M}_2(\tilde Q^{*})=\mathsf{M}_2(\tilde Q)^{\dagger}$, so the anti-Hermitian subspace $\mathbb{B}_{\digamma_{\mathrm{rotn}}}$ is the algebra name of $\mathfrak{u}(2)$, and the real pure quaternions $\mathbb{B}_{\digamma_{\mathrm{rotn}}}\cap\mathbb{B}_{V}$ are the algebra name of $\mathfrak{su}(2)$ (<em>$\mathfrak{su}(2)$, $\mathfrak{su}(n)$ and the Anti-Hermitian Question in Biquaternion Language</em>, §<em>$\mathfrak{su}(2)$ as a Subspace of the Algebra</em>).</p>
 <p><strong>The carrier of the rotations is the real half.</strong> A rotation of $\mathbb{R}^{4}$ is a real-linear map, so its carrier is $\mathbb{B}_{H}$, the four real dimensions of the algebra, and the unit quaternions acting on it are</p>
 <p>$$
 S^{3}=\bigl\{\tilde u\in\mathbb{B}_{H}:\tilde u\,\tilde u^{\natural}=e_t\bigr\}.
@@ -154,24 +154,24 @@ $$</p>
 <h3 id="the-two-sided-action">The Two-Sided Action</h3>
 <p><strong>The action and its law.</strong> For unit quaternions $\tilde q,\tilde p$ the map</p>
 <p>$$
-\Phi_{(\tilde q,\tilde p)}(x)=\tilde q\,x\,\tilde p^{\natural}
+\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}(x)=\tilde q\,x\,\tilde p^{\natural}
 $$</p>
 <p>is a rotation of $\mathbb{B}_{H}\cong\mathbb{R}^{4}$. It is orthogonal of determinant one, to $8.9\times10^{-16}$ on one hundred random unit pairs, and it is a homomorphism from $S^{3}\times S^{3}$ onto $\mathrm{SO}(4)$.</p>
-<p><strong>Bilinear, of one degree in each versor.</strong> Each entry of the matrix of $\Phi_{(\tilde q,\tilde p)}$ is quadratic in the eight components, of degree one in the four components of $\tilde q$ and one in the four of $\tilde p$. This is the letters' form of the statement that the pair is a tensor product of two defining representations: the left versor acts on one slot and the right versor on the other, every entry is a sum of products that take one coefficient from each, and no entry is a function of one versor alone.</p>
-<p><strong>The kernel.</strong> The map is unchanged by $(\tilde q,\tilde p)\mapsto(-\tilde q,-\tilde p)$, exactly, on one hundred pairs, and this is the whole kernel: the equation $\Phi e_t=e_t$ reads $\tilde q=\tilde p$, and the map is then the conjugation by $\tilde q$, which is the identity only for the two central units. So</p>
+<p><strong>Bilinear, of one degree in each versor.</strong> Each entry of the matrix of $\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}$ is quadratic in the eight components, of degree one in the four components of $\tilde q$ and one in the four of $\tilde p$. This is the letters' form of the statement that the pair is a tensor product of two defining representations: the left versor acts on one slot and the right versor on the other, every entry is a sum of products that take one coefficient from each, and no entry is a function of one versor alone.</p>
+<p><strong>The kernel.</strong> The map is unchanged by $(\tilde q,\tilde p)\mapsto(-\tilde q,-\tilde p)$, exactly, on one hundred pairs, and this is the whole kernel: the equation $\digamma_{\mathrm{rotn}} e_t=e_t$ reads $\tilde q=\tilde p$, and the map is then the conjugation by $\tilde q$, which is the identity only for the two central units. So</p>
 <p>$$
 \mathrm{SO}(4)\cong\bigl(S^{3}\times S^{3}\bigr)/\{\pm(e_t,e_t)\},
 $$</p>
 <p>which is the other article's quotient in letters. The sign is the sign of a quaternion and not of a rotation, and that is the whole content of the double cover at $n=4$.</p>
 <h3 id="the-kernel-and-the-diagonal">The Kernel and the Diagonal</h3>
-<p><strong>The diagonal is the rotor.</strong> Put $\tilde q=\tilde p=\tilde u$. Then $\Phi_{(\tilde u,\tilde u)}(x)=\tilde u\,x\,\tilde u^{-1}$, the conjugation, which fixes $e_t$ and acts on $\mathbb{B}_{V}$ by the Rodrigues matrix</p>
+<p><strong>The diagonal is the rotor.</strong> Put $\tilde q=\tilde p=\tilde u$. Then $\digamma_{\mathrm{rotn},(\tilde u,\tilde u)}(x)=\tilde u\,x\,\tilde u^{-1}$, the conjugation, which fixes $e_t$ and acts on $\mathbb{B}_{V}$ by the Rodrigues matrix</p>
 <p>$$
 \tilde u\,x\,\tilde u^{-1}=x\ \ (x\in\mathbb{B}_{C}),\qquad
 \bigl[\tilde u\,\vec x\,\tilde u^{-1}\bigr]_{\mathbb{B}_{V}}
 =\bigl(q_t^{2}-\lvert\vec q_{V}\rvert^{2}\bigr)\vec x+2(\vec q_{V}\cdot\vec x)\,\vec q_{V}+2q_t\,\vec q_{V}\times\vec x .
 $$</p>
 <p>Both statements are symbolic identities, exact. This is the corpus's rotor, and it is the diagonal copy of $S^{3}$ inside $S^{3}\times S^{3}$.</p>
-<p><strong>The diagonal is the stabiliser of a point.</strong> The equation $\Phi_{(\tilde q,\tilde p)}e_t=e_t$ reads $\tilde q\tilde p^{\natural}=e_t$, that is $\tilde q=\tilde p$. So the stabiliser of the point $e_t$ of $S^{3}$ is exactly the diagonal, and</p>
+<p><strong>The diagonal is the stabiliser of a point.</strong> The equation $\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}e_t=e_t$ reads $\tilde q\tilde p^{\natural}=e_t$, that is $\tilde q=\tilde p$. So the stabiliser of the point $e_t$ of $S^{3}$ is exactly the diagonal, and</p>
 <p>$$
 \mathrm{SO}(4)/S^{3}_{\mathrm{diag}}\cong S^{3},\qquad 6-3=3 .
 $$</p>
@@ -179,8 +179,8 @@ $$</p>
 <p><strong>What the diagonal is not.</strong> It is not the set of pairs with $\tilde q=\tilde p^{\natural}$, and it is not the set with $\tilde p=e_t$. The first set is the other isoclinic sphere, read with a conjugation, and the second is a single copy of the left multiplications.</p>
 <h3 id="the-two-angles-and-the-chart">The Two Angles and the Chart</h3>
 <p><strong>The polar form.</strong> Every unit quaternion is $\tilde u=\cos\tfrac{\theta}{2}\,e_t+\sin\tfrac{\theta}{2}\,\vec n$ with $0\le\theta\le\pi$ and $\vec n$ a unit vector of $\mathbb{B}_{V}\cap\mathbb{B}_{H}$. The angle of the versor is $\theta$ and the angle of the rotation it generates is $2\theta$; the half is the double cover.</p>
-<p><strong>The two angles of a rotation.</strong> For the pair, the two angles of the rotation $\Phi_{(\tilde q,\tilde p)}$ are the sum and the difference of the two half-angles of the two versors (<em>Four-Dimensional Rotations</em>, §<em>The Angles of a General Rotation</em>). So the paper's "two angles" are the two polar angles of the two versors, and the biquaternion description needs no more than that.</p>
-<p><strong>The six Euler angles are a chart.</strong> The other article writes each factor in three Euler angles, six in all, and calls them the double Euler angles. In letters this is a chart on $S^{3}\times S^{3}$: six coordinates for six dimensions, carrying the coordinate singularities that every Euler chart carries. The two phases of the matrix element, $e^{-im\varphi}$ and $e^{-im'\psi}$, live on the chart; the reduced element does not, because it is a function of the angle alone.</p>
+<p><strong>The two angles of a rotation.</strong> For the pair, the two angles of the rotation $\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}$ are the sum and the difference of the two half-angles of the two versors (<em>Four-Dimensional Rotations</em>, §<em>The Angles of a General Rotation</em>). So the paper's "two angles" are the two polar angles of the two versors, and the biquaternion description needs no more than that.</p>
+<p><strong>The six Euler angles are a chart.</strong> The other article writes each factor in three Euler angles, six in all, and calls them the double Euler angles. In letters this is a chart on $S^{3}\times S^{3}$: six coordinates for six dimensions, carrying the coordinate singularities that every Euler chart carries. The two phases of the matrix element, $e^{-im\theta_{\mathrm{axr}}}$ and $e^{-im'{\theta_{\mathrm{axr}}'}}$, live on the chart; the reduced element does not, because it is a function of the angle alone.</p>
 <h2 id="what-the-matrix-element-becomes">What the Matrix Element Becomes</h2>
 <h3 id="spin-one-half-the-versor-itself">Spin One Half: the Versor Itself</h3>
 <p><strong>The defining representation is the left multiplication.</strong> The spinor is the algebra read as a left module, two complex dimensions at a time, and the left multiplication by $\tilde u$ on it is the defining representation. In the $2\times2$ image, the matrix element of spin $\tfrac12$ is a single entry of $\mathsf{M}_2(\tilde u)$,</p>
@@ -395,7 +395,7 @@ $$</p>
 <td>the real and the imaginary halves</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
+<td>$\mathbb{B}_{\Psi}$, $\mathbb{B}_{\digamma_{\mathrm{rotn}}}$</td>
 <td>the Hermitian and anti-Hermitian subspaces</td>
 </tr>
 <tr>
@@ -423,7 +423,7 @@ $$</p>
 <td>unit quaternions, elements of $S^{3}$</td>
 </tr>
 <tr>
-<td>$\Phi_{(\tilde q,\tilde p)}$</td>
+<td>$\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}$</td>
 <td>the two-sided action $x\mapsto\tilde q\,x\,\tilde p^{\natural}$</td>
 </tr>
 <tr>
@@ -538,17 +538,17 @@ $$</p>
 <td>$0$ residual</td>
 </tr>
 <tr>
-<td>$\Phi_{(\tilde q,\tilde p)}$ orthogonal of determinant one</td>
+<td>$\digamma_{\mathrm{rotn},(\tilde q,\tilde p)}$ orthogonal of determinant one</td>
 <td>$100$ unit pairs</td>
 <td>$8.9\times10^{-16}$</td>
 </tr>
 <tr>
-<td>$\Phi$ is bilinear, degree $1$ in each versor</td>
+<td>$\digamma_{\mathrm{rotn}}$ is bilinear, degree $1$ in each versor</td>
 <td>the symbolic matrix</td>
 <td>degrees $1,1$</td>
 </tr>
 <tr>
-<td>$\Phi_{(\tilde u,\tilde u)}$ fixes $e_t$ and is Rodrigues on $\mathbb{B}_{V}$</td>
+<td>$\digamma_{\mathrm{rotn},(\tilde u,\tilde u)}$ fixes $e_t$ and is Rodrigues on $\mathbb{B}_{V}$</td>
 <td>symbolic, on the unit sphere</td>
 <td>$0$</td>
 </tr>

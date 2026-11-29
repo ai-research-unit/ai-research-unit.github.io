@@ -86,7 +86,7 @@ $$</p>
 <p>are smooth. Its <strong>dimension</strong> is the dimension of the underlying manifold; the identity is $e$. It is enough to require that $m$ is smooth, for then $\iota$ is smooth as well (inverse function theorem applied to $(g,h) \mapsto (g,gh)$ at $(e,e)$); the sources in Further Reading require both operations, and the definitions agree.</p>
 <p>For each $g$, left and right translations $L_g(h) = gh$ and $R_g(h) = hg$ are diffeomorphisms, with inverses $L_{g^{-1}}$ and $R_{g^{-1}}$. Conjugation</p>
 <p>$$
-\Psi_g = L_g \circ R_{g^{-1}} : h \mapsto ghg^{-1}
+\digamma_{\mathrm{tsd},g} = L_g \circ R_{g^{-1}} : h \mapsto ghg^{-1}
 $$</p>
 <p>is an automorphism of $G$ and a diffeomorphism; since it fixes $e$, its derivative at $e$ is an invertible linear map of $T_eG$, the source of the adjoint representation (<em>The Adjoint Representation</em>).</p>
 <h2 id="the-classical-matrix-groups">The Classical Matrix Groups</h2>
@@ -379,9 +379,9 @@ $$</p>
 <hr />
 <h1 id="part-v-the-adjoint-representation-and-structure">Part V: The Adjoint Representation and Structure</h1>
 <h2 id="the-adjoint-representation">The Adjoint Representation</h2>
-<p>For $g \in G$, conjugation $\Psi_g(h) = ghg^{-1}$ fixes $e$, so its derivative at $e$ is an invertible linear map</p>
+<p>For $g \in G$, conjugation $\digamma_{\mathrm{tsd},g}(h) = ghg^{-1}$ fixes $e$, so its derivative at $e$ is an invertible linear map</p>
 <p>$$
-\operatorname{Ad}_g = d(\Psi_g)_e \in GL(\mathrm{G}).
+\operatorname{Ad}_g = d(\digamma_{\mathrm{tsd},g})_e \in GL(\mathrm{G}).
 $$</p>
 <p>The map $\operatorname{Ad} : G \to GL(\mathrm{G})$, $g \mapsto \operatorname{Ad}_g$, is a smooth Lie group homomorphism, the <strong>adjoint representation</strong> of $G$; each $\operatorname{Ad}_g$ preserves the bracket, $\operatorname{Ad}_g[X,Y] = [\operatorname{Ad}_gX, \operatorname{Ad}_gY]$, and for a matrix group $\operatorname{Ad}_gX = gXg^{-1}$. Its derivative at the identity is the <strong>adjoint representation of the Lie algebra</strong></p>
 <p>$$

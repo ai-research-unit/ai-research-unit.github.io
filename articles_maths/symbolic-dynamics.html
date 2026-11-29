@@ -133,9 +133,9 @@ $$</p>
 <p><strong>Theorem (presentations and entropy).</strong> Every sofic shift has a right-resolving presentation, and from a right-resolving presentation the entropy is computed as the logarithm of the spectral radius of the underlying adjacency matrix; sofic shifts are closed under the operations of factoring, and the class of the sofic shifts is strictly larger than that of the shifts of finite type. For an irreducible sofic shift the <strong>Fischer cover</strong>, the minimal right-resolving presentation, is unique up to isomorphism, and it is the computational tool for the entropy and the periodic orbit counts of the shift.</p>
 <h2 id="sliding-block-codes-and-coding">Sliding Block Codes and Coding</h2>
 <h3 id="sliding-block-codes">Sliding Block Codes</h3>
-<p><strong>Definition.</strong> Let $X \subseteq\Sigma_{\mathcal A}$ and $Y \subseteq\Sigma_{\mathcal B}$ be subshifts. A <strong>sliding block code</strong> with memory $m$ and anticipation $a$ is a map $\digamma_{\mathrm{map}}:X\to Y$ given by a function $\Phi:\mathcal A^{m+a+1}\to\mathcal B$ such that</p>
+<p><strong>Definition.</strong> Let $X \subseteq\Sigma_{\mathcal A}$ and $Y \subseteq\Sigma_{\mathcal B}$ be subshifts. A <strong>sliding block code</strong> with memory $m$ and anticipation $a$ is a map $\digamma_{\mathrm{map}}:X\to Y$ given by a function $\digamma_{\mathrm{map}}:\mathcal A^{m+a+1}\to\mathcal B$ such that</p>
 <p>$$
-\digamma_{\mathrm{map}}(x)_n=\Phi(x_{n-m}\cdots x_{n+a}) \qquad \text{for all } n ,
+\digamma_{\mathrm{map}}(x)_n=\digamma_{\mathrm{map}}(x_{n-m}\cdots x_{n+a}) \qquad \text{for all } n ,
 $$</p>
 <p>and a <strong>block code</strong> is the one-sided analogue. A <strong>conjugacy</strong> is a bijective sliding block code whose inverse is again a sliding block code, and a <strong>factor map</strong> is a surjective one.</p>
 <p><strong>Theorem (Curtis–Hedlund–Lyndon).</strong> A map $\digamma_{\mathrm{map}}:X\to Y$ between subshifts is continuous and commutes with the shifts, $\digamma_{\mathrm{map}}\circ\sigma=\sigma\circ\digamma_{\mathrm{map}}$, if and only if it is a sliding block code.</p>

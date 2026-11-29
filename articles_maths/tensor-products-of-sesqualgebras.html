@@ -148,17 +148,17 @@ $$</p>
 <h3 id="the-pairs-with-commuting-images">The Pairs with Commuting Images</h3>
 <p><strong>Theorem (universal property of $A\otimes_R B$).</strong> Let $A$, $B$, $C$ be sesqualgebras over $(R,\varsigma)$ whose products are associative and unital and which carry their involutions. There is a natural bijection between</p>
 <ul>
-<li>morphisms $\Phi : A\otimes_R B\to C$ with $\Phi(\natural(x))=\Phi(x)^{*}$, the tensor product carrying the tensor involution $\natural$, and</li>
+<li>morphisms $\digamma_{\mathrm{tsq}} : A\otimes_R B\to C$ with $\digamma_{\mathrm{tsq}}(\natural(x))=\digamma_{\mathrm{tsq}}(x)^{*}$, the tensor product carrying the tensor involution $\natural$, and</li>
 <li>pairs of morphisms $f : A\to C$, $g : B\to C$ with $f(a^{*})=f(a)^{*}$, $g(b^{*})=g(b)^{*}$ and commuting images, $f(a)g(b)=g(b)f(a)$ for all $a$, $b$.</li>
 </ul>
-<p>The pair recovered from $\Phi$ is $f(a)=\Phi(a\otimes 1)$, $g(b)=\Phi(1\otimes b)$, and the morphism recovered from the pair is $\Phi(a\otimes b)=f(a)g(b)$.</p>
-<p><em>Proof.</em> Given $\Phi$, the maps $f$ and $g$ are morphisms and commute with the involution, and their images commute because $(a\otimes 1)(1\otimes b)=a\otimes b=(1\otimes b)(a\otimes 1)$. Conversely, given $f$ and $g$ with commuting images, $(a,b)\mapsto f(a)g(b)$ is additive in each variable, hence induces an additive $\Phi$; multiplicativity is</p>
+<p>The pair recovered from $\digamma_{\mathrm{tsq}}$ is $f(a)=\digamma_{\mathrm{tsq}}(a\otimes 1)$, $g(b)=\digamma_{\mathrm{tsq}}(1\otimes b)$, and the morphism recovered from the pair is $\digamma_{\mathrm{tsq}}(a\otimes b)=f(a)g(b)$.</p>
+<p><em>Proof.</em> Given $\digamma_{\mathrm{tsq}}$, the maps $f$ and $g$ are morphisms and commute with the involution, and their images commute because $(a\otimes 1)(1\otimes b)=a\otimes b=(1\otimes b)(a\otimes 1)$. Conversely, given $f$ and $g$ with commuting images, $(a,b)\mapsto f(a)g(b)$ is additive in each variable, hence induces an additive $\digamma_{\mathrm{tsq}}$; multiplicativity is</p>
 <p>$$
-\Phi\bigl((a\otimes b)(c\otimes d)\bigr) = \Phi(ac\otimes bd) = f(ac)g(bd) = f(a)f(c)g(b)g(d) = f(a)g(b)f(c)g(d) = \Phi(a\otimes b)\Phi(c\otimes d),
+\digamma_{\mathrm{tsq}}\bigl((a\otimes b)(c\otimes d)\bigr) = \digamma_{\mathrm{tsq}}(ac\otimes bd) = f(ac)g(bd) = f(a)f(c)g(b)g(d) = f(a)g(b)f(c)g(d) = \digamma_{\mathrm{tsq}}(a\otimes b)\digamma_{\mathrm{tsq}}(c\otimes d),
 $$</p>
 <p>where the middle equality is the commuting of the images; and compatibility with the involution is</p>
 <p>$$
-\Phi\bigl(\natural(a\otimes b)\bigr) = \Phi(a^{*}\otimes b^{*}) = f(a^{*})g(b^{*}) = f(a)^{*}g(b)^{*} = \bigl(f(a)g(b)\bigr)^{*} = \Phi(a\otimes b)^{*},
+\digamma_{\mathrm{tsq}}\bigl(\natural(a\otimes b)\bigr) = \digamma_{\mathrm{tsq}}(a^{*}\otimes b^{*}) = f(a^{*})g(b^{*}) = f(a)^{*}g(b)^{*} = \bigl(f(a)g(b)\bigr)^{*} = \digamma_{\mathrm{tsq}}(a\otimes b)^{*},
 $$</p>
 <p>the second-to-last equality again by the commuting of the images. The two constructions are inverse.</p>
 <p><strong>Corollary (the coproduct of the commutative factors).</strong> If $A$, $B$, $C$ are commutative, the commuting condition is automatic and the theorem reads</p>
@@ -264,7 +264,7 @@ $$</p>
 <td>the canonical maps, with commuting images</td>
 </tr>
 <tr>
-<td>$\Phi(a\otimes b)=f(a)g(b)$</td>
+<td>$\digamma_{\mathrm{tsq}}(a\otimes b)=f(a)g(b)$</td>
 <td>the morphism of a pair with commuting images</td>
 </tr>
 <tr>

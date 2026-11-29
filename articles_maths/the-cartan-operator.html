@@ -72,7 +72,7 @@
         <h1 id="the-cartan-operator"><strong>The Cartan Operator</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p>A <strong>Cartan subalgebra</strong> of a semisimple Lie algebra $\mathrm{G}$ is a maximal abelian subalgebra consisting of elements that act diagonalisably, and the <strong>root space decomposition</strong> is the simultaneous eigenspace decomposition of the operators $\operatorname{ad}_h=[h,-]$ for $h$ in it. This article studies those operators. For $h\in\mathrm{H}$ the <strong>Cartan operator</strong> is $\operatorname{ad}_h$, and the article treats the family $\{\operatorname{ad}_h\}_{h\in\mathrm{H}}$ as a commuting family of diagonalisable operators, the root decomposition as its joint eigenspace decomposition, the roots as the eigenvalues, and the Killing form as the invariant pairing under which the whole adjoint representation consists of anti-self-adjoint operators. The Cartan subalgebra, the roots, the root system and the restriction of the Killing form to $\mathrm{H}$ are defined in <em>Root Systems and Classification</em>, and the Killing form, its invariance and its nondegeneracy are defined in <em>Structure of Lie Algebras</em>; nothing owned by those entries is re-derived.</p>
-<p>The article belongs to the operator theory of the category: the object is the operator $\operatorname{ad}_h$ and the consequences of its diagonalisability, not the classification of the root systems, which is <em>Root Systems and Classification</em>, nor the construction of the highest weight modules, which is <em>Representations of Lie Algebras</em>. The base is an algebraically closed field $K$ of characteristic zero and $\mathrm{G}$ is finite-dimensional and semisimple over $K$; the Cartan subalgebra is written $\mathrm{H}$, the root system $\Phi\subseteq\mathrm{H}^*$, the root space of $\alpha$ is $\mathrm{G}_\alpha$, and the Killing form is $\kappa$.</p>
+<p>The article belongs to the operator theory of the category: the object is the operator $\operatorname{ad}_h$ and the consequences of its diagonalisability, not the classification of the root systems, which is <em>Root Systems and Classification</em>, nor the construction of the highest weight modules, which is <em>Representations of Lie Algebras</em>. The base is an algebraically closed field $K$ of characteristic zero and $\mathrm{G}$ is finite-dimensional and semisimple over $K$; the Cartan subalgebra is written $\mathrm{H}$, the root system $\digamma_{\mathrm{rtsys}}\subseteq\mathrm{H}^*$, the root space of $\alpha$ is $\mathrm{G}_\alpha$, and the Killing form is $\kappa$.</p>
 <h2 id="the-cartan-operators">The Cartan Operators</h2>
 <h3 id="definition">Definition</h3>
 <p><strong>Definition.</strong> Let $\mathrm{H}$ be a Cartan subalgebra of $\mathrm{G}$. For $h\in\mathrm{H}$ the <strong>Cartan operator</strong> attached to $h$ is the adjoint operator</p>
@@ -100,7 +100,7 @@ $$</p>
 $$</p>
 <p><strong>Remark.</strong> The roots are the eigenvalues, read as functions of $h$. This is why the roots are elements of the dual $\mathrm{H}^*$: for each fixed operator $\operatorname{ad}_h$ the eigenvalue is a scalar, and the several operators assemble the eigenvalue into a linear functional on $\mathrm{H}$.</p>
 <h3 id="the-action-on-the-root-spaces">The Action on the Root Spaces</h3>
-<p><strong>Proposition.</strong> The root spaces satisfy $[\mathrm{G}_\alpha,\mathrm{G}_\beta]\subseteq\mathrm{G}_{\alpha+\beta}$ with $\mathrm{G}_\gamma=0$ for $\gamma\notin\Phi\cup\{0\}$, and for $x\in\mathrm{G}_\alpha$ the operator $\operatorname{ad}_x$ raises the root by $\alpha$:</p>
+<p><strong>Proposition.</strong> The root spaces satisfy $[\mathrm{G}_\alpha,\mathrm{G}_\beta]\subseteq\mathrm{G}_{\alpha+\beta}$ with $\mathrm{G}_\gamma=0$ for $\gamma\notin\digamma_{\mathrm{rtsys}}\cup\{0\}$, and for $x\in\mathrm{G}_\alpha$ the operator $\operatorname{ad}_x$ raises the root by $\alpha$:</p>
 <p>$$
 \operatorname{ad}_x(\mathrm{G}_\beta)\subseteq\mathrm{G}_{\alpha+\beta}.
 $$</p>
@@ -169,7 +169,7 @@ $$</p>
 <td>the Cartan operator attached to $h\in\mathrm{H}$</td>
 </tr>
 <tr>
-<td>$\Phi\subseteq\mathrm{H}^*$</td>
+<td>$\digamma_{\mathrm{rtsys}}\subseteq\mathrm{H}^*$</td>
 <td>the root system</td>
 </tr>
 <tr>

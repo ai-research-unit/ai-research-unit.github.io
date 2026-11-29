@@ -85,8 +85,8 @@ $$</p>
 A(\digamma_{\mathrm{map}}) = \int_M\sqrt{\det\bigl(g_{ij}(x)\bigr)}\,dx, \qquad g_{ij}(x) = \partial/\partial x_i\,\digamma_{\mathrm{map}}(x)\cdot\partial/\partial x_j\,\digamma_{\mathrm{map}}(x),
 $$</p>
 <p>where $g$ is the induced (first fundamental) metric. The <strong>mean curvature vector</strong> is the trace of the second fundamental form, $H = \sum_{i,j}(g^{-1})_{ij}\mathrm{II}_{ij}$, and $\digamma_{\mathrm{map}}$ is <strong>minimal</strong> if $H\equiv0$.</p>
-<p><strong>Definition.</strong> A <strong>variation</strong> of $\digamma_{\mathrm{map}}$ is a $C^2$ map $\Phi : M\times(-\varepsilon,\varepsilon)\to\mathbb{R}^n$ with $\Phi(x,0)=\digamma_{\mathrm{map}}(x)$ for all $x$ and $\Phi(x,t)=\digamma_{\mathrm{map}}(x)$ for $x\in\partial M$ and all $t$; the associated <strong>variational field</strong> is $V(x) = \partial/\partial t\,\Phi(x,t)|_{t=0}$, a vector field along $\digamma_{\mathrm{map}}$ vanishing on $\partial M$. The variation is <strong>normal</strong> if $V$ is everywhere perpendicular to $\digamma_{\mathrm{map},*}TM$.</p>
-<p><strong>Theorem (first variation of area).</strong> For every variation $\Phi$ of $\digamma_{\mathrm{map}}$,</p>
+<p><strong>Definition.</strong> A <strong>variation</strong> of $\digamma_{\mathrm{map}}$ is a $C^2$ map $\digamma_{\mathrm{vrt}} : M\times(-\varepsilon,\varepsilon)\to\mathbb{R}^n$ with $\digamma_{\mathrm{vrt}}(x,0)=\digamma_{\mathrm{map}}(x)$ for all $x$ and $\digamma_{\mathrm{vrt}}(x,t)=\digamma_{\mathrm{map}}(x)$ for $x\in\partial M$ and all $t$; the associated <strong>variational field</strong> is $V(x) = \partial/\partial t\,\digamma_{\mathrm{vrt}}(x,t)|_{t=0}$, a vector field along $\digamma_{\mathrm{map}}$ vanishing on $\partial M$. The variation is <strong>normal</strong> if $V$ is everywhere perpendicular to $\digamma_{\mathrm{map},*}TM$.</p>
+<p><strong>Theorem (first variation of area).</strong> For every variation $\digamma_{\mathrm{vrt}}$ of $\digamma_{\mathrm{map}}$,</p>
 <p>$$
 \boxed{\;\frac{d}{dt}A(\digamma_{\mathrm{map},t})\Bigr|_{t=0} = -\int_M V\cdot H\,dA\;} ,
 $$</p>

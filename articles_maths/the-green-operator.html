@@ -136,9 +136,9 @@ $$</p>
 <p>which is continuous, has the jump $\partial/\partial x\,G(y^-,y)-\partial/\partial x\,G(y^+,y) = (1-y)-(-y) = 1$, and is symmetric; the jump condition is satisfied with $p\equiv1$, and a direct differentiation confirms that $u(x)=\int_0^1G(x,y)f(y)\,dy$ solves $-u''=f$ with $u(0)=u(1)=0$.</p>
 <p><strong>Example (the Dirichlet Laplacian).</strong> For $-\Delta u=f$ on a bounded domain $\Omega$ with $u|_{\partial\Omega}=0$, the Green function is</p>
 <p>$$
-G(x,y) = \Phi(x-y) - H(x,y),
+G(x,y) = \digamma_{\mathrm{fnd}}(x-y) - H(x,y),
 $$</p>
-<p>where $\Phi$ is the fundamental solution of the Laplacian and $H(\cdot,y)$ is the harmonic corrector solving $\Delta_yH=0$ with $H(x,y)=\Phi(x-y)$ for $y\in\partial\Omega$; the subtraction removes the boundary value of $\Phi(x-\cdot)$ and is exactly the choice of the boundary condition. The construction and the Poisson kernel of the ball are those of <em>Partial Differential Equations</em>.</p>
+<p>where $\digamma_{\mathrm{fnd}}$ is the fundamental solution of the Laplacian and $H(\cdot,y)$ is the harmonic corrector solving $\Delta_yH=0$ with $H(x,y)=\digamma_{\mathrm{fnd}}(x-y)$ for $y\in\partial\Omega$; the subtraction removes the boundary value of $\digamma_{\mathrm{fnd}}(x-\cdot)$ and is exactly the choice of the boundary condition. The construction and the Poisson kernel of the ball are those of <em>Partial Differential Equations</em>.</p>
 <h2 id="construction-and-the-operator-calculus">Construction and the Operator Calculus</h2>
 <p><strong>Theorem (the one-dimensional construction).</strong> Let $L = -(p\,\partial/\partial x)'+q$ with $p&gt;0$ of class $C^1$ and $q$ continuous on $[a,b]$, and let the boundary condition be separated. If the homogeneous problem is trivial, let $u_&lt;$ be the solution of $Lu=0$ satisfying the condition at $a$, normalised by $u_&lt;'(a)=1$, and $u_&gt;$ the solution satisfying the condition at $b$, normalised by $u_&gt;'(b)=1$. Then</p>
 <p>$$
@@ -200,7 +200,7 @@ $$</p>
 <td>Delta distribution at the origin, respectively at $y$</td>
 </tr>
 <tr>
-<td>$\Phi$</td>
+<td>$\digamma_{\mathrm{fnd}}$</td>
 <td>Fundamental solution of the Laplacian</td>
 </tr>
 <tr>

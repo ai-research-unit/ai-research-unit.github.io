@@ -74,7 +74,7 @@
 <p><strong>One form, written every way.</strong> The corpus defines the holomorphic symplectic form $\omega$ on $\mathbb{C}^2$ in <a href="../../articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a> and uses it in <a href="../../articles_physics/the-duo-complex-bridge-the-three-canonical-forms-and-their-tensor-powers.html">The Duo-Complex Bridge</a> for the concurrence. Neither article prints it exhaustively. This one does: the coordinate expansion, twelve worked values, the four matrix images, the differential calculus, the symmetry group, and the tensor square with its sixteen terms set out one by one.</p>
 <p><strong>Why a whole note for one two-by-two determinant.</strong> Because $\omega$ is the form that behaves like nothing else in the corpus. It is complex-valued and it is a volume form; it vanishes on every complex line and it measures the real area of the parallelogram; its matrix is minus the Pauli image of $\vec e_y$; its exponential produces the Hamiltonian flows; and its tensor square is the concurrence. Each of those sentences is a different picture of the same object, and a reader who has only one of them will misread the other four.</p>
 <p><strong>The claim of the note.</strong> $\omega$ is the determinant, read on a pair of vectors. Every property below is a property of the determinant: $\omega$ is an element of $\Lambda^{2}(\mathbb{C}^{2})^{*}$, a one-dimensional complex space, and the choice of the basis $e_1,e_2$ identifies it with the number $1$.</p>
-<p><strong>What is new here and what is not.</strong> Nothing mathematical is new. The form, its Gram matrix, its isotropy and the identity $\omega\otimes\omega(\psi,\psi)=2\det c$ are all in the corpus. What this note adds is the exhaustive tabulation, the differential identities with their proofs, and the numerical checks that pin every constant. Where a statement is new to the corpus it is marked as an observation, and the observation is a reading of an identity and not a theorem.</p>
+<p><strong>What is new here and what is not.</strong> Nothing mathematical is new. The form, its Gram matrix, its isotropy and the identity $\omega\otimes\omega(\vartheta_{\mathrm{stt}},\vartheta_{\mathrm{stt}})=2\det c$ are all in the corpus. What this note adds is the exhaustive tabulation, the differential identities with their proofs, and the numerical checks that pin every constant. Where a statement is new to the corpus it is marked as an observation, and the observation is a reading of an identity and not a theorem.</p>
 <p><strong>The order of the note.</strong> <em>Conventions</em>. <em>What $\omega$ Is, Said Three Ways</em>. <em>Without Matrices</em>, the coordinate form with worked values. <em>With Matrices</em>, the four images. <em>Calculus</em>, the change-of-variables law, its infinitesimal form, the pullback, closedness, the Hamiltonian flow. <em>The Symmetry Group</em>. <em>Arity</em>, the tensor square and the parity. <em>What $\omega$ Is Not</em>. Then the summary, the notation and the reading.</p>
 <p><strong>Every claim below was recomputed on at most a hundred random elements</strong> in complex floating point, and the largest deviation is quoted where it is nonzero. The checks are of the form "two expressions agree to $10^{-13}$", which is what a correct identity gives and what a wrong sign does not.</p>
 <h2 id="conventions">Conventions</h2>
@@ -549,10 +549,10 @@ $$</p>
 <h2 id="arity-the-tensor-square">Arity: The Tensor Square</h2>
 <p><strong>The definition of the tensor power.</strong> On the $n$-fold tensor product, $\omega^{\otimes n}$ is the $n$-fold tensor product of the form, evaluated by</p>
 <p>$$
-\omega^{\otimes n}(\psi_1,\psi_2)=\sum_{j_1,\dots,j_n}\sum_{k_1,\dots,k_n}\Bigl(\prod_{r=1}^{n}\Omega_{j_rk_r}\Bigr)\,c^{(1)}_{j_1\cdots j_n}\,c^{(2)}_{k_1\cdots k_n},
+\omega^{\otimes n}(\vartheta_{\mathrm{stt},1},\vartheta_{\mathrm{stt},2})=\sum_{j_1,\dots,j_n}\sum_{k_1,\dots,k_n}\Bigl(\prod_{r=1}^{n}\Omega_{j_rk_r}\Bigr)\,c^{(1)}_{j_1\cdots j_n}\,c^{(2)}_{k_1\cdots k_n},
 $$</p>
 <p>for coefficient arrays $c^{(1)},c^{(2)}$. Each factor contributes a sign or nothing, and the product structure is what makes the degree-two invariants tensor.</p>
-<p><strong>The sixteen terms at two factors, written out.</strong> For a single state $\psi$ with array $c$, the sum has sixteen terms of which twelve vanish because $\Omega$ is alternating. The four survivors are these.</p>
+<p><strong>The sixteen terms at two factors, written out.</strong> For a single state $\vartheta_{\mathrm{stt}}$ with array $c$, the sum has sixteen terms of which twelve vanish because $\Omega$ is alternating. The four survivors are these.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -602,7 +602,7 @@ $$</p>
 <p>The sum is $2c_{00}c_{11}-2c_{01}c_{10}=2\det c$. With $c=\left(\begin{smallmatrix}2&amp;3\\5&amp;7\end{smallmatrix}\right)$ the four terms are $+14,-15,-15,+14$, summing to $-2$, and $2\det c=2(14-15)=-2$. So the factor two is the two orderings of the two index families, counted separately, and it is not a normalisation.</p>
 <p><strong>The identity.</strong></p>
 <p>$$
-\boxed{\;\omega\otimes\omega(\psi,\psi)=2\det c\;}
+\boxed{\;\omega\otimes\omega(\vartheta_{\mathrm{stt}},\vartheta_{\mathrm{stt}})=2\det c\;}
 $$</p>
 <p>with $C=2\lvert\det c\rvert$ the concurrence of a normalised pure two-qubit state.</p>
 <p><strong>Three worked states.</strong></p>
@@ -611,7 +611,7 @@ $$</p>
 <tr>
 <th>state</th>
 <th>$c$</th>
-<th>$\omega\otimes\omega(\psi,\psi)$</th>
+<th>$\omega\otimes\omega(\vartheta_{\mathrm{stt}},\vartheta_{\mathrm{stt}})$</th>
 <th>$C$</th>
 </tr>
 </thead>
@@ -732,7 +732,7 @@ $$</p>
 <p>The two rows of values are the discriminator, and they were recomputed: $\operatorname{Im}H((e_1,ie_1))=-1$ against $\omega=0$, and $\operatorname{Im}H((e_1,e_2))=0$ against $\omega=1$. A proportional pair cannot take a zero and a nonzero value on the same pair, so no constant relates them.</p>
 <p><strong>Not a metric.</strong> $\omega(Q,Q)=0$ for every $Q$, so it is neither positive nor negative and it gives no distance. The topology of the space is carried by $H$ alone. A reader who wants a distance on $\mathbb{C}^2$ takes $\sqrt{H(Q,Q)}$ and never $\lvert\omega\rvert$; the second is an area and scales quadratically.</p>
 <p><strong>Not $B$.</strong> The one is symmetric and the other is alternating. On $e_1,e_2$ they give $B=0$ and $\omega=1$; on $e_1,e_1$ they give $B=1$ and $\omega=0$. The Lagrange identity ties the two, so neither is a function of the other.</p>
-<p><strong>Not the concurrence, but half of it.</strong> The concurrence is $\lvert\omega\otimes\omega(\psi,\psi)\rvert=2\lvert\det c\rvert$. So $\omega$'s tensor square is the concurrence amplitude up to a factor two, and it is complex, so it also carries a phase that the concurrence discards. For a normalised state, the phase of $2\det c$ is twice the global phase, which is exactly the reason the amplitude is not an expectation of an algebra element.</p>
+<p><strong>Not the concurrence, but half of it.</strong> The concurrence is $\lvert\omega\otimes\omega(\vartheta_{\mathrm{stt}},\vartheta_{\mathrm{stt}})\rvert=2\lvert\det c\rvert$. So $\omega$'s tensor square is the concurrence amplitude up to a factor two, and it is complex, so it also carries a phase that the concurrence discards. For a normalised state, the phase of $2\det c$ is twice the global phase, which is exactly the reason the amplitude is not an expectation of an algebra element.</p>
 <p><strong>Not the volume form.</strong> The volume form is $\omega\wedge\overline{\omega}$, real and of top degree; $\omega$ itself is a holomorphic two-form whose square vanishes. Confusing the two gives a factor of $2\Omega^{2}$ and a wrong sign.</p>
 <h2 id="summary">Summary</h2>
 <p>The alternating form $\omega(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangledown}-Q_{1\blacktriangledown}Q_{2\blacktriangle}$ is the determinant of the two vectors read as rows, the two-form $dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}$, and the Levi-Civita contraction $\varepsilon_{jk}Q_1^{\,j}Q_2^{\,k}$; the three are one formula. On the real coordinates it splits into the two real symplectic forms $\operatorname{Re}\omega=dq_{\blacktriangle}\wedge dq_{\blacktriangledown}-dq'_{\blacktriangle}\wedge dq'_{\blacktriangledown}$ and $\operatorname{Im}\omega=dq_{\blacktriangle}\wedge dq'_{\blacktriangledown}+dq'_{\blacktriangle}\wedge dq_{\blacktriangledown}$, each of rank $4$. It vanishes on every diagonal pair, on every complex line, and on every dependent pair; the converse of the last is a theorem. In the null coordinates it is $\tfrac{i}{2}(u_1v_2-v_1u_2)$. Its modulus is the Euclidean area of the parallelogram in $\mathbb{R}^{4}$, and the Lagrange identity $B^{2}+\omega^{2}=B(Q_1,Q_1)B(Q_2,Q_2)$ ties it to the symmetric form.</p>
@@ -805,7 +805,7 @@ $$</p>
 <td>the unimodular group; three complex dimensional</td>
 </tr>
 <tr>
-<td>$\omega\otimes\omega(\psi,\psi)=2\det c$</td>
+<td>$\omega\otimes\omega(\vartheta_{\mathrm{stt}},\vartheta_{\mathrm{stt}})=2\det c$</td>
 <td>the tensor square; its modulus is the concurrence $C=2\lvert\det c\rvert$</td>
 </tr>
 <tr>
@@ -821,7 +821,7 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <p><strong>The form itself.</strong> <a href="../../articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a> defines $\omega$, proves alternation and nondegeneracy, proves the complex lines are its Lagrangian subspaces, and prints the real pictures used above. <a href="../../articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a> fixes the space and names the three forms. <a href="../../articles_maths/the-realification-of-c2.html">The Realification of $\mathbb{C}^2$</a> computes the real and imaginary parts of $H$ and the Kähler form.</p>
 <p><strong>The general theory.</strong> <a href="../../articles_maths/symplectic-forms-and-poisson-brackets.html">Symplectic Forms and Poisson Brackets</a> is the module-theoretic account of alternating forms, the symplectic group, the Pfaffian, the Lagrangian Grassmannian and the bracket. <a href="../../articles_maths/the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^2$</a> collects the lines and planes and their isotropy. <a href="../../articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$</a> is the contrast with $B$. <a href="../../articles_maths/the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^2$</a> is the isometry-group side.</p>
-<p><strong>The tensor square and the physics.</strong> <a href="../../articles_physics/the-duo-complex-bridge-the-three-canonical-forms-and-their-tensor-powers.html">The Duo-Complex Bridge</a> proves $\omega\otimes\omega(\psi,\psi)=2\det c$, the group action $SL_2\times SL_2$, and the parity boundary. <a href="../../articles_physics/the-multi-qubit-split-ii-the-sign-condition-the-concurrence-form-and-the-central-bit.html">The Multi-Qubit Split, II</a> computes the concurrence form and proves it is not an expectation. <a href="../../articles_physics/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$</a> gives the Bell vectors used as the eigenvectors above.</p>
+<p><strong>The tensor square and the physics.</strong> <a href="../../articles_physics/the-duo-complex-bridge-the-three-canonical-forms-and-their-tensor-powers.html">The Duo-Complex Bridge</a> proves $\omega\otimes\omega(\vartheta_{\mathrm{stt}},\vartheta_{\mathrm{stt}})=2\det c$, the group action $SL_2\times SL_2$, and the parity boundary. <a href="../../articles_physics/the-multi-qubit-split-ii-the-sign-condition-the-concurrence-form-and-the-central-bit.html">The Multi-Qubit Split, II</a> computes the concurrence form and proves it is not an expectation. <a href="../../articles_physics/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$</a> gives the Bell vectors used as the eigenvectors above.</p>
 <p><strong>The algebra side.</strong> <a href="../../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a> carries the alternating forms on $\mathbb{B}$ as the imaginary parts of the two Hermitian forms, of rank $8$; those are the analogues of $\omega$ one dimension up, and they are distinct from it by field and by rank. <a href="../../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a> is the inventory of scalar parts, in which no alternating form appears, for the reason given there.</p>
       </div>
     </main>

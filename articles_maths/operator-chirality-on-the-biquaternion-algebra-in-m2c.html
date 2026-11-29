@@ -196,13 +196,13 @@ $$</p>
 <p><strong>The two operations.</strong> Neither part is closed under composition. The fixed part closes under the anti-commutator and is a Jordan algebra of dimension ten; the negated part closes under the commutator and is a Lie algebra of dimension six. Both statements follow from $\sigma(XY)=\sigma(Y)\sigma(X)$ in one line, and both are read on the arrays as the symmetry of $c(X)c(Y)\pm c(Y)c(X)$.</p>
 <p><strong>A caution about dimensions.</strong> The six arrays $L_{e_\mu}R_{e_\nu}$ with $\mu&lt;\nu$ span a six-dimensional space, and its image under $\sigma$ is the span of the six complementary arrays with $\mu&gt;\nu$. The two spaces meet only at zero and their sum is twelve-dimensional. A space of dimension six is therefore not the negated part, and the negated part is not the span of any six of the sixteen basis arrays. Equal dimensions never identify two subspaces.</p>
 <h2 id="conjugation-exchanges-the-sides">Conjugation Exchanges the Sides</h2>
-<p><strong>The map.</strong> The quaternion conjugation is the matrix map $\Phi(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it is an anti-automorphism of the display. Conjugating an operator by it, $X\mapsto\Phi X\Phi$, exchanges the sides and moves the parameters:</p>
+<p><strong>The map.</strong> The quaternion conjugation is the matrix map $\digamma_{\mathrm{chl}}(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it is an anti-automorphism of the display. Conjugating an operator by it, $X\mapsto\digamma_{\mathrm{chl}} X\digamma_{\mathrm{chl}}$, exchanges the sides and moves the parameters:</p>
 <p>$$
-\Phi\,L_A\,\Phi=R_{\Phi(A)},\qquad
-\Phi\,R_B\,\Phi=L_{\Phi(B)} .
+\digamma_{\mathrm{chl}}\,L_A\,\digamma_{\mathrm{chl}}=R_{\Phi(A)},\qquad
+\digamma_{\mathrm{chl}}\,R_B\,\digamma_{\mathrm{chl}}=L_{\Phi(B)} .
 $$</p>
-<p><em>Proof.</em> Apply $\Phi$ to $L_A(\Phi(Y))=A\sigma_2Y^{\mathsf T}\sigma_2$: since $\Phi$ reverses products, the result is $Y\sigma_2A^{\mathsf T}\sigma_2=Y\Phi(A)=R_{\Phi(A)}(Y)$. The second identity is the same computation on the other side.</p>
-<p><strong>The two exchangers compared.</strong> The swap keeps the parameters and exchanges the slots; the conjugation exchanges the slots after applying $\Phi$ to the parameters. They agree on a left multiplier exactly when $\Phi(A)=A$, that is when $A$ is a real linear combination of $\mathrm I_2$ and the three $-i\sigma_k$ with real coefficients, and they differ everywhere else. The difference is the entrywise conjugation of the coefficients, and it is the origin of every phase in the corpus that comes from a change of side.</p>
+<p><em>Proof.</em> Apply $\digamma_{\mathrm{chl}}$ to $L_A(\digamma_{\mathrm{chl}}(Y))=A\sigma_2Y^{\mathsf T}\sigma_2$: since $\digamma_{\mathrm{chl}}$ reverses products, the result is $Y\sigma_2A^{\mathsf T}\sigma_2=Y\digamma_{\mathrm{chl}}(A)=R_{\Phi(A)}(Y)$. The second identity is the same computation on the other side.</p>
+<p><strong>The two exchangers compared.</strong> The swap keeps the parameters and exchanges the slots; the conjugation exchanges the slots after applying $\digamma_{\mathrm{chl}}$ to the parameters. They agree on a left multiplier exactly when $\digamma_{\mathrm{chl}}(A)=A$, that is when $A$ is a real linear combination of $\mathrm I_2$ and the three $-i\sigma_k$ with real coefficients, and they differ everywhere else. The difference is the entrywise conjugation of the coefficients, and it is the origin of every phase in the corpus that comes from a change of side.</p>
 <p><strong>The division of labour.</strong> The swap defines the label and needs no display. The conjugation explains when two operators of opposite slots have arrays that agree up to a sign, and it belongs to the display. Neither is inner, and neither replaces the other.</p>
 <h2 id="what-operator-chirality-is-not">What Operator Chirality Is Not</h2>
 <p><strong>The table.</strong> The source lists eleven objects that are offered as the home of chirality. In the display each has a matrix form, and none of them is the label.</p>
@@ -287,7 +287,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p>The two regular images are $\{\mathrm I_2\otimes A\}$ and $\{B^{\mathsf T}\otimes\mathrm I_2\}$, of dimension four each, meeting in the scalars and summing to seven dimensions. The label is a support condition on the coefficient array $c(M)$: a column for the left slot, a row for the right slot, the single entry $(t,t)$ for both, and the complement for no single side.</p>
 <p>The swap of the two sides is transposition of the coefficient array and, on the matrix, the transpose followed by the flip of the tensor factors, $\sigma(M)=FM^{\mathsf T}F$. It is an involution and an anti-automorphism, it is not inner, and it is the adjoint of the trace form $\beta(X,Y)=\tfrac12\operatorname{tr}(XY)$, whose Gram matrix is $E$. Its eigenspaces are the symmetric and antisymmetric arrays, of dimensions ten and six, a Jordan algebra under the anti-commutator and a Lie algebra under the commutator.</p>
-<p>The conjugation by $\natural$ is the matrix map $\Phi(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it exchanges the sides after moving the parameters. The label is not a grading: it is not additive and not closed under products, and the array shows that its four classes are a column, a row, a point and a complement.</p>
+<p>The conjugation by $\natural$ is the matrix map $\digamma_{\mathrm{chl}}(A)=\sigma_2A^{\mathsf T}\sigma_2$, and it exchanges the sides after moving the parameters. The label is not a grading: it is not additive and not closed under products, and the array shows that its four classes are a column, a row, a point and a complement.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -322,7 +322,7 @@ $$</p>
 <td>the trace form</td>
 </tr>
 <tr>
-<td>$\Phi(A)=\sigma_2A^{\mathsf T}\sigma_2$</td>
+<td>$\digamma_{\mathrm{chl}}(A)=\sigma_2A^{\mathsf T}\sigma_2$</td>
 <td>the quaternion conjugation in the display</td>
 </tr>
 <tr>

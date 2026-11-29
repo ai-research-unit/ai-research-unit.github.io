@@ -161,13 +161,13 @@ $$</p>
 <p>The involution on the endomorphism ring of a module is therefore not a new notion: for the regular module it is the involution of the algebra, and the construction of this article generalises it to every module with a pairing.</p>
 <h2 id="dependence-on-the-pairing">Dependence on the Pairing</h2>
 <h3 id="the-involution-is-canonical-for-a-fixed-pairing">The involution is canonical for a fixed pairing</h3>
-<p><strong>Proposition.</strong> For a fixed pairing the involution ${}^{*}$ is independent of the basis: in a basis with Gram matrix $\Phi$ (so $\langle m,n\rangle=[m]^{\mathsf{T}}\Phi[n]$) the involution reads</p>
+<p><strong>Proposition.</strong> For a fixed pairing the involution ${}^{*}$ is independent of the basis: in a basis with Gram matrix $\digamma_{\mathrm{pai}}$ (so $\langle m,n\rangle=[m]^{\mathsf{T}}\digamma_{\mathrm{pai}}[n]$) the involution reads</p>
 <p>$$
-[f^{*}]=\Phi^{-1}[f]^{\mathsf{T}}\Phi,
+[f^{*}]=\digamma_{\mathrm{pai}}^{-1}[f]^{\mathsf{T}}\digamma_{\mathrm{pai}},
 $$</p>
 <p>and a change of basis conjugates both $[f]$ and $[f^{*}]$ by the same matrix, so the assignment $f\mapsto f^{*}$ on $E$ is unchanged.</p>
-<p><em>Proof.</em> $\langle f(m),n\rangle=[m]^{\mathsf{T}}[f]^{\mathsf{T}}\Phi[n]$ and $\langle m,f^{*}(n)\rangle=[m]^{\mathsf{T}}\Phi[f^{*}][n]$, so $\Phi[f^{*}]=[f]^{\mathsf{T}}\Phi$ and the formula follows; a change of basis replaces $[f]$ by $P^{-1}[f]P$ and $\Phi$ by $P^{\mathsf{T}}\Phi P$, and the two changes cancel in the formula.</p>
-<p>Multiplying the pairing by an invertible element $\lambda$ also leaves the involution unchanged, since $(\lambda\Phi)^{-1}[f]^{\mathsf{T}}(\lambda\Phi)=\Phi^{-1}[f]^{\mathsf{T}}\Phi$: only the class of the pairing up to scalars matters.</p>
+<p><em>Proof.</em> $\langle f(m),n\rangle=[m]^{\mathsf{T}}[f]^{\mathsf{T}}\digamma_{\mathrm{pai}}[n]$ and $\langle m,f^{*}(n)\rangle=[m]^{\mathsf{T}}\digamma_{\mathrm{pai}}[f^{*}][n]$, so $\digamma_{\mathrm{pai}}[f^{*}]=[f]^{\mathsf{T}}\digamma_{\mathrm{pai}}$ and the formula follows; a change of basis replaces $[f]$ by $P^{-1}[f]P$ and $\digamma_{\mathrm{pai}}$ by $P^{\mathsf{T}}\digamma_{\mathrm{pai}} P$, and the two changes cancel in the formula.</p>
+<p>Multiplying the pairing by an invertible element $\lambda$ also leaves the involution unchanged, since $(\lambda\digamma_{\mathrm{pai}})^{-1}[f]^{\mathsf{T}}(\lambda\digamma_{\mathrm{pai}})=\digamma_{\mathrm{pai}}^{-1}[f]^{\mathsf{T}}\digamma_{\mathrm{pai}}$: only the class of the pairing up to scalars matters.</p>
 <h3 id="different-pairings-give-different-involutions">Different pairings give different involutions</h3>
 <p>The involution belongs to the pair (ring, pairing), not to the ring alone.</p>
 <p><strong>Example.</strong> On $M=k^2$ let the first pairing be the standard symmetric one, $\langle x,y\rangle=x_1y_1+x_2y_2$ with Gram matrix $I$, and the second the alternating one, $\langle x,y\rangle=x_1y_2-x_2y_1$ with Gram matrix $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$. The first involution is the transpose, whose fixed space is the three-dimensional space of symmetric matrices; the second is $T\mapsto J^{-1}T^{\mathsf{T}}J$, and a direct computation shows that its fixed space is the one-dimensional space of scalars. Two involutions of a ring with fixed parts of different dimensions are not isomorphic, so the same ring $M_2(k)$ carries two non-isomorphic involutions, induced by two pairings.</p>

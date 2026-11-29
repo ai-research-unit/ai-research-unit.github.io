@@ -160,16 +160,16 @@ $$
 $$</p>
 <p><strong>Proof.</strong> Multiplicative invariance is the multiplicative invariance of $\mu$ combined with the transformation law $\lvert ax \rvert_p = \lvert a \rvert_p \lvert x \rvert_p$. For (a), $\mu(p^n\mathbb{Z}_p^\times) = \lvert p^n \rvert_p (1 - p^{-1}) = p^{-n}(1-p^{-1})$, so $d^\times$ gives $\frac{p}{p-1}\cdot p^{n}\cdot p^{-n}(1-p^{-1}) = 1$; and $1+p^n\mathbb{Z}_p$ lies in $\mathbb{Z}_p^\times$, on which $\lvert x \rvert_p = 1$, so $\mu^\times(1+p^n\mathbb{Z}_p) = \frac{p}{p-1}\mu(1+p^n\mathbb{Z}_p) = \frac{p}{p-1}p^{-n}(1-p^{-1}) = p^{-n}$. Part (b) is the countable additivity of the measure on the disjoint clopen pieces and the multiplication-invariance of $\lvert \cdot \rvert_p$ and $d^\times x$.</p>
 <h3 id="the-local-zeta-integral">The Local Zeta Integral</h3>
-<p><strong>Theorem.</strong> Let $\Phi = \mathbf{1}_{\mathbb{Z}_p}$ and let $s$ be a complex variable with $\Re s &gt; 0$. Then
+<p><strong>Theorem.</strong> Let $\digamma_{\mathrm{tst}} = \mathbf{1}_{\mathbb{Z}_p}$ and let $s$ be a complex variable with $\Re s &gt; 0$. Then
 $$
-\int_{\mathbb{Q}_p^\times} \Phi(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \geq 0} p^{-ns} = \frac{1}{1 - p^{-s}} .
+\int_{\mathbb{Q}_p^\times} \digamma_{\mathrm{tst}}(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \geq 0} p^{-ns} = \frac{1}{1 - p^{-s}} .
 $$</p>
-<p><strong>Proof.</strong> The support of $\Phi$ on $\mathbb{Q}_p^\times$ is $\mathbb{Z}_p \setminus \{0\} = \bigsqcup_{n \leq 0} p^n\mathbb{Z}_p^\times$. On the piece $p^n\mathbb{Z}_p^\times$ the integrand $\lvert x \rvert_p^s$ is constant with value $p^{-ns}$, and the multiplicative measure of the piece is $1$; adding the pieces,
+<p><strong>Proof.</strong> The support of $\digamma_{\mathrm{tst}}$ on $\mathbb{Q}_p^\times$ is $\mathbb{Z}_p \setminus \{0\} = \bigsqcup_{n \leq 0} p^n\mathbb{Z}_p^\times$. On the piece $p^n\mathbb{Z}_p^\times$ the integrand $\lvert x \rvert_p^s$ is constant with value $p^{-ns}$, and the multiplicative measure of the piece is $1$; adding the pieces,
 $$
-\int_{\mathbb{Q}_p^\times} \Phi(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \leq 0} p^{-ns} = \sum_{k \geq 0} p^{-ks},
+\int_{\mathbb{Q}_p^\times} \digamma_{\mathrm{tst}}(x)\,\lvert x \rvert_p^{s} \, d^\times x = \sum_{n \leq 0} p^{-ns} = \sum_{k \geq 0} p^{-ks},
 $$
 which converges exactly when $\lvert p^{-s} \rvert = p^{-\Re s} &lt; 1$, that is when $\Re s &gt; 0$, and then equals $1/(1-p^{-s})$.</p>
-<p>The integral is the <strong>local zeta integral</strong> at the place $p$, and its value is the local Euler factor of the Riemann zeta function. Its convergence half-plane and its meromorphic continuation to $s$ by the formula $1/(1-p^{-s})$ are the prototypes of the local computations, where the product of these factors over the places produces the global zeta function, and where the same integral with $\Phi$ replaced by a general test function defines the local functional equation.</p>
+<p>The integral is the <strong>local zeta integral</strong> at the place $p$, and its value is the local Euler factor of the Riemann zeta function. Its convergence half-plane and its meromorphic continuation to $s$ by the formula $1/(1-p^{-s})$ are the prototypes of the local computations, where the product of these factors over the places produces the global zeta function, and where the same integral with $\digamma_{\mathrm{tst}}$ replaced by a general test function defines the local functional equation.</p>
 <h2 id="the-passage-to-the-adeles">The Passage to the Adeles</h2>
 <p>The measure constructed here is the local factor of the adelic measure. Over the adele ring $\mathbb{A}_K$ of a global field $K$, of which $\mathbb{Q}$ is the prototype, the restricted product of the local measures converges because almost every factor is normalised, and the resulting Tamagawa measure on the quotient $\mathbb{A}_K/K$ has finite total volume; the multiplicative version on the idele class group has the same property, and the finiteness of the volume is the analytic form of the finiteness of the class number and Dirichlet's unit theorem. The assembly of the local measures into the adelic one, the Poisson summation formula on the adeles, and the zeta integrals obtained by multiplying the local computations of this article, all belong, which assumes this article for the local theory. The additive group and the idele group themselves are constructed in <em>Adeles and Ideles</em>.</p>
 <h2 id="summary">Summary</h2>
@@ -257,7 +257,7 @@ which converges exactly when $\lvert p^{-s} \rvert = p^{-\Re s} &lt; 1$, that is
 <td>Iwasawa algebra, algebra of $p$-adic measures</td>
 </tr>
 <tr>
-<td>$\Phi = \mathbf{1}_{\mathbb{Z}_p}$</td>
+<td>$\digamma_{\mathrm{tst}} = \mathbf{1}_{\mathbb{Z}_p}$</td>
 <td>Standard test function</td>
 </tr>
 <tr>

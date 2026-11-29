@@ -90,7 +90,7 @@ and which are conjectural.</p>
 \;}
 $$</p>
 <p>with one gaugino $\lambda^{a}$ in the adjoint, one real auxiliary field $D^{a}$,
-and — if matter is present — chiral multiplets $(\phi_i,\psi_i,F_i)$ in
+and — if matter is present — chiral multiplets $(\digamma_{\mathrm{scf},i},\digamma_{\mathrm{fer},i},F_i)$ in
 representations $R_i$. There are exactly two continuous parameters in the pure
 theory, $g$ and $\theta$, or one complex parameter
 $\tau=\theta/2\pi+4\pi i/g^{2}$. Everything else is fixed by gauge invariance and
@@ -191,7 +191,7 @@ an off-shell formulation with <em>equal</em> bosonic and fermionic component cou
 that is a separate statement, not a statement about the existence of the
 $D$-field.)</p>
 <p><strong>The chiral multiplet.</strong> Matter sits in chiral multiplets
-$(\phi_i,\psi_i,F_i)$ with one complex scalar, one Weyl fermion, and one complex
+$(\digamma_{\mathrm{scf},i},\digamma_{\mathrm{fer},i},F_i)$ with one complex scalar, one Weyl fermion, and one complex
 auxiliary field. In the fundamental of $SU(N_c)$ each flavour contributes
 $2$ bosonic and $2$ fermionic degrees of freedom. There is no constraint on the
 representation: $\mathcal N=1$ admits chiral matter in complex representations,
@@ -213,7 +213,7 @@ term produces $\frac{1}{2g^{2}}D^{a}D^{a}$. The $\tfrac12$ and the $1/g^{2}$ are
 therefore not independent choices: they are the same normalization that fixes the
 gauge kinetic term, and they must be kept when matching the pure sector to the
 matter couplings. Eliminating $D^{a}$ by its algebraic equation of motion then
-gives $D^{a}=0$ in the pure theory (and $D^{a}=-g\phi_i^{\dagger}T^{a}\phi_i$ in
+gives $D^{a}=0$ in the pure theory (and $D^{a}=-g\digamma_{\mathrm{scf},i}^{\dagger}T^{a}\digamma_{\mathrm{scf},i}$ in
 the presence of matter).</p>
 <p><strong>Superspace form.</strong> With $V$ a real vector superfield and</p>
 <p>$$
@@ -232,29 +232,29 @@ $$</p>
 <p>the $\theta$ angle being absorbed into the complexified coupling. In Wess–Zumino
 gauge $V=\theta\sigma^{\mu}\bar\theta A_\mu+\theta^{2}\bar\theta^{2}D+\cdots$,
 and the residual gauge freedom is the ordinary one.</p>
-<p><strong>Matter sector.</strong> For chiral superfields $\Phi_i$ with Kähler potential $K$ and
+<p><strong>Matter sector.</strong> For chiral superfields $\Xi_{\mathrm{chf},i}$ with Kähler potential $K$ and
 superpotential $W$,</p>
 <p>$$
 \mathcal L_{\text{matter}}
-=\int d^{4}\theta\,K(\Phi,\bar\Phi)
-+\Bigl(\int d^{2}\theta\,W(\Phi)+\text{h.c.}\Bigr),
+=\int d^{4}\theta\,K(\Xi_{\mathrm{chf}},\bar\Xi_{\mathrm{chf}})
++\Bigl(\int d^{2}\theta\,W(\Xi_{\mathrm{chf}})+\text{h.c.}\Bigr),
 $$</p>
 <p>and in components the couplings to the gauge sector are fixed:</p>
 <p>$$
 \mathcal L
 \supset
-D_\mu\bar\phi_i D^{\mu}\phi_i
-+i\bar\psi_i\bar\sigma^{\mu}D_\mu\psi_i
--\bigl(\tfrac12 W_{ij}\psi^{i}\psi^{j}+\text{h.c.}\bigr)
+D_\mu\bar\digamma_{\mathrm{scf},i} D^{\mu}\digamma_{\mathrm{scf},i}
++i\bar\digamma_{\mathrm{fer},i}\bar\sigma^{\mu}D_\mu\digamma_{\mathrm{fer},i}
+-\bigl(\tfrac12 W_{ij}\digamma_{\mathrm{fer}}^{i}\digamma_{\mathrm{fer}}^{j}+\text{h.c.}\bigr)
 -\;V_F-V_D ,
 $$</p>
 <p>$$
-V_F=\sum_i|F_i|^{2}=\sum_i\Bigl|\frac{\partial W}{\partial\phi_i}\Bigr|^{2},
+V_F=\sum_i|F_i|^{2}=\sum_i\Bigl|\frac{\partial W}{\partial\digamma_{\mathrm{scf},i}}\Bigr|^{2},
 \qquad
-V_D=\frac{g^{2}}{2}\bigl(\phi_i^{\dagger}T^{a}\phi_i\bigr)^{2},
+V_D=\frac{g^{2}}{2}\bigl(\digamma_{\mathrm{scf},i}^{\dagger}T^{a}\digamma_{\mathrm{scf},i}\bigr)^{2},
 \qquad
-F_i=-\frac{\partial \bar W}{\partial\bar\phi_i},\quad
-D^{a}=-g\,\phi_i^{\dagger}T^{a}\phi_i .
+F_i=-\frac{\partial \bar W}{\partial\bar\digamma_{\mathrm{scf},i}},\quad
+D^{a}=-g\,\digamma_{\mathrm{scf},i}^{\dagger}T^{a}\digamma_{\mathrm{scf},i} .
 $$</p>
 <p>Two points are worth stating precisely. First, the scalar potential is a sum of
 squares, so $V\ge0$ and supersymmetric vacua are its zeros. Second, $D^{a}$ is
@@ -456,7 +456,7 @@ the holomorphic picture.</p>
 <p><strong>Statement.</strong> The Wilsonian superpotential $W_{\text{eff}}$ is a holomorphic
 function of the chiral superfields and of the holomorphic couplings (including
 $\tau$), and it receives no perturbative corrections. The gauge kinetic function
-$f_{ab}(\Phi)$ is holomorphic, with $\operatorname{Im}f$ containing the $\theta$
+$f_{ab}(\Xi_{\mathrm{chf}})$ is holomorphic, with $\operatorname{Im}f$ containing the $\theta$
 angle. The Kähler potential is real and is <em>not</em> protected.</p>
 <p><strong>Consequences.</strong> Holomorphy plus symmetries plus the weak-coupling limit
 determines $W_{\text{eff}}$ in many cases:</p>
@@ -561,7 +561,7 @@ the same fixed point; it is not a symmetry of either.</p>
 <td>the vector multiplet, on and off shell</td>
 </tr>
 <tr>
-<td>$\Phi=(\phi,\psi,F)$</td>
+<td>$\Xi_{\mathrm{chf}}=(\digamma_{\mathrm{scf}},\digamma_{\mathrm{fer}},F)$</td>
 <td>the chiral multiplet</td>
 </tr>
 <tr>
@@ -569,11 +569,11 @@ the same fixed point; it is not a symmetry of either.</p>
 <td>the chiral field strength, $R=+1$</td>
 </tr>
 <tr>
-<td>$W(\Phi)$</td>
+<td>$W(\Xi_{\mathrm{chf}})$</td>
 <td>the superpotential, $R=+2$</td>
 </tr>
 <tr>
-<td>$K(\Phi,\bar\Phi)$</td>
+<td>$K(\Xi_{\mathrm{chf}},\bar\Xi_{\mathrm{chf}})$</td>
 <td>the Kähler potential, unprotected</td>
 </tr>
 <tr>

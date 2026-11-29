@@ -217,12 +217,12 @@ $$</p>
 \int_{\partial\Omega} \sum_\alpha \nu_\alpha B_\alpha f\, dS = \int_\Omega \sum_\alpha \partial/\partial x_\alpha(B_\alpha f)\, dy = \int_\Omega Df\, dy = 0,
 $$</p>
 <p>using the divergence form of $D$ and $\partial/\partial x_\alpha(B_\alpha f) = B_\alpha \partial/\partial x_\alpha f$ because $B_\alpha$ is constant.</p>
-<p><strong>Theorem (a fundamental solution from the Laplacian).</strong> Let $\Phi$ be a fundamental solution of the Laplacian on $\mathbb{R}^m$, so that $\Delta \Phi = \delta_0$ in the sense of distributions. Then</p>
+<p><strong>Theorem (a fundamental solution from the Laplacian).</strong> Let $\digamma_{\mathrm{fnd}}$ be a fundamental solution of the Laplacian on $\mathbb{R}^m$, so that $\Delta \digamma_{\mathrm{fnd}} = \delta_0$ in the sense of distributions. Then</p>
 <p>$$
-E = \bar D \Phi = \partial/\partial x_t \Phi - \sum_{k\geq1} B_k\,\partial/\partial x_k \Phi
+E = \bar D \digamma_{\mathrm{fnd}} = \partial/\partial x_t \digamma_{\mathrm{fnd}} - \sum_{k\geq1} B_k\,\partial/\partial x_k \digamma_{\mathrm{fnd}}
 $$</p>
 <p>satisfies $D E = \delta_0$; thus $E$ is a fundamental solution of $D$, and $E(x - y)$ is a Cauchy kernel.</p>
-<p><em>Proof.</em> Since $D\bar D = \Delta$ and the coefficients are constant, $D E = D\bar D \Phi = \Delta \Phi = \delta_0$, the operators acting on distributions by differentiation.</p>
+<p><em>Proof.</em> Since $D\bar D = \Delta$ and the coefficients are constant, $D E = D\bar D \digamma_{\mathrm{fnd}} = \Delta \digamma_{\mathrm{fnd}} = \delta_0$, the operators acting on distributions by differentiation.</p>
 <p><strong>Theorem (Cauchy–Pompeiu, derived from the divergence theorem).</strong> Let $E$ be a fundamental solution of $D$ as above and let $\Omega \subseteq A$ be a bounded domain with smooth boundary. Then for $f$ of class $C^1$ on $\bar\Omega$ and $x \in \Omega$,</p>
 <p>$$
 \boxed{\;f(x) = \int_{\partial\Omega} E(x-y)\,\nu_B(y)\,f(y)\,dS(y) - \int_{\Omega} E(x-y)\,(Df)(y)\,dy\;},
@@ -237,7 +237,7 @@ $$</p>
 <p>$$
 f(x) = \int_{\partial\Omega} E(x-y)\,\nu_B(y)\,f(y)\,dS(y), \qquad x \in \Omega ,
 $$</p>
-<p>which is the general form of the Cauchy integral formula stated in <em>Hypercomplex Analysis</em>; the derivation above exhibits it as the case $Df = 0$ of the divergence theorem for $D$. Read through the operator, the formula says three things that its statement alone does not: the kernel is obtained from a fundamental solution of the Laplacian by applying the conjugate operator, $E = \bar D\Phi$, and it is a fundamental solution of $D$ itself, $DE = \delta_0$; ellipticity is exactly what supplies one, so no separate existence hypothesis is needed; and the one-sidedness of the product fixes the position of $E$ in the integrand, on the left for left regular $f$ and on the right for right regular $f$, with the order of the remaining factors reversed.</p>
+<p>which is the general form of the Cauchy integral formula stated in <em>Hypercomplex Analysis</em>; the derivation above exhibits it as the case $Df = 0$ of the divergence theorem for $D$. Read through the operator, the formula says three things that its statement alone does not: the kernel is obtained from a fundamental solution of the Laplacian by applying the conjugate operator, $E = \bar D\digamma_{\mathrm{fnd}}$, and it is a fundamental solution of $D$ itself, $DE = \delta_0$; ellipticity is exactly what supplies one, so no separate existence hypothesis is needed; and the one-sidedness of the product fixes the position of $E$ in the integrand, on the left for left regular $f$ and on the right for right regular $f$, with the order of the remaining factors reversed.</p>
 <p><strong>Remark (the hypotheses in operator terms).</strong> Relative to the classical Cauchy formula, which asks for holomorphy on a simply connected domain, the hypotheses here are those the divergence theorem needs for $D$: a bounded domain with a sufficiently smooth oriented boundary, so that $\nu_B$ and $dS$ are defined; $f$ of class $C^1$ on the closure $\bar\Omega$; and, when $A$ has zero divisors, a boundary that avoids the set on which the kernel is undefined, since $E$ is built from the inverse of $\bar x$ up to a scalar. Simply connectedness is not required, and the classical case is recovered for $A = \mathbb{C}$ with $D = \partial/\partial x_t + i\partial/\partial x_1$, where $\partial\Omega$ is a closed contour traversed once and $E(z) = 1/(2\pi z)$.</p>
 <h2 id="change-of-operator">Change of Operator</h2>
 <p><strong>Proposition (equivalence of operators).</strong> Let $u \in A^\times$ be a constant unit and let $D' = uD$, that is, $D'f = u\,(Df)$. Then $f$ is $D'$-regular if and only if $f$ is $D$-regular. More generally, if $D' = D + $ (a zeroth-order term) then the regular functions need not coincide, and the zeroth-order term changes the class.</p>
@@ -321,12 +321,12 @@ $$</p>
 <td>Cauchy integral formula for left regular $f$</td>
 </tr>
 <tr>
-<td>$\Phi$</td>
-<td>Fundamental solution of the Laplacian, $\Delta\Phi = \delta_0$</td>
+<td>$\digamma_{\mathrm{fnd}}$</td>
+<td>Fundamental solution of the Laplacian, $\Delta\digamma_{\mathrm{fnd}} = \delta_0$</td>
 </tr>
 <tr>
-<td>$E = \bar D\Phi$</td>
-<td>Fundamental solution of $D$ built from $\Phi$</td>
+<td>$E = \bar D\digamma_{\mathrm{fnd}}$</td>
+<td>Fundamental solution of $D$ built from $\digamma_{\mathrm{fnd}}$</td>
 </tr>
 <tr>
 <td>$\rho$</td>

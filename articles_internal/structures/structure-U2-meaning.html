@@ -231,14 +231,14 @@ $$</p>
 <p>and the four-dimensional copy contains the three-dimensional real one as its real slice. That is the left-regular display of <em>The Spin Group via $4\times4$ Real Matrices</em>, enlarged by one circle.</p>
 <p><strong>The spectrum.</strong> For $u=e^{i\alpha}(c\,e_t+s\,\vec n)$,</p>
 <p>$$
-\operatorname{spec}L_u=\bigl\{e^{i(\alpha-\varphi/2)},\,e^{i(\alpha+\varphi/2)}\bigr\}\ \text{each twice},\qquad
-\operatorname{tr}L_u=4e^{i\alpha}\cos\tfrac{\varphi}{2},
+\operatorname{spec}L_u=\bigl\{e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)}\bigr\}\ \text{each twice},\qquad
+\operatorname{tr}L_u=4e^{i\alpha}\cos\tfrac{\theta_{\mathrm{axr}}}{2},
 $$</p>
 <p>verified on fifty random elements to $10^{-12}$. The two eigenvalues of the $\mathrm{SU}(2)$ case are simply rotated by the phase, which is the operator-level form of "the phase multiplies the copy".</p>
 <h2 id="the-group-a-circle-over-a-sphere">The Group: A Circle over a Sphere</h2>
 <p><strong>The parametrisation.</strong> Every element is a phase times a real rotor,</p>
 <p>$$
-u=e^{i\alpha}\bigl(\cos\tfrac{\varphi}{2}\,e_t+\sin\tfrac{\varphi}{2}\,\vec n\bigr),\qquad \alpha,\varphi\in\mathbb{R},\ \ |\vec n|=1,
+u=e^{i\alpha}\bigl(\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec n\bigr),\qquad \alpha,\theta_{\mathrm{axr}}\in\mathbb{R},\ \ |\vec n|=1,
 $$</p>
 <p>four real parameters, and the map is locally a chart of rank four. The phase is free: $u^{*}u=e_t$ for every $\alpha$, so</p>
 <p>$$
@@ -287,7 +287,7 @@ $$</p>
 <p>$$
 -e_t=e^{i\pi}e_t,
 $$</p>
-<p>so the two-to-one of the rotor cover is one point of the phase circle, and the loop $\alpha:0\to2\pi$ closes whereas the rotor path $\varphi:0\to2\pi$ does not. The group is connected and not simply connected, and the phase loop generates $\pi_1$; the rotor sphere inside it is simply connected and does not see the loop. <strong>That is the exact sense in which $\mathrm{U}(2)$ removes the double-valuedness of $\mathrm{SU}(2)$ and pays for it with a loop that does not contract.</strong></p>
+<p>so the two-to-one of the rotor cover is one point of the phase circle, and the loop $\alpha:0\to2\pi$ closes whereas the rotor path $\theta_{\mathrm{axr}}:0\to2\pi$ does not. The group is connected and not simply connected, and the phase loop generates $\pi_1$; the rotor sphere inside it is simply connected and does not see the loop. <strong>That is the exact sense in which $\mathrm{U}(2)$ removes the double-valuedness of $\mathrm{SU}(2)$ and pays for it with a loop that does not contract.</strong></p>
 <h2 id="the-adjoint-copy-the-rotor-is-blind-to-the-phase">The Adjoint Copy: The Rotor Is Blind to the Phase</h2>
 <p><strong>The kernel.</strong> At the central generator the derivation vanishes, so the adjoint copy of the four is the adjoint copy of the three:</p>
 <p>$$
@@ -303,13 +303,13 @@ $$</p>
 <h2 id="the-doublet-two-phases">The Doublet: Two Phases</h2>
 <p><strong>On the ideal.</strong> With the Peirce idempotent of the axis, $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec n)$, the left copy acts diagonally:</p>
 <p>$$
-L_u\big|_{S_+(\vec n)}=\operatorname{diag}\bigl(e^{i(\alpha-\varphi/2)},\,e^{i(\alpha+\varphi/2)}\bigr),\qquad
-\det=\langle u\rangle_{\natural}=e^{2i\alpha},\qquad \text{ratio}=e^{i\varphi},
+L_u\big|_{S_+(\vec n)}=\operatorname{diag}\bigl(e^{i(\alpha-\theta_{\mathrm{axr}}/2)},\,e^{i(\alpha+\theta_{\mathrm{axr}}/2)}\bigr),\qquad
+\det=\langle u\rangle_{\natural}=e^{2i\alpha},\qquad \text{ratio}=e^{i\theta_{\mathrm{axr}}},
 $$</p>
 <p>verified exactly at three parameter sets.</p>
 <p><strong>The reading.</strong> The two diagonal entries are the two phases of the doublet. Their <strong>product</strong> is the determinant and their <strong>ratio</strong> is the rotation. So the phase adds the mean and the rotor adds the half-difference:</p>
 <p>$$
-\text{mean phase}=\alpha,\qquad \text{half-difference}=\tfrac{\varphi}{2},\qquad
+\text{mean phase}=\alpha,\qquad \text{half-difference}=\tfrac{\theta_{\mathrm{axr}}}{2},\qquad
 \mathrm{SU}(2)\ \text{fixes the product},\quad \mathrm{U}(1)\ \text{fixes the ratio}.
 $$</p>
 <p>That is the exact operator content of writing a two-component carrier with two independent phases: a $2\times2$ unitary matrix is an overall phase times a determinant-one matrix, and here the overall phase is the central direction and the determinant-one part is the rotor. The $\mathrm{SU}(2)$ note's "one ideal per axis" becomes "one ideal and two phases per axis", and the family of carriers is unchanged.</p>
@@ -428,7 +428,7 @@ $$</p>
 <td>$4.4\times10^{-16}$; real iff real</td>
 </tr>
 <tr>
-<td>$\operatorname{spec}L_u=\{e^{i(\alpha\mp\varphi/2)}\}$ each twice; $\operatorname{tr}L_u=4e^{i\alpha}\cos\tfrac{\varphi}{2}$</td>
+<td>$\operatorname{spec}L_u=\{e^{i(\alpha\mp\theta_{\mathrm{axr}}/2)}\}$ each twice; $\operatorname{tr}L_u=4e^{i\alpha}\cos\tfrac{\theta_{\mathrm{axr}}}{2}$</td>
 <td>$&lt;10^{-12}$, $50$ draws</td>
 </tr>
 <tr>
@@ -436,7 +436,7 @@ $$</p>
 <td>$5.7\times10^{-16}$</td>
 </tr>
 <tr>
-<td>Peirce frame: $L_u=\operatorname{diag}(e^{i(\alpha-\varphi/2)},e^{i(\alpha+\varphi/2)},\cdot,\cdot)$, block determinant $=\langle u\rangle_{\natural}$</td>
+<td>Peirce frame: $L_u=\operatorname{diag}(e^{i(\alpha-\theta_{\mathrm{axr}}/2)},e^{i(\alpha+\theta_{\mathrm{axr}}/2)},\cdot,\cdot)$, block determinant $=\langle u\rangle_{\natural}$</td>
 <td>$0$ at three parameter sets</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@ $$</p>
 <td>classification, checked on the axes</td>
 </tr>
 <tr>
-<td>the chart $(\alpha,\varphi,\vec n)\mapsto u$ has rank $4$</td>
+<td>the chart $(\alpha,\theta_{\mathrm{axr}},\vec n)\mapsto u$ has rank $4$</td>
 <td>rank $4$</td>
 </tr>
 </tbody>
@@ -489,7 +489,7 @@ $$</p>
 </tr>
 <tr>
 <td>$u=e^{i\alpha}(c\,e_t+s\,\vec n)$</td>
-<td>the four parameters; $\alpha$ the phase, $\varphi$ the rotation angle</td>
+<td>the four parameters; $\alpha$ the phase, $\theta_{\mathrm{axr}}$ the rotation angle</td>
 </tr>
 <tr>
 <td>$L_a,R_b$</td>

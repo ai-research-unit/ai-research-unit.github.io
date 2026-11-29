@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Repairing the Formulas: Six Silent Faults and Four Mechanical Passes — Biquaternion Universe</title>
-  <meta name="description" content="Status of this file. Executed twice, and closed on 23 November 2026: the corpus renders failing snippets. The first pass cleared failing formulas. The…">
+  <meta name="description" content="Status of this file. Executed three times, and closed on 29 November 2026: the corpus renders failing snippets. The fourth census reopened the count at…">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/article.css">
@@ -70,7 +70,7 @@
     <main class="article">
       <div class="article-body">
         <h1 id="repairing-the-formulas-six-silent-faults-and-four-mechanical-passes"><strong>Repairing the Formulas: Six Silent Faults and Four Mechanical Passes</strong></h1>
-<p><em>Status of this file.</em> <strong>Executed twice, and closed on 23 November 2026: the corpus renders $0$ failing snippets.</strong> The first pass cleared $498$ failing formulas. The corpus drifted back to $4\,498$ under a later migration, and the second pass — four mechanical steps and one hand list, recorded in §<em>The Third Census</em> — brings the served site to $0$ in $4\,371$ pages and $890\,619$ math regions. The two build defects that manufactured a third of those records are named in §<em>The Build Defects That Look Like Article Faults</em>.</p>
+<p><em>Status of this file.</em> <strong>Executed three times, and closed on 29 November 2026: the corpus renders $0$ failing snippets.</strong> The fourth census reopened the count at $527$ failing regions in $125$ files and closed it at $0$ in $922\,228$ math regions of $5\,264$ files; its rules and its checks are §<em>21</em>. The first pass cleared $498$ failing formulas. The corpus drifted back to $4\,498$ under a later migration, and the second pass — four mechanical steps and one hand list, recorded in §<em>The Third Census</em> — brings the served site to $0$ in $4\,371$ pages and $890\,619$ math regions. The two build defects that manufactured a third of those records are named in §<em>The Build Defects That Look Like Article Faults</em>.</p>
 <p><em>What the file is for.</em> It is the procedure of the last two passes that cleared them: the four mechanical repairs of a parse failure, the second pass over the class that never raises one, and the checks that accept a folder as repaired.</p>
 <p><em>The reader's contract, in five lines.</em></p>
 <ol>
@@ -405,7 +405,7 @@ $$
 \tilde\Pi_{\mathrm{id},++Q}{}_{2,21},\qquad
 \tilde\Pi_{\mathrm{id}}'{}_{1},\qquad
 k_\upsilon{}_{\mathrm{crd}},\qquad
-\digamma_{\mathrm{gmn}}{}_{8}.
+\digamma_{\mathrm{gmn}}{}_8.
 $$
 Each renders as the author wrote it: the two scripts stand side by side at the same size, and nothing is reordered, joined or dropped. The bare form fails with <em>Double subscript</em>; the emended form parses.</p>
 <p><strong>The repair is one insertion, and the decision is mechanical.</strong> A scanner walks the region, remembers whether the current base already carries a subscript and whether it already carries a superscript, and inserts the empty group when a script of a kind already taken arrives, or when a prime follows a full script run and a subscript follows the prime. Any other token resets the memory, because it opens a new base. The pass changes nothing else: it inserts <code>{}</code> and stops, and 1 148 sites across 264 files take it.</p>
@@ -526,6 +526,433 @@ and two stray dollars in a page of two-column OCR text, removed because no formu
 <li><a href="../../articles_physics/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html">The Fujikawa Method and the Path Integral Anomaly in Biquaternionic Form</a>, for the LaTeX array that became a Markdown table.</li>
 <li><a href="../../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>, for the proof-end marks that the plan's grep expects to find absent.</li>
 </ul>
+<h2 id="20-the-fourth-census-the-regression-of-29-november-2026">20. The Fourth Census: The Regression of 29 November 2026</h2>
+<p><strong>The status line above no longer holds.</strong> A reader reports one red formula in <em>The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation</em>. The display block of the operator carried <code>\bar\xi_{\alpha}^{\dagger}_{\,i}</code>; KaTeX stops at the second subscript with <em>Double subscript</em>. The repair is <code>\bar\xi_{\alpha,i}^{\dagger}</code>, the two labels of one object joined by the comma the article's own notation table uses. The article scans clean. This is the class of §<em>The Merge Rule</em>.</p>
+<p><strong>The rescan finds $527$ first faults in $125$ files.</strong> The instrument is the one of §<em>The Second Census</em>: KaTeX 0.16.9, <code>throwOnError: true</code>, the template's three macros, and the build's alternation of display and inline regions after code fences and code spans are masked. The sources are scanned, not the deployed pages.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>folder</th>
+<th>files</th>
+<th>math regions</th>
+<th>failing snippets</th>
+<th>files carrying a record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>articles_physics</code></td>
+<td>$836$</td>
+<td>$199\,897$</td>
+<td>$251$</td>
+<td>$65$</td>
+</tr>
+<tr>
+<td><code>articles_maths</code></td>
+<td>$2\,639$</td>
+<td>$636\,838$</td>
+<td>$228$</td>
+<td>$48$</td>
+</tr>
+<tr>
+<td><code>articles_internal</code></td>
+<td>$179$</td>
+<td>$59\,085$</td>
+<td>$48$</td>
+<td>$12$</td>
+</tr>
+<tr>
+<td><code>articles_external</code></td>
+<td>$1\,610$</td>
+<td>$26\,356$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td><strong>total</strong></td>
+<td>$5\,264$</td>
+<td>$922\,176$</td>
+<td>$527$</td>
+<td>$125$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first three classes hold $497$ of the $527$.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>records</th>
+<th>source before</th>
+<th>repair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a script written twice</td>
+<td>$341$</td>
+<td><code>W_R_{\pm}</code></td>
+<td>a comma, a nesting, or an empty group, by reading</td>
+</tr>
+<tr>
+<td>a function command taken as a script</td>
+<td>$105$</td>
+<td><code>\sum_\imath</code></td>
+<td><code>\sum_{\imath}</code></td>
+</tr>
+<tr>
+<td>a script with no argument</td>
+<td>$51$</td>
+<td><code>\pi_</code></td>
+<td>the missing token, by reading</td>
+</tr>
+<tr>
+<td>an undefined <code>\p</code></td>
+<td>$12$</td>
+<td><code>\xi_\p</code></td>
+<td>the byte scan of §<em>5</em> restores the command</td>
+</tr>
+<tr>
+<td>an undefined <code>\Phin</code></td>
+<td>$3$</td>
+<td><code>\Delta_\Phin</code></td>
+<td>the same byte scan</td>
+</tr>
+<tr>
+<td>an unexpected character, or a control character where a letter belongs</td>
+<td>$5$</td>
+<td>a newline inside a command</td>
+<td>the same byte scan</td>
+</tr>
+<tr>
+<td>an unbraced nested macro</td>
+<td>$3$</td>
+<td><code>i\tilde\tilde\Xi</code></td>
+<td>brace the inner macro, by reading</td>
+</tr>
+<tr>
+<td>a space taken as a script</td>
+<td>$2$</td>
+<td><code>\tilde{Ξ}_\,\vec u_E</code></td>
+<td>move the space out of the script</td>
+</tr>
+<tr>
+<td>a stray brace</td>
+<td>$2$</td>
+<td><code>W^{+}}\to W_{+}</code></td>
+<td>brace or remove it, by reading</td>
+</tr>
+<tr>
+<td><code>\right</code> taken as a script</td>
+<td>$1$</td>
+<td><code>\left(\cdots\right)^2</code></td>
+<td>the missing brace, by reading</td>
+</tr>
+<tr>
+<td><code>\sum</code> taken as a script</td>
+<td>$1$</td>
+<td><code>A_\sum_{a}</code></td>
+<td>the duplicated fragment, by reading</td>
+</tr>
+<tr>
+<td>a prime with no argument</td>
+<td>$1$</td>
+<td><code>\'</code></td>
+<td>the missing argument, by reading</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The remaining $30$ are read one by one.</strong> The first look shows the control-character and fused-command damage of §<em>5</em> and §<em>18</em>: <code>\rho</code> stored as a carriage return and <code>ho</code>, <code>\varrho</code> as a vertical tab and <code>arrho</code>, <code>\varepsilon</code> as a vertical tab and <code>arepsilon</code>. They are recorded here and not repaired in this pass.</p>
+<p><strong>This is a count of first faults, and it undercounts the pass.</strong> KaTeX stops at the first fault of a region. A region that carries a control character and a second script reports only the control character. As in §<em>The Third Census</em>, the $527$ is a baseline for the next pass and not a census of every fault.</p>
+<p><strong>The one article named above is repaired; the rest is not.</strong> The repair of the $527$ is the pass of §<em>The Order of the Passes</em>, not a single substitution. The count is left in this note as the state of the corpus on 29 November 2026.</p>
+<h2 id="21-the-fourth-census-executed-math586-to-zero-29-november-2026">21. The Fourth Census Executed: $527$ to Zero, 29 November 2026</h2>
+<p><strong>The baseline of §<em>20</em> is now the record of a pass, and this section is the pass.</strong> The census closed at $527$ failing regions in $125$ files; the same instrument, run at the end, reads $0$ failing regions in $922\,228$ math regions across $5\,264$ files. Nothing is excluded. The three folders that carried a record were edited; <code>articles_external</code>, which carried none, was not opened. The region counts in the table below are those of the scan that closed the census; with this section in the tree the same instrument reads $922\,302$ regions and still $0$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>folder</th>
+<th>files</th>
+<th>math regions</th>
+<th>before</th>
+<th>after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>articles_physics</code></td>
+<td>$836$</td>
+<td>$199\,897$</td>
+<td>$251$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td><code>articles_maths</code></td>
+<td>$2\,639$</td>
+<td>$636\,838$</td>
+<td>$228$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td><code>articles_internal</code></td>
+<td>$179$</td>
+<td>$59\,085$</td>
+<td>$48$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td><code>articles_external</code></td>
+<td>$1\,610$</td>
+<td>$26\,356$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td><strong>total</strong></td>
+<td>$5\,264$</td>
+<td>$922\,228$</td>
+<td>$527$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The loop around the renderer is the part worth keeping.</strong> The repair is not a list of substitutions over the text; it is a candidate-and-certificate loop over regions, in three steps.</p>
+<ol>
+<li><strong>The region is taken from the scan, not found again.</strong> The scan records the byte offset of every failing region, so the text a rule rewrites is the text the renderer actually saw. A rule never fires on a region that renders.</li>
+<li><strong>The candidate is rendered before it is written.</strong> The rewritten region goes back through the same KaTeX 0.16.9, <code>throwOnError: true</code>, and the template's macro table. Only a candidate that renders is written, at the offset it came from.</li>
+<li><strong>A candidate that does not render is discarded, and the region is queued for reading.</strong> The queue is what produced the sign-token table below: the classes that no rule could close came out of the loop named by file and line, in number and in order.</li>
+</ol>
+<p>Two consequences are worth stating. No edit can break a region that rendered, because a candidate that breaks it is never written. And no region can be "repaired" by a rule that does not render, which is the property that made the pass's own defect visible (§<em>The Defect the Pass Put In</em>).</p>
+<p><strong>Four passes, in the order they ran.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>pass</th>
+<th>what it changes</th>
+<th>regions still failing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the census</td>
+<td>—</td>
+<td>$527$</td>
+</tr>
+<tr>
+<td>the first table</td>
+<td>the byte classes of §<em>8</em>, the command taken as a script, the fraction whose numerator lost its brace, and the nesting form of the class that dominated</td>
+<td>$93$</td>
+</tr>
+<tr>
+<td>the second table</td>
+<td>the bare index of the comma form, the fused command, the space taken as a script, and the per-article forms in six files</td>
+<td>$61$</td>
+</tr>
+<tr>
+<td>the third table</td>
+<td>the same comma form over bare and braced indices, the unbraced nested macro, and the remaining per-article forms</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>the hand pass</td>
+<td>the four quoted faults in this folder</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The repair rule for each class, with the form on each side.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>source before</th>
+<th>after</th>
+<th>why that form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a label on a symbol that already carries a label</td>
+<td><code>_\digamma_{\mathrm{map}}</code></td>
+<td><code>_{\digamma_{\mathrm{map}}}</code></td>
+<td>the nesting is the corpus's own: the nested form occurs $329$ times, of which $86$ are this pass's, so $243$ precedents stand behind it</td>
+</tr>
+<tr>
+<td>the same, on a unicode base</td>
+<td><code>a_Ξ_{\mathrm{wfn}}</code></td>
+<td><code>a_{Ξ_{\mathrm{wfn}}}</code></td>
+<td>the object is <code>Ξ_{\mathrm{wfn}}</code>, and $1\,733$ occurrences of that object are written as one token</td>
+</tr>
+<tr>
+<td>the same, with a superscript between</td>
+<td><code>\mathcal{H}ilb_S^\digamma_{\mathrm{pol}}</code></td>
+<td><code>\mathcal{H}ilb_S^{\digamma_{\mathrm{pol}}}</code></td>
+<td>the label belongs to the symbol, so it goes inside the superscript and not beside it</td>
+</tr>
+<tr>
+<td>an index on a symbol that carries a label</td>
+<td><code>\digamma_{\mathrm{tsd}}^{\mathrm{J},c}_x</code></td>
+<td><code>\digamma_{\mathrm{tsd},x}^{\mathrm{J},c}</code></td>
+<td>the comma is the corpus's own: <code>\digamma_{\mathrm{sesq,l}}</code> alone occurs $162$ times and never failed</td>
+</tr>
+<tr>
+<td>the same, for a sign</td>
+<td><code>W_{+}_\mu</code>, <code>W_{\pm}_L</code>, <code>N_j_{+}</code></td>
+<td><code>W_{+,\mu}</code>, <code>W_{\pm,L}</code>, <code>N_{j,+}</code></td>
+<td><code>W_{+,\mu}</code> occurs $34$ times; the sign is one more label of the object</td>
+</tr>
+<tr>
+<td>the same, where the article writes the sign as a superscript</td>
+<td><code>D_{+}_F</code>, <code>D_{+}_FD^-_F</code></td>
+<td><code>D^{+}_F</code>, <code>D^{+}_FD^-_F</code></td>
+<td>that article already writes <code>D^-_F</code>, so the sign is restored to the level the article chose, not to the level of the neighbouring article</td>
+</tr>
+<tr>
+<td>a fraction whose numerator lost its brace</td>
+<td><code>\tfrac\digamma_{\mathrm{map}}2</code></td>
+<td><code>\tfrac{\digamma_{\mathrm{map}}}{2}</code></td>
+<td>the argument of the fraction is the object, and the $2$ is the denominator</td>
+</tr>
+<tr>
+<td>a command taken as a script</td>
+<td><code>\sum_\imath</code>, <code>F_\imath</code></td>
+<td><code>\sum_{\imath}</code>, <code>F_{\imath}</code></td>
+<td><code>\imath</code> takes no argument, so the brace closes the script and changes nothing else</td>
+</tr>
+<tr>
+<td>a script with no argument</td>
+<td><code>m_{\pi_}</code></td>
+<td><code>m_{\pi_{0}}</code></td>
+<td>the token was lost, not misplaced; the article's own text supplies it</td>
+</tr>
+<tr>
+<td>an undefined <code>\p</code></td>
+<td><code>\xi_\p</code></td>
+<td><code>\xi_{\pm}</code></td>
+<td>the same loss, one character further: <code>\pm</code> truncated to <code>\p</code></td>
+</tr>
+<tr>
+<td>a control character inside a command name</td>
+<td>a vertical tab and <code>arrho</code></td>
+<td><code>\varrho</code></td>
+<td>the byte replaced the first letter of §<em>8</em>: <code>arrho</code>, <code>arepsilon</code>, <code>igl</code>, <code>igr</code>, <code>ar</code> are the residues of <code>\varrho</code>, <code>\varepsilon</code>, <code>\bigl</code>, <code>\bigr</code>, <code>\bar</code></td>
+</tr>
+<tr>
+<td>a fused command</td>
+<td><code>\Delta_\Phin</code></td>
+<td><code>\Delta_\Phi n</code></td>
+<td>the letter that follows a command belongs to the next token, and the space restores the boundary</td>
+</tr>
+<tr>
+<td>an unbraced nested macro</td>
+<td><code>i\tilde\tilde\Xi\tilde\tilde\Xi^{*}</code></td>
+<td><code>i\tilde{\tilde\Xi}\tilde{\tilde\Xi}^{*}</code></td>
+<td>the accent takes one argument; without the inner brace it takes the next accent</td>
+</tr>
+<tr>
+<td>a space taken as a script</td>
+<td><code>\tilde{Ξ}_\,\vec u_E</code></td>
+<td><code>\tilde{Ξ}\,\vec u_E</code></td>
+<td>the script was empty, and the space is the space</td>
+</tr>
+<tr>
+<td>a stray brace</td>
+<td><code>W^{+}}\to W_{+}</code></td>
+<td><code>W^{+}\}\to W_{+}</code></td>
+<td>the note quotes a broken fragment; the brace is shown, not closed</td>
+</tr>
+<tr>
+<td>a prime with no argument</td>
+<td><code>$\'$</code></td>
+<td><code>$'$</code></td>
+<td>the apostrophe of the possessive is not an accent</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The pass reads five regions and chooses two symbols.</strong> The sign tokens are the only place where a repair asserts a physical reading: a byte scan can restore <code>\pm</code> from <code>\p</code>, but it cannot say whether a lost token was <code>+</code>, <code>-</code>, <code>0</code> or <code>\pm</code>, and the article must say.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>file</th>
+<th>before</th>
+<th>after</th>
+<th>the article's own evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>The Chiral Theory and the Lagrangian</em></td>
+<td><code>\pi_\p</code>, <code>\pi_</code></td>
+<td><code>\pi_{\pm}</code>, <code>\pi_{0}</code></td>
+<td>the same display states <code>m_{\pi_\p}^2=m_{\pi_}^2=B_0(m_u+m_d)$ and the splitting </code>m_{\pi_\p}-m_{\pi_}\approx 8.20\times10^{-30}` kg: two pions, charged and neutral, in that order</td>
+</tr>
+<tr>
+<td><em>Fixing the Representative in the Electroweak Theory</em></td>
+<td><code>\xi_\p</code>, <code>\xi_</code></td>
+<td><code>\xi_{\pm}</code>, <code>\xi_{0}</code></td>
+<td>the sentence "with <code>\xi_\p</code> the two charged Goldstones and <code>\xi_</code> the neutral one", and the masses <code>M_{\xi_\p}^2=\zeta M_W^2</code>, <code>M_{\xi_}^2=\zeta M_Z^2</code></td>
+</tr>
+<tr>
+<td><em>The Relativistic Kinematics of a Two-Body Decay</em></td>
+<td><code>K_{+} \to \pi_\pi_</code></td>
+<td><code>K_{+} \to \pi_{+}\pi_{0}</code></td>
+<td>the decay is <code>K_+\to\pi_+\pi_0</code>; the two-daughter formula with $M=m_{K_+}=8.8006\times10^{-28}$ kg gives $3.9754\times10^{-11}$ J for $m_1=m_{\pi_+}=2.4881\times10^{-28}$ kg and $3.9343\times10^{-11}$ J for $m_2=m_{\pi_0}=2.4062\times10^{-28}$ kg, against the $3.97525$ and $3.93432$ of the display</td>
+</tr>
+<tr>
+<td>the same</td>
+<td><code>\pi_ \to \gamma\gamma</code>, <code>\pi_ \to \mu_{+}\xi</code></td>
+<td><code>\pi_{0} \to \gamma\gamma</code>, <code>\pi_{+} \to \mu_{+}\xi</code></td>
+<td>the display sets $M=m_{\pi_0}$ for the two-photon limit and $M=m_{\pi_+}$ for the muon limit</td>
+</tr>
+<tr>
+<td>the same</td>
+<td><code>\Lambda \to p\pi_</code></td>
+<td><code>\Lambda \to p\pi_{-}</code></td>
+<td>the same paragraph carries <code>m_{\pi_-}</code> and $m_{\pi_+}=2.4881\times10^{-28}$ kg for the charged pion of that decay</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two defects the pass put in, and the sweeps that took them out.</strong> Both are silent: each renders, and the census is blind to both by construction. Both were found by reading the log of applied edits and the repaired sentences, not by the scanner, which is the reason the log has to be read.</p>
+<p><strong>The first is a dropped caret.</strong> The comma rule of the third table was written with the superscript captured outside the caret. It emitted <code>\digamma_{\mathrm{tsd},x}{\mathrm{J},c}</code> in place of <code>\digamma_{\mathrm{tsd},x}^{\mathrm{J},c}</code>. That string parses — a brace group after a subscript is legal juxtaposition — so <code>throwOnError</code> certifies it, and the page prints the superscript letters at full size on the baseline. The repair is the caret in $33$ regions; the certificate is that every restored form renders with one <code>msup</code> inside its <code>msub</code>, checked in MathML for the whole set, and that a search of the corpus for the caretless shape returns none.</p>
+<p><strong>The second is a deleted empty script.</strong> The first table carried a rule that read a <code>_</code> at the end of a region as a stray and removed it. Thirty-one regions ended that way. In four the underscore was spurious and the removal was right, <code>\tilde{Ξ}</code> and <code>\tilde\Xi</code> in three articles. In the other twenty-seven it deleted the place where a lost sign belonged, and the region then rendered: <code>$\pi$</code> where the sentence means $\pi_0$ or $\pi_-$, <code>$\xi$</code> where it means $\xi_0$. Seven more sites of the same shape never failed at all, because a space before the next token lets the script take it: <code>$\pi_ \to \gamma\gamma$</code> renders as a $\pi$ subscripted by an arrow. The count was already zero when these were found; a fault that renders does not enter the census.</p>
+<p>The repair is one token at each of the thirty-four sites, read from the sentence: the neutral pion of the five charge-class sentences and of the five thresholds of <em>Four-Momentum Conservation</em>, the fourteen pions of <em>The Relativistic Kinematics of a Two-Body Decay</em> — $\pi_0$ for the two-photon limit and for the $K_+$ final state, $\pi_+$ for the muon limit, $\pi_-$ for the $\Lambda$ line — the three Goldstones of the R-xi article, the two pions of the chiral article, the three canonical momenta $\pi_0$ of the Dirac–Bergmann tables, the $\pi_0$ width of the QCD piece, and the $\pi_-$ of the pion cloud in the parton article. The certificate is two sweeps over the corpus: a script separated from its argument by a space, which returns only the two quoted faults of this file; and <code>\pi_</code>, <code>\xi_</code>, <code>\Xi_</code> followed by anything except a letter or a brace, which returns only the homotopy groups <code>\pi_1</code>, <code>\pi_3</code> and the components <code>\xi_1</code>, <code>\Xi_0</code>.</p>
+<p><strong>The checks at the end.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>instrument</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>failing regions</td>
+<td>KaTeX <code>throwOnError</code> over every math region</td>
+<td>$0$ of $922\,228$ in $5\,264$ files, and $0$ of $922\,302$ with this section in the tree</td>
+</tr>
+<tr>
+<td>control characters in the three edited folders</td>
+<td>byte scan</td>
+<td>$0$; the $47$ that remain are all in <code>articles_external</code>, whose conversions render (§<em>18</em>)</td>
+</tr>
+<tr>
+<td>the restored superscripts</td>
+<td>MathML structure of the repaired forms</td>
+<td>one <code>msup</code> inside each <code>msub</code></td>
+</tr>
+<tr>
+<td>the caretless shape</td>
+<td>search for <code>\digamma_{\mathrm{…},…}{</code></td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>delimiters</td>
+<td>count per file</td>
+<td>unchanged: no edit of this pass adds or removes a delimiter</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the section does not claim.</strong> It does not certify the mathematics: a formula that renders can be false, and the dropped caret above is the demonstration that a rendering check is necessary and not sufficient. It does not claim the class list is complete, because KaTeX reports one fault per region and a region that carried three was counted once — the $527$ is a count of regions, not of faults. It does not touch <code>articles_external</code>, where the $47$ control characters of §<em>18</em> stay as the conversions stored them. And it leaves the eleven internal notes that mention a delimiter literally with an odd raw count of <code>$</code>: the scanner masks code spans before it pairs delimiters, the masked count of each of those files is even, and no page of them fails.</p>
       </div>
     </main>
   </div>

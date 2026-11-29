@@ -73,7 +73,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>The quadratic part of the electroweak Lagrangian is not invertible, because it is flat along the orbits. a fixing functional is what makes it invertible, and the functional that is chosen here does two things at once: it gives the would-be Goldstones a mass $\zeta M^2$ and it cancels the derivative mixing between each Goldstone and the vector that ate it. Both jobs are done by one term, and that is why the choice is the one it is.</p>
 <p>$$
-\mathcal{L}_{\mathrm{gf}}=-\frac{1}{2\zeta}\sum_{a=1,2}\left(\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_W\,\xi_{a}\right)^2-\frac{1}{2\zeta}\left(\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\,\xi_\right)^2-\frac{1}{2\zeta_A}\left(\sum_{\imath}\frac{\partial A_{\imath}}{\partial R_{\imath}}\right)^2 .
+\mathcal{L}_{\mathrm{gf}}=-\frac{1}{2\zeta}\sum_{a=1,2}\left(\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_W\,\xi_{a}\right)^2-\frac{1}{2\zeta}\left(\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\,\xi_{0}\right)^2-\frac{1}{2\zeta_A}\left(\sum_{\imath}\frac{\partial A_{\imath}}{\partial R_{\imath}}\right)^2 .
 $$</p>
 <p>The fixing conditions are called $R_\xi$ in the literature. Here the parameter is written $\zeta$, as in <em>BRST Symmetry in Biquaternionic Form</em> and <em>The Yang–Mills Path Integral and the Faddeev–Popov Procedure</em>, because $\xi$ is the three would-be Goldstone fields, written $\xi_a$ with the index down. A reader comparing with a textbook should read $\xi_{\text{there}}=\zeta_{\text{here}}$.</p>
 <p>Fixing the representative is where three separate statements meet, and each is usually made in a different place. The quadratic form is degenerate, and the degeneracy is not a technicality: it <em>is</em> the local symmetry, seen at the level of the free theory. The Goldstones become massive, and their mass is not a physical mass but a coordinate-dependent one. The ghosts appear, and they carry a minus sign that has to be tracked. And the equivalence theorem, which is the physical content of the whole construction, follows from one property of the longitudinal polarisation vector.</p>
@@ -162,19 +162,19 @@ $$</p>
 <p>If the cross term does not cancel, the Goldstone propagator carries a numerator proportional to $p_{\imath} p_{\jmath}$ that grows with energy, and the theory loses manifest power counting even though it remains formally invariant. Cancelling it is what makes every field's propagator fall as $1/\Pi$, and that is the subject of §<em>Power Counting and the Renormalisability Argument</em>.</p>
 <p>Before fixing the representative the quadratic form is degenerate, so its determinant vanishes identically. After fixing the representative the determinant is a product of the blocks, and each block is invertible. What the functional does is factorise a degenerate form into invertible factors, which is the precise sense in which it "fixes" anything.</p>
 <h2 id="the-goldstones-acquire-a-mass">The Goldstones Acquire a Mass</h2>
-<p>From the $\xi^2$ terms of the functional, and with $\xi_\p$ the two charged Goldstones and $\xi_$ the neutral one,</p>
+<p>From the $\xi^2$ terms of the functional, and with $\xi_{\pm}$ the two charged Goldstones and $\xi_{0}$ the neutral one,</p>
 <p>$$
-M_{\xi_\p}^2=\zeta M_W^2 ,
+M_{\xi_{\pm}}^2=\zeta M_W^2 ,
 \qquad
-M_{\xi_}^2=\zeta M_Z^2 .
+M_{\xi_{0}}^2=\zeta M_Z^2 .
 $$</p>
 <p>For the measured masses $M_W=1.4327\times10^{-25}\ \mathrm{kg}$ and $M_Z=1.6258\times10^{-25}\ \mathrm{kg}$, the table reads:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>$\zeta$</th>
-<th>$M_{\xi_\p}=\sqrt{\zeta}\,M_W$ (kg)</th>
-<th>$M_{\xi_}=\sqrt{\zeta}\,M_Z$ (kg)</th>
+<th>$M_{\xi_{\pm}}=\sqrt{\zeta}\,M_W$ (kg)</th>
+<th>$M_{\xi_{0}}=\sqrt{\zeta}\,M_Z$ (kg)</th>
 </tr>
 </thead>
 <tbody>
@@ -220,7 +220,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>At $\zeta=1$ the Goldstone is degenerate with the vector that ate it. $M_{\xi_\p}=M_W$ and $M_{\xi_}=M_Z$ exactly, by the definitions of the two masses. This is the Feynman–'t Hooft condition, and the degeneracy is why it is the condition in which loop calculations are shortest: the $\zeta$-dependent parts of the Connection and Goldstone propagators have poles at the same place, so they combine into single integrals.</p>
+<p>At $\zeta=1$ the Goldstone is degenerate with the vector that ate it. $M_{\xi_{\pm}}=M_W$ and $M_{\xi_{0}}=M_Z$ exactly, by the definitions of the two masses. This is the Feynman–'t Hooft condition, and the degeneracy is why it is the condition in which loop calculations are shortest: the $\zeta$-dependent parts of the Connection and Goldstone propagators have poles at the same place, so they combine into single integrals.</p>
 <p>The Goldstone mass is a function of the parameter, and it vanishes at $\zeta=0$ and diverges at $\zeta\to\infty$. A quantity that can be set to zero or to infinity by a choice of coordinates is not an observable. What is observable is that the Goldstone appears in no asymptotic state: it is not in the $S$-matrix, whatever its propagator's pole.</p>
 <p>The potential has no term linear in $\xi$ and none mixing $h$ with $\xi$, because the vacuum is the minimum along both directions. The functional therefore introduces no new mixing, which is a statement about the shape of the potential and not about the representative.</p>
 <p>The physical spectrum is unchanged: it is the electroweak article's, three massive vectors, one massless photon, one scalar, twelve degrees of freedom. The Goldstones and ghosts are not extra particles; they are the price of a propagator, and they appear only inside loops.</p>
@@ -413,9 +413,9 @@ $$</p>
 <h2 id="the-equivalence-theorem">The Equivalence Theorem</h2>
 <p>For energies large compared with the mass,</p>
 <p>$$
-\mathcal{M}\left(W_{\pm}_L,\ldots\right)=\mathcal{M}\left(\xi_{\pm},\ldots\right)+O\left(\frac{M}{E}\right) ,
+\mathcal{M}\left(W_{\pm,L},\ldots\right)=\mathcal{M}\left(\xi_{\pm},\ldots\right)+O\left(\frac{M}{E}\right) ,
 $$</p>
-<p>and the same with $Z_L$ and $\xi_$. An amplitude with a longitudinal vector in the initial or final state equals the amplitude with the corresponding Goldstone, up to corrections suppressed by the mass over the energy.</p>
+<p>and the same with $Z_L$ and $\xi_{0}$. An amplitude with a longitudinal vector in the initial or final state equals the amplitude with the corresponding Goldstone, up to corrections suppressed by the mass over the energy.</p>
 <p>The longitudinal polarisation vector of a vector of mass $M$ and momentum $p$ is</p>
 <p>$$
 \epsilon_{L,\imath}=\left(\frac{\lvert\vec p\rvert}{M},\ \frac{E}{M}\hat p\right),
@@ -488,8 +488,8 @@ $$</p>
 <tr>
 <th>Condition</th>
 <th>$\zeta$</th>
-<th>$M_{\xi_\p}=M_{c_{\pm}}$ (kg)</th>
-<th>$M_{\xi_}=M_{c^Z}$ (kg)</th>
+<th>$M_{\xi_{\pm}}=M_{c_{\pm}}$ (kg)</th>
+<th>$M_{\xi_{0}}=M_{c^Z}$ (kg)</th>
 </tr>
 </thead>
 <tbody>
@@ -555,7 +555,7 @@ $$</p>
 <p>The parts established here are the parts usually stated without proof: the derivation of the $R_\xi$ structure from the mixing is linear algebra available to any framework, the pole structure is the same linear algebra, and the equivalence theorem is the Ward identity. What is imported is the group, the representation and the scalar.</p>
 <h2 id="summary">Summary</h2>
 <p>The quadratic part of the electroweak Lagrangian is degenerate along the orbits. In the broken phase the flat direction is not a pure local transformation but the simultaneous shift $A_{\imath}\to A_{\imath}+\partial_{\imath}\theta$, $\xi\to\xi+M\theta$, and the corresponding zero mode of the quadratic kernel is $v=(p_{\imath},\,iM)$, verified to $\lVert Kv\rVert/\lVert v\rVert=4.6\times10^{-16}$.</p>
-<p>The $R_\xi$ functional $G_{a}=\partial\cdot W_{a}-\zeta M_W\xi_{a}$, with the analogous neutral and photonic conditions, does two jobs with one term: its cross term $+M\xi\partial\cdot A$ cancels the mixing $-M\xi\partial\cdot A$ from the scalar kinetic term, and its $\xi^2$ term supplies the mass $\zeta M^2$ that the potential cannot. The Goldstones therefore have $M_{\xi_\p}^2=\zeta M_W^2$ and $M_{\xi_}^2=\zeta M_Z^2$, degenerate with the vectors at $\zeta=1$.</p>
+<p>The $R_\xi$ functional $G_{a}=\partial\cdot W_{a}-\zeta M_W\xi_{a}$, with the analogous neutral and photonic conditions, does two jobs with one term: its cross term $+M\xi\partial\cdot A$ cancels the mixing $-M\xi\partial\cdot A$ from the scalar kinetic term, and its $\xi^2$ term supplies the mass $\zeta M^2$ that the potential cannot. The Goldstones therefore have $M_{\xi_{\pm}}^2=\zeta M_W^2$ and $M_{\xi_{0}}^2=\zeta M_Z^2$, degenerate with the vectors at $\zeta=1$.</p>
 <p>The ghosts come from the Faddeev–Popov determinant, have the mass of the Goldstone of their direction, and carry three weights: $\det M$ in the measure, $-1$ per closed loop, and ghost number $\pm1$. The neutral ghost mass matrix has determinant zero for every $\zeta$, and the zero eigenvalue is the photon's ghost, which exists because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken.</p>
 <p>One propagator formula covers the family, $D_{\imath\jmath}=\frac{P_{\imath\jmath}}{\Pi-M^2}+\frac{\zeta L_{\imath\jmath}}{\Pi-\zeta M^2}$, verified against the kernel $K_{\imath\jmath}=(\Pi-M^2)\delta_{\imath\jmath}+(1-\frac{1}{\zeta})p_{\imath} p_{\jmath}$ to $2.2\times10^{-16}$. It gives the Feynman–'t Hooft propagator at $\zeta=1$, the transverse-only propagator at $\zeta=0$, and the Proca propagator at $\zeta\to\infty$, the last to order $1/\zeta$ and algebraically exact in the limit.</p>
 <p>The parameter changes nothing observable: the residue at the physical pole is $P_{\imath\jmath}$ and carries no $\zeta$, and a conserved current is blind to the parameter, drifting by $4.5\times10^{-16}$ across five fixing conditions while a non-conserved current drifts by $0.78$. Every $R_\xi$ propagator falls as $1/\Pi$, so the superficial degree of divergence is bounded by four independently of the number of loops; the unitary fixing condition loses that property, which is why renormalisability is proved in the family and not at its endpoint.</p>
@@ -579,7 +579,7 @@ $$</p>
 <td>The parameter of the photon's functional</td>
 </tr>
 <tr>
-<td>$\xi_{a}$, $\xi_\p$, $\xi_$</td>
+<td>$\xi_{a}$, $\xi_{\pm}$, $\xi_{0}$</td>
 <td>The would-be Goldstone fields, written as the four real components of the doublet in <a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses</a></td>
 </tr>
 <tr>

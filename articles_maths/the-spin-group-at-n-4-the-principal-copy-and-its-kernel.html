@@ -101,14 +101,14 @@ $$</p>
 <h2 id="the-action-on-the-algebra">The Action on the Algebra</h2>
 <p><strong>Definition.</strong> For $q\in SU(2)$ and $X\in M_4(\mathbb{C})$ let</p>
 <p>$$
-\Phi_q(X)=\rho(q)\,X\,\rho(q)^{-1},
+\digamma_{\mathrm{cnj},q}(X)=\rho(q)\,X\,\rho(q)^{-1},
 $$</p>
 <p>where $\rho(q)=\operatorname{Sym}^3 q$. This is the <strong>conjugation action</strong> of the principal copy on the algebra.</p>
-<p><strong>Proposition.</strong> $\rho(q)$ is unitary for every $q$, that is, $\rho(q)^{\dagger}=\rho(q)^{-1}$, and $\Phi_q$ is an algebra automorphism with $\Phi_q\circ\Phi_{q'}=\Phi_{qq'}$.</p>
+<p><strong>Proposition.</strong> $\rho(q)$ is unitary for every $q$, that is, $\rho(q)^{\dagger}=\rho(q)^{-1}$, and $\digamma_{\mathrm{cnj},q}$ is an algebra automorphism with $\digamma_{\mathrm{cnj},q}\circ\digamma_{\mathrm{cnj},q'}=\digamma_{\mathrm{cnj},qq'}$.</p>
 <p><em>Proof.</em> A symmetric power of a unitary matrix is unitary in the orthonormal weight basis, and the transpose conjugate of $\operatorname{Sym}^3 q$ is $\operatorname{Sym}^3(q^{\dagger})=\operatorname{Sym}^3(q^{-1})$. Conjugation by an invertible element is an automorphism, and the composition law is associativity of the product.</p>
-<p><strong>Corollary.</strong> $\Phi_q$ preserves the trace, the determinant, the rank and the spectrum of $X$.</p>
+<p><strong>Corollary.</strong> $\digamma_{\mathrm{cnj},q}$ preserves the trace, the determinant, the rank and the spectrum of $X$.</p>
 <p><em>Proof.</em> All four are invariants of similarity.</p>
-<p><strong>Corollary.</strong> $\Phi_q$ is a unitary operator on the algebra for the Hilbert–Schmidt form, since $\operatorname{tr}\bigl(\Phi_q(X)^{\dagger}\Phi_q(Y)\bigr)=\operatorname{tr}(X^{\dagger}Y)$.</p>
+<p><strong>Corollary.</strong> $\digamma_{\mathrm{cnj},q}$ is a unitary operator on the algebra for the Hilbert–Schmidt form, since $\operatorname{tr}\bigl(\digamma_{\mathrm{cnj},q}(X)^{\dagger}\digamma_{\mathrm{cnj},q}(Y)\bigr)=\operatorname{tr}(X^{\dagger}Y)$.</p>
 <p><em>Proof.</em> Insert $\rho(q)^{\dagger}=\rho(q)^{-1}$ and use the cyclicity of the trace.</p>
 <p><strong>The two-sided form.</strong> The action is written with one factor on each side, and neither the left multiplication alone nor the right multiplication alone is an algebra map. The left multiplication $X\mapsto\rho(q)X$ carries a product $XY$ to $\rho(q)XY$, while the product of the images is $\rho(q)X\rho(q)Y$; the two differ by the second factor. Conjugation is the smallest repair, and it is the reason the action on the algebra is two-sided while the action on the module is one-sided.</p>
 <p><em>Proof.</em> The two displays differ by $\rho(q)$ on the right, which is not the identity unless $q$ is central.</p>
@@ -120,9 +120,9 @@ $$</p>
 <p><strong>The general rule.</strong> For the symmetric power $\operatorname{Sym}^{m}S$ the element $-\mathrm I_2$ acts as $(-1)^{m}$, so the representation is faithful exactly when $m$ is odd, that is, exactly when the label $\tfrac m2$ is a half-integer in the strict sense. At $n=4$ one has $m=3$ and the module is faithful; at $n=3$ one has $m=2$ and the module is not faithful.</p>
 <p><em>Proof.</em> The same computation as in the proposition, with $m$ in place of three.</p>
 <h2 id="the-kernel-on-the-algebra">The Kernel on the Algebra</h2>
-<p><strong>Proposition.</strong> $\Phi_{-\mathrm I}(X)=(-\mathrm I_4)X(-\mathrm I_4)^{-1}=X$ for every $X$, so $-\mathrm I_2$ lies in the kernel of the algebra action.</p>
+<p><strong>Proposition.</strong> $\digamma_{\mathrm{cnj},-\mathrm I}(X)=(-\mathrm I_4)X(-\mathrm I_4)^{-1}=X$ for every $X$, so $-\mathrm I_2$ lies in the kernel of the algebra action.</p>
 <p><em>Proof.</em> The two signs cancel, $(-1)\cdot(-1)=+1$.</p>
-<p><strong>Theorem.</strong> The kernel of $q\mapsto\Phi_q$ is exactly $\{\pm\mathrm I_2\}$, and the image is isomorphic to $SU(2)/\{\pm\mathrm I_2\}\cong SO(3)$.</p>
+<p><strong>Theorem.</strong> The kernel of $q\mapsto\digamma_{\mathrm{cnj},q}$ is exactly $\{\pm\mathrm I_2\}$, and the image is isomorphic to $SU(2)/\{\pm\mathrm I_2\}\cong SO(3)$.</p>
 <p><em>Proof.</em> The proposition gives the inclusion of the centre in the kernel. For the converse, an element in the kernel acts trivially on the algebra, hence on the module, since the module is a quotient of the algebra as a module; by the previous section the kernel of the module action is the centre, so the kernel of the algebra action is contained in the centre. The quotient of $SU(2)$ by its centre is $SO(3)$, and the map to $GL(M_4)$ is injective on the quotient.</p>
 <p><strong>Corollary.</strong> The kernel is not larger than $\{\pm\mathrm I_2\}$: no element of $SU(2)$ outside the centre acts trivially on $M_4(\mathbb{C})$.</p>
 <p><em>Proof.</em> The theorem.</p>
@@ -165,7 +165,7 @@ $$</p>
 <td>the three generators in the weight basis</td>
 </tr>
 <tr>
-<td>$\Phi_q(X)=\rho(q)X\rho(q)^{-1}$</td>
+<td>$\digamma_{\mathrm{cnj},q}(X)=\rho(q)X\rho(q)^{-1}$</td>
 <td>the conjugation action</td>
 </tr>
 <tr>

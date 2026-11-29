@@ -112,13 +112,13 @@ $$</p>
 <p><strong>The Dirac field is the extreme case and it is worth naming.</strong> Its density is first order in the time derivative, so the Hessian vanishes identically and the momentum is not an independent variable at all: it is fixed by the field. <strong>A first-order density has no velocity to invert</strong>, which is why its constraint is not a restriction on a pair but the statement that the pair has half the components one expected.</p>
 <p><strong>The Maxwell case is the geometric one.</strong> $\pi_=0$ because the temporal component of the connection has no conjugate momentum: the curvature contains $\partial_tA_{\imath}$ only through the spatial components. <strong>The constraint is the statement that $A_t$ is not a dynamical variable</strong>, and every consequence of gauge theory follows from taking it seriously.</p>
 <h2 id="the-consistency-condition">The Consistency Condition</h2>
-<p><strong>A constraint must hold at every time, and that is a new equation.</strong> If $\phi_a\approx0$ holds on the constraint surface, then its time derivative must vanish there too:</p>
+<p><strong>A constraint must hold at every time, and that is a new equation.</strong> If $\digamma_{\mathrm{cns},a}\approx0$ holds on the constraint surface, then its time derivative must vanish there too:</p>
 <p>$$
-\dot\phi_a=\{\phi_a,H_T\}+\frac{\partial\phi_a}{\partial r'_t}\approx0 ,
+\dot\digamma_{\mathrm{cns},a}=\{\digamma_{\mathrm{cns},a},H_T\}+\frac{\partial\digamma_{\mathrm{cns},a}}{\partial r'_t}\approx0 ,
 $$</p>
 <p>with $H_T$ the total Hamiltonian — the canonical Hamiltonian plus a combination of the primary constraints with arbitrary multipliers. <strong>This is the consistency condition</strong>, and it has three outcomes:</p>
 <ol>
-<li>it is satisfied identically, and $\phi_a$ is a constraint and nothing more;</li>
+<li>it is satisfied identically, and $\digamma_{\mathrm{cns},a}$ is a constraint and nothing more;</li>
 <li>it determines one of the arbitrary multipliers, and the constraint is <em>second class</em> in embryo;</li>
 <li>it produces a new function of the fields, which must vanish, and that function is a <strong>secondary constraint</strong>.</li>
 </ol>
@@ -134,19 +134,19 @@ $$</p>
 <p>the massive version, in which the constraint <em>determines</em> $A^0$ instead of restricting it. <strong>The mass turns the constraint from a restriction into a solution</strong>, and that is the linear shadow of the statement that a massive vector has one more state than a massless one.</p>
 <p><strong>A secondary constraint is not a weaker statement than a primary one.</strong> Both hold on the constraint surface and both remove components. The difference is provenance — one from the Hessian, one from the dynamics — and the difference matters for the count only through the class, which is next.</p>
 <h2 id="first-class-and-second-class">First Class and Second Class</h2>
-<p><strong>One bracket decides.</strong> A constraint $\phi_a$ is <strong>first class</strong> when its bracket with every constraint vanishes on the constraint surface,</p>
+<p><strong>One bracket decides.</strong> A constraint $\digamma_{\mathrm{cns},a}$ is <strong>first class</strong> when its bracket with every constraint vanishes on the constraint surface,</p>
 <p>$$
-\{\phi_a,\phi_b\}\approx0\quad\text{for all }b ,
+\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}\approx0\quad\text{for all }b ,
 $$</p>
 <p>and <strong>second class</strong> otherwise. <strong>The definition is a statement about the constraint set and not about the constraint alone</strong>: a function that is first class against one set may be second class against a larger one, which is why the split is performed after the list has closed.</p>
-<p><strong>What first class means.</strong> A first-class constraint generates a transformation of the phase-space variables that leaves the constraint surface and the Hamiltonian invariant: it is a <strong>redundancy of the description</strong>, not a restriction on the physics. The Maxwell pair $\pi_$ and $\partial_\imath\pi_{\imath}$ is first class, and together they generate the gauge transformation of $A_\imath$. <strong>First class is gauge symmetry, stated in one bracket.</strong></p>
+<p><strong>What first class means.</strong> A first-class constraint generates a transformation of the phase-space variables that leaves the constraint surface and the Hamiltonian invariant: it is a <strong>redundancy of the description</strong>, not a restriction on the physics. The Maxwell pair $\pi_{0}$ and $\partial_{\imath}\pi_{\imath}$ is first class, and together they generate the gauge transformation of $A_{\imath}$. <strong>First class is gauge symmetry, stated in one bracket.</strong></p>
 <p><strong>What second class means.</strong> A second-class constraint does not generate a redundancy; it removes a pair of phase-space directions and leaves a bracket that must be modified. The Proca pair is second class, and so is the Dirac constraint. <strong>Second class is a genuine restriction</strong>, and the restriction is that the canonical pair is not canonical.</p>
 <p><strong>Why the split is stable under the dynamics.</strong> The bracket of two first-class constraints is first class by the Jacobi identity, so the first-class set is closed; the second-class set is not closed in the same sense, which is exactly why it needs its own bracket. <strong>The asymmetry is not a defect of the classification; it is the classification.</strong></p>
-<p><strong>The corpus's own pair, in its own letters.</strong> The criterion article separates two objects that both look like transformations: $U_{\mathrm{frm}}$, the polar frame of $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, which is a decomposition with twelve physical parameters and is <em>absent</em> from the covariant derivative; and $U_{\mathrm{gau}}(x)$, the local gauge transformation against which $D_\imath$ covariantises. <strong>The Dirac–Bergmann split is what makes the sentence exact</strong>: $U_{\mathrm{gau}}$ is generated by first-class constraints and is a redundancy; $U_{\mathrm{frm}}$ is a change of variables on the physical configuration and is not. A reader who conflates them will count the frame's twelve parameters as gauge and lose them from the fluid.</p>
+<p><strong>The corpus's own pair, in its own letters.</strong> The criterion article separates two objects that both look like transformations: $U_{\mathrm{frm}}$, the polar frame of $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, which is a decomposition with twelve physical parameters and is <em>absent</em> from the covariant derivative; and $U_{\mathrm{gau}}(x)$, the local gauge transformation against which $D_{\imath}$ covariantises. <strong>The Dirac–Bergmann split is what makes the sentence exact</strong>: $U_{\mathrm{gau}}$ is generated by first-class constraints and is a redundancy; $U_{\mathrm{frm}}$ is a change of variables on the physical configuration and is not. A reader who conflates them will count the frame's twelve parameters as gauge and lose them from the fluid.</p>
 <h2 id="the-dirac-bracket">The Dirac Bracket</h2>
-<p><strong>The problem the second-class set creates.</strong> If $\phi_a$ are second class, the matrix $C_{ab}:=\{\phi_a,\phi_b\}$ is invertible on the constraint surface, and the ordinary Poisson bracket is inconsistent with the constraints: $\{\phi_a,\text{anything}\}$ need not vanish, so a bracket computed on the constraint surface differs from the bracket computed off it and then restricted. <strong>The Dirac bracket is the repair</strong>:</p>
+<p><strong>The problem the second-class set creates.</strong> If $\digamma_{\mathrm{cns},a}$ are second class, the matrix $C_{ab}:=\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}$ is invertible on the constraint surface, and the ordinary Poisson bracket is inconsistent with the constraints: $\{\digamma_{\mathrm{cns},a},\text{anything}\}$ need not vanish, so a bracket computed on the constraint surface differs from the bracket computed off it and then restricted. <strong>The Dirac bracket is the repair</strong>:</p>
 <p>$$
-\{A,B\}_{\mathrm D}:=\{A,B\}-\sum_{a,b}\{A,\phi_a\}\,(C^{-1})_{ab}\,\{\phi_b,B\},
+\{A,B\}_{\mathrm D}:=\{A,B\}-\sum_{a,b}\{A,\digamma_{\mathrm{cns},a}\}\,(C^{-1})_{ab}\,\{\digamma_{\mathrm{cns},b},B\},
 \qquad \sum_b C_{ab}(C^{-1})_{bc}=\delta_{ac} ,
 $$</p>
 <p>with the sum over the second-class set. <strong>It is the Poisson bracket projected onto the constraint surface</strong>, and it is the unique bracket that (i) agrees with the Poisson bracket for first-class quantities, (ii) annihilates the second-class constraints, and (iii) satisfies the Jacobi identity.</p>
@@ -184,8 +184,8 @@ $$</p>
 </tr>
 <tr>
 <td>Maxwell</td>
-<td>$8$ ($A_\imath$, $\vec\pi$)</td>
-<td>$1$: $\pi_$</td>
+<td>$8$ ($A_{\imath}$, $\vec\pi$)</td>
+<td>$1$: $\pi_{0}$</td>
 <td>$1$: $\mathrm{div}\,\vec\pi$</td>
 <td>$2$</td>
 <td>$0$</td>
@@ -194,7 +194,7 @@ $$</p>
 <tr>
 <td>Proca</td>
 <td>$8$</td>
-<td>$1$: $\pi_$</td>
+<td>$1$: $\pi_{0}$</td>
 <td>$1$: $\mathrm{div}\,\vec\pi+m^2A_t$</td>
 <td>$0$</td>
 <td>$2$</td>
@@ -256,7 +256,7 @@ $$</p>
 <td>The Hessian of the density in the velocities; its singularity is the source of primary constraints</td>
 </tr>
 <tr>
-<td>$\phi_a\approx0$</td>
+<td>$\digamma_{\mathrm{cns},a}\approx0$</td>
 <td>A constraint; $\approx$ is weak equality, on the constraint surface</td>
 </tr>
 <tr>
@@ -268,7 +268,7 @@ $$</p>
 <td>The Poisson bracket, and $\{\cdot,\cdot\}_{\mathrm D}$ the Dirac bracket</td>
 </tr>
 <tr>
-<td>$C_{ab}=\{\phi_a,\phi_b\}$</td>
+<td>$C_{ab}=\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}$</td>
 <td>The second-class matrix, invertible on the constraint surface</td>
 </tr>
 <tr>

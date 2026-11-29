@@ -331,23 +331,23 @@ $$</p>
 \exp(\theta\,\mathrm{ad}_{\vec e_z})\Big|_{(x,y)}=\begin{pmatrix}\cos2\theta&amp;-\sin2\theta\\ \sin2\theta&amp;\cos2\theta\end{pmatrix},
 $$</p>
 <p>a real rotation by $2\theta$, identity on $e_t$ and $\vec e_z$, so the family is $\pi$-periodic. <strong>Every value has length one</strong>, because $\exp(\theta\,\mathrm{ad}_{\vec e_z})=\mathrm{Ad}_u$ with $u=\cos\theta\,e_t+\sin\theta\,\vec e_z$ — the automorphism half of $\mathrm{SO}(4)$. Verified at $\theta=0.3$ on all three axes.</p>
-<p><strong>The five symmetric sums</strong> $\exp(\phi S_{ab})$ with $S_{ab}=-\tfrac{i}{2}(L_{\vec e_a}R_{\vec e_b}+L_{\vec e_b}R_{\vec e_a})$. On the plane of $(a,b)$,</p>
+<p><strong>The five symmetric sums</strong> $\exp(\theta_{\mathrm{axr}} S_{ab})$ with $S_{ab}=-\tfrac{i}{2}(L_{\vec e_a}R_{\vec e_b}+L_{\vec e_b}R_{\vec e_a})$. On the plane of $(a,b)$,</p>
 <p>$$
-\exp(\phi S_{xy})\Big|_{(x,y)}=\begin{pmatrix}\cos\phi&amp;i\sin\phi\\ i\sin\phi&amp;\cos\phi\end{pmatrix},
+\exp(\theta_{\mathrm{axr}} S_{xy})\Big|_{(x,y)}=\begin{pmatrix}\cos\theta_{\mathrm{axr}}&amp;i\sin\theta_{\mathrm{axr}}\\ i\sin\theta_{\mathrm{axr}}&amp;\cos\theta_{\mathrm{axr}}\end{pmatrix},
 $$</p>
-<p>a cosine on the diagonal and $i\sin\phi$ on the two swaps: at $\phi=\tfrac{\pi}{2}$ it is the $i$-swap, at $\phi=\pi$ it is $\operatorname{diag}(1,-1,-1,1)=\mathrm{Ad}_{\vec e_z}$, of length one. The length is <strong>four</strong> at general $\phi$ (verified at $0.6$) and one at $\phi=\pi$. The same collapse as in $\mathrm{SU}(3)$.</p>
-<p><strong>The two diagonals</strong> $h_x,h_y,h_z$, the phase pairs on two vector axes, of which any two are independent. These are diagonal in the display, with four non-zero entries, so the length is four except at isolated values where they collapse onto minus an axis involution: at $\phi=\pi$, $\exp(\pi h_x)=\operatorname{diag}(1,1,-1,-1)=-E_x$, of length one.</p>
+<p>a cosine on the diagonal and $i\sin\theta_{\mathrm{axr}}$ on the two swaps: at $\theta_{\mathrm{axr}}=\tfrac{\pi}{2}$ it is the $i$-swap, at $\theta_{\mathrm{axr}}=\pi$ it is $\operatorname{diag}(1,-1,-1,1)=\mathrm{Ad}_{\vec e_z}$, of length one. The length is <strong>four</strong> at general $\theta_{\mathrm{axr}}$ (verified at $0.6$) and one at $\theta_{\mathrm{axr}}=\pi$. The same collapse as in $\mathrm{SU}(3)$.</p>
+<p><strong>The two diagonals</strong> $h_x,h_y,h_z$, the phase pairs on two vector axes, of which any two are independent. These are diagonal in the display, with four non-zero entries, so the length is four except at isolated values where they collapse onto minus an axis involution: at $\theta_{\mathrm{axr}}=\pi$, $\exp(\pi h_x)=\operatorname{diag}(1,1,-1,-1)=-E_x$, of length one.</p>
 <p><strong>The six off-diagonal</strong> $\exp(\theta M_a)$ and $\exp(\theta\,iN_a)$ of §4: the first length one for all $\theta$, the second length four except at $\theta=0$ and $\theta=\pi$.</p>
 <p><strong>The one diagonal</strong> $\exp(\theta\,iD)$ of §5: length four except at the centre values.</p>
 <p><strong>What the case establishes.</strong> Fifteen generators, four lengths. The generators themselves have lengths $2,2,2$ (rotations), $2,2,2,2,2$ (symmetric), $2,2,2,2,2,2$ (off-diagonal) and $3$ (diagonal). The <em>families</em> are cheaper than their generators only for the three rotations, where the exponential of a two-word rotation is a one-word automorphism, and for the real quarter-turns, where the exponential of a two-word generator is a one-word sandwich.</p>
 <h2 id="8-case-7-a-general-element">8. Case 7: A General Element</h2>
 <p><strong>The construction.</strong> Every element is a product of the fifteen families. Take</p>
 <p>$$
-g=\Bigl(\prod_{a}\exp(\theta_a\,\mathrm{ad}_{\vec e_a})\Bigr)\exp(\psi_1 h_x)\exp(\psi_2 h_y)\Bigl(\prod_{a&lt;b}\exp(\phi_{ab}S_{ab})\Bigr)\Bigl(\prod_a\exp(\gamma_a M_a)\Bigr)\Bigl(\prod_a\exp(\delta_a iN_a)\Bigr)\exp(\tau\,iD)
+g=\Bigl(\prod_{a}\exp(\theta_a\,\mathrm{ad}_{\vec e_a})\Bigr)\exp(\theta_{\mathrm{phs},1} h_x)\exp(\theta_{\mathrm{phs},2} h_y)\Bigl(\prod_{a&lt;b}\exp(\theta_{\mathrm{axr},ab}S_{ab})\Bigr)\Bigl(\prod_a\exp(\gamma_a M_a)\Bigr)\Bigl(\prod_a\exp(\delta_a iN_a)\Bigr)\exp(\tau\,iD)
 $$</p>
 <p>with the angles</p>
 <p>$$
-\theta=(0.4,-0.7,0.3),\quad \psi=(-0.5,0.9),\quad \phi=(0.6,0.2,-0.8),\quad \gamma=(0.55,-0.25,0.7),\quad \delta=(0.1,0.45,0.3),\quad \tau=0.31 .
+\theta=(0.4,-0.7,0.3),\quad \theta_{\mathrm{phs}}=(-0.5,0.9),\quad \theta_{\mathrm{axr}}=(0.6,0.2,-0.8),\quad \gamma=(0.55,-0.25,0.7),\quad \delta=(0.1,0.45,0.3),\quad \tau=0.31 .
 $$</p>
 <p><strong>The display.</strong> Numerically</p>
 <p>$$
@@ -636,12 +636,12 @@ $$</p>
 <td>three axis involutions, the unit word cancelled</td>
 </tr>
 <tr>
-<td>$\exp(\phi S_{ab})$ for $\phi\notin\pi\mathbb{Z}$</td>
+<td>$\exp(\theta_{\mathrm{axr}} S_{ab})$ for $\theta_{\mathrm{axr}}\notin\pi\mathbb{Z}$</td>
 <td>$4$</td>
 <td>two diagonal entries plus two cross words</td>
 </tr>
 <tr>
-<td>$\exp(\psi h_a)$ for $\psi\notin\pi\mathbb{Z}$</td>
+<td>$\exp(\theta_{\mathrm{phs}} h_a)$ for $\theta_{\mathrm{phs}}\notin\pi\mathbb{Z}$</td>
 <td>$4$</td>
 <td>four diagonal entries</td>
 </tr>

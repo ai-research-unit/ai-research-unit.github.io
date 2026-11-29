@@ -102,19 +102,19 @@ $$</p>
 <h3 id="the-duality-with-positive-unital-maps">The Duality with Positive Unital Maps</h3>
 <p><strong>Theorem.</strong> For compact convex sets $K$ and $L$ the assignment</p>
 <p>$$
-\boxed{\;g\mapsto \Phi_g, \qquad \Phi_g(a) = a\circ g \quad (a\in A(K))\;},
+\boxed{\;g\mapsto \digamma_{\mathrm{pul},g}, \qquad \digamma_{\mathrm{pul},g}(a) = a\circ g \quad (a\in A(K))\;},
 $$</p>
-<p>is an affine bijection from the continuous affine maps $g : L\to K$ onto the positive unital linear maps $\Phi : A(K)\to A(L)$, with inverse sending $\Phi$ to the map whose evaluation at $y\in L$ is $\Phi(\cdot)(y)$.</p>
-<p><em>Proof.</em> If $g$ is affine and continuous then $\Phi_g$ is linear, and it is positive and unital because $a\geq0$ implies $a\circ g\geq0$ and $a = 1$ gives $1$. Conversely if $\Phi$ is positive and unital, the functional $\Phi(\cdot)(y)$ is a state of $A(K)$ for every $y\in L$, so by the previous theorem it is the evaluation at a unique $g(y)\in K$, and $y\mapsto g(y)$ is affine and continuous because each $a\circ g = \Phi(a)$ is; the two assignments are inverse by construction.</p>
+<p>is an affine bijection from the continuous affine maps $g : L\to K$ onto the positive unital linear maps $\digamma_{\mathrm{pul}} : A(K)\to A(L)$, with inverse sending $\digamma_{\mathrm{pul}}$ to the map whose evaluation at $y\in L$ is $\digamma_{\mathrm{pul}}(\cdot)(y)$.</p>
+<p><em>Proof.</em> If $g$ is affine and continuous then $\digamma_{\mathrm{pul},g}$ is linear, and it is positive and unital because $a\geq0$ implies $a\circ g\geq0$ and $a = 1$ gives $1$. Conversely if $\digamma_{\mathrm{pul}}$ is positive and unital, the functional $\digamma_{\mathrm{pul}}(\cdot)(y)$ is a state of $A(K)$ for every $y\in L$, so by the previous theorem it is the evaluation at a unique $g(y)\in K$, and $y\mapsto g(y)$ is affine and continuous because each $a\circ g = \digamma_{\mathrm{pul}}(a)$ is; the two assignments are inverse by construction.</p>
 <p><strong>Proposition (affine maps preserve barycentres).</strong> Let $g : L\to K$ be continuous affine and let $\mu$ be a probability measure on $L$ with barycentre $y$. Then $g(y)$ is the barycentre of the pushed-forward measure $g_*\mu$ on $K$,</p>
 <p>$$
 \boxed{\;g\bigl(r(\mu)\bigr) = r(g_*\mu)\;}.
 $$</p>
 <p><em>Proof.</em> For $a\in A(K)$ one has $\int a\,d(g_*\mu) = \int (a\circ g)\,d\mu = (a\circ g)(y) = a(g(y))$, using the affinity of $a$ and $g$ through the barycentre of $\mu$; the two sides therefore have the same values against every $a$, and they are equal by the separation of points of $K$.</p>
-<p><strong>Corollary (the group of affine automorphisms acts on the function system).</strong> The affine automorphisms of $K$ correspond to the <strong>order automorphisms</strong> of $A(K)$, that is, the linear bijections preserving the cone and the order unit, by $g\mapsto \Phi_g$; the correspondence is an isomorphism of groups.</p>
-<p><em>Proof.</em> An affine automorphism has an affine inverse, so $\Phi_g$ is a unital bijection preserving positivity in both directions, hence an order automorphism; conversely an order automorphism $\Phi$ of $A(K)$ comes from an affine map $g$ by the theorem, and its inverse comes from an affine map that is the inverse of $g$ by the bijection.</p>
+<p><strong>Corollary (the group of affine automorphisms acts on the function system).</strong> The affine automorphisms of $K$ correspond to the <strong>order automorphisms</strong> of $A(K)$, that is, the linear bijections preserving the cone and the order unit, by $g\mapsto \digamma_{\mathrm{pul},g}$; the correspondence is an isomorphism of groups.</p>
+<p><em>Proof.</em> An affine automorphism has an affine inverse, so $\digamma_{\mathrm{pul},g}$ is a unital bijection preserving positivity in both directions, hence an order automorphism; conversely an order automorphism $\digamma_{\mathrm{pul}}$ of $A(K)$ comes from an affine map $g$ by the theorem, and its inverse comes from an affine map that is the inverse of $g$ by the bijection.</p>
 <h3 id="the-extreme-structure-of-the-set-of-operators">The Extreme Structure of the Set of Operators</h3>
-<p><strong>Proposition (the extreme affine maps).</strong> The extreme points of the convex set of positive unital maps $A(K)\to A(L)$ are the maps $\Phi$ that are <strong>multiplicative</strong> on the extreme structure of $A(K)$: for a function system $A(K)$ that is a lattice, the extreme positive unital maps are the <strong>lattice homomorphisms</strong>. In particular, when $A(K) = C(K)$, the extreme positive unital maps $C(K)\to C(L)$ are the maps $a\mapsto a\circ g$ for a continuous $g : L\to K$, and no other.</p>
+<p><strong>Proposition (the extreme affine maps).</strong> The extreme points of the convex set of positive unital maps $A(K)\to A(L)$ are the maps $\digamma_{\mathrm{pul}}$ that are <strong>multiplicative</strong> on the extreme structure of $A(K)$: for a function system $A(K)$ that is a lattice, the extreme positive unital maps are the <strong>lattice homomorphisms</strong>. In particular, when $A(K) = C(K)$, the extreme positive unital maps $C(K)\to C(L)$ are the maps $a\mapsto a\circ g$ for a continuous $g : L\to K$, and no other.</p>
 <p><em>Proof.</em> A positive unital map $C(K)\to C(L)$ is extreme exactly when it is a lattice homomorphism, by the characterisation of the extreme positive operators of a function space in <em>The Cone of Positive Operators</em>; a unital lattice homomorphism $C(K)\to C(L)$ is the pullback along a continuous map, by the Gelfand–Kolmogorov theorem, giving the second statement. The general function system reduces to its lattice envelope.</p>
 <h2 id="the-choquet-boundary">The Choquet Boundary</h2>
 <p><strong>Definition.</strong> The <strong>Choquet boundary</strong> of a compact convex set $K$ is the set $\partial K$ of points $x$ whose evaluation $\mathrm{ev}(x)$ is an extreme point of the state space $A(K)^*_+\cap\{\cdot(1) = 1\}$; equivalently, the points such that the point mass $\delta_x$ is the only <strong>maximal</strong> representing measure.</p>
@@ -163,7 +163,7 @@ $$</p>
 <td>Evaluation, an affine homeomorphism $K\to S(A(K))$</td>
 </tr>
 <tr>
-<td>$\Phi_g(a) = a\circ g$</td>
+<td>$\digamma_{\mathrm{pul},g}(a) = a\circ g$</td>
 <td>Positive unital map associated to the affine map $g$</td>
 </tr>
 <tr>

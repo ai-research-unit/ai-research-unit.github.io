@@ -73,7 +73,7 @@
 <h2 id="introduction">Introduction</h2>
 <p><strong>The question.</strong> The algebra carries an involution $\natural$ that fixes the scalar part and negates the vector part. Conjugating an operator by that involution exchanges the two sides, and the price of the exchange is a moved parameter: a left multiplication becomes a right multiplication by $\natural$ of its parameter. This article asks what the involution is as a map of matrices, what the conjugation is as an operation on arrays, and what the moved parameter costs.</p>
 <p><strong>Why it is the same statement.</strong> This is the in-depth matrix reading of <a href="the-transposition-of-the-two-sides.html">The Transposition of the Two Sides</a>. The display carries the $\mathbb{C}$-linear involution $\natural$ to the adjugate $A\mapsto\operatorname{adj}A=\sigma_2A^{\mathsf T}\sigma_2$, and it carries the two identities and the pair of the source to the two matrix identities of §<em>The First Identity</em> and §<em>The Second Identity</em> below. The statements are the same statements, and only the writing is new.</p>
-<p><strong>What the article proves.</strong> In this order. The involution is the adjugate, $A\mapsto\operatorname{tr}(A)\mathrm I_2-A$, a $\mathbb{C}$-linear involution and an anti-automorphism, and it is <em>not</em> the Hermitian adjoint; the three conjugations $\natural$, $c$ and $*$ of the corpus are distinguished. The first identity $\natural L_A\natural=R_{\natural(A)}$ holds as the matrix identity $\Phi L_A\Phi=R_{\operatorname{adj}A}$ with $\Phi(A)=\operatorname{adj}A$. The second identity is the same with the sides exchanged. The single involution $K(X)=\Phi X\Phi$ is an automorphism of the operator algebra with $\pm1$ eigenspaces of dimensions ten and six, and the fixed operators are those whose coefficient array is symmetric on the three vector pairs and antisymmetric on the three scalar-vector pairs. The four rewriting rules and the eight pairings of a family, a conjugation and a parameter are tabulated. The exchange forces reversal: a bijection that carries every $L_A$ to $R_{\Theta(A)}$ reverses products, and the class of such bijections is exactly $\Theta(A)=CA^{\mathsf T}C^{-1}$. The three exchange-like operations of the display are compared.</p>
+<p><strong>What the article proves.</strong> In this order. The involution is the adjugate, $A\mapsto\operatorname{tr}(A)\mathrm I_2-A$, a $\mathbb{C}$-linear involution and an anti-automorphism, and it is <em>not</em> the Hermitian adjoint; the three conjugations $\natural$, $c$ and $*$ of the corpus are distinguished. The first identity $\natural L_A\natural=R_{\natural(A)}$ holds as the matrix identity $\digamma_{\mathrm{trs}} L_A\digamma_{\mathrm{trs}}=R_{\operatorname{adj}A}$ with $\digamma_{\mathrm{trs}}(A)=\operatorname{adj}A$. The second identity is the same with the sides exchanged. The single involution $K(X)=\digamma_{\mathrm{trs}} X\digamma_{\mathrm{trs}}$ is an automorphism of the operator algebra with $\pm1$ eigenspaces of dimensions ten and six, and the fixed operators are those whose coefficient array is symmetric on the three vector pairs and antisymmetric on the three scalar-vector pairs. The four rewriting rules and the eight pairings of a family, a conjugation and a parameter are tabulated. The exchange forces reversal: a bijection that carries every $L_A$ to $R_{\Theta(A)}$ reverses products, and the class of such bijections is exactly $\Theta(A)=CA^{\mathsf T}C^{-1}$. The three exchange-like operations of the display are compared.</p>
 <p><strong>What the article does not do.</strong> It does not treat the adjoint pair with respect to the Frobenius form, which is <a href="adjoint-pair-of-l-and-r-operators-in-m2c.html">Adjoint Pair of $L$ and $R$ Operators in $M_2(\mathbb{C})$</a>; it does not treat the Hermitian and anti-Hermitian sectors, which is <a href="the-hermitian-pair-of-operators-acting-on-one-side-in-m2c.html">The Hermitian Pair of Operators Acting on One Side in $M_2(\mathbb{C})$</a>; and it does not classify the involutions of the algebra, which is <a href="classification-of-the-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html">Classification of the Structures of the Operators of the Biquaternion Algebra in $M_2(\mathbb{C})$</a>.</p>
 <p><strong>Conventions.</strong> The display is $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, with trace $2Q_t$ and determinant $N(\tilde Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2$. The carrier is read in the Peirce frame, so that $L_A=\mathrm I_2\otimes A$ and $R_B=B^{\mathsf T}\otimes\mathrm I_2$. Any $4\times4$ array printed here is the axis-free array and not the Pauli array: the axis-free family is the unique representative, among the $96$ signed-permutation bases, whose sixteen operator arrays are signed permutations, so its entries are the multiplication table read aloud and every identity checked in it is an integer check (<a href="m4c-axis-free-representation-operators.html">$M_4(\mathbb{C})$ Axis-Free Representation : Operators</a>). The Pauli and gamma arrays are a translation and are refused as primary, because one entry of one of their matrices is diagonal by privilege, which puts a spatial direction into the notation; the privilege is canonical and fixes no invariant.</p>
 <p><strong>The dictionary, stated once.</strong> The involution $\natural$ of the source is $\mathbb{C}$-linear: it leaves the four coefficients untouched and negates the three vector coefficients. Its matrix is the <strong>adjugate</strong>,
@@ -82,7 +82,7 @@ $$
 $$
 and <em>not</em> the Hermitian adjoint $A^{\dagger}=\bar A^{\mathsf T}$. The Hermitian adjoint is the matrix of the star conjugation $\tilde Q^{*}$, the composition of $\natural$ with the entrywise conjugation of the coefficients. The two differ on a general element and coincide on the Hermitian and anti-Hermitian sectors, where they are both equal to $\pm A$. The three conjugations are tabulated in §<em>The Three Conjugations</em>, and the residual of $\mathsf M_2(\tilde Q^{\natural})=\operatorname{adj}A$ on a hundred random elements is below $2\cdot10^{-15}$.</p>
 <p><strong>Boundaries.</strong> The two families are <a href="operators-acting-on-one-side-in-m2c.html">Operators Acting on One Side in $M_2(\mathbb{C})$</a>. The two-sided operators are <a href="operators-acting-on-two-sides-in-m2c.html">Operators Acting on Two Sides in $M_2(\mathbb{C})$</a>. The Hermitian pair is <a href="the-hermitian-pair-of-operators-acting-on-one-side-in-m2c.html">The Hermitian Pair of Operators Acting on One Side in $M_2(\mathbb{C})$</a>. The $n=2$ spine is <a href="the-one-sided-operators-at-n-2.html">The One-Sided Operators at $n=2$</a> and <a href="the-two-sided-operators-and-the-segre-cone-at-n-2.html">The Two-Sided Operators and the Segre Cone at $n=2$</a>.</p>
-<p><strong>Letters.</strong> The involution on matrices is $\Phi(A)=\operatorname{adj}A$. The three conjugations are $\natural$ (the adjugate), $c$ (the congruence $\sigma_2\bar A\sigma_2$ of the entrywise conjugate) and $*$ (the Hermitian adjoint $A^{\dagger}$). The conjugation of operators by $\Phi$ is $K(X)=\Phi X\Phi$.</p>
+<p><strong>Letters.</strong> The involution on matrices is $\digamma_{\mathrm{trs}}(A)=\operatorname{adj}A$. The three conjugations are $\natural$ (the adjugate), $c$ (the congruence $\sigma_2\bar A\sigma_2$ of the entrywise conjugate) and $*$ (the Hermitian adjoint $A^{\dagger}$). The conjugation of operators by $\digamma_{\mathrm{trs}}$ is $K(X)=\digamma_{\mathrm{trs}} X\digamma_{\mathrm{trs}}$.</p>
 <h2 id="the-two-families">The Two Families</h2>
 <p><strong>The arrays.</strong> In the Peirce frame the two one-sided operators are the Kronecker products</p>
 <p>$$
@@ -94,15 +94,15 @@ $$</p>
 <h2 id="the-three-conjugations">The Three Conjugations</h2>
 <p><strong>The involution.</strong> The quaternion conjugation of the source is, in the display,</p>
 <p>$$
-\Phi(A)=\operatorname{adj}A=\operatorname{tr}(A)\mathrm I_2-A
+\digamma_{\mathrm{trs}}(A)=\operatorname{adj}A=\operatorname{tr}(A)\mathrm I_2-A
 =\begin{pmatrix}a_{22}&amp;-a_{12}\\-a_{21}&amp;a_{11}\end{pmatrix},
 $$</p>
-<p>the adjugate. In the coefficient basis it is the sign change $(Q_t,Q_x,Q_y,Q_z)\mapsto(Q_t,-Q_x,-Q_y,-Q_z)$; that is, the matrix of $\Phi$ in the basis $\mathrm I_2,\sigma_1,\sigma_2,\sigma_3$ is $\operatorname{diag}(1,-1,-1,-1)$.</p>
-<p><strong>The two properties.</strong> $\Phi$ is an involution and it reverses products:</p>
+<p>the adjugate. In the coefficient basis it is the sign change $(Q_t,Q_x,Q_y,Q_z)\mapsto(Q_t,-Q_x,-Q_y,-Q_z)$; that is, the matrix of $\digamma_{\mathrm{trs}}$ in the basis $\mathrm I_2,\sigma_1,\sigma_2,\sigma_3$ is $\operatorname{diag}(1,-1,-1,-1)$.</p>
+<p><strong>The two properties.</strong> $\digamma_{\mathrm{trs}}$ is an involution and it reverses products:</p>
 <p>$$
-\Phi(\Phi(A))=A,\qquad \Phi(AB)=\Phi(B)\Phi(A).
+\digamma_{\mathrm{trs}}(\digamma_{\mathrm{trs}}(A))=A,\qquad \digamma_{\mathrm{trs}}(AB)=\digamma_{\mathrm{trs}}(B)\digamma_{\mathrm{trs}}(A).
 $$</p>
-<p><em>Proof.</em> The first is Cayley–Hamilton: $\Phi(\Phi(A))=\operatorname{tr}(\Phi(A))\mathrm I_2-\Phi(A)$, and $\operatorname{tr}(\operatorname{adj}A)=\operatorname{tr}A$ for a $2\times2$ matrix, so the expression returns $A$. The second is the multiplicativity of the determinant and the adjugate, $\operatorname{adj}(AB)=\operatorname{adj}B\operatorname{adj}A$, together with $\operatorname{adj}(\lambda A)=\lambda\operatorname{adj}A$.</p>
+<p><em>Proof.</em> The first is Cayley–Hamilton: $\digamma_{\mathrm{trs}}(\digamma_{\mathrm{trs}}(A))=\operatorname{tr}(\digamma_{\mathrm{trs}}(A))\mathrm I_2-\digamma_{\mathrm{trs}}(A)$, and $\operatorname{tr}(\operatorname{adj}A)=\operatorname{tr}A$ for a $2\times2$ matrix, so the expression returns $A$. The second is the multiplicativity of the determinant and the adjugate, $\operatorname{adj}(AB)=\operatorname{adj}B\operatorname{adj}A$, together with $\operatorname{adj}(\lambda A)=\lambda\operatorname{adj}A$.</p>
 <p><strong>The three conjugations.</strong> The corpus uses three involutions of the display, and they are three different maps:</p>
 <div class="table-scroll"><table>
 <thead>
@@ -136,41 +136,41 @@ $$</p>
 <h2 id="the-first-identity">The First Identity</h2>
 <p><strong>The statement.</strong> For every $A$,</p>
 <p>$$
-\Phi\,L_A\,\Phi=R_{\Phi(A)},
+\digamma_{\mathrm{trs}}\,L_A\,\digamma_{\mathrm{trs}}=R_{\Phi(A)},
 $$</p>
-<p>where the composite means: conjugate the input by $\Phi$, multiply on the left by $A$, conjugate the result by $\Phi$.</p>
+<p>where the composite means: conjugate the input by $\digamma_{\mathrm{trs}}$, multiply on the left by $A$, conjugate the result by $\digamma_{\mathrm{trs}}$.</p>
 <p><strong>The proof.</strong> For every $Y$,</p>
 <p>$$
-\bigl(\Phi L_A\Phi\bigr)(Y)=\Phi\bigl(A\,\Phi(Y)\bigr)=\Phi(\Phi(Y))\,\Phi(A)=Y\,\Phi(A)=R_{\Phi(A)}(Y),
+\bigl(\digamma_{\mathrm{trs}} L_A\digamma_{\mathrm{trs}}\bigr)(Y)=\digamma_{\mathrm{trs}}\bigl(A\,\digamma_{\mathrm{trs}}(Y)\bigr)=\digamma_{\mathrm{trs}}(\digamma_{\mathrm{trs}}(Y))\,\digamma_{\mathrm{trs}}(A)=Y\,\digamma_{\mathrm{trs}}(A)=R_{\Phi(A)}(Y),
 $$</p>
 <p>using the reversal property and then the involution property. The residual on a hundred random elements is below $6\cdot10^{-15}$.</p>
 <p><strong>The reading.</strong> The parameter is conjugated and crosses from the left of the input to its right. The crossing is the reversal, and the conjugation of the parameter is its price. Nothing else is used: not the size of the matrix, not a basis, not the choice of involution beyond its being an involution and an anti-automorphism.</p>
-<p><strong>The unit check.</strong> At $Y=\mathrm I_2$ the composite gives $\Phi(A\,\Phi(\mathrm I_2))=\Phi(A)$, and the right multiplication gives $\mathrm I_2\Phi(A)=\Phi(A)$. The two agree, and the unit is the probe that the source uses.</p>
+<p><strong>The unit check.</strong> At $Y=\mathrm I_2$ the composite gives $\digamma_{\mathrm{trs}}(A\,\digamma_{\mathrm{trs}}(\mathrm I_2))=\digamma_{\mathrm{trs}}(A)$, and the right multiplication gives $\mathrm I_2\digamma_{\mathrm{trs}}(A)=\digamma_{\mathrm{trs}}(A)$. The two agree, and the unit is the probe that the source uses.</p>
 <h2 id="the-second-identity">The Second Identity</h2>
 <p><strong>The statement.</strong></p>
 <p>$$
-\Phi\,R_B\,\Phi=L_{\Phi(B)} .
+\digamma_{\mathrm{trs}}\,R_B\,\digamma_{\mathrm{trs}}=L_{\Phi(B)} .
 $$</p>
 <p><strong>The proof.</strong> For every $Y$,</p>
 <p>$$
-\bigl(\Phi R_B\Phi\bigr)(Y)=\Phi\bigl(\Phi(Y)\,B\bigr)=\Phi(B)\,\Phi(\Phi(Y))=\Phi(B)\,Y=L_{\Phi(B)}(Y).
+\bigl(\digamma_{\mathrm{trs}} R_B\digamma_{\mathrm{trs}}\bigr)(Y)=\digamma_{\mathrm{trs}}\bigl(\digamma_{\mathrm{trs}}(Y)\,B\bigr)=\digamma_{\mathrm{trs}}(B)\,\digamma_{\mathrm{trs}}(\digamma_{\mathrm{trs}}(Y))=\digamma_{\mathrm{trs}}(B)\,Y=L_{\Phi(B)}(Y).
 $$</p>
 <p>This time the parameter stood on the right and crosses to the left, and it arrives conjugated. The residual on a hundred random elements is below $6\cdot10^{-15}$.</p>
-<p><strong>The two proofs are one.</strong> The first identity and the second are the same computation with the two factors of the product written in the opposite order. The whole difference between the two families is that order, and the reversal of $\Phi$ is what moves a parameter across it.</p>
+<p><strong>The two proofs are one.</strong> The first identity and the second are the same computation with the two factors of the product written in the opposite order. The whole difference between the two families is that order, and the reversal of $\digamma_{\mathrm{trs}}$ is what moves a parameter across it.</p>
 <h2 id="the-symmetric-pair">The Symmetric Pair</h2>
 <p><strong>The pair.</strong> Solving each identity for the family gives the form in which the pair is used:</p>
 <p>$$
-L_A=\Phi\,R_{\Phi(A)}\,\Phi,\qquad\qquad R_A=\Phi\,L_{\Phi(A)}\,\Phi .
+L_A=\digamma_{\mathrm{trs}}\,R_{\Phi(A)}\,\digamma_{\mathrm{trs}},\qquad\qquad R_A=\digamma_{\mathrm{trs}}\,L_{\Phi(A)}\,\digamma_{\mathrm{trs}} .
 $$</p>
-<p><em>Proof.</em> Apply the second identity to $\Phi(A)$: $\Phi R_{\Phi(A)}\Phi=L_{\Phi(\Phi(A))}=L_A$. The other display is the first identity applied to $\Phi(A)$.</p>
+<p><em>Proof.</em> Apply the second identity to $\digamma_{\mathrm{trs}}(A)$: $\digamma_{\mathrm{trs}} R_{\Phi(A)}\digamma_{\mathrm{trs}}=L_{\Phi(\Phi(A))}=L_A$. The other display is the first identity applied to $\digamma_{\mathrm{trs}}(A)$.</p>
 <p><strong>The corollary is the working form.</strong> The identities say what conjugation does to a family; the pair says that each family is the conjugate of the other, with no conjugation left outstanding. An equation written in one family can be rewritten in the other by conjugating both sides, and the pair is the substitution that does it.</p>
 <h2 id="the-single-involution-on-the-operator-space">The Single Involution on the Operator Space</h2>
-<p><strong>The definition.</strong> Put $K(X)=\Phi X\Phi$ for an operator $X\in M_4(\mathbb{C})$.</p>
+<p><strong>The definition.</strong> Put $K(X)=\digamma_{\mathrm{trs}} X\digamma_{\mathrm{trs}}$ for an operator $X\in M_4(\mathbb{C})$.</p>
 <p><strong>The properties.</strong> $K$ is an involution of the operator algebra and an automorphism of it:</p>
 <p>$$
 K^2=\mathrm{id},\qquad K(XY)=K(X)K(Y).
 $$</p>
-<p>The first is $\Phi^2=\mathrm{id}$. The second holds because $\Phi(XY)=\Phi(Y)\Phi(X)$ twice: $K(XY)=\Phi XY\Phi=(\Phi X\Phi)(\Phi Y\Phi)$. Two reversals cancel, so the conjugation of an anti-automorphism is an automorphism.</p>
+<p>The first is $\digamma_{\mathrm{trs}}^2=\mathrm{id}$. The second holds because $\digamma_{\mathrm{trs}}(XY)=\digamma_{\mathrm{trs}}(Y)\digamma_{\mathrm{trs}}(X)$ twice: $K(XY)=\digamma_{\mathrm{trs}} XY\digamma_{\mathrm{trs}}=(\digamma_{\mathrm{trs}} X\digamma_{\mathrm{trs}})(\digamma_{\mathrm{trs}} Y\digamma_{\mathrm{trs}})$. Two reversals cancel, so the conjugation of an anti-automorphism is an automorphism.</p>
 <p><strong>The orbits.</strong> The orbits of $K$ are the pairs $\{L_A,R_{\Phi(A)}\}$ and $\{R_B,L_{\Phi(B)}\}$. A one-sided operator is fixed exactly when $R_{\Phi(A)}=L_A$, that is when the two families meet, that is when $A$ is a scalar. Elsewhere the orbit has two elements, one in each family.</p>
 <p><strong>The two eigenspaces.</strong> The involution $K$ splits the operator space:</p>
 <p>$$
@@ -178,7 +178,7 @@ M_4(\mathbb{C})=\operatorname{Fix}(K)\oplus\operatorname{Neg}(K),
 \qquad
 \dim\operatorname{Fix}(K)=10,\quad\dim\operatorname{Neg}(K)=6 .
 $$</p>
-<p>The eigenvalues of $\Phi$ are $+1$ once and $-1$ three times, so those of $K$ are the products $\pm1$ with multiplicities $1+9=10$ and $6$.</p>
+<p>The eigenvalues of $\digamma_{\mathrm{trs}}$ are $+1$ once and $-1$ three times, so those of $K$ are the products $\pm1$ with multiplicities $1+9=10$ and $6$.</p>
 <p><strong>The fixed operators.</strong> On the coefficient array $K$ acts by
 $$
 c(K(X))_{ab}=\varepsilon_a\varepsilon_b\,c(X)_{ba},
@@ -197,18 +197,18 @@ with $\varepsilon_t=1$ and $\varepsilon_x=\varepsilon_y=\varepsilon_z=-1$: a tra
 <tbody>
 <tr>
 <td>$R_B$</td>
-<td>$\Phi\,L_{\Phi(B)}\,\Phi$</td>
+<td>$\digamma_{\mathrm{trs}}\,L_{\Phi(B)}\,\digamma_{\mathrm{trs}}$</td>
 </tr>
 <tr>
 <td>$L_A$</td>
-<td>$\Phi\,R_{\Phi(A)}\,\Phi$</td>
+<td>$\digamma_{\mathrm{trs}}\,R_{\Phi(A)}\,\digamma_{\mathrm{trs}}$</td>
 </tr>
 <tr>
-<td>$\Phi\,R_B\,\Phi$</td>
+<td>$\digamma_{\mathrm{trs}}\,R_B\,\digamma_{\mathrm{trs}}$</td>
 <td>$L_{\Phi(B)}$</td>
 </tr>
 <tr>
-<td>$\Phi\,L_A\,\Phi$</td>
+<td>$\digamma_{\mathrm{trs}}\,L_A\,\digamma_{\mathrm{trs}}$</td>
 <td>$R_{\Phi(A)}$</td>
 </tr>
 </tbody>
@@ -216,14 +216,14 @@ with $\varepsilon_t=1$ and $\varepsilon_x=\varepsilon_y=\varepsilon_z=-1$: a tra
 <p>The first two rows are the pair, and the last two are the identities, which are the same content read the other way: a conjugated one-sided operator <em>is</em> a one-sided operator of the other family, with no conjugation left over.</p>
 <p><strong>A couple.</strong> For a product of one operator from each family, the first row gives</p>
 <p>$$
-L_AR_B=L_A\,\Phi\,L_{\Phi(B)}\,\Phi ,
+L_AR_B=L_A\,\digamma_{\mathrm{trs}}\,L_{\Phi(B)}\,\digamma_{\mathrm{trs}} ,
 $$</p>
-<p>an expression in the left family alone, with the parameter $\Phi(B)$ and two conjugations inserted where the right multiplication stood. Read the other way, the same product is a product of right multiplications only. The price of the move is the conjugation of the parameters and the two copies of $\Phi$ between the factors.</p>
+<p>an expression in the left family alone, with the parameter $\digamma_{\mathrm{trs}}(B)$ and two conjugations inserted where the right multiplication stood. Read the other way, the same product is a product of right multiplications only. The price of the move is the conjugation of the parameters and the two copies of $\digamma_{\mathrm{trs}}$ between the factors.</p>
 <p><strong>The right law follows from the left law.</strong> As a consistency check, derive $R_BR_D=R_{DB}$ from the pair:</p>
 <p>$$
-R_BR_D=\Phi L_{\Phi(B)}\Phi\,\Phi L_{\Phi(D)}\Phi=\Phi L_{\Phi(B)\Phi(D)}\Phi=\Phi L_{\Phi(DB)}\Phi=R_{DB},
+R_BR_D=\digamma_{\mathrm{trs}} L_{\Phi(B)}\digamma_{\mathrm{trs}}\,\digamma_{\mathrm{trs}} L_{\Phi(D)}\digamma_{\mathrm{trs}}=\digamma_{\mathrm{trs}} L_{\Phi(B)\Phi(D)}\digamma_{\mathrm{trs}}=\digamma_{\mathrm{trs}} L_{\Phi(DB)}\digamma_{\mathrm{trs}}=R_{DB},
 $$</p>
-<p>using $\Phi(B)\Phi(D)=\Phi(DB)$, which is the reversal property on two elements. The two laws of the two families are one law seen on the two orbits of $K$.</p>
+<p>using $\digamma_{\mathrm{trs}}(B)\digamma_{\mathrm{trs}}(D)=\digamma_{\mathrm{trs}}(DB)$, which is the reversal property on two elements. The two laws of the two families are one law seen on the two orbits of $K$.</p>
 <p><strong>Equations.</strong> Because $K$ is an involution it is injective, so conjugating both sides of an equation gives an equivalent equation; because it preserves products it acts factor by factor; and because it exchanges the families it writes the result in the other family. An equation written mostly with right multiplications becomes one written mostly with left multiplications, and the four rules are the whole of the operation.</p>
 <h2 id="the-pairings-that-look-alike">The Pairings That Look Alike</h2>
 <p><strong>The eight displays.</strong> A pairing of a family, a conjugation and a parameter has eight forms. Four are true and four are false, and the rule that separates them is that the parameter written inside must be the image of the parameter written outside.</p>
@@ -236,40 +236,40 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$L_A=\Phi R_{\Phi(A)}\Phi$</td>
+<td>$L_A=\digamma_{\mathrm{trs}} R_{\Phi(A)}\digamma_{\mathrm{trs}}$</td>
 <td>true</td>
 </tr>
 <tr>
-<td>$R_A=\Phi L_{\Phi(A)}\Phi$</td>
+<td>$R_A=\digamma_{\mathrm{trs}} L_{\Phi(A)}\digamma_{\mathrm{trs}}$</td>
 <td>true</td>
 </tr>
 <tr>
-<td>$\Phi R_A\Phi=L_{\Phi(A)}$</td>
+<td>$\digamma_{\mathrm{trs}} R_A\digamma_{\mathrm{trs}}=L_{\Phi(A)}$</td>
 <td>true</td>
 </tr>
 <tr>
-<td>$\Phi L_A\Phi=R_{\Phi(A)}$</td>
+<td>$\digamma_{\mathrm{trs}} L_A\digamma_{\mathrm{trs}}=R_{\Phi(A)}$</td>
 <td>true</td>
 </tr>
 <tr>
-<td>$L_A=\Phi R_A\Phi$</td>
-<td>false unless $\Phi(A)=A$, that is unless $A$ is a scalar</td>
+<td>$L_A=\digamma_{\mathrm{trs}} R_A\digamma_{\mathrm{trs}}$</td>
+<td>false unless $\digamma_{\mathrm{trs}}(A)=A$, that is unless $A$ is a scalar</td>
 </tr>
 <tr>
-<td>$R_A=\Phi L_A\Phi$</td>
+<td>$R_A=\digamma_{\mathrm{trs}} L_A\digamma_{\mathrm{trs}}$</td>
 <td>false for the same reason</td>
 </tr>
 <tr>
-<td>$\Phi R_A\Phi=L_A$</td>
+<td>$\digamma_{\mathrm{trs}} R_A\digamma_{\mathrm{trs}}=L_A$</td>
 <td>false for the same reason</td>
 </tr>
 <tr>
-<td>$\Phi L_A\Phi=R_A$</td>
+<td>$\digamma_{\mathrm{trs}} L_A\digamma_{\mathrm{trs}}=R_A$</td>
 <td>false for the same reason</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The failure is exact.</strong> For a non-scalar $A$ the difference between the true and the false displays is the difference between $\Phi(A)$ and $A$, which is $\operatorname{tr}(A)\mathrm I_2-2A$ and does not vanish. There is no element at which all four pairs agree except the scalars.</p>
+<p><strong>The failure is exact.</strong> For a non-scalar $A$ the difference between the true and the false displays is the difference between $\digamma_{\mathrm{trs}}(A)$ and $A$, which is $\operatorname{tr}(A)\mathrm I_2-2A$ and does not vanish. There is no element at which all four pairs agree except the scalars.</p>
 <p><strong>Why a conjugation is needed.</strong> A mapping of the operator algebra that carries every $L_A$ to $R_A$ would have to be additive and would have to satisfy $L_{A+C}\mapsto R_{A+C}$, which is consistent; but it would also have to turn the product $L_AL_C=L_{AC}$ into $R_AR_C=R_{CA}$, and the two orders disagree. No multiplicative map of that kind exists. The conjugation is not decoration: it is what repairs the order, and the repair costs the image of the parameter.</p>
 <h2 id="why-the-exchange-is-reversal">Why the Exchange Is Reversal</h2>
 <p><strong>An arbitrary anti-automorphism.</strong> Let $\Theta$ be a bijection with $\Theta(XY)=\Theta(Y)\Theta(X)$. Then for every $Y$,</p>
@@ -338,16 +338,16 @@ $$</p>
 $$</p>
 <p>It does not exchange the families at all: it is the map of <a href="adjoint-pair-of-l-and-r-operators-in-m2c.html">Adjoint Pair of $L$ and $R$ Operators in $M_2(\mathbb{C})$</a>, and its conjugation of the parameter is the Hermitian adjoint and not $\natural$.</p>
 <p><strong>The conjugation.</strong> The map $K$ exchanges the families, moves the parameter by $\natural$ and is inner on the operator algebra. It is the only one of the three that is an automorphism of $\operatorname{End}(M_2)$; the other two are not, one being anti-multiplicative and the other being a transpose.</p>
-<p><strong>The name.</strong> The source calls the pair a transposition of the two sides, and the name is justified by the plain bilinear adjoint, which is a genuine transpose and which exchanges the sides. The conjugation is the same exchange with the parameter moved, and the two are reconciled by $\Phi$: the conjugated operator and the plain adjoint differ by the conjugation of the parameter.</p>
+<p><strong>The name.</strong> The source calls the pair a transposition of the two sides, and the name is justified by the plain bilinear adjoint, which is a genuine transpose and which exchanges the sides. The conjugation is the same exchange with the parameter moved, and the two are reconciled by $\digamma_{\mathrm{trs}}$: the conjugated operator and the plain adjoint differ by the conjugation of the parameter.</p>
 <h2 id="where-math228-differs">Where $n=2$ Differs</h2>
 <p><strong>The adjugate is linear.</strong> At $n=2$ the adjugate is $A\mapsto\operatorname{tr}(A)\mathrm I_2-A$, a linear map of the matrix, and the involution $\natural$ is therefore a linear map of the four coefficients, namely the sign change of the three vector coefficients. At order $n$ the adjugate is homogeneous of degree $n-1$ and is not linear, so the involution is no longer a linear map of the coefficients and the coefficient-array formulae of §<em>The Single Involution</em> have no direct analogue.</p>
 <p><strong>The fixed space.</strong> At every order the involution fixes exactly the scalars, because $\operatorname{adj}A=A$ forces $A=\lambda\mathrm I$. Here the fixed space of $\natural$ on the carrier is one complex-dimensional and the negated space three-dimensional.</p>
 <p><strong>The operator involution.</strong> The space of operators is sixteen-dimensional, and $K$ splits it into ten and six. At order $n$ the split is into $n^4$ dimensions with the two parts counted by the symmetry conditions of the coefficient array; here ten and six.</p>
 <p><strong>Nothing else differs.</strong> The two identities, the pair, the rewriting rules, the proposition and the class of anti-automorphisms are statements about an algebra of matrices over a field, and they hold at every order with the same proofs. The matrix $\sigma_2$ is replaced by any invertible $C$.</p>
 <h2 id="summary">Summary</h2>
-<p>The involution $\natural$ of the source is the adjugate in the display, $\Phi(A)=\operatorname{adj}A=\operatorname{tr}(A)\mathrm I_2-A=\sigma_2A^{\mathsf T}\sigma_2$, a $\mathbb{C}$-linear involution and an anti-automorphism. It is not the Hermitian adjoint; the Hermitian adjoint is the star conjugation, and the two agree only on the Hermitian and anti-Hermitian sectors.</p>
-<p>The two identities are $\Phi L_A\Phi=R_{\Phi(A)}$ and $\Phi R_B\Phi=L_{\Phi(B)}$, and they hold because the parameter crosses the other factor and the reversal of $\Phi$ carries it across. The symmetric pair $L_A=\Phi R_{\Phi(A)}\Phi$ and $R_A=\Phi L_{\Phi(A)}\Phi$ is the working form, and the four rewriting rules are the pair read forwards and backwards.</p>
-<p>The single involution $K(X)=\Phi X\Phi$ is an automorphism of the operator algebra; on the coefficient array it transposes the two indices and multiplies by $\varepsilon_a\varepsilon_b$, and its eigenspaces have dimensions ten and six. The exchange forces reversal: the bijections that transpose the families are exactly the anti-automorphisms $A\mapsto CA^{\mathsf T}C^{-1}$, and no automorphism transposes them. Of the three exchange-like operations of the display, the conjugation is the only automorphism, the plain bilinear adjoint is the genuine transpose, and the Hermitian adjoint does not exchange the sides at all.</p>
+<p>The involution $\natural$ of the source is the adjugate in the display, $\digamma_{\mathrm{trs}}(A)=\operatorname{adj}A=\operatorname{tr}(A)\mathrm I_2-A=\sigma_2A^{\mathsf T}\sigma_2$, a $\mathbb{C}$-linear involution and an anti-automorphism. It is not the Hermitian adjoint; the Hermitian adjoint is the star conjugation, and the two agree only on the Hermitian and anti-Hermitian sectors.</p>
+<p>The two identities are $\digamma_{\mathrm{trs}} L_A\digamma_{\mathrm{trs}}=R_{\Phi(A)}$ and $\digamma_{\mathrm{trs}} R_B\digamma_{\mathrm{trs}}=L_{\Phi(B)}$, and they hold because the parameter crosses the other factor and the reversal of $\digamma_{\mathrm{trs}}$ carries it across. The symmetric pair $L_A=\digamma_{\mathrm{trs}} R_{\Phi(A)}\digamma_{\mathrm{trs}}$ and $R_A=\digamma_{\mathrm{trs}} L_{\Phi(A)}\digamma_{\mathrm{trs}}$ is the working form, and the four rewriting rules are the pair read forwards and backwards.</p>
+<p>The single involution $K(X)=\digamma_{\mathrm{trs}} X\digamma_{\mathrm{trs}}$ is an automorphism of the operator algebra; on the coefficient array it transposes the two indices and multiplies by $\varepsilon_a\varepsilon_b$, and its eigenspaces have dimensions ten and six. The exchange forces reversal: the bijections that transpose the families are exactly the anti-automorphisms $A\mapsto CA^{\mathsf T}C^{-1}$, and no automorphism transposes them. Of the three exchange-like operations of the display, the conjugation is the only automorphism, the plain bilinear adjoint is the genuine transpose, and the Hermitian adjoint does not exchange the sides at all.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -358,7 +358,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\natural$, $\Phi(A)=\operatorname{adj}A$</td>
+<td>$\natural$, $\digamma_{\mathrm{trs}}(A)=\operatorname{adj}A$</td>
 <td>the quaternion conjugation, the adjugate</td>
 </tr>
 <tr>
@@ -370,7 +370,7 @@ $$</p>
 <td>the Hermitian adjoint</td>
 </tr>
 <tr>
-<td>$K(X)=\Phi X\Phi$</td>
+<td>$K(X)=\digamma_{\mathrm{trs}} X\digamma_{\mathrm{trs}}$</td>
 <td>the conjugation of operators</td>
 </tr>
 <tr>

@@ -84,11 +84,11 @@ then says which of those statements is exact and which is a convention.</p>
 \boxed{\;
 \mathcal L_{\mathcal N=2}
 =\operatorname{Im}\Bigl[
-\int d^{2}\theta\;\tfrac14\,\mathcal F''(\Phi)\,W^{\alpha}W_\alpha
-+\int d^{4}\theta\;\bar\Phi\,\mathcal F'(\Phi)\Bigr],
+\int d^{2}\theta\;\tfrac14\,\mathcal F''(\Xi_{\mathrm{chf}})\,W^{\alpha}W_\alpha
++\int d^{4}\theta\;\bar\Xi_{\mathrm{chf}}\,\mathcal F'(\Xi_{\mathrm{chf}})\Bigr],
 \qquad
-\tau(\Phi)=\mathcal F''(\Phi),\quad
-K=\operatorname{Im}\bigl(\bar\Phi\,\mathcal F'(\Phi)\bigr)
+\tau(\Xi_{\mathrm{chf}})=\mathcal F''(\Xi_{\mathrm{chf}}),\quad
+K=\operatorname{Im}\bigl(\bar\Xi_{\mathrm{chf}}\,\mathcal F'(\Xi_{\mathrm{chf}})\bigr)
 \;}
 $$</p>
 <p>so the whole theory is a holomorphic function $\mathcal F$ of one adjoint chiral
@@ -129,7 +129,7 @@ on the Coulomb branch, for the quantities just listed.</p>
 <td>4</td>
 </tr>
 <tr>
-<td>$\phi$</td>
+<td>$\digamma_{\mathrm{scf}}$</td>
 <td>one complex scalar</td>
 <td>$\mathbf 1$</td>
 <td>$+2$</td>
@@ -152,10 +152,10 @@ $\mathcal N=1$ decomposition</p>
 \mathcal N=2\ \text{vector}
 =\underbrace{(A_\mu,\lambda)}_{\mathcal N=1\ \text{vector}}
 \;\oplus\;
-\underbrace{(\phi,\psi)}_{\mathcal N=1\ \text{chiral}\ \Phi},
+\underbrace{(\digamma_{\mathrm{scf}},\digamma_{\mathrm{fer}})}_{\mathcal N=1\ \text{chiral}\ \Phi},
 $$</p>
-<p>with $\psi$ the second gaugino. The two gaugini are rotated into each other by
-the second supersymmetry; the scalar $\phi$ is the partner of the chiral
+<p>with $\digamma_{\mathrm{fer}}$ the second gaugino. The two gaugini are rotated into each other by
+the second supersymmetry; the scalar $\digamma_{\mathrm{scf}}$ is the partner of the chiral
 multiplet's auxiliary field.</p>
 <p><strong>Matter.</strong> A hypermultiplet is, in $\mathcal N=1$ language, a pair of chiral
 multiplets $Q,\tilde Q$ (or a pseudoreal pair), carrying four real scalars and two
@@ -165,13 +165,13 @@ relative to $\mathcal N=1$, where any complex representation is allowed.</p>
 <h2 id="the-lagrangian-and-the-prepotential">The Lagrangian and the Prepotential</h2>
 <p><strong>Non-Abelian caveat.</strong> The superspace formula above is exact for an Abelian
 vector multiplet. For non-Abelian $G$ the prepotential is a gauge-invariant
-function of the adjoint $\Phi$ (typically through $\operatorname{Tr}\Phi^{k}$),
-and the formula is understood on the Coulomb branch, where $\Phi$ lies in the
+function of the adjoint $\Xi_{\mathrm{chf}}$ (typically through $\operatorname{Tr}\Xi_{\mathrm{chf}}^{k}$),
+and the formula is understood on the Coulomb branch, where $\Xi_{\mathrm{chf}}$ lies in the
 Cartan subalgebra and the theory reduces to $r=\operatorname{rank}G$ Abelian
 multiplets. This is the setting in which the Seiberg–Witten solution lives.</p>
-<p><strong>Pure theory.</strong> With $\mathcal F(\Phi)=\tfrac12\tau_0\Phi^{2}$,</p>
+<p><strong>Pure theory.</strong> With $\mathcal F(\Xi_{\mathrm{chf}})=\tfrac12\tau_0\Xi_{\mathrm{chf}}^{2}$,</p>
 <p>$$
-\tau=\tau_0,\qquad K=\operatorname{Im}(\tau_0)|\Phi|^{2},
+\tau=\tau_0,\qquad K=\operatorname{Im}(\tau_0)|\Xi_{\mathrm{chf}}|^{2},
 $$</p>
 <p>canonical kinetic terms and a constant coupling at tree level.</p>
 <p><strong>Components.</strong> With the scalar kinetic term normalized with an overall
@@ -180,25 +180,25 @@ $1/g^{2}$,</p>
 \mathcal L=\frac{1}{g^{2}}\operatorname{Tr}\Bigl[
 -\tfrac14F_{\mu\nu}F^{\mu\nu}
 +i\bar\lambda\bar\sigma^{\mu}D_\mu\lambda
-+i\bar\psi\bar\sigma^{\mu}D_\mu\psi
-+D_\mu\bar\phi\,D^{\mu}\phi
--\tfrac12[\phi,\bar\phi]^{2}
--i\sqrt2\,\lambda[\psi,\phi]+\text{h.c.}\Bigr].
++i\bar\digamma_{\mathrm{fer}}\bar\sigma^{\mu}D_\mu\digamma_{\mathrm{fer}}
++D_\mu\bar\digamma_{\mathrm{scf}}\,D^{\mu}\digamma_{\mathrm{scf}}
+-\tfrac12[\digamma_{\mathrm{scf}},\bar\digamma_{\mathrm{scf}}]^{2}
+-i\sqrt2\,\lambda[\digamma_{\mathrm{fer}},\digamma_{\mathrm{scf}}]+\text{h.c.}\Bigr].
 $$</p>
 <p>The scalar potential is a single D-term,</p>
 <p>$$
-V=\frac{1}{2g^{2}}\operatorname{Tr}\bigl([\phi,\bar\phi]^{2}\bigr),
+V=\frac{1}{2g^{2}}\operatorname{Tr}\bigl([\digamma_{\mathrm{scf}},\bar\digamma_{\mathrm{scf}}]^{2}\bigr),
 $$</p>
-<p>which vanishes exactly where $[\phi,\bar\phi]=0$: the Coulomb branch. In the
-canonical normalization $V=\frac{g^{2}}{8}\operatorname{Tr}([\phi,\bar\phi]^{2})$;
-the two differ by $\phi\to g\phi$ and describe the same physics. The Yukawa
-coupling $-i\sqrt2\,\lambda[\psi,\phi]$ is fixed by $\mathcal N=2$; its sign and
+<p>which vanishes exactly where $[\digamma_{\mathrm{scf}},\bar\digamma_{\mathrm{scf}}]=0$: the Coulomb branch. In the
+canonical normalization $V=\frac{g^{2}}{8}\operatorname{Tr}([\digamma_{\mathrm{scf}},\bar\digamma_{\mathrm{scf}}]^{2})$;
+the two differ by $\digamma_{\mathrm{scf}}\to g\digamma_{\mathrm{scf}}$ and describe the same physics. The Yukawa
+coupling $-i\sqrt2\,\lambda[\digamma_{\mathrm{fer}},\digamma_{\mathrm{scf}}]$ is fixed by $\mathcal N=2$; its sign and
 the factor $\sqrt2$ are convention.</p>
 <p><strong>Special Kähler geometry.</strong> The Kähler potential is not arbitrary:</p>
 <p>$$
-K=\operatorname{Im}\bigl(\bar\Phi\,\mathcal F'(\Phi)\bigr),
+K=\operatorname{Im}\bigl(\bar\Xi_{\mathrm{chf}}\,\mathcal F'(\Xi_{\mathrm{chf}})\bigr),
 \qquad
-g_{\Phi\bar\Phi}=\partial_\Phi\partial_{\bar\Phi}K=\operatorname{Im}\tau(\Phi).
+g_{\Phi\bar\Phi}=\partial_\Phi\partial_{\bar\Phi}K=\operatorname{Im}\tau(\Xi_{\mathrm{chf}}).
 $$</p>
 <p>This is the rigid special Kähler condition: the metric is the imaginary part of
 the second derivative of a holomorphic prepotential. Equivalently, the geometry
@@ -215,8 +215,8 @@ correction,</p>
 \mathcal F_{\text{pert}}=\mathcal F_{\text{tree}}+\mathcal F_{1\text{-loop}},
 \qquad
 \mathcal F_{1\text{-loop}}
-=c_1\sum_{\text{roots}}(\Phi\cdot\alpha)^{2}
-\log\frac{(\Phi\cdot\alpha)^{2}}{\Lambda^{2}},
+=c_1\sum_{\text{roots}}(\Xi_{\mathrm{chf}}\cdot\alpha)^{2}
+\log\frac{(\Xi_{\mathrm{chf}}\cdot\alpha)^{2}}{\Lambda^{2}},
 $$</p>
 <p>with $c_1$ normalization-dependent. There are no higher-loop perturbative
 corrections; there <em>are</em> non-perturbative instanton corrections, and those are
@@ -224,7 +224,7 @@ what the curve encodes. The two statements must be kept apart: the
 $\mathcal N=2$ prepotential is not one-loop exact, only its perturbative part is.</p>
 <h2 id="the-seibergwitten-curve">The Seiberg–Witten Curve</h2>
 <p><strong>Pure $SU(2)$.</strong> The Coulomb branch is parameterized by
-$u=\langle\operatorname{Tr}\phi^{2}\rangle$. The curve is</p>
+$u=\langle\operatorname{Tr}\digamma_{\mathrm{scf}}^{2}\rangle$. The curve is</p>
 <p>$$
 \boxed{\;y^{2}=x^{3}-u\,x^{2}+\frac{\Lambda^{4}}{4}\,x\;}
 $$</p>
@@ -281,7 +281,7 @@ $SL(2,\mathbb Z)$, up to the $\pm1$ that acts trivially on $\tau$.</p>
 <p>$$
 y^{2}=P(x)^{2}-4\Lambda^{2N_c-N_f}\prod_{i=1}^{N_f}(x-m_i),
 \qquad
-P(x)=\prod_{j=1}^{N_c}(x-\phi_j),\quad \sum_j\phi_j=0,
+P(x)=\prod_{j=1}^{N_c}(x-\digamma_{\mathrm{scf},j}),\quad \sum_j\digamma_{\mathrm{scf},j}=0,
 $$</p>
 <p>and the differential is the natural generalization of the $SU(2)$ one. At
 $N_f=2N_c$ the $\Lambda$-exponent vanishes and the theory is a candidate
@@ -329,7 +329,7 @@ full theory rather than only in the infrared.</p>
 \mathcal N=2\ \text{hypermultiplet in the adjoint},
 $$</p>
 <p>set the hypermultiplet mass to zero, and take
-$\mathcal F=\tfrac12\tau_0\Phi^{2}$ with no corrections. Then $\beta=0$
+$\mathcal F=\tfrac12\tau_0\Xi_{\mathrm{chf}}^{2}$ with no corrections. Then $\beta=0$
 identically and the curve degenerates to a constant-$\tau$ family. In this sense
 $\mathcal N=4$ is the conformally invariant corner of the $\mathcal N=2$
 landscape.</p>
@@ -392,11 +392,11 @@ describes a family of theories whose singular loci are themselves new theories.<
 </thead>
 <tbody>
 <tr>
-<td>$\Phi$</td>
-<td>adjoint chiral superfield containing $\phi,\psi$</td>
+<td>$\Xi_{\mathrm{chf}}$</td>
+<td>adjoint chiral superfield containing $\digamma_{\mathrm{scf}},\digamma_{\mathrm{fer}}$</td>
 </tr>
 <tr>
-<td>$\mathcal F(\Phi)$</td>
+<td>$\mathcal F(\Xi_{\mathrm{chf}})$</td>
 <td>holomorphic prepotential</td>
 </tr>
 <tr>
@@ -404,11 +404,11 @@ describes a family of theories whose singular loci are themselves new theories.<
 <td>complexified gauge coupling</td>
 </tr>
 <tr>
-<td>$K=\operatorname{Im}(\bar\Phi\mathcal F')$</td>
+<td>$K=\operatorname{Im}(\bar\Xi_{\mathrm{chf}}\mathcal F')$</td>
 <td>special Kähler potential</td>
 </tr>
 <tr>
-<td>$u=\langle\operatorname{Tr}\phi^{2}\rangle$</td>
+<td>$u=\langle\operatorname{Tr}\digamma_{\mathrm{scf}}^{2}\rangle$</td>
 <td>Coulomb-branch modulus, pure $SU(2)$</td>
 </tr>
 <tr>

@@ -142,11 +142,11 @@ $$</p>
 <p><strong>The derivative away from the origin.</strong> The general formula, proved in <em>The Lie Algebra and the Exponential Map</em>, §<em>The Differential of the Exponential</em>, is</p>
 <p>$$
 d\exp_X(Y)=e^{X}\sum_{k\ge0}\frac{(-1)^{k}}{(k+1)!}(\operatorname{ad}_X)^{k}Y
-=e^{X}\,\varphi(\operatorname{ad}_X)\,Y,
+=e^{X}\,\digamma_{\mathrm{dyn}}(\operatorname{ad}_X)\,Y,
 \qquad
-\varphi(z)=\frac{1-e^{-z}}{z},
+\digamma_{\mathrm{dyn}}(z)=\frac{1-e^{-z}}{z},
 $$</p>
-<p>with $\varphi(0)=1$ by continuity and $\operatorname{ad}_X(Y)=[X,Y]$. The formula is quoted; only its zeros are used below, and they are read off from $\varphi$.</p>
+<p>with $\digamma_{\mathrm{dyn}}(0)=1$ by continuity and $\operatorname{ad}_X(Y)=[X,Y]$. The formula is quoted; only its zeros are used below, and they are read off from $\digamma_{\mathrm{dyn}}$.</p>
 <h3 id="explicit-neighbourhoods">Explicit Neighbourhoods</h3>
 <p>The inverse function theorem gives neighbourhoods without a size. A size can be produced from the logarithmic series, and the production is worth carrying out because it shows how far the local inverse reaches.</p>
 <p><strong>Proposition.</strong> Let $\lVert X\rVert&lt;1$. Then the series $\log(\mathrm I+X)=\sum_{k\ge1}(-1)^{k+1}X^{k}/k$ converges absolutely, and $\exp\log(\mathrm I+X)=\mathrm I+X$.</p>
@@ -155,9 +155,9 @@ $$</p>
 <p><strong>Proof.</strong> The estimate $\lVert e^{X}-\mathrm I\rVert\le\sum_{k\ge1}\lVert X\rVert^{k}/k!=e^{\lVert X\rVert}-1$ holds by the triangle inequality and submultiplicativity. For $\lVert X\rVert&lt;\log2$ the right side is less than $1$, so $\log\exp X$ is defined by the previous proposition, and the two compositions of the mutually inverse scalar series give the identity.</p>
 <p>So $\exp$ maps the open ball $U=\{X:\lVert X\rVert&lt;\log2\}$ bijectively onto its image, with inverse $\log$, and the image contains the set of rotations $R$ with $\lVert R-\mathrm I\rVert&lt;1$. The number $\log2$ is not optimal, and it is not meant to be; what matters is that it is explicit and that the proof uses only the series.</p>
 <h3 id="where-the-differential-is-singular">Where the Differential Is Singular</h3>
-<p>The zeros of $\varphi$ are the points $z\in2\pi i\mathbb Z\smallsetminus\{0\}$, since $e^{-z}=1$ exactly there. So $d\exp_X$ is singular exactly when $\operatorname{ad}_X$ has a nonzero eigenvalue in $2\pi i\mathbb Z$.</p>
+<p>The zeros of $\digamma_{\mathrm{dyn}}$ are the points $z\in2\pi i\mathbb Z\smallsetminus\{0\}$, since $e^{-z}=1$ exactly there. So $d\exp_X$ is singular exactly when $\operatorname{ad}_X$ has a nonzero eigenvalue in $2\pi i\mathbb Z$.</p>
 <p><strong>Proposition.</strong> In $\mathfrak{so}(3)$ the singular set of $d\exp$ is the union of the spheres $\lVert X\rVert\in2\pi\mathbb Z\smallsetminus\{0\}$, and at such a point the rank drops from $3$ to $1$.</p>
-<p><strong>Proof.</strong> For $X=\theta J_{23}$ the eigenvalues of $\operatorname{ad}_X$ on $\mathfrak{so}(3)$ are $0,\pm i\theta$, computed from the cross-product structure constants; the singular values of $d\exp_X$ were computed numerically and are $(1.41,1.41,1.41)$ at $\theta=0.3$, $(1.41,0.90,0.90)$ at $\theta=\pi$, and $(1.41,0,0)$ at $\theta=2\pi$. The last value is the prediction: $\operatorname{ad}_X$ has the eigenvalue $\pm2\pi i$ there, $\varphi$ vanishes on the two-dimensional complement of the kernel of $\operatorname{ad}_X$, and the kernel of $d\exp_X$ is that complement.</p>
+<p><strong>Proof.</strong> For $X=\theta J_{23}$ the eigenvalues of $\operatorname{ad}_X$ on $\mathfrak{so}(3)$ are $0,\pm i\theta$, computed from the cross-product structure constants; the singular values of $d\exp_X$ were computed numerically and are $(1.41,1.41,1.41)$ at $\theta=0.3$, $(1.41,0.90,0.90)$ at $\theta=\pi$, and $(1.41,0,0)$ at $\theta=2\pi$. The last value is the prediction: $\operatorname{ad}_X$ has the eigenvalue $\pm2\pi i$ there, $\digamma_{\mathrm{dyn}}$ vanishes on the two-dimensional complement of the kernel of $\operatorname{ad}_X$, and the kernel of $d\exp_X$ is that complement.</p>
 <p>The singularity at $\lVert X\rVert=2\pi$ is not an accident of the norm. It is the point where $\exp X=\mathrm I$, and the same computation shows that $\exp$ cannot be a local homeomorphism there, hence cannot be a covering map. That observation is used in §<em>The Kernel Is Not Discrete</em>.</p>
 <h2 id="t4-surjectivity">T4: Surjectivity</h2>
 <h3 id="the-normal-form-of-a-rotation">The Normal Form of a Rotation</h3>
@@ -175,7 +175,7 @@ $$</p>
 <h3 id="the-log-and-how-many-there-are">The Log, and How Many There Are</h3>
 <p><strong>Proposition.</strong> Let $R\in\mathrm{SO}(n)$ have rotation angles in $(0,\pi)$ distinct in absolute value. Then there is exactly one $A\in\mathfrak{so}(n)$ with $\exp A=R$ and all eigenvalues of $A$ in the strip $\lvert\operatorname{Im}\lambda\rvert\le\pi$.</p>
 <p><strong>Proof.</strong> Existence is the construction of T4 with the angles taken as they are, which puts the eigenvalues of $A$ at $\pm i\theta$ with $\theta\in(0,\pi)$. For uniqueness, let $B$ be another such logarithm. Then $B$ commutes with $R$, because $B$ commutes with its own exponential, so $B$ preserves every eigenspace of $R$. The hypotheses put the spectrum of $R$ in the unit circle away from $-1$, and the eigenspaces are of two kinds.</p>
-<p><em>The planes.</em> Each angle $\theta\in(0,\pi)$ contributes the eigenvalues $e^{\pm i\theta}$ and the real two-dimensional eigenspace $V_\theta$ spanned by the corresponding complex eigenvectors and their conjugates. Distinct angles give distinct eigenspaces, which is where the hypothesis of distinctness is used. On $V_\theta$ the matrix $B$ is real and anti-Hermitian and commutes with the rotation $R(\theta)$, so $B=\phi J$ with $\phi$ real; the eigenvalues of $B$ there are $\pm i\phi$, and $e^{i\phi}=e^{i\theta}$ with $\lvert\phi\rvert\le\pi$ forces $\phi=\theta$. So $B=A$ on each plane.</p>
+<p><em>The planes.</em> Each angle $\theta\in(0,\pi)$ contributes the eigenvalues $e^{\pm i\theta}$ and the real two-dimensional eigenspace $V_\theta$ spanned by the corresponding complex eigenvectors and their conjugates. Distinct angles give distinct eigenspaces, which is where the hypothesis of distinctness is used. On $V_\theta$ the matrix $B$ is real and anti-Hermitian and commutes with the rotation $R(\theta)$, so $B=\theta_{\mathrm{axr}} J$ with $\theta_{\mathrm{axr}}$ real; the eigenvalues of $B$ there are $\pm i\theta_{\mathrm{axr}}$, and $e^{i\theta_{\mathrm{axr}}}=e^{i\theta}$ with $\lvert\theta_{\mathrm{axr}}\rvert\le\pi$ forces $\theta_{\mathrm{axr}}=\theta$. So $B=A$ on each plane.</p>
 <p><em>The fixed space.</em> On $V_+=\ker(R-\mathrm I)$ the matrix $B$ preserves the space, is antisymmetric there, and has $\exp B=\mathrm I$. Its eigenvalues are therefore in $2\pi i\mathbb Z$, and the strip condition leaves only $0$; a real antisymmetric matrix with all eigenvalues zero is zero, since it is diagonalisable over $\mathbb C$. So $B=A=0$ on $V_+$.</p>
 <p>The two parts exhaust $\mathbb R^{n}$ and $B=A$ on both.</p>
 <p><strong>The angles equal to $\pi$.</strong> They are excluded, and they break uniqueness twice over: at the half-turn the two logarithms $\pm\pi J$ of a plane have the same exponential, and a four-dimensional $-1$ eigenspace carries a whole two-sphere of complex structures, all with the same exponential. So the count below is a statement about the generic element.</p>
@@ -195,7 +195,7 @@ $$</p>
 <p><strong>Proposition.</strong> $\operatorname{Ad}_R$ is an automorphism of $\mathfrak{so}(n)$, the map $R\mapsto\operatorname{Ad}_R$ is a homomorphism $\mathrm{SO}(n)\to\operatorname{Aut}\mathfrak{so}(n)$, and $\operatorname{Ad}_{e^{tX}}=e^{t\operatorname{ad}_X}$.</p>
 <p><strong>Proof.</strong> The transpose of $RXR^{\mathsf T}$ is $RX^{\mathsf T}R^{\mathsf T}=-RXR^{\mathsf T}$, so the image is antisymmetric; the map is a composition of conjugations, hence an automorphism; multiplicativity is $(RS)X(RS)^{\mathsf T}=R(SXS^{\mathsf T})R^{\mathsf T}$. For the last statement, $t\mapsto\operatorname{Ad}_{e^{tX}}$ is a one-parameter subgroup of $\operatorname{GL}(\mathfrak{so}(n))$, hence of the form $e^{tT}$ for one operator $T$, and differentiating at $0$ gives $T(Y)=\frac{d}{dt}\bigl(e^{tX}Ye^{-tX}\bigr)\big|_{0}=XY-YX$, which is $\operatorname{ad}_X(Y)$.</p>
 <p><strong>Corollary.</strong> $\operatorname{Ad}_{\exp X}=e^{\operatorname{ad}_X}$, and the derivative of $\operatorname{Ad}$ at the identity is $\operatorname{ad}$.</p>
-<p>This is the reason the singular set of $d\exp$ is described by $\operatorname{ad}$: the two maps are the same map read in two ways, and $\varphi$ is the derivative of $\exp$ in exponential coordinates.</p>
+<p>This is the reason the singular set of $d\exp$ is described by $\operatorname{ad}$: the two maps are the same map read in two ways, and $\digamma_{\mathrm{dyn}}$ is the derivative of $\exp$ in exponential coordinates.</p>
 <h3 id="the-bracket-as-the-whole-local-structure">The Bracket as the Whole Local Structure</h3>
 <p><strong>The Campbell–Baker–Hausdorff formula.</strong> For $X,Y$ small enough there is $Z\in\mathfrak{so}(n)$ with $e^{X}e^{Y}=e^{Z}$, and</p>
 <p>$$
@@ -222,7 +222,7 @@ $$</p>
 <p>The exponential is onto but not a covering map, so it is not the map that exhibits the global structure. The covering map is the one from the spin group.</p>
 <p><strong>The facts, quoted.</strong> $\mathrm{SO}(n)$ is a Lie group with algebra $\mathfrak{so}(n)$; for $n\ge3$ it is not simply connected and its universal cover is the spin group $\mathrm{Spin}(n)$, a double cover $\mathrm{Spin}(n)\to\mathrm{SO}(n)$ with kernel $\{\pm1\}$; the fundamental group is $\mathbb Z/2$ for $n\ge3$ and $\mathbb Z$ for $n=2$. The details are <em>The Rotor as a Square Root of a Rotation</em> and <em>The Fundamental Group of a Lie Group</em>.</p>
 <p><strong>Which correspondence is global.</strong> Lie's third theorem attaches to a real Lie algebra a simply connected group, unique up to isomorphism. Applied to $\mathfrak{so}(n)$ it gives $\mathrm{Spin}(n)$, not $\mathrm{SO}(n)$. So the global correspondence is $\mathfrak{so}(n)\leftrightarrow\mathrm{Spin}(n)$, and the correspondence with $\mathrm{SO}(n)$ is the composition of that one with a covering. This is the precise sense in which the algebra does not determine the group: it determines the simply connected one.</p>
-<p><strong>The two cases where the exponential is the cover.</strong> At $n=1$ both sides are trivial. At $n=2$ the algebra is a line and $\exp:\mathbb R\to S^{1}$ is the universal covering map, with fibre $\mathbb Z$ and no singular points, because $\operatorname{ad}=0$ on an abelian algebra and $\varphi(0)=1$. From $n=3$ on, the singular locus is nonempty and the exponential ceases to be a covering.</p>
+<p><strong>The two cases where the exponential is the cover.</strong> At $n=1$ both sides are trivial. At $n=2$ the algebra is a line and $\exp:\mathbb R\to S^{1}$ is the universal covering map, with fibre $\mathbb Z$ and no singular points, because $\operatorname{ad}=0$ on an abelian algebra and $\digamma_{\mathrm{dyn}}(0)=1$. From $n=3$ on, the singular locus is nonempty and the exponential ceases to be a covering.</p>
 <h2 id="the-ladder">The Ladder</h2>
 <p>The five statements read off the rungs, with the numbers computed from the formulas rather than quoted:</p>
 <div class="table-scroll"><table>
@@ -458,7 +458,7 @@ $$</p>
 <td>the standard maximal torus, $r=\lfloor n/2\rfloor$ plane blocks</td>
 </tr>
 <tr>
-<td>$\varphi$</td>
+<td>$\digamma_{\mathrm{dyn}}$</td>
 <td>$(1-e^{-z})/z$, the scalar factor of $d\exp$</td>
 </tr>
 <tr>

@@ -133,60 +133,60 @@ both series converging absolutely.</p>
 <p>The corollary is the reason that Poisson summation on the adeles is described as the analytic form of the Riemann–Roch theorem; in the number field case the corresponding statement is the subject of the next section.</p>
 <h2 id="local-zeta-integrals">Local Zeta Integrals</h2>
 <h3 id="definitions-and-convergence">Definitions and Convergence</h3>
-<p><strong>Definition.</strong> Let $v$ be a place, $\chi_v$ a continuous homomorphism $K_v^\times \to \mathbb{C}^\times$ (a <strong>quasicharacter</strong>) and $\Phi_v$ a Schwartz–Bruhat function on $K_v$. The <strong>local zeta integral</strong> is
+<p><strong>Definition.</strong> Let $v$ be a place, $\chi_v$ a continuous homomorphism $K_v^\times \to \mathbb{C}^\times$ (a <strong>quasicharacter</strong>) and $\digamma_{\mathrm{sch},v}$ a Schwartz–Bruhat function on $K_v$. The <strong>local zeta integral</strong> is
 $$
-Z_v(s, \chi_v, \Phi_v) = \int_{K_v^\times} \Phi_v(x)\,\chi_v(x)\,\lvert x \rvert_v^{s} \, d^\times x ,
+Z_v(s, \chi_v, \digamma_{\mathrm{sch},v}) = \int_{K_v^\times} \digamma_{\mathrm{sch},v}(x)\,\chi_v(x)\,\lvert x \rvert_v^{s} \, d^\times x ,
 $$
 with $d^\times x$ the local multiplicative measure of <em>p-adic Integration</em> at a finite place and its Archimedean analogue at an infinite place.</p>
-<p><strong>Theorem (convergence and rationality).</strong> The integral converges absolutely for $\Re s$ sufficiently large, and the function so defined is a rational function of $q_v^{-s}$ at a finite place and a meromorphic function of $s$ at an infinite place. If $\chi_v$ is unramified and $\Phi_v$ is the indicator of $\mathcal{O}_v$, then
+<p><strong>Theorem (convergence and rationality).</strong> The integral converges absolutely for $\Re s$ sufficiently large, and the function so defined is a rational function of $q_v^{-s}$ at a finite place and a meromorphic function of $s$ at an infinite place. If $\chi_v$ is unramified and $\digamma_{\mathrm{sch},v}$ is the indicator of $\mathcal{O}_v$, then
 $$
 Z_v(s, \chi_v, \mathbf{1}_{\mathcal{O}_v}) = \frac{1}{1 - \chi_v(\varpi_v) q_v^{-s}} .
 $$
-<strong>Proof.</strong> For $\Phi_v = \mathbf{1}_{\mathcal{O}_v}$ the integrand is supported on $\mathcal{O}_v$ and constant on the spheres $\varpi_v^n\mathcal{O}_v^\times$ with $\chi_v(\varpi_v^n) = \chi_v(\varpi_v)^n$; the spheres have multiplicative measure $1$ and $\lvert x \rvert_v^s = q_v^{-ns}$ there, giving $\sum_{n \geq 0} \chi_v(\varpi_v)^n q_v^{-ns}$, which converges for $\lvert \chi_v(\varpi_v) q_v^{-s} \rvert &lt; 1$. The general case is a finite sum of such terms, one for each sphere on which $\Phi_v$ is supported.</p>
+<strong>Proof.</strong> For $\digamma_{\mathrm{sch},v} = \mathbf{1}_{\mathcal{O}_v}$ the integrand is supported on $\mathcal{O}_v$ and constant on the spheres $\varpi_v^n\mathcal{O}_v^\times$ with $\chi_v(\varpi_v^n) = \chi_v(\varpi_v)^n$; the spheres have multiplicative measure $1$ and $\lvert x \rvert_v^s = q_v^{-ns}$ there, giving $\sum_{n \geq 0} \chi_v(\varpi_v)^n q_v^{-ns}$, which converges for $\lvert \chi_v(\varpi_v) q_v^{-s} \rvert &lt; 1$. The general case is a finite sum of such terms, one for each sphere on which $\digamma_{\mathrm{sch},v}$ is supported.</p>
 <h3 id="the-local-functional-equation">The Local Functional Equation</h3>
-<p><strong>Definition.</strong> The <strong>local $L$-factor</strong> attached to $\chi_v$ is $L_v(s,\chi_v) = (1-\chi_v(\varpi_v)q_v^{-s})^{-1}$ when $\chi_v$ is unramified and $L_v = 1$ when it is ramified; the <strong>local zeta integral normalised by the $L$-factor</strong> is $\omega_v(s,\chi_v,\Phi_v) = Z_v(s,\chi_v,\Phi_v)/L_v(s,\chi_v)$.</p>
-<p><strong>Theorem (Tate's local functional equation).</strong> There is a meromorphic function $\gamma_v(s,\chi_v)$, independent of $\Phi_v$, with
+<p><strong>Definition.</strong> The <strong>local $L$-factor</strong> attached to $\chi_v$ is $L_v(s,\chi_v) = (1-\chi_v(\varpi_v)q_v^{-s})^{-1}$ when $\chi_v$ is unramified and $L_v = 1$ when it is ramified; the <strong>local zeta integral normalised by the $L$-factor</strong> is $\omega_v(s,\chi_v,\digamma_{\mathrm{sch},v}) = Z_v(s,\chi_v,\digamma_{\mathrm{sch},v})/L_v(s,\chi_v)$.</p>
+<p><strong>Theorem (Tate's local functional equation).</strong> There is a meromorphic function $\gamma_v(s,\chi_v)$, independent of $\digamma_{\mathrm{sch},v}$, with
 $$
-Z_v(1-s, \chi_v^{-1}, \hat\Phi_v) = \gamma_v(s,\chi_v)\,Z_v(s,\chi_v,\Phi_v)
+Z_v(1-s, \chi_v^{-1}, \hat\digamma_{\mathrm{sch},v}) = \gamma_v(s,\chi_v)\,Z_v(s,\chi_v,\digamma_{\mathrm{sch},v})
 $$
-for all $\Phi_v$, where $\hat\Phi_v$ is the local Fourier transform. Writing $\gamma_v(s,\chi_v) = \epsilon_v(s,\chi_v)\,L_v(1-s,\chi_v^{-1})/L_v(s,\chi_v)$, the factor $\epsilon_v(s,\chi_v)$ is a monomial in $q_v^{-s}$ times a Gauss sum, and it is the <strong>local root number</strong>; equivalently, the normalised integrals $\omega_v = Z_v/L_v$ satisfy
+for all $\digamma_{\mathrm{sch},v}$, where $\hat\digamma_{\mathrm{sch},v}$ is the local Fourier transform. Writing $\gamma_v(s,\chi_v) = \epsilon_v(s,\chi_v)\,L_v(1-s,\chi_v^{-1})/L_v(s,\chi_v)$, the factor $\epsilon_v(s,\chi_v)$ is a monomial in $q_v^{-s}$ times a Gauss sum, and it is the <strong>local root number</strong>; equivalently, the normalised integrals $\omega_v = Z_v/L_v$ satisfy
 $$
-\omega_v(1-s, \chi_v^{-1}, \hat\Phi_v) = \epsilon_v(s,\chi_v)\,\omega_v(s,\chi_v,\Phi_v).
+\omega_v(1-s, \chi_v^{-1}, \hat\digamma_{\mathrm{sch},v}) = \epsilon_v(s,\chi_v)\,\omega_v(s,\chi_v,\digamma_{\mathrm{sch},v}).
 $$</p>
-<p><strong>Proof sketch.</strong> For $\Phi_v = \mathbf{1}_{\mathcal{O}_v}$ both sides are computed directly from the previous theorem, using $\hat\Phi_v = \mathbf{1}_{\mathcal{O}_v}$ in the unramified case and the explicit Fourier transform of the indicator of a fractional ideal in the ramified case; the quotient then defines $\gamma_v$ and, by linearity and continuity, extends to all $\Phi_v$. The independence of $\Phi_v$ is the substance: the space of Schwartz–Bruhat functions is spanned by such indicators.</p>
+<p><strong>Proof sketch.</strong> For $\digamma_{\mathrm{sch},v} = \mathbf{1}_{\mathcal{O}_v}$ both sides are computed directly from the previous theorem, using $\hat\digamma_{\mathrm{sch},v} = \mathbf{1}_{\mathcal{O}_v}$ in the unramified case and the explicit Fourier transform of the indicator of a fractional ideal in the ramified case; the quotient then defines $\gamma_v$ and, by linearity and continuity, extends to all $\digamma_{\mathrm{sch},v}$. The independence of $\digamma_{\mathrm{sch},v}$ is the substance: the space of Schwartz–Bruhat functions is spanned by such indicators.</p>
 <h2 id="the-global-zeta-integral-and-tates-thesis">The Global Zeta Integral and Tate's Thesis</h2>
 <h3 id="factorisable-functions-and-euler-products">Factorisable Functions and Euler Products</h3>
-<p><strong>Definition.</strong> A function $\Phi$ on $\mathbb{A}$ is <strong>factorisable</strong> if $\Phi = \prod_v \Phi_v$ with $\Phi_v$ a local Schwartz–Bruhat function equal to $\mathbf{1}_{\mathcal{O}_v}$ for almost all $v$; a quasicharacter $\chi$ of $\mathbb{A}^\times$ trivial on $K^\times$ is a <strong>Hecke character</strong>, and it is factorisable with the same meaning. The <strong>global zeta integral</strong> is
+<p><strong>Definition.</strong> A function $\digamma_{\mathrm{sch}}$ on $\mathbb{A}$ is <strong>factorisable</strong> if $\digamma_{\mathrm{sch}} = \prod_v \digamma_{\mathrm{sch},v}$ with $\digamma_{\mathrm{sch},v}$ a local Schwartz–Bruhat function equal to $\mathbf{1}_{\mathcal{O}_v}$ for almost all $v$; a quasicharacter $\chi$ of $\mathbb{A}^\times$ trivial on $K^\times$ is a <strong>Hecke character</strong>, and it is factorisable with the same meaning. The <strong>global zeta integral</strong> is
 $$
-Z(s,\chi,\Phi) = \int_{\mathbb{A}^\times} \Phi(x)\,\chi(x)\,\lvert x \rvert^{s} \, d^\times x .
+Z(s,\chi,\digamma_{\mathrm{sch}}) = \int_{\mathbb{A}^\times} \digamma_{\mathrm{sch}}(x)\,\chi(x)\,\lvert x \rvert^{s} \, d^\times x .
 $$
-<strong>Theorem (Euler product).</strong> For $s$ with $\Re s$ large the integral converges absolutely, and if $\Phi$ and $\chi$ are factorisable then
+<strong>Theorem (Euler product).</strong> For $s$ with $\Re s$ large the integral converges absolutely, and if $\digamma_{\mathrm{sch}}$ and $\chi$ are factorisable then
 $$
-Z(s,\chi,\Phi) = \prod_v Z_v(s,\chi_v,\Phi_v),
+Z(s,\chi,\digamma_{\mathrm{sch}}) = \prod_v Z_v(s,\chi_v,\digamma_{\mathrm{sch},v}),
 $$
 the product converging absolutely and locally uniformly in the half-plane of convergence.</p>
-<p><strong>Proof.</strong> Convergence follows from the rapid decay of $\Phi$ and the growth of $\lvert x \rvert^s$; the factorisation is the multiplicativity of the measure and of the integrand under the identification of the restricted product with the product of the local pieces, and the absolute convergence justifies the interchange of product and integral by the dominated convergence theorem applied to the local factors.</p>
+<p><strong>Proof.</strong> Convergence follows from the rapid decay of $\digamma_{\mathrm{sch}}$ and the growth of $\lvert x \rvert^s$; the factorisation is the multiplicativity of the measure and of the integrand under the identification of the restricted product with the product of the local pieces, and the absolute convergence justifies the interchange of product and integral by the dominated convergence theorem applied to the local factors.</p>
 <h3 id="the-functional-equation">The Functional Equation</h3>
-<p><strong>Theorem (Tate).</strong> Let $\chi$ be a Hecke character and let $\Phi \in \mathcal{S}(\mathbb{A})$ be nonzero. Then $Z(s,\chi,\Phi)$ extends to a meromorphic function on $\mathbb{C}$ and satisfies the global functional equation
+<p><strong>Theorem (Tate).</strong> Let $\chi$ be a Hecke character and let $\digamma_{\mathrm{sch}} \in \mathcal{S}(\mathbb{A})$ be nonzero. Then $Z(s,\chi,\digamma_{\mathrm{sch}})$ extends to a meromorphic function on $\mathbb{C}$ and satisfies the global functional equation
 $$
-Z(1-s, \chi^{-1}, \hat\Phi) = Z(s,\chi,\Phi),
+Z(1-s, \chi^{-1}, \hat\digamma_{\mathrm{sch}}) = Z(s,\chi,\digamma_{\mathrm{sch}}),
 $$
-with the self-dual measure and the additive character fixed above. Equivalently, the normalised integral $\omega(s,\chi,\Phi) = Z(s,\chi,\Phi)/L(s,\chi)$ satisfies
+with the self-dual measure and the additive character fixed above. Equivalently, the normalised integral $\omega(s,\chi,\digamma_{\mathrm{sch}}) = Z(s,\chi,\digamma_{\mathrm{sch}})/L(s,\chi)$ satisfies
 $$
-\omega(1-s, \chi^{-1}, \hat\Phi) = \epsilon(s,\chi)\,\omega(s,\chi,\Phi), \qquad \epsilon(s,\chi) = \prod_v \epsilon_v(s,\chi_v),
+\omega(1-s, \chi^{-1}, \hat\digamma_{\mathrm{sch}}) = \epsilon(s,\chi)\,\omega(s,\chi,\digamma_{\mathrm{sch}}), \qquad \epsilon(s,\chi) = \prod_v \epsilon_v(s,\chi_v),
 $$
-and for a factorisable $\Phi$ the normalised integral is the product $\prod_v \omega_v(s,\chi_v,\Phi_v)$ of the local ones. When $\Phi_v = \mathbf{1}_{\mathcal{O}_v}$ at every finite place and $\Phi_v$ is the standard Gaussian at every infinite place, the unnormalised product
+and for a factorisable $\digamma_{\mathrm{sch}}$ the normalised integral is the product $\prod_v \omega_v(s,\chi_v,\digamma_{\mathrm{sch},v})$ of the local ones. When $\digamma_{\mathrm{sch},v} = \mathbf{1}_{\mathcal{O}_v}$ at every finite place and $\digamma_{\mathrm{sch},v}$ is the standard Gaussian at every infinite place, the unnormalised product
 $$
-\Lambda(s,\chi) = \prod_v Z_v(s,\chi_v,\Phi_v)
+\Lambda(s,\chi) = \prod_v Z_v(s,\chi_v,\digamma_{\mathrm{sch},v})
 $$
 is the completed $L$-function of $\chi$ and satisfies
 $$
 \boxed{\;\Lambda(s,\chi) = \epsilon(s,\chi)\,\Lambda(1-s,\chi^{-1})\;},
 $$
 with the global root number satisfying $\epsilon(s,\chi)\epsilon(1-s,\chi^{-1}) = 1$.</p>
-<p><strong>Proof sketch.</strong> The functional equation for the global integral is the Poisson summation formula applied to the function $x \mapsto \Phi(x)\chi(x)\lvert x \rvert^s$ and to its transform: Poisson summation gives an identity between the sum over $K^\times$ of a function and the sum over $K^\times$ of its transform, and the two sides are the integrals over the two fundamental domains obtained by truncating $\mathbb{A}^\times/K^\times$ at $\lvert x \rvert$ large and small. The contribution of the truncations is an integral over the compact set $\mathbb{A}^1/K^\times$, which is finite by the finiteness of the volume, and it converges and is holomorphic; the remaining terms give exactly the transformation $s \mapsto 1-s$. Multiplying the local functional equations over the places gives the functional equation of the normalised integral, with $\epsilon(s,\chi)$ the product of the local root numbers, and inserting $\prod_v L_v(s,\chi_v) = L(s,\chi)$ gives the functional equation of the completed $L$-function. The doubling identity for $\epsilon$ follows by applying the functional equation twice.</p>
+<p><strong>Proof sketch.</strong> The functional equation for the global integral is the Poisson summation formula applied to the function $x \mapsto \digamma_{\mathrm{sch}}(x)\chi(x)\lvert x \rvert^s$ and to its transform: Poisson summation gives an identity between the sum over $K^\times$ of a function and the sum over $K^\times$ of its transform, and the two sides are the integrals over the two fundamental domains obtained by truncating $\mathbb{A}^\times/K^\times$ at $\lvert x \rvert$ large and small. The contribution of the truncations is an integral over the compact set $\mathbb{A}^1/K^\times$, which is finite by the finiteness of the volume, and it converges and is holomorphic; the remaining terms give exactly the transformation $s \mapsto 1-s$. Multiplying the local functional equations over the places gives the functional equation of the normalised integral, with $\epsilon(s,\chi)$ the product of the local root numbers, and inserting $\prod_v L_v(s,\chi_v) = L(s,\chi)$ gives the functional equation of the completed $L$-function. The doubling identity for $\epsilon$ follows by applying the functional equation twice.</p>
 <h3 id="the-completed-zeta-function">The Completed Zeta Function</h3>
-<p><strong>Corollary (the Riemann zeta function).</strong> Take $K = \mathbb{Q}$, $\chi = 1$ and $\Phi = \prod_v \Phi_v$ with $\Phi_\infty(x) = \exp(-\pi x^2)$ and $\Phi_p = \mathbf{1}_{\mathbb{Z}_p}$. Then the global zeta integral is
+<p><strong>Corollary (the Riemann zeta function).</strong> Take $K = \mathbb{Q}$, $\chi = 1$ and $\digamma_{\mathrm{sch}} = \prod_v \digamma_{\mathrm{sch},v}$ with $\digamma_{\mathrm{sch},\infty}(x) = \exp(-\pi x^2)$ and $\digamma_{\mathrm{sch},p} = \mathbf{1}_{\mathbb{Z}_p}$. Then the global zeta integral is
 $$
 Z(s) = \pi^{-s/2}\Gamma(s/2)\,\zeta(s) = \Lambda(s),
 $$
@@ -195,7 +195,7 @@ the completed Riemann zeta function, and the functional equation of the theorem 
 <p>The corollary is the prototype. The analytic continuation, the special values, the distribution of the zeros and the arithmetic applications of $\omega$ and of the Hecke $L$-functions $L(s,\chi)$ are the subject , which take this article's local and global functional equations as their analytic input; the analytic proof of the prime number theorem belongs and the statements about the zeros. What this article supplies is the adelic integration, the Fourier transform, the Poisson summation formula and the two functional equations, local and global.</p>
 <h2 id="summary">Summary</h2>
 <p>The adele ring of a number field carries a Haar measure obtained by multiplying the local Haar measures of its completions: at a finite place the measure with $\mu_v(\mathcal{O}_v) = 1$, at a real place the Lebesgue measure and at a complex place twice the plane Lebesgue measure, chosen so that every local measure is self-dual with respect to the standard local additive character. The product of the local measures is a well-defined Haar measure on the restricted product, the Tamagawa measure, and the volume of $\mathbb{A}/K$ is finite and equal to $\frac{2^{r_1}(2\pi)^{r_2}hR}{w\sqrt{\lvert d_K\rvert}}$, which is $1$ for $\mathbb{Q}$; the compactness of $\mathbb{A}/K$ characterises the function fields, and the norm-one idele class group is compact with the same volume. The product of the standard local characters is a character of $\mathbb{A}/K$ by the product formula, and it makes $\mathbb{A}$ self-dual; the Fourier transform on the Schwartz–Bruhat space satisfies inversion and Plancherel, and the Poisson summation formula $\sum_K f = \sum_K \mathcal F f$ holds, specialising to the Riemann–Roch theorem for a function field.</p>
-<p>The local zeta integrals $Z_v(s,\chi_v,\Phi_v) = \int \Phi_v\chi_v\lvert x\rvert_v^s d^\times x$ converge for $\Re s$ large, are rational in $q_v^{-s}$, and satisfy Tate's local functional equation with the local $\gamma$- and $\epsilon$-factors. The global zeta integral of a Hecke character and a factorisable function is the product of the local integrals, and it satisfies the global functional equation $Z(1-s,\chi^{-1},\hat\Phi) = Z(s,\chi,\Phi)$, from which the functional equation $\Lambda(s,\chi) = \epsilon(s,\chi)\Lambda(1-s,\chi^{-1})$ of the completed Hecke $L$-function follows by multiplying the local equations over the places. The completed Riemann zeta function is the case $K = \mathbb{Q}$, $\chi = 1$, $\Phi_\infty$ the Gaussian, and $\Phi_p$ the indicator of $\mathbb{Z}_p$, and its functional equation $\Lambda(s) = \Lambda(1-s)$ is the simplest instance of the whole theory.</p>
+<p>The local zeta integrals $Z_v(s,\chi_v,\digamma_{\mathrm{sch},v}) = \int \digamma_{\mathrm{sch},v}\chi_v\lvert x\rvert_v^s d^\times x$ converge for $\Re s$ large, are rational in $q_v^{-s}$, and satisfy Tate's local functional equation with the local $\gamma$- and $\epsilon$-factors. The global zeta integral of a Hecke character and a factorisable function is the product of the local integrals, and it satisfies the global functional equation $Z(1-s,\chi^{-1},\hat\digamma_{\mathrm{sch}}) = Z(s,\chi,\digamma_{\mathrm{sch}})$, from which the functional equation $\Lambda(s,\chi) = \epsilon(s,\chi)\Lambda(1-s,\chi^{-1})$ of the completed Hecke $L$-function follows by multiplying the local equations over the places. The completed Riemann zeta function is the case $K = \mathbb{Q}$, $\chi = 1$, $\digamma_{\mathrm{sch},\infty}$ the Gaussian, and $\digamma_{\mathrm{sch},p}$ the indicator of $\mathbb{Z}_p$, and its functional equation $\Lambda(s) = \Lambda(1-s)$ is the simplest instance of the whole theory.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -258,7 +258,7 @@ the completed Riemann zeta function, and the functional equation of the theorem 
 <td>Hecke character, its local components</td>
 </tr>
 <tr>
-<td>$\Phi$, $\Phi_v$</td>
+<td>$\digamma_{\mathrm{sch}}$, $\digamma_{\mathrm{sch},v}$</td>
 <td>Factorisable test function, local components</td>
 </tr>
 <tr>

@@ -166,17 +166,17 @@ $$</p>
 <p><strong>(d)</strong> $\|\exp(tA)\| \le \exp(|t|\,\|A\|)$, and $\|\exp(tA) - I\| \le |t|\|A\|\exp(|t|\|A\|)$.</p>
 <p><em>Proof.</em> (a) and (b) are the elementary properties of the exponential series in a Banach algebra. For (c), the difference quotient for the series term by term gives $\frac{1}{h}(\exp((t+h)A) - \exp(tA)) = \exp(tA)\frac{1}{h}(\exp(hA)-I)$, and $\frac{1}{h}(\exp(hA)-I) \to A$ as $h \to 0$ by the estimate in (d). (d) is the triangle inequality applied to the series.</p>
 <h3 id="the-fundamental-matrix-and-variation-of-constants">The Fundamental Matrix and Variation of Constants</h3>
-<p><strong>Definition.</strong> For a linear system $y' = A(t)y$ with $A : I \to B(X)$ continuous, a <strong>fundamental matrix</strong> at $t_0 \in I$ is the map $t \mapsto \Phi(t)$ of bounded operators solving</p>
+<p><strong>Definition.</strong> For a linear system $y' = A(t)y$ with $A : I \to B(X)$ continuous, a <strong>fundamental matrix</strong> at $t_0 \in I$ is the map $t \mapsto \digamma_{\mathrm{fnd}}(t)$ of bounded operators solving</p>
 <p>$$
-\Phi'(t) = A(t)\Phi(t), \qquad \Phi(t_0) = I .
+\digamma_{\mathrm{fnd}}'(t) = A(t)\digamma_{\mathrm{fnd}}(t), \qquad \digamma_{\mathrm{fnd}}(t_0) = I .
 $$</p>
-<p><strong>Theorem.</strong> For every $t_0 \in I$ the fundamental matrix exists on all of $I$, is unique, and is invertible for every $t$; when $A$ is constant, $\Phi(t) = \exp((t-t_0)A)$ and $\Phi$ is a one-parameter group.</p>
-<p><em>Proof.</em> The columns of $\Phi$ are the solutions of the initial-value problems with initial data a basis of $X$, and the Picard–Lindelöf theorem gives them locally; the operator $\Phi(t)$ is invertible because $\Phi(t)\Phi(t)^{-1}$ solves the same linear equation as the identity, so if a solution of $y'=A(t)y$ vanished at one point it would vanish identically, and $\det\Phi \neq 0$ follows in finite dimension; equivalently $\Psi(t) = \Phi(t)^{-1}$ solves $\Psi' = -\Psi A(t)$ and a solution with $\Psi(t_0)=I$ exists on all of $I$ by the same theorem. The invertibility in general follows from the identity $\det \Phi(t) = \exp(\int_{t_0}^t \operatorname{tr}A(s)\,ds)$ in finite dimension, and from the group property when $A$ is constant.</p>
+<p><strong>Theorem.</strong> For every $t_0 \in I$ the fundamental matrix exists on all of $I$, is unique, and is invertible for every $t$; when $A$ is constant, $\digamma_{\mathrm{fnd}}(t) = \exp((t-t_0)A)$ and $\digamma_{\mathrm{fnd}}$ is a one-parameter group.</p>
+<p><em>Proof.</em> The columns of $\digamma_{\mathrm{fnd}}$ are the solutions of the initial-value problems with initial data a basis of $X$, and the Picard–Lindelöf theorem gives them locally; the operator $\digamma_{\mathrm{fnd}}(t)$ is invertible because $\digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(t)^{-1}$ solves the same linear equation as the identity, so if a solution of $y'=A(t)y$ vanished at one point it would vanish identically, and $\det\digamma_{\mathrm{fnd}} \neq 0$ follows in finite dimension; equivalently $\digamma_{\mathrm{ifn}}(t) = \digamma_{\mathrm{fnd}}(t)^{-1}$ solves $\digamma_{\mathrm{ifn}}' = -\digamma_{\mathrm{ifn}} A(t)$ and a solution with $\digamma_{\mathrm{ifn}}(t_0)=I$ exists on all of $I$ by the same theorem. The invertibility in general follows from the identity $\det \digamma_{\mathrm{fnd}}(t) = \exp(\int_{t_0}^t \operatorname{tr}A(s)\,ds)$ in finite dimension, and from the group property when $A$ is constant.</p>
 <p><strong>Theorem (variation of constants).</strong> The solution of the inhomogeneous linear system $y' = A(t)y + b(t)$ with $y(t_0) = y_0$ is</p>
 <p>$$
-\boxed{\;y(t) = \Phi(t)y_0 + \int_{t_0}^{t}\Phi(t)\Phi(s)^{-1}b(s)\,ds\;} .
+\boxed{\;y(t) = \digamma_{\mathrm{fnd}}(t)y_0 + \int_{t_0}^{t}\digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(s)^{-1}b(s)\,ds\;} .
 $$</p>
-<p><em>Proof.</em> Write $y(t) = \Phi(t)u(t)$; the product rule and $\Phi' = A\Phi$ give $\Phi u' = b$, so $u' = \Phi^{-1}b$ and $u(t) = y_0 + \int_{t_0}^t \Phi(s)^{-1}b(s)\,ds$.</p>
+<p><em>Proof.</em> Write $y(t) = \digamma_{\mathrm{fnd}}(t)u(t)$; the product rule and $\digamma_{\mathrm{fnd}}' = A\digamma_{\mathrm{fnd}}$ give $\digamma_{\mathrm{fnd}} u' = b$, so $u' = \digamma_{\mathrm{fnd}}^{-1}b$ and $u(t) = y_0 + \int_{t_0}^t \digamma_{\mathrm{fnd}}(s)^{-1}b(s)\,ds$.</p>
 <p>When $A$ is constant the formula reads $y(t) = \exp((t-t_0)A)y_0 + \int_{t_0}^{t}\exp((t-s)A)b(s)\,ds$, the second term being the superposition of the responses to impulses at times $s$, which is the interpretation of the exponential as the kernel of the solution operator.</p>
 <h3 id="constant-coefficients-and-the-characteristic-equation">Constant Coefficients and the Characteristic Equation</h3>
 <p>Now $X$ is finite-dimensional of dimension $n$ over $\mathbb{K}$ and $A$ is a fixed $n \times n$ matrix. The Jordan form of $A$, treated in <em>Modules over $k[x]$ and the Jordan Form</em>, describes the exponential completely.</p>
@@ -198,10 +198,10 @@ $$</p>
 <h3 id="periodic-coefficients">Periodic Coefficients</h3>
 <p><strong>Theorem (Floquet).</strong> Let $A : \mathbb{R} \to B(\mathbb{C}^n)$ be continuous and $T$-periodic. Then the fundamental matrix has the form</p>
 <p>$$
-\Phi(t) = P(t)\exp(tB),
+\digamma_{\mathrm{fnd}}(t) = P(t)\exp(tB),
 $$</p>
-<p>with $P$ $T$-periodic and invertible and $B$ a constant matrix, the <strong>monodromy logarithm</strong>; $B$ is determined by $\Phi(T) = \exp(TB)$ up to the choice of a branch of the logarithm, and the solutions are bounded for all $t$ exactly when the eigenvalues of $\Phi(T)$ have modulus at most $1$, those of modulus $1$ being simple.</p>
-<p><em>Proof.</em> Quoted as standard. The matrix $C = \Phi(T)$ is invertible, so it has a logarithm $B$ with $\exp(TB)=C$; the product $P(t) = \Phi(t)\exp(-tB)$ satisfies $P(t+T) = \Phi(t)\Phi(T)\exp(-(t+T)B) = \Phi(t)\exp(-tB) = P(t)$, since $\Phi(t+T) = \Phi(t)\Phi(T)$.</p>
+<p>with $P$ $T$-periodic and invertible and $B$ a constant matrix, the <strong>monodromy logarithm</strong>; $B$ is determined by $\digamma_{\mathrm{fnd}}(T) = \exp(TB)$ up to the choice of a branch of the logarithm, and the solutions are bounded for all $t$ exactly when the eigenvalues of $\digamma_{\mathrm{fnd}}(T)$ have modulus at most $1$, those of modulus $1$ being simple.</p>
+<p><em>Proof.</em> Quoted as standard. The matrix $C = \digamma_{\mathrm{fnd}}(T)$ is invertible, so it has a logarithm $B$ with $\exp(TB)=C$; the product $P(t) = \digamma_{\mathrm{fnd}}(t)\exp(-tB)$ satisfies $P(t+T) = \digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(T)\exp(-(t+T)B) = \digamma_{\mathrm{fnd}}(t)\exp(-tB) = P(t)$, since $\digamma_{\mathrm{fnd}}(t+T) = \digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(T)$.</p>
 <h2 id="boundary-value-problems-and-greens-functions">Boundary-Value Problems and Green's Functions</h2>
 <p><strong>Definition.</strong> A <strong>boundary-value problem</strong> consists of a linear differential equation $Ly = f$ on an interval $(a,b)$ together with $n$ linear conditions on the values of $y$ and its derivatives at $a$ and $b$, written $By = 0$. It is <strong>homogeneous</strong> when $f = 0$ and $B$ is unchanged; its <strong>resolvent set</strong> is the set of parameters for which $Ly = f$, $By=0$ has a unique solution for every $f$.</p>
 <p><strong>Theorem (Green's function).</strong> Let $L$ be an order-$n$ linear differential operator with continuous coefficients on $[a,b]$ and let $B$ impose $n$ linearly independent boundary conditions. If the homogeneous problem $Ly=0$, $By=0$ has only the trivial solution, then there is a unique function $G : [a,b]^2 \to \mathbb{K}$, the <strong>Green's function</strong>, such that the solution of $Ly = f$, $By=0$ is</p>
@@ -372,7 +372,7 @@ $$</p>
 <p><strong>Example (a nonlinear centre becoming a spiral).</strong> For $x' = -y + x(x^2+y^2)$, $y' = x + y(x^2+y^2)$ the linearisation at the origin has eigenvalues $\pm i$; in polar coordinates the equations read $r' = r^3$, $\theta' = 1$, so the origin is an unstable spiral. Changing the sign of the cubic terms makes it asymptotically stable. This is the failure in statement (c) of the linearisation theorem.</p>
 <h2 id="summary">Summary</h2>
 <p>An ordinary differential equation $y' = f(t,y)$ is equivalent to the integral equation $y(t) = y_0 + \int_{t_0}^t f(s,y(s))\,ds$, and if $f$ is continuous and locally Lipschitz in its second variable the Picard–Lindelöf theorem gives a unique local solution as the fixed point of the contraction $T$. Without the Lipschitz condition Peano's theorem still gives existence and uniqueness can fail. Every solution extends to a maximal open interval, at whose ends the solution either leaves every compact set or blows up in finite time, and the Gronwall inequality gives continuous dependence on the initial datum with an exponential estimate, hence uniqueness.</p>
-<p>A higher-order equation reduces to a first-order system, so the same theorems apply. For a linear system $y' = A(t)y$ the fundamental matrix exists on all of the interval and is invertible, the inhomogeneous equation is solved by the variation-of-constants formula $y = \Phi y_0 + \int \Phi(t)\Phi(s)^{-1}b(s)\,ds$, and for constant coefficients the exponential $\exp(tA)$ is computed from the Jordan form: every entry is a sum of terms $t^k\exp(\lambda t)$ over the eigenvalues $\lambda$, so the characteristic polynomial determines the solution completely and controls its stability. With periodic coefficients Floquet's theorem writes the fundamental matrix as a periodic factor times an exponential.</p>
+<p>A higher-order equation reduces to a first-order system, so the same theorems apply. For a linear system $y' = A(t)y$ the fundamental matrix exists on all of the interval and is invertible, the inhomogeneous equation is solved by the variation-of-constants formula $y = \digamma_{\mathrm{fnd}} y_0 + \int \digamma_{\mathrm{fnd}}(t)\digamma_{\mathrm{fnd}}(s)^{-1}b(s)\,ds$, and for constant coefficients the exponential $\exp(tA)$ is computed from the Jordan form: every entry is a sum of terms $t^k\exp(\lambda t)$ over the eigenvalues $\lambda$, so the characteristic polynomial determines the solution completely and controls its stability. With periodic coefficients Floquet's theorem writes the fundamental matrix as a periodic factor times an exponential.</p>
 <p>A linear boundary-value problem with only the trivial solution of its homogeneous part has a Green's function and is solved by $y(x) = \int G(x,s)f(s)\,ds$. A regular Sturm–Liouville problem is a self-adjoint operator with compact resolvent: its eigenvalues are real and simple, tend to infinity, and its eigenfunctions form a complete orthonormal basis of the weighted $L^2$ space, the one-dimensional instance of the spectral theorem. The eigenfunction expansion is the bridge to boundary-value problems for partial differential equations. Independent of the spectrum, the general solution of $(pu')' + qu = \omega^2u$ can be written as a power series in the spectral parameter $\omega$ generated from one bounded particular solution $g_0$ of the auxiliary equation $(pg_0')' + qg_0 = 0$ together with its reciprocal; the coefficients satisfy two interleaved integral recursions and do not depend on $\omega$, so a truncation is a polynomial in $\omega$ that serves every value of the parameter and turns a spectral problem into root-finding. The representation is classical, and the boundedness of $1/g_0$ is what makes it uniform up to the endpoints; it is the one-dimensional case of the reduction of $(\mathrm{div}\,p\,\mathrm{grad}+q)$ to the biquaternionic operator $D+M^{\vec\alpha}$ recorded in <em>Electromagnetism in Media: The Local Complex Structure at Work</em>.</p>
 <p>For an autonomous system the equilibria are classified by the derivative at the point: eigenvalues with strictly negative real part give asymptotic stability, eigenvalues with strictly positive real part give instability, and a purely imaginary spectrum leaves the question open, as the planar centre examples show. In the plane the trace and determinant of the linearisation tabulate the node, saddle, spiral and centre cases. The reduction of the qualitative theory of these systems to their invariant sets, and the study of the flow when the linearisation is degenerate, is the subject of the dynamical-systems articles of this Part, which are written in parallel and continue the phase-plane analysis begun here.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -425,8 +425,8 @@ $$</p>
 <td>Matrix (operator) exponential, the solution operator</td>
 </tr>
 <tr>
-<td>$\Phi(t)$</td>
-<td>Fundamental matrix, $\Phi' = A\Phi$, $\Phi(t_0) = I$</td>
+<td>$\digamma_{\mathrm{fnd}}(t)$</td>
+<td>Fundamental matrix, $\digamma_{\mathrm{fnd}}' = A\digamma_{\mathrm{fnd}}$, $\digamma_{\mathrm{fnd}}(t_0) = I$</td>
 </tr>
 <tr>
 <td>$p_A(\lambda) = \det(\lambda I - A)$</td>
@@ -434,7 +434,7 @@ $$</p>
 </tr>
 <tr>
 <td>$B$</td>
-<td>Monodromy logarithm of a periodic system, $\Phi(t) = P(t)\exp(tB)$</td>
+<td>Monodromy logarithm of a periodic system, $\digamma_{\mathrm{fnd}}(t) = P(t)\exp(tB)$</td>
 </tr>
 <tr>
 <td>$G(x,s)$</td>

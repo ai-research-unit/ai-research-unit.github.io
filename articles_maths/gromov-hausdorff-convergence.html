@@ -94,14 +94,14 @@ $$</p>
 <p><strong>Example.</strong> Two points at distance $a$ and two points at distance $b$: the Gromov–Hausdorff distance is $|a - b|/2$, since the best common ambient space is a line and each pair can be translated so that the midpoints coincide. For an interval of length $L$ and a circle of circumference $L$ the distance obeys the general bound $|\operatorname{diam}X - \operatorname{diam}Y| \leq 2\,d_{GH}(X,Y)$, and $\operatorname{diam}[0,L] = L$ while $\operatorname{diam}S^1_L = L/2$, so $d_{GH}([0,L], S^1_L) \geq L/4$: the interval and the circle differ in their diameter by exactly the amount that forces a quarter of the length apart.</p>
 <p><strong>Theorem (the Kuratowski embedding).</strong> Every separable metric space $(X, d)$ embeds isometrically into $\ell^\infty(X)$, the Banach space of bounded real functions on $X$ with the supremum norm, by the map</p>
 <p>$$
-\boxed{\;\Phi : X \to \ell^\infty(X), \qquad \Phi(x) = d(x, \cdot) - d(x_0, \cdot)\;}
+\boxed{\;\digamma_{\mathrm{emb}} : X \to \ell^\infty(X), \qquad \digamma_{\mathrm{emb}}(x) = d(x, \cdot) - d(x_0, \cdot)\;}
 $$</p>
 <p>for a fixed base point $x_0$. Consequently the Gromov–Hausdorff distance of two compact spaces may be computed by embedding both into a single Banach space, and</p>
 <p>$$
 \boxed{\;d_{GH}(X, Y) = \inf_{i, j} d_H^{\ell^\infty}\bigl(i(X), j(Y)\bigr)\;}
 $$</p>
 <p>over the isometric embeddings into $\ell^\infty$.</p>
-<p><strong>Proof sketch.</strong> The isometry of $\Phi$ is the triangle inequality in both directions: $|\Phi(x)(z) - \Phi(y)(z)| = |d(x,z) - d(y,z)| \leq d(x,y)$ with equality at $z = x$; the surjectivity of the infimum onto a single ambient space is a standard gluing argument, adjoining the two images along their common structure and then embedding the result.</p>
+<p><strong>Proof sketch.</strong> The isometry of $\digamma_{\mathrm{emb}}$ is the triangle inequality in both directions: $|\digamma_{\mathrm{emb}}(x)(z) - \digamma_{\mathrm{emb}}(y)(z)| = |d(x,z) - d(y,z)| \leq d(x,y)$ with equality at $z = x$; the surjectivity of the infimum onto a single ambient space is a standard gluing argument, adjoining the two images along their common structure and then embedding the result.</p>
 <p><strong>Theorem.</strong> On the class of compact metric spaces, $d_{GH}$ is a pseudometric: it is symmetric, vanishes on isometric spaces and satisfies the triangle inequality; it is a metric on the set of isometry classes of compact metric spaces, and the resulting metric space is complete. Moreover $d_{GH}(X, Y) = 0$ implies that $X$ and $Y$ are isometric.</p>
 <p><strong>Proof sketch.</strong> Symmetry is clear and the triangle inequality follows by gluing the two common ambient spaces along the intermediate space; the vanishing of the distance gives a sequence of approximate isometries whose limit is an isometry, by a diagonal argument on a countable dense set; completeness is Gromov's theorem and is the content of the compactness theorem below.</p>
 <p><strong>Remark.</strong> The Kuratowski embedding shows that the class of the common ambient spaces cannot be reduced to a single fixed one in general, because a space is only isometrically embedded in the Banach space of functions on itself; but the infimum is attained at least in the limit, and the completeness of the Gromov–Hausdorff metric means that a Cauchy sequence of compact spaces has a compact limit, constructed by a diagonal choice of dense sequences.</p>
@@ -174,7 +174,7 @@ $$</p>
 <td>Gromov–Hausdorff distance; infimum over common ambient spaces</td>
 </tr>
 <tr>
-<td>$\Phi(x) = d(x,\cdot) - d(x_0,\cdot)$</td>
+<td>$\digamma_{\mathrm{emb}}(x) = d(x,\cdot) - d(x_0,\cdot)$</td>
 <td>Kuratowski embedding into $\ell^\infty$</td>
 </tr>
 <tr>

@@ -171,7 +171,7 @@ grep -nE '\\gamma_[0-9]' ARTICLE                   # gamma realisation of cells
 <p>For every operator symbol in the article that is neither one of the four units nor a scalar, ask in this order.</p>
 <p><strong>Q1. Element or map?</strong> Can it be multiplied into the algebra, as $\chi F$ is? If it acts on a field and the product with the field is written as an action and never as a product, it is a map, and a map on the algebra is a sum of cells.</p>
 <p><strong>Q2. Which side?</strong> Compute the commutator with the eight elementary actions $L_{e_\mu}$ and $R_{e_\mu}$. All four $[\cdot,R_{e_\mu}]=0$ gives a left action. All four $[\cdot,L_{e_\mu}]=0$ gives a right action. Neither gives a genuine two-sided cell. Both gives a central element, which is a scalar and has nothing to migrate.</p>
-<p><strong>Q3. Which element?</strong> A single left action is $L_b$ and a single right action is $R_b$. Find $b$ and write the action out: $\psi\to b\psi$, or $\psi\to\psi b$.</p>
+<p><strong>Q3. Which element?</strong> A single left action is $L_b$ and a single right action is $R_b$. Find $b$ and write the action out: $\Xi\to b\Xi$, or $\Xi\to\Xi b$.</p>
 <p><strong>Q4. Is the second element dead?</strong> $L_{e_t}$ is the identity of the algebra, so $L_{e_t}R_b=R_b$. Two of the eight operators of the spectral triple article collapse this way, and what had been written as a cell was a single right action. Correct the definition; do not preserve the shape.</p>
 <h2 id="6-the-fingerprint-eight-numbers-that-decide">6. The Fingerprint: Eight Numbers That Decide</h2>
 <p>Measured on the spectral triple article. Operators as $4\times4$ arrays on $\mathbb B$, units in the order $e_t,e_x,e_y,e_z$; entries are $\max|[\cdot,L_{e_\mu}]|$ and $\max|[\cdot,R_{e_\mu}]|$.</p>
@@ -226,8 +226,8 @@ i L_et R_ex     L 0 0 0 0    R 0 0 2 2    right action (L_et dead)
 <td>$\vec e_k\,d/dQ_k$, for $k=x,y,z$</td>
 </tr>
 <tr>
-<td>$d\psi\,\omega$</td>
-<td>$(\tilde\nabla\psi)(-\vec e_z)$</td>
+<td>$d\Xi\,\omega$</td>
+<td>$(\tilde\nabla\Xi)(-\vec e_z)$</td>
 </tr>
 <tr>
 <td>$d\cdot J$</td>
@@ -245,14 +245,14 @@ i L_et R_ex     L 0 0 0 0    R 0 0 2 2    right action (L_et dead)
 <ul>
 <li>the free equation stays first order, one field: $\tilde\nabla\tilde F=0$;</li>
 <li>the massive equation becomes the chiral pair
-$$\tilde\nabla\tilde\Psi_R=m\tilde\Psi_L,\qquad \tilde\nabla^\natural\tilde\Psi_L=m\tilde\Psi_R.$$</li>
+$$\tilde\nabla\tilde\Xi_{\mathrm{sp},R}=m\tilde\Xi_{\mathrm{sp},L},\qquad \tilde\nabla^\natural\tilde\Xi_{\mathrm{sp},L}=m\tilde\Xi_{\mathrm{sp},R}.$$</li>
 </ul>
 <p>Say this explicitly in the text. Do not write a one-field first-order massive equation, and do not claim $\tilde\nabla^2=\Box$. Delete any prose that argued from the cells' anticommutation or from the dimension of $\mathrm{End}_{\mathbb C}(\mathbb B)$.</p>
 <h2 id="12-step-5-keep-quoted-source-notation-fixed-and-flagged">12. Step 5: Keep Quoted Source Notation, Fixed and Flagged</h2>
 <p>Keep the source's letters where they are part of a quoted result, but define them in the biquaternion algebra: $\omega=-\vec e_z$, $\omega^2=-e_t$, the pseudoscalar. The source's "$i$" <strong>is</strong> $\omega$, not the corpus's central $i$. Say so once, keep $\omega$ for it, and keep the central $i$ free. Watch both traps:</p>
 <ul>
 <li><strong>symbol collision:</strong> $\mathbb D$ means the pair operator on $\mathbb B+\mathbb B$ in <em>Operator and Calculus Conventions</em>. It is not the cell operator, and it is not reassigned.</li>
-<li><strong>side error:</strong> the source's spin plane acts on the right, $\psi\to-\psi\vec e_z$. The left action $-e_z\psi$ is a different element. Check the side in every occurrence.</li>
+<li><strong>side error:</strong> the source's spin plane acts on the right, $\Xi\to-\Xi\vec e_z$. The left action $-e_z\Xi$ is a different element. Check the side in every occurrence.</li>
 </ul>
 <h2 id="13-step-6-signs-that-depended-on-the-old-frame">13. Step 6: Signs That Depended on the Old Frame</h2>
 <p>Raised-index frames give the negative of the Cartesian curl and gradient. After switching to $\tilde\nabla$, recompute every sign that was justified by "the source's convention". A Beltrami case: $\mathrm{curl}\vec W=+\Omega\vec W$ in the corpus's gradient, while the source prints a minus. Keep the honest sign and one sentence explaining the difference.</p>
@@ -260,11 +260,11 @@ $$\tilde\nabla\tilde\Psi_R=m\tilde\Psi_L,\qquad \tilde\nabla^\natural\tilde\Psi_
 <p>If a whole section — a gamma-matrix realisation, an $\mathrm{End}_{\mathbb C}(\mathbb B)$ discussion — exists only to house the cells, delete it and say in the report that you did. Remove its entries from Further Reading and from the notation table. Do not leave dangling cross-references or §-pointers to deleted sections.</p>
 <h2 id="15-step-8-verify">15. Step 8: Verify</h2>
 <p><strong>(a)</strong> <code>grep -nE 'R_\{|L_\{|L_\{e_t|frame cell|gamma_' ARTICLE</code> must be empty.</p>
-<p><strong>(b)</strong> <code>grep -noE '\\partial[^/]' ARTICLE</code>: only $d/dQ$, $d/dt'$, $d/dx$ and the like may remain. No $\partial F$, no $\partial\psi$, no $\partial\cdot J$.</p>
+<p><strong>(b)</strong> <code>grep -noE '\\partial[^/]' ARTICLE</code>: only $d/dQ$, $d/dt'$, $d/dx$ and the like may remain. No $\partial F$, no $\partial\Xi$, no $\partial\cdot J$.</p>
 <p><strong>(c)</strong> Count delimiters: display-math pairs even, inline <code>$</code> even, braces balanced.</p>
 <p><strong>(d)</strong> Re-verify every numeric or algebraic claim you touched, by direct computation, not by argument. The example that matters: for several null $k$, left multiplication by $\tilde K$ on the six bivector components has rank 4, kernel dimension 2, and $f^2=0$ on the whole kernel. Report the numbers.</p>
 <p><strong>(e)</strong> Re-read the article once for leftover claims that are now false.</p>
-<p><strong>(f)</strong> Close the hidden-$LR$ audit. Every operator symbol left in the article is one of: an element of the algebra, an action written as $\psi\to\ldots$, or a matrix declared to be one. No glyph is an undefined map. Show this as a list, one line per symbol, in the report.</p>
+<p><strong>(f)</strong> Close the hidden-$LR$ audit. Every operator symbol left in the article is one of: an element of the algebra, an action written as $\Xi\to\ldots$, or a matrix declared to be one. No glyph is an undefined map. Show this as a list, one line per symbol, in the report.</p>
 <p><strong>(g)</strong> Re-run Q2 on each operator whose side the text asserts, and confirm the sides still agree with the fingerprint. A pass that changed a definition without rechecking the sentences that call it "left" or "right" leaves the prose inverted.</p>
 <p><strong>(h)</strong> Confirm that no bracket of the form $G[\cdot]$, if one survives, is glossed as a restriction to a subspace. It is not one.</p>
 <h2 id="16-the-rules-of-the-edit">16. The Rules of the Edit</h2>

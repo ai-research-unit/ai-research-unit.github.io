@@ -131,7 +131,7 @@ $$</p>
 D E = \delta_0
 $$</p>
 <p>in the sense of distributions; consequently $E$ is a fundamental solution of $D$, and $E(x-y)$ is the <strong>Cauchy kernel</strong>.</p>
-<p><em>Proof.</em> Let $\Phi$ be the fundamental solution of the Laplacian in $\mathbb{R}^{m+1}$, normalised so that $\Delta\Phi=\delta_0$; then $D\bar D = \Delta$ gives $D(\bar D\Phi) = \delta_0$, so $E = \bar D\Phi$ is a fundamental solution, and the computation of $\bar D\Phi$ for the radially symmetric $\Phi$ produces the displayed formula. In one dimension $E(x) = \frac{1}{2\pi}\frac{x^{\natural}}{|x|^2}$, which is the classical kernel $1/(2\pi z)$; for $m=2$ the kernel is $\frac{1}{4\pi}\frac{x^{\natural}}{|x|^3}$; and in general the homogeneity is $1-(m+1)$.</p>
+<p><em>Proof.</em> Let $\digamma_{\mathrm{fnd}}$ be the fundamental solution of the Laplacian in $\mathbb{R}^{m+1}$, normalised so that $\Delta\digamma_{\mathrm{fnd}}=\delta_0$; then $D\bar D = \Delta$ gives $D(\bar D\digamma_{\mathrm{fnd}}) = \delta_0$, so $E = \bar D\digamma_{\mathrm{fnd}}$ is a fundamental solution, and the computation of $\bar D\digamma_{\mathrm{fnd}}$ for the radially symmetric $\digamma_{\mathrm{fnd}}$ produces the displayed formula. In one dimension $E(x) = \frac{1}{2\pi}\frac{x^{\natural}}{|x|^2}$, which is the classical kernel $1/(2\pi z)$; for $m=2$ the kernel is $\frac{1}{4\pi}\frac{x^{\natural}}{|x|^3}$; and in general the homogeneity is $1-(m+1)$.</p>
 <p><strong>Remark (verification in the quaternionic case).</strong> The identity $DE=0$ off the origin is readily checked by direct computation for $m=2$: with the quaternion multiplication of $\mathrm{Cl}_{0,2}\cong\mathbb{H}$ and the finite-difference approximation of $D=\partial/\partial x_t+e_1\partial/\partial x_1+e_2\partial/\partial x_2$, the quantity $DE$ at the points $(0.3,0.4,0.5)$, $(1,-0.7,0.2)$ and $(0.11,0.22,-0.31)$ is zero to machine precision, and $Dx=-1=1-m$ at the same points, as the general formula requires.</p>
 <h3 id="cauchypompeiu-and-cauchy">Cauchy–Pompeiu and Cauchy</h3>
 <p><strong>Theorem (Cauchy–Pompeiu).</strong> Let $\Omega\subseteq\mathbb{R}^{m+1}$ be a bounded domain with smooth boundary, oriented by the outward normal $\nu$, and put $\nu_B = \nu_t+\sum_{i=1}^{m}\nu_i e_i$, $\nu_\mu$ the components of $\nu$. For $f$ of class $C^1$ on $\bar\Omega$ and $x\in\Omega$,</p>
@@ -394,13 +394,13 @@ $$
 f=f_++f_-,\qquad f_\pm=\mp\frac{1}{2\lambda}\,D_{\mp\lambda}f .
 $$
 <em>Proof.</em> The factorisation uses the centrality of $\lambda$, its constancy — which is what lets it pass through $D$ — and $D^2=-\Delta$; it shows that $\ker D_{\pm\lambda}\subseteq\ker(\Delta+\lambda^2)$. Conversely let $(\Delta+\lambda^2)f=0$. Then $D_\lambda D_{-\lambda}f=0$ and $D_{-\lambda}D_\lambda f=0$, so the two functions displayed satisfy $D_\lambda f_+=0$ and $D_{-\lambda}f_-=0$; and $f_++f_-=\frac{1}{2\lambda}(D_\lambda-D_{-\lambda})f=f$. The sum is direct, since $D_\lambda f=D_{-\lambda}f=0$ forces $2\lambda f=0$.</p>
-<p><strong>Remark (the shifted kernel).</strong> The same factorisation produces the fundamental solution of $D_\lambda$ from that of the Helmholtz operator. If $(\Delta+\lambda^2)\Phi_\lambda=-\delta_0$ then
+<p><strong>Remark (the shifted kernel).</strong> The same factorisation produces the fundamental solution of $D_\lambda$ from that of the Helmholtz operator. If $(\Delta+\lambda^2)\digamma_{\mathrm{fnd},\lambda}=-\delta_0$ then
 $$
-E_\lambda=D_{-\lambda}\Phi_\lambda,
+E_\lambda=D_{-\lambda}\digamma_{\mathrm{fnd},\lambda},
 \qquad
-D_\lambda E_\lambda=D_\lambda D_{-\lambda}\Phi_\lambda=-(\Delta+\lambda^2)\Phi_\lambda=\delta_0 .
+D_\lambda E_\lambda=D_\lambda D_{-\lambda}\digamma_{\mathrm{fnd},\lambda}=-(\Delta+\lambda^2)\digamma_{\mathrm{fnd},\lambda}=\delta_0 .
 $$
-One further application of the conjugate operator, then, turns the Helmholtz kernel into the kernel of the shifted operator, and the shift leaves the normalisation of the kernel unchanged, because its contribution to the flux through a small sphere is of lower order in the radius and vanishes with it. In $\mathbb{R}^3$ the Helmholtz kernel is $\Phi_\lambda(x)=\exp(i\lambda|x|)/(4\pi|x|)$ with the outgoing branch selected by the radiation condition, and the construction yields the corresponding Helmholtz–Dirac kernel with its Borel–Pompeiu and Plemelj–Sokhotski formulas; those formulas belong to the articles that use them, <em>Electromagnetism in Media: The Local Complex Structure at Work</em> and <em>Maxwell's Equations in Chiral Media: The Quaternionic Reformulation</em>, and are not restated here.</p>
+One further application of the conjugate operator, then, turns the Helmholtz kernel into the kernel of the shifted operator, and the shift leaves the normalisation of the kernel unchanged, because its contribution to the flux through a small sphere is of lower order in the radius and vanishes with it. In $\mathbb{R}^3$ the Helmholtz kernel is $\digamma_{\mathrm{fnd},\lambda}(x)=\exp(i\lambda|x|)/(4\pi|x|)$ with the outgoing branch selected by the radiation condition, and the construction yields the corresponding Helmholtz–Dirac kernel with its Borel–Pompeiu and Plemelj–Sokhotski formulas; those formulas belong to the articles that use them, <em>Electromagnetism in Media: The Local Complex Structure at Work</em> and <em>Maxwell's Equations in Chiral Media: The Quaternionic Reformulation</em>, and are not restated here.</p>
 <p><strong>Remark (the two towers).</strong> The shift is the second way of building a higher-order theory out of the first-order operator. The first is the power, and it is the polymonogenic chain $D^kf=0$ of the preceding section, described by the Almansi representation. The shift produces the Helmholtz family, and at $\lambda=0$ its splitting degenerates: the two operators coincide, the projections are undefined, and the second-order equation of the family becomes $\Delta f=0$, whose solutions contain the monogenic ones as a proper subspace. The two constructions are genuinely different families, and the applications use the shifted one.</p>
 <p>The factorisation uses the constancy of $\lambda$ twice. For a variable shift the product rule gives
 $$
@@ -595,7 +595,7 @@ the integral representation of several complex variables, which is the classical
 <td>Shifted operator ($\lambda$ central, constant); $D_\lambda D_{-\lambda}=-(\Delta+\lambda^2)$</td>
 </tr>
 <tr>
-<td>$E_\lambda=D_{-\lambda}\Phi_\lambda$</td>
+<td>$E_\lambda=D_{-\lambda}\digamma_{\mathrm{fnd},\lambda}$</td>
 <td>Kernel of $D_\lambda$, from a fundamental solution of $-(\Delta+\lambda^2)$</td>
 </tr>
 <tr>

@@ -75,7 +75,7 @@
 <p><strong>The carrier.</strong> $\mathbb{B}$ has basis $e_t,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$ and $\vec e_k^{2}=-e_t$. An element is a column $\tilde Q=(Q_t,Q_x,Q_y,Q_z)$ of four complex numbers. The multiplicative norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=\det M(\tilde Q)$, of signature $(2,2)$; the definite form is $\langle\tilde Q\rangle_{*}=|Q_t|^{2}+|Q_x|^{2}+|Q_y|^{2}+|Q_z|^{2}=\mathrm{Sc}(\tilde Q\tilde Q^{*})$.</p>
 <p><strong>The group.</strong> Here $\mathrm{SU}(2)$ is the set of elements with $u^{*}u=e_t$, of the shape</p>
 <p>$$
-\tilde u=\cos\tfrac{\varphi}{2}\,e_t+\sin\tfrac{\varphi}{2}\,\vec n,\qquad \vec n\ \text{a real unit vector},\quad \varphi\in\mathbb{R},
+\tilde u=\cos\tfrac{\theta_{\mathrm{axr}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\,\vec n,\qquad \vec n\ \text{a real unit vector},\quad \theta_{\mathrm{axr}}\in\mathbb{R},
 $$</p>
 <p>and it enters the operators at three addresses: the left multiplication $L_{\tilde u}$, the right multiplication $R_{\tilde u}$, and the conjugation $\mathrm{Ad}_{\tilde u}=L_{\tilde u}R_{\tilde u^{-1}}$. The three are one group and three operators.</p>
 <p><strong>Four arrays, one element.</strong> Every case below reads whichever of the four carries the information it needs.</p>
@@ -148,12 +148,12 @@ $$</p>
 </tr>
 <tr>
 <td>5</td>
-<td>$\cos\tfrac{\varphi}{2}+\sin\tfrac{\varphi}{2}\vec n$</td>
-<td>Rodrigues, and the two angles $\tfrac{\varphi}{2}$ and $\varphi$</td>
+<td>$\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec n$</td>
+<td>Rodrigues, and the two angles $\tfrac{\theta_{\mathrm{axr}}}{2}$ and $\theta_{\mathrm{axr}}$</td>
 </tr>
 <tr>
 <td>6</td>
-<td>$\varphi=2\pi$, $\varphi=4\pi$</td>
+<td>$\theta_{\mathrm{axr}}=2\pi$, $\theta_{\mathrm{axr}}=4\pi$</td>
 <td>the full turn, seen as a minus sign on $L$</td>
 </tr>
 <tr>
@@ -183,7 +183,7 @@ $$</p>
 </tr>
 <tr>
 <td>12</td>
-<td>$b=\cosh\tfrac{\phi}{2}+i\sinh\tfrac{\phi}{2}\vec e_x$</td>
+<td>$b=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec e_x$</td>
 <td>norm one is not unitarity</td>
 </tr>
 <tr>
@@ -253,7 +253,7 @@ $$</p>
 <p>of rank one. The conjugation by a unit is one word, $\mathrm{Sd}_{\tilde u}=L_{\tilde u}R_{\tilde u^{\natural}}$, and its length is one. The left copy is one word as well, the trivial one, $L_{\tilde u}=\tilde u[\,]e_t$, with Conway array $c_{{\imath}{\jmath}}=u_{\imath}\delta_{{\jmath} 0}$: a single non-zero column.</p>
 <p><strong>The lesson.</strong> One element, four arrays of sizes $4\times4$, $4\times4$, $3\times3$ and $2\times2$, and every one of them has length one. Nothing in this note ever leaves the length-one stratum, and that is the structural difference from the $\mathrm{SU}(3)$ note, where only a three-dimensional subgroup did.</p>
 <h2 id="2-case-1-the-axial-matrix-and-the-two-sides-of-one-rotor">2. Case 1: The Axial Matrix, and the Two Sides of One Rotor</h2>
-<p><strong>The element.</strong> Let $c=\cos\tfrac{\varphi}{2}$ and $s=\sin\tfrac{\varphi}{2}$, and let $\vec n$ be a real unit vector. The rotor is $\tilde u=c\,e_t+s\,\vec n$.</p>
+<p><strong>The element.</strong> Let $c=\cos\tfrac{\theta_{\mathrm{axr}}}{2}$ and $s=\sin\tfrac{\theta_{\mathrm{axr}}}{2}$, and let $\vec n$ be a real unit vector. The rotor is $\tilde u=c\,e_t+s\,\vec n$.</p>
 <p><strong>The displays.</strong> Writing $\vec n=(n_1,n_2,n_3)^{\mathsf T}$ and $\mathsf A=\mathsf A(\vec n)$,</p>
 <p>$$
 L_{\mathrm{axf}}(\tilde u)=
@@ -275,9 +275,9 @@ $$</p>
 $$</p>
 <p>each checked to $10^{-16}$ on $\vec n=(1,2,3)/\sqrt{14}$. Hence</p>
 <p>$$
-\det\bigl(c\,\mathrm I_3+s\,\mathsf A\bigr)=c\,(c+is)(c-is)=c=\cos\tfrac{\varphi}{2},
+\det\bigl(c\,\mathrm I_3+s\,\mathsf A\bigr)=c\,(c+is)(c-is)=c=\cos\tfrac{\theta_{\mathrm{axr}}}{2},
 $$</p>
-<p>while $\det L=\bigl(c^{2}+s^{2}\bigr)^{2}=1$. <strong>The block has determinant $\cos\frac{\varphi}{2}$ and the display has determinant one</strong>; the difference is carried by the scalar row and column, and it is the reason the 3×3 corner is not orthogonal on its own. The orthogonality of $L$ is a property of the coupling, not of the block: at $c=0$ the block is $s\mathsf A$, singular, and the display is still invertible.</p>
+<p>while $\det L=\bigl(c^{2}+s^{2}\bigr)^{2}=1$. <strong>The block has determinant $\cos\frac{\theta_{\mathrm{axr}}}{2}$ and the display has determinant one</strong>; the difference is carried by the scalar row and column, and it is the reason the 3×3 corner is not orthogonal on its own. The orthogonality of $L$ is a property of the coupling, not of the block: at $c=0$ the block is $s\mathsf A$, singular, and the display is still invertible.</p>
 <p><strong>The conjugation.</strong> Multiplying the two displays with $\tilde u^{-1}=c\,e_t-s\,\vec n$ leaves the scalar coordinate alone and gives the Rodrigues block,</p>
 <p>$$
 \mathrm{Ad}_{\tilde u}=
@@ -285,10 +285,10 @@ $$</p>
 1&amp;0\\0&amp;R
 \end{pmatrix},
 \qquad
-R=\cos\varphi\,\mathrm I_3+\sin\varphi\,\mathsf A(\vec n)+\bigl(1-\cos\varphi\bigr)\vec n\vec n^{\mathsf T}.
+R=\cos\theta_{\mathrm{axr}}\,\mathrm I_3+\sin\theta_{\mathrm{axr}}\,\mathsf A(\vec n)+\bigl(1-\cos\theta_{\mathrm{axr}}\bigr)\vec n\vec n^{\mathsf T}.
 $$</p>
-<p>Verified symbolically, and numerically on $100$ random rotors to $10^{-12}$. The angle in the block is $\varphi$; the angle in the element is $\tfrac{\varphi}{2}$; the axial matrix appears in both with the coefficient $\sin$ of <em>its own</em> angle. This is the sense in which the rotor is the square root of the rotation, written as a matrix identity.</p>
-<p><strong>The two $\frac{\varphi}{2}$'s, one of them invisible.</strong> The half angle is visible in two places only: the eigenvalues $e^{\pm i\varphi/2}$ of $L$, and the entries $c,s$ of the axial block. It is invisible in $\mathrm{Ad}$, where only $\varphi$ occurs. So the same element has a display of period $4\pi$ (in $\varphi$) and a conjugation of period $2\pi$, and the difference is a single sign, computed in §7.</p>
+<p>Verified symbolically, and numerically on $100$ random rotors to $10^{-12}$. The angle in the block is $\theta_{\mathrm{axr}}$; the angle in the element is $\tfrac{\theta_{\mathrm{axr}}}{2}$; the axial matrix appears in both with the coefficient $\sin$ of <em>its own</em> angle. This is the sense in which the rotor is the square root of the rotation, written as a matrix identity.</p>
+<p><strong>The two $\frac{\theta_{\mathrm{axr}}}{2}$'s, one of them invisible.</strong> The half angle is visible in two places only: the eigenvalues $e^{\pm i\theta_{\mathrm{axr}}/2}$ of $L$, and the entries $c,s$ of the axial block. It is invisible in $\mathrm{Ad}$, where only $\theta_{\mathrm{axr}}$ occurs. So the same element has a display of period $4\pi$ (in $\theta_{\mathrm{axr}}$) and a conjugation of period $2\pi$, and the difference is a single sign, computed in §7.</p>
 <h2 id="3-case-2-the-action-on-a-general-biquaternion">3. Case 2: The Action on a General Biquaternion</h2>
 <p><strong>The element and the argument.</strong> Keep $\tilde u=c\,e_t+s\,\vec n$ and take the general $\tilde Q=Q_t\,e_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$.</p>
 <p><strong>The left action.</strong> Multiplying out the four products,</p>
@@ -356,7 +356,7 @@ $$</p>
 </table></div>
 <p>The left copy and the $2\times2$ display are faithful; the conjugation is two-to-one, and the quotient is the rotation group. The three rows are the three addresses of the meaning note, counted.</p>
 <h2 id="5-case-4-the-three-half-turns">5. Case 4: The Three Half-Turns</h2>
-<p><strong>The arrays.</strong> At $\vec n=\vec e_k$ and $\varphi=\pi$ the rotor is the unit itself, and the left displays are signed permutations:</p>
+<p><strong>The arrays.</strong> At $\vec n=\vec e_k$ and $\theta_{\mathrm{axr}}=\pi$ the rotor is the unit itself, and the left displays are signed permutations:</p>
 <p>$$
 L(\vec e_x)=
 \begin{pmatrix}0&amp;-1&amp;0&amp;0\\1&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;-1\\0&amp;0&amp;1&amp;0\end{pmatrix},
@@ -381,22 +381,22 @@ $$</p>
 <p>in the coefficient order $(e_t,\vec e_x,\vec e_y,\vec e_z)$, each verified exactly: the unit coordinate keeps $+1$, the axis keeps $+1$, and the two orthogonal coordinates get $-1$. Each has determinant one and square one. <strong>These are the three half-turns of $\mathbb{R}^3$</strong>, and together with the identity they form a group of order four, not eight: two half-turns compose to a half-turn, and the three generate nothing further.</p>
 <p><strong>The lesson.</strong> At the half-turns $\pm\vec e_k$ the left display is antisymmetric and the conjugation is diagonal. Both statements are exact, and both fail away from them: the antisymmetry of $L$ holds at $c=0$ and nowhere else, and away from the axes the conjugation has off-diagonal entries.</p>
 <h2 id="6-case-5-a-rotor-rodrigues-and-the-two-angles">6. Case 5: A Rotor, Rodrigues, and the Two Angles</h2>
-<p><strong>The claim.</strong> For every real unit $\vec n$ and real $\varphi$,</p>
+<p><strong>The claim.</strong> For every real unit $\vec n$ and real $\theta_{\mathrm{axr}}$,</p>
 <p>$$
 L_{\mathrm{axf}}(\tilde u)^{\mathsf T}L_{\mathrm{axf}}(\tilde u)=\mathrm I_4,\qquad
 \det L_{\mathrm{axf}}(\tilde u)=1,\qquad
-\operatorname{tr}L_{\mathrm{axf}}(\tilde u)=4\cos\tfrac{\varphi}{2},
+\operatorname{tr}L_{\mathrm{axf}}(\tilde u)=4\cos\tfrac{\theta_{\mathrm{axr}}}{2},
 $$</p>
 <p>$$
-\operatorname{spec}L_{\mathrm{axf}}(\tilde u)=\Bigl\{e^{i\varphi/2},\,e^{-i\varphi/2}\Bigr\}\ \text{twice},\qquad
-\operatorname{spec}\mathrm{Ad}_{\tilde u}=\Bigl\{1,\,1,\,e^{i\varphi},\,e^{-i\varphi}\Bigr\}.
+\operatorname{spec}L_{\mathrm{axf}}(\tilde u)=\Bigl\{e^{i\theta_{\mathrm{axr}}/2},\,e^{-i\theta_{\mathrm{axr}}/2}\Bigr\}\ \text{twice},\qquad
+\operatorname{spec}\mathrm{Ad}_{\tilde u}=\Bigl\{1,\,1,\,e^{i\theta_{\mathrm{axr}}},\,e^{-i\theta_{\mathrm{axr}}}\Bigr\}.
 $$</p>
 <p>All checked on $100$ random rotors to $10^{-12}$, and symbolically in $c,s,\vec n$.</p>
 <p><strong>The table.</strong> With $\vec n=(1,2,3)/\sqrt{14}$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>$\varphi$</th>
+<th>$\theta_{\mathrm{axr}}$</th>
 <th>$\operatorname{tr}L$</th>
 <th>$\operatorname{spec}L$</th>
 <th>$\operatorname{spec}\mathrm{Ad}$</th>
@@ -435,10 +435,10 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The two angles.</strong> The element carries $\tfrac{\varphi}{2}$ and the rotation carries $\varphi$. The pair $(c,s)=\bigl(\cos\tfrac{\varphi}{2},\sin\tfrac{\varphi}{2}\bigr)$ appears in the display, and the pair $\bigl(\cos\varphi,\sin\varphi\bigr)=\bigl(c^{2}-s^{2},2cs\bigr)$ appears in the conjugation. <strong>The doubling is a squaring of the angle, and it is the whole content of the two-to-one map</strong>; writing $L$ in terms of $\cos\varphi$ is impossible without a square root.</p>
-<p><strong>The parameter count.</strong> $(\vec n,\varphi)\mapsto\tilde u$ is three real dimensional, onto the unit sphere, and two-to-one because $\varphi$ and $\varphi+2\pi$ give $\pm\tilde u$. The three real parameters are the three of $\mathfrak{su}(2)$; the group is a three-sphere and the rotation group a projective space's worth of it.</p>
+<p><strong>The two angles.</strong> The element carries $\tfrac{\theta_{\mathrm{axr}}}{2}$ and the rotation carries $\theta_{\mathrm{axr}}$. The pair $(c,s)=\bigl(\cos\tfrac{\theta_{\mathrm{axr}}}{2},\sin\tfrac{\theta_{\mathrm{axr}}}{2}\bigr)$ appears in the display, and the pair $\bigl(\cos\theta_{\mathrm{axr}},\sin\theta_{\mathrm{axr}}\bigr)=\bigl(c^{2}-s^{2},2cs\bigr)$ appears in the conjugation. <strong>The doubling is a squaring of the angle, and it is the whole content of the two-to-one map</strong>; writing $L$ in terms of $\cos\theta_{\mathrm{axr}}$ is impossible without a square root.</p>
+<p><strong>The parameter count.</strong> $(\vec n,\theta_{\mathrm{axr}})\mapsto\tilde u$ is three real dimensional, onto the unit sphere, and two-to-one because $\theta_{\mathrm{axr}}$ and $\theta_{\mathrm{axr}}+2\pi$ give $\pm\tilde u$. The three real parameters are the three of $\mathfrak{su}(2)$; the group is a three-sphere and the rotation group a projective space's worth of it.</p>
 <h2 id="7-case-6-a-full-turn">7. Case 6: A Full Turn</h2>
-<p><strong>The element.</strong> At $\varphi=2\pi$,</p>
+<p><strong>The element.</strong> At $\theta_{\mathrm{axr}}=2\pi$,</p>
 <p>$$
 \tilde u=\cos\pi\,e_t+\sin\pi\,\vec n=-e_t .
 $$</p>
@@ -447,8 +447,8 @@ $$</p>
 L_{-e_t}=-\mathrm I_4,\qquad M_2(-e_t)=-\mathrm I_2,\qquad \mathrm{Ad}_{-e_t}=\mathrm I_4,
 $$</p>
 <p>the first and second exact, the third to $2.4\times10^{-16}$: $\mathrm{Ad}_{-e_t}=L_{-e_t}R_{(-e_t)^{-1}}=(-\mathrm I_4)(-\mathrm I_4)$.</p>
-<p><strong>What the case says.</strong> A full turn of the rotor is a minus sign on every display that carries the element, and the identity on the conjugation. At $\varphi=4\pi$ all three arrays are the identity. <strong>The sign is invisible to the rotation and visible to the two one-sided copies.</strong> That is the exact sense in which $\mathrm{SU}(2)$ is a double cover: the two elements $\pm\tilde u$ have one conjugation and two displays, so the display distinguishes the two preimages of the identity rotation and the conjugation does not.</p>
-<p><strong>The same fact in the Peirce frame.</strong> In the frame of §10 the display at $\varphi=2\pi$ is $\operatorname{diag}(-1,-1,-1,-1)$ and the conjugation is the identity: a phase $-1$ on each of the two ideals, which is what "the spinor changes sign" means concretely.</p>
+<p><strong>What the case says.</strong> A full turn of the rotor is a minus sign on every display that carries the element, and the identity on the conjugation. At $\theta_{\mathrm{axr}}=4\pi$ all three arrays are the identity. <strong>The sign is invisible to the rotation and visible to the two one-sided copies.</strong> That is the exact sense in which $\mathrm{SU}(2)$ is a double cover: the two elements $\pm\tilde u$ have one conjugation and two displays, so the display distinguishes the two preimages of the identity rotation and the conjugation does not.</p>
+<p><strong>The same fact in the Peirce frame.</strong> In the frame of §10 the display at $\theta_{\mathrm{axr}}=2\pi$ is $\operatorname{diag}(-1,-1,-1,-1)$ and the conjugation is the identity: a phase $-1$ on each of the two ideals, which is what "the spinor changes sign" means concretely.</p>
 <h2 id="8-case-7-an-order-three-element">8. Case 7: An Order-Three Element</h2>
 <p><strong>The element.</strong> Take</p>
 <p>$$
@@ -524,17 +524,17 @@ $$</p>
 <p>all exact.</p>
 <p><strong>The left copy.</strong> Hence for the rotor $\tilde u=c\,e_t+s\,\vec e_z$,</p>
 <p>$$
-L_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{-i\varphi/2},\,e^{+i\varphi/2},\,e^{-i\varphi/2},\,e^{+i\varphi/2}\bigr),
+L_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{-i\theta_{\mathrm{axr}}/2},\,e^{+i\theta_{\mathrm{axr}}/2},\,e^{-i\theta_{\mathrm{axr}}/2},\,e^{+i\theta_{\mathrm{axr}}/2}\bigr),
 $$</p>
 <p>and the right copy, computed the same way,</p>
 <p>$$
-R_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{-i\varphi/2},\,e^{-i\varphi/2},\,e^{+i\varphi/2},\,e^{+i\varphi/2}\bigr),
+R_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(e^{-i\theta_{\mathrm{axr}}/2},\,e^{-i\theta_{\mathrm{axr}}/2},\,e^{+i\theta_{\mathrm{axr}}/2},\,e^{+i\theta_{\mathrm{axr}}/2}\bigr),
 $$</p>
 <p>and the conjugation</p>
 <p>$$
-\mathrm{Ad}_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(1,\,e^{i\varphi},\,e^{-i\varphi},\,1\bigr).
+\mathrm{Ad}_{\tilde u}\big|_{\text{Peirce}}=\operatorname{diag}\bigl(1,\,e^{i\theta_{\mathrm{axr}}},\,e^{-i\theta_{\mathrm{axr}}},\,1\bigr).
 $$</p>
-<p>Verified to $0$ exactly at $\varphi=\tfrac{\pi}{3}$, $0.9$ and $2\pi$. <strong>In this frame both one-sided copies are diagonal and the half angle is the whole of the spectrum</strong>; in the coefficient frame the same operators look like rotations by $\tfrac{\varphi}{2}$ of two planes. The two descriptions are one operator, and the frame decides which of the two is visible. The diagonal shapes are the tensor displays: $L$ is $\mathrm I_2\otimes$ and $R$ is $\otimes\,\mathrm I_2$, the two Kronecker factors of the corpus.</p>
+<p>Verified to $0$ exactly at $\theta_{\mathrm{axr}}=\tfrac{\pi}{3}$, $0.9$ and $2\pi$. <strong>In this frame both one-sided copies are diagonal and the half angle is the whole of the spectrum</strong>; in the coefficient frame the same operators look like rotations by $\tfrac{\theta_{\mathrm{axr}}}{2}$ of two planes. The two descriptions are one operator, and the frame decides which of the two is visible. The diagonal shapes are the tensor displays: $L$ is $\mathrm I_2\otimes$ and $R$ is $\otimes\,\mathrm I_2$, the two Kronecker factors of the corpus.</p>
 <p><strong>The $2\times2$ display is the left copy on one ideal.</strong> For general $\vec n$,</p>
 <p>$$
 M_2(\tilde u)=
@@ -545,7 +545,7 @@ s\,(n_y-in_x)&amp;c+isn_z
 $$</p>
 <p>unitary of determinant one to $1.1\times10^{-16}$, and for $\vec n=\vec e_z$ the left copy on the ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ is the scalar $c-is$: the eigenvalue $-i$ of $L_{\vec e_z}$ on $\tilde\Pi_{\mathrm{id},+}$ is the entry $-i$ of $M_2(\vec e_z)$. <strong>That is the isomorphism</strong> between the unit elements and $\mathrm{SU}(2)$, read as the left copy on one ideal: the same three parameters, the same product, the same unimodularity. And it is why the left copy can be faithful while the conjugation is two-to-one — the ideal is a half of the algebra, and the phase that the conjugation discards is exactly the phase that acts on the ideal.</p>
 <h2 id="11-case-10-particular-biquaternions">11. Case 10: Particular Biquaternions</h2>
-<p>Take the rotor at $\varphi=\tfrac{\pi}{3}$ about $\vec n=(1,1,0)/\sqrt2$,</p>
+<p>Take the rotor at $\theta_{\mathrm{axr}}=\tfrac{\pi}{3}$ about $\vec n=(1,1,0)/\sqrt2$,</p>
 <p>$$
 \tilde u=\cos\tfrac{\pi}{6}\,e_t+\sin\tfrac{\pi}{6}\,\vec n=\tfrac{\sqrt3}{2}e_t+\tfrac{\sqrt2}{4}\bigl(\vec e_x+\vec e_y\bigr),
 $$</p>
@@ -698,9 +698,9 @@ $$</p>
 <h2 id="13-case-12-a-hermitian-element-and-why-unitarity-is-the-condition">13. Case 12: A Hermitian Element, and Why Unitarity Is the Condition</h2>
 <p><strong>The element.</strong> The boost of the spin articles is Hermitian and of norm one:</p>
 <p>$$
-b=\cosh\tfrac{\phi}{2}\,e_t+i\sinh\tfrac{\phi}{2}\,\vec e_x,\qquad b^{*}=b,\qquad N(b)=\cosh^{2}\tfrac{\phi}{2}-\sinh^{2}\tfrac{\phi}{2}=1,\qquad b^{-1}=b^{\natural}.
+b=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\,\vec e_x,\qquad b^{*}=b,\qquad N(b)=\cosh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}-\sinh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}=1,\qquad b^{-1}=b^{\natural}.
 $$</p>
-<p><strong>The left display.</strong> With $\phi=0.8$, so that $\cosh\tfrac{\phi}{2}=1.0811$ and $\sinh\tfrac{\phi}{2}=0.4108$,</p>
+<p><strong>The left display.</strong> With $\theta_{\mathrm{rpd}}=0.8$, so that $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}=1.0811$ and $\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}=0.4108$,</p>
 <p>$$
 L_b=
 \begin{pmatrix}
@@ -717,11 +717,11 @@ $$</p>
 \begin{pmatrix}
 1&amp;0&amp;0&amp;0\\
 0&amp;1&amp;0&amp;0\\
-0&amp;0&amp;\cosh\phi&amp;-i\sinh\phi\\
-0&amp;0&amp;i\sinh\phi&amp;\cosh\phi
+0&amp;0&amp;\cosh\theta_{\mathrm{rpd}}&amp;-i\sinh\theta_{\mathrm{rpd}}\\
+0&amp;0&amp;i\sinh\theta_{\mathrm{rpd}}&amp;\cosh\theta_{\mathrm{rpd}}
 \end{pmatrix},
 $$</p>
-<p>with eigenvalues $1,1,e^{\phi},e^{-\phi}=1,1,2.2255,0.4493$: real, not unimodular. It is not a rotation and not unitary; it preserves the product, hence the bilinear form, $A^{\mathsf T}DA=D$ to $4\times10^{-16}$ with $D=\operatorname{diag}(1,-1,-1,-1)$, and it preserves $N$ to $4\times10^{-16}$.</p>
+<p>with eigenvalues $1,1,e^{\theta_{\mathrm{rpd}}},e^{-\theta_{\mathrm{rpd}}}=1,1,2.2255,0.4493$: real, not unimodular. It is not a rotation and not unitary; it preserves the product, hence the bilinear form, $A^{\mathsf T}DA=D$ to $4\times10^{-16}$ with $D=\operatorname{diag}(1,-1,-1,-1)$, and it preserves $N$ to $4\times10^{-16}$.</p>
 <p><strong>The reading.</strong> The same corner of $M_4(\mathbb{C})$ contains both the compact and the non-compact picture: a unit element of the algebra always conjugates, always gives an automorphism, and always preserves $N$, but the display is unitary only for the unit elements in the $*$-sense, $u^{*}u=e_t$. <strong>The condition that selects $\mathrm{SU}(2)$ is $u^{*}u=e_t$ and not $N(u)=1$</strong>, and the boost is the element that separates the two conditions. The pair of conditions is the one the meaning note states; here it is a pair of matrices.</p>
 <h2 id="14-case-13-transpose-adjoint-inverse">14. Case 13: Transpose, Adjoint, Inverse</h2>
 <p><strong>The identities.</strong> For every element, not only the units,</p>
@@ -793,7 +793,7 @@ $$</p>
 <ol>
 <li>Every element of $\mathrm{SU}(2)$ has three operator addresses, and the three are one group of matrices of orders $4$, $4$ and $4$: the left display, the right display, and the conjugation, all real orthogonal of determinant one. The element itself has a $2\times2$ display, unitary of determinant one.</li>
 <li>The left and the right copy of one rotor differ by the sign of the axial matrix $\mathsf A(\vec n)$, and the conjugation has no axial sign left because the two cancel. The axial matrix is the whole off-scalar content of the display: every other entry of $L_{\mathrm{axf}}(\tilde u)$ is a scalar multiple of a coordinate.</li>
-<li>The half angle $\tfrac{\varphi}{2}$ lives in the element and in the one-sided displays; the angle $\varphi$ lives in the conjugation. The squaring of the angle is the squaring of $c+is$ into $c^{2}-s^{2}+2ics$, and it is the reason $\mathrm{SU}(2)$ is a double cover.</li>
+<li>The half angle $\tfrac{\theta_{\mathrm{axr}}}{2}$ lives in the element and in the one-sided displays; the angle $\theta_{\mathrm{axr}}$ lives in the conjugation. The squaring of the angle is the squaring of $c+is$ into $c^{2}-s^{2}+2ics$, and it is the reason $\mathrm{SU}(2)$ is a double cover.</li>
 <li>The conjugation is faithful only up to sign: $24$ units give $24$ left displays and $12$ conjugations, and the kernel is $\{\pm e_t\}$.</li>
 <li>The left copy is a linear isomorphism and not an algebra map; the conjugation is the algebra map. Everything that the group preserves as an algebra — products, idempotents, the null cone, the scalar part — is preserved by $\mathrm{Ad}$ and destroyed by $L$ and $R$; everything it preserves as a metric — the norm $N$, the definite form, orthogonality — is preserved by all three on the group.</li>
 <li>Every element of the group has length one, in all three addresses, and the derivations are the only objects of length two.</li>
@@ -810,7 +810,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$L^{\mathsf T}L=\mathrm I_4$, $\det L=1$, $\operatorname{tr}L=4\cos\tfrac{\varphi}{2}$ on $100$ random rotors</td>
+<td>$L^{\mathsf T}L=\mathrm I_4$, $\det L=1$, $\operatorname{tr}L=4\cos\tfrac{\theta_{\mathrm{axr}}}{2}$ on $100$ random rotors</td>
 <td>$10^{-12}$; exact</td>
 </tr>
 <tr>
@@ -854,7 +854,7 @@ $$</p>
 <td>$7\times10^{-16}$</td>
 </tr>
 <tr>
-<td>Peirce frame: $L$, $R$, $\mathrm{Ad}$ diagonal with $e^{\mp i\varphi/2}$, $e^{\mp i\varphi}$</td>
+<td>Peirce frame: $L$, $R$, $\mathrm{Ad}$ diagonal with $e^{\mp i\theta_{\mathrm{axr}}/2}$, $e^{\mp i\theta_{\mathrm{axr}}}$</td>
 <td>$0$ at three angles</td>
 </tr>
 <tr>
@@ -878,7 +878,7 @@ $$</p>
 <td>$10^{-14}$</td>
 </tr>
 <tr>
-<td>boost: $L_b$ not unitary; $\mathrm{Ad}_b$ has $e^{\pm\phi}$ and preserves $\beta$</td>
+<td>boost: $L_b$ not unitary; $\mathrm{Ad}_b$ has $e^{\pm\theta_{\mathrm{rpd}}}$ and preserves $\beta$</td>
 <td>$0.8881$; $10^{-16}$</td>
 </tr>
 <tr>
@@ -906,7 +906,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\tilde u=c\,e_t+s\,\vec n$</td>
-<td>a rotor: $c=\cos\tfrac{\varphi}{2}$, $s=\sin\tfrac{\varphi}{2}$, $\vec n$ real unit</td>
+<td>a rotor: $c=\cos\tfrac{\theta_{\mathrm{axr}}}{2}$, $s=\sin\tfrac{\theta_{\mathrm{axr}}}{2}$, $\vec n$ real unit</td>
 </tr>
 <tr>
 <td>$L_{\tilde u}$, $R_{\tilde u}$, $L_{\mathrm{axf}}(\tilde u)$, $R_{\mathrm{axf}}(\tilde u)$</td>

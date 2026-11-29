@@ -129,10 +129,10 @@ $$</p>
 <p><strong>The length.</strong> $F=\sum_{ij}E_{ij}\otimes E_{ji}$, a sum of $n^2$ products, so $\ell(F)\le n^2$. The value of the length is computed in <em>The Length and the Two Ranks on $M_n(\mathbb{C})$</em>; what matters here is that it is at least two, since $F$ is not a product.</p>
 <p><strong>The orthogonal direction.</strong> $F$ has both a symmetric part and an antisymmetric part under the transpose of the operator space, namely $F$ itself and the map $X\mapsto-X^{\mathsf T}$ on one half. It is therefore not orthogonal to the one-sided span in a trivial way; its distance to the span is the quantity measured in the finite check below.</p>
 <h2 id="the-group-generated">The Group Generated</h2>
-<p><strong>The two actions.</strong> For $G,H$ invertible let $\Phi_{G,H}$ be conjugation by $L_GR_{H^{-1}}$, the operator $T\mapsto L_GR_{H^{-1}}\,T\,R_HL_{G^{-1}}$. This is an algebra automorphism of $\operatorname{End}(M_n)$, and $\Phi_{G,H}\Phi_{G',H'}=\Phi_{GG',HH'}$; the kernel is the scalars.</p>
-<p><strong>Proposition (the flip normalises).</strong> $F\Phi_{G,H}F=\Phi_{H^{-\mathsf T},G^{-\mathsf T}}$.</p>
+<p><strong>The two actions.</strong> For $G,H$ invertible let $\digamma_{\mathrm{tsd},G,H}$ be conjugation by $L_GR_{H^{-1}}$, the operator $T\mapsto L_GR_{H^{-1}}\,T\,R_HL_{G^{-1}}$. This is an algebra automorphism of $\operatorname{End}(M_n)$, and $\digamma_{\mathrm{tsd},G,H}\digamma_{\mathrm{tsd},G',H'}=\digamma_{\mathrm{tsd},GG',HH'}$; the kernel is the scalars.</p>
+<p><strong>Proposition (the flip normalises).</strong> $F\digamma_{\mathrm{tsd},G,H}F=\digamma_{\mathrm{tsd},H^{-\mathsf T},G^{-\mathsf T}}$.</p>
 <p><em>Proof.</em> $FL_GR_{H^{-1}}F=R_{G^{\mathsf T}}L_{H^{-\mathsf T}}=L_{H^{-\mathsf T}}R_{G^{\mathsf T}}$, using that the two copies commute and $FL_GF=R_{G^{\mathsf T}}$. $\square$</p>
-<p><strong>The group.</strong> The operators $\Phi_{G,H}$ and $F\Phi_{G,H}$ form the group
+<p><strong>The group.</strong> The operators $\digamma_{\mathrm{tsd},G,H}$ and $F\digamma_{\mathrm{tsd},G,H}$ form the group
 $$
 \bigl(GL_n\times GL_n\bigr)\rtimes\mathbb{Z}_2\big/ \mathbb{C}^{\times},
 $$
