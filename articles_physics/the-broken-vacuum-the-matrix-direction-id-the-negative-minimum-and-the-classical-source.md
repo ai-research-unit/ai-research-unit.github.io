@@ -130,7 +130,7 @@ m^{2}=-\mu_{\Phi}^{2}\ \text{on the fifteen},\qquad
 m^{2}=-\mu_{\Phi}^{2}+4\mu_{2}^{2}\ \text{on the trace},
 $$
 
-**so the fifteen are unstable — they are the ones that condense — and the trace is stable whenever $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$**, which is the branch used here. **A negative $\mu_{2}^{2}$ would be a third case and not a fourth vacuum**: the trace would run to the minimum of its own channel and every state would be shifted by a multiple of $\mathbb 1$, which commutes with all fifteen generators, so the direction, the stabiliser and the spectrum would be unchanged. [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) treats that case, and states that $\operatorname{tr}\Xi=0$ at the minimum is a consequence of a sign and not a constraint on the field.
+**so the fifteen are unstable — they are the ones that condense — and the trace is stable whenever $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$**, which is the branch used here. **A negative $\mu_{2}^{2}$ would be a third case and not a fourth vacuum**: the trace would run to the minimum of its own channel and every state would be shifted by a multiple of $\mathbb 1$, which commutes with all fifteen generators, so the direction, the stabiliser and the gauge-boson spectrum would be unchanged — the scalar masses shift with the trace condensate, the shift being a relocation of the whole configuration rather than a change of its structure. [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) treats that case, and states that $\operatorname{tr}\Xi=0$ at the minimum is a consequence of a sign and not a constraint on the field.
 
 **The quartic is the same four-coefficient quartic as above VR, in the same declared basis.** The odd terms are set to zero by declaration and not by a symmetry. **Three of them carry a factor $\operatorname{tr}\Xi$ and vanish on the traceless hyperplane, so they cannot touch the vacuum computed here; the fourth, $\operatorname{tr}\Xi^{3}$, does not vanish there** and would compete with $\operatorname{tr}\Xi^{4}$ in fixing the shape. **With it declared absent the shape is decided by $\lambda_{1}$ alone, which is the branch condition below.** On the traceless slice the quartic is $\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$; at fixed $X=\operatorname{tr}\Xi^{2}$ its coefficient is
 
@@ -251,7 +251,7 @@ $$
 M^{2}=\operatorname{diag}\bigl(\underbrace{32v^{2},\dots,32v^{2}}_{6},\underbrace{0,\dots,0}_{9}\bigr).
 $$
 
-**Nine massless directions and six at $32v^{2}$ is the direction's fingerprint.** The nine are the centraliser $\mathfrak{u}(3)$; the six are the sextet. **These are the gauge bosons' masses**, read from the connection's mass matrix; **the scalar fluctuations of $\Xi$ around $vD$ are a separate spectrum**, counted in [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) as sixteen components with six eaten and ten surviving. The two lists are not to be merged. **A different direction would give a different pattern, and the pattern is what the vacuum selects.** The stress at the vacuum is the same for every direction with the same depth; the spectrum is not. **The direction is in the spectrum.**
+**Nine massless directions and six at $32v^{2}$ is the direction's fingerprint.** The nine are the centraliser $\mathfrak{u}(3)$; the six are the sextet. **These are the gauge bosons' masses**, read from the connection's mass matrix; **the scalar fluctuations of $\Xi$ around $vD$ are a separate spectrum**, counted in [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) as sixteen components with six eaten and ten surviving. **The six eaten are Goldstone-eaten in the strict sense**: the six generators outside the nine-dimensional centraliser are broken, and their would-be Goldstones become the longitudinal modes of the six massive gauge fields, which is why the gauge count and the scalar count are six and six and not two independent numbers. The two lists are not to be merged, but they are not unrelated either. **A different direction would give a different pattern, and the pattern is what the vacuum selects.** The stress at the vacuum is the same for every direction with the same depth; the spectrum is not. **The direction is in the spectrum.**
 
 **The fluctuations carry the direction too.** A generic fluctuation $\delta\Xi$ around the vacuum has a gradient, and its stress is
 
@@ -360,7 +360,7 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 
 **The minimum is negative.** In the branch $\lambda_{1}<0$, $\mu_{2}^{2}>\mu_{\Phi}^{2}/4>0$ the depth is $V_{\min}^{(\Xi)}=-\mu_{\Phi}^{4}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}>0$; the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$. **Both are classical and both are negative.**
 
-**The stress is nonzero.** At either minimum $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$, with $\Theta_{00}=V_{\min}<0$, $\Theta_{\imath\imath}=-V_{\min}>0$, $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}>0$. **The broken vacuum carries a classical source.**
+**The stress is nonzero.** Per condensation $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$, with $\Theta_{00}=V_{\min}<0$, $\Theta_{\imath\imath}=-V_{\min}>0$, $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}>0$; **the total below VR is the sum of the two condensations' terms**, as the stress section states. **The broken vacuum carries a classical source.**
 
 **The direction is in the spectrum, not in the stress.** The background stress is proportional to the metric; the direction is visible in $0^{9}\oplus(\pm4i)^{3}$, in the nine massless directions and the six at $32v^{2}$.
 
@@ -389,7 +389,7 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The direction, the adjoint spectrum, the sextet, and the mass $32v^{2}$.
 - [The Symmetric Diagonal Frame](the-symmetric-diagonal-frame-of-the-fifteen.html). Why the vacuum is the sum $T_x+T_y+T_z$ and not a member of the frame.
-- [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The branch $\lambda_{1}<0$, $\mu_{2}^{2}>0$, the depth, and the cone.
+- [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The branch $\lambda_{1}<0$ with $\mu_{2}^{2}>\mu_{\Phi}^{2}/4>0$, the depth, and the cone.
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). Why the Higgs doublet is not a component of the matrix.
 - [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The Higgs potential, the three-sphere, and $V_{\min}=-M_{H}^{2}v^{2}/8$.
 - [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html). The same minimum in the scalar action's normalisation.
