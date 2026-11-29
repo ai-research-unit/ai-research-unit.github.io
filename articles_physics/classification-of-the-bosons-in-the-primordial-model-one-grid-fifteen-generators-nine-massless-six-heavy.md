@@ -229,13 +229,13 @@ Of the fifteen, **eight are gluons, one is the $B-L$ boson $B'$ and six are lept
 **The second error is that the six are not one object.** The six of the mixed band are not the six of the two $\mathrm{SU}(2)$'s. Each half is a combination of one mixed plane and one spatial plane,
 
 $$
-T^{L}_{x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
-T^{R}_{x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
+T_{L,x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
+T_{R,x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
 $$
 
 so with the normalisation $\operatorname{tr}(X^{\dagger}Y)=2\delta$, **exactly half of its norm sits in $\mathfrak{su}(3)$ and half in the mixed band**. Two consequences follow, and both are exact:
 
-- $T^{L}_{a}$ and $T^{R}_{a}$ have the **same** mixed half, so $T^{L}_{a}-T^{R}_{a}$ is pure spatial and no band direction is owed to either of them;
+- $T_{L,a}$ and $T_{R,a}$ have the **same** mixed half, so $T_{L,a}-T_{R,a}$ is pure spatial and no band direction is owed to either of them;
 - the six composites therefore span only **three** of the six band directions. **A redundant basis reads the six twice; it adds nothing to the fifteen.**
 
 **The qualifier matters, and it is where the corpus changes register.** Inside $\mathfrak{su}(4)$ the composites are not new directions, and the algebra stays fifteen-dimensional. **At $M_{\mathrm{VR}}$ they are new fields all the same**, six redundant directions born with the copy index while the six leptoquarks acquire mass — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). So the count of massless vectors does not fall at the restructuring: six leave the kernel of $\operatorname{ad}(iD)$ and six arrive beside it.
@@ -249,8 +249,8 @@ so with the normalisation $\operatorname{tr}(X^{\dagger}Y)=2\delta$, **exactly h
 **The object.** The fifteen contains the six planes of $\mathfrak{so}(4)$, spanned by the real antisymmetric arrays, and in the corpus's basis they are written
 
 $$
-T^{L}_{x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
-T^{R}_{x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
+T_{L,x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
+T_{R,x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
 $$
 
 and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spatial plane, so no single cell holds one of them.** They are half in the mixed band and half in the spatial block.
@@ -261,8 +261,8 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 
 | array | its two halves | $m^{2}$ of each half | a particle? |
 | --- | --- | --- | --- |
-| $T^{L}_{x}$ | $A_{tx}$, $A_{yz}$ | $32v^{2}$, $0$ | no |
-| $T^{R}_{x}$ | $A_{tx}$, $A_{yz}$ | $32v^{2}$, $0$ | no |
+| $T_{L,x}$ | $A_{tx}$, $A_{yz}$ | $32v^{2}$, $0$ | no |
+| $T_{R,x}$ | $A_{tx}$, $A_{yz}$ | $32v^{2}$, $0$ | no |
 | the other four | the same pattern | $32v^{2}$, $0$ | no |
 
 **A sum of a heavy and a massless state is a coherence, not a particle**, and that is why these six are absent from the spectrum table. **They are the six that the four-factor phase will name, and they are not six particles here.** The theorem is [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html); the reading is [The Real $\mathfrak{so}(4)$ Inside the Fifteen](the-primordial-model-four-lines-fifteen-generators-one-declaration.html).
@@ -307,7 +307,7 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 | "neutral" | the $B'$ direction against the three neutral directions below $M_{\mathrm{VR}}$ | *the $B'$ direction*, *the neutral sector* (below $M_{\mathrm{VR}}$ only) |
 | the retired word, [Conceptual Conventions](conceptual-conventions.html) | the four labels, the lepton line, the three, and "triplet" | *the four*, *the fourth line*, *the three*, *triplet* |
 | "mass" | the quaternionic norm, the finite mass $m$, an eigenvalue, and a scale | name which of the four |
-| "$X$" | six particles in two charge classes | $X^{\alpha}$ and $\bar X^{\alpha}$ |
+| "$X$" | six particles in two charge classes | $X_{\alpha}$ and $\bar X_{\alpha}$ |
 | "$B$" | the $(t,t)$ cell against the hypercharge field | $B'$ or $C$ for the cell, $B$ for hypercharge |
 | "the Higgs" | the field against its mass eigenstate against the whole sector | *the field $H$*, *the state*, *the scalar sector* |
 | "the sixteen" | the named particle set against the representation against the Weyl-field count | *the sixteen rows*, *the representation $S$*, *thirty-two Weyl fields* |
@@ -397,7 +397,7 @@ Fifteen, and not twenty-one at this scale. **The four particles $W^{\pm}$, $Z$ a
 | $B'$, $C$ | the $B-L$ vector, the sum of the three diagonal directions |
 | $D=\operatorname{diag}(-3,1,1,1)$ | $M_x+M_y+M_z$, the traceless direction the breaking selects |
 | $M_{j}=E_{jj}-E_{tt}$ | the three diagonal generators, the symmetric frame |
-| $X^{\alpha}$, $\bar X^{\alpha}$ | the leptoquark and its reverse amplitude, $\alpha=r,g,b$ |
+| $X_{\alpha}$, $\bar X_{\alpha}$ | the leptoquark and its reverse amplitude, $\alpha=r,g,b$ |
 | $g_{1}\dots g_{8}$ | the gluon octet |
 | $T_{c,3}$, $T_{c,8}$ | the two $\mathfrak{su}(3)$ Cartans |
 | $\mathfrak m$ | the sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ |

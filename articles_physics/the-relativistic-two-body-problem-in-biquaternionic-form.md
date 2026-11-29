@@ -180,10 +180,10 @@ $$
 \vec p_1^* + \vec p_2^* = 0.
 $$
 
-Asterisks on scalars denote quantities in this frame. Four-momenta carry the frame label instead, $\tilde P_{\Phi}^{\rm CM}$, because the star is reserved for the Hermitian conjugation, under which a real four-momentum changes sign, $\tilde P_{\Phi}^{*}=-\tilde P_{\Phi}$. In the biquaternion formulation the condition is that the vector part of the total four-momentum vanishes, so that $\tilde{P}_{\Phi}$ is a pure imaginary scalar:
+Asterisks on scalars denote quantities in this frame. Four-momenta carry the frame label instead, $\tilde P_{\Phi,\rm CM}$, because the star is reserved for the Hermitian conjugation, under which a real four-momentum changes sign, $\tilde P_{\Phi}^{*}=-\tilde P_{\Phi}$. In the biquaternion formulation the condition is that the vector part of the total four-momentum vanishes, so that $\tilde{P}_{\Phi}$ is a pure imaginary scalar:
 
 $$
-\tilde{P}_{\Phi}^{\rm CM} = \tilde U_{\rm CM}\,\tilde{P}_{\Phi}\,\tilde U_{\rm CM}^{*} = iMc\,e_t.
+\tilde{P}_{\Phi}_{\rm CM} = \tilde U_{\rm CM}\,\tilde{P}_{\Phi}\,\tilde U_{\rm CM}^{*} = iMc\,e_t.
 $$
 
 The sign is fixed by the physical branch $E^* = Mc^2 > 0$, possible because a future-timelike four-vector can always be rotated to the time axis by a boost. Writing $\tilde{P}_{\Phi}/(Mc)$ for the unit four-velocity of the pair, the companion article's relation gives
@@ -195,19 +195,19 @@ $$
 \tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t\;}.
 $$
 
-Its rapidity $\theta_{\mathrm{rpd}}$ satisfies $\cosh\theta_{\mathrm{rpd}} = E_{\rm tot}/(Mc^2)$ and $\sinh\theta_{\mathrm{rpd}}\,\vec u = \vec P_{\rm tot}/(Mc)$, so its velocity is $\vec V_{\rm CM} = \vec P_{\rm tot}c^2/E_{\rm tot}$; the branch with $\mathrm{Sc}(\tilde U_{\rm CM}) > 0$ is the physical one. The frame is unique up to spatial rotations, which leave $\tilde{P}_{\Phi}^{\rm CM} = iMc\,e_t$ unchanged.
+Its rapidity $\theta_{\mathrm{rpd}}$ satisfies $\cosh\theta_{\mathrm{rpd}} = E_{\rm tot}/(Mc^2)$ and $\sinh\theta_{\mathrm{rpd}}\,\vec u = \vec P_{\rm tot}/(Mc)$, so its velocity is $\vec V_{\rm CM} = \vec P_{\rm tot}c^2/E_{\rm tot}$; the branch with $\mathrm{Sc}(\tilde U_{\rm CM}) > 0$ is the physical one. The frame is unique up to spatial rotations, which leave $\tilde{P}_{\Phi}_{\rm CM} = iMc\,e_t$ unchanged.
 
 ### Constituent Energies and Momentum
 
 In the COM frame the two four-momenta are
 
 $$
-\tilde{P}_{\Phi,1}^{\rm CM} = i\frac{E_1^*}{c}\,e_t + \vec p^*,
+\tilde{P}_{\Phi,1}_{\rm CM} = i\frac{E_1^*}{c}\,e_t + \vec p^*,
 \qquad
-\tilde{P}_{\Phi,2}^{\rm CM} = i\frac{E_2^*}{c}\,e_t - \vec p^*,
+\tilde{P}_{\Phi,2}_{\rm CM} = i\frac{E_2^*}{c}\,e_t - \vec p^*,
 $$
 
-with $\vec p^* = \vec p_1^* = -\vec p_2^*$. Summing and comparing with $\tilde{P}_{\Phi}^{\rm CM} = iMc\,e_t$ gives
+with $\vec p^* = \vec p_1^* = -\vec p_2^*$. Summing and comparing with $\tilde{P}_{\Phi}_{\rm CM} = iMc\,e_t$ gives
 
 $$
 E_1^* + E_2^* = Mc^2.
@@ -336,7 +336,7 @@ $$
 
 which is the total kinetic energy of the daughters in the parent rest frame, split in the ratio $(E_1^*-m_1c^2)/(E_2^*-m_2c^2) = m_2/m_1$ in the non-relativistic limit derived below.
 
-If the parent is moving in the laboratory frame with velocity $\vec V$, the daughter four-momenta are obtained from their rest-frame values by the Hermitian pair $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a}^{\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$, where $\tilde U_{\Psi,\mathrm b}$ is the **inverse** of the rotor that carries the laboratory frame to the parent rest frame — the quaternion conjugate of $\tilde U_{\rm CM}$ of the preceding section. The middle factor is the four-momentum in the parent rest frame; it carries no star, since the star on the right factor is the conjugation that makes the two-sided operator:
+If the parent is moving in the laboratory frame with velocity $\vec V$, the daughter four-momenta are obtained from their rest-frame values by the Hermitian pair $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a}_{\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$, where $\tilde U_{\Psi,\mathrm b}$ is the **inverse** of the rotor that carries the laboratory frame to the parent rest frame — the quaternion conjugate of $\tilde U_{\rm CM}$ of the preceding section. The middle factor is the four-momentum in the parent rest frame; it carries no star, since the star on the right factor is the conjugation that makes the two-sided operator:
 
 $$
 \tilde U_{\Psi,\mathrm b} = \tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_V,
@@ -344,7 +344,7 @@ $$
 \tanh\theta_{\mathrm{rpd}} = \frac{V}{c},
 $$
 
-the sign of the vector part being opposite to that of the lab-to-rest rotor. The direction resides in that sign alone, and cannot be reversed by transposing the conjugation: a pure boost rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, so $\tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a}^{\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}_{\Phi,a}^{\rm CM}\tilde U_{\Psi,\mathrm b}$ are the same expression. Note also that the quaternion conjugate is *not* the Hermitian conjugate here, since $\tilde U^{\natural}_{\rm CM} \neq \tilde U_{\rm CM}^{*}$ for a pure boost.
+the sign of the vector part being opposite to that of the lab-to-rest rotor. The direction resides in that sign alone, and cannot be reversed by transposing the conjugation: a pure boost rotor is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, so $\tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a}_{\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ and $\tilde U_{\Psi,\mathrm b}^{*}\tilde{P}_{\Phi,a}_{\rm CM}\tilde U_{\Psi,\mathrm b}$ are the same expression. Note also that the quaternion conjugate is *not* the Hermitian conjugate here, since $\tilde U^{\natural}_{\rm CM} \neq \tilde U_{\rm CM}^{*}$ for a pure boost.
 
 In components this is the standard Lorentz transformation of a four-momentum,
 

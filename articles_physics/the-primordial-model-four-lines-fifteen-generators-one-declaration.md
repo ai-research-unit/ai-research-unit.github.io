@@ -222,8 +222,8 @@ $$
 **Both statements are computations, not identifications.** The six $A_{ab}$ number six, they are closed under brackets, and each $L_{\vec e_a}$ and $R_{\vec e_a}$ is a real combination of them — in the corpus's basis,
 
 $$
-T^{L}_{x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
-T^{R}_{x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
+T_{L,x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
+T_{R,x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
 $$
 
 and cyclic in $(x,y,z)$. **Those six combinations span the same six dimensions as the six $A_{ab}$**, which is why the two descriptions are one subspace written twice.
@@ -353,7 +353,7 @@ $$
 **One consequence worth stating, and it is negative.** The commutant result also says the fifteen contains a distinguished $\mathfrak{su}(2)$ — the one inside the commutant — **of rank one inside rank three.** **The vacuum does not preserve it.** On $D=\operatorname{diag}(-3,1,1,1)$,
 
 $$
-\bigl[D,T^{R}_{x}\bigr]=2\bigl(E_{tx}+E_{xt}\bigr)\ne0 ,
+\bigl[D,T_{R,x}\bigr]=2\bigl(E_{tx}+E_{xt}\bigr)\ne0 ,
 $$
 
 **so $\mathfrak{k}_R$ is broken at $M_{\mathrm{VR}}$, and its three directions are not mass eigenstates either** — they are the half-sum of a $32v^{2}$ direction and a $0$ direction, exactly as the plane arrays are. **So the commutant supplies a distinguished $\mathfrak{su}(2)$ and not a weak factor**, which is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s point: the weak factors arrive beside the group and not inside it.
@@ -428,7 +428,7 @@ A theorem about another group is not evidence about this one. The Boyle–Farnsw
 
 **The fifteen already contains a real $\mathfrak{so}(4)$ of six dimensions and rank two**, spanned by the six antisymmetric planes and equal to $\mathfrak k_L\oplus\mathfrak k_R$. **It is the subalgebra that looks like two weak factors and is not.** It is a subalgebra, not a factor, and the condensate puts $32v^{2}$ on three of its planes and $0$ on the other three — **which is why the six arrays are not the weak bosons.**
 
-**The ceiling on a commuting group is $\mathrm{SU}(2)$**, by the commutant count $8\to4\to3$, and that is why the carrier is a formal copy. **That $\mathfrak{su}(2)$ is not a weak factor**: the condensate breaks it, $[D,T^{R}_{x}]\ne0$, so its directions are coherent sums and not mass eigenstates. **The weak factors arrive beside the group; nothing in the fifteen supplies them.**
+**The ceiling on a commuting group is $\mathrm{SU}(2)$**, by the commutant count $8\to4\to3$, and that is why the carrier is a formal copy. **That $\mathfrak{su}(2)$ is not a weak factor**: the condensate breaks it, $[D,T_{R,x}]\ne0$, so its directions are coherent sums and not mass eigenstates. **The weak factors arrive beside the group; nothing in the fifteen supplies them.**
 
 **Nothing numerical moved.** The spectrum of $\operatorname{ad}(iD)$, the masses, the module's charges and the nine massless directions are exactly as the first-breaking section states them. **The frame changed; no eigenvalue did.**
 

@@ -16,9 +16,9 @@ $$
 $$
 Every contraction carries the plain weight, $V\cdot W=\sum_{\imath}\epsilon_{\imath} V_{\imath} W_{\imath}$, with the sign vector $\epsilon=(1,-1,-1,-1)$ used in every sum below. The weight is read from the multiplication, $\mathrm{Sc}(e_{\imath} e_{\jmath})=\epsilon_{\imath}\delta_{\imath\jmath}$: its three minuses are the squares of the spatial units, $\vec e_{\imath}^2=-e_t$, and its one plus is the square of $e_t$. The four generators of the next paragraph obey $\{iC_{\imath},iC_{\jmath}\}=2\epsilon_{\imath}\delta_{\imath\jmath}$ with no sum on $\mu$, so the weight sits inside the generator. The one minus of $\Box_\Phi$ on the material coordinate has a different origin, the square of the $i$ in $Q_t=i q'_t$. Every index the source raises is carried by an $\epsilon$ in the sums below. The Levi-Civita symbol $\varepsilon_{\imath\jmath k\rho}$ is totally antisymmetric with $\varepsilon_{0123}=1$; it is a different letter from $\epsilon$. Two neutral vectors are fixed by the structure constants, the timelike $u_{\imath}$ of $c_{\imath\jmath k}=(t'_{\imath\jmath k\rho}-i\varepsilon_{\imath\jmath k\rho})k_\rho$ and the spacelike $j_{\imath}$ of $\check c_{\imath\jmath k}=(t'_{\imath\jmath k\rho}-i\varepsilon_{\imath\jmath k\rho})j_\rho$, with $k\cdot k=-j\cdot j=1$ and $k\cdot j=0$. The source's point is that they are offshoots of the algebra and not extra structure. The projectors are
 $$
-p^+_{\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}+j_{\imath} j_{\jmath},\qquad p^-_{\imath\jmath}=-j_{\imath} j_{\jmath},\qquad p^+_{\imath\jmath}+p^-_{\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath},
+p_{+,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}+j_{\imath} j_{\jmath},\qquad p_{-,\imath\jmath}=-j_{\imath} j_{\jmath},\qquad p_{+,\imath\jmath}+p_{-,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath},
 $$
-with no sum on $\mu$, the two projecting onto the slice orthogonal to $j$ and onto $j$ itself, since $j\cdot j=-1$. Any four-vector splits as $G_{\imath}=G_{\mathrm{tr},\imath}-j_{\imath}\xi$, with three-dimensional part $G_{\mathrm{tr},\imath}=\sum_{\jmath}\varepsilon_{\jmath} p^+_{\imath\jmath}G_{\jmath}$ and complex scalar $\xi=\sum_{\imath}\varepsilon_{\imath} G_{\imath} j_{\imath}$. The label $\mathrm{tr}$ on $G_{\mathrm{tr},\imath}$ marks the **transverse part**, and is not an index at all: every index in this article is a lower index, and a sum over it carries its $\epsilon$.
+with no sum on $\mu$, the two projecting onto the slice orthogonal to $j$ and onto $j$ itself, since $j\cdot j=-1$. Any four-vector splits as $G_{\imath}=G_{\mathrm{tr},\imath}-j_{\imath}\xi$, with three-dimensional part $G_{\mathrm{tr},\imath}=\sum_{\jmath}\varepsilon_{\jmath} p_{+,\imath\jmath}G_{\jmath}$ and complex scalar $\xi=\sum_{\imath}\varepsilon_{\imath} G_{\imath} j_{\imath}$. The label $\mathrm{tr}$ on $G_{\mathrm{tr},\imath}$ marks the **transverse part**, and is not an index at all: every index in this article is a lower index, and a sum over it carries its $\epsilon$.
 
 **The generators.** Every operator below is a map of the algebra to itself, and each is written as an action with its side in the display. The generator of index $\mu$ is the map
 $$
@@ -78,7 +78,7 @@ The second term is the chirality of the four-vector carrier, and it is written a
 $$
 \tilde\nabla_{\Phi,\imath,a} B_{\jmath}-\tilde\nabla_{\Phi,\jmath,a} B_{\imath}=\partial/\partial x_{\imath} B_{\jmath}-\partial/\partial x_{\jmath} B_{\imath}+ia\,j_{\imath} B^*_{\jmath}-ia\,j_{\jmath} B^*_{\imath}=F_{\imath\jmath},
 $$
-which is the source's field strength: it reduces to the Maxwell tensor at $a=0$ and is invariant under the generalized local transformation $B_{\imath}\mapsto B_{\imath}+p^+_{\imath\jmath}\partial/\partial x_{\jmath}\Theta$. The constant $a$ is real and differs from $m$; it survives in the reductions as the combination $m-a$ and is set to zero in the three-dimensional case.
+which is the source's field strength: it reduces to the Maxwell tensor at $a=0$ and is invariant under the generalized local transformation $B_{\imath}\mapsto B_{\imath}+p_{+,\imath\jmath}\partial/\partial x_{\jmath}\Theta$. The constant $a$ is real and differs from $m$; it survives in the reductions as the combination $m-a$ and is set to zero in the three-dimensional case.
 
 ### The Four-Dimensional Parent Action
 
@@ -165,7 +165,7 @@ $$
 $$
 for which the equations of motion are unchanged while the mass term changes by a total derivative only. The mass term is therefore not invariant under the local transformation, and the theory is nonetheless covariant: the invariance sits in the equations and not in the Lagrangian, which is the definition of a topological term. In the three-dimensional case the transformation is the explicit one,
 $$
-B_{\imath}\mapsto B_{\imath}+p^+_{\imath\jmath}\,\partial/\partial x_{\jmath}\Theta ,
+B_{\imath}\mapsto B_{\imath}+p_{+,\imath\jmath}\,\partial/\partial x_{\jmath}\Theta ,
 $$
 with $\Theta$ a function on the spin manifold; the Levi-Civita part of $\check c$ dies against the symmetric second derivative and the $r'_t$ part gives $j_{\jmath}$ times the $\epsilon$-contracted one,
 $$
@@ -223,14 +223,14 @@ $$
 both lines acting on the left, with the mass as the pairing of the two chiral parts and $\tilde\nabla_\Phi^2$ not scalar. In the s-vector carrier the same pair is the source's two chiral parts,
 $$
 \begin{aligned}
-&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\,i\bigl(\partial/\partial x_{\jmath}-ieA_{\jmath}\bigr)G^{\mathrm R}_{\imath}-m\,G^{\mathrm L*}_{\imath}=0,\\
-&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\,i\bigl(\partial/\partial x_{\jmath}+ieA_{\jmath}\bigr)G^{\mathrm L}_{\imath}-m\,G^{\mathrm R*}_{\imath}=0,
+&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\,i\bigl(\partial/\partial x_{\jmath}-ieA_{\jmath}\bigr)G_{\mathrm R,\imath}-m\,G_{\mathrm L,\imath}^{*}=0,\\
+&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\,i\bigl(\partial/\partial x_{\jmath}+ieA_{\jmath}\bigr)G_{\mathrm L,\imath}-m\,G_{\mathrm R,\imath}^{*}=0,
 \end{aligned}
 $$
-where $G^{\mathrm R}_{\imath}$ and $G^{\mathrm L}_{\imath}$ are the two chiral parts of $G_{\imath}$, the parts on which the chirality takes the values plus one and minus one,
+where $G_{\mathrm R,\imath}$ and $G_{\mathrm L,\imath}$ are the two chiral parts of $G_{\imath}$, the parts on which the chirality takes the values plus one and minus one,
 $$
-G^{\mathrm R}_{\imath}=\tfrac12\Bigl(G_{\imath}-\epsilon_{\imath}\sum_{\jmath,k}\check c_{\imath\jmath k}u_{\imath} G_{\jmath}\Bigr),\qquad
-G^{\mathrm L}_{\imath}=\tfrac12\Bigl(G_{\imath}+\epsilon_{\imath}\sum_{\jmath,k}\check c_{\imath\jmath k}u_{\imath} G_{\jmath}\Bigr),
+G_{\mathrm R,\imath}=\tfrac12\Bigl(G_{\imath}-\epsilon_{\imath}\sum_{\jmath,k}\check c_{\imath\jmath k}u_{\imath} G_{\jmath}\Bigr),\qquad
+G_{\mathrm L,\imath}=\tfrac12\Bigl(G_{\imath}+\epsilon_{\imath}\sum_{\jmath,k}\check c_{\imath\jmath k}u_{\imath} G_{\jmath}\Bigr),
 $$
 with no sum on $\mu$ in $\epsilon_{\imath}$. Two equations, one per value; the opposite charges of the two lines are those two values, not a second dynamics.
 
@@ -250,18 +250,18 @@ one factor of $i$ spent on $i^2=-1$. Read back, $\tilde{Ξ}_{L}=F$ and $\tilde{�
 $$
 i\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\,\tilde\nabla_{\jmath} G_{\imath}-m\,G^*_{\imath}=0,
 $$
-whose mass couples $G$ to $G^*$ and whose two chiral lines above are its two parts, $G^{\mathrm R}_{\imath}$ and $G^{\mathrm L}_{\imath}$. It is the equation whose mass relates the two parts: one line, one mass, two parts. So the elimination of $H_{\imath}$ returns the *pair*, not one equation, and the chirality of the mass is the same chirality that the reduction by the redundancy carries into the Chern–Simons term.
+whose mass couples $G$ to $G^*$ and whose two chiral lines above are its two parts, $G_{\mathrm R,\imath}$ and $G_{\mathrm L,\imath}$. It is the equation whose mass relates the two parts: one line, one mass, two parts. So the elimination of $H_{\imath}$ returns the *pair*, not one equation, and the chirality of the mass is the same chirality that the reduction by the redundancy carries into the Chern–Simons term.
 
 ## The Mass as a Non-Integrable Phase
 
-The mass enters as a shift of the covariant derivative, exactly as the charge does. The two chiral equations are the source's Eq. (94), and the star sits on the $G^{\mathrm R}$ line:
+The mass enters as a shift of the covariant derivative, exactly as the charge does. The two chiral equations are the source's Eq. (94), and the star sits on the $G_{\mathrm R}$ line:
 $$
 \begin{aligned}
-&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\Bigl[\frac{\partial}{\partial x_{\jmath}}+i\bigl(eA_{\jmath}+mK_{\jmath}\bigr)\Bigr]^{*}G^{\mathrm R}_{\imath}=0,\\
-&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\Bigl[\frac{\partial}{\partial x_{\jmath}}+i\bigl(eA_{\jmath}+mK_{\jmath}\bigr)\Bigr]G^{\mathrm L}_{\imath}=0 .
+&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\Bigl[\frac{\partial}{\partial x_{\jmath}}+i\bigl(eA_{\jmath}+mK_{\jmath}\bigr)\Bigr]^{*}G_{\mathrm R,\imath}=0,\\
+&\sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\,\check c_{\imath\jmath k}\Bigl[\frac{\partial}{\partial x_{\jmath}}+i\bigl(eA_{\jmath}+mK_{\jmath}\bigr)\Bigr]G_{\mathrm L,\imath}=0 .
 \end{aligned}
 $$
-The conjugation on the first line is what makes the mass phase of $G^{\mathrm R}$ the conjugate of the mass phase of $G^{\mathrm L}$, and it is the reason the two parts carry opposite phases below.
+The conjugation on the first line is what makes the mass phase of $G_{\mathrm R}$ the conjugate of the mass phase of $G_{\mathrm L}$, and it is the reason the two parts carry opposite phases below.
 
 $U_{\mathrm{vec},\imath}$ is built from the two chiral parts, as in the source's Eq. (100):
 $$
@@ -273,9 +273,9 @@ The structural role of $U_{\mathrm{vec}}$ is what the article uses: the *same* v
 
 The derivative shift integrates to a phase,
 $$
-G^{\mathrm R}_{\imath}=G^{0\mathrm R}_{\imath}\exp\Bigl(-i\theta_{\mathrm{wln}}^*\Bigr),\qquad \theta_{\mathrm{wln}}=\int\bigl(eA_{\jmath}+mK_{\jmath}\bigr)dx_{\jmath}\in\mathbb{R},
+G_{\mathrm R,\imath}=G_{0,\mathrm R,\imath}\exp\Bigl(-i\theta_{\mathrm{wln}}^*\Bigr),\qquad \theta_{\mathrm{wln}}=\int\bigl(eA_{\jmath}+mK_{\jmath}\bigr)dx_{\jmath}\in\mathbb{R},
 \qquad
-G^{\mathrm L}_{\imath}=G^{0\mathrm L}_{\imath}\exp\Bigl(i\theta_{\mathrm{wln}}\Bigr),
+G_{\mathrm L,\imath}=G_{0,\mathrm L,\imath}\exp\Bigl(i\theta_{\mathrm{wln}}\Bigr),
 $$
 which depends on the path from a fixed initial point, and $U_{\mathrm{vec}}$ is form-invariant under the map: it is the same function of the mapped fields as of the original ones, so the map is invertible and the massless and massive solutions correspond one to one. This is the source's **non-integrable phase**: the mass is not a scalar multiplying $\tilde{Ξ}^{\dagger}iC_0\tilde{Ξ}$ but a unit complex vector, a direction in the complexified tangent space, and the phase it generates is path-dependent and is not removable by a local transformation of the s-vector. Its real part is the vector current and its imaginary part the axial current, so the phase and the "scale" of the field are the two halves of one complex vector.
 
@@ -329,12 +329,12 @@ The parent actions and the eliminations are the source's; the algebraic identiti
 | $c_{5,\imath\jmath}$ | The source's array of the chirality on the four-vector carrier, written here as $-\epsilon_{\imath}\check c_{\imath\jmath k}u_{\imath}$ with no sum on $\mu$; $(c_5)^2=1$, $\epsilon$-antisymmetric |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The unit metric of the index space; it pairs two slots as $\epsilon_{\imath}\delta_{\imath\jmath}$, with no sum on $\mu$ |
 | $\epsilon=(1,-1,-1,-1)$ | The plain weight, read from the multiplication $\mathrm{Sc}(e_{\imath} e_{\jmath})=\epsilon_{\imath}\delta_{\imath\jmath}$; the diagonal of the generator pairing; distinct from $\varepsilon$ |
-| $G^{\mathrm R}_{\imath}$, $G^{\mathrm L}_{\imath}$ | The two chiral parts of the s-vector, of value plus one and minus one: elements, not a right and a left multiplication |
+| $G_{\mathrm R,\imath}$, $G_{\mathrm L,\imath}$ | The two chiral parts of the s-vector, of value plus one and minus one: elements, not a right and a left multiplication |
 | $G_{\imath}$ | s-Vector (complex four-vector), the Dirac field in the vector representation |
 | $H_{\imath}$ | Dual (potential) field of the four-dimensional parent action, complex four-vector |
 | $B_{\imath}$ | Complex potential of the three-dimensional version, axial fixing condition $\sum_{\imath}\varepsilon_{\imath} B_{\imath} j_{\imath}=0$ |
-| $\xi$ | Complex scalar, $\xi=\sum_{\imath}\varepsilon_{\imath} G_{\imath} j_{\imath}$; $G_{\imath}=G_{\mathrm{tr},\imath}-j_{\imath}\xi$ with $G_{\mathrm{tr},\imath}=\sum_{\jmath}\varepsilon_{\jmath} p^+_{\imath\jmath}G_{\jmath}$ |
-| $p^\pm_{\imath\jmath}$ | Projectors; $p^+_{\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}+j_{\imath} j_{\jmath}$, $p^-_{\imath\jmath}=-j_{\imath} j_{\jmath}$, $p^+_{\imath\jmath}+p^-_{\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}$, with no sum on $\mu$ |
+| $\xi$ | Complex scalar, $\xi=\sum_{\imath}\varepsilon_{\imath} G_{\imath} j_{\imath}$; $G_{\imath}=G_{\mathrm{tr},\imath}-j_{\imath}\xi$ with $G_{\mathrm{tr},\imath}=\sum_{\jmath}\varepsilon_{\jmath} p_{+,\imath\jmath}G_{\jmath}$ |
+| $p^\pm_{\imath\jmath}$ | Projectors; $p_{+,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}+j_{\imath} j_{\jmath}$, $p_{-,\imath\jmath}=-j_{\imath} j_{\jmath}$, $p_{+,\imath\jmath}+p_{-,\imath\jmath}=\epsilon_{\imath}\delta_{\imath\jmath}$, with no sum on $\mu$ |
 | $A_{\imath}$ | Electromagnetic four-potential; it enters only the covariant derivative |
 | $B_{\imath}, N_{\imath}$ | Real and imaginary four-vectors of the field, $G=B+iN$ |
 | $u_{\imath}$, $j_{\imath}$ | Timelike and spacelike neutral vectors, units of $c$ and $\check c$ |

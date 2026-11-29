@@ -10,7 +10,7 @@ $$
 \boxed{\;
 D_\mu=\partial_\mu
 -i g_s\,\sum_{a}G_{a,\mu}T_{a}
--i g\,\frac{\tau^{a}}{2}W^{a}_{\mu}
+-i g\,\sum_{a}\frac{\tau_{a}}{2}W_{a,\mu}
 -i g_Y\,Y B_{\mu},
 \qquad
 a=1,\dots,8\ \text{for the strong group},\quad a=1,2,3\ \text{for isospin},
@@ -50,7 +50,7 @@ D_\mu=\partial_\mu-i g_4\,A^{A}_{\mu}T^{A},
 \qquad A=1,\dots,15,
 $$
 
-with $T^{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $W$, no $V$, no $\tau^{a}$, no $\sigma_{a}$: none of those exists above the restructuring.**
+with $T^{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $W$, no $V$, no $\tau_{a}$, no $\sigma_{a}$: none of those exists above the restructuring.**
 
 **1.2 Fifteen and one.** Fifteen connections, because there are fifteen generators. One coupling, because there is one simple factor. A simple group has one coupling by definition — the generators of $\mathrm{SU}(4)$ cannot carry different couplings without breaking the invariance that makes them a basis of one algebra.
 
@@ -66,12 +66,12 @@ with $T^{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. **No $
 
 $$
 g_4A^{A}T^{A}\ \longrightarrow\
-g_4\,\sum_{a}G_{a}T_{a}+g_4\,B\,T^{15}+g_4\left(X^{a}_{\mu}\,T^{a}_{t}+\text{h.c.}\right),
+g_4\,\sum_{a}G_{a}T_{a}+g_4\,B\,T^{15}+g_4\left(\sum_{a}X_{a,\mu}\,T_{a,t}+\text{h.c.}\right),
 $$
 
-where $T^{a}_{t}$ are the six mixed generators. The gluon piece and the $B-L$ piece are the residual ones; the mixed piece is heavy. Note that all three carry the same $g_4$: the split is a split of generators, not of couplings.
+where $T_{a,t}$ are the six mixed generators. The gluon piece and the $B-L$ piece are the residual ones; the mixed piece is heavy. Note that all three carry the same $g_4$: the split is a split of generators, not of couplings.
 
-**The weak pieces are not a split of the fifteen.** They are new connections, and they appear because the two copies of $\mathrm{SU}(2)$ arrive at $M_{\mathrm{VR}}$ with the index that the breaking object carries — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). **So the derivative below $M_{\mathrm{VR}}$ is the restriction of the one above it plus six connections whose couplings are not inherited:** $g_L$ and $g_R$ are free parameters, matched to $g_4$ only by the threshold assumption. The six mixed generators $T^{a}_{t}$ are a different object: they are inside the fifteen, they are the ones that became heavy, and their coupling is $g_4$ like the rest.
+**The weak pieces are not a split of the fifteen.** They are new connections, and they appear because the two copies of $\mathrm{SU}(2)$ arrive at $M_{\mathrm{VR}}$ with the index that the breaking object carries — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). **So the derivative below $M_{\mathrm{VR}}$ is the restriction of the one above it plus six connections whose couplings are not inherited:** $g_L$ and $g_R$ are free parameters, matched to $g_4$ only by the threshold assumption. The six mixed generators $T_{a,t}$ are a different object: they are inside the fifteen, they are the ones that became heavy, and their coupling is $g_4$ like the rest.
 
 **2.2 At $M_{\mathrm{VR}}$.** The right triplet splits into a surviving $\mathrm{U}(1)_R$ and two heavy directions, and the surviving piece combines with $B-L$ into hypercharge:
 
@@ -103,9 +103,9 @@ with $Q=T_{3L}+Y$ and $A$ the photon. The angle here is $\theta_W$.
 | weak | $g=g_L$ | $\mathfrak{su}(2)_L$ | the $L$ doublet index, and only on left fields | $\mathbb C^2_L$ |
 | hypercharge | $g_Y$ | $\mathfrak u(1)_Y$ | the number $Y$ of every field | the whole generation |
 
-**3.1 The strong piece.** The gluon piece multiplies nothing but the triplet index: it is blind to flavour, to chirality and to the lepton line. In indices, $(T_{a})^{i}_{\ j}$ with $i,j\in\{r,g,b\}$ and no other free index.
+**3.1 The strong piece.** The gluon piece multiplies nothing but the triplet index: it is blind to flavour, to chirality and to the lepton line. In indices, $(T_{a})_{ij}$ with $i,j\in\{r,g,b\}$ and no other free index.
 
-**3.2 The left piece.** The weak piece multiplies the doublet index and is absent on right-handed fields, because the right block has no $L$ index. That absence is what "the weak interaction is chiral" means at the level of the derivative: a right-handed singlet has no $\tau^{a}$ to multiply.
+**3.2 The left piece.** The weak piece multiplies the doublet index and is absent on right-handed fields, because the right block has no $L$ index. That absence is what "the weak interaction is chiral" means at the level of the derivative: a right-handed singlet has no $\tau_{a}$ to multiply.
 
 **3.3 The hypercharge piece.** It multiplies a number, not an index, and it acts on every field of the generation. That is why $Y$ can distinguish $u_R$ from $d_R$ while the strong group cannot, and why the two right-handed states that were degenerate above $M_{\mathrm{VR}}$ split below it.
 
@@ -228,7 +228,7 @@ The count jumps at $M_{\mathrm{VR}}$ and falls twice, and the jump is the point:
 | $g_{B-L}$ | the coupling of the $B-L$ factor at $M_{\mathrm{VR}}$ |
 | $g_s$, $g$, $g_Y$, $e$ | the low-energy couplings of the strong group, of isospin, of hypercharge and of electromagnetism |
 | $T^{A}$, $T_{a}$ | the fifteen $\mathrm{SU}(4)$ generators and the eight of the spatial block |
-| $\tau^{a}$, $\sigma_{a}$ | the left and right isospin generators |
+| $\tau_{a}$, $\sigma_{a}$ | the left and right isospin generators |
 | $Y$, $Q$ | hypercharge and electric charge |
 | $\theta_W$ | the weak mixing angle, $\tan\theta_W=g_Y/g$ |
 

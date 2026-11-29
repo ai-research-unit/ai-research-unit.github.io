@@ -21,14 +21,14 @@ $$
 $$
 \begin{aligned}
 \mathcal L^{(4)}={}&
--\tfrac14G^a_{\mu\nu}G^{a\mu\nu}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}\\
+-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}\\
 &+\tfrac12\,\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4\\
 &+\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
-&+\frac{2M_W^2}{v}h\,W^+_\mu W^{-\mu}+\frac{M_Z^2}{v}h\,Z_\mu Z^\mu+\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z^\mu\\
-&+\sum_f\bar\psi_f\,i\slashed\partial\psi_f-\sum_fm_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f\\
-&-g_s\,\bar q\slashed G T_aq-e\,\bar\psi\slashed AQ\psi\\
-&-\frac{g}{\sqrt2}\bar u_L\slashed W^+V_{\mathrm{CKM}}d_L-\frac{g}{\sqrt2}\bar\nu_L\slashed W^+e_L+\mathrm{h.c.}\\
-&-\frac{g}{\cos\theta_W}\bar\psi\slashed Z\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\psi .
+&+\frac{2M_W^2}{v}h\,W^+_\mu W^{-\mu}+\frac{M_Z^2}{v}h\,\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}+\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}+\frac{M_Z^2}{2v^2}h^2\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}\\
+&+\sum_f\bar\psi_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f-\sum_fm_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f\\
+&-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq-e\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\psi\\
+&-\frac{g}{\sqrt2}\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L-\frac{g}{\sqrt2}\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L+\mathrm{h.c.}\\
+&-\frac{g}{\cos\theta_W}\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\psi .
 \end{aligned}
 $$
 

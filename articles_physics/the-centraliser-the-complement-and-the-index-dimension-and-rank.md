@@ -149,7 +149,7 @@ $$
 | their Lie closure | $15$ | all of $\mathfrak{su}(4)$ |
 | the closure defect | $3$ | the span misses three directions of the fifteen |
 
-**Read the intersection.** The common part is the three group rotation planes plus $B-L$: **what the strong group and the weak pair share, in this basis, is the *rotation* part of the block and the abelian direction, and nothing else.** The spatial planes $iS_{xy},iS_{xz},iS_{yz}$ are not in the weak pair; the weak planes $T^{L}_{a},T^{R}_{a}$ all contain a leptoquark component and so are not in the block.
+**Read the intersection.** The common part is the three group rotation planes plus $B-L$: **what the strong group and the weak pair share, in this basis, is the *rotation* part of the block and the abelian direction, and nothing else.** The spatial planes $iS_{xy},iS_{xz},iS_{yz}$ are not in the weak pair; the weak planes $T_{L,a},T_{R,a}$ all contain a leptoquark component and so are not in the block.
 
 **Read the closure.** Twelve plus brackets gives fifteen. **The two readings generate the algebra between them**, which is the algebraic reason they cannot both be exact: a vacuum annihilated by both would be annihilated by all fifteen generators, and $\mathfrak{su}(4)$ is simple, so no such vacuum exists. **The corpus's statement that the two are the maximal-rank subgroups and their closure is everything is this line.**
 

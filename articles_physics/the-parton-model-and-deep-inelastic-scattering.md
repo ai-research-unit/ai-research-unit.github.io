@@ -127,13 +127,13 @@ and the reason the struck parton's fraction equals $x$ is the elastic condition 
 The partonic tensor. For a massless spin-$\tfrac12$ parton of charge $e$ and momentum $\nu_{\Phi}$,
 
 $$
-W^{(0)}_{\imath\jmath}=e^2\,\delta\!\left((k+q)^2\right)\mathrm{Tr}\!\left[\not k\,\gamma_{\imath}(\not k+\not q)\gamma_{\jmath}\right] ,
+W^{(0)}_{\imath\jmath}=e^2\,\delta\!\left((k+q)^2\right)\mathrm{Tr}\!\left[\sum_{\imath'}\varepsilon_{\imath'}\gamma_{\imath'}k_{\imath'}\,\gamma_{\imath}\sum_{\jmath'}\varepsilon_{\jmath'}\gamma_{\jmath'}(k+q)_{\jmath'}\gamma_{\jmath}\right] ,
 $$
 
 up to an overall constant. The trace is standard,
 
 $$
-\mathrm{Tr}\!\left[\not k\,\gamma_{\imath}\not l\,\gamma_{\jmath}\right]=4\left[2\pi\nu_{\imath} l_{\jmath}+2\pi\nu_{\jmath} l_{\imath}-g_{\imath\jmath}\,k\cdot l\right] ,
+\mathrm{Tr}\!\left[\sum_{\imath'}\varepsilon_{\imath'}\gamma_{\imath'}k_{\imath'}\,\gamma_{\imath}\sum_{\jmath'}\varepsilon_{\jmath'}\gamma_{\jmath'}l_{\jmath'}\,\gamma_{\jmath}\right]=4\left[2\pi\nu_{\imath} l_{\jmath}+2\pi\nu_{\jmath} l_{\imath}-g_{\imath\jmath}\,k\cdot l\right] ,
 \qquad
 l=k+q .
 $$

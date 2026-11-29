@@ -71,7 +71,7 @@ E=\mathrm{Sc}\big(\tilde\Xi^{*}\tilde H_{\mathrm{gco},\Psi}\tilde\Xi\big),
 \tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A),
 $$
 
-and it is conserved because $\tilde H_{\mathrm{gco},\Psi}$ commutes with itself: $\frac{d}{dt'}E=\mathrm{Sc}(\partial_{t'}\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\tilde\Xi+\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\partial_{t'}\tilde\Xi)=0$ on solutions. This is the free article's computation with the shifted element, and it needs no new argument.
+and it is conserved because $\tilde H_{\mathrm{gco},\Psi}$ commutes with itself: $\frac{d}{dt'}E=\mathrm{Sc}(\partial_{t'}\tilde\Xi^{*}\tilde H_{\rm gco}_\Psi\tilde\Xi+\tilde\Xi^{*}\tilde H_{\rm gco}_\Psi\partial_{t'}\tilde\Xi)=0$ on solutions. This is the free article's computation with the shifted element, and it needs no new argument.
 
 **The operator setting.** The energy density is
 
@@ -224,7 +224,7 @@ $$
 
 and it has a second definition, $ϙj_{\imath}=-\partial L/\partial A_{\imath}$, which identifies it as the source of the Maxwell equation and shows why it is invariant.
 
-The energy is $E=\mathrm{Sc}(\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\tilde\Xi)$ in the constant setting, exactly conserved; the operator setting's energy density is the covariant modulus of the gradient minus $ϙ\omicron_{\mathrm{pot}} n$, with the integral conserved for a time-independent connection. The local flux is not printed here, and §*Open Questions* says so.
+The energy is $E=\mathrm{Sc}(\tilde\Xi^{*}\tilde H_{\rm gco}_\Psi\tilde\Xi)$ in the constant setting, exactly conserved; the operator setting's energy density is the covariant modulus of the gradient minus $ϙ\omicron_{\mathrm{pot}} n$, with the integral conserved for a time-independent connection. The local flux is not printed here, and §*Open Questions* says so.
 
 ## Summary of Notation
 

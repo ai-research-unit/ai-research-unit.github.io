@@ -23,8 +23,8 @@ $$
 $$
 \begin{aligned}
 \mathcal{L}={}&
-\underbrace{-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}}_{1}
-\underbrace{{}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}}_{4}
+\underbrace{-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}}_{1}
+\underbrace{{}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}}_{4}
 \underbrace{{}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}}_{2,\;3}\\[3pt]
 &{}+\underbrace{\tfrac12\,\partial_\mu h\,\partial_\mu h}_{5}
 \underbrace{{}-\tfrac12m_h^2h^2}_{6}
@@ -36,15 +36,15 @@ $$
 \underbrace{{}+\frac{M_Z^2}{v}h\,Z_\mu Z_\mu}_{8}
 \underbrace{{}+\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}}_{9}
 \underbrace{{}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu}_{10}\\[3pt]
-&{}+\underbrace{\sum_{f}\bar\psi_f\,i\slashed{\partial}\psi_f}_{13\text{–}24}
+&{}+\underbrace{\sum_{f}\bar\psi_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f}_{13\text{–}24}
 \underbrace{{}-\sum_{f}m_f\bar\psi_f\psi_f}_{30\text{–}38}
 \underbrace{{}-\sum_{f}\frac{m_f}{v}h\,\bar\psi_f\psi_f}_{39\text{–}47}\\[3pt]
-&{}-\underbrace{g_s\,\bar q\slashed{G}T_aq}_{25}
-\underbrace{{}-e\,\bar\psi\slashed{A}Q\psi}_{26}\\[3pt]
-&{}-\underbrace{\frac{g}{\sqrt2}\,\bar u_L\slashed{W}^+V_{\mathrm{CKM}}d_L}_{27}
-\underbrace{{}-\frac{g}{\sqrt2}\,\bar\nu_L\slashed{W}^+e_L}_{28}
+&{}-\underbrace{g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq}_{25}
+\underbrace{{}-e\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\psi}_{26}\\[3pt]
+&{}-\underbrace{\frac{g}{\sqrt2}\,\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L}_{27}
+\underbrace{{}-\frac{g}{\sqrt2}\,\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L}_{28}
 +\mathrm{h.c.}\\[3pt]
-&{}-\underbrace{\frac{g}{\cos\theta_W}\,\bar\psi\slashed{Z}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\psi}_{29}.
+&{}-\underbrace{\frac{g}{\cos\theta_W}\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\psi}_{29}.
 \end{aligned}
 $$
 

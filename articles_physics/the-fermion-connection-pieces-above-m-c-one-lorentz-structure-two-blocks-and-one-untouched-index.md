@@ -17,9 +17,9 @@ $$
 **The covariant derivative splits by representation, and the two blocks differ by a sign and a transpose.**
 
 $$
-D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_{4}A_{a,\imath}(t_{a})_{i}{}^{j}\xi_{j},
+D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_{4}\sum_{a}\sum_{j}A_{a,\imath}(t_{a})_{ij}\xi_{j},
 \qquad
-D_{\imath}\bar\xi^{i}=\partial_{\imath}\bar\xi^{i}+ig_{4}A_{a,\imath}\bar\xi^{j}(t_{a})_{j}{}^{i}.
+D_{\imath}\bar\xi_{i}=\partial_{\imath}\bar\xi_{i}+ig_{4}\sum_{a}A_{a,\imath}\sum_{j}\bar\xi_{j}(t_{a})_{ji}.
 $$
 
 **One carries the index up and the other down, which is the whole of the sign difference.** For $\xi\in\bar{\mathbf4}$ the generator matrices are $-t_{a}^{T}$, **the conjugate representation's matrices**, and the count of them is the same fifteen.
@@ -66,11 +66,11 @@ $$
 ## The Current and Its Divergence
 
 $$
-j^{\xi}_{a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 \qquad
-\partial^{\imath}j^{\xi}_{a,\imath}\neq0,
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\neq0,
 \qquad
-D^{\imath}j^{\xi}_{a,\imath}=0 .
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0 .
 $$
 
 **The ordinary divergence is not zero and the covariant one is.** So **no conserved charge exists in this phase**: a conserved current requires a global symmetry of the full Lagrangian, and the only global symmetry here is the copy $\mathrm{U}(2)$, which acts on $\alpha$ and not on the connection.
@@ -99,10 +99,10 @@ $$
 
 | symbol | meaning |
 |---|---|
-| $\xi_{i}$, $\bar\xi^{i}$ | the Weyl fields in $\mathbf4$ and $\bar{\mathbf4}$ |
+| $\xi_{i}$, $\bar\xi_{i}$ | the Weyl fields in $\mathbf4$ and $\bar{\mathbf4}$ |
 | $t_{a}$, $-t_{a}^{T}$ | the generators in the two representations |
 | $\alpha$ | the copy index; inert under the gauge action |
-| $j^{\xi}_{a,\imath}$ | the fermion current |
+| $j_{\xi,a,\imath}$ | the fermion current |
 
 ## Further Reading
 

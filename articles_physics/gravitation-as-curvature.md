@@ -108,7 +108,7 @@ so the array that defines lengths and the array that defines the gravitational f
 **Consequence one: universal coupling is the absence of a second object.** In a Yang–Mills theory the connection is a field separate from the matter, and each matter field carries a charge that can vanish, so the coupling can be switched off by removing the charge. Here every matter term is built from the legs through the Gram matrix, and the dictionary that produces the source,
 
 $$
-T^{\imath\jmath}\propto\frac{\delta S_{\mathrm{m}}}{\delta g_{\imath\jmath}},
+\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}T_{\imath\jmath}\propto\frac{\delta S_{\mathrm{m}}}{\delta g_{\imath\jmath}},
 $$
 
 is a chain rule that holds for any Lagrangian depending on the frame only through $g$. There is no second array to vary independently and no charge to set to zero. That is what [Matter Into the Frame](matter-into-the-frame-the-variation-that-defines-the-source.html) means when it says the dictionary needs no assumption about the matter Lagrangian.

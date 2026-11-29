@@ -173,7 +173,7 @@ $$
 
 In the rest frame $W_0=0$ and $\vec W=mc\vec S$, so $\vec W^2=\frac{h^{2}}{4\pi^{2}}\,m^{2}\,c^{2}\,s\,(s+1)$. With the corpus norm convention, in which the norm of the four-momentum is $N=-m^2c^2$, the invariant is $-\sum_{\imath}  W_{\imath} W_{\imath}=-\frac{h^{2}}{4\pi^{2}}\,N\,s\,(s+1)=\frac{h^{2}}{4\pi^{2}}\,m^{2}\,c^{2}\,s\,(s+1)$. The rotation Casimir is the rest-frame shadow of the covariant invariant.
 
-**The Lorentz label.** Under left multiplication by $SL(2,\mathbb{C})$ the algebra carries the chiral spinor $(\tfrac12,0)$ with multiplicity two; under conjugation it carries the four-vector $(\tfrac12,\tfrac12)$. The conjugate chirality $(0,\tfrac12)$ is the conjugate module $S^{\mathrm c}$, with a conjugate-linear action; it is not a complex $\mathbb{B}$-module. The rotation spin $s$ is the little-group label; it is not the full Lorentz label, and the split of the four-vector into $0\oplus1$ is the work of the compact subgroup.
+**The Lorentz label.** Under left multiplication by $SL(2,\mathbb{C})$ the algebra carries the chiral spinor $(\tfrac12,0)$ with multiplicity two; under conjugation it carries the four-vector $(\tfrac12,\tfrac12)$. The conjugate chirality $(0,\tfrac12)$ is the conjugate module $S_{\mathrm c}$, with a conjugate-linear action; it is not a complex $\mathbb{B}$-module. The rotation spin $s$ is the little-group label; it is not the full Lorentz label, and the split of the four-vector into $0\oplus1$ is the work of the compact subgroup.
 
 ## Spin and Statistics
 

@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\bar q_f\gamma_\mu T^a q_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
+\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\bar q_f\gamma_\mu T_{a} q_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
 $$
 
 **Why one row and not eighteen.** A reader who multiplies six flavours by three colours and expects eighteen terms is counting the components of the sum. The piece is the monomial, and the sums over flavour and colour are inside it. The convention that makes the sum one piece is the first of the four in [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html), and it is what keeps the count finite.
@@ -32,7 +32,7 @@ with $a$ summed from $1$ to $8$.
 | colours | $\alpha,\beta$ | $3$ | the fundamental of $\mathrm{SU}(3)_c$ |
 | flavours | $f$ | $6$ | the quark content |
 
-**The algebra of the generators.** $[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$ and $\mathrm{tr}(T^aT^b)=\tfrac12\delta_{ab}$. The first is what makes the gluon self-interactions; the second is what makes the colour factor of a quark leg $C_F=\tfrac43$. Both are properties of the representation and neither is a parameter of the list.
+**The algebra of the generators.** $[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$ and $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$. The first is what makes the gluon self-interactions; the second is what makes the colour factor of a quark leg $C_F=\tfrac43$. Both are properties of the representation and neither is a parameter of the list.
 
 **Why the coupling is one number.** Colour is unbroken: the vacuum carries no colour, so every colour index is treated the same way and the coefficient cannot depend on it. Flavour is a symmetry of the gauge interaction: the gluon couples to the colour current and not to the flavour index, so the coefficient cannot depend on $f$. One coefficient for the whole row is the statement that $\mathrm{SU}(3)_c$ is unbroken and flavour-blind.
 
@@ -47,7 +47,7 @@ $$
 **The colour factor of a quark leg.** Contracting two generators gives
 
 $$
-\sum_{a}\varepsilon_{a}\sum_{a} T_{a,\alpha\beta}T^a_{\beta\gamma}=C_F\,\delta_{\alpha\gamma},\qquad C_F=\frac{N_c^2-1}{2N_c}=\frac{4}{3},
+\sum_{a}\varepsilon_{a}T_{a,\alpha\beta}T_{a,\beta\gamma}=C_F\,\delta_{\alpha\gamma},\qquad C_F=\frac{N_c^2-1}{2N_c}=\frac{4}{3},
 $$
 
 which is the number that multiplies every quark-line colour trace. It is a rational number fixed by $N_c=3$ and not a measurement.
@@ -90,7 +90,7 @@ The row has no mixing matrix, because colour commutes with the flavour rotation,
 | Symbol | Meaning |
 |---|---|
 | $G_{a,\mu}$ | The eight gluon fields, $a=1,\dots,8$ |
-| $T^a$ | The colour generators $\tfrac12\lambda^a$ |
+| $T_{a}$ | The colour generators $\tfrac12\lambda_{a}$ |
 | $N_c$ | The number of colours, $3$ |
 | $C_F$ | The quark-leg colour factor, $4/3$ |
 | $g_s$ | The strong coupling, one of the eighteen constants |

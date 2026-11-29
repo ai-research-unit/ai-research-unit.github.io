@@ -52,7 +52,7 @@ $$
 **One superpotential, and the two properties it must have.** Add to the canonical tensor the divergence of a three-index object $X$,
 
 $$
-T^{(\mathrm B)}_{\imath\jmath}:=T_{\imath\jmath}+\sum_\rho\partial_\rho X_{\imath\rho\jmath},
+T_{\mathrm B,\imath\jmath}:=T_{\imath\jmath}+\sum_\rho\partial_\rho X_{\imath\rho\jmath},
 \qquad X_{\imath\rho\jmath}=-X_{\rho\imath\jmath},
 $$
 
@@ -61,7 +61,7 @@ with $X$ built linearly from the spin density. **Two properties follow from the 
 - *Conservation is preserved.* The added term's divergence is $\sum_{\imath,\rho}\partial_\imath\partial_\rho X_{\imath\rho\jmath}$, a double divergence of an object antisymmetric in $(\imath,\rho)$; the two derivatives are symmetric and the contraction vanishes identically.
 - *The total four-momentum is preserved.* The added term is a total divergence, so its integral over a surface at infinity of a localised field vanishes.
 
-**Symmetry fixes the coefficient.** Requiring $T^{(\mathrm B)}_{\imath\jmath}=T^{(\mathrm B)}_{\jmath\imath}$, and using the identity above for the antisymmetric part of $T$, gives one algebraic equation for $X$ in terms of $S$; the solution is the Belinfante–Rosenfeld expression, and its coefficient is $\tfrac12$ with index symmetrisations. **The improvement is uniquely determined by its two demands** — that it be built from the spin and that it symmetrise — once one forbids terms with more derivatives.
+**Symmetry fixes the coefficient.** Requiring $T_{\mathrm B,\imath\jmath}=T^{(\mathrm B)}_{\jmath\imath}$, and using the identity above for the antisymmetric part of $T$, gives one algebraic equation for $X$ in terms of $S$; the solution is the Belinfante–Rosenfeld expression, and its coefficient is $\tfrac12$ with index symmetrisations. **The improvement is uniquely determined by its two demands** — that it be built from the spin and that it symmetrise — once one forbids terms with more derivatives.
 
 **What happened to the spin, stated as a choice.** After the improvement the antisymmetric part of the stress is zero, so the identity above reads $\sum_\imath\partial_\imath S_{\imath\jmath\rho}=0$: **the spin current is now conserved by itself.** Before the improvement the spin could exchange with the orbital angular momentum; after it, the exchange has been absorbed into a redefinition of the stress. **The physics has not changed — the total current is the same — but the bookkeeping has: the stress now carries what the spin used to carry.**
 
@@ -136,7 +136,7 @@ A fluid that keeps the antisymmetric part is a spin fluid with a couple stress, 
 | Symbol | Meaning |
 | --- | --- |
 | $T_{\imath\jmath}$ | The canonical energy–momentum tensor of translations, sixteen independent entries for a field with spin |
-| $T^{(\mathrm B)}_{\imath\jmath}$ | The Belinfante–Rosenfeld improved tensor, symmetric, ten independent entries |
+| $T_{\mathrm B,\imath\jmath}$ | The Belinfante–Rosenfeld improved tensor, symmetric, ten independent entries |
 | $S_{\imath\jmath\rho}$ | The spin density, the spin part of the angular-momentum current, antisymmetric in the last two indices |
 | $L_{\imath\jmath\rho}=x_{\jmath}T_{\imath\rho}-x_{\rho}T_{\imath\jmath}+S_{\imath\jmath\rho}$ | The angular-momentum current of Lorentz invariance |
 | $\sum_\imath\partial_\imath S_{\imath\jmath\rho}=T_{\jmath\rho}-T_{\rho\jmath}$ | The identity that makes the asymmetry the spin's divergence |

@@ -54,7 +54,7 @@ $$
 \qquad
 Q=0,
 \qquad
-\sigma^{Q}_{ij}=0 ,
+\sigma_{Q,ij}=0 ,
 $$
 
 the last because $\vec\nabla_\Phi\ln\rho_{\mathrm{num}}$ vanishes identically when the scale is constant. The density is blind to the wave number and the velocity is read from the wave number alone; neither statement needs the other, and no cancellation occurs in either.
@@ -190,7 +190,7 @@ The momentum of a mode lives in the phase bracket and the quantum data live in t
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | The density; constant at a mode |
 | $\vec v=\vec\nabla_\Phi S/m=h\,\vec\nu_{\Phi}/m$ | The velocity; constant at a mode |
 | $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | The quantum potential; zero at a mode |
-| $\sigma^{Q}_{ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | The quantum stress; zero at a mode |
+| $\sigma_{Q,ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | The quantum stress; zero at a mode |
 | $2\sqrt{\rho_1\rho_2}\cos(\theta_1-\theta_2)$ | The interference term of a superposition |
 | $\digamma_{\mathrm{amp}}$, $\Delta k$ | The second amplitude relative to the first, and the separation of the two labels; the mean curvature they add is $\tfrac12\digamma_{\mathrm{amp}}^{2}(\Delta k)^{2}$ |
 | $\varepsilon=\pm1$ | The branch; the datum the transform does not read |

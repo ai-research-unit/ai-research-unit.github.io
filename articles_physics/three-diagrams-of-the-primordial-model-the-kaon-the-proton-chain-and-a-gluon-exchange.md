@@ -48,7 +48,7 @@ $$
 **The amplitude, and its shape.**
 
 $$
-i\mathcal{M}=i\,\frac{g_4^{2}}{2M_X^{2}}\Bigl[(\bar q\,\gamma^{\imath}P_L\ell)(\bar q'\,\gamma_{\imath}P_L\ell')+(L\to R)\Bigr],
+i\mathcal{M}=i\,\frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,\gamma_{\imath}P_L\ell)(\bar q'\,\gamma_{\imath}P_L\ell')+(L\to R)\Bigr],
 $$
 
 **with the factor $\tfrac12$ carried in the corpus's operator; it is not a sum over the triplet index**, and the sum over the triplet index was disposed of in the paragraph above. The $V-A$ at each vertex is the model's: the left-handed block couples $P_{L}$, the right-handed block $P_{R}$, and both appear because both chiralities of the mixed plane exist. **The operator is the one the corpus prints in [the lepton-flavour article](lepton-flavour-in-the-primordial-model.html), and the $L\to R$ line is not an afterthought**: it is the second of the two planes of the pair.

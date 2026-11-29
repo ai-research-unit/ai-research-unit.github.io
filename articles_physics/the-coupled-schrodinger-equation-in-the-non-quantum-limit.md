@@ -108,7 +108,7 @@ $$
 \frac{d\vec p}{dt'}=-q\vec\nabla_\Phi\omicron_{\mathrm{pot}}+q\,\vec\nabla_\Phi(\vec A\cdot\vec v) .
 $$
 
-**The gradient of the eikonal is the Lorentz force, and this is the limit's sharpest classical statement.** Differentiate the eikonal with respect to $x^{i}$ and use $\partial_{i}\partial_{t'}S=\partial_{t'}\partial_{i}S$:
+**The gradient of the eikonal is the Lorentz force, and this is the limit's sharpest classical statement.** Differentiate the eikonal with respect to $x_{i}$ and use $\partial_{i}\partial_{t'}S=\partial_{t'}\partial_{i}S$:
 
 $$
 \frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),

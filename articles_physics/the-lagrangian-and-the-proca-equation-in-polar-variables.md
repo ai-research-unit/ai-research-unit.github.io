@@ -100,7 +100,7 @@ The selection rule. Declared, and there is nothing to select. The Proca action h
 The change-of-variables argument. **The word is a bijection from the parameter set onto the branch**, and both are open subsets of four-dimensional spaces; it is smooth with smooth inverse away from the coordinate singularity at the pure scalar-potential line. A diffeomorphism carries a variational problem to a variational problem: if $\tilde A_\Phi=\digamma_{\mathrm{pot}}(q)$ and $S=\int\mathcal{L}(\digamma_{\mathrm{pot}}(q),\partial\digamma_{\mathrm{pot}}(q))$, then
 
 $$
-\frac{\delta S}{\delta q^i}=\Bigl(\frac{\delta S}{\delta\tilde A_\Phi}\Bigr)\Big|_{\tilde A_\Phi=\digamma_{\mathrm{pot}}(q)}\cdot\frac{\partial\digamma_{\mathrm{pot}}}{\partial q^i},
+\frac{\delta S}{\delta q_{i}}=\Bigl(\frac{\delta S}{\delta\tilde A_\Phi}\Bigr)\Big|_{\tilde A_\Phi=\digamma_{\mathrm{pot}}(q)}\cdot\frac{\partial\digamma_{\mathrm{pot}}}{\partial q_{i}},
 $$
 
 and the Jacobian $\partial\digamma_{\mathrm{pot}}/\partial q_i$ is invertible on the branch. So the Euler–Lagrange equations in the chart vanish if and only if the element-form equation holds, and their content is the field equation and nothing else. This is an identity of the calculus, not a claim about the algebra, and it is what makes the polar variational principle exact.

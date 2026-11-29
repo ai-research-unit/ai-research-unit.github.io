@@ -12,10 +12,10 @@
 
 ## Conventions
 
-The material sector is $\mathbb{B}_{\Phi}$ with gradient $\partial_{\imath}$, and the flow velocity is $u^{\imath}$ where the rung supplies one. The transport law of a quantity $\mathcal Q$ is
+The material sector is $\mathbb{B}_{\Phi}$ with gradient $\partial_{\imath}$, and the flow velocity is $u_{\imath}$ where the rung supplies one. The transport law of a quantity $\mathcal Q$ is
 
 $$
-\partial_{t'}\mathcal Q+\partial_{\imath}\bigl(\mathcal Q\,u^{\imath}\bigr)=\mathcal S ,
+\partial_{t'}\mathcal Q+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\mathcal Q\,u_{\imath}\bigr)=\mathcal S ,
 $$
 
 with $\mathcal S$ the source, zero where the rung's law is a strict conservation. **The left side is a divergence; the equation is first order in $\mathcal Q$; and differentiating it once produces the three kinds.**
@@ -36,8 +36,8 @@ differentiates along the flow. **The convective term $\sum_{\imath}\varepsilon_{
 
 $$
 \partial^{2}_{t'}\mathcal Q
-+\partial_{\imath}\bigl(\partial_{t'}\mathcal Q\,u^{\imath}\bigr)
-+\partial_{\imath}\bigl(\mathcal Q\,\partial_{t'}u^{\imath}\bigr)
++\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\partial_{t'}\mathcal Q\,u_{\imath}\bigr)
++\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\mathcal Q\,\partial_{t'}u_{\imath}\bigr)
 =\partial_{t'}\mathcal S ,
 $$
 
@@ -46,8 +46,8 @@ and the middle two terms are of different kinds even though they look alike.
 | kind | where it comes from | its content | the corpus's name for it |
 | --- | --- | --- | --- |
 | **acceleration** | the second derivative of $\mathcal Q$ | the rate of the rate | the acceleration term |
-| **transport** | $\partial_{\imath}(\partial_{t'}\mathcal Q\,u^{\imath})$ | the quantity's rate carried by the flow | the transport term; at the matrix rung the commutator |
-| **product rule** | $\partial_{\imath}(\mathcal Q\,\partial_{t'}u^{\imath})$ | the flow's own variation, multiplied by the quantity | the product-rule term; at the matrix rung $\Omega_{kl}\partial_{\imath}q_{kl}$ |
+| **transport** | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\partial_{t'}\mathcal Q\,u_{\imath})$ | the quantity's rate carried by the flow | the transport term; at the matrix rung the commutator |
+| **product rule** | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\,\partial_{t'}u_{\imath})$ | the flow's own variation, multiplied by the quantity | the product-rule term; at the matrix rung $\Omega_{kl}\partial_{\imath}q_{kl}$ |
 
 **The acceleration term is the one that makes the equation second order, and it is the only one that does.** It is the second derivative of the transported quantity, so it is the term that turns a first-order transport law into a second-order equation. **Nothing else in the display is second order in $\mathcal Q$**, and that is the first thing to check when classifying: a term that is not second order in the quantity is not the acceleration.
 
@@ -107,7 +107,7 @@ and each term is one of the three kinds.
 | $\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}$ | the product rule | vanishes at uniform inertia |
 | $-[U D_{\jmath}D_{\imath}\Xi U^{\dagger}]_{kl}$ | the force | vanishes when the field's second covariant derivative vanishes |
 
-**The transport term's commutator form is not an accident of the rung; it is what the transport term becomes when the quantity is matrix-valued.** The flow carries the momentum and, in a non-abelian chart, rotates it as it carries; the rotation is the commutator. **In an abelian chart the commutator vanishes and the transport term reduces to the scalar case's $\partial_{\imath}(\mathcal Q u^{\imath})$.** So the commutator is the general form and the scalar case is its abelian limit.
+**The transport term's commutator form is not an accident of the rung; it is what the transport term becomes when the quantity is matrix-valued.** The flow carries the momentum and, in a non-abelian chart, rotates it as it carries; the rotation is the commutator. **In an abelian chart the commutator vanishes and the transport term reduces to the scalar case's $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})$.** So the commutator is the general form and the scalar case is its abelian limit.
 
 **The product-rule term's form, $\Omega_{\jmath,kl}\partial_{\imath}q_{kl}$, is the general form of "the flow's variation times the quantity" for a pair.** The quantity is the pair's inertia $q_{kl}$; the flow's variation is $\Omega_{\jmath,kl}$; and the term is their product. **It is exactly the term a reader would write down if asked to "differentiate the pair's momentum and keep everything", and it is exactly the term that is not a force.**
 
@@ -149,9 +149,9 @@ and each term is one of the three kinds.
 
 **The three kinds are the kinds a transport law of the divergence form produces, and a transport law of another form produces others.** The article states the boundary so that the classification is not applied where it does not hold.
 
-**A transport law with a source produces a source term under differentiation, and the source term is a fourth kind.** Differentiating $\partial_{t'}\mathcal Q+\partial_{\imath}(\mathcal Q u^{\imath})=\mathcal S$ gives $\partial_{t'}\mathcal S$ on the right, and that term is neither acceleration, transport nor product rule: it is the rate of the source. **The corpus's rungs with sources — the massive rungs' eigenvalues, the coupled rungs — therefore have four kinds and not three**, and the article's table should be read as the sourceless case.
+**A transport law with a source produces a source term under differentiation, and the source term is a fourth kind.** Differentiating $\partial_{t'}\mathcal Q+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})=\mathcal S$ gives $\partial_{t'}\mathcal S$ on the right, and that term is neither acceleration, transport nor product rule: it is the rate of the source. **The corpus's rungs with sources — the massive rungs' eigenvalues, the coupled rungs — therefore have four kinds and not three**, and the article's table should be read as the sourceless case.
 
-**A transport law that is nonlinear in the flow produces a term of mixed kind.** If the flow's own equation is nonlinear, the term $\partial_{\imath}(\mathcal Q\partial_{t'}u^{\imath})$ contains the flow's nonlinearity as well as its variation, and the term is neither purely transport nor purely product rule. **The corpus's non-abelian rungs are of this kind**, and the commutator is how the mixing appears: $[\Omega,\Pi]$ carries both the carrying and the rotating.
+**A transport law that is nonlinear in the flow produces a term of mixed kind.** If the flow's own equation is nonlinear, the term $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\partial_{t'}u_{\imath})$ contains the flow's nonlinearity as well as its variation, and the term is neither purely transport nor purely product rule. **The corpus's non-abelian rungs are of this kind**, and the commutator is how the mixing appears: $[\Omega,\Pi]$ carries both the carrying and the rotating.
 
 **A constrained flow produces no new kind but a different equation for the flow**, and the differentiation must use the constraint rather than the unconstrained equation. **The corpus's Proca rung is the case**, and its Euler equation is obtained by projecting the constrained equation rather than by differentiating an unconstrained transport. **The classification survives — three kinds still appear — but the differentiation is a projection**, which is [the spare derivative's](the-spare-derivative-in-the-polar-chart.html) subject.
 
@@ -206,7 +206,7 @@ and each term is one of the three kinds.
 | symbol | meaning |
 | --- | --- |
 | $\mathcal Q$ | the transported quantity |
-| $u^{\imath}$, $\Omega_{\imath}$ | the flow velocity: base-valued, or the internal connection |
+| $u_{\imath}$, $\Omega_{\imath}$ | the flow velocity: base-valued, or the internal connection |
 | $\mathcal S$ | the transport law's source |
 | $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}$ | the material derivative |
 | $\Pi_{\imath,kl}$, $M_{kl}$, $q_{kl}$ | the matrix rung's momentum flux, pair momentum and inertia |

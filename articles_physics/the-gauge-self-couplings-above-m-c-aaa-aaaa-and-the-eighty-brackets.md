@@ -20,8 +20,8 @@ $$
 $$
 \tfrac14\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}
 =\underbrace{\tfrac14\operatorname{tr}(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath})^{2}}_{\text{kinetic}}
-+\underbrace{\tfrac12g_{4}\operatorname{tr}\bigl(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}\bigr)[A^{\imath},A^{\jmath}]}_{AAA}
-+\underbrace{\tfrac14g_{4}^{2}\operatorname{tr}[A_{\imath},A_{\jmath}][A^{\imath},A^{\jmath}]}_{AAAA}.
++\underbrace{\tfrac12g_{4}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\bigl(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}\bigr)[A_{\imath},A_{\jmath}]}_{AAA}
++\underbrace{\tfrac14g_{4}^{2}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\operatorname{tr}[A_{\imath},A_{\jmath}][A_{\imath},A_{\jmath}]}_{AAAA}.
 $$
 
 **The first term is the propagator and carries no coupling.** The second and third carry $g_{4}$ and $g_{4}^{2}$; **their ratio is fixed by the same number**, which is what "one coupling" means at the level of Feynman rules.
@@ -33,7 +33,7 @@ $$
 **Written with the structure constants showing.**
 
 $$
-\mathcal{L}_{AAA}=g_{4}f_{abc}\,\bigl(\partial_{\imath}A_{a,\jmath}\bigr)A_{b}^{\imath}A_{c}^{\jmath},
+\mathcal{L}_{AAA}=\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}g_{4}f_{abc}\,\bigl(\partial_{\imath}A_{a,\jmath}\bigr)A_{b,\imath}A_{c,\jmath},
 $$
 
 **one Lorentz structure and fifteen generators.** The vertex is antisymmetric in all three legs, because $f_{abc}$ is totally antisymmetric and the derivative sits on one leg only.
@@ -47,7 +47,7 @@ $$
 **One Lorentz structure, and the count is pairs of generators.**
 
 $$
-\mathcal{L}_{AAAA}=\tfrac14g_{4}^{2}f_{abe}f_{cde}\,A_{a}^{\imath}A_{b}^{\jmath}A_{c,\imath}A_{d,\jmath},
+\mathcal{L}_{AAAA}=\tfrac14g_{4}^{2}f_{abe}f_{cde}\,\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}A_{a,\imath}A_{b,\jmath}A_{c,\imath}A_{d,\jmath},
 $$
 
 **with $f_{abe}f_{cde}$ symmetric under the exchange of the two pairs.** The number of distinct such contractions is the number of symmetric pairs,

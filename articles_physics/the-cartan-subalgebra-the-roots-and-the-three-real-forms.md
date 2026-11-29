@@ -61,8 +61,8 @@ $$
 The vectors $J^\pm$ and $K^\pm$ are therefore eigenvectors of $J_z$ but not of $K_z$, which mixes the two within each sign. The root vectors of the full Cartan are the combinations
 
 $$
-E_1=J^{+}+iK^{+},\quad E_2=J^{+}-iK^{+},\quad
-E_3=J^{-}+iK^{-},\quad E_4=J^{-}-iK^{-},
+E_1=J_{+}+iK^{+},\quad E_2=J_{+}-iK^{+},\quad
+E_3=J_{-}+iK^{-},\quad E_4=J_{-}-iK^{-},
 $$
 
 which carry the four roots
@@ -83,7 +83,7 @@ with $H_1=J_z$ and $H_2=K_z$. The $H_1$ entry is imaginary because $J_z$ is anti
 Each root space is one-dimensional, spanned by the root vector named above. The four vectors together with the two Cartan elements span the six-dimensional algebra, so the root decomposition is
 
 $$
-\mathfrak{so}(1,3)_{\mathbb{C}}=\mathfrak{h}\oplus\mathbb{C}J^{+}\oplus\mathbb{C}J^{-}\oplus\mathbb{C}K^{+}\oplus\mathbb{C}K^{-}.
+\mathfrak{so}(1,3)_{\mathbb{C}}=\mathfrak{h}\oplus\mathbb{C}J_{+}\oplus\mathbb{C}J_{-}\oplus\mathbb{C}K^{+}\oplus\mathbb{C}K^{-}.
 $$
 
 That is a direct sum of vector spaces and not of algebras: the root vectors do not commute with each other, and their brackets return Cartan elements.

@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\partial_\mu(\rho u^\mu)=0,\qquad \rho\,u^\nu\partial_\nu u^\mu=\partial_\mu p,\qquad u^\nu\partial_\nu s_\mu=\text{BMT},\qquad \text{with } s\cdot u=0\;}
+\boxed{\;\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}(\rho u_{\mu})=0,\qquad \rho\sum_{\nu}\varepsilon_{\nu}u_{\nu}\partial_{\nu}u_{\mu}=\partial_{\mu}p,\qquad \sum_{\nu}\varepsilon_{\nu}u_{\nu}\partial_{\nu}s_{\mu}=\text{BMT},\qquad \text{with } s\cdot u=0\;}
 $$
 
 **Why this corner is not case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) removes the loop and keeps every degree of freedom, so its scalar sector is a field equation. Here the loop is not the coordinate being moved: $1/N$ is, together with the gradient, and the result is not a field equation but a closed system for a finite number of hydrodynamic variables. The difference is that a field has infinitely many degrees of freedom and a fluid has five per point.

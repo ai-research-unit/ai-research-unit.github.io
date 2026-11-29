@@ -10,7 +10,7 @@ $$
 \boxed{\;
 \mathcal L_{\text{eff}}\big|_{\mu<M}=\mathcal L_{\text{light}}+\sum_{n\ge 4}\frac{1}{M^{n-4}}\,c_n\,\mathcal O_n,
 \qquad
-g_i^{\text{light}}(M)=g_i^{\text{heavy}}(M)+\frac{1}{16\pi^{2}}\,\Delta_i+\dots
+g_i_{\text{light}}(M)=g_i_{\text{heavy}}(M)+\frac{1}{16\pi^{2}}\,\Delta_i+\dots
 \;}
 $$
 
@@ -82,7 +82,7 @@ At the same scale the two neutral couplings combine into hypercharge by the orth
 **4.2 One loop.** The equality acquires a finite shift,
 
 $$
-g_i^{\text{light}}(M)=g_i^{\text{heavy}}(M)+\frac{g_i^{3}}{16\pi^{2}}\,\Delta_i ,
+g_i_{\text{light}}(M)=g_i_{\text{heavy}}(M)+\frac{g_i^{3}}{16\pi^{2}}\,\Delta_i ,
 $$
 
 where $\Delta_i$ is computed from the heavy fields' contribution to the two-point function at zero external momentum. It is finite, it is a number, and it is not a logarithm: the logarithms live in the running below the threshold and cancels across it.

@@ -27,13 +27,13 @@ the label $\mathrm{axf}$ naming the axis-free frame of the regular representatio
 The weak charged current carries one unit of charge and one unit of the weak isospin ladder. In the standard notation, read in the frame declared above, with $u$ the upper and $d$ the lower member of a doublet,
 
 $$
-J^{+}_{\imath}=\tilde{Ξ}_{\mathrm u}^{\dagger}iR_{\vec e_x}\,\gamma_{\imath}(1-\gamma_5)\tilde{Ξ}_{\mathrm d},
+J_{+,\imath}=\tilde{Ξ}_{\mathrm u}^{\dagger}iR_{\vec e_x}\,\gamma_{\imath}(1-\gamma_5)\tilde{Ξ}_{\mathrm d},
 $$
 
 and the interaction Lagrangian, its variation and the contact it produces are not repeated here: [The Lagrangian and the Weak Force](the-lagrangian-and-the-weak-force.html) writes the charged-current action, varies the field, solves for it and expands the propagator at $q^2/M_W^2$, and obtains Fermi's four-fermion form
 
 $$
-\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J^{+}_{\imath} J^{-}_{\imath},
+\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath} J_{-,\imath},
 \qquad
 \frac{G_{\mathrm F}}{\sqrt2}=\frac{g^2}{8M_W^2}.
 $$
@@ -236,9 +236,9 @@ What the framework does not supply is the coupling, the scale, the selection of 
 | $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)=\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2}$ | Hermitian idempotent of the algebra |
 | $\Gamma_{\imath}(g_V-g_A\xi)$ | Chiral vertex of weights $g_V,g_A$; $g_A=+g_V$ is $V-A$ |
 | $\big(\Gamma_{\imath}(g_V-g_A\xi)\big)^2=\varepsilon_{\imath}(g_V^2-g_A^2)I_4$ | Square identity; nilpotent iff $\lvert g_A\rvert=\lvert g_V\rvert$ |
-| $J^{+}_{\imath}=\tilde{Ξ}_{\mathrm u}^{\dagger}iR_{\vec e_x}\Gamma_{\imath}(1-\xi)\tilde{Ξ}_{\mathrm d}$ | Charged current, $V-A$, the case $g_A=+g_V$ |
+| $J_{+,\imath}=\tilde{Ξ}_{\mathrm u}^{\dagger}iR_{\vec e_x}\Gamma_{\imath}(1-\xi)\tilde{Ξ}_{\mathrm d}$ | Charged current, $V-A$, the case $g_A=+g_V$ |
 | $\tilde{Ξ}^{\dagger}iR_{\vec e_x}$ | Dirac adjoint |
-| $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J^{+}_{\imath} J^{-}_{\imath}$ | Four-fermion contact |
+| $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath} J_{-,\imath}$ | Four-fermion contact |
 | $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | Contact coefficient |
 | $G_{\mathrm F}=4.544\times10^{14}$ J$^{-2}$ | Fermi constant |
 | $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=3.9449\times10^{-8}$ J | Electroweak scale |

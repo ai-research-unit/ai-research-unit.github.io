@@ -26,7 +26,7 @@ No other convention enters, and no generator is rescaled.
 | imaginary planes | $6$ | $iS_{jk}$, the same six pairs |
 | trace direction | $1$ | $iD=i\operatorname{diag}(-3,1,1,1)=i\sum_jM_j$, printed as the third diagonal |
 | spatial diagonals | $2$ | $d_2=i\operatorname{diag}(0,1,-1,0)=\tfrac i2(M_x-M_y)$, $d_3=\tfrac i2(M_y-M_z)$ |
-**The four blocks hold twelve planes and three diagonals, and nothing else.** **The six arrays $T^{L}_{a}$, $T^{R}_{a}$ are not rows of this table.** Each is half a sum or difference of two planes, so its brackets are the brackets of Part I, and §*The Six Arrays Outside the Table* says why they are printed elsewhere.
+**The four blocks hold twelve planes and three diagonals, and nothing else.** **The six arrays $T_{L,a}$, $T_{R,a}$ are not rows of this table.** Each is half a sum or difference of two planes, so its brackets are the brackets of Part I, and §*The Six Arrays Outside the Table* says why they are printed elsewhere.
 
 **The three diagonals are one family.** They are the diagonal generators of $\mathfrak{su}(4)$, and their eigenvalues are all that a bracket with a diagonal reads.
 
@@ -262,8 +262,8 @@ $$
 **The six arrays.** The corpus still prints the six arrays
 
 $$
-T^{L}_{a}=-\tfrac12\bigl(A_{ta}+A_{bc}\bigr),\qquad
-T^{R}_{a}=-\tfrac12\bigl(A_{ta}-A_{bc}\bigr),
+T_{L,a}=-\tfrac12\bigl(A_{ta}+A_{bc}\bigr),\qquad
+T_{R,a}=-\tfrac12\bigl(A_{ta}-A_{bc}\bigr),
 $$
 
 with $(a,b,c)$ cyclic in $(x,y,z)$. **They are not generators of this model.** They are a rotated basis of the six-dimensional real subspace $\operatorname{span}\{A_{ab}\}=\mathfrak{so}(4)\subset\mathfrak{su}(4)$, and they add no direction: the printed arrays span fifteen dimensions. **So a bracket of two of them is a bracket of two plane arrays, and every entry is already in Part I or Part II.**
@@ -271,9 +271,9 @@ with $(a,b,c)$ cyclic in $(x,y,z)$. **They are not generators of this model.** T
 **Their brackets, from the five rules and nothing more.** Because each is half a sum or difference of two planes,
 
 $$
-[T^{L}_{a},T^{L}_{b}]=\epsilon_{abc}T^{L}_{c},\qquad
-[T^{R}_{a},T^{R}_{b}]=-\epsilon_{abc}T^{R}_{c},\qquad
-[T^{L}_{a},T^{R}_{b}]=0 .
+[T_{L,a},T_{L,b}]=\epsilon_{abc}T_{L,c},\qquad
+[T_{R,a},T_{R,b}]=-\epsilon_{abc}T_{R,c},\qquad
+[T_{L,a},T_{R,b}]=0 .
 $$
 
 **The first two lines are Rules 1 and 2 read on the half-sum and half-difference**, and the third is the statement that a self-dual and an anti-self-dual two-form commute — **which is also the statement that $\mathfrak{k}_L$ and $\mathfrak{k}_R$ are independent factors of $\mathfrak{so}(4)$.**
@@ -356,7 +356,7 @@ $$
 | $S_{jk}=E_{jk}+E_{kj}$ | the real symmetric partner; $iS_{jk}$ is the algebra element |
 | $iD$ | the corner, $i\operatorname{diag}(-3,1,1,1)$ |
 | $d_2$, $d_3$ | the spatial diagonals, $i\operatorname{diag}(0,1,-1,0)$ and $i\operatorname{diag}(0,0,1,-1)$ |
-| $T^{L}_{a}$, $T^{R}_{a}$ | the six $\mathfrak{so}(4)$ arrays, $-\tfrac12(A_{ta}\pm A_{bc})$, $(a,b,c)$ cyclic; not generators |
+| $T_{L,a}$, $T_{R,a}$ | the six $\mathfrak{so}(4)$ arrays, $-\tfrac12(A_{ta}\pm A_{bc})$, $(a,b,c)$ cyclic; not generators |
 | $[X,Y]$ | $XY-YX$, the commutator of the matrices |
 | $\lambda_{j}$ | the eigenvalue of the diagonal $i\Lambda$ at the index $j$ |
 | $\epsilon_{abc}$ | the Levi-Civita symbol of the three cell labels |

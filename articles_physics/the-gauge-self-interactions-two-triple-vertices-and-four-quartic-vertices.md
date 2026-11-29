@@ -19,7 +19,7 @@ $$
 **Three gluons, one constant.**
 
 $$
-\Gamma^{abc}_{\mu\nu\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
 $$
 
 with all momenta incoming. The colour factor is the structure constant and nothing else; the Lorentz structure is antisymmetric under the exchange of two legs, as the colour factor is.
@@ -27,7 +27,7 @@ with all momenta incoming. The colour factor is the structure constant and nothi
 **Four gluons.**
 
 $$
-\Gamma^{abcd}_{\mu\nu\rho\sigma}=-\,i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].
+\Gamma_{abcd,\mu\nu\rho\sigma}=-\,i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].
 $$
 
 **The two coefficients are one number squared and one number.** The four-gluon vertex is the square of the three-gluon vertex's colour factor, because both come from the same commutator term. A theory with a three-gluon vertex of strength $\kappa g_s$ would have a four-gluon vertex of strength $\kappa^2g_s^2$, and the equality is the statement that the curvature is the commutator of one covariant derivative and not an independent object.

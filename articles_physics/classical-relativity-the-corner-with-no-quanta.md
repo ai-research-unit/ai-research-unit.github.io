@@ -27,20 +27,20 @@ $$
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{class}}={}&
--\tfrac14G^a_{\mu\nu}G^{a\mu\nu}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}
-+\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
+-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}
++\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
 &+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
 +\frac{2M_W^2}{v}h\,W^+W^-+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
-&+\sum_f\bar\psi_f\bigl(i\slashed D-m_f\bigr)\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f
+&+\sum_f\bar\psi_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f
 \end{aligned}
 $$
 
 **The equations it gives are the classical ones, and the interaction survives in every sector** — which is the article's point, and the reason the corner is not the free layer:
 
 $$
-D_\mu G^{a\mu\nu}=j^{a\nu},\qquad
-\partial_\mu W_{\mu\nu}+M_W^2W^\nu=j^\nu,\qquad
-\bigl(i\slashed D-m_f-\tfrac{m_f}{v}h\bigr)\psi_f=0,
+\sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu},\qquad
+\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu},\qquad
+\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f-\tfrac{m_f}{v}h\bigr)\psi_f=0,
 $$
 
 $$
@@ -58,9 +58,9 @@ $$
 
 ### The gauge sector is already classical
 
-**The curvature rows are classical actions.** $-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $D_\mu G^{a\mu\nu}=j^{a\nu}$ with no reference to $\hbar$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.
+**The curvature rows are classical actions.** $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $\sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu}$ with no reference to $\hbar$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.
 
-**The massive vectors keep their Proca form.** $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}+\tfrac12M_W^2W^+_\mu W^{-\mu}$ is the Proca Lagrangian, and its equation is $\partial_\mu W_{\mu\nu}+M_W^2W^\nu=j^\nu$, hence $\partial_\nu W^\nu=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.
+**The massive vectors keep their Proca form.** $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}+\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}$ is the Proca Lagrangian, and its equation is $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu}$, hence $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}W_{\nu}=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.
 
 **One consequence worth stating.** In this corner the $W$ and $Z$ are ordinary massive vector fields with three polarisations each, and the Goldstone modes are already inside the longitudinal polarisation. Nothing in the corner remembers that they came from a doublet, which is why [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) assigns them no ancestor term.
 
@@ -72,10 +72,10 @@ $$
 
 ### The fermion sector becomes a spinning particle
 
-**The Dirac equation survives; the interpretation changes.** $\bigl(i\slashed\partial-m\bigr)\psi=0$ is unchanged by $\hbar\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\bar\psi\gamma^\mu\psi$ is the four-velocity, the axial current $\bar\psi\gamma^\mu\gamma_5\psi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation
+**The Dirac equation survives; the interpretation changes.** $\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m\bigr)\psi=0$ is unchanged by $\hbar\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\psi$ is the four-velocity, the axial current $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\gamma_5\psi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation
 
 $$
-\frac{ds^\mu}{d\tau}=\frac{e}{m}\Bigl[F_{\mu\nu}s_\nu+\frac{g}{2}\bigl(s_\nu F_{\nu\rho}u_\rho\bigr)u_\mu\Bigr]+\cdots
+\frac{ds_{\mu}}{d\tau}=\frac{e}{m}\Bigl[\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}s_\nu+\frac{g}{2}\Bigl(\sum_{\nu}\varepsilon_{\nu}\sum_{\rho}\varepsilon_{\rho}s_{\nu} F_{\nu\rho}u_{\rho}\Bigr)u_\mu\Bigr]+\cdots
 $$
 
 with $g=2$ exactly, because $g-2$ is a loop effect and the loop has been removed.

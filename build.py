@@ -432,7 +432,7 @@ def sitemap_urls():
 def write_sitemaps():
     """Write one sitemap per mirror into the source folder, then mirror them.
 
-    A sitemap is only valid for the host that serves it, so the three mirrors
+    A sitemap is only valid for the host that serves it, so the four mirrors
     cannot share one file. The source copies are the reference; the deploy
     folder gets a copy of each so the hosts can serve them.
     """
@@ -605,12 +605,13 @@ ROOT_PAGES = [
     ("contact.md",    "contact.html",    False),
 ]
 
-# The three public mirrors. Each gets its own sitemap file, named so the file's
+# The four public mirrors. Each gets its own sitemap file, named so the file's
 # host is obvious in the deploy folder.
 SITEMAPS = [
     ("sitemap_github.xml",   "https://ai-research-unit.github.io"),
     ("sitemap_gitlab.xml",   "https://a-i-research-unit.gitlab.io"),
     ("sitemap_codeberg.xml", "https://ai-research-unit.codeberg.page"),
+    ("sitemap_render.xml",   "https://ai-research-unit-github-io.onrender.com"),
 ]
 
 

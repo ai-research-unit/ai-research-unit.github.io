@@ -42,7 +42,7 @@ $$
 so that in general $\vec e_{\imath} \vec e_{\jmath} = \delta_{\imath\jmath}e_t + i\varepsilon_{\imath\jmath k}\vec e_{\imath}$. **This is not the corpus's basis.** The corpus's quaternion units satisfy $\vec e_{\imath}^2 = -e_t$ and $\vec e_{\imath} \vec e_{\jmath} = -\delta_{\imath\jmath}e_t + \varepsilon_{\imath\jmath k}\vec e_{\imath}$. The two are related by
 
 $$
-\vec e_{\imath}^{\text{source}} = i\,\vec e_{\imath}^{\text{corpus}},
+\vec e_{\imath,\text{source}} = i\,\vec e_{\imath,\text{corpus}},
 $$
 
 which is the replacement that turns Hamilton's rule into the paper's: on vectors, the paper's product is the Pauli product $\vec q_x\cdot\vec q_y + i\,\vec q_x\times\vec q_y$, with **both** the dot and the cross term of opposite sign to the corpus's Hamilton product. The same convention and the same caution are recorded in *The Chiral Algebra of Biquaternions and the Cyclic Representation of the Dirac Equation*, and the reader is referred there for the worked comparison. Two consequences matter here.
@@ -362,7 +362,7 @@ No external source was consulted for the mathematics.
 | Item | Result |
 |---|---|
 | (14.24) product, with $s_2\vec q_y$ corrected to $s_2\vec q_x$ | Sound; the correction is forced by associativity and matches the sibling article's equation (1) |
-| Basis (14.27), $\vec e_{\imath}^2 = +e_t$; dictionary to the corpus's basis | Exact; $\vec e_{\imath}^{\text{source}} = i\vec e_{\imath}^{\text{corpus}}$, so a source triple $\vec q$ is the corpus triple $i\vec q$ |
+| Basis (14.27), $\vec e_{\imath}^2 = +e_t$; dictionary to the corpus's basis | Exact; $\vec e_{\imath,\text{source}} = i\vec e_{\imath,\text{corpus}}$, so a source triple $\vec q$ is the corpus triple $i\vec q$ |
 | $Z_2 = U^{*}ZU$ preserves ${r'_{t}}^2 - \lvert\vec r\rvert^2$ | $8.4 \times 10^{-15}$ |
 | $Z_2 = U^{*}ZU$ as a parametrization composes under multiplication | Fails on the real parameters (boost/rotation); a bookkeeping matter, recorded |
 | (3.1) $\tfrac12F^{*}dZF$ is real-valued | Imaginary part $1.3 \times 10^{-15}$ |
@@ -406,7 +406,7 @@ The corpus keeps the corpus's own formulation. What the paper contributes that t
 |---|---|
 | $(s, \vec q)$ | Scalar–vector biquaternion, $s \in \mathbb{C}$, $\vec q \in \mathbb{C}^3$ |
 | $e_t, \vec e_x, \vec e_y, \vec e_z$ | The paper's units, with $\vec e_{\imath}^2 = +e_t$ and $\vec e_{\imath} \vec e_{\jmath} = \delta_{\imath\jmath}e_t + i\varepsilon_{\imath\jmath k}\vec e_{\imath}$; not the corpus's basis |
-| $\vec e_{\imath}^{\text{source}} = i\vec e_{\imath}^{\text{corpus}}$ | Dictionary to the corpus's Hamilton basis; a source triple $\vec q$ is the corpus triple $i\vec q$ |
+| $\vec e_{\imath,\text{source}} = i\vec e_{\imath,\text{corpus}}$ | Dictionary to the corpus's Hamilton basis; a source triple $\vec q$ is the corpus triple $i\vec q$ |
 | $\bar{\mathcal{B}}$, $\mathcal{B}^{*}$ | Quaternion conjugate $(s, -\vec q)$ and complex conjugate $(s^{*}, \vec q^{*})$ |
 | $\mathcal{B}\bar{\mathcal{B}} = s^2 - \vec q^2$ | Square modulus, indefinite; "$*$-unitary" means $U\bar U = 1$ |
 | $Z = (r'_t, \vec r)$ | Space-time as a real biquaternion; $dZ$ the hypersurface element |

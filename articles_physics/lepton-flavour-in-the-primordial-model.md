@@ -18,7 +18,7 @@
 **The operator.** Integrating out the sextet at tree level gives one four-fermion operator per chirality:
 
 $$
-\frac{g_4^{2}}{2M_X^{2}}\Bigl[(\bar q\,\gamma^{\imath}P_L\ell)(\bar q'\,\gamma_{\imath}P_L\ell')+(L\to R)\Bigr].
+\frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,\gamma_{\imath}P_L\ell)(\bar q'\,\gamma_{\imath}P_L\ell')+(L\to R)\Bigr].
 $$
 
 **One coupling, so the two chiralities come with equal coefficients**, and that equality is exact here: the quartet and the conjugate quartet are made local by the same $g_4$. **There is no $LR$ term**, because an $LR$ term would need a scalar that carries both chiralities, and $Ξ$ couples $\bar\xi\xi$ and not $\bar\xi\xi$ of the same chirality.

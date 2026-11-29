@@ -263,10 +263,10 @@ $$
 \left(\Delta_\Phi \pm 2(\vec F,\vec\nabla_\Phi) + \omega^2 + (\vec F,\vec F)\right)\tilde{Ξ} = 0 ,
 $$
 
-with $\Box_A = \partial^2/\partial\tau^2 - \Delta_\Phi$, the operator that *The Klein–Gordon Equation in Biquaternionic Form* treats and relates to this series' $\Box_\Phi$ — and the twistor is recovered from its potential by one first-order operator. The solutions of that equation are represented as **surface integrals** $\tilde{Ξ}^0(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \int_{S^{\omega}} \xi_{\mathrm{scl}}(\vec\zeta)\exp(-i(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\vec\zeta))\,dS^{\omega}(\vec\zeta)$ over the surface
+with $\Box_A = \partial^2/\partial\tau^2 - \Delta_\Phi$, the operator that *The Klein–Gordon Equation in Biquaternionic Form* treats and relates to this series' $\Box_\Phi$ — and the twistor is recovered from its potential by one first-order operator. The solutions of that equation are represented as **surface integrals** $\tilde{Ξ}^0(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \int_{S_{\omega}} \xi_{\mathrm{scl}}(\vec\zeta)\exp(-i(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\vec\zeta))\,dS_{\omega}(\vec\zeta)$ over the surface
 
 $$
-S^{\omega} = \left\{\vec\zeta : (\vec\zeta + i\vec F, \vec\zeta + i\vec F) = \omega^2\right\},
+S_{\omega} = \left\{\vec\zeta : (\vec\zeta + i\vec F, \vec\zeta + i\vec F) = \omega^2\right\},
 $$
 
 with $\xi_{\mathrm{scl}}$ an arbitrary locally integrable weight. Writing $\vec F = A + iB$ for its real and imaginary parts, the surface is the circle of radius $\sqrt{\omega^2 + \lVert A\rVert^2}$ centred at $B$ in the plane through $B$ perpendicular to $A$; when $A = 0$ it is the sphere of radius $|\omega|$ centred at $B$, and when $B = 0$ the centre is the origin. Because the weight $\xi_{\mathrm{scl}}$ is free, the solution space is a large family rather than a finite-dimensional module, and choosing $\xi_{\mathrm{scl}}$ to match the integral representations of the Bessel functions and the spherical harmonics reduces it to a **countable** family of still more elementary twistors — the algebraic analogue of a partial-wave expansion, carried out with the special functions of *Biquaternion Higher Special Functions*.

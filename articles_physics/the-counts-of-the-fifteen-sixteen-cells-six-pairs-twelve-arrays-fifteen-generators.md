@@ -61,7 +61,7 @@ of them: **three mixed**, $\{t,x\}$, $\{t,y\}$, $\{t,z\}$, and **three spatial**
 
 **The word "plane" is used for the array in the mass articles, and that is the one slide to know.** "The six leptoquark planes" and "$32v^{2}$ on six planes" count arrays: three geometric pairs, each contributing a real and an imaginary array. "The three spatial planes" counts geometric pairs, because the spatial block is discussed as a block. **Both usages are arithmetically consistent; a sentence that mixes them is not.** The safe form names the object: *the six mixed arrays, on three geometric planes*.
 
-**A plane is not a particle.** The three mixed geometric pairs carry six leptoquark states, because each pair carries two amplitudes, $X^{\alpha}$ and $\bar X^{\alpha}$. The three pairs of indices carry eight gluons, because the spatial block is $\mathfrak{su}(3)$ and not three generators. **So "one plane, one particle" holds for the mixed band and fails for the block**, and the count of particles is neither six nor three.
+**A plane is not a particle.** The three mixed geometric pairs carry six leptoquark states, because each pair carries two amplitudes, $X_{\alpha}$ and $\bar X_{\alpha}$. The three pairs of indices carry eight gluons, because the spatial block is $\mathfrak{su}(3)$ and not three generators. **So "one plane, one particle" holds for the mixed band and fails for the block**, and the count of particles is neither six nor three.
 
 ## The Array: Fifteen Matrices
 

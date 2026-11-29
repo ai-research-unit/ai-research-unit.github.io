@@ -120,7 +120,7 @@ Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}\ \pro
 p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}\ \propto\ \frac{1}{m},
 $$
 
-and the quantum stress $\sigma^{Q}_{ij}$ carries the same factor. So the whole quantum layer of a fixed field diverges as the mass vanishes. Checked on the two-mode superposition $\rho_{\mathrm{num}}=1+\digamma_{\mathrm{amp}}^{2}+2\digamma_{\mathrm{amp}}\cos(\Delta k\,x)$ with $\digamma_{\mathrm{amp}}=0.2$ and $\Delta k=1$ in units of $\nu_m$:
+and the quantum stress $\sigma_{Q,ij}$ carries the same factor. So the whole quantum layer of a fixed field diverges as the mass vanishes. Checked on the two-mode superposition $\rho_{\mathrm{num}}=1+\digamma_{\mathrm{amp}}^{2}+2\digamma_{\mathrm{amp}}\cos(\Delta k\,x)$ with $\digamma_{\mathrm{amp}}=0.2$ and $\Delta k=1$ in units of $\nu_m$:
 
 | $m$ | $Q_{\mathrm{qnt}}$ | $mQ_{\mathrm{qnt}}$ |
 | --- | --- | --- |
@@ -144,7 +144,7 @@ The velocity defect is the fastest divergence in the reading. Since $\langle\til
 
 - The fluid does not thin. The density is the field's own scale, and the mass does not enter it.
 - The frame degrades. The rest frame exists at every $m>0$, costs a factor $\gamma\propto1/m$, and has no value at $m=0$.
-- The quantum layer goes first. $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$ and $\sigma^{Q}_{ij}$ diverge as $1/m$: the Bohm reading needs a mass, and a massless equation supplies none.
+- The quantum layer goes first. $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ diverge as $1/m$: the Bohm reading needs a mass, and a massless equation supplies none.
 - The guidance is last and it does not go. The momentum rate is mass-free, so a massless field still pushes.
 - The momentum's frame goes, and nothing else about it does. The direction, the intensity and the sign are untouched.
 
@@ -155,7 +155,7 @@ Set $m=0$ and every quantity above stops being a value of a fluid. Each item, an
 | what stops | why |
 | --- | --- |
 | the density as a fluid density | $\rho_{\mathrm{num}}=0$ at every event, and $\gamma$ has no value, so there is no rest volume to divide by |
-| $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma^{Q}_{ij}$ | $1/m$ against a fixed field |
+| $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ | $1/m$ against a fixed field |
 | $\gamma$, and with it the rest frame | $E/(mc^{2})$ at $m=0$ |
 | the three-velocity | its limit is $c$, and there is no frame in which to measure it |
 | the four-factor word | $N=0$ |
@@ -174,7 +174,7 @@ so the object at the corner is a null current, and the word "fluid" is a shortha
 
 $\gamma$ and $\lvert\vec v\rvert$ do not belong among the quantities of the corner. Both are family one's, they are limits and not values, and the table carries neither. That difference is the whole difference between a fluid approaching a wall and the wall itself.
 
-This is neither a failure of the reading nor a defect of the algebra. $\rho_{\mathrm{num}}$, $Q_{\mathrm{qnt}}$ and $\sigma^{Q}_{ij}$ are functions of $\varrho$ and of $m$, and at the corner $\varrho=0$ and $m=0$: a quantity whose definition divides by either has no value there. No change of chart produces a fluid where the fluid's own variables have gone, which is why the corner is examined here as the end of a limit and not as a state.
+This is neither a failure of the reading nor a defect of the algebra. $\rho_{\mathrm{num}}$, $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and of $m$, and at the corner $\varrho=0$ and $m=0$: a quantity whose definition divides by either has no value there. No change of chart produces a fluid where the fluid's own variables have gone, which is why the corner is examined here as the end of a limit and not as a state.
 
 ## The Label Chart at Zero Mass
 

@@ -155,7 +155,7 @@ Covariant quantization proceeds with all four polarizations and imposes a subsid
 
 $$
 A_{\imath}(x)=\int\!d^{3}\nu_{\Phi}A_{\mathrm{mode},m}\sum_{r=0}^{3}
-\left[\epsilon^{(r)}_{\imath}(2\pi\vec\nu_\Phi)\,a_{\mathrm{fop},r}(2\pi\vec\nu_\Phi)\,\exp(-ik\cdot x)
+\left[\epsilon_{r,\imath}(2\pi\vec\nu_\Phi)\,a_{\mathrm{fop},r}(2\pi\vec\nu_\Phi)\,\exp(-ik\cdot x)
 +\epsilon^{(r)*}_{\imath}(2\pi\vec\nu_\Phi)\,a_{\mathrm{fop},r}^{\dagger}(2\pi\vec\nu_\Phi)\,\exp(+ik\cdot x)\right],
 $$
 
@@ -275,7 +275,7 @@ The extension is a transcription of standard canonical quantization into the fra
 | $\pi_{\imath}=\partial\mathcal{L}/\partial(\partial/\partial R_t A_{\imath})=-F_{t\imath}$ | Conjugate momenta: $\pi_0\approx0$, $\vec\pi=-i\vec E$ |
 | $\tilde\pi_{\mathrm{id}}=\pi_0e_t+\vec\pi$ | Momentum biquaternion |
 | $\mathrm{Sc}(\tilde\pi_{\mathrm{id}})\approx0$, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde\pi_{\mathrm{id}})\approx0$ | Primary and Gauss-law constraints, both first class |
-| $A_{\imath}$, $\epsilon^{(r)}_{\imath}$, $a_{\mathrm{fop},r},a_{\mathrm{fop},r}^{\dagger}$ | Quantized potential, polarization vectors, mode operators |
+| $A_{\imath}$, $\epsilon_{r,\imath}$, $a_{\mathrm{fop},r},a_{\mathrm{fop},r}^{\dagger}$ | Quantized potential, polarization vectors, mode operators |
 | $[a_{\mathrm{fop},r}(2\pi\vec\nu_\Phi),a_{\mathrm{fop},s}^{\dagger}(\vec\nu_2)]=\sigma_{\mathrm{met},r}\delta_{rs}h^{3}\delta^{(3)}$ | Mode commutator, $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$ |
 | $(a_{\mathrm{fop},0}-a_{\mathrm{fop},3})\lvert\tilde{Ξ}\rangle=0$ | Gupta–Bleuler subsidiary condition (momentum along $\vec e_z$) |
 | $\sum_{k=1}^2\epsilon_{\mathrm{fop},i}\epsilon_{\mathrm{fop},j}=\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$ | Transverse polarization sum |

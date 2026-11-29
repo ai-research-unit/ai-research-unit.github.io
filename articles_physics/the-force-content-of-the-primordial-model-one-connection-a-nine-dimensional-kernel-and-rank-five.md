@@ -158,7 +158,7 @@ so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ an
 **The weak contact is a residual, and exactly.** Below $M_W$, eliminating the $W$ from the charged-current action gives
 
 $$
-S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^{4}r\sum_{\imath}J^{+}_{\imath}J^{-}_{\imath},
+S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^{4}r\sum_{\imath}J_{+,\imath}J_{-,\imath},
 \qquad
 \frac{G_F}{\sqrt2}=\frac{g^{2}}{8M_W^{2}} .
 $$

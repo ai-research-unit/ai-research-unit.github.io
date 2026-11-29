@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\underbrace{\partial_{\imath}F_{a}^{\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Phi}^{2}\Xi+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1+(\text{quartic})=0\qquad\big|\qquad \bigl(i\partial\!\!\!/\,+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0\;}
+\boxed{\;\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Phi}^{2}\Xi+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1+(\text{quartic})=0\qquad\big|\qquad \bigl(i\partial\!\!\!/\,+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0\;}
 $$
 
 **Three equations, and they are of three different kinds: one linear and decoupled, one nonlinear and matrix-valued, one first-order and linear in $\xi$ for a prescribed $\Xi$.** The first is the prototype's equation repeated fifteen times, so the *equations* collapse exactly as the Lagrangian did. **The second is one equation and not sixteen**, and its trace forces the four in $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ — that is where the normalisation question is settled. **The third has a mass matrix that vanishes in the vacuum**, so above VR the fermions are massless even though the Yukawa coupling is not zero.
@@ -23,7 +23,7 @@ $$
 **The connection.** No term in the whole expression mentions $A$ except $-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$ with $F=\mathrm{d}A$. **So the variation is the free one and it is the same for all fifteen labels**:
 
 $$
-\frac{\delta S}{\delta A_{a,\jmath}}=-\partial_{\imath}F_{a}^{\imath\jmath},
+\frac{\delta S}{\delta A_{a,\jmath}}=-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath},
 \qquad a=1,\dots,15 .
 $$
 
@@ -41,7 +41,7 @@ $$
 
 | varied field | equation | order | linear? | coupled to |
 |---|---|---|---|---|
-| $A_{a,\imath}$ | $\partial_{\imath}F_{a}^{\imath\jmath}=0$ | $2$ | **yes** | nothing |
+| $A_{a,\imath}$ | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ | $2$ | **yes** | nothing |
 | $\Xi$ | $\Box\Xi+\tfrac12\nabla_{\Xi}V=0$ | $2$ | no (quartic) | $\xi\bar\xi$ through $\mathcal{L}_{Y}$ |
 | $\bar\xi$ | $\bigl(i\partial\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $\Xi$ | $\Xi$ |
 
@@ -52,9 +52,9 @@ $$
 **Fifteen decoupled equations, and each is the prototype repeated.**
 
 $$
-\partial_{\imath}F_{a}^{\imath\jmath}=0
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0
 \qquad\Longleftrightarrow\qquad
-\Box A_{a}^{\jmath}-\partial_{\jmath}\bigl(\partial\!\cdot\!A_{a}\bigr)=0 ,
+\Box A_{a,\jmath}-\partial_{\jmath}\bigl(\partial\!\cdot\!A_{a}\bigr)=0 ,
 \qquad a=1,\dots,15 .
 $$
 
@@ -86,7 +86,7 @@ $$
 
 **Second, the fifteen are exactly degenerate.** Nothing in the equation refers to $a$, so a solution of the prototype is a solution fifteen times over; **the degeneracy is not approximate and it is not broken by any coefficient**, because the only coefficient that ever distinguished the labels is the one that has been set to zero.
 
-**Third, there is no third polarisation, and therefore no Proca equation.** A massive vector equation would be $\partial_{\imath}F^{\imath\jmath}=M^{2}A_{\jmath}$, and its content is that the longitudinal part is *not* pure gauge: it becomes a mode. **At $g_{4}=0$ the longitudinal part is exactly a gauge direction, so the equation has two polarisations and no mass**, and that is a statement about the solution space rather than about a coefficient. **A mass term could only be added by breaking the very redundancy that makes the mode absent** — the invariance computation is done in [the action article](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html) and gives $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\mapsto A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$, which is not invariant.
+**Third, there is no third polarisation, and therefore no Proca equation.** A massive vector equation would be $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\jmath}=M^{2}A_{\jmath}$, and its content is that the longitudinal part is *not* pure gauge: it becomes a mode. **At $g_{4}=0$ the longitudinal part is exactly a gauge direction, so the equation has two polarisations and no mass**, and that is a statement about the solution space rather than about a coefficient. **A mass term could only be added by breaking the very redundancy that makes the mode absent** — the invariance computation is done in [the action article](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html) and gives $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\mapsto A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$, which is not invariant.
 
 **Two auxiliary terms do not touch the equation.** $\zeta$ enters only through the fixing, which selects a representative of each orbit and no physical solution; **$\theta_{4}$ multiplies a total derivative and therefore contributes nothing to any variation.** Neither appears above, and neither can, **so the equation is the same for every $\zeta$ and every $\theta_{4}$** — a check that the auxiliary account of the action article really is auxiliary.
 
@@ -239,7 +239,7 @@ $$
 
 **Three names are absent on purpose, and the reason is the same in each case: the shape is inherited and the object is not.** This article is **above VR only**; the equations above are the phase's, and the particles those names belong to do not exist in it.
 
-**Not the Maxwell equation.** $\partial_{\imath}F^{\imath\jmath}=0$ *is* Maxwell-shaped, and the corpus does not conceal that. **But the object carrying it is one of fifteen connections with no source, no current and no distinguished label**, and the particle the name denotes appears only after VR. **The equation is right and the name belongs to a later phase.**
+**Not the Maxwell equation.** $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\jmath}=0$ *is* Maxwell-shaped, and the corpus does not conceal that. **But the object carrying it is one of fifteen connections with no source, no current and no distinguished label**, and the particle the name denotes appears only after VR. **The equation is right and the name belongs to a later phase.**
 
 **Not the Proca equation.** There is no vector mass at any $g_{4}$, and at $g_{4}=0$ the longitudinal part is pure redundancy, so the equation has two polarisations. **A Proca equation is precisely the statement that the longitudinal part has become a mode** — which is what a condensate does to a connection, and therefore a below-VR phenomenon.
 
@@ -249,7 +249,7 @@ $$
 
 ## Checks
 
-1. Three equations: $\partial_{\imath}F_{a}^{\imath\jmath}=0$ fifteen times; one matrix equation for $\Xi$; one first-order system for $\xi$.
+1. Three equations: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ fifteen times; one matrix equation for $\Xi$; one first-order system for $\xi$.
 2. The connection equation is sourceless because no term carries a current at $g_{4}=0$, not because a current was dropped.
 3. General connection solution $A^{T}+\partial\alpha$ with $\partial\!\cdot\!A^{T}=0$ and $\Box A^{T}=0$, $\alpha$ unconstrained; $\Box\alpha=0$ only as a Lorenz-gauge residual condition; $2$ polarisations per label, $30$ physical modes.
 4. The longitudinal part is a gauge orbit, so no third polarisation and no Proca equation; the mass term is not invariant under $A\to A+\partial\alpha$.

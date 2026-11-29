@@ -20,7 +20,7 @@ An action is a sum of terms of dimension four, each multiplied by a coupling wit
 | $(\bar\psi\psi)^{2}$ | 0 | fermion quartic | contact terms |
 | $\bar\psi\,\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}\psi$ | 1 | fermion kinetic | the Dirac sector |
 | $\bar\psi\psi\,\phi$ | 0 | Yukawa | the mass terms |
-| $D_{\imath}\phi\,D^{\imath}\phi^{\dagger}$ | 2 | scalar kinetic | the scalar sector |
+| $\sum_{\imath}\varepsilon_{\imath}D_{\imath}\phi\,D_{\imath}\phi^{\dagger}$ | 2 | scalar kinetic | the scalar sector |
 | $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$ | 2 | gauge kinetic | the Maxwell sector |
 | $\xi\,R\,\phi^{\dagger}\phi$ | 2 | conformal coupling | needs $R$ |
 | $R$ | 2 | gravitational kinetic | the trace of the squared Dirac operator |

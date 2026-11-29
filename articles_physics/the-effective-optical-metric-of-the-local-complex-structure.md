@@ -24,11 +24,11 @@ g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+\left(1-\frac{1}{n^2}\right)v_
 \qquad
 \sum_{\imath} v_{\imath} v_{\imath}=-1 .
 $$
-Here $\delta_{\imath\jmath}=(1,1,1,1)$ is the unit metric on the four $Q_{\imath}$, and the metric is a quadratic form in those, $\sum_{\imath,\jmath}g^{\mathrm J}_{\imath\jmath}Q_{\imath} Q_{\jmath}$; the intervals are written below in the real coordinates $(r'_t,r_x,r_y,r_z)$, with $Q_t=i q'_t$ and $c=c_0=1$ in this section. The light rays of the medium are the null geodesics of $g_{\mathrm{J}}$, and the medium's index and velocity are read off from the geometry. The two features that matter here are the **conformal factor** attached to the velocity direction and the **off-diagonal drag terms** produced when $v_i\neq0$.
+Here $\delta_{\imath\jmath}=(1,1,1,1)$ is the unit metric on the four $Q_{\imath}$, and the metric is a quadratic form in those, $\sum_{\imath,\jmath}g_{\mathrm J,\imath\jmath}Q_{\imath} Q_{\jmath}$; the intervals are written below in the real coordinates $(r'_t,r_x,r_y,r_z)$, with $Q_t=i q'_t$ and $c=c_0=1$ in this section. The light rays of the medium are the null geodesics of $g_{\mathrm{J}}$, and the medium's index and velocity are read off from the geometry. The two features that matter here are the **conformal factor** attached to the velocity direction and the **off-diagonal drag terms** produced when $v_i\neq0$.
 
 ### The static case
 
-For a medium at rest, $v_{\imath}=(i,0,0,0)$ and $v_tv_t=-1$, so the interval of $g^{\mathrm J}$ is
+For a medium at rest, $v_{\imath}=(i,0,0,0)$ and $v_tv_t=-1$, so the interval of $g_{\mathrm J}$ is
 $$
 -\frac{1}{n^2}\,d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2 .
 $$
@@ -109,7 +109,7 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 
 ## Summary
 
-The framework's local complex structure produces at each point the unit interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time $t'=r'_t/c$ reads $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$. This article identifies it with the optical metric of the medium: in the static case $g^{\mathrm J}$ is exactly Gordon's metric $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$ with $v$ at rest, the identification being $n=c_0/c$, and and the null cone of the algebra, read in the clock time, is the optical-metric cone of aperture $c=1/n$.
+The framework's local complex structure produces at each point the unit interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time $t'=r'_t/c$ reads $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$. This article identifies it with the optical metric of the medium: in the static case $g_{\mathrm J}$ is exactly Gordon's metric $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$ with $v$ at rest, the identification being $n=c_0/c$, and and the null cone of the algebra, read in the clock time, is the optical-metric cone of aperture $c=1/n$.
 
 Three boundaries mark where the framework's single scalar runs out, and one of them is more than a boundary. The moving medium has off-diagonal drag terms $g_{\mathrm{J},ti}\neq0$ that the framework's metric cannot carry, because the local structure rescales the imaginary axis without rotating it; the four-velocity must be imported. A birefringent or anisotropic medium has two indices, and one scalar cannot carry them, so those cases belong to the chiral article and not to the metric interpretation. And $\epsilon\mu<0$ — a plasma or a metal below cutoff — flips the sign of $c^2$, turns the metric Riemannian of inertia $(4,0)$, and turns the imaginary time direction real: the dielectric sign selects between the Lorentzian and the Wick-rotated phases of the local complex structure.
 
@@ -130,7 +130,7 @@ The interpretation adds no prediction and no gravity. It is a repackaging of Gor
 | $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$, $\sum_{\imath} v_{\imath} v_{\imath}=-1$ | Gordon's optical metric |
 | $g_{\mathrm{J},ti}$ | Drag terms; zero for a static medium, nonzero for a moving one |
 | $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ | Ideal plasma permittivity; negative below $\omega_p$ |
-| $\epsilon\mu<0$, $g^{\mathrm J}$ of inertia $(4,0)$ | Euclidean phase; $c$ imaginary, imaginary time real |
+| $\epsilon\mu<0$, $g_{\mathrm J}$ of inertia $(4,0)$ | Euclidean phase; $c$ imaginary, imaginary time real |
 | $n_\pm(\omega)$ | Two indices of a chiral (birefringent) medium |
 
 ## Further Reading

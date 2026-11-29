@@ -23,21 +23,21 @@ with $d^4r$ the measure of the frame article and $\mathcal{L}$ a real scalar fun
 **It must be invariant, because a local transformation is a redundancy and not a change.** If $\tilde Q(R)$ is a group element that depends on the point, then the field's representative moves,
 
 $$
-F_{\imath\jmath}\longmapsto F_{\imath\jmath}^{\mathrm g}=\tilde QF_{\imath\jmath}\tilde Q^{-1},
+F_{\imath\jmath}\longmapsto F_{\imath\jmath,\mathrm g}=\tilde QF_{\imath\jmath}\tilde Q^{-1},
 $$
 
 and the physical configuration does not. **A density that changed under that map would make the action depend on the description**, so the stationarity condition would select a representative and not a field. This is the same requirement the [covariant derivative](the-covariant-derivative-and-connection-in-biquaternionic-form.html) meets by construction: the derivative was built so that $D_{\imath}\tilde{Ξ}$ transforms as $\tilde{Ξ}$ does, and the density is built so that the product of two such objects does not transform at all.
 
 **It must have one sign, because the energy is a square.** In the Minkowski section the statement is that the Hamiltonian is bounded below; on the Euclidean section it is that $e^{-S_E}$ converges. **Both are statements about the sign of a sum of squares**, and both fail if the density is indefinite.
 
-**Why the quadratic and nothing else.** Locality, invariance and dimension four leave one functional of the curvature alone. **A cubic term is excluded by dimension, not by a vanishing trace**: $\operatorname{tr}(\mathbb{F}^3)$ is a dimension-six operator. It happens to vanish on $\mathfrak{su}(2)$ alone, because $\operatorname{tr}(t_at_bt_c)$ is totally symmetric there and $d^{abc}=0$, but that is a property of the algebra and not the reason, and it fails on the $\mathrm{U}(2)$ the corpus actually uses, where the central generator makes $\operatorname{tr}(\mathbb{F}^3)\ne0$. A term with a derivative of the curvature has dimension five; a term with no curvature is a constant. **So the density is the square, and the whole question is which square.**
+**Why the quadratic and nothing else.** Locality, invariance and dimension four leave one functional of the curvature alone. **A cubic term is excluded by dimension, not by a vanishing trace**: $\operatorname{tr}(\mathbb{F}^3)$ is a dimension-six operator. It happens to vanish on $\mathfrak{su}(2)$ alone, because $\operatorname{tr}(t_at_bt_c)$ is totally symmetric there and $d_{abc}=0$, but that is a property of the algebra and not the reason, and it fails on the $\mathrm{U}(2)$ the corpus actually uses, where the central generator makes $\operatorname{tr}(\mathbb{F}^3)\ne0$. A term with a derivative of the curvature has dimension five; a term with no curvature is a constant. **So the density is the square, and the whole question is which square.**
 
 ## Cyclicity Is the Whole of the Invariance
 
 **The computation is one line, and it is worth writing because it is the entire argument.**
 
 $$
-\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F^{\mathrm g}_{\imath\jmath}F^{\mathrm g}_{\imath\jmath}\Bigr)
+\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\mathrm g,\imath\jmath}F_{\mathrm g,\imath\jmath}\Bigr)
 =\operatorname{tr}\Bigl(\sum_{\imath,\jmath}\tilde QF_{\imath\jmath}\tilde Q^{-1}\tilde QF_{\imath\jmath}\tilde Q^{-1}\Bigr)
 =\operatorname{tr}\Bigl(\tilde Q\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)\tilde Q^{-1}\Bigr)
 =\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr).

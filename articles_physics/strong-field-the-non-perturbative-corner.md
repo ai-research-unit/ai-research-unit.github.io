@@ -18,9 +18,9 @@ $$
 
 $$
 \mathcal L_{\mathrm{n.p.}}=
--\tfrac14G^a_{\mu\nu}G^{a\mu\nu}
-+\frac{\theta\,g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}
-+\sum_f\bar q_f\bigl(i\slashed D-m_f\bigr)q_f .
+-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}
++\frac{\theta\,g_s^2}{32\pi^2}\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}
++\sum_f\bar q_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)q_f .
 $$
 
 **The $\theta$ line is the addition, and its status is the corner's sharpest statement.** In the broken phase's unitary gauge it multiplies no piece, which is why [the census](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) records it as a parameter and not a row. Here it multiplies $G\tilde G$, a total derivative whose integral is an integer, so it contributes $e^{i\theta n}$ to each $n$-instanton sector and nothing to any order of perturbation theory.

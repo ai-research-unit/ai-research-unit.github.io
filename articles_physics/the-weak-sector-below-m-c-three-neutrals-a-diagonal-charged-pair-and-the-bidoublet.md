@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** Seven weak vector fields stand below the restructuring under five names: three neutral, $W^3_L$, $W^3_R$ and $B'$, and two charged pairs, $W^{+}_{L}$ with $W^{-}_{L}$ and $W^{+}_{R}$ with $W^{-}_{R}$, each pair one complex field. Two
+**The question.** Seven weak vector fields stand below the restructuring under five names: three neutral, $W^3_L$, $W^3_R$ and $B'$, and two charged pairs, $W_{+,L}$ with $W_{-,L}$ and $W_{+,R}$ with $W_{-,R}$, each pair one complex field. Two
 vacua act on them. How many bosons survive, what are their masses, and is there any mixing?
 
 **The answer, in one line per half.** The neutral half is a $3\times3$ matrix of rank two, so it leaves one null direction — the photon — and two masses,
@@ -35,7 +35,7 @@ $$
 
 All three are connections, and none of them is one of the scalar sector's neutral states.
 
-**Two charged.** $W^{+}_{L}$ and $W^{+}_{R}$, one complex field for each weak factor, four real components in all.
+**Two charged.** $W_{+,L}$ and $W_{+,R}$, one complex field for each weak factor, four real components in all.
 
 **The dimension of the neutral sector.** It is three-dimensional from the first breaking onward, and it stays three-dimensional until the last. **Before
 that breaking it is one-dimensional**: the only neutral direction among the surviving Cartans is the corner $B'$, and the weak Cartans do not exist yet.
@@ -126,16 +126,16 @@ the normalisation of that vev is the scalar sector's business, and the overall s
 
 ## The Charged Block: Two Fields, Two Vacua, No Off-Diagonal
 
-**The fields and the vacua.** The charged block is spanned by $W^{+}_{L}$ and $W^{+}_{R}$. It is fed by two fields, each with one weak index: $H$ is a left
+**The fields and the vacua.** The charged block is spanned by $W_{+,L}$ and $W_{+,R}$. It is fed by two fields, each with one weak index: $H$ is a left
 doublet and a right singlet, and $Ξ$ is the reverse. **So each field gives a mass to its own pair and to nothing else**, and no operator connects $W_L$
 to $W_R$ at tree level.
 
 **The two masses.** With $\langle H\rangle$ along the lower component and $\langleΞ\rangle$ along the lepton line of the right doublet,
 
 $$
-(D_\mu H)^{\dagger}(D_\mu H)\supset\tfrac14g_L^{2}v^{2}\,W^{+}_{L}W^{-}_{L},
+(D_\mu H)^{\dagger}(D_\mu H)\supset\tfrac14g_L^{2}v^{2}\,W_{+,L}W_{-,L},
 \qquad
-(D_\muΞ)^{\dagger}(D_\muΞ)\supset\tfrac14g_R^{2}v_C^{2}\,W^{+}_{R}W^{-}_{R},
+(D_\muΞ)^{\dagger}(D_\muΞ)\supset\tfrac14g_R^{2}v_C^{2}\,W_{+,R}W_{-,R},
 $$
 
 and the block is diagonal:
@@ -185,14 +185,14 @@ $$
 with the two diagonal entries neutral and the two off-diagonal entries charged. With the right factor acting by $B\mapsto B\,\sigma_a^{\mathsf T}/2$,
 
 $$
-D_\mu B=\partial_\mu B-i g_L\frac{\sigma_a}{2}W^{a}_{L\mu}B+i g_R B\frac{\sigma_a^{\mathsf T}}{2}W^{a}_{R\mu},
+D_\mu B=\partial_\mu B-i g_L\frac{\sigma_a}{2}W_{a,L\mu}B+i g_R B\frac{\sigma_a^{\mathsf T}}{2}W_{a,R\mu},
 $$
 
 and the off-diagonal entries at the vacuum are
 
 $$
-(D_\mu B)_{12}=-\frac{i}{\sqrt2}g_L\kappa'\,W^{+}_{L}+\frac{i}{\sqrt2}g_R\kappa\,W^{-}_{R},\qquad
-(D_\mu B)_{21}=-\frac{i}{\sqrt2}g_L\kappa\,W^{-}_{L}+\frac{i}{\sqrt2}g_R\kappa'\,W^{+}_{R}.
+(D_\mu B)_{12}=-\frac{i}{\sqrt2}g_L\kappa'\,W_{+,L}+\frac{i}{\sqrt2}g_R\kappa\,W_{-,R},\qquad
+(D_\mu B)_{21}=-\frac{i}{\sqrt2}g_L\kappa\,W_{-,L}+\frac{i}{\sqrt2}g_R\kappa'\,W_{+,R}.
 $$
 
 **The block.** With the kinetic term $\tfrac12\operatorname{tr}\bigl[(D_\mu B)^{\dagger}(D_\mu B)\bigr]$,
@@ -201,7 +201,7 @@ $$
 \mathcal M^{2}_{\pm}=\frac14\begin{pmatrix}g_L^{2}v^{2}&\pm2g_Lg_R\kappa\kappa'\\ \pm2g_Lg_R\kappa\kappa'&g_R^{2}v^{2}\end{pmatrix}.
 $$
 
-**The sign of the off-diagonal is a convention and no eigenvalue depends on it.** It is the relative phase of $W^{+}_{L}$ and $W^{+}_{R}$, which a
+**The sign of the off-diagonal is a convention and no eigenvalue depends on it.** It is the relative phase of $W_{+,L}$ and $W_{+,R}$, which a
 redefinition removes.
 
 **The determinant, and why alignment is a bound.** For a $2\times2$ block $\begin{pmatrix}A&C\\C&B\end{pmatrix}$,

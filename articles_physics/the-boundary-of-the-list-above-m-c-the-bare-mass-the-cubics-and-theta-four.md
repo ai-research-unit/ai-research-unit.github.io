@@ -76,7 +76,7 @@ $$
 **The difference matters and is easy to miss.** The six declined structures are rows with zero coefficients; **$\theta_4$ has no row.**
 
 $$
-\theta_{4}\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}
+\theta_{4}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}
 =\theta_{4}\,\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} K_{\imath},
 $$
 

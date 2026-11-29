@@ -41,7 +41,7 @@ The conventions are restated so that every sign below is checkable from this pag
 **The bracket.** $[G_{a},G_{b}]=\sum_{c}f_{abc}G_{c}$ in the printed basis, and $[t_{a},t_{b}]=i\sum_{c}F_{cab}t_{c}$ in the Hermitian one, with
 
 $$
-F^{c}{}_{ab}=\sqrt{\frac{n_{c}}{2\,n_{a}n_{b}}}\;f^{c}{}_{ab},\qquad
+F_{cab}=\sqrt{\frac{n_{c}}{2\,n_{a}n_{b}}}\;f_{cab},\qquad
 t_{a}=\frac{iG_{a}}{\sqrt{2\,n_{a}}},\qquad
 n_{a}:=\operatorname{tr}\bigl(G_{a}^{\dagger}G_{a}\bigr)=2\ \text{(all fifteen)},\qquad
 n_{15}=\operatorname{tr}\bigl(D^{2}\bigr)=12\ \text{(the vacuum direction, not one of the fifteen)} .
@@ -355,9 +355,9 @@ The dimension of the algebra's compact group is four. $\mathbb{B}\cong M_2(\math
 | $\operatorname{tr}(t_{15}t_{15})$ for the vacuum direction, $t_{15}=-D/\sqrt{24}=(t_{x}+t_{y}+t_{z})/\sqrt3$ | $\tfrac12$, and it is a combination of the three, not a sixteenth array |
 | nonzero brackets of the fifteen | $84$ of $105$ in the $M$ frame, $80$ in the frame of the two differences and the sum |
 | distinct nonzero triples $\{a,b,c\}$ | $31$ in the $M$ frame, $29$ in the frame of the two differences and the sum |
-| $[A_{tx},A_{ty}]=-A_{xy}$ in both bases | $f=-1$, $F^{c}_{\ ab}=-\tfrac12$ |
-| $[iD,A_{tx}]=-4iS_{tx}$ in both bases | $f=-4$, $F^{c}_{\ ab}=-4/\sqrt{24}=-0.8165$ |
-| $F^{c}_{\ ab}$ against $\sqrt{n_{c}/2n_{a}n_{b}}\,f^{c}_{\ ab}$, every bracket | worst error $0$ |
+| $[A_{tx},A_{ty}]=-A_{xy}$ in both bases | $f=-1$, $F_{cab}=-\tfrac12$ |
+| $[iD,A_{tx}]=-4iS_{tx}$ in both bases | $f=-4$, $F_{cab}=-4/\sqrt{24}=-0.8165$ |
+| $F_{cab}$ against $\sqrt{n_{c}/2n_{a}n_{b}}\,f_{cab}$, every bracket | worst error $0$ |
 
 **The normalisation is what makes the display's coefficient $\tfrac14$ and not a parameter**, and the vacuum direction's length is what makes the ratio $1/\sqrt6$ appear in every vertex that touches $B'$.
 

@@ -20,7 +20,7 @@ The base is the material sector $\mathbb{B}_{\Phi}$ with its gradient $\partial_
 
 **A connection is neither, and it is the object the article has to place.** A connection $\Omega_{\imath}$ assigns one algebra element *per base direction*, so it is a one-form with values in the algebra. **It is not a base vector — it has four components where a base vector has one — and it is not an internal element either, because its index is a base index.** It is the object that tells you how the fibre's frame changes as you move, and its values are the changes. **The article's whole subject is the consequence of that distinction for the equation the fluid produces.**
 
-**The two verdicts, named once.** A *force law* is an equation of the form $a_{\imath}=F^{\imath}/m$ — an acceleration equated to a force, with the acceleration a derivative along a base vector. A *momentum balance* is an equation of the form $\partial_{\jmath}\Pi^{\jmath\imath}=\mathcal F^{\imath}$ — a divergence of a flux equated to a source, with no trajectory anywhere in it. **Both are equations of motion; only the first is an equation for a worldline.**
+**The two verdicts, named once.** A *force law* is an equation of the form $a_{\imath}=F_{\imath}/m$ — an acceleration equated to a force, with the acceleration a derivative along a base vector. A *momentum balance* is an equation of the form $\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}\Pi_{\jmath\imath}=\mathcal F_{\imath}$ — a divergence of a flux equated to a source, with no trajectory anywhere in it. **Both are equations of motion; only the first is an equation for a worldline.**
 
 ## The Test, Stated Precisely
 
@@ -61,7 +61,7 @@ $$
 \frac{\mathrm{D}\mathcal Q}{\mathrm{D}\tau}=\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}\mathcal Q ,
 $$
 
-and it exists because $u^{\imath}$ is a vector: the contraction eats the index. **The acceleration is $\mathrm{D}u^{\imath}/\mathrm{D}\tau$, and a force law is the statement that it equals a force over a mass.** Every word in that sentence requires $u$ to be a base vector.
+and it exists because $u_{\imath}$ is a vector: the contraction eats the index. **The acceleration is $\mathrm{D}u_{\imath}/\mathrm{D}\tau$, and a force law is the statement that it equals a force over a mass.** Every word in that sentence requires $u$ to be a base vector.
 
 **Run the construction with $\Omega_{\imath}$ and see where it stops.** The nearest analogue of the acceleration is $\sum_{\jmath}\varepsilon_{\jmath}u_{\jmath} \partial_{\jmath}\Omega_{\imath}$. **But there is no $u$.** The only velocity-like object in the rung is $\Omega$ itself, and contracting $\Omega$ with $\partial$ would require choosing one of its four members as the direction — which is exactly the choice the rung does not make. **The construction stops at the first symbol, and it stops for a reason that is not repairable by a better choice of notation.**
 
@@ -79,9 +79,9 @@ a divergence of a matrix-valued flux equated to a matrix-valued source. **It is 
 
 ## The Discriminator Is Not Abelian-ness
 
-**The natural hypothesis — force laws are abelian, balances are non-abelian — is false, and the corpus has the counterexample in its own pages.** Wong's equations describe a particle with an $\mathrm{SU}(2)$ charge moving on the base, and they are a force law: $\dot u_{\imath}=g\,Q^{a}F^{a\imath}{}_{\jmath}u^{\jmath}$ with $\dot Q^{a}$ given by the bracket. **Non-abelian, and a law, because the velocity $u$ is a base vector and only the charge is internal.**
+**The natural hypothesis — force laws are abelian, balances are non-abelian — is false, and the corpus has the counterexample in its own pages.** Wong's equations describe a particle with an $\mathrm{SU}(2)$ charge moving on the base, and they are a force law: $\dot u_{\imath}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}Q_{a}F_{a,\imath\jmath}u_{\jmath}$ with $\dot Q^{a}$ given by the bracket. **Non-abelian, and a law, because the velocity $u$ is a base vector and only the charge is internal.**
 
-**The mirror-image counterexample is a $\mathrm{U}(1)$ connection and it is in the corpus's electromagnetism category.** A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity in the article's sense: one algebra element per base direction, values in $\mathfrak{u}(1)$. **Its equation is $\partial_{\nu}F^{\nu\mu}=j_{\mu}$ — a balance — and not a force law.** Abelian, and a balance, because the velocity is internal.
+**The mirror-image counterexample is a $\mathrm{U}(1)$ connection and it is in the corpus's electromagnetism category.** A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity in the article's sense: one algebra element per base direction, values in $\mathfrak{u}(1)$. **Its equation is $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}F_{\nu\mu}=j_{\mu}$ — a balance — and not a force law.** Abelian, and a balance, because the velocity is internal.
 
 | | base-valued velocity | internal velocity |
 | --- | --- | --- |
@@ -189,12 +189,12 @@ a divergence of a matrix-valued flux equated to a matrix-valued source. **It is 
 | symbol | meaning |
 | --- | --- |
 | $\mathbb{B}_{\Phi}$, $T\mathbb{B}_{\Phi}$ | the material sector and its tangent bundle; the base |
-| $u^{\imath}$, $\vec\nabla_{\Phi}S/m$, $A_{\imath}/\varrho$ | base-valued velocities: a vector, a gradient, a direction |
+| $u_{\imath}$, $\vec\nabla_{\Phi}S/m$, $A_{\imath}/\varrho$ | base-valued velocities: a vector, a gradient, a direction |
 | $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ | the internal velocity: a $\mathfrak{u}(4)$-valued connection |
 | $\mathrm{D}/\mathrm{D}\tau=\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}$ | the material derivative; defined only for base-valued $u$ |
 | $\Pi_{\imath,kl}$ | the matrix rung's pair momentum flux; matrix-valued |
 | force law | $a_{\imath}=F_{\imath}/m$; an equation for a worldline |
-| momentum balance | $\partial_{\jmath}\Pi^{\jmath\imath}=\mathcal F_{\imath}$; an equation for a field |
+| momentum balance | $\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}\Pi_{\jmath\imath}=\mathcal F_{\imath}$; an equation for a field |
 | *in* the base / *on* the base | tangent to it / a function over it |
 
 ## Further Reading

@@ -101,7 +101,7 @@ $$
 \quad
 \mathcal{L}_{\mathrm{gh}}=\sum_{a}\partial_{\imath}\bar c_{a}D_{\imath}c_{a},
 \quad
-\mathcal{L}_{\theta}=\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}.
+\mathcal{L}_{\theta}=\theta_{4}\,\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}.
 $$
 
 **Two of the three are rows and one is not.** The fixing and the ghosts are rows the group does not act on; **$\theta_4$ is not a row at all**, because the fourth condition excluded it. So:

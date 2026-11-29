@@ -156,7 +156,7 @@ $$
 
 The bound as a function of cutoff.
 
-| Cutoff $\Lambda$ | $\varpi_{\mathrm{cpl},\max}$ | $m_H$ ceiling (kg) | $m_H^{\text{meas}}/m_H^{\max}$ |
+| Cutoff $\Lambda$ | $\varpi_{\mathrm{cpl},\max}$ | $m_H$ ceiling (kg) | $m_H_{\text{meas}}/m_H^{\max}$ |
 |---|---|---|---|
 | $1.6\times10^{-7}$ J | $4.69$ | $1.344\times10^{-24}$ | $0.166$ |
 | $1.6\times10^{-6}$ J | $1.78$ | $8.270\times10^{-25}$ | $0.270$ |

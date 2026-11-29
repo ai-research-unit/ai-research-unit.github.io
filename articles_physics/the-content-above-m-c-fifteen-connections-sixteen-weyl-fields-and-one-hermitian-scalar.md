@@ -45,10 +45,10 @@ $$
 **The currents are vector currents and their ordinary divergence does not vanish.**
 
 $$
-j^{\xi}_{a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 \qquad
-\partial^{\imath}j^{\xi}_{a,\imath}\neq0,\qquad
-D^{\imath}j^{\xi}_{a,\imath}=0 .
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\neq0,\qquad
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0 .
 $$
 
 **No conserved charge exists in this phase**, and the corpus's conserved charges are properties of the residual group below $M_{\mathrm{VR}}$.

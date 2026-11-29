@@ -78,7 +78,7 @@ There the action's terms were $-\rho_{\mathrm{num}}\mathcal E$ and $-\rho_{\math
 
 What the redundancy costs and what it does not. It removes one of the word's eight parameters from the action's arguments: $\theta_{\mathrm{pha}}$ and $a'_t$ enter only through $W_0$, so the phase and the scalar potential are one degree of freedom between them. It does not remove the current: the constant shift is a global subgroup and its Noether current is the charge current. A redundancy and a symmetry are different objects, and the action shows both at once: the local one is the redundancy that the variables have already absorbed, the global one is the current.
 
-Computing $T_{\imath\jmath}$ with $S_{\tilde\Xi}$ as the variable gives a tensor that moves under a local transformation by terms in $\partial\Gamma$; the difference is a total derivative, so the conserved charges are unaffected, and the tensor written in $W$ and $\partial \varrho$ is invariant. The same caution as at the first-order charged rung applies: **the article may call $\mathcal E_{\mathrm{mech}}$ and $\sigma^{Q}$ the fluid's, and must not call the canonical tensor the fluid's without saying which variable it was computed from.**
+Computing $T_{\imath\jmath}$ with $S_{\tilde\Xi}$ as the variable gives a tensor that moves under a local transformation by terms in $\partial\Gamma$; the difference is a total derivative, so the conserved charges are unaffected, and the tensor written in $W$ and $\partial \varrho$ is invariant. The same caution as at the first-order charged rung applies: **the article may call $\mathcal E_{\mathrm{mech}}$ and $\sigma_{Q}$ the fluid's, and must not call the canonical tensor the fluid's without saying which variable it was computed from.**
 
 ## The Structural Consequence: The Vorticity Is the Field Strength
 
@@ -100,7 +100,7 @@ Three objects are exactly the free ones.
 
 *The gradient energy.* $-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, unchanged, because it carries the amplitude and the connection reaches the phase.
 
-*The quantum potential and the quantum stress.* $Q_{\mathrm{qnt}}$ and $\sigma^{Q}_{ij}$ are functions of $\varrho$ and its derivatives, and the block's identity $\partial_j\sigma^{Q}_{j\imath}=-\rho_{\mathrm{num}}\partial_{\imath} Q_{\mathrm{qnt}}$ is unchanged with it.
+*The quantum potential and the quantum stress.* $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and its derivatives, and the block's identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath} Q_{\mathrm{qnt}}$ is unchanged with it.
 
 *The mass shell's right-hand side.* $-c^{2}-2Q_{\mathrm{qnt}}/m$ is the free display's, and the coupling's only trace in the shell is that the velocity is mechanical.
 

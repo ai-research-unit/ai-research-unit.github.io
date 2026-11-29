@@ -155,7 +155,7 @@ $P$ and $T$ each reverse one coordinate and are reflections; $C$ reverses none a
 
 A single rule reproduces the determinant column: the parity of the factor contributes $(-1)^{k}$, with $k$ its number of generator factors, and the anti-linearity another $-1$,
 $$
-\det = (-1)^{k}\,(-1)^{\text{anti}} .
+\det = (-1)^{k}\,(-1)_{\text{anti}} .
 $$
 It is a bookkeeping statement of an inversion, not a derivation. Its content is negative and worth stating plainly: for a **linear** map the parity is the reflection count, and for an **anti-linear** one it is not — the two columns are offset by one, and the even factor $\varsigma_{\mathrm{tmn}}$ is the reflection while the odd factor $\varsigma_{\mathrm{cjg}}$ is not.
 
@@ -276,7 +276,7 @@ The claims of this article, in order.
 
 1. **One algebra, two readings.** A basis operator is an object of the arrays and an operator on the algebra. The rotors are the even basis operators; the four frame basis operators are the odd ones. An even basis operator keeps the letter of the element it acts on, an odd basis operator exchanges it.
 
-2. **The parity is the reflection count.** By Cartan–Dieudonné an orthogonal transformation is a product of reflections and its determinant is $(-1)^{\text{count}}$. The split of the basis operators by their right multiplier — eight with $e_t$ or $\vec e_z$, eight with $\vec e_x$ or $\vec e_y$ — is that parity, and the first eight are the image of $\mathbb{B}$.
+2. **The parity is the reflection count.** By Cartan–Dieudonné an orthogonal transformation is a product of reflections and its determinant is $(-1)_{\text{count}}$. The split of the basis operators by their right multiplier — eight with $e_t$ or $\vec e_z$, eight with $\vec e_x$ or $\vec e_y$ — is that parity, and the first eight are the image of $\mathbb{B}$.
 
 3. **The frame and the signs.** Every vector is the frame basis operator applied after the image of $w\in\mathbb{B}_{\Psi}$. The biquaternion norm on the Hermitian basis is $(+1,-1,-1,-1)$, its minus signs being those of $i^2$, and on the material basis it is $(-1,+1,+1,+1)$. The sign vector of the generators is the biquaternion norm of the objects they represent, so the mostly-minus convention is forced rather than chosen.
 
@@ -317,7 +317,7 @@ The claims of this article, in order.
 | $\mathbb{B}_{\Psi}$ | Hermitian sector; its image is the identity together with the timelike bivectors (boosts) |
 | $\mathbb{B}_{H}$ | Real-quaternion sector; its image is the identity together with the spacelike bivectors (spatial rotations) |
 | the four conditions | Two-reflection criterion: they are dependent iff $\tilde U_{\mathrm{lor}}$ fixes a plane pointwise |
-| $\det = (-1)^{k}(-1)^{\text{anti}}$ | Reflection parity of a linear or anti-linear map |
+| $\det = (-1)^{k}(-1)_{\text{anti}}$ | Reflection parity of a linear or anti-linear map |
 | $\mathsf{P}$ | Parity reflection; the trivector basis operator $iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}\,iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}\,iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}$; exchanges the two parts |
 | $\varsigma_{\mathrm{pty}} = iR_{\mathrm{axf},\vec e_x}$ | The internal factor of the parity of the Dirac field; odd, so it carries the $R$ part into the $L$ part |
 

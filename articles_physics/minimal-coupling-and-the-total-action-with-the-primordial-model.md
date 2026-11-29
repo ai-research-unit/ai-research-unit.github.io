@@ -45,7 +45,7 @@ $$
 
 **Two letters this article adds, and one it inherits.** $\vec\Gamma_{\imath}$ is the spin connection, valued in the six-dimensional Lie subspace, entering the fermion's derivative and no other sector's. $\xi_{1}$, $\xi_{2}$ and $\xi_{R}$ are the coefficients of the three curvature–scalar channels, and they are declarations the corpus has not made.
 
-**No index is raised.** Every contraction is a sum with the weight $\sum_{\imath}$ and the inverse Gram matrix is written $G$. One display keeps the standard mixed-index form — the trace $\Theta^{\imath}{}_{\imath}$ — because it is unrecognizable otherwise.
+**No index is raised.** Every contraction is a sum with the weight $\sum_{\imath}$ and the inverse Gram matrix is written $G$. One display keeps the standard mixed-index form — the trace $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}$ — because it is unrecognizable otherwise.
 
 ## The Coupling Is Blind, and the Labels Coincide
 
@@ -140,7 +140,7 @@ $$
 and the traces are the physics. **The fifteen are massless above VR and the sixteen Weyl fields are massless above VR, so neither contributes a classical trace**: a massless vector's source is traceless identically, and a massless fermion's is traceless on shell. **The whole classical trace of the primordial content is the scalar sector's.**
 
 $$
-\Theta^{\imath}{}_{\imath}\Big|_{\text{classical}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}-4V(\Xi),
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{classical}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}-4V(\Xi),
 $$
 
 with $\Xi=\sum_{i=1}^{16}\varphi_{i}T_{i}$ in a basis with $\operatorname{tr}(T_{i}T_{j})=\delta_{ij}$ and $T_{0}=\tfrac12\mathbb 1$, so that $\operatorname{tr}\Xi=2\varphi_{0}$, and with $\xi_{\mathrm{eff}}=\xi_{1}+4\xi_{2}$ on the singlet and $\xi_{1}$ on the fifteen others. **Two terms and not three: the improvement's and the potential's.** The sixteen masses are *inside* the second — $V$ expanded about the origin carries $\mu_{\Phi}^{2}$ on the fifteen traceless directions and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the singlet — and writing them as a third term would count them twice, since $-4V$ already contains them.
@@ -149,7 +149,7 @@ with $\Xi=\sum_{i=1}^{16}\varphi_{i}T_{i}$ in a basis with $\operatorname{tr}(T_
 
 **And at the vacuum the difference is total.** Above VR the minimum sits at $\Xi=0$ with $V(0)=0$, and every other field vanishes there, so $\Theta_{\imath\jmath}=\eta_{\imath\jmath}\mathcal L=0$ **identically**: the primordial vacuum carries no classical stress at all. Below VR the Higgs minimum has $V_{\min}<0$, so the broken vacuum carries $\Theta_{\imath\jmath}=\eta_{\imath\jmath}V_{\min}$ and a classical source proportional to the depth of the potential. **The sharp statement is therefore not anomaly against potential; it is that the broken vacuum has a classical source and the primordial vacuum has none**, and above VR the vacuum's source is purely the zero-point sum. **The sign flip of $\mu_{\Phi}^{2}$ at the restructuring is the event that switches that classical source on**, and the cosmological-constant problem changes character there: above VR it is a sum of zero-point energies with no classical term to cancel, below VR it is that sum plus a definite negative one.
 
-**One quantum term that does not vanish, and it is not an anomaly in the gauge sense.** The gauge anomaly cancels here by counting — the sixteen are vector-like, so $\mathbf 4$ and $\bar{\mathbf4}$ cancel in pairs — while the **trace** anomaly is proportional to the beta function and cancels for no content whatever. Above VR it enters as $\Theta^{\imath}{}_{\imath}\supset\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$, with $\beta=-\frac{g_{4}^{3}}{16\pi^{2}}b_{0}$ and $b_{0}=\frac{26}{3}>0$. **The same number that makes the primordial force asymptotically free makes it trace-anomalous**, which is the general statement that asymptotic freedom and the conformal anomaly are one coefficient seen twice.
+**One quantum term that does not vanish, and it is not an anomaly in the gauge sense.** The gauge anomaly cancels here by counting — the sixteen are vector-like, so $\mathbf 4$ and $\bar{\mathbf4}$ cancel in pairs — while the **trace** anomaly is proportional to the beta function and cancels for no content whatever. Above VR it enters as $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\supset\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$, with $\beta=-\frac{g_{4}^{3}}{16\pi^{2}}b_{0}$ and $b_{0}=\frac{26}{3}>0$. **The same number that makes the primordial force asymptotically free makes it trace-anomalous**, which is the general statement that asymptotic freedom and the conformal anomaly are one coefficient seen twice.
 
 **The singlet's source is the one to watch.** Because $[t_{a},\mathbb 1]=0$, $\Theta^{(\Xi)}$ restricted to the trace direction is $\Theta_{\mathrm{s}}$ of the scalar-sector article with no gauge dressing at all:
 
@@ -193,13 +193,13 @@ the divergence of each term vanishes identically, because $\partial_{\imath}(\di
 **The trace, written component by component.** The two channels weight the singlet by one and by four — $\operatorname{tr}\Xi^{2}=\sigma^{2}+\operatorname{tr}\Xi_{0}^{2}$ against $(\operatorname{tr}\Xi)^{2}=4\sigma^{2}$ — so the effective coupling is $\xi_{1}+4\xi_{2}$ on the singlet and $\xi_{1}$ on each of the fifteen traceless directions. **Off shell** the trace is the sum of one single-field trace per component,
 
 $$
-\Theta^{\imath}{}_{\imath}=\sum_{i}\left[\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}+6\xi_{\mathrm{eff},i}\,\varphi_{i}\,\Box\varphi_{i}\right]-4V,
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=\sum_{i}\left[\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}+6\xi_{\mathrm{eff},i}\,\varphi_{i}\,\Box\varphi_{i}\right]-4V,
 $$
 
 and **on shell**, with $\Box\varphi_{i}=\partial V/\partial\varphi_{i}$,
 
 $$
-\Theta^{\imath}{}_{\imath}\Big|_{\text{on shell}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}+\sum_{i}6\xi_{\mathrm{eff},i}\,\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}-4V .
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{on shell}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\varphi_{i}\right)^{2}+\sum_{i}6\xi_{\mathrm{eff},i}\,\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}-4V .
 $$
 
 **Both displays are verified symbolically on one singlet and one traceless direction coupled by a potential, so the sixteen-component case is checked in the only place a second component can differ.**
@@ -207,7 +207,7 @@ $$
 **What the derivative part fixes.** Setting every $\xi_{\mathrm{eff}}=1/6$ — the value at which $6\xi-1$ vanishes in four dimensions — leaves
 
 $$
-\Theta^{\imath}{}_{\imath}\Big|_{\text{on shell},\ \xi=\mathrm{conf}}=\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}-4V,
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{on shell},\ \xi=\mathrm{conf}}=\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}-4V,
 $$
 
 **which is the potential's response to a rescaling of the field and nothing else.** For a quadratic potential, $\sum_{i}\varphi_{i}\partial_{i}V=2V$ and the residue is $-2V$, that is $-m^{2}\varphi^{2}$ per direction; for a pure quartic it is identically zero. **So the correct statement is not that the trace vanishes at the conformal coupling** — as an identity in the fields it does not, and at $\xi_{\mathrm{eff}}=1/6$ it vanishes only where $\sum_{i}\varphi_{i}\partial_{i}V=4V$, which above VR is the minimum $\Xi=0$ and no other configuration. **The correct statement is that at the conformal coupling the trace stops measuring the field's motion and measures only the potential's departure from scale invariance**: zero exactly when the potential is a homogeneous quartic, and the sixteen scalar masses when it is not. **That is a sharper reading of the same point, and it survives the massive case that "the trace vanishes" does not.**

@@ -501,7 +501,7 @@ $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L} ,\qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R} ,
 $$
-in which the gradient acts by left multiplication only, the field is a section of $\mathcal{S}_{\mathrm{rep}} = S\oplus S^{\mathrm c}$, and the mass is the off-diagonal pairing of the two chiral halves. Its plane-wave reduction is the eigenvalue problem of the symbol basis operator of the spin section,
+in which the gradient acts by left multiplication only, the field is a section of $\mathcal{S}_{\mathrm{rep}} = S\oplus S_{\mathrm c}$, and the mass is the off-diagonal pairing of the two chiral halves. Its plane-wave reduction is the eigenvalue problem of the symbol basis operator of the spin section,
 $$
 D(p) = p_{0}\,\gamma_0-\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\gamma_{\imath}+m\,L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t} ,
 \qquad
@@ -530,7 +530,7 @@ where $D_3=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath
 |---|---|---|
 | Form | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | $\mathcal{N}F=0$, that is $-(\tilde\nabla_\Phi)^{\natural}F-2\pi\nu_mi\,\overline{F}\,\vec e_z=0$ |
 | Multiplication | left, by $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ | left, plus right by $\vec e_z$ in the mass term, plus the antilinear bar |
-| Mass | off-diagonal pairing of $S$ and $S^{\mathrm c}$ | $-\nu_mi\,\overline{F}\,\vec e_z$ |
+| Mass | off-diagonal pairing of $S$ and $S_{\mathrm c}$ | $-\nu_mi\,\overline{F}\,\vec e_z$ |
 | Chirality | the side: the right slot for a right multiplier, both slots for a central scalar | the basis operator that realises the split is $\gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}=i\omega$, with $\omega=-L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$; in the axis-free display $\gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}=i\omega$, with $\omega=-L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}$ |
 | Use | kinematics, spin sums, and this article | the dictionary, the Cauchy theory, the integral representation |
 

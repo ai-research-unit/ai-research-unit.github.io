@@ -74,7 +74,7 @@ $$
 
 ## The One That Multiplies No Piece
 
-**$\theta_{\mathrm{QCD}}$, and why it is counted.** The operator $G^a_{\mu\nu}\tilde G^{a\mu\nu}$ is a total derivative, so it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and its effect is not zero, because the fermion measure is not invariant under the chiral rotation that would remove it.
+**$\theta_{\mathrm{QCD}}$, and why it is counted.** The operator $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ is a total derivative, so it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and its effect is not zero, because the fermion measure is not invariant under the chiral rotation that would remove it.
 
 **Where nineteen comes from.** Eighteen constants multiply the forty-seven rows, and the nineteenth multiplies the operator that is not a row. A count that omitted it would be a count of the couplings of the list and not of the parameters of the theory, and [The Complete Lagrangian](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) says which of the two it prints.
 

@@ -10,7 +10,7 @@ The result is not the flat statement that "horizons are outside the algebra". Th
 
 ## Three Things Called a Horizon
 
-**The causal boundary.** The event horizon is $\partial J^{-}(\mathcal J^{+})$, the boundary of the set of events from which a signal can reach future null infinity. It is defined by a global construction: one needs the whole spacetime, its conformal completion, and the notion of a signal escaping. Nothing about it is local. Two spacetimes can agree on a neighbourhood of a point and disagree about whether that point is inside an event horizon.
+**The causal boundary.** The event horizon is $\partial J_{-}(\mathcal J_{+})$, the boundary of the set of events from which a signal can reach future null infinity. It is defined by a global construction: one needs the whole spacetime, its conformal completion, and the notion of a signal escaping. Nothing about it is local. Two spacetimes can agree on a neighbourhood of a point and disagree about whether that point is inside an event horizon.
 
 **The marginally trapped surface.** A two-surface $S$ with two future-directed null normals $l$ and $n$ is *marginally outer trapped* when the expansion of $l$ vanishes, $\theta_{(l)}=0$, and that of $n$ is negative. This is local: it is a condition on the null normals and their derivatives at $S$, and it can be checked at a single point. It is the condition a numerical horizon finder solves, and it is the only one of the three that a pointwise algebra could ever address.
 
@@ -83,7 +83,7 @@ That last sentence is the sharpest statement this article can make, and it is wo
 | surface gravity $\kappa$ | needs a Killing field | not reachable |
 | $T=\kappa/2\pi$ | quantum input | transcribed |
 | $S=A/4$ | quantum input plus an integral | transcribed |
-| event horizon $\partial J^{-}(\mathcal J^{+})$ | global causal structure | out of reach |
+| event horizon $\partial J_{-}(\mathcal J_{+})$ | global causal structure | out of reach |
 | singularity theorems | global, plus Raychaudhuri | partly reachable |
 | $w_{2}(M)=0$ | topology | out of reach |
 

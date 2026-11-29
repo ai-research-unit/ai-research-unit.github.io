@@ -63,10 +63,10 @@ $$
 **$\theta_4$ is admissible by three conditions and excluded by the fourth.**
 
 $$
-\mathcal{L}_{\theta}=\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}
+\mathcal{L}_{\theta}=\theta_{4}\,\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}
 =\theta_{4}\,\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} K_{\imath},
 \qquad
-K_{\imath}=2\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}\bigl(A_{\jmath}\partial_{\kappa}A_{\lambda}-\tfrac{2i}{3}g_{4}A_{\jmath}A_{\kappa}A_{\lambda}\bigr).
+K_{\imath}=2\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}\bigl(A_{\jmath}\partial_{\kappa}A_{\lambda}-\tfrac{2i}{3}g_{4}A_{\jmath}A_{\kappa}A_{\lambda}\bigr).
 $$
 
 **It is a Lorentz scalar, it is invariant, and it is dimension four.** It is also **a total derivative, so it integrates to a surface term**, and a surface term is a boundary condition and not a coupling.

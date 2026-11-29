@@ -12,7 +12,7 @@ This is one of the exercises in the relativity series. It is a set of worked pro
 $$
 A \;\longrightarrow\; 1 + 2, \qquad \tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2} .
 $$
-In the rest frame of the parent the total four-momentum is $\tilde{P}_{\Phi,A} = iMc\,e_t$, so the parent rest frame **is** the centre-of-momentum (COM) frame of the daughters. Starred scalars refer to that frame: $\vec p_1^* = -\vec p_2^* = \vec p^*$, $p^* = |\vec p^*|$, and $E_1^* + E_2^* = Mc^2$. Four-momenta carry the frame label instead, $\tilde{P}_{\Phi,a}^{\rm CM}$, so that the star is never read as the Hermitian conjugation, under which $\tilde{P}_{\Phi,a}^{*}=-\tilde{P}_{\Phi,a}$. Unstarred quantities refer to the laboratory frame. Because the two-body article already derived the kinematics, several intermediate steps below reproduce its equations; they are included so that the exercise is self-contained.
+In the rest frame of the parent the total four-momentum is $\tilde{P}_{\Phi,A} = iMc\,e_t$, so the parent rest frame **is** the centre-of-momentum (COM) frame of the daughters. Starred scalars refer to that frame: $\vec p_1^* = -\vec p_2^* = \vec p^*$, $p^* = |\vec p^*|$, and $E_1^* + E_2^* = Mc^2$. Four-momenta carry the frame label instead, $\tilde{P}_{\Phi,a}_{\rm CM}$, so that the star is never read as the Hermitian conjugation, under which $\tilde{P}_{\Phi,a}^{*}=-\tilde{P}_{\Phi,a}$. Unstarred quantities refer to the laboratory frame. Because the two-body article already derived the kinematics, several intermediate steps below reproduce its equations; they are included so that the exercise is self-contained.
 
 This exercise also serves to test the parent. The direction of the boost biquaternion that carries the COM frame to the laboratory — a point that repays care — is worked out explicitly in Problem 2.
 
@@ -20,7 +20,7 @@ This exercise also serves to test the parent. The direction of the boost biquate
 
 **Statement.** For $A \to 1+2$ with the parent at rest, derive the daughter energies $E_1^*, E_2^*$, the common momentum magnitude $p^*$, the speeds $v_a^*$, and the released energy $Q$. Show that the decay is allowed exactly when $M \ge m_1 + m_2$.
 
-**Solution.** The conservation law is the single biquaternion equation $\tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2}$. In the parent rest frame $\tilde{P}_{\Phi,A} = iMc\,e_t$, and writing $\tilde{P}_{\Phi,a}^{\rm CM} = iE_a^*/c\,e_t + \vec p_a^*$, the conservation law splits, under the real-linear projections onto the scalar and vector parts of $\mathbb{B}_{\Phi}$, into
+**Solution.** The conservation law is the single biquaternion equation $\tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2}$. In the parent rest frame $\tilde{P}_{\Phi,A} = iMc\,e_t$, and writing $\tilde{P}_{\Phi,a}_{\rm CM} = iE_a^*/c\,e_t + \vec p_a^*$, the conservation law splits, under the real-linear projections onto the scalar and vector parts of $\mathbb{B}_{\Phi}$, into
 $$
 E_1^* + E_2^* = Mc^2, \qquad \vec p_1^* + \vec p_2^* = 0 .
 $$
@@ -126,10 +126,10 @@ $$
 $$
 which is the boost biquaternion of the same rapidity in the opposite direction. The COM daughter four-momenta are therefore carried to the laboratory by
 $$
-\tilde{P}_{\Phi,a} = \tilde U^{\natural}_{\rm CM}\,\tilde{P}_{\Phi,a}^{\rm CM}\,\tilde U^{\natural}_{\rm CM}{}^{*} .
+\tilde{P}_{\Phi,a} = \tilde U^{\natural}_{\rm CM}\,\tilde{P}_{\Phi,a}_{\rm CM}\,\tilde U^{\natural}_{\rm CM}{}^{*} .
 $$
 
-> **Remark on the parent's boost convention.** The parent writes the rest-to-lab rotation as $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a}^{\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ with $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V$, the quaternion conjugate of the rotor that carries the laboratory frame to the parent rest frame - the sign of the vector part being opposite to that of the lab-to-rest rotor, as the parent states. That rotor produces $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$, in agreement with the component formula quoted immediately below it in the parent; the biquaternion and component forms therefore agree. We work with the physical convention, in which a forward-emitted daughter ($\vec V\cdot\vec p_a^* > 0$) gains energy, and which corresponds to the inverse rotor above.
+> **Remark on the parent's boost convention.** The parent writes the rest-to-lab rotation as $\tilde{P}_{\Phi,a} = \tilde U_{\Psi,\mathrm b}\tilde{P}_{\Phi,a}_{\rm CM}\tilde U_{\Psi,\mathrm b}^{*}$ with $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V$, the quaternion conjugate of the rotor that carries the laboratory frame to the parent rest frame - the sign of the vector part being opposite to that of the lab-to-rest rotor, as the parent states. That rotor produces $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$, in agreement with the component formula quoted immediately below it in the parent; the biquaternion and component forms therefore agree. We work with the physical convention, in which a forward-emitted daughter ($\vec V\cdot\vec p_a^* > 0$) gains energy, and which corresponds to the inverse rotor above.
 
 **Solution (c).** Applying the component form of the rotation with the inverse rotor — equivalently, the standard Lorentz transformation with velocity $\vec V$ — gives
 $$
@@ -149,7 +149,7 @@ $$
 $$
 the upper end being forward emission and the lower end backward emission. The two lab four-momenta still sum to $\tilde{P}_{\Phi,A}$, because the rotation is linear:
 $$
-\tilde U^{\natural}_{\rm CM}\left(\tilde{P}_{\Phi,1}^{\rm CM} + \tilde{P}_{\Phi,2}^{\rm CM}\right)\tilde U^{\natural}_{\rm CM}{}^{*}
+\tilde U^{\natural}_{\rm CM}\left(\tilde{P}_{\Phi,1}_{\rm CM} + \tilde{P}_{\Phi,2}_{\rm CM}\right)\tilde U^{\natural}_{\rm CM}{}^{*}
 = \tilde U^{\natural}_{\rm CM}\left(iMc\,e_t\right)\tilde U^{\natural}_{\rm CM}{}^{*}
 = \tilde{P}_{\Phi,A} .
 $$

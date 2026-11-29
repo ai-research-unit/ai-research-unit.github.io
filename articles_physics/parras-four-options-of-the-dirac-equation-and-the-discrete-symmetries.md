@@ -50,10 +50,10 @@ the derivative acting on everything to its right, $\omega$ multiplying on the ri
 
 | option | derivative term | coupling term | Parra's label |
 |---|---|---|---|
-| $\{2\}$ | $+$ | $+$ | $e^{+}_{\uparrow}$ |
-| $\{0\}$ | $-$ | $+$ | $e^{+}_{\downarrow}$ |
-| $\{3\}$ | $+$ | $-$ | $e^{-}_{\uparrow}$ |
-| $\{1\}$ | $-$ | $-$ | $e^{-}_{\downarrow}$ |
+| $\{2\}$ | $+$ | $+$ | $e_{+,\uparrow}$ |
+| $\{0\}$ | $-$ | $+$ | $e_{+,\downarrow}$ |
+| $\{3\}$ | $+$ | $-$ | $e_{-,\uparrow}$ |
+| $\{1\}$ | $-$ | $-$ | $e_{-,\downarrow}$ |
 
 The sign of the coupling term distinguishes electron from positron, and the sign of the derivative term distinguishes spin up from spin down. The identification is a choice — one may exchange the two labels within each pair — and the corpus records it as Parra's interpretation rather than as a derivation.
 
@@ -109,7 +109,7 @@ Acting on the field, a discrete reflection — any element outside the identity 
 
 What the corpus already has. The corpus contains each of the three symmetries separately:
 
-- *Charge conjugation* is built in *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form* from the algebra's real structure $\flat$ and the $\mathrm{Spin}^{\mathrm c}$ structure, and in the spacetime-algebra language it is a right multiplication by a fixed bivector, as recorded in *The Dirac–Hestenes Equation and Spacetime Algebra in Biquaternionic Form*.
+- *Charge conjugation* is built in *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form* from the algebra's real structure $\flat$ and the $\mathrm{Spin}_{\mathrm c}$ structure, and in the spacetime-algebra language it is a right multiplication by a fixed bivector, as recorded in *The Dirac–Hestenes Equation and Spacetime Algebra in Biquaternionic Form*.
 - *Parity and time reversal* are the reflections of *The Reflection and the Rotation in Biquaternionic Form*.
 - The combined statement is the corpus's *The CPT Theorem in Biquaternionic Form*.
 

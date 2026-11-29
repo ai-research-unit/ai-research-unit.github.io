@@ -5,7 +5,7 @@
 **The claim.** The charged current is one block with two terms and not one term,
 
 $$
-\mathcal{L}_{\mathrm{CC}}=-\frac{g}{\sqrt2}\Bigl(\bar u_{L}\gamma^\mu V_{\mathrm{CKM}}d_{L}\,W^+_\mu+\bar\nu_{L}\gamma^\mu e_{L}\,W^+_\mu\Bigr)+\mathrm{h.c.}
+\mathcal{L}_{\mathrm{CC}}=-\frac{g}{\sqrt2}\Bigl(\sum_{\mu}\varepsilon_{\mu}\Bigl(\bar u_{L}\gamma_{\mu} V_{\mathrm{CKM}}d_{L}\,W_{+,\mu}+\bar\nu_{L}\gamma_{\mu} e_{L}\,W_{+,\mu}\Bigr)\Bigr)+\mathrm{h.c.}
 $$
 
 The two share a coupling and a purely left-handed vertex, and they differ in everything else: the first carries colour and the mixing matrix, the second carries neither. The census counts them as two rows, because a row is a term with its own coefficient, and the coefficient of the quark term carries $V_{\mathrm{CKM}}$.
@@ -18,7 +18,7 @@ $$
 
 **Why two and not one.** A single piece would need one coefficient for both currents and one mixing matrix for both, and neither is available. The quark current is a colour triplet and the lepton current is a colour singlet; they couple to the same vector but they are different operators, and the sum of two operators with one coefficient is two rows.
 
-**The standing.** Both pieces are standard, the corpus's own form is $\rho W^+_{\tilde\mu}d\tilde q$ and its conjugate in The Weak Interaction in Biquaternionic Form, and the mixing matrix is [The CKM Matrix and CP Violation](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). What this article explains is why the matrix appears in one row and not in the other.
+**The standing.** Both pieces are standard, the corpus's own form is $\rho W_{+,\tilde\mu}d\tilde q$ and its conjugate in The Weak Interaction in Biquaternionic Form, and the mixing matrix is [The CKM Matrix and CP Violation](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). What this article explains is why the matrix appears in one row and not in the other.
 
 ## The Two Pieces
 
@@ -30,9 +30,9 @@ $$
 -\frac{g}{\sqrt2}\bar\nu_{L}\gamma_\mu e_{L}W^+_\mu+\mathrm{h.c.}
 $$
 
-**The coupling, and where each factor comes from.** The $W$ field is the combination $W^\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma^\mu d_L=\tfrac12\bar u\gamma^\mu(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
+**The coupling, and where each factor comes from.** The $W$ field is the combination $W^\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
 
-**The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar\psi_L\gamma^\mu\psi_L$ and that its conjugate is $\bar\psi_R\gamma^\mu\psi_R$. A vector current would be the sum of the two; the weak current is one of them.
+**The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar\psi_L\gamma_{\mu}\psi_L$ and that its conjugate is $\bar\psi_R\gamma_{\mu}\psi_R$. A vector current would be the sum of the two; the weak current is one of them.
 
 **The conjugate is inside the piece.** The $+\mathrm{h.c.}$ doubles the field content and not the piece count. Writing the two terms separately would give four rows, and the census of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts a term with its conjugate as one.
 
@@ -55,7 +55,7 @@ $$
 ## Checks
 
 1. The count. Two rows, the twenty-seventh and twenty-eighth of the forty-seven.
-2. The coupling. $g/(2\sqrt2)$ per chirality in the projector form, which is $g/\sqrt2$ on the left-handed fields because $\bar u_L\gamma^\mu d_L=\tfrac12\bar u\gamma^\mu(1-\gamma_5)d$.
+2. The coupling. $g/(2\sqrt2)$ per chirality in the projector form, which is $g/\sqrt2$ on the left-handed fields because $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$.
 3. The dimension. $\bar\psi\gamma_\mu\psi W_\mu$ has dimension four.
 4. The chirality. Left-handed fields only, and the conjugate couples right-handed ones.
 5. The mixing. $V_{\mathrm{CKM}}$ in the quark piece and the identity in the lepton piece.

@@ -246,7 +246,7 @@ formally, up to a field-independent constant and with the standard subtractions 
 
 ## The Pfaffian and the Real Structure
 
-For a field whose quadratic form is antisymmetric, the Gaussian is a square root of a determinant. This is not a special case invented for the fermionic path integral. The algebra supplies the possibility: $\flat=-{}^{*}$ is an antilinear involution whose fixed space is the material sector $\mathbb{B}_{\Phi}$, and a coupling that pairs a field with its own conjugate, rather than with an independent second field, has the shape of a Majorana mass. The pairing itself is the antisymmetric part of the product of the field with its conjugate, which is the form $\flat$ puts at the disposal of the algebra. The reality condition $\tilde{Ξ}^{\mathrm c}=\tilde{Ξ}$ is the coefficient conjugation $\bar{\cdot}$, not $\flat$, and the companion article *The Neutrino and Majorana Fermions in Biquaternionic Form* keeps the two apart. What the algebra supplies here is the existence of the pairing, not its sign or its normalization.
+For a field whose quadratic form is antisymmetric, the Gaussian is a square root of a determinant. This is not a special case invented for the fermionic path integral. The algebra supplies the possibility: $\flat=-{}^{*}$ is an antilinear involution whose fixed space is the material sector $\mathbb{B}_{\Phi}$, and a coupling that pairs a field with its own conjugate, rather than with an independent second field, has the shape of a Majorana mass. The pairing itself is the antisymmetric part of the product of the field with its conjugate, which is the form $\flat$ puts at the disposal of the algebra. The reality condition $\tilde{Ξ}_{\mathrm c}=\tilde{Ξ}$ is the coefficient conjugation $\bar{\cdot}$, not $\flat$, and the companion article *The Neutrino and Majorana Fermions in Biquaternionic Form* keeps the two apart. What the algebra supplies here is the existence of the pairing, not its sign or its normalization.
 
 **The integral of an antisymmetric form.** For $2N$ generators $\tilde{Ξ}_{1},\dots,\tilde{Ξ}_{2N}$ and an antisymmetric matrix $A$,
 
@@ -341,7 +341,7 @@ The phase of the determinant is where the fermionic integral's analytic content 
 - Companion article *The Feynman Propagator in Biquaternionic Form*, for the contour prescription and the propagator conventions used in the kernel.
 - Companion article *The Path Integral in Biquaternionic Form*, for the bosonic generating functional whose Grassmann counterpart is constructed here.
 - Companion article *The Dirac Equation in Biquaternionic Form*, for the one-sided pair, the two-sided dictionary, and the frame in which the mass couples the two parts.
-- Companion article *The Neutrino and Majorana Fermions in Biquaternionic Form*, for the reality condition $\tilde{Ξ}^{\mathrm c}=\tilde{Ξ}$ and for the distinction between $\flat$ and the coefficient conjugation.
+- Companion article *The Neutrino and Majorana Fermions in Biquaternionic Form*, for the reality condition $\tilde{Ξ}_{\mathrm c}=\tilde{Ξ}$ and for the distinction between $\flat$ and the coefficient conjugation.
 - Companion article *The Functional Determinant in Biquaternionic Form*, for the determinant and its product over modes.
 - Companion article *Interpretation of the Wick Rotation in the Biquaternion Universe*, for the imaginary-time direction and the Euclidean formulation.
 - Companion article *The KMS Condition and the Biquaternion Framework*, for the antiperiodic boundary condition and the Matsubara structure that the fermionic measure carries.

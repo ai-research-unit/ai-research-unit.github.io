@@ -58,7 +58,7 @@ $$
 **The scale's equation is the rung's second-order equation, and it is the one that carries the quantum potential.** Because $\partial L/\partial\varrho\neq0$, the variation equates the divergence term to an algebraic term and the result is second order in $\varrho$. At the Klein–Gordon rung it is the mass shell with the quantum potential; at the Schrödinger rung it is the same object with the non-relativistic kinetic term.
 
 $$
-\Box_{\Phi}\varrho-\varrho\,\bigl(\partial_{\imath}\theta\bigr)\bigl(\partial^{\imath}\theta\bigr)+\nu_m^{2}\varrho+\frac{\partial V}{\partial\varrho}=0 ,
+\Box_{\Phi}\varrho-\varrho\,\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath}\theta\bigr)\bigl(\partial_{\imath}\theta\bigr)+\nu_m^{2}\varrho+\frac{\partial V}{\partial\varrho}=0 ,
 $$
 
 which is schematic but has the right structure: a second derivative of $\varrho$, a term in the phase's gradient squared, and the algebraic term's derivative. **The second-order character is the scale's, and it is the reason the scale's equation is not a conservation law.**
@@ -110,13 +110,13 @@ which is Euler with the quantum force. **Each equality is a step and each is wor
 **Differentiating a product produces three kinds of term, and the article insists on the separation because merging them is the error the corpus logs.** Take a transport law for a quantity $\mathcal Q$ carried by a flow $v$,
 
 $$
-\partial_{t'}\mathcal Q+\partial_{\imath}\bigl(\mathcal Q\,v^{\imath}\bigr)=0 ,
+\partial_{t'}\mathcal Q+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\mathcal Q\,v_{\imath}\bigr)=0 ,
 $$
 
 and differentiate it once more. The product rule gives
 
 $$
-\partial^{2}_{t'}\mathcal Q+\bigl(\partial_{\imath}\mathcal Q\bigr)\partial_{t'}v^{\imath}+\mathcal Q\,\partial_{\imath}\partial_{t'}v^{\imath}+\dots ,
+\partial^{2}_{t'}\mathcal Q+\bigl(\partial_{\imath}\mathcal Q\bigr)\partial_{t'}v_{\imath}+\mathcal Q\,\partial_{\imath}\partial_{t'}v_{\imath}+\dots ,
 $$
 
 and the terms are of three kinds.

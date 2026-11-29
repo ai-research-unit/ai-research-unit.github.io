@@ -46,8 +46,8 @@ $$
 |---|---|---|---|
 | $\nu_{\imath}$ | $t$ | $-1$ | not fixed |
 | $e_{\imath}$ | $t$ | $-1$ | not fixed |
-| $u^{\alpha}_{\imath}$ | $\alpha=r,g,b$ | $+\tfrac13$ | not fixed |
-| $d^{\alpha}_{\imath}$ | $\alpha=r,g,b$ | $+\tfrac13$ | not fixed |
+| $u_{\imath,\alpha}$ | $\alpha=r,g,b$ | $+\tfrac13$ | not fixed |
+| $d_{\imath,\alpha}$ | $\alpha=r,g,b$ | $+\tfrac13$ | not fixed |
 
 **The two antiquartets $\bar{\mathbf4}_{\jmath}$: the same, with every $B-L$ reversed.**
 
@@ -55,8 +55,8 @@ $$
 |---|---|---|---|
 | $\bar\nu_{\jmath}$ | $t$ | $+1$ | not fixed |
 | $\bar e_{\jmath}$ | $t$ | $+1$ | not fixed |
-| $\bar u^{\alpha}_{\jmath}$ | $\alpha=r,g,b$ | $-\tfrac13$ | not fixed |
-| $\bar d^{\alpha}_{\jmath}$ | $\alpha=r,g,b$ | $-\tfrac13$ | not fixed |
+| $\bar u_{\jmath,\alpha}$ | $\alpha=r,g,b$ | $-\tfrac13$ | not fixed |
+| $\bar d_{\jmath,\alpha}$ | $\alpha=r,g,b$ | $-\tfrac13$ | not fixed |
 
 **Three remarks about the pairing.**
 

@@ -177,26 +177,26 @@ The group-valued field carries two currents, and their properties are the algebr
 **The two currents.** Define the right-invariant and left-invariant Maurer–Cartan forms
 
 $$
-j^R_{\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U ,
+j_{R,\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U ,
 \qquad
-j^L_{\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*} .
+j_{L,\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*} .
 $$
 
-Each is a one-form valued in the Lie algebra $\mathrm{SU}(2)$, because differentiating $\tilde Q^{*}\tilde Q = e_t$ gives $\overline{\partial/\partial R_{1,\imath}\,\tilde Q}\,\tilde Q + \tilde Q^{*}\partial/\partial R_{1,\imath}\,\tilde Q=0$, so $j^R_{\imath}$ is anti-Hermitian and scalar-free. The Lagrangian is built from $j^R_{\imath}$,
+Each is a one-form valued in the Lie algebra $\mathrm{SU}(2)$, because differentiating $\tilde Q^{*}\tilde Q = e_t$ gives $\overline{\partial/\partial R_{1,\imath}\,\tilde Q}\,\tilde Q + \tilde Q^{*}\partial/\partial R_{1,\imath}\,\tilde Q=0$, so $j_{R,\imath}$ is anti-Hermitian and scalar-free. The Lagrangian is built from $j_{R,\imath}$,
 
 $$
-\mathcal{L}_2 = -\frac{f^2}{2}\,\mathrm{Sc}\!\left(\overline{j^R_{\imath}}\,j^R_{\imath}\right),
+\mathcal{L}_2 = -\frac{f^2}{2}\,\mathrm{Sc}\!\left(\overline{j_{R,\imath}}\,j_{R,\imath}\right),
 $$
 
 and the **global symmetry** is the left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$ under which
 
 $$
-j^R_{\imath} \;\longmapsto\; \sum_{R}\varepsilon_{R}g_{R}\,j_{R,\imath}\,g_R^{*},
+j_{R,\imath} \;\longmapsto\; \sum_{R}\varepsilon_{R}g_{R}\,j_{R,\imath}\,g_R^{*},
 \qquad
-j^L_{\imath} \;\longmapsto\; \sum_{L}\varepsilon_{L}g_{L}\,j_{L,\imath}\,g_L^{*},
+j_{L,\imath} \;\longmapsto\; \sum_{L}\varepsilon_{L}g_{L}\,j_{L,\imath}\,g_L^{*},
 $$
 
-so that $j^R_{\imath}$ is a singlet of $SU(2)_L$ and transforms in the adjoint of $SU(2)_R$, and conversely for $j^L_{\imath}$. The two commuting Noether currents are therefore the two adjoint currents of the chiral group $SU(2)_L\times SU(2)_R$, and their diagonal sum is the vector current of the unbroken $SU(2)_V$.
+so that $j_{R,\imath}$ is a singlet of $SU(2)_L$ and transforms in the adjoint of $SU(2)_R$, and conversely for $j_{L,\imath}$. The two commuting Noether currents are therefore the two adjoint currents of the chiral group $SU(2)_L\times SU(2)_R$, and their diagonal sum is the vector current of the unbroken $SU(2)_V$.
 
 **Flatness.** The Maurer–Cartan form is flat: it satisfies the zero-curvature equation
 
@@ -292,7 +292,7 @@ $$
 = \frac12\left[\sum_a\big((\partial/\partial r'_t\pi_a)^2-(\vec\nabla_\Phi\pi_a)^2\big)\right] + O(\pi^4)\;},
 $$
 
-with the invariant metric $ds^2 = \frac12\mathrm{Sc}(\overline{\tilde U^{*}d\tilde U}\tilde U^{*}d\tilde U)$ the same object. It is invariant under the global left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$, whose diagonal is the unbroken subgroup and whose axial directions are the broken ones, and the Maurer–Cartan form $j^R_{\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$ is flat,
+with the invariant metric $ds^2 = \frac12\mathrm{Sc}(\overline{\tilde U^{*}d\tilde U}\tilde U^{*}d\tilde U)$ the same object. It is invariant under the global left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$, whose diagonal is the unbroken subgroup and whose axial directions are the broken ones, and the Maurer–Cartan form $j_{R,\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$ is flat,
 
 $$
 \partial/\partial R_{1,\imath} j_{\jmath} - \partial/\partial R_{1,\jmath} j_{\imath} + \left[j_{\imath},j_{\jmath}\right] = 0 .
@@ -318,7 +318,7 @@ The framework's contribution to the construction is the target manifold, the inv
 | $f$ | Decay constant of the broken symmetry |
 | $\rho = \mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$, $V = \frac{\digamma_{\mathrm{qtc}}}{4}(\rho-v_0^2)^2$ | Linear-model invariant and potential |
 | $\xi_1 = \sqrt2 v_0 + h$, $\xi_2 = \vartheta_{\mathrm{fld}}$ | Radial and Goldstone components; $f = \sqrt2 v_0$ |
-| $j^R_{\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$, $j^L_{\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*}$ | Maurer–Cartan currents |
+| $j_{R,\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$, $j_{L,\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*}$ | Maurer–Cartan currents |
 | $\partial/\partial R_{1,\imath} j_{\jmath} - \partial/\partial R_{1,\jmath} j_{\imath} + [j_{\imath},j_{\jmath}] = 0$ | Flatness (zero curvature) of the group-valued field |
 | $\tilde U\mapsto g_L\tilde U g_R^{*}$ | Left–right global symmetry; diagonal $SU(2)_V$ unbroken |
 | $\mathcal{L}_2 = -\frac{f^2}{2}\mathrm{Sc}(\overline{\partial/\partial R_{1,\imath}\,\tilde U}\partial/\partial R_{1,\imath}\,\tilde U)$ | Two-derivative sigma-model Lagrangian |

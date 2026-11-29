@@ -44,7 +44,7 @@ The structure constants. $\check c_{\jmath\imath k}$ is the corpus's chirality-o
 
 The fields. $G_{\imath}$ is a complex four-vector in the vector representation of the Dirac field; $H_{\imath}$ is the dual potential, a complex four-vector introduced as an auxiliary field; $B_{\imath}$ is the three-dimensional potential. The masses are $m$ and $a$, both real, and the combination $m-a$ is the one that survives the reductions.
 
-The derivative. $\tilde\nabla_{\Phi,\imath}=\partial/\partial x_{\imath}$ in the neutral case, and $\tilde\nabla^{ea}_{\Phi,\imath}$ when the electromagnetic insertion $e$ and the second coupling $a$ are present. One $\epsilon_{\imath}$ accompanies each index in every sum, as in the corpus's sign rule.
+The derivative. $\tilde\nabla_{\Phi,\imath}=\partial/\partial x_{\imath}$ in the neutral case, and $\tilde\nabla_{\Phi,\imath,ea}$ when the electromagnetic insertion $e$ and the second coupling $a$ are present. One $\epsilon_{\imath}$ accompanies each index in every sum, as in the corpus's sign rule.
 
 ## The Action in Element Form
 

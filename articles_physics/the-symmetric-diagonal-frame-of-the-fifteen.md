@@ -265,7 +265,7 @@ $$
 A_j=\sum_kM_k-2M_j,\qquad t^{(A)}_j=\frac{i\,(iA_j)}{\sqrt{8}}=-\frac{A_j}{\sqrt{8}},\qquad \operatorname{tr}\bigl(t^{(A)}_jt^{(A)}_k\bigr)=\tfrac12\delta_{jk}.
 $$
 
-With the orthogonal form the three diagonal generators have $n_a=4$ and the twelve have $n_a=2$, so the rescaling of the structure constants $F^{c}{}_{ab}=\sqrt{n_c/2n_an_b}\,f^{c}{}_{ab}$ is not uniform across the fifteen, exactly as before the change.
+With the orthogonal form the three diagonal generators have $n_a=4$ and the twelve have $n_a=2$, so the rescaling of the structure constants $F_{cab}=\sqrt{n_c/2n_an_b}\,f_{cab}$ is not uniform across the fifteen, exactly as before the change.
 
 The trace direction is a combination, and its coefficient is not one. Because $D=\sum_jM_j$ and $|D|^2=12$, the canonical generator of the vacuum direction is
 

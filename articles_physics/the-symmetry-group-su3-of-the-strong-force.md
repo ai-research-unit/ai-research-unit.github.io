@@ -31,7 +31,7 @@ The passage from fifteen to eight is the removal of the seven directions that mo
 
 **Definition (the group of the category).** The category's *group* is the internal group whose generators its connection carries,
 $$
-\tilde A=\tilde A^{a}T^{a},\qquad [T^{a},T_{b}]=i f_{abc}T_{c},\qquad a=1,\dots,8 ,
+\tilde A=\sum_{a}\tilde A_{a}T_{a},\qquad [T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c},\qquad a=1,\dots,8 ,
 $$
 with $g_3$ the coupling. The *count* is $\dim\mathfrak{su}(3)=8$.
 

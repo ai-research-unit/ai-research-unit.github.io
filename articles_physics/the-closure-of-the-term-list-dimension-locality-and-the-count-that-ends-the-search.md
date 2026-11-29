@@ -33,7 +33,7 @@ with $k$ the derivative count, $p_i$ the number of fields of type $i$, and $\del
 | $\operatorname{tr}\bigl(D_\imath\Xi\bigr)^{\dagger}\bigl(D_\imath\Xi\bigr)$ | $4$ | **yes** | the scalar kinetic term |
 | $(\operatorname{tr}\Xi^2)^2$ and the other quartics | $4$ | **yes** | all admitted; none selected — [the residue](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html) |
 | $\bar\Xi\,\Xi\,\Xi$ (Yukawa) | $4$ | **yes** | with the scalar insertion |
-| $\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}$ | $4$ | **yes, and inert** | a total derivative |
+| $\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}$ | $4$ | **yes, and inert** | a total derivative |
 | $m^2\sum A_\imath A_\imath$ | $4$ | **no** | [the gauge mass](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html) |
 | $\operatorname{tr}F^3$ | $6$ | out of range at $d=4$ | excluded by dimension **here**; at $d=6$ **the group decides** — $d_{abc}=0$ for $\mathrm{SU}(2)$ only |
 | $\bar\Xi\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sigma_{\imath,\jmath} F_{\imath,\jmath}\Xi$ | $5$ | out of range | the Pauli term; non-renormalisable |
@@ -78,7 +78,7 @@ The count does not close everything and does not claim to. **Lower-dimension ter
 | $k$ | The derivative count of a term |
 | $p_i$, $\delta_i$ | The number of fields of type $i$, and that type's dimension |
 | $\delta$ | Field dimensions: $1$ (scalar, vector), $\tfrac32$ (fermion) |
-| $\varepsilon^{\imath\jmath\kappa\lambda}$ | The Levi-Civita symbol, the fourth invariant tensor used |
+| $\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}$ | The Levi-Civita symbol, the fourth invariant tensor used |
 | $\theta_4$ | The topological term's coefficient; a free parameter, not a function of the group |
 | $\operatorname{tr}\Xi^2\operatorname{tr}\Xi$ | A dimension-three cubic; admitted where no discrete symmetry excludes it |
 

@@ -111,7 +111,7 @@ Q[c]=\int_{\Sigma}\sum_{a}c_{a}\,j_{a}^{t}\,d^{3}r,
 \qquad
 \frac{dQ[c]}{dt}=0
 \iff
-\partial_{\imath}\Bigl(\sum_{a}c_{a}\,j_{a}^{\imath}\Bigr)=0 .
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\Bigl(\sum_{a}c_{a}\,j_{a,\imath}\Bigr)=0 .
 $$
 
 **The word *ordinarily* is the whole content.** Covariant conservation is automatic and is not by itself a charge: the covariant statement is precisely what makes the ordinary one fail, because $\sum_{\imath}\varepsilon_{\imath}D_{\imath} j_{\imath}=0$ reads $\partial\!\cdot\!j=i g_{4}[A,j]$, and the right-hand side is not zero — in components $-g_{4}f_{abc}A_{b}j_{c}$ — the one term of §*The Two Substitutions* with $X=j$.
@@ -136,7 +136,7 @@ $$
 ### Reading three: the mechanism of conservation inverts
 
 $$
-\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_{4}\,f_{abc}\,A_{b}^{\ \imath}\,j_{c}^{\imath}}_{\text{covariant only: a current and no charge}}
+\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_{4}\,f_{abc}\,\sum_{\imath}\varepsilon_{\imath}A_{b,\imath}\,j_{c,\imath}}_{\text{covariant only: a current and no charge}}
 \qquad\longrightarrow\qquad
 \underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=0}_{\text{ordinary: fifteen charges}}
 $$
@@ -224,7 +224,7 @@ $$
 **At $g_{4}=0$ the answer reverses, and the reason is *not* that the algebra changed.** $\mathfrak{su}(4)$ is still simple, the generators still do not commute, and the currents still transform in its adjoint; **what vanished is the field that carried them.** The parent's failure term is proportional to $A$, so with no $A$ in the equation the structure constants have nothing left to multiply:
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_{4}f_{abc}A_{b}^{\ \imath}j_{c}^{\imath}
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_{4}f_{abc}\sum_{\imath}\varepsilon_{\imath}A_{b,\imath}j_{c,\imath}
 \qquad\longrightarrow\qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=0 .
 $$

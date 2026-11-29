@@ -381,7 +381,7 @@ The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{C
 The body's momentum action then reads, in the gamma display,
 
 $$
-\slashed p=\gamma_0p_0-\sum_{\imath\in\{x,y,z\}}\gamma_{\imath} p_{\imath} ,
+\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}=\gamma_0p_0-\sum_{\imath\in\{x,y,z\}}\gamma_{\imath} p_{\imath} ,
 $$
 
 the spatial signs being those of $\varepsilon=(1,-1,-1,-1)$. The frame satisfies the Clifford relation

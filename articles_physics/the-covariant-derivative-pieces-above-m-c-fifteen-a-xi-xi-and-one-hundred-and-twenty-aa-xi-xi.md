@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** Row $3$ is $\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D^{\imath}\Xi)$. **It is the only row in which the scalar and the connection meet, and it produces both of the mixed vertices.** How many, and why those numbers?
+**The question.** Row $3$ is $\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$. **It is the only row in which the scalar and the connection meet, and it produces both of the mixed vertices.** How many, and why those numbers?
 
 **The answer.**
 
@@ -15,10 +15,10 @@ $$
 ## The Expansion
 
 $$
-\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D^{\imath}\Xi)
-=\operatorname{tr}(\partial_{\imath}\Xi)^{\dagger}(\partial^{\imath}\Xi)
-+2g_{4}\operatorname{Re}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl[-iA^{\imath},\Xi\bigr]
-+g_{4}^{2}\operatorname{tr}\bigl[A_{\imath},\Xi\bigr]^{\dagger}\bigl[A^{\imath},\Xi\bigr].
+\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)
+=\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}(\partial_{\imath}\Xi)^{\dagger}(\partial_{\imath}\Xi)
++2g_{4}\operatorname{Re}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl[-iA_{\imath},\Xi\bigr]
++g_{4}^{2}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl[A_{\imath},\Xi\bigr]^{\dagger}\bigl[A_{\imath},\Xi\bigr].
 $$
 
 **Three terms: the scalar's own kinetic term, the one-connection vertex, and the two-connection vertex.** The coupling appears as $g_{4}$ and $g_{4}^{2}$, **and both are row $1$'s number.**
@@ -28,7 +28,7 @@ $$
 ## The One-Connection Vertex: Fifteen
 
 $$
-\mathcal{L}_{A\Xi\Xi}=-2ig_{4}\,\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl[A^{\imath},\Xi\bigr].
+\mathcal{L}_{A\Xi\Xi}=-2ig_{4}\,\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl[A_{\imath},\Xi\bigr].
 $$
 
 **One generator at a time, so the count is the count of generators: fifteen.**
@@ -40,7 +40,7 @@ $$
 ## The Two-Connection Vertex: One Hundred and Twenty
 
 $$
-\mathcal{L}_{AA\Xi\Xi}=g_{4}^{2}\operatorname{tr}\bigl[A_{\imath},\Xi\bigr]^{\dagger}\bigl[A^{\imath},\Xi\bigr].
+\mathcal{L}_{AA\Xi\Xi}=g_{4}^{2}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl[A_{\imath},\Xi\bigr]^{\dagger}\bigl[A_{\imath},\Xi\bigr].
 $$
 
 **Two generators enter through two commutators, and the contraction is symmetric in the pair.**
@@ -65,7 +65,7 @@ $$
 
 **The trace.** The singlet in $\mathbf{15}\otimes\mathbf{15}$ is the trace, **so the only invariant contraction of two adjoint objects is $\operatorname{tr}(\cdot\,\cdot)$**, and the commutator's square is that contraction.
 
-**The absence of a second coupling.** A term $\operatorname{tr}A_{\imath}\Xi A^{\imath}\Xi$ would be a different contraction of the same objects, **but it reduces to the commutator's square plus a total derivative**, so it is not independent.
+**The absence of a second coupling.** A term $\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}A_{\imath}\Xi A_{\imath}\Xi$ would be a different contraction of the same objects, **but it reduces to the commutator's square plus a total derivative**, so it is not independent.
 
 ## What Is Not Produced
 

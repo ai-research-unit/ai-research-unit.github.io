@@ -95,16 +95,16 @@ $$
 **The identities, and they are exact.**
 
 $$
-T^{L}_{x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
-T^{R}_{x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
+T_{L,x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad
+T_{R,x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
 $$
 $$
-T^{L}_{y}=-\tfrac12\bigl(A_{ty}-A_{xz}\bigr),\qquad
-T^{R}_{y}=-\tfrac12\bigl(A_{ty}+A_{xz}\bigr),
+T_{L,y}=-\tfrac12\bigl(A_{ty}-A_{xz}\bigr),\qquad
+T_{R,y}=-\tfrac12\bigl(A_{ty}+A_{xz}\bigr),
 $$
 $$
-T^{L}_{z}=-\tfrac12\bigl(A_{tz}+A_{xy}\bigr),\qquad
-T^{R}_{z}=-\tfrac12\bigl(A_{tz}-A_{xy}\bigr).
+T_{L,z}=-\tfrac12\bigl(A_{tz}+A_{xy}\bigr),\qquad
+T_{R,z}=-\tfrac12\bigl(A_{tz}-A_{xy}\bigr).
 $$
 
 **Three things follow, and all three are worth having.**
@@ -121,21 +121,21 @@ $$
 
 | array | the two halves | $m^{2}$ of each half | mass eigenstate? |
 | --- | --- | --- | --- |
-| $T^{L}_{x}$ | $A_{tx}$ and $A_{yz}$ | $32v^{2}$ and $0$ | **no** |
-| $T^{R}_{x}$ | $A_{tx}$ and $A_{yz}$ | $32v^{2}$ and $0$ | **no** |
-| $T^{L}_{y},T^{R}_{y}$ | $A_{ty}$ and $A_{xz}$ | $32v^{2}$ and $0$ | **no** |
-| $T^{L}_{z},T^{R}_{z}$ | $A_{tz}$ and $A_{xy}$ | $32v^{2}$ and $0$ | **no** |
+| $T_{L,x}$ | $A_{tx}$ and $A_{yz}$ | $32v^{2}$ and $0$ | **no** |
+| $T_{R,x}$ | $A_{tx}$ and $A_{yz}$ | $32v^{2}$ and $0$ | **no** |
+| $T_{L,y},T_{R,y}$ | $A_{ty}$ and $A_{xz}$ | $32v^{2}$ and $0$ | **no** |
+| $T_{L,z},T_{R,z}$ | $A_{tz}$ and $A_{xy}$ | $32v^{2}$ and $0$ | **no** |
 
 **Every half is a sum of a state at $32v^{2}$ and a state at $0$.** A sum of a heavy and a massless state is a coherence; it has no mass of its own, and it is not a particle.
 
-**In the pair basis, the mass matrix is visible.** Since $A_{tx}=-(T^{L}_{x}+T^{R}_{x})$ and $A_{yz}=-(T^{L}_{x}-T^{R}_{x})$, the block reads
+**In the pair basis, the mass matrix is visible.** Since $A_{tx}=-(T_{L,x}+T_{R,x})$ and $A_{yz}=-(T_{L,x}-T_{R,x})$, the block reads
 
 $$
 M^{2}=32v^{2}\begin{pmatrix}1&1\\[2pt]1&1\end{pmatrix},
 \qquad\text{eigenvalues }64v^{2},0,
 $$
 
-**with the heavy eigenvector $T^{L}_{x}+T^{R}_{x}$ — which is $-A_{tx}$, a leptoquark plane — and the massless one $T^{L}_{x}-T^{R}_{x}$, which is $-A_{yz}$, a spatial plane.** **The physical states are the leptoquark and the adjoint direction; the halves are the $45^\circ$ rotated basis.**
+**with the heavy eigenvector $T_{L,x}+T_{R,x}$ — which is $-A_{tx}$, a leptoquark plane — and the massless one $T_{L,x}-T_{R,x}$, which is $-A_{yz}$, a spatial plane.** **The physical states are the leptoquark and the adjoint direction; the halves are the $45^\circ$ rotated basis.**
 
 **What a mixing angle needs, and what is missing.** Mass mixing requires degeneracy: $W^{3}$ and $B$ mix into $Z$ and $\gamma$ because both are massless before the breaking. **Here the two halves are split $32v^{2}$ against $0$ — maximally non-degenerate — so there is nothing for them to mix with.** The condensate destroys degeneracy by design, and that is what makes the identities bookkeeping rather than dynamics. **This is the honest sense in which the restructuring contains a breaking: it removes the degeneracy that a mixing would need.**
 
@@ -200,7 +200,7 @@ $$
 
 **A structural identity.** They show that $\mathfrak{so}(4)$ sits inside $\mathfrak{su}(4)$ as a real subalgebra, and they show *how*: by pairing each leptoquark plane with a spatial plane. **That pairing is the reason the two readings of the fifteen are so close** — the span of the two maximal-rank subgroups is twelve of fifteen, the intersection is four, and the missing three are exactly the directions that the identities cannot reach. **The identities are the visible tip of that closeness, and the closeness is what makes the wrong story attractive.**
 
-**And one thing they are not good for.** They are not a mechanism. **Every statement above is true before and after the restructuring, at every scale, and in the presence or absence of any dynamics.** A formula with that property is a statement about a basis, and the corpus's own article on the mass matrix says so when it warns that the half in $T^{L}_{x}$ appears twice and is not a mass.
+**And one thing they are not good for.** They are not a mechanism. **Every statement above is true before and after the restructuring, at every scale, and in the presence or absence of any dynamics.** A formula with that property is a statement about a basis, and the corpus's own article on the mass matrix says so when it warns that the half in $T_{L,x}$ appears twice and is not a mass.
 
 ## The Checks
 
@@ -223,7 +223,7 @@ $$
 
 ## Distinctions That Are Easy to Lose
 
-An array in the algebra is not a state in the spectrum. $T^{L}_{x}$ is an element of $\mathfrak{su}(4)$ and is not a particle, because it is a sum of a heavy and a massless state (*What the Six Identities Do Show*).
+An array in the algebra is not a state in the spectrum. $T_{L,x}$ is an element of $\mathfrak{su}(4)$ and is not a particle, because it is a sum of a heavy and a massless state (*What the Six Identities Do Show*).
 
 An identity is not a mixing. The identities hold in every basis and at every scale; a mixing angle depends on the dynamics of a mass matrix (*The $45^\circ$*).
 
@@ -254,7 +254,7 @@ Six for six is a coincidence of dimension. It says nothing about charge, spin, t
 | $\mathfrak m$ | the sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ |
 | $A_{ta},iS_{ta}$ | leptoquark planes, mass $32v^{2}$ |
 | $A_{jk},iS_{jk}$ | spatial planes, mass $0$ |
-| $T^{L}_{a},T^{R}_{a}$ | the six halves, half leptoquark and half spatial |
+| $T_{L,a},T_{R,a}$ | the six halves, half leptoquark and half spatial |
 | $n,m$ | numbers of sextet and anti-sextet constituents |
 | $k$ | half the triality count, $n-m=3k$ |
 | $M_{\mathrm{VR}}$ | the Vacuum Restructuring energy, $\gtrsim250$ TeV |
@@ -265,5 +265,5 @@ Six for six is a coincidence of dimension. It says nothing about charge, spin, t
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The sextet's identity, mass and bound.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The construction that does not need the sextet.
 - [The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The closure argument that runs beside the charge argument.
-- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). Where $32v^{2}$ and $0$ come from, and the warning about the half in $T^{L}_{x}$.
+- [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). Where $32v^{2}$ and $0$ come from, and the warning about the half in $T_{L,x}$.
 - [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). Where the electroweak mixing is actually computed.

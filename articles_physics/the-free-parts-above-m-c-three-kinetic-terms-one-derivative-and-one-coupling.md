@@ -9,7 +9,7 @@
 $$
 \boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},\qquad
 +\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
-+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}\Xi\bigr).\;}
++\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr).\;}
 $$
 
 **Three coefficients, $\tfrac14$, $1$ and $1$, and none of them is a choice.** Each is fixed by the demand that one real component of one field propagate canonically, **and the three numbers differ because the three fields carry different multiplicities of the trace**: the curvature carries two generators, the fermion carries none, and the scalar carries one index of each kind.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Charge conjugation is the discrete operation that exchanges a particle with its antiparticle. On the biquaternion algebra it is written on the element, $Q^{\mathrm c}=-e_y\bar Qe_y$: the coefficient conjugation, followed by a two-sided product by a fixed product of invertibles. The companion article *The CPT Theorem in Biquaternionic Form* builds the same operation and finds that its internal factor is the single spatial unit $-e_y$, which is anti-Hermitian, so it lies in the material sector $\mathbb{B}_{\Phi}$ and not in the Hermitian one $\mathbb{B}_{\Psi}$. The present article asks the question that computation cannot answer: **when is $C$ trivial?** A symmetry that acts as the identity on the algebra exchanges nothing there; the class of particles on which charge conjugation acts trivially has a name — the **truly neutral** particles — and a place in physics: the photon, the $Z$ boson, and the neutral mesons $\pi^0$, $\digamma_{\mathrm{mes}}$ and the phi meson.
+Charge conjugation is the discrete operation that exchanges a particle with its antiparticle. On the biquaternion algebra it is written on the element, $Q_{\mathrm c}=-e_y\bar Qe_y$: the coefficient conjugation, followed by a two-sided product by a fixed product of invertibles. The companion article *The CPT Theorem in Biquaternionic Form* builds the same operation and finds that its internal factor is the single spatial unit $-e_y$, which is anti-Hermitian, so it lies in the material sector $\mathbb{B}_{\Phi}$ and not in the Hermitian one $\mathbb{B}_{\Psi}$. The present article asks the question that computation cannot answer: **when is $C$ trivial?** A symmetry that acts as the identity on the algebra exchanges nothing there; the class of particles on which charge conjugation acts trivially has a name — the **truly neutral** particles — and a place in physics: the photon, the $Z$ boson, and the neutral mesons $\pi^0$, $\digamma_{\mathrm{mes}}$ and the phi meson.
 
 The classification of the algebra literature answers the question with a single algebraic datum. The field of the article is valued in a module, and a module has a **division ring** of scalars, which is $\mathbb{R}$, $\mathbb{H}$ or $\mathbb{C}$ and nothing else. Over a real division ring the fixed product that implements the conjugation is central, so the conjugation reduces to the coefficient conjugation and exchanges no two states. Over a quaternionic division ring it is a genuine product of invertibles and exchanges an element with a distinct partner; over the complex one it relates the module to its conjugate. The division ring, in other words, is what decides whether a particle can be its own antiparticle. (The literature writes the operation with a star on the element; here the star is reserved for the Hermitian conjugation of the corpus, and the bar is the coefficient conjugation.)
 
@@ -18,13 +18,13 @@ The article is organised as follows. A first section writes the conjugation on t
 The three discrete operations $P$, $T$ and $PT$ act on each graded piece of the algebra by a sign. Charge conjugation is not of that kind, and two features separate it from them. It is **conjugate-linear**: it contains the coefficient conjugation and it reverses the scalar, so that
 
 $$
-(\digamma_{\mathrm{scl}} Q)^{\mathrm c}=\bar\digamma_{\mathrm{scl}}\,Q^{\mathrm c},
+(\digamma_{\mathrm{scl}} Q)_{\mathrm c}=\bar\digamma_{\mathrm{scl}}\,Q_{\mathrm c},
 $$
 
 which no untwisted operation does. And it preserves products,
 
 $$
-(QX)^{\mathrm c}=Q^{\mathrm c}X^{\mathrm c},
+(QX)_{\mathrm c}=Q_{\mathrm c}X_{\mathrm c},
 $$
 
 so it is an automorphism of the algebra read over the reals and only a semilinear map over the complex numbers. The reversal of the scalar is what the name *pseudoautomorphism* records.
@@ -32,7 +32,7 @@ so it is an automorphism of the algebra read over the reals and only a semilinea
 The fixed product supplies the rest. On this algebra it is $-e_y$, whose square is $-e_t$. Written on an element, the conjugation is
 
 $$
-Q^{\mathrm c}=-e_y\,\bar Q\,e_y .
+Q_{\mathrm c}=-e_y\,\bar Q\,e_y .
 $$
 
 That is a derived form: the coefficient conjugation, followed by the two-sided product by the fixed product. The two factors are one object used twice, and the product is fixed only up to a nonzero scalar, so the only freedom in the operation is the choice of that scalar, exactly as the companion article's verification found.
@@ -58,7 +58,7 @@ That is also the physics: $C$ carries a left-handed particle to a left-handed an
 **The two squares.** The conjugation squares to the identity: the coefficient conjugation is applied twice and the multiplier is applied twice, and each pair returns its argument.
 
 $$
-(Q^{\mathrm c})^{\mathrm c}=Q .
+(Q_{\mathrm c})_{\mathrm c}=Q .
 $$
 
 The one-sided form, the right multiplication by $e_x$, has order four: its square is minus the argument, $Q\mapsto Qe_x\mapsto Qe_xe_x=-Q$, and its fourth power returns the argument. The two signs come from the two units: the two-sided product uses $-e_y$ twice on each side, so its square is $e_y^4=+e_t$, and the one-sided product uses $e_x$ twice, so its square is $e_x^2=-e_t$.
@@ -95,7 +95,7 @@ The square of the operation is the identity on the algebra, and two signs are in
 
 **The one-sided square.** The right multiplication by $e_x$ squares to minus the argument, because $e_x^2=-e_t$. A minus sign at the level of a single one-sided action therefore comes from the square of the unit, and it belongs to that reading and not to the division ring. The minus sign the older presentation reports on a single chiral half is a statement of this kind, and it is not restated here: the object that carries it is a Pauli array, and no array is an element of this algebra.
 
-**The two-sided square.** The multiplier and the conjugation square to the identity, because the fixed product enters twice on each side and its square is the central $-e_t$. On the algebra, therefore, the conjugation is an involution, $(Q^{\mathrm c})^{\mathrm c}=Q$, which is the standard statement for a Dirac field. The pair, and not one side of it, is what the algebra carries, and the two readings do not conflict: one is one-sided and the other two-sided.
+**The two-sided square.** The multiplier and the conjugation square to the identity, because the fixed product enters twice on each side and its square is the central $-e_t$. On the algebra, therefore, the conjugation is an involution, $(Q_{\mathrm c})_{\mathrm c}=Q$, which is the standard statement for a Dirac field. The pair, and not one side of it, is what the algebra carries, and the two readings do not conflict: one is one-sided and the other two-sided.
 
 The corpus meets both signs elsewhere: the Euclidean charge conjugation of *The Spectral Triple of the Biquaternion Algebra* is a basis operator that squares to $-I_4$, and the real structure of *Bosonization in Biquaternionic Form* is an involution. The moral for the classification is that the sign of a square belongs to the representation and not to the division ring, and that neither sign changes the class of a particle.
 
@@ -159,7 +159,7 @@ The interpretation is not a derivation, and it adds no field content. Its value 
 
 Each statement below is a computation and not an analogy.
 
-- **The conjugation on the element.** $Q^{\mathrm c}=-e_y\bar Qe_y$ is conjugate-linear, preserves products, and squares to the identity.
+- **The conjugation on the element.** $Q_{\mathrm c}=-e_y\bar Qe_y$ is conjugate-linear, preserves products, and squares to the identity.
 - **The multiplier and the values.** The two-sided product $-e_yQe_y$ reverses the value, the coefficient conjugation reverses it as well, and the conjugation, being the two together, keeps it.
 - **The two signs.** The one-sided form is the right multiplication by $e_x$ and its square is minus the argument; the two-sided product squares to the identity. The sign is the square of the unit.
 - **The two fixed sets.** The fixed set of the coefficient conjugation is the real-quaternion subspace $\mathbb{B}_{H}$; the fixed set of the conjugation is a real subalgebra of real dimension four that is not a division ring.
@@ -273,7 +273,7 @@ No identity in this list is used in the body of the article. They are recorded s
 
 ## Summary
 
-Charge conjugation is the conjugate-linear map $Q^{\mathrm c}=-e_y\bar Qe_y$ of the biquaternion algebra: the coefficient conjugation, followed by the two-sided product by a fixed product of invertibles. It preserves products and reverses the scalar. The multiplier alone, $-e_yQe_y$, reverses the value; the coefficient conjugation reverses it as well, so the conjugation keeps it; and the conjugation is an involution. The one-sided form is the right multiplication by $e_x$, whose square is $-e_t$, that is, minus the argument; the sign of that square is the square of the unit, not a property of the division ring.
+Charge conjugation is the conjugate-linear map $Q_{\mathrm c}=-e_y\bar Qe_y$ of the biquaternion algebra: the coefficient conjugation, followed by the two-sided product by a fixed product of invertibles. It preserves products and reverses the scalar. The multiplier alone, $-e_yQe_y$, reverses the value; the coefficient conjugation reverses it as well, so the conjugation keeps it; and the conjugation is an involution. The one-sided form is the right multiplication by $e_x$, whose square is $-e_t$, that is, minus the argument; the sign of that square is the square of the unit, not a property of the division ring.
 
 The three charge classes are the three division rings of the module. Over $\mathbb{R}$ the fixed product is central, the conjugation is the coefficient conjugation, and no element of the module moves: the truly neutral particles, at $Ϙ=\bar0$, with the parity $-1$ for the photon and the phi meson and $+1$ for the $\pi^0$ and the $\digamma_{\mathrm{mes}}$. Over $\mathbb{H}$ the fixed product is not central and an element is carried to a distinct partner: the neutral particles, at $Ϙ=0$, the neutron among them. Over $\mathbb{C}$ the conjugation relates the module to its conjugate: the charged particles, at $Ϙ=\pm1$.
 
@@ -285,14 +285,14 @@ The biquaternion algebra read over $\mathbb{C}$ has $\mathbb{C}$ for scalars, so
 |---|---|
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra; complex dimension four, complex centre $\mathbb{B}_{C}$ |
 | $\mathbb{R}$, $\mathbb{H}$, $\mathbb{C}$ | The three division rings a module can carry; one per charge class |
-| $Q^{\mathrm c}=-e_y\bar Qe_y$ | Charge conjugation on the element; $\bar{\cdot}$ is the coefficient conjugation |
+| $Q_{\mathrm c}=-e_y\bar Qe_y$ | Charge conjugation on the element; $\bar{\cdot}$ is the coefficient conjugation |
 | $-e_y$ | The fixed product; its square is $-e_t$, and it is fixed only up to a scalar |
 | $Q\mapsto-e_yQe_y$ | The two-sided multiplier; reverses the value; its square is the identity |
 | $Q\mapsto Qe_x$ | The one-sided form; its square is $-e_t$, its order is four |
 | $Q_L$, $Q_R$ | The two components of the pair, of value minus one and plus one |
 | $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The two lines of the free equation, one per value |
 | $\mathbb{B}_{H}\subset\mathbb{B}$ | Real-quaternion subspace, $\cong\mathbb{H}$; fixed set of the coefficient conjugation |
-| the fixed set of $Q^{\mathrm c}$ | Time and $y$ real, $x$ and $z$ imaginary; a real subalgebra of real dimension four, not a division ring |
+| the fixed set of $Q_{\mathrm c}$ | Time and $y$ real, $x$ and $z$ imaginary; a real subalgebra of real dimension four, not a division ring |
 | $Ϙ=\pm1,0,\bar{0}$ | Charged (either sign), neutral, truly neutral charge states |
 | $C_{\Pi}$ | The change of display; keeps trace, determinant, spectrum, rank and products |
 | $\mathrm{pau}$, $\mathrm{axf}$ | The labels of the two displays of an array |

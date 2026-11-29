@@ -42,7 +42,7 @@ Eight Yukawa numbers, not sixteen. A $2\times2$ complex matrix has eight real en
 $$
 \mathcal{L}_{\mathrm{gf}}=-\frac{1}{2\zeta}\sum_{a}\bigl(\partial_{\imath}A_{a,\imath}\bigr)^{2},
 \qquad
-\mathcal{L}_{\theta}=\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}.
+\mathcal{L}_{\theta}=\theta_{4}\,\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}.
 $$
 
 $\zeta$ multiplies a written row and cancels from every observable. $\theta_4$ multiplies nothing, because the fourth condition excluded its structure. "Sixteen parameters" is then right about the number and wrong about the kind.

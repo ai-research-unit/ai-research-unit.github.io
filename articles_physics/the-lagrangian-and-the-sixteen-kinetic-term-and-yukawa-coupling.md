@@ -25,7 +25,7 @@ $$
 $$
 D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_4A_{a,\imath}\bigl(t_{a}\bigr)_{i}{}^{j}\xi_{j},
 \qquad
-D_{\imath}\bar\xi^{i}=\partial_{\imath}\bar\xi^{i}+ig_4A_{a,\imath}\bar\xi^{j}\bigl(t_{a}\bigr)_{j}{}^{i},
+D_{\imath}\bar\xi_{i}=\partial_{\imath}\bar\xi_{i}+ig_4A_{a,\imath}\sum_{j}\bar\xi_{j}\bigl(t_{a}\bigr)_{ji},
 $$
 
 with $t_{a}$ the fifteen generators in whichever representation the field sits in, and the sign difference the statement that one carries the index up and the other down.
@@ -45,7 +45,7 @@ with $t_{a}$ the fifteen generators in whichever representation the field sits i
 **The current the kinetic term produces.**
 
 $$
-j^{\xi}_{a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 $$
 
 **a vector current, bilinear in the fields, and the only source of the connection above $M_{\mathrm{VR}}$ apart from the scalar's.** Its ordinary divergence is not zero; its covariant divergence is. **So no symmetry charge exists in this phase**, and the corpus's conserved charges are properties of the residual group below $M_{\mathrm{VR}}$.

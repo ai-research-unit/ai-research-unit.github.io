@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**This article prints the fermion side of the connection interaction: the fifteen arrays of $\mathfrak{su}(4)$ acting on the sixteen fields, entry by entry, with the quantum numbers of every entry.** It is the companion of [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), which states the rule $\Gamma^{a}_{\imath}=-ig_{4}\gamma_{\imath}(t_{a}\otimes\mathbb{1}_{2})$ and hands the matrices to this article.
+**This article prints the fermion side of the connection interaction: the fifteen arrays of $\mathfrak{su}(4)$ acting on the sixteen fields, entry by entry, with the quantum numbers of every entry.** It is the companion of [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), which states the rule $\Gamma_{a,\imath}=-ig_{4}\gamma_{\imath}(t_{a}\otimes\mathbb{1}_{2})$ and hands the matrices to this article.
 
 **Three questions it answers, and one it does not.**
 
@@ -16,7 +16,7 @@
 **The sixteen fields, and the two indices they carry.**
 
 $$
-\xi_{i}^{\alpha},\qquad \bar\xi^{i}_{\alpha},\qquad i\in\{t,r,g,b\},\quad \alpha\in\{1,2\}.
+\xi_{\alpha,i},\qquad \bar\xi_{\alpha,i},\qquad i\in\{t,r,g,b\},\quad \alpha\in\{1,2\}.
 $$
 
 **The quartet index $i$ is slow and the copy index $\alpha$ is fast**, and every matrix below is printed in that order. **The sixteen are two quartets and two antiquartets**: eight fields in $\mathbf 4$ and eight in $\bar{\mathbf4}$.
@@ -162,7 +162,7 @@ $$
 **The conjugate fields carry the transposed matrix with a minus, and the minus is not a convention.**
 
 $$
-\Gamma^{a}_{\imath}\bigl(\bar\xi\bigr)=-ig_{4}\gamma_{\imath}\bigl(t_{a}^{T}\otimes\mathbb{1}_{2}\bigr),
+\Gamma_{a,\imath}\bigl(\bar\xi\bigr)=-ig_{4}\gamma_{\imath}\bigl(t_{a}^{T}\otimes\mathbb{1}_{2}\bigr),
 $$
 
 **because $C^{-1}t_{a}C=-t_{a}^{T}$ for the generators of a real form.** A vertex read off the quartet half and copied to the conjugate half with the same sign is wrong on every entry, and the error is invisible in a square.
@@ -214,7 +214,7 @@ $$
 
 | symbol | meaning |
 | --- | --- |
-| $\xi_{\alpha,i}$, $\bar\xi^{i}_{\alpha}$ | the sixteen Weyl fields, quartet index slow, copy index fast |
+| $\xi_{\alpha,i}$, $\bar\xi_{\alpha,i}$ | the sixteen Weyl fields, quartet index slow, copy index fast |
 | $\alpha$ | the copy index, the weak-doublet slot, not made local |
 | $X\otimes\mathbb 1_{2}$ | an array on the quartet, uniform in the copy index |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the condensate direction, and $B-L=\tfrac13D$ |

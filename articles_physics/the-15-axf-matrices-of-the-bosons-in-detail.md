@@ -55,25 +55,25 @@ m^{2}(X)=\operatorname{tr}\bigl([X,Ξ_0]^{\dagger}[X,Ξ_0]\bigr)=0
 $$
 for each of the fifteen, because the commutator with zero vanishes. **The fifteen are exactly degenerate above $M_{\mathrm{VR}}$, and the degeneracy is a property of the algebra and not of a scale.** **Below $M_{\mathrm{VR}}$ the same trace is taken with $Ξ_0=vD$, $D=\operatorname{diag}(-3,1,1,1)$, and it gives $32v^{2}$ on six arrays and $0$ on nine**; that computation, with the coherent $\mathfrak{so}(4)$ sums that give $16v^{2}$ and the reason $16v^{2}$ is not a mass, is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s and is not repeated here. **The $v$ is the $\mathrm{SU}(4)$-breaking value**, and it is the only breaking value this model has.
 
-**The star.** On the real antisymmetric arrays the Hodge star of $\mathbb{R}^4$ acts, $\star(dt\wedge dx)=dy\wedge dz$ and cyclically, with $\star^{2}=+1$. **It gives $\star T^{L}_{a}=+T^{L}_{a}$ and $\star T^{R}_{a}=-T^{R}_{a}$** on the six $\mathfrak{so}(4)$ arrays, and on the six real planes $\star A_{tx}=+A_{yz}$, $\star A_{ty}=-A_{xz}$, $\star A_{tz}=+A_{xy}$. **The star is not defined on the nine imaginary arrays**, which are not two-forms.
+**The star.** On the real antisymmetric arrays the Hodge star of $\mathbb{R}^4$ acts, $\star(dt\wedge dx)=dy\wedge dz$ and cyclically, with $\star^{2}=+1$. **It gives $\star T_{L,a}=+T_{L,a}$ and $\star T_{R,a}=-T_{R,a}$** on the six $\mathfrak{so}(4)$ arrays, and on the six real planes $\star A_{tx}=+A_{yz}$, $\star A_{ty}=-A_{xz}$, $\star A_{tz}=+A_{xy}$. **The star is not defined on the nine imaginary arrays**, which are not two-forms.
 
 ## The Six Arrays That Are Not Bosons Here
 
 **Six matrices are printed in the construction article and are absent from this one, and the absence is a statement.**
 
-**The six.** $T^{L}_{a}=\tfrac12 L_{\mathrm{axf}}(\vec e_a)$ and $T^{R}_{a}=\tfrac12 R_{\mathrm{axf}}(\vec e_a)$, $a=x,y,z$. Each is half a sum or a difference of two planes, $T^{L}_{a}=-\tfrac12(A_{ta}+A_{bc})$ and $T^{R}_{a}=-\tfrac12(A_{ta}-A_{bc})$ with $(a,b,c)$ cyclic. **They span $\mathfrak{so}(4)$, six real dimensions inside the fifteen, and they are not independent directions of the algebra.**
+**The six.** $T_{L,a}=\tfrac12 L_{\mathrm{axf}}(\vec e_a)$ and $T_{R,a}=\tfrac12 R_{\mathrm{axf}}(\vec e_a)$, $a=x,y,z$. Each is half a sum or a difference of two planes, $T_{L,a}=-\tfrac12(A_{ta}+A_{bc})$ and $T_{R,a}=-\tfrac12(A_{ta}-A_{bc})$ with $(a,b,c)$ cyclic. **They span $\mathfrak{so}(4)$, six real dimensions inside the fifteen, and they are not independent directions of the algebra.**
 
-**Why they get no subsection.** A subsection in this article states four things: the entries, the spectrum, the plane the array turns, and the boson it is. **The first three hold for the six and are the first three of the plane arrays they are made of. The fourth fails**, and above $M_{\mathrm{VR}}$ the reason is a count: $T^{L}_{a}=-\tfrac12(A_{ta}+A_{bc})$ is a sum of two of the fifteen, so it spans no direction the fifteen do not already span. **A sixteenth row in the ledger would name a combination, and a combination is not a boson.**
+**Why they get no subsection.** A subsection in this article states four things: the entries, the spectrum, the plane the array turns, and the boson it is. **The first three hold for the six and are the first three of the plane arrays they are made of. The fourth fails**, and above $M_{\mathrm{VR}}$ the reason is a count: $T_{L,a}=-\tfrac12(A_{ta}+A_{bc})$ is a sum of two of the fifteen, so it spans no direction the fifteen do not already span. **A sixteenth row in the ledger would name a combination, and a combination is not a boson.**
 
-**Below $M_{\mathrm{VR}}$ a second reason appears, and it is spectral.** There the two halves of $T^{L}_{a}$ take different masses and the sum is a coherence,
+**Below $M_{\mathrm{VR}}$ a second reason appears, and it is spectral.** There the two halves of $T_{L,a}$ take different masses and the sum is a coherence,
 
 $$
-m^{2}\bigl(T^{L}_{a}\bigr)=\tfrac12\bigl(32v^{2}\bigr)+\tfrac12\bigl(0\bigr)=16v^{2},
+m^{2}\bigl(T_{L,a}\bigr)=\tfrac12\bigl(32v^{2}\bigr)+\tfrac12\bigl(0\bigr)=16v^{2},
 $$
 
 **and $16v^{2}$ is not a mass**, because no term of the mass matrix is diagonal in it. **That sentence belongs to the broken phase and is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s**; above $M_{\mathrm{VR}}$ there is nothing for it to say, since all fifteen are degenerate.
 
-**What the six do carry, and it is not nothing.** They are the arrays in which the real $\mathfrak{so}(4)$ of the quartet is visible: $T^{L}$ closes with $+\epsilon_{abc}$, $T^{R}$ with $-\epsilon_{abc}$, and the two triples commute. **That is a true statement about a subalgebra and it is not a particle content.** The corpus keeps the computation in [Construction of the AXF Matrices](construction-of-the-axf-matrices-of-the-fifteen-generators.html) and in [The Commutation Table](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html).
+**What the six do carry, and it is not nothing.** They are the arrays in which the real $\mathfrak{so}(4)$ of the quartet is visible: $T_{L}$ closes with $+\epsilon_{abc}$, $T_{R}$ with $-\epsilon_{abc}$, and the two triples commute. **That is a true statement about a subalgebra and it is not a particle content.** The corpus keeps the computation in [Construction of the AXF Matrices](construction-of-the-axf-matrices-of-the-fifteen-generators.html) and in [The Commutation Table](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html).
 
 ## The Corner Direction, Before the Fifteen
 
@@ -115,7 +115,7 @@ $$
 $$
 \exp(\theta A_{tx})e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad \exp(\theta A_{tx})e_y=e_y,\qquad \exp(\theta A_{tx})e_z=e_z ,
 $$
-and at $\theta=0.4$ the image of $e_t$ is $(0.9211,\,-0.3894,\,0,\,0)$. **Real and orthogonal, so it is a rotation of the quartet** and not a boost: [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves that no exponential of the fifteen arrays is a boost. **The star carries it to the spatial plane**, $\star A_{tx}=+A_{yz}$, and that is why the self-dual combination $A_{tx}+A_{yz}=-2T^{L}_{x}$ is a half.
+and at $\theta=0.4$ the image of $e_t$ is $(0.9211,\,-0.3894,\,0,\,0)$. **Real and orthogonal, so it is a rotation of the quartet** and not a boost: [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves that no exponential of the fifteen arrays is a boost. **The star carries it to the spatial plane**, $\star A_{tx}=+A_{yz}$, and that is why the self-dual combination $A_{tx}+A_{yz}=-2T_{L,x}$ is a half.
 
 **The boson.** $\bar X_{r}$ is a leptoquark: **the array moves the lepton line into the red line and back**, which is the definition of a leptoquark and the reason the cell $(t,x)$ sits in the mixed band. Charge $-\tfrac23$, $B-L=-\tfrac43$, the red line. **Mass $0$ above $M_{\mathrm{VR}}$**, as for all fifteen: no condensate exists there to give the plane a mass. **Below $M_{\mathrm{VR}}$ it takes $32v^{2}=2v^{2}(1-(-3))^{2}$**, twice the square of the lepton-minus-spatial difference of $D$, and that value is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s. **The bracket with its partner is exact**, $[A_{tx},iS_{tx}]=2i(E_{tt}-E_{xx})=-2iM_{x}$, so the plane's two arrays and one frame direction close into an $\mathfrak{su}(2)$, with no combination needed. [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) owns the sector.
 
@@ -147,7 +147,7 @@ $$
 
 **The entries.** Two cells, $+1$ at $(t,y)$ and $-1$ at $(y,t)$. **Real antisymmetric, norm $2$, spectrum $0,0,\pm i$.**
 
-**The exponential.** $\exp(\theta A_{ty})e_t=\cos\theta\,e_t-\sin\theta\,e_y$, with $e_x$ and $e_z$ fixed. **The star gives $\star A_{ty}=-A_{xz}$**, the minus being the orientation of the complementary pair $(x,z)$ against the order of the quartet, and the same minus appears in the recombination $A_{xz}=+(T^{L}_{y}-T^{R}_{y})$.
+**The exponential.** $\exp(\theta A_{ty})e_t=\cos\theta\,e_t-\sin\theta\,e_y$, with $e_x$ and $e_z$ fixed. **The star gives $\star A_{ty}=-A_{xz}$**, the minus being the orientation of the complementary pair $(x,z)$ against the order of the quartet, and the same minus appears in the recombination $A_{xz}=+(T_{L,y}-T_{R,y})$.
 
 **The boson.** $\bar X_{g}$, charge $-\tfrac23$, $B-L=-\tfrac43$, triplet $\bar{\mathbf3}$ in the green line. **Mass $0$ above $M_{\mathrm{VR}}$, and the same bracket structure**: $[A_{ty},iS_{ty}]=2i(E_{tt}-E_{yy})=-2iM_{y}$. **The three mixed planes are three copies of one computation**, and the sign differences between them are the $\epsilon$ of the pair resolution, not three physics.
 
@@ -175,7 +175,7 @@ $$
 
 **The entries.** Two cells, $+1$ at $(t,z)$ and $-1$ at $(z,t)$. **Real antisymmetric, norm $2$, spectrum $0,0,\pm i$.**
 
-**The exponential.** $\exp(\theta A_{tz})e_t=\cos\theta\,e_t-\sin\theta\,e_z$, with $e_x$ and $e_y$ fixed. **The star gives $\star A_{tz}=+A_{xy}$**, so the self-dual completion of this plane is the half $-2T^{L}_{z}$.
+**The exponential.** $\exp(\theta A_{tz})e_t=\cos\theta\,e_t-\sin\theta\,e_z$, with $e_x$ and $e_y$ fixed. **The star gives $\star A_{tz}=+A_{xy}$**, so the self-dual completion of this plane is the half $-2T_{L,z}$.
 
 **The boson.** $\bar X_{b}$, charge $-\tfrac23$, triplet $\bar{\mathbf3}$ in the blue line, mass $0$ above $M_{\mathrm{VR}}$. **The bracket is $[A_{tz},iS_{tz}]=2i(E_{tt}-E_{zz})=-2iM_{z}$**, the third of the three ways a leptoquark plane closes on a frame direction.
 
@@ -389,10 +389,10 @@ Nineteen recomputations, at $\operatorname{tr}$ in the fundamental, the quartet 
 | $M_{j}$ | $E_{jj}-E_{tt}$, $j=x,y,z$: the three diagonal arrays of the fifteen, the symmetric frame |
 | $A_{j}$ | $\sum_{k}M_{k}-2M_{j}$, the orthogonal sibling, $\operatorname{tr}(A_{j}A_{k})=4\delta_{jk}$ |
 | $d_{2}$, $d_{3}$ | the broken phase's two spatial differences, $\tfrac i2(M_{y}-M_{x})$ and $\tfrac i2(M_{z}-M_{y})$ |
-| $T^{L}_{a}$, $T^{R}_{a}$ | $\tfrac12L_{\mathrm{axf}}(\vec e_a)$ and $\tfrac12R_{\mathrm{axf}}(\vec e_a)$; the six $\mathfrak{so}(4)$ arrays, not bosons here |
+| $T_{L,a}$, $T_{R,a}$ | $\tfrac12L_{\mathrm{axf}}(\vec e_a)$ and $\tfrac12R_{\mathrm{axf}}(\vec e_a)$; the six $\mathfrak{so}(4)$ arrays, not bosons here |
 | $\star$ | the Hodge star of $\mathbb{R}^4$ with the Euclidean metric, $\star^2=+1$ |
 | $m^{2}(X)$ | $\operatorname{tr}([X,Ξ_0]^{\dagger}[X,Ξ_0])$, the diagonal entry of the mass matrix |
-| $X^{a}$, $\bar X^{a}$ | the two leptoquark amplitudes on line $a$ |
+| $X_{a}$, $\bar X_{a}$ | the two leptoquark amplitudes on line $a$ |
 | $g_{1}\dots g_{7}$ | the six spatial-plane arrays, named by the cell they occupy: gluons below $M_{\mathrm{VR}}$ and directions above it |
 | $T_{c,3}$, $T_{c,8}$ | the broken phase's names for the spatial block's two Cartan directions |
 | $v$ | the $\mathrm{SU}(4)$-breaking value, the only breaking value of this model |

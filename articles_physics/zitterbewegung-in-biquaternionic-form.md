@@ -135,7 +135,7 @@ The identity was checked by direct computation on a case chosen here rather than
 The frequency is $2c\,2\pi\nu_t^{\prime}$ on general grounds and $2c\,2\pi\nu_m$ at rest. The numbers for the electron, $m_ec^2 = 8.18710578\times10^{-14}$ J and $h=6.62607015\times10^{-34}$ J s, are
 
 $$
-\boxed{\;\omega_Z^{\text{rest}} = 2c\,2\pi\nu_{m_e} = 1.55269\times10^{21}\ \text{rad s}^{-1},
+\boxed{\;\omega_Z_{\text{rest}} = 2c\,2\pi\nu_{m_e} = 1.55269\times10^{21}\ \text{rad s}^{-1},
 \qquad f_Z = \frac{\omega_Z}{2\pi} = 2.47118\times10^{20}\ \text{Hz}\;},
 $$
 

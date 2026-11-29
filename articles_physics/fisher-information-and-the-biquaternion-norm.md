@@ -162,15 +162,15 @@ $$
 
 which is also twice its scalar part, since $\vec u_s$ is a unit vector. The rank and the eigenvalue were checked numerically on the interior superposition: at $\vec s_{\Psi} = \tfrac{1}{2}(\vec e_x+\vec e_y)$ one has $r^2 = \tfrac{1}{2}$, the matrix $\vec{u_s}_i\vec{u_s}_j/(1-s^2) = \vec u_s\vec u_s^{\!\top}/(1-s^2)$ has trace $2$, and its single nonzero eigenvalue is $2 = 1/(1-\tfrac{1}{2}) = 1/(4\,\mathrm{Sc}\,\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural})$. Geometrically this is exactly right: the spectral distribution is invariant under rotations of the Bloch ball, so the information metric is blind to angular displacements and detects only the radial one. The state carries a sphere's worth of directions, and its own eigenvalue pair knows only the radius.
 
-The rank-one character is a property of the *classical* information and is not shared by the quantum information. The full metric of the Bloch ball — the one that measures angular displacements as well — is the **quantum Fisher information metric** $g^{\rm Q}$, which is the subject of the sibling quantum category; the classical metric is its radial shadow and is bounded above by it, the difference between the two forms being the tangential projection,
+The rank-one character is a property of the *classical* information and is not shared by the quantum information. The full metric of the Bloch ball — the one that measures angular displacements as well — is the **quantum Fisher information metric** $g_{\rm Q}$, which is the subject of the sibling quantum category; the classical metric is its radial shadow and is bounded above by it, the difference between the two forms being the tangential projection,
 
 $$
-g^{\rm Q}_{ij} = \delta_{ij} + \frac{s^2\vec{u_s}_i\vec{u_s}_j}{1-s^2}, \qquad
+g_{\rm Q,ij} = \delta_{ij} + \frac{s^2\vec{u_s}_i\vec{u_s}_j}{1-s^2}, \qquad
 g_{ij} = \frac{\vec{u_s}_i\vec{u_s}_j}{1-s^2}, \qquad
-g^{\rm Q}_{ij} - g_{ij} = \delta_{ij} - \vec{u_s}_i\vec{u_s}_j .
+g_{\rm Q,ij} - g_{ij} = \delta_{ij} - \vec{u_s}_i\vec{u_s}_j .
 $$
 
-The comparison of the two measures is meaningful only in a stated normalization, and one is fixed here once for the whole article: the quantum Fisher information is taken in the symmetric-logarithmic-derivative normalization $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}L^2)$, in which the metric has the radial and tangential components $g^{\rm Q}_{ss} = 1/(1-s^2)$ and $g^{\rm Q}_{\Omega\Omega} = s^2$, and the classical metric of the spectral family is exactly its radial component. The **Bures** metric of the standard geometry of mixed states is one quarter of that metric in the normalization in which the Bures distance of two pure states equals their Fubini–Study distance; in that normalization the distance from the maximally mixed state to the boundary is $\pi/4$, whereas the classical Fisher–Rao distance computed below is $\pi/2$. The factor of four is a choice of normalization and not a disagreement between the two accounts, and every comparison between the classical and the quantum measure in this article is made in the quantum Fisher normalization. The contrast is made precise at the end of the article.
+The comparison of the two measures is meaningful only in a stated normalization, and one is fixed here once for the whole article: the quantum Fisher information is taken in the symmetric-logarithmic-derivative normalization $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}L^2)$, in which the metric has the radial and tangential components $g_{\rm Q,ss} = 1/(1-s^2)$ and $g_{\rm Q,\Omega\Omega} = s^2$, and the classical metric of the spectral family is exactly its radial component. The **Bures** metric of the standard geometry of mixed states is one quarter of that metric in the normalization in which the Bures distance of two pure states equals their Fubini–Study distance; in that normalization the distance from the maximally mixed state to the boundary is $\pi/4$, whereas the classical Fisher–Rao distance computed below is $\pi/2$. The factor of four is a choice of normalization and not a disagreement between the two accounts, and every comparison between the classical and the quantum measure in this article is made in the quantum Fisher normalization. The contrast is made precise at the end of the article.
 
 ### The Measurement Family
 
@@ -269,7 +269,7 @@ $$
 
 which was checked numerically on the unit-speed family $\vec s_{\Psi}(\vartheta_{\mathrm{stt}}) = (\sin\vartheta_{\mathrm{stt}}, 0, \cos\vartheta_{\mathrm{stt}})$, where it equals $1$ and is attained by the optimal measurement while the classically wrong measurement returns $0$. The reader should note the division of labour: the **classical** information, its metric and its reciprocity with the biquaternion norm are the subject of this article, and they are the radial shadow of the full geometry; the **quantum** information, its relation to the Bures metric and to the Fubini–Study geometry, and the associated estimation theory are the subject of the sibling quantum category, and they are cited here as standard results rather than developed.
 
-The bound also explains the rank-one degeneracy of the classical metric from the other side. The classical metric is bounded above by the rank-three quantum Fisher metric $g^{\rm Q}$ in the normalization fixed above, and the directions in which the classical metric vanishes are exactly those the quantum information fills. The biquaternion norm controls the radial direction; the angular directions are controlled by the quantum geometry, which the biquaternion norm does not see.
+The bound also explains the rank-one degeneracy of the classical metric from the other side. The classical metric is bounded above by the rank-three quantum Fisher metric $g_{\rm Q}$ in the normalization fixed above, and the directions in which the classical metric vanishes are exactly those the quantum information fills. The biquaternion norm controls the radial direction; the angular directions are controlled by the quantum geometry, which the biquaternion norm does not see.
 
 ## What Is Derived and What Is Imported
 
@@ -328,10 +328,10 @@ The classical metric is the radial shadow of the full quantum Fisher information
 | $g_{ij} = \partial^2/\partial\vartheta_{\mathrm{stt},i}\partial\vartheta_{\mathrm{stt},j} D$ | Fisher information as the Hessian of the relative entropy |
 | $d_{\rm FR}(s) = \arcsin s$ | Fisher–Rao distance from the maximally mixed state |
 | $F_Q(\vartheta_{\mathrm{stt}}) = |d\vec s_{\Psi}/d\vartheta_{\mathrm{stt}}|^2$ (pure family) | Quantum Fisher information (standard, sibling category) |
-| $g^{\rm Q}_{ij} = \delta_{ij} + s^2\vec{u_s}_i\vec{u_s}_j/(1-s^2)$ | Quantum Fisher information metric, normalization $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}L^2)$ |
-| $g^{\rm Q}_{ss} = 1/(1-s^2)$, $g^{\rm Q}_{\Omega\Omega} = s^2$ | Its radial and tangential components |
-| $g^{\rm Q}_{ij} - g_{ij} = \delta_{ij} - \vec{u_s}_i\vec{u_s}_j$ | Tangential projection by which the classical metric is dominated |
-| $g^{\rm Bures} = \tfrac{1}{4}g^{\rm Q}$ | Bures metric in the Fubini–Study normalization; distance to the boundary $\pi/4$ |
+| $g_{\rm Q,ij} = \delta_{ij} + s^2\vec{u_s}_i\vec{u_s}_j/(1-s^2)$ | Quantum Fisher information metric, normalization $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}L^2)$ |
+| $g_{\rm Q,ss} = 1/(1-s^2)$, $g_{\rm Q,\Omega\Omega} = s^2$ | Its radial and tangential components |
+| $g_{\rm Q,ij} - g_{ij} = \delta_{ij} - \vec{u_s}_i\vec{u_s}_j$ | Tangential projection by which the classical metric is dominated |
+| $g_{\rm Bures} = \tfrac{1}{4}g_{\rm Q}$ | Bures metric in the Fubini–Study normalization; distance to the boundary $\pi/4$ |
 
 ## Further Reading
 

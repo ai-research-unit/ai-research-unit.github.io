@@ -82,7 +82,7 @@ $$
 
 ### It Is Not Invariant
 
-**The connection is $A_\mu=\sum_{a}A_\sum_{a}\varepsilon_{a}\mu_{a} t_{a}$, and the index $a$ is the label.** Under a local transformation,
+**The connection is $A_\mu=\sum_{a}A_{a,\mu}t_{a}$, and the index $a$ is the label.** Under a local transformation,
 
 $$
 A_\mu\ \longmapsto\ U A_\mu U^{\dagger}+\tfrac{i}{g_4}U\partial_\mu U^{\dagger},

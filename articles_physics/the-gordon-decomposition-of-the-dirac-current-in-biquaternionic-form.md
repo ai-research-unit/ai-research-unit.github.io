@@ -318,7 +318,7 @@ The same split appears in the energy–momentum tensor, and the comparison is in
 The symmetric **Belinfante–Rosenfeld** tensor is
 
 $$
-T_{\imath\jmath}^{\rm BR}
+T_{\imath\jmath,\rm BR}
 = -\frac14\Big(\bar{\tilde{Ξ}}\,e_{\imath}\,\partial_{\jmath}\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}
 - \overline{\partial_{\jmath}\tilde{Ξ}}\,e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}
 + \bar{\tilde{Ξ}}\,e_{\jmath}\,\partial_{\imath}\tilde{Ξ}\,\vec e_{\mathrm{spt}(\jmath)}
@@ -328,7 +328,7 @@ $$
 where the coefficient is $-\frac14$ rather than $\frac{i}{4}$ because the two imaginary units of the conventional form multiply to $-1$, the one inside the generator and the one in front. On shell its time component is the energy density,
 
 $$
-T_{00}^{\rm BR}=\mathcal E=E\,j_0=E\,\operatorname{Sc}\big(\tilde{Ξ}^*\tilde{Ξ}\big),
+T_{00,\rm BR}=\mathcal E=E\,j_0=E\,\operatorname{Sc}\big(\tilde{Ξ}^*\tilde{Ξ}\big),
 $$
 
 and its mixed components give the momentum density
@@ -342,7 +342,7 @@ Compare this with the spin term of the Gordon identity: the spin contribution to
 The canonical (non-symmetric) tensor is the same expression with one pair of terms instead of two,
 
 $$
-T_{\imath\jmath}^{\rm canonical}
+T_{\imath\jmath,\rm canonical}
 = -\frac12\Big(\bar{\tilde{Ξ}}\,e_{\imath}\,\partial_{\jmath}\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}
 - \overline{\partial_{\jmath}\tilde{Ξ}}\,e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\Big),
 $$
@@ -466,7 +466,7 @@ The biquaternion interpretation is a naming of the two structures: the split of 
 | $a$, $b$ | The two multipliers of the parent identity |
 | $e_{\imath}\,\cdot\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$ | The axial vertex, a real action |
 | $\vec S=(\bar{\tilde{Ξ}}\Sigma_{23}\tilde{Ξ},\bar{\tilde{Ξ}}\Sigma_{31}\tilde{Ξ},\bar{\tilde{Ξ}}\Sigma_{12}\tilde{Ξ})$ | The spin density three-vector |
-| $T_{\imath\jmath}^{\rm BR}$, $T_{\imath\jmath}^{\rm canonical}$ | The Belinfante–Rosenfeld and canonical stress tensors |
+| $T_{\imath\jmath,\rm BR}$, $T_{\imath\jmath,\rm canonical}$ | The Belinfante–Rosenfeld and canonical stress tensors |
 | $\frac{e}{2\,\nu_m}\cdot\frac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath} F_{\imath\jmath}\bar{\tilde{Ξ}}\Sigma_{\imath\jmath}\tilde{Ξ}$ | The effective Pauli moment term, $g=2$ |
 
 ## Further Reading

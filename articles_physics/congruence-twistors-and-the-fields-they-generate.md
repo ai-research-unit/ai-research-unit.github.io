@@ -245,13 +245,17 @@ $$
 
 with $\Pi_A,\Pi_{AB}$ the first and second derivatives of $\Pi$ in its two twistor arguments, $A,B\in\{0,1\}$ indexing the second and third arguments as in the source (the companion article writes $\Pi_1,\Pi_2$ for the same pair, its indices shifted by one), and $P=d\Pi/dG$ its total derivative along the line, so that the field of a congruence is computed from the generating function without ever solving the Kerr equation for $G$. The corpus records this formula in *The Algebrodynamical Programme*; what this article adds is the reading of why it can exist at all, and a check of its two transcription choices, below. The field is a second derivative of a function of the twistor, the twistor is constrained to a surface, and a function on a surface has its derivatives fixed by the surface's defining equation — which is exactly what a formula in $\Pi$ and its derivatives expresses.
 
-The indices on the display are raised, and that was checked. The display cannot be read with every index low, and the raising is the reason: with $\varepsilon_{01}=1$ the inverse symbol is $\varepsilon^{01}=-1$, and raising both indices gives $\Pi^{00}=\Pi_{11}$, $\Pi^{11}=\Pi_{00}$ and $\Pi^{01}=-\Pi_{01}$ — the last of these being where the sign on the mixed component comes from. So the display is
+Every index on the display is low, and the three inversions are applied once, here, before it: with $\varepsilon_{01}=1$ the inverse symbol is $\varepsilon^{01}=-1$, so $\Pi^{00}=\Pi_{11}$, $\Pi^{11}=\Pi_{00}$ and $\Pi^{01}=-\Pi_{01}$, and $\Pi^{0}\Pi^{0}=\Pi_{1}\Pi_{1}$, $\Pi^{1}\Pi^{1}=\Pi_{0}\Pi_{0}$, $\Pi^{0}\Pi^{1}=-\Pi_{0}\Pi_{1}$ — the last of these being where the sign on the mixed component comes from. So the display is
 
 $$
-F_{AB}=\frac{1}{P}\,\Pi^{AB}-\frac{1}{P}\,\frac{d}{dG}\left(\frac{\Pi^{A}\Pi^{B}}{P}\right),
+\begin{aligned}
+F_{00}&=\frac{1}{P}\,\Pi_{11}-\frac{1}{P}\,\frac{d}{dG}\left(\frac{\Pi_{1}\Pi_{1}}{P}\right),\\
+F_{11}&=\frac{1}{P}\,\Pi_{00}-\frac{1}{P}\,\frac{d}{dG}\left(\frac{\Pi_{0}\Pi_{0}}{P}\right),\\
+F_{01}&=\frac{1}{P}\,\bigl(-\Pi_{01}\bigr)-\frac{1}{P}\,\frac{d}{dG}\left(\frac{-\Pi_{0}\Pi_{1}}{P}\right),
+\end{aligned}
 $$
 
-indices up throughout. The static generator tests this exactly, because there $\Pi$ is linear in the twistor arguments and $\Pi_{AB}$ vanishes identically: only the second term survives, so it alone must produce all three components of (64). It does, to thirty digits — $F_{00}$ from $\Pi_1\Pi_1$, $F_{11}$ from $\Pi_0\Pi_0$, and $F_{01}$ from $\Pi_0\Pi_1$ with the minus sign that the raising supplies, residuals of order $10^{-31}$. Two things follow. The corpus's $1/P$ on the second term, which the source's display does not print, is the correct normalisation, and the check is what settles it. And the diagonal correspondence runs crossed — $\Pi_1\Pi_1$ to $F_{00}$ and $\Pi_0\Pi_0$ to $F_{11}$ — which is a property of the raising and not of the formula, so a reader comparing the display with (64) in all-low spelling will find the diagonal inverted unless the indices are restored.
+the three components written out, every index low. The static generator tests this exactly, because there $\Pi$ is linear in the twistor arguments and $\Pi_{AB}$ vanishes identically: only the second term survives, so it alone must produce all three components of (64). It does, to thirty digits — $F_{00}$ from $\Pi_1\Pi_1$, $F_{11}$ from $\Pi_0\Pi_0$, and $F_{01}$ from $\Pi_0\Pi_1$ with the minus sign that the raising supplies, residuals of order $10^{-31}$. Two things follow. The corpus's $1/P$ on the second term, which the source's display does not print, is the correct normalisation, and the check is what settles it. And the diagonal correspondence runs crossed — $\Pi_1\Pi_1$ to $F_{00}$ and $\Pi_0\Pi_0$ to $F_{11}$ — which is a property of the raising and not of the formula, so a reader comparing the display with (64) in all-low spelling will find the diagonal inverted unless the indices are restored.
 
 ### The Spinor inside the Potential
 

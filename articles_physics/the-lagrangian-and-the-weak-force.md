@@ -9,25 +9,25 @@ Its place in the sector. The action here is the charged-current term of the sect
 The equation. The parent's equation is the $W$'s own equation with the charged current as source,
 
 $$
-D_{\jmath} W^{+}_{\imath\jmath}-M_W^2 W^{+}_{\imath}=\frac{g}{2\sqrt2}J^{+}_{\imath} ,
+D_{\jmath} W_{+,\imath\jmath}-M_W^2 W_{+,\imath}=\frac{g}{2\sqrt2}J_{+,\imath} ,
 $$
 
 together with its conjugate, in a representative where the kinetic term is the Proca one. The article asks what action has this equation and what becomes of it below the $W$'s mass.
 
 Three things are established.
 
-*First, the action.* With $J^{+}_{\imath}=\bar{\tilde\Xi}_{\mathrm u}\,\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$,
+*First, the action.* With $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\,\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$,
 
 $$
-S=\int d^4r\;\Bigl[-\tfrac12\sum_{\imath,\jmath}W^{+}_{\imath\jmath}W^{-}_{\imath\jmath}+M_W^2\sum_{\imath} W^{+}_{\imath} W^{-}_{\imath}-\frac{g}{2\sqrt2}\sum_{\imath}\bigl(W^{+}_{\imath} J^{+}_{\imath}+W^{-}_{\imath} J^{-}_{\imath}\bigr)\Bigr],
+S=\int d^4r\;\Bigl[-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_{\imath} W_{+,\imath} W_{-,\imath}-\frac{g}{2\sqrt2}\sum_{\imath}\bigl(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath}\bigr)\Bigr],
 $$
 
 the stationarity conditions are the parent's equations, and the vertex is the third term.
 
-*Second, the variation eliminates the field.* Varying $W^{+}_{\imath}$ gives its equation; solving it at low momentum and substituting back gives the contact action
+*Second, the variation eliminates the field.* Varying $W_{+,\imath}$ gives its equation; solving it at low momentum and substituting back gives the contact action
 
 $$
-S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\;\sum_{\imath} J^{+}_{\imath} J^{-}_{\imath} ,
+S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\;\sum_{\imath} J_{+,\imath} J_{-,\imath} ,
 \qquad
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2} .
 $$
@@ -42,9 +42,9 @@ What is not new. The charged current, its $V-A$ form and every rate in the paren
 
 The conventions are restated here so that every sign below is checkable from this page. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the fermions are elements $\tilde\Xi\in\mathbb{B}$ and the bilinear pairing is $\bar{\tilde\Xi}=\tilde\Xi^{\dagger}iC_0$.
 
-The current. $J^{+}_{\imath}=\bar{\tilde\Xi}_{\mathrm u}iR_{\vec e_z}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J^{-}_{\imath}=(J^{+}_{\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1-\gamma_5)$ is its component form.
+The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}iR_{\vec e_z}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1-\gamma_5)$ is its component form.
 
-The $W$. $W^{\pm}_{\imath}$ are complex vector fields with mass $M_W=1.2878\times10^{-8}\ \mathrm{J}$; the curvature is $W^{+}_{\imath\jmath}=\partial_{\imath} W^{+}_{\jmath}-\partial_{\jmath} W^{+}_{\imath}$. The coupling is $g$, and the Fermi constant is $G_F=4.544\times10^{14}$ J$^{-2}$.
+The $W$. $W^{\pm}_{\imath}$ are complex vector fields with mass $M_W=1.2878\times10^{-8}\ \mathrm{J}$; the curvature is $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$. The coupling is $g$, and the Fermi constant is $G_F=4.544\times10^{14}$ J$^{-2}$.
 
 The sign convention. The mass term enters with a plus sign after the corpus's sign rule and the curvature term with $-\tfrac12$; the interaction term carries the minus of the coupling. Every sign below follows from that choice.
 
@@ -55,20 +55,20 @@ The three pieces. The $W$'s kinetic and mass terms and one interaction term,
 $$
 \mathcal{L}=\mathcal{L}_{W}+\mathcal{L}_{\mathrm{int}},
 \qquad
-\mathcal{L}_W=-\tfrac12\sum_{\imath,\jmath}W^{+}_{\imath\jmath}W^{-}_{\imath\jmath}+M_W^2\sum_{\imath} W^{+}_{\imath} W^{-}_{\imath} ,
+\mathcal{L}_W=-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_{\imath} W_{+,\imath} W_{-,\imath} ,
 \qquad
-\mathcal{L}_{\mathrm{int}}=-\frac{g}{2\sqrt2}\sum_{\imath}\bigl(W^{+}_{\imath} J^{+}_{\imath}+W^{-}_{\imath} J^{-}_{\imath}\bigr).
+\mathcal{L}_{\mathrm{int}}=-\frac{g}{2\sqrt2}\sum_{\imath}\bigl(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath}\bigr).
 $$
 
 The interaction is a product of a connection and a current and nothing else: no derivative of the $W$, no derivative of the current. That absence is what makes the elimination of the next section so simple.
 
 Why the current carries the $V-A$ structure. In the algebra the projection is the right multiplication by a unit imaginary vector, and the two chiral parts of $\tilde\Xi$ are the two eigenspaces of that insertion. The corpus's Dirac bilinear $\bar{\tilde\Xi}\gamma_{\imath}(1-\gamma_5)\tilde\Xi$ is the component form of the object, and the algebraic statement is that the weak vertex selects one of the two chiral halves. The selection is exact: it is a projection in the algebra and not an approximation to one.
 
-Why the $W$ is charged. $W^{+}_{\imath}$ carries one unit of electric charge and one unit of the weak ladder; its conjugate carries the opposite. The action is real because the two terms are conjugates of each other, and the factor $1/\sqrt2$ is the normalization of the ladder operators $\tau^{\pm}=(\tau_1\pm i\tau_2)/\sqrt2$.
+Why the $W$ is charged. $W_{+,\imath}$ carries one unit of electric charge and one unit of the weak ladder; its conjugate carries the opposite. The action is real because the two terms are conjugates of each other, and the factor $1/\sqrt2$ is the normalization of the ladder operators $\tau^{\pm}=(\tau_1\pm i\tau_2)/\sqrt2$.
 
 The fixed-representative form. The mass term breaks the local $SU(2)_L$ of the $W$'s own sector, so the action above is written in the unitary fixing condition, where the $W$'s longitudinal mode is its third polarization and there is no Goldstone. In a covariant fixing condition the Goldstone returns and the same physics is distributed differently; that is the choice of representative article's, and this article uses the unitary form throughout because the vertex does not depend on the choice.
 
-The pairing. The pairing is the Dirac bilinear, and its reality is what makes the contact real. $J^{+}_{\imath} J^{-}_{\imath}=\lvert J^{+}_{\imath}\rvert^{2}$ is a squared modulus, real and non-negative term by term, so the contact action is real with a definite sign. The full action is real because the interaction term is a sum of a term and its conjugate.
+The pairing. The pairing is the Dirac bilinear, and its reality is what makes the contact real. $J_{+,\imath} J_{-,\imath}=\lvert J_{+,\imath}\rvert^{2}$ is a squared modulus, real and non-negative term by term, so the contact action is real with a definite sign. The full action is real because the interaction term is a sum of a term and its conjugate.
 
 Why the current is a vector and not a bilinear of two independent fields. The current is bilinear in the fermions and linear in each; the action is quartic in the fermions after the elimination, which is the defining feature of a four-fermion theory. The quartic form is real because it is the modulus squared of the current.
 
@@ -86,22 +86,22 @@ The selection rule. The selection rule is $SU(2)_L$ and it selects one chirality
 
 ## The Variation: Solving for $W$ Gives the Contact
 
-The variation with respect to $W^{+}_{\imath}$. In the unitary fixing condition the equation is algebraic in momentum space,
+The variation with respect to $W_{+,\imath}$. In the unitary fixing condition the equation is algebraic in momentum space,
 
 $$
-\bigl(-k^2+M_W^2\bigr)W^{+}_{\imath}(k)=\frac{g}{2\sqrt2}J^{+}_{\imath}(k),
+\bigl(-k^2+M_W^2\bigr)W_{+,\imath}(k)=\frac{g}{2\sqrt2}J_{+,\imath}(k),
 $$
 
 where the sign of the mass term makes the kernel invertible for every $k$ and the transverse projector is trivial because the mass term is a Stueckelberg term in this representative. The solution is
 
 $$
-W^{+}_{\imath}(k)=\frac{g}{2\sqrt2}\frac{J^{+}_{\imath}(k)}{M_W^2-k^2}.
+W_{+,\imath}(k)=\frac{g}{2\sqrt2}\frac{J_{+,\imath}(k)}{M_W^2-k^2}.
 $$
 
 **The substitution, exact.** Inserting the solution back into the action gives the non-local effective action
 
 $$
-S_{\mathrm{eff}}=-\frac{g^2}{8}\int d^4r\,d^4r'\;\sum_{\imath} J^{+}_{\imath}(r)\,G(r-r')\,J^{-}_{\imath}(r'),
+S_{\mathrm{eff}}=-\frac{g^2}{8}\int d^4r\,d^4r'\;\sum_{\imath} J_{+,\imath}(r)\,G(r-r')\,J_{-,\imath}(r'),
 $$
 
 with $G$ the propagator of the massive vector, $G(k)=1/(M_W^2-k^2)$. The Gaussian integration is exact; no approximation has entered.
@@ -109,14 +109,14 @@ with $G$ the propagator of the massive vector, $G(k)=1/(M_W^2-k^2)$. The Gaussia
 The momentum expansion, and where it is justified. For $|k^2|\ll M_W^2$, $G(k)=M_W^{-2}(1+k^2/M_W^2+\cdots)$, and the leading term gives the contact
 
 $$
-\boxed{\;S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\;\sum_{\imath} J^{+}_{\imath} J^{-}_{\imath}+O\!\left(\frac{\partial^2}{M_W^2}\right),
+\boxed{\;S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\;\sum_{\imath} J_{+,\imath} J_{-,\imath}+O\!\left(\frac{\partial^2}{M_W^2}\right),
 \qquad
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}\;}
 $$
 
 with the second term of the expansion suppressed by $k^2/M_W^2$. At a momentum transfer of $1.60\times10^{-11}\ \mathrm{J}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and this is why the $W$ is never seen as a propagating degree of freedom in that setting.
 
-The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J^{+}J^{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $\barΞ_{\mathrm{wfn}}\gamma_{\imath} P_LΞ_{\mathrm{wfn}}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1-\gamma_5)$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=4.82\times10^{-29}$ J, is $\tau_{\imath}=2.187\times10^{-6}$ s against the measured $2.197\times10^{-6}$ s — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
+The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $\barΞ_{\mathrm{wfn}}\gamma_{\imath} P_LΞ_{\mathrm{wfn}}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1-\gamma_5)$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=4.82\times10^{-29}$ J, is $\tau_{\imath}=2.187\times10^{-6}$ s against the measured $2.197\times10^{-6}$ s — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
 
 ## The Constraints the Action Imposes: The Contact Is a Limit with a Scale
 
@@ -172,7 +172,7 @@ Is the $(1-\gamma_5)$ projection derivable from the algebra's structure? The cor
 
 ## Summary
 
-The action. The $W$'s Proca action plus $-\frac{g}{2\sqrt2}(W^{+}J^{+}+W^{-}J^{-})$. Varying $W$ gives its equation with the current as source; solving at low momentum gives the contact $-\frac{G_F}{\sqrt2}J^{+}J^{-}$ with $G_F/\sqrt2=g^2/(8M_W^2)$.
+The action. The $W$'s Proca action plus $-\frac{g}{2\sqrt2}(W_{+}J_{+}+W_{-}J_{-})$. Varying $W$ gives its equation with the current as source; solving at low momentum gives the contact $-\frac{G_F}{\sqrt2}J_{+}J_{-}$ with $G_F/\sqrt2=g^2/(8M_W^2)$.
 
 The three findings. The contact is an exact Gaussian elimination followed by a momentum expansion, and the expansion's scale is $M_W$. The $V-A$ structure is the algebra's chirality projection and is exact. The strength is a ratio of the electroweak coupling and mass, so the four-fermion theory has no parameter of its own.
 
@@ -183,7 +183,7 @@ The three findings. The contact is an exact Gaussian elimination followed by a m
 | Symbol | Meaning |
 |---|---|
 | $\tilde\Xi_{\mathrm u}$, $\tilde\Xi_{\mathrm d}$ | upper and lower doublet fermions |
-| $J^{+}_{\imath}=\bar{\tilde\Xi}_{\mathrm u}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$ | charged current |
+| $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$ | charged current |
 | $W^{\pm}_{\imath}$ | charged vector fields, mass $M_W$ |
 | $g$ | weak coupling |
 | $G_F$ | Fermi constant, $4.544\times10^{14}\ \mathrm{J^{-2}}$ |

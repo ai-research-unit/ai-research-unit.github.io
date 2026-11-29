@@ -118,7 +118,7 @@ so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071
 
 ## The Vertex List
 
-**The vertex is $ig_{4}\gamma_{\imath}(t_{a})_{ij}$ for a fermion in the quartet, and $ig_{4}\gamma_{\imath}(-t_{a}^{T})^{ij}$ for one in the conjugate.** The matrices $(t_{a})$ are the printed arrays up to the rescaling of the previous section. **The list is short because the group is one group**: fifteen fields, sixteen fermions, one table.
+**The vertex is $ig_{4}\gamma_{\imath}(t_{a})_{ij}$ for a fermion in the quartet, and $ig_{4}\gamma_{\imath}(-t_{a}^{\mathsf T})_{ij}$ for one in the conjugate.** The matrices $(t_{a})$ are the printed arrays up to the rescaling of the previous section. **The list is short because the group is one group**: fifteen fields, sixteen fermions, one table.
 
 **The count, and how it is built.**
 
@@ -225,7 +225,7 @@ $$
 | $G_{a}$, $a=1\dots15$ | the printed anti-Hermitian arrays |
 | $t_{a}$ | the generator made Hermitian and rescaled, $t_{a}=iG_{a}/\sqrt{2\operatorname{tr}(G_{a}^{\dagger}G_{a})}$, so $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
 | $A_{a,\imath}$ | the fifteen connections |
-| $\xi_{i}$, $\bar\xi^{i}$ | the quartet and conjugate-quartet Weyl fields, two copies each |
+| $\xi_{i}$, $\bar\xi_{i}$ | the quartet and conjugate-quartet Weyl fields, two copies each |
 | $Ξ$ | the Hermitian $4\times4$ scalar, sixteen real components |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the condensate direction |
 | $d_{2}$, $d_{3}$, $c_{2}$, $c_{3}$ | the two spatial diagonals and their orthogonal combinations |

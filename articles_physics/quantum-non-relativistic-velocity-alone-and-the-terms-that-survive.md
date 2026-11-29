@@ -19,7 +19,7 @@ with $D_0=\partial_0+ieA_0$, $\mathbf D=\nabla-ie\mathbf A$, and the coefficient
 **One limit, applied to the fermion row and to the field row, and the result is NRQED.** The general expression reduces as
 
 $$
-\sum_f\bar\psi_f\bigl(i\slashed D-m_f\bigr)\psi_f-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}
+\sum_f\bar\psi_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\psi_f-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}
 \;\xrightarrow{\ v/c\to0\ }\;
 \mathcal L_{\mathrm{NRQED}},
 $$
@@ -27,7 +27,7 @@ $$
 **with the antiparticle integrated out rather than dropped, so that it reappears in the coefficients:**
 
 $$
-\bar\psi\bigl(i\slashed D-m\bigr)\psi
+\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi
 \;\xrightarrow{\ v/c\to0\ }\;
 \psi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}
 +c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B

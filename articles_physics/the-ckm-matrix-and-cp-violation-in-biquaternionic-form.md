@@ -27,7 +27,7 @@ The framework results used here are those of the companion articles:
 
 $$
 \mathcal{L}_{W}\supset
-\frac{g}{\sqrt2}\,W^+_{\imath}\sum_{a,b}V_{ab}\;
+\frac{g}{\sqrt2}\,W_{+,\imath}\sum_{a,b}V_{ab}\;
 \tilde{Ξ}_{\mathrm u,a}^{\dagger}\,
 i\Big(i\,e_{\imath}\,\tilde{Ξ}_{\mathrm d,b,L}\,\vec e_{\mathrm{spt}(\imath)}\Big)\vec e_x
 +\text{h.c.},

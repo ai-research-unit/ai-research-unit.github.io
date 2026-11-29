@@ -132,7 +132,7 @@ The ladder is nested, $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\
 | $\mathrm{SU}(n)$ | The rung-$n$ group; $\dim\mathfrak{su}(n)=n^{2}-1$; nested, $\mathrm{SU}(n)\subset\mathrm{SU}(n+1)$ |
 | $\mathrm{SU}(1)=\{e\}$ | The trivial group; this category's force group; one element, no generator |
 | $\kappa$ | The coupling; zero throughout this category, by its definition |
-| $\tilde A_{\Phi}=\tilde A_{\Phi}^{a}T^{a}$ | The connection of a category and its generators; absent here |
+| $\tilde A_{\Phi}=\sum_{a}\tilde A_{\Phi,a}T_{a}$ | The connection of a category and its generators; absent here |
 | $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$ | The strong rung as a stabiliser of a line in the rung above |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | The biquaternion norm; a property of the algebra, hence rung-independent |
 | $\mathrm{U}(1)\cdot SL(2,\mathbb{C})=\{\tilde Q:\lvert\langle\tilde Q\rangle_{\natural}\rvert=1\}$ | The norm's unit group; the arena, present identically at every rung |

@@ -8,20 +8,20 @@
 
 **One structural fact makes all of this elementary, and it is worth stating before anything is computed: every one of the fifteen arrays squares to a diagonal matrix.** Fourteen of them square to a scalar multiple of a rank-two projector, and the corner squares to a diagonal with two distinct values. **Because the square is diagonal, the exponential is a two-term formula, and no eigen-decomposition is ever needed.**
 
-**What this article establishes that the two companions do not state.** The fifteen rotors are fifteen one-parameter circles, and **the six arrays $T^{L}_{a}$, $T^{R}_{a}$ are not a sixteenth family**: each of them is a half-sum of two of these circles, and its rotor is a product of two of the rotors printed here, exactly and not approximately. **So the half angle is not a feature of this model's bosons.** It is what a rotation looks like when it is read in a basis half way between two rotors, and §*Where the Half Angle Comes From* shows the composition in both directions.
+**What this article establishes that the two companions do not state.** The fifteen rotors are fifteen one-parameter circles, and **the six arrays $T_{L,a}$, $T_{R,a}$ are not a sixteenth family**: each of them is a half-sum of two of these circles, and its rotor is a product of two of the rotors printed here, exactly and not approximately. **So the half angle is not a feature of this model's bosons.** It is what a rotation looks like when it is read in a basis half way between two rotors, and §*Where the Half Angle Comes From* shows the composition in both directions.
 
 ## Conventions
 
 **The names and the basis are the construction article's, and nothing is renamed here.** The order is not the construction article's. **The twelve real arrays come first and the nine complex ones second, because that split is the eigenspace decomposition of one involution of $\mathfrak{su}(4)$ and not a choice of presentation**: complex conjugation on $\mathfrak{su}(4)$ is minus transpose, its fixed set is $\mathfrak{so}(4)$, the six-dimensional algebra of the real quartet, and its other eigenspace is nine-dimensional. [The Relation between $\mathfrak{su}(4)$ and $\mathfrak{so}(4)$](../articles_internal/structures/structure-SU4-SO4-relations.html) proves the decomposition, counts it, and answers the objection that the construction article's pairing $\{A_{jk},iS_{jk}\}$ is more economical. **That pairing is more economical by one sentence and weaker by one argument**, since it puts one leg in each eigenspace.
 
 $$
-\bigl(A_{tx},A_{ty},A_{tz},A_{xy},A_{xz},A_{yz},\ iS_{tx},iS_{ty},iS_{tz},iS_{xy},iS_{xz},iS_{yz},\ iD,d_{2},d_{3},\ T^{L}_{x},T^{L}_{y},T^{L}_{z},T^{R}_{x},T^{R}_{y},T^{R}_{z}\bigr),
+\bigl(A_{tx},A_{ty},A_{tz},A_{xy},A_{xz},A_{yz},\ iS_{tx},iS_{ty},iS_{tz},iS_{xy},iS_{xz},iS_{yz},\ iD,d_{2},d_{3},\ T_{L,x},T_{L,y},T_{L,z},T_{R,x},T_{R,y},T_{R,z}\bigr),
 $$
 
 **in the basis $(e_{t},e_{x},e_{y},e_{z})$**, with $A_{jk}=E_{jk}-E_{kj}$ the real plane, $iS_{jk}=i(E_{jk}+E_{kj})$ the imaginary plane, $D=\operatorname{diag}(-3,1,1,1)$, $d_{2}=i\operatorname{diag}(0,1,-1,0)$, $d_{3}=i\operatorname{diag}(0,0,1,-1)$, and
 
 $$
-T^{L}_{a}=\tfrac12 L_{\vec e_{a}},\qquad T^{R}_{a}=\tfrac12 R_{\vec e_{a}} ,
+T_{L,a}=\tfrac12 L_{\vec e_{a}},\qquad T_{R,a}=\tfrac12 R_{\vec e_{a}} ,
 $$
 
 **with $L$ and $R$ the left and right multiplication by the unit $\vec e_{a}$.** The matrices are printed in [the detail article](the-15-axf-matrices-of-the-bosons-in-detail.html) and are not reprinted except where a rotor needs one.
@@ -56,11 +56,11 @@ $$
 | imaginary planes $iS_{jk}$ | $6$ | $-\bigl(E_{jj}+E_{kk}\bigr)$ | $1$ | $-2$ |
 | spatial diagonals $d_{2},d_{3}$ | $2$ | $-\bigl(E_{jj}+E_{kk}\bigr)$ | $1$ | $-2$ |
 | corner $iD$ | $1$ | $-\operatorname{diag}(9,1,1,1)$ | $3$ on $e_{t}$, $1$ on the triple | $-12$ |
-| the halves $T^{L}_{a},T^{R}_{a}$ | $6$ | $-\tfrac14\mathbb{1}$ | $\tfrac12$ | $-1$ |
+| the halves $T_{L,a},T_{R,a}$ | $6$ | $-\tfrac14\mathbb{1}$ | $\tfrac12$ | $-1$ |
 
 **The corner is the one array whose square is not a scalar multiple of a projector, and it is handled as two blocks of the same formula**: $\omega=3$ on the lepton line and $\omega=1$ on the three spatial lines. **That is the whole of its exceptional treatment**, and the two-block reading is what produces the four phases rather than two.
 
-**The half in $T^{L}_{a}=\tfrac12L_{\vec e_{a}}$ is exactly the half angle in its rotor.** It is the only place where the parameter and the turned angle differ, **and it belongs to a composite and not to a generator**: the model's fifteen have no half angle, because none of them is half of another. **A reader who expects $\theta$ and finds $\theta/2$ has found the $\tfrac12$ of a basis that is not this model's.**
+**The half in $T_{L,a}=\tfrac12L_{\vec e_{a}}$ is exactly the half angle in its rotor.** It is the only place where the parameter and the turned angle differ, **and it belongs to a composite and not to a generator**: the model's fifteen have no half angle, because none of them is half of another. **A reader who expects $\theta$ and finds $\theta/2$ has found the $\tfrac12$ of a basis that is not this model's.**
 
 **The formula was checked against a Taylor series at $\theta=0.37$ for all fifteen arrays, maximum deviation $9.3\times10^{-16}$.** The check is one line of arithmetic per family and it is in the table at the end.
 
@@ -176,10 +176,10 @@ $$
 
 ## Where the Half Angle Comes From
 
-**The composite $T^{L}_{x}$ squares to $-\tfrac14\mathbb{1}$, so its rotor is a half-angle rotation of two planes at once. It is printed here to show that nothing in it is new.**
+**The composite $T_{L,x}$ squares to $-\tfrac14\mathbb{1}$, so its rotor is a half-angle rotation of two planes at once. It is printed here to show that nothing in it is new.**
 
 $$
-\exp\bigl(\theta T^{L}_{x}\bigr)=\mathbb{1}\cos\frac{\theta}{2}+2\,T^{L}_{x}\sin\frac{\theta}{2}
+\exp\bigl(\theta T_{L,x}\bigr)=\mathbb{1}\cos\frac{\theta}{2}+2\,T_{L,x}\sin\frac{\theta}{2}
 =
 \begin{pmatrix}
 \cos\frac{\theta}{2}&-\sin\frac{\theta}{2}&0&0\\
@@ -192,7 +192,7 @@ $$
 **and the two $2\times2$ blocks are identical**, which is the matrix form of "one generator, two planes, the same angle". The $tx$ plane and the $yz$ plane are turned together. **The right-handed partner turns the same $tx$ plane and the opposite $yz$ plane**,
 
 $$
-\exp\bigl(\theta T^{R}_{x}\bigr)=
+\exp\bigl(\theta T_{R,x}\bigr)=
 \begin{pmatrix}
 \cos\frac{\theta}{2}&-\sin\frac{\theta}{2}&0&0\\
 \sin\frac{\theta}{2}&\cos\frac{\theta}{2}&0&0\\
@@ -206,19 +206,19 @@ $$
 **The period is $4\pi$ in the parameter and $\pi$ in each plane, and the half-turn of the parameter is minus the identity.**
 
 $$
-\exp\bigl(2\pi T^{L}_{a}\bigr)=-\mathbb{1},
+\exp\bigl(2\pi T_{L,a}\bigr)=-\mathbb{1},
 \qquad
-\exp\bigl(4\pi T^{L}_{a}\bigr)=+\mathbb{1}.
+\exp\bigl(4\pi T_{L,a}\bigr)=+\mathbb{1}.
 $$
 
-**This is the one structural difference between the two kinds of rotor in the model.** A real plane returns to the identity after one turn of its parameter; a half takes two. **The reason is the factor $\tfrac12$ in $T^{L}_{a}=\tfrac12L_{\vec e_{a}}$, and the consequence is that the half's image circle is traversed twice by its parameter** — a statement about the map and not about the subgroup, which is a circle either way.
+**This is the one structural difference between the two kinds of rotor in the model.** A real plane returns to the identity after one turn of its parameter; a half takes two. **The reason is the factor $\tfrac12$ in $T_{L,a}=\tfrac12L_{\vec e_{a}}$, and the consequence is that the half's image circle is traversed twice by its parameter** — a statement about the map and not about the subgroup, which is a circle either way.
 
 **Two combinations of the triples are worth naming, because they are the real planes in disguise.**
 
 $$
-T^{L}_{x}+T^{R}_{x}=\begin{pmatrix}0&-1&0&0\\1&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix}=-A_{tx},
+T_{L,x}+T_{R,x}=\begin{pmatrix}0&-1&0&0\\1&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix}=-A_{tx},
 \qquad
-T^{L}_{x}-T^{R}_{x}=\begin{pmatrix}0&0&0&0\\0&0&0&0\\0&0&0&-1\\0&0&1&0\end{pmatrix}=-A_{yz}.
+T_{L,x}-T_{R,x}=\begin{pmatrix}0&0&0&0\\0&0&0&0\\0&0&0&-1\\0&0&1&0\end{pmatrix}=-A_{yz}.
 $$
 
 **The sum turns the leptoquark plane and the difference turns the spatial plane**, and that is the whole content of the vector-and-axial split in this basis. **One bracket then turns these two displays into a statement about rotors, which is the next section.**
@@ -228,33 +228,33 @@ $$
 **A real plane is a sum of two composites, and the two commutation classes of $\mathfrak{so}(4)$ commute.** The identity below is what makes the half angle disappear when it is added to itself.
 
 $$
-A_{ta}=-\bigl(T^{L}_{a}+T^{R}_{a}\bigr),
+A_{ta}=-\bigl(T_{L,a}+T_{R,a}\bigr),
 \qquad
-A_{bc}=-\bigl(T^{L}_{a}-T^{R}_{a}\bigr)\ \ \text{with }(a,b,c)\ \text{cyclic},
+A_{bc}=-\bigl(T_{L,a}-T_{R,a}\bigr)\ \ \text{with }(a,b,c)\ \text{cyclic},
 \qquad
-\bigl[T^{L}_{a},\,T^{R}_{b}\bigr]=0 .
+\bigl[T_{L,a},\,T_{R,b}\bigr]=0 .
 $$
 
 **Because the two factors commute, the exponential of the sum is the product of the exponentials with no correction term.**
 
 $$
-\exp\bigl(\theta A_{ta}\bigr)=\exp\bigl(-\theta T^{L}_{a}\bigr)\exp\bigl(-\theta T^{R}_{a}\bigr),
+\exp\bigl(\theta A_{ta}\bigr)=\exp\bigl(-\theta T_{L,a}\bigr)\exp\bigl(-\theta T_{R,a}\bigr),
 \qquad
-\exp\bigl(\theta A_{bc}\bigr)=\exp\bigl(-\theta T^{L}_{a}\bigr)\exp\bigl(+\theta T^{R}_{a}\bigr)
+\exp\bigl(\theta A_{bc}\bigr)=\exp\bigl(-\theta T_{L,a}\bigr)\exp\bigl(+\theta T_{R,a}\bigr)
 $$
 
 **and the arithmetic that makes this a real rotation is the arithmetic of half angles.** Each factor turns its plane by $\theta/2$; the two factors turn the same plane when they are summed and opposite planes when they are subtracted; **so the sum turns one plane by $\theta/2+\theta/2=\theta$ and leaves the other alone, and the difference does the reverse.** That is why a half has period $4\pi$ and a real plane has period $2\pi$: the real plane is two half-turns added.
 
 **The six identities, with the coefficients, checked by direct multiplication.** The sign pattern reverses for $A_{xz}$ because the cyclic order $(a,b,c)$ runs $(x,y,z)$ and $A_{xz}$ is the reversed orientation of $A_{zx}$; **that one reversal is the only place in the six where a plus sign appears outside the bracket.**
 
-| real plane | as a pair | coefficient of $T^{L}$ | coefficient of $T^{R}$ |
+| real plane | as a pair | coefficient of $T_{L}$ | coefficient of $T_{R}$ |
 | --- | --- | --- | --- |
-| $A_{tx}$ | $-(T^{L}_{x}+T^{R}_{x})$ | $-1$ | $-1$ |
-| $A_{ty}$ | $-(T^{L}_{y}+T^{R}_{y})$ | $-1$ | $-1$ |
-| $A_{tz}$ | $-(T^{L}_{z}+T^{R}_{z})$ | $-1$ | $-1$ |
-| $A_{yz}$ | $-(T^{L}_{x}-T^{R}_{x})$ | $-1$ | $+1$ |
-| $A_{xz}$ | $+\,(T^{L}_{y}-T^{R}_{y})$ | $+1$ | $-1$ |
-| $A_{xy}$ | $-(T^{L}_{z}-T^{R}_{z})$ | $-1$ | $+1$ |
+| $A_{tx}$ | $-(T_{L,x}+T_{R,x})$ | $-1$ | $-1$ |
+| $A_{ty}$ | $-(T_{L,y}+T_{R,y})$ | $-1$ | $-1$ |
+| $A_{tz}$ | $-(T_{L,z}+T_{R,z})$ | $-1$ | $-1$ |
+| $A_{yz}$ | $-(T_{L,x}-T_{R,x})$ | $-1$ | $+1$ |
+| $A_{xz}$ | $+\,(T_{L,y}-T_{R,y})$ | $+1$ | $-1$ |
+| $A_{xy}$ | $-(T_{L,z}-T_{R,z})$ | $-1$ | $+1$ |
 
 **Both the algebra and the rotor identity were verified for all six at two parameter values**, $\theta=0.37$ and $\theta=1.1$, to $10^{-9}$.
 
@@ -294,10 +294,10 @@ $$
 | the centrality ladder | the parameter at which each family is central | $2\pi$ for the fourteen, $k\tfrac{\pi}{2}$ for the corner, $2k\pi$ for the six |
 | the spatial diagonals | $\exp(\theta d_{2})$, $\exp(\theta d_{3})$ | $(1,e^{i\theta},e^{-i\theta},1)$, $(1,1,e^{i\theta},e^{-i\theta})$ |
 | the torus | $\exp(\alpha iD+\beta d_{2}+\gamma d_{3})$ | four phases, one relation |
-| the halves' square | $G^{2}$ for $T^{L}_{a},T^{R}_{a}$ | $-\tfrac14\mathbb{1}$ |
+| the halves' square | $G^{2}$ for $T_{L,a},T_{R,a}$ | $-\tfrac14\mathbb{1}$ |
 | the halves' period | $\exp(2\pi T)$, $\exp(4\pi T)$ | $-\mathbb{1}$, $+\mathbb{1}$ |
-| the halves' bracket | $[T^{L}_{x},T^{R}_{x}]$ | $0$ |
-| the sum and the difference | $T^{L}_{x}\pm T^{R}_{x}$ | $-A_{tx}$, $-A_{yz}$ |
+| the halves' bracket | $[T_{L,x},T_{R,x}]$ | $0$ |
+| the sum and the difference | $T_{L,x}\pm T_{R,x}$ | $-A_{tx}$, $-A_{yz}$ |
 | the rotor identity | $\exp(\theta A_{ta})$ against the product | exact at $\theta=0.37$ and $1.1$ |
 | the rank | the fifteen as $4\times4$ arrays | $15$ |
 
@@ -309,7 +309,7 @@ $$
 
 **The corner is the only rotor that is ever central, and it is central four times a turn with values $i^{k}$.** That is the rotor-side reading of the corpus's "$B-L$'s eigenvalue is fixed at every scale" — the array is untouched, while the charge it names is broken at the restructuring — and the display reproduces the charge-quantisation article's relative phase $N\theta$ without being copied from it.
 
-**The article's one new result is the direction of the half angle.** $A_{ta}=-(T^{L}_{a}+T^{R}_{a})$ and $A_{bc}=-(T^{L}_{a}-T^{R}_{a})$, the two triples commute, so the exponentials factorise exactly and the half angles of two composites add to the full angle of a real plane. **Fifteen circles, and six composites that are not circles of the model** — which is why a composite takes two turns of its parameter to return while a real plane takes one, and why the model's bosons have no half angle at all.
+**The article's one new result is the direction of the half angle.** $A_{ta}=-(T_{L,a}+T_{R,a})$ and $A_{bc}=-(T_{L,a}-T_{R,a})$, the two triples commute, so the exponentials factorise exactly and the half angles of two composites add to the full angle of a real plane. **Fifteen circles, and six composites that are not circles of the model** — which is why a composite takes two turns of its parameter to return while a real plane takes one, and why the model's bosons have no half angle at all.
 
 ## Summary of Notation
 
@@ -319,7 +319,7 @@ $$
 | $G_{a}$ | One of the fifteen arrays, anti-hermitian |
 | $\omega$ | The frequency in $G^{2}=-\omega^{2}P$; $1$ or $\tfrac12$ or, for the corner, $3$ and $1$ |
 | $P$ | The projector in $G^{2}=-\omega^{2}P$ |
-| $T^{L}_{a},T^{R}_{a}$ | $\tfrac12L_{\vec e_{a}}$ and $\tfrac12R_{\vec e_{a}}$ |
+| $T_{L,a},T_{R,a}$ | $\tfrac12L_{\vec e_{a}}$ and $\tfrac12R_{\vec e_{a}}$ |
 | $A_{ta},A_{bc}$ | The real planes, which are minus the sum and minus the difference of the two halves |
 | $iS_{jk}$ | The imaginary plane |
 | $iD$, $d_{2}$, $d_{3}$ | The corner and the two spatial diagonals |

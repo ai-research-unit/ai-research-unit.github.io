@@ -24,7 +24,7 @@ $$
 
 ## The Theta Term
 
-**What it is.** $\theta_{\mathrm{QCD}}G^a_{\mu\nu}\tilde G^{a\mu\nu}$, a dimension-four invariant of the unbroken group.
+**What it is.** $\theta_{\mathrm{QCD}}\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, a dimension-four invariant of the unbroken group.
 
 **Why it has no row.** $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
 
@@ -85,7 +85,7 @@ None of the six changes the count. The list has forty-nine rows, and each of the
 
 | Symbol | Meaning |
 |---|---|
-| $G^a_{\mu\nu}\tilde G^{a\mu\nu}$ | The theta term, a total derivative |
+| $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ | The theta term, a total derivative |
 | Faddeev–Popov fields | The ghosts, a gauge-fixing determinant |
 | $\bar\nu^c_L\nu_L$ | The Majorana bilinear, dimension three |
 | $-\varpi_{\mathrm{cpl}}v^4/4$ | The vacuum energy density |

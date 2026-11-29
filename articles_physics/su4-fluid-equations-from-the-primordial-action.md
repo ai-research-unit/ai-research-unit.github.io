@@ -22,7 +22,7 @@ This article supplies the missing reading, and it is exact rather than analogica
 
 **The conventions are the Lagrangian article's, restated so that every sign on this page is checkable from it alone.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the coordinates are $R_{\imath}$, all indices are low, the measure is $d^4r$, and every contraction carries its weight: $\sum_{\imath}\varepsilon_{\imath}$ with $\varepsilon_{\imath}=(1,-1,-1,-1)$.
 
-The algebra and the generators. $t_{a}$, $a=1,\dots,15$, are the normalised Hermitian generators with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; the printed anti-Hermitian arrays $G_{a}$ and the integer rotation $A_{j}=\sum_{k}M_{k}-2M_{j}$ are what the normalisation is computed from and never what a coefficient is read off. The bracket is $[t_{a},t_{b}]=i\sum_{c}\varepsilon_{c}\sum_{c} F_{c,ab}t_{c}$, with $F$ totally antisymmetric.
+The algebra and the generators. $t_{a}$, $a=1,\dots,15$, are the normalised Hermitian generators with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; the printed anti-Hermitian arrays $G_{a}$ and the integer rotation $A_{j}=\sum_{k}M_{k}-2M_{j}$ are what the normalisation is computed from and never what a coefficient is read off. The bracket is $[t_{a},t_{b}]=i\sum_{c}\varepsilon_{c} F_{c,ab}t_{c}$, with $F$ totally antisymmetric.
 
 The connection and the curvature. $A_{\imath}=\sum_{a}A_{a,\imath}t_{a}$ Hermitian, the covariant derivative $D_{\imath}=\partial_{\imath}-ig_{4}A_{\imath}$, and
 
@@ -139,7 +139,7 @@ The middle expression is manifestly the adjoint commutator $\sum_{\imath}\vareps
 
 **What happens below $M_{\mathrm{VR}}$.** The residual algebra is nine-dimensional: its generators are the nine that commute with the vacuum $P_{0}$, and their action on the chart leaves the degenerate pairs alone. **The charge returns when the residual algebra does**, and its count is the count of generators the condensate does not move — nine, which the same table gives.
 
-**The objection.** *A conservation law that fails is not a conservation law, so the fluid has no continuity equation at all.* It has one, and it is covariant: $\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{a,\imath}=0$ holds **on shell** — it is the covariant divergence of the Yang–Mills equation, not an off-shell identity (the off-shell identity is $D_{\jmath}D_{\imath}\mathbb{F}^{\imath\jmath}=0$). **What fails is the ordinary version — which is what a fluid's continuity equation usually is** — and no exchange-free component exists.
+**The objection.** *A conservation law that fails is not a conservation law, so the fluid has no continuity equation at all.* It has one, and it is covariant: $\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{a,\imath}=0$ holds **on shell** — it is the covariant divergence of the Yang–Mills equation, not an off-shell identity (the off-shell identity is $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}D_{\jmath}D_{\imath}\mathbb{F}_{\imath\jmath}=0$). **What fails is the ordinary version — which is what a fluid's continuity equation usually is** — and no exchange-free component exists.
 
 ## Helmholtz Fails Covariantly Only
 

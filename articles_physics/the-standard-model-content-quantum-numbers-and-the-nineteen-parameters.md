@@ -113,7 +113,7 @@ $$
 
 The first is the triplet condition, the second the weak condition, the third the gravitational condition and the fourth the cubic condition. The fifth condition, $SU(3)_c^3$, vanishes identically: the triplet content of the quarks is vector-like, and $2A(3)-A(3)-A(3)=0$ for the cubic triplet coefficient $A(3)$.
 
-**The sign of the right-handed terms.** The three minus signs in front of $Y_u$, $Y_d$ and $Y_e$ are the table's values. A right-handed field written as a left-handed conjugate reverses its hypercharge, so the same four conditions in the conjugate variables $Y^{\mathrm c}_u=-Y_u$, $Y^{\mathrm c}_d=-Y_d$, $Y^{\mathrm c}_e=-Y_e$ carry plus signs throughout, and mixing the two writings gives a sum that does not vanish. [The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html) states both forms and the arithmetic of the mixture.
+**The sign of the right-handed terms.** The three minus signs in front of $Y_u$, $Y_d$ and $Y_e$ are the table's values. A right-handed field written as a left-handed conjugate reverses its hypercharge, so the same four conditions in the conjugate variables $Y_{\mathrm c}_u=-Y_u$, $Y_{\mathrm c}_d=-Y_d$, $Y_{\mathrm c}_e=-Y_e$ carry plus signs throughout, and mixing the two writings gives a sum that does not vanish. [The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html) states both forms and the arithmetic of the mixture.
 
 **The reduction.** The three linear equations solve for three of the five hypercharges in terms of the two quark hypercharges. With $a=Y_u$ and $b=Y_d$ they give
 

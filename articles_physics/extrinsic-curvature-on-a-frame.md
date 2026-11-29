@@ -111,7 +111,7 @@ This is the part worth writing down, because it is where a transcription would g
 **The naive divergence is wrong twice over.** For a leg $Nn_{a}$,
 
 $$
-\nabla_{a}(Nn^{a})=N\,\sum_{a}\varepsilon_{a}\nabla_{a} n_{a}+\sum_{a}\varepsilon_{a}n_{a} \partial_{a}N=N K+\partial_{n}N,
+\sum_{a}\varepsilon_{a}\nabla_{a}(Nn_{a})=N\,\sum_{a}\varepsilon_{a}\nabla_{a} n_{a}+\sum_{a}\varepsilon_{a}n_{a} \partial_{a}N=N K+\partial_{n}N,
 $$
 
 so the divergence of the unnormalised leg is neither the trace nor a multiple of it: it is $N K$ plus the normal derivative of the lapse. Dividing by $N$ leaves $K+\partial_{n}\ln N$, which is still wrong by an additive term.

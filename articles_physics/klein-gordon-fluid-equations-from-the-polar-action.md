@@ -48,7 +48,7 @@ summed over the four slots with the metric signs $\varepsilon_{\imath}$.
 
 **The two terms, and what each can do.** The kinetic term is quadratic in the bracket, so it is second order in the parameters and supplies the metric. The mass term is algebraic, so it supplies no metric and only a potential. That split is the whole of the difference from the Schrödinger rung, where the kinetic term is first order and the Hessian is degenerate.
 
-**The metric.** Written in parameters the kinetic term is a quadratic form $\tfrac12 G^{ab}(q)\partial_{\imath}q_a\partial_{\imath}q_b$ with $G$ built from the frame. The rapidity enters it twice: as $\cosh\theta_{\mathrm{rpd}}$ on the four squares and as $\sinh\theta_{\mathrm{rpd}}$ on two cross terms. The two identities that make it invertible are $\cosh^{2}-\sinh^{2}=1$ and the transversality of the boost axis, and the Legendre transform is regular for that reason.
+**The metric.** Written in parameters the kinetic term is a quadratic form $\tfrac12\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}(q)\partial_{\imath}q_{a}\partial_{\imath}q_{b}$ with $G$ built from the frame. The rapidity enters it twice: as $\cosh\theta_{\mathrm{rpd}}$ on the four squares and as $\sinh\theta_{\mathrm{rpd}}$ on two cross terms. The two identities that make it invertible are $\cosh^{2}-\sinh^{2}=1$ and the transversality of the boost axis, and the Legendre transform is regular for that reason.
 
 **The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$. The metric collapses to $(1,\varrho^{2})$ in the scale and the phase, the cross terms vanish, and the action is Madelung's with a mass,
 

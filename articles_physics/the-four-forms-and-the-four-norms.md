@@ -125,7 +125,7 @@ The table separates the four by their letter, their bracket, the product under $
 
 The four forms are the scalar parts of the four general products, and the eight remaining operations of *Symmetric and Antisymmetric Decomposition of the Four General Products* add none. A symmetric part keeps the scalar part of its general product, and an antisymmetric part loses it.
 
-Lemma. For a general product $f$ with parts $f^{\mathrm s}$ and $f^{\mathrm a}$, $\mathrm{Sc}\,f^{\mathrm s}=\mathrm{Sc}\,f$ and $\mathrm{Sc}\,f^{\mathrm a}=0$.
+Lemma. For a general product $f$ with parts $f_{\mathrm s}$ and $f_{\mathrm a}$, $\mathrm{Sc}\,f_{\mathrm s}=\mathrm{Sc}\,f$ and $\mathrm{Sc}\,f_{\mathrm a}=0$.
 
 *Proof.* For the two bilinear families the scalar part is symmetric, $\mathrm{Sc}\,f(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}\,f(\tilde Q_2,\tilde Q_1)$, so the half-sum equals $\mathrm{Sc}\,f$ and the half-difference vanishes. For the two sesquilinear families the exchange is the conjugate transpose, and the value it pairs with $f(\tilde Q_1,\tilde Q_2)$ has the same scalar part, $\mathrm{Sc}\,\overline{f(\tilde Q_2,\tilde Q_1)}=\mathrm{Sc}\,f(\tilde Q_1,\tilde Q_2)$. The half-sum therefore keeps the scalar part, and the half-difference kills it.
 

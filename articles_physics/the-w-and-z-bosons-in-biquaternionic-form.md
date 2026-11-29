@@ -43,7 +43,7 @@ The W fields are charged under the electromagnetic subgroup and the physical cha
 $$
 W^\pm_{\imath}=\frac{1}{\sqrt{2}}\left(W_{\imath 1}\mp i W_{\imath 2}\right),
 \qquad
-W^-_{\imath}=(W^+_{\imath})^\dagger ,
+W_{-,\imath}=(W_{+,\imath})^\dagger ,
 $$
 with electric charge $\pm1$. The two neutral fields mix through the **Weinberg angle** $\theta_W$,
 $$
@@ -109,7 +109,7 @@ v_f=T_{3f}-2Q_f\sin^2\theta_W ,
 $$
 the axial and vector couplings of the fermion $f$ to the Z; the measured left–right and forward–backward asymmetries, and the Z partial widths, determine the products $a_fv_f$, $v_f^2+a_f^2$ and hence an **effective** mixing angle at the Z pole,
 $$
-\sin^2\theta^{\rm eff}_{\rm lept}=0.23148\pm0.00016 ,
+\sin^2\theta_{\rm eff}_{\rm lept}=0.23148\pm0.00016 ,
 \qquad
 \sin^2\theta_{\mathrm{msb},W}(M_Z)=0.23122\pm0.00004 ,
 \qquad
@@ -139,9 +139,9 @@ A frame basis operator therefore carries each part of a field into the other, an
 
 The charged current interaction is
 $$
-\mathcal{L}_{\mathrm{cc}}=-\frac{g}{\sqrt{2}}\Big(\sum_{\imath} W^+_{\imath} J^{+}_{\imath}+\mathrm{h.c.}\Big),
+\mathcal{L}_{\mathrm{cc}}=-\frac{g}{\sqrt{2}}\Big(\sum_{\imath} W_{+,\imath} J_{+,\imath}+\mathrm{h.c.}\Big),
 \qquad
-J^+_{\imath}=\sum_{\text{doublets}}\mathrm{Sc}\Big(\tilde{Ξ}_{\mathrm u}^*\,i\,\big(i\vec e_{\imath}\,\tilde{Ξ}_{\mathrm d,\mathrm L}\,\vec e_{\mathrm{spt}(\imath)}\big)\vec e_x\Big),
+J_{+,\imath}=\sum_{\text{doublets}}\mathrm{Sc}\Big(\tilde{Ξ}_{\mathrm u}^*\,i\,\big(i\vec e_{\imath}\,\tilde{Ξ}_{\mathrm d,\mathrm L}\,\vec e_{\mathrm{spt}(\imath)}\big)\vec e_x\Big),
 $$
 with the sum running over the lepton and quark doublets with the appropriate quark mixing matrix, $\tilde{Ξ}_{\mathrm u}$ and $\tilde{Ξ}_{\mathrm d}$ the up and down members of a doublet, and $\tilde{Ξ}_{\mathrm d,\mathrm L}$ the $L$ part of the down field. The selection is what makes the coupling chiral: it is applied to the down field, so that of the two parts of that field only the $L$ one reaches the W. The neutral current interaction is
 $$
@@ -151,8 +151,8 @@ J_{Z\imath}=\sum_f\mathrm{Sc}\Big(f^{*}\,i\,\big(i\vec e_{\imath}\,(T_{3f}f_{\ma
 $$
 where $T_{3f}$ is the weak isospin of the fermion and $Q_f$ its electric charge. The bracket is the Z-pole combination of the previous section written on the two parts, $\tfrac12(v_f+a_f)f_{\mathrm L}+\tfrac12(v_f-a_f)f_{\mathrm R}$ with $v_f$ and $a_f$ the vector and axial couplings, so the two sections use one set of couplings. The coupling of the photon is $eQ_f$, with $Q_f=T_{3f}+Y_f$. The non-abelian structure produces the connection self-couplings, whose Lorentz structure is standard:
 $$
-\mathcal{L}_{3}=ig\cos\theta_W\Big[\big(W^+_{\imath\jmath}W^-_{\imath}-W^-_{\imath\jmath}W^+_{\imath}\big)Z_{\jmath}+W^+_{\imath} W^-_{\jmath} Z_{\imath\jmath}\Big]
-+ie\Big[\big(W^+_{\imath\jmath}W^-_{\imath}-W^-_{\imath\jmath}W^+_{\imath}\big)A_{\jmath}+W^+_{\imath} W^-_{\jmath} A_{\imath\jmath}\Big],
+\mathcal{L}_{3}=ig\cos\theta_W\Big[\big(W_{+,\imath\jmath}W_{-,\imath}-W_{-,\imath\jmath}W_{+,\imath}\big)Z_{\jmath}+W_{+,\imath} W_{-,\jmath} Z_{\imath\jmath}\Big]
++ie\Big[\big(W_{+,\imath\jmath}W_{-,\imath}-W_{-,\imath\jmath}W_{+,\imath}\big)A_{\jmath}+W_{+,\imath} W_{-,\jmath} A_{\imath\jmath}\Big],
 $$
 $$
 W^\pm_{\imath\jmath}=\frac{\partial W^\pm_{\jmath}}{\partial R_{\imath}}-\frac{\partial W^\pm_{\imath}}{\partial R_{\jmath}},
@@ -165,8 +165,8 @@ $$
 \mathcal{L}_{4}=-\frac{g^2}{4}\Big[\big(\sum_{a,\imath}W_{a,\imath} W_{a,\imath}\big)^2-\sum_{a,b}\big(\sum_{\imath} W_{a,\imath} W_{b,\imath}\big)^2\Big],
 $$
 $$
-=-\frac{g^2}{2}\Big[\big(\sum_{\imath} W^+_{\imath} W^-_{\imath}\big)^2-\big(\sum_{\imath} W^+_{\imath} W^+_{\imath}\big)\big(\sum_{\jmath} W^-_{\jmath} W^-_{\jmath}\big)\Big]
--g^2\Big[\big(\sum_{\imath} W^+_{\imath} W^-_{\imath}\big)\big(\sum_{\jmath} W_{3,\jmath} W_{3,\jmath}\big)-\big(\sum_{\imath} W^+_{\imath} W_{3,\imath}\big)\big(\sum_{\jmath} W^-_{\jmath} W_{3,\jmath}\big)\Big],
+=-\frac{g^2}{2}\Big[\big(\sum_{\imath} W_{+,\imath} W_{-,\imath}\big)^2-\big(\sum_{\imath} W_{+,\imath} W_{+,\imath}\big)\big(\sum_{\jmath} W_{-,\jmath} W_{-,\jmath}\big)\Big]
+-g^2\Big[\big(\sum_{\imath} W_{+,\imath} W_{-,\imath}\big)\big(\sum_{\jmath} W_{3,\jmath} W_{3,\jmath}\big)-\big(\sum_{\imath} W_{+,\imath} W_{3,\imath}\big)\big(\sum_{\jmath} W_{-,\jmath} W_{3,\jmath}\big)\Big],
 $$
 every index is summed where it is written, and the second form splits the first into the four-charged-W piece and the piece that carries the neutral field. Both forms were checked against the direct expansion of $-\tfrac14\sum_{a,\imath,\jmath}W_{a,\imath\jmath}W_{a,\imath\jmath}$ to machine precision. With $W_{3,\imath}=\cos\theta_W Z_{\imath}+\sin\theta_W A_{\imath}$ the second bracket gives the $WWZZ$ vertex with coefficient $-g^2\cos^2\theta_W$, the $WW\gamma\gamma$ vertex with $-g^2\sin^2\theta_W=-e^2$, and the $WWZ\gamma$ vertex with $-2g^2\sin\theta_W\cos\theta_W=-2eg\cos\theta_W$. Two features of the trilinear term are worth naming, because a compact writing of it loses one of them. The neutral field enters once through its field strength $Z_{\imath\jmath}$, not only through the derivative $\partial Z$: the two are different tensors, and only the antisymmetric one reproduces the vertex that the field strength $W_{\imath\jmath a}$ generates — with the bare derivative the identity fails. And the photon couples with $e=g\sin\theta_W$, the same structure constants reduced by the mixing, so the $WW\gamma$ vertex is the $Z$ vertex with $\cos\theta_W$ replaced by $\sin\theta_W$ and the neutral field by the photon. The vertices are of the same $f_{abc}$ type as the ones the framework's non-abelian structure supplies; this is the part of the electroweak sector that the algebra reaches without qualification.
 
@@ -248,7 +248,7 @@ A massive vector has three polarizations, and the third — the longitudinal mod
 
 ## The Currents and the Vector-Like Obstruction
 
-The charged current interaction is chiral: the W couples to $J^{+}_{\imath}$ of §*The Currents and the Self-Couplings*, which reads the down field on its $L$ part only, and the neutral current has the parity-violating combination $T_{3f}f_{\mathrm L}-Q_f\sin^2\theta_W\,f$. The framework's connection action on the algebra is the adjoint action, which is real and preserves the sector: it acts on the material sector as a rotation, and it is a difference of a left multiplication and a right multiplication by the same Cartan unit, each of which keeps the letter, so it acts on the two parts of a field alike. The companion article *Chiral Fermions in the Biquaternion Framework* shows that a symmetry group drawn from the centre acts as a scalar and is therefore vector-like, and that chirality requires a non-central action. The non-central actions the framework possesses are the adjoint action on the material sector and left multiplication on the algebra; the adjoint is real, and left multiplication keeps the letter, so it carries an $L$ part and an $R$ part the same way; neither produces the asymmetric assignment the W requires. Two possibilities are recorded in the companion and are not resolved here: a chiral action built on a module that is not the material sector, and a real structure that pairs the two chiralities. Neither is supplied by the algebra as it stands. The result for the vector bosons is that the framework transcribes the charged and neutral currents but does not derive their chirality.
+The charged current interaction is chiral: the W couples to $J_{+,\imath}$ of §*The Currents and the Self-Couplings*, which reads the down field on its $L$ part only, and the neutral current has the parity-violating combination $T_{3f}f_{\mathrm L}-Q_f\sin^2\theta_W\,f$. The framework's connection action on the algebra is the adjoint action, which is real and preserves the sector: it acts on the material sector as a rotation, and it is a difference of a left multiplication and a right multiplication by the same Cartan unit, each of which keeps the letter, so it acts on the two parts of a field alike. The companion article *Chiral Fermions in the Biquaternion Framework* shows that a symmetry group drawn from the centre acts as a scalar and is therefore vector-like, and that chirality requires a non-central action. The non-central actions the framework possesses are the adjoint action on the material sector and left multiplication on the algebra; the adjoint is real, and left multiplication keeps the letter, so it carries an $L$ part and an $R$ part the same way; neither produces the asymmetric assignment the W requires. Two possibilities are recorded in the companion and are not resolved here: a chiral action built on a module that is not the material sector, and a real structure that pairs the two chiralities. Neither is supplied by the algebra as it stands. The result for the vector bosons is that the framework transcribes the charged and neutral currents but does not derive their chirality.
 
 The electromagnetic current is a different case, and it is reached. The unbroken generator of the electroweak group is $Ϙ=T_3+Y$, its connection is the photon, and the coupling is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The abelian minimal coupling of the companion articles is the central phase, and the photon is the massless central-material combination. The framework reaches the photon exactly; it reaches the Z as a massive neutral material vector with a mixing angle that is imported; and it reaches the W as a massive charged adjoint excitation with a mass and a chiral coupling that are imported.
 
@@ -376,7 +376,7 @@ e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W ,
 $$
 all hold in the standard theory and were verified as identities with the standard inputs ($v=3.9449\times10^{-8}$ J from $G_F$); the measured masses, $M_W=1.4329\times10^{-25}$ kg and $M_Z=1.6256\times10^{-25}$ kg, differ from the tree-level expressions by the radiative correction. The framework's abelian Higgs mechanism gives a mass $M_A=\kappa v$ to the central direction, and the Stueckelberg mechanism gives an invariant mass to the abelian direction without a potential; neither reaches the charged W's, because the framework's scalar is central and its covariant kinetic term carries no adjoint action on the charged directions. An adjoint scalar would give a mass of order $gv$, not $gv/2$; the observed factor of one-half requires the doublet, that is a Lorentz scalar in the fundamental of the compact factor, and the algebra's Lorentz-scalar carriers hold only the singlet and the adjoint, so the doublet is not available.
 
-The charged current is chiral, $J^{+}_{\imath}$ of §*The Currents and the Self-Couplings*, which reads the down field on its $L$ part only, and the framework's connection actions — the central phase, the adjoint action on the material sector, and left multiplication — are vector-like, so none of them supplies the asymmetric assignment; the companion article on chiral fermions establishes the obstruction for a central action and records the non-central case as the open question. The W's mass and its chiral coupling are therefore imported, while its carrier, its charge, its polarizations and its self-couplings are supplied.
+The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Couplings*, which reads the down field on its $L$ part only, and the framework's connection actions — the central phase, the adjoint action on the material sector, and left multiplication — are vector-like, so none of them supplies the asymmetric assignment; the companion article on chiral fermions establishes the obstruction for a central action and records the non-central case as the open question. The W's mass and its chiral coupling are therefore imported, while its carrier, its charge, its polarizations and its self-couplings are supplied.
 
 ## Summary of Notation
 
@@ -404,7 +404,7 @@ The charged current is chiral, $J^{+}_{\imath}$ of §*The Currents and the Self-
 | $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ | Electromagnetic coupling |
 | $v=( \sqrt{2}G_F)^{-1/2}=3.9449\times10^{-8}$ J | Electroweak scale |
 | $M_A=\kappa v=\frac{2\pi ϙ\,v}{h}$ | Framework abelian mass from the central scalar |
-| $J^{+}_{\imath}=\sum_{\text{doublets}}\mathrm{Sc}\big(\tilde{Ξ}_{\mathrm u}^*\,i\,(i\vec e_{\imath}\tilde{Ξ}_{\mathrm d,\mathrm L}\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Charged current (chiral) |
+| $J_{+,\imath}=\sum_{\text{doublets}}\mathrm{Sc}\big(\tilde{Ξ}_{\mathrm u}^*\,i\,(i\vec e_{\imath}\tilde{Ξ}_{\mathrm d,\mathrm L}\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Charged current (chiral) |
 | $J_{Z\imath}=\sum_f\mathrm{Sc}\big(f^{*}\,i\,(i\vec e_{\imath}(T_{3f}f_{\mathrm L}-Q_f\sin^2\theta_Wf)\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Neutral current |
 | $\mathcal{L}_3\sim\kappa\sum_{a,b,c}f_{abc}(\partial\mathcal{A}_{\jmath a}/\partial R_{\imath}-\partial\mathcal{A}_{\imath a}/\partial R_{\jmath})\mathcal{A}_{\imath b}\mathcal{A}_{\jmath c}$, $\mathcal{L}_4\sim\kappa^2\sum_{a,b,c,d}f_{abe}f_{cde}\mathcal{A}_{\imath a}\mathcal{A}_{\jmath b}\mathcal{A}_{\imath c}\mathcal{A}_{\jmath d}$ | Trilinear and quartic self-couplings, derivative pair antisymmetrized |
 | $-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}-\tfrac12M^2\sum_{\imath} V_{\imath} V_{\imath}$ | Proca Lagrangian of a massive vector $V$; $\langle\tilde\nabla_\Phi,\tilde A_{\Phi}\rangle_{\natural}=0$ |

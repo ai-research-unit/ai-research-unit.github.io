@@ -34,7 +34,7 @@ $$
 
 ## The Obstruction and Its Resolution
 
-**The obstruction, restated in one line.** Under a gauge transformation the connection shifts by a derivative, $\delta A_\mu=\partial_\mu\alpha$, so $\delta(A_\mu A^\mu)=2A^\mu\partial_\mu\alpha$, which is not zero and is not a total derivative unless $\partial\cdot A=0$. A mass term therefore cannot be invariant.
+**The obstruction, restated in one line.** Under a gauge transformation the connection shifts by a derivative, $\delta A_\mu=\partial_\mu\alpha$, so $\delta(\sum_{\mu}\varepsilon_{\mu}A_{\mu}A_{\mu})=2\sum_{\mu}\varepsilon_{\mu}A_{\mu}\partial_{\mu}\alpha$, which is not zero and is not a total derivative unless $\partial\cdot A=0$. A mass term therefore cannot be invariant.
 
 **The resolution, restated in one line.** The mass term is not in the invariant Lagrangian. It is in the expansion of $-\sum_\mu(D_\mu H)^\dagger(D_\mu H)$ about $H=(0,(v+h)/\sqrt2)$, and the field that would have made it non-invariant — the Goldstone — has been removed by the gauge choice.
 
@@ -78,7 +78,7 @@ $$
 4. The constraint. The divergence of the Proca equation gives $\partial\cdot W=0$ for $M\ne0$.
 5. The polarisation count. $2\to3$ per massive vector, and the third is the eaten Goldstone.
 6. The ratio. $M_W^2/M_Z^2=\cos^2\theta_W$, recomputed from the two relations.
-7. The invariance test. $\delta(M^2W_\mu W^\mu)=2M^2W^\mu\partial_\mu\alpha\ne0$, so the piece is not invariant on its own.
+7. The invariance test. $\delta(M^2\sum_{\mu}\varepsilon_{\mu}W_{\mu}W_{\mu})=2M^2\sum_{\mu}\varepsilon_{\mu}W_{\mu}\partial_{\mu}\alpha\ne0$, so the piece is not invariant on its own.
 8. The audit's consistency. The two rows are absent from the unbroken list, which is why [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) excludes $V_\mu V_\mu$ for $\gamma$ and $G_a$ and admits it for $W$ and $Z$ only through the scalar kinetic term.
 9. The lineage. Both rows descend from $-\sum_\mu(D_\mu H)^\dagger(D_\mu H)$, as [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) tabulates.
 

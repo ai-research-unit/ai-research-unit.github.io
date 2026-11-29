@@ -38,7 +38,7 @@ $$
 
 and it therefore carries the term $\frac{2\pi iϙ}{h}\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ bilinear in the potential.
 
-The metric. The chart's kinetic term is $\tfrac12 G^{ab}(q)\partial q_a\partial q_b$ with $G$ field-dependent, of sigma-model type, and the eight parameters are its coordinates. $\nu_m=\frac{mc}{h}$, and the measure is $\mathrm{d}^{4}r$.
+The metric. The chart's kinetic term is $\tfrac12\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}(q)\partial q_{a}\partial q_{b}$ with $G$ field-dependent, of sigma-model type, and the eight parameters are its coordinates. $\nu_m=\frac{mc}{h}$, and the measure is $\mathrm{d}^{4}r$.
 
 **One warning, from the fluid article.** The scale $\varrho$ is the fluid's amplitude and not its density. Every fluid formula is homogeneous in it: the velocity and the vorticity are independent of $\varrho$ and the stress is quadratic in it. The density the fluid carries is the charge bilinear, and the two are different objects.
 

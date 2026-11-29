@@ -145,15 +145,15 @@ The Aharonov–Bohm statement and the fluxoid are the same identity read twice. 
 
 ## What the Coupling Does Not Change
 
-**Density, quantum potential and stress are untouched, and the reason is one type.** $\rho_{\mathrm{num}}=\varrho^{2}$ is the scale's; $Q$ is the scale's Laplacian; $\sigma^{Q}_{ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ is the scale's second derivatives. The connection is central imaginary, joins the phase bracket, and cannot reach the scale. So the stress identity of the free article holds verbatim, with the same tensor and the same force:
+**Density, quantum potential and stress are untouched, and the reason is one type.** $\rho_{\mathrm{num}}=\varrho^{2}$ is the scale's; $Q$ is the scale's Laplacian; $\sigma_{Q,ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ is the scale's second derivatives. The connection is central imaginary, joins the phase bracket, and cannot reach the scale. So the stress identity of the free article holds verbatim, with the same tensor and the same force:
 
 $$
-\partial_{j}\sigma^{Q}_{ij}=-\rho_{\mathrm{num}}\,\partial_{i}Q,
+\partial_{j}\sigma_{Q,ij}=-\rho_{\mathrm{num}}\,\partial_{i}Q,
 $$
 
 and the force it produces is the second term of the Euler equation and not the first.
 
-The equation of state remains absent, and for the same reason. $\sigma^{Q}_{ij}$ carries two derivatives of $\ln\rho_{\mathrm{num}}$, so no function of the density's value reproduces it; the coupling does not supply one, because a function of the field is not a function of the density.
+The equation of state remains absent, and for the same reason. $\sigma_{Q,ij}$ carries two derivatives of $\ln\rho_{\mathrm{num}}$, so no function of the density's value reproduces it; the coupling does not supply one, because a function of the field is not a function of the density.
 
 One sheet remains one sheet. The density is a norm, the equation is first order in time, and there is no sign to lose and no antiparticle in the data. The charged spin-zero fluid has two sheets and its charge density changes sign with the energy; here the charge density is $\varkappa\rho_{\mathrm{num}}$, its sign is the coupling's, and it is the same at every event of a solution.
 
@@ -218,7 +218,7 @@ The stress identity, the absence of an equation of state and the non-dissipativi
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | Density; invariant |
 | $\vec j=\rho_{\mathrm{num}}\vec v$ | Current; the charge current is $\varkappa\vec j$ |
 | $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; unchanged by the coupling |
-| $\sigma^{Q}_{ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | Quantum stress; unchanged by the coupling |
+| $\sigma_{Q,ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | Quantum stress; unchanged by the coupling |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | Vorticity; $\varkappa\vec B/m$ |
 | $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$ | Field strengths |
 | $\digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm{d}\vec l$ | Magnetic flux through a spanning surface |

@@ -17,9 +17,9 @@ $$
 **Both limits act on one row, and the row is the fermion's.** The general fermion line reduces in two steps, and the second is the one that deletes a term rather than correcting a coefficient:
 
 $$
-\bar\psi\bigl(i\slashed D-m\bigr)\psi
+\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi
 \;\xrightarrow{\ \hbar\to0\ }\;
-\bar\psi\bigl(i\slashed D-m\bigr)\psi\Big|_{\text{tree}}
+\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi\Big|_{\text{tree}}
 \;\xrightarrow{\ v/c\to0\ }\;
 \psi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi .
 $$

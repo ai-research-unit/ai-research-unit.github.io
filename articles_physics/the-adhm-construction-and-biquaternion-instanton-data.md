@@ -106,7 +106,7 @@ The dimension follows from counting the data, the constraints and the quotient �
 $$
 \boxed{\;\dim_{\mathbb R}\mathcal M_{\imath} = 8k ,
 \qquad
-\dim_{\mathbb R}\mathcal M_{\imath}^{\text{physical}} = 8k-3\;},
+\dim_{\mathbb R}\mathcal M_{\imath,\text{physical}} = 8k-3\;},
 $$
 
 the second after removing the three-dimensional global $SU(2)$ rotation that acts trivially on the physical configuration. Thus $k=1$ has the five moduli of the BPST solution — four translations and one dilatation — and $k=2$ has thirteen. The dimension count is a check on the construction, not a substitute for it: it says that the data can locally parametrise a space of the right size, and it fixes the count of collective coordinates that the semiclassical expansion integrates over.
@@ -170,7 +170,7 @@ $$
 
 modulo the $\mathrm{U}(k)$ action. The equations are the vanishing of a quaternionic moment map, and the quotient is the hyperkähler quotient $\mathcal M_{\imath}=\mu^{-1}(0)/\mathrm{U}(k)$.
 
-Counting data, constraints and redundancy gives $\dim_{\mathbb R}\mathcal M_{\imath}=8k$ in the framework's two-dimensional-module convention, with $\dim_{\mathbb R}\mathcal M_{\imath}^{\text{physical}}=8k-3$ after removing the global $SU(2)$; $k=1$ reproduces the five moduli of BPST. The minimal datum $B_1=B_2=0$, $I=(\rho,0)$, $J=(0,\rho)^T$ satisfies both ADHM equations exactly and reconstructs the BPST solution. The quaternionic line, the moment map and the quotient are the framework's own structures; the ADHM existence and completeness theorems and the reconstruction formula are standard results transcribed. The obstruction carried by the commutator $[B_1,B_2]$ is the interaction between instantons, and for $k>1$ it lives in the enlarged matrix carrier rather than in a single biquaternion.
+Counting data, constraints and redundancy gives $\dim_{\mathbb R}\mathcal M_{\imath}=8k$ in the framework's two-dimensional-module convention, with $\dim_{\mathbb R}\mathcal M_{\imath,\text{physical}}=8k-3$ after removing the global $SU(2)$; $k=1$ reproduces the five moduli of BPST. The minimal datum $B_1=B_2=0$, $I=(\rho,0)$, $J=(0,\rho)^T$ satisfies both ADHM equations exactly and reconstructs the BPST solution. The quaternionic line, the moment map and the quotient are the framework's own structures; the ADHM existence and completeness theorems and the reconstruction formula are standard results transcribed. The obstruction carried by the commutator $[B_1,B_2]$ is the interaction between instantons, and for $k>1$ it lives in the enlarged matrix carrier rather than in a single biquaternion.
 
 ## Summary of Notation
 

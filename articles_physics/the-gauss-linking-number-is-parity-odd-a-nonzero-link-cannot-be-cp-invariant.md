@@ -53,7 +53,7 @@ The corpus's $T$ reverses the time coordinate and the orientation of a worldline
 
 ### Charge Conjugation
 
-Charge conjugation is written on the element, $Q^{\mathrm c}=-e_y\bar Qe_y$, and it is conjugate-linear. It acts on the internal factor of the state. It does not act on the position element, and it therefore does not move a curve. The linking number is built from positions only, so $C$ leaves it fixed.
+Charge conjugation is written on the element, $Q_{\mathrm c}=-e_y\bar Qe_y$, and it is conjugate-linear. It acts on the internal factor of the state. It does not act on the position element, and it therefore does not move a curve. The linking number is built from positions only, so $C$ leaves it fixed.
 
 The one qualification is that $C$ reverses the scalar, so it reverses the sign of an overall complex phase. A linking number is real and integer, and has no phase to reverse.
 
@@ -126,7 +126,7 @@ That exclusion is narrow and it is cheap to state, and it is the reason the arti
 
 ## What the Algebra Supplies and What It Imports
 
-**Supplied by the algebra, and recomputed here.** Spatial inversion as the anti-automorphism $\tilde Q\mapsto\tilde Q^{\natural}$ and its action $\vec r\mapsto-\vec r$ on the material sector; charge conjugation as the conjugate-linear map $Q^{\mathrm c}=-e_y\bar Qe_y$ and its action on the internal factor alone; the position element whose difference carries the separation; and the Hopf-link value of the integral, reproduced to six places.
+**Supplied by the algebra, and recomputed here.** Spatial inversion as the anti-automorphism $\tilde Q\mapsto\tilde Q^{\natural}$ and its action $\vec r\mapsto-\vec r$ on the material sector; charge conjugation as the conjugate-linear map $Q_{\mathrm c}=-e_y\bar Qe_y$ and its action on the internal factor alone; the position element whose difference carries the separation; and the Hopf-link value of the integral, reproduced to six places.
 
 **Imported.** The Gauss integral as the definition of the integer; the theorem that it is invariant under deformation and takes integer values; and the identification of the sign of the integral with the orientation of the pair of curves. These are standard results of knot theory and of the topology of curves in three dimensions, and the corpus cites them rather than proves them.
 
@@ -153,7 +153,7 @@ The claim is narrow. Nothing here derives a link, predicts one, or assigns one t
 | $\mathbb{B}$, $\mathbb{B}_{\Phi}$ | the biquaternion algebra and its anti-Hermitian material sector | inherited |
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | quaternion basis, $\vec e_{\imath}^{2}=-e_t$ | inherited |
 | $\tilde Q^{\natural}$ | quaternion conjugation; on $\mathbb{B}_{\Phi}$ it fixes $i r'_{t}e_t$ and negates the vector part | inherited |
-| $Q^{\mathrm c}=-e_y\bar Qe_y$ | charge conjugation, conjugate-linear | inherited |
+| $Q_{\mathrm c}=-e_y\bar Qe_y$ | charge conjugation, conjugate-linear | inherited |
 | $\gamma_1,\gamma_2$ | the two oriented closed curves | standard |
 | $\vec r_1,\vec r_2$ | their position vectors in the carried manifold | standard |
 | $Q_{\mathrm{link}}(\gamma_1,\gamma_2)$ | Gauss linking number, the integral displayed above | inherited from the anyon article |
@@ -165,7 +165,7 @@ The claim is narrow. Nothing here derives a link, predicts one, or assigns one t
 - [Anyons and Braid Statistics in Biquaternionic Form](anyons-and-braid-statistics-in-biquaternionic-form.html) — the Gauss integral, the Hopf-link value, the braid group, and the use of the linking number as the exponent of the braiding phase.
 - [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) — closed curves in the material sector and the quantised circulation around a nodal line; the geometric setting the curves of this article live in.
 - [The Poincaré Group and the Biquaternion Frame](the-poincare-group-and-the-biquaternion-frame.html) — spatial inversion as the anti-automorphism $\tilde Q\mapsto\tilde Q^{\natural}$ and the statement that it lies outside the connected Lorentz group.
-- [Charge Conjugation and the Division Ring](charge-conjugation-and-the-division-ring-charged-neutral-and-truly-neutral-particles-in-biquaternionic-form.html) — the conjugate-linear form $Q^{\mathrm c}=-e_y\bar Qe_y$ and what charge conjugation acts on.
+- [Charge Conjugation and the Division Ring](charge-conjugation-and-the-division-ring-charged-neutral-and-truly-neutral-particles-in-biquaternionic-form.html) — the conjugate-linear form $Q_{\mathrm c}=-e_y\bar Qe_y$ and what charge conjugation acts on.
 - [The Theta Parameter and Strong CP in Biquaternionic Form](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html) — the parity-odd invariant $I_2$, the theta term, and the status of $\theta_{\mathrm{vac}}$ as a parameter.
 - [Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source](cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html) — the pointwise character of the algebra and the status of separation as a difference of two elements.
 - [The CPT Theorem in Biquaternionic Form](the-cpt-theorem-in-biquaternionic-form.html) — the discrete operations and the combination that the algebra preserves.

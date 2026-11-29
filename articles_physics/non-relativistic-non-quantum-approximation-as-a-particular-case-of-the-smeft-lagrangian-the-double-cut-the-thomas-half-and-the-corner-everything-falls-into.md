@@ -45,9 +45,9 @@ $$
 **The two limits act on one row, and the second is the one that deletes rather than corrects.**
 
 $$
-\bar\psi\bigl(i\slashed D-m\bigr)\psi
+\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi
 \;\xrightarrow{\ \hbar\to0\ }\;
-\bar\psi\bigl(i\slashed D-m\bigr)\psi\Big|_{\text{tree}}
+\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi\Big|_{\text{tree}}
 \;\xrightarrow{\ v/c\to0\ }\;
 \psi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi .
 $$
@@ -92,7 +92,7 @@ $$
 |---|---|---|
 | a four-component spinor, rows $13$–$24$ and $30$–$38$ | **one component**, the large one | the small component, hence the antiparticle |
 | four curvatures, rows $1$–$4$ | **one electrostatic term**, $\tfrac12(\nabla A_0)^{2}$ | $\mathbf A$, hence the magnetic field as a dynamical object and all radiation |
-| the loop sum, $\sum_{n}\varepsilon_{n}\sum_{n} \hbar_{n}\mathcal L_n$ | **struck** | $a_e$, the running, the Lamb shift, $h\to\gamma\gamma$ |
+| the loop sum, $\sum_{n}\varepsilon_{n} \hbar_{n}\mathcal L_n$ | **struck** | $a_e$, the running, the Lamb shift, $h\to\gamma\gamma$ |
 
 **The second collapse needs a qualification, and the qualification is the difference between two uses of a magnetic field.** The corner has **no dynamical magnetic field**: there is no $\mathbf A$ to vary, no $\nabla\times\mathbf A$ to propagate, and no radiation. **The corner does have a prescribed one** — $\vec B$ is an induction the spin couples to through $-\vec\mu\cdot\vec B$ — and that is what Larmor precession, the Einstein–de Haas effect and the gyromagnetic factor are computed against. **A field that is prescribed is not a field that propagates**, and the corpus is entitled to both sentences.
 

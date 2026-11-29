@@ -74,7 +74,7 @@ $$
 **Case 8, no expansion.** Nothing is deleted and nothing is expanded; the $\theta$ line, absent as a row in unitary gauge, is a row here.
 
 $$
-\mathcal L_8=-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}+\frac{\theta g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}+\sum_f\bar q_f\bigl(i\slashed D-m_f\bigr)q_f
+\mathcal L_8=-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}+\frac{\theta g_s^2}{32\pi^2}\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}+\sum_f\bar q_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)q_f
 $$
 
 **Seven of the eight are obtained by subtracting from $\mathcal L^{(4)}$; the eighth adds a line that the gauge choice had hidden.** Case 8 is the only row in which the display grows, and it grows by the one operator no expansion can produce. **Case 7 is the only row in which the display must also supply a term**: its equation of state $\varepsilon(\rho)$ is in no line of the census, and that is why its output is a fluid rather than a Lagrangian.

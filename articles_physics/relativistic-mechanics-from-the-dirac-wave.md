@@ -90,7 +90,7 @@ $$
 
 which is $\vec\pi=\gamma m\vec v$ and $\mathcal{E}=\gamma mc^{2}$ read backwards, and not $\vec\pi/m$ — the whole distance between this article and the Newtonian end.
 
-The gradient is the Lorentz force. Differentiate the coupled eikonal with respect to $x^{i}$ and use $\partial_{i}\partial_{t}S_{\tilde\Xi}=\partial_{t}\partial_{i}S_{\tilde\Xi}$:
+The gradient is the Lorentz force. Differentiate the coupled eikonal with respect to $x_{i}$ and use $\partial_{i}\partial_{t}S_{\tilde\Xi}=\partial_{t}\partial_{i}S_{\tilde\Xi}$:
 
 $$
 \frac{\Pi_{t}}{c^{2}}\left(\partial_{t}\partial_{i}S_{\tilde\Xi}+ϙ\partial_{i}\xi_{\mathrm{pot}}\right)

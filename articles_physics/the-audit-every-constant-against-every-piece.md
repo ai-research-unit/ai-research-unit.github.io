@@ -32,18 +32,18 @@ $$
 | 12 | $hhZZ$ | $-(g^2+g_{\mathrm Y}^2)/8$ | $g$, $\theta_W$ |
 | 13 | $h^3$ | $-m_h^2/(2v)$ | $m_h$, $v$ |
 | 14 | $h^4$ | $-m_h^2/(8v^2)$ | $m_h$, $v$ |
-| 15 | $i\bar u\slashed\partial u$ | $1$, canonical | none |
-| 16 | $i\bar c\slashed\partial c$ | $1$, canonical | none |
-| 17 | $i\bar t\slashed\partial t$ | $1$, canonical | none |
-| 18 | $i\bar d\slashed\partial d$ | $1$, canonical | none |
-| 19 | $i\bar s\slashed\partial s$ | $1$, canonical | none |
-| 20 | $i\bar b\slashed\partial b$ | $1$, canonical | none |
-| 21 | $i\bar e\slashed\partial e$ | $1$, canonical | none |
-| 22 | $i\bar \mu\slashed\partial \mu$ | $1$, canonical | none |
-| 23 | $i\bar \tau\slashed\partial \tau$ | $1$, canonical | none |
-| 24 | $i\bar \nu_e\slashed\partial \nu_e$ | $1$, canonical | none |
-| 25 | $i\bar \nu_\mu\slashed\partial \nu_\mu$ | $1$, canonical | none |
-| 26 | $i\bar \nu_\tau\slashed\partial \nu_\tau$ | $1$, canonical | none |
+| 15 | $i\bar u\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} u$ | $1$, canonical | none |
+| 16 | $i\bar c\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} c$ | $1$, canonical | none |
+| 17 | $i\bar t\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} t$ | $1$, canonical | none |
+| 18 | $i\bar d\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} d$ | $1$, canonical | none |
+| 19 | $i\bar s\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} s$ | $1$, canonical | none |
+| 20 | $i\bar b\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} b$ | $1$, canonical | none |
+| 21 | $i\bar e\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} e$ | $1$, canonical | none |
+| 22 | $i\bar \mu\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} \mu$ | $1$, canonical | none |
+| 23 | $i\bar \tau\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} \tau$ | $1$, canonical | none |
+| 24 | $i\bar \nu_e\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} \nu_e$ | $1$, canonical | none |
+| 25 | $i\bar \nu_\mu\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} \nu_\mu$ | $1$, canonical | none |
+| 26 | $i\bar \nu_\tau\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu} \nu_\tau$ | $1$, canonical | none |
 | 27 | mass of $u$ | $-m_{u}$ | $m_{u}$ |
 | 28 | mass of $c$ | $-m_{c}$ | $m_{c}$ |
 | 29 | mass of $t$ | $-m_{t}$ | $m_{t}$ |

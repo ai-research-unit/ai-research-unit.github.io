@@ -151,7 +151,7 @@ $$
 =4\,\mathrm{Sc}\bigl(a_1a_2\cdots a_n\bigr)\,\mathrm{Sc}\bigl(b_n\cdots b_2b_1\bigr),
 $$
 
-the left string read in the order of the factors and the right string in reverse, and the trace is additive over sums of actions. With $Ξ^{t}=Ξ_t$ and $Ξ^k=-Ξ_{\imath}$, the three trace combinations are
+the left string read in the order of the factors and the right string in reverse, and the trace is additive over sums of actions. With the four component insertions $Ξ_{t}$, $Ξ_{\imath}$, $Ξ_{\jmath}$, $Ξ_{k}$ written low, the three trace combinations are
 
 $$
 L_t:=\operatorname{tr}\bigl[Ξ_{\imath} D(p_1)Ξ_{\jmath} D(p_3)\bigr]\,
@@ -393,7 +393,7 @@ In the biquaternion framework the amplitude is the contraction of two material-s
 | $E_{\mathrm{CM}}=2E$ | Centre-of-momentum energy |
 | $\theta$ | Centre-of-mass scattering angle |
 | $Ξ_t:\ Q\mapsto iQ\vec e_x$, $Ξ_{\imath}:\ Q\mapsto i\vec e_{\imath} Q\vec e_y$ | The four insertions: the time insertion and the three spatial ones |
-| $Ξ^{t}=Ξ_t$, $Ξ^k=-Ξ_{\imath}$ | Raised insertions |
+| $Ξ_{t}=Ξ_{t}$, $Ξ_{k}=-Ξ_{\imath}$ | component insertions |
 | $Q\mapsto-iQ\vec e_z$ | Chirality action |
 | $P(p):\ Q\mapsto p_0iQ\vec e_x-\sum_{\imath\in\{x,y,z\}} p_{\imath} i\vec e_{\imath} Q\vec e_y$ | Momentum insertion; its square is $p_0^2-\vec p^2$ times the identity |
 | $D(p)=P(p)+m$ | Spin-sum action of the momentum shell |

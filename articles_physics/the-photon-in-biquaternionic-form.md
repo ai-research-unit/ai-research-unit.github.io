@@ -60,7 +60,7 @@ Two structural observations follow from the table. The field-strength-like datum
 The covariant quantization expands the potential in four polarizations,
 
 $$
-A_{\imath}(x) = \int d^{3}\nu_{\Phi}A_{\mathrm{mode},m}\sum_{r=0}^{3}\Bigl(a_{\mathrm{fop},r}(2\pi\vec\nu_\Phi)\,\epsilon^{(r)}_{\imath}(2\pi\vec\nu_\Phi)\,\exp(-ik\cdot x) + a_{\mathrm{fop},r}^{\dagger}(2\pi\vec\nu_\Phi)\,\epsilon^{(r)*}_{\imath}(2\pi\vec\nu_\Phi)\,\exp(+ik\cdot x)\Bigr),
+A_{\imath}(x) = \int d^{3}\nu_{\Phi}A_{\mathrm{mode},m}\sum_{r=0}^{3}\Bigl(a_{\mathrm{fop},r}(2\pi\vec\nu_\Phi)\,\epsilon_{r,\imath}(2\pi\vec\nu_\Phi)\,\exp(-ik\cdot x) + a_{\mathrm{fop},r}^{\dagger}(2\pi\vec\nu_\Phi)\,\epsilon^{(r)*}_{\imath}(2\pi\vec\nu_\Phi)\,\exp(+ik\cdot x)\Bigr),
 $$
 
 where $A_{\mathrm{mode},m}^{2}=\frac{c}{2\omega_{\mathrm{mode},m}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units.
@@ -266,7 +266,7 @@ What the framework does not supply is the ladder and the representative. There i
 | $\vec S$ (in $\tilde\Sigma_{\Psi}=W+\tfrac{i}{c}\vec S$) | Poynting vector (Maxwell article) |
 | $\vec S$ (in $\digamma_{\mathrm{hlc}}=\vec u_\Phi\cdot\vec S$) | Spin vector (angular-momentum article) |
 | $g_{\imath}=-\tfrac12 \vec e_{\imath}$ | Rotation generators in the angular-momentum article; this article writes the same generators as $\vec e_{\imath}$ |
-| $\epsilon^{(r)}_{\imath}$, $a_{\mathrm{fop},r},a_{\mathrm{fop},r}^{\dagger}$ | Polarization vectors and mode operators (imported) |
+| $\epsilon_{r,\imath}$, $a_{\mathrm{fop},r},a_{\mathrm{fop},r}^{\dagger}$ | Polarization vectors and mode operators (imported) |
 | $N_\gamma=\sum_{r=1}^{2}\int a_{\mathrm{fop},r}^{\dagger}a_{\mathrm{fop},r}$ | Photon number (transverse sum), not in $\mathbb{B}$ |
 | $c=1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |

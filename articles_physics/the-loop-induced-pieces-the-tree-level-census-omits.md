@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mathcal{L}_{\text{eff}}\supset\frac{\alpha}{8\pi v}c_\gamma\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}+\frac{\alpha_s}{12\pi v}\,h\,G^a_{\mu\nu}G^{a\mu\nu}+\frac{\alpha}{4\pi v}c_{Z\gamma}\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} Z_{\mu\nu}\;}
+\boxed{\;\mathcal{L}_{\text{eff}}\supset\frac{\alpha}{8\pi v}c_\gamma\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}+\frac{\alpha_s}{12\pi v}\,h\,\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}+\frac{\alpha}{4\pi v}c_{Z\gamma}\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} Z_{\mu\nu}\;}
 $$
 
 **Why dimension five is the whole story.** The criterion of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) admits operators of dimension at most four. A term $hFF$ has dimension five, because $h$ has dimension one and $FF$ has dimension four. It is therefore not admissible, and no amount of symmetry would make it so: the obstruction is the power of the field, not the invariance.
@@ -44,7 +44,7 @@ where $\tau_i=4m_i^2/m_h^2$ and the $A$'s and $B$'s are the standard loop functi
 **The $hgg$ coefficient is one number in the heavy-top limit.** Integrating out the top gives
 
 $$
-\frac{\alpha_s}{12\pi v}\,h\,G^a_{\mu\nu}G^{a\mu\nu},
+\frac{\alpha_s}{12\pi v}\,h\,\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu},
 $$
 
 the coefficient $1/12\pi$ being the top loop's residue in that limit. It is the coupling that makes gluon fusion the dominant production channel, and it is entirely a prediction of the top's Yukawa coupling, which is the mass row $m_t=y_tv/\sqrt2$.

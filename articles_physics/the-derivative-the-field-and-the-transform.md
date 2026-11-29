@@ -135,7 +135,7 @@ a minus on the time term and a plus on the three space terms.
 **What does work.** The root exists in the operator algebra of the regular module, $\operatorname{End}(\mathbb{B})\cong M_4(\mathbb{C})$. The two minimal left ideals $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ are exchanged by an element $u$ with $u^{2}=e_t$, the grading $G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}}$ anticommutes with $R_u$, and the two-sided generators
 
 $$
-\gamma^{t}=R_u,\qquad \gamma^{k}=L_{i\vec e_k}G
+\gamma_{t}=R_u,\qquad \gamma_{k}=L_{i\vec e_k}G
 $$
 
 satisfy the Clifford relation. The resulting operator $\mathsf D$ is two-sided, satisfies $\mathsf D^{2}=\Box_\Phi I$, and its determinant is $\Box_\Phi^{2}$, which is the square of the determinant of the matrix image of the gradient.

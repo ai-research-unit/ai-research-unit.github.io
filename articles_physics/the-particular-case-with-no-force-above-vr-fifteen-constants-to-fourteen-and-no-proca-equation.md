@@ -32,7 +32,7 @@ $$
 
 **The split in the box is the census's own and not a convenience.** The eleven are the structures the census admitted and wrote; the gauge-fixing row and the ghost pair are **outside the census**, and $\theta_{4}$ multiplies no row at all — **so the eleven-row account and the auxiliary account are kept apart everywhere below**, and the word *row* means a member of the eleven unless it is called auxiliary.
 
-**Two definitions make the auxiliary terms in the box unambiguous.** $\mathcal{L}_{\mathrm{gf}}$ is the *one-prototype* fixing density $-\frac{1}{2\zeta}(\partial\!\cdot\!A)^{2}$, so the box's $15\,\mathcal{L}_{\mathrm{gf}}$ is the whole abelian fixing. $\mathcal{L}_{\theta_{4}}$ is the **sum over the fifteen**, $\mathcal{L}_{\theta_{4}}=\sum_{a=1}^{15}\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}F_{a,\imath\jmath}F_{a,\kappa\lambda}$ — equal to $15\times$ the prototype since at $g_{4}=0$ the fifteen differ only by label. **The ghost pair is not in the box at all**: it is auxiliary, it is set aside, and the argument for leaving it out is given below, where it will be shown that its determinant stops depending on the fields.
+**Two definitions make the auxiliary terms in the box unambiguous.** $\mathcal{L}_{\mathrm{gf}}$ is the *one-prototype* fixing density $-\frac{1}{2\zeta}(\partial\!\cdot\!A)^{2}$, so the box's $15\,\mathcal{L}_{\mathrm{gf}}$ is the whole abelian fixing. $\mathcal{L}_{\theta_{4}}$ is the **sum over the fifteen**, $\mathcal{L}_{\theta_{4}}=\sum_{a=1}^{15}\theta_{4}\,\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}F_{a,\imath\jmath}F_{a,\kappa\lambda}$ — equal to $15\times$ the prototype since at $g_{4}=0$ the fifteen differ only by label. **The ghost pair is not in the box at all**: it is auxiliary, it is set aside, and the argument for leaving it out is given below, where it will be shown that its determinant stops depending on the fields.
 
 $$
 \begin{aligned}
@@ -41,7 +41,7 @@ $$
 &&\text{one prototype connection}\\[2pt]
 \mathcal{L}_{\mathrm{Weyl}}&={}\bar\xi\,\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}\Bigr)\xi
 &&\text{one prototype Weyl field}\\[2pt]
-\mathcal{L}_{\Xi}&={}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl(\partial^{\imath}\Xi\bigr)
+\mathcal{L}_{\Xi}&={}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl(\partial_{\imath}\Xi\bigr)
 -\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 -\sum_{k=1}^{4}\lambda_{k}\,\mathcal{O}_{k}(\Xi)
 &&6\ \text{constants}\\[2pt]
@@ -49,7 +49,7 @@ $$
 &&8\ \text{constants}\\[2pt]
 \mathcal{L}_{\mathrm{gf}}&={}-\frac{1}{2\zeta}\bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} A_{\imath}\bigr)^{2}
 &&\text{auxiliary}\\[2pt]
-\mathcal{L}_{\theta_{4}}&={}\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}F_{\imath\jmath}F_{\kappa\lambda}
+\mathcal{L}_{\theta_{4}}&={}\theta_{4}\,\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}F_{\imath\jmath}F_{\kappa\lambda}
 &&\text{auxiliary, a total derivative}
 \end{aligned}
 $$
@@ -195,14 +195,14 @@ $$
 $$
 A_{\imath}\ \mapsto\ A_{\imath}+\partial_{\imath}\alpha
 \quad\Longrightarrow\quad
-\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\ \mapsto\ \sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}+2\sum_{\imath}\varepsilon_{\imath}A_{\imath} \partial_{\imath}\alpha+\partial_{\imath}\alpha\,\partial^{\imath}\alpha ,
+\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\ \mapsto\ \sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}+2\sum_{\imath}\varepsilon_{\imath}A_{\imath} \partial_{\imath}\alpha+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\alpha\,\partial_{\imath}\alpha ,
 $$
 
 **which is not $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$.** The change is a total derivative only for the cross term, and the $\partial\alpha\,\partial\alpha$ piece is not a total derivative at all. **So a mass term breaks the abelian redundancy exactly as it breaks the non-abelian one**, and the Proca term is the *unitary-gauge form* of a mass — the gauge has been fixed by hand and the redundancy is gone, not respected.
 
 **So the correct chain of reasoning is shorter than the tempting one and stronger.** No gauge-invariant vector mass exists in the expression at any value of $g_{4}$; the census refused the row above VR because the invariant is not available, **and the refusal is a statement about index structure rather than about the value of a coupling.** At $g_{4}=0$ the refusal stands for the same reason, one group smaller. **Adding a Proca mass by hand would not be this particular case; it would be a different theory with a longer row list and a broken redundancy**, and it would also be a *below-VR* theory in disguise, since the Proca form is what a condensate produces when it is eaten. **A particular case selects among terms that are present; it cannot create one, and it cannot break a symmetry the expression respects.**
 
-**And there is no Maxwell equation here, no Dirac equation and no Klein–Gordon equation.** Those three names denote the equations of the photon, the electron and the Higgs field, and above VR none of those three particles exists: the photon is not among the fifteen, the fermions are a massless quartet content with no distinguished line, and the scalar is a $4\times4$ matrix with no doublet structure. **The structures in the table are the free equation of an abelian connection, the free equation of a massless Weyl field, and the free equation of a real scalar.** **$\partial_{\imath}F^{\imath\jmath}=0$ is Maxwell-shaped and that is not concealed: it *is* the free Maxwell equation written on a connection that is not the photon's** — the shape is a property of the two-form, and the corpus's point is that the object carrying it is one of fifteen above VR rather than one below it. **The names are refused for the objects and not for the shapes.**
+**And there is no Maxwell equation here, no Dirac equation and no Klein–Gordon equation.** Those three names denote the equations of the photon, the electron and the Higgs field, and above VR none of those three particles exists: the photon is not among the fifteen, the fermions are a massless quartet content with no distinguished line, and the scalar is a $4\times4$ matrix with no doublet structure. **The structures in the table are the free equation of an abelian connection, the free equation of a massless Weyl field, and the free equation of a real scalar.** **$\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\jmath}=0$ is Maxwell-shaped and that is not concealed: it *is* the free Maxwell equation written on a connection that is not the photon's** — the shape is a property of the two-form, and the corpus's point is that the object carrying it is one of fifteen above VR rather than one below it. **The names are refused for the objects and not for the shapes.**
 
 ## The Counts
 

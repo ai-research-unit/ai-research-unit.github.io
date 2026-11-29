@@ -74,8 +74,8 @@ $$
 $$
 \mathcal L_{\mathrm{em}}
 =\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}}_{2}
-+\underbrace{\sum_{f}\bar\psi_f\,i\slashed\partial\psi_f}_{13\text{–}21}
--\underbrace{e\,\bar\psi\slashed{A}Q\psi}_{26}
++\underbrace{\sum_{f}\bar\psi_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\psi_f}_{13\text{–}21}
+-\underbrace{e\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\psi}_{26}
 -\underbrace{\sum_{f}m_f\bar\psi_f\psi_f}_{30\text{–}38}
 $$
 
@@ -209,7 +209,7 @@ What the sector cannot do is as informative as what it can. It has no scalar, no
 | $Q$ | the electric charge, $Q=T_3+Y$, the generator of what is kept |
 | $e$ | $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, bounded by $\min(g,g_{\mathrm Y})$ |
 | row $2$ | the photon's kinetic term, $-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}$ |
-| row $26$ | the abelian vertex, $-e\,\bar\psi\slashed{A}Q\psi$ |
+| row $26$ | the abelian vertex, $-e\,\bar\psi\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\psi$ |
 | the twenty | rows $2$, $13$–$21$, $26$, $30$–$38$ |
 | $\mathcal L_{\mathrm{em}}$ | the sector's Lagrangian, twenty rows and no scalar |
 

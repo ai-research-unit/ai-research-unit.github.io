@@ -19,7 +19,7 @@ $$
 **The replacement, before and after the rotation.**
 
 $$
-\partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-igW^a_\mu T^a-ig_{\mathrm Y}B_\mu Y ,
+\partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ig\sum_{a}W_{a,\mu}T_{a}-ig_{\mathrm Y}B_\mu Y ,
 $$
 
 and in the mass basis, with $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,

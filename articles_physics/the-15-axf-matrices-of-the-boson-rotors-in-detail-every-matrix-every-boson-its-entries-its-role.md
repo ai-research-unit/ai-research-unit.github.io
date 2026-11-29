@@ -159,7 +159,7 @@ $$
 
 **The entries.** The same pattern one line over: $+\sin\theta$ at $(t,y)$, $-\sin\theta$ at $(y,t)$, $\cos\theta$ on the lepton and green lines, $1$ on $x$ and $z$. **The $y$ line is now turned where it was fixed before, and the $x$ line is now fixed where it was turned**, and that exchange is the whole difference from the red plane.
 
-**The reading.** $\exp(\theta A_{ty})e_{t}=\cos\theta\,e_{t}-\sin\theta\,e_{y}$, **the same circle with a different partner.** The star carries the array to a spatial plane with a minus, $\star A_{ty}=-A_{xz}$, and **the minus is the orientation of the pair $(x,z)$ against the order of the quartet** — it reappears in the recombination $A_{xz}=+(T^{L}_{y}-T^{R}_{y})$, the one plus sign among the six.
+**The reading.** $\exp(\theta A_{ty})e_{t}=\cos\theta\,e_{t}-\sin\theta\,e_{y}$, **the same circle with a different partner.** The star carries the array to a spatial plane with a minus, $\star A_{ty}=-A_{xz}$, and **the minus is the orientation of the pair $(x,z)$ against the order of the quartet** — it reappears in the recombination $A_{xz}=+(T_{L,y}-T_{R,y})$, the one plus sign among the six.
 
 **The role.** $\bar X_{g}$ is the green amplitude, with the same charge $-\tfrac23$ and the same mass: $0$ above $M_{\mathrm{VR}}$, and one common value below it. **That value is identical in the three spatial lines because the three eigenvalues of $D$ there are equal**: the rotor's $\cos$ and $\sin$ are the same functions of $\theta$ on all six mixed planes, and the line enters only through which one is named.
 
@@ -421,12 +421,12 @@ $$
 
 **Third, the two amplitudes of a plane are not two bosons.** The rotor of $iS_{jk}$ is the rotor of $A_{jk}$ with one factor of $i$ on the off-diagonal pair, **so the pair is one plane, one angle, and two phases of one field.** The count that follows is the corpus's: **fifteen arrays and fifteen rotors, eight of them the spatial block and seven the corner and the six mixed planes** — and the redundancy the corpus warns about is not in this list: the six composites are products of two of these rotors and not rotors of their own.
 
-**And the composites, said once so that they are not smuggled in.** $T^{L}_{a}$ and $T^{R}_{a}$ are halves of sums and differences of the plane arrays, so their rotors are products of the rotors printed here, at half the parameter:
+**And the composites, said once so that they are not smuggled in.** $T_{L,a}$ and $T_{R,a}$ are halves of sums and differences of the plane arrays, so their rotors are products of the rotors printed here, at half the parameter:
 
 $$
-\exp\bigl(\theta A_{ta}\bigr)=\exp\bigl(-\theta T^{L}_{a}\bigr)\exp\bigl(-\theta T^{R}_{a}\bigr),
+\exp\bigl(\theta A_{ta}\bigr)=\exp\bigl(-\theta T_{L,a}\bigr)\exp\bigl(-\theta T_{R,a}\bigr),
 \qquad
-\bigl[T^{L}_{a},T^{R}_{b}\bigr]=0 ,
+\bigl[T_{L,a},T_{R,b}\bigr]=0 ,
 $$
 
 **and the half angle of a composite is the full angle of the plane it is half of.** **No rotor in this article has a half angle**, because no array in this article is half of another; the fifteen are independent, and the rank of the fifteen as $4\times4$ matrices is fifteen.

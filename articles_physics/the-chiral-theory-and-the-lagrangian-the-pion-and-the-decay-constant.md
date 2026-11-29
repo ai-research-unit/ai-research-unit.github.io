@@ -182,7 +182,7 @@ The pions are massless only in the chiral limit. The quark masses break the symm
 **The mass term.** The symmetry-breaking term is the one that transforms like the quark mass element: at lowest order in the derivative expansion and first order in $M$,
 
 $$
-\mathcal{L}_\pi^{\text{mass}} = f_\pi^2 B_0\,\mathrm{Sc}\!\left(M\tilde U + M^{*}\tilde U^{*}\right),
+\mathcal{L}_\pi_{\text{mass}} = f_\pi^2 B_0\,\mathrm{Sc}\!\left(M\tilde U + M^{*}\tilde U^{*}\right),
 $$
 
 with $B_0$ a constant with the dimensions of mass setting the scale of the condensate. Its normalisation is fixed so that the constant term $2f_\pi^2 B_0\,\mathrm{Sc}(M)$ is the vacuum energy shift of the quark masses, and the parameter $B_0$ is ${-}\langle\bar qq\rangle/f_\pi^2$. The quark mass element is Hermitian and lies in the informational sector,
@@ -204,7 +204,7 @@ $$
 the vector part of $M$ does not enter the mass term at all, at any order in $|\pi|$: the leading-order Lagrangian is blind to $m_u-m_d$, and the isospin splitting is a next-order and electromagnetic effect. The mass term is therefore
 
 $$
-\mathcal{L}_\pi^{\text{mass}} = 2f_\pi^2 B_0\,\mathrm{Sc}(M)\cos\frac{|\pi|}{f_\pi}
+\mathcal{L}_\pi_{\text{mass}} = 2f_\pi^2 B_0\,\mathrm{Sc}(M)\cos\frac{|\pi|}{f_\pi}
 = f_\pi^2 B_0\left(m_u+m_d\right) - \frac{B_0\left(m_u+m_d\right)}{2}\,\sum_{\imath\in\{x,y,z\}}\pi_{\imath}\pi_{\imath} + \cdots ,
 $$
 
@@ -429,7 +429,7 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 | $\tilde U\mapsto g_L\tilde U g_R^{*}$ | Chiral transformation; diagonal $SU(2)_V$ unbroken |
 | $\mathcal{L}_\pi^{(2)} = -\frac{f_\pi^2}{2}\sum_{\imath}\mathrm{Sc}\!\left(\frac{\partial\tilde U}{\partial R_{\imath}}\frac{\partial\tilde U^{\natural}}{\partial R_{\imath}}\right)$ | Leading chiral Lagrangian |
 | $f_\pi$ | Pion decay constant ($\approx 1.64\times10^{-28}$ kg) |
-| $\mathcal{L}_\pi^{\text{mass}} = f_\pi^2B_0\,\mathrm{Sc}(M\tilde U+M^{*}\tilde U^{*})$ | Explicit-breaking mass term |
+| $\mathcal{L}_\pi_{\text{mass}} = f_\pi^2B_0\,\mathrm{Sc}(M\tilde U+M^{*}\tilde U^{*})$ | Explicit-breaking mass term |
 | $M = \frac{m_u+m_d}{2}e_t+i\frac{m_u-m_d}{2}\vec e_z$ | Quark mass element, Hermitian, spectrum $m_u,m_d$, $\mathrm{Sc}(M)=\frac{m_u+m_d}{2}$ |
 | $\bar q,q$ | Quark fields; the condensate and the axial current belong to the fermion sector |
 | $B_0 = -\langle\bar qq\rangle/f_\pi^2$ | Condensate scale parameter |
