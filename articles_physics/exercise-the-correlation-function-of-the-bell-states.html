@@ -79,8 +79,8 @@
 <h2 id="the-exercise">The Exercise</h2>
 <p>Consider the four <strong>Bell states</strong> of two spin-$\tfrac{1}{2}$ particles:</p>
 <p>$$
-|Ξ^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
-|\tilde{Ξ}^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
+|Ξ_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
+|\tilde{Ξ}_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
 $$</p>
 <p>For two measurement directions $\vec u_x$ and $\vec u_y$, define the <strong>spin correlation function</strong></p>
 <p>$$
@@ -96,16 +96,16 @@ $$</p>
 <h3 id="step-1-the-four-bell-states">Step 1: The four Bell states</h3>
 <p>The four Bell states are the maximally entangled two-qubit states</p>
 <p>$$
-|Ξ^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
-|\tilde{Ξ}^{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
+|Ξ_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\uparrow\rangle \pm |\downarrow\downarrow\rangle\right), \qquad
+|\tilde{Ξ}_{\pm}\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle \pm |\downarrow\uparrow\rangle\right).
 $$</p>
-<p>They form an orthonormal basis of the two-qubit Hilbert space $\mathbb{C}^2\otimes\mathbb{C}^2$. The singlet $|\tilde{Ξ}^-\rangle$ was treated in Exercise: Two Spins in the Singlet State; the other three are its companions.</p>
+<p>They form an orthonormal basis of the two-qubit Hilbert space $\mathbb{C}^2\otimes\mathbb{C}^2$. The singlet $|\tilde{Ξ}_\rangle$ was treated in Exercise: Two Spins in the Singlet State; the other three are its companions.</p>
 <p>Each Bell state is a rank-one projector. Using the identity</p>
 <p>$$
-|Ξ^{\pm}\rangle\langleΞ^{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \mp \sigma_y\otimes\sigma_y + \sigma_z\otimes\sigma_z\right),
+|Ξ_{\pm}\rangle\langleΞ_{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \mp \sigma_y\otimes\sigma_y + \sigma_z\otimes\sigma_z\right),
 $$</p>
 <p>$$
-|\tilde{Ξ}^{\pm}\rangle\langle\tilde{Ξ}^{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \pm \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right),
+|\tilde{Ξ}_{\pm}\rangle\langle\tilde{Ξ}_{\pm}| = \tfrac{1}{4}\left(I\otimes I \pm \sigma_x\otimes\sigma_x \pm \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right),
 $$</p>
 <p>we may expand each Bell projector in the <strong>Pauli-string basis</strong> $\{I\otimes I, \sigma_j\otimes\sigma_{\imath}\}$. The Pauli strings are trace-orthogonal:</p>
 <p>$$
@@ -126,9 +126,9 @@ $$</p>
 $$</p>
 <p>and $T_{j\imath}$ can be read off directly as the coefficient of $\sigma_j\otimes\sigma_{\imath}$ inside the bracket. The off-diagonal entries vanish because the Bell projectors contain only the diagonal Pauli strings $\sigma_x\otimes\sigma_x$, $\sigma_y\otimes\sigma_y$, $\sigma_z\otimes\sigma_z$.</p>
 <h3 id="step-3-computing-math42-for-each-bell-state">Step 3: Computing $T$ for each Bell state</h3>
-<p><strong>Singlet $|\tilde{Ξ}^-\rangle$.</strong> The projector is</p>
+<p><strong>Singlet $|\tilde{Ξ}_\rangle$.</strong> The projector is</p>
 <p>$$
-|\tilde{Ξ}^-\rangle\langle\tilde{Ξ}^-| = \tfrac{1}{4}\left(I\otimes I - \sigma_x\otimes\sigma_x - \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
+|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_| = \tfrac{1}{4}\left(I\otimes I - \sigma_x\otimes\sigma_x - \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
 $$</p>
 <p>Reading off the coefficients:</p>
 <p>$$
@@ -153,9 +153,9 @@ $$</p>
 T_{11} = -1, \quad T_{22} = +1, \quad T_{33} = +1.
 $$</p>
 <p>So $T_{Ξ^-} = \mathrm{diag}(-1,1,1)$, and $E = -a_1 b_1 + a_2 b_2 + a_3 b_3$.</p>
-<p><strong>State $|\tilde{Ξ}^+\rangle$.</strong> The projector is</p>
+<p><strong>State $|\tilde{Ξ}_\rangle$.</strong> The projector is</p>
 <p>$$
-|\tilde{Ξ}^+\rangle\langle\tilde{Ξ}^+| = \tfrac{1}{4}\left(I\otimes I + \sigma_x\otimes\sigma_x + \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
+|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_| = \tfrac{1}{4}\left(I\otimes I + \sigma_x\otimes\sigma_x + \sigma_y\otimes\sigma_y - \sigma_z\otimes\sigma_z\right).
 $$</p>
 <p>Reading off the coefficients:</p>
 <p>$$
@@ -174,7 +174,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$|\tilde{Ξ}^-\rangle$</td>
+<td>$|\tilde{Ξ}_\rangle$</td>
 <td>$\mathrm{diag}(-1,-1,-1)$</td>
 <td>$-\vec u_x\cdot\vec u_y$</td>
 </tr>
@@ -189,7 +189,7 @@ $$</p>
 <td>$-a_1 b_1 + a_2 b_2 + a_3 b_3$</td>
 </tr>
 <tr>
-<td>$|\tilde{Ξ}^+\rangle$</td>
+<td>$|\tilde{Ξ}_\rangle$</td>
 <td>$\mathrm{diag}(+1,+1,-1)$</td>
 <td>$a_1 b_1 + a_2 b_2 - a_3 b_3$</td>
 </tr>
@@ -214,7 +214,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$|\tilde{Ξ}^-\rangle$</td>
+<td>$|\tilde{Ξ}_\rangle$</td>
 <td>$(+1,+1,+1)$</td>
 <td>$\tfrac{1}{4}(e_t\otimes e_t + \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y + \vec e_z\otimes \vec e_z)$</td>
 </tr>
@@ -229,7 +229,7 @@ $$</p>
 <td>$\tfrac{1}{4}(e_t\otimes e_t + \vec e_x\otimes \vec e_x - \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z)$</td>
 </tr>
 <tr>
-<td>$|\tilde{Ξ}^+\rangle$</td>
+<td>$|\tilde{Ξ}_\rangle$</td>
 <td>$(-1,-1,+1)$</td>
 <td>$\tfrac{1}{4}(e_t\otimes e_t - \vec e_x\otimes \vec e_x - \vec e_y\otimes \vec e_y + \vec e_z\otimes \vec e_z)$</td>
 </tr>
@@ -301,7 +301,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$|\tilde{Ξ}^-\rangle$</td>
+<td>$|\tilde{Ξ}_\rangle$</td>
 <td>$(+1,+1,+1)$</td>
 <td>$-a_1 b_1 - a_2 b_2 - a_3 b_3 = -\vec u_x\cdot\vec u_y$</td>
 </tr>
@@ -316,7 +316,7 @@ $$</p>
 <td>$-a_1 b_1 + a_2 b_2 + a_3 b_3$</td>
 </tr>
 <tr>
-<td>$|\tilde{Ξ}^+\rangle$</td>
+<td>$|\tilde{Ξ}_\rangle$</td>
 <td>$(-1,-1,+1)$</td>
 <td>$+a_1 b_1 + a_2 b_2 - a_3 b_3$</td>
 </tr>
@@ -330,10 +330,10 @@ $$</p>
 <thead>
 <tr>
 <th>Axis</th>
-<th>$\tilde{Ξ}^-$</th>
+<th>$\tilde{Ξ}_$</th>
 <th>$Ξ^{+}$</th>
 <th>$Ξ^{-}$</th>
-<th>$\tilde{Ξ}^+$</th>
+<th>$\tilde{Ξ}_$</th>
 </tr>
 </thead>
 <tbody>
@@ -486,7 +486,7 @@ $$</p>
 <td>Spin operator on particle 2</td>
 </tr>
 <tr>
-<td>$|Ξ^{\pm}\rangle_{*}, |\tilde{Ξ}^{\pm}\rangle$</td>
+<td>$|Ξ_{\pm}\rangle_{*}, |\tilde{Ξ}_{\pm}\rangle$</td>
 <td>The four Bell states</td>
 </tr>
 <tr>

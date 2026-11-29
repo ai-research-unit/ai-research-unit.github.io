@@ -735,18 +735,344 @@
 <td style="text-align: right;"><strong>2</strong> (the two quoted displays of <code>Σ</code> in the conventions article)</td>
 </tr>
 <tr>
+<td>raised indices the first pass missed (<code>\Theta_{\imath}{}^{k}</code>, <code>R^{\imath\jmath k l}</code>, <code>F_{\Phi}{}^{\imath}{}_{\jmath}</code>, <code>A_\mu^{a}</code>, <code>\gamma^{0}</code>, <code>\gamma^{5}</code>, <code>\Lambda^{0}{}_{0}</code>, <code>(t_a)_i{}^j</code>), §3.2</td>
+<td style="text-align: right;">found by the rescan</td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+<tr>
+<td>raised single-letter labels the first pass missed (<code>\tilde\Xi_{0}^{L}</code>, <code>G^{R}</code>, <code>T_3^{R}</code>, <code>J_2^{L}</code>, <code>T^{A}</code>, <code>\omega^{A}</code>, <code>\nu_\Phi^{\tau}</code>, <code>m_H^{\max}</code>, <code>M_u^{\mathcal{F}}</code>), §3.2</td>
+<td style="text-align: right;">found by the rescan</td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+<tr>
 <td>caret tokens of any kind still in the corpus</td>
 <td style="text-align: right;">-</td>
-<td style="text-align: right;">350</td>
+<td style="text-align: right;">69,213</td>
+</tr>
+<tr>
+<td>--- of which powers, integral limits, transpositions, conjugations and constructions (§1)</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">68,170</td>
+</tr>
+<tr>
+<td>--- of which parenthesised dimension and rank tags (<code>\delta^{(4)}</code>, <code>S^{(2)}</code>, <code>T^{(k)}</code>, <code>\mathcal{D}^{(k)}</code>), which the conventions themselves print and §3.3 keeps</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">948</td>
+</tr>
+<tr>
+<td>--- of which named-object marks the third sweep found and §3.3 leaves to the author (<code>K^0</code>, <code>B^0</code>, <code>D^0</code>, <code>P^0</code>, <code>A^0</code>, <code>\Lambda^0</code>, <code>\mathrm{Cl}^i</code>, <code>M_4^\sigma</code>, <code>\mathrm{SO}^{+}</code>, <code>\mathrm{Spin}^{c}</code>, <code>\Gamma^0_{1,3}</code>)</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">62</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>What the index pass has done.</strong> A free index is lowered in place; a pair that contracts is rewritten as the weighted sum $\sum_{\mu}\varepsilon_{\mu}\cdots$ with the corpus weight the articles already carry on each summed index: $F^{\mu\nu}F_{\mu\nu}\to\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$, $u^{\nu}\nabla_{\nu}u^{\mu}\to\sum_{\nu}\varepsilon_{\nu}u_{\nu}\nabla_{\nu}u_{\mu}$, $\gamma^{\mu}\partial_{\mu}\to\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}$, $\partial_{\imath}\partial^{\imath}\Phi\to\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\partial_{\imath}\Phi$, $T^{\imath\jmath}\to T_{\imath\jmath}$, $j^{\mu}\to j_{\mu}$. The inverse Gram is written $G$: $g^{\imath\jmath}\to G_{\imath\jmath}$, $g^{\mu\nu}\to G_{\mu\nu}$, $g^{ab}\to G_{ab}$. The colour and quartet blocks are converted where the pattern is closed: $[T^{a},T^{b}]=if^{abc}T^{c}\to[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$, $\mathrm{tr}(T^{a}T^{b})=\tfrac12\delta^{ab}\to\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $y_{\alpha\beta}\bar\xi^{\alpha}\Xi\xi^{\beta}\to\sum_{\alpha,\beta}y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$, $G^{a}_{\mu\nu}G^{a\mu\nu}\to\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$, $\tilde A^{a}T^{a}\to\sum_{a}\tilde A_{a}T_{a}$, and the colour labels $X^{r}\to X_{r}$, $u^{g}_{L}\to u_{g,L}$, $T^{c}_{3}\to T_{c,3}$.</p>
 <p><strong>The labels.</strong> Every text-style superscript that named a sector rather than a power was moved low, in the same comma-subscript position the indices use: $T^{L}\to T_{L}$, $W^{\pm}\to W_{\pm}$, $J^{\pm}\to J_{\pm}$, $\sigma^{Q}\to\sigma_{Q}$, $m^{\tau}_{\pi\sigma}\to m_{\tau,\pi\sigma}$, $G^{\mathrm R}_{\imath}\to G_{\mathrm R,\imath}$, $T^{\rm BR}_{\imath\jmath}\to T_{\rm BR,\imath\jmath}$, $\vec e_{\imath}^{\text{source}}\to\vec e_{\imath,\text{source}}$, $X^{(\mathrm B)}\to X_{\mathrm B}$, $G^{0\mathrm R}_{\imath}\to G_{0,\mathrm R,\imath}$. Where the display asserted the old equivalence in words --- <code>moller-scattering-in-biquaternionic-form</code>, "With $\Xi^{t}=\Xi_{t}$ and $\Xi^{k}=-\Xi_{\imath}$" --- the sentence was rewritten to name the four component insertions and drop the claim, because with all indices low the claim has no content.</p>
-<p><strong>What the caret still carries, and why it is allowed.</strong> The 350 caret tokens that survive are exactly the four things the conventions permit: powers ($2^{k}$, $\alpha^{k}$, $\tau^{k}$, $(-1)^{k}$, $\operatorname{tr}\Xi^{k}$, $\langle(\vec\Pi_{x}\vec\Pi_{y})^{k}\rangle$, $(|z|)^{\alpha}$, $(\alpha/\pi)^{\digamma}$), integral limits ($\int_0^{\pi}$, $\int_0^{\tau}$, $\int_0^{2\pi}$), the transpose decoration ($^{\mathsf T}$, 241 uses), and the pseudo-scalar and conjugation decorations ($^{*}$, $^{\dagger}$, $^{\pm}$, $^{\natural}$, $\flat$, $\sharp$). No caret in the corpus now carries a spacetime, spinor, internal, colour or generator index, and none carries a sector label.</p>
+<p><strong>What the caret still carries, and why it is allowed.</strong> The caret tokens that survive are the permitted roles: powers ($2^{k}$, $\alpha^{k}$, $(-1)^{k}$, $\operatorname{tr}\Xi^{k}$, $e^{\pm i\theta}$, $(h/2\pi)^{L}$, $\Omega^{\mathcal{W}_{\mathrm{dim}}}$, $2^{c}$ and $2^{-c}$ in the area law), integral limits ($\int_0^{\pi}$, $\int_{A}^{B}$, $\sum_{k=1}^{M}$), the transpose decoration ($^{\mathsf T}$, $^{\dagger}$), the conjugation decorations ($^{*}$, $^{\natural}$, $^{\flat}$, and the charge-conjugation mark $\bar\nu^{c}$), the group-component marks ($\mathrm{SO}^{+}$, $\mathrm{Spin}^{c}$, $P_+^{\uparrow}$), the dimension tags ($\mathbb{C}^{k}$, $\mathbb{C}^{N}$, $\mathbb{C}^{L}$), the named grades the conventions declare ($\mathrm{Cl}^{i}$, $K^{0}$, $M_4^{\sigma}$, $\Lambda^{k}$), the Weyl-axiom pair ($X^{j}Z^{k}$), the complement decorations ($\Omega^{c}$, $G^{c}$), and the parenthesised dimension and rank tags of §3.2. No caret in the corpus carries a spacetime, spinor, internal, colour or generator index, and none carries a single-letter sector label.</p>
 <p><strong>Three files were left untouched on purpose.</strong> <code>the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom</code>, <code>the-exponential-map-from-algebra-to-group</code> and <code>the-operators-of-the-algebra</code> write the Weyl relation $X^{j}Z^{k}=q^{jk}Z^{k}X^{j}$ and the algebra's generators with the caret as part of the definition of the non-commuting pair. Those carets are the axiom, not an index convention, and lowering them would delete the distinction the article exists to state. The decision is recorded in section 9.</p>
 <p><strong>Two articles still say out loud that a display cannot be read all-low</strong> --- <code>congruence-twistors-and-the-fields-they-generate</code> (line 248) and the twistor block that uses $\Pi^{AB}$, $F_{AB}$ with "indices up throughout". Those are the contradictions of section 4 and are left as written until the author rules.</p>
 <p><strong>The residue of the mechanical pass, all repaired.</strong> The scripted rewriting produced, and the same session removed: duplicated sums ($\sum_{a}\varepsilon_{a}\sum_{a}$), a star glued into a subscript ($G_{\mathrm L*,\imath}$), and one corrupted connection display in <code>the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge</code> ($A_\mu=\sum_{a}A_\sum_{a}\varepsilon_{a}\mu_{a}t_{a}$, repaired to $\sum_{a}A_{a,\mu}t_{a}$). Brace balance and dollar parity were checked over all 830 files after every batch and hold at the end.</p>
+<h2 id="32-the-second-pass-what-the-first-pass-left-behind">3.2 The Second Pass: What the First Pass Left Behind</h2>
+<p><strong>The first pass was reported as complete, and the report was wrong.</strong> It counted the tokens its own patterns were written to find. A base-aware rescan that classifies every caret in the corpus by its base and by its exponent returned 974 hits in 233 articles, and the triage of those hits found two classes the first pass had missed, plus a tail of carets the earlier scripted edits had malformed.</p>
+<p><strong>The classification that made the triage possible.</strong> Every caret was put in one of eleven boxes: power, Euler exponent, integral limit, transpose, conjugation, construction, dimension tag, declared name, parenthesised tag, label, index. Only the last two are defects, and a hit was called an index only when the base was a field, a derivative, a curvature, a generator, a spinor or a coordinate and the exponent was a spacetime, spatial, spinor, internal, colour or generator letter. The method is the one §8 now prints, and it is the reason the residue can be listed rather than guessed.</p>
+<p><strong>Class one: indices the earlier patterns did not match.</strong> The forms below, every one of them a genuine raised index:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>as found</th>
+<th>repaired</th>
+<th>where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$R^{\imath\jmath k l}$</td>
+<td>$\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}$</td>
+<td><code>power-counting-on-a-frame</code></td>
+</tr>
+<tr>
+<td>$\Theta_{\imath}{}^{k}\nabla_{k}n_{\jmath}$</td>
+<td>$\sum_{k}\varepsilon_{k}\Theta_{\imath k}\nabla_{k}n_{\jmath}$</td>
+<td><code>extrinsic-curvature-on-a-frame</code>, <code>the-maxwell-sector-on-a-frame</code></td>
+</tr>
+<tr>
+<td>$f_{ij}{}^{k}$, $f_{i,j+3}{}^{k+3}$</td>
+<td>$f_{ijk}$, $f_{i,j+3,k+3}$</td>
+<td><code>the-six-generators-and-their-commutators</code></td>
+</tr>
+<tr>
+<td>$F_{\Phi}{}^{\imath}{}_{\jmath}$</td>
+<td>$F_{\Phi,\imath\jmath}$</td>
+<td>the two Fourier--Proca articles</td>
+</tr>
+<tr>
+<td>$\partial_\mu F^{a\mu\nu}=0$</td>
+<td>$\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=0$</td>
+<td><code>the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case</code></td>
+</tr>
+<tr>
+<td>$\partial_{\imath}F_{a}^{\imath\jmath}=0$</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$</td>
+<td><code>the-particular-case-with-no-force-above-vr-...</code></td>
+</tr>
+<tr>
+<td>$M_{\alpha\beta}^{\ \ \ \imath\jmath}$</td>
+<td>$M_{\alpha\beta,\imath\jmath}$</td>
+<td><code>the-yukawa-sector-of-the-primordial-model-...</code></td>
+</tr>
+<tr>
+<td>$(t_a)_i{}^j$</td>
+<td>$(t_a)_{ij}$</td>
+<td><code>the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling</code></td>
+</tr>
+<tr>
+<td>$\bar\nu^{c}_L$, $\nu^{c}_L$</td>
+<td>kept: the $c$ is a conjugation mark, not a label (§1)</td>
+<td>6 articles</td>
+</tr>
+<tr>
+<td>$\gamma^{0}$, $\gamma^{5}$</td>
+<td>$\gamma_{0}$, $\gamma_5$ (the corpus writes 334 and 506 of the low forms)</td>
+<td>5 articles</td>
+</tr>
+<tr>
+<td>$\Lambda^{0}{}_{0}$</td>
+<td>$\Lambda_{00}$</td>
+<td><code>introduction-to-the-lorentz-group-in-biquaternionic-form</code></td>
+</tr>
+<tr>
+<td>$T^{t}{}_{t}$</td>
+<td>$T_{tt}$</td>
+<td><code>the-lagrangian-and-the-dirac-equation</code></td>
+</tr>
+<tr>
+<td>$A_\mu^{a}$, $R_{ab}A_\mu^{b}$</td>
+<td>$A_{A,\mu}T_{A}$, $A_{a,\mu}\mapsto R_{ab}A_{b,\mu}$</td>
+<td><code>the-connection-below-the-breaking</code>, <code>the-three-lines-in-su4-...</code></td>
+</tr>
+<tr>
+<td>$\varepsilon_{\imath\jmath}^{\ \ \rho}$</td>
+<td>$\varepsilon_{\imath\jmath\rho}$</td>
+<td>the conventions article, the axf article</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Class two: the single-letter labels.</strong> The first pass lowered the <code>\mathrm{...}</code> names and the text-style names and left every one-letter label in the caret. Those are the same defect, and the corpus already prints the low form elsewhere for most of them ($\mathrm{SU}(3)_{c}$ against $\mathrm{Spin}^{c}$ beside it, $\varpi_{\mathrm{cpl},\max}$ against $m_H^{\max}$ in one table). The repair is the same comma-subscript:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>as found</th>
+<th>repaired</th>
+<th style="text-align: right;">count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Xi_{0}^{L}$, $\tilde{Ξ}_{0}^{R}$, $\tilde\Xi^{L,R}_0$</td>
+<td>$\tilde\Xi_{0,L}$, $\tilde{Ξ}_{0,R}$, $\tilde\Xi_{0,L,R}$</td>
+<td style="text-align: right;">66 in 10</td>
+</tr>
+<tr>
+<td>$\tilde{Ξ}_{R}^{J}$, $\tilde{Ξ}^{J}$, $\tilde{Ζ}^{J}$</td>
+<td>$\tilde{Ξ}_{R,J}$, $\tilde{Ξ}_{J}$, $\tilde{Ζ}_{J}$</td>
+<td style="text-align: right;">35 in 1</td>
+</tr>
+<tr>
+<td>$G^{R}$, $G^{A}$, $G^{R/A}$</td>
+<td>$G_{R}$, $G_{A}$, $G_{R/A}$</td>
+<td style="text-align: right;">50 in 2</td>
+</tr>
+<tr>
+<td>$T_3^{R}$, $T_b^{L}$, $T^{A}$, $\tau_a$ labels</td>
+<td>$T_{3,R}$, $T_{b,L}$, $T_{A}$</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>$D_3^{A}$</td>
+<td>$D_{3,A}$</td>
+<td style="text-align: right;">15 in 2</td>
+</tr>
+<tr>
+<td>$\tilde\nabla_\Phi^{L}$, $\vec\nabla_\Phi^{R}$, $S_F^{L}$</td>
+<td>$\tilde\nabla_{\Phi,L}$, $\vec\nabla_{\Phi,R}$, $S_{F,L}$</td>
+<td style="text-align: right;">12 in 2</td>
+</tr>
+<tr>
+<td>$J_2^{L}$, $J_{\Phi}^{R}$, $\mathsf M_4^{L}$</td>
+<td>$J_{2,L}$, $J_{\Phi,R}$, $\mathsf M_{4L}$</td>
+<td style="text-align: right;">9 in 5</td>
+</tr>
+<tr>
+<td>$\omega^{A}$, $x^{A}{}_{\bar A}$, $\pi^{\bar A}$</td>
+<td>$\omega_{A}$, $x_{A\bar A}$, $\pi_{\bar A}$</td>
+<td style="text-align: right;">6 in 1</td>
+</tr>
+<tr>
+<td>$\mathcal S^{A}$, $\mathcal S^{0}$, $S_{\mathrm{gco}}^{R}$</td>
+<td>$\mathcal S_{A}$, $\mathcal S_{0}$, $S_{\mathrm{gco},R}$</td>
+<td style="text-align: right;">8 in 2</td>
+</tr>
+<tr>
+<td>$c^{A}$, $G^{Z}$, $G^{A}$ functionals</td>
+<td>$c_{A}$, $G_{Z}$, $G_{A}$</td>
+<td style="text-align: right;">4 in 1</td>
+</tr>
+<tr>
+<td>$\sigma^{E}$, $\sigma^{H}$, $F^{E}$, $F^{H}$</td>
+<td>$\sigma_{E}$, $\sigma_{H}$, $F_{E}$, $F_{H}$</td>
+<td style="text-align: right;">12 in 1</td>
+</tr>
+<tr>
+<td>$J^{Z}$, $J^{Y}$, $J^{3}$</td>
+<td>$J_{Z}$, $J_{Y}$, $J_{3}$</td>
+<td style="text-align: right;">10 in 4</td>
+</tr>
+<tr>
+<td>$\nu_{\Phi}^{\tau}$, $m_H^{\max}$, $M_{12}^{\min}$, $\tilde\nabla_{\Phi,\jmath}^{ea}$</td>
+<td>$\nu_{\Phi,\tau}$, $m_{H,\max}$, $M_{12,\min}$, $\tilde\nabla_{\Phi,ea,\jmath}$</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td>$M_u^{\mathcal{F}}$, $M_d^{\mathcal{F}\dagger}$</td>
+<td>$M_{u,\mathcal{F}}$, $M_{d,\mathcal{F}}^{\dagger}$</td>
+<td style="text-align: right;">25 in 1</td>
+</tr>
+<tr>
+<td>$b_k^{L}$, $b_{\imath}^{R}$</td>
+<td>$b_{k,L}$, $b_{\imath,R}$</td>
+<td style="text-align: right;">8 in 1</td>
+</tr>
+<tr>
+<td>$\sigma_{r'_{t}}^{\xi_{\mathrm{alt}},\omega}$, $\tilde{Ξ}^{\omega}$</td>
+<td>$\sigma_{r'_{t},\xi_{\mathrm{alt}},\omega}$, $\tilde{Ξ}_{\omega}$</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},1}^{A}$</td>
+<td>$\tilde\Pi_{\mathrm{id},1,A}$</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>$\mathcal C$: "$C_a=-C^a$"</td>
+<td>rewritten to name the raised source index in words</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The tail the first tables missed.</strong> Three groups were found only by the final sweep over single-letter exponents, and each is a reminder that the pattern list is not the corpus: the Christoffel symbols of <code>hawking-radiation-in-biquaternionic-form</code> ($\Gamma^{r}{}_{r'_t r'_t}\to\Gamma_{r r'_t r'_t}$, four sites, in the corpus's own $\Gamma_{abc}$ style); the mixed components of <code>gravitation-as-curvature</code> ($u^{t}\to u_{t}$, $a^{r}\to a_{r}$, $\Gamma^{r}{}_{tt}\to\Gamma_{rtt}$, $|a|=\sqrt{g_{rr}}a^{r}\to\sqrt{g_{rr}}a_{r}$); the dual colour field strength of <code>the-lagrangian-and-the-axion</code> ($F^{a'}_{\mathrm{dual},\imath\jmath}\to F_{\mathrm{dual},\imath\jmath a'}$, two sites, in the order the other twenty-four dual strengths already use); the momentum densities of <code>the-electro-gravimagnetic-...</code> ($\Pi^{E}_i\to\Pi_{E,i}$, $\Pi^{H}_i\to\Pi_{H,i}$); the two currents ($j^{t}\to j_{t}$ in the coupled Schrödinger article, $j^{x}\to j_{x}$ in the Klein-paradox article); the ghost and its mass in the gauge-fixing article ($c^{Z}\to c_{Z}$, $M_{c^Z}\to M_{c,Z}$); and the fermion-flavour labels of the neutral-current coefficient table ($c^{f}_{V}\to c_{V,f}$, $T^{f}_{3}\to T_{3,f}$).</p>
+<p><strong>The malformed carets were repaired, not lowered.</strong> The earlier scripted passes left a handful of carets with no base or with a doubled brace: <code>^\ \ \rho</code>, <code>^\ \imath</code>, <code>^n_{\imath}</code>, and the mixed forms <code>\Lambda^{0}{}_{0}</code>, <code>T^{t}{}_{t}</code>, <code>(t_a)_i{}^j</code>, <code>F_{\Phi}{}^{\imath}{}_{\jmath}</code>. Each was rewritten as a single low index. The residue of those passes is now zero.</p>
+<p><strong>What the second pass did not touch, and why.</strong> Three groups stay in the caret because they are not labels: the group-component marks ($\mathrm{SO}^{+}$ sixteen times, $\mathrm{Spin}^{c}$ sixteen, $P_+^{\uparrow}$ four --- the component of a group name, exactly as the group-name sections fix it), the Weyl axiom ($X^{j}Z^{k}=q^{jk}Z^{k}X^{j}$, three sites in three definition articles, §9), and the charge-conjugation mark $\bar\nu^{c}$ (ten sites), which is a conjugation in the sense of §1 and not a name.</p>
+<p><strong>The third sweep: labels with a sign or a component in the caret.</strong> A last pass over every caret whose exponent is a sign or a zero found three more classes, all of them labels under §<em>The Caret</em> and none of them a power:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>as found</th>
+<th>repaired</th>
+<th style="text-align: right;">count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^{\pm}$, $W^{\pm}_{\imath}$, $W^{\pm}_{L}$</td>
+<td>$W_{\pm}$, $W_{\pm,\imath}$, $W_{\pm,L}$</td>
+<td style="text-align: right;">55</td>
+</tr>
+<tr>
+<td>$J^{\pm}$, $K^{\pm}$, $S^{\pm}$, $D^{\pm}$, $F^{\pm}$, $Q^{\pm}$, $\Gamma^{\pm}$, $\Omega^{\pm}$, $\tau^{\pm}$, $\alpha^{\pm}$, $f^{\pm}$, $u^{\pm}$, $p^{\pm}$, $j^{\pm}$</td>
+<td>the same with $_{\pm}$, label first, index after the comma</td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr>
+<td>$\xi^{\pm}$, $\pi^{\pm}$, $G^{\pm}$, $\xi^{0}$, $\pi^{0}$, $G^{0}$</td>
+<td>$\xi_{\pm}$, $\pi_{\pm}$, $G_{\pm}$, $\xi_{0}$, $\pi_{0}$, $G_{0}$</td>
+<td style="text-align: right;">35</td>
+</tr>
+<tr>
+<td>$\omicron_{\mathrm{pot}}^{0}$, $\omicron_{\mathrm{hgs}}^{0}$, $\xi_{\mathrm{scl}}^{0}$</td>
+<td>$\omicron_{\mathrm{pot},0}$, $\omicron_{\mathrm{hgs},0}$, $\xi_{\mathrm{scl},0}$</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>$\tilde{Ξ}^{0}$, $\tilde{Ξ}^{0+}$, $\tilde{Ξ}^{0{}^{*}}$</td>
+<td>$\tilde{Ξ}_{0}$, $\tilde{Ξ}_{0,+}$, $\tilde{Ξ}_{0}^{*}$</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>$Y_{l}^{l_z}$, $Y_{l}^{s_{\mathrm{tot},z}-\frac12}$</td>
+<td>$Y_{l,l_z}$, $Y_{l,s_{\mathrm{tot},z}-\frac12}$</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr>
+<td>$H^{sl}$</td>
+<td>$H_{\mathrm{sl}}$</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>$\Gamma^{r}{}_{r'_t r'_t}$, $\Gamma^{r'_{t}}{}_{r\,r'_{t}}$</td>
+<td>$\Gamma_{r r'_t r'_t}$, $\Gamma_{r'_t r\,r'_t}$</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>$u^{t}$, $a^{r}$, $\Gamma^{r}{}_{tt}$, $\sqrt{g_{rr}}a^{r}$</td>
+<td>$u_{t}$, $a_{r}$, $\Gamma_{rtt}$, $\sqrt{g_{rr}}a_{r}$</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>$p^{0}$, $p^{3}$, $J^{0}$, $\gamma^{5\,2}$</td>
+<td>$p_{0}$, $p_{3}$, $J_{0}$, $\gamma_{5}^{2}$</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two repairs in that sweep had to be undone and redone</strong>, and they are recorded because they show where a mechanical rule meets a glyph: $\xi^{0*}$ first became <code>\xi_{0}*}</code> — a broken brace, caught by the parity check and repaired to $\xi_{0}^{*}$ — and $W^{\pm}_{\imath}$ first became $W_{\pm}_{\imath}$, a double subscript, repaired to $W_{\pm,\imath}$ in 22 sites. Brace and dollar parity were rechecked over all 830 files after each of these passes and hold at the end.</p>
+<p><strong>What the third sweep did not touch, and why.</strong> Three classes survive it. They are counted in §3.3, and none of them is an index.</p>
+<p><strong>A correction to an earlier draft of this section.</strong> It said the conventions "declare" $K^{0}$, $\mathrm{Cl}^{i}$, $M_4^{\sigma}$ and $\Lambda^{k}$ as named grades. They do not. The conventions list four things a caret may carry --- a power, a conjugation, a transposition, a construction --- and then stop. The sentence that named those glyphs was an article's own claim about the conventions, quoted here as though it were the conventions, and it is withdrawn. The same glyphs are still printed in the corpus today, and they are a defect by §<em>The Caret</em>: a variant of an object is a name and every name stands in the subscript.</p>
+<p><strong>Why they are not repaired here.</strong> The low forms collide with objects already in the corpus. $K_0$, $B_0$, $D_0$, $P_0$ and $A_0$ are in use --- 26, 119, 15, 18 and 226 occurrences --- as coefficients, as momenta and as $K_0$ the scalar kaon, and a blind $K^{0}\to K_{0}$ would put two different objects under one glyph in the articles that carry both. The repair needs one decision from the author per letter family, not a substitution, so it is left standing and reported rather than guessed.</p>
+<p><strong>The one class left open for a different reason.</strong> 948 parenthesised tags --- $\delta^{(4)}$, $S^{(2)}$, $T^{(k)}$, $\mathcal{D}^{(k)}$, $\mathcal{L}^{(\pi)}$, $\mathcal{O}^{(n)}$. They are dimension, rank and degree tags, the same kind the conventions themselves permit when they list $\Lambda^{k}TM$ with the caret carrying the degree; $\delta^{(4)}(x)$ is not a power of a delta. The recommendation is to keep them and to add "a parenthesised dimension or rank tag" to the list of constructions in §1. If the author rules them labels, the repair is mechanical and local: $\delta^{(4)}\to\delta_{4}$, $S^{(2)}\to S_{2}$, $T^{(k)}\to T_{k}$, $\mathcal{D}^{(k)}_{\imath_2\imath}\to\mathcal{D}_{k,\imath_2\imath}$ --- which is what the same display already does for $T_{k,\imath}$ one line above it.</p>
+<h2 id="33-what-remains-with-counts">3.3 What Remains, With Counts</h2>
+<p>The corpus holds 69,213 carets in 823 of its 830 files. Sorted by what the caret carries:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what the caret carries</th>
+<th style="text-align: right;">count</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a power, a conjugation, a transposition, a construction or a limit ($m^{2}$, $\pi^{2}$, $^{*}$, $^{\dagger}$, $^{\natural}$, $^{\mathsf T}$, $^{\otimes n}$, $e^{i\theta}$, $g^{5}$, $\sum^{n}$)</td>
+<td style="text-align: right;">68,170</td>
+<td>allowed, §1</td>
+</tr>
+<tr>
+<td>a parenthesised dimension, rank or degree tag ($\delta^{(4)}$, $S^{(2)}$, $T^{(k)}$)</td>
+<td style="text-align: right;">948</td>
+<td>allowed by precedent: the conventions print $\delta^{(4)}$ themselves</td>
+</tr>
+<tr>
+<td>a group name or group component ($\mathrm{SO}^{+}$, $\mathrm{Spin}^{c}$, $\Gamma^{0}_{1,3}$)</td>
+<td style="text-align: right;">36</td>
+<td>a name of a group, not a variant of an object; kept</td>
+</tr>
+<tr>
+<td>a named object or grade ($K^{0}$, $\bar K^{0}$, $B^{0}$, $\bar B^{0}$, $D^{0}$, $P^{0}$, $A^{0}$, $\Lambda^{0}$, $\mathrm{Cl}^{i}$, $M_4^{\sigma}$)</td>
+<td style="text-align: right;">62</td>
+<td><strong>defect</strong>, §<em>The Caret</em>: left for the author, §3.2</td>
+</tr>
+<tr>
+<td><strong>a spacetime, spinor, internal, colour or generator index</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td><strong>the rule holds</strong></td>
+</tr>
+<tr>
+<td><strong>a label that names only the object's variant</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td>the three sweeps removed them</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 62 are the whole of what stands between the corpus and its own rule. They are not an index and they do not raise a metric; they are names in the wrong slot, and the reason they are still there is written in §3.2: the low forms collide with $K_0$, $B_0$, $D_0$, $P_0$ and $A_0$ as the corpus already uses them.</p>
 <h2 id="4-the-contradictions">4. The Contradictions</h2>
 <p><strong>Three articles state the rule and break it.</strong></p>
 <ol>
@@ -809,7 +1135,7 @@
 <p><strong>Two articles use a background metric with low indices.</strong> <code>the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena</code>, line 69, writes $g_{\mu\nu}=\lambda^{2}\eta_{\mu\nu}$; the indices are low and the formula is the standard conformal route. <code>the-dirac-sector-on-a-frame</code>, line 27, writes $\eta=\mathrm{diag}(1,-1,-1,-1)$ inside the declared standard-theory check. Neither metric formula raises an index, so neither is a contravariant defect; both are second-metric questions for the metric audit. The Weyl article's $C_{abcd}C^{abcd}$ is a separate contravariant defect, recorded in §3.</p>
 <p><strong>No inverse metric is written as a raised symbol.</strong> The one $g^{\mu\nu}$ (<code>the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices</code>, line 40) and the ten $g^{\imath\jmath}$ (<code>conservation-as-a-consequence</code>, <code>the-exact-gravitational-action</code>, <code>the-feynman-rules-of-the-primordial-model</code>, <code>the-scalar-sector-on-a-frame</code>) are now $G_{\mu\nu}$ and $G_{\imath\jmath}$.</p>
 <h2 id="7-the-strategy">7. The Strategy</h2>
-<p><strong>Do the repair in five passes, in this order.</strong> The order is by cost, not by count. The first pass removes the contravariant defect proper; the later passes remove the raised labels and the two shorthands.</p>
+<p><strong>Do the repair in seven passes, in this order.</strong> The order is by cost, not by count. The first pass removes the contravariant defect proper; the later passes remove the raised labels and the two shorthands.</p>
 <p><strong>Pass 1: the spacetime and vector indices.</strong> Lower every index and put the weight in the sum. This pass touches 124 articles, but most carry one to eight tokens. Three of them are started: <code>the-dirac-sector-on-a-frame</code> and the strong-sector display of <code>minimal-coupling-and-the-total-action-with-the-standard-model</code> are converted, and <code>an-external-construction-of-space-from-quaternionic-spinors</code> carries no raised token. The archetypes are mechanical:</p>
 <p>$$
 F^{\mu\nu}F_{\mu\nu}\;\longrightarrow\;\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath},
@@ -854,6 +1180,16 @@ S^{\omega}\;\longrightarrow\;S_{\omega}.
 $$</p>
 <p><strong>The sector labels are the same repair.</strong> The <code>\mathrm{...}</code> names in the caret are labels: $\psi^{\mathrm{mech}}\to\psi_{\mathrm{mech}}$, $\gamma^{\mathrm{gco}}\to\gamma_{\mathrm{gco}}$, $\phi^{\mathrm{kin}}\to\phi_{\mathrm{kin}}$. There were 424 of them in 80 articles; <strong>all 464, the parenthesised ones included, are now subscripts</strong>. They are the largest single class by count and the cheapest to repair: the caret becomes an underscore and nothing else changes.</p>
 <p><strong>The summation shorthand is a sentence, not a glyph.</strong> <code>the-lagrangian-and-the-coupled-proca-equation-in-polar-variables</code>, line 58, writes "the summation conventions of the material sector understood". Replace it with the sum. <code>the-conformal-group-in-biquaternionic-form</code>, line 39, writes "a repeated index is summed". Replace it with the sum. The rule is one sentence: no index is summed by convention.</p>
+<p><strong>Pass 6: the rescan, and the two classes the first five missed.</strong></p>
+<p>The first five passes fixed what their patterns matched, and the report that they were complete was a report about those patterns. The sixth pass is the one that reads the corpus instead of the pattern:</p>
+<ol>
+<li>Classify every caret by base and exponent into the eleven boxes of §3.2.</li>
+<li>Print the boxes that can hold an index or a label, with one context line each, and read them by hand.</li>
+<li>Split the hits into decoration ($^{\flat}$, $^{\perp}$, $^{\sim}$, $^{\parallel}$, $^{\wedge}$, $\mathrm{Spin}^{c}$), power, tag and defect.</li>
+<li>Repair only the defect: the index lowered in place, the contracting pair written as a weighted sum, the label moved into the comma-subscript.</li>
+</ol>
+<p><strong>Status.</strong> Done. 148 raised indices in 47 articles and 241 single-letter labels in 33 articles were lowered; the two tables of §3.2 are the record. The scan that follows the pass returns no raised index and no single-letter label. Two classes were deliberately left and are argued in §3.2 and §9: the 948 parenthesised tags, and the group-component, conjugation and Weyl-axiom carets.</p>
+<p><strong>Pass 7: the sign and component labels.</strong> The last sweep takes every caret whose exponent is a sign, a zero or a quantum number: the charged generators $W^{\pm}$, $J^{\pm}$, $K^{\pm}$, the Goldstones $\xi^{\pm}$, $\pi^{\pm}$, $G^{\pm}$, the neutral components $\xi^{0}$, $\pi^{0}$, the multiplet entries $\omicron_{\mathrm{pot}}^{0}$, $\tilde{Ξ}^{0}$, the spherical harmonics $Y_{l}^{l_z}$, the hyperboloid label $H^{sl}$, the last Christoffels and the time components $p^{0}$, $J^{0}$. The rule is the one the conventions give twice: a label stands in the subscript, the label comes first and an index already there follows it after the comma. <strong>Status.</strong> Done; the table in §3.2 is the record. What the pass leaves standing is the named-object class of §3.3, which needs an author's decision and not a pattern.</p>
 <p><strong>The rewrite is local.</strong> Lower the index, add the weight where the metric was used, and leave the physics. A display that carries a raised index in a definition carries it in every later use; the definition is the place to start.</p>
 <h2 id="8-the-verification">8. The Verification</h2>
 <p><strong>The check is a scan with four patterns and one manual pass.</strong> The patterns find the defect; the manual pass separates a quoted display from an article display.</p>
@@ -869,16 +1205,66 @@ grep -rnoE '(\b[TGAWfXZjudq])\^\{?[a-cfgr0-9]' articles_physics/*.md
 # Dirac slash (the corpus spells it \not k, never \slashed)
 grep -rnoE '\\not\s*\{?[A-Za-z]' articles_physics/*.md
 </code></pre>
+<p><strong>The second filter is a classifier, and it is the one that found the residue of §3.2.</strong> It walks every caret, takes the exponent and the base, and puts the pair in one of the eleven boxes; the boxes that can hold an index or a label are then read by hand:</p>
+<pre><code class="language-python">import glob, re, collections
+DECOR = {'\\flat','\\perp','\\parallel','\\sim','\\natural','\\dagger','\\ast','\\pm',
+         '\\times','\\star','\\vartheta','*','\\wedge','\\vee','\\bullet'}
+IDX = re.compile(r'^(?:\\imath|\\jmath|\\mu|\\nu|\\rho|\\sigma|\\lambda|\\kappa'
+                 r'|\\alpha|\\beta|\\gamma|\\delta|[ijkabc](?![a-zA-Z]))+')
+rows = []
+for f in glob.glob('articles_physics/*.md'):
+    s = open(f, encoding='utf-8').read()
+    for m in re.finditer(r'\^', s):
+        i = m.start() + 1
+        if i &lt; len(s) and s[i] == '{':
+            d, k = 0, i
+            while k &lt; len(s):
+                d += (s[k] == '{') - (s[k] == '}')
+                if d == 0: break
+                k += 1
+            sup, end = s[i+1:k], k+1
+        else:
+            sup, end = s[i:i+1], i+1
+        b = m.start()
+        while b &gt; 0 and (s[b-1].isalnum() or s[b-1] in '\\_^{}()'):
+            b -= 1
+        rows.append((f, s[b:m.start()], sup, s[max(0,m.start()-70):end+40]))
+box = collections.Counter()
+for f, base, sup, _ in rows:
+    if sup in DECOR:            box['decoration'] += 1
+    elif sup.isdigit():         box['power'] += 1
+    elif IDX.fullmatch(sup):    box['index'] += 1
+    elif sup.startswith('('):   box['parenthesised tag'] += 1
+    elif re.fullmatch(r'[A-Za-z]', sup): box['single letter'] += 1
+    else:                       box['other'] += 1
+print(box)
+for f, base, sup, ctx in rows:
+    if IDX.fullmatch(sup) or re.fullmatch(r'[A-Za-z]', sup):
+        print(f, base[-12:], '^' + sup, '|', ctx[:80])
+</code></pre>
+<p><strong>The classifier's boxes are not verdicts.</strong> Its <code>index</code> box holds $(-1)^{k}$ and $\operatorname{tr}\Xi^{k}$; its <code>single letter</code> box holds $2^{k}$ and $e^{G}$; its <code>other</code> box holds every multi-character exponent. The verdict is the read: a caret is a defect when its base is a field, derivative, curvature, generator or coordinate and its exponent is an index letter or a label word. §3.2 is the record of that read.</p>
 <p><strong>The scan must be base-aware.</strong> A bare caret search returns $2^{k}$, $e^{\varsigma}$, $\gamma^{2}$ and $\mathbb{B}^{\times}$ as false positives. The four patterns above are the first filter; the second filter is the list of power, conjugation, transposition, construction and name bases in §1.</p>
 <p><strong>The acceptance test is zero hits outside a named quotation.</strong> A hit inside a display introduced by a sentence that names the source is allowed and must be recorded as a quotation in the article. A hit in the article's own display is a defect, whether or not the sentence discusses the raised form.</p>
 <p><strong>The metric test is separate.</strong> The unit metric is declared as $\delta_{\imath\jmath}=(1,1,1,1)$. The one declared non-unit interval is <code>the-lagrangian-and-linearised-gravity</code>. A second metric written low is a metric-audit question, not this audit's, and it is recorded in §6.</p>
+<p><strong>The rebuild invariant.</strong> The migration was re-run from the committed state with one rule enforced on every substitution: a rule that changes the brace balance of a file is refused, not applied. A rule that lowers a label by deleting a brace --- the shape a careless substitution takes, $W^{+}}\to W_{+}$ --- cannot pass that test, and the two failures of the sign sweep, the broken $\xi_{0}*}$ and the double subscript $W_{\pm}_{\imath}$, are both of that shape. After the rebuild the corpus returns <code>imbalanced []</code>, dollar parity even on all 830 files, <code>double subscript 0</code>, <code>raised Greek index 0</code>, <code>raised gamma 0</code> and <code>raised Christoffel 0</code>.</p>
 <h2 id="9-the-decisions">9. The Decisions</h2>
 <p><strong>One decision belongs to the author, and the rest are settled.</strong></p>
 <ol>
 <li><strong>The interval.</strong> <code>the-lagrangian-and-linearised-gravity</code> keeps $\mathrm{diag}(-1,+1,+1,+1)$ and says it is kept "until the article is rewritten in the corpus's". It is the corpus's only non-unit interval, it is declared in the article, and it is not a contravariant defect: the article writes its indices low.</li>
 </ol>
 <p><strong>The exception question is settled and it is not a decision.</strong> The convention admits no quotation, no comparison block and no section-level waver. The three articles that declared one are migrated, the declarations are struck from this audit, and the rule the corpus states in words — one metric, the identity, so a raised index names a second metric — governs every display in every article. Where an article must speak of another text's raised index, it names it in words; where it must print a standard result, it prints it low.</p>
-<p><strong>The order of work is the five passes of §7, and all five are done.</strong> 1,106 index tokens in 166 articles and 464 sector labels in 84 articles now stand low; no caret in the corpus carries an index or a sector label; the four slashes are basis-operator sums. The carets that survive are powers, integral limits, the transpose decoration and the conjugation decorations, all of them permitted. What is left is the author's call on the two twistor articles that state in words that their displays cannot be read all-low, and the interval question of <code>the-lagrangian-and-linearised-gravity</code>.</p>
+<p><strong>The order of work is the seven passes of §7, and all seven are done.</strong> 1,106 index tokens in 166 articles and 464 sector labels in 84 articles stand low from the first five passes; the sixth pass lowered the raised indices and the single-letter labels of §3.2, roughly three hundred tokens in all. No caret in the corpus now carries a spacetime, spinor, internal, colour or generator index, and none carries a single-letter label; the four slashes are basis-operator sums. The corpus holds 69,213 caret tokens, and all but 948 of them are powers, integral limits, transpositions, conjugations, group-component marks, dimension tags, complement decorations, declared names or the Weyl axiom.</p>
+<p><strong>Three decisions remain with the author, and none is a defect the passes could settle mechanically.</strong></p>
+<ol>
+<li><strong>The parenthesised tags.</strong> 948 sites of the form $\delta^{(4)}$, $S^{(2)}$, $T^{(k)}$, $\mathcal{D}^{(k)}$, $\mathcal{L}^{(\pi)}$, $\mathcal{O}^{(n)}$. They are dimension, rank and degree tags; the conventions already permit the caret to carry a degree when they list $\Lambda^{k}TM$; and $\delta^{(4)}(x)$ cannot be read as a power. The recommendation is to keep them and to name them in §1 as a construction. If they are ruled labels, the repair is mechanical: $\delta^{(4)}\to\delta_{4}$, $S^{(2)}\to S_{2}$, $T^{(k)}\to T_{k}$, $\mathcal{D}^{(k)}_{\imath_2\imath}\to\mathcal{D}_{k,\imath_2\imath}$.</li>
+<li>
+<p><strong>The group-component marks.</strong> $\mathrm{SO}^{+}$ and $\mathrm{Spin}^{c}$ stand beside $\mathrm{SU}(3)_{c}$ and $\mathrm{U}(1)_{Y}$: in the first pair the mark names the component or the extension of one group, in the second the label names the theory the group acts on. The audit keeps the first raised and the second low, and it states the distinction in §3.2 so that the next pass does not undo either.</p>
+</li>
+<li>
+<p><strong>The named-object marks.</strong> 62 sites: $K^{0}$, $B^{0}$, $D^{0}$, $P^{0}$ in 11 articles, $A^{0}$, $\Lambda^{0}$, $\mathrm{Cl}^{i}$, $M_4^{\sigma}$ in 13. They are a defect by §<em>The Caret</em> and not by a reading of the metric, and they are the only carets in the corpus that still name a variant of an object from the caret. The reason they are not repaired is in §3.2: $K_0$, $B_0$, $D_0$, $P_0$ and $A_0$ are already in use for other objects, 26, 119, 15, 18 and 226 times. The decision needed is the low glyph for each family — subscript, another letter, or a spelled qualifier — and the repair is one substitution per family once it is made.</p>
+</li>
+</ol>
+<p><strong>What is still open outside the caret.</strong> The two twistor articles that state in words that their displays cannot be read all-low (<code>congruence-twistors-and-the-fields-they-generate</code>, and the $\Pi^{AB}$, $F_{AB}$ block), and the interval question of <code>the-lagrangian-and-linearised-gravity</code>. Both are the author's call and both are recorded in §4 and §6.</p>
 <p><strong>One sentence for the author.</strong> The corpus has one metric, the identity; the raised index is therefore not a shorthand but a second metric in disguise. Every raised token in the worklist is the same defect, and every one has the same repair: lower the index, write the weight, and leave the physics.</p>
       </div>
     </main>

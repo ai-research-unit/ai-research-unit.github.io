@@ -242,19 +242,19 @@ $$</p>
 <p>The authors state the extendability result as complete under the stated hypotheses — a Liapunov boundary and Hölder data. Read as a statement about the classical chiral boundary-value problem, it is the scattering-theoretic question of Athanasiadis, Martin and Stratis [1999], here solved by quaternionic means.</p>
 <h2 id="a-numerical-method-from-the-fundamental-solutions">A Numerical Method from the Fundamental Solutions</h2>
 <p>The kernels assembled above are not only a language for the boundary-value problem; they are a computational basis for it. A survey by Khmelnytskaya and Kravchenko reports a method that solves the <strong>exterior</strong> chiral scattering problem by collocation on these very kernels, and reports its measured convergence. It is the one place in the corpus's sources where the biquaternionic apparatus is shown computing rather than describing.</p>
-<p><strong>The problem.</strong> Let $\Gamma$ be the boundary of a perfectly conducting body and $\Omega^-$ the exterior domain. Find fields satisfying the time-harmonic chiral system in $\Omega^-$, the outgoing radiation condition at infinity (the Silver–Müller condition of the previous section), and the boundary condition</p>
+<p><strong>The problem.</strong> Let $\Gamma$ be the boundary of a perfectly conducting body and $\Omega_{-}$ the exterior domain. Find fields satisfying the time-harmonic chiral system in $\Omega_{-}$, the outgoing radiation condition at infinity (the Silver–Müller condition of the previous section), and the boundary condition</p>
 <p>$$
 \vec{\mathcal E}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\times\vec u(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\vec f(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
 \qquad (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\Gamma ,
 $$</p>
 <p>with $\vec f$ a prescribed tangential field; this is the source's equation $(14)$. The source writes it for the unnormalised fields of its §3, in which the diagonalising combinations are $\vec\xi=\vec E+i\vec H$ and $\vec{\tilde{Ξ}}_{\mathrm{sp}}=\vec E-i\vec H$ with the same two wavenumbers $\nu_{\Phi}^+,\nu_{\Phi}^-$; the normalised fields $\vec{\mathcal E},\vec{\mathcal H}$ of this article are used below, and the two conventions describe the same equations.</p>
-<p><strong>The basis.</strong> The approximation space is spanned by the fundamental solutions of the two shifted operators, evaluated at source points placed on an auxiliary surface. For the exterior problem the sources lie on a closed surface $\Gamma^-$ enclosed by $\Gamma$, the points $\{y_j^-\}$ being dense on it, and the two families are</p>
+<p><strong>The basis.</strong> The approximation space is spanned by the fundamental solutions of the two shifted operators, evaluated at source points placed on an auxiliary surface. For the exterior problem the sources lie on a closed surface $\Gamma_{-}$ enclosed by $\Gamma$, the points $\{y_j_{-}\}$ being dense on it, and the two families are</p>
 <p>$$
-\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}=\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_j^-),
+\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}=\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_j_{-}),
 \qquad
-\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}=\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_j^-),
+\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}=\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_j_{-}),
 $$</p>
-<p>the source's systems $(11)$; for the interior problem the sources lie on a surface $\Gamma^+$ enclosing the scatterer and the same construction uses $(10)$. That a dense set of sources suffices is the content of the source's two <strong>completeness theorems</strong> (Theorems 5 and 6): for boundary data in $H^s(\Gamma)$, $s&gt;1$, that are extendable into the relevant domain, and provided $\nu_{\Phi}^{+2},\nu_{\Phi}^{-2}$ are not Dirichlet eigenvalues of the auxiliary domain, the data are approximated to arbitrary precision in $H^{s-1}(\Gamma)$ by right-linear combinations</p>
+<p>the source's systems $(11)$; for the interior problem the sources lie on a surface $\Gamma_{+}$ enclosing the scatterer and the same construction uses $(10)$. That a dense set of sources suffices is the content of the source's two <strong>completeness theorems</strong> (Theorems 5 and 6): for boundary data in $H^s(\Gamma)$, $s&gt;1$, that are extendable into the relevant domain, and provided $\nu_{\Phi}^{+2},\nu_{\Phi}^{-2}$ are not Dirichlet eigenvalues of the auxiliary domain, the data are approximated to arbitrary precision in $H^{s-1}(\Gamma)$ by right-linear combinations</p>
 <p>$$
 \vec{\mathcal E}_{\Gamma,N}=\tfrac12\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}\,a_j+\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}\,b_j\Bigr),
 \qquad
@@ -267,9 +267,9 @@ $$</p>
 \qquad
 \mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}\,a_j-\sum_{j}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}\,b_j\Bigr)=0
 $$</p>
-<p>as two further equations at each collocation point. Second, the unknowns are the $2N$ biquaternions $a_j,b_j$, that is $8N$ complex numbers; each collocation point supplies the two complex tangential components of the boundary condition plus the two scalar conditions, four complex equations in all, so $2N$ points close the system, which is linear in the coefficients. Collocating the boundary condition rather than the field is justified by a stability estimate of the source: the field in any closed interior subset $\Omega^-_r$ of $\Omega^-$ is controlled by the boundary residual,</p>
+<p>as two further equations at each collocation point. Second, the unknowns are the $2N$ biquaternions $a_j,b_j$, that is $8N$ complex numbers; each collocation point supplies the two complex tangential components of the boundary condition plus the two scalar conditions, four complex equations in all, so $2N$ points close the system, which is linear in the coefficients. Collocating the boundary condition rather than the field is justified by a stability estimate of the source: the field in any closed interior subset $\Omega_{-}_r$ of $\Omega_{-}$ is controlled by the boundary residual,</p>
 <p>$$
-\|\vec{\mathcal E}\|_{\infty,\Omega^-_r}+\|\vec{\mathcal H}\|_{\infty,\Omega^-_r}
+\|\vec{\mathcal E}\|_{\infty,\Omega_{-}_r}+\|\vec{\mathcal H}\|_{\infty,\Omega_{-}_r}
 \le C\,\|\vec u\times\vec{\mathcal E}\|_{L^2(\Gamma)} .
 $$</p>
 <p><strong>The impedance variant.</strong> The survey notes that the same basis serves other boundary-value problems of the Maxwell system, notably the <strong>impedance</strong> problem, whose boundary condition $\vec E\times\vec u-Z_{\mathrm s}\,[(\vec H\times\vec u)\times\vec u]=\vec f$ (the survey's $Z_{\mathrm s}$ is written $\zeta$) replaces the perfect-conductor condition $\vec{\mathcal E}\times\vec u=\vec f$ of the problem above. It changes only the coefficient matrix of the collocation system, not the basis or the counting argument. The bracket is the tangential part of $\vec H$ up to sign, $[(\vec H\times\vec u)\times\vec u]=(\vec H\cdot\vec u)\vec u-\vec H$, and it is tangential to $\Gamma$ for any $\vec H$, so the added term is invisible to the normal component of the condition and $Z_{\mathrm s}=0$ returns the perfect-conductor case; that is why the modification is a coefficient change and nothing else.</p>
@@ -560,12 +560,12 @@ $$</p>
 <td>Boundary Sobolev space of order $s$; data of the completeness theorems live in $H^s$, $s&gt;1$</td>
 </tr>
 <tr>
-<td>$\Omega^\pm$, $\Gamma^\pm$</td>
+<td>$\Omega_{\pm}$, $\Gamma_{\pm}$</td>
 <td>Exterior/interior domain and the auxiliary surface carrying the source points</td>
 </tr>
 <tr>
-<td>$y_j^\pm,\ a_j,b_j\in\mathbb B$</td>
-<td>Source points on $\Gamma^\pm$ and the biquaternionic coefficients of the collocation trial functions</td>
+<td>$y_j_{\pm},\ a_j,b_j\in\mathbb B$</td>
+<td>Source points on $\Gamma_{\pm}$ and the biquaternionic coefficients of the collocation trial functions</td>
 </tr>
 <tr>
 <td>$\vec f,\ \mathrm{Sc}$</td>

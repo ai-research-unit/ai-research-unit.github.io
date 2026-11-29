@@ -83,13 +83,13 @@ R\in O(2),\quad \det R=-1,\quad R^2=I_2 ,
 $$
 an element of $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$, and the $\mathbb{Z}_2$ is the exchange of the two branches — the reversal of the contour's orientation. In the rotated basis the $2\times2$ Green's function matrix takes the form
 $$
-\mathcal G = \begin{pmatrix} G_{\mathrm{Kel}} &amp; G^R \ G^A &amp; 0\end{pmatrix},
+\mathcal G = \begin{pmatrix} G_{\mathrm{Kel}} &amp; G_{R} \ G_{A} &amp; 0\end{pmatrix},
 $$
 with the $qq$ entry <strong>exactly zero</strong>; this was verified by explicit rotation of a consistent CTP matrix and is a general algebraic identity, not an approximation.</li>
 <li><strong>Established (algebra).</strong> At equilibrium the Keldysh component obeys the <strong>fluctuation–dissipation relation</strong>
 $$
-G_{\mathrm{Kel}}(\omega) = \coth\frac{\beta\omega}{2}\,\big(G^R(\omega)-G^A(\omega)\big)
-= \big(1+2n_{\mathrm B}(\omega)\big)\big(G^R(\omega)-G^A(\omega)\big),
+G_{\mathrm{Kel}}(\omega) = \coth\frac{\beta\omega}{2}\,\big(G_{R}(\omega)-G_{A}(\omega)\big)
+= \big(1+2n_{\mathrm B}(\omega)\big)\big(G_{R}(\omega)-G_{A}(\omega)\big),
 $$
 whose thermal factor is a <strong>central scalar</strong>, so it multiplies every entry of the module structure identically. For a scalar biquaternion field the whole CTP structure is therefore block diagonal with respect to the sector split, with the branch index external; for a spinor field the entries are matrix-valued and non-central.</li>
 <li><strong>Established (framework).</strong> The equivalence with Matsubara is the standard equivalence, and the framework's interpretation is that the KMS analyticity strip — the compactified material direction — is what makes the equilibrium Keldysh function determined by the spectral function. Away from equilibrium the strip is absent and the Keldysh function is an independent datum.</li>
@@ -107,7 +107,7 @@ The generating functional is
 $$
 Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}] = \int\mathcal{D}\tilde{Ξ}_+\mathcal{D}\tilde{Ξ}_-\;\exp(i\theta_{\mathrm{act}}^{+}-i\theta_{\mathrm{act}}^{-}+i\theta_{\mathrm{src}}),
 $$
-with the branch actions $\theta_{\mathrm{act}}^{\pm}=S[\tilde{Ξ}_\pm]\frac{2\pi}{h}$ and the source angle $\theta_{\mathrm{src}}=\frac{2\pi}{h}\int(\tilde J_{\Phi,+}\tilde{Ξ}_+-\tilde J_{\Phi,-}\tilde{Ξ}_-)$, all real and dimensionless because each is a real action over $\frac{h}{2\pi}$ or a real pairing over $\frac{h}{2\pi}$; the relative sign is between the two branches. The two-branch action is the difference of two copies of the ordinary action, and the minus branch is integrated with the opposite orientation, which is what makes the formalism genuinely <em>in-in</em>: the final state is summed over, not fixed. This is standard (Schwinger 1961; Keldysh 1964; Kadanoff–Baym; see the cited reviews) and is transcribed.</p>
+with the branch actions $\theta_{\mathrm{act},\pm}=S[\tilde{Ξ}_\pm]\frac{2\pi}{h}$ and the source angle $\theta_{\mathrm{src}}=\frac{2\pi}{h}\int(\tilde J_{\Phi,+}\tilde{Ξ}_+-\tilde J_{\Phi,-}\tilde{Ξ}_-)$, all real and dimensionless because each is a real action over $\frac{h}{2\pi}$ or a real pairing over $\frac{h}{2\pi}$; the relative sign is between the two branches. The two-branch action is the difference of two copies of the ordinary action, and the minus branch is integrated with the opposite orientation, which is what makes the formalism genuinely <em>in-in</em>: the final state is summed over, not fixed. This is standard (Schwinger 1961; Keldysh 1964; Kadanoff–Baym; see the cited reviews) and is transcribed.</p>
 <p><strong>The doubled Green's functions.</strong> The basic objects are the branch-indexed two-point functions
 $$
 G_{ab}(x,y) = -i\big\langle T_{\mathcal{C}}\,\tilde{Ξ}_a(x)\,\tilde{Ξ}_b(y)\big\rangle ,
@@ -117,9 +117,9 @@ whose components are the time-ordered ($G_{++}$), anti-time-ordered ($G_{--}$), 
 $$
 G_{++}+G_{--} = G_{+-}+G_{-+} = G_{\mathrm{Kel}} ,
 \qquad
-G_{++}-G_{+-}=G^R ,
+G_{++}-G_{+-}=G_{R} ,
 \qquad
-G_{+-}-G_{--}=G^A ,
+G_{+-}-G_{--}=G_{A} ,
 $$
 which define the Keldysh, retarded, and advanced functions. These identities are algebraic and are the skeleton of the whole formalism; they hold for biquaternion-valued fields as they stand, because they involve only the branch index.</p>
 <p><strong>The two-branch action in the framework.</strong> For the quadratic biquaternion action with central operator $W_{\mathrm{kinetic}}$ the two-branch action is $S[\tilde{Ξ}_+]-S[\tilde{Ξ}_-]$, and each branch's Gaussian is the one of the functional-integral article. The branch-space propagator matrix in the $(Ξ_+,Ξ_-)$ basis is therefore
@@ -156,48 +156,48 @@ $$
 so $R\in O(2)$. The group $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$ is the group of the branch-space rotations, and its $\mathbb{Z}_2$ subgroup is the exchange of the two branches, i.e. the reversal of the contour's orientation. The same group governs the one-mode Bogoliubov transformations of the companion article on Bogoliubov transformations; the $\mathbb{Z}_2$ there is the particle–hole exchange, and here it is the branch exchange. That the two are the same $O(2)$ is a statement about the two-dimensional real orthogonal group, not an identification of the two physical operations.</p>
 <p><strong>The rotated matrix.</strong> Rotating the CTP matrix $G=\left(\begin{smallmatrix}G_{++}&amp;G_{+-}\\G_{-+}&amp;G_{--}\end{smallmatrix}\right)$ by $R$, $\mathcal G=R\,G\,R^{T}$ (with $R^T=R$), and using the sum rules gives
 $$
-\boxed{\;\mathcal G = \begin{pmatrix} G_{\mathrm{Kel}} &amp; G^R \ G^A &amp; 0\end{pmatrix}\;}.
+\boxed{\;\mathcal G = \begin{pmatrix} G_{\mathrm{Kel}} &amp; G_{R} \ G_{A} &amp; 0\end{pmatrix}\;}.
 $$
 The $qq$ entry vanishes identically. With the consistent real set $G_{++}=2.5$, $G_{+-}=1$, $G_{-+}=3$, $G_{--}=1.5$ (so that $G_{++}+G_{--}=G_{+-}+G_{-+}=4$), the rotation gives
 $$
 \mathcal G = \begin{pmatrix} 4 &amp; 1.5 \ -0.5 &amp; 0\end{pmatrix},
 \qquad
-G^R=G_{++}-G_{+-}=1.5 ,
+G_{R}=G_{++}-G_{+-}=1.5 ,
 \qquad
-G^A=G_{+-}-G_{--}=-0.5 ,
+G_{A}=G_{+-}-G_{--}=-0.5 ,
 \qquad
 G_{\mathrm{Kel}}=4 ,
 $$
-with the $qq$ entry exactly $0$ (to machine precision) and the off-diagonal entries exactly $G^R$ and $G^A$. The two off-diagonal entries are transposes of each other in the matrix-valued (spinor) case, where they are not central; for a scalar biquaternion field they are central scalars.</p>
+with the $qq$ entry exactly $0$ (to machine precision) and the off-diagonal entries exactly $G_{R}$ and $G_{A}$. The two off-diagonal entries are transposes of each other in the matrix-valued (spinor) case, where they are not central; for a scalar biquaternion field they are central scalars.</p>
 <p><strong>Biquaternion content.</strong> Each entry of $\mathcal G$ is a module object. For a scalar field the entries are central scalars times the identity on the module and the matrix is the standard one taken twice (the sector copies); for a spinor field the entries are $\mathsf{M}_2$-valued in the spinor module and the matrix is not diagonal in the module index. The vanishing of the $qq$ entry is a branch-space fact and holds in both cases; the module structure multiplies it entrywise.</p>
 <h2 id="equilibrium-and-the-fluctuationdissipation-relation">Equilibrium and the Fluctuation–Dissipation Relation</h2>
 <p>At equilibrium the Keldysh component is not independent of the spectral structure, and the relation between them is where the thermal state enters.</p>
-<p><strong>The relation.</strong> In frequency space the retarded and advanced functions are the boundary values of one analytic function, $G^{R/A}(\omega)=G(\omega\pm i\epsilon)$, and their difference is $i$ times the spectral function,
+<p><strong>The relation.</strong> In frequency space the retarded and advanced functions are the boundary values of one analytic function, $G_{R/A}(\omega)=G(\omega\pm i\epsilon)$, and their difference is $i$ times the spectral function,
 $$
-G^R(\omega)-G^A(\omega) = i\,A(\omega) ,
+G_{R}(\omega)-G_{A}(\omega) = i\,A(\omega) ,
 \qquad
 A(\omega)\ \ge 0 .
 $$
 The Keldysh component at inverse temperature $\beta$ is
 $$
-\boxed{\;G_{\mathrm{Kel}}(\omega) = \coth\frac{\beta\omega}{2}\big(G^R(\omega)-G^A(\omega)\big)
-= \big(1+2n_{\mathrm B}(\omega)\big)\big(G^R(\omega)-G^A(\omega)\big)\;},
+\boxed{\;G_{\mathrm{Kel}}(\omega) = \coth\frac{\beta\omega}{2}\big(G_{R}(\omega)-G_{A}(\omega)\big)
+= \big(1+2n_{\mathrm B}(\omega)\big)\big(G_{R}(\omega)-G_{A}(\omega)\big)\;},
 $$
-the <strong>fluctuation–dissipation relation</strong>. With the model retarded and advanced functions $G^{R/A}(\omega)=1/(\omega-E\pm i\gamma)$, $E=1.1$, $\gamma=0.3$, $\beta=2$, the two forms of the coefficient — $\coth(\beta\omega/2)$ and $1+2n_{\mathrm B}(\omega)$ — agree identically, and both reproduce $G_{\mathrm{Kel}}$ at $\omega=0.2,1.1,2.5$; the identity $\coth(\beta\omega/2)=1+2n_{\mathrm B}(\omega)$ was checked at several frequencies to machine precision.</p>
-<p><strong>Centrality and the framework.</strong> The thermal factor $\coth(\beta\omega/2)$ is a central scalar, so the fluctuation–dissipation relation multiplies every component of the module structure identically: the relation is diagonal in the module and in the sector index. Consequently, for a scalar biquaternion field the equilibrium CTP structure factorizes into the two sectors, and each sector carries the same thermal factor; for a spinor field the factor is still central but the difference $G^R-G^A$ is a matrix, and the relation is a matrix proportionality rather than a scalar one.</p>
+the <strong>fluctuation–dissipation relation</strong>. With the model retarded and advanced functions $G_{R/A}(\omega)=1/(\omega-E\pm i\gamma)$, $E=1.1$, $\gamma=0.3$, $\beta=2$, the two forms of the coefficient — $\coth(\beta\omega/2)$ and $1+2n_{\mathrm B}(\omega)$ — agree identically, and both reproduce $G_{\mathrm{Kel}}$ at $\omega=0.2,1.1,2.5$; the identity $\coth(\beta\omega/2)=1+2n_{\mathrm B}(\omega)$ was checked at several frequencies to machine precision.</p>
+<p><strong>Centrality and the framework.</strong> The thermal factor $\coth(\beta\omega/2)$ is a central scalar, so the fluctuation–dissipation relation multiplies every component of the module structure identically: the relation is diagonal in the module and in the sector index. Consequently, for a scalar biquaternion field the equilibrium CTP structure factorizes into the two sectors, and each sector carries the same thermal factor; for a spinor field the factor is still central but the difference $G_{R}-G_{A}$ is a matrix, and the relation is a matrix proportionality rather than a scalar one.</p>
 <p><strong>Where the thermal factor comes from.</strong> It comes from the state, not the algebra: the KMS condition at inverse temperature $\beta$ — the analyticity of $G$ in the strip $0&lt;\mathrm{Im}\,r'_t&lt;\beta$ and the boundary relation $G(r'_t+i\beta)=G(-r'_t)$ — is what forces the coefficient to be $\coth(\beta\omega/2)$. The framework houses the strip as the complexified material direction; the value of $\beta$ is an input, exactly as in the Matsubara article.</p>
 <h2 id="relation-to-matsubara-and-to-the-thermal-states">Relation to Matsubara and to the Thermal States</h2>
 <p>The two real-time formalisms are one at equilibrium, and the framework's version of the statement is the material-direction one.</p>
 <p><strong>Equivalence at equilibrium.</strong> At equilibrium the Keldysh function is determined by the spectral function and the thermal factor, and the Matsubara function is determined by the same data; the relation between them is the analytic continuation
 $$
-G(i\omega_n)\ \longleftrightarrow\ G^{R}(\omega)\ \longleftrightarrow\ G_{\mathrm{Kel}}(\omega) ,
+G(i\omega_n)\ \longleftrightarrow\ G_{R}(\omega)\ \longleftrightarrow\ G_{\mathrm{Kel}}(\omega) ,
 $$
 the Matsubara function on the discrete grid, the retarded function on the real axis, and the Keldysh function through the fluctuation–dissipation relation. This equivalence is standard (Landsman–van Weert; Kadanoff–Baym) and is cited. The framework's interpretation is that the continuation is a movement within the complexified material time, and that the discrete grid and the real axis are the same analytic function sampled on the circle and on the cut respectively.</p>
 <p><strong>The thermal states of the companions.</strong> The Unruh and Hawking states are equilibrium states at $\beta=2\pi c/a$ and $\beta=2\pi c/\kappa$; their CTP description is the equilibrium one above, with the Keldysh component carrying the thermal factor and the retarded/advanced functions carrying the causal response. The framework adds no new ingredient: the imaginary material time is intrinsic, which is why the KMS strip has a preferred direction, and the temperature is the input that the Unruh and Hawking articles state it to be.</p>
 <p><strong>Consistency with the KMS article.</strong> The modular Hamiltonian $K=-\log\rho$ is a Hermitian element of $\mathbb{B}_{\Psi}$ in the KMS article's finite-dimensional setting, and the Keldysh component is $\rho$-dependent through the thermal factor; for a Gibbs state $\rho=\exp(-\beta H)/Z$ the two agree. The same caveat as in the Matsubara article applies: the field-algebra modular operator is not constructed in the framework, and the equilibrium CTP function is used as the standard one.</p>
 <h2 id="the-non-equilibrium-case">The Non-Equilibrium Case</h2>
 <p>Away from equilibrium the Keldysh function is an independent dynamical object, and this is where the formalism earns its keep.</p>
-<p><strong>Independence.</strong> For a state that is not thermal there is no KMS strip and no fluctuation–dissipation relation; $G_{\mathrm{Kel}}$ must be computed from the state's initial correlations and evolved, and the three functions $G^R$, $G^A$, $G_{\mathrm{Kel}}$ (equivalently the four branch functions subject to the sum rules) are the dynamical data. The real-time in-in formalism is built for exactly this situation, and the framework's role is the same as at equilibrium: it supplies the module on which each entry is a value and the material direction in which the contour may be deformed, and it supplies nothing about the state.</p>
+<p><strong>Independence.</strong> For a state that is not thermal there is no KMS strip and no fluctuation–dissipation relation; $G_{\mathrm{Kel}}$ must be computed from the state's initial correlations and evolved, and the three functions $G_{R}$, $G_{A}$, $G_{\mathrm{Kel}}$ (equivalently the four branch functions subject to the sum rules) are the dynamical data. The real-time in-in formalism is built for exactly this situation, and the framework's role is the same as at equilibrium: it supplies the module on which each entry is a value and the material direction in which the contour may be deformed, and it supplies nothing about the state.</p>
 <p><strong>The contour deformation and the material direction.</strong> The standard trick of deforming the contour into the imaginary direction is available because the framework's material time has an intrinsic imaginary part; the deformation picks up the state's initial correlations and is the route by which the thermal state is recovered as a special case. That the deformation is possible is the framework's statement that the material direction's complexification is available; the choice of deformation is the standard analytic choice, and the propagator article's caution applies — the algebra supplies the complex structure, not the contour.</p>
 <p><strong>A caution on the spurious identification.</strong> In a non-equilibrium setting the temptation to read the branch matrix as an algebra element is strongest, because both carry a two-valued structure and both appear in the same formula. The article's separation holds: the branch matrix is external, and the algebra acts on each entry. Keeping this straight is the difference between a correct doubling and a spurious one.</p>
 <h2 id="the-kadanoffbaym-equations">The Kadanoff–Baym Equations</h2>
@@ -225,8 +225,8 @@ one defines $W=-i\log Z$ and obtains the branch-indexed connected functions as i
 <h2 id="what-is-established-and-what-is-interpretation">What Is Established and What Is Interpretation</h2>
 <p><strong>Established (framework and algebra).</strong>
 - The CTP field space is the field module tensored with a branch space, $\mathcal{V}_{\mathrm{field}}\otimes\mathbb{C}^2_{\mathrm{br}}$; the branch index is external to $\mathbb{B}$, and it must not be identified with the algebra's $M_2(\mathbb{C})$ or with the material/informational decomposition.
-- The Keldysh rotation is $R\in O(2)$ with $\det R=-1$, $R^2=I_2$; the rotated Green's function matrix is $\left(\begin{smallmatrix}G_{\mathrm{Kel}}&amp;G^R\\G^A&amp;0\end{smallmatrix}\right)$ with the $qq$ entry exactly zero; verified on an explicit consistent CTP matrix.
-- At equilibrium $G_{\mathrm{Kel}}=\coth(\beta\omega/2)(G^R-G^A)=(1+2n_{\mathrm B})(G^R-G^A)$; verified for a model retarded function and several frequencies. The thermal factor is central and multiplies the module structure identically.</p>
+- The Keldysh rotation is $R\in O(2)$ with $\det R=-1$, $R^2=I_2$; the rotated Green's function matrix is $\left(\begin{smallmatrix}G_{\mathrm{Kel}}&amp;G_{R}\\G_{A}&amp;0\end{smallmatrix}\right)$ with the $qq$ entry exactly zero; verified on an explicit consistent CTP matrix.
+- At equilibrium $G_{\mathrm{Kel}}=\coth(\beta\omega/2)(G_{R}-G_{A})=(1+2n_{\mathrm B})(G_{R}-G_{A})$; verified for a model retarded function and several frequencies. The thermal factor is central and multiplies the module structure identically.</p>
 <p><strong>Standard, and transcribed.</strong>
 - The closed-time-path construction, the two-branch action, the $2\times2$ Green's functions and their sum rules, the Keldysh rotation, the fluctuation–dissipation relation, the equivalence with the Matsubara formalism, and the non-equilibrium use.</p>
 <p><strong>Interpretation.</strong>
@@ -247,11 +247,11 @@ R=\frac{1}{\sqrt2}\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix},
 $$
 brings the matrix of Green's functions to
 $$
-\mathcal G=\begin{pmatrix}G_{\mathrm{Kel}}&amp;G^R\\G^A&amp;0\end{pmatrix},
+\mathcal G=\begin{pmatrix}G_{\mathrm{Kel}}&amp;G_{R}\\G_{A}&amp;0\end{pmatrix},
 $$
-with the $qq$ entry exactly zero; this was verified on the consistent set $G_{++}=2.5$, $G_{+-}=1$, $G_{-+}=3$, $G_{--}=1.5$, which gives $G^R=1.5$, $G^A=-0.5$, $G_{\mathrm{Kel}}=4$, and the rotated matrix $\left(\begin{smallmatrix}4&amp;1.5\\-0.5&amp;0\end{smallmatrix}\right)$. At equilibrium the fluctuation–dissipation relation
+with the $qq$ entry exactly zero; this was verified on the consistent set $G_{++}=2.5$, $G_{+-}=1$, $G_{-+}=3$, $G_{--}=1.5$, which gives $G_{R}=1.5$, $G_{A}=-0.5$, $G_{\mathrm{Kel}}=4$, and the rotated matrix $\left(\begin{smallmatrix}4&amp;1.5\\-0.5&amp;0\end{smallmatrix}\right)$. At equilibrium the fluctuation–dissipation relation
 $$
-G_{\mathrm{Kel}}(\omega)=\coth\frac{\beta\omega}{2}\big(G^R(\omega)-G^A(\omega)\big)=\big(1+2n_{\mathrm B}(\omega)\big)\big(G^R(\omega)-G^A(\omega)\big)
+G_{\mathrm{Kel}}(\omega)=\coth\frac{\beta\omega}{2}\big(G_{R}(\omega)-G_{A}(\omega)\big)=\big(1+2n_{\mathrm B}(\omega)\big)\big(G_{R}(\omega)-G_{A}(\omega)\big)
 $$
 was checked for a model retarded function at $\beta=2$ and several frequencies; its thermal factor is central and multiplies the module structure identically, so a scalar biquaternion field's equilibrium CTP structure is block diagonal with respect to the sector split rather than a doubling of independent fields. The equivalence with the Matsubara formalism, the thermal states of the Unruh and Hawking articles, and the non-equilibrium use are all standard and transcribed; the state and its temperature remain inputs.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -296,7 +296,7 @@ was checked for a model retarded function at $\beta=2$ and several frequencies; 
 <td>Keldysh component</td>
 </tr>
 <tr>
-<td>$G^R=G_{++}-G_{+-}$, $G^A=G_{+-}-G_{--}$</td>
+<td>$G_{R}=G_{++}-G_{+-}$, $G_{A}=G_{+-}-G_{--}$</td>
 <td>Retarded and advanced functions</td>
 </tr>
 <tr>
@@ -308,15 +308,15 @@ was checked for a model retarded function at $\beta=2$ and several frequencies; 
 <td>Classical / quantum components</td>
 </tr>
 <tr>
-<td>$\mathcal G=\left(\begin{smallmatrix}G_{\mathrm{Kel}}&amp;G^R\\G^A&amp;0\end{smallmatrix}\right)$</td>
+<td>$\mathcal G=\left(\begin{smallmatrix}G_{\mathrm{Kel}}&amp;G_{R}\\G_{A}&amp;0\end{smallmatrix}\right)$</td>
 <td>Rotated Green's-function matrix ($qq$ entry $0$)</td>
 </tr>
 <tr>
-<td>$A(\omega)=-i(G^R-G^A)$</td>
+<td>$A(\omega)=-i(G_{R}-G_{A})$</td>
 <td>Spectral function, $A\ge0$</td>
 </tr>
 <tr>
-<td>$G_{\mathrm{Kel}}=\coth(\beta\omega/2)(G^R-G^A)$</td>
+<td>$G_{\mathrm{Kel}}=\coth(\beta\omega/2)(G_{R}-G_{A})$</td>
 <td>Fluctuation–dissipation relation</td>
 </tr>
 <tr>

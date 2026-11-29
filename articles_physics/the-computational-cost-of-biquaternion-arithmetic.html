@@ -219,11 +219,11 @@ $$</p>
 </ol>
 <p>The inner $2\times2$ blocks of the image carry the slice structure. For a real-quaternion array, whose coefficients are complex matrices with real entries only, the image takes the <strong>time-reversal symmetric</strong> block form</p>
 <p>$$
-\boxed{\;M^+ = \begin{pmatrix} A &amp; B \ -B^{*} &amp; A^{*} \end{pmatrix}, \qquad A = Q_t - iQ_z,\quad B = -iQ_x - Q_y\;},
+\boxed{\;M_{+} = \begin{pmatrix} A &amp; B \ -B^{*} &amp; A^{*} \end{pmatrix}, \qquad A = Q_t - iQ_z,\quad B = -iQ_x - Q_y\;},
 $$</p>
 <p>and for an antiquaternion array, whose coefficients are purely imaginary, the <strong>time-reversal antisymmetric</strong> form</p>
 <p>$$
-\boxed{\;M^- = \begin{pmatrix} G &amp; H \ H^{*} &amp; -G^{*} \end{pmatrix}, \qquad G = Q_t - iQ_z,\quad H = -iQ_x - Q_y\;}.
+\boxed{\;M_{-} = \begin{pmatrix} G &amp; H \ H^{*} &amp; -G^{*} \end{pmatrix}, \qquad G = Q_t - iQ_z,\quad H = -iQ_x - Q_y\;}.
 $$</p>
 <p>In the source's language the two forms are the objects of the two halves $\mathbb{H}_R$ and $i\mathbb{H}_R$ of the algebra, which are the corpus's $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$; the correspondence is with the two halves of the complex-conjugation split, and it is not the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ split, a point returned to below.</p>
 <h2 id="the-eigenvalue-problem">The Eigenvalue Problem</h2>
@@ -407,11 +407,11 @@ $$</p>
 <td>The complex image, size $2n\times2m$</td>
 </tr>
 <tr>
-<td>$M^+=\begin{pmatrix}A&amp;B\\-B^{*}&amp;A^{*}\end{pmatrix}$</td>
+<td>$M_{+}=\begin{pmatrix}A&amp;B\\-B^{*}&amp;A^{*}\end{pmatrix}$</td>
 <td>Image block of a real-quaternion array</td>
 </tr>
 <tr>
-<td>$M^-=\begin{pmatrix}G&amp;H\\H^{*}&amp;-G^{*}\end{pmatrix}$</td>
+<td>$M_{-}=\begin{pmatrix}G&amp;H\\H^{*}&amp;-G^{*}\end{pmatrix}$</td>
 <td>Image block of an antiquaternion array</td>
 </tr>
 <tr>

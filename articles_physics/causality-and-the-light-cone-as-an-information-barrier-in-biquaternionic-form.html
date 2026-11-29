@@ -302,15 +302,15 @@ $$</p>
 <h2 id="the-barrier-in-information-theoretic-form">The Barrier in Information-Theoretic Form</h2>
 <p>It is now possible to state the result in the language for which the article is named. Relative to an event $p$, define</p>
 <p>$$
-J^+(p) = \{\, q : p \preceq q \,\},
+J_{+}(p) = \{\, q : p \preceq q \,\},
 \qquad
-J^-(p) = \{\, q : q \preceq p \,\},
+J_{-}(p) = \{\, q : q \preceq p \,\},
 \qquad
-E(p) = \mathbb{B}_{\Phi} \setminus \big(J^+(p) \cup J^-(p)\big).
+E(p) = \mathbb{B}_{\Phi} \setminus \big(J_{+}(p) \cup J_{-}(p)\big).
 $$</p>
-<p>$J^+(p)$ and $J^-(p)$ are the <strong>causal future</strong> and <strong>causal past</strong> of $p$, and $E(p)$ is its <strong>elsewhere</strong>, the set of events with a spacelike separation from $p$. In terms of the displacement $\tilde{Q}_{qp}$, membership in $J^+(p)$ is the condition $\langle\tilde{Q}_{qp}\rangle_{\natural} \le 0$ with $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp}) \ge 0$; membership in $J^-(p)$ is the same norm condition with the opposite sign of the scalar part; and $E(p)$ is the set on which $\langle\tilde{Q}_{qp}\rangle_{\natural} &gt; 0$. Each of the three sets is a union of orbits of $SU(2)$, and their common boundary is the light cone through $p$.</p>
+<p>$J_{+}(p)$ and $J_{-}(p)$ are the <strong>causal future</strong> and <strong>causal past</strong> of $p$, and $E(p)$ is its <strong>elsewhere</strong>, the set of events with a spacelike separation from $p$. In terms of the displacement $\tilde{Q}_{qp}$, membership in $J_{+}(p)$ is the condition $\langle\tilde{Q}_{qp}\rangle_{\natural} \le 0$ with $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp}) \ge 0$; membership in $J_{-}(p)$ is the same norm condition with the opposite sign of the scalar part; and $E(p)$ is the set on which $\langle\tilde{Q}_{qp}\rangle_{\natural} &gt; 0$. Each of the three sets is a union of orbits of $SU(2)$, and their common boundary is the light cone through $p$.</p>
 <p>The information-theoretic content is the following pair of statements.</p>
-<p><strong>What can be exchanged.</strong> A signal emitted at $p$ can be received exactly at the events of $J^+(p)$. Within that set the delay is bounded below by the straight-line light travel time, $\delta r'_t \ge |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|/c$, with equality exactly for a null displacement. For two events in $J^+(p)$ the relay of the transitivity section shows that a chain of causal segments is again a causal segment, so the reachable set is closed under relays. Nothing in this statement distinguishes one interaction from another: the reachable set is fixed by the causal order alone.</p>
+<p><strong>What can be exchanged.</strong> A signal emitted at $p$ can be received exactly at the events of $J_{+}(p)$. Within that set the delay is bounded below by the straight-line light travel time, $\delta r'_t \ge |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|/c$, with equality exactly for a null displacement. For two events in $J_{+}(p)$ the relay of the transitivity section shows that a chain of causal segments is again a causal segment, so the reachable set is closed under relays. Nothing in this statement distinguishes one interaction from another: the reachable set is fixed by the causal order alone.</p>
 <p><strong>What cannot be exchanged.</strong> No admissible signal connects $p$ to any event of $E(p)$. A process that starts inside the cone and is built from continuous causal steps remains inside the cone, as the connectivity and invariance arguments of the preceding sections show, so it cannot arrive at a spacelike-separated event. Equivalently, an influence that reached $E(p)$ would have to leave the cone at some intermediate event, which is the negation of the causal postulate.</p>
 <p>The honest qualification is that the second statement is a physical postulate, not a theorem of the algebra. The algebra contains spacelike elements of $\mathbb{B}_{\Phi}$ with $N &gt; 0$, and it assigns them an inverse and a well-defined norm; it does not by itself exclude a process that propagates on them. What the algebra does is fix the structure on which the postulate is imposed: the three invariant strata, the partial order, the relative-velocity bound and the characteristic cone. Given the postulate that physical signals travel on or inside the cone, the barrier is then complete: the elsewhere is informationally inert, the cone is its boundary, and no change of frame moves the boundary. The sharpness of the barrier is the sharpness of the postulate, and the clean separation of the two — the algebra's invariant structure on the one hand, the causal postulate on the other — is the contribution of the biquaternion interpretation.</p>
 <p>There is no corresponding barrier for observers at a single event: two observers may coincide at an event and separate thereafter, and each later event of either worldline lies in the causal future of that coincidence, though events on the two worldlines after the coincidence need not be causally related to one another. The barrier is between events and between velocities, not between observers as such. What the relative-velocity bound adds is that the relative speed of the two observers remains below $c$, and no finite sequence of frame changes can make it reach $c$.</p>
@@ -356,7 +356,7 @@ $$</p>
 <p><strong>The uniqueness of the structure.</strong> A causal bijection of Minkowski space is a Lorentz transformation composed with a translation, up to a positive dilation (Aleksandrov–Zeeman), so the cone and its time orientation characterize the relativity group rather than merely being preserved by it. The proper orthochronous component is the one realized by the rotor conjugation, and it preserves the time orientation.</p>
 </li>
 </ol>
-<p>The information-theoretic interpretation is that $J^+(p)$ is the set of events that $p$ can signal, $J^-(p)$ the set that can signal $p$, and $E(p)$ the set that can neither signal $p$ nor be signalled by it. The algebra fixes the structure; the causal postulate that signals travel on or inside the cone makes the boundary of the reachable set an information barrier.</p>
+<p>The information-theoretic interpretation is that $J_{+}(p)$ is the set of events that $p$ can signal, $J_{-}(p)$ the set that can signal $p$, and $E(p)$ the set that can neither signal $p$ nor be signalled by it. The algebra fixes the structure; the causal postulate that signals travel on or inside the cone makes the boundary of the reachable set an information barrier.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -423,7 +423,7 @@ $$</p>
 <td>Causal order: $\langle\tilde{Q}_{qp}\rangle_{\natural}\le 0$ and $\delta r'_t\ge 0$</td>
 </tr>
 <tr>
-<td>$J^+(p)$, $J^-(p)$, $E(p)$</td>
+<td>$J_{+}(p)$, $J_{-}(p)$, $E(p)$</td>
 <td>Causal future, causal past, and elsewhere of $p$</td>
 </tr>
 <tr>

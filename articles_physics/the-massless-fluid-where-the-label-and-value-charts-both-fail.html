@@ -393,7 +393,7 @@ $$</p>
 <h2 id="the-inverse-it-keeps">The Inverse It Keeps</h2>
 <p>A rank drop of four is not a catastrophe, and the label chart's residue is a number. The singular values of $L_{\tilde\Upsilon_\Phi}$ are $2\lvert k\rvert$ four times and zero four times, so the least-squares inverse exists, has rank four, and its norm is</p>
 <p>$$
-\bigl\lVert L_{\tilde\Upsilon_\Phi}^{+}\bigr\rVert=\frac{1}{2\lvert k\rvert} .
+\bigl\lVert L_{\tilde\Upsilon_\Phi,+}\bigr\rVert=\frac{1}{2\lvert k\rvert} .
 $$</p>
 <p>The least-squares problem therefore has a solution for every right-hand side, unique modulo the kernel and bounded by $\lVert W\rVert/(2\lvert k\rvert)$. The nonzero singular values are $2\lvert k\rvert$ and not $\lvert k\rvert$, so the factor of two is part of the algebra and not a normalisation: the row at $k=0.5$ is the check, its singular values being $1$ and its bound $1$, twice the frequency. Checked at four frequencies:</p>
 <div class="table-scroll"><table>
@@ -401,7 +401,7 @@ $$</p>
 <tr>
 <th>$k$</th>
 <th>nonzero singular values</th>
-<th>$\lVert L^{+}\rVert$</th>
+<th>$\lVert L_{+}\rVert$</th>
 <th>$1/(2k)$</th>
 </tr>
 </thead>
@@ -733,7 +733,7 @@ $$</p>
 </tr>
 <tr>
 <td>the least-squares inverse</td>
-<td>$\lVert L^{+}\rVert$ against $1/(2k)$ at four frequencies</td>
+<td>$\lVert L_{+}\rVert$ against $1/(2k)$ at four frequencies</td>
 <td>$0$</td>
 </tr>
 <tr>
