@@ -117,19 +117,19 @@ $$</p>
 <h3 id="the-vorticity-of-the-flow-and-the-polarization">The vorticity of the flow and the polarization</h3>
 <p>The vorticity is</p>
 <p>$$
-\omega^{\mathrm{vrt}}_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath},
+\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath},
 $$</p>
 <p>the antisymmetric part of the flow's gradient, built from the flow element's components; the polarization $\omega_{k\jmath}$ is a thermodynamic variable describing how the elements are spinning about their own centres. A fluid can rotate without polarized elements and be polarized without rotating, and the two names are distinguished in this article's notation by the label $\mathrm{vrt}$ on the vorticity.</p>
 <p>Local equilibrium ties the two together, and the tie is the source of the spin-rotation coupling. In equilibrium a fluid element in a rotating flow is polarized in proportion to the rotation, with the standard result quoted:</p>
 <p>$$
-\mu_{\mathrm{spn}}^{\mathrm{eq}}=\frac{hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}}{2},
+\mu_{\mathrm{eq},\mathrm{spn}}=\frac{hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},
 \qquad
-P_{\mathrm{pol}}=\tanh\left(\frac{\mu_{\mathrm{spn}}^{\mathrm{eq}}}{k_B T}\right),
+P_{\mathrm{pol}}=\tanh\left(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{k_B T}\right),
 $$</p>
-<p>with $\omega^{\mathrm{vrt}}_{\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}=3.1643\times10^{-12}\,\mathrm{J}$ and $k_BT=2.4033\times10^{-11}\,\mathrm{J}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}=1.0546\times10^{-11}\,\mathrm{J}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.</p>
+<p>with $\omega_{\mathrm{vrt},\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=3.1643\times10^{-12}\,\mathrm{J}$ and $k_BT=2.4033\times10^{-11}\,\mathrm{J}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=1.0546\times10^{-11}\,\mathrm{J}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.</p>
 <p>With the polarization and the vorticity both present, the energy density gains</p>
 <p>$$
-e_{\mathrm{rot}}=-\,\frac{1}{2}\,\omega^{\mathrm{vrt}}_{k\jmath}\,S_{\Psi,k\jmath},
+e_{\mathrm{rot}}=-\,\frac{1}{2}\,\omega_{\mathrm{vrt},k\jmath}\,S_{\Psi,k\jmath},
 $$</p>
 <p>the standard spin-rotation coupling: <strong>a polarized element aligned with the rotation sits lower in energy, and a misaligned one sits higher.</strong> The display is the third term of the first law with the angular velocity replaced by the flow's vorticity, and the replacement is valid only in local equilibrium — which is the same restriction as before, and the article keeps track of it.</p>
 <h3 id="spin-gradients-and-the-stress">Spin gradients and the stress</h3>
@@ -160,7 +160,7 @@ $$</p>
 <h3 id="relaxation">Relaxation</h3>
 <p>The polarization relaxes to its local equilibrium value on a time scale $\tau_{\mathrm{spn}}$, and the relaxation is the spin channel's answer to the shear's viscosity.</p>
 <p>$$
-\frac{d}{dt}\left(S_{\Psi,k,k\jmath}-S_{\Psi,k,k\jmath}^{\mathrm{eq}}\right)=-\,\frac{1}{\tau_{\mathrm{spn}}}\left(S_{\Psi,k,k\jmath}-S_{\Psi,k,k\jmath}^{\mathrm{eq}}\right),
+\frac{d}{dt}\left(S_{\Psi,k,k\jmath}-S_{\Psi,\mathrm{eq},k,k\jmath}\right)=-\,\frac{1}{\tau_{\mathrm{spn}}}\left(S_{\Psi,k,k\jmath}-S_{\Psi,\mathrm{eq},k,k\jmath}\right),
 $$</p>
 <p>the relaxation-time approximation, which is the standard closure and is quoted as such. Its solution is exponential, and its content is one number: how long a polarized element remembers its polarization.</p>
 <p>With $\tau_{\mathrm{spn}}=1.6678\times10^{-24}\,\mathrm{s}=1.667\,820\,476\times10^{-24}\,\mathrm{s}$, the surviving fraction after $1.6678\times10^{-24}\,\mathrm{s}$ is $e^{-1}=0.367\,879$, after $3.3356\times10^{-24}\,\mathrm{s}$ it is $0.135\,335$, after $6.6713\times10^{-24}\,\mathrm{s}$ it is $0.018\,316$, and after $1.6678\times10^{-23}\,\mathrm{s}$ it is $4.540\times10^{-5}$. The polarization is gone after a few relaxation times, which is why spin fluid physics is a description of the early stage of a collision and not of its late stage.</p>
@@ -172,7 +172,7 @@ $$</p>
 <p>Written with the corpus's letters, the caution is</p>
 <p>$$
 \frac{\partial p_{\mathrm{th}}}{\partial \omega_{k\jmath}}\neq S_{\Psi,k\jmath}
-\qquad\text{when }\omega_{k\jmath}\neq\omega_{k\jmath}^{\mathrm{eq}},
+\qquad\text{when }\omega_{k\jmath}\neq\omega_{\mathrm{eq},k\jmath},
 $$</p>
 <p>and the inequality is the statement that the two sides are different objects rather than two values of one. The left side is the derivative of the equation of state along the equilibrium surface; the right side is the actual spin density, which relaxes towards that surface at its own rate. They agree only on the surface.</p>
 <h3 id="why-the-closure-fails">Why the closure fails</h3>
@@ -248,7 +248,7 @@ $$</p>
 <p><strong>Not claimed.</strong> That the transport coefficients have been computed — they have not. That the full index algebra of the spin stress has been written — it has not, and the article says so where the display is schematic. That the spin conservation law has been derived from the rotor's equation of motion — that is <a href="spin-conservation-and-the-frenkel-condition.html">Spin Conservation and the Frenkel Condition</a>'s subject, and this article cites it. That the theory is causal — that is <a href="causal-dissipative-fluid-physics-in-biquaternionic-form.html">Causal Dissipative Fluid Physics in Biquaternionic Form</a>'s, and the spin channel's hyperbolicity is asserted here on the strength of its relaxation equation rather than proved.</p>
 <h2 id="summary">Summary</h2>
 <p>A spin fluid has two intensive variables. The spin potential $\mu_{\mathrm{spn}}$ is conjugate to the spin polarization, whose element is the rotor's generator conjugated into the fluid's frame, $\tilde S_{\Psi,k}=\tfrac{h}{4\pi}\tilde u_{\mathrm r}\tilde e_{k\jmath}\tilde u_{\mathrm r}^{\natural}\omega_{k\jmath}$, with the six components $\omega_{k\jmath}$ antisymmetric and every index low. The first law gains one term, $dw_{\mathrm{fl}}=Tds_{\mathrm{ent}}+\mu_{\mathrm{chm}}d\rho_{\mathrm{num}}+\tfrac12\omega_{k\jmath}dS_{\Psi,k,k\jmath}$, and the equation of state gains one argument.</p>
-<p>Rotational flow and spin gradients couple. The vorticity $\omega^{\mathrm{vrt}}_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{spn}}^{\mathrm{eq}}=hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{spn}}^{\mathrm{eq}}/k_BT)$, which is $0.065\,738$ at $hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}=3.1643\times10^{-12}\,\mathrm{J}$ and $0.215\,946$ at $1.0546\times10^{-11}\,\mathrm{J}$ for $k_BT=2.4033\times10^{-11}\,\mathrm{J}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega^{\mathrm{vrt}}_{k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.</p>
+<p>Rotational flow and spin gradients couple. The vorticity $\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{eq},\mathrm{spn}}=hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{eq},\mathrm{spn}}/k_BT)$, which is $0.065\,738$ at $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=3.1643\times10^{-12}\,\mathrm{J}$ and $0.215\,946$ at $1.0546\times10^{-11}\,\mathrm{J}$ for $k_BT=2.4033\times10^{-11}\,\mathrm{J}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.</p>
 <p>Spin diffusion is $J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{\mathrm{spn}}$, with the production $\sigma_{\mathrm{ent,spn}}=T^{-1}\kappa_{\mathrm{spn}}(\partial_{\imath}\mu_{\mathrm{spn}})(\partial_{\imath}\mu_{\mathrm{spn}})\ge0$, real by the inherited declaration. Spin relaxation drives the polarization to its equilibrium value on the time scale $\tau_{\mathrm{spn}}$; with $\tau_{\mathrm{spn}}=1.6678\times10^{-24}\,\mathrm{s}$ the surviving fraction is $0.367\,879$ after $1.6678\times10^{-24}\,\mathrm{s}$ and $4.540\times10^{-5}$ after $1.6678\times10^{-23}\,\mathrm{s}$.</p>
 <p>The caution is the article's centre: $\partial p_{\mathrm{th}}/\partial\omega_{k\jmath}\neq S_{\Psi,k\jmath}$ off the equilibrium surface, so the differential relations do not close — thirteen relations for fourteen unknowns — and the missing relation is the spin's constitutive one, not the equilibrium identity. Using the identity as a closure over-determines the system and turns the spin conservation laws into constraints on the flow; using it as the relaxation's fixed point is the method.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -265,7 +265,7 @@ $$</p>
 <td>Spin potential</td>
 </tr>
 <tr>
-<td>$\mu_{\mathrm{spn}}^{\mathrm{eq}}$</td>
+<td>$\mu_{\mathrm{eq},\mathrm{spn}}$</td>
 <td>Its equilibrium value</td>
 </tr>
 <tr>
@@ -277,11 +277,11 @@ $$</p>
 <td>Spin polarization components</td>
 </tr>
 <tr>
-<td>$\omega^{\mathrm{vrt}}_{\imath\jmath}$</td>
+<td>$\omega_{\mathrm{vrt},\imath\jmath}$</td>
 <td>Vorticity of the flow</td>
 </tr>
 <tr>
-<td>$\omega^{\mathrm{vrt}}_{\mathrm{mag}}$</td>
+<td>$\omega_{\mathrm{vrt},\mathrm{mag}}$</td>
 <td>Magnitude of the rotation vector</td>
 </tr>
 <tr>
@@ -309,7 +309,7 @@ $$</p>
 <td>Spin diffusivity, with $\ell_{\mathrm{spn}}=\sqrt{D_{\mathrm{spn}}\tau}$</td>
 </tr>
 <tr>
-<td>$S_{\Psi,k,k\jmath}^{\mathrm{eq}}$</td>
+<td>$S_{\Psi,\mathrm{eq},k,k\jmath}$</td>
 <td>Its equilibrium value</td>
 </tr>
 <tr>

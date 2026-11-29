@@ -111,7 +111,7 @@ $$</p>
 <h2 id="the-covariant-bracket">The Covariant Bracket</h2>
 <p><strong>The identity.</strong> Differentiate the word, divide by it, add the connection:</p>
 <p>$$
-\mathcal A^{\mathrm{gco}}_{\imath}:=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi
+\mathcal A_{\mathrm{gco},\imath}:=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi
 =\underbrace{\frac{\partial_{\imath} \varrho}{\varrho}+i\,\partial_{\imath}\theta_{\mathrm{pha}}
 +\tilde u_{\mathrm r}^{-1}\bigl(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b}\bigr)\tilde u_{\mathrm r}
 +\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}}_{\text{the free bracket }\mathcal A_{\imath}}
@@ -138,7 +138,7 @@ E=-\frac{h}{2\pi} c\,\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t},
 \vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}} ,
 $$</p>
 <p>and the scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution and no relative sign can be chosen. The signs as written are the metric's: the temporal slot enters the mass shell with a plus on the potential and the spatial slots with a plus on the potential too, and the two pluses look opposite because the temporal slot enters the shell with a minus overall.</p>
-<p><strong>One $i$, in the temporal slot.</strong> The bracket's temporal coefficient and the physical temporal momentum are not the same letter. The bracket is a sum of four types, and its temporal coefficient is central imaginary — the same $i$ that makes the temporal coefficient of $\tilde P_\Phi$ equal $i(E/c)$ in the free article. So $\kappa^{\mathrm{kin}}_t=-i\,P_t$ and $\kappa^{\mathrm{kin}}_{\imath}=P_{\imath}$: the physical momentum is the bracket's coefficient with the $i$ removed from the temporal slot. The square is therefore $\bigl(\kappa^{\mathrm{kin}}_t\bigr)^{2}=-P_t^{2}$, and the mass shell carries $P_t^{2}-\lvert\vec P\rvert^{2}$ with the minus in front of the temporal term coming from that $i$. The article uses $P$ for the physical components and $\kappa^{\mathrm{kin}}$ for the bracket's, and keeps them apart.</p>
+<p><strong>One $i$, in the temporal slot.</strong> The bracket's temporal coefficient and the physical temporal momentum are not the same letter. The bracket is a sum of four types, and its temporal coefficient is central imaginary — the same $i$ that makes the temporal coefficient of $\tilde P_\Phi$ equal $i(E/c)$ in the free article. So $\kappa_{\mathrm{kin},t}=-i\,P_t$ and $\kappa_{\mathrm{kin},\imath}=P_{\imath}$: the physical momentum is the bracket's coefficient with the $i$ removed from the temporal slot. The square is therefore $\bigl(\kappa_{\mathrm{kin},t}\bigr)^{2}=-P_t^{2}$, and the mass shell carries $P_t^{2}-\lvert\vec P\rvert^{2}$ with the minus in front of the temporal term coming from that $i$. The article uses $P$ for the physical components and $\kappa_{\mathrm{kin}}$ for the bracket's, and keeps them apart.</p>
 <p><strong>What the type statement does not say.</strong> It does not say that the potential cannot affect the frame. It says that the potential cannot affect the frame <em>through the additive term</em>, which is the only place the connection appears before the equation is used. The frame responds to the potential through the equation, because the equation relates the brackets to one another and a shift in one moves the others; the shift in the phase bracket moves the amplitude through the mass-shell relation, and the frame follows. The distinction is the difference between where the coupling sits and what it does, and the Proca companion draws the same distinction for the rotor.</p>
 <h2 id="the-local-transformation-is-a-phase-translation">The Local Transformation Is a Phase Translation</h2>
 <p><strong>The exact infinitesimal statement.</strong> Let $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ with $\vartheta_{\mathrm{cph}}=\frac{2\pi ϙ\Lambda}{h}$ and let $\tilde\Xi_2=\digamma_{\mathrm{cph}}\tilde\Xi$. Then</p>
@@ -160,12 +160,12 @@ $$</p>
 <p><strong>The factorisation.</strong> For a central field the covariant derivative factors exactly:</p>
 <p>$$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigl(\varrho\,e^{i\theta_{\mathrm{pha}}}e_t\bigr)
-=e^{i\theta_{\mathrm{pha}}}\Bigl(\partial_{\imath} \varrho+i\,\varrho\,\kappa^{\mathrm{kin}}_{\imath}\Bigr)e_t ,
+=e^{i\theta_{\mathrm{pha}}}\Bigl(\partial_{\imath} \varrho+i\,\varrho\,\kappa_{\mathrm{kin},\imath}\Bigr)e_t ,
 \qquad
-\kappa^{\mathrm{kin}}_{\imath}:=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath} .
+\kappa_{\mathrm{kin},\imath}:=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath} .
 $$</p>
 <p>The parenthesis is a central element, so it commutes with $e_t$ and the whole factorisation is at the level of scalars. The identity is exact for every connection, not only for a material one; the material case enters only when the two slots are read as the four-momentum.</p>
-<p><strong>The pair.</strong> Applying the operator twice and separating real and imaginary parts — which the free article does once and which the coupling does not disturb, because $\kappa^{\mathrm{kin}}_{\imath}$ is the only place the potential appears and it appears inside the same square — gives</p>
+<p><strong>The pair.</strong> Applying the operator twice and separating real and imaginary parts — which the free article does once and which the coupling does not disturb, because $\kappa_{\mathrm{kin},\imath}$ is the only place the potential appears and it appears inside the same square — gives</p>
 <p>$$
 \boxed{\;
 \bigl(\partial_{r'_t}S_{\tilde\Xi}-ϙ\,a'_t\bigr)^{2}-\bigl\lvert\nabla S_{\tilde\Xi}-q\vec A\bigr\rvert^{2}
@@ -195,9 +195,9 @@ $$</p>
 <h2 id="the-current-the-vorticity-and-the-flux">The Current, the Vorticity and the Flux</h2>
 <p><strong>The current.</strong> The free article's $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_\Phi/m$ becomes</p>
 <p>$$
-\tilde J_\Phi=\frac{\rho_{\mathrm{num}}}{m}\,\tilde P^{\mathrm{mech}}_\Phi ,
+\tilde J_\Phi=\frac{\rho_{\mathrm{num}}}{m}\,\tilde P_{\mathrm{mech},\Phi} ,
 \qquad
-\tilde P^{\mathrm{mech}}_\Phi=i\,\frac{E+ϙ c\,a'_t}{c}\,e_t+\bigl(\vec p-q\vec A\bigr),
+\tilde P_{\mathrm{mech},\Phi}=i\,\frac{E+ϙ c\,a'_t}{c}\,e_t+\bigl(\vec p-q\vec A\bigr),
 $$</p>
 <p>and it is invariant: the phase's shift and the potential's shift cancel inside each component, which is the chart's form of the element companion's statement that every derivative in the current is covariant. The free current was not invariant, and the coupling repairs that. It does not repair the sign: on the negative-frequency branch the temporal component is negative, and the positive definiteness of $\rho_{\mathrm{num}}$ is exactly as absent as it was.</p>
 <p><strong>The vorticity.</strong> The free flow is the gradient of the action and is therefore irrotational. The coupled flow is not:</p>
@@ -223,7 +223,7 @@ $$</p>
 <p>and the second term is the field strength conjugated by the field.</p>
 <p><strong>Why the conjugation matters.</strong> In the algebra $\tilde F$ is a pure vector, and its four brackets are one type. Conjugating it by the field changes its type: $\tilde\Xi^{-1}\tilde F\tilde\Xi$ is a general element, whose components in the bracket basis are all four brackets in general, because the conjugation by $\tilde U_{\Psi,\mathrm b}$ mixes the Hermitian and the real-vector directions and the central phase does not undo the mixing. So the curvature term, which is one bracket in the element form, is four brackets in the chart, and a two-function pair cannot represent it.</p>
 <p><strong>The honest conclusion.</strong> The chart carries the coupled theory exactly when the curvature term is absent or when it is projected away, and those are the same condition: the chart carries the component equation, whose curvature term is zero by construction, and it cannot carry the algebra's equation, whose curvature term is the obstruction. This is the polar face of the element companion's prohibition: a central field is forbidden wherever the field strength is nonzero, and a two-function chart is a central field's chart.</p>
-<p><strong>What the chart does carry for a general element.</strong> The component equation itself, with a general element and a general connection. The covariant bracket is $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$, the frame density is $\tilde\Xi^{*}\tilde\Xi$, the kinetic Lagrangian is $\mathrm{Sc}\big[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}(\mathcal A^{\mathrm{gco}}_{\imath})^{*}\big]$, and the eight parameter equations are the Jacobian image of the component equation, which is exact because the word is a bijection with a smooth inverse. No constraint appears and no multiplier is needed, because the parameterisation of the invertibles is exact; the two-function pair is a restriction of this chart and not a different chart. The variational companion computes the metric of the eight-parameter chart; this article's subject is the two-function pair, which is the central case and the constant-polarization case.</p>
+<p><strong>What the chart does carry for a general element.</strong> The component equation itself, with a general element and a general connection. The covariant bracket is $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$, the frame density is $\tilde\Xi^{*}\tilde\Xi$, the kinetic Lagrangian is $\mathrm{Sc}\big[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}(\mathcal A_{\mathrm{gco},\imath})^{*}\big]$, and the eight parameter equations are the Jacobian image of the component equation, which is exact because the word is a bijection with a smooth inverse. No constraint appears and no multiplier is needed, because the parameterisation of the invertibles is exact; the two-function pair is a restriction of this chart and not a different chart. The variational companion computes the metric of the eight-parameter chart; this article's subject is the two-function pair, which is the central case and the constant-polarization case.</p>
 <h2 id="what-the-chart-shows-and-what-it-hides">What the Chart Shows and What It Hides</h2>
 <p><strong>Shows.</strong></p>
 <ul>
@@ -249,7 +249,7 @@ $$</p>
 <p>$$
 \tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+\frac{2\pi i\,ϙ}{h}A_{\imath} ,
 $$</p>
-<p>so it touches the scale bracket in the temporal slot and the phase bracket in the spatial ones and cannot reach the boost or the rotor. For a central field the covariant derivative factors exactly, $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho e^{i\theta}e_t)=e^{i\theta}(\partial_{\imath} \varrho+i\varrho\kappa^{\mathrm{kin}}_{\imath})e_t$, and the pair becomes</p>
+<p>so it touches the scale bracket in the temporal slot and the phase bracket in the spatial ones and cannot reach the boost or the rotor. For a central field the covariant derivative factors exactly, $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho e^{i\theta}e_t)=e^{i\theta}(\partial_{\imath} \varrho+i\varrho\kappa_{\mathrm{kin},\imath})e_t$, and the pair becomes</p>
 <p>$$
 \bigl(\partial_{r'_t}S_{\tilde\Xi}-ϙa'_t\bigr)^{2}-\bigl\lvert\nabla S_{\tilde\Xi}-q\vec A\bigr\rvert^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
@@ -290,7 +290,7 @@ $$</p>
 <td>The free bracket, four types</td>
 </tr>
 <tr>
-<td>$\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$</td>
+<td>$\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$</td>
 <td>The covariant bracket</td>
 </tr>
 <tr>
@@ -306,8 +306,8 @@ $$</p>
 <td>The mechanical four-momentum</td>
 </tr>
 <tr>
-<td>$\kappa^{\mathrm{kin}}_{\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath}$</td>
-<td>The covariant bracket's coefficient; $\kappa^{\mathrm{kin}}_t=-iP_t$</td>
+<td>$\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath}$</td>
+<td>The covariant bracket's coefficient; $\kappa_{\mathrm{kin},t}=-iP_t$</td>
 </tr>
 <tr>
 <td>$E=-\frac{h}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$</td>

@@ -133,14 +133,14 @@ $$</p>
 <p>with the sign from the two appearances of $A_{\imath}$ in the squared covariant derivative and the factor from $\partial/\partial A_{\imath}$ of a square. The object $J_{\imath}$ is real by construction, because it is twice the real part of a complex number, and it is the same current the element companion defines up to the constant $1/(2\nu_m)$: the companion's normalisation is chosen to match the free article's density and is a convention, the object is not.</p>
 <p><strong>The connection's equation.</strong> Adding the field term and varying it in the standard way — $\delta\tilde F=c\,\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\delta\tilde A_\Phi\big)$ and one integration by parts — gives</p>
 <p>$$
-\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_\Phi^{\mathrm{(src)}},
+\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\mathrm{(src)},\Phi},
 \qquad
-\tilde J_\Phi^{\mathrm{(src)}}\ \propto\ \frac{2\pi ϙ}{h}J ,
+\tilde J_{\mathrm{(src)},\Phi}\ \propto\ \frac{2\pi ϙ}{h}J ,
 $$</p>
 <p>which is the Maxwell article's inhomogeneous equation with the matter current as its source. The proportionality is the field term's normalisation, which the Maxwell article fixes once; the sign is fixed by the relative sign of the two terms in the total action and is the sign that makes the source the current rather than minus the current. The article states the structure and the sign and does not re-derive the constant.</p>
 <p><strong>The consistency, and why it is automatic.</strong> The left side of the connection's equation is the divergence of a pure vector in the sense of the covariant-derivative article, and $\Box_\Phi$ is a scalar operator, so the scalar part of $\tilde\nabla_\Phi\tilde F$ vanishes identically. Therefore the source must satisfy</p>
 <p>$$
-\mathrm{Sc}\Bigl(\bigl(\tilde\nabla_\Phi\bigr)^{\natural}\tilde J_\Phi^{\mathrm{(src)}}\Bigr)=0 ,
+\mathrm{Sc}\Bigl(\bigl(\tilde\nabla_\Phi\bigr)^{\natural}\tilde J_{\mathrm{(src)},\Phi}\Bigr)=0 ,
 $$</p>
 <p>which is the free article's covariant form of the continuity equation. The matter equation supplies it: the identity</p>
 <p>$$
@@ -165,10 +165,10 @@ $$</p>
 <h2 id="the-noether-currents">The Noether Currents</h2>
 <p><strong>The phase symmetry: the charge.</strong> The transformation $\tilde\Xi\mapsto e^{i\alpha}\tilde\Xi$, $\tilde\Xi^{*}\mapsto e^{-i\alpha}\tilde\Xi^{*}$ with $\alpha$ a constant real number leaves the Lagrangian invariant identically, because the central $i$ commutes with everything. The Noether current is</p>
 <p>$$
-J^{\mathrm{N}}_{\imath}=2\,\mathrm{Re}\,\mathrm{Sc}\Bigl[i\,\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr],
+J_{\mathrm{N},\imath}=2\,\mathrm{Re}\,\mathrm{Sc}\Bigl[i\,\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr],
 $$</p>
 <p>which is the object of the previous section, and its conservation is the identity displayed there. The article records the coincidence as its third structural point: the current that the phase symmetry supplies and the current that the connection's equation needs are the same current, and they are the same because both are the derivative of the action with respect to the same object.</p>
-<p><strong>The charge is invariant.</strong> Every derivative in $J^{\mathrm{N}}_{\imath}$ is covariant and the field's phase factor cancels between the two terms, so the current is unchanged by a local transformation. The free current is not — a shift of the phase by a function changes $\rho$ and $\vec j$ by gradient terms — and the coupling repairs it. What the coupling does not repair is the sign: on the negative-frequency branch the temporal component is negative, exactly as in the free article, because the sign is the sign of the energy and the connection does not enter the branch structure.</p>
+<p><strong>The charge is invariant.</strong> Every derivative in $J_{\mathrm{N},\imath}$ is covariant and the field's phase factor cancels between the two terms, so the current is unchanged by a local transformation. The free current is not — a shift of the phase by a function changes $\rho$ and $\vec j$ by gradient terms — and the coupling repairs it. What the coupling does not repair is the sign: on the negative-frequency branch the temporal component is negative, exactly as in the free article, because the sign is the sign of the energy and the connection does not enter the branch structure.</p>
 <p><strong>The energy–momentum.</strong> Under a translation $x_{\imath}\mapsto x_{\imath}+\epsilon_{\imath}$ with the connection held fixed, the matter action is invariant only when the connection is constant, because a varying connection is a set of functions and the Lagrangian depends on them. For a constant connection the Noether current is</p>
 <p>$$
 T_{\imath\jmath}=\mathrm{Sc}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\jmath}\tilde\Xi
@@ -205,7 +205,7 @@ $$</p>
 <p>$$
 S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\sum_{\imath}\bigl[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]-4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]+\tfrac12\mathrm{Re\,Sc}\bigl[\tilde F\tilde F\bigr]\Bigr\},
 $$</p>
-<p>with the coupling inside the derivative and not as a separate term. Varying the field gives $\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0$ — exactly for a magnetic connection and in the free limit, and up to the temporal slot's cross term for an electric one, the bookkeeping of §<em>The Variation: In the Field</em> and one of the article's open questions — varying the connection gives $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_\Phi^{\mathrm{(src)}}$ with the matter current as the source; and the two are consistent because the matter current is conserved,</p>
+<p>with the coupling inside the derivative and not as a separate term. Varying the field gives $\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0$ — exactly for a magnetic connection and in the free limit, and up to the temporal slot's cross term for an electric one, the bookkeeping of §<em>The Variation: In the Field</em> and one of the article's open questions — varying the connection gives $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\mathrm{(src)},\Phi}$ with the matter current as the source; and the two are consistent because the matter current is conserved,</p>
 <p>$$
 \partial_{\imath} J_{\imath}=-2\,\mathrm{Im}\,\mathrm{Sc}\Bigl[\tilde\Xi^{*}\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi\Bigr]=0
 \quad\text{on solutions},
@@ -265,7 +265,7 @@ $$</p>
 <td>The charge current; the Noether charge; the source</td>
 </tr>
 <tr>
-<td>$\tilde J_\Phi^{\mathrm{(src)}}$</td>
+<td>$\tilde J_{\mathrm{(src)},\Phi}$</td>
 <td>The source of the connection's equation</td>
 </tr>
 <tr>

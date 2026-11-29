@@ -83,19 +83,19 @@
 <p>$$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi,
 \qquad
-\mathcal A^{\mathrm{gco}}_{\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}.
+\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}.
 $$</p>
 <p>The mechanical momentum and energy are $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$, with $\omicron_{\mathrm{pot}}=c\,a'_t$. Time is $r'_t=c\,t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=\frac{mc}{h}$.</p>
 <h2 id="the-action-in-the-word">The Action in the Word</h2>
 <p>The functional. The polar companion's action is the free polar action with the bracket replaced,</p>
 <p>$$
-S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}\bigl(\mathcal A^{\mathrm{gco}}_{\imath}\bigr)^{*}\Bigr]-\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr)\,4\pi^{2}\nu_m^{2}\Bigr\},
+S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}\bigl(\mathcal A_{\mathrm{gco},\imath}\bigr)^{*}\Bigr]-\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr)\,4\pi^{2}\nu_m^{2}\Bigr\},
 $$</p>
 <p>summed over the four slots with the metric signs.</p>
 <p><strong>The shift is additive, and that is the whole of the substitution.</strong> The connection is a multiple of the identity in the frame's own basis, so it adds to the bracket and multiplies nothing. The weight $\tilde\Xi^{*}\tilde\Xi$ is built from the frame and the scale, and it cannot see a central addition. The mass term carries no derivative, so it cannot see one either. The action therefore separates into the free action plus a linear term in $A$ plus a quadratic one.</p>
 <p><strong>The three pieces.</strong> Expanding,</p>
 <p>$$
-\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}\bigl(\mathcal A^{\mathrm{gco}}\bigr)^{*}\bigr]
+\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco}}\bigl(\mathcal A_{\mathrm{gco}}\bigr)^{*}\bigr]
 =\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A\mathcal A^{*}\bigr]
 +\frac{2\pi i\,ϙ}{h}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigl(A\mathcal A^{*}-\mathcal A A\bigr)\bigr]
 +\frac{(2\pi)^{2}ϙ^{2}}{h^{2}}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]A^{2}.
@@ -107,9 +107,9 @@ $$</p>
 <p>$$
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\frac{\partial\mathcal L}{\partial(\partial_{\imath}\theta_{\mathrm{pha}})}=0
 \qquad\Longrightarrow\qquad
-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\rho_{\mathrm{num}}V^{\mathrm{gco}}_{\Phi,\imath}\bigr)=0,
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\rho_{\mathrm{num}}V_{\mathrm{gco},\Phi,\imath}\bigr)=0,
 $$</p>
-<p>with $V^{\mathrm{gco}}_{\Phi,\imath}$ the mechanical four-velocity. On the central class this is</p>
+<p>with $V_{\mathrm{gco},\Phi,\imath}$ the mechanical four-velocity. On the central class this is</p>
 <p>$$
 \partial_{r'_t}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec v\bigr)=0,
 \qquad
@@ -133,9 +133,9 @@ $$</p>
 <p><strong>The honesty about the force.</strong> A reader who wants the Lorentz force as a displayed term will not find it here, and the reason is that it is not a term: it is what the mechanical momentum does when the mass shell is differentiated. The charged spin-zero fluid article says the same thing in the equation route's language, and it is the point at which the two routes agree most visibly.</p>
 <h2 id="the-frames-equations-untouched-and-the-vorticity">The Frame's Equations: Untouched, and the Vorticity</h2>
 <p><strong>The frame is spared.</strong> The connection reaches neither the boost's bracket nor the rotor's, so the six frame equations are the free ones with the mechanical momentum in place of the canonical. The count is unchanged: eight coordinates, eight second-order equations, no vanishing momentum.</p>
-<p><strong>The vorticity, from the chart.</strong> The four-velocity is $\tilde V^{\mathrm{gco}}_\Phi=\tilde\pi/m$, and the field strength is the curl of the connection. In the chart the velocity's curl is</p>
+<p><strong>The vorticity, from the chart.</strong> The four-velocity is $\tilde V_{\mathrm{gco},\Phi}=\tilde\pi/m$, and the field strength is the curl of the connection. In the chart the velocity's curl is</p>
 <p>$$
-\partial_{\imath}V^{\mathrm{gco}}_{\jmath}-\partial_{\jmath}V^{\mathrm{gco}}_{\imath}
+\partial_{\imath}V_{\mathrm{gco},\jmath}-\partial_{\jmath}V_{\mathrm{gco},\imath}
 =\frac{1}{m}\bigl(\partial_{\imath}\pi_{\jmath}-\partial_{\jmath}\pi_{\imath}\bigr)
 =\frac{q}{m}F_{\imath\jmath}+\frac{1}{m}\bigl(\partial_{\imath}\partial_{\jmath}-\partial_{\jmath}\partial_{\imath}\bigr)S_{\tilde\Xi},
 $$</p>
@@ -176,7 +176,7 @@ $$</p>
 <td>coupling and electric charge</td>
 </tr>
 <tr>
-<td>$\mathcal A^{\mathrm{gco}}_{\imath}$</td>
+<td>$\mathcal A_{\mathrm{gco},\imath}$</td>
 <td>$\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$</td>
 </tr>
 <tr>
@@ -188,7 +188,7 @@ $$</p>
 <td>proper and charge densities</td>
 </tr>
 <tr>
-<td>$V^{\mathrm{gco}}_\Phi=\tilde\pi/m$</td>
+<td>$V_{\mathrm{gco},\Phi}=\tilde\pi/m$</td>
 <td>mechanical four-velocity</td>
 </tr>
 <tr>

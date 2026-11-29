@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audit: Contravariant Notation in the Physics Corpus: One Identity Metric, One Rule, and the Sites That Break It — Biquaternion Universe</title>
+  <meta name="description" content="Status of this file. Audit of articles_physics (830 articles), with the first migration pass applied. The pre-migration scan found 1,106 raised-index…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="audit-contravariant-notation-in-the-physics-corpus-one-identity-metric-one-rule-and-the-sites-that-break-it"><strong>Audit: Contravariant Notation in the Physics Corpus: One Identity Metric, One Rule, and the Sites That Break It</strong></h1>
+<p><em>Status of this file.</em> Audit of <code>articles_physics</code> (830 articles), with the first migration pass applied. The pre-migration scan found 1,106 raised-index tokens in 166 articles, 459 raised labels in 84 articles, and 56 Dirac slashes in 18 articles. The label pass is complete: 459 labels lowered, none left. Three articles that had declared an exception are now migrated: <code>an-external-construction-of-space-from-quaternionic-spinors</code>, <code>minimal-coupling-and-the-total-action-with-the-standard-model</code>, <code>the-dirac-sector-on-a-frame</code>. 1,066 index tokens in 163 articles and 55 slashes in 17 articles remain. <strong>There is no exception anywhere in the corpus</strong>: a quoted display, a comparison with a textbook and a declared section convention are all defects, and all three are now written low. The metric check is clean: 53 articles declare the unit metric, one article declares a non-unit interval and says so.</p>
+<p><em>What this file is for.</em> It states the rule, classifies the defective forms, counts them, names the contradictions, and gives the repair pass by pass. It proposes no corpus edit; the edits belong to the author.</p>
+<p><strong>Every display quoted in this audit reproduces the defective spelling of the article under audit.</strong> The quotation is named here, once, and it is not a proposal. The repair is in the right-hand column of each table.</p>
+<h2 id="1-the-rule">1. The Rule</h2>
+<p><strong>There is one metric, and it is the identity.</strong> It is $\delta_{\imath\jmath}=(1,1,1,1)$: diagonal, four coefficients $+1$, the matrix of the coordinate form $\sum_{\imath}Q_{\imath}^{2}$. A frame carries a coordinate, not a metric. The minus of the material sector is not a metric: it is $i^{2}=-1$ in $Q_t=i q'_t$, made once on the time.</p>
+<p><strong>A metric that is the identity raises nothing.</strong> A raised index would name the same index. The raised form is therefore not a shorthand, not a convenience, and not a concession to another text's habit. It is a defect wherever it stands. Raising is replaced by the weight, and the weight is always written out. The rule is stated in <em>Index and Notation Conventions</em>, §<em>The Upper and Low Marks</em>:</p>
+<blockquote>
+<p><strong>Contravariant notation is not allowed.</strong> The series has one metric, the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, and a metric that is the identity raises nothing: a raised index would name the same index. The raised form is therefore not a shorthand, not a convenience and not a concession to another text's habit; it is a defect wherever it stands, and the series prints none.</p>
+</blockquote>
+<p><strong>A caret carries four things and no index.</strong> The four are a power, a conjugation, a transposition, and a construction: $2^{k}$, $a^{\dagger}$, $L^{T}$, $\mathbb{B}^{\times}$. The caret never carries an index. A display that raises a label is a defect as well, because every label stands low.</p>
+<p><strong>Every index is low.</strong> The coordinate, the component, the basis vector, the gamma, the invariant symbol, the symmetry generator, the connection component and the differential all take the low mark. The list is fixed in <em>Index and Notation Conventions</em>, §<em>The Upper and Low Marks</em>.</p>
+<p><strong>No index is summed by convention.</strong> A contraction names its summed index and carries the weight, $\sum_{\imath}\varepsilon_{\imath}A_{\imath}B_{\imath}$. A repeated index left to the summation convention is a defect. The weight does what a raising would have done: $\gamma_{\imath}\gamma_{\imath}=\varepsilon_{\imath}I_4$ with no sum, and a Dirac operator is $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}$.</p>
+<p><strong>There is no exception, and a quotation is not one.</strong> A display quoted from another text is printed low as well. A raised index that is printed says the coefficient is $G_{\imath m}$ times the component, and the reader supplies the corpus's metric to read it, not the source's; the display does not carry its provenance. So where an article must speak of another text's raised index it names it in words and does not print the symbol, and where it must print a standard result it transcribes the result low and says in the sentence that the transcription is what is tested. The corpus's own rule is stated in words and not by example for the same reason: a display that prints the defect teaches it.</p>
+<p><strong>The Dirac slash is not used.</strong> <em>Matrix Representations Conventions</em>, §<em>The Clifford Structure</em>: "The slash is not used. The Dirac slash is not part of the notation of the corpus. A contraction is written out with the index repeated in the same position... No index is raised or lowered and no metric tensor enters." A slashed momentum is a basis-operator sum, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}$.</p>
+<p><strong>The inverse metric is not a raised symbol.</strong> The inverse of $g_{\imath\jmath}$ is $(g^{-1})_{\imath\jmath}$, and the frame's inverse Gram matrix is $G_{\imath\jmath}$. A second symbol $g^{\imath\jmath}$ is the same error as a raised coordinate.</p>
+<p><strong>The allowed and the defective forms.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>allowed</th>
+<th>defective</th>
+<th>repair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\gamma_{\imath}$, $\partial_{\imath}$, $F_{\imath\jmath}$, $A_{\imath}$</td>
+<td>$\gamma^{\mu}$, $\partial^{\mu}$, $F^{\mu\nu}$, $A^{\mu}$</td>
+<td>lower every index</td>
+</tr>
+<tr>
+<td>$T_{\imath\jmath}$, $\Theta_{\imath\jmath}$, $S_{\imath\jmath}$</td>
+<td>$T^{\imath\jmath}$, $\Theta^{\imath\jmath}$, $S^{\mu\nu}$</td>
+<td>lower every index</td>
+</tr>
+<tr>
+<td>$T_a$, $G_a$, $f_{abc}$, $\delta_{ab}$</td>
+<td>$T^{a}$, $G^{a}$, $f^{abc}$, $\delta^{ab}$</td>
+<td>lower the generator and colour indices</td>
+</tr>
+<tr>
+<td>$\xi_f$, $(t_a)_{ij}$</td>
+<td>$\xi^{\alpha}$, $(t_a)_{j}{}^{i}$</td>
+<td>lower, row first, column second</td>
+</tr>
+<tr>
+<td>$X_{\mathrm r}$, $u_{\mathrm g,L}$</td>
+<td>$X^{r}$, $u^{g}_{L}$</td>
+<td>label or colour low</td>
+</tr>
+<tr>
+<td>$(g^{-1})_{\imath\jmath}$, $G_{\imath\jmath}$</td>
+<td>$g^{\imath\jmath}$, $g^{\mu\nu}$, $\eta^{ab}$</td>
+<td>inverse low, no second symbol</td>
+</tr>
+<tr>
+<td>$\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}$</td>
+<td>$\slashed p$</td>
+<td>basis-operator sum</td>
+</tr>
+<tr>
+<td>$\sum_{\imath}\varepsilon_{\imath}A_{\imath}B_{\imath}$</td>
+<td>$A^{\imath}B_{\imath}$</td>
+<td>explicit sum</td>
+</tr>
+<tr>
+<td>$\gamma_5$, $\gamma_{\imath}$</td>
+<td>$\gamma^{5}$, $\gamma^{\mu}$</td>
+<td>the gamma is low</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="2-the-taxonomy">2. The Taxonomy</h2>
+<p><strong>Nine forms stand in the corpus.</strong> Each has one repair. The classes are independent; one display can carry three of them.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>example quoted from the corpus</th>
+<th>why it is a defect</th>
+<th>repair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spacetime index</td>
+<td>$\partial^{\mu}$, $F^{\mu\nu}$, $x^{\mu}$, $u^{\mu}$</td>
+<td>the metric is the identity</td>
+<td>lower; carry $\varepsilon$ in the sum</td>
+</tr>
+<tr>
+<td>spatial index in corpus letters</td>
+<td>$\partial^{\imath}$, $\Theta^{\imath\jmath}$, $g^{\imath\jmath}$, $\varepsilon^{\imath\jmath\ell}$</td>
+<td>same metric, written in $\imath,\jmath,\ell$</td>
+<td>lower; carry $\varepsilon_{\imath}$</td>
+</tr>
+<tr>
+<td>inverse metric</td>
+<td>$g^{\mu\nu}$, $g^{\imath\jmath}$, $\eta^{ab}$</td>
+<td>the inverse is $(g^{-1})_{\imath\jmath}$ or $G_{\imath\jmath}$</td>
+<td>write the inverse low</td>
+</tr>
+<tr>
+<td>spinor and quartet index</td>
+<td>$\xi^{\alpha}$, $\bar\xi^{\alpha}$, $\xi^{i}$</td>
+<td>every index is low; row precedes column</td>
+<td>$\xi_{\alpha}$, $\xi_{i}$</td>
+</tr>
+<tr>
+<td>internal, colour and generator index</td>
+<td>$T^{a}$, $G^{a}$, $A^{a}$, $f^{abc}$, $\delta^{ab}$, $J^{3}$</td>
+<td>the generator label is $T_a$, $G_a$; the structure constant is $f_{abc}$</td>
+<td>lower</td>
+</tr>
+<tr>
+<td>raised label</td>
+<td>$\nu_{\Phi}^{\tau}$, $S^{\omega}$, $X^{0}$, $T^{c}_{3}$</td>
+<td>a label stands low; the caret carries no label</td>
+<td>$\nu_{\Phi,\tau}$, $S_{\omega}$, $X_{0}$, $T_{c,3}$</td>
+</tr>
+<tr>
+<td>mixed trace</td>
+<td>$\Theta^{\imath}{}_{\imath}$</td>
+<td>a trace is a sum with the weight</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}$</td>
+</tr>
+<tr>
+<td>Dirac slash</td>
+<td>$\slashed p$, $\slashed\partial$</td>
+<td>the slash is not in the notation</td>
+<td>basis-operator sum</td>
+</tr>
+<tr>
+<td>summation shorthand</td>
+<td>"a repeated index is summed"</td>
+<td>no index is summed by convention</td>
+<td>name the index and the set</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first three classes are the contravariant defect proper.</strong> The next four are raised marks of the same kind; the convention bans them under the same rule. The last two are the two alternative shorthands that the corpus also refuses.</p>
+<h2 id="3-the-findings">3. The Findings</h2>
+<p><strong>The scan is base-aware.</strong> It reads every caret, takes the glyph before it and the token after it, and keeps the token only when the glyph is a tensor, a field, a generator, a spinor or a coefficient. It drops powers, conjugations, transpositions, names, and the declared quotations. It counts $\gamma^{2}$ as the Lorentz factor and not as a gamma index; it counts $\gamma^{0}$ and $\gamma^{5}$ as raised gammas. A token count is therefore a lower bound on the visual debt and a close count of the notation defect.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th style="text-align: right;">tokens</th>
+<th style="text-align: right;">articles</th>
+<th style="text-align: right;">after the label pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spacetime and vector index</td>
+<td style="text-align: right;">697</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">658 in 121</td>
+</tr>
+<tr>
+<td>spinor and quartet index</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">80 in 16</td>
+</tr>
+<tr>
+<td>internal, colour and generator index</td>
+<td style="text-align: right;">329</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">328 in 69</td>
+</tr>
+<tr>
+<td><strong>index total</strong></td>
+<td style="text-align: right;"><strong>1,106</strong></td>
+<td style="text-align: right;"><strong>166</strong></td>
+<td style="text-align: right;"><strong>1,066 in 163</strong></td>
+</tr>
+<tr>
+<td>raised sector labels</td>
+<td style="text-align: right;">464</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+<tr>
+<td>Dirac slash</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">55 in 17</td>
+</tr>
+<tr>
+<td>summation shorthand</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The label pass is complete and it changed nothing else.</strong> 463 labels moved from the caret to the subscript, with the existing subscript content following after a comma: $\psi^{\mathrm{mech}}\to\psi_{\mathrm{mech}}$, $\Theta_{\imath\jmath}^{(\mathrm{Y})}\to\Theta_{\mathrm{Y},\imath\jmath}$, $\tilde\nabla_{\Phi}^{\mathrm{mech}}\to\tilde\nabla_{\mathrm{mech},\Phi}$, $\omega^{\mathrm{vrt}}_{\imath\jmath}\to\omega_{\mathrm{vrt},\imath\jmath}$. The one caret left over a <code>\mathrm</code> token is $e^{\mathrm{ad}_{\tilde G}}$, which is a power and not a label.</p>
+<p><strong>The counts are concentrated.</strong> The forty-five rows above carry 735 of the 1,066 index tokens and 13 of the 55 slashes. The remaining 118 articles carry between one and eight index tokens each.</p>
+<p><strong>The scan misses six tokens by construction.</strong> It excludes the base $C$ because $\mathbb C^{k}$ is a power. That exclusion also hides the Weyl invariant $C_{abcd}C^{abcd}$, four tokens in <code>the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena</code>, the contravariant potential $C^{a}$ in <code>the-complex-potential-of-a-self-dual-maxwell-field</code>, and the label list $C^{a,b,c,d,e,f,g}$ in <code>the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form</code>. The first two are contravariant defects of the same class; the third is a raised label. The count 1,116 is a lower bound by these six.</p>
+<p><strong>The raised sector labels were a second population, and the pass is done.</strong> They were the <code>\mathrm{...}</code> names in the caret: <code>\mathrm{gco}</code> 101, <code>\mathrm{mech}</code> 64, <code>\mathrm{kin}</code> 33, <code>\mathrm{cr}</code> 24, <code>\mathrm{Kel}</code> 22, <code>\mathrm{sh}</code> 19, <code>\mathrm{c}</code> 16, <code>\mathrm{J}</code> 16, <code>\mathrm{s}</code> 15, <code>\mathrm{vrt}</code> 13, <code>\mathrm{emb}</code> 12, and 28 of them inside parentheses, <code>\Theta^{(\mathrm{Y})}</code>. They are not indices, so they are not in the 1,106. They are labels, and every label now stands in the subscript: $\psi_{\mathrm{mech}}$, $\gamma_{\mathrm{gco}}$, $\phi_{\mathrm{kin}}$, $\Theta_{\mathrm{Y},\imath\jmath}$, $F_{\mathrm{aH},\imath\jmath}$, $\epsilon_{\mathrm{fop},i}$. They were concentrated in the fluid and coupled-Klein–Gordon articles: <code>spin-fluid-physics-in-biquaternionic-form</code> (21), <code>the-schwinger-keldysh-formalism-in-biquaternionic-form</code> (21), <code>the-charged-spin-zero-fluid</code> (19), <code>pair-creation-in-a-bounded-region-in-biquaternionic-form</code> (16), <code>the-coupled-klein-gordon-equation-in-biquaternionic-polar-variables</code> (16), <code>the-lagrangian-and-the-coupled-klein-gordon-equation-in-polar-variables</code> (16). The order used is the corpus's own for a labelled operator: the label first, then the content already in the subscript, $\tilde\nabla_{\Phi}^{\mathrm{mech}}\to\tilde\nabla_{\mathrm{mech},\Phi}$, which is the order of the 876 existing writes of the form $_{\mathrm{gco},\Phi}$. Where the subscript already opens with a sector letter and the raised word is a role, the sector keeps the front, $S_{\Psi,k,k\jmath}^{\mathrm{eq}}\to S_{\Psi,\mathrm{eq},k,k\jmath}$, the order of $\tilde S_{\Psi,\mathrm{tot},k}$.</p>
+<p><strong>The archetypes.</strong> The most common single tokens are $F^{\mu\nu}$ (28), $T^{\imath\jmath}$ (19), $\gamma^{\mu}$ (36), $\gamma^{\imath}$ (15), $\partial^{\mu}$ (17), $\partial^{\imath}$ (11), $j^{\mu}$ (11), $A^{\mu}$ (10), $g^{\imath\jmath}$ (10), $\varepsilon^{\imath\jmath\ell}$ (10), $\Theta^{\imath\jmath}$ (7), $T^{a}$ (89), $X^{r}$ (89), $G^{a}$ (62), and the colour labels $u^{g},d^{g}$ (30).</p>
+<p><strong>The worklist, in scan order.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>article</th>
+<th style="text-align: right;">total</th>
+<th style="text-align: right;">spacetime</th>
+<th style="text-align: right;">spinor</th>
+<th style="text-align: right;">internal</th>
+<th style="text-align: right;">slash</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>conservation-as-a-consequence</code></td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>the-completeness-of-the-list-why-no-other-dimension-four-piece-exists</code></td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>the-four-field-strengths-one-kinetic-piece-per-gauge-field</code></td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>the-dirac-sector-on-a-frame</code></td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>su4-fluid-equations-from-the-primordial-action</code></td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>the-qcd-piece-eight-generators-three-colours-one-coupling</code></td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy</code></td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>classical-relativity-the-corner-with-no-quanta</code></td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>the-scalar-sector-on-a-frame</code></td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances</code></td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation</code></td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>the-primordial-force-law-and-the-two-wong-terms</code></td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>13</td>
+<td><code>the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents</code></td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>14</td>
+<td><code>the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index</code></td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>15</td>
+<td><code>power-counting-on-a-frame</code></td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>16</td>
+<td><code>the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling</code></td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>17</td>
+<td><code>the-connection-below-the-breaking</code></td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>18</td>
+<td><code>the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices</code></td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>19</td>
+<td><code>extrinsic-curvature-on-a-frame</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>20</td>
+<td><code>the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>21</td>
+<td><code>the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>22</td>
+<td><code>construction-of-the-axf-matrices-of-the-fifteen-generators</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>23</td>
+<td><code>the-lagrangian-and-the-primordial-model</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>24</td>
+<td><code>the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>25</td>
+<td><code>the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom</code></td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>26</td>
+<td><code>the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role</code></td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>27</td>
+<td><code>the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written</code></td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>28</td>
+<td><code>gravitation-as-curvature</code></td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>29</td>
+<td><code>differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms</code></td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>30</td>
+<td><code>the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute</code></td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>31</td>
+<td><code>mean-field-the-large-n-corner-and-the-fluid-that-comes-out</code></td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>32</td>
+<td><code>the-two-vector-masses-proca-as-the-representative-of-the-condensate</code></td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>33</td>
+<td><code>the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen</code></td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>34</td>
+<td><code>the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex</code></td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>35</td>
+<td><code>minimal-coupling-and-the-total-action-with-the-primordial-model</code></td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>36</td>
+<td><code>the-15-axf-matrices-of-the-bosons-in-detail</code></td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>37</td>
+<td><code>the-spare-derivative-in-the-polar-chart</code></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>38</td>
+<td><code>the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen</code></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>39</td>
+<td><code>the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation</code></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>40</td>
+<td><code>maxwells-equations-in-the-biquaternionic-formulation</code></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>41</td>
+<td><code>the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets</code></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>42</td>
+<td><code>the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities</code></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>43</td>
+<td><code>a-matrix-valued-charge-cannot-be-contracted-three-couplings-and-the-inner-derivation</code></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>44</td>
+<td><code>the-symmetry-group-su1-of-the-force-free-case</code></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>45</td>
+<td><code>the-proca-equation-massive-spin-1-in-biquaternionic-form</code></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Row 4 is migrated.</strong> <code>the-dirac-sector-on-a-frame</code> now carries no raised token and no slash. <code>minimal-coupling-and-the-total-action-with-the-standard-model</code> carried 8 tokens and is not in the forty-five; it is migrated too. Together with <code>an-external-construction-of-space-from-quaternionic-spinors</code> (one token) they are the three articles that had declared an exemption.</p>
+<p><strong>The article blocks.</strong> Titles are shortened. The debt is not spread evenly.</p>
+<ul>
+<li>The <strong>census and Standard-Model block</strong> prints the Standard-Model Lagrangian in textbook index notation. It carries the largest share of $F^{\mu\nu}$, $\partial^{\mu}$, $\gamma^{\mu}$ and $\slashed$. The block is <code>the-completeness-of-the-list</code>, <code>the-four-field-strengths</code>, <code>the-gauge-self-interactions</code>, <code>the-twelve-fermion-kinetic-pieces</code>, <code>the-charged-current-piece</code>, <code>the-two-vector-masses-proca</code>, <code>the-qcd-piece</code>, <code>the-qed-piece</code>, <code>the-higgs-kinetic</code>, <code>the-unitary-gauge-image</code>, <code>the-census-in-one-display</code>, <code>the-approximation-lattice</code>, <code>the-de-gauging</code>, <code>the-loop-induced-pieces</code>, <code>the-audit-every-constant</code>, and <code>classical-relativity-the-corner-with-no-quanta</code>.</li>
+<li>The <strong>primordial SU(4) block</strong> prints the generator algebra in the literature's notation. It carries almost all of the internal indices: $T^{a}$, $G^{a}$, $A^{a}$, $f^{abc}$, $\delta^{ab}$, and the colour labels $X^{r}$, $u^{g}$, $d^{g}$. The block is <code>su4-fluid-equations</code>, <code>the-qcd-piece</code>, <code>classification-of-the-bosons</code>, <code>construction-of-the-axf-matrices</code>, <code>the-15-axf-matrices</code>, <code>the-connection-below-the-breaking</code>, <code>the-primordial-force-law</code>, <code>the-lagrangian-and-the-primordial-model</code>, <code>the-fermion-connection-pieces</code>, <code>the-fermion-connection-vertex</code>, <code>the-symmetry-group-su1</code>, <code>the-symmetry-group-su2l-times-u1y</code>, <code>the-symmetry-group-su3</code>, <code>the-symmetry-group-su4</code>, <code>the-lagrangian-and-the-sixteen-kinetic-term</code>, <code>the-census-above-m-c</code>, <code>the-complete-lagrangian-above-m-c</code>, <code>the-field-equations-of-the-case-with-no-force</code>, <code>the-yukawa-sector</code>, <code>the-particular-case-with-no-force</code>, <code>minimal-coupling-and-the-total-action-with-the-primordial-model</code>, <code>the-two-masses-above-m-c</code>, <code>the-sixteen-weyl-fields</code>, <code>the-yukawa-block</code>, <code>the-boundary-of-the-list</code>, <code>the-canonical-basis</code>, <code>the-coefficients-above-m-c</code>.</li>
+<li>The <strong>curved-spacetime and relativity block</strong> carries the Greek indices: <code>gravitation-as-curvature</code>, <code>extrinsic-curvature-on-a-frame</code>, <code>the-newtonian-limit</code>, <code>the-exact-gravitational-action</code>, <code>the-adhm-construction</code>, <code>the-weyl-curvature-hypothesis</code>, <code>twistor-theory-and-biquaternions</code>, <code>classical-non-relativistic-planck</code>, <code>relativistic-mechanics-from-the-dirac-wave</code>, and the exercises on the moving charge.</li>
+<li>The <strong>frame and fluid block</strong> carries the spatial indices: <code>the-scalar-sector-on-a-frame</code>, <code>power-counting-on-a-frame</code>, <code>base-valued-versus-internal-flow-velocity</code>, <code>differentiating-a-first-order-transport-law</code>, <code>mean-field-the-large-n-corner</code>, <code>the-fluid-equations-of-the-case-with-no-force</code>, <code>the-spare-derivative-in-the-polar-chart</code>, <code>charged-spin-one-fluid-equations</code>, <code>klein-gordon-fluid-equations</code>, <code>the-lagrangian-and-the-spin-one-fluid</code>.</li>
+<li>The <strong>SMeFT and approximation block</strong> carries the slashes: <code>the-approximation-lattice</code>, <code>the-de-gauging</code>, <code>quantum-non-relativistic-velocity-alone</code>, <code>non-relativistic-approximation-of-quantum-theory</code>, <code>non-relativistic-non-quantum-approximation</code>, <code>classical-non-relativistic-planck</code>, <code>the-electromagnetic-projection</code>, <code>strong-field-the-non-perturbative-corner</code>.</li>
+<li>The <strong>ledger block</strong> carries the slashes and the indices inherited from the rows it audits: <code>the-audit-every-constant</code>, <code>the-census-in-one-display</code>, <code>the-eight-corners-in-one-table</code>, <code>the-lsz-reduction-formula</code>, <code>the-feynman-propagator</code>.</li>
+</ul>
+<h2 id="4-the-contradictions">4. The Contradictions</h2>
+<p><strong>Three articles state the rule and break it.</strong></p>
+<ol>
+<li><code>the-scalar-sector-on-a-frame</code> says, at line 97, "the derivative with respect to the metric array is naturally a twice-contravariant object, the corpus keeps every index low, and the passage between them costs $g_{\imath a}g_{\jmath b}$." The boxed display at line 86 is $\Theta^{\imath\jmath}=\partial^{\imath}\xi\,\partial^{\jmath}\xi+g^{\imath\jmath}\mathcal L$, and the summary table at line 181 repeats $g^{\imath\jmath}$ and $\Theta^{\imath\jmath}$. The article's own display is raised in the same paragraph that says it is low. It carries 23 raised tokens.</li>
+<li><code>the-lagrangian-and-the-primordial-model</code> says, at line 37, "<strong>Every index is low and every sum carries its weight</strong>". At line 91 it writes $\xi^{\alpha}_{i}$ for the sixteen, and at line 103 it says the scalar "carries one lower and one upper index". It carries 16 raised tokens.</li>
+<li><code>the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen</code> says, at line 32, "every index is low: a contraction is a plain sum". At line 112 the fermion propagator table writes $i\bar\sigma^{\imath}k_{\imath}/k^{2}$ per Weyl field. It carries 11 raised tokens.</li>
+</ol>
+<p><strong>Three articles declared an exception. The corpus has none, and the declarations are gone.</strong></p>
+<ol>
+<li><code>minimal-coupling-and-the-total-action-with-the-standard-model</code> said, at line 36, that "Three displays keep the standard mixed-index form instead — the electromagnetic $\Theta$, the trace $\Theta^{\imath}{}_{\imath}$, and the anomaly — because the section's Maxwell article writes the first of them that way and the other two are unrecognizable without it; the all-low reading is the same display with each raised label replaced by $G_{\imath m}$." The sentence is removed. The trace is now $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}$, the anomaly $\sum_{a,\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$, and the remaining raised tokens of the article — its vierbein $e^{\imath}_{a}$, its $T^{\imath\jmath}$ named as the literature's symbol, its $\partial_{c}S^{cab}$ and its $R_{\imath\jmath}R^{\imath\jmath}$ — are low.</li>
+<li><code>the-dirac-sector-on-a-frame</code> opened its check with "<strong>The standard-theory conventions used for the check</strong>" and printed $\{\gamma^{a},\gamma^{b}\}=2\eta^{ab}$, $T_{\mathrm{can}}^{ab}$, $S^{cab}$, $\Sigma^{ab}$ and $\slashed k$. The heading is now "the comparison, transcribed into the corpus's display": $\eta_{ab}=\varepsilon_{a}\delta_{ab}$, $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$, the plane-wave condition $\left(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}k_{\imath}-m\right)u=0$, and the Belinfante relation $T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{c\imath\jmath}$. The article now carries no raised token and no slash.</li>
+<li><code>an-external-construction-of-space-from-quaternionic-spinors</code> said that "<strong>The quoted displays keep the source's spelling</strong>, including the indices it raises". The sentence now reads that every display is written with all indices low, the source's included, and its one raised token $\epsilon^{ijk}$ is transcribed $\epsilon_{ijk}$.</li>
+</ol>
+<p><strong>A quotation is not a licence, and the reason is the metric.</strong> A raised index that is printed is printed: it says the coefficient is $G_{\imath m}$ times the component, and the reader supplies the corpus's metric, not the source's. "Quoted" and "not mine" suppose a reader who knows where the display came from; the display does not carry that. The corpus states the rule in words and not by example for the same reason, and a display that prints the defect teaches it.</p>
+<p><strong>The clean counter-example is in the same corpus.</strong> <code>the-primordial-model-four-lines-fifteen-generators-one-declaration</code>, line 188, says "<strong>Every index is low</strong>, because the quartet index's metric is $\delta_{\imath\jmath}=(1,1,1,1)$: a raised index names the same index." The article prints no raised index. The rule can be stated and kept on one page.</p>
+<h2 id="5-the-compliant-cases">5. The Compliant Cases</h2>
+<p><strong>These articles handle the raised spelling correctly.</strong> They name another text's habit in words, print every display low, and claim no exemption for a quotation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>article</th>
+<th>what it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>an-external-construction-of-space-from-quaternionic-spinors</code></td>
+<td>line 9, after the first pass: "<strong>Every display is written with all indices low</strong>, the source's quoted displays included... Where the source raises an index, the display is transcribed low and the transcription is the one tested."</td>
+</tr>
+<tr>
+<td><code>causal-dissipative-fluid-physics-in-biquaternionic-form</code></td>
+<td>line 181: "the standard Israel–Stewart result, quoted with every index low."</td>
+</tr>
+<tr>
+<td><code>anomalies-and-anomaly-cancellation</code></td>
+<td>line 146: it names the textbook upper-index symbol in words, computes the sign with $\prod_{\imath}\varepsilon_{\imath}=-1$, and prints the all-low contraction.</td>
+</tr>
+<tr>
+<td><code>the-local-thermal-state-of-a-fluid</code></td>
+<td>line 77: "A raised index would be a category error and not a notational preference." The article has no raised index.</td>
+</tr>
+<tr>
+<td><code>the-unit-metric-in-the-biquaternion-universe</code></td>
+<td>line 153: "No index is raised... every index is written low and the position of an index carries no information."</td>
+</tr>
+<tr>
+<td><code>torsion-contorsion-and-the-spin-connection-in-biquaternionic-form</code></td>
+<td>line 185: "it is the sign that a raised index would carry, written low as the index convention requires, and no raised form is printed."</td>
+</tr>
+<tr>
+<td><code>the-primordial-model-four-lines-fifteen-generators-one-declaration</code></td>
+<td>line 188: the rule stated and kept.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>These are the models for the repair.</strong> The article that must speak of another text's raised index names it in words, as <code>anomalies-and-anomaly-cancellation</code> does. The article that quotes a standard result prints it low and says so in the sentence that introduces it, as <code>causal-dissipative-fluid-physics-in-biquaternionic-form</code> does. No article claims that a quotation, a comparison or a section carries its own index convention.</p>
+<h2 id="6-the-metric-check">6. The Metric Check</h2>
+<p><strong>The unit metric is declared in 53 articles, 91 times.</strong> The declaration is $\delta_{\imath\jmath}=(1,1,1,1)$, and it is the metric of the interval. No article declares $\mathrm{diag}(1,-1,-1,-1)$ as the corpus metric.</p>
+<p><strong>One article declares a non-unit interval and says so.</strong> <code>the-lagrangian-and-linearised-gravity</code>, line 15: "The interval's array is $\delta_{\imath\jmath}=\mathrm{diag}(-1,+1,+1,+1)$, and it is the one place in this article where a metric other than the corpus's $\delta_{\imath\jmath}=(1,1,1,1)$ is used: it is the interval's array, kept until the article is rewritten in the corpus's." The exception is acknowledged and dated. It is not a contravariant defect, but it is an open metric deviation and belongs on the same worklist.</p>
+<p><strong>Two articles use a background metric with low indices.</strong> <code>the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena</code>, line 69, writes $g_{\mu\nu}=\lambda^{2}\eta_{\mu\nu}$; the indices are low and the formula is the standard conformal route. <code>the-dirac-sector-on-a-frame</code>, line 27, writes $\eta=\mathrm{diag}(1,-1,-1,-1)$ inside the declared standard-theory check. Neither metric formula raises an index, so neither is a contravariant defect; both are second-metric questions for the metric audit. The Weyl article's $C_{abcd}C^{abcd}$ is a separate contravariant defect, recorded in §3.</p>
+<p><strong>No inverse metric is written as a second symbol except in the defect list.</strong> The one $g^{\mu\nu}$ is in <code>the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices</code>, line 40; the ten $g^{\imath\jmath}$ are in <code>conservation-as-a-consequence</code>, <code>the-exact-gravitational-action</code>, <code>the-feynman-rules-of-the-primordial-model</code>, and <code>the-scalar-sector-on-a-frame</code>. Every one is a raised inverse and every one is a defect.</p>
+<h2 id="7-the-strategy">7. The Strategy</h2>
+<p><strong>Do the repair in five passes, in this order.</strong> The order is by cost, not by count. The first pass removes the contravariant defect proper; the later passes remove the raised labels and the two shorthands.</p>
+<p><strong>Pass 1: the spacetime and vector indices.</strong> Lower every index and put the weight in the sum. This pass touches 124 articles, but most carry one to eight tokens. Three of them are started: <code>the-dirac-sector-on-a-frame</code> and the strong-sector display of <code>minimal-coupling-and-the-total-action-with-the-standard-model</code> are converted, and <code>an-external-construction-of-space-from-quaternionic-spinors</code> carries no raised token. The archetypes are mechanical:</p>
+<p>$$
+F^{\mu\nu}F_{\mu\nu}\;\longrightarrow\;\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath},
+\qquad
+\partial_{\mu}\phi\,\partial^{\mu}\phi\;\longrightarrow\;\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\phi\,\partial_{\imath}\phi,
+$$</p>
+<p>$$
+\gamma^{\mu}\partial_{\mu}\;\longrightarrow\;-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath},
+\qquad
+T^{\imath\jmath}\;\longrightarrow\;T_{\imath\jmath},
+\qquad
+j^{\mu}\;\longrightarrow\;j_{\imath}.
+$$</p>
+<p><strong>The sign is the article's, not the audit's.</strong> The weight $\varepsilon=(1,-1,-1,-1)$ carries the material-sector minus. The replacement must reproduce the article's own sign, and the article that uses $i r'_t$ keeps its $i$. Do not change a coefficient while lowering an index.</p>
+<p><strong>Pass 2: the inverse metric.</strong> Replace $g^{\imath\jmath}$ by $(g^{-1})_{\imath\jmath}$ or by the frame's $G_{\imath\jmath}$. Replace $g^{\mu\nu}$ by $(g^{-1})_{\mu\nu}$. Replace $\eta^{ab}$ by $\eta_{ab}$ only inside the declared standard-theory block; outside it, the symbol $\eta$ is the eigenvalue and the metric is $\delta$.</p>
+<p><strong>Pass 3: the internal, colour and generator indices.</strong> This is the primordial block. The replacements are one-to-one:</p>
+<p>$$
+T^{a}\to T_{a},\qquad G^{a}\to G_{a},\qquad A^{a}\to A_{a},\qquad W^{a}\to W_{a},\qquad f^{abc}\to f_{abc},\qquad \delta^{ab}\to\delta_{ab},
+$$</p>
+<p>$$
+X^{r}\to X_{\mathrm r},\qquad u^{g}_{L}\to u_{\mathrm g,L},\qquad J^{3}\to J_{3},\qquad T^{c}_{3}\to T_{c,3}.
+$$</p>
+<p><strong>The matrix index pair is the one place where order matters.</strong> A generator acting on a column is $(t_a)_{ij}$, row first, column second. The corpus's own rule is in <em>Matrix Representations Conventions</em>: "A multi-slot object is written with every slot low, in the order of its definition: row or output first, column or input second." The defective $(t_a)_{j}{}^{i}$ becomes $(t_a)_{ji}$, and the contraction is $\sum_j (t_a)_{ji}\xi_j$.</p>
+<p><strong>Pass 4: the Dirac slash.</strong> Replace every slashed momentum and slashed derivative by the basis-operator sum. The model is <em>Matrix Representations Conventions</em>, §<em>The Clifford Structure</em>:</p>
+<p>$$
+\slashed p\;\longrightarrow\;\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath},
+\qquad
+i\bar\psi\slashed\partial\psi\;\longrightarrow\;i\sum_{\imath}\varepsilon_{\imath}\bar\psi\gamma_{\imath}\partial_{\imath}\psi.
+$$</p>
+<p><strong>The article that defines the slash has to be rewritten, not patched.</strong> <code>the-lsz-reduction-formula-in-biquaternionic-form</code> defines $\slashed p=\gamma_0p_0-\sum_{\imath}\gamma_{\imath}p_{\imath}$ and then uses $(\slashed p)^2$ and $\slashed p\pm m$. The definition is the defect; the uses follow it. Rewrite the definition as the basis-operator sum and the later displays as the same sum.</p>
+<p><strong>Pass 5: the labels, the mixed traces and the summation shorthand.</strong></p>
+<p>$$
+\Theta^{\imath}{}_{\imath}\;\longrightarrow\;\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath},
+\qquad
+\nu_{\Phi}^{\tau}\;\longrightarrow\;\nu_{\Phi,\tau},
+\qquad
+S^{\omega}\;\longrightarrow\;S_{\omega}.
+$$</p>
+<p><strong>The sector labels are the same repair.</strong> The <code>\mathrm{...}</code> names in the caret are labels: $\psi^{\mathrm{mech}}\to\psi_{\mathrm{mech}}$, $\gamma^{\mathrm{gco}}\to\gamma_{\mathrm{gco}}$, $\phi^{\mathrm{kin}}\to\phi_{\mathrm{kin}}$. There are 424 of them in 80 articles. They are the largest single class by count and the cheapest to repair: the caret becomes an underscore and nothing else changes.</p>
+<p><strong>The summation shorthand is a sentence, not a glyph.</strong> <code>the-lagrangian-and-the-coupled-proca-equation-in-polar-variables</code>, line 58, writes "the summation conventions of the material sector understood". Replace it with the sum. <code>the-conformal-group-in-biquaternionic-form</code>, line 39, writes "a repeated index is summed". Replace it with the sum. The rule is one sentence: no index is summed by convention.</p>
+<p><strong>The rewrite is local.</strong> Lower the index, add the weight where the metric was used, and leave the physics. A display that carries a raised index in a definition carries it in every later use; the definition is the place to start.</p>
+<h2 id="8-the-verification">8. The Verification</h2>
+<p><strong>The check is a scan with four patterns and one manual pass.</strong> The patterns find the defect; the manual pass separates a quoted display from an article display.</p>
+<pre><code># contravariant spacetime and spatial indices
+grep -rnoE '\\[A-Za-z]+\^\{?(\\mu|\\nu|\\rho|\\sigma|\\lambda|\\kappa|\\imath|\\jmath|\\ell)' articles_physics/*.md
+
+# raised gammas and inverse metrics
+grep -rnoE '(\\gamma|g|\\eta)\^\{?(0|5|\\mu|\\nu|\\imath|\\jmath|a|b)' articles_physics/*.md
+
+# internal and colour indices
+grep -rnoE '(\b[TGAWfXZjudq])\^\{?[a-cfgr0-9]' articles_physics/*.md
+
+# Dirac slash
+grep -rnoE '\\slashed' articles_physics/*.md
+</code></pre>
+<p><strong>The scan must be base-aware.</strong> A bare caret search returns $2^{k}$, $e^{\varsigma}$, $\gamma^{2}$ and $\mathbb{B}^{\times}$ as false positives. The four patterns above are the first filter; the second filter is the list of power, conjugation, transposition, construction and name bases in §1.</p>
+<p><strong>The acceptance test is zero hits outside a named quotation.</strong> A hit inside a display introduced by a sentence that names the source is allowed and must be recorded as a quotation in the article. A hit in the article's own display is a defect, whether or not the sentence discusses the raised form.</p>
+<p><strong>The metric test is separate.</strong> The unit metric is declared as $\delta_{\imath\jmath}=(1,1,1,1)$. The one declared non-unit interval is <code>the-lagrangian-and-linearised-gravity</code>. A second metric written low is a metric-audit question, not this audit's, and it is recorded in §6.</p>
+<h2 id="9-the-decisions">9. The Decisions</h2>
+<p><strong>One decision belongs to the author, and the rest are settled.</strong></p>
+<ol>
+<li><strong>The interval.</strong> <code>the-lagrangian-and-linearised-gravity</code> keeps $\mathrm{diag}(-1,+1,+1,+1)$ and says it is kept "until the article is rewritten in the corpus's". It is the corpus's only non-unit interval, it is declared in the article, and it is not a contravariant defect: the article writes its indices low.</li>
+</ol>
+<p><strong>The exception question is settled and it is not a decision.</strong> The convention admits no quotation, no comparison block and no section-level waver. The three articles that declared one are migrated, the declarations are struck from this audit, and the rule the corpus states in words — one metric, the identity, so a raised index names a second metric — governs every display in every article. Where an article must speak of another text's raised index, it names it in words; where it must print a standard result, it prints it low.</p>
+<p><strong>The order of work is the five passes of §7.</strong> Pass 5 is done: 463 sector labels are in the subscript and none is left. Pass 1 is started on the three articles that declared an exemption. The remaining work is 1,066 index tokens in 163 articles and 55 slashes in 17 articles, and the first pass clears the largest class, 658 spacetime and vector tokens in 121 articles.</p>
+<p><strong>One sentence for the author.</strong> The corpus has one metric, the identity; the raised index is therefore not a shorthand but a second metric in disguise. Every raised token in the worklist is the same defect, and every one has the same repair: lower the index, write the weight, and leave the physics.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -154,9 +154,9 @@ $$</p>
 <h3 id="the-two-regimes">The Two Regimes</h3>
 <p>The stratum splits by the vector part.</p>
 <p>$$
-\Sigma_{10}=\Sigma_{10}^{\mathrm{s}}\sqcup\Sigma_{10}^{\mathrm{J}},\qquad
-\Sigma_{10}^{\mathrm{s}}=\{Q_te_t\},\qquad
-\Sigma_{10}^{\mathrm{J}}=\{Q_te_t+\vec\Pi_{\mathrm{nil}},\ \vec\Pi_{\mathrm{nil}}\neq0\}.
+\Sigma_{10}=\Sigma_{\mathrm{s},10}\sqcup\Sigma_{\mathrm{J},10},\qquad
+\Sigma_{\mathrm{s},10}=\{Q_te_t\},\qquad
+\Sigma_{\mathrm{J},10}=\{Q_te_t+\vec\Pi_{\mathrm{nil}},\ \vec\Pi_{\mathrm{nil}}\neq0\}.
 $$</p>
 <div class="table-scroll"><table>
 <thead>
@@ -170,14 +170,14 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the scalar line $\Sigma_{10}^{\mathrm{s}}$</td>
+<td>the scalar line $\Sigma_{\mathrm{s},10}$</td>
 <td>$1$ complex</td>
 <td>$X-Q_t$</td>
 <td>all of $\mathbb{B}$</td>
 <td>$e_t$, unique; its refinement is not</td>
 </tr>
 <tr>
-<td>the Jordan part $\Sigma_{10}^{\mathrm{J}}$</td>
+<td>the Jordan part $\Sigma_{\mathrm{J},10}$</td>
 <td>$3$ complex</td>
 <td>$(X-Q_t)^{2}$</td>
 <td>the dual numbers $\mathbb{C}[\tilde Q]$</td>
@@ -190,7 +190,7 @@ $$</p>
 <h3 id="the-centre-is-the-scalar-line">The Centre Is the Scalar Line</h3>
 <p>The semisimple face of the stratum is the first carrier.</p>
 <p>$$
-\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{B}_{C}\setminus\{0\}=\Sigma_{10}^{\mathrm{s}},\qquad
+\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{B}_{C}\setminus\{0\}=\Sigma_{\mathrm{s},10},\qquad
 \mathbb{B}_{C}=\mathbb{C}e_t .
 $$</p>
 <p>The identification is two-sided. Every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, so every one of them is in the stratum; and every element of the scalar line is central. The Jordan part is disjoint from the centre because $\vec\Pi_{\mathrm{nil}}\neq0$ is not central. So the stratum's two faces separate along the carrier, and the carrier holds the semisimple face and none of the defective one.</p>
@@ -256,7 +256,7 @@ $$</p>
 <p>$$
 \vec\nabla_\Phi N=2(Q_t,\vec Q),\qquad \vec\nabla_\Phi B^{2}=2(0,\vec Q).
 $$</p>
-<p>On the Jordan part both gradients are non-zero and they are proportional only if $Q_t=0$, which cannot happen here; so the two hypersurfaces cross transversally along $\Sigma_{10}^{\mathrm{J}}$. On the scalar line the gradient of $B^{2}$ vanishes, the cone is singular, and the question of transversality does not arise.</p>
+<p>On the Jordan part both gradients are non-zero and they are proportional only if $Q_t=0$, which cannot happen here; so the two hypersurfaces cross transversally along $\Sigma_{\mathrm{J},10}$. On the scalar line the gradient of $B^{2}$ vanishes, the cone is singular, and the question of transversality does not arise.</p>
 <h3 id="five-descriptions-of-one-condition">Five Descriptions of One Condition</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -313,7 +313,7 @@ $$</p>
 <h3 id="the-split-the-predicates-cannot-see">The Split the Predicates Cannot See</h3>
 <p>A sector is a pair of truth values, and a truth value is not an interior.</p>
 <p>$$
-\Sigma_{10}=\underbrace{\Sigma_{10}^{\mathrm{s}}}_{\text{semisimple}}\ \sqcup\ \underbrace{\Sigma_{10}^{\mathrm{J}}}_{\text{defective}},
+\Sigma_{10}=\underbrace{\Sigma_{\mathrm{s},10}}_{\text{semisimple}}\ \sqcup\ \underbrace{\Sigma_{\mathrm{J},10}}_{\text{defective}},
 \qquad
 \text{both with }N\neq0,\ B^{2}=0 .
 $$</p>
@@ -812,7 +812,7 @@ $$</p>
 <ul>
 <li>$\Sigma_{10}=\{N\neq0,\ B^{2}=0\}$ is the spectral cone minus the null cone: connected, of complex dimension three and real dimension six, a cone with its apex removed, not simply connected.</li>
 <li>Its elements are exactly the invertibles with a repeated eigenvalue $Q_t$, and on the cone $N=Q_t^{2}$, $\Delta_\Phi=-4B^{2}$.</li>
-<li>The stratum splits into the semisimple scalar line $\Sigma_{10}^{\mathrm{s}}$ and the defective Jordan part $\Sigma_{10}^{\mathrm{J}}$; the split is by the minimal polynomial and is invisible to the two predicates.</li>
+<li>The stratum splits into the semisimple scalar line $\Sigma_{\mathrm{s},10}$ and the defective Jordan part $\Sigma_{\mathrm{J},10}$; the split is by the minimal polynomial and is invisible to the two predicates.</li>
 <li>The scalar line is exactly the centre minus the origin: $L_{\tilde Q}=R_{\tilde Q}=Q_t\mathrm{id}$, the eigenspace is the whole algebra, and every two-term writing is non-unique.</li>
 <li>On the Jordan part the centraliser is the dual numbers, its only idempotents are $0$ and $e_t$, and no non-trivial Peirce decomposition is attached to the element.</li>
 <li>A chosen idempotent gives the Peirce block $J_2(Q_t)$; the flag is the invariant and the splitting of the flag is the representative.</li>
@@ -842,11 +842,11 @@ $$</p>
 <td>the stratum, the third of the five parts of the section</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}^{\mathrm{s}}=\mathbb{C}^{\times}e_t$</td>
+<td>$\Sigma_{\mathrm{s},10}=\mathbb{C}^{\times}e_t$</td>
 <td>the scalar line, the semisimple face</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}^{\mathrm{J}}$</td>
+<td>$\Sigma_{\mathrm{J},10}$</td>
 <td>the Jordan part, $\vec\Pi_{\mathrm{nil}}^{2}=0$, $\vec\Pi_{\mathrm{nil}}\neq0$</td>
 </tr>
 <tr>

@@ -108,9 +108,9 @@ $$</p>
 <p>It is scalar because the operator is central and second order in space. The kinetic operator is a sum of squares of central first-order operators, so its symbol is the corresponding sum of squares of numbers. The vector structure of the algebra does not appear, and the four coefficients obey four copies of one scalar equation.</p>
 <p>The constant setting's symbol is an element. There the equation is the free one with $\tilde H_\Psi$ replaced by</p>
 <p>$$
-\tilde H^{\mathrm{gco}}_\Psi=\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)e_t+i\big(\vec h_\Psi-q\vec A\big),
+\tilde H_{\mathrm{gco},\Psi}=\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)e_t+i\big(\vec h_\Psi-q\vec A\big),
 $$</p>
-<p>so the symbol is $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H^{\mathrm{gco}}_\Psi$, and the determinant is $\big((hf_{\mathrm{frq}}-h_t+ϙ\omicron_{\mathrm{pot}})^{2}-\lvert\vec h_\Psi-q\vec A\rvert^{2}\big)^{2}$. The element survives because the free Hamiltonian had a vector part, and the connection shifts that part by the vector potential.</p>
+<p>so the symbol is $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$, and the determinant is $\big((hf_{\mathrm{frq}}-h_t+ϙ\omicron_{\mathrm{pot}})^{2}-\lvert\vec h_\Psi-q\vec A\rvert^{2}\big)^{2}$. The element survives because the free Hamiltonian had a vector part, and the connection shifts that part by the vector potential.</p>
 <p>The two settings do not compete. The operator setting's scalar symbol is the symbol of the differential operator; the constant setting's element symbol is the symbol of the ordinary differential equation. They coincide on a plane wave of a constant Hamiltonian with $\vec h_\Psi=h\,\vec\nu_\Phi$, which is the statement that the two settings agree where both are defined.</p>
 <p>Which symbol carries which finding. The translation identity of §<em>The Symbol Is the Free One With Two Translations</em> is the operator setting's. The gap of §<em>The Curvature Is Invariant and the Gap Moves</em> is the constant setting's. The article keeps them apart and says so at each step, because a sentence that mixes them is a sentence about neither.</p>
 <h2 id="the-symbol-is-the-free-one-with-two-translations">The Symbol Is the Free One With Two Translations</h2>
@@ -139,7 +139,7 @@ $$</p>
 $$</p>
 <p>independent of $\vec A$ and of $\omicron_{\mathrm{pot}}$. A central difference at $2\pi\nu_{x}=0.4$ with step $10^{-4}$ returned $-0.588235294$, $-0.588235294$ and $-0.588235297$ for $\vec A=0$, $\vec A=(0.3,-0.2,0.5)$ and $2\vec A$, the spread being the step's error. The curvature is $-\frac{h^{2}}{4\pi^{2}}/m=-0.588235$ in all three cases.</p>
 <p>Why it cannot move. The vector potential enters the symbol inside a square, and a shift inside a square changes the first derivative and not the second. <strong>So the effective mass is the bare mass</strong>, and the coupling does not renormalise it.</p>
-<p>The gap. In the constant setting the two eigenvalues of $L_{\tilde H^{\mathrm{gco}}_\Psi}$ are $\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)\pm\lvert\vec h_\Psi-q\vec A\rvert$, so the gap is $2\lvert\vec h_\Psi-q\vec A\rvert$. With $\lvert\vec h_\Psi\rvert=0.616441$ the free gap is $1.232882$; with $ϙ\vec A=(0.35,0.25,0)$ the gap is $1.503329$. The vector potential moves the gap, and it moves it by adding to the vector part.</p>
+<p>The gap. In the constant setting the two eigenvalues of $L_{\tilde H_{\mathrm{gco},\Psi}}$ are $\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)\pm\lvert\vec h_\Psi-q\vec A\rvert$, so the gap is $2\lvert\vec h_\Psi-q\vec A\rvert$. With $\lvert\vec h_\Psi\rvert=0.616441$ the free gap is $1.232882$; with $ϙ\vec A=(0.35,0.25,0)$ the gap is $1.503329$. The vector potential moves the gap, and it moves it by adding to the vector part.</p>
 <p>The scalar potential moves nothing of the gap. With the same Hamiltonian and $ϙ\omicron_{\mathrm{pot}}=0.4$ alone, the gap stayed $1.232882$, and the symbol's value at one frequency changed by exactly $-0.400000$. A scalar potential translates the pair and leaves its spacing.</p>
 <p>The two statements together. The scalar potential adds a constant to the symbol; the vector potential adds a term linear in the wave vector and a term quadratic in it. The first shifts the pair, the second changes its separation, and the two are the two halves of one translation's Taylor expansion.</p>
 <p>Why the split matters. A measurement of the gap determines $\lvert\vec h_\Psi-q\vec A\rvert$ and not $\vec h_\Psi$; a measurement of the curvature determines $m$ and nothing else. <strong>So the transform separates the mass from the vector potential</strong>, which the position-space equation does not do in one line.</p>
@@ -204,11 +204,11 @@ $$</p>
 <td>The translation identity of the operator setting</td>
 </tr>
 <tr>
-<td>$\sigma_{\mathrm{gco}}=hf_{\mathrm{frq}}\,e_t-\tilde H^{\mathrm{gco}}_\Psi$</td>
+<td>$\sigma_{\mathrm{gco}}=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$</td>
 <td>The constant setting's element symbol</td>
 </tr>
 <tr>
-<td>$\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$</td>
+<td>$\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$</td>
 <td>The shifted Hamiltonian</td>
 </tr>
 <tr>

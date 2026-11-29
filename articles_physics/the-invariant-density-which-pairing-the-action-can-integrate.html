@@ -111,16 +111,16 @@ $$</p>
 \mathcal{L}=-\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)
 $$</p>
 <p>is non-negative. <strong>The minus sign is not a convention independent of the field's Hermiticity</strong>: it is the sign that turns the square of an anti-Hermitian object into a positive number. <strong>The summation here is the Euclidean one</strong>, with $\delta_{\imath\jmath}$; the Minkowski contraction carries $\varepsilon_{\imath}=(1,-1,-1,-1)$ and is indefinite, and §<em>Where positivity is a statement at all</em> says what survives there. Read the paragraph above as the Euclidean statement it is.</p>
-<p><strong>The same number in the other convention.</strong> Two symbols are needed, one per Hermiticity type. Write $F^{(\mathrm{aH})}_{\imath\jmath}$ for the anti-Hermitian curvature used above, and let $t_a$ be Hermitian generators with real coefficients $F_{a,\imath\jmath}$, so that</p>
+<p><strong>The same number in the other convention.</strong> Two symbols are needed, one per Hermiticity type. Write $F_{\mathrm{aH},\imath\jmath}$ for the anti-Hermitian curvature used above, and let $t_a$ be Hermitian generators with real coefficients $F_{a,\imath\jmath}$, so that</p>
 <p>$$
-\mathbb{F}_{\imath\jmath}:=\sum_a F_{a,\imath\jmath}\,t_a=i\,F^{(\mathrm{aH})}_{\imath\jmath}
+\mathbb{F}_{\imath\jmath}:=\sum_a F_{a,\imath\jmath}\,t_a=i\,F_{\mathrm{aH},\imath\jmath}
 $$</p>
 <p>is Hermitian. Then $\operatorname{tr}(\mathbb{F}^2)\ge0$, so the positive density carries a plus in that basis, and the two readings are one number:</p>
 <p>$$
-\underbrace{-\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F^{(\mathrm{aH})}_{\imath\jmath}F^{(\mathrm{aH})}_{\imath\jmath}\Bigr)}_{\text{anti-Hermitian, minus}}
+\underbrace{-\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\mathrm{aH},\imath\jmath}F_{\mathrm{aH},\imath\jmath}\Bigr)}_{\text{anti-Hermitian, minus}}
 =\underbrace{+\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}\mathbb{F}_{\imath\jmath}\mathbb{F}_{\imath\jmath}\Bigr)}_{\text{Hermitian, plus}}
 \qquad\text{because}\qquad
-\bigl(F^{(\mathrm{aH})}\bigr)^2=-\mathbb{F}^2 \ \text{ when } \mathbb{F}=iF^{(\mathrm{aH})}.
+\bigl(F_{\mathrm{aH}}\bigr)^2=-\mathbb{F}^2 \ \text{ when } \mathbb{F}=iF_{\mathrm{aH}}.
 $$</p>
 <p>The two sides differ by one factor of $i$ inside the square — equivalently by one sign — and by nothing else. <strong>Writing both sides with a single letter $F$ is the error this display exists to prevent</strong>: the left side is the same physical field read in the anti-Hermitian convention and the right side in the Hermitian one.</p>
 <p><strong>The rule this yields, and it is the rule the corpus needs.</strong> The printed sign belongs to the Hermiticity type of the object it multiplies. <strong>A density written $-\tfrac12\operatorname{tr}(FF)$ is a positive density for anti-Hermitian $F$; a density written $-\tfrac12\operatorname{tr}(\mathbb{FF})$ is a positive density for anti-Hermitian $\mathbb{F}$, and a negative one for Hermitian $\mathbb{F}$.</strong> Every display in the corpus that carries $\operatorname{tr}$ must therefore be read together with the line that fixes the Hermiticity of its generators, and the two displays that print $-\tfrac12\operatorname{tr}(\sum\mathbb{FF})$ and $-\tfrac14\sum_aF_aF_a$ with Hermitian $t_a$ are the second form. <strong>This is the one inconsistency between the three fragments, and it is a sign stated in one convention and read in the other.</strong></p>
@@ -292,7 +292,7 @@ $$</p>
 <p><strong>Where the article stood before the section existed.</strong> It was the first entry inside <em>The Lagrangian</em>, and the reason it is now its own section's hub is that every claim here is a precondition of writing a Lagrangian rather than a property of one. <strong>Nothing in the article changed when it moved except this section</strong>, which exists to say what it is the hub of.</p>
 <h2 id="summary">Summary</h2>
 <p>The density an action integrates must be a real scalar, invariant under the local transformation, and of one sign. <strong>One functional supplies all three, the matrix trace, and cyclicity is the whole of the invariance</strong>: the square of the curvature is invariant under $F\mapsto\tilde QF\tilde Q^{-1}$ exactly because $\operatorname{tr}(XY)=\operatorname{tr}(YX)$, and a pairing that is not cyclic has no invariant square.</p>
-<p>Reality and positivity follow from the Hermiticity type and not from extra conditions. <strong>With anti-Hermitian $F^{(\mathrm{aH})}$ the square's trace is real and non-positive and the density carries a minus; with Hermitian $\mathbb{F}=iF^{(\mathrm{aH})}$ the same number carries a plus.</strong> The sign is one statement with the Hermiticity, and every display must be read with the line that fixes it. The element form $-\tfrac12\operatorname{tr}(F^2)$ is already correct for anti-Hermitian $F$; what goes wrong on anti-Hermitian generators is the coefficient form $-\tfrac14\sum_aF_aF_a$, which is the form built for Hermitian ones. <strong>Positivity itself is a Euclidean statement</strong>: in Minkowski signature the contraction is indefinite and the requirement is a bounded Hamiltonian.</p>
+<p>Reality and positivity follow from the Hermiticity type and not from extra conditions. <strong>With anti-Hermitian $F_{\mathrm{aH}}$ the square's trace is real and non-positive and the density carries a minus; with Hermitian $\mathbb{F}=iF_{\mathrm{aH}}$ the same number carries a plus.</strong> The sign is one statement with the Hermiticity, and every display must be read with the line that fixes it. The element form $-\tfrac12\operatorname{tr}(F^2)$ is already correct for anti-Hermitian $F$; what goes wrong on anti-Hermitian generators is the coefficient form $-\tfrac14\sum_aF_aF_a$, which is the form built for Hermitian ones. <strong>Positivity itself is a Euclidean statement</strong>: in Minkowski signature the contraction is indefinite and the requirement is a bounded Hamiltonian.</p>
 <p>On $\mathbb{B}\cong M_2(\mathbb{C})$ the element pairing $2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$ — the plain scalar-part bilinear, not the Hermitian pairing $\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ — and the trace are the same functional, so there is no conflict at the algebra's size. <strong>The density is a trace because the force acts on a $\mathbb{C}^4$ module, and the algebra's pairing has no argument there</strong>; the obstruction is the module's dimension and not the pairing's symmetry.</p>
 <p>The coefficient is forced by the basis. <strong>$\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ yields $\tfrac12$ in the element form and $\tfrac14$ in the component form</strong>, and a basis whose arrays carry two trace norms forces a rescaling per array, with a factor of six between the families. Off-diagonal Gram entries are removed by a rotation and not a rescaling.</p>
 <p>When the local group acts on the left, the trace is not available and the Hermitian form is. <strong>The pairing follows the transformation law of the field, and the trace discriminates the two actions exactly.</strong></p>
@@ -338,7 +338,7 @@ $$</p>
 <td>The Hermitian pairing of the <a href="noethers-theorem-in-biquaternionic-form.html">Noether article</a>, real and positive definite; a different functional, not used here</td>
 </tr>
 <tr>
-<td>$F^{(\mathrm{aH})}_{\imath\jmath}$, $\mathbb{F}_{\imath\jmath}=iF^{(\mathrm{aH})}_{\imath\jmath}$</td>
+<td>$F_{\mathrm{aH},\imath\jmath}$, $\mathbb{F}_{\imath\jmath}=iF_{\mathrm{aH},\imath\jmath}$</td>
 <td>The same curvature in the anti-Hermitian and Hermitian conventions</td>
 </tr>
 <tr>
