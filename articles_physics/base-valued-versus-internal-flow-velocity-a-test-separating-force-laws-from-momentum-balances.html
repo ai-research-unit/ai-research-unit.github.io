@@ -80,7 +80,7 @@
 <p>The base is the material sector $\mathbb{B}_{\Phi}$ with its gradient $\partial_{\imath}$, $\imath\in\{t,x,y,z\}$. The fibre is whatever the rung's word puts over the base: a phase circle at the scalar rungs, a frame at the spinor and vector rungs, an $\mathrm{SU}(4)$ frame at the matrix rung. The conventions are <a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors</a> and <a href="the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html">The Algebraic Vocabulary</a>.</p>
 <p><strong>A base vector is a section of $T\mathbb{B}_{\Phi}$:</strong> at each point $x$ it assigns one element of the tangent space at $x$, and it can be differentiated along itself. <strong>An internal element is a section of a bundle whose fibre is an algebra:</strong> at each point it assigns one algebra element, and its derivative along a base direction is a covariant derivative on the fibre.</p>
 <p><strong>A connection is neither, and it is the object the article has to place.</strong> A connection $\Omega_{\imath}$ assigns one algebra element <em>per base direction</em>, so it is a one-form with values in the algebra. <strong>It is not a base vector — it has four components where a base vector has one — and it is not an internal element either, because its index is a base index.</strong> It is the object that tells you how the fibre's frame changes as you move, and its values are the changes. <strong>The article's whole subject is the consequence of that distinction for the equation the fluid produces.</strong></p>
-<p><strong>The two verdicts, named once.</strong> A <em>force law</em> is an equation of the form $a_{\imath}=F^{\imath}/m$ — an acceleration equated to a force, with the acceleration a derivative along a base vector. A <em>momentum balance</em> is an equation of the form $\partial_{\jmath}\Pi^{\jmath\imath}=\mathcal F^{\imath}$ — a divergence of a flux equated to a source, with no trajectory anywhere in it. <strong>Both are equations of motion; only the first is an equation for a worldline.</strong></p>
+<p><strong>The two verdicts, named once.</strong> A <em>force law</em> is an equation of the form $a_{\imath}=F_{\imath}/m$ — an acceleration equated to a force, with the acceleration a derivative along a base vector. A <em>momentum balance</em> is an equation of the form $\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}\Pi_{\jmath\imath}=\mathcal F_{\imath}$ — a divergence of a flux equated to a source, with no trajectory anywhere in it. <strong>Both are equations of motion; only the first is an equation for a worldline.</strong></p>
 <h2 id="the-test-stated-precisely">The Test, Stated Precisely</h2>
 <p><strong>The test has two clauses, and a rung passes the second only if it passes the first.</strong> The article states them separately because the corpus's shorthand — "<em>in</em> the base or <em>on</em> it" — fuses them and the fusion hides which clause a rung fails.</p>
 <div class="table-scroll"><table>
@@ -151,7 +151,7 @@
 <p>$$
 \frac{\mathrm{D}\mathcal Q}{\mathrm{D}\tau}=\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}\mathcal Q ,
 $$</p>
-<p>and it exists because $u^{\imath}$ is a vector: the contraction eats the index. <strong>The acceleration is $\mathrm{D}u^{\imath}/\mathrm{D}\tau$, and a force law is the statement that it equals a force over a mass.</strong> Every word in that sentence requires $u$ to be a base vector.</p>
+<p>and it exists because $u_{\imath}$ is a vector: the contraction eats the index. <strong>The acceleration is $\mathrm{D}u_{\imath}/\mathrm{D}\tau$, and a force law is the statement that it equals a force over a mass.</strong> Every word in that sentence requires $u$ to be a base vector.</p>
 <p><strong>Run the construction with $\Omega_{\imath}$ and see where it stops.</strong> The nearest analogue of the acceleration is $\sum_{\jmath}\varepsilon_{\jmath}u_{\jmath} \partial_{\jmath}\Omega_{\imath}$. <strong>But there is no $u$.</strong> The only velocity-like object in the rung is $\Omega$ itself, and contracting $\Omega$ with $\partial$ would require choosing one of its four members as the direction — which is exactly the choice the rung does not make. <strong>The construction stops at the first symbol, and it stops for a reason that is not repairable by a better choice of notation.</strong></p>
 <p><strong>The honest repair, and why it does not give a law.</strong> One <em>can</em> write $\sum_{\jmath}\varepsilon_{\jmath}\Omega_{\jmath} D_{\jmath}\Omega_{\imath}$ — contract the base index of the connection with the covariant derivative. <strong>The result is not a material derivative</strong>: it contracts a one-form with a covariant derivative and produces a two-form, its meaning is a curvature's derivative rather than a trajectory's acceleration, and it carries no trajectory. <strong>Calling it an acceleration would be a naming, not a derivation</strong>, and the corpus does not make the naming.</p>
 <p><strong>What the rung has instead, stated as the balance it is.</strong> The matrix rung's manufactured equation is</p>
@@ -161,8 +161,8 @@ $$</p>
 <p>a divergence of a matrix-valued flux equated to a matrix-valued source. <strong>It is a conservation law for the fibre's momentum, and it holds at every point.</strong> A force law would say how a <em>test trajectory</em> accelerates; the balance says how the field's momentum is transported. <strong>The two answer different questions and neither implies the other.</strong></p>
 <p><strong>The structural reason there is no trajectory, stated once and at the level of the rung.</strong> A trajectory is a curve in the base, and its tangent vector is a base vector. <strong>The matrix rung's fluid has no curve because it has no flow: the word decomposes the field into a frame and four densities, and neither carries a preferred direction in the base.</strong> The dynamics of the frame is a rotation of the fibre as you move, and a rotation has no direction. <strong>A fluid without a direction cannot have streamlines, and a fluid without streamlines cannot have an acceleration along them.</strong></p>
 <h2 id="the-discriminator-is-not-abelian-ness">The Discriminator Is Not Abelian-ness</h2>
-<p><strong>The natural hypothesis — force laws are abelian, balances are non-abelian — is false, and the corpus has the counterexample in its own pages.</strong> Wong's equations describe a particle with an $\mathrm{SU}(2)$ charge moving on the base, and they are a force law: $\dot u_{\imath}=g\,Q^{a}F^{a\imath}{}_{\jmath}u^{\jmath}$ with $\dot Q^{a}$ given by the bracket. <strong>Non-abelian, and a law, because the velocity $u$ is a base vector and only the charge is internal.</strong></p>
-<p><strong>The mirror-image counterexample is a $\mathrm{U}(1)$ connection and it is in the corpus's electromagnetism category.</strong> A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity in the article's sense: one algebra element per base direction, values in $\mathfrak{u}(1)$. <strong>Its equation is $\partial_{\nu}F^{\nu\mu}=j_{\mu}$ — a balance — and not a force law.</strong> Abelian, and a balance, because the velocity is internal.</p>
+<p><strong>The natural hypothesis — force laws are abelian, balances are non-abelian — is false, and the corpus has the counterexample in its own pages.</strong> Wong's equations describe a particle with an $\mathrm{SU}(2)$ charge moving on the base, and they are a force law: $\dot u_{\imath}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}Q_{a}F_{a,\imath\jmath}u_{\jmath}$ with $\dot Q^{a}$ given by the bracket. <strong>Non-abelian, and a law, because the velocity $u$ is a base vector and only the charge is internal.</strong></p>
+<p><strong>The mirror-image counterexample is a $\mathrm{U}(1)$ connection and it is in the corpus's electromagnetism category.</strong> A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity in the article's sense: one algebra element per base direction, values in $\mathfrak{u}(1)$. <strong>Its equation is $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}F_{\nu\mu}=j_{\mu}$ — a balance — and not a force law.</strong> Abelian, and a balance, because the velocity is internal.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -246,7 +246,7 @@ $$</p>
 <td>the material sector and its tangent bundle; the base</td>
 </tr>
 <tr>
-<td>$u^{\imath}$, $\vec\nabla_{\Phi}S/m$, $A_{\imath}/\varrho$</td>
+<td>$u_{\imath}$, $\vec\nabla_{\Phi}S/m$, $A_{\imath}/\varrho$</td>
 <td>base-valued velocities: a vector, a gradient, a direction</td>
 </tr>
 <tr>
@@ -267,7 +267,7 @@ $$</p>
 </tr>
 <tr>
 <td>momentum balance</td>
-<td>$\partial_{\jmath}\Pi^{\jmath\imath}=\mathcal F_{\imath}$; an equation for a field</td>
+<td>$\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}\Pi_{\jmath\imath}=\mathcal F_{\imath}$; an equation for a field</td>
 </tr>
 <tr>
 <td><em>in</em> the base / <em>on</em> the base</td>

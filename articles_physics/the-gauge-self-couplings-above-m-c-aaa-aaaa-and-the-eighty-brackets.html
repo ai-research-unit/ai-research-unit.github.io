@@ -83,15 +83,15 @@ $$</p>
 <p>$$
 \tfrac14\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}
 =\underbrace{\tfrac14\operatorname{tr}(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath})^{2}}_{\text{kinetic}}
-+\underbrace{\tfrac12g_{4}\operatorname{tr}\bigl(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}\bigr)[A^{\imath},A^{\jmath}]}_{AAA}
-+\underbrace{\tfrac14g_{4}^{2}\operatorname{tr}[A_{\imath},A_{\jmath}][A^{\imath},A^{\jmath}]}_{AAAA}.
++\underbrace{\tfrac12g_{4}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\bigl(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}\bigr)[A_{\imath},A_{\jmath}]}_{AAA}
++\underbrace{\tfrac14g_{4}^{2}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\operatorname{tr}[A_{\imath},A_{\jmath}][A_{\imath},A_{\jmath}]}_{AAAA}.
 $$</p>
 <p><strong>The first term is the propagator and carries no coupling.</strong> The second and third carry $g_{4}$ and $g_{4}^{2}$; <strong>their ratio is fixed by the same number</strong>, which is what "one coupling" means at the level of Feynman rules.</p>
 <p><strong>The factor $\tfrac14$ is the canonical normalisation, and it needs its basis printed beside it.</strong> In the basis $\operatorname{tr}(t_{a}t_{b})=\delta_{ab}$ — the census's $t_{a}$ scaled by $\sqrt2$ — the row is $\tfrac14\operatorname{tr}F^{2}=\tfrac14\sum_{a}F_{a}F_{a}$, and the coefficients above are the component-form ones. <strong>In the census's own basis, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, the same row is $\tfrac12\operatorname{tr}F^{2}$, and a display that writes $\tfrac14$ against a trace there is half the canonical value.</strong> <a href="the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling.html">The free parts</a> fixes the number once and prints the factor of two between the two bases. <strong>No vertex below depends on which of the two is used</strong>, because every strength is read as a ratio: $1$, $g_{4}$ and $g_{4}^{2}$.</p>
 <h2 id="the-triple-vertex">The Triple Vertex</h2>
 <p><strong>Written with the structure constants showing.</strong></p>
 <p>$$
-\mathcal{L}_{AAA}=g_{4}f_{abc}\,\bigl(\partial_{\imath}A_{a,\jmath}\bigr)A_{b}^{\imath}A_{c}^{\jmath},
+\mathcal{L}_{AAA}=\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}g_{4}f_{abc}\,\bigl(\partial_{\imath}A_{a,\jmath}\bigr)A_{b,\imath}A_{c,\jmath},
 $$</p>
 <p><strong>one Lorentz structure and fifteen generators.</strong> The vertex is antisymmetric in all three legs, because $f_{abc}$ is totally antisymmetric and the derivative sits on one leg only.</p>
 <p><strong>The count is the count of nonzero structure constants.</strong> $\mathrm{SU}(4)$ has fifteen generators and $\binom{15}{2}=105$ pairs; <strong>eighty of those pairs have a nonzero commutator and twenty-five commute.</strong> The eighty are the triple vertices' content, <strong>and the twenty-five are the Cartan directions plus the pairs whose commutator vanishes.</strong></p>
@@ -99,7 +99,7 @@ $$</p>
 <h2 id="the-quartic-vertex">The Quartic Vertex</h2>
 <p><strong>One Lorentz structure, and the count is pairs of generators.</strong></p>
 <p>$$
-\mathcal{L}_{AAAA}=\tfrac14g_{4}^{2}f_{abe}f_{cde}\,A_{a}^{\imath}A_{b}^{\jmath}A_{c,\imath}A_{d,\jmath},
+\mathcal{L}_{AAAA}=\tfrac14g_{4}^{2}f_{abe}f_{cde}\,\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}A_{a,\imath}A_{b,\jmath}A_{c,\imath}A_{d,\jmath},
 $$</p>
 <p><strong>with $f_{abe}f_{cde}$ symmetric under the exchange of the two pairs.</strong> The number of distinct such contractions is the number of symmetric pairs,</p>
 <p>$$

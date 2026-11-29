@@ -99,7 +99,7 @@ $$</p>
 \underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}}_{11}\\[3pt]
 &amp;{}\underbrace{-\frac{1}{2\zeta}\sum_{a}\bigl(\partial_{\imath}A_{a,\imath}\bigr)^{2}}_{\mathrm{gf}}
 \underbrace{{}-\sum_{a}\partial_{\imath}\bar c_{a}D_{\imath}c_{a}}_{\mathrm{gh}}
-\underbrace{{}+\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}}_{\theta_{4}},
+\underbrace{{}+\theta_{4}\,\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}}_{\theta_{4}},
 \end{aligned}
 $$</p>
 <p><strong>$\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ is the traceless part.</strong></p>
@@ -175,17 +175,17 @@ $$</p>
 <p>$$
 \tfrac14\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}
 =\underbrace{\tfrac14\operatorname{tr}(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath})^{2}}_{\text{propagator}}
-+\underbrace{\tfrac12g_{4}\operatorname{tr}\bigl(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}\bigr)[A^{\imath},A^{\jmath}]}_{AAA}
-+\underbrace{\tfrac14g_{4}^{2}\operatorname{tr}[A_{\imath},A_{\jmath}][A^{\imath},A^{\jmath}]}_{AAAA}.
++\underbrace{\tfrac12g_{4}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\bigl(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}\bigr)[A_{\imath},A_{\jmath}]}_{AAA}
++\underbrace{\tfrac14g_{4}^{2}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\operatorname{tr}[A_{\imath},A_{\jmath}][A_{\imath},A_{\jmath}]}_{AAAA}.
 $$</p>
 <p><strong>The triple vertex is one Lorentz structure and the count of nonzero structure constants.</strong> $\mathrm{SU}(4)$ has $\binom{15}{2}=105$ pairs and <strong>eighty of them do not commute</strong>; the other twenty-five do. <strong>The quartic is the square of the commutator</strong>, so it exists because the triple does and its strength is fixed once the triple's is. <strong>A theory with no triple vertex has no quartic one</strong>, which is why the abelian factor below $M_{\mathrm{VR}}$ has neither.</p>
 <p><strong>Row $2$ carries one gamma structure, and hence one vertex shape.</strong> At dimension four the fermion bilinear can carry $\gamma_{\imath}$ and nothing else; the Pauli term is dimension five and belongs to the tower the census cuts off. <strong>So the vertex is $\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f}$ with $f$ summed and the copy index absent.</strong></p>
 <p><strong>Row $3$ produces two mixed vertices, and their realisations carry one generator index and two.</strong></p>
 <p>$$
-\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D^{\imath}\Xi)
-=\underbrace{\operatorname{tr}(\partial_{\imath}\Xi)^{\dagger}(\partial^{\imath}\Xi)}_{\text{propagator}}
-+\underbrace{2g_{4}\operatorname{Re}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl[-iA^{\imath},\Xi\bigr]}_{A\Xi\Xi:\ 15}
-+\underbrace{g_{4}^{2}\operatorname{tr}\bigl[A_{\imath},\Xi\bigr]^{\dagger}\bigl[A^{\imath},\Xi\bigr]}_{AA\Xi\Xi:\ 120}.
+\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)
+=\underbrace{\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}(\partial_{\imath}\Xi)^{\dagger}(\partial_{\imath}\Xi)}_{\text{propagator}}
++\underbrace{2g_{4}\operatorname{Re}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl[-iA_{\imath},\Xi\bigr]}_{A\Xi\Xi:\ 15}
++\underbrace{g_{4}^{2}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl[A_{\imath},\Xi\bigr]^{\dagger}\bigl[A_{\imath},\Xi\bigr]}_{AA\Xi\Xi:\ 120}.
 $$</p>
 <p><strong>A hundred and twenty and not two hundred and twenty-five</strong>, because $\operatorname{tr}[A_{a},\Xi]^{\dagger}[A_{b},\Xi]$ is symmetric in the pair and the antisymmetric part is absent. <strong>The count of ordered pairs would be $15^{2}$; the count here is the symmetric pairs, $15\cdot16/2$.</strong></p>
 <p><strong>Rows $6$–$9$ are one shape with four monomials, and the four-point scalar vertex carries the sum.</strong> No vertex separates $\lambda_{1}$ from $\lambda_{2}$: the amplitude is $\lambda_{1}\mathcal{O}_{1}+\dots+\lambda_{4}\mathcal{O}_{4}$ on the four external legs. <strong>Four constants stand behind that vertex and not six</strong>, because rows $4$ and $5$ are quadratic and a quadratic monomial has no fourth derivative: $\partial^{4}(\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2})=0$ identically. <strong>The sector carries six in all</strong> — two masses on the two-point vertices and four quartics on the four-point one — and the six are what the census counts as one block.</p>

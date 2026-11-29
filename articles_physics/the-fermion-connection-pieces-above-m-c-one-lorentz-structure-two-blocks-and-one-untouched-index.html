@@ -80,9 +80,9 @@ $$</p>
 <h2 id="the-kinetic-term-and-its-blocks">The Kinetic Term and Its Blocks</h2>
 <p><strong>The covariant derivative splits by representation, and the two blocks differ by a sign and a transpose.</strong></p>
 <p>$$
-D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_{4}A_{a,\imath}(t_{a})_{i}{}^{j}\xi_{j},
+D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_{4}\sum_{a}\sum_{j}A_{a,\imath}(t_{a})_{ij}\xi_{j},
 \qquad
-D_{\imath}\bar\xi^{i}=\partial_{\imath}\bar\xi^{i}+ig_{4}A_{a,\imath}\bar\xi^{j}(t_{a})_{j}{}^{i}.
+D_{\imath}\bar\xi_{i}=\partial_{\imath}\bar\xi_{i}+ig_{4}\sum_{a}A_{a,\imath}\sum_{j}\bar\xi_{j}(t_{a})_{ji}.
 $$</p>
 <p><strong>One carries the index up and the other down, which is the whole of the sign difference.</strong> For $\xi\in\bar{\mathbf4}$ the generator matrices are $-t_{a}^{T}$, <strong>the conjugate representation's matrices</strong>, and the count of them is the same fifteen.</p>
 <p><strong>The same $g_{4}$ in both blocks is the statement that this is one force.</strong> A theory with different couplings for $\mathbf4$ and $\bar{\mathbf4}$ would not be a gauge theory of the connection it writes; <strong>the identity of the coupling across representations is what makes the sector a sector.</strong></p>
@@ -135,11 +135,11 @@ $$</p>
 <p><strong>Third, the copy basis is unobservable.</strong> A $\mathrm{U}(2)$ acting on $\alpha$ is a symmetry of the whole Lagrangian except the Yukawa, <strong>and it is what removes six of a Yukawa matrix's eight entries.</strong> <a href="the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html">The coefficients article</a> does that subtraction.</p>
 <h2 id="the-current-and-its-divergence">The Current and Its Divergence</h2>
 <p>$$
-j^{\xi}_{a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 \qquad
-\partial^{\imath}j^{\xi}_{a,\imath}\neq0,
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\neq0,
 \qquad
-D^{\imath}j^{\xi}_{a,\imath}=0 .
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0 .
 $$</p>
 <p><strong>The ordinary divergence is not zero and the covariant one is.</strong> So <strong>no conserved charge exists in this phase</strong>: a conserved current requires a global symmetry of the full Lagrangian, and the only global symmetry here is the copy $\mathrm{U}(2)$, which acts on $\alpha$ and not on the connection.</p>
 <p><strong>This is the phase's sharpest difference from the Standard Model.</strong> There, flavour currents are conserved at tree level and the charges are physical; <strong>here the gauge current is covariantly conserved and its charge is not</strong>, because the connection itself carries the charge.</p>
@@ -167,7 +167,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\xi_{i}$, $\bar\xi^{i}$</td>
+<td>$\xi_{i}$, $\bar\xi_{i}$</td>
 <td>the Weyl fields in $\mathbf4$ and $\bar{\mathbf4}$</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@ $$</p>
 <td>the copy index; inert under the gauge action</td>
 </tr>
 <tr>
-<td>$j^{\xi}_{a,\imath}$</td>
+<td>$j_{\xi,a,\imath}$</td>
 <td>the fermion current</td>
 </tr>
 </tbody>

@@ -91,8 +91,8 @@ $$
 <h2 id="part-i-the-six-arrays-of-math19-from-the-axis-free-arrays">Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays</h2>
 <p><strong>The definition, and the only number in it.</strong>
 $$
-T^{L}_{a}:=\tfrac12\,L_{\mathrm{axf}}(\vec e_a),\qquad
-T^{R}_{a}:=\tfrac12\,R_{\mathrm{axf}}(\vec e_a),\qquad a=x,y,z .
+T_{L,a}:=\tfrac12\,L_{\mathrm{axf}}(\vec e_a),\qquad
+T_{R,a}:=\tfrac12\,R_{\mathrm{axf}}(\vec e_a),\qquad a=x,y,z .
 $$
 <strong>These six are not generators of the model.</strong> They are the six planes of $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen with rank two, and they add no direction to it. <strong>They are printed first because they are the input of Part II</strong>: the raw arrays $\ell_a,r_a$ are twice them, and the pair resolution of §<em>Step 3</em> is written in terms of them. <strong>What they are, and what they are not, is settled in §<em>The Fifteen, Counted</em>.</strong></p>
 <p><strong>The three left arrays.</strong> Each is a signed permutation, read by columns: the $j$-th column is $\vec e_a e_j$.</p>
@@ -123,8 +123,8 @@ $$
 <strong>The first is $\vec e_a^2=-1$; the second says left multiplication is a homomorphism; the third says right multiplication is an anti-homomorphism</strong>, $R_AR_B=R_{BA}$; <strong>the fourth is associativity</strong>, $(\vec e_a\tilde X)\vec e_b=\vec e_a(\tilde X\vec e_b)$, and it will be the reason the two triples commute.</p>
 <p><strong>The model's six, at their own normalisation.</strong> One direction printed left next to right, so that the two signs of the second plane stand in one picture.</p>
 <p>$$
-T^{L}_{x}=\tfrac12\ell_x=\begin{pmatrix}0 &amp; -\tfrac12 &amp; 0 &amp; 0 \\ \tfrac12 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -\tfrac12 \\ 0 &amp; 0 &amp; \tfrac12 &amp; 0\end{pmatrix},\qquad
-T^{R}_{x}=\tfrac12 r_x=\begin{pmatrix}0 &amp; -\tfrac12 &amp; 0 &amp; 0 \\ \tfrac12 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; \tfrac12 \\ 0 &amp; 0 &amp; -\tfrac12 &amp; 0\end{pmatrix}
+T_{L,x}=\tfrac12\ell_x=\begin{pmatrix}0 &amp; -\tfrac12 &amp; 0 &amp; 0 \\ \tfrac12 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -\tfrac12 \\ 0 &amp; 0 &amp; \tfrac12 &amp; 0\end{pmatrix},\qquad
+T_{R,x}=\tfrac12 r_x=\begin{pmatrix}0 &amp; -\tfrac12 &amp; 0 &amp; 0 \\ \tfrac12 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; \tfrac12 \\ 0 &amp; 0 &amp; -\tfrac12 &amp; 0\end{pmatrix}
 $$</p>
 <p><strong>The same pattern, for the six, with the entries and not the displays.</strong></p>
 <div class="table-scroll"><table>
@@ -139,14 +139,14 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$T^{L}_{a}$</td>
+<td>$T_{L,a}$</td>
 <td>$-\tfrac12$</td>
 <td>$+\tfrac12$</td>
 <td>$-\tfrac12$</td>
 <td>$+\tfrac12$</td>
 </tr>
 <tr>
-<td>$T^{R}_{a}$</td>
+<td>$T_{R,a}$</td>
 <td>$-\tfrac12$</td>
 <td>$+\tfrac12$</td>
 <td>$+\tfrac12$</td>
@@ -154,31 +154,31 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Read the table as row then column, and read the two blocks as two planes.</strong> $T^{L}_{a}$ sends $e_t\mapsto\tfrac12 e_a$ and $e_a\mapsto-\tfrac12 e_t$, so it turns the plane $\{t,a\}$; and it sends $e_b\mapsto\tfrac12 e_c$ and $e_c\mapsto-\tfrac12 e_b$, so it turns the plane $\{b,c\}$. <strong>Two planes, four cells, one array.</strong> $T^{R}_{a}$ agrees on the first plane and reverses on the second. The entries are the same six numbers in both rows, and the difference is two signs.</p>
+<p><strong>Read the table as row then column, and read the two blocks as two planes.</strong> $T_{L,a}$ sends $e_t\mapsto\tfrac12 e_a$ and $e_a\mapsto-\tfrac12 e_t$, so it turns the plane $\{t,a\}$; and it sends $e_b\mapsto\tfrac12 e_c$ and $e_c\mapsto-\tfrac12 e_b$, so it turns the plane $\{b,c\}$. <strong>Two planes, four cells, one array.</strong> $T_{R,a}$ agrees on the first plane and reverses on the second. The entries are the same six numbers in both rows, and the difference is two signs.</p>
 <p><strong>Why the half, in one line.</strong> The raw arrays close with $2$ in the structure constants,
 $$
 [\ell_a,\ell_b]=2\epsilon_{abc}\,\ell_c ,
 $$
 so
 $$
-[T^{L}_{a},T^{L}_{b}]=\epsilon_{abc}\,T^{L}_{c}
+[T_{L,a},T_{L,b}]=\epsilon_{abc}\,T_{L,c}
 $$
 with no constant left over. <strong>The half is the number that removes the $2$, and it is the only number in the definition of the six.</strong></p>
 <p><strong>The three brackets, all exact.</strong>
 $$
-[T^{L}_{a},T^{L}_{b}]=\epsilon_{abc}T^{L}_{c},\qquad
-[T^{R}_{a},T^{R}_{b}]=-\epsilon_{abc}T^{R}_{c},\qquad
-[T^{L}_{a},T^{R}_{b}]=0 .
+[T_{L,a},T_{L,b}]=\epsilon_{abc}T_{L,c},\qquad
+[T_{R,a},T_{R,b}]=-\epsilon_{abc}T_{R,c},\qquad
+[T_{L,a},T_{R,b}]=0 .
 $$
-<strong>The minus in the second is the anti-homomorphism of the properties display above</strong>, and it is a sign inside the triple, not a different algebra: $\{-T^{R}_{a}\}$ closes with $+\epsilon_{abc}$. <strong>The third line is the one that matters for the model.</strong> Two triples that commute span $\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, a six-dimensional real subalgebra of $\mathfrak{su}(4)$. <strong>It is not the model's weak pair.</strong> The weak factors arrive with the doublet index at the restructuring, and no generator of them is among the fifteen.</p>
-<p><strong>The six halves split $\mathfrak{so}(4)$ into its self-dual and anti-self-dual parts, and the star says which is which.</strong> Read an array as the two-form $\omega=\tfrac12\omega_{jk}\,dx^j\wedge dx^k$ with $\omega_{jk}=M_{jk}$, and fix the star by
+<strong>The minus in the second is the anti-homomorphism of the properties display above</strong>, and it is a sign inside the triple, not a different algebra: $\{-T_{R,a}\}$ closes with $+\epsilon_{abc}$. <strong>The third line is the one that matters for the model.</strong> Two triples that commute span $\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, a six-dimensional real subalgebra of $\mathfrak{su}(4)$. <strong>It is not the model's weak pair.</strong> The weak factors arrive with the doublet index at the restructuring, and no generator of them is among the fifteen.</p>
+<p><strong>The six halves split $\mathfrak{so}(4)$ into its self-dual and anti-self-dual parts, and the star says which is which.</strong> Read an array as the two-form $\omega=\tfrac12\sum_{j,k}\varepsilon_{j}\varepsilon_{k}\omega_{jk}\,dx_{j}\wedge dx_{k}$ with $\omega_{jk}=M_{jk}$, and fix the star by
 $$
 \star(dt\wedge dx)=dy\wedge dz,\qquad \star(dt\wedge dy)=dz\wedge dx,\qquad \star(dt\wedge dz)=dx\wedge dy .
 $$
 <strong>The star here is the star of $\mathbb{R}^4$ with the Euclidean metric, the four signs all plus</strong>, which is the metric of the frame and the one the Rotors article uses; on two-forms it satisfies $\star^2=+1$, so its eigenvalues are $\pm1$ and the split below is a split into eigenspaces. <strong>With the Minkowski star the same computation would give $\star^2=-1$ and eigenvalues $\pm i$, and the self-dual statement would be false as written</strong> — the definiteness is what is being used.</p>
 <p>Then, for every one of the six,
 $$
-\star\,\omega(T^{L}_{a})=+\omega(T^{L}_{a}),\qquad \star\,\omega(T^{R}_{a})=-\omega(T^{R}_{a}),
+\star\,\omega(T_{L,a})=+\omega(T_{L,a}),\qquad \star\,\omega(T_{R,a})=-\omega(T_{R,a}),
 $$
 six checks and six hits. <strong>So the left triple spans the self-dual three-space of $\Lambda^{2}\mathbb{R}^{4}$, the right triple the anti-self-dual one, and $\mathfrak{so}(4)=\mathfrak{su}(2)_{+}\oplus\mathfrak{su}(2)_{-}$ is this display read as a statement about algebras.</strong> For $a=x$ the coefficients are $\omega_{tx}=\omega_{yz}=-\tfrac12$ on the left and $\omega_{tx}=-\tfrac12$, $\omega_{yz}=+\tfrac12$ on the right: the same number on the plane $\{t,x\}$ and opposite numbers on $\{y,z\}$. <strong>The same split is visible in the three brackets of §<em>Part I</em> with no star at all</strong>: the left triple closes with $+\epsilon_{abc}$ and the right with $-\epsilon_{abc}$, and that sign is what distinguishes the two eigenspaces.</p>
 <p><strong>The properties of the six, in one line each.</strong> Anti-Hermitian, because they are real and antisymmetric. Traceless. $\operatorname{tr}(X^{\dagger}X)=1$. Spectrum $\pm\tfrac i2$, each twice. Four cells. <strong>No array of the six is one cell wide</strong>, and that is already the reason the fifteen are built in pairs.</p>
@@ -245,8 +245,8 @@ $$</p>
 <h3 id="step-3-the-six-pairs-sum-and-difference">Step 3. The Six Pairs, Sum and Difference</h3>
 <p><strong>One operation, applied to pairs of words.</strong> For each of the six unordered index pairs $\{\mu,\nu\}$ replace the two words of the pair by their half-sum and half-difference:
 $$
-P^{+}_{\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}+W_{\nu\mu}\bigr),\qquad
-P^{-}_{\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}-W_{\nu\mu}\bigr).
+P_{+,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}+W_{\nu\mu}\bigr),\qquad
+P_{-,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}-W_{\nu\mu}\bigr).
 $$
 <strong>Why it works is the structural fact of §<em>Part I</em>, used six times.</strong> The two words of a pair are the same signed permutation and differ only in the signs of one of the two planes they move. <strong>So the sum keeps the plane on which they agree, the difference keeps the plane on which they disagree, and both results are supported on a single plane.</strong> Two four-cell words give two two-cell arrays.</p>
 <p><strong>The six pairs and their twelve outputs.</strong> The sign of a half-difference is the orientation sign of the four indices $(\mu,\nu,\mu',\nu')$ against $(t,x,y,z)$, with $\{\mu',\nu'\}$ the complementary pair written in ascending order.</p>
@@ -353,13 +353,13 @@ $$
 <h3 id="the-fifteen-counted">The Fifteen, Counted</h3>
 <p><strong>The six halves are sums and differences of the fifteen, and the coefficients are integers after the halving.</strong>
 $$
-A_{ta}=-\bigl(T^{L}_{a}+T^{R}_{a}\bigr),\qquad
-A_{bc}=-\epsilon_{abc}\bigl(T^{L}_{a}-T^{R}_{a}\bigr),
+A_{ta}=-\bigl(T_{L,a}+T_{R,a}\bigr),\qquad
+A_{bc}=-\epsilon_{abc}\bigl(T_{L,a}-T_{R,a}\bigr),
 $$
 <strong>and inverted,</strong>
 $$
-T^{L}_{a}=-\tfrac12\bigl(A_{ta}+\epsilon_{abc}A_{bc}\bigr),\qquad
-T^{R}_{a}=-\tfrac12\bigl(A_{ta}-\epsilon_{abc}A_{bc}\bigr).
+T_{L,a}=-\tfrac12\bigl(A_{ta}+\epsilon_{abc}A_{bc}\bigr),\qquad
+T_{R,a}=-\tfrac12\bigl(A_{ta}-\epsilon_{abc}A_{bc}\bigr).
 $$
 <strong>The $\epsilon$ is a convention and not a sign of the algebra.</strong> $A_{bc}$ is written with $b&lt;c$ throughout, and $\epsilon_{abc}=+1$ when $(a,b,c)$ is a cyclic order of $(x,y,z)$. For $a=x$ and $a=z$ the cyclic pair is already ascending, so the second line reads with a minus; for $a=y$ the cyclic pair is $(z,x)$ and the ascending one is $(x,z)$, so the same array carries the opposite sign. <strong>Write the pairs in cyclic order and $\epsilon=+1$ everywhere; write them with $b&lt;c$ and $\epsilon$ is the price.</strong></p>
 <p><strong>Check one, in four cells.</strong> The two halves agree on the $\{t,a\}$ block, so their sum keeps it doubled and its half is the leptoquark plane; they differ on the $\{b,c\}$ block, so their difference keeps it doubled and its half is the spatial plane. <strong>The half in the definition of $T$ is exactly what makes those two lines integral.</strong></p>
@@ -419,7 +419,7 @@ $$
 </tr>
 <tr>
 <td>left triple</td>
-<td>$T^{L}_{a}$, $3$</td>
+<td>$T_{L,a}$, $3$</td>
 <td>$0,\pm\tfrac12$</td>
 <td>$4$</td>
 <td>$1$</td>
@@ -428,7 +428,7 @@ $$
 </tr>
 <tr>
 <td>right triple</td>
-<td>$T^{R}_{a}$, $3$</td>
+<td>$T_{R,a}$, $3$</td>
 <td>$0,\pm\tfrac12$</td>
 <td>$4$</td>
 <td>$1$</td>
@@ -441,9 +441,9 @@ $$
 <p><strong>One exponential, exactly.</strong> For the real planes and the six arrays of $\mathfrak{so}(4)$ there is a closed form, and the two differ by the half:
 $$
 \exp\bigl(\theta A_{tx}\bigr)e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad
-\exp\bigl(\theta T^{L}_{x}\bigr)e_t=\cos\tfrac{\theta}{2}\,e_t+\sin\tfrac{\theta}{2}\,e_x .
+\exp\bigl(\theta T_{L,x}\bigr)e_t=\cos\tfrac{\theta}{2}\,e_t+\sin\tfrac{\theta}{2}\,e_x .
 $$
-<strong>At $\theta=0.4$ the first gives $(0.921061,\,-0.389418,\,0,\,0)$</strong>, and $\exp(\theta A_{tx})$ fixes $e_y$ and $e_z$. <strong>The half-angle in the second is the half in the definition of $T^{L}_{x}$ and nothing else.</strong> $T^{L}_{x}$ turns both its planes by $\tfrac{\theta}{2}$ in the same sense; $T^{R}_{x}$ turns $\{t,x\}$ by $\tfrac{\theta}{2}$ and $\{y,z\}$ by $-\tfrac{\theta}{2}$.</p>
+<strong>At $\theta=0.4$ the first gives $(0.921061,\,-0.389418,\,0,\,0)$</strong>, and $\exp(\theta A_{tx})$ fixes $e_y$ and $e_z$. <strong>The half-angle in the second is the half in the definition of $T_{L,x}$ and nothing else.</strong> $T_{L,x}$ turns both its planes by $\tfrac{\theta}{2}$ in the same sense; $T_{R,x}$ turns $\{t,x\}$ by $\tfrac{\theta}{2}$ and $\{y,z\}$ by $-\tfrac{\theta}{2}$.</p>
 <p><strong>The Gram, and the three entries that are not orthogonal.</strong> The fifteen are pairwise orthogonal in the trace form except the three of the frame,
 $$
 \operatorname{tr}\bigl(M_jM_k\bigr)=2\delta_{jk}+\bigl(1-\delta_{jk}\bigr),\qquad \operatorname{tr}\bigl(t_jt_k\bigr)=\tfrac12\delta_{jk}+\tfrac14\bigl(1-\delta_{jk}\bigr),
@@ -454,9 +454,9 @@ A_j=W_{jj}=\sum_kM_k-2M_j,\qquad \operatorname{tr}\bigl(A_jA_k\bigr)=4\delta_{jk
 $$
 <strong>so the trace form is diagonal on $A$ and sheared on $M$, and the passage from one to the other is $J-2\mathbb 1$, which is invertible.</strong> The six halves are not orthogonal to the fifteen, and cannot be: they are sums of them. Their overlap is exactly the two planes they are made of,
 $$
-\operatorname{tr}\bigl(T^{L}_{a}A_{ta}\bigr)=1,\qquad \operatorname{tr}\bigl(T^{L}_{a}A_{bc}\bigr)=\epsilon_{abc},
+\operatorname{tr}\bigl(T_{L,a}A_{ta}\bigr)=1,\qquad \operatorname{tr}\bigl(T_{L,a}A_{bc}\bigr)=\epsilon_{abc},
 $$
-with $\operatorname{tr}(T^{L}_{a}T^{L}_{b})=-\delta_{ab}$ and $\operatorname{tr}(T^{L}_{a}T^{R}_{b})=0$. <strong>The $\epsilon$ in the second is the same $\epsilon$ as above, and it is the orientation of the pair $(b,c)$ and not a sign of the algebra.</strong></p>
+with $\operatorname{tr}(T_{L,a}T_{L,b})=-\delta_{ab}$ and $\operatorname{tr}(T_{L,a}T_{R,b})=0$. <strong>The $\epsilon$ in the second is the same $\epsilon$ as above, and it is the orientation of the pair $(b,c)$ and not a sign of the algebra.</strong></p>
 <h3 id="the-grid-and-the-boson-in-each-cell">The Grid, and the Boson in Each Cell</h3>
 <p><strong>The grid is $4\times4$, rows from and columns to, cell $(i,j)$ moving index $j$ into index $i$.</strong> Each cell carries a name; the pair of mirrored cells holds the two amplitudes of one plane, and therefore two particles.</p>
 <div class="table-scroll"><table>
@@ -515,7 +515,7 @@ with $\operatorname{tr}(T^{L}_{a}T^{L}_{b})=-\delta_{ab}$ and $\operatorname{tr}
 <td>the $t$ row and column, off the corner</td>
 <td>$6$</td>
 <td>$A_{ta}$, $iS_{ta}$</td>
-<td>the leptoquark sextet $X^{a}$, $\bar X^{a}$</td>
+<td>the leptoquark sextet $X_{a}$, $\bar X_{a}$</td>
 </tr>
 <tr>
 <td>the $3\times3$ spatial block, off the diagonal</td>
@@ -538,13 +538,13 @@ with $\operatorname{tr}(T^{L}_{a}T^{L}_{b})=-\delta_{ab}$ and $\operatorname{tr}
 <tr>
 <td>not on the grid</td>
 <td>—</td>
-<td>$T^{L}_{a}$</td>
+<td>$T_{L,a}$</td>
 <td>no particle: half heavy, half massless</td>
 </tr>
 <tr>
 <td>not on the grid</td>
 <td>—</td>
-<td>$T^{R}_{a}$</td>
+<td>$T_{R,a}$</td>
 <td>no particle: half heavy, half massless</td>
 </tr>
 </tbody>
@@ -621,7 +621,7 @@ $$</p>
 <td>$0$ at the first breaking; an ingredient of $\gamma$, $Z$, $Z_R$</td>
 </tr>
 <tr>
-<td>$T^{L}_{a}$, $T^{R}_{a}$</td>
+<td>$T_{L,a}$, $T_{R,a}$</td>
 <td>four cells each: one mixed plane and one spatial plane</td>
 <td><strong>no boson</strong></td>
 <td>$32v^{2}$ on one half, $0$ on the other</td>
@@ -688,19 +688,19 @@ $$</p>
 <td>$3/3$ exact</td>
 </tr>
 <tr>
-<td>$[T^{L}_{a},T^{L}_{b}]=\epsilon_{abc}T^{L}_{c}$</td>
+<td>$[T_{L,a},T_{L,b}]=\epsilon_{abc}T_{L,c}$</td>
 <td>$3/3$ exact</td>
 </tr>
 <tr>
-<td>$[T^{R}_{a},T^{R}_{b}]=-\epsilon_{abc}T^{R}_{c}$</td>
+<td>$[T_{R,a},T_{R,b}]=-\epsilon_{abc}T_{R,c}$</td>
 <td>$3/3$ exact</td>
 </tr>
 <tr>
-<td>$[T^{L}_{a},T^{R}_{b}]=0$</td>
+<td>$[T_{L,a},T_{R,b}]=0$</td>
 <td>$9/9$ exact</td>
 </tr>
 <tr>
-<td>$\operatorname{tr}(T^{L})^{2}=\operatorname{tr}(T^{R})^{2}=-1$</td>
+<td>$\operatorname{tr}(T_{L})^{2}=\operatorname{tr}(T_{R})^{2}=-1$</td>
 <td>$6/6$</td>
 </tr>
 <tr>
@@ -708,7 +708,7 @@ $$</p>
 <td>$\pm\tfrac i2$, twice</td>
 </tr>
 <tr>
-<td>$T^{L}_{a}-T^{R}_{a}$ supported on $2$ cells</td>
+<td>$T_{L,a}-T_{R,a}$ supported on $2$ cells</td>
 <td>$3/3$</td>
 </tr>
 <tr>
@@ -736,11 +736,11 @@ $$</p>
 <td>$6/6$ exact</td>
 </tr>
 <tr>
-<td>$A_{ta}=-(T^{L}_{a}+T^{R}_{a})$, $A_{bc}=-\epsilon_{abc}(T^{L}_{a}-T^{R}_{a})$</td>
+<td>$A_{ta}=-(T_{L,a}+T_{R,a})$, $A_{bc}=-\epsilon_{abc}(T_{L,a}-T_{R,a})$</td>
 <td>$6/6$ exact</td>
 </tr>
 <tr>
-<td>inversion of $T^{L}$, $T^{R}$ from $A_{ta}$, $A_{bc}$, with $\epsilon_{abc}$</td>
+<td>inversion of $T_{L}$, $T_{R}$ from $A_{ta}$, $A_{bc}$, with $\epsilon_{abc}$</td>
 <td>$6/6$ exact</td>
 </tr>
 <tr>
@@ -783,7 +783,7 @@ $$</p>
 </table></div>
 <h2 id="summary">Summary</h2>
 <p><strong>The fifteen generators are printed as fifteen four-row axis-free arrays, and the six halves follow them in the order they are made.</strong> The six arrays of $\mathfrak{so}(4)$ are half the raw arrays $\ell_a$, $r_a$; the fifteen are the sixteen words minus the trace word, with $i$ on the nine symmetric ones, and then the six pairs replaced by half-sum and half-difference.</p>
-<p><strong>The left and right triples differ by one sign on two entries per array</strong>, they commute because the algebra is associative, and their brackets carry opposite signs because right multiplication is an anti-homomorphism. <strong>As two-forms they are the self-dual and anti-self-dual halves of $\mathfrak{so}(4)$</strong>, and the six real planes of $\mathfrak{su}(4)$ are their sums and differences: $A_{ta}=-(T^{L}_{a}+T^{R}_{a})$ and $A_{bc}=-\epsilon_{abc}(T^{L}_{a}-T^{R}_{a})$. Twenty-one arrays, fifteen generators.</p>
+<p><strong>The left and right triples differ by one sign on two entries per array</strong>, they commute because the algebra is associative, and their brackets carry opposite signs because right multiplication is an anti-homomorphism. <strong>As two-forms they are the self-dual and anti-self-dual halves of $\mathfrak{so}(4)$</strong>, and the six real planes of $\mathfrak{su}(4)$ are their sums and differences: $A_{ta}=-(T_{L,a}+T_{R,a})$ and $A_{bc}=-\epsilon_{abc}(T_{L,a}-T_{R,a})$. Twenty-one arrays, fifteen generators.</p>
 <p><strong>Every property in Part III is one number.</strong> Two cells or four; $2$, $12$ or $1$ under $\operatorname{tr}(X^{\dagger}X)$; spectrum $0,0,\pm i$ or $\pm\tfrac i2$ twice; a real rotation or a complex one. <strong>And every array of the fifteen is one boson</strong>: six leptoquarks, eight gluons and $B'$. <strong>The six $\mathfrak{so}(4)$ arrays are not bosons</strong>: each is half heavy and half massless, and the four-factor phase is what names them. <strong>The mass is $2v^{2}$ times the square of the difference of two eigenvalues of $D$</strong>, which is $32v^{2}$ across the lepton line and zero across anything spatial, and that single difference is the whole of the nine-and-six split.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -839,11 +839,11 @@ $$</p>
 <td>$i\sum_jM_j$, the trace direction, not one of the fifteen</td>
 </tr>
 <tr>
-<td>$T^{L}_{a}=\tfrac12\ell_a$</td>
+<td>$T_{L,a}=\tfrac12\ell_a$</td>
 <td>one of the three left halves, a plane of $\mathfrak{so}(4)$</td>
 </tr>
 <tr>
-<td>$T^{R}_{a}=\tfrac12r_a$</td>
+<td>$T_{R,a}=\tfrac12r_a$</td>
 <td>one of the three right halves, a plane of $\mathfrak{so}(4)$</td>
 </tr>
 <tr>

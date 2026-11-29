@@ -76,15 +76,15 @@
 <p>The rest of the article is the standard theory, honestly labelled as such. The definition of a tensor operator, the Wigner–Eckart theorem, the selection rules, and the reduced-matrix-element technology are imported from the representation theory of the rotation group and are cited as standard. What the framework supplies is the arena — $\mathbb{B}$ and its tensor powers — the rank-$0$ and rank-$1$ tensor operators as algebra elements, the matrix realisation through $Ξ$, and the pairing formula that turns the reduced matrix elements into traces. The article therefore follows the pattern of the coupling article: it derives what is algebraic and transcribes what is standard, keeping the two separated.</p>
 <p>The article is organised as follows. The next section defines tensor operators and fixes the spherical convention. The section after that works out the adjoint action and exhibits the algebra's own rank-$1$ tensor operator. The Wigner–Eckart theorem is then stated, with the selection rules and the reduced matrix element. Its content is verified explicitly in the coupled two-spin space, where the Clebsch–Gordan coefficients are known, and the reduced matrix elements of the one-particle and total spin operators are computed. Two families of examples follow: vector operators, including the corollary that within a multiplet a vector operator is proportional to the angular momentum, and rank-two operators, including the quadrupole built from the coupling of two vector operators. A short section records the trace form, and a closing section separates the algebraic from the imported content.</p>
 <h2 id="tensor-operators-definition-and-conventions">Tensor Operators: Definition and Conventions</h2>
-<p>An <strong>irreducible tensor operator of rank $k$</strong> is a family $T^{(k)}_{\imath}$, $\mu=-k,-k+1,\dots,k$, of operators acting on the rotation multiplets, satisfying</p>
+<p>An <strong>irreducible tensor operator of rank $k$</strong> is a family $T_{k,\imath}$, $\mu=-k,-k+1,\dots,k$, of operators acting on the rotation multiplets, satisfying</p>
 <p>$$
-[\tilde S_{\Psi,\mathrm{tot},3},T^{(k)}_{\imath}]=\frac{h}{2\pi}\,\mu\,T_{\imath}^{(k)},\qquad
-[\tilde S_{\Psi,\mathrm{tot},\pm},T^{(k)}_{\imath}]=\frac{h}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}\;T^{(k)}_{\imath\pm1},
+[\tilde S_{\Psi,\mathrm{tot},3},T_{k,\imath}]=\frac{h}{2\pi}\,\mu\,T_{\imath}^{(k)},\qquad
+[\tilde S_{\Psi,\mathrm{tot},\pm},T_{k,\imath}]=\frac{h}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}\;T_{k,\imath\pm1},
 $$</p>
 <p>with $\tilde S_{\Psi,\mathrm{tot},\pm}=\tilde S_{\Psi,\mathrm{tot},1}\pm i\tilde S_{\Psi,\mathrm{tot},2}$ and the square roots vanishing when the target index lies outside the range $-k,\dots,k$. The definition is equivalent to the rotation law</p>
 <p>$$
-\tilde U(R)\,T^{(k)}_{\imath}\,\tilde U(R)^\dagger
-=\sum_{\imath_2=-k}^{k}\mathcal{D}^{(k)}_{\imath_2\imath}(R)\,T^{(k)}_{\imath_2},
+\tilde U(R)\,T_{k,\imath}\,\tilde U(R)^\dagger
+=\sum_{\imath_2=-k}^{k}\mathcal{D}^{(k)}_{\imath_2\imath}(R)\,T_{k,\imath_2},
 \qquad
 \tilde U(R)=\exp\!\left(-\frac{2\pi i}{h}\theta\,\vec u_\Phi\tilde S_{\Psi,\mathrm{tot},k}\right),
 $$</p>
@@ -139,15 +139,15 @@ $$</p>
 <p>with $R\in SO(3)$ the rotation matrix associated with the unit quaternion. This is the same statement as the rotor realisation of rotations in the companion article <em>Angular Momentum and Spin in Biquaternionic Form</em>, read as a statement about tensor operators: the adjoint action on $\mathbb{B}$ is the direct sum of a rank-$0$ and a rank-$1$ representation, $\mathbb{B}=\mathbb{C}e_t\oplus W$ with $W\cong V_1$ spanned by $i\vec e_x,i\vec e_y,i\vec e_z$.</p>
 <p>The immediate consequence is a <strong>ceiling inside the algebra</strong>. The adjoint action of the spin algebra on $\mathbb{B}$ contains only ranks $0$ and $1$. A tensor operator of rank $k\ge2$ that is an element of a single factor of $\mathbb{B}$ does not exist; rank-$2$ operators require a product of two vector operators, hence a tensor power of the algebra, and the construction is given below. This is the tensor-operator face of the module-theoretic statement that $\mathbb{B}$ has no irreducible representation of dimension greater than two.</p>
 <h2 id="the-wignereckart-theorem">The Wigner–Eckart Theorem</h2>
-<p>Let $T^{(k)}_{\imath}$ be an irreducible tensor operator of rank $k$, and let $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ be the angular-momentum multiplets of a rotation-invariant system. Then the <strong>Wigner–Eckart theorem</strong> states that</p>
+<p>Let $T_{k,\imath}$ be an irreducible tensor operator of rank $k$, and let $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ be the angular-momentum multiplets of a rotation-invariant system. Then the <strong>Wigner–Eckart theorem</strong> states that</p>
 <p>$$
-\boxed{\;\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T^{(k)}_{\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
+\boxed{\;\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
 =\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle\;\langle s_{\mathrm{fin}}\,\|T^{(k)}\|\,s_{\mathrm{tot}}\rangle\;},
 $$</p>
 <p>where the first factor is the Clebsch–Gordan coefficient of the coupling $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\otimes|kq\rangle\to|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle$ and the second is the <strong>reduced matrix element</strong>, a number that depends on $s_{\mathrm{tot}},s_{\mathrm{fin}},k$ and on the operator but not on $s_{\mathrm{tot},z},s_{\mathrm{fin},z},\mu$. The conventions are those of the companion problem of the coupling: the Clebsch–Gordan coefficients satisfy the Condon–Shortley phase convention, and the reduced matrix element is defined by the equation above.</p>
 <p>The content of the theorem is the factorisation. The dependence on the magnetic quantum numbers is carried entirely by the Clebsch–Gordan coefficient, which is pure geometry; all the dynamics of the operator is compressed into one number per triple $(s_{\mathrm{fin}},k,s_{\mathrm{tot}})$. Equivalently: <strong>for fixed $s_{\mathrm{fin}},k,s_{\mathrm{tot}}$ the ratios</strong></p>
 <p>$$
-\frac{\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T^{(k)}_{\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle}{\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle}
+\frac{\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle}{\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle}
 \quad\text{(denominator nonzero)}
 $$</p>
 <p>are equal for every choice of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$ permitted by the selection rules.</p>
@@ -263,7 +263,7 @@ $$</p>
 <p>$$
 2\,\mathrm{Sc}\left(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi\right),
 $$</p>
-<p>the pairing formula of the companion articles. A matrix element $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T^{(k)}_{\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ is the trace of $T^{(k)}_{\imath}$ against the matrix unit $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|$, and the reduced matrix element is therefore a trace once a normalisation is chosen. The orthogonality and completeness of the Clebsch–Gordan coefficients used in the theorem are the trace-orthogonality of the coupled idempotents of the two-spin problem, written in components.</p>
+<p>the pairing formula of the companion articles. A matrix element $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ is the trace of $T_{k,\imath}$ against the matrix unit $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|$, and the reduced matrix element is therefore a trace once a normalisation is chosen. The orthogonality and completeness of the Clebsch–Gordan coefficients used in the theorem are the trace-orthogonality of the coupled idempotents of the two-spin problem, written in components.</p>
 <p>The pairing has one practical consequence worth stating. Because the reduced matrix element is $m$-independent, it can be extracted from any single nonzero matrix element; the pairing formula then gives it as a trace, avoiding the need to fix a basis of the multiplet. In the framework this is the natural way to state the theorem, since the trace of the image and the scalar part carry the same invariant pairing, differing by the dimension, and it keeps the reduction on the algebraic side of the ledger. The price is that the Clebsch–Gordan coefficients remain imported: the trace gives the reduced element, but the geometric factor is still the rotation group's.</p>
 <h2 id="what-is-algebraic-and-what-is-imported">What Is Algebraic and What Is Imported</h2>
 <p><strong>Imported.</strong> The definition of an irreducible tensor operator and its equivalence to the rotation law; the Wigner–Eckart theorem and its proof; the selection rules; the reduced-matrix-element technology; the vector-model corollary; and the Clebsch–Gordan coefficients used to build rank-$2$ operators. These are standard results of the representation theory of the rotation group and are cited as such.</p>
@@ -273,10 +273,10 @@ $$</p>
 <p>The Wigner–Eckart theorem in the biquaternion framework is the standard factorisation of the matrix elements of an irreducible tensor operator into a Clebsch–Gordan coefficient and a reduced matrix element, applied to operators that may be elements of $\mathbb{B}$, of its tensor powers, or of the module.</p>
 <p>The article established the following.</p>
 <ul>
-<li><strong>Tensor operators.</strong> An irreducible tensor operator of rank $k$ is a family $T^{(k)}_{\imath}$, $\mu=-k,\dots,k$, with $[\tilde S_{\Psi,\mathrm{tot},3},T^{(k)}_{\imath}]=\frac{h}{2\pi}\,\mu\,T_{\imath}^{(k)}$ and $[\tilde S_{\Psi,\mathrm{tot},\pm},T^{(k)}_{\imath}]=\frac{h}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}T^{(k)}_{\imath\pm1}$; a vector operator is the case $k=1$, with spherical components $T^{(1)}_0=T_3$, $T^{(1)}_{\pm1}=\mp\tfrac{1}{\sqrt2}(T_1\pm iT_2)$.</li>
+<li><strong>Tensor operators.</strong> An irreducible tensor operator of rank $k$ is a family $T_{k,\imath}$, $\mu=-k,\dots,k$, with $[\tilde S_{\Psi,\mathrm{tot},3},T_{k,\imath}]=\frac{h}{2\pi}\,\mu\,T_{\imath}^{(k)}$ and $[\tilde S_{\Psi,\mathrm{tot},\pm},T_{k,\imath}]=\frac{h}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}T_{k,\imath\pm1}$; a vector operator is the case $k=1$, with spherical components $T^{(1)}_0=T_3$, $T^{(1)}_{\pm1}=\mp\tfrac{1}{\sqrt2}(T_1\pm iT_2)$.</li>
 <li><strong>The algebra's own tensor operator.</strong> The adjoint action $x\mapsto[\tilde S_{\Psi,i},x]$ is a derivation; on the imaginary units $[\tilde S_{\Psi,i},i\vec e_{\imath}]=i^{2}\,\frac{h}{2\pi}\,\epsilon_{i\imath l}\,\vec e_{l}$, so $\tilde U_{\mathrm{gen},k}=i\vec e_{\imath}$ is a rank-$1$ tensor operator with $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp\frac{2\pi \sqrt2}{h}\tilde S_{\Psi,\pm}$. A Hermitian element splits as $\tilde H_\Psi=h_t\,e_t+iv_{\imath}\vec e_{\imath}$, a rank-$0$ plus a rank-$1$ piece, and $\mathbb{B}=\mathbb{C}e_t\oplus W$ with $W\cong V_1$ under the adjoint action.</li>
 <li><strong>The ceiling.</strong> A single factor of $\mathbb{B}$ carries only tensor operators of ranks $0$ and $1$; rank $k\ge2$ requires a product of $k$ vector operators, hence a tensor power of the algebra.</li>
-<li><strong>The theorem.</strong> $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T^{(k)}_{\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle_{*}=\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle\langle s_{\mathrm{fin}}\|T^{(k)}\|s_{\mathrm{tot}}\rangle$, with selection rules $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$ and $|s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k$; for $k=0$ it reduces to Schur's lemma for the trivial representation.</li>
+<li><strong>The theorem.</strong> $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle_{*}=\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle\langle s_{\mathrm{fin}}\|T^{(k)}\|s_{\mathrm{tot}}\rangle$, with selection rules $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$ and $|s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k$; for $k=0$ it reduces to Schur's lemma for the trivial representation.</li>
 <li><strong>Verification.</strong> For the one-particle spin as a vector operator under the total spin, the ratios of matrix elements to Clebsch–Gordan coefficients are $+1/\sqrt2$, $-\sqrt3/2$ and $+1/2$ for $(s_{\mathrm{fin}},s_{\mathrm{tot}})=(1,1),(0,1),(1,0)$ in units of $\frac{h}{2\pi}$, independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$ in each case; for the total spin on the triplet the reduced matrix element is $\sqrt2\,\frac{h}{2\pi}$. For the algebra's own vector operator $i\vec e_{\imath}$ acting on the adjoint multiplet $W$, $\mathrm{ad}_{i\vec e_k}a=\frac{2\pi 2}{h}\tilde S_{\Psi,\mathrm{adj},k}$ and the reduced matrix element is $2\sqrt2$ in units of $\frac{h}{2\pi}$.</li>
 <li><strong>Examples.</strong> Within a multiplet a vector operator is proportional to $\tilde S_{\Psi,\mathrm{tot}}$, with the constant fixed by the ratio of reduced matrix elements; coupling two vector operators by the $1\otimes1\to2$ coefficients produces a rank-$2$ tensor operator, whose $\mu=0$ member for the spin is the quadrupole $\tfrac{1}{\sqrt6}(3\tilde S_{\Psi,3}^2-\tilde S_{\Psi}^2)$, with coherent-state expectation $\tfrac{1}{\sqrt6}P_2(\cos\theta)$.</li>
 </ul>
@@ -290,7 +290,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$T^{(k)}_{\imath}$</td>
+<td>$T_{k,\imath}$</td>
 <td>Irreducible tensor operator of rank $k$, component $\mu$</td>
 </tr>
 <tr>
@@ -302,11 +302,11 @@ $$</p>
 <td>Vector operator and its spherical components</td>
 </tr>
 <tr>
-<td>$[\tilde S_{\Psi,\mathrm{tot},3},T^{(k)}_{\imath}]=\frac{h}{2\pi}\,\mu\,T_{\imath}^{(k)}$</td>
+<td>$[\tilde S_{\Psi,\mathrm{tot},3},T_{k,\imath}]=\frac{h}{2\pi}\,\mu\,T_{\imath}^{(k)}$</td>
 <td>Weight condition</td>
 </tr>
 <tr>
-<td>$[\tilde S_{\Psi,\mathrm{tot},\pm},T^{(k)}_{\imath}]=\frac{h}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}T^{(k)}_{\imath\pm1}$</td>
+<td>$[\tilde S_{\Psi,\mathrm{tot},\pm},T_{k,\imath}]=\frac{h}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}T_{k,\imath\pm1}$</td>
 <td>Ladder condition</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@ $$</p>
 <td>Its spherical components</td>
 </tr>
 <tr>
-<td>$\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T^{(k)}_{\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$</td>
+<td>$\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$</td>
 <td>Matrix element</td>
 </tr>
 <tr>

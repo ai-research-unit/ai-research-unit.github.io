@@ -155,7 +155,7 @@ $$</p>
 $$</p>
 <p>Three things follow, and they are the article's reason for existing.</p>
 <p><em>The quantum potential is not a potential.</em> It is the chemical potential of a density-gradient energy: the change in the fluid's energy when a particle is added at fixed volume. A potential in the usual sense is a function of position given from outside; this one is a functional of the density and disappears when the density is uniform. The distinction is not verbal — a potential can be subtracted by a choice of representative and this cannot, because it is a property of the state.</p>
-<p><em>The quantum stress is the same object read as a pressure.</em> The block's identity $\partial_j\sigma^{Q}_{ij}=-\rho_{\mathrm{num}}\partial_iQ$ is, in this language, the statement that a gradient energy has a stress and that the force is its divergence. The action makes the identity a definition: $\mathcal E_{\mathrm{grad}}$ is a functional of $\rho_{\mathrm{num}}$ and its gradients, so it has a functional derivative $Q$ and a stress tensor $\sigma^{Q}_{ij}$, and the two are related because the energy is a scalar. The block computes the identity directly from the wave equation; here it is the Euler–Lagrange structure's.</p>
+<p><em>The quantum stress is the same object read as a pressure.</em> The block's identity $\partial_j\sigma_{Q,ij}=-\rho_{\mathrm{num}}\partial_iQ$ is, in this language, the statement that a gradient energy has a stress and that the force is its divergence. The action makes the identity a definition: $\mathcal E_{\mathrm{grad}}$ is a functional of $\rho_{\mathrm{num}}$ and its gradients, so it has a functional derivative $Q$ and a stress tensor $\sigma_{Q,ij}$, and the two are related because the energy is a scalar. The block computes the identity directly from the wave equation; here it is the Euler–Lagrange structure's.</p>
 <p><em>The fluid is of Korteweg type and not of Euler type.</em> A Korteweg fluid is one whose stress depends on the gradients of the density, and that is exactly what the third term supplies. The literature on quantum fluid physics says this, and the action says why: the gradient energy is the only term the algebra permits at that order.</p>
 <p>The sign is the sign of a pressure. $Q$ is positive at the centre of a localised packet and falls as the density falls, so $\vec\nabla_\Phi Q$ points inward there and the force $-\vec\nabla_\Phi Q$ points outward. The packet spreads. Nothing in the action chooses this; it is the sign of the $\frac{h^{2}}{4\pi^{2}}$ term, which is the sign that makes the energy positive.</p>
 <h2 id="the-noether-currents-mass-energy-and-what-the-quantum-potential-touches">The Noether Currents: Mass, Energy and What the Quantum Potential Touches</h2>
@@ -189,7 +189,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p>The action. $\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}(\partial_{t'}S+\frac{(\vec\nabla_\Phi S)^{2}}{2m}+V)-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi \varrho)^{2}$, four terms, no quantum potential and no barotropic pressure.</p>
 <p>The two variations. The phase gives continuity, $\partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$. The amplitude gives $\partial_{t'}S+\frac{(\vec\nabla_\Phi S)^{2}}{2m}+V+Q=0$, and its gradient is the acceleration law with the quantum force the only force.</p>
-<p>The quantum potential. $Q=\delta\mathcal E_{\mathrm{grad}}/\delta\rho_{\mathrm{num}}$, a chemical potential of a density-gradient energy; the stress $\sigma^{Q}_{ij}$ is that energy's pressure tensor; the fluid is of Korteweg type.</p>
+<p>The quantum potential. $Q=\delta\mathcal E_{\mathrm{grad}}/\delta\rho_{\mathrm{num}}$, a chemical potential of a density-gradient energy; the stress $\sigma_{Q,ij}$ is that energy's pressure tensor; the fluid is of Korteweg type.</p>
 <p>The velocity. Not canonical: no time derivative, so $p_{\vec v}=0$ identically. Promoting it to a field adds a multiplier that is the momentum density and a constraint that is the chart's definition. A rotational fluid needs the Clebsch pair.</p>
 <p>The chart. One action, three charts — element, polar, fluid — with the word the map between them, and the nodal set the singular set of the third.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -230,8 +230,8 @@ $$</p>
 <td>Gradient energy; $\frac{hc}{8\pi^{2}\nu_m}\int(\vec\nabla_\Phi \varrho)^{2}=\frac{hc}{32\pi^{2}\nu_m}\int\frac{(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}}{\rho_{\mathrm{num}}}$</td>
 </tr>
 <tr>
-<td>$\sigma^{Q}_{ij}$</td>
-<td>The gradient energy's stress tensor; $\partial_j\sigma^{Q}_{ij}=-\rho_{\mathrm{num}}\partial_iQ$</td>
+<td>$\sigma_{Q,ij}$</td>
+<td>The gradient energy's stress tensor; $\partial_j\sigma_{Q,ij}=-\rho_{\mathrm{num}}\partial_iQ$</td>
 </tr>
 <tr>
 <td>$V$</td>

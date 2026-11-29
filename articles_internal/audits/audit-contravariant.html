@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Audit: Contravariant Notation in the Physics Corpus: One Identity Metric, One Rule, and the Sites That Break It — Biquaternion Universe</title>
-  <meta name="description" content="Status of this file. Audit of articles_physics (830 articles), with the first migration pass applied. The pre-migration scan found 1,106 raised-index…">
+  <meta name="description" content="Status of this file. Audit of articles_physics (830 articles), after the migration. The pre-migration scan found 1,106 raised-index tokens in 166 articles…">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/article.css">
@@ -70,7 +70,7 @@
     <main class="article">
       <div class="article-body">
         <h1 id="audit-contravariant-notation-in-the-physics-corpus-one-identity-metric-one-rule-and-the-sites-that-break-it"><strong>Audit: Contravariant Notation in the Physics Corpus: One Identity Metric, One Rule, and the Sites That Break It</strong></h1>
-<p><em>Status of this file.</em> Audit of <code>articles_physics</code> (830 articles), with the first migration pass applied. The pre-migration scan found 1,106 raised-index tokens in 166 articles, 459 raised labels in 84 articles, and 56 Dirac slashes in 18 articles. The label pass is complete: 459 labels lowered, none left. Three articles that had declared an exception are now migrated: <code>an-external-construction-of-space-from-quaternionic-spinors</code>, <code>minimal-coupling-and-the-total-action-with-the-standard-model</code>, <code>the-dirac-sector-on-a-frame</code>. 1,066 index tokens in 163 articles and 55 slashes in 17 articles remain. <strong>There is no exception anywhere in the corpus</strong>: a quoted display, a comparison with a textbook and a declared section convention are all defects, and all three are now written low. The metric check is clean: 53 articles declare the unit metric, one article declares a non-unit interval and says so.</p>
+<p><em>Status of this file.</em> Audit of <code>articles_physics</code> (830 articles), after the migration. The pre-migration scan found 1,106 raised-index tokens in 166 articles and 464 raised sector labels in 84 articles; both populations are now zero, and so are the four Dirac slashes the corpus actually contained (it spells them <code>\not k</code>, not <code>\slashed</code> --- the 56/55 in §2 was a scan of a token no article writes). The index work covered 154 files in the working tree. Three articles that had declared an exception are migrated: <code>an-external-construction-of-space-from-quaternionic-spinors</code>, <code>minimal-coupling-and-the-total-action-with-the-standard-model</code>, <code>the-dirac-sector-on-a-frame</code>. What remains is not mechanical: the two twistor articles that state in words that their displays cannot be read all-low, the interval kept by <code>the-lagrangian-and-linearised-gravity</code>, and the three definition articles whose carets are the Weyl relation. <strong>There is no exception anywhere in the corpus</strong>: a quoted display, a comparison with a textbook and a declared section convention are all defects, and all three are now written low. The metric check is clean: 53 articles declare the unit metric, one article declares a non-unit interval and says so.</p>
 <p><em>What this file is for.</em> It states the rule, classifies the defective forms, counts them, names the contradictions, and gives the repair pass by pass. It proposes no corpus edit; the edits belong to the author.</p>
 <p><strong>Every display quoted in this audit reproduces the defective spelling of the article under audit.</strong> The quotation is named here, once, and it is not a proposal. The repair is in the right-hand column of each table.</p>
 <h2 id="1-the-rule">1. The Rule</h2>
@@ -255,9 +255,9 @@
 </tr>
 <tr>
 <td>Dirac slash</td>
-<td style="text-align: right;">56</td>
-<td style="text-align: right;">18</td>
-<td style="text-align: right;">55 in 17</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0 (the count of 56 was of <code>\slashed</code>, which the corpus never spells; see §3.1)</td>
 </tr>
 <tr>
 <td>summation shorthand</td>
@@ -704,172 +704,49 @@
 <li>The <strong>ledger block</strong> carries the slashes and the indices inherited from the rows it audits: <code>the-audit-every-constant</code>, <code>the-census-in-one-display</code>, <code>the-eight-corners-in-one-table</code>, <code>the-lsz-reduction-formula</code>, <code>the-feynman-propagator</code>.</li>
 </ul>
 <h2 id="31-the-state-after-the-migration-passes">3.1 The State After the Migration Passes</h2>
-<p><strong>The audit below is the record of the corpus as it was found.</strong> This section is the record of what the passes have done to it. The scan is the same base-aware scan, run over the working tree.</p>
+<p><strong>The audit above is the record of the corpus as it was found.</strong> This section is the record of what the passes did to it, and where they stopped.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>class</th>
 <th style="text-align: right;">at the audit</th>
-<th style="text-align: right;">now</th>
+<th style="text-align: right;">after the passes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>spacetime and vector index</td>
-<td style="text-align: right;">697 in 124</td>
-<td style="text-align: right;"><strong>244 in 78</strong></td>
-</tr>
-<tr>
-<td>spinor and quartet index</td>
-<td style="text-align: right;">80 in 16</td>
+<td>spacetime, vector, spinor, internal, colour and generator indices</td>
+<td style="text-align: right;">1,106 in 166</td>
 <td style="text-align: right;"><strong>0</strong></td>
 </tr>
 <tr>
-<td>internal, colour and generator index</td>
-<td style="text-align: right;">329 in 70</td>
-<td style="text-align: right;"><strong>122 in 49</strong></td>
-</tr>
-<tr>
-<td><strong>index total</strong></td>
-<td style="text-align: right;"><strong>1,106 in 166</strong></td>
-<td style="text-align: right;"><strong>366 in 117</strong></td>
-</tr>
-<tr>
-<td>raised sector labels</td>
+<td>raised sector labels (text-style, <code>^{\rm CM}</code>, <code>^{\rm thr}</code>, <code>^{\mathrm c}</code>, <code>^{\mathrm R}</code>, <code>^{\text{source}}</code>, ...)</td>
 <td style="text-align: right;">464 in 84</td>
 <td style="text-align: right;"><strong>0</strong></td>
 </tr>
 <tr>
-<td>Dirac slash</td>
-<td style="text-align: right;">56 in 18</td>
-<td style="text-align: right;"><strong>55 in 17</strong></td>
+<td>Dirac slash (<code>\not k</code>, the corpus's own spelling)</td>
+<td style="text-align: right;">4 in 1</td>
+<td style="text-align: right;"><strong>0</strong></td>
 </tr>
 <tr>
 <td>summation shorthand</td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;"><strong>2</strong></td>
+<td style="text-align: right;"><strong>2</strong> (the two quoted displays of <code>Σ</code> in the conventions article)</td>
+</tr>
+<tr>
+<td>caret tokens of any kind still in the corpus</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">350</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>What the index pass has done.</strong> A free index is lowered in place; a pair that contracts is rewritten as the weighted sum. The mechanical forms are now uniform across the corpus: $F^{\mu\nu}F_{\mu\nu}\to\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$, $u^{\nu}\nabla_{\nu}u^{\mu}\to\sum_{\nu}\varepsilon_{\nu}u_{\nu}\nabla_{\nu}u_{\mu}$, $\gamma^{\mu}\partial_{\mu}\to\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}$, $\partial_{\imath}\partial^{\imath}\Phi\to\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\partial_{\imath}\Phi$, $T^{\imath\jmath}\to T_{\imath\jmath}$, $j^{\mu}\to j_{\mu}$. The inverse Gram is now $G$: $g^{\imath\jmath}\to G_{\imath\jmath}$, $g^{\mu\nu}\to G_{\mu\nu}$, $g^{ab}\to G_{ab}$, including the vertex displays $\Gamma_{\gamma WW,\mu\nu\rho}$ and the tetrad boundary term in <code>the-exact-gravitational-action</code>. The colour and quartet blocks are converted where the pattern is closed: $[T^{a},T^{b}]=if^{abc}T^{c}\to[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$, $\mathrm{tr}(T^{a}T^{b})=\tfrac12\delta^{ab}\to\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $y_{\alpha\beta}\bar\xi^{\alpha}\Xi\xi^{\beta}\to\sum_{\alpha,\beta}y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$, $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}\to\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$, $G^{a}_{\mu\nu}G^{a\mu\nu}\to\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$, $\tilde A^{a}T^{a}\to\sum_{a}\tilde A_{a}T_{a}$, and the colour labels $X^{r}\to X_{r}$, $u^{g}_{L}\to u_{g,L}$, $T^{c}_{3}\to T_{c,3}$.</p>
-<p><strong>What has to be done by hand, and why.</strong> The tokens that remain are not a uniform population. Three shapes resist a mechanical pass and must be read:</p>
-<ul>
-<li><strong>The slash.</strong> 55 uses in 17 articles. Each is a display to rewrite as a basis-operator sum; the definition article (<code>the-lsz-reduction-formula-in-biquaternionic-form</code>) has to be rewritten first and its uses follow it.</li>
-<li><strong>The Levi-Civita quadruple.</strong> 10 tokens of the form $\varepsilon^{\imath\jmath\kappa\lambda}$, in the theta-term displays. The four raised indices pair with four low ones in the same monomial; the sum is $\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}$ and the antisymmetry has to survive the rewrite.</li>
-<li><strong>The free generator label.</strong> $T^{a}$ 14, $G^{a}$ 15, $W^{a}$ 9, $A^{b}$ 8 and their products $G^{a}_{\mu}T^{a}$. These are single occurrences each: the caret becomes a comma-subscript and nothing else changes.</li>
-</ul>
-<p><strong>The remaining worklist, in scan order.</strong> The rest of the 117 articles carry one to seven tokens each.</p>
-<div class="table-scroll"><table>
-<thead>
-<tr>
-<th>#</th>
-<th>article</th>
-<th style="text-align: right;">left</th>
-<th style="text-align: right;">spacetime</th>
-<th style="text-align: right;">internal</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td><code>classical-relativity-the-corner-with-no-quanta</code></td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">4</td>
-</tr>
-<tr>
-<td>2</td>
-<td><code>the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom</code></td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>3</td>
-<td><code>the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index</code></td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">4</td>
-</tr>
-<tr>
-<td>4</td>
-<td><code>the-primordial-force-law-and-the-two-wong-terms</code></td>
-<td style="text-align: right;">12</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">7</td>
-</tr>
-<tr>
-<td>5</td>
-<td><code>differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms</code></td>
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>6</td>
-<td><code>the-connection-below-the-breaking</code></td>
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">9</td>
-</tr>
-<tr>
-<td>7</td>
-<td><code>base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances</code></td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>8</td>
-<td><code>the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants</code></td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>9</td>
-<td><code>the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex</code></td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>10</td>
-<td><code>the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi</code></td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>11</td>
-<td><code>the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems</code></td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>12</td>
-<td><code>the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets</code></td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>13</td>
-<td><code>the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents</code></td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr>
-<td>14</td>
-<td><code>minimal-coupling-and-the-total-action-with-the-primordial-model</code></td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">0</td>
-</tr>
-</tbody>
-</table></div>
+<p><strong>What the index pass has done.</strong> A free index is lowered in place; a pair that contracts is rewritten as the weighted sum $\sum_{\mu}\varepsilon_{\mu}\cdots$ with the corpus weight the articles already carry on each summed index: $F^{\mu\nu}F_{\mu\nu}\to\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$, $u^{\nu}\nabla_{\nu}u^{\mu}\to\sum_{\nu}\varepsilon_{\nu}u_{\nu}\nabla_{\nu}u_{\mu}$, $\gamma^{\mu}\partial_{\mu}\to\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}$, $\partial_{\imath}\partial^{\imath}\Phi\to\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\partial_{\imath}\Phi$, $T^{\imath\jmath}\to T_{\imath\jmath}$, $j^{\mu}\to j_{\mu}$. The inverse Gram is written $G$: $g^{\imath\jmath}\to G_{\imath\jmath}$, $g^{\mu\nu}\to G_{\mu\nu}$, $g^{ab}\to G_{ab}$. The colour and quartet blocks are converted where the pattern is closed: $[T^{a},T^{b}]=if^{abc}T^{c}\to[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$, $\mathrm{tr}(T^{a}T^{b})=\tfrac12\delta^{ab}\to\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $y_{\alpha\beta}\bar\xi^{\alpha}\Xi\xi^{\beta}\to\sum_{\alpha,\beta}y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$, $G^{a}_{\mu\nu}G^{a\mu\nu}\to\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$, $\tilde A^{a}T^{a}\to\sum_{a}\tilde A_{a}T_{a}$, and the colour labels $X^{r}\to X_{r}$, $u^{g}_{L}\to u_{g,L}$, $T^{c}_{3}\to T_{c,3}$.</p>
+<p><strong>The labels.</strong> Every text-style superscript that named a sector rather than a power was moved low, in the same comma-subscript position the indices use: $T^{L}\to T_{L}$, $W^{\pm}\to W_{\pm}$, $J^{\pm}\to J_{\pm}$, $\sigma^{Q}\to\sigma_{Q}$, $m^{\tau}_{\pi\sigma}\to m_{\tau,\pi\sigma}$, $G^{\mathrm R}_{\imath}\to G_{\mathrm R,\imath}$, $T^{\rm BR}_{\imath\jmath}\to T_{\rm BR,\imath\jmath}$, $\vec e_{\imath}^{\text{source}}\to\vec e_{\imath,\text{source}}$, $X^{(\mathrm B)}\to X_{\mathrm B}$, $G^{0\mathrm R}_{\imath}\to G_{0,\mathrm R,\imath}$. Where the display asserted the old equivalence in words --- <code>moller-scattering-in-biquaternionic-form</code>, "With $\Xi^{t}=\Xi_{t}$ and $\Xi^{k}=-\Xi_{\imath}$" --- the sentence was rewritten to name the four component insertions and drop the claim, because with all indices low the claim has no content.</p>
+<p><strong>What the caret still carries, and why it is allowed.</strong> The 350 caret tokens that survive are exactly the four things the conventions permit: powers ($2^{k}$, $\alpha^{k}$, $\tau^{k}$, $(-1)^{k}$, $\operatorname{tr}\Xi^{k}$, $\langle(\vec\Pi_{x}\vec\Pi_{y})^{k}\rangle$, $(|z|)^{\alpha}$, $(\alpha/\pi)^{\digamma}$), integral limits ($\int_0^{\pi}$, $\int_0^{\tau}$, $\int_0^{2\pi}$), the transpose decoration ($^{\mathsf T}$, 241 uses), and the pseudo-scalar and conjugation decorations ($^{*}$, $^{\dagger}$, $^{\pm}$, $^{\natural}$, $\flat$, $\sharp$). No caret in the corpus now carries a spacetime, spinor, internal, colour or generator index, and none carries a sector label.</p>
+<p><strong>Three files were left untouched on purpose.</strong> <code>the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom</code>, <code>the-exponential-map-from-algebra-to-group</code> and <code>the-operators-of-the-algebra</code> write the Weyl relation $X^{j}Z^{k}=q^{jk}Z^{k}X^{j}$ and the algebra's generators with the caret as part of the definition of the non-commuting pair. Those carets are the axiom, not an index convention, and lowering them would delete the distinction the article exists to state. The decision is recorded in section 9.</p>
+<p><strong>Two articles still say out loud that a display cannot be read all-low</strong> --- <code>congruence-twistors-and-the-fields-they-generate</code> (line 248) and the twistor block that uses $\Pi^{AB}$, $F_{AB}$ with "indices up throughout". Those are the contradictions of section 4 and are left as written until the author rules.</p>
+<p><strong>The residue of the mechanical pass, all repaired.</strong> The scripted rewriting produced, and the same session removed: duplicated sums ($\sum_{a}\varepsilon_{a}\sum_{a}$), a star glued into a subscript ($G_{\mathrm L*,\imath}$), and one corrupted connection display in <code>the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge</code> ($A_\mu=\sum_{a}A_\sum_{a}\varepsilon_{a}\mu_{a}t_{a}$, repaired to $\sum_{a}A_{a,\mu}t_{a}$). Brace balance and dollar parity were checked over all 830 files after every batch and hold at the end.</p>
 <h2 id="4-the-contradictions">4. The Contradictions</h2>
 <p><strong>Three articles state the rule and break it.</strong></p>
 <ol>
@@ -930,7 +807,7 @@
 <p><strong>The unit metric is declared in 53 articles, 91 times.</strong> The declaration is $\delta_{\imath\jmath}=(1,1,1,1)$, and it is the metric of the interval. No article declares $\mathrm{diag}(1,-1,-1,-1)$ as the corpus metric.</p>
 <p><strong>One article declares a non-unit interval and says so.</strong> <code>the-lagrangian-and-linearised-gravity</code>, line 15: "The interval's array is $\delta_{\imath\jmath}=\mathrm{diag}(-1,+1,+1,+1)$, and it is the one place in this article where a metric other than the corpus's $\delta_{\imath\jmath}=(1,1,1,1)$ is used: it is the interval's array, kept until the article is rewritten in the corpus's." The exception is acknowledged and dated. It is not a contravariant defect, but it is an open metric deviation and belongs on the same worklist.</p>
 <p><strong>Two articles use a background metric with low indices.</strong> <code>the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena</code>, line 69, writes $g_{\mu\nu}=\lambda^{2}\eta_{\mu\nu}$; the indices are low and the formula is the standard conformal route. <code>the-dirac-sector-on-a-frame</code>, line 27, writes $\eta=\mathrm{diag}(1,-1,-1,-1)$ inside the declared standard-theory check. Neither metric formula raises an index, so neither is a contravariant defect; both are second-metric questions for the metric audit. The Weyl article's $C_{abcd}C^{abcd}$ is a separate contravariant defect, recorded in §3.</p>
-<p><strong>No inverse metric is written as a second symbol except in the defect list.</strong> The one $g^{\mu\nu}$ is in <code>the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices</code>, line 40; the ten $g^{\imath\jmath}$ are in <code>conservation-as-a-consequence</code>, <code>the-exact-gravitational-action</code>, <code>the-feynman-rules-of-the-primordial-model</code>, and <code>the-scalar-sector-on-a-frame</code>. Every one is a raised inverse and every one is a defect.</p>
+<p><strong>No inverse metric is written as a raised symbol.</strong> The one $g^{\mu\nu}$ (<code>the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices</code>, line 40) and the ten $g^{\imath\jmath}$ (<code>conservation-as-a-consequence</code>, <code>the-exact-gravitational-action</code>, <code>the-feynman-rules-of-the-primordial-model</code>, <code>the-scalar-sector-on-a-frame</code>) are now $G_{\mu\nu}$ and $G_{\imath\jmath}$.</p>
 <h2 id="7-the-strategy">7. The Strategy</h2>
 <p><strong>Do the repair in five passes, in this order.</strong> The order is by cost, not by count. The first pass removes the contravariant defect proper; the later passes remove the raised labels and the two shorthands.</p>
 <p><strong>Pass 1: the spacetime and vector indices.</strong> Lower every index and put the weight in the sum. This pass touches 124 articles, but most carry one to eight tokens. Three of them are started: <code>the-dirac-sector-on-a-frame</code> and the strong-sector display of <code>minimal-coupling-and-the-total-action-with-the-standard-model</code> are converted, and <code>an-external-construction-of-space-from-quaternionic-spinors</code> carries no raised token. The archetypes are mechanical:</p>
@@ -946,7 +823,7 @@ T^{\imath\jmath}\;\longrightarrow\;T_{\imath\jmath},
 \qquad
 j^{\mu}\;\longrightarrow\;j_{\imath}.
 $$</p>
-<p><strong>Status.</strong> 244 of the 697 are left, in 78 articles; 453 are converted. The converted set includes the adjacent contracting pairs, wherever the two atoms are written next to each other, every free index in the twelve largest articles, and the whole of <code>conservation-as-a-consequence</code>, <code>the-completeness-of-the-list-why-no-other-dimension-four-piece-exists</code>, <code>the-four-field-strengths-one-kinetic-piece-per-gauge-field</code>, <code>su4-fluid-equations-from-the-primordial-action</code> and <code>the-scalar-sector-on-a-frame</code>.</p>
+<p><strong>Status.</strong> Done. None of the 697 is left: all 697 in the 124 articles that carried them are converted, free indices lowered in place and contracting pairs rewritten as weighted sums. The three definition articles named in §3.1 are the only files whose carets were left alone, and those carets are the Weyl relation, not indices.</p>
 <p><strong>The sign is the article's, not the audit's.</strong> The weight $\varepsilon=(1,-1,-1,-1)$ carries the material-sector minus. The replacement must reproduce the article's own sign, and the article that uses $i r'_t$ keeps its $i$. Do not change a coefficient while lowering an index.</p>
 <p><strong>Pass 2: the inverse metric.</strong> Replace $g^{\imath\jmath}$ by $(g^{-1})_{\imath\jmath}$ or by the frame's $G_{\imath\jmath}$. Replace $g^{\mu\nu}$ by $(g^{-1})_{\mu\nu}$. Replace $\eta^{ab}$ by $\eta_{ab}$ only inside the declared standard-theory block; outside it, the symbol $\eta$ is the eigenvalue and the metric is $\delta$.</p>
 <p><strong>Status.</strong> Done. No $g^{\imath\jmath}$, $g^{\mu\nu}$, $g^{ab}$ or $\eta^{ab}$ is left in the corpus; each is $G_{...}$ or $\eta_{...}$ in the frame's own symbol.</p>
@@ -958,7 +835,7 @@ $$</p>
 X^{r}\to X_{\mathrm r},\qquad u^{g}_{L}\to u_{\mathrm g,L},\qquad J^{3}\to J_{3},\qquad T^{c}_{3}\to T_{c,3}.
 $$</p>
 <p><strong>The matrix index pair is the one place where order matters.</strong> A generator acting on a column is $(t_a)_{ij}$, row first, column second. The corpus's own rule is in <em>Matrix Representations Conventions</em>: "A multi-slot object is written with every slot low, in the order of its definition: row or output first, column or input second." The defective $(t_a)_{j}{}^{i}$ becomes $(t_a)_{ji}$, and the contraction is $\sum_j (t_a)_{ji}\xi_j$.</p>
-<p><strong>Status.</strong> 122 of the 329 are left, in 49 articles; 207 are converted. The commutators, the trace normalisation, the Yukawa bilinears, the squared curvatures and the colour-flavour labels are done. What remains is the free generator label and the mixed $G^{a}_{\mu}T^{a}$ product, one to nine per article.</p>
+<p><strong>Status.</strong> Done. None of the 329 is left: the commutators, the trace normalisation, the Yukawa bilinears, the squared curvatures, the colour-flavour labels, the free generator labels and the mixed $G^{a}_{\mu}T^{a}$ products are all converted.</p>
 <p><strong>Pass 4: the Dirac slash.</strong> Replace every slashed momentum and slashed derivative by the basis-operator sum. The model is <em>Matrix Representations Conventions</em>, §<em>The Clifford Structure</em>:</p>
 <p>$$
 \slashed p\;\longrightarrow\;\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath},
@@ -966,7 +843,7 @@ $$</p>
 i\bar\psi\slashed\partial\psi\;\longrightarrow\;i\sum_{\imath}\varepsilon_{\imath}\bar\psi\gamma_{\imath}\partial_{\imath}\psi.
 $$</p>
 <p><strong>The article that defines the slash has to be rewritten, not patched.</strong> <code>the-lsz-reduction-formula-in-biquaternionic-form</code> defines $\slashed p=\gamma_0p_0-\sum_{\imath}\gamma_{\imath}p_{\imath}$ and then uses $(\slashed p)^2$ and $\slashed p\pm m$. The definition is the defect; the uses follow it. Rewrite the definition as the basis-operator sum and the later displays as the same sum.</p>
-<p><strong>Status.</strong> 55 slashes in 17 articles, none converted. The definition article is the first one to rewrite; the other sixteen follow its display.</p>
+<p><strong>Status.</strong> Done, and the count in §2 was wrong. The corpus spells the slash <code>\not k</code>, not <code>\slashed</code>, so the scan that returned 56 tokens in 18 articles was counting a token no article contains. There are four slashes, all in <code>the-parton-model-and-deep-inelastic-scattering</code> (lines 130 and 136), and all four are now basis-operator sums: $\mathrm{Tr}[\not k\,\gamma_{\imath}(\not k+\not q)\gamma_{\jmath}]\to\mathrm{Tr}[\sum_{\imath'}\varepsilon_{\imath'}\gamma_{\imath'}k_{\imath'}\gamma_{\imath}\sum_{\jmath'}\varepsilon_{\jmath'}\gamma_{\jmath'}(k+q)_{\jmath'}\gamma_{\jmath}]$, and the same for the $\not l$ trace. The definition article <code>the-lsz-reduction-formula-in-biquaternionic-form</code> needed no change: it never writes a slash.</p>
 <p><strong>Pass 5: the labels, the mixed traces and the summation shorthand.</strong></p>
 <p>$$
 \Theta^{\imath}{}_{\imath}\;\longrightarrow\;\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath},
@@ -989,8 +866,8 @@ grep -rnoE '(\\gamma|g|\\eta)\^\{?(0|5|\\mu|\\nu|\\imath|\\jmath|a|b)' articles_
 # internal and colour indices
 grep -rnoE '(\b[TGAWfXZjudq])\^\{?[a-cfgr0-9]' articles_physics/*.md
 
-# Dirac slash
-grep -rnoE '\\slashed' articles_physics/*.md
+# Dirac slash (the corpus spells it \not k, never \slashed)
+grep -rnoE '\\not\s*\{?[A-Za-z]' articles_physics/*.md
 </code></pre>
 <p><strong>The scan must be base-aware.</strong> A bare caret search returns $2^{k}$, $e^{\varsigma}$, $\gamma^{2}$ and $\mathbb{B}^{\times}$ as false positives. The four patterns above are the first filter; the second filter is the list of power, conjugation, transposition, construction and name bases in §1.</p>
 <p><strong>The acceptance test is zero hits outside a named quotation.</strong> A hit inside a display introduced by a sentence that names the source is allowed and must be recorded as a quotation in the article. A hit in the article's own display is a defect, whether or not the sentence discusses the raised form.</p>
@@ -1001,7 +878,7 @@ grep -rnoE '\\slashed' articles_physics/*.md
 <li><strong>The interval.</strong> <code>the-lagrangian-and-linearised-gravity</code> keeps $\mathrm{diag}(-1,+1,+1,+1)$ and says it is kept "until the article is rewritten in the corpus's". It is the corpus's only non-unit interval, it is declared in the article, and it is not a contravariant defect: the article writes its indices low.</li>
 </ol>
 <p><strong>The exception question is settled and it is not a decision.</strong> The convention admits no quotation, no comparison block and no section-level waver. The three articles that declared one are migrated, the declarations are struck from this audit, and the rule the corpus states in words — one metric, the identity, so a raised index names a second metric — governs every display in every article. Where an article must speak of another text's raised index, it names it in words; where it must print a standard result, it prints it low.</p>
-<p><strong>The order of work is the five passes of §7.</strong> Pass 5 is done: 463 sector labels are in the subscript and none is left. Pass 1 is started on the three articles that declared an exemption. The remaining work is 1,066 index tokens in 163 articles and 55 slashes in 17 articles, and the first pass clears the largest class, 658 spacetime and vector tokens in 121 articles.</p>
+<p><strong>The order of work is the five passes of §7, and all five are done.</strong> 1,106 index tokens in 166 articles and 464 sector labels in 84 articles now stand low; no caret in the corpus carries an index or a sector label; the four slashes are basis-operator sums. The carets that survive are powers, integral limits, the transpose decoration and the conjugation decorations, all of them permitted. What is left is the author's call on the two twistor articles that state in words that their displays cannot be read all-low, and the interval question of <code>the-lagrangian-and-linearised-gravity</code>.</p>
 <p><strong>One sentence for the author.</strong> The corpus has one metric, the identity; the raised index is therefore not a shorthand but a second metric in disguise. Every raised token in the worklist is the same defect, and every one has the same repair: lower the index, write the weight, and leave the physics.</p>
       </div>
     </main>

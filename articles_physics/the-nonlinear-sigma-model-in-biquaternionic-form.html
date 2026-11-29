@@ -207,21 +207,21 @@ THE PHYSICS, IN THE THREE CASES
 <p>The group-valued field carries two currents, and their properties are the algebra's own content in this construction.</p>
 <p><strong>The two currents.</strong> Define the right-invariant and left-invariant Maurer–Cartan forms</p>
 <p>$$
-j^R_{\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U ,
+j_{R,\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U ,
 \qquad
-j^L_{\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*} .
+j_{L,\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*} .
 $$</p>
-<p>Each is a one-form valued in the Lie algebra $\mathrm{SU}(2)$, because differentiating $\tilde Q^{*}\tilde Q = e_t$ gives $\overline{\partial/\partial R_{1,\imath}\,\tilde Q}\,\tilde Q + \tilde Q^{*}\partial/\partial R_{1,\imath}\,\tilde Q=0$, so $j^R_{\imath}$ is anti-Hermitian and scalar-free. The Lagrangian is built from $j^R_{\imath}$,</p>
+<p>Each is a one-form valued in the Lie algebra $\mathrm{SU}(2)$, because differentiating $\tilde Q^{*}\tilde Q = e_t$ gives $\overline{\partial/\partial R_{1,\imath}\,\tilde Q}\,\tilde Q + \tilde Q^{*}\partial/\partial R_{1,\imath}\,\tilde Q=0$, so $j_{R,\imath}$ is anti-Hermitian and scalar-free. The Lagrangian is built from $j_{R,\imath}$,</p>
 <p>$$
-\mathcal{L}_2 = -\frac{f^2}{2}\,\mathrm{Sc}\!\left(\overline{j^R_{\imath}}\,j^R_{\imath}\right),
+\mathcal{L}_2 = -\frac{f^2}{2}\,\mathrm{Sc}\!\left(\overline{j_{R,\imath}}\,j_{R,\imath}\right),
 $$</p>
 <p>and the <strong>global symmetry</strong> is the left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$ under which</p>
 <p>$$
-j^R_{\imath} \;\longmapsto\; \sum_{R}\varepsilon_{R}g_{R}\,j_{R,\imath}\,g_R^{*},
+j_{R,\imath} \;\longmapsto\; \sum_{R}\varepsilon_{R}g_{R}\,j_{R,\imath}\,g_R^{*},
 \qquad
-j^L_{\imath} \;\longmapsto\; \sum_{L}\varepsilon_{L}g_{L}\,j_{L,\imath}\,g_L^{*},
+j_{L,\imath} \;\longmapsto\; \sum_{L}\varepsilon_{L}g_{L}\,j_{L,\imath}\,g_L^{*},
 $$</p>
-<p>so that $j^R_{\imath}$ is a singlet of $SU(2)_L$ and transforms in the adjoint of $SU(2)_R$, and conversely for $j^L_{\imath}$. The two commuting Noether currents are therefore the two adjoint currents of the chiral group $SU(2)_L\times SU(2)_R$, and their diagonal sum is the vector current of the unbroken $SU(2)_V$.</p>
+<p>so that $j_{R,\imath}$ is a singlet of $SU(2)_L$ and transforms in the adjoint of $SU(2)_R$, and conversely for $j_{L,\imath}$. The two commuting Noether currents are therefore the two adjoint currents of the chiral group $SU(2)_L\times SU(2)_R$, and their diagonal sum is the vector current of the unbroken $SU(2)_V$.</p>
 <p><strong>Flatness.</strong> The Maurer–Cartan form is flat: it satisfies the zero-curvature equation</p>
 <p>$$
 \boxed{\;\partial/\partial R_{1,\imath} j_{\jmath} - \partial/\partial R_{1,\jmath} j_{\imath} + \left[j_{\imath}, j_{\jmath}\right] = 0\;}
@@ -293,7 +293,7 @@ $$</p>
 \boxed{\;\mathcal{L}_2 = -\frac{f^2}{2}\,\mathrm{Sc}\!\left(\overline{\partial/\partial R_{1,\imath}\,\tilde U}\,\partial/\partial R_{1,\imath}\,\tilde U\right)
 = \frac12\left[\sum_a\big((\partial/\partial r'_t\pi_a)^2-(\vec\nabla_\Phi\pi_a)^2\big)\right] + O(\pi^4)\;},
 $$</p>
-<p>with the invariant metric $ds^2 = \frac12\mathrm{Sc}(\overline{\tilde U^{*}d\tilde U}\tilde U^{*}d\tilde U)$ the same object. It is invariant under the global left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$, whose diagonal is the unbroken subgroup and whose axial directions are the broken ones, and the Maurer–Cartan form $j^R_{\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$ is flat,</p>
+<p>with the invariant metric $ds^2 = \frac12\mathrm{Sc}(\overline{\tilde U^{*}d\tilde U}\tilde U^{*}d\tilde U)$ the same object. It is invariant under the global left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$, whose diagonal is the unbroken subgroup and whose axial directions are the broken ones, and the Maurer–Cartan form $j_{R,\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$ is flat,</p>
 <p>$$
 \partial/\partial R_{1,\imath} j_{\jmath} - \partial/\partial R_{1,\jmath} j_{\imath} + \left[j_{\imath},j_{\jmath}\right] = 0 .
 $$</p>
@@ -357,7 +357,7 @@ $$</p>
 <td>Radial and Goldstone components; $f = \sqrt2 v_0$</td>
 </tr>
 <tr>
-<td>$j^R_{\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$, $j^L_{\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*}$</td>
+<td>$j_{R,\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U$, $j_{L,\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*}$</td>
 <td>Maurer–Cartan currents</td>
 </tr>
 <tr>

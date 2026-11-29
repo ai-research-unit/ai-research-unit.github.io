@@ -94,7 +94,7 @@ $$</p>
 <p><strong>The generators.</strong> Two sets, and the difference between them is one factor of $i$ and one rescaling. $G_{a}$, $a=1,\dots,15$, are the printed arrays of the boson block — the twelve planes $A_{\imath\jmath}$ and $iS_{\imath\jmath}$ and the three diagonal directions $M_{j}=E_{jj}-E_{tt}$ — taken anti-Hermitian, $G_{a}^{\dagger}=-G_{a}$ and $\operatorname{tr}G_{a}=0$, with the vacuum direction $iD=i\sum_{j}M_{j}$ their sum and not a sixteenth array. $t_{a}$ are the normalised Hermitian generators of §<em>The Normalisation</em>, $t_{a}=iG_{a}/2$ for the twelve planes, $t_{j}=-A_{j}/\sqrt{8}$ for the three diagonal directions with $A_{j}=\sum_{k}M_{k}-2M_{j}$ (the printed generator there is $iA_{j}$, so the minus is the factor $i$ of the convention folded in), and $t_{15}=i(iD)/\sqrt{24}=-D/\sqrt{24}$, so that $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ and every $t_{a}$ is Hermitian. <strong>The action is written in $t_{a}$</strong>; the printed $G_{a}$ are what the count, the trace norms and the commutation table are computed from. The cell names are the grid's, and <em>Classification of the Bosons</em> fixes them.</p>
 <p><strong>The bracket.</strong> $[G_{a},G_{b}]=\sum_{c}f_{abc}G_{c}$ in the printed basis, and $[t_{a},t_{b}]=i\sum_{c}F_{cab}t_{c}$ in the Hermitian one, with</p>
 <p>$$
-F^{c}{}_{ab}=\sqrt{\frac{n_{c}}{2\,n_{a}n_{b}}}\;f^{c}{}_{ab},\qquad
+F_{cab}=\sqrt{\frac{n_{c}}{2\,n_{a}n_{b}}}\;f_{cab},\qquad
 t_{a}=\frac{iG_{a}}{\sqrt{2\,n_{a}}},\qquad
 n_{a}:=\operatorname{tr}\bigl(G_{a}^{\dagger}G_{a}\bigr)=2\ \text{(all fifteen)},\qquad
 n_{15}=\operatorname{tr}\bigl(D^{2}\bigr)=12\ \text{(the vacuum direction, not one of the fifteen)} .
@@ -463,14 +463,14 @@ $$</p>
 </tr>
 <tr>
 <td>$[A_{tx},A_{ty}]=-A_{xy}$ in both bases</td>
-<td>$f=-1$, $F^{c}_{\ ab}=-\tfrac12$</td>
+<td>$f=-1$, $F_{cab}=-\tfrac12$</td>
 </tr>
 <tr>
 <td>$[iD,A_{tx}]=-4iS_{tx}$ in both bases</td>
-<td>$f=-4$, $F^{c}_{\ ab}=-4/\sqrt{24}=-0.8165$</td>
+<td>$f=-4$, $F_{cab}=-4/\sqrt{24}=-0.8165$</td>
 </tr>
 <tr>
-<td>$F^{c}_{\ ab}$ against $\sqrt{n_{c}/2n_{a}n_{b}}\,f^{c}_{\ ab}$, every bracket</td>
+<td>$F_{cab}$ against $\sqrt{n_{c}/2n_{a}n_{b}}\,f_{cab}$, every bracket</td>
 <td>worst error $0$</td>
 </tr>
 </tbody>

@@ -74,7 +74,7 @@
 <p><strong>The claim.</strong> The strong interaction contributes one row to the forty-seven: a single monomial with one coupling, one colour structure and a sum over six flavours and three colours folded inside it. The eight generators enter the row through the matrix $T_a$, the three colours through the trace that multiplies it, and the coupling is the same for every quark. Nothing in the row depends on which flavour carries the colour.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\bar q_f\gamma_\mu T^a q_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
+\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\bar q_f\gamma_\mu T_{a} q_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
 $$</p>
 <p><strong>Why one row and not eighteen.</strong> A reader who multiplies six flavours by three colours and expects eighteen terms is counting the components of the sum. The piece is the monomial, and the sums over flavour and colour are inside it. The convention that makes the sum one piece is the first of the four in <a href="the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html">The Census Rule</a>, and it is what keeps the count finite.</p>
 <p><strong>The standing.</strong> The piece is standard, and the corpus's own treatment of the colour factor is in <a href="the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon, an Octet Outside the Biquaternion Algebra</a>. What this article adds is its place in the census: one row, one constant, and the reasons the row cannot be split.</p>
@@ -115,7 +115,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The algebra of the generators.</strong> $[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$ and $\mathrm{tr}(T^aT^b)=\tfrac12\delta_{ab}$. The first is what makes the gluon self-interactions; the second is what makes the colour factor of a quark leg $C_F=\tfrac43$. Both are properties of the representation and neither is a parameter of the list.</p>
+<p><strong>The algebra of the generators.</strong> $[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$ and $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$. The first is what makes the gluon self-interactions; the second is what makes the colour factor of a quark leg $C_F=\tfrac43$. Both are properties of the representation and neither is a parameter of the list.</p>
 <p><strong>Why the coupling is one number.</strong> Colour is unbroken: the vacuum carries no colour, so every colour index is treated the same way and the coefficient cannot depend on it. Flavour is a symmetry of the gauge interaction: the gluon couples to the colour current and not to the flavour index, so the coefficient cannot depend on $f$. One coefficient for the whole row is the statement that $\mathrm{SU}(3)_c$ is unbroken and flavour-blind.</p>
 <h2 id="the-vertex-and-the-colour-factor">The Vertex and the Colour Factor</h2>
 <p><strong>The Feynman rule.</strong> For a gluon of colour $a$, momentum $p$ and Lorentz index $\mu$ attached to a quark line,</p>
@@ -124,7 +124,7 @@ $$</p>
 $$</p>
 <p><strong>The colour factor of a quark leg.</strong> Contracting two generators gives</p>
 <p>$$
-\sum_{a}\varepsilon_{a}\sum_{a} T_{a,\alpha\beta}T^a_{\beta\gamma}=C_F\,\delta_{\alpha\gamma},\qquad C_F=\frac{N_c^2-1}{2N_c}=\frac{4}{3},
+\sum_{a}\varepsilon_{a}T_{a,\alpha\beta}T_{a,\beta\gamma}=C_F\,\delta_{\alpha\gamma},\qquad C_F=\frac{N_c^2-1}{2N_c}=\frac{4}{3},
 $$</p>
 <p>which is the number that multiplies every quark-line colour trace. It is a rational number fixed by $N_c=3$ and not a measurement.</p>
 <p><strong>Why the gluon does not couple to leptons.</strong> The lepton fields are colour singlets, so $T_a q$ has no lepton analogue: the generator acts as zero on a singlet. The absence is the statement that the leptons carry no colour, and it is why the QCD row is built from quarks alone.</p>
@@ -164,8 +164,8 @@ $$</p>
 <td>The eight gluon fields, $a=1,\dots,8$</td>
 </tr>
 <tr>
-<td>$T^a$</td>
-<td>The colour generators $\tfrac12\lambda^a$</td>
+<td>$T_{a}$</td>
+<td>The colour generators $\tfrac12\lambda_{a}$</td>
 </tr>
 <tr>
 <td>$N_c$</td>
