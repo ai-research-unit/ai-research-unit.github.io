@@ -70,14 +70,14 @@
     <main class="article">
       <div class="article-body">
         <h1 id="audit-the-math1-instanton-two-factors-that-are-wrong-and-one-that-is-not"><strong>Audit: The $\mathrm{SU}(4)$ Instanton — Two Factors That Are Wrong and One That Is Not</strong></h1>
-<p><em>Status of this file.</em> <strong>A review, not an edit.</strong> No article was modified. Every number below was recomputed from the article's own inputs, $g_4^{2}(M_X)=0.730$, $\alpha_4(M_X)=0.0581$ and $\alpha_4(M_C)=1/17.31$.</p>
+<p><em>Status of this file.</em> <strong>A review, not an edit.</strong> No article was modified. Every number below was recomputed from the article's own inputs, $g_4^{2}(M_X)=0.730$, $\alpha_4(M_X)=0.0581$ and $\alpha_4(M_{\mathrm{VR}})=1/17.31$.</p>
 <p><em>What the file is for.</em> It records what the posted review of <code>articles_physics/the-su4-instanton-a-matrix-transcription-outside-the-algebra.md</code> got right, what it got wrong, and what it missed. <strong>The review recommends one "must fix" and gets the physics of that fix wrong; it endorses the one paragraph that carries an error; and its one proposed derivation is arithmetically off by three.</strong></p>
 <p><em>The reader's contract, in five lines.</em></p>
 <ol>
 <li><strong>The review's "must fix" would entrench an error.</strong> The article says $\theta_4$ is physical <em>because</em> the content is anomaly-free. It is not physical: the content is massless and the axial rotation removes it. The review repeats the article's claim in clearer words, which makes it worse.</li>
 <li><strong>The review praises the one paragraph that is wrong.</strong> The $\theta$ term's coefficient is off by a factor of two, and the article's two integrality displays cannot both hold — they differ by $g^{2}/2$, not by $2$.</li>
 <li><strong>The review's proposed derivation of $4N-5$ gives $8$, not $11$.</strong> The number $11$ in the article is right; the derivation offered for it is wrong, and so is the article's own sentence justifying it.</li>
-<li><strong>One error the review missed and one it caught partially.</strong> The standard embedding is not the maximal one; and $S(M_C)$ is $108.7$ or $108.8$, not $108.6$.</li>
+<li><strong>One error the review missed and one it caught partially.</strong> The standard embedding is not the maximal one; and $S(M_{\mathrm{VR}})$ is $108.7$ or $108.8$, not $108.6$.</li>
 <li><strong>Nothing is applied without the author's decision.</strong> §8 lists the four decisions.</li>
 </ol>
 <h2 id="1-the-verdict">1. The Verdict</h2>
@@ -103,7 +103,7 @@
 <td>correct</td>
 </tr>
 <tr>
-<td>$\rho_{\mathrm{inst}}\lesssim1/M_C$</td>
+<td>$\rho_{\mathrm{inst}}\lesssim1/M_{\mathrm{VR}}$</td>
 <td>correct, and correctly argued</td>
 </tr>
 <tr>
@@ -119,8 +119,8 @@
 <td><strong>off by a factor of two</strong></td>
 </tr>
 <tr>
-<td>$S(M_C)=108.6$</td>
-<td><strong>wrong: $108.7$ with the article's own $\alpha_4(M_C)$, $108.8$ with the corrected running</strong></td>
+<td>$S(M_{\mathrm{VR}})=108.6$</td>
+<td><strong>wrong: $108.7$ with the article's own $\alpha_4(M_{\mathrm{VR}})$, $108.8$ with the corrected running</strong></td>
 </tr>
 <tr>
 <td>"the standard one is the maximal embedding"</td>
@@ -229,11 +229,11 @@ $$</p>
 $$</p>
 <p><strong>The last is the principal (irreducible) embedding, and it is the one the word "maximal" describes.</strong> The BPST solution uses the first. <strong>So the article's sentence names the wrong class</strong>, and its moduli table is the block-embedding table.</p>
 <p><strong>The review's physics point here is right and worth keeping</strong>: the <em>action</em> is embedding-independent at unit winding — it is $8\pi^{2}|n|/g^{2}$ and knows nothing but $n$ — while the <em>moduli count and the fluctuation spectrum</em> are not. The article's "the article's claim does not depend on which is chosen" should become "the action and the topological charge do not depend on which is chosen; the table above is the block embedding's".</p>
-<h2 id="6-finding-five-math118">6. Finding Five: $S(M_C)$</h2>
-<p><strong>The article quotes $S(M_C)=2\pi/0.0578=108.6$.</strong> Two problems, and the review found the first.</p>
+<h2 id="6-finding-five-math118">6. Finding Five: $S(M_{\mathrm{VR}})$</h2>
+<p><strong>The article quotes $S(M_{\mathrm{VR}})=2\pi/0.0578=108.6$.</strong> Two problems, and the review found the first.</p>
 <ul>
 <li>$2\pi/0.0578=108.71$, so the entry should be $108.7$, not $108.6$. The article's "half a unit larger" is then $0.55$, which the sentence's own arithmetic supports.</li>
-<li><strong>With the corrected running the coupling is $\alpha_4(M_C)=1/17.31=0.05776$, giving $S(M_C)=108.78$.</strong> So the value is $108.8$ and the difference is $0.62$ — "six tenths larger", not "half".</li>
+<li><strong>With the corrected running the coupling is $\alpha_4(M_{\mathrm{VR}})=1/17.31=0.05776$, giving $S(M_{\mathrm{VR}})=108.78$.</strong> So the value is $108.8$ and the difference is $0.62$ — "six tenths larger", not "half".</li>
 </ul>
 <p><strong>Both fixes are one digit each.</strong> The conclusion — the suppression is the same to two significant figures across the phase — is unaffected.</p>
 <h2 id="7-what-the-review-got-right">7. What the Review Got Right</h2>
@@ -247,7 +247,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$S(M_C)$ inconsistency</td>
+<td>$S(M_{\mathrm{VR}})$ inconsistency</td>
 <td>right, and the corrected running makes it worse than the review knew</td>
 </tr>
 <tr>
@@ -285,16 +285,16 @@ $$</p>
 <p><strong>One finding of physics, one of normalisation, three of arithmetic, and one of terminology. Nothing applied.</strong></p>
 <p><strong>The order.</strong></p>
 <ol>
-<li><strong>§<em>$\theta_4$ and the Questions It Raises</em>.</strong> Replace the anomaly paragraph with the two-anomaly statement of §2.1, and the "physical rather than removable" conclusion with "redundant above $M_C$ because the fermions are massless, with $\bar\theta_4=\theta_4+\arg\det m$ and $m=0$".</li>
+<li><strong>§<em>$\theta_4$ and the Questions It Raises</em>.</strong> Replace the anomaly paragraph with the two-anomaly statement of §2.1, and the "physical rather than removable" conclusion with "redundant above $M_{\mathrm{VR}}$ because the fermions are massless, with $\bar\theta_4=\theta_4+\arg\det m$ and $m=0$".</li>
 <li><strong>§<em>The Topological Term</em> and §<em>The Checks</em>.</strong> $g^{2}/32\pi^{2}\operatorname{tr}\to g^{2}/16\pi^{2}\operatorname{tr}$; the second display becomes $g^{2}/32\pi^{2}\int F_{a}\tilde F_{a}$; the checks row corrected.</li>
 <li><strong>The introduction, the box and the summary.</strong> "a free parameter of the model" → "a parameter the phase renders redundant"; the summary's "physical because the content is anomaly-free" → the corrected statement.</li>
 <li><strong>§<em>The Moduli</em>.</strong> $4N-5$ kept, the justification corrected per §4; "maximal embedding" → the block embedding $4=2\oplus1\oplus1$, with the scope clause of §5.</li>
-<li><strong>The three minor numbers.</strong> $S(M_C)=108.8$ and "six tenths"; "the largest dimensionless number in the coupling block"; $e^{2\pi in}=1$.</li>
+<li><strong>The three minor numbers.</strong> $S(M_{\mathrm{VR}})=108.8$ and "six tenths"; "the largest dimensionless number in the coupling block"; $e^{2\pi in}=1$.</li>
 <li><strong>§<em>The Action and Its Size</em>.</strong> The representative-choice qualifier on "three of the fifteen".</li>
 </ol>
 <p><strong>The decisions.</strong></p>
 <ul>
-<li><strong>D1. The $\theta_4$ status.</strong> Accept that $\theta_4$ is redundant above $M_C$, or keep "physical" and defend it. <strong>The audit recommends acceptance</strong>: the content is massless by the model's own choice, the axial anomaly is nonzero, and the corpus's instanton article already lists "its relation to the $\theta$-angle" as untreated. <strong>This is the one change that alters the article's thesis</strong>, so it is the author's call and not a proofreading fix.</li>
+<li><strong>D1. The $\theta_4$ status.</strong> Accept that $\theta_4$ is redundant above $M_{\mathrm{VR}}$, or keep "physical" and defend it. <strong>The audit recommends acceptance</strong>: the content is massless by the model's own choice, the axial anomaly is nonzero, and the corpus's instanton article already lists "its relation to the $\theta$-angle" as untreated. <strong>This is the one change that alters the article's thesis</strong>, so it is the author's call and not a proofreading fix.</li>
 <li><strong>D2. The $\theta$ normalisation.</strong> Correct to $g^{2}/16\pi^{2}\operatorname{tr}$, or keep the displays and drop the $2\pi$ period. <strong>The audit recommends the correction</strong>: it restores the period the article already claims and matches the EDM article's convention.</li>
 <li><strong>D3. The $4N-5$ justification.</strong> Replace with the "standard count, five removed" form, or leave the sentence. <strong>The audit recommends replacing</strong>, because the current sentence is the only unsupported derivation in an article that is otherwise careful about what it derives.</li>
 <li><strong>D4. The minor items.</strong> Apply or defer.</li>
@@ -322,15 +322,15 @@ $$</p>
 <td>$1.06\times10^{-47}$</td>
 </tr>
 <tr>
-<td>$1/\alpha_4(M_C)$ from $b_0=\tfrac{26}{3}$</td>
+<td>$1/\alpha_4(M_{\mathrm{VR}})$ from $b_0=\tfrac{26}{3}$</td>
 <td>$17.31$</td>
 </tr>
 <tr>
-<td>$S(M_C)$ from $\alpha_4(M_C)=0.05776$</td>
+<td>$S(M_{\mathrm{VR}})$ from $\alpha_4(M_{\mathrm{VR}})=0.05776$</td>
 <td>$108.78$</td>
 </tr>
 <tr>
-<td>$S(M_C)$ from the article's $0.0578$</td>
+<td>$S(M_{\mathrm{VR}})$ from the article's $0.0578$</td>
 <td>$108.71$</td>
 </tr>
 <tr>

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Loop Cut Alone, the Amplitude That Varies Slowly, and the Ledger That Does Not Move — Biquaternion Universe</title>
+  <meta name="description" content="The claim. This category is Case of the section The Particular Cases and Approximations: the loop coordinate is cut and the velocity coordinate is kept.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move"><strong>Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Loop Cut Alone, the Amplitude That Varies Slowly, and the Ledger That Does Not Move</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> This category is Case $2$ of the section <em>The Particular Cases and Approximations</em>: the loop coordinate is cut and the velocity coordinate is kept. The complete Lagrangian becomes its own tree value — every one of the forty-nine rows survives, with every coefficient at its tree value, and what is struck is the sum of loop corrections that no row of the display contains. The result is relativistic classical field theory: Maxwell and Yang–Mills, Proca, the Dirac equation read as a classical spinning particle, a Klein–Gordon equation, and the classical mechanics that follows from each.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\begin{aligned}
+&amp;\text{rows: } 49\to49 &amp;&amp;\text{the loop is struck and no row is}\\
+&amp;\text{parameters: } 19\to19 &amp;&amp;\text{cutting a correction adds and removes nothing}\\
+&amp;\text{error: } \alpha/\pi,\ \alpha_s/\pi &amp;&amp;\text{the size of the first loop that is dropped}\\
+&amp;\text{truncation: } \epsilon=1/(2\pi\nu_\Phi L) &amp;&amp;\text{an inverse length, not a constant}
+\end{aligned}
+\;}
+$$</p>
+<p><strong>The difficulty, and it is the reason this article exists.</strong> Case $2$ is written $\hbar\to0$ throughout the section, and <strong>this corpus cannot perform that operation</strong>, because the algebra carries no $\hbar$ to set to zero: the constant enters only where an element is identified with a quantity. The section's own article on the passage — <a href="the-non-quantum-limit-of-the-biquaternion-model.html">The Non-Quantum Limit of the Biquaternion Model</a> — shows that a limit on $\hbar$ at fixed mass is a limit on $1/\nu_m$, which <strong>deepens</strong> the mass term instead of removing it, and that at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. <strong>So the lattice's coordinate and the corpus's operation are not the same thing</strong>, and the placement of this category is only honest if the difference is stated.</p>
+<p><strong>The reconciliation in one sentence.</strong> The cut is made on the <strong>amplitude's gradient</strong> and not on a constant: a state written as an amplitude and a phase carries one dimensionless number, $\epsilon=1/(2\pi\nu_\Phi L)$ with $L$ the length over which the amplitude varies, and when $\epsilon$ is small the phase obeys the Hamilton–Jacobi equation alone while the amplitude obeys a transport equation. <strong>That is Case $2$ executed on solutions rather than on the Lagrangian's coefficients</strong>, and it is the corpus's answer to a coordinate it cannot move directly.</p>
+<p><strong>What the article does.</strong> It places the category in the lattice and names the four quadrants (§<em>The Corner and the Category</em>). It says what the loop cut does and does not remove, and why the corner is not the free layer (§<em>What the Loop Cut Removes, and What It Does Not</em>). It states why the cut falls on the gradient rather than on $\hbar$ (§<em>Why the Cut Is Not on $\hbar$</em>). It gives the ledger, and the ledger is the article's central result because <strong>it does not move</strong> (§<em>The Ledger That Does Not Move</em>). It reports what the corpus derives and what it admits it adds (§<em>The Speed Is Derived and the Mass Is Added</em>). It says what the category cannot do (§<em>What the Category Cannot Do</em>). It states the two error bars and why they are two (§<em>Two Error Bars and Two Coordinates</em>). And it places the corners that appear <em>inside</em> the category (§<em>The Corners Inside It</em>).</p>
+<h2 id="the-corner-and-the-category">The Corner and the Category</h2>
+<p><strong>The four categories that share the pair of coordinates are the four quadrants of one plane, and this one is the quadrant with the loop cut.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$\hbar$ kept</th>
+<th>$\hbar\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v/c$ kept</td>
+<td><em>Relativistic Quantum Theory</em>, Case $1$</td>
+<td><strong>this category</strong>, Case $2$</td>
+</tr>
+<tr>
+<td>$v/c\to0$</td>
+<td><em>Non Relativistic Approximation of Quantum Theory</em>, Case $4$</td>
+<td><em>Non Relativistic Non Quantum Approximation</em>, Case $3$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two checks that fix the row and the column.</strong></p>
+<p><em>The row.</em> No article here sets $v/c$ to zero as a definition. The Dirac equation is kept with $\gamma^0$ and $\gamma^i$ on the same footing, the Proca equation is kept with its four-vector, and the fluid articles keep the relativistic transport. A category that had cut the velocity would begin with the Pauli equation rather than end at it.</p>
+<p><em>The column.</em> Every result is at tree order. The anomalous moment is <strong>zero</strong> here against $1.1597\times10^{-3}$ measured, the couplings are constants rather than functions of scale, and the $h\to\gamma\gamma$ amplitude is exactly zero. <strong>The absence of these three is the column's signature</strong>, and no velocity cut produces it.</p>
+<p><strong>The corner and the category are not the same object, and the difference is the one the section has already taught.</strong> <a href="classical-relativity-the-corner-with-no-quanta.html">Classical Relativity: The Corner with No Quanta</a> writes Case $2$ of the <strong>whole display</strong>: all forty-nine rows, twelve fermions, four vectors, one scalar. <strong>This category takes one carrier at a time</strong> — a section for spin $1$, a section for spin $\tfrac12$, a section for spin $0$ — exactly as <em>Relativistic Quantum Theory</em> does. <strong>So the relation between the corner article and this one is the relation between the display and one of its carriers</strong>, and the pair of articles for Case $1$ has the same shape: a placement in <em>Generalities</em> and a ledger in <em>Particular Cases and Approximations</em>.</p>
+<p><strong>A reader should therefore not look here for the $W$ and the $Z$.</strong> They are in the corner article, which is the Case-$2$ statement about the display. <strong>They are absent here for the reason they are absent in the quantum case</strong>: the category carries an abelian charge on one field, and the non-abelian carriers belong to the display.</p>
+<h2 id="what-the-loop-cut-removes-and-what-it-does-not">What the Loop Cut Removes, and What It Does Not</h2>
+<p><strong>The cut is on a sum that is not a list of rows, and this is the sharpest statement in the corner article.</strong> Write the display as its tree value plus the loop corrections, then strike the second term:</p>
+<p>$$
+\mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\hbar^{n}\mathcal L_n
+\;\xrightarrow{\ \hbar\to0\ }\;
+\mathcal L_{\mathrm{class}}=\mathcal L^{(4)} .
+$$</p>
+<p><strong>No term of $\mathcal L_n$ is a row of the census.</strong> A loop correction changes a <em>coefficient</em> — $g-2$, a beta function, an amplitude that vanishes at tree level — and a coefficient is not a piece of the Lagrangian. <strong>So the cut removes no row, and the display below the arrow is the full forty-nine.</strong></p>
+<p><strong>Four things a reader expects to lose and does not.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Kept</th>
+<th>Because</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lorentz invariance</td>
+<td>$v/c$ has not moved</td>
+</tr>
+<tr>
+<td>spin and its precession</td>
+<td>the BMT equation is a tree-level equation, and Thomas precession is a tree-level kinematic effect</td>
+</tr>
+<tr>
+<td>antiparticles</td>
+<td>$v/c$ has not moved, so the Dirac sea and pair creation remain</td>
+</tr>
+<tr>
+<td><strong>the interaction</strong></td>
+<td>every vertex of the display is a tree-level vertex</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fourth is the one that separates this corner from the free layer, and the separation is easy to get wrong.</strong> <a href="the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging</a> reaches <em>Biquaternion Universe Force-Free</em> by taking the couplings to zero along a ray, and that is a <strong>specialisation</strong>: parameters move and the charge decouples. <strong>Case $2$ is an expansion: no parameter moves and nothing decouples.</strong> The two operations compose without commuting in content — the free layer at tree level is a legitimate further corner, but it is not this one.</p>
+<p><strong>A consequence worth stating because it corrects a common expectation.</strong> It is usual to describe a classical limit as "no decays". <strong>That is false here.</strong> A tree-level decay is a classical process in this sense, and its width is computable in the corner: the $W$, the $Z$, the $h$ and the $t$ all decay at tree level and those widths are in. <strong>What the corner cannot produce is a width that exists only because of a loop</strong> — the photon's, the gluon's, the neutrino's in the massless limit, and the whole $h\to\gamma\gamma$ channel.</p>
+<h2 id="why-the-cut-is-not-on-math46">Why the Cut Is Not on $\hbar$</h2>
+<p><strong>The algebra contains no $\hbar$, and the argument is three rows long.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Where $\hbar/2\pi$ appears</th>
+<th>With the algebra's numbers</th>
+<th>What a limit on it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the mass term</td>
+<td>$\nu_m=mc/h$, $\;-\langle\tilde\Upsilon_\Phi\rangle_\natural=4\pi^2\nu_m^2$</td>
+<td>$\nu_m\to\infty$: the mass term diverges</td>
+</tr>
+<tr>
+<td>the phase</td>
+<td>$S_{\tilde\Xi}/h=\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^{\natural})$</td>
+<td>a pure number; nothing left to move</td>
+</tr>
+<tr>
+<td>the bracket</td>
+<td>$[x,p]=i\hbar/2\pi$</td>
+<td>it vanishes, giving the Poisson bracket</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The three rows do not agree, and that is the whole argument.</strong> The third is the classical result one wants; the first is its opposite, since $\Box_\Phi-4\pi^2\nu_m^2$ stiffens until propagation is suppressed. <strong>One knob cannot deliver both</strong>, so the naive $\hbar\to0$ is not the operation the section's coordinate names.</p>
+<p><strong>What the corpus does instead is state the smallness as a gradient.</strong> The two inequalities are the truncation, and they are stated separately because they do different work:</p>
+<p>$$
+\frac{\lvert\vec\nabla_\Phi\ln A\rvert}{2\pi\nu_\Phi}\sim\epsilon,
+\qquad
+\frac{1}{4\pi^{2}\nu_\Phi^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert\sim\epsilon^{2}.
+$$</p>
+<p><strong>The first drops the quantum term from the momentum; the second drops the quantum potential from the Hamilton–Jacobi equation.</strong> Both are needed, and the corpus states them separately in every article of the category rather than once for all.</p>
+<p><strong>Two distinctions follow, and a reader who conflates them will mis-size the error.</strong></p>
+<p><strong>The limit is not the approximation.</strong> The limit says which equations survive as $\epsilon\to0$; the approximation says how much of the discarded term is put back and what the putting back costs. <strong>A limit has a discarded term that is not bounded; an approximation has a remainder of order $\epsilon^{N+1}$ on a region.</strong></p>
+<p><strong>The approximation needs a domain and the limit does not</strong>, because the truncated equation holds on a region of a solution and never on the whole solution: the ratio $\epsilon^{2}\lvert x^{2}/4\sigma^{2}-\tfrac12\rvert$ reaches one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$.</p>
+<p><strong>And the classicality length is $\epsilon$'s, not the mass length's.</strong> The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(mc)&lt;\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. <strong>The two lengths differ by $1/(\gamma\beta)$, which is $99.995$ at the working point</strong> — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $3.86\times10^{-13}\ \mathrm{m}$ where the corpus puts it at $3.86\times10^{-11}\ \mathrm{m}$.</p>
+<p><strong>The consequence for the lattice is exact and worth writing plainly: this section's coordinate is named $\hbar\to0$ but the category's operation is $\epsilon\to0$.</strong> The name is the coordinate; the operation is the corpus's realization of it. <strong>An article in this category that says "$\hbar\to0$" is using the coordinate's name, and one that says "$\epsilon\to0$" is naming what was computed</strong>, and both are correct.</p>
+<h2 id="the-ledger-that-does-not-move">The Ledger That Does Not Move</h2>
+<p><strong>This is the article's central result, and it is a statement about the whole section.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Kind of move</th>
+<th>Rows</th>
+<th>Parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>De-Gauging</td>
+<td>specialisation</td>
+<td>$49\to29$</td>
+<td>$19\to10$</td>
+</tr>
+<tr>
+<td>The Electromagnetic Projection</td>
+<td>specialisation</td>
+<td>$49\to20$</td>
+<td>$19\to10$</td>
+</tr>
+<tr>
+<td>Relativistic Quantum Theory</td>
+<td>restriction</td>
+<td>$49\to5$</td>
+<td>$19\to4$</td>
+</tr>
+<tr>
+<td><strong>This category</strong></td>
+<td><strong>expansion</strong></td>
+<td>$49\to49$</td>
+<td>$19\to19$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The three other moves all change the count and this one does not, and the reason is in the census's own definition.</strong> A parameter is a number a row is multiplied by; a row is a piece of the Lagrangian. <strong>Cutting a loop changes neither a row nor a multiplier</strong> — it changes what the multiplier <em>is</em> at the order computed. <strong>So the ℏ coordinate is the only one of the section's four moves that leaves no trace in the ledger.</strong></p>
+<p><strong>Two consequences, and both are useful.</strong></p>
+<p><strong>First, a ledger cannot tell the two categories apart.</strong> <em>Relativistic Quantum Theory</em> and this category have the <strong>same</strong> five rows in all — a curvature or kinetic per carrier, the scalar's kinetic, a fermion kinetic, a mass per carrier, and the vertex where the carrier is charged — and the <strong>same</strong> four parameters: three masses and the charge. <strong>An auditor counting rows and parameters would find Case $1$ and Case $2$ identical.</strong> The categories are distinguished by one act, the striking of the loop sum, and by nothing else that a count can see.</p>
+<p><strong>Second, the discriminator is the error bar and not the content, and this inverts the RQT article's diagnostic.</strong> For <em>Relativistic Quantum Theory</em> the discriminator against its neighbours was a <strong>row</strong>: the pair survives, so the category is not Case $4$. <strong>Here there is no row to point at</strong>, because all the rows survive either way. <strong>The discriminator is a number that is zero here and non-zero one quadrant over</strong>: $a_e=0$ against $1.1597\times10^{-3}$, the beta functions constant rather than running, the $h\to\gamma\gamma$ amplitude exactly absent. <strong>Case $2$ is the corner you detect by computing something and finding zero.</strong></p>
+<p><strong>One ledger difference does survive, and it is worth naming so it is not mistaken for an accident.</strong> The category's spin-$0$ block keeps <strong>the mass term alone</strong> as its potential, and the corpus states the reason as a rule: <em>a limit cannot admit a potential that the full action did not have, and the full action's potential is the mass term alone.</em> <strong>So the scalar here is free, and its self-couplings are absent</strong> — not because the loop cut removed them, but because they were never rows of the action the cut was applied to. <strong>A truncation is not a place to add a potential</strong>, and the article that derives this states it as the selection rule of the limit.</p>
+<h2 id="the-speed-is-derived-and-the-mass-is-added">The Speed Is Derived and the Mass Is Added</h2>
+<p><strong>The category's constants are not all of one kind, and the corpus is unusually explicit about which is which.</strong></p>
+<p><strong>The speed is derived, and the derivation is algebraic.</strong> <a href="the-light-cone-as-the-biquaternion-zero-divisor-cone.html">The Light Cone as the Biquaternion Zero-Divisor Cone</a> shows that the set on which the biquaternion norm vanishes is the light cone of the material sector, and that the propagation speed is $c$ <strong>in every inertial frame, from the multiplicativity of the norm</strong>. <strong>So $c$ is not a parameter of this category and not even a unit it assumes</strong>: it is a consequence of the algebra's norm, and it arrives with the cone.</p>
+<p><strong>The mass is added, and the corpus says so rather than deriving it.</strong> <a href="the-null-four-momentum.html">The Null Four-Momentum</a> draws the division at the outset: the cone <strong>marks</strong> the massless case, exactly and non-trivially, but <strong>the cone does not choose it</strong>. <strong>Masslessness is represented and is an input.</strong> The mass term is added to the action, and its constant is a number the framework does not produce.</p>
+<p><strong>Third, $\hbar$ does not appear at all.</strong> Not derived, not added, and not assumed: <strong>the algebra carries no element for it</strong>, and the constant enters only where an element is identified with a quantity. <strong>This is why the previous section's operation had to fall on a gradient</strong>, and it is why the category can be Case $2$ at all: a theory with no $\hbar$ in it is a theory in which the loop sum is not written down.</p>
+<p><strong>Stated as the ledger, therefore.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Constant</th>
+<th>Status here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$c$</td>
+<td><strong>derived</strong> from the multiplicativity of the norm</td>
+</tr>
+<tr>
+<td>$m$</td>
+<td><strong>added</strong>; an input the cone marks but does not choose</td>
+</tr>
+<tr>
+<td>$\hbar$</td>
+<td><strong>absent</strong>; the algebra has no element for it</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td><strong>inherited</strong> from the projection, primitive as in <em>Relativistic Quantum Theory</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A reader comparing this table with the quantum article's will find it nearly the same and differently justified.</strong> There, $h$ and $c$ were units rather than parameters, on the census's test that neither multiplies a row. <strong>Here the corpus can say something stronger about $c$</strong> — that it is not assumed at all — <strong>and something weaker about $\hbar$</strong>: not a unit, but a constant the algebra cannot represent.</p>
+<h2 id="what-the-category-cannot-do">What the Category Cannot Do</h2>
+<p><strong>Five refusals, and each is a named zero rather than an imprecision.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Cannot produce</th>
+<th>Its value here</th>
+<th>Its measured value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the anomalous moment $a_e$</td>
+<td>$0$</td>
+<td>$1.1597\times10^{-3}$</td>
+</tr>
+<tr>
+<td>running of a coupling</td>
+<td>none; couplings are constants</td>
+<td>$\alpha_s$ moves by $\sim9\%$ per decade</td>
+</tr>
+<tr>
+<td>$h\to\gamma\gamma$</td>
+<td>$0$</td>
+<td>$\mathrm{Br}\approx2.3\times10^{-3}$</td>
+</tr>
+<tr>
+<td>the Lamb shift</td>
+<td>$0$; $2s_{1/2}$ and $2p_{1/2}$ degenerate</td>
+<td>$1057.845\ \mathrm{MHz}$</td>
+</tr>
+<tr>
+<td>vacuum polarisation, hence screening</td>
+<td>none; $\alpha$ is a number</td>
+<td>the muon's hadronic and electroweak pieces</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The third and the fifth are structural and not numerical.</strong> No order of the category's own expansion produces the $h\to\gamma\gamma$ vertex, because the vertex exists only as a loop; and no order of it produces a screening charge, because screening is the vacuum's polarisation and the vacuum here has no pairs to polarise at the order computed. <strong>These are refusals of kind, not of accuracy</strong>, and the distinction is the same one the quantum article draws between an error bar and a scope.</p>
+<p><strong>Two refusals belong to a different list, since they are about the algebra and not about the loop.</strong></p>
+<p><strong>No interference between two rays.</strong> <a href="the-non-quantum-limit-of-the-biquaternion-model.html">The Non-Quantum Limit</a> makes the point in the corpus's own terms: the divide is placed in a <strong>count</strong> of partitions, not in the presence of a wave. <strong>A single ray is one partition carrying the excitation with no second to sort, and that is the classical class.</strong> A superposition of two rays is two partitions. <strong>So the limit removes the second partition and not the wave</strong>, and classical optics performs the same passage — which is why the mathematics alone does not settle it and the count does.</p>
+<p><strong>No sector in which the limit exists.</strong> The corpus states where the passage fails, and a reader should not assume the category is uniform across the algebra's sectors.</p>
+<h2 id="two-error-bars-and-two-coordinates">Two Error Bars and Two Coordinates</h2>
+<p><strong>The category carries two truncations, and they are independent.</strong></p>
+<p><strong>The loop cut's error is the size of the first loop dropped.</strong> For an electroweak observable it is $\mathcal O(\alpha/\pi)=2.3\times10^{-3}$; for a QCD observable $\mathcal O(\alpha_s/\pi)\approx3.8\%$. <strong>A process involving both is a $4\%$ calculation</strong>, and quoting $10^{-3}$ for it would be false. <strong>The category is therefore a $1\%$-level theory of the electroweak sector and a $4\%$-level theory of the strong sector</strong>, and the difference between those two sentences is the whole content of the budget.</p>
+<p><strong>The gradient cut's error is $\epsilon$, and it is an inverse length.</strong> It is set by the problem through $L$, the length over which the amplitude varies, and it is not a constant of nature.</p>
+<p><strong>The lattice's rule applies and gives the combination.</strong> Errors from independent coordinates add in quadrature; errors from one coordinate do not. <strong>$\epsilon$ and $\alpha/\pi$ are independent</strong> — one is a property of the state, the other a property of the theory — <strong>so a prediction carries both, and the larger dominates.</strong></p>
+<p><strong>And the radius of usability is a comparison, not a threshold.</strong> The corner is usable while the observable's loop correction is smaller than the effect being discussed: <strong>for a parity-violating asymmetry at tree level the correction is a few per cent and the corner is adequate; for a magnetic moment the correction is the entire signal and the corner is useless.</strong> That sentence is the error bar's operational form, and it is the one to quote.</p>
+<h2 id="the-corners-inside-it">The Corners Inside It</h2>
+<p><strong>A case that has cut nothing in the velocity cannot be uniform in content, and this category carries two of the section's other cases inside it — as neighbouring objects, beside the equations they derive from.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Inside this category</th>
+<th>Its case</th>
+<th>Where it sits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Pauli equation</td>
+<td>$3$ and $4$: the velocity cut</td>
+<td><em>Spin $\tfrac12$ origin</em>, in <em>The action</em> beside the Dirac equation</td>
+</tr>
+<tr>
+<td>Thomas precession and the BMT equation</td>
+<td>$5$: the adiabatic corner</td>
+<td><em>Spin $\tfrac12$ origin</em>, in <em>The applications</em></td>
+</tr>
+<tr>
+<td>the central scalar's classical dynamics</td>
+<td>$2$ itself, applied to a potential</td>
+<td><em>Spin $0$ origin</em>, in <em>The applications</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Each is a check in the discipline's sense</strong>, and the corpus's own device is to place it as a neighbouring object beside the equation it derives from: <strong>an independently known result, reproduced by a move the article states.</strong> The alternative would be to derive it silently and lose the audit trail.</p>
+<p><strong>The Pauli article is the most informative of the three, because it is the one that changes row.</strong> <em>The Lagrangian and the Pauli Equation</em> is a Case-$3$ or Case-$4$ object — it has cut the velocity — and it sits in a Case-$2$ category, in the same subsection as the Dirac equation it reduces. <strong>That is not an inconsistency</strong>: it is the section's answer to a reader who asks whether a category can contain a corner other than its own. It can, provided the article says which corner it is, and the corpus's habit of placing such articles beside their parent rather than in a separate category is that statement.</p>
+<p><strong>The fluid subsections are the one place where the category's menu does not yet carry what this table would predict.</strong> They exist as headings and hold no articles, so the fluid reading of Case $2$ is stated in the corner article rather than here. <strong>The fluid block itself was written one quadrant over</strong>: <a href="non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html">Non Relativistic Non Quantum Approximation</a> carries the Euler and continuity equations, vorticity, viscosity and the reverse Madelung map, and those are the corner where the fluid is computed. <strong>A reader following the pattern here will find the subsections empty and should read them as a pointer to the quadrant below, not as a missing step in the limit.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The quadrant. $\hbar$ cut and $v/c$ kept; the row is fixed by the relativistic equations, the column by the vanishing of $a_e$, the running and $h\to\gamma\gamma$.</li>
+<li>The cut. The loop sum is struck; no row of the census is a loop correction, so no row moves.</li>
+<li>The row count. $49\to49$ at the corner, and five rows in all across the three carriers — the same five as <em>Relativistic Quantum Theory</em>: two curvatures-or-kinetics, one scalar kinetic, one fermion kinetic, one vertex, one mass, as the carrier requires.</li>
+<li>The parameter count. $19\to19$ at the corner, and four in all across the three carriers: one mass per carrier and $e$.</li>
+<li>The ledger's blindness. The ℏ coordinate is the only one of the four moves that changes neither rows nor parameters.</li>
+<li>The discriminator. Not a row but a zero: $a_e=0$, constant couplings, no $h\to\gamma\gamma$.</li>
+<li>The operation. $\epsilon\to0$ on the amplitude's gradient, since the algebra carries no $\hbar$ to set to zero.</li>
+<li>The three rows. Mass term, phase and bracket disagree under a limit on $\hbar$, so one knob cannot deliver both.</li>
+<li>The two inequalities. The gradient drops the momentum's quantum term, the Laplacian drops the quantum potential; orders $\epsilon$ and $\epsilon^{2}$.</li>
+<li>The classicality length. $\epsilon$'s and not $1/\nu_m$'s; the two differ by $1/(\gamma\beta)=99.995$.</li>
+<li>The constants. $c$ derived from the norm's multiplicativity, $m$ added, $\hbar$ absent, $e$ inherited.</li>
+<li>The refusals. $a_e$, running, $h\to\gamma\gamma$, the Lamb shift, screening — five zeros with measured counterparts.</li>
+<li>The partitions. One partition is classical, two are quantum; the limit removes the second and not the wave.</li>
+<li>The errors. $\alpha/\pi$ and $\alpha_s/\pi$ for the loop cut, $\epsilon$ for the gradient, added in quadrature since they are independent.</li>
+<li>The neighbouring objects. The Pauli equation ($3$/$4$), Thomas and BMT ($5$), the central scalar ($2$ applied), and the fluid subsections empty because those articles were written in the fluid category.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>This category is Case $2$ of <em>The Particular Cases and Approximations</em>: the loop coordinate cut, the velocity coordinate kept, and the result the display's own tree value. <strong>The corner article states it for the whole display — forty-nine rows, twelve fermions, four vectors — and this category states it one carrier at a time</strong>, exactly as <em>Relativistic Quantum Theory</em> does for Case $1$.</p>
+<p>The cut is on a sum and not on a list. <strong>No loop correction is a row of the census</strong>, so the cut removes no row; and since a parameter is a number a row is multiplied by, the cut removes no parameter either. <strong>The ledger therefore does not move, and this is the section's only move of which that is true</strong>: de-gauging and the projection take nineteen parameters to ten, the one-field restriction takes forty-nine rows to five, and the loop cut takes nothing anywhere. <strong>A count cannot distinguish this category from its quantum neighbour; only a zero can</strong> — $a_e=0$, couplings that do not run, a decay channel that does not exist.</p>
+<p>The operation is not the coordinate's name. <strong>The algebra carries no $\hbar$</strong>, and a limit on it at fixed mass deepens the mass term, so the corpus states the smallness as a gradient on the amplitude, $\epsilon=1/(2\pi\nu_\Phi L)$, and drops the quantum potential at order $\epsilon^{2}$. <strong>The limit is formal and the approximation is not</strong>: the first says which equations survive, the second says what is put back and what it costs, and the truncated equation holds on a region of a solution and never on the whole solution.</p>
+<p>Of the constants, <strong>$c$ is derived from the multiplicativity of the norm, $m$ is added and the corpus says so, and $\hbar$ is absent because the algebra has no element for it.</strong> The refusals — the moment, the running, the diphoton, the Lamb shift, the screening — are zeros of kind and not of accuracy, and the category's own error is $\alpha/\pi$ or $\alpha_s/\pi$ for the loop and $\epsilon$ for the gradient, two independent coordinates added in quadrature.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Case $2$</td>
+<td>the corner with $\hbar\to0$ alone; this category</td>
+</tr>
+<tr>
+<td>$\epsilon=1/(2\pi\nu_\Phi L)$</td>
+<td>the amplitude's inverse variation length; the corpus's truncation</td>
+</tr>
+<tr>
+<td>$L$</td>
+<td>the length over which the amplitude varies; supplied by the problem</td>
+</tr>
+<tr>
+<td>$\nu_m=mc/h$</td>
+<td>the mass wavenumber, the algebra's own number where a parameter count expects $\hbar$</td>
+</tr>
+<tr>
+<td>$\mathcal L^{(4)}$</td>
+<td>the census; the whole of this category, at tree value</td>
+</tr>
+<tr>
+<td>$\mathcal L_n$</td>
+<td>a loop correction; a coefficient and not a row</td>
+</tr>
+<tr>
+<td>$49\to49$</td>
+<td>the row ledger's non-move</td>
+</tr>
+<tr>
+<td>$19\to19$</td>
+<td>the parameter ledger's non-move</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="classical-relativity-the-corner-with-no-quanta.html">Classical Relativity: The Corner with No Quanta</a>. The same corner for the whole display: the forty-nine rows, the equations sector by sector, and the five refusals.</li>
+<li><a href="relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html">Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian</a>. The neighbour one quadrant over, and the article this one is patterned on.</li>
+<li><a href="the-non-quantum-limit-of-the-biquaternion-model.html">The Non-Quantum Limit of the Biquaternion Model</a>. Why the cut is not on $\hbar$; the three rows; the criterion $\epsilon$; the partition that the limit removes.</li>
+<li><a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a>. Case $2$ among the eight, and the rule that a truncation keeps the parameter count.</li>
+<li><a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a>. The four requirements, and the one this corner satisfies with $\alpha/\pi$.</li>
+<li><a href="the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen Parameters to Ten</a>. The specialisation this corner is not, and why the interaction survives here.</li>
+<li><a href="the-light-cone-as-the-biquaternion-zero-divisor-cone.html">The Light Cone as the Biquaternion Zero-Divisor Cone</a>. Why $c$ is derived and not assumed.</li>
+<li><a href="the-null-four-momentum.html">The Null Four-Momentum</a>. The cone marks masslessness; the mass term is added.</li>
+<li><a href="relativistic-mechanics-from-the-dirac-wave.html">Relativistic Mechanics from the Dirac Wave</a>. The relativistic side of the expansion carried out in full.</li>
+<li><a href="the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html">The Classical Spinning Particle</a>. The BMT equation, and the Case-$5$ neighbouring object inside this category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

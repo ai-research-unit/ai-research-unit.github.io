@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian: The Tower That Grows, and the Deletion That Loses Nothing — Biquaternion Universe</title>
+  <meta name="description" content="The claim. This category is Case of the section The Particular Cases and Approximations: the velocity coordinate is cut and the loop coordinate is kept.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="non-relativistic-approximation-of-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-tower-that-grows-and-the-deletion-that-loses-nothing"><strong>Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian: The Tower That Grows, and the Deletion That Loses Nothing</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> This category is Case $4$ of the section <em>The Particular Cases and Approximations</em>: the velocity coordinate is cut and the loop coordinate is kept. The result is non-relativistic quantum theory — the Schrödinger equation, spin, and the whole apparatus of quantum information — and, for the electromagnetic sector, non-relativistic QED: electrons, photons and nuclei, with the positron <strong>integrated out rather than dropped</strong>, so that its content reappears inside matched coefficients.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\begin{aligned}
+&amp;\text{rows: } \text{a tower, not a subset} &amp;&amp;\text{higher-dimension operators, generated}\\
+&amp;\text{parameters: } \text{unchanged} &amp;&amp;\text{every new coefficient is matched, not free}\\
+&amp;\text{error: } e^{-2mr} &amp;&amp;\text{smaller than the expansion parameter}\\
+&amp;\hbar\colon\ \text{an axiom} &amp;&amp;[r_j,p_k]=i\hbar\,\delta_{jk}
+\end{aligned}
+\;}
+$$</p>
+<p><strong>Why this case is not the previous one, though both cut the velocity.</strong> <a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic</a> cuts the same coordinate and reaches a spin–orbit coefficient that is a <strong>classical kinematic fact</strong>, one half of the naive value. <strong>Here the coefficient that multiplies the magnetic moment is $1+\alpha/\pi+\cdots$</strong>, and the Lamb shift is a loop that survives the velocity cut. <strong>Same coordinate, different order, different theory</strong> — and this article's subject is what that difference does to the ledger.</p>
+<p><strong>The three findings that make this corner unlike the other three quadrants.</strong></p>
+<p><strong>First, it is the only corner whose operator count grows.</strong> Case $2$ cut the loop and no row moved; Case $3$ cut both and generated one term. <strong>Here the expansion generates an entire tower</strong> — $\mathbf D^2/2m$, $\mathbf D^4/8m^3$, $c_F\,\boldsymbol\sigma\cdot\mathbf B/m$, $c_D\nabla\cdot\mathbf E/m^2$, and on — and every coefficient in it is <strong>fixed by matching rather than chosen.</strong> So the rows go up and the parameters do not, which inverts the section's pattern.</p>
+<p><strong>Second, it is the only corner where a deleted field's physics survives as a number.</strong> In Case $2$ the deleted loop left a zero: $a_e=0$. In Case $3$ the deleted pair left an exponential tail. <strong>Here the pair is integrated out at the scale $2m$ and its whole content is compressed into $c_F$.</strong> Deletion in this corner is <strong>compression, not loss</strong>, and that is the sharpest thing to say about it.</p>
+<p><strong>Third, its error is smaller than its expansion parameter.</strong> The discipline requires an error bar, and the section's corners all pay a power of their small parameter. <strong>This one pays an exponential</strong>, because it deletes a <em>field heavier than the inverse distance of interest</em> and not merely a coordinate. $e^{-2mr}$ at the Bohr radius is $e^{-2/\alpha}\approx e^{-274}$. <strong>The corner is therefore the most accurate one in physics, and it is the lattice's single exception to its own error rule.</strong></p>
+<p><strong>What the article does.</strong> It fixes the quadrant and separates corner from category (§<em>The Corner and the Category</em>). It states why one cut here is the other half of a pair (§<em>One Cut, and the Other Half of It</em>). It gives the ledger and the tower (§<em>The Ledger That Goes Up</em>). It states the compression thesis (§<em>Deletion Is Not Loss</em>). It explains the exponential, and the discipline's exception (§<em>The Error Smaller Than Its Parameter</em>). It names the fourth failure mode of an error budget, the one no other corner exhibits (§<em>The Fourth Failure Mode</em>). It gives the status of $\hbar$ here, which is unique (§<em>ℏ as an Axiom</em>). It says what the category cannot do (§<em>What the Category Cannot Do</em>). And it places the corners inside it (§<em>The Corners Inside It</em>).</p>
+<h2 id="the-corner-and-the-category">The Corner and the Category</h2>
+<p><strong>The four quadrants of the $(\hbar,\,v/c)$ plane.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$\hbar$ kept</th>
+<th>$\hbar\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v/c$ kept</td>
+<td><em>Relativistic Quantum Theory</em>, Case $1$</td>
+<td><em>Relativistic Non Quantum Approximation</em>, Case $2$</td>
+</tr>
+<tr>
+<td>$v/c\to0$</td>
+<td><strong>this category</strong>, Case $4$</td>
+<td><em>Non Relativistic Non Quantum Approximation</em>, Case $3$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two checks, and the first is the one a reader is likely to get wrong.</strong></p>
+<p><em>The column.</em> The loop is present, and its presence is measurable in three places: the Lamb shift at $1057.845\ \mathrm{MHz}$, the hyperfine splitting at $1420.405751\ \mathrm{MHz}$, and the anomalous moment to twelve digits, $a_e=1.15965218059(13)\times10^{-3}$. <strong>A corner without the loop cannot produce any of the three</strong> — Case $3$ produces none of them, and its fine structure is off by exactly the $\alpha/2\pi$ that this corner's $c_F$ carries.</p>
+<p><em>The row.</em> No article here uses $\Box_\Phi$. The kinetic operator is $\mathbf D^2/2m$ plus corrections, the field equation for the spin-$0$ sector is the Schrödinger equation, and time is a parameter rather than a coordinate on the cone.</p>
+<p><strong>The corner and the category differ by scope, as in every quadrant, and the difference is largest here.</strong> <a href="quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Quantum Non-Relativistic</a> states Case $4$ for <strong>the fermion row and the Maxwell row</strong> and stops: that is NRQED, an effective theory of electrons, photons and nuclei. <strong>This category is far larger than that</strong> — spin $1$ with the generalised Bloch ball and the qutrit obstruction, spin $\tfrac12$ with Stern–Gerlach, resonance, Zeeman and Stark, geometric phases, Majorana, spin squeezing, angular-momentum addition and the Wigner–Eckart theorem, spin $0$ with the Schrödinger equation and its standard solved problems, and an information block on entropy, POVMs, contextuality, Bell, discord, no-cloning, decoherence, channels, gates and error correction.</p>
+<p><strong>That scope is a consequence of the quadrant and not an accident of editorial history.</strong> Quantum information is a <strong>non-relativistic</strong> subject: no protocol needs the antiparticle, and none needs a loop. <strong>So the quadrant that keeps $\hbar$ and cuts $v/c$ is exactly the quadrant in which the information-theoretic content of the corpus lives</strong>, and a category containing Bell, CHSH and no-cloning is the natural occupant of that quadrant rather than a departure from it.</p>
+<h2 id="one-cut-and-the-other-half-of-it">One Cut, and the Other Half of It</h2>
+<p><strong>The velocity cut acts on the fermion row and produces a two-component field; the antiparticle does not vanish, it is integrated out.</strong></p>
+<p>$$
+\bar\psi\bigl(i\slashed D-m\bigr)\psi
+\;\xrightarrow{\ v/c\to0\ }\;
+\psi^\dagger\Bigl(iD_0+\frac{\mathbf D^{2}}{2m}+\frac{\mathbf D^{4}}{8m^{3}}
++c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
++c_D\frac{e}{8m^{2}}\nabla\cdot\mathbf E\Bigr)\psi
+$$</p>
+<p><strong>with $D_0=\partial_0+ieA_0$ and $\mathbf D=\nabla-ie\mathbf A$.</strong> The field row passes untouched, <strong>because Maxwell's density is already velocity-free</strong> — which is why the electromagnetic corner keeps its radiation while the matter corner loses its pairs.</p>
+<p><strong>Three routes reach the same operator list, and they must agree.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Route</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Foldy–Wouthuysen</td>
+<td>block-diagonalises the Dirac Hamiltonian in powers of $1/m$</td>
+</tr>
+<tr>
+<td>elimination</td>
+<td>solves for the small component, whose energy cost is $2m$, and substitutes</td>
+</tr>
+<tr>
+<td>matching</td>
+<td>writes every allowed operator and fixes its coefficient against full QED</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The third route is the one that makes the corner predictive beyond its leading terms</strong>, because it <em>produces</em> $c_F$ rather than assuming it. <strong>And the second route is where the pair goes</strong>: the small component is heavy, so removing it is an integration at $2m$, and the price is a set of contact terms. <strong>The corner therefore does not delete the positron by fiat; it pays for the deletion with a tower of coefficients.</strong></p>
+<p><strong>One consequence the section's discipline requires be stated.</strong> "Deleting a field" and "deleting a coordinate" are different operations with different price structures, and the corner's accuracy follows from which one was done. <strong>Here the deletion is of a field at a scale far above the physics of interest, and that is why the price is exponential</strong> — the next section's subject.</p>
+<h2 id="the-ledger-that-goes-up">The Ledger That Goes Up</h2>
+<p><strong>This is the article's central result and it is the section's only ledger of its kind.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Move</th>
+<th>Rows</th>
+<th>Parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>nothing cut</td>
+<td>$49\to5$ (one carrier at a time)</td>
+<td>$19\to4$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>loop cut</td>
+<td>$49\to49$</td>
+<td>$19\to19$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>both cut, ordered</td>
+<td>$49\to49$, <strong>one term generated</strong></td>
+<td>$19\to19$</td>
+</tr>
+<tr>
+<td><strong>$4$</strong></td>
+<td><strong>velocity cut</strong></td>
+<td><strong>rows generated: an infinite tower</strong></td>
+<td><strong>$19\to19$, and no coefficient is free</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fourth row's two entries do not move together, and that is the point.</strong> A reader who has absorbed the section's pattern expects rows and parameters to move together — de-gauging takes $49$ to $29$ and $19$ to $10$; the restriction takes $49$ to $5$ and $19$ to $4$. <strong>Case $4$ breaks the pattern by growing rows while adding no parameter</strong>, and the mechanism is matching.</p>
+<p><strong>What matching does, in one sentence.</strong> Every operator allowed by Hermiticity, rotational invariance, parity, charge conjugation and the residual $\mathrm U(1)$ is written down with an arbitrary coefficient; <strong>the coefficients are then fixed by requiring the corner and full QED to agree on one observable each.</strong> So the tower's entries are <strong>determined functions of $\alpha$ and $\log(m/\mu)$</strong>, not independent numbers.</p>
+<p><strong>The consequence is the sharpest form of the corner's honesty.</strong> The tower is not a list of new physics with new knobs; <strong>it is a faithful compression of the physics that was cut</strong>, ordered by the power of $v/c$ at which it acts. <strong>A reader counting parameters finds nineteen; a reader counting operators finds infinitely many.</strong> Both counts are correct, and their disagreement is what an effective field theory <em>is</em>.</p>
+<p><strong>And the tower terminates in practice, which is the section's own truncation rule applied here.</strong> The expansion is in $v/c$ and in $1/m$, so the tower is ordered and a finite prefix is a calculation with a stated remainder. <strong>The corner is therefore not an infinite-parameter theory in use; it is an ordered series whose every term is computable and whose every coefficient is known.</strong></p>
+<h2 id="deletion-is-not-loss">Deletion Is Not Loss</h2>
+<p><strong>Four corners delete something, and only one of them keeps what it deleted.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What is deleted</th>
+<th>What remains of it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>the loop sum</td>
+<td><strong>nothing</strong>: $a_e=0$, constant couplings, no $h\to\gamma\gamma$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>the pair, the dynamical $\mathbf B$</td>
+<td><strong>an exponential tail</strong>, $e^{-2mr}$, and a coefficient $1/2m^{2}c^{2}$ recording the removed relativity</td>
+</tr>
+<tr>
+<td><strong>$4$</strong></td>
+<td><strong>the pair, as an external state</strong></td>
+<td><strong>its whole content, in $c_F$, $c_D$ and the rest</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The third row is the thesis, and the corner article states it in one line</strong>: <em>$c_F=1+\frac{\alpha}{\pi}+\cdots$ is where the antiparticle went.</em> <strong>It is not absent from the corner — it is inside a coefficient.</strong></p>
+<p><strong>This is what distinguishes a corner from a truncation</strong>, and the distinction is the section's own. A <strong>truncation</strong> drops terms and pays a remainder. <strong>An effective theory integrates out a scale and pays with coefficients</strong>, so that no information about the deleted physics is lost at the order computed. <strong>Case $2$ is a truncation and its refusals are permanent; Case $4$ is an integration and its refusals are boundaries</strong> — the physics above $2m_e$ is not wrong here, it is <em>elsewhere</em>, in the corner that keeps the $W$.</p>
+<p><strong>The test a reader can apply.</strong> Ask whether a deleted effect is recoverable from the corner's own coefficients at higher order. <strong>If yes, the corner is an effective theory and the deletion was an integration. If no, it was a truncation.</strong> $a_e$ is not recoverable in Case $2$ at any order; the positron's magnetic moment contribution is $c_F$'s first correction in Case $4$.</p>
+<p><strong>One boundary follows and should be stated plainly.</strong> In Case $4$ the pair is deleted as an <strong>external state</strong>, not as an internal line. <strong>Positronium is outside, and $e^{+}e^{-}\to\ldots$ is outside</strong>, while the pair's virtual effects are inside by construction. That is a scope, and it is the cleanest example in the section of a limit that is a boundary rather than a loss.</p>
+<h2 id="the-error-smaller-than-its-parameter">The Error Smaller Than Its Parameter</h2>
+<p><strong>The discipline requires an error bar, and the section's rule is that the error is the first neglected term.</strong> This corner obeys the rule and its number is nevertheless far below the rule's estimate, and the reason is worth stating because it is the lattice's one exception.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Size</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the non-relativistic expansion</td>
+<td>$(Z\alpha)^{2}=5.3\times10^{-5}$</td>
+<td>the truncation of the $1/m$ series</td>
+</tr>
+<tr>
+<td>the omitted pair terms</td>
+<td>$e^{-2mr}$</td>
+<td>$e^{-2/\alpha}\approx e^{-274}$ at the Bohr radius</td>
+</tr>
+<tr>
+<td>the matching coefficients</td>
+<td>$\mathcal O(\alpha^{n})$</td>
+<td>known to high order</td>
+</tr>
+<tr>
+<td>external inputs</td>
+<td>the proton radius</td>
+<td><strong>the actual limitation</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The second row is the exception.</strong> A corner that deletes a field <strong>heavier than the inverse distance of interest</strong> does not pay a power of its small parameter; <strong>it pays an exponential</strong>, because the deleted field's propagator at distance $r$ carries $e^{-2mr}$. <strong>So the corner's accuracy is not set by $v/c$ at all</strong> — it is set by the ratio of a mass to an inverse length, which is a different smallness with a different power law.</p>
+<p><strong>The consequence for the lattice is exact and it corrects a natural misreading.</strong> The eight-corner table lists coordinates, and a reader will assume a corner's error is a power of the coordinate it moved. <strong>That is true of the seven corners that cut a coordinate and false of the one that deletes a field.</strong> Case $4$ cuts $v/c$ and its error is exponential in $mr$; <strong>the coordinate and the error are not the same smallness.</strong></p>
+<p><strong>This is why the corner is used rather than merely quoted.</strong> NRQED is the theory in which the electron's moment is computed to twelve digits and the hydrogen spectrum to $10^{-15}$; <strong>a corner whose error were $(Z\alpha)^{2}=5.3\times10^{-5}$ could do neither.</strong> The exponential is what buys the digits, and it is bought by the <em>mass gap</em> and not by the velocity.</p>
+<h2 id="the-fourth-failure-mode">The Fourth Failure Mode</h2>
+<p><strong>The section's corners have three ways to fail: a coordinate, a loop, an algebra. This one adds a fourth.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Example</th>
+<th>Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the moved coordinate</td>
+<td>$5.3\times10^{-5}$ from $v^{2}/c^{2}$</td>
+<td>$3$, $4$</td>
+</tr>
+<tr>
+<td>the loop that is absent</td>
+<td>$1.2\times10^{-3}$</td>
+<td>$2$, $3$</td>
+</tr>
+<tr>
+<td>the algebra refusing</td>
+<td>no three-level system; the qutrit obstruction</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td><strong>an imported coefficient</strong></td>
+<td><strong>the proton radius, $\sim4\%$ between two determinations</strong></td>
+<td><strong>$4$</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fourth is new and it is the one that limits this corner in practice.</strong> The muonic-hydrogen Lamb shift is measured to $202.37\ \mathrm{meV}$ and the theory is limited by the proton charge radius, whose electronic-hydrogen and muonic-hydrogen determinations differ by about $4\%$ in the radius. <strong>That discrepancy is not a failure of the corner</strong>: it is the statement that the radius is a matching coefficient of a lower-energy theory, <strong>and the corner is exactly as precise as the number fed to it.</strong></p>
+<p><strong>The formula the corner article gives is the one to quote: the corner is not the limit — the limit is the radius.</strong> A reader auditing the category should therefore expect the largest error term in a precision calculation to be <strong>neither of the two coordinates</strong>, and the discipline's requirement to be satisfied by an input's uncertainty rather than by a truncation's.</p>
+<p><strong>The third row deserves a note because it is the section's only algebra-level refusal.</strong> <a href="the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html">The Qutrit Problem</a> shows that three-level systems sit <strong>outside</strong> the biquaternion algebra, with three obstructions and an absent dynamical structure. <strong>So this category contains a negative result about its own framework</strong> — not a limit's cost but the algebra's edge — and placing it beside the generalised Bloch ball for spin $1$ is the corpus's way of saying that the edge is part of the content.</p>
+<h2 id="math121-as-an-axiom">$\hbar$ as an Axiom</h2>
+<p><strong>Across the four quadrants, $\hbar$ has three different statuses, and this quadrant's is the strictest.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>The status of $\hbar$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td><strong>a unit</strong>, not a parameter: it multiplies no row</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td><strong>absent</strong>: the algebra carries no element for it</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td><strong>absent</strong>, and imported where a magnitude is needed</td>
+</tr>
+<tr>
+<td><strong>$4$</strong></td>
+<td><strong>an axiom</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The axiom is stated and not derived, and the corpus says why.</strong> $[r_j,p_k]=i\hbar\,\delta_{jk}$ is an <strong>independent axiom</strong>: the algebra supplies the generators and the products, <strong>but identifying the position with a multiplication operator and the momentum with a derivative is a further step.</strong> The imaginary unit in $i\hbar$ is the central one, and it is what makes the commutator anti-Hermitian and the group unitary.</p>
+<p><strong>A reader should notice what this does and does not settle.</strong> It does <strong>not</strong> derive $\hbar$ from the algebra, so the corpus's refusal to produce a quantum constant is consistent across all four quadrants — Case $1$ declines to call it a parameter, Cases $2$ and $3$ cannot represent it, and Case $4$ postulates it. <strong>What it does</strong> is make the quantum structure of this category <strong>a choice of representation and not a consequence of the algebra</strong>, which is the same verdict the corpus reaches in Case $1$ by a different route.</p>
+<p><strong>The consequence is the category's identity.</strong> Because $\hbar$ is an axiom rather than a limit, <strong>the whole apparatus built on it survives here without approximation</strong>: superposition, entanglement, the Born weight, the idempotents, the channels, no-cloning, the Bell bound. <strong>These are not corners of anything</strong> — they are what the axiomatic structure gives at any velocity — and it is why a category that has cut a coordinate can still contain the complete information theory of a qubit.</p>
+<h2 id="what-the-category-cannot-do">What the Category Cannot Do</h2>
+<p><strong>Five refusals, and they are of three different kinds.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Cannot produce</th>
+<th>Why</th>
+<th>Kind</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a pair as an external state; positronium</td>
+<td>the antiparticle is integrated out, not kept</td>
+<td>boundary</td>
+</tr>
+<tr>
+<td>the running of $\alpha$ above $2m_e$</td>
+<td>a fixed coupling and a matching scale</td>
+<td>boundary</td>
+</tr>
+<tr>
+<td>the Uehling tail below $1/m$</td>
+<td>a contact term plus a series, valid only at long distance</td>
+<td>boundary</td>
+</tr>
+<tr>
+<td>a three-level system in the algebra</td>
+<td>the qutrit obstruction</td>
+<td>algebra</td>
+</tr>
+<tr>
+<td>the proton radius, or any lower-scale coefficient</td>
+<td>it is an input from a lower-energy theory</td>
+<td>input</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first three are boundaries and not defects, and the distinction is the compression thesis.</strong> A boundary says <em>this corner is the wrong description here, and here is the corner that is right</em>; a defect says <em>this corner is wrong here and nothing repairs it</em>. <strong>Case $2$'s five zeros are defects of its own series</strong> — no order of it produces $h\to\gamma\gamma$. <strong>Case $4$'s first three are boundaries</strong>, and each names its successor.</p>
+<p><strong>The fourth is the algebra's edge and it does not move with any coordinate.</strong> The qutrit obstruction is a statement about $\mathbb B$, so it holds in every quadrant; <strong>this category is merely the one where a reader notices it</strong>, because spin $1$ is where three-level systems would live.</p>
+<p><strong>The fifth is the honest one.</strong> Every effective theory has inputs at its lower boundary, and this corner has one that is famously the limiting number in precision atomic physics.</p>
+<h2 id="the-corners-inside-it">The Corners Inside It</h2>
+<p><strong>This category is the largest in the section and it holds the most other cases, which follows from keeping $\hbar$ while cutting $v/c$.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Inside this category</th>
+<th>Its case</th>
+<th>Where it sits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Berry phase, the geometric phases of non-relativistic spin</td>
+<td>$5$: the adiabatic corner's quantum face</td>
+<td><em>Spin $\tfrac12$</em>, <em>The applications</em></td>
+</tr>
+<tr>
+<td>the spin-$\tfrac12$ path integral</td>
+<td>the sum over paths, the $\hbar$-kept counterpart of stationary phase</td>
+<td><em>Spin $\tfrac12$</em>, <em>The quantum apparatus</em></td>
+</tr>
+<tr>
+<td>the spin-1 condensate</td>
+<td>$7$: large $N$, the mean field</td>
+<td><em>Spin $1$</em>, <em>The applications</em></td>
+</tr>
+<tr>
+<td>the whole information block</td>
+<td>none: <strong>what the axiom gives</strong></td>
+<td><em>Focus on informational aspects</em></td>
+</tr>
+<tr>
+<td>the polar form of the Schrödinger equation</td>
+<td>$3$: the non-quantum limit's launching point</td>
+<td><em>Spin $0$</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first and second rows are the section's cleanest case of a corner computed in both of its quadrants.</strong> <a href="hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html">Hannay's Angles</a> are the classical adiabatic phase and live one quadrant down in Case $3$; <strong>the Berry phase is the same object with $\hbar$ kept and lives here.</strong> <strong>Placing them in different categories is the corpus's statement that the adiabatic corner is not a single corner but a pair</strong>, and the division between them is exactly the $\hbar$ coordinate.</p>
+<p><strong>The fourth row is the one that has no case number, and the absence is informative.</strong> Entropy, POVMs, contextuality, Bell, discord, no-cloning, decoherence, channels, gates and error correction are <strong>not corners of the display</strong>: they are consequences of the axiomatic structure of §<em>ℏ as an Axiom</em>. <strong>A reader looking for their place in the eight-corner table will not find one</strong>, and that is correct — the table classifies truncations of the Lagrangian, and the information theory is not a truncation of anything.</p>
+<p><strong>The fifth row is the category's most useful pointer.</strong> The Schrödinger equation's polar form is where <a href="the-non-quantum-limit-of-the-biquaternion-model.html">The Non-Quantum Limit of the Biquaternion Model</a> begins, and the two criteria the limit uses — $\epsilon=1/(2\pi\nu_\Phi L)$ and its square — are read off the polar form here and applied one quadrant down. <strong>So this category supplies the instrument that the neighbouring quadrant cuts with</strong>, which is the section's only case of a corner defining the operation that removes it.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The quadrant. $v/c$ cut, the loop kept; the column is fixed by the Lamb shift, the hyperfine splitting and $a_e$ to twelve digits.</li>
+<li>The order. The same coordinate as Case $3$ and a different theory, because $c_F=1+\alpha/\pi$ here and one half of the naive spin–orbit coefficient there.</li>
+<li>The operator list. Four leading operators, with $\mathbf D^2/2m$ surviving with its minimal coupling intact, so the three- and four-point vertices remain.</li>
+<li>The three routes. Foldy–Wouthuysen, elimination, matching, and they agree.</li>
+<li>The tower. Rows grow without bound; the parameters do not.</li>
+<li>The matching. No coefficient is free: each is a function of $\alpha$ and $\log(m/\mu)$.</li>
+<li>The compression. $c_F$ is where the antiparticle went; deletion here is integration, not truncation.</li>
+<li>The test. Recoverable at higher order means integration; unrecoverable means truncation.</li>
+<li>The boundary. No external pair, no positronium, no running above $2m_e$ — scope and not defect.</li>
+<li>The exponential. $e^{-2mr}$, $e^{-2/\alpha}\approx e^{-274}$ at the Bohr radius, so the error is not a power of $v/c$.</li>
+<li>The exception. This is the lattice's only corner whose error is below its expansion parameter.</li>
+<li>The fourth failure mode. The proton radius, $\sim4\%$ between two determinations, is the actual limit: the corner is not the limit, the radius is.</li>
+<li>The axiom. $[r_j,p_k]=i\hbar\delta_{jk}$ is not derived; it is the step from generators to operators.</li>
+<li>The information block. No case number, because it is what the axiom gives at any velocity.</li>
+<li>The pairs of corners. Hannay here and in Case $3$; the Berry phase is the same object with $\hbar$ kept.</li>
+<li>The qutrit. Out of the algebra, so the refusal holds in every quadrant.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>This category is Case $4$: the velocity cut, the loop kept, and the result non-relativistic quantum theory with non-relativistic QED as its electromagnetic sector. <strong>It cuts the same coordinate as Case $3$ and reaches a different theory</strong>, because the order is different and because $c_F=1+\alpha/\pi+\cdots$ carries the loop the other corner struck.</p>
+<p><strong>Its ledger is the section's only one that grows.</strong> The expansion generates a tower of higher-dimension operators, and <strong>matching fixes every coefficient</strong>, so the operator count rises without bound while the parameter count stays at nineteen. <strong>That is what an effective field theory is</strong>, and it is why the section's pattern — rows and parameters moving together — has exactly one exception.</p>
+<p><strong>It is also the only corner where a deleted field's physics survives as a number.</strong> Case $2$'s deleted loop left a zero; Case $3$'s deleted pair left an exponential tail; <strong>here the pair is integrated out at $2m$ and its content is $c_F$.</strong> So deletion is compression rather than loss, the refusals are boundaries rather than defects, and each names the corner that repairs it.</p>
+<p><strong>And its error is smaller than its expansion parameter</strong>, because it deletes a field heavier than the inverse distance of interest and pays $e^{-2mr}$ rather than a power of $v/c$. At the Bohr radius that is $e^{-274}$, which is why the corner holds the twelve-digit moment and the $10^{-15}$ transition — <strong>and why the lattice's rule that a corner's error is a power of its coordinate has one exception.</strong> Its actual limit is neither coordinate nor loop but an imported radius: <strong>the corner is not the limit, the radius is.</strong></p>
+<p>$\hbar$ is an <strong>axiom</strong> here, and that is what makes the category's information block possible: superposition, entanglement and the no-cloning bound are what the axiom gives at any velocity, <strong>not corners of the display</strong>, and the eight-corner table rightly has no row for them.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Case $4$</td>
+<td>$v/c\to0$ alone; this category</td>
+</tr>
+<tr>
+<td>NRQED</td>
+<td>non-relativistic QED, the corner's electromagnetic sector</td>
+</tr>
+<tr>
+<td>$c_F=1+\alpha/\pi+\cdots$</td>
+<td>the magnetic-moment coefficient; where the antiparticle went</td>
+</tr>
+<tr>
+<td>$c_D$</td>
+<td>the Darwin coefficient, a matched number</td>
+</tr>
+<tr>
+<td>matching</td>
+<td>fixing a coefficient by requiring two theories to agree on one observable</td>
+</tr>
+<tr>
+<td>$e^{-2mr}$</td>
+<td>the exponential cost of deleting a field of mass $m$ at distance $r$</td>
+</tr>
+<tr>
+<td>the tower</td>
+<td>the ordered series of higher-dimension operators the expansion generates</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Quantum Non-Relativistic: $v/c\to0$ Alone</a>. The same corner for the display's fermion and Maxwell rows: NRQED, three routes, and the exponential.</li>
+<li><a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $\hbar\to0$ First, Then $v/c\to0$</a>. The same coordinate in the other order, and the Thomas half that the other order destroys.</li>
+<li><a href="non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html">Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian</a>. The neighbouring quadrant, and the corner borrowed here by arithmetic.</li>
+<li><a href="relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html">Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian</a>. The quadrant above, and the parent this one cuts.</li>
+<li><a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a>. Case $4$ among the eight, and the non-commutation with Case $2$.</li>
+<li><a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a>. The error rule this corner is the exception to.</li>
+<li><a href="local-and-low-energy-the-derivative-cut.html">Local and Low Energy: The Derivative Cut</a>. The other corner that works by deleting a field, and the other place an exponential appears.</li>
+<li><a href="the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide</a>. The criterion as a count of partitions, and why classicality is not $\hbar\to0$.</li>
+<li><a href="the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html">The Biquaternion Framework and the Canonical Commutation Relation</a>. $\hbar$ as an axiom rather than a constant.</li>
+<li><a href="the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html">The Qutrit Problem</a>. The algebra's edge, and the category's negative result about its own framework.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
