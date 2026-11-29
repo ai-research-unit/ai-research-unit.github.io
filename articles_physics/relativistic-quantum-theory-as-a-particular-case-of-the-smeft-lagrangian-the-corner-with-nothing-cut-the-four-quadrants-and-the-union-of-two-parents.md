@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The claim.** The corpus's frame is that every category is a particular case of one general object, the SMEFT Lagrangian, and this article states the case that the frame has the most trouble with. **This category takes no expansion at all**: no article sets $\hbar\to0$ by definition, and no article sets $v/c\to0$ by definition. It therefore sits at the lattice's own first case, the one whose row reads "nothing moved" — and the question the title asks is what "particular case" can mean when no coordinate is moved.
+**The claim.** The corpus's frame is that every category is a particular case of one general object, the SMEFT Lagrangian, and this article states the case that the frame has the most trouble with. **This category takes no expansion at all**: no article sets $\frac{h}{2\pi}\to0$ by definition, and no article sets $v/c\to0$ by definition. It therefore sits at the lattice's own first case, the one whose row reads "nothing moved" — and the question the title asks is what "particular case" can mean when no coordinate is moved.
 
 **The answer in one sentence.** It means that the case is selected by **content** rather than by **truncation**: this category keeps the two expansions and specialises the field content instead, so it is a particular case of the display in the way the corpus's other categories are, but the move that produces it is the other of the two kinds the corpus uses.
 
@@ -19,7 +19,7 @@ $$
 \;}
 $$
 
-**The four categories are the four quadrants of one plane, and this one is the quadrant with neither coordinate cut.** The two axes are $\hbar$ and $v/c$; the table above is the relation between four of the corpus's largest categories, and it is worth writing because the four are usually read as four subjects rather than as one plane.
+**The four categories are the four quadrants of one plane, and this one is the quadrant with neither coordinate cut.** The two axes are $\frac{h}{2\pi}$ and $v/c$; the table above is the relation between four of the corpus's largest categories, and it is worth writing because the four are usually read as four subjects rather than as one plane.
 
 **The sharper result, and the one worth the article.** Being uncut is not the whole story, because this category is not the display itself. It carries **one field at a time**, with an abelian charge, and its masses are free. That places it at the intersection of the corpus's two *other* particular cases: the **electromagnetic projection** supplies the charge and the spin-$\tfrac12$ carrier, and the **free layer** supplies the masses and the two remaining carriers. **It is the only category whose content is drawn from two others'**, and, as §*Two Parents, Not One* shows, neither drawing is a limit. So the case is a particular case of the display and **not** a case of either parent: the parents supply pieces, and the assembly of pieces is this category's own step. The article's job is to state the union exactly and to say what it costs.
 
@@ -34,14 +34,14 @@ $$
 | Case | Coordinates moved | Resulting theory | Reproduces | Cannot reproduce |
 |---|---|---|---|---|
 | $1$ | none | the eight-line Lagrangian | everything | the measurement's |
-| $2$ | $\hbar\to0$ | classical field equations | $g=2$; tree widths | $a_e$; running |
+| $2$ | $\frac{h}{2\pi}\to0$ | classical field equations | $g=2$; tree widths | $a_e$; running |
 | $4$ | $v/c\to0$ | NRQED | Lamb shift; $a_e$ to twelve digits | pairs; positronium |
 
 **This category is Case 1, and the corpus can be held to that in two checkable ways — neither of which is the loop.**
 
 *The pair is present, and this is what excludes Case 4.* The table's Case 4 cannot reproduce "pairs; positronium", and this category has [the Dirac sea and hole theory](the-dirac-sea-hole-theory-and-antimatter-in-biquaternionic-form.html), [pair creation in a bounded region](pair-creation-in-a-bounded-region-in-biquaternionic-form.html) and the [Klein paradox](the-klein-paradox-in-biquaternionic-form.html). **A category that keeps the antiparticle has not integrated the pair out**, and integrating the pair out is what Case 4 is.
 
-*The classical limit is present.* No article here sets $\hbar\to0$ as a definition; the classical objects — $g=2$, the fluid readings — appear as *neighbouring objects* beside the quantum ones and not in place of them. That is what excludes Case 2.
+*The classical limit is present.* No article here sets $\frac{h}{2\pi}\to0$ as a definition; the classical objects — $g=2$, the fluid readings — appear as *neighbouring objects* beside the quantum ones and not in place of them. That is what excludes Case 2.
 
 **The loop will not do as the discriminator, and the corpus's own arithmetic is the reason.** [The Eight Corners in One Table](the-eight-corners-in-one-table.html) attributes the QED loops to **Case 4** — its muon assembly lists "the QED loops, corner 4" — and its Case 4 row reproduces "$a_e$ to twelve digits". So [the anomalous moment](the-anomalous-magnetic-moment-in-biquaternionic-form.html) is computed *in NRQED*, and the presence of a loop says only that the category is not Case 2. **The relativistic coordinate is the one that separates this category from Case 4, and the pair content is where it shows.**
 
@@ -51,7 +51,7 @@ $$
 
 **Read as a plane, the four categories are exhaustive and they are the corpus's four largest.**
 
-| | $\hbar$ kept | $\hbar\to0$ |
+| | $\frac{h}{2\pi}$ kept | $\frac{h}{2\pi}\to0$ |
 |---|---|---|
 | $v/c$ kept | **Relativistic Quantum Theory** — $129$ articles | *Relativistic Non Quantum Approximation* |
 | $v/c\to0$ | *Non Relativistic Approximation of Quantum Theory* | *Non Relativistic Non Quantum Approximation* |
@@ -84,7 +84,7 @@ $$
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i q}{h}\tilde A_\Phi
-\qquad\Bigl(=\tilde\nabla_\Phi+\frac{iq}{\hbar}\tilde A_\Phi\Bigr),
+\qquad\Bigl(=\tilde\nabla_\Phi+\frac{2\pi\,iq}{h}\tilde A_\Phi\Bigr),
 $$
 
 which is one substitution applied to three different carriers. **The substitution is the sector's; the carriers are the free layer's.**
@@ -146,7 +146,7 @@ which is one substitution applied to three different carriers. **The substitutio
 
 | Corner | The article inside this category | What it is |
 |---|---|---|
-| Case 2, $\hbar\to0$ | *The Classical Origin of $g=2$* | the tree-level value the anomaly corrects |
+| Case 2, $\frac{h}{2\pi}\to0$ | *The Classical Origin of $g=2$* | the tree-level value the anomaly corrects |
 | Case 4, $v/c\to0$ | *The Foldy–Wouthuysen Transformation*, *Zitterbewegung* | the non-relativistic reduction of the Dirac block |
 | Case 4, $v/c\to0$ | *The Lagrangian and the Schrödinger Fluid*, *the Galilean Limit* | the non-relativistic face of the scalar block |
 | Case 7, $1/N\to0$ | the three *fluid* articles per spin | the mean-field reading of each carrier |
@@ -169,7 +169,7 @@ which is one substitution applied to three different carriers. **The substitutio
 
 ## Checks
 
-1. The quadrant. $\hbar$ kept and $v/c$ kept. Neither is cut by definition here: no article sets $\hbar\to0$, and $\Box_\Phi$ is used rather than the Laplacian.
+1. The quadrant. $\frac{h}{2\pi}$ kept and $v/c$ kept. Neither is cut by definition here: no article sets $\frac{h}{2\pi}\to0$, and $\Box_\Phi$ is used rather than the Laplacian.
 2. The discriminator against Case $4$. Pairs survive — the Dirac sea, pair creation, the Klein paradox — and the table's Case $4$ cannot reproduce pairs or positronium.
 3. The discriminator against Case $2$. The classical objects appear as neighbouring objects beside the quantum ones, not in place of them.
 4. Not the loop. The corpus attributes the QED loops to Case $4$, so a loop establishes only that the category is not Case $2$.
@@ -185,7 +185,7 @@ which is one substitution applied to three different carriers. **The substitutio
 
 ## Summary
 
-This category is a particular case of the SMEFT Lagrangian, and the particularity is of the other kind than the section's other cases: no expansion is taken, and the selection is made on **content**. It is the corpus's Case $1$ — neither coordinate cut, the pair kept and the velocity kept — so its error bar is the measurement's rather than a ratio's. With its three siblings it forms the four quadrants of the $(\hbar,\,v/c)$ plane, one quadrant per combination of the two coordinates.
+This category is a particular case of the SMEFT Lagrangian, and the particularity is of the other kind than the section's other cases: no expansion is taken, and the selection is made on **content**. It is the corpus's Case $1$ — neither coordinate cut, the pair kept and the velocity kept — so its error bar is the measurement's rather than a ratio's. With its three siblings it forms the four quadrants of the $(\frac{h}{2\pi},\,v/c)$ plane, one quadrant per combination of the two coordinates.
 
 Being uncut is not the whole story. The category carries one field at a time with an abelian charge and free masses, which places it at the intersection of **two** other particular cases: the electromagnetic projection, which supplies the charge and makes the spin-$\tfrac12$ block exactly QED, and the free layer, which supplies the masses and the other two carriers. **Its content is drawn from the two and the drawing is a limit in neither direction**, because the charge is bounded by the couplings it is made of — so the parents supply pieces and the assembly is this category's own step.
 
@@ -196,7 +196,7 @@ The nineteen parameters become four — three masses and a charge — and two co
 | Symbol | Meaning |
 |---|---|
 | Case 1 | the corner with no coordinate moved; this category |
-| the two axes | $\hbar$ and $v/c$, the two lattice coordinates that define the four quadrants |
+| the two axes | $\frac{h}{2\pi}$ and $v/c$, the two lattice coordinates that define the four quadrants |
 | the projection | restriction to $\mathrm{U}(1)_{\mathrm{em}}$, which supplies the charge and the spin-$\tfrac12$ carrier |
 | the free layer | the display de-gauged, which supplies the masses and the other two carriers |
 | $h$ | the action quantum, appearing in $e^{2\pi i q/h}$; a unit, not a parameter |

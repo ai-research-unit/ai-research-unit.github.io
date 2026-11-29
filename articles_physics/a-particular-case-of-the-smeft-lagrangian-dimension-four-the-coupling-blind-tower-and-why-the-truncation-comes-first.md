@@ -142,7 +142,7 @@ $$
 |---|---|
 | [Wave–Particle Duality and the Fourier Transform](wave-particle-duality-and-the-fourier-transform.html) | a quadratic free action, whose symbol is the dispersion law |
 | [The Differentiable Field](the-differentiable-field-one-primary-equation-and-the-linear-sector.html) | the dictionary that reads the free terms as biquaternion elements |
-| [The Three Wavenumbers](the-three-wavenumbers-of-a-particle.html) | the dispersion laws of the four free equations, in one rule $k=p/\hbar$ |
+| [The Three Wavenumbers](the-three-wavenumbers-of-a-particle.html) | the dispersion laws of the four free equations, in one rule $k=p\frac{2\pi}{h}$ |
 | [The Biquaternion D'Alembertian](the-biquaternion-dalembertian-and-its-greens-functions.html) | the propagators, which are the inverses of those symbols |
 | [Helicity](helicity-in-biquaternionic-form.html) | the little group of a free field, and the massless limit that enlarges it |
 | [Conformal Invariance](conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html) | the massless limit of the four free terms, where the trace vanishes |

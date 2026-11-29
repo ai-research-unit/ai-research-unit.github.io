@@ -126,12 +126,12 @@ The $\sin^2$ term is CP-conserving, the $\sin$ term is not, and the coefficient 
 The oscillation length, and its size. The phase is
 
 $$
-\frac{\delta m^{2}c^{3}}{4\hbar}\,\frac{L}{E}=6.388\times10^{58}\,\frac{\delta m^{2}[\mathrm{kg}^{2}]\,L[\mathrm{m}]}{E[\mathrm{J}]} ,
+\frac{2\pi\,\delta m^{2}c^{3}}{4h}\,\frac{L}{E}=6.388\times10^{58}\,\frac{\delta m^{2}[\mathrm{kg}^{2}]\,L[\mathrm{m}]}{E[\mathrm{J}]} ,
 $$
 
 and the numbers explain the whole experimental programme:
 
-| Experiment | $L$ | $E$ | $\delta m^2$ | Phase $\delta m^{2}c^{3}L/(4\hbar E)$ | Oscillation length |
+| Experiment | $L$ | $E$ | $\delta m^2$ | Phase $\delta m^{2}c^{3}L/(\frac{2h}{\pi} E)$ | Oscillation length |
 |---|---|---|---|---|---|
 | T2K | $2.95\times10^{5}$ m | $9.613\times10^{-11}$ J | $7.978\times10^{-75}$ | $1.56$ rad $=89.6^\circ$ | $5.93\times10^{5}$ m |
 | NOvA | $8.10\times10^{5}$ m | $3.204\times10^{-10}$ J | $7.978\times10^{-75}$ | $1.29$ rad $=73.8^\circ$ | $1.976\times10^{6}$ m |

@@ -134,5 +134,5 @@ Two escapes are available and the corpus uses both: degeneracy, which removes th
 - [The Dirac–Bergmann Algorithm: First- and Second-Class Constraints](the-dirac-bergmann-algorithm-first-and-second-class-constraints.html), for the constraint that removes the degenerate pair.
 - [Belinfante–Rosenfeld: Why the Canonical Stress Tensor Is Not Symmetric](belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric.html), for the Korteweg stress as constitutive rather than bookkeeping.
 - [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html), for a second-order appearance in the equations that is not one in the density.
-- [The Three Scales: $c$, $\hbar$ and $k_B$ as the Three Continuations](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html), the section's other result about the shape of the chain.
+- [The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html), the section's other result about the shape of the chain.
 - [The Discrete Lattice and the Thermal Circle](the-discrete-lattice-and-the-thermal-circle.html), for the corpus's discreteness and the doublers' home.

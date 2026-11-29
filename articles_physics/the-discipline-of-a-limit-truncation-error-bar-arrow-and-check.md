@@ -23,12 +23,12 @@ $$
 | Case | $\mathcal L_{\mathrm{discarded}}$ | $\mathcal L_{\mathrm{corner}}$ |
 |---|---|---|
 | $1$ | nothing | $\mathcal L^{(4)}$ |
-| $2$ | the loop sum $\sum_{n\ge1}\hbar^n\mathcal L_n$, which is not a set of terms of $\mathcal L$ | $\mathcal L^{(4)}$ at its tree value |
+| $2$ | the loop sum $\sum_{n\ge1}\left(\frac{h}{2\pi}\right)^{n}\mathcal L_n$, which is not a set of terms of $\mathcal L$ | $\mathcal L^{(4)}$ at its tree value |
 | $3$ | the lower Dirac component and $\mathcal O(v^2/c^2)$ of the upper | a Pauli row with spin–orbit |
 | $4$ | the antiparticle half and $\mathcal O(v^2/c^2)$ | $\mathcal L_{\mathrm{NRQED}}$ |
 | $5$ | everything off the extremal path | the eikonal phase |
 | $6$ | $\sum_{d\ge5}\Lambda^{4-d}C_i\mathcal O_i$ | $\mathcal L^{(4)}$ |
-| $7$ | $-\dfrac{\hbar^2}{8m}\dfrac{(\nabla\rho)^2}{\rho}$ | the fluid Lagrangian |
+| $7$ | $-\dfrac{h^{2}}{32\pi^{2}m}\dfrac{(\nabla\rho)^2}{\rho}$ | the fluid Lagrangian |
 | $8$ | the expansion itself, not a term | $\mathcal L^{(4)}$, unexpanded |
 
 **Requirement one is a statement about the third column, and the two columns before it say why it cannot always be read the same way.** The error is the size of what the second column holds, measured against what the third holds. For cases $3$–$7$ that is a ratio of terms and the error is a power of the corner's coordinate, which is what the article's error bars compute. For case $2$ the second column holds no term of $\mathcal L$ at all — a loop is a correction to a coefficient — so its error is a power of $\alpha$ and not the size of a deleted term. For case $8$ the second column is empty and the first requirement has nothing to attach to, which is why that corner's entry in the ledger is a refusal and not a number.
@@ -62,7 +62,7 @@ $$
 
 | Technique | What is done | Where it is used |
 |---|---|---|
-| substitute an ansatz | write the field as an amplitude times a phase, $e^{iS/\hbar}$, and read the real and imaginary parts | case 2 and case 5, the classical and adiabatic corners |
+| substitute an ansatz | write the field as an amplitude times a phase, $e^{iS\frac{2\pi}{h}}$, and read the real and imaginary parts | case 2 and case 5, the classical and adiabatic corners |
 | integrate out a heavy field | solve the heavy field's equation of motion and substitute, or expand the propagator at low momentum | case 6, the Fermi theory and every threshold |
 | expand in a basis | project on a complete set of operators of increasing dimension or increasing powers of $1/m$ | case 4, the non-relativistic expansion |
 
@@ -92,7 +92,7 @@ $$
 
 **Case 2 has no anomalous moment.** At tree level $g=2$ exactly, so the corner predicts $a_e=0$ against a measured $1.16\times10^{-3}$. A reader who uses case 2 for a magnetic moment gets an answer wrong in the third digit and has no way to know it from within the corner.
 
-**Case 3 loses the Lamb shift, and it loses it twice.** The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1057.845\ \mathrm{MHz}$, and it is a loop effect, so the corner that sets $\hbar\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure *partial* and not fine structure complete.
+**Case 3 loses the Lamb shift, and it loses it twice.** The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1057.845\ \mathrm{MHz}$, and it is a loop effect, so the corner that sets $\frac{h}{2\pi}\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure *partial* and not fine structure complete.
 
 **Case 4 loses pair production, and therefore positronium.** The non-relativistic corner keeps the electron and the photon and deletes the positron; a bound state of an electron and a positron is outside it, and so is every process above the pair threshold. The running of $\alpha$ above $2m_e$ is likewise outside: the corner has a fixed $\alpha$ and the logarithm must be put in by matching.
 
@@ -100,7 +100,7 @@ $$
 
 **Case 6 cannot produce the $W$'s own width.** The $W$ has been integrated out, so its decay is a matching condition on the four-fermion coefficient and not a process of the corner. Any question about a $W$ resonance is a question for case 1.
 
-**Case 7 has no quantum potential.** The mean-field corner drops the term $\hbar^2\nabla^2\sqrt\rho/\sqrt\rho$, which is exactly the term that produces interference between separated packets. It reproduces the Euler equation and the quantised circulation and it cannot reproduce the double slit.
+**Case 7 has no quantum potential.** The mean-field corner drops the term $\frac{h^{2}}{4\pi^{2}}\nabla^2\sqrt\rho/\sqrt\rho$, which is exactly the term that produces interference between separated packets. It reproduces the Euler equation and the quantised circulation and it cannot reproduce the double slit.
 
 **Case 8 has no error bar.** This is the honest failure of the non-perturbative corner: in general there is no expansion parameter, and a number computed there is either exact by a symmetry, controlled by a lattice spacing, or uncontrolled. [Strong Field: The Non-Perturbative Corner](strong-field-the-non-perturbative-corner.html) states the three exceptions.
 
@@ -130,7 +130,7 @@ $$
 6. The integration rule. Removing a field generates a contact term; it does not merely delete.
 7. The checks. Seven corners, seven independent results.
 8. The failures. Seven failures named, and one corner with none available.
-9. The Lamb shift. $\hbar\to0$ cannot produce it at any order, which is why case 3 is partial.
+9. The Lamb shift. $\frac{h}{2\pi}\to0$ cannot produce it at any order, which is why case 3 is partial.
 10. The ledger. Every corner appears once in each column.
 
 ## Summary

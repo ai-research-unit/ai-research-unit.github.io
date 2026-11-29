@@ -378,7 +378,7 @@ The primordial rung is the strong case because it is the same decomposition at $
 | $\Omega_{\imath}$ | $U^{\dagger}D_{\imath}U$, the covariant frame derivative; the fluid's velocity at the primordial rung |
 | $\Xi$ | the $4\times4$ Hermitian scalar of the primordial rung — a different object from $\tilde\Xi$, and the tilde is the whole of the distinction |
 | $P$ | $\mathrm{diag}(\rho_{1},\dots,\rho_{4})$, the eigenvalues of $\Xi$; the four densities |
-| $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$; the corpus uses $h$ and not $\hbar$, so $h^{2}/4\pi^{2}=(h/2\pi)^{2}$ is the action quantum squared and the $4\pi^{2}$ is not a stray factor |
+| $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$; the corpus writes the action quantum as $\frac{h}{2\pi}$ and never by a letter of its own, so $h^{2}/4\pi^{2}=(h/2\pi)^{2}$ is the action quantum squared and the $4\pi^{2}$ is not a stray factor |
 | $D_{\imath}$ | $\partial_{\imath}-ig_{4}A_{\imath}$, the covariant derivative; $F$ its curvature |
 | slot | one of the six places a fluid equation can fill: density, continuity, velocity, vorticity, acceleration, state |
 

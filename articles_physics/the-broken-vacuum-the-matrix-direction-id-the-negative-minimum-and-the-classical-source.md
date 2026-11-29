@@ -298,7 +298,7 @@ $$
 | contribution below VR | sign | magnitude |
 | --- | --- | --- |
 | classical Higgs depth | negative | $2.5\times10^{45}\ \mathrm{J\,m^{-3}}$ |
-| zero-point sum | by species | cutoff-dependent, $\Lambda_{\mathrm{cut}}^{4}/(16\pi^{2}\hbar^{3}c^{3})$ per boson, opposite per fermion |
+| zero-point sum | by species | cutoff-dependent, $\pi\Lambda_{\mathrm{cut}}^{4}/(2h^{3}c^{3})$ per boson, opposite per fermion |
 | QCD anomaly at nonzero $F$ | quantum | not computed at the vacuum |
 | measured vacuum energy | positive | $5.3\times10^{-10}\ \mathrm{J\,m^{-3}}$ |
 

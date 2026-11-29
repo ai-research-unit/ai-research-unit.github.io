@@ -1,4 +1,4 @@
-# __The $\hbar$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping__
+# __The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping__
 
 ## Introduction
 
@@ -25,7 +25,7 @@ $$
 and let $H(r,\vec p)=\lvert\vec p\rvert^{2}/(2m)+V(r)$ be its symbol. Then the exact equation for the Wigner function is
 
 $$
-\frac{\partial W}{\partial t}=\frac{2\pi 2}{h}\sin\!\left(\frac{h}{4\pi}\Lambda\right)\bigl(H\,W\bigr),
+\frac{\partial W}{\partial t}=\frac{4\pi }{h}\sin\!\left(\frac{h}{4\pi}\Lambda\right)\bigl(H\,W\bigr),
 \qquad
 \Lambda=\overleftarrow{\frac{\partial}{\partial r_{\imath}}}\overrightarrow{\frac{\partial}{\partial p_{\imath}}}
 -\overleftarrow{\frac{\partial}{\partial p_{\imath}}}\overrightarrow{\frac{\partial}{\partial r_{\imath}}},
@@ -46,7 +46,7 @@ Two consequences of the counting, both standard. First, the series terminates at
 The order-$\frac{h^{2}}{4\pi^{2}}$ term of the sine expansion carries the coefficient $1/24$ and the third derivative of the potential. From $\sin z=z-z^{3}/6+\cdots$ with $z=\frac{h}{2\pi}\Lambda/2$,
 
 $$
-\frac{2\pi 2}{h}\sin\!\left(\frac{h}{4\pi}\Lambda\right)
+\frac{4\pi }{h}\sin\!\left(\frac{h}{4\pi}\Lambda\right)
 =\Lambda-\frac{h^{2}}{96\pi^{2}}\Lambda^{3}+\mathcal{O}(\frac{h^{4}}{(2\pi)^{4}}),
 $$
 
@@ -74,7 +74,7 @@ This is worth one paragraph of explanation, because it is not an accident. Each 
 The same argument repeats at every order, so the expansion can be written down whole. The term of order $\frac{h^{2k}}{(2\pi)^{2k}}$ is $\Lambda^{2k+1}$ with the same selection, and the only surviving piece is again purely positional on $H$:
 
 $$
-\frac{2\pi 2}{h}\sin\left(\frac{h\Lambda}{4\pi}\right)(H,W)
+\frac{4\pi }{h}\sin\left(\frac{h\Lambda}{4\pi}\right)(H,W)
 =\Lambda(H,W)-\frac{h^{2}}{96\pi^{2}}V'''\frac{\partial^{3}W}{\partial p_{\imath}^{3}}
 +\frac{h^{4}}{30720\pi^{4}}V^{(5)}\frac{\partial^{5}W}{\partial p_{\imath}^{5}}+\mathcal{O}(\frac{h^{6}}{(2\pi)^{6}}),
 $$
@@ -202,7 +202,7 @@ W_0(r,\vec p)=\frac{1}{\pi \frac{h}{2\pi}}
 \exp\!\left(-\frac{2\pi m\omega\,r_{\imath}^{2}}{h}-\frac{p_{\imath}^{2}}{m\omega \frac{h}{2\pi}}\right),
 $$
 
-whose position and momentum variances are $\sigma^{2}=\frac{h}{2\pi 2m\omega}$ and $\sigma_{p}^{2}=m\omega\frac{h}{2\pi 2}$. Its time derivative is zero because it is stationary, and the drift terms cancel identically:
+whose position and momentum variances are $\sigma^{2}=\frac{h}{4\pi m\omega}$ and $\sigma_{p}^{2}=m\omega\frac{h}{4\pi }$. Its time derivative is zero because it is stationary, and the drift terms cancel identically:
 
 $$
 \frac{p_{\imath}}{m}\frac{\partial W_0}{\partial r_{\imath}}
@@ -211,7 +211,7 @@ $$
 +m\omega^{2}r_{\imath}\frac{2}{m\omega \frac{h}{2\pi}}p_{\imath}\right)=0,
 $$
 
-since the two coefficients are $-\frac{2\pi 2p_{\imath}\omega r_{\imath}}{h}$ and $+\frac{2\pi 2p_{\imath}\omega r_{\imath}}{h}$. With the variance $\sigma^{2}=\frac{h}{2\pi 2m\omega}$ the numbers are $\sigma^{2}=\sigma_{p}^{2}=\frac{h}{2\pi 2m\omega}$, $1/(m\sigma^{2})=\frac{2\pi 2\omega}{h}$ and $m\omega^{2}/\sigma_{p}^{2}=\frac{2\pi 2\omega}{h}$, and the cancellation is the equality of those two numbers. This is the check that the drift display's coefficients are right: a factor of two error anywhere in it would leave $2$ against $1$ or $2$ against $4$, and the residual would be a non-zero multiple of $W_0$.
+since the two coefficients are $-\frac{4\pi p_{\imath}\omega r_{\imath}}{h}$ and $+\frac{4\pi p_{\imath}\omega r_{\imath}}{h}$. With the variance $\sigma^{2}=\frac{h}{4\pi m\omega}$ the numbers are $\sigma^{2}=\sigma_{p}^{2}=\frac{h}{4\pi m\omega}$, $1/(m\sigma^{2})=\frac{4\pi \omega}{h}$ and $m\omega^{2}/\sigma_{p}^{2}=\frac{4\pi \omega}{h}$, and the cancellation is the equality of those two numbers. This is the check that the drift display's coefficients are right: a factor of two error anywhere in it would leave $2$ against $1$ or $2$ against $4$, and the residual would be a non-zero multiple of $W_0$.
 
 ### What the correction is, and what it is not
 
@@ -285,7 +285,7 @@ One thing this article should not be read as claiming. It does not claim that th
 
 ## What Is Established and What Is Interpretation
 
-Established. The Moyal-bracket equation for the Wigner element, and the exact identity $\Lambda^{3}(H,W)=V'''\partial_{p}^{3}W$ for a Hamiltonian at most quadratic in momentum, verified in a computer algebra system. The expansion $\frac{2\pi 2}{h}\sin(\frac{h}{2\pi}\Lambda/2)=\Lambda-\tfrac{h^{2}}{96\pi^{2}}\Lambda^{3}+\cdots$ and the resulting kinetic equation with its order-$\frac{h^{2}}{4\pi^{2}}$ term. The vanishing of the zeroth, first and second moments of that term, hence the exactness of the continuity equation, and the value $-6\rho_{\mathrm{num}}$ of its third moment. The exactness of the classical drift equation for a quadratic potential, checked analytically on the oscillator ground state with the numbers $\sigma^{2}=\sigma_{p}^{2}=1/2$, $1/(m\sigma^{2})=2$, $m\omega^{2}/\sigma_{p}^{2}=2$. The relativistic drift as a contraction with the flow element, and the shell relation $p_{\Phi,\jmath}p_{\Phi,\jmath}+m^{2}c^{2}+2mQ_{\mathrm{qnt}}=0$ with every index low.
+Established. The Moyal-bracket equation for the Wigner element, and the exact identity $\Lambda^{3}(H,W)=V'''\partial_{p}^{3}W$ for a Hamiltonian at most quadratic in momentum, verified in a computer algebra system. The expansion $\frac{4\pi }{h}\sin(\frac{h}{2\pi}\Lambda/2)=\Lambda-\tfrac{h^{2}}{96\pi^{2}}\Lambda^{3}+\cdots$ and the resulting kinetic equation with its order-$\frac{h^{2}}{4\pi^{2}}$ term. The vanishing of the zeroth, first and second moments of that term, hence the exactness of the continuity equation, and the value $-6\rho_{\mathrm{num}}$ of its third moment. The exactness of the classical drift equation for a quadratic potential, checked analytically on the oscillator ground state with the numbers $\sigma^{2}=\sigma_{p}^{2}=1/2$, $1/(m\sigma^{2})=2$, $m\omega^{2}/\sigma_{p}^{2}=2$. The relativistic drift as a contraction with the flow element, and the shell relation $p_{\Phi,\jmath}p_{\Phi,\jmath}+m^{2}c^{2}+2mQ_{\mathrm{qnt}}=0$ with every index low.
 
 Interpretation. That the $\frac{h^{2}}{4\pi^{2}}$ term is the phase-space form of the quantum force. The term is a fact of the expansion; its identification with $-\vec\nabla_\Phi Q_{\mathrm{qnt}}$ is a reading of it in the fluid variables, and the two are related by the moments — precisely, by the third moment and beyond, since the lower ones vanish. The article states the reading and marks it as one.
 
@@ -293,11 +293,11 @@ Not claimed. That the correction term is enough for a quantum kinetic theory of 
 
 ## Summary
 
-The Wigner element of the scalar field satisfies an exact equation whose generator is the Moyal bracket, $\partial_t W=\frac{2\pi 2}{h}\sin(\frac{h}{2\pi}\Lambda/2)(H,W)$ with $\Lambda=\overleftarrow{\partial_{r_k}}\overrightarrow{\partial_{p_k}}-\overleftarrow{\partial_{p_k}}\overrightarrow{\partial_{r_k}}$, every index low. Expanding the sine gives the classical drift at order $\frac{h^{0}}{(2\pi)^{0}}$ and one term at order $\frac{h^{2}}{4\pi^{2}}$; for a Hamiltonian at most quadratic in momentum the third-order term is exactly $\Lambda^{3}(H,W)=V'''\partial_{p}^{3}W$, so the expansion is not approximate at that order.
+The Wigner element of the scalar field satisfies an exact equation whose generator is the Moyal bracket, $\partial_t W=\frac{4\pi }{h}\sin(\frac{h}{2\pi}\Lambda/2)(H,W)$ with $\Lambda=\overleftarrow{\partial_{r_k}}\overrightarrow{\partial_{p_k}}-\overleftarrow{\partial_{p_k}}\overrightarrow{\partial_{r_k}}$, every index low. Expanding the sine gives the classical drift at order $\frac{h^{0}}{(2\pi)^{0}}$ and one term at order $\frac{h^{2}}{4\pi^{2}}$; for a Hamiltonian at most quadratic in momentum the third-order term is exactly $\Lambda^{3}(H,W)=V'''\partial_{p}^{3}W$, so the expansion is not approximate at that order.
 
 The drift equation, $\partial_t W+(p_{\imath}/m)\partial_{r_k}W-V'\partial_{p_k}W=0$, has the worldlines as its characteristics and is the statement that the phase-space flow is incompressible; its velocity field is divergenceless identically, which is Liouville's theorem rather than an assumption. With $r'_t$ a length, the temporal derivative carries a factor $c$, the same factor that gives $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$.
 
-The correction is $-\tfrac{h^{2}}{96\pi^{2}}V'''\partial_{p}^{3}W$. It is a total momentum derivative, so its zeroth, first and second moments vanish identically and the continuity equation is exact; its third moment is $-6\rho_{\mathrm{num}}$, which is why the correction's fluid mark is in the heat flow and not in the pressure. It vanishes for a quadratic potential, where the classical drift equation is therefore exact — checked on the oscillator ground state, where the drift terms cancel because $1/(m\sigma^{2})$ and $m\omega^{2}/\sigma_{p}^{2}$ are both $\frac{2\pi 2\omega}{h}$.
+The correction is $-\tfrac{h^{2}}{96\pi^{2}}V'''\partial_{p}^{3}W$. It is a total momentum derivative, so its zeroth, first and second moments vanish identically and the continuity equation is exact; its third moment is $-6\rho_{\mathrm{num}}$, which is why the correction's fluid mark is in the heat flow and not in the pressure. It vanishes for a quadratic potential, where the classical drift equation is therefore exact — checked on the oscillator ground state, where the drift terms cancel because $1/(m\sigma^{2})$ and $m\omega^{2}/\sigma_{p}^{2}$ are both $\frac{4\pi \omega}{h}$.
 
 Relativistically the drift is a contraction with the flow element and the shell is a constraint in the corpus's divided form, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$. The two $\frac{h^{2}}{4\pi^{2}}$'s of the article — the shell's broadening and the kinetic correction — are one $\frac{h^{2}}{4\pi^{2}}$, read on the shell and off it. Temperature enters only through the state, and the equilibrium solution annihilates the correction's odd moments, so there is no spurious equilibrium heat flow. The collision integral, its self-energy and the entropy production it carries are [The Schwinger–Keldysh Formalism in Biquaternionic Form](the-schwinger-keldysh-formalism-in-biquaternionic-form.html)'s, and are cited rather than repeated.
 

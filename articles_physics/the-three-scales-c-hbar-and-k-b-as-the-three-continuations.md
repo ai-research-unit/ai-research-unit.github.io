@@ -1,10 +1,10 @@
-# __The Three Scales: $c$, $\hbar$ and $k_B$ as the Three Continuations__
+# __The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations__
 
 ## Introduction
 
 **The claim.** The corpus's chain of arrows crosses a change of unit exactly three times, and it carries exactly three constants for the crossing: $c$ between space and time, $\frac{h}{2\pi}$ between action and phase, $k_B$ between energy and temperature. **Each is an exchange rate between two quantities that the algebra itself does not distinguish**, and each marks one of the three continuations — the causal, the quantum and the thermal — that turn a Lagrangian's solutions into a physical world.
 
-**What is established.** Four things. First, what a constant of this kind *is* here: not a parameter of the algebra, but a rate between two of the reading's labels, and setting it to one is a choice of chart and not a physical statement. Second, the three, each with its arrow, its combination in the corpus's letters, and its limit. Third, the sharp asymmetry: **two of the three carry a physical limit and one does not** — $c$ and $\hbar$ mark regimes, and $k_B$ marks none, because a temperature is a rate and not a scale. Fourth, the one combination that carries all three, $c\beta=\frac{hc}{2\pi k_BT}$, which is the circumference of the thermal circle measured in the spacetime's own length.
+**What is established.** Four things. First, what a constant of this kind *is* here: not a parameter of the algebra, but a rate between two of the reading's labels, and setting it to one is a choice of chart and not a physical statement. Second, the three, each with its arrow, its combination in the corpus's letters, and its limit. Third, the sharp asymmetry: **two of the three carry a physical limit and one does not** — $c$ and $\frac{h}{2\pi}$ mark regimes, and $k_B$ marks none, because a temperature is a rate and not a scale. Fourth, the one combination that carries all three, $c\beta=\frac{hc}{2\pi k_BT}$, which is the circumference of the thermal circle measured in the spacetime's own length.
 
 **What is not new.** That these are the constants of relativity, quantum mechanics and thermodynamics is not a claim. **What the corpus adds is the count**: why three and not four, what each converts, which arrow each belongs to, and the observation that the corpus's own symbols already exhibit the exchange rates without ever saying so.
 
@@ -34,23 +34,23 @@ $$
 
 **What is not claimed.** That $c$ is derived. It is the rate the reading supplies, and the corpus's metric does not produce it: $\mathrm{U}(1,3)$ fixes the signature and not the exchange rate.
 
-## $\hbar$: Action and Phase
+## $\frac{h}{2\pi}$: Action and Phase
 
 **Where it enters.** The polar word's exponent is a phase, and the phase is the action divided by the quantum:
 
 $$
 \tilde\Xi=n_{\mathrm{num}}\,e^{\frac{2\pi iS}{h}},
 \qquad
-\frac{h}{2\pi}=\hbar .
+\theta_{\mathrm{act}}=\frac{2\pi S}{h}.
 $$
 
-**The constant appears as $\frac{h}{2\pi}$ and not as $h$** because the exponent must be an angle and one turn is $2\pi$; **the corpus writes $\hbar$ where it writes a derivative and $\frac{h}{2\pi}$ where it writes a turn.** [The chemical potential article](the-chemical-potential-is-the-phases-frequency.html) is the place where the two writings meet: $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu$.
+**The constant appears as $\frac{h}{2\pi}$ and not as $h$** because the exponent must be an angle and one turn is $2\pi$; **the corpus writes that quotient and leaves the $2\pi$ on the page wherever a turn is meant.** [The chemical potential article](the-chemical-potential-is-the-phases-frequency.html) is the place where the two writings meet: $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu$.
 
-**Its other entrance, and it is the same rate.** The canonical bracket's $i\hbar$ and the commutator's $i$ are the statement that the algebra's non-commutativity, read as a physical commutator, has the units of action. **So $\frac{h}{2\pi}$ is the rate between the algebra's angle and the reading's action**, exactly as $c$ is the rate between the algebra's temporal coefficient and the reading's second.
+**Its other entrance, and it is the same rate.** The canonical bracket's $i\frac{h}{2\pi}$ and the commutator's $i$ are the statement that the algebra's non-commutativity, read as a physical commutator, has the units of action. **So $\frac{h}{2\pi}$ is the rate between the algebra's angle and the reading's action**, exactly as $c$ is the rate between the algebra's temporal coefficient and the reading's second.
 
-**Its limit.** $\hbar\to0$ at fixed action is the ray limit: the phase oscillates without limit, the polar word's interference terms average away, and the fluid's guidance relation becomes the classical one. **This is the second continuation**, and the corpus's reverse-Madelung map is its exact statement: the fluid is what the wave becomes when the phase's rate is large compared to the action scale.
+**Its limit.** $\frac{h}{2\pi}\to0$ at fixed action is the ray limit: the phase oscillates without limit, the polar word's interference terms average away, and the fluid's guidance relation becomes the classical one. **This is the second continuation**, and the corpus's reverse-Madelung map is its exact statement: the fluid is what the wave becomes when the phase's rate is large compared to the action scale.
 
-**The trap the corpus avoids and a reader may not.** Writing $\hbar=1$ is a chart choice, and it hides the fact that the phase and the action are different labels. **A display that sets $\hbar=1$ and then claims a dimension is a display that has forgotten which chart it is in**; the corpus's rule that a display carries its whole dimension or none is the guard, and it is why the exponent in the polar word is written $\frac{2\pi S}{h}$ and not $S$.
+**The trap the corpus avoids and a reader may not.** Writing $\frac{h}{2\pi}=1$ is a chart choice, and it hides the fact that the phase and the action are different labels. **A display that sets $\frac{h}{2\pi}=1$ and then claims a dimension is a display that has forgotten which chart it is in**; the corpus's rule that a display carries its whole dimension or none is the guard, and it is why the exponent in the polar word is written $\frac{2\pi S}{h}$ and not $S$.
 
 ## $k_B$: Energy and Period
 
@@ -91,7 +91,7 @@ $$
 | $\frac{\mu_{\mathrm{chm}}}{k_BT}=\beta\omega_\mu$ | $\frac{h}{2\pi}$, $k_B$ | $c$, because it is a ratio of rates |
 | $mc^{2}$ | $c$, the mass | $\frac{h}{2\pi}$ and $k_B$, because it is a rest energy |
 | $\frac{2\pi S}{h}$ | $\frac{h}{2\pi}$ | $c$ and $k_B$, because it is a phase |
-| $\frac{mc}{\hbar}=2\pi\nu_m$ | $c$, $\frac{h}{2\pi}$, the mass | $k_B$, because it is a zero-temperature rate |
+| $\frac{2\pi\,mc}{h}=2\pi\nu_m$ | $c$, $\frac{h}{2\pi}$, the mass | $k_B$, because it is a zero-temperature rate |
 
 **Each row is a statement about which structure the object is blind to**, and the corpus's articles sit in rows: the fluid articles in the third, the quantisation articles in the fifth, the mass articles in the sixth.
 
@@ -117,7 +117,7 @@ $$
 
 The algebra carries no unit, so every dimension belongs to the physical reading, and each of the corpus's three constants is an exchange rate between two of the reading's labels: $c$ between the temporal and spatial coefficients of a bivector, $\frac{h}{2\pi}$ between the algebra's angle and the reading's action, and $k_B$ between a period and a temperature.
 
-Two of the three mark regimes — $c\to\infty$ is the Galilean limit and $\hbar\to0$ the ray limit — and the third does not, because **a temperature is a rate and not a scale**. The third continuation's parameter is therefore $\beta$, the thermal circle's circumference, and $k_B$ is what names its inverse.
+Two of the three mark regimes — $c\to\infty$ is the Galilean limit and $\frac{h}{2\pi}\to0$ the ray limit — and the third does not, because **a temperature is a rate and not a scale**. The third continuation's parameter is therefore $\beta$, the thermal circle's circumference, and $k_B$ is what names its inverse.
 
 The one combination that carries all three is $c\beta=\frac{hc}{2\pi k_BT}$, the thermal circle's circumference in the spacetime's own length and the relativistic thermal wavelength: the length at which the causal, quantum and thermal structures are simultaneously relevant. **Its presence in the list of standard objects makes the count visible**, since each other object is blind to one of the three.
 
@@ -129,14 +129,14 @@ Three constants because the chain crosses a unit exactly three times, and no fou
 | --- | --- |
 | $c$ | The rate between the temporal and spatial labels; $r'_t=ct$ |
 | $r'_t$, $\partial_{t'}=c\,\partial_{r'_t}$ | The temporal coordinate in length units and its derivative |
-| $\frac{h}{2\pi}=\hbar$ | The rate between the algebra's angle and the reading's action |
+| $\frac{h}{2\pi}$ | The rate between the algebra's angle and the reading's action |
 | $\tilde\Xi=n_{\mathrm{num}}e^{\frac{2\pi iS}{h}}$ | The polar word, whose exponent is a number of turns |
 | $k_B$ | The rate between a temperature and an energy per degree |
 | $\beta=\frac{h}{2\pi k_BT}$ | The thermal period; the circumference of the imaginary-time circle |
 | $\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{k_BT}$ | The twist; carries $\frac{h}{2\pi}$ and $k_B$ and not $c$ |
 | $L_\beta=c\beta=\frac{hc}{2\pi k_BT}$ | The thermal circle's circumference in length; the relativistic thermal wavelength |
 | $\lambda_T=\frac{h}{\sqrt{2\pi mk_BT}}$ | The non-relativistic thermal wavelength; the $c$-blind limit of $L_\beta$ |
-| $2\pi\nu_m=\frac{mc}{\hbar}$ | The mass rate; the rest-energy zero of the chemical potential |
+| $2\pi\nu_m=\frac{2\pi\,mc}{h}$ | The mass rate; the rest-energy zero of the chemical potential |
 | $\mathrm{U}(1,3)$ | The metric; it fixes the signature and not the exchange rates |
 
 ## Further Reading
@@ -145,7 +145,7 @@ Three constants because the chain crosses a unit exactly three times, and no fou
 - Lev D. Landau and Evgeny M. Lifshitz, *Quantum Mechanics: Non-Relativistic Theory* (3rd ed., Pergamon, 1977), §1–6, for the action quantum, the phase and the classical limit.
 - L. D. Landau and E. M. Lifshitz, *Statistical Physics, Part 1* (3rd ed., Pergamon, 1980), §44, for the thermal wavelength and the relativistic thermal scale.
 - John David Jackson, *Classical Electrodynamics* (3rd ed., Wiley, 1999), for the Gaussian and SI writings of $c$ in the field invariants.
-- Michael E. Peskin and Daniel V. Schroeder, *An Introduction to Quantum Field Theory* (Addison-Wesley, 1995), §2 and its units discussion, for the natural-unit chart and what setting $\hbar=c=1$ hides.
+- Michael E. Peskin and Daniel V. Schroeder, *An Introduction to Quantum Field Theory* (Addison-Wesley, 1995), §2 and its units discussion, for the natural-unit chart and what setting $\frac{h}{2\pi}=c=1$ hides.
 - [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), for the corpus's own rule that a display carries its whole dimension or none.
 - [The Chemical Potential Is the Phase's Frequency](the-chemical-potential-is-the-phases-frequency.html), where $\frac{h}{2\pi}$ and $k_B$ meet in the twist of the thermal circle.
 - [The Fluid–Wave Correspondence: Which Constant Each Field Carries](the-fluid-wave-correspondence-which-constant-each-field-carries.html), for the same bookkeeping applied to the reverse map's slots.

@@ -12,7 +12,7 @@ $$
 &\text{rows: } \text{a tower, not a subset} &&\text{higher-dimension operators, generated}\\
 &\text{parameters: } \text{unchanged} &&\text{every new coefficient is matched, not free}\\
 &\text{error: } e^{-2mr} &&\text{smaller than the expansion parameter}\\
-&\hbar\colon\ \text{an axiom} &&[r_j,p_k]=i\hbar\,\delta_{jk}
+&\frac{h}{2\pi}\colon\ \text{an axiom} &&[r_j,p_k]=i\frac{h}{2\pi}\,\delta_{jk}
 \end{aligned}
 \;}
 $$
@@ -27,13 +27,13 @@ $$
 
 **Third, its error is smaller than its expansion parameter.** The discipline requires an error bar, and the section's corners all pay a power of their small parameter. **This one pays an exponential**, because it deletes a *field heavier than the inverse distance of interest* and not merely a coordinate. $e^{-2mr}$ at the Bohr radius is $e^{-2/\alpha}\approx e^{-274}$. **The corner is therefore the most accurate one in physics, and it is the lattice's single exception to its own error rule.**
 
-**What the article does.** It fixes the quadrant and separates corner from category (§*The Corner and the Category*). It states why one cut here is the other half of a pair (§*One Cut, and the Other Half of It*). It gives the ledger and the tower (§*The Ledger That Goes Up*). It states the compression thesis (§*Deletion Is Not Loss*). It explains the exponential, and the discipline's exception (§*The Error Smaller Than Its Parameter*). It names the fourth failure mode of an error budget, the one no other corner exhibits (§*The Fourth Failure Mode*). It gives the status of $\hbar$ here, which is unique (§*ℏ as an Axiom*). It says what the category cannot do (§*What the Category Cannot Do*). And it places the corners inside it (§*The Corners Inside It*).
+**What the article does.** It fixes the quadrant and separates corner from category (§*The Corner and the Category*). It states why one cut here is the other half of a pair (§*One Cut, and the Other Half of It*). It gives the ledger and the tower (§*The Ledger That Goes Up*). It states the compression thesis (§*Deletion Is Not Loss*). It explains the exponential, and the discipline's exception (§*The Error Smaller Than Its Parameter*). It names the fourth failure mode of an error budget, the one no other corner exhibits (§*The Fourth Failure Mode*). It gives the status of $\frac{h}{2\pi}$ here, which is unique (§*ℏ as an Axiom*). It says what the category cannot do (§*What the Category Cannot Do*). And it places the corners inside it (§*The Corners Inside It*).
 
 ## The Corner and the Category
 
-**The four quadrants of the $(\hbar,\,v/c)$ plane.**
+**The four quadrants of the $(\frac{h}{2\pi},\,v/c)$ plane.**
 
-| | $\hbar$ kept | $\hbar\to0$ |
+| | $\frac{h}{2\pi}$ kept | $\frac{h}{2\pi}\to0$ |
 |---|---|---|
 | $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | *Relativistic Non Quantum Approximation*, Case $2$ |
 | $v/c\to0$ | **this category**, Case $4$ | *Non Relativistic Non Quantum Approximation*, Case $3$ |
@@ -46,7 +46,7 @@ $$
 
 **The corner and the category differ by scope, as in every quadrant, and the difference is largest here.** [Quantum Non-Relativistic](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html) states Case $4$ for **the fermion row and the Maxwell row** and stops: that is NRQED, an effective theory of electrons, photons and nuclei. **This category is far larger than that** — spin $1$ with the generalised Bloch ball and the qutrit obstruction, spin $\tfrac12$ with Stern–Gerlach, resonance, Zeeman and Stark, geometric phases, Majorana, spin squeezing, angular-momentum addition and the Wigner–Eckart theorem, spin $0$ with the Schrödinger equation and its standard solved problems, and an information block on entropy, POVMs, contextuality, Bell, discord, no-cloning, decoherence, channels, gates and error correction.
 
-**That scope is a consequence of the quadrant and not an accident of editorial history.** Quantum information is a **non-relativistic** subject: no protocol needs the antiparticle, and none needs a loop. **So the quadrant that keeps $\hbar$ and cuts $v/c$ is exactly the quadrant in which the information-theoretic content of the corpus lives**, and a category containing Bell, CHSH and no-cloning is the natural occupant of that quadrant rather than a departure from it.
+**That scope is a consequence of the quadrant and not an accident of editorial history.** Quantum information is a **non-relativistic** subject: no protocol needs the antiparticle, and none needs a loop. **So the quadrant that keeps $\frac{h}{2\pi}$ and cuts $v/c$ is exactly the quadrant in which the information-theoretic content of the corpus lives**, and a category containing Bell, CHSH and no-cloning is the natural occupant of that quadrant rather than a departure from it.
 
 ## One Cut, and the Other Half of It
 
@@ -145,22 +145,22 @@ $$
 
 **The third row deserves a note because it is the section's only algebra-level refusal.** [The Qutrit Problem](the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html) shows that three-level systems sit **outside** the biquaternion algebra, with three obstructions and an absent dynamical structure. **So this category contains a negative result about its own framework** — not a limit's cost but the algebra's edge — and placing it beside the generalised Bloch ball for spin $1$ is the corpus's way of saying that the edge is part of the content.
 
-## $\hbar$ as an Axiom
+## $\frac{h}{2\pi}$ as an Axiom
 
-**Across the four quadrants, $\hbar$ has three different statuses, and this quadrant's is the strictest.**
+**Across the four quadrants, $\frac{h}{2\pi}$ has three different statuses, and this quadrant's is the strictest.**
 
-| Case | The status of $\hbar$ |
+| Case | The status of $\frac{h}{2\pi}$ |
 |---|---|
 | $1$ | **a unit**, not a parameter: it multiplies no row |
 | $2$ | **absent**: the algebra carries no element for it |
 | $3$ | **absent**, and imported where a magnitude is needed |
 | **$4$** | **an axiom** |
 
-**The axiom is stated and not derived, and the corpus says why.** $[r_j,p_k]=i\hbar\,\delta_{jk}$ is an **independent axiom**: the algebra supplies the generators and the products, **but identifying the position with a multiplication operator and the momentum with a derivative is a further step.** The imaginary unit in $i\hbar$ is the central one, and it is what makes the commutator anti-Hermitian and the group unitary.
+**The axiom is stated and not derived, and the corpus says why.** $[r_j,p_k]=i\frac{h}{2\pi}\,\delta_{jk}$ is an **independent axiom**: the algebra supplies the generators and the products, **but identifying the position with a multiplication operator and the momentum with a derivative is a further step.** The imaginary unit in $i\frac{h}{2\pi}$ is the central one, and it is what makes the commutator anti-Hermitian and the group unitary.
 
-**A reader should notice what this does and does not settle.** It does **not** derive $\hbar$ from the algebra, so the corpus's refusal to produce a quantum constant is consistent across all four quadrants — Case $1$ declines to call it a parameter, Cases $2$ and $3$ cannot represent it, and Case $4$ postulates it. **What it does** is make the quantum structure of this category **a choice of representation and not a consequence of the algebra**, which is the same verdict the corpus reaches in Case $1$ by a different route.
+**A reader should notice what this does and does not settle.** It does **not** derive $\frac{h}{2\pi}$ from the algebra, so the corpus's refusal to produce a quantum constant is consistent across all four quadrants — Case $1$ declines to call it a parameter, Cases $2$ and $3$ cannot represent it, and Case $4$ postulates it. **What it does** is make the quantum structure of this category **a choice of representation and not a consequence of the algebra**, which is the same verdict the corpus reaches in Case $1$ by a different route.
 
-**The consequence is the category's identity.** Because $\hbar$ is an axiom rather than a limit, **the whole apparatus built on it survives here without approximation**: superposition, entanglement, the Born weight, the idempotents, the channels, no-cloning, the Bell bound. **These are not corners of anything** — they are what the axiomatic structure gives at any velocity — and it is why a category that has cut a coordinate can still contain the complete information theory of a qubit.
+**The consequence is the category's identity.** Because $\frac{h}{2\pi}$ is an axiom rather than a limit, **the whole apparatus built on it survives here without approximation**: superposition, entanglement, the Born weight, the idempotents, the channels, no-cloning, the Bell bound. **These are not corners of anything** — they are what the axiomatic structure gives at any velocity — and it is why a category that has cut a coordinate can still contain the complete information theory of a qubit.
 
 ## What the Category Cannot Do
 
@@ -182,17 +182,17 @@ $$
 
 ## The Corners Inside It
 
-**This category is the largest in the section and it holds the most other cases, which follows from keeping $\hbar$ while cutting $v/c$.**
+**This category is the largest in the section and it holds the most other cases, which follows from keeping $\frac{h}{2\pi}$ while cutting $v/c$.**
 
 | Inside this category | Its case | Where it sits |
 |---|---|---|
 | the Berry phase, the geometric phases of non-relativistic spin | $5$: the adiabatic corner's quantum face | *Spin $\tfrac12$*, *The applications* |
-| the spin-$\tfrac12$ path integral | the sum over paths, the $\hbar$-kept counterpart of stationary phase | *Spin $\tfrac12$*, *The quantum apparatus* |
+| the spin-$\tfrac12$ path integral | the sum over paths, the $\frac{h}{2\pi}$-kept counterpart of stationary phase | *Spin $\tfrac12$*, *The quantum apparatus* |
 | the spin-1 condensate | $7$: large $N$, the mean field | *Spin $1$*, *The applications* |
 | the whole information block | none: **what the axiom gives** | *Focus on informational aspects* |
 | the polar form of the Schrödinger equation | $3$: the non-quantum limit's launching point | *Spin $0$* |
 
-**The first and second rows are the section's cleanest case of a corner computed in both of its quadrants.** [Hannay's Angles](hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html) are the classical adiabatic phase and live one quadrant down in Case $3$; **the Berry phase is the same object with $\hbar$ kept and lives here.** **Placing them in different categories is the corpus's statement that the adiabatic corner is not a single corner but a pair**, and the division between them is exactly the $\hbar$ coordinate.
+**The first and second rows are the section's cleanest case of a corner computed in both of its quadrants.** [Hannay's Angles](hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html) are the classical adiabatic phase and live one quadrant down in Case $3$; **the Berry phase is the same object with $\frac{h}{2\pi}$ kept and lives here.** **Placing them in different categories is the corpus's statement that the adiabatic corner is not a single corner but a pair**, and the division between them is exactly the $\frac{h}{2\pi}$ coordinate.
 
 **The fourth row is the one that has no case number, and the absence is informative.** Entropy, POVMs, contextuality, Bell, discord, no-cloning, decoherence, channels, gates and error correction are **not corners of the display**: they are consequences of the axiomatic structure of §*ℏ as an Axiom*. **A reader looking for their place in the eight-corner table will not find one**, and that is correct — the table classifies truncations of the Lagrangian, and the information theory is not a truncation of anything.
 
@@ -212,9 +212,9 @@ $$
 10. The exponential. $e^{-2mr}$, $e^{-2/\alpha}\approx e^{-274}$ at the Bohr radius, so the error is not a power of $v/c$.
 11. The exception. This is the lattice's only corner whose error is below its expansion parameter.
 12. The fourth failure mode. The proton radius, $\sim4\%$ between two determinations, is the actual limit: the corner is not the limit, the radius is.
-13. The axiom. $[r_j,p_k]=i\hbar\delta_{jk}$ is not derived; it is the step from generators to operators.
+13. The axiom. $[r_j,p_k]=i\frac{h}{2\pi}\delta_{jk}$ is not derived; it is the step from generators to operators.
 14. The information block. No case number, because it is what the axiom gives at any velocity.
-15. The pairs of corners. Hannay here and in Case $3$; the Berry phase is the same object with $\hbar$ kept.
+15. The pairs of corners. Hannay here and in Case $3$; the Berry phase is the same object with $\frac{h}{2\pi}$ kept.
 16. The qutrit. Out of the algebra, so the refusal holds in every quadrant.
 
 ## Summary
@@ -227,7 +227,7 @@ This category is Case $4$: the velocity cut, the loop kept, and the result non-r
 
 **And its error is smaller than its expansion parameter**, because it deletes a field heavier than the inverse distance of interest and pays $e^{-2mr}$ rather than a power of $v/c$. At the Bohr radius that is $e^{-274}$, which is why the corner holds the twelve-digit moment and the $10^{-15}$ transition — **and why the lattice's rule that a corner's error is a power of its coordinate has one exception.** Its actual limit is neither coordinate nor loop but an imported radius: **the corner is not the limit, the radius is.**
 
-$\hbar$ is an **axiom** here, and that is what makes the category's information block possible: superposition, entanglement and the no-cloning bound are what the axiom gives at any velocity, **not corners of the display**, and the eight-corner table rightly has no row for them.
+$\frac{h}{2\pi}$ is an **axiom** here, and that is what makes the category's information block possible: superposition, entanglement and the no-cloning bound are what the axiom gives at any velocity, **not corners of the display**, and the eight-corner table rightly has no row for them.
 
 ## Summary of Notation
 
@@ -244,12 +244,12 @@ $\hbar$ is an **axiom** here, and that is what makes the category's information 
 ## Further Reading
 
 - [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The same corner for the display's fermion and Maxwell rows: NRQED, three routes, and the exponential.
-- [Classical Non-Relativistic: $\hbar\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order, and the Thomas half that the other order destroys.
+- [Classical Non-Relativistic: $\frac{h}{2\pi}\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order, and the Thomas half that the other order destroys.
 - [Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html). The neighbouring quadrant, and the corner borrowed here by arithmetic.
 - [Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian](relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html). The quadrant above, and the parent this one cuts.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $4$ among the eight, and the non-commutation with Case $2$.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The error rule this corner is the exception to.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The other corner that works by deleting a field, and the other place an exponential appears.
-- [The Quantum–Classical Divide](the-quantum-classical-divide-in-the-biquaternion-framework.html). The criterion as a count of partitions, and why classicality is not $\hbar\to0$.
-- [The Biquaternion Framework and the Canonical Commutation Relation](the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html). $\hbar$ as an axiom rather than a constant.
+- [The Quantum–Classical Divide](the-quantum-classical-divide-in-the-biquaternion-framework.html). The criterion as a count of partitions, and why classicality is not $\frac{h}{2\pi}\to0$.
+- [The Biquaternion Framework and the Canonical Commutation Relation](the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html). $\frac{h}{2\pi}$ as an axiom rather than a constant.
 - [The Qutrit Problem](the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html). The algebra's edge, and the category's negative result about its own framework.

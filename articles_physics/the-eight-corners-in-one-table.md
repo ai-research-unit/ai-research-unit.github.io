@@ -17,10 +17,10 @@ $$
 | Case | Coordinates moved | Resulting theory | Reproduces | Error | Cannot reproduce |
 |---|---|---|---|---|---|
 | 1 | none | the eight-line Lagrangian | everything | the measurement's | — |
-| 2 | $\hbar\to0$ | classical field equations; Dirac as a spinning particle | $g=2$; Proca and KG dispersion; tree widths | $\alpha/\pi\approx2.3\times10^{-3}$ | $a_e$; running; $h\to\gamma\gamma$ |
-| 3 | $\hbar\to0$, then $v/c\to0$ | Newton with spin; Pauli then Schrödinger | Thomas factor $\tfrac12$; Bohr spectrum; $j$-splitting | $10^{-5}$ from $v^2/c^2$, $10^{-3}$ from the loop | Lamb shift; degeneracy breaking |
+| 2 | $\frac{h}{2\pi}\to0$ | classical field equations; Dirac as a spinning particle | $g=2$; Proca and KG dispersion; tree widths | $\alpha/\pi\approx2.3\times10^{-3}$ | $a_e$; running; $h\to\gamma\gamma$ |
+| 3 | $\frac{h}{2\pi}\to0$, then $v/c\to0$ | Newton with spin; Pauli then Schrödinger | Thomas factor $\tfrac12$; Bohr spectrum; $j$-splitting | $10^{-5}$ from $v^2/c^2$, $10^{-3}$ from the loop | Lamb shift; degeneracy breaking |
 | 4 | $v/c\to0$ | NRQED | Lamb shift; hyperfine; $a_e$ to twelve digits | $(Z\alpha)^2$ for the bound-state series, beaten by $e^{-2mr}$; $a_e$ is set by the $\alpha$ series | pairs; positronium; running above $2m_e$ |
-| 5 | $\hbar\to0$, $\partial S$ large | Hamilton–Jacobi with BMT; WKB; eikonal | Bohr–Sommerfeld; Born limit; storage-ring precession | $\epsilon\sim Z\alpha$ | tunnelling; non-stationary paths; caustics beyond one Airy repair |
+| 5 | $\frac{h}{2\pi}\to0$, $\partial S$ large | Hamilton–Jacobi with BMT; WKB; eikonal | Bohr–Sommerfeld; Born limit; storage-ring precession | $\epsilon\sim Z\alpha$ | tunnelling; non-stationary paths; caustics beyond one Airy repair |
 | 6 | $p/\Lambda\to0$ | the renormalisable theory: the eight lines | muon lifetime; $\beta$ decay; the $d\le4$ list | $m_\mu^2/M_W^2=1.7\times10^{-6}$ | $W$ resonance; logs; loop vertices |
 | 7 | $1/N\to0$, gradients | the relativistic spin fluid | continuity; Euler; quantised circulation $h/m$ | $(\ell/L)^2$ and $1/3$ | interference; spectrum; tunnelling; fluctuations |
 | 8 | $\alpha_s$ large | instantons, condensates, confinement | $8\pi^2/g^2$; the anomaly; the lattice spectrum | none in general | any diagrammatic expansion |
@@ -37,13 +37,13 @@ $$
 \mathcal L_1=\mathcal L^{(4)}
 $$
 
-**Case 2, $\hbar\to0$.** No term is deleted: the loop corrections, which are corrections to coefficients and to Green's functions, are set to zero, and the expression stands at its tree value.
+**Case 2, $\frac{h}{2\pi}\to0$.** No term is deleted: the loop corrections, which are corrections to coefficients and to Green's functions, are set to zero, and the expression stands at its tree value.
 
 $$
 \mathcal L_2=\mathcal L^{(4)}\Big|_{\text{tree}},\qquad g=2,\quad \beta(g)=0,\quad h\to\gamma\gamma=0
 $$
 
-**Case 3, $\hbar\to0$ then $v/c\to0$.** The Dirac row becomes a Pauli row and the spin–orbit term carries the Thomas half.
+**Case 3, $\frac{h}{2\pi}\to0$ then $v/c\to0$.** The Dirac row becomes a Pauli row and the spin–orbit term carries the Thomas half.
 
 $$
 \mathcal L_3=\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi+\mathcal O(v^4/c^4)
@@ -55,10 +55,10 @@ $$
 \mathcal L_4=\mathcal L_{\mathrm{NRQED}}=\tilde\Xi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}+c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B+c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\tilde\Xi-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}
 $$
 
-**Case 5, $\hbar\to0$ and $\partial S$ large.** The density becomes a phase on one path; the Lagrangian survives only through its extremal value.
+**Case 5, $\frac{h}{2\pi}\to0$ and $\partial S$ large.** The density becomes a phase on one path; the Lagrangian survives only through its extremal value.
 
 $$
-\mathcal L_5\;\longrightarrow\;S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,\qquad \chi(\mathbf b)=-\frac{1}{\hbar v}\int V\,dz
+\mathcal L_5\;\longrightarrow\;S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,\qquad \chi(\mathbf b)=-\frac{2\pi}{h v}\int V\,dz
 $$
 
 **Case 6, $p/\Lambda\to0$.** The tower is deleted and the heavy field is replaced by its contact term.
@@ -70,7 +70,7 @@ $$
 **Case 7, $1/N\to0$ and small gradients.** The amplitude–phase split is exact and the quantum-potential term is the only thing dropped.
 
 $$
-\mathcal L_7=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{\hbar^2}{8m}\frac{(\nabla\rho)^2}{\rho}\;\longrightarrow\;-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho)
+\mathcal L_7=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{h^{2}}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho}\;\longrightarrow\;-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho)
 $$
 
 **Case 8, no expansion.** Nothing is deleted and nothing is expanded; the $\theta$ line, absent as a row in unitary gauge, is a row here.

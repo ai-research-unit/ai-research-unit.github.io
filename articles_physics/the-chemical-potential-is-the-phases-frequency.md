@@ -8,7 +8,7 @@
 
 **The identification is general; the count is the scalar column's.** $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a statement about a phase, so it applies wherever the word has one — and a word with several phases has several potentials. **The matrix rung's word carries four diagonal phases and therefore four chemical potentials**, which is the chemical-potential row of [The Rung Dictionary](the-rung-dictionary-what-the-general-symbols-mean-at-each-rung.html); the count three that this article justifies is the one-component column's. **A reader who needs the multi-component case reads the four potentials as the same identification applied four times**, and the reason the count still adds no independent field is unchanged: each potential is a rate of a phase, not a field.
 
-**What is not new.** That a condensate's chemical potential is the frequency of its phase is standard — it is the statement $\Xi=\sqrt ne^{-i\mu t/\hbar}$ in every treatment of the Gross–Pitaevskii equation. **What the corpus adds is the bookkeeping**: which constant sits between the frequency and the energy, why the count of local data survives, and the reading of $\mu$ as a holonomy that unifies the real-time and imaginary-time statements of the same object.
+**What is not new.** That a condensate's chemical potential is the frequency of its phase is standard — it is the statement $\Xi=\sqrt ne^{-i\mu t\frac{2\pi}{h}}$ in every treatment of the Gross–Pitaevskii equation. **What the corpus adds is the bookkeeping**: which constant sits between the frequency and the energy, why the count of local data survives, and the reading of $\mu$ as a holonomy that unifies the real-time and imaginary-time statements of the same object.
 
 **Where it sits.** After [the local thermal state](the-local-thermal-state-of-a-fluid.html), whose list of three fields this article justifies, and before [the free-energy functional](the-free-energy-functional-at-finite-temperature.html), which uses $\mu$ as the Lagrange multiplier of a charge constraint. **The three articles are one chain**: the state's data, the potential conjugate to the charge among them, and the functional that generates all of them.
 
@@ -102,7 +102,7 @@ $$
 
 This is Euler's theorem on a function homogeneous of degree one in the extensive data, and the field-theoretic content is that the action's density carries no length scale except the mass. **A scale-invariant fluid saturates it with $w_{\mathrm{fl}}=3p_{\mathrm{th}}$ and $\mu_{\mathrm{chm}}n_{\mathrm{num}}=0$**, the radiation check the local-state article performs; a massive fluid carries the mass in $\mu_{\mathrm{chm}}$, which is why $\mu_{\mathrm{chm}}$ has a rest-energy offset at zero temperature.
 
-**The offset, stated so that it is not mistaken for an error.** For a non-relativistic condensate the frequency $\omega_\mu$ is measured from the rest energy, and $\mu_{\mathrm{chm}}=mc^{2}+\frac{h}{2\pi}\omega_\mu$ with $\omega_\mu$ the non-relativistic frequency. **The corpus's mass wave number $2\pi\nu_m=\frac{mc}{\hbar}$ is exactly this offset written as a rate**, which is why the mass term in the density is the same object as the zero of the chemical potential. A reader who forgets the offset finds $\mu_{\mathrm{chm}}=mc^{2}$ for a fluid at rest and concludes that the pressure is nonzero at zero temperature.
+**The offset, stated so that it is not mistaken for an error.** For a non-relativistic condensate the frequency $\omega_\mu$ is measured from the rest energy, and $\mu_{\mathrm{chm}}=mc^{2}+\frac{h}{2\pi}\omega_\mu$ with $\omega_\mu$ the non-relativistic frequency. **The corpus's mass wave number $2\pi\nu_m=\frac{2\pi\,mc}{h}$ is exactly this offset written as a rate**, which is why the mass term in the density is the same object as the zero of the chemical potential. A reader who forgets the offset finds $\mu_{\mathrm{chm}}=mc^{2}$ for a fluid at rest and concludes that the pressure is nonzero at zero temperature.
 
 **Consistency with the state's count.** Euler's relation and Gibbs–Duhem are two statements about one potential, so they are not independent — the third test of the local-state article, integrability, is the statement that they are the same. **Because $\mu$ is a derivative of the configuration and not a datum, the two relations constrain nothing that the field did not already fix**; they are identities of the state, and that is why a fluid whose pressure is fitted rather than derived violates a Maxwell relation somewhere.
 
@@ -141,13 +141,13 @@ The identification gives no equation of state, no value, no new conservation law
 | $\beta=\frac{h}{2\pi k_BT}$ | The thermal period, a time; the circumference of the imaginary-time circle |
 | $\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{k_BT}$ | The twist of the thermal circle's boundary condition; the fugacity's exponent |
 | $e^{-\mu_{\mathrm{chm}}/(k_BT)}$ | The fugacity; the phase's multiplier on one turn of the thermal circle |
-| $2\pi\nu_m=\frac{mc}{\hbar}$ | The mass wave number as a rate; the rest-energy offset of $\mu_{\mathrm{chm}}$ |
+| $2\pi\nu_m=\frac{2\pi\,mc}{h}$ | The mass wave number as a rate; the rest-energy offset of $\mu_{\mathrm{chm}}$ |
 | $w_{\mathrm{fl}},p_{\mathrm{th}},s_{\mathrm{ent}},n_{\mathrm{num}}$ | Energy density, thermal pressure, entropy density, number density |
 | $n_{\mathrm{num}}=\rho_{\mathrm{num}}$ | The identification at rest, where the proper density is the number density |
 
 ## Further Reading
 
-- Lev P. Pitaevskii and Sandro Stringari, *Bose–Einstein Condensation* (Oxford University Press, 2003), for the condensate's chemical potential as the phase's frequency, $\Xi=\sqrt n\,e^{-i\mu t/\hbar}$, and the identification's use in the Gross–Pitaevskii equation.
+- Lev P. Pitaevskii and Sandro Stringari, *Bose–Einstein Condensation* (Oxford University Press, 2003), for the condensate's chemical potential as the phase's frequency, $\Xi=\sqrt n\,e^{-i\mu t\frac{2\pi}{h}}$, and the identification's use in the Gross–Pitaevskii equation.
 - Alexander L. Fetter and John Dirk Walecka, *Quantum Theory of Many-Particle Systems* (McGraw-Hill, 1971), for the grand-canonical weight, the fugacity and the Matsubara frequency shift at finite chemical potential.
 - Joseph I. Kapusta and Charles Gale, *Finite-Temperature Field Theory* (2nd ed., Cambridge University Press, 2006), for the twisted boundary condition, the Polyakov loop and the holonomy reading of $\mu$.
 - L. D. Landau and E. M. Lifshitz, *Statistical Physics, Part 1* (3rd ed., Pergamon, 1980), §24, for the Euler and Gibbs–Duhem relations and the homogeneity argument.
