@@ -7,10 +7,10 @@
 **The answer.**
 
 $$
-\boxed{\;S\equiv\int d^{4}x\;\mathcal L,\qquad [S]=\text{action}=[\hbar]\;}
+\boxed{\;S\equiv\int d^{4}x\;\mathcal L,\qquad [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]\;}
 $$
 
-**Three statements, and the article is their explanation.** The integral is linear, so every count of the density survives it: the forty-nine rows, the fifty-three vertices, the twenty blocks and the nineteen parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, whose mass dimension is four, and by the measure, whose mass dimension is minus four — so the product is dimensionless in units where $\hbar=1$ and carries the dimension of $\hbar$ when $\hbar$ is restored. And the integral is not a convenience: the action is the object that is varied, exponentiated and continued, while the density is only its integrand.
+**Three statements, and the article is their explanation.** The integral is linear, so every count of the density survives it: the forty-nine rows, the fifty-three vertices, the twenty blocks and the nineteen parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is a volume times a time — so the product carries the dimension of $h$, the dimension of $\frac{h}{2\pi}$: the ratio $2\pi S/h$ is a pure number, and it is the same pure number as $S/(h/2\pi)$. And the integral is not a convenience: the action is the object that is varied, exponentiated and continued, while the density is only its integrand.
 
 **Where the result sits.** The action written here is $S_{\mathrm{SM}}$, the integral of the dimension-four truncation. It is the leading term of the SMEFT action and not the whole of it: the tower above dimension four adds integrals of higher-dimension operators, changes the value of $S$ and leaves its dimension alone. **The word "complete" in the title has the same scope it has in the density article** — complete at dimension four, in unitary gauge, for the broken-phase content — and it does not claim to be the full effective action.
 
@@ -18,11 +18,11 @@ $$
 
 ## Conventions
 
-**Units.** $c=1$ throughout, so time and length carry the same dimension; $\hbar$ is kept explicit only where the dimension of the action is the subject, and set to one everywhere else. The metric is the corpus's $(+,-,-,-)$ with the weights $\varepsilon=(1,-1,-1,-1)$, and every letter of the density is the density article's.
+**Units.** Time, length and mass are kept as three separate dimensions, $M$, $L$ and $T$, and neither $c$ nor $h$ is set to one: a shortcut that puts $h$ at $2\pi$ beside $c$ at one is not allowed in this corpus, and a dimension check made with it would be checking the shortcut rather than the density. The constant of action is written $\frac{h}{2\pi}$ and is never given a private name. The metric is the corpus's $(+,-,-,-)$ with the weights $\varepsilon=(1,-1,-1,-1)$, and every letter of the density is the density article's.
 
 **The measure.** $d^{4}x=dt\,d^{3}x$ is the real four-volume element. The imaginary temporal component $X_t=iX_0$ is a convention on the components *inside* $\mathcal L$ and is not a factor in the measure; the integral is taken over real time.
 
-**The superscript.** $\mathcal L_{\mathrm{SM}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its mass dimension is four.
+**The superscript.** $\mathcal L_{\mathrm{SM}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its dimension is an energy per volume.
 
 **The brackets.** $[X]$ denotes the dimension of $X$; $S[\phi]$ denotes the functional evaluated on the configuration $\phi$. The two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.
 
@@ -83,45 +83,57 @@ $$
 
 ## The Dimension of the Integral
 
-**What the square brackets mean.** $[X]$ is the dimension of $X$ and not its value. The dimension is named after the quantity, as $[x]=\text{length}$, and the naming is exact rather than metaphorical: action is a dimension in its own right, the one in which $\hbar$ is quoted.
+**What the square brackets mean.** $[X]$ is the dimension of $X$ and not its value. The dimension is named after the quantity, as $[x]=\text{length}$, and the naming is exact rather than metaphorical: action is a dimension in its own right, the one in which $h$ is quoted.
 
-**The two factors, in mass units.** With $c=1$, $[x]=[t]=M^{-1}$, so the four-volume has
-
-$$
-[d^{4}x]=M^{-4}.
-$$
-
-A Lagrangian density is an energy per unit volume, and an energy is a mass, so
+**The two factors.** The measure first: four integrations, three of them lengths and one of them a time, so
 
 $$
-[\mathcal L]=M\cdot M^{-3}=M^{4}.
+[d^{4}x]=[dt]\,[d^{3}x]=T\cdot L^{3}=L^{3}T .
+$$
+
+Then the density: an energy per unit volume, and an energy is a mass times a velocity squared, so
+
+$$
+[\mathcal L]=\frac{ML^{2}T^{-2}}{L^{3}}=ML^{-1}T^{-2}.
 $$
 
 Therefore
 
 $$
-[\mathcal L]\,[d^{4}x]=M^{4}M^{-4}=M^{0},
+[S]=[\mathcal L]\,[d^{4}x]=ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1},
 $$
 
-and the action is dimensionless in units where $\hbar=1$. **The number four appears twice** — once as the mass dimension of the density and once as the number of integrations — and the two appearances cancel. The four is not a parameter and it is not a coincidence: a density is an energy per three-volume, and an energy is an inverse length, so a four-dimensional density carries four inverse lengths and the four-volume carries four lengths.
+which is a joule-second: an energy times a time, a momentum times a length. **The exponents add, and that is the whole of the dimension.** The factor $L^{-1}$ of the density meets the $L^{3}$ of the measure and leaves $L^{2}$; the $T^{-2}$ of the density meets the $T$ of the measure and leaves $T^{-1}$; the mass is untouched, because the measure carries none. **The number four appears twice** — once as the dimension of spacetime and once in the length count inside the density, where three inverse lengths are divided out — and neither appearance is a parameter: no term of the density is multiplied by four.
 
-**Restoring $\hbar$.** A density has dimension energy per volume, $[\mathcal L]=ML^{-1}T^{-2}$, and the measure has dimension $L^{3}T$, so
+**The same identity in SI units.** With the joule, the metre and the second,
 
 $$
-[S]=[\mathcal L]\,[d^{4}x]=\frac{ML^{2}}{T}=[\hbar],
+[\mathcal L]=\mathrm{J\,m^{-3}},\qquad
+[d^{4}x]=\mathrm{m^{3}\,s},\qquad
+[S]=\mathrm{J\,s},
+$$
+
+and the joule-second is the unit in which both $h$ and $\frac{h}{2\pi}$ are quoted, differing by the $2\pi$ and by nothing else. **The statement $[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]$ is an identity of dimensions and not a convention of units.**
+
+**The two constants of action differ by $2\pi$ and by nothing else.** Both $h$ and $\frac{h}{2\pi}$ carry $ML^{2}T^{-1}$, so
+
+$$
+[S]=\left[h\right]=\left[\frac{h}{2\pi}\right],
 \qquad
-\left[\frac{S}{\hbar}\right]=1 .
+\left[\frac{2\pi S}{h}\right]=1,
+\qquad
+\left[\frac{S}{h/2\pi}\right]=1 .
 $$
 
-In the units of the joule and the second, the product is $\mathrm{J}\,\mathrm{m}^{-3}\times\mathrm{m}^{3}\,\mathrm{s}=\mathrm{J}\,\mathrm{s}$, which is the unit in which $\hbar$ is quoted. **The statement $[S]=\text{action}=[\hbar]$ is an identity of dimensions and not a convention of units**: $\hbar$ is the natural unit of the dimension the action has.
+The ratio is written twice because the two writings are the same number: $2\pi S/h$ is the action measured in units of $h$, and $S/(h/2\pi)$ is the action measured in units of $\frac{h}{2\pi}$. **Which of the two is used is a choice of display and not a choice of physics**, and the corpus carries both, with $\frac{h}{2\pi}$ where a radian is meant and $h$ where a count of cycles is meant.
 
-**The exponent, and the only place $\hbar$ is needed.** The path integral weights a configuration by
+**The exponent, and the only place the constant is needed.** The path integral weights a configuration by
 
 $$
-Z=\int\mathcal D\phi\;e^{iS[\phi]/\hbar},
+Z=\int\mathcal D\phi\;e^{2\pi iS[\phi]/h}=\int\mathcal D\phi\;e^{iS[\phi]/(h/2\pi)},
 $$
 
-and the exponent must be dimensionless. That is the operational content of $[S]=[\hbar]$: the ratio $S/\hbar$ is an angle, and a large action is a rapidly oscillating phase. The classical limit is the stationary-phase limit, in which the dominant configurations satisfy
+and the exponent must be a pure number. That is the operational content of $[S]=[h]$: the ratio $2\pi S/h$ is an angle measured in radians, and a large action is a rapidly oscillating phase. The classical limit is the stationary-phase limit, in which the dominant configurations satisfy
 
 $$
 \delta S=0 ,
@@ -129,9 +141,9 @@ $$
 
 so the classical equations of motion are the stationarity conditions of the integral and not of the density. **Nothing in this paragraph adds a term to the density.** It says which object the quantum weight and the classical limit are built from.
 
-**The same dimension in another place.** The canonical commutator $[q,p]=i\hbar$ multiplies a length by a momentum, and a momentum times a length is an action. [Similitudes Between the Poisson Bracket and the Quantum Commutator](similitudes-between-the-poisson-bracket-and-the-quantum-commutator.html) reads the product $q_ip_j$ the same way. The identity $[S]=[\hbar]$ is therefore not special to field theory: it is the dimension of the phase-space cell, written as an integral over spacetime.
+**The same dimension in another place.** The canonical commutator $[q,p]=i\frac{h}{2\pi}$ multiplies a length by a momentum, and a momentum times a length is an action. [Similitudes Between the Poisson Bracket and the Quantum Commutator](similitudes-between-the-poisson-bracket-and-the-quantum-commutator.html) reads the product $q_ip_j$ the same way. The identity $[S]=[h]$ is therefore not special to field theory: it is the dimension of the phase-space cell, written as an integral over spacetime.
 
-**Where $\hbar$ does not enter.** No coefficient in the eight lines carries $\hbar$. The masses, the couplings, the vacuum expectation value and the mixing angles are $\hbar$-free, and the density is a classical object. This is the corpus's statement that $c$ and $\hbar$ are units and not parameters: a parameter is a number that multiplies a row, and neither multiplies one. $\hbar$ enters when the density is integrated and the result is compared with a phase, and it enters again when loops are counted; neither entry changes a row.
+**Where the constant does not enter.** No coefficient in the eight lines carries $h$ and none carries $\frac{h}{2\pi}$. The masses, the couplings, the vacuum expectation value and the mixing angles are free of both, and the density is a classical object. This is the corpus's statement that $h$ and $c$ are constants and not parameters: a parameter is a number that multiplies a row, and neither multiplies one. The constant of action enters when the density is integrated and the result is compared with a phase, and it enters again when loops are counted; neither entry changes a row.
 
 ## What the Integral Adds
 
@@ -150,7 +162,7 @@ $$
 
 The right-hand side is local and the left-hand side is an integral. The density alone can be differentiated to the same expression, but only the action states what is held fixed at the boundary and why the boundary term is allowed to be dropped.
 
-**A coupling to the phase.** The action is what the path integral exponentiates. No local density is exponentiated, and no local density has a stationary-phase limit in the sense above. This is the one place where the dimension of the action becomes a physical statement rather than a bookkeeping one: $S/\hbar$ must be an angle.
+**A coupling to the phase.** The action is what the path integral exponentiates. No local density is exponentiated, and no local density has a stationary-phase limit in the sense above. This is the one place where the dimension of the action becomes a physical statement rather than a bookkeeping one: the ratio $2\pi S/h$ must be an angle.
 
 **A global object with boundary data.** The value of $S$ depends on the region and on the boundary conditions; the density does not. Two Lagrangians that differ by a total derivative give the same equations of motion and different actions on a region with a boundary. [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) makes the same point for the Gibbons–Hawking–York term, where the boundary term is not optional.
 
@@ -173,16 +185,16 @@ $$
 \sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 $$
 
-and the density is a total derivative, $\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\partial_\mu K^\mu_a$. So it is absent as a row, exactly as the census says, and present as a parameter. **But its integral need not vanish.** On a finite-action configuration the integral of the topological density is an integer, the instanton number, so in the standard normalisation and with $\hbar=1$
+and the density is a total derivative, $\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\partial_\mu K^\mu_a$. So it is absent as a row, exactly as the census says, and present as a parameter. **But its integral need not vanish.** On a finite-action configuration the integral of the topological density is an integer, the instanton number, so in the standard normalisation
 
 $$
 \int_{\Omega}d^{4}x\;\frac{g_s^{2}}{32\pi^{2}}
 \sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=n,
 \qquad
-S_\theta=\theta_{\mathrm{QCD}}\,n .
+S_\theta=\frac{h}{2\pi}\,\theta_{\mathrm{QCD}}\,n .
 $$
 
-Restoring $\hbar$, $S_\theta=\hbar\,\theta_{\mathrm{QCD}}\,n$ and the phase is $e^{iS_\theta/\hbar}=e^{i\theta_{\mathrm{QCD}}n}$. The parameter is therefore an angle: $\theta_{\mathrm{QCD}}\to\theta_{\mathrm{QCD}}+2\pi$ multiplies the phase by $e^{2\pi i n}=1$ and changes nothing. **This is the sharpest illustration of the difference between the density and the action.** The density carries the parameter, the integral turns it into a topological integer, and only the action knows that the parameter is periodic. [Strong Field](strong-field-the-non-perturbative-corner.html) is where the instanton weight and the angle are used, and [What the List Omits](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html) is where the omission from the row count is stated.
+The constant of action is carried explicitly, and the phase is $e^{2\pi iS_\theta/h}=e^{i\theta_{\mathrm{QCD}}n}$. The parameter is therefore an angle: $\theta_{\mathrm{QCD}}\to\theta_{\mathrm{QCD}}+2\pi$ multiplies the phase by $e^{2\pi i n}=1$ and changes nothing. **This is the sharpest illustration of the difference between the density and the action.** The density carries the parameter, the integral turns it into a topological integer, and only the action knows that the parameter is periodic. [Strong Field](strong-field-the-non-perturbative-corner.html) is where the instanton weight and the angle are used, and [What the List Omits](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html) is where the omission from the row count is stated.
 
 **The zero of the action is not fixed by the density.** Adding a constant $c$ to $\mathcal L$ changes the action by $c\,\mathrm{Vol}(\Omega)$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. [Minimal Coupling and the Total Action](minimal-coupling-and-the-total-action-with-the-standard-model.html) gives the ledger of what the frame does and does not fix. **So "the complete action" means complete at dimension four in the fields, and not complete in the zero.**
 
@@ -197,17 +209,17 @@ S_{\mathrm{SMEFT}}=\int d^{4}x\left[\mathcal L_{\mathrm{SM}}^{(4)}
 +\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
 $$
 
-**The tower leaves the dimension of the action alone.** An operator $\mathcal O_i^{(d)}$ has mass dimension $d$; its coefficient $C_i/\Lambda^{d-4}$ has dimension $4-d$; the product has dimension four, like every row of $\mathcal L_{\mathrm{SM}}^{(4)}$. So every term inside the bracket is a density of dimension four and the integral of each has the dimension of $\hbar$. **The tower changes the value of $S$, not its dimension.** That is why the dimension of the action cannot be used to fix the cutoff: the cutoff is a scale inside a coefficient, and the coefficient is chosen to make the term dimension four.
+**The tower leaves the dimension of the action alone.** An operator $\mathcal O_i^{(d)}$ has mass dimension $d$; its coefficient $C_i/\Lambda^{d-4}$ has dimension $4-d$; the product has dimension four, like every row of $\mathcal L_{\mathrm{SM}}^{(4)}$. So every term inside the bracket is a density of dimension four and the integral of each has the dimension of $h$. **The tower changes the value of $S$, not its dimension.** That is why the dimension of the action cannot be used to fix the cutoff: the cutoff is a scale inside a coefficient, and the coefficient is chosen to make the term dimension four.
 
 **The truncation has an error, and the error is an integral.** The difference between $S_{\mathrm{SMEFT}}$ and $S_{\mathrm{SM}}$ is the integral of the tower; the first neglected term is dimension five, and its size relative to the leading term is the expansion parameter of [A Particular Case of the SMEFT Lagrangian](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html). **The action of the truncation is therefore the leading term of a series of actions, and the series is in the operators and not in the dimension.**
 
-**The loop expansion is an expansion in $\hbar$, and its terms have the dimension of $\hbar$.** Restoring $\hbar$, the effective action begins
+**The loop expansion is an expansion in the constant of action, and its terms carry that dimension.** The effective action begins
 
 $$
-\Gamma=S+\hbar\,\Gamma_1+\hbar^{2}\Gamma_2+\cdots,
+\Gamma=S+\frac{h}{2\pi}\,\Gamma_1+\left(\frac{h}{2\pi}\right)^{2}\Gamma_2+\cdots,
 $$
 
-with $\Gamma_1$ dimensionless, so every term has the dimension of $\hbar$. In units where $\hbar=1$ the powers of $\hbar$ are absorbed into the loop counting and the statement is hidden; with $\hbar$ restored it is the statement that the loop expansion counts powers of the same unit that makes $S$ an action. **So the dimension of the action is not decoration: it is the expansion parameter of the quantum theory, and the classical action is its zeroth term.**
+with $\Gamma_1$ dimensionless, so every term has the dimension of $h$. In a writing that sets $h$ at $2\pi$ the powers are absorbed into the loop counting and the statement is hidden; with the constant carried it is the statement that the loop expansion counts powers of the same unit that makes $S$ an action. **So the dimension of the action is not decoration: it is the expansion parameter of the quantum theory, and the classical action is its zeroth term.**
 
 **The other actions of the corpus are the same construction.** Above $M_{\mathrm{VR}}$, [The $\mathrm{SU}(4)$ Action](the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html) integrates the PMEFT density, with the same $d^{4}x$ and the same dimension; the frame actions replace $d^{4}x$ by $\sqrt{|g|}\,d^{4}x$, which is dimensionless in the same way because $\sqrt{|g|}$ carries the Jacobian. **What differs between them is the integrand and the measure, not the definition of $S$.**
 
@@ -225,9 +237,9 @@ with $\Gamma_1$ dimensionless, so every term has the dimension of $\hbar$. In un
 | parameters | $19$ | $19$ | the integral carries no coefficient, so no number is introduced or removed |
 | integrals | — | $1$ (or $8$ by line) | linearity: one integral of the sum, or the sum of eight integrals |
 | spacetime measure | — | $1$ factor $d^{4}x$ | one integration over one region |
-| mass dimension of each term | $4$ | $0$ | $4-4=0$; with $\hbar$ restored, each term has the dimension of $\hbar$ |
+| dimension of each term | $ML^{-1}T^{-2}$ | $ML^{2}T^{-1}$ | the measure multiplies the density by $L^{3}T$, which is the dimension of $h$ |
 
-**The one entry that changes is a dimension, and it changes by the measure.** Everything that counts pieces is untouched; the only thing the integral does is multiply by $d^{4}x$ and sum, and the only consequence is that the mass dimension falls by four.
+**The one entry that changes is a dimension, and it changes by the measure.** Everything that counts pieces is untouched; the only thing the integral does is multiply by $d^{4}x$ and sum, and the only consequence is that a density becomes an action, which is the density times $L^{3}T$.
 
 **The row count is closed under integration.** A closed list of forty-nine rows whose pieces are all dimension four integrates to a closed list of forty-nine integrals; there is no term of the action that is not the integral of a row or of a total derivative. **A reader who wants to enumerate the action enumerates the density and writes an integral sign in front.**
 
@@ -235,13 +247,13 @@ with $\Gamma_1$ dimensionless, so every term has the dimension of $\hbar$. In un
 
 **1. The counting check.** Forty-seven terms in the display, two Proca rows outside it, twenty blocks, fifty-three vertices, nineteen parameters. Integrate term by term, and the same five numbers come out. Any integration that changed one of them would have to add or remove a term, and linearity forbids both.
 
-**2. The dimensional check, in mass units.** $[\mathcal L]=M^{4}$, $[d^{4}x]=M^{-4}$, so $[S]=M^{0}$ and $\hbar$ can be set to one. Restore $\hbar$ and $[S]=[\hbar]$; the exponent $S/\hbar$ is dimensionless. **If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four**, which is the same statement the census makes by counting.
+**2. The dimensional check.** $[\mathcal L]=ML^{-1}T^{-2}$ and $[d^{4}x]=L^{3}T$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. **If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four**, which is the same statement the census makes by counting.
 
 **3. The invariance check.** A gauge transformation is a field redefinition at each point, and the density is a scalar under it. The integral of a scalar over a region with a fixed metric is a scalar, because the measure is invariant. **Global symmetries integrate the same way**: a total derivative of a current integrates to a surface term, and that is Noether's theorem read as a statement about the action.
 
 **4. The boundary check.** Two densities that differ by $\partial_\mu V^\mu$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The theta angle is the case where the difference is a parameter rather than a nuisance.
 
-**5. The reproduction check.** The action reproduces the density's own results: the eight-line display integrates to the Standard Model action whose Feynman rules are the fifty-three vertices, whose parameters are the nineteen, and whose zeroth-order term in $\hbar$ is the classical theory. **The loop terms are the corrections, and they are ordered by the same unit that $S$ is measured in.**
+**5. The reproduction check.** The action reproduces the density's own results: the eight-line display integrates to the Standard Model action whose Feynman rules are the fifty-three vertices, whose parameters are the nineteen, and whose zeroth-order term in the constant of action is the classical theory. **The loop terms are the corrections, and they are ordered by the same unit that $S$ is measured in.**
 
 ## Summary
 
@@ -250,12 +262,12 @@ with $\Gamma_1$ dimensionless, so every term has the dimension of $\hbar$. In un
 $$
 S\equiv\int d^{4}x\,\mathcal L,
 \qquad
-[S]=\text{action}=[\hbar],
+[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h],
 \qquad
-[\mathcal L]=M^{4},\quad[d^{4}x]=M^{-4},\quad M^{4}M^{-4}=M^{0}.
+[\mathcal L]=ML^{-1}T^{-2},\quad[d^{4}x]=L^{3}T,\quad ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1}.
 $$
 
-**The density is the integrand and the action is the integral, and the difference is exactly four powers of mass and one region.** The counts belong to the density: forty-seven terms, fifty-three vertices, twenty blocks and nineteen parameters, with two Proca rows outside the display at dimension four in unitary gauge. **The dimension belongs to the action**: it is the unit in which $\hbar$ is quoted, the exponent of the path integral is $S/\hbar$, and the classical limit is $\delta S=0$. **What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a row.** The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no row and changes the action by an integer times $\theta_{\mathrm{QCD}}$; and the zero of the action is fixed by no density term at all.
+**The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, over one region.** The counts belong to the density: forty-seven terms, fifty-three vertices, twenty blocks and nineteen parameters, with two Proca rows outside the display at dimension four in unitary gauge. **The dimension belongs to the action**: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. **What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a row.** The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no row and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.
 
 **One sentence.** The Standard Model's content is the density, and the Standard Model's physics is the action — the same forty-nine rows, raised to a phase by one integration.
 
@@ -266,13 +278,13 @@ $$
 | $S$ | the action, the integral of the density over a region $\Omega$ |
 | $S_{\mathrm{SM}}$ | the action of the dimension-four truncation, in unitary gauge |
 | $S_{\mathrm{SMEFT}}$ | the effective action, the integral of the density plus the tower |
-| $\mathcal L_{\mathrm{SM}}^{(4)}$ | the broken-phase density, mass dimension four |
-| $d^{4}x$ | the flat spacetime measure, $dt\,d^{3}x$, mass dimension $-4$ |
+| $\mathcal L_{\mathrm{SM}}^{(4)}$ | the broken-phase density, dimension $ML^{-1}T^{-2}$ |
+| $d^{4}x$ | the flat spacetime measure, $dt\,d^{3}x$, dimension $L^{3}T$ |
 | $\Omega$, $\partial\Omega$ | the integration region and its boundary |
 | $\theta_{\mathrm{QCD}}$ | the vacuum angle, a parameter with no row |
 | $n$ | the instanton number, the integral of the topological density |
-| $\Gamma$ | the effective action, $S+\hbar\Gamma_1+\cdots$ |
-| $\hbar$ | the unit of action; $[S]=[\hbar]$, and $\hbar=1$ where the dimension is not the subject |
+| $\Gamma$ | the effective action, $S+\frac{h}{2\pi}\Gamma_1+\cdots$ |
+| $h$, $\frac{h}{2\pi}$ | the constants of action, $ML^{2}T^{-1}$ each; $[S]=\left[\frac{h}{2\pi}\right]=[h]$; neither is set to one and neither is given a private name |
 
 ## Further Reading
 

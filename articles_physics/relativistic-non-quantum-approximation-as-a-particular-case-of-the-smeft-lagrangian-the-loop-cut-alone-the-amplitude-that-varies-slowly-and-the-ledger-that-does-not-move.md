@@ -110,7 +110,7 @@ $$
 | Relativistic Quantum Theory | restriction | $49\to5$ | $19\to4$ |
 | **This category** | **expansion** | $49\to49$ | $19\to19$ |
 
-**The three other moves all change the count and this one does not, and the reason is in the census's own definition.** A parameter is a number a row is multiplied by; a row is a piece of the Lagrangian. **Cutting a loop changes neither a row nor a multiplier** — it changes what the multiplier *is* at the order computed. **So the ℏ coordinate is the only one of the section's four moves that leaves no trace in the ledger.**
+**The three other moves all change the count and this one does not, and the reason is in the census's own definition.** A parameter is a number a row is multiplied by; a row is a piece of the Lagrangian. **Cutting a loop changes neither a row nor a multiplier** — it changes what the multiplier *is* at the order computed. **So the $\frac{h}{2\pi}$ coordinate is the only one of the section's four moves that leaves no trace in the ledger.**
 
 **Two consequences, and both are useful.**
 
@@ -195,7 +195,7 @@ $$
 2. The cut. The loop sum is struck; no row of the census is a loop correction, so no row moves.
 3. The row count. $49\to49$ at the corner, and five rows in all across the three carriers — the same five as *Relativistic Quantum Theory*: two curvatures-or-kinetics, one scalar kinetic, one fermion kinetic, one vertex, one mass, as the carrier requires.
 4. The parameter count. $19\to19$ at the corner, and four in all across the three carriers: one mass per carrier and $e$.
-5. The ledger's blindness. The ℏ coordinate is the only one of the four moves that changes neither rows nor parameters.
+5. The ledger's blindness. The $\frac{h}{2\pi}$ coordinate is the only one of the four moves that changes neither rows nor parameters.
 6. The discriminator. Not a row but a zero: $a_e=0$, constant couplings, no $h\to\gamma\gamma$.
 7. The operation. $\epsilon\to0$ on the amplitude's gradient, since the algebra carries no $\frac{h}{2\pi}$ to set to zero.
 8. The three rows. Mass term, phase and bracket disagree under a limit on $\frac{h}{2\pi}$, so one knob cannot deliver both.
