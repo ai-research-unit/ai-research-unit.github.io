@@ -38,7 +38,7 @@ The conventions are restated so that every sign below is checkable from this pag
 
 **The generators.** Two sets, and the difference between them is one factor of $i$ and one rescaling. $G_{a}$, $a=1,\dots,15$, are the printed arrays of the boson block — the twelve planes $A_{\imath\jmath}$ and $iS_{\imath\jmath}$ and the three diagonal directions $M_{j}=E_{jj}-E_{tt}$ — taken anti-Hermitian, $G_{a}^{\dagger}=-G_{a}$ and $\operatorname{tr}G_{a}=0$, with the vacuum direction $iD=i\sum_{j}M_{j}$ their sum and not a sixteenth array. $t_{a}$ are the normalised Hermitian generators of §*The Normalisation*, $t_{a}=iG_{a}/2$ for the twelve planes, $t_{j}=-A_{j}/\sqrt{8}$ for the three diagonal directions with $A_{j}=\sum_{k}M_{k}-2M_{j}$ (the printed generator there is $iA_{j}$, so the minus is the factor $i$ of the convention folded in), and $t_{15}=i(iD)/\sqrt{24}=-D/\sqrt{24}$, so that $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ and every $t_{a}$ is Hermitian. **The action is written in $t_{a}$**; the printed $G_{a}$ are what the count, the trace norms and the commutation table are computed from. The cell names are the grid's, and *Classification of the Bosons* fixes them.
 
-**The bracket.** $[G_{a},G_{b}]=\sum_{c}f^{c}_{\ ab}G_{c}$ in the printed basis, and $[t_{a},t_{b}]=i\sum_{c}F^{c}_{\ ab}t_{c}$ in the Hermitian one, with
+**The bracket.** $[G_{a},G_{b}]=\sum_{c}f_{abc}G_{c}$ in the printed basis, and $[t_{a},t_{b}]=i\sum_{c}F_{cab}t_{c}$ in the Hermitian one, with
 
 $$
 F^{c}{}_{ab}=\sqrt{\frac{n_{c}}{2\,n_{a}n_{b}}}\;f^{c}{}_{ab},\qquad
@@ -88,7 +88,7 @@ $$
 
 **The two blocks are the quartet half and the conjugate half.** The $8\times8$ matrix is block-diagonal on the index and tensored with $\mathbb 1_{2}$ on the copy index, so each of the fifteen acts on the sixteen components as one sign on the $\mathbf4$ and the other on the $\bar{\mathbf4}$. The $\varepsilon_{\imath}$ on the Dirac contraction is the weight the corpus prints everywhere else, and it is what makes this a Minkowski Dirac operator and not a Euclidean one. **The minus in the lower block is not a convention**: the conjugate of a $\mathbf4$ transforms with $-t_{a}^{T}$, and *The Fermion–Connection vertex in the Quartet Basis* prints the $-t_{a}^{T}$ on its conjugate half for this reason. **That minus is also what makes the anomaly cancel**: the $\mathrm{SU}(4)^3$ index is $+1$ on each quartet and $-1$ on each antiquartet, and a vertex that forgot the sign would make the index $+4$ instead of $0$.
 
-**The copy index is untouched by every generator.** That is the one structural statement the fermion piece makes: the sixteen are $\xi^{\alpha}_{i}$ with the quartet index slow and the copy index fast, so each array acts as $X\otimes\mathbb{1}_{2}$ on the quartet half and $-X^{T}\otimes\mathbb{1}_{2}$ on the conjugate half, and the two-index rule of *The Fermion–Connection vertex in the Quartet Basis* is *recovered* here rather than assumed. **The piece contains no mass and no chirality projection**; both would need a second structure and the group supplies neither.
+**The copy index is untouched by every generator.** That is the one structural statement the fermion piece makes: the sixteen are $\xi_{\alpha,i}$ with the quartet index slow and the copy index fast, so each array acts as $X\otimes\mathbb{1}_{2}$ on the quartet half and $-X^{T}\otimes\mathbb{1}_{2}$ on the conjugate half, and the two-index rule of *The Fermion–Connection vertex in the Quartet Basis* is *recovered* here rather than assumed. **The piece contains no mass and no chirality projection**; both would need a second structure and the group supplies neither.
 
 **The scalar piece.** With $Ξ$ a Hermitian $4\times4$ transforming as $Ξ\mapsto UΞ U^{\dagger}$,
 
@@ -159,7 +159,7 @@ $$
 **The Yukawa piece, named and not written.** One contraction of the matrix and one matrix in the copy index,
 
 $$
-\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\,\bar\xi^{\alpha}Ξ\,\xi^{\beta}+\text{h.c.},
+\mathcal{L}_{\mathrm{Yuk}}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ\,\xi_{\beta}+\text{h.c.},
 $$
 
 and *The Yukawa Sector* owns its invariance, its diagonalisation and the mass relation that follows. **This article states only that the operator exists here and could not exist under the quartet reading.**
@@ -174,7 +174,7 @@ $$
 \bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4\supset\mathbf1 .
 $$
 
-**There is exactly one invariant contraction, and it uses all sixteen components.** Write it as $\bar\xi^{\alpha}\,Ξ\,\xi^{\beta}$ with $\alpha,\beta$ the copy index. **The matrix $Ξ$ is not irreducible — it is $\mathbf{15}\oplus\mathbf1$ — so the same contraction can be read in two channels**,
+**There is exactly one invariant contraction, and it uses all sixteen components.** Write it as $\bar\xi_{\alpha}\,Ξ\,\xi_{\beta}$ with $\alpha,\beta$ the copy index. **The matrix $Ξ$ is not irreducible — it is $\mathbf{15}\oplus\mathbf1$ — so the same contraction can be read in two channels**,
 
 $$
 \bar\xi\,Ξ\,\xi=\bar\xi\,Ξ_{15}\,\xi+\bar\xi\,Ξ_{1}\,\xi,
@@ -387,7 +387,7 @@ Six things are deliberately absent: a mass for the fifteen, the potential's coef
 | $A_{j}=\sum_kM_k-2M_j$ | the orthogonal sibling, $\operatorname{tr}(A_jA_k)=4\delta_{jk}$ |
 | $d_{2}$, $d_{3}$ | the broken phase's two spatial differences, $\tfrac12(M_x-M_y)$ and $\tfrac12(M_y-M_z)$ |
 | $iD$ | The vacuum direction, $\operatorname{diag}(-3i,i,i,i)=i\sum_{j}M_{j}$, trace norm $12$; its normalised form is $t_{15}=-D/\sqrt{24}=(t_{x}+t_{y}+t_{z})/\sqrt3$, a combination of the three, not a generator |
-| $f^{c}_{\ ab}$ | Structure constants, $[G_{a},G_{b}]=\sum_{c}f^{c}_{\ ab}G_{c}$ and $[t_{a},t_{b}]=i\sum_{c}f^{c}_{\ ab}t_{c}$ |
+| $f_{abc}$ | Structure constants, $[G_{a},G_{b}]=\sum_{c}f_{abc}G_{c}$ and $[t_{a},t_{b}]=i\sum_{c}f_{abc}t_{c}$ |
 | $\xi_{f}$, $\bar\xi_{f}$ | The sixteen Weyl fields, $f=1,\dots,16$ |
 | $Ξ$ | The scalar, a Hermitian $4\times4$, $16$ real components |
 | $V(Ξ)$ | $\mu_{\Phi}^{2}\operatorname{tr}Ξ^{2}+\mu_{2}^{2}(\operatorname{tr}Ξ)^{2}+\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}$, six free coefficients |

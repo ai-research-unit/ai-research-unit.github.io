@@ -212,7 +212,7 @@ $$
 
 The isotropic part is a function of the state, since $\epsilon$ and $\cos\theta$ are. The deviatoric part is not, and the next computation shows by how much it is not.
 
-**At fixed density and fixed angle the rest of the stress is not fixed.** Two positive-energy modes, the first at momentum $(0.7,0.3,0)$ and the second at $(-\digamma_{\mathrm{cmp}},0.4,0.2)$, both of amplitude one, at one event, with the momentum in units of $mc$ and $\pi^{j}{}_{\imath}$ the traceless part of the spatial block:
+**At fixed density and fixed angle the rest of the stress is not fixed.** Two positive-energy modes, the first at momentum $(0.7,0.3,0)$ and the second at $(-\digamma_{\mathrm{cmp}},0.4,0.2)$, both of amplitude one, at one event, with the momentum in units of $mc$ and $\pi_{j,\imath}$ the traceless part of the spatial block:
 
 | $\digamma_{\mathrm{cmp}}$ | $\rho$ | $\cos\theta$ | $\epsilon/\rho$ | $p/\rho$ | $\lVert\pi\rVert/\rho$ |
 | --- | --- | --- | --- | --- | --- |
@@ -309,7 +309,7 @@ No experiment separates the two formulations. What separates them is the origin 
 | $\nu_m=\frac{mc}{h}$ | Mass wave number; the unit that makes his $\nu_{\imath}$ dimensionless |
 | $u_{\imath}$, $q_{\imath}$, $\epsilon$ | Eckart four-velocity, heat flow, and the energy density it sees |
 | $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=mc^{2}\rho\cos\theta$ | Trace of the stress; the mass term |
-| $p$, $\pi^{j}{}_{\imath}$ | Pressure and the traceless part of the spatial block |
+| $p$, $\pi_{j,\imath}$ | Pressure and the traceless part of the spatial block |
 | $N(\tilde\Xi)=\langle\tilde\Xi\rangle_{\natural}$ | Quaternionic norm |
 | $c$ | Speed of light in the medium |
 

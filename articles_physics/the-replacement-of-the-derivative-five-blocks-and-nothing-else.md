@@ -19,13 +19,13 @@ $$
 **The replacement, before and after the rotation.**
 
 $$
-\partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu-ig_sG^a_\mu T^a-igW^a_\mu T^a-ig_{\mathrm Y}B_\mu Y ,
+\partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-igW^a_\mu T^a-ig_{\mathrm Y}B_\mu Y ,
 $$
 
 and in the mass basis, with $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
-D_\mu=\partial_\mu-ig_sG^a_\mu T^a-ieQA_\mu-i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu-i\frac{g}{\sqrt2}\bigl(T_+W^+_\mu+T_-W^-_\mu\bigr).
+D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ieQA_\mu-i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu-i\frac{g}{\sqrt2}\bigl(T_+W^+_\mu+T_-W^-_\mu\bigr).
 $$
 
 **Each term in the derivative is one block.** Colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current. The scalar carries the same derivative and its block is the fifth.
@@ -103,7 +103,7 @@ A sixth block would need a sixth kind of charge carrier, and the content does no
 | Symbol | Meaning |
 |---|---|
 | $D_\mu$ | The covariant derivative, with one connection per gauge factor |
-| $T^a$ | The colour generators, $a=1,\dots,8$ |
+| $T_a$ | The colour generators, $a=1,\dots,8$ |
 | $T_\pm$ | The weak ladder operators |
 | five blocks | QCD, QED, charged current, neutral current, scalar derivative |
 | $47=38+9$ | Pieces with and without the replacement |

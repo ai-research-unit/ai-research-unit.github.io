@@ -92,7 +92,7 @@ $$
 **The selection rule.** For a pseudoscalar meson only the axial part of the operator acts, because the vector matrix element vanishes by parity:
 
 $$
-\langle0\rvert\bar d\gamma^{\imath}s\lvert K^{0}\rangle=0 .
+\langle0\rvert\bar d\gamma_{\imath}s\lvert K^{0}\rangle=0 .
 $$
 
 **So the $K_L$ channel is the one that exists and the $K_S$ channel is suppressed by $|\epsilon_K|^{2}\sim10^{-20}$**, which is a statement about the operator's Lorentz structure and not about its coefficient.

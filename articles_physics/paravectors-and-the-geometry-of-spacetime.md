@@ -72,7 +72,7 @@ because the norm is multiplicative and $i$ is fixed by ${}^{\natural}$. The corp
 | the source's overbar $\bar p$ | quaternion conjugation | $p^{\natural}$ |
 | the source's dagger $p^\dagger$ | Hermitian conjugation ${}^{*}$, the identity on $\mathbb{B}_{\Psi}$ | $p^{*}=p$ |
 | volume element $e_1e_2e_3$ | central imaginary | $i$ |
-| interval $p\bar p$ | quaternionic norm of the material element, sign reversed | $\langle i\,p^{\natural}\rangle_{\natural}=-(p_t^2-\vec p\cdot\vec p)$ |
+| interval $p\bar p$ | quaternionic norm of the material element, sign reversed | $\langle i\,\sum_{\natural}\varepsilon_{\natural}p_{\natural} \rangle_{\natural}=-(p_t^2-\vec p\cdot\vec p)$ |
 
 The material four-vectors are $\tilde R_\Phi=i\,p^{\natural}$ with $p$ a paravector. In coordinates, $\tilde R_\Phi=i r'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ corresponds to
 

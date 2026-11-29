@@ -34,7 +34,7 @@ This rung is the second. It is reached from the third by the removal of the five
 
 **Definition (the group of the category).** The category's *group* is the internal group whose generators its connection carries,
 $$
-\tilde A=\tilde A^{a}T^{a},\qquad a=1,\dots,4,
+\tilde A=\sum_{a}\tilde A_{a}T_{a},\qquad a=1,\dots,4,
 \qquad
 \mathfrak{g}=\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y ,
 $$
@@ -42,7 +42,7 @@ with $T^{1},T^{2},T^{3}$ the weak isospin generators and $Y$ the hypercharge. Th
 
 **Proposition (the count is four, and it is three plus one).** The group has three non-abelian generators forming an $\mathfrak{su}(2)$ and one abelian generator.
 
-*Proof.* $\dim\mathfrak{su}(2)=2^{2}-1=3$ and $\dim\mathfrak{u}(1)=1$, and the algebra is their direct sum, so the count is four and the rank is $1+1=2$. The three close under the commutator, $[T^{a},T^{b}]=i\epsilon^{abc}T^{c}$, and $Y$ commutes with all of them because it generates the abelian factor. Verified by the dimension formula and by the commutator of the two algebras.
+*Proof.* $\dim\mathfrak{su}(2)=2^{2}-1=3$ and $\dim\mathfrak{u}(1)=1$, and the algebra is their direct sum, so the count is four and the rank is $1+1=2$. The three close under the commutator, $[T_{a},T_{b}]=i\epsilon_{abc}T_{c}$, and $Y$ commutes with all of them because it generates the abelian factor. Verified by the dimension formula and by the commutator of the two algebras.
 
 **Proposition (the rank, and why the endpoint needs five).** The rank of this rung is two, and the endpoint of the breaking needs rank five.
 

@@ -140,7 +140,7 @@ The commutator is an operator, not a scalar: this is the Weyl (clock-and-shift) 
 
 Its name is exact, and the exactness matters. The clock-and-shift pair is the $\mathbb{Z}/N$ Weyl relation, not a truncated canonical pair. Written in powers it is
 $$
-X^jZ^k=\omega^{jk}Z^kX^j,\qquad \omega=\exp(2\pi i/N),
+X^jZ^k=\omega_{jk}Z^kX^j,\qquad \omega=\exp(2\pi i/N),
 $$
 which is the Weyl law with the parameters in $\mathbb{Z}/N$: the exponent $2\pi jk/N$ replaces the scalar phase $-\frac{h}{2\pi}\,\theta_{\mathrm{wyl},Q}\,\theta_{\mathrm{wyl},P}$ that the real parameters $\theta_{\mathrm{wyl},Q}$ and $\theta_{\mathrm{wyl},P}$ supply. The distinction is not pedantry, because the real Weyl form already differs from the commutator form, as the second section showed; the discrete form differs again. The discrete relation is not the real one sampled on a lattice: the parameter group is finite, the phase is a root of unity rather than a real number, and the resulting structure is the finite Heisenberg group, whose representation theory is a different subject from the Stone–von Neumann classification of the real case.
 
@@ -200,7 +200,7 @@ The claim must not be overread, and the following are not asserted.
 | Invertibility of the transform | Holds for every root; the assembly is available at every root |
 | Translation diagonalisation | Holds at the central clock; available by construction elsewhere |
 | Finite Weyl pair on $\mathbb{C}^N$ | Exists; a different relation, with the phase $\omega-1$ in place of $i\,\frac{h}{2\pi}$ |
-| The clock-and-shift pair as a truncated canonical pair | No; it is the $\mathbb{Z}/N$ Weyl relation, $X^jZ^k=\omega^{jk}Z^kX^j$ |
+| The clock-and-shift pair as a truncated canonical pair | No; it is the $\mathbb{Z}/N$ Weyl relation, $X^jZ^k=\omega_{jk}Z^kX^j$ |
 | Finite Weyl pair at $N>2$ | Outside $\mathbb{B}$; requires $M_N(\mathbb{C})$ |
 | Canonical relation as an axiom | Postulated, not derived; its consequences are tested |
 | First half, $[r_j,p_{\imath}+f_{\imath}(\vec r)]=i\,\frac{h}{2\pi}\delta_{j\imath}$ | Blind to every shift by a function of position, gradient or not; carries no field |
@@ -252,7 +252,7 @@ The claim must not be overread, and the following are not asserted.
 | $X=\mathrm{diag}(1,\omega,\dots,\omega^{N-1})$, $\omega=\exp(2\pi i/N)$ | Clock of the finite Weyl pair |
 | $Z\lvert n\rangle=\lvert n+1\ \mathrm{mod}\ N\rangle$ | Shift of the finite Weyl pair |
 | $XZ=\omega ZX$ | Weyl (clock-and-shift) relation; phase in place of $i\,\frac{h}{2\pi}$ |
-| $X^jZ^k=\omega^{jk}Z^kX^j$ | the $\mathbb{Z}/N$ Weyl relation, of which the pair above is the case $j=k=1$ |
+| $X^jZ^k=\omega_{jk}Z^kX^j$ | the $\mathbb{Z}/N$ Weyl relation, of which the pair above is the case $j=k=1$ |
 | $\mathsf{M}_2(e_t)=I_2$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ | Matrix model of $\mathbb{B}$ |
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, $|\vec s_{\Psi}|\leq1$ | State, the Bloch ball |
 

@@ -79,7 +79,7 @@ $$
 
 | Row | The piece | Where the category uses it |
 |---|---|---|
-| $2$ | $-\tfrac14F_{\mu\nu}F^{\mu\nu}$ | *The Field-Strength Biquaternion*, *Maxwell's Equations in the Biquaternionic Formulation* |
+| $2$ | $-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}$ | *The Field-Strength Biquaternion*, *Maxwell's Equations in the Biquaternionic Formulation* |
 | $13$–$21$ | nine charged fermion kinetic terms | *The Lorentz Force*, *Radiation from Accelerated Charges* |
 | $26$ | $-e\,\bar\psi\slashed{A}Q\psi$ | every article with a source: the retarded potentials, the moving charge, the radiation field |
 | $30$–$38$ | nine fermion masses | the mass shell, the dispersion relation, the plane-wave articles |

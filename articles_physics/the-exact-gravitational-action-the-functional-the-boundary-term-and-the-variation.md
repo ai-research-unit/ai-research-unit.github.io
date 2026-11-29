@@ -178,7 +178,7 @@ The third item of the list above — a boundary term that makes the variational 
 
 $$
 \delta S_{\mathrm{EH}}
-=\frac{1}{16\pi G}\int_{\partial M}d^{3}x\,\sqrt{|\det h|}\;n_{\imath}\Bigl(\nabla_{\jmath}\,\delta g^{\imath\jmath}-g^{ab}\nabla^{\imath}\,\delta g_{ab}\Bigr)
+=\frac{1}{16\pi G}\int_{\partial M}d^{3}x\,\sqrt{|\det h|}\;\sum_{\imath}\varepsilon_{\imath}n_{\imath}\Bigl(\sum_{\jmath}\varepsilon_{\jmath}\nabla_{\jmath}\,\delta g_{\imath\jmath}-\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}\nabla_{\imath}\,\delta g_{ab}\Bigr)
 +\text{(bulk)},
 $$
 
@@ -192,7 +192,7 @@ $$
 
 with $K$ the trace of the extrinsic curvature of the boundary in the ambient metric. Its variation cancels the normal-derivative piece exactly, leaving a surface term that vanishes under $\delta g_{\imath\jmath}\big|_{\partial M}=0$ alone. The coefficient is twice the Hilbert one, $c^{4}/8\pi G$ against $c^{4}/16\pi G$, and the corpus sets $c=1$ with $G$, so the two read $1/8\pi G$ and $1/16\pi G$.
 
-**The sign.** $K$ changes sign with the orientation of $n_{\imath}$, and the cancellation is exact only when the normal's convention matches the one used in the bulk variation. This is the one place in the construction where a bookkeeping choice fixes a sign, and it is the reason the term is frequently written with the opposite sign in the literature. The corpus's interval has the one minus on the time slot, so its spacelike normal is outward-pointing with $n_{\imath}n^{\imath}=+1$ on a boundary of constant time, and the sign above is the one that cancels.
+**The sign.** $K$ changes sign with the orientation of $n_{\imath}$, and the cancellation is exact only when the normal's convention matches the one used in the bulk variation. This is the one place in the construction where a bookkeeping choice fixes a sign, and it is the reason the term is frequently written with the opposite sign in the literature. The corpus's interval has the one minus on the time slot, so its spacelike normal is outward-pointing with $\sum_{\imath}\varepsilon_{\imath}n_{\imath} n_{\imath}=+1$ on a boundary of constant time, and the sign above is the one that cancels.
 
 **What it settles, and what it costs.** With the term the action is stationary under Dirichlet, so the third item can be met. The cost is that the term is built from the extrinsic curvature of the boundary, and that is a frame object the corpus has never constructed: on a frame route whose volume element is $\sqrt{|\det G|}$, the boundary term needs the induced Gram matrix of the three legs tangent to the boundary *and* the extrinsic curvature of the leg normal to it. The corpus has the Gram determinant and no boundary geometry at all. Requirement 4 is therefore not a technicality to be added later; it is a sixth object, of the same order of difficulty as the connection was.
 

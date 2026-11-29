@@ -153,7 +153,7 @@ The polar action of the Klein–Gordon field is second order and regular, and it
 | $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | action variable |
 | $\tilde V_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}/m$ | four-velocity |
 | $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ | four-type bracket |
-| $G^{ab}$ | parameter metric, $\cosh$ on the squares and $\sinh$ on the cross terms |
+| $G_{ab}$ | parameter metric, $\cosh$ on the squares and $\sinh$ on the cross terms |
 | $Q_{\mathrm{qnt}}$ | $-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$ |
 | $\nu_m$ | $mc/h$ |
 

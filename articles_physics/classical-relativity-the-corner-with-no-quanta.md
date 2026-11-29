@@ -27,9 +27,9 @@ $$
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{class}}={}&
--\tfrac14G^a_{\mu\nu}G^{a\mu\nu}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}
-+\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z^\mu\\
-&+\tfrac12\partial_\mu h\,\partial^\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
+-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}
++\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
+&+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
 +\frac{2M_W^2}{v}h\,W^+W^-+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
 &+\sum_f\bar\psi_f\bigl(i\slashed D-m_f\bigr)\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f
 \end{aligned}
@@ -39,7 +39,7 @@ $$
 
 $$
 D_\mu G^{a\mu\nu}=j^{a\nu},\qquad
-\partial_\mu W^{\mu\nu}+M_W^2W^\nu=j^\nu,\qquad
+\partial_\mu W_{\mu\nu}+M_W^2W^\nu=j^\nu,\qquad
 \bigl(i\slashed D-m_f-\tfrac{m_f}{v}h\bigr)\psi_f=0,
 $$
 
@@ -60,13 +60,13 @@ $$
 
 **The curvature rows are classical actions.** $-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $D_\mu G^{a\mu\nu}=j^{a\nu}$ with no reference to $\hbar$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.
 
-**The massive vectors keep their Proca form.** $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}+\tfrac12M_W^2W^+_\mu W^{-\mu}$ is the Proca Lagrangian, and its equation is $\partial_\mu W^{\mu\nu}+M_W^2W^\nu=j^\nu$, hence $\partial_\nu W^\nu=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.
+**The massive vectors keep their Proca form.** $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}+\tfrac12M_W^2W^+_\mu W^{-\mu}$ is the Proca Lagrangian, and its equation is $\partial_\mu W_{\mu\nu}+M_W^2W^\nu=j^\nu$, hence $\partial_\nu W^\nu=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.
 
 **One consequence worth stating.** In this corner the $W$ and $Z$ are ordinary massive vector fields with three polarisations each, and the Goldstone modes are already inside the longitudinal polarisation. Nothing in the corner remembers that they came from a doublet, which is why [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) assigns them no ancestor term.
 
 ### The scalar sector becomes Hamilton–Jacobi
 
-**The amplitude and the phase.** For a complex scalar, writing $\phi=\sqrt\rho\,e^{iS/\hbar}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial^\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\hbar^2\Box\sqrt\rho/\sqrt\rho$. Send $\hbar\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
+**The amplitude and the phase.** For a complex scalar, writing $\phi=\sqrt\rho\,e^{iS/\hbar}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\hbar^2\Box\sqrt\rho/\sqrt\rho$. Send $\hbar\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
 
 **In this category the scalar is real.** The single $h$ has no phase, so the branch above does not run through the $h$ row: the real scalar's classical equation is $\Box h+V'(h)=0$, a nonlinear Klein–Gordon equation with the cubic and quartic self-couplings. The Hamilton–Jacobi reading is a statement about the *complex* scalar, and in the corpus it belongs to [The Reverse Madelung Map](the-reverse-madelung-map-fluid-to-nonlinear-wave.html) and to the fluid articles. Stating this instead of pretending otherwise is the first requirement of [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) applied to the article itself.
 
@@ -75,7 +75,7 @@ $$
 **The Dirac equation survives; the interpretation changes.** $\bigl(i\slashed\partial-m\bigr)\psi=0$ is unchanged by $\hbar\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\bar\psi\gamma^\mu\psi$ is the four-velocity, the axial current $\bar\psi\gamma^\mu\gamma_5\psi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation
 
 $$
-\frac{ds^\mu}{d\tau}=\frac{e}{m}\Bigl[F^{\mu\nu}s_\nu+\frac{g}{2}\bigl(s_\nu F^{\nu\rho}u_\rho\bigr)u^\mu\Bigr]+\cdots
+\frac{ds^\mu}{d\tau}=\frac{e}{m}\Bigl[F_{\mu\nu}s_\nu+\frac{g}{2}\bigl(s_\nu F_{\nu\rho}u_\rho\bigr)u_\mu\Bigr]+\cdots
 $$
 
 with $g=2$ exactly, because $g-2$ is a loop effect and the loop has been removed.

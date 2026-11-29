@@ -40,7 +40,7 @@ $$
 
 ## The Arrow
 
-**Step one: $\hbar\to0$, which was [the previous article](classical-relativity-the-corner-with-no-quanta.html).** The fermion is a classical spinning particle: a trajectory $x^\mu(\tau)$, a four-velocity $u^\mu$, a spin four-vector $s^\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a *vector* and not an operator.
+**Step one: $\hbar\to0$, which was [the previous article](classical-relativity-the-corner-with-no-quanta.html).** The fermion is a classical spinning particle: a trajectory $x_\mu(\tau)$, a four-velocity $u_\mu$, a spin four-vector $s_\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a *vector* and not an operator.
 
 **Step two: $v/c\to0$.** Expand the BMT equation in powers of $v/c$, keeping the leading correction. The precession rate splits into two pieces with different origins:
 

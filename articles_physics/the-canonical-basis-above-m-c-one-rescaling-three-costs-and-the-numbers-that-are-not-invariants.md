@@ -64,7 +64,7 @@ so the four pieces scale as $(1+4b)^{0,1,2,4}$. One shift moves four couplings; 
 ## The Third Cost: The Yukawa Matrices
 
 $$
-\bar\xi^{\alpha}\Xi\,\xi^{\beta}=\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta},
+\bar\xi_{\alpha}\Xi\,\xi_{\beta}=\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta},
 $$
 
 so

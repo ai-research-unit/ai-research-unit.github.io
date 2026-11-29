@@ -5,7 +5,7 @@
 **The claim.** The list has two pieces in which the scalar multiplies a pair of vectors,
 
 $$
-\mathcal{L}_{hVV}=-\frac{g^2v}{2}\,h\,W^+_\mu W^{-\mu}-\frac{(g^2+g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z^\mu .
+\mathcal{L}_{hVV}=-\frac{g^2v}{2}\,h\,W^+_\mu W^{-\mu}-\frac{(g^2+g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu .
 $$
 
 The two coefficients are $2M_W^2/v$ and $M_Z^2/v$, and the factor of two between them is the one this article is about. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the second reads $g_{hZZ}=2M_Z^2/v$. There is no $hAA$ piece and no $h\gamma Z$ piece at tree level.
@@ -31,7 +31,7 @@ $$
 **The linear level of the square.** Writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
 
 $$
--\frac{vh}{4}\Bigl[2g^2W^+_\mu W^{-\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z^\mu\Bigr],
+-\frac{vh}{4}\Bigl[2g^2W^+_\mu W^{-\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
 $$
 
 where $W_1^2+W_2^2=2W^+W^-$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.
@@ -65,7 +65,7 @@ The charged row has no $\tfrac12$ because $W^+$ and $W^-$ are distinct fields, s
 
 ## Why the Photon Does Not Appear
 
-**The charge of the vacuum is zero.** The combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$. The photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, and the mass matrix has $A$ as its null direction. A term $h\,A_\mu A^\mu$ would require the vacuum to carry charge, which it does not.
+**The charge of the vacuum is zero.** The combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$. The photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, and the mass matrix has $A$ as its null direction. A term $h\,A_\mu A_\mu$ would require the vacuum to carry charge, which it does not.
 
 **No $h\gamma Z$ either.** The neutral mass matrix is rank one: it is the outer product of one vector with itself. A rank-one matrix has no off-diagonal term between its eigenvector and its null direction, so the mixed piece is absent for the same reason that the photon mass is absent.
 

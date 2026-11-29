@@ -64,9 +64,9 @@ $$
 
 $$
 \mathcal{L}_{\theta}=\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}
-=\theta_{4}\,\partial_{\imath}K^{\imath},
+=\theta_{4}\,\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} K_{\imath},
 \qquad
-K^{\imath}=2\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}\bigl(A_{\jmath}\partial_{\kappa}A_{\lambda}-\tfrac{2i}{3}g_{4}A_{\jmath}A_{\kappa}A_{\lambda}\bigr).
+K_{\imath}=2\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}\bigl(A_{\jmath}\partial_{\kappa}A_{\lambda}-\tfrac{2i}{3}g_{4}A_{\jmath}A_{\kappa}A_{\lambda}\bigr).
 $$
 
 **It is a Lorentz scalar, it is invariant, and it is dimension four.** It is also **a total derivative, so it integrates to a surface term**, and a surface term is a boundary condition and not a coupling.
@@ -107,7 +107,7 @@ $$
 |---|---|
 | $\theta_4$ | the vacuum angle; a total derivative; a parameter with no row |
 | $F_{\imath\jmath}$ | the $\mathrm{SU}(4)$ field strength |
-| $K^{\imath}$ | the Chern–Simons current whose divergence is $\operatorname{tr}F\tilde F$ |
+| $K_{\imath}$ | the Chern–Simons current whose divergence is $\operatorname{tr}F\tilde F$ |
 | candidate | a structure meeting the first three conditions |
 | admissible | a candidate that is not a total derivative |
 

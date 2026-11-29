@@ -177,12 +177,12 @@ $$
 
 ## The Labels Are Coordinates Here Too
 
-**Nothing about the previous article's argument changes at $M_{\mathrm{VR}}$.** The connection is still $A_\mu=\sum_{a}A^{a}_\mu t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
+**Nothing about the previous article's argument changes at $M_{\mathrm{VR}}$.** The connection is still $A_\mu=\sum_{a}\varepsilon_{a}\sum_{a} A_{a}_\mu t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
 
 $$
 A_\mu\ \longmapsto\ U A_\mu U^{\dagger}+\tfrac{i}{g_3}U\partial_\mu U^{\dagger},
 \qquad
-A^{a}_\mu\ \longmapsto\ R^{ab}A^{b}_\mu+\text{inhomogeneous}.
+A^{a}_\mu\ \longmapsto\ R_{ab}A^{b}_\mu+\text{inhomogeneous}.
 $$
 
 **A field carrying $r\bar g$ in one representative carries a combination of all eight in another.** The label is a coordinate on the adjoint, and **a coordinate that a symmetry rotates away is not a property of a particle.**

@@ -289,7 +289,7 @@ $$
 **The fermion determinant does not drop out, and the reason is the operator the block exists to have.**
 
 
-**With the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi^{\alpha}\Xi\xi^{\beta}$ and the identity background, each of the sixteen Weyl fields acquires a mass**, and the $2\times2$ matrix $y_{\alpha\beta}$ gives two eigenvalues $y_{1}$, $y_{2}$, each carried by four copies:
+**With the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$ and the identity background, each of the sixteen Weyl fields acquires a mass**, and the $2\times2$ matrix $y_{\alpha\beta}$ gives two eigenvalues $y_{1}$, $y_{2}$, each carried by four copies:
 
 
 $$

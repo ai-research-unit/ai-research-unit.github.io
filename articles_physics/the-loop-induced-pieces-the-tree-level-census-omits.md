@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mathcal{L}_{\text{eff}}\supset\frac{\alpha}{8\pi v}c_\gamma\,h\,F_{\mu\nu}F^{\mu\nu}+\frac{\alpha_s}{12\pi v}\,h\,G^a_{\mu\nu}G^{a\mu\nu}+\frac{\alpha}{4\pi v}c_{Z\gamma}\,h\,F_{\mu\nu}Z^{\mu\nu}\;}
+\boxed{\;\mathcal{L}_{\text{eff}}\supset\frac{\alpha}{8\pi v}c_\gamma\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}+\frac{\alpha_s}{12\pi v}\,h\,G^a_{\mu\nu}G^{a\mu\nu}+\frac{\alpha}{4\pi v}c_{Z\gamma}\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} Z_{\mu\nu}\;}
 $$
 
 **Why dimension five is the whole story.** The criterion of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) admits operators of dimension at most four. A term $hFF$ has dimension five, because $h$ has dimension one and $FF$ has dimension four. It is therefore not admissible, and no amount of symmetry would make it so: the obstruction is the power of the field, not the invariance.

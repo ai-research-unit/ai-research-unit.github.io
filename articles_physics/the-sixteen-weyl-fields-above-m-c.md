@@ -14,7 +14,7 @@ This article is about a phase and not about a multiplet. *Classification of the 
 
 ## Conventions
 
-**The content.** Sixteen Weyl fields per generation, $\xi^{\alpha}_{i}$ with $\alpha$ the quartet index and $i$ the copy index, so that
+**The content.** Sixteen Weyl fields per generation, $\xi_{\alpha,i}$ with $\alpha$ the quartet index and $i$ the copy index, so that
 
 $$
 \mathbf{16}=2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4},
@@ -46,7 +46,7 @@ $$
 **The masslessness is a choice with a name.** Since $\mathbf4\otimes\bar{\mathbf4}$ contains a singlet, the local symmetry admits
 
 $$
-\mathcal{L}_{m}=-\sum_{i,j}m_{ij}\,\bar\xi^{\alpha}_{i}\xi_{\alpha,j}+\text{h.c.} ,
+\mathcal{L}_{m}=-\sum_{i,j}m_{ij}\,\bar\xi_{\alpha,i}\xi_{\alpha,j}+\text{h.c.} ,
 $$
 
 with $m$ a $2\times2$ matrix in the copy index and the contraction over $\alpha$ the singlet of $\mathbf4\otimes\bar{\mathbf4}$. **Nothing in the group forbids it.** **The setting is more than one number and fewer than four.** $m$ carries four complex entries, but the copy index is not made local and rotates freely, so a rotation of the two $\mathbf4$ copies against the two $\bar{\mathbf4}$ copies brings $m$ to a diagonal with two positive entries — its singular values. **The physical content of $m=0$ is therefore two masses set to zero**, and no symmetry of the phase protects either of them.
@@ -179,7 +179,7 @@ Above $M_{\mathrm{VR}}$ the sixteen are massless, vector-like and parity-symmetr
 
 | Symbol | Meaning |
 |---|---|
-| $\xi^{\alpha}_{i}$, $\bar\xi^{\alpha}_{i}$ | Fermion field, quartet index $\alpha$, copy index $i$ |
+| $\xi_{\alpha,i}$, $\bar\xi_{\alpha,i}$ | Fermion field, quartet index $\alpha$, copy index $i$ |
 | $\mathbf{16}$ | $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ |
 | $i$ | The copy index, $i=1,2$; a label, not made local above $M_{\mathrm{VR}}$ |
 | $m_{ij}$ | The invariant mass matrix in the copy index; set to zero above $M_{\mathrm{VR}}$ |

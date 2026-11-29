@@ -62,7 +62,7 @@ $$
 
 ## The Vector Mass That Cannot Be Written
 
-**A mass term for a connection is invariant under the group and not under the gauge.** $\operatorname{tr}A_{\mu}A^{\mu}$ is untouched by $A\mapsto UAU^{\dagger}$, **and destroyed by $A\mapsto UAU^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$**: the cross term is linear in the derivative and is not a total derivative. **So the obstruction is locality and not invariance**, and that distinction is the whole reason a massive vector needs a scalar.
+**A mass term for a connection is invariant under the group and not under the gauge.** $\operatorname{tr}\sum_{\mu}\varepsilon_{\mu}A_{\mu} A_{\mu}$ is untouched by $A\mapsto UAU^{\dagger}$, **and destroyed by $A\mapsto UAU^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$**: the cross term is linear in the derivative and is not a total derivative. **So the obstruction is locality and not invariance**, and that distinction is the whole reason a massive vector needs a scalar.
 
 **Which is why the mass of the fifteen is a broken-phase object with a vacuum in it.** Below $M_{\mathrm{VR}}$ the mass form is
 
@@ -74,7 +74,7 @@ $$
 
 ## The Fermion Mass That Is Declined
 
-**A fermion mass is invariant and is not written.** The content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, vector-like, so $\bar{\mathbf4}\otimes\mathbf4$ contains a singlet and $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$ exists; **it is row $12$, its coefficient is zero, and the zero is a decline**. [The boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) gives the warrant: **the phase has no vacuum, and the masses are made below $M_{\mathrm{VR}}$ by the Yukawa matrix.**
+**A fermion mass is invariant and is not written.** The content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, vector-like, so $\bar{\mathbf4}\otimes\mathbf4$ contains a singlet and $\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ exists; **it is row $12$, its coefficient is zero, and the zero is a decline**. [The boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) gives the warrant: **the phase has no vacuum, and the masses are made below $M_{\mathrm{VR}}$ by the Yukawa matrix.**
 
 **The two zeros are not the same zero and this is the place they are easiest to confuse.** The vector mass is a zero that invariance forces — **no coefficient would make it a row**. The fermion mass is a zero the author chooses — **every coefficient would make it a row**, and the choice buys a Yukawa sector with one matrix index instead of a bare mass with none.
 
@@ -119,7 +119,7 @@ $$
 | $s$, $\tau$ | $s=\operatorname{tr}\Xi$; $\tau=s/\sqrt2$, the canonical trace field |
 | $m^{2}(X)$ | $v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$, the broken-phase mass form |
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$, trace norm $12$, the vacuum direction |
-| row $12$ | $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$, coefficient zero, declined |
+| row $12$ | $\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$, coefficient zero, declined |
 | row $13$ | $c\operatorname{tr}\Xi$, coefficient zero, forced |
 
 ## Further Reading

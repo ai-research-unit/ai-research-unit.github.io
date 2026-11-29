@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}F_{\imath\jmath}F^{\imath\jmath},\qquad
+\boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},\qquad
 +\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
 +\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}\Xi\bigr).\;}
 $$
@@ -54,14 +54,14 @@ $$
 
 **The basis in which the same physics needs $\tfrac18$.** Written with the printed arrays $G_{a}$ instead of the normalised $t_{a}$, the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, **so the coefficient is not $\tfrac14$ and not $\tfrac18$ uniformly**: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner. **That is why every vertex of this category is read from $t_{a}$**, and why [the primordial action](the-lagrangian-and-the-primordial-model.html) fixes the passage from the printed arrays to $t_{a}$ once, in one rescaling and one rotation of the diagonal frame.
 
-**What the row does not carry.** No mass: a term $\operatorname{tr}A_{\mu}A^{\mu}$ is invariant under a global transformation and **not under a local one**, since $A_{\mu}\mapsto UA_{\mu}U^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$ turns the quadratic form into something else. **No cubic $F^{3}$**: the curvature carries dimension two, so the cube carries six. **No derivative of the curvature**: dimension five. **And no $\theta_{4}$**: the topological density is a total derivative and the fourth condition excluded it, which is why [the complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints it on the last line and not among the eleven.
+**What the row does not carry.** No mass: a term $\operatorname{tr}\sum_{\mu}\varepsilon_{\mu}A_{\mu} A_{\mu}$ is invariant under a global transformation and **not under a local one**, since $A_{\mu}\mapsto UA_{\mu}U^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$ turns the quadratic form into something else. **No cubic $F^{3}$**: the curvature carries dimension two, so the cube carries six. **No derivative of the curvature**: dimension five. **And no $\theta_{4}$**: the topological density is a total derivative and the fourth condition excluded it, which is why [the complete Lagrangian](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints it on the last line and not among the eleven.
 
 ## Row 2: The Fermion, and Why There Is No Half
 
 **A fermion has no $\tfrac12$ because it has no real component to halve.** A real scalar needs $\tfrac12(\partial\phi)^{2}$ so that its conjugate momentum is $\dot\phi$; **a Grassmann field's kinetic term already carries the right coefficient at $1$**, and the two-component form makes the point in one line:
 
 $$
--\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sigma^{\imath}D_{\imath}\,\xi_{f},
+-\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} D_{\imath}\,\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}A_{a,\imath}\bigl(t_{a}\otimes\mathbb 1_{2}\bigr)\xi_{f}.
 $$
@@ -113,7 +113,7 @@ $$
 | field | quadratic part | propagator |
 |---|---|---|
 | $A_{a,\mu}$, fifteen | $-\tfrac14(\partial_{\mu}A_{a,\nu}-\partial_{\nu}A_{a,\mu})^{2}$ | $-i\delta_{\mu\nu}/k^{2}$ at $\zeta=1$ |
-| $\xi_{f}$, sixteen | $-i\xi^{\dagger}\bar\sigma^{\imath}\partial_{\imath}\xi$ | $i\bar\sigma\cdot k/k^{2}$ |
+| $\xi_{f}$, sixteen | $-i\xi^{\dagger}\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} \partial_{\imath}\xi$ | $i\bar\sigma\cdot k/k^{2}$ |
 | $\chi_{a}$, fifteen | $\tfrac12(\partial\chi_{a})^{2}$ | $i/k^{2}$ |
 | $\tau=\operatorname{tr}\Xi/\sqrt2$ | $\tfrac12(\partial\tau)^{2}$ | $i/k^{2}$ |
 

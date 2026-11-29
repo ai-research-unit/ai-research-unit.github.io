@@ -242,7 +242,7 @@ These are the rows of a $4\times4$ sign matrix $H$, whose row for the singlet is
 
 $$
 \sum_{\rho\in\{t,x,y,z\}}\epsilon_\rho\,\varkappa_\rho=4\,\delta_{\epsilon,\varkappa},\qquad
-\sum_{\epsilon}\epsilon_\rho\,\epsilon_\sigma=4\,\delta_{\rho,\sigma} .
+\sum_{\epsilon}\epsilon_\rho\,\epsilon_\sigma=4\,\delta_{\rho\sigma} .
 $$
 
 Thus $HH^{T}=H^{T}H=4I_4$, i.e. $H$ is a Hadamard matrix. The first relation says that the four sign vectors are pairwise orthogonal of squared length four; the second says that the four columns are also orthogonal and that, in particular, $\sum_\epsilon\epsilon_{\imath}=0$ for each $\mu\in\{x,y,z\}$. The first relation is the algebraic content of operator orthogonality — the mixed terms cancel exactly — and the vanishing column sums are the reason the mixed terms cancel in the resolution of the identity $\sum_\epsilon \tilde\Pi_{\mathrm{id},\epsilon}=e_t\otimes e_t$. The Bell idempotents are, in this sense, the operator form of a Hadamard matrix.

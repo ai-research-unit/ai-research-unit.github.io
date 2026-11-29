@@ -113,7 +113,7 @@ $$
 [iD,A_{at}]=+4i\,A_{at},\qquad [iD,iS_{at}]=+4i\,iS_{at}.
 $$
 
-**The three diagonal directions are in the kernel, and the frame makes that visible rather than accidental.** $D$ is diagonal, so it commutes with every diagonal matrix, hence $[iD,T_j]=0$ for $j=x,y,z$ and $[iD,iD]=0$. **The three symmetric directions survive the breaking individually**, and what the broken phase calls $T^{c}_{3}$ and $T^{c}_{8}$ are the two differences inside that surviving triple while $B'$ is the surviving sum.
+**The three diagonal directions are in the kernel, and the frame makes that visible rather than accidental.** $D$ is diagonal, so it commutes with every diagonal matrix, hence $[iD,T_j]=0$ for $j=x,y,z$ and $[iD,iD]=0$. **The three symmetric directions survive the breaking individually**, and what the broken phase calls $T_{c,3}$ and $T_{c,8}$ are the two differences inside that surviving triple while $B'$ is the surviving sum.
 
 **Adding it up.**
 

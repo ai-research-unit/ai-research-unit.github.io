@@ -47,20 +47,20 @@ $$
 | boson | array | the rotor | fixed lines | $m^{2}$ above $M_{\mathrm{VR}}$ | role |
 | --- | --- | --- | --- | --- | --- |
 | $B'$ | $iD$ | four phases, one at triple rate | none | $0$ | the vacuum direction, and the only rotor that reaches the centre |
-| $\bar X^{r}$ | $A_{tx}$ | real turn of the lepton–red plane | $y$, $z$ | $0$ | lepton into red and back |
-| $X^{r}$ | $iS_{tx}$ | the same plane, phased | $y$, $z$ | $0$ | the second amplitude of the same pair |
-| $\bar X^{g}$ | $A_{ty}$ | real turn of the lepton–green plane | $x$, $z$ | $0$ | lepton into green and back |
-| $X^{g}$ | $iS_{ty}$ | the same plane, phased | $x$, $z$ | $0$ | the second amplitude |
-| $\bar X^{b}$ | $A_{tz}$ | real turn of the lepton–blue plane | $x$, $y$ | $0$ | lepton into blue and back |
-| $X^{b}$ | $iS_{tz}$ | the same plane, phased | $x$, $y$ | $0$ | the second amplitude |
+| $\bar X_{r}$ | $A_{tx}$ | real turn of the lepton–red plane | $y$, $z$ | $0$ | lepton into red and back |
+| $X_{r}$ | $iS_{tx}$ | the same plane, phased | $y$, $z$ | $0$ | the second amplitude of the same pair |
+| $\bar X_{g}$ | $A_{ty}$ | real turn of the lepton–green plane | $x$, $z$ | $0$ | lepton into green and back |
+| $X_{g}$ | $iS_{ty}$ | the same plane, phased | $x$, $z$ | $0$ | the second amplitude |
+| $\bar X_{b}$ | $A_{tz}$ | real turn of the lepton–blue plane | $x$, $y$ | $0$ | lepton into blue and back |
+| $X_{b}$ | $iS_{tz}$ | the same plane, phased | $x$, $y$ | $0$ | the second amplitude |
 | $g_{1}$ | $A_{xy}$ | real turn of the red–green plane | $t$, $z$ | $0$ | group rotation |
 | $g_{2}$ | $iS_{xy}$ | the same plane, phased | $t$, $z$ | $0$ | the second amplitude of the plane |
 | $g_{4}$ | $A_{xz}$ | real turn of the red–blue plane | $t$, $y$ | $0$ | group rotation |
 | $g_{5}$ | $iS_{xz}$ | the same plane, phased | $t$, $y$ | $0$ | the second amplitude of the plane |
 | $g_{6}$ | $A_{yz}$ | real turn of the green–blue plane | $t$, $x$ | $0$ | group rotation |
 | $g_{7}$ | $iS_{yz}$ | the same plane, phased | $t$, $x$ | $0$ | the second amplitude of the plane |
-| $T^{c}_{3}$ | $d_{2}$ | two opposite phases | $t$, $z$ | $0$ | strong phase, red against green |
-| $T^{c}_{8}$ | $d_{3}$ | two opposite phases | $t$, $x$ | $0$ | strong phase, green against blue |
+| $T_{c,3}$ | $d_{2}$ | two opposite phases | $t$, $z$ | $0$ | strong phase, red against green |
+| $T_{c,8}$ | $d_{3}$ | two opposite phases | $t$, $x$ | $0$ | strong phase, green against blue |
 
 **The fifth column is zero on every row, and that is the phase and not an omission.** Above $M_{\mathrm{VR}}$ there is no vacuum, so the spectrum of a rotor cannot depend on which array it is: **the fifteen are degenerate, and the column becomes informative only below $M_{\mathrm{VR}}$, where six rows take $32v^{2}$ and nine take $0$** — [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s computation.
 
@@ -101,7 +101,7 @@ $$
 
 **One plane, two amplitudes, and the same rotor up to a factor of $i$.** Each of the three spatial lines gives a plane with the lepton line, and each plane carries two arrays: the real one, whose rotor turns the plane by the full angle, and the imaginary one, whose rotor turns the same plane and multiplies the moved amplitude by $i$. **The first moves a real vector to a real vector; the second does not, and that is the whole difference between the two amplitudes of one complex field.**
 
-### $\bar X^{r}$: $A_{tx}$, the real turn of the lepton–red plane
+### $\bar X_{r}$: $A_{tx}$, the real turn of the lepton–red plane
 
 $$
 A_{tx}=\begin{pmatrix}0&1&0&0\\-1&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
@@ -119,11 +119,11 @@ $$
 
 **The reading.** The rotor takes the lepton line into the red line and keeps its length: **$\sin\theta$ is the amplitude that has become spatial after a finite parameter, and $\cos\theta$ is the amplitude that has stayed leptonic.** The two are one circle, and **the entry never exceeds one**, which is the difference between this rotor and a boost.
 
-**The role.** $\bar X^{r}$ is the amplitude of the red plane: **the boson whose rotor moves the lepton line into the red line and back**, which is the definition read on the matrix rather than on the charges. **Mass $0$ above $M_{\mathrm{VR}}$.** **Below VR — a phase this article does not enter, and a value computed in *Biquaternion Universe Vacuum Restructuring (VR)* — it is heavy, $32v^{2}$, and the mass has a rotor form: it is one of the six rotors that do not commute with $D$**, since $[A_{tx},D]\ne0$ and the rotor conjugates $D$ into a different diagonal.
+**The role.** $\bar X_{r}$ is the amplitude of the red plane: **the boson whose rotor moves the lepton line into the red line and back**, which is the definition read on the matrix rather than on the charges. **Mass $0$ above $M_{\mathrm{VR}}$.** **Below VR — a phase this article does not enter, and a value computed in *Biquaternion Universe Vacuum Restructuring (VR)* — it is heavy, $32v^{2}$, and the mass has a rotor form: it is one of the six rotors that do not commute with $D$**, since $[A_{tx},D]\ne0$ and the rotor conjugates $D$ into a different diagonal.
 
 **The plane closes.** $[A_{tx},iS_{tx}]=2i(E_{tt}-E_{xx})=-\tfrac23\bigl(iD+2d_{2}+d_{3}\bigr)$, **so the plane's two rotors and one diagonal combination generate an $\mathfrak{su}(2)$** — which is why the two amplitudes are one doublet and why no third amplitude sits on the same plane.
 
-### $X^{r}$: $iS_{tx}$, the same plane with a phase on the moved amplitude
+### $X_{r}$: $iS_{tx}$, the same plane with a phase on the moved amplitude
 
 $$
 iS_{tx}=\begin{pmatrix}0&i&0&0\\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
@@ -141,9 +141,9 @@ $$
 
 **The reading.** The $\cos\theta$ entries are the same as the real plane's; **the difference is entirely in the off-diagonal pair, and it is one factor of $i$.** So the rotor does not turn the real plane — it rotates the *complexified* plane, and on the circular lines $e_{t}\pm ie_{x}$ it is a pure phase, $e^{\pm i\theta}$.
 
-**The role.** $X^{r}$ is the second amplitude of the same complex leptoquark field. **Its rotor coincides with $\bar X^{r}$'s at exactly the half-turns**, $\exp(\pi iS_{tx})=\exp(\pi A_{tx})=\operatorname{diag}(-1,-1,1,1)$, because there $\sin\pi=0$ and the $i$ has nothing to multiply. **Away from those points the two rotors differ, and the difference is what makes the pair a complex field rather than two real ones.**
+**The role.** $X_{r}$ is the second amplitude of the same complex leptoquark field. **Its rotor coincides with $\bar X_{r}$'s at exactly the half-turns**, $\exp(\pi iS_{tx})=\exp(\pi A_{tx})=\operatorname{diag}(-1,-1,1,1)$, because there $\sin\pi=0$ and the $i$ has nothing to multiply. **Away from those points the two rotors differ, and the difference is what makes the pair a complex field rather than two real ones.**
 
-### $\bar X^{g}$: $A_{ty}$, the real turn of the lepton–green plane
+### $\bar X_{g}$: $A_{ty}$, the real turn of the lepton–green plane
 
 $$
 A_{ty}=\begin{pmatrix}0&0&1&0\\0&0&0&0\\-1&0&0&0\\0&0&0&0\end{pmatrix},
@@ -161,9 +161,9 @@ $$
 
 **The reading.** $\exp(\theta A_{ty})e_{t}=\cos\theta\,e_{t}-\sin\theta\,e_{y}$, **the same circle with a different partner.** The star carries the array to a spatial plane with a minus, $\star A_{ty}=-A_{xz}$, and **the minus is the orientation of the pair $(x,z)$ against the order of the quartet** — it reappears in the recombination $A_{xz}=+(T^{L}_{y}-T^{R}_{y})$, the one plus sign among the six.
 
-**The role.** $\bar X^{g}$ is the green amplitude, with the same charge $-\tfrac23$ and the same mass: $0$ above $M_{\mathrm{VR}}$, and one common value below it. **That value is identical in the three spatial lines because the three eigenvalues of $D$ there are equal**: the rotor's $\cos$ and $\sin$ are the same functions of $\theta$ on all six mixed planes, and the line enters only through which one is named.
+**The role.** $\bar X_{g}$ is the green amplitude, with the same charge $-\tfrac23$ and the same mass: $0$ above $M_{\mathrm{VR}}$, and one common value below it. **That value is identical in the three spatial lines because the three eigenvalues of $D$ there are equal**: the rotor's $\cos$ and $\sin$ are the same functions of $\theta$ on all six mixed planes, and the line enters only through which one is named.
 
-### $X^{g}$: $iS_{ty}$, the same plane with the phase
+### $X_{g}$: $iS_{ty}$, the same plane with the phase
 
 $$
 iS_{ty}=\begin{pmatrix}0&0&i&0\\0&0&0&0\\i&0&0&0\\0&0&0&0\end{pmatrix},
@@ -181,9 +181,9 @@ $$
 
 **The reading.** $\exp(\theta\,iS_{ty})e_{t}=\cos\theta\,e_{t}+i\sin\theta\,e_{y}$: **the moved amplitude has gained a quarter turn**, so the lepton line does not become green — it becomes green with a phase, and a real apparatus cannot see that direction.
 
-**The role.** $X^{g}$ completes the green pair exactly as $X^{r}$ completes the red one. **The reading worth keeping is the negative one**: nothing in the rotor of $X^{g}$ is new relative to $X^{r}$ except the name of a line, **so the six leptoquark rotors are one rotor read on three planes and in two amplitudes**, and the model has one leptoquark mass and not six.
+**The role.** $X_{g}$ completes the green pair exactly as $X_{r}$ completes the red one. **The reading worth keeping is the negative one**: nothing in the rotor of $X_{g}$ is new relative to $X_{r}$ except the name of a line, **so the six leptoquark rotors are one rotor read on three planes and in two amplitudes**, and the model has one leptoquark mass and not six.
 
-### $\bar X^{b}$: $A_{tz}$, the real turn of the lepton–blue plane
+### $\bar X_{b}$: $A_{tz}$, the real turn of the lepton–blue plane
 
 $$
 A_{tz}=\begin{pmatrix}0&0&0&1\\0&0&0&0\\0&0&0&0\\-1&0&0&0\end{pmatrix},
@@ -201,9 +201,9 @@ $$
 
 **The reading.** $\exp(\theta A_{tz})e_{t}=\cos\theta\,e_{t}-\sin\theta\,e_{z}$, with both spatial lines $x$ and $y$ fixed. **The rotor is a rotation of the pair (lepton, blue) and the identity on the other pair** — the sharpest single example of "a plane rotor is a rotation in two lines and nothing elsewhere".
 
-**The role.** $\bar X^{b}$ is the blue amplitude, charge $-\tfrac23$, mass $0$ above $M_{\mathrm{VR}}$, and its plane's bracket closes the third way, $[A_{tz},iS_{tz}]=-\tfrac23 iD+\tfrac23 d_{2}+\tfrac43 d_{3}$. **The three closures are the three independent diagonal combinations of the corner and the two strong phases**, so each leptoquark plane closes with the diagonal sector and no leptoquark plane closes with another.
+**The role.** $\bar X_{b}$ is the blue amplitude, charge $-\tfrac23$, mass $0$ above $M_{\mathrm{VR}}$, and its plane's bracket closes the third way, $[A_{tz},iS_{tz}]=-\tfrac23 iD+\tfrac23 d_{2}+\tfrac43 d_{3}$. **The three closures are the three independent diagonal combinations of the corner and the two strong phases**, so each leptoquark plane closes with the diagonal sector and no leptoquark plane closes with another.
 
-### $X^{b}$: $iS_{tz}$, the last of the six
+### $X_{b}$: $iS_{tz}$, the last of the six
 
 $$
 iS_{tz}=\begin{pmatrix}0&0&0&i\\0&0&0&0\\0&0&0&0\\i&0&0&0\end{pmatrix},
@@ -221,7 +221,7 @@ $$
 
 **The reading.** $\exp(\theta\,iS_{tz})e_{t}=\cos\theta\,e_{t}+i\sin\theta\,e_{z}$. **With this rotor the six are complete and the count of heavy vectors is six**, and the count is the number of arrays that move the lepton line without being the corner.
 
-**The role.** $X^{b}$ is the blue amplitude, and **the six it completes are the only set that moves the lepton line**: six rotors, one mass, three spatial lines, two amplitudes, and six charges that sum to zero. **Above $M_{\mathrm{VR}}$ that mass is zero, like the other nine.** **The rotor language adds one fact to the ledger's**: all six have the same $\cos$ and the same $\sin$, so the six are degenerate by the shape of the rotor and not by a symmetry of any potential.
+**The role.** $X_{b}$ is the blue amplitude, and **the six it completes are the only set that moves the lepton line**: six rotors, one mass, three spatial lines, two amplitudes, and six charges that sum to zero. **Above $M_{\mathrm{VR}}$ that mass is zero, like the other nine.** **The rotor language adds one fact to the ledger's**: all six have the same $\cos$ and the same $\sin$, so the six are degenerate by the shape of the rotor and not by a symmetry of any potential.
 
 ## The Six Spatial-Plane Rotors: The Rotors That Leave the Lepton Line Alone
 
@@ -351,7 +351,7 @@ $$
 
 ## The Two Spatial Diagonals: The Rotors That Phase Two Spatial Lines
 
-### $T^{c}_{3}$: $d_{2}$, red against green
+### $T_{c,3}$: $d_{2}$, red against green
 
 $$
 d_{2}=i\begin{pmatrix}0&0&0&0\\0&1&0&0\\0&0&-1&0\\0&0&0&0\end{pmatrix},
@@ -369,9 +369,9 @@ $$
 
 **The reading.** Nothing moves; **two lines are multiplied by opposite phases and two are left alone.** The rotor is diagonal, so it commutes with every diagonal rotor, and **that is the whole reason the Cartan of the octet is abelian**.
 
-**The role.** $T^{c}_{3}$ is one of the two Cartan directions of the strong group, massless and unbroken because $[d_{2},D]=0$. **It is one of the eight rotors that fix the lepton line**, and among the eight it is one of the two that turn nothing: it fixes blue, and multiplies red and green by opposite phases.
+**The role.** $T_{c,3}$ is one of the two Cartan directions of the strong group, massless and unbroken because $[d_{2},D]=0$. **It is one of the eight rotors that fix the lepton line**, and among the eight it is one of the two that turn nothing: it fixes blue, and multiplies red and green by opposite phases.
 
-### $T^{c}_{8}$: $d_{3}$, green against blue
+### $T_{c,8}$: $d_{3}$, green against blue
 
 $$
 d_{3}=i\begin{pmatrix}0&0&0&0\\0&0&0&0\\0&0&1&0\\0&0&0&-1\end{pmatrix},
@@ -389,7 +389,7 @@ $$
 
 **The reading.** $\exp(\theta d_{3})$ fixes the lepton line and the red line, **so the two spatial diagonals fix the lepton line and one spatial line each** — $d_{2}$ fixes blue, $d_{3}$ fixes red — and between them they give the two independent strong phase directions, with the third spatial line playing the role of the trace.
 
-**The role.** $T^{c}_{8}$ is the second Cartan direction, massless, and **its one exceptional property is the trace form**: $\operatorname{tr}(d_{2}d_{3})=+1$, so the two diagonals are not orthogonal. **That is a statement about the basis and not about the group** — any two independent combinations of the two phases would serve — **and it is the only pair of the $105$ whose Gram entry is nonzero.** The rotors still commute, and the two parameters compose into a two-angle torus with no correction:
+**The role.** $T_{c,8}$ is the second Cartan direction, massless, and **its one exceptional property is the trace form**: $\operatorname{tr}(d_{2}d_{3})=+1$, so the two diagonals are not orthogonal. **That is a statement about the basis and not about the group** — any two independent combinations of the two phases would serve — **and it is the only pair of the $105$ whose Gram entry is nonzero.** The rotors still commute, and the two parameters compose into a two-angle torus with no correction:
 
 $$
 \exp\bigl(\beta d_{2}+\gamma d_{3}\bigr)

@@ -31,7 +31,7 @@ The passage from fifteen to eight is the removal of the seven directions that mo
 
 **Definition (the group of the category).** The category's *group* is the internal group whose generators its connection carries,
 $$
-\tilde A=\tilde A^{a}T^{a},\qquad [T^{a},T^{b}]=i f^{abc}T^{c},\qquad a=1,\dots,8 ,
+\tilde A=\tilde A^{a}T^{a},\qquad [T^{a},T_{b}]=i f_{abc}T_{c},\qquad a=1,\dots,8 ,
 $$
 with $g_3$ the coupling. The *count* is $\dim\mathfrak{su}(3)=8$.
 
@@ -84,7 +84,7 @@ The eight are two Cartan differences and six roots; the two are the nonzero diff
 | Symbol | Meaning |
 |---|---|
 | $\mathrm{SU}(3)$ | The category's group; dimension $8$, rank $2$ |
-| $T^{a}$, $a=1,\dots,8$ | Two Cartan and six root generators |
+| $T_{a}$, $a=1,\dots,8$ | Two Cartan and six root generators |
 | $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$ | The group as the stabiliser of a line in the rung above |
 | $g_3$ | The strong coupling |
 | $\mathbf{3}$, $\mathbf{8}$ | The quark triplet and the gluon octet |

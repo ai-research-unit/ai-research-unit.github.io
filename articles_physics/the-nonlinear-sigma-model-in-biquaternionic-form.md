@@ -191,9 +191,9 @@ $$
 and the **global symmetry** is the left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$ under which
 
 $$
-j^R_{\imath} \;\longmapsto\; g_R\,j^R_{\imath}\,g_R^{*},
+j^R_{\imath} \;\longmapsto\; \sum_{R}\varepsilon_{R}g_{R}\,j_{R,\imath}\,g_R^{*},
 \qquad
-j^L_{\imath} \;\longmapsto\; g_L\,j^L_{\imath}\,g_L^{*},
+j^L_{\imath} \;\longmapsto\; \sum_{L}\varepsilon_{L}g_{L}\,j_{L,\imath}\,g_L^{*},
 $$
 
 so that $j^R_{\imath}$ is a singlet of $SU(2)_L$ and transforms in the adjoint of $SU(2)_R$, and conversely for $j^L_{\imath}$. The two commuting Noether currents are therefore the two adjoint currents of the chiral group $SU(2)_L\times SU(2)_R$, and their diagonal sum is the vector current of the unbroken $SU(2)_V$.

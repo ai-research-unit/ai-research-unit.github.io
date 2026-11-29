@@ -5,7 +5,7 @@
 **The claim.** The list has twelve fermion kinetic pieces, one per species: six quarks summed over colour, three charged leptons, three neutrinos.
 
 $$
-\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar\psi_f\gamma^\mu\partial_\mu\psi_f ,
+\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar\psi_f\gamma_\mu\partial_\mu\psi_f ,
 \qquad
 \psi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
 $$
@@ -26,10 +26,10 @@ $$
 
 | Species | Colour | Chirality | Piece |
 |---|---|---|---|
-| $u,c,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\gamma^\mu\partial_\mu q$, summed over colour and flavour |
+| $u,c,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |
-| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $i\bar\ell\gamma^\mu\partial_\mu\ell$ |
-| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $i\bar\nu_L\gamma^\mu\partial_\mu\nu_L$ |
+| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $i\bar\ell\gamma_\mu\partial_\mu\ell$ |
+| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $i\bar\nu_L\gamma_\mu\partial_\mu\nu_L$ |
 
 **The coefficient is one for all twelve.** This is the one place in the list where twelve rows share a coefficient, and the coefficient is fixed by the canonical anticommutator rather than measured. It is why the twelve can be written as one sum and still counted as twelve rows: [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts canonical terms, and a canonical term with unit coefficient is still a term.
 
@@ -40,7 +40,7 @@ $$
 **The nine are Dirac, the three are Weyl.**
 
 $$
-i\bar\psi_f\gamma^\mu\partial_\mu\psi_f
+i\bar\psi_f\gamma_\mu\partial_\mu\psi_f
 \qquad\text{and}\qquad
 i\bar\nu_{L}\gamma^\mu\partial_\mu\nu_L=\tfrac12\,i\bar\nu\gamma^\mu(1-\gamma_5)\partial_\mu\nu .
 $$
@@ -56,9 +56,9 @@ $$
 **Vector and axial.**
 
 $$
-j^{\mu}_{V,f}=\bar\psi_f\gamma^\mu\psi_f ,
+j^{\mu}_{V,f}=\bar\psi_f\gamma_\mu\psi_f ,
 \qquad
-j^{\mu}_{A,f}=\bar\psi_f\gamma^\mu\gamma_5\psi_f .
+j^{\mu}_{A,f}=\bar\psi_f\gamma_\mu\gamma_5\psi_f .
 $$
 
 **Eleven and one.** A Dirac species defines both. A left-handed neutrino defines one combination only, $j_V-j_A$, because $(1-\gamma_5)$ acting on a left-handed field returns twice the field. The count of independent currents is therefore
@@ -84,7 +84,7 @@ $$
 1. The count. $6+3+3=12$.
 2. The colour sum. Three colours inside one quark piece, and one coefficient for all three.
 3. The dimension. $\bar\psi\slashed\partial\psi$ has dimension $3+1=4$.
-4. The Hermiticity. $i\bar\psi\gamma^\mu\partial_\mu\psi$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
+4. The Hermiticity. $i\bar\psi\gamma_\mu\partial_\mu\psi$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
 5. The projector. $\bigl[\tfrac12(1-\gamma_5)\bigr]^2=\tfrac12(1-\gamma_5)$, so the Weyl piece is written once with a factor $\tfrac12$.
 6. The current count. $9\times2+3\times1=21$.
 7. The axial divergence. $\partial_\mu j^\mu_{A,f}=2im_f\bar\psi_f\gamma_5\psi_f$, nonzero exactly for the nine massive species.
@@ -108,7 +108,7 @@ The three neutrino kinetic pieces are in the list because a field that is couple
 |---|---|
 | $\psi_f$ | A Dirac species, summed over colour where it has colour |
 | $\nu_{L}$ | A left-handed neutrino, one Weyl field |
-| $\gamma^\mu$, $\gamma_5$ | The Dirac matrices of the frame |
+| $\gamma_\mu$, $\gamma_5$ | The Dirac matrices of the frame |
 | $j^\mu_{V,f}$, $j^\mu_{A,f}$ | Vector and axial currents |
 | $21$ | The count of independent currents, $9\times2+3$ |
 

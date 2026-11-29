@@ -23,7 +23,7 @@ $$
 \qquad
 S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath} ,
 \qquad
-F_{\mathrm{dual},\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma} ,
+F_{\mathrm{dual},\imath\jmath}=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma} ,
 $$
 
 with all indices summed in the $i r'_t$ convention as in the companion connection articles. A quantisation statement carries the factor $\frac{2\pi}{h}$ beside the charge product. The trace $\mathrm{Tr}$ is the matrix trace on the group factor, distinguished from the trace of an element of the algebra, and it is taken in the fundamental representation with $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; that normalization is what makes $Ϙ$ an integer.
@@ -205,7 +205,7 @@ The field content is carried by the gradient and by the chirality subscript: the
 | $I_2=\vec E\cdot\vec B$ | Second invariant (parity-odd); the theta density; in vacuum $I_2=-\tfrac12\mathrm{Im}\langle\tilde F\rangle_{\natural}$ |
 | $\theta_{\mathrm{vac}}$ | Theta angle; coefficient of the topological term |
 | $S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}$ | Theta term of the action |
-| $F_{\mathrm{dual},\imath\jmath}=\frac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ | Hodge dual field strength |
+| $F_{\mathrm{dual},\imath\jmath}=\frac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ | Hodge dual field strength |
 | $Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}(F\wedge F)$ | Topological charge, $Ϙ\in\mathbb Z$ |
 | $J_{\mathrm{CS},\imath}$ | Chern–Simons current, $\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural}$ |
 | $Z(\theta_{\mathrm{vac}})=\sum_Ϙ \exp(iϘ\theta_{\mathrm{vac}})Z_Ϙ$ | Theta-dependent partition function, period $2\pi$ |

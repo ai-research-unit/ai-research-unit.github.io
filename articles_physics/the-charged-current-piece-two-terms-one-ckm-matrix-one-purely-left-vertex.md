@@ -25,9 +25,9 @@ $$
 **Written out.**
 
 $$
--\frac{g}{\sqrt2}\bar u_{L}\gamma^\mu V_{\mathrm{CKM}}d_{L}W^+_\mu+\mathrm{h.c.},
+-\frac{g}{\sqrt2}\bar u_{L}\gamma_\mu V_{\mathrm{CKM}}d_{L}W^+_\mu+\mathrm{h.c.},
 \qquad
--\frac{g}{\sqrt2}\bar\nu_{L}\gamma^\mu e_{L}W^+_\mu+\mathrm{h.c.}
+-\frac{g}{\sqrt2}\bar\nu_{L}\gamma_\mu e_{L}W^+_\mu+\mathrm{h.c.}
 $$
 
 **The coupling, and where each factor comes from.** The $W$ field is the combination $W^\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma^\mu d_L=\tfrac12\bar u\gamma^\mu(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
@@ -56,7 +56,7 @@ $$
 
 1. The count. Two rows, the twenty-seventh and twenty-eighth of the forty-seven.
 2. The coupling. $g/(2\sqrt2)$ per chirality in the projector form, which is $g/\sqrt2$ on the left-handed fields because $\bar u_L\gamma^\mu d_L=\tfrac12\bar u\gamma^\mu(1-\gamma_5)d$.
-3. The dimension. $\bar\psi\gamma^\mu\psi W_\mu$ has dimension four.
+3. The dimension. $\bar\psi\gamma_\mu\psi W_\mu$ has dimension four.
 4. The chirality. Left-handed fields only, and the conjugate couples right-handed ones.
 5. The mixing. $V_{\mathrm{CKM}}$ in the quark piece and the identity in the lepton piece.
 6. The parameters. Four in the quark piece, none in the lepton piece.

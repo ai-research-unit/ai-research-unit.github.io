@@ -25,7 +25,7 @@ $$
 **The heavy field is then integrated out, and the four-fermion row that appears is the corner's own content:**
 
 $$
-\mathcal L_{\mathrm{corner}}\;\supset\;-\frac{G_F}{\sqrt2}\bigl(\bar\psi\gamma^\mu(1-\gamma_5)\psi\bigr)\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr),
+\mathcal L_{\mathrm{corner}}\;\supset\;-\frac{G_F}{\sqrt2}\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr)\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr),
 \qquad
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}.
 $$
@@ -61,7 +61,7 @@ $$
 | Order | Examples | Status in the category |
 |---|---|---|
 | $d=4$ | the forty-seven rows | the list |
-| $d=5$ | the Weinberg operator $\ell\ell HH$; $hF_{\mu\nu}F^{\mu\nu}$ | omitted, and the loop-induced ones are named in [The Loop-Induced Pieces](the-loop-induced-pieces-the-tree-level-census-omits.html) |
+| $d=5$ | the Weinberg operator $\ell\ell HH$; $h\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}$ | omitted, and the loop-induced ones are named in [The Loop-Induced Pieces](the-loop-induced-pieces-the-tree-level-census-omits.html) |
 | $d=6$ | four-fermion contact terms, dipole moments, $H^\dagger H\,F^2$ | excluded by dimension in [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) |
 
 **The size of the tower is the reason for the cut.** The dimension-six basis, counted with flavour, is thousands of operators and thousands of coefficients; the dimension-eight basis is larger again. A list that included them would have no end and no nineteen. The cut at four is the statement that the coefficients of the tower are unknown, and a theory with thousands of unknown coefficients is not a theory but a parametrisation.

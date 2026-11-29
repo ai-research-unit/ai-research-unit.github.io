@@ -104,8 +104,8 @@ $$
 
 $$
 \qquad{}-V(\Xi)
-\underbrace{{}+y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+\text{h.c.}}_{10}
-\underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}}_{11}
+\underbrace{{}+\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+\text{h.c.}}_{10}
+\underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}}_{11}
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta},
 $$
 
@@ -149,7 +149,7 @@ with $\Xi=\sum_{i=1}^{16}\varphi_{i}T_{i}$ in a basis with $\operatorname{tr}(T_
 
 **And at the vacuum the difference is total.** Above VR the minimum sits at $\Xi=0$ with $V(0)=0$, and every other field vanishes there, so $\Theta_{\imath\jmath}=\eta_{\imath\jmath}\mathcal L=0$ **identically**: the primordial vacuum carries no classical stress at all. Below VR the Higgs minimum has $V_{\min}<0$, so the broken vacuum carries $\Theta_{\imath\jmath}=\eta_{\imath\jmath}V_{\min}$ and a classical source proportional to the depth of the potential. **The sharp statement is therefore not anomaly against potential; it is that the broken vacuum has a classical source and the primordial vacuum has none**, and above VR the vacuum's source is purely the zero-point sum. **The sign flip of $\mu_{\Phi}^{2}$ at the restructuring is the event that switches that classical source on**, and the cosmological-constant problem changes character there: above VR it is a sum of zero-point energies with no classical term to cancel, below VR it is that sum plus a definite negative one.
 
-**One quantum term that does not vanish, and it is not an anomaly in the gauge sense.** The gauge anomaly cancels here by counting — the sixteen are vector-like, so $\mathbf 4$ and $\bar{\mathbf4}$ cancel in pairs — while the **trace** anomaly is proportional to the beta function and cancels for no content whatever. Above VR it enters as $\Theta^{\imath}{}_{\imath}\supset\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\imath\jmath}F^{\imath\jmath}$, with $\beta=-\frac{g_{4}^{3}}{16\pi^{2}}b_{0}$ and $b_{0}=\frac{26}{3}>0$. **The same number that makes the primordial force asymptotically free makes it trace-anomalous**, which is the general statement that asymptotic freedom and the conformal anomaly are one coefficient seen twice.
+**One quantum term that does not vanish, and it is not an anomaly in the gauge sense.** The gauge anomaly cancels here by counting — the sixteen are vector-like, so $\mathbf 4$ and $\bar{\mathbf4}$ cancel in pairs — while the **trace** anomaly is proportional to the beta function and cancels for no content whatever. Above VR it enters as $\Theta^{\imath}{}_{\imath}\supset\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$, with $\beta=-\frac{g_{4}^{3}}{16\pi^{2}}b_{0}$ and $b_{0}=\frac{26}{3}>0$. **The same number that makes the primordial force asymptotically free makes it trace-anomalous**, which is the general statement that asymptotic freedom and the conformal anomaly are one coefficient seen twice.
 
 **The singlet's source is the one to watch.** Because $[t_{a},\mathbb 1]=0$, $\Theta^{(\Xi)}$ restricted to the trace direction is $\Theta_{\mathrm{s}}$ of the scalar-sector article with no gauge dressing at all:
 
@@ -266,7 +266,7 @@ $$
 | $\xi_{1}R\operatorname{tr}\Xi^{2}$, $\xi_{2}R(\operatorname{tr}\Xi)^{2}$ | $4$ | $2$ |
 | $R\,\bar\xi\xi$ | $5$ | $1$ |
 | $RF^{2}$ | $6$ | $1$ |
-| $R^{2}$, $R_{\imath\jmath}R^{\imath\jmath}$ | $4$ | $2$ |
+| $R^{2}$, $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}$ | $4$ | $2$ |
 
 **Nine additions, five of them matter–curvature couplings, and one of the five relevant**, and the Gauss–Bonnet density removes the third curvature square from the dynamical list exactly as *Power Counting on a Frame* shows.
 

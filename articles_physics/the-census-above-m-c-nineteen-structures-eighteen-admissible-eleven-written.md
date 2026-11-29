@@ -77,8 +77,8 @@ $$
 \underbrace{{}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}}_{7}
 \underbrace{{}-\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}}_{8}
 \underbrace{{}-\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}}_{9}\\[3pt]
-&{}\underbrace{{}+y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+\text{h.c.}}_{10}
-\underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}}_{11},
+&{}\underbrace{{}+\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+\text{h.c.}}_{10}
+\underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}}_{11},
 \end{aligned}
 $$
 
@@ -156,7 +156,7 @@ $$
 
 | row | structure | dimension | warrant for the zero |
 |---|---|---|---|
-| $12$ | $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}$ | $3$ | declined: the phase has no vacuum, and the masses are made below $M_{\mathrm{VR}}$ |
+| $12$ | $\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}$ | $3$ | declined: the phase has no vacuum, and the masses are made below $M_{\mathrm{VR}}$ |
 | $13$ | $c\,\operatorname{tr}\Xi$ | $1$ | **forced**: a linear term is not stationary at $\Xi=0$, so a symmetric vacuum sets it to zero |
 | $14$ | $c_{1}\operatorname{tr}\Xi^{3}$ | $3$ | declared: evenness under $\Xi\to-\Xi$ |
 | $15$ | $c_{2}\operatorname{tr}\Xi^{2}\operatorname{tr}\Xi$ | $3$ | declared: evenness under $\Xi\to-\Xi$ |
@@ -174,7 +174,7 @@ $$
 **The matrix is a sum of two pieces and the group sees them separately.** With $\Xi=\Xi_{0}+\tfrac14(\operatorname{tr}\Xi)\mathbb 1$,
 
 $$
-\bar\xi^{\alpha}\Xi\,\xi^{\beta}=\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta},
+\bar\xi_{\alpha}\Xi\,\xi_{\beta}=\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta},
 $$
 
 **and each piece is invariant on its own.** The traceless one contracts the $\mathbf{15}$ of $\bar{\mathbf4}\otimes\mathbf4$ with the $\mathbf{15}$ in $\Xi$; the trace one contracts the singlet with the singlet. **Two contractions, two independent $2\times2$ matrices, two rows.**
@@ -217,7 +217,7 @@ $$
 
 **Fifteen parameters are carried.** $g_{4}$; $\mu_{\Phi}^{2}$ and $\mu_{2}^{2}$; $\lambda_{1}$–$\lambda_{4}$; and eight in the Yukawa sector. **Sixteen including $\zeta$, which is a gauge parameter and not physical. Seventeen including $\theta_4$.**
 
-**The eight in the Yukawa sector are singular values, and the count is not four per matrix.** A single $2\times2$ matrix has eight real entries; **the copy basis removes six**, because a global $\mathrm{U}(2)$ on $\xi^{\alpha}$ and an independent one on $\bar\xi^{\alpha}$ act as $y\to W^{\dagger}yV$ and leave a generic $y$ alone only through the two diagonal phases. So one matrix carries $8-6=2$. **A count by phases alone removes four and reports four, and it double-counts**, because the copy basis is unobservable and the gauge group is blind to it. [The Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) states $8-6=2$ by the same route.
+**The eight in the Yukawa sector are singular values, and the count is not four per matrix.** A single $2\times2$ matrix has eight real entries; **the copy basis removes six**, because a global $\mathrm{U}(2)$ on $\xi_{\alpha}$ and an independent one on $\bar\xi_{\alpha}$ act as $y\to W^{\dagger}yV$ and leave a generic $y$ alone only through the two diagonal phases. So one matrix carries $8-6=2$. **A count by phases alone removes four and reports four, and it double-counts**, because the copy basis is unobservable and the gauge group is blind to it. [The Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) states $8-6=2$ by the same route.
 
 **Two matrices are not twice one, and the answer is eight and not four or ten.** Rows $10$ and $11$ transform under the same $\mathrm{U}(2)\times\mathrm{U}(2)$, so the pair is sixteen real numbers acted on by one group of eight. **A generic pair has no stabiliser** — the diagonalisation a single matrix admits is spent once, and the second matrix's rotation is then fixed — so $16-8=8$ survive. **They are the two singular values of $y$, the two of $y'$, and the four numbers in the relative unitary $y'y^{-1}$** — two magnitudes, one angle and three phases. **The corpus writes one matrix**, which is the tie $y'=\tfrac14y$, and the tie collapses the pair to a single matrix's two.
 

@@ -186,7 +186,7 @@ The strongest objection is that this is bookkeeping. The objection says that the
 
 *Proposition.* $\mathrm{Sc}\,\tilde S_{\Psi}=0$ if and only if $\sum_{\jmath} S_{\imath\jmath}v_{\Phi,\jmath}=0$ in the flow's rest frame.
 
-*Proof.* In the rest frame $v_{\Phi}=e_t$, and the spin tensor of a spin vector $\hat s$ is $S_{\imath\jmath}=\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}v_{\Phi,\rho}\hat s_{\sigma}$, which has $S_{0i}=0$ exactly when $\hat s$ is spatial. The element's scalar part is the temporal component of $\hat s$, so the two conditions are the same condition.
+*Proof.* In the rest frame $v_{\Phi}=e_t$, and the spin tensor of a spin vector $\hat s$ is $S_{\imath\jmath}=\sum_{\rho\sigma}\varepsilon_{\imath\jmath\rho\sigma}v_{\Phi,\rho}\hat s_{\sigma}$, which has $S_{0i}=0$ exactly when $\hat s$ is spatial. The element's scalar part is the temporal component of $\hat s$, so the two conditions are the same condition.
 
 The condition is automatic in the polar word and that is the point. The rotor is a real unit, so its image of the declared axis is a real vector with no temporal part; the scalar slot of the spin element therefore vanishes identically and the Frenkel condition is not a constraint to be imposed. That is the framework's simplification: a condition that other formulations impose is here a property of the decomposition.
 

@@ -29,14 +29,14 @@ with $k$ the derivative count, $p_i$ the number of fields of type $i$, and $\del
 | candidate | dimension | admitted? | note |
 |---|---|---|---|
 | $\operatorname{tr}\sum F_{\imath\jmath}F_{\imath\jmath}$ | $4$ | **yes** | the gauge kinetic term |
-| $\bar\Xi\,\gamma^\imath D_\imath\Xi$ | $4$ | **yes** | the fermion kinetic term |
-| $\operatorname{tr}\bigl(D_\imath\Xi\bigr)^{\dagger}\bigl(D^\imath\Xi\bigr)$ | $4$ | **yes** | the scalar kinetic term |
+| $\bar\Xi\,\gamma_\imath D_\imath\Xi$ | $4$ | **yes** | the fermion kinetic term |
+| $\operatorname{tr}\bigl(D_\imath\Xi\bigr)^{\dagger}\bigl(D_\imath\Xi\bigr)$ | $4$ | **yes** | the scalar kinetic term |
 | $(\operatorname{tr}\Xi^2)^2$ and the other quartics | $4$ | **yes** | all admitted; none selected — [the residue](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html) |
 | $\bar\Xi\,\Xi\,\Xi$ (Yukawa) | $4$ | **yes** | with the scalar insertion |
 | $\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}$ | $4$ | **yes, and inert** | a total derivative |
 | $m^2\sum A_\imath A_\imath$ | $4$ | **no** | [the gauge mass](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html) |
 | $\operatorname{tr}F^3$ | $6$ | out of range at $d=4$ | excluded by dimension **here**; at $d=6$ **the group decides** — $d_{abc}=0$ for $\mathrm{SU}(2)$ only |
-| $\bar\Xi\sigma^{\imath\jmath}F_{\imath\jmath}\Xi$ | $5$ | out of range | the Pauli term; non-renormalisable |
+| $\bar\Xi\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sigma_{\imath,\jmath} F_{\imath,\jmath}\Xi$ | $5$ | out of range | the Pauli term; non-renormalisable |
 | $(\bar\Xi\Xi)^2$ | $6$ | out of range | a four-fermion term |
 
 **Read the table as three verdicts per row**: *there is such a term*, *it is invariant or not*, and *its dimension is admissible or not*. **The first is the count's, the second is the filter's, the third is the closure's**, and a row can fail any of the three for a different reason. That is why the corpus's sentences about excluded terms should say which of the three they are using; the $F^3$ exclusion is dimensional and the gauge-mass exclusion is invariance, and the two are not the same argument. **And the $d_{abc}$ question is a third question again, not an idle one: at dimension four it does not arise, and at dimension six it decides $\operatorname{tr}F^3$ — and decides it by group.** A closure that reported *the cubic is excluded because $d_{abc}$ vanishes* would be answering at the wrong dimension; a closure that reported *the cubic is excluded, full stop* would be hiding a survivor that exists for $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$ and not for $\mathrm{SU}(2)$.

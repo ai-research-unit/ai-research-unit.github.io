@@ -35,7 +35,7 @@ which replaces $t_{c_{3}}$ of the older passage and gives $\operatorname{tr}(t_{
 
 **The generators are anti-Hermitian and traceless, and the arrays are read by columns.** The printed matrices are the $G_{a}$ of [the construction article](construction-of-the-axf-matrices-of-the-fifteen-generators.html); a matrix unit $E_{\imath\jmath}$ has a $1$ in row $\imath$, column $\jmath$. **The generators the rules are written in are Hermitian**, $t_{a}=iG_{a}/\sqrt{2n_{a}}$ with $n_{a}=\operatorname{tr}(G_{a}^{\dagger}G_{a})$ equal to $2$ for the thirteen planes and diagonals and $12$ for the corner, the spatial diagonal $c_{3}=d_{2}-d_{3}$ being taken at its own norm $6$, so that $t_{a}^{\dagger}=t_{a}$ and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) fixes that passage once. **The printed arrays carry the anti-Hermitian convention and the $i$ that makes them Hermitian is one step, the trace-norm rescaling the other, and a vertex read off a printed array without both is wrong by the product.**
 
-**The bookkeeping of the sixteen.** The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi^{i}$, and each comes in two copies labelled by an index the model does not representative. **Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.**
+**The bookkeeping of the sixteen.** The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi_{i}$, and each comes in two copies labelled by an index the model does not representative. **Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.**
 
 ## The Lagrangian the Rules Come From
 
@@ -109,7 +109,7 @@ so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071
 | --- | --- | --- | --- |
 | the fifteen connections | $15$ | $0$ | $i\delta_{ab}(-g_{\imath\jmath}+k_{\imath}k_{\jmath}/k^{2})/(k^{2}+i\epsilon)$ |
 | the fifteen ghosts | $15$ | $0$ | $i\delta_{ab}/k^{2}$ |
-| the sixteen fermions | $16$ | $0$ | $i\bar\sigma^{\imath}k_{\imath}/k^{2}$ per Weyl field |
+| the sixteen fermions | $16$ | $0$ | $i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} k_{\imath}/k^{2}$ per Weyl field |
 | $\Xi$'s sixteen components | $16$ | $0$ | $i/k^{2}$ per real component |
 
 **There is no mixing matrix to invert, and the reason is stronger here than below VR.** A four-factor propagator section would have to rotate four neutral fields and produce a photon and a $Z$; **here there is one factor, no rotation, and no mixing at all** — not because a mass matrix came out diagonal, but because there is no mass matrix.
@@ -152,7 +152,7 @@ so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071
 **Every three-connection vertex is a structure constant, and the structure constants are the bracket table.**
 
 $$
-\Gamma_{abc}^{\imath\jmath\ell}(k_{1},k_{2},k_{3})=g_{4}f_{abc}\bigl[(k_{1}-k_{2})^{\ell}g^{\imath\jmath}+(k_{2}-k_{3})^{\imath}g^{\jmath\ell}+(k_{3}-k_{1})^{\jmath}g^{\ell\imath}\bigr].
+\Gamma_{abc,\imath\jmath\ell}(k_{1},k_{2},k_{3})=g_{4}f_{abc}\bigl[(k_{1}-k_{2})_{\ell}G_{\imath\jmath}+(k_{2}-k_{3})_{\imath}G_{\jmath\ell}+(k_{3}-k_{1})_{\jmath}G_{\ell\imath}\bigr].
 $$
 
 **The count is exact, and the number of triples depends on the basis the brackets are read in.** Of the $\binom{15}{2}=105$ pairs, **$80$ have a nonzero bracket in either basis**. The number of distinct index triples is **$31$ in the printed basis and $29$ once $d_{2},d_{3}$ are rotated to $c_{2},c_{3}$**, because the rotation mixes the two spatial diagonals and lets two triples that were separate stand on one. **The rules are written in the orthonormal basis, so the vertex runs over $29$ triples**; the six brackets tabulated below are printed-basis values, and that is why $31$ is the number to expect from them.

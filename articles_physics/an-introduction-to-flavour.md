@@ -68,20 +68,20 @@ The classification article's two octets stack into sixteen rows, and each genera
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | $1$ | $\xi_{\mathrm{neu},eL}$ | $0$ | electron neutrino | $<1.43\times10^{-36}$ | stable | muon neutrino | $<1.43\times10^{-36}$ | stable | tau neutrino | $<1.43\times10^{-36}$ | stable |
 | $2$ | $e_{L}$ | $-1$ | electron | $9.109\times10^{-31}$ | stable | muon | $1.883\times10^{-28}$ | $2.20\times10^{-6}$ | tau | $3.167\times10^{-27}$ | $2.90\times10^{-13}$ |
-| $3$ | $u^{r}_{L}$ | $+\tfrac23$ | up, red | $3.850\times10^{-30}$ | stable | charm, red | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, red | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $4$ | $d^{r}_{L}$ | $-\tfrac13$ | down, red | $8.325\times10^{-30}$ | stable | strange, red | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, red | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $5$ | $u^{g}_{L}$ | $+\tfrac23$ | up, green | $3.850\times10^{-30}$ | stable | charm, green | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, green | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $6$ | $d^{g}_{L}$ | $-\tfrac13$ | down, green | $8.325\times10^{-30}$ | stable | strange, green | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, green | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $7$ | $u^{b}_{L}$ | $+\tfrac23$ | up, blue | $3.850\times10^{-30}$ | stable | charm, blue | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, blue | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $8$ | $d^{b}_{L}$ | $-\tfrac13$ | down, blue | $8.325\times10^{-30}$ | stable | strange, blue | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, blue | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
+| $3$ | $u_{r,L}$ | $+\tfrac23$ | up, red | $3.850\times10^{-30}$ | stable | charm, red | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, red | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
+| $4$ | $d_{r,L}$ | $-\tfrac13$ | down, red | $8.325\times10^{-30}$ | stable | strange, red | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, red | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
+| $5$ | $u_{g,L}$ | $+\tfrac23$ | up, green | $3.850\times10^{-30}$ | stable | charm, green | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, green | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
+| $6$ | $d_{g,L}$ | $-\tfrac13$ | down, green | $8.325\times10^{-30}$ | stable | strange, green | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, green | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
+| $7$ | $u_{b,L}$ | $+\tfrac23$ | up, blue | $3.850\times10^{-30}$ | stable | charm, blue | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, blue | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
+| $8$ | $d_{b,L}$ | $-\tfrac13$ | down, blue | $8.325\times10^{-30}$ | stable | strange, blue | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, blue | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
 | $9$ | $\xi_{\mathrm{neu},eR}$ | $0$ | electron neutrino | $<1.43\times10^{-36}$ | stable | muon neutrino | $<1.43\times10^{-36}$ | stable | tau neutrino | $<1.43\times10^{-36}$ | stable |
 | $10$ | $e_{R}$ | $-1$ | electron | $9.109\times10^{-31}$ | stable | muon | $1.883\times10^{-28}$ | $2.20\times10^{-6}$ | tau | $3.167\times10^{-27}$ | $2.90\times10^{-13}$ |
-| $11$ | $u^{r}_{R}$ | $+\tfrac23$ | up, red | $3.850\times10^{-30}$ | stable | charm, red | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, red | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $12$ | $d^{r}_{R}$ | $-\tfrac13$ | down, red | $8.325\times10^{-30}$ | stable | strange, red | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, red | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $13$ | $u^{g}_{R}$ | $+\tfrac23$ | up, green | $3.850\times10^{-30}$ | stable | charm, green | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, green | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $14$ | $d^{g}_{R}$ | $-\tfrac13$ | down, green | $8.325\times10^{-30}$ | stable | strange, green | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, green | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $15$ | $u^{b}_{R}$ | $+\tfrac23$ | up, blue | $3.850\times10^{-30}$ | stable | charm, blue | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, blue | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $16$ | $d^{b}_{R}$ | $-\tfrac13$ | down, blue | $8.325\times10^{-30}$ | stable | strange, blue | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, blue | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
+| $11$ | $u_{r,R}$ | $+\tfrac23$ | up, red | $3.850\times10^{-30}$ | stable | charm, red | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, red | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
+| $12$ | $d_{r,R}$ | $-\tfrac13$ | down, red | $8.325\times10^{-30}$ | stable | strange, red | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, red | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
+| $13$ | $u_{g,R}$ | $+\tfrac23$ | up, green | $3.850\times10^{-30}$ | stable | charm, green | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, green | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
+| $14$ | $d_{g,R}$ | $-\tfrac13$ | down, green | $8.325\times10^{-30}$ | stable | strange, green | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, green | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
+| $15$ | $u_{b,R}$ | $+\tfrac23$ | up, blue | $3.850\times10^{-30}$ | stable | charm, blue | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, blue | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
+| $16$ | $d_{b,R}$ | $-\tfrac13$ | down, blue | $8.325\times10^{-30}$ | stable | strange, blue | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, blue | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
 
 Four readings of this table are facts about the field content rather than facts about the measurements.
 

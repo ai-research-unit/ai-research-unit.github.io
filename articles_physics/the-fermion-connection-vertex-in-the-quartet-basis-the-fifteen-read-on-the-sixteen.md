@@ -48,9 +48,9 @@ with $\tau_{3}=\pm\tfrac12$ on the copy index. **$B-L$ is a generator and $Q$ is
 | cell | $B-L$ | $Q$ on copy $1$ | $Q$ on copy $2$ | the particles |
 | --- | --- | --- | --- | --- |
 | $(t,t)$ | $-1$ | $0$ | $-1$ | $\nu$, $e$ |
-| $(x,x)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u^{r}$, $d^{r}$ |
-| $(y,y)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u^{g}$, $d^{g}$ |
-| $(z,z)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u^{b}$, $d^{b}$ |
+| $(x,x)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u_{r}$, $d_{r}$ |
+| $(y,y)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u_{g}$, $d_{g}$ |
+| $(z,z)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u_{b}$, $d_{b}$ |
 
 **Two sums, and both are zero.** $B-L$ over one generation: $2(-1)+6(\tfrac13)=0$. Electric charge over one generation: $0-1+3(\tfrac23)-3(\tfrac13)=0$. **The second sum is what makes the generation neutral, and it holds because $D$ is traceless** — the trace of the diagonal is $-3+1+1+1=0$, and one generation is one full pass over the quartet.
 
@@ -151,9 +151,9 @@ $$
 
 | entry | line changed | the vertex | boson's $Q$ |
 | --- | --- | --- | --- |
-| $A_{tr}$, $iS_{tr}$ | $t\leftrightarrow r$ | $\nu\to u^{r}$, $e\to d^{r}$ | $\mp\tfrac23$ |
-| $A_{tg}$, $iS_{tg}$ | $t\leftrightarrow g$ | $\nu\to u^{g}$, $e\to d^{g}$ | $\mp\tfrac23$ |
-| $A_{tb}$, $iS_{tb}$ | $t\leftrightarrow b$ | $\nu\to u^{b}$, $e\to d^{b}$ | $\mp\tfrac23$ |
+| $A_{tr}$, $iS_{tr}$ | $t\leftrightarrow r$ | $\nu\to u_{r}$, $e\to d_{r}$ | $\mp\tfrac23$ |
+| $A_{tg}$, $iS_{tg}$ | $t\leftrightarrow g$ | $\nu\to u_{g}$, $e\to d_{g}$ | $\mp\tfrac23$ |
+| $A_{tb}$, $iS_{tb}$ | $t\leftrightarrow b$ | $\nu\to u_{b}$, $e\to d_{b}$ | $\mp\tfrac23$ |
 
 **Each of the six is one entry in the quartet and two in the sixteen**, because the copy index doubles it. **So the leptoquark couples to both members of the doublet with the same strength**, and that equality is again the absence of $\tau_{3}$ from the algebra. **The pairing is fixed and not chosen**: $\nu$ goes to $u$ and $e$ to $d$, never $e$ to $u$, because the vertex cannot change $\alpha$.
 
@@ -214,7 +214,7 @@ $$
 
 | symbol | meaning |
 | --- | --- |
-| $\xi^{\alpha}_{i}$, $\bar\xi^{i}_{\alpha}$ | the sixteen Weyl fields, quartet index slow, copy index fast |
+| $\xi_{\alpha,i}$, $\bar\xi^{i}_{\alpha}$ | the sixteen Weyl fields, quartet index slow, copy index fast |
 | $\alpha$ | the copy index, the weak-doublet slot, not made local |
 | $X\otimes\mathbb 1_{2}$ | an array on the quartet, uniform in the copy index |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the condensate direction, and $B-L=\tfrac13D$ |

@@ -26,7 +26,7 @@ $$
 
 **What it is.** $\theta_{\mathrm{QCD}}G^a_{\mu\nu}\tilde G^{a\mu\nu}$, a dimension-four invariant of the unbroken group.
 
-**Why it has no row.** $G\tilde G$ is a total derivative, $\partial_\mu K^\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
+**Why it has no row.** $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
 
 **Why it is nevertheless a parameter.** The measure of the fermion path integral is not invariant under the chiral rotation that would remove $\theta_{\mathrm{QCD}}$, so the parameter is not removable by a field redefinition that leaves the rest of the list fixed. Its effect is a neutron electric dipole moment, and the smallness of that moment is the strong CP problem.
 

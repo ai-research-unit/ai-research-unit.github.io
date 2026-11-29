@@ -5,7 +5,7 @@
 **The claim.** Two pieces of the list give the vector fields their masses,
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2W^+_\mu W^{-\mu}-\tfrac12M_Z^2Z_\mu Z^\mu ,
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2W^+_\mu W^{-\mu}-\tfrac12M_Z^2Z_\mu Z_\mu ,
 $$
 
 and these two are the only rows of the forty-nine with no counterpart in the invariant enumeration of the unbroken theory. They are not added terms. They are what the scalar kinetic piece becomes when the scalar sits at its minimum, written in the gauge in which the Goldstones are zero.
@@ -25,12 +25,12 @@ $$
 **Written out.**
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W^+_\mu W^{-\mu}-\tfrac12\,M_Z^2\,Z_\mu Z^\mu .
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W^+_\mu W^{-\mu}-\tfrac12\,M_Z^2\,Z_\mu Z_\mu .
 $$
 
-**The factor of two is the reality of the neutral field.** $W^+_\mu W^{-\mu}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_\mu Z^\mu$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
+**The factor of two is the reality of the neutral field.** $W^+_\mu W^{-\mu}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_\mu Z_\mu$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
 
-**Why the photon and the gluon have no such row.** Their masses are zero. A piece $M_\gamma^2A_\mu A^\mu$ would break the $U(1)_{\mathrm{em}}$ that the photon gauges, and a piece $M_g^2G^a_\mu G^{a\mu}$ would break colour. The two zeros are the statement that the vacuum is neutral under both groups.
+**Why the photon and the gluon have no such row.** Their masses are zero. A piece $M_\gamma^2A_\mu A_\mu$ would break the $U(1)_{\mathrm{em}}$ that the photon gauges, and a piece $M_g^2\sum_{a}\sum_{\mu}\varepsilon_{\mu}G_{a,\mu}G_{a,\mu}$ would break colour. The two zeros are the statement that the vacuum is neutral under both groups.
 
 ## The Obstruction and Its Resolution
 
@@ -79,12 +79,12 @@ $$
 5. The polarisation count. $2\to3$ per massive vector, and the third is the eaten Goldstone.
 6. The ratio. $M_W^2/M_Z^2=\cos^2\theta_W$, recomputed from the two relations.
 7. The invariance test. $\delta(M^2W_\mu W^\mu)=2M^2W^\mu\partial_\mu\alpha\ne0$, so the piece is not invariant on its own.
-8. The audit's consistency. The two rows are absent from the unbroken list, which is why [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) excludes $V_\mu V^\mu$ for $\gamma$ and $G^a$ and admits it for $W$ and $Z$ only through the scalar kinetic term.
+8. The audit's consistency. The two rows are absent from the unbroken list, which is why [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) excludes $V_\mu V_\mu$ for $\gamma$ and $G_a$ and admits it for $W$ and $Z$ only through the scalar kinetic term.
 9. The lineage. Both rows descend from $-\sum_\mu(D_\mu H)^\dagger(D_\mu H)$, as [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) tabulates.
 
 ## Summary
 
-The two vector mass pieces are $-M_W^2W^+_\mu W^{-\mu}$ and $-\tfrac12M_Z^2Z_\mu Z^\mu$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
+The two vector mass pieces are $-M_W^2W^+_\mu W^{-\mu}$ and $-\tfrac12M_Z^2Z_\mu Z_\mu$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
 
 The factor of two between them is the difference between a complex field and a real one, and it propagates into the $hVV$ couplings, the propagators and the polarisation sums.
 

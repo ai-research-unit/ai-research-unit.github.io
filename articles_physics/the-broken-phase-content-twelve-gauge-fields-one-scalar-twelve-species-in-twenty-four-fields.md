@@ -20,7 +20,7 @@ $$
 
 | Field | Multiplicity | Colour | Charge | Mass |
 |---|---|---|---|---|
-| $G^a_\mu$ | $8$ | $\mathbf8$ | $0$ | $0$ |
+| $G_{a,\mu}$ | $8$ | $\mathbf8$ | $0$ | $0$ |
 | $A_\mu$ | $1$ | $\mathbf1$ | $0$ | $0$ |
 | $Z_\mu$ | $1$ | $\mathbf1$ | $0$ | $M_Z$ |
 | $W^+_\mu$, $W^-_\mu$ | $2$ | $\mathbf1$ | $\pm1$ | $M_W$ |
@@ -115,7 +115,7 @@ The content has five absences, and each would add rows: no right-handed neutrino
 
 | Symbol | Meaning |
 |---|---|
-| $G^a_\mu$, $A_\mu$, $Z_\mu$, $W^\pm_\mu$ | The twelve gauge fields in the mass basis |
+| $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W^\pm_\mu$ | The twelve gauge fields in the mass basis |
 | $h$ | The one physical scalar |
 | slot | one chirality of one species |
 | $T_3$, $Y$, $Q=T_3+Y$ | Weak isospin, hypercharge and electric charge |

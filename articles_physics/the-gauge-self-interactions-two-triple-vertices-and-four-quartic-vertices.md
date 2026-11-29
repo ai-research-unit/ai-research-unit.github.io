@@ -19,7 +19,7 @@ $$
 **Three gluons, one constant.**
 
 $$
-\Gamma^{abc}_{\mu\nu\rho}(k_1,k_2,k_3)=-\,g_s f^{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma^{abc}_{\mu\nu\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
 $$
 
 with all momenta incoming. The colour factor is the structure constant and nothing else; the Lorentz structure is antisymmetric under the exchange of two legs, as the colour factor is.
@@ -27,7 +27,7 @@ with all momenta incoming. The colour factor is the structure constant and nothi
 **Four gluons.**
 
 $$
-\Gamma^{abcd}_{\mu\nu\rho\sigma}=-\,i\,g_s^2\bigl[f^{abe}f^{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].
+\Gamma^{abcd}_{\mu\nu\rho\sigma}=-\,i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].
 $$
 
 **The two coefficients are one number squared and one number.** The four-gluon vertex is the square of the three-gluon vertex's colour factor, because both come from the same commutator term. A theory with a three-gluon vertex of strength $\kappa g_s$ would have a four-gluon vertex of strength $\kappa^2g_s^2$, and the equality is the statement that the curvature is the commutator of one covariant derivative and not an independent object.
@@ -37,7 +37,7 @@ $$
 **The photon and the $Z$, each with the charged pair.**
 
 $$
-\Gamma^{\mu\nu\rho}_{\gamma WW}=ie\bigl[g^{\mu\nu}(k_1-k_2)^\rho+g^{\nu\rho}(k_2-k_3)^\mu+g^{\rho\mu}(k_3-k_1)^\nu\bigr],
+\Gamma_{\gamma WW,\mu\nu\rho}=ie\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
 $$
 
 and the $Z$ rule is the same with $e$ replaced by $g\cos\theta_W$.
@@ -104,7 +104,7 @@ with $c_{4V}$ one of the four entries of the table and the indices $\mu\nu$ on o
 3. The ratio of triples. $g\cos\theta_W/e=\cot\theta_W$.
 4. The geometric-mean identity. $c_{WWAA}c_{WWZZ}=e^2g^2\cos^2\theta_W=(eg\cos\theta_W)^2=c_{WWWZ}^2$.
 5. The no-three-$W$ rule. Charge conservation on three charged fields.
-6. The colour factor. $f^{abc}$ for the triple and $f^{abe}f^{cde}$ for the quartic, so the second is the square of the first in the same sense that the electroweak quartic is the square of the electroweak triple.
+6. The colour factor. $f_{abc}$ for the triple and $f_{abe}f_{cde}$ for the quartic, so the second is the square of the first in the same sense that the electroweak quartic is the square of the electroweak triple.
 7. The vertex total. $47+6=53$, and the finer monomial total over all eight structures is $47+8=55$.
 8. The parameter total. Three couplings for the eight structures, and no nineteenth.
 9. The corpus's ceiling. No element of $\mathbb{B}$ carries three colour lines, so the gluon pair is written with external indices and the electroweak six are not.
@@ -124,7 +124,7 @@ The eight structures do not add rows to the list. They group into four families,
 
 | Symbol | Meaning |
 |---|---|
-| $f^{abc}$, $\varepsilon^{abc}$ | Structure constants |
+| $f_{abc}$, $\varepsilon_{abc}$ | Structure constants |
 | $g_s$, $e$, $g$, $\theta_W$ | Couplings and mixing angle |
 | $\Gamma_{\gamma WW}$, $\Gamma_{ZWW}$ | Triple gauge vertices |
 | $c_{4V}$ | The quartic coefficient, one of $g^2$, $e^2$, $g^2\cos^2\theta_W$, $eg\cos\theta_W$ |

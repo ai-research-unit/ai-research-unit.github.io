@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**One operator, one matrix, two masses, and no phase.** The Yukawa sector of this model is $\mathcal{L}_{Y}=y_{\alpha\beta}\,\bar\xi^{\alpha\dagger}Ξ\,\xi^{\beta}+\text{h.c.}$, with $y$ a $2\times2$ complex matrix on the copy index. **That is the whole sector**: no second Higgs, no second condensate, and no matrix whose diagonalisation could disagree with the first one's.
+**One operator, one matrix, two masses, and no phase.** The Yukawa sector of this model is $\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}^{\dagger}Ξ\,\xi_{\beta}+\text{h.c.}$, with $y$ a $2\times2$ complex matrix on the copy index. **That is the whole sector**: no second Higgs, no second condensate, and no matrix whose diagonalisation could disagree with the first one's.
 
 **What it fixes and what it cannot.**
 
@@ -26,7 +26,7 @@
 **The operator, written with the indices visible.**
 
 $$
-\mathcal{L}_{Y}=y_{\alpha\beta}\,\bar\xi^{\alpha\dagger}_{\,i}\,Ξ_{ij}\,\xi^{\beta}_{j}+\text{h.c.},
+\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}^{\dagger}_{\,i}\,Ξ_{ij}\,\xi_{\beta,j}+\text{h.c.},
 \qquad i,j\in\{t,x,y,z\},\quad \alpha,\beta\in\{1,2\}.
 $$
 
@@ -37,8 +37,8 @@ $$
 | step | real parameters | what removes them |
 | --- | --- | --- |
 | $y$ as written | $8$ | — |
-| rephasing $\xi^{\alpha}$ | $-2$ | two independent phase rotations of the quartet fields |
-| rephasing $\bar\xi^{\alpha}$ | $-2$ | two independent phase rotations of the conjugate fields |
+| rephasing $\xi_{\alpha}$ | $-2$ | two independent phase rotations of the quartet fields |
+| rephasing $\bar\xi_{\alpha}$ | $-2$ | two independent phase rotations of the conjugate fields |
 | rotating the copy basis | $-2$ | one $\mathrm{U}(2)$ acting on $\alpha$ in both fields at once |
 | **physical** | $\mathbf 2$ | the two eigenvalues, real and positive by convention |
 
@@ -66,9 +66,9 @@ $$
 | field | line | mass |
 | --- | --- | --- |
 | $\nu$ | lepton, copy $1$ | $3v\,|y_{1}|$ |
-| $u^{r},u^{g},u^{b}$ | spatial, copy $1$ | $v\,|y_{1}|$ |
+| $u_{r},u_{g},u_{b}$ | spatial, copy $1$ | $v\,|y_{1}|$ |
 | $e$ | lepton, copy $2$ | $3v\,|y_{2}|$ |
-| $d^{r},d^{g},d^{b}$ | spatial, copy $2$ | $v\,|y_{2}|$ |
+| $d_{r},d_{g},d_{b}$ | spatial, copy $2$ | $v\,|y_{2}|$ |
 
 **Eight mass eigenstates, four distinct values, two parameters, and a ratio of three fixed by the condensate.** A reader who wants the Standard Model's four independent masses has to add three parameters that this model does not have.
 
@@ -155,7 +155,7 @@ $$
 | symbol | meaning |
 | --- | --- |
 | $y_{\alpha\beta}$ | the Yukawa matrix on the copy index, $2\times2$ complex |
-| $\xi^{\alpha}_{i}$, $\bar\xi^{\alpha}_{i}$ | the sixteen Weyl fields, quartet index $i$, copy index $\alpha$ |
+| $\xi_{\alpha,i}$, $\bar\xi_{\alpha,i}$ | the sixteen Weyl fields, quartet index $i$, copy index $\alpha$ |
 | $Ξ$ | the Hermitian $4\times4$ scalar, $\mathbf{15}\oplus\mathbf1$, $16$ real components |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the condensate direction |
 | $v$ | the condensate's scale, $v^{2}=-\mu^{2}/2\lambda$ |

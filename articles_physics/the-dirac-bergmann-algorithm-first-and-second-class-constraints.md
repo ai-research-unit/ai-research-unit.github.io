@@ -28,7 +28,7 @@ The Legendre transform $\pi_a=\partial\mathcal L/\partial\dot\xi_a$ is invertibl
 | --- | --- | --- |
 | central scalar, Klein–Gordon | $W=1$, invertible | none; the transform is regular |
 | Dirac spinor | first order in the time derivative, so $W=0$ in the spinor indices | $\pi-i\tilde\Xi^{\dagger}\approx0$, one per spinor component |
-| Maxwell connection | $W^{\imath\jmath}$ has the temporal row and column zero, because $F_{\imath\jmath}$ carries no $\dot A_t$ | $\pi^0\approx0$ |
+| Maxwell connection | $W_{\imath\jmath}$ has the temporal row and column zero, because $F_{\imath\jmath}$ carries no $\dot A_t$ | $\pi^0\approx0$ |
 
 **The Dirac field is the extreme case and it is worth naming.** Its density is first order in the time derivative, so the Hessian vanishes identically and the momentum is not an independent variable at all: it is fixed by the field. **A first-order density has no velocity to invert**, which is why its constraint is not a restriction on a pair but the statement that the pair has half the components one expected.
 
@@ -76,7 +76,7 @@ $$
 
 and **second class** otherwise. **The definition is a statement about the constraint set and not about the constraint alone**: a function that is first class against one set may be second class against a larger one, which is why the split is performed after the list has closed.
 
-**What first class means.** A first-class constraint generates a transformation of the phase-space variables that leaves the constraint surface and the Hamiltonian invariant: it is a **redundancy of the description**, not a restriction on the physics. The Maxwell pair $\pi^0$ and $\partial_\imath\pi^{\imath}$ is first class, and together they generate the gauge transformation of $A_\imath$. **First class is gauge symmetry, stated in one bracket.**
+**What first class means.** A first-class constraint generates a transformation of the phase-space variables that leaves the constraint surface and the Hamiltonian invariant: it is a **redundancy of the description**, not a restriction on the physics. The Maxwell pair $\pi^0$ and $\partial_\imath\pi_{\imath}$ is first class, and together they generate the gauge transformation of $A_\imath$. **First class is gauge symmetry, stated in one bracket.**
 
 **What second class means.** A second-class constraint does not generate a redundancy; it removes a pair of phase-space directions and leaves a bracket that must be modified. The Proca pair is second class, and so is the Dirac constraint. **Second class is a genuine restriction**, and the restriction is that the canonical pair is not canonical.
 

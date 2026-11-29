@@ -51,7 +51,7 @@ They are not a four-vector and not a pair of three-vectors glued together by han
 In four dimensions the Hodge dual of a two-form is a two-form:
 
 $$
-\star F_{\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_\rho\varepsilon_\sigma\,\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},
+\star F_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\,\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},
 $$
 
 and on the $(\vec E,\vec B)$ pair it acts as

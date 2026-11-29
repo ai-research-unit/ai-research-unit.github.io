@@ -7,7 +7,7 @@
 **The answer.** One Lorentz structure, two representation blocks, and the copy index untouched.
 
 $$
-\boxed{\;\bar\xi A\xi:\ \text{one }\gamma^{\imath},\ 15\ \text{generators},\ \text{two blocks},\ \text{copy index inert}.\;}
+\boxed{\;\bar\xi A\xi:\ \text{one }\gamma_{\imath},\ 15\ \text{generators},\ \text{two blocks},\ \text{copy index inert}.\;}
 $$
 
 **The vertex is fixed by the representation and carries no free number.** Its strength is $g_{4}$, which is row $1$'s constant, **and not a second coupling.**
@@ -32,12 +32,12 @@ $$
 
 | candidate | verdict | reason |
 |---|---|---|
-| $\gamma^{\imath}$ | **admitted** | vector, dimension four |
-| $\sigma^{\imath\jmath}=\tfrac{i}{2}[\gamma^{\imath},\gamma^{\jmath}]$ | excluded | the Pauli term is dimension five |
-| $\gamma^{\imath}\gamma_{5}$ | excluded | parity-odd and equivalent to the vector up to a total derivative, or axial with no partner |
+| $\gamma_{\imath}$ | **admitted** | vector, dimension four |
+| $\sigma_{\imath\jmath}=\tfrac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$ | excluded | the Pauli term is dimension five |
+| $\gamma_{\imath}\gamma_{5}$ | excluded | parity-odd and equivalent to the vector up to a total derivative, or axial with no partner |
 | $\mathbb 1$ | excluded | would be a scalar density with a fermion bilinear and no derivative, dimension four but not a current |
 
-**So the vertex is one shape and not four.** The axial current is a member of the same $\gamma^{\imath}$ structure for a massless field, **and the corpus does not write it separately** because for a Weyl field the vector and axial combinations are the same bilinear.
+**So the vertex is one shape and not four.** The axial current is a member of the same $\gamma_{\imath}$ structure for a massless field, **and the corpus does not write it separately** because for a Weyl field the vector and axial combinations are the same bilinear.
 
 ## The Two Blocks and One Hundred and Twenty-Eight Entries
 

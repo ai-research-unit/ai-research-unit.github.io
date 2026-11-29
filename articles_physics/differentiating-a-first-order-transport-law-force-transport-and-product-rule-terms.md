@@ -23,10 +23,10 @@ with $\mathcal S$ the source, zero where the rung's law is a strict conservation
 **The two derivatives that matter, and why they are different.** A *partial* derivative $\partial_{t'}$ differentiates at fixed position; a *material* derivative
 
 $$
-\frac{\mathrm{D}}{\mathrm{D}t}=\partial_{t'}+u^{\imath}\partial_{\imath}
+\frac{\mathrm{D}}{\mathrm{D}t}=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}
 $$
 
-differentiates along the flow. **The convective term $u^{\imath}\partial_{\imath}$ is the difference between the two, and it is where the second kind of term is born.** The corpus's notation is [The Euler and Continuity Equations'](the-euler-and-continuity-equations-in-biquaternionic-form.html).
+differentiates along the flow. **The convective term $\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}$ is the difference between the two, and it is where the second kind of term is born.** The corpus's notation is [The Euler and Continuity Equations'](the-euler-and-continuity-equations-in-biquaternionic-form.html).
 
 **The matrix rung's notation, because the article's sharpest case is there.** The pair momentum is $M_{kl}$, the inertia is $q_{kl}=\rho_{k}-\rho_{l}$, the internal velocity is $\Omega_{\imath,kl}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$, and the guidance relation is $\Omega_{\imath,kl}=M_{kl}/q_{kl}$. **The three kinds appear there with names, and the correspondence to the scalar case is exact**; the last section before the summary states it.
 
@@ -53,7 +53,7 @@ and the middle two terms are of different kinds even though they look alike.
 
 **The transport term is the flow carrying the quantity, and it is a genuine dynamical term.** It vanishes when the quantity's rate is uniform in space, and it does not vanish when the flow is uniform — because the flow's *carrying* is what the term records. **At the matrix rung it is the commutator $[\Omega,\Pi]$, and the commutator is the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian**: the flow carries the momentum and rotates it as it carries, and the rotation is the commutator.
 
-**The product-rule term is the one that must be named carefully, and the article names it by its origin rather than by its appearance.** It arises because the differentiation was applied to $\mathcal Q\,\partial_{t'}u^{\imath}$ — a product of two factors — and both factors vary. **Its size is set by how fast the flow's own derivative changes, multiplied by the quantity being carried.** In a chart where the flow's derivative is uniform, the term is a total derivative and integrates away; in a chart where it is not, the term is nonzero and carries no dynamical information about $\mathcal Q$ at all.
+**The product-rule term is the one that must be named carefully, and the article names it by its origin rather than by its appearance.** It arises because the differentiation was applied to $\mathcal Q\,\partial_{t'}u_{\imath}$ — a product of two factors — and both factors vary. **Its size is set by how fast the flow's own derivative changes, multiplied by the quantity being carried.** In a chart where the flow's derivative is uniform, the term is a total derivative and integrates away; in a chart where it is not, the term is nonzero and carries no dynamical information about $\mathcal Q$ at all.
 
 ## The Three Tests
 
@@ -208,7 +208,7 @@ and each term is one of the three kinds.
 | $\mathcal Q$ | the transported quantity |
 | $u^{\imath}$, $\Omega_{\imath}$ | the flow velocity: base-valued, or the internal connection |
 | $\mathcal S$ | the transport law's source |
-| $\mathrm{D}/\mathrm{D}t=\partial_{t'}+u^{\imath}\partial_{\imath}$ | the material derivative |
+| $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}$ | the material derivative |
 | $\Pi_{\imath,kl}$, $M_{kl}$, $q_{kl}$ | the matrix rung's momentum flux, pair momentum and inertia |
 | acceleration / transport / product rule | the three kinds; second order in $\mathcal Q$, first order, and the inertia's variation |
 | the vanishing test | set the source to zero |

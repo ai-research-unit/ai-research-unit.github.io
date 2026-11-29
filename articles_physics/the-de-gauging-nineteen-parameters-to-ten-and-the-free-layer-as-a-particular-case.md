@@ -101,10 +101,10 @@ $$
 
 $$
 \mathcal L_{\mathrm{free}}=
--\tfrac14\sum_a F^a_{\mu\nu}F^{a\mu\nu}
-+\tfrac12\partial_\mu h\,\partial^\mu h-\tfrac12m_h^2h^2
+-\tfrac14\sum_{a}\varepsilon_{a}\sum_{a} F_{a,\mu\nu}F^{a\mu\nu}
++\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
 +\sum_f\bar\psi_f\bigl(i\slashed\partial-m_f\bigr)\psi_f
-+\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z^\mu
++\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
 $$
 
 **Four kinds of term and no vertex.** The first is the four curvatures of rows $1$–$4$, each now a free Maxwell term because the $AAA$ and $AAAA$ pieces inside them carried $g_s$ or $g$ and are gone. The second is rows $5$ and $6$. The third is rows $13$–$24$ with the covariant derivative replaced by the plain one, together with the nine mass rows $30$–$38$, which carry no derivative and pass through unchanged. The fourth is rows $48$ and $49$ at their held masses.
@@ -114,7 +114,7 @@ $$
 $$
 \partial_\mu F^{a\mu\nu}=0\ \ (a=1,\dots,9),
 \qquad
-\partial_\mu W^{\mu\nu}+M_W^2W^\nu=0\ \ (W^\pm,\,Z),
+\partial_\mu W_{\mu\nu}+M_W^2W_\nu=0\ \ (W^\pm,\,Z),
 \qquad
 (\Box+m_h^2)h=0,
 \qquad

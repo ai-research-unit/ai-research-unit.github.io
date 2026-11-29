@@ -22,7 +22,7 @@ This article supplies the missing reading, and it is exact rather than analogica
 
 **The conventions are the Lagrangian article's, restated so that every sign on this page is checkable from it alone.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the coordinates are $R_{\imath}$, all indices are low, the measure is $d^4r$, and every contraction carries its weight: $\sum_{\imath}\varepsilon_{\imath}$ with $\varepsilon_{\imath}=(1,-1,-1,-1)$.
 
-The algebra and the generators. $t_{a}$, $a=1,\dots,15$, are the normalised Hermitian generators with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; the printed anti-Hermitian arrays $G_{a}$ and the integer rotation $A_{j}=\sum_{k}M_{k}-2M_{j}$ are what the normalisation is computed from and never what a coefficient is read off. The bracket is $[t_{a},t_{b}]=i\sum_{c}F^{c}{}_{ab}t_{c}$, with $F$ totally antisymmetric.
+The algebra and the generators. $t_{a}$, $a=1,\dots,15$, are the normalised Hermitian generators with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; the printed anti-Hermitian arrays $G_{a}$ and the integer rotation $A_{j}=\sum_{k}M_{k}-2M_{j}$ are what the normalisation is computed from and never what a coefficient is read off. The bracket is $[t_{a},t_{b}]=i\sum_{c}\varepsilon_{c}\sum_{c} F_{c,ab}t_{c}$, with $F$ totally antisymmetric.
 
 The connection and the curvature. $A_{\imath}=\sum_{a}A_{a,\imath}t_{a}$ Hermitian, the covariant derivative $D_{\imath}=\partial_{\imath}-ig_{4}A_{\imath}$, and
 
@@ -44,7 +44,7 @@ $$
 
 **The frame's subscript is the block's, and it is not decoration.** $U_{\mathrm{frm}}$ is the polar frame of the word — a decomposition, twelve physical parameters, and *not* a symmetry: it does not appear in $D_{\imath}$ except inside $\Omega$. The gauge transformation, which is local and does appear in $D_{\imath}$, is a different object and the block writes it $U_{\mathrm{gau}}(x)$; earlier drafts of this article called both $U$, and *What Is a Fluid Equation in the Biquaternion Universe* names the collision as the block's worst. **One letter for two objects is ambiguous at exactly the point where the physics differs.** The step this article does not take — differentiating the frame's momentum to obtain a force law — is taken in *The Primordial Force Law*, which uses the same subscript.
 
-**The flow is internal — $\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued, not a section of $T\mathbb{B}_{\Phi}$ — and therefore the fluid lives *on* the base, not *in* it.** That one line is the whole of what follows; the rest of this paragraph is its unpacking. The **base** is the material sector, the manifold of events $\tilde R_\Phi=ir'_{t}e_{t}+\vec r_{\Phi}\in\mathbb{B}_{\Phi}$; the **fibre** is $\mathrm{Herm}(4)$, where $\Xi$ takes its values; the four eigenvalue labels are scalar functions on the base, and the frame is a section of the frame bundle over it. **So this fluid is a fluid *on* the material sector and not *in* it** — unlike the Proca and Dirac fluids, whose velocity is the material sector's own vector and which therefore move *in* it. **The consequence is that it has no worldline and hence no material derivative $d/ds=v^{\imath}\partial_{\imath}$**, which is why its force slot is a momentum balance and not a force law: differentiating a trajectory needs a trajectory. *What Is a Fluid Equation in the Biquaternion Universe* states the distinction and the one-line test — is the velocity a section of the base's tangent bundle? — and this article is its largest instance; *The Primordial Force Law* takes the step this article stops short of and reports what the balance contains.
+**The flow is internal — $\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued, not a section of $T\mathbb{B}_{\Phi}$ — and therefore the fluid lives *on* the base, not *in* it.** That one line is the whole of what follows; the rest of this paragraph is its unpacking. The **base** is the material sector, the manifold of events $\tilde R_\Phi=ir'_{t}e_{t}+\vec r_{\Phi}\in\mathbb{B}_{\Phi}$; the **fibre** is $\mathrm{Herm}(4)$, where $\Xi$ takes its values; the four eigenvalue labels are scalar functions on the base, and the frame is a section of the frame bundle over it. **So this fluid is a fluid *on* the material sector and not *in* it** — unlike the Proca and Dirac fluids, whose velocity is the material sector's own vector and which therefore move *in* it. **The consequence is that it has no worldline and hence no material derivative $d/ds=\sum_{\imath}\varepsilon_{\imath}v_{\imath} \partial_{\imath}$**, which is why its force slot is a momentum balance and not a force law: differentiating a trajectory needs a trajectory. *What Is a Fluid Equation in the Biquaternion Universe* states the distinction and the one-line test — is the velocity a section of the base's tangent bundle? — and this article is its largest instance; *The Primordial Force Law* takes the step this article stops short of and reports what the balance contains.
 
 **$\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued — sixteen real components per $\imath$ — and anti-Hermitian, but it is *covariant*, not invariant, under a relabelling of the frame.** Under $U_{\mathrm{frm}}\to U_{\mathrm{frm}}W$ with $W$ constant unitary, $\Omega_{\imath}\to W^{\dagger}\Omega_{\imath}W$; under a local diagonal stabiliser $W(x)$ of $P$ an inhomogeneous term appears, $\Omega_{\imath}\to W^{\dagger}\Omega_{\imath}W+W^{\dagger}D_{\imath}W$. **The invariant object is not $\Omega$ but the weighted off-diagonal sum $\sum_{k\ne l}|\Omega_{\imath,kl}|^{2}(\rho_{k}-\rho_{l})^{2}=\operatorname{tr}\bigl([\Omega_{\imath},P]^{\dagger}[\Omega_{\imath},P]\bigr)$**, which is basis-free and invariant because $\Omega$ and $P$ transform together. Written in the eigenvalue basis, only the twelve off-diagonal components are the flow's physical internal velocities; the four diagonal components include the trace/identity part and the diagonal gauge connection, and their invisibility to the Hermitian condensate is a consequence of the weight $(\rho_{k}-\rho_{l})^{2}$ vanishing at $k=l$ — **not of $\Omega$ itself being invariant** (proved in §*The Condensate in Its Eigenvalue Chart*).
 
@@ -94,7 +94,7 @@ j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}
 +2i\operatorname{tr}\bigl((D_{\jmath}Ξ)[t_{a},Ξ]\bigr).
 $$
 
-**Why the sign is plus, and why the current carries no $\varepsilon$ of its own.** The weighted variation gives $\delta S/\delta A_{a,\nu}=\varepsilon_{\nu}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}-g_{4}j_{a,\nu}\bigr)$, so stationarity is $+g_{4}j_{a,\nu}$: **the $\varepsilon_{\nu}$ cancels between the terms, and the matter piece's minus ends up on the left**. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\nu}\bar\xi\gamma_{\nu}t_{a}\xi$ — **which is why the current carries a lower index and no $\varepsilon$ of its own**; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\nu}=j_{\nu}$ is exactly $\partial_{\imath}F^{\imath\nu}=j^{\nu}$; keeping a lower index on the left and a $\varepsilon_{\nu}$ on the right counts the metric twice.
+**Why the sign is plus, and why the current carries no $\varepsilon$ of its own.** The weighted variation gives $\delta S/\delta A_{a,\nu}=\varepsilon_{\nu}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}-g_{4}j_{a,\nu}\bigr)$, so stationarity is $+g_{4}j_{a,\nu}$: **the $\varepsilon_{\nu}$ cancels between the terms, and the matter piece's minus ends up on the left**. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\nu}\bar\xi\gamma_{\nu}t_{a}\xi$ — **which is why the current carries a lower index and no $\varepsilon$ of its own**; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\nu}=j_{\nu}$ is the component form of the same equation with the weight written out; keeping a lower index on the left and a $\varepsilon_{\nu}$ on the right counts the metric twice.
 
 **The spatial components are the Euler equation.** A vorticity whose covariant divergence is a current is carried by a flow and stressed by a source; the fifteen components are the fifteen internal directions, and the statement holds component by component.
 
@@ -115,7 +115,7 @@ $$
 
 **This is the fluid's continuity equation, and it is covariant.** Three things about it are worth the ink.
 
-*It is a consequence of the vorticity equation, not a separate variation — and it is on shell.* Continuity is not one of the fifteen equations; it is what they say when contracted with the gradient. What vanishes **identically, off shell**, is the covariant divergence of the *left* side, $D_{\jmath}D_{\imath}\mathbb{F}^{\imath\jmath}=\tfrac12[D_{\jmath},D_{\imath}]\mathbb{F}^{\imath\jmath}=0$; feeding the Yang–Mills equation into it gives $\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{a,\imath}=0$ **only on shell**. The first version called this an off-shell identity; it is not. **So this fluid has no separate continuity equation to solve** — the current's covariant conservation is a *consequence* of the vorticity's equation — and each label's own equation is the wave equation of §*The Equation of State*, not this line.
+*It is a consequence of the vorticity equation, not a separate variation — and it is on shell.* Continuity is not one of the fifteen equations; it is what they say when contracted with the gradient. What vanishes **identically, off shell**, is the covariant divergence of the *left* side, $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}D_{\jmath}D_{\imath}\mathbb{F}_{\imath\jmath}=\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}[D_{\jmath},D_{\imath}]\mathbb{F}_{\imath\jmath}=0$; feeding the Yang–Mills equation into it gives $\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{a,\imath}=0$ **only on shell**. The first version called this an off-shell identity; it is not. **So this fluid has no separate continuity equation to solve** — the current's covariant conservation is a *consequence* of the vorticity's equation — and each label's own equation is the wave equation of §*The Equation of State*, not this line.
 
 *It is covariant, so it is not a conservation law.* The ordinary divergence is not zero. The cleanest way to write it — the way that makes the "one object" thesis exact — keeps both forms side by side:
 
@@ -340,29 +340,29 @@ The constraint is the Gauss law and not incompressibility: the fifteen have no m
 
 **Conventions.** $[t_{a},t_{b}]=if_{abc}t_{c}$ with $f$ real and totally antisymmetric; $D_{\mu}=\partial_{\mu}-ig_{4}A_{\mu}$; $A_{\mu}$ Hermitian; the current $j_{a,\mu}$ real (checked at the end).
 
-**Step 1 — the adjoint commutator.** With $[t_{b},t_{c}]=if_{bc}{}^{d}t_{d}$ and $f_{bc}{}^{a}=f_{bca}=f_{abc}$,
+**Step 1 — the adjoint commutator.** With $[t_{b},t_{c}]=i\sum_{d}f_{bcd}t_{d}$ and fully antisymmetric $f$,
 $$
-[A_{\mu},j_{\mu}]_{a}=A^{b}_{\mu}j^{c}_{\mu}\,[t_{b},t_{c}]_{a}=i\,f_{abc}A^{b}_{\mu}j^{c}_{\mu}.
+\sum_{\mu}\varepsilon_{\mu}[A_{\mu},j_{\mu}]_{a}=\sum_{\mu}\varepsilon_{\mu}\sum_{b,c}A_{b,\mu}j_{c,\mu}\,[t_{b},t_{c}]_{a}=i\sum_{\mu}\varepsilon_{\mu}\sum_{b,c}f_{abc}A_{b,\mu}j_{c,\mu}.
 $$
 
 **Step 2 — the covariant divergence.** Acting on the adjoint ($j=j_{a}t_{a}$),
 $$
-D_{\mu}j^{\mu}_{a}=\partial_{\mu}j^{\mu}_{a}-ig_{4}[A_{\mu},j^{\mu}]_{a}
-=\partial_{\mu}j^{\mu}_{a}-ig_{4}\bigl(i f_{abc}A^{b}j^{c}\bigr)
-=\partial_{\mu}j^{\mu}_{a}+g_{4}f_{abc}A^{b}j^{c}.
+\sum_{\mu}\varepsilon_{\mu}D_{\mu} j_{a,\mu}=\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}-ig_{4}\sum_{\mu}\varepsilon_{\mu}[A_{\mu},j_{\mu}]_{a}
+=\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}-ig_{4}\bigl(i\sum_{b,c}f_{abc}A_{b}j_{c}\bigr)
+=\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}+g_{4}\sum_{b,c}f_{abc}A_{b}j_{c}.
 $$
 
-**Step 3 — on shell.** $D_{\mu}j^{\mu}_{a}=0$ gives
+**Step 3 — on shell.** $\sum_{\mu}\varepsilon_{\mu}D_{\mu} j_{a,\mu}=0$ gives
 $$
-\partial_{\mu}j^{\mu}_{a}=-g_{4}f_{abc}A^{b}j^{c}=i\,g_{4}[A_{\mu},j^{\mu}]_{a}.
+\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}=-g_{4}\sum_{b,c}f_{abc}A_{b}j_{c}=i\,g_{4}\sum_{\mu}\varepsilon_{\mu}[A_{\mu},j_{\mu}]_{a}.
 $$
 **This is the whole of the apparent "$-i$."** Read as a commutator, the exchange carries $+ig_{4}$; read in structure constants it is real, $-g_{4}$; and they are the same term, the $i$ being the one inside $[t_{b},t_{c}]=if_{bc}{}^{d}t_{d}$, which multiplies the $-ig_{4}$ of $D$ to give $-i\cdot i=+1$. **Writing $+ig_{4}f_{abc}A_{b}j_{c}$ keeps the commutator's $i$ while using the structure-constant form**, and that is the only "factor $-i$" there is.
 
-**Step 4 — the Euler side, for comparison.** The same cancellation acts on the field strength, $D_{\mu}F_{a}=\partial_{\mu}F_{a}+g_{4}f_{abc}A^{b}F^{c}$, so $\varepsilon D F=g_{4}j$ rearranges to
+**Step 4 — the Euler side, for comparison.** The same cancellation acts on the field strength, $D_{\mu}F_{a}=\partial_{\mu}F_{a}+g_{4}\sum_{b,c}f_{abc}A_{b}F_{c}$, so $\varepsilon D F=g_{4}j$ rearranges to
 $$
-\partial_{\mu}F_{a,\mu\nu}=-g_{4}f_{abc}A_{b,\mu}F_{c,\mu\nu}+g_{4}j_{a,\nu}.
+\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=-g_{4}\sum_{\mu}\varepsilon_{\mu}\sum_{b,c}f_{abc}A_{b,\mu}F_{c,\mu\nu}+g_{4}j_{a,\nu}.
 $$
-Thus *both* transports are the same real structure-constant term $-g_{4}f_{abc}A^{b}(\cdot)^{c}$, which is exactly what "one object, two occurrences" should mean.
+Thus *both* transports are the same real structure-constant term $-g_{4}\sum_{b,c}f_{abc}A_{b}(\cdot)_{c}$, which is exactly what "one object, two occurrences" should mean.
 
 **Reality of $j$.** The fermion bilinear $\bar\xi\gamma_{\mu}t_{a}\xi$ is real. The condensate piece $2i\operatorname{tr}\bigl((D_{\mu}\Xi)[t_{a},\Xi]\bigr)$: $D_{\mu}\Xi$ is Hermitian, $[t_{a},\Xi]$ is anti-Hermitian, and the trace of Hermitian $\times$ anti-Hermitian is purely imaginary, so $2i\times$ imaginary is real. Hence $j_{a,\mu}$ is real and the structure-constant display carries no $i$. **If one instead normalises $j\to ij$ (anti-Hermitian), the printed $+ig_{4}$ returns; the overall phase of $j$ is a convention and the physics is untouched.** The convention used throughout is the real, Hermitian one.
 

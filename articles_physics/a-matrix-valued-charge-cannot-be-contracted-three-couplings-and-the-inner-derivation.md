@@ -48,7 +48,7 @@ where $f_{k}$ are $\mathbb{F}$'s eigenvalues. **This identity is the article's t
 | the classical spinning particle | an internal two-form $S^{\mu\nu}$ | $\tfrac12 S^{\mu\nu}\mathbb F_{\mu\nu}$ | two spacetime indices from each factor | a scalar coupling |
 | the matrix rung | the pair momentum $\Pi_{\imath}$ | $[\mathbb F,\Pi_{\imath}]$ | **nothing** | a matrix-valued source |
 
-**Wong's contraction consumes an algebra index and returns a covector, and that is exactly what a force law needs.** The left side of $\mathrm{D}u^{\imath}/\mathrm{D}\tau=g\langle Q,\mathbb F^{\imath}{}_{\jmath}\rangle u^{\jmath}$ is a covector; the right side must be one; and the trace pairing is the operation that produces a covector from two algebra elements and a base vector. **The contraction and the force law's form match, and that match is why Wong's equations look the way they do.**
+**Wong's contraction consumes an algebra index and returns a covector, and that is exactly what a force law needs.** The left side of $\mathrm{D}u_{\imath}/\mathrm{D}\tau=g\langle Q,\mathbb F_{\imath,\jmath}\rangle u^{\jmath}$ is a covector; the right side must be one; and the trace pairing is the operation that produces a covector from two algebra elements and a base vector. **The contraction and the force law's form match, and that match is why Wong's equations look the way they do.**
 
 **The spinning particle's contraction consumes spacetime indices and returns a scalar, and that is exactly what a Lagrangian coupling needs.** $\tfrac12 S^{\mu\nu}\mathbb F_{\mu\nu}$ is a scalar density, it can be added to an action, and its variation produces the spin's equation. **No algebra index is consumed, because the spin is a spacetime two-form and not an algebra element** — and the corpus's spin-half and spin-one rungs' spin currents are of this kind.
 
@@ -56,7 +56,7 @@ where $f_{k}$ are $\mathbb{F}$'s eigenvalues. **This identity is the article's t
 
 ## Why the Trace Pairing Needs Cyclicity
 
-**Wong's contraction is not "multiply the two matrices"; it is "pair them with an invariant form", and the invariance is a condition the form must satisfy.** The force is $g\langle Q,\mathbb F^{\imath}{}_{\jmath}\rangle u^{\jmath}$, and for the force to be gauge-covariant the pairing must be invariant under the gauge group's action on both factors:
+**Wong's contraction is not "multiply the two matrices"; it is "pair them with an invariant form", and the invariance is a condition the form must satisfy.** The force is $g\langle Q,\mathbb F_{\imath,\jmath}\rangle u^{\jmath}$, and for the force to be gauge-covariant the pairing must be invariant under the gauge group's action on both factors:
 
 $$
 \bigl\langle [A,Q],\mathbb F\bigr\rangle+\bigl\langle Q,[A,\mathbb F]\bigr\rangle=0 .
@@ -206,7 +206,7 @@ $$
 | $f_{k}-f_{l}$ | the force weight; the commutator's eigenvalue |
 | $[\mathbb F,\Pi]_{kl}=(f_{k}-f_{l})\Pi_{kl}$ | the inner derivation acting in the pair basis |
 | $\langle\cdot,\cdot\rangle$ | a pairing; the trace where cyclicity is required |
-| $S^{\mu\nu}$ | a classical spinning particle's internal two-form |
+| $S_{\mu\nu}$ | a classical spinning particle's internal two-form |
 
 ## Further Reading
 

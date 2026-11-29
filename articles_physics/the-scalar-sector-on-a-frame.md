@@ -11,7 +11,7 @@ Two results, of different sizes.
 **The stress, and the equation of state as a ratio of squared leg norms.** For a homogeneous field on a frame,
 
 $$
-\Theta^{\imath\jmath}=\partial^{\imath}\phi\,\partial^{\jmath}\phi+g^{\imath\jmath}\mathcal L,
+\Theta_{\imath\jmath}=\partial_{\imath}\phi\,\partial_{\jmath}\phi+G_{\imath\jmath}\mathcal L,
 \qquad
 \rho=\tfrac12\dot\phi^{2}+V,
 \qquad
@@ -22,7 +22,7 @@ $$
 
 so that $w\to+1$ for a kinetic-dominated field and $w\to-1$ for a potential-dominated one, and $w$ passes through $+1/3$ exactly when $\dot\phi^{2}=4V$. The last value is where the corpus's trace collapse annihilates the source, and the scalar shows that this happens at one point of its trajectory and not on a set.
 
-**The dictionary is confirmed on the sector that has no spin.** The frame derivative was computed by finite differences on a non-diagonal frame and agrees with $\sqrt{|g|}\,\Theta^{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ to $1.3\times10^{-10}$ relative, with the antisymmetric part of the recovered tensor at $1.2\times10^{-10}$ — that is, zero to the accuracy of the difference quotient.
+**The dictionary is confirmed on the sector that has no spin.** The frame derivative was computed by finite differences on a non-diagonal frame and agrees with $\sqrt{|g|}\,\sum_{\jmath}\varepsilon_{\jmath}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ to $1.3\times10^{-10}$ relative, with the antisymmetric part of the recovered tensor at $1.2\times10^{-10}$ — that is, zero to the accuracy of the difference quotient.
 
 The article also records what the scalar cannot settle. The potential $V$ is a free function; the coupling of $\phi$ to the frame is transcription; and the scalar's own action contains no term that the algebra generates, so the sector confirms the dictionary and adds nothing to the action problem.
 
@@ -43,7 +43,7 @@ the dual frame appearing because the derivative carries a lower index and the fr
 **The sign rule.** The kinetic term carries $-\tfrac12$, so that with the interval's one minus the time derivative contributes positively:
 
 $$
--\tfrac12\,g^{\imath\jmath}\partial_{\imath}\xi\,\partial_{\jmath}\xi
+-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{\imath\jmath}\partial_{\imath}\xi\,\partial_{\jmath}\xi
 =-\tfrac12\left(-\dot\xi^{2}+\lvert\nabla\xi\rvert^{2}\right)
 =\tfrac12\dot\xi^{2}-\tfrac12\lvert\nabla\xi\rvert^{2}.
 $$
@@ -56,13 +56,13 @@ The scalar action is the corpus's, with the frame carrying the metric:
 
 $$
 S_{\mathrm{scal}}[\xi;\tilde E_{\Phi}]
-=\int d^{4}x\,\sqrt{|g|}\left[-\tfrac12\,g^{\imath\jmath}\,\partial_{\imath}\xi\,\partial_{\jmath}\xi-V(\xi)\right].
+=\int d^{4}x\,\sqrt{|g|}\left[-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{\imath\jmath}\,\partial_{\imath}\xi\,\partial_{\jmath}\xi-V(\xi)\right].
 $$
 
 In the algebra's letters the kinetic term is the norm of the gradient,
 
 $$
--\tfrac12\,g^{\imath\jmath}\partial_{\imath}\xi\,\partial_{\jmath}\xi
+-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{\imath\jmath}\partial_{\imath}\xi\,\partial_{\jmath}\xi
 =-\tfrac12\,\mathrm{Sc}\left(\bigl(\tilde\nabla_{\Phi}\xi\bigr)^{\natural}\tilde\nabla_{\Phi}\xi\right),
 $$
 
@@ -75,7 +75,7 @@ because the dual frame is orthonormal to the frame and $\langle\tilde F_{\Phi,\i
 **The variation.** Varying the action with respect to $\xi$ gives the Euler–Lagrange equation
 
 $$
-\frac{1}{\sqrt{|g|}}\partial_{\imath}\left(\sqrt{|g|}\,g^{\imath\jmath}\partial_{\jmath}\xi\right)-V'(\xi)=0,
+\frac{1}{\sqrt{|g|}}\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\left(\sqrt{|g|}\sum_{\jmath}\varepsilon_{\jmath}G_{\imath\jmath}\partial_{\jmath}\xi\right)-V'(\xi)=0,
 $$
 
 which is $\Box_{g}\xi-V'(\xi)=0$ with $\Box_{g}$ the Laplace–Beltrami operator of the frame's metric. On the flat frame it is the corpus's $\Box_{\Phi}\xi-m_{\Phi}^{2}\xi=0$, the central scalar equation of *The Lagrangian and the Central Scalar Field*.
@@ -83,9 +83,9 @@ which is $\Box_{g}\xi-V'(\xi)=0$ with $\Box_{g}$ the Laplace–Beltrami operator
 **The stress.** Varying with respect to the frame, or equivalently differentiating with respect to $g_{\imath\jmath}$, gives
 
 $$
-\boxed{\;\Theta^{\imath\jmath}=\partial^{\imath}\xi\,\partial^{\jmath}\xi+g^{\imath\jmath}\mathcal L\;}
+\boxed{\;\Theta_{\imath\jmath}=\partial_{\imath}\xi\,\partial_{\jmath}\xi+G_{\imath\jmath}\mathcal L\;}
 \qquad
-\mathcal L=-\tfrac12\,g^{ab}\partial_{a}\xi\,\partial_{b}\xi-V(\xi),
+\mathcal L=-\tfrac12\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}\partial_{a}\xi\,\partial_{b}\xi-V(\xi),
 $$
 
 and with both indices lowered,
@@ -106,8 +106,8 @@ with the prescribed gradient $\partial_{\imath}\xi=(0.6,-0.4,0.3,0.5)$ and $V=0.
 
 | quantity | value |
 | --- | --- |
-| relative error of $\delta S/\delta E_{\imath a}=\sqrt{\lvert g\rvert}\,\Theta^{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ | $1.3\times10^{-10}$ |
-| antisymmetric part of the recovered $\Theta^{\imath\jmath}$ | $1.1\times10^{-10}$ |
+| relative error of $\delta S/\delta E_{\imath a}=\sqrt{\lvert g\rvert}\,\sum_{\jmath}\varepsilon_{\jmath}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ | $1.3\times10^{-10}$ |
+| antisymmetric part of the recovered $\Theta_{\imath\jmath}$ | $1.1\times10^{-10}$ |
 | antisymmetric part of the recovered $\Theta_{\imath\jmath}$ | $1.2\times10^{-10}$ |
 
 The third row is the one worth reading. The scalar's stress is symmetric because its Lagrangian depends on the frame only through the symmetric $g$, so the frame variation is automatically blind to the antisymmetric direction — and the number confirms that the dictionary produces that blindness rather than being imposed to have it.
@@ -167,7 +167,7 @@ That is a sharpening of the corpus's statement worth stating plainly: **the trac
 
 ## Summary
 
-The scalar on a frame is the dictionary's simplest test and it passes: the action depends on the frame only through the Gram matrix, the frame derivative equals $\sqrt{|g|}\Theta^{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ to $1.3\times10^{-10}$, and the stress is the corpus's standard one, symmetric by construction.
+The scalar on a frame is the dictionary's simplest test and it passes: the action depends on the frame only through the Gram matrix, the frame derivative equals $\sqrt{|g|}\sum_{\jmath}\varepsilon_{\jmath}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ to $1.3\times10^{-10}$, and the stress is the corpus's standard one, symmetric by construction.
 
 The equation of state is a ratio of squared quantities, $w=(\dot\xi^{2}-2V)/(\dot\xi^{2}+2V)$, so a scalar fluid spans $(-1,+1)$ and no more. Its trace is $\dot\xi^{2}-4V$ and vanishes exactly at $w=1/3$, which is where the corpus's single-element packaging loses the source entirely. The scalar therefore shows that the trace collapse is not a general obstruction but a condition: it removes the radiation equation of state and nothing else.
 
@@ -177,9 +177,9 @@ The equation of state is a ratio of squared quantities, $w=(\dot\xi^{2}-2V)/(\do
 | --- | --- |
 | $\xi$ | real central scalar, $\tilde\Xi=\xi e_t$ |
 | $V(\xi)$ | potential, $\tfrac12m_{\Phi}^{2}\xi^{2}$ in the corpus's normalisation |
-| $\mathcal L$ | $-\tfrac12 g^{ab}\partial_a\xi\partial_b\xi-V$ |
-| $\Theta^{\imath\jmath}$ | $g^{\imath\jmath}\mathcal L+\partial^{\imath}\xi\partial^{\jmath}\xi$, the frame derivative |
-| $\Theta_{\imath\jmath}$ | the all-low form, $g_{\imath a}g_{\jmath b}\Theta^{ab}$ |
+| $\mathcal L$ | $-\tfrac12\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}\partial_a\xi\partial_b\xi-V$ |
+| $\Theta_{\imath\jmath}$ | $G_{\imath\jmath}\mathcal L+\partial_{\imath}\xi\partial_{\jmath}\xi$, the frame derivative |
+| $G_{\imath\jmath}$ | the frame$\'$s inverse Gram; with $g_{\imath\jmath}=\delta_{\imath\jmath}$ it equals $g_{\imath\jmath}$ |
 | $\rho,\ p$ | $\Theta_{00}$ and $\Theta_{\imath\jmath}/\delta_{\imath\jmath}$ in the fluid frame |
 | $w$ | $p/\rho$ |
 | $\Box_g$ | Laplace–Beltrami operator of the frame's metric |

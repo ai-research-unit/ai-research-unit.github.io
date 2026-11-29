@@ -21,7 +21,7 @@ $$
 and the inverse Gram matrix $G_{\imath\jmath}$ introduced in the neighbouring articles. A boundary is a level set of one coordinate, so the frame splits into a normal direction and three tangential ones. Write the unit normal covector $n_{\imath}$, with
 
 $$
-n^{\imath}n_{\imath}=\epsilon,\qquad \epsilon=+1 \text{ for a spacelike normal},
+\sum_{\imath}\varepsilon_{\imath}n_{\imath} n_{\imath}=\epsilon,\qquad \epsilon=+1 \text{ for a spacelike normal},
 $$
 
 and the tangential projector
@@ -46,13 +46,13 @@ the tangential derivative of the normal leg, with $\nabla$ the derivative the fr
 
 **Symmetry.** Vanishing torsion gives $\nabla_{k}n_{\jmath}-\nabla_{\jmath}n_{k}=0$, and the projector is symmetric, so $K_{\imath\jmath}=K_{\jmath\imath}$. The extrinsic curvature is a symmetric bilinear form on the boundary's tangent space for the same reason the connection is symmetric — because the derivative is torsion-free, which the corpus derives from the algebra's own structure.
 
-**The trace is a divergence.** Because the normal is of unit norm, $n^{\jmath}\nabla_{\imath}n_{\jmath}=\tfrac12\nabla_{\imath}(n^{\jmath}n_{\jmath})=0$, so the projection is redundant under the trace and
+**The trace is a divergence.** Because the normal is of unit norm, $\sum_{\jmath}\varepsilon_{\jmath}n_{\jmath}\nabla_{\imath}n_{\jmath}=\tfrac12\nabla_{\imath}\bigl(\sum_{\jmath}\varepsilon_{\jmath}n_{\jmath}n_{\jmath}\bigr)=0$, so the projection is redundant under the trace and
 
 $$
-K=G^{\imath\jmath}K_{\imath\jmath}=\nabla_{\imath}n^{\imath}.
+K=\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{\imath,\jmath} K_{\imath,\jmath}=\sum_{\imath}\varepsilon_{\imath}\nabla_{\imath} n_{\imath}.
 $$
 
-This identity is the whole practical content of the construction, and it is why the object is cheap in this framework. The corpus's derivative is a single flat operation, exact and pointwise; $\nabla_{\imath}n^{\imath}$ needs nothing else. The extrinsic curvature's trace is available without a second derivative, a connection coefficient, or a structure constant.
+This identity is the whole practical content of the construction, and it is why the object is cheap in this framework. The corpus's derivative is a single flat operation, exact and pointwise; $\sum_{\imath}\varepsilon_{\imath}\nabla_{\imath} n_{\imath}$ needs nothing else. The extrinsic curvature's trace is available without a second derivative, a connection coefficient, or a structure constant.
 
 ## The Gauss–Codazzi Decomposition, and the Object That Pairs with $K$
 
@@ -92,10 +92,10 @@ $$
 
 At $R=0.5$ the discrete divergence returned $3.999999999893$ against $4$ — agreement to $1.1\times10^{-10}$. The factor two is the number of tangential directions, and it is what separates this case from the circle; the two values differ by exactly that factor.
 
-**A Schwarzschild boundary.** The surface $r=\text{const}$ in Schwarzschild, at $\theta=\pi/2$, with the unit normal $n^{a}=(0,\sqrt{f},0,0)$ and $f=1-2M/r$. The exact value is
+**A Schwarzschild boundary.** The surface $r=\text{const}$ in Schwarzschild, at $\theta=\pi/2$, with the unit normal $n_{a}=(0,\sqrt{f},0,0)$ and $f=1-2M/r$. The exact value is
 
 $$
-K=\nabla_{a}n^{a}=\frac{1}{\sqrt{f}}\left(\frac{2}{r}-\frac{3M}{r^{2}}\right),
+K=\sum_{a}\varepsilon_{a}\nabla_{a} n_{a}=\frac{1}{\sqrt{f}}\left(\frac{2}{r}-\frac{3M}{r^{2}}\right),
 $$
 
 and the discrete divergence was compared at five radii. The agreement is not uniform in $r$ and the reason is the fixed difference step: at $r=2.2M$ the difference was $1.8\times10^{-7}$, at $r=4.5M$ it was $3.4\times10^{-11}$, and at $r=8M$ it was $1.8\times10^{-12}$ — the step is a fixed length while the curvature scale grows with $r$, so the scheme improves as the boundary recedes from the horizon. The outward normal of a large sphere in a weak field gives $2/r$ to leading order, as the sphere check requires, and the correction term $-3M/r^{2}$ is the one that carries the mass.
@@ -108,10 +108,10 @@ This is the part worth writing down, because it is where a transcription would g
 
 **The corpus's legs carry lapse and scale factors.** A frame leg is not normalised; the interval's $c^{2}dr_{t}^{2}$ and the spatial legs' scale factors sit inside the legs. So a leg pointing along the normal is $N n$ with $N$ a function, not $n$.
 
-**The naive divergence is wrong twice over.** For a leg $Nn^{a}$,
+**The naive divergence is wrong twice over.** For a leg $Nn_{a}$,
 
 $$
-\nabla_{a}(Nn^{a})=N\,\nabla_{a}n^{a}+n^{a}\partial_{a}N=N K+\partial_{n}N,
+\nabla_{a}(Nn^{a})=N\,\sum_{a}\varepsilon_{a}\nabla_{a} n_{a}+\sum_{a}\varepsilon_{a}n_{a} \partial_{a}N=N K+\partial_{n}N,
 $$
 
 so the divergence of the unnormalised leg is neither the trace nor a multiple of it: it is $N K$ plus the normal derivative of the lapse. Dividing by $N$ leaves $K+\partial_{n}\ln N$, which is still wrong by an additive term.
@@ -133,7 +133,7 @@ and the determinant under the square root is that of the *induced* metric on the
 **So two determinants are in play, and the corpus has one.** Every volume element in the frame articles is $\sqrt{|\det G|}$. The boundary term needs $\sqrt{|\det h|}$, and $h$ is the Gram matrix of the three tangential legs alone. That object is constructible from the frame — it is the $3\times3$ block of $g$ in the tangential directions — but it has not been defined in this corpus, and the relation between the two determinants,
 
 $$
-\det g=\epsilon\,\det h\cdot(n^{\imath}n_{\imath}),
+\det g=\epsilon\,\det h\cdot(\sum_{\imath}\varepsilon_{\imath}n_{\imath} n_{\imath}),
 $$
 
 is the only thing that connects them.

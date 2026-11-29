@@ -18,8 +18,8 @@ $$
 
 | structure | kind | warrant |
 |---|---|---|
-| $m^{2}\operatorname{tr}A_{\imath}A^{\imath}$ | **forbidden** | no invariant dimension-two pairing in the adjoint |
-| $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$ | declined | one source of mass in the ledger |
+| $m^{2}\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ | **forbidden** | no invariant dimension-two pairing in the adjoint |
+| $\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ | declined | one source of mass in the ledger |
 | $c\,\operatorname{tr}\Xi$ | forced | the symmetric vacuum sets it to zero |
 | $\operatorname{tr}\Xi^{3}$, $\operatorname{tr}\Xi^{2}\operatorname{tr}\Xi$, $(\operatorname{tr}\Xi)^{3}$ | declined | evenness under $\Xi\to-\Xi$ |
 | $\lambda_{5}\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ | declined | evenness, declared separately |
@@ -30,7 +30,7 @@ $$
 ## The Vector Mass Is Forbidden
 
 $$
-m^{2}\operatorname{tr}A_{\imath}A^{\imath}
+m^{2}\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}
 \ \text{is invariant, dimension two, and Lorentz scalar — and it is not there.}
 $$
 
@@ -45,7 +45,7 @@ $$
 **$\bar\xi\xi$ satisfies every condition the vector mass fails.**
 
 $$
-m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}
+\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}
 \ \text{is invariant, dimension four, and Lorentz scalar.}
 $$
 
@@ -77,7 +77,7 @@ $$
 
 $$
 \theta_{4}\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}
-=\theta_{4}\,\partial_{\imath}K^{\imath},
+=\theta_{4}\,\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} K_{\imath},
 $$
 
 **so it integrates to a surface term and the fourth condition removes it before any coefficient is consulted.** It survives as a parameter and not as a row, **exactly as $\theta_{\mathrm{QCD}}$ does below $M_{\mathrm{VR}}$.**

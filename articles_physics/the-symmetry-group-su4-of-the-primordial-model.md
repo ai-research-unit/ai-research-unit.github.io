@@ -31,7 +31,7 @@ What the category *gauges* is the fifteen, and the two rungs below it are the re
 
 **Definition (the group of the category).** The category's *group* is the internal group whose generators its connection carries,
 $$
-\tilde A=\tilde A^{a}T^{a},\qquad [T^{a},T^{b}]=i f^{abc}T^{c},\qquad a=1,\dots,15,
+\tilde A=\tilde A^{a}T^{a},\qquad [T^{a},T_{b}]=i f_{abc}T_{c},\qquad a=1,\dots,15,
 $$
 with $g_4$ the single coupling. The *count* of the category is $\dim\mathfrak{g}=15$.
 
@@ -43,7 +43,7 @@ with $g_4$ the single coupling. The *count* of the category is $\dim\mathfrak{g}
 
 **Proposition (the two layers of the claim).** The group acts on a formal copy of the carrier and not inside the algebra: no generator is an element of $\mathbb{B}$, and every generator is an endomorphism of $\mathbb{B}$.
 
-*Proof.* The generators $T^{a}$ are $4\times4$ matrices acting on the four-line carrier $\mathbb{C}^{4}$; $\mathbb{B}\cong M_2(\mathbb{C})$ is four *complex* dimensional and its elements act on a two-dimensional module, so a $4\times4$ generator cannot be an element of $\mathbb{B}$ acting on $\mathbb{B}$ by left multiplication. It is instead an endomorphism of the carrier, built from products of the algebra's units, and the group's containment is that of endomorphism algebras rather than of elements. This is the corpus's *Layer B*: the group has an address, the algebra is not entered. Verified by comparing the module dimensions, two for $\mathbb{B}$ and four for the carrier.
+*Proof.* The generators $T_{a}$ are $4\times4$ matrices acting on the four-line carrier $\mathbb{C}^{4}$; $\mathbb{B}\cong M_2(\mathbb{C})$ is four *complex* dimensional and its elements act on a two-dimensional module, so a $4\times4$ generator cannot be an element of $\mathbb{B}$ acting on $\mathbb{B}$ by left multiplication. It is instead an endomorphism of the carrier, built from products of the algebra's units, and the group's containment is that of endomorphism algebras rather than of elements. This is the corpus's *Layer B*: the group has an address, the algebra is not entered. Verified by comparing the module dimensions, two for $\mathbb{B}$ and four for the carrier.
 
 **Remark (why the layer distinction is load-bearing).** The block's claim that the primordial force is "the algebra's own" and the block's claim that "no generator is an element of $\mathbb{B}$" are both true, and they are true in different layers. Layer A is the algebra's elements; Layer B is the endomorphisms of a formal copy of the carrier. A statement that mixes them is wrong even when both halves are right, and the mixing is the single most common error the block's own articles correct.
 
@@ -101,7 +101,7 @@ The fifteen are twelve line-mixing directions and three traceless diagonals, whi
 | Symbol | Meaning |
 |---|---|
 | $\mathrm{SU}(4)$ | The category's group; dimension $15$, rank $3$ |
-| $T^{a}$, $a=1,\dots,15$ | The generators; twelve off-diagonal, three traceless diagonal |
+| $T_{a}$, $a=1,\dots,15$ | The generators; twelve off-diagonal, three traceless diagonal |
 | $g_4$ | The single coupling of the category |
 | $(t,x,y,z)$ | The four lines of the carrier; coordinates on the table, not charges |
 | $16=1+15$ | Sixteen cells, one trace, fifteen generators |

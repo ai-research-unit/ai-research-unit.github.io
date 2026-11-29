@@ -40,7 +40,7 @@ $$
 
 **Every candidate falls in one of three classes, and the corpus has a canonical example of each.**
 
-**Admitted.** The curvature's square, $-\tfrac12\operatorname{tr}\sum_{\imath\jmath}F_{\imath\jmath}F_{\imath\jmath}$, is invariant because the trace is cyclic — the hub's one-line computation. The Dirac pair, $\bar\Xi(i\gamma^\imath D_\imath-m)\Xi$, is invariant because $\bar\Xi$ carries the conjugate representation and the two factors' transformations cancel. **Both are admitted at unit or at a constant local multiplier**, the distinction being [Helmholtz's](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html).
+**Admitted.** The curvature's square, $-\tfrac12\operatorname{tr}\sum_{\imath\jmath}F_{\imath\jmath}F_{\imath\jmath}$, is invariant because the trace is cyclic — the hub's one-line computation. The Dirac pair, $\bar\Xi(i\gamma_\imath D_\imath-m)\Xi$, is invariant because $\bar\Xi$ carries the conjugate representation and the two factors' transformations cancel. **Both are admitted at unit or at a constant local multiplier**, the distinction being [Helmholtz's](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html).
 
 **Not admitted.** A mass term for a connection,
 

@@ -65,7 +65,7 @@ $$
 
 | block | cells | generators | names | what it is |
 | --- | --- | --- | --- | --- |
-| the $t$ row and column, off the corner | $3+3=6$ | $6$ | $X^{r},X^{g},X^{b}$ and $\bar X^{r},\bar X^{g},\bar X^{b}$ | the leptoquark sextet |
+| the $t$ row and column, off the corner | $3+3=6$ | $6$ | $X_{r},X_{g},X_{b}$ and $\bar X_{r},\bar X_{g},\bar X_{b}$ | the leptoquark sextet |
 | the $3\times3$ spatial block | $9$ | $8$ | $g_{1}\dots g_{8}$ | the gluon octet |
 | the four diagonal cells | $4$ | $3$ | $M_{x},M_{y},M_{z}$ | the Cartan: three generators, each on two cells, the corner shared by all three; the trace removed |
 
@@ -89,22 +89,22 @@ $$
 
 | | $t$ lepton | $x$ red | $y$ green | $z$ blue |
 | --- | --- | --- | --- | --- |
-| **$t$ lepton** | $B'$ — the $B-L$ boson | $\bar X^{r}$ — antileptoquark, red | $\bar X^{g}$ — antileptoquark, green | $\bar X^{b}$ — antileptoquark, blue |
-| **$x$ red** | $X^{r}$ — leptoquark, red | $T^{c}_{3}$ — gluon, $r\bar r-g\bar g$ | $g_{1}$ — gluon, $r\bar g$ | $g_{4}$ — gluon, $r\bar b$ |
-| **$y$ green** | $X^{g}$ — leptoquark, green | $g_{2}$ — gluon, $g\bar r$ | $T^{c}_{8}$ — gluon, the second diagonal | $g_{6}$ — gluon, $g\bar b$ |
-| **$z$ blue** | $X^{b}$ — leptoquark, blue | $g_{5}$ — gluon, $b\bar r$ | $g_{7}$ — gluon, $b\bar g$ | trace — not a generator |
+| **$t$ lepton** | $B'$ — the $B-L$ boson | $\bar X_{r}$ — antileptoquark, red | $\bar X_{g}$ — antileptoquark, green | $\bar X_{b}$ — antileptoquark, blue |
+| **$x$ red** | $X_{r}$ — leptoquark, red | $T_{c,3}$ — gluon, $r\bar r-g\bar g$ | $g_{1}$ — gluon, $r\bar g$ | $g_{4}$ — gluon, $r\bar b$ |
+| **$y$ green** | $X_{g}$ — leptoquark, green | $g_{2}$ — gluon, $g\bar r$ | $T_{c,8}$ — gluon, the second diagonal | $g_{6}$ — gluon, $g\bar b$ |
+| **$z$ blue** | $X_{b}$ — leptoquark, blue | $g_{5}$ — gluon, $b\bar r$ | $g_{7}$ — gluon, $b\bar g$ | trace — not a generator |
 
 **The four diagonal cells hold four raw directions, and the names in them are a basis of the diagonal and not one cell each.** The cells are $iE_{tt},iE_{xx},iE_{yy},iE_{zz}$; **tracelessness removes one combination of the four and leaves three**, and the three are what the names denote:
 
 $$
 B-L=\tfrac13\operatorname{diag}(-3,1,1,1),
 \qquad
-T^{c}_{3}=x\bar x-y\bar y,
+T_{c,3}=x\bar x-y\bar y,
 \qquad
-T^{c}_{8}=\tfrac{1}{\sqrt3}\bigl(x\bar x+y\bar y-2z\bar z\bigr).
+T_{c,8}=\tfrac{1}{\sqrt3}\bigl(x\bar x+y\bar y-2z\bar z\bigr).
 $$
 
-**So $T^{c}_{3}$ spans $xx$ and $yy$, $T^{c}_{8}$ spans all three spatial cells, and $B-L$ spans all four.** The names are the conventional basis; the cells are the raw directions. **What is one per cell is the count**: four diagonal cells, one trace removed, three generators.
+**So $T_{c,3}$ spans $xx$ and $yy$, $T_{c,8}$ spans all three spatial cells, and $B-L$ spans all four.** The names are the conventional basis; the cells are the raw directions. **What is one per cell is the count**: four diagonal cells, one trace removed, three generators.
 
 **The labels of the grid are the corpus's four algebra labels.** $t$ is $e_t$, the temporal unit, and $x,y,z$ are $e_x,e_y,e_z$; so the row written $t$ is the temporal line and the three written $x,y,z$ are the adjoint directions. **The change of letter is declaration (A) and nothing more: the lepton line is the temporal line.**
 
@@ -166,9 +166,9 @@ $$
 
 | plane | the two cells | the two particles | $Q$ | $B-L$ | mass below $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- | --- | --- |
-| $\{t,r\}$ | $(t,r)$ and $(r,t)$ | $\bar X^{r}$ and $X^{r}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
-| $\{t,g\}$ | $(t,g)$ and $(g,t)$ | $\bar X^{g}$ and $X^{g}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
-| $\{t,b\}$ | $(t,b)$ and $(b,t)$ | $\bar X^{b}$ and $X^{b}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
+| $\{t,r\}$ | $(t,r)$ and $(r,t)$ | $\bar X_{r}$ and $X_{r}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
+| $\{t,g\}$ | $(t,g)$ and $(g,t)$ | $\bar X_{g}$ and $X_{g}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
+| $\{t,b\}$ | $(t,b)$ and $(b,t)$ | $\bar X_{b}$ and $X_{b}$ | $-\tfrac23$, $+\tfrac23$ | $-\tfrac43$, $+\tfrac43$ | $32v^{2}$ |
 
 **The charge follows from the two indices and needs no separate rule.** Moving a lepton into a spatial slot changes $B-L$ by $\tfrac13-(-1)=\tfrac43$, and **with no isospin to add** that is $Q=\tfrac12\cdot\tfrac43=\pm\tfrac23$. **The two charge classes are the two directions of the three planes.**
 
@@ -192,8 +192,8 @@ where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3
 | --- | --- | --- | --- | --- | --- | --- |
 | $g_{1}\dots g_{8}$ | $8$ | $\mathbf 8$ | $0$ | $0$ | exact | the six off-diagonal cells of the $3\times3$ block and two of its diagonal cells |
 | $B'$ | $1$ | $\mathbf 1$ | $0$ | $0$ | exact | the $(t,t)$ corner |
-| $X^{r},X^{g},X^{b}$ | $3$ | $\mathbf 3$ | $+\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ column, below the corner |
-| $\bar X^{r},\bar X^{g},\bar X^{b}$ | $3$ | $\bar{\mathbf 3}$ | $-\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ row, right of the corner |
+| $X_{r},X_{g},X_{b}$ | $3$ | $\mathbf 3$ | $+\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ column, below the corner |
+| $\bar X_{r},\bar X_{g},\bar X_{b}$ | $3$ | $\bar{\mathbf 3}$ | $-\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ row, right of the corner |
 
 **The total, counted twice.** By particle the rows sum to $9+3+3=15$. **By fate** they sum to
 
@@ -211,8 +211,8 @@ $$
 
 | what it does with the $t$ line | cells | count | names |
 | --- | --- | --- | --- |
-| carries it out into a spatial line | the $t$ column below the corner | $3$ | $X^{r},X^{g},X^{b}$ |
-| carries a spatial line into it | the $t$ row right of the corner | $3$ | $\bar X^{r},\bar X^{g},\bar X^{b}$ |
+| carries it out into a spatial line | the $t$ column below the corner | $3$ | $X_{r},X_{g},X_{b}$ |
+| carries a spatial line into it | the $t$ row right of the corner | $3$ | $\bar X_{r},\bar X_{g},\bar X_{b}$ |
 | reads it without moving it | the corner, shared by all three | $3$ | $M_{x},M_{y},M_{z}$; their sum is $B'$ |
 | does not touch it | the $3\times3$ spatial block | $8$ | $g_{1}\dots g_{8}$ |
 
@@ -322,7 +322,7 @@ and cyclic in $(x,y,z)$. **Each is a combination of one mixed plane and one spat
 
 **Robust given the declaration (A).** The names: which cell is the lepton, which three are spatial, and therefore which six are leptoquarks. **A different assignment of the line would rename the whole grid and change no count.**
 
-**Bookkeeping, and stated as such.** The choice of which diagonal combination is called $B-L$ and which two are called $T^{c}_{3}$ and $T^{c}_{8}$; the numbering of the gluons; the symbol $B'$.
+**Bookkeeping, and stated as such.** The choice of which diagonal combination is called $B-L$ and which two are called $T_{c,3}$ and $T_{c,8}$; the numbering of the gluons; the symbol $B'$.
 
 **Not in this article at all.** The values of the coupling; the masses of the $W$ and $Z$; the mixing angles of the neutral sector; whether any scalar multiplet is minimal. **Each of those belongs to a later section, and a reader who finds one here has found an error.**
 
@@ -399,7 +399,7 @@ Fifteen, and not twenty-one at this scale. **The four particles $W^{\pm}$, $Z$ a
 | $M_{j}=E_{jj}-E_{tt}$ | the three diagonal generators, the symmetric frame |
 | $X^{\alpha}$, $\bar X^{\alpha}$ | the leptoquark and its reverse amplitude, $\alpha=r,g,b$ |
 | $g_{1}\dots g_{8}$ | the gluon octet |
-| $T^{c}_{3}$, $T^{c}_{8}$ | the two $\mathfrak{su}(3)$ Cartans |
+| $T_{c,3}$, $T_{c,8}$ | the two $\mathfrak{su}(3)$ Cartans |
 | $\mathfrak m$ | the sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ |
 | $Ξ$ | the fourth-line scalar, $16$ real components |
 | $32v^{2}$ | the sextet's mass eigenvalue below $M_{\mathrm{VR}}$; above $M_{\mathrm{VR}}$ the sextet's mass is $0$ |

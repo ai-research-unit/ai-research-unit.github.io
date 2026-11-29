@@ -79,7 +79,7 @@ It is the contraction of the Lorentz generators with the momentum, weighted by t
 
 - $\sum_{\imath}\varepsilon_{\imath}\tilde W_{\imath}\tilde P_{\imath}=0$: the vector is orthogonal to the momentum, identically, because the alternating symbol is antisymmetric in a pair and $P_\sigma P_{\imath}$ is symmetric.
 - $[\tilde W_{\imath},\tilde P_{\jmath}]=0$: the Pauli–Lubanski vector is translation invariant, since it is built from $P$ bilinearly after the contraction.
-- $[\tilde W_{\imath},\tilde W_{\jmath}]$ is proportional to $\sum_{\rho,\sigma}\varepsilon_\rho\varepsilon_\sigma\,\epsilon_{\imath\jmath\rho\sigma}\tilde W_\rho\tilde P_\sigma$, so the $\tilde W$'s close among themselves only on a fixed momentum shell.
+- $[\tilde W_{\imath},\tilde W_{\jmath}]$ is proportional to $\sum_{\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\,\epsilon_{\imath\jmath\rho\sigma}\tilde W_\rho\tilde P_\sigma$, so the $\tilde W$'s close among themselves only on a fixed momentum shell.
 
 The second property is what makes $C_2$ a Casimir: a quantity built from $P$ and $M$ that commutes with $P$ and whose square commutes with $M$ is central.
 

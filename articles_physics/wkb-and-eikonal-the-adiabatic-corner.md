@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\psi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(\frac{i}{\hbar}\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds^\mu}{d\tau}=\text{BMT}\;}
+\boxed{\;\psi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(\frac{i}{\hbar}\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT}\;}
 $$
 
 **Why this corner is separate from case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) sends $\hbar\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the *stationary phase* of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.
@@ -17,10 +17,10 @@ $$
 **The corner does not delete a term from the density; it evaluates the density on one path and keeps the phase.** Substituting $\phi=\sqrt\rho\,e^{iS/\hbar}$ into the general scalar row turns one complex row into two real equations:
 
 $$
-\tfrac12\partial_\mu\phi\,\partial^\mu\phi-\tfrac12m^2\phi^2
+\tfrac12\partial_\mu\phi\,\partial_\mu\phi-\tfrac12m^2\phi^2
 \quad\longrightarrow\quad
 (\partial S)^2-m^2=0,\qquad
-\partial_\mu\bigl(\rho\,\partial^\mu S\bigr)=0 .
+\partial_\mu\bigl(\rho\,\partial_\mu S\bigr)=0 .
 $$
 
 **The modified object is therefore not a Lagrangian but its extremal value — the eikonal phase, which is the Lagrangian's action written on the one path the corner keeps:**
@@ -39,7 +39,7 @@ $$
 
 **An ansatz, substituted into the wave equation, with the orders in $\hbar$ collected.**
 
-**Step one: the phase.** Write $\psi=A\,e^{iS/\hbar}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\hbar$. At order $\hbar^0$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi. At order $\hbar^1$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial^\mu S)=0$, which is conservation of the current along the flow. The two together are the corner.
+**Step one: the phase.** Write $\psi=A\,e^{iS/\hbar}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\hbar$. At order $\hbar^0$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi. At order $\hbar^1$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial_\mu S)=0$, which is conservation of the current along the flow. The two together are the corner.
 
 **Step two: the spin.** The spin does not enter the phase; it enters the transport. The spin vector is parallel-transported along the trajectory and precesses by the BMT equation, so the corner carries both the orbital phase and the spin precession, computed from the same trajectory.
 

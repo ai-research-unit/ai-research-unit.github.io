@@ -5,7 +5,7 @@
 **The claim.** The list has one neutral-current row,
 
 $$
-\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_f\bar f\gamma^\mu\Bigl(T_3^f\frac{1-\gamma_5}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu ,
+\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_f\bar f\gamma_\mu\Bigl(T_3^f\frac{1-\gamma_5}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu ,
 $$
 
 one row for all twelve species, and two coefficient tables inside it, one for the vector coupling and one for the axial. Its two zeros are not the same kind of zero. The photon's zero is definitional: the neutrino's charge is zero, so its vector coupling equals its axial coupling. The other is content: the right-handed neutrino is absent, so the right-handed axial current has no field to be built from.
@@ -25,7 +25,7 @@ $$
 **Written out.**
 
 $$
--\frac{g}{\cos\theta_W}\sum_f\bar f\gamma^\mu\Bigl(T_3^f\frac{1-\gamma_5}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu .
+-\frac{g}{\cos\theta_W}\sum_f\bar f\gamma_\mu\Bigl(T_3^f\frac{1-\gamma_5}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu .
 $$
 
 **Where $1/\cos\theta_W$ comes from, in three lines.** In the unbroken basis the neutral couplings are $gW^3_\mu T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$. Substituting $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms,
@@ -48,7 +48,7 @@ $$
 T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)-T_3\gamma_5\Bigr],
 $$
 
-so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\bar f\gamma^\mu(c_V-c_A\gamma_5)fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
+so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\bar f\gamma_\mu(c_V-c_A\gamma_5)fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
 
 | Species | $T_3$ | $Q$ | $c_V$ | $c_A$ |
 |---|---|---|---|---|

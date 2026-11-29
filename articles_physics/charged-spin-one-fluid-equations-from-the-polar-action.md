@@ -63,7 +63,7 @@ and the replacement is the whole of the coupling.
 Varying $\theta_{\mathrm{pha}}$. The phase appears in the derivative term through the covariant gradient and in the mass term's invariant. The invariant is $\langle\tilde A\rangle_\natural=\tilde A\tilde A^{\natural}$, and a central phase leaves it unchanged: the conjugate carries the opposite phase and the two commute. So the shift of the phase is a symmetry of the action, with the connection shifted to compensate, and Noether's theorem gives a conserved current.
 
 $$
-\partial_{\imath}J^{\imath}_{\mathrm{chg}}=0,
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}_{\mathrm{chg}}=0,
 \qquad
 J_{\mathrm{chg}}\ \text{the phase's conjugate current}.
 $$
@@ -164,7 +164,7 @@ The coupled Proca polar action varies into eight equations, and the fluid's cont
 | $\varrho$ | the fluid's amplitude, not its density |
 | $\tilde\nabla_{\mathrm{gco},\Phi}$ | $\tilde\nabla_\Phi+\frac{2\pi iϙ}{h}\tilde A_\Phi$ |
 | $\tilde F$ | covariant curl; carries $\frac{2\pi iϙ}{h}\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ |
-| $G^{ab}(q)$ | sigma-model metric of the eight-parameter chart |
+| $G_{ab}(q)$ | sigma-model metric of the eight-parameter chart |
 | $\mathrm{Sc}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)=0$ | covariant Lorenz condition, the constraint |
 | $-\frac{2\pi iϙ}{h}\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ | the ordinary divergence, the expansion |
 | $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ | stiff equation of state, unchanged by the coupling |

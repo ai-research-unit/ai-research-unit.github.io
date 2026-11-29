@@ -114,7 +114,7 @@ Q[c]=\int_{\Sigma}\sum_{a}c_{a}\,j_{a}^{t}\,d^{3}r,
 \partial_{\imath}\Bigl(\sum_{a}c_{a}\,j_{a}^{\imath}\Bigr)=0 .
 $$
 
-**The word *ordinarily* is the whole content.** Covariant conservation is automatic and is not by itself a charge: the covariant statement is precisely what makes the ordinary one fail, because $D_{\imath}j^{\imath}=0$ reads $\partial\!\cdot\!j=i g_{4}[A,j]$, and the right-hand side is not zero — in components $-g_{4}f_{abc}A_{b}j_{c}$ — the one term of §*The Two Substitutions* with $X=j$.
+**The word *ordinarily* is the whole content.** Covariant conservation is automatic and is not by itself a charge: the covariant statement is precisely what makes the ordinary one fail, because $\sum_{\imath}\varepsilon_{\imath}D_{\imath} j_{\imath}=0$ reads $\partial\!\cdot\!j=i g_{4}[A,j]$, and the right-hand side is not zero — in components $-g_{4}f_{abc}A_{b}j_{c}$ — the one term of §*The Two Substitutions* with $X=j$.
 
 **So the two slogans are one integral at two values.** *A current and no charge* and *fifteen charges and no gauge field* are not two moods of one fact; **they are the two values of the display above.**
 
@@ -136,9 +136,9 @@ $$
 ### Reading three: the mechanism of conservation inverts
 
 $$
-\underbrace{\partial_{\imath}j_{a}^{\imath}=-g_{4}\,f_{abc}\,A_{b}^{\ \imath}\,j_{c}^{\imath}}_{\text{covariant only: a current and no charge}}
+\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_{4}\,f_{abc}\,A_{b}^{\ \imath}\,j_{c}^{\imath}}_{\text{covariant only: a current and no charge}}
 \qquad\longrightarrow\qquad
-\underbrace{\partial_{\imath}j_{a}^{\imath}=0}_{\text{ordinary: fifteen charges}}
+\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=0}_{\text{ordinary: fifteen charges}}
 $$
 
 **Read the arrow as a change of subject, not a change of size.**
@@ -224,9 +224,9 @@ $$
 **At $g_{4}=0$ the answer reverses, and the reason is *not* that the algebra changed.** $\mathfrak{su}(4)$ is still simple, the generators still do not commute, and the currents still transform in its adjoint; **what vanished is the field that carried them.** The parent's failure term is proportional to $A$, so with no $A$ in the equation the structure constants have nothing left to multiply:
 
 $$
-\partial_{\imath}j_{a}^{\imath}=-g_{4}f_{abc}A_{b}^{\ \imath}j_{c}^{\imath}
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_{4}f_{abc}A_{b}^{\ \imath}j_{c}^{\imath}
 \qquad\longrightarrow\qquad
-\partial_{\imath}j_{a}^{\imath}=0 .
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=0 .
 $$
 
 **So the condition the parent needed — $\sum_{a}c_{a}f_{abc}=0$ for every pair — is never imposed**, because the term it constrained is gone rather than satisfied. Fifteen currents close separately, and every linear combination closes with them: **fifteen conserved charges where there were none, and no privileged basis among them.**
@@ -247,7 +247,7 @@ $$
 | current | expression | divergence | closes? |
 |---|---|---|---|
 | **scalar** | $j_{\mathrm{sc},a}=2i\operatorname{tr}\bigl((\partial_{\imath}\Xi)[t_{a},\Xi]\bigr)$ | $2i\operatorname{tr}\bigl((\Box\Xi)[t_{a},\Xi]\bigr)+$ cyclic | **yes**, on shell, for any invariant $V$ |
-| **fermion** | $\bar\xi\gamma^{\imath}t_{a}\xi$ | $\propto\bar\xi\,[\mathbb M(\Xi),t_{a}]\,\xi$ | **only if** $[\mathbb M,t_{a}]=0$ |
+| **fermion** | $\bar\xi\gamma_{\imath}t_{a}\xi$ | $\propto\bar\xi\,[\mathbb M(\Xi),t_{a}]\,\xi$ | **only if** $[\mathbb M,t_{a}]=0$ |
 
 **The scalar row, in full.** The cyclic term vanishes by cyclicity of the trace; the first term vanishes **on shell**, because $\Box\Xi=-\tfrac12\nabla_{\Xi}V$ and $\nabla_{\Xi}V$ is a polynomial in $\Xi$ — the potential is built from the invariants $\operatorname{tr}\Xi^{n}$ — **so it commutes with $\Xi$ and the trace of its commutator is zero.** The fifteen scalar charges close exactly, for any potential the census admits, **and the invariance of the potential under $\Xi\mapsto U\Xi U^{\dagger}$ is the whole of the reason.**
 

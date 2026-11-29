@@ -6,7 +6,7 @@
 
 **The frame is the same frame and is not restated.** The quartet is ordered $(t,x,y,z)$, the array of an operator is read by columns, $E_{jk}$ is the matrix unit in that order, and the multiplication is $\vec e_x\vec e_y=\vec e_z$ cyclically. [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html) owns the frame and [Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html) owns the derivations. **No array below is a Pauli array, a gamma array or a Gell-Mann array**, and none is chosen: each is one of the three operations applied to the six.
 
-**The naming rule, and the one convention in it.** The $4\times4$ grid of the quartet carries one name per cell, printed in [Classification of the Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). **The array $A_{jk}$ carries the boson named in the cell $(j,k)$, and the array $iS_{jk}$ of the same plane carries the other amplitude of that pair.** So the real array of the plane $\{t,x\}$ carries $\bar X^{r}$, the name of the cell $(t,x)$, and the imaginary array carries $X^{r}$. **Which of the two amplitudes takes which of the two names is a convention and no number depends on it**; the corpus states that once and this article uses it once.
+**The naming rule, and the one convention in it.** The $4\times4$ grid of the quartet carries one name per cell, printed in [Classification of the Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). **The array $A_{jk}$ carries the boson named in the cell $(j,k)$, and the array $iS_{jk}$ of the same plane carries the other amplitude of that pair.** So the real array of the plane $\{t,x\}$ carries $\bar X_{r}$, the name of the cell $(t,x)$, and the imaginary array carries $X_{r}$. **Which of the two amplitudes takes which of the two names is a convention and no number depends on it**; the corpus states that once and this article uses it once.
 
 **Every section is titled with the boson first and the array second**, so the table of contents reads as the boson content of the model: **the corner, the six leptoquarks with their charges, the six spatial planes, and the three frame directions.** That is the whole list.
 
@@ -25,12 +25,12 @@ $$
 | boson | kind | array | cells moved | $m^{2}$ above $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- | --- |
 | $B'$ | the corner direction, the sum of the three diagonal arrays | $iD=i(M_x+M_y+M_z)$ | the four diagonal cells | $0$ |
-| $\bar X^{r}$ | the red leptoquark, charge $-\tfrac23$ | $A_{tx}$ | $(t,x)$ and $(x,t)$ | $0$ |
-| $X^{r}$ | the red leptoquark, charge $+\tfrac23$ | $iS_{tx}$ | $(t,x)$ and $(x,t)$ | $0$ |
-| $\bar X^{g}$ | the green leptoquark, charge $-\tfrac23$ | $A_{ty}$ | $(t,y)$ and $(y,t)$ | $0$ |
-| $X^{g}$ | the green leptoquark, charge $+\tfrac23$ | $iS_{ty}$ | $(t,y)$ and $(y,t)$ | $0$ |
-| $\bar X^{b}$ | the blue leptoquark, charge $-\tfrac23$ | $A_{tz}$ | $(t,z)$ and $(z,t)$ | $0$ |
-| $X^{b}$ | the blue leptoquark, charge $+\tfrac23$ | $iS_{tz}$ | $(t,z)$ and $(z,t)$ | $0$ |
+| $\bar X_{r}$ | the red leptoquark, charge $-\tfrac23$ | $A_{tx}$ | $(t,x)$ and $(x,t)$ | $0$ |
+| $X_{r}$ | the red leptoquark, charge $+\tfrac23$ | $iS_{tx}$ | $(t,x)$ and $(x,t)$ | $0$ |
+| $\bar X_{g}$ | the green leptoquark, charge $-\tfrac23$ | $A_{ty}$ | $(t,y)$ and $(y,t)$ | $0$ |
+| $X_{g}$ | the green leptoquark, charge $+\tfrac23$ | $iS_{ty}$ | $(t,y)$ and $(y,t)$ | $0$ |
+| $\bar X_{b}$ | the blue leptoquark, charge $-\tfrac23$ | $A_{tz}$ | $(t,z)$ and $(z,t)$ | $0$ |
+| $X_{b}$ | the blue leptoquark, charge $+\tfrac23$ | $iS_{tz}$ | $(t,z)$ and $(z,t)$ | $0$ |
 | $g_{1}$ | the red–green plane, real array | $A_{xy}$ | $(x,y)$ and $(y,x)$ | $0$ |
 | $g_{2}$ | the red–green plane, imaginary array | $iS_{xy}$ | $(x,y)$ and $(y,x)$ | $0$ |
 | $g_{4}$ | the red–blue plane, real array | $A_{xz}$ | $(x,z)$ and $(z,x)$ | $0$ |
@@ -103,7 +103,7 @@ At $\theta=0.4$ the lepton phase is $0.3624-0.9320i$ and each strong phase is $0
 
 ## The Fifteen, One Array at a Time
 
-### $\bar X^{r}$, the red leptoquark of charge $-\tfrac23$: $A_{tx}$, the real plane through the lepton line
+### $\bar X_{r}$, the red leptoquark of charge $-\tfrac23$: $A_{tx}$, the real plane through the lepton line
 
 $$
 A_{tx}=E_{tx}-E_{xt}=\begin{pmatrix}0 & 1 & 0 & 0 \\ -1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0\end{pmatrix}
@@ -117,11 +117,11 @@ $$
 $$
 and at $\theta=0.4$ the image of $e_t$ is $(0.9211,\,-0.3894,\,0,\,0)$. **Real and orthogonal, so it is a rotation of the quartet** and not a boost: [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html) proves that no exponential of the fifteen arrays is a boost. **The star carries it to the spatial plane**, $\star A_{tx}=+A_{yz}$, and that is why the self-dual combination $A_{tx}+A_{yz}=-2T^{L}_{x}$ is a half.
 
-**The boson.** $\bar X^{r}$ is a leptoquark: **the array moves the lepton line into the red line and back**, which is the definition of a leptoquark and the reason the cell $(t,x)$ sits in the mixed band. Charge $-\tfrac23$, $B-L=-\tfrac43$, the red line. **Mass $0$ above $M_{\mathrm{VR}}$**, as for all fifteen: no condensate exists there to give the plane a mass. **Below $M_{\mathrm{VR}}$ it takes $32v^{2}=2v^{2}(1-(-3))^{2}$**, twice the square of the lepton-minus-spatial difference of $D$, and that value is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s. **The bracket with its partner is exact**, $[A_{tx},iS_{tx}]=2i(E_{tt}-E_{xx})=-2iM_{x}$, so the plane's two arrays and one frame direction close into an $\mathfrak{su}(2)$, with no combination needed. [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) owns the sector.
+**The boson.** $\bar X_{r}$ is a leptoquark: **the array moves the lepton line into the red line and back**, which is the definition of a leptoquark and the reason the cell $(t,x)$ sits in the mixed band. Charge $-\tfrac23$, $B-L=-\tfrac43$, the red line. **Mass $0$ above $M_{\mathrm{VR}}$**, as for all fifteen: no condensate exists there to give the plane a mass. **Below $M_{\mathrm{VR}}$ it takes $32v^{2}=2v^{2}(1-(-3))^{2}$**, twice the square of the lepton-minus-spatial difference of $D$, and that value is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s. **The bracket with its partner is exact**, $[A_{tx},iS_{tx}]=2i(E_{tt}-E_{xx})=-2iM_{x}$, so the plane's two arrays and one frame direction close into an $\mathfrak{su}(2)$, with no combination needed. [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) owns the sector.
 
 **The address.** The two cells are $\ell\bar r$ and $r\bar\ell$: **red is the row $x$**, a coordinate of the table and not a property of the array.
 
-### $X^{r}$, the red leptoquark of charge $+\tfrac23$: $iS_{tx}$, the imaginary amplitude on the same plane
+### $X_{r}$, the red leptoquark of charge $+\tfrac23$: $iS_{tx}$, the imaginary amplitude on the same plane
 
 $$
 iS_{tx}=i\bigl(E_{tx}+E_{xt}\bigr)=\begin{pmatrix}0 & i & 0 & 0 \\ i & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0\end{pmatrix}
@@ -135,11 +135,11 @@ $$
 $$
 giving $(0.9211,\,0.3894i,\,0,\,0)$ at $\theta=0.4$. **Unitary and not orthogonal**: the image of a real unit vector has an imaginary component, so this exponential does not act on the real quartet at all. **That is the $6+9$ split read on one plane**, and it is why the article separates the arrays that rotate from the arrays that phase.
 
-**The boson.** $X^{r}$ is the other amplitude of the same complex leptoquark field as $\bar X^{r}$. **Charge $+\tfrac23$, $B-L=+\tfrac43$, mass $0$ above $M_{\mathrm{VR}}$**, from the same plane and the same degeneracy. **The pair is one complex field and the two arrays are its real and imaginary parts**, which the corpus states as a convention: calling the real array the particle and the imaginary one the antiparticle is the $i$ convention and not a physical distinction. **What is not a convention is that both arrays are supported on the same two cells**, and therefore that the particle and the antiparticle of a plane come in one pair of mirrored cells.
+**The boson.** $X_{r}$ is the other amplitude of the same complex leptoquark field as $\bar X_{r}$. **Charge $+\tfrac23$, $B-L=+\tfrac43$, mass $0$ above $M_{\mathrm{VR}}$**, from the same plane and the same degeneracy. **The pair is one complex field and the two arrays are its real and imaginary parts**, which the corpus states as a convention: calling the real array the particle and the imaginary one the antiparticle is the $i$ convention and not a physical distinction. **What is not a convention is that both arrays are supported on the same two cells**, and therefore that the particle and the antiparticle of a plane come in one pair of mirrored cells.
 
-**The address.** The same address as $\bar X^{r}$: **the second amplitude of one cell pair**, and the letter names a row for the pair and not for the amplitude.
+**The address.** The same address as $\bar X_{r}$: **the second amplitude of one cell pair**, and the letter names a row for the pair and not for the amplitude.
 
-### $\bar X^{g}$, the green leptoquark of charge $-\tfrac23$: $A_{ty}$, the real plane through the lepton line
+### $\bar X_{g}$, the green leptoquark of charge $-\tfrac23$: $A_{ty}$, the real plane through the lepton line
 
 $$
 A_{ty}=E_{ty}-E_{yt}=\begin{pmatrix}0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 \\ -1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0\end{pmatrix}
@@ -149,11 +149,11 @@ $$
 
 **The exponential.** $\exp(\theta A_{ty})e_t=\cos\theta\,e_t-\sin\theta\,e_y$, with $e_x$ and $e_z$ fixed. **The star gives $\star A_{ty}=-A_{xz}$**, the minus being the orientation of the complementary pair $(x,z)$ against the order of the quartet, and the same minus appears in the recombination $A_{xz}=+(T^{L}_{y}-T^{R}_{y})$.
 
-**The boson.** $\bar X^{g}$, charge $-\tfrac23$, $B-L=-\tfrac43$, triplet $\bar{\mathbf3}$ in the green line. **Mass $0$ above $M_{\mathrm{VR}}$, and the same bracket structure**: $[A_{ty},iS_{ty}]=2i(E_{tt}-E_{yy})=-2iM_{y}$. **The three mixed planes are three copies of one computation**, and the sign differences between them are the $\epsilon$ of the pair resolution, not three physics.
+**The boson.** $\bar X_{g}$, charge $-\tfrac23$, $B-L=-\tfrac43$, triplet $\bar{\mathbf3}$ in the green line. **Mass $0$ above $M_{\mathrm{VR}}$, and the same bracket structure**: $[A_{ty},iS_{ty}]=2i(E_{tt}-E_{yy})=-2iM_{y}$. **The three mixed planes are three copies of one computation**, and the sign differences between them are the $\epsilon$ of the pair resolution, not three physics.
 
 **The address.** $\ell\bar g$ and $g\bar\ell$: **green is the row $y$**, a coordinate and not a charge.
 
-### $X^{g}$, the green leptoquark of charge $+\tfrac23$: $iS_{ty}$, the imaginary amplitude on the same plane
+### $X_{g}$, the green leptoquark of charge $+\tfrac23$: $iS_{ty}$, the imaginary amplitude on the same plane
 
 $$
 iS_{ty}=i\bigl(E_{ty}+E_{yt}\bigr)=\begin{pmatrix}0 & 0 & i & 0 \\ 0 & 0 & 0 & 0 \\ i & 0 & 0 & 0 \\ 0 & 0 & 0 & 0\end{pmatrix}
@@ -163,11 +163,11 @@ $$
 
 **The exponential.** $\exp(\theta\, iS_{ty})e_t=\cos\theta\,e_t+i\sin\theta\,e_y$, the same form as the red plane with $y$ in place of $x$.
 
-**The boson.** $X^{g}$, charge $+\tfrac23$, the particle of the green plane, mass $0$ above $M_{\mathrm{VR}}$. **All six mixed planes are degenerate with the other nine directions and with each other**, and the reason is the same one: above $M_{\mathrm{VR}}$ there is one mass, zero, so no spatial line can split anything. **Below $M_{\mathrm{VR}}$ the six share one value because $D$ is a multiple of the identity on the spatial triple**, and that is the breaking article's sentence.
+**The boson.** $X_{g}$, charge $+\tfrac23$, the particle of the green plane, mass $0$ above $M_{\mathrm{VR}}$. **All six mixed planes are degenerate with the other nine directions and with each other**, and the reason is the same one: above $M_{\mathrm{VR}}$ there is one mass, zero, so no spatial line can split anything. **Below $M_{\mathrm{VR}}$ the six share one value because $D$ is a multiple of the identity on the spatial triple**, and that is the breaking article's sentence.
 
-**The address.** The same address as $\bar X^{g}$, the second amplitude; **one letter, two amplitudes, one address**.
+**The address.** The same address as $\bar X_{g}$, the second amplitude; **one letter, two amplitudes, one address**.
 
-### $\bar X^{b}$, the blue leptoquark of charge $-\tfrac23$: $A_{tz}$, the real plane through the lepton line
+### $\bar X_{b}$, the blue leptoquark of charge $-\tfrac23$: $A_{tz}$, the real plane through the lepton line
 
 $$
 A_{tz}=E_{tz}-E_{zt}=\begin{pmatrix}0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ -1 & 0 & 0 & 0\end{pmatrix}
@@ -177,11 +177,11 @@ $$
 
 **The exponential.** $\exp(\theta A_{tz})e_t=\cos\theta\,e_t-\sin\theta\,e_z$, with $e_x$ and $e_y$ fixed. **The star gives $\star A_{tz}=+A_{xy}$**, so the self-dual completion of this plane is the half $-2T^{L}_{z}$.
 
-**The boson.** $\bar X^{b}$, charge $-\tfrac23$, triplet $\bar{\mathbf3}$ in the blue line, mass $0$ above $M_{\mathrm{VR}}$. **The bracket is $[A_{tz},iS_{tz}]=2i(E_{tt}-E_{zz})=-2iM_{z}$**, the third of the three ways a leptoquark plane closes on a frame direction.
+**The boson.** $\bar X_{b}$, charge $-\tfrac23$, triplet $\bar{\mathbf3}$ in the blue line, mass $0$ above $M_{\mathrm{VR}}$. **The bracket is $[A_{tz},iS_{tz}]=2i(E_{tt}-E_{zz})=-2iM_{z}$**, the third of the three ways a leptoquark plane closes on a frame direction.
 
 **The address.** $\ell\bar b$ and $b\bar\ell$: **blue is the row $z$**, and the three leptoquark planes are the three addresses of the mixed band.
 
-### $X^{b}$, the blue leptoquark of charge $+\tfrac23$: $iS_{tz}$, the imaginary amplitude on the same plane
+### $X_{b}$, the blue leptoquark of charge $+\tfrac23$: $iS_{tz}$, the imaginary amplitude on the same plane
 
 $$
 iS_{tz}=i\bigl(E_{tz}+E_{zt}\bigr)=\begin{pmatrix}0 & 0 & 0 & i \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ i & 0 & 0 & 0\end{pmatrix}
@@ -191,9 +191,9 @@ $$
 
 **The exponential.** $\exp(\theta\, iS_{tz})e_t=\cos\theta\,e_t+i\sin\theta\,e_z$, complex and not orthogonal.
 
-**The boson.** $X^{b}$, charge $+\tfrac23$, the particle of the blue plane, mass $0$ above $M_{\mathrm{VR}}$. **With it the mixed band is complete**: six arrays, six cells, one mass — zero — three spatial lines, and the six charges sum to zero. **Below $M_{\mathrm{VR}}$ these six take one common value and are the only set that does**, and that is where the scale enters at which the spatial lines stop being the whole story: [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
+**The boson.** $X_{b}$, charge $+\tfrac23$, the particle of the blue plane, mass $0$ above $M_{\mathrm{VR}}$. **With it the mixed band is complete**: six arrays, six cells, one mass — zero — three spatial lines, and the six charges sum to zero. **Below $M_{\mathrm{VR}}$ these six take one common value and are the only set that does**, and that is where the scale enters at which the spatial lines stop being the whole story: [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
 
-**The address.** The same address as $\bar X^{b}$, the second amplitude; **the mixed band has three addresses and six amplitudes**, which is the $6$ of $15=6+6+3$.
+**The address.** The same address as $\bar X_{b}$, the second amplitude; **the mixed band has three addresses and six amplitudes**, which is the $6$ of $15=6+6+3$.
 
 ### $g_{1}$, the red–green plane: $A_{xy}$, the real rotation
 
@@ -394,7 +394,7 @@ Nineteen recomputations, at $\operatorname{tr}$ in the fundamental, the quartet 
 | $m^{2}(X)$ | $\operatorname{tr}([X,Ξ_0]^{\dagger}[X,Ξ_0])$, the diagonal entry of the mass matrix |
 | $X^{a}$, $\bar X^{a}$ | the two leptoquark amplitudes on line $a$ |
 | $g_{1}\dots g_{7}$ | the six spatial-plane arrays, named by the cell they occupy: gluons below $M_{\mathrm{VR}}$ and directions above it |
-| $T^{c}_{3}$, $T^{c}_{8}$ | the broken phase's names for the spatial block's two Cartan directions |
+| $T_{c,3}$, $T_{c,8}$ | the broken phase's names for the spatial block's two Cartan directions |
 | $v$ | the $\mathrm{SU}(4)$-breaking value, the only breaking value of this model |
 
 ## The Three Letters, and the Colour Word

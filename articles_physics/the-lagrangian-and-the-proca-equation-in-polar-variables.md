@@ -103,7 +103,7 @@ $$
 \frac{\delta S}{\delta q^i}=\Bigl(\frac{\delta S}{\delta\tilde A_\Phi}\Bigr)\Big|_{\tilde A_\Phi=\digamma_{\mathrm{pot}}(q)}\cdot\frac{\partial\digamma_{\mathrm{pot}}}{\partial q^i},
 $$
 
-and the Jacobian $\partial\digamma_{\mathrm{pot}}/\partial q^i$ is invertible on the branch. So the Euler–Lagrange equations in the chart vanish if and only if the element-form equation holds, and their content is the field equation and nothing else. This is an identity of the calculus, not a claim about the algebra, and it is what makes the polar variational principle exact.
+and the Jacobian $\partial\digamma_{\mathrm{pot}}/\partial q_i$ is invertible on the branch. So the Euler–Lagrange equations in the chart vanish if and only if the element-form equation holds, and their content is the field equation and nothing else. This is an identity of the calculus, not a claim about the algebra, and it is what makes the polar variational principle exact.
 
 The singularity bounds the argument, and it is the chart's. On the timelike branch $\varrho=\sqrt{-\langle\tilde A_\Phi\rangle_\natural}$ and $\varepsilon=\mathrm{sign}\,a'_t$ are single-valued, but $\hat u_{\mathrm b}$ is not: it is $\vec A$ divided by its length, and at $\vec A=0$ — the pure scalar-potential line — the axis is undefined and the Jacobian degenerates. The field is perfectly regular there; the coordinates are not. So the change-of-variables identity holds on the branch minus that line, and a solution that crosses it needs a patching of the frame rather than a continuation of the chart. On the spacelike branch there is no such line, because a spacelike four-vector has $\vec A\neq0$, and the chart's only failure there is the light cone of field values, where the branch itself ends.
 
@@ -172,11 +172,11 @@ It is implied, and the variational reading says why. In the element form the con
 The Hessian has rank three. The kinetic part of the chart's Lagrangian is $\tfrac12\epsilon\vec E^2$ with $\vec E=-\vec\nabla_\Phi a'_t-\partial_{t'}\vec A$, so only $\vec A$ carries velocities, and
 
 $$
-\frac{\partial^2\mathcal{L}}{\partial\dot q^i\partial\dot q^j}
-=\epsilon\,\frac{\partial\vec A}{\partial q^i}\cdot\frac{\partial\vec A}{\partial q^j},
+\frac{\partial^2\mathcal{L}}{\partial\dot q_i\partial\dot q_j}
+=\epsilon\,\frac{\partial\vec A}{\partial q_i}\cdot\frac{\partial\vec A}{\partial q_j},
 $$
 
-an outer product of four vectors in three dimensions. Its rank is therefore at most three, and it is exactly three wherever the four vectors $\partial\vec A/\partial q^i$ span $\mathbb{R}^3$, which they do at a generic point of the branch. So there is one null direction, and the chart has one primary constraint.
+an outer product of four vectors in three dimensions. Its rank is therefore at most three, and it is exactly three wherever the four vectors $\partial\vec A/\partial q_i$ span $\mathbb{R}^3$, which they do at a generic point of the branch. So there is one null direction, and the chart has one primary constraint.
 
 The null direction is the scalar potential. The four derivatives of $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}$ along the branch are not independent: the combination that changes $\varrho$ and $\theta_{\mathrm{rpd}}$ while holding the product $\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}$ fixed leaves $\vec A$ unchanged and changes $a'_t=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}$. That combination is the null vector, and it is exactly the direction in which the field changes by the gradient of a function of time — the primary constraint $\pi^0=0$ of the vector field, written in the chart's letters.
 

@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\partial_\mu(\rho u^\mu)=0,\qquad \rho\,u^\nu\partial_\nu u^\mu=\partial^\mu p,\qquad u^\nu\partial_\nu s^\mu=\text{BMT},\qquad \text{with } s\cdot u=0\;}
+\boxed{\;\partial_\mu(\rho u^\mu)=0,\qquad \rho\,u^\nu\partial_\nu u^\mu=\partial_\mu p,\qquad u^\nu\partial_\nu s_\mu=\text{BMT},\qquad \text{with } s\cdot u=0\;}
 $$
 
 **Why this corner is not case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) removes the loop and keeps every degree of freedom, so its scalar sector is a field equation. Here the loop is not the coordinate being moved: $1/N$ is, together with the gradient, and the result is not a field equation but a closed system for a finite number of hydrodynamic variables. The difference is that a field has infinitely many degrees of freedom and a fluid has five per point.
@@ -44,12 +44,12 @@ with the quantised circulation $\oint\mathbf u\cdot d\mathbf l=2\pi\hbar n/m$ th
 
 **Three steps, and the third one is the truncation.**
 
-**Step one: the amplitude–phase split.** Write the wavefunction or the field as $\psi=\sqrt\rho\,e^{iS/\hbar}$, so that $\rho$ is a density and $u^\mu=\partial^\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
+**Step one: the amplitude–phase split.** Write the wavefunction or the field as $\psi=\sqrt\rho\,e^{iS/\hbar}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
 
 **Step two: the quantum potential.** The real part of the equation produces
 
 $$
-u^\nu\partial_\nu u^\mu=\partial^\mu\Bigl(-\frac{\hbar^2}{2m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\Bigr),
+u_\nu\partial_\nu u_\mu=\partial_\mu\Bigl(-\frac{\hbar^2}{2m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\Bigr),
 $$
 
 which is Euler's equation with an extra pressure-like term — the quantum potential. It is the only term in the equation that is not a function of $\rho$ and $u$ alone through a local equation of state, and it is what makes the system quantum.
@@ -121,7 +121,7 @@ Its value in this section is as a demonstration that the quantum potential is a 
 
 | Symbol | Meaning |
 |---|---|
-| $\rho$, $u^\mu$, $s^\mu$ | density, velocity, spin density: the fluid variables |
+| $\rho$, $u_\mu$, $s_\mu$ | density, velocity, spin density: the fluid variables |
 | quantum potential | $-\hbar^2\Box\sqrt\rho/(2m^2\sqrt\rho)$, the term the corner drops |
 | $\ell/L$ | the gradient expansion parameter |
 | $N$ | the number of species or colours; $1/N$ is the mean-field parameter |

@@ -34,7 +34,7 @@ $$
 \frac{\partial L}{\partial q}-\partial_{\imath}\frac{\partial L}{\partial(\partial_{\imath}q)}=0 .
 $$
 
-**The second term is always second order in $q$, because it is a divergence of something first order.** The first term is the one that decides the equation's total order. If $\partial L/\partial q$ is nonzero, the equation equates a second-order object to a zeroth-order one and the equation is second order. **If $\partial L/\partial q$ vanishes — if $q$ appears in $L$ only through its derivatives — the equation is $\partial_{\imath}J^{\imath}=0$, a divergence of a first-order current, and it is first order.** That is the whole mechanism, and it is Noether's theorem read as an order statement: a cyclic coordinate's equation is the conservation of its conjugate momentum.
+**The second term is always second order in $q$, because it is a divergence of something first order.** The first term is the one that decides the equation's total order. If $\partial L/\partial q$ is nonzero, the equation equates a second-order object to a zeroth-order one and the equation is second order. **If $\partial L/\partial q$ vanishes — if $q$ appears in $L$ only through its derivatives — the equation is $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}=0$, a divergence of a first-order current, and it is first order.** That is the whole mechanism, and it is Noether's theorem read as an order statement: a cyclic coordinate's equation is the conservation of its conjugate momentum.
 
 **The word "cyclic" is the article's, and it is the standard one.** A coordinate is cyclic when the Lagrangian does not contain it, only its derivatives. The phase is cyclic at every rung where it exists as a coordinate. The scale is not. The frame is cyclic at the scalar, spinor and matrix rungs, and the rung where it is not is the one this article has to be careful about.
 
@@ -67,11 +67,11 @@ which is schematic but has the right structure: a second derivative of $\varrho$
 
 ## The Phase: Why Its Equation Is First Order
 
-**The phase is cyclic, so its equation is continuity, and continuity is first order.** Varying $\theta_{\mathrm{pha}}$ gives $\partial_{\imath}J^{\imath}=0$ with $J$ first order in the field, which is [the corpus's continuity equation](the-euler-and-continuity-equations-in-biquaternionic-form.html) at the rung. **The equation is not an approximation and it is not a combination: it is the phase's Euler–Lagrange equation, obtained by the same variation as any other, and its order is one because the phase is cyclic.**
+**The phase is cyclic, so its equation is continuity, and continuity is first order.** Varying $\theta_{\mathrm{pha}}$ gives $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}=0$ with $J$ first order in the field, which is [the corpus's continuity equation](the-euler-and-continuity-equations-in-biquaternionic-form.html) at the rung. **The equation is not an approximation and it is not a combination: it is the phase's Euler–Lagrange equation, obtained by the same variation as any other, and its order is one because the phase is cyclic.**
 
 **What continuity does not contain, and this is the article's sharpest negative statement.** Continuity contains the density and the velocity, and the velocity is the phase's gradient — but it contains the phase's gradient *once*, linearly, and it contains no second derivative of the phase. **A first-order equation cannot contain a second derivative**, which sounds trivial and is the hinge of the whole argument: the spare derivative is real only because continuity is first order, and if continuity had been second order the spare derivative would not exist.
 
-**Where the phase's conjugate momentum goes.** The current $J^{\imath}$ is the phase's conjugate momentum, and continuity says it is conserved. **That is the exact content of the first-order equation: a conservation law.** [Noether's Theorem](noethers-theorem-in-biquaternionic-form.html) derives the current from the invariance, and the order statement here is the same fact read as a count: an invariance gives a current, a current is first order, and a first-order equation leaves a derivative.
+**Where the phase's conjugate momentum goes.** The current $J_{\imath}$ is the phase's conjugate momentum, and continuity says it is conserved. **That is the exact content of the first-order equation: a conservation law.** [Noether's Theorem](noethers-theorem-in-biquaternionic-form.html) derives the current from the invariance, and the order statement here is the same fact read as a count: an invariance gives a current, a current is first order, and a first-order equation leaves a derivative.
 
 **The honesty about what continuity conserves, because it changes up the ladder.** At the gradient rungs it conserves the proper density and is a strict conservation law. At the spinor rung it conserves the charge and not the fluid's density. At the vector rung it fails as a conservation law, because the word has no phase coordinate and continuity is an identity whose divergence does not vanish. **The order statement survives all three: in each case the equation is first order. What degrades is what the equation conserves, not its order.** The two facts are independent, and the article keeps them so.
 
@@ -161,10 +161,10 @@ with the three kinds of term assigned exactly as the previous section's table sa
 
 ## The Counterfactual: What Happens if the Phase Is Not Cyclic
 
-**A coordinate that appears algebraically in the algebraic term is not cyclic, and the article can say exactly what that costs because the corpus has a case.** A phase with a potential — $V$ containing $\cos\theta_{\mathrm{pha}}$, as a Josephson or an axionic coupling would — makes $\partial L/\partial\theta\neq0$, so the phase's equation is no longer $\partial_{\imath}J^{\imath}=0$ but
+**A coordinate that appears algebraically in the algebraic term is not cyclic, and the article can say exactly what that costs because the corpus has a case.** A phase with a potential — $V$ containing $\cos\theta_{\mathrm{pha}}$, as a Josephson or an axionic coupling would — makes $\partial L/\partial\theta\neq0$, so the phase's equation is no longer $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}=0$ but
 
 $$
-\partial_{\imath}J^{\imath}=\frac{\partial V}{\partial\theta_{\mathrm{pha}}} .
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} J_{\imath}=\frac{\partial V}{\partial\theta_{\mathrm{pha}}} .
 $$
 
 **The equation is still first order, and the source is algebraic.** The spare derivative survives, because the right-hand side carries no derivative of $\theta$. **So the counterfactual's answer is narrow and it is worth stating precisely: a phase potential does not destroy the spare derivative, it gives continuity a source.** The acceleration law is unchanged in its structure and gains the potential's gradient in the force.
@@ -266,7 +266,7 @@ which is the material derivative for every differentiable $f$ and every flow. Eu
 | $\varrho$, $\theta_{\mathrm{pha}}$, $S$ | the scale, the phase and the action $S=\tfrac{h}{2\pi}\theta_{\mathrm{pha}}$ |
 | $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ | the boost and the rotor; cyclic at every rung where they exist |
 | $q$, $\partial L/\partial q$ | a coordinate and the term that decides its equation's order |
-| $J^{\imath}$ | a cyclic coordinate's conjugate current; first order by construction |
+| $J_{\imath}$ | a cyclic coordinate's conjugate current; first order by construction |
 | cyclic | a coordinate the Lagrangian does not contain, only its derivatives |
 | spare derivative | the one derivative a first-order equation leaves unspent |
 | $Q$ | the quantum potential; the scale's equation's contribution to the force |

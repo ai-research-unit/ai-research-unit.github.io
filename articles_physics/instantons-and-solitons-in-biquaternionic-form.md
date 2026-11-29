@@ -56,7 +56,7 @@ $$
 \star^2=+1 \ \text{(Euclidean)}, \qquad \star^2=-1 \ \text{(Lorentzian)},
 $$
 
-and both signs were recomputed directly from the definition $(\star F)_{\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ by applying it twice to each of the six basis two-forms. The consequences are the two facts that organise this article.
+and both signs were recomputed directly from the definition $(\star F)_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ by applying it twice to each of the six basis two-forms. The consequences are the two facts that organise this article.
 
 - **Euclidean.** Because $\star^2=+1$, the projectors $\tfrac12(1\pm\star)$ split the two-forms into a **self-dual** three-dimensional half and an **anti-self-dual** three-dimensional half, both real. The condition $F=\pm\star F$ is a real, first-order, non-trivial condition. In the component description with $F_{4k}=E_{\imath}$ and $F_{j\imath}=\epsilon_{j\imath l}B_l$ it reads simply
 $$
@@ -164,7 +164,7 @@ On the Euclidean slice the self-duality condition is
 $$
 F_{\imath\jmath}=\pm\,\star F_{\imath\jmath},
 \qquad
-\star F_{\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},
+\star F_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},
 $$
 
 with $\star^2=+1$. It is a first-order differential equation for the connection, and in the component description it reads $\vec B=\pm\vec E$ (verified exactly on a generic Euclidean field strength, as recorded above). Its value is that it does two things at once: it implies the equation of motion, and it saturates the action bound in a topological sector.

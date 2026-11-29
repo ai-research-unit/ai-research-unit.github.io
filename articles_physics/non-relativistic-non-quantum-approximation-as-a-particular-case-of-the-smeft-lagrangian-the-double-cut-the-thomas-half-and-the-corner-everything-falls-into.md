@@ -92,7 +92,7 @@ $$
 |---|---|---|
 | a four-component spinor, rows $13$–$24$ and $30$–$38$ | **one component**, the large one | the small component, hence the antiparticle |
 | four curvatures, rows $1$–$4$ | **one electrostatic term**, $\tfrac12(\nabla A_0)^{2}$ | $\mathbf A$, hence the magnetic field as a dynamical object and all radiation |
-| the loop sum, $\sum_n\hbar^{n}\mathcal L_n$ | **struck** | $a_e$, the running, the Lamb shift, $h\to\gamma\gamma$ |
+| the loop sum, $\sum_{n}\varepsilon_{n}\sum_{n} \hbar_{n}\mathcal L_n$ | **struck** | $a_e$, the running, the Lamb shift, $h\to\gamma\gamma$ |
 
 **The second collapse needs a qualification, and the qualification is the difference between two uses of a magnetic field.** The corner has **no dynamical magnetic field**: there is no $\mathbf A$ to vary, no $\nabla\times\mathbf A$ to propagate, and no radiation. **The corner does have a prescribed one** — $\vec B$ is an induction the spin couples to through $-\vec\mu\cdot\vec B$ — and that is what Larmor precession, the Einstein–de Haas effect and the gyromagnetic factor are computed against. **A field that is prescribed is not a field that propagates**, and the corpus is entitled to both sentences.
 

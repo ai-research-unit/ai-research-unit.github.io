@@ -51,7 +51,7 @@ $\zeta$ multiplies a written row and cancels from every observable. $\theta_4$ m
 
 | row | structure | constants | warrant |
 |---|---|---|---|
-| $12$ | $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$ | $2$ | declined |
+| $12$ | $\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ | $2$ | declined |
 | $13$ | $c\,\operatorname{tr}\Xi$ | $1$ | forced to zero by the vacuum |
 | $14$–$16$ | the three cubics | $3$ | declared |
 | $17$ | $\lambda_{5}\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ | $1$ | declared |

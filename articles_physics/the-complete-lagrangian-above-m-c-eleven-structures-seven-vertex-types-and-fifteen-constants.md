@@ -36,8 +36,8 @@ $$
 \underbrace{{}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}}_{7}
 \underbrace{{}-\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}}_{8}
 \underbrace{{}-\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}}_{9}\\[3pt]
-&{}\underbrace{{}+y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+\text{h.c.}}_{10}
-\underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}}_{11}\\[3pt]
+&{}\underbrace{{}+\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+\text{h.c.}}_{10}
+\underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}}_{11}\\[3pt]
 &{}\underbrace{-\frac{1}{2\zeta}\sum_{a}\bigl(\partial_{\imath}A_{a,\imath}\bigr)^{2}}_{\mathrm{gf}}
 \underbrace{{}-\sum_{a}\partial_{\imath}\bar c_{a}D_{\imath}c_{a}}_{\mathrm{gh}}
 \underbrace{{}+\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}}_{\theta_{4}},
@@ -72,7 +72,7 @@ $$
 |---|---|---|---|
 | $AAA$ | $1$ | $g_{4}$ | $80$ nonzero brackets of $105$ pairs |
 | $AAAA$ | $1$ | $g_{4}^{2}$ | $120$ symmetric pairs |
-| $\bar\xi A\xi$ | $2$ | $g_{4}$ | one $\gamma^{\imath}$, $15$ generators, two blocks |
+| $\bar\xi A\xi$ | $2$ | $g_{4}$ | one $\gamma_{\imath}$, $15$ generators, two blocks |
 | $A\Xi\Xi$ | $3$ | $g_{4}$ | $15$ |
 | $AA\Xi\Xi$ | $3$ | $g_{4}^{2}$ | $120$ symmetric pairs |
 | $\Xi\Xi\Xi\Xi$ | $6$–$9$ | $6$ | four monomials |
@@ -83,7 +83,7 @@ $$
 **Row $1$ carries both gauge vertices, and the ratio of their strengths is fixed.** Expanding the curvature,
 
 $$
-\tfrac14\operatorname{tr}F_{\imath\jmath}F^{\imath\jmath}
+\tfrac14\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}
 =\underbrace{\tfrac14\operatorname{tr}(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath})^{2}}_{\text{propagator}}
 +\underbrace{\tfrac12g_{4}\operatorname{tr}\bigl(\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}\bigr)[A^{\imath},A^{\jmath}]}_{AAA}
 +\underbrace{\tfrac14g_{4}^{2}\operatorname{tr}[A_{\imath},A_{\jmath}][A^{\imath},A^{\jmath}]}_{AAAA}.
@@ -91,7 +91,7 @@ $$
 
 **The triple vertex is one Lorentz structure and the count of nonzero structure constants.** $\mathrm{SU}(4)$ has $\binom{15}{2}=105$ pairs and **eighty of them do not commute**; the other twenty-five do. **The quartic is the square of the commutator**, so it exists because the triple does and its strength is fixed once the triple's is. **A theory with no triple vertex has no quartic one**, which is why the abelian factor below $M_{\mathrm{VR}}$ has neither.
 
-**Row $2$ carries one gamma structure, and hence one vertex shape.** At dimension four the fermion bilinear can carry $\gamma^{\imath}$ and nothing else; the Pauli term is dimension five and belongs to the tower the census cuts off. **So the vertex is $\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f}$ with $f$ summed and the copy index absent.**
+**Row $2$ carries one gamma structure, and hence one vertex shape.** At dimension four the fermion bilinear can carry $\gamma_{\imath}$ and nothing else; the Pauli term is dimension five and belongs to the tower the census cuts off. **So the vertex is $\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f}$ with $f$ summed and the copy index absent.**
 
 **Row $3$ produces two mixed vertices, and their realisations carry one generator index and two.**
 

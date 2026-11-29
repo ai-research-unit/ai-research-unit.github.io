@@ -12,9 +12,9 @@ Three findings, and the numbers are given below.
 
 **The transport fails, and by leg lengths.** On a diagonal frame with leg scales $(1.07,1.03,0.97,1.05)$ the ratio $\Pi/T$ takes values of modulus between $1.10$ and $1.65$; on a general non-diagonal frame the modulus ranges from $0.43$ to $1.94$, with two entries falling below unity. The ratio is not constant because $\Pi$ and $T$ depend on the legs differently, and the spread grows with the leg scales.
 
-**The trace is the diagnostic.** $\sum_{\imath\jmath}G^{\imath\jmath}\Pi_{\imath\jmath}=2W$ in all three frames, independent of the frame, while the metric stress is traceless for any antisymmetric $F$ whatever the frame. An object whose $g$-trace is twice the energy density is not the electromagnetic stress; the departure is the leg-length factor, and it is invisible in the flat frame because there the legs are units.
+**The trace is the diagnostic.** $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath} G_{\imath,\jmath}\Pi_{\imath\jmath}=2W$ in all three frames, independent of the frame, while the metric stress is traceless for any antisymmetric $F$ whatever the frame. An object whose $g$-trace is twice the energy density is not the electromagnetic stress; the departure is the leg-length factor, and it is invisible in the flat frame because there the legs are units.
 
-**What survives.** The covariant statement survives, and it is the metric formula $T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14 g_{\imath\jmath}F_{ab}F^{ab}$, which needs $G$ and therefore lives in the frame's frame-measure and not in one algebra element. And the physics survives in a form worth stating: the electromagnetic stress is not a perfect fluid at all — it is a null dust with stress along the propagation direction and none across it — so the radiation equation of state $p=\rho/3$ is the isotropic average and not the local stress.
+**What survives.** The covariant statement survives, and it is the metric formula $T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14 g_{\imath\jmath}\sum_{a,b}\varepsilon_{a}\varepsilon_{b}F_{a,b} F_{a,b}$, which needs $G$ and therefore lives in the frame's frame-measure and not in one algebra element. And the physics survives in a form worth stating: the electromagnetic stress is not a perfect fluid at all — it is a null dust with stress along the propagation direction and none across it — so the radiation equation of state $p=\rho/3$ is the isotropic average and not the local stress.
 
 ## Conventions
 
@@ -79,7 +79,7 @@ Now replace the units by the frame's legs, $e_{\imath}\mapsto\tilde E_{\Phi,\ima
 
 **Three frames were used**, all with the same field $\tilde F$:
 
-| frame | Gram matrix | $\max\lvert\Pi-\Pi^{\mathsf T}\rvert$ | ratio $\Pi/T$ range | $\sum G^{\imath\jmath}\Pi_{\imath\jmath}$ | $\sum G^{\imath\jmath}T_{\imath\jmath}$ |
+| frame | Gram matrix | $\max\lvert\Pi-\Pi^{\mathsf T}\rvert$ | ratio $\Pi/T$ range | $\sum \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{\imath,\jmath} \Pi_{\imath,\jmath}$ | $\sum \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{\imath,\jmath} T_{\imath,\jmath}$ |
 | --- | --- | --- | --- | --- | --- |
 | flat | $\digamma_{\mathrm{met}}$ | $1.38$ | exactly $\pm1$ | $+1.84$ | $0$ |
 | diagonal, legs $1.07,1.03,0.97,1.05$ | diagonal | $1.55$ | $\lvert r\rvert\in[1.10,\,1.65]$ | $+1.84$ | $0$ |
@@ -104,7 +104,7 @@ whereas the stress involves the inverse metric and is not. The frame's legs are 
 **The repair, and it is not algebraic.** The object that transports is
 
 $$
-T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14\,g_{\imath\jmath}\,F_{ab}F^{ab},
+T_{\imath\jmath}=F_{\imath a}F_{\jmath}{}^{a}-\tfrac14\,g_{\imath\jmath}\,\sum_{a,b}\varepsilon_{a}\varepsilon_{b}F_{a,b} F_{a,b},
 $$
 
 which is traceless identically — for any antisymmetric $F$, in any frame — and reduces to the corpus's bilinear on the orthonormal frame up to the sign pattern. It needs $G_{\imath\jmath}$ for the contractions, so it is a metric formula written in the frame's letters and not a single element's scalar part. The passage from the corpus's bilinear to it is the passage from one algebra element to a frame, which is the same passage that the count $10>8$ forces on the source in general.

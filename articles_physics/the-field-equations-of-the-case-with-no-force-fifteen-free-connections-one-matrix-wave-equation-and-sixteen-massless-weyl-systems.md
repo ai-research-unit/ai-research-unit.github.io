@@ -20,7 +20,7 @@ $$
 
 **Varying the collapsed expression is where the simplification pays.** Above VR the general case varies three things and each variation returns a sum of terms; at $g_{4}=0$ two of the three sums are single terms.
 
-**The connection.** No term in the whole expression mentions $A$ except $-\tfrac14F_{\imath\jmath}F^{\imath\jmath}$ with $F=\mathrm{d}A$. **So the variation is the free one and it is the same for all fifteen labels**:
+**The connection.** No term in the whole expression mentions $A$ except $-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$ with $F=\mathrm{d}A$. **So the variation is the free one and it is the same for all fifteen labels**:
 
 $$
 \frac{\delta S}{\delta A_{a,\jmath}}=-\partial_{\imath}F_{a}^{\imath\jmath},
@@ -54,7 +54,7 @@ $$
 $$
 \partial_{\imath}F_{a}^{\imath\jmath}=0
 \qquad\Longleftrightarrow\qquad
-\Box A_{a}^{\jmath}-\partial^{\jmath}\bigl(\partial\!\cdot\!A_{a}\bigr)=0 ,
+\Box A_{a}^{\jmath}-\partial_{\jmath}\bigl(\partial\!\cdot\!A_{a}\bigr)=0 ,
 \qquad a=1,\dots,15 .
 $$
 
@@ -86,7 +86,7 @@ $$
 
 **Second, the fifteen are exactly degenerate.** Nothing in the equation refers to $a$, so a solution of the prototype is a solution fifteen times over; **the degeneracy is not approximate and it is not broken by any coefficient**, because the only coefficient that ever distinguished the labels is the one that has been set to zero.
 
-**Third, there is no third polarisation, and therefore no Proca equation.** A massive vector equation would be $\partial_{\imath}F^{\imath\jmath}=M^{2}A^{\jmath}$, and its content is that the longitudinal part is *not* pure gauge: it becomes a mode. **At $g_{4}=0$ the longitudinal part is exactly a gauge direction, so the equation has two polarisations and no mass**, and that is a statement about the solution space rather than about a coefficient. **A mass term could only be added by breaking the very redundancy that makes the mode absent** — the invariance computation is done in [the action article](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html) and gives $A_{\imath}A^{\imath}\mapsto A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$, which is not invariant.
+**Third, there is no third polarisation, and therefore no Proca equation.** A massive vector equation would be $\partial_{\imath}F^{\imath\jmath}=M^{2}A_{\jmath}$, and its content is that the longitudinal part is *not* pure gauge: it becomes a mode. **At $g_{4}=0$ the longitudinal part is exactly a gauge direction, so the equation has two polarisations and no mass**, and that is a statement about the solution space rather than about a coefficient. **A mass term could only be added by breaking the very redundancy that makes the mode absent** — the invariance computation is done in [the action article](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html) and gives $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\mapsto A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$, which is not invariant.
 
 **Two auxiliary terms do not touch the equation.** $\zeta$ enters only through the fixing, which selects a representative of each orbit and no physical solution; **$\theta_{4}$ multiplies a total derivative and therefore contributes nothing to any variation.** Neither appears above, and neither can, **so the equation is the same for every $\zeta$ and every $\theta_{4}$** — a check that the auxiliary account of the action article really is auxiliary.
 
@@ -182,7 +182,7 @@ $$
 
 **The scalar alone.** Take $\xi=0$ and solve the matrix wave equation for $\Xi$. **This is exact, and it is a genuinely nonlinear problem** with the invariant trace direction as its only closed reduction.
 
-**The fermions in a prescribed $\Xi$.** Take $\Xi$ a fixed solution of the scalar equation and solve $\bigl(i\partial\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$. **Exact for that $\Xi$, but not a solution of the coupled system**, because $\xi\ne0$ puts a fermion bilinear into the scalar equation — the variation of $\mathcal{L}_{Y}$ with respect to $\Xi$ is that bilinear, $y_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$ on the traceless part and $y'_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}$ on the trace, **which is a source and not a coefficient.**
+**The fermions in a prescribed $\Xi$.** Take $\Xi$ a fixed solution of the scalar equation and solve $\bigl(i\partial\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$. **Exact for that $\Xi$, but not a solution of the coupled system**, because $\xi\ne0$ puts a fermion bilinear into the scalar equation — the variation of $\mathcal{L}_{Y}$ with respect to $\Xi$ is that bilinear, $y_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ on the traceless part and $y'_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ on the trace, **which is a source and not a coefficient.**
 
 **The coupled system.** No closed-form family is known and none is claimed. **What one can say exactly is that the back-reaction is bilinear**, so the coupled system is a scalar equation with a quadratic fermion source, and any perturbative treatment is an expansion in the Yukawa numbers rather than in the coupling — **the coupling is gone, and the small parameter has changed.**
 

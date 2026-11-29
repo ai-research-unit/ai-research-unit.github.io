@@ -31,7 +31,7 @@ $$
 | # | Invariant piece | What it is | Rows in the forty-seven |
 |---|---|---|---|
 | A | $-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$ | the gluon curvature | $1$ |
-| B | $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}$ | the electroweak curvatures | $3$ |
+| B | $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}$ | the electroweak curvatures | $3$ |
 | C | $-\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ | the scalar | $8$ |
 | D | $i\bar\psi\slashed{D}\psi$ over twelve species | the fermion kinetic term | $17$ |
 | E | $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
@@ -99,7 +99,7 @@ $$
 
 ## The Two Rows With No Ancestor Term
 
-**A vector mass is not an invariant.** A term $M_V^2V_\mu V^\mu$ with a fixed $M_V$ is not invariant under the gauge transformation that the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $g^2v^2/4$ and $(g^2+g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
+**A vector mass is not an invariant.** A term $M_V^2V_\mu V_\mu$ with a fixed $M_V$ is not invariant under the gauge transformation that the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $g^2v^2/4$ and $(g^2+g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
 
 **So the ancestor is the vacuum and not a term.** This is the precise content of the phrase *Proca as the representative of the condensate*: the two rows are the only ones whose existence depends on the value of the scalar field rather than on the field content and the symmetries. [The Two Vector Masses](the-two-vector-masses-proca-as-the-representative-of-the-condensate.html) makes the same point from the Proca side.
 
@@ -107,7 +107,7 @@ $$
 
 ## The Three Goldstones
 
-**Where they are, in the general gauge.** Expanding around a general direction, $H=(G^+/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G^+W^{-\mu}$ and $M_Z\partial_\mu G^0Z^\mu$. Those mixing terms are what the longitudinal polarisation is made of.
+**Where they are, in the general gauge.** Expanding around a general direction, $H=(G^+/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G^+W^{-\mu}$ and $M_Z\partial_\mu G^0Z_\mu$. Those mixing terms are what the longitudinal polarisation is made of.
 
 **Where they are, in unitary gauge.** The choice $G^\pm=G^0=0$ removes them and the mixing terms with them. The three fields leave the content and their degrees of freedom appear as the third polarisation of $W^+$, $W^-$ and $Z$. Nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
 
@@ -138,7 +138,7 @@ $$
 **The couplings that are not masses.** The two $hVV$ rows are fixed by the same expansion:
 
 $$
-\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W^+_\mu W^{-\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z^\mu ,
+\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W^+_\mu W^{-\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
 $$
 
 so the coefficient of $hW^+W^-$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.

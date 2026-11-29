@@ -6,7 +6,7 @@
 
 **Why the question is worth a separate article.** The action article argues that the exact functional is missing and that its missing pieces are the frame-letter variation and the boundary term. That argument would be worth little if the functional's *ingredients* were also missing, because then the gap would be open-ended. They are not. Power counting is a finite procedure, and it terminates at a list that can be read off. So the gap has a shape and a size, and this article is where the size is computed.
 
-**The premise, and it is the whole of the input.** The Gram matrix is the metric, and the metric is dimensionless in the units where it multiplies $dx^{\imath}dx^{\jmath}$ with the coordinate differentials carrying length. So the frame is dimensionless, $\partial_{\imath}$ carries one unit of dimension, and every operator's dimension is the number of derivatives it contains plus the dimensions of its fields. Nothing about the algebra enters that counting. This is the reason the counting is worth doing: it is the one part of the problem that does not depend on which letters the theory is written in.
+**The premise, and it is the whole of the input.** The Gram matrix is the metric, and the metric is dimensionless in the units where it multiplies $dx_{\imath}dx_{\jmath}$ with the coordinate differentials carrying length. So the frame is dimensionless, $\partial_{\imath}$ carries one unit of dimension, and every operator's dimension is the number of derivatives it contains plus the dimensions of its fields. Nothing about the algebra enters that counting. This is the reason the counting is worth doing: it is the one part of the problem that does not depend on which letters the theory is written in.
 
 ## The Menu at Dimension Four
 
@@ -18,14 +18,14 @@ An action is a sum of terms of dimension four, each multiplied by a coupling wit
 | $\phi^{\dagger}\phi$ (mass) | 0 | scalar bilinear | the scalar sector |
 | $\phi^{4}$ | 0 | scalar quartic | the scalar sector |
 | $(\bar\psi\psi)^{2}$ | 0 | fermion quartic | contact terms |
-| $\bar\psi\,\gamma^{\imath}D_{\imath}\psi$ | 1 | fermion kinetic | the Dirac sector |
+| $\bar\psi\,\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}\psi$ | 1 | fermion kinetic | the Dirac sector |
 | $\bar\psi\psi\,\phi$ | 0 | Yukawa | the mass terms |
 | $D_{\imath}\phi\,D^{\imath}\phi^{\dagger}$ | 2 | scalar kinetic | the scalar sector |
-| $F_{\imath\jmath}F^{\imath\jmath}$ | 2 | gauge kinetic | the Maxwell sector |
+| $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$ | 2 | gauge kinetic | the Maxwell sector |
 | $\xi\,R\,\phi^{\dagger}\phi$ | 2 | conformal coupling | needs $R$ |
 | $R$ | 2 | gravitational kinetic | the trace of the squared Dirac operator |
 | $R^{2}$ | 4 | curvature squared | two curvatures multiplied |
-| $R_{\imath\jmath}R^{\imath\jmath}$ | 4 | Ricci squared | two curvatures multiplied |
+| $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}$ | 4 | Ricci squared | two curvatures multiplied |
 | $R_{\imath\jmath k l}R^{\imath\jmath k l}$ | 4 | Riemann squared | two curvatures multiplied |
 
 Thirteen entries, and the table is complete for this field content: the symmetries of the curvature tensor, the antisymmetry of the field strength, and the requirement that the term be a scalar exhaust the possibilities at each derivative order. Nothing in the algebra's multiplication table appears as a restriction, and nothing in it appears as a permission either — the list is the same list any framework would write.
@@ -43,13 +43,13 @@ $$
 with $C$ the trace-free part. Squaring gives the algebraic identity
 
 $$
-C^{2}=R_{\imath\jmath k l}R^{\imath\jmath k l}-2R_{\imath\jmath}R^{\imath\jmath}+\tfrac{1}{3}R^{2},
+C^{2}=R_{\imath\jmath k l}R^{\imath\jmath k l}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac{1}{3}R^{2},
 $$
 
 and hence the Gauss–Bonnet combination
 
 $$
-\mathrm{GB}=R_{\imath\jmath k l}R^{\imath\jmath k l}-4R_{\imath\jmath}R^{\imath\jmath}+R^{2}=C^{2}-2R_{\imath\jmath}R^{\imath\jmath}+\tfrac{2}{3}R^{2}.
+\mathrm{GB}=R_{\imath\jmath k l}R^{\imath\jmath k l}-4\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+R^{2}=C^{2}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac{2}{3}R^{2}.
 $$
 
 **Both identities were verified exactly, not to a tolerance.** The metric chosen is the one family that carries all four invariants at once, Schwarzschild–de Sitter,
@@ -61,17 +61,17 @@ $$
 and the computation was done symbolically in $M$, $L$, $r$ and $\theta$, so the result holds for every value of the parameters and not at a point. The four invariants come out in closed form:
 
 $$
-R^{2}=\frac{144}{L^{4}},\qquad R_{\imath\jmath}R^{\imath\jmath}=\frac{36}{L^{4}},\qquad R_{\imath\jmath k l}R^{\imath\jmath k l}=\frac{48M^{2}}{r^{6}}+\frac{24}{L^{4}},\qquad C^{2}=\frac{48M^{2}}{r^{6}},
+R^{2}=\frac{144}{L^{4}},\qquad \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=\frac{36}{L^{4}},\qquad R_{\imath\jmath k l}R^{\imath\jmath k l}=\frac{48M^{2}}{r^{6}}+\frac{24}{L^{4}},\qquad C^{2}=\frac{48M^{2}}{r^{6}},
 $$
 
 and substituting them makes both identities vanish identically: the first because $\frac{48M^{2}}{r^{6}}+\frac{24}{L^{4}}-\frac{72}{L^{4}}+\frac{48}{L^{4}}=\frac{48M^{2}}{r^{6}}$, the second because $-\frac{144}{L^{4}}+\frac{144}{L^{4}}=0$.
 
-**The two limiting cases are the two checks that were made before this one, and they are weaker.** With $M\to0$ the metric is de Sitter space, $C^{2}=0$ and the trace-free part vanishes because de Sitter is conformally flat; with $L\to\infty$ it is Schwarzschild, $R=0$ and $R_{\imath\jmath}R^{\imath\jmath}=0$, and the whole of the Gauss–Bonnet density is the trace-free square $48M^{2}/r^{6}$. A check in either limit tests one identity against one vanishing invariant; the Schwarzschild–de Sitter computation tests both against four non-vanishing ones at once.
+**The two limiting cases are the two checks that were made before this one, and they are weaker.** With $M\to0$ the metric is de Sitter space, $C^{2}=0$ and the trace-free part vanishes because de Sitter is conformally flat; with $L\to\infty$ it is Schwarzschild, $R=0$ and $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=0$, and the whole of the Gauss–Bonnet density is the trace-free square $48M^{2}/r^{6}$. A check in either limit tests one identity against one vanishing invariant; the Schwarzschild–de Sitter computation tests both against four non-vanishing ones at once.
 
 **What that trims.** The Gauss–Bonnet density is a total derivative in four dimensions — the Gauss–Bonnet theorem, quoted, not re-derived here — so of the three curvature squares only two combinations carry dynamics. The four-derivative gravitational menu is therefore
 
 $$
-\{R^{2},\;R_{\imath\jmath}R^{\imath\jmath}\},
+\{R^{2},\;\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\},
 $$
 
 with $R_{\imath\jmath k l}R^{\imath\jmath k l}$ fixed by the total derivative and the Euler density. In five dimensions the count changes and the third entry returns; in four, two is the number.
@@ -93,7 +93,7 @@ The action article states the point and this one repeats it because the list abo
 Lovelock's theorem leaves two constants at second order and the two curvature squares at fourth order. Written out, the gravitational action of this framework is
 
 $$
-S=\int d^{4}x\sqrt{|\det G|}\left[\frac{1}{16\pi G}\left(R-2\Lambda\right)+\alpha R^{2}+\beta R_{\imath\jmath}R^{\imath\jmath}\right],
+S=\int d^{4}x\sqrt{|\det G|}\left[\frac{1}{16\pi G}\left(R-2\Lambda\right)+\alpha R^{2}+\beta \sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\right],
 $$
 
 with three numbers that the corpus does not fix: $\Lambda$, $\alpha$, $\beta$.
@@ -116,13 +116,13 @@ The curvature squares are suppressed relative to $R$ by two powers of the ratio 
 
 **Three items, and they are small ones.** First, the count above is for the field content the corpus has; adding a right-handed neutrino, an axion, or a second doublet lengthens the table, and the lengthening is mechanical. Second, the suppression argument needs the matching calculation that connects $\alpha$ and $\beta$ at $M_{\mathrm{VR}}$ to their low-energy values, and the corpus has no matching. Third, the cosmological constant's value is measured and unexplained, which is the same position every framework occupies.
 
-**One item that is not small.** The frame-letter form of $R^{2}$ and $R_{\imath\jmath}R^{\imath\jmath}$ has the same defect as the frame-letter form of $R$: the two-derivative term's variation is owed, and the four-derivative terms' variations are owed twice over, because each curvature already carries two derivatives of the frame. If the exact functional is out of reach, the curvature squares are further out.
+**One item that is not small.** The frame-letter form of $R^{2}$ and $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}$ has the same defect as the frame-letter form of $R$: the two-derivative term's variation is owed, and the four-derivative terms' variations are owed twice over, because each curvature already carries two derivatives of the frame. If the exact functional is out of reach, the curvature squares are further out.
 
 ## Summary
 
 The frame is dimensionless, so the operator menu at dimension four is finite and enumerable: thirteen entries for the corpus's field content, from the cosmological constant to the three curvature squares.
 
-The three curvature squares are not independent in four dimensions. The decomposition of the curvature into trace-free and trace parts gives $C^{2}=R_{\imath\jmath k l}R^{\imath\jmath k l}-2R_{\imath\jmath}R^{\imath\jmath}+\tfrac13R^{2}$ and $\mathrm{GB}=C^{2}-2R_{\imath\jmath}R^{\imath\jmath}+\tfrac23R^{2}$, both verified exactly on Schwarzschild–de Sitter, where the four invariants are $R^{2}=144/L^{4}$, $R_{\imath\jmath}R^{\imath\jmath}=36/L^{4}$, $R_{\imath\jmath k l}R^{\imath\jmath k l}=48M^{2}/r^{6}+24/L^{4}$ and $C^{2}=48M^{2}/r^{6}$, so that both identities cancel term by term. Since the Gauss–Bonnet density is a total derivative in four dimensions, two combinations carry dynamics and the four-derivative gravitational menu is $\{R^{2},R_{\imath\jmath}R^{\imath\jmath}\}$.
+The three curvature squares are not independent in four dimensions. The decomposition of the curvature into trace-free and trace parts gives $C^{2}=R_{\imath\jmath k l}R^{\imath\jmath k l}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac13R^{2}$ and $\mathrm{GB}=C^{2}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac23R^{2}$, both verified exactly on Schwarzschild–de Sitter, where the four invariants are $R^{2}=144/L^{4}$, $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=36/L^{4}$, $R_{\imath\jmath k l}R^{\imath\jmath k l}=48M^{2}/r^{6}+24/L^{4}$ and $C^{2}=48M^{2}/r^{6}$, so that both identities cancel term by term. Since the Gauss–Bonnet density is a total derivative in four dimensions, two combinations carry dynamics and the four-derivative gravitational menu is $\{R^{2},\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}\}$.
 
 Nothing in the menu is unwritable in the algebra's operations, and nothing in the algebra selects it. That is the correct reading: the algebra is not asked to count derivatives, because no algebra is, and the list it must write is finite. What the list costs is three coefficients — $\Lambda$, $\alpha$, $\beta$ — of which the corpus calibrates none and constrains one through the Newtonian limit.
 

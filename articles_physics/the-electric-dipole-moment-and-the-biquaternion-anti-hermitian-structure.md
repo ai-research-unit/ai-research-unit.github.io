@@ -157,7 +157,7 @@ $$
 **The weight and the contraction form.** The dual has a second writing, as a sum over the pair with the weight of *Frame and Metric Conventions*,
 
 $$
-\mathcal{D}\bigl(\mathcal{G}_{\imath\jmath}\bigr)=\frac{1}{2}\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\,\varepsilon_\rho\varepsilon_\sigma\,\mathcal{G}_{\rho\sigma},
+\mathcal{D}\bigl(\mathcal{G}_{\imath\jmath}\bigr)=\frac{1}{2}\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}\,\varepsilon_\rho\varepsilon_\sigma\,\mathcal{G}_{\rho\sigma},
 $$
 
 and the two weights are what make the two writings agree; the sum was checked against the composition on all twelve ordered pairs. Dropping them gives the plain contraction, which is a different map: it takes the bare electric bivector to plus the rotation and the rotation to plus the bare electric bivector,
@@ -505,7 +505,7 @@ exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-H
 | the chirality basis operator | The corpus's right multiplication by $-i\vec e_z$ (*Special Element Conventions*); an involution, Hermitian |
 | $\mathcal{G}_{0k}:\ Q\mapsto i\vec e_{\imath} Q\vec e_z$; $\mathcal{G}_{ij}:\ Q\mapsto i\vec e_{\imath} Q$ | The six bivectors; $k$ is the index complementary to the spatial pair $(i,j)$ |
 | $\mathcal{O}_{0k}:\ Q\mapsto-\vec e_{\imath} Q$; $\mathcal{O}_{ij}:\ Q\mapsto\vec e_{\imath} Q\vec e_z$ | The six EDM insertions; each is the bivector of its pair composed with the chirality basis operator |
-| $\mathcal{D}$ | The Hodge dual on the insertions; $\mathcal{D}(\mathcal{G}_{0k})=+\mathcal{G}_{k\imath}$, $\mathcal{D}(\mathcal{G}_{k\imath})=-\mathcal{G}_{0k}$, $\mathcal{D}^{2}=-1$, and $\mathcal{D}(\mathcal{G}_{\imath\jmath})=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\mathcal{G}_{\rho\sigma}$ |
+| $\mathcal{D}$ | The Hodge dual on the insertions; $\mathcal{D}(\mathcal{G}_{0k})=+\mathcal{G}_{k\imath}$, $\mathcal{D}(\mathcal{G}_{k\imath})=-\mathcal{G}_{0k}$, $\mathcal{D}^{2}=-1$, and $\mathcal{D}(\mathcal{G}_{\imath\jmath})=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\mathcal{G}_{\rho\sigma}$ |
 | $\mathcal{O}_{\imath\jmath}=i\,\mathcal{D}(\mathcal{G}_{\imath\jmath})$ | The EDM insertion as $i$ times the dual of the bivector; on the timelike pair, $i\,(i\vec e_{\imath})=-\vec e_{\imath}$ |
 | $\varepsilon_\rho$ | The plain weight of *Frame and Metric Conventions*; with $\varepsilon=(1,-1,-1,-1)$, $\varepsilon_0=+1$ and $\varepsilon_{\imath}=-1$ |
 | $F_{0i}=E_i$, $F_{ij}=-\epsilon_{\imath\jmath\ell}B_{\imath}$ | The field strength components |

@@ -50,7 +50,7 @@ $$
 **Case 4, $v/c\to0$ alone.** The general fermion row, with the antiparticle integrated out and the coefficients matched.
 
 $$
-\mathcal L_4=\mathcal L_{\mathrm{NRQED}}=\psi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}+c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B+c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\psi-\tfrac14F_{\mu\nu}F^{\mu\nu}
+\mathcal L_4=\mathcal L_{\mathrm{NRQED}}=\psi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}+c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B+c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\psi-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}
 $$
 
 **Case 5, $\hbar\to0$ and $\partial S$ large.** The density becomes a phase on one path; the Lagrangian survives only through its extremal value.
@@ -62,7 +62,7 @@ $$
 **Case 6, $p/\Lambda\to0$.** The tower is deleted and the heavy field is replaced by its contact term.
 
 $$
-\mathcal L_6=\mathcal L^{(4)}+\sum_{d\ge5}\frac{C_i}{\Lambda^{d-4}}\mathcal O_i\;\xrightarrow{\ p/\Lambda\to0\ }\;\mathcal L^{(4)},\qquad \mathcal L\supset-\frac{G_F}{\sqrt2}\bigl(\bar\psi\gamma^\mu(1-\gamma_5)\psi\bigr)\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr)
+\mathcal L_6=\mathcal L^{(4)}+\sum_{d\ge5}\frac{C_i}{\Lambda^{d-4}}\mathcal O_i\;\xrightarrow{\ p/\Lambda\to0\ }\;\mathcal L^{(4)},\qquad \mathcal L\supset-\frac{G_F}{\sqrt2}\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr)\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr)
 $$
 
 **Case 7, $1/N\to0$ and small gradients.** The amplitude–phase split is exact and the quantum-potential term is the only thing dropped.

@@ -36,7 +36,7 @@ $$
 
 $$
 \begin{aligned}
-\mathcal{L}_{\mathrm{conn}}&={}-\tfrac14\,F_{\imath\jmath}F^{\imath\jmath},
+\mathcal{L}_{\mathrm{conn}}&={}-\tfrac14\,\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},
 \qquad F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}
 &&\text{one prototype connection}\\[2pt]
 \mathcal{L}_{\mathrm{Weyl}}&={}\bar\xi\,\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}\Bigr)\xi
@@ -45,9 +45,9 @@ $$
 -\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 -\sum_{k=1}^{4}\lambda_{k}\,\mathcal{O}_{k}(\Xi)
 &&6\ \text{constants}\\[2pt]
-\mathcal{L}_{Y}&={}y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}
+\mathcal{L}_{Y}&={}\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}
 &&8\ \text{constants}\\[2pt]
-\mathcal{L}_{\mathrm{gf}}&={}-\frac{1}{2\zeta}\bigl(\partial_{\imath}A^{\imath}\bigr)^{2}
+\mathcal{L}_{\mathrm{gf}}&={}-\frac{1}{2\zeta}\bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} A_{\imath}\bigr)^{2}
 &&\text{auxiliary}\\[2pt]
 \mathcal{L}_{\theta_{4}}&={}\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}F_{\imath\jmath}F_{\kappa\lambda}
 &&\text{auxiliary, a total derivative}
@@ -182,23 +182,23 @@ $$
 | row | equation | count | masses |
 |---|---|---|---|
 | $1$ | $\partial_{\imath}F_{a}^{\imath\jmath}=0$ for each $a$ | $15$ | $0$ |
-| $2$ | $i\bar\sigma^{\imath}\partial_{\imath}\xi_{f}=0$ | $16$ | $0$ |
+| $2$ | $i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} \partial_{\imath}\xi_{f}=0$ | $16$ | $0$ |
 | $3$–$5$ | $\bigl(\square+\mu_{\Phi}^{2}\bigr)$ on the traceless part | $15$ | $\mu_{\Phi}^{2}$ |
 | $3$–$5$ | $\bigl(\square+\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)$ on the trace | $1$ | $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ |
 
 **The scalar split is the parent articles' and is unchanged by the value.** With $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ the minimum is at $\Xi=0$, the quadratic form is already diagonal in the trace and traceless parts, and the two eigenvalues are $\mu_{\Phi}^{2}$ fifteen times and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ once — [the two-masses article](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html).
 
-**No vector mass appears, and the reason is invariance rather than choice.** A term $M^{2}\operatorname{tr}A_{\imath}A^{\imath}$ is not invariant under a local $\mathrm{SU}(4)$: the transformation $A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\tfrac{i}{g_{4}}U\partial_{\imath}U^{\dagger}$ turns the quadratic form into something else. **That is why the parent expression prints no such row, and why the census refuses one before this article's move is made.** The fifteen connections are massless above VR at every value of $g_{4}$.
+**No vector mass appears, and the reason is invariance rather than choice.** A term $M^{2}\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is not invariant under a local $\mathrm{SU}(4)$: the transformation $A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\tfrac{i}{g_{4}}U\partial_{\imath}U^{\dagger}$ turns the quadratic form into something else. **That is why the parent expression prints no such row, and why the census refuses one before this article's move is made.** The fifteen connections are massless above VR at every value of $g_{4}$.
 
 **The obvious objection is that abelian invariance might admit a mass, and it does not.** The temptation runs: *after $g_{4}=0$ the local symmetry is abelian, so $A_{a}^{\imath}A_{a,\imath}$ is invariant.* **It is not, and this is worth the computation because the answer is the article's title.**
 
 $$
 A_{\imath}\ \mapsto\ A_{\imath}+\partial_{\imath}\alpha
 \quad\Longrightarrow\quad
-A_{\imath}A^{\imath}\ \mapsto\ A_{\imath}A^{\imath}+2A^{\imath}\partial_{\imath}\alpha+\partial_{\imath}\alpha\,\partial^{\imath}\alpha ,
+\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\ \mapsto\ \sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}+2\sum_{\imath}\varepsilon_{\imath}A_{\imath} \partial_{\imath}\alpha+\partial_{\imath}\alpha\,\partial^{\imath}\alpha ,
 $$
 
-**which is not $A_{\imath}A^{\imath}$.** The change is a total derivative only for the cross term, and the $\partial\alpha\,\partial\alpha$ piece is not a total derivative at all. **So a mass term breaks the abelian redundancy exactly as it breaks the non-abelian one**, and the Proca term is the *unitary-gauge form* of a mass — the gauge has been fixed by hand and the redundancy is gone, not respected.
+**which is not $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$.** The change is a total derivative only for the cross term, and the $\partial\alpha\,\partial\alpha$ piece is not a total derivative at all. **So a mass term breaks the abelian redundancy exactly as it breaks the non-abelian one**, and the Proca term is the *unitary-gauge form* of a mass — the gauge has been fixed by hand and the redundancy is gone, not respected.
 
 **So the correct chain of reasoning is shorter than the tempting one and stronger.** No gauge-invariant vector mass exists in the expression at any value of $g_{4}$; the census refused the row above VR because the invariant is not available, **and the refusal is a statement about index structure rather than about the value of a coupling.** At $g_{4}=0$ the refusal stands for the same reason, one group smaller. **Adding a Proca mass by hand would not be this particular case; it would be a different theory with a longer row list and a broken redundancy**, and it would also be a *below-VR* theory in disguise, since the Proca form is what a condensate produces when it is eaten. **A particular case selects among terms that are present; it cannot create one, and it cannot break a symmetry the expression respects.**
 
@@ -242,7 +242,7 @@ $$
 2. $15=1+2+4+8$ becomes $14=2+4+8$; the four blocks become three.
 3. $7=5+2$: five types carry $g_{4}$, two carry $\lambda$ and $y$.
 4. Eleven rows in, eleven rows out, because no coefficient is $g_{4}$ or $1/v$; the fixing and the ghost pair are auxiliary and lie outside the eleven either way.
-5. No vector mass at any $g_{4}$: $A_{\imath}A^{\imath}\to A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$ under an abelian transformation, so the term is not invariant and the census refuses the row.
+5. No vector mass at any $g_{4}$: $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\to A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$ under an abelian transformation, so the term is not invariant and the census refuses the row.
 6. Sixteen scalars, two masses: $15+1=16$, at $\mu_{\Phi}^{2}$ and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ — the four being $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=4$ on $\Xi\propto\mathbb 1$, with no $\tfrac12$ on $\mu_{2}^{2}$.
 7. $\zeta$ and $\theta_{4}$ unchanged: a value moves no parameter that is not the value.
 8. The local symmetry acts on the connections only, as $[\mathrm{U}(1)]^{15}$; matter retains global $\mathrm{SU}(4)$ and no local action.
@@ -272,7 +272,7 @@ $$
 
 **The five dying types are $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$ and $AA\Xi\Xi$; the two survivors are the scalar quartic and the Yukawa coupling.** So the case is force-free and not free: the scalar matrix still interacts with itself and still masses the fermions, while the fifteen connections lose every vertex, every source and every mass.
 
-**No vector mass appears at any value of $g_{4}$**, because $A_{\imath}A^{\imath}$ is not invariant under an abelian transformation either, so the census's refusal is a statement about index structure and not about a coupling; **and no Maxwell, Dirac or Klein–Gordon equation appears as a physical one either**, the shapes being the two-form's and the names being below-VR particles'.
+**No vector mass appears at any value of $g_{4}$**, because $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is not invariant under an abelian transformation either, so the census's refusal is a statement about index structure and not about a coupling; **and no Maxwell, Dirac or Klein–Gordon equation appears as a physical one either**, the shapes being the two-form's and the names being below-VR particles'.
 
 ## Summary of Notation
 

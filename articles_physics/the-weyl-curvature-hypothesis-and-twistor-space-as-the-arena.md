@@ -50,7 +50,7 @@ $$
 **Second: a single mass has non-zero Weyl curvature, and the invariant is exact.** For Schwarzschild,
 
 $$
-C_{abcd}C^{abcd}=\frac{48M^{2}}{r^{6}}\ \ \text{exactly},
+\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}C_{a,b,c,d} C_{a,b,c,d}=\frac{48M^{2}}{r^{6}}\ \ \text{exactly},
 $$
 
 **checked here by raising all four indices of the computed $C_{abcd}$ numerically**: at $M=1$, $r=5$ the sum comes to $3.072\times10^{-3}$, and $48/5^{6}=3.072\times10^{-3}$. **The tensor is Petrov type D**, so its Weyl spinor has one repeated principal null direction and one non-zero scalar, $\tilde\Xi_{2}$.
@@ -93,7 +93,7 @@ $$
 
 **If twistor space replaces spacetime as the arena, the result is not a reformulation of general relativity; it is a different theory.** That sentence is the reason this material sits in a section of its own. **A theory is its arena plus its fields plus its dynamics**, and a programme that changes the first changes the theory.
 
-**The object.** Twistor space is $T\cong\mathbb{C}^{4}$ with coordinates $Z^{\alpha}=(\omega^{A},\pi_{A'})$ — **two Weyl spinors of opposite chirality**, so $T=S\oplus\bar S$. **Projective twistor space is $\mathbb{PT}=\mathbb{CP}^{3}$**, the space of complex lines, and it carries a Hermitian form of inertia $(2,2)$ whose isometry group $\mathrm{SU}(2,2)$ is a **quadruple cover of the conformal group** $C(1,3)$ of compactified Minkowski space.
+**The object.** Twistor space is $T\cong\mathbb{C}^{4}$ with coordinates $Z_{\alpha}=(\omega^{A},\pi_{A'})$ — **two Weyl spinors of opposite chirality**, so $T=S\oplus\bar S$. **Projective twistor space is $\mathbb{PT}=\mathbb{CP}^{3}$**, the space of complex lines, and it carries a Hermitian form of inertia $(2,2)$ whose isometry group $\mathrm{SU}(2,2)$ is a **quadruple cover of the conformal group** $C(1,3)$ of compactified Minkowski space.
 
 **The correspondence, in one display.** A point of complexified Minkowski space is a $2\times2$ matrix $x_{A\bar A}$, and it defines a line in $\mathbb{PT}$ by the **incidence relation**
 
@@ -149,7 +149,7 @@ $$
 | Friedmann–Lemaître Weyl tensor | all 256 components of $C_{abcd}$, $a(t)$ symbolic | $0$ |
 | Friedmann–Lemaître Ricci tensor | $R_{tt}$ | $-3\ddot a/a\ne0$ |
 | conformal flatness, route one | $g=\lambda^{2}\eta$ | $C_{abcd}\equiv0$ |
-| Schwarzschild Weyl invariant | $C_{abcd}C^{abcd}$ | $48M^{2}/r^{6}$ |
+| Schwarzschild Weyl invariant | $\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}C_{a,b,c,d} C_{a,b,c,d}$ | $48M^{2}/r^{6}$ |
 | the same at $M=1$, $r=5$ | numerical | $3.072\times10^{-3}$ |
 | Schwarzschild Ricci | all components | $0$ |
 | the Weyl spinor's carrier | $\dim_{\mathbb{C}}\mathrm{sym}^{4}S$ | $5$ |
@@ -161,7 +161,7 @@ $$
 
 ## Summary
 
-**The Weyl curvature hypothesis is a boundary condition, and this is a corpus that has no principle for boundary conditions.** It says the gravitational field carried no tidal distortion at the bang, that clumping has raised it since, and that the rise is the arrow of time. **Its two supporting computations are exact**: every Friedmann–Lemaître metric has zero Weyl curvature while remaining curved, and a single mass has $C_{abcd}C^{abcd}=48M^{2}/r^{6}$.
+**The Weyl curvature hypothesis is a boundary condition, and this is a corpus that has no principle for boundary conditions.** It says the gravitational field carried no tidal distortion at the bang, that clumping has raised it since, and that the rise is the arrow of time. **Its two supporting computations are exact**: every Friedmann–Lemaître metric has zero Weyl curvature while remaining curved, and a single mass has $\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}C_{a,b,c,d} C_{a,b,c,d}=48M^{2}/r^{6}$.
 
 **The framework's verdict is a split, and the split is the result.** In the **scale-factor route** every metric is conformally flat, so the hypothesis is true by construction and empty — **the framework in that route has no Weyl curvature to hypothesise about**. In the **frame route** the Weyl tensor is non-zero and is a functional of a frame field the algebra does not generate, so the hypothesis is statable and not derivable. **The framework supplies the carrier, $\mathrm{sym}^{4}S$, and not the value.**
 
@@ -174,11 +174,11 @@ $$
 | symbol | meaning |
 | --- | --- |
 | $C_{abcd}$ | the Weyl tensor, the trace-free part of $R_{abcd}$ |
-| $C_{abcd}C^{abcd}$ | its invariant, $48M^{2}/r^{6}$ for Schwarzschild |
+| $\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}C_{a,b,c,d} C_{a,b,c,d}$ | its invariant, $48M^{2}/r^{6}$ for Schwarzschild |
 | $\lambda$ | the local scale factor of route one, $g=\lambda^{2}\eta$ |
 | $\tilde E_{\Phi,\mu}$ | the frame field of route two, $g_{\mu\nu}=\langle \tilde E_{\Phi,\mu},\tilde E_{\Phi,\nu}\rangle_{\natural}$ |
 | $T\cong\mathbb{C}^{4}$ | twistor space, $S\oplus\bar S$ |
-| $Z^{\alpha}=(\omega^{A},\pi_{A'})$ | a twistor, two Weyl spinors of opposite chirality |
+| $Z_{\alpha}=(\omega^{A},\pi_{A'})$ | a twistor, two Weyl spinors of opposite chirality |
 | $\mathbb{PT}=\mathbb{CP}^{3}$ | projective twistor space |
 | $\omega^{A}=i x^{A}{}_{\bar A}\pi^{\bar A}$ | the incidence relation |
 | $\mathrm{sym}^{4}S$ | the carrier of the Weyl spinor, complex dimension $5$ |

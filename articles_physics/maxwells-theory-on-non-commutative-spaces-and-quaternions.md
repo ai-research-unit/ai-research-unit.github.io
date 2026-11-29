@@ -268,7 +268,7 @@ forms, the printed $T_{4m}$, and the mixed antisymmetry to machine precision.
 Both tensors have **non-zero trace**. For the canonical tensor,
 
 $$
-\boxed{\;T_{\imath}{}_{\imath} = (\vec\kappa\cdot\vec B)\left(\vec E^2-\vec B^2\right) - 2(\vec\kappa\cdot\vec E)(\vec E\cdot\vec B)\;},
+\boxed{\;T_{\imath,\imath} = (\vec\kappa\cdot\vec B)\left(\vec E^2-\vec B^2\right) - 2(\vec\kappa\cdot\vec E)(\vec E\cdot\vec B)\;},
 $$
 
 and for the symmetric tensor the trace is exactly twice this,
@@ -357,7 +357,7 @@ Kruglov's *Maxwell's Theory on Non-Commutative Spaces and Quaternions* re-derive
 | $\vec v=\vec E+i\vec B$ | Riemann–Silberstein vector; the non-linearity is $\vec g\propto\vec\kappa\vec v^2$ |
 | $\mathcal E,\vec P$ | Deformed energy density and momentum density; $P_{\imath}=(\vec P,i\mathcal E)$ |
 | $T_{\mathrm{can},\imath\jmath}$, $T_{\mathrm{sym},\imath\jmath}$ | Canonical (conservative) and symmetric (not conserved on the deformed arena) stress tensors |
-| $T_{\imath}{}_{\imath}$ | Classical trace anomaly, $\propto(\vec\kappa\cdot\vec B)(\vec E^2-\vec B^2)-2(\vec\kappa\cdot\vec E)(\vec E\cdot\vec B)$; doubles for the symmetric tensor |
+| $T_{\imath,\imath}$ | Classical trace anomaly, $\propto(\vec\kappa\cdot\vec B)(\vec E^2-\vec B^2)-2(\vec\kappa\cdot\vec E)(\vec E\cdot\vec B)$; doubles for the symmetric tensor |
 | $\tau_{\imath}=(\tau_{\imath},\tau_4)$, $\tau_4=i\tau_0$ | Pauli matrices realising the quaternion units; $e_4=\tau_0$, $\vec e_{\imath}=i\tau_{\imath}$ |
 | $F=f_{\imath}\tau_{\imath}$, $G=g_m\tau_m$ | Spin-tensor (quaternion) field and correction; $f_{\imath}=D_{\imath}+iB_{\imath}$, $g_m=d_m+ih_m$ |
 

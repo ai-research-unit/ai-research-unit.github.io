@@ -25,21 +25,21 @@ $$
 \mathcal{L}={}&
 \underbrace{-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}}_{1}
 \underbrace{{}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}}_{4}
-\underbrace{{}-\tfrac14B_{\mu\nu}B^{\mu\nu}}_{2,\;3}\\[3pt]
-&{}+\underbrace{\tfrac12\,\partial_\mu h\,\partial^\mu h}_{5}
+\underbrace{{}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}}_{2,\;3}\\[3pt]
+&{}+\underbrace{\tfrac12\,\partial_\mu h\,\partial_\mu h}_{5}
 \underbrace{{}-\tfrac12m_h^2h^2}_{6}
 \underbrace{{}-\frac{m_h^2}{2v}h^3}_{11}
 \underbrace{{}-\frac{m_h^2}{8v^2}h^4}_{12}\\[3pt]
 &{}+\underbrace{\tfrac12M_W^2W^+_\mu W^{-\mu}}_{48}
-\underbrace{{}+\tfrac12M_Z^2Z_\mu Z^\mu}_{49}\\[3pt]
+\underbrace{{}+\tfrac12M_Z^2Z_\mu Z_\mu}_{49}\\[3pt]
 &{}+\underbrace{\frac{2M_W^2}{v}h\,W^+_\mu W^{-\mu}}_{7}
-\underbrace{{}+\frac{M_Z^2}{v}h\,Z_\mu Z^\mu}_{8}
+\underbrace{{}+\frac{M_Z^2}{v}h\,Z_\mu Z_\mu}_{8}
 \underbrace{{}+\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}}_{9}
-\underbrace{{}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z^\mu}_{10}\\[3pt]
+\underbrace{{}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu}_{10}\\[3pt]
 &{}+\underbrace{\sum_{f}\bar\psi_f\,i\slashed{\partial}\psi_f}_{13\text{–}24}
 \underbrace{{}-\sum_{f}m_f\bar\psi_f\psi_f}_{30\text{–}38}
 \underbrace{{}-\sum_{f}\frac{m_f}{v}h\,\bar\psi_f\psi_f}_{39\text{–}47}\\[3pt]
-&{}-\underbrace{g_s\,\bar q\slashed{G}T^aq}_{25}
+&{}-\underbrace{g_s\,\bar q\slashed{G}T_aq}_{25}
 \underbrace{{}-e\,\bar\psi\slashed{A}Q\psi}_{26}\\[3pt]
 &{}-\underbrace{\frac{g}{\sqrt2}\,\bar u_L\slashed{W}^+V_{\mathrm{CKM}}d_L}_{27}
 \underbrace{{}-\frac{g}{\sqrt2}\,\bar\nu_L\slashed{W}^+e_L}_{28}
@@ -50,7 +50,7 @@ $$
 
 **The three sums are the only compression.** Rows $13$–$24$ are twelve separate kinetic terms, rows $30$–$38$ nine separate masses, rows $39$–$47$ nine separate couplings; each is written $\sum_f$ because the twelve, the nine and the nine differ only in $m_f$ and in the field. Nothing else in the expression stands for more than one row.
 
-**The overall sign of the scalar block is a convention.** The expression above expands $+|D_\mu H|^2$; [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) expands $-(D_\mu H)^\dagger(D^\mu H)$ and therefore carries a minus in front of the same two coefficients. The numbers $2M_W^2/v$ and $M_Z^2/v$ are the same in both, and so are the physical couplings.
+**The overall sign of the scalar block is a convention.** The expression above expands $+|D_\mu H|^2$; [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) expands $-(D_\mu H)^\dagger(D_\mu H)$ and therefore carries a minus in front of the same two coefficients. The numbers $2M_W^2/v$ and $M_Z^2/v$ are the same in both, and so are the physical couplings.
 
 ## The Numbered Table
 
@@ -198,7 +198,7 @@ The rule is what lets a display in this bookkeeping be read as a standard one wi
 9. The two outside. $48$ and $49$, the Proca masses, with no ancestor term.
 10. The equation's lines. Eight lines carrying $4,8,2,17,18$ rows in the order of the table.
 11. The complete Lagrangian. Eight lines, twenty-one underbraces, and every one of the forty-nine rows labelled exactly once on the equation.
-12. The sign convention. The scalar block written with $+|D_\mu H|^2$ gives $+2M_W^2/v$ and $+M_Z^2/v$; with $-(D_\mu H)^\dagger(D^\mu H)$ both signs reverse and both numbers stand.
+12. The sign convention. The scalar block written with $+|D_\mu H|^2$ gives $+2M_W^2/v$ and $+M_Z^2/v$; with $-(D_\mu H)^\dagger(D_\mu H)$ both signs reverse and both numbers stand.
 
 ## Summary
 

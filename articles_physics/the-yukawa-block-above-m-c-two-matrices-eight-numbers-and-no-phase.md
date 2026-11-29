@@ -29,7 +29,7 @@ $$
 **Each singlet contracts with one piece of $\Xi$, so there are two invariant Yukawa structures.**
 
 $$
-\mathcal{L}_{Y}=y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+y'_{\alpha\beta}\,\bar\xi^{\alpha}\,\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\xi^{\beta}+\text{h.c.}
+\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\,\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\xi_{\beta}+\text{h.c.}
 $$
 
 **The traceless contraction uses the $\mathbf{15}$; the trace contraction uses the singlet.** A model that wrote only $y\,\bar\xi\Xi\xi$ would have **tied** $y'=\tfrac14y$, and the tie is a choice and not a group-theoretic fact; [the census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) prices it at a row and six parameters.

@@ -22,13 +22,13 @@
 
 The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $\hat e_{\hat t}=f^{-1/2}\partial_{t}$, $\hat e_{\hat r}=f^{1/2}\partial_{r}$, $\hat e_{\hat\theta}=r^{-1}\partial_{\theta}$, $\hat e_{\hat\phi}=(r\sin\theta)^{-1}\partial_{\phi}$.
 
-**Two objects are used throughout, and the distinction between them is the article.** The electric part of the curvature is $E_{\hat\imath\hat\jmath}=R_{\hat\imath\hat t\hat\jmath\hat t}$, the magnetic part is its dual, and the four-acceleration is $a^{\mu}=u^{\nu}\nabla_{\nu}u^{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
+**Two objects are used throughout, and the distinction between them is the article.** The electric part of the curvature is $E_{\hat\imath\hat\jmath}=R_{\hat\imath\hat t\hat\jmath\hat t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
 
 ## What "Not a Force" Means, in the Only Sense That Survives
 
-**A force is what an accelerometer reads.** Newtonian mechanics defines a force by its effect on motion, $F=ma$, and the relativistic form of that statement is $a^{\mu}=u^{\nu}\nabla_{\nu}u^{\mu}\neq0$. The definition is operational and frame-independent: it names a quantity an instrument measures, not a term in a particular coordinate equation.
+**A force is what an accelerometer reads.** Newtonian mechanics defines a force by its effect on motion, $F=ma$, and the relativistic form of that statement is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}\neq0$. The definition is operational and frame-independent: it names a quantity an instrument measures, not a term in a particular coordinate equation.
 
-**Free fall is the zero of that instrument.** A body in free fall follows a geodesic, and along a geodesic $u^{\nu}\nabla_{\nu}u^{\mu}=0$ identically. An accelerometer released with the apple reads zero for the whole of its fall. This is not an idealisation: it is the operating principle of every drag-free satellite, and it is why a gravimeter in a falling lift reads nothing.
+**Free fall is the zero of that instrument.** A body in free fall follows a geodesic, and along a geodesic $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}=0$ identically. An accelerometer released with the apple reads zero for the whole of its fall. This is not an idealisation: it is the operating principle of every drag-free satellite, and it is why a gravimeter in a falling lift reads nothing.
 
 **What a gravimeter reads instead.** A supported observer at fixed $r$ has $u=f^{-1/2}\partial_{t}$, so $u^{t}=f^{-1/2}$ and the only non-zero component is
 
@@ -53,7 +53,7 @@ $$
 
 ## The Equivalence Principle Removes the Term and Not the Tensor
 
-**What can be removed.** At any point $p$ there are coordinates in which $\Gamma^{\mu}{}_{\nu\rho}(p)=0$. In those coordinates the gravitational term in the geodesic equation vanishes at $p$, exactly as the centrifugal term vanishes at the axis of a rotating frame. This is the local form of the equivalence principle, and it is the precise sense in which "gravity is a force" fails: the term is absorbable into the frame, and a term that can be absorbed by a change of frame is not a force in the operational sense.
+**What can be removed.** At any point $p$ there are coordinates in which $\Gamma_{\mu,\nu\rho}(p)=0$. In those coordinates the gravitational term in the geodesic equation vanishes at $p$, exactly as the centrifugal term vanishes at the axis of a rotating frame. This is the local form of the equivalence principle, and it is the precise sense in which "gravity is a force" fails: the term is absorbable into the frame, and a term that can be absorbed by a change of frame is not a force in the operational sense.
 
 **What cannot be removed.** The second derivatives cannot be absorbed, and their invariant content at a point is the curvature. For a static field the electric part is the whole of it, and the magnetic part vanishes.
 
@@ -86,7 +86,7 @@ $$
 E_{\hat\imath\hat\jmath}=\partial_{\imath}\partial_{\jmath}\Phi
 =\operatorname{diag}\!\left(-\frac{2M}{r^{3}},\ \frac{M}{r^{3}},\ \frac{M}{r^{3}}\right),
 \qquad
-\partial_{\imath}\partial^{\imath}\Phi=0 .
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} \partial_{\imath}\Phi=0 .
 $$
 
 **This was verified on both sides, symbolically, and the equality is exact.** The Newtonian side gives $-2M/r^{3}$ along the radial direction and $+M/r^{3}$ in the two tangential directions, with zero trace because $\nabla^{2}\Phi=0$ outside the source; the relativistic side gives the same three numbers from the Riemann tensor. So the tensor that Newtonian theory calls the tidal field and the tensor that general relativity calls the electric part of the curvature are, in this regime, one object written twice.
@@ -182,7 +182,7 @@ is one derivative of a connection, and it is the exact analogue of the Maxwell a
 | $\tilde E_{\Phi,\imath}$ | frame leg, a $\mathbb{B}_{\Phi}$-valued object |
 | $g_{\imath\jmath}$, $G_{\imath\jmath}$ | Gram matrix of the legs and its inverse |
 | $f$ | $1-2M/r$ in units $c=1$ |
-| $a^{\mu}$ | four-acceleration $u^{\nu}\nabla_{\nu}u^{\mu}$, what an accelerometer reads |
+| $a_{\mu}$ | four-acceleration $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$, what an accelerometer reads |
 | $E_{\hat\imath\hat\jmath}$ | electric part of the curvature, $R_{\hat\imath\hat t\hat\jmath\hat t}$ |
 | $B_{\hat\imath\hat\jmath}$ | magnetic part, the dual of the same Riemann tensor |
 | $\Phi$ | Newtonian potential, $-M/r$ |

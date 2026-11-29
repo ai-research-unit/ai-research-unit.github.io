@@ -85,7 +85,7 @@ $$
 *The contact operators pass through untouched.* The four-fermion operator
 
 $$
-\mathcal O_{ll}=\tfrac12\bigl(\bar\ell\gamma^\mu\ell\bigr)\bigl(\bar\ell\gamma_\mu\ell\bigr),
+\mathcal O_{ll}=\tfrac12\bigl(\bar\ell\gamma_\mu\ell\bigr)\bigl(\bar\ell\gamma_\mu\ell\bigr),
 \qquad
 \frac{C_{ll}}{\Lambda^2}\,\mathcal O_{ll},
 $$

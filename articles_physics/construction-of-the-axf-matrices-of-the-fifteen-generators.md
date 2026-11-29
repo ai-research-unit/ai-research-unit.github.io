@@ -279,7 +279,7 @@ $$
 $$
 d_2=\tfrac i2\bigl(M_x-M_y\bigr),\qquad d_3=\tfrac i2\bigl(M_y-M_z\bigr),
 $$
-so the two spatial diagonals $T^{c}_{3}$, $T^{c}_{8}$ are the two differences and $B'$ is the sum, exactly as before; what changes is that the frame does not put $iD$ in the list.
+so the two spatial diagonals $T_{c,3}$, $T_{c,8}$ are the two differences and $B'$ is the sum, exactly as before; what changes is that the frame does not put $iD$ in the list.
 
 **One array worked from end to end, because the mechanism is worth seeing once.**
 $$
@@ -353,10 +353,10 @@ with $\operatorname{tr}(T^{L}_{a}T^{L}_{b})=-\delta_{ab}$ and $\operatorname{tr}
 
 | | $t$ lepton | $x$ red | $y$ green | $z$ blue |
 | --- | --- | --- | --- | --- |
-| **$t$ lepton** | $B'$ | $\bar X^{r}$ | $\bar X^{g}$ | $\bar X^{b}$ |
-| **$x$ red** | $X^{r}$ | $T^{c}_{3}$ | $g_{1}$ | $g_{4}$ |
-| **$y$ green** | $X^{g}$ | $g_{2}$ | $T^{c}_{8}$ | $g_{6}$ |
-| **$z$ blue** | $X^{b}$ | $g_{5}$ | $g_{7}$ | trace, not a generator |
+| **$t$ lepton** | $B'$ | $\bar X_{r}$ | $\bar X_{g}$ | $\bar X_{b}$ |
+| **$x$ red** | $X_{r}$ | $T_{c,3}$ | $g_{1}$ | $g_{4}$ |
+| **$y$ green** | $X_{g}$ | $g_{2}$ | $T_{c,8}$ | $g_{6}$ |
+| **$z$ blue** | $X_{b}$ | $g_{5}$ | $g_{7}$ | trace, not a generator |
 
 **The blocks, and the count of each.**
 
@@ -364,7 +364,7 @@ with $\operatorname{tr}(T^{L}_{a}T^{L}_{b})=-\delta_{ab}$ and $\operatorname{tr}
 | --- | --- | --- | --- |
 | the $t$ row and column, off the corner | $6$ | $A_{ta}$, $iS_{ta}$ | the leptoquark sextet $X^{a}$, $\bar X^{a}$ |
 | the $3\times3$ spatial block, off the diagonal | $6$ | $A_{bc}$, $iS_{bc}$ | six spatial–spatial arrays: the off-diagonal gluons below $M_{\mathrm{VR}}$ |
-| the diagonal frame | $4$ cells, $3$ generators | $iM_j$ | the frame; below $M_{\mathrm{VR}}$ the two differences $T^{c}_{3}$, $T^{c}_{8}$ and the sum $B'$ |
+| the diagonal frame | $4$ cells, $3$ generators | $iM_j$ | the frame; below $M_{\mathrm{VR}}$ the two differences $T_{c,3}$, $T_{c,8}$ and the sum $B'$ |
 | the corner cell | $1$ | none: the trace | not a generator, and $iD$ is the sum of the frame |
 | not on the grid | — | $T^{L}_{a}$ | no particle: half heavy, half massless |
 | not on the grid | — | $T^{R}_{a}$ | no particle: half heavy, half massless |
@@ -380,14 +380,14 @@ $$
 
 | array | the cells it moves | the boson | mass below VR |
 | --- | --- | --- | --- |
-| $A_{tx}$, $iS_{tx}$ | $(t,x)$ and $(x,t)$ | $X^{r}$ and $\bar X^{r}$, one per amplitude | $32v^{2}$ |
-| $A_{ty}$, $iS_{ty}$ | $(t,y)$ and $(y,t)$ | $X^{g}$ and $\bar X^{g}$ | $32v^{2}$ |
-| $A_{tz}$, $iS_{tz}$ | $(t,z)$ and $(z,t)$ | $X^{b}$ and $\bar X^{b}$ | $32v^{2}$ |
+| $A_{tx}$, $iS_{tx}$ | $(t,x)$ and $(x,t)$ | $X_{r}$ and $\bar X_{r}$, one per amplitude | $32v^{2}$ |
+| $A_{ty}$, $iS_{ty}$ | $(t,y)$ and $(y,t)$ | $X_{g}$ and $\bar X_{g}$ | $32v^{2}$ |
+| $A_{tz}$, $iS_{tz}$ | $(t,z)$ and $(z,t)$ | $X_{b}$ and $\bar X_{b}$ | $32v^{2}$ |
 | $A_{xy}$, $iS_{xy}$ | $(x,y)$ and $(y,x)$ | the gluon pair $g_{1}$, $g_{2}$ | $0$ |
 | $A_{xz}$, $iS_{xz}$ | $(x,z)$ and $(z,x)$ | the gluon pair $g_{4}$, $g_{5}$ | $0$ |
 | $A_{yz}$, $iS_{yz}$ | $(y,z)$ and $(z,y)$ | the gluon pair $g_{6}$, $g_{7}$ | $0$ |
 | $iM_j$, $j=x,y,z$ | the diagonal, four cells | the frame: above $M_{\mathrm{VR}}$ three symmetric directions | $0$ |
-| $d_2=\tfrac i2(M_x-M_y)$, $d_3=\tfrac i2(M_y-M_z)$ | combinations of the frame | $T^{c}_{3}$, $T^{c}_{8}$ | $0$ |
+| $d_2=\tfrac i2(M_x-M_y)$, $d_3=\tfrac i2(M_y-M_z)$ | combinations of the frame | $T_{c,3}$, $T_{c,8}$ | $0$ |
 | $iD=i\sum_jM_j$ | the sum of the frame | $B'$ | $0$ at the first breaking; an ingredient of $\gamma$, $Z$, $Z_R$ |
 | $T^{L}_{a}$, $T^{R}_{a}$ | four cells each: one mixed plane and one spatial plane | **no boson** | $32v^{2}$ on one half, $0$ on the other |
 

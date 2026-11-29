@@ -37,17 +37,17 @@ The rest of the article does four things. It says what the category's group inde
 $$
 \tilde\nabla_{\Phi}\;\longmapsto\;\tilde\nabla_{\Phi}+i\kappa\,\tilde A_{\Phi},
 \qquad
-\tilde A_{\Phi}=\tilde A_{\Phi}^{a}\,T^{a},
+\tilde A_{\Phi}=\sum_{a}\tilde A_{\Phi,a}T_{a},
 \qquad
-[T^{a},T^{b}]=i f^{abc}T^{c},
+[T_{a},T_{b}]=i f_{abc}T_{c},
 $$
-with $T^{a}$ a basis of the group's Lie algebra and $\kappa$ the coupling. The *count* of the category is the number of these generators that the category gauges, $\dim\mathfrak{g}$.
+with $T_{a}$ a basis of the group's Lie algebra and $\kappa$ the coupling. The *count* of the category is the number of these generators that the category gauges, $\dim\mathfrak{g}$.
 
 This is the definition the neighbouring categories use, and it is the only one that puts them on a common scale. The primordial force is fifteen generators because its connection has fifteen components, the strong force is eight because its connection has eight, and the count is what the phrase "the $\mathrm{SU}(4)$ model" and the phrase "the $\mathrm{SU}(3)$ wall" each report. A category is then characterised by its rung, and the rungs are ordered by the count.
 
 **Proposition (the free layer gauges nothing).** The free layer's coupling vanishes at every vertex, so its connection is absent and its count is zero.
 
-*Proof.* The block defines the category by setting every internal coupling to zero, so $\kappa=0$ throughout; at $\kappa=0$ the covariant derivative $\tilde\nabla_{\Phi}+i\kappa\tilde A_{\Phi}$ is the plain gradient, and a connection that appears nowhere in the equations cannot be said to be gauged. The generators $T^{a}$ are then present in no equation of the layer, and the number gauged is zero. Verified by evaluating the covariant derivative at $\kappa=0$ and confirming that no $\tilde A_{\Phi}$ survives in any of the four free equations.
+*Proof.* The block defines the category by setting every internal coupling to zero, so $\kappa=0$ throughout; at $\kappa=0$ the covariant derivative $\tilde\nabla_{\Phi}+i\kappa\tilde A_{\Phi}$ is the plain gradient, and a connection that appears nowhere in the equations cannot be said to be gauged. The generators $T_{a}$ are then present in no equation of the layer, and the number gauged is zero. Verified by evaluating the covariant derivative at $\kappa=0$ and confirming that no $\tilde A_{\Phi}$ survives in any of the four free equations.
 
 **Corollary (the group at a count of zero is the trivial group).** A group with no generator is the one-element group, $\mathrm{SU}(1)=\{e\}$.
 
@@ -82,7 +82,7 @@ The group $\mathrm{U}(1)\cdot SL(2,\mathbb{C})=\{\tilde Q:\lvert\langle\tilde Q\
 
 **Proposition (the norm's unit group is rung-independent).** The group preserving $\langle\cdot\rangle_{\natural}$ is the same at every rung of the ladder, so it cannot be the group of any one rung.
 
-*Proof.* The norm is a property of the algebra alone: $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\det\mathsf{M}_2(\tilde Q)$ depends on no coupling, no connection and no category, and an isometry of it is defined without reference to any of them. Hence the isometry group is the same object in the free layer, in the strong category and in the primordial category; a group that does not vary along the ladder cannot index a position on it. Verified by writing the isometry condition, which mentions $\mathbb{B}$ and its conjugate only, and contains no $\kappa$, no $\tilde A_{\Phi}$ and no $T^{a}$.
+*Proof.* The norm is a property of the algebra alone: $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\det\mathsf{M}_2(\tilde Q)$ depends on no coupling, no connection and no category, and an isometry of it is defined without reference to any of them. Hence the isometry group is the same object in the free layer, in the strong category and in the primordial category; a group that does not vary along the ladder cannot index a position on it. Verified by writing the isometry condition, which mentions $\mathbb{B}$ and its conjugate only, and contains no $\kappa$, no $\tilde A_{\Phi}$ and no $T_{a}$.
 
 **Corollary (naming it as the category's group is what produced the discontinuity).** An answer of the form "the free layer's group is $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$" assigns to one rung a group shared by all rungs, and thereby leaves the free rung without a group of its own.
 
