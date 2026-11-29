@@ -83,7 +83,7 @@ $$</p>
 <p><strong>Units.</strong> Time, length and mass are kept as three separate dimensions, $M$, $L$ and $T$, and neither $c$ nor $h$ is set to one: a shortcut that puts $h$ at $2\pi$ beside $c$ at one is not allowed in this corpus, and a dimension check made with it would be checking the shortcut rather than the density. The constant of action is written $\frac{h}{2\pi}$ and is never given a private name. The metric is the corpus's $(+,-,-,-)$ with the weights $\varepsilon=(1,-1,-1,-1)$, and every letter of the density is the density article's.</p>
 <p><strong>The measure.</strong> $d^{4}x=dt\,d^{3}x$ is the real four-volume element. The imaginary temporal component $X_t=iX_0$ is a convention on the components <em>inside</em> $\mathcal L$ and is not a factor in the measure; the integral is taken over real time.</p>
 <p><strong>The superscript.</strong> $\mathcal L_{\mathrm{SM}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its dimension is an energy per volume.</p>
-<p><strong>The brackets.</strong> $[X]$ denotes the dimension of $X$; $S[\phi]$ denotes the functional evaluated on the configuration $\phi$. The two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.</p>
+<p><strong>The brackets.</strong> The bracket is read from what stands inside it: $[S]$ is the dimension of the action, $[d^{4}x]$ the dimension of the measure, and $[X]$ the dimension of a generic quantity $X$. The same bracket over a field is a functional, $S[\tilde{Ξ}]$, and the field is the generic field of the corpus, $\tilde{Ξ}$ for an algebra-valued one; the two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.</p>
 <p><strong>The region.</strong> $S$ is written over a region $\Omega$ with boundary $\partial\Omega$. When the region is all of spacetime the boundary terms are assumed to fall off; when it is finite they are kept, and §<em>Boundary Terms, the Theta Angle and the Zero of the Action</em> says what they do.</p>
 <h2 id="the-expression">The Expression</h2>
 <p><strong>The action is one integral of the density, and it is written here once in full.</strong></p>
@@ -107,15 +107,15 @@ $$</p>
 +\frac{M_Z^2}{v}h\,Z_\mu Z_\mu
 +\frac{M_W^2}{v^2}h^2W_{+,\mu} W^{-\mu}
 +\frac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\[3pt]
-&amp;{}+\sum_{f}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f
--\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f
--\sum_{f}\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f\\[3pt]
+&amp;{}+\sum_{f}\bar{\tilde{Ξ}}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde{Ξ}_f
+-\sum_{f}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
+-\sum_{f}\frac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f\\[3pt]
 &amp;{}-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq
--e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi\\[3pt]
+-e\,\bar{\tilde{Ξ}}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde{Ξ}\\[3pt]
 &amp;{}-\frac{g}{\sqrt2}\,\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L
 -\frac{g}{\sqrt2}\,\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L
 +\mathrm{h.c.}\\[3pt]
-&amp;{}-\frac{g}{\cos\theta_W}\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde\Xi .
+&amp;{}-\frac{g}{\cos\theta_W}\,\bar{\tilde{Ξ}}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde{Ξ} .
 \end{aligned}
 $$</p>
 <p><strong>Each line is separately integrable, and that is the whole of the linearity.</strong> The integral of a finite sum is the sum of the integrals, so the action can be read as eight integrals or as one; the sum over the twelve fermion kinetic rows, the nine masses and the nine Yukawa rows commutes with the integral because each sum is finite. <strong>No coefficient is changed by the integration, and no row is added by it.</strong></p>
@@ -204,7 +204,7 @@ $$</p>
 <p>The ratio is written twice because the two writings are the same number: $2\pi S/h$ is the action measured in units of $h$, and $S/(h/2\pi)$ is the action measured in units of $\frac{h}{2\pi}$. <strong>Which of the two is used is a choice of display and not a choice of physics</strong>, and the corpus carries both, with $\frac{h}{2\pi}$ where a radian is meant and $h$ where a count of cycles is meant.</p>
 <p><strong>The exponent, and the only place the constant is needed.</strong> The path integral weights a configuration by</p>
 <p>$$
-Z=\int\mathcal D\phi\;e^{2\pi iS[\phi]/h}=\int\mathcal D\phi\;e^{iS[\phi]/(h/2\pi)},
+Z=\int\mathcal D\tilde{Ξ}\;e^{2\pi iS[\tilde{Ξ}]/h}=\int\mathcal D\tilde{Ξ}\;e^{iS[\tilde{Ξ}]/(h/2\pi)},
 $$</p>
 <p>and the exponent must be a pure number. That is the operational content of $[S]=[h]$: the ratio $2\pi S/h$ is an angle measured in radians, and a large action is a rapidly oscillating phase. The classical limit is the stationary-phase limit, in which the dominant configurations satisfy</p>
 <p>$$
@@ -218,9 +218,9 @@ $$</p>
 <p><strong>A functional rather than a function.</strong> $\mathcal L(x)$ depends on the fields and their first derivatives at one point; $S$ depends on the field configuration over the whole region. Two configurations that agree at a point and differ elsewhere have the same density there and different actions. The density is local and the action is global, and every statement about a functional — stationarity, convexity, the Legendre transform — belongs to the integral.</p>
 <p><strong>A variational principle.</strong> The equations of motion are the stationarity conditions of $S$ under variations that vanish on the boundary:</p>
 <p>$$
-\frac{\delta S}{\delta\phi(x)}
-=\frac{\partial\mathcal L}{\partial\phi}
--\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi)}
+\frac{\delta S}{\delta\tilde{Ξ}(x)}
+=\frac{\partial\mathcal L}{\partial\tilde{Ξ}}
+-\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\tilde{Ξ})}
 =0 .
 $$</p>
 <p>The right-hand side is local and the left-hand side is an integral. The density alone can be differentiated to the same expression, but only the action states what is held fixed at the boundary and why the boundary term is allowed to be dropped.</p>
@@ -369,6 +369,10 @@ $$</p>
 <tr>
 <td>$S_{\mathrm{SMEFT}}$</td>
 <td>the effective action, the integral of the density plus the tower</td>
+</tr>
+<tr>
+<td>$\tilde{Ξ}$</td>
+<td>the generic field, the algebra-valued configuration the action is evaluated on; $S[\tilde{Ξ}]$ is the functional</td>
 </tr>
 <tr>
 <td>$\mathcal L_{\mathrm{SM}}^{(4)}$</td>
