@@ -212,11 +212,77 @@
 <li><strong>Decide the closure invariant's wording.</strong> If the corpus wants the real dimension, write $15$; if it wants the complex dimension, write $9$ over $\mathbb{C}$. The theorem's conclusion does not move.</li>
 <li><strong>Decide whether the Summary of Notation is exhaustive.</strong> The new entry uses $M_{\mathrm{VR}}$, $D$ and $v$; the table does not list them, but it already omits symbols used elsewhere in §<em>New Results</em>. Add rows only if the table is meant to be complete.</li>
 </ol>
-<h2 id="6-verification">6. Verification</h2>
+<h2 id="6-renaming-pass-the-models-name">6. Renaming Pass: The Model's Name</h2>
+<p><strong>Instruction applied.</strong> Every public occurrence of <em>the $\mathrm{SU}(4)$ model</em> as the model's name was replaced by <em>the Primordial Model</em>, the name the owning article carries.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>file</th>
+<th>occurrence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ai-physics-review.md</code></td>
+<td>the §<em>New Results</em> row label, the vacuum-restructuring row, and three body sentences</td>
+</tr>
+<tr>
+<td><code>asymptotic-freedom-and-the-running-of-the-strong-coupling.md</code></td>
+<td><em>no coupling of the … model</em></td>
+</tr>
+<tr>
+<td><code>classification-of-the-bosons-in-the-primordial-model-…md</code></td>
+<td><em>One model: <strong>the …</strong></em></td>
+</tr>
+<tr>
+<td><code>matching-at-m-c.md</code></td>
+<td><em>At what scale does the … model stop</em></td>
+</tr>
+<tr>
+<td><code>particle-spins-in-the-biquaternion-algebra-…md</code></td>
+<td><em>In the … model the connection</em>; <em>Sixteen Weyl fields in the … model</em></td>
+</tr>
+<tr>
+<td><code>the-census-above-m-c-…md</code></td>
+<td><em>In this corpus's … model</em></td>
+</tr>
+<tr>
+<td><code>the-mass-matrix-of-the-fifteen-connections.md</code></td>
+<td><em>One model, the Primordial Model, set out in …</em></td>
+</tr>
+<tr>
+<td><code>the-photon-as-the-unbroken-mixture.md</code></td>
+<td><em>The … model adds a group</em></td>
+</tr>
+<tr>
+<td><code>the-primordial-model-four-lines-fifteen-generators-one-declaration.md</code></td>
+<td><em>neither evidence against the … model</em></td>
+</tr>
+<tr>
+<td><code>the-rotors-of-the-fifteen-generators.md</code></td>
+<td><em>the fifteen generators of the … model</em></td>
+</tr>
+<tr>
+<td><code>the-symmetry-group-su1-of-the-force-free-case.md</code></td>
+<td><em>the phrase "the … model"</em></td>
+</tr>
+<tr>
+<td><code>internal-summary-physics-of-the-vacuum-restructuring.md</code></td>
+<td><em>from the … model to the Standard Model</em></td>
+</tr>
+<tr>
+<td><code>coupling-issues.md</code></td>
+<td>the table column and the summary sentence</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Left as written.</strong> <code>articles_internal/audits/audit-colors.md</code> §F7 says <em>the name is the $\mathrm{SU}(4)$ model</em>; that is a record of a past naming decision, not a use of the name, and rewriting it would falsify the record.</p>
+<p><strong>Not changed, and deliberately.</strong> Phrases naming the group rather than the model — <em>the $\mathrm{SU}(4)$ action</em>, <em>the $\mathrm{SU}(4)$ rules</em>, <em>an $\mathrm{SU}(4)$-only article</em>, <em>the $\mathrm{SU}(4)$ phase</em>, <em>the $\mathrm{SU}(4)$-breaking value</em> — stay as they are: they refer to $\mathrm{SU}(4)$ itself, and the model keeps that group.</p>
+<h2 id="7-verification">7. Verification</h2>
 <ul>
 <li>Spectrum, mass matrix and kernel recomputed on the fifteen traceless Hermitian generators; $9$ zeros, six $32v^{2}$ modes, kernel dimension $9$.</li>
 <li>Real bracket span of the six generators computed as $15$; the complex closure count $9$ is quoted from the owner article and distinguished in the new row.</li>
-<li>No site build was run. No git command changed the repository. Only the two target articles and this audit were written.</li>
+<li>No site build was run and no git command changed the repository. The published files written in this pass are the eleven articles listed in §6 plus the introduction; the only internal files written are this audit, the vacuum-restructuring internal summary and the coupling note.</li>
 </ul>
       </div>
     </main>
