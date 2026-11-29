@@ -83,7 +83,7 @@ E_0=\sum_{r=0}^{3}\sigma_{\mathrm{met},r}\sum_{\text{modes}}\tfrac12hf_{\mathrm{
 $$
 The coefficient is the free-space density for two polarisations; the divergence is quartic and proportional to the volume $V$. This is the biquaternion transcription of the standard fact that the electromagnetic zero-point energy diverges as the fourth power of the cutoff. The Dirac parent is the mirror case: there the normal-ordering constant is *negative*,
 $$
-E_0^{\mathrm{D}}=-\,2V\!\int\!\frac{d^{3}p}{h^{3}}\,E_{\vec p},
+E_{\mathrm{D},0}=-\,2V\!\int\!\frac{d^{3}p}{h^{3}}\,E_{\vec p},
 $$
 also quartically divergent, as that article records. The sign difference (positive for bosons, negative for the two fermion branches) is the standard one and is not removed by the framework.
 

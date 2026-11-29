@@ -95,7 +95,7 @@ $$
 \qquad\text{whatever the coupling,}
 $$
 
-and the reason is that the velocity is not the momentum over the mass but the frame itself. In the scalar fluid the velocity was $\tilde P^{\mathrm{mech}}/m$ and was an invertible element only where the quantum potential vanished, because the quantum potential changed the momentum's norm; here nothing can change the norm of a frame. The contrast is the sharpest single difference between the two charged articles: **the scalar fluid's normalisation is dynamical and the spin-half fluid's is kinematical.**
+and the reason is that the velocity is not the momentum over the mass but the frame itself. In the scalar fluid the velocity was $\tilde P_{\mathrm{mech}}/m$ and was an invertible element only where the quantum potential vanished, because the quantum potential changed the momentum's norm; here nothing can change the norm of a frame. The contrast is the sharpest single difference between the two charged articles: **the scalar fluid's normalisation is dynamical and the spin-half fluid's is kinematical.**
 
 The mass shell in canonical components is the translated hyperboloid. Expanding the identity,
 
@@ -128,7 +128,7 @@ The contrast with the scalar fluid is exact and it is worth a table.
 
 | | charged scalar | charged spin |
 | --- | --- | --- |
-| the velocity | $\tilde P^{\mathrm{mech}}/m$, a gradient plus a potential | $ic\tilde U_{\Psi,\mathrm b}^{-2}$, the frame |
+| the velocity | $\tilde P_{\mathrm{mech}}/m$, a gradient plus a potential | $ic\tilde U_{\Psi,\mathrm b}^{-2}$, the frame |
 | $\mathrm{d}V$ | $\frac{ϙ}{m}F$, exactly | the frame's logarithmic derivative |
 | is $\mathrm{d}V$ the field strength? | yes, identically | no, for any field |
 | rank | $0$, $2$ or $4$ | $2$ for the proper part; the raw derivative reaches $4$ |
@@ -159,8 +159,8 @@ with $\mathcal{P}$ the path ordering and $C$ the linear functional that reads th
 The mechanical momentum adds the flux, and the sum has two factors. The canonical momentum is the covariant one less the potential, so the same loop carries
 
 $$
-\oint\tilde P^{\mathrm{mech}}\cdot\mathrm{d}\vec l
-=\oint\tilde P^{\mathrm{can}}\cdot\mathrm{d}\vec l+ϙ\digamma_{\mathrm{flx}},
+\oint\tilde P_{\mathrm{mech}}\cdot\mathrm{d}\vec l
+=\oint\tilde P_{\mathrm{can}}\cdot\mathrm{d}\vec l+ϙ\digamma_{\mathrm{flx}},
 $$
 
 and the canonical loop integral is the holonomy's. **The loop's invariant is therefore a Lorentz transformation multiplied by a phase**:
@@ -255,7 +255,7 @@ The three relativistic charged articles can be put side by side, and the table i
 | --- | --- | --- | --- |
 | the carrier | a complex function: two parameters | a word of four factors: eight parameters | the same word: eight parameters |
 | the density | $\rho_{\mathrm{num}}=\lvert\Xi\rvert^{2}$ | $\rho_{\mathrm{num}}$, read from the word | the scale, which is not a norm |
-| the velocity | $\tilde P^{\mathrm{mech}}/m$ | the frame, $ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the field's direction, $\tilde A/\varrho$ |
+| the velocity | $\tilde P_{\mathrm{mech}}/m$ | the frame, $ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the field's direction, $\tilde A/\varrho$ |
 | is it an invertible element? | only where the quantum potential vanishes | always, $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ | its boost is; the element is not a four-vector |
 | the vorticity | the field strength, $ϙF/m$ | the frame's gradient, and not $ϙF/m$ | not established; the free case's is $F$ minus a radial term |
 | the vorticity's rank | $0$, $2$ or $4$ | $2$ for the proper part | the free case's is $2$ |

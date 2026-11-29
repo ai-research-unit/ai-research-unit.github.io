@@ -194,7 +194,7 @@ using $G_F/\sqrt2=g^2/(8M_W^2)$ and $M_W=M_Z\cos\theta_W$. The $4$ in that coeff
 The effective Lagrangian. With the table's couplings,
 
 $$
-\mathcal{L}_{\mathrm{NC}}^{\mathrm{eff}}=-\frac{4G_F}{\sqrt2}\sum_{f,f'}J^{Z}_{\imath,f}J^{Z}_{\imath,f'} ,
+\mathcal{L}_{\mathrm{eff},\mathrm{NC}}=-\frac{4G_F}{\sqrt2}\sum_{f,f'}J^{Z}_{\imath,f}J^{Z}_{\imath,f'} ,
 \qquad
 J^Z_{\imath,f}=\bar f\gamma_{\imath}\left(g_{Vf}+g_{Af}\gamma^5\right)f ,
 $$

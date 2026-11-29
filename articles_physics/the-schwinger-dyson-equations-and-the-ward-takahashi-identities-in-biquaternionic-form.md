@@ -128,7 +128,7 @@ with the connection content carried by the Slavnov–Taylor identities rather th
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} ,
 $$
-of *The Dirac Equation in Biquaternionic Form*. The variation of the fermionic action therefore couples the two chiral halves $S$ and $S^{\mathrm{c}}$, and the corresponding Schwinger–Dyson hierarchy mixes the chiralities: the equation of motion of $\tilde{Ξ}_{L}$ carries the mass times $\tilde{Ξ}_{R}$ and conversely, so the contact terms inherit the off-diagonal structure. This is the same non-central feature that makes the one-loop effective action mix the chiralities in *The Generating Functional and the Effective Action in Biquaternionic Form*, and it is the algebraic origin of the axial Ward identity's anomalous right-hand side below. The Grassmann-valued functional integral and its determinant are the subject of *The Fermionic Path Integral in Biquaternionic Form* and are used and not rebuilt. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+of *The Dirac Equation in Biquaternionic Form*. The variation of the fermionic action therefore couples the two chiral halves $S$ and $S_{\mathrm{c}}$, and the corresponding Schwinger–Dyson hierarchy mixes the chiralities: the equation of motion of $\tilde{Ξ}_{L}$ carries the mass times $\tilde{Ξ}_{R}$ and conversely, so the contact terms inherit the off-diagonal structure. This is the same non-central feature that makes the one-loop effective action mix the chiralities in *The Generating Functional and the Effective Action in Biquaternionic Form*, and it is the algebraic origin of the axial Ward identity's anomalous right-hand side below. The Grassmann-valued functional integral and its determinant are the subject of *The Fermionic Path Integral in Biquaternionic Form* and are used and not rebuilt. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
 
 ## The Ward–Takahashi Identities
 
@@ -189,7 +189,7 @@ The second symmetry of the free massless Dirac field is the **axial** or chirali
 $$
 \sum_{\imath}\varepsilon_{\imath}\,\partial/\partial R_{\imath}\,j_{5\imath}=2im\,\tilde{Ξ}^{\natural}\xi\tilde{Ξ} ,
 $$
-holding for the linear, chirality-off-diagonal mass term of the series conventions, and it is recorded in *Noether's Theorem in Biquaternionic Form* as the divergence that the mass generates between the two chiral halves $S$ and $S^{\mathrm{c}}$. The **quantum** identity is the Ward–Takahashi identity of the same rotation, and its right-hand side acquires the **anomaly**,
+holding for the linear, chirality-off-diagonal mass term of the series conventions, and it is recorded in *Noether's Theorem in Biquaternionic Form* as the divergence that the mass generates between the two chiral halves $S$ and $S_{\mathrm{c}}$. The **quantum** identity is the Ward–Takahashi identity of the same rotation, and its right-hand side acquires the **anomaly**,
 $$
 \sum_{\imath}\varepsilon_{\imath}\,\partial/\partial R_{\imath}\,\big\langle j_{5\imath}\big\rangle=2im\big\langle\tilde{Ξ}^{\natural}\xi\tilde{Ξ}\big\rangle+\frac{g^2}{16\pi^2}\big\langle F\tilde F\big\rangle ,
 $$

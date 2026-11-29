@@ -129,7 +129,7 @@ The element form has neither, because it has only the equation. There the diverg
 
 ## What the Chart Can and Cannot Read
 
-The classical field is readable, and it is the saddle. The saddle of the sourced integral is $\tilde A_\Phi^{\mathrm{cl}}=-P^{-1}\tilde J_\Phi$, which lies in $\mathbb{B}_\Phi$ because $P$ maps the sector into itself. Its chart is a scale, a rapidity and an axis, the branch is decided by the sign of $\langle\tilde A_\Phi^{\mathrm{cl}}\rangle_\natural$, and every statement the polar equation article makes about a solution applies to it.
+The classical field is readable, and it is the saddle. The saddle of the sourced integral is $\tilde A_{\mathrm{cl},\Phi}=-P^{-1}\tilde J_\Phi$, which lies in $\mathbb{B}_\Phi$ because $P$ maps the sector into itself. Its chart is a scale, a rapidity and an axis, the branch is decided by the sign of $\langle\tilde A_{\mathrm{cl},\Phi}\rangle_\natural$, and every statement the polar equation article makes about a solution applies to it.
 
 The kernel is not readable, and the count is the reason. The two-point function $\langle\tilde A_\Phi(x)\tilde A_\Phi(y)\rangle=i \frac{h}{2\pi} P^{-1}(x-y)$ is a bivector-valued distribution: sixteen real components at each pair of points, symmetric in the pair. A bivector is not a four-vector, so the two-branch word has nothing to act on. **The chart's carrier is four; the kernel's carrier is sixteen; the chart cannot be applied to an object that is not in its carrier.**
 

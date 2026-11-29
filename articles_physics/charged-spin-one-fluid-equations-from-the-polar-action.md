@@ -109,7 +109,7 @@ So the field's ordinary divergence is the field's own complex norm, and the flui
 **The field term is covariantized, so the vorticity is not the free one.** The field strength is now the covariant curl, and the covariant curl of a direction is not the ordinary one:
 
 $$
-F^{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u+\frac{2\pi i\,ϙ}{h}\mathrm{Vect}\bigl(\tilde A_\Phi^{\natural}\tilde A\bigr).
+F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u+\frac{2\pi i\,ϙ}{h}\mathrm{Vect}\bigl(\tilde A_\Phi^{\natural}\tilde A\bigr).
 $$
 
 The third term is bilinear in the potential and the field, and it is what makes the flow rotational where the free flow could not be.

@@ -88,7 +88,7 @@ so each operator returns a single matrix unit and reads one index from each of t
 The structure isomorphism. The assignment
 
 $$
-\digamma_{\mathrm{map}}:\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),\qquad
+\digamma_{\mathrm{map}}:\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\longrightarrow\operatorname{End}_{\mathbb{C}}(\mathbb{B}),\qquad
 \digamma_{\mathrm{map}}(\tilde Q\otimes\tilde P)=L_{\tilde Q}R_{\tilde P}
 $$
 

@@ -14,10 +14,10 @@ Two symbols are specific to the limit. The rest phase is $\exp(-ik_m r'_t)$, and
 The result, then the two computations that give it.
 
 $$
-S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}\bigl(i \frac{h}{2\pi}\,\partial_{r'_t}-qA_t\bigr)\tilde\chi\bigr]-\frac{hc}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_\Phi^{\mathrm{mech}}\tilde\chi)^{*}\tilde\nabla_\Phi^{\mathrm{mech}}\tilde\chi\bigr]+\frac{q}{m}\,\vec S\cdot\vec B\Bigr\},
+S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}\bigl(i \frac{h}{2\pi}\,\partial_{r'_t}-qA_t\bigr)\tilde\chi\bigr]-\frac{hc}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi)^{*}\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi\bigr]+\frac{q}{m}\,\vec S\cdot\vec B\Bigr\},
 $$
 
-with $\tilde\nabla_\Phi^{\mathrm{mech}}=\tilde\nabla_\Phi-\frac{2\pi iq}{h}\vec A$ the mechanical gradient restricted to the spatial part, and $\vec S=\frac{h}{4\pi}\vec n_{\mathrm{rot}}$.
+with $\tilde\nabla_{\mathrm{mech},\Phi}=\tilde\nabla_\Phi-\frac{2\pi iq}{h}\vec A$ the mechanical gradient restricted to the spatial part, and $\vec S=\frac{h}{4\pi}\vec n_{\mathrm{rot}}$.
 
 The first computation is the kinetic term. The cross term between the rest phase and the slow derivative is $-ik_m\mathrm{Sc}[\tilde\chi^{*}\partial_{r'_t}\tilde\chi]$, and the mass term contributes $+\nu_m^{2}\mathrm{Sc}[\tilde\chi^{*}\tilde\chi]$ up to the sign convention of the display. Together with the spatial gradient's $-\mathrm{Sc}[(\partial\tilde\chi)^{*}\partial\tilde\chi]$ and the factor $\frac{h^{2}}{4\pi^{2}}/2m$ obtained by dividing the sum by $2\nu_m$, this is the Schrödinger action of the corpus's parent.
 
@@ -55,7 +55,7 @@ Why the truncation is stated rather than hidden. Because a reader can check the 
 Two variations, and neither is new. Varying $\tilde\chi^{*}$ gives the Pauli equation: the Schrödinger equation with the spin term added,
 
 $$
-i \frac{h}{2\pi}\,\partial_{r'_t}\tilde\chi=\Bigl[-\frac{hc}{8\pi^{2}\nu_m}\bigl(\tilde\nabla_\Phi^{\mathrm{mech}}\bigr)^{2}+qA_t-\frac{q}{m}\vec S\cdot\vec B\Bigr]\tilde\chi ,
+i \frac{h}{2\pi}\,\partial_{r'_t}\tilde\chi=\Bigl[-\frac{hc}{8\pi^{2}\nu_m}\bigl(\tilde\nabla_{\mathrm{mech},\Phi}\bigr)^{2}+qA_t-\frac{q}{m}\vec S\cdot\vec B\Bigr]\tilde\chi ,
 $$
 
 and varying $\tilde\chi$ gives its conjugate. The two are the parent's equations, with the last term the limit's addition.
@@ -114,7 +114,7 @@ What it does not reach. The next order. Fine structure, the Darwin term and the 
 The Pauli action is the Dirac action in the rest frame, expanded to first order in $1/m$ with the small component eliminated. It is the Schrödinger action plus $\frac{q}{m}\vec S\cdot\vec B$, with $\vec S=\frac{h}{4\pi}\vec n_{\mathrm{rot}}$, and the coefficient is fixed at $g=2$ because the spin and mass currents come from the same kinetic term. The current is the Schrödinger one, the spin precesses without a current of its own, and the error is the dropped second time derivative, of order $1/m$.
 
 $$
-S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}(i \frac{h}{2\pi}\partial_{r'_t}-qA_t)\tilde\chi\bigr]-\frac{hc}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_\Phi^{\mathrm{mech}}\tilde\chi)^{*}\tilde\nabla_\Phi^{\mathrm{mech}}\tilde\chi\bigr]+\frac{q}{m}\vec S\cdot\vec B\Bigr\}.
+S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}(i \frac{h}{2\pi}\partial_{r'_t}-qA_t)\tilde\chi\bigr]-\frac{hc}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi)^{*}\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi\bigr]+\frac{q}{m}\vec S\cdot\vec B\Bigr\}.
 $$
 ## Summary of Notation
 | Symbol | Meaning |
@@ -124,7 +124,7 @@ $$
 | $\tilde\Xi=e^{-ik_m r'_t}\tilde\chi$ | Rest-phase decomposition |
 | $\tilde\chi$ | Residual (non-relativistic) field |
 | $\nu_m=\frac{mc}{h}$ | Mass wave number |
-| $\tilde\nabla_\Phi^{\mathrm{mech}}$ | Mechanical gradient, $\tilde\nabla_\Phi-\frac{2\pi iq}{h}\vec A$ |
+| $\tilde\nabla_{\mathrm{mech},\Phi}$ | Mechanical gradient, $\tilde\nabla_\Phi-\frac{2\pi iq}{h}\vec A$ |
 | $\vec n_{\mathrm{rot}},\ \vec S=\frac{h}{4\pi}\vec n_{\mathrm{rot}}$ | Spin direction and spin vector |
 | $\vec B=\mu\vec H$ | Magnetic induction |
 | $g$ | Gyromagnetic ratio; the limit fixes $g=2$ |

@@ -30,7 +30,7 @@ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd
 
 **On the ordering, stated once.** The free companion orders the boost first and obtains a cross term between the rotor's rate and the boost axis in the temporal slot. The coupled companion orders the rotor first and obtains the phase's term alone. The two orderings describe the same field and differ by conjugating the boost axis by the rotor; the split of the eight equations into evolutions and constraints differs between them, and this article uses the coupled companion's split throughout and does not transfer the free one.
 
-The connection. $\tilde A_\Phi=i a'_t e_t+\vec A$ with real components, $ϙ$ the coupling, $q=-ϙ$, and $\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$. The mechanical momentum is $\vec\pi=\vec p-q\vec A$. The densities are $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$.
+The connection. $\tilde A_\Phi=i a'_t e_t+\vec A$ with real components, $ϙ$ the coupling, $q=-ϙ$, and $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$. The mechanical momentum is $\vec\pi=\vec p-q\vec A$. The densities are $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$.
 
 ## The Action in the Word
 
@@ -151,7 +151,7 @@ The coupled Dirac polar action varies into the charged spin-half fluid's equatio
 | --- | --- |
 | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}\tilde U_{\Psi,\mathrm b}$ | the word, coupled companion's ordering |
 | $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ | proper density and Lorentz factor |
-| $\mathcal A^{\mathrm{gco}}_{\imath}$ | $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
 | $\vec\pi=\vec p-q\vec A$ | mechanical momentum |
 | $\hat n_{\mathrm{rot}}$ | boost axis in the body frame |
 | $p_{\theta_{\mathrm{axr}}}$ | spin momentum, $-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$ |

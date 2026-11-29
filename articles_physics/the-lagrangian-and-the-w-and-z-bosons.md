@@ -186,7 +186,7 @@ which are exactly the sources in the equations of motion. The identification of 
 The electromagnetic current. The combination that survives the breaking is
 
 $$
-J^{\mathrm{em}}_{\imath}=J^3_{\imath}+J^{Y}_{\imath} ,
+J_{\mathrm{em},\imath}=J^3_{\imath}+J^{Y}_{\imath} ,
 $$
 
 with the charge operator $Q=T_3+Y$, and its conservation is exact because the unbroken generator annihilates the vacuum. The charged current $J^{\pm}_{\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ is conserved as an equation of motion but not as a symmetry of the vacuum, and that difference is the reason the $W$ is massive and the photon is not.

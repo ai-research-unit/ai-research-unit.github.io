@@ -505,7 +505,7 @@ the two parts $f_\pm$ being the images of $f$ under the two complementary projec
 The Dirac equation is usually carried by four arrays that anticommute in pairs and act on a column. The same anticommutation holds inside $\mathbb{B}$, and over the reals the biquaternion algebra is the even part of the Clifford algebra those four real arrays generate,
 
 $$
-\mathrm{Cl}_{1,3}(\mathbb{R})^{\mathrm{even}}\cong\mathrm{Cl}_{3,0}(\mathbb{R})\cong M_2(\mathbb{C})\cong\mathbb{B},
+\mathrm{Cl}_{1,3}(\mathbb{R})_{\mathrm{even}}\cong\mathrm{Cl}_{3,0}(\mathbb{R})\cong M_2(\mathbb{C})\cong\mathbb{B},
 $$
 
 all four of real dimension eight, so the equation can be carried by $\mathbb{B}$ directly.

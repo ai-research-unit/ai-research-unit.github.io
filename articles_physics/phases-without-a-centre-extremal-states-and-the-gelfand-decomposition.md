@@ -61,7 +61,7 @@ The construction that produces phases is the following, and it is the assessment
 **The decomposition.** Gelfand gives an isomorphism of that algebra with the continuous functions on its compact spectrum $\mathcal{X}$, and Riesz–Markov turns each state into a probability measure $\digamma_{\mathrm{msr}}$ on $\mathcal{X}$. Applied to the mixed correlation function of a subsequential limit,
 
 $$
-S^{\mathrm{mix}}(v;x)=\int_{\mathcal{X}}S^{\xi}(v;x)\,d\digamma_{\mathrm{msr}}(\xi),
+S_{\mathrm{mix}}(v;x)=\int_{\mathcal{X}}S^{\xi}(v;x)\,d\digamma_{\mathrm{msr}}(\xi),
 $$
 
 with $S^{\xi}$ the component correlation at the character $\xi$. Each component clusters, and each component satisfies the axioms of *The Osterwalder–Schrader Axioms in Biquaternionic Form*. The measure $\digamma_{\mathrm{msr}}$ is the phase decomposition.
@@ -152,7 +152,7 @@ The infinite-volume limit is only subsequential, and the set of its cluster poin
 | $\mathcal{X}$ | Gelfand spectrum of the commutative algebra; the set of phases |
 | $\xi\in\mathcal{X}$ | A character; a pure phase |
 | $\digamma_{\mathrm{msr}}$ | Probability measure on $\mathcal{X}$; the phase decomposition |
-| $S^{\xi}$, $S^{\mathrm{mix}}$ | Component correlation and its barycentre |
+| $S^{\xi}$, $S_{\mathrm{mix}}$ | Component correlation and its barycentre |
 | $\omega_\pm$, $m=\pm0.7104118$ | The two pure phases of the mean-field model at $T=0.8$ |
 | $\tfrac12(\omega_++\omega_-)$ | The symmetric mixture; magnetization zero |
 

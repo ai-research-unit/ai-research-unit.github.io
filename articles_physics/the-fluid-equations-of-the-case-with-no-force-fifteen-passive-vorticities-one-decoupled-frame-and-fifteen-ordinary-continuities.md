@@ -246,7 +246,7 @@ $$
 
 | current | expression | divergence | closes? |
 |---|---|---|---|
-| **scalar** | $j_{a}^{\mathrm{sc}}=2i\operatorname{tr}\bigl((\partial_{\imath}\Xi)[t_{a},\Xi]\bigr)$ | $2i\operatorname{tr}\bigl((\Box\Xi)[t_{a},\Xi]\bigr)+$ cyclic | **yes**, on shell, for any invariant $V$ |
+| **scalar** | $j_{\mathrm{sc},a}=2i\operatorname{tr}\bigl((\partial_{\imath}\Xi)[t_{a},\Xi]\bigr)$ | $2i\operatorname{tr}\bigl((\Box\Xi)[t_{a},\Xi]\bigr)+$ cyclic | **yes**, on shell, for any invariant $V$ |
 | **fermion** | $\bar\xi\gamma^{\imath}t_{a}\xi$ | $\propto\bar\xi\,[\mathbb M(\Xi),t_{a}]\,\xi$ | **only if** $[\mathbb M,t_{a}]=0$ |
 
 **The scalar row, in full.** The cyclic term vanishes by cyclicity of the trace; the first term vanishes **on shell**, because $\Box\Xi=-\tfrac12\nabla_{\Xi}V$ and $\nabla_{\Xi}V$ is a polynomial in $\Xi$ — the potential is built from the invariants $\operatorname{tr}\Xi^{n}$ — **so it commutes with $\Xi$ and the trace of its commutator is zero.** The fifteen scalar charges close exactly, for any potential the census admits, **and the invariance of the potential under $\Xi\mapsto U\Xi U^{\dagger}$ is the whole of the reason.**
@@ -543,7 +543,7 @@ $$
 | symbol | meaning |
 |---|---|
 | $\Omega_{\imath}$ | frame velocity; at $g_{4}=0$ the pure Maurer–Cartan form $U^{\dagger}_{\mathrm{frm}}\partial_{\imath}U_{\mathrm{frm}}$, anti-Hermitian, $16$ real components per $\imath$ |
-| $j_{a}^{\mathrm{sc}}$, $j_{a}$ | scalar current $2i\operatorname{tr}((\partial_{\imath}\Xi)[t_{a},\Xi])$, and the full current including the fermion bilinear |
+| $j_{\mathrm{sc},a}$, $j_{a}$ | scalar current $2i\operatorname{tr}((\partial_{\imath}\Xi)[t_{a},\Xi])$, and the full current including the fermion bilinear |
 | $-g_{4}f_{abc}A_{b}X_{c}$ | the exchange term; zero at $g_{4}=0$, and the single source of all four ordinary-statement failures |
 | $m^{2}_{(k,l)}$ | $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$, the stratification stiffness; identically zero here |
 | $\rho_{k}$ | the four eigenvalue labels of $\Xi$, $\rho_{1}\ge\dots\ge\rho_{4}$ |

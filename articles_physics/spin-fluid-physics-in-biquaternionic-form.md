@@ -80,7 +80,7 @@ the quantum part unchanged because it depends on the density alone and the therm
 The vorticity is
 
 $$
-\omega^{\mathrm{vrt}}_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath},
+\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath},
 $$
 
 the antisymmetric part of the flow's gradient, built from the flow element's components; the polarization $\omega_{k\jmath}$ is a thermodynamic variable describing how the elements are spinning about their own centres. A fluid can rotate without polarized elements and be polarized without rotating, and the two names are distinguished in this article's notation by the label $\mathrm{vrt}$ on the vorticity.
@@ -88,17 +88,17 @@ the antisymmetric part of the flow's gradient, built from the flow element's com
 Local equilibrium ties the two together, and the tie is the source of the spin-rotation coupling. In equilibrium a fluid element in a rotating flow is polarized in proportion to the rotation, with the standard result quoted:
 
 $$
-\mu_{\mathrm{spn}}^{\mathrm{eq}}=\frac{hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}}{2},
+\mu_{\mathrm{eq},\mathrm{spn}}=\frac{hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},
 \qquad
-P_{\mathrm{pol}}=\tanh\left(\frac{\mu_{\mathrm{spn}}^{\mathrm{eq}}}{k_B T}\right),
+P_{\mathrm{pol}}=\tanh\left(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{k_B T}\right),
 $$
 
-with $\omega^{\mathrm{vrt}}_{\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}=3.1643\times10^{-12}\,\mathrm{J}$ and $k_BT=2.4033\times10^{-11}\,\mathrm{J}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}=1.0546\times10^{-11}\,\mathrm{J}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.
+with $\omega_{\mathrm{vrt},\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=3.1643\times10^{-12}\,\mathrm{J}$ and $k_BT=2.4033\times10^{-11}\,\mathrm{J}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=1.0546\times10^{-11}\,\mathrm{J}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.
 
 With the polarization and the vorticity both present, the energy density gains
 
 $$
-e_{\mathrm{rot}}=-\,\frac{1}{2}\,\omega^{\mathrm{vrt}}_{k\jmath}\,S_{\Psi,k\jmath},
+e_{\mathrm{rot}}=-\,\frac{1}{2}\,\omega_{\mathrm{vrt},k\jmath}\,S_{\Psi,k\jmath},
 $$
 
 the standard spin-rotation coupling: **a polarized element aligned with the rotation sits lower in energy, and a misaligned one sits higher.** The display is the third term of the first law with the angular velocity replaced by the flow's vorticity, and the replacement is valid only in local equilibrium — which is the same restriction as before, and the article keeps track of it.
@@ -148,7 +148,7 @@ the standard diffusion equation with a source, in the variable whose gradient th
 The polarization relaxes to its local equilibrium value on a time scale $\tau_{\mathrm{spn}}$, and the relaxation is the spin channel's answer to the shear's viscosity.
 
 $$
-\frac{d}{dt}\left(S_{\Psi,k,k\jmath}-S_{\Psi,k,k\jmath}^{\mathrm{eq}}\right)=-\,\frac{1}{\tau_{\mathrm{spn}}}\left(S_{\Psi,k,k\jmath}-S_{\Psi,k,k\jmath}^{\mathrm{eq}}\right),
+\frac{d}{dt}\left(S_{\Psi,k,k\jmath}-S_{\Psi,\mathrm{eq},k,k\jmath}\right)=-\,\frac{1}{\tau_{\mathrm{spn}}}\left(S_{\Psi,k,k\jmath}-S_{\Psi,\mathrm{eq},k,k\jmath}\right),
 $$
 
 the relaxation-time approximation, which is the standard closure and is quoted as such. Its solution is exponential, and its content is one number: how long a polarized element remembers its polarization.
@@ -169,7 +169,7 @@ Written with the corpus's letters, the caution is
 
 $$
 \frac{\partial p_{\mathrm{th}}}{\partial \omega_{k\jmath}}\neq S_{\Psi,k\jmath}
-\qquad\text{when }\omega_{k\jmath}\neq\omega_{k\jmath}^{\mathrm{eq}},
+\qquad\text{when }\omega_{k\jmath}\neq\omega_{\mathrm{eq},k\jmath},
 $$
 
 and the inequality is the statement that the two sides are different objects rather than two values of one. The left side is the derivative of the equation of state along the equilibrium surface; the right side is the actual spin density, which relaxes towards that surface at its own rate. They agree only on the surface.
@@ -218,7 +218,7 @@ Interpretation, and marked as such. That the spin element is $\tfrac{h}{4\pi}$ t
 
 A spin fluid has two intensive variables. The spin potential $\mu_{\mathrm{spn}}$ is conjugate to the spin polarization, whose element is the rotor's generator conjugated into the fluid's frame, $\tilde S_{\Psi,k}=\tfrac{h}{4\pi}\tilde u_{\mathrm r}\tilde e_{k\jmath}\tilde u_{\mathrm r}^{\natural}\omega_{k\jmath}$, with the six components $\omega_{k\jmath}$ antisymmetric and every index low. The first law gains one term, $dw_{\mathrm{fl}}=Tds_{\mathrm{ent}}+\mu_{\mathrm{chm}}d\rho_{\mathrm{num}}+\tfrac12\omega_{k\jmath}dS_{\Psi,k,k\jmath}$, and the equation of state gains one argument.
 
-Rotational flow and spin gradients couple. The vorticity $\omega^{\mathrm{vrt}}_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{spn}}^{\mathrm{eq}}=hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{spn}}^{\mathrm{eq}}/k_BT)$, which is $0.065\,738$ at $hf_{\mathrm{frq},\mathrm{mag}}^{\mathrm{vrt}}=3.1643\times10^{-12}\,\mathrm{J}$ and $0.215\,946$ at $1.0546\times10^{-11}\,\mathrm{J}$ for $k_BT=2.4033\times10^{-11}\,\mathrm{J}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega^{\mathrm{vrt}}_{k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.
+Rotational flow and spin gradients couple. The vorticity $\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{eq},\mathrm{spn}}=hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{eq},\mathrm{spn}}/k_BT)$, which is $0.065\,738$ at $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=3.1643\times10^{-12}\,\mathrm{J}$ and $0.215\,946$ at $1.0546\times10^{-11}\,\mathrm{J}$ for $k_BT=2.4033\times10^{-11}\,\mathrm{J}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.
 
 Spin diffusion is $J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{\mathrm{spn}}$, with the production $\sigma_{\mathrm{ent,spn}}=T^{-1}\kappa_{\mathrm{spn}}(\partial_{\imath}\mu_{\mathrm{spn}})(\partial_{\imath}\mu_{\mathrm{spn}})\ge0$, real by the inherited declaration. Spin relaxation drives the polarization to its equilibrium value on the time scale $\tau_{\mathrm{spn}}$; with $\tau_{\mathrm{spn}}=1.6678\times10^{-24}\,\mathrm{s}$ the surviving fraction is $0.367\,879$ after $1.6678\times10^{-24}\,\mathrm{s}$ and $4.540\times10^{-5}$ after $1.6678\times10^{-23}\,\mathrm{s}$.
 
@@ -229,18 +229,18 @@ The caution is the article's centre: $\partial p_{\mathrm{th}}/\partial\omega_{k
 | Symbol | Meaning |
 |---|---|
 | $\mu_{\mathrm{spn}}$ | Spin potential |
-| $\mu_{\mathrm{spn}}^{\mathrm{eq}}$ | Its equilibrium value |
+| $\mu_{\mathrm{eq},\mathrm{spn}}$ | Its equilibrium value |
 | $\mu_{\mathrm{chm}}$ | Chemical potential |
 | $\omega_{k\jmath}=-\omega_{\jmath k}$ | Spin polarization components |
-| $\omega^{\mathrm{vrt}}_{\imath\jmath}$ | Vorticity of the flow |
-| $\omega^{\mathrm{vrt}}_{\mathrm{mag}}$ | Magnitude of the rotation vector |
+| $\omega_{\mathrm{vrt},\imath\jmath}$ | Vorticity of the flow |
+| $\omega_{\mathrm{vrt},\mathrm{mag}}$ | Magnitude of the rotation vector |
 | $\tilde S_{\Psi,k}$ | Spin element |
 | $S_{\Psi,k,k\jmath}$ | Components of the spin current, three labels, all low |
 | $S_{\Psi,k\jmath}\equiv S_{\Psi,t,k\jmath}$ | Spin density, the temporal slot of the current; the conjugate of $\omega_{k\jmath}$ |
 | $J_{\Psi,\mathrm{spn},k}$ | Spin diffusion current of the $\upsilon$ direction, Fick's law with the coefficient $\kappa_{\mathrm{spn}}$ |
 | $\chi_{\mathrm{spn}}=\partial s_{\mathrm{ent}}/\partial\mu_{\mathrm{spn}}$ | Spin susceptibility, the entropy density's derivative with respect to the spin potential |
 | $D_{\mathrm{spn}}=\kappa_{\mathrm{spn}}/\chi_{\mathrm{spn}}$ | Spin diffusivity, with $\ell_{\mathrm{spn}}=\sqrt{D_{\mathrm{spn}}\tau}$ |
-| $S_{\Psi,k,k\jmath}^{\mathrm{eq}}$ | Its equilibrium value |
+| $S_{\Psi,\mathrm{eq},k,k\jmath}$ | Its equilibrium value |
 | $\tilde u_{\mathrm r}$ | Rotor of the polar form |
 | $\tilde e_{k\jmath}$ | Antisymmetric basis element |
 | $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ | Proper density |

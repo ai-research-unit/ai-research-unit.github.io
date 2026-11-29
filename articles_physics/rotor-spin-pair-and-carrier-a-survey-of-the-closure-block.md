@@ -135,7 +135,7 @@ verified to $0$. On a carrier of spin $s$ the same sum is $-s(s+1)$, so $s(s+1)=
 The product: two rotors, and the other two labels from the Clebsch–Gordan series. One factor on one side is not an action by automorphisms, since $L_X(YZ)=XYZ$ while $L_X(Y)L_X(Z)=XYXZ$: the two displays carry one copy of $X$ and two. A two-sided product carries one copy on each side, so a pair of rotors acts by $X\mapsto\tilde qX\tilde p$, and the diagonal generator is the difference of the two families,
 
 $$
-A_{\imath}^{\mathrm{tot}}=A_{\imath}-A_{\imath}',\qquad A_{\imath}'=\tfrac12R_{\vec e_k},
+A_{\mathrm{tot},\imath}=A_{\imath}-A_{\imath}',\qquad A_{\imath}'=\tfrac12R_{\vec e_k},
 $$
 
 which satisfies the standard bracket, because the minus sign of the right bracket cancels the minus sign of the difference. Each factor carries $\tfrac12$, and the addition rule for the labels of $SU(2)$ gives

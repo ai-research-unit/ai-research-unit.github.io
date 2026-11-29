@@ -29,7 +29,7 @@ with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost 
 The letters. The measure is $\mathrm{d}^{4}r$, $\partial/\partial R_t=-i\,\partial/\partial r'_t$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=\frac{mc}{h}$. The fluid's velocity is the unit four-vector $u_{\imath}$, the field is $A_{\imath}=\varrho u_{\imath}$, and the derivative of the direction is $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ with $D$ the projected gradient. The field strength splits algebraically,
 
 $$
-F^{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u
+F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u
 $$
 
 in the corpus's notation for the split, which is the identity $F(D)(ru)=r(Du)+\mathrm{d}r\wedge u$ read in the chart.
@@ -152,7 +152,7 @@ The Proca polar action varies into four equations, and the fluid's two are the d
 | $\tilde U_{\Psi,\mathrm b}$ | boost of rapidity $\theta_{\mathrm{rpd}}$ about $\hat u_{\mathrm b}$ |
 | $A_{\imath}=\varrho u_{\imath}$ | the field as density times unit flow |
 | $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ | derivative of the direction |
-| $F^{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u$ | the algebraic split of the field strength |
+| $F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u$ | the algebraic split of the field strength |
 | $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ | the Lorenz scalar |
 | $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ | stiff equation of state, from the mass term |
 | $\nu_m$ | $mc/h$ |

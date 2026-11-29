@@ -61,10 +61,10 @@ It is scalar because the operator is central and second order in space. The kine
 The constant setting's symbol is an element. There the equation is the free one with $\tilde H_\Psi$ replaced by
 
 $$
-\tilde H^{\mathrm{gco}}_\Psi=\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)e_t+i\big(\vec h_\Psi-q\vec A\big),
+\tilde H_{\mathrm{gco},\Psi}=\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)e_t+i\big(\vec h_\Psi-q\vec A\big),
 $$
 
-so the symbol is $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H^{\mathrm{gco}}_\Psi$, and the determinant is $\big((hf_{\mathrm{frq}}-h_t+ϙ\omicron_{\mathrm{pot}})^{2}-\lvert\vec h_\Psi-q\vec A\rvert^{2}\big)^{2}$. The element survives because the free Hamiltonian had a vector part, and the connection shifts that part by the vector potential.
+so the symbol is $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$, and the determinant is $\big((hf_{\mathrm{frq}}-h_t+ϙ\omicron_{\mathrm{pot}})^{2}-\lvert\vec h_\Psi-q\vec A\rvert^{2}\big)^{2}$. The element survives because the free Hamiltonian had a vector part, and the connection shifts that part by the vector potential.
 
 The two settings do not compete. The operator setting's scalar symbol is the symbol of the differential operator; the constant setting's element symbol is the symbol of the ordinary differential equation. They coincide on a plane wave of a constant Hamiltonian with $\vec h_\Psi=h\,\vec\nu_\Phi$, which is the statement that the two settings agree where both are defined.
 
@@ -116,7 +116,7 @@ independent of $\vec A$ and of $\omicron_{\mathrm{pot}}$. A central difference a
 
 Why it cannot move. The vector potential enters the symbol inside a square, and a shift inside a square changes the first derivative and not the second. **So the effective mass is the bare mass**, and the coupling does not renormalise it.
 
-The gap. In the constant setting the two eigenvalues of $L_{\tilde H^{\mathrm{gco}}_\Psi}$ are $\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)\pm\lvert\vec h_\Psi-q\vec A\rvert$, so the gap is $2\lvert\vec h_\Psi-q\vec A\rvert$. With $\lvert\vec h_\Psi\rvert=0.616441$ the free gap is $1.232882$; with $ϙ\vec A=(0.35,0.25,0)$ the gap is $1.503329$. The vector potential moves the gap, and it moves it by adding to the vector part.
+The gap. In the constant setting the two eigenvalues of $L_{\tilde H_{\mathrm{gco},\Psi}}$ are $\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)\pm\lvert\vec h_\Psi-q\vec A\rvert$, so the gap is $2\lvert\vec h_\Psi-q\vec A\rvert$. With $\lvert\vec h_\Psi\rvert=0.616441$ the free gap is $1.232882$; with $ϙ\vec A=(0.35,0.25,0)$ the gap is $1.503329$. The vector potential moves the gap, and it moves it by adding to the vector part.
 
 The scalar potential moves nothing of the gap. With the same Hamiltonian and $ϙ\omicron_{\mathrm{pot}}=0.4$ alone, the gap stayed $1.232882$, and the symbol's value at one frequency changed by exactly $-0.400000$. A scalar potential translates the pair and leaves its spacing.
 
@@ -195,8 +195,8 @@ The connection is central in every slot, so the symbol remains one scalar or one
 | $hf_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}$ | The covariant frequency; the first invariant $\mathcal E$ |
 | $h\,\vec\nu_{\Phi}-q\vec A$ | The mechanical momentum $\vec\pi$; the second invariant |
 | $\sigma_{\mathrm{gco}}=\sigma_{\mathrm{free}}(\omega+\frac{2\pi ϙ\omicron_{\mathrm{pot}}}{h},2\pi\vec\nu_{\Phi}-\frac{q\vec A}{h})$ | The translation identity of the operator setting |
-| $\sigma_{\mathrm{gco}}=hf_{\mathrm{frq}}\,e_t-\tilde H^{\mathrm{gco}}_\Psi$ | The constant setting's element symbol |
-| $\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ | The shifted Hamiltonian |
+| $\sigma_{\mathrm{gco}}=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$ | The constant setting's element symbol |
+| $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ | The shifted Hamiltonian |
 | $\partial^{2}\sigma/\partial \nu_{\Phi,k}^{2}=-\frac{h^{2}}{4\pi^{2}}/m=-0.588235$ | The curvature; the effective mass; invariant |
 | $2\lvert\vec h_\Psi-q\vec A\rvert$ | The gap; $1.232882$ free, $1.503329$ with the quoted $\vec A$ |
 | $h_t-ϙ\omicron_{\mathrm{pot}}\pm\lvert\vec h_\Psi-q\vec A\rvert$ | The pole pair; translated, with spacing that is invariant |

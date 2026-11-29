@@ -166,9 +166,9 @@ $$
 is conserved, and it is central. The transverse problem has two independent oscillator structures: the **cyclotron** ladder, built from $\tilde\pi_x$ and $\tilde\pi_y$, which raises the energy by $hf_{\mathrm{frq},c}$, and the **guiding-centre** ladder, built from the centre-of-orbit coordinates
 
 $$
-R_{\imath}=x_{\imath}+\frac{1}{m\omega_c^{\mathrm{s}}}\,\varepsilon_{k l\,n_{\mathrm{idx}}}\,\tilde\pi_l\,\vec u_{B,m} ,
+R_{\imath}=x_{\imath}+\frac{1}{m\omega_{\mathrm{s},c}}\,\varepsilon_{k l\,n_{\mathrm{idx}}}\,\tilde\pi_l\,\vec u_{B,m} ,
 \qquad
-\omega_c^{\mathrm{s}}=\frac{ϙB}{m} ,
+\omega_{\mathrm{s},c}=\frac{ϙB}{m} ,
 $$
 
 which commutes with the Hamiltonian and moves the orbit from one degenerate state to another without changing the energy; here $\vec u_B=\vec B/B$ is the unit field direction and $\omega_c^{\mathrm s}$ is the signed cyclotron frequency. In the plane transverse to the field the guiding-centre coordinates are a canonical pair with a central commutator,

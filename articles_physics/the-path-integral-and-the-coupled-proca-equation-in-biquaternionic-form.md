@@ -84,15 +84,15 @@ which is $\tilde\nabla_{\mathrm{gco},\Phi}\tilde F_{\mathrm{gco}}-4\pi^{2}\nu_m^
 The two projectors are the covariant ones and the split is the free split. With
 
 $$
-P_L^{\mathrm{gco}}=\tilde\nabla_{\mathrm{gco},\Phi}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\bigr)^{-1}D_{\mathrm{gco}},
+P_{\mathrm{gco},L}=\tilde\nabla_{\mathrm{gco},\Phi}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\bigr)^{-1}D_{\mathrm{gco}},
 \qquad
-P_T^{\mathrm{gco}}=1-P_L^{\mathrm{gco}},
+P_{\mathrm{gco},T}=1-P_{\mathrm{gco},L},
 $$
 
 the same two-line computation as in the free case gives
 
 $$
-\boxed{\;P_{\mathrm{gco}}=\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)P_T^{\mathrm{gco}}-4\pi^{2}\nu_m^{2}P_L^{\mathrm{gco}}\; }
+\boxed{\;P_{\mathrm{gco}}=\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)P_{\mathrm{gco},T}-4\pi^{2}\nu_m^{2}P_{\mathrm{gco},L}\; }
 $$
 
 because the covariant gradient and the covariant divergence still compose to the covariant d'Alembertian. The mass is still the only thing that acts on the longitudinal direction, and it acts on it with no derivative, no connection and no background in it.
@@ -130,7 +130,7 @@ What is not forced is the ordinary divergence. The covariant divergence and the 
 The constraint is what the saddle's longitudinal part is, and the mass is what it costs. In the transverse-longitudinal split the saddle is
 
 $$
-\tilde A^{\mathrm{cl}}=-\frac{P_T^{\mathrm{gco}}\tilde J}{(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}}+\frac{P_L^{\mathrm{gco}}\tilde J}{4\pi^{2}\nu_m^{2}} ,
+\tilde A_{\mathrm{cl}}=-\frac{P_{\mathrm{gco},T}\tilde J}{(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}}+\frac{P_{\mathrm{gco},L}\tilde J}{4\pi^{2}\nu_m^{2}} ,
 $$
 
 exactly as in the free case with the covariant operators in place. The longitudinal response is still local and still weighted by $1/\nu_m^{2}$, and this is the same statement as the free article's: the constrained direction does not propagate.
@@ -209,7 +209,7 @@ The coupled field has a charge, because the enlarged carrier has a phase and the
 | $\tilde F_{\mathrm{gco}}=\mathrm{Vect}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)$ | The coupled field strength |
 | $\tilde V=\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ | The bilinear term; a pure vector |
 | $\mathrm{Sc}(\tilde V)=0$ | Why the mixed term does not touch the constraint |
-| $P_{\mathrm{gco}}=((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2})P_T^{\mathrm{gco}}-4\pi^{2}\nu_m^{2}P_L^{\mathrm{gco}}$ | The coupled split |
+| $P_{\mathrm{gco}}=((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2})P_{\mathrm{gco},T}-4\pi^{2}\nu_m^{2}P_{\mathrm{gco},L}$ | The coupled split |
 | $\det P_{\mathrm{gco}}=(\det((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}))^{3}(-4\pi^{2}\nu_m^{2})$ | The determinant; coupling deforms only the cube |
 | $D_{\mathrm{gco}}\tilde A=\mathrm{Sc}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)=0$ | The covariant Lorenz condition |
 | $e^{\frac{2\pi iϙ\Gamma}{h}}$ | The local transformation; unit Jacobian |

@@ -49,7 +49,7 @@ $$
 =\big\langle\tilde X,\sigma_{\mathrm{gco}}(\omega)\tilde X\big\rangle ,
 $$
 
-because the spatial derivatives vanish on a constant $\tilde X$ and the covariant time derivative becomes a number. The kernel is the element-form symbol of the companion, with $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H^{\mathrm{gco}}_\Psi$ and $\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$.
+because the spatial derivatives vanish on a constant $\tilde X$ and the covariant time derivative becomes a number. The kernel is the element-form symbol of the companion, with $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$ and $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$.
 
 With $\tilde\Xi=e^{-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r}\tilde X_0$, the covariant spatial derivative becomes the number $i\nu_{\Phi,k}+\frac{2\pi iϙ A_{\imath}}{h}$, so
 
@@ -177,7 +177,7 @@ The mass term shifts neither the charge nor the reality of the bilinear: it ente
 
 ## The Noether Currents: The Energy Is the Symbol at Zero Frequency
 
-The energy on a mode is $E=\mathrm{Sc}\big(\tilde X^{*}\tilde H^{\mathrm{gco}}_\Psi\tilde X\big)$, and the symbol at zero frequency is $\sigma_{\mathrm{gco}}(0)=-\tilde H^{\mathrm{gco}}_\Psi$. So
+The energy on a mode is $E=\mathrm{Sc}\big(\tilde X^{*}\tilde H_{\mathrm{gco},\Psi}\tilde X\big)$, and the symbol at zero frequency is $\sigma_{\mathrm{gco}}(0)=-\tilde H_{\mathrm{gco},\Psi}$. So
 
 $$
 E=-\big\langle\tilde X,\sigma_{\mathrm{gco}}(0)\tilde X\big\rangle ,
@@ -224,7 +224,7 @@ The symbol is invariant in the invariant coordinates: the four shifts cancel, ve
 | Symbol | Meaning |
 | --- | --- |
 | $S_\omega[\tilde X]=\int\mathrm{d}t'\,\big\langle\tilde X,\sigma_{\mathrm{gco}}(\omega)\tilde X\big\rangle$ | The coupled action at fixed frequency; constant setting |
-| $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H^{\mathrm{gco}}_\Psi$ | The element symbol; the form's kernel |
+| $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$ | The element symbol; the form's kernel |
 | $\sigma_{\mathrm{gco}}(\omega,2\pi\vec\nu_{\Phi})=hf_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}-\lvert h\,\vec\nu_{\Phi}-q\vec A\rvert^{2}/(2m)$ | The scalar symbol; operator setting |
 | $\mathcal E=hf_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}$, $\vec\pi=h\,\vec\nu_{\Phi}-q\vec A$ | The two invariants; the symbol's only arguments |
 | $\omega\mapsto\omega-\frac{2\pi ϙ}{h}\partial_{t'}\Gamma$, $2\pi\vec\nu_{\Phi}\mapsto2\pi\vec\nu_{\Phi}+\frac{ϙ}{h}\vec\nabla_\Phi\Gamma$ | The mode's representative shifts; they cancel in the symbol |

@@ -112,7 +112,7 @@ Why the sign is not a counterexample to the invariance. A transformation with a 
 The momentum-space kernel is the free one at the covariant wavevector. Because each component of the connection is central, the coupled Green's function in a constant potential is the free one evaluated at shifted argument,
 
 $$
-\mathcal S_L^{\mathrm{gco}}(\tilde\Upsilon_\Phi)=\mathcal S_L^{0}\bigl(\tilde\Upsilon_{\Phi,\mathrm{gco}}\bigr)
+\mathcal S_{\mathrm{gco},L}(\tilde\Upsilon_\Phi)=\mathcal S_L^{0}\bigl(\tilde\Upsilon_{\Phi,\mathrm{gco}}\bigr)
 =\frac{\tilde\Upsilon_{\Phi,\mathrm{gco}}-i\nu_m}{\nu_m^{2}+\langle\tilde\Upsilon_{\Phi,\mathrm{gco}}\rangle_{\natural}},
 $$
 

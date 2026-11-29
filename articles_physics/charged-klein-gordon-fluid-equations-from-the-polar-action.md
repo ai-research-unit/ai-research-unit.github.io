@@ -23,7 +23,7 @@ The connection and the coupling. $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ a
 $$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi,
 \qquad
-\mathcal A^{\mathrm{gco}}_{\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}.
+\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}.
 $$
 
 The mechanical momentum and energy are $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$, with $\omicron_{\mathrm{pot}}=c\,a'_t$. Time is $r'_t=c\,t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=\frac{mc}{h}$.
@@ -33,7 +33,7 @@ The mechanical momentum and energy are $\vec\pi=\vec p-q\vec A$ and $\mathcal E=
 The functional. The polar companion's action is the free polar action with the bracket replaced,
 
 $$
-S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}\bigl(\mathcal A^{\mathrm{gco}}_{\imath}\bigr)^{*}\Bigr]-\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr)\,4\pi^{2}\nu_m^{2}\Bigr\},
+S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}\bigl(\mathcal A_{\mathrm{gco},\imath}\bigr)^{*}\Bigr]-\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr)\,4\pi^{2}\nu_m^{2}\Bigr\},
 $$
 
 summed over the four slots with the metric signs.
@@ -43,7 +43,7 @@ summed over the four slots with the metric signs.
 **The three pieces.** Expanding,
 
 $$
-\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}\bigl(\mathcal A^{\mathrm{gco}}\bigr)^{*}\bigr]
+\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco}}\bigl(\mathcal A_{\mathrm{gco}}\bigr)^{*}\bigr]
 =\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A\mathcal A^{*}\bigr]
 +\frac{2\pi i\,ϙ}{h}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigl(A\mathcal A^{*}-\mathcal A A\bigr)\bigr]
 +\frac{(2\pi)^{2}ϙ^{2}}{h^{2}}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]A^{2}.
@@ -60,10 +60,10 @@ Varying $\theta_{\mathrm{pha}}$. The phase appears in the bracket's central imag
 $$
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\frac{\partial\mathcal L}{\partial(\partial_{\imath}\theta_{\mathrm{pha}})}=0
 \qquad\Longrightarrow\qquad
-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\rho_{\mathrm{num}}V^{\mathrm{gco}}_{\Phi,\imath}\bigr)=0,
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\rho_{\mathrm{num}}V_{\mathrm{gco},\Phi,\imath}\bigr)=0,
 $$
 
-with $V^{\mathrm{gco}}_{\Phi,\imath}$ the mechanical four-velocity. On the central class this is
+with $V_{\mathrm{gco},\Phi,\imath}$ the mechanical four-velocity. On the central class this is
 
 $$
 \partial_{r'_t}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec v\bigr)=0,
@@ -103,10 +103,10 @@ with $\pi_{r'_t}=\mathcal E/c$ and $\vec\pi$ the mechanical momentum.
 
 **The frame is spared.** The connection reaches neither the boost's bracket nor the rotor's, so the six frame equations are the free ones with the mechanical momentum in place of the canonical. The count is unchanged: eight coordinates, eight second-order equations, no vanishing momentum.
 
-**The vorticity, from the chart.** The four-velocity is $\tilde V^{\mathrm{gco}}_\Phi=\tilde\pi/m$, and the field strength is the curl of the connection. In the chart the velocity's curl is
+**The vorticity, from the chart.** The four-velocity is $\tilde V_{\mathrm{gco},\Phi}=\tilde\pi/m$, and the field strength is the curl of the connection. In the chart the velocity's curl is
 
 $$
-\partial_{\imath}V^{\mathrm{gco}}_{\jmath}-\partial_{\jmath}V^{\mathrm{gco}}_{\imath}
+\partial_{\imath}V_{\mathrm{gco},\jmath}-\partial_{\jmath}V_{\mathrm{gco},\imath}
 =\frac{1}{m}\bigl(\partial_{\imath}\pi_{\jmath}-\partial_{\jmath}\pi_{\imath}\bigr)
 =\frac{q}{m}F_{\imath\jmath}+\frac{1}{m}\bigl(\partial_{\imath}\partial_{\jmath}-\partial_{\jmath}\partial_{\imath}\bigr)S_{\tilde\Xi},
 $$
@@ -155,10 +155,10 @@ The coupled polar action of the Klein–Gordon field varies into the charged sca
 | --- | --- |
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | external connection |
 | $ϙ$, $q=-ϙ$ | coupling and electric charge |
-| $\mathcal A^{\mathrm{gco}}_{\imath}$ | $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
 | $\vec\pi=\vec p-q\vec A$, $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$ | mechanical momentum and energy |
 | $\rho_{\mathrm{num}}=\varrho^{2}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | proper and charge densities |
-| $V^{\mathrm{gco}}_\Phi=\tilde\pi/m$ | mechanical four-velocity |
+| $V_{\mathrm{gco},\Phi}=\tilde\pi/m$ | mechanical four-velocity |
 | $F_{\imath\jmath}$ | field strength, the curl of the connection |
 | $Q_{\mathrm{qnt}}$ | $-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$, charge-blind |
 

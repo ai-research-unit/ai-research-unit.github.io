@@ -259,7 +259,7 @@ $$
 It has three strata, disjoint and exhaustive.
 
 $$
-\mathcal S^{\mathrm{s}}=\{\vec Q=0\},\qquad \mathcal S^{\mathrm{n}}=\{\vec Q\neq0,\,Q_t=0\},\qquad \mathcal S^{\mathrm{u}}=\{\vec Q\neq0,\,Q_t\neq0\} .
+\mathcal S_{\mathrm{s}}=\{\vec Q=0\},\qquad \mathcal S_{\mathrm{n}}=\{\vec Q\neq0,\,Q_t=0\},\qquad \mathcal S_{\mathrm{u}}=\{\vec Q\neq0,\,Q_t\neq0\} .
 $$
 
 On the cone the quaternionic norm is the square of the scalar part, so the cone contains units.
@@ -602,7 +602,7 @@ The Jordan frame is chosen. On the cone the two idempotents that split the flag 
 | $\mathcal{B}(\tilde Q)$ | the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ |
 | $\mathcal{J}(\tilde Q)$ | the Jordan basis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-},\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ |
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
-| $\mathcal S^{\mathrm{s}},\mathcal S^{\mathrm{n}},\mathcal S^{\mathrm{u}}$ | the scalar, nilpotent and unipotent strata |
+| $\mathcal S_{\mathrm{s}},\mathcal S_{\mathrm{n}},\mathcal S_{\mathrm{u}}$ | the scalar, nilpotent and unipotent strata |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four sectors of $(\langle\cdot\rangle_{\natural},B^2)$ |
 | $C(\tilde Q)$ | the centraliser |
 | $\tilde Q_s$, $\vec\Pi_{\mathrm{nil}}$ | the semisimple and nilpotent parts |

@@ -122,14 +122,14 @@ where $C_g$ is the Casimir constant of the Lie algebra in the normalization of t
 **The coefficient is the corpus's $b_0$.** The two normalizations differ by a factor $16\pi^{2}$:
 
 $$
-b_0^{\mathrm{corpus}}=16\pi^{2}\,b_0^{\mathrm{assessment}},
+b_{\mathrm{corpus},0}=16\pi^{2}\,b_{\mathrm{assessment},0},
 \qquad
-b_0^{\mathrm{assessment}}=\frac{11\,C_g}{48\pi^{2}} .
+b_{\mathrm{assessment},0}=\frac{11\,C_g}{48\pi^{2}} .
 $$
 
 For $SU(2)$, with $C_g=2$, the assessment's coefficient is $0.046439$ and sixteen times $\pi^{2}$ times it is $7.3333333333$, which is the corpus's $b_0=22/3$ to ten digits. For $SU(3)$, with $C_g=3$, the same arithmetic gives $11.0000000000$, which is the corpus's pure-glue $b_0$. The corpus's beta function and the assessment's tuning condition are one statement in two units.
 
-**The running laws are one equation.** The corpus writes $\beta_\kappa=-\kappa^{3}b_0/16\pi^{2}$; integrating, $\kappa^{2}\log(1/r)\to 8\pi^{2}/b_0$. The assessment writes $\log(1/r)\,g_W^{2}\to 1/(2b_0^{\mathrm{assessment}})$. The two constants are equal identically, since $8\pi^{2}/b_0=1/(2b_0^{\mathrm{assessment}})$ follows from $b_0=16\pi^{2}b_0^{\mathrm{assessment}}$, and numerically they are $10.7668411648$ for $SU(2)$ and $7.1778941099$ for $SU(3)$, in both cases to ten digits. The assessment's running coupling is the corpus's $\kappa$, and the two articles that compute the running — *The Renormalization Group in Biquaternionic Form* and *Asymptotic Freedom and the Running of the Strong Coupling* — are computing the same number.
+**The running laws are one equation.** The corpus writes $\beta_\kappa=-\kappa^{3}b_0/16\pi^{2}$; integrating, $\kappa^{2}\log(1/r)\to 8\pi^{2}/b_0$. The assessment writes $\log(1/r)\,g_W^{2}\to 1/(2b_{\mathrm{assessment},0})$. The two constants are equal identically, since $8\pi^{2}/b_0=1/(2b_{\mathrm{assessment},0})$ follows from $b_0=16\pi^{2}b_{\mathrm{assessment},0}$, and numerically they are $10.7668411648$ for $SU(2)$ and $7.1778941099$ for $SU(3)$, in both cases to ten digits. The assessment's running coupling is the corpus's $\kappa$, and the two articles that compute the running — *The Renormalization Group in Biquaternionic Form* and *Asymptotic Freedom and the Running of the Strong Coupling* — are computing the same number.
 
 **The free-field control.** The only case where the limit can be checked by hand is the free field, and it shows the mechanism without the counterterm problem. The lattice symbol converges to the continuum one with an error quadratic in the spacing: on twenty momenta between $0.1$ and $2.0$, the largest relative error of $\frac{4}{a^{2}}\sin^{2}(ap/2)$ against $p^{2}$ is $3.329\times10^{-3}$ at $a=0.1$, $8.331\times10^{-4}$ at $a=0.05$, and $2.083\times10^{-4}$ at $a=0.025$. The one-dimensional propagator converges to $\exp(-mx)/(2m)$ in the same way: at $m=1$ and $x=1$ the relative error is $-1.998\times10^{-2}$, $-5.153\times10^{-3}$, $-1.299\times10^{-3}$, $-3.253\times10^{-4}$ and $-8.137\times10^{-5}$ at $a=0.5$, $0.25$, $0.125$, $0.0625$ and $0.03125$, falling by four at each halving. The continuum limit is the continuum propagator, and in this case a measure exists behind it as well.
 
@@ -209,9 +209,9 @@ Reconstruction turns the correlations into a relativistic theory per component, 
 | $a$ | Lattice spacing |
 | $V_d$, $F_d=V_d/N_d$ | Labels of weight $\le d$; observable quotient by the Bianchi relations |
 | $S_p(v;x)$ | Fixed-volume correlation kernel at volume index $p$ |
-| $S^{\mathrm{mix}}(v;x)$ | Subsequential infinite-volume correlation |
+| $S_{\mathrm{mix}}(v;x)$ | Subsequential infinite-volume correlation |
 | $C_g$ | Casimir constant of the gauge algebra in the trace normalization |
-| $b_0$ | One-loop coefficient: $22/3$ for $SU(2)$, $11$ for $SU(3)$; $b_0=16\pi^{2}b_0^{\mathrm{assessment}}$ |
+| $b_0$ | One-loop coefficient: $22/3$ for $SU(2)$, $11$ for $SU(3)$; $b_0=16\pi^{2}b_{\mathrm{assessment},0}$ |
 | $\mathrm{J}_{\mathrm{rfl}}=-\natural$ | Euclidean time reflection: $r'_t\mapsto-r'_t$, spatial coefficients fixed |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde Q_1^{*}\tilde Q_2)$ | Real bilinear form of the Euclidean action |
 

@@ -110,15 +110,15 @@ The two squares are not two computations of one object. One is central and signe
 Each product splits into a symmetric and an antisymmetric half, and the exchange that defines the split depends on the family.
 
 $$
-f^{\mathrm{s}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)+f(\tilde Q_2,\tilde Q_1)\bigr),\qquad
-f^{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)-f(\tilde Q_2,\tilde Q_1)\bigr)
+f_{\mathrm{s}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)+f(\tilde Q_2,\tilde Q_1)\bigr),\qquad
+f_{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)-f(\tilde Q_2,\tilde Q_1)\bigr)
 $$
 
 for the two bilinear families, and
 
 $$
-f^{\mathrm{s}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)+\overline{f(\tilde Q_2,\tilde Q_1)}\bigr),\qquad
-f^{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)-\overline{f(\tilde Q_2,\tilde Q_1)}\bigr)
+f_{\mathrm{s}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)+\overline{f(\tilde Q_2,\tilde Q_1)}\bigr),\qquad
+f_{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)-\overline{f(\tilde Q_2,\tilde Q_1)}\bigr)
 $$
 
 for the two sesquilinear ones. **The bare interchange is not the exchange:** in the sesquilinear case the interchange alone returns a product of the other class, and it is the conjugation of the value that repairs it.
@@ -397,7 +397,7 @@ The boundary. Failing the Jordan identity does not make a symmetrisation useless
 Read: for every one of the four parents, the symmetric part keeps the scalar part and the antisymmetric part kills it.
 
 $$
-\mathrm{Sc}\,f^{\mathrm{s}}=\mathrm{Sc}\,f,\qquad \mathrm{Sc}\,f^{\mathrm{a}}=0 .
+\mathrm{Sc}\,f_{\mathrm{s}}=\mathrm{Sc}\,f,\qquad \mathrm{Sc}\,f_{\mathrm{a}}=0 .
 $$
 
 The consequence is a division of the twelve into the measurable and the generative. A measurement returns a scalar; only the symmetric half carries one. A transformation needs a direction; only the antisymmetric half carries one, and its value lies in the vector subspace.

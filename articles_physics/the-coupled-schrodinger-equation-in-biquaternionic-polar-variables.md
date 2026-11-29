@@ -43,9 +43,9 @@ with $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ the material connect
 **The object.** The free article's bracket is $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ in the spatial slots and $\mathcal A_t=\tilde\Xi^{-1}\partial_{t'}\tilde\Xi$ in the temporal one. The covariant version is the same object with the connection added inside the derivative,
 
 $$
-\mathcal A^{\mathrm{gco}}_t=\tilde\Xi^{-1}D_t\tilde\Xi=\mathcal A_t-\frac{2\pi i\,ϙ}{h}\omicron_{\mathrm{pot}},
+\mathcal A_{\mathrm{gco},t}=\tilde\Xi^{-1}D_t\tilde\Xi=\mathcal A_t-\frac{2\pi i\,ϙ}{h}\omicron_{\mathrm{pot}},
 \qquad
-\mathcal A^{\mathrm{gco}}_{\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath},
+\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath},
 $$
 
 and the simplification is the whole of it: in each slot the connection is a scalar multiple of the identity — $A_t=i\omicron_{\mathrm{pot}}/c$ in the temporal slot and the real $A_{\imath}$ in the spatial ones — so it commutes with the field, needs no conjugation, and no reordering. There is no $\natural$ in this section and no second carrier.
@@ -57,9 +57,9 @@ and the simplification is the whole of it: in each slot the connection is a scal
 **What that means in the chart.** For a central field the statement is one line and it is worth writing,
 
 $$
-\mathcal A^{\mathrm{gco}}_{\imath}=\partial_{\imath}\ln \varrho+i\Big(\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath}\Big),
+\mathcal A_{\mathrm{gco},\imath}=\partial_{\imath}\ln \varrho+i\Big(\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath}\Big),
 \qquad
-\mathcal A^{\mathrm{gco}}_t=\partial_{t'}\ln \varrho+i\Big(\partial_{t'}\theta_{\mathrm{pha}}-\frac{2\pi ϙ}{h}\omicron_{\mathrm{pot}}\Big),
+\mathcal A_{\mathrm{gco},t}=\partial_{t'}\ln \varrho+i\Big(\partial_{t'}\theta_{\mathrm{pha}}-\frac{2\pi ϙ}{h}\omicron_{\mathrm{pot}}\Big),
 $$
 
 so the scale gradient is untouched and the phase gradients are translated: by $+\frac{2\pi ϙ}{h}\vec A$ in space and by $-\frac{2\pi ϙ}{h}\omicron_{\mathrm{pot}}$ in time. Multiplying by $\frac{h}{2\pi}$ gives the two invariants of the coupled theory,
@@ -79,15 +79,15 @@ which are the kinetic momentum and the kinetic energy. Both are invariant under 
 **The equation.** Let $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ be constant and let the connection be constant. The coupled equation is the free equation with the element shifted,
 
 $$
-i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H^{\mathrm{gco}}_\Psi\,\tilde\Xi,
+i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_{\mathrm{gco},\Psi}\,\tilde\Xi,
 \qquad
-\tilde H^{\mathrm{gco}}_\Psi=\tilde H_\Psi-ϙ\omicron_{\mathrm{pot}}\,e_t+i\,ϙ\vec A
+\tilde H_{\mathrm{gco},\Psi}=\tilde H_\Psi-ϙ\omicron_{\mathrm{pot}}\,e_t+i\,ϙ\vec A
 =\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)e_t+i\big(\vec h_\Psi-q\vec A\big).
 $$
 
 The shifted element is Hermitian, of the same form as the unshifted one, with two real numbers changed. That is the whole of minimal coupling in a setting with no derivatives, and it is why the article can state the coupled flow without a new derivation.
 
-**The flow.** Every statement of the free polar article applies to $\tilde H^{\mathrm{gco}}_\Psi$ with the letters changed:
+**The flow.** Every statement of the free polar article applies to $\tilde H_{\mathrm{gco},\Psi}$ with the letters changed:
 
 - the scale $\varrho$ and the rapidity $\theta_{\mathrm{rpd}}$ are constant, because the free article's flow freezes them and the shift changes no structural property of the element;
 - the phase advances at minus the mean of the shifted pair,
@@ -109,7 +109,7 @@ The shifted element is Hermitian, of the same form as the unshifted one, with tw
 **The word collapses.** With $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\epsilon\,e_t$, where $\epsilon=\pm1$ is the branch, the boost is trivial and the rotor is trivial, and the three surviving parameters are the scale, the phase and the sign. The equation is now the operator setting's, $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$ with the connection in it, and the article writes
 
 $$
-\hat H^{\mathrm{gco}}=\frac{\tilde{\vec\pi}^{\,2}}{2m}-ϙ\omicron_{\mathrm{pot}}+\hat V,
+\hat H_{\mathrm{gco}}=\frac{\tilde{\vec\pi}^{\,2}}{2m}-ϙ\omicron_{\mathrm{pot}}+\hat V,
 \qquad
 \tilde{\vec\pi}=-i \frac{h}{2\pi}\nabla-q\vec A .
 $$
@@ -211,14 +211,14 @@ with $\Sigma$ any surface bounded by the loop. With $ϙ$ the negative of the ele
 The coupled Schrödinger equation in the chart is the free equation with the covariant logarithmic derivative in place of the ordinary one,
 
 $$
-\mathcal A^{\mathrm{gco}}_t=\mathcal A_t-\frac{2\pi i\,ϙ}{h}\omicron_{\mathrm{pot}},
+\mathcal A_{\mathrm{gco},t}=\mathcal A_t-\frac{2\pi i\,ϙ}{h}\omicron_{\mathrm{pot}},
 \qquad
-\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath} .
+\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath} .
 $$
 
 Each addition is a central imaginary number, so the connection joins the phase bracket and reaches no other: the scale, the rapidity, the boost's axis and the rotor's axis are untouched by it in type, and the symmetry group acts on the chart as the translation of $\theta_{\mathrm{pha}}$ alone.
 
-In the constant setting the coupled element is $\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ and the free flow applies with two numbers shifted: the scale and the rapidity frozen, the phase advancing at $-(h_t-ϙ\omicron_{\mathrm{pot}})\frac{2\pi}{h}$, every carried direction precessing at $2|\vec h_\Psi-q\vec A|\frac{2\pi}{h}$. The unshifted vector is the canonical momentum, the shifted one the kinetic momentum.
+In the constant setting the coupled element is $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ and the free flow applies with two numbers shifted: the scale and the rapidity frozen, the phase advancing at $-(h_t-ϙ\omicron_{\mathrm{pot}})\frac{2\pi}{h}$, every carried direction precessing at $2|\vec h_\Psi-q\vec A|\frac{2\pi}{h}$. The unshifted vector is the canonical momentum, the shifted one the kinetic momentum.
 
 In the operator setting, for the central field,
 
@@ -240,7 +240,7 @@ the covariant Madelung pair, with the quantum potential $Q=-\frac{h^{2}}{4\pi^{2
 | $\theta_{\mathrm{rpd}}\ge0$, $\vec u_b$ | The rapidity and axis of the Hermitian boost |
 | $\theta_{\mathrm{axr}}\in[0,2\pi]$, $\vec u_r$ | The angle and axis of the rotor |
 | $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ | The free logarithmic derivative |
-| $\mathcal A^{\mathrm{gco}}_{\imath}$ | The covariant one: $\mathcal A_t-\frac{2\pi iϙ}{h}\omicron_{\mathrm{pot}}$ and $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | The covariant one: $\mathcal A_t-\frac{2\pi iϙ}{h}\omicron_{\mathrm{pot}}$ and $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
 | $ϙ$ | The coupling; minus the electric charge of the older convention |
 | $\omicron_{\mathrm{pot}}$, $\vec A$ | The electric potential, $\omicron_{\mathrm{pot}}=c\,a'_t$, and the vector potential |
 | $\vec\pi=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}-q\vec A$ | The kinetic momentum |

@@ -56,7 +56,7 @@ $$
 
 with no subscript and no correction. This is the article's first finding and the reason the rest of the article is short.
 
-The potential. The potential term of the action is $+ϙ\omicron_{\mathrm{pot}}\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, and the free article's computation of $\mathrm{Sc}(\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi)=\varrho^{2}V$ goes through with $\tilde H_\Psi\to\tilde H^{\mathrm{gco}}_\Psi$, because the shift is by a central number and the central phase cancels between the two factors as before. Hence
+The potential. The potential term of the action is $+ϙ\omicron_{\mathrm{pot}}\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, and the free article's computation of $\mathrm{Sc}(\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi)=\varrho^{2}V$ goes through with $\tilde H_\Psi\to\tilde H_{\mathrm{gco},\Psi}$, because the shift is by a central number and the central phase cancels between the two factors as before. Hence
 
 $$
 V_{\mathrm{gco}}=(h_t-ϙ\omicron_{\mathrm{pot}})\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\big((\vec h_\Psi-q\vec A)\cdot\vec u_{\mathrm b}\big),
@@ -92,7 +92,7 @@ What reality does not buy. Reality does not make the density positive. The chart
 
 ### The Two Settings: The Central Field in the Operator Setting
 
-The word collapses. With $\theta_{\mathrm{rpd}}=0$ and a rotor that is a sign, the two paragraphs of the free article apply: the boost and the rotor are trivial, $K=-\frac{h}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}$, and the potential is $h_t \varrho^{2}$. With the connection in place and the operator $\hat H^{\mathrm{gco}}=\tilde{\vec\pi}^{2}/2m-ϙ\omicron_{\mathrm{pot}}+\hat V_{\mathrm{op}}$, the action becomes
+The word collapses. With $\theta_{\mathrm{rpd}}=0$ and a rotor that is a sign, the two paragraphs of the free article apply: the boost and the rotor are trivial, $K=-\frac{h}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}$, and the potential is $h_t \varrho^{2}$. With the connection in place and the operator $\hat H_{\mathrm{gco}}=\tilde{\vec\pi}^{2}/2m-ϙ\omicron_{\mathrm{pot}}+\hat V_{\mathrm{op}}$, the action becomes
 
 $$
 S=\int dt'\,d^{3}x\Big[-\frac{h}{2\pi}\,\varrho^{2}\,\dot\theta_{\mathrm{pha}}
@@ -176,7 +176,7 @@ $$
 
 which are the free flow's rates with the shifted numbers.
 
-Why the coupled system closes the way the free one does. The free article's closure argument is that the eight residuals are exactly the eight real components of the field equation in the parameter basis, and that the word's Jacobian is invertible. Neither half of that argument uses the potential: the first is an identity between the residual $i \frac{h}{2\pi}\partial_{t'}\tilde\Xi-\tilde H_\Psi\tilde\Xi$ and its coordinates, and the second is a property of the word. In the coupled case the residual is $i \frac{h}{2\pi} D_t\tilde\Xi-\frac{1}{2m}(-i \frac{h}{2\pi}\vec D)^{2}\tilde\Xi$ in the operator setting, and in the constant setting it is $i \frac{h}{2\pi}\partial_{t'}\tilde\Xi-\tilde H^{\mathrm{gco}}_\Psi\tilde\Xi$ — the same element equation with a different letter. So the closure carries over unchanged, and the article states that rather than repeating the proof.
+Why the coupled system closes the way the free one does. The free article's closure argument is that the eight residuals are exactly the eight real components of the field equation in the parameter basis, and that the word's Jacobian is invertible. Neither half of that argument uses the potential: the first is an identity between the residual $i \frac{h}{2\pi}\partial_{t'}\tilde\Xi-\tilde H_\Psi\tilde\Xi$ and its coordinates, and the second is a property of the word. In the coupled case the residual is $i \frac{h}{2\pi} D_t\tilde\Xi-\frac{1}{2m}(-i \frac{h}{2\pi}\vec D)^{2}\tilde\Xi$ in the operator setting, and in the constant setting it is $i \frac{h}{2\pi}\partial_{t'}\tilde\Xi-\tilde H_{\mathrm{gco},\Psi}\tilde\Xi$ — the same element equation with a different letter. So the closure carries over unchanged, and the article states that rather than repeating the proof.
 
 The honest qualification. The closure of the *free* polar variational principle is the free article's result and it is established there. The coupled statement is a corollary and not a new proof, which is why this section is short. What the coupling does not do is supply a second, independent derivation: the parameter equations are the equation's components, and they are not "the four brackets" — the relation between the two bases is the Jacobian's, and it is the free article's §*The Parameter Basis and the Four Brackets*.
 

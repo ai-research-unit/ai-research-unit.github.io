@@ -2,7 +2,7 @@
 
 ## Introduction
 
-At this rung the coupling adds no term to the action; it changes one variable. The two terms of [The Lagrangian and the Spin-Zero Fluid](the-lagrangian-and-the-spin-zero-fluid.html) survive intact, and the only change is that the four-velocity is the mechanical one, $\tilde V_\Phi=\tilde P^{\mathrm{mech}}_\Phi/m$ with $\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+ϙ\tilde A_\Phi$. That is the minimal coupling stated covariantly, and it is why the density is untouched: a substitution inside one square cannot reach a term that carries no phase.
+At this rung the coupling adds no term to the action; it changes one variable. The two terms of [The Lagrangian and the Spin-Zero Fluid](the-lagrangian-and-the-spin-zero-fluid.html) survive intact, and the only change is that the four-velocity is the mechanical one, $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ with $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$. That is the minimal coupling stated covariantly, and it is why the density is untouched: a substitution inside one square cannot reach a term that carries no phase.
 
 *First, the action is written in invariant variables, so its local invariance is not a symmetry but a redundancy already quotiented out.* The free action's phase $S_{\tilde\Xi}$ and the potentials appear only in the combination $\partial_{\imath} S_{\tilde\Xi}-q A_{\imath}$. The action is therefore a functional of $\varrho$ and that combination alone, and no shift of either moves it. At the first-order rung the invariance had to be checked term by term inside two brackets; here the bracket is one object and the checking is a definition.
 
@@ -14,7 +14,7 @@ This is the variational companion of [The Charged Spin-Zero Fluid](the-charged-s
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the free companion, with the connection: $ϙ$ is the coupling, $q=-ϙ$ the electric charge; $\tilde A_\Phi=i a'_t e_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ with $a'_t=\omicron_{\mathrm{pot}}$; the covariant derivative is $\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$; $\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+ϙ\tilde A_\Phi$; $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$. A local transformation is $S_{\tilde\Xi}\mapsto S_{\tilde\Xi}+ϙ\Gamma$ together with $A_{\imath}\mapsto A_{\imath}-\partial_{\imath}\Gamma$, that is $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+\frac{2\pi ϙ\Gamma}{h}$. The temporal slot's sign is the one that looks odd and is not: the invariant is $W_0=(\partial_{t'}S_{\tilde\Xi}+ϙ a'_t)/m$, so the scalar potential moves against the phase and not with it, where the first-order rung's bracket $\partial_{t'}S-ϙ\omicron_{\mathrm{pot}}$ carries the opposite sign on the phase and the potential moves with it. The two rungs differ in the sign of one bracket and in nothing else, and a reader moving between the two articles should expect the scalar potential to shift in opposite directions.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the free companion, with the connection: $ϙ$ is the coupling, $q=-ϙ$ the electric charge; $\tilde A_\Phi=i a'_t e_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ with $a'_t=\omicron_{\mathrm{pot}}$; the covariant derivative is $\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$; $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$; $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$. A local transformation is $S_{\tilde\Xi}\mapsto S_{\tilde\Xi}+ϙ\Gamma$ together with $A_{\imath}\mapsto A_{\imath}-\partial_{\imath}\Gamma$, that is $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+\frac{2\pi ϙ\Gamma}{h}$. The temporal slot's sign is the one that looks odd and is not: the invariant is $W_0=(\partial_{t'}S_{\tilde\Xi}+ϙ a'_t)/m$, so the scalar potential moves against the phase and not with it, where the first-order rung's bracket $\partial_{t'}S-ϙ\omicron_{\mathrm{pot}}$ carries the opposite sign on the phase and the potential moves with it. The two rungs differ in the sign of one bracket and in nothing else, and a reader moving between the two articles should expect the scalar potential to shift in opposite directions.
 
 ## The Action in the Fluid Variables
 
@@ -52,21 +52,21 @@ $$
 
 because the variation of the gradient term is the free article's and the variation of the dust term is $-\frac{m}{2}$ times the bracket. The right-hand side is coupling-blind, and that is the action's version of the block's statement that the quantum potential is charge-blind: it carries $\varrho$ and its d'Alembertian, and the connection is not in it.
 
-Differentiating the display, with $\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+ϙ\tilde A_\Phi$,
+Differentiating the display, with $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$,
 
 $$
-\partial_{\jmath}\sum_{\imath} p^{\mathrm{mech}}_{\imath} p^{\mathrm{mech}}_{\imath}=-m\partial_{\jmath} Q_{\mathrm{qnt}}
+\partial_{\jmath}\sum_{\imath} p_{\mathrm{mech},\imath} p_{\mathrm{mech},\imath}=-m\partial_{\jmath} Q_{\mathrm{qnt}}
 \qquad\Longrightarrow\qquad
-\sum_{\imath} V_{\Phi,\imath}\,\partial_{\imath} p^{\mathrm{mech}}_{\jmath}=-\partial_{\jmath} Q_{\mathrm{qnt}}-\frac{ϙ}{m}\sum_{\imath} p^{\mathrm{mech}}_{\imath} F_{\jmath\imath},
+\sum_{\imath} V_{\Phi,\imath}\,\partial_{\imath} p_{\mathrm{mech},\jmath}=-\partial_{\jmath} Q_{\mathrm{qnt}}-\frac{ϙ}{m}\sum_{\imath} p_{\mathrm{mech},\imath} F_{\jmath\imath},
 $$
 
 the second term being the Lorentz force and the first the quantum force. In three-vector form the spatial slots read
 
 $$
-\frac{\mathrm{d}\vec p^{\mathrm{mech}}}{\mathrm{d}t}=-ϙ\bigl(\vec E+\vec v\times\vec B\bigr)-\frac{1}{\gamma}\vec\nabla_\Phi Q_{\mathrm{qnt}},
+\frac{\mathrm{d}\vec p_{\mathrm{mech}}}{\mathrm{d}t}=-ϙ\bigl(\vec E+\vec v\times\vec B\bigr)-\frac{1}{\gamma}\vec\nabla_\Phi Q_{\mathrm{qnt}},
 $$
 
-which is the block's boxed law. The sign is fixed by the substitution's time slot: the energy is $E^{\mathrm{mech}}=E+ϙ a'_t$, so $E=E^{\mathrm{mech}}-ϙ a'_t$ and, with $q=-ϙ$, the potential energy is $q\omicron_{\mathrm{pot}}$. The action fixes the sign in one place, and the block's article fixes it in three.
+which is the block's boxed law. The sign is fixed by the substitution's time slot: the energy is $E_{\mathrm{mech}}=E+ϙ a'_t$, so $E=E_{\mathrm{mech}}-ϙ a'_t$ and, with $q=-ϙ$, the potential energy is $q\omicron_{\mathrm{pot}}$. The action fixes the sign in one place, and the block's article fixes it in three.
 
 Two fields, $\varrho$ and $S_{\tilde\Xi}$, or equivalently $\varrho$ and $W$; two equations; no multiplier. The constraint structure is not the coupling's business, and this is the rung at which that is cleanest: the first-order charged fluid has a redundancy and the relativistic one has a redundancy plus a shell, and neither has a subsidiary condition.
 
@@ -78,7 +78,7 @@ There the action's terms were $-\rho_{\mathrm{num}}\mathcal E$ and $-\rho_{\math
 
 What the redundancy costs and what it does not. It removes one of the word's eight parameters from the action's arguments: $\theta_{\mathrm{pha}}$ and $a'_t$ enter only through $W_0$, so the phase and the scalar potential are one degree of freedom between them. It does not remove the current: the constant shift is a global subgroup and its Noether current is the charge current. A redundancy and a symmetry are different objects, and the action shows both at once: the local one is the redundancy that the variables have already absorbed, the global one is the current.
 
-Computing $T_{\imath\jmath}$ with $S_{\tilde\Xi}$ as the variable gives a tensor that moves under a local transformation by terms in $\partial\Gamma$; the difference is a total derivative, so the conserved charges are unaffected, and the tensor written in $W$ and $\partial \varrho$ is invariant. The same caution as at the first-order charged rung applies: **the article may call $\mathcal E^{\mathrm{mech}}$ and $\sigma^{Q}$ the fluid's, and must not call the canonical tensor the fluid's without saying which variable it was computed from.**
+Computing $T_{\imath\jmath}$ with $S_{\tilde\Xi}$ as the variable gives a tensor that moves under a local transformation by terms in $\partial\Gamma$; the difference is a total derivative, so the conserved charges are unaffected, and the tensor written in $W$ and $\partial \varrho$ is invariant. The same caution as at the first-order charged rung applies: **the article may call $\mathcal E_{\mathrm{mech}}$ and $\sigma^{Q}$ the fluid's, and must not call the canonical tensor the fluid's without saying which variable it was computed from.**
 
 ## The Structural Consequence: The Vorticity Is the Field Strength
 
@@ -146,7 +146,7 @@ The chart fails at $\varrho=0$, and here the failure is on a surface that also c
 
 The action. $\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}]-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, with $V_{\imath}=(\partial_{\imath} S-q A_{\imath})/m$: the free action in a new variable.
 
-The variations. The phase gives $\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$; the amplitude gives the free shell verbatim; the gradient of the second is $\mathrm{d}\vec p^{\mathrm{mech}}/\mathrm{d}t=-ϙ(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$.
+The variations. The phase gives $\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$; the amplitude gives the free shell verbatim; the gradient of the second is $\mathrm{d}\vec p_{\mathrm{mech}}/\mathrm{d}t=-ϙ(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$.
 
 The vorticity. $\omega=ϙ F/m$ is an identity about the variables, so the rotation is the field's and costs no field; the rank is the field strength's.
 
@@ -163,7 +163,7 @@ What the charge changes. One variable. The gradient energy, the quantum potentia
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | The connection; $a'_t=\omicron_{\mathrm{pot}}$ |
 | $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | Phase; representative-dependent |
 | $W_{\imath}=(\partial_{\imath} S_{\tilde\Xi}-q A_{\imath})/m$ | Mechanical four-velocity; the action's second argument |
-| $\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+ϙ\tilde A_\Phi$ | Mechanical momentum; $m\tilde V_\Phi$ |
+| $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | Mechanical momentum; $m\tilde V_\Phi$ |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | Proper density; invariant |
 | $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Charge density; the current's temporal component over $c$ |
 | $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | Quantum potential; coupling-blind |

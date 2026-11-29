@@ -695,7 +695,7 @@ The three statements to carry away are these. The partition is by two independen
 | $\mathcal N=\{N=0\}$ | the null cone, the wall of invertibility |
 | $\mathcal S=\{B^{2}=0\}$ | the spectral-degenerate cone, the wall of separation |
 | $\Sigma_{ij}$ | the regime with $N\neq0$ iff $i=1$ and $B^{2}\neq0$ iff $j=1$ |
-| $\Sigma_{10}^{\mathrm{s}}$, $\Sigma_{10}^{\mathrm{J}}$ | the scalar line and the Jordan part |
+| $\Sigma_{\mathrm{s},10}$, $\Sigma_{\mathrm{J},10}$ | the scalar line and the Jordan part |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero pure nilpotent, $\vec\Pi_{\mathrm{nil}}^{2}=0$ |
 | $U=e_t+\vec\Pi_{\mathrm{nil}}$ | a unipotent: a unit of norm one with the double eigenvalue $1$ |
 | $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$ | the pairing of two nilpotent parts, with $t=-2s$ |

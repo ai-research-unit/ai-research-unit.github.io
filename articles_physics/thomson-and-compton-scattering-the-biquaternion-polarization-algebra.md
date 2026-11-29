@@ -58,7 +58,7 @@ with the spin measured in units of $\frac{h}{2\pi}$ and the spin-one generators 
 
 For any two orthonormal vectors spanning the transverse plane, the completeness relation is the transverse projector,
 $$
-\sum_{k=1,2}\varepsilon_{\mathrm{fop},i}^{(\mathrm{h})}\varepsilon_{\mathrm{fop},j}^{(\mathrm{h})} = \delta_{ij} - \vec u_{\Phi,i}\vec u_{\Phi,j} ,
+\sum_{k=1,2}\varepsilon_{\mathrm{h},\mathrm{fop},i}\varepsilon_{\mathrm{h},\mathrm{fop},j} = \delta_{ij} - \vec u_{\Phi,i}\vec u_{\Phi,j} ,
 $$
 and the circular pair obeys the same sum. In the framework this projector is native: the orthogonal complement of $\vec u_\Phi$ inside the vector part of $\mathbb{B}_{\Phi}$ is defined by the algebra's own biquaternion norm, and the companion photon article checks the same identity on the rational directions $(3,4,0)/5$ and $(1,2,2)/3$.
 
@@ -145,7 +145,7 @@ $$
 $$
 The amplitude's polarization dependence is therefore a single pairing of two elements of $\mathbb{B}_{\Phi}$, and the cross-section is its modulus squared, exactly as a quantum-mechanical cross-section is the modulus squared of an amplitude. Two features of the formula are worth stating. It factors: incident polarization, propagation direction, outgoing direction, and outgoing polarization enter only through the one scalar $\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}$. And its sum over the outgoing polarizations is a **projector**: using the completeness relation gives
 $$
-\sum_{k_{\mathrm{out}}}\bigl|\varepsilon_{\mathrm{fop}}\cdot\varepsilon_{\mathrm{fop},\mathrm{out}}^{(\mathrm{h}_{\mathrm{out}})}\bigr|^2
+\sum_{k_{\mathrm{out}}}\bigl|\varepsilon_{\mathrm{fop}}\cdot\varepsilon_{\mathrm{fop},\mathrm{out},\mathrm{h}_{\mathrm{out}}}\bigr|^2
 = 1 - \bigl(\varepsilon_{\mathrm{fop}}\cdot\vec u_{\mathrm{out},k}\bigr)^2 = \sin^2\theta_{\mathrm{sct}} ,
 $$
 where $\theta_{\mathrm{sct}}$ is the angle between the incident polarization and the outgoing propagation direction; this was verified on one hundred random geometries to $10^{-15}$. For an incident beam polarized **in** the scattering plane, $\theta_{\mathrm{sct}}$ is the complement of the scattering angle, the sum is $\cos^2\theta$, and it vanishes at $90^\circ$ — no light is scattered along the direction of the incident polarization, which is the dipole's null axis. For an incident beam polarized **perpendicular** to the plane, $\theta_{\mathrm{sct}} = \pi/2$ and the sum is one at every angle, so the scattered light stays fully polarized in that direction.

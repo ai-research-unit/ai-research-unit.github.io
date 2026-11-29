@@ -21,7 +21,7 @@ The conventions are restated here so that every sign below is checkable from thi
 $$
 \mathcal L_{\mathrm{kin}}=\frac{h}{2\pi} c\,\rho_{\mathrm{chg}}\bigl(\dot\theta_{\mathrm{pha}}-\beta\,\vec n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\bigr)
 \;\longrightarrow\;
-\mathcal L_{\mathrm{kin}}^{\mathrm{gco}}=\frac{h}{2\pi} c\,\rho_{\mathrm{chg}}\bigl(\mathcal R_{\mathrm{pha}}-\beta\,\mathcal R_{\mathrm{rpd}}\bigr),
+\mathcal L_{\mathrm{gco},\mathrm{kin}}=\frac{h}{2\pi} c\,\rho_{\mathrm{chg}}\bigl(\mathcal R_{\mathrm{pha}}-\beta\,\mathcal R_{\mathrm{rpd}}\bigr),
 $$
 
 The two covariant rates are the time slots of the phase's bracket and of the boost's. The first is the invariant phase rate, $\dot\theta_{\mathrm{pha}}-\frac{2\pi ϙ a'_t}{h}$, which is the free article's $\mathcal E$ up to the mass; the second is the rapidity's rate with the vector potential's component along the boost axis added, and it is what makes the velocity the mechanical one.
@@ -43,7 +43,7 @@ The invariance of the table is "no torque" stated canonically. A torque is a cha
 
 $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ for every field, and the table gives the reason: the velocity is built from the boost element, the boost's bracket is a connection, and a connection does not change a norm. **A connection changes transports; a norm is not a transport.** The free companion's normalisation is therefore not "surviving" anything — nothing was ever at risk.
 
-There the velocity is $\tilde P^{\mathrm{mech}}/m$, a four-vector whose norm the mass shell fixes, and the shell's right-hand side carries $-2Q_{\mathrm{qnt}}/m$; the coupling changes the velocity and not the shell, so the norm moves with the field through the quantum potential. Here the velocity is invertible's square and no term is available to move it. One rung has a norm that measures the state; the other has a norm that is a property of the frame.
+There the velocity is $\tilde P_{\mathrm{mech}}/m$, a four-vector whose norm the mass shell fixes, and the shell's right-hand side carries $-2Q_{\mathrm{qnt}}/m$; the coupling changes the velocity and not the shell, so the norm moves with the field through the quantum potential. Here the velocity is invertible's square and no term is available to move it. One rung has a norm that measures the state; the other has a norm that is a property of the frame.
 
 ## The Variation
 
@@ -90,7 +90,7 @@ The global subgroup supplies the charge current $ϙ\tilde J_\Phi$; translation i
 
 ## The Structural Consequence: Norms Survive and the Vorticity Stays the Frame's
 
-*At the scalar rung the velocity is a gradient.* $\tilde V_\Phi=\tilde P^{\mathrm{mech}}_\Phi/m$ with $\tilde P_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}$, so the velocity is the covariant derivative of a function, and its curl is the field strength: $\omega=ϙ F/m$. The coupling makes the flow rotational, and the rotation is the field's.
+*At the scalar rung the velocity is a gradient.* $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ with $\tilde P_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}$, so the velocity is the covariant derivative of a function, and its curl is the field strength: $\omega=ϙ F/m$. The coupling makes the flow rotational, and the rotation is the field's.
 
 *At the spinor rung the velocity is a square.* $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$, the square of a unit element read through the quaternionic norm, so it is a function of the boost factor alone. **A square of an invertible element is not the derivative of anything** — the block's article states this as the reason the Dirac velocity does not come from a potential — and adding a connection to a bracket does not turn a square into a gradient.
 
@@ -165,7 +165,7 @@ Local invariance. Exact, and exact because the symmetry group is central and the
 | $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$ | The spin's momentum; unchanged by the coupling |
 | $p_{\varrho}=p_{\theta_{\mathrm{rpd}}}=p_{u_{\mathrm b}}=0$ | The four vanishing momenta |
 | $\omega_{\imath\jmath}$ | The vorticity; the frame's, not $ϙ F/m$ |
-| $\mathcal L_{\mathrm{kin}}^{\mathrm{gco}}$ | The kinetic Lagrangian density with the connection |
+| $\mathcal L_{\mathrm{gco},\mathrm{kin}}$ | The kinetic Lagrangian density with the connection |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
 
 ## Further Reading

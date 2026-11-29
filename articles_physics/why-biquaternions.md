@@ -241,7 +241,7 @@ So the three data of the fluid are three factors of one element, and the reading
 The current of a solution splits into a convection part and a spin part,
 
 $$
-j_{\imath}=j^{\mathrm{conv}}_{\imath}+j^{\mathrm{spin}}_{\imath},
+j_{\imath}=j_{\mathrm{conv},\imath}+j_{\mathrm{spin},\imath},
 $$
 
 the first the orbital current of the momentum and the second the divergence of a spin density ([The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form.html)). The second term fixes the tree-level gyromagnetic factor at $g=2$, and its radiative correction is the anomalous moment.

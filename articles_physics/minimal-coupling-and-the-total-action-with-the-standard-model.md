@@ -21,19 +21,19 @@ Three results, and they are of three different kinds.
 
 **The sectoral Lagrangians, and the one structural gain.** A transcription, with the three entry routes tabulated sector by sector, and with the observation that pays for the article: *the vierbein is the one object ordinary general relativity has to bolt on before a spinor can be written, and in this framework it is the primitive.* Nothing is bolted on, because the frame is what $g$ was made from.
 
-**The ledger of what the substitution does not fix: four couplings and one ambiguity.** $\xi R\,\Phi^{\dagger}\Phi$, the three curvature-square coefficients, and the cosmological constant are all dimension-four operators the content admits and minimal coupling does not select. And the ambiguity is sharper than "a total derivative": the improvement term is a spatial divergence, so **all ten total charges are unchanged exactly while the local density moves by about half its own magnitude**, and the trace vanishes on shell for exactly one value of the free coupling. Verified below: the divergence vanishes identically in all four components, $\int\Delta\Theta_{00}=5.6\times10^{-15}$ against $\int\Theta_{00}=2.51$ on a grid, and the period-averaged $\int|\Delta\Theta_{00}|/\int|\Theta_{00}|$ is $0.50$ at the conformal value. The conclusion is the article's single physical claim: *"the stress–energy tensor of the Standard Model" is not a well-defined object* until four numbers are supplied, and the Standard Model supplies none of them.
+**The ledger of what the substitution does not fix: four couplings and one ambiguity.** $\xi R\,\Phi^{\dagger}\Phi$, the three curvature-square coefficients, and the cosmological constant are all dimension-four operators the content admits and minimal coupling does not select. And the ambiguity is sharper than "a total derivative": the improvement term is a spatial divergence, so **all ten total charges are unchanged exactly while the local density moves by about half its own magnitude**, and at exactly one value of the free coupling the trace stops measuring the field's motion and reduces to the potential's own trace — zero for a scale-invariant potential, the mass term when the potential is not. Verified below: the divergence vanishes identically in all four components, $\int\Delta\Theta_{00}=5.6\times10^{-15}$ against $\int\Theta_{00}=2.51$ on a grid, and the period-averaged $\int|\Delta\Theta_{00}|/\int|\Theta_{00}|$ is $0.50$ at the conformal value. The conclusion is the article's single physical claim: *"the stress–energy tensor of the Standard Model" is not a well-defined object* until four numbers are supplied, and the Standard Model supplies none of them.
 
 ## Conventions
 
 The conventions are the source section's and none is redefined. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the material sector is $\mathbb{B}_{\Phi}$ with basis $e_0=ie_t$, $e_1=\vec e_x$, $e_2=\vec e_y$, $e_3=\vec e_z$, and the pairing is $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{\natural})$ with array $(\digamma_{\mathrm{met}})_{ab}=\mathrm{diag}(-1,1,1,1)$.
 
-The frame is $\tilde E_{\Phi,\imath}$ with Gram matrix $g_{\imath\jmath}$, inverse $G_{\imath\jmath}$, dual frame $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$, and volume density $\sqrt{|g|}$. The source is $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$, the twice-contravariant array that *Matter Into the Frame* calls $\Theta$ and the standard literature calls $T^{\imath\jmath}$; this article keeps the all-low letter and the section's meaning. The Einstein tensor is $\mathcal G_{\imath\jmath}$ and the bare $G$ is Newton's constant.
+The frame is $\tilde E_{\Phi,\imath}$ with Gram matrix $g_{\imath\jmath}$, inverse $G_{\imath\jmath}$, dual frame $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$, and volume density $\sqrt{|g|}$. The source is $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$, the twice-contravariant array that *Matter Into the Frame* calls $\Theta$ and the standard literature calls $T$, with its indices raised; this article keeps the all-low letter, writes $T_{\imath\jmath}$, and keeps the section's meaning. The Einstein tensor is $\mathcal G_{\imath\jmath}$ and the bare $G$ is Newton's constant.
 
 **Two letters this article adds.** $\xi$ is the dimensionless coefficient of $R\,\Phi^{\dagger}\Phi$, and it is the one coupling the article is about. $\vec\Gamma_{\imath}$ is the spin connection, valued in the six-dimensional Lie subspace, with the action of *Torsion, Contorsion and the Spin Connection*; it is not derived here and its equation is open, as that article and the Dirac sector article both record.
 
 **The content, in the broken phase, is the corpus's**: twelve connections $A_{\imath}=A_{a,\imath}t_{a}$ in the adjoint of the residual group, sixteen Weyl fields in two copies of $\mathbf4\oplus\bar{\mathbf4}$, and one scalar doublet. The unbroken content is fifteen connections, sixteen Weyl fields and one Hermitian $4\times4$ matrix, and the change from one to the other is a change of count only — which is the first result, and the reason it is a result.
 
-**Two index conventions, and where each is used.** Every contraction in the displays below is a sum with the weight $\sum_{\imath}$, and the inverse Gram matrix is written $G$ where the standard literature writes a raised index. Three displays keep the standard mixed-index form instead — the electromagnetic $\Theta$, the trace $\Theta^{\imath}{}_{\imath}$, and the anomaly — because the section's Maxwell article writes the first of them that way and the other two are unrecognizable without it; the all-low reading is the same display with each raised label replaced by $G_{\imath m}$.
+**One index convention, and it holds in every display.** Every contraction is a sum with the weight $\sum_{\imath}$, and the inverse Gram matrix is written $G$ where the standard literature writes a raised index. No display is exempt: the electromagnetic $\Theta$, the trace $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}$ and the anomaly are all printed low, and the passage to the literature's mixed spelling is the substitution of $G_{\imath m}$ for each raised label.
 
 ## The Coupling Is Blind to the Internal Group
 
@@ -67,7 +67,7 @@ and the twelve connections contribute twelve times one expression, the sixteen W
 
 **The gauge row is the surprising one.** $F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}+g_{4}f_{abc}A_{b,\imath}A_{c,\jmath}$ contains no connection beyond the gauge one, because it is a two-form: an antisymmetrised derivative needs no Christoffel symbol. So the gauge sector sees the frame exactly as the scalar does, twice through the inverse metric and once through the measure, and not at all through the legs. **A gauge field on a curved frame is cheaper than a spinor on a flat one.**
 
-**The fermion row is the expensive one, and it is the only expedient the standard construction also needs.** In ordinary general relativity the metric cannot contract with a spinor, so a vierbein $e^{\imath}_{a}$ must be introduced *ad hoc*, given a spin connection, and then proved to be a redundancy. Here the frame $\tilde E_{\Phi,\imath}$ is the primitive object and the Gram matrix is its shadow, so the vierbein is not an addition: it is what was already there. **The framework's one structural advantage in this section is that the object general relativity has to bolt on is its starting point.**
+**The fermion row is the expensive one, and it is the only expedient the standard construction also needs.** In ordinary general relativity the metric cannot contract with a spinor, so a vierbein $e_{\imath a}$ must be introduced *ad hoc*, given a spin connection, and then proved to be a redundancy. Here the frame $\tilde E_{\Phi,\imath}$ is the primitive object and the Gram matrix is its shadow, so the vierbein is not an addition: it is what was already there. **The framework's one structural advantage in this section is that the object general relativity has to bolt on is its starting point.**
 
 ## The Total Action
 
@@ -109,26 +109,28 @@ $$
 **The four contributions.**
 
 $$
-\Theta^{(\mathrm{g})}_{\imath\jmath}=F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14 g_{\imath\jmath}F_{a}^{2},
+\Theta_{\mathrm{g},\imath\jmath}=F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14 g_{\imath\jmath}F_{a}^{2},
 \qquad
-\Theta^{(\mathrm{s})}_{\imath\jmath}=\partial_{\imath}\Phi^{\dagger}\partial_{\jmath}\Phi+g_{\imath\jmath}\mathcal L_{\mathrm{Higgs}},
+\Theta_{\mathrm{s},\imath\jmath}=\partial_{\imath}\Phi^{\dagger}\partial_{\jmath}\Phi+g_{\imath\jmath}\mathcal L_{\mathrm{Higgs}},
 $$
 
 $$
-\Theta^{(\mathrm{f})}_{\imath\jmath}=\Theta^{\mathrm{can}}_{\imath\jmath}+\text{(Belinfante)},
+\Theta_{\mathrm{f},\imath\jmath}=\Theta_{\mathrm{can},\imath\jmath}+\text{(Belinfante)},
 \qquad
-\Theta^{(\mathrm{Y})}_{\imath\jmath}=g_{\imath\jmath}\mathcal L_{\mathrm{Yukawa}},
+\Theta_{\mathrm{Y},\imath\jmath}=g_{\imath\jmath}\mathcal L_{\mathrm{Yukawa}},
 $$
 
-and the traces are the physics. **The gauge trace vanishes classically, the scalar's is $-\left(\partial\Phi\right)^{2}-4V$, which is the section's $-\rho+3p$ and vanishes at the conformal point only when the coupling is the conformal one, and every mass in the content enters the trace as a mass term, the fermion's and the scalar's alike.** So the assembled trace is a sum of masses plus four times the potential
+and the traces are the physics. **The gauge trace vanishes classically, the scalar's is $-\left(\partial\Phi\right)^{2}-4V$, whose derivative part is the section's $-\rho+3p$ and vanishes at the conformal coupling and at no other, and every mass in the content enters the trace as a mass term, the fermion's and the scalar's alike.** So the assembled trace is the scalar's two terms plus the fermion masses
 
 $$
-\Theta^{\imath}{}_{\imath}=-\left(\partial\Phi\right)^{2}-4V+\left(\text{mass terms}\right),
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=-\left(\partial\Phi\right)^{2}-4V(\Phi)-\sum_{f}m_{f}\bar\psi_{f}\psi_{f},
 $$
 
-**and the strong sector's contribution to it is not a mass at all.** The QCD trace anomaly, $\Theta^{\imath}{}_{\imath}\supset\frac{\beta(g_{4})}{2g_{4}}G^{a}_{\imath\jmath}G^{a\imath\jmath}$, is non-zero for massless quarks, and it is where about ninety-nine per cent of the proton's mass comes from. **So the corpus's statement "matter curves the frame" acquires, in the Standard Model, its most quantitative instance: the thing that gravitates in ordinary matter is a quantum anomaly of the strong interaction, and the couplings of that anomaly to $g_{\imath\jmath}$ and to $\sqrt{|g|}$ are the ones the composition tests measure.** The measurement exists and it is the tightest statement in the whole subject: $\Delta a/a\lesssim10^{-15}$ for composition, and $|\eta|\lesssim10^{-4}$ for the gravitational binding energy via lunar laser ranging, the second being the statement that a self-energy of order $10^{-10}$ of the mass gravitates like the mass.
+**and the scalar masses are already inside $-4V$**, since $V$ carries the $-\mu^{2}\Phi^{\dagger}\Phi$; writing them as a third term would count them twice.
 
-**The fermion's antisymmetric part is not lost and is not needed.** $\Theta^{\mathrm{can}}$ is not symmetric, its antisymmetric part is $-\tfrac12\partial_{c}S^{cab}$, and a total divergence carries no charge; the Dirac sector article verifies both the relation and its factor to $2.2\times10^{-10}$. The torsion-free reading discards it; the torsion reading makes it the source of the contorsion. **Neither reading changes the assembled symmetric $\Theta$, and the corpus does not have to choose between them to state the source.**
+**The strong sector's contribution to it is not a mass at all.** The QCD trace anomaly, $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\supset\frac{\beta(g_{4})}{2g_{4}}\sum_{a,\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$, is non-zero for massless quarks, and it is where about ninety-nine per cent of the proton's mass comes from. **So the corpus's statement "matter curves the frame" acquires, in the Standard Model, its most quantitative instance: the thing that gravitates in ordinary matter is a quantum anomaly of the strong interaction, and the couplings of that anomaly to $g_{\imath\jmath}$ and to $\sqrt{|g|}$ are the ones the composition tests measure.** The measurement exists and it is the tightest statement in the whole subject: $\Delta a/a\lesssim10^{-15}$ for composition, and $|\eta|\lesssim10^{-4}$ for the gravitational binding energy via lunar laser ranging, the second being the statement that a self-energy of order $10^{-10}$ of the mass gravitates like the mass.
+
+**The fermion's antisymmetric part is not lost and is not needed.** $\Theta_{\mathrm{can}}$ is not symmetric, its antisymmetric part is $-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{cab}$, and a total divergence carries no charge; the Dirac sector article verifies both the relation and its factor to $2.2\times10^{-10}$. The torsion-free reading discards it; the torsion reading makes it the source of the contorsion. **Neither reading changes the assembled symmetric $\Theta$, and the corpus does not have to choose between them to state the source.**
 
 ## The Improvement, Verified
 
@@ -150,7 +152,13 @@ which is what the variation of $\xi R\phi^{2}$ produces at leading order, in one
 
 *The local density moves by about half its magnitude.* The period-averaged $\int|\Delta\Theta_{00}|/\int|\Theta_{00}|$ is $0.50$ at $\xi=1/6$ and peaks at $0.82$. **The improvement is the same total energy redistributed, and the redistribution is not a small correction.** That is exactly the sense in which the two tensors are different objects: gravity couples locally, $\delta g$ is not constant, and the total charge is not what the frame responds to.
 
-*The trace fixes the value.* $\Theta^{\imath}{}_{\imath}=(6\xi-1)(\partial\phi)^{2}+6\xi\phi\,\Box\phi$, so on shell the trace vanishes for $\xi=1/6$ and for no other value. Checked symbolically. **Six times the coefficient equals one in four dimensions**, and the value is the conformal coupling: the one choice of $\xi$ that makes the massless theory conformally invariant is the one choice for which the massless trace is zero.
+*The trace fixes the value, and what it fixes is the derivative part.* $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=(6\xi-1)(\partial\phi)^{2}+6\xi\phi\,\Box\phi-4V$, so on shell, with $\Box\phi=V'(\phi)$,
+
+$$
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{on shell}}=(6\xi-1)(\partial\phi)^{2}+6\xi\,\phi\,V'(\phi)-4V .
+$$
+
+**Six times the coefficient equals one in four dimensions**, and $\xi=1/6$ is the unique value at which the derivative term disappears; what remains is $\phi V'-4V$, **the potential's own response to a rescaling of the field**. For a pure quartic it is identically zero and the trace does vanish; for a mass term it is $-m^{2}\phi^{2}$ and it does not. **Both cases are checked symbolically.** So the honest statement is not *the trace vanishes at $\xi=1/6$* — that is the massless special case, and neither phase of this corpus is massless — but **at $\xi=1/6$ the trace measures the potential's departure from scale invariance and nothing else.** That is the sense in which the value is forced: it is the one choice at which the source stops responding to the field's motion and reports only the masses.
 
 **What this establishes and what it does not.** It establishes that the source of a matter action on a frame is not unique, that the non-uniqueness is exactly the freedom to add $\xi R\phi^{2}$, and that the local source changes by $O(1)$ while the total charge does not change at all. It does not establish a value of $\xi$: the Standard Model has no principle that fixes it, and the one place a value is forced is cosmology, where inflation requires $\xi\sim10^{4}$ and nothing in the content supplies it.
 
@@ -162,7 +170,7 @@ which is what the variation of $\xi R\phi^{2}$ produces at leading order, in one
 | --- | --- | --- |
 | $\xi R\,\Phi^{\dagger}\Phi$ | changes the source, locally by $O(1)$ | nothing in the content |
 | $R\,F^{2}$ and $R\,\bar\psi\psi$ | same, for the other sectors | nothing |
-| $R^{2}$, $R_{\imath\jmath}R^{\imath\jmath}$ | higher-derivative gravity | suppressed by $(E/M_{\mathrm{VR}})^{2}$ |
+| $R^{2}$, $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath\jmath}R_{\imath\jmath}$ | higher-derivative gravity | suppressed by $(E/M_{\mathrm{VR}})^{2}$ |
 | $\Lambda$ | the vacuum's energy | measured, unexplained |
 
 **The first row is the one this article is about.** Every other row is either a term whose coefficient the content supplies or a higher-derivative term that the corpus's domain suppresses; $\xi$ is a term the content admits, whose coefficient nothing supplies, at dimension four, so no scale suppresses it. **A reader who takes "the Standard Model on a frame" to mean a Lagrangian with nineteen parameters has taken it to mean a Lagrangian with twenty, or twenty-two if the $RF^{2}$ rows are counted.**
@@ -199,7 +207,7 @@ so at the energy of a single particle the gravitational contribution to any proc
 2. The total action is the Einstein–Hilbert term plus the flat-space Standard Model Lagrangian under $\partial\to D$, $\digamma_{\mathrm{met}}\to G$, $1\to\sqrt{|g|}$, with the spin connection $\vec\Gamma_{\imath}$ in the fermion's derivative and nowhere else.
 3. The gauge sector needs no spin connection, the scalar needs none, and the fermion needs one that the corpus does not derive; the framework's structural gain is that the vierbein is the primitive rather than an addition.
 4. The improvement term is a spatial divergence, so all ten charges are unchanged exactly while the local density moves by $0.50$ of its magnitude at $\xi=1/6$; verified symbolically and numerically.
-5. The trace vanishes on shell for $\xi=1/6$ and no other value; verified symbolically.
+5. The derivative part of the trace vanishes on shell for $\xi=1/6$ and no other value, and what remains is the potential's own trace $\phi V'-4V$: zero for a homogeneous quartic, $-m^{2}\phi^{2}$ for a mass. Verified symbolically in both cases. **"The trace vanishes" is the massless special case, and it is not true in either of the model's phases.**
 6. Minimal coupling fixes none of the four curvature couplings, and the improvement ambiguity and the $\xi$ coupling are one freedom.
 
 **Left open, and named.**
@@ -216,7 +224,7 @@ Minimal coupling of the Standard Model to the frame is the flat-space Lagrangian
 
 The gauge sector is cheaper than expected because a two-form needs no Christoffel symbol, and the fermion sector is the only one that sees the frame intrinsically — which is also the only place the standard construction needs a vierbein, an object this framework supplies for free.
 
-What the substitution does not fix is four curvature couplings and one ambiguity, and the ambiguity is the sharp end: the improvement term leaves every total charge unchanged exactly and moves the local density by half its magnitude, and the trace of the source vanishes on shell for one value of the free coupling. The stress–energy tensor of the Standard Model is therefore not a unique object. It is a one-parameter family, the parameter is the coefficient of $R\Phi^{\dagger}\Phi$, and the Standard Model does not name it.
+What the substitution does not fix is four curvature couplings and one ambiguity, and the ambiguity is the sharp end: the improvement term leaves every total charge unchanged exactly and moves the local density by half its magnitude, and one value of the free coupling makes the trace report the potential's scale violation rather than the field's motion. The stress–energy tensor of the Standard Model is therefore not a unique object. It is a one-parameter family, the parameter is the coefficient of $R\Phi^{\dagger}\Phi$, and the Standard Model does not name it.
 
 ## Summary of Notation
 

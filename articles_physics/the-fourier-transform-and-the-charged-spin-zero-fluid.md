@@ -15,9 +15,9 @@ Position in the block. This is the charged companion of [The Fourier Transform a
 The charged companion's: $\tilde A_\Phi=i a_t'e_t+\vec A$ with $a_t'$ and $\vec A$ real, the coupling $\varkappa$ being minus the electric charge, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\varkappa}{h}\tilde A_\Phi$, and the local transformation $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi i\varkappa\Gamma}{h})$. The mechanical momentum is
 
 $$
-\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+\varkappa\tilde A_\Phi,
+\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+\varkappa\tilde A_\Phi,
 \qquad
-\tilde V_\Phi=\frac{\tilde P^{\mathrm{mech}}_\Phi}{m},
+\tilde V_\Phi=\frac{\tilde P_{\mathrm{mech},\Phi}}{m},
 \qquad
 \mathcal E=-\frac{h}{2\pi} c\,2\pi\nu_t'+\varkappa a_t' ,
 $$
@@ -81,7 +81,7 @@ $$
 
 and in the canonical variable the support is the same shell translated the other way. A local transformation with a linear phase translates the support, so the two descriptions are related by a translation and not by a deformation, which is this article's first result read on the two charts.
 
-The fluid's velocity is read from the kinetic label, and that fixes which chart the fluid is written in. $\tilde V_\Phi=\tilde P^{\mathrm{mech}}_\Phi/m$, so the flow's datum is the label on the translated support; in the chart where the support is free the flow's variable is the canonical one and the velocity is not read from it. The chart in which the fluid's velocity is the label is the chart in which the support is translated, exactly as at the rung below.
+The fluid's velocity is read from the kinetic label, and that fixes which chart the fluid is written in. $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$, so the flow's datum is the label on the translated support; in the chart where the support is free the flow's variable is the canonical one and the velocity is not read from it. The chart in which the fluid's velocity is the label is the chart in which the support is translated, exactly as at the rung below.
 
 What the two charts have in common is the radius and the curvature. The radius is $m^{2}c^{2}+2mQ_{\mathrm{qnt}}$, which the potential does not touch, and the curvature is $\tilde F$, which the translation does not touch. So the free potential moves the radius and the connection moves the centre, and neither moves the other's invariant — which is the block's type argument written in the momentum space of the second-order equation.
 
@@ -118,8 +118,8 @@ The fluid reads its velocity from the kinetic label, so the chart in which the f
 | $\varkappa$ | The coupling; minus the electric charge |
 | $\tilde A_\Phi=i a_t'e_t+\vec A$ | The connection |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{\varkappa\tilde A_\Phi}{h}$ | The covariant label |
-| $\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+\varkappa\tilde A_\Phi$ | The mechanical momentum |
-| $\tilde V_\Phi=\tilde P^{\mathrm{mech}}_\Phi/m$ | The four-velocity |
+| $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+\varkappa\tilde A_\Phi$ | The mechanical momentum |
+| $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity |
 | $\mathcal E=-\frac{h}{2\pi} c 2\pi\nu_t'+\varkappa a_t'$ | The kinetic energy |
 | $\varkappa a_t'=mc^{2}$ | The Klein threshold |
 | $\tilde F$ | The field strength; the curvature |

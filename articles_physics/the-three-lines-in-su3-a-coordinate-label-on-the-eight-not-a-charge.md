@@ -100,15 +100,15 @@ $$
 **Compare them with Gell-Mann, and the comparison is exact and worth doing in two steps.**
 
 $$
-d_{2}=i\,\lambda_{3}^{\mathrm{emb}},
+d_{2}=i\,\lambda_{\mathrm{emb},3},
 \qquad
-d_{3}=i\Bigl(-\tfrac12\lambda_{3}^{\mathrm{emb}}+\tfrac{\sqrt3}{2}\lambda_{8}^{\mathrm{emb}}\Bigr),
+d_{3}=i\Bigl(-\tfrac12\lambda_{\mathrm{emb},3}+\tfrac{\sqrt3}{2}\lambda_{\mathrm{emb},8}\Bigr),
 $$
 
-**with $\lambda_{3}^{\mathrm{emb}}=\operatorname{diag}(0,1,-1,0)$ and $\lambda_{8}^{\mathrm{emb}}=\tfrac{1}{\sqrt3}\operatorname{diag}(0,1,1,-2)$.** Three things follow, and each corrects a natural guess.
+**with $\lambda_{\mathrm{emb},3}=\operatorname{diag}(0,1,-1,0)$ and $\lambda_{\mathrm{emb},8}=\tfrac{1}{\sqrt3}\operatorname{diag}(0,1,1,-2)$.** Three things follow, and each corrects a natural guess.
 
 - **The factor $i$ is a convention, not a rescaling.** The corpus's generators are anti-Hermitian and Gell-Mann's are Hermitian; $d_{a}=i\,(\text{real symmetric})$ throughout, exactly as the planes are $iS_{jk}$.
-- **The individual norms agree.** $\operatorname{tr}(d_{a}^{\dagger}d_{a})=2$ and $\operatorname{tr}(\lambda_{a}\lambda_{b})=2\delta_{ab}$, so $d_{2}$ is *literally* $i\lambda_{3}^{\mathrm{emb}}$ and no normalisation differs between the two conventions.
+- **The individual norms agree.** $\operatorname{tr}(d_{a}^{\dagger}d_{a})=2$ and $\operatorname{tr}(\lambda_{a}\lambda_{b})=2\delta_{ab}$, so $d_{2}$ is *literally* $i\lambda_{\mathrm{emb},3}$ and no normalisation differs between the two conventions.
 - **The change of basis is not orthogonal.** $d_{3}$ is a unit-coefficient combination of the two, and $\operatorname{tr}(d_{2}^{\dagger}d_{3})=-1$, so the corpus's pair is a **sheared** basis of the same plane, not a rotated one.
 
 **The Gram, stated as a matrix.** In the pairing $-\operatorname{tr}(XY)$ on anti-Hermitian arrays,
@@ -144,7 +144,7 @@ $$
 
 **In the declared frame the same plane has a natural pair.** The three diagonal arrays of the fifteen are $M_{j}=E_{jj}-E_{tt}$, and the two differences $M_{x}-M_{y}$ and $M_{y}-M_{z}$ are exactly the diagonal directions with no lepton entry, so they span the octet's Cartan without any subtraction. **They are orthogonal but not normalised**, $\operatorname{tr}\bigl((M_{x}-M_{y})^{2}\bigr)=6$, and $d_{2}$, $d_{3}$ are one more choice inside the same two-dimensional space, with the Gram entry $\operatorname{tr}(d_{2}d_{3})=+1$ as the price of making it. **The table's point survives the change of pair**: the space is canonical, the pair is not. [The Symmetric Diagonal Frame](the-symmetric-diagonal-frame-of-the-fifteen.html) proves the restriction and why no three-dimensional version exists in $\mathfrak{su}(3)$.
 
-**One asymmetry is worth naming, because it is why the corpus's choice looks half-familiar.** $d_{2}$ is exactly $i\lambda_{3}^{\mathrm{emb}}$: the chain starts at the $x$–$y$ difference, and that difference *is* Gell-Mann's third generator. **$d_{3}$ is where the shear enters**, because it takes the difference of the next pair rather than the trace-orthogonal complement. **A reader who checks only $d_{2}$ against $\lambda_{3}$ will conclude the two conventions agree, and will be right about that entry and wrong about the pair.**
+**One asymmetry is worth naming, because it is why the corpus's choice looks half-familiar.** $d_{2}$ is exactly $i\lambda_{\mathrm{emb},3}$: the chain starts at the $x$–$y$ difference, and that difference *is* Gell-Mann's third generator. **$d_{3}$ is where the shear enters**, because it takes the difference of the next pair rather than the trace-orthogonal complement. **A reader who checks only $d_{2}$ against $\lambda_{3}$ will conclude the two conventions agree, and will be right about that entry and wrong about the pair.**
 
 **And this is the sense in which the two phases differ in kind.** Above $M_{\mathrm{VR}}$ the labels are addresses in a grid whose construction never needed a Cartan basis, so the question "which pair?" does not arise. **Below $M_{\mathrm{VR}}$ the group is unbroken and its adjoint is split into an octet and a singlet, and that split forces a choice of Cartan basis on us.** The choice is free; the split is not.
 
@@ -262,7 +262,7 @@ $$
 | the spatial-block Cartan | span of the two with zero lepton entry | $2$ |
 | the Gram of the pair | $\det\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ | $3>0$, so a basis |
 | the Gram's eigenvalues | $\lambda^{2}-4\lambda+3$ | $1$ and $3$, not degenerate |
-| $d_{2}$ against Gell-Mann | $d_{2}=i\lambda_{3}^{\mathrm{emb}}$ | exact |
+| $d_{2}$ against Gell-Mann | $d_{2}=i\lambda_{\mathrm{emb},3}$ | exact |
 | the individual norms | $\operatorname{tr}(d_{a}^{\dagger}d_{a})$ and $\operatorname{tr}(\lambda_{a}\lambda_{b})=2\delta_{ab}$ | $2=2$, no rescaling |
 | a rank-one residual would give | one diagonal boson | not the spatial block |
 
@@ -274,7 +274,7 @@ $$
 
 **The ninth slot is occupied.** The spatial-block identity, completed tracelessly in four dimensions, is the corner $D/4$; the singlet is therefore the $B-L$ vector and not a missing gluon. **That identification is why fifteen generators and not sixteen**, and it is the sharpest link between the two articles.
 
-**The two diagonal gluons are a space, not a pair.** The Cartan directions inside the spatial block are exactly those with zero lepton-line entry, so the space is two-dimensional and that is invariant; the pair $(d_{2},d_{3})$ is a non-orthogonal basis of it, with $\operatorname{tr}(d_{2}^{\dagger}d_{3})=-1$ and Gram eigenvalues $1$ and $3$. **$d_{2}$ is exactly $i\lambda_{3}^{\mathrm{emb}}$ and the norms agree term by term**, so the conventions differ by a shear and not by a rescaling — a fact that misleads anyone who checks only the first entry.
+**The two diagonal gluons are a space, not a pair.** The Cartan directions inside the spatial block are exactly those with zero lepton-line entry, so the space is two-dimensional and that is invariant; the pair $(d_{2},d_{3})$ is a non-orthogonal basis of it, with $\operatorname{tr}(d_{2}^{\dagger}d_{3})=-1$ and Gram eigenvalues $1$ and $3$. **$d_{2}$ is exactly $i\lambda_{\mathrm{emb},3}$ and the norms agree term by term**, so the conventions differ by a shear and not by a rescaling — a fact that misleads anyone who checks only the first entry.
 
 **The labels are coordinates below $M_{\mathrm{VR}}$ as they were above it.** What changed is that the group is now made local, so the invariants computed from the coordinates are measurable. **The map became a map of something, and the territory is the group.**
 
@@ -288,7 +288,7 @@ $$
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, the vacuum's direction |
 | $B-L$ | $\tfrac13 D$, the abelian factor's generator |
 | $d_{2}$, $d_{3}$ | the corpus's two spatial diagonals, $\operatorname{diag}(0,i,-i,0)$ and $\operatorname{diag}(0,0,i,-i)$ |
-| $\lambda_{3}^{\mathrm{emb}}$, $\lambda_{8}^{\mathrm{emb}}$ | Gell-Mann's two, embedded on the spatial block: $d_{2}=i\lambda_{3}^{\mathrm{emb}}$, $d_{3}$ a unit combination of both |
+| $\lambda_{\mathrm{emb},3}$, $\lambda_{\mathrm{emb},8}$ | Gell-Mann's two, embedded on the spatial block: $d_{2}=i\lambda_{\mathrm{emb},3}$, $d_{3}$ a unit combination of both |
 | $G$ | the Gram matrix $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ of the corpus's pair, $\det=3$ |
 | $C_{F}$, $C_{A}$, $T_{R}$ | the three Casimirs, fixed by $N=3$ |
 | $\mathbf 8$, $\mathbf 1$ | the adjoint and the singlet of the tensor product |

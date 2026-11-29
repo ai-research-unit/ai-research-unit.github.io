@@ -99,7 +99,7 @@ $$
 
 **Each doubling of the scalar count doubles the scalar term**, by $\tfrac23$ and then by another $\tfrac43$, and the table is the shortest statement of why the count has to be right: the running, the pole and the Planck-scale value all move with it. **The first row is the algebra's count**: $\mathbf{15}\oplus\mathbf1$ is $15+1=16$ real, and $15=\dim\mathrm{SU}(4)$.
 
-**Set beside QCD.** $b_0^{\mathrm{QCD}}=11-\tfrac23\times6=7$ at six flavours. **The primordial coefficient is larger by $\tfrac53$**, and the arithmetic is transparent: $\tfrac{11}{3}\times4$ against $\tfrac{11}{3}\times3$ gains $\tfrac{11}{3}=3.667$, while the extra matter — two more Dirac fields, eight against six, costing $\tfrac43$, and the scalar, costing $\tfrac23$ — subtracts $2$, netting $+\tfrac53=1.667$. **A larger coefficient means a faster approach to freedom**, and the difference is one part in five.
+**Set beside QCD.** $b_{\mathrm{QCD},0}=11-\tfrac23\times6=7$ at six flavours. **The primordial coefficient is larger by $\tfrac53$**, and the arithmetic is transparent: $\tfrac{11}{3}\times4$ against $\tfrac{11}{3}\times3$ gains $\tfrac{11}{3}=3.667$, while the extra matter — two more Dirac fields, eight against six, costing $\tfrac43$, and the scalar, costing $\tfrac23$ — subtracts $2$, netting $+\tfrac53=1.667$. **A larger coefficient means a faster approach to freedom**, and the difference is one part in five.
 
 ### What the Coefficient Does Not Read
 

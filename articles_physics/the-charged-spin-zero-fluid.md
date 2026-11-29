@@ -62,7 +62,7 @@ The third and fourth rows are rows of zeros on the central field, and that is wh
 What that says in the fluid's letters. The phase bracket names the momentum, so the shift of the bracket is a shift of the momentum and hence of the velocity:
 
 $$
-\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+ϙ\tilde A_\Phi,
+\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi,
 \qquad
 \tilde P_\Phi=i\frac{E}{c}e_t+\vec p,
 $$
@@ -86,9 +86,9 @@ and the bracket is invariant under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{
 The velocity is the mechanical one and it is the only velocity the fluid has. Write
 
 $$
-\tilde V_\Phi=\frac{1}{m}\tilde P^{\mathrm{mech}}_\Phi,
+\tilde V_\Phi=\frac{1}{m}\tilde P_{\mathrm{mech},\Phi},
 \qquad
-\tilde P^{\mathrm{mech}}_\Phi\tilde P^{\mathrm{mech}\natural}_\Phi=-m^{2}c^{2}-2mQ_{\mathrm{qnt}},
+\tilde P_{\mathrm{mech},\Phi}\tilde P_{\mathrm{mech}\natural,\Phi}=-m^{2}c^{2}-2mQ_{\mathrm{qnt}},
 \qquad
 \tilde V_\Phi\tilde V_\Phi^{\natural}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m}.
 $$
@@ -107,7 +107,7 @@ A local transformation moves the two terms and not the sum. The angle and the po
 
 ## The Vorticity
 
-The vorticity is the field strength over the mass, and the computation is one line. With $\tilde V_\Phi=\tilde P^{\mathrm{mech}}_\Phi/m$ and $\tilde P^{\mathrm{mech}}_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}+ϙ\tilde A_\Phi$,
+The vorticity is the field strength over the mass, and the computation is one line. With $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ and $\tilde P_{\mathrm{mech},\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}+ϙ\tilde A_\Phi$,
 
 $$
 \omega_{\imath\jmath}=\partial_{\imath} V_{\jmath}-\partial_{\jmath} V_{\imath}
@@ -139,7 +139,7 @@ What the vorticity is not, in this fluid. It is not a dynamical variable: it is 
 The circulation is the canonical winding plus the flux, and the two terms have different origins. Integrate the mechanical one-form around a closed loop:
 
 $$
-\oint\tilde P^{\mathrm{mech}}\cdot\mathrm{d}\vec l
+\oint\tilde P_{\mathrm{mech}}\cdot\mathrm{d}\vec l
 =\oint\vec p\cdot\mathrm{d}\vec l+ϙ\oint\vec A\cdot\mathrm{d}\vec l
 =h\,n+ϙ\,\digamma_{\mathrm{flx}},
 $$
@@ -157,7 +157,7 @@ What that earns and what it does not. The relation $h n+ϙ\digamma_{\mathrm{flx}
 The gradient of the coupled mass shell gives the Lorentz force and the free quantum force, and the two terms come from the one gradient. The mass shell is
 
 $$
-\tilde P^{\mathrm{mech}}\cdot\tilde P^{\mathrm{mech}}=-m^{2}c^{2}-2mQ_{\mathrm{qnt}},
+\tilde P_{\mathrm{mech}}\cdot\tilde P_{\mathrm{mech}}=-m^{2}c^{2}-2mQ_{\mathrm{qnt}},
 $$
 
 and differentiating it and contracting with the velocity gives, in four-vector form,
@@ -169,18 +169,18 @@ $$
 whose spatial slots are the display a reader expects:
 
 $$
-\frac{\mathrm{d}\vec p^{\mathrm{mech}}}{\mathrm{d}t}
+\frac{\mathrm{d}\vec p_{\mathrm{mech}}}{\mathrm{d}t}
 =-ϙ\bigl(\vec E+\vec v\times\vec B\bigr)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}},
 \qquad
-\vec p^{\mathrm{mech}}=\vec p-q\vec A .
+\vec p_{\mathrm{mech}}=\vec p-q\vec A .
 $$
 
 The sign of the four-vector form is the metric's and the spatial form is the check. With all the indices low, the Lorentz term is $-ϙ\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}$, whose spatial slots are $-ϙE_i\gamma-ϙ(\vec v\times\vec B)_i\gamma$; dividing by the $\gamma$ that converts $\mathrm{d}/\mathrm{d}\tau$ to $\mathrm{d}/\mathrm{d}t$ leaves the display above with both of its sub-terms at order zero in $\gamma$. With $ϙ$ the negative of the electric charge the display reads $q(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, which is the standard force on a charge $q$: the sign is the coupling's, and the mass shell is what fixes it, because the potential energy is $-ϙ\omicron_{\mathrm{pot}}$. The free article's $-ϙ\to0$ case is its own acceleration law, term for term.
 
-The check was carried out symbolically and it is exact. Taking an arbitrary action $S$ and an arbitrary potential $A_{\imath}$ in one time and one space dimension, defining $Q_{\mathrm{qnt}}$ by the mass shell above and $V=\tilde P^{\mathrm{mech}}/m$, the identity
+The check was carried out symbolically and it is exact. Taking an arbitrary action $S$ and an arbitrary potential $A_{\imath}$ in one time and one space dimension, defining $Q_{\mathrm{qnt}}$ by the mass shell above and $V=\tilde P_{\mathrm{mech}}/m$, the identity
 
 $$
-\sum_{\jmath}\varepsilon_{\jmath} V_{\jmath}\partial_{\jmath} P^{\mathrm{mech}}_{\imath}+ϙ\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}+\partial_{\imath} Q_{\mathrm{qnt}}=0
+\sum_{\jmath}\varepsilon_{\jmath} V_{\jmath}\partial_{\jmath} P_{\mathrm{mech},\imath}+ϙ\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}+\partial_{\imath} Q_{\mathrm{qnt}}=0
 $$
 
 was verified to hold in both slots with no residual term. Each of the three terms has a reading: the first is the acceleration, the second is the Lorentz force with the sign the metric gives a lower index, and the third is the free article's quantum gradient, unchanged.
@@ -236,7 +236,7 @@ The three relativistic charged articles can be put side by side, and the table i
 | --- | --- | --- | --- |
 | the carrier | a complex function: two parameters | a word of four factors: eight parameters | the same word: eight parameters |
 | the density | $\rho_{\mathrm{num}}=\lvert\Xi\rvert^{2}$ | $\rho_{\mathrm{num}}$, read from the word | the scale, which is not a norm |
-| the velocity | $\tilde P^{\mathrm{mech}}/m$ | the frame, $ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the field's direction, $\tilde A/\varrho$ |
+| the velocity | $\tilde P_{\mathrm{mech}}/m$ | the frame, $ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the field's direction, $\tilde A/\varrho$ |
 | is it an invertible element? | only where the quantum potential vanishes | always, $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ | its boost is; the element is not a four-vector |
 | the vorticity | the field strength, $ϙF/m$ | the frame's gradient, and not $ϙF/m$ | not established; the free case's is $F$ minus a radial term |
 | the vorticity's rank | $0$, $2$ or $4$ | $2$ for the proper part | the free case's is $2$ |
@@ -284,13 +284,13 @@ Not claimed. It is not claimed that the charged fluid has a vorticity dynamics: 
 
 The charged Klein–Gordon equation is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi iϙ}{h}\tilde A_\Phi$, and the word is the free article's $\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon$ substituted into it.
 
-The connection is central per component, so it merges with the scale and the phase brackets and cannot reach the branch. On the central field the kinematics is therefore exactly a shift of the phase rate, and the shift is the classical substitution in one element: $\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+ϙ\tilde A_\Phi$.
+The connection is central per component, so it merges with the scale and the phase brackets and cannot reach the branch. On the central field the kinematics is therefore exactly a shift of the phase rate, and the shift is the classical substitution in one element: $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$.
 
-The density is $\varrho^{2}$ and the conserved density is the mechanical phase rate times it, invariant where the free one was not. The velocity is $\tilde P^{\mathrm{mech}}/m$, an invertible element exactly where the quantum potential vanishes and no longer a gradient.
+The density is $\varrho^{2}$ and the conserved density is the mechanical phase rate times it, invariant where the free one was not. The velocity is $\tilde P_{\mathrm{mech}}/m$, an invertible element exactly where the quantum potential vanishes and no longer a gradient.
 
 The vorticity is $ϙF/m$ exactly, so the fluid is irrotational exactly where the field strength vanishes. Its rank is $0$, $2$ or $4$, and four exactly where $\vec E\cdot\vec B\ne0$, which is the rank no free fluid of the block reaches with its vorticity proper. The circulation is $h n+ϙ\digamma_{\mathrm{flx}}$, and the flux term survives where the field strength vanishes on the loop.
 
-The force is the Lorentz force plus the free quantum gradient, $\mathrm{d}\vec p^{\mathrm{mech}}/\mathrm{d}t=-ϙ(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and it comes from the one gradient of the coupled mass shell. The quantum potential, the Korteweg stress and the absence of an equation of state are untouched, because the field is external and the amplitude is untouched.
+The force is the Lorentz force plus the free quantum gradient, $\mathrm{d}\vec p_{\mathrm{mech}}/\mathrm{d}t=-ϙ(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and it comes from the one gradient of the coupled mass shell. The quantum potential, the Korteweg stress and the absence of an equation of state are untouched, because the field is external and the amplitude is untouched.
 
 The charge-sign boundary moves with the potential at $|ϙca'_t|=|E|$ and is invariant, and the number density's sign never moves. The degenerate set is $\varrho=0$, as it was. The reverse map's domain is now a set of triples — density, action, connection — and it is well defined on orbits rather than on triples.
 
@@ -307,8 +307,8 @@ The charge-sign boundary moves with the potential at $|ϙca'_t|=|E|$ and is inva
 | $ϙ$ | The coupling |
 | $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | The action |
 | $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$ | The canonical momentum; $E=-\frac{h}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
-| $\tilde P^{\mathrm{mech}}_\Phi=\tilde P_\Phi+ϙ\tilde A_\Phi$ | The mechanical momentum; invariant |
-| $\tilde V_\Phi=\tilde P^{\mathrm{mech}}_\Phi/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ |
+| $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | The mechanical momentum; invariant |
+| $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ |
 | $\rho_{\mathrm{chg}}$ | The conserved density; $c\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$ |
 | $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | The field strength; $\det F$ is $(\vec E\cdot\vec B)^{2}$ up to a factor |
 | $\omega_{\imath\jmath}$ | The vorticity; $\omega=ϙF/m$ |

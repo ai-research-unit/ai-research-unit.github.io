@@ -47,12 +47,12 @@ and the connection enters in two places, both of them covariant derivatives or a
 The bracket, and the one place the connection can go. Because the word is invertible,
 
 $$
-\mathcal A^{\mathrm{gco}}_{\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath},
+\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath},
 $$
 
 and the addition is a **central imaginary number**. The bracket decomposes into a real scalar, a central imaginary, a Hermitian part and a real vector, and a central imaginary addition has one place to go. It joins the phase rate and it reaches neither the scale, nor the boost, nor the rotor. The polar companion's sentence is that the connection is a shift and not a factor, and here it is the statement that fixes everything below.
 
-The consequence for the metric. The kinetic term is $\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}(\mathcal A^{\mathrm{gco}}_{\imath})^{*})$ summed over the slots with the metric signs. The weight $\tilde\Xi^{*}\tilde\Xi=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ is built from the frame and the scale, and the connection is central, so the shift cannot change the weight and cannot change the metric. What it changes is one term linear in $A$ and one quadratic. The quadratic term is what makes the action invariant, and it is the term a presentation writing the interaction as "current times potential" does not display.
+The consequence for the metric. The kinetic term is $\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}(\mathcal A_{\mathrm{gco},\imath})^{*})$ summed over the slots with the metric signs. The weight $\tilde\Xi^{*}\tilde\Xi=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ is built from the frame and the scale, and the connection is central, so the shift cannot change the weight and cannot change the metric. What it changes is one term linear in $A$ and one quadratic. The quadratic term is what makes the action invariant, and it is the term a presentation writing the interaction as "current times potential" does not display.
 
 The constant setting's closed form. When the coefficients are constants the whole coupling is one substitution in the potential,
 
@@ -169,7 +169,7 @@ The coupled polar action of the Schrödinger field varies into the charged fluid
 | $ϙ$, $q=-ϙ$ | coupling; $q$ the electric charge of the older convention |
 | $D_{\imath}$, $D_{t'}$ | covariant derivatives |
 | $\vec\pi=\vec p-q\vec A$ | mechanical momentum; the velocity is $\vec\pi/m$ |
-| $\mathcal A^{\mathrm{gco}}_{\imath}$ | $\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
 | $V_{\mathrm{gco}}$ | shifted potential |
 | $\varkappa=-q$ | coupling in the fluid's letters |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | vorticity; equals $\varkappa\vec B/m$ identically |

@@ -238,7 +238,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\tilde W_\Xi$ | Wigner element |
 | $Z$ | Partition function |
 | $\tilde\Upsilon$, $\tilde H_{\Psi,\mathrm{modular}}$ | Modular Hamiltonian |
-| $\omega^{\mathrm{vrt}}_{\imath\jmath}$ | Vorticity |
+| $\omega_{\mathrm{vrt},\imath\jmath}$ | Vorticity |
 | $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$ | Causal front speed |
 | $\tau_q$, $\tau_\pi$, $\tau_\Pi$ | Relaxation times |
 | $\beta_{\mathrm{vel}}=\vec v/c$, $\gamma$ | Velocity and boost factor |

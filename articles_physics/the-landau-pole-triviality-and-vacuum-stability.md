@@ -276,15 +276,15 @@ And the measurement:
 $$
 m_t=3.079\times10^{-25}\pm5.3\times10^{-28}\ \mathrm{kg},
 \qquad
-m_t-m_t^{\mathrm{crit}}=2.48\times10^{-27}\ \mathrm{kg}=4.6\sigma .
+m_t-m_{\mathrm{crit},t}=2.48\times10^{-27}\ \mathrm{kg}=4.6\sigma .
 $$
 
 So the vacuum is metastable at four and a half standard deviations. Not marginally, and not by a wide margin either: the measurement sits $2.48\times10^{-27}$ kg into a window that is $1.19\times10^{-26}$ kg wide.
 
-The same statement in the Higgs mass, which is the more striking form. Solving for the Higgs mass at the stability edge, with $m_t=3.079\times10^{-25}$ kg, gives $m_h^{\mathrm{crit}}\approx2.309\times10^{-25}$ kg. So
+The same statement in the Higgs mass, which is the more striking form. Solving for the Higgs mass at the stability edge, with $m_t=3.079\times10^{-25}$ kg, gives $m_{\mathrm{crit},h}\approx2.309\times10^{-25}$ kg. So
 
 $$
-m_h^{\mathrm{meas}}=2.230\times10^{-25}\ \mathrm{kg}=m_h^{\mathrm{crit}}-7.86\times10^{-27}\ \mathrm{kg} ,
+m_{\mathrm{meas},h}=2.230\times10^{-25}\ \mathrm{kg}=m_{\mathrm{crit},h}-7.86\times10^{-27}\ \mathrm{kg} ,
 $$
 
 and the triviality ceiling is $2.567\times10^{-25}$ kg. The allowed window for absolute stability to the Planck scale is therefore about $[2.309,\,2.567]\times10^{-25}$ kg, and the measured value sits $7.86\times10^{-27}$ kg below it.
@@ -349,7 +349,7 @@ One structural result, three imports, one gap.
 
 Supplied. The structural origin of the hypercharge Landau pole: a central abelian factor has no self-coupling, hence no antiscreening, hence $b_1>0$ necessarily. The algebraic home for the regulator, as a central biquaternion norm, which [the RG article](the-renormalization-group-in-biquaternionic-form.html) constructs. The observation that the framework's single cutoff is $42$ orders of magnitude too coarse to be any one sector's physical cutoff.
 
-Imported. The three $\beta$ functions and their coefficients. The two- and three-loop running that locates the instability at $1.6\times10^{1}$ J and gives $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. The pole-to-$\overline{\mathrm{MS}}$ top mass conversion. The bounce action and the lifetime criterion. The stability edge $m_t^{\mathrm{crit}}=2.745\times10^{-8}\ \mathrm{J}$ and the metastability ceiling $2.85\times10^{-8}\ \mathrm{J}$.
+Imported. The three $\beta$ functions and their coefficients. The two- and three-loop running that locates the instability at $1.6\times10^{1}$ J and gives $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. The pole-to-$\overline{\mathrm{MS}}$ top mass conversion. The bounce action and the lifetime criterion. The stability edge $m_{\mathrm{crit},t}=2.745\times10^{-8}\ \mathrm{J}$ and the metastability ceiling $2.85\times10^{-8}\ \mathrm{J}$.
 
 The ledger.
 
@@ -360,14 +360,14 @@ The ledger.
 | $g_{\mathrm Y}(M_{\mathrm{Pl}})=0.476$ | **Computed** here |
 | $\Lambda_{\mathrm{pole}}(\varpi_{\mathrm{cpl}})=5.4\times10^{14}$ J | **Computed** here from $24\varpi_{\mathrm{cpl}}^2$ alone |
 | The triviality ceiling table, $2.567\times10^{-25}$ kg at the Planck scale | **Computed** here; the criterion stated |
-| $m_H^{\mathrm{meas}}/m_H^{\max}=0.868$ | **Computed** here |
+| $m_{\mathrm{meas},H}/m_H^{\max}=0.868$ | **Computed** here |
 | The three couplings at $M_{\mathrm{Pl}}$, spread $0.028$ | **Computed** here |
 | $\beta_{\varpi_{\mathrm{cpl}}}$ decomposition, sum $-4.13$ | **Computed** here at one loop, convention stated |
 | $\varpi_{\mathrm{cpl}}=0$ at $1.6\times10^{1}$ J, $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$ | **Imported**, three loops; the one-loop value differs and is not printed |
 | $S_E=1880$, margin $10^{649}$ | **Computed** here from the imported $\varpi_{\mathrm{cpl}}$ |
-| $m_t^{\mathrm{crit}}=3.054\times10^{-25}$ kg, metastability to $3.173\times10^{-25}$ kg | **Imported** |
+| $m_{\mathrm{crit},t}=3.054\times10^{-25}$ kg, metastability to $3.173\times10^{-25}$ kg | **Imported** |
 | $2.48\times10^{-27}$ kg in $m_t$, equal to $4.6\sigma$ | **Computed** here |
-| $m_h^{\mathrm{crit}}\approx2.309\times10^{-25}$ kg, window $[2.309,\,2.567]\times10^{-25}$ kg | **Imported** edge, window computed here |
+| $m_{\mathrm{crit},h}\approx2.309\times10^{-25}$ kg, window $[2.309,\,2.567]\times10^{-25}$ kg | **Imported** edge, window computed here |
 | The structural origin of $b_1>0$ | **Framework** result |
 | A UV completion, a GUT, a composite Higgs | **Not available**, by the ceiling |
 
@@ -403,8 +403,8 @@ The framework supplies one structural result — the sign of $b_1$ — one regul
 | $y_t$ | Top Yukawa, $\sqrt2\,m_t/v=0.991$ |
 | $S_E$ | Euclidean bounce action |
 | $H_0$ | Hubble constant, $2.4\times10^{-52}\ \mathrm{J}$ |
-| $m_t^{\mathrm{crit}}$ | Top mass at the stability edge, $3.054\times10^{-25}$ kg |
-| $m_h^{\mathrm{crit}}$ | Higgs mass at the stability edge, $2.309\times10^{-25}$ kg |
+| $m_{\mathrm{crit},t}$ | Top mass at the stability edge, $3.054\times10^{-25}$ kg |
+| $m_{\mathrm{crit},h}$ | Higgs mass at the stability edge, $2.309\times10^{-25}$ kg |
 | $M_{\mathrm{Pl}}$ | Planck scale, $1.95\times10^{9}\ \mathrm{J}$ |
 
 ## Further Reading

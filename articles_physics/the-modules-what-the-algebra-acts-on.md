@@ -169,7 +169,7 @@ $$
 \mathsf V_{\mathrm{vol}}=-iR_{\vec e_z},\qquad (\mathsf V_{\mathrm{vol}})^{2}=I_4,
 $$
 
-whose eigenspaces are $S$ and $S^{\mathrm{c}}$, and those two are not isomorphic over $\mathbb{R}$.
+whose eigenspaces are $S$ and $S_{\mathrm{c}}$, and those two are not isomorphic over $\mathbb{R}$.
 
 Replace $\vec e_z$ by a general real unit $\vec n$ and read the statement again. A statement about the Peirce index survives with $\vec n$ in place of $\vec e_z$; a statement about chirality does not change at all, because the grading is built from a right multiplier and anticommutes with the frame.
 
@@ -201,7 +201,7 @@ $$
 
 The form is symmetric, non-degenerate and indefinite, and it splits the endomorphism algebra as $\operatorname{Sym}^{2}V\oplus\Lambda^{2}V$, of dimensions $10+6$. The swap is an involution, an anti-automorphism, and it is the only canonical operation that refers to the two sides without choosing one.
 
-The conjugate pair is not a splitting of this module. The conjugate module $S^{\mathrm{c}}$ is a module for the conjugate algebra, and over $\mathbb{C}$ it is isomorphic to $S$. The grading that separates $S$ from $S^{\mathrm{c}}$ is not an element of the algebra: the central sign $\chi$ satisfies $\chi^2=e_t$, is central, and lies outside $\mathbb{B}$.
+The conjugate pair is not a splitting of this module. The conjugate module $S_{\mathrm{c}}$ is a module for the conjugate algebra, and over $\mathbb{C}$ it is isomorphic to $S$. The grading that separates $S$ from $S_{\mathrm{c}}$ is not an element of the algebra: the central sign $\chi$ satisfies $\chi^2=e_t$, is central, and lies outside $\mathbb{B}$.
 
 ### The Category of Modules
 
@@ -247,7 +247,7 @@ Why the count two appears everywhere. Trace doubles, determinant squares, the sp
 
 The physical reading is a degeneracy and not a symmetry. Two copies of the same module can be exchanged by an isomorphism, so nothing in the module forbids the exchange; but the exchange is not an automorphism of the algebra and it changes no physics. The multiplicity is bookkeeping, and the multiplicity of the regular module is exactly the number of Peirce columns, which is two because the matrix algebra is $2\times2$.
 
-The Dirac module $\Delta_\Phi=S\oplus S^{\mathrm{c}}$ is not this sum. There the two summands are related by a real structure and are not isomorphic over $\mathbb{R}$, so the sum is a genuine pair and not a multiplicity. The two-looking notations must not be identified, and the section is explicit about which is which.
+The Dirac module $\Delta_\Phi=S\oplus S_{\mathrm{c}}$ is not this sum. There the two summands are related by a real structure and are not isomorphic over $\mathbb{R}$, so the sum is a genuine pair and not a multiplicity. The two-looking notations must not be identified, and the section is explicit about which is which.
 
 ### I.4.c — A Splitting That the Action Cannot See Is a Splitting of the Frame
 
@@ -263,9 +263,9 @@ The display is exact and it is used throughout the corpus; the mistake it invite
 
 ### I.4.d — Chirality Is a Real Structure and Not a Slot
 
-Read: the two slots of the display are $S_+$ and $S_-$, both copies of $S$, while chirality is the pair $(S,S^{\mathrm{c}})$ graded by a basis operator. The slots are a polarization; the pair is a real structure.
+Read: the two slots of the display are $S_+$ and $S_-$, both copies of $S$, while chirality is the pair $(S,S_{\mathrm{c}})$ graded by a basis operator. The slots are a polarization; the pair is a real structure.
 
-The distinguishing property is the isomorphism over $\mathbb{R}$. $S_+$ and $S_-$ are isomorphic as left modules, so over $\mathbb{C}$ they are the same object. $S$ and $S^{\mathrm{c}}$ are isomorphic over $\mathbb{C}$ as well, but not over $\mathbb{R}$: the quaternionic module and its conjugate are genuinely different real objects. A label that survives a change of frame must be carried by a structure that no frame can move, and only the real structure qualifies.
+The distinguishing property is the isomorphism over $\mathbb{R}$. $S_+$ and $S_-$ are isomorphic as left modules, so over $\mathbb{C}$ they are the same object. $S$ and $S_{\mathrm{c}}$ are isomorphic over $\mathbb{C}$ as well, but not over $\mathbb{R}$: the quaternionic module and its conjugate are genuinely different real objects. A label that survives a change of frame must be carried by a structure that no frame can move, and only the real structure qualifies.
 
 The algebra says this twice, independently. It says it in the no-go theorem: no element of $\mathbb{B}$ acts as the central sign $\chi$, so the grading cannot be an element and must be an operator. And it says it in the parity of §*The Category of Modules in the Biquaternion Algebra*: a module descends to a quaternionic module exactly when it is free, that is when $k$ is even, so a single copy of $S$ has no real structure at all.
 
@@ -412,7 +412,7 @@ The carrier of the module is not yet a field. A field is an element of the carri
 - The module category of the algebra is the category of complex vector spaces, with every dimension doubled.
 - A splitting of the regular module is an unordered pair of distinct points of a projective line, and no pair is canonical.
 - The Peirce pair and the tensor split of the Pauli display are one splitting, written as ideals and as a tensor index.
-- The two slots of the display are copies of $S$; chirality is the pair $(S,S^{\mathrm{c}})$, graded by $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$, and it is a real structure.
+- The two slots of the display are copies of $S$; chirality is the pair $(S,S_{\mathrm{c}})$, graded by $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$, and it is a real structure.
 - The star does not exchange the two spinor spaces: it maps $S_+$ to the right row $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$.
 - A spinor has an intrinsic diagonal coefficient and an intrinsic nilpotent part; the mixed coordinate is representative-dependent.
 - The two nilpotents are two square-zero steps, and the ladder has two rungs because the carrier has two lines.
@@ -427,7 +427,7 @@ The carrier of the module is not yet a field. A field is an element of the carri
 | ${}_{\mathbb{B}}\mathbb{B}$, $\mathbb{B}_{\mathbb{B}}$, ${}_{\mathbb{B}}\mathbb{B}_{\mathbb{B}}$ | the left, right and two-sided regular modules |
 | $S=\mathbb{B}\tilde\Pi_{\mathrm{id}}$ | the simple module, $\dim_{\mathbb{C}}S=2$ |
 | $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two spinor spaces of a polarized module |
-| $S^{\mathrm{c}}$ | the conjugate module |
+| $S_{\mathrm{c}}$ | the conjugate module |
 | $V=\mathbb{B}$ | the carrier of the regular module |
 | $L(\tilde Q)$, $R(\tilde Q)$ | left and right multiplication by $\tilde Q$ |
 | $\Pi_u=\tfrac12(e_t+iu\cdot\vec e)$ | the rank-one idempotent at $u\in\mathbb{C}^{3}$, $u\cdot u=1$ |

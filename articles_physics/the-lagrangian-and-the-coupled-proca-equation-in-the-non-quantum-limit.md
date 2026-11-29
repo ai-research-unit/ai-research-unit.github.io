@@ -7,12 +7,12 @@ The covariant Proca action with the complex word substituted,
 
 $$
 S=\int\mathrm{d}^{4}\varrho\;\Bigl\{\tfrac12\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath} \varrho\bigr)^{2}
-+\tfrac12\varrho^{2}\sum_{\imath}\varepsilon_{\imath}\bigl(\kappa^{\mathrm{kin}}_{\imath}\bigr)^{2}
++\tfrac12\varrho^{2}\sum_{\imath}\varepsilon_{\imath}\bigl(\kappa_{\mathrm{kin},\imath}\bigr)^{2}
 -\tfrac124\pi^{2}\nu_m^{2}\varrho^{2}\,\mathcal{V}
 +\text{(the frame's terms)}\Bigr\},
 $$
 
-with $\kappa^{\mathrm{kin}}_{\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi q}{h}A_{\imath}$ the mechanical phase gradient and $\mathcal V$ the invariant length's frame factor. Three blocks and the same four brackets as the Dirac chart.
+with $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi q}{h}A_{\imath}$ the mechanical phase gradient and $\mathcal V$ the invariant length's frame factor. Three blocks and the same four brackets as the Dirac chart.
 
 The amplitude's kinetic term is order two; the mass term is order zero; the phase's bracket is order zero. **So the deletion of the amplitude's kinetic term is a deletion across two orders**, which is what makes it controlled.
 
@@ -31,7 +31,7 @@ The conventions are restated here so that every sign below is checkable from thi
 | block | derivative count | order |
 |---|---|---|
 | $\tfrac12\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath} \varrho)^{2}$ | two on the amplitude | $2$ |
-| $\tfrac12\varrho^{2}\sum_{\imath}\varepsilon_{\imath}(\kappa^{\mathrm{kin}}_{\imath})^{2}$ | two on the phase | $0$ |
+| $\tfrac12\varrho^{2}\sum_{\imath}\varepsilon_{\imath}(\kappa_{\mathrm{kin},\imath})^{2}$ | two on the phase | $0$ |
 | $-\tfrac12\nu_m^{2}\varrho^{2}\mathcal V$ | none, but depends on the frame | $0$ |
 | the frame's terms | two on the frame's connections | $2$ |
 
@@ -90,7 +90,7 @@ the continuity equation for the charge density and the mechanical current. It is
 Varying the amplitude. With the kinetic block deleted,
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\bigl(\kappa^{\mathrm{kin}}_{\imath}\bigr)^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0
+\sum_{\imath}\varepsilon_{\imath}\bigl(\kappa_{\mathrm{kin},\imath}\bigr)^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0
 \qquad\Longleftrightarrow\qquad
 \frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}\mathcal V ,
 $$
@@ -158,7 +158,7 @@ The three variations give the covariant transport, the mass shell with the frame
 |---|---|
 | $\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The coupled word on the complex carrier |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the density |
-| $\kappa^{\mathrm{kin}}_{\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi qA_{\imath}}{h}$ | The mechanical phase gradient |
+| $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi qA_{\imath}}{h}$ | The mechanical phase gradient |
 | $\frac{h}{2\pi}\vec\kappa=\vec\pi$, $\frac{h}{2\pi} c\kappa_t=\mathcal E$ | Mechanical momentum and energy |
 | $\mathcal V$ | The invariant length's frame factor; not closed in the six angles |
 | $\nu_m=\frac{mc}{h}$ | The mass wave number |
@@ -177,6 +177,6 @@ For constant $A_0$ and constant $\tilde U$ the word's scale is $\varrho=\lvert A
 
 The deleted block contains no phase and no potential, so both functional derivatives with respect to $\theta_{\mathrm{pha}}$ are the same expression. No rearrangement is needed.
 
-With the kinetic block deleted, the variation gives $\sum_{\imath}\varepsilon_{\imath}(\kappa^{\mathrm{kin}}_{\imath})^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0$, which is $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}\mathcal V$; keeping the block adds $\Box_\Phi \varrho/\varrho$. The two differ by the deleted block and by nothing else.
+With the kinetic block deleted, the variation gives $\sum_{\imath}\varepsilon_{\imath}(\kappa_{\mathrm{kin},\imath})^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0$, which is $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}\mathcal V$; keeping the block adds $\Box_\Phi \varrho/\varrho$. The two differ by the deleted block and by nothing else.
 
 No closed form for $\mathcal V$ in the six angles was derived, and no solution of the order-one system was integrated. The first omission is the parent's and is recorded as such.

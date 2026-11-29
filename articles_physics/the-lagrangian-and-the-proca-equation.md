@@ -144,7 +144,7 @@ $$
 with $\delta_{\imath\jmath}$ contracting every pair as everywhere in the corpus. Since $\partial\mathcal L/\partial(\partial_{\imath} A_{\imath})=-F_{\imath k}$, the canonical tensor is
 
 $$
-T^{\mathrm{can}}_{\imath\jmath}=-F_{\imath k}\,\partial_{\jmath} A_{\imath}-\delta_{\imath\jmath}\mathcal L
+T_{\mathrm{can},\imath\jmath}=-F_{\imath k}\,\partial_{\jmath} A_{\imath}-\delta_{\imath\jmath}\mathcal L
 =-F_{\imath k}F_{\jmath k}-F_{\imath k}\,\partial_{\imath} A_{\jmath}-\delta_{\imath\jmath}\mathcal L .
 $$
 

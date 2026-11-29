@@ -25,14 +25,14 @@ The covariant derivative and its coefficient. With $c_{\imath}=\frac{2\pi iϙ}{h
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigl(\varrho e^{i\theta_{\mathrm{pha}}}e_t\bigr)
-=e^{i\theta_{\mathrm{pha}}}\Bigl(\partial_{\imath} \varrho+i\,\varrho\,\kappa_{\imath}^{\mathrm{kin}}\Bigr)e_t,
+=e^{i\theta_{\mathrm{pha}}}\Bigl(\partial_{\imath} \varrho+i\,\varrho\,\kappa_{\mathrm{kin},\imath}\Bigr)e_t,
 \qquad
-\kappa_{\imath}^{\mathrm{kin}}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϛ}{h}A_{\imath} ,
+\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϛ}{h}A_{\imath} ,
 $$
 
 which is the coupled polar companion's factorisation. The derivative of the word is one real number and one shifted phase rate, and the shift is the whole of the connection's presence in the derivative.
 
-The factorisation is checked and it converges at the second order. On a nine-site chain with a smooth scale, a smooth angle and one coefficient per slot, the two sides of $\mathrm{Sc}\bigl[(D_{\imath}\tilde\Xi)^{*}D_{\imath}\tilde\Xi\bigr]=(\partial_{\imath} \varrho)^{2}+\varrho^{2}(\kappa^{\mathrm{kin}}_{\imath})^{2}$ differ by $2.2\times10^{-2}$, $5.6\times10^{-3}$, $1.4\times10^{-3}$ and $3.5\times10^{-4}$ relative, at steps $10^{-1}$, $5\times10^{-2}$, $2.5\times10^{-2}$ and $1.25\times10^{-2}$, falling by four at each halving. The identity is exact in the continuum and is a product rule away from it on a grid, which is the same status as the free article's $\lvert\partial\xi\rvert^{2}$ identity.
+The factorisation is checked and it converges at the second order. On a nine-site chain with a smooth scale, a smooth angle and one coefficient per slot, the two sides of $\mathrm{Sc}\bigl[(D_{\imath}\tilde\Xi)^{*}D_{\imath}\tilde\Xi\bigr]=(\partial_{\imath} \varrho)^{2}+\varrho^{2}(\kappa_{\mathrm{kin},\imath})^{2}$ differ by $2.2\times10^{-2}$, $5.6\times10^{-3}$, $1.4\times10^{-3}$ and $3.5\times10^{-4}$ relative, at steps $10^{-1}$, $5\times10^{-2}$, $2.5\times10^{-2}$ and $1.25\times10^{-2}$, falling by four at each halving. The identity is exact in the continuum and is a product rule away from it on a grid, which is the same status as the free article's $\lvert\partial\xi\rvert^{2}$ identity.
 
 The exponent. The weight is $\exp(\frac{2\pi iS_{\mathrm{gco}}}{h})$ with the element companion's action, and in the chart
 
@@ -46,7 +46,7 @@ which is the free polar article's bracket with the two substitutions of the pola
 
 ## The Exponent, and Where the Connection Sits
 
-One object is shifted and three are not. The connection appears in the exponent only through $\kappa^{\mathrm{kin}}$. The amplitude's gradient $(\partial_{r'_t}\varrho)^{2}-\lvert\nabla \varrho\rvert^{2}$ is free of it, the density's weight $\varrho^{2}$ is free of it, and the mass term is free of it. The chart's exponent is the free exponent with one bracket replaced, and the replacement is a translation by a fixed function.
+One object is shifted and three are not. The connection appears in the exponent only through $\kappa_{\mathrm{kin}}$. The amplitude's gradient $(\partial_{r'_t}\varrho)^{2}-\lvert\nabla \varrho\rvert^{2}$ is free of it, the density's weight $\varrho^{2}$ is free of it, and the mass term is free of it. The chart's exponent is the free exponent with one bracket replaced, and the replacement is a translation by a fixed function.
 
 A translation of a bracket and not of a derivative. The shift is inside a square, so the exponent is not the free exponent plus a total derivative; the difference is the two interaction terms of the next section. The polar variational companion makes the same point from the variational side, and the phrase for it is that the connection's coefficient is central: a central element multiplies the word and cannot act inside a factor, so its only effect on a square is through the square's argument.
 
@@ -64,7 +64,7 @@ $$
 
 which is the free phase term, a term linear in the potential, and a term quadratic in it. The element companion's three-term split is the expansion of this one square, and the correspondence is term by term.
 
-The shapes are fixed by the density. The linear term is the density times the phase rate times the potential, which is the current's slot: the polar companion's current is $\rho_{\mathrm{num}}\tilde P^{\mathrm{mech}}/m$ and its phase part is exactly $\rho_{\mathrm{num}}\kappa^{\mathrm{kin}}$. The quadratic term is the density times the potential squared, with the temporal component entering with $+$ and the three spatial ones with $-$ because the bracket is a difference of a temporal and a spatial square. **The sign difference between the scalar and vector potential's squares is the metric's**, and it is the chart's form of the element companion's remark that the two potentials are the two slots of one element.
+The shapes are fixed by the density. The linear term is the density times the phase rate times the potential, which is the current's slot: the polar companion's current is $\rho_{\mathrm{num}}\tilde P_{\mathrm{mech}}/m$ and its phase part is exactly $\rho_{\mathrm{num}}\kappa_{\mathrm{kin}}$. The quadratic term is the density times the potential squared, with the temporal component entering with $+$ and the three spatial ones with $-$ because the bracket is a difference of a temporal and a spatial square. **The sign difference between the scalar and vector potential's squares is the metric's**, and it is the chart's form of the element companion's remark that the two potentials are the two slots of one element.
 
 The fourth term that is absent. The exponent contains no term linear in the potential and linear in the amplitude's gradient. The two interaction terms are $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$, and neither contains $\partial \varrho$. **This absence is a structural fact about the chart and it decides the fork of the next but one section.**
 
@@ -85,7 +85,7 @@ The finite transformation and the chart's range. A finite translation can carry 
 The two saddles, in the order of the free article. Stationarity in the scale at fixed angle gives
 
 $$
-\kappa^{\mathrm{kin}}\!\cdot\kappa^{\mathrm{kin}}\equiv\bigl(\partial_{r'_t}\theta_{\mathrm{pha}}\bigr)^{2}-\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}
+\kappa_{\mathrm{kin}}\!\cdot\kappa_{\mathrm{kin}}\equiv\bigl(\partial_{r'_t}\theta_{\mathrm{pha}}\bigr)^{2}-\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}
 =4\pi^{2}\nu_m^{2}-\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
@@ -103,7 +103,7 @@ What the saddle is not. It is not the current's conservation in the sense of the
 
 The fork, in one sentence. The element companion distinguishes two operators: the action's paired operator $\sum_{\imath}(\partial_{\imath}-\bar c_{\imath})(\partial_{\imath}+c_{\imath})$ and the equation's squared operator $\sum_{\imath}(\partial_{\imath}+c_{\imath})^{2}$, which coincide exactly when $\bar c_{\imath}=-c_{\imath}$ in every slot, hence for a purely vector connection, and not for a scalar potential.
 
-The chart's bracket is the action's. It is a squared modulus, $\lvert(\partial_{\imath}+c_{\imath})\Xi\rvert^{2}=(\partial_{\imath} \varrho)^{2}+\varrho^{2}(\kappa^{\mathrm{kin}}_{\imath})^{2}$, so the exponent is real for every connection and the quadratic form is real. **The chart writes the action's object and nothing else**, and the reason is that a chart of a modulus can write a squared modulus and cannot write a square of an operator.
+The chart's bracket is the action's. It is a squared modulus, $\lvert(\partial_{\imath}+c_{\imath})\Xi\rvert^{2}=(\partial_{\imath} \varrho)^{2}+\varrho^{2}(\kappa_{\mathrm{kin},\imath})^{2}$, so the exponent is real for every connection and the quadratic form is real. **The chart writes the action's object and nothing else**, and the reason is that a chart of a modulus can write a squared modulus and cannot write a square of an operator.
 
 The equation's reading needs a term the chart does not have. The squared operator's real part carries a term proportional to $c_{\imath}\partial_{\imath} \varrho$, the amplitude–potential cross term, and §*The Two Interaction Terms and Their Shapes* shows that the chart's exponent has no such term: its two interaction terms are $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$. **The absence is exact and it is not an approximation**: the chart has two variables and one of them, the angle, carries the whole of the connection, so a term multiplying the potential by the other variable's gradient cannot appear.
 
@@ -150,7 +150,7 @@ The honest ledger. The chart contributes one sentence about where the connection
 
 ## Summary
 
-The coupled Klein–Gordon integral read in the chart is the free one with one bracket translated. The connection enters as $\kappa^{\mathrm{kin}}=\partial\theta_{\mathrm{pha}}+\frac{2\pi ϛ}{h}A$, the amplitude's two terms and the mass term are untouched, and the exponent's two interaction terms are $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$. The element companion's three-term split is the expansion of this one shift.
+The coupled Klein–Gordon integral read in the chart is the free one with one bracket translated. The connection enters as $\kappa_{\mathrm{kin}}=\partial\theta_{\mathrm{pha}}+\frac{2\pi ϛ}{h}A$, the amplitude's two terms and the mass term are untouched, and the exponent's two interaction terms are $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$. The element companion's three-term split is the expansion of this one shift.
 
 The measure is invariant for one reason: its Jacobian is the scale and the scale is invariant. The two saddles are the amplitude equation with the mechanical bracket and the mechanical transport equation, both exact, the second verified to $10^{-13}$ against its Fresnel factor and to $10^{-16}$ against the discrete divergence condition. The quantum potential is untouched because the amplitude's terms are.
 
@@ -162,13 +162,13 @@ The chart carries the action's reading of the covariant square and cannot carry 
 |---|---|
 | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}e_t$ | The word on a central field |
 | $c_{\imath}=\frac{2\pi iϙ}{h}A_{\imath}$ | The slot's coefficient; $c_t$ real, $c_{\imath}$ imaginary |
-| $\kappa^{\mathrm{kin}}_{\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϛ}{h}A_{\imath}$ | The mechanical phase rate; the connection's only address |
-| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho e^{i\theta_{\mathrm{pha}}}e_t)=e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath} \varrho+i \varrho\kappa^{\mathrm{kin}}_{\imath}\bigr)e_t$ | The exact factorisation of the covariant derivative |
+| $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϛ}{h}A_{\imath}$ | The mechanical phase rate; the connection's only address |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho e^{i\theta_{\mathrm{pha}}}e_t)=e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath} \varrho+i \varrho\kappa_{\mathrm{kin},\imath}\bigr)e_t$ | The exact factorisation of the covariant derivative |
 | $\prod_x \varrho\,\mathrm{d}\varrho\,\mathrm{d}\theta_{\mathrm{pha}}$ | The polar measure; unchanged by a local transformation |
 | $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ | The linear interaction term; the current's slot |
 | $c^{2}\varrho^{2}$ | The quadratic interaction term; no derivative |
 | $\frac{(2\pi)^{2} ϛ^{2}\varrho^{2}}{h^{2}}\bigl((a'_t)^{2}-\lvert\vec A\rvert^{2}\bigr)$ | The quadratic term in the material slots; the relative sign is the metric's |
-| $\kappa^{\mathrm{kin}}\!\cdot\kappa^{\mathrm{kin}}=4\pi^{2}\nu_m^{2}-\Box_\Phi \varrho/\varrho$ | The amplitude equation; the scale's saddle |
+| $\kappa_{\mathrm{kin}}\!\cdot\kappa_{\mathrm{kin}}=4\pi^{2}\nu_m^{2}-\Box_\Phi \varrho/\varrho$ | The amplitude equation; the scale's saddle |
 | $\sum_{\imath}\partial_{\imath}\bigl(\varrho^{2}\kappa_{\mathrm{kin},\imath}\bigr)=0$ | The mechanical transport equation; the angle's saddle |
 | $-\frac{hc}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ | The quantum potential; independent of the connection |
 | $\sum_{\imath}(\partial_{\imath}-\bar c_{\imath})(\partial_{\imath}+c_{\imath})$ | The action's paired operator; the chart's object |

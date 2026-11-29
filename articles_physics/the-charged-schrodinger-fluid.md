@@ -169,7 +169,7 @@ The vorticity is the quantity the ladder orders, and the ordering is by the orde
 | Schrödinger | $\vec\nabla_\Phi S/m$, a gradient | $0$ | $0$ |
 | charged Schrödinger | $\vec\pi/m$, a gradient plus a potential | $\varkappa\vec B/m$ | $2$ |
 | Klein–Gordon | $\tilde P_{\Phi}/m$, a gradient | $0$ | $0$ |
-| charged Klein–Gordon | $\tilde P^{\mathrm{mech}}/m$, a four-vector whose norm the shell fixes | $\mathrm{d}V=(\varkappa/m)F$ | $4$ iff $\vec E\cdot\vec B\ne0$ |
+| charged Klein–Gordon | $\tilde P_{\mathrm{mech}}/m$, a four-vector whose norm the shell fixes | $\mathrm{d}V=(\varkappa/m)F$ | $4$ iff $\vec E\cdot\vec B\ne0$ |
 
 Two arrows run through the table. Adding the charge turns a zero into the field's own curl, and adding the second order of the equation turns a three-vector into a two-form and lets the electric half in. The two additions are independent: the charged Schrödinger fluid has a charge and rank two, the free spin-zero fluid has the second order and rank zero.
 

@@ -69,19 +69,19 @@ $$
 
 is non-negative. **The minus sign is not a convention independent of the field's Hermiticity**: it is the sign that turns the square of an anti-Hermitian object into a positive number. **The summation here is the Euclidean one**, with $\delta_{\imath\jmath}$; the Minkowski contraction carries $\varepsilon_{\imath}=(1,-1,-1,-1)$ and is indefinite, and §*Where positivity is a statement at all* says what survives there. Read the paragraph above as the Euclidean statement it is.
 
-**The same number in the other convention.** Two symbols are needed, one per Hermiticity type. Write $F^{(\mathrm{aH})}_{\imath\jmath}$ for the anti-Hermitian curvature used above, and let $t_a$ be Hermitian generators with real coefficients $F_{a,\imath\jmath}$, so that
+**The same number in the other convention.** Two symbols are needed, one per Hermiticity type. Write $F_{\mathrm{aH},\imath\jmath}$ for the anti-Hermitian curvature used above, and let $t_a$ be Hermitian generators with real coefficients $F_{a,\imath\jmath}$, so that
 
 $$
-\mathbb{F}_{\imath\jmath}:=\sum_a F_{a,\imath\jmath}\,t_a=i\,F^{(\mathrm{aH})}_{\imath\jmath}
+\mathbb{F}_{\imath\jmath}:=\sum_a F_{a,\imath\jmath}\,t_a=i\,F_{\mathrm{aH},\imath\jmath}
 $$
 
 is Hermitian. Then $\operatorname{tr}(\mathbb{F}^2)\ge0$, so the positive density carries a plus in that basis, and the two readings are one number:
 
 $$
-\underbrace{-\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F^{(\mathrm{aH})}_{\imath\jmath}F^{(\mathrm{aH})}_{\imath\jmath}\Bigr)}_{\text{anti-Hermitian, minus}}
+\underbrace{-\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\mathrm{aH},\imath\jmath}F_{\mathrm{aH},\imath\jmath}\Bigr)}_{\text{anti-Hermitian, minus}}
 =\underbrace{+\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}\mathbb{F}_{\imath\jmath}\mathbb{F}_{\imath\jmath}\Bigr)}_{\text{Hermitian, plus}}
 \qquad\text{because}\qquad
-\bigl(F^{(\mathrm{aH})}\bigr)^2=-\mathbb{F}^2 \ \text{ when } \mathbb{F}=iF^{(\mathrm{aH})}.
+\bigl(F_{\mathrm{aH}}\bigr)^2=-\mathbb{F}^2 \ \text{ when } \mathbb{F}=iF_{\mathrm{aH}}.
 $$
 
 The two sides differ by one factor of $i$ inside the square — equivalently by one sign — and by nothing else. **Writing both sides with a single letter $F$ is the error this display exists to prevent**: the left side is the same physical field read in the anti-Hermitian convention and the right side in the Hermitian one.
@@ -216,7 +216,7 @@ are both linear and both invertible, and they behave differently under the trace
 
 The density an action integrates must be a real scalar, invariant under the local transformation, and of one sign. **One functional supplies all three, the matrix trace, and cyclicity is the whole of the invariance**: the square of the curvature is invariant under $F\mapsto\tilde QF\tilde Q^{-1}$ exactly because $\operatorname{tr}(XY)=\operatorname{tr}(YX)$, and a pairing that is not cyclic has no invariant square.
 
-Reality and positivity follow from the Hermiticity type and not from extra conditions. **With anti-Hermitian $F^{(\mathrm{aH})}$ the square's trace is real and non-positive and the density carries a minus; with Hermitian $\mathbb{F}=iF^{(\mathrm{aH})}$ the same number carries a plus.** The sign is one statement with the Hermiticity, and every display must be read with the line that fixes it. The element form $-\tfrac12\operatorname{tr}(F^2)$ is already correct for anti-Hermitian $F$; what goes wrong on anti-Hermitian generators is the coefficient form $-\tfrac14\sum_aF_aF_a$, which is the form built for Hermitian ones. **Positivity itself is a Euclidean statement**: in Minkowski signature the contraction is indefinite and the requirement is a bounded Hamiltonian.
+Reality and positivity follow from the Hermiticity type and not from extra conditions. **With anti-Hermitian $F_{\mathrm{aH}}$ the square's trace is real and non-positive and the density carries a minus; with Hermitian $\mathbb{F}=iF_{\mathrm{aH}}$ the same number carries a plus.** The sign is one statement with the Hermiticity, and every display must be read with the line that fixes it. The element form $-\tfrac12\operatorname{tr}(F^2)$ is already correct for anti-Hermitian $F$; what goes wrong on anti-Hermitian generators is the coefficient form $-\tfrac14\sum_aF_aF_a$, which is the form built for Hermitian ones. **Positivity itself is a Euclidean statement**: in Minkowski signature the contraction is indefinite and the requirement is a bounded Hamiltonian.
 
 On $\mathbb{B}\cong M_2(\mathbb{C})$ the element pairing $2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$ — the plain scalar-part bilinear, not the Hermitian pairing $\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ — and the trace are the same functional, so there is no conflict at the algebra's size. **The density is a trace because the force acts on a $\mathbb{C}^4$ module, and the algebra's pairing has no argument there**; the obstruction is the module's dimension and not the pairing's symmetry.
 
@@ -236,7 +236,7 @@ When the local group acts on the left, the trace is not available and the Hermit
 | $\operatorname{Sc}$ | The coefficient of $e_t$ in an element; $\operatorname{tr}\tilde Q=2\operatorname{Sc}\tilde Q$ on $M_2(\mathbb C)$ |
 | $2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$ | The corpus's informational reduction: the plain scalar-part bilinear, equal to $\operatorname{tr}(\tilde Q_1\tilde Q_2)$ at $2\times2$ |
 | $\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ | The Hermitian pairing of the [Noether article](noethers-theorem-in-biquaternionic-form.html), real and positive definite; a different functional, not used here |
-| $F^{(\mathrm{aH})}_{\imath\jmath}$, $\mathbb{F}_{\imath\jmath}=iF^{(\mathrm{aH})}_{\imath\jmath}$ | The same curvature in the anti-Hermitian and Hermitian conventions |
+| $F_{\mathrm{aH},\imath\jmath}$, $\mathbb{F}_{\imath\jmath}=iF_{\mathrm{aH},\imath\jmath}$ | The same curvature in the anti-Hermitian and Hermitian conventions |
 | $t_a$ | Normalised generators, $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ |
 | $G_a$ | Printed arrays, anti-Hermitian, $\operatorname{tr}(G_a^{\dagger}G_a)=n_a$ |
 | $n_a$ | The array's own trace norm; $2$ on the fourteen, $12$ on the corner |

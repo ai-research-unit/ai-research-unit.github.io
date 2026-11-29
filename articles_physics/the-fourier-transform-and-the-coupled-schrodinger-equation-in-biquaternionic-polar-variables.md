@@ -84,7 +84,7 @@ What this buys. It makes the limit statement exact: the constant background is n
 
 ## The Eigenvalue Pair With the Two Shifts
 
-The eigenvalues. In the constant setting the shifted Hamiltonian is $\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$, so the two eigenvalues are
+The eigenvalues. In the constant setting the shifted Hamiltonian is $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$, so the two eigenvalues are
 
 $$
 h_t-ϙ\omicron_{\mathrm{pot}}\pm\lvert\vec h_\Psi-q\vec A\rvert ,

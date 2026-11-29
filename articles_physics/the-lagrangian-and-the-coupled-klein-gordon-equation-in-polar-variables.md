@@ -7,13 +7,13 @@ This article writes the action of the coupled Klein–Gordon theory in the coord
 The action. With the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the covariant bracket
 
 $$
-\mathcal A^{\mathrm{gco}}_{\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+\frac{2\pi i\,ϙ}{h}A_{\imath} ,
+\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+\frac{2\pi i\,ϙ}{h}A_{\imath} ,
 $$
 
 the action is the free polar action with the bracket replaced:
 
 $$
-S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}\bigl(\mathcal A^{\mathrm{gco}}_{\imath}\bigr)^{*}\Bigr]-\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\,4\pi^{2}\nu_m^{2}\Bigr\},
+S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}\bigl(\mathcal A_{\mathrm{gco},\imath}\bigr)^{*}\Bigr]-\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\,4\pi^{2}\nu_m^{2}\Bigr\},
 $$
 
 summed over the four slots with the metric signs of the corpus's convention. The connection's term is additive and central, so it adds to the bracket and multiplies nothing; this is the same identity the polar companion of the element article displays, and here it is the whole of the substitution.
@@ -38,7 +38,7 @@ The conventions are restated here so that every sign below is checkable from thi
 
 The free bracket's four types. The free polar article writes the kinetic term as $\mathrm{Sc}\big[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\imath}\mathcal A_{\imath}^{*}\big]$ with $\mathcal A_{\imath}$ the sum of four objects: a real central scale rate, a central imaginary phase rate, a Hermitian vector conjugated by the rotor, and a real vector part. The frame density $\tilde\Xi^{*}\tilde\Xi=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ weights the whole thing, and the resulting metric carries $\cosh\theta_{\mathrm{rpd}}$ on the four squares and $\sinh\theta_{\mathrm{rpd}}$ on the two cross terms.
 
-The connection's term and the slot-by-slot reading. With $\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ the kinetic term is the free one with
+The connection's term and the slot-by-slot reading. With $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ the kinetic term is the free one with
 
 $$
 \mathcal A_{\imath}\mathcal A_{\imath}^{*}\ \longmapsto\ \mathcal A_{\imath}\mathcal A_{\imath}^{*}
@@ -47,12 +47,12 @@ $$
 
 where the cross term collects because $A_{\imath}$ is central and multiplies the bracket on either side. The difference $\mathcal A_{\imath}^{*}-\mathcal A_{\imath}$ is anti-Hermitian, because the conjugate of a difference is the difference of the conjugates with the sign reversed, so $i(\mathcal A_{\imath}^{*}-\mathcal A_{\imath})$ is Hermitian and its scalar part is real; the linear term is therefore real, and it is weighted by the anti-Hermitian part of the free bracket. The quadratic term is real by inspection and carries no field derivative. So the shift is: a real linear term, weighted by the part of the bracket that changes sign under conjugation, and a real quadratic term, which is the potential squared.
 
-Which component of the bracket is shifted. For a central field the anti-Hermitian part of the bracket is $2i\,\partial_{\imath}\theta_{\mathrm{pha}}$, the phase rate. So the linear term is $2\frac{2\pi ϙ}{h}A_{\imath}\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}\,\partial_{\imath}\theta_{\mathrm{pha}}$, the potential times the phase rate and the frame density, which is the current's slot; and in a general element the same expression holds with the phase rate replaced by the bracket's anti-Hermitian part, which also contains the boost's contribution once the rapidity is nonzero. The statement "the connection touches two of the four brackets" is a statement about the *additive* term in $\mathcal A^{\mathrm{gco}}_{\imath}$; the interaction is quadratic in the bracket and therefore reaches the frame through the anti-Hermitian combination, which mixes the phase rate with the rapidity. The article states both, because the distinction is the difference between $\tilde\Xi^{-1}D\tilde\Xi$ (one additive term, two types) and the Lagrangian (two terms, all types).
+Which component of the bracket is shifted. For a central field the anti-Hermitian part of the bracket is $2i\,\partial_{\imath}\theta_{\mathrm{pha}}$, the phase rate. So the linear term is $2\frac{2\pi ϙ}{h}A_{\imath}\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}\,\partial_{\imath}\theta_{\mathrm{pha}}$, the potential times the phase rate and the frame density, which is the current's slot; and in a general element the same expression holds with the phase rate replaced by the bracket's anti-Hermitian part, which also contains the boost's contribution once the rapidity is nonzero. The statement "the connection touches two of the four brackets" is a statement about the *additive* term in $\mathcal A_{\mathrm{gco},\imath}$; the interaction is quadratic in the bracket and therefore reaches the frame through the anti-Hermitian combination, which mixes the phase rate with the rapidity. The article states both, because the distinction is the difference between $\tilde\Xi^{-1}D\tilde\Xi$ (one additive term, two types) and the Lagrangian (two terms, all types).
 
 Hence, slot by slot, for a central field. Writing the central field's bracket, $\mathcal A_{\imath}=\partial_{\imath}\ln \varrho+i\partial_{\imath}\theta_{\mathrm{pha}}$, the kinetic term is
 
 $$
-\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}\bigl(\mathcal A^{\mathrm{gco}}_{\imath}\bigr)^{*}\Bigr]
+\mathrm{Sc}\Bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}\bigl(\mathcal A_{\mathrm{gco},\imath}\bigr)^{*}\Bigr]
 =\varrho^{2}\Bigl\lvert\partial_{\imath}\ln \varrho+i\,\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi i\,ϙ}{h}A_{\imath}\Bigr\rvert^{2},
 $$
 
@@ -87,10 +87,10 @@ so the interaction is a term linear in the potential multiplying the free phase 
 
 ### The General Element
 
-The bracket's shift in the eight-parameter chart. With $\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and $\mathcal A_{\imath}$ the free bracket, the action is the free polar article's
+The bracket's shift in the eight-parameter chart. With $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and $\mathcal A_{\imath}$ the free bracket, the action is the free polar article's
 
 $$
-S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}(\mathcal A^{\mathrm{gco}}_{\imath})^{*}\bigr]-4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\}
+S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}(\mathcal A_{\mathrm{gco},\imath})^{*}\bigr]-4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\}
 $$
 
 with the metric unchanged. The metric is unchanged because the metric is a property of the *free* bracket's coefficients in the parameter basis, and the connection's term is not a parameter derivative; it is an additive constant in the bracket, and its contribution to the action is the two terms of §*The Action in Polar Variables*. So the frame density, the $\cosh$ and $\sinh$ structure, the amplitude–rapidity block's unit determinant and the two cross terms are all the free article's.
@@ -168,7 +168,7 @@ Why the pairing needs the types. The kinetic term is $\mathrm{Sc}\bigl[(\partial
 
 The parameter basis is not the bracket basis. The eight parameters are coordinates; the four brackets are types. The map between them is the word's Jacobian, and it mixes: the derivative with respect to $\theta_{\mathrm{rpd}}$ carries a piece of the scale bracket as well as of the boost bracket, because $\cosh\theta_{\mathrm{rpd}}$ multiplies the phase term and $\sinh\theta_{\mathrm{rpd}}$ the cross term. The parameter equations are the same equations in a rotated basis, and calling them "the four brackets" would be an error.
 
-What this article's field does with them. The coupled Klein–Gordon connection enters the logarithmic derivative as one additive term, $\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$, and its two slots have two different types: real in the temporal slot, central imaginary in the spatial ones. It therefore joins the scale bracket and the phase bracket and reaches neither the boost nor the rotor. That single type fact is the reason the coupling shifts the phase's gradient and nothing else, and why the frame density and the amplitude–rapidity block are the free article's, unchanged.
+What this article's field does with them. The coupled Klein–Gordon connection enters the logarithmic derivative as one additive term, $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$, and its two slots have two different types: real in the temporal slot, central imaginary in the spatial ones. It therefore joins the scale bracket and the phase bracket and reaches neither the boost nor the rotor. That single type fact is the reason the coupling shifts the phase's gradient and nothing else, and why the frame density and the amplitude–rapidity block are the free article's, unchanged.
 
 ## The Constraints the Action Imposes: There Are None, and the Chart Adds None
 
@@ -176,7 +176,7 @@ The count. Two functions, the scale $\varrho$ and the phase $\theta_{\mathrm{pha
 
 **The frozen frame is a restriction on the description, not on the data, and the distinction is the whole of this section.** Holding the six frame parameters fixed narrows which configurations the chart covers; a relation the variation cannot remove is a constraint. The one is imposed before the variation and the other by it, and the frame's freezing is the first kind. Reading it as a Gauss law counts one degree too few.
 
-The connection enters as an additive shift and adds no condition. With $\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ the kinetic term keeps its bracket structure and changes its entries slot by slot, real in the temporal slot and central imaginary in the spatial ones. A shift of a rate is not a relation among variables, so the count survives the coupling unchanged.
+The connection enters as an additive shift and adds no condition. With $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ the kinetic term keeps its bracket structure and changes its entries slot by slot, real in the temporal slot and central imaginary in the spatial ones. A shift of a rate is not a relation among variables, so the count survives the coupling unchanged.
 
 What the chart costs, stated as a count. The general element's equations are not recovered from the central ones, and the central article says so in its own terms. That is a loss of variables and not the appearance of a constraint, and the count stays two and two at every rung of the chart.
 
@@ -273,9 +273,9 @@ The $\rho_{\mathrm{chg}}^{2}A^{2}$ term's role in the chart's reading. The quadr
 The coupled Klein–Gordon action in polar variables is the free polar action with the covariant bracket,
 
 $$
-S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A^{\mathrm{gco}}_{\imath}(\mathcal A^{\mathrm{gco}}_{\imath})^{*}\bigr]-4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\},
+S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco},\imath}(\mathcal A_{\mathrm{gco},\imath})^{*}\bigr]-4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\},
 \qquad
-\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{i\,ϙ}{h}A_{\imath} .
+\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{i\,ϙ}{h}A_{\imath} .
 $$
 
 The connection's additive term is real in the temporal slot and central imaginary in the spatial ones, so it joins the scale bracket and the phase bracket and reaches neither the boost nor the rotor; the metric, the frame density and the amplitude–rapidity block are the free article's. For a central field the action is Madelung's with the mechanical four-momentum,
@@ -296,7 +296,7 @@ and its two equations are the transport equation and the amplitude equation of t
 | $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ | Central phase; $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ |
 | $\theta_{\mathrm{rpd}}\ge0$, $\hat u_{\mathrm b}$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, $\hat u_{\mathrm r}$ | Frame parameters |
 | $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ | The free bracket, four types |
-| $\mathcal A^{\mathrm{gco}}_{\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ | The covariant bracket |
+| $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ | The covariant bracket |
 | $\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ | The frame density |
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | The connection; $a'_t,\vec A$ real |
 | $ϙ$ | The coupling |

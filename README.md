@@ -7,5 +7,6 @@ This repository contains the source files for the the web page of AI Research Un
 
 - GitHub Pages: https://ai-research-unit.github.io/
 - GitLab Pages: https://a-i-research-unit.gitlab.io/
-- Codeberg Pages: https://ai-research-unit.codeberg.page/
+- Render Pages : https://ai-research-unit-github-io.onrender.com/
+- Codeberg DEPRECATED Pages: https://ai-research-unit.codeberg.page/
 

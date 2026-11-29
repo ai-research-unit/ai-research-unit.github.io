@@ -352,7 +352,7 @@ The transformation can now be located in the two splits of the algebra, and the 
 **The transformation does not separate the two values.** After the transformation the Hamiltonian commutes with $\beta$, and it does not commute with the chirality. The chirality in the transformed frame is momentum-dependent:
 
 $$
-\Gamma^{\mathrm{FW}}=U\Gamma U^\dagger=\Gamma\cos\theta-C\sin\theta,
+\Gamma_{\mathrm{FW}}=U\Gamma U^\dagger=\Gamma\cos\theta-C\sin\theta,
 \qquad
 C=\Gamma A=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}(\cdot)\vec e_x .
 $$

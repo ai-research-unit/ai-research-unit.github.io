@@ -216,7 +216,7 @@ so the conservation of $J$ is the integrability condition of the connection's ow
 **The shift.** Let $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ be a constant Hermitian element and let the connection be constant. The coupled equation is then an ordinary differential equation, and it is the free equation with the Hamiltonian replaced by
 
 $$
-\tilde H^{\mathrm{gco}}_\Psi=\tilde H_\Psi-ϙ\omicron_{\mathrm{pot}}\,e_t+i\,ϙ\vec A
+\tilde H_{\mathrm{gco},\Psi}=\tilde H_\Psi-ϙ\omicron_{\mathrm{pot}}\,e_t+i\,ϙ\vec A
 =\big(h_t-ϙ\omicron_{\mathrm{pot}}\big)e_t+i\big(\vec h_\Psi-q\vec A\big).
 $$
 
@@ -304,7 +304,7 @@ In the constant setting the coupling is a shift of two numbers, $\tilde H^{\rm g
 | $D_t=\partial_{t'}-\frac{2\pi iϙ}{h}\omicron_{\mathrm{pot}}$, $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ | Its slots in the $t'$ language |
 | $\vec\pi_{\imath}=-i \frac{h}{2\pi} D_{\imath}=-i \frac{h}{2\pi}\partial_{\imath}+ϙA_{\imath}$ | The mechanical momentum |
 | $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | The free Hermitian Hamiltonian |
-| $\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ | The coupled Hamiltonian of the constant setting |
+| $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ | The coupled Hamiltonian of the constant setting |
 | $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ | The density; $\rho=2n$ is the free article's |
 | $j_{\imath}$, $j_t=n$ | The particle current and its temporal component |
 | $\rho_{\mathrm{chg}}=ϙ n$, $\vec J=ϙ\vec j$ | The charge density and the charge current |

@@ -194,7 +194,7 @@ The wave equation of the first section, $\Box_\Phi\bar{h}_{\imath\jmath} = -\tfr
 **The amplitude.** For an isolated, slowly moving source, the far-field transverse-traceless perturbation is
 
 $$
-h_{ij}^{\mathrm{TT}}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{2G}{c^4 r}\,\left(d^2\mathcal{Q}_{ij}^{\mathrm{TT}}/d{r'_{t}}^2\right)(r'_t - r/c), \qquad
+h_{\mathrm{TT},ij}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{2G}{c^4 r}\,\left(d^2\mathcal{Q}_{\mathrm{TT},ij}/d{r'_{t}}^2\right)(r'_t - r/c), \qquad
 \mathcal{Q}_{ij} = \int \rho(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)\left(r_{2i}r_{2j} - \tfrac{1}{3}r_2^2\delta_{ij}\right)d^3r_2,
 $$
 
@@ -292,7 +292,7 @@ The boundary can be drawn as a list, in the manner of the parent article.
 
 2. **A faithful biquaternion carrier of the quadrupole moment.** No single biquaternion carries the symmetric traceless $\mathcal{Q}_{ij}$: the natural packaging collapses it to its vanishing trace, exactly as it collapses $h_{\imath\jmath}$ to the trace that does not propagate. The electromagnetic energy–momentum tensor is carried not by a single biquaternion but by a bilinear, and the exercise on that object shows how. Is the same true of $\mathcal{Q}_{ij}$ — is there a bilinear of two $\mathbb{B}_{\Phi}$ elements, or of a matter field, whose symmetric traceless part is the quadrupole moment and whose transformation under the Lorentz group is correct? A positive answer would give the framework a place to stand in the generation problem; a negative answer would explain why the quadrupole formula resists transcription into a single algebra element.
 
-3. **The retarded solution and the null cone.** The Maxwell article writes the retarded potential with a kernel supported on the past light cone. Does the same construction, applied to the $\mathbb{B}_{\Phi}$-valued one-form $\delta\tilde{E}_{\Phi,\imath}$ with a rank-two source, produce the retarded $\bar{h}_{\imath\jmath}$ and the far-field amplitude $h_{ij}^{\mathrm{TT}} \propto \,d^2\mathcal{Q}_{ij}^{\mathrm{TT}}/d{r'_{t}}^2$? The transverse-traceless projection of the far field is the step most likely to require structure the algebra does not have, but the retarded kernel itself may go through unchanged.
+3. **The retarded solution and the null cone.** The Maxwell article writes the retarded potential with a kernel supported on the past light cone. Does the same construction, applied to the $\mathbb{B}_{\Phi}$-valued one-form $\delta\tilde{E}_{\Phi,\imath}$ with a rank-two source, produce the retarded $\bar{h}_{\imath\jmath}$ and the far-field amplitude $h_{\mathrm{TT},ij} \propto \,d^2\mathcal{Q}_{\mathrm{TT},ij}/d{r'_{t}}^2$? The transverse-traceless projection of the far field is the step most likely to require structure the algebra does not have, but the retarded kernel itself may go through unchanged.
 
 4. **The Weyl tensor, helicity, and the two sectors.** The invariant content of the wave is the Weyl tensor, naturally packaged through self-dual and anti-self-dual bivectors. The writing half of this question is answered in [The Newman–Penrose Formalism in Biquaternionic Form](the-newman-penrose-formalism-in-biquaternionic-form.html): the five scalars are the components of the self-dual Weyl spinor $\tilde{Ξ}_{ABCD}\in\mathrm{sym}^4 S$, and the two-sector split does not organise them, since $\mathrm{sym}^4 S$ is five complex dimensional against the four of $\mathbb{B}$. What remains is the generation question — which element of $\mathrm{sym}^4 S$ a given spacetime produces — and whether the algebra distinguishes the two circular polarisations of the radiation or sees only their sum.
 
@@ -335,7 +335,7 @@ The framework's reach was drawn. It supplies the wave operator and its null cone
 | $\mathrm{Riem}_{\imath\jmath\rho\sigma}$, $\mathrm{Ric}_{\imath\jmath}$, $G_{\imath\jmath}$ | Linearized Riemann, Ricci, and Einstein tensors |
 | $\tilde{Q}_{3,\imath\jmath} = \tfrac12\sum_{\rho,\sigma}\mathrm{Riem}_{\imath\jmath\rho\sigma}\bar{\varepsilon}_\rho\varepsilon_\sigma$ | Curvature as a bivector-valued two-form |
 | $\mathcal{Q}_{ij} = \int\rho(x_ix_j - \tfrac13r^2\delta_{ij})d^3r$ | Traceless (reduced) quadrupole moment |
-| $h_{ij}^{\mathrm{TT}} = \tfrac{2G}{c^4r}d^2\mathcal{Q}_{ij}^{\mathrm{TT}}/d{r'_{t}}^2$, $P = \tfrac{G}{5c^5}\langle\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ | Quadrupole amplitude and power |
+| $h_{\mathrm{TT},ij} = \tfrac{2G}{c^4r}d^2\mathcal{Q}_{\mathrm{TT},ij}/d{r'_{t}}^2$, $P = \tfrac{G}{5c^5}\langle\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ | Quadrupole amplitude and power |
 | $2\,\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$ | Trace reading of the Hermitian form on the informational sector |
 
 ## Further Reading

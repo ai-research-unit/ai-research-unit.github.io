@@ -8,7 +8,7 @@ The first-order theory of [The Local Entropy Current](the-local-entropy-current.
 $$
 \tau_{\Pi}\,\frac{d\Pi}{d\tau}+\Pi=-\zeta\,\theta,
 \qquad
-\tau_{\pi}\,\frac{d\pi_{k\jmath}}{d\tau}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\,\sigma^{\mathrm{sh}}_{k\jmath},
+\tau_{\pi}\,\frac{d\pi_{k\jmath}}{d\tau}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\,\sigma_{\mathrm{sh},k\jmath},
 \qquad
 \tau_{q}\,\frac{dq_{\imath}}{d\tau}+q_{\imath}=-\kappa_{\mathrm{th}}\,\partial_{\imath} T ,
 $$
@@ -35,7 +35,7 @@ the diffusion equation, whose solutions spread a disturbance over all space in a
 
 The consequence, stated as the standard objection. A localized initial disturbance has, at any $t>0$, a non-zero value at every point; so the theory permits a signal to travel at unbounded speed, which contradicts the framework's own causal structure — the light cone of the metric $\delta_{\imath\jmath}$. The contradiction is not a matter of interpretation and does not depend on the corpus's letters: it is visible in the diffusion equation.
 
-The same objection in the shear channel. The algebraic relation $\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma^{\mathrm{sh}}_{k\jmath}$ combined with momentum conservation gives a parabolic equation for the velocity, so a shear disturbance also travels at unbounded speed. The bulk channel is parabolic for the same reason. Three channels, one defect.
+The same objection in the shear channel. The algebraic relation $\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},k\jmath}$ combined with momentum conservation gives a parabolic equation for the velocity, so a shear disturbance also travels at unbounded speed. The bulk channel is parabolic for the same reason. Three channels, one defect.
 
 ### The instability
 
@@ -54,7 +54,7 @@ Each dissipative flux gains a relaxation time and an inertial term, and the alge
 $$
 \tau_{\Pi}\,\frac{d\Pi}{d\tau}+\Pi=-\zeta\,\theta,
 \qquad
-\tau_{\pi}\,\frac{d\pi_{k\jmath}}{d\tau}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\,\sigma^{\mathrm{sh}}_{k\jmath},
+\tau_{\pi}\,\frac{d\pi_{k\jmath}}{d\tau}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\,\sigma_{\mathrm{sh},k\jmath},
 \qquad
 \tau_{q}\,\frac{dq_{\imath}}{d\tau}+q_{\imath}=-\kappa_{\mathrm{th}}\,\partial_{\imath} T ,
 $$
@@ -206,7 +206,7 @@ Interpretation, and there is none in this article beyond the transcription. The 
 
 ## Summary
 
-The first-order theory's three algebraic relations make the shear, bulk and heat channels parabolic, so a signal travels unboundedly fast and the equilibrium is unstable against short wavelengths. The Israel–Stewart corrections replace them by three relaxation equations, $\tau_{\Pi}\dot\Pi+\Pi=-\zeta\theta$, $\tau_{\pi}\dot\pi_{k\jmath}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma^{\mathrm{sh}}_{k\jmath}$ and $\tau_{q}\dot q_{\imath}+q_{\imath}=-\kappa_{\mathrm{th}}\partial_{\imath} T$, with six coefficients instead of three and a system that is second order in time for the fluxes.
+The first-order theory's three algebraic relations make the shear, bulk and heat channels parabolic, so a signal travels unboundedly fast and the equilibrium is unstable against short wavelengths. The Israel–Stewart corrections replace them by three relaxation equations, $\tau_{\Pi}\dot\Pi+\Pi=-\zeta\theta$, $\tau_{\pi}\dot\pi_{k\jmath}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},k\jmath}$ and $\tau_{q}\dot q_{\imath}+q_{\imath}=-\kappa_{\mathrm{th}}\partial_{\imath} T$, with six coefficients instead of three and a system that is second order in time for the fluxes.
 
 The dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$ gives two over-damped modes when $D_{\mathrm{th}}k^{2}\tau_q<\tfrac14$ and two propagating ones above it, with the asymptotic front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$. Evaluated: $0.4472\,c$ for $(0.1,0.5)$ and $(0.2,1.0)$, $c$ exactly for $(0.5,0.5)$ and $1.4142\,c$ for $(1.0,0.5)$, so the causality condition $D_{\mathrm{th}}\le\tau_qc^{2}$ is a real constraint. At $k=2\times10^{15}\,\mathrm{m^{-1}}$ with $D_{\mathrm{th}}/c=2\times10^{-16}\,\mathrm{m}$ and $\tau_q=3.3356\times10^{-24}\,\mathrm{s}$ the root is $0.741\,620-0.500\,000\,i$, a phase speed of $0.370\,810\,c$; at $D_{\mathrm{th}}/c=5\times10^{-17}\,\mathrm{m}$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$ and the mode is over-damped, with the threshold at $D_{\mathrm{th}}/c=6.25\times10^{-17}\,\mathrm{m}$.
 
@@ -225,7 +225,7 @@ The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mat
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $\theta=\partial_{\imath} v_{\Phi,\imath}$ | Expansion, the divergence of the flow |
 | $d/d\tau=v_{\Phi,\imath}\partial_{\imath}$ | Comoving derivative along the flow |
-| $\sigma^{\mathrm{sh}}_{k\jmath}$ | Shear of the flow |
+| $\sigma_{\mathrm{sh},k\jmath}$ | Shear of the flow |
 | $\tau$ | Proper time along the flow |
 | $D_{\mathrm{th}}=\kappa_{\mathrm{th}}/c_{V}$ | Thermal diffusivity |
 | $c_{V}$ | Heat capacity per unit volume |

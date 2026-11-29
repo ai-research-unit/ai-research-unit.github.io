@@ -24,27 +24,27 @@ $$
 
 with $\tilde F_{\Phi,\imath}$ the dual frame and $\vec\Gamma_{\imath}$ the spin connection valued in the six-dimensional Lie subspace. **This is the third route**: the dual frame's presence is the frame entering through the inverse metric, and $\vec\Gamma_{\imath}$'s presence is the frame entering through a connection that $g_{\imath\jmath}$ alone does not determine.
 
-**The standard-theory conventions used for the check.** The Clifford algebra is $\{\gamma^{a},\gamma^{b}\}=2\eta^{ab}$ with $\eta=\mathrm{diag}(1,-1,-1,-1)$; a plane wave is $\psi=u\,e^{-ik\cdot x}$ with $(\slashed k-m)u=0$; the canonical stress is
+**The comparison, transcribed into the corpus's display.** The check is a transcription and not a change of content: $\eta_{ab}=\varepsilon_{a}\delta_{ab}$ with $\varepsilon=(1,-1,-1,-1)$, every index low, and every contraction a sum with the weight. The Clifford algebra is then $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$; a plane wave is $\psi=u\,e^{-ik\cdot x}$ with $\left(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}k_{\imath}-m\right)u=0$; the canonical stress is
 
 $$
-T_{\mathrm{can}}^{ab}=\tfrac{i}{2}\bar\psi\gamma^{a}\partial^{b}\psi-\tfrac{i}{2}\left(\partial^{b}\bar\psi\right)\gamma^{a}\psi,
+T_{\mathrm{can},\imath\jmath}=\tfrac{i}{2}\bar\psi\gamma_{\imath}\partial_{\jmath}\psi-\tfrac{i}{2}\left(\partial_{\jmath}\bar\psi\right)\gamma_{\imath}\psi,
 $$
 
 and the spin tensor and its generator are
 
 $$
-S^{cab}=\bar\psi\,\gamma^{c}\,\Sigma^{ab}\,\psi,
+S_{c\imath\jmath}=\bar\psi\,\gamma_{c}\,\Sigma_{\imath\jmath}\,\psi,
 \qquad
-\Sigma^{ab}=\tfrac{i}{2}\left[\gamma^{a},\gamma^{b}\right].
+\Sigma_{\imath\jmath}=\tfrac{i}{2}\left[\gamma_{\imath},\gamma_{\jmath}\right].
 $$
 
 The Belinfante relation asserted by the corpus is
 
 $$
-T_{\mathrm{can}}^{[ab]}=-\tfrac12\,\partial_{c}S^{cab},
+T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\,\partial_{c}S_{c\imath\jmath},
 $$
 
-with the factor $\tfrac12$ and the minus sign, quoted from the standard treatment. The only thing this article adds to it is the verification.
+with the factor $\tfrac12$ and the minus sign. The only thing this article adds to it is the verification.
 
 ## The Frame Variation of a Spinor Action
 
@@ -65,10 +65,10 @@ and its dependence on the frame is of three kinds at once.
 **The general shape of the result.** Write the variation as
 
 $$
-\frac{\delta S_{\mathrm{D}}}{\delta E_{\imath a}}=\sqrt{|g|}\left[\Theta^{(\mathrm{sym})}_{\imath\jmath}+\Xi_{\imath\jmath}\right](E\digamma_{\mathrm{met}})_{\jmath a},
+\frac{\delta S_{\mathrm{D}}}{\delta E_{\imath a}}=\sqrt{|g|}\left[\Theta_{\mathrm{sym},\imath\jmath}+\Xi_{\imath\jmath}\right](E\digamma_{\mathrm{met}})_{\jmath a},
 $$
 
-with $\Theta^{(\mathrm{sym})}$ symmetric and $\Xi$ antisymmetric. Then the dictionary of the first article applies to the symmetric part unchanged, and $\Xi$ is a genuinely new term: it is the part of the frame derivative that six of the sixteen frame directions do not see, and it is what a torsion equation would balance.
+with $\Theta_{\mathrm{sym}}$ symmetric and $\Xi$ antisymmetric. Then the dictionary of the first article applies to the symmetric part unchanged, and $\Xi$ is a genuinely new term: it is the part of the frame derivative that six of the sixteen frame directions do not see, and it is what a torsion equation would balance.
 
 **Why the antisymmetric part cannot be dropped by an argument from the count.** It is six numbers at a point and it is not the six-dimensional redundancy. The redundancy is the *kernel* of the frame-to-metric map; $\Xi$ is a nonzero value of the derivative in directions the redundancy does not span. The two sevens are different: one is a kernel, the other is a value. Conflating them is the mistake the first article warns against, and this sector is where the confusion would be fatal.
 
@@ -77,7 +77,7 @@ with $\Theta^{(\mathrm{sym})}$ symmetric and $\Xi$ antisymmetric. Then the dicti
 **The statement.** For the Dirac field the antisymmetric part of the canonical stress is not an independent object. It is a total divergence, and the corpus's Belinfante relation states which:
 
 $$
-T_{\mathrm{can}}^{[ab]}=-\tfrac12\,\partial_{c}S^{cab}.
+T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\,\partial_{c}S_{c\imath\jmath}.
 $$
 
 **The verification.** Two plane waves with momenta $k_1=(2.104,\,1.2,\,0.8,\,0.6)$ and $k_2=(1.700,\,-0.4,\,1.0,\,0.9)$, on shell for $m=1$, with random normalised positive-energy spinors, were superposed and the canonical stress computed at the origin:
@@ -86,7 +86,7 @@ $$
 | --- | --- |
 | largest entry of $T_{\mathrm{can}}-T_{\mathrm{can}}^{\mathsf T}$, one plane wave | $4.4\times10^{-16}$ |
 | largest entry of $T_{\mathrm{can}}-T_{\mathrm{can}}^{\mathsf T}$, two plane waves | $0.812$ |
-| relative error of $T_{\mathrm{can}}^{[ab]}=-\tfrac12\partial_{c}S^{cab}$, two plane waves | $2.2\times10^{-10}$ |
+| relative error of $T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{c\imath\jmath}$, two plane waves | $2.2\times10^{-10}$ |
 
 The first row is the corpus's "one mode is a dust" and it is exact: a single plane wave's canonical stress is symmetric, so the field of constant spin has no antisymmetric part. The second row is the same statement contrapositively: two waves with different momenta have a spin density that varies in space, and the antisymmetric part appears. The third row is the relation itself, with the corpus's factor and sign, confirmed to ten digits.
 
@@ -102,7 +102,7 @@ That division is the sector's contribution to the section: **the frame variation
 
 The corpus carries the spin tensor as twenty-four components cut to twelve by the Frenkel condition, and it carries the torque as a commutator. This article quotes those results rather than re-deriving them, and records how they sit against the frame variation.
 
-**The count.** $S_{k\imath\jmath}$ is antisymmetric in its last two indices, so $4\times6=24$ components; the Frenkel condition $S_{k\imath\jmath}u^{\imath}=0$ removes twelve; the remaining twelve are the spin density and its flux. Equivalently, $\Sigma^{ab}$ has six independent entries and $\gamma^{c}$ four, so the bilinear $\bar\psi\gamma^{c}\Sigma^{ab}\psi$ spans at most twenty-four, and the corpus's point is that one algebra element — eight real dimensions — holds only the density slice.
+**The count.** $S_{k\imath\jmath}$ is antisymmetric in its last two indices, so $4\times6=24$ components; the Frenkel condition $\sum_{\imath}\varepsilon_{\imath}S_{k\imath\jmath}u_{\imath}=0$ removes twelve; the remaining twelve are the spin density and its flux. Equivalently, $\Sigma_{\imath\jmath}$ has six independent entries and $\gamma_{c}$ four, so the bilinear $\bar\psi\gamma_{c}\Sigma_{\imath\jmath}\psi$ spans at most twenty-four, and the corpus's point is that one algebra element — eight real dimensions — holds only the density slice.
 
 **The Frenkel condition on a frame.** It is the vanishing of the scalar part of the spin current along the flow, and *Spin Conservation and the Frenkel Condition* derives it as exactly that. On a frame it is a condition on the dual frame's contraction with the spin current, so it inherits the frame's six-dimensional redundancy in the same way the source does.
 
@@ -123,7 +123,7 @@ with $\vec\Omega_{\imath}$ the rotor connection's logarithmic derivative. Its ke
 **Established.**
 
 1. The Dirac action on a frame depends on it in three ways — measure, dual frame, connection — and only the third can produce an antisymmetric frame variation.
-2. The antisymmetric part of the canonical stress is a divergence: $T_{\mathrm{can}}^{[ab]}=-\tfrac12\partial_{c}S^{cab}$ verified to $2.2\times10^{-10}$, with the corpus's factor and sign.
+2. The antisymmetric part of the canonical stress is a divergence: $T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{c\imath\jmath}$ verified to $2.2\times10^{-10}$, with the corpus's factor and sign.
 3. It vanishes for constant spin (one plane wave, $4.4\times10^{-16}$) and is $0.812$ for a two-wave superposition: the spin variation is what creates it.
 4. It carries no charge, being a total divergence, and it is nevertheless a local density and the torsion source.
 
@@ -148,10 +148,10 @@ The sector's gap is the connection. The form of the antisymmetric part is comput
 | $\tilde\Xi$ | biquaternion-valued spinor, informational sector |
 | $\tilde F_{\Phi,\imath}D_{\imath}$ | frame's first-order operator, dual frame times covariant derivative |
 | $\vec\Gamma_{\imath},\ \vec\Omega_{\imath}$ | spin connection and rotor logarithmic derivative |
-| $T_{\mathrm{can}}^{ab}$ | canonical energy–momentum tensor |
-| $S^{cab}=\bar\psi\gamma^{c}\Sigma^{ab}\psi$ | spin current |
-| $\Sigma^{ab}=\tfrac{i}{2}[\gamma^{a},\gamma^{b}]$ | Lorentz generator |
-| $\Theta^{(\mathrm{sym})},\ \Xi$ | symmetric and antisymmetric parts of the frame variation |
+| $T_{\mathrm{can},\imath\jmath}$ | canonical energy–momentum tensor |
+| $S_{c\imath\jmath}=\bar\psi\gamma_{c}\Sigma_{\imath\jmath}\psi$ | spin current |
+| $\Sigma_{\imath\jmath}=\tfrac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$ | Lorentz generator |
+| $\Theta_{\mathrm{sym}},\ \Xi$ | symmetric and antisymmetric parts of the frame variation |
 | $S_{k\imath\jmath}$ | the corpus's spin tensor, twenty-four components, twelve after Frenkel |
 
 ## Further Reading

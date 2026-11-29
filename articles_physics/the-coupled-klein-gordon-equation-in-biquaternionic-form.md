@@ -250,14 +250,14 @@ $$
 with the sign from the two appearances of $A_{\imath}$ in the squared covariant derivative, and adding the field term of the Maxwell article gives the coupled system
 
 $$
-\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi^{\mathrm{(src)}},
+\tilde\nabla_\Phi\tilde F=-Z\tilde J_{\mathrm{(src)},\Phi},
 \qquad
-\tilde J_\Phi^{\mathrm{(src)}}\ \propto\ \frac{2\pi ϙ}{h}J ,
+\tilde J_{\mathrm{(src)},\Phi}\ \propto\ \frac{2\pi ϙ}{h}J ,
 $$
 
 where the proportionality is the normalisation of the field term, which the Maxwell article fixes once and this article does not re-derive. The sign is fixed and the constant is a convention; the identification of the source with the matter current is neither.
 
-**The consistency condition is the conservation law.** The Maxwell article's equation has a scalar part, and the scalar part of $\tilde\nabla_\Phi\tilde F$ vanishes identically because $\tilde F$ is a pure vector and $\Box_\Phi$ is a scalar operator. So the source must satisfy $\mathrm{Sc}\big((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi^{\mathrm{(src)}}\big)=0$, which is the free article's form of the continuity equation, and the matter equation supplies exactly that. The two variations of one action are therefore mutually consistent, and the consistency is not an extra condition imposed on the system: it is the same statement as the current's conservation.
+**The consistency condition is the conservation law.** The Maxwell article's equation has a scalar part, and the scalar part of $\tilde\nabla_\Phi\tilde F$ vanishes identically because $\tilde F$ is a pure vector and $\Box_\Phi$ is a scalar operator. So the source must satisfy $\mathrm{Sc}\big((\tilde\nabla_\Phi)^{\natural}\tilde J_{\mathrm{(src)},\Phi}\big)=0$, which is the free article's form of the continuity equation, and the matter equation supplies exactly that. The two variations of one action are therefore mutually consistent, and the consistency is not an extra condition imposed on the system: it is the same statement as the current's conservation.
 
 **What this says about the coupling's existence.** A coupling between a charged field and a connection is possible exactly when the field has a conserved current, because the connection's equation must be integrable. The scalar field's current is its phase symmetry's, the symmetry exists because the algebra's centre is a $\mathrm{U}(1)$, and the coupling is the localization of that symmetry. The chain is the minimal coupling article's, and the coupled Klein–Gordon article adds the one computation that the chain needs at second order: the current of the covariant equation is conserved.
 

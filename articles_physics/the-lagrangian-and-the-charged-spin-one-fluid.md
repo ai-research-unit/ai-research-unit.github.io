@@ -14,7 +14,7 @@ Position in the block. This is the variational companion of [The Charged Spin-On
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}$ is complex, $F_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$, $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A^{\mathrm{ext}}_{\imath}$, $\nu_m=\frac{mc}{h}$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F^{*}_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A^{*}_{\imath} A_{\imath}$ in the corpus's signs, every index low. The external potential is written $\tilde A_\Phi=i a'_t e_t+\vec A$ and the coupling is $ϙ$, with $q=-ϙ$. The carrier's parameters are eight real ones; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) records the doubling and this article does not re-derive it.
+The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}$ is complex, $F_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$, $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\mathrm{ext},\imath}$, $\nu_m=\frac{mc}{h}$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F^{*}_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A^{*}_{\imath} A_{\imath}$ in the corpus's signs, every index low. The external potential is written $\tilde A_\Phi=i a'_t e_t+\vec A$ and the coupling is $ϙ$, with $q=-ϙ$. The carrier's parameters are eight real ones; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) records the doubling and this article does not re-derive it.
 
 ## The Action in the Fluid Variables
 
@@ -23,14 +23,14 @@ The derivative term is rebuilt and the algebraic term is not.
 $$
 \mathcal L=-\frac{1}{4}\sum_{\imath,\jmath}F^{*}_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\lvert A\rvert^{2}
 \;\longrightarrow\;
-\mathcal L_{\mathrm{gco}}=-\frac{1}{4}F^{\mathrm{gco}*}_{\imath\jmath}F^{\mathrm{gco}}_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\lvert A\rvert^{2},
+\mathcal L_{\mathrm{gco}}=-\frac{1}{4}F_{\mathrm{gco}*,\imath\jmath}F_{\mathrm{gco},\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\lvert A\rvert^{2},
 \qquad
-F^{\mathrm{gco}}_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath} .
+F_{\mathrm{gco},\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath} .
 $$
 
 $\lvert A\rvert^{2}$ carries no derivative, so no substitution reaches it; the connection is in $D$ and there is no $D$ there. This is the layer's one constant: in all four charged articles the coupling reaches derivatives and not magnitudes, and here the magnitude is the whole of the algebraic term.
 
-Writing $A_{\imath}$ as a magnitude and a direction, $F^{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ with
+Writing $A_{\imath}$ as a magnitude and a direction, $F_{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ with
 
 $$
 \Omega_{\imath\jmath}=D_{\imath} u_{\jmath}-D_{\jmath} u_{\imath},
@@ -92,7 +92,7 @@ Three statements, and each is unchanged.
 
 What the mass term no longer does is make the condition a conservation law. That is the fourth statement of the free rung and it is not available, for the reason the previous section gives: the source is there whether or not the mass is.
 
-And the coupling does not break the external local symmetry. Under $A\mapsto\digamma_{\mathrm{cph}} A$ with $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$ and $A^{\mathrm{ext}}_{\imath}\mapsto A^{\mathrm{ext}}_{\imath}-\partial_{\imath}\Gamma$, both terms are invariant: the derivative term because $D$ is, the algebraic term because $\lvert\digamma_{\mathrm{cph}}\rvert^{2}=1$. Two different freedoms must be kept apart: the field's own shift, which the mass breaks at both rungs, and the external group's phase rotation, which is a symmetry at the charged rung and is what makes the carrier complex.
+And the coupling does not break the external local symmetry. Under $A\mapsto\digamma_{\mathrm{cph}} A$ with $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$ and $A_{\mathrm{ext},\imath}\mapsto A_{\mathrm{ext},\imath}-\partial_{\imath}\Gamma$, both terms are invariant: the derivative term because $D$ is, the algebraic term because $\lvert\digamma_{\mathrm{cph}}\rvert^{2}=1$. Two different freedoms must be kept apart: the field's own shift, which the mass breaks at both rungs, and the external group's phase rotation, which is a symmetry at the charged rung and is what makes the carrier complex.
 
 ## The Structural Consequence: What the Carrier's Doubling Costs
 
@@ -138,9 +138,9 @@ The extra four parameters. Whether the carrier's remaining freedom can be read a
 
 ## Summary
 
-The action. $\mathcal L_{\mathrm{gco}}=-\frac14F^{\mathrm{gco}*}F^{\mathrm{gco}}-\frac{4\pi^{2}\nu_m^{2}}{2}\lvert A\rvert^{2}$: the derivative term rebuilt with $D$, the algebraic term untouched.
+The action. $\mathcal L_{\mathrm{gco}}=-\frac14F_{\mathrm{gco}*}F_{\mathrm{gco}}-\frac{4\pi^{2}\nu_m^{2}}{2}\lvert A\rvert^{2}$: the derivative term rebuilt with $D$, the algebraic term untouched.
 
-The decomposition. $F^{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ with $\Omega=Du$; the vorticity is covariant and rank two, its transversality being the projection's and not the curl's; the density's gradient's term is unchanged.
+The decomposition. $F_{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ with $\Omega=Du$; the vorticity is covariant and rank two, its transversality being the projection's and not the curl's; the density's gradient's term is unchanged.
 
 The condition. $\sum_{\imath}\varepsilon_{\imath} D_{\imath} A_{\imath}=0$ still follows from the field equation, and written with the ordinary divergence it has a phase-carrying imaginary source. Continuity is lost and the fluid is compressible by the field's action.
 
@@ -153,11 +153,11 @@ The carrier. Eight real parameters against the fluid's four; the action puts the
 | Symbol | Meaning |
 |---|---|
 | $A_{\imath}$ | The complex Proca field; eight real parameters |
-| $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A^{\mathrm{ext}}_{\imath}$ | The covariant derivative; abelian |
-| $F^{\mathrm{gco}}_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$ | The covariant field strength |
+| $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\mathrm{ext},\imath}$ | The covariant derivative; abelian |
+| $F_{\mathrm{gco},\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$ | The covariant field strength |
 | $r$, $u_{\imath}$ | Magnitude and direction; $\sum_{\imath}\varepsilon_{\imath} u_{\imath} u_{\imath}=-1$ |
 | $\Omega_{\imath\jmath}=D_{\imath} u_{\jmath}-D_{\jmath} u_{\imath}$ | Covariant curl, contracting to minus the covariant acceleration; its projection is the vorticity and is rank two |
-| $F^{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ | The decomposition of the field strength |
+| $F_{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ | The decomposition of the field strength |
 | $\lvert A\rvert^{2}$ | The algebraic term's argument; coupling-blind |
 | $\nu_m=\frac{mc}{h}$ | Mass wave number |
 | $ϙ$ | Coupling; minus the electric charge |

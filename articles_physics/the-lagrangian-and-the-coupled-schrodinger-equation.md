@@ -66,12 +66,12 @@ because $D_{\imath}^{\dagger}=-D_{\imath}$. The two differ by a total divergence
 **The constant setting.** With $\tilde H_\Psi$ and the connection constant, the Lagrangian is the free one with the two coefficients shifted and the energy is the free article's,
 
 $$
-E=\mathrm{Sc}\big(\tilde\Xi^{*}\tilde H^{\mathrm{gco}}_\Psi\tilde\Xi\big),
+E=\mathrm{Sc}\big(\tilde\Xi^{*}\tilde H_{\mathrm{gco},\Psi}\tilde\Xi\big),
 \qquad
-\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A),
+\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A),
 $$
 
-and it is conserved because $\tilde H^{\mathrm{gco}}_\Psi$ commutes with itself: $\frac{d}{dt'}E=\mathrm{Sc}(\partial_{t'}\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\tilde\Xi+\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\partial_{t'}\tilde\Xi)=0$ on solutions. This is the free article's computation with the shifted element, and it needs no new argument.
+and it is conserved because $\tilde H_{\mathrm{gco},\Psi}$ commutes with itself: $\frac{d}{dt'}E=\mathrm{Sc}(\partial_{t'}\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\tilde\Xi+\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\partial_{t'}\tilde\Xi)=0$ on solutions. This is the free article's computation with the shifted element, and it needs no new argument.
 
 **The operator setting.** The energy density is
 
@@ -79,7 +79,7 @@ $$
 e=\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)\big)-ϙ\omicron_{\mathrm{pot}}\,n,
 $$
 
-which is the free article's density with the covariant gradient and the potential energy. Its spatial integral is the expectation of $\hat H^{\mathrm{gco}}$ on solutions, up to a boundary term, and **it is conserved for a time-independent connection**: the potential's contribution to the time derivative is exactly the work the field does against the potential, and the two cancel in the integral.
+which is the free article's density with the covariant gradient and the potential energy. Its spatial integral is the expectation of $\hat H_{\mathrm{gco}}$ on solutions, up to a boundary term, and **it is conserved for a time-independent connection**: the potential's contribution to the time derivative is exactly the work the field does against the potential, and the two cancel in the integral.
 
 **What the article does not do.** It does not print the local energy flux. The local conservation law $\partial_{t'}e+\vec\nabla_\Phi\cdot\vec s=0$ holds, but the flux that makes it hold is not the naive one and it carries a term in the potential's gradient; the article states the density, states the global conservation, and leaves the flux to the stress-energy article, which is where the improvement terms are treated. This is a deliberate omission and not a lemma: a wrong flux would be worse than none.
 
@@ -245,7 +245,7 @@ The energy is $E=\mathrm{Sc}(\tilde\Xi^{*}\tilde H^{\rm gco}_\Psi\tilde\Xi)$ in 
 | $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ | The density; $\rho=2n$ is the free article's |
 | $j_{\imath}$, $j_t=n$ | The particle current |
 | $ϙj_{\imath}$, $\rho_{\mathrm{chg}}=ϙn$ | The charge current and the charge density |
-| $\tilde H^{\mathrm{gco}}_\Psi=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ | The coupled Hamiltonian of the constant setting |
+| $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ | The coupled Hamiltonian of the constant setting |
 | $e$ | The energy density of the operator setting |
 | $\Gamma$, $\digamma_{\mathrm{cph}}=e^{\frac{2\pi iϙ\Gamma}{h}}$ | The phase function and factor |
 | $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$ | The fields of the connection |

@@ -169,9 +169,9 @@ The fixing parameter of the Maxwell integral has no Proca analogue. There the lo
 The saddle is the classical field, and the classical field splits with the operator.
 
 $$
-P\tilde A_\Phi^{\mathrm{cl}}=-\tilde J_\Phi
+P\tilde A_{\mathrm{cl},\Phi}=-\tilde J_\Phi
 \qquad\Longrightarrow\qquad
-\tilde A_\Phi^{\mathrm{cl}}=-\frac{P_T\tilde J_\Phi}{\Box_\Phi-4\pi^{2}\nu_m^{2}}+\frac{P_L\tilde J_\Phi}{4\pi^{2}\nu_m^{2}} .
+\tilde A_{\mathrm{cl},\Phi}=-\frac{P_T\tilde J_\Phi}{\Box_\Phi-4\pi^{2}\nu_m^{2}}+\frac{P_L\tilde J_\Phi}{4\pi^{2}\nu_m^{2}} .
 $$
 
 The transverse part propagates; the longitudinal part does not, because its operator is a constant. A gradient source produces an unsuppressed classical field with no wave equation in it, and that is the integral's picture of a constraint: the response to the constrained direction is instantaneous and local.
@@ -187,10 +187,10 @@ $$
 
 and the last term has no field in it. **The one-loop effective action of the free Proca field is exactly three times that of a free scalar**, and the ghost adds a constant. This is the determinant's cube read as a statement about the effective action, and it is the reason the massive vector's vacuum polarisation carries three.
 
-The classical field's divergence is fixed by the source and not by the equation. Applying $D$ to $P\tilde A_\Phi^{\mathrm{cl}}=-\tilde J_\Phi$ kills the first two terms of $P$ and gives
+The classical field's divergence is fixed by the source and not by the equation. Applying $D$ to $P\tilde A_{\mathrm{cl},\Phi}=-\tilde J_\Phi$ kills the first two terms of $P$ and gives
 
 $$
--4\pi^{2}\nu_m^{2}D\tilde A_\Phi^{\mathrm{cl}}=D\tilde J_\Phi ,
+-4\pi^{2}\nu_m^{2}D\tilde A_{\mathrm{cl},\Phi}=D\tilde J_\Phi ,
 $$
 
 so the Lorenz condition holds exactly when the source is conserved. The constraint is not imposed and not lost: it is a relation between the saddle and the source, and the inhomogeneous Maxwell equation needs a conserved current for exactly this reason.
@@ -229,7 +229,7 @@ The Proca functional integral is an ordinary Gaussian over the anti-Hermitian co
 
 The exponent three is the three polarizations, and the single factor is the ghost. The ghost's eigenvalue is $-\nu_m^{2}$ with no derivative in it, so the ghost's contribution is a constant times a phase and cancels in every normalised correlator; in the Euclidean section the eigenvalues are $m^{2}$ and $N+m^{2}$ and both are positive. The one-loop effective action is three times a scalar's. At $\nu_m=0$ the longitudinal eigenvalue vanishes, the integral becomes the redundancy volume, and the Faddeev–Popov construction is what the Maxwell integral needs and the Proca one does not; the massless limit exists on conserved sources only, with the longitudinal term growing as $1/\nu_m^{2}$ for a non-conserved one.
 
-The saddle is the classical field, whose transverse part propagates and whose longitudinal part does not, and whose divergence satisfies $-4\pi^{2}\nu_m^{2}D\tilde A_\Phi^{\mathrm{cl}}=D\tilde J_\Phi$. The integral adds the frame-free split, the exactness of the ghost, and the statement that the mass is what makes the integral exist. It adds no value.
+The saddle is the classical field, whose transverse part propagates and whose longitudinal part does not, and whose divergence satisfies $-4\pi^{2}\nu_m^{2}D\tilde A_{\mathrm{cl},\Phi}=D\tilde J_\Phi$. The integral adds the frame-free split, the exactness of the ghost, and the statement that the mass is what makes the integral exist. It adds no value.
 
 ## Summary of Notation
 

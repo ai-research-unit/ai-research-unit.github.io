@@ -201,13 +201,13 @@ The frame's action on the algebra extends to the operators built from it, and it
 
 **The conjugated gradient is the gradient in the rotated basis.** The gradient is a material four-vector of operators, $\tilde\nabla_\Phi = \sum_{\imath} e_{\imath}\partial/\partial R_{\imath}$. Under the rotor action $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ of the section *The Frame Reading*, the derivative is untouched and the basis is transported, so the conjugated operator is the gradient written in the rotated basis,
 $$
-\tilde\nabla_\Phi^{\mathrm{Ad}} := \sum_{\imath} \left(\tilde U_{\mathrm{lor}}\,e_{\imath}\,\tilde U_{\mathrm{lor}}{}^{-1}\right)\partial/\partial R_{\imath} .
+\tilde\nabla_{\mathrm{Ad},\Phi} := \sum_{\imath} \left(\tilde U_{\mathrm{lor}}\,e_{\imath}\,\tilde U_{\mathrm{lor}}{}^{-1}\right)\partial/\partial R_{\imath} .
 $$
 Conjugation by a constant rotor is an algebra automorphism and it commutes with the constant-coefficient derivatives, so for the field transformed with the basis,
 $$
-\boxed{\;\tilde\nabla_\Phi^{\mathrm{Ad}}\left(\tilde U_{\mathrm{lor}}\tilde{Ξ}\tilde U_{\mathrm{lor}}{}^{*}\right) = \tilde U_{\mathrm{lor}}\left(\tilde\nabla_\Phi\tilde{Ξ}\right)\tilde U_{\mathrm{lor}}{}^{*}\;},
+\boxed{\;\tilde\nabla_{\mathrm{Ad},\Phi}\left(\tilde U_{\mathrm{lor}}\tilde{Ξ}\tilde U_{\mathrm{lor}}{}^{*}\right) = \tilde U_{\mathrm{lor}}\left(\tilde\nabla_\Phi\tilde{Ξ}\right)\tilde U_{\mathrm{lor}}{}^{*}\;},
 $$
-which was checked on random rotors and random $\tilde{Ξ}$. The equation $\tilde\nabla_\Phi\tilde{Ξ} = \tilde{G}$ therefore maps to $\tilde\nabla_\Phi^{\mathrm{Ad}}\tilde{Ξ}_{\mathrm{Ad}} = \tilde{G}_{\mathrm{Ad}}$ with $\tilde{Ξ}_{\mathrm{Ad}} = \tilde U_{\mathrm{lor}}\tilde{Ξ}\tilde U_{\mathrm{lor}}{}^{*}$ and $\tilde{G}_{\mathrm{Ad}} = \tilde U_{\mathrm{lor}}\tilde{G}\tilde U_{\mathrm{lor}}{}^{*}$: the equation is **form-invariant**, its form unchanged although its basis has moved.
+which was checked on random rotors and random $\tilde{Ξ}$. The equation $\tilde\nabla_\Phi\tilde{Ξ} = \tilde{G}$ therefore maps to $\tilde\nabla_{\mathrm{Ad},\Phi}\tilde{Ξ}_{\mathrm{Ad}} = \tilde{G}_{\mathrm{Ad}}$ with $\tilde{Ξ}_{\mathrm{Ad}} = \tilde U_{\mathrm{lor}}\tilde{Ξ}\tilde U_{\mathrm{lor}}{}^{*}$ and $\tilde{G}_{\mathrm{Ad}} = \tilde U_{\mathrm{lor}}\tilde{G}\tilde U_{\mathrm{lor}}{}^{*}$: the equation is **form-invariant**, its form unchanged although its basis has moved.
 
 **Why it is a theorem and not a tautology.** Three facts carry the statement. The rotated elements $\tilde U_{\mathrm{lor}}e_{\imath}\tilde U_{\mathrm{lor}}{}^{-1}$ are again a basis with the same multiplication table, so the rotated equation is an equation of the same kind and not a different one; the map $\tilde U_{\mathrm{lor}}\mapsto\mathrm{Ad}$ is the two-to-one cover onto $SO^+(1,3)$ of the section *The Homogeneous Part, Recalled*, so the basis rotation is a Lorentz transformation of the frame; and a central shift or a central second-order factor is carried along unchanged, so the shift of the companion d'Alembertian article adds nothing to the argument. The translation completes it rather than complicating it: translations act additively on the argument, and an operator with constant coefficients is unchanged by a shift of its argument, so the full Poincaré statement is the semidirect extension of the homogeneous one — which is the source's Theorem 4.1 read in the corpus frame.
 
@@ -250,7 +250,7 @@ What the frame captures is the connected homogeneous group and its action; what 
 | $(\tilde U_{\mathrm{lor},2},\tilde{R}_{\Phi,0,2})\circ(\tilde U_{\mathrm{lor},1},\tilde{R}_{\Phi,0,1})=(\tilde U_{\mathrm{lor},2}\tilde U_{\mathrm{lor},1},\tilde U_{\mathrm{lor},2}\tilde{R}_{\Phi,0,1}\tilde U_{\mathrm{lor},2}{}^{*}+\tilde{R}_{\Phi,0,2})$ | Poincaré group law |
 | $SL(2,\mathbb{C})\ltimes_{\mathrm{Ad}}\mathbb{R}^4$ | Semidirect structure of the (covering) restricted Poincaré group |
 | $\tilde\nabla_\Phi = \sum_{\imath} e_{\imath}\partial/\partial R_{\imath}$ | Biquaternionic gradient (material four-vector of operators) |
-| $\tilde\nabla_\Phi^{\mathrm{Ad}} = \sum_{\imath}(\tilde U_{\mathrm{lor}}e_{\imath}\tilde U_{\mathrm{lor}}{}^{-1})\partial/\partial R_{\imath}$ | Conjugated gradient, the gradient in the rotated basis |
+| $\tilde\nabla_{\mathrm{Ad},\Phi} = \sum_{\imath}(\tilde U_{\mathrm{lor}}e_{\imath}\tilde U_{\mathrm{lor}}{}^{-1})\partial/\partial R_{\imath}$ | Conjugated gradient, the gradient in the rotated basis |
 | $\tilde\nabla_\Phi\tilde{Ξ} = \tilde{G}$ | Biwave equation; form-invariant under the rotor action |
 | $c=1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
