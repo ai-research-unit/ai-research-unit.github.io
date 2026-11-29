@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Classical Non-Relativistic: $\hbar\to0$ First, Then $v/c\to0$ — Biquaternion Universe</title>
+  <title>Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$ — Biquaternion Universe</title>
   <meta name="description" content="The claim. Move two coordinates, and move them in this order: first, then. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -69,22 +69,22 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="classical-non-relativistic-math0-first-then-math1"><strong>Classical Non-Relativistic: $\hbar\to0$ First, Then $v/c\to0$</strong></h1>
+        <h1 id="classical-non-relativistic-math0-first-then-math1"><strong>Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The claim.</strong> Move two coordinates, and move them in this order: $\hbar\to0$ first, then $v/c\to0$. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that appears has a coefficient of one half of the value a naive substitution gives. That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic.</p>
+<p><strong>The claim.</strong> Move two coordinates, and move them in this order: $h\to0$ first, then $v/c\to0$. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that appears has a coefficient of one half of the value a naive substitution gives. That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\hbar\to0\ \text{then}\ v/c\to0:\qquad H=\frac{p^2}{2m}+V+\underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\,\mathbf L\cdot\mathbf S}_{\text{one half of the naive coefficient}}+\cdots\;}
+\boxed{\;h\to0\ \text{then}\ v/c\to0:\qquad H=\frac{p^2}{2m}+V+\underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\,\mathbf L\cdot\mathbf S}_{\text{one half of the naive coefficient}}+\cdots\;}
 $$</p>
-<p><strong>Why the order is the content.</strong> The reversed order — $v/c\to0$ first, then $\hbar\to0$ — gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it. Both orders are legitimate limits of the same Lagrangian; they are limits of different sequences, and the difference between them is a physical term rather than a remainder. <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a> calls this the section's exact demonstration, and this article is where it is worked.</p>
+<p><strong>Why the order is the content.</strong> The reversed order — $v/c\to0$ first, then $h\to0$ — gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it. Both orders are legitimate limits of the same Lagrangian; they are limits of different sequences, and the difference between them is a physical term rather than a remainder. <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a> calls this the section's exact demonstration, and this article is where it is worked.</p>
 <h2 id="the-lagrangian-of-the-corner">The Lagrangian of the Corner</h2>
 <p><strong>Both limits act on one row, and the row is the fermion's.</strong> The general fermion line reduces in two steps, and the second is the one that deletes a term rather than correcting a coefficient:</p>
 <p>$$
-\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi
-\;\xrightarrow{\ \hbar\to0\ }\;
-\bar\psi\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\psi\Big|_{\text{tree}}
+\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
+\;\xrightarrow{\ h\to0\ }\;
+\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
 \;\xrightarrow{\ v/c\to0\ }\;
-\psi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi .
+\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
 $$</p>
 <p><strong>The corner's Lagrangian is the point-particle one, and the spin–orbit term is the whole content of the second arrow.</strong></p>
 <p>$$
@@ -92,11 +92,11 @@ L=\tfrac12m\mathbf v^2-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdo
 $$</p>
 <p><strong>In field language the same expression is a Pauli density, and the gauge sector has shrunk to the Coulomb field.</strong></p>
 <p>$$
-\mathcal L_{\mathrm{corner}}=\psi^\dagger\Bigl(i\partial_0+\frac{\nabla^2}{2m}-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi-\tfrac12(\nabla A_0)^2
+\mathcal L_{\mathrm{corner}}=\tilde\Xi^\dagger\Bigl(i\partial_0+\frac{\nabla^2}{2m}-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi-\tfrac12(\nabla A_0)^2
 $$</p>
 <p><strong>What is deleted is the lower Dirac component, the magnetic field's radiation, and every $\mathcal O(v^4/c^4)$ term.</strong> What is kept is one component, one scalar potential, and the $1/2$ in the spin–orbit coefficient — and that $1/2$ is the Thomas half, which is the reason this corner exists as a separate case: read the other way round, the coefficient comes out twice too large and the half has to be inserted by hand.</p>
 <h2 id="the-arrow">The Arrow</h2>
-<p><strong>Step one: $\hbar\to0$, which was <a href="classical-relativity-the-corner-with-no-quanta.html">the previous article</a>.</strong> The fermion is a classical spinning particle: a trajectory $x_\mu(\tau)$, a four-velocity $u_\mu$, a spin four-vector $s_\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a <em>vector</em> and not an operator.</p>
+<p><strong>Step one: $h\to0$, which was <a href="classical-relativity-the-corner-with-no-quanta.html">the previous article</a>.</strong> The fermion is a classical spinning particle: a trajectory $x_\mu(\tau)$, a four-velocity $u_\mu$, a spin four-vector $s_\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a <em>vector</em> and not an operator.</p>
 <p><strong>Step two: $v/c\to0$.</strong> Expand the BMT equation in powers of $v/c$, keeping the leading correction. The precession rate splits into two pieces with different origins:</p>
 <div class="table-scroll"><table>
 <thead>
@@ -134,7 +134,7 @@ $$</p>
 <p><strong>The classical limit of the orbit.</strong> For $\mathbf S\to0$ the corner reduces to the Kepler problem, and its perihelion advance is zero — correctly, because the relativistic precession of the <em>orbit</em> is a different term of order $(Z\alpha)^2$ that this corner keeps only partially.</p>
 <h2 id="what-the-corner-cannot-reproduce">What the Corner Cannot Reproduce</h2>
 <p><strong>Three failures, and the first is why the fine structure is called partial.</strong></p>
-<p><strong>The Lamb shift is absent, and absent at every order.</strong> The corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it. The measured splitting is $1057.845\ \mathrm{MHz}$, it is a loop effect, and the corner has set $\hbar\to0$. No rearrangement of the corner's series produces it: the failure is structural, which is exactly the statement <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a> requires.</p>
+<p><strong>The Lamb shift is absent, and absent at every order.</strong> The corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it. The measured splitting is $1057.845\ \mathrm{MHz}$, it is a loop effect, and the corner has set $h\to0$. No rearrangement of the corner's series produces it: the failure is structural, which is exactly the statement <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a> requires.</p>
 <p><strong>The anomalous moment does not enter, so the fine structure is off by a computable amount.</strong> Since $g=2$ exactly here, the spin–orbit and spin–spin terms that involve $g$ are off by a relative $\alpha/2\pi\approx1.2\times10^{-3}$ of their own size. The fine structure is a $(Z\alpha)^2$ effect, so the correction is $(Z\alpha)^2\alpha/2\pi$, which is $6\times10^{-8}$ in hydrogen — below the current precision of the Lamb shift but not below the precision of the $2s$–$2p$ measurement in muonic hydrogen.</p>
 <p><strong>The hyperfine structure is present only in its leading form.</strong> The magnetic dipole–dipole interaction between the electron and the proton spin is in the corner, but the proton's own structure enters as a form factor and a Zemach radius, both of which are matching coefficients from a lower-energy corner rather than objects this one computes. The $1420\ \mathrm{MHz}$ line is reproduced to the accuracy of the proton's magnetic radius, and not better.</p>
 <h2 id="the-error-bar-stated">The Error Bar, Stated</h2>
@@ -168,7 +168,7 @@ $$</p>
 <p><strong>The table is the article's most important statement.</strong> A reader who takes this corner's fine structure as "hydrogen to $10^{-5}$" has quoted the smallest of the three numbers. The corner is a fine-structure calculation at $10^{-5}$ <em>of the fine structure</em>, and the loop correction it omits is a hundred times larger than the term it keeps beyond leading order.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The order. $\hbar\to0$ first, then $v/c\to0$, stated explicitly.</li>
+<li>The order. $h\to0$ first, then $v/c\to0$, stated explicitly.</li>
 <li>The two precessions. Larmor and Thomas, opposite in sign, and the sum is one half the Larmor rate.</li>
 <li>The factor. One half, kinematic, from the Wigner rotation of the comoving frame.</li>
 <li>The naive error. A Galilean spin gives twice the measured coefficient.</li>
@@ -180,7 +180,7 @@ $$</p>
 <li>The budget. $10^{-5}$ relativistic, $10^{-3}$ loop, and the loop dominates.</li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>Moving $\hbar$ and then $v/c$ gives a classical non-relativistic theory with a spin whose spin–orbit coupling is one half of the naive value. The half is the Thomas term, and it exists in this order because the spin was relativistic before the frame became non-relativistic; taking the velocity limit first destroys it.</p>
+<p>Moving $h$ and then $v/c$ gives a classical non-relativistic theory with a spin whose spin–orbit coupling is one half of the naive value. The half is the Thomas term, and it exists in this order because the spin was relativistic before the frame became non-relativistic; taking the velocity limit first destroys it.</p>
 <p>The corner reproduces the Bohr spectrum, the $j$-dependent fine structure, the measured precession rate, and the Kepler limit. It cannot produce the Lamb shift at any order, it has $g=2$ and therefore a fine structure off by a relative $\alpha/2\pi$, and it has only the leading hyperfine interaction.</p>
 <p>Its error is $10^{-5}$ from the coordinate it moves, $10^{-9}$ from the next order of the same series, and $1.2\times10^{-3}$ from the loop it has set to zero. The last of the three is the one that decides whether the corner is adequate, and it is the reason the next corner keeps the loop and drops the antiparticle instead.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

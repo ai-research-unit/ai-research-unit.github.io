@@ -83,9 +83,9 @@
 $$</p>
 <p><strong>Each term is a product of functional derivatives at possibly different points, acting on the Gaussian.</strong> The Gaussian's value is $\exp(-\frac{i}{2}\int J\Delta J)$, and a functional derivative of it is a linear function of $J$ times a $\Delta$. So an $n$-th order term is a product of $n$ monomials, each evaluated at its own point, with every field replaced by a sum of two kinds of object: a $\Delta J$, which is an external leg, and a $\Delta$, which joins two points.</p>
 <p><strong>The two kinds of object are the two kinds of line, and nothing else appears.</strong> This is the mechanical reason the output is a graph: the expansion produces points, and it produces pairings between points, and a set of points with pairings between them is a graph.</p>
-<p><strong>The factor $\frac{2\pi}{h}$ sits in the exponent and not in the vertex.</strong> The corpus's weight is $\exp(i\theta_{\mathrm{act}})$ with $\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S$, so the general vertex carries $\frac{2\pi i}{h}$ times the monomial's coefficient. Since $\frac{2\pi}{h}=\frac{1}{\hbar}$, the corpus's exponent is the standard $S/\hbar$, and the sector articles that write $i\times$ coefficient are working in the units $\frac{h}{2\pi}=1$. This article states the general factor once and then uses those units, as the corpus's <a href="the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">QCD</a> and <a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">$\mathrm{SU}(4)$</a> rule articles do.</p>
+<p><strong>The factor $\frac{2\pi}{h}$ sits in the exponent and not in the vertex.</strong> The corpus's weight is $\exp(i\theta_{\mathrm{act}})$ with $\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S$, so the general vertex carries $\frac{2\pi i}{h}$ times the monomial's coefficient. Since $\frac{2\pi}{h}$ is the reciprocal of $\frac{h}{2\pi}$, the corpus's exponent is the standard $2\pi S/h$, and the sector articles that write $i\times$ coefficient are working in the units $\frac{h}{2\pi}=1$. This article states the general factor once and then uses those units, as the corpus's <a href="the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">QCD</a> and <a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">$\mathrm{SU}(4)$</a> rule articles do.</p>
 <h2 id="one-monomial-one-vertex">One Monomial, One Vertex</h2>
-<p><strong>A monomial is local, so its vertex is a point.</strong> Let the interaction contain a monomial $c\prod_{i=1}^{m}\phi(r)$ for a single real field, with $c$ the coefficient exactly as the density writes it, sign and denominator included. The corresponding term in $iS_{\mathrm{int}}[\delta/i\delta J]$ is a product of $m$ derivatives all at the same $r$, and when they act on the Gaussian they produce a factor at $r$ and $m$ lines leaving $r$. The vertex is therefore</p>
+<p><strong>A monomial is local, so its vertex is a point.</strong> Let the interaction contain a monomial $c\prod_{i=1}^{m}\Xi(r)$ for a single real field, with $c$ the coefficient exactly as the density writes it, sign and denominator included. The corresponding term in $iS_{\mathrm{int}}[\delta/i\delta J]$ is a product of $m$ derivatives all at the same $r$, and when they act on the Gaussian they produce a factor at $r$ and $m$ lines leaving $r$. The vertex is therefore</p>
 <p>$$
 \text{vertex}=i\,c\,M\,\times(\text{momentum conservation}),
 $$</p>
@@ -101,7 +101,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$-\frac{\lambda}{4!}\phi^{4}$</td>
+<td>$-\frac{\lambda}{4!}\Xi^{4}$</td>
 <td>$-\frac{\lambda}{24}$</td>
 <td>$24$</td>
 <td>$-i\lambda$</td>
@@ -120,12 +120,12 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The matching counts were computed, not guessed.</strong> Differentiating $N^{2}$ four times symbolically on the corpus's own field, with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ written as a sum of eight real squares, gave $24$ for four legs on one component, $8$ for two legs on each of two components and $8$ for the crossed assignment. The fourth derivative of $\phi^{4}$ is $24$. The three rows are one rule and not three conventions.</p>
+<p><strong>The matching counts were computed, not guessed.</strong> Differentiating $N^{2}$ four times symbolically on the corpus's own field, with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ written as a sum of eight real squares, gave $24$ for four legs on one component, $8$ for two legs on each of two components and $8$ for the crossed assignment. The fourth derivative of $\Xi^{4}$ is $24$. The three rows are one rule and not three conventions.</p>
 <p><strong>The corpus's $\frac14$ is fixed by the equation of motion, and the vertex inherits the consequence.</strong> <a href="the-lagrangian-and-the-interacting-scalar-field.html">The Lagrangian and the Interacting Scalar Field</a> chooses $\frac{\varpi_{\mathrm{cpl}}}{4}$ so that the field equation's right side carries $\varpi_{\mathrm{cpl}}$ and not $2\varpi_{\mathrm{cpl}}$. The vertex is whatever the matching count then gives, which for four legs on one component is $-6i\varpi_{\mathrm{cpl}}$. A density written $-\frac{\varpi_{\mathrm{cpl}}}{24}N^{2}$ would give the vertex $-i\varpi_{\mathrm{cpl}}$ and the equation's right side $\frac{\varpi_{\mathrm{cpl}}}{6}N\tilde\Xi$; the two normalisations cannot be chosen independently, and this is the one place where the corpus's classical convention shows through into the diagrams.</p>
 <h2 id="the-pairing-is-wicks-theorem">The Pairing Is Wick's Theorem</h2>
 <p><strong>Wick's theorem is the statement that a Gaussian's moments are the sum over pairings.</strong> For a Gaussian of covariance $\Delta$,</p>
 <p>$$
-\bigl\langle\phi(r_{1})\cdots\phi(r_{2n})\bigr\rangle_{0}
+\bigl\langle\Xi(r_{1})\cdots\Xi(r_{2n})\bigr\rangle_{0}
 =\sum_{\text{pairings}}\prod_{\text{pairs}}\Delta(r_{i}-r_{j}),
 $$</p>
 <p>and every odd moment vanishes. <a href="the-wick-theorem-in-biquaternionic-form.html">The Wick Theorem in Biquaternionic Form</a> states the theorem, the fermionic sign, and the one-mode identity that closes exactly inside $\mathbb{B}$.</p>

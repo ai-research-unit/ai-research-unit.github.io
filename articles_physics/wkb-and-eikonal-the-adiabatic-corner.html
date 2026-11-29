@@ -74,13 +74,13 @@
 <p><strong>The claim.</strong> Move two coordinates at once — the loop order and the adiabatic ratio, meaning that the action varies rapidly compared with the wavelength — and the wave equation becomes a phase carried along a trajectory. The result is the WKB approximation in bound systems and the eikonal approximation in scattering: one phase, one trajectory, one spin that precesses. What survives is interference between nearby paths; what dies is the wave-optical correction.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\psi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(\frac{i}{\hbar}\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT}\;}
+\boxed{\;\Xi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(\frac{2\pi\,i}{h}\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT}\;}
 $$</p>
-<p><strong>Why this corner is separate from case 2.</strong> <a href="classical-relativity-the-corner-with-no-quanta.html">Classical Relativity</a> sends $\hbar\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the <em>stationary phase</em> of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.</p>
+<p><strong>Why this corner is separate from case 2.</strong> <a href="classical-relativity-the-corner-with-no-quanta.html">Classical Relativity</a> sends $h\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the <em>stationary phase</em> of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.</p>
 <h2 id="the-lagrangian-of-the-corner">The Lagrangian of the Corner</h2>
-<p><strong>The corner does not delete a term from the density; it evaluates the density on one path and keeps the phase.</strong> Substituting $\phi=\sqrt\rho\,e^{iS/\hbar}$ into the general scalar row turns one complex row into two real equations:</p>
+<p><strong>The corner does not delete a term from the density; it evaluates the density on one path and keeps the phase.</strong> Substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general scalar row turns one complex row into two real equations:</p>
 <p>$$
-\tfrac12\partial_\mu\phi\,\partial_\mu\phi-\tfrac12m^2\phi^2
+\tfrac12\partial_\mu\Xi\,\partial_\mu\Xi-\tfrac12m^2\Xi^2
 \quad\longrightarrow\quad
 (\partial S)^2-m^2=0,\qquad
 \partial_\mu\bigl(\rho\,\partial_\mu S\bigr)=0 .
@@ -89,38 +89,38 @@ $$</p>
 <p>$$
 S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,
 \qquad
-\chi(\mathbf b)=-\frac{1}{\hbar v}\int_{-\infty}^{\infty}V(\mathbf b,z)\,dz,
+\chi(\mathbf b)=-\frac{2\pi}{h v}\int_{-\infty}^{\infty}V(\mathbf b,z)\,dz,
 \qquad
-\sigma=\frac{2}{\hbar v}\int V\,dz .
+\sigma=\frac{4\pi}{h v}\int V\,dz .
 $$</p>
-<p><strong>What is deleted is the transverse variation of the amplitude and the second functional derivative of the action.</strong> Those two carry interference and the $\mathcal O(\hbar^2)$ corrections that produce Airy and rainbow structure; what survives is one phase per trajectory and the spin that precesses along it. <strong>So the corner's "Lagrangian" is a number on a path and not a density on spacetime</strong>, and that is the sense in which it is the weakest of the seven — the smallest object any corner of the lattice retains.</p>
+<p><strong>What is deleted is the transverse variation of the amplitude and the second functional derivative of the action.</strong> Those two carry interference and the $\mathcal O(\frac{h^{2}}{4\pi^{2}})$ corrections that produce Airy and rainbow structure; what survives is one phase per trajectory and the spin that precesses along it. <strong>So the corner's "Lagrangian" is a number on a path and not a density on spacetime</strong>, and that is the sense in which it is the weakest of the seven — the smallest object any corner of the lattice retains.</p>
 <h2 id="the-arrow">The Arrow</h2>
-<p><strong>An ansatz, substituted into the wave equation, with the orders in $\hbar$ collected.</strong></p>
-<p><strong>Step one: the phase.</strong> Write $\psi=A\,e^{iS/\hbar}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\hbar$. At order $\hbar^0$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi. At order $\hbar^1$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial_\mu S)=0$, which is conservation of the current along the flow. The two together are the corner.</p>
+<p><strong>An ansatz, substituted into the wave equation, with the orders in $\frac{h}{2\pi}$ collected.</strong></p>
+<p><strong>Step one: the phase.</strong> Write $\Xi=A\,e^{iS\frac{2\pi}{h}}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\frac{h}{2\pi}$. At order $\left(\frac{h}{2\pi}\right)^{0}$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi. At order $\left(\frac{h}{2\pi}\right)^{1}$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial_\mu S)=0$, which is conservation of the current along the flow. The two together are the corner.</p>
 <p><strong>Step two: the spin.</strong> The spin does not enter the phase; it enters the transport. The spin vector is parallel-transported along the trajectory and precesses by the BMT equation, so the corner carries both the orbital phase and the spin precession, computed from the same trajectory.</p>
-<p><strong>Step three: the same expansion in scattering form.</strong> For a fast particle crossing a potential, the phase is $\exp(-i\int V\,dz/\hbar v)$ along a straight line, and the amplitude is the Fourier transform of $e^{i\chi(\mathbf b)}-1$ in the impact parameter $\mathbf b$. That is stationary phase applied to the path integral, with the trajectory frozen while the phase accumulates.</p>
+<p><strong>Step three: the same expansion in scattering form.</strong> For a fast particle crossing a potential, the phase is $\exp\!\big(-i\frac{2\pi}{h v}\int V\,dz\big)$ along a straight line, and the amplitude is the Fourier transform of $e^{i\chi(\mathbf b)}-1$ in the impact parameter $\mathbf b$. That is stationary phase applied to the path integral, with the trajectory frozen while the phase accumulates.</p>
 <p><strong>The two names are one expansion.</strong> WKB is the bound-state version, with the trajectory closed and the phase quantised; eikonal is the scattering version, with the trajectory open and the phase integrated. The adiabatic ratio is the same in both: the potential must vary slowly over a wavelength.</p>
 <h2 id="what-the-corner-reproduces">What the Corner Reproduces</h2>
 <p><strong>Four results, and the second is the one that makes it legitimate.</strong></p>
-<p><strong>Bohr–Sommerfeld quantisation.</strong> $\oint p\,dq=2\pi\hbar\,(n+\tfrac12)$ reproduces the Coulomb spectrum exactly, including the Rydberg constant, and the harmonic oscillator exactly. These are the two cases where the WKB series terminates, which is why they are exact and not merely accurate.</p>
+<p><strong>Bohr–Sommerfeld quantisation.</strong> $\oint p\,dq=h\,(n+\tfrac12)$ reproduces the Coulomb spectrum exactly, including the Rydberg constant, and the harmonic oscillator exactly. These are the two cases where the WKB series terminates, which is why they are exact and not merely accurate.</p>
 <p><strong>The Born amplitude, from the eikonal phase.</strong> Expanding $e^{i\chi}-1$ in $\chi$ and Fourier transforming gives the first Born approximation. The corner contains perturbation theory as its weak-potential limit, and that is a genuine check: the eikonal is derived without Feynman diagrams and must agree with them.</p>
 <p><strong>Spin precession in a storage ring.</strong> The BMT equation along a circular trajectory gives a precession rate proportional to $a=(g-2)/2$ plus the Thomas term, and this is the operating principle of the muon $g-2$ experiment and of every polarised-beam measurement. The corner is not an approximation to that experiment; it is the description of it.</p>
 <p><strong>The Airy connection at a turning point.</strong> Where $p$ vanishes the WKB solution is replaced by an Airy function, and the connection formulas supply the correct phase shift — the $\tfrac12$ in Bohr–Sommerfeld, and the Stokes phenomenon at a caustic.</p>
 <h2 id="what-the-corner-cannot-reproduce">What the Corner Cannot Reproduce</h2>
 <p><strong>Four failures, and the first two define the corner rather than limiting it.</strong></p>
-<p><strong>No tunnelling.</strong> A forbidden region requires a complex action, and the transmitted amplitude is $e^{-2\,\mathrm{Im}\,S/\hbar}$ — exponentially small in $\hbar$ and therefore invisible in the asymptotic series. The corner can be <em>extended</em> to produce the exponential, but the extension is a different, non-perturbative statement.</p>
-<p><strong>No interference between non-stationary paths.</strong> Stationary phase keeps the paths whose action is stationary and discards the rest. Two slits give two stationary paths and the corner keeps their interference — but any path whose action differs from the stationary one by more than $\hbar$ is discarded, and with it every diffraction correction.</p>
+<p><strong>No tunnelling.</strong> A forbidden region requires a complex action, and the transmitted amplitude is $e^{-2\,\mathrm{Im}\,S\frac{2\pi}{h}}$ — exponentially small in $\frac{h}{2\pi}$ and therefore invisible in the asymptotic series. The corner can be <em>extended</em> to produce the exponential, but the extension is a different, non-perturbative statement.</p>
+<p><strong>No interference between non-stationary paths.</strong> Stationary phase keeps the paths whose action is stationary and discards the rest. Two slits give two stationary paths and the corner keeps their interference — but any path whose action differs from the stationary one by more than $\frac{h}{2\pi}$ is discarded, and with it every diffraction correction.</p>
 <p><strong>No exact spectrum beyond two cases.</strong> The WKB series is asymptotic: exact for Coulomb and oscillator, approximate for everything else, and divergent if pushed. The anharmonic oscillator is reproduced to the correct order in the expansion and not beyond.</p>
 <p><strong>No caustics without repair.</strong> At a turning point the amplitude diverges, and the repair is a local Airy analysis. Where several caustics meet the repair needs a higher special function, and until one is supplied the corner is silent.</p>
 <h2 id="the-error-bar-stated">The Error Bar, Stated</h2>
 <p><strong>The neglected term has a name: the curvature of the action relative to its gradient.</strong></p>
-<p><strong>The dimensionless quantity.</strong> The expansion is in $\lambda|\partial^2S|/|\partial S|^2$ — the de Broglie wavelength against the scale over which the potential varies. Call it $\epsilon$. For a hydrogenic orbit $\epsilon\sim Z\alpha$, so the corner is good to $10^{-2}$ in hydrogen and to $10^{-3}$ in heavier atoms: worse than the non-relativistic corner, which is why the two are used for different problems.</p>
+<p><strong>The dimensionless quantity.</strong> The expansion is in $\lambda|\partial^2S|/|\partial S|^2$ — the de Broglie wavelength against the scale over which the potential varies. Call it $\epsilon$. For a hydrogenic orbit $\epsilon\sim Z\alpha$, so the corner is good to $10^{-2}$ in hydrogen and worse for heavier atoms, where $Z\alpha$ grows with $Z$. That is worse than the non-relativistic corner, which is why the two are used for different problems.</p>
 <p><strong>The Fresnel zone.</strong> The discarded paths are those outside a tube of width $\sqrt{\lambda L}$ around the classical trajectory, and the correction is the ratio of that width to the transverse scale of the potential. In the eikonal this is the statement that the straight-line approximation holds when the deflection is small against the momentum over the transverse scale.</p>
 <p><strong>Where the corner is exact.</strong> The linear potential after the Airy connection, the Coulomb problem, and the oscillator. These are the corner's exact islands, and a user should know that they are islands.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The two coordinates. The loop order and the adiabatic ratio, moved together.</li>
-<li>The ansatz. Amplitude times phase, phase at $\mathcal{O}(\hbar^0)$ and amplitude at $\mathcal{O}(\hbar^1)$.</li>
+<li>The ansatz. Amplitude times phase, phase at $\mathcal{O}(1)$ and amplitude at $\mathcal{O}(\frac{h}{2\pi})$.</li>
 <li>The transport equation. Conservation of the current along the flow.</li>
 <li>The spin. Parallel transport plus BMT, on the same trajectory.</li>
 <li>The two names. WKB closed, eikonal open, and one expansion behind both.</li>
@@ -168,7 +168,7 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="classical-relativity-the-corner-with-no-quanta.html">Classical Relativity: The Corner with No Quanta</a>. The exact classical limit that this corner approximates by one path.</li>
-<li><a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $\hbar\to0$ First, Then $v/c\to0$</a>. The other corner where the Thomas term appears.</li>
+<li><a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$</a>. The other corner where the Thomas term appears.</li>
 <li><a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a>. The four requirements, applied here to an asymptotic series.</li>
 <li><a href="thomas-precession-as-a-biquaternion-rotor-effect.html">Thomas Precession as a Biquaternion Rotor Effect</a>. The spin transport, computed.</li>
 <li><a href="the-eight-corners-in-one-table.html">The Eight Corners in One Table</a>. Where this corner sits between the exact classical limit and the non-relativistic one.</li>

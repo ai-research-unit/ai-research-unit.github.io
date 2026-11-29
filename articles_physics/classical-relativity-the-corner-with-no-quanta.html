@@ -71,17 +71,17 @@
       <div class="article-body">
         <h1 id="classical-relativity-the-corner-with-no-quanta"><strong>Classical Relativity: The Corner with No Quanta</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The claim.</strong> Move one coordinate, $\hbar\to0$, and nothing else. The complete Lagrangian becomes a set of classical field equations, one per sector: Yang–Mills and Maxwell for the gauge fields, Proca for the massive vectors, a nonlinear Klein–Gordon equation for the scalar, and the Dirac equation read as a classical spinning particle for the fermions. Relativity survives in full; spin survives; antiparticles survive. What dies is the loop.</p>
+<p><strong>The claim.</strong> Move one coordinate, $h\to0$, and nothing else. The complete Lagrangian becomes a set of classical field equations, one per sector: Yang–Mills and Maxwell for the gauge fields, Proca for the massive vectors, a nonlinear Klein–Gordon equation for the scalar, and the Dirac equation read as a classical spinning particle for the fermions. Relativity survives in full; spin survives; antiparticles survive. What dies is the loop.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\hbar\to0,\ \text{tree level},\qquad \text{error}\ \frac{\alpha}{\pi}\approx2.3\times10^{-3}\ (\text{electroweak}),\qquad \frac{\alpha_s}{\pi}\approx4\%\ (\text{QCD})\;}
+\boxed{\;h\to0,\ \text{tree level},\qquad \text{error}\ \frac{\alpha}{\pi}\approx2.3\times10^{-3}\ (\text{electroweak}),\qquad \frac{\alpha_s}{\pi}\approx4\%\ (\text{QCD})\;}
 $$</p>
 <p><strong>Why this corner is the one usually called "classical".</strong> It is the corner in which the fields are $c$-numbers and the sources are currents. It is not the corner of Newtonian mechanics: $v/c$ has not moved, so the equations are still Lorentz invariant, the dispersion laws still carry $\sqrt{p^2+m^2}$, and a particle may still be created in pairs if the source supplies the energy. That is why the corner is named classical <em>relativistic</em>, and why <a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic</a> is a second move and not the same one.</p>
 <h2 id="the-lagrangian-of-the-corner">The Lagrangian of the Corner</h2>
 <p><strong>The corner's Lagrangian is the general display with nothing removed, and that is the result rather than an omission.</strong> Write the general expression as its tree value plus its loop corrections, then set the second term to zero:</p>
 <p>$$
-\mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\hbar^n\mathcal L_n
-\;\xrightarrow{\ \hbar\to0\ }\;
+\mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\left(\frac{h}{2\pi}\right)^{n}\mathcal L_n
+\;\xrightarrow{\ h\to0\ }\;
 \mathcal L_{\mathrm{class}}=\mathcal L^{(4)} .
 $$</p>
 <p><strong>What is struck is the sum, and it is not a set of terms in $\mathcal L$.</strong> $\mathcal L_1$ corrects a coefficient ($g-2$, the beta functions, the $h\to\gamma\gamma$ amplitude) and a Green's function; none of these is a row of the census, so the display below is the full forty-nine rows with every coefficient at its tree value.</p>
@@ -92,38 +92,38 @@ $$</p>
 +\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
 &amp;+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
 +\frac{2M_W^2}{v}h\,W_{+}W_{-}+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
-&amp;+\sum_f\bar\psi_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f
+&amp;+\sum_f\bar{\tilde\Xi}_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\tilde\Xi_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f
 \end{aligned}
 $$</p>
 <p><strong>The equations it gives are the classical ones, and the interaction survives in every sector</strong> — which is the article's point, and the reason the corner is not the free layer:</p>
 <p>$$
 \sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu},\qquad
 \sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu},\qquad
-\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f-\tfrac{m_f}{v}h\bigr)\psi_f=0,
+\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f-\tfrac{m_f}{v}h\bigr)\tilde\Xi_f=0,
 $$</p>
 <p>$$
 \bigl(\Box+m_h^2\bigr)h=-\frac{3m_h^2}{2v}h^2-\frac{m_h^2}{2v^2}h^3
-+\frac{2M_W^2}{v}W_{+}_\mu W^{-\mu}+\frac{2M_W^2}{v^2}h\,W_{+}W_{-}
++\frac{2M_W^2}{v}W_{+,\mu} W^{-\mu}+\frac{2M_W^2}{v^2}h\,W_{+}W_{-}
 +\frac{M_Z^2}{v}Z^2+\frac{M_Z^2}{v^2}h\,Z^2
--\sum_f\frac{m_f}{v}\bar\psi_f\psi_f .
+-\sum_f\frac{m_f}{v}\bar{\tilde\Xi}_f\tilde\Xi_f .
 $$</p>
-<p><strong>The last line is a nonlinear Klein–Gordon equation, and its nonlinearity is the difference between this corner and the free one.</strong> Every term on its right is a surviving row, and the $\hbar$ limit does not touch any of them.</p>
+<p><strong>The last line is a nonlinear Klein–Gordon equation, and its nonlinearity is the difference between this corner and the free one.</strong> Every term on its right is a surviving row, and the $\frac{h}{2\pi}$ limit does not touch any of them.</p>
 <h2 id="the-arrow-sector-by-sector">The Arrow, Sector by Sector</h2>
 <p><strong>The arrow has three branches, and each starts at a row of the eight lines.</strong></p>
 <h3 id="the-gauge-sector-is-already-classical">The gauge sector is already classical</h3>
-<p><strong>The curvature rows are classical actions.</strong> $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $\sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu}$ with no reference to $\hbar$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.</p>
+<p><strong>The curvature rows are classical actions.</strong> $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $\sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu}$ with no reference to $\frac{h}{2\pi}$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.</p>
 <p><strong>The massive vectors keep their Proca form.</strong> $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}+\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}$ is the Proca Lagrangian, and its equation is $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu}$, hence $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}W_{\nu}=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.</p>
 <p><strong>One consequence worth stating.</strong> In this corner the $W$ and $Z$ are ordinary massive vector fields with three polarisations each, and the Goldstone modes are already inside the longitudinal polarisation. Nothing in the corner remembers that they came from a doublet, which is why <a href="the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html">The Unitary-Gauge Image</a> assigns them no ancestor term.</p>
 <h3 id="the-scalar-sector-becomes-hamiltonjacobi">The scalar sector becomes Hamilton–Jacobi</h3>
-<p><strong>The amplitude and the phase.</strong> For a complex scalar, writing $\phi=\sqrt\rho\,e^{iS/\hbar}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\hbar^2\Box\sqrt\rho/\sqrt\rho$. Send $\hbar\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.</p>
+<p><strong>The amplitude and the phase.</strong> For a complex scalar, writing $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/\sqrt\rho$. Send $h\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.</p>
 <p><strong>In this category the scalar is real.</strong> The single $h$ has no phase, so the branch above does not run through the $h$ row: the real scalar's classical equation is $\Box h+V'(h)=0$, a nonlinear Klein–Gordon equation with the cubic and quartic self-couplings. The Hamilton–Jacobi reading is a statement about the <em>complex</em> scalar, and in the corpus it belongs to <a href="the-reverse-madelung-map-fluid-to-nonlinear-wave.html">The Reverse Madelung Map</a> and to the fluid articles. Stating this instead of pretending otherwise is the first requirement of <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a> applied to the article itself.</p>
 <h3 id="the-fermion-sector-becomes-a-spinning-particle">The fermion sector becomes a spinning particle</h3>
-<p><strong>The Dirac equation survives; the interpretation changes.</strong> $\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m\bigr)\psi=0$ is unchanged by $\hbar\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\psi$ is the four-velocity, the axial current $\sum_{\mu}\varepsilon_{\mu}\bar\psi\gamma_{\mu}\gamma_5\psi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation</p>
+<p><strong>The Dirac equation survives; the interpretation changes.</strong> $\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m\bigr)\tilde\Xi=0$ is unchanged by $h\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi$ is the four-velocity, the axial current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\gamma_5\tilde\Xi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation</p>
 <p>$$
 \frac{ds_{\mu}}{d\tau}=\frac{e}{m}\Bigl[\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}s_\nu+\frac{g}{2}\Bigl(\sum_{\nu}\varepsilon_{\nu}\sum_{\rho}\varepsilon_{\rho}s_{\nu} F_{\nu\rho}u_{\rho}\Bigr)u_\mu\Bigr]+\cdots
 $$</p>
 <p>with $g=2$ exactly, because $g-2$ is a loop effect and the loop has been removed.</p>
-<p><strong>Why $g=2$ exactly, and why that is the corner's signature.</strong> The Dirac equation's magnetic moment is $g=2$ at the level of the classical bilinears: the Gordon decomposition of the current separates the convection from the magnetisation, and the magnetisation carries the coefficient $2$. Every departure from $2$ is a quantum correction, so a corner that sets $\hbar\to0$ and returns $g=2$ is internally consistent, and the measured $2.0023$ is the corner's first quantitative failure.</p>
+<p><strong>Why $g=2$ exactly, and why that is the corner's signature.</strong> The Dirac equation's magnetic moment is $g=2$ at the level of the classical bilinears: the Gordon decomposition of the current separates the convection from the magnetisation, and the magnetisation carries the coefficient $2$. Every departure from $2$ is a quantum correction, so a corner that sets $h\to0$ and returns $g=2$ is internally consistent, and the measured $2.0023$ is the corner's first quantitative failure.</p>
 <h2 id="what-the-corner-keeps">What the Corner Keeps</h2>
 <p><strong>Four things that a reader might expect to lose and does not.</strong></p>
 <div class="table-scroll"><table>
@@ -165,7 +165,7 @@ $$</p>
 <p><strong>The corner's radius.</strong> It is usable while the observable's loop correction is smaller than the effect being discussed. For a parity-violating asymmetry at tree level the correction is a few per cent and the corner is adequate; for a magnetic moment it is the entire signal and the corner is useless.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The move. One coordinate, $\hbar$, and nothing else.</li>
+<li>The move. One coordinate, $\frac{h}{2\pi}$, and nothing else.</li>
 <li>The gauge equations. Yang–Mills with a source, Proca with a mass, and no running.</li>
 <li>The scalar equation. Nonlinear Klein–Gordon for the real $h$; Hamilton–Jacobi for the complex scalar, cited and not claimed.</li>
 <li>The fermion equation. Dirac unchanged, with the bilinears as velocity and spin.</li>
@@ -177,7 +177,7 @@ $$</p>
 <li>The Goldstones. Inside the longitudinal polarisations, and not remembered.</li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>Setting $\hbar\to0$ and moving nothing else turns the eight-line Lagrangian into the classical field equations of its sectors: Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, and the Dirac equation read as a classical spinning particle with $g=2$ exactly.</p>
+<p>Setting $h\to0$ and moving nothing else turns the eight-line Lagrangian into the classical field equations of its sectors: Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, and the Dirac equation read as a classical spinning particle with $g=2$ exactly.</p>
 <p>The corner is relativistic in full. It keeps Lorentz invariance, spin and its BMT precession, antiparticles, and every tree-level width. It loses every loop: the anomalous moment, the running, the vacuum polarisation, the Lamb shift, and the whole of $h\to\gamma\gamma$.</p>
 <p>Its error is $\alpha/\pi$ for the electroweak sector and $\alpha_s/\pi$ for the strong one, which makes it a $1\%$ theory and a $4\%$ theory rather than a single thing. That split is the reason the next two corners exist: the non-relativistic one keeps the loop and drops the antiparticle, and the low-energy one drops the heavy field and keeps everything else.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -199,7 +199,7 @@ $$</p>
 </tr>
 <tr>
 <td>tree level</td>
-<td>no loops, i.e. $\hbar\to0$ in the loop-order sense</td>
+<td>no loops, i.e. $h\to0$ in the loop-order sense</td>
 </tr>
 <tr>
 <td>$\alpha/\pi$</td>
@@ -211,7 +211,7 @@ $$</p>
 <ul>
 <li><a href="relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html">Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian</a>. The same corner for one carrier at a time, in the category's <em>Generalities</em>: why the cut falls on the amplitude's gradient, and why the ledger does not move.</li>
 <li><a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a>. The four requirements this article applies to itself.</li>
-<li><a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $\hbar\to0$ First, Then $v/c\to0$</a>. The next move, and the one where the order matters.</li>
+<li><a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$</a>. The next move, and the one where the order matters.</li>
 <li><a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a>. Why $g-2$ is the commutator of two corners.</li>
 <li><a href="the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html">The Dirac Equation in Biquaternionic Form</a>. The Gordon split and the non-relativistic limit, in the corpus's variables.</li>
 <li><a href="the-reverse-madelung-map-fluid-to-nonlinear-wave.html">The Reverse Madelung Map</a>. The amplitude–phase split used above for the complex scalar.</li>

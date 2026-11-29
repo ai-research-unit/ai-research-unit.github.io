@@ -78,11 +78,11 @@
 $$</p>
 <p><strong>Why this corner is not case 2.</strong> <a href="classical-relativity-the-corner-with-no-quanta.html">Classical Relativity</a> removes the loop and keeps every degree of freedom, so its scalar sector is a field equation. Here the loop is not the coordinate being moved: $1/N$ is, together with the gradient, and the result is not a field equation but a closed system for a finite number of hydrodynamic variables. The difference is that a field has infinitely many degrees of freedom and a fluid has five per point.</p>
 <h2 id="the-lagrangian-of-the-corner">The Lagrangian of the Corner</h2>
-<p><strong>The amplitude–phase split is exact; the corner's one deletion is the quantum potential.</strong> Substituting $\psi=\sqrt\rho\,e^{iS/\hbar}$ into the general Schrödinger-type row gives, identically and with no approximation,</p>
+<p><strong>The amplitude–phase split is exact; the corner's one deletion is the quantum potential.</strong> Substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general Schrödinger-type row gives, identically and with no approximation,</p>
 <p>$$
-\mathcal L=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{\hbar^2}{8m}\frac{(\nabla\rho)^2}{\rho},
+\mathcal L=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{h^{2}}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho},
 $$</p>
-<p><strong>and the corner deletes the second term, which is the quantum potential in its density form</strong>, $-\frac{\hbar^2}{2m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:</p>
+<p><strong>and the corner deletes the second term, which is the quantum potential in its density form</strong>, $-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:</p>
 <p>$$
 \mathcal L_{\mathrm{fluid}}=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho).
 $$</p>
@@ -95,13 +95,13 @@ $$</p>
 \qquad
 \mathbf u=\frac{\nabla S}{m},
 $$</p>
-<p>with the quantised circulation $\oint\mathbf u\cdot d\mathbf l=2\pi\hbar n/m$ the residue of the one thing deleted, kept as a boundary condition on the flow.</p>
+<p>with the quantised circulation $\oint\mathbf u\cdot d\mathbf l=h n/m$ the residue of the one thing deleted, kept as a boundary condition on the flow.</p>
 <h2 id="the-arrow">The Arrow</h2>
 <p><strong>Three steps, and the third one is the truncation.</strong></p>
-<p><strong>Step one: the amplitude–phase split.</strong> Write the wavefunction or the field as $\psi=\sqrt\rho\,e^{iS/\hbar}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.</p>
+<p><strong>Step one: the amplitude–phase split.</strong> Write the wavefunction or the field as $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.</p>
 <p><strong>Step two: the quantum potential.</strong> The real part of the equation produces</p>
 <p>$$
-u_\nu\partial_\nu u_\mu=\partial_\mu\Bigl(-\frac{\hbar^2}{2m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\Bigr),
+u_\nu\partial_\nu u_\mu=\partial_\mu\Bigl(-\frac{h^{2}}{8\pi^{2}m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\Bigr),
 $$</p>
 <p>which is Euler's equation with an extra pressure-like term — the quantum potential. It is the only term in the equation that is not a function of $\rho$ and $u$ alone through a local equation of state, and it is what makes the system quantum.</p>
 <p><strong>Step three: the gradient expansion.</strong> The quantum potential is $\mathcal{O}(\ell^2/L^2)$ where $\ell$ is the scale over which $\rho$ varies at the level of a wavelength and $L$ is the scale over which it varies macroscopically. Dropping it leaves Euler's equation for a perfect fluid, with the pressure supplied by the equation of state. That drop is the corner.</p>
@@ -141,7 +141,7 @@ $$</p>
 </tr>
 <tr>
 <td>the neglected quantum potential</td>
-<td>$\hbar^2\Box\sqrt\rho/(2m^2\sqrt\rho)$</td>
+<td>$\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/(2m^2\sqrt\rho)$</td>
 <td>zero by construction in the corner</td>
 </tr>
 </tbody>
@@ -180,7 +180,7 @@ $$</p>
 </tr>
 <tr>
 <td>quantum potential</td>
-<td>$-\hbar^2\Box\sqrt\rho/(2m^2\sqrt\rho)$, the term the corner drops</td>
+<td>$-\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/(2m^2\sqrt\rho)$, the term the corner drops</td>
 </tr>
 <tr>
 <td>$\ell/L$</td>
