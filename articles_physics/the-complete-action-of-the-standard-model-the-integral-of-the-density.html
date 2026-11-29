@@ -71,25 +71,32 @@
       <div class="article-body">
         <h1 id="the-complete-action-of-the-standard-model-the-integral-of-the-density"><strong>The Complete Action of the Standard Model: The Integral of the Density</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The question.</strong> <a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a> writes the broken-phase density once: eight lines, forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. <strong>What is added when that expression is integrated over spacetime, and in what sense does the result carry the dimension of action?</strong></p>
+<p><strong>The question.</strong> <a href="the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a> writes the broken-phase density once: eight lines, forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. <strong>What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?</strong></p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;S\equiv\int d^{4}x\;\mathcal L,\qquad [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]\;}
+\boxed{\;S\equiv\frac{1}{c}\int d^{4}r\;\mathcal L,\qquad [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]\;}
 $$</p>
-<p><strong>Three statements, and the article is their explanation.</strong> The integral is linear, so every count of the density survives it: the forty-nine rows, the fifty-three vertices, the twenty blocks and the nineteen parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is a volume times a time — so the product carries the dimension of $h$, the dimension of $\frac{h}{2\pi}$: the ratio $2\pi S/h$ is a pure number, and it is the same pure number as $S/(h/2\pi)$. And the integral is not a convenience: the action is the object that is varied, exponentiated and continued, while the density is only its integrand.</p>
+<p><strong>Three statements, and the article is their explanation.</strong> The integral is linear, so every count of the density survives it: the forty-nine rows, the fifty-three vertices, the twenty blocks and the nineteen parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is four lengths with the conversion $1/c$ beside them, a volume times a time — so the product carries the dimension of $h$, the dimension of $\frac{h}{2\pi}$: the ratio $2\pi S/h$ is a pure number, and it is the same pure number as $S/(h/2\pi)$. And the integral is not a convenience: the action is the object that is varied, exponentiated and continued, while the density is only its integrand.</p>
 <p><strong>Where the result sits.</strong> The action written here is $S_{\mathrm{SM}}$, the integral of the dimension-four truncation. It is the leading term of the SMEFT action and not the whole of it: the tower above dimension four adds integrals of higher-dimension operators, changes the value of $S$ and leaves its dimension alone. <strong>The word "complete" in the title has the same scope it has in the density article</strong> — complete at dimension four, in unitary gauge, for the broken-phase content — and it does not claim to be the full effective action.</p>
-<p><strong>What this article does not do.</strong> It does not re-derive the density, and it does not reproduce its row-by-row audit. It does not quantise the theory: the path integral is named only to say what the dimension is for. And it does not add gravity: the measure is $d^{4}x$ and not $\sqrt{|g|}\,d^{4}x$, and the frame version is <a href="minimal-coupling-and-the-total-action-with-the-standard-model.html">Minimal Coupling and the Total Action</a>.</p>
+<p><strong>What this article does not do.</strong> It does not re-derive the density, and it does not reproduce its row-by-row audit. It does not quantise the theory: the path integral is named only to say what the dimension is for. And it does not add gravity: the measure is $d^{4}r$ and not $\sqrt{|g|}\,d^{4}r$, and the frame version is <a href="minimal-coupling-and-the-total-action-with-the-standard-model.html">Minimal Coupling and the Total Action</a>.</p>
 <h2 id="conventions">Conventions</h2>
 <p><strong>Units.</strong> Time, length and mass are kept as three separate dimensions, $M$, $L$ and $T$, and neither $c$ nor $h$ is set to one: a shortcut that puts $h$ at $2\pi$ beside $c$ at one is not allowed in this corpus, and a dimension check made with it would be checking the shortcut rather than the density. The constant of action is written $\frac{h}{2\pi}$ and is never given a private name. The metric is the corpus's $(+,-,-,-)$ with the weights $\varepsilon=(1,-1,-1,-1)$, and every letter of the density is the density article's.</p>
-<p><strong>The measure.</strong> $d^{4}x=dt\,d^{3}x$ is the real four-volume element. The imaginary temporal component $X_t=iX_0$ is a convention on the components <em>inside</em> $\mathcal L$ and is not a factor in the measure; the integral is taken over real time.</p>
+<p><strong>The measure.</strong> $d^{4}r=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ is the product of the four coordinates of the material four-position</p>
+<p>$$
+\tilde R_\Phi=i r'_{t}\,e_t+\vec r_\Phi,
+\qquad
+\vec r_\Phi=r_x\vec e_x+r_y\vec e_y+r_z\vec e_z ,
+$$</p>
+<p>and each of the four is a length in metres. The vector part is pure and carries the arrow without the tilde, and it is the displacement accumulated along the world line, $\vec r_\Phi=\int\vec\beta\,dr'_{t}$ with $\vec\beta=\vec v/c$. <strong>The temporal coordinate is the length $r'_{t}=c\,t'$ and not the time</strong>, so the measure carries $L^{4}$ and the seconds enter once, in front, as $S=(1/c)\int d^{4}r\,\mathcal L$. The imaginary temporal slot $i r'_{t}$ is a convention on the components <em>inside</em> $\mathcal L$ and is not a factor in the measure: the measure multiplies four real lengths.</p>
 <p><strong>The superscript.</strong> $\mathcal L_{\mathrm{SM}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its dimension is an energy per volume.</p>
-<p><strong>The brackets.</strong> The bracket is read from what stands inside it: $[S]$ is the dimension of the action, $[d^{4}x]$ the dimension of the measure, and $[X]$ the dimension of a generic quantity $X$. The same bracket over a field is a functional, $S[\tilde{Ξ}]$, and the field is the generic field of the corpus, $\tilde{Ξ}$ for an algebra-valued one; the two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.</p>
+<p><strong>The brackets.</strong> The bracket is read from what stands inside it: $[S]$ is the dimension of the action, $[d^{4}r]$ the dimension of the measure, and $[X]$ the dimension of a generic quantity $X$. The same bracket over a field is a functional, $S[\tilde{Ξ}]$, and the field is the generic field of the corpus, $\tilde{Ξ}$ for an algebra-valued one; the two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.</p>
 <p><strong>The region.</strong> $S$ is written over a region $\Omega$ with boundary $\partial\Omega$. When the region is all of spacetime the boundary terms are assumed to fall off; when it is finite they are kept, and §<em>Boundary Terms, the Theta Angle and the Zero of the Action</em> says what they do.</p>
 <h2 id="the-expression">The Expression</h2>
 <p><strong>The action is one integral of the density, and it is written here once in full.</strong></p>
 <p>$$
-S_{\mathrm{SM}}=\int d^{4}x\;\mathcal L_{\mathrm{SM}}^{(4)} .
+S_{\mathrm{SM}}=\frac{1}{c}\int d^{4}r\;\mathcal L_{\mathrm{SM}}^{(4)} .
 $$</p>
+<p><strong>The measure is four lengths, and the conversion stands once.</strong> In the older writing $d^{4}x=dt\,d^{3}x=(dr'_{t}/c)\,d^{3}r=d^{4}r/c$, so the two displays are the same number: one counts a time and three lengths, the other counts four lengths and divides by $c$. <strong>The corpus integrates in $d^{4}r$</strong>, because $r'_{t}$ is the temporal coefficient of the element and the element keeps four lengths.</p>
 <p><strong>The integrand is the eight-line display of the density article, reproduced without a change of coefficient.</strong> The only differences are that the row numbers are not printed under the pieces and that the integral sign now stands in front.</p>
 <p>$$
 \begin{aligned}
@@ -173,26 +180,27 @@ $$</p>
 <p><strong>The line table is the density's, and the integral preserves it.</strong> A reader who counts on the action counts on the same eight lines; a reader who counts on the table counts on the same forty-nine rows. <strong>The fifty-three vertices are not fifty-three integrals</strong>: they sit inside the four curvatures of line 1, and the integral of a curvature squared is one integral whatever the number of vertices inside it.</p>
 <h2 id="the-dimension-of-the-integral">The Dimension of the Integral</h2>
 <p><strong>What the square brackets mean.</strong> $[X]$ is the dimension of $X$ and not its value. The dimension is named after the quantity, as $[x]=\text{length}$, and the naming is exact rather than metaphorical: action is a dimension in its own right, the one in which $h$ is quoted.</p>
-<p><strong>The two factors.</strong> The measure first: four integrations, three of them lengths and one of them a time, so</p>
+<p><strong>The three factors.</strong> The measure first, one factor per coordinate of $\tilde R_\Phi$ and each of them a length, so</p>
 <p>$$
-[d^{4}x]=[dt]\,[d^{3}x]=T\cdot L^{3}=L^{3}T .
+[d^{4}r]=[dr'_{t}]\,[dr_{x}]\,[dr_{y}]\,[dr_{z}]=L^{4},
 $$</p>
-<p>Then the density: an energy per unit volume, and an energy is a mass times a velocity squared, so</p>
+<p>and the speed of light is what turns the temporal length into a time, $[1/c]=TL^{-1}$. Then the density: an energy per unit volume, and an energy is a mass times a velocity squared, so</p>
 <p>$$
 [\mathcal L]=\frac{ML^{2}T^{-2}}{L^{3}}=ML^{-1}T^{-2}.
 $$</p>
 <p>Therefore</p>
 <p>$$
-[S]=[\mathcal L]\,[d^{4}x]=ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1},
+[S]=[1/c]\,[\mathcal L]\,[d^{4}r]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1},
 $$</p>
-<p>which is a joule-second: an energy times a time, a momentum times a length. <strong>The exponents add, and that is the whole of the dimension.</strong> The factor $L^{-1}$ of the density meets the $L^{3}$ of the measure and leaves $L^{2}$; the $T^{-2}$ of the density meets the $T$ of the measure and leaves $T^{-1}$; the mass is untouched, because the measure carries none. <strong>The number four appears twice</strong> — once as the dimension of spacetime and once in the length count inside the density, where three inverse lengths are divided out — and neither appearance is a parameter: no term of the density is multiplied by four.</p>
+<p>which is a joule-second: an energy times a time, a momentum times a length. <strong>The exponents add, and that is the whole of the dimension.</strong> The conversion and the measure together are $L^{4}\cdot TL^{-1}=L^{3}T$, a volume times a time — the four-volume of the older writing, $d^{4}r/c$ — and it meets the density as the four-volume did: the $L^{-1}$ of the density and the $L^{3}$ leave $L^{2}$, the $T^{-2}$ of the density and the $T$ leave $T^{-1}$, and the mass is untouched because neither factor carries one. <strong>The number four appears twice</strong> — once as the four coordinates of $\tilde R_\Phi$ and once in the length count inside the density, where three inverse lengths are divided out — and neither appearance is a parameter: no term of the density is multiplied by four.</p>
 <p><strong>The same identity in SI units.</strong> With the joule, the metre and the second,</p>
 <p>$$
 [\mathcal L]=\mathrm{J\,m^{-3}},\qquad
-[d^{4}x]=\mathrm{m^{3}\,s},\qquad
+[d^{4}r]=\mathrm{m^{4}},\qquad
+[1/c]=\mathrm{s\,m^{-1}},\qquad
 [S]=\mathrm{J\,s},
 $$</p>
-<p>and the joule-second is the unit in which both $h$ and $\frac{h}{2\pi}$ are quoted, differing by the $2\pi$ and by nothing else. <strong>The statement $[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]$ is an identity of dimensions and not a convention of units.</strong></p>
+<p>and the four-volume of the older writing is recovered as $\mathrm{m^{4}}\cdot\mathrm{s\,m^{-1}}=\mathrm{m^{3}\,s}$, one measure in two units, as $r'_{t}$ and $t'$ are one coordinate in two units. <strong>The joule-second is the unit</strong> in which both $h$ and $\frac{h}{2\pi}$ are quoted, differing by the $2\pi$ and by nothing else. <strong>The statement $[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]$ is an identity of dimensions and not a convention of units.</strong></p>
 <p><strong>The two constants of action differ by $2\pi$ and by nothing else.</strong> Both $h$ and $\frac{h}{2\pi}$ carry $ML^{2}T^{-1}$, so</p>
 <p>$$
 [S]=\left[h\right]=\left[\frac{h}{2\pi}\right],
@@ -230,7 +238,7 @@ $$</p>
 <h2 id="boundary-terms-the-theta-angle-and-the-zero-of-the-action">Boundary Terms, the Theta Angle and the Zero of the Action</h2>
 <p><strong>A total derivative integrates to a surface term.</strong> For any vector $V^\mu$,</p>
 <p>$$
-\int_{\Omega}d^{4}x\,\partial_\mu V^\mu=\oint_{\partial\Omega}d\Sigma_\mu\,V^\mu ,
+\frac{1}{c}\int_{\Omega}d^{4}r\,\partial_\mu V^\mu=\oint_{\partial\Omega}d\Sigma_\mu\,V^\mu ,
 $$</p>
 <p>so a term that is a total derivative contributes nothing to the equations of motion in the interior and contributes a boundary term to the action. The density's fourth census condition excludes such terms before the row count begins, and this is the reason: they add no piece to the physics of the interior. <strong>The action is where the exclusion becomes visible as a boundary condition rather than as a deletion.</strong></p>
 <p><strong>The one parameter that has no row is a property of the integral.</strong> The vacuum angle multiplies the topological density,</p>
@@ -238,20 +246,20 @@ $$</p>
 \mathcal L_\theta=\theta_{\mathrm{QCD}}\,\frac{g_s^{2}}{32\pi^{2}}
 \sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 $$</p>
-<p>and the density is a total derivative, $\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\partial_\mu K^\mu_a$. So it is absent as a row, exactly as the census says, and present as a parameter. <strong>But its integral need not vanish.</strong> On a finite-action configuration the integral of the topological density is an integer, the instanton number, so in the standard normalisation</p>
+<p>and the density is a total derivative, $\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\partial_\mu K^\mu_a$. So it is absent as a row, exactly as the census says, and present as a parameter. <strong>But its integral need not vanish.</strong> On a finite-action configuration the integral of the topological density is a count of quanta of action, the instanton number times $\frac{h}{2\pi}$, so in the standard normalisation</p>
 <p>$$
-\int_{\Omega}d^{4}x\;\frac{g_s^{2}}{32\pi^{2}}
-\sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=n,
+\frac{1}{c}\int_{\Omega}d^{4}r\;\frac{g_s^{2}}{32\pi^{2}}
+\sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\frac{h}{2\pi}\,n,
 \qquad
 S_\theta=\frac{h}{2\pi}\,\theta_{\mathrm{QCD}}\,n .
 $$</p>
 <p>The constant of action is carried explicitly, and the phase is $e^{2\pi iS_\theta/h}=e^{i\theta_{\mathrm{QCD}}n}$. The parameter is therefore an angle: $\theta_{\mathrm{QCD}}\to\theta_{\mathrm{QCD}}+2\pi$ multiplies the phase by $e^{2\pi i n}=1$ and changes nothing. <strong>This is the sharpest illustration of the difference between the density and the action.</strong> The density carries the parameter, the integral turns it into a topological integer, and only the action knows that the parameter is periodic. <a href="strong-field-the-non-perturbative-corner.html">Strong Field</a> is where the instanton weight and the angle are used, and <a href="what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html">What the List Omits</a> is where the omission from the row count is stated.</p>
-<p><strong>The zero of the action is not fixed by the density.</strong> Adding a constant $c$ to $\mathcal L$ changes the action by $c\,\mathrm{Vol}(\Omega)$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. <a href="minimal-coupling-and-the-total-action-with-the-standard-model.html">Minimal Coupling and the Total Action</a> gives the ledger of what the frame does and does not fix. <strong>So "the complete action" means complete at dimension four in the fields, and not complete in the zero.</strong></p>
+<p><strong>The zero of the action is not fixed by the density.</strong> Adding a constant $\Lambda$ to $\mathcal L$ changes the action by $\Lambda\int_{\Omega}d^{4}r/c$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. <a href="minimal-coupling-and-the-total-action-with-the-standard-model.html">Minimal Coupling and the Total Action</a> gives the ledger of what the frame does and does not fix. <strong>So "the complete action" means complete at dimension four in the fields, and not complete in the zero.</strong></p>
 <p><strong>Gauge fixing and ghosts.</strong> The density is written in unitary gauge and contains neither a fixing term nor a ghost. An action used in a path integral is usually written in a covariant gauge, with a fixing term $-\frac{1}{2\zeta}(\partial_\mu A_{a,\mu})^{2}$ and a ghost term $-\partial_\mu\bar c_a D_\mu c_a$. These are not rows of the physical density: they are the price of a gauge in which the propagator exists, and they cancel in the path integral. <strong>The choice of unitary gauge is available here and not above $M_{\mathrm{VR}}$</strong>, because a broken phase has a physical field basis and an unbroken one has none, which is why the PMEFT action carries a fixing and its ghosts and this one does not.</p>
 <h2 id="the-action-of-the-truncation-and-the-tower">The Action of the Truncation and the Tower</h2>
 <p><strong>$S_{\mathrm{SM}}$ is the leading term of an effective action and not the whole of it.</strong> The SMEFT action is</p>
 <p>$$
-S_{\mathrm{SMEFT}}=\int d^{4}x\left[\mathcal L_{\mathrm{SM}}^{(4)}
+S_{\mathrm{SMEFT}}=\frac{1}{c}\int d^{4}r\left[\mathcal L_{\mathrm{SM}}^{(4)}
 +\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal O_i^{(d)}\right].
 $$</p>
 <p><strong>The tower leaves the dimension of the action alone.</strong> An operator $\mathcal O_i^{(d)}$ has mass dimension $d$; its coefficient $C_i/\Lambda^{d-4}$ has dimension $4-d$; the product has dimension four, like every row of $\mathcal L_{\mathrm{SM}}^{(4)}$. So every term inside the bracket is a density of dimension four and the integral of each has the dimension of $h$. <strong>The tower changes the value of $S$, not its dimension.</strong> That is why the dimension of the action cannot be used to fix the cutoff: the cutoff is a scale inside a coefficient, and the coefficient is chosen to make the term dimension four.</p>
@@ -261,7 +269,7 @@ $$</p>
 \Gamma=S+\frac{h}{2\pi}\,\Gamma_1+\left(\frac{h}{2\pi}\right)^{2}\Gamma_2+\cdots,
 $$</p>
 <p>with $\Gamma_1$ dimensionless, so every term has the dimension of $h$. In a writing that sets $h$ at $2\pi$ the powers are absorbed into the loop counting and the statement is hidden; with the constant carried it is the statement that the loop expansion counts powers of the same unit that makes $S$ an action. <strong>So the dimension of the action is not decoration: it is the expansion parameter of the quantum theory, and the classical action is its zeroth term.</strong></p>
-<p><strong>The other actions of the corpus are the same construction.</strong> Above $M_{\mathrm{VR}}$, <a href="the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html">The $\mathrm{SU}(4)$ Action</a> integrates the PMEFT density, with the same $d^{4}x$ and the same dimension; the frame actions replace $d^{4}x$ by $\sqrt{|g|}\,d^{4}x$, which is dimensionless in the same way because $\sqrt{|g|}$ carries the Jacobian. <strong>What differs between them is the integrand and the measure, not the definition of $S$.</strong></p>
+<p><strong>The other actions of the corpus are the same construction.</strong> Above $M_{\mathrm{VR}}$, <a href="the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html">The $\mathrm{SU}(4)$ Action</a> integrates the PMEFT density, with the same $d^{4}r$ and the same dimension; the frame actions replace $d^{4}r$ by $\sqrt{|g|}\,d^{4}r$, which is dimensionless in the same way because $\sqrt{|g|}$ carries the Jacobian. <strong>What differs between them is the integrand and the measure, not the definition of $S$.</strong></p>
 <h2 id="what-the-integral-does-not-change">What the Integral Does Not Change</h2>
 <p><strong>Every count of the density is a count of the integrand, and the table says so line by line.</strong></p>
 <div class="table-scroll"><table>
@@ -317,37 +325,37 @@ $$</p>
 <td>linearity: one integral of the sum, or the sum of eight integrals</td>
 </tr>
 <tr>
-<td>spacetime measure</td>
+<td>measure</td>
 <td>—</td>
-<td>$1$ factor $d^{4}x$</td>
-<td>one integration over one region</td>
+<td>$1$ factor $d^{4}r/c$</td>
+<td>one integration over one region, four lengths divided by $c$</td>
 </tr>
 <tr>
 <td>dimension of each term</td>
 <td>$ML^{-1}T^{-2}$</td>
 <td>$ML^{2}T^{-1}$</td>
-<td>the measure multiplies the density by $L^{3}T$, which is the dimension of $h$</td>
+<td>the measure contributes $L^{4}$ and the conversion $TL^{-1}$, so $L^{3}T$, which is the dimension of $h$</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The one entry that changes is a dimension, and it changes by the measure.</strong> Everything that counts pieces is untouched; the only thing the integral does is multiply by $d^{4}x$ and sum, and the only consequence is that a density becomes an action, which is the density times $L^{3}T$.</p>
+<p><strong>The one entry that changes is a dimension, and it changes by the measure.</strong> Everything that counts pieces is untouched; the only thing the integral does is multiply by $d^{4}r/c$ and sum, and the only consequence is that a density becomes an action, which is the density times $L^{3}T$.</p>
 <p><strong>The row count is closed under integration.</strong> A closed list of forty-nine rows whose pieces are all dimension four integrates to a closed list of forty-nine integrals; there is no term of the action that is not the integral of a row or of a total derivative. <strong>A reader who wants to enumerate the action enumerates the density and writes an integral sign in front.</strong></p>
 <h2 id="five-checks">Five Checks</h2>
 <p><strong>1. The counting check.</strong> Forty-seven terms in the display, two Proca rows outside it, twenty blocks, fifty-three vertices, nineteen parameters. Integrate term by term, and the same five numbers come out. Any integration that changed one of them would have to add or remove a term, and linearity forbids both.</p>
-<p><strong>2. The dimensional check.</strong> $[\mathcal L]=ML^{-1}T^{-2}$ and $[d^{4}x]=L^{3}T$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. <strong>If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four</strong>, which is the same statement the census makes by counting.</p>
+<p><strong>2. The dimensional check.</strong> $[\mathcal L]=ML^{-1}T^{-2}$, $[d^{4}r]=L^{4}$ and $[1/c]=TL^{-1}$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. <strong>If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four</strong>, which is the same statement the census makes by counting.</p>
 <p><strong>3. The invariance check.</strong> A gauge transformation is a field redefinition at each point, and the density is a scalar under it. The integral of a scalar over a region with a fixed metric is a scalar, because the measure is invariant. <strong>Global symmetries integrate the same way</strong>: a total derivative of a current integrates to a surface term, and that is Noether's theorem read as a statement about the action.</p>
 <p><strong>4. The boundary check.</strong> Two densities that differ by $\partial_\mu V^\mu$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The theta angle is the case where the difference is a parameter rather than a nuisance.</p>
 <p><strong>5. The reproduction check.</strong> The action reproduces the density's own results: the eight-line display integrates to the Standard Model action whose Feynman rules are the fifty-three vertices, whose parameters are the nineteen, and whose zeroth-order term in the constant of action is the classical theory. <strong>The loop terms are the corrections, and they are ordered by the same unit that $S$ is measured in.</strong></p>
 <h2 id="summary">Summary</h2>
 <p><strong>The answer, once more.</strong></p>
 <p>$$
-S\equiv\int d^{4}x\,\mathcal L,
+S\equiv\frac{1}{c}\int d^{4}r\,\mathcal L,
 \qquad
 [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h],
 \qquad
-[\mathcal L]=ML^{-1}T^{-2},\quad[d^{4}x]=L^{3}T,\quad ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1}.
+[\mathcal L]=ML^{-1}T^{-2},\quad[d^{4}r]=L^{4},\quad[1/c]=TL^{-1},\quad ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1}.
 $$</p>
-<p><strong>The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, over one region.</strong> The counts belong to the density: forty-seven terms, fifty-three vertices, twenty blocks and nineteen parameters, with two Proca rows outside the display at dimension four in unitary gauge. <strong>The dimension belongs to the action</strong>: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. <strong>What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a row.</strong> The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no row and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.</p>
+<p><strong>The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region.</strong> The counts belong to the density: forty-seven terms, fifty-three vertices, twenty blocks and nineteen parameters, with two Proca rows outside the display at dimension four in unitary gauge. <strong>The dimension belongs to the action</strong>: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. <strong>What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a row.</strong> The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no row and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.</p>
 <p><strong>One sentence.</strong> The Standard Model's content is the density, and the Standard Model's physics is the action — the same forty-nine rows, raised to a phase by one integration.</p>
 <h2 id="notation">Notation</h2>
 <div class="table-scroll"><table>
@@ -360,7 +368,7 @@ $$</p>
 <tbody>
 <tr>
 <td>$S$</td>
-<td>the action, the integral of the density over a region $\Omega$</td>
+<td>the action, $\frac{1}{c}$ times the integral of the density over a region $\Omega$</td>
 </tr>
 <tr>
 <td>$S_{\mathrm{SM}}$</td>
@@ -379,8 +387,16 @@ $$</p>
 <td>the broken-phase density, dimension $ML^{-1}T^{-2}$</td>
 </tr>
 <tr>
-<td>$d^{4}x$</td>
-<td>the flat spacetime measure, $dt\,d^{3}x$, dimension $L^{3}T$</td>
+<td>$d^{4}r$</td>
+<td>the measure, $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, the four coordinates of $\tilde R_\Phi$, dimension $L^{4}$; the action carries $1/c$ beside it, and $d^{4}r/c$ is the four-volume of dimension $L^{3}T$</td>
+</tr>
+<tr>
+<td>$\tilde R_\Phi$</td>
+<td>the material four-position, $i r'_{t}\,e_t+\vec r_\Phi$, four lengths; $r'_{t}=c\,t'$ is the temporal coordinate</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>the local speed of light, $TL^{-1}$; the conversion between $r'_{t}$ and $t'$, and the factor in front of the integral</td>
 </tr>
 <tr>
 <td>$\Omega$, $\partial\Omega$</td>
@@ -392,7 +408,7 @@ $$</p>
 </tr>
 <tr>
 <td>$n$</td>
-<td>the instanton number, the integral of the topological density</td>
+<td>the instanton number, the integer that counts quanta of action in the integral of the topological density, $\frac{1}{c}\int d^{4}r\,\frac{g_s^{2}}{32\pi^{2}}\sum\varepsilon\varepsilon G\tilde G=\frac{h}{2\pi}n$</td>
 </tr>
 <tr>
 <td>$\Gamma$</td>
