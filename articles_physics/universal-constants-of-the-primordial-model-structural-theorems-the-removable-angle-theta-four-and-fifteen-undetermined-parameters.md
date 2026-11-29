@@ -180,7 +180,7 @@ $$
 | block | rows | constants | names |
 |---|---|---|---|
 | gauge | $1$ | $1$ | $g_{4}$ |
-| scalar mass | $4$, $5$ | $2$ | $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ |
+| scalar mass | $4$, $5$ | $2$ | $\mu_{\Xi}$, $\mu_{s}$ |
 | quartic | $6$–$9$ | $4$ | $\lambda_{1}$–$\lambda_{4}$ |
 | Yukawa | $10$, $11$ | the sector's own count, below | $y$, $y'$ |
 
@@ -264,7 +264,7 @@ and the companion article proves that the list is complete.
 |---|---|---|---|
 | structural | $\dim\mathfrak{su}(4)=15$; rank $3$; $15=3+3+9$ | theorems of the algebra; no coefficient, vacuum or convention moves them | they are not measurements |
 | redundancy | $\theta_{4}$ | nothing fixes it and no running moves it | a chiral rotation carries it to zero, because the sixteen are massless; $\bar\theta_{4}=0$ by $m=0$ |
-| parametric | $g_{4}$, $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$, $\lambda_{1}$–$\lambda_{4}$, $y$ | fixed features of the world if the theory is right | they run; the count is convention-dependent; none is derived |
+| parametric | $g_{4}$, $\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1}$–$\lambda_{4}$, $y$ | fixed features of the world if the theory is right | they run; the count is convention-dependent; none is derived |
 
 **The strongest entries are the theorems, and they are strongest in a sense a physicist may find unsatisfying: they are universal because they are not numbers about the world.** They are facts about $\mathfrak{su}(4)$.
 
@@ -325,7 +325,7 @@ The question was conditional, and the phase comes first. Above $M_{\mathrm{VR}}$
 | $g_{4}$, $\alpha_{4}$ | the one coupling and $\alpha_{4}=g_{4}^{2}/4\pi$ |
 | $b_{0}$ | the one-loop coefficient, $\tfrac{26}{3}=8.667$ |
 | $M_{X}$ | the matching scale, where $\alpha_{4}=\alpha_{s}$ |
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | the two scalar masses |
+| $\mu_{\Xi}$, $\mu_{s}$ | the two scalar masses |
 | $\lambda_{1}$–$\lambda_{4}$ | the four quartics; the fifth quartic is a declared zero |
 | $y$, $y'$ | the Yukawa matrices; eight real entries untied, two after the tie |
 | $\zeta$ | the gauge parameter; the sixteenth constant, and unphysical |

@@ -298,7 +298,7 @@ The two operators offered above are separated by the action of the stationary-ac
 Minimal coupling in the action means the replacement $\tilde\nabla_\Phi\to\tilde\nabla_{\mathrm{gco},\Phi}$ in $\mathcal{L}$. Take $\tilde\Xi=\xi e_t$. Because $e_t$ is central, only the diagonal terms survive the scalar part, and the Lagrangian becomes a sum over the four indices,
 
 $$
-\mathcal{L} = \sum_{\imath}\big(\partial_\imath\xi^{*}+\lambda\,A_\imath\,\xi^{*}\big)\big(\partial_\imath\xi+\lambda\,A_\imath\,\xi\big) + m_0^{2}\,\xi^{*}\xi,
+\mathcal{L} = \sum_{\imath}\big(\partial_{\imath}\xi^{*}+\lambda\,A_{\imath}\,\xi^{*}\big)\big(\partial_{\imath}\xi+\lambda\,A_{\imath}\,\xi\big) + m_0^{2}\,\xi^{*}\xi,
 \qquad \lambda:=i\kappa,\quad m_0:=2\pi\nu_m .
 $$
 

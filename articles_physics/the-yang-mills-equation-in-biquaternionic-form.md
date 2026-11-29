@@ -411,7 +411,7 @@ $$
 \qquad a \in \mathbb{C},
 $$
 
-with $\tilde{Ξ}_$ an arbitrary solution of the homogeneous scalar equation: a superposition of the retarded and advanced $\delta$-layers on the light cone carrying the exponential weight $\exp(i\theta_{\mathrm{spa}})$, the constant $a$ choosing the branch. The published form of the solution is $B = (\vec\nabla_{-} - \vec F)(\tilde{Ξ} * G) + B^0$, the homogeneous part $B^0$ being built from the same kernel and arbitrary biquaternionic fields. The weight is not decoration: the Fourier denominator is $(\vec\zeta + \vec F, \vec\zeta + \vec F) - \omega^2$, which is *linear* in the wave vector, and that is why the kernel is a $\delta$-layer on the cone rather than the Bessel-type kernel of the ordinary massive case.
+with $\tilde{Ξ}$ an arbitrary solution of the homogeneous scalar equation: a superposition of the retarded and advanced $\delta$-layers on the light cone carrying the exponential weight $\exp(i\theta_{\mathrm{spa}})$, the constant $a$ choosing the branch. The published form of the solution is $B = (\vec\nabla_{-} - \vec F)(\tilde{Ξ} * G) + B^0$, the homogeneous part $B^0$ being built from the same kernel and arbitrary biquaternionic fields. The weight is not decoration: the Fourier denominator is $(\vec\zeta + \vec F, \vec\zeta + \vec F) - \omega^2$, which is *linear* in the wave vector, and that is why the kernel is a $\delta$-layer on the cone rather than the Bessel-type kernel of the ordinary massive case.
 
 **The characteristic surface, by case.** The homogeneous equation $\vec\nabla_{+} B + \vec F\circ B = 0$ has plane-wave solutions supported on
 

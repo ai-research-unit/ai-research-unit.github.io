@@ -5,7 +5,7 @@
 **The claim.** Two pieces of the list give the vector fields their masses,
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2W_{+}_\mu W^{-\mu}-\tfrac12M_Z^2Z_\mu Z_\mu ,
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2W_{+,\mu} W^{-\mu}-\tfrac12M_Z^2Z_\mu Z_\mu ,
 $$
 
 and these two are the only rows of the forty-nine with no counterpart in the invariant enumeration of the unbroken theory. They are not added terms. They are what the scalar kinetic piece becomes when the scalar sits at its minimum, written in the gauge in which the Goldstones are zero.
@@ -25,10 +25,10 @@ $$
 **Written out.**
 
 $$
-\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W_{+}_\mu W^{-\mu}-\tfrac12\,M_Z^2\,Z_\mu Z_\mu .
+\mathcal{L}_{\mathrm{mass},V}=-M_W^2\,W_{+,\mu} W^{-\mu}-\tfrac12\,M_Z^2\,Z_\mu Z_\mu .
 $$
 
-**The factor of two is the reality of the neutral field.** $W_{+}_\mu W^{-\mu}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_\mu Z_\mu$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
+**The factor of two is the reality of the neutral field.** $W_{+,\mu} W^{-\mu}$ is the modulus squared of one complex field and carries a coefficient of one; $Z_\mu Z_\mu$ is the square of one real field and carries $\tfrac12$. The same factor appears in the kinetic pieces and in the propagators, and [The Higgs–Vector Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) shows how it is absorbed when the two $hVV$ couplings are written as $2M_V^2/v$.
 
 **Why the photon and the gluon have no such row.** Their masses are zero. A piece $M_\gamma^2A_\mu A_\mu$ would break the $U(1)_{\mathrm{em}}$ that the photon gauges, and a piece $M_g^2\sum_{a}\sum_{\mu}\varepsilon_{\mu}G_{a,\mu}G_{a,\mu}$ would break colour. The two zeros are the statement that the vacuum is neutral under both groups.
 
@@ -44,7 +44,7 @@ $$
 
 ## The Proca Equation and the Constraint
 
-**The variation.** Varying $W_{+}_\mu$ in the two pieces plus its kinetic piece gives
+**The variation.** Varying $W_{+,\mu}$ in the two pieces plus its kinetic piece gives
 
 $$
 \partial_\nu W^{+\nu\mu}+M_W^2W^{+\mu}=0 ,
@@ -84,7 +84,7 @@ $$
 
 ## Summary
 
-The two vector mass pieces are $-M_W^2W_{+}_\mu W^{-\mu}$ and $-\tfrac12M_Z^2Z_\mu Z_\mu$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
+The two vector mass pieces are $-M_W^2W_{+,\mu} W^{-\mu}$ and $-\tfrac12M_Z^2Z_\mu Z_\mu$. They are unitary-gauge images of the scalar kinetic term and not additions to the invariant Lagrangian, and their presence in the broken list does not contradict the statement that no gauge mass is an invariant term.
 
 The factor of two between them is the difference between a complex field and a real one, and it propagates into the $hVV$ couplings, the propagators and the polarisation sums.
 

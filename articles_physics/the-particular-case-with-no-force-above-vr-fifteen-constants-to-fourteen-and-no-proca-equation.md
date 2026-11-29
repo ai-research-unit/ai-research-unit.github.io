@@ -42,7 +42,7 @@ $$
 \mathcal{L}_{\mathrm{Weyl}}&={}\bar\xi\,\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}\Bigr)\xi
 &&\text{one prototype Weyl field}\\[2pt]
 \mathcal{L}_{\Xi}&={}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl(\partial_{\imath}\Xi\bigr)
--\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
+-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 -\sum_{k=1}^{4}\lambda_{k}\,\mathcal{O}_{k}(\Xi)
 &&6\ \text{constants}\\[2pt]
 \mathcal{L}_{Y}&={}\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}
@@ -54,7 +54,7 @@ $$
 \end{aligned}
 $$
 
-**Two inherited conventions, and the second one decides the trace mass, so it is computed here rather than asserted.** $\Xi_{0}$ in $\mathcal{L}_{Y}$ is the traceless part, $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, and $\mathcal{L}_{\Xi}$ carries $\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$ with **unit coefficient** — [the potential article](the-primordial-potential-one-symmetric-minimum-above-m-c.html)'s normalisation.
+**Two inherited conventions, and the second one decides the trace mass, so it is computed here rather than asserted.** $\Xi_{0}$ in $\mathcal{L}_{Y}$ is the traceless part, $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, and $\mathcal{L}_{\Xi}$ carries $\mu_{s}(\operatorname{tr}\Xi)^{2}$ with **unit coefficient** — [the potential article](the-primordial-potential-one-symmetric-minimum-above-m-c.html)'s normalisation.
 
 **The trace mass, in four lines.** Along $\Xi=c\,\mathbb 1$ the two monomials and the kinetic term are
 
@@ -71,12 +71,12 @@ $$
 so the quadratic potential, written in the canonical field, is
 
 $$
-\mu_{\Phi}^{2}\,4c^{2}+\mu_{2}^{2}\,16c^{2}
-=4c^{2}\bigl(\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)
-=\tfrac12\bigl(\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)\tau^{2}.
+\mu_{\Xi}\,4c^{2}+\mu_{s}\,16c^{2}
+=4c^{2}\bigl(\mu_{\Xi}+4\mu_{s}\bigr)
+=\tfrac12\bigl(\mu_{\Xi}+4\mu_{s}\bigr)\tau^{2}.
 $$
 
-**The eigenvalue is $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ and the four is $\operatorname{tr}\mathbb 1$** — the ratio $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=4$ on $\Xi\propto\mathbb 1$, which is the only place the number can come from. **A reader who divides by four twice, or who inserts a $\tfrac12$ the expression does not have, will find $\mu_{\Phi}^{2}+2\mu_{2}^{2}$ and be describing a different normalisation**; the check above is the whole of the argument, and $\tau$ is where the factor of two lives.
+**The eigenvalue is $\mu_{\Xi}+4\mu_{s}$ and the four is $\operatorname{tr}\mathbb 1$** — the ratio $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=4$ on $\Xi\propto\mathbb 1$, which is the only place the number can come from. **A reader who divides by four twice, or who inserts a $\tfrac12$ the expression does not have, will find $\mu_{\Xi}+2\mu_{s}$ and be describing a different normalisation**; the check above is the whole of the argument, and $\tau$ is where the factor of two lives.
 
 **This is the simplification, and it is a collapse rather than a deletion.** The eleven rows are still eleven structures, and the expression that carries them is now **two multiplicities, one matrix and one coupling**.
 
@@ -133,7 +133,7 @@ $$
 
 **A ray is needed when two constants are tied**, so that moving one drags another. **Above VR nothing is tied to $g_{4}$.**
 
-**The two masses $\mu_{\Phi}^{2}$ and $\mu_{2}^{2}$ are independent parameters of dimension two**, the four quartics and the eight Yukawa numbers are dimensionless and independent, and **no mass in the expression is built from the coupling**. There is no $v$ above VR: the vacuum is $\Xi=0$, and $v$ is a property of the condensate VR forms. **So one sets $g_{4}=0$ and stops**, and every mass and every potential coefficient is where it was, because none of them was $g_{4}$'s to give.
+**The two masses $\mu_{\Xi}$ and $\mu_{s}$ are independent parameters of dimension two**, the four quartics and the eight Yukawa numbers are dimensionless and independent, and **no mass in the expression is built from the coupling**. There is no $v$ above VR: the vacuum is $\Xi=0$, and $v$ is a property of the condensate VR forms. **So one sets $g_{4}=0$ and stops**, and every mass and every potential coefficient is where it was, because none of them was $g_{4}$'s to give.
 
 **Where a mass is built from a coupling the same move is a ray.** If $m=g\,v$ holds, then $g\to0$ at fixed $v$ sends the mass to zero, and holding the mass requires moving $v$ in step. **Above VR the identity $m=gv$ has no instance**, so the move is a point, and the case is reached in one step rather than along a path.
 
@@ -183,10 +183,10 @@ $$
 |---|---|---|---|
 | $1$ | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ for each $a$ | $15$ | $0$ |
 | $2$ | $i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} \partial_{\imath}\xi_{f}=0$ | $16$ | $0$ |
-| $3$–$5$ | $\bigl(\square+\mu_{\Phi}^{2}\bigr)$ on the traceless part | $15$ | $\mu_{\Phi}^{2}$ |
-| $3$–$5$ | $\bigl(\square+\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)$ on the trace | $1$ | $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ |
+| $3$–$5$ | $\bigl(\square+\mu_{\Xi}\bigr)$ on the traceless part | $15$ | $\mu_{\Xi}$ |
+| $3$–$5$ | $\bigl(\square+\mu_{\Xi}+4\mu_{s}\bigr)$ on the trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ |
 
-**The scalar split is the parent articles' and is unchanged by the value.** With $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ the minimum is at $\Xi=0$, the quadratic form is already diagonal in the trace and traceless parts, and the two eigenvalues are $\mu_{\Phi}^{2}$ fifteen times and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ once — [the two-masses article](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html).
+**The scalar split is the parent articles' and is unchanged by the value.** With $\mu_{\Xi}>0$ and $\mu_{s}>0$ the minimum is at $\Xi=0$, the quadratic form is already diagonal in the trace and traceless parts, and the two eigenvalues are $\mu_{\Xi}$ fifteen times and $\mu_{\Xi}+4\mu_{s}$ once — [the two-masses article](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html).
 
 **No vector mass appears, and the reason is invariance rather than choice.** A term $M^{2}\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is not invariant under a local $\mathrm{SU}(4)$: the transformation $A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\tfrac{i}{g_{4}}U\partial_{\imath}U^{\dagger}$ turns the quadratic form into something else. **That is why the parent expression prints no such row, and why the census refuses one before this article's move is made.** The fifteen connections are massless above VR at every value of $g_{4}$.
 
@@ -221,7 +221,7 @@ $$
 **The union check is the parent article's and it closes the same way.**
 
 $$
-\{\mu_{\Phi}^{2},\mu_{2}^{2}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=2+4+8=14 .
+\{\mu_{\Xi},\mu_{s}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=2+4+8=14 .
 $$
 
 **The two constants outside the eleven are the check that the move is a value and not a truncation.** A truncation would take the fixing with the curvatures and leave $\zeta$ with nothing to fix. **The fixing survives because there are still fifteen connections to fix**, and $\theta_{4}$ survives because an abelian $F\tilde F$ is still a parameter — though still a total derivative, and still multiplying no row.
@@ -243,7 +243,7 @@ $$
 3. $7=5+2$: five types carry $g_{4}$, two carry $\lambda$ and $y$.
 4. Eleven rows in, eleven rows out, because no coefficient is $g_{4}$ or $1/v$; the fixing and the ghost pair are auxiliary and lie outside the eleven either way.
 5. No vector mass at any $g_{4}$: $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\to A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$ under an abelian transformation, so the term is not invariant and the census refuses the row.
-6. Sixteen scalars, two masses: $15+1=16$, at $\mu_{\Phi}^{2}$ and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ — the four being $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=4$ on $\Xi\propto\mathbb 1$, with no $\tfrac12$ on $\mu_{2}^{2}$.
+6. Sixteen scalars, two masses: $15+1=16$, at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$ — the four being $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=4$ on $\Xi\propto\mathbb 1$, with no $\tfrac12$ on $\mu_{s}$.
 7. $\zeta$ and $\theta_{4}$ unchanged: a value moves no parameter that is not the value.
 8. The local symmetry acts on the connections only, as $[\mathrm{U}(1)]^{15}$; matter retains global $\mathrm{SU}(4)$ and no local action.
 9. The Yukawa determinant survives: $Z=[Z_{\mathrm{conn}}]^{15}\int\mathcal{D}\Xi\,e^{iS_{\Xi}}\det M(\Xi)$, so what factorises is the gauge sector and not the whole S-matrix.
@@ -281,7 +281,7 @@ $$
 | $g_{4}$ | the one gauge coupling; inside rows $1$, $2$, $3$; the only constant this case removes |
 | $F_{a,\imath\jmath}$ | the curvature; at $g_{4}=0$ its abelian part $\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}$ |
 | $D_{\imath}$ | the covariant derivative; at $g_{4}=0$ the ordinary derivative $\partial_{\imath}$ |
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | the two scalar masses; unchanged; fifteen at $\mu_{\Phi}^{2}$, the trace at $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ |
+| $\mu_{\Xi}$, $\mu_{s}$ | the two scalar masses; unchanged; fifteen at $\mu_{\Xi}$, the trace at $\mu_{\Xi}+4\mu_{s}$ |
 | $\lambda_{1}$–$\lambda_{4}$ | the four quartics; unchanged; the type $\Xi\Xi\Xi\Xi$ survives |
 | $y$, $y'$ | the two Yukawa matrices; unchanged; the type $\bar\xi\xi\Xi$ survives |
 | $\mathcal{L}_{\mathrm{gf}}$, $\mathcal{L}_{\theta_{4}}$ | auxiliary: the fixing and the angle, outside the eleven |

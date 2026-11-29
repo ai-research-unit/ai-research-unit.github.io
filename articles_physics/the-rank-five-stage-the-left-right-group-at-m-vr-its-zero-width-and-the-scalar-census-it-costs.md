@@ -393,10 +393,10 @@ $$
 $$
 V_{\min}=-\frac{\mu^{4}}{4(\lambda+\lambda')},
 \qquad\text{whereas the corpus's matrix depth is}\qquad
-V_{\min}=-\frac{\mu_{\Phi}^{4}}{4c},\ \ c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}.
+V_{\min}=-\frac{\mu_{\Xi}^{2}}{4c},\ \ c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}.
 $$
 
-**The two are different formulas with different parameters**, and the corpus's $c$ — the combination of $\lambda_{1}$ and $\lambda_{2}$ that the traceless hyperplane's stability requires — **has no counterpart**, because a $4\times2$ has no hyperplane $\operatorname{tr}\Xi=0$ to be stable on. **The traceless vacuum, which is the corpus's whole reason for the second quadratic coefficient $\mu_{2}^{2}$, is not expressible at all.**
+**The two are different formulas with different parameters**, and the corpus's $c$ — the combination of $\lambda_{1}$ and $\lambda_{2}$ that the traceless hyperplane's stability requires — **has no counterpart**, because a $4\times2$ has no hyperplane $\operatorname{tr}\Xi=0$ to be stable on. **The traceless vacuum, which is the corpus's whole reason for the second quadratic coefficient $\mu_{s}$, is not expressible at all.**
 
 **So option (a) is not a rebase and a renormalisation; it is a different theory.** It has a different residual group, a different heavy spectrum, a different mass formula and a different depth, and it does not have the traceless vacuum that three articles are built on. **This is why the article does not take it, and why the index must be a label.**
 

@@ -45,7 +45,7 @@ $$
 
 $$
 \bigl(\Box+m_h^2\bigr)h=-\frac{3m_h^2}{2v}h^2-\frac{m_h^2}{2v^2}h^3
-+\frac{2M_W^2}{v}W_{+}_\mu W^{-\mu}+\frac{2M_W^2}{v^2}h\,W_{+}W_{-}
++\frac{2M_W^2}{v}W_{+,\mu} W^{-\mu}+\frac{2M_W^2}{v^2}h\,W_{+}W_{-}
 +\frac{M_Z^2}{v}Z^2+\frac{M_Z^2}{v^2}h\,Z^2
 -\sum_f\frac{m_f}{v}\bar{\tilde\Xi}_f\tilde\Xi_f .
 $$

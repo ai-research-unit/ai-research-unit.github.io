@@ -328,7 +328,7 @@ $$
 
 Examples are the Klein four group $V_4 = C_2 \times C_2$, and the Chinese remainder isomorphism $\mathbb{Z}/mn\mathbb{Z} \cong \mathbb{Z}/m\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$ when $\gcd(m, n) = 1$, in particular $\mathbb{Z}/6\mathbb{Z} \cong C_2 \times C_3$.
 
-The direct product cannot produce a nonabelian group from abelian factors. The **semidirect product** repairs this: given groups $N$, $H$ and a homomorphism $\digamma_{\mathrm{map}} : H \to \operatorname{Aut}(N)$, the group $N \rtimes_\digamma_{\mathrm{map}} H$ has underlying set $N \times H$ and operation
+The direct product cannot produce a nonabelian group from abelian factors. The **semidirect product** repairs this: given groups $N$, $H$ and a homomorphism $\digamma_{\mathrm{map}} : H \to \operatorname{Aut}(N)$, the group $N \rtimes_{\digamma_{\mathrm{map}}} H$ has underlying set $N \times H$ and operation
 
 $$
 (n_1, h_1)(n_2, h_2) = (n_1 \, \digamma_{\mathrm{map}}(h_1)(n_2), \, h_1 h_2).

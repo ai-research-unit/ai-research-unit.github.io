@@ -35,7 +35,7 @@ $$
 \qquad
 \sum_{\alpha,\beta}m_{\alpha\beta}\,\bar\xi_{\alpha}\xi_{\beta},
 \qquad
-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}.
+\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}.
 $$
 
 **The first is written and destroyed, the second is written and set to zero, the third is written and kept.** That is the whole content of the table, and the three following sections give the warrant for each verdict.
@@ -96,7 +96,7 @@ $$
 
 **Neither is excluded by anything.** No symmetry destroys them, no gauge shift touches them, and no locality obstruction arises: a Lorentz scalar has a legitimate quadratic term at every order. **This is the one sector of the three where the mass is neither forbidden nor declined but simply there.**
 
-**And the two masses are not arbitrary in their shape.** With $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ the minimum of the potential sits at $\Xi=0$, the group is exact there, and every component is massive. **That is the definition of the phase: the scalar is massive and its vacuum is zero.** A symmetry that would protect the scalar mass would have to be a shift symmetry, and the phase declares none.
+**And the two masses are not arbitrary in their shape.** With $\mu_{\Xi}>0$ and $\mu_{s}>0$ the minimum of the potential sits at $\Xi=0$, the group is exact there, and every component is massive. **That is the definition of the phase: the scalar is massive and its vacuum is zero.** A symmetry that would protect the scalar mass would have to be a shift symmetry, and the phase declares none.
 
 ## The Sixteen, Listed
 
@@ -104,12 +104,12 @@ $$
 
 | entries | field | mass squared |
 | --- | --- | --- |
-| $1$–$15$ | $\chi_{a}$, the traceless part $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ | $\mu_{\Phi}^{2}$ |
-| $16$ | $\tau=\operatorname{tr}\Xi/\sqrt2$, the trace | $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ |
+| $1$–$15$ | $\chi_{a}$, the traceless part $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ | $\mu_{\Xi}$ |
+| $16$ | $\tau=\operatorname{tr}\Xi/\sqrt2$, the trace | $\mu_{\Xi}+4\mu_{s}$ |
 
 **The fifteen are degenerate and the degeneracy is the group's.** Fifteen directions at one number is what a single invariant of degree two means; a split of the fifteen would need a second quadratic invariant, and there is none. **So the entry "$\chi_{1}$ to $\chi_{15}$" is one number repeated, not fifteen numbers.**
 
-**The sixteen is a block and a field.** The trace is one real component, and its mass is split away by $4\mu_{2}^{2}$, where the four is $\operatorname{tr}\mathbb 1$. **The canonical trace field is $\tau=\operatorname{tr}\Xi/\sqrt2$ and not $\operatorname{tr}\Xi$**, because the kinetic term is $\operatorname{tr}(\partial\Xi)^{2}=\tfrac14(\partial\operatorname{tr}\Xi)^{2}$; in the unnormalised coordinate the Hessian is half the physical mass.
+**The sixteen is a block and a field.** The trace is one real component, and its mass is split away by $4\mu_{s}$, where the four is $\operatorname{tr}\mathbb 1$. **The canonical trace field is $\tau=\operatorname{tr}\Xi/\sqrt2$ and not $\operatorname{tr}\Xi$**, because the kinetic term is $\operatorname{tr}(\partial\Xi)^{2}=\tfrac14(\partial\operatorname{tr}\Xi)^{2}$; in the unnormalised coordinate the Hessian is half the physical mass.
 
 **Two masses are the whole of the scalar sector's dimensionful content.** Along with the one coupling they are the phase's only constants with a dimension, and every other number in the block is a ratio of these or a count.
 
@@ -118,14 +118,14 @@ $$
 **Both are parameters and neither has a value.** What the corpus fixes about them is their number, their independence and their physical content.
 
 $$
-[\mu_{\Phi}^{2}]=[\mu_{2}^{2}]=2,
+[\mu_{\Xi}]=[\mu_{s}]=2,
 \qquad
-m_{1}^{2}=\mu_{\Phi}^{2},
+m_{1}^{2}=\mu_{\Xi},
 \qquad
-m_{2}^{2}=\mu_{\Phi}^{2}+4\mu_{2}^{2}.
+m_{2}^{2}=\mu_{\Xi}+4\mu_{s}.
 $$
 
-**Two numbers reduce to one scale and one ratio.** Writing $\rho=\mu_{2}^{2}/\mu_{\Phi}^{2}$,
+**Two numbers reduce to one scale and one ratio.** Writing $\rho=\mu_{s}/\mu_{\Xi}$,
 
 $$
 m_{2}=m_{1}\sqrt{1+4\rho},
@@ -133,7 +133,7 @@ $$
 
 **so the second mass is fixed by the first and one dimensionless number.** No field redefinition removes $\rho$: a canonical rescaling moves both masses together and leaves the ratio alone.
 
-**And the ordering is a theorem.** Since $\mu_{2}^{2}>0$ in the phase, $\rho>0$ and
+**And the ordering is a theorem.** Since $\mu_{s}>0$ in the phase, $\rho>0$ and
 
 $$
 m_{2}>m_{1},
@@ -141,7 +141,7 @@ $$
 
 **so the singlet is strictly heavier than the multiplet.** The inequality is not an accident of a fit; it is the sign of one coefficient in the region that defines the phase.
 
-**What the two numbers are not.** They are not $m_{h}$, which is a symbol of a different phase, and they are not vacuum expectations: $\mu_{\Phi}$ is a mass parameter and not $v$. **A phase with $\mu_{\Phi}^{2}>0$ has no condensate at all**, which is why the number is a mass of a field whose expectation value is zero.
+**What the two numbers are not.** They are not $m_{h}$, which is a symbol of a different phase, and they are not vacuum expectations: $\mu_{\Xi}$ is a coefficient and not $v$. **A phase with $\mu_{\Xi}>0$ has no condensate at all**, which is why the number is a mass of a field whose expectation value is zero.
 
 ## An Order of Magnitude, Read at the Bound
 
@@ -155,9 +155,9 @@ $$
 
 **one-sided: a lower bound and never an upper one.** Nothing in the corpus forbids the scale from being larger, and nothing forbids the scalar from being lighter than the scale.
 
-**The assumption.** Take $\mu_{\Phi}$ of the order of the only scale the phase has, $\mu_{\Phi}\simeq M_{\mathrm{VR}}$. **A scalar much lighter than that scale would itself be a tuning the corpus does not make** — a second, unexplained hierarchy inside a phase that has one scale. The assumption is therefore an Occam reading and not a result.
+**The assumption.** Take the mass $m_{1}$ of the order of the only scale the phase has, $m_{1}\simeq M_{\mathrm{VR}}/c^{2}$. **A scalar much lighter than that scale would itself be a tuning the corpus does not make** — a second, unexplained hierarchy inside a phase that has one scale. The assumption is therefore an Occam reading and not a result.
 
-**The arithmetic.** With $\mu_{\Phi}$ read as an energy, the mass is $\mu_{\Phi}/c^{2}$, and at the bound
+**The arithmetic.** With $m_{1}\simeq M_{\mathrm{VR}}/c^{2}$ and $M_{\mathrm{VR}}$ at its bound,
 
 $$
 m_{1}\simeq\frac{4.0\times10^{-5}\ \mathrm{J}}{c^{2}}=4.5\times10^{-22}\ \mathrm{kg}.
@@ -184,7 +184,7 @@ $$
 **Three caveats, and each of them is the reason the estimate is not a prediction.**
 
 - **The scale is a bound.** A larger $M_{\mathrm{VR}}$ scales $m_{1}$ up in proportion; the numbers above are the smallest the reading allows.
-- **The scalar may be lighter.** Nothing forbids $\mu_{\Phi}\ll M_{\mathrm{VR}}$; the corpus simply does not make the tuning, and a lighter scalar is a choice available to the model and not a prediction of it.
+- **The scalar may be lighter.** Nothing forbids $m_{1}\ll M_{\mathrm{VR}}/c^{2}$; the corpus simply does not make the tuning, and a lighter scalar is a choice available to the model and not a prediction of it.
 - **The second mass is the first times $\sqrt{1+4\rho}$.** If $\rho$ is of order one, $m_{2}$ is within a factor of a few of $m_{1}$ and the table above describes both; if $\rho\gg1$, the singlet is the heavier of the two by the square root of $\rho$.
 
 ## What This Does Not Say
@@ -195,7 +195,7 @@ $$
 
 **It does not say the sixteen decay.** The corpus declares the potential even under $\Xi\to-\Xi$, which removes the three cubic monomials and the fifth quartic, so no vertex carries an odd number of scalars in the truncation the corpus writes. **The scalars of this phase therefore do not decay into one another**, and that is a statement about the declared potential and not about a computed lifetime.
 
-**And it does not say the masses are natural.** The hierarchy question of this phase is the same as in any theory with a fundamental scalar: nothing protects $\mu_{\Phi}$ from corrections at the scale of the theory. **The corpus does not claim a solution, and this article does not invent one.**
+**And it does not say the masses are natural.** The hierarchy question of this phase is the same as in any theory with a fundamental scalar: nothing protects $\mu_{\Xi}$ from corrections at the scale of the theory. **The corpus does not claim a solution, and this article does not invent one.**
 
 ## Checks
 
@@ -208,7 +208,7 @@ $$
 7. The invariant ring. Exactly two quadratic monomials, $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$.
 8. The mass splitting. On $\Xi=c\mathbb 1$, $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=(4c)^{2}/(4c^{2})=4=\operatorname{tr}\mathbb 1$.
 9. The canonical trace field. $\operatorname{tr}(\partial\Xi)^{2}=\tfrac14(\partial\operatorname{tr}\Xi)^{2}$, so $\tau=\operatorname{tr}\Xi/\sqrt2$.
-10. The ratio form. $m_{2}^{2}=\mu_{\Phi}^{2}+4\mu_{2}^{2}=m_{1}^{2}(1+4\rho)$ with $\rho=\mu_{2}^{2}/\mu_{\Phi}^{2}$; $\rho>0$ gives $m_{2}>m_{1}$.
+10. The ratio form. $m_{2}^{2}=\mu_{\Xi}+4\mu_{s}=m_{1}^{2}(1+4\rho)$ with $\rho=\mu_{s}/\mu_{\Xi}$; $\rho>0$ gives $m_{2}>m_{1}$.
 11. The bound. $4.0\times10^{-5}\ \mathrm{J}$, one-sided.
 12. The mass at the bound. $4.0\times10^{-5}\ \mathrm{J}$ divided by $c^{2}$ gives $4.5\times10^{-22}\ \mathrm{kg}$.
 13. The ratios. $4.5\times10^{-22}\ \mathrm{kg}$ over the proton mass $1.67\times10^{-27}\ \mathrm{kg}$ is $2.7\times10^{5}$; over the electron mass $9.11\times10^{-31}\ \mathrm{kg}$ is $4.9\times10^{8}$; over $3.08\times10^{-25}\ \mathrm{kg}$ is $1.4\times10^{3}$.
@@ -219,7 +219,7 @@ $$
 
 **Three sectors, three kinds of answer.** The fifteen connections are massless because a mass term for a connection is not gauge invariant: a theorem. The sixteen Weyl fields are massless because two masses are set to zero: a choice the group permits and does not protect. The sixteen scalars are massive because two quadratic invariants exist and nothing excludes them: a parameter.
 
-**The scalar's two masses are one number repeated fifteen times and one number of its own.** The fifteen traceless directions sit at $\mu_{\Phi}^{2}$ by the group's degeneracy; the trace sits at $\mu_{\Phi}^{2}+4\mu_{2}^{2}$, with the four equal to $\operatorname{tr}\mathbb 1$. Two numbers, one ratio $\rho=\mu_{2}^{2}/\mu_{\Phi}^{2}$, and $m_{2}>m_{1}$ by $\rho>0$.
+**The scalar's two masses are one number repeated fifteen times and one number of its own.** The fifteen traceless directions sit at $\mu_{\Xi}$ by the group's degeneracy; the trace sits at $\mu_{\Xi}+4\mu_{s}$, with the four equal to $\operatorname{tr}\mathbb 1$. Two numbers, one ratio $\rho=\mu_{s}/\mu_{\Xi}$, and $m_{2}>m_{1}$ by $\rho>0$.
 
 **No number in this article is predicted.** The two constants are free, the scale is bounded below and not fixed, and the one mass printed is arithmetic read at that bound: $4.5\times10^{-22}\ \mathrm{kg}$ if the scalar sits at $4.0\times10^{-5}\ \mathrm{J}$, with a Compton wavelength of $5.0\times10^{-21}\ \mathrm{m}$ and a ratio to the proton of $2.7\times10^{5}$.
 
@@ -232,9 +232,9 @@ $$
 | $\Xi$, $\Xi_{0}$ | the Hermitian scalar; $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, the traceless part |
 | $s$, $\tau$ | $s=\operatorname{tr}\Xi$; $\tau=s/\sqrt2$, the canonical trace field |
 | $\chi_{a}$ | the fifteen components of $\Xi_{0}=\chi_{a}t_{a}$ |
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | the two scalar masses squared, both positive in the phase |
-| $\rho$ | $\mu_{2}^{2}/\mu_{\Phi}^{2}$, the phase's one dimensionless scalar number |
-| $m_{1}$, $m_{2}$ | $\mu_{\Phi}/c^{2}$ and $\sqrt{\mu_{\Phi}^{2}+4\mu_{2}^{2}}/c^{2}$ |
+| $\mu_{\Xi}$, $\mu_{s}$ | the two mass-squared coefficients, both positive in the phase |
+| $\rho$ | $\mu_{s}/\mu_{\Xi}$, the phase's one dimensionless scalar number |
+| $m_{1}$, $m_{2}$ | the masses with $m_{1}^{2}c^{4}=\mu_{\Xi}$ and $m_{2}^{2}c^{4}=\mu_{\Xi}+4\mu_{s}$ |
 | $m_{\alpha\beta}$ | the fermion mass matrix in the copy index, set to zero; two singular values |
 | $M_{\mathrm{VR}}$ | the restructuring scale, bounded below, not fixed |
 
@@ -245,5 +245,5 @@ $$
 - [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why the fermion zero is a choice and the vector zero is a theorem.
 - [The Scalar's Two Indices](the-scalars-two-indices-and-the-count-sixteen.html). Why the scalar is a matrix, and why the count is sixteen.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The minimum at the origin and the region that defines the phase.
-- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). $\mu_{\Phi}^{2}$ and $\mu_{2}^{2}$ as rows $4$ and $5$ of the fifteen.
+- [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). $\mu_{\Xi}$ and $\mu_{s}$ as rows $4$ and $5$ of the fifteen.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The flavour bound on the restructuring scale that the estimate uses.

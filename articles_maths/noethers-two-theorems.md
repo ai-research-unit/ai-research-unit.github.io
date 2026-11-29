@@ -129,7 +129,7 @@ $$
 \sum_\mu\partial/\partial x_\mu j_\mu = i\bigl(\digamma_{\mathrm{map}}\,\Box_\Phi\digamma_{\mathrm{map}}^* - \bar{\digamma_{\mathrm{map}}}\Box_\Phi\digamma_{\mathrm{map}}\bigr),
 $$
 
-which is precisely $-E_\digamma_{\mathrm{map}}\zeta_\digamma_{\mathrm{map}} - E_{\bar{\digamma_{\mathrm{map}}}}\zeta_{\bar\digamma_{\mathrm{map}}}$ and therefore vanishes on shell. The identity was checked on a superposition of two on-shell exponential solutions of null four-vector, where the divergence is $2.2\times10^{-13}$. This current is the ancestor of the conserved four-vector current of a complex field, and the corpus's *Noether's Theorem in Biquaternionic Form* carries its biquaternion image, the material-sector current $\tilde{J}$.
+which is precisely $-E_{\digamma_{\mathrm{map}}}\zeta_{\digamma_{\mathrm{map}}} - E_{\bar{\digamma_{\mathrm{map}}}}\zeta_{\bar\digamma_{\mathrm{map}}}$ and therefore vanishes on shell. The identity was checked on a superposition of two on-shell exponential solutions of null four-vector, where the divergence is $2.2\times10^{-13}$. This current is the ancestor of the conserved four-vector current of a complex field, and the corpus's *Noether's Theorem in Biquaternionic Form* carries its biquaternion image, the material-sector current $\tilde{J}$.
 
 ## The Second Theorem
 

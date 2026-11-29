@@ -466,7 +466,7 @@ The distance to the electroweak case is exactly three items. Stated as a list, b
 
 | Item | Framework | Standard Model |
 |---|---|---|
-| the symmetry group | central $\mathrm{U}(1)$, or $SU(2)$ from $\mathbb{B}_\omicron_{\mathrm{hgs}}$ | $SU(2)_L\times\mathrm{U}(1)_Y$ |
+| the symmetry group | central $\mathrm{U}(1)$, or $SU(2)$ from $\mathbb{B}_{\omicron_{\mathrm{hgs}}}$ | $SU(2)_L\times\mathrm{U}(1)_Y$ |
 | the scalar's representation | the centre, a singlet of $SU(2)$ | a doublet, charged under both factors |
 | the scalar's hypercharge | one central charge, vector-like | $\tfrac12$, chiral |
 

@@ -137,7 +137,7 @@ $$
 = 0 .
 $$
 
-**The index pattern.** The three terms are the cyclic rotations of the triple $(k,\imath,\jmath)$: the derivative carries the first index of the rotation and the form pair carries the remaining two, in order. So $(k,\imath,\jmath)$ gives $D_kF_{\imath\jmath}$, the rotation $(\imath,\jmath,k)$ gives $D_\imath F_{\jmath k}$, and $(\jmath,k,\imath)$ gives $D_\jmath F_{k\imath}$. Equivalently $D_{[k}F_{\imath\jmath]}=0$: the standard $D_{[\lambda}F_{\mu\nu]}=0$ with $\lambda=k$, $\mu=\imath$, $\nu=\jmath$, antisymmetrised over all three. The order is part of the statement: the sum $D_k F_{\imath\jmath}+D_\imath F_{k\jmath}+D_\jmath F_{\imath k}$, in which the second and third pairs are not the cyclic rotations, is generically nonzero, and was checked as a negative control. Because the cyclic sum is totally antisymmetric in the three indices, contraction with the antisymmetric symbol gives the compact form
+**The index pattern.** The three terms are the cyclic rotations of the triple $(k,\imath,\jmath)$: the derivative carries the first index of the rotation and the form pair carries the remaining two, in order. So $(k,\imath,\jmath)$ gives $D_kF_{\imath\jmath}$, the rotation $(\imath,\jmath,k)$ gives $D_{\imath} F_{\jmath k}$, and $(\jmath,k,\imath)$ gives $D_{\jmath} F_{k\imath}$. Equivalently $D_{[k}F_{\imath\jmath]}=0$: the standard $D_{[\lambda}F_{\mu\nu]}=0$ with $\lambda=k$, $\mu=\imath$, $\nu=\jmath$, antisymmetrised over all three. The order is part of the statement: the sum $D_k F_{\imath\jmath}+D_{\imath} F_{k\jmath}+D_{\jmath} F_{\imath k}$, in which the second and third pairs are not the cyclic rotations, is generically nonzero, and was checked as a negative control. Because the cyclic sum is totally antisymmetric in the three indices, contraction with the antisymmetric symbol gives the compact form
 
 $$
 \sum_{k,\imath,\jmath,\rho}\varepsilon_{k}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\rho}\varepsilon_{k\imath\jmath\rho}\,D_{k} F_{\imath\jmath} = 0
@@ -162,7 +162,7 @@ $$
 [D_k,[D_{\imath},D_{\jmath}]] + [D_{\imath},[D_{\jmath},D_k]] + [D_{\jmath},[D_k,D_{\imath}]] = 0 .
 $$
 
-The distinctness is not decoration. With $X=Y=D_{\imath}$ and $Z=D_{\jmath}$ the identity collapses to $0=0$ — the third term vanishes because $[D_\imath,D_\imath]=0$, and the first two are negatives of each other — and substituting the curvature identity into it returns $i\kappa(D_\imath F_{\imath\jmath}-D_\imath F_{\jmath\imath})=0$, which is the antisymmetry of $F$ over again and not the Bianchi identity. A repeated index produces a tautology.
+The distinctness is not decoration. With $X=Y=D_{\imath}$ and $Z=D_{\jmath}$ the identity collapses to $0=0$ — the third term vanishes because $[D_{\imath},D_{\imath}]=0$, and the first two are negatives of each other — and substituting the curvature identity into it returns $i\kappa(D_{\imath} F_{\imath\jmath}-D_{\imath} F_{\jmath\imath})=0$, which is the antisymmetry of $F$ over again and not the Bianchi identity. A repeated index produces a tautology.
 
 Now substitute, term by term:
 
@@ -199,13 +199,13 @@ $$
 $$
 is exact for arbitrary operators. It uses only associativity of operator composition; it does not use the compactness, the reality, or even the Lie-algebra character of the connection components. Given the curvature identity, it produces the Bianchi identity with no further input.
 
-**Algebra level.** The coordinate route to the same identity differentiates $F$ and applies $D_{\imath}$. Its terms group into three classes, and each class is killed by a different mechanism. Writing only the cyclic sum $D_k F_{\imath\jmath}+D_\imath F_{\jmath k}+D_\jmath F_{k\imath}$, the classes are:
+**Algebra level.** The coordinate route to the same identity differentiates $F$ and applies $D_{\imath}$. Its terms group into three classes, and each class is killed by a different mechanism. Writing only the cyclic sum $D_k F_{\imath\jmath}+D_{\imath} F_{\jmath k}+D_{\jmath} F_{k\imath}$, the classes are:
 
 - the **second-derivative terms** $\partial^2/\partial R_{k}\partial R_{\imath}\,\mathcal{A}_{\jmath} - \partial^2/\partial R_{k}\partial R_{\jmath}\,\mathcal{A}_{\imath} + \text{cyclic}$, which vanish because partial derivatives commute;
 - the **derivative-of-commutator terms** $\partial/\partial R_{k}[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}] + \text{cyclic}$ together with $[\mathcal{A}_{k},\partial/\partial R_{\imath}\,\mathcal{A}_{\jmath}-\partial/\partial R_{\jmath}\,\mathcal{A}_{\imath}] + \text{cyclic}$, which cancel in pairs by the Leibniz rule for the bracket — the derivative of a bracket is the sum of the brackets of the derivatives;
 - the **nested commutators** $[\mathcal{A}_{k},[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]] + \text{cyclic}$, which vanish by the **algebra Jacobi identity**
 $$
-[\mathcal{A}_k,[\mathcal{A}_\imath,\mathcal{A}_\jmath]] + [\mathcal{A}_\imath,[\mathcal{A}_\jmath,\mathcal{A}_k]] + [\mathcal{A}_\jmath,[\mathcal{A}_k,\mathcal{A}_\imath]] = 0 .
+[\mathcal{A}_k,[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]] + [\mathcal{A}_{\imath},[\mathcal{A}_{\jmath},\mathcal{A}_k]] + [\mathcal{A}_{\jmath},[\mathcal{A}_k,\mathcal{A}_{\imath}]] = 0 .
 $$
 
 These three classes were separated and each was verified to vanish on generic connections, with the reconstruction of the full cyclic sum from them checked as well. The algebraic Jacobi identity is the statement, in *Lie Algebras: A General Introduction*, that makes the adjoint action $\mathrm{ad}_{q_x} = [q_x,\cdot]$ a derivation of the bracket,
@@ -301,7 +301,7 @@ $$
 \boxed{\;D_{k} F_{\imath\jmath} + D_{\imath} F_{\jmath k} + D_{\jmath} F_{k\imath} = 0\;},
 $$
 
-on three distinct indices, the cyclic order as displayed — $D_{[k}F_{\imath\jmath]}=0$ — and equivalently $\sum_{k,\imath,\jmath,\rho}\varepsilon_{k}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\rho}\varepsilon_{k\imath\jmath\rho}D_{k}F_{\imath\jmath}=0$, one equation for each $\rho$. It is the **operator Jacobi identity** with the curvature identity substituted into it: $[D_k,[D_\imath,D_\jmath]]+[D_\imath,[D_\jmath,D_k]]+[D_\jmath,[D_k,D_\imath]]=0$ becomes $i\kappa(D_kF_{\imath\jmath}+D_\imath F_{\jmath k}+D_\jmath F_{k\imath})=0$. In the coordinate proof a second, algebraic Jacobi identity $[\mathcal{A}_k,[\mathcal{A}_\imath,\mathcal{A}_\jmath]]+\text{cyclic}=0$ kills the nested-commutator terms, via the derivation property of the adjoint action. Both identities are exact and were verified on $\mathfrak{su}(2)$; the abelian case is trivially zero and is not evidence.
+on three distinct indices, the cyclic order as displayed — $D_{[k}F_{\imath\jmath]}=0$ — and equivalently $\sum_{k,\imath,\jmath,\rho}\varepsilon_{k}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\rho}\varepsilon_{k\imath\jmath\rho}D_{k}F_{\imath\jmath}=0$, one equation for each $\rho$. It is the **operator Jacobi identity** with the curvature identity substituted into it: $[D_k,[D_{\imath},D_{\jmath}]]+[D_{\imath},[D_{\jmath},D_k]]+[D_{\jmath},[D_k,D_{\imath}]]=0$ becomes $i\kappa(D_kF_{\imath\jmath}+D_{\imath} F_{\jmath k}+D_{\jmath} F_{k\imath})=0$. In the coordinate proof a second, algebraic Jacobi identity $[\mathcal{A}_k,[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]]+\text{cyclic}=0$ kills the nested-commutator terms, via the derivation property of the adjoint action. Both identities are exact and were verified on $\mathfrak{su}(2)$; the abelian case is trivially zero and is not evidence.
 
 Two things are left visible. First, a **scope limitation**: the curvature is a curl plus an algebra commutator, and is a single algebra commutator only when the curl $\partial/\partial R_{\imath}\,\mathcal{A}_{\jmath}-\partial/\partial R_{\jmath}\,\mathcal{A}_{\imath}$ vanishes. Second, a **gap**: no single biquaternion equation carries the Bianchi identity without extra structure — the recomputed products $(\tilde\nabla_\Phi)^{\natural}\tilde{F} = \mathrm{div}(\vec F)e_t+\partial/\partial R_t\,\vec F-\mathrm{curl}\,\vec F$ and $\tilde\nabla_\Phi\tilde{F} = -\mathrm{div}(\vec F)e_t+\partial/\partial R_t\,\vec F+\mathrm{curl}\,\vec F$ each carry a scalar constraint and a vector equation (eight real equations), not the three-index cyclic sum, and the contracted form $\sum_{k,\imath,\jmath,\rho}\varepsilon_{k}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\rho}\varepsilon_{k\imath\jmath\rho}D_{k}F_{\imath\jmath}=0$ requires the antisymmetric symbol.
 

@@ -53,7 +53,7 @@ $$
 |---|---|---|
 | the connection $A_{a,\imath}$ | fifteen, $30$ degrees of freedom | $0$, exactly |
 | the Weyl fields $\xi_{f}$ | sixteen, $32$ states | $0$, by declaration |
-| the scalar $\Xi$ | sixteen real | $\mu_{\Phi}^{2}$ on $15$; $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the trace |
+| the scalar $\Xi$ | sixteen real | $\mu_{\Xi}$ on $15$; $\mu_{\Xi}+4\mu_{s}$ on the trace |
 
 **The phase is not a massless phase.** It has no vector mass and no fermion mass, and it has sixteen scalar masses. **"Above $M_{\mathrm{VR}}$ everything is massless" is true of the fifteen directions and false of the scalar.**
 
@@ -71,8 +71,8 @@ $$
 \underbrace{-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
 \underbrace{{}+\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)}_{3}\\[3pt]
-&{}\underbrace{{}-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}}_{4}
-\underbrace{{}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}
+&{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}\Xi^{2}}_{4}
+\underbrace{{}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}
 \underbrace{{}-\lambda_{1}\operatorname{tr}\Xi^{4}}_{6}
 \underbrace{{}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}}_{7}
 \underbrace{{}-\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}}_{8}
@@ -138,15 +138,15 @@ $$
 **Rows $4$ and $5$ are the only masses carried, and they are the trace decomposition of one quadratic form.**
 
 $$
--\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
+-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 \;\Longrightarrow\;
-m^{2}_{ab}=\mu_{\Phi}^{2}\ (15\ \text{traceless}),\qquad
-m^{2}_{\mathrm{tr}}=\mu_{\Phi}^{2}+4\mu_{2}^{2}\ (\text{the trace}).
+m^{2}_{ab}=\mu_{\Xi}\ (15\ \text{traceless}),\qquad
+m^{2}_{\mathrm{tr}}=\mu_{\Xi}+4\mu_{s}\ (\text{the trace}).
 $$
 
 **The four is $\operatorname{tr}\mathbb 1$**, since along $\Xi=c\,\mathbb 1$ the ratio $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}$ is $16/4=4$. **The Hessian is the mass squared in this normalisation**, because $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12\sum_{a}(\partial\chi_{a})^{2}$ on generators with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ — already canonical, so no factor of two enters.
 
-**Both coefficients are positive above $M_{\mathrm{VR}}$, and that is a region and not a tuning.** The symmetric minimum needs $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$; every value in that region is a phase. The full spectrum, the boundedness cone and the branch where the sign flips are [the primordial potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html)'s.
+**Both coefficients are positive above $M_{\mathrm{VR}}$, and that is a region and not a tuning.** The symmetric minimum needs $\mu_{\Xi}>0$ and $\mu_{s}>0$; every value in that region is a phase. The full spectrum, the boundedness cone and the branch where the sign flips are [the primordial potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html)'s.
 
 **No vector mass row exists, and no fermion mass row carries a coefficient.** A vector mass fails invariance and cannot be written. **A fermion mass is invariant** — the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, vector-like, so $\bar{\mathbf4}\otimes\mathbf4$ contains a singlet — **and row $12$ is that term with a zero coefficient. One is forbidden and the other is declined**, and a reader who hears "massless fermions" will otherwise conclude that the group forbids the mass.
 
@@ -215,7 +215,7 @@ $$
 
 **Seven is the count of types for the eleven written rows, and it is not a group-theoretic seven.** Three additions would move it: **the three cubics switched on add $\Xi^{3}$, making eight; $\theta_4$ written adds two parity-odd structures in $AAAA$ and $AAA$, making ten; and a second Lorentz structure in the fermion bilinear would add a type of its own** — the Pauli term, which is dimension five and out of range.
 
-**Fifteen parameters are carried.** $g_{4}$; $\mu_{\Phi}^{2}$ and $\mu_{2}^{2}$; $\lambda_{1}$–$\lambda_{4}$; and eight in the Yukawa sector. **Sixteen including $\zeta$, which is a gauge parameter and not physical. Seventeen including $\theta_4$.**
+**Fifteen parameters are carried.** $g_{4}$; $\mu_{\Xi}$ and $\mu_{s}$; $\lambda_{1}$–$\lambda_{4}$; and eight in the Yukawa sector. **Sixteen including $\zeta$, which is a gauge parameter and not physical. Seventeen including $\theta_4$.**
 
 **The eight in the Yukawa sector are singular values, and the count is not four per matrix.** A single $2\times2$ matrix has eight real entries; **the copy basis removes six**, because a global $\mathrm{U}(2)$ on $\xi_{\alpha}$ and an independent one on $\bar\xi_{\alpha}$ act as $y\to W^{\dagger}yV$ and leave a generic $y$ alone only through the two diagonal phases. So one matrix carries $8-6=2$. **A count by phases alone removes four and reports four, and it double-counts**, because the copy basis is unobservable and the gauge group is blind to it. [The Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) states $8-6=2$ by the same route.
 
@@ -236,11 +236,11 @@ $$
 
 **The first is the rule's and the second and third are the author's.** A reader who disagrees with either of the two gets a different total, and the table says which total. **A reader who disagrees with the first is disagreeing with the category's rule, and the broken phase applies the same rule to forty-seven rows.**
 
-**What does not depend on a convention.** The partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Phi}^{2}$ and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$; the degrees of freedom $30+32+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass. **Those are the arithmetic, and the arithmetic is not what the headline rests on.**
+**What does not depend on a convention.** The partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the degrees of freedom $30+32+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass. **Those are the arithmetic, and the arithmetic is not what the headline rests on.**
 
 ## What Is Not in It
 
-**No electroweak sector.** No $W$, no $Z$, no photon, no mixing angle, no Fermi constant, no $v$. **The phase has no scale in it**: $\mu_{\Phi}$ is a mass and not a vacuum expectation, and $M_{\mathrm{VR}}$ is where the vacuum forms.
+**No electroweak sector.** No $W$, no $Z$, no photon, no mixing angle, no Fermi constant, no $v$. **The phase has no scale in it**: $\mu_{\Xi}$ is a coefficient and not a vacuum expectation, and $M_{\mathrm{VR}}$ is where the vacuum forms.
 
 **No strong sector.** No $\mathrm{SU}(3)$, no confinement, no gluon. **The phase distinguishes no direction among the fifteen**: the eight that the restructuring will call colour are eight of the fifteen here, massless with the other seven and equal to them in every coupling. **That is a statement about the restructuring and not a result of the count** — nothing in this article names the eight, and [no confinement](no-confinement-above-m-c.html) states the negative.
 
@@ -257,7 +257,7 @@ $$
 5. The canonical split. $17=11$ written $+6$ zero.
 6. The row count. $17+2=19$, and $20$ would require seating $\theta_4$, which the fourth condition forbids.
 7. The parameter ledger. $\zeta$ belongs to $\mathcal{L}_{\mathrm{gf}}$, which is a row; $\theta_4$ belongs to no row.
-8. The trace's mass. $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ with $4=\operatorname{tr}\mathbb 1$.
+8. The trace's mass. $\mu_{\Xi}+4\mu_{s}$ with $4=\operatorname{tr}\mathbb 1$.
 9. The kinetic split. The canonical term supplies $\tfrac14(\partial\operatorname{tr}\Xi)^{2}$, since $\operatorname{tr}(D\Xi_0)^{\dagger}=0$.
 10. The realisation counts. $15$ generators, $80$ nonzero brackets of $105$ pairs, $15\cdot16/2=120$ symmetric pairs.
 11. The carried parameters. $1+1+1+4+8=15$; with $\zeta$, $16$; with $\theta_4$, $17$.

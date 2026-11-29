@@ -95,7 +95,7 @@ $$
 | scalar components | $16$ | the eleven potential monomials; the $\mathbf{15}\oplus\mathbf1$ |
 | degrees of freedom | $78$ | the loop count and the thermal count |
 | couplings | $1$ | $g_{4}$, in rows $1$, $2$, $3$ |
-| dimensionful constants | $2$ | $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ |
+| dimensionful constants | $2$ | $\mu_{\Xi}$, $\mu_{s}$ |
 
 **The content is small and the census is not.** Three fields, one coupling, two masses — **and nineteen structures, because a $4\times4$ matrix admits eleven monomials where a doublet admits two.** The content's size and the census's size are different questions.
 

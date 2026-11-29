@@ -21,11 +21,11 @@ The sizes agree by no formula. Eleven rows give seven types because the four qua
 | constant | rows | types |
 |---|---|---|
 | $g_{4}$ | $1$, $2$, $3$ | $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$ |
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | $4$, $5$ | $\Xi\Xi$ |
+| $\mu_{\Xi}$, $\mu_{s}$ | $4$, $5$ | $\Xi\Xi$ |
 | $\lambda_{1}$–$\lambda_{4}$ | $6$–$9$ | $\Xi\Xi\Xi\Xi$ |
 | $y$, $y'$ | $10$, $11$ | $\bar\xi\xi\Xi$ |
 
-$g_{4}$ reaches five types because the covariant derivative sits in all three kinetic terms. **The masses reach one, the two-point vertex, and they do not reach the four-point one**: a quadratic monomial has no fourth derivative, so $\partial^{4}$ of $\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}$ vanishes identically. The quartics and the Yukawa matrices reach one each, and no vertex shape separates them: the four-point scalar vertex carries the sum $\lambda_{1}\mathcal{O}_{1}+\dots+\lambda_{4}\mathcal{O}_{4}$ and **only that sum**.
+$g_{4}$ reaches five types because the covariant derivative sits in all three kinetic terms. **The masses reach one, the two-point vertex, and they do not reach the four-point one**: a quadratic monomial has no fourth derivative, so $\partial^{4}$ of $\mu_{\Xi}\operatorname{tr}\Xi^{2}$ vanishes identically. The quartics and the Yukawa matrices reach one each, and no vertex shape separates them: the four-point scalar vertex carries the sum $\lambda_{1}\mathcal{O}_{1}+\dots+\lambda_{4}\mathcal{O}_{4}$ and **only that sum**.
 
 ## Vertex by Vertex
 
@@ -44,7 +44,7 @@ Every type carries at least one constant. The counts here are constants, not rea
 The audit's statement is a union, not a sum.
 
 $$
-\{g_{4}\}\cup\{\mu_{\Phi}^{2},\mu_{2}^{2}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=15.
+\{g_{4}\}\cup\{\mu_{\Xi},\mu_{s}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=15.
 $$
 
 Adding appearances would give twenty-one.

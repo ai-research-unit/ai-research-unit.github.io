@@ -137,7 +137,7 @@ $$
 \tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})=\cosh\frac{\xi_{\mathrm{pot}}}{2}+i\sinh\frac{\xi_{\mathrm{pot}}}{2}\vec u_{\xi_{\mathrm{pot}}} .
 $$
 
-The modulus does not move. $N(\tilde U_{\mathrm b}\tilde\Xi)=N(\tilde U_{\mathrm b})N(\tilde\Xi)$ and $N(\tilde U_{\mathrm b})=\cosh^{2}\frac\xi_{\mathrm{pot}}2-\sinh^{2}\frac\xi_{\mathrm{pot}}2=1$, so
+The modulus does not move. $N(\tilde U_{\mathrm b}\tilde\Xi)=N(\tilde U_{\mathrm b})N(\tilde\Xi)$ and $N(\tilde U_{\mathrm b})=\cosh^{2}\frac{\xi_{\mathrm{pot}}}{2}-\sinh^{2}\frac{\xi_{\mathrm{pot}}}{2}=1$, so
 
 $$
 \lvert N(\tilde\Xi')\rvert=\lvert N(\tilde\Xi)\rvert=\varrho^{2}:\quad\text{the invariant length is invariant.}
@@ -149,7 +149,7 @@ $$
 \langle\tilde\Xi'\rangle_{*}=\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rpd}}\sinh\xi_{\mathrm{pot}}\cos\chi\Bigr),
 $$
 
-which is $\gamma_\xi_{\mathrm{pot}}\bigl(u_{t}+\beta_\xi_{\mathrm{pot}}\,\vec u_{\xi_{\mathrm{pot}}}\cdot\vec u\bigr)$ for the four-velocity $u_{\imath}=(\cosh\theta_{\mathrm{rpd}},\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b})$, its temporal component first and all indices low, scaled by $\varrho^{2}$. The two special cases are the memorable ones: for a boost along the flow, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh(\theta_{\mathrm{rpd}}+\xi_{\mathrm{pot}})$, the rapidity adding; for a boost perpendicular to it, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}$, the two Lorentz factors multiplying. *Proof and residuals: §*Appendix: The Algebra*, §*The Boost Composition*.*
+which is $\gamma_{\xi_{\mathrm{pot}}}\bigl(u_{t}+\beta_{\xi_{\mathrm{pot}}}\,\vec u_{\xi_{\mathrm{pot}}}\cdot\vec u\bigr)$ for the four-velocity $u_{\imath}=(\cosh\theta_{\mathrm{rpd}},\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b})$, its temporal component first and all indices low, scaled by $\varrho^{2}$. The two special cases are the memorable ones: for a boost along the flow, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh(\theta_{\mathrm{rpd}}+\xi_{\mathrm{pot}})$, the rapidity adding; for a boost perpendicular to it, $\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}$, the two Lorentz factors multiplying. *Proof and residuals: §*Appendix: The Algebra*, §*The Boost Composition*.*
 
 So the ratio is the flow's Lorentz factor and transforms as one. $\langle\tilde\Xi\rangle_{*}/\lvert N\rvert=\cosh\theta_{\mathrm{rpd}}$ is the time component of the four-velocity, and the sentence "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory; $\langle\cdot\rangle_{*}$ is not, and the phrase "the field's size" is therefore misleading wherever it appears in the reading: the field has no Lorentz-invariant Euclidean size, it has an invariant modulus and a frame-dependent time component.
 
@@ -389,25 +389,25 @@ $$
 \lvert N(\tilde U_{\mathrm b}(\xi_{\mathrm{pot}},\vec u_{\xi_{\mathrm{pot}}})\tilde\Xi)\rvert=\varrho^{2}.
 $$
 
-*Proof.* The modulus is multiplicative and $N(\tilde U_{\mathrm b})=\cosh^{2}\frac\xi_{\mathrm{pot}}2-\sinh^{2}\frac\xi_{\mathrm{pot}}2=1$. For the size, write $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ and $\tilde U_{\mathrm b}=c_\xi_{\mathrm{pot}}+is_\xi_{\mathrm{pot}}\vec u_{\xi_{\mathrm{pot}}}$. The product is
+*Proof.* The modulus is multiplicative and $N(\tilde U_{\mathrm b})=\cosh^{2}\frac{\xi_{\mathrm{pot}}}{2}-\sinh^{2}\frac{\xi_{\mathrm{pot}}}{2}=1$. For the size, write $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ and $\tilde U_{\mathrm b}=c_{\xi_{\mathrm{pot}}}+is_{\xi_{\mathrm{pot}}}\vec u_{\xi_{\mathrm{pot}}}$. The product is
 
 $$
-e^{i\theta_{\mathrm{pha}}}\Bigl[\bigl(c_hc_\xi_{\mathrm{pot}}-s_hs_\xi_{\mathrm{pot}}\,\vec u_{\mathrm b}\vec u_{\xi_{\mathrm{pot}}}\bigr)+i\bigl(c_hs_\xi_{\mathrm{pot}}\vec u_{\xi_{\mathrm{pot}}}+s_hc_\xi_{\mathrm{pot}}\vec u_{\mathrm b}\bigr)\Bigr].
+e^{i\theta_{\mathrm{pha}}}\Bigl[\bigl(c_hc_{\xi_{\mathrm{pot}}}-s_hs_{\xi_{\mathrm{pot}}}\,\vec u_{\mathrm b}\vec u_{\xi_{\mathrm{pot}}}\bigr)+i\bigl(c_hs_{\xi_{\mathrm{pot}}}\vec u_{\xi_{\mathrm{pot}}}+s_hc_{\xi_{\mathrm{pot}}}\vec u_{\mathrm b}\bigr)\Bigr].
 $$
 
 Since $\vec u_{\mathrm b}\vec u_{\xi_{\mathrm{pot}}}=-\cos\chi+\vec u_{\mathrm b}\times\vec u_{\xi_{\mathrm{pot}}}$, with the cross product orthogonal to both axes, the product splits into three pieces:
 
 $$
-\underbrace{\bigl(c_hc_\xi_{\mathrm{pot}}+s_hs_\xi_{\mathrm{pot}}\cos\chi\bigr)}_{\text{real scalar}}-s_hs_\xi_{\mathrm{pot}}\,\vec u_{\mathrm b}\times\vec u_{\xi_{\mathrm{pot}}}+i\underbrace{\bigl(c_hs_\xi_{\mathrm{pot}}\vec u_{\xi_{\mathrm{pot}}}+s_hc_\xi_{\mathrm{pot}}\vec u_{\mathrm b}\bigr)}_{\text{real vector}} .
+\underbrace{\bigl(c_hc_{\xi_{\mathrm{pot}}}+s_hs_{\xi_{\mathrm{pot}}}\cos\chi\bigr)}_{\text{real scalar}}-s_hs_{\xi_{\mathrm{pot}}}\,\vec u_{\mathrm b}\times\vec u_{\xi_{\mathrm{pot}}}+i\underbrace{\bigl(c_hs_{\xi_{\mathrm{pot}}}\vec u_{\xi_{\mathrm{pot}}}+s_hc_{\xi_{\mathrm{pot}}}\vec u_{\mathrm b}\bigr)}_{\text{real vector}} .
 $$
 
 Each piece is a real scalar, a real vector, or $i$ times a real vector, and the three are mutually orthogonal in the eight real coordinates, so the Euclidean size is the sum of their squared lengths:
 
 $$
-\frac{\langle\tilde U_{\mathrm b}\tilde\Xi\rangle_{*}}{\varrho^{2}}=(c_hc_\xi_{\mathrm{pot}}+s_hs_\xi_{\mathrm{pot}}\cos\chi)^{2}+s_h^{2}s_\xi_{\mathrm{pot}}^{2}\sin^{2}\chi+\bigl(c_h^{2}s_\xi_{\mathrm{pot}}^{2}+s_h^{2}c_\xi_{\mathrm{pot}}^{2}+2c_hs_hc_\xi_{\mathrm{pot}} s_\xi_{\mathrm{pot}}\cos\chi\bigr).
+\frac{\langle\tilde U_{\mathrm b}\tilde\Xi\rangle_{*}}{\varrho^{2}}=(c_hc_{\xi_{\mathrm{pot}}}+s_hs_{\xi_{\mathrm{pot}}}\cos\chi)^{2}+s_h^{2}s_{\xi_{\mathrm{pot}}}^{2}\sin^{2}\chi+\bigl(c_h^{2}s_{\xi_{\mathrm{pot}}}^{2}+s_h^{2}c_{\xi_{\mathrm{pot}}}^{2}+2c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi\bigr).
 $$
 
-Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces give $c_h^{2}(c_\xi_{\mathrm{pot}}^{2}+s_\xi_{\mathrm{pot}}^{2})+s_h^{2}(c_\xi_{\mathrm{pot}}^{2}+s_\xi_{\mathrm{pot}}^{2})=(c_h^{2}+s_h^{2})\cosh\xi_{\mathrm{pot}}$, and the two cross terms give $4c_hs_hc_\xi_{\mathrm{pot}} s_\xi_{\mathrm{pot}}\cos\chi$. With $c_h^{2}+s_h^{2}=\cosh\theta_{\mathrm{rpd}}$ and $2c_hs_h=\sinh\theta_{\mathrm{rpd}}$, $2c_\xi_{\mathrm{pot}} s_\xi_{\mathrm{pot}}=\sinh\xi_{\mathrm{pot}}$, the total is $\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rpd}}\sinh\xi_{\mathrm{pot}}\cos\chi$. That is the time component of $u_{\imath}=(\cosh\theta_{\mathrm{rpd}},\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b})$ under a boost of rapidity $\xi_{\mathrm{pot}}$ about $\vec u_{\xi_{\mathrm{pot}}}$, multiplied by $\varrho^{2}$.
+Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces give $c_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})+s_h^{2}(c_{\xi_{\mathrm{pot}}}^{2}+s_{\xi_{\mathrm{pot}}}^{2})=(c_h^{2}+s_h^{2})\cosh\xi_{\mathrm{pot}}$, and the two cross terms give $4c_hs_hc_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}\cos\chi$. With $c_h^{2}+s_h^{2}=\cosh\theta_{\mathrm{rpd}}$ and $2c_hs_h=\sinh\theta_{\mathrm{rpd}}$, $2c_{\xi_{\mathrm{pot}}} s_{\xi_{\mathrm{pot}}}=\sinh\xi_{\mathrm{pot}}$, the total is $\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rpd}}\sinh\xi_{\mathrm{pot}}\cos\chi$. That is the time component of $u_{\imath}=(\cosh\theta_{\mathrm{rpd}},\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b})$ under a boost of rapidity $\xi_{\mathrm{pot}}$ about $\vec u_{\xi_{\mathrm{pot}}}$, multiplied by $\varrho^{2}$.
 
 ### The Scalar Part of the Current
 

@@ -46,7 +46,7 @@ with $D_{\imath}=\partial_{\imath}-ig_{4}\sum_{a}A_{a,\imath}t_{a}$ and $D_{\ima
 **The one place a careless reader sees a difference and there is none.** PMEFT prints rows $4$–$9$ with a minus, as Lagrangian rows; this article and the fluid one print $V$ with a plus, as a potential:
 
 $$
--V=\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
+-V=\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 +\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 +\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}+\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}.
 $$
@@ -74,9 +74,9 @@ $$
 
 ### The two vacua, and the trace that does not matter
 
-**PMEFT is written at the symmetric minimum.** $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$ put $\langle\Xi\rangle=0$, the group is exact and all fifteen directions are massless. **That is the phase above $M_{\mathrm{VR}}$, and it is the phase in which the eleven rows are counted**, because a row's coefficient is a parameter of the action and not of a vacuum.
+**PMEFT is written at the symmetric minimum.** $\mu_{\Xi}>0$ and $\mu_{s}>0$ put $\langle\Xi\rangle=0$, the group is exact and all fifteen directions are massless. **That is the phase above $M_{\mathrm{VR}}$, and it is the phase in which the eleven rows are counted**, because a row's coefficient is a parameter of the action and not of a vacuum.
 
-**The broken branch is not simply the other sign of $\mu_{\Phi}^{2}$.** [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) shows that with the trace held near the origin the declared vacuum $\operatorname{diag}(-3,1,1,1)$ is the minimum in the branch $\lambda_{1}<0$, while the even split is the minimum in the branch $\lambda_{1}>0$. **So the shape is one sign and the trace is another**, and the case read here is the branch the corpus declares: $\lambda_{1}<0$, and the eigenvalues ordered so that the vacuum is $P_{0}=\operatorname{diag}(v,v,v,-3v)$.
+**The broken branch is not simply the other sign of $\mu_{\Xi}$.** [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) shows that with the trace held near the origin the declared vacuum $\operatorname{diag}(-3,1,1,1)$ is the minimum in the branch $\lambda_{1}<0$, while the even split is the minimum in the branch $\lambda_{1}>0$. **So the shape is one sign and the trace is another**, and the case read here is the branch the corpus declares: $\lambda_{1}<0$, and the eigenvalues ordered so that the vacuum is $P_{0}=\operatorname{diag}(v,v,v,-3v)$.
 
 **The exact minimum carries a small trace, and this is where the honest caveat belongs.** For the declared shape $\operatorname{tr}\Xi_{0}^{3}=-24v^{3}\neq0$, so $\operatorname{tr}\Xi=0$ is stationary only if $\lambda_{1}=0$ — which the branch forbids — and the trace settles at $c=-2\lambda_{1}\langle\operatorname{tr}\Xi_{0}^{3}\rangle/B$, with $B$ the $c^{2}$ coefficient of the primordial potential's expansion. **The shift is $c\,\mathbb 1$: it adds the same number to all four eigenvalues.** Every splitting $\rho_{k}-\rho_{l}$, every weight $(\rho_{k}-\rho_{l})^{2}$, every degeneracy and therefore the whole eaten/heavy partition are **exactly unchanged** by it, and only the absolute labels move.
 
@@ -104,29 +104,29 @@ $$
 
 **No cubic and no fifth quartic.** $\operatorname{tr}\Xi^{3}$ and $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ are invariant and allowed, and both are outside the six-term truncation that PMEFT declares. **That truncation is PMEFT's and is inherited unchanged**; this case adds no monomial and removes none, and the Hessian below is the Hessian of the same six terms.
 
-**No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation, $M_{\mathrm{VR}}$ enters neither expression, and $v$ is a property of the vacuum rather than of a coefficient.
+**No scale.** $\mu_{\Xi}$ is a coefficient and not a vacuum expectation, $M_{\mathrm{VR}}$ enters neither expression, and $v$ is a property of the vacuum rather than of a coefficient.
 
 ## The Mass Content of the Same Six Coefficients
 
-**One number follows from the choice of vacuum, and it is the only place this case departs from PMEFT's silence.** Above $M_{\mathrm{VR}}$ all sixteen scalar components are degenerate at $\mu_{\Phi}^{2}$ because the vacuum is the origin. At $P_{0}$ the six coefficients produce a spectrum, and the Hessian $\partial^{2}V/\partial\rho_{k}\partial\rho_{l}$ at $P_{0}$ is the matrix:
+**One number follows from the choice of vacuum, and it is the only place this case departs from PMEFT's silence.** Above $M_{\mathrm{VR}}$ all sixteen scalar components are degenerate at $\mu_{\Xi}$ because the vacuum is the origin. At $P_{0}$ the six coefficients produce a spectrum, and the Hessian $\partial^{2}V/\partial\rho_{k}\partial\rho_{l}$ at $P_{0}$ is the matrix:
 
 $$
-h_{44}=2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{2}^{2}+2\mu_{\Phi}^{2},
+h_{44}=2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{s}+2\mu_{\Xi},
 $$
 
 $$
-h_{4\Sigma}=2\sqrt{3}\,\bigl(\mu_{2}^{2}+12\lambda_{3}v^{2}-12\lambda_{2}v^{2}\bigr),
+h_{4\Sigma}=2\sqrt{3}\,\bigl(\mu_{s}+12\lambda_{3}v^{2}-12\lambda_{2}v^{2}\bigr),
 \qquad
-h_{\Sigma\Sigma}=2\bigl(6\lambda_{1}+36\lambda_{2}+36\lambda_{3}\bigr)v^{2}+6\mu_{2}^{2}+2\mu_{\Phi}^{2},
+h_{\Sigma\Sigma}=2\bigl(6\lambda_{1}+36\lambda_{2}+36\lambda_{3}\bigr)v^{2}+6\mu_{s}+2\mu_{\Xi},
 $$
 
 with $\Sigma=e_{1}+e_{2}+e_{3}$ and the two remaining directions — the redistributions of the equal three at fixed sum — degenerate at
 
 $$
-\mu^{2}=2\bigl(6\lambda_{1}+24\lambda_{2}\bigr)v^{2}+2\mu_{\Phi}^{2}.
+\mu^{2}=2\bigl(6\lambda_{1}+24\lambda_{2}\bigr)v^{2}+2\mu_{\Xi}.
 $$
 
-**Three distinct masses, one of them doubly degenerate, and one mixing angle: four numbers from six coefficients.** $\lambda_{4}$ does not reach the Hessian at a traceless $P_{0}$, its second derivative carrying $(\operatorname{tr}\Xi)^{2}$; and $\mu_{2}^{2}$ and $\lambda_{3}$ reach it only through the single combination $\mu_{2}^{2}+12\lambda_{3}v^{2}$. **Four numbers, then, and exactly what three masses and one angle can hold.**
+**Three distinct masses, one of them doubly degenerate, and one mixing angle: four numbers from six coefficients.** $\lambda_{4}$ does not reach the Hessian at a traceless $P_{0}$, its second derivative carrying $(\operatorname{tr}\Xi)^{2}$; and $\mu_{s}$ and $\lambda_{3}$ reach it only through the single combination $\mu_{s}+12\lambda_{3}v^{2}$. **Four numbers, then, and exactly what three masses and one angle can hold.**
 
 **Two things this is not.** It is not the vector spectrum: the six heavy vectors' masses are $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ and come from row $3$'s weight, not from the Hessian. And it is not a prediction: the six coefficients are free, and the statement is which combinations of them the vacuum can see. **[The fluid article](su4-fluid-equations-from-the-primordial-action.html)'s Appendix B derives the block symbolically in this basis**, and the derivation is not repeated here.
 
@@ -144,7 +144,7 @@ $$
 
 **What differs is a point of field space, a value and a set of variables.** The vacuum is the traceless slice of the branch $\lambda_{1}<0$, $\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$, whose exact minimum carries a trace shift $c\,\mathbb 1$ that moves no splitting; the Yukawa is tied; and the variables are the polar chart, an exact reparametrisation with $16=4+12$.
 
-**One number comes out of the choice**: the Hessian of the same six coefficients at that vacuum gives three distinct scalar masses, one doubly degenerate, and one mixing angle — four numbers, because $\lambda_{4}$ is invisible at a traceless vacuum and $\mu_{2}^{2}$ and $\lambda_{3}$ enter only as $\mu_{2}^{2}+12\lambda_{3}v^{2}$. **The vector masses are not among them**: those are $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ and belong to row $3$'s weight.
+**One number comes out of the choice**: the Hessian of the same six coefficients at that vacuum gives three distinct scalar masses, one doubly degenerate, and one mixing angle — four numbers, because $\lambda_{4}$ is invisible at a traceless vacuum and $\mu_{s}$ and $\lambda_{3}$ enter only as $\mu_{s}+12\lambda_{3}v^{2}$. **The vector masses are not among them**: those are $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ and belong to row $3$'s weight.
 
 **The gauge is covariant although the phase is broken**, because the chart's velocity is a covariant object; the price is $\zeta$ and the ghosts, one parameter and one sector, both declared fluid-empty.
 
@@ -160,7 +160,7 @@ $$
 | $c$ | the trace shift of the exact minimum, $c\,\mathbb 1$; invisible to every splitting |
 | $\zeta$ | the gauge parameter of the fixing; cancels from observables, fluid-empty |
 | $\theta_{4}$ | the vacuum angle; total derivative, no row, no equation of motion |
-| $\mu^{2}$ | the doubly degenerate Hessian eigenvalue at $P_{0}$, $2(6\lambda_{1}+24\lambda_{2})v^{2}+2\mu_{\Phi}^{2}$ |
+| $\mu^{2}$ | the doubly degenerate Hessian eigenvalue at $P_{0}$, $2(6\lambda_{1}+24\lambda_{2})v^{2}+2\mu_{\Xi}$ |
 | $h_{44}$, $h_{4\Sigma}$, $h_{\Sigma\Sigma}$ | the $2\times2$ Hessian block on the distinguished label and $\Sigma=e_{1}+e_{2}+e_{3}$ |
 
 ## Further Reading

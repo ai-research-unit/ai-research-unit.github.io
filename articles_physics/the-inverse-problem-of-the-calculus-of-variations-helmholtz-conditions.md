@@ -15,7 +15,7 @@
 **Stated once.** Given a system of equations
 
 $$
-E_a\bigl(\xi,\partial_\imath\xi,\partial_\imath\partial_\jmath\xi\bigr)=0,\qquad a=1,\dots,N,
+E_a\bigl(\xi,\partial_{\imath}\xi,\partial_{\imath}\partial_{\jmath}\xi\bigr)=0,\qquad a=1,\dots,N,
 $$
 
 decide whether there is a density $\mathcal L$ with
@@ -35,7 +35,7 @@ where $\delta/\delta\xi_a$ is the variational derivative. **The question is not 
 **The linearisation, and the pairing it must respect.** Let $u_a$ be a variation and let $DE$ be the linearisation of $E$ at a configuration,
 
 $$
-(DE\,u)_a=\sum_b\Bigl(\frac{\partial E_a}{\partial\xi_b}u_b+\frac{\partial E_a}{\partial(\partial_\imath\xi_b)}\partial_\imath u_b+\frac{\partial E_a}{\partial(\partial_\imath\partial_\jmath\xi_b)}\partial_\imath\partial_\jmath u_b\Bigr),
+(DE\,u)_a=\sum_b\Bigl(\frac{\partial E_a}{\partial\xi_b}u_b+\frac{\partial E_a}{\partial(\partial_{\imath}\xi_b)}\partial_{\imath} u_b+\frac{\partial E_a}{\partial(\partial_{\imath}\partial_{\jmath}\xi_b)}\partial_{\imath}\partial_{\jmath} u_b\Bigr),
 $$
 
 and pair two variations by $\langle u,v\rangle=\int d^4r\,\sum_a u_a v_a$. **The test is**
@@ -55,22 +55,22 @@ with the adjoint taken in that pairing: $\langle u,DE\,v\rangle=\langle(DE)^\dag
 **Written out, because they are checkable and the corpus checks one of them.** For a system second order in the derivatives, define the **mass matrix** and two derived matrices,
 
 $$
-\Lambda_{ab}:=\frac{\partial E_a}{\partial(\partial_\imath\partial_\jmath\xi_b)}\quad(\text{symmetrised in }\imath,\jmath),\qquad
-A_{ab}:=\frac{\partial E_a}{\partial(\partial_\imath\xi_b)},\qquad
+\Lambda_{ab}:=\frac{\partial E_a}{\partial(\partial_{\imath}\partial_{\jmath}\xi_b)}\quad(\text{symmetrised in }\imath,\jmath),\qquad
+A_{ab}:=\frac{\partial E_a}{\partial(\partial_{\imath}\xi_b)},\qquad
 B_{ab}:=\frac{\partial E_a}{\partial\xi_b}.
 $$
 
 Then $E$ is variational at unit multiplier exactly when, for every $a,b$ and every direction $\imath$,
 
 1. **symmetry of the mass matrix**, $\Lambda_{ab}=\Lambda_{ba}$;
-2. **the damping condition**, $A_{ab}+A_{ba}=2\,\partial_\imath\Lambda_{ab}$;
-3. **the curl condition**, $B_{ab}-B_{ba}=\tfrac12\,\partial_\imath\bigl(A_{ab}-A_{ba}\bigr)$.
+2. **the damping condition**, $A_{ab}+A_{ba}=2\,\partial_{\imath}\Lambda_{ab}$;
+3. **the curl condition**, $B_{ab}-B_{ba}=\tfrac12\,\partial_{\imath}\bigl(A_{ab}-A_{ba}\bigr)$.
 
 **Each condition has a one-line reading.** The first says the second variation has a symmetric coefficient of the highest derivative, which is what a Hessian has. The second says the part of the equation that is first order in the velocity is the total derivative of the mass matrix — a term that can be removed by a total derivative in the density and cannot survive as a genuine damping. The third says the part that is algebraic in the field is a gradient, up to the antisymmetric piece that the first-order part is allowed to carry.
 
 **What the conditions are not.** They are not equations of motion and they constrain no solution. They constrain the *form* of the equation, and a single counterexample to any of them settles the question for that equation with no search over candidate Lagrangians. That is the practical value: **the test is finite, and it is a differentiation.**
 
-**In the field case the derivative is a divergence.** Replace $d/dt$ by $\partial_\imath$ and sum over the four directions; the conditions are unchanged in form, and the total derivative in condition 2 becomes a four-divergence. Nothing in the theorem depends on there being one independent variable. **A field equation and a mechanical equation are graded by the same list**, which is why the corpus can apply the theorem to a fluid equation and to an oscillator with the same sentence.
+**In the field case the derivative is a divergence.** Replace $d/dt$ by $\partial_{\imath}$ and sum over the four directions; the conditions are unchanged in form, and the total derivative in condition 2 becomes a four-divergence. Nothing in the theorem depends on there being one independent variable. **A field equation and a mechanical equation are graded by the same list**, which is why the corpus can apply the theorem to a fluid equation and to an oscillator with the same sentence.
 
 ## The Failure the Corpus Quotes: Damping
 
@@ -167,8 +167,8 @@ The theorem fixes no sign, no normalisation, no stability and no single-history 
 | $\delta S/\delta\xi_a$ | The variational derivative; the equation is variational when $E_a$ equals it |
 | $DE$ | The linearisation of $E$ at a configuration, the Fréchet derivative |
 | $(DE)^\dagger$ | Its adjoint in the pairing $\langle u,v\rangle=\int d^4r\,\sum_a u_av_a$ |
-| $\Lambda_{ab}$ | The mass matrix, $\partial E_a/\partial(\partial_\imath\partial_\jmath\xi_b)$ symmetrised |
-| $A_{ab}$ | $\partial E_a/\partial(\partial_\imath\xi_b)$, the first-order coefficient |
+| $\Lambda_{ab}$ | The mass matrix, $\partial E_a/\partial(\partial_{\imath}\partial_{\jmath}\xi_b)$ symmetrised |
+| $A_{ab}$ | $\partial E_a/\partial(\partial_{\imath}\xi_b)$, the first-order coefficient |
 | $B_{ab}$ | $\partial E_a/\partial\xi_b$, the algebraic coefficient |
 | $M_{ab}$ | The multiplier, an invertible matrix of functions on the jet; the identity at unit multiplier |
 | $\mu(t)=e^{\gamma t/m}$ | The Caldirola–Kanai multiplier of the damped oscillator |

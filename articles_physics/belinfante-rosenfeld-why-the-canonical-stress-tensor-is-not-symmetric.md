@@ -28,19 +28,19 @@ $$
 L_{\imath\jmath\rho}=x_{\jmath}T_{\imath\rho}-x_{\rho}T_{\imath\jmath}+S_{\imath\jmath\rho},
 $$
 
-with $S$ the spin density, antisymmetric in its last two indices. Its conservation, the vanishing of $\sum_\imath\partial_\imath L_{\imath\jmath\rho}$, is one line of differentiation:
+with $S$ the spin density, antisymmetric in its last two indices. Its conservation, the vanishing of $\sum_{\imath}\partial_{\imath} L_{\imath\jmath\rho}$, is one line of differentiation:
 
 $$
-\sum_\imath\partial_\imath L_{\imath\jmath\rho}
+\sum_{\imath}\partial_{\imath} L_{\imath\jmath\rho}
 =\underbrace{T_{\jmath\rho}-T_{\rho\jmath}}_{\text{the }x\text{-derivatives}}
-+\underbrace{\sum_\imath\bigl(x_{\jmath}\partial_\imath T_{\imath\rho}-x_{\rho}\partial_\imath T_{\imath\jmath}\bigr)}_{\,=0\text{ on shell}}
-+\sum_\imath\partial_\imath S_{\imath\jmath\rho},
++\underbrace{\sum_{\imath}\bigl(x_{\jmath}\partial_{\imath} T_{\imath\rho}-x_{\rho}\partial_{\imath} T_{\imath\jmath}\bigr)}_{\,=0\text{ on shell}}
++\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho},
 $$
 
-so, using $\sum_\imath\partial_\imath T_{\imath\jmath}=0$,
+so, using $\sum_{\imath}\partial_{\imath} T_{\imath\jmath}=0$,
 
 $$
-\boxed{\;T_{\jmath\rho}-T_{\rho\jmath}=-\sum_\imath\partial_\imath S_{\imath\jmath\rho}\;}
+\boxed{\;T_{\jmath\rho}-T_{\rho\jmath}=-\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho}\;}
 $$
 
 **The antisymmetric part of the canonical tensor is minus the divergence of the spin density.** The two facts are one fact: the total angular momentum is conserved, the orbital part alone is not, and the difference is carried by the spin's divergence. **A theory whose canonical tensor is symmetric is a theory whose spin current has vanishing divergence — that is, a theory with no spin.**
@@ -58,12 +58,12 @@ $$
 
 with $X$ built linearly from the spin density. **Two properties follow from the antisymmetry alone.**
 
-- *Conservation is preserved.* The added term's divergence is $\sum_{\imath,\rho}\partial_\imath\partial_\rho X_{\imath\rho\jmath}$, a double divergence of an object antisymmetric in $(\imath,\rho)$; the two derivatives are symmetric and the contraction vanishes identically.
+- *Conservation is preserved.* The added term's divergence is $\sum_{\imath,\rho}\partial_{\imath}\partial_\rho X_{\imath\rho\jmath}$, a double divergence of an object antisymmetric in $(\imath,\rho)$; the two derivatives are symmetric and the contraction vanishes identically.
 - *The total four-momentum is preserved.* The added term is a total divergence, so its integral over a surface at infinity of a localised field vanishes.
 
 **Symmetry fixes the coefficient.** Requiring $T_{\mathrm B,\imath\jmath}=T^{(\mathrm B)}_{\jmath\imath}$, and using the identity above for the antisymmetric part of $T$, gives one algebraic equation for $X$ in terms of $S$; the solution is the Belinfante–Rosenfeld expression, and its coefficient is $\tfrac12$ with index symmetrisations. **The improvement is uniquely determined by its two demands** — that it be built from the spin and that it symmetrise — once one forbids terms with more derivatives.
 
-**What happened to the spin, stated as a choice.** After the improvement the antisymmetric part of the stress is zero, so the identity above reads $\sum_\imath\partial_\imath S_{\imath\jmath\rho}=0$: **the spin current is now conserved by itself.** Before the improvement the spin could exchange with the orbital angular momentum; after it, the exchange has been absorbed into a redefinition of the stress. **The physics has not changed — the total current is the same — but the bookkeeping has: the stress now carries what the spin used to carry.**
+**What happened to the spin, stated as a choice.** After the improvement the antisymmetric part of the stress is zero, so the identity above reads $\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho}=0$: **the spin current is now conserved by itself.** Before the improvement the spin could exchange with the orbital angular momentum; after it, the exchange has been absorbed into a redefinition of the stress. **The physics has not changed — the total current is the same — but the bookkeeping has: the stress now carries what the spin used to carry.**
 
 **Why that is the right bookkeeping and not merely a convenient one.** The choice is forced by three readers, and their agreement is the article's central table.
 
@@ -88,7 +88,7 @@ and the total momentum, the conservation law and the symmetry are all preserved.
 **The standard illustration is the conformal improvement.** For a scalar field the symmetric tensor is still not unique: the term
 
 $$
-\frac{1}{6}\bigl(\partial_\imath\partial_\jmath-\varepsilon_{\imath}\delta_{\imath\jmath}\Box_\Phi\bigr)\bigl(\xi^{*}\xi\bigr)
+\frac{1}{6}\bigl(\partial_{\imath}\partial_{\jmath}-\varepsilon_{\imath}\delta_{\imath\jmath}\Box_\Phi\bigr)\bigl(\xi^{*}\xi\bigr)
 $$
 
 is a superpotential, it is symmetric, and adding it makes the trace of the stress vanish for a massless field — which is what a conformal theory requires and what the canonical tensor does not deliver. **So even the symmetric tensor has a physically meaningful ambiguity**, and the choice among its members is fixed by the symmetry one wants the stress to manifest, not by the field equations.
@@ -103,7 +103,7 @@ is a superpotential, it is symmetric, and adding it makes the trace of the stres
 
 ## The Fluid's Stress Is the Improved One
 
-**What a surface element feels.** Consider a small surface with normal $\vec n$ inside the fluid. The force it transmits per unit area is $\sum_\jmath T_{\imath\jmath}n_{\jmath}$. **The symmetric part is a pressure and a shear; the antisymmetric part is a torque per unit area**, which an ordinary fluid does not transmit. So an ordinary fluid's stress is symmetric, and the canonical tensor of a spinning field is not the ordinary fluid's stress.
+**What a surface element feels.** Consider a small surface with normal $\vec n$ inside the fluid. The force it transmits per unit area is $\sum_{\jmath} T_{\imath\jmath}n_{\jmath}$. **The symmetric part is a pressure and a shear; the antisymmetric part is a torque per unit area**, which an ordinary fluid does not transmit. So an ordinary fluid's stress is symmetric, and the canonical tensor of a spinning field is not the ordinary fluid's stress.
 
 **A fluid that does transmit the torque has a name in this corpus.** [Spin Fluid Physics](spin-fluid-physics-in-biquaternionic-form.html) and [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) treat a fluid with a spin density and a couple stress, and the canonical tensor is *its* stress rather than the ordinary fluid's. **The two fluid classes are distinguished by whether the antisymmetric part of the stress is kept**, which is exactly the distinction between the canonical and the improved tensor.
 
@@ -123,7 +123,7 @@ is a superpotential, it is symmetric, and adding it makes the trace of the stres
 
 ## Summary
 
-The canonical energy–momentum tensor of a field with spin is not symmetric, and the antisymmetric part is exactly minus the divergence of the spin density: $T_{\jmath\rho}-T_{\rho\jmath}=-\sum_\imath\partial_\imath S_{\imath\jmath\rho}$. The asymmetry is a torque density and not an error.
+The canonical energy–momentum tensor of a field with spin is not symmetric, and the antisymmetric part is exactly minus the divergence of the spin density: $T_{\jmath\rho}-T_{\rho\jmath}=-\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho}$. The asymmetry is a torque density and not an error.
 
 Belinfante's and Rosenfeld's improvement adds the divergence of a superpotential built from the spin, antisymmetric in two indices, so conservation and the total four-momentum are preserved while the tensor is symmetrised. **After it the spin current is conserved separately, and the stress carries what the spin carried.** Three readers demand the symmetric object and agree: gravity, whose source must be symmetric; the fluid, whose surface transmitted no torque; and the algebra, whose biquaternion can carry exactly the four-component time row of a symmetric tensor.
 
@@ -139,12 +139,12 @@ A fluid that keeps the antisymmetric part is a spin fluid with a couple stress, 
 | $T_{\mathrm B,\imath\jmath}$ | The Belinfante–Rosenfeld improved tensor, symmetric, ten independent entries |
 | $S_{\imath\jmath\rho}$ | The spin density, the spin part of the angular-momentum current, antisymmetric in the last two indices |
 | $L_{\imath\jmath\rho}=x_{\jmath}T_{\imath\rho}-x_{\rho}T_{\imath\jmath}+S_{\imath\jmath\rho}$ | The angular-momentum current of Lorentz invariance |
-| $\sum_\imath\partial_\imath S_{\imath\jmath\rho}=T_{\jmath\rho}-T_{\rho\jmath}$ | The identity that makes the asymmetry the spin's divergence |
+| $\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho}=T_{\jmath\rho}-T_{\rho\jmath}$ | The identity that makes the asymmetry the spin's divergence |
 | $X_{\imath\rho\jmath}=-X_{\rho\imath\jmath}$ | The superpotential of the improvement, antisymmetric in its first two indices |
-| $\tfrac16(\partial_\imath\partial_\jmath-\varepsilon_{\imath}\delta_{\imath\jmath}\Box_\Phi)(\xi^{*}\xi)$ | The conformal improvement of the scalar stress, a symmetric superpotential |
+| $\tfrac16(\partial_{\imath}\partial_{\jmath}-\varepsilon_{\imath}\delta_{\imath\jmath}\Box_\Phi)(\xi^{*}\xi)$ | The conformal improvement of the scalar stress, a symmetric superpotential |
 | $\tilde\Sigma_{\Psi}=\mathcal H e_t+\frac{i}{c}\vec S$ | The time row of the symmetric tensor, the four components a biquaternion can carry |
 | $\sum_\rho S_{\imath\jmath\rho}u_{\rho}=0$ | The Frenkel spin supplementary condition, the fluid's version of the superpotential choice |
-| $\sum_\jmath T_{\imath\jmath}n_{\jmath}$ | The force per unit area across a surface with normal $n$; symmetric for an ordinary fluid |
+| $\sum_{\jmath} T_{\imath\jmath}n_{\jmath}$ | The force per unit area across a surface with normal $n$; symmetric for an ordinary fluid |
 
 ## Further Reading
 

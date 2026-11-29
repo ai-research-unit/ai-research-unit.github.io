@@ -86,7 +86,7 @@ The parent action is linear in the auxiliary field and quadratic in the Dirac fi
 $$
 S_{GH}=\int\Bigl[\bigl(G_{\jmath}+\tfrac12 H_{\jmath}\bigr)^*i\check c_{\jmath\imath k}\tilde\nabla_{\Phi,\imath,ea} H_{\imath}-\bigl(\tilde\nabla_{\Phi,\imath,ea} H_{\jmath}\bigr)^*i\check c_{\jmath\imath k}\bigl(G_{\imath}+\tfrac12 H_{\imath}\bigr)+\tfrac{m-a}{2}\bigl(G\cdot G+G^*\cdot G^*\bigr)+\partial Z_{0\imath}/\partial x_{\imath}\Bigr],
 $$
-with $\tilde\nabla_\Phi_{ea}$ the derivative above carrying both insertions, the electromagnetic and the $a$-term. The *same* $\check c$ contracts the Dirac field, the auxiliary field and the derivative in both halves: the two eliminations are two ways of inverting one linear system, and the coupling constants $e$ and $a$ sit in the derivative while the mass $m$ sits in the quadratic terms. $Z_{0\imath}$ is a surface term, chosen so that the total divergence produced by the elimination vanishes.
+with $\tilde\nabla_{\Phi,ea}$ the derivative above carrying both insertions, the electromagnetic and the $a$-term. The *same* $\check c$ contracts the Dirac field, the auxiliary field and the derivative in both halves: the two eliminations are two ways of inverting one linear system, and the coupling constants $e$ and $a$ sit in the derivative while the mass $m$ sits in the quadratic terms. $Z_{0\imath}$ is a surface term, chosen so that the total divergence produced by the elimination vanishes.
 
 ### The Two Eliminations
 

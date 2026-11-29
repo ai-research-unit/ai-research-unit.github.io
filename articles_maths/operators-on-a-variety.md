@@ -92,7 +92,7 @@ and it restricts to an isomorphism $\operatorname{Aut}(X)\cong\operatorname{Aut}
 
 **Theorem (the automorphisms act on the operator layer).** Let $\digamma_{\mathrm{map}}\in\operatorname{Aut}(X)$. Then conjugation by $\digamma_{\mathrm{map}}^*$,
 $$
-\mathrm{Ad}_\digamma_{\mathrm{map}}(T) = (\digamma_{\mathrm{map}}^*)^{-1}\,T\,\digamma_{\mathrm{map}}^*,
+\mathrm{Ad}_{\digamma_{\mathrm{map}}}(T) = (\digamma_{\mathrm{map}}^*)^{-1}\,T\,\digamma_{\mathrm{map}}^*,
 $$
 is an automorphism of the $k$-algebra $\Gamma(X,\mathcal{O}_X)$ of multiplication operators, and the pushforward of derivations
 $$
@@ -100,7 +100,7 @@ $$
 $$
 is an isomorphism of Lie algebras $\operatorname{Der}_k(\mathcal{O}_X)\to\operatorname{Der}_k(\mathcal{O}_X)$. Hence $\operatorname{Aut}(X)$ acts on the operator layer by algebra automorphisms, and the multiplication operators are fixed by the action precisely when $\digamma_{\mathrm{map}}$ acts trivially on the global functions.
 
-*Proof.* Conjugation by an invertible element of a ring is a ring automorphism, and $\digamma_{\mathrm{map}}^*$ is invertible with inverse $(\digamma_{\mathrm{map}}^{-1})^*$. For the derivations, $\digamma_{\mathrm{map},*}D$ is the transport of the derivation $D$ along the $k$-algebra isomorphism $\digamma_{\mathrm{map}}^*$, so it is a derivation and the assignment is a Lie-algebra isomorphism because conjugation of operators preserves commutators. The fixed-multiplication statement is $\mathrm{Ad}_\digamma_{\mathrm{map}}(m_s) = m_{\digamma_{\mathrm{map}}^*(s)} = m_s$ for all $s$, that is $\digamma_{\mathrm{map}}^* = \mathrm{id}$.
+*Proof.* Conjugation by an invertible element of a ring is a ring automorphism, and $\digamma_{\mathrm{map}}^*$ is invertible with inverse $(\digamma_{\mathrm{map}}^{-1})^*$. For the derivations, $\digamma_{\mathrm{map},*}D$ is the transport of the derivation $D$ along the $k$-algebra isomorphism $\digamma_{\mathrm{map}}^*$, so it is a derivation and the assignment is a Lie-algebra isomorphism because conjugation of operators preserves commutators. The fixed-multiplication statement is $\mathrm{Ad}_{\digamma_{\mathrm{map}}}(m_s) = m_{\digamma_{\mathrm{map}}^*(s)} = m_s$ for all $s$, that is $\digamma_{\mathrm{map}}^* = \mathrm{id}$.
 
 **Example (the affine line and its inversions).** On $\mathbb{A}^1_k$ the automorphisms are the affine maps $t\mapsto at+b$ with $a\in k^\times$, $b\in k$, since these are exactly the invertible $k$-algebra endomorphisms of $k[t]$. The group is the affine group of the line, of dimension two, and its conjugation action sends the vector field $f(t)\partial/\partial t$ to $f(at+b)\partial/\partial t$ with the chain-rule factor $a^{-1}$ absorbed: precisely, $(\digamma_{\mathrm{map},*}D)(t) = a^{-1}D(at+b)$. On the projective line $\mathbb{P}^1_k$ the automorphism group is $\mathrm{PGL}_2(k)$, of dimension three, and the global vector fields form its three-dimensional Lie algebra $\mathrm{sl}_2(k)$.
 
@@ -141,7 +141,7 @@ The third class is the automorphisms of the variety, the invertible ring endomor
 | $\Omega^1_{X/k}$ | cotangent sheaf; $\mathcal{T}_X$ is its $\mathcal{O}_X$-dual |
 | $E=\sum_ix_i\partial/\partial x_i$ | Euler derivation of the polynomial ring |
 | $\operatorname{Aut}(X)$, $\digamma_{\mathrm{map}}^*$ | automorphism group; pullback of functions |
-| $\mathrm{Ad}_\digamma_{\mathrm{map}}(T)=(\digamma_{\mathrm{map}}^*)^{-1}T\digamma_{\mathrm{map}}^*$ | conjugation action of an automorphism on the operator layer |
+| $\mathrm{Ad}_{\digamma_{\mathrm{map}}}(T)=(\digamma_{\mathrm{map}}^*)^{-1}T\digamma_{\mathrm{map}}^*$ | conjugation action of an automorphism on the operator layer |
 | $k(X)$ | function field; rational functions pulled back by a dominant map |
 | $\digamma_{\mathrm{map}}^*$ on $H^i$ | action of an endomorphism on cohomology |
 | $\sum_i(-1)^i\operatorname{tr}(\digamma_{\mathrm{map}}^*\vert H^i(X,\mathcal{O}_X))$ | Lefschetz number of an endomorphism |

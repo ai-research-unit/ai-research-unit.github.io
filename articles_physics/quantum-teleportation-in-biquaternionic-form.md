@@ -113,8 +113,8 @@ $$
 |\tilde{Ξ}\rangle_1|Ξ^{+}\rangle_{23}
 =\tfrac12\Bigl[\,|Ξ^{+}\rangle_{12}|\tilde{Ξ}\rangle_3
 +|Ξ^{-}\rangle_{12}\,Z|\tilde{Ξ}\rangle_3
-+|\tilde{Ξ}_\rangle_{12}\,X|\tilde{Ξ}\rangle_3
-+|\tilde{Ξ}_\rangle_{12}\,(XZ)|\tilde{Ξ}\rangle_3\,\Bigr] .
++|\tilde{Ξ}\rangle_{12}\,X|\tilde{Ξ}\rangle_3
++|\tilde{Ξ}\rangle_{12}\,(XZ)|\tilde{Ξ}\rangle_3\,\Bigr] .
 $$
 
 *Proof.* Write $|\tilde{Ξ}\rangle=\alpha|0\rangle+\beta|1\rangle$ and expand the left-hand side in the computational basis:
@@ -133,9 +133,9 @@ $$
 $$
 
 $$
-|\tilde{Ξ}_\rangle_{12}:\ \tfrac12\left(\beta|0\rangle+\alpha|1\rangle\right)=\tfrac12 X|\tilde{Ξ}\rangle_3,
+|\tilde{Ξ}\rangle_{12}:\ \tfrac12\left(\beta|0\rangle+\alpha|1\rangle\right)=\tfrac12 X|\tilde{Ξ}\rangle_3,
 \qquad
-|\tilde{Ξ}_\rangle_{12}:\ \tfrac12\left(\alpha|1\rangle-\beta|0\rangle\right)=\tfrac12 (XZ)|\tilde{Ξ}\rangle_3 .
+|\tilde{Ξ}\rangle_{12}:\ \tfrac12\left(\alpha|1\rangle-\beta|0\rangle\right)=\tfrac12 (XZ)|\tilde{Ξ}\rangle_3 .
 $$
 
 Collecting the four terms gives the stated identity.

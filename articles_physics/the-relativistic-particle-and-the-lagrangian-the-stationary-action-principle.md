@@ -81,7 +81,7 @@ $$
 \mathrm{Sc}\bigl(\tilde Q\tilde Q^{*}\bigr)=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}\ge 0 ,
 $$
 
-and the difference between the two sums is the whole of the distinction. **Proposition.** *The Hermitian form is positive definite on $\mathbb{B}$, vanishing only at $\tilde Q=0$, with realified inertia $(8,0)$; the bilinear form is complex valued, indefinite, of realified inertia $(4,4)$, and degenerate exactly on the zero-divisor cone $N=0$.* The first statement is read off a sum of non-negative terms — the identity $\mathrm{Sc}(\tilde Q\tilde Q^{*})=\sum_\imath\lvert Q_\imath\rvert^{2}$ proved in §*The variation of the Hermitian norm* — and it is sharp, with equality only at the zero element; the second is read off a form of signature $(3,1)$ on the real part and $(1,3)$ on the imaginary part, and it is not positive on any real subspace of dimension greater than one.
+and the difference between the two sums is the whole of the distinction. **Proposition.** *The Hermitian form is positive definite on $\mathbb{B}$, vanishing only at $\tilde Q=0$, with realified inertia $(8,0)$; the bilinear form is complex valued, indefinite, of realified inertia $(4,4)$, and degenerate exactly on the zero-divisor cone $N=0$.* The first statement is read off a sum of non-negative terms — the identity $\mathrm{Sc}(\tilde Q\tilde Q^{*})=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ proved in §*The variation of the Hermitian norm* — and it is sharp, with equality only at the zero element; the second is read off a form of signature $(3,1)$ on the real part and $(1,3)$ on the imaginary part, and it is not positive on any real subspace of dimension greater than one.
 
 **A mass term therefore has to use the Hermitian form**, since a mass term built from the bilinear one would be complex as well as indefinite. The kinetic term uses the Hermitian form too, and its sign is a separate question from its definiteness: **the pairing is definite on the field, but the contraction of two gradients carries the metric**, so the kinetic term is indefinite in exactly the way the d'Alembertian is, and the overall minus in front of it is what leaves the on-shell energy positive. Positivity of the field's norm and positivity of the energy are two different statements, and this article needs both: the first is why the mass term is a modulus, the second is why the kinetic term carries its minus.
 
@@ -116,28 +116,28 @@ $$
 
 and stationarity for every $\delta\tilde\Xi^{*}$ is $\mathcal E=0$, because $\mathrm{Sc}(\delta\tilde\Xi^{*}\mathcal E)$ vanishes for every $\delta\tilde\Xi^{*}$ only if $\mathcal E$ does. The operator $\mathcal E$ is the Euler–Lagrange operator of the functional, and $\mathcal E=0$ is the same content as the component system, written once.
 
-**The worked case.** For the quadratic functional of §*The relativistic field*, $\mathcal L=+\sum_{\imath}(\partial_\imath\xi^{*})(\partial_\imath\xi)+m_0^{2}\xi^{*}\xi$ with $m_0:=2\pi\nu_m$, the two steps are one derivative and one integration by parts,
+**The worked case.** For the quadratic functional of §*The relativistic field*, $\mathcal L=+\sum_{\imath}(\partial_{\imath}\xi^{*})(\partial_{\imath}\xi)+m_0^{2}\xi^{*}\xi$ with $m_0:=2\pi\nu_m$, the two steps are one derivative and one integration by parts,
 
 $$
-\delta S=\int d^{4}r\sum_{\imath}(\partial_\imath\delta\xi^{*})(\partial_\imath\xi)+m_0^{2}\int d^{4}r\,\delta\xi^{*}\xi
-=-\int d^{4}r\,\delta\xi^{*}\Bigl(\sum_{\imath}\partial_\imath^{2}\xi-m_0^{2}\xi\Bigr) ,
+\delta S=\int d^{4}r\sum_{\imath}(\partial_{\imath}\delta\xi^{*})(\partial_{\imath}\xi)+m_0^{2}\int d^{4}r\,\delta\xi^{*}\xi
+=-\int d^{4}r\,\delta\xi^{*}\Bigl(\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi\Bigr) ,
 $$
 
-the second equality discarding the surface term of §*The boundary term*. So stationarity is $\sum_\imath\partial_\imath^{2}\xi-m_0^{2}\xi=0$, that is $(\Box_\Phi-m_0^{2})\xi=0$ by the identification $\sum_\imath\partial_\imath^{2}=\Box_\Phi$ of the conventions. **Nothing else is used**: no assumption about the algebra beyond the product, and no sign that is not the i of the temporal coordinate.
+the second equality discarding the surface term of §*The boundary term*. So stationarity is $\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi=0$, that is $(\Box_\Phi-m_0^{2})\xi=0$ by the identification $\sum_{\imath}\partial_{\imath}^{2}=\Box_\Phi$ of the conventions. **Nothing else is used**: no assumption about the algebra beyond the product, and no sign that is not the i of the temporal coordinate.
 
 **The general element.** With $\tilde\Xi=\sum_\rho\Xi_\rho e_\rho$ the same two steps give a coupled system, because the basis element standing between two coefficients is not central. Expanding,
 
 $$
 \mathrm{Sc}\Bigl[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\Xi^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde\Xi\bigr)\Bigr]
-=\sum_{\imath,\rho,\jmath,\sigma}\mathsf{K}_{\imath\rho\jmath\sigma}\bigl(\partial_\imath\Xi_\rho\bigr)^{*}\bigl(\partial_\jmath\Xi_\sigma\bigr) ,
+=\sum_{\imath,\rho,\jmath,\sigma}\mathsf{K}_{\imath\rho\jmath\sigma}\bigl(\partial_{\imath}\Xi_\rho\bigr)^{*}\bigl(\partial_{\jmath}\Xi_\sigma\bigr) ,
 \qquad
-\mathsf{K}_{\imath\rho\jmath\sigma}:=\mathrm{Sc}\bigl(e_{\imath}^{\natural}e_\rho e_\jmath e_\sigma\bigr) ,
+\mathsf{K}_{\imath\rho\jmath\sigma}:=\mathrm{Sc}\bigl(e_{\imath}^{\natural}e_\rho e_{\jmath} e_\sigma\bigr) ,
 $$
 
 and the equation for each $\rho$ is
 
 $$
-\sum_{\imath,\jmath,\sigma}\mathsf{K}_{\imath\rho\jmath\sigma}\,\partial_\imath\partial_\jmath\Xi_\sigma-m_0^{2}\Xi_\rho=0 .
+\sum_{\imath,\jmath,\sigma}\mathsf{K}_{\imath\rho\jmath\sigma}\,\partial_{\imath}\partial_{\jmath}\Xi_\sigma-m_0^{2}\Xi_\rho=0 .
 $$
 
 The tensor is **not** $\delta_{\imath\jmath}\delta_{\rho\sigma}$, and §*The general biquaternion field* states exactly which of its entries survive.
@@ -292,13 +292,13 @@ $$
 \mathcal{L}=-\mathrm{Sc}\Bigl[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\Xi^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde\Xi\bigr)\Bigr]-m_0^{2}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr) .
 $$
 
-**Proposition (the mass separates and the kinetic term does not).** *The mass term is central, $\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=\sum_\rho\lvert\Xi_\rho\rvert^{2}$, a multiple of the identity on the four complex coefficients. The kinetic term is not central: it is the constant tensor $\mathsf{K}_{\imath\rho\jmath\sigma}=\mathrm{Sc}(e_{\imath}^{\natural}e_\rho e_\jmath e_\sigma)$ of §*The biquaternionic Euler–Lagrange equation* applied to the gradient, and $\mathsf{K}\neq\delta_{\imath\jmath}\delta_{\rho\sigma}$.* The first half is the diagonal of the Hermitian pairing; the second is one multiplication of basis elements.
+**Proposition (the mass separates and the kinetic term does not).** *The mass term is central, $\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=\sum_\rho\lvert\Xi_\rho\rvert^{2}$, a multiple of the identity on the four complex coefficients. The kinetic term is not central: it is the constant tensor $\mathsf{K}_{\imath\rho\jmath\sigma}=\mathrm{Sc}(e_{\imath}^{\natural}e_\rho e_{\jmath} e_\sigma)$ of §*The biquaternionic Euler–Lagrange equation* applied to the gradient, and $\mathsf{K}\neq\delta_{\imath\jmath}\delta_{\rho\sigma}$.* The first half is the diagonal of the Hermitian pairing; the second is one multiplication of basis elements.
 
-**Exactly one $\sigma$ survives for each triple.** The product $e_{\imath}^{\natural}e_\rho e_\jmath$ is $\pm$ a single basis element $e_\kappa$, because the basis is closed under multiplication up to sign, and $\mathrm{Sc}(e_\kappa e_\sigma)=\sigma_\kappa\delta_{\kappa\sigma}$ with $\sigma_t=+1$ and $\sigma_\imath=-1$ for the spatial indices. **So each of the $4^{3}$ triples $(\imath,\rho,\jmath)$ contributes one entry: $64$ of the $256$ are nonzero, and $16$ of those have $\rho=\sigma$, the ones with $\jmath=\imath$, four for each $\rho$.** The remaining $48$ carry $\rho\neq\sigma$ and couple different components. The count was made twice — from this argument and by multiplying the basis elements — and agrees entry by entry, not only in total.
+**Exactly one $\sigma$ survives for each triple.** The product $e_{\imath}^{\natural}e_\rho e_{\jmath}$ is $\pm$ a single basis element $e_\kappa$, because the basis is closed under multiplication up to sign, and $\mathrm{Sc}(e_\kappa e_\sigma)=\sigma_\kappa\delta_{\kappa\sigma}$ with $\sigma_t=+1$ and $\sigma_{\imath}=-1$ for the spatial indices. **So each of the $4^{3}$ triples $(\imath,\rho,\jmath)$ contributes one entry: $64$ of the $256$ are nonzero, and $16$ of those have $\rho=\sigma$, the ones with $\jmath=\imath$, four for each $\rho$.** The remaining $48$ carry $\rho\neq\sigma$ and couple different components. The count was made twice — from this argument and by multiplying the basis elements — and agrees entry by entry, not only in total.
 
-**What the kinetic term is for the central field, and what it is not.** With $\tilde\Xi=\xi\,e_t$ the tensor collapses, $\mathsf{K}_{\imath t\jmath t}=\mathrm{Sc}(e_{\imath}^{\natural}e_\jmath)=\delta_{\imath\jmath}$, and
+**What the kinetic term is for the central field, and what it is not.** With $\tilde\Xi=\xi\,e_t$ the tensor collapses, $\mathsf{K}_{\imath t\jmath t}=\mathrm{Sc}(e_{\imath}^{\natural}e_{\jmath})=\delta_{\imath\jmath}$, and
 $$
-\mathrm{Sc}\Bigl[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\Xi^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde\Xi\bigr)\Bigr]=\sum_{\imath}\bigl(\partial_\imath\xi^{*}\bigr)\bigl(\partial_\imath\xi\bigr)
+\mathrm{Sc}\Bigl[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\Xi^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde\Xi\bigr)\Bigr]=\sum_{\imath}\bigl(\partial_{\imath}\xi^{*}\bigr)\bigl(\partial_{\imath}\xi\bigr)
 =-\Bigl\lvert\frac{\partial\xi}{\partial r'_t}\Bigr\rvert^{2}+\bigl\lvert\vec\nabla\xi\bigr\rvert^{2} .
 $$
 **The second equality is the point.** The sum is not a four-dimensional Dirichlet energy: there is no modulus on the temporal term, the derivative there is $-i\partial/\partial r'_t$, and the two factors carry the sign between them. What the term is, is the **Minkowski contraction** of the gradient of a scalar — negative along the temporal direction, positive along the spatial ones — and it is indefinite for that reason alone. The Hermitian pairing made the *mass* term positive; it does not make the *kinetic* term positive. What turns the temporal sign around is the $i$ of the coordinate, spent twice — once in $(\partial_{R_t}\xi^{*})(\partial_{R_t}\xi)=(-\partial^{2}_{r'_t})$ and once more in the $\delta_{\imath\jmath}$ term of the canonical tensor — so that the energy density comes out as a sum of squares while the Lagrangian does not; the companion Noether article carries that through in §*The canonical tensor*. §*The reality condition and the pairing* states the same distinction in the abstract, and this display is its concrete form.
@@ -340,11 +340,11 @@ $$
 $$
 so that the real and imaginary parts of the single complex invariant carry the two classical invariants, $\mathrm{Re}\,\langle\tilde{F}\rangle_{\natural} = -(\epsilon\vec E^2 - \mu\vec H^2)$ and $\mathrm{Im}\,\langle\tilde{F}\rangle_{\natural} = -2\sqrt{\epsilon\mu}\,\vec E\cdot\vec H$; with the overall minus sign the Lagrangian is $-\frac12\mathrm{Re}\,\langle\tilde{F}\rangle_{\natural} = \frac12(\epsilon\vec E^2 - \mu\vec H^2)$, the standard Maxwell density. The identity holds for every field, since $\langle\tilde F\rangle_\natural=\tilde F\tilde F^{\natural}=\vec F\cdot\vec F$ is the bilinear form of the pure element $\vec F=i\vec E-c\vec B$, and $\vec F\cdot\vec F$ expands into exactly those two invariants.
 
-**The variation, with the two steps written out.** Since $\tilde F=c\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}\bigr)$ is linear in the potential, $\delta\mathcal L_{\mathrm{Maxwell}}=-\frac12\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta F_{\imath\jmath}$ and $\delta F_{\imath\jmath}=\partial_\imath\delta A_\jmath-\partial_\jmath\delta A_\imath$. One integration by parts gives
+**The variation, with the two steps written out.** Since $\tilde F=c\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}\bigr)$ is linear in the potential, $\delta\mathcal L_{\mathrm{Maxwell}}=-\frac12\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta F_{\imath\jmath}$ and $\delta F_{\imath\jmath}=\partial_{\imath}\delta A_{\jmath}-\partial_{\jmath}\delta A_{\imath}$. One integration by parts gives
 $$
-\delta S_{\mathrm{Maxwell}}=\int\sum_{\imath,\jmath}\Bigl(\partial_\imath F_{\imath\jmath}\Bigr)\delta A_\jmath\,d^4r-\oint_{\partial\Omega}\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta A_\jmath\,n_{\imath}\,d\Sigma ,
+\delta S_{\mathrm{Maxwell}}=\int\sum_{\imath,\jmath}\Bigl(\partial_{\imath} F_{\imath\jmath}\Bigr)\delta A_{\jmath}\,d^4r-\oint_{\partial\Omega}\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta A_{\jmath}\,n_{\imath}\,d\Sigma ,
 $$
-so stationarity for variations vanishing on the surface is $\sum_{\imath}\partial_\imath F_{\imath\jmath}=0$: the inhomogeneous Maxwell pair with zero source. **The other pair is not an equation of motion.** $\partial_\imath F_{\jmath\sigma}+\partial_\jmath F_{\sigma\imath}+\partial_\sigma F_{\imath\jmath}=0$ is the Bianchi identity, and it holds because $\tilde F$ is a curl of $\tilde A_\Phi$ and not because of any stationarity — a fact the companion *The Minimal Coupling in Biquaternionic Form* states for the same reason. The surface term is the flux of the field through the boundary, and the data it fixes — the incoming and outgoing radiation — is the classical boundary condition of §*The stationary-action principle*.
+so stationarity for variations vanishing on the surface is $\sum_{\imath}\partial_{\imath} F_{\imath\jmath}=0$: the inhomogeneous Maxwell pair with zero source. **The other pair is not an equation of motion.** $\partial_{\imath} F_{\jmath\sigma}+\partial_{\jmath} F_{\sigma\imath}+\partial_\sigma F_{\imath\jmath}=0$ is the Bianchi identity, and it holds because $\tilde F$ is a curl of $\tilde A_\Phi$ and not because of any stationarity — a fact the companion *The Minimal Coupling in Biquaternionic Form* states for the same reason. The surface term is the flux of the field through the boundary, and the data it fixes — the incoming and outgoing radiation — is the classical boundary condition of §*The stationary-action principle*.
 
 ### The first-order actions
 
@@ -408,7 +408,7 @@ $$
 -\bigl\lvert\partial'_{r'_t}\xi'\bigr\rvert^{2}+\bigl\lvert\vec\nabla'\xi'\bigr\rvert^{2}
 =-\bigl\lvert\partial_{r'_t}\xi\bigr\rvert^{2}+\bigl\lvert\vec\nabla\xi\bigr\rvert^{2} ,
 $$
-because the two cross terms $\mp2\cosh\theta\sinh\theta\,\mathrm{Re}(\partial_{r'_t}\xi\,\overline{\partial_x\xi})$ are equal and cancel, the remaining factor being $\cosh^{2}\theta-\sinh^{2}\theta=1$. **That cancellation is the invariance of the kinetic term**, and it is a statement about the metric rather than about the pairing: the Hermitian pairing supplies the moduli, and the metric supplies the relative sign that makes them contract into a Lorentz scalar. In the $\tilde R$-coordinates the same computation is the statement that $\sum_{\imath}(\partial_\imath\xi^{*})(\partial_\imath\xi)$ contracts with the unit metric that the rotor preserves, since the induced map on the index is complex orthogonal, $M^{\mathsf T}M=1$.
+because the two cross terms $\mp2\cosh\theta\sinh\theta\,\mathrm{Re}(\partial_{r'_t}\xi\,\overline{\partial_x\xi})$ are equal and cancel, the remaining factor being $\cosh^{2}\theta-\sinh^{2}\theta=1$. **That cancellation is the invariance of the kinetic term**, and it is a statement about the metric rather than about the pairing: the Hermitian pairing supplies the moduli, and the metric supplies the relative sign that makes them contract into a Lorentz scalar. In the $\tilde R$-coordinates the same computation is the statement that $\sum_{\imath}(\partial_{\imath}\xi^{*})(\partial_{\imath}\xi)$ contracts with the unit metric that the rotor preserves, since the induced map on the index is complex orthogonal, $M^{\mathsf T}M=1$.
 
 The free particle's integrand is a function of $\langle d\tilde R_\Phi\rangle_{\natural}$ and is invariant by the polarisation above; the mass term is the Hermitian norm and is invariant because $\lvert\xi\rvert^{2}$ is a scalar; and the kinetic term is the computation just made. Hence
 $$
@@ -471,7 +471,7 @@ The symmetries of the action are the central phase, giving the material-sector c
 | $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ | External four-potential |
 | $m\,du_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$ | Lorentz force; component form, standard |
 | $\mathcal{L} = +\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})] + (2\pi\nu_m)^{2}\mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}]$ | Scalar field Lagrangian; the overall sign is the one for which $T_{00}>0$ |
-| $\mathsf{K}_{\imath\rho\jmath\sigma} = \mathrm{Sc}(e_{\imath}^{\natural}e_\rho e_\jmath e_\sigma)$ | Kinetic tensor of a general element; $64$ of $256$ entries nonzero, $48$ with $\rho\neq\sigma$, not $\delta_{\imath\jmath}\delta_{\rho\sigma}$ |
+| $\mathsf{K}_{\imath\rho\jmath\sigma} = \mathrm{Sc}(e_{\imath}^{\natural}e_\rho e_{\jmath} e_\sigma)$ | Kinetic tensor of a general element; $64$ of $256$ entries nonzero, $48$ with $\rho\neq\sigma$, not $\delta_{\imath\jmath}\delta_{\rho\sigma}$ |
 | $S_{\mathrm{int}} = -ϙ\int\mathrm{Sc}(\tilde A_\Phi\,\overline{d\tilde R_\Phi})$ | Coupling of a charge to an external potential; $=-ϙ\int(a'_t c\,dr'_t-\vec A\cdot d\vec r)$ |
 | $\tilde P_{\Phi,\mathrm{can}} = \tilde P_{\Phi}+ϙ\tilde A_{\Phi}$ | Canonical four-momentum, in the convention of the coupling |
 | $m_0 = 2\pi\nu_m = mc$ | The mass parameter, the mass in the units of the d'Alembertian |

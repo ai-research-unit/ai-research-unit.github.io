@@ -7,10 +7,10 @@
 **The answer.**
 
 $$
-\boxed{\;\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Phi}^{2}\Xi+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1+(\text{quartic})=0\qquad\big|\qquad \bigl(i\partial\!\!\!/\,+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0\;}
+\boxed{\;\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Xi}\Xi+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1+(\text{quartic})=0\qquad\big|\qquad \bigl(i\partial\!\!\!/\,+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0\;}
 $$
 
-**Three equations, and they are of three different kinds: one linear and decoupled, one nonlinear and matrix-valued, one first-order and linear in $\xi$ for a prescribed $\Xi$.** The first is the prototype's equation repeated fifteen times, so the *equations* collapse exactly as the Lagrangian did. **The second is one equation and not sixteen**, and its trace forces the four in $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ — that is where the normalisation question is settled. **The third has a mass matrix that vanishes in the vacuum**, so above VR the fermions are massless even though the Yukawa coupling is not zero.
+**Three equations, and they are of three different kinds: one linear and decoupled, one nonlinear and matrix-valued, one first-order and linear in $\xi$ for a prescribed $\Xi$.** The first is the prototype's equation repeated fifteen times, so the *equations* collapse exactly as the Lagrangian did. **The second is one equation and not sixteen**, and its trace forces the four in $\mu_{\Xi}+4\mu_{s}$ — that is where the normalisation question is settled. **The third has a mass matrix that vanishes in the vacuum**, so above VR the fermions are massless even though the Yukawa coupling is not zero.
 
 **The scope, because every statement below depends on it.** This article is **above VR only**. $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*; above it the group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and the phase is unbroken. **Nothing here is a statement about the phase below VR**, and no equation below is named after a below-VR particle — **the three familiar names are refused, with reasons, in the section this article devotes to the refusal.**
 
@@ -30,7 +30,7 @@ $$
 **The scalar.** One Hermitian matrix, one variation, and the potential contributes its gradient: with $\Xi$ Hermitian and $\operatorname{tr}(\nabla_{\Xi}V\,\delta\Xi)\equiv\delta V$,
 
 $$
-\nabla_{\Xi}V=2\mu_{\Phi}^{2}\Xi+2\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1
+\nabla_{\Xi}V=2\mu_{\Xi}\Xi+2\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1
 +4\lambda_{1}\Xi^{3}+4\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)\Xi
 +2\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)\bigl(\operatorname{tr}\Xi^{2}\bigr)\mathbb 1
 +2\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\Xi
@@ -94,12 +94,12 @@ $$
 
 **One equation, sixteen real components, and a definite split.**
 
-> **Convention, stated once for this whole article.** $V$ carries $\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}$ with **unit** coefficient, as in [the potential article](the-primordial-potential-one-symmetric-minimum-above-m-c.html), so the quadratic Lagrangian term is $-\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$ and **not** $-\tfrac12\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$. **A reader who prefers the halved form must also replace $\mu_{2}^{2}\to\tfrac12\mu_{2}^{2}$ and $\mu_{\Phi}^{2}+4\mu_{2}^{2}\to\mu_{\Phi}^{2}+2\mu_{2}^{2}$**, and nothing else changes: the two conventions differ by the definition of one symbol, and every number below is in the unit one. The translation table is in [the two-masses article](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html).
+> **Convention, stated once for this whole article.** $V$ carries $\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}$ with **unit** coefficient, as in [the potential article](the-primordial-potential-one-symmetric-minimum-above-m-c.html), so the quadratic Lagrangian term is $-\mu_{s}(\operatorname{tr}\Xi)^{2}$ and **not** $-\tfrac12\mu_{s}(\operatorname{tr}\Xi)^{2}$. **A reader who prefers the halved form must also replace $\mu_{s}\to\tfrac12\mu_{s}$ and $\mu_{\Xi}+4\mu_{s}\to\mu_{\Xi}+2\mu_{s}$**, and nothing else changes: the two conventions differ by the definition of one symbol, and every number below is in the unit one. The translation table is in [the two-masses article](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html).
 
 **Dividing the variation by two,
 
 $$
-\Box\Xi+\mu_{\Phi}^{2}\Xi+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1
+\Box\Xi+\mu_{\Xi}\Xi+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1
 +2\lambda_{1}\Xi^{3}+2\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)\Xi
 +\lambda_{3}\Bigl[\bigl(\operatorname{tr}\Xi\bigr)\bigl(\operatorname{tr}\Xi^{2}\bigr)\mathbb 1+\bigl(\operatorname{tr}\Xi\bigr)^{2}\Xi\Bigr]
 +2\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{3}\mathbb 1=0 .
@@ -110,17 +110,17 @@ $$
 $$
 \Xi=\Xi_{0}+\frac{s}{4}\mathbb 1
 \quad\Longrightarrow\quad
-\Box\Xi_{0}+\mu_{\Phi}^{2}\Xi_{0}=0,
+\Box\Xi_{0}+\mu_{\Xi}\Xi_{0}=0,
 \qquad
-\Box s+\bigl(\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)s=0 .
+\Box s+\bigl(\mu_{\Xi}+4\mu_{s}\bigr)s=0 .
 $$
 
-**The four is produced here by the equation and not by a convention, and this is the definitive check on the normalisation.** Taking the trace of the linearised matrix equation gives $\Box(\operatorname{tr}\Xi)+\mu_{\Phi}^{2}\operatorname{tr}\Xi+\mu_{2}^{2}(\operatorname{tr}\mathbb 1)\operatorname{tr}\Xi=0$, **and $\operatorname{tr}\mathbb 1=4$ because the matrix is $4\times4$.** There is no free choice about it: the factor multiplying $\mu_{2}^{2}$ is the dimension of the matrix, and any normalisation that reports $\mu_{\Phi}^{2}+2\mu_{2}^{2}$ has counted the four at half weight.
+**The four is produced here by the equation and not by a convention, and this is the definitive check on the normalisation.** Taking the trace of the linearised matrix equation gives $\Box(\operatorname{tr}\Xi)+\mu_{\Xi}\operatorname{tr}\Xi+\mu_{s}(\operatorname{tr}\mathbb 1)\operatorname{tr}\Xi=0$, **and $\operatorname{tr}\mathbb 1=4$ because the matrix is $4\times4$.** There is no free choice about it: the factor multiplying $\mu_{s}$ is the dimension of the matrix, and any normalisation that reports $\mu_{\Xi}+2\mu_{s}$ has counted the four at half weight.
 
 | projection | equation | modes | mass$^{2}$ |
 |---|---|---|---|
-| $\Xi_{0}$, traceless | $\Box\Xi_{0}+\mu_{\Phi}^{2}\Xi_{0}=0$ | $15$ | $\mu_{\Phi}^{2}$ |
-| $s=\operatorname{tr}\Xi$, trace | $\Box s+\bigl(\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)s=0$ | $1$ | $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ |
+| $\Xi_{0}$, traceless | $\Box\Xi_{0}+\mu_{\Xi}\Xi_{0}=0$ | $15$ | $\mu_{\Xi}$ |
+| $s=\operatorname{tr}\Xi$, trace | $\Box s+\bigl(\mu_{\Xi}+4\mu_{s}\bigr)s=0$ | $1$ | $\mu_{\Xi}+4\mu_{s}$ |
 
 **The trace of the equation and the trace direction are different objects, and the difference matters later.** The trace of the *equation* is not closed in $s$ alone once the quartics are present — it contains $\operatorname{tr}\Xi^{3}$ — **so one cannot solve for the trace component by itself.** What *is* closed is the **trace direction**, the subspace $\Xi\propto\mathbb 1$, because every quartic monomial evaluated on $\Xi=c\,\mathbb 1$ is a multiple of $\mathbb 1$: **that subspace is invariant under the equation, which is why a single-field reduction exists at all.**
 
@@ -129,7 +129,7 @@ $$
 $$
 \Xi=c\,\mathbb 1:
 \qquad
-\Box c+c\Bigl[\bigl(\mu_{\Phi}^{2}+4\mu_{2}^{2}\bigr)+2\Lambda_{4}\,c^{2}\Bigr]=0,
+\Box c+c\Bigl[\bigl(\mu_{\Xi}+4\mu_{s}\bigr)+2\Lambda_{4}\,c^{2}\Bigr]=0,
 \qquad
 \Lambda_{4}\equiv\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4} .
 $$
@@ -200,8 +200,8 @@ $$
 | sector | amplitude | on-shell condition | multiplicity |
 |---|---|---|---|
 | connections | transverse $\varepsilon_{\jmath}$ with $k\!\cdot\!\varepsilon=0$ | $k^{2}=0$ | $2\times15=30$ |
-| traceless scalars | any traceless Hermitian wave | $k^{2}+\mu_{\Phi}^{2}=0$ | $15$ |
-| trace scalar | $\propto\mathbb 1$ | $k^{2}+\mu_{\Phi}^{2}+4\mu_{2}^{2}=0$ | $1$ |
+| traceless scalars | any traceless Hermitian wave | $k^{2}+\mu_{\Xi}=0$ | $15$ |
+| trace scalar | $\propto\mathbb 1$ | $k^{2}+\mu_{\Xi}+4\mu_{s}=0$ | $1$ |
 | Weyl fields, vacuum | one helicity each | $k^{2}=0$ | $16$ fields |
 
 **The count of $30$ is the count of physical connection modes, and it is the number the no-Proca statement is about.** It is two per label, not three: **the missing one is the gauge direction, and calling it missing is the whole content of the case.**
@@ -214,7 +214,7 @@ $$
 
 $$
 \ddot\tau+m_{t}^{2}\tau+\frac{\Lambda_{4}}{4}\tau^{3}=0,
-\qquad m_{t}^{2}=\mu_{\Phi}^{2}+4\mu_{2}^{2},
+\qquad m_{t}^{2}=\mu_{\Xi}+4\mu_{s},
 $$
 
 and it is solved exactly by a Jacobi cosine:
@@ -253,8 +253,8 @@ $$
 2. The connection equation is sourceless because no term carries a current at $g_{4}=0$, not because a current was dropped.
 3. General connection solution $A^{T}+\partial\alpha$ with $\partial\!\cdot\!A^{T}=0$ and $\Box A^{T}=0$, $\alpha$ unconstrained; $\Box\alpha=0$ only as a Lorenz-gauge residual condition; $2$ polarisations per label, $30$ physical modes.
 4. The longitudinal part is a gauge orbit, so no third polarisation and no Proca equation; the mass term is not invariant under $A\to A+\partial\alpha$.
-5. Trace of the linearised matrix equation multiplies $\mu_{2}^{2}$ by $\operatorname{tr}\mathbb 1=4$, giving $\mu_{\Phi}^{2}+4\mu_{2}^{2}$; the traceless part gives $\mu_{\Phi}^{2}$ fifteen times.
-6. The trace *direction* is invariant and gives $\Box c+c\bigl[(\mu_{\Phi}^{2}+4\mu_{2}^{2})+2\Lambda_{4}c^{2}\bigr]=0$; the trace *component* is not closed, because the trace of the equation contains $\operatorname{tr}\Xi^{3}$.
+5. Trace of the linearised matrix equation multiplies $\mu_{s}$ by $\operatorname{tr}\mathbb 1=4$, giving $\mu_{\Xi}+4\mu_{s}$; the traceless part gives $\mu_{\Xi}$ fifteen times.
+6. The trace *direction* is invariant and gives $\Box c+c\bigl[(\mu_{\Xi}+4\mu_{s})+2\Lambda_{4}c^{2}\bigr]=0$; the trace *component* is not closed, because the trace of the equation contains $\operatorname{tr}\Xi^{3}$.
 7. $\mathbb M(0)=0$, so the vacuum fermion equation is free and massless; a mass requires a displaced $\Xi$, and squaring closes only for constant $\Xi$.
 8. $\zeta$ enters no equation; $\theta_{4}$ enters none, being a total derivative.
 9. $\tau=A\,\mathrm{cn}(\Omega t,\kappa)$ solves the homogeneous trace equation with $\Omega^{2}=m_{t}^{2}+\tfrac14\Lambda_{4}A^{2}$ and $\kappa^{2}=\Lambda_{4}A^{2}/(8\Omega^{2})$, and reduces to $\cos(m_{t}t)$ as $A\to0$.
@@ -264,7 +264,7 @@ $$
 
 **The collapse of the Lagrangian is matched by a collapse of the equations, and the match is exact in one sector and partial in another.** The connection equation is the prototype's, fifteen times, **linear, sourceless, decoupled, superposable at any amplitude, and with the fifteen labels exactly degenerate** — the only sector of the case with all four properties.
 
-**The scalar sector is one matrix equation, and its trace settles the normalisation.** Linearising about the vacuum gives $\mu_{\Phi}^{2}$ on the fifteen traceless modes and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ on the trace; **the four is $\operatorname{tr}\mathbb 1$, produced by taking the trace of the equation itself** — the factor is a matrix dimension and is not a convention, though the *value* of $\mu_{2}^{2}$ that it multiplies is, as the convention block above states. The trace *component* is not a closed system once the quartic is present; the trace *direction* is, and it is the only closed reduction the case has.
+**The scalar sector is one matrix equation, and its trace settles the normalisation.** Linearising about the vacuum gives $\mu_{\Xi}$ on the fifteen traceless modes and $\mu_{\Xi}+4\mu_{s}$ on the trace; **the four is $\operatorname{tr}\mathbb 1$, produced by taking the trace of the equation itself** — the factor is a matrix dimension and is not a convention, though the *value* of $\mu_{s}$ that it multiplies is, as the convention block above states. The trace *component* is not a closed system once the quartic is present; the trace *direction* is, and it is the only closed reduction the case has.
 
 **The fermion equation carries a mass matrix that vanishes in the vacuum.** Above VR the phase sits at $\Xi=0$, so $\mathbb M(0)=0$ and the sixteen Weyl fields are massless; **the Yukawa terms are the apparatus for a mass and not a mass**, and they matter only off-vacuum, where they also source the scalar equation through $\bar\xi\xi$.
 
@@ -281,7 +281,7 @@ $$
 | $\Xi_{0}$, $s$ | traceless part of $\Xi$, and $s=\operatorname{tr}\Xi$; the two linearised blocks |
 | $\mathbb M(\Xi)$ | $y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, linear in $\Xi$; vanishes in the vacuum |
 | $\Lambda_{4}$ | $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$, the effective quartic on the trace direction |
-| $m_{t}^{2}$ | $\mu_{\Phi}^{2}+4\mu_{2}^{2}$, the trace-mode mass squared |
+| $m_{t}^{2}$ | $\mu_{\Xi}+4\mu_{s}$, the trace-mode mass squared |
 | $\Omega$, $\kappa$ | frequency and modulus of the elliptic-cosine solution |
 | $k^{2}$ | $\sum_{\imath}\varepsilon_{\imath}k_{\imath}^{2}$ in the frame's convention |
 

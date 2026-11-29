@@ -23,7 +23,7 @@ $$
 | $G_{a,\mu}$ | $8$ | $\mathbf8$ | $0$ | $0$ |
 | $A_\mu$ | $1$ | $\mathbf1$ | $0$ | $0$ |
 | $Z_\mu$ | $1$ | $\mathbf1$ | $0$ | $M_Z$ |
-| $W_{+}_\mu$, $W_{-}_\mu$ | $2$ | $\mathbf1$ | $\pm1$ | $M_W$ |
+| $W_{+,\mu}$, $W_{-,\mu}$ | $2$ | $\mathbf1$ | $\pm1$ | $M_W$ |
 
 **Why twelve and not eleven.** The eight gluons are the adjoint of $\mathrm{SU}(3)_c$; the photon, the $Z$ and the charged pair are four real fields. Eight plus four is twelve.
 
@@ -115,7 +115,7 @@ The content has five absences, and each would add rows: no right-handed neutrino
 
 | Symbol | Meaning |
 |---|---|
-| $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W_{\pm}_\mu$ | The twelve gauge fields in the mass basis |
+| $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W_{\pm,\mu}$ | The twelve gauge fields in the mass basis |
 | $h$ | The one physical scalar |
 | slot | one chirality of one species |
 | $T_3$, $Y$, $Q=T_3+Y$ | Weak isospin, hypercharge and electric charge |

@@ -61,19 +61,19 @@ so the curl term carries the propagation, the square of the scalar carries the c
 
 ## The Equations, and the Divergence Across Them
 
-**The four equations.** Varying $arrho$ and the three frame parameters gives four Euler–Lagrange equations: one for the scale, and three for the rapidity and the two angles of the axis. The frame's three are the polar companion's frame transport; the scale's is the scale equation with the frame's quadratic source.
+**The four equations.** Varying $\varrho$ and the three frame parameters gives four Euler–Lagrange equations: one for the scale, and three for the rapidity and the two angles of the axis. The frame's three are the polar companion's frame transport; the scale's is the scale equation with the frame's quadratic source.
 
 **Continuity is the divergence of all four, and the divergence is an identity.** The field strength is antisymmetric, so the divergence of its divergence vanishes:
 
 $$
-\partial_{\imath}igl(	ext{the field equation}igr)_{\imath}=0
+\partial_{\imath}\bigl(	ext{the field equation}\bigr)_{\imath}=0
 \qquad\Longrightarrow\qquad
-m^{2}\sum_{\imath}arepsilon_{\imath}\partial_{\imath}A_{\imath}=0
+m^{2}\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}A_{\imath}=0
 \qquad\Longrightarrow\qquad
-\sum_{\imath}arepsilon_{\imath}\partial_{\imath}igl(arrho u_{\imath}igr)=0,
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\bigl(\varrho u_{\imath}\bigr)=0,
 $$
 
-and the last display is the Lorenz condition. Since the field is the current, $A_{\imath}=arrho u_{\imath}$, the Lorenz condition *is* the continuity equation. So continuity is not one of the four equations: it is what the four equations say when they are contracted with the gradient, and the contraction is an identity of the field strength rather than a variation.
+and the last display is the Lorenz condition. Since the field is the current, $A_{\imath}=\varrho u_{\imath}$, the Lorenz condition *is* the continuity equation. So continuity is not one of the four equations: it is what the four equations say when they are contracted with the gradient, and the contraction is an identity of the field strength rather than a variation.
 
 **Why the identification needs no step.** At the three rungs above, the conserved current is a bilinear or a product of two factors, and identifying it with the density times the velocity takes a computation. Here the field is the current and the velocity is the field's direction, so the divergence of the current and the divergence of the field are one expression. The identification is a substitution and not a theorem.
 

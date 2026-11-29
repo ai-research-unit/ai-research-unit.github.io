@@ -222,7 +222,7 @@ $$
 **The potential in the chart.** Every invariant $\operatorname{tr}Ξ^{n}$ is $\sum_{k}\rho_{k}^{n}$, so
 
 $$
-V=\mu_{\Phi}^{2}\sum_{k}\rho_{k}^{2}+\mu_{2}^{2}\Bigl(\sum_{k}\rho_{k}\Bigr)^{2}
+V=\mu_{\Xi}\sum_{k}\rho_{k}^{2}+\mu_{s}\Bigl(\sum_{k}\rho_{k}\Bigr)^{2}
 +\lambda_{1}\sum_{k}\rho_{k}^{4}+\lambda_{2}\Bigl(\sum_{k}\rho_{k}^{2}\Bigr)^{2}
 +\lambda_{3}\Bigl(\sum_{k}\rho_{k}\Bigr)^{2}\sum_{k}\rho_{k}^{2}+\lambda_{4}\Bigl(\sum_{k}\rho_{k}\Bigr)^{4},
 $$
@@ -237,14 +237,14 @@ a function of the four eigenvalues and of nothing else. **This is the primordial
 
 $$
 \begin{pmatrix}h_{44} & h_{4\Sigma}\\ h_{4\Sigma} & h_{\Sigma\Sigma}\end{pmatrix}
-=\begin{pmatrix}2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{2}^{2}+2\mu_{\Phi}^{2} & 2\sqrt{3}\,\bigl(\mu_{2}^{2}+12\lambda_{3}v^{2}-12\lambda_{2}v^{2}\bigr)\\ \cdot & 2\bigl(6\lambda_{1}+36\lambda_{2}+36\lambda_{3}\bigr)v^{2}+6\mu_{2}^{2}+2\mu_{\Phi}^{2}\end{pmatrix},
+=\begin{pmatrix}2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{s}+2\mu_{\Xi} & 2\sqrt{3}\,\bigl(\mu_{s}+12\lambda_{3}v^{2}-12\lambda_{2}v^{2}\bigr)\\ \cdot & 2\bigl(6\lambda_{1}+36\lambda_{2}+36\lambda_{3}\bigr)v^{2}+6\mu_{s}+2\mu_{\Xi}\end{pmatrix},
 \qquad
-\mu^{2}=2\bigl(6\lambda_{1}+24\lambda_{2}\bigr)v^{2}+2\mu_{\Phi}^{2}.
+\mu^{2}=2\bigl(6\lambda_{1}+24\lambda_{2}\bigr)v^{2}+2\mu_{\Xi}.
 $$
 
-**The basis is not orthonormal, and the $\sqrt3$ says so.** "$\Sigma$" is the unnormalised sum $e_{1}+e_{2}+e_{3}$, of norm $\sqrt3$; $h_{4\Sigma}$ and $h_{\Sigma\Sigma}$ are the matrix elements between $e_{4}$ and $\Sigma$, so the off-diagonal carries a factor $\sqrt3$ and the diagonal a factor $3$. **In particular $\mu_{2}^{2}$ *does* enter off-diagonally**: $\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$ contributes $2\mu_{2}^{2}$ to every entry of the raw $4\times4$ Hessian, because $\partial^{2}u_{1}^{2}/\partial\rho_{i}\partial\rho_{j}=2$ for all $i,j$; the $\sqrt3$ in $h_{4\Sigma}$ is the basis's, not a coefficient's. Appendix B reproduces the whole block and the degenerate eigenvalue $\mu^{2}$ symbolically, entry by entry, in this basis.
+**The basis is not orthonormal, and the $\sqrt3$ says so.** "$\Sigma$" is the unnormalised sum $e_{1}+e_{2}+e_{3}$, of norm $\sqrt3$; $h_{4\Sigma}$ and $h_{\Sigma\Sigma}$ are the matrix elements between $e_{4}$ and $\Sigma$, so the off-diagonal carries a factor $\sqrt3$ and the diagonal a factor $3$. **In particular $\mu_{s}$ *does* enter off-diagonally**: $\mu_{s}(\operatorname{tr}\Xi)^{2}$ contributes $2\mu_{s}$ to every entry of the raw $4\times4$ Hessian, because $\partial^{2}u_{1}^{2}/\partial\rho_{i}\partial\rho_{j}=2$ for all $i,j$; the $\sqrt3$ in $h_{4\Sigma}$ is the basis's, not a coefficient's. Appendix B reproduces the whole block and the degenerate eigenvalue $\mu^{2}$ symbolically, entry by entry, in this basis.
 
-**So there are three distinct sound speeds, one of them doubly degenerate, and one mixing angle** — between the distinguished direction and the sum — and not four and two. **Two of the six coefficients never reach the Hessian there**: $\lambda_{4}$ enters only through $(\operatorname{tr}Ξ)^{4}$, whose second derivative carries $(\operatorname{tr}Ξ)^{2}$ and vanishes on the traceless vacuum, and $\mu_{2}^{2}$ and $\lambda_{3}$ only through the single combination $\mu_{2}^{2}+12\lambda_{3}v^{2}$ — each entry above carries it. **Four numbers, not six** — exactly what three speeds and one angle can hold.
+**So there are three distinct sound speeds, one of them doubly degenerate, and one mixing angle** — between the distinguished direction and the sum — and not four and two. **Two of the six coefficients never reach the Hessian there**: $\lambda_{4}$ enters only through $(\operatorname{tr}Ξ)^{4}$, whose second derivative carries $(\operatorname{tr}Ξ)^{2}$ and vanishes on the traceless vacuum, and $\mu_{s}$ and $\lambda_{3}$ only through the single combination $\mu_{s}+12\lambda_{3}v^{2}$ — each entry above carries it. **Four numbers, not six** — exactly what three speeds and one angle can hold.
 
 **The eigenvalue label's equation.** Varying $\rho_{k}$ in the chart,
 
@@ -370,27 +370,27 @@ Thus *both* transports are the same real structure-constant term $-g_{4}\sum_{b,
 
 **What was checked.** The block of §*The Equation of State* and the degenerate eigenvalue $\mu^{2}$ were reproduced with a computer-algebra system directly from
 $$
-V=\mu_{\Phi}^{2}u_{2}+\mu_{2}^{2}u_{1}^{2}+\lambda_{1}u_{4}+\lambda_{2}u_{2}^{2}+\lambda_{3}u_{1}^{2}u_{2}+\lambda_{4}u_{1}^{4},
+V=\mu_{\Xi}u_{2}+\mu_{s}u_{1}^{2}+\lambda_{1}u_{4}+\lambda_{2}u_{2}^{2}+\lambda_{3}u_{1}^{2}u_{2}+\lambda_{4}u_{1}^{4},
 \qquad u_{n}=\sum_{k}\rho_{k}^{n},
 $$
 by forming $H_{ij}=\partial^{2}V/\partial\rho_{i}\partial\rho_{j}$ and evaluating at $P_{0}=(v,v,v,-3v)$. In the basis $\{e_{4},\ \Sigma=e_{1}+e_{2}+e_{3},\ (1,1,-2,0),\ (1,-1,0,0)\}$ the result is exactly
 $$
-h_{44}=2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{2}^{2}+2\mu_{\Phi}^{2},
+h_{44}=2\bigl(54\lambda_{1}+60\lambda_{2}+12\lambda_{3}\bigr)v^{2}+2\mu_{s}+2\mu_{\Xi},
 $$
 $$
-h_{4\Sigma}=2\sqrt{3}\,\bigl(\mu_{2}^{2}+12\lambda_{3}v^{2}-12\lambda_{2}v^{2}\bigr),
+h_{4\Sigma}=2\sqrt{3}\,\bigl(\mu_{s}+12\lambda_{3}v^{2}-12\lambda_{2}v^{2}\bigr),
 \qquad
-h_{\Sigma\Sigma}=2\bigl(6\lambda_{1}+36\lambda_{2}+36\lambda_{3}\bigr)v^{2}+6\mu_{2}^{2}+2\mu_{\Phi}^{2},
+h_{\Sigma\Sigma}=2\bigl(6\lambda_{1}+36\lambda_{2}+36\lambda_{3}\bigr)v^{2}+6\mu_{s}+2\mu_{\Xi},
 $$
 and the last two directions give the doubly degenerate
 $$
-\mu^{2}=2\bigl(6\lambda_{1}+24\lambda_{2}\bigr)v^{2}+2\mu_{\Phi}^{2}.
+\mu^{2}=2\bigl(6\lambda_{1}+24\lambda_{2}\bigr)v^{2}+2\mu_{\Xi}.
 $$
 These agree with the text, entry by entry.
 
-**A natural expectation, and why it fails.** $h_{4\Sigma}$ might be expected *not* to carry $\mu_{2}^{2}$, on the ground that $\mu_{2}^{2}(\operatorname{tr}\Xi)^{2}$ "contributes only diagonally." **It does carry it:** $\partial^{2}u_{1}^{2}/\partial\rho_{i}\partial\rho_{j}=2$ for **every** $i,j$, so $\mu_{2}^{2}u_{1}^{2}$ adds $2\mu_{2}^{2}$ to all sixteen entries of the raw Hessian. The factors $\sqrt3$ (off-diagonal) and $3$ (diagonal) are the Gram matrix of the non-orthonormal basis, since $\Sigma$ has norm $\sqrt3$: $h_{4\Sigma}=\tfrac{1}{\sqrt3}\sum_{j\le3}H_{4j}$ and $h_{\Sigma\Sigma}=\tfrac{1}{3}\sum_{i,j\le3}H_{ij}$. **So the displayed block is correct as written**, in the basis stated above.
+**A natural expectation, and why it fails.** $h_{4\Sigma}$ might be expected *not* to carry $\mu_{s}$, on the ground that $\mu_{s}(\operatorname{tr}\Xi)^{2}$ "contributes only diagonally." **It does carry it:** $\partial^{2}u_{1}^{2}/\partial\rho_{i}\partial\rho_{j}=2$ for **every** $i,j$, so $\mu_{s}u_{1}^{2}$ adds $2\mu_{s}$ to all sixteen entries of the raw Hessian. The factors $\sqrt3$ (off-diagonal) and $3$ (diagonal) are the Gram matrix of the non-orthonormal basis, since $\Sigma$ has norm $\sqrt3$: $h_{4\Sigma}=\tfrac{1}{\sqrt3}\sum_{j\le3}H_{4j}$ and $h_{\Sigma\Sigma}=\tfrac{1}{3}\sum_{i,j\le3}H_{ij}$. **So the displayed block is correct as written**, in the basis stated above.
 
-**Also verified.** $\lambda_{4}$ drops out at the traceless $P_{0}$ (its second derivative carries $(\operatorname{tr}\Xi)^{2}$, which the vacuum sends to zero), and $\mu_{2}^{2},\lambda_{3}$ enter the block only through $\mu_{2}^{2}+12\lambda_{3}v^{2}$ — both as the text states. The weights are *not* sign-invariant: $(v-(-3v))^{2}=16v^{2}$ while $(v-3v)^{2}=4v^{2}$, so the physical mass is $g_{4}^{2}\cdot16v^{2}$ on the signed branch, while the eating *pattern* (three split pairs, three degenerate) is unchanged.
+**Also verified.** $\lambda_{4}$ drops out at the traceless $P_{0}$ (its second derivative carries $(\operatorname{tr}\Xi)^{2}$, which the vacuum sends to zero), and $\mu_{s},\lambda_{3}$ enter the block only through $\mu_{s}+12\lambda_{3}v^{2}$ — both as the text states. The weights are *not* sign-invariant: $(v-(-3v))^{2}=16v^{2}$ while $(v-3v)^{2}=4v^{2}$, so the physical mass is $g_{4}^{2}\cdot16v^{2}$ on the signed branch, while the eating *pattern* (three split pairs, three degenerate) is unchanged.
 
 ## Further Reading
 

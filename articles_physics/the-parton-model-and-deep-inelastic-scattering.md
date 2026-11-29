@@ -218,7 +218,7 @@ $$
 \int_0^1\left(\bar u-\bar d\right)dx=\frac32\left(S_G-\frac13\right)=-0.147\pm0.039 ,
 $$
 
-that is, there is an excess of $\bar d$ over $\bar u$ of about $0.147$. This is a real result and not a failure of QCD: the asymmetry is what pion cloud models predict, since the proton can emit a $\pi_{+}$ (giving $\bar d$) more readily than a $\pi_$ (giving $\bar u$). What fails is the *assumption* that the sea is symmetric, and the sum rule is the measurement that assumption was never entitled to.
+that is, there is an excess of $\bar d$ over $\bar u$ of about $0.147$. This is a real result and not a failure of QCD: the asymmetry is what pion cloud models predict, since the proton can emit a $\pi_{+}$ (giving $\bar d$) more readily than a $\pi_{-}$ (giving $\bar u$). What fails is the *assumption* that the sea is symmetric, and the sum rule is the measurement that assumption was never entitled to.
 
 **What a failed sum rule is worth.** The Gottfried failure is the most useful kind of negative result: it does not weaken the framework, it measures a quantity the framework had assumed away. The article states it rather than quoting only the two sum rules that hold, because a list of confirmed predictions is not evidence unless the unconfirmed ones are listed beside them.
 

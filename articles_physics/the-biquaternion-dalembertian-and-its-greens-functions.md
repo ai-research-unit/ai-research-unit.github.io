@@ -352,14 +352,14 @@ $$
 \tau = r'_{t} ,
 $$
 $$
-D_{+}_F = \vec\nabla_{+} + f + F , \qquad
-D_{-}_F = \vec\nabla_{-} + f - F ,
+D^{+}_F = \vec\nabla_{+} + f + F , \qquad
+D^{-}_F = \vec\nabla_{-} + f - F ,
 $$
-written in the source's letters and without the corpus sector mark, because they are the source's operators and not glyphs of this calculus; the two are the $i$-multiples of the corpus gradient and of its conjugate, $\vec\nabla_{+} = i\tilde\nabla_\Phi$ and $\vec\nabla_{-} = i(\tilde\nabla_\Phi)^{\natural}$. The operator $D_{+}_F$ carries the coefficient and $D_{-}_F$ its mutual partner $f - F$. The paper's structural coefficient is the corpus shift $\kappa = -i(f+F)$. The corpus's central shift is therefore the case $F = 0$, and the whole of the new content is the non-central part.
+written in the source's letters and without the corpus sector mark, because they are the source's operators and not glyphs of this calculus; the two are the $i$-multiples of the corpus gradient and of its conjugate, $\vec\nabla_{+} = i\tilde\nabla_\Phi$ and $\vec\nabla_{-} = i(\tilde\nabla_\Phi)^{\natural}$. The operator $D^{+}_F$ carries the coefficient and $D^{-}_F$ its mutual partner $f - F$. The paper's structural coefficient is the corpus shift $\kappa = -i(f+F)$. The corpus's central shift is therefore the case $F = 0$, and the whole of the new content is the non-central part.
 
 **The composition.** The mutual bigradients compose to the wave operator, $\vec\nabla_{+}\vec\nabla_{-} = \vec\nabla_{-}\vec\nabla_{+} = -\Box_\Phi$, that is $\partial^2/\partial\tau^2 - \Delta_\Phi$ in the source's time $\tau$ — the massless composition of the section above, re-read in the source's variables — and so do the mutual MD-operators,
 $$
-D_{+}_F D_{-}_F = D_{-}_F D_{+}_F = -\Box_\Phi + 2f\,\partial/\partial\tau + 2i(F,\vec\nabla_\Phi) + f^2 + (F,F) .
+D^{+}_F D^{-}_F = D^{-}_F D^{+}_F = -\Box_\Phi + 2f\,\partial/\partial\tau + 2i(F,\vec\nabla_\Phi) + f^2 + (F,F) .
 $$
 The cross terms cancel for the same reason as before — $[\,\partial/\partial\tau + f,\, i\nabla + F\,] = 0$ for a coefficient independent of $\tau$ — and the square acquires a **first-order directional derivative** $2i(F,\vec\nabla_\Phi)$ along the vector part of the coefficient, which no central shift can produce. The term has the shape of the KGFSh operator's first-order piece with the single number $\kappa$ replaced by a vector the operator differentiates along: the scalar part $f$ enters as a mass and the vector part $F$ enters as a direction, and the two are not interchangeable. The two identities and both candidate signs for the $2i(F,\vec\nabla_\Phi)$ term were checked on random fields: residual $2.5\times10^{-10}$ for the two identities and $3.6\times10^{-11}$ for their equality, against $7.5\times10^{-1}$ for the opposite sign.
 
@@ -430,7 +430,7 @@ which is material-sector-valued, transforms as a four-vector, and does not commu
 
 The shift carried by the first-order operator need not be central. With a constant biquaternion coefficient $f + F$ the mutual shifted gradients compose to
 $$
-D_{+}_F D_{-}_F = D_{-}_F D_{+}_F = -\Box_\Phi + 2f\partial/\partial\tau + 2i(F,\vec\nabla_\Phi) + f^2 + (F,F) ,
+D^{+}_F D^{-}_F = D^{-}_F D^{+}_F = -\Box_\Phi + 2f\partial/\partial\tau + 2i(F,\vec\nabla_\Phi) + f^2 + (F,F) ,
 $$
 so the scalar part of the coefficient acts as a mass and the vector part as a direction the operator differentiates along, the corpus's central shift being the case $F = 0$. The kernel is the retarded kernel weighted by $\exp(-f\tau)$ and multiplied by the phase $\exp(\pm i(F,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z))$, the sign of the phase matching the sign of the $(F,\vec\nabla_\Phi)$ coefficient — the source prints the two with opposite signs, and the paired form is the one verified here. Because the phase moves no support, Huygens' principle survives the non-central part; and because a first-order operator with a real coefficient is anti-self-adjoint, the non-central part is self-adjoint for real $F$: it neither buys the Huygens property nor pays for it, and both belong to the scalar part alone.
 
@@ -454,8 +454,8 @@ so the scalar part of the coefficient acts as a mass and the vector part as a di
 | $\tilde{G}_{\Phi,\tilde\nabla_\Phi} = (\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi} \in \mathbb{B}_{\Phi}$ | First-order kernel; $\tilde\nabla_\Phi\tilde{G}_{\Phi,\tilde\nabla_\Phi} = -\delta$ |
 | $\tilde\nabla_\Phi + \kappa$, $\kappa \in \mathbb{C}$ | The shifted gradient, written out; the glyph is never extended |
 | $(\tilde\nabla_\Phi+\kappa)((\tilde\nabla_\Phi)^{\natural}+\kappa) = \Box_\Phi - 2i\kappa\,e_t\partial/\partial r'_t + \kappa^2$ | Square of the shifted gradient; symbol $(\omega/c - \kappa)^2 - \|\vec\nu_\Phi\|^2$ |
-| $\vec\nabla_{+} = \partial/\partial\tau + i\vec\nabla_\Phi$, $\vec\nabla_{-} = \partial/\partial\tau - i\vec\nabla_\Phi$; $D_{+}_F = \vec\nabla_{+} + f + F$, $D_{-}_F = \vec\nabla_{-} + f - F$ | The source's mutual bigradients and mutual Maxwell–Dirac operators, without the corpus sector mark; $\vec\nabla_{+} = i\tilde\nabla_\Phi$ and $\vec\nabla_{-} = i(\tilde\nabla_\Phi)^{\natural}$, and the non-central shift is the paper's own |
-| $D_{+}_FD^-_F = -\Box_\Phi + 2f\partial/\partial\tau + 2i(F,\vec\nabla_\Phi) + f^2 + (F,F)$ | Square of the mutual MD-operators; the wave operator of the source's time is $-\Box_\Phi$, because $\partial^2/\partial\tau^2-\Delta_\Phi = -\Box_\Phi$ |
+| $\vec\nabla_{+} = \partial/\partial\tau + i\vec\nabla_\Phi$, $\vec\nabla_{-} = \partial/\partial\tau - i\vec\nabla_\Phi$; $D^{+}_F = \vec\nabla_{+} + f + F$, $D^{-}_F = \vec\nabla_{-} + f - F$ | The source's mutual bigradients and mutual Maxwell–Dirac operators, without the corpus sector mark; $\vec\nabla_{+} = i\tilde\nabla_\Phi$ and $\vec\nabla_{-} = i(\tilde\nabla_\Phi)^{\natural}$, and the non-central shift is the paper's own |
+| $D^{+}_FD^-_F = -\Box_\Phi + 2f\partial/\partial\tau + 2i(F,\vec\nabla_\Phi) + f^2 + (F,F)$ | Square of the mutual MD-operators; the wave operator of the source's time is $-\Box_\Phi$, because $\partial^2/\partial\tau^2-\Delta_\Phi = -\Box_\Phi$ |
 | $\tilde{Ξ} = \frac{1}{4\pi r}\exp(\pm i\theta_{\mathrm{spa}})\exp(-\kappa_{\mathrm{dmp}})\delta(\tau-r)$ | Weighted light-cone kernel; the exponent's sign matches the sign of the $(F,\vec\nabla_\Phi)$ coefficient |
 | $\mathrm{H}_{\mathrm{hvs}}(r'_t)$ | Step function selecting the future cone |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, the identity matrix; with $Q_t=i q'_t$ the material interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ (not used in $\Box_\Phi$) |

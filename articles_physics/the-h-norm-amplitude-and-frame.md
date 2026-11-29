@@ -9,7 +9,7 @@ The rule is one line.
 $$
 \boxed{\;\tilde Q=\tilde Q_H\,\tilde Q_0,\qquad
 \tilde Q_H=\bigl(\tilde Q\tilde Q^{*}\bigr)^{1/2}\ge0,\qquad
-\tilde Q_0=\tilde Q_H_{+}\tilde Q\;}
+\tilde Q_0=\tilde Q_{H,+}\tilde Q\;}
 $$
 
 The first factor is the amplitude and the second is the frame. The amplitude is Hermitian positive semidefinite and lies in the informational sector. The frame is a partial isometry, and off the zero-divisor cone it is a $*$-unitary element. Both are functions of $\tilde Q$ alone, the pair is defined on the whole algebra including $0$, and it is unique once the two ideals of $\tilde Q$ are imposed.
@@ -61,7 +61,7 @@ The decomposition is an ordered product, positive factor first.
 $$
 \tilde Q=\tilde Q_H\tilde Q_0,\qquad
 \tilde Q_H=\bigl(\tilde Q\tilde Q^{*}\bigr)^{1/2},\qquad
-\tilde Q_0=\tilde Q_H_{+}\tilde Q .
+\tilde Q_0=\tilde Q_{H,+}\tilde Q .
 $$
 
 **The order is the opposite of the matrix polar decomposition and the difference is not cosmetic.** For a matrix the standard writing is $A=UP$ with $U$ an isometry on the left and $P$ positive on the right. The algebra's canonical pair puts the positive factor on the left, because the Hermitian square $\tilde Q\tilde Q^{*}$ is the invariant that the algebra supplies and it is a right-multiplication invariant. The factor that a right multiplication by a $*$-unitary cannot touch is therefore the left one.
@@ -534,7 +534,7 @@ The polar decomposition reads the Hermitian norm as the amplitude of an element 
 | --- | --- |
 | the pair | $\tilde Q=\tilde Q_H\tilde Q_0$, positive factor first, defined on the whole algebra |
 | the amplitude | $\tilde Q_H=(\tilde Q\tilde Q^{*})^{1/2}=ae_t+i\vec W/(2a)$, Hermitian, in $\mathbb{B}_{\Psi}$ |
-| the frame | $\tilde Q_0=\tilde Q_H_{+}\tilde Q$, a partial isometry, $*$-unitary off the cone |
+| the frame | $\tilde Q_0=\tilde Q_{H,+}\tilde Q$, a partial isometry, $*$-unitary off the cone |
 | the invariants | $H(\tilde Q_H)=H(\tilde Q)$ and $N(\tilde Q_H)=\lvert N(\tilde Q)\rvert$ |
 | the invariance | $H(\tilde U\tilde Q\tilde V)=H(\tilde Q)$, and $U(\mathbb{B})$ is exactly the group that does it |
 | the frame's size | $H(\tilde Q_0)=\tfrac12\operatorname{rank}\tilde Q_0$, that is $1$, $\tfrac12$ or $0$ |
@@ -558,7 +558,7 @@ The three statements to carry away are these. The Hermitian norm is the only mea
 | $\tilde Q=\tilde Q_H\tilde Q_0$ | the polar decomposition, positive factor first |
 | $\tilde Q_H$ | the amplitude, Hermitian positive semidefinite |
 | $\tilde Q_0$ | the frame, a partial isometry, $*$-unitary off the cone |
-| $\tilde Q_H_{+}$ | the Moore–Penrose inverse of the amplitude |
+| $\tilde Q_{H,+}$ | the Moore–Penrose inverse of the amplitude |
 | $\tilde\Pi_{\mathrm{id},\mathrm f}(\tilde Q)$, $\tilde\Pi_{\mathrm{id},\mathrm i}(\tilde Q)$ | the final and initial projections, the two ideals of $\tilde Q$ |
 | $a$, $\vec W$ | the scale and the real vector part of $\tilde Q\tilde Q^{*}$ |
 | $\sigma_1\ge\sigma_2\ge0$ | the two singular values, the square roots of the spectral values of $\tilde Q\tilde Q^{*}$ |

@@ -26,7 +26,7 @@ $$
 
 **The broken vacuum carries a classical source.** The stress is proportional to the metric, its proportionality constant is the depth of the potential, and the depth is negative. **This is the sharp difference from the primordial vacuum, and it is not the trace anomaly against the potential.** The primordial vacuum has no classical source at all; the broken vacuum has one. **The row of the ledger that says so is the row this article restores to the centre.**
 
-**What this article establishes.** That the vacuum matrix is $vD$ with $D=\operatorname{diag}(-3,1,1,1)$ and the direction $iD=\operatorname{diag}(-3i,i,i,i)$; that the direction is forced by the lepton-line declaration and the trace condition up to scale; that the minimum has $V_{\min}<0$ in the branch $\lambda_{1}<0$, $\mu_{2}^{2}>\mu_{\Phi}^{2}/4>0$, the sign that keeps $\operatorname{tr}\Xi=0$; that the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8$; that the stress at either minimum is $-V_{\min}\eta_{\imath\jmath}$, with $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}$; that the direction is in the spectrum and not in the background stress; and that the classical source, not the anomaly, is what the broken vacuum has and the primordial vacuum lacks.
+**What this article establishes.** That the vacuum matrix is $vD$ with $D=\operatorname{diag}(-3,1,1,1)$ and the direction $iD=\operatorname{diag}(-3i,i,i,i)$; that the direction is forced by the lepton-line declaration and the trace condition up to scale; that the minimum has $V_{\min}<0$ in the branch $\lambda_{1}<0$, $\mu_{s}>\mu_{\Xi}/4>0$, the sign that keeps $\operatorname{tr}\Xi=0$; that the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8$; that the stress at either minimum is $-V_{\min}\eta_{\imath\jmath}$, with $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}$; that the direction is in the spectrum and not in the background stress; and that the classical source, not the anomaly, is what the broken vacuum has and the primordial vacuum lacks.
 
 **What this article does not establish.** It does not derive the potential, does not fix $v_{C}$ or $v$, and does not solve the cosmological-constant problem. **It states what the broken vacuum is and what it sources, and it keeps the matrix of the vacuum apart from the matrix of the stress.**
 
@@ -38,7 +38,7 @@ $$
 
 | scale | field | vacuum | direction | depth | stress |
 | --- | --- | --- | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | $\Xi$, Hermitian $4\times4$ | $vD$ (array), $v_{C}D$ (physical) | $iD=\operatorname{diag}(-3i,i,i,i)$ | $V_{\min}^{(\Xi)}=-\mu_{\Phi}^{4}/(4c)$ | $-V_{\min}^{(\Xi)}\eta_{\imath\jmath}$ |
+| $M_{\mathrm{VR}}$ | $\Xi$, Hermitian $4\times4$ | $vD$ (array), $v_{C}D$ (physical) | $iD=\operatorname{diag}(-3i,i,i,i)$ | $V_{\min}^{(\Xi)}=-\mu_{\Xi}^{2}/(4c)$ | $-V_{\min}^{(\Xi)}\eta_{\imath\jmath}$ |
 | $v$ | $H$, complex doublet | $(0,v/\sqrt2)^{\mathsf T}$ | the neutral component | $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8$ | $-V_{\min}^{(H)}\eta_{\imath\jmath}$ |
 
 **The matrix is the first field's, and the doublet is not a component of it.** $\Xi$ is a Hermitian $4\times4$ in $\mathbf{15}\oplus\mathbf1$; $H$ is a doublet of the weak factors and cannot be a component of a matrix on the triplet. [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) states the separation, and the corpus's weak sector is built on it. **So the phrase "the matrix direction" belongs to $\Xi$ and not to $H$**, and a reader who looks for the matrix in the doublet will not find one.
@@ -119,18 +119,18 @@ $$
 **The sign flip is the event.** Above $M_{\mathrm{VR}}$ the quadratic coefficient of the potential is positive and the minimum is at $\Xi=0$; at $M_{\mathrm{VR}}$ the coefficient crosses zero and becomes negative, the origin becomes a maximum, and the minimum moves to a nonzero matrix. **The potential's quadratic term below VR is the same two blocks with one sign flipped, and the sign that does not flip is the reason the vacuum is traceless.**
 
 $$
--\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2},
-\qquad \mu_{\Phi}^{2}>0,\ \mu_{2}^{2}>0 .
+-\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2},
+\qquad \mu_{\Xi}>0,\ \mu_{s}>0 .
 $$
 
-**Only $\mu_{\Phi}^{2}$ changes sign at the restructuring**, and that is what moves the minimum off the origin. **$\mu_{2}^{2}$ keeps the positive sign it carries above VR, and that sign is load-bearing: it is what holds $\operatorname{tr}\Xi$ at zero.** Read in the two blocks, the Hessian at the origin is
+**Only $\mu_{\Xi}$ changes sign at the restructuring**, and that is what moves the minimum off the origin. **$\mu_{s}$ keeps the positive sign it carries above VR, and that sign is load-bearing: it is what holds $\operatorname{tr}\Xi$ at zero.** Read in the two blocks, the Hessian at the origin is
 
 $$
-m^{2}=-\mu_{\Phi}^{2}\ \text{on the fifteen},\qquad
-m^{2}=-\mu_{\Phi}^{2}+4\mu_{2}^{2}\ \text{on the trace},
+m^{2}=-\mu_{\Xi}\ \text{on the fifteen},\qquad
+m^{2}=-\mu_{\Xi}+4\mu_{s}\ \text{on the trace},
 $$
 
-**so the fifteen are unstable — they are the ones that condense — and the trace is stable whenever $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$**, which is the branch used here. **A negative $\mu_{2}^{2}$ would be a third case and not a fourth vacuum**: the trace would run to the minimum of its own channel and every state would be shifted by a multiple of $\mathbb 1$, which commutes with all fifteen generators, so the direction, the stabiliser and the gauge-boson spectrum would be unchanged — the scalar masses shift with the trace condensate, the shift being a relocation of the whole configuration rather than a change of its structure. [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) treats that case, and states that $\operatorname{tr}\Xi=0$ at the minimum is a consequence of a sign and not a constraint on the field.
+**so the fifteen are unstable — they are the ones that condense — and the trace is stable whenever $\mu_{s}>\mu_{\Xi}/4$**, which is the branch used here. **A negative $\mu_{s}$ would be a third case and not a fourth vacuum**: the trace would run to the minimum of its own channel and every state would be shifted by a multiple of $\mathbb 1$, which commutes with all fifteen generators, so the direction, the stabiliser and the gauge-boson spectrum would be unchanged — the scalar masses shift with the trace condensate, the shift being a relocation of the whole configuration rather than a change of its structure. [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) treats that case, and states that $\operatorname{tr}\Xi=0$ at the minimum is a consequence of a sign and not a constraint on the field.
 
 **The quartic is the same four-coefficient quartic as above VR, in the same declared basis.** The odd terms are set to zero by declaration and not by a symmetry. **Three of them carry a factor $\operatorname{tr}\Xi$ and vanish on the traceless hyperplane, so they cannot touch the vacuum computed here; the fourth, $\operatorname{tr}\Xi^{3}$, does not vanish there** and would compete with $\operatorname{tr}\Xi^{4}$ in fixing the shape. **With it declared absent the shape is decided by $\lambda_{1}$ alone, which is the branch condition below.** On the traceless slice the quartic is $\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$; at fixed $X=\operatorname{tr}\Xi^{2}$ its coefficient is
 
@@ -138,13 +138,13 @@ $$
 c=\frac{7}{12}\lambda_{1}+\lambda_{2},
 $$
 
-**because the declared shape $D$ maximises $\operatorname{tr}\Xi^{4}$ at fixed $\operatorname{tr}\Xi^{2}$**, and the maximum is $\tfrac{7}{12}X^{2}$. **The branch that makes $D$ the minimum is $\lambda_{1}<0$ with $\mu_{2}^{2}>\mu_{\Phi}^{2}/4>0$**, and the depth is
+**because the declared shape $D$ maximises $\operatorname{tr}\Xi^{4}$ at fixed $\operatorname{tr}\Xi^{2}$**, and the maximum is $\tfrac{7}{12}X^{2}$. **The branch that makes $D$ the minimum is $\lambda_{1}<0$ with $\mu_{s}>\mu_{\Xi}/4>0$**, and the depth is
 
 $$
-\boxed{\;V_{\min}^{(\Xi)}=-\frac{\mu_{\Phi}^{4}}{4c},\qquad c=\frac{7}{12}\lambda_{1}+\lambda_{2}>0 .\;}
+\boxed{\;V_{\min}^{(\Xi)}=-\frac{\mu_{\Xi}^{2}}{4c},\qquad c=\frac{7}{12}\lambda_{1}+\lambda_{2}>0 .\;}
 $$
 
-**The depth is negative because the potential is quartic and the quadratic term is negative.** The minimum is a minimum and not a saddle, and the check has two halves that need not be done together because the two blocks are orthogonal: **on the traceless slice** the quadratic is negative in every direction and the quartic is positive on the cone $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$, so the slice carries a minimum at a nonzero matrix; **on the trace** the $\mu_{2}^{2}$ term is positive and quadratic, so it raises the origin instead of lowering it. **The cross terms are absent** because $\operatorname{tr}\Xi$ and the traceless part are orthogonal under the trace form, and that is why a check on the slice and a check on the trace exhaust the Hessian. **The matrix $D$ is the shape the negative $\lambda_{1}$ selects; the magnitude $v_{C}$ is fixed by the stationarity condition and is a ratio of the quadratic and quartic parameters.** The potential does not fix the scale; the matching does.
+**The depth is negative because the potential is quartic and the quadratic term is negative.** The minimum is a minimum and not a saddle, and the check has two halves that need not be done together because the two blocks are orthogonal: **on the traceless slice** the quadratic is negative in every direction and the quartic is positive on the cone $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$, so the slice carries a minimum at a nonzero matrix; **on the trace** the $\mu_{s}$ term is positive and quadratic, so it raises the origin instead of lowering it. **The cross terms are absent** because $\operatorname{tr}\Xi$ and the traceless part are orthogonal under the trace form, and that is why a check on the slice and a check on the trace exhaust the Hessian. **The matrix $D$ is the shape the negative $\lambda_{1}$ selects; the magnitude $v_{C}$ is fixed by the stationarity condition and is a ratio of the quadratic and quartic parameters.** The potential does not fix the scale; the matching does.
 
 **The Standard Model Higgs minimum has the same sign and a different formula.**
 
@@ -161,7 +161,7 @@ $$
 
 **The symbol $\lambda_{H}$ is the corpus's $\digamma_{\mathrm{qtc}}$ in [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) and $\varpi_{\mathrm{cpl}}$ in [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html); the number is the same and the letter is the article's.** The minimum is a three-sphere of radius $v/\sqrt2$, the vacuum is one point of it, and the depth is the same $-\mu^{4}/(4\lambda)$ shape as the matrix minimum.
 
-**Two minima, two scales, one sign.** The matrix minimum is at $M_{\mathrm{VR}}$ and its depth is $-\mu_{\Phi}^{4}/(4c)$; the Higgs minimum is at $v$ and its depth is $-M_{H}^{2}v^{2}/8$. **Both are negative, both are minima, and both are classical.** The sign flip of the quadratic coefficient is the event that makes the first nonzero; the electroweak breaking makes the second. **The vacuum's classical source is switched on at $M_{\mathrm{VR}}$ and added to at $v$.**
+**Two minima, two scales, one sign.** The matrix minimum is at $M_{\mathrm{VR}}$ and its depth is $-\mu_{\Xi}^{2}/(4c)$; the Higgs minimum is at $v$ and its depth is $-M_{H}^{2}v^{2}/8$. **Both are negative, both are minima, and both are classical.** The sign flip of the quadratic coefficient is the event that makes the first nonzero; the electroweak breaking makes the second. **The vacuum's classical source is switched on at $M_{\mathrm{VR}}$ and added to at $v$.**
 
 **So the total classical stress below VR is a sum, and the ledger's column means the sum.** With both condensations present,
 
@@ -322,8 +322,8 @@ $$
 | the kernel | the centraliser of $iD$ | $\mathfrak{u}(3)$, dimension $9$ |
 | the sextet | the $\pm4i$ eigenspace | $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\tfrac23$ |
 | the mass | $2(1-(-3))^{2}v^{2}$ | $32v^{2}$ |
-| the trace direction at the origin | $m^{2}=-\mu_{\Phi}^{2}+4\mu_{2}^{2}$ | positive for $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$, so $\operatorname{tr}\Xi=0$ |
-| the matrix depth | $-\mu_{\Phi}^{4}/(4c)$ | $V_{\min}^{(\Xi)}<0$ |
+| the trace direction at the origin | $m^{2}=-\mu_{\Xi}+4\mu_{s}$ | positive for $\mu_{s}>\mu_{\Xi}/4$, so $\operatorname{tr}\Xi=0$ |
+| the matrix depth | $-\mu_{\Xi}^{2}/(4c)$ | $V_{\min}^{(\Xi)}<0$ |
 | the Higgs depth | $-M_{H}^{2}v^{2}/8$ | $-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$ |
 | the stress | $-V_{\min}\eta_{\imath\jmath}$ | nonzero |
 | the components | $\Theta_{00}=V_{\min}$, $\Theta_{\imath\imath}=-V_{\min}$ | $\rho<0$, $p>0$ |
@@ -332,7 +332,7 @@ $$
 | the rank of the group | $\operatorname{rank}\mathrm{SU}(4)=\operatorname{rank}\mathrm{U}(3)=3$ | unchanged |
 | the anomaly | $b_{0}\alpha_{4}/2\pi$ | $0.080$ against QCD's $b_{0}\alpha_{s}/2\pi=0.56$ |
 
-**The first seven rows are the direction and whether it is a minimum, the next six are the source, and the last two are the rank and the quantum comparison.** The direction is fixed by the declaration and the trace, its stability by the signs $\lambda_{1}<0$ and $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$; the source is fixed by the depth. **No row is a fit; the depths are the potential's parameters and the masses are the vacuum's spectrum.**
+**The first seven rows are the direction and whether it is a minimum, the next six are the source, and the last two are the rank and the quantum comparison.** The direction is fixed by the declaration and the trace, its stability by the signs $\lambda_{1}<0$ and $\mu_{s}>\mu_{\Xi}/4$; the source is fixed by the depth. **No row is a fit; the depths are the potential's parameters and the masses are the vacuum's spectrum.**
 
 ## Distinctions That Are Easy to Lose
 
@@ -342,7 +342,7 @@ The order parameter is not the generator. $\Xi$ takes the Hermitian value $vD$; 
 
 The direction is not the magnitude. $D$ is fixed by the lepton line and the trace; $v$ is free and the sign is unobservable (*The Direction*).
 
-The traceless vacuum is not a traceless field. $\operatorname{tr}\Xi=0$ at the minimum follows from $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$, not from a constraint on $\Xi$; the trace is a massive direction that happens to sit at zero (*The Matrix and the Minimum*).
+The traceless vacuum is not a traceless field. $\operatorname{tr}\Xi=0$ at the minimum follows from $\mu_{s}>\mu_{\Xi}/4$, not from a constraint on $\Xi$; the trace is a massive direction that happens to sit at zero (*The Matrix and the Minimum*).
 
 The $\mathrm{SU}(4)$ vacuum is not the Higgs vacuum. The matrix $\Xi$ condenses at $M_{\mathrm{VR}}$; the doublet $H$ condenses at $v$; the first carries the matrix direction, the second does not (*Two Condensations*).
 
@@ -358,7 +358,7 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 
 **The broken vacuum is the matrix $vD$, and its direction is $D=\operatorname{diag}(-3,1,1,1)$; the generator is $iD=\operatorname{diag}(-3i,i,i,i)$.** The shape is forced by the lepton-line declaration and the trace condition up to scale; the magnitude $v$ is free; the sign is unobservable.
 
-**The minimum is negative.** In the branch $\lambda_{1}<0$, $\mu_{2}^{2}>\mu_{\Phi}^{2}/4>0$ the depth is $V_{\min}^{(\Xi)}=-\mu_{\Phi}^{4}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}>0$; the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$. **Both are classical and both are negative.**
+**The minimum is negative.** In the branch $\lambda_{1}<0$, $\mu_{s}>\mu_{\Xi}/4>0$ the depth is $V_{\min}^{(\Xi)}=-\mu_{\Xi}^{2}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}>0$; the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$. **Both are classical and both are negative.**
 
 **The stress is nonzero.** Per condensation $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$, with $\Theta_{00}=V_{\min}<0$, $\Theta_{\imath\imath}=-V_{\min}>0$, $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}>0$; **the total below VR is the sum of the two condensations' terms**, as the stress section states. **The broken vacuum carries a classical source.**
 
@@ -373,11 +373,11 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 | $\Xi$ | the Hermitian $4\times4$ scalar; its vacuum is $vD$ |
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, the Hermitian order-parameter direction |
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the anti-Hermitian generator direction, $\operatorname{tr}D^{2}=12$ |
-| $\mu_{\Phi}^{2}$ | the traceless quadratic coefficient; positive above VR, negative below |
-| $\mu_{2}^{2}$ | the trace quadratic coefficient, positive in both phases; $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$ keeps $\operatorname{tr}\Xi=0$ |
+| $\mu_{\Xi}$ | the traceless quadratic coefficient; positive above VR, negative below |
+| $\mu_{s}$ | the trace quadratic coefficient, positive in both phases; $\mu_{s}>\mu_{\Xi}/4$ keeps $\operatorname{tr}\Xi=0$ |
 | $v$ | the array-level vacuum magnitude |
 | $v_{C}$ | the condensate in the normalisation $\Xi_{0}=v_{C}D$, with $M_{X}^{2}=16g_{4}^{2}v_{C}^{2}=32v^{2}$ |
-| $V_{\min}^{(\Xi)}$ | $-\mu_{\Phi}^{4}/(4c)$, the matrix minimum's depth |
+| $V_{\min}^{(\Xi)}$ | $-\mu_{\Xi}^{2}/(4c)$, the matrix minimum's depth |
 | $V_{\min}^{(H)}$ | $-M_{H}^{2}v^{2}/8$, the Higgs minimum's depth |
 | $\Theta_{\imath\jmath}$ | the stress; at the vacuum $-V_{\min}\eta_{\imath\jmath}$ |
 | $\eta_{\imath\jmath}$ | the flat metric $\operatorname{diag}(-1,1,1,1)$ |
@@ -389,7 +389,7 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The direction, the adjoint spectrum, the sextet, and the mass $32v^{2}$.
 - [The Symmetric Diagonal Frame](the-symmetric-diagonal-frame-of-the-fifteen.html). Why the vacuum is the sum $T_x+T_y+T_z$ and not a member of the frame.
-- [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The branch $\lambda_{1}<0$ with $\mu_{2}^{2}>\mu_{\Phi}^{2}/4>0$, the depth, and the cone.
+- [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The branch $\lambda_{1}<0$ with $\mu_{s}>\mu_{\Xi}/4>0$, the depth, and the cone.
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). Why the Higgs doublet is not a component of the matrix.
 - [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The Higgs potential, the three-sphere, and $V_{\min}=-M_{H}^{2}v^{2}/8$.
 - [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html). The same minimum in the scalar action's normalisation.

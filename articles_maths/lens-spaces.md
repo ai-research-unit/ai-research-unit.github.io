@@ -25,7 +25,7 @@ The action is free because the fixed-point set of $g^k$ in $\mathbb{C}^2$ is the
 
 **Proposition (equivalent constructions).** The lens spaces admit the following descriptions, and the identifications are natural:
 
-**(a) Heegaard genus one.** Cutting $S^3$ along the torus $\{|z_0|^2=|z_1|^2=1/2\}$ gives two solid tori, and the quotient acts on the torus as a translation; so $L(n,m) = V_0\cup_\digamma_{\mathrm{map}} V_1$ is the union of two solid tori glued by a homeomorphism $\digamma_{\mathrm{map}}$ of their boundaries. Every closed oriented three-manifold with a genus-one Heegaard splitting is a lens space, $S^3 = L(1,1)$, or $S^2\times S^1$, and the last is the only one of the three that is not a lens space.
+**(a) Heegaard genus one.** Cutting $S^3$ along the torus $\{|z_0|^2=|z_1|^2=1/2\}$ gives two solid tori, and the quotient acts on the torus as a translation; so $L(n,m) = V_0\cup_{\digamma_{\mathrm{map}}} V_1$ is the union of two solid tori glued by a homeomorphism $\digamma_{\mathrm{map}}$ of their boundaries. Every closed oriented three-manifold with a genus-one Heegaard splitting is a lens space, $S^3 = L(1,1)$, or $S^2\times S^1$, and the last is the only one of the three that is not a lens space.
 
 **(b) Dehn surgery on the unknot.** $L(n,m) = S^3_{n/m}(U)$ is the manifold obtained by Dehn surgery on the unknot with coefficient $n/m$; the meridian of the solid torus glued back is the curve of slope $n/m$ on the boundary torus. Since the unknot has a genus-one Heegaard splitting, this is the same as (a).
 

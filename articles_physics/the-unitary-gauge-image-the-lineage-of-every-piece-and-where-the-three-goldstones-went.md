@@ -18,7 +18,7 @@ $$
 
 **Before the rotation.** Eight gluons, four electroweak connections $W_{a,\mu}$ and $B_\mu$, a complex doublet with four real components, and the forty-five Weyl fields. Sixteen bosonic fields: twelve vector and four scalar.
 
-**After the rotation.** Eight gluons, $A_\mu$, $Z_\mu$, $W_{\pm}_\mu$, one scalar $h$, and the same forty-five Weyl fields. Thirteen bosonic fields: twelve vector and one scalar.
+**After the rotation.** Eight gluons, $A_\mu$, $Z_\mu$, $W_{\pm,\mu}$, one scalar $h$, and the same forty-five Weyl fields. Thirteen bosonic fields: twelve vector and one scalar.
 
 **The count that is conserved is the degree-of-freedom count.** Before, twelve massless vectors carry two polarisations each and the four scalars carry one each: $24+4=28$. After, the eight gluons and the photon carry two each, the three massive vectors carry three each, and the scalar carries one: $16+2+9+1=28$. The field count drops by three and the degree-of-freedom count does not change, because each missing scalar has become the third polarisation of one vector.
 
@@ -138,7 +138,7 @@ $$
 **The couplings that are not masses.** The two $hVV$ rows are fixed by the same expansion:
 
 $$
-\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+}_\mu W^{-\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
+\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+,\mu} W^{-\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
 $$
 
 so the coefficient of $hW^+W_{-}$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.

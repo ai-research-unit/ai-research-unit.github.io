@@ -12,7 +12,7 @@ $$
 
 **Why a lattice and not a list.** Approximations are usually presented as a list — non-relativistic quantum mechanics, the classical limit, the Fermi theory — with no relation between the entries and no statement of where one stops being usable. A list cannot answer the only question that matters when a calculation is quoted: is this number's error dominated by the approximation I just made, or by one I made three steps earlier? A lattice answers it, because a point in it carries its distance from the origin.
 
-**What the origin is.** The complete Lagrangian, and nothing else. No corner of this section adds a term. Every one of them is reached by *discarding* — a loop, a component, a derivative, a non-perturbative sector — and discarding is the only operation that keeps the parameter count at nineteen. That is the structural claim of the section, and it is what makes the seven corners below a study of one theory rather than seven theories.
+**What the origin is.** The complete Lagrangian, and nothing else. No corner of this section adds a term, with the two exceptions named below: the $\theta$ line unitary gauge had hidden, and the equation of state no row of the census contains. Every other move is a *discarding* — a loop, a component, a derivative, a non-perturbative sector — and discarding is the only operation that keeps the parameter count at nineteen. That is the structural claim of the section, and it is what makes the seven corners below a study of one theory rather than seven theories.
 
 ## The Origin, Written Out
 
@@ -23,8 +23,8 @@ $$
 \mathcal L^{(4)}={}&
 -\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}\\
 &+\tfrac12\,\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4\\
-&+\tfrac12M_W^2W_{+}_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
-&+\frac{2M_W^2}{v}h\,W_{+}_\mu W^{-\mu}+\frac{M_Z^2}{v}h\,\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}+\frac{M_W^2}{v^2}h^2W_{+}_\mu W^{-\mu}+\frac{M_Z^2}{2v^2}h^2\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}\\
+&+\tfrac12M_W^2W_{+,\mu} W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
+&+\frac{2M_W^2}{v}h\,W_{+,\mu} W^{-\mu}+\frac{M_Z^2}{v}h\,\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}+\frac{M_W^2}{v^2}h^2W_{+,\mu} W^{-\mu}+\frac{M_Z^2}{2v^2}h^2\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}\\
 &+\sum_f\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f-\sum_fm_f\bar{\tilde\Xi}_f\tilde\Xi_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f\\
 &-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi\\
 &-\frac{g}{\sqrt2}\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L-\frac{g}{\sqrt2}\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L+\mathrm{h.c.}\\
@@ -96,9 +96,9 @@ $$
 | 5 | $\hbar\to0$, $\partial S$ large | Hamilton–Jacobi with BMT and Thomas | spin precession in storage rings |
 | 6 | $p/\Lambda\to0$ | Fermi theory, then the renormalisable Standard Model | muon lifetime, $\beta$ decay |
 | 7 | $1/N\to0$, gradients | the relativistic spin fluid | the fluid equations |
-| 8 | $\alpha$ large | solitons, instantons | none measured |
+| 8 | $\alpha_s$ large | solitons, instantons | none measured |
 
-**Cases 2 to 7 introduce no new parameter.** Each is the complete Lagrangian with something discarded, and each of the seven articles that follow shows the discarded piece explicitly. Case 8 is the exception in both directions: it discards the expansion rather than a term, and it is the only corner whose error bar this section cannot supply.
+**Cases 2 to 8 introduce no new parameter.** Each is the complete Lagrangian with something discarded, and each of the seven articles that follow shows the discarded piece explicitly. Case 8 is the exception in both directions: it discards the expansion rather than a term, and it is the only corner whose error bar this section cannot supply.
 
 ## What a Point Means
 

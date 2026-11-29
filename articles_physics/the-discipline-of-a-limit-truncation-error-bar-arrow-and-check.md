@@ -113,7 +113,7 @@ $$
 | 2 | classical field equations, $g=2$, tree widths | $a_e$, running, anomalies, $h\to\gamma\gamma$ |
 | 3 | Thomas factor, Bohr spectrum, spin–orbit | Lamb shift, degeneracy breaking, $a_e$ |
 | 4 | Lamb shift, hyperfine, $a_e$ | pairs, positronium, running above $2m_e$ |
-| 5 | Bohr–Sommerfeld, eikonal phase, spin precession | tunnelling, turning points, exact spectra beyond two cases |
+| 5 | Bohr–Sommerfeld, eikonal phase, spin precession | tunnelling, caustics beyond the Airy repair, exact spectra beyond two cases |
 | 6 | muon lifetime, $\beta$ decay, the $d\le4$ list | the $W$ as a propagating field, logs above the threshold |
 | 7 | Euler, continuity, quantised circulation | quantum potential, double slit, discrete spectrum |
 | 8 | instanton action, anomaly, confinement | anything with a controlled error bar in general |

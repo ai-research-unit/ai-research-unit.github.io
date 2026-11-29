@@ -62,7 +62,7 @@ SU(2)_L\times SU(2)_R \;\longrightarrow\; SU(2)_V ,
 \dim(G/H) = 6 - 3 = 3 ,
 $$
 
-and Goldstone's theorem gives three massless scalars, which are the three pions $\pi_\p,\pi_$. The nonzero quark masses break the symmetry explicitly, giving the pions a small mass and making them **pseudo-Goldstone** bosons; the explicit breaking is a perturbation, and the chiral Lagrangian organises its effects.
+and Goldstone's theorem gives three massless scalars, which are the three pions $\pi_{\pm},\pi_{0}$. The nonzero quark masses break the symmetry explicitly, giving the pions a small mass and making them **pseudo-Goldstone** bosons; the explicit breaking is a perturbation, and the chiral Lagrangian organises its effects.
 
 **The framework's part.** The biquaternion framework does not contain the strong group and does not contain the quark condensate; those belong to the fermion sector. What the framework contains is the group $SU(2)$, realised as the unit real quaternions, and its adjoint action on the material sector. The unbroken isospin $SU(2)_V$ is exactly such a group, and the pion triplet transforms in its adjoint, so the framework supplies the correct transformation law of the pion under the unbroken symmetry. The axial generators that complete $G$ are not supplied by the centre. A central element commutes with the triplet, so its adjoint action is trivial; the isospin in use is the two-sided action $\vec\pi\mapsto g_V\vec\pi g_V^{*}$ of the non-central rotors, and that action has no axial partner in the algebra. The fifth basis operator of the frame is an operator of the frame and not a central element, and this is the boundary of the framework's reach; it is stated precisely in the section on currents below and in the reading section at the end.
 
@@ -182,7 +182,7 @@ The pions are massless only in the chiral limit. The quark masses break the symm
 **The mass term.** The symmetry-breaking term is the one that transforms like the quark mass element: at lowest order in the derivative expansion and first order in $M$,
 
 $$
-\mathcal{L}_\pi_{\text{mass}} = f_\pi^2 B_0\,\mathrm{Sc}\!\left(M\tilde U + M^{*}\tilde U^{*}\right),
+\mathcal{L}_{\pi,\text{mass}} = f_\pi^2 B_0\,\mathrm{Sc}\!\left(M\tilde U + M^{*}\tilde U^{*}\right),
 $$
 
 with $B_0$ a constant with the dimensions of mass setting the scale of the condensate. Its normalisation is fixed so that the constant term $2f_\pi^2 B_0\,\mathrm{Sc}(M)$ is the vacuum energy shift of the quark masses, and the parameter $B_0$ is ${-}\langle\bar qq\rangle/f_\pi^2$. The quark mass element is Hermitian and lies in the informational sector,
@@ -204,17 +204,17 @@ $$
 the vector part of $M$ does not enter the mass term at all, at any order in $|\pi|$: the leading-order Lagrangian is blind to $m_u-m_d$, and the isospin splitting is a next-order and electromagnetic effect. The mass term is therefore
 
 $$
-\mathcal{L}_\pi_{\text{mass}} = 2f_\pi^2 B_0\,\mathrm{Sc}(M)\cos\frac{|\pi|}{f_\pi}
+\mathcal{L}_{\pi,\text{mass}} = 2f_\pi^2 B_0\,\mathrm{Sc}(M)\cos\frac{|\pi|}{f_\pi}
 = f_\pi^2 B_0\left(m_u+m_d\right) - \frac{B_0\left(m_u+m_d\right)}{2}\,\sum_{\imath\in\{x,y,z\}}\pi_{\imath}\pi_{\imath} + \cdots ,
 $$
 
 and the three physical pion masses are exactly degenerate at this order, all three given by the one number
 
 $$
-m_{\pi_\p}^2 = m_{\pi_}^2 = B_0\left(m_u + m_d\right).
+m_{\pi_{\pm}}^2 = m_{\pi_{0}}^2 = B_0\left(m_u + m_d\right).
 $$
 
-The degeneracy is exact in the mass term, not merely as an isospin limit: the term depends only on $|\pi|$, so it cannot separate the neutral from the charged members even when $m_u\ne m_d$. The observed splitting $m_{\pi_\p}-m_{\pi_}\approx 8.20\times10^{-30}$ kg is the electromagnetic-plus-next-order effect, which this Lagrangian does not capture.
+The degeneracy is exact in the mass term, not merely as an isospin limit: the term depends only on $|\pi|$, so it cannot separate the neutral from the charged members even when $m_u\ne m_d$. The observed splitting $m_{\pi_{\pm}}-m_{\pi_{0}}\approx 8.20\times10^{-30}$ kg is the electromagnetic-plus-next-order effect, which this Lagrangian does not capture.
 
 **The Gell-Mann–Oakes–Renner relation.** Eliminating $B_0$ between the mass formula and its definition gives the GOR relation,
 
@@ -319,7 +319,7 @@ connects the nucleon axial charge, its mass and its pion coupling. The relation 
 
 1. **Does the framework constrain $f_\pi$?** The decay constant is the order parameter in units of the kinetic term, and the chiral Lagrangian normalises it but does not fix it. Whether the framework's plain form or biquaternion norm fixes a preferred relation between $f_\pi$ and the condensate scale $B_0$ is not shown.
 
-2. **The isospin-breaking corrections.** The leading-order Lagrangian gives a degenerate triplet; the observed $\pi_\p$–$\pi_$ splitting and the $\digamma_{\mathrm{mes}}$–$\pi$ mixing require the next order, whose coefficients (the Gasser–Leutwyler constants) are not computed here. Whether the framework constrains them is open.
+2. **The isospin-breaking corrections.** The leading-order Lagrangian gives a degenerate triplet; the observed $\pi_{\pm}$–$\pi_{0}$ splitting and the $\digamma_{\mathrm{mes}}$–$\pi_{0}$ mixing require the next order, whose coefficients (the Gasser–Leutwyler constants) are not computed here. Whether the framework constrains them is open.
 
 3. **The axial current's origin.** Whether the framework's fermion sector, once its two parts are assigned, produces the axial current and the anomaly coefficient — and hence the Wess–Zumino–Witten level — is the question that would close the gap. It belongs to the fermion and anomaly articles.
 
@@ -405,7 +405,7 @@ $$
 
 with the coefficient exactly one, fixed by $\mathrm{Sc}(T_jT_{\imath}) = \tfrac14\delta_{j\imath}$ for $T_{\imath} = \tfrac{i}{2}\vec e_{\imath}$, equivalently $\mathrm{Tr}\mathsf M_2(T_jT_{\imath}) = \tfrac12\delta_{j\imath}$ with $\mathrm{Tr}\mathsf M_2(\vec e_j\vec e_{\imath}) = -2\delta_{j\imath}$ and $\mathrm{Sc}(\vec e_j^{\natural}\vec e_{\imath}) = \delta_{j\imath}$. These identities were checked on generic elements of the algebra, and the kinetic coefficient was verified numerically on the expansion, coming out exactly $1$.
 
-The quark mass element adds the symmetry-breaking term $f_\pi^2B_0\,\mathrm{Sc}(M\tilde U + M^{*}\tilde U^{*})$ with $B_0 = -\langle\bar qq\rangle/f_\pi^2$, whose quadratic part gives the degenerate $m_{\pi_\p}^2 = m_{\pi_}^2 = B_0(m_u+m_d)$ and hence the Gell-Mann–Oakes–Renner relation $m_\pi^2 f_\pi^2 = -(m_u+m_d)\langle\bar qq\rangle$. For the inputs $m_\pi = 2.489\times10^{-28}$ kg, $f_\pi = 1.642\times10^{-28}$ kg, $m_u+m_d = 1.248\times10^{-29}$ kg, the relation gives $B_0 = 4.963\times10^{-27}$ kg and $|\langle\bar qq\rangle|^{1/3} = 5.115\times10^{-28}$ kg, of the standard order.
+The quark mass element adds the symmetry-breaking term $f_\pi^2B_0\,\mathrm{Sc}(M\tilde U + M^{*}\tilde U^{*})$ with $B_0 = -\langle\bar qq\rangle/f_\pi^2$, whose quadratic part gives the degenerate $m_{\pi_{\pm}}^2 = m_{\pi_{0}}^2 = B_0(m_u+m_d)$ and hence the Gell-Mann–Oakes–Renner relation $m_\pi^2 f_\pi^2 = -(m_u+m_d)\langle\bar qq\rangle$. For the inputs $m_\pi = 2.489\times10^{-28}$ kg, $f_\pi = 1.642\times10^{-28}$ kg, $m_u+m_d = 1.248\times10^{-29}$ kg, the relation gives $B_0 = 4.963\times10^{-27}$ kg and $|\langle\bar qq\rangle|^{1/3} = 5.115\times10^{-28}$ kg, of the standard order.
 
 The framework supplies the pion's adjoint isovector assignment, the geometric chiral field as a rotor, the decay-constant normalisation through its plain form, and the soft limit as a property of the derivative expansion. It does not supply the axial current, the anomaly, the Wess–Zumino–Witten term or the flavour-singlet mass, because its centre is vector-like; those are imported from the fermion and general-sectors, and the flavour-singlet and three-flavour extensions remain open.
 
@@ -429,7 +429,7 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 | $\tilde U\mapsto g_L\tilde U g_R^{*}$ | Chiral transformation; diagonal $SU(2)_V$ unbroken |
 | $\mathcal{L}_\pi^{(2)} = -\frac{f_\pi^2}{2}\sum_{\imath}\mathrm{Sc}\!\left(\frac{\partial\tilde U}{\partial R_{\imath}}\frac{\partial\tilde U^{\natural}}{\partial R_{\imath}}\right)$ | Leading chiral Lagrangian |
 | $f_\pi$ | Pion decay constant ($\approx 1.64\times10^{-28}$ kg) |
-| $\mathcal{L}_\pi_{\text{mass}} = f_\pi^2B_0\,\mathrm{Sc}(M\tilde U+M^{*}\tilde U^{*})$ | Explicit-breaking mass term |
+| $\mathcal{L}_{\pi,\text{mass}} = f_\pi^2B_0\,\mathrm{Sc}(M\tilde U+M^{*}\tilde U^{*})$ | Explicit-breaking mass term |
 | $M = \frac{m_u+m_d}{2}e_t+i\frac{m_u-m_d}{2}\vec e_z$ | Quark mass element, Hermitian, spectrum $m_u,m_d$, $\mathrm{Sc}(M)=\frac{m_u+m_d}{2}$ |
 | $\bar q,q$ | Quark fields; the condensate and the axial current belong to the fermion sector |
 | $B_0 = -\langle\bar qq\rangle/f_\pi^2$ | Condensate scale parameter |

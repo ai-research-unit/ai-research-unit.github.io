@@ -327,9 +327,9 @@ which is exactly the closed form of Problem 2. The magnetic field carried back b
 
 **Solution (b).** The true electric field points along $\vec d$, so it is tempting to write it as the Coulomb field of the present position. It is not: with $\theta$ the angle between $\vec d$ and $\vec v$,
 $$
-\vec E = \Lambda(\theta)\,\vec E_C_{\text{present}},
+\vec E = \Lambda(\theta)\,\vec E_{C,\text{present}},
 \qquad
-\vec E_C_{\text{present}} = \frac{ϙ}{4\pi\epsilon}\,\frac{\vec d}{d^3},
+\vec E_{C,\text{present}} = \frac{ϙ}{4\pi\epsilon}\,\frac{\vec d}{d^3},
 \qquad
 \Lambda(\theta) = \frac{1-\beta^2}{\left(1-\beta^2\sin^2\theta\right)^{3/2}} = \frac{(1-\beta^2)\,d^3}{D^3}.
 $$
@@ -351,7 +351,7 @@ $$
 $$
 The field is of electric type, is **not** null, and is not a zero divisor: $\langle\tilde{F}\rangle_{\natural}\neq0$ and $\tilde{F}^2\neq0$. It therefore carries no radiation, in agreement with $d\vec\beta/dt'_{\mathrm{ret}}=0$; the contrast with the parent's acceleration field, whose $\tilde{F}_a$ *is* a zero divisor, is exact.
 
-**Evidence.** (a) The three checks just listed gave $2.1\times10^{-17}$ (rotor boost), the exact $\beta^2$ law of Problem 3, and the exact $\gamma$ and $1/\gamma^2$ laws of Problem 4. (b) The ratio $|\vec E|/|\vec E_C_{\text{present}}| = \Lambda(\theta)$ was computed at $\beta=0.5,0.9,0.99$: at $\beta=0.9$ it was $0.190$ along the motion, $0.267$ at $30^\circ$, $0.773$ at $60^\circ$, and $2.294=\gamma$ transverse; at $\beta=0.99$ it was $0.0199$, $0.0303$, $0.1459$, and $7.089$. (c) Over thirty random uniform worldlines, $|I_1-(\vec u_R\cdot\vec E)^2| \le 1.7\times10^{-18}$, $|I_2|\le 4.1\times10^{-20}$, and $|\langle\tilde{F}\rangle_{\natural}+I_1| \le 8.7\times10^{-19}$; $\tilde{F}^2$ was nonzero (of order $10^{-3}$ in the sample), so the field is not a zero divisor.
+**Evidence.** (a) The three checks just listed gave $2.1\times10^{-17}$ (rotor boost), the exact $\beta^2$ law of Problem 3, and the exact $\gamma$ and $1/\gamma^2$ laws of Problem 4. (b) The ratio $|\vec E|/|\vec E_{C,\text{present}}| = \Lambda(\theta)$ was computed at $\beta=0.5,0.9,0.99$: at $\beta=0.9$ it was $0.190$ along the motion, $0.267$ at $30^\circ$, $0.773$ at $60^\circ$, and $2.294=\gamma$ transverse; at $\beta=0.99$ it was $0.0199$, $0.0303$, $0.1459$, and $7.089$. (c) Over thirty random uniform worldlines, $|I_1-(\vec u_R\cdot\vec E)^2| \le 1.7\times10^{-18}$, $|I_2|\le 4.1\times10^{-20}$, and $|\langle\tilde{F}\rangle_{\natural}+I_1| \le 8.7\times10^{-19}$; $\tilde{F}^2$ was nonzero (of order $10^{-3}$ in the sample), so the field is not a zero divisor.
 
 ## What the Uniform Case Adds, and What It Leaves Open
 

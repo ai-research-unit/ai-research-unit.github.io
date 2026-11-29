@@ -22,7 +22,7 @@ $$
 
 **The sentence that is easy to lose.** *The primordial vacuum carries no classical stress at all.* The companion article's ledger states it as the row **classical vacuum stress: $0$ identically above VR, nonzero below**; this article is the row read from above. **The sharp difference between the two phases is not the trace anomaly against the potential. It is that the broken vacuum has a classical source and the primordial vacuum has none**, so above VR the vacuum's source is purely quantum.
 
-**What this article establishes.** That the minimum of the potential is at $\Xi=0$ for $\mu_{\Phi}^{2}>0$, $\mu_{2}^{2}>0$ with a bounded quartic; that $V(0)=0$ in the model's normalisation; that the stress of the matrix scalar vanishes at that minimum component by component; that the classical trace vanishes with it; that the trace anomaly is a quantum term proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and is therefore not a vacuum source; that the vacuum energy above VR is the zero-point sum at one loop, which the corpus does not compute; and that the Hermitian direction $D=\operatorname{diag}(-3,1,1,1)$ is one the order parameter could take while the generator $iD=\operatorname{diag}(-3i,i,i,i)$ sits in the algebra at $\operatorname{tr}D^{2}=12$, and that the vacuum at the origin selects neither.
+**What this article establishes.** That the minimum of the potential is at $\Xi=0$ for $\mu_{\Xi}>0$, $\mu_{s}>0$ with a bounded quartic; that $V(0)=0$ in the model's normalisation; that the stress of the matrix scalar vanishes at that minimum component by component; that the classical trace vanishes with it; that the trace anomaly is a quantum term proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and is therefore not a vacuum source; that the vacuum energy above VR is the zero-point sum at one loop, which the corpus does not compute; and that the Hermitian direction $D=\operatorname{diag}(-3,1,1,1)$ is one the order parameter could take while the generator $iD=\operatorname{diag}(-3i,i,i,i)$ sits in the algebra at $\operatorname{tr}D^{2}=12$, and that the vacuum at the origin selects neither.
 
 **What this article does not establish.** It does not compute the one-loop vacuum energy, does not fix the cosmological constant, and does not derive the potential's coefficients. **It states what the vacuum is and what it sources, and it separates the classical statement from the quantum one.**
 
@@ -51,15 +51,15 @@ $$
 **The potential of the unbroken phase, with the sign that makes the origin a minimum.**
 
 $$
-V(\Xi)=\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}
-+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
+V(\Xi)=\mu_{\Xi}\operatorname{tr}\Xi^{2}
++\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 +\lambda_{1}\operatorname{tr}\Xi^{4}
 +\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 +\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
 +\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4},
 $$
 
-**with $\mu_{\Phi}^{2}>0$, $\mu_{2}^{2}>0$, and the quartic bounded.** On the traceless slice the boundedness cone is $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$; the trace channel adds its own two rows, and [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) prints them. The two quadratic coefficients are positive and the potential is written without a constant, so
+**with $\mu_{\Xi}>0$, $\mu_{s}>0$, and the quartic bounded.** On the traceless slice the boundedness cone is $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$; the trace channel adds its own two rows, and [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) prints them. The two quadratic coefficients are positive and the potential is written without a constant, so
 
 $$
 V(0)=0 .
@@ -71,7 +71,7 @@ $$
 
 $$
 \frac{\partial V}{\partial\Xi^{\dagger}}
-=2\mu_{\Phi}^{2}\Xi+2\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1
+=2\mu_{\Xi}\Xi+2\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1
 +O(\Xi^{2}),
 \qquad
 \frac{\partial V}{\partial\Xi^{\dagger}}\bigg\rvert_{\Xi=0}=0
@@ -79,19 +79,19 @@ $$
 \Xi=0 .
 $$
 
-**The trace term does not move the origin**, because its gradient $2\mu_{2}^{2}(\operatorname{tr}\Xi)\mathbb 1$ vanishes there; what it decides is the curvature, and it decides it in one direction only. **The quadratic form is two blocks and not one**, diagonal in $\mathbf{15}\oplus\mathbf1$:
+**The trace term does not move the origin**, because its gradient $2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$ vanishes there; what it decides is the curvature, and it decides it in one direction only. **The quadratic form is two blocks and not one**, diagonal in $\mathbf{15}\oplus\mathbf1$:
 
 $$
-m^{2}=\mu_{\Phi}^{2}\ \text{on the fifteen traceless directions},
+m^{2}=\mu_{\Xi}\ \text{on the fifteen traceless directions},
 \qquad
-m^{2}=\mu_{\Phi}^{2}+4\mu_{2}^{2}\ \text{on the trace}.
+m^{2}=\mu_{\Xi}+4\mu_{s}\ \text{on the trace}.
 $$
 
-**The normalisation is the one the two masses are quoted in.** With $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ the potential is $+\tfrac12\mu_{\Phi}^{2}\sum_{a}\chi_{a}^{2}$ on the fifteen, so the mass there is $\mu_{\Phi}^{2}$ without a rescaling. On the trace direction the canonical field is not $s\equiv\operatorname{tr}\Xi$ but $\tau=s/\sqrt2$, because $\operatorname{tr}(\partial\Xi)^{2}=\tfrac14(\partial s)^{2}$ on $\Xi=c\mathbb1$; **in $\tau$ the quadratic potential is $+\tfrac12(\mu_{\Phi}^{2}+4\mu_{2}^{2})\tau^{2}$, and the factor $4$ is $\operatorname{tr}\mathbb1$**, the trace monomial counting the four lines squared where the quadratic counts them once. Differentiating in $s$ instead gives half the number, and that is the coordinate and not the mass; [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html) prints both.
+**The normalisation is the one the two masses are quoted in.** With $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ the potential is $+\tfrac12\mu_{\Xi}\sum_{a}\chi_{a}^{2}$ on the fifteen, so the mass there is $\mu_{\Xi}$ without a rescaling. On the trace direction the canonical field is not $s\equiv\operatorname{tr}\Xi$ but $\tau=s/\sqrt2$, because $\operatorname{tr}(\partial\Xi)^{2}=\tfrac14(\partial s)^{2}$ on $\Xi=c\mathbb1$; **in $\tau$ the quadratic potential is $+\tfrac12(\mu_{\Xi}+4\mu_{s})\tau^{2}$, and the factor $4$ is $\operatorname{tr}\mathbb1$**, the trace monomial counting the four lines squared where the quadratic counts them once. Differentiating in $s$ instead gives half the number, and that is the coordinate and not the mass; [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html) prints both.
 
-**The spectrum is the statement that no component is eaten — no generator is broken, so there is no Goldstone boson for a gauge field to absorb — and the group is exact.** All sixteen components are massive; the fifteen are degenerate at $\mu_{\Phi}^{2}$; the trace is split by $4\mu_{2}^{2}$, and the four is $\operatorname{tr}\mathbb 1$. **The group is exact at the minimum, the stabiliser is all of $\mathrm{SU}(4)$, and there is no Goldstone boson because there is no broken generator.**
+**The spectrum is the statement that no component is eaten — no generator is broken, so there is no Goldstone boson for a gauge field to absorb — and the group is exact.** All sixteen components are massive; the fifteen are degenerate at $\mu_{\Xi}$; the trace is split by $4\mu_{s}$, and the four is $\operatorname{tr}\mathbb 1$. **The group is exact at the minimum, the stabiliser is all of $\mathrm{SU}(4)$, and there is no Goldstone boson because there is no broken generator.**
 
-**The symmetric phase is a region and not a tuning.** Every pair $\mu_{\Phi}^{2}>0$, $\mu_{2}^{2}>0$ is a symmetric phase; the tuning question belongs to the boundary $\mu_{\Phi}^{2}=0$, which is the restructuring. **The origin is a minimum for a whole region of parameter space, and the region is what makes the phase a phase.**
+**The symmetric phase is a region and not a tuning.** Every pair $\mu_{\Xi}>0$, $\mu_{s}>0$ is a symmetric phase; the tuning question belongs to the boundary $\mu_{\Xi}=0$, which is the restructuring. **The origin is a minimum for a whole region of parameter space, and the region is what makes the phase a phase.**
 
 **The zero matrix has no direction.** A traceless Hermitian diagonal $D=\operatorname{diag}(-3,1,1,1)$ exists in the space $\Xi$ takes values in, and
 
@@ -227,22 +227,22 @@ $$
 
 **It does not mean the trace anomaly is zero.** The anomaly is nonzero at nonzero $F$; it is zero at the vacuum because $F=0$. **The classical trace and the quantum trace are different objects, and the vacuum has the first equal to zero and the second equal to zero only because $F=0$.**
 
-**It does not mean the symmetric phase is stable forever.** It is a region, and the boundary $\mu_{\Phi}^{2}=0$ is the restructuring; the one-loop potential can move the boundary. **The classical statement is exact at tree level, and the quantum corrections are the open item.**
+**It does not mean the symmetric phase is stable forever.** It is a region, and the boundary $\mu_{\Xi}=0$ is the restructuring; the one-loop potential can move the boundary. **The classical statement is exact at tree level, and the quantum corrections are the open item.**
 
 **It does not mean the algebra has no direction.** The Hermitian $D$ is a value the order parameter could take and the generator $iD$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum selects neither. **The direction is latent above VR, and the next section says what makes it physical.**
 
 ## Why the Direction Is Not in the Vacuum
 
-**The algebra carries the direction, and the vacuum does not.** $iD=\operatorname{diag}(-3i,i,i,i)$ is the traceless part of the sum of the three symmetric diagonal generators, and its Hermitian representative has $\operatorname{tr}D^{2}=12$. **The potential is a function of the trace, so every direction in the fifteen is degenerate at $\mu_{\Phi}^{2}$; no direction is preferred, and the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$.**
+**The algebra carries the direction, and the vacuum does not.** $iD=\operatorname{diag}(-3i,i,i,i)$ is the traceless part of the sum of the three symmetric diagonal generators, and its Hermitian representative has $\operatorname{tr}D^{2}=12$. **The potential is a function of the trace, so every direction in the fifteen is degenerate at $\mu_{\Xi}$; no direction is preferred, and the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$.**
 
-**The direction becomes physical when the quadratic sign flips.** At $M_{\mathrm{VR}}$ the coefficient $\mu_{\Phi}^{2}$ crosses zero and becomes negative; the origin becomes a maximum, and the minimum moves to a nonzero matrix. **Only that one coefficient flips.** The trace coefficient keeps its positive sign, and that sign is what keeps the vacuum traceless:
+**The direction becomes physical when the quadratic sign flips.** At $M_{\mathrm{VR}}$ the coefficient $\mu_{\Xi}$ crosses zero and becomes negative; the origin becomes a maximum, and the minimum moves to a nonzero matrix. **Only that one coefficient flips.** The trace coefficient keeps its positive sign, and that sign is what keeps the vacuum traceless:
 
 $$
-V_{\text{below VR}}\supset-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}+\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2},
-\qquad \mu_{\Phi}^{2}>0,\ \mu_{2}^{2}>0,
+V_{\text{below VR}}\supset-\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2},
+\qquad \mu_{\Xi}>0,\ \mu_{s}>0,
 $$
 
-**so the fifteen are unstable and the trace is stable, and the matrix that condenses is $vD$ and not $vD$ plus a multiple of the identity.** [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html) states the two blocks, the condition $\mu_{2}^{2}>\mu_{\Phi}^{2}/4$, and the reason the traceless vacuum is a consequence of a sign and not a constraint. **The direction that the minimum takes is $D=\operatorname{diag}(-3,1,1,1)$**, forced by the lepton-line declaration — the declaration that $e_t$ carries the lepton number — and the trace condition $\ell+3q=0$ up to scale; the companion article does the forcing. **The sign flip is the event that switches on the classical source**, and the companion article is the other side of it.
+**so the fifteen are unstable and the trace is stable, and the matrix that condenses is $vD$ and not $vD$ plus a multiple of the identity.** [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html) states the two blocks, the condition $\mu_{s}>\mu_{\Xi}/4$, and the reason the traceless vacuum is a consequence of a sign and not a constraint. **The direction that the minimum takes is $D=\operatorname{diag}(-3,1,1,1)$**, forced by the lepton-line declaration — the declaration that $e_t$ carries the lepton number — and the trace condition $\ell+3q=0$ up to scale; the companion article does the forcing. **The sign flip is the event that switches on the classical source**, and the companion article is the other side of it.
 
 **So the direction is not a choice above VR and not a gauge artefact below it.** Above VR there is no direction to choose; below VR the direction is fixed by the declaration and the trace, and the magnitude is the only free number. **The matrix is zero above and $vD$ below; nothing is selected above and $vD$ below.** That is the whole of the transition, stated in the two objects the title asks for.
 
@@ -250,9 +250,9 @@ $$
 
 | claim | check | result |
 | --- | --- | --- |
-| the minimum | $\partial V/\partial\Xi^{\dagger}=0$ at $\Xi=0$ with $\mu_{\Phi}^{2}>0$ | $\Xi=0$ |
+| the minimum | $\partial V/\partial\Xi^{\dagger}=0$ at $\Xi=0$ with $\mu_{\Xi}>0$ | $\Xi=0$ |
 | the value | the potential has no constant term | $V(0)=0$ |
-| the mass spectrum | fifteen traceless at $\mu_{\Phi}^{2}$, trace at $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ | no eaten direction |
+| the mass spectrum | fifteen traceless at $\mu_{\Xi}$, trace at $\mu_{\Xi}+4\mu_{s}$ | no eaten direction |
 | the stabiliser | every $U\in\mathrm{SU}(4)$ fixes $\Xi=0$ | the whole group |
 | the stress | every term at the vacuum | $\Theta_{\imath\jmath}=0$ |
 | the trace | sum of the diagonal entries | $0$ |
@@ -276,19 +276,19 @@ No direction selected is not no direction in the algebra. $iD$ is present at $\o
 
 The algebraic vacuum is not the field vacuum. The minimal idempotent is a one-mode fermionic projector and a zero divisor; $\langle\Xi\rangle=0$ is the expectation of a matrix field (*Three Senses of "Vacuum"*).
 
-The symmetric phase is a region, not a tuning. Every $\mu_{\Phi}^{2}>0$, $\mu_{2}^{2}>0$ is a symmetric phase; the boundary is the restructuring (*The Zero Matrix*).
+The symmetric phase is a region, not a tuning. Every $\mu_{\Xi}>0$, $\mu_{s}>0$ is a symmetric phase; the boundary is the restructuring (*The Zero Matrix*).
 
 The row is not the prose. The ledger's vacuum-stress row is the sharp statement; the anomaly-versus-potential reading is weaker and mislabels a quantum term as classical (*The Ledger*).
 
 ## Summary
 
-**The primordial vacuum is the zero matrix.** At $\mu_{\Phi}^{2}>0$, $\mu_{2}^{2}>0$ the potential's minimum is at $\Xi=0$, $V(0)=0$, the fifteen traceless directions are at $\mu_{\Phi}^{2}$, the trace is at $\mu_{\Phi}^{2}+4\mu_{2}^{2}$, no direction is eaten, and the group is exact.
+**The primordial vacuum is the zero matrix.** At $\mu_{\Xi}>0$, $\mu_{s}>0$ the potential's minimum is at $\Xi=0$, $V(0)=0$, the fifteen traceless directions are at $\mu_{\Xi}$, the trace is at $\mu_{\Xi}+4\mu_{s}$, no direction is eaten, and the group is exact.
 
 **Its stress is zero identically.** $\Theta_{\imath\jmath}=\operatorname{tr}(D_{\imath}\Xi D_{\jmath}\Xi)+g_{\imath\jmath}\mathcal L_{\Xi}$ vanishes term by term at the vacuum: the gradient is zero, the potential is zero, the connection is zero, the fermions are zero. **The classical trace vanishes with it.**
 
 **Its source is purely quantum.** The zero-point sum over the phase's degrees of freedom — fifteen gauge fields, sixteen Weyl fields, sixteen real scalars, bosons with a plus and fermions with a minus — is the vacuum energy above VR at one loop, and the corpus does not compute it. **The trace anomaly is a quantum trace at nonzero $F$, not a vacuum source.**
 
-**Its direction is none.** $D=\operatorname{diag}(-3,1,1,1)$ is a Hermitian direction the order parameter could take and the generator $iD=\operatorname{diag}(-3i,i,i,i)$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$, so it selects neither. **The direction becomes physical when the sign of $\mu_{\Phi}^{2}$ flips at $M_{\mathrm{VR}}$.**
+**Its direction is none.** $D=\operatorname{diag}(-3,1,1,1)$ is a Hermitian direction the order parameter could take and the generator $iD=\operatorname{diag}(-3i,i,i,i)$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$, so it selects neither. **The direction becomes physical when the sign of $\mu_{\Xi}$ flips at $M_{\mathrm{VR}}$.**
 
 **The sharp difference from the broken vacuum is the classical source, not the anomaly.** The broken vacuum carries $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}\neq0$; the primordial vacuum carries $\Theta_{\imath\jmath}=0$ identically. **The ledger's row is the statement; the prose's anomaly-versus-potential reading buried it, and this article restores it.**
 
@@ -299,7 +299,7 @@ The row is not the prose. The ledger's vacuum-stress row is the sharp statement;
 | $\Xi$ | the Hermitian $4\times4$ scalar of the unbroken phase, sixteen real components |
 | $\langle\Xi\rangle$ | its vacuum expectation; zero above $M_{\mathrm{VR}}$ |
 | $V(\Xi)$ | the scalar potential, written without a constant so that $V(0)=0$ |
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | the two quadratic coefficients, both positive above VR |
+| $\mu_{\Xi}$, $\mu_{s}$ | the two quadratic coefficients, both positive above VR |
 | $\Theta_{\imath\jmath}$ | the stress, $\partial_{\imath}\xi\partial_{\jmath}\xi+g_{\imath\jmath}\mathcal L$ in the all-low convention |
 | $\mathcal L$ | the Lagrangian density; at the vacuum $\mathcal L=-V$ |
 | $\eta_{\imath\jmath}$ | the flat metric $\operatorname{diag}(-1,1,1,1)$ |
@@ -312,7 +312,7 @@ The row is not the prose. The ledger's vacuum-stress row is the sharp statement;
 ## Further Reading
 
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The symmetric minimum, the cone, and the branch where the sign flips.
-- [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). Fifteen at $\mu_{\Phi}^{2}$, the trace at $\mu_{\Phi}^{2}+4\mu_{2}^{2}$, and why the direction is invisible to the Lagrangian.
+- [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). Fifteen at $\mu_{\Xi}$, the trace at $\mu_{\Xi}+4\mu_{s}$, and why the direction is invisible to the Lagrangian.
 - [The Scalar's Two Indices](the-scalars-two-indices-and-the-count-sixteen.html). The matrix, the trace, and the count sixteen.
 - [Matter Into the Frame](matter-into-the-frame-the-variation-that-defines-the-source.html). The dictionary $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$.
 - [The Scalar Sector on a Frame](the-scalar-sector-on-a-frame.html). The scalar's stress, $\rho$, $p$, and $w=-1$ at a potential-dominated vacuum.

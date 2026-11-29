@@ -131,10 +131,10 @@ The local factors are multiplicative in exact sequences — the inductivity of $
 
 ### The Conjecture
 
-**Conjecture (global Langlands reciprocity).** Let $F$ be a number field and $G$ a connected reductive group over $F$. Then there is a partition of the set of automorphic representations of $G(\mathbb{A}_F)$ into $L$-packets in such a way that the packets are in bijection with the global $L$-parameters $W_F \to {}^L G$ whose local components are the parameters of the local packets, and the $L$-functions correspond: for a parameter $\digamma_{\mathrm{map}} = \otimes_v\digamma_{\mathrm{map},v}$ and the packet $\Pi_\digamma_{\mathrm{map}} = \otimes'_v \Pi_{\digamma_{\mathrm{map},v}}$,
+**Conjecture (global Langlands reciprocity).** Let $F$ be a number field and $G$ a connected reductive group over $F$. Then there is a partition of the set of automorphic representations of $G(\mathbb{A}_F)$ into $L$-packets in such a way that the packets are in bijection with the global $L$-parameters $W_F \to {}^L G$ whose local components are the parameters of the local packets, and the $L$-functions correspond: for a parameter $\digamma_{\mathrm{map}} = \otimes_v\digamma_{\mathrm{map},v}$ and the packet $\Pi_{\digamma_{\mathrm{map}}} = \otimes'_v \Pi_{\digamma_{\mathrm{map},v}}$,
 
 $$
-L(s, \Pi_\digamma_{\mathrm{map}}) = L(s, \digamma_{\mathrm{map}}) = \prod_v L(s, \digamma_{\mathrm{map},v}).
+L(s, \Pi_{\digamma_{\mathrm{map}}}) = L(s, \digamma_{\mathrm{map}}) = \prod_v L(s, \digamma_{\mathrm{map},v}).
 $$
 
 The conjecture has two directions. The **arithmetic-to-automorphic** direction attaches to each Galois representation an automorphic representation with the same $L$-function; the **automorphic-to-arithmetic** direction asserts that every automorphic representation of the relevant type arises this way, and it is the form taken by the Fontaine–Mazur conjecture: a geometric $\ell$-adic Galois representation of a number field should be automorphic. The two directions are the content of the reciprocity between the Galois world and the automorphic world.

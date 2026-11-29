@@ -30,8 +30,8 @@ $$
 \underbrace{-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
 \underbrace{{}+\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)}_{3}\\[3pt]
-&{}\underbrace{{}-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}}_{4}
-\underbrace{{}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}
+&{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}\Xi^{2}}_{4}
+\underbrace{{}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}
 \underbrace{{}-\lambda_{1}\operatorname{tr}\Xi^{4}}_{6}
 \underbrace{{}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}}_{7}
 \underbrace{{}-\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}}_{8}
@@ -104,7 +104,7 @@ $$
 
 **A hundred and twenty and not two hundred and twenty-five**, because $\operatorname{tr}[A_{a},\Xi]^{\dagger}[A_{b},\Xi]$ is symmetric in the pair and the antisymmetric part is absent. **The count of ordered pairs would be $15^{2}$; the count here is the symmetric pairs, $15\cdot16/2$.**
 
-**Rows $6$–$9$ are one shape with four monomials, and the four-point scalar vertex carries the sum.** No vertex separates $\lambda_{1}$ from $\lambda_{2}$: the amplitude is $\lambda_{1}\mathcal{O}_{1}+\dots+\lambda_{4}\mathcal{O}_{4}$ on the four external legs. **Four constants stand behind that vertex and not six**, because rows $4$ and $5$ are quadratic and a quadratic monomial has no fourth derivative: $\partial^{4}(\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2})=0$ identically. **The sector carries six in all** — two masses on the two-point vertices and four quartics on the four-point one — and the six are what the census counts as one block.
+**Rows $6$–$9$ are one shape with four monomials, and the four-point scalar vertex carries the sum.** No vertex separates $\lambda_{1}$ from $\lambda_{2}$: the amplitude is $\lambda_{1}\mathcal{O}_{1}+\dots+\lambda_{4}\mathcal{O}_{4}$ on the four external legs. **Four constants stand behind that vertex and not six**, because rows $4$ and $5$ are quadratic and a quadratic monomial has no fourth derivative: $\partial^{4}(\mu_{\Xi}\operatorname{tr}\Xi^{2})=0$ identically. **The sector carries six in all** — two masses on the two-point vertices and four quartics on the four-point one — and the six are what the census counts as one block.
 
 **Rows $10$ and $11$ are two structures and one vertex type.** The traceless contraction and the trace contraction have the same external fields, **so they are one shape in the Feynman rules and two rows in the ledger.** That is why eleven rows give seven types and not eleven.
 
@@ -137,7 +137,7 @@ $$
 **The audit closes in both directions.** Every constant reaches a vertex and every vertex traces to a row.
 
 $$
-\{g_{4}\}\cup\{\mu_{\Phi}^{2},\mu_{2}^{2}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=15 .
+\{g_{4}\}\cup\{\mu_{\Xi},\mu_{s}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=15 .
 $$
 
 **A count of appearances would give twenty-one** — [the audit](the-audit-above-m-c-every-constant-against-every-piece.html) does the sum — because one constant can reach several types. **The union gives fifteen, and fifteen is the number of constants the theory has.**
@@ -154,7 +154,7 @@ $$
 
 **No vector mass.** It is forbidden and not declined: **a mass term for a connection in the adjoint of a simple group is not invariant.** The fifteen stay massless until a vacuum picks a direction, which is the restructuring's work and not this phase's.
 
-**No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation. **$M_{\mathrm{VR}}$ enters the expression nowhere**; it is the scale at which the Lagrangian above stops being the right description.
+**No scale.** $\mu_{\Xi}$ is a coefficient and not a vacuum expectation. **$M_{\mathrm{VR}}$ enters the expression nowhere**; it is the scale at which the Lagrangian above stops being the right description.
 
 ## Summary
 

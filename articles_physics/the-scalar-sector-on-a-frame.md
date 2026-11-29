@@ -179,7 +179,7 @@ The equation of state is a ratio of squared quantities, $w=(\dot\xi^{2}-2V)/(\do
 | $V(\xi)$ | potential, $\tfrac12m_{\Phi}^{2}\xi^{2}$ in the corpus's normalisation |
 | $\mathcal L$ | $-\tfrac12\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}\partial_a\xi\partial_b\xi-V$ |
 | $\Theta_{\imath\jmath}$ | $G_{\imath\jmath}\mathcal L+\partial_{\imath}\xi\partial_{\jmath}\xi$, the frame derivative |
-| $G_{\imath\jmath}$ | the frame$\'$s inverse Gram; with $g_{\imath\jmath}=\delta_{\imath\jmath}$ it equals $g_{\imath\jmath}$ |
+| $G_{\imath\jmath}$ | the frame$'$s inverse Gram; with $g_{\imath\jmath}=\delta_{\imath\jmath}$ it equals $g_{\imath\jmath}$ |
 | $\rho,\ p$ | $\Theta_{00}$ and $\Theta_{\imath\jmath}/\delta_{\imath\jmath}$ in the fluid frame |
 | $w$ | $p/\rho$ |
 | $\Box_g$ | Laplace–Beltrami operator of the frame's metric |

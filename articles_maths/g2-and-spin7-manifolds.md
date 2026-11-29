@@ -36,10 +36,10 @@ and this identifies $G_2$ as a subgroup of $SO(7)$, since $\digamma_{\mathrm{map
 **Proposition.** The form $\digamma_{\mathrm{map},0}$ is definite: at each point the orbit $GL(7,\mathbb{R})\cdot\digamma_{\mathrm{map},0}$ is open in $\Lambda^3(\mathbb{R}^7)^*$, of dimension $49 - 14 = 35$, equal to the dimension of $\Lambda^3(\mathbb{R}^7)^*$; so the $3$-forms equivalent to $\digamma_{\mathrm{map},0}$ form an open cone, the cone of **definite** or **positive** $3$-forms. The $3$-form $\digamma_{\mathrm{map},0}$ determines an orientation and a metric by the identity
 
 $$
-\boxed{\;g_\digamma_{\mathrm{map}}(u,v)\,\mathrm{vol}_\digamma_{\mathrm{map}} = \tfrac16\,\iota_u\digamma_{\mathrm{map}}\wedge\iota_v\digamma_{\mathrm{map}}\wedge\digamma_{\mathrm{map}}\;},
+\boxed{\;g_{\digamma_{\mathrm{map}}}(u,v)\,\mathrm{vol}_{\digamma_{\mathrm{map}}} = \tfrac16\,\iota_u\digamma_{\mathrm{map}}\wedge\iota_v\digamma_{\mathrm{map}}\wedge\digamma_{\mathrm{map}}\;},
 $$
 
-and $Ξ_{\mathrm{wfn},0} = *_\digamma_{\mathrm{map}}\digamma_{\mathrm{map},0}\in\Lambda^4(\mathbb{R}^7)^*$ is the **coassociative 4-form**, which is also $G_2$-invariant.
+and $Ξ_{\mathrm{wfn},0} = *_{\digamma_{\mathrm{map}}}\digamma_{\mathrm{map},0}\in\Lambda^4(\mathbb{R}^7)^*$ is the **coassociative 4-form**, which is also $G_2$-invariant.
 
 **Proof.** The orbit dimension is the dimension of $GL(7)$ minus the dimension of the stabiliser, and the stabiliser is $G_2$ of dimension $14$; $49-14=35=\dim\Lambda^3(\mathbb{R}^7)^*$, so the orbit is open. The formula for the metric is the standard identity expressing $g$ in terms of $\digamma_{\mathrm{map}}$; the invariance of $Ξ_{\mathrm{wfn},0}$ follows from the $G_2$-invariance of $\digamma_{\mathrm{map},0}$ and of the Hodge star defined by the metric and the orientation that $\digamma_{\mathrm{map},0}$ induces.
 
@@ -63,9 +63,9 @@ with $\dim SU(3) = 8$, $\dim G_2 = 14$, $\dim \mathrm{Spin}(7)=21$ and $\dim SO(
 
 ## $G_2$ Structures on a Seven-Manifold
 
-**Definition.** A **$G_2$-structure** on an oriented seven-manifold $M$ is a $3$-form $\digamma_{\mathrm{map}}\in\Omega^3(M)$ such that at every point $p$ there is an isomorphism $T_pM\cong\mathbb{R}^7$ pulling $\digamma_{\mathrm{map},p}$ back to the model form $\digamma_{\mathrm{map},0}$; equivalently, $\digamma_{\mathrm{map}}$ belongs to the definite cone at every point, or equivalently the structure group of $TM$ reduces from $SO(7)$ to $G_2$ along $\digamma_{\mathrm{map}}$. Such a $\digamma_{\mathrm{map}}$ determines a Riemannian metric $g_\digamma_{\mathrm{map}}$, a volume form $\mathrm{vol}_\digamma_{\mathrm{map}}$ and a coassociative $4$-form $Ξ_{\mathrm{wfn}} = *_\digamma_{\mathrm{map}}\digamma_{\mathrm{map}}$.
+**Definition.** A **$G_2$-structure** on an oriented seven-manifold $M$ is a $3$-form $\digamma_{\mathrm{map}}\in\Omega^3(M)$ such that at every point $p$ there is an isomorphism $T_pM\cong\mathbb{R}^7$ pulling $\digamma_{\mathrm{map},p}$ back to the model form $\digamma_{\mathrm{map},0}$; equivalently, $\digamma_{\mathrm{map}}$ belongs to the definite cone at every point, or equivalently the structure group of $TM$ reduces from $SO(7)$ to $G_2$ along $\digamma_{\mathrm{map}}$. Such a $\digamma_{\mathrm{map}}$ determines a Riemannian metric $g_{\digamma_{\mathrm{map}}}$, a volume form $\mathrm{vol}_{\digamma_{\mathrm{map}}}$ and a coassociative $4$-form $Ξ_{\mathrm{wfn}} = *_{\digamma_{\mathrm{map}}}\digamma_{\mathrm{map}}$.
 
-**Definition.** The **torsion** of a $G_2$-structure is the tensor $\nabla\digamma_{\mathrm{map}}$, where $\nabla$ is the Levi-Civita connection of $g_\digamma_{\mathrm{map}}$; it decomposes under $G_2$ into four irreducible components,
+**Definition.** The **torsion** of a $G_2$-structure is the tensor $\nabla\digamma_{\mathrm{map}}$, where $\nabla$ is the Levi-Civita connection of $g_{\digamma_{\mathrm{map}}}$; it decomposes under $G_2$ into four irreducible components,
 
 $$
 \nabla\digamma_{\mathrm{map}} \in W_1\oplus W_2\oplus W_3\oplus W_4,
@@ -81,7 +81,7 @@ which are described by the exterior derivatives: $d\digamma_{\mathrm{map}}\in W_
 | $W_4$ | neither $d\digamma_{\mathrm{map}}$ nor $dΞ_{\mathrm{wfn}}$ vanishes | the general class |
 | $\tau = 0$ | $d\digamma_{\mathrm{map}} = 0$ and $dΞ_{\mathrm{wfn}} = 0$ | torsion-free, holonomy in $G_2$ |
 
-**Theorem (Fernández–Gray; the torsion-free case).** A $G_2$-structure $\digamma_{\mathrm{map}}$ on a seven-manifold is torsion-free, that is $\nabla\digamma_{\mathrm{map}} = 0$, if and only if $d\digamma_{\mathrm{map}} = 0$ and $dΞ_{\mathrm{wfn}} = 0$. In that case the holonomy group of $g_\digamma_{\mathrm{map}}$ is contained in $G_2$, the metric is Ricci-flat, and the structure is called a **$G_2$-holonomy manifold** or a **$G_2$-manifold** when the holonomy equals $G_2$.
+**Theorem (Fernández–Gray; the torsion-free case).** A $G_2$-structure $\digamma_{\mathrm{map}}$ on a seven-manifold is torsion-free, that is $\nabla\digamma_{\mathrm{map}} = 0$, if and only if $d\digamma_{\mathrm{map}} = 0$ and $dΞ_{\mathrm{wfn}} = 0$. In that case the holonomy group of $g_{\digamma_{\mathrm{map}}}$ is contained in $G_2$, the metric is Ricci-flat, and the structure is called a **$G_2$-holonomy manifold** or a **$G_2$-manifold** when the holonomy equals $G_2$.
 
 **Proof sketch.** The equivalence of $\nabla\digamma_{\mathrm{map}}=0$ with the pair of closedness conditions is the general principle of the Gray–Hervella type classifications: the covariant derivative of the defining form lies in a finite sum of irreducible modules, and each module is detected by one of the exterior derivatives of $\digamma_{\mathrm{map}}$ and $Ξ_{\mathrm{wfn}}$; the two conditions together force $\nabla\digamma_{\mathrm{map}}=0$. The holonomy statement follows because $\digamma_{\mathrm{map}}$ is parallel, so the holonomy group preserves it and lies in its stabiliser $G_2$. Ricci-flatness is the theorem of Bonan: the holonomy representation is irreducible, so the curvature tensor lies in the finite-dimensional space of $G_2$-invariant algebraic curvature tensors, and every such tensor has vanishing Ricci contraction, whence the metric is Ricci-flat.
 
@@ -169,7 +169,7 @@ acting on $\mathbb{R}^n$ in the standard way.
 
 ## Summary
 
-The exceptional holonomy groups are $G_2$, of dimension $14$, in dimension seven and $\mathrm{Spin}(7)$, of dimension $21$, in dimension eight; both arise from the octonion algebra, $G_2$ as its automorphism group and $\mathrm{Spin}(7)$ as the group generated with the unit octonions. A $G_2$-structure is a definite $3$-form $\digamma_{\mathrm{map}}$ on a seven-manifold, determining a metric $g_\digamma_{\mathrm{map}}$, an orientation and a coassociative $4$-form $Ξ_{\mathrm{wfn}}=*\digamma_{\mathrm{map}}$; its torsion decomposes into the four classes $W_1,\ldots,W_4$, and the structure is torsion-free — equivalently $d\digamma_{\mathrm{map}}=0$ and $dΞ_{\mathrm{wfn}}=0$ — exactly when the holonomy of $g_\digamma_{\mathrm{map}}$ lies in $G_2$. A $\mathrm{Spin}(7)$-structure is a Cayley $4$-form $\digamma_{\mathrm{cal}}$ on an eight-manifold; its torsion has two components, and $d\digamma_{\mathrm{cal}}=0$ is equivalent to the holonomy lying in $\mathrm{Spin}(7)$. In both cases the torsion-free metric is Ricci-flat.
+The exceptional holonomy groups are $G_2$, of dimension $14$, in dimension seven and $\mathrm{Spin}(7)$, of dimension $21$, in dimension eight; both arise from the octonion algebra, $G_2$ as its automorphism group and $\mathrm{Spin}(7)$ as the group generated with the unit octonions. A $G_2$-structure is a definite $3$-form $\digamma_{\mathrm{map}}$ on a seven-manifold, determining a metric $g_{\digamma_{\mathrm{map}}}$, an orientation and a coassociative $4$-form $Ξ_{\mathrm{wfn}}=*\digamma_{\mathrm{map}}$; its torsion decomposes into the four classes $W_1,\ldots,W_4$, and the structure is torsion-free — equivalently $d\digamma_{\mathrm{map}}=0$ and $dΞ_{\mathrm{wfn}}=0$ — exactly when the holonomy of $g_{\digamma_{\mathrm{map}}}$ lies in $G_2$. A $\mathrm{Spin}(7)$-structure is a Cayley $4$-form $\digamma_{\mathrm{cal}}$ on an eight-manifold; its torsion has two components, and $d\digamma_{\mathrm{cal}}=0$ is equivalent to the holonomy lying in $\mathrm{Spin}(7)$. In both cases the torsion-free metric is Ricci-flat.
 
 The calibrated submanifolds are the associative $3$-folds and coassociative $4$-folds of a $G_2$-manifold and the Cayley $4$-folds of a $\mathrm{Spin}(7)$-manifold; the coassociative fibrations and the Cayley cycles drive the constructions. For a compact $G_2$-manifold with full holonomy $b_1=0$ and $\chi=0$; for a compact $\mathrm{Spin}(7)$-manifold with full holonomy $b_1=0$ and $\chi = 2+2b_2-2b_3+b_4$.
 
@@ -183,8 +183,8 @@ The examples are the flat spaces with trivial holonomy, the seven-sphere with it
 | $G_2$ | Exceptional compact simple Lie group, $\dim 14$, stabiliser of $\digamma_{\mathrm{map},0}$ in $GL(7,\mathbb{R})$ |
 | $\mathrm{Spin}(7)$ | $\dim 21$, stabiliser of $\digamma_{\mathrm{cal},0}$ in $GL(8,\mathbb{R})$, double cover of $SO(7)$ |
 | $\digamma_{\mathrm{map}}$, $\digamma_{\mathrm{map},0}$ | Associative (definite) $3$-form on a $7$-manifold and its flat model |
-| $Ξ_{\mathrm{wfn}} = *_\digamma_{\mathrm{map}}\digamma_{\mathrm{map}}$ | Coassociative $4$-form |
-| $g_\digamma_{\mathrm{map}}$, $\mathrm{vol}_\digamma_{\mathrm{map}}$ | Metric and volume form determined by $\digamma_{\mathrm{map}}$ |
+| $Ξ_{\mathrm{wfn}} = *_{\digamma_{\mathrm{map}}}\digamma_{\mathrm{map}}$ | Coassociative $4$-form |
+| $g_{\digamma_{\mathrm{map}}}$, $\mathrm{vol}_{\digamma_{\mathrm{map}}}$ | Metric and volume form determined by $\digamma_{\mathrm{map}}$ |
 | $\digamma_{\mathrm{cal}}$, $\digamma_{\mathrm{cal},0}$ | Cayley (self-dual) $4$-form on an $8$-manifold and its flat model |
 | $W_1,W_2,W_3,W_4$ | Torsion classes of a $G_2$-structure; nearly parallel $=W_1$, closed $=W_2$, coclosed $=W_3$ |
 | $W_1, W_2$ | Torsion classes of a $\mathrm{Spin}(7)$-structure |

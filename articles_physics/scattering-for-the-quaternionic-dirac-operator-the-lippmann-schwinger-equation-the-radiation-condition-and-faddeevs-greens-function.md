@@ -352,7 +352,7 @@ $$
 for the left-multiplication case, obtained from $(D_3+L_{iz\gamma}-2\pi\nu_{\Phi})(D_3+L_{iz\gamma}+2\pi\nu_{\Phi}) = -\Delta_\Phi-2iz\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^{2}\nu_{\Phi}^2-z^2$, and a **different** Faddeev Green's function
 
 $$
-\boxed{\;G_{\mathrm R}_\gamma(\digamma_{\mathrm{spc}},z) = (D_3+L_{iz\gamma}-R_{i\imath})\,g_\gamma(\digamma_{\mathrm{spc}},z)\;}
+\boxed{\;G_{\mathrm R,\gamma}(\digamma_{\mathrm{spc}},z) = (D_3+L_{iz\gamma}-R_{i\imath})\,g_\gamma(\digamma_{\mathrm{spc}},z)\;}
 $$
 
 for the right-multiplication case, from the corresponding factorisation with the right multiplications. The two differ because the two sides of the multiplication differ, and the source's own remark is the blunt one: "the multiplication from the other side leads to a different Faddeev's Green's function". The properties are restated as a theorem: the same continuity and analyticity as $g_\gamma$, and for $s>\tfrac12$, $\digamma_{\mathrm{spc}}+\lvert z\rvert\ge\delta_0$ and $0\le\alpha\le1$ a constant $C$ with
@@ -361,7 +361,7 @@ $$
 \lVert g_\gamma(\digamma_{\mathrm{spc}},z)\rVert_{(L^{2,s}\to H^{\alpha,s})} \le C\,(\digamma_{\mathrm{spc}}+\lvert z\rvert)^{\alpha} .
 $$
 
-This last estimate is printed with the *opposite* dependence on $\digamma_{\mathrm{spc}}+\lvert z\rvert$ from the proposition above it — increasing where the earlier bound decreases — and the two ranges of $\alpha$ do not coincide. As printed, the second is not a smoothing estimate and the first is; the discrepancy is recorded here and in the companion `.context`, and the reciprocal is to be checked against Isozaki's paper before either bound is relied on. The theorem's preamble speaks of the two $G_{\mathrm{lor},\gamma}$ and $G_{\mathrm R}_\gamma$ while its three items are printed with $g_\gamma$, one more instance of the chapter's loose use of the two symbols; the bounds are meant for the Green's functions of the shifted operators, which is how they are read here. The chapter's closing sentence draws the conclusion of the whole construction: with Faddeev's Green's function the inverse problem can be attacked, and its solution $u$ may be assumed to have the structure $u=\exp(2\pi i\vec\nu_{\Phi}\cdot x)b$, which is the appropriate setting for optical coherence tomography.
+This last estimate is printed with the *opposite* dependence on $\digamma_{\mathrm{spc}}+\lvert z\rvert$ from the proposition above it — increasing where the earlier bound decreases — and the two ranges of $\alpha$ do not coincide. As printed, the second is not a smoothing estimate and the first is; the discrepancy is recorded here and in the companion `.context`, and the reciprocal is to be checked against Isozaki's paper before either bound is relied on. The theorem's preamble speaks of the two $G_{\mathrm{lor},\gamma}$ and $G_{\mathrm R,\gamma}$ while its three items are printed with $g_\gamma$, one more instance of the chapter's loose use of the two symbols; the bounds are meant for the Green's functions of the shifted operators, which is how they are read here. The chapter's closing sentence draws the conclusion of the whole construction: with Faddeev's Green's function the inverse problem can be attacked, and its solution $u$ may be assumed to have the structure $u=\exp(2\pi i\vec\nu_{\Phi}\cdot x)b$, which is the appropriate setting for optical coherence tomography.
 
 ## What the Source Establishes, Transcribes, and Does Not
 
@@ -376,7 +376,7 @@ This last estimate is printed with the *opposite* dependence on $\digamma_{\math
 - The radiation condition of Proposition 7.3 in both forms, and the additional decay hypothesis in the zero-divisor case.
 - The Lippmann–Schwinger equation (8.5) and its equivalence with the differential problem.
 - The weak-singularity bounds, the compactness they give, the unique continuation principle and the uniqueness theorem.
-- Faddeev's decomposition, the Green's operator $g_\gamma$, Isozaki's bounds and the two Green's functions $G_{\mathrm{lor},\gamma}$ and $G_{\mathrm R}_\gamma$.
+- Faddeev's decomposition, the Green's operator $g_\gamma$, Isozaki's bounds and the two Green's functions $G_{\mathrm{lor},\gamma}$ and $G_{\mathrm R,\gamma}$.
 
 **Established, in the sense that it was recomputed here.**
 
@@ -434,7 +434,7 @@ The **Lippmann–Schwinger equation** is equivalent to the differential problem 
 | $L^{2,s}$, $H^{\alpha,s}$ | Weighted $L^2$ and weighted Sobolev spaces of the compactness and the bounds |
 | $2\pi\vec\nu_\Phi=\digamma_{\mathrm{wvn}}+t\gamma$, $\digamma_{\mathrm{spc}}^2=4\pi^{2}\nu_{\Phi}^2-t^2$ | Faddeev's decomposition of the wave vector along a unit direction $\gamma$ |
 | $g_\gamma(\digamma_{\mathrm{spc}},z)$ | Faddeev's Green's operator; symbol $(\zeta^2+2z\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2)^{-1}$, $z\in\mathbb{C}_+$ |
-| $G_{\mathrm{lor},\gamma}(\digamma_{\mathrm{spc}},z)$, $G_{\mathrm R}_\gamma(\digamma_{\mathrm{spc}},z)$ | The two Faddeev Green's functions of the shifted operators, one for each side of the multiplication |
+| $G_{\mathrm{lor},\gamma}(\digamma_{\mathrm{spc}},z)$, $G_{\mathrm R,\gamma}(\digamma_{\mathrm{spc}},z)$ | The two Faddeev Green's functions of the shifted operators, one for each side of the multiplication |
 
 ## Further Reading
 

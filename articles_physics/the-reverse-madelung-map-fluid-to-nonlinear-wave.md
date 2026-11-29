@@ -44,7 +44,7 @@ and the real part is the Hamilton–Jacobi equation with a second-gradient term,
 $$
 \partial_{t'}\digamma_{\mathrm{vel}}+\frac{\lvert\nabla\digamma_{\mathrm{vel}}\rvert^{2}}{2}+V_{\mathrm{ext}}+Q_{\mathrm{kor}}=0,
 \qquad
-Q_{\mathrm{kor}}=-\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\frac{\Delta_\Phin_{\mathrm{num}}}{n_{\mathrm{num}}} .
+Q_{\mathrm{kor}}=-\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\frac{\Delta_\Phi n_{\mathrm{num}}}{n_{\mathrm{num}}} .
 $$
 
 Taking the gradient of the second gives the acceleration law of a pressureless fluid, with $-\vec\nabla_\Phi Q_{\mathrm{kor}}$ as its only acceleration.
@@ -233,7 +233,7 @@ So the article's claim is a statement about the first row, and the second row is
 
 ## What Is Established and What Is Interpretation
 
-Established. That the flow $\vec v=Q_{\mathrm{src}}\vec e_r/(4\pi r^{2})$ is irrotational, inviscid and gradient-forced, and that its inversion gives $\Delta_\PhiΞ_{\mathrm{wfn}}=-\alpha_{\mathrm{src}}^{2}Ξ_{\mathrm{wfn}}/r^{4}$, by differentiation, so that the three conditions are insufficient. That the formula of the map is defined on every barotropic irrotational inviscid flow while the equivalence holds only on the image. That $V=h$ is the specific enthalpy and is fixed up to a constant. That the forward map splits the linear equation into the continuity equation and a Hamilton–Jacobi equation with the term $Q_{\mathrm{kor}}=-\sigma_{\mathrm{dsp}}^{2}\Delta_\Phin_{\mathrm{num}}/(2n_{\mathrm{num}})$, by expansion. That the reverse map's nonlinear term is fixed by $\mathrm{d}V/\mathrm{d}\rho_{\mathrm{num}}=\mathrm{d}p_{\mathrm{th}}/(\rho_{\mathrm{mass}}\mathrm{d}\rho_{\mathrm{num}})$, and that the polytropic families follow by integration. That $V$ is constant exactly when $p_{\mathrm{th}}$ is, so the linear case is the pressureless one. That no combination of the fluid's data has the dimension of the dispersion constant.
+Established. That the flow $\vec v=Q_{\mathrm{src}}\vec e_r/(4\pi r^{2})$ is irrotational, inviscid and gradient-forced, and that its inversion gives $\Delta_\PhiΞ_{\mathrm{wfn}}=-\alpha_{\mathrm{src}}^{2}Ξ_{\mathrm{wfn}}/r^{4}$, by differentiation, so that the three conditions are insufficient. That the formula of the map is defined on every barotropic irrotational inviscid flow while the equivalence holds only on the image. That $V=h$ is the specific enthalpy and is fixed up to a constant. That the forward map splits the linear equation into the continuity equation and a Hamilton–Jacobi equation with the term $Q_{\mathrm{kor}}=-\sigma_{\mathrm{dsp}}^{2}\Delta_\Phi n_{\mathrm{num}}/(2n_{\mathrm{num}})$, by expansion. That the reverse map's nonlinear term is fixed by $\mathrm{d}V/\mathrm{d}\rho_{\mathrm{num}}=\mathrm{d}p_{\mathrm{th}}/(\rho_{\mathrm{mass}}\mathrm{d}\rho_{\mathrm{num}})$, and that the polytropic families follow by integration. That $V$ is constant exactly when $p_{\mathrm{th}}$ is, so the linear case is the pressureless one. That no combination of the fluid's data has the dimension of the dispersion constant.
 
 Interpretation. That the equivalence on the image rather than the formula on all fluids is the right reading of the one-way correspondence. That the second-gradient term is the term the wave equation contributes and the fluid does not is exact as an identity; that this identity *explains* the direction of the correspondence is the programme's step. That the free equation is the pressureless member is a theorem on the map's family, and calling its fluid "the pressureless second-gradient fluid" is a reading of that theorem.
 
@@ -267,7 +267,7 @@ The term the image carries is a Korteweg stress and not a pressure, which is why
 | $\rho_{\mathrm{num}}=\lvertΞ_{\mathrm{wfn}}\rvert^{2}$ | Number density |
 | $\digamma_{\mathrm{vel}}$ | Velocity potential; $\vec v=\vec\nabla_\Phi\digamma_{\mathrm{vel}}$ |
 | $\sigma_{\mathrm{dsp}}$ | Dispersion constant of the wave equation; a length squared over a time |
-| $Q_{\mathrm{kor}}=-\sigma_{\mathrm{dsp}}^{2}\Delta_\Phin_{\mathrm{num}}/(2n_{\mathrm{num}})$ | Second-gradient term of the image |
+| $Q_{\mathrm{kor}}=-\sigma_{\mathrm{dsp}}^{2}\Delta_\Phi n_{\mathrm{num}}/(2n_{\mathrm{num}})$ | Second-gradient term of the image |
 | $V(\rho_{\mathrm{num}})$ | Nonlinear term of the reverse map |
 | $\mathrm{d}p_{\mathrm{th}}=\rho_{\mathrm{mass}}\mathrm{d}V$ | The map's Gibbs–Duhem relation |
 | $V=h$ | Specific enthalpy |

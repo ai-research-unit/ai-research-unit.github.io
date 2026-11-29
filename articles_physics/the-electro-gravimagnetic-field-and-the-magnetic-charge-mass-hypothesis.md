@@ -463,9 +463,9 @@ where $\mathrm{Im}\,\rho = -c\rho_H$ and $\mathrm{Re}\,\vec J = Z\vec j_E$, so e
 and writes the second law in the shape the momentum equation of a continuous medium has,
 
 $$
-\frac{\partial \sigma_{H,i\imath}}{\partial x_{\imath}} + F_{H}_i = \partial/\partial \tau \Pi^{H}_i,
+\frac{\partial \sigma_{H,i\imath}}{\partial x_{\imath}} + F_{H,i} = \partial/\partial \tau \Pi^{H}_i,
 \qquad
-\frac{\partial \sigma_{E,i\imath}}{\partial x_{\imath}} + F_{E}_i = \partial/\partial \tau \Pi^{E}_i,
+\frac{\partial \sigma_{E,i\imath}}{\partial x_{\imath}} + F_{E,i} = \partial/\partial \tau \Pi^{E}_i,
 $$
 
 with the density of mass forces $F_{H}$ the four-term half of the power–force biquaternion, a further resistance term when the scalar $a$ is present, and the momentum densities $\Pi^H = -\kappa\,\mathrm{Im}\,\vec J = \kappa\,\vec j_H$, $\Pi^E = \kappa\,\mathrm{Re}\,\vec J = \kappa Z\,\vec j_E$ as the second-law component form normalises them. With these entries each term of the momentum law is homogeneous: $\sigma$ carries the dimension of a squared field, its divergence and $\partial\Pi/\partial\tau$ that of a squared field over a length, and the force term the same. The object is a stress only up to the permittivity — a stress is a squared field multiplied by $\epsilon$ — and no $\epsilon$ appears in it, because its entries are built from the charges and currents rather than from the field strengths, whereas the energy density above does carry $\epsilon$. That asymmetry is the source's and is recorded, not repaired. The 2009 display prints a different coefficient on the right side, one of the discrepancies recorded in this article, and the corpus carries the second law's own normalization. Two structural features are worth recording, and they are the reason the object is called a *pseudotensor*.
@@ -541,10 +541,10 @@ Hence the **shocks of the charge–current field are generally not transverse** 
 
 ## The General Front Condition of the Biwave Equation
 
-The two front systems above are specializations of one statement, and it is worth recording because it is the general theorem behind both. For an arbitrary bipotential $\tilde{Ξ}$ and source $\tilde G$ of the biwave equation $\tilde\nabla_\Phi_{\pm}\tilde{Ξ} = \tilde G$ — the equation the field strength and the charge–current field both satisfy — the layer calculus of *Distributions on Surfaces, Layers, and Jump Conditions* gives, for a field with a finite gap on a front $S$,
+The two front systems above are specializations of one statement, and it is worth recording because it is the general theorem behind both. For an arbitrary bipotential $\tilde{Ξ}$ and source $\tilde G$ of the biwave equation $\tilde\nabla_{\Phi,\pm}\tilde{Ξ} = \tilde G$ — the equation the field strength and the charge–current field both satisfy — the layer calculus of *Distributions on Surfaces, Layers, and Jump Conditions* gives, for a field with a finite gap on a front $S$,
 
 $$
-\tilde\nabla_\Phi_{\pm}\tilde{Ξ} = \tilde\nabla_\Phi_{\pm}\tilde{Ξ} + (n_{i r'_t} + \vec w)\circ[\tilde{Ξ}]_S\,\delta_S ,
+\tilde\nabla_{\Phi,\pm}\tilde{Ξ} = \tilde\nabla_{\Phi,\pm}\tilde{Ξ} + (n_{i r'_t} + \vec w)\circ[\tilde{Ξ}]_S\,\delta_S ,
 $$
 
 with $n_{i r'_t}$ the normal's time component and $\vec w$ its spatial part, in the corpus's $i r'_t$ normalization that the introduction records as $D_{\pm}$ up to $i$ and a sign. On a non-characteristic front the normal is invertible and the jump vanishes. On a **characteristic** front, $n_{i r'_t}^2 + \|\vec w\|^2 = 0$, the normal is a zero divisor and $(n_{i r'_t} + \vec w)\circ[\tilde{Ξ}]_S = 0$ has nontrivial solutions. Writing $\vec m = \vec w/\|\vec w\|$ for the unit spatial normal and $[\tilde{Ξ}]_S = [k]_S + [\vec K]_S$ for the scalar and vector parts of the jump, it is the null relation

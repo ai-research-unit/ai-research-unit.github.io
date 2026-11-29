@@ -222,7 +222,7 @@ the standard transformation. The construction of $\tilde U_{\rm CM}$ is undefine
 
 ## Problem 4: The Production Threshold
 
-**Statement.** (a) Derive the general threshold condition for $1+2\to3+\dots+n$. (b) For a fixed target (body 2 at rest) derive $s$ and the threshold projectile energy, and evaluate it for $p+p\to p+p+\pi_$. (c) Compare with the symmetric-collider threshold and explain the advantage quantitatively.
+**Statement.** (a) Derive the general threshold condition for $1+2\to3+\dots+n$. (b) For a fixed target (body 2 at rest) derive $s$ and the threshold projectile energy, and evaluate it for $p+p\to p+p+\pi_{0}$. (c) Compare with the symmetric-collider threshold and explain the advantage quantitatively.
 
 **Solution (a).** The final system has total invariant mass $M_{\rm out} = \sum_{f\ge3}m_f$ when it is produced at rest in its own COM frame, which is the configuration of least total energy. Since $W=\sqrt{s}$ is the total COM energy and is invariant, production is possible exactly when
 $$
@@ -236,13 +236,13 @@ s = (m_1^2+m_2^2)c^4 + 2E_1m_2c^2 ,
 $$
 which follows from $s = (m_1^2+m_2^2)c^4 - 2c^2\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle$ with $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle = -E_1m_2$. Setting $s = \left(\sum_{f\ge3}m_f\right)^2c^4$ and solving for the projectile total energy,
 $$
-E_1_{\rm thr} = \frac{\left(\sum_{f\ge3}m_f\right)^2 - m_1^2 - m_2^2}{2m_2}\,c^2,
+E_{1,\rm thr} = \frac{\left(\sum_{f\ge3}m_f\right)^2 - m_1^2 - m_2^2}{2m_2}\,c^2,
 \qquad
-T_{\mathrm{kin},1,\rm thr} = E_1_{\rm thr} - m_1c^2 .
+T_{\mathrm{kin},1,\rm thr} = E_{1,\rm thr} - m_1c^2 .
 $$
-For $p+p\to p+p+\pi_$, with $m_p = 1.6726\times10^{-27}$ kg and $m_\pi = 2.4063\times10^{-28}$ kg, the final mass sum is $2m_p+m_\pi = 3.22281\times10^{-10}\ \mathrm{J}$$/c^2$, so
+For $p+p\to p+p+\pi_{0}$, with $m_p = 1.6726\times10^{-27}$ kg and $m_\pi = 2.4063\times10^{-28}$ kg, the final mass sum is $2m_p+m_\pi = 3.22281\times10^{-10}\ \mathrm{J}$$/c^2$, so
 $$
-E_1_{\rm thr} = 1.95135\times10^{-10}\ \text{J},
+E_{1,\rm thr} = 1.95135\times10^{-10}\ \text{J},
 \qquad
 T_{\mathrm{kin},1,\rm thr} = 4.48070\times10^{-11}\ \text{J}.
 $$
@@ -254,9 +254,9 @@ E_{\rm beam,\rm thr} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right)c^2,
 \qquad
 T_{\mathrm{kin},\mathrm{beam},\rm thr} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right)c^2 - m_1c^2 .
 $$
-For $p+p\to p+p+\pi_$ this is $E_{\rm beam,\rm thr} = 1.61141\times10^{-10}\ \mathrm{J}$ and $T_{\mathrm{kin},\mathrm{beam},\rm thr} = 1.0813\times10^{-11}\ \mathrm{J}$. The collider threshold is lower by the factor
+For $p+p\to p+p+\pi_{0}$ this is $E_{\rm beam,\rm thr} = 1.61141\times10^{-10}\ \mathrm{J}$ and $T_{\mathrm{kin},\mathrm{beam},\rm thr} = 1.0813\times10^{-11}\ \mathrm{J}$. The collider threshold is lower by the factor
 $$
-\boxed{\;\frac{K_1_{\rm thr}}{K_{\rm beam,\rm thr}} = \frac{279.663}{67.489} = 4.14\;},
+\boxed{\;\frac{K_{1,\rm thr}}{K_{\rm beam,\rm thr}} = \frac{279.663}{67.489} = 4.14\;},
 $$
 for this reaction. The origin of the factor is visible in the fixed-target expression: $s = (m_1^2+m_2^2)c^4 + 2E_1m_2c^2$ grows only linearly with $E_1$ when one body is at rest, whereas in a collider $s=4E^2$ grows quadratically. A fixed-target beam must supply most of its energy to the centre-of-mass motion, which the conservation law leaves kinematically present; only the invariant $s$ is available for production.
 
@@ -346,7 +346,7 @@ The scalar part is $i/c$ times (rest energy + kinetic energy), and the vector pa
 $$
 T_{\mathrm{kin},1,\rm thr} = \frac{M_{\rm out}^2 - (m_1+m_2)^2}{2m_2}\,c^2,
 $$
-which for $M_{\rm out} = m_1+m_2+\delta m$ becomes $T_{\mathrm{kin},1,\rm thr}\approx \frac{(m_1+m_2)\delta m}{m_2}c^2$: the projectile must supply the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_$ this gives $T_{\mathrm{kin},1,\rm thr}\approx\frac{2m_p\,m_\pi}{m_p}c^2 = 2m_\pi c^2 = 4.326\times10^{-11}\ \mathrm{J}$, within $3.5\%$ of the exact $4.4806\times10^{-11}\ \mathrm{J}$, the correction being the target's recoil kinetic energy, which the approximation neglects by setting $M_{\rm out}\approx m_1+m_2$ before expanding.
+which for $M_{\rm out} = m_1+m_2+\delta m$ becomes $T_{\mathrm{kin},1,\rm thr}\approx \frac{(m_1+m_2)\delta m}{m_2}c^2$: the projectile must supply the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_{0}$ this gives $T_{\mathrm{kin},1,\rm thr}\approx\frac{2m_p\,m_\pi}{m_p}c^2 = 2m_\pi c^2 = 4.326\times10^{-11}\ \mathrm{J}$, within $3.5\%$ of the exact $4.4806\times10^{-11}\ \mathrm{J}$, the correction being the target's recoil kinetic energy, which the approximation neglects by setting $M_{\rm out}\approx m_1+m_2$ before expanding.
 
 **Solution (c).** For elastic equal-mass scattering, expand the laboratory angle relations of Problem 3(c). With $V\ll c$, $\gamma\to1$, and the COM relations $p^* = mV + O(V^3/c^2)$,
 $$
@@ -376,7 +376,7 @@ We have worked four-momentum conservation for a collision as an application of t
 
 3. **COM frame.** The rotor $\tilde U_{\rm CM} = \sqrt{-\frac{ic}{W}\tilde{P}_{\Phi}^{\natural}}$ carries the laboratory to the centre-of-momentum frame, rotating $\tilde{P}_{\Phi}$ to $iW/c\,e_t$; the conjugate rotor carries the data back. The COM energies and momentum magnitudes are $E_a^* = (s+m_a^2c^4-m_b^2c^4)/(2\sqrt{s})$ and $p^{*2}c^2 = [s-(m_1+m_2)^2c^4][s-(m_1-m_2)^2c^4]/(4s)$, and conservation leaves the COM scattering angle free.
 
-4. **Threshold.** Production requires $\sqrt{s}\ge\left(\sum_f m_f\right)c^2$. For a fixed target $s = (m_1^2+m_2^2)c^4+2E_1m_2c^2$, giving $T_{\mathrm{kin},1,\rm thr} = 4.48070\times10^{-11}\ \mathrm{J}$ for $p+p\to p+p+\pi_$; a symmetric collider has $s=4E^2$ and needs only $1.0813\times10^{-11}\ \mathrm{J}$ per beam, the ratio $4.14$ reflecting the linear versus quadratic growth of $s$.
+4. **Threshold.** Production requires $\sqrt{s}\ge\left(\sum_f m_f\right)c^2$. For a fixed target $s = (m_1^2+m_2^2)c^4+2E_1m_2c^2$, giving $T_{\mathrm{kin},1,\rm thr} = 4.48070\times10^{-11}\ \mathrm{J}$ for $p+p\to p+p+\pi_{0}$; a symmetric collider has $s=4E^2$ and needs only $1.0813\times10^{-11}\ \mathrm{J}$ per beam, the ratio $4.14$ reflecting the linear versus quadratic growth of $s$.
 
 5. **Numbers.** For equal masses with $E_1=3mc^2$ and $\theta^*=90^\circ$: $s=8m^2$, $W=2\sqrt{2}m$, $E^*=\sqrt{2}m$, $p^*=m$, $V=1/\sqrt{2}$, $\gamma=\sqrt{2}$; the laboratory four-momenta are $i\,2m\,e_t \pm m\,\vec e_x + \sqrt{2}\,m\,\vec e_z$, the laboratory angles are $35.2644^\circ$ each, the opening angle is $70.5288^\circ$, and $s+t+u=4m^2$.
 

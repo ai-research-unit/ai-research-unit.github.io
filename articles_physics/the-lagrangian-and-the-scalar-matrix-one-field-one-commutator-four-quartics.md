@@ -32,7 +32,7 @@ $$
 
 **A field in the fundamental would have $t_{a}Ξ$ and no second term.** The second term is the price of the matrix index, and the matrix index is what the mass operator needs: $\bar\xiΞ\xi$ is a singlet only for $Ξ\in\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$, while $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$ has no $\bar{\mathbf4}$.
 
-**The trace is the canonical invariant of degree two, and it is not the only one.** $\operatorname{tr}Ξ^{\dagger}Ξ$ is invariant under $Ξ\to UΞ U^{\dagger}$ by cyclicity, and it is the sum of the absolute squares of the sixteen entries; for a Hermitian $Ξ$ it equals the real $\operatorname{tr}Ξ^{2}$. **$(\operatorname{tr}Ξ)^{2}$ is a second and independent invariant**, and it is why the potential needs two quadratics. **In the kinetic term the second one is removable**: writing $Ξ=h+\tfrac{t}{4}\mathbb 1$ with $h$ traceless gives $\operatorname{tr}(\partial Ξ)^{2}=\operatorname{tr}(\partial h)^{2}+\tfrac14(\partial t)^{2}$, so a term $b\,(\partial\operatorname{tr}Ξ)^{2}$ is absorbed by rescaling the singlet, and only the singlet is rescaled. **That is why one kinetic coefficient suffices and two quadratic coefficients do not**, with the qualification that this is a field redefinition and not an absence: **the same rescaling moves the potential's trace coefficients**, $\mu_{2}^{2}\to\mu_{2}^{2}/(1+4b)$, $\lambda_{3}\to\lambda_{3}/(1+4b)$ and $\lambda_{4}\to\lambda_{4}/(1+4b)^{2}$, so the six coefficients counted below are quoted in the basis where the kinetic term is canonical.
+**The trace is the canonical invariant of degree two, and it is not the only one.** $\operatorname{tr}Ξ^{\dagger}Ξ$ is invariant under $Ξ\to UΞ U^{\dagger}$ by cyclicity, and it is the sum of the absolute squares of the sixteen entries; for a Hermitian $Ξ$ it equals the real $\operatorname{tr}Ξ^{2}$. **$(\operatorname{tr}Ξ)^{2}$ is a second and independent invariant**, and it is why the potential needs two quadratics. **In the kinetic term the second one is removable**: writing $Ξ=h+\tfrac{t}{4}\mathbb 1$ with $h$ traceless gives $\operatorname{tr}(\partial Ξ)^{2}=\operatorname{tr}(\partial h)^{2}+\tfrac14(\partial t)^{2}$, so a term $b\,(\partial\operatorname{tr}Ξ)^{2}$ is absorbed by rescaling the singlet, and only the singlet is rescaled. **That is why one kinetic coefficient suffices and two quadratic coefficients do not**, with the qualification that this is a field redefinition and not an absence: **the same rescaling moves the potential's trace coefficients**, $\mu_{s}\to\mu_{s}/(1+4b)$, $\lambda_{3}\to\lambda_{3}/(1+4b)$ and $\lambda_{4}\to\lambda_{4}/(1+4b)^{2}$, so the six coefficients counted below are quoted in the basis where the kinetic term is canonical.
 
 **No factor of $\tfrac12$ appears, unlike the curvature's $\tfrac14$.** The reason is the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$: the curvature is an algebra element squared and its trace supplies a $\tfrac12$, and the scalar bilinear is a trace of two fields and supplies none. **The two normalisations are checked in [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) against the printed arrays**, where the corner direction carries trace norm $12$ and sets the coefficient.
 
@@ -41,7 +41,7 @@ $$
 **The potential, with all four quartic coefficients written.**
 
 $$
-V(Ξ)=\mu_{\Phi}^{2}\operatorname{tr}Ξ^{2}+\mu_{2}^{2}(\operatorname{tr}Ξ)^{2}
+V(Ξ)=\mu_{\Xi}\operatorname{tr}Ξ^{2}+\mu_{s}(\operatorname{tr}Ξ)^{2}
 +\underbrace{\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}}_{\text{traceless channel}}
 +\underbrace{\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}}_{\text{trace channel}} .
 $$
@@ -80,7 +80,7 @@ $$
 $$
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}D_{\imath}Ξ+\frac{\partial V}{\partialΞ^{\dagger}}=0,
 \qquad
-\frac{\partial V}{\partialΞ^{\dagger}}=\Bigl(\mu_{\Phi}^{2}+2\lambda_{2}\operatorname{tr}Ξ^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\Bigr)Ξ+2\lambda_{1}ΞΞ^{\dagger}Ξ+\Bigl(\mu_{2}^{2}\operatorname{tr}Ξ+\lambda_{3}\operatorname{tr}Ξ\operatorname{tr}Ξ^{2}+2\lambda_{4}(\operatorname{tr}Ξ)^{3}\Bigr)\mathbb 1 .
+\frac{\partial V}{\partialΞ^{\dagger}}=\Bigl(\mu_{\Xi}+2\lambda_{2}\operatorname{tr}Ξ^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\Bigr)Ξ+2\lambda_{1}ΞΞ^{\dagger}Ξ+\Bigl(\mu_{s}\operatorname{tr}Ξ+\lambda_{3}\operatorname{tr}Ξ\operatorname{tr}Ξ^{2}+2\lambda_{4}(\operatorname{tr}Ξ)^{3}\Bigr)\mathbb 1 .
 $$
 
 **The derivative of the potential is a matrix and not a number**, and that is the difference between this field and a quartet: $\partial V/\partialΞ^{\dagger}$ carries the same two indices as $Ξ$, so the equation is an equation between matrices and holds entry by entry.
@@ -146,7 +146,7 @@ $$
 
 **Five absences, each with the article where it is supplied.**
 
-- *No mass term.* $\mu_{\Phi}^{2}$ is a coefficient of the potential, and a mass for the fifteen is forbidden by local invariance.
+- *No mass term.* $\mu_{\Xi}$ is a coefficient of the potential, and a mass for the fifteen is forbidden by local invariance.
 - *No second scale.* The piece has $g_4$ and no other coupling; $v_C$ is the potential's.
 - *No Yukawa.* The fermion–scalar vertex $y\bar\xiΞ\xi$ is a separate piece and a separate matrix.
 - *No second kinetic structure.* $(\partial_{\imath}\operatorname{tr}Ξ)^{2}$ is a second invariant of degree two and one rescaling of the singlet absorbs it (§*The Piece*); the kinetic term therefore has one coefficient, while the potential's two quadratics are independent.
@@ -180,7 +180,7 @@ $$
 | --- | --- |
 | $Ξ$ | the Hermitian scalar matrix, $16$ real components |
 | $D_{\imath}Ξ$ | $\partial_{\imath}Ξ-ig_4\sum_{a}A_{a,\imath}[t_{a},Ξ]$, the commutator form |
-| $V(Ξ)$ | $\mu_{\Phi}^{2}\operatorname{tr}Ξ^{2}+\mu_{2}^{2}(\operatorname{tr}Ξ)^{2}+\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}$ |
+| $V(Ξ)$ | $\mu_{\Xi}\operatorname{tr}Ξ^{2}+\mu_{s}(\operatorname{tr}Ξ)^{2}+\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}$ |
 | $j^{Ξ}_{a,\imath}$ | the scalar current, $-2ig_4\operatorname{tr}((D_{\imath}Ξ)[t_{a},Ξ])$ |
 | $M^{2}_{ab}$ | the vector mass matrix, a Gram matrix of $[t_{a},D]$ |
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, the declared vacuum's shape |

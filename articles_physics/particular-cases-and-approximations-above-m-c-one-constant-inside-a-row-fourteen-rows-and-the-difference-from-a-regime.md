@@ -39,8 +39,8 @@ $$
 | constant | block | how it occurs | rows |
 |---|---|---|---|
 | $g_{4}$ | gauge | **inside** the curvature and the two covariant derivatives | $1$, $2$, $3$ |
-| $\mu_{\Phi}^{2}$ | scalar mass | coefficient of a monomial | $4$ |
-| $\mu_{2}^{2}$ | scalar mass | coefficient of a monomial | $5$ |
+| $\mu_{\Xi}$ | scalar mass | coefficient of a monomial | $4$ |
+| $\mu_{s}$ | scalar mass | coefficient of a monomial | $5$ |
 | $\lambda_{1}$, $\lambda_{2}$, $\lambda_{3}$, $\lambda_{4}$ | quartic | coefficient of a monomial, one each | $6$, $7$, $8$, $9$ |
 | $y$, $y'$ | Yukawa | coefficient of a bilinear, eight real numbers | $10$, $11$ |
 | $\zeta$ | fixing | coefficient of the fixing row, outside the eleven | gf |
@@ -58,7 +58,7 @@ $$
 
 | value fixed | rows deleted | interaction types lost | what remains |
 |---|---|---|---|
-| $\mu_{\Phi}^{2}=\mu_{2}^{2}=0$ | $4$, $5$ | the scalar two-point insertion | sixteen massless scalars with quartics |
+| $\mu_{\Xi}=\mu_{s}=0$ | $4$, $5$ | the scalar two-point insertion | sixteen massless scalars with quartics |
 | $\lambda_{1}=\dots=\lambda_{4}=0$ | $6$–$9$ | $\Xi\Xi\Xi\Xi$ | two-mass scalars, free apart from the Yukawa |
 | $y=y'=0$ | $10$, $11$ | $\bar\xi\xi\Xi$ | sixteen massless fermions, no mass reachable at any value |
 | $g_{4}=0$ | **none** | $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$ | the same eleven rows, with three interiors emptied |
@@ -91,7 +91,7 @@ $$
 
 **No flavour mixing beyond one matrix.** The eight Yukawa numbers are two matrices on the copy index and the corpus writes the tie $y'=\tfrac14y$. **Acquiring a second independent matrix is a change of ledger**, since the census admits one bilinear per structure type.
 
-**No scale.** $\mu_{\Phi}$ is a mass and not a vacuum expectation, and **$M_{\mathrm{VR}}$ enters the expression nowhere.** Acquiring a scale means acquiring a condensate, which is a vacuum and belongs to VR.
+**No scale.** $\mu_{\Xi}$ is a coefficient and not a vacuum expectation, and **$M_{\mathrm{VR}}$ enters the expression nowhere.** Acquiring a scale means acquiring a condensate, which is a vacuum and belongs to VR.
 
 **Each of the four is an approximation in the only sense that matters here: none of them can be reached by a value.** A reader who asks which constant to fix in order to obtain a $W$ has asked for something the expression does not contain at any point of its parameter space. **That is the test that separates the two halves of this section**, and it is why the four absences are listed as absences rather than filed as cases.
 
@@ -104,7 +104,7 @@ $$
 | $g_{4}=0$ | yes | no, eleven rows stay | yes, abelian | **yes**, one category below |
 | $\lambda_{k}=0$ | yes | yes, four rows | no | open |
 | $y=0$ | yes | yes, two rows | no | open |
-| $\mu_{\Phi}^{2}=\mu_{2}^{2}=0$ | yes | yes, two rows | no | open |
+| $\mu_{\Xi}=\mu_{s}=0$ | yes | yes, two rows | no | open |
 | $\zeta$ any value | yes | no | no | not worth taking: unobservable |
 | $\theta_{4}$ any value | yes | no | no | not worth taking: total derivative |
 
@@ -116,14 +116,14 @@ $$
 
 1. $15=1+2+4+8$: one coupling, two masses, four quartics, eight Yukawa numbers.
 2. $g_{4}$ appears inside rows $1$, $2$, $3$; those rows have coefficient $1$; hence $g_{4}$ owns no row.
-3. $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ own rows $4$, $5$; $\lambda_{1}$–$\lambda_{4}$ own rows $6$–$9$; $y$, $y'$ own rows $10$, $11$.
+3. $\mu_{\Xi}$, $\mu_{s}$ own rows $4$, $5$; $\lambda_{1}$–$\lambda_{4}$ own rows $6$–$9$; $y$, $y'$ own rows $10$, $11$.
 4. Zeroing an owned coefficient deletes its rows; zeroing $g_{4}$ deletes none.
 5. $7=5+2$: the five types fed by the covariant derivative die at $g_{4}=0$, the two unfed types survive.
 6. The four absences are unreachable by any value, which is the case-approximation test applied to each.
 
 ## Summary
 
-**One constant of fifteen sits inside a row and fourteen own rows.** That placement decides everything in this section: $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$, the four quartics and the eight Yukawa numbers delete their own rows when set to zero, and $g_{4}$ empties three rows' interiors and deletes nothing.
+**One constant of fifteen sits inside a row and fourteen own rows.** That placement decides everything in this section: $\mu_{\Xi}$, $\mu_{s}$, the four quartics and the eight Yukawa numbers delete their own rows when set to zero, and $g_{4}$ empties three rows' interiors and deletes nothing.
 
 **A particular case is a value and an approximation is a regime**, and the test is the truncation error: a case has none and an approximation has one. **The four absences of the phase — no electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale — are approximations in this sense**, because no value of any constant reaches them.
 
@@ -136,7 +136,7 @@ $$
 | particular case | a value assigned to one constant inside the written expression; exact; deletes only rows that constant owns |
 | approximation | a regime, with a truncation error and a dropped term |
 | $g_{4}$ | the one gauge coupling; inside rows $1$, $2$, $3$; owns no row |
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | coefficients of rows $4$, $5$ |
+| $\mu_{\Xi}$, $\mu_{s}$ | coefficients of rows $4$, $5$ |
 | $\lambda_{1}$–$\lambda_{4}$ | coefficients of rows $6$–$9$ |
 | $y$, $y'$ | coefficients of rows $10$, $11$; eight real numbers |
 | $\zeta$ | coefficient of the gauge-fixing row; no observable depends on it |

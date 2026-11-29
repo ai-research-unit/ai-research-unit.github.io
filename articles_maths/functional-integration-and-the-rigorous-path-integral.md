@@ -38,10 +38,10 @@ for every projection $\pi:\mathbb{R}^n\to\mathbb{R}^{n-1}$ onto the first $n-1$ 
 
 A consistent family of finite-dimensional distributions always defines a cylinder measure, by the prescription $\mu(Z(\digamma_{\mathrm{map},1},\dots,\digamma_{\mathrm{map},n};B))=\mu_{\digamma_{\mathrm{map},1},\dots,\digamma_{\mathrm{map},n}}(B)$; the consistency is exactly what makes the prescription well defined on a set that has several representations. Finite additivity is then automatic, because a finite union of cylinder sets can be refined to a disjoint union over a common finite set of functionals. What is *not* automatic is countable additivity, and the whole difficulty of the subject is concentrated there.
 
-**Example (the Gaussian cylinder measure).** Let $Q$ be a positive self-adjoint operator on $H$ and let $\digamma_{\mathrm{map},i}=\langle u_i,\cdot\rangle$. The matrix $(Q_\digamma_{\mathrm{map}})_{ij}=\langle Qu_i,u_j\rangle$ is positive definite when the $u_i$ are linearly independent, and the prescription
+**Example (the Gaussian cylinder measure).** Let $Q$ be a positive self-adjoint operator on $H$ and let $\digamma_{\mathrm{map},i}=\langle u_i,\cdot\rangle$. The matrix $(Q_{\digamma_{\mathrm{map}}})_{ij}=\langle Qu_i,u_j\rangle$ is positive definite when the $u_i$ are linearly independent, and the prescription
 
 $$
-\mu\bigl(Z(\digamma_{\mathrm{map},1},\dots,\digamma_{\mathrm{map},n};B)\bigr)=\frac{1}{(2\pi)^{n/2}\sqrt{\det Q_\digamma_{\mathrm{map}}}}\int_B\exp(-\frac12\langle Q_\digamma_{\mathrm{map}}^{-1}y,y\rangle)\,dy
+\mu\bigl(Z(\digamma_{\mathrm{map},1},\dots,\digamma_{\mathrm{map},n};B)\bigr)=\frac{1}{(2\pi)^{n/2}\sqrt{\det Q_{\digamma_{\mathrm{map}}}}}\int_B\exp(-\frac12\langle Q_{\digamma_{\mathrm{map}}}^{-1}y,y\rangle)\,dy
 $$
 
 is a cylinder measure on $H$, the **Gaussian cylinder measure with covariance $Q$**. Its characteristic functional is $\widehat\mu(\zeta)=\exp\bigl(-\tfrac12\langle Q\zeta,\zeta\rangle\bigr)$ for $\zeta\in H'=H$, and this functional determines the cylinder measure uniquely.

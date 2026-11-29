@@ -51,7 +51,7 @@ $$
 \qquad s\equiv\operatorname{tr}\Xi .
 $$
 
-$\mu_{\Phi}^{2}$ is fixed as the coefficient of $\operatorname{tr}\Xi_{0}^{2}$; the trace mass $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ is not.
+$\mu_{\Xi}$ is fixed as the coefficient of $\operatorname{tr}\Xi_{0}^{2}$; the trace mass $\mu_{\Xi}+4\mu_{s}$ is not.
 
 The quartic expands with four different powers of $s$.
 
@@ -87,7 +87,7 @@ The ratio moves. The pair's eight numbers stay eight, and $y$'s spectrum alone i
 | $\Xi_{0}$, $\operatorname{tr}\Xi_{0}^{2}$ | fixed |
 | $\operatorname{tr}\Xi$ | $\times(1+4b)$ |
 | kinetic coefficient | $\times(1+4b)^{2}$ |
-| trace mass $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ | moves |
+| trace mass $\mu_{\Xi}+4\mu_{s}$ | moves |
 | the four $\lambda$'s | move, each differently |
 | $y$ | fixed |
 | $y'$ | $\times(1+4b)^{-1}$ |

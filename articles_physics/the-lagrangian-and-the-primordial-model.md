@@ -22,7 +22,7 @@ $$
 +\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}} ,
 $$
 
-with one covariant derivative, $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_{a}$, and one connection coupling. **The coupling is the same $g_4$ in the representative, fermion and scalar kinetic terms**, and that identity is the whole content of the words *one force*. **The display carries seven terms and four dynamical pieces**, the other three being the fixing, the ghosts and the Yukawa. **One force does not mean one parameter**: the scalar's six coefficients $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$, $\lambda_{1}$, $\lambda_{2}$, $\lambda_{3}$ and $\lambda_{4}$, the Yukawa matrix $y$, the parameter $\zeta$ and the topological angle $\theta_{4}$ are nine more numbers, and §*What the Display Does Not Contain* lists them.
+with one covariant derivative, $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_{a}$, and one connection coupling. **The coupling is the same $g_4$ in the representative, fermion and scalar kinetic terms**, and that identity is the whole content of the words *one force*. **The display carries seven terms and four dynamical pieces**, the other three being the fixing, the ghosts and the Yukawa. **One force does not mean one parameter**: the scalar's six coefficients $\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1}$, $\lambda_{2}$, $\lambda_{3}$ and $\lambda_{4}$, the Yukawa matrix $y$, the parameter $\zeta$ and the topological angle $\theta_{4}$ are nine more numbers, and §*What the Display Does Not Contain* lists them.
 
 *Second, the equations and the count.* The stationarity condition is $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4\,j_{a,\jmath}$, with the current built from the sixteen and the scalar matrix; the temporal component is a Gauss law per generator, fifteen in all; and the constraint algebra fixes the degrees of freedom to $15\times2$ for the connections, $32$ states for the fermions and $16$ real for the scalar.
 
@@ -113,28 +113,28 @@ $$
 **So the potential is written on the whole matrix.**
 
 $$
-V(Ξ)=\mu_{\Phi}^{2}\operatorname{tr}Ξ^{2}+\mu_{2}^{2}\bigl(\operatorname{tr}Ξ\bigr)^{2}
+V(Ξ)=\mu_{\Xi}\operatorname{tr}Ξ^{2}+\mu_{s}\bigl(\operatorname{tr}Ξ\bigr)^{2}
 +\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}\bigl(\operatorname{tr}Ξ^{2}\bigr)^{2}
 +\lambda_{3}\bigl(\operatorname{tr}Ξ\bigr)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}\bigl(\operatorname{tr}Ξ\bigr)^{4},
 $$
 
 and the group fixes none of the six coefficients. **Two quartics and not one in the traceless channel**, because $\operatorname{tr}(Ξ^{4})$ and $(\operatorname{tr}Ξ^{2})^{2}$ are different contractions of four matrix indices and neither is a function of the other. **A cubic $\operatorname{tr}Ξ^{3}$ is also invariant, real and allowed**, and this potential leaves it out: *The Primordial Potential* computes the threshold at which it would matter, and its absence is a truncation stated and not a symmetry. **A fifth quartic, $\operatorname{tr}Ξ^{3}\operatorname{tr}Ξ$, is allowed as well**, and it is removed by declaring the potential even in the trace; that is a second truncation of the same kind, and it is the one that keeps $\operatorname{tr}Ξ=0$ a stationary value rather than a shifted one.
 
-**The trace has its own quadratic and its own sign, and that sign is what puts the trace at the origin.** The symmetric minimum is $\mu_{\Phi}^{2}>0$ and $\mu_{2}^{2}>0$, so $\langleΞ\rangle=0$ and the group is exact: the first sign holds the matrix at the origin, the second holds its trace there. **The broken phase is not simply the other sign of $\mu_{\Phi}^{2}$**: as *The Primordial Potential* shows, once the trace is pinned at zero the declared vacuum $\operatorname{diag}(-3,1,1,1)$ is the minimum in the branch $\lambda_{1}<0$, and the even split is the minimum in the branch $\lambda_{1}>0$. **So the vacuum is two signs and not one** — one for the shape and one for the trace — and *The Restructuring of the Primordial Model* reads the branch the corpus declares.
+**The trace has its own quadratic and its own sign, and that sign is what puts the trace at the origin.** The symmetric minimum is $\mu_{\Xi}>0$ and $\mu_{s}>0$, so $\langleΞ\rangle=0$ and the group is exact: the first sign holds the matrix at the origin, the second holds its trace there. **The broken phase is not simply the other sign of $\mu_{\Xi}$**: as *The Primordial Potential* shows, once the trace is pinned at zero the declared vacuum $\operatorname{diag}(-3,1,1,1)$ is the minimum in the branch $\lambda_{1}<0$, and the even split is the minimum in the branch $\lambda_{1}>0$. **So the vacuum is two signs and not one** — one for the shape and one for the trace — and *The Restructuring of the Primordial Model* reads the branch the corpus declares.
 
 **What tracelessness of the vacuum is, and what it is not.** Expand along the identity, $Ξ=Ξ_{0}+c\,\mathbb 1$ with $\operatorname{tr}Ξ_{0}=0$. Every invariant is polynomial in $c$: $\operatorname{tr}Ξ=4c$, $\operatorname{tr}Ξ^{2}=\operatorname{tr}Ξ_{0}^{2}+4c^{2}$, and $\operatorname{tr}Ξ^{4}=\operatorname{tr}Ξ_{0}^{4}+4c\operatorname{tr}Ξ_{0}^{3}+6c^{2}\operatorname{tr}Ξ_{0}^{2}+4c^{4}$, so
 
 $$
-V=V(Ξ_{0})+4\lambda_{1}\langle\operatorname{tr}Ξ_{0}^{3}\rangle\,c+\Bigl(4\mu_{\Phi}^{2}+16\mu_{2}^{2}+(6\lambda_{1}+8\lambda_{2}+16\lambda_{3})\langle\operatorname{tr}Ξ_{0}^{2}\rangle\Bigr)c^{2}+4\bigl(\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}\bigr)c^{4}.
+V=V(Ξ_{0})+4\lambda_{1}\langle\operatorname{tr}Ξ_{0}^{3}\rangle\,c+\Bigl(4\mu_{\Xi}+16\mu_{s}+(6\lambda_{1}+8\lambda_{2}+16\lambda_{3})\langle\operatorname{tr}Ξ_{0}^{2}\rangle\Bigr)c^{2}+4\bigl(\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}\bigr)c^{4}.
 $$
 
 **The linear term is the one a one-line condition drops, and it does not vanish.** For the declared shape $\operatorname{tr}Ξ_{0}^{3}=-24v^{3}\ne0$, so $\operatorname{tr}Ξ=0$ is stationary only if $\lambda_{1}=0$ — and $\lambda_{1}<0$ is precisely the branch that shape needs. **The trace therefore settles at $c=-2\lambda_{1}\langle\operatorname{tr}Ξ_{0}^{3}\rangle/B$, with $B$ the $c^{2}$ coefficient of the display, and what has to be positive is $B$**:
 
 $$
-\mu_{\Phi}^{2}+4\mu_{2}^{2}+\Bigl(\tfrac32\lambda_{1}+2\lambda_{2}+4\lambda_{3}\Bigr)\langle\operatorname{tr}Ξ_{0}^{2}\rangle>0 .
+\mu_{\Xi}+4\mu_{s}+\Bigl(\tfrac32\lambda_{1}+2\lambda_{2}+4\lambda_{3}\Bigr)\langle\operatorname{tr}Ξ_{0}^{2}\rangle>0 .
 $$
 
-**That is not $\mu_{2}^{2}+\lambda_{3}\langle\operatorname{tr}Ξ^{2}\rangle>0$**, which deletes $\mu_{\Phi}^{2}$, $\lambda_{1}$ and $\lambda_{2}$ and rescales what is left; the shorter form is what a potential whose quartics all carry the trace would give, and this one's do not. **The one-line form in *The Primordial Potential* omits the linear term as well, and the shape that article declares is the case where it is largest.** **Tracelessness is not a condition on the field**, and the difference shows in the count: sixteen components at this scale, six eaten, ten survivors. **And the slide costs nothing in the sector**, because the identity commutes with every generator, $[\mathbb 1,t_{a}]=0$, so a shift $\Xi_{0}\mapsto\Xi_{0}+c\,\mathbb 1$ leaves the mass matrix $[\Xi_{0},[\Xi_{0},\cdot\,]]$ unchanged: the same $32v^{2}$, the same nine massless, the same six eaten — **a below-VR statement, made with the condensate in place, and VR's to own**. **So the vacuum is traceless to leading order and not exactly.** The identity is invisible to the force and visible only to the scalar potential, which is why the corpus's numbers survive the correction untouched.
+**That is not $\mu_{s}+\lambda_{3}\langle\operatorname{tr}Ξ^{2}\rangle>0$**, which deletes $\mu_{\Xi}$, $\lambda_{1}$ and $\lambda_{2}$ and rescales what is left; the shorter form is what a potential whose quartics all carry the trace would give, and this one's do not. **The one-line form in *The Primordial Potential* omits the linear term as well, and the shape that article declares is the case where it is largest.** **Tracelessness is not a condition on the field**, and the difference shows in the count: sixteen components at this scale, six eaten, ten survivors. **And the slide costs nothing in the sector**, because the identity commutes with every generator, $[\mathbb 1,t_{a}]=0$, so a shift $\Xi_{0}\mapsto\Xi_{0}+c\,\mathbb 1$ leaves the mass matrix $[\Xi_{0},[\Xi_{0},\cdot\,]]$ unchanged: the same $32v^{2}$, the same nine massless, the same six eaten — **a below-VR statement, made with the condensate in place, and VR's to own**. **So the vacuum is traceless to leading order and not exactly.** The identity is invisible to the force and visible only to the scalar potential, which is why the corpus's numbers survive the correction untouched.
 
 **This is the one place where the article writes coefficients the group does not supply, and it says so**: the scalar census refuses the potential on purpose, and the refusal is correct at that article's scope.
 
@@ -321,7 +321,7 @@ The dimension of the algebra's compact group is four. $\mathbb{B}\cong M_2(\math
 **Four statements this article does not make, the ones a hostile reader would supply if it were silent.**
 
 - *Not a derivation of the group, nor of the representation.* $\mathrm{SU}(4)$ is transcribed and nothing here selects fifteen over another count; the $\mathbf4$ and its conjugate are chosen, and a different carrier gives a different vertex table and the same structure.
-- *Not a derivation of the six potential coefficients, nor of the Yukawa's entries*; the vacuum's tracelessness is a consequence to leading order, the shift along the identity is of order $\lambda_{1}v^{3}/\mu_{2}^{2}$ (§*The Display*), and neither number is computed here.
+- *Not a derivation of the six potential coefficients, nor of the Yukawa's entries*; the vacuum's tracelessness is a consequence to leading order, the shift along the identity is of order $\lambda_{1}v^{3}/\mu_{s}$ (§*The Display*), and neither number is computed here.
 - *Not a claim that the bracket counts are properties of the group*: $80$ and $84$, $29$ and $31$, are counts in frames, and a count quoted without its frame has quoted nothing.
 - *Not an identification with a measured multiplet, and not a quantum statement*: no particle is placed in a representation here, the masses are *The Yukawa Sector*'s, the running is another article's, and no number on this page is renormalised.
 
@@ -332,7 +332,7 @@ The dimension of the algebra's compact group is four. $\mathbb{B}\cong M_2(\math
 **Six absences, each deliberate.**
 
 - *No mass for the fifteen.* A mass term $\tfrac12m^{2}\sum_{a,\imath}A_{a,\imath}A_{a,\imath}$ is not invariant, and none is written. The masses come from $\langleΞ\rangle$ and are the restructuring's.
-- *No potential coefficients.* $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ and the four quartics are the six parameters the group does not fix.
+- *No potential coefficients.* $\mu_{\Xi}$, $\mu_{s}$ and the four quartics are the six parameters the group does not fix.
 - *No Yukawa value.* One matrix, its entries free, its spectrum measured.
 - *No value of $g_4$.* The coupling multiplies the action and does not cancel from the equation, because the commutator carries one power of it and the derivative none; but its value is a boundary condition taken from below, and *The Primordial Coupling* owns it.
 - *No loop.* The running, the anomalous dimensions and the effective potential are one-loop objects and the classical action says nothing about them.
@@ -363,7 +363,7 @@ The dimension of the algebra's compact group is four. $\mathbb{B}\cong M_2(\math
 
 ## Summary
 
-The $\mathrm{SU}(4)$ Lagrangian is one coupling on fifteen generators and seven terms: the curvature's square, the sixteen's kinetic term, the scalar matrix's kinetic term and its potential, and the fixing the representative, ghost and Yukawa pieces. **One $g_4$ enters the curvature and both covariant derivatives**, and that identity, not any vertex, is what the words *one force* mean. **The other nine numbers — $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$, the four quartics, $y$, $\zeta$ and $\theta_{4}$ — are parameters and not the couplings of a second and third force.** **The scalar sector's six are the price of a field that carries no condition**: the trace adds one quadratic and two quartics, and the identity part of the vacuum is invisible to the force, so none of the masses moves.
+The $\mathrm{SU}(4)$ Lagrangian is one coupling on fifteen generators and seven terms: the curvature's square, the sixteen's kinetic term, the scalar matrix's kinetic term and its potential, and the fixing the representative, ghost and Yukawa pieces. **One $g_4$ enters the curvature and both covariant derivatives**, and that identity, not any vertex, is what the words *one force* mean. **The other nine numbers — $\mu_{\Xi}$, $\mu_{s}$, the four quartics, $y$, $\zeta$ and $\theta_{4}$ — are parameters and not the couplings of a second and third force.** **The scalar sector's six are the price of a field that carries no condition**: the trace adds one quadratic and two quartics, and the identity part of the vacuum is invisible to the force, so none of the masses moves.
 
 The normalisation is one integer rotation and one rescaling. The printed fifteen fail to be orthogonal in the three diagonal directions, $\operatorname{tr}(M_{j}M_{k})=2\delta_{jk}+(1-\delta_{jk})$; the rotation $A_{j}=\sum_{k}M_{k}-2M_{j}$ repairs it, with norm $4$; and $t_{a}=iG_{a}/2$, $t_{j}=i(iA_{j})/\sqrt{8}=-A_{j}/\sqrt{8}$, $t_{15}=i(iD)/\sqrt{24}=-D/\sqrt{24}$ then give $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ on the fifteen — the twelve planes and the three $A_{j}$ — and $t_{15}=(t_{x}+t_{y}+t_{z})/\sqrt3$ is the normalised sum direction, a combination of the three and not a sixteenth generator. The vacuum direction is longer than a plane by $\sqrt6$, so a vertex that touches $B'$ and is read off the printed arrays carries the factor $1/\sqrt6$; **in the normalised $t_{a}$ there is no such factor**, and the $\sqrt6$ comes from the trace and not from the group.
 
@@ -390,8 +390,8 @@ Six things are deliberately absent: a mass for the fifteen, the potential's coef
 | $f_{abc}$ | Structure constants, $[G_{a},G_{b}]=\sum_{c}f_{abc}G_{c}$ and $[t_{a},t_{b}]=i\sum_{c}f_{abc}t_{c}$ |
 | $\xi_{f}$, $\bar\xi_{f}$ | The sixteen Weyl fields, $f=1,\dots,16$ |
 | $Ξ$ | The scalar, a Hermitian $4\times4$, $16$ real components |
-| $V(Ξ)$ | $\mu_{\Phi}^{2}\operatorname{tr}Ξ^{2}+\mu_{2}^{2}(\operatorname{tr}Ξ)^{2}+\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}$, six free coefficients |
-| $\mu_{2}^{2}$ | the coefficient of $(\operatorname{tr}Ξ)^{2}$; positive, and that sign is what puts the trace at the origin to leading order |
+| $V(Ξ)$ | $\mu_{\Xi}\operatorname{tr}Ξ^{2}+\mu_{s}(\operatorname{tr}Ξ)^{2}+\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}$, six free coefficients |
+| $\mu_{s}$ | the coefficient of $(\operatorname{tr}Ξ)^{2}$; positive, and that sign is what puts the trace at the origin to leading order |
 | $y_{\alpha\beta}$ | The Yukawa matrix in the family index |
 | $j_{a,\jmath}$ | The total current: a fermion term and a scalar term |
 | $\zeta$ | The one parameter of the group |
@@ -411,6 +411,6 @@ Six things are deliberately absent: a mass for the fifteen, the potential's coef
 - [The Commutation Table of the Fifteen Generators](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html). The $105$ pairs, the $80$ nonzero brackets and the triples they fall into.
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). The census that counts the sixteen and refuses the potential this article writes.
 - [The Fermion–Connection Vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The two-index rule that §*The Display* recovers from the copy index.
-- [The Restructuring of the Primordial Model and the Mass of the Six Leptoquarks](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The other sign of $\mu_{\Phi}^{2}$, where the potential's minimum moves off the origin.
+- [The Restructuring of the Primordial Model and the Mass of the Six Leptoquarks](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The other sign of $\mu_{\Xi}$, where the potential's minimum moves off the origin.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The dimension bound that makes §*The Ceiling* a statement about the algebra.
 - [The Lagrangian and the Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html). The same construction for three lines, transcribed as this one is, with the $R$ ratio and the group factors that the primordial block has no analogue of.

@@ -13,21 +13,21 @@
 **A connection transforms inhomogeneously.** For $\tilde g$ a local group element,
 
 $$
-A_\imath\longmapsto A_\imath^{\tilde g}=\tilde gA_\imath\tilde g^{-1}+\tilde g\,\partial_\imath\tilde g^{-1},
+A_{\imath}\longmapsto A_{\imath}^{\tilde g}=\tilde gA_{\imath}\tilde g^{-1}+\tilde g\,\partial_{\imath}\tilde g^{-1},
 $$
 
 and the second term is the whole of the difference between a connection and a **tensor**. **A mass term is quadratic in $A$ with no derivative**, so it is a tensor built from a connection, and it cannot be invariant for the same reason a coordinate cannot be a vector:
 
 $$
-m^2\sum_{\imath}A_\imath^{\tilde g}A_\imath^{\tilde g}=m^2\sum_\imath\Bigl(\tilde gA_\imath\tilde g^{-1}+\tilde g\partial_\imath\tilde g^{-1}\Bigr)\Bigl(\tilde gA_\imath\tilde g^{-1}+\tilde g\partial_\imath\tilde g^{-1}\Bigr).
+m^2\sum_{\imath}A_{\imath}^{\tilde g}A_{\imath}^{\tilde g}=m^2\sum_{\imath}\Bigl(\tilde gA_{\imath}\tilde g^{-1}+\tilde g\partial_{\imath}\tilde g^{-1}\Bigr)\Bigl(\tilde gA_{\imath}\tilde g^{-1}+\tilde g\partial_{\imath}\tilde g^{-1}\Bigr).
 $$
 
-**Expand and the cross term survives.** The conjugation part gives back $m^2\sum A_\imath A_\imath$ by cyclicity of the trace; the derivative part gives a positive-definite contribution; and the cross term, linear in $\partial\tilde g^{-1}$, is nonzero whenever $\tilde g$ varies. **The failure is not a cancellation gone wrong — it is that the cross term has no partner**, because there is no second term in a mass term that could cancel it.
+**Expand and the cross term survives.** The conjugation part gives back $m^2\sum A_{\imath} A_{\imath}$ by cyclicity of the trace; the derivative part gives a positive-definite contribution; and the cross term, linear in $\partial\tilde g^{-1}$, is nonzero whenever $\tilde g$ varies. **The failure is not a cancellation gone wrong — it is that the cross term has no partner**, because there is no second term in a mass term that could cancel it.
 
-**The same statement in the infinitesimal form, which is what this section's filter actually runs.** With $\tilde g=e^{\alpha^a\tau_a}$ and $\tau_a$ anti-Hermitian, the infinitesimal variation is $\delta A_\imath=[A_\imath,\alpha]+\partial_\imath\alpha$, and the variation of the mass term is
+**The same statement in the infinitesimal form, which is what this section's filter actually runs.** With $\tilde g=e^{\alpha^a\tau_a}$ and $\tau_a$ anti-Hermitian, the infinitesimal variation is $\delta A_{\imath}=[A_{\imath},\alpha]+\partial_{\imath}\alpha$, and the variation of the mass term is
 
 $$
-\delta\Bigl(m^2\sum_\imath A_\imath A_\imath\Bigr)=2m^2\sum_\imath A_\imath\bigl([A_\imath,\alpha]+\partial_\imath\alpha\bigr),
+\delta\Bigl(m^2\sum_{\imath} A_{\imath} A_{\imath}\Bigr)=2m^2\sum_{\imath} A_{\imath}\bigl([A_{\imath},\alpha]+\partial_{\imath}\alpha\bigr),
 $$
 
 **which vanishes for every $\alpha$ only if $m=0$.** That is [the invariance filter](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) applied to this candidate; the answer is the same in every group, and this is the point.
@@ -36,11 +36,11 @@ $$
 
 ## The Four Cases
 
-**U(1), the photon.** $\tilde g=e^{i\lambda}$ is abelian, so $[A,\alpha]=0$ and the variation reduces to $\delta A_\imath=\partial_\imath\lambda$. The mass term's variation is $2m^2A_\imath\partial_\imath\lambda$, which is a total derivative only when $\partial_\imath\lambda$ is constant — that is, never for a local $\lambda$. **So the photon's mass is forbidden by the abelian case of the same argument.** The abelian case is the *weakest* form: no commutator, and the obstruction survives on the derivative term alone.
+**U(1), the photon.** $\tilde g=e^{i\lambda}$ is abelian, so $[A,\alpha]=0$ and the variation reduces to $\delta A_{\imath}=\partial_{\imath}\lambda$. The mass term's variation is $2m^2A_{\imath}\partial_{\imath}\lambda$, which is a total derivative only when $\partial_{\imath}\lambda$ is constant — that is, never for a local $\lambda$. **So the photon's mass is forbidden by the abelian case of the same argument.** The abelian case is the *weakest* form: no commutator, and the obstruction survives on the derivative term alone.
 
-**SU(2), the $W$ and the $Z$.** The variation has both pieces, and the commutator makes the failure worse and not better: $[A_\imath,\alpha]$ is generically nonzero, so even a constant $\alpha$ fails. **This is why the electroweak vector masses must come from a scalar's expectation and not from a mass term**, and why "spontaneous symmetry breaking" is not decoration: the mass term is not admitted, and the only route to a massive vector is a term that *is* admitted and produces an effective mass — the scalar's kinetic term with $\langle\Xi\rangle\neq0$.
+**SU(2), the $W$ and the $Z$.** The variation has both pieces, and the commutator makes the failure worse and not better: $[A_{\imath},\alpha]$ is generically nonzero, so even a constant $\alpha$ fails. **This is why the electroweak vector masses must come from a scalar's expectation and not from a mass term**, and why "spontaneous symmetry breaking" is not decoration: the mass term is not admitted, and the only route to a massive vector is a term that *is* admitted and produces an effective mass — the scalar's kinetic term with $\langle\Xi\rangle\neq0$.
 
-**SU(3), the gluon.** The same computation with the eight Gell-Mann generators. **The corpus's sentence is the audit's cleanest quote**: "A mass term $m^2\sum_a\sum_\imath G_{a,\imath}G_{a,\imath}$ is not admitted, because it is not invariant; the gluon is therefore massless by what the action permits and not because its mass happens to be small." **Note what the sentence does and does not say.** It does not say the gluon's mass is unobserved; it says the action has no place to put one. That is the difference between a measurement and a theorem about the candidate space.
+**SU(3), the gluon.** The same computation with the eight Gell-Mann generators. **The corpus's sentence is the audit's cleanest quote**: "A mass term $m^2\sum_a\sum_{\imath} G_{a,\imath}G_{a,\imath}$ is not admitted, because it is not invariant; the gluon is therefore massless by what the action permits and not because its mass happens to be small." **Note what the sentence does and does not say.** It does not say the gluon's mass is unobserved; it says the action has no place to put one. That is the difference between a measurement and a theorem about the candidate space.
 
 **SU(4), the fifteen.** The primordial sector states it in a single line of its own inventory: "**No mass for the fifteen.** A mass term $\tfrac12m^2\sum_{a,\imath}A_{a,\imath}A_{a,\imath}$ is not invariant, and none is written. The masses come from $\langle\Xi\rangle$ and are the restructuring's." **Four sectors, four sentences, one computation, and the group's dimension never enters it.** The $\mathrm{SU}(4)$ case is the one that makes it visible: fifteen generators, sixteen arrays, and the count of either is irrelevant to whether the mass term survives.
 
@@ -53,12 +53,12 @@ $$
 **A Proca field is not a connection.** It is a vector field transforming as a tensor — no inhomogeneous term — so the mass term is invariant under the only transformations the field has, and the Proca density is
 
 $$
-\mathcal L_{\mathrm{Proca}}=-\tfrac14\sum F_{\imath\jmath}F_{\imath\jmath}+\tfrac12m^2\sum_\imath A_\imath A_\imath ,
+\mathcal L_{\mathrm{Proca}}=-\tfrac14\sum F_{\imath\jmath}F_{\imath\jmath}+\tfrac12m^2\sum_{\imath} A_{\imath} A_{\imath} ,
 $$
 
 with both terms admitted. **The same symbol $A$, the same carrier, the same dimension, and the opposite verdict** — because the transformation law differs.
 
-**And the mass term does two jobs there, which is why the Proca field needs no gauge fixing.** Varying the mass term produces $m^2\partial_\imath A_\imath=0$ as part of the field equation, so **the Lorenz condition is a consequence of the action and not an extra constraint**. In the gauge theory the same role is played by the gauge choice, imposed by hand because no admitted term imposes it. **One term, admitted in one theory and forbidden in the other, carries the constraint in the one and cannot in the other.**
+**And the mass term does two jobs there, which is why the Proca field needs no gauge fixing.** Varying the mass term produces $m^2\partial_{\imath} A_{\imath}=0$ as part of the field equation, so **the Lorenz condition is a consequence of the action and not an extra constraint**. In the gauge theory the same role is played by the gauge choice, imposed by hand because no admitted term imposes it. **One term, admitted in one theory and forbidden in the other, carries the constraint in the one and cannot in the other.**
 
 **The corollary the audit's count rests on.** **The Proca action is the anti-gauge action**: its mass is precisely the candidate the gauge filter rejects. That is why a massive vector and a gauge field cannot be the same object, why the electroweak vector masses require breaking, and why the corpus can present Proca and Maxwell as two actions on one carrier without either being a mistake.
 
@@ -84,7 +84,7 @@ with both terms admitted. **The same symbol $A$, the same carrier, the same dime
 
 ## Summary
 
-A connection transforms with an inhomogeneous derivative term, so a mass term built from it cannot be invariant: the cross term produced by the derivative part has no partner to cancel it. **In the infinitesimal form the variation of $m^2\sum A_\imath A_\imath$ vanishes for every generator only when $m=0$** — the same computation in $\mathrm{U}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$, differing only in the index range $1$, $3$, $8$, $15$.
+A connection transforms with an inhomogeneous derivative term, so a mass term built from it cannot be invariant: the cross term produced by the derivative part has no partner to cancel it. **In the infinitesimal form the variation of $m^2\sum A_{\imath} A_{\imath}$ vanishes for every generator only when $m=0$** — the same computation in $\mathrm{U}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$, differing only in the index range $1$, $3$, $8$, $15$.
 
 The abelian case is the weakest form and the obstruction survives on the derivative term alone; the non-abelian cases fail on the commutator as well. The corpus states the result four times — the photon's mass, the $W$'s before breaking, "the gluon is therefore massless by what the action permits and not because its mass happens to be small", and "**No mass for the fifteen**" — and never says it is one argument. **The group's dimension never enters the mass-term verdict — which shows that this one verdict is invariance's and not the group's, and is not a claim that the group decides nothing: the survivor set outside the mass term is group-specific, and §*What the Groups Do Decide* states how.**
 
@@ -94,9 +94,9 @@ Proca is the contrast that makes it sharp: the same carrier, the same mass term,
 
 | Symbol | Meaning |
 |---|---|
-| $A_\imath$ | A connection; transforms inhomogeneously |
+| $A_{\imath}$ | A connection; transforms inhomogeneously |
 | $\tilde g$, $\alpha$, $\tau_a$ | A local group element, its infinitesimal parameter and generator |
-| $m^2\sum A_\imath A_\imath$ | The mass term; the candidate the filter rejects |
+| $m^2\sum A_{\imath} A_{\imath}$ | The mass term; the candidate the filter rejects |
 | $a$ | The generator index: $1$, $3$, $8$, $15$ for $\mathrm{U}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(3)$, $\mathrm{SU}(4)$ |
 | $\mathcal L_{\mathrm{Proca}}$ | The Proca density; both terms admitted |
 | $\langle\Xi\rangle$ | The scalar's expectation; where the electroweak and primordial masses come from |

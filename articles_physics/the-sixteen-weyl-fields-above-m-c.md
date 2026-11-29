@@ -51,7 +51,7 @@ $$
 
 with $m$ a $2\times2$ matrix in the copy index and the contraction over $\alpha$ the singlet of $\mathbf4\otimes\bar{\mathbf4}$. **Nothing in the group forbids it.** **The setting is more than one number and fewer than four.** $m$ carries four complex entries, but the copy index is not made local and rotates freely, so a rotation of the two $\mathbf4$ copies against the two $\bar{\mathbf4}$ copies brings $m$ to a diagonal with two positive entries — its singular values. **The physical content of $m=0$ is therefore two masses set to zero**, and no symmetry of the phase protects either of them.
 
-The model sets $m=0$ above $M_{\mathrm{VR}}$, and the setting is of the same kind as $\mu_{\Phi}^{2}>0$ in the potential: **a coefficient the group does not fix, chosen so that the phase has the spectrum the block describes.**
+The model sets $m=0$ above $M_{\mathrm{VR}}$, and the setting is of the same kind as $\mu_{\Xi}>0$ in the potential: **a coefficient the group does not fix, chosen so that the phase has the spectrum the block describes.**
 
 **Why the choice is not arbitrary.** Three reasons, in order of strength.
 
@@ -167,7 +167,7 @@ $$
 
 ## Summary
 
-Above $M_{\mathrm{VR}}$ the sixteen are massless, vector-like and parity-symmetric, and the three properties have three different grounds. **Masslessness is assumed**: $\mathbf4\otimes\bar{\mathbf4}$ contains a singlet, so an invariant mass exists and the model sets its two physical masses — the singular values of $m_{ij}$ — to zero, exactly as it sets $\mu_{\Phi}^{2}>0$. **Vector-like is a theorem**: the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ and each representation appears with its conjugate in equal number. **Parity symmetry is a consequence of vector-likeness**: a sector that treats the copies equally cannot produce a parity-odd rate.
+Above $M_{\mathrm{VR}}$ the sixteen are massless, vector-like and parity-symmetric, and the three properties have three different grounds. **Masslessness is assumed**: $\mathbf4\otimes\bar{\mathbf4}$ contains a singlet, so an invariant mass exists and the model sets its two physical masses — the singular values of $m_{ij}$ — to zero, exactly as it sets $\mu_{\Xi}>0$. **Vector-like is a theorem**: the content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ and each representation appears with its conjugate in equal number. **Parity symmetry is a consequence of vector-likeness**: a sector that treats the copies equally cannot produce a parity-odd rate.
 
 **The anomaly cancels by counting and costs nothing.** $2(+1)+2(-1)=0$, no mixed coefficient exists because there is one factor, and no condition is imposed on the spectrum, the hypercharges or the number of generations. **That is the benefit side of vector-likeness and it is real**, not a consolation.
 

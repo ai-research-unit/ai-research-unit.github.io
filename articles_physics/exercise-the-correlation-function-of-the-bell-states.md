@@ -285,7 +285,7 @@ Both formulations give the same results, and both give the same limits. The clea
 
 **Parallel measurements along a coordinate axis.** Set $\vec u_x = \vec u_y = \vec u_{\imath}$; the correlation is the diagonal entry $T_{\imath\imath}$:
 
-| Axis | $\tilde{Ξ}_$ | $Ξ^{+}$ | $Ξ^{-}$ | $\tilde{Ξ}_$ |
+| Axis | $\tilde{Ξ}$ | $Ξ^{+}$ | $Ξ^{-}$ | $\tilde{Ξ}$ |
 |---|---|---|---|---|
 | $k=x$ | $-1$ | $+1$ | $-1$ | $+1$ |
 | $k=y$ | $-1$ | $-1$ | $+1$ | $+1$ |

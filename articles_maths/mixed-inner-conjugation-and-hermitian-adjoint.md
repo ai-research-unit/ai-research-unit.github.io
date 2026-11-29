@@ -16,15 +16,15 @@ The Clifford algebra and its two-sided operators are *The Family of Two-Sided Op
 **Definition.** Let $\mathrm{J}$ be $\mathrm{id}$ or the grading involution $\alpha$ of $\mathrm{Cl}(V,\mathfrak{Q})$, let $\rho$ be the **inversion** $\mathrm{inv}(x) = x^{-1}$ or the **dagger** $\dagger(x) = x^{\dagger}$, and let $x$ be an invertible element. The **two-sided operator** with left twist $\mathrm{J}$ and right factor $\rho$ is
 
 $$
-\digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{x}(y) = \mathrm{J}(x)\,y\,\rho(x) .
+\digamma_{\mathrm{cnj},x}^{\mathrm{J},\rho}(y) = \mathrm{J}(x)\,y\,\rho(x) .
 $$
 
 The four members of the family are the **inner conjugation** $\digamma_{\mathrm{cnj},\mathrm{id},\mathrm{inv},x}(y) = x\,y\,x^{-1}$, the **signed inner conjugation** $\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\alpha}(y) = \alpha(x)\,y\,x^{-1}$, the **Hermitian pair** $\digamma_{\mathrm{cnj},\mathrm{id},x}^{\dagger}(y) = x\,y\,x^{\dagger}$, and the **signed Hermitian pair** $\digamma_{\mathrm{cnj}}^{\alpha,\dagger}{}_x(y) = \alpha(x)\,y\,x^{\dagger}$; the last two are the mixed operators that combine the grading with the adjoint. The last two are the **bilinear two-sided operator** and its signed version in the vocabulary of the biquaternion layer. The superscript $\dagger$ on $\digamma_{\mathrm{cnj}}$ marks the slot that carries the adjoint; it is not part of the operator's name.
 
-**Proposition (multiplicativity in $x$).** For each fixed pair $(\mathrm{J},\rho)$ the assignment $x\mapsto\digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{x}$ is multiplicative on the group of invertibles:
+**Proposition (multiplicativity in $x$).** For each fixed pair $(\mathrm{J},\rho)$ the assignment $x\mapsto\digamma_{\mathrm{cnj},x}^{\mathrm{J},\rho}$ is multiplicative on the group of invertibles:
 
 $$
-\digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{xy} = \digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{x}\circ\digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{y} ,
+\digamma_{\mathrm{cnj},xy}^{\mathrm{J},\rho} = \digamma_{\mathrm{cnj},x}^{\mathrm{J},\rho}\circ\digamma_{\mathrm{cnj},y}^{\mathrm{J},\rho} ,
 $$
 
 because $\mathrm{J}$ is a homomorphism and $\rho(xy) = \rho(y)\rho(x)$ for both $\rho$. This was checked for all four pairs on the invertibles of $\mathrm{Cl}_{0,3}(\mathbb{R})$.
@@ -34,12 +34,12 @@ because $\mathrm{J}$ is a homomorphism and $\rho(xy) = \rho(y)\rho(x)$ for both 
 **Theorem (dagger versus inverse).** For an invertible element $x$ and both twists $\mathrm{J}$,
 
 $$
-\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}\circ\bigl(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}}\bigr)^{-1} = R_{xx^{\dagger}} ,
+\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}\circ\bigl(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}}\bigr)^{-1} = R_{xx^{\dagger}} ,
 $$
 
-the **right multiplication** by the element $x\,x^{\dagger}$; equivalently $\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x} = R_{xx^{\dagger}}\circ\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}}$.
+the **right multiplication** by the element $x\,x^{\dagger}$; equivalently $\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger} = R_{xx^{\dagger}}\circ\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}}$.
 
-**Proof.** $(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}})^{-1}(w) = \mathrm{J}(x)^{-1}w\,x$, and applying $\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}$ gives $\mathrm{J}(x)\mathrm{J}(x)^{-1}w\,x\,x^{\dagger} = w\,xx^{\dagger}$.
+**Proof.** $(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}})^{-1}(w) = \mathrm{J}(x)^{-1}w\,x$, and applying $\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}$ gives $\mathrm{J}(x)\mathrm{J}(x)^{-1}w\,x\,x^{\dagger} = w\,xx^{\dagger}$.
 
 **Corollary.** The two right factors $\mathrm{inv}$ and $\dagger$ give the same operator exactly when $xx^{\dagger}$ acts trivially on the algebra, that is exactly when $x$ lies in the unitary slice $U$ of *The Unitary Slice and the Compact Real Form with Hermitian Adjoint*: on $U$ the two right multiplications by $x^{-1}$ and by $x^{\dagger}$ coincide, and only there. For the dagger of a Hermitian Clifford module the element $xx^{\dagger}$ is the **defect** of the right factor, and it is the identity precisely on the slice.
 
@@ -84,7 +84,7 @@ and in every case $\digamma_{\mathrm{cnj},\mathrm{id},x}^{\rho}$ is the **inner 
 **Theorem (adjoint).** With respect to the Hermitian–Schmidt form $\langle y,z\rangle = \mathrm{Sc}(y^{\dagger}z)$ of *The Blade Form and the Hermitian Structure with Hermitian Adjoint*, the adjoint of the bilinear two-sided operator is the bilinear two-sided operator of $x^{\dagger}$,
 
 $$
-\boxed{\;\bigl(\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}\bigr)^{*} = \digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x^{\dagger}} \qquad (\mathrm{J} = \mathrm{id},\alpha)\;},
+\boxed{\;\bigl(\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}\bigr)^{*} = \digamma_{\mathrm{cnj},x^{\dagger}}^{\mathrm{J},\dagger} \qquad (\mathrm{J} = \mathrm{id},\alpha)\;},
 $$
 
 which was checked for both twists.
@@ -94,18 +94,18 @@ which was checked for both twists.
 **Theorem (isometry).** The bilinear two-sided operator is an isometry of the module form for every $x$ in the unitary slice,
 
 $$
-\boxed{\;x\in U \ \Longrightarrow \ \bigl(\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}(y),\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}(z)\bigr) = (y,z) \quad \text{for all } y,z\;} ,
+\boxed{\;x\in U \ \Longrightarrow \ \bigl(\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}(y),\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}(z)\bigr) = (y,z) \quad \text{for all } y,z\;} ,
 $$
 
 and an isometry can occur only when the two positive insertions multiply to the identity,
 
 $$
-\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}\ \text{an isometry} \iff \mathrm{J}(x^{\dagger}x)\cdot x^{\dagger}x = 1 ,
+\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}\ \text{an isometry} \iff \mathrm{J}(x^{\dagger}x)\cdot x^{\dagger}x = 1 ,
 $$
 
 which for the unsigned twist is exactly $x^{\dagger}x = 1$, that is $x\in U$. In the tested definite algebras the signed condition coincided with the slice as well: over five hundred tests per twist, with $x\in U$ every test was an isometry, with $x = \lambda u$, $|\lambda|\neq1$, none was, and no third case occurred.
 
-**Proof.** $\bigl(\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}(y),\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}(z)\bigr) = \mathrm{Sc}\bigl(x\,y^{\dagger}\,\mathrm{J}(x)^{\dagger}\mathrm{J}(x)\,z\,x^{\dagger}\bigr) = \mathrm{Sc}\bigl(y^{\dagger}\,\mathrm{J}(x^{\dagger}x)\,(x^{\dagger}x)\,z\bigr)$ by cyclicity of the scalar part. Since the trace form is non-degenerate, equality with $\mathrm{Sc}(y^{\dagger}z)$ for all $y,z$ is equivalent to $\mathrm{J}(x^{\dagger}x)\,(x^{\dagger}x)\,z = z$ for all $z$, that is to $\mathrm{J}(x^{\dagger}x)\,x^{\dagger}x = 1$; for $x\in U$ both insertions are $1$, and for the unsigned twist the condition is $x^{\dagger}x = 1$ because $x^{\dagger}x$ is positive.
+**Proof.** $\bigl(\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}(y),\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}(z)\bigr) = \mathrm{Sc}\bigl(x\,y^{\dagger}\,\mathrm{J}(x)^{\dagger}\mathrm{J}(x)\,z\,x^{\dagger}\bigr) = \mathrm{Sc}\bigl(y^{\dagger}\,\mathrm{J}(x^{\dagger}x)\,(x^{\dagger}x)\,z\bigr)$ by cyclicity of the scalar part. Since the trace form is non-degenerate, equality with $\mathrm{Sc}(y^{\dagger}z)$ for all $y,z$ is equivalent to $\mathrm{J}(x^{\dagger}x)\,(x^{\dagger}x)\,z = z$ for all $z$, that is to $\mathrm{J}(x^{\dagger}x)\,x^{\dagger}x = 1$; for $x\in U$ both insertions are $1$, and for the unsigned twist the condition is $x^{\dagger}x = 1$ because $x^{\dagger}x$ is positive.
 
 ### Algebra Homomorphisms
 
@@ -133,23 +133,23 @@ In $\mathbb{B} = \mathbb{C}\otimes\mathbb{H}\cong M_2(\mathbb{C})$ the slice is 
 
 ## Summary
 
-The family $\digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{x}(y) = \mathrm{J}(x)y\rho(x)$, with $\mathrm{J}\in\{\mathrm{id},\alpha\}$ and $\rho\in\{\mathrm{inv},\dagger\}$, contains the **inner conjugation**, the **signed inner conjugation**, the **Hermitian pair** and the **signed Hermitian pair**, and for each pair $(\mathrm{J},\rho)$ the assignment $x\mapsto\digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{x}$ is multiplicative on the invertibles. The two defects are exact: the **horizontal** defect is $\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}\circ(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}})^{-1} = R_{xx^{\dagger}}$, the right multiplication by $xx^{\dagger}$, and the **vertical** defect is $\digamma_{\mathrm{cnj}}^{\alpha,\rho}{}_x = L_{\alpha(x)x^{-1}}\circ\digamma_{\mathrm{cnj},\mathrm{id},x}^{\rho}$, the left multiplication by $\alpha(x)x^{-1}$; for homogeneous $x$ the vertical defect is the scalar $(-1)^{|x|}$.
+The family $\digamma_{\mathrm{cnj},x}^{\mathrm{J},\rho}(y) = \mathrm{J}(x)y\rho(x)$, with $\mathrm{J}\in\{\mathrm{id},\alpha\}$ and $\rho\in\{\mathrm{inv},\dagger\}$, contains the **inner conjugation**, the **signed inner conjugation**, the **Hermitian pair** and the **signed Hermitian pair**, and for each pair $(\mathrm{J},\rho)$ the assignment $x\mapsto\digamma_{\mathrm{cnj},x}^{\mathrm{J},\rho}$ is multiplicative on the invertibles. The two defects are exact: the **horizontal** defect is $\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}\circ(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}})^{-1} = R_{xx^{\dagger}}$, the right multiplication by $xx^{\dagger}$, and the **vertical** defect is $\digamma_{\mathrm{cnj}}^{\alpha,\rho}{}_x = L_{\alpha(x)x^{-1}}\circ\digamma_{\mathrm{cnj},\mathrm{id},x}^{\rho}$, the left multiplication by $\alpha(x)x^{-1}$; for homogeneous $x$ the vertical defect is the scalar $(-1)^{|x|}$.
 
-Both defects vanish exactly on the **unitary slice**: on $U$ the dagger is the inverse, the signed is the unsigned up to $(-1)^{|x|}$ for homogeneous $x$, and the whole family collapses onto the inner conjugation $\mathrm{Ad}_x$, which is the operator-level reason the involutive, the Hermitian and the signed theories agree there and only there. The bilinear two-sided operator has adjoint $(\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x})^{*} = \digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x^{\dagger}}$, it is an isometry of the module form for every $x\in U$ (and an isometry at all only when $\mathrm{J}(x^{\dagger}x)\,x^{\dagger}x = 1$, which for the unsigned twist is the slice condition), and it is an algebra homomorphism exactly for $x\in U$, where it is the inner conjugation; the signed operators are multiplicative up to the degree sign, exactly multiplicative only on the even part.
+Both defects vanish exactly on the **unitary slice**: on $U$ the dagger is the inverse, the signed is the unsigned up to $(-1)^{|x|}$ for homogeneous $x$, and the whole family collapses onto the inner conjugation $\mathrm{Ad}_x$, which is the operator-level reason the involutive, the Hermitian and the signed theories agree there and only there. The bilinear two-sided operator has adjoint $(\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger})^{*} = \digamma_{\mathrm{cnj},x^{\dagger}}^{\mathrm{J},\dagger}$, it is an isometry of the module form for every $x\in U$ (and an isometry at all only when $\mathrm{J}(x^{\dagger}x)\,x^{\dagger}x = 1$, which for the unsigned twist is the slice condition), and it is an algebra homomorphism exactly for $x\in U$, where it is the inner conjugation; the signed operators are multiplicative up to the degree sign, exactly multiplicative only on the even part.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\digamma_{\mathrm{cnj}}^{\mathrm{J},\rho}_{x}(y)=\mathrm{J}(x)y\rho(x)$ | Two-sided operator, $\mathrm{J}\in\{\mathrm{id},\alpha\}$, $\rho\in\{\mathrm{inv},\dagger\}$ |
+| $\digamma_{\mathrm{cnj},x}^{\mathrm{J},\rho}(y)=\mathrm{J}(x)y\rho(x)$ | Two-sided operator, $\mathrm{J}\in\{\mathrm{id},\alpha\}$, $\rho\in\{\mathrm{inv},\dagger\}$ |
 | $\digamma_{\mathrm{cnj},\mathrm{id},\mathrm{inv},x} = \mathrm{Ad}_x$ | Inner conjugation |
 | $\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\alpha}$ | Signed inner conjugation |
 | $\digamma_{\mathrm{cnj},\mathrm{id},x}^{\dagger}$, $\digamma_{\mathrm{cnj}}^{\alpha,\dagger}{}_x$ | Hermitian pair, signed Hermitian pair |
-| $\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x}\circ(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}})^{-1} = R_{xx^{\dagger}}$ | Horizontal defect |
+| $\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger}\circ(\digamma_{\mathrm{cnj},\mathrm{inv},x}^{\mathrm{J}})^{-1} = R_{xx^{\dagger}}$ | Horizontal defect |
 | $\digamma_{\mathrm{cnj}}^{\alpha,\rho}{}_x = L_{\alpha(x)x^{-1}}\circ\digamma_{\mathrm{cnj},\mathrm{id},x}^{\rho}$ | Vertical defect |
 | $\alpha(x)x^{-1} = (-1)^{|x|}$ | Vertical defect for homogeneous $x$ |
 | $x\in U$: family collapses onto $\mathrm{Ad}_x$ | Slice agreement |
-| $(\digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x})^{*} = \digamma_{\mathrm{cnj}}^{\mathrm{J},\dagger}_{x^{\dagger}}$ | Adjoint of the bilinear two-sided operator |
+| $(\digamma_{\mathrm{cnj},x}^{\mathrm{J},\dagger})^{*} = \digamma_{\mathrm{cnj},x^{\dagger}}^{\mathrm{J},\dagger}$ | Adjoint of the bilinear two-sided operator |
 
 ## Further Reading
 

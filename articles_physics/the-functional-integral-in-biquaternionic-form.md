@@ -165,7 +165,7 @@ The cleanest explicit case is the free scalar field.
 
 **The Euclidean action.** After the Wick rotation of the next section, the free action of a real scalar whose mass enters as the wave number $\nu_m$ is
 $$
-S_E[\xi] = \int d^4r_E\;\tfrac12\Big(\partial_\imath\xi\,\partial_\imath\xi + 4\pi^{2}\nu_m^{2}\xi^2\Big)
+S_E[\xi] = \int d^4r_E\;\tfrac12\Big(\partial_{\imath}\xi\,\partial_{\imath}\xi + 4\pi^{2}\nu_m^{2}\xi^2\Big)
 = \tfrac12\int d^4r_E\;\xi\big(-\Box_\Phi + 4\pi^{2}\nu_m^{2}\big)\xi ,
 $$
 with $\Box_\Phi$ the Euclidean Laplacian, and in wave-number space the kinetic operator is $4\pi^{2}\nu_{\mathrm{eu}}^{2}+4\pi^{2}\nu_m^{2}$. In the biquaternion framework the field is scalar-valued for the example and the kinetic operator is the central $-\Box_\Phi+4\pi^{2}\nu_m^{2}$ continued to the Euclidean case, with $\Box_\Phi=\sum_{\imath}\partial^2/\partial R_{\imath}^2$; the wave biquaternion $\tilde P_{\Phi}=i(E/c)e_t+\vec p$ has biquaternion norm $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, which becomes $4\pi^{2}\nu_{\mathrm{eu}}^{2}$ after the Wick rotation, so that the Euclidean kinetic operator reads $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+4\pi^{2}\nu_m^{2}=4\pi^{2}\big(\nu_{\mathrm{eu}}^{2}+\nu_m^{2}\big)$ on a mode. The mass enters only through the wave number $\nu_m=\frac{mc}{h}$; the corpus keeps $h$ and $c$ explicit and uses no natural units, so no $m^{2}$ and no $m^{2}c^{2}$ stand beside a wave number.

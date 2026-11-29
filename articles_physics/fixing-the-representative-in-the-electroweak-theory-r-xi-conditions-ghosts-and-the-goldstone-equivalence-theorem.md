@@ -5,7 +5,7 @@
 The quadratic part of the electroweak Lagrangian is not invertible, because it is flat along the orbits. a fixing functional is what makes it invertible, and the functional that is chosen here does two things at once: it gives the would-be Goldstones a mass $\zeta M^2$ and it cancels the derivative mixing between each Goldstone and the vector that ate it. Both jobs are done by one term, and that is why the choice is the one it is.
 
 $$
-\mathcal{L}_{\mathrm{gf}}=-\frac{1}{2\zeta}\sum_{a=1,2}\left(\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_W\,\xi_{a}\right)^2-\frac{1}{2\zeta}\left(\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\,\xi_\right)^2-\frac{1}{2\zeta_A}\left(\sum_{\imath}\frac{\partial A_{\imath}}{\partial R_{\imath}}\right)^2 .
+\mathcal{L}_{\mathrm{gf}}=-\frac{1}{2\zeta}\sum_{a=1,2}\left(\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_W\,\xi_{a}\right)^2-\frac{1}{2\zeta}\left(\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\,\xi_{0}\right)^2-\frac{1}{2\zeta_A}\left(\sum_{\imath}\frac{\partial A_{\imath}}{\partial R_{\imath}}\right)^2 .
 $$
 
 The fixing conditions are called $R_\xi$ in the literature. Here the parameter is written $\zeta$, as in *BRST Symmetry in Biquaternionic Form* and *The Yang–Mills Path Integral and the Faddeev–Popov Procedure*, because $\xi$ is the three would-be Goldstone fields, written $\xi_a$ with the index down. A reader comparing with a textbook should read $\xi_{\text{there}}=\zeta_{\text{here}}$.
@@ -104,17 +104,17 @@ Before fixing the representative the quadratic form is degenerate, so its determ
 
 ## The Goldstones Acquire a Mass
 
-From the $\xi^2$ terms of the functional, and with $\xi_\p$ the two charged Goldstones and $\xi_$ the neutral one,
+From the $\xi^2$ terms of the functional, and with $\xi_{\pm}$ the two charged Goldstones and $\xi_{0}$ the neutral one,
 
 $$
-M_{\xi_\p}^2=\zeta M_W^2 ,
+M_{\xi_{\pm}}^2=\zeta M_W^2 ,
 \qquad
-M_{\xi_}^2=\zeta M_Z^2 .
+M_{\xi_{0}}^2=\zeta M_Z^2 .
 $$
 
 For the measured masses $M_W=1.4327\times10^{-25}\ \mathrm{kg}$ and $M_Z=1.6258\times10^{-25}\ \mathrm{kg}$, the table reads:
 
-| $\zeta$ | $M_{\xi_\p}=\sqrt{\zeta}\,M_W$ (kg) | $M_{\xi_}=\sqrt{\zeta}\,M_Z$ (kg) |
+| $\zeta$ | $M_{\xi_{\pm}}=\sqrt{\zeta}\,M_W$ (kg) | $M_{\xi_{0}}=\sqrt{\zeta}\,M_Z$ (kg) |
 |---|---|---|
 | $0$ | $0$ | $0$ |
 | $0.1$ | $4.53\times10^{-26}$ | $5.141\times10^{-26}$ |
@@ -125,7 +125,7 @@ For the measured masses $M_W=1.4327\times10^{-25}\ \mathrm{kg}$ and $M_Z=1.6258\
 | $3$ | $2.481\times10^{-25}$ | $2.816\times10^{-25}$ |
 | $10$ | $4.53\times10^{-25}$ | $5.141\times10^{-25}$ |
 
-At $\zeta=1$ the Goldstone is degenerate with the vector that ate it. $M_{\xi_\p}=M_W$ and $M_{\xi_}=M_Z$ exactly, by the definitions of the two masses. This is the Feynman–'t Hooft condition, and the degeneracy is why it is the condition in which loop calculations are shortest: the $\zeta$-dependent parts of the Connection and Goldstone propagators have poles at the same place, so they combine into single integrals.
+At $\zeta=1$ the Goldstone is degenerate with the vector that ate it. $M_{\xi_{\pm}}=M_W$ and $M_{\xi_{0}}=M_Z$ exactly, by the definitions of the two masses. This is the Feynman–'t Hooft condition, and the degeneracy is why it is the condition in which loop calculations are shortest: the $\zeta$-dependent parts of the Connection and Goldstone propagators have poles at the same place, so they combine into single integrals.
 
 The Goldstone mass is a function of the parameter, and it vanishes at $\zeta=0$ and diverges at $\zeta\to\infty$. A quantity that can be set to zero or to infinity by a choice of coordinates is not an observable. What is observable is that the Goldstone appears in no asymptotic state: it is not in the $S$-matrix, whatever its propagator's pole.
 
@@ -270,10 +270,10 @@ Local counterterms require that the ghost–connection vertices come from a loca
 For energies large compared with the mass,
 
 $$
-\mathcal{M}\left(W_{\pm}_L,\ldots\right)=\mathcal{M}\left(\xi_{\pm},\ldots\right)+O\left(\frac{M}{E}\right) ,
+\mathcal{M}\left(W_{\pm,L},\ldots\right)=\mathcal{M}\left(\xi_{\pm},\ldots\right)+O\left(\frac{M}{E}\right) ,
 $$
 
-and the same with $Z_L$ and $\xi_$. An amplitude with a longitudinal vector in the initial or final state equals the amplitude with the corresponding Goldstone, up to corrections suppressed by the mass over the energy.
+and the same with $Z_L$ and $\xi_{0}$. An amplitude with a longitudinal vector in the initial or final state equals the amplitude with the corresponding Goldstone, up to corrections suppressed by the mass over the energy.
 
 The longitudinal polarisation vector of a vector of mass $M$ and momentum $p$ is
 
@@ -321,7 +321,7 @@ $M_W=1.4327\times10^{-25}\ \mathrm{kg}$ and $M_Z=1.6258\times10^{-25}\ \mathrm{k
 
 At the three standard makes the local Goldstone and ghost masses are these.
 
-| Condition | $\zeta$ | $M_{\xi_\p}=M_{c_{\pm}}$ (kg) | $M_{\xi_}=M_{c^Z}$ (kg) |
+| Condition | $\zeta$ | $M_{\xi_{\pm}}=M_{c_{\pm}}$ (kg) | $M_{\xi_{0}}=M_{c^Z}$ (kg) |
 |---|---|---|---|
 | Landau | $0$ | $0$ | $0$ |
 | Feynman–'t Hooft | $1$ | $1.4327\times10^{-25}$ | $1.6258\times10^{-25}$ |
@@ -359,7 +359,7 @@ The parts established here are the parts usually stated without proof: the deriv
 
 The quadratic part of the electroweak Lagrangian is degenerate along the orbits. In the broken phase the flat direction is not a pure local transformation but the simultaneous shift $A_{\imath}\to A_{\imath}+\partial_{\imath}\theta$, $\xi\to\xi+M\theta$, and the corresponding zero mode of the quadratic kernel is $v=(p_{\imath},\,iM)$, verified to $\lVert Kv\rVert/\lVert v\rVert=4.6\times10^{-16}$.
 
-The $R_\xi$ functional $G_{a}=\partial\cdot W_{a}-\zeta M_W\xi_{a}$, with the analogous neutral and photonic conditions, does two jobs with one term: its cross term $+M\xi\partial\cdot A$ cancels the mixing $-M\xi\partial\cdot A$ from the scalar kinetic term, and its $\xi^2$ term supplies the mass $\zeta M^2$ that the potential cannot. The Goldstones therefore have $M_{\xi_\p}^2=\zeta M_W^2$ and $M_{\xi_}^2=\zeta M_Z^2$, degenerate with the vectors at $\zeta=1$.
+The $R_\xi$ functional $G_{a}=\partial\cdot W_{a}-\zeta M_W\xi_{a}$, with the analogous neutral and photonic conditions, does two jobs with one term: its cross term $+M\xi\partial\cdot A$ cancels the mixing $-M\xi\partial\cdot A$ from the scalar kinetic term, and its $\xi^2$ term supplies the mass $\zeta M^2$ that the potential cannot. The Goldstones therefore have $M_{\xi_{\pm}}^2=\zeta M_W^2$ and $M_{\xi_{0}}^2=\zeta M_Z^2$, degenerate with the vectors at $\zeta=1$.
 
 The ghosts come from the Faddeev–Popov determinant, have the mass of the Goldstone of their direction, and carry three weights: $\det M$ in the measure, $-1$ per closed loop, and ghost number $\pm1$. The neutral ghost mass matrix has determinant zero for every $\zeta$, and the zero eigenvalue is the photon's ghost, which exists because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken.
 
@@ -377,7 +377,7 @@ The framework realises the fixing the representative procedure itself, not the s
 |---|---|
 | $\zeta$ | The parameter; $\xi$ of the literature |
 | $\zeta_A$ | The parameter of the photon's functional |
-| $\xi_{a}$, $\xi_\p$, $\xi_$ | The would-be Goldstone fields, written as the four real components of the doublet in [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) |
+| $\xi_{a}$, $\xi_{\pm}$, $\xi_{0}$ | The would-be Goldstone fields, written as the four real components of the doublet in [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) |
 | $W_{a,\imath}$, $Z_{\imath}$, $A_{\imath}$ | The connections in the broken basis: the charged pair, the neutral massive one and the photon |
 | $\omicron_{\mathrm{pot}}$, $h$ | The scalar doublet and the physical scalar left after the Goldstones are eaten |
 | $v$ | $4.3893\times10^{-25}\ \mathrm{kg}$, the vacuum expectation value, entering $M_W=gv/2$ |

@@ -15,7 +15,7 @@ The handle is the local companion of *The Surgery Operator*: a surgery is what a
 $$
 W' = W \cup_{\digamma_{\mathrm{map}}} \bigl(D^k\times D^{n-k}\bigr), \qquad \digamma_{\mathrm{map}} : S^{k-1}\times D^{n-k}\longrightarrow \partial W,
 $$
-where $\digamma_{\mathrm{map}}$ is an embedding of the **attaching region** into the boundary; the disc $D^k\times D^{n-k}$ is the **handle** $h^k$, its core is $D^k\times\{0\}$, its **attaching sphere** is $\digamma_{\mathrm{map}}(S^{k-1}\times\{0\})$, and its **belt sphere** is $\{0\}\times S^{n-k-1}\subseteq \partial W'$. The **handle operator** is the assignment $H^k_\digamma_{\mathrm{map}} : [W]\mapsto[W']$.
+where $\digamma_{\mathrm{map}}$ is an embedding of the **attaching region** into the boundary; the disc $D^k\times D^{n-k}$ is the **handle** $h^k$, its core is $D^k\times\{0\}$, its **attaching sphere** is $\digamma_{\mathrm{map}}(S^{k-1}\times\{0\})$, and its **belt sphere** is $\{0\}\times S^{n-k-1}\subseteq \partial W'$. The **handle operator** is the assignment $H^k_{\digamma_{\mathrm{map}}} : [W]\mapsto[W']$.
 
 **Proposition (the result is a manifold and the boundary is surgered).** The space $W'$ is a compact $n$-manifold with boundary, and its boundary is obtained from $\partial W$ by the surgery that removes the attaching region $S^{k-1}\times D^{n-k}$ and glues in $D^k\times S^{n-k-1}$:
 $$
@@ -109,11 +109,11 @@ A $k$-handle is the disc $D^k\times D^{n-k}$ attached to the boundary of a compa
 
 | Symbol | Meaning |
 |---|---|
-| $W$, $W' = W\cup_\digamma_{\mathrm{map}}(D^k\times D^{n-k})$ | a compact manifold with boundary and its handle attachment |
+| $W$, $W' = W\cup_{\digamma_{\mathrm{map}}}(D^k\times D^{n-k})$ | a compact manifold with boundary and its handle attachment |
 | $h^k = D^k\times D^{n-k}$ | the $k$-handle, an index-$k$ handle |
 | $\digamma_{\mathrm{map}} : S^{k-1}\times D^{n-k}\to\partial W$ | the attaching map onto the attaching region |
 | attaching sphere, belt sphere | $\digamma_{\mathrm{map}}(S^{k-1}\times\{0\})\subseteq\partial W$ and $\{0\}\times S^{n-k-1}\subseteq\partial W'$ |
-| $H^k_\digamma_{\mathrm{map}}$ | the handle operator, $[W]\mapsto[W']$ |
+| $H^k_{\digamma_{\mathrm{map}}}$ | the handle operator, $[W]\mapsto[W']$ |
 | $\partial W'$ | the boundary of $W'$, the surgery of $\partial W$ along the attaching sphere |
 | $H_i(W',W)\cong\mathbb{Z}$ at $i=k$ | the relative homology of the handle |
 | $A = [\digamma_{\mathrm{map}}(S^{k-1})]\in H_{k-1}(W)$ | the class killed in degree $k-1$; the free $\mathbb{Z}$ in degree $k$ if $A=0$ |

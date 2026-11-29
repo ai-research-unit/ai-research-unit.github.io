@@ -6,10 +6,10 @@
 A **positive definite form** on an ordered involutive algebra is the Hermitian form attached to a positive functional,
 
 $$
-\langle a,b\rangle_\digamma_{\mathrm{map}} = \digamma_{\mathrm{map}}(b^{*}a) ,
+\langle a,b\rangle_{\digamma_{\mathrm{map}}} = \digamma_{\mathrm{map}}(b^{*}a) ,
 $$
 
-which is positive semidefinite by the definition of $\digamma_{\mathrm{map}}$, and positive definite after the quotient by the radical $\{a : \langle a,a\rangle_\digamma_{\mathrm{map}} = 0\}$; the construction that turns it into a Hilbert space and a representation is the **Gelfand–Naimark–Segal** construction. The forms are not a side structure: they **are** the order. A Hermitian element is positive if and only if every positive definite form takes a nonnegative value on it,
+which is positive semidefinite by the definition of $\digamma_{\mathrm{map}}$, and positive definite after the quotient by the radical $\{a : \langle a,a\rangle_{\digamma_{\mathrm{map}}} = 0\}$; the construction that turns it into a Hilbert space and a representation is the **Gelfand–Naimark–Segal** construction. The forms are not a side structure: they **are** the order. A Hermitian element is positive if and only if every positive definite form takes a nonnegative value on it,
 
 $$
 a\geq0 \iff \digamma_{\mathrm{map}}(a)\geq0 \ \text{ for every positive functional } \digamma_{\mathrm{map}} ,
@@ -31,7 +31,7 @@ $$
 
 it is **definite** when $\langle a,a\rangle = 0$ implies $a = 0$, and its **radical** is the subspace $N = \{a : \langle a,a\rangle = 0\}$.
 
-**Proposition (the forms are the positive functionals).** A positive definite form is of the form $\langle a,b\rangle = \digamma_{\mathrm{map}}(b^{*}a)$ for a unique positive functional $\digamma_{\mathrm{map}}$ when it is **invariant**, $\langle ca,b\rangle = \langle a,c^{*}b\rangle$, that is, when it is compatible with the multiplication; without the invariance it is the general positive semidefinite Hermitian form on the underlying vector space. The invariant forms are exactly the positive functionals, and the map $\digamma_{\mathrm{map}}\mapsto\langle\cdot,\cdot\rangle_\digamma_{\mathrm{map}}$ is a linear isomorphism of the dual cone onto the cone of the invariant positive definite forms.
+**Proposition (the forms are the positive functionals).** A positive definite form is of the form $\langle a,b\rangle = \digamma_{\mathrm{map}}(b^{*}a)$ for a unique positive functional $\digamma_{\mathrm{map}}$ when it is **invariant**, $\langle ca,b\rangle = \langle a,c^{*}b\rangle$, that is, when it is compatible with the multiplication; without the invariance it is the general positive semidefinite Hermitian form on the underlying vector space. The invariant forms are exactly the positive functionals, and the map $\digamma_{\mathrm{map}}\mapsto\langle\cdot,\cdot\rangle_{\digamma_{\mathrm{map}}}$ is a linear isomorphism of the dual cone onto the cone of the invariant positive definite forms.
 
 *Proof.* For a positive functional $\digamma_{\mathrm{map}}$ the form $\langle a,b\rangle = \digamma_{\mathrm{map}}(b^{*}a)$ is Hermitian by the Hermitian-ness of $\digamma_{\mathrm{map}}$, positive by the definition, and invariant because $\langle ca,b\rangle = \digamma_{\mathrm{map}}(b^{*}ca) = \digamma_{\mathrm{map}}((c^{*}b)^{*}a) = \langle a,c^{*}b\rangle$. Conversely an invariant positive definite form gives the functional $\digamma_{\mathrm{map}}(x) = \langle 1,x\rangle$, which is linear and positive because $\digamma_{\mathrm{map}}(x^{*}x) = \langle 1,x^{*}x\rangle = \langle x,x\rangle\geq0$ by the invariance, and which recovers the form because $\langle a,b\rangle = \digamma_{\mathrm{map}}(b^{*}a)$ by the invariance and the Hermitian symmetry. The correspondence is linear and preserves the cones in both directions.
 
@@ -41,7 +41,7 @@ $$
 \boxed{\;\lvert\langle a,b\rangle\rvert^{2}\leq\langle a,a\rangle\langle b,b\rangle\;} ,
 $$
 
-its radical $N$ is a subspace on which the form vanishes, the quotient $A/N$ carries a definite form, and the completion of the quotient is a Hilbert space $\mathcal{H}_\digamma_{\mathrm{map}}$.
+its radical $N$ is a subspace on which the form vanishes, the quotient $A/N$ carries a definite form, and the completion of the quotient is a Hilbert space $\mathcal{H}_{\digamma_{\mathrm{map}}}$.
 
 *Proof.* The Cauchy–Schwarz inequality is that of the positive functional; the radical is a subspace by the inequality (the equality case of the Cauchy–Schwarz inequality); the quotient form is definite by construction, and the completion is a Hilbert space.
 
@@ -50,7 +50,7 @@ its radical $N$ is a subspace on which the form vanishes, the quotient $A/N$ car
 **Theorem (the order is the intersection of the forms).** For Hermitian $h$,
 
 $$
-\boxed{\;h\geq0 \iff \langle h\, a, a\rangle_\digamma_{\mathrm{map}}\geq0 \ \text{ for every } a \text{ and every positive functional } \digamma_{\mathrm{map}} \iff \digamma_{\mathrm{map}}(h)\geq0 \ \text{ for every positive functional } \digamma_{\mathrm{map}}\;} ,
+\boxed{\;h\geq0 \iff \langle h\, a, a\rangle_{\digamma_{\mathrm{map}}}\geq0 \ \text{ for every } a \text{ and every positive functional } \digamma_{\mathrm{map}} \iff \digamma_{\mathrm{map}}(h)\geq0 \ \text{ for every positive functional } \digamma_{\mathrm{map}}\;} ,
 $$
 
 equivalently $h$ is positive exactly when it is a positive operator in every representation associated with a positive definite form; hence the order of the Hermitian part is recovered from the cone of the forms, and the cone is the intersection of the half-spaces cut by the positive functionals.
@@ -88,7 +88,7 @@ A **positive definite form** on an involutive algebra is a positive semidefinite
 | $\lvert\langle a,b\rangle\rvert^{2}\leq\langle a,a\rangle\langle b,b\rangle$ | Cauchy–Schwarz inequality |
 | $N = \{a : \langle a,a\rangle = 0\}$ | Radical of the form |
 | $h\geq0\iff\digamma_{\mathrm{map}}(h)\geq0$ | The order is the intersection of the forms |
-| $\mathcal{H}_\digamma_{\mathrm{map}}$ | Hilbert space of the GNS construction |
+| $\mathcal{H}_{\digamma_{\mathrm{map}}}$ | Hilbert space of the GNS construction |
 | $\digamma_{\mathrm{map}}(1) = 1$ | The state forms |
 
 ## Further Reading

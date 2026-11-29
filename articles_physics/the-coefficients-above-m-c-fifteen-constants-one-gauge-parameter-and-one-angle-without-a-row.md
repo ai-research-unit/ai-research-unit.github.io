@@ -17,7 +17,7 @@ A constant is a parameter when it multiplies a written structure, no field redef
 Dimension splits the fifteen.
 
 $$
-[\mu_{\Phi}^{2}]=[\mu_{2}^{2}]=2,
+[\mu_{\Xi}]=[\mu_{s}]=2,
 \qquad
 [g_{4}]=[\lambda_{k}]=[y]=0 .
 $$
@@ -29,7 +29,7 @@ Thirteen dimensionless constants and two masses. The two masses are one scale an
 | block | rows | constants | names |
 |---|---|---|---|
 | gauge | $1$ | $1$ | $g_{4}$ |
-| scalar mass | $4$, $5$ | $2$ | $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ |
+| scalar mass | $4$, $5$ | $2$ | $\mu_{\Xi}$, $\mu_{s}$ |
 | quartic | $6$–$9$ | $4$ | $\lambda_{1}$–$\lambda_{4}$ |
 | Yukawa | $10$, $11$ | $8$ | $y$, $y'$ |
 
@@ -81,7 +81,7 @@ Fifteen constants over eleven rows: one coupling, two masses, four quartics, eig
 | symbol | meaning |
 |---|---|
 | $g_{4}$ | the one gauge coupling; row $1$ |
-| $\mu_{\Phi}^{2}$, $\mu_{2}^{2}$ | the two scalar masses, dimension two; rows $4$, $5$ |
+| $\mu_{\Xi}$, $\mu_{s}$ | the two scalar masses, dimension two; rows $4$, $5$ |
 | $\lambda_{1}$–$\lambda_{4}$ | the four quartics; rows $6$–$9$ |
 | $y$, $y'$ | the two Yukawa matrices; eight real numbers |
 | $\zeta$ | gauge-fixing parameter |

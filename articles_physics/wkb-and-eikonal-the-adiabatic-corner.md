@@ -75,7 +75,7 @@ $$
 
 **The neglected term has a name: the curvature of the action relative to its gradient.**
 
-**The dimensionless quantity.** The expansion is in $\lambda|\partial^2S|/|\partial S|^2$ — the de Broglie wavelength against the scale over which the potential varies. Call it $\epsilon$. For a hydrogenic orbit $\epsilon\sim Z\alpha$, so the corner is good to $10^{-2}$ in hydrogen and to $10^{-3}$ in heavier atoms: worse than the non-relativistic corner, which is why the two are used for different problems.
+**The dimensionless quantity.** The expansion is in $\lambda|\partial^2S|/|\partial S|^2$ — the de Broglie wavelength against the scale over which the potential varies. Call it $\epsilon$. For a hydrogenic orbit $\epsilon\sim Z\alpha$, so the corner is good to $10^{-2}$ in hydrogen and worse for heavier atoms, where $Z\alpha$ grows with $Z$. That is worse than the non-relativistic corner, which is why the two are used for different problems.
 
 **The Fresnel zone.** The discarded paths are those outside a tube of width $\sqrt{\lambda L}$ around the classical trajectory, and the correction is the ratio of that width to the transverse scale of the potential. In the eikonal this is the statement that the straight-line approximation holds when the deflection is small against the momentum over the transverse scale.
 

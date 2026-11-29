@@ -73,9 +73,9 @@ so every state is a weak-$\ast$ limit of convex combinations of pure states; the
 
 *Proof.* The state space is a compact convex subset of a locally convex space, and the Krein–Milman theorem applies; the nonemptiness of the set of the extreme points is part of that theorem, the description of the set of the extreme points in the metrisable case is the Choquet theory of *Faces and Exposed Points of a Convex Set*.
 
-**Theorem (the pure states and the maximal left ideals).** In a unital C\*-algebra the pure states are exactly the states whose associated left ideals $N_\digamma_{\mathrm{map}} = \{a : \digamma_{\mathrm{map}}(a^{*}a) = 0\}$ are maximal; equivalently, the pure states are the states whose Gelfand–Naimark–Segal representation is irreducible, and the equivalence classes of the pure states are the unitary equivalence classes of the irreducible representations.
+**Theorem (the pure states and the maximal left ideals).** In a unital C\*-algebra the pure states are exactly the states whose associated left ideals $N_{\digamma_{\mathrm{map}}} = \{a : \digamma_{\mathrm{map}}(a^{*}a) = 0\}$ are maximal; equivalently, the pure states are the states whose Gelfand–Naimark–Segal representation is irreducible, and the equivalence classes of the pure states are the unitary equivalence classes of the irreducible representations.
 
-*Proof.* The Gelfand–Naimark–Segal construction associates to a state $\digamma_{\mathrm{map}}$ a representation $\pi_\digamma_{\mathrm{map}}$ with cyclic vector $\zeta$ and $N_\digamma_{\mathrm{map}}$ as its kernel; the representation is irreducible exactly when $N_\digamma_{\mathrm{map}}$ is maximal, and a state is a convex combination of two states exactly when its representation is a direct sum, so the irreducibility is equivalent to the purity. This is the standard theorem of the theory, and the details belong to *Operator Algebras*.
+*Proof.* The Gelfand–Naimark–Segal construction associates to a state $\digamma_{\mathrm{map}}$ a representation $\pi_{\digamma_{\mathrm{map}}}$ with cyclic vector $\zeta$ and $N_{\digamma_{\mathrm{map}}}$ as its kernel; the representation is irreducible exactly when $N_{\digamma_{\mathrm{map}}}$ is maximal, and a state is a convex combination of two states exactly when its representation is a direct sum, so the irreducibility is equivalent to the purity. This is the standard theorem of the theory, and the details belong to *Operator Algebras*.
 
 **Corollary (the commutative case).** When $A$ is a commutative unital C\*-algebra the pure states are exactly the **characters**, the multiplicative functionals; the state space is the set of the probability measures on the Gelfand spectrum $X$ of $A$, and the pure states are the point masses,
 
@@ -126,7 +126,7 @@ The **positive functionals** of an ordered involutive algebra form the **dual co
 | $S(A) = \{\digamma_{\mathrm{map}}\in A_+^{*} : \digamma_{\mathrm{map}}(1) = 1\}$ | State space, the base of the dual cone |
 | $\mathrm{ext}\,S(A)$ | Pure states |
 | $S(A) = \overline{\mathrm{conv}}\,\mathrm{ext}\,S(A)$ | Krein–Milman theorem |
-| $N_\digamma_{\mathrm{map}} = \{a : \digamma_{\mathrm{map}}(a^{*}a) = 0\}$ | Left ideal of a state; maximal for a pure state |
+| $N_{\digamma_{\mathrm{map}}} = \{a : \digamma_{\mathrm{map}}(a^{*}a) = 0\}$ | Left ideal of a state; maximal for a pure state |
 | $F_I$ | Face of the state space, the annihilator of the left ideal $I$ |
 
 ## Further Reading

@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;8\ \text{corners},\quad 3\ \text{of them exact or near-exact},\quad 1\ \text{without an error bar},\quad \text{and } 2\ \text{pairs of limits that do not commute}\;}
+\boxed{\;8\ \text{corners},\quad 4\ \text{kinds of error bar},\quad 1\ \text{corner with none},\quad \text{and } 2\ \text{pairs of limits that do not commute}\;}
 $$
 
 **What the table is for.** Not for reference alone. Two of the numbers in the last section of this article — the proton radius and the hadronic vacuum polarisation — show that a single measured quantity can require three or four corners at once, and that the accuracy of the answer is set by the *worst* corner used, not by the best.
@@ -19,11 +19,13 @@ $$
 | 1 | none | the eight-line Lagrangian | everything | the measurement's | — |
 | 2 | $\hbar\to0$ | classical field equations; Dirac as a spinning particle | $g=2$; Proca and KG dispersion; tree widths | $\alpha/\pi\approx2.3\times10^{-3}$ | $a_e$; running; $h\to\gamma\gamma$ |
 | 3 | $\hbar\to0$, then $v/c\to0$ | Newton with spin; Pauli then Schrödinger | Thomas factor $\tfrac12$; Bohr spectrum; $j$-splitting | $10^{-5}$ from $v^2/c^2$, $10^{-3}$ from the loop | Lamb shift; degeneracy breaking |
-| 4 | $v/c\to0$ | NRQED | Lamb shift; hyperfine; $a_e$ to twelve digits | $(Z\alpha)^2$, beaten by $e^{-2mr}$ | pairs; positronium; running above $2m_e$ |
-| 5 | $\hbar\to0$, $\partial S$ large | Hamilton–Jacobi with BMT; WKB; eikonal | Bohr–Sommerfeld; Born limit; storage-ring precession | $\epsilon\sim Z\alpha$ | tunnelling; non-stationary paths; caustics |
+| 4 | $v/c\to0$ | NRQED | Lamb shift; hyperfine; $a_e$ to twelve digits | $(Z\alpha)^2$ for the bound-state series, beaten by $e^{-2mr}$; $a_e$ is set by the $\alpha$ series | pairs; positronium; running above $2m_e$ |
+| 5 | $\hbar\to0$, $\partial S$ large | Hamilton–Jacobi with BMT; WKB; eikonal | Bohr–Sommerfeld; Born limit; storage-ring precession | $\epsilon\sim Z\alpha$ | tunnelling; non-stationary paths; caustics beyond one Airy repair |
 | 6 | $p/\Lambda\to0$ | the renormalisable theory: the eight lines | muon lifetime; $\beta$ decay; the $d\le4$ list | $m_\mu^2/M_W^2=1.7\times10^{-6}$ | $W$ resonance; logs; loop vertices |
 | 7 | $1/N\to0$, gradients | the relativistic spin fluid | continuity; Euler; quantised circulation $h/m$ | $(\ell/L)^2$ and $1/3$ | interference; spectrum; tunnelling; fluctuations |
 | 8 | $\alpha_s$ large | instantons, condensates, confinement | $8\pi^2/g^2$; the anomaly; the lattice spectrum | none in general | any diagrammatic expansion |
+
+**Case 1's row is the display, and the section's Case 1 article is a restriction of it.** The row says *everything* because the display is the whole theory. [Relativistic Quantum Theory](relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html) takes Case 1's two expansions, moves neither coordinate, and cuts the field content to one species instead, so its own ledger reads five rows kept, three borrowed and forty-one absent, and its refusals are scope statements and not error bars. The two readings agree on the coordinates and differ on the content, which is the section's third kind of move.
 
 ## The Eight Modified Lagrangians
 
@@ -118,7 +120,7 @@ $$
 | the hadronic vacuum polarisation | 8, matched into 6 | $6.9\times10^{-8}$ |
 | the hadronic light-by-light | 8, matched into 6 | $9\times10^{-10}$ |
 
-**The measured value is $a_\mu=116592059(22)\times10^{-11}$.** The prediction is $116591810(43)\times10^{-11}$ when the hadronic vacuum polarisation is taken from $e^+e^-$ data, which is a $4.2\sigma$ difference; and it moves towards the measurement when the same quantity is taken from the lattice, reducing the difference to about $1\sigma$.
+**The measured value is $a_\mu=116592059(22)\times10^{-11}$.** The prediction is $116591810(43)\times10^{-11}$ when the hadronic vacuum polarisation is taken from $e^+e^-$ data, which is a $5.2\sigma$ difference ($249$ against $\sqrt{22^2+43^2}=48$, added in quadrature); and it moves towards the measurement when the same quantity is taken from the lattice, reducing the difference to about $1\sigma$.
 
 **Why this is the section's closing example.** The disagreement is not between theory and experiment in any single corner. It is between two determinations of one non-perturbative quantity — the hadronic vacuum polarisation — which is case 8, the corner with no error bar. The most precise measurement in the section is therefore limited by the least controlled corner in it, and the four-corner assembly is what makes that visible. A reader who computes the QED loops to five loops and stops has computed the easy part.
 
@@ -149,7 +151,7 @@ $$
 6. The radius. $0.84\ \mathrm{fm}$, measured, and it limits a twelve-digit prediction.
 7. The muon. Four corners in one number.
 8. The hadronic vacuum polarisation. $6.9\times10^{-8}$, and the two determinations disagree.
-9. The significance. $4.2\sigma$ with data-driven input, about $1\sigma$ with lattice input.
+9. The significance. $5.2\sigma$ with data-driven input, about $1\sigma$ with lattice input.
 10. The conclusion. The worst corner sets the accuracy of the assembly.
 
 ## Summary

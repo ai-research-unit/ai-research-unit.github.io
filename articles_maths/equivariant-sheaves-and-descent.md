@@ -29,7 +29,7 @@ $$
 \digamma_{\mathrm{map},g}:g_*\mathcal{F}\longrightarrow\mathcal{F},
 $$
 
-subject to the **cocycle condition** $\digamma_{\mathrm{map},gh}=\digamma_{\mathrm{map},g}\circ g_*(\digamma_{\mathrm{map},h})$ and the unit condition $\digamma_{\mathrm{map},e}=\mathrm{id}_{\mathcal{F}}$. A **morphism** of $G$-sheaves is a morphism of sheaves $Ξ_{\mathrm{wfn}}:\mathcal{F}\to\mathcal{G}$ with $\digamma_{\mathrm{map}}^{\mathcal{G}}_g\circ g_*(Ξ_{\mathrm{wfn}})=Ξ_{\mathrm{wfn}}\circ\digamma_{\mathrm{map}}^{\mathcal{F}}_g$ for every $g$; the $G$-sheaves and their morphisms form the category $\mathrm{Sh}_G(X)$.
+subject to the **cocycle condition** $\digamma_{\mathrm{map},gh}=\digamma_{\mathrm{map},g}\circ g_*(\digamma_{\mathrm{map},h})$ and the unit condition $\digamma_{\mathrm{map},e}=\mathrm{id}_{\mathcal{F}}$. A **morphism** of $G$-sheaves is a morphism of sheaves $Ξ_{\mathrm{wfn}}:\mathcal{F}\to\mathcal{G}$ with $\digamma_{\mathrm{map},g}^{\mathcal{G}}\circ g_*(Ξ_{\mathrm{wfn}})=Ξ_{\mathrm{wfn}}\circ\digamma_{\mathrm{map},g}^{\mathcal{F}}$ for every $g$; the $G$-sheaves and their morphisms form the category $\mathrm{Sh}_G(X)$.
 
 **Remark (the cocycle is the associative law).** The condition $\digamma_{\mathrm{map},gh}=\digamma_{\mathrm{map},g}\circ g_*(\digamma_{\mathrm{map},h})$ is the associativity of the action: the two ways of comparing $\mathcal{F}$ with $(gh)_*\mathcal{F}=g_*h_*\mathcal{F}$ agree. It is exactly the descent cocycle of *Descent Theory* for the covering $X\to X/G$, read with the group of the covering in place of the covering family.
 

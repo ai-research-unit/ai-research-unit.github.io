@@ -12,7 +12,7 @@
 
 ## What a Continuation Is Here
 
-**The algebra has no unit.** Every element of $\mathbb{B}$ is a number: the basis $e_\imath$ is fixed by $e_0^{2}=-1$ and the metric $\mathrm{U}(1,3)$, the imaginary unit $i$ is the algebra's own, and no display in the algebra carries a dimension. **Every dimension in this corpus belongs to the physical reading** — to the labelling of a coefficient as a length, an energy or a period.
+**The algebra has no unit.** Every element of $\mathbb{B}$ is a number: the basis $e_{\imath}$ is fixed by $e_0^{2}=-1$ and the metric $\mathrm{U}(1,3)$, the imaginary unit $i$ is the algebra's own, and no display in the algebra carries a dimension. **Every dimension in this corpus belongs to the physical reading** — to the labelling of a coefficient as a length, an energy or a period.
 
 **So a constant is an exchange rate between two labels.** If the reading labels one quantity in metres and another in seconds, and the algebra relates the two coefficients as if they were one number, then the reading must supply the rate. **That rate is the constant**, and setting it to one is the statement that the two labels are the same unit. **Nothing physical changes**: a chart of units is a chart, and the corpus's rule that a display carries its whole dimension or none is the rule that keeps the choice visible.
 

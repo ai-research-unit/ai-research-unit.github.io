@@ -578,7 +578,7 @@ $$
 
 the first being the quaternion multiplication table read in the frame: a generator that pairs $e_t$ with a spatial unit squares to the square of that unit, the central $i$ of each generator flips the sign, so the timelike generator squares to $+I_4$ and the three spatial ones to $-I_4$; and the last being what makes the chirality insertion axial. The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ while the plain basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$, the two Clifford algebras that differ by that relative $i$.
 
-Nothing in the derivation of the currents above uses any of this. The appendix exists so that a reader who knows the gamma formulation can identify the objects, and so that the axial current's right multiplier can be recognized as $\gamma_\imath\gamma_5$ rather than accepted on trust.
+Nothing in the derivation of the currents above uses any of this. The appendix exists so that a reader who knows the gamma formulation can identify the objects, and so that the axial current's right multiplier can be recognized as $\gamma_{\imath}\gamma_5$ rather than accepted on trust.
 
 ## Summary
 
@@ -632,7 +632,7 @@ The field translation current is the canonical energy–momentum, $-\partial T_{
 | $\tilde{Ξ} = \xi_{\mathrm{scl}}\,e_t\in\mathbb{B}_{C}$ | Complex biquaternion scalar field |
 | $\mathcal{L} = \sum_{\imath}(\partial{\xi_{\mathrm{scl}}}^{*}/\partial R_{\imath})(\partial\xi_{\mathrm{scl}}/\partial R_{\imath}) + 4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$ | Field Lagrangian density, $Q$ frame; its overall sign is the one for which $T_{00}>0$ |
 | $\nu_m$, $m_0=2\pi\nu_m=mc$ | Mass wave number, and the mass parameter, the mass in the units of $\Box_\Phi$; $m_0^{2}$ is the coefficient of the mass term |
-| $A_{\imath\jmath} = (\partial_\imath{\xi_{\mathrm{scl}}}^{*})(\partial_\jmath\xi_{\mathrm{scl}})+(\partial_\jmath{\xi_{\mathrm{scl}}}^{*})(\partial_\imath\xi_{\mathrm{scl}})$ | The derivative part of the canonical tensor, before the $\varepsilon_\imath\delta_{\imath\jmath}\mathcal{L}$ term |
+| $A_{\imath\jmath} = (\partial_{\imath}{\xi_{\mathrm{scl}}}^{*})(\partial_{\jmath}\xi_{\mathrm{scl}})+(\partial_{\jmath}{\xi_{\mathrm{scl}}}^{*})(\partial_{\imath}\xi_{\mathrm{scl}})$ | The derivative part of the canonical tensor, before the $\varepsilon_{\imath}\delta_{\imath\jmath}\mathcal{L}$ term |
 | $\theta_{\mathrm{pwp}} = \omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r$ | Plane-wave angle; $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$, $\omega^{2}=c^{2}4\pi^{2}\vec\nu_\Phi^{2}+m_0^{2}c^{2}$ |
 | $\rho = \frac{i}{c}\left({\xi_{\mathrm{scl}}}^{*}\dot\xi_{\mathrm{scl}}-\xi_{\mathrm{scl}}\dot{\xi_{\mathrm{scl}}}^{*}\right)=\frac{2\omega}{c^{2}}\lvert\xi_{\mathrm{scl}}\rvert^{2}$ | Charge density, $J_t=ic\rho$; positive on a positive-frequency wave |
 | $\tilde{J}_{\Phi} = i[(\tilde\nabla_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}\tilde\nabla_\Phi\tilde{Ξ}]$ | Central-phase Noether current, in $\mathbb{B}_{\Phi}$ |

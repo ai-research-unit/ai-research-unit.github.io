@@ -32,7 +32,7 @@ $$
 | degree | monomials | coefficient |
 |---|---|---|
 | $1$ | $\operatorname{tr}\Xi$ | $c$ (declared zero) |
-| $2$ | $\operatorname{tr}\Xi^{2}$; $(\operatorname{tr}\Xi)^{2}$ | $\mu_{\Phi}^{2}$; $\mu_{2}^{2}$ |
+| $2$ | $\operatorname{tr}\Xi^{2}$; $(\operatorname{tr}\Xi)^{2}$ | $\mu_{\Xi}$; $\mu_{s}$ |
 | $3$ | $\operatorname{tr}\Xi^{3}$; $\operatorname{tr}\Xi^{2}\operatorname{tr}\Xi$; $(\operatorname{tr}\Xi)^{3}$ | $c_{1},c_{2},c_{3}$ (declared zero) |
 | $4$ | $\operatorname{tr}\Xi^{4}$; $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$; $(\operatorname{tr}\Xi^{2})^{2}$; $\operatorname{tr}\Xi^{2}(\operatorname{tr}\Xi)^{2}$; $(\operatorname{tr}\Xi)^{4}$ | $\lambda_{1}$–$\lambda_{4}$ and $\lambda_{5}$ (the fifth declared zero) |
 
