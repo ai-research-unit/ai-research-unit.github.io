@@ -6,7 +6,7 @@
 
 **What is established.** Four things. First, the construction: the extra canonical pair, the momentum that appears linearly, and the resulting state of unbounded energy. Second, the count: an $N$-th order density gives $2N$ pieces of canonical data, and half of the extra ones carry the wrong sign. Third, what the corpus's second-order *appearances* actually are — the Madelung transformation's $\nabla^{2}\varrho/\varrho$, the Korteweg stress, the quantum pressure — and that none of them is a higher-derivative term in an action. Fourth, the two escapes the theorem allows, degeneracy and effective-field-theory truncation, and which of the two each of the corpus's cases uses.
 
-**Why it belongs here.** The section's other articles are apparatus the chain assumes; this one is a *prohibition* the chain obeys. **It answers the question a careful reader will ask at the first gradient correction: why is $\nabla^{2}\varrho$ allowed in the pressure and not in the action?**
+**Why it belongs here.** The two articles above state a density and its integral, and this one states the ceiling on what a density may contain; the two below are the chart and the constraint algorithm, and the theorem is what keeps a density out of their reach. **It answers the question a careful reader will ask at the first gradient correction: why is $\nabla^{2}\varrho$ allowed in the pressure and not in the action?**
 
 **What is not new.** The theorem is Ostrogradsky's, 1850, and its modern reading as an instability is a twentieth-century result. **What the corpus adds is the audit**: which of its own second-order quantities are genuine higher-derivative terms and which are not, and why its actions are all first-order bilinears.
 
@@ -134,5 +134,5 @@ Two escapes are available and the corpus uses both: degeneracy, which removes th
 - [The Dirac–Bergmann Algorithm: First- and Second-Class Constraints](the-dirac-bergmann-algorithm-first-and-second-class-constraints.html), for the constraint that removes the degenerate pair.
 - [Stress–Energy, Conservation and the Field Action](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the Korteweg stress as constitutive rather than bookkeeping.
 - [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html), for a second-order appearance in the equations that is not one in the density.
-- [The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html), the section's other result about the shape of the chain.
+- [The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html), for the three constants as continuations, of which a density's integral carries two.
 - [The Discrete Lattice and the Thermal Circle](the-discrete-lattice-and-the-thermal-circle.html), for the corpus's discreteness and the doublers' home.

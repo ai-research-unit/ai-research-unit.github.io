@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) writes the broken-phase density once: eight lines, forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. **What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?**
+**The question.** [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) writes the broken-phase density once: eight lines, forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. **What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?**
 
 **The answer.**
 
@@ -347,7 +347,7 @@ $$
 
 ## Further Reading
 
-- [The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) — the integrand, written once and counted.
+- [The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) — the integrand, written once and counted.
 - [The Audit: Every Constant Against Every Piece](the-audit-every-constant-against-every-piece.html) — the same content read by rows.
 - [Minimal Coupling and the Total Action](minimal-coupling-and-the-total-action-with-the-standard-model.html) — the measure with $\sqrt{|g|}$, and what the frame does to the ledger.
 - [The Exact Gravitational Action: The Functional, the Boundary Term and the Variation](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) — the case where the boundary term is not optional.

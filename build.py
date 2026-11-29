@@ -101,6 +101,9 @@ REDIRECTS = {
         "which-terms-survive-invariance-as-a-linear-condition-on-a-density",
     ("physics", "belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric"):
         "stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form",
+    # the census article's slug caught up with the title it was given
+    ("physics", "the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters"):
+        "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters",
 }
 
 REDIRECT_STUB = """<!DOCTYPE html>

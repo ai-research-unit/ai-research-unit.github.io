@@ -12,7 +12,7 @@ $$
 
 **Why the equality is not obvious.** The two descriptions do not look alike. One carries three gauge couplings and two scalar parameters; the other carries one charge, one mixing angle, one vacuum value and one mass. One carries three complex Yukawa matrices; the other carries nine masses and four mixing parameters. A reader who counts the letters will get different answers unless the map between the two sets of letters is written out.
 
-**The standing.** The symmetric-phase count is the corpus's, from [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html); the broken-phase count is the parameter table's, from [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). What this article adds is the comparison, which neither of those makes.
+**The standing.** The symmetric-phase count is the corpus's, from [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html); the broken-phase count is the parameter table's, from [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). What this article adds is the comparison, which neither of those makes.
 
 ## The Symmetric Count, in One Table
 

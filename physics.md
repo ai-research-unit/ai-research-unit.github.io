@@ -446,8 +446,9 @@
 <!-- one chain, and the category is read downwards: first what may be an integrand, then the object, then the arrows that
      use it. *What May Be an Integrand* runs the filters that precede any density — the carrier roster, the group's
      acceptance, the pairing, the closure of the term list, invariance *and the residue it leaves* in one article, and
-     then the two bounds that are not the group's: Helmholtz's inverse problem asked of the equation, and Ostrogradsky's
-     bound on the density's derivative order — and stands first because each of its claims is a precondition of writing one.
+     then the one bound that is not the group's: Helmholtz's inverse problem asked of the equation. It stands first
+     because each of its claims is a precondition of writing one, and Ostrogradsky's bound on the density's derivative
+     order stands in the section below, beside the object it bounds.
      *The Lagrangian* states
      the object itself — one real scalar density, the stationary-action principle that
      turns the density into an equation, the general shape every rung's Lagrangian has, and the one claim that shape buys:
@@ -527,12 +528,12 @@
      not the mass — the article that most needs the group's second role stated beside it, and does state it: the exclusion
      is group-blind, the survivor set is not, and at dimension six $d_{abc}$ decides $\operatorname{tr}F^3$. *The Closure of the Term List* supplies the finite domain the filter runs on — locality bounds the
      derivatives, dimension the fields, the carrier the contractions — and states the three things the count does not
-     close. *Two Filters That Never Meet* is the sixth filter and the one that does not
-     meet the others: Helmholtz asks of the equation what invariance asks of the term, its hypothesis mentions no group,
+     close. *Two Filters That Never Meet* is the filter that does not meet the
+     others: Helmholtz asks of the equation what invariance asks of the term, its hypothesis mentions no group,
      its conditions are three differentiations for a second-order system, and the article states the non-interference and
      the four grades — unit multiplier invertible, variational and not invertible, constant local multiplier, not
-     variational at all — of which only the last is Helmholtz's veto. *Ostrogradsky* is the last bound and the one on the
-     density rather than on the equation: a nondegenerate density past one derivative gives a linear Hamiltonian and an
+     variational at all — of which only the last is Helmholtz's veto. *Ostrogradsky* is the bound on the
+     density rather than on the equation, and it stands in the section below beside the object it bounds: a nondegenerate density past one derivative gives a linear Hamiltonian and an
      unbounded energy, no rung has one, and the second-order appearances are first-order densities whose variation
      raises the equation's order — so the test is to count derivatives in the density and not in the equation. **The
      section stands before *The Lagrangian* because every claim in it is a precondition of writing one**, and because
@@ -562,9 +563,6 @@
 
 <a href="articles_physics/two-filters-that-never-meet-invariance-and-helmholtz.html">Two Filters That Never Meet: Invariance and Helmholtz's Conditions</a>
 <!-- the two questions side by side, a term in a density against an equation, and the row that says the second filter has no group in it; the blindness shown twice, by the viscous term that has no group at all and by a verdict that no change of group can move; the one interaction there is and its asymmetry, invariance selecting a subspace of densities and Helmholtz characterising their image, so narrowing the domain cannot enlarge it; passing Helmholtz read as something other than carrying an admitted term, with the four grades kept apart and gauge degeneracy named as the second and not the fourth; the composition of the section in order and why existence is asked last. -->
-
-<a href="articles_physics/ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html">Ostrogradsky, or Why No Rung Goes Past Two Derivatives</a>
-<!-- the theorem's three lines — two momenta for one coordinate, an independent $\dot q$, a Hamiltonian linear in $p_1$ and so unbounded — and the count of $2N$ canonical data with a ghost per pair beyond the first; the sharper reading here, the ghost's negative scalar part and negative norm as one display; the ladder of densities with the corpus's instances and the fourth row empty; why the second-order appearances are not second-order actions — the quantum potential's $\nabla^{2}\varrho/\varrho$ and the Korteweg stress from gradient energies first order in each factor, with the test of counting derivatives in the density; the two escapes, degeneracy after the Dirac field and the cutoff after the $\frac{h^{2}}{4\pi^{2}}$ corrections, neither an evasion; the lattice's doublers as the discrete face of the trade; and the condition a future four-derivative rung would have to meet. -->
 
 ### The Density and the Action
 
@@ -596,7 +594,10 @@
      Biquaternionic Form* gives the conjugate momentum and the regularity of the Legendre transform in general —
      the momentum as an element of the dual module, the Hessian, and the five columns tabled — and then in full
      for the central scalar, with the field Poisson bracket. The scalar column is what three later sections take
-     as given — the thermal state, the promotion's postulate and the fluid's energy — and none of them derives it. **One article continues the chart the Hamiltonian closes, and one has moved above.**
+     as given — the thermal state, the promotion's postulate and the fluid's energy — and none of them derives it. **One article bounds the chart before it is written, one continues it, and one has moved above.**
+     *Ostrogradsky, or Why No Rung Goes Past Two Derivatives* is the bound on what the chart may hold: a density with a
+     second derivative of the field has a Hamiltonian linear in one momentum and an energy unbounded below, so the
+     shape stated two articles up has a ceiling and the ceiling is a theorem.
      *The Dirac–Bergmann Algorithm* is the property the Hamiltonian article's regularity supplies when it fails: the
      primary and secondary constraints, the first- and second-class split, the Dirac bracket, and the count that the
      fluid's closure test has been quoting in components. *The Inverse Problem of
@@ -626,6 +627,9 @@
      sentence of the general case holds of both. Written because the two model articles had grown the same twelve
      sections twice, and because ten articles in this category wrote S = ∫L d⁴r without the conversion that makes the
      dimension come out. -->
+
+<a href="articles_physics/ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html">Ostrogradsky, or Why No Rung Goes Past Two Derivatives</a>
+<!-- the bound on the density's order, and the reason the shape has a ceiling. The theorem's three lines — two momenta for one coordinate, an independent $\dot q$, a Hamiltonian linear in $p_1$ and so unbounded — and the count of $2N$ canonical data with a ghost per pair beyond the first; the sharper reading here, the ghost's negative scalar part and negative norm as one display; the ladder of densities with the corpus's instances and the fourth row empty; why the second-order appearances are not second-order actions — the quantum potential's $\nabla^{2}\varrho/\varrho$ and the Korteweg stress from gradient energies first order in each factor, with the test of counting derivatives in the density; the two escapes, degeneracy after the Dirac field and the cutoff after the $\frac{h^{2}}{4\pi^{2}}$ corrections, neither an evasion; the lattice's doublers as the discrete face of the trade; and the condition a future four-derivative rung would have to meet. -->
 
 <a href="articles_physics/hamiltonian-field-theory-in-biquaternionic-form.html">Hamiltonian Field Theory in Biquaternionic Form</a>
 <!-- the generic case first: the field as a section of a module, the conjugate momentum as an element of the dual module, the Legendre transform, and the Hessian whose invertibility is what "regular" means; the regularity table at the five rungs — regular at Klein–Gordon, vanishing at Schrödinger and Dirac, rank three of four at Proca, singular on the fifteen gauge directions at $\mathrm{SU}(4)$ — with the constraint count as the kernel; the bracket as the inverse Hessian, the Dirac bracket where the Hessian fails, and the warning that the bracket is not the commutator; then the Klein–Gordon column in full: the conjugate momentum field, the Hamiltonian density and its equality with the energy density, the Hamiltonian field equations, the field Poisson bracket and its local Jacobi identity, the continuity equation and the energy flux, the density and flux as one Hermitian biquaternion, the sector reading of the density and the energy–charge contrast; the other four columns named with the article that computes each, including the recorded gap that the $\mathrm{SU}(4)$ Hamiltonian is not written; the point of contact with the covariant (De Donder–Weyl) formalism; what the transcription does and does not give, column by column. -->
@@ -678,53 +682,6 @@
 <a href="articles_physics/particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order</a>
 <!-- the three carriers and the criterion of cost; the real vector part as the seat of the algebra's non-commutativity, with the commutator closing on it and the product failing, and its adjoint rotation of weights $+1$, $0$, $-1$; the ideal as a frame, irreducible, four real dimensions, and moved by conjugation to a distinct ideal; the centre as the commutant, fixed pointwise; then the same order read on the particles, bosons on the vector part, fermions on the ideal, scalars as an invariant or a rotor, with the third polarization, the count $4=4$ and the graviton's symmetric square; and the limits, including the menu's $67$, $115$, $110$ and $15$ entries. -->
 
-### The Mode Expansion
-
-<!-- the first continuation of the field equation, and the one taken before any promotion: write the
-     equation's solutions in the basis that diagonalises its symbol. The general object is Peter–Weyl, the
-     operator-valued transform $(\mathcal F f)(\pi)=\int_K f(k)\pi(k)\,dk$ indexed by the unitary dual, for
-     which convolution becomes operator multiplication. Two degenerations make it scalar. The group is
-     abelian: every irreducible is one-dimensional, the operators are numbers, the dual is a group, and the
-     expansion is the Fourier transform, whose characters are the exponentials and whose labels add. The
-     function is a class function: the transform is $\lambda_\pi(f)=d_\pi^{-1}\int_K f\chi_\pi$ times the
-     identity, and the expansion is in characters, whose labels do not add but decompose,
-     $\pi\otimes\sigma=\bigoplus_\tau m^\tau_{\pi\sigma}\tau$ with $m^\tau_{\pi\sigma}=\int_K\chi_\pi\chi_\sigma\bar\chi_\tau$.
-     The first degeneration is what the bands with a carrier phase use and is why the plane-wave transform
-     exists for them; the second is what a simple group forces, since a character into the circle is constant
-     on the commutator subgroup and $\mathrm{SU}(N)$ is perfect for every $N$, so the dual is one point and
-     there is no $\exp(ik\cdot g)$ to expand in. What survives in every band is the transform over the
-     translations, which are abelian whatever the gauge group is, so a mode always carries a momentum; what
-     varies is the second label, a group element's conjugacy class or its highest weight, $(j,n)$ for
-     $\mathrm{SU}(2)\times\mathrm{U}(1)$, $(p,q)$ for $\mathrm{SU}(3)$, $(p,q,r)$ for $\mathrm{SU}(4)$.
-     The slot therefore names one operation and states which of its two forms a band uses; the per-carrier
-     articles sit in each band's *The Mode Expansion* slot, and the general statement is the article below.
-     Imported from the mathematics layer: Peter–Weyl, the
-     orthogonality relations, Plancherel, and the structure of the dual. Supplied by the algebra: the
-     identification of the symbol with the algebra's own quadratic form, so that the shell is read on the
-     level set of the norm, and the splitting of the dual into the momentum the translation supplies and the
-     weight the carrier supplies. -->
-
-<a href="articles_physics/the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion.html">The Mode Expansion: Peter–Weyl, the Fourier Transform and the Character Expansion</a>
-<!-- the two groups of a field, the translations always abelian and the carrier's group sometimes simple, and the
-     mode as a pair of characters; Peter–Weyl as the general theorem, the matrix coefficients an orthonormal basis
-     of $L^2(K)$ and the characters an orthonormal basis of the class functions; the abelian degeneration to
-     Fourier with the labels adding, and the biquaternion kernel $\exp(-2\pi i\tilde Z\omega t)$ as the character of
-     the additive group with the direction supplied by a root of one, factored on the idempotent pair, so that the
-     gradient becomes $2\pi i\tilde\Upsilon_{\Phi}$ and the equation becomes a polynomial whose zero set is the mass
-     shell, elliptic versus hyperbolic read on that set; the class-function degeneration to the character expansion,
-     $\lambda_\pi=d_\pi^{-1}\int f\overline{\chi_\pi}$, which is the Fourier coefficient with the dimension left in,
-     and the Wilson action as its instance with the multiplicities $m^{\tau}_{\pi\sigma}$ replacing addition, which
-     is why the strong-coupling expansion is a tiling expansion and why the $N=2$ and $N\ge3$ identities differ; the
-     obstruction, a character into the circle being constant on the commutator subgroup so that a simple group has
-     only the trivial one and no $\exp(ik\cdot g)$ exists, with the translation factor unaffected; the label table
-     $\mathrm{SU}(1)$, $\mathrm{U}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(2)\times\mathrm{U}(1)$, $\mathrm{SU}(3)$,
-     $\mathrm{SU}(4)$ and $\mathbb{R}^{4}$, with the Weyl dimension formulas and the branching along the nested
-     ladder giving the leftover abelian label as the $B-L$ charge; what the expansion supplies — the diagonal
-     symbol, its zero set, the rank as a polarisation count, the basis the quantisation consumes — and what it does
-     not, no mass, no coupling, no choice of representation; and the limits, the non-unitarity of the transform for
-     a non-Hermitian root, the asymptotic character of the strong-coupling series, the dual being a set and not a
-     group. -->
-
 ### From the Field Equation to the Force
 
 <!-- the third arrow, and the one every sector applies: differentiate the first-order statement that the field
@@ -761,13 +718,62 @@
      reads the equation as five fluid data and the obstructions to a wave reading, this section reads the same
      element as a field operator and states the promotion that makes it one. The two continuations are independent —
      neither presupposes the other — and both presuppose the same premise, the action of the section above. The
-     order of the section is the order of the operation: the postulate and its ledger, the ladder the postulate
-     needs, the objects built on the ladder, the three results read off the measure, and the promotion applied to the
-     connection. The deposit is deliberate: the algebra supplies the module, the grading and the direction of every
+     order of the section is the order of the operation: the basis the promotion consumes, the postulate and its
+     ledger, the ladder the postulate needs, the objects built on the ladder, the three results read off the measure,
+     and the promotion applied to the connection. The deposit is deliberate: the algebra supplies the module, the grading and the direction of every
      import, and supplies no ladder, no vertex and no Standard Model; each subsection names its own residue. The six
      canonical quantisations are not here — they sit in the band of the carrier they quantise, in *Biquaternion
      Universe Relativistic Quantum Theory* and in the sectors — and the hub below is the index that says which
      carrier took which. -->
+
+#### The Basis the Promotion Consumes
+
+<!-- the basis the promotion consumes, and the one object of the section taken before the postulate: write the
+     equation's solutions in the basis that diagonalises its symbol. The general object is Peter–Weyl, the
+     operator-valued transform $(\mathcal F f)(\pi)=\int_K f(k)\pi(k)\,dk$ indexed by the unitary dual, for
+     which convolution becomes operator multiplication. Two degenerations make it scalar. The group is
+     abelian: every irreducible is one-dimensional, the operators are numbers, the dual is a group, and the
+     expansion is the Fourier transform, whose characters are the exponentials and whose labels add. The
+     function is a class function: the transform is $\lambda_\pi(f)=d_\pi^{-1}\int_K f\chi_\pi$ times the
+     identity, and the expansion is in characters, whose labels do not add but decompose,
+     $\pi\otimes\sigma=\bigoplus_\tau m^\tau_{\pi\sigma}\tau$ with $m^\tau_{\pi\sigma}=\int_K\chi_\pi\chi_\sigma\bar\chi_\tau$.
+     The first degeneration is what the bands with a carrier phase use and is why the plane-wave transform
+     exists for them; the second is what a simple group forces, since a character into the circle is constant
+     on the commutator subgroup and $\mathrm{SU}(N)$ is perfect for every $N$, so the dual is one point and
+     there is no $\exp(ik\cdot g)$ to expand in. What survives in every band is the transform over the
+     translations, which are abelian whatever the gauge group is, so a mode always carries a momentum; what
+     varies is the second label, a group element's conjugacy class or its highest weight, $(j,n)$ for
+     $\mathrm{SU}(2)\times\mathrm{U}(1)$, $(p,q)$ for $\mathrm{SU}(3)$, $(p,q,r)$ for $\mathrm{SU}(4)$.
+     The slot therefore names one operation and states which of its two forms a band uses; the per-carrier
+     articles sit in each band's *The Mode Expansion* slot, and the general statement is the article below.
+     Imported from the mathematics layer: Peter–Weyl, the
+     orthogonality relations, Plancherel, and the structure of the dual. Supplied by the algebra: the
+     identification of the symbol with the algebra's own quadratic form, so that the shell is read on the
+     level set of the norm, and the splitting of the dual into the momentum the translation supplies and the
+     weight the carrier supplies. -->
+
+**It stands first because it is the precondition of every ladder that follows**: a promotion needs a basis, and this is the basis in which the field equation is diagonal. What it supplies is the label a state is created with; what it does not supply is the state, the ladder or the postulate — those are the three subsections below.
+
+<a href="articles_physics/the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion.html">The Mode Expansion: Peter–Weyl, the Fourier Transform and the Character Expansion</a>
+<!-- the two groups of a field, the translations always abelian and the carrier's group sometimes simple, and the
+     mode as a pair of characters; Peter–Weyl as the general theorem, the matrix coefficients an orthonormal basis
+     of $L^2(K)$ and the characters an orthonormal basis of the class functions; the abelian degeneration to
+     Fourier with the labels adding, and the biquaternion kernel $\exp(-2\pi i\tilde Z\omega t)$ as the character of
+     the additive group with the direction supplied by a root of one, factored on the idempotent pair, so that the
+     gradient becomes $2\pi i\tilde\Upsilon_{\Phi}$ and the equation becomes a polynomial whose zero set is the mass
+     shell, elliptic versus hyperbolic read on that set; the class-function degeneration to the character expansion,
+     $\lambda_\pi=d_\pi^{-1}\int f\overline{\chi_\pi}$, which is the Fourier coefficient with the dimension left in,
+     and the Wilson action as its instance with the multiplicities $m^{\tau}_{\pi\sigma}$ replacing addition, which
+     is why the strong-coupling expansion is a tiling expansion and why the $N=2$ and $N\ge3$ identities differ; the
+     obstruction, a character into the circle being constant on the commutator subgroup so that a simple group has
+     only the trivial one and no $\exp(ik\cdot g)$ exists, with the translation factor unaffected; the label table
+     $\mathrm{SU}(1)$, $\mathrm{U}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(2)\times\mathrm{U}(1)$, $\mathrm{SU}(3)$,
+     $\mathrm{SU}(4)$ and $\mathbb{R}^{4}$, with the Weyl dimension formulas and the branching along the nested
+     ladder giving the leftover abelian label as the $B-L$ charge; what the expansion supplies — the diagonal
+     symbol, its zero set, the rank as a polarisation count, the basis the quantisation consumes — and what it does
+     not, no mass, no coupling, no choice of representation; and the limits, the non-unitarity of the transform for
+     a non-Hermitian root, the asymptotic character of the strong-coupling series, the dual being a set and not a
+     group. -->
 
 #### The Postulate and the Ledger
 
@@ -780,7 +786,7 @@
      not a category: of its sixteen, ten are here — the two ladder articles and seven of the objects in this
      section, plus the renormalization group in *The Euclidean Reading, the Anomaly and the Index* below — and six
      sit in the band of their carrier. The hub says where each one went. **The section's own count is
-     twenty-four**, and the sixteen are an import list and not a census of the section: an article that is not one
+     twenty-six**, and the sixteen are an import list and not a census of the section: an article that is not one
      of the sixteen is a provider of the ladder or the objects, and the hub's being a list of sixteen says nothing
      about how many articles the section has. Nothing here is derived from the algebra, and the section states the import
      rather than concealing it; what the algebra does supply is the direction of every promotion, and that is the
@@ -836,8 +842,9 @@
      the total-derivative argument applied to the invariance of the measure; the S-matrix, with the two notions of
      unitary the algebra admits; the LSZ reduction, with amputation as the inverse mass-shell operator; and the
      spin–statistics theorem, which is the one place where the choice of bracket is itself the content. **The list
-     is eight and not nine**: a two-dimensional equivalence is not an object every later computation uses, and
-     bosonization is filed here as a neighbour and not as a member — a two-dimensional equivalence is not an object every later computation uses, so it is listed after the eight as the construction that cuts across two rungs instead of sitting at one. The section is a list of
+     is eight and not nine**: bosonization was listed here as a neighbour and not as a member, and it now stands with
+     the reductions, where its subject lives — a two-dimensional equivalence between two models is not an object every
+     later computation uses. The section is a list of
      imports, each with its residue stated. -->
 
 <a href="articles_physics/the-wick-theorem-in-biquaternionic-form.html">The Wick Theorem in Biquaternionic Form</a>
@@ -863,9 +870,6 @@
 
 <a href="articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html">The Spin–Statistics Theorem in Biquaternionic Form</a>
 <!-- the theorem and its ingredients; spin as a representation of $SU(2)$; the sign of the two-pi rotation; the algebra's own one fermionic mode; microcausality and the equal-time brackets; the energy and the norm; the four quantizations. -->
-
-<a href="articles_physics/bosonization-in-biquaternionic-form.html">Bosonization in Two Dimensions in Biquaternionic Form</a>
-<!-- the cross-cutting construction, and the section's second entry: a two-dimensional equivalence that sits between two rungs — fermion against boson — and not at one of them. The two-dimensional arena and why it is a theorem about the current algebra; the abelian bosonization dictionary; the module–centre correspondence, the finding of the article: the fermionic side is one element of the algebra and the bosonic side is a central scalar, so the equivalence is a correspondence between the algebra on the element and the algebra generated by the exponential of a central field; the mass term as a right factor and the central phase as a shift of the boson field; the anomaly and the central-charge matching; vertex operators and the current algebra; the non-abelian case and the Wess–Zumino term; the gamma formulation. It stands here and not in *The Objects Built on the Ladder*, because it is not an object every computation uses and it is not a step of the chain. -->
 
 #### The Euclidean Reading, the Anomaly and the Index
 
@@ -1006,6 +1010,12 @@
      motion, and the commutation condition with its three tests, completeness, innocence and commutation with
      truncation. It closes on the limits: the singular kernel and the R_xi repair, the factorial growth with the toy
      series computed to a hundred orders, and the four classes of physics a large coupling hides. -->
+
+<a href="articles_physics/bosonization-in-biquaternionic-form.html">Bosonization in Two Dimensions in Biquaternionic Form</a>
+<!-- a two-dimensional equivalence between two models, and the reduction subsection's second entry: fermion against boson, and not a rung of either. The two-dimensional arena and why it is a theorem about the current algebra; the abelian bosonization dictionary; the module–centre correspondence, the finding of the article: the fermionic side is one element of the algebra and the bosonic side is a central scalar, so the equivalence is a correspondence between the algebra on the element and the algebra generated by the exponential of a central field; the mass term as a right factor and the central phase as a shift of the boson field; the anomaly and the central-charge matching; vertex operators and the current algebra; the non-abelian case and the Wess–Zumino term; the gamma formulation. It stands with the reductions and not among the objects every computation uses, because it is an exact equivalence between two models — the dictionary's largest instance — and not an instrument. -->
+
+
+
 ## Biquaternion Universe Fluid Physics and Thermodynamics
 
 <!-- the two consequences of a Lagrangian that the field chain does not need, stated once at no particular group. The
@@ -2592,7 +2602,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 ### The Complete Lagrangian Density of the Standard Model
 
-<a href="articles_physics/the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters</a>
+<a href="articles_physics/the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters</a>
 <!-- the numbered table, rows $1$ to $47$, with the two Proca rows as $48$ and $49$; the four counting
 rules; and then the complete broken-phase Lagrangian, written once as one equation of eight lines with
 every one of the forty-nine rows labelled on the equation by its number, so that the count can be made by

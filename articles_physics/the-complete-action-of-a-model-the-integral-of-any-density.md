@@ -284,7 +284,7 @@ and the sum is formal: each term is a higher-dimension operator with a coefficie
 
 **The same integral, two densities, and the counts that differ because the models differ.**
 
-**The Standard Model.** With $\mathcal L^{(4)}_{\mathrm{SM}}$ the broken-phase density of [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html),
+**The Standard Model.** With $\mathcal L^{(4)}_{\mathrm{SM}}$ the broken-phase density of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html),
 
 $$
 S_{\mathrm{SM}}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)}_{\mathrm{SM}},
@@ -355,7 +355,7 @@ $$
 - [The Lagrangian of a Model](the-lagrangian-of-a-model-four-declarations-fix-one-density.html) — the density's four declarations, the shape every density has, and the Euler–Lagrange equation whose surface term §*What the Integral Adds* repeats.
 - [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) — which pairing the density is written on, and why the integral receives a real scalar and never an element.
 - [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html) and [The Complete Action of the Primordial Model](the-complete-action-of-the-primordial-model-the-integral-of-the-density.html) — the two instances worked through in full, each with its own rows and its own five checks.
-- [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) and [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) — the two densities this article integrates.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) and [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) — the two densities this article integrates.
 - [The Three Scales](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html) — the two constants of the display and the third, $k_B$, which belongs to the thermal weight.
 - [The Limits of the Expansion](integrating-out-and-matching-from-one-effective-field-theory-to-another.html) — why the tower above the truncation is asymptotic and what that means for its integral.
 - [Minimal Coupling and the Total Action with the Standard Model](minimal-coupling-and-the-total-action-with-the-standard-model.html) — the same integral with $\sqrt{|g|}$ in the measure.

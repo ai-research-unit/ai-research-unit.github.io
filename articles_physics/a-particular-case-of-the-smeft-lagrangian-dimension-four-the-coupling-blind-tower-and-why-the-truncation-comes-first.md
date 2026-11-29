@@ -200,7 +200,7 @@ So the chain is $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\m
 ## Further Reading
 
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The middle arrow, its ray, and the row-by-row arithmetic.
-- [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). $\mathcal L^{(4)}$ written once, with every row numbered.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). $\mathcal L^{(4)}$ written once, with every row numbered.
 - [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html). The fourth condition, which is the truncation.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The leading arrow, and the statement that the category is written at its leading order.
 - [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html). The trichotomy $10+1+8$ that the seventeen-to-ten count uses.

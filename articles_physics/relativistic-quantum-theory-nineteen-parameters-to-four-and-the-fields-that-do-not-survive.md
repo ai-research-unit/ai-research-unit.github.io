@@ -41,7 +41,7 @@ $$
 
 ## The Rows: Five Kept, Three Borrowed, Forty-One Absent
 
-**The ledger begins from [the census](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html), which is the arbiter: a row that is not in its table is not a piece of the display.** The category's three blocks draw on it as follows.
+**The ledger begins from [the census](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html), which is the arbiter: a row that is not in its table is not a piece of the display.** The category's three blocks draw on it as follows.
 
 **The spin-$\tfrac12$ block, which is the only one that draws four rows.**
 
@@ -250,7 +250,7 @@ The error bar is the measurement's and not a ratio's, and it is accompanied by a
 ## Further Reading
 
 - [Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian](relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html). The category's own account of its placement: the four quadrants and the two parents.
-- [The Census in One Display](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The forty-nine rows this ledger is counted against, and the rule that a row not in it is not a piece.
+- [The Census in One Display](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The forty-nine rows this ledger is counted against, and the rule that a row not in it is not a piece.
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The first specialisation, and the Proca mass that becomes free.
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The second specialisation, whose twenty rows this ledger reads one species at a time.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). The six coordinates, and the second axis that de-gauging introduced.

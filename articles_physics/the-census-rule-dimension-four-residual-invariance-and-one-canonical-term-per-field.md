@@ -126,6 +126,6 @@ The numbers differ because they count different objects, and each article of the
 
 - [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html). Why no fiftieth piece exists.
 - [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html). The forty-seven rows against their ancestors.
-- [The Complete Lagrangian Density of the Standard Model](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The numbered table.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The numbered table.
 - [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html). The eighteen and the nineteenth.
 - [The Audit](the-audit-every-constant-against-every-piece.html). The rows against the numbers that fix them.
