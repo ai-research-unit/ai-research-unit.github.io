@@ -24,7 +24,7 @@ $$
 
 **The superscript.** $\mathcal L_{\mathrm{SM}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its dimension is an energy per volume.
 
-**The brackets.** $[X]$ denotes the dimension of $X$; $S[\phi]$ denotes the functional evaluated on the configuration $\phi$. The two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.
+**The brackets.** The bracket is read from what stands inside it: $[S]$ is the dimension of the action, $[d^{4}x]$ the dimension of the measure, and $[X]$ the dimension of a generic quantity $X$. The same bracket over a field is a functional, $S[\tilde{Ξ}]$, and the field is the generic field of the corpus, $\tilde{Ξ}$ for an algebra-valued one; the two uses are distinguished by what stands inside the brackets, and the article keeps both because both are needed.
 
 **The region.** $S$ is written over a region $\Omega$ with boundary $\partial\Omega$. When the region is all of spacetime the boundary terms are assumed to fall off; when it is finite they are kept, and §*Boundary Terms, the Theta Angle and the Zero of the Action* says what they do.
 
@@ -54,15 +54,15 @@ $$
 +\frac{M_Z^2}{v}h\,Z_\mu Z_\mu
 +\frac{M_W^2}{v^2}h^2W_{+,\mu} W^{-\mu}
 +\frac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\[3pt]
-&{}+\sum_{f}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f
--\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f
--\sum_{f}\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f\\[3pt]
+&{}+\sum_{f}\bar{\tilde{Ξ}}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde{Ξ}_f
+-\sum_{f}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
+-\sum_{f}\frac{m_f}{v}h\,\bar{\tilde{Ξ}}_f\tilde{Ξ}_f\\[3pt]
 &{}-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq
--e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi\\[3pt]
+-e\,\bar{\tilde{Ξ}}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde{Ξ}\\[3pt]
 &{}-\frac{g}{\sqrt2}\,\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L
 -\frac{g}{\sqrt2}\,\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L
 +\mathrm{h.c.}\\[3pt]
-&{}-\frac{g}{\cos\theta_W}\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde\Xi .
+&{}-\frac{g}{\cos\theta_W}\,\bar{\tilde{Ξ}}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde{Ξ} .
 \end{aligned}
 $$
 
@@ -130,7 +130,7 @@ The ratio is written twice because the two writings are the same number: $2\pi S
 **The exponent, and the only place the constant is needed.** The path integral weights a configuration by
 
 $$
-Z=\int\mathcal D\phi\;e^{2\pi iS[\phi]/h}=\int\mathcal D\phi\;e^{iS[\phi]/(h/2\pi)},
+Z=\int\mathcal D\tilde{Ξ}\;e^{2\pi iS[\tilde{Ξ}]/h}=\int\mathcal D\tilde{Ξ}\;e^{iS[\tilde{Ξ}]/(h/2\pi)},
 $$
 
 and the exponent must be a pure number. That is the operational content of $[S]=[h]$: the ratio $2\pi S/h$ is an angle measured in radians, and a large action is a rapidly oscillating phase. The classical limit is the stationary-phase limit, in which the dominant configurations satisfy
@@ -154,9 +154,9 @@ so the classical equations of motion are the stationarity conditions of the inte
 **A variational principle.** The equations of motion are the stationarity conditions of $S$ under variations that vanish on the boundary:
 
 $$
-\frac{\delta S}{\delta\phi(x)}
-=\frac{\partial\mathcal L}{\partial\phi}
--\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi)}
+\frac{\delta S}{\delta\tilde{Ξ}(x)}
+=\frac{\partial\mathcal L}{\partial\tilde{Ξ}}
+-\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\tilde{Ξ})}
 =0 .
 $$
 
@@ -278,6 +278,7 @@ $$
 | $S$ | the action, the integral of the density over a region $\Omega$ |
 | $S_{\mathrm{SM}}$ | the action of the dimension-four truncation, in unitary gauge |
 | $S_{\mathrm{SMEFT}}$ | the effective action, the integral of the density plus the tower |
+| $\tilde{Ξ}$ | the generic field, the algebra-valued configuration the action is evaluated on; $S[\tilde{Ξ}]$ is the functional |
 | $\mathcal L_{\mathrm{SM}}^{(4)}$ | the broken-phase density, dimension $ML^{-1}T^{-2}$ |
 | $d^{4}x$ | the flat spacetime measure, $dt\,d^{3}x$, dimension $L^{3}T$ |
 | $\Omega$, $\partial\Omega$ | the integration region and its boundary |
