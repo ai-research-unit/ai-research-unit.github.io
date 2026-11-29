@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Broken Vacuum: The Matrix Direction $iD$, the Negative Minimum and the Classical Source — Biquaternion Universe</title>
+  <meta name="description" content="The domain. This article is a statement of the phase below, where the primordial scalar has taken a value and the Standard Model&#x27;s Higgs doublet has taken…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-broken-vacuum-the-matrix-direction-math0-the-negative-minimum-and-the-classical-source"><strong>The Broken Vacuum: The Matrix Direction $iD$, the Negative Minimum and the Classical Source</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The domain.</strong> This article is a statement of the phase below $M_{\mathrm{VR}}$, where the primordial scalar $\Xi$ has taken a value and the Standard Model's Higgs doublet has taken a value. <strong>The two condensations are different objects at different scales, and both are broken vacua with a negative minimum.</strong> The article's centre is the first, because the first is the matrix and the direction the title asks for; the second is the Standard Model continuation and is stated beside it.</p>
+<p><strong>The question.</strong> What is the broken vacuum, what matrix is it, what direction does it have, why is its minimum negative, what stress does it carry, and what does it source?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\langle\Xi\rangle=vD,\qquad D=\operatorname{diag}(-3,1,1,1),\qquad
+iD=\operatorname{diag}(-3i,i,i,i),\qquad V_{\min}&lt;0 ;\;}
+$$</p>
+<p>$$
+\boxed{\;\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}\neq0,\qquad
+\Theta_{00}=V_{\min}&lt;0,\qquad
+\Theta_{\imath\imath}=-V_{\min}&gt;0,\qquad
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=-4V_{\min}&gt;0 .\;}
+$$</p>
+<p><strong>In the standard notation the second box reads $\Theta_{\mu\nu}=-V_{\min}\eta_{\mu\nu}\neq0$, with $\Theta_{00}=V_{\min}$ and $\Theta_{ii}=-V_{\min}$; the corpus writes $\imath\jmath$ for $\mu\nu$.</strong></p>
+<p><strong>The broken vacuum carries a classical source.</strong> The stress is proportional to the metric, its proportionality constant is the depth of the potential, and the depth is negative. <strong>This is the sharp difference from the primordial vacuum, and it is not the trace anomaly against the potential.</strong> The primordial vacuum has no classical source at all; the broken vacuum has one. <strong>The row of the ledger that says so is the row this article restores to the centre.</strong></p>
+<p><strong>What this article establishes.</strong> That the vacuum matrix is $vD$ with $D=\operatorname{diag}(-3,1,1,1)$ and the direction $iD=\operatorname{diag}(-3i,i,i,i)$; that the direction is forced by the lepton-line declaration and the trace condition up to scale; that the minimum has $V_{\min}&lt;0$ in the branch $\lambda_{1}&lt;0$, $\mu_{2}^{2}&gt;0$; that the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8$; that the stress at either minimum is $-V_{\min}\eta_{\imath\jmath}$, with $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}$; that the direction is in the spectrum and not in the background stress; and that the classical source, not the anomaly, is what the broken vacuum has and the primordial vacuum lacks.</p>
+<p><strong>What this article does not establish.</strong> It does not derive the potential, does not fix $v_{C}$ or $v$, and does not solve the cosmological-constant problem. <strong>It states what the broken vacuum is and what it sources, and it keeps the matrix of the vacuum apart from the matrix of the stress.</strong></p>
+<p><strong>Where the rest is.</strong> The breaking is <a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model</a>; the direction's frame is <a href="the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame</a>; the potential and its branch are <a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>; the scalar content is <a href="the-scalar-content-one-matrix-and-ten-survivors.html">The Scalar Content</a>; the Higgs minimum is <a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking</a>; the dictionary is <a href="matter-into-the-frame-the-variation-that-defines-the-source.html">Matter Into the Frame</a>; and the phase with no classical source is <a href="the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html">The Primordial Vacuum</a>.</p>
+<h2 id="two-condensations-one-broken-vacuum">Two Condensations, One Broken Vacuum</h2>
+<p><strong>The restructuring has two operations, and the vacuum has two condensations.</strong> The first operation is the breaking of $\mathrm{SU}(4)$ by the matrix $\Xi$ at $M_{\mathrm{VR}}$; the second is the arrival of the weak factors through the doublet index. <strong>The first condensation is the matrix $vD$; the second is the Standard Model Higgs doublet $H$ at the scale $v$.</strong> They are not the same field and they are not the same vacuum.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>scale</th>
+<th>field</th>
+<th>vacuum</th>
+<th>direction</th>
+<th>depth</th>
+<th>stress</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>$\Xi$, Hermitian $4\times4$</td>
+<td>$vD$ (array), $v_{C}D$ (physical)</td>
+<td>$iD=\operatorname{diag}(-3i,i,i,i)$</td>
+<td>$V_{\min}^{(\Xi)}=-\mu_{\Phi}^{4}/(4c)$</td>
+<td>$-V_{\min}^{(\Xi)}\eta_{\imath\jmath}$</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>$H$, complex doublet</td>
+<td>$(0,v/\sqrt2)^{\mathsf T}$</td>
+<td>the neutral component</td>
+<td>$V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8$</td>
+<td>$-V_{\min}^{(H)}\eta_{\imath\jmath}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The matrix is the first field's, and the doublet is not a component of it.</strong> $\Xi$ is a Hermitian $4\times4$ in $\mathbf{15}\oplus\mathbf1$; $H$ is a doublet of the weak factors and cannot be a component of a matrix on the triplet. <a href="the-scalar-content-one-matrix-and-ten-survivors.html">The Scalar Content</a> states the separation, and the corpus's weak sector is built on it. <strong>So the phrase "the matrix direction" belongs to $\Xi$ and not to $H$</strong>, and a reader who looks for the matrix in the doublet will not find one.</p>
+<p><strong>The two magnitudes are one vacuum in two normalisations.</strong> $v$ is the array-level magnitude of $\Xi_{0}=vD$; $v_{C}$ is the same condensate in the normalisation where the leptoquark mass is $M_{X}^{2}=16g_{4}^{2}v_{C}^{2}$, and the two are related by $v_{C}=\sqrt2\,v/g_{4}$. <strong>The direction is the same in both; only the number in front of it changes.</strong> <a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring</a> carries the conversion.</p>
+<p><strong>Both condensations are broken vacua, and both carry a classical stress.</strong> The matrix condensation is the one that switches the classical source on at $M_{\mathrm{VR}}$; the doublet condensation adds a second classical term at $v$. <strong>The ledger's below-VR column uses the Higgs minimum as its representative; the matrix minimum is the same kind of term at the higher scale.</strong> The article treats the matrix first and returns to the doublet in §<em>The Stress of the Broken Vacuum</em>.</p>
+<p><strong>What the doublet does that the matrix cannot.</strong> It carries the weak index, so its vacuum breaks $\mathrm{SU}(2)_{L}\times\mathrm{U}(1)_{Y}$ to $\mathrm{U}(1)_{\mathrm{em}}$ and gives $W$ and $Z$ their masses. <strong>The matrix vacuum $vD$ carries no weak index</strong>, so it cannot do that; the weak index sits on the doublet, and the doublet is the field that uses it. <strong>The two condensations are one story with two stages, and the matrix stage is the one with the direction $iD$.</strong></p>
+<h2 id="the-direction-the-lepton-line-and-the-trace-condition">The Direction: The Lepton Line and the Trace Condition</h2>
+<p><strong>The vacuum is a diagonal matrix, and the trace condition fixes it up to scale.</strong> Write</p>
+<p>$$
+D=\operatorname{diag}(\ell,q,q,q)
+$$</p>
+<p>in the basis $(e_t,e_x,e_y,e_z)$. The algebra is $\mathfrak{su}(4)$, so the trace vanishes:</p>
+<p>$$
+\ell+3q=0 .
+$$</p>
+<p><strong>One equation, four unknowns, and the solution is a line.</strong> Set $q=1$; then $\ell=-3$, and</p>
+<p>$$
+D=\operatorname{diag}(-3,1,1,1),\qquad
+iD=\operatorname{diag}(-3i,i,i,i).
+$$</p>
+<p><strong>The direction is the lepton line, and it is not a free choice.</strong> The model's one load-bearing declaration is the split</p>
+<p>$$
+\mathbf4=\mathbf1\oplus\mathbf3=\mathbb C e_t\oplus\operatorname{span}\{e_x,e_y,e_z\},
+$$</p>
+<p><strong>with $e_t$ the lepton and the other three the spatial lines.</strong> The scalar carries one $\mathrm{SU}(4)$ index, so its value is a vector in the carrier; the declaration says which of the four directions is available: <strong>the one that is not a spatial line.</strong> With $q$ fixed, the corner is forced, and the four in $32=2\cdot4^{2}$ is exactly $q-\ell=1-(-3)$, the one departure from a multiple of the identity that a trace-free diagonal direction can have.</p>
+<p><strong>The direction is the sum of the three frame directions, not a member of the frame.</strong> Above $M_{\mathrm{VR}}$ the three diagonals are declared symmetric in the three vector units,</p>
+<p>$$
+T_x=i\bigl(E_{xx}-E_{tt}\bigr),\qquad
+T_y=i\bigl(E_{yy}-E_{tt}\bigr),\qquad
+T_z=i\bigl(E_{zz}-E_{tt}\bigr),
+$$</p>
+<p><strong>and none of them is the vacuum.</strong> The vacuum is their sum,</p>
+<p>$$
+iD=T_x+T_y+T_z=\operatorname{diag}(-3i,i,i,i),
+$$</p>
+<p><strong>with the coefficient of each equal to one.</strong> This is why the lepton line can appear at the restructuring without having been named above it, and why the corpus no longer needs a corner array to hold $B'$: $B'$ is the sum. <a href="the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame</a> proves why the eight cannot repeat the construction, and why the fourth line is what makes it possible here.</p>
+<p><strong>The magnitude is free and the direction is not.</strong> Any multiple of $D$ gives the same breaking. <strong>So the condensate contributes one dimensionful number, its magnitude $v$, and one discrete choice, the sign, which changes nothing because every mass is quadratic in $D$.</strong> The direction is fixed by the declaration and the trace; the magnitude is a parameter; the sign is unobservable.</p>
+<p><strong>The direction is an internal direction, not a spacetime direction.</strong> It is a direction in the carrier of $\mathrm{SU}(4)$, and it is the same at every point of spacetime. <strong>It is not a vector field and it does not point anywhere in space.</strong> The stress that the vacuum carries is proportional to the spacetime metric; the direction $iD$ is in the internal matrix. <strong>The two directions live in different spaces, and the article keeps them apart.</strong></p>
+<p><strong>The spectrum is the direction made visible.</strong> For an array $X$ in the fifteen,</p>
+<p>$$
+\operatorname{ad}(iD)(X)=[iD,X],
+$$</p>
+<p>and the spectrum is</p>
+<p>$$
+0^{9}\oplus(-4i)^{3}\oplus(+4i)^{3},\qquad 15=9+3+3 .
+$$</p>
+<p><strong>The kernel is nine-dimensional and is exactly $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$; the $\pm4i$ eigenspace is the leptoquark sextet $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ with $Q=\pm\tfrac23$.</strong> The six acquire $M^{2}=32v^{2}=2(1-(-3))^{2}v^{2}$ each, equivalently $M_{X}^{2}=16g_{4}^{2}v_{C}^{2}$; the nine stay massless. <strong>The rank does not move, $3\to3$.</strong> <a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring</a> carries the derivation and the mass matrix.</p>
+<p><strong>The direction is not a gauge choice.</strong> A basis change can diagonalise $D$, but it cannot remove the eigenvalue pattern: the trace is zero and the trace of the square is $12$, and the pattern $(-3,1,1,1)$ is the invariant statement that one line is distinguished and three are equal. <strong>A gauge choice would move the direction without moving the spectrum; this direction is the vacuum, so it moves the spectrum and is not a gauge choice.</strong> The basis is a choice; the direction is the vacuum.</p>
+<h2 id="the-matrix-and-the-minimum">The Matrix and the Minimum</h2>
+<p><strong>The sign flip is the event.</strong> Above $M_{\mathrm{VR}}$ the quadratic coefficient of the potential is positive and the minimum is at $\Xi=0$; at $M_{\mathrm{VR}}$ the coefficient crosses zero and becomes negative, the origin becomes a maximum, and the minimum moves to a nonzero matrix. <strong>The potential's quadratic term below VR is</strong></p>
+<p>$$
+-\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2},
+\qquad \mu_{\Phi}^{2}&gt;0,\ \mu_{2}^{2}&gt;0,
+$$</p>
+<p><strong>and the quartic is the same four-coefficient quartic as above VR.</strong> On the traceless hyperplane the quartic is $\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$; at fixed $X=\operatorname{tr}\Xi^{2}$ its coefficient is</p>
+<p>$$
+c=\frac{7}{12}\lambda_{1}+\lambda_{2},
+$$</p>
+<p><strong>because the declared shape $D$ maximises $\operatorname{tr}\Xi^{4}$ at fixed $\operatorname{tr}\Xi^{2}$</strong>, and the maximum is $\tfrac{7}{12}X^{2}$. <strong>The branch that makes $D$ the minimum is $\lambda_{1}&lt;0$ with $\mu_{2}^{2}&gt;0$</strong>, and the depth is</p>
+<p>$$
+\boxed{\;V_{\min}^{(\Xi)}=-\frac{\mu_{\Phi}^{4}}{4c},\qquad c=\frac{7}{12}\lambda_{1}+\lambda_{2}&gt;0 .\;}
+$$</p>
+<p><strong>The depth is negative because the potential is quartic and the quadratic term is negative.</strong> The minimum is a minimum, not a saddle: on the traceless slice the quartic is positive on the cone $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$, and the quadratic is negative in every direction. <strong>The matrix $D$ is the shape the negative $\lambda_{1}$ selects; the magnitude $v_{C}$ is fixed by the stationarity condition and is a ratio of the quadratic and quartic parameters.</strong> The potential does not fix the scale; the matching does.</p>
+<p><strong>The Standard Model Higgs minimum has the same sign and a different formula.</strong></p>
+<p>$$
+V(H)=-\mu^{2}H^{\dagger}H+\lambda_{H}\bigl(H^{\dagger}H\bigr)^{2},
+\qquad
+v^{2}=\frac{\mu^{2}}{\lambda_{H}},
+$$</p>
+<p>$$
+\boxed{\;V_{\min}^{(H)}=-\frac{\mu^{4}}{4\lambda_{H}}=-\frac{\lambda_{H}v^{4}}{4}=-\frac{M_{H}^{2}v^{2}}{8}\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}} .\;}
+$$</p>
+<p><strong>The symbol $\lambda_{H}$ is the corpus's $\digamma_{\mathrm{qtc}}$ in <a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking</a> and $\varpi_{\mathrm{cpl}}$ in <a href="the-lagrangian-and-the-higgs-field.html">The Lagrangian and the Higgs Field</a>; the number is the same and the letter is the article's.</strong> The minimum is a three-sphere of radius $v/\sqrt2$, the vacuum is one point of it, and the depth is the same $-\mu^{4}/(4\lambda)$ shape as the matrix minimum.</p>
+<p><strong>Two minima, two scales, one sign.</strong> The matrix minimum is at $M_{\mathrm{VR}}$ and its depth is $-\mu_{\Phi}^{4}/(4c)$; the Higgs minimum is at $v$ and its depth is $-M_{H}^{2}v^{2}/8$. <strong>Both are negative, both are minima, and both are classical.</strong> The sign flip of the quadratic coefficient is the event that makes the first nonzero; the electroweak breaking makes the second. <strong>The vacuum's classical source is switched on at $M_{\mathrm{VR}}$ and added to at $v$.</strong></p>
+<p><strong>The depth is one number and the matrix is a matrix.</strong> The potential is a function of the matrix; the minimum is a matrix $vD$; the depth is the value of the function at that matrix. <strong>The direction and the magnitude are independent: the direction is fixed by the declaration and the trace, the magnitude by the stationarity condition, the depth by both.</strong> A reader who keeps only the depth has kept the source and lost the direction; a reader who keeps only the direction has kept the spectrum and lost the source. <strong>The article keeps both.</strong></p>
+<h2 id="the-stress-of-the-broken-vacuum">The Stress of the Broken Vacuum</h2>
+<p><strong>The dictionary is the same one, and at the vacuum the derivatives vanish.</strong> For a scalar with a potential,</p>
+<p>$$
+\Theta_{\imath\jmath}=\partial_{\imath}\xi\,\partial_{\jmath}\xi+g_{\imath\jmath}\mathcal L,
+\qquad
+\mathcal L=\tfrac12\dot\xi^{2}-V(\xi)
+$$</p>
+<p><strong>in the orthonormal frame, and at the vacuum $\partial_{\imath}\xi=0$, so</strong></p>
+<p>$$
+\Theta_{\imath\jmath}=g_{\imath\jmath}\mathcal L_{\mathrm{vac}}
+=-V_{\min}g_{\imath\jmath}.
+$$</p>
+<p><strong>The stress is proportional to the metric, and the proportionality constant is the depth.</strong> Since $V_{\min}&lt;0$, the coefficient $-V_{\min}$ is positive; the tensor is nonzero. <strong>In components, with $g_{\imath\jmath}=\eta_{\imath\jmath}=\operatorname{diag}(-1,1,1,1)$,</strong></p>
+<p>$$
+\Theta_{00}=V_{\min}&lt;0,\qquad
+\Theta_{\imath\imath}=-V_{\min}&gt;0,
+$$</p>
+<p>$$
+\rho\equiv\Theta_{00}=V_{\min},\qquad
+p\equiv\Theta_{\imath\imath}=-V_{\min},\qquad
+w\equiv\frac{p}{\rho}=-1 .
+$$</p>
+<p><strong>The energy density is negative, the pressure is positive, and the equation of state is the cosmological-constant one.</strong> The stress is a negative cosmological constant: it is isotropic, it is Lorentz-invariant, and its magnitude is the depth of the potential. <strong>The trace is</strong></p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}
+=-\Theta_{00}+\sum_{k}\Theta_{kk}
+=-V_{\min}+3(-V_{\min})
+=-4V_{\min}&gt;0 .
+$$</p>
+<p><strong>The trace is positive because the energy density is negative and the pressure is positive; the sign is the sign of a negative vacuum energy, not a sign error.</strong> The same algebra in the primordial phase gives zero, because $V(0)=0$; the difference is the depth.</p>
+<p><strong>The matrix scalar's stress has the same vacuum form.</strong> For $\Xi$,</p>
+<p>$$
+\Theta_{\imath\jmath}=\operatorname{tr}\bigl(D_{\imath}\Xi\,D_{\jmath}\Xi\bigr)+g_{\imath\jmath}\mathcal L_{\Xi},
+\qquad
+\mathcal L_{\Xi}=-\operatorname{tr}\bigl(D_{\imath}\Xi\,D^{\imath}\Xi\bigr)-V(\Xi),
+$$</p>
+<p><strong>and at the vacuum the gradient is zero and the Lagrangian is $-V_{\min}^{(\Xi)}$.</strong> So</p>
+<p>$$
+\Theta_{\imath\jmath}^{(\Xi)}=-V_{\min}^{(\Xi)}\eta_{\imath\jmath},
+$$</p>
+<p><strong>with the same components and the same $w=-1$.</strong> The Higgs doublet's stress is the same form with $V_{\min}^{(H)}$. <strong>The two condensations contribute two terms of the same kind at two scales.</strong></p>
+<p><strong>There are two matrices in this section, and they are not the same matrix.</strong> $\Xi$ is the internal $4\times4$ Hermitian order parameter, whose vacuum value is $vD$; $\Theta_{\imath\jmath}$ is the spacetime $4\times4$ stress, whose vacuum value is $-V_{\min}\eta_{\imath\jmath}$. <strong>The first has a direction $iD$; the second is proportional to the metric and has no internal direction at all.</strong> A reader who identifies the two matrices will look for the eigenvalue pattern $(-3,1,1,1)$ in the stress and will not find it. <strong>The stress sees the depth, not the direction.</strong></p>
+<h2 id="the-direction-is-in-the-spectrum-not-in-the-stress">The Direction Is in the Spectrum, Not in the Stress</h2>
+<p><strong>The background stress is isotropic, so the direction cannot be in it.</strong> A constant vacuum value has no gradient, and the stress is $g_{\imath\jmath}\mathcal L_{\mathrm{vac}}$; the metric is Lorentz-invariant and the internal direction is contracted away in $\mathcal L_{\mathrm{vac}}$. <strong>The direction $iD$ is invisible to the background stress.</strong> It is visible in the masses and in the fluctuations, and that is where the article reads it.</p>
+<p><strong>The masses are the direction's spectrum.</strong> The mass matrix is</p>
+<p>$$
+\bigl(M^{2}\bigr)_{XY}=2v^{2}\operatorname{tr}\bigl([iD,X]^{\dagger}[iD,Y]\bigr)\Big/\operatorname{tr}(X^{\dagger}Y),
+$$</p>
+<p><strong>diagonal in the plane basis because $\operatorname{ad}(iD)$ is diagonal in that basis:</strong></p>
+<p>$$
+M^{2}=\operatorname{diag}\bigl(\underbrace{32v^{2},\dots,32v^{2}}_{6},\underbrace{0,\dots,0}_{9}\bigr).
+$$</p>
+<p><strong>Nine massless directions and six at $32v^{2}$ is the direction's fingerprint.</strong> The nine are the centraliser $\mathfrak{u}(3)$; the six are the sextet. <strong>A different direction would give a different pattern, and the pattern is what the vacuum selects.</strong> The stress at the vacuum is the same for every direction with the same depth; the spectrum is not. <strong>The direction is in the spectrum.</strong></p>
+<p><strong>The fluctuations carry the direction too.</strong> A generic fluctuation $\delta\Xi$ around the vacuum has a gradient, and its stress is</p>
+<p>$$
+\delta\Theta_{\imath\jmath}=\operatorname{tr}\bigl(D_{\imath}\delta\Xi\,D_{\jmath}\delta\Xi\bigr)+g_{\imath\jmath}\delta\mathcal L,
+$$</p>
+<p><strong>which is not proportional to the metric and does carry the internal indices.</strong> The Goldstone modes are rotations of the vacuum and the radial mode is the depth's curvature; <strong>their stress is where the direction becomes a local object.</strong> The background stress is the depth; the fluctuation stress is the direction.</p>
+<p><strong>So "there is a matrix, do not forget its direction" has a precise answer.</strong> The matrix is $\Xi$, and its vacuum value is $vD$; the direction is $iD$; the stress is $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$. <strong>The matrix of the vacuum and the matrix of the stress are different matrices, and the direction belongs to the first.</strong> The article keeps them apart, and the ledger's row is about the second.</p>
+<h2 id="the-ledger-and-the-sharp-statement">The Ledger and the Sharp Statement</h2>
+<p><strong>The comparison is a table, and one row in it is the sharp one.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Standard Model below VR</th>
+<th>primordial above VR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>vacuum matrix</td>
+<td>$vD$ (matrix); $(0,v/\sqrt2)^{\mathsf T}$ (doublet)</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>$iD=\operatorname{diag}(-3i,i,i,i)$</td>
+<td>none selected</td>
+</tr>
+<tr>
+<td>potential at the vacuum</td>
+<td>$V_{\min}&lt;0$</td>
+<td>$V(0)=0$</td>
+</tr>
+<tr>
+<td>classical vacuum energy</td>
+<td>$V_{\min}&lt;0$</td>
+<td>$0$ exactly</td>
+</tr>
+<tr>
+<td><strong>classical vacuum stress</strong></td>
+<td>$-V_{\min}\eta_{\imath\jmath}\neq0$</td>
+<td>$\mathbf{0}$ <strong>identically</strong></td>
+</tr>
+<tr>
+<td>classical trace at the vacuum</td>
+<td>$-4V_{\min}&gt;0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>quantum trace at nonzero $F$</td>
+<td>QCD anomaly, $0.56$ at a GeV</td>
+<td>$\mathrm{SU}(4)$ anomaly, $0.080$</td>
+</tr>
+<tr>
+<td>source at the vacuum</td>
+<td>classical $+$ quantum</td>
+<td>purely quantum</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The row in bold is the sharp statement, and the article's title is its two halves.</strong> Below VR the classical vacuum stress is nonzero; above VR it is zero identically. <strong>The broken vacuum carries a classical source and the primordial vacuum carries none.</strong> That is the difference the ledger had right.</p>
+<p><strong>The prose that says the phases "have different gravitating objects" is weaker than the row, and it is easy to read wrongly.</strong> Read as <em>QCD anomaly against potential</em>, it compares a quantum trace with a classical potential. <strong>Both phases have an anomaly; both have a potential; and the anomaly is not a vacuum source in either, because it is proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and $F=0$ at the perturbative vacuum.</strong> The anomaly coefficients differ, $0.56$ against $0.080$, but the difference is a difference of quantum traces in matter, not a difference of vacuum sources. <strong>The row says something else: the broken vacuum carries a classical stress and the primordial vacuum carries none.</strong></p>
+<p><strong>The row labelled "classical trace on shell" in the companion table is the one label that needs correcting.</strong> It puts the QCD anomaly in the below-VR column and calls the row classical. <strong>The anomaly is quantum.</strong> The classical trace below VR at the vacuum is $-4V_{\min}$; the anomaly is an additional quantum term, and on a configuration with $F=0$ it vanishes. <strong>The row that carries the phase distinction is the vacuum-stress row, not the trace-on-shell row.</strong> The correction is small in the table and large in the reading: it moves the sharp statement from the trace to the stress, where it belongs.</p>
+<p><strong>The sign of the row is bookkeeping and the nonzero is the statement.</strong> The companion table writes the broken row as $\eta_{\imath\jmath}V_{\min}$. With $\Theta_{\imath\jmath}=\eta_{\imath\jmath}\mathcal L$ and $\mathcal L_{\mathrm{vac}}=-V_{\min}$, the tensor is $-\eta_{\imath\jmath}V_{\min}$; since $V_{\min}&lt;0$, the coefficient is positive, $\Theta_{00}=V_{\min}$ is negative, and $\Theta_{\imath\imath}=-V_{\min}$ is positive. <strong>The row is right about the nonzero; the component signs are the ones above.</strong></p>
+<p><strong>The source at the vacuum is the sum of a classical term and a quantum term below VR, and only a quantum term above.</strong> Below VR the classical term is the depth of the potential, negative and definite; the quantum term is the zero-point sum, cutoff-dependent and positive, plus the anomaly at nonzero $F$. <strong>Above VR the classical term is zero and the quantum term is the zero-point sum.</strong> The phase difference is categorical, and it is the presence of the classical term.</p>
+<h2 id="what-the-classical-source-does-and-does-not-do">What the Classical Source Does and Does Not Do</h2>
+<p><strong>It does source gravity.</strong> A nonzero $\Theta_{\imath\jmath}$ on the right-hand side of the frame equation is a source; the vacuum is not empty of stress. <strong>The source is isotropic and negative in energy, positive in pressure, and of the cosmological-constant type.</strong></p>
+<p><strong>It does not solve the cosmological-constant problem.</strong> The classical term is negative and huge; the zero-point sum is cutoff-dependent and its sign is by species; the measured vacuum energy is positive and tiny. <strong>The classical term shifts the problem, it does not cancel it.</strong> The corpus's numbers make the size plain:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution below VR</th>
+<th>sign</th>
+<th>magnitude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical Higgs depth</td>
+<td>negative</td>
+<td>$2.5\times10^{45}\ \mathrm{J\,m^{-3}}$</td>
+</tr>
+<tr>
+<td>zero-point sum</td>
+<td>by species</td>
+<td>cutoff-dependent, $\Lambda_{\mathrm{cut}}^{4}/(16\pi^{2}\hbar^{3}c^{3})$ per boson, opposite per fermion</td>
+</tr>
+<tr>
+<td>QCD anomaly at nonzero $F$</td>
+<td>quantum</td>
+<td>not computed at the vacuum</td>
+</tr>
+<tr>
+<td>measured vacuum energy</td>
+<td>positive</td>
+<td>$5.3\times10^{-10}\ \mathrm{J\,m^{-3}}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first two rows are the problem, and the third is not computed at the vacuum.</strong> The classical depth is fifty-five orders of magnitude above the measured value and has the wrong sign; the zero-point sum depends on the cutoff and its sign is by species; the anomaly is a quantum trace in matter, and at $F=0$ it vanishes. <strong>Nothing in the model cancels the first against the second.</strong> <a href="cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html">Cosmology in the Biquaternion Framework</a> records the logical status of $\Lambda$ and why neither reading makes it a prediction.</p>
+<p><strong>It does not mean the vacuum energy is the Higgs depth alone.</strong> The classical term is one term; the zero-point sum and the anomaly are others. <strong>The total is the sum, and the sum is not measured.</strong></p>
+<p><strong>It does not mean the direction is observable in the background stress.</strong> The stress is proportional to the metric; the direction is in the spectrum. <strong>A measurement of the background stress sees the depth and not the direction; a measurement of the masses sees the direction.</strong></p>
+<p><strong>It does not mean the broken vacuum is stable.</strong> The electroweak vacuum can decay; <a href="the-landau-pole-triviality-and-vacuum-stability.html">The Landau Pole, Triviality and Vacuum Stability</a> states the bounds. <strong>The classical stress is a source statement, not a stability statement.</strong></p>
+<p><strong>It does not mean the two condensations are one.</strong> The matrix $\Xi$ at $M_{\mathrm{VR}}$ and the doublet $H$ at $v$ are different fields with different vacua and different depths. <strong>They are two classical sources at two scales, and the article keeps them distinct.</strong></p>
+<h2 id="the-checks">The Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>claim</th>
+<th>check</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the vacuum shape</td>
+<td>$\ell+3q=0$ with $q=1$</td>
+<td>$D=\operatorname{diag}(-3,1,1,1)$</td>
+</tr>
+<tr>
+<td>the direction</td>
+<td>$T_x+T_y+T_z$</td>
+<td>$iD=\operatorname{diag}(-3i,i,i,i)$</td>
+</tr>
+<tr>
+<td>the adjoint spectrum</td>
+<td>$[iD,X]$ on the fifteen</td>
+<td>$0^{9}\oplus(\pm4i)^{3}$</td>
+</tr>
+<tr>
+<td>the kernel</td>
+<td>the centraliser of $iD$</td>
+<td>$\mathfrak{u}(3)$, dimension $9$</td>
+</tr>
+<tr>
+<td>the sextet</td>
+<td>the $\pm4i$ eigenspace</td>
+<td>$\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\tfrac23$</td>
+</tr>
+<tr>
+<td>the mass</td>
+<td>$2(1-(-3))^{2}v^{2}$</td>
+<td>$32v^{2}$</td>
+</tr>
+<tr>
+<td>the matrix depth</td>
+<td>$-\mu_{\Phi}^{4}/(4c)$</td>
+<td>$V_{\min}^{(\Xi)}&lt;0$</td>
+</tr>
+<tr>
+<td>the Higgs depth</td>
+<td>$-M_{H}^{2}v^{2}/8$</td>
+<td>$-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$</td>
+</tr>
+<tr>
+<td>the stress</td>
+<td>$-V_{\min}\eta_{\imath\jmath}$</td>
+<td>nonzero</td>
+</tr>
+<tr>
+<td>the components</td>
+<td>$\Theta_{00}=V_{\min}$, $\Theta_{\imath\imath}=-V_{\min}$</td>
+<td>$\rho&lt;0$, $p&gt;0$</td>
+</tr>
+<tr>
+<td>the equation of state</td>
+<td>$p/\rho$</td>
+<td>$-1$</td>
+</tr>
+<tr>
+<td>the trace</td>
+<td>$-4V_{\min}$</td>
+<td>positive</td>
+</tr>
+<tr>
+<td>the rank</td>
+<td>$3\to3$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>the anomaly</td>
+<td>$b_{0}\alpha_{4}/2\pi$</td>
+<td>$0.080$ against QCD's $0.56$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first six rows are the direction, the next six are the source, and the last two are the rank and the quantum comparison.</strong> The direction is fixed by the declaration and the trace; the source is fixed by the depth. <strong>No row is a fit; the depths are the potential's parameters and the masses are the vacuum's spectrum.</strong></p>
+<h2 id="distinctions-that-are-easy-to-lose">Distinctions That Are Easy to Lose</h2>
+<p>The vacuum matrix is not the stress matrix. $\Xi$ has the direction $iD$; $\Theta_{\imath\jmath}$ is proportional to the metric and has no internal direction (<em>There are two matrices</em>).</p>
+<p>The direction is not the magnitude. $iD$ is fixed by the lepton line and the trace; $v$ is free and the sign is unobservable (<em>The Direction</em>).</p>
+<p>The $\mathrm{SU}(4)$ vacuum is not the Higgs vacuum. The matrix $\Xi$ condenses at $M_{\mathrm{VR}}$; the doublet $H$ condenses at $v$; the first carries the matrix direction, the second does not (<em>Two Condensations</em>).</p>
+<p>The classical stress is not the trace anomaly. The stress is $-V_{\min}\eta_{\imath\jmath}$; the anomaly is a quantum trace at nonzero $F$ and vanishes at the perturbative vacuum (<em>The Ledger</em>).</p>
+<p>The depth is not the zero-point sum. The depth is negative and definite; the zero-point sum is cutoff-dependent and its sign is by species; the cosmological-constant problem is their sum (<em>What the Classical Source Does and Does Not Do</em>).</p>
+<p>The broken vacuum carries a source; it is not the source. The source is $\Theta_{\imath\jmath}$; the vacuum is the value that makes it nonzero (<em>The Stress of the Broken Vacuum</em>).</p>
+<p>The direction is not a gauge choice. A basis change diagonalises $D$ but cannot change the pattern $(-3,1,1,1)$ or the spectrum (<em>The Direction</em>).</p>
+<h2 id="summary">Summary</h2>
+<p><strong>The broken vacuum is the matrix $vD$, and its direction is $iD=\operatorname{diag}(-3i,i,i,i)$.</strong> The shape $D=\operatorname{diag}(-3,1,1,1)$ is forced by the lepton-line declaration and the trace condition up to scale; the magnitude $v$ is free; the sign is unobservable.</p>
+<p><strong>The minimum is negative.</strong> In the branch $\lambda_{1}&lt;0$, $\mu_{2}^{2}&gt;0$ the depth is $V_{\min}^{(\Xi)}=-\mu_{\Phi}^{4}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}&gt;0$; the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$. <strong>Both are classical and both are negative.</strong></p>
+<p><strong>The stress is nonzero.</strong> At either minimum $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$, with $\Theta_{00}=V_{\min}&lt;0$, $\Theta_{\imath\imath}=-V_{\min}&gt;0$, $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}&gt;0$. <strong>The broken vacuum carries a classical source.</strong></p>
+<p><strong>The direction is in the spectrum, not in the stress.</strong> The background stress is proportional to the metric; the direction is visible in $0^{9}\oplus(\pm4i)^{3}$, in the nine massless directions and the six at $32v^{2}$.</p>
+<p><strong>The sharp difference from the primordial vacuum is the classical source, not the anomaly.</strong> Below VR the vacuum has a classical term and a quantum term; above VR it has only the quantum term. <strong>The ledger's vacuum-stress row is the statement; the anomaly-versus-potential reading buried it, and this article restores it.</strong></p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi$</td>
+<td>the Hermitian $4\times4$ scalar; its vacuum is $vD$</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>$\operatorname{diag}(-3,1,1,1)$, the vacuum shape</td>
+</tr>
+<tr>
+<td>$iD$</td>
+<td>$\operatorname{diag}(-3i,i,i,i)$, the matrix direction, $\operatorname{tr}D^{2}=12$</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>the array-level vacuum magnitude</td>
+</tr>
+<tr>
+<td>$v_{C}$</td>
+<td>the condensate in the normalisation $\Xi_{0}=v_{C}D$, with $M_{X}^{2}=16g_{4}^{2}v_{C}^{2}=32v^{2}$</td>
+</tr>
+<tr>
+<td>$V_{\min}^{(\Xi)}$</td>
+<td>$-\mu_{\Phi}^{4}/(4c)$, the matrix minimum's depth</td>
+</tr>
+<tr>
+<td>$V_{\min}^{(H)}$</td>
+<td>$-M_{H}^{2}v^{2}/8$, the Higgs minimum's depth</td>
+</tr>
+<tr>
+<td>$\Theta_{\imath\jmath}$</td>
+<td>the stress; at the vacuum $-V_{\min}\eta_{\imath\jmath}$</td>
+</tr>
+<tr>
+<td>$\eta_{\imath\jmath}$</td>
+<td>the flat metric $\operatorname{diag}(-1,1,1,1)$</td>
+</tr>
+<tr>
+<td>$\rho$, $p$, $w$</td>
+<td>$\Theta_{00}$, $\Theta_{\imath\imath}$, and $p/\rho=-1$</td>
+</tr>
+<tr>
+<td>$\mathfrak{u}(3)$</td>
+<td>$\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, the kernel, dimension $9$</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>the Standard Model Higgs doublet, a separate field</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model</a>. The direction, the adjoint spectrum, the sextet, and the mass $32v^{2}$.</li>
+<li><a href="the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame</a>. Why the vacuum is the sum $T_x+T_y+T_z$ and not a member of the frame.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>. The branch $\lambda_{1}&lt;0$, $\mu_{2}^{2}&gt;0$, the depth, and the cone.</li>
+<li><a href="the-scalar-content-one-matrix-and-ten-survivors.html">The Scalar Content</a>. Why the Higgs doublet is not a component of the matrix.</li>
+<li><a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking</a>. The Higgs potential, the three-sphere, and $V_{\min}=-M_{H}^{2}v^{2}/8$.</li>
+<li><a href="the-lagrangian-and-the-higgs-field.html">The Lagrangian and the Higgs Field</a>. The same minimum in the scalar action's normalisation.</li>
+<li><a href="matter-into-the-frame-the-variation-that-defines-the-source.html">Matter Into the Frame</a>. The dictionary that makes the vacuum a source.</li>
+<li><a href="minimal-coupling-and-the-total-action-with-the-standard-model.html">Minimal Coupling and the Total Action with the Standard Model</a>. The assembled trace, the QCD anomaly, and the vacuum-energy table.</li>
+<li><a href="cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html">Cosmology in the Biquaternion Framework</a>. The status of $\Lambda$ and why the model does not predict it.</li>
+<li><a href="the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html">The Primordial Vacuum</a>. The companion article: the zero matrix, the zero stress, and the purely quantum source.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

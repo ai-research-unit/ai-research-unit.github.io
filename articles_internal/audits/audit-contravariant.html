@@ -71,7 +71,7 @@
       <div class="article-body">
         <h1 id="audit-contravariant-notation-in-the-physics-corpus-one-identity-metric-one-rule-and-the-sites-that-break-it"><strong>Audit: Contravariant Notation in the Physics Corpus: One Identity Metric, One Rule, and the Sites That Break It</strong></h1>
 <p><em>Status of this file.</em> Audit of <code>articles_physics</code> (830 articles), after the migration. The pre-migration scan found 1,106 raised-index tokens in 166 articles and 464 raised sector labels in 84 articles; both populations are now zero, and so are the four Dirac slashes the corpus actually contained (it spells them <code>\not k</code>, not <code>\slashed</code> --- the 56/55 in §2 was a scan of a token no article writes). The index work covered 154 files in the working tree. Three articles that had declared an exception are migrated: <code>an-external-construction-of-space-from-quaternionic-spinors</code>, <code>minimal-coupling-and-the-total-action-with-the-standard-model</code>, <code>the-dirac-sector-on-a-frame</code>. What remains is not mechanical: the two twistor articles that state in words that their displays cannot be read all-low, the interval kept by <code>the-lagrangian-and-linearised-gravity</code>, and the three definition articles whose carets are the Weyl relation. <strong>There is no exception anywhere in the corpus</strong>: a quoted display, a comparison with a textbook and a declared section convention are all defects, and all three are now written low. The metric check is clean: 53 articles declare the unit metric, one article declares a non-unit interval and says so.</p>
-<p><em>What this file is for.</em> It states the rule, classifies the defective forms, counts them, names the contradictions, and gives the repair pass by pass. It proposes no corpus edit; the edits belong to the author.</p>
+<p><em>What this file is for.</em> It states the rule, classifies the defective forms, counts them, names the contradictions, gives the repair pass by pass, and ends with a runbook (§10) for repeating the repair on new text. It proposes no corpus edit; the edits belong to the author.</p>
 <p><strong>Every display quoted in this audit reproduces the defective spelling of the article under audit.</strong> The quotation is named here, once, and it is not a proposal. The repair is in the right-hand column of each table.</p>
 <h2 id="1-the-rule">1. The Rule</h2>
 <p><strong>There is one metric, and it is the identity.</strong> It is $\delta_{\imath\jmath}=(1,1,1,1)$: diagonal, four coefficients $+1$, the matrix of the coordinate form $\sum_{\imath}Q_{\imath}^{2}$. A frame carries a coordinate, not a metric. The minus of the material sector is not a metric: it is $i^{2}=-1$ in $Q_t=i q'_t$, made once on the time.</p>
@@ -752,7 +752,7 @@
 <tr>
 <td>--- of which powers, integral limits, transpositions, conjugations and constructions (§1)</td>
 <td style="text-align: right;">-</td>
-<td style="text-align: right;">68,170</td>
+<td style="text-align: right;">68,169</td>
 </tr>
 <tr>
 <td>--- of which parenthesised dimension and rank tags (<code>\delta^{(4)}</code>, <code>S^{(2)}</code>, <code>T^{(k)}</code>, <code>\mathcal{D}^{(k)}</code>), which the conventions themselves print and §3.3 keeps</td>
@@ -760,9 +760,14 @@
 <td style="text-align: right;">948</td>
 </tr>
 <tr>
-<td>--- of which named-object marks the third sweep found and §3.3 leaves to the author (<code>K^0</code>, <code>B^0</code>, <code>D^0</code>, <code>P^0</code>, <code>A^0</code>, <code>\Lambda^0</code>, <code>\mathrm{Cl}^i</code>, <code>M_4^\sigma</code>, <code>\mathrm{SO}^{+}</code>, <code>\mathrm{Spin}^{c}</code>, <code>\Gamma^0_{1,3}</code>)</td>
+<td>--- of which named-object marks the third sweep found and §3.3 leaves to the author (<code>K^0</code>, <code>\bar K^0</code>, <code>B^0</code>, <code>\bar B^0</code>, <code>D^0</code>, <code>P^0</code>, <code>A^0</code>, <code>\Lambda^0</code>, <code>\mathrm{Cl}^i</code>, <code>M_4^\sigma</code>)</td>
 <td style="text-align: right;">-</td>
-<td style="text-align: right;">62</td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr>
+<td>--- of which group names and group components, which name a group and not a variant of an object (<code>\mathrm{SO}^{+}</code>, <code>\mathrm{Spin}^{c}</code>, <code>\Gamma^0_{1,3}</code>)</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">36</td>
 </tr>
 </tbody>
 </table></div>
@@ -1042,7 +1047,7 @@
 <tbody>
 <tr>
 <td>a power, a conjugation, a transposition, a construction or a limit ($m^{2}$, $\pi^{2}$, $^{*}$, $^{\dagger}$, $^{\natural}$, $^{\mathsf T}$, $^{\otimes n}$, $e^{i\theta}$, $g^{5}$, $\sum^{n}$)</td>
-<td style="text-align: right;">68,170</td>
+<td style="text-align: right;">68,169</td>
 <td>allowed, §1</td>
 </tr>
 <tr>
@@ -1057,7 +1062,7 @@
 </tr>
 <tr>
 <td>a named object or grade ($K^{0}$, $\bar K^{0}$, $B^{0}$, $\bar B^{0}$, $D^{0}$, $P^{0}$, $A^{0}$, $\Lambda^{0}$, $\mathrm{Cl}^{i}$, $M_4^{\sigma}$)</td>
-<td style="text-align: right;">62</td>
+<td style="text-align: right;">60</td>
 <td><strong>defect</strong>, §<em>The Caret</em>: left for the author, §3.2</td>
 </tr>
 <tr>
@@ -1072,7 +1077,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>The 62 are the whole of what stands between the corpus and its own rule. They are not an index and they do not raise a metric; they are names in the wrong slot, and the reason they are still there is written in §3.2: the low forms collide with $K_0$, $B_0$, $D_0$, $P_0$ and $A_0$ as the corpus already uses them.</p>
+<p>The 60 are the whole of what stands between the corpus and its own rule. They are not an index and they do not raise a metric; they are names in the wrong slot, and the reason they are still there is written in §3.2: the low forms collide with $K_0$, $B_0$, $D_0$, $P_0$ and $A_0$ as the corpus already uses them.</p>
 <h2 id="4-the-contradictions">4. The Contradictions</h2>
 <p><strong>Three articles state the rule and break it.</strong></p>
 <ol>
@@ -1261,11 +1266,167 @@ for f, base, sup, ctx in rows:
 <p><strong>The group-component marks.</strong> $\mathrm{SO}^{+}$ and $\mathrm{Spin}^{c}$ stand beside $\mathrm{SU}(3)_{c}$ and $\mathrm{U}(1)_{Y}$: in the first pair the mark names the component or the extension of one group, in the second the label names the theory the group acts on. The audit keeps the first raised and the second low, and it states the distinction in §3.2 so that the next pass does not undo either.</p>
 </li>
 <li>
-<p><strong>The named-object marks.</strong> 62 sites: $K^{0}$, $B^{0}$, $D^{0}$, $P^{0}$ in 11 articles, $A^{0}$, $\Lambda^{0}$, $\mathrm{Cl}^{i}$, $M_4^{\sigma}$ in 13. They are a defect by §<em>The Caret</em> and not by a reading of the metric, and they are the only carets in the corpus that still name a variant of an object from the caret. The reason they are not repaired is in §3.2: $K_0$, $B_0$, $D_0$, $P_0$ and $A_0$ are already in use for other objects, 26, 119, 15, 18 and 226 times. The decision needed is the low glyph for each family — subscript, another letter, or a spelled qualifier — and the repair is one substitution per family once it is made.</p>
+<p><strong>The named-object marks.</strong> 60 sites in 16 articles: $K^{0}$ and $\bar K^{0}$ (19), $B^{0}$ and $\bar B^{0}$ (15), $A^{0}$ (8), $P^{0}$ (6), $D^{0}$ (5), $\Lambda^{0}$ (3), $\mathrm{Cl}^{i}$ (3), $M_4^{\sigma}$ (1). They are a defect by §<em>The Caret</em> and not by a reading of the metric, and they are the only carets in the corpus that still name a variant of an object from the caret. The reason they are not repaired is in §3.2: $K_0$, $B_0$, $D_0$, $P_0$ and $A_0$ are already in use for other objects, 26, 119, 15, 18 and 226 times. The decision needed is the low glyph for each family — subscript, another letter, or a spelled qualifier — and the repair is one substitution per family once it is made.</p>
 </li>
 </ol>
 <p><strong>What is still open outside the caret.</strong> The two twistor articles that state in words that their displays cannot be read all-low (<code>congruence-twistors-and-the-fields-they-generate</code>, and the $\Pi^{AB}$, $F_{AB}$ block), and the interval question of <code>the-lagrangian-and-linearised-gravity</code>. Both are the author's call and both are recorded in §4 and §6.</p>
 <p><strong>One sentence for the author.</strong> The corpus has one metric, the identity; the raised index is therefore not a shorthand but a second metric in disguise. Every raised token in the worklist is the same defect, and every one has the same repair: lower the index, write the weight, and leave the physics.</p>
+<h2 id="10-the-runbook-how-to-do-this-again">10. The Runbook: How To Do This Again</h2>
+<p><em>Written for whoever repeats this on new text. Every rule below was run on this corpus; none is a sketch.</em></p>
+<p><strong>Read three things before touching a file.</strong> The conventions article that §1 quotes, the taxonomy of §2, and the seven passes of §7. Then obey one constraint: <strong>every replacement must be a form the corpus already prints somewhere.</strong> If a display needs a symbol with no precedent, stop and report it. Coining a symbol is how a migration turns into a rewrite.</p>
+<p><strong>Take a baseline and refuse to work without one.</strong></p>
+<pre><code>git rev-parse --short HEAD
+git status --porcelain | wc -l        # must print 0
+cp -r articles_physics /tmp/audit_contra/baseline
+</code></pre>
+<p>The failure mode of this migration is never "a rule missed a site". It is "a rule damaged 85 files and the damage looked like progress". Against a dirty tree you cannot separate your own damage from what was already there, and this corpus was returned to commit <code>cbf9627b8</code> twice for exactly that reason.</p>
+<p><strong>Write the guard before you write the first rule.</strong> A substitution is applied only if the file it produces still balances. Everything else in this section is detail.</p>
+<pre><code class="language-python">import glob, re
+
+def balanced(t):
+    return t.count('{') == t.count('}') and t.count('$') % 2 == 0
+
+def rule(pattern, repl, label, allow_brace_change=False, only=None):
+    files = only or glob.glob('articles_physics/*.md')
+    n = refused = 0
+    for f in files:
+        s = open(f, encoding='utf-8').read()
+        new = re.sub(pattern, repl, s)
+        if new == s:
+            continue
+        if not allow_brace_change and not balanced(new):
+            refused += 1
+            continue
+        open(f, 'w', encoding='utf-8').write(new)
+        n += len(re.findall(pattern, s))
+    print(f'{label:46s} {n:5d} in {len(files):3d} files, refused {refused}')
+</code></pre>
+<p><strong>The guard is not a formality; it is the only thing that separates a repair from a corruption.</strong> Every rule that ever broke this corpus broke it by swallowing a brace that closed the <em>next</em> group: a pattern like <code>\^\{(\+|\\pm)\}</code> matched one character too far, the replacement emitted <code>_{+</code> for <code>^{+}</code>, and the brace count fell. Both real failures of this migration — a sign sweep that left <code>\xi_{0}*}</code> and a batch that wrote <code>W_{+}_\mu W_{-}\mu}</code> — are that single mistake. The guard refuses both and the corpus stays whole.</p>
+<p><strong>Order the passes by breadth, not by count.</strong> Broad first, because a later pattern sees text the earlier ones rewrote; narrow last, because a compound form is invisible until both of its halves are handled together. <code>N_\imath^\pm</code> cannot be lowered to <code>N_{\imath,\pm}</code> by either a subscript rule or a sign rule alone. The order is §7: indices, inverse metric, internal and colour, gamma and metric structures, mixed residue, single letters, signs and components.</p>
+<p><strong>The rule table.</strong> <code>BASE</code> is a whitelist of carriers, never <code>[A-Za-z]</code>:</p>
+<pre><code class="language-python">BASE = (r'(?:W|Z|J|K|S|D|F|G|Q|R|H|C|B|P|L|T|N|M|p|j|c|b|t|u|f|g'
+        r'|\\Gamma|\\Omega|\\pi|\\mu|\\tau|\\xi|\\rho|\\sigma|\\delta|\\alpha|\\beta)')
+SIGN = r'(\\pm|\+|-)'
+</code></pre>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what it does</th>
+<th>pattern</th>
+<th>replacement</th>
+<th>note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lower a braced index</td>
+<td><code>\\([A-Za-z]+)\^\{?(\\mu\|\\nu\|\\rho\|\\sigma\|\\lambda\|\\kappa\|\\imath\|\\jmath\|\\ell)\}?(?![\d])</code></td>
+<td><code>\\\1_{\2}</code></td>
+<td>brace count preserved, guard passes</td>
+</tr>
+<tr>
+<td>lower a bare index</td>
+<td><code>(?&lt;![A-Za-z\\])([AFTVKJRSWZDUBPLOHNxpk])\^([a-z])(?![A-Za-z])</code></td>
+<td><code>\1_{\2}</code></td>
+<td>whitelist base only: <code>[A-Z]</code> turns <code>Q^n</code> into a subscript</td>
+</tr>
+<tr>
+<td>inverse metric</td>
+<td><code>g\^\{\\mu\\nu\}</code></td>
+<td><code>(g^{-1})_{\mu\nu}</code></td>
+<td>or the frame's <code>G_{\mu\nu}</code></td>
+</tr>
+<tr>
+<td>gamma label</td>
+<td><code>\\gamma\^\{?([05])\}?(?![\d])</code></td>
+<td><code>\\gamma_{\1}</code></td>
+<td>digit guard is mandatory</td>
+</tr>
+<tr>
+<td>Christoffel</td>
+<td><code>\\Gamma\^\{([a-z])\}_{</code>, <code>\Gamma^{r}{}_{tt}</code></td>
+<td><code>\\Gamma_{...}</code>, <code>\Gamma_{rtt}</code></td>
+<td>hand work, §10 trap 5</td>
+</tr>
+<tr>
+<td>subscript then sign</td>
+<td><code>(BASE)_\{([^{}]{1,20})\}\^\{?(SIGN)\}(?![\d])</code></td>
+<td><code>\1_{\2,\3}</code></td>
+<td>eats two carets, emits none</td>
+</tr>
+<tr>
+<td>sign then subscript</td>
+<td><code>(BASE)\^\{?(SIGN)\}_\{([^{}]{1,20})\}</code></td>
+<td><code>\1_{\2,\3}</code></td>
+<td>same</td>
+</tr>
+<tr>
+<td>bare sign</td>
+<td><code>(BASE)\^(\+|-|\\pm)(?![\d{])</code></td>
+<td><code>\1_{\2}</code></td>
+<td><code>(?![\d{])</code> keeps <code>e^{-S}</code> and <code>10^{-3}</code></td>
+</tr>
+<tr>
+<td>braced sign</td>
+<td><code>(BASE)\^\{(\+|-|\\pm)\}(?![\d{])</code></td>
+<td><code>\1_{\2}</code></td>
+<td>the bare rule above does not see <code>W^{\pm}</code></td>
+</tr>
+<tr>
+<td>sign with conjugation</td>
+<td><code>\\xi\^\{([0+])\*\}</code></td>
+<td><code>\\xi_{\1}^{*}</code></td>
+<td>the star stays raised, the label drops</td>
+</tr>
+<tr>
+<td>two subscripts</td>
+<td><code>_\{([^{}]{1,18})\}_\{([^{}]{1,18})\}</code></td>
+<td><code>_{\1,\2}</code></td>
+<td>nested variant needs <code>(?:\{[^{}]*\}[^{}]*)*</code></td>
+</tr>
+<tr>
+<td><code>{}^{}</code> residue</td>
+<td><code>\Lambda^{0}{}_{0}</code>, <code>\varepsilon_{\imath\jmath}^{\ \ \rho}</code></td>
+<td><code>\Lambda_{00}</code>, <code>\varepsilon_{\imath\jmath\rho}</code></td>
+<td>four sites, hand work</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Order matters inside a pass too.</strong> The four sign rules run A, B, C, D, and the order is not free: if the braced form C runs first it eats <code>W^{+}_{\mu}</code> and leaves the double subscript <code>W_{+}_{\mu}</code>, which then needs the merge rule to undo. Compound before simple, always.</p>
+<pre><code class="language-python">rule(BASE + r'_\{([^{}]{1,20})\}\^\{?' + SIGN + r'\}(?![\d])', r'\1_{\2,\3}', 'A sub then sign')
+rule(BASE + r'\^\{?' + SIGN + r'\}_\{([^{}]{1,20})\}',            r'\1_{\2,\3}', 'B sign then sub')
+rule(BASE + r'\^\{(' + SIGN + r')\}(?![\d{])',                     r'\1_{\2}',     'C braced sign')
+rule(BASE + r'\^(' + SIGN + r')(?![\d{])',                           r'\1_{\2}',     'D bare sign')
+</code></pre>
+<p><strong>Five traps, each of which cost a rebuild.</strong></p>
+<ol>
+<li><strong>Never lower by deleting a brace.</strong> <code>^{+}</code> to <code>_{+</code> is not a lowering, it is a deletion, and it takes the file with it.</li>
+<li><strong>Never let a rule see a digit.</strong> <code>e^{-3}</code>, <code>10^{-22}</code>, <code>2^{k}</code> and <code>\gamma^{2}</code> are not labels. Every sign rule carries <code>(?![\d{])</code>; every greek rule carries <code>(?![\d])</code>.</li>
+<li><strong>Never lower a name.</strong> <code>K^{0}</code>, <code>B^{0}</code>, <code>D^{0}</code>, <code>P^{0}</code>, <code>A^{0}</code>, <code>\mathrm{SO}^{+}</code>, <code>\mathrm{Spin}^{c}</code>, <code>\Gamma^{(n)}</code>, <code>\delta^{(4)}</code> are names and tags, not variants of an object. They are the residue argued in §3.2 and §9; a rule that eats them is wrong even though it makes the count reach zero.</li>
+<li><strong>Never build a replacement string through <code>repr</code>.</strong> <code>repr</code> of a prime is <code>\'</code>, and <code>\'</code> is not math; four Christoffels came back as <code>\Gamma_{r\'_t r\'_t r}</code>. Check with <code>grep -rn "\\\\'" articles_physics</code> after any rule whose replacement contains an apostrophe.</li>
+<li><strong>Do the spacing forms by hand.</strong> <code>{}^{}</code>, <code>^{\ \ \rho}</code>, <code>\Gamma^{r'_t}_{r'_t r}</code>, <code>X_{a}_{b}</code> with a <code>\mathrm</code> inside: each occurs four times or fewer and a regex that handles them also handles something it should not.</li>
+</ol>
+<p><strong>The acceptance gate: six zeros and one balance.</strong></p>
+<pre><code class="language-python">import glob, re
+txt = {f: open(f, encoding='utf-8').read() for f in glob.glob('articles_physics/*.md')}
+def c(p): return sum(len(re.findall(p, t)) for t in txt.values())
+print('imbalanced        ', sum(1 for t in txt.values()
+                                if t.count('{') != t.count('}') or t.count('$') % 2))
+print('raised greek index', c(r'\\[A-Za-z]+\^\{?(\\mu|\\nu|\\rho|\\sigma|\\lambda|\\kappa|\\imath|\\jmath|\\ell)'))
+print('raised gamma      ', c(r'\\gamma\^\{?[05]'))
+print('raised Christoffel', c(r'\\Gamma\^\{[a-z]'))
+print('inverse metric    ', c(r'g\^\{?(\\mu\\nu|\\imath\\jmath)\}?'))
+print('double subscript  ', c(r'_\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}_\{'))
+print('files, carets     ', len(txt), sum(t.count('^') for t in txt.values()))
+</code></pre>
+<p>The last run of it reads: 830 files, <code>imbalanced 0</code>, and zero on all five counts, 69,205 carets. Until it reads that, nothing is done.</p>
+<p><strong>Then read the diff; the count is not the evidence.</strong></p>
+<pre><code>git --no-pager diff --stat -- articles_physics | tail -1
+git --no-pager diff -U0 -- articles_physics | grep '^[+-][^+-]' | wc -l
+</code></pre>
+<p>A lowering is a same-length substitution, so insertions and deletions should be equal. A file whose changed line contained no caret before the change is a rule that fired where it had no business; open it. During this migration that check is what exposed the brace damage while the counts still looked clean.</p>
+<p><strong>Report residual sites with the reason attached to each.</strong> A number without a reason invites the next agent to "finish the job" by lowering a particle name. The form of the report is §3.3: what is left, how many, in how many articles, and why it is not a defect the passes can settle.</p>
+<p><strong>House rules for this repository.</strong> Work from <code>/tmp</code>, not from the repo; leave no helper script, no agent file and no new document behind. Do not build the site. Do not touch plan or build files. The only file this migration may write inside the repository is the one you are reading.</p>
       </div>
     </main>
   </div>
