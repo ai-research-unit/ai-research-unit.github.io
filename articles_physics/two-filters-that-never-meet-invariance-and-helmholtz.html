@@ -288,6 +288,42 @@ $$</p>
 <li><em>Uniqueness of the multiplier.</em> When a multiplier exists it is not unique, because any constant multiple of an admissible multiplier is admissible. <strong>The multiplier is a gauge choice of the inverse problem</strong>, and the corpus's criterion fixes the gauge by fixing the multiplier at one.</li>
 </ul>
 <p><strong>A last caution, and it is the one a reader is most likely to need.</strong> Helmholtz's conditions are <em>local</em> integrability conditions, and a system can satisfy them locally and fail to have a global action — the same distinction as a closed form that is not exact. <strong>The corpus's actions are global by construction</strong>, written down and integrated, so the local theorem is enough for every use here; a reader who applies the theorem to a patched object, such as a connection on a nontrivial bundle, must state which patch.</p>
+<h2 id="what-the-algebra-supplies-here">What the Algebra Supplies Here</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>The article needs</th>
+<th>Where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the pairing in which the adjoint is taken</td>
+<td>$\langle u,v\rangle=\int d^4r\sum_a u_av_a$ — the component sum, which is the algebra's own diagonal form on the four coefficients</td>
+</tr>
+<tr>
+<td>the linearisation and its adjoint</td>
+<td>the ordinary calculus of variations on the density; the algebra supplies no new derivative, and the Helmholtz test is group-blind</td>
+</tr>
+<tr>
+<td>$\gamma_{0}$ as the Dirac case's multiplier</td>
+<td>$\tilde\Xi^{\dagger}\gamma_{0}=\bar{\tilde\Xi}$: the multiplier is the Dirac adjoint's own matrix, a constant local $\mu$</td>
+</tr>
+<tr>
+<td>the damped oscillator's multiplier</td>
+<td>$e^{\gamma t/m}$, transcribed from the mechanical literature; the algebra plays no part</td>
+</tr>
+<tr>
+<td>the criterion's grade, multiplier one at one coordinate</td>
+<td>the corpus's fluid reading, which the algebra supplies as a <em>choice of coordinate</em> and not as a symmetry</td>
+</tr>
+<tr>
+<td><strong>nothing about dissipation's direction or stability</strong></td>
+<td><strong>not supplied.</strong> A variational equation and a non-variational one are both allowed by the algebra; which one describes a given history is a requirement and not a theorem</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The last row is the article's point.</strong> The algebra fixes the pairing and the Dirac multiplier, and it fixes nothing about which equations are variational — that is Helmholtz's question, asked of the equation and answered by differentiation.</p>
 <h2 id="summary">Summary</h2>
 <p>An equation is some action's Euler–Lagrange equation exactly when its linearisation is self-adjoint in the pairing of the fields, and for a second-order system that is three conditions on the coefficients: the mass matrix is symmetric, the first-order part is the total derivative of the mass matrix, and the algebraic part is a gradient up to the antisymmetric piece the first-order part may carry. <strong>The test is finite, local and checkable by differentiation.</strong> The damped oscillator fails the second condition for every nonzero damping, which is the exact content of <em>the viscous term has no action</em>; a multiplier $e^{\gamma t/m}$ repairs the algebraic damping at the price of an explicit time dependence, and a damping that is a spatial operator demands a nonlocal multiplier and therefore a nonlocal action. <strong>Rayleigh's function and viscosity are separated by exactly this difference.</strong></p>
 <p>The corpus's criterion is Helmholtz's test at multiplier one and at one named coordinate, so it is strictly stronger, and three grades follow: unit multiplier, nonzero multiplier, no multiplier. <strong>The middle grade — variational, but not as that coordinate's momentum — is the one the criterion exists to exclude</strong>, and the theorem is what makes the criterion's failures meaningful.</p>
