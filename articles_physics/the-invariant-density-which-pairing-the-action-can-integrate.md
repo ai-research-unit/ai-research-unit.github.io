@@ -195,7 +195,7 @@ are both linear and both invertible, and they behave differently under the trace
 
 ## Where This Article Sits
 
-**The pairing is the third of six filters, and this article is the section's hub.** The filters run in the order in which each one's domain is supplied by the one before it, and a density is what survives all six.
+**The pairing is the third of five filters, and this article is the section's hub.** The filters run in the order in which each one's domain is supplied by the one before it, and a density is what survives all five; two further bounds stand outside the sequence, because they are asked of the equation and of the density's order rather than of the term's symmetry.
 
 | # | filter | the question | article |
 |---|---|---|---|
@@ -203,10 +203,9 @@ are both linear and both invertible, and they behave differently under the trace
 | 2 | **the group's acceptance** | which carrier this force can put a field on | [What a Group Can Accept](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html) |
 | 3 | **the pairing** | can the density be integrated at all | this article |
 | 4 | **closure of the term list** | which candidates exist to be tested | [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html) |
-| 5 | **invariance** | which candidates survive | [Which Terms Survive](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html), and its sharpest instance, [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html) |
-| 6 | **the residue** | what invariance leaves undecided | [What Invariance Cannot Decide](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html) |
+| 5 | **invariance, and the residue it leaves** | which candidates survive, and what survives undecided | [Which Terms Survive, and What Invariance Cannot Decide](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html), and its sharpest instance, [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html) |
 
-**And one filter that is not in the sequence at all.** [The Inverse Problem of the Calculus of Variations](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html) asks of the *equation* what every filter above asks of the *term*, and its hypothesis mentions no group. [Two Filters That Never Meet](two-filters-that-never-meet-invariance-and-helmholtz.html) states why the two do not constrain each other.
+**And two bounds that are not in the sequence at all.** [Two Filters That Never Meet: Invariance and Helmholtz's Conditions](two-filters-that-never-meet-invariance-and-helmholtz.html) asks of the *equation* what every filter above asks of the *term*, and its hypothesis mentions no group; it states why the two do not constrain each other, with the four grades of the inverse problem kept apart. [Ostrogradsky, or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html) is the bound on the *density's* order: past one derivative the Hamiltonian is linear and the energy unbounded, so the derivative count in the density is the test and not the order of the equation.
 
 **What this article hands forward, in one sentence.** The pairing decides whether a density is a *scalar*; it does not decide whether a term is *allowed*, because a term can be perfectly integrable and still not be invariant — and that is [the next filter but one](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html)'s question. **The two questions are different, and the corpus's phrases for them have been running together.**
 

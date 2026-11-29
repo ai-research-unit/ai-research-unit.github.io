@@ -75,6 +75,32 @@ REDIRECTS = {
         "the-lagrangian-of-a-model-four-declarations-fix-one-density",
     ("physics", "the-rung-dictionary-what-the-general-symbols-mean-at-each-rung"):
         "the-lagrangian-of-a-model-four-declarations-fix-one-density",
+    # the fourteen articles of The Lagrangian Method folded into five
+    ("physics", "the-observables-correlation-functions-and-their-reduction"):
+        "the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral",
+    ("physics", "renormalisation-as-an-operation-the-arbitrary-scale"):
+        "integrating-out-and-matching-from-one-effective-field-theory-to-another",
+    ("physics", "the-dictionary-field-redefinition-and-change-of-representation"):
+        "integrating-out-and-matching-from-one-effective-field-theory-to-another",
+    ("physics", "the-parameterised-action-an-ordered-family-of-effective-field-theories"):
+        "the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram",
+    ("physics", "the-limits-of-the-expansion-gauge-fixing-asymptotic-series-and-strong-coupling"):
+        "integrating-out-and-matching-from-one-effective-field-theory-to-another",
+    ("physics", "the-expansion-parameter-order-counting-and-non-commuting-truncations"):
+        "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
+    ("physics", "term-selection-in-an-effective-field-theory-accuracy-power-counting-and-the-size-of-what-is-cut"):
+        "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
+    ("physics", "the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator"):
+        "the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors",
+    ("physics", "the-interaction-series-and-the-vertex-wick-contraction-from-the-polynomial-part-of-the-action"):
+        "the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors",
+    # the six filters folded into four, and Belinfante into the stress–energy article
+    ("physics", "the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions"):
+        "two-filters-that-never-meet-invariance-and-helmholtz",
+    ("physics", "what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations"):
+        "which-terms-survive-invariance-as-a-linear-condition-on-a-density",
+    ("physics", "belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric"):
+        "stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form",
 }
 
 REDIRECT_STUB = """<!DOCTYPE html>

@@ -75,7 +75,7 @@ $$
 
 which is **first order in each factor** — a bilinear in one gradient, exactly the third row of the table. **The $\nabla^{2}\varrho$ appears when the first-order energy is varied**, and a variation raises the order of the equation without raising the order of the action. **So the Madelung transformation converts a second-order *equation* into a second-order *equation* written differently, and adds no canonical pair.**
 
-**The same reading applies to the Korteweg stress.** Its gradient term is a gradient energy of a density, first order in the field's gradient and second order only after the divergence of the stress is taken. **A gradient energy is not an Ostrogradsky term**, and the corpus's own remark that the Korteweg stress is constitutive rather than bookkeeping — made in [the Belinfante–Rosenfeld article](belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric.html) — is the same distinction read thermodynamically.
+**The same reading applies to the Korteweg stress.** Its gradient term is a gradient energy of a density, first order in the field's gradient and second order only after the divergence of the stress is taken. **A gradient energy is not an Ostrogradsky term**, and the corpus's own remark that the Korteweg stress is constitutive rather than bookkeeping — made in [the Belinfante–Rosenfeld article](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) — is the same distinction read thermodynamically.
 
 **The test, in one line.** Count the derivatives in the *density*, not in the equation. **Second-order equations from first-order densities are the normal case**; second-order densities are the pathological one.
 
@@ -132,7 +132,7 @@ Two escapes are available and the corpus uses both: degeneracy, which removes th
 - Thomas P. Sotiriou and Valerio Faraoni, "*f(R)* theories of gravity," *Reviews of Modern Physics* 82 (2010), 451–497, for the degenerate case and the equivalent scalar-tensor reading.
 - Kenneth G. Wilson, "Confinement of quarks," *Physical Review D* 10 (1974), 2445–2459, and the lattice literature, for the doubler problem and the Wilson term.
 - [The Dirac–Bergmann Algorithm: First- and Second-Class Constraints](the-dirac-bergmann-algorithm-first-and-second-class-constraints.html), for the constraint that removes the degenerate pair.
-- [Belinfante–Rosenfeld: Why the Canonical Stress Tensor Is Not Symmetric](belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric.html), for the Korteweg stress as constitutive rather than bookkeeping.
+- [Stress–Energy, Conservation and the Field Action](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the Korteweg stress as constitutive rather than bookkeeping.
 - [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html), for a second-order appearance in the equations that is not one in the density.
 - [The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html), the section's other result about the shape of the chain.
 - [The Discrete Lattice and the Thermal Circle](the-discrete-lattice-and-the-thermal-circle.html), for the corpus's discreteness and the doublers' home.

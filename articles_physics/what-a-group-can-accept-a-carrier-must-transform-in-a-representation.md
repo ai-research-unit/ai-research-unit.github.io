@@ -61,7 +61,7 @@
 
 - *It does not fix the coupling.* That the triplet accepts the quark says nothing about $g_s$; the value is a measurement, and its running is a one-loop object.
 - *It does not fix the mass.* Whether a mass term is admitted is the invariance filter's business, and the answer is the same for every group that gauges the carrier.
-- *It does not fix the potential's coefficients.* $\mathrm{SU}(4)$ accepts a matrix scalar; the potential's four written quartics and the fifth set to zero are [a declared choice](what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html).
+- *It does not fix the potential's coefficients.* $\mathrm{SU}(4)$ accepts a matrix scalar; the potential's four written quartics and the fifth set to zero are [a declared choice](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html).
 - *It does not fix the number of generations.* A representation that can be repeated admits any number of copies, and the corpus does not derive three.
 
 **What it does decide, and this is the article's one structural claim.** The sector menus' three filled bands and one named-only band are this filter's output read as a layout. **Three carriers, four groups, and the pattern of which cell is filled is the acceptance table** — which is why the pattern differs per sector and the roster does not.

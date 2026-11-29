@@ -183,5 +183,5 @@ It gives no transport equation, no gauge choice, no global statement and no quan
 - Steven Weinberg, *The Quantum Theory of Fields*, vol. I (Cambridge University Press, 1995), §5.9, for the Proca field, its constraint structure and the third polarization that the mass restores.
 - [Hamiltonian Field Theory in Biquaternionic Form](hamiltonian-field-theory-in-biquaternionic-form.html), for the regular transform and the two constrained fields this article takes up.
 - [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation.html), for the closure test, the corank and the family of fluids that this article identifies with the count and the orbit.
-- [The Inverse Problem of the Calculus of Variations: Helmholtz's Conditions](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html), for the question of an action, which is prior to the question of its constraints.
+- [Two Filters That Never Meet: Invariance and Helmholtz's Conditions](two-filters-that-never-meet-invariance-and-helmholtz.html), for the question of an action, which is prior to the question of its constraints.
 - [Canonical Quantization of the Biquaternion Klein–Gordon Field](canonical-quantization-of-the-biquaternion-klein-gordon-field.html), for the quantisation that imports the Dirac bracket.

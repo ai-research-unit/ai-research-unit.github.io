@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The claim.** A dissipative equation has no action on one history — that is [Helmholtz's theorem](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html), and it is exact. It has an action on **two** histories: one forward along the contour and one backward, with the two branches identified at the final time. **The closed-time-path action is that object**, and it is how the corpus's dissipative fluid acquires a variational origin without pretending that the theorem does not hold.
+**The claim.** A dissipative equation has no action on one history — that is [Helmholtz's theorem](two-filters-that-never-meet-invariance-and-helmholtz.html), and it is exact. It has an action on **two** histories: one forward along the contour and one backward, with the two branches identified at the final time. **The closed-time-path action is that object**, and it is how the corpus's dissipative fluid acquires a variational origin without pretending that the theorem does not hold.
 
 **What is established.** Four things. First, the contour and the doubled field, and the normalisation identity that makes the doubling a bookkeeping device and not a second theory. Second, the variation on each branch, and the Keldysh rotation that turns the pair into a retarded, an advanced and a noise component. Third, where the dissipation went: into a branch-coupling term, the **influence functional**, whose real part is the Rayleigh function and whose imaginary part is the noise, related by the fluctuation–dissipation theorem. Fourth, what the theorem's price is: a doubled field, a pair of histories in place of one, and a noise that cannot be switched off while the dissipation is kept.
 
@@ -171,6 +171,6 @@ The corpus's own doubling — the two sectors — is a doubling of reality type 
 - Esteban A. Calzetta and Bei-Lok B. Hu, *Nonequilibrium Quantum Field Theory* (Cambridge University Press, 2008), for the Kadanoff–Baym equations and the classical limit.
 - [The Schwinger–Keldysh Formalism in Biquaternionic Form](the-schwinger-keldysh-formalism-in-biquaternionic-form.html), the corpus's own treatment of the contour and the rotation.
 - [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html), the dissipation function this article places in the influence functional.
-- [The Inverse Problem of the Calculus of Variations: Helmholtz's Conditions](the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html), the theorem that forbids a single-branch action and which the doubling does not violate.
+- [Two Filters That Never Meet: Invariance and Helmholtz's Conditions](two-filters-that-never-meet-invariance-and-helmholtz.html), the theorem that forbids a single-branch action and which the doubling does not violate.
 - [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html), the macroscopic face whose coefficients this article's functional generates.
 - [The Free-Energy Functional at Finite Temperature](the-free-energy-functional-at-finite-temperature.html), the imaginary-time face of the same $Z$.

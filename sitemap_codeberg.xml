@@ -61,6 +61,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-spectral-triple-of-the-biquaternion-algebra.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -134,6 +138,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/conceptual-conventions.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -529,15 +537,11 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/two-filters-that-never-meet-invariance-and-helmholtz.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -562,10 +566,6 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -673,6 +673,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/bosonization-in-biquaternionic-form.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-renormalization-group-in-biquaternionic-form.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -709,27 +713,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-parameterised-action-an-ordered-family-of-effective-field-theories.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-expansion-parameter-order-counting-and-non-commuting-truncations.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/term-selection-in-an-effective-field-theory-accuracy-power-counting-and-the-size-of-what-is-cut.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-interaction-series-and-the-vertex-wick-contraction-from-the-polynomial-part-of-the-action.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -741,39 +725,7 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-observables-correlation-functions-and-their-reduction.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/integrating-out-and-matching-from-one-effective-field-theory-to-another.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/renormalisation-as-an-operation-the-arbitrary-scale.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-dictionary-field-redefinition-and-change-of-representation.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-limits-of-the-expansion-gauge-fixing-asymptotic-series-and-strong-coupling.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-spectral-triple-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/bosonization-in-biquaternionic-form.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.codeberg.page/articles_physics/ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>

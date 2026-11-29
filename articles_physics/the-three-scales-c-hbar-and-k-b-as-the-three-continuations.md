@@ -8,7 +8,7 @@
 
 **What is not new.** That these are the constants of relativity, quantum mechanics and thermodynamics is not a claim. **What the corpus adds is the count**: why three and not four, what each converts, which arrow each belongs to, and the observation that the corpus's own symbols already exhibit the exchange rates without ever saying so.
 
-**Why this belongs in the catch-all.** It is a result about the *shape* of the chain rather than a step in it: it says that the arrows of the sections above are three because the algebra's unit structure leaves three exchanges to make. **A reader who has followed the chain will have seen each constant used and none of them accounted for**, and this article is the accounting.
+**Why this belongs among the conventions.** It is a result about the *shape* of the chain rather than a step in it, and what it fixes is a *reading* — which label each constant converts, and in which chart it may be set to one: it says that the arrows of the sections above are three because the algebra's unit structure leaves three exchanges to make. **A reader who has followed the chain will have seen each constant used and none of them accounted for**, and this article is the accounting.
 
 ## What a Continuation Is Here
 

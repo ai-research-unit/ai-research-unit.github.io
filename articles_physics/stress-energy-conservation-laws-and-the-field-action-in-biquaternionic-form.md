@@ -1,4 +1,4 @@
-# __Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form__
+# __Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form: The Canonical Tensor, Its Improvement and Its Ambiguity__
 
 ## Introduction
 
@@ -24,6 +24,7 @@ Three threads are developed.
 
 - **The field action.** The scalar action whose Euler–Lagrange equation is the biquaternionic Klein–Gordon equation, and the electromagnetic action whose Euler–Lagrange equation is the biquaternionic Maxwell equation. Both are transcribed from standard field theory; the algebra supplies the packaging.
 - **The Noether construction.** The general stress–energy of a field, its conservation on shell, and the explicit scalar stress–energy with its positive energy density, verified on a superposition of on-shell modes.
+- **The improvement, and why the canonical tensor is not symmetric.** The tensor translation invariance gives is not symmetric when the field carries spin, its antisymmetric part is exactly minus the divergence of the spin density, and Belinfante's and Rosenfeld's superpotential symmetrises it — at the price of moving the spin out of the stress and into the angular-momentum current. A superpotential freedom survives, so the stress at a point is not fixed by the field alone, and a constitutive statement is what fixes it.
 - **The electromagnetic tensor as a bigeneral quaternionic bilinear.** The construction $\mathsf{T}_{\imath\jmath} = \tfrac12\mathrm{Sc}(\tilde{F}\mathcal{E}_{\imath}\tilde{F}^{*}\mathcal{E}_{\jmath})$, its component table, its symmetry, its tracelessness, and its conservation, including the source term that couples it to matter.
 
 $$
@@ -310,6 +311,117 @@ $$
 
 for the Hermitian form $\tilde\Sigma_{\Psi}=\tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*}$, which the companion article *Maxwell's Equations in the Biquaternionic Formulation* derives and the exercise re-derives by contrast with the failed real form. The pattern is general: the divergence of the field's stress–energy equals minus the four-force density, the divergence of the matter's tensor equals plus it, and the sum is conserved. The field action is what fixes both the field tensor and, through the coupling term, the force that appears on the matter side.
 
+## What the Canonical Tensor Is, and What Fails
+
+**One symmetry, one current.** Translation invariance gives the canonical tensor by the Noether construction, and for the corpus's scalar field it is
+
+$$
+T_{\imath\jmath}=\frac{\partial\xi^{*}}{\partial x_{\imath}}\frac{\partial\xi}{\partial x_{\jmath}}+\frac{\partial\xi}{\partial x_{\imath}}\frac{\partial\xi^{*}}{\partial x_{\jmath}}+\varepsilon_{\imath}\delta_{\imath\jmath}\,\mathcal L ,
+$$
+
+with $x_{\imath}=(r'_t,r_x,r_y,r_z)$ the real coordinates and both indices low. **This one is symmetric**, because the two derivative terms are symmetric under $\imath\leftrightarrow\jmath$ and the last is diagonal. A scalar field has no spin, and the canonical tensor of a spinless field needs no improvement: **the improvement's work starts where the spin does.**
+
+**What a spin term does to the same display.** Let the field carry an index and let the density carry a first derivative of it — a Dirac spinor, a Proca vector, or a connection. The derivative terms now come with a matrix between them, and the matrix need not be symmetric in its pair of derivative slots. **The result is the corpus's count: sixteen independent entries before the improvement**, not ten.
+
+**Why the asymmetry is not a defect.** The angular-momentum current of Lorentz invariance is
+
+$$
+L_{\imath\jmath\rho}=x_{\jmath}T_{\imath\rho}-x_{\rho}T_{\imath\jmath}+S_{\imath\jmath\rho},
+$$
+
+with $S$ the spin density, antisymmetric in its last two indices. Its conservation, the vanishing of $\sum_{\imath}\partial_{\imath} L_{\imath\jmath\rho}$, is one line of differentiation:
+
+$$
+\sum_{\imath}\partial_{\imath} L_{\imath\jmath\rho}
+=\underbrace{T_{\jmath\rho}-T_{\rho\jmath}}_{\text{the }x\text{-derivatives}}
++\underbrace{\sum_{\imath}\bigl(x_{\jmath}\partial_{\imath} T_{\imath\rho}-x_{\rho}\partial_{\imath} T_{\imath\jmath}\bigr)}_{\,=0\text{ on shell}}
++\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho},
+$$
+
+so, using $\sum_{\imath}\partial_{\imath} T_{\imath\jmath}=0$,
+
+$$
+\boxed{\;T_{\jmath\rho}-T_{\rho\jmath}=-\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho}\;}
+$$
+
+**The antisymmetric part of the canonical tensor is minus the divergence of the spin density.** The two facts are one fact: the total angular momentum is conserved, the orbital part alone is not, and the difference is carried by the spin's divergence. **A theory whose canonical tensor is symmetric is a theory whose spin current has vanishing divergence — that is, a theory with no spin.**
+
+**The physical reading, in one sentence.** The orbital angular momentum $x\wedge T$ is conserved only if $T$ is symmetric; when it is not, the shortfall is exactly the torque the spin density exerts as it flows. **The asymmetry is a torque density, and that is why the fluid block will care.**
+
+## The Improvement
+
+**One superpotential, and the two properties it must have.** Add to the canonical tensor the divergence of a three-index object $X$,
+
+$$
+T_{\mathrm B,\imath\jmath}:=T_{\imath\jmath}+\sum_\rho\partial_\rho X_{\imath\rho\jmath},
+\qquad X_{\imath\rho\jmath}=-X_{\rho\imath\jmath},
+$$
+
+with $X$ built linearly from the spin density. **Two properties follow from the antisymmetry alone.**
+
+- *Conservation is preserved.* The added term's divergence is $\sum_{\imath,\rho}\partial_{\imath}\partial_\rho X_{\imath\rho\jmath}$, a double divergence of an object antisymmetric in $(\imath,\rho)$; the two derivatives are symmetric and the contraction vanishes identically.
+- *The total four-momentum is preserved.* The added term is a total divergence, so its integral over a surface at infinity of a localised field vanishes.
+
+**Symmetry fixes the coefficient.** Requiring $T_{\mathrm B,\imath\jmath}=T^{(\mathrm B)}_{\jmath\imath}$, and using the identity above for the antisymmetric part of $T$, gives one algebraic equation for $X$ in terms of $S$; the solution is the Belinfante–Rosenfeld expression, and its coefficient is $\tfrac12$ with index symmetrisations. **The improvement is uniquely determined by its two demands** — that it be built from the spin and that it symmetrise — once one forbids terms with more derivatives.
+
+**What happened to the spin, stated as a choice.** After the improvement the antisymmetric part of the stress is zero, so the identity above reads $\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho}=0$: **the spin current is now conserved by itself.** Before the improvement the spin could exchange with the orbital angular momentum; after it, the exchange has been absorbed into a redefinition of the stress. **The physics has not changed — the total current is the same — but the bookkeeping has: the stress now carries what the spin used to carry.**
+
+**Why that is the right bookkeeping and not merely a convenient one.** The choice is forced by three readers, and their agreement is the article's central table.
+
+| reader | what it requires | why the canonical tensor fails it |
+| --- | --- | --- |
+| gravity | the source of the Einstein equation is symmetric, because the Einstein tensor is | an asymmetric source would make the field equations inconsistent: the antisymmetric part of $T$ has nowhere to go |
+| the fluid | the stress across a surface is symmetric, and its isotropic part is the pressure | an antisymmetric stress is a couple stress, felt as a torque on a volume element and not as a pressure |
+| the algebra | a symmetric rank-two tensor has ten components; the biquaternion carries eight | only the time row — four components, one biquaternion in $\mathbb{B}_{\Psi}$ — can be displayed, and that row is well defined only for the symmetric tensor |
+
+**The third reader is the corpus's own reason for packaging as it does.** $\tilde\Sigma_{\Psi}=\mathcal H e_t+\frac{i}{c}\vec S$ is the time row of the symmetric tensor: $T_{00}=\mathcal H$ and $T_{0\imath}=S_{\imath}/c$. **The reason a single biquaternion suffices for the field's energy is that the row has four independent entries, and the reason the row is the right object is that the tensor is symmetric.** [The Noether article's](noethers-theorem-in-biquaternionic-form.html) table of sixteen, ten, eight and four is this paragraph in numbers.
+
+## The Ambiguity That Survives
+
+**Symmetry and conservation do not fix the stress.** Any further superpotential with the right antisymmetries can be added,
+
+$$
+T_{\imath\jmath}\longmapsto T_{\imath\jmath}+\sum_\rho\partial_\rho\bigl(X_{\imath\rho\jmath}+\sum_\sigma\partial_\sigma Y_{\imath\rho\sigma\jmath}\bigr),
+$$
+
+and the total momentum, the conservation law and the symmetry are all preserved. **The stress at a point is therefore not an observable of the field alone.** Only its divergence, and its integral, are.
+
+**The standard illustration is the conformal improvement.** For a scalar field the symmetric tensor is still not unique: the term
+
+$$
+\frac{1}{6}\bigl(\partial_{\imath}\partial_{\jmath}-\varepsilon_{\imath}\delta_{\imath\jmath}\Box_\Phi\bigr)\bigl(\xi^{*}\xi\bigr)
+$$
+
+is a superpotential, it is symmetric, and adding it makes the trace of the stress vanish for a massless field — which is what a conformal theory requires and what the canonical tensor does not deliver. **So even the symmetric tensor has a physically meaningful ambiguity**, and the choice among its members is fixed by the symmetry one wants the stress to manifest, not by the field equations.
+
+**What this means for a stress defined at a point, and it is the honest statement the corpus needs.** A fluid's stress is defined operationally: it is what a surface element transmits. **In field theory that operational definition is available only after a superpotential is fixed**, because a superpotential changes the local flux while leaving the total momentum alone. The corpus's positions are therefore:
+
+- the total four-momentum of a localised field is unambiguous;
+- the local energy density and flux are ambiguous up to a superpotential;
+- **the fluid's pressure at a point is unambiguous only relative to a constitutive statement**, which is to say only after the improvement and the state have both been fixed.
+
+**This is not a defect of the corpus; it is the reason the fluid block has a constitutive section.** A stress that were fixed by the field alone would need no equation of state; the fact that it is not is part of why one is needed.
+
+## The Fluid's Stress Is the Improved One
+
+**What a surface element feels.** Consider a small surface with normal $\vec n$ inside the fluid. The force it transmits per unit area is $\sum_{\jmath} T_{\imath\jmath}n_{\jmath}$. **The symmetric part is a pressure and a shear; the antisymmetric part is a torque per unit area**, which an ordinary fluid does not transmit. So an ordinary fluid's stress is symmetric, and the canonical tensor of a spinning field is not the ordinary fluid's stress.
+
+**A fluid that does transmit the torque has a name in this corpus.** [Spin Fluid Physics](spin-fluid-physics-in-biquaternionic-form.html) and [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) treat a fluid with a spin density and a couple stress, and the canonical tensor is *its* stress rather than the ordinary fluid's. **The two fluid classes are distinguished by whether the antisymmetric part of the stress is kept**, which is exactly the distinction between the canonical and the improved tensor.
+
+**The Frenkel condition, read against the superpotential.** A spin fluid must state how its spin is distributed between the orbital and the intrinsic parts — the spin supplementary condition — and Frenkel's, $\sum_\rho S_{\imath\jmath\rho}u_{\rho}=0$, is the corpus's choice. **It plays the role the superpotential choice plays in the field:** both remove a redundancy in where the angular momentum is booked, and neither changes the total. A reader who has understood the improvement will recognise the supplementary condition as the fluid's version of it.
+
+**What the Korteweg stress is not.** The gradient corrections of the quantum fluid — the Korteweg stress, the quantum potential's pressure — are **not** superpotential ambiguities. They are physical terms: they come from a gradient energy in the density and they change the total energy, not merely its distribution. **Telling the two apart is the practical use of this article**: a term that changes the energy is constitutive; a term that does not is a choice of bookkeeping.
+
+## What It Does Not Give
+
+**It does not give a unique local stress.** Stated above and repeated because it is the most likely over-reading: the improvement fixes the stress up to a superpotential, and physics fixes the rest only through a constitutive statement.
+
+**It does not derive the equation of state.** The improved tensor supplies the flux; the relation between pressure and density is a separate functional, and [the equation of state](the-equation-of-state-in-biquaternion-form.html) is where it lives.
+
+**It does not settle the primordial rung in closed form.** The spin density of a general biquaternion field is one of the Noether article's open questions: whether it can be written as a single algebra-valued object, and how it relates to the bivector representation of angular momentum. **At the matrix rung the improved tensor exists and its construction is the same superpotential**, but its expression in the corpus's letters is not written, and this article does not write it.
+
+**It does not change any conservation law.** Every current is the same before and after; only the distribution of the spin between the stress and the angular momentum moves. **A reader looking for new physics here will not find it** — the article's content is that a choice the corpus had made tacitly is forced and is not unique.
+
 ## What the Algebra Supplies and What Is Transcribed
 
 **Supplied by the algebra.** The bigeneral quaternionic bilinear form of the electromagnetic stress–energy, $\mathsf{T}_{\imath\jmath}=\tfrac12\mathrm{Sc}(\tilde{F}\mathcal{E}_{\imath}\tilde{F}^{*}\mathcal{E}_{\jmath})$, with the basis elements of $\mathbb{B}_{\Phi}$ supplying the two index directions; the identification of the free-field Lagrangian with the biquaternion norm of the field strength, $\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\propto\mathrm{Re}\,\langle\tilde{F}\rangle_{\natural}$, so that the action is built from the same biquaternion norm that defines the cone; the packaging of the scalar action, whose equation is the biquaternionic Klein–Gordon equation because $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is central and scalar; and the interchange law of the divergence, field action and conserved current that lets the divergence of the field tensor be read as the source term of the matter.
@@ -382,6 +494,12 @@ $$
 
 symmetric, traceless, and conserved source-free — all verified by direct computation and by a superposition of two plane waves. With matter included, $\sum_{\imath}\partial/\partial R_{\imath} T_{\mathrm{em},\imath\jmath}=-f_{\jmath}$ and $\sum_{\imath}\partial/\partial R_{\imath} T_{\mathrm{matter},\imath\jmath}=+f_{\jmath}$, so the total tensor is conserved; the ${\jmath}=0$ component is the Poynting theorem. The same action that defines the fields and the causal cone of the algebra defines the bookkeeping of their energy and momentum.
 
+**The canonical tensor of a field with spin is not symmetric, and the asymmetry is the spin.** Its antisymmetric part is exactly minus the divergence of the spin density, $T_{\jmath\rho}-T_{\rho\jmath}=-\sum_{\imath}\partial_{\imath} S_{\imath\jmath\rho}$: the orbital angular momentum alone is not conserved, and the shortfall is the torque the spin carries as it flows. Belinfante's and Rosenfeld's improvement adds the divergence of a superpotential built from the spin, antisymmetric in two indices, so conservation and the total four-momentum are preserved while the tensor is symmetrised. **After it the spin current is conserved separately, and the stress carries what the spin carried.**
+
+**Three readers demand the symmetric object and agree**: gravity, whose source must be symmetric because the Einstein tensor is; the fluid, whose surface transmitted no torque; and the algebra, whose biquaternion can carry exactly the four-component time row of a symmetric tensor, $\tilde\Sigma_{\Psi}=\mathcal H e_t+\frac{i}{c}\vec S$.
+
+**A superpotential freedom survives, so the stress at a point is not fixed by the field alone**, and even the symmetric tensor has a physically meaningful ambiguity — the conformal improvement's trace term. **The fluid's pressure is therefore unambiguous only relative to a constitutive statement**, which is why the fluid block has one. A fluid that keeps the antisymmetric part is a spin fluid with a couple stress, and its stress is the canonical one; the Frenkel condition plays the role for it that the superpotential choice plays for the field. The Korteweg and quantum stresses are not of this kind: they change the energy, and so they are constitutive and not bookkeeping.
+
 ## Summary of Notation
 
 | Symbol | Meaning |
@@ -409,6 +527,14 @@ symmetric, traceless, and conserved source-free — all verified by direct compu
 | $T_{\imath\jmath}=\partial/\partial R_{\imath}\,\xi\partial/\partial R_{\jmath}\,\xi+\delta_{\imath\jmath}\mathcal{L}_\xi$ | Scalar stress–energy |
 | $T_{tt}=\frac{1}{2c^2}\left(\partial\xi/\partial r'_t\right)^{2}+\frac12(\vec\nabla_\Phi\xi)^2+\frac12(2\pi\nu_m)^{2}\xi^2$ | Scalar energy density, positive |
 | $c=1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
+| $T_{\mathrm B,\imath\jmath}$ | The Belinfante–Rosenfeld improved tensor, symmetric, ten independent entries |
+| $S_{\imath\jmath\rho}$ | The spin density, the spin part of the angular-momentum current, antisymmetric in the last two indices |
+| $L_{\imath\jmath\rho}=x_{\jmath}T_{\imath\rho}-x_{\rho}T_{\imath\jmath}+S_{\imath\jmath\rho}$ | The angular-momentum current of Lorentz invariance |
+| $X_{\imath\rho\jmath}=-X_{\rho\imath\jmath}$ | The superpotential of the improvement, antisymmetric in its first two indices |
+| $\tfrac16(\partial_{\imath}\partial_{\jmath}-\varepsilon_{\imath}\delta_{\imath\jmath}\Box_\Phi)(\xi^{*}\xi)$ | The conformal improvement of the scalar stress, a symmetric superpotential |
+| $\tilde\Sigma_{\Psi}=\mathcal H e_t+\frac{i}{c}\vec S$ | The time row of the symmetric tensor, the four components a biquaternion can carry |
+| $\sum_\rho S_{\imath\jmath\rho}u_{\rho}=0$ | The Frenkel spin supplementary condition, the fluid's version of the superpotential choice |
+| $\sum_{\jmath} T_{\imath\jmath}n_{\jmath}$ | The force per unit area across a surface with normal $n$; symmetric for an ordinary fluid |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 
@@ -416,6 +542,13 @@ symmetric, traceless, and conserved source-free — all verified by direct compu
 
 - Lev Landau and Evgeny Lifshitz, *The Classical Theory of Fields* (Pergamon, 1975), for the canonical and electromagnetic stress–energy tensors, the Poynting theorem, the trace of the electromagnetic tensor and conformal invariance.
 - Steven Weinberg, *The Quantum Theory of Fields*, Vol. 1 (Cambridge, 1995), for Noether's theorem, the stress–energy tensor and the field actions used here.
+- [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html), for the canonical tensor, the angular-momentum bivector and the component count of sixteen, ten, eight and four that the improvement explains.
+- [Spin Fluid Physics in Biquaternionic Form](spin-fluid-physics-in-biquaternionic-form.html) and [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html), for the fluid class that keeps the antisymmetric part.
+- [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html), for the constitutive statement that fixes the pressure the improvement leaves free.
+- F. J. Belinfante, "On the spin angular momentum of mesons," *Physica* 6 (1939), 887–898, and "On the current and the density of the electric charge, the energy, the linear momentum and the angular momentum of arbitrary fields," *Physica* 7 (1940), 449–474, the improvement's original papers.
+- Leon Rosenfeld, "Sur le tenseur d'impulsion-énergie," *Mémoires de l'Académie Royale des Sciences de Belgique* 18 (1940), the independent statement.
+- Curtis G. Callan, Sidney Coleman and Roman Jackiw, "A new improved energy-momentum tensor," *Annals of Physics* 59 (1970), 42–73, for the conformal improvement and why even the symmetric tensor is not unique.
+- Friedrich W. Hehl, "On the energy tensor of spinning massive matter in classical field theory and general relativity," *Reports on Mathematical Physics* 9 (1976), 55–82, for the spin fluid's stress and the couple stress.
 - Michael E. Peskin and Daniel V. Schroeder, *An Introduction to Quantum Field Theory* (Addison-Wesley, 1995), for the scalar and electromagnetic actions and their Euler–Lagrange equations.
 - J. D. Jackson, *Classical Electrodynamics* (Wiley, 1999), for the Maxwell stress tensor, momentum balance and radiation pressure.
 - Emmy Noether, "Invariante Variationsprobleme," *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen* (1918) 235–257, for the original theorem relating symmetries to conservation laws.
