@@ -2,14 +2,14 @@
 
 ## Introduction
 
-**The claim.** This category is Case $3$ of the section *The Particular Cases and Approximations*, and it is the only case in the section defined as an **ordered composition**: $\frac{h}{2\pi}\to0$ first, then $v/c\to0$. Move the two coordinates the other way round and the result is a different theory — Newtonian mechanics with a Galilean spin that does not precess — so the corner's content is not "both limits" but "both limits in this order". The result is the ground floor: $p^2/2m+V$ with a spin, and a spin–orbit coupling of one half the value a naive substitution gives.
+**The claim.** This category is Case $3$ of the section *The Particular Cases and Approximations*, and it is the only case in the section defined as an **ordered composition**: $h\to0$ first, then $v/c\to0$. Move the two coordinates the other way round and the result is a different theory — Newtonian mechanics with a Galilean spin that does not precess — so the corner's content is not "both limits" but "both limits in this order". The result is the ground floor: $p^2/2m+V$ with a spin, and a spin–orbit coupling of one half the value a naive substitution gives.
 
 **The answer.**
 
 $$
 \boxed{\;
 \begin{aligned}
-&\frac{h}{2\pi}\to0\ \text{then}\ v/c\to0 &&\text{the order is the case}\\
+&h\to0\ \text{then}\ v/c\to0 &&\text{the order is the case}\\
 &H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S &&\text{the Thomas half}\\
 &\text{three collapses: one spinor component, electrostatics, no loops} &&\text{the ledger}\\
 &\text{every other category lands here in a limit} &&\text{the corner is the floor}
@@ -17,7 +17,7 @@ $$
 \;}
 $$
 
-**The difficulty, and it is the same one the neighbouring quadrant has.** The section writes the move as $\frac{h}{2\pi}\to0$, and **the algebra carries no $\frac{h}{2\pi}$ to set to zero**. The corpus's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — states why: at fixed mass a limit on $\frac{h}{2\pi}$ sends $\nu_m=mc/h\to\infty$ and *deepens* the mass term, and at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. **So the first of the two moves is also a cut on the amplitude's gradient**, $\epsilon=1/(2\pi\nu_\Phi L)$, and the second is the ratio $\beta=v/c$ that the corpus states as $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ truncated by its own coefficients.
+**The difficulty, and it is the same one the neighbouring quadrant has.** The section writes the move as $h\to0$, and **the algebra carries no $\frac{h}{2\pi}$ to set to zero**. The corpus's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — states why: at fixed mass a limit on $\frac{h}{2\pi}$ sends $\nu_m=mc/h\to\infty$ and *deepens* the mass term, and at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. **So the first of the two moves is also a cut on the amplitude's gradient**, $\epsilon=1/(2\pi\nu_\Phi L)$, and the second is the ratio $\beta=v/c$ that the corpus states as $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ truncated by its own coefficients.
 
 **The reconciliation in one sentence.** The category is Case $3$ in the section's coordinate language and a **two-parameter truncation** in the corpus's own: $\epsilon$ for the amplitude and $\beta$ for the velocity, applied in that order, with the second unable to erase a term the first made visible.
 
@@ -25,9 +25,9 @@ $$
 
 ## The Corner and the Category
 
-**The four quadrants of the $(\frac{h}{2\pi},\,v/c)$ plane, and this is the one with both coordinates cut.**
+**The four quadrants of the $(h,\,v/c)$ plane, and this is the one with both coordinates cut.**
 
-| | $\frac{h}{2\pi}$ kept | $\frac{h}{2\pi}\to0$ |
+| | $h$ kept | $h\to0$ |
 |---|---|---|
 | $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | *Relativistic Non Quantum Approximation*, Case $2$ |
 | $v/c\to0$ | *Non Relativistic Approximation of Quantum Theory*, Case $4$ | **this category**, Case $3$ |
@@ -46,7 +46,7 @@ $$
 
 $$
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
-\;\xrightarrow{\ \frac{h}{2\pi}\to0\ }\;
+\;\xrightarrow{\ h\to0\ }\;
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
 \;\xrightarrow{\ v/c\to0\ }\;
 \tilde\Xi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
@@ -61,7 +61,7 @@ $$
 
 **Their sum is one half the Larmor value**, and that half is the whole reason the corner exists as a separate case.
 
-**The reversed order gives a different Hamiltonian, and the section's own table says so by writing "then".** Read $\frac{h}{2\pi}\to0$ after $v/c\to0$ and the spin has become Galilean before the frame became non-relativistic: **there is no comoving frame left to rotate, so there is no Thomas term, and the spin–orbit coefficient comes out twice too large.**
+**The reversed order gives a different Hamiltonian, and the section's own table says so by writing "then".** Read $h\to0$ after $v/c\to0$ and the spin has become Galilean before the frame became non-relativistic: **there is no comoving frame left to rotate, so there is no Thomas term, and the spin–orbit coefficient comes out twice too large.**
 
 **Both routes are legitimate limits of the same Lagrangian and they do not reach the same number.** That is not a remainder and not an error: it is the section's **exact demonstration** that two coordinates can fail to commute, and the difference is a physical term of the same order as the effect being computed. **The corpus's rule follows from it**: an article in this category must state which order produced its result, and this one is the order in which the spin is relativistic before the frame is.
 
@@ -215,7 +215,7 @@ $$
 
 ## Summary
 
-This category is Case $3$: both coordinates cut, and **cut in an order that is part of the case**. $\frac{h}{2\pi}\to0$ first leaves a classical spinning particle; $v/c\to0$ second expands it into Newtonian mechanics with a spin, and the precession splits into Larmor and Thomas, which sum to one half the Larmor rate. Reversed, the spin is Galilean before the frame is non-relativistic, there is no comoving frame to rotate, and the coefficient is twice too large. **Both orders are limits of the same Lagrangian and they do not reach the same Hamiltonian** — the section's exact demonstration that the coordinates do not commute.
+This category is Case $3$: both coordinates cut, and **cut in an order that is part of the case**. $h\to0$ first leaves a classical spinning particle; $v/c\to0$ second expands it into Newtonian mechanics with a spin, and the precession splits into Larmor and Thomas, which sum to one half the Larmor rate. Reversed, the spin is Galilean before the frame is non-relativistic, there is no comoving frame to rotate, and the coefficient is twice too large. **Both orders are limits of the same Lagrangian and they do not reach the same Hamiltonian** — the section's exact demonstration that the coordinates do not commute.
 
 The corner is the section's **only terminal one**: Cases $2$ and $4$ both flow into it and it flows nowhere, and the corpus's summary calls it the ground floor to which every later category returns. **So its articles are not limits of anything; they are the destination**, and the Coulomb problem's exact $\mathrm{SO}(4)$ symmetry is the proof that the floor can hold structure the categories above it only approximate.
 
@@ -237,7 +237,7 @@ Of the constants, **$g=2$ is derived as the double-cover ratio of the rotor and 
 
 ## Further Reading
 
-- [Classical Non-Relativistic: $\frac{h}{2\pi}\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same corner for the display's fermion line: the two arrows, the Thomas half, and the three error bars.
+- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same corner for the display's fermion line: the two arrows, the Thomas half, and the three error bars.
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). Step one of this arrow, for the whole display.
 - [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other order, and the corner the error budget selects.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $3$ among the eight, and the non-commutation this corner demonstrates.

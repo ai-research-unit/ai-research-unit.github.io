@@ -1,16 +1,16 @@
-# __Classical Non-Relativistic: $\frac{h}{2\pi}\to0$ First, Then $v/c\to0$__
+# __Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$__
 
 ## Introduction
 
-**The claim.** Move two coordinates, and move them in this order: $\frac{h}{2\pi}\to0$ first, then $v/c\to0$. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that appears has a coefficient of one half of the value a naive substitution gives. That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic.
+**The claim.** Move two coordinates, and move them in this order: $h\to0$ first, then $v/c\to0$. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that appears has a coefficient of one half of the value a naive substitution gives. That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic.
 
 **The answer.**
 
 $$
-\boxed{\;\frac{h}{2\pi}\to0\ \text{then}\ v/c\to0:\qquad H=\frac{p^2}{2m}+V+\underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\,\mathbf L\cdot\mathbf S}_{\text{one half of the naive coefficient}}+\cdots\;}
+\boxed{\;h\to0\ \text{then}\ v/c\to0:\qquad H=\frac{p^2}{2m}+V+\underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\,\mathbf L\cdot\mathbf S}_{\text{one half of the naive coefficient}}+\cdots\;}
 $$
 
-**Why the order is the content.** The reversed order — $v/c\to0$ first, then $\frac{h}{2\pi}\to0$ — gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it. Both orders are legitimate limits of the same Lagrangian; they are limits of different sequences, and the difference between them is a physical term rather than a remainder. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) calls this the section's exact demonstration, and this article is where it is worked.
+**Why the order is the content.** The reversed order — $v/c\to0$ first, then $h\to0$ — gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it. Both orders are legitimate limits of the same Lagrangian; they are limits of different sequences, and the difference between them is a physical term rather than a remainder. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) calls this the section's exact demonstration, and this article is where it is worked.
 
 ## The Lagrangian of the Corner
 
@@ -18,7 +18,7 @@ $$
 
 $$
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
-\;\xrightarrow{\ \frac{h}{2\pi}\to0\ }\;
+\;\xrightarrow{\ h\to0\ }\;
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
 \;\xrightarrow{\ v/c\to0\ }\;
 \tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
@@ -40,7 +40,7 @@ $$
 
 ## The Arrow
 
-**Step one: $\frac{h}{2\pi}\to0$, which was [the previous article](classical-relativity-the-corner-with-no-quanta.html).** The fermion is a classical spinning particle: a trajectory $x_\mu(\tau)$, a four-velocity $u_\mu$, a spin four-vector $s_\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a *vector* and not an operator.
+**Step one: $h\to0$, which was [the previous article](classical-relativity-the-corner-with-no-quanta.html).** The fermion is a classical spinning particle: a trajectory $x_\mu(\tau)$, a four-velocity $u_\mu$, a spin four-vector $s_\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a *vector* and not an operator.
 
 **Step two: $v/c\to0$.** Expand the BMT equation in powers of $v/c$, keeping the leading correction. The precession rate splits into two pieces with different origins:
 
@@ -79,7 +79,7 @@ $$
 
 **Three failures, and the first is why the fine structure is called partial.**
 
-**The Lamb shift is absent, and absent at every order.** The corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it. The measured splitting is $1057.845\ \mathrm{MHz}$, it is a loop effect, and the corner has set $\frac{h}{2\pi}\to0$. No rearrangement of the corner's series produces it: the failure is structural, which is exactly the statement [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) requires.
+**The Lamb shift is absent, and absent at every order.** The corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it. The measured splitting is $1057.845\ \mathrm{MHz}$, it is a loop effect, and the corner has set $h\to0$. No rearrangement of the corner's series produces it: the failure is structural, which is exactly the statement [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) requires.
 
 **The anomalous moment does not enter, so the fine structure is off by a computable amount.** Since $g=2$ exactly here, the spin–orbit and spin–spin terms that involve $g$ are off by a relative $\alpha/2\pi\approx1.2\times10^{-3}$ of their own size. The fine structure is a $(Z\alpha)^2$ effect, so the correction is $(Z\alpha)^2\alpha/2\pi$, which is $6\times10^{-8}$ in hydrogen — below the current precision of the Lamb shift but not below the precision of the $2s$–$2p$ measurement in muonic hydrogen.
 
@@ -99,7 +99,7 @@ $$
 
 ## Checks
 
-1. The order. $\frac{h}{2\pi}\to0$ first, then $v/c\to0$, stated explicitly.
+1. The order. $h\to0$ first, then $v/c\to0$, stated explicitly.
 2. The two precessions. Larmor and Thomas, opposite in sign, and the sum is one half the Larmor rate.
 3. The factor. One half, kinematic, from the Wigner rotation of the comoving frame.
 4. The naive error. A Galilean spin gives twice the measured coefficient.
@@ -112,7 +112,7 @@ $$
 
 ## Summary
 
-Moving $\frac{h}{2\pi}$ and then $v/c$ gives a classical non-relativistic theory with a spin whose spin–orbit coupling is one half of the naive value. The half is the Thomas term, and it exists in this order because the spin was relativistic before the frame became non-relativistic; taking the velocity limit first destroys it.
+Moving $h$ and then $v/c$ gives a classical non-relativistic theory with a spin whose spin–orbit coupling is one half of the naive value. The half is the Thomas term, and it exists in this order because the spin was relativistic before the frame became non-relativistic; taking the velocity limit first destroys it.
 
 The corner reproduces the Bohr spectrum, the $j$-dependent fine structure, the measured precession rate, and the Kepler limit. It cannot produce the Lamb shift at any order, it has $g=2$ and therefore a fine structure off by a relative $\alpha/2\pi$, and it has only the leading hyperfine interaction.
 

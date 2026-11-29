@@ -48,7 +48,7 @@ $$
 
 **Its other entrance, and it is the same rate.** The canonical bracket's $i\frac{h}{2\pi}$ and the commutator's $i$ are the statement that the algebra's non-commutativity, read as a physical commutator, has the units of action. **So $\frac{h}{2\pi}$ is the rate between the algebra's angle and the reading's action**, exactly as $c$ is the rate between the algebra's temporal coefficient and the reading's second.
 
-**Its limit.** $\frac{h}{2\pi}\to0$ at fixed action is the ray limit: the phase oscillates without limit, the polar word's interference terms average away, and the fluid's guidance relation becomes the classical one. **This is the second continuation**, and the corpus's reverse-Madelung map is its exact statement: the fluid is what the wave becomes when the phase's rate is large compared to the action scale.
+**Its limit.** $h\to0$ at fixed action is the ray limit: the phase oscillates without limit, the polar word's interference terms average away, and the fluid's guidance relation becomes the classical one. **This is the second continuation**, and the corpus's reverse-Madelung map is its exact statement: the fluid is what the wave becomes when the phase's rate is large compared to the action scale.
 
 **The trap the corpus avoids and a reader may not.** Writing $\frac{h}{2\pi}=1$ is a chart choice, and it hides the fact that the phase and the action are different labels. **A display that sets $\frac{h}{2\pi}=1$ and then claims a dimension is a display that has forgotten which chart it is in**; the corpus's rule that a display carries its whole dimension or none is the guard, and it is why the exponent in the polar word is written $\frac{2\pi S}{h}$ and not $S$.
 
@@ -117,7 +117,7 @@ $$
 
 The algebra carries no unit, so every dimension belongs to the physical reading, and each of the corpus's three constants is an exchange rate between two of the reading's labels: $c$ between the temporal and spatial coefficients of a bivector, $\frac{h}{2\pi}$ between the algebra's angle and the reading's action, and $k_B$ between a period and a temperature.
 
-Two of the three mark regimes — $c\to\infty$ is the Galilean limit and $\frac{h}{2\pi}\to0$ the ray limit — and the third does not, because **a temperature is a rate and not a scale**. The third continuation's parameter is therefore $\beta$, the thermal circle's circumference, and $k_B$ is what names its inverse.
+Two of the three mark regimes — $c\to\infty$ is the Galilean limit and $h\to0$ the ray limit — and the third does not, because **a temperature is a rate and not a scale**. The third continuation's parameter is therefore $\beta$, the thermal circle's circumference, and $k_B$ is what names its inverse.
 
 The one combination that carries all three is $c\beta=\frac{hc}{2\pi k_BT}$, the thermal circle's circumference in the spacetime's own length and the relativistic thermal wavelength: the length at which the causal, quantum and thermal structures are simultaneously relevant. **Its presence in the list of standard objects makes the count visible**, since each other object is blind to one of the three.
 

@@ -31,9 +31,9 @@ $$
 
 ## The Corner and the Category
 
-**The four quadrants of the $(\frac{h}{2\pi},\,v/c)$ plane.**
+**The four quadrants of the $(h,\,v/c)$ plane.**
 
-| | $\frac{h}{2\pi}$ kept | $\frac{h}{2\pi}\to0$ |
+| | $h$ kept | $h\to0$ |
 |---|---|---|
 | $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | *Relativistic Non Quantum Approximation*, Case $2$ |
 | $v/c\to0$ | **this category**, Case $4$ | *Non Relativistic Non Quantum Approximation*, Case $3$ |
@@ -192,7 +192,7 @@ $$
 | the whole information block | none: **what the axiom gives** | *Focus on informational aspects* |
 | the polar form of the Schrödinger equation | $3$: the non-quantum limit's launching point | *Spin $0$* |
 
-**The first and second rows are the section's cleanest case of a corner computed in both of its quadrants.** [Hannay's Angles](hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html) are the classical adiabatic phase and live one quadrant down in Case $3$; **the Berry phase is the same object with $\frac{h}{2\pi}$ kept and lives here.** **Placing them in different categories is the corpus's statement that the adiabatic corner is not a single corner but a pair**, and the division between them is exactly the $\frac{h}{2\pi}$ coordinate.
+**The first and second rows are the section's cleanest case of a corner computed in both of its quadrants.** [Hannay's Angles](hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html) are the classical adiabatic phase and live one quadrant down in Case $3$; **the Berry phase is the same object with $h$ kept and lives here.** **Placing them in different categories is the corpus's statement that the adiabatic corner is not a single corner but a pair**, and the division between them is exactly the $\frac{h}{2\pi}$ coordinate.
 
 **The fourth row is the one that has no case number, and the absence is informative.** Entropy, POVMs, contextuality, Bell, discord, no-cloning, decoherence, channels, gates and error correction are **not corners of the display**: they are consequences of the axiomatic structure of §*$\frac{h}{2\pi}$ as an Axiom*. **A reader looking for their place in the eight-corner table will not find one**, and that is correct — the table classifies truncations of the Lagrangian, and the information theory is not a truncation of anything.
 
@@ -214,7 +214,7 @@ $$
 12. The fourth failure mode. The proton radius, $\sim4\%$ between two determinations, is the actual limit: the corner is not the limit, the radius is.
 13. The axiom. $[r_j,p_k]=i\frac{h}{2\pi}\delta_{jk}$ is not derived; it is the step from generators to operators.
 14. The information block. No case number, because it is what the axiom gives at any velocity.
-15. The pairs of corners. Hannay here and in Case $3$; the Berry phase is the same object with $\frac{h}{2\pi}$ kept.
+15. The pairs of corners. Hannay here and in Case $3$; the Berry phase is the same object with $h$ kept.
 16. The qutrit. Out of the algebra, so the refusal holds in every quadrant.
 
 ## Summary
@@ -244,12 +244,12 @@ $\frac{h}{2\pi}$ is an **axiom** here, and that is what makes the category's inf
 ## Further Reading
 
 - [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The same corner for the display's fermion and Maxwell rows: NRQED, three routes, and the exponential.
-- [Classical Non-Relativistic: $\frac{h}{2\pi}\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order, and the Thomas half that the other order destroys.
+- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order, and the Thomas half that the other order destroys.
 - [Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html). The neighbouring quadrant, and the corner borrowed here by arithmetic.
 - [Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian](relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html). The quadrant above, and the parent this one cuts.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $4$ among the eight, and the non-commutation with Case $2$.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The error rule this corner is the exception to.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The other corner that works by deleting a field, and the other place an exponential appears.
-- [The Quantum–Classical Divide](the-quantum-classical-divide-in-the-biquaternion-framework.html). The criterion as a count of partitions, and why classicality is not $\frac{h}{2\pi}\to0$.
+- [The Quantum–Classical Divide](the-quantum-classical-divide-in-the-biquaternion-framework.html). The criterion as a count of partitions, and why classicality is not $h\to0$.
 - [The Biquaternion Framework and the Canonical Commutation Relation](the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html). $\frac{h}{2\pi}$ as an axiom rather than a constant.
 - [The Qutrit Problem](the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html). The algebra's edge, and the category's negative result about its own framework.

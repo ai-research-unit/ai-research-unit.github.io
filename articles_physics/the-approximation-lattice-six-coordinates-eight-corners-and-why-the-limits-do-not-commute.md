@@ -34,7 +34,7 @@ $$
 
 **What a corner does to it is subtraction.** Each is written $\mathcal L_{\mathrm{corner}}=\mathcal L^{(4)}-\mathcal L_{\text{discarded}}$, with $\mathcal L_{\text{discarded}}$ a named set of terms, and each of the eight articles prints its own $\mathcal L_{\mathrm{corner}}$. Two rows need a sentence that their own articles supply: the strong-field corner makes the $\theta$ line visible where unitary gauge had hidden it, and the mean-field corner must supply an equation of state that no row of the display contains.
 
-**One case leaves the display untouched, and that is a result.** For $\frac{h}{2\pi}\to0$ nothing is deleted from the expression, because a loop is a correction to a coefficient and not a term of $\mathcal L$: the corner is $\mathcal L^{(4)}$ evaluated at tree level. The distinction between deleting a term and dropping a correction is the one [de-gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) turns into the difference between an expansion and a specialisation.
+**One case leaves the display untouched, and that is a result.** For $h\to0$ nothing is deleted from the expression, because a loop is a correction to a coefficient and not a term of $\mathcal L$: the corner is $\mathcal L^{(4)}$ evaluated at tree level. The distinction between deleting a term and dropping a correction is the one [de-gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) turns into the difference between an expansion and a specialisation.
 
 ## The Six Coordinates
 
@@ -69,7 +69,7 @@ $$
 
 ### First pair: $\frac{h}{2\pi}$ and $v/c$, which is the Thomas precession
 
-**The two orders.** Take $\frac{h}{2\pi}\to0$ first and then $v/c\to0$: the spin is still a relativistic object, its precession is the BMT equation, and expanding that equation in $v/c$ leaves a spin–orbit term whose coefficient is $\tfrac12$ of the value a naive substitution would give. Take $v/c\to0$ first and then $\frac{h}{2\pi}\to0$: the spin is a Galilean vector, it does not precess, and the $\tfrac12$ has nowhere to come from, because there is no comoving frame to rotate.
+**The two orders.** Take $h\to0$ first and then $v/c\to0$: the spin is still a relativistic object, its precession is the BMT equation, and expanding that equation in $v/c$ leaves a spin–orbit term whose coefficient is $\tfrac12$ of the value a naive substitution would give. Take $v/c\to0$ first and then $h\to0$: the spin is a Galilean vector, it does not precess, and the $\tfrac12$ has nowhere to come from, because there is no comoving frame to rotate.
 
 **So the commutator of the two limits is the Thomas term itself.** The naive coefficient is the one a scalar's angular momentum would have; the measured coefficient is half of it; and the difference is the Wigner rotation of the frame that carries the spin. A reader who takes the non-relativistic limit first and then wonders where the factor went has taken the limits in the wrong order, and no amount of care in the later step recovers it.
 
@@ -77,7 +77,7 @@ $$
 
 ### Second pair: $\frac{h}{2\pi}$ and $p/\Lambda$, which is the anomalous magnetic moment
 
-**The two orders.** Take $p/\Lambda\to0$ first, keeping loops: the theory is the renormalisable Standard Model with its full quantum corrections, and the electron's magnetic moment is $g=2(1+\alpha/2\pi+\cdots)=2.00232\ldots$, which is measured. Take $\frac{h}{2\pi}\to0$ first: the tree-level theory, and $g=2$ exactly, with the anomaly zero.
+**The two orders.** Take $p/\Lambda\to0$ first, keeping loops: the theory is the renormalisable Standard Model with its full quantum corrections, and the electron's magnetic moment is $g=2(1+\alpha/2\pi+\cdots)=2.00232\ldots$, which is measured. Take $h\to0$ first: the tree-level theory, and $g=2$ exactly, with the anomaly zero.
 
 **So the commutator is $a=(g-2)/2$ in its entirety.** The anomaly is a loop effect that exists in exactly one order of the two limits, and this is why it is quoted as an $\mathcal{O}(\alpha)$ quantity and never as a correction to a tree-level value: at tree level there is nothing to correct. The same structure produces the whole of the running of $\alpha$ and the whole of the $\mathrm{U}(1)$ anomaly, which is why coordinate 1 and coordinate 3 must be moved in the stated order whenever a coefficient is matched between them.
 
@@ -90,10 +90,10 @@ $$
 | Case | Coordinates moved | Resulting theory | Observable that tests it |
 |---|---|---|---|
 | 1 | none | the complete Lagrangian | everything |
-| 2 | $\frac{h}{2\pi}\to0$ | Klein–Gordon, Proca, Dirac, Madelung–Hamilton–Jacobi | Proca and KG polarisation; $g=2$ |
-| 3 | $\frac{h}{2\pi}\to0$, then $v/c\to0$ | Pauli, then Schrödinger, with the Thomas factor | fine structure, partial |
+| 2 | $h\to0$ | Klein–Gordon, Proca, Dirac, Madelung–Hamilton–Jacobi | Proca and KG polarisation; $g=2$ |
+| 3 | $h\to0$, then $v/c\to0$ | Pauli, then Schrödinger, with the Thomas factor | fine structure, partial |
 | 4 | $v/c\to0$ alone | NRQED | Lamb shift, hyperfine, $a_e$ |
-| 5 | $\frac{h}{2\pi}\to0$, $\partial S$ large | Hamilton–Jacobi with BMT and Thomas | spin precession in storage rings |
+| 5 | $h\to0$, $\partial S$ large | Hamilton–Jacobi with BMT and Thomas | spin precession in storage rings |
 | 6 | $p/\Lambda\to0$ | Fermi theory, then the renormalisable Standard Model | muon lifetime, $\beta$ decay |
 | 7 | $1/N\to0$, gradients | the relativistic spin fluid | the fluid equations |
 | 8 | $\alpha_s$ large | solitons, instantons | none measured |

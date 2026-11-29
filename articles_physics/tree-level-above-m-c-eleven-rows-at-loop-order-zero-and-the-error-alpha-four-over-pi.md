@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The claim.** [The classical corner of the approximation lattice](classical-relativity-the-corner-with-no-quanta.html) takes $\frac{h}{2\pi}\to0$ and moves nothing else. Above $M_{\mathrm{VR}}$ the move transfers, and it transfers in a form the broken phase does not have: **it deletes no row, no vertex and no field**, because no loop is written in the eleven rows of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). What it deletes is the correction that is not a row — the running, the one-loop effective potential, the trace anomaly and the zero-point energy. **The primordial phase as written is already the tree-level corner, and the corner's error is $\alpha_4/\pi$.**
+**The claim.** [The classical corner of the approximation lattice](classical-relativity-the-corner-with-no-quanta.html) takes $h\to0$ and moves nothing else. Above $M_{\mathrm{VR}}$ the move transfers, and it transfers in a form the broken phase does not have: **it deletes no row, no vertex and no field**, because no loop is written in the eleven rows of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). What it deletes is the correction that is not a row — the running, the one-loop effective potential, the trace anomaly and the zero-point energy. **The primordial phase as written is already the tree-level corner, and the corner's error is $\alpha_4/\pi$.**
 
 **The answer.**
 
@@ -104,7 +104,7 @@ The corner keeps the sixteen tree masses, the relation between the cubic and the
 
 | symbol | meaning |
 |---|---|
-| the classical corner | the loop cut alone, $\frac{h}{2\pi}\to0$ with every other coordinate fixed |
+| the classical corner | the loop cut alone, $h\to0$ with every other coordinate fixed |
 | tree level above VR | the eleven rows read as the classical action, with every loop correction set to zero |
 | $\alpha_4$ | $g_4^{2}/4\pi$, the phase's one coupling; $0.058$ at $M_X$ and $0.0165$ at $M_{P}$ |
 | $b_0$ | $\tfrac{26}{3}$, the one-loop coefficient of the running, and the piece this corner deletes |

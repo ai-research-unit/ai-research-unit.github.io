@@ -92,7 +92,7 @@ $$
 
 **Case 2 has no anomalous moment.** At tree level $g=2$ exactly, so the corner predicts $a_e=0$ against a measured $1.16\times10^{-3}$. A reader who uses case 2 for a magnetic moment gets an answer wrong in the third digit and has no way to know it from within the corner.
 
-**Case 3 loses the Lamb shift, and it loses it twice.** The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1057.845\ \mathrm{MHz}$, and it is a loop effect, so the corner that sets $\frac{h}{2\pi}\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure *partial* and not fine structure complete.
+**Case 3 loses the Lamb shift, and it loses it twice.** The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1057.845\ \mathrm{MHz}$, and it is a loop effect, so the corner that sets $h\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure *partial* and not fine structure complete.
 
 **Case 4 loses pair production, and therefore positronium.** The non-relativistic corner keeps the electron and the photon and deletes the positron; a bound state of an electron and a positron is outside it, and so is every process above the pair threshold. The running of $\alpha$ above $2m_e$ is likewise outside: the corner has a fixed $\alpha$ and the logarithm must be put in by matching.
 
@@ -130,7 +130,7 @@ $$
 6. The integration rule. Removing a field generates a contact term; it does not merely delete.
 7. The checks. Seven corners, seven independent results.
 8. The failures. Seven failures named, and one corner with none available.
-9. The Lamb shift. $\frac{h}{2\pi}\to0$ cannot produce it at any order, which is why case 3 is partial.
+9. The Lamb shift. $h\to0$ cannot produce it at any order, which is why case 3 is partial.
 10. The ledger. Every corner appears once in each column.
 
 ## Summary

@@ -2,12 +2,12 @@
 
 ## Introduction
 
-**The claim.** Move one coordinate, $\frac{h}{2\pi}\to0$, and nothing else. The complete Lagrangian becomes a set of classical field equations, one per sector: Yang–Mills and Maxwell for the gauge fields, Proca for the massive vectors, a nonlinear Klein–Gordon equation for the scalar, and the Dirac equation read as a classical spinning particle for the fermions. Relativity survives in full; spin survives; antiparticles survive. What dies is the loop.
+**The claim.** Move one coordinate, $h\to0$, and nothing else. The complete Lagrangian becomes a set of classical field equations, one per sector: Yang–Mills and Maxwell for the gauge fields, Proca for the massive vectors, a nonlinear Klein–Gordon equation for the scalar, and the Dirac equation read as a classical spinning particle for the fermions. Relativity survives in full; spin survives; antiparticles survive. What dies is the loop.
 
 **The answer.**
 
 $$
-\boxed{\;\frac{h}{2\pi}\to0,\ \text{tree level},\qquad \text{error}\ \frac{\alpha}{\pi}\approx2.3\times10^{-3}\ (\text{electroweak}),\qquad \frac{\alpha_s}{\pi}\approx4\%\ (\text{QCD})\;}
+\boxed{\;h\to0,\ \text{tree level},\qquad \text{error}\ \frac{\alpha}{\pi}\approx2.3\times10^{-3}\ (\text{electroweak}),\qquad \frac{\alpha_s}{\pi}\approx4\%\ (\text{QCD})\;}
 $$
 
 **Why this corner is the one usually called "classical".** It is the corner in which the fields are $c$-numbers and the sources are currents. It is not the corner of Newtonian mechanics: $v/c$ has not moved, so the equations are still Lorentz invariant, the dispersion laws still carry $\sqrt{p^2+m^2}$, and a particle may still be created in pairs if the source supplies the energy. That is why the corner is named classical *relativistic*, and why [Classical Non-Relativistic](classical-non-relativistic-planck-first-then-velocity.html) is a second move and not the same one.
@@ -18,7 +18,7 @@ $$
 
 $$
 \mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\left(\frac{h}{2\pi}\right)^{n}\mathcal L_n
-\;\xrightarrow{\ \frac{h}{2\pi}\to0\ }\;
+\;\xrightarrow{\ h\to0\ }\;
 \mathcal L_{\mathrm{class}}=\mathcal L^{(4)} .
 $$
 
@@ -66,13 +66,13 @@ $$
 
 ### The scalar sector becomes Hamilton–Jacobi
 
-**The amplitude and the phase.** For a complex scalar, writing $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/\sqrt\rho$. Send $\frac{h}{2\pi}\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
+**The amplitude and the phase.** For a complex scalar, writing $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/\sqrt\rho$. Send $h\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
 
 **In this category the scalar is real.** The single $h$ has no phase, so the branch above does not run through the $h$ row: the real scalar's classical equation is $\Box h+V'(h)=0$, a nonlinear Klein–Gordon equation with the cubic and quartic self-couplings. The Hamilton–Jacobi reading is a statement about the *complex* scalar, and in the corpus it belongs to [The Reverse Madelung Map](the-reverse-madelung-map-fluid-to-nonlinear-wave.html) and to the fluid articles. Stating this instead of pretending otherwise is the first requirement of [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) applied to the article itself.
 
 ### The fermion sector becomes a spinning particle
 
-**The Dirac equation survives; the interpretation changes.** $\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m\bigr)\tilde\Xi=0$ is unchanged by $\frac{h}{2\pi}\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi$ is the four-velocity, the axial current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\gamma_5\tilde\Xi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation
+**The Dirac equation survives; the interpretation changes.** $\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m\bigr)\tilde\Xi=0$ is unchanged by $h\to0$ — it is already a one-particle equation. What the limit does is remove the fermion loop, and what it leaves behind is a classical description in which the bilinears are the variables: the current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi$ is the four-velocity, the axial current $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\gamma_5\tilde\Xi$ is the spin four-vector, and the equation of motion for that spin is the BMT equation
 
 $$
 \frac{ds_{\mu}}{d\tau}=\frac{e}{m}\Bigl[\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}s_\nu+\frac{g}{2}\Bigl(\sum_{\nu}\varepsilon_{\nu}\sum_{\rho}\varepsilon_{\rho}s_{\nu} F_{\nu\rho}u_{\rho}\Bigr)u_\mu\Bigr]+\cdots
@@ -80,7 +80,7 @@ $$
 
 with $g=2$ exactly, because $g-2$ is a loop effect and the loop has been removed.
 
-**Why $g=2$ exactly, and why that is the corner's signature.** The Dirac equation's magnetic moment is $g=2$ at the level of the classical bilinears: the Gordon decomposition of the current separates the convection from the magnetisation, and the magnetisation carries the coefficient $2$. Every departure from $2$ is a quantum correction, so a corner that sets $\frac{h}{2\pi}\to0$ and returns $g=2$ is internally consistent, and the measured $2.0023$ is the corner's first quantitative failure.
+**Why $g=2$ exactly, and why that is the corner's signature.** The Dirac equation's magnetic moment is $g=2$ at the level of the classical bilinears: the Gordon decomposition of the current separates the convection from the magnetisation, and the magnetisation carries the coefficient $2$. Every departure from $2$ is a quantum correction, so a corner that sets $h\to0$ and returns $g=2$ is internally consistent, and the measured $2.0023$ is the corner's first quantitative failure.
 
 ## What the Corner Keeps
 
@@ -130,7 +130,7 @@ with $g=2$ exactly, because $g-2$ is a loop effect and the loop has been removed
 
 ## Summary
 
-Setting $\frac{h}{2\pi}\to0$ and moving nothing else turns the eight-line Lagrangian into the classical field equations of its sectors: Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, and the Dirac equation read as a classical spinning particle with $g=2$ exactly.
+Setting $h\to0$ and moving nothing else turns the eight-line Lagrangian into the classical field equations of its sectors: Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, and the Dirac equation read as a classical spinning particle with $g=2$ exactly.
 
 The corner is relativistic in full. It keeps Lorentz invariance, spin and its BMT precession, antiparticles, and every tree-level width. It loses every loop: the anomalous moment, the running, the vacuum polarisation, the Lamb shift, and the whole of $h\to\gamma\gamma$.
 
@@ -142,14 +142,14 @@ Its error is $\alpha/\pi$ for the electroweak sector and $\alpha_s/\pi$ for the 
 |---|---|
 | $g$ | the gyromagnetic ratio, $2$ in this corner and $2.0023$ measured |
 | BMT | the Bargmann–Michel–Telegdi equation for spin precession |
-| tree level | no loops, i.e. $\frac{h}{2\pi}\to0$ in the loop-order sense |
+| tree level | no loops, i.e. $h\to0$ in the loop-order sense |
 | $\alpha/\pi$ | the size of the leading electroweak loop correction |
 
 ## Further Reading
 
 - [Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html). The same corner for one carrier at a time, in the category's *Generalities*: why the cut falls on the amplitude's gradient, and why the ledger does not move.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements this article applies to itself.
-- [Classical Non-Relativistic: $\frac{h}{2\pi}\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The next move, and the one where the order matters.
+- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The next move, and the one where the order matters.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Why $g-2$ is the commutator of two corners.
 - [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html). The Gordon split and the non-relativistic limit, in the corpus's variables.
 - [The Reverse Madelung Map](the-reverse-madelung-map-fluid-to-nonlinear-wave.html). The amplitude–phase split used above for the complex scalar.

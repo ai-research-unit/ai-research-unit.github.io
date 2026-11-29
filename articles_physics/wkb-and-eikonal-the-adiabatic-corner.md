@@ -10,7 +10,7 @@ $$
 \boxed{\;\Xi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(\frac{2\pi\,i}{h}\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT}\;}
 $$
 
-**Why this corner is separate from case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) sends $\frac{h}{2\pi}\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the *stationary phase* of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.
+**Why this corner is separate from case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) sends $h\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the *stationary phase* of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.
 
 ## The Lagrangian of the Corner
 
@@ -115,7 +115,7 @@ Its error is the curvature of the action relative to its gradient, of order $Z\a
 ## Further Reading
 
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). The exact classical limit that this corner approximates by one path.
-- [Classical Non-Relativistic: $\frac{h}{2\pi}\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The other corner where the Thomas term appears.
+- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The other corner where the Thomas term appears.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, applied here to an asymptotic series.
 - [Thomas Precession as a Biquaternion Rotor Effect](thomas-precession-as-a-biquaternion-rotor-effect.html). The spin transport, computed.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html). Where this corner sits between the exact classical limit and the non-relativistic one.
