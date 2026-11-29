@@ -92,7 +92,7 @@ $$</p>
 <p>The conventions are restated so that every sign below is checkable from this page.</p>
 <p><strong>The algebra and the coordinates.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$, $\imath=x,y,z$; the material sector is $\mathbb{B}_\Phi$, where the time coefficient is imaginary, $Q_t=iq'_t$. The coordinates are $R_{\imath}=(R_t,R_x,R_y,R_z)$, the derivatives are $\partial_{\imath}=\partial/\partial R_{\imath}$, and the measure is $d^4r$. <strong>Every index is low and every sum carries its weight</strong>, as in <em>Index and Notation Conventions</em>: $\sum_{\imath}\varepsilon_{\imath}$ for a spacetime contraction with $\varepsilon_{\imath}=(1,-1,-1,-1)$, and the unit metric $\delta_{\imath\jmath}$ raises nothing.</p>
 <p><strong>The generators.</strong> Two sets, and the difference between them is one factor of $i$ and one rescaling. $G_{a}$, $a=1,\dots,15$, are the printed arrays of the boson block — the twelve planes $A_{\imath\jmath}$ and $iS_{\imath\jmath}$ and the three diagonal directions $M_{j}=E_{jj}-E_{tt}$ — taken anti-Hermitian, $G_{a}^{\dagger}=-G_{a}$ and $\operatorname{tr}G_{a}=0$, with the vacuum direction $iD=i\sum_{j}M_{j}$ their sum and not a sixteenth array. $t_{a}$ are the normalised Hermitian generators of §<em>The Normalisation</em>, $t_{a}=iG_{a}/2$ for the twelve planes, $t_{j}=-A_{j}/\sqrt{8}$ for the three diagonal directions with $A_{j}=\sum_{k}M_{k}-2M_{j}$ (the printed generator there is $iA_{j}$, so the minus is the factor $i$ of the convention folded in), and $t_{15}=i(iD)/\sqrt{24}=-D/\sqrt{24}$, so that $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ and every $t_{a}$ is Hermitian. <strong>The action is written in $t_{a}$</strong>; the printed $G_{a}$ are what the count, the trace norms and the commutation table are computed from. The cell names are the grid's, and <em>Classification of the Bosons</em> fixes them.</p>
-<p><strong>The bracket.</strong> $[G_{a},G_{b}]=\sum_{c}f^{c}_{\ ab}G_{c}$ in the printed basis, and $[t_{a},t_{b}]=i\sum_{c}F^{c}_{\ ab}t_{c}$ in the Hermitian one, with</p>
+<p><strong>The bracket.</strong> $[G_{a},G_{b}]=\sum_{c}f_{abc}G_{c}$ in the printed basis, and $[t_{a},t_{b}]=i\sum_{c}F_{cab}t_{c}$ in the Hermitian one, with</p>
 <p>$$
 F^{c}{}_{ab}=\sqrt{\frac{n_{c}}{2\,n_{a}n_{b}}}\;f^{c}{}_{ab},\qquad
 t_{a}=\frac{iG_{a}}{\sqrt{2\,n_{a}}},\qquad
@@ -159,7 +159,7 @@ $$</p>
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_4\sum_{a}A_{a,\imath}\,\begin{pmatrix}t_{a}\otimes\mathbb{1}_{2}&amp;0\\0&amp;-t_{a}^{T}\otimes\mathbb{1}_{2}\end{pmatrix}\xi_{f},
 $$</p>
 <p><strong>The two blocks are the quartet half and the conjugate half.</strong> The $8\times8$ matrix is block-diagonal on the index and tensored with $\mathbb 1_{2}$ on the copy index, so each of the fifteen acts on the sixteen components as one sign on the $\mathbf4$ and the other on the $\bar{\mathbf4}$. The $\varepsilon_{\imath}$ on the Dirac contraction is the weight the corpus prints everywhere else, and it is what makes this a Minkowski Dirac operator and not a Euclidean one. <strong>The minus in the lower block is not a convention</strong>: the conjugate of a $\mathbf4$ transforms with $-t_{a}^{T}$, and <em>The Fermion–Connection vertex in the Quartet Basis</em> prints the $-t_{a}^{T}$ on its conjugate half for this reason. <strong>That minus is also what makes the anomaly cancel</strong>: the $\mathrm{SU}(4)^3$ index is $+1$ on each quartet and $-1$ on each antiquartet, and a vertex that forgot the sign would make the index $+4$ instead of $0$.</p>
-<p><strong>The copy index is untouched by every generator.</strong> That is the one structural statement the fermion piece makes: the sixteen are $\xi^{\alpha}_{i}$ with the quartet index slow and the copy index fast, so each array acts as $X\otimes\mathbb{1}_{2}$ on the quartet half and $-X^{T}\otimes\mathbb{1}_{2}$ on the conjugate half, and the two-index rule of <em>The Fermion–Connection vertex in the Quartet Basis</em> is <em>recovered</em> here rather than assumed. <strong>The piece contains no mass and no chirality projection</strong>; both would need a second structure and the group supplies neither.</p>
+<p><strong>The copy index is untouched by every generator.</strong> That is the one structural statement the fermion piece makes: the sixteen are $\xi_{\alpha,i}$ with the quartet index slow and the copy index fast, so each array acts as $X\otimes\mathbb{1}_{2}$ on the quartet half and $-X^{T}\otimes\mathbb{1}_{2}$ on the conjugate half, and the two-index rule of <em>The Fermion–Connection vertex in the Quartet Basis</em> is <em>recovered</em> here rather than assumed. <strong>The piece contains no mass and no chirality projection</strong>; both would need a second structure and the group supplies neither.</p>
 <p><strong>The scalar piece.</strong> With $Ξ$ a Hermitian $4\times4$ transforming as $Ξ\mapsto UΞ U^{\dagger}$,</p>
 <p>$$
 \mathcal{L}_{\Phi}=\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)-V(Ξ),
@@ -232,7 +232,7 @@ $$</p>
 <p><strong>The fixing the representative and ghost pieces.</strong> $\mathcal{L}_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\sum_{a}\bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}A_{a,\imath}\bigr)^{2}$ with one parameter $\zeta$ for the whole group, and $\mathcal{L}_{\mathrm{gh}}=\sum_{a}\bar c_{a}\bigl(-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}D_{\imath}\bigr)c_{a}$ with fifteen ghosts in the adjoint. <strong>One parameter and not four</strong>, which is the difference between this block and the electroweak one: there the four factors each carried a parameter and the mixing made them unequal.</p>
 <p><strong>The Yukawa piece, named and not written.</strong> One contraction of the matrix and one matrix in the copy index,</p>
 <p>$$
-\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\,\bar\xi^{\alpha}Ξ\,\xi^{\beta}+\text{h.c.},
+\mathcal{L}_{\mathrm{Yuk}}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ\,\xi_{\beta}+\text{h.c.},
 $$</p>
 <p>and <em>The Yukawa Sector</em> owns its invariance, its diagonalisation and the mass relation that follows. <strong>This article states only that the operator exists here and could not exist under the quartet reading.</strong></p>
 <h3 id="the-operator-the-matrix-index-makes-possible">The Operator the Matrix Index Makes Possible</h3>
@@ -242,7 +242,7 @@ $$</p>
 \qquad
 \bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4\supset\mathbf1 .
 $$</p>
-<p><strong>There is exactly one invariant contraction, and it uses all sixteen components.</strong> Write it as $\bar\xi^{\alpha}\,Ξ\,\xi^{\beta}$ with $\alpha,\beta$ the copy index. <strong>The matrix $Ξ$ is not irreducible — it is $\mathbf{15}\oplus\mathbf1$ — so the same contraction can be read in two channels</strong>,</p>
+<p><strong>There is exactly one invariant contraction, and it uses all sixteen components.</strong> Write it as $\bar\xi_{\alpha}\,Ξ\,\xi_{\beta}$ with $\alpha,\beta$ the copy index. <strong>The matrix $Ξ$ is not irreducible — it is $\mathbf{15}\oplus\mathbf1$ — so the same contraction can be read in two channels</strong>,</p>
 <p>$$
 \bar\xi\,Ξ\,\xi=\bar\xi\,Ξ_{15}\,\xi+\bar\xi\,Ξ_{1}\,\xi,
 \qquad
@@ -525,8 +525,8 @@ $$</p>
 <td>The vacuum direction, $\operatorname{diag}(-3i,i,i,i)=i\sum_{j}M_{j}$, trace norm $12$; its normalised form is $t_{15}=-D/\sqrt{24}=(t_{x}+t_{y}+t_{z})/\sqrt3$, a combination of the three, not a generator</td>
 </tr>
 <tr>
-<td>$f^{c}_{\ ab}$</td>
-<td>Structure constants, $[G_{a},G_{b}]=\sum_{c}f^{c}_{\ ab}G_{c}$ and $[t_{a},t_{b}]=i\sum_{c}f^{c}_{\ ab}t_{c}$</td>
+<td>$f_{abc}$</td>
+<td>Structure constants, $[G_{a},G_{b}]=\sum_{c}f_{abc}G_{c}$ and $[t_{a},t_{b}]=i\sum_{c}f_{abc}t_{c}$</td>
 </tr>
 <tr>
 <td>$\xi_{f}$, $\bar\xi_{f}$</td>

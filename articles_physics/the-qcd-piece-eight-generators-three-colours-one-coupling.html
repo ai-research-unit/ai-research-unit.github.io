@@ -71,17 +71,17 @@
       <div class="article-body">
         <h1 id="the-qcd-piece-eight-generators-three-colours-one-coupling"><strong>The QCD Piece: Eight Generators, Three Colours, One Coupling</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The claim.</strong> The strong interaction contributes one row to the forty-seven: a single monomial with one coupling, one colour structure and a sum over six flavours and three colours folded inside it. The eight generators enter the row through the matrix $T^a$, the three colours through the trace that multiplies it, and the coupling is the same for every quark. Nothing in the row depends on which flavour carries the colour.</p>
+<p><strong>The claim.</strong> The strong interaction contributes one row to the forty-seven: a single monomial with one coupling, one colour structure and a sum over six flavours and three colours folded inside it. The eight generators enter the row through the matrix $T_a$, the three colours through the trace that multiplies it, and the coupling is the same for every quark. Nothing in the row depends on which flavour carries the colour.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\bar q_f\gamma^\mu T^a q_f\,G^a_\mu\;\longrightarrow\;\text{one row, one constant }g_s\;}
+\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\bar q_f\gamma_\mu T^a q_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
 $$</p>
 <p><strong>Why one row and not eighteen.</strong> A reader who multiplies six flavours by three colours and expects eighteen terms is counting the components of the sum. The piece is the monomial, and the sums over flavour and colour are inside it. The convention that makes the sum one piece is the first of the four in <a href="the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html">The Census Rule</a>, and it is what keeps the count finite.</p>
 <p><strong>The standing.</strong> The piece is standard, and the corpus's own treatment of the colour factor is in <a href="the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon, an Octet Outside the Biquaternion Algebra</a>. What this article adds is its place in the census: one row, one constant, and the reasons the row cannot be split.</p>
 <h2 id="the-piece">The Piece</h2>
 <p><strong>Written out, with the sums explicit.</strong></p>
 <p>$$
-\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\sum_{\alpha,\beta=1}^{3}\bar q_{f\alpha}\gamma^\mu\,(T^a)_{\alpha\beta}\,q_{f\beta}\,G^a_\mu ,
+\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\sum_{\alpha,\beta=1}^{3}\bar q_{f\alpha}\gamma_\mu\,(T_{a})_{\alpha\beta}\,q_{f\beta}\,G_{a,\mu} ,
 $$</p>
 <p>with $a$ summed from $1$ to $8$.</p>
 <p><strong>The three ingredients.</strong></p>
@@ -97,7 +97,7 @@ $$</p>
 <tbody>
 <tr>
 <td>colour generators</td>
-<td>$T^a=\tfrac12\lambda^a$</td>
+<td>$T_{a}=\tfrac12\lambda_{a}$</td>
 <td>$8$</td>
 <td>the adjoint of $\mathrm{SU}(3)_c$</td>
 </tr>
@@ -115,22 +115,22 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The algebra of the generators.</strong> $[T^a,T^b]=if^{abc}T^c$ and $\mathrm{tr}(T^aT^b)=\tfrac12\delta^{ab}$. The first is what makes the gluon self-interactions; the second is what makes the colour factor of a quark leg $C_F=\tfrac43$. Both are properties of the representation and neither is a parameter of the list.</p>
+<p><strong>The algebra of the generators.</strong> $[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$ and $\mathrm{tr}(T^aT^b)=\tfrac12\delta_{ab}$. The first is what makes the gluon self-interactions; the second is what makes the colour factor of a quark leg $C_F=\tfrac43$. Both are properties of the representation and neither is a parameter of the list.</p>
 <p><strong>Why the coupling is one number.</strong> Colour is unbroken: the vacuum carries no colour, so every colour index is treated the same way and the coefficient cannot depend on it. Flavour is a symmetry of the gauge interaction: the gluon couples to the colour current and not to the flavour index, so the coefficient cannot depend on $f$. One coefficient for the whole row is the statement that $\mathrm{SU}(3)_c$ is unbroken and flavour-blind.</p>
 <h2 id="the-vertex-and-the-colour-factor">The Vertex and the Colour Factor</h2>
 <p><strong>The Feynman rule.</strong> For a gluon of colour $a$, momentum $p$ and Lorentz index $\mu$ attached to a quark line,</p>
 <p>$$
--i g_s\,\gamma^\mu\,T^a .
+-i g_s\,\gamma_\mu\,T_a .
 $$</p>
 <p><strong>The colour factor of a quark leg.</strong> Contracting two generators gives</p>
 <p>$$
-\sum_a T^a_{\alpha\beta}T^a_{\beta\gamma}=C_F\,\delta_{\alpha\gamma},\qquad C_F=\frac{N_c^2-1}{2N_c}=\frac{4}{3},
+\sum_{a}\varepsilon_{a}\sum_{a} T_{a,\alpha\beta}T^a_{\beta\gamma}=C_F\,\delta_{\alpha\gamma},\qquad C_F=\frac{N_c^2-1}{2N_c}=\frac{4}{3},
 $$</p>
 <p>which is the number that multiplies every quark-line colour trace. It is a rational number fixed by $N_c=3$ and not a measurement.</p>
-<p><strong>Why the gluon does not couple to leptons.</strong> The lepton fields are colour singlets, so $T^a q$ has no lepton analogue: the generator acts as zero on a singlet. The absence is the statement that the leptons carry no colour, and it is why the QCD row is built from quarks alone.</p>
+<p><strong>Why the gluon does not couple to leptons.</strong> The lepton fields are colour singlets, so $T_a q$ has no lepton analogue: the generator acts as zero on a singlet. The absence is the statement that the leptons carry no colour, and it is why the QCD row is built from quarks alone.</p>
 <p><strong>Why the gluon does not couple to the photon or the $Z$.</strong> The gluon carries colour and no electroweak charge, and the photon and $Z$ carry no colour. A coupling would need a field carrying both, and the content has none. The statement is the same one made in <a href="the-replacement-of-the-derivative-five-blocks-and-nothing-else.html">The Replacement of the Derivative</a>.</p>
 <h2 id="what-the-row-does-not-fix">What the Row Does Not Fix</h2>
-<p><strong>The mass basis is invisible to colour.</strong> The rotation that diagonalises the quark masses acts on flavour indices and commutes with $T^a$, so the QCD row is the same in every flavour basis. This is why QCD has no mixing matrix: the matrix that appears in the charged current appears there because the weak ladder changes flavour, and colour does not.</p>
+<p><strong>The mass basis is invisible to colour.</strong> The rotation that diagonalises the quark masses acts on flavour indices and commutes with $T_a$, so the QCD row is the same in every flavour basis. This is why QCD has no mixing matrix: the matrix that appears in the charged current appears there because the weak ladder changes flavour, and colour does not.</p>
 <p><strong>The coupling runs.</strong> $g_s$ is one of the eighteen constants at a stated scale; its value at another scale is given by the renormalisation-group equation, and the one-loop coefficient is negative, which is asymptotic freedom. The running is a property of the coefficient and not a new row.</p>
 <p><strong>The $\theta$ term is not part of the row.</strong> $G\tilde G$ is a total derivative and contributes no vertex; it is the nineteenth parameter and none of the pieces. <a href="what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html">What the List Omits</a> states its status.</p>
 <h2 id="checks">Checks</h2>
@@ -142,12 +142,12 @@ $$</p>
 <li>The flavour blindness. The coefficient does not depend on $f$, because the gluon couples to colour and not to flavour.</li>
 <li>The lepton absence. The generator acts as zero on a colour singlet.</li>
 <li>The photon and $Z$ absence. No field in the content carries both colour and electroweak charge.</li>
-<li>The basis independence. $T^a$ commutes with the flavour rotation, so the row has no mixing matrix.</li>
-<li>The vertex. $-ig_s\gamma^\mu T^a$, with the colour factor multiplying the trace.</li>
+<li>The basis independence. $T_a$ commutes with the flavour rotation, so the row has no mixing matrix.</li>
+<li>The vertex. $-ig_s\gamma_\mu T_a$, with the colour factor multiplying the trace.</li>
 <li>The $\theta$ term. A total derivative, a parameter and not a row.</li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>QCD is one row of the forty-seven: a single monomial with one coupling $g_s$, one colour matrix $T^a$ summed over eight generators, and sums over three colours and six flavours folded inside it.</p>
+<p>QCD is one row of the forty-seven: a single monomial with one coupling $g_s$, one colour matrix $T_a$ summed over eight generators, and sums over three colours and six flavours folded inside it.</p>
 <p>The eight generators are the adjoint of $\mathrm{SU}(3)_c$ and the three colours are its fundamental; the colour factor $C_F=4/3$ follows from $N_c=3$ and is a rational number, not a measurement. The single coupling is the statement that colour is unbroken and flavour-blind.</p>
 <p>The row has no mixing matrix, because colour commutes with the flavour rotation, and no photon or $Z$ partner, because no field carries both colour and electroweak charge. The $\theta$ term is a total derivative and belongs to the parameters, not to the rows.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -160,7 +160,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$G^a_\mu$</td>
+<td>$G_{a,\mu}$</td>
 <td>The eight gluon fields, $a=1,\dots,8$</td>
 </tr>
 <tr>

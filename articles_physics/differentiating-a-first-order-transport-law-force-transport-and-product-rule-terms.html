@@ -83,9 +83,9 @@ $$</p>
 <p>with $\mathcal S$ the source, zero where the rung's law is a strict conservation. <strong>The left side is a divergence; the equation is first order in $\mathcal Q$; and differentiating it once produces the three kinds.</strong></p>
 <p><strong>The two derivatives that matter, and why they are different.</strong> A <em>partial</em> derivative $\partial_{t'}$ differentiates at fixed position; a <em>material</em> derivative</p>
 <p>$$
-\frac{\mathrm{D}}{\mathrm{D}t}=\partial_{t'}+u^{\imath}\partial_{\imath}
+\frac{\mathrm{D}}{\mathrm{D}t}=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}
 $$</p>
-<p>differentiates along the flow. <strong>The convective term $u^{\imath}\partial_{\imath}$ is the difference between the two, and it is where the second kind of term is born.</strong> The corpus's notation is <a href="the-euler-and-continuity-equations-in-biquaternionic-form.html">The Euler and Continuity Equations'</a>.</p>
+<p>differentiates along the flow. <strong>The convective term $\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}$ is the difference between the two, and it is where the second kind of term is born.</strong> The corpus's notation is <a href="the-euler-and-continuity-equations-in-biquaternionic-form.html">The Euler and Continuity Equations'</a>.</p>
 <p><strong>The matrix rung's notation, because the article's sharpest case is there.</strong> The pair momentum is $M_{kl}$, the inertia is $q_{kl}=\rho_{k}-\rho_{l}$, the internal velocity is $\Omega_{\imath,kl}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$, and the guidance relation is $\Omega_{\imath,kl}=M_{kl}/q_{kl}$. <strong>The three kinds appear there with names, and the correspondence to the scalar case is exact</strong>; the last section before the summary states it.</p>
 <h2 id="differentiating-the-transport-law-the-three-kinds">Differentiating the Transport Law: The Three Kinds</h2>
 <p><strong>One differentiation, three kinds of term, and the split is forced by the product rule.</strong> Differentiate the transport law once with respect to $t'$ and use the flow's own equation to eliminate $\partial_{t'}\mathcal Q$; the product rule produces</p>
@@ -128,7 +128,7 @@ $$</p>
 </table></div>
 <p><strong>The acceleration term is the one that makes the equation second order, and it is the only one that does.</strong> It is the second derivative of the transported quantity, so it is the term that turns a first-order transport law into a second-order equation. <strong>Nothing else in the display is second order in $\mathcal Q$</strong>, and that is the first thing to check when classifying: a term that is not second order in the quantity is not the acceleration.</p>
 <p><strong>The transport term is the flow carrying the quantity, and it is a genuine dynamical term.</strong> It vanishes when the quantity's rate is uniform in space, and it does not vanish when the flow is uniform — because the flow's <em>carrying</em> is what the term records. <strong>At the matrix rung it is the commutator $[\Omega,\Pi]$, and the commutator is the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian</strong>: the flow carries the momentum and rotates it as it carries, and the rotation is the commutator.</p>
-<p><strong>The product-rule term is the one that must be named carefully, and the article names it by its origin rather than by its appearance.</strong> It arises because the differentiation was applied to $\mathcal Q\,\partial_{t'}u^{\imath}$ — a product of two factors — and both factors vary. <strong>Its size is set by how fast the flow's own derivative changes, multiplied by the quantity being carried.</strong> In a chart where the flow's derivative is uniform, the term is a total derivative and integrates away; in a chart where it is not, the term is nonzero and carries no dynamical information about $\mathcal Q$ at all.</p>
+<p><strong>The product-rule term is the one that must be named carefully, and the article names it by its origin rather than by its appearance.</strong> It arises because the differentiation was applied to $\mathcal Q\,\partial_{t'}u_{\imath}$ — a product of two factors — and both factors vary. <strong>Its size is set by how fast the flow's own derivative changes, multiplied by the quantity being carried.</strong> In a chart where the flow's derivative is uniform, the term is a total derivative and integrates away; in a chart where it is not, the term is nonzero and carries no dynamical information about $\mathcal Q$ at all.</p>
 <h2 id="the-three-tests">The Three Tests</h2>
 <p><strong>A term that sits on the left-hand side where a force could sit is not thereby a force.</strong> The article gives three tests, each of which a genuine force term passes and the product-rule term fails. <strong>They are independent, and a term that passes all three is a force for the purposes of this corpus.</strong></p>
 <h3 id="test-one-the-vanishing-test">Test One: The Vanishing Test</h3>
@@ -286,7 +286,7 @@ $$</p>
 <td>the transport law's source</td>
 </tr>
 <tr>
-<td>$\mathrm{D}/\mathrm{D}t=\partial_{t'}+u^{\imath}\partial_{\imath}$</td>
+<td>$\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath} \partial_{\imath}$</td>
 <td>the material derivative</td>
 </tr>
 <tr>

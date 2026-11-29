@@ -93,7 +93,7 @@ $$</p>
 <p><strong>Two definitions make the auxiliary terms in the box unambiguous.</strong> $\mathcal{L}_{\mathrm{gf}}$ is the <em>one-prototype</em> fixing density $-\frac{1}{2\zeta}(\partial\!\cdot\!A)^{2}$, so the box's $15\,\mathcal{L}_{\mathrm{gf}}$ is the whole abelian fixing. $\mathcal{L}_{\theta_{4}}$ is the <strong>sum over the fifteen</strong>, $\mathcal{L}_{\theta_{4}}=\sum_{a=1}^{15}\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}F_{a,\imath\jmath}F_{a,\kappa\lambda}$ — equal to $15\times$ the prototype since at $g_{4}=0$ the fifteen differ only by label. <strong>The ghost pair is not in the box at all</strong>: it is auxiliary, it is set aside, and the argument for leaving it out is given below, where it will be shown that its determinant stops depending on the fields.</p>
 <p>$$
 \begin{aligned}
-\mathcal{L}_{\mathrm{conn}}&amp;={}-\tfrac14\,F_{\imath\jmath}F^{\imath\jmath},
+\mathcal{L}_{\mathrm{conn}}&amp;={}-\tfrac14\,\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},
 \qquad F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}
 &amp;&amp;\text{one prototype connection}\\[2pt]
 \mathcal{L}_{\mathrm{Weyl}}&amp;={}\bar\xi\,\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}\Bigr)\xi
@@ -102,9 +102,9 @@ $$</p>
 -\mu_{\Phi}^{2}\operatorname{tr}\Xi^{2}-\mu_{2}^{2}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 -\sum_{k=1}^{4}\lambda_{k}\,\mathcal{O}_{k}(\Xi)
 &amp;&amp;6\ \text{constants}\\[2pt]
-\mathcal{L}_{Y}&amp;={}y_{\alpha\beta}\,\bar\xi^{\alpha}\Xi_{0}\,\xi^{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi^{\alpha}\xi^{\beta}+\text{h.c.}
+\mathcal{L}_{Y}&amp;={}\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}
 &amp;&amp;8\ \text{constants}\\[2pt]
-\mathcal{L}_{\mathrm{gf}}&amp;={}-\frac{1}{2\zeta}\bigl(\partial_{\imath}A^{\imath}\bigr)^{2}
+\mathcal{L}_{\mathrm{gf}}&amp;={}-\frac{1}{2\zeta}\bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} A_{\imath}\bigr)^{2}
 &amp;&amp;\text{auxiliary}\\[2pt]
 \mathcal{L}_{\theta_{4}}&amp;={}\theta_{4}\,\varepsilon^{\imath\jmath\kappa\lambda}F_{\imath\jmath}F_{\kappa\lambda}
 &amp;&amp;\text{auxiliary, a total derivative}
@@ -329,7 +329,7 @@ $$</p>
 </tr>
 <tr>
 <td>$2$</td>
-<td>$i\bar\sigma^{\imath}\partial_{\imath}\xi_{f}=0$</td>
+<td>$i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} \partial_{\imath}\xi_{f}=0$</td>
 <td>$16$</td>
 <td>$0$</td>
 </tr>
@@ -348,14 +348,14 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>The scalar split is the parent articles' and is unchanged by the value.</strong> With $\mu_{\Phi}^{2}&gt;0$ and $\mu_{2}^{2}&gt;0$ the minimum is at $\Xi=0$, the quadratic form is already diagonal in the trace and traceless parts, and the two eigenvalues are $\mu_{\Phi}^{2}$ fifteen times and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ once — <a href="the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html">the two-masses article</a>.</p>
-<p><strong>No vector mass appears, and the reason is invariance rather than choice.</strong> A term $M^{2}\operatorname{tr}A_{\imath}A^{\imath}$ is not invariant under a local $\mathrm{SU}(4)$: the transformation $A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\tfrac{i}{g_{4}}U\partial_{\imath}U^{\dagger}$ turns the quadratic form into something else. <strong>That is why the parent expression prints no such row, and why the census refuses one before this article's move is made.</strong> The fifteen connections are massless above VR at every value of $g_{4}$.</p>
+<p><strong>No vector mass appears, and the reason is invariance rather than choice.</strong> A term $M^{2}\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is not invariant under a local $\mathrm{SU}(4)$: the transformation $A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\tfrac{i}{g_{4}}U\partial_{\imath}U^{\dagger}$ turns the quadratic form into something else. <strong>That is why the parent expression prints no such row, and why the census refuses one before this article's move is made.</strong> The fifteen connections are massless above VR at every value of $g_{4}$.</p>
 <p><strong>The obvious objection is that abelian invariance might admit a mass, and it does not.</strong> The temptation runs: <em>after $g_{4}=0$ the local symmetry is abelian, so $A_{a}^{\imath}A_{a,\imath}$ is invariant.</em> <strong>It is not, and this is worth the computation because the answer is the article's title.</strong></p>
 <p>$$
 A_{\imath}\ \mapsto\ A_{\imath}+\partial_{\imath}\alpha
 \quad\Longrightarrow\quad
-A_{\imath}A^{\imath}\ \mapsto\ A_{\imath}A^{\imath}+2A^{\imath}\partial_{\imath}\alpha+\partial_{\imath}\alpha\,\partial^{\imath}\alpha ,
+\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\ \mapsto\ \sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}+2\sum_{\imath}\varepsilon_{\imath}A_{\imath} \partial_{\imath}\alpha+\partial_{\imath}\alpha\,\partial^{\imath}\alpha ,
 $$</p>
-<p><strong>which is not $A_{\imath}A^{\imath}$.</strong> The change is a total derivative only for the cross term, and the $\partial\alpha\,\partial\alpha$ piece is not a total derivative at all. <strong>So a mass term breaks the abelian redundancy exactly as it breaks the non-abelian one</strong>, and the Proca term is the <em>unitary-gauge form</em> of a mass — the gauge has been fixed by hand and the redundancy is gone, not respected.</p>
+<p><strong>which is not $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$.</strong> The change is a total derivative only for the cross term, and the $\partial\alpha\,\partial\alpha$ piece is not a total derivative at all. <strong>So a mass term breaks the abelian redundancy exactly as it breaks the non-abelian one</strong>, and the Proca term is the <em>unitary-gauge form</em> of a mass — the gauge has been fixed by hand and the redundancy is gone, not respected.</p>
 <p><strong>So the correct chain of reasoning is shorter than the tempting one and stronger.</strong> No gauge-invariant vector mass exists in the expression at any value of $g_{4}$; the census refused the row above VR because the invariant is not available, <strong>and the refusal is a statement about index structure rather than about the value of a coupling.</strong> At $g_{4}=0$ the refusal stands for the same reason, one group smaller. <strong>Adding a Proca mass by hand would not be this particular case; it would be a different theory with a longer row list and a broken redundancy</strong>, and it would also be a <em>below-VR</em> theory in disguise, since the Proca form is what a condensate produces when it is eaten. <strong>A particular case selects among terms that are present; it cannot create one, and it cannot break a symmetry the expression respects.</strong></p>
 <p><strong>And there is no Maxwell equation here, no Dirac equation and no Klein–Gordon equation.</strong> Those three names denote the equations of the photon, the electron and the Higgs field, and above VR none of those three particles exists: the photon is not among the fifteen, the fermions are a massless quartet content with no distinguished line, and the scalar is a $4\times4$ matrix with no doublet structure. <strong>The structures in the table are the free equation of an abelian connection, the free equation of a massless Weyl field, and the free equation of a real scalar.</strong> <strong>$\partial_{\imath}F^{\imath\jmath}=0$ is Maxwell-shaped and that is not concealed: it <em>is</em> the free Maxwell equation written on a connection that is not the photon's</strong> — the shape is a property of the two-form, and the corpus's point is that the object carrying it is one of fifteen above VR rather than one below it. <strong>The names are refused for the objects and not for the shapes.</strong></p>
 <h2 id="the-counts">The Counts</h2>
@@ -430,7 +430,7 @@ $$</p>
 <li>$15=1+2+4+8$ becomes $14=2+4+8$; the four blocks become three.</li>
 <li>$7=5+2$: five types carry $g_{4}$, two carry $\lambda$ and $y$.</li>
 <li>Eleven rows in, eleven rows out, because no coefficient is $g_{4}$ or $1/v$; the fixing and the ghost pair are auxiliary and lie outside the eleven either way.</li>
-<li>No vector mass at any $g_{4}$: $A_{\imath}A^{\imath}\to A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$ under an abelian transformation, so the term is not invariant and the census refuses the row.</li>
+<li>No vector mass at any $g_{4}$: $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\to A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$ under an abelian transformation, so the term is not invariant and the census refuses the row.</li>
 <li>Sixteen scalars, two masses: $15+1=16$, at $\mu_{\Phi}^{2}$ and $\mu_{\Phi}^{2}+4\mu_{2}^{2}$ — the four being $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=4$ on $\Xi\propto\mathbb 1$, with no $\tfrac12$ on $\mu_{2}^{2}$.</li>
 <li>$\zeta$ and $\theta_{4}$ unchanged: a value moves no parameter that is not the value.</li>
 <li>The local symmetry acts on the connections only, as $[\mathrm{U}(1)]^{15}$; matter retains global $\mathrm{SU}(4)$ and no local action.</li>
@@ -450,7 +450,7 @@ $$</p>
 <p><strong>So there are no ghost loops, no gauge-fixing dependence and no running of a gauge coupling — because there is no gauge coupling</strong> — <strong>but the Yukawa coupling remains and the scalar integral is not the scalar sector's own.</strong> The only interactions left are the quartic and the Yukawa, <strong>both written without a derivative, so every vertex is momentum-independent and momentum lives only in the propagators.</strong></p>
 <p><strong>No row of the ledger is deleted, and the reason is structural.</strong> $g_{4}$ is the only one of the fifteen constants that multiplies a piece inside a row instead of being a row's coefficient, so it empties three rows' interiors without removing the rows. <strong>The ghost pair is auxiliary and lies outside the eleven, so it is not an exception to that:</strong> what happens to it is that its determinant becomes field-independent and the pair drops out of the path integral.</p>
 <p><strong>The five dying types are $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$ and $AA\Xi\Xi$; the two survivors are the scalar quartic and the Yukawa coupling.</strong> So the case is force-free and not free: the scalar matrix still interacts with itself and still masses the fermions, while the fifteen connections lose every vertex, every source and every mass.</p>
-<p><strong>No vector mass appears at any value of $g_{4}$</strong>, because $A_{\imath}A^{\imath}$ is not invariant under an abelian transformation either, so the census's refusal is a statement about index structure and not about a coupling; <strong>and no Maxwell, Dirac or Klein–Gordon equation appears as a physical one either</strong>, the shapes being the two-form's and the names being below-VR particles'.</p>
+<p><strong>No vector mass appears at any value of $g_{4}$</strong>, because $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is not invariant under an abelian transformation either, so the census's refusal is a statement about index structure and not about a coupling; <strong>and no Maxwell, Dirac or Klein–Gordon equation appears as a physical one either</strong>, the shapes being the two-form's and the names being below-VR particles'.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>

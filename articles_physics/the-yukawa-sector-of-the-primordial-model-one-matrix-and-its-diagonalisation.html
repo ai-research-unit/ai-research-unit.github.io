@@ -71,7 +71,7 @@
       <div class="article-body">
         <h1 id="the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation"><strong>The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>One operator, one matrix, two masses, and no phase.</strong> The Yukawa sector of this model is $\mathcal{L}_{Y}=y_{\alpha\beta}\,\bar\xi^{\alpha\dagger}Ξ\,\xi^{\beta}+\text{h.c.}$, with $y$ a $2\times2$ complex matrix on the copy index. <strong>That is the whole sector</strong>: no second Higgs, no second condensate, and no matrix whose diagonalisation could disagree with the first one's.</p>
+<p><strong>One operator, one matrix, two masses, and no phase.</strong> The Yukawa sector of this model is $\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}^{\dagger}Ξ\,\xi_{\beta}+\text{h.c.}$, with $y$ a $2\times2$ complex matrix on the copy index. <strong>That is the whole sector</strong>: no second Higgs, no second condensate, and no matrix whose diagonalisation could disagree with the first one's.</p>
 <p><strong>What it fixes and what it cannot.</strong></p>
 <ul>
 <li><strong>It fixes the fermion masses up to two numbers.</strong> $y$ has eight real parameters, six of them are rotations that nothing in the model can see, and <strong>two survive: the eigenvalues.</strong></li>
@@ -87,7 +87,7 @@
 <h2 id="the-one-operator-and-its-parameter-count">The One Operator, and Its Parameter Count</h2>
 <p><strong>The operator, written with the indices visible.</strong></p>
 <p>$$
-\mathcal{L}_{Y}=y_{\alpha\beta}\,\bar\xi^{\alpha\dagger}_{\,i}\,Ξ_{ij}\,\xi^{\beta}_{j}+\text{h.c.},
+\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}^{\dagger}_{\,i}\,Ξ_{ij}\,\xi_{\beta,j}+\text{h.c.},
 \qquad i,j\in\{t,x,y,z\},\quad \alpha,\beta\in\{1,2\}.
 $$</p>
 <p><strong>It is invariant and the invariance is one line of representation arithmetic.</strong> $\xi$ is a $\mathbf 4$, $\bar\xi$ a $\bar{\mathbf4}$, and $Ξ$ a Hermitian $4\times4$, which is $\mathbf{15}\oplus\mathbf1$. <strong>$\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ contains the identity, so the product contracts to a singlet</strong>, and the contraction is the matrix trace read in the quartet index.</p>
@@ -107,12 +107,12 @@ $$</p>
 <td>—</td>
 </tr>
 <tr>
-<td>rephasing $\xi^{\alpha}$</td>
+<td>rephasing $\xi_{\alpha}$</td>
 <td>$-2$</td>
 <td>two independent phase rotations of the quartet fields</td>
 </tr>
 <tr>
-<td>rephasing $\bar\xi^{\alpha}$</td>
+<td>rephasing $\bar\xi_{\alpha}$</td>
 <td>$-2$</td>
 <td>two independent phase rotations of the conjugate fields</td>
 </tr>
@@ -155,7 +155,7 @@ $$</p>
 <td>$3v\,|y_{1}|$</td>
 </tr>
 <tr>
-<td>$u^{r},u^{g},u^{b}$</td>
+<td>$u_{r},u_{g},u_{b}$</td>
 <td>spatial, copy $1$</td>
 <td>$v\,|y_{1}|$</td>
 </tr>
@@ -165,7 +165,7 @@ $$</p>
 <td>$3v\,|y_{2}|$</td>
 </tr>
 <tr>
-<td>$d^{r},d^{g},d^{b}$</td>
+<td>$d_{r},d_{g},d_{b}$</td>
 <td>spatial, copy $2$</td>
 <td>$v\,|y_{2}|$</td>
 </tr>
@@ -338,7 +338,7 @@ $$</p>
 <td>the Yukawa matrix on the copy index, $2\times2$ complex</td>
 </tr>
 <tr>
-<td>$\xi^{\alpha}_{i}$, $\bar\xi^{\alpha}_{i}$</td>
+<td>$\xi_{\alpha,i}$, $\bar\xi_{\alpha,i}$</td>
 <td>the sixteen Weyl fields, quartet index $i$, copy index $\alpha$</td>
 </tr>
 <tr>

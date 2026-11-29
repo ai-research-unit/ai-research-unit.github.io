@@ -95,7 +95,7 @@ which replaces $t_{c_{3}}$ of the older passage and gives $\operatorname{tr}(t_{
 <p><strong>The coordinates, stated once.</strong> The derivative is $\partial/\partial R_{\imath}$, the metric is $\delta_{\imath\jmath}=(1,1,1,1)$, and every index is low: a contraction is a plain sum, $\sum_{\imath}X_{\imath}Y_{\imath}$, with no sign hidden in the metric.</p>
 <p><strong>The quartet index runs over $(t,x,y,z)$</strong>, and the three spatial lines are $x,y,z$ under the names $r,g,b$ used in <a href="classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html">the fermion classification</a>. <strong>The two namings are one convention</strong>, and this article writes $x,y,z$ when it reads an array and $r,g,b$ when it names a particle.</p>
 <p><strong>The generators are anti-Hermitian and traceless, and the arrays are read by columns.</strong> The printed matrices are the $G_{a}$ of <a href="construction-of-the-axf-matrices-of-the-fifteen-generators.html">the construction article</a>; a matrix unit $E_{\imath\jmath}$ has a $1$ in row $\imath$, column $\jmath$. <strong>The generators the rules are written in are Hermitian</strong>, $t_{a}=iG_{a}/\sqrt{2n_{a}}$ with $n_{a}=\operatorname{tr}(G_{a}^{\dagger}G_{a})$ equal to $2$ for the thirteen planes and diagonals and $12$ for the corner, the spatial diagonal $c_{3}=d_{2}-d_{3}$ being taken at its own norm $6$, so that $t_{a}^{\dagger}=t_{a}$ and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; <a href="the-lagrangian-and-the-primordial-model.html">The Lagrangian and the Primordial Model</a> fixes that passage once. <strong>The printed arrays carry the anti-Hermitian convention and the $i$ that makes them Hermitian is one step, the trace-norm rescaling the other, and a vertex read off a printed array without both is wrong by the product.</strong></p>
-<p><strong>The bookkeeping of the sixteen.</strong> The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi^{i}$, and each comes in two copies labelled by an index the model does not representative. <strong>Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.</strong></p>
+<p><strong>The bookkeeping of the sixteen.</strong> The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi_{i}$, and each comes in two copies labelled by an index the model does not representative. <strong>Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.</strong></p>
 <h2 id="the-lagrangian-the-rules-come-from">The Lagrangian the Rules Come From</h2>
 <p><strong>One covariant derivative covers all fifteen fields.</strong></p>
 <p>$$
@@ -225,7 +225,7 @@ $$</p>
 <td>the sixteen fermions</td>
 <td>$16$</td>
 <td>$0$</td>
-<td>$i\bar\sigma^{\imath}k_{\imath}/k^{2}$ per Weyl field</td>
+<td>$i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} k_{\imath}/k^{2}$ per Weyl field</td>
 </tr>
 <tr>
 <td>$\Xi$'s sixteen components</td>
@@ -326,7 +326,7 @@ $$</p>
 <h2 id="the-three-connection-vertices">The Three-Connection Vertices</h2>
 <p><strong>Every three-connection vertex is a structure constant, and the structure constants are the bracket table.</strong></p>
 <p>$$
-\Gamma_{abc}^{\imath\jmath\ell}(k_{1},k_{2},k_{3})=g_{4}f_{abc}\bigl[(k_{1}-k_{2})^{\ell}g^{\imath\jmath}+(k_{2}-k_{3})^{\imath}g^{\jmath\ell}+(k_{3}-k_{1})^{\jmath}g^{\ell\imath}\bigr].
+\Gamma_{abc,\imath\jmath\ell}(k_{1},k_{2},k_{3})=g_{4}f_{abc}\bigl[(k_{1}-k_{2})_{\ell}G_{\imath\jmath}+(k_{2}-k_{3})_{\imath}G_{\jmath\ell}+(k_{3}-k_{1})_{\jmath}G_{\ell\imath}\bigr].
 $$</p>
 <p><strong>The count is exact, and the number of triples depends on the basis the brackets are read in.</strong> Of the $\binom{15}{2}=105$ pairs, <strong>$80$ have a nonzero bracket in either basis</strong>. The number of distinct index triples is <strong>$31$ in the printed basis and $29$ once $d_{2},d_{3}$ are rotated to $c_{2},c_{3}$</strong>, because the rotation mixes the two spatial diagonals and lets two triples that were separate stand on one. <strong>The rules are written in the orthonormal basis, so the vertex runs over $29$ triples</strong>; the six brackets tabulated below are printed-basis values, and that is why $31$ is the number to expect from them.</p>
 <p><strong>Six brackets, computed and printed.</strong></p>

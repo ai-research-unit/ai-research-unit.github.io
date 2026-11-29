@@ -74,7 +74,7 @@
 <p><strong>The question.</strong> Rows $1$, $2$ and $3$ are the only rows of the eleven that carry no parameter. <strong>What fixes their coefficients, and what does each of them propagate?</strong></p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}F_{\imath\jmath}F^{\imath\jmath},\qquad
+\boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},\qquad
 +\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
 +\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}\Xi\bigr).\;}
 $$</p>
@@ -135,11 +135,11 @@ $$</p>
 $$</p>
 <p><strong>which is $\tfrac12$ of $(\partial A)^{2}$ per real component and per Lorentz index — the canonical normalisation of a real vector, fifteen times over.</strong> The $30$ real components are $15\times4$, and each of them is canonical once the coefficient is $\tfrac14$ on the sum. <strong>Change the coefficient and the fifteen cease to be canonical together</strong>, which is why the number is fixed by one requirement and not fifteen.</p>
 <p><strong>The basis in which the same physics needs $\tfrac18$.</strong> Written with the printed arrays $G_{a}$ instead of the normalised $t_{a}$, the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, <strong>so the coefficient is not $\tfrac14$ and not $\tfrac18$ uniformly</strong>: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner. <strong>That is why every vertex of this category is read from $t_{a}$</strong>, and why <a href="the-lagrangian-and-the-primordial-model.html">the primordial action</a> fixes the passage from the printed arrays to $t_{a}$ once, in one rescaling and one rotation of the diagonal frame.</p>
-<p><strong>What the row does not carry.</strong> No mass: a term $\operatorname{tr}A_{\mu}A^{\mu}$ is invariant under a global transformation and <strong>not under a local one</strong>, since $A_{\mu}\mapsto UA_{\mu}U^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$ turns the quadratic form into something else. <strong>No cubic $F^{3}$</strong>: the curvature carries dimension two, so the cube carries six. <strong>No derivative of the curvature</strong>: dimension five. <strong>And no $\theta_{4}$</strong>: the topological density is a total derivative and the fourth condition excluded it, which is why <a href="the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">the complete Lagrangian</a> prints it on the last line and not among the eleven.</p>
+<p><strong>What the row does not carry.</strong> No mass: a term $\operatorname{tr}\sum_{\mu}\varepsilon_{\mu}A_{\mu} A_{\mu}$ is invariant under a global transformation and <strong>not under a local one</strong>, since $A_{\mu}\mapsto UA_{\mu}U^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$ turns the quadratic form into something else. <strong>No cubic $F^{3}$</strong>: the curvature carries dimension two, so the cube carries six. <strong>No derivative of the curvature</strong>: dimension five. <strong>And no $\theta_{4}$</strong>: the topological density is a total derivative and the fourth condition excluded it, which is why <a href="the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">the complete Lagrangian</a> prints it on the last line and not among the eleven.</p>
 <h2 id="row-2-the-fermion-and-why-there-is-no-half">Row 2: The Fermion, and Why There Is No Half</h2>
 <p><strong>A fermion has no $\tfrac12$ because it has no real component to halve.</strong> A real scalar needs $\tfrac12(\partial\phi)^{2}$ so that its conjugate momentum is $\dot\phi$; <strong>a Grassmann field's kinetic term already carries the right coefficient at $1$</strong>, and the two-component form makes the point in one line:</p>
 <p>$$
--\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sigma^{\imath}D_{\imath}\,\xi_{f},
+-\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} D_{\imath}\,\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}A_{a,\imath}\bigl(t_{a}\otimes\mathbb 1_{2}\bigr)\xi_{f}.
 $$</p>
@@ -184,7 +184,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\xi_{f}$, sixteen</td>
-<td>$-i\xi^{\dagger}\bar\sigma^{\imath}\partial_{\imath}\xi$</td>
+<td>$-i\xi^{\dagger}\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} \partial_{\imath}\xi$</td>
 <td>$i\bar\sigma\cdot k/k^{2}$</td>
 </tr>
 <tr>

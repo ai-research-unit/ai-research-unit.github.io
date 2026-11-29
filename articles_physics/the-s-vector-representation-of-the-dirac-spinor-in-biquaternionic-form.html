@@ -187,7 +187,7 @@ $$</p>
 \tilde{Ξ}^{\dagger}C_0\,\Gamma C_{\imath}\tilde{Ξ} = \sum_{\jmath,k}\epsilon_{\jmath}\epsilon_{\imath}\, G_{\imath}\, \check c_{k\imath\jmath}\, G^*_{\jmath} .
 $$
 Here $\Gamma:\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$ and $C_{\imath}:\tilde{Ξ}\mapsto i a_{\imath}\tilde{Ξ} b_{\imath}$, so $\Gamma C_{\imath}:\tilde{Ξ}\mapsto a_{\imath}\tilde{Ξ} b_{\imath}\vec e_z$: the two factors of $i$ cancel by $i^2=-1$, and the axial bilinear carries no explicit imaginary unit. The slot order is the one fixed above: the first slot of $c$ belongs to the left factor, here $G_{\imath}$, the middle slot to the output index $\mu$, and the last slot to the right factor, here $G^*_{\jmath}$. Because the two factors commute as complex numbers, the sum is unchanged if the two are exchanged together with the first and last slots; it is changed if only one of the two is moved. With the opposite attachment, $\sum\epsilon_{\jmath}\epsilon_{\imath} G^*_{\jmath}\check c_{\jmath\imath k}G_{\imath}$, the same sum appears with the opposite sign, and the two readings must not be mixed.</p>
-<p>The charge current is $e\,\pi_{\imath} = e\sum_{\rho,\sigma}\epsilon_\rho\epsilon_\sigma\, G_\rho c_{\rho\imath\sigma}G^*_\sigma = e\,\tilde{Ξ}^{\dagger}C_0C_{\imath}\tilde{Ξ}$, the source's first bilinear, and it is the vector identity above with the summation indices renamed $\upsilon\to\rho$, ${\jmath}\to\sigma$. The operator that carries the split is the right multiplication
+<p>The charge current is $e\,\pi_{\imath} = e\sum_{\rho\sigma}\epsilon_\rho\epsilon_\sigma\, G_\rho c_{\rho\imath\sigma}G^*_\sigma = e\,\tilde{Ξ}^{\dagger}C_0C_{\imath}\tilde{Ξ}$, the source's first bilinear, and it is the vector identity above with the summation indices renamed $\upsilon\to\rho$, ${\jmath}\to\sigma$. The operator that carries the split is the right multiplication
 $$
 \Gamma:\tilde{Ξ}\longmapsto-i\tilde{Ξ}\vec e_z,
 $$
@@ -233,9 +233,9 @@ $$</p>
 $$</p>
 <p>with the covariant derivative</p>
 <p>$$
-\tilde\nabla_{\imath} G_{\imath} = \partial/\partial x_{\imath} G_{\imath} - ieA_{\imath}\, g_{k\rho}\, c_5{}_{\rho\sigma} G_\sigma .
+\tilde\nabla_{\imath} G_{\imath} = \partial/\partial x_{\imath} G_{\imath} - ieA_{\imath}\, g_{k\rho}\, c_{5,\rho\sigma} G_\sigma .
 $$</p>
-<p>On the two parts the connection collapses to an ordinary phase, because $c_5{}_{\rho\sigma}G_{R\sigma}=+G_{R\rho}$ and $c_5{}_{\rho\sigma}G_{L\sigma}=-G_{L\rho}$:</p>
+<p>On the two parts the connection collapses to an ordinary phase, because $c_{5,\rho\sigma}G_{R\sigma}=+G_{R\rho}$ and $c_{5,\rho\sigma}G_{L\sigma}=-G_{L\rho}$:</p>
 <p>$$
 \tilde\nabla_{\imath} G_{Rk} = \bigl(\partial/\partial x_{\imath} - ieA_{\imath}\bigr)G_{Rk},
 \qquad
@@ -258,7 +258,7 @@ so the combination $T_1-T_2=T_1+\overline{T_1}$ is real. The minus comes from th
 \bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde{Ξ}_{R}=0,\qquad\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde{Ξ}_{L}=0,
 $$</p>
 <p>since $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$ is scalar. Each value obeys the Klein–Gordon equation, and the first-order system is the pair, not the square root of a scalar operator. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.</p>
-<p>The bosonization is not canonical. It depends on the choice of the neutral elements $j_{\imath}$ and $u_{\imath}$: the Lagrangian is built from $\check c$, and $\check c$ is built from $j$. Any orthogonal pair with $k\cdot k = -j\cdot j = 1$ serves, they are arbitrary but must be fixed; the remaining symbols $c_{\imath\jmath k}$, $c_5{}_{\rho\sigma}$ and the rest are reconstructed once $j$ and $k$ are chosen.</p>
+<p>The bosonization is not canonical. It depends on the choice of the neutral elements $j_{\imath}$ and $u_{\imath}$: the Lagrangian is built from $\check c$, and $\check c$ is built from $j$. Any orthogonal pair with $k\cdot k = -j\cdot j = 1$ serves, they are arbitrary but must be fixed; the remaining symbols $c_{\imath\jmath k}$, $c_{5,\rho\sigma}$ and the rest are reconstructed once $j$ and $k$ are chosen.</p>
 <h2 id="the-two-equations-and-the-self-dual-form">The Two Equations and the Self-Dual Form</h2>
 <h3 id="the-chiral-pair">The Chiral Pair</h3>
 <p>The massive Dirac equation in the vector representation has <strong>two values</strong>, and the mass couples them. Split into its two values, the equation reads two equations, not one:</p>
@@ -270,9 +270,9 @@ $$
 $$</p>
 <p>where $G_{R\imath}$ and $G_{L\imath}$ are the two parts of $G_{\imath}$: the $+1$ and the $-1$ value of $c_5$,</p>
 <p>$$
-c_5{}_{\imath\jmath}G_{R\jmath}=+G_{R\imath},
+c_{5,\imath\jmath}G_{R\jmath}=+G_{R\imath},
 \qquad
-c_5{}_{\imath\jmath}G_{L\jmath}=-G_{L\imath},
+c_{5,\imath\jmath}G_{L\jmath}=-G_{L\imath},
 \qquad
 G_{\imath}=G_{R\imath}+G_{L\imath}.
 $$</p>
@@ -299,7 +299,7 @@ G_{\imath\jmath} = \bigl(\partial/\partial x_{\imath} G_{\jmath} - im\,j_{\imath
 $$</p>
 <p>The first equation is a self-duality condition on the field strength $G_{\imath\jmath}$, the second a divergence condition with the same mass term, $+im\,j_{\imath} G^*_{\imath}$. The two entries together are the compact equation rewritten at $A_{\imath}=0$, and neither stands alone.</p>
 <h3 id="the-two-parts-and-the-2-form">The Two Parts and the 2-Form</h3>
-<p>The two parts $G_{R\imath}$ and $G_{L\imath}$ of §The Chiral Pair are the two values of $c_5{}_{\imath\jmath}$ read on $G_{\imath}$; the equation of motion is the pair displayed there. The two-form</p>
+<p>The two parts $G_{R\imath}$ and $G_{L\imath}$ of §The Chiral Pair are the two values of $c_{5,\imath\jmath}$ read on $G_{\imath}$; the equation of motion is the pair displayed there. The two-form</p>
 <p>$$
 H_{\imath\jmath} := \sum_{\imath}\epsilon_{\imath}\, G^*_{\imath}\, \check c_{k\imath\jmath}
 $$</p>
@@ -318,9 +318,9 @@ $$</p>
 $$</p>
 <p>a Chern–Pontryagin-type density equal to a total derivative of a Chern–Simons-type current. The Dirac Lagrangian can therefore be modified by that total derivative, which is the entry into the topologically massive connection of the companion article <em>Dual Equivalence of the Dirac and Topologically Massive Connections</em>.</p>
 <h2 id="the-u1-transformation-and-the-de-moivre-theorem">The U(1) Transformation and the De Moivre Theorem</h2>
-<p>The index space carries the involution $c_5{}_{\imath\jmath}$ with the defining property</p>
+<p>The index space carries the involution $c_{5,\imath\jmath}$ with the defining property</p>
 <p>$$
-c_5{}_{\imath\rho} g_{\rho\sigma} c_5{}_{\sigma\jmath} = g_{\imath\jmath},
+c_{5,\imath\rho} g_{\rho\sigma} c_{5,\sigma\jmath} = g_{\imath\jmath},
 \qquad (c_5)^2 = 1 .
 $$</p>
 <p>In the neutral frame $k=(1,0,0,0)$, $j=(0,0,0,-1)$ it acts as</p>
@@ -329,12 +329,12 @@ c_5:k\longmapsto-j,\qquad j\longmapsto-k,\qquad \vec e_1\longmapsto i\vec e_2,\q
 $$</p>
 <p>so it exchanges the two neutral vectors up to a sign and rotates the pair of spacelike directions by $i$. Its values are real on the neutral pair and imaginary on the spacelike pair; it is Hermitian, squares to the identity, and is $g$-antisymmetric,</p>
 <p>$$
-\sum_{\imath} c_5{}_{k\imath}g_{k\jmath} = -\sum_{\imath} g_{\imath k}c_5{}_{k\jmath},
+\sum_{\imath} c_{5,k\imath}g_{k\jmath} = -\sum_{\imath} g_{\imath k}c_{5,k\jmath},
 $$</p>
 <p>so its eigenvalues are $+1$ and $-1$, the two parts are orthogonal, and $e^{-i\theta_{\mathrm{axr}} c_5}$ is an isometry of the quadratic form. It mixes $G_0$ with $G_3$ and $G_1$ with $G_2$; it does not separate time from space, and the action is basis-dependent, the values above being a representative of the chirality rather than the chirality itself.</p>
 <p>The last two of these properties are what make the <em>chiral-type</em> rotation</p>
 <p>$$
-M(\theta_{\mathrm{axr}})_{\imath\jmath} = \delta_{\imath\jmath}\cos\theta_{\mathrm{axr}} - i c_5{}_{\imath\jmath}\sin\theta_{\mathrm{axr}} = \bigl(\exp(-i\theta_{\mathrm{axr}} c_5)\bigr)_{\imath\jmath}
+M(\theta_{\mathrm{axr}})_{\imath\jmath} = \delta_{\imath\jmath}\cos\theta_{\mathrm{axr}} - i c_{5,\imath\jmath}\sin\theta_{\mathrm{axr}} = \bigl(\exp(-i\theta_{\mathrm{axr}} c_5)\bigr)_{\imath\jmath}
 $$</p>
 <p>an isometry of the quadratic form $q(G)=G_{\imath} g_{\imath\jmath}G_{\jmath}$: the $g$-antisymmetry makes the cross terms cancel, and $c_5^2=1$ makes the diagonal terms add to $g$, so $M^{\mathsf T}gM=g$. Because $c_5^2=1$ it also obeys the De Moivre theorem,</p>
 <p>$$
@@ -484,7 +484,7 @@ $$</p>
 <td>Structure constants built on $j$</td>
 </tr>
 <tr>
-<td>$c_5{}_{\imath\jmath}$</td>
+<td>$c_{5,\imath\jmath}$</td>
 <td>The $g$-antisymmetric involution of the index space, $(c_5)^2 = 1$; it carries the value $+1$ on $G_{R}$ and $-1$ on $G_{L}$</td>
 </tr>
 <tr>

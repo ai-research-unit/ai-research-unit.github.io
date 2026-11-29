@@ -73,40 +73,40 @@
 <h2 id="introduction">Introduction</h2>
 <p>This article closes the section's logic. The first article said the source is the derivative of the matter action with respect to the frame and that the dictionary needs no conservation postulate; the three sectoral articles computed the derivative for a scalar, a Maxwell field and a Dirac field. What none of them explained is why no conservation law had to be imposed. This article explains it, and in doing so it locates one more place where the framework's missing half shows.</p>
 <p>The corpus has a strong statement to make about conservation. <em>Energy and Information: Four Conservation Laws from One Identity</em> shows that a single statement — the vanishing of a scalar divergence, or equivalently the invariance of an action under a one-parameter family of transformations — yields the continuity of charge, of energy–momentum, of spin and of probability, one per generator. That is a real result and it is what makes conservation a consequence rather than an axiom.</p>
-<p><strong>The difficulty is the word "divergence".</strong> On the flat frame the two candidates coincide: the ordinary divergence $\partial_{\imath}T^{\imath\jmath}$ and the covariant one $\nabla_{\imath}T^{\imath\jmath}$ are the same number, because the connection vanishes. On a curved frame they are not, and the corpus's identity, being a statement about $\partial$, gives the first. The first is not the conservation law. It is the force density.</p>
+<p><strong>The difficulty is the word "divergence".</strong> On the flat frame the two candidates coincide: the ordinary divergence $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}$ and the covariant one $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}$ are the same number, because the connection vanishes. On a curved frame they are not, and the corpus's identity, being a statement about $\partial$, gives the first. The first is not the conservation law. It is the force density.</p>
 <p><strong>The verification is quantitative.</strong> For a static fluid in a weak field, with $\Phi=-GM/r$ and the pressure in hydrostatic balance, the ordinary divergence of the stress in the radial slot is $p'=-\rho\Phi'=-4.0\times10^{-4}$ at $r=0.5$ with $GM=10^{-3}$, while the covariant divergence is $2.4\times10^{-5}$ — a relative $6\times10^{-3}$, which is the size of $\Phi$ itself. So the covariant divergence vanishes at the order the fluid is balanced and the ordinary one does not, and the difference is the connection.</p>
-<p><strong>That is what this article resolves, and it does so without weakening the corpus.</strong> In Riemann normal coordinates at a point the connection vanishes, so $\partial_{\imath}T^{\imath\jmath}=0$ at that point <em>is</em> $\nabla_{\imath}T^{\imath\jmath}=0$. The corpus's identity is therefore pointwise correct, and the global statement needs the connection that the corpus does not derive. Conservation is a consequence — of the matter action's invariance — and the passage from consequence to law costs one object, the connection, which is the same object the gravitational half would supply.</p>
+<p><strong>That is what this article resolves, and it does so without weakening the corpus.</strong> In Riemann normal coordinates at a point the connection vanishes, so $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$ at that point <em>is</em> $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$. The corpus's identity is therefore pointwise correct, and the global statement needs the connection that the corpus does not derive. Conservation is a consequence — of the matter action's invariance — and the passage from consequence to law costs one object, the connection, which is the same object the gravitational half would supply.</p>
 <h2 id="conventions">Conventions</h2>
 <p>The conventions are the preceding articles'. The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}$ with inverse $G_{\imath\jmath}$, the volume density $\sqrt{|g|}$. Indices are the corpus's, all low, with $G$ for the inverse.</p>
 <p><strong>The two divergences.</strong></p>
 <p>$$
-\partial\!\cdot T\equiv\sum_{\imath}\partial_{\imath}T^{\imath\jmath},
+\partial\!\cdot T\equiv\sum_{\imath}\partial_{\imath}T_{\imath\jmath},
 \qquad
-\nabla\!\cdot T\equiv\sum_{\imath}\nabla_{\imath}T^{\imath\jmath}
-=\partial\!\cdot T+\sum_{\imath\lambda}\Gamma^{\imath}_{\imath\lambda}T^{\lambda\jmath}+\sum_{\imath\lambda}\Gamma^{\jmath}_{\imath\lambda}T^{\imath\lambda},
+\nabla\!\cdot T\equiv\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}
+=\partial\!\cdot T+\sum_{\imath\lambda}\Gamma_{\imath\imath\lambda}T_{\lambda\jmath}+\sum_{\imath\lambda}\Gamma_{\jmath\imath\lambda}T_{\imath\lambda},
 $$</p>
-<p>with $\Gamma^{\imath}_{\lambda\mu}$ the Christoffel symbols of the frame's metric. The second identity is the definition of the covariant derivative and is not a result; what is a result is which of the two the corpus's identity produces.</p>
+<p>with $\Gamma_{\imath\lambda\mu}$ the Christoffel symbols of the frame's metric. The second identity is the definition of the covariant derivative and is not a result; what is a result is which of the two the corpus's identity produces.</p>
 <p><strong>The fluid.</strong> A perfect fluid on a frame is</p>
 <p>$$
-T^{\imath\jmath}=(\rho+p)\,u^{\imath}u^{\jmath}+p\,G^{\imath\jmath},
+T_{\imath\jmath}=(\rho+p)\,u_{\imath}u_{\jmath}+p\,G_{\imath\jmath},
 \qquad
-\sum_{\imath\jmath}g_{\imath\jmath}u^{\imath}u^{\jmath}=-1,
+\sum_{\imath}\varepsilon_{\imath}u_{\imath}u_{\imath}=-1,
 $$</p>
 <p>and its symmetric form is the one the first article's dictionary produces when the matter action depends on the frame only through $g$.</p>
 <p><strong>The identity.</strong> For any matter action invariant under a one-parameter family of transformations, the Noether current $J$ of that family satisfies $\partial\!\cdot J=0$ on shell. Translation invariance gives the stress, phase invariance gives the charge current, and rotation invariance gives the spin. One identity, four laws.</p>
 <h2 id="where-the-corpuss-identity-comes-from">Where the Corpus's Identity Comes From</h2>
 <p><strong>The Noether construction, in the framework's letters.</strong> For an action $S=\int\mathcal L(\tilde\Xi,\partial\tilde\Xi)\,d^{4}x$ invariant under $x\mapsto x+\zeta$ with $\zeta$ constant, the stress is</p>
 <p>$$
-T^{\imath\jmath}=\frac{\partial\mathcal L}{\partial(\partial_{\imath}\tilde\Xi)}\,\partial^{\jmath}\tilde\Xi-g^{\imath\jmath}\mathcal L,
+T_{\imath\jmath}=\frac{\partial\mathcal L}{\partial(\partial_{\imath}\tilde\Xi)}\,\partial_{\jmath}\tilde\Xi-G_{\imath\jmath}\mathcal L,
 $$</p>
-<p>and the invariance gives $\partial_{\imath}T^{\imath\jmath}=0$ on shell. This is the corpus's derivation and it is the standard one; the framework's contribution is that the objects have a definite home and that the four laws come from one statement.</p>
+<p>and the invariance gives $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$ on shell. This is the corpus's derivation and it is the standard one; the framework's contribution is that the objects have a definite home and that the four laws come from one statement.</p>
 <p><strong>What the derivation uses, and it is a hypothesis that the corpus states.</strong> The translation $\zeta$ is <em>constant in the coordinates</em>, and the derivation uses $\partial_{\imath}\zeta=0$ twice: once to move the derivative off the parameter, once to conclude that the boundary term vanishes. A constant translation is a symmetry of the <em>flat</em> frame's matter action, and of a curved frame's only if the frame is constant. On a frame whose legs vary from point to point, the matter action is not invariant under a constant coordinate translation, because $\sqrt{|g|}$ and $G_{\imath\jmath}$ vary.</p>
 <p><strong>Two ways out, and the corpus takes neither.</strong></p>
-<p><em>Diffeomorphism invariance.</em> If the action were invariant under arbitrary $x\mapsto x+\zeta(x)$, the Noether procedure would give $\nabla_{\imath}T^{\imath\jmath}=0$, with the extra terms combining into the connection. This requires a representation of $\mathrm{Diff}(M)$ on the fields, and the corpus records that the algebra supplies none.</p>
-<p><em>The contracted Bianchi identity.</em> If a gravitational action existed, its own diffeomorphism invariance would give $\nabla_{\imath}\mathcal G^{\imath\jmath}=0$, and the field equation would convert that into $\nabla_{\imath}T^{\imath\jmath}=0$. This requires the missing half, exactly as the first article stated.</p>
+<p><em>Diffeomorphism invariance.</em> If the action were invariant under arbitrary $x\mapsto x+\zeta(x)$, the Noether procedure would give $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$, with the extra terms combining into the connection. This requires a representation of $\mathrm{Diff}(M)$ on the fields, and the corpus records that the algebra supplies none.</p>
+<p><em>The contracted Bianchi identity.</em> If a gravitational action existed, its own diffeomorphism invariance would give $\sum_{\imath}\nabla_{\imath}\mathcal G_{\imath\jmath}=0$, and the field equation would convert that into $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$. This requires the missing half, exactly as the first article stated.</p>
 <p>So the corpus's conservation laws are <em>flat-frame</em> results, exact there and not transportable by the same derivation. The remainder of this article is about how much survives and at what price.</p>
 <h2 id="the-two-divergences-differ-and-by-the-force-density">The Two Divergences Differ, and by the Force Density</h2>
-<p><strong>The physical statement, first.</strong> On a curved frame the ordinary divergence of the stress is not zero and should not be. It is the force density: the rate at which energy and momentum are exchanged with the gravitational field. A fluid in hydrostatic balance has a pressure gradient, and $\partial_{r}T^{rr}=p'$ is nonzero, and it must be — the pressure gradient is what holds the fluid up. The law that vanishes is the covariant one, $\nabla_{\imath}T^{\imath\jmath}=0$, whose radial component is the balance of the pressure gradient against the weight.</p>
+<p><strong>The physical statement, first.</strong> On a curved frame the ordinary divergence of the stress is not zero and should not be. It is the force density: the rate at which energy and momentum are exchanged with the gravitational field. A fluid in hydrostatic balance has a pressure gradient, and $\partial_{r}T_{rr}=p'$ is nonzero, and it must be — the pressure gradient is what holds the fluid up. The law that vanishes is the covariant one, $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$, whose radial component is the balance of the pressure gradient against the weight.</p>
 <p><strong>The verification.</strong> A static, spherically symmetric fluid in the weak field, with $\Phi=-GM/r$, $g_{00}=-(1+2\Phi)$, $g_{\imath\jmath}=(1-2\Phi)\delta_{\imath\jmath}$, and a pressure in hydrostatic balance, $p'=-\rho\Phi'$:</p>
 <div class="table-scroll"><table>
 <thead>
@@ -149,9 +149,9 @@ $$</p>
 <p>Two things in the table are worth reading.</p>
 <p><em>The ordinary divergence is the pressure gradient.</em> Its value matches $p'=-\rho\Phi'$ to about one per cent, the residual being the $\mathcal{O}(\Phi)$ corrections to the metric's spatial part. So $\partial\!\cdot T$ is not small and is not an error: it is the force density, and on a curved frame the force it densities is gravity.</p>
 <p><em>The covariant divergence is smaller by $|\Phi|$.</em> The ratio falls linearly as $GM$ is reduced — $6.5\times10^{-2}$, $6.2\times10^{-3}$, $7.0\times10^{-4}$, $1.6\times10^{-4}$ for $GM=10^{-2}$ down to $10^{-5}$ — which is exactly the behaviour of a quantity that vanishes at leading order and survives only at the next. So $\nabla\!\cdot T=0$ holds to the order at which the fluid is in balance, and $\partial\!\cdot T=0$ does not hold at any order.</p>
-<p><strong>The reading.</strong> The corpus's identity $\partial_{\imath}T^{\imath\jmath}=0$ is the statement that no force acts. On a flat frame that is the conservation law, because no force does act. On a curved frame a force does act — gravity — and the identity fails, not because the identity is wrong but because its hypothesis is. The covariant law is the statement that the <em>total</em> force including gravity vanishes, and it is a different statement with a different derivation.</p>
+<p><strong>The reading.</strong> The corpus's identity $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$ is the statement that no force acts. On a flat frame that is the conservation law, because no force does act. On a curved frame a force does act — gravity — and the identity fails, not because the identity is wrong but because its hypothesis is. The covariant law is the statement that the <em>total</em> force including gravity vanishes, and it is a different statement with a different derivation.</p>
 <h2 id="riemann-normal-coordinates-and-what-the-corpuss-identity-is-worth">Riemann Normal Coordinates, and What the Corpus's Identity Is Worth</h2>
-<p><strong>The reconciliation.</strong> At any point $p$ there are coordinates in which $\Gamma^{\imath}_{\lambda\mu}(p)=0$. In those coordinates the two divergences agree at $p$:</p>
+<p><strong>The reconciliation.</strong> At any point $p$ there are coordinates in which $\Gamma_{\imath\lambda\mu}(p)=0$. In those coordinates the two divergences agree at $p$:</p>
 <p>$$
 \nabla\!\cdot T\big|_{p}=\partial\!\cdot T\big|_{p}
 \qquad\text{whenever }\Gamma(p)=0 .
@@ -175,25 +175,25 @@ $$</p>
 <tbody>
 <tr>
 <td>phase, $\tilde\Xi\mapsto\tilde\Xi e^{i\alpha}$</td>
-<td>$\partial_{\imath}J^{\imath}=0$</td>
-<td>$\nabla_{\imath}J^{\imath}=0$</td>
+<td>$\sum_{\imath}\partial_{\imath}J_{\imath}=0$</td>
+<td>$\sum_{\imath}\nabla_{\imath}J_{\imath}=0$</td>
 <td>the connection in $D_{\imath}$</td>
 </tr>
 <tr>
 <td>translation</td>
-<td>$\partial_{\imath}T^{\imath\jmath}=0$</td>
-<td>$\nabla_{\imath}T^{\imath\jmath}=0$</td>
+<td>$\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$</td>
+<td>$\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$</td>
 <td>the Christoffels, as above</td>
 </tr>
 <tr>
 <td>rotation</td>
-<td>$\partial_{\imath}S^{\imath\jmath k}=\tau^{\jmath k}$</td>
-<td>$\nabla_{\imath}S^{\imath\jmath k}=\tau^{\jmath k}$</td>
+<td>$\sum_{\imath}\partial_{\imath}S_{\imath\jmath k}=\tau_{\jmath k}$</td>
+<td>$\sum_{\imath}\nabla_{\imath}S_{\imath\jmath k}=\tau_{\jmath k}$</td>
 <td>the contortion, if torsion is present</td>
 </tr>
 <tr>
 <td>probability, $\tilde\Xi\mapsto e^{i\beta}\tilde\Xi$</td>
-<td>$\partial_{\imath}(\bar{\tilde\Xi}\gamma^{\imath}\tilde\Xi)=0$</td>
+<td>$\sum_{\imath}\partial_{\imath}(\bar{\tilde\Xi}\gamma_{\imath}\tilde\Xi)=0$</td>
 <td>same with $\nabla$</td>
 <td>the connection, and it cancels for a $U(1)$ phase</td>
 </tr>
@@ -201,7 +201,7 @@ $$</p>
 </table></div>
 <p>Two entries deserve a sentence.</p>
 <p><em>The rotation law is already a torque.</em> Its right-hand side is not zero even flat, and the corpus's spin-half article computes it as a commutator with the rotor connection. On a frame the torque's connection is the same $\vec\Omega_{\imath}$ the Dirac sector could not determine. So two of the four laws — translation and rotation — end at the same open object.</p>
-<p><em>The probability law's connection cancels.</em> A $U(1)$ phase rotation's current is built from $\bar{\tilde\Xi}\gamma^{\imath}\tilde\Xi$, and $\gamma^{\imath}$ is covariantly constant in a metric-compatible connection, so the connection's contribution to $\nabla_{\imath}j^{\imath}$ cancels against its conjugate. This is why the corpus can state the probability current's conservation without a connection, and it is the one of the four laws that transports without repair.</p>
+<p><em>The probability law's connection cancels.</em> A $U(1)$ phase rotation's current is built from $\bar{\tilde\Xi}\gamma_{\imath}\tilde\Xi$, and $\gamma_{\imath}$ is covariantly constant in a metric-compatible connection, so the connection's contribution to $\sum_{\imath}\nabla_{\imath}j_{\imath}$ cancels against its conjugate. This is why the corpus can state the probability current's conservation without a connection, and it is the one of the four laws that transports without repair.</p>
 <h2 id="what-the-article-establishes-and-what-it-leaves">What the Article Establishes and What It Leaves</h2>
 <p><strong>Established.</strong></p>
 <ol>
@@ -233,18 +233,18 @@ $$</p>
 <tbody>
 <tr>
 <td>$\partial\!\cdot T$</td>
-<td>ordinary divergence, $\sum_{\imath}\partial_{\imath}T^{\imath\jmath}$</td>
+<td>ordinary divergence, $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}$</td>
 </tr>
 <tr>
 <td>$\nabla\!\cdot T$</td>
 <td>covariant divergence, with Christoffel terms</td>
 </tr>
 <tr>
-<td>$\Gamma^{\imath}_{\lambda\mu}$</td>
+<td>$\Gamma_{\imath\lambda\mu}$</td>
 <td>Christoffel symbols of the frame's metric</td>
 </tr>
 <tr>
-<td>$u^{\imath}$</td>
+<td>$u_{\imath}$</td>
 <td>fluid four-velocity, normalised to $-1$</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@ $$</p>
 <td>Noether current of a one-parameter family of symmetries</td>
 </tr>
 <tr>
-<td>$\mathcal G^{\imath\jmath}$</td>
+<td>$\mathcal G_{\imath\jmath}$</td>
 <td>Einstein tensor of the frame's metric</td>
 </tr>
 <tr>

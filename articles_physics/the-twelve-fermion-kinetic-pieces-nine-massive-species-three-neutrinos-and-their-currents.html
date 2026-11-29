@@ -73,7 +73,7 @@
 <h2 id="introduction">Introduction</h2>
 <p><strong>The claim.</strong> The list has twelve fermion kinetic pieces, one per species: six quarks summed over colour, three charged leptons, three neutrinos.</p>
 <p>$$
-\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar\psi_f\gamma^\mu\partial_\mu\psi_f ,
+\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar\psi_f\gamma_\mu\partial_\mu\psi_f ,
 \qquad
 \psi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
 $$</p>
@@ -99,7 +99,7 @@ $$</p>
 <td>$u,c,t$</td>
 <td>$\mathbf3$</td>
 <td>$L$, $R$</td>
-<td>$i\bar q\gamma^\mu\partial_\mu q$, summed over colour and flavour</td>
+<td>$i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour</td>
 </tr>
 <tr>
 <td>$d,s,b$</td>
@@ -111,13 +111,13 @@ $$</p>
 <td>$e,\mu,\tau$</td>
 <td>$\mathbf1$</td>
 <td>$L$, $R$</td>
-<td>$i\bar\ell\gamma^\mu\partial_\mu\ell$</td>
+<td>$i\bar\ell\gamma_\mu\partial_\mu\ell$</td>
 </tr>
 <tr>
 <td>$\nu_e,\nu_\mu,\nu_\tau$</td>
 <td>$\mathbf1$</td>
 <td>$L$ only</td>
-<td>$i\bar\nu_L\gamma^\mu\partial_\mu\nu_L$</td>
+<td>$i\bar\nu_L\gamma_\mu\partial_\mu\nu_L$</td>
 </tr>
 </tbody>
 </table></div>
@@ -126,7 +126,7 @@ $$</p>
 <h2 id="the-difference-between-the-nine-and-the-three">The Difference Between the Nine and the Three</h2>
 <p><strong>The nine are Dirac, the three are Weyl.</strong></p>
 <p>$$
-i\bar\psi_f\gamma^\mu\partial_\mu\psi_f
+i\bar\psi_f\gamma_\mu\partial_\mu\psi_f
 \qquad\text{and}\qquad
 i\bar\nu_{L}\gamma^\mu\partial_\mu\nu_L=\tfrac12\,i\bar\nu\gamma^\mu(1-\gamma_5)\partial_\mu\nu .
 $$</p>
@@ -136,9 +136,9 @@ $$</p>
 <h2 id="the-two-currents-each-piece-defines">The Two Currents Each Piece Defines</h2>
 <p><strong>Vector and axial.</strong></p>
 <p>$$
-j^{\mu}_{V,f}=\bar\psi_f\gamma^\mu\psi_f ,
+j^{\mu}_{V,f}=\bar\psi_f\gamma_\mu\psi_f ,
 \qquad
-j^{\mu}_{A,f}=\bar\psi_f\gamma^\mu\gamma_5\psi_f .
+j^{\mu}_{A,f}=\bar\psi_f\gamma_\mu\gamma_5\psi_f .
 $$</p>
 <p><strong>Eleven and one.</strong> A Dirac species defines both. A left-handed neutrino defines one combination only, $j_V-j_A$, because $(1-\gamma_5)$ acting on a left-handed field returns twice the field. The count of independent currents is therefore</p>
 <p>$$
@@ -155,7 +155,7 @@ $$</p>
 <li>The count. $6+3+3=12$.</li>
 <li>The colour sum. Three colours inside one quark piece, and one coefficient for all three.</li>
 <li>The dimension. $\bar\psi\slashed\partial\psi$ has dimension $3+1=4$.</li>
-<li>The Hermiticity. $i\bar\psi\gamma^\mu\partial_\mu\psi$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.</li>
+<li>The Hermiticity. $i\bar\psi\gamma_\mu\partial_\mu\psi$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.</li>
 <li>The projector. $\bigl[\tfrac12(1-\gamma_5)\bigr]^2=\tfrac12(1-\gamma_5)$, so the Weyl piece is written once with a factor $\tfrac12$.</li>
 <li>The current count. $9\times2+3\times1=21$.</li>
 <li>The axial divergence. $\partial_\mu j^\mu_{A,f}=2im_f\bar\psi_f\gamma_5\psi_f$, nonzero exactly for the nine massive species.</li>
@@ -186,7 +186,7 @@ $$</p>
 <td>A left-handed neutrino, one Weyl field</td>
 </tr>
 <tr>
-<td>$\gamma^\mu$, $\gamma_5$</td>
+<td>$\gamma_\mu$, $\gamma_5$</td>
 <td>The Dirac matrices of the frame</td>
 </tr>
 <tr>

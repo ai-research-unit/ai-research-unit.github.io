@@ -82,7 +82,7 @@ g_{\imath\jmath}=\langle\tilde E_{\imath},\tilde E_{\jmath}\rangle_{\natural},
 $$</p>
 <p>and the inverse Gram matrix $G_{\imath\jmath}$ introduced in the neighbouring articles. A boundary is a level set of one coordinate, so the frame splits into a normal direction and three tangential ones. Write the unit normal covector $n_{\imath}$, with</p>
 <p>$$
-n^{\imath}n_{\imath}=\epsilon,\qquad \epsilon=+1 \text{ for a spacelike normal},
+\sum_{\imath}\varepsilon_{\imath}n_{\imath} n_{\imath}=\epsilon,\qquad \epsilon=+1 \text{ for a spacelike normal},
 $$</p>
 <p>and the tangential projector</p>
 <p>$$
@@ -97,11 +97,11 @@ K_{\imath\jmath}=\Theta_{\imath}{}^{k}\nabla_{k}n_{\jmath},
 $$</p>
 <p>the tangential derivative of the normal leg, with $\nabla$ the derivative the frame articles use. Two properties follow at once and neither has to be assumed.</p>
 <p><strong>Symmetry.</strong> Vanishing torsion gives $\nabla_{k}n_{\jmath}-\nabla_{\jmath}n_{k}=0$, and the projector is symmetric, so $K_{\imath\jmath}=K_{\jmath\imath}$. The extrinsic curvature is a symmetric bilinear form on the boundary's tangent space for the same reason the connection is symmetric — because the derivative is torsion-free, which the corpus derives from the algebra's own structure.</p>
-<p><strong>The trace is a divergence.</strong> Because the normal is of unit norm, $n^{\jmath}\nabla_{\imath}n_{\jmath}=\tfrac12\nabla_{\imath}(n^{\jmath}n_{\jmath})=0$, so the projection is redundant under the trace and</p>
+<p><strong>The trace is a divergence.</strong> Because the normal is of unit norm, $\sum_{\jmath}\varepsilon_{\jmath}n_{\jmath}\nabla_{\imath}n_{\jmath}=\tfrac12\nabla_{\imath}\bigl(\sum_{\jmath}\varepsilon_{\jmath}n_{\jmath}n_{\jmath}\bigr)=0$, so the projection is redundant under the trace and</p>
 <p>$$
-K=G^{\imath\jmath}K_{\imath\jmath}=\nabla_{\imath}n^{\imath}.
+K=\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{\imath,\jmath} K_{\imath,\jmath}=\sum_{\imath}\varepsilon_{\imath}\nabla_{\imath} n_{\imath}.
 $$</p>
-<p>This identity is the whole practical content of the construction, and it is why the object is cheap in this framework. The corpus's derivative is a single flat operation, exact and pointwise; $\nabla_{\imath}n^{\imath}$ needs nothing else. The extrinsic curvature's trace is available without a second derivative, a connection coefficient, or a structure constant.</p>
+<p>This identity is the whole practical content of the construction, and it is why the object is cheap in this framework. The corpus's derivative is a single flat operation, exact and pointwise; $\sum_{\imath}\varepsilon_{\imath}\nabla_{\imath} n_{\imath}$ needs nothing else. The extrinsic curvature's trace is available without a second derivative, a connection coefficient, or a structure constant.</p>
 <h2 id="the-gausscodazzi-decomposition-and-the-object-that-pairs-with-math13">The Gauss–Codazzi Decomposition, and the Object That Pairs with $K$</h2>
 <p>The extrinsic curvature is never used alone. It appears as one half of a decomposition of the ambient curvature into the part tangential to the boundary and the part that reaches off it, and the decomposition is what makes the boundary term writable with the induced Gram matrix rather than with the ambient one.</p>
 <p><strong>Gauss.</strong> The intrinsic curvature of the boundary, computed from the induced Gram matrix $h$ and its own derivative, is the ambient curvature projected on the boundary plus a quadratic term in $K$:</p>
@@ -125,18 +125,18 @@ $$</p>
 K=\frac{2}{R}.
 $$</p>
 <p>At $R=0.5$ the discrete divergence returned $3.999999999893$ against $4$ — agreement to $1.1\times10^{-10}$. The factor two is the number of tangential directions, and it is what separates this case from the circle; the two values differ by exactly that factor.</p>
-<p><strong>A Schwarzschild boundary.</strong> The surface $r=\text{const}$ in Schwarzschild, at $\theta=\pi/2$, with the unit normal $n^{a}=(0,\sqrt{f},0,0)$ and $f=1-2M/r$. The exact value is</p>
+<p><strong>A Schwarzschild boundary.</strong> The surface $r=\text{const}$ in Schwarzschild, at $\theta=\pi/2$, with the unit normal $n_{a}=(0,\sqrt{f},0,0)$ and $f=1-2M/r$. The exact value is</p>
 <p>$$
-K=\nabla_{a}n^{a}=\frac{1}{\sqrt{f}}\left(\frac{2}{r}-\frac{3M}{r^{2}}\right),
+K=\sum_{a}\varepsilon_{a}\nabla_{a} n_{a}=\frac{1}{\sqrt{f}}\left(\frac{2}{r}-\frac{3M}{r^{2}}\right),
 $$</p>
 <p>and the discrete divergence was compared at five radii. The agreement is not uniform in $r$ and the reason is the fixed difference step: at $r=2.2M$ the difference was $1.8\times10^{-7}$, at $r=4.5M$ it was $3.4\times10^{-11}$, and at $r=8M$ it was $1.8\times10^{-12}$ — the step is a fixed length while the curvature scale grows with $r$, so the scheme improves as the boundary recedes from the horizon. The outward normal of a large sphere in a weak field gives $2/r$ to leading order, as the sphere check requires, and the correction term $-3M/r^{2}$ is the one that carries the mass.</p>
 <p><strong>What the three checks do not cover.</strong> They are checks of the trace, not of the full tensor. The off-diagonal components of $K_{\imath\jmath}$ were not compared against a closed form, because no boundary in the corpus has a closed-form shear. That is a gap of the same kind as the others in this category: the value that appears in the boundary term is verified, and the object that appears in the boundary term's variation is not.</p>
 <h2 id="the-normalisation-trap">The Normalisation Trap</h2>
 <p>This is the part worth writing down, because it is where a transcription would go wrong.</p>
 <p><strong>The corpus's legs carry lapse and scale factors.</strong> A frame leg is not normalised; the interval's $c^{2}dr_{t}^{2}$ and the spatial legs' scale factors sit inside the legs. So a leg pointing along the normal is $N n$ with $N$ a function, not $n$.</p>
-<p><strong>The naive divergence is wrong twice over.</strong> For a leg $Nn^{a}$,</p>
+<p><strong>The naive divergence is wrong twice over.</strong> For a leg $Nn_{a}$,</p>
 <p>$$
-\nabla_{a}(Nn^{a})=N\,\nabla_{a}n^{a}+n^{a}\partial_{a}N=N K+\partial_{n}N,
+\nabla_{a}(Nn^{a})=N\,\sum_{a}\varepsilon_{a}\nabla_{a} n_{a}+\sum_{a}\varepsilon_{a}n_{a} \partial_{a}N=N K+\partial_{n}N,
 $$</p>
 <p>so the divergence of the unnormalised leg is neither the trace nor a multiple of it: it is $N K$ plus the normal derivative of the lapse. Dividing by $N$ leaves $K+\partial_{n}\ln N$, which is still wrong by an additive term.</p>
 <p><strong>The size of the two errors, measured.</strong> On the flat circle at $R=0.5$, where $K=2$, a leg of norm $1.3$ gave an unnormalised divergence of $2.6$ — thirty per cent high — and a leg of norm $1.5$ gave $3.0$ — fifty per cent high. Dividing by the norm cured the multiplicative error exactly and left $2.000000$ at both norms; that division does not cure the additive term, which vanishes only when the norm is constant along the normal. The lesson is not that the check is delicate; it is that the corpus's own conventions guarantee the naive form fails, because every leg it writes carries a factor.</p>
@@ -149,7 +149,7 @@ $$</p>
 <p>and the determinant under the square root is that of the <em>induced</em> metric on the boundary, $h_{\imath\jmath}=\Theta_{\imath}{}^{k}\Theta_{\jmath}{}^{l}g_{kl}$, three-dimensional for a four-dimensional region. It is not $\det G$, which is four-dimensional.</p>
 <p><strong>So two determinants are in play, and the corpus has one.</strong> Every volume element in the frame articles is $\sqrt{|\det G|}$. The boundary term needs $\sqrt{|\det h|}$, and $h$ is the Gram matrix of the three tangential legs alone. That object is constructible from the frame — it is the $3\times3$ block of $g$ in the tangential directions — but it has not been defined in this corpus, and the relation between the two determinants,</p>
 <p>$$
-\det g=\epsilon\,\det h\cdot(n^{\imath}n_{\imath}),
+\det g=\epsilon\,\det h\cdot(\sum_{\imath}\varepsilon_{\imath}n_{\imath} n_{\imath}),
 $$</p>
 <p>is the only thing that connects them.</p>
 <p><strong>A fourth object, for the joint term.</strong> The boundary term as written is enough for a region whose boundary is smooth. For a region with corners — a causal diamond, a stretched horizon, any region whose boundary has a joint — the variation needs a third surface integral over the joint, of the angle between the two normals. That is the Hayward joint term, and it is not a refinement: without it the variation against Dirichlet data on a piecewise boundary does not vanish. The corpus has no corner, so the term costs nothing today; a causal-diamond or horizon calculation would need it, and the object it needs, the induced two-metric on the corner, is a <em>fifth</em> frame object.</p>

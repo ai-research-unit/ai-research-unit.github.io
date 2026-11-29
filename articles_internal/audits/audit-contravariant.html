@@ -703,6 +703,173 @@
 <li>The <strong>SMeFT and approximation block</strong> carries the slashes: <code>the-approximation-lattice</code>, <code>the-de-gauging</code>, <code>quantum-non-relativistic-velocity-alone</code>, <code>non-relativistic-approximation-of-quantum-theory</code>, <code>non-relativistic-non-quantum-approximation</code>, <code>classical-non-relativistic-planck</code>, <code>the-electromagnetic-projection</code>, <code>strong-field-the-non-perturbative-corner</code>.</li>
 <li>The <strong>ledger block</strong> carries the slashes and the indices inherited from the rows it audits: <code>the-audit-every-constant</code>, <code>the-census-in-one-display</code>, <code>the-eight-corners-in-one-table</code>, <code>the-lsz-reduction-formula</code>, <code>the-feynman-propagator</code>.</li>
 </ul>
+<h2 id="31-the-state-after-the-migration-passes">3.1 The State After the Migration Passes</h2>
+<p><strong>The audit below is the record of the corpus as it was found.</strong> This section is the record of what the passes have done to it. The scan is the same base-aware scan, run over the working tree.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th style="text-align: right;">at the audit</th>
+<th style="text-align: right;">now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spacetime and vector index</td>
+<td style="text-align: right;">697 in 124</td>
+<td style="text-align: right;"><strong>244 in 78</strong></td>
+</tr>
+<tr>
+<td>spinor and quartet index</td>
+<td style="text-align: right;">80 in 16</td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+<tr>
+<td>internal, colour and generator index</td>
+<td style="text-align: right;">329 in 70</td>
+<td style="text-align: right;"><strong>122 in 49</strong></td>
+</tr>
+<tr>
+<td><strong>index total</strong></td>
+<td style="text-align: right;"><strong>1,106 in 166</strong></td>
+<td style="text-align: right;"><strong>366 in 117</strong></td>
+</tr>
+<tr>
+<td>raised sector labels</td>
+<td style="text-align: right;">464 in 84</td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+<tr>
+<td>Dirac slash</td>
+<td style="text-align: right;">56 in 18</td>
+<td style="text-align: right;"><strong>55 in 17</strong></td>
+</tr>
+<tr>
+<td>summation shorthand</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>2</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the index pass has done.</strong> A free index is lowered in place; a pair that contracts is rewritten as the weighted sum. The mechanical forms are now uniform across the corpus: $F^{\mu\nu}F_{\mu\nu}\to\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$, $u^{\nu}\nabla_{\nu}u^{\mu}\to\sum_{\nu}\varepsilon_{\nu}u_{\nu}\nabla_{\nu}u_{\mu}$, $\gamma^{\mu}\partial_{\mu}\to\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}$, $\partial_{\imath}\partial^{\imath}\Phi\to\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\partial_{\imath}\Phi$, $T^{\imath\jmath}\to T_{\imath\jmath}$, $j^{\mu}\to j_{\mu}$. The inverse Gram is now $G$: $g^{\imath\jmath}\to G_{\imath\jmath}$, $g^{\mu\nu}\to G_{\mu\nu}$, $g^{ab}\to G_{ab}$, including the vertex displays $\Gamma_{\gamma WW,\mu\nu\rho}$ and the tetrad boundary term in <code>the-exact-gravitational-action</code>. The colour and quartet blocks are converted where the pattern is closed: $[T^{a},T^{b}]=if^{abc}T^{c}\to[T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c}$, $\mathrm{tr}(T^{a}T^{b})=\tfrac12\delta^{ab}\to\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $y_{\alpha\beta}\bar\xi^{\alpha}\Xi\xi^{\beta}\to\sum_{\alpha,\beta}y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$, $m_{\alpha\beta}\bar\xi^{\alpha}\xi^{\beta}\to\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$, $G^{a}_{\mu\nu}G^{a\mu\nu}\to\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$, $\tilde A^{a}T^{a}\to\sum_{a}\tilde A_{a}T_{a}$, and the colour labels $X^{r}\to X_{r}$, $u^{g}_{L}\to u_{g,L}$, $T^{c}_{3}\to T_{c,3}$.</p>
+<p><strong>What has to be done by hand, and why.</strong> The tokens that remain are not a uniform population. Three shapes resist a mechanical pass and must be read:</p>
+<ul>
+<li><strong>The slash.</strong> 55 uses in 17 articles. Each is a display to rewrite as a basis-operator sum; the definition article (<code>the-lsz-reduction-formula-in-biquaternionic-form</code>) has to be rewritten first and its uses follow it.</li>
+<li><strong>The Levi-Civita quadruple.</strong> 10 tokens of the form $\varepsilon^{\imath\jmath\kappa\lambda}$, in the theta-term displays. The four raised indices pair with four low ones in the same monomial; the sum is $\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}$ and the antisymmetry has to survive the rewrite.</li>
+<li><strong>The free generator label.</strong> $T^{a}$ 14, $G^{a}$ 15, $W^{a}$ 9, $A^{b}$ 8 and their products $G^{a}_{\mu}T^{a}$. These are single occurrences each: the caret becomes a comma-subscript and nothing else changes.</li>
+</ul>
+<p><strong>The remaining worklist, in scan order.</strong> The rest of the 117 articles carry one to seven tokens each.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>article</th>
+<th style="text-align: right;">left</th>
+<th style="text-align: right;">spacetime</th>
+<th style="text-align: right;">internal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>classical-relativity-the-corner-with-no-quanta</code></td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom</code></td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index</code></td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>the-primordial-force-law-and-the-two-wong-terms</code></td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms</code></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>the-connection-below-the-breaking</code></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances</code></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants</code></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex</code></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi</code></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems</code></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets</code></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>13</td>
+<td><code>the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents</code></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>14</td>
+<td><code>minimal-coupling-and-the-total-action-with-the-primordial-model</code></td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="4-the-contradictions">4. The Contradictions</h2>
 <p><strong>Three articles state the rule and break it.</strong></p>
 <ol>
@@ -779,8 +946,10 @@ T^{\imath\jmath}\;\longrightarrow\;T_{\imath\jmath},
 \qquad
 j^{\mu}\;\longrightarrow\;j_{\imath}.
 $$</p>
+<p><strong>Status.</strong> 244 of the 697 are left, in 78 articles; 453 are converted. The converted set includes the adjacent contracting pairs, wherever the two atoms are written next to each other, every free index in the twelve largest articles, and the whole of <code>conservation-as-a-consequence</code>, <code>the-completeness-of-the-list-why-no-other-dimension-four-piece-exists</code>, <code>the-four-field-strengths-one-kinetic-piece-per-gauge-field</code>, <code>su4-fluid-equations-from-the-primordial-action</code> and <code>the-scalar-sector-on-a-frame</code>.</p>
 <p><strong>The sign is the article's, not the audit's.</strong> The weight $\varepsilon=(1,-1,-1,-1)$ carries the material-sector minus. The replacement must reproduce the article's own sign, and the article that uses $i r'_t$ keeps its $i$. Do not change a coefficient while lowering an index.</p>
 <p><strong>Pass 2: the inverse metric.</strong> Replace $g^{\imath\jmath}$ by $(g^{-1})_{\imath\jmath}$ or by the frame's $G_{\imath\jmath}$. Replace $g^{\mu\nu}$ by $(g^{-1})_{\mu\nu}$. Replace $\eta^{ab}$ by $\eta_{ab}$ only inside the declared standard-theory block; outside it, the symbol $\eta$ is the eigenvalue and the metric is $\delta$.</p>
+<p><strong>Status.</strong> Done. No $g^{\imath\jmath}$, $g^{\mu\nu}$, $g^{ab}$ or $\eta^{ab}$ is left in the corpus; each is $G_{...}$ or $\eta_{...}$ in the frame's own symbol.</p>
 <p><strong>Pass 3: the internal, colour and generator indices.</strong> This is the primordial block. The replacements are one-to-one:</p>
 <p>$$
 T^{a}\to T_{a},\qquad G^{a}\to G_{a},\qquad A^{a}\to A_{a},\qquad W^{a}\to W_{a},\qquad f^{abc}\to f_{abc},\qquad \delta^{ab}\to\delta_{ab},
@@ -789,6 +958,7 @@ $$</p>
 X^{r}\to X_{\mathrm r},\qquad u^{g}_{L}\to u_{\mathrm g,L},\qquad J^{3}\to J_{3},\qquad T^{c}_{3}\to T_{c,3}.
 $$</p>
 <p><strong>The matrix index pair is the one place where order matters.</strong> A generator acting on a column is $(t_a)_{ij}$, row first, column second. The corpus's own rule is in <em>Matrix Representations Conventions</em>: "A multi-slot object is written with every slot low, in the order of its definition: row or output first, column or input second." The defective $(t_a)_{j}{}^{i}$ becomes $(t_a)_{ji}$, and the contraction is $\sum_j (t_a)_{ji}\xi_j$.</p>
+<p><strong>Status.</strong> 122 of the 329 are left, in 49 articles; 207 are converted. The commutators, the trace normalisation, the Yukawa bilinears, the squared curvatures and the colour-flavour labels are done. What remains is the free generator label and the mixed $G^{a}_{\mu}T^{a}$ product, one to nine per article.</p>
 <p><strong>Pass 4: the Dirac slash.</strong> Replace every slashed momentum and slashed derivative by the basis-operator sum. The model is <em>Matrix Representations Conventions</em>, §<em>The Clifford Structure</em>:</p>
 <p>$$
 \slashed p\;\longrightarrow\;\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath},
@@ -796,6 +966,7 @@ $$</p>
 i\bar\psi\slashed\partial\psi\;\longrightarrow\;i\sum_{\imath}\varepsilon_{\imath}\bar\psi\gamma_{\imath}\partial_{\imath}\psi.
 $$</p>
 <p><strong>The article that defines the slash has to be rewritten, not patched.</strong> <code>the-lsz-reduction-formula-in-biquaternionic-form</code> defines $\slashed p=\gamma_0p_0-\sum_{\imath}\gamma_{\imath}p_{\imath}$ and then uses $(\slashed p)^2$ and $\slashed p\pm m$. The definition is the defect; the uses follow it. Rewrite the definition as the basis-operator sum and the later displays as the same sum.</p>
+<p><strong>Status.</strong> 55 slashes in 17 articles, none converted. The definition article is the first one to rewrite; the other sixteen follow its display.</p>
 <p><strong>Pass 5: the labels, the mixed traces and the summation shorthand.</strong></p>
 <p>$$
 \Theta^{\imath}{}_{\imath}\;\longrightarrow\;\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath},
@@ -804,7 +975,7 @@ $$</p>
 \qquad
 S^{\omega}\;\longrightarrow\;S_{\omega}.
 $$</p>
-<p><strong>The sector labels are the same repair.</strong> The <code>\mathrm{...}</code> names in the caret are labels: $\psi^{\mathrm{mech}}\to\psi_{\mathrm{mech}}$, $\gamma^{\mathrm{gco}}\to\gamma_{\mathrm{gco}}$, $\phi^{\mathrm{kin}}\to\phi_{\mathrm{kin}}$. There are 424 of them in 80 articles. They are the largest single class by count and the cheapest to repair: the caret becomes an underscore and nothing else changes.</p>
+<p><strong>The sector labels are the same repair.</strong> The <code>\mathrm{...}</code> names in the caret are labels: $\psi^{\mathrm{mech}}\to\psi_{\mathrm{mech}}$, $\gamma^{\mathrm{gco}}\to\gamma_{\mathrm{gco}}$, $\phi^{\mathrm{kin}}\to\phi_{\mathrm{kin}}$. There were 424 of them in 80 articles; <strong>all 464, the parenthesised ones included, are now subscripts</strong>. They are the largest single class by count and the cheapest to repair: the caret becomes an underscore and nothing else changes.</p>
 <p><strong>The summation shorthand is a sentence, not a glyph.</strong> <code>the-lagrangian-and-the-coupled-proca-equation-in-polar-variables</code>, line 58, writes "the summation conventions of the material sector understood". Replace it with the sum. <code>the-conformal-group-in-biquaternionic-form</code>, line 39, writes "a repeated index is summed". Replace it with the sum. The rule is one sentence: no index is summed by convention.</p>
 <p><strong>The rewrite is local.</strong> Lower the index, add the weight where the metric was used, and leave the physics. A display that carries a raised index in a definition carries it in every later use; the definition is the place to start.</p>
 <h2 id="8-the-verification">8. The Verification</h2>
