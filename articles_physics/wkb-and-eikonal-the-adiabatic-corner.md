@@ -12,6 +12,29 @@ $$
 
 **Why this corner is separate from case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) sends $\hbar\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the *stationary phase* of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.
 
+## The Lagrangian of the Corner
+
+**The corner does not delete a term from the density; it evaluates the density on one path and keeps the phase.** Substituting $\phi=\sqrt\rho\,e^{iS/\hbar}$ into the general scalar row turns one complex row into two real equations:
+
+$$
+\tfrac12\partial_\mu\phi\,\partial^\mu\phi-\tfrac12m^2\phi^2
+\quad\longrightarrow\quad
+(\partial S)^2-m^2=0,\qquad
+\partial_\mu\bigl(\rho\,\partial^\mu S\bigr)=0 .
+$$
+
+**The modified object is therefore not a Lagrangian but its extremal value — the eikonal phase, which is the Lagrangian's action written on the one path the corner keeps:**
+
+$$
+S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,
+\qquad
+\chi(\mathbf b)=-\frac{1}{\hbar v}\int_{-\infty}^{\infty}V(\mathbf b,z)\,dz,
+\qquad
+\sigma=\frac{2}{\hbar v}\int V\,dz .
+$$
+
+**What is deleted is the transverse variation of the amplitude and the second functional derivative of the action.** Those two carry interference and the $\mathcal O(\hbar^2)$ corrections that produce Airy and rainbow structure; what survives is one phase per trajectory and the spin that precesses along it. **So the corner's "Lagrangian" is a number on a path and not a density on spacetime**, and that is the sense in which it is the weakest of the seven — the smallest object any corner of the lattice retains.
+
 ## The Arrow
 
 **An ansatz, substituted into the wave equation, with the orders in $\hbar$ collected.**

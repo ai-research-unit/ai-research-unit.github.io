@@ -12,6 +12,27 @@ $$
 
 **Why four and not one.** An error bar alone says how wrong the answer might be; it does not say what the answer is. The arrow says what was discarded and therefore what the answer should be. The check says whether the arrow was drawn correctly, by comparing against a case that is already known independently. The failure says where the corner ends, which is the information a reader needs in order to know whether the corner applies to the problem in front of them.
 
+## The Operation the Discipline Governs
+
+**The four requirements below all attach to one subtraction, printed before it is disciplined.** The general display is $\mathcal L^{(4)}$ of [the lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html), and every corner of this section is
+
+$$
+\mathcal L_{\mathrm{corner}}=\mathcal L^{(4)}-\mathcal L_{\mathrm{discarded}} .
+$$
+
+| Case | $\mathcal L_{\mathrm{discarded}}$ | $\mathcal L_{\mathrm{corner}}$ |
+|---|---|---|
+| $1$ | nothing | $\mathcal L^{(4)}$ |
+| $2$ | the loop sum $\sum_{n\ge1}\hbar^n\mathcal L_n$, which is not a set of terms of $\mathcal L$ | $\mathcal L^{(4)}$ at its tree value |
+| $3$ | the lower Dirac component and $\mathcal O(v^2/c^2)$ of the upper | a Pauli row with spin–orbit |
+| $4$ | the antiparticle half and $\mathcal O(v^2/c^2)$ | $\mathcal L_{\mathrm{NRQED}}$ |
+| $5$ | everything off the extremal path | the eikonal phase |
+| $6$ | $\sum_{d\ge5}\Lambda^{4-d}C_i\mathcal O_i$ | $\mathcal L^{(4)}$ |
+| $7$ | $-\dfrac{\hbar^2}{8m}\dfrac{(\nabla\rho)^2}{\rho}$ | the fluid Lagrangian |
+| $8$ | the expansion itself, not a term | $\mathcal L^{(4)}$, unexpanded |
+
+**Requirement one is a statement about the third column, and the two columns before it say why it cannot always be read the same way.** The error is the size of what the second column holds, measured against what the third holds. For cases $3$–$7$ that is a ratio of terms and the error is a power of the corner's coordinate, which is what the article's error bars compute. For case $2$ the second column holds no term of $\mathcal L$ at all — a loop is a correction to a coefficient — so its error is a power of $\alpha$ and not the size of a deleted term. For case $8$ the second column is empty and the first requirement has nothing to attach to, which is why that corner's entry in the ledger is a refusal and not a number.
+
 ## The Four Requirements
 
 **Each requirement, and the failure mode it excludes.**

@@ -14,6 +14,28 @@ $$
 
 **What the origin is.** The complete Lagrangian, and nothing else. No corner of this section adds a term. Every one of them is reached by *discarding* — a loop, a component, a derivative, a non-perturbative sector — and discarding is the only operation that keeps the parameter count at nineteen. That is the structural claim of the section, and it is what makes the seven corners below a study of one theory rather than seven theories.
 
+## The Origin, Written Out
+
+**Every corner below writes the same expression with a named part deleted, so the expression is printed here once.** It is [the census](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html)'s display, eight lines and forty-nine rows, and the row numbers are that article's.
+
+$$
+\begin{aligned}
+\mathcal L^{(4)}={}&
+-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}\\
+&+\tfrac12\,\partial_\mu h\,\partial^\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4\\
+&+\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z^\mu\\
+&+\frac{2M_W^2}{v}h\,W^+_\mu W^{-\mu}+\frac{M_Z^2}{v}h\,Z_\mu Z^\mu+\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z^\mu\\
+&+\sum_f\bar\psi_f\,i\slashed\partial\psi_f-\sum_fm_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f\\
+&-g_s\,\bar q\slashed G T^aq-e\,\bar\psi\slashed AQ\psi\\
+&-\frac{g}{\sqrt2}\bar u_L\slashed W^+V_{\mathrm{CKM}}d_L-\frac{g}{\sqrt2}\bar\nu_L\slashed W^+e_L+\mathrm{h.c.}\\
+&-\frac{g}{\cos\theta_W}\bar\psi\slashed Z\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\psi .
+\end{aligned}
+$$
+
+**What a corner does to it is subtraction.** Each is written $\mathcal L_{\mathrm{corner}}=\mathcal L^{(4)}-\mathcal L_{\text{discarded}}$, with $\mathcal L_{\text{discarded}}$ a named set of terms, and each of the eight articles prints its own $\mathcal L_{\mathrm{corner}}$. Two rows need a sentence that their own articles supply: the strong-field corner makes the $\theta$ line visible where unitary gauge had hidden it, and the mean-field corner must supply an equation of state that no row of the display contains.
+
+**One case leaves the display untouched, and that is a result.** For $\hbar\to0$ nothing is deleted from the expression, because a loop is a correction to a coefficient and not a term of $\mathcal L$: the corner is $\mathcal L^{(4)}$ evaluated at tree level. The distinction between deleting a term and dropping a correction is the one [de-gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) turns into the difference between an expansion and a specialisation.
+
 ## The Six Coordinates
 
 **Each is an independent small (or large) quantity, and each suppresses a different class of term.**
@@ -30,6 +52,8 @@ $$
 **The numbers, so that the coordinates are not abstractions.** $\alpha=1/137.036$; $\alpha_s(m_Z)=0.118$ and rising below it; $v/c=Z\alpha=7.3\times10^{-3}$ for the electron in hydrogen, so $(v/c)^2=5.3\times10^{-5}$; $p/\Lambda$ equal to $1$ at the scale of the completions the corpus does not have a name for, and $10^{-3}$ at the electroweak scale in a process at $100$ MeV; $N=3$ for colour, which is why the large-$N$ coordinate is the weakest of the six here.
 
 **The coordinate that is not a parameter of the list.** $\Lambda$ appears in no row of the forty-nine and in none of the nineteen. It is the scale at which the eight-line Lagrangian stops being the whole story, and the theory is silent about its value. Sending $p/\Lambda\to0$ therefore states something about the *process* and nothing about the theory — which is why [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) can exclude the dimension-six operators by dimension alone while [The Loop-Induced Pieces](the-loop-induced-pieces-the-tree-level-census-omits.html) still has to generate three of them.
+
+**A move of another kind exists and is not a coordinate of this lattice.** Every one of the six is an *expansion*: a ratio is taken small, a series is truncated, and the error is a power of the ratio. There is a second kind of move, a *specialisation*, in which a parameter is set to a value rather than a series stopped — and it differs from the six in the one respect that defines this lattice, because it changes the parameter count. The instance is de-gauging, the couplings taken to zero along the ray that holds the masses, which carries the general display to *Biquaternion Universe Force-Free* and takes nineteen parameters to ten. It is stated in [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) and it is not a ninth corner: what it adds is the other axis, along which the display is specialised rather than expanded. The six, the eight corners and the two non-commutations below are unaffected, and the free layer is where the two axes meet. **The display itself is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian** — this section's own subject — so a specialisation of it is a particular case of SMEFT at that order, which [A Particular Case of the SMEFT Lagrangian](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html) states and shows to be the only reading that works: the tower above dimension four is blind to the couplings, so the derivative cut has to be taken before the de-gauging and not after it.
 
 ## Why Six and Not One
 

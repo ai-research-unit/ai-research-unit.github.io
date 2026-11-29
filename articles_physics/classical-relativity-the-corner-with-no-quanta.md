@@ -12,6 +12,46 @@ $$
 
 **Why this corner is the one usually called "classical".** It is the corner in which the fields are $c$-numbers and the sources are currents. It is not the corner of Newtonian mechanics: $v/c$ has not moved, so the equations are still Lorentz invariant, the dispersion laws still carry $\sqrt{p^2+m^2}$, and a particle may still be created in pairs if the source supplies the energy. That is why the corner is named classical *relativistic*, and why [Classical Non-Relativistic](classical-non-relativistic-planck-first-then-velocity.html) is a second move and not the same one.
 
+## The Lagrangian of the Corner
+
+**The corner's Lagrangian is the general display with nothing removed, and that is the result rather than an omission.** Write the general expression as its tree value plus its loop corrections, then set the second term to zero:
+
+$$
+\mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\hbar^n\mathcal L_n
+\;\xrightarrow{\ \hbar\to0\ }\;
+\mathcal L_{\mathrm{class}}=\mathcal L^{(4)} .
+$$
+
+**What is struck is the sum, and it is not a set of terms in $\mathcal L$.** $\mathcal L_1$ corrects a coefficient ($g-2$, the beta functions, the $h\to\gamma\gamma$ amplitude) and a Green's function; none of these is a row of the census, so the display below is the full forty-nine rows with every coefficient at its tree value.
+
+$$
+\begin{aligned}
+\mathcal L_{\mathrm{class}}={}&
+-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}
++\tfrac12M_W^2W^+_\mu W^{-\mu}+\tfrac12M_Z^2Z_\mu Z^\mu\\
+&+\tfrac12\partial_\mu h\,\partial^\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
++\frac{2M_W^2}{v}h\,W^+W^-+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
+&+\sum_f\bar\psi_f\bigl(i\slashed D-m_f\bigr)\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f
+\end{aligned}
+$$
+
+**The equations it gives are the classical ones, and the interaction survives in every sector** — which is the article's point, and the reason the corner is not the free layer:
+
+$$
+D_\mu G^{a\mu\nu}=j^{a\nu},\qquad
+\partial_\mu W^{\mu\nu}+M_W^2W^\nu=j^\nu,\qquad
+\bigl(i\slashed D-m_f-\tfrac{m_f}{v}h\bigr)\psi_f=0,
+$$
+
+$$
+\bigl(\Box+m_h^2\bigr)h=-\frac{3m_h^2}{2v}h^2-\frac{m_h^2}{2v^2}h^3
++\frac{2M_W^2}{v}W^+_\mu W^{-\mu}+\frac{2M_W^2}{v^2}h\,W^+W^-
++\frac{M_Z^2}{v}Z^2+\frac{M_Z^2}{v^2}h\,Z^2
+-\sum_f\frac{m_f}{v}\bar\psi_f\psi_f .
+$$
+
+**The last line is a nonlinear Klein–Gordon equation, and its nonlinearity is the difference between this corner and the free one.** Every term on its right is a surviving row, and the $\hbar$ limit does not touch any of them.
+
 ## The Arrow, Sector by Sector
 
 **The arrow has three branches, and each starts at a row of the eight lines.**

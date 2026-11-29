@@ -12,6 +12,34 @@ $$
 
 **Why this corner is not case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) removes the loop and keeps every degree of freedom, so its scalar sector is a field equation. Here the loop is not the coordinate being moved: $1/N$ is, together with the gradient, and the result is not a field equation but a closed system for a finite number of hydrodynamic variables. The difference is that a field has infinitely many degrees of freedom and a fluid has five per point.
 
+## The Lagrangian of the Corner
+
+**The amplitude–phase split is exact; the corner's one deletion is the quantum potential.** Substituting $\psi=\sqrt\rho\,e^{iS/\hbar}$ into the general Schrödinger-type row gives, identically and with no approximation,
+
+$$
+\mathcal L=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{\hbar^2}{8m}\frac{(\nabla\rho)^2}{\rho},
+$$
+
+**and the corner deletes the second term, which is the quantum potential in its density form**, $-\frac{\hbar^2}{2m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:
+
+$$
+\mathcal L_{\mathrm{fluid}}=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho).
+$$
+
+**The pressure is the one thing the corner must add rather than delete.** $\varepsilon(\rho)$ is the fluid's own equation of state and it is in no row of the general display: it summarises the interactions of the $N$ constituents whose mean field this is. **So this is the only corner of the eight that both deletes a term and has to supply one**, and that is why its content is a fluid and not a Lagrangian — the display alone under-determines it, and the equation of state is where the physics that survived the deletion is stored.
+
+**The two equations it gives are the two the corner is named for:**
+
+$$
+\dot\rho+\nabla\cdot(\rho\mathbf u)=0,
+\qquad
+\dot{\mathbf u}+(\mathbf u\cdot\nabla)\mathbf u=-\frac{\nabla p}{\rho}-\frac{\nabla V}{m},
+\qquad
+\mathbf u=\frac{\nabla S}{m},
+$$
+
+with the quantised circulation $\oint\mathbf u\cdot d\mathbf l=2\pi\hbar n/m$ the residue of the one thing deleted, kept as a boundary condition on the flow.
+
 ## The Arrow
 
 **Three steps, and the third one is the truncation.**

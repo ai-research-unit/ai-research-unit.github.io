@@ -12,6 +12,28 @@ $$
 
 **Why this is the category's own corner.** [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) admits a piece when it is a Lorentz scalar, invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, built from the broken-phase fields, and of mass dimension at most four. The fourth condition is this article's limit, stated once and applied to every row. That is why the category is a standard model effective field theory truncated at its leading order, and why the truncation should be named rather than left implicit.
 
+## The Lagrangian of the Corner
+
+**The corner is a truncation of a tower, and the tower's first term is the general display itself.**
+
+$$
+\mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{d\ge5}\frac{C_i}{\Lambda^{d-4}}\mathcal O_i
+\;\xrightarrow{\ p/\Lambda\to0\ }\;
+\mathcal L_{\mathrm{corner}}=\mathcal L^{(4)} .
+$$
+
+**The heavy field is then integrated out, and the four-fermion row that appears is the corner's own content:**
+
+$$
+\mathcal L_{\mathrm{corner}}\;\supset\;-\frac{G_F}{\sqrt2}\bigl(\bar\psi\gamma^\mu(1-\gamma_5)\psi\bigr)\bigl(\bar\psi\gamma_\mu(1-\gamma_5)\psi\bigr),
+\qquad
+\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}.
+$$
+
+**So the corner's Lagrangian is $\mathcal L^{(4)}$ with exactly one pair of rows rewritten.** The charged currents of rows $27$–$28$ and the neutral current of row $29$ are replaced by their $1/M_W^2$ images — the propagator $\frac{1}{p^2-M_W^2}=-\frac{1}{M_W^2}\bigl(1+\frac{p^2}{M_W^2}+\cdots\bigr)$ truncated at its leading term, which is the same derivative cut applied inside the $d=4$ part.
+
+**That is what makes this corner a truncation of a truncation, and it has two error bars rather than one.** The tower contributes $(p/\Lambda)^2$; the propagator contributes $p^2/M_W^2$, and the second is the larger at every energy the corner is used at. **The corner that is exact by construction in its derivative counting is therefore the one of the eight whose accuracy is set by a mass ratio nobody chose.**
+
 ## The Arrow
 
 **The archetype is the Fermi theory, and it is the same arrow every threshold uses.**

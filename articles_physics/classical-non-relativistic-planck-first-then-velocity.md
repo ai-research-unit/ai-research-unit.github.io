@@ -12,6 +12,32 @@ $$
 
 **Why the order is the content.** The reversed order — $v/c\to0$ first, then $\hbar\to0$ — gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it. Both orders are legitimate limits of the same Lagrangian; they are limits of different sequences, and the difference between them is a physical term rather than a remainder. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) calls this the section's exact demonstration, and this article is where it is worked.
 
+## The Lagrangian of the Corner
+
+**Both limits act on one row, and the row is the fermion's.** The general fermion line reduces in two steps, and the second is the one that deletes a term rather than correcting a coefficient:
+
+$$
+\bar\psi\bigl(i\slashed D-m\bigr)\psi
+\;\xrightarrow{\ \hbar\to0\ }\;
+\bar\psi\bigl(i\slashed D-m\bigr)\psi\Big|_{\text{tree}}
+\;\xrightarrow{\ v/c\to0\ }\;
+\psi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi .
+$$
+
+**The corner's Lagrangian is the point-particle one, and the spin–orbit term is the whole content of the second arrow.**
+
+$$
+L=\tfrac12m\mathbf v^2-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S+\mathcal O\!\left(\frac{v^4}{c^4}\right)
+$$
+
+**In field language the same expression is a Pauli density, and the gauge sector has shrunk to the Coulomb field.**
+
+$$
+\mathcal L_{\mathrm{corner}}=\psi^\dagger\Bigl(i\partial_0+\frac{\nabla^2}{2m}-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\psi-\tfrac12(\nabla A_0)^2
+$$
+
+**What is deleted is the lower Dirac component, the magnetic field's radiation, and every $\mathcal O(v^4/c^4)$ term.** What is kept is one component, one scalar potential, and the $1/2$ in the spin–orbit coefficient — and that $1/2$ is the Thomas half, which is the reason this corner exists as a separate case: read the other way round, the coefficient comes out twice too large and the half has to be inserted by hand.
+
 ## The Arrow
 
 **Step one: $\hbar\to0$, which was [the previous article](classical-relativity-the-corner-with-no-quanta.html).** The fermion is a classical spinning particle: a trajectory $x^\mu(\tau)$, a four-velocity $u^\mu$, a spin four-vector $s^\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a *vector* and not an operator.

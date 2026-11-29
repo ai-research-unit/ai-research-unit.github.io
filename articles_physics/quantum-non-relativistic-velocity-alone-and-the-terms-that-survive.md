@@ -14,6 +14,32 @@ with $D_0=\partial_0+ieA_0$, $\mathbf D=\nabla-ie\mathbf A$, and the coefficient
 
 **Why this corner is not the previous one.** [Classical Non-Relativistic](classical-non-relativistic-planck-first-then-velocity.html) also sends $v/c\to0$, but it sends $\hbar\to0$ first, and the difference is decisive: there the spin–orbit coefficient was a classical kinematic fact, here the $c_F$ that multiplies the magnetic moment is $1+\alpha/\pi+\cdots$ and the entire Lamb shift is a loop that survives the velocity limit. Same coordinate, different order, different theory.
 
+## The Lagrangian of the Corner
+
+**One limit, applied to the fermion row and to the field row, and the result is NRQED.** The general expression reduces as
+
+$$
+\sum_f\bar\psi_f\bigl(i\slashed D-m_f\bigr)\psi_f-\tfrac14F_{\mu\nu}F^{\mu\nu}
+\;\xrightarrow{\ v/c\to0\ }\;
+\mathcal L_{\mathrm{NRQED}},
+$$
+
+**with the antiparticle integrated out rather than dropped, so that it reappears in the coefficients:**
+
+$$
+\bar\psi\bigl(i\slashed D-m\bigr)\psi
+\;\xrightarrow{\ v/c\to0\ }\;
+\psi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}
++c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
++c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\psi .
+$$
+
+**The field row passes through untouched, because Maxwell's density is already velocity-free.** The full corner is the boxed display of the Introduction; the display above is that box's derivation, row by row, from the general fermion line.
+
+**The deleted set is the lower component and the negative-energy states; the surviving set is the upper component and its first relativistic corrections.** $c_F=1+\frac{\alpha}{\pi}+\cdots$ is where the antiparticle went: it is not absent from the corner, it is inside a coefficient. That is the difference between this corner and a truncation that simply deletes the positron, and it is why the corner is the accurate one of the eight.
+
+**Three of the four operators are corrections and the fourth is the reason the corner is not the free layer.** $\mathbf D^2/2m$ survives the limit with its minimal coupling intact, so the four-point $A^\dagger A\,\psi^\dagger\psi$ and the three-point $A\,\psi^\dagger\psi$ are in the display; only their relativistic relatives are gone.
+
 ## The Arrow
 
 **Three routes, and they must agree.**

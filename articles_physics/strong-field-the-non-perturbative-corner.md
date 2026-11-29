@@ -12,6 +12,21 @@ $$
 
 **What kind of corner this is.** The other seven are limits: a parameter is sent to zero and a term is discarded. Here nothing is discarded and nothing is sent to zero; the *method* is removed. The corner is therefore the complement of coordinate 4 rather than a point of the lattice, and calling it a corner is a deliberate abuse: it marks the region where the lattice's own expansion fails.
 
+## The Lagrangian of the Corner
+
+**Nothing is deleted and nothing is expanded, so the corner's Lagrangian is the general one — and it is longer, not shorter, because one line the gauge choice had hidden becomes a line.**
+
+$$
+\mathcal L_{\mathrm{n.p.}}=
+-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}
++\frac{\theta\,g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}
++\sum_f\bar q_f\bigl(i\slashed D-m_f\bigr)q_f .
+$$
+
+**The $\theta$ line is the addition, and its status is the corner's sharpest statement.** In the broken phase's unitary gauge it multiplies no piece, which is why [the census](the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) records it as a parameter and not a row. Here it multiplies $G\tilde G$, a total derivative whose integral is an integer, so it contributes $e^{i\theta n}$ to each $n$-instanton sector and nothing to any order of perturbation theory.
+
+**The deleted set is empty, and every difficulty of the corner follows from that.** With no term discarded there is no first neglected term, no order at which a series could be stopped, and no radius in the lattice's sense: this is not an approximation of the general display but the display read at a coupling where its own expansion has no small parameter. **It is the one corner whose Lagrangian is the general one verbatim, and the one whose error bar does not exist.**
+
 ## What Survives Without the Expansion
 
 **Four objects, and the first is the one that carries a number.**
