@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of a Classical Elastic Solid: Normal Modes Without Quanta — Biquaternion Universe</title>
+  <meta name="description" content="The question. The non-relativistic non-quantum vector band has an elastic displacement field and no quantum. What apparatus does a classical solid have?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-a-classical-elastic-solid-normal-modes-without-quanta"><strong>The Quantum Apparatus of a Classical Elastic Solid: Normal Modes Without Quanta</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The non-relativistic non-quantum vector band has an elastic displacement field and no quantum. <strong>What apparatus does a classical solid have?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{a normal-mode expansion and two sound speeds; no phonon, no propagator, no path integral and no action quantum.}\;}
+$$</p>
+<p><strong>Two statements.</strong> <strong>The normal modes are the closest object to a propagator the band has</strong>, and they are a classical spectral decomposition rather than a quantisation. <strong>And the two speeds are the content</strong>: the longitudinal and transverse branches are the two eigenvalues of the elastic operator, and the incompressible limit removes the third mode.</p>
+<p><strong>The scope.</strong> Non-relativistic, non-quantum, spin-one origin: the elastic displacement field in a classical solid, with the two Lamé parameters and the local rotation free. <strong>The gradient decomposes as $3\otimes3=1\oplus3\oplus5$</strong>, and the energy is half the bulk modulus times the squared dilatation plus the shear modulus times the squared shear.</p>
+<p><strong>Position.</strong> The apparatus article of the vector block of <em>Biquaternion Universe Non Relativistic Non Quantum Approximation</em>. The content and the fluid are the two companion articles'; this one states why the apparatus slot has normal modes and no quanta.</p>
+<h2 id="the-normal-mode-expansion">The Normal-Mode Expansion</h2>
+<p><strong>The elastic operator is the second variation of the energy.</strong> With displacement $\vec u$, the classical equation is</p>
+<p>$$
+\rho\,\partial_t^{2}\vec u=(\lambda+\mu)\nabla(\nabla\!\cdot\!\vec u)+\mu\nabla^{2}\vec u,
+$$</p>
+<p><strong>and the plane-wave ansatz $\vec u=\vec a\,e^{i(\vec k\cdot\vec r-\omega t)}$ gives</strong></p>
+<p>$$
+\omega_L^{2}=c_L^{2}k^{2},\qquad c_L^{2}=\frac{\lambda+2\mu}{\rho},
+\qquad
+\omega_T^{2}=c_T^{2}k^{2},\qquad c_T^{2}=\frac{\mu}{\rho}.
+$$</p>
+<p><strong>The longitudinal branch is one mode and the transverse branch is two</strong>, so the count is $1+2=3$. <strong>The local rotation is free</strong>, and the shear modulus is the boundary: at $\mu\to0$ the transverse speed vanishes and the fluid limit leaves one sound speed.</p>
+<p><strong>The normal-mode expansion is</strong></p>
+<p>$$
+\vec u(\vec r,t)=\sum_{\lambda=L,T_1,T_2}\int\frac{d^{3}k}{(2\pi)^{3}}\,
+a_{\lambda}(\vec k)\,\vec\epsilon_{\lambda}(\vec k)\,e^{i(\vec k\cdot\vec r-\omega_\lambda t)}+\text{c.c.},
+$$</p>
+<p><strong>with classical amplitudes and no creation or annihilation operators.</strong> The expansion is a Fourier decomposition, and the two speeds are the eigenvalues of the operator.</p>
+<p><strong>The polarisation triad is a basis of the adjoint.</strong> The three vectors are the longitudinal direction and the two transverse directions, and the decomposition $3\otimes3=1\oplus3\oplus5$ is the invariant statement behind the two branches. <strong>The local rotation is the $3$ and the shear is the $5$</strong>; the trace is the dilatation.</p>
+<h2 id="what-the-apparatus-does-not-contain">What the Apparatus Does Not Contain</h2>
+<p><strong>No phonon.</strong> A phonon is a quantum of the elastic field, and it requires a commutation relation and an action quantum in the mode's amplitude. <strong>The band has neither</strong>, so the normal modes are classical amplitudes.</p>
+<p><strong>No propagator.</strong> A propagator is the inverse of a quantum operator with a time-ordering prescription; the classical Green's function of the elastic operator is its inverse with a boundary condition. <strong>The band writes the normal modes and not the propagator.</strong></p>
+<p><strong>No path integral.</strong> A path integral over displacement histories needs a phase $e^{iS/\hbar}$ and a measure over histories; the band has a classical action, and the only phase it uses is the stationary-phase weight by which the classical path is picked out of such a sum. <strong>The action is a classical functional</strong>, and the least-action principle is its only variational statement.</p>
+<p><strong>No statistics.</strong> The normal modes have no occupation numbers and no Bose enhancement; <strong>a reader who counts three polarisations has counted degrees of freedom, not particles.</strong></p>
+<h2 id="what-the-band-does-supply">What the Band Does Supply</h2>
+<p><strong>The elastic energy and the two speeds.</strong> The energy is half the bulk modulus times the squared dilatation plus the shear modulus times the squared shear, with the local rotation free. <strong>The two speeds are the band's central numbers</strong>, and the Poisson ratio is the single number in their ratio.</p>
+<p><strong>The fluid limit.</strong> The Galilean vector fluid takes the displacement rate as a velocity and the strain as a stress; the shear modulus is the boundary, and $\mu\to0$ leaves one sound speed. <strong>That is the band's nearest object to a thermodynamic closure</strong>, and it is a fluid rather than an apparatus.</p>
+<p><strong>The polarisation triad.</strong> The three polarisations are the basis of the adjoint, and the decomposition is exact. <strong>That is a classical spectral statement</strong>, and it is the closest the band comes to a propagator.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The elastic operator gives two branches: one longitudinal and two transverse.</li>
+<li>The speeds are $c_L^{2}=(\lambda+2\mu)/\rho$ and $c_T^{2}=\mu/\rho$.</li>
+<li>The count is $1+2=3$.</li>
+<li>The normal-mode expansion has classical amplitudes, not operators.</li>
+<li>There is no phonon, propagator, path integral or statistics.</li>
+<li>The incompressible limit removes the third mode.</li>
+<li>The fluid limit $\mu\to0$ leaves one sound speed.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The classical elastic solid has normal modes and no quantum apparatus.</strong> The elastic operator gives one longitudinal and two transverse branches at two speeds, and the normal-mode expansion is a classical Fourier decomposition. <strong>There is no phonon, no propagator, no path integral and no action quantum</strong>, and the band's nearest objects are the polarisation triad and the Galilean vector fluid.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u$</td>
+<td>the elastic displacement</td>
+</tr>
+<tr>
+<td>$\lambda,\mu$</td>
+<td>the first Lamé parameter and the shear modulus, with $K=\lambda+\tfrac23\mu$ the bulk modulus</td>
+</tr>
+<tr>
+<td>$c_L,c_T$</td>
+<td>the longitudinal and transverse speeds</td>
+</tr>
+<tr>
+<td>$\vec\epsilon_\lambda$</td>
+<td>the three polarisation vectors</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds.html">The Elastic Displacement Field in a Classical Solid</a>. The content and the two speeds.</li>
+<li><a href="the-galilean-vector-fluid-the-displacement-rate-as-a-velocity-the-strain-as-a-stress-and-the-two-speeds.html">The Galilean Vector Fluid</a>. The fluid limit.</li>
+<li><a href="../physics.html">Biquaternion Universe Non Relativistic Non Quantum Approximation</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of the Truncated Theory: The Band&#x27;s Vertices and the Tower&#x27;s Missing $1/\Lambda$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. The derivative cut is the band&#x27;s premise: every row is dimension four or below. What apparatus does a truncation have?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-math0"><strong>The Quantum Apparatus of the Truncated Theory: The Band's Vertices and the Tower's Missing $1/\Lambda$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The derivative cut is the band's premise: every row is dimension four or below. <strong>What apparatus does a truncation have?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the band's, unchanged. The cut removes no vertex at dimension four; the operators above it would be new vertices with a }1/\Lambda\text{ each, and the cut says not to print them.}\;}
+$$</p>
+<p><strong>Two statements.</strong> <strong>An apparatus is a map from a Lagrangian to diagrams</strong>, and the truncated Lagrangian is the band's Lagrangian with a ceiling on operator dimension; no dimension-four vertex is removed, so no rule changes. <strong>And the tower's vertices are not a truncation of the apparatus</strong>: they are the terms the ceiling excludes, and printing them would be the tower's arithmetic rather than the truncated theory's rules.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at dimension four, with the eleven rows, seven vertex types and fifteen constants unchanged. <strong>The ceiling is one inequality</strong>, $d_{\mathrm{op}}+d_{\text{coeff}}\le4$, and the ledger is $11=19-1-1-6$.</p>
+<p><strong>Position.</strong> The apparatus article of <em>Biquaternion Universe Primordial Model Derivative Cut</em>. The ceiling and the three absences are <a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">the action article's</a>; this article says why the apparatus section is not a second ledger.</p>
+<h2 id="the-cut-removes-no-dimension-four-vertex">The Cut Removes No Dimension-Four Vertex</h2>
+<p><strong>Every one of the eleven rows is dimension four or below.</strong> The gauge curvature, the fermion kinetic term, the scalar kinetic term, the potential and the Yukawa structures are all at the ceiling or under it. <strong>The seven vertex types are therefore the band's seven</strong>, and no rule is deleted: the cut is not a filter applied to the vertex list after the fact, it is the reason the list stops where it does.</p>
+<p><strong>The three kinds of absence look alike and are not.</strong> An operator can be above the cut, forbidden by the group, or declined by the ledger; the vector mass is the example that passes the dimension count and fails gauge invariance. <strong>None of the three is a vertex of the truncated theory</strong>, and the apparatus cannot distinguish them by looking at its own rules: the distinction is in the census, not in a diagram.</p>
+<p><strong>The four operators above the ceiling are not rules of this theory.</strong> They are named with their dimensions in the action article, and each would carry a $1/\Lambda$ or $1/\Lambda^{2}$ if it were kept. <strong>A Feynman rule for such an operator is a rule of the tower</strong>, and the tower is what the cut excludes.</p>
+<h2 id="what-the-tower-would-add">What the Tower Would Add</h2>
+<p><strong>If the ceiling were raised, the new vertices would be suppressed by powers of $\Lambda$.</strong> A dimension-five operator gives a vertex with one $1/\Lambda$; a dimension-six operator gives one with $1/\Lambda^{2}$; the tower is infinite, and every coefficient is matched rather than free. <strong>The apparatus of the tower is therefore an infinite list of vertices with rising dimension</strong>, and the truncated apparatus is the first finite segment of that list.</p>
+<p><strong>The cut is a stability condition as well as a bookkeeping rule.</strong> Raising the connections to three derivatives through $\operatorname{tr}F^{3}/\Lambda^{2}$ and the scalar to four through $\Xi D^{4}\Xi/\Lambda^{2}$ would introduce a fourth-order equation and, with it, an Ostrogradsky ghost. <strong>The apparatus of the tower would therefore contain a ghost-like degree that the truncated theory does not have</strong>, and that is a statement about the spectrum rather than about a vertex.</p>
+<p><strong>The cut's error has no value.</strong> The neglected term is $(E/\Lambda)^{2}$, and $\Lambda$ is not a parameter of the phase; the corner asserts $\Lambda&gt;M_X$ and nothing more. <strong>The two evaluations that exist, $3.6\times10^{-28}$ at $M_P$ and $1$ at $M_X$, are quoted with the second excluded.</strong> So the apparatus section cannot carry a numerical error bar either.</p>
+<h2 id="why-the-section-is-not-empty">Why the Section Is Not Empty</h2>
+<p><strong>The truncated theory has a full apparatus, and it is the band's.</strong> Seven vertex types, the fifteen connections, the sixteen Weyl fields, the sixteen scalar components, the fixing and the ghosts. <strong>What the section records is that the cut changes none of them</strong>, and that is a positive statement: a reader who wants the rules of the truncated theory reads the band's rules and stops at dimension four.</p>
+<p><strong>The section also records what the cut forbids.</strong> The Pauli term and the four-fermion term are absent, and their absence is the cut's statement and not a symmetry's. <strong>That distinction matters for the apparatus</strong>: a symmetry's absence would be enforced by a Ward identity or a selection rule, while the cut's absence is enforced by the ceiling and would be violated by any operator above it. <strong>The truncated rules therefore have no identity that forbids the tower; they have a definition that stops before it.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The eleven rows are dimension four or below, so the cut removes no row.</li>
+<li>The seven vertex types are the band's, unchanged.</li>
+<li>The vector mass passes the dimension count and fails gauge invariance, so the three absences are distinct.</li>
+<li>The four operators above the ceiling would be vertices with $1/\Lambda$ or $1/\Lambda^{2}$.</li>
+<li>The tower's vertices are not rules of the truncated theory.</li>
+<li>Raising the derivative order would introduce an Ostrogradsky ghost.</li>
+<li>The error $(E/\Lambda)^{2}$ has no numerical value because $\Lambda$ is not a parameter.</li>
+<li>The absence of the Pauli and four-fermion terms is the cut's, not a symmetry's.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The truncated theory's apparatus is the band's apparatus.</strong> The cut removes no vertex at dimension four; the operators above it would be new vertices suppressed by $1/\Lambda$, and the cut excludes them. <strong>The section is not empty, but it has no new rule</strong>: it records that the ceiling is a definition of the theory rather than a filter on its diagrams, and that the only error it supplies is $(E/\Lambda)^{2}$, a number the phase cannot evaluate.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda$</td>
+<td>the tower scale, not a parameter of the phase</td>
+</tr>
+<tr>
+<td>$d_{\mathrm{op}}$</td>
+<td>the dimension of an operator</td>
+</tr>
+<tr>
+<td>$d_{\text{coeff}}$</td>
+<td>the dimension of its coefficient</td>
+</tr>
+<tr>
+<td>$(E/\Lambda)^{2}$</td>
+<td>the cut's error, with no numerical value</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$</a>. The ceiling and the three absences.</li>
+<li><a href="the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">The Truncated Field Equations Above $M_{\mathrm{VR}}$</a>. The order of the equations and the Ostrogradsky ghost.</li>
+<li><a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Primordial Model</a>. The rules the cut leaves unchanged.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Derivative Cut</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

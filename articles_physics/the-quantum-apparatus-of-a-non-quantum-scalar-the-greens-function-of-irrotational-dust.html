@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of a Non-Quantum Scalar: The Green&#x27;s Function of Irrotational Dust — Biquaternion Universe</title>
+  <meta name="description" content="The question. The relativistic non-quantum band keeps the Klein--Gordon equation and removes the loop. What apparatus does a classical scalar have?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust"><strong>The Quantum Apparatus of a Non-Quantum Scalar: The Green's Function of Irrotational Dust</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The relativistic non-quantum band keeps the Klein--Gordon equation and removes the loop. <strong>What apparatus does a classical scalar have?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{a classical Green's function and a constrained flow whose content is irrotational dust; no Feynman propagator, no vacuum bubble and no loop.}\;}
+$$</p>
+<p><strong>Two statements.</strong> <strong>The non-quantum limit leaves a constrained theory whose content is irrotational dust</strong>, so the object that survives is a classical Green's function and an eikonal flow rather than a quantum propagator. <strong>And the phase it keeps is classical</strong>: the word has a phase, the current is exact, and the transport equation is untouched, but there is no $e^{iS/\hbar}$, no quantum potential and no loop.</p>
+<p><strong>The scope.</strong> Relativistic, non-quantum, spin zero: the Klein--Gordon equation in the non-quantum limit, with the scale left in the action as an auxiliary field and the phase as the only dynamical variable. <strong>The count is the dust count</strong>, and the sign of the energy is the pair's, with the two sheets opposite.</p>
+<p><strong>Position.</strong> The apparatus article of the spin-zero block of <em>Biquaternion Universe Relativistic Non Quantum Approximation</em>. The action and the equation are the two companion articles'; this one states what the apparatus slot can contain.</p>
+<h2 id="the-classical-greens-function">The Classical Green's Function</h2>
+<p><strong>The Klein--Gordon equation is</strong></p>
+<p>$$
+\left(\Box-k_m^{2}\right)\phi=j,
+$$</p>
+<p><strong>and its Green's function is</strong></p>
+<p>$$
+G(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\,
+\frac{1}{k^{2}-k_m^{2}}\,
+e^{ik(x-y)},
+$$</p>
+<p><strong>with a contour chosen by the boundary condition.</strong> The pole is the mass shell; the residue is one; the scalar has no matrix structure.</p>
+<p><strong>The inverse exists without a fixing condition.</strong> The operator has no flat direction and no gauge orbit; the mass term makes the pole definite. <strong>There is no ghost and no Faddeev--Popov determinant</strong>, because there is no gauge symmetry in the scalar sector.</p>
+<p><strong>The contour is a boundary condition, not a particle.</strong> A retarded contour gives the classical response; a Feynman contour would give a time-ordered correlation, but there is no quantum state to order. <strong>The $i\epsilon$ is not a particle content.</strong></p>
+<h2 id="the-eikonal-flow">The Eikonal Flow</h2>
+<p><strong>The non-quantum limit deletes one Lorentz scalar</strong>, $(\partial_{t'}\varrho)^{2}-|\nabla\varrho|^{2}$, so the limit commutes with every boost and the truncated action is covariant. <strong>The scale $\varrho$ is left in the action without a derivative of itself and is therefore auxiliary</strong>; its variation is the mass shell.</p>
+<p><strong>The truncated theory is constrained, with the mechanical shell as its Hamiltonian and its content irrotational dust.</strong> The phase's gradient satisfies the mass shell, the density is constant along the flow, and the transport equation is the current's conservation; <strong>the two real equations are the classical flow</strong>, and the Green's function is the response of that flow to a source. <strong>The eikonal equation of a varying amplitude is not among them</strong>: it is the order-two block's, and restoring it is what takes the theory back outside the limit.</p>
+<p><strong>There is no quantum potential.</strong> The limit drops the amplitude's second derivative against the phase's squared, and the dropped term is the quantum potential. <strong>Without a quantum potential there is no quantum correction</strong>, and the flow is the classical one.</p>
+<p><strong>The phase is classical, and the current is exact.</strong> The word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$; the phase's variation gives the transport equation, and the current $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ is conserved. <strong>The current is not a particle number and the phase is not an amplitude</strong>: the action is $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, and what is absent is $e^{iS/\hbar}$, pair creation and the loop. <strong>A loop would need a quantum field and a closed circuit; the free scalar has neither.</strong></p>
+<h2 id="what-the-apparatus-does-not-contain">What the Apparatus Does Not Contain</h2>
+<p><strong>No Feynman propagator.</strong> The Green's function is the inverse of a classical operator with a contour; a Feynman propagator is a quantum object with a time-ordering prescription. <strong>The two have the same denominator and different meanings.</strong></p>
+<p><strong>No vacuum bubble.</strong> A vacuum bubble is a closed loop with no external legs; it needs a quantum field and a phase. <strong>The classical Green's function has no closed circuit.</strong></p>
+<p><strong>No quantum phase.</strong> The word has a classical phase and a classical current; what is absent is $e^{iS/\hbar}$ and the loop that a path integral would close. <strong>The eikonal phase is a classical action and not a weight in a path integral</strong>, and with no amplitude there is no interference.</p>
+<p><strong>No particle content.</strong> The mode expansion has classical amplitudes, not occupation numbers; there is no vacuum and no statistics. <strong>A reader who counts one scalar has counted a degree of freedom, not a particle.</strong></p>
+<h2 id="what-the-band-does-supply">What the Band Does Supply</h2>
+<p><strong>The action and the equation.</strong> The Klein--Gordon action in the non-quantum limit, with the scale as an auxiliary field and the phase as the only dynamical variable. <strong>The equation is the variation</strong>, and the Green's function is its inverse.</p>
+<p><strong>The constraint structure.</strong> The scale's variation is the mass shell; the phase's variation is the transport equation; the truncated action is degenerate in the scale. <strong>That is the band's structural statement</strong>, and it is not a quantisation.</p>
+<p><strong>The central scalar field.</strong> The central field's action and its static solution are the band's nearest object to a propagator; <strong>it is a classical field with a source, not a quantum field with a loop</strong>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The Klein--Gordon operator is invertible without a fixing condition; no ghost is needed.</li>
+<li>The Green's function is the classical inverse with a contour.</li>
+<li>The non-quantum limit deletes one Lorentz scalar and leaves a constrained theory.</li>
+<li>The scale is auxiliary and its variation is the mass shell.</li>
+<li>The content is irrotational dust, and the energy's sign is the pair's, not a positivity.</li>
+<li>There is no Feynman propagator, vacuum bubble, loop or particle content.</li>
+<li>The phase and current are classical; there is no quantum phase, no quantum potential and no loop.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The non-quantum scalar has a classical Green's function and a constrained eikonal flow.</strong> The Klein--Gordon operator is invertible, the Green's function is its inverse, and the truncated theory is irrotational dust with a positive energy. <strong>The word keeps a classical phase and an exact current</strong>, but there is no quantum phase, no vacuum bubble and no loop; the band's nearest object is the central scalar field with a source.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$k_m$</td>
+<td>the mass wave number</td>
+</tr>
+<tr>
+<td>$G(x-y)$</td>
+<td>the classical scalar Green's function</td>
+</tr>
+<tr>
+<td>$\varrho$</td>
+<td>the scale left auxiliary by the limit</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the phase of the eikonal</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-klein-gordon-equation-in-the-non-quantum-limit.html">The Klein--Gordon Equation in the Non-Quantum Limit</a>. The equation and the constrained theory.</li>
+<li><a href="the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html">The Lagrangian and the Klein--Gordon Equation in the Non-Quantum Limit</a>. The action and the constraint.</li>
+<li><a href="the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html">The Central Scalar Field</a>. The classical field with a source.</li>
+<li><a href="../physics.html">Biquaternion Universe Relativistic Non Quantum Approximation</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

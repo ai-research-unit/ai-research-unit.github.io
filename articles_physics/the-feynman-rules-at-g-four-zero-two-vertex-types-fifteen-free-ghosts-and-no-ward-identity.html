@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Feynman Rules at $g_4=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to Satisfy — Biquaternion Universe</title>
+  <meta name="description" content="The question. The force-free case is the primordial Lagrangian with its one coupling set to zero. What remains of the Feynman rules when the covariant…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-feynman-rules-at-math0-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity-to-satisfy"><strong>The Feynman Rules at $g_4=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to Satisfy</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The force-free case is the primordial Lagrangian with its one coupling set to zero. <strong>What remains of the Feynman rules when the covariant derivative becomes an ordinary one?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{two vertex types survive, five propagator types remain, fifteen ghosts are free, and the Slavnov--Taylor identities collapse to fifteen abelian Ward identities.}\;}
+$$</p>
+<p><strong>Two statements.</strong> <strong>The vertex list is not the general list with $g_4$ erased from each entry</strong>: five of the seven vertex types disappear because the structures that carried them were the commutator, the connection in the fermion kinetic term and the connection in the scalar kinetic term. <strong>And the ghost sector survives as a measure but not as an interaction</strong>: the fifteen ghosts are present, massless and decoupled, and the identities they would enforce are the identities of fifteen commuting phase rotations.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_4=0$, with fifteen abelian connections, sixteen Weyl fields, the Hermitian scalar matrix $\Xi$ and the fixing and ghosts that the census keeps outside the eleven rows. <strong>Nothing below $M_{\mathrm{VR}}$ is used</strong>, and the names Maxwell, Dirac and Proca are refused for the same reason they are refused in the field-equation article: the particles those names denote do not exist above the restructuring.</p>
+<p><strong>Position.</strong> The apparatus article of <em>Biquaternion Universe Primordial Model Force-Free</em>. The general rules are <a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">the band's</a>; this article records only what the substitution changes.</p>
+<h2 id="the-vertex-list-after-the-substitution">The Vertex List After the Substitution</h2>
+<p><strong>The covariant derivative is the whole difference.</strong></p>
+<p>$$
+D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_{a}
+\;\longrightarrow\;
+\partial_{\imath}.
+$$</p>
+<p><strong>Three rows change at once.</strong> The curvature loses its commutator and becomes the abelian $F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}$; the fermion kinetic term loses the connection; the scalar kinetic term loses the connection. <strong>The quartic potential and the two Yukawa structures carry no derivative and are copied character for character.</strong></p>
+<p><strong>Two vertex types survive.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>fields</th>
+<th>origin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar quartic</td>
+<td>four scalars</td>
+<td>the four quartic monomials of $V(\Xi)$</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>two fermions and one scalar</td>
+<td>the two structures $y\Xi$ and $y'(\operatorname{tr}\Xi)\mathbb 1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The quartic is one type with four realisations</strong>, because the four monomials are four index contractions of one four-scalar vertex. <strong>The Yukawa is one type with two realisations</strong>, because $y$ and $y'$ multiply the same fermion bilinear by two different scalar combinations. <strong>The scalar cubic is absent by declaration</strong>, not by the substitution: $\operatorname{tr}\Xi^{3}$ is dimensionally admissible and declined by the ledger, so $V$ is even.</p>
+<p><strong>Five of the seven vertex types die.</strong></p>
+<ul>
+<li>the three-connection vertex, because $f_{abc}=0$ identically;</li>
+<li>the four-connection vertex, for the same reason;</li>
+<li>the fermion--connection vertex, because the covariant derivative is ordinary;</li>
+<li>the scalar--connection two-point vertex, for the same reason;</li>
+<li>the scalar--connection three-point vertex, for the same reason.</li>
+</ul>
+<p><strong>The ghost--connection vertex goes with them and is not one of the five</strong>: it belongs to the fixing's row rather than to the seven, and at $g_4=0$ the ghost action loses the connection.</p>
+<p><strong>The count is not a limit of the general count.</strong> At $g_4\neq0$ the seven types are seven; at $g_4=0$ the two survivors are two, and the five that vanish do so identically rather than approximately. <strong>A reader who sets $g_4=0$ inside a general vertex has already assumed what this article computes</strong>: the general vertex is proportional to $g_4$, so setting the coupling to zero removes the vertex and does not produce a new rule.</p>
+<h2 id="the-five-propagators">The Five Propagators</h2>
+<p><strong>The quadratic part is diagonal in the fifteen labels and in the sixteen scalar components, with one split.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>count</th>
+<th>mass</th>
+<th>propagator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen connections</td>
+<td>$15$</td>
+<td>$0$</td>
+<td>$\dfrac{i\delta_{ab}(-\delta_{\imath\jmath}+k_{\imath}k_{\jmath}/k^{2})}{k^{2}+i\epsilon}$</td>
+</tr>
+<tr>
+<td>the fifteen ghosts</td>
+<td>$15$</td>
+<td>$0$</td>
+<td>$\dfrac{i\delta_{ab}}{k^{2}}$</td>
+</tr>
+<tr>
+<td>the sixteen Weyl fields</td>
+<td>$16$</td>
+<td>$0$</td>
+<td>$\dfrac{i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}k_{\imath}}{k^{2}}$ per field</td>
+</tr>
+<tr>
+<td>the traceless scalar block</td>
+<td>$15$</td>
+<td>$\mu_{\Xi}$</td>
+<td>$\dfrac{i}{k^{2}-\mu_{\Xi}+i\epsilon}$</td>
+</tr>
+<tr>
+<td>the scalar trace</td>
+<td>$1$</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>$\dfrac{i}{k^{2}-(\mu_{\Xi}+4\mu_{s})+i\epsilon}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Five propagator types, not five fields.</strong> The connection and the ghost are degenerate across the fifteen labels because the algebra is abelian; the fermions are massless because the vacuum is $\Xi=0$ and the mass matrix $\mathbb M(\Xi)=y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$ vanishes there; the scalar splits $15+1$ because the trace direction is the one the quartic separates.</p>
+<p><strong>There is no mixing matrix.</strong> Above $M_{\mathrm{VR}}$ no direction of the adjoint is distinguished, so the fifteen connections do not rotate into one another and no mass matrix has to be inverted. <strong>The $15+1$ split of the scalar is the only split in the table</strong>, and it is the trace of the algebra rather than a condensate.</p>
+<p><strong>The longitudinal mode is a gauge orbit, not a particle.</strong> Each abelian connection has two transverse polarisations, so the physical count is $30$; the longitudinal part is removed by the fixing and is not a third state. <strong>The ghost is the measure's record of that removal</strong>, and at $g_4=0$ it costs no interaction.</p>
+<h2 id="why-the-ghosts-are-free">Why the Ghosts Are Free</h2>
+<p><strong>The Faddeev--Popov determinant at $g_4=0$ is field-independent.</strong></p>
+<p>$$
+\mathcal{L}_{\mathrm{gh}}=\sum_{a}\bar c_{a}\,\Box\,c_{a},
+$$</p>
+<p><strong>with no $A$ in the operator.</strong> The fifteen ghosts are therefore free, massless and decoupled, and every normalised correlator can drop them. <strong>They are still counted</strong>, because the apparatus is the map from the gauge-fixed action to diagrams and the measure is part of that map.</p>
+<p><strong>The identities are not the parent's identities at $g_4=0$.</strong> The $\mathrm{SU}(4)$ Slavnov--Taylor identities contain the structure constants $f_{abc}$; at $g_4=0$ those constants vanish identically, so the identities degenerate to fifteen independent abelian Ward identities. <strong>The degeneration is exact and not a limit</strong>: there is no expansion in $g_4$ around the abelian point that recovers the non-abelian family, because the algebra at the point is not the algebra of the family.</p>
+<p><strong>Each abelian identity says that one current is conserved.</strong> With $g_4=0$ no fermion and no scalar carries a connection charge, so those currents vanish and the Ward identities impose nothing on the surviving vertices. <strong>That is the precise sense in which there is no Ward identity to satisfy</strong>: the identities exist, but the only charges they would constrain are zero.</p>
+<p><strong>The ghost pole is at $k^{2}=0$ and is not shared with a Goldstone.</strong> There is no Goldstone at $g_4=0$, because there is no condensate and no vector mass; the only scalar masses are $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$, and the ghost knows nothing of them. <strong>The parent's $\zeta$-pole structure is absent</strong>, and with it the whole apparatus of $R_\xi$ conditions that a broken phase needs.</p>
+<h2 id="what-the-apparatus-does-not-contain">What the Apparatus Does Not Contain</h2>
+<p><strong>No three-connection or four-connection vertex.</strong> The connection is free and abelian; its only interactions would be with a charged current, and there is none.</p>
+<p><strong>No fermion--connection vertex.</strong> The sixteen Weyl fields are free in the connection. <strong>The general fermion--connection table vanishes identically</strong>, and the selection rule that table carried is no longer a rule of this case.</p>
+<p><strong>No scalar--connection vertex.</strong> The scalar kinetic term is ordinary, so the scalar does not see the connection. <strong>The two- and three-point vertices of the general scalar sector are gone, and with them the $120$ symmetric pairs of the $AA\Xi\Xi$ block</strong>, and the scalar's only interactions are its quartic and its Yukawa.</p>
+<p><strong>No ghost--connection vertex.</strong> The ghosts are free, and the ghost--connection vertex that would cancel the longitudinal connection contributions in a loop has nothing to cancel.</p>
+<p><strong>No anomaly triangle.</strong> With no fermion--connection vertex there is no triangle of charged fermions; the abelian anomaly of the case is absent because the charges are zero.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The covariant derivative becomes ordinary, so the three rows that carried it lose their interactions.</li>
+<li>The quartic and the two Yukawa structures carry no derivative and survive.</li>
+<li>The scalar cubic is absent by the ledger, not by the substitution.</li>
+<li>The five gauge-fed vertex types vanish because $f_{abc}=0$ or because the connection is absent from the kinetic term.</li>
+<li>The propagator table has five types: connection, ghost, fermion, traceless scalar, trace scalar.</li>
+<li>All fifteen connections and all fifteen ghosts are massless and degenerate.</li>
+<li>The fifteen ghosts are free because their operator contains no connection.</li>
+<li>The Slavnov--Taylor identities collapse to fifteen abelian Ward identities, and the charges those identities would constrain are zero.</li>
+<li>The $120$ nonzero $AA\Xi\Xi$ entries of the general scalar--connection sector vanish identically.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The force-free case has an apparatus, and it is small.</strong> Two vertex types survive — the scalar quartic and the Yukawa — and five propagator types remain: fifteen massless connections, fifteen free ghosts, sixteen massless Weyl fields, fifteen scalars at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$. <strong>The ghosts are present but decoupled, and the identities they enforce are the abelian ones.</strong> The general rules are not recovered by setting $g_4=0$ in their vertices; the case is a different algebra, and its apparatus is the algebra's.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_4$</td>
+<td>the one coupling of the primordial model, set to zero here</td>
+</tr>
+<tr>
+<td>$A_{a,\imath}$</td>
+<td>the fifteen abelian connections</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>the Hermitian $4\times4$ scalar, $15+1$ real components</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi},\mu_{s}$</td>
+<td>the two scalar mass parameters</td>
+</tr>
+<tr>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>the four quartic couplings</td>
+</tr>
+<tr>
+<td>$y,y'$</td>
+<td>the two Yukawa structures</td>
+</tr>
+<tr>
+<td>$c_{a},\bar c_{a}$</td>
+<td>the fifteen free ghosts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Primordial Model</a>. The general rules this article specialises.</li>
+<li><a href="the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The Particular Case With No Force</a>. The action and the vertex census.</li>
+<li><a href="the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">The Field Equations of the Case With No Force</a>. The equations the propagators invert.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

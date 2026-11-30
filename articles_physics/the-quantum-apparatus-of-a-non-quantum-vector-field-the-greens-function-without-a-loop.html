@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of a Non-Quantum Vector Field: The Green&#x27;s Function Without a Loop — Biquaternion Universe</title>
+  <meta name="description" content="The question. The relativistic non-quantum band keeps the Proca equation and removes the loop. What apparatus does a classical vector field have?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop"><strong>The Quantum Apparatus of a Non-Quantum Vector Field: The Green's Function Without a Loop</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The relativistic non-quantum band keeps the Proca equation and removes the loop. <strong>What apparatus does a classical vector field have?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{a classical Green's function and a Lorenz constraint; no Feynman propagator, no ghost, no path integral and no loop.}\;}
+$$</p>
+<p><strong>Two statements.</strong> <strong>The mass term makes the Proca operator invertible</strong>, so there is no Faddeev--Popov fixing and no ghost; the Lorenz condition survives as a constraint on the solutions, not as a choice of representative. <strong>And a Green's function is not a propagator in the quantum sense</strong>: it has a contour and a source, not a particle content.</p>
+<p><strong>The scope.</strong> Relativistic, non-quantum, spin one: the Proca equation in the non-quantum limit, with the real field's word carrying a scale and a boost and <strong>no phase</strong>. <strong>The limit is patchwise</strong>, near the extrema of the scale, and it reads as a constraint on the frame rather than as a mass shell on a momentum.</p>
+<p><strong>Position.</strong> The apparatus article of the spin-one block of <em>Biquaternion Universe Relativistic Non Quantum Approximation</em>. The action and the equation are the two companion articles'; this one states what the apparatus slot can and cannot contain.</p>
+<h2 id="the-classical-greens-function">The Classical Green's Function</h2>
+<p><strong>The Proca equation is</strong></p>
+<p>$$
+\partial_{\imath}F_{\imath\jmath}-k_m^{2}A_{\jmath}=j_{\jmath},
+\qquad
+F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath},
+$$</p>
+<p><strong>and its Green's function is the inverse of the operator</strong></p>
+<p>$$
+D_{\imath\jmath}(k)=\frac{1}{k^{2}-k_m^{2}}\left(\delta_{\imath\jmath}-\frac{k_{\imath}k_{\jmath}}{k_m^{2}}\right)
+$$</p>
+<p><strong>in momentum space, with a contour chosen by the boundary condition.</strong> The pole at $k^{2}=k_m^{2}$ is the mass shell; the residue is the Proca numerator, transverse plus longitudinal.</p>
+<p><strong>The mass term makes the operator invertible.</strong> For $k_m=0$ the operator has the four-dimensional kernel of pure gradients and no inverse; for $k_m\neq0$ the massless kernel's longitudinal vector $k_{\imath}$ gives $-k_m^{2}k_{\imath}$, which is not zero. <strong>That is why the Proca field needs no Faddeev--Popov fixing and no ghost</strong>, and why the Green's function is the whole apparatus. <strong>The Lorenz condition is still a constraint on the solutions</strong>, but it is not a choice of representative and it introduces no determinant.</p>
+<p><strong>On the Lorenz surface the operator is four scalar Klein--Gordon operators with one constraint.</strong> The componentwise inverse is the scalar Green's function times the projector $\delta_{\imath\jmath}-k_{\imath}k_{\jmath}/k_m^{2}$, and the constraint removes the fourth component. <strong>The two statements are consistent</strong>: the inverse exists on the four components, and the physical solutions are the constrained ones.</p>
+<p><strong>The contour is the boundary condition, not a particle.</strong> A retarded contour gives the classical response to a source; an advanced contour gives the time-reversed response; a Feynman contour would give a time-ordered correlation, but there is no quantum state to order. <strong>The $i\epsilon$ is a choice of contour and not a statement about particles.</strong></p>
+<h2 id="the-constraint-not-a-phase">The Constraint, Not a Phase</h2>
+<p><strong>The real field has no phase.</strong> Its word is a scale $\varrho$ and a boost $U_{\Psi,\mathrm b}$, with no phase bracket at all. <strong>The oscillation is carried by the scale</strong>, which is why the uniform slow ordering fails and why the limit exists only patchwise, near the extrema of $\varrho$.</p>
+<p><strong>At an extremum the limit reads as a constraint on the frame.</strong></p>
+<p>$$
+\sum_{\imath}\mathrm{Sc}\left(\Gamma_{\imath}^{2}\right)=4\pi^{2}\nu_m^{2},
+$$</p>
+<p><strong>with $\Gamma_{\imath}=A^{-1}\partial_{\imath}A$ the frame's connection.</strong> This is not a mass shell on a momentum; it is a condition on the frame, and it is the band's substitute for an eikonal relation.</p>
+<p><strong>The classical solutions still Fourier-decompose.</strong> A real massive vector has three polarisations on the Lorenz surface, and the decomposition is</p>
+<p>$$
+A_{\imath}(x)=\sum_{\lambda=1}^{3}\int\frac{d^{3}k}{(2\pi)^{3}2\omega_k}\,
+a_{\lambda}(k)\,\epsilon_{\lambda,\imath}(k)\,e^{ikx}+\text{c.c.},
+$$</p>
+<p><strong>with classical amplitudes and no creation or annihilation operators.</strong> The decomposition is a Fourier decomposition, not a quantisation, and the count of three is a count of solution branches rather than of particles.</p>
+<p><strong>There is no spin in this chart.</strong> The word has no rotor bracket, so the spin transport of the Dirac chart has no counterpart here. <strong>The three polarisations are not a spin variable</strong>, and the band says so: no rays, no current and no spin.</p>
+<p><strong>There is no ghost because there is no gauge orbit to remove.</strong> The Faddeev--Popov construction is a quantum measure for a degenerate quadratic form; the Proca form is not degenerate, so the construction has nothing to do. <strong>The Lorenz condition is a constraint, not a gauge fixing.</strong></p>
+<h2 id="what-the-apparatus-does-not-contain">What the Apparatus Does Not Contain</h2>
+<p><strong>No Feynman propagator.</strong> A Feynman propagator is the inverse of a quantum operator with a time-ordering prescription; the classical Green's function is the inverse of a differential operator with a boundary condition. <strong>The two have the same denominator and different meanings.</strong></p>
+<p><strong>No loop.</strong> A loop needs a quantum field and a phase; the band has neither. <strong>The classical Green's function can be used to solve a source problem, and it cannot be used to close a loop.</strong></p>
+<p><strong>No vertex.</strong> The Proca equation is linear in the free case; the non-quantum limit's interaction terms are the coupling to a current, and that is a source rather than a Feynman rule.</p>
+<p><strong>No particle content.</strong> The mode expansion has amplitudes, not occupation numbers; the classical field has no vacuum, no statistics and no spin-statistics theorem. <strong>A reader who counts three polarisations has counted degrees of freedom, not particles.</strong></p>
+<h2 id="what-the-band-does-supply">What the Band Does Supply</h2>
+<p><strong>The action and the equation.</strong> The Proca action in the non-quantum limit, with the mass term's cost $\tfrac12k_m^{2}|A|^{2}$. <strong>The equation is the variation</strong>, and the Green's function is its inverse on the Lorenz surface.</p>
+<p><strong>The constraint structure.</strong> The word has two brackets and two equations: the amplitude's equation and the frame's transport. <strong>The limit exists patchwise near the extrema of the scale</strong>, and there it reads $\sum_{\imath}\mathrm{Sc}(\Gamma_{\imath}^{2})=4\pi^{2}\nu_m^{2}$, a constraint on the frame. <strong>The count of three polarisations before the limit and three after</strong> is the band's structural statement, and it is not a quantisation.</p>
+<p><strong>The classical fluid.</strong> The Proca chart is a fluid with a stiff equation of state, and the third polarisation is a constraint. <strong>That is the band's nearest object to a quantum apparatus</strong>, and it is a fluid rather than a propagator.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The Proca operator is invertible for $k_m\neq0$, so no Faddeev--Popov fixing and no ghost are needed.</li>
+<li>The Lorenz condition is a constraint on the solutions, not a choice of representative.</li>
+<li>The Green's function is the inverse of the classical operator with a contour.</li>
+<li>The real field has no phase; the limit is patchwise and gives a frame constraint.</li>
+<li>The Fourier decomposition has three polarisations and classical amplitudes.</li>
+<li>There is no Feynman propagator, ghost, loop, vertex, particle content or spin.</li>
+<li>The classical fluid is the nearest apparatus-like object.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The non-quantum vector field has a Green's function and no apparatus in the quantum sense.</strong> The mass term makes the Proca operator invertible, so there is no ghost; the Green's function is its classical inverse, and the Lorenz condition is a constraint rather than a gauge fixing. <strong>The real field has no phase</strong>, the limit is patchwise and reads as a frame constraint, and the Fourier decomposition has three polarisations with classical amplitudes. <strong>There is no Feynman propagator, no ghost, no loop and no particle content</strong>, and the band's nearest object is the classical Proca fluid.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$k_m$</td>
+<td>the mass wave number</td>
+</tr>
+<tr>
+<td>$D_{\imath\jmath}(k)$</td>
+<td>the classical Green's function</td>
+</tr>
+<tr>
+<td>$\varrho$</td>
+<td>the scale of the real field</td>
+</tr>
+<tr>
+<td>$\Gamma_{\imath}$</td>
+<td>the frame's connection</td>
+</tr>
+<tr>
+<td>$\nu_m$</td>
+<td>the mass frequency</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-proca-equation-in-the-non-quantum-limit.html">The Proca Equation in the Non-Quantum Limit</a>. The equation and the obstruction.</li>
+<li><a href="the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html">The Lagrangian and the Proca Equation in the Non-Quantum Limit</a>. The action and the constraint.</li>
+<li><a href="the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint.html">The Classical Spin-One Fluid</a>. The fluid chart.</li>
+<li><a href="../physics.html">Biquaternion Universe Relativistic Non Quantum Approximation</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of Classical Mechanics: The Action Without an Amplitude — Biquaternion Universe</title>
+  <meta name="description" content="The question. The non-relativistic non-quantum scalar band is classical mechanics. What apparatus does a classical particle have?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude"><strong>The Quantum Apparatus of Classical Mechanics: The Action Without an Amplitude</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The non-relativistic non-quantum scalar band is classical mechanics. <strong>What apparatus does a classical particle have?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{an action, a Hamilton--Jacobi equation and a flow; no propagator, no path integral and no interference.}\;}
+$$</p>
+<p><strong>Two statements.</strong> <strong>The action is the classical functional, and its variation is the equation of motion</strong>, so the apparatus-shaped object is the flow that the action generates. <strong>And the action is not exponentiated into an amplitude</strong>: the only place $e^{iS/\hbar}$ appears in the band is the stationary-phase lemma that derives the classical path from a sum over histories, and that lemma is used to remove the sum, not to keep it.</p>
+<p><strong>The scope.</strong> Non-relativistic, non-quantum, spin-zero origin: the classical free particle, the harmonic oscillator, the central-force problem and the classical Coulomb problem. <strong>The carrier is a worldline, not a field.</strong></p>
+<p><strong>Position.</strong> The apparatus article of the spin-zero block of <em>Biquaternion Universe Non Relativistic Non Quantum Approximation</em>. The content and the applications are the companion articles'; this one states why the apparatus slot is an action and a flow rather than a propagator.</p>
+<h2 id="the-action-and-its-variation">The Action and Its Variation</h2>
+<p><strong>The classical action is</strong></p>
+<p>$$
+S[q]=\int_{t_1}^{t_2}dt\;L(q,\dot q,t),
+$$</p>
+<p><strong>and its variation gives the Euler--Lagrange equation.</strong> The action is a functional on paths, and the physical path is the stationary point; <strong>that is the whole apparatus of the band.</strong></p>
+<p><strong>The Hamilton--Jacobi equation is the same statement in phase space.</strong> With $p=\partial L/\partial\dot q$ and $H=p\dot q-L$, the action $S(q,t)$ satisfies</p>
+<p>$$
+\frac{\partial S}{\partial t}+H\left(q,\frac{\partial S}{\partial q},t\right)=0,
+$$</p>
+<p><strong>and the flow is $\dot q=\partial H/\partial p$.</strong> The action is a generating function, not a phase.</p>
+<p><strong>The action is not exponentiated into an amplitude.</strong> A quantum apparatus uses $e^{iS/\hbar}$ and sums over paths; the band uses the same phase once, in the stationary-phase lemma, and what the lemma leaves is the stationary path and its flow. <strong>$h$ enters there as the inverse scale of the phase and nowhere in the equation of motion.</strong></p>
+<h2 id="the-flow-as-the-propagator-shaped-object">The Flow as the Propagator-Shaped Object</h2>
+<p><strong>The classical flow $\Phi_t$ carries an initial point to a final point.</strong> For a free particle,</p>
+<p>$$
+q(t)=q_0+v_0t,
+\qquad
+v_0=\frac{q(t)-q_0}{t},
+$$</p>
+<p><strong>and for the harmonic oscillator the flow is a rotation in $(q,p)$.</strong> The flow is the classical analogue of a propagator, and it is a map on phase space rather than a kernel on configuration space.</p>
+<p><strong>The Van Vleck determinant is the shadow of a quantum propagator.</strong> The classical action's second variation,</p>
+<p>$$
+\det\left(-\frac{\partial^{2}S}{\partial q\,\partial q'}\right),
+$$</p>
+<p><strong>is the factor that would appear in a semiclassical propagator</strong>, but the band has no quantum propagator for it to correct. <strong>It is a classical object</strong>, and its singularities are caustics of the flow.</p>
+<p><strong>The flow has no interference.</strong> Two paths can reach the same point, and classically the stationary path is selected by the initial data; <strong>there is no sum over the non-stationary ones</strong>, so there is no interference term. <strong>The absence of interference is the absence of a sum of amplitudes.</strong></p>
+<h2 id="what-the-apparatus-does-not-contain">What the Apparatus Does Not Contain</h2>
+<p><strong>No propagator.</strong> The flow is a map, not the inverse of a differential operator; there is no momentum-space denominator and no pole.</p>
+<p><strong>No path integral.</strong> A path integral is a sum over histories with a phase; the band has a single stationary history and no sum.</p>
+<p><strong>No interference.</strong> Two classical paths do not add amplitudes; <strong>the superposition principle is a quantum statement</strong>, and the band has no amplitudes to superpose.</p>
+<p><strong>No action quantum.</strong> $h$ appears once, as the inverse scale of the phase in the stationary-phase derivation, and no equation of motion carries it; <strong>the classical limit is not a limit here, it is the theory.</strong></p>
+<p><strong>No state space.</strong> A classical particle has a phase-space point, not a wave function; <strong>the band has no Hilbert space and no Born rule.</strong></p>
+<h2 id="what-the-band-does-supply">What the Band Does Supply</h2>
+<p><strong>The action and the equations of motion.</strong> The free particle, the oscillator, the central-force problem and the Coulomb problem. <strong>The action is the band's central object</strong>, and its variation is the equation of motion.</p>
+<p><strong>The Hamilton--Jacobi equation.</strong> The generating function of the flow, with the action as its solution. <strong>That is the band's nearest object to a propagator</strong>, and it is a classical partial differential equation.</p>
+<p><strong>The symmetries and conservation laws.</strong> The central-force problem's angular momentum, the Coulomb problem's hidden $\mathrm{SO}(4)$, and the Runge--Lenz vector. <strong>They are classical consequences of the action</strong>, and they do not need a quantum apparatus.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The action is a functional on paths, and its variation gives the equation of motion.</li>
+<li>The Hamilton--Jacobi equation is the phase-space form of the same statement.</li>
+<li>The flow is the classical analogue of a propagator.</li>
+<li>The Van Vleck determinant is a classical second variation, not a quantum correction.</li>
+<li>The phase $e^{iS/\hbar}$ appears only in the stationary-phase lemma, and there is no sum over paths and no interference.</li>
+<li>There is no state space and no Born rule, and $h$ enters only as the phase's inverse scale.</li>
+<li>The central-force and Coulomb symmetries are classical consequences of the action.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>Classical mechanics has an action, a Hamilton--Jacobi equation and a flow, and no quantum apparatus.</strong> The action is not exponentiated, the flow is a map on phase space, and the Van Vleck determinant is a classical second variation. <strong>There is no propagator, no path integral, no interference and no state space</strong>, the phase appears only as the weight the stationary-phase lemma removes, and the band's nearest object to a propagator is the Hamilton--Jacobi generating function.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S[q]$</td>
+<td>the classical action functional</td>
+</tr>
+<tr>
+<td>$H(q,p,t)$</td>
+<td>the Hamiltonian</td>
+</tr>
+<tr>
+<td>$\Phi_t$</td>
+<td>the classical flow</td>
+</tr>
+<tr>
+<td>$\det(-\partial^{2}S/\partial q\,\partial q')$</td>
+<td>the Van Vleck determinant</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-non-quantum-limit-of-the-action-principle-and-the-lagrangian.html">The Non-Quantum Limit of the Action Principle and the Lagrangian</a>. The action and the Hamilton--Jacobi equation.</li>
+<li><a href="the-classical-free-particle-and-inertial-frames-in-biquaternionic-form.html">The Classical Free Particle and Inertial Frames</a>. The free flow.</li>
+<li><a href="the-classical-harmonic-oscillator-and-the-two-sector-structure-in-biquaternionic-form.html">The Classical Harmonic Oscillator and the Two-Sector Structure</a>. The oscillator flow.</li>
+<li><a href="../physics.html">Biquaternion Universe Non Relativistic Non Quantum Approximation</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
