@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Relativistic Spin-One Fluid: Density, Order Parameter and the Missing Flow — Biquaternion Universe</title>
+  <meta name="description" content="The question. The band&#x27;s fluid slot is empty for spin one. What does a non-relativistic three-component field supply toward a fluid, and which single…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-relativistic-spin-one-fluid-density-order-parameter-and-the-missing-flow"><strong>The Non-Relativistic Spin-One Fluid: Density, Order Parameter and the Missing Flow</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The band's fluid slot</a> is empty for spin one. <strong>What does a non-relativistic three-component field supply toward a fluid, and which single object is missing?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;n=\sum_{a}\lvert\psi_{a}\rvert^{2}\ \text{exists},\qquad \text{the order parameter}\in\mathbb{CP}^{2}\ \text{exists},\qquad \vec v=\frac{\hbar}{m}\nabla S\ \text{does not};\qquad g=3,\ p=\tfrac23\varepsilon\ \text{at high }T.\;}
+$$</p>
+<p><strong>Two statements, and the second is the boundary.</strong> The band supplies the density and the order parameter: $n$ is the modulus squared of the three-component field, and the direction of that field up to a phase is the spin-one condensate's order parameter, a point of $\mathbb{CP}^{2}$. <strong>It does not supply the flow</strong>, because the band writes a state space and a condensate functional and no phase dynamics.</p>
+<p><strong>The article's thesis.</strong> The absence is <strong>one object wide</strong>. A fluid needs a density, a velocity and a stress; the band has the first and the order parameter that would orient the second, and it has neither the second nor the third. <strong>The counting of quanta is exact and can be stated without the flow</strong>, and that is the one quantitative statement the slot can make.</p>
+<p><strong>The scope.</strong> The non-relativistic spin-one field: three complex components, Galilean kinematics, $\hbar$ present, no pair creation, no coupling. <strong>The band's action slot is empty</strong>, and this article does not pretend to an action it does not have.</p>
+<p><strong>Position.</strong> The band's fluid slot, before <a href="the-non-relativistic-spin-one-thermodynamics-a-fluid-that-is-not-written-and-the-counting-that-would-follow-it.html">the band's thermal slot</a>. It states the missing object the thermal article inherits.</p>
+<h2 id="what-the-band-supplies">What the Band Supplies</h2>
+<p><strong>Three objects, and each is written in the band's own language.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>in the band</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>density</td>
+<td>$n=\sum_{a}\lvert\psi_{a}\rvert^{2}$</td>
+<td>available</td>
+</tr>
+<tr>
+<td>order parameter</td>
+<td>the direction of $\psi$ up to a phase, a point of $\mathbb{CP}^{2}$</td>
+<td>available</td>
+</tr>
+<tr>
+<td>spin density</td>
+<td>the vector $\vec P=\psi^{\dagger}\vec S\psi$</td>
+<td>available</td>
+</tr>
+<tr>
+<td>flow</td>
+<td>$\vec v=\frac{\hbar}{m}\nabla S$</td>
+<td><strong>missing</strong></td>
+</tr>
+<tr>
+<td>stress and pressure</td>
+<td>the stress of the three-component field</td>
+<td><strong>missing</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count of the order parameter is four.</strong> A nonzero complex three-vector has six real components; the modulus is one and the overall phase is one, so the direction up to a phase is a point of $\mathbb{CP}^{2}$, of real dimension four. <strong>The band's condensate article writes exactly that object</strong>, and it is the same four-parameter order parameter the spin-one literature uses.</p>
+<p><strong>The spin density is the adjoint's vector.</strong> The three spin-one matrices generate the adjoint of $\mathrm{SU}(2)$, and $\vec P$ is the corresponding vector. <strong>Its magnitude is bounded by the density</strong>, and the bound is saturated by the polar and ferromagnetic states the band classifies.</p>
+<p><strong>What the band does not supply is the phase.</strong> The order parameter is the direction of $\psi$; the phase is the direction along the overall $\mathrm{U}(1)$, and a gradient of that phase is the velocity. <strong>The band's state space is the generalized Bloch ball, which is a space of states and not a space of phases.</strong></p>
+<h2 id="why-the-flow-is-missing">Why the Flow Is Missing</h2>
+<p><strong>A flow is a derivative of a phase, and the band has no phase equation.</strong></p>
+<p>$$
+\psi_{a}=\sqrt{n}\,\xi_{a}\,e^{iS/\hbar},\qquad
+\vec v=\frac{\hbar}{m}\nabla S,
+$$</p>
+<p><strong>with $\xi^{\dagger}\xi=1$.</strong> The decomposition is exact wherever $\psi\neq0$; the density is $n$, the order parameter is the class of $\xi$ up to a phase, and the velocity is the phase's gradient. <strong>The band writes $n$ and the class of $\xi$; it does not write $S$.</strong></p>
+<p><strong>The reason is the band's content and not an oversight.</strong> <a href="the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html">The band's content</a> is the state space: the generalized Bloch ball of a three-level system, its pure states and its coherent states. <strong>A state space is a space of density matrices, and a density matrix carries no phase.</strong> The phase appears only when a state is evolved by a Hamiltonian, and the band's action slot is empty.</p>
+<p><strong>The consequence is the missing stress.</strong> A pressure is a stress, and a stress is the variation of an action with respect to a flow. <strong>With no phase and no action, the band has no stress</strong>, and the thermal closure's three tests cannot be run.</p>
+<h2 id="the-counting-which-is-exact">The Counting, Which Is Exact</h2>
+<p><strong>The one quantitative statement the slot can make is the count of quanta.</strong></p>
+<p>$$
+g=3\ \text{per species},\qquad
+p=\tfrac23\varepsilon\ \text{at high }T,\qquad
+w=\tfrac23 .
+$$</p>
+<p><strong>The three components are the three internal states of a spin-one quantum</strong>, so the gas is a Bose gas with $g=3$ and the high-temperature equation of state is the non-relativistic one. <strong>The count matches the free Proca band's $g=3$</strong>, and the equation-of-state parameter does not: the Proca gas reaches $w=\tfrac13$ only in its ultrarelativistic limit, while a non-relativistic gas has $w=\tfrac23$ wherever it is a gas.</p>
+<p><strong>The count is not a fluid equation.</strong> It is the degeneracy of the free field, and it survives every interaction that does not lift the three states. <strong>A reader who wants a fluid equation from this band has the count and not the equation</strong>, and the article says so.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>One exact configuration, and it is degenerate.</strong></p>
+<p><em>The uniform condensate.</em> $\psi_{a}=\sqrt{n}\,\xi_{a}$ with $n$ and $\xi$ constant. The density is uniform, the order parameter is fixed, the spin density is $\vec P=n\,\xi^{\dagger}\vec S\xi$, and the pressure of a uniform condensate is zero. <strong>The flow is zero and the configuration is a solution of the band's mean-field functional</strong>, not of an action the band does not write.</p>
+<p><strong>The polar and ferromagnetic states are the two ends of the order parameter's space</strong>, and the band's condensate article classifies them. <strong>Neither supplies a velocity</strong>, because both are homogeneous.</p>
+<p><strong>No inhomogeneous solution is available.</strong> A vortex would need a phase winding and therefore a phase; <strong>the band has the order parameter's topology and not its phase dynamics</strong>, and the vortex is the object the missing flow would supply.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>A nonzero complex three-vector has $6$ real components $=1$ modulus $+1$ phase $+4$ order parameter.</li>
+<li>The density $n=\sum_{a}\lvert\psi_{a}\rvert^{2}$ exists; the velocity $\frac{\hbar}{m}\nabla S$ does not.</li>
+<li>The spin density $\vec P=\psi^{\dagger}\vec S\psi$ is bounded by the density and saturates on the polar and ferromagnetic states.</li>
+<li>Three components, Bose statistics, $g=3$, $p=\tfrac23\varepsilon$ at high $T$.</li>
+<li>A uniform condensate has zero pressure and zero flow; a vortex needs the missing phase.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The non-relativistic spin-one band supplies the density, the order parameter and the spin density, and it does not supply the flow.</strong> The order parameter is a point of $\mathbb{CP}^{2}$; the flow is the phase's gradient, and the phase is what the band's empty action slot would have to carry.</p>
+<p><strong>The counting is exact and it is not a fluid equation.</strong> The band's fluid slot is one object short, and the object is the velocity.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\psi_{a}$, $a=1,2,3$</td>
+<td>the three-component spin-one field</td>
+</tr>
+<tr>
+<td>$n=\sum_{a}\lvert\psi_{a}\rvert^{2}$</td>
+<td>the density</td>
+</tr>
+<tr>
+<td>$\xi_{a}$</td>
+<td>the order parameter, a point of $\mathbb{CP}^{2}$</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the phase, whose gradient is the missing velocity</td>
+</tr>
+<tr>
+<td>$\vec P=\psi^{\dagger}\vec S\psi$</td>
+<td>the spin density</td>
+</tr>
+<tr>
+<td>$g=3$</td>
+<td>the degeneracy per species</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="spin-1-condensates-and-the-spinor-order-parameter-in-biquaternionic-form.html">Spin-1 Condensates and the Spinor Order Parameter</a>. The order parameter the band supplies.</li>
+<li><a href="the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html">The Generalized Bloch Ball for Spin 1</a>. The state space that replaces a phase space.</li>
+<li><a href="the-non-relativistic-spin-one-thermodynamics-a-fluid-that-is-not-written-and-the-counting-that-would-follow-it.html">The Non-Relativistic Spin-One Thermodynamics</a>. The thermal slot that inherits this absence.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

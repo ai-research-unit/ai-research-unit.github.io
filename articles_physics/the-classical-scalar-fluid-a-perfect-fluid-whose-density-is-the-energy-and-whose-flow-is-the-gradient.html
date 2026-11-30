@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Scalar Fluid: Energy Density, the Scalar Pressure and the Gradient Flow — Biquaternion Universe</title>
+  <meta name="description" content="The question. The non-quantum spin-zero band has a stress and no conserved number. Can a real classical scalar field be read as a fluid, and what plays…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-scalar-fluid-energy-density-the-scalar-pressure-and-the-gradient-flow"><strong>The Classical Scalar Fluid: Energy Density, the Scalar Pressure and the Gradient Flow</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The non-quantum spin-zero band</a> has a stress and no conserved number. <strong>Can a real classical scalar field be read as a fluid, and what plays the role of the density when the field has no phase?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;u_{\imath}=\frac{\partial_{\imath}\xi}{\sqrt{(\partial\xi)^{2}}},\qquad \epsilon=\tfrac12 n^{2}+V,\qquad p=\tfrac12 n^{2}-V,\qquad n^{2}=(\partial\xi)^{2},\qquad \omega_{\imath\jmath}=0.\;}
+$$</p>
+<p><strong>Two statements, and the second is the rung's mark.</strong> The real scalar's stress is a <strong>perfect fluid</strong> wherever the gradient is timelike: the flow is the gradient's direction, the energy density and pressure are the two combinations of the gradient's norm and the potential, and <strong>the vorticity vanishes identically</strong> because the velocity is a gradient. <strong>But the fluid has no conserved particle number</strong>: the density is the energy, and the equation that plays continuity's role is the scalar field equation, not a conservation law.</p>
+<p><strong>The article's thesis.</strong> The classical scalar fluid is <strong>a perfect fluid with a potential flow and no equation of state in the barotropic sense</strong>. Its pressure depends on the field's value as well as on the energy, so two elements with the same energy can have different pressures; the thermodynamics' interval $w\in[-1,+1]$ is the range, not a curve.</p>
+<p><strong>The scope.</strong> A real central scalar field, one component, a potential $V(\xi)$, no charge, no spin. <strong>The band's thermal slot is <a href="the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html">the classical scalar thermodynamics</a></strong>, and this article supplies the stress and the flow it reads.</p>
+<p><strong>Position.</strong> The band's fluid slot, the non-quantum companion of <a href="klein-gordon-fluid-equations-from-the-polar-action.html">the Klein–Gordon polar fluid</a> and the scalar member of the three non-quantum fluids.</p>
+<h2 id="the-field-and-its-stress">The Field and Its Stress</h2>
+<p><strong>The field and its equation.</strong></p>
+<p>$$
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\xi=-g\rho_{\mathrm{src}},
+\qquad
+V(\xi)=\tfrac12m^{2}\xi^{2}+\cdots,
+$$</p>
+<p><strong>with $\xi$ real and the source prescribed.</strong> The field is the band's central scalar; it has no phase, no direction and no internal label. <strong>Its only fluid data are the gradient's direction and the potential's value.</strong></p>
+<p><strong>The stress.</strong></p>
+<p>$$
+T_{\imath\jmath}=\partial_{\imath}\xi\,\partial_{\jmath}\xi
+-\eta_{\imath\jmath}\Bigl(\tfrac12(\partial\xi)^{2}+V\Bigr),
+$$</p>
+<p><strong>in the corpus's inertia $(+,-,-,-)$.</strong> Contracting with the flow's direction gives the perfect-fluid form; <strong>the identification requires the gradient to be timelike</strong>, because only then is there a unit timelike $u$.</p>
+<p><strong>The two combinations.</strong></p>
+<p>$$
+n^{2}=(\partial\xi)^{2}&gt;0,\qquad
+u_{\imath}=\frac{\partial_{\imath}\xi}{n},\qquad
+\epsilon=\tfrac12 n^{2}+V,\qquad
+p=\tfrac12 n^{2}-V.
+$$</p>
+<p><strong>The energy density is the kinetic term plus the potential and the pressure is the kinetic term minus the potential.</strong> The pair is the scalar's, and the ratio is the thermodynamics' $w$.</p>
+<p><strong>The flow is the gradient's direction, so the vorticity vanishes identically.</strong></p>
+<p>$$
+\omega_{\imath\jmath}=\partial_{\imath}(n u_{\jmath})-\partial_{\jmath}(n u_{\imath})
+=\partial_{\imath}\partial_{\jmath}\xi-\partial_{\jmath}\partial_{\imath}\xi=0.
+$$</p>
+<p><strong>The flow is potential and hypersurface-orthogonal</strong>, and the statement is unconditional wherever the chart is defined. <strong>It is not a consequence of a barotropic equation of state</strong>, unlike the spin-one fluid's irrotationality; it is a consequence of the velocity's being a gradient.</p>
+<h2 id="the-equations">The Equations</h2>
+<p><strong>The stress's conservation is the field equation, and it splits into two fluid equations.</strong></p>
+<p>$$
+\partial_{\imath}T^{\imath\jmath}=0
+\quad\Longleftrightarrow\quad
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\xi=-g\rho_{\mathrm{src}}.
+$$</p>
+<p><strong>The split is along and orthogonal to the flow.</strong> Along the flow is the energy equation,</p>
+<p>$$
+u^{\imath}\partial_{\imath}\epsilon+(\epsilon+p)\partial_{\imath}u^{\imath}=0,
+$$</p>
+<p><strong>and orthogonal to it is the Euler equation,</strong></p>
+<p>$$
+(\epsilon+p)\,u^{\imath}\partial_{\imath}u_{\jmath}
+=-\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr).
+$$</p>
+<p><strong>The force is the pressure gradient projected orthogonal to the flow, and there is no other force.</strong> The potential enters through $p$ and $\epsilon$; <strong>a spatially varying $\xi$ gives a pressure gradient even when the kinetic term is uniform.</strong></p>
+<p><strong>The continuity equation is not a conservation of number.</strong> There is no current $n u^{\imath}$ that is conserved: its divergence is</p>
+<p>$$
+\partial_{\imath}(n u^{\imath})=\Box_\Phi\xi=-4\pi^{2}\nu_m^{2}\xi-g\rho_{\mathrm{src}},
+$$</p>
+<p><strong>which vanishes only for the massless free field.</strong> The fluid's "continuity" is the energy equation above, and <strong>the density it carries is the energy and not a marker count</strong>.</p>
+<p><strong>The two equations are not independent of the field.</strong> The energy equation and the Euler equation are the two projections of one scalar equation; <strong>the fluid has one degree of freedom and two equations that carry it</strong>, and the overcount is the price of reading a scalar as a fluid.</p>
+<h2 id="the-equation-of-state">The Equation of State</h2>
+<p><strong>The pressure is a function of two variables, not one.</strong></p>
+<p>$$
+p=p(\epsilon,\xi)=\epsilon-2V(\xi),
+\qquad
+w=\frac{p}{\epsilon}=1-\frac{2V}{\epsilon}.
+$$</p>
+<p><strong>For a fixed potential, the pair $(\epsilon,p)$ traces a curve parametrised by $n^{2}$; for a fixed $\epsilon$, $p$ still depends on $\xi$.</strong> Two fluid elements with the same energy density and different field values have different pressures, so <strong>the fluid is not barotropic</strong> and the equation of state is a surface and not a line.</p>
+<p><strong>The interval is the thermodynamics'.</strong></p>
+<p>$$
+V\ge0\ \Longrightarrow\ -1\le w\le+1,
+$$</p>
+<p><strong>with $w=-1$ at the potential's dominance, $w=+1$ at the kinetic dominance, and $w=0$ at $n^{2}=2V$.</strong> The classical band's interval has no zero-point sum, and <strong>the endpoints are the two limits of the same field</strong>, not two different fields.</p>
+<p><strong>The sound speed is not the ratio $p/\epsilon$.</strong> For a canonical scalar the adiabatic sound speed is $c_{s}^{2}=1$ in the short-wavelength limit, because the kinetic term is canonical; <strong>the background's $p/\epsilon$ sweeps the interval and is not a propagation speed.</strong> The article states the distinction to keep the two uses apart.</p>
+<h2 id="the-non-quantum-limit">The Non-Quantum Limit</h2>
+<p><strong>The quantum KG fluid's pair differs by one term.</strong></p>
+<p>$$
+\epsilon=\tfrac12 n^{2}+V+Q,\qquad
+p=\tfrac12 n^{2}-V-Q,
+\qquad
+Q=-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
+$$</p>
+<p><strong>with $Q$ the quantum potential.</strong> The non-quantum band drops $Q$; <strong>the classical pair is the quantum pair with $Q=0$</strong>, and the flow is the same gradient. <strong>The real scalar's chart has no phase at either rung</strong>, so the limit changes the equation of state's value and not its structure.</p>
+<p><strong>The complex scalar's chart is different.</strong> <a href="klein-gordon-fluid-equations-from-the-polar-action.html">The Klein–Gordon polar fluid</a> has a phase, a velocity that is the phase's gradient, and a conserved current $\rho_{\mathrm{num}}V$. <strong>The real scalar has none of these</strong>: its velocity is the field's gradient, its density is the energy, and its current is not conserved. <strong>The classical band's scalar is real</strong>, and the two fluids are not the same object.</p>
+<p><strong>The corpus's quantum potential is a stress and not a pressure.</strong> Its gradient is a divergence, and the classical band removes it; <strong>the pressure that remains is the potential's, and it is the one the thermodynamics reads</strong>.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Three configurations, and the first is the fluid's only homogeneous solution.</strong></p>
+<p><em>The homogeneous rolling field.</em> $\xi=\xi(t)$, $\nabla\xi=0$. Then $n=\dot\xi$, $\epsilon=\tfrac12\dot\xi^{2}+V$, $p=\tfrac12\dot\xi^{2}-V$, and the field equation is $\ddot\xi+V'(\xi)=0$. <strong>The fluid is at rest in the comoving frame, its flow is $u=e_{t}$, and its equation of state sweeps the interval as $\dot\xi$ falls.</strong> This is the band's scalar condensate, and it is the fluid solution.</p>
+<p><em>The static field.</em> $\xi=\xi(\vec r)$, $\dot\xi=0$. The gradient is spacelike, so there is no unit timelike $u$ and <strong>the perfect-fluid reading is not available</strong>; the stress is a pure pressure gradient and the configuration is the central scalar's Yukawa field. <strong>The chart is defined only where the gradient is timelike</strong>, and this configuration is outside it.</p>
+<p><em>The massless plane wave.</em> $\xi=\xi_{0}\cos(k\cdot x)$ with $k^{2}=0$. The gradient is null everywhere, so $n^{2}=0$ and <strong>the perfect-fluid chart is not defined</strong>; the stress is a null dust with $\epsilon=p$ and $w=1$, and the wave is the chart's boundary.</p>
+<p><em>The massive plane wave.</em> $k^{2}=m^{2}&gt;0$: the gradient is timelike except on the nodes, where it vanishes; <strong>the chart is defined patchwise</strong> and the stress is a perfect fluid with $\epsilon$ and $p$ oscillating between the nodes.</p>
+<p><strong>No generic solution is known.</strong> The field equation is nonlinear for a non-quadratic potential, and the fluid's two projections are not integrable in closed form.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The flow is $u=\partial\xi/n$ and the vorticity vanishes identically.</li>
+<li>$\epsilon=\tfrac12 n^{2}+V$ and $p=\tfrac12 n^{2}-V$; $w\in[-1,+1]$ for $V\ge0$.</li>
+<li>The stress's conservation is the field equation; the energy and Euler equations are its two projections.</li>
+<li>The current $n u$ is not conserved: its divergence is the field equation's right side.</li>
+<li>The pressure depends on $\xi$ as well as $\epsilon$; the fluid is not barotropic.</li>
+<li>The static field has a spacelike gradient and no fluid reading; the massless plane wave is a null dust and the massive one is a patchwise perfect fluid.</li>
+<li>The non-quantum pair is the quantum pair with $Q=0$; the real scalar has no phase.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The classical scalar fluid is a perfect fluid with a potential flow: the velocity is the field gradient's direction, the density is the energy, the pressure is the kinetic term minus the potential, and the vorticity vanishes identically.</strong> The equation of state is a surface, not a line, and the interval is the thermodynamics' $[-1,+1]$.</p>
+<p><strong>There is no conserved particle number and no phase.</strong> The scalar's continuity is the energy equation, its density is the energy, and its flow is the gradient; the non-quantum band's contribution is the removal of the quantum potential and nothing else.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi$</td>
+<td>the real central scalar</td>
+</tr>
+<tr>
+<td>$n^{2}=(\partial\xi)^{2}$</td>
+<td>the gradient's norm</td>
+</tr>
+<tr>
+<td>$u_{\imath}=\partial_{\imath}\xi/n$</td>
+<td>the flow</td>
+</tr>
+<tr>
+<td>$\epsilon=\tfrac12 n^{2}+V$</td>
+<td>the energy density</td>
+</tr>
+<tr>
+<td>$p=\tfrac12 n^{2}-V$</td>
+<td>the pressure</td>
+</tr>
+<tr>
+<td>$w=p/\epsilon$</td>
+<td>the equation-of-state parameter</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>the quantum potential, absent in the classical band</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html">The Central Scalar Field: Classical Dynamics</a>. The field and its static solution.</li>
+<li><a href="klein-gordon-fluid-equations-from-the-polar-action.html">The Klein–Gordon Fluid Equations from the Polar Action</a>. The complex companion, with a phase and a conserved current.</li>
+<li><a href="the-klein-gordon-equation-in-the-non-quantum-limit.html">The Klein–Gordon Equation in the Non-Quantum Limit</a>. The quantum potential and its order.</li>
+<li><a href="the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html">The Classical Scalar Thermodynamics</a>. The thermal slot that reads this stress.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

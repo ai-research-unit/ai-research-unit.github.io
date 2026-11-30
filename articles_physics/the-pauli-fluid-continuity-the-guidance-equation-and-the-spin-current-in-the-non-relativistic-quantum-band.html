@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pauli Fluid: Continuity, the Guidance Equation and the Spin Current in the Non-Relativistic Quantum Band — Biquaternion Universe</title>
+  <meta name="description" content="The question. The band&#x27;s fluid slot has a two-component spinor and no action. Can a fluid be read from the Pauli equation itself, and what does the spin…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band"><strong>The Pauli Fluid: Continuity, the Guidance Equation and the Spin Current in the Non-Relativistic Quantum Band</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The band's fluid slot</a> has a two-component spinor and no action. <strong>Can a fluid be read from the Pauli equation itself, and what does the spin add to the Schrödinger fluid one rung below?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\rho=\chi^{\dagger}\chi,\qquad \vec v=\frac{\hbar}{m}\nabla S-\frac{q}{m}\vec A,\qquad \vec s=\frac{\hbar}{2}\chi^{\dagger}\vec\sigma\chi;\qquad \partial_{t}\rho+\nabla\cdot(\rho\vec v)=0,\qquad \text{three forces and one precession.}\;}
+$$</p>
+<p><strong>Two statements, and the second is the boundary.</strong> The Pauli equation supplies a complete fluid reading: a positive density, a velocity that is the phase gradient minus the vector potential, and a spin density that is the spinor's polarisation. <strong>Continuity is exact and spin-independent; the guidance equation carries the Lorentz force, the quantum potential and the Stern–Gerlach force; the spin precesses at the Larmor frequency.</strong> The band's action slot is empty, so the fluid is <strong>read from the equation and not varied from an action</strong>, and the pressure is a stress rather than a thermodynamic function.</p>
+<p><strong>The article's thesis.</strong> The Pauli fluid is the Schrödinger fluid with one more bilinear and one more force. <strong>The density and the flow are the Schrödinger fluid's; the spin density is new, and its two effects are the Stern–Gerlach force on the flow and the Larmor precession of the spin.</strong> Nothing else is added, and the absence of an action is the only gap.</p>
+<p><strong>The scope.</strong> Non-relativistic spin-$\tfrac12$, Galilean kinematics, $\hbar$ present, an external electromagnetic field, no pair creation. <strong>The band's action slot is empty</strong>; the equation is the band's content and the fluid is its reading.</p>
+<p><strong>Position.</strong> The band's fluid slot, between <a href="spin-1-2-quantum-physics-in-biquaternionic-form.html">the band's content</a> and <a href="the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html">the band's thermal slot</a>. It is the Galilean companion of <a href="the-schrodinger-fluid.html">the Schrödinger fluid</a>.</p>
+<h2 id="the-spinor-and-its-three-bilinears">The Spinor and Its Three Bilinears</h2>
+<p><strong>One spinor, three objects.</strong></p>
+<p>$$
+\chi=\begin{pmatrix}\chi_{\uparrow}\\\chi_{\downarrow}\end{pmatrix},\qquad
+\rho=\chi^{\dagger}\chi,\qquad
+\vec s=\frac{\hbar}{2}\chi^{\dagger}\vec\sigma\chi,\qquad
+\vec v=\frac{\hbar}{2mi}\frac{\chi^{\dagger}\nabla\chi-(\nabla\chi^{\dagger})\chi}{\rho}-\frac{q}{m}\vec A .
+$$</p>
+<p><strong>The density is positive and vanishes only where both components vanish.</strong> The velocity is the phase gradient over the mass, shifted by the vector potential; <strong>it is the same object as the Schrödinger fluid's</strong>, with the minimal coupling included. The spin density is the polarisation vector: <strong>its magnitude is $\hbar\rho/2$ identically for a pure spinor</strong>, because a two-component spinor's Bloch vector has unit length. A mixed state would have a shorter Bloch vector, and the band's fluid is pure.</p>
+<p><strong>The spin is not the velocity and it is not independent of the density.</strong> The spinor's four real components are the density, the phase and the two angles of the spin direction; <strong>the magnitude is fixed at $\hbar\rho/2$</strong>, so the polarisation is a direction and not a fourth density. <strong>The fluid's element therefore carries a density, a flow and a polarisation</strong>, and the polarisation is the new object relative to the Schrödinger rung.</p>
+<p><strong>The word is the polar decomposition.</strong> Write</p>
+<p>$$
+\chi=\sqrt{\rho}\,e^{iS/\hbar}\,\xi,\qquad
+\xi^{\dagger}\xi=1,
+$$</p>
+<p><strong>with $\xi$ a unit two-spinor modulo its own phase.</strong> The phase $S$ gives the velocity; the class of $\xi$ gives the spin direction, two angles. <strong>The density, the phase and the two angles of $\xi$ are four real data</strong>, which is the spinor's four real components. The word is exact wherever $\rho&gt;0$.</p>
+<h2 id="the-pauli-equation-and-continuity">The Pauli Equation and Continuity</h2>
+<p><strong>The equation, with the electromagnetic field and $g$ kept.</strong></p>
+<p>$$
+i\hbar\frac{\partial\chi}{\partial t}
+=\left[\frac{1}{2m}\Bigl(-i\hbar\nabla-q\vec A\Bigr)^{2}
+-\frac{gq}{2m}\frac{\hbar}{2}\vec\sigma\cdot\vec B+q\varphi\right]\chi .
+$$</p>
+<p><strong>Multiply by $\chi^{\dagger}$ and take the imaginary part.</strong></p>
+<p>$$
+\frac{\partial\rho}{\partial t}+\nabla\cdot(\rho\vec v)=0,
+\qquad
+\vec v=\frac{\hbar}{m}\nabla S-\frac{q}{m}\vec A .
+$$</p>
+<p><strong>The continuity equation is exact, and the spin does not enter it.</strong> The reason is the same one the Dirac fluid gives: the spin's bracket is Hermitian and traceless, and the density's bracket is the identity; <strong>a variation of the phase cannot see the spin</strong>. The current is $\rho\vec v$, and the velocity is the gradient of the phase minus the vector potential.</p>
+<p><strong>The density is the conserved density.</strong> Unlike the relativistic scalar rung, there is one sheet and one sign: <strong>the Pauli density is positive and the flow is single-valued</strong>, and the branch sign of the relativistic word is absent.</p>
+<h2 id="the-guidance-equation">The Guidance Equation</h2>
+<p><strong>Take the real part, or the gradient of the phase equation.</strong> The result is the quantum Hamilton–Jacobi equation with the spin force:</p>
+<p>$$
+m\frac{\mathrm{D}\vec v}{\mathrm{D}t}
+=q\bigl(\vec E+\vec v\times\vec B\bigr)
+-\nabla Q
++\nabla\bigl(\vec\mu\cdot\vec B\bigr),
+\qquad
+Q=-\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+$$</p>
+<p><strong>with $\vec\mu=(gq/2m)\vec s$ the magnetic moment and $\mathrm{D}/\mathrm{D}t=\partial_{t}+\vec v\cdot\nabla$.</strong> <strong>Three forces and no pressure</strong>: the Lorentz force, the gradient of the quantum potential, and the Stern–Gerlach force. The quantum potential is the Schrödinger fluid's; the spin force is the new term.</p>
+<p><strong>The spin force is the gradient of the magnetic coupling.</strong> It is not a pressure and it is not isotropic: <strong>it points along the gradient of $\vec s\cdot\vec B$</strong>, and it is the term that splits a beam in an inhomogeneous field. A fluid element with spin up and one with spin down feel opposite forces, and the two components separate.</p>
+<p><strong>The quantum potential is a stress, not an equation of state.</strong> The stress's divergence is minus the density times the gradient of $Q$, and the stress is</p>
+<p>$$
+\sigma_{Q,ij}=\frac{\hbar^{2}}{4m}\rho\,\partial_{i}\partial_{j}\ln\rho,
+$$</p>
+<p><strong>which is the Schrödinger fluid's stress</strong>. The spin adds a momentum flux whose divergence is the Stern–Gerlach force; <strong>its explicit form is the gradient of the coupling $\vec\mu\cdot\vec B$, not an isotropic pressure.</strong> <strong>Neither stress is a function of the density alone</strong>, so the fluid has no equation of state in the thermodynamic sense.</p>
+<h2 id="the-spin-transport">The Spin Transport</h2>
+<p><strong>The spin density obeys a continuity equation with a precession torque.</strong> At the Pauli level and for a uniform spin density the transport term vanishes and the equation is the precession alone:</p>
+<p>$$
+\frac{\partial s_{i}}{\partial t}
+=\frac{gq}{2m}\bigl(\vec s\times\vec B\bigr)_{i},
+$$</p>
+<p>**and the spin precesses at the Larmor frequency,</p>
+<p>$$
+\frac{\mathrm{d}\vec s}{\mathrm{d}t}=\frac{gq}{2m}\,\vec s\times\vec B
+\quad\Longrightarrow\quad
+\omega_{L}=\frac{gqB}{2m},
+$$</p>
+<p><strong>which is the band's Larmor result with $g=2$ for the electron.</strong> For a non-uniform spin density the spin current $\rho v_{i}s_{j}$ carries the polarisation with the flow; <strong>its divergence adds the transport term</strong>, and the conservation law is the spin's.</p>
+<p><strong>The spin's equation is the rotor's.</strong> The band's content writes the spin as an idempotent's expectation; <strong>the fluid writes the same object as a density times a unit direction</strong>, and the two agree wherever the spinor is a pure spin state. The precession is the rotor's conjugation, and the Larmor frequency is its angle's rate.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Four configurations, and the first two are exact.</strong></p>
+<p><em>The homogeneous spinor.</em> $\rho$ and $\xi$ constant, $\vec A=0$, $\vec B$ uniform. The velocity vanishes, the continuity is trivial, and the spin precesses at $\omega_{L}$. <strong>This is the band's Larmor solution</strong>, and it is the fluid at rest with a rotating polarisation.</p>
+<p><em>The plane wave.</em> $\chi=\sqrt{\rho}\,e^{i(\vec k\cdot\vec r-\omega t)}\xi$ with $\xi$ constant. The density is uniform, the velocity is $\hbar\vec k/m-q\vec A/m$, and the spin precesses. <strong>This is a polarised beam</strong>, and it is the fluid's uniform-flow solution.</p>
+<p><em>The Stern–Gerlach beam.</em> A spinor in a field with a linear gradient, $\vec B=B(z)\vec e_{z}$. The spin force $\nabla(\vec\mu\cdot\vec B)$ splits the up and down components; <strong>the two components follow different guidance equations</strong>, and the beam splits. The solution is the band's Stern–Gerlach article's, read as a two-fluid flow.</p>
+<p><em>The harmonic oscillator.</em> $\rho$ and $S$ the Schrödinger fluid's ground and excited states, with a constant spinor. <strong>The spin is a passenger</strong>, and the density oscillates as the Schrödinger fluid's.</p>
+<p><strong>No generic solution is known.</strong> The three forces couple the density, the phase and the spin, and the system is not integrable in closed form for a general field.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\rho=\chi^{\dagger}\chi$ is positive; $\vec v=\frac{\hbar}{m}\nabla S-\frac{q}{m}\vec A$; $\lvert\vec s\rvert\le\frac{\hbar}{2}\rho$.</li>
+<li>Continuity is exact and spin-independent; the spin's bracket is traceless.</li>
+<li>The guidance equation has three forces: Lorentz, quantum, Stern–Gerlach.</li>
+<li>The spin precesses at $\omega_{L}=gqB/2m$; $g=2$ is the band's value.</li>
+<li>The quantum and spin stresses are not functions of the density alone; there is no equation of state.</li>
+<li>The band's action slot is empty; the fluid is read from the equation and not varied.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The Pauli equation supplies a complete Galilean spin-$\tfrac12$ fluid: density, velocity, spin density, exact continuity, a guidance equation with three forces and a Larmor precession.</strong> The spin adds one bilinear and two effects; the density and the flow are the Schrödinger fluid's.</p>
+<p><strong>The band's missing action is the only gap.</strong> The fluid has stresses and no equation of state, and the thermal closure that would need one is the band's next slot.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\chi$</td>
+<td>the two-component Pauli spinor</td>
+</tr>
+<tr>
+<td>$\rho=\chi^{\dagger}\chi$</td>
+<td>the density</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the phase, $\chi=\sqrt{\rho}e^{iS/\hbar}\xi$</td>
+</tr>
+<tr>
+<td>$\vec v$</td>
+<td>$\frac{\hbar}{m}\nabla S-\frac{q}{m}\vec A$</td>
+</tr>
+<tr>
+<td>$\vec s=\frac{\hbar}{2}\chi^{\dagger}\vec\sigma\chi$</td>
+<td>the spin density</td>
+</tr>
+<tr>
+<td>$\vec\mu=\frac{gq}{2m}\vec s$</td>
+<td>the magnetic moment</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>the quantum potential</td>
+</tr>
+<tr>
+<td>$\sigma_{Q}$</td>
+<td>the quantum stress; the spin momentum flux is $\nabla(\vec\mu\cdot\vec B)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="spin-1-2-quantum-physics-in-biquaternionic-form.html">Spin-1/2 Quantum Physics in Biquaternionic Form</a>. The spinor and its bilinears.</li>
+<li><a href="the-schrodinger-fluid.html">The Schrödinger Fluid</a>. The spin-zero Galilean fluid this one extends.</li>
+<li><a href="the-stern-gerlach-experiment-in-biquaternionic-form.html">The Stern–Gerlach Experiment in Biquaternionic Form</a>. The spin force's solution.</li>
+<li><a href="the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html">The Non-Relativistic Spin-Half Thermodynamics</a>. The thermal slot that follows this fluid.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

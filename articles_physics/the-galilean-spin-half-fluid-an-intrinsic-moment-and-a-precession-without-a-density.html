@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Galilean Spin-Half Fluid: Intrinsic Moment, Larmor Precession and the Missing Density — Biquaternion Universe</title>
+  <meta name="description" content="The question. The band&#x27;s fluid slot states an absence for the classical spin- carrier. What does a classical intrinsic magnetic moment supply toward a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-galilean-spin-half-fluid-intrinsic-moment-larmor-precession-and-the-missing-density"><strong>The Galilean Spin-Half Fluid: Intrinsic Moment, Larmor Precession and the Missing Density</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The band's fluid slot</a> states an absence for the classical spin-$\tfrac12$ carrier. <strong>What does a classical intrinsic magnetic moment supply toward a fluid, and which objects are missing?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\vec\mu\ \text{exists},\qquad \frac{\mathrm{d}\vec\mu}{\mathrm{d}t}=\gamma\,\vec\mu\times\vec B\ \text{exists},\qquad n(\vec r,t)\ \text{does not},\qquad \vec v(\vec r,t)\ \text{does not}.\;}
+$$</p>
+<p><strong>Two statements, and the second is the boundary.</strong> The band owns the moment and its precession: a classical magnetic moment in a magnetic field obeys the Larmor equation, and the gyromagnetic ratio and $g$ are fixed by the band's articles. <strong>It does not own a density or a flow</strong>: the moment is attached to a particle or a body, not distributed over space, and <strong>a fluid needs a field of densities and a field of velocities</strong>.</p>
+<p><strong>The article's thesis.</strong> The absence is <strong>two objects wide</strong>, not one. The spin-one band is one object short (the flow); the spin-$\tfrac12$ band is two short (the density and the flow), because its carrier is a moment and not a field. <strong>The Larmor precession is a solution of the moment's equation and not of a fluid equation</strong>, and the article states that difference instead of manufacturing a continuum.</p>
+<p><strong>The scope.</strong> Classical intrinsic magnetism: a moment, a magnetic field, a torque, a precession; no spinor, no Hilbert space, no statistics. <strong>The band's thermal slot is <a href="the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns.html">the Galilean spin-half thermodynamics</a></strong>, and its one thermal law is the moment's.</p>
+<p><strong>Position.</strong> The band's fluid slot, the classical spin-$\tfrac12$ companion of <a href="the-non-relativistic-spin-one-fluid-the-density-and-the-order-parameter-without-a-flow.html">the non-relativistic spin-one slot</a>, and the second of the two Galilean slots that state an absence.</p>
+<h2 id="what-the-band-supplies">What the Band Supplies</h2>
+<p><strong>Three objects, all of them local to a body and none of them a field.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>in the band</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>moment</td>
+<td>$\vec\mu$, a vector attached to the body</td>
+<td>available</td>
+</tr>
+<tr>
+<td>precession</td>
+<td>$\mathrm{d}\vec\mu/\mathrm{d}t=\gamma\vec\mu\times\vec B$</td>
+<td>available</td>
+</tr>
+<tr>
+<td>gyromagnetic ratio</td>
+<td>$\gamma=g\,q/2m$, with $g$ the band's $g$-factor</td>
+<td>available</td>
+</tr>
+<tr>
+<td>density</td>
+<td>$n(\vec r,t)$, a number per volume</td>
+<td><strong>missing</strong></td>
+</tr>
+<tr>
+<td>flow</td>
+<td>$\vec v(\vec r,t)$</td>
+<td><strong>missing</strong></td>
+</tr>
+<tr>
+<td>stress</td>
+<td>the momentum flux of a distribution of moments</td>
+<td><strong>missing</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The moment is not a density.</strong> The band's $\vec\mu$ is the moment of one current distribution or one intrinsic carrier; <strong>it is not a moment per unit volume</strong>, and the band writes no magnetization field $\vec M(\vec r,t)$.</p>
+<p><strong>The precession is not a continuity equation.</strong> The Larmor equation is an ordinary differential equation for a vector attached to a trajectory; <strong>it has no divergence, no flux and no spatial argument</strong>. A fluid equation is a partial differential equation for a field, and the band has neither the field nor the equation.</p>
+<p><strong>The $g$-factor is the band's one sharp number.</strong> <a href="the-classical-origin-of-g-2-in-biquaternionic-form.html">The classical origin of $g=2$</a> derives the value for the intrinsic carrier, and <a href="the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html">the Einstein–de Haas and Barnett effects</a> relate the moment's change to a mechanical rotation. <strong>Those are the band's results, and they are results about a body and not about a continuum.</strong></p>
+<h2 id="why-a-continuum-is-not-written">Why a Continuum Is Not Written</h2>
+<p><strong>A fluid of moments would need two fields and one closure.</strong></p>
+<p>$$
+\vec M(\vec r,t)=n(\vec r,t)\,\vec\mu(\vec r,t),
+\qquad
+\frac{\partial n}{\partial t}+\vec\nabla\cdot(n\vec v)=0,
+\qquad
+n\frac{\mathrm{D}\vec\mu}{\mathrm{D}t}=\gamma\,n\,\vec\mu\times\vec B .
+$$</p>
+<p><strong>The first line defines the magnetization, the second is the density's continuity, and the third is the moment's transport.</strong> The band supplies the third line's right side and neither of the first two lines. <strong>The magnetization is a derived object in a fluid; in the band the moment is the primitive and the magnetization is not written.</strong></p>
+<p><strong>The missing closure is the stress.</strong> A fluid of moments would also need the momentum flux, which for a distribution of moments is a tensor with a magnetic part; <strong>the band writes no stress for a distribution</strong>, because it writes no distribution.</p>
+<p><strong>The two absences are not the same absence.</strong> The spin-one band has a density and an order parameter and no flow; <strong>this band has a moment and a precession and no density</strong>. A reader who supplies a density has still not supplied a flow, and a reader who supplies a flow has still not supplied a density; <strong>the two objects are independent and both are missing.</strong></p>
+<h2 id="the-counting-which-is-exact">The Counting, Which Is Exact</h2>
+<p><strong>The one quantitative statement the slot can make is the degeneracy.</strong></p>
+<p>$$
+g_{\mathrm{sp}}=2\ \text{per species},\qquad
+p=\tfrac23\epsilon\ \text{at high }T
+$$</p>
+<p><strong>for a non-relativistic gas of two-state carriers.</strong> The count is the spin-$\tfrac12$ multiplicity and the equation-of-state parameter is the non-relativistic one; <strong>the band's thermal article owns the count and the Curie law, and this article owns neither</strong>.</p>
+<p><strong>The count is not a fluid equation.</strong> It is the degeneracy of the free carrier, and it survives every interaction that does not split the two states. <strong>A reader who wants a fluid equation from this band has the count and not the equation.</strong></p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>One exact configuration, and it is the band's.</strong></p>
+<p><em>The Larmor precession.</em> $\vec\mu(t)=\tilde u(t)\,\vec\mu(0)\,\tilde u(t)^{*}$ with $\tilde u$ the rotor of half-angle $\gamma Bt/2$. The moment precesses at $\omega_{L}=\gamma B$, and <strong>the solution is the band's central result</strong>. It is a solution of the moment's equation, not of a fluid equation: <strong>there is no density to transport and no flow to accelerate</strong>.</p>
+<p><em>The Einstein–de Haas rotation.</em> A change of the moment's direction is accompanied by a mechanical angular momentum, and the body rotates; <strong>the solution is the band's</strong>, and it is a solution of a coupled moment-and-rotor system, not of a continuum.</p>
+<p><strong>No fluid solution is available.</strong> A fluid solution would need a density and a flow, and the band writes neither; <strong>the vortex, the sound wave and the shear wave are all outside the slot</strong>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The moment $\vec\mu$ and the Larmor equation exist; the density $n$ and the flow $\vec v$ do not.</li>
+<li>The precession is an ordinary differential equation for a vector, not a field equation.</li>
+<li>The magnetization $\vec M=n\vec\mu$ is derived in a fluid and absent in the band, where only $\vec\mu$ is primitive.</li>
+<li>The stress of a distribution of moments is not written, because the distribution is not written.</li>
+<li>Two states per species, $g_{\mathrm{sp}}=2$, $p=\tfrac23\epsilon$ at high $T$.</li>
+<li>The Larmor and Einstein–de Haas solutions are the band's; no fluid solution exists.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The Galilean spin-$\tfrac12$ band supplies a moment and its precession, and it does not supply a density or a flow.</strong> The absence is two objects wide, and the Larmor equation is a solution of the moment's equation and not of a fluid equation.</p>
+<p><strong>The count of two states is exact and it is not a fluid equation.</strong> The band's fluid slot states an absence for a reason that no rewriting of the moment can repair: <strong>a moment is not a field.</strong></p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec\mu$</td>
+<td>the intrinsic magnetic moment</td>
+</tr>
+<tr>
+<td>$\gamma=gq/2m$</td>
+<td>the gyromagnetic ratio</td>
+</tr>
+<tr>
+<td>$\omega_{L}=\gamma B$</td>
+<td>the Larmor frequency</td>
+</tr>
+<tr>
+<td>$\vec M=n\vec\mu$</td>
+<td>the magnetization a fluid would derive</td>
+</tr>
+<tr>
+<td>$g_{\mathrm{sp}}=2$</td>
+<td>the spin degeneracy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html">Larmor Precession and the Classical Magnetic Moment</a>. The moment and its precession.</li>
+<li><a href="the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html">The Einstein–de Haas and Barnett Effects</a>. The coupled moment-and-rotor solution.</li>
+<li><a href="the-classical-origin-of-g-2-in-biquaternionic-form.html">The Classical Origin of $g=2$</a>. The band's sharp number.</li>
+<li><a href="the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns.html">The Galilean Spin-Half Thermodynamics</a>. The thermal slot that inherits this absence.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

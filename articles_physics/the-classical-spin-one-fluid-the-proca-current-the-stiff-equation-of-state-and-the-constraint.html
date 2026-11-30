@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Spin-One Fluid: The Proca Current, the Stiff Equation of State and the Constraint — Biquaternion Universe</title>
+  <meta name="description" content="The question. The non-quantum spin-one band has a stress and no state. What are the fluid equations of a classical massive vector field, and what does the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint"><strong>The Classical Spin-One Fluid: The Proca Current, the Stiff Equation of State and the Constraint</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The non-quantum spin-one band</a> has a stress and no state. <strong>What are the fluid equations of a classical massive vector field, and what does the absence of a phase do to them?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;A_{\imath}=\varrho u_{\imath},\qquad \partial_{\imath}(\varrho u_{\imath})=0,\qquad \text{Euler}=\text{the part orthogonal to }u,\qquad \epsilon=p=\tfrac12m^{2}\varrho^{2},\qquad c_{s}=c.\;}
+$$</p>
+<p><strong>Two statements, and the second is the rung's mark.</strong> The Proca chart is a density and a direction, and its fluid equations are exact: <strong>continuity is the Lorenz condition</strong>, which is the divergence of the field equation, and <strong>the Euler equation is the part of the field equation orthogonal to the flow</strong>, whose only force is the density gradient. <strong>The equation of state is stiff and barotropic</strong>, and the baroclinic torque vanishes identically. <strong>There is no phase and therefore no guidance equation</strong>: the field is the current, and the current's direction is the velocity.</p>
+<p><strong>The article's thesis.</strong> The classical spin-one fluid is <strong>the quantum Proca fluid with the quantum reading removed and nothing else changed</strong>. The chart has no phase at either rung, so the equations are the same; what the non-quantum band adds is the statement that the oscillation lives in the amplitude, that the slow ordering is unavailable, and that the third polarisation is a constraint rather than a mode.</p>
+<p><strong>The scope.</strong> A free real massive vector field, four components, one constraint, no charge, no spin transport. <strong>The band's thermal slot is <a href="the-classical-spin-one-thermodynamics-a-stress-without-a-state.html">the classical spin-one thermodynamics</a></strong>, and this article supplies the stress it uses.</p>
+<p><strong>Position.</strong> The band's fluid slot, the non-quantum companion of <a href="spin-one-fluid-equations-from-the-proca-polar-action.html">the Proca polar fluid</a> and the vector member of the three non-quantum fluids.</p>
+<h2 id="the-chart">The Chart</h2>
+<p><strong>Four parameters and two branches.</strong></p>
+<p>$$
+\tilde A_\Phi=
+\begin{cases}
+\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}, &amp; \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}&lt;0,\\[2pt]
+\varrho\,\tilde U_{\Psi,\mathrm b}\,\hat u, &amp; \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}&gt;0,
+\end{cases}
+$$</p>
+<p><strong>with $\varrho&gt;0$, $\varepsilon=\pm1$ on the timelike branch, a signed rapidity on the spacelike one, and the axis locked to $\vec A$ there.</strong> The chart has a scale, a rapidity and two axis angles on each branch; <strong>it has no phase and no rotor</strong>, because the field is real and a real four-vector has nothing for a phase to act on.</p>
+<p><strong>Two brackets and not four.</strong> The derivative is</p>
+<p>$$
+\partial_{\imath}\tilde A_\Phi=\tilde A_\Phi\Bigl(\partial_{\imath}\ln\varrho+\Gamma_{\imath}\Bigr),
+\qquad
+\Gamma_{\imath}=\tilde A_\Phi^{-1}\partial_{\imath}\tilde A_\Phi-\partial_{\imath}\ln\varrho,
+$$</p>
+<p><strong>the first a real central scalar and the second the boost's connection.</strong> The two brackets are the density's transport and the frame's; <strong>there is no phase bracket to carry a momentum and no rotor bracket to carry a spin.</strong> That absence is the field's reality and not a choice of chart.</p>
+<h2 id="continuity-is-the-lorenz-condition">Continuity Is the Lorenz Condition</h2>
+<p><strong>The field equation.</strong></p>
+<p>$$
+\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\tilde A_\Phi,
+\qquad
+\tilde F=\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr).
+$$</p>
+<p><strong>The divergence of the left side vanishes identically, because $\tilde F$ is antisymmetric.</strong></p>
+<p>$$
+\partial_{\imath}\bigl(\text{the field equation}\bigr)_{\imath}=0
+\quad\Longrightarrow\quad
+m^{2}\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}A_{\imath}=0
+\quad\Longrightarrow\quad
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\varrho u_{\imath})=0.
+$$</p>
+<p><strong>The last display is the Lorenz condition, and because the field is the current it is the continuity equation.</strong> There is no step between the field and the current: $A_{\imath}=\varrho u_{\imath}$ is the chart's definition. <strong>The density is the modulus and the velocity is the direction</strong>, and the conserved current is the field itself.</p>
+<p><strong>The count is one and three.</strong> The four field equations split into the divergence, which is continuity, and the three components orthogonal to the flow, of which two are independent because $u$ is a unit vector. <strong>The scale's equation is the fourth component and it is not a fluid equation</strong>: it fixes the density's rate on the branch, and the Lorenz condition is its other reading.</p>
+<h2 id="the-euler-equation">The Euler Equation</h2>
+<p><strong>The part of the field equation orthogonal to the flow is the acceleration law.</strong></p>
+<p>$$
+u^{\imath}\partial_{\imath}u_{\jmath}
+=-\frac{1}{\epsilon+p}\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr),
+\qquad
+p=\epsilon=\tfrac12m^{2}\varrho^{2},
+$$</p>
+<p><strong>with the bracket the gradient projected orthogonal to the flow.</strong> The force is the gradient of the pressure over the enthalpy, and <strong>there is no other force</strong>: no charge, no spin, no baroclinic term.</p>
+<p><strong>The force is a density gradient and the equation of state is barotropic, so the vorticity has no source.</strong></p>
+<p>$$
+\vec\nabla\varrho\times\frac{\vec\nabla p}{\varrho^{2}}
+=\vec\nabla\varrho\times\frac{m^{2}\vec\nabla\varrho}{\varrho}
+=0.
+$$</p>
+<p><strong>A flow started from rest stays irrotational</strong>, and the statement is not a separate theorem: it is the mass term's having no derivatives.</p>
+<p><strong>The Euler equation is a projection and not a variation.</strong> There is no coordinate whose equation is the Euler equation; the frame has three and two of them are the independent acceleration components. <strong>That is the rung's price for a velocity that is a direction rather than a gradient.</strong></p>
+<h2 id="the-equation-of-state">The Equation of State</h2>
+<p><strong>The mass term is the only non-derivative term, and it is a pure power of the modulus.</strong></p>
+<p>$$
+S[\tilde A_\Phi]=\int\mathrm{d}^{4}r\;\Bigl[\tfrac12\,\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\tfrac12\,4\pi^{2}\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural\Bigr].
+$$</p>
+<p><strong>Its stress is isotropic and its coefficient is a function of $\varrho$ alone</strong>, so the stress is a perfect fluid's with</p>
+<p>$$
+\epsilon=p=\tfrac12m^{2}\varrho^{2},\qquad
+c_{s}^{2}=\frac{\mathrm{d}p}{\mathrm{d}\epsilon}=1.
+$$</p>
+<p><strong>The fluid is stiff.</strong> The trace is $\epsilon-3p=-m^{2}\varrho^{2}$, <strong>so the conformal violation is the mass and nothing else</strong>; a massless vector field would have $\epsilon=3p$ and the stress would be traceless. <strong>The equation of state is barotropic in $\varrho$ alone</strong>, which is why the vector rung is the one with a clean closure and the scalar rung is not.</p>
+<p><strong>The pressure is not a thermal pressure.</strong> It is the mass term read through the stress, and it exists at zero temperature. <strong>The thermal article's $\epsilon$ and $p$ are this stress's</strong>, and the temperature enters only through the occupation of the modes.</p>
+<h2 id="the-constraint-in-place-of-the-third-polarisation">The Constraint in Place of the Third Polarisation</h2>
+<p><strong>The chart's Hessian has rank three and not four.</strong> The missing direction is the one that changes the scalar potential at fixed vector potential; <strong>that is the primary constraint of a massive vector field</strong>, and the Lorenz condition is its secondary partner. The chart relabels both and removes neither.</p>
+<p><strong>The count of helicities is three, and the third is constrained.</strong> On the Lorenz surface the four equations reduce to three; the longitudinal mode is a functional of the transverse ones and not an independent degree of freedom. <strong>A fluid reading that counts four components and four equations has counted the constraint as a mode.</strong></p>
+<p><strong>The non-quantum limit's statement is the same fact in another vocabulary.</strong> The free Proca word has no phase, so the parameter that measures slowness is unavailable; the amplitude carries the oscillation, and the limit exists only patchwise, near the extrema of $\varrho$. <strong>At an extremum the first of the parent's two equations reads</strong></p>
+<p>$$
+\sum_{\imath}\mathrm{Sc}\bigl(\Gamma_{\imath}^{2}\bigr)=4\pi^{2}\nu_m^{2},
+$$</p>
+<p><strong>a constraint on the frame and not a mass shell on a momentum.</strong> The sentence "there are no rays, no current and no spin in this chart" is about the limit's chart: <strong>there is no second current of a phase and no rotor, but the field itself is still the current $A=\varrho u$.</strong></p>
+<p><strong>The fluid equations do not need the limit.</strong> They hold for every solution of the Proca equation, because they are the chart's reading of the equation. <strong>The non-quantum band's contribution is the interpretation: the oscillation is in the amplitude, the flow has no guidance equation, and the third polarisation is the constraint.</strong></p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Three configurations, and the first is the only homogeneous one.</strong></p>
+<p><em>The constant field.</em> $A_{\imath}=\varrho u_{\imath}$ with $\varrho$ and $u$ constant. The density is uniform, the velocity is constant, the vorticity vanishes, and $\epsilon=p=\tfrac12m^{2}\varrho^{2}$. <strong>The fluid is at rest in its own frame and the pressure is the mass term.</strong></p>
+<p><em>The plane wave.</em> $A_{\imath}=A_{0,\imath}\cos(k\cdot x)$ with $k^{2}=m^{2}$. The amplitude oscillates, so $\varrho=\lvert A_{0}\rvert\lvert\cos(k\cdot x)\rvert$; <strong>the density vanishes on the wave's nodes and the chart is defined only between them.</strong> The velocity is the wave's direction, and the flow is not steady. <strong>This is the configuration that shows why the non-quantum limit is patchwise</strong>: the amplitude carries the oscillation and the density has nodes.</p>
+<p><em>The vacuum.</em> $A_{\imath}=0$, $\varrho=0$. <strong>The chart is not defined there</strong>; the cone $\langle\tilde A_\Phi\rangle_\natural=0$ is its boundary, and the vacuum is the boundary's limit.</p>
+<p><strong>No static vortex is known.</strong> A massive vector field has no topology that would stabilise one, and the corpus does not claim a solution it does not have.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The chart has four parameters and no phase and no rotor.</li>
+<li>Continuity is the Lorenz condition, which is the divergence of the antisymmetric field equation.</li>
+<li>The Euler equation is the orthogonal projection; the only force is the density gradient.</li>
+<li>$\epsilon=p=\tfrac12m^{2}\varrho^{2}$ and $c_{s}=c$; the trace is $-m^{2}\varrho^{2}$.</li>
+<li>The baroclinic torque vanishes because $p=p(\varrho)$.</li>
+<li>The Hessian has rank three; the third polarisation is constrained.</li>
+<li>The non-quantum limit is patchwise and adds no fluid equation.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The classical spin-one fluid is the Proca chart read as a fluid: the field is the current, continuity is the Lorenz condition, the Euler equation is the transverse projection, and the equation of state is stiff and barotropic.</strong> The flow has no baroclinic source and no guidance equation, because the chart has no phase.</p>
+<p><strong>The third polarisation is a constraint and the non-quantum limit is patchwise.</strong> Those are the two statements the band contributes, and neither changes the fluid equations.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_{\imath}=\varrho u_{\imath}$</td>
+<td>the field, which is the current</td>
+</tr>
+<tr>
+<td>$\varrho,u_{\imath}$</td>
+<td>the density and the unit direction</td>
+</tr>
+<tr>
+<td>$\Gamma_{\imath}$</td>
+<td>the boost's connection</td>
+</tr>
+<tr>
+<td>$\epsilon,p$</td>
+<td>$\tfrac12m^{2}\varrho^{2}$</td>
+</tr>
+<tr>
+<td>$c_{s}$</td>
+<td>the sound speed, $c$</td>
+</tr>
+<tr>
+<td>$\nu_m$</td>
+<td>$mc/h$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="spin-one-fluid-equations-from-the-proca-polar-action.html">Spin-One Fluid Equations from the Proca Polar Action</a>. The quantum companion, whose equations these are.</li>
+<li><a href="the-proca-equation-in-the-non-quantum-limit.html">The Proca Equation in the Non-Quantum Limit</a>. The patchwise limit and the constraint.</li>
+<li><a href="the-classical-spin-one-thermodynamics-a-stress-without-a-state.html">The Classical Spin-One Thermodynamics</a>. The thermal slot that uses this stress.</li>
+<li><a href="the-spin-one-fluid.html">The Spin-One Fluid</a>. The equation route to the same equations.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
