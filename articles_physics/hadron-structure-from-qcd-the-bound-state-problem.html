@@ -75,14 +75,14 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p><strong>The standing of this article.</strong> Everything below is standard theory, written in the corpus's coordinates and notation. It is <strong>standard input</strong>, not a framework result. The strong group is the sharpest declared boundary in this corpus: by <a href="the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators</a>, no compact algebra inside $\mathbb{B}$ has real dimension above four and no $\mathbb{B}$-module has odd complex dimension, so neither $SU(3)$ nor a triplet is available. The strong sector is transcribed, and the article says so before it computes anything.</p>
-<p><strong>What this article is actually about.</strong> The previous four articles computed things that perturbation theory can reach: a running coupling, a set of densities, a set of cross sections, and a triplet count. This one computes the one number that perturbation theory cannot reach, and it explains why. The proton's mass is the cleanest demonstration in physics that a quantum field theory can generate a scale it does not contain — and the demonstration is not a metaphor, it is a computation that agrees with the measured number to one per cent.</p>
-<p><strong>The claim, in four parts.</strong></p>
+<p>The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is <strong>standard input</strong>, not a framework result. The strong group is the sharpest declared boundary in this corpus: by <a href="the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators</a>, no compact algebra inside $\mathbb{B}$ has real dimension above four and no $\mathbb{B}$-module has odd complex dimension, so neither $SU(3)$ nor a triplet is available. The strong sector is transcribed, and the article says so before it computes anything.</p>
+<p>What this article is actually about. The previous four articles computed things that perturbation theory can reach: a running coupling, a set of densities, a set of cross sections, and a triplet count. This one computes the one number that perturbation theory cannot reach, and it explains why. The proton's mass is the cleanest demonstration in physics that a quantum field theory can generate a scale it does not contain — and the demonstration is not a metaphor, it is a computation that agrees with the measured number to one per cent.</p>
+<p>The claim, in four parts.</p>
 <ul>
-<li><strong>The mass is not a sum of masses.</strong> The current masses of the two up quarks and the down quark in the proton total $1.6\times10^{-29}\ \mathrm{kg}$. The proton weighs $1.673\times10^{-27}\ \mathrm{kg}$. The difference is not a correction; it is the whole phenomenon, and no accounting in terms of the Lagrangian's parameters reaches it.</li>
-<li><strong>The mass is the conformal anomaly.</strong> A classical theory with no dimensionful parameter has a traceless energy–momentum tensor. The quantum theory does not: the trace is proportional to the beta function, and the proton's mass is the matrix element of that trace in the proton state. The coefficient that makes the coupling run is the coefficient that makes the proton heavy.</li>
-<li><strong>The mass is therefore non-perturbative in a precise sense.</strong> $\Lambda_{\mathrm{QCD}}$ depends on the coupling as $e^{-2\pi/b_0\alpha_s}$, which has an essential singularity at $\alpha_s=0$. No finite order, and no sum of finitely many orders, can produce it. This is why an article about the bound-state problem cannot be an article about Feynman diagrams.</li>
-<li><strong>What "the spin of the proton" means is a decomposition, not a fact.</strong> $\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$, and the measured $\delta\Sigma$ is about $0.32$, so two thirds of the proton's spin is not carried by quark spin. That is a measurement, not a paradox, and the article states it as one.</li>
+<li>The mass is not a sum of masses. The current masses of the two up quarks and the down quark in the proton total $1.6\times10^{-29}\ \mathrm{kg}$. The proton weighs $1.673\times10^{-27}\ \mathrm{kg}$. The difference is not a correction; it is the whole phenomenon, and no accounting in terms of the Lagrangian's parameters reaches it.</li>
+<li>The mass is the conformal anomaly. A classical theory with no dimensionful parameter has a traceless energy–momentum tensor. The quantum theory does not: the trace is proportional to the beta function, and the proton's mass is the matrix element of that trace in the proton state. The coefficient that makes the coupling run is the coefficient that makes the proton heavy.</li>
+<li>The mass is therefore non-perturbative in a precise sense. $\Lambda_{\mathrm{QCD}}$ depends on the coupling as $e^{-2\pi/b_0\alpha_s}$, which has an essential singularity at $\alpha_s=0$. No finite order, and no sum of finitely many orders, can produce it. This is why an article about the bound-state problem cannot be an article about Feynman diagrams.</li>
+<li>What "the spin of the proton" means is a decomposition, not a fact. $\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$, and the measured $\delta\Sigma$ is about $0.32$, so two thirds of the proton's spin is not carried by quark spin. That is a measurement, not a paradox, and the article states it as one.</li>
 </ul>
 <p><strong>The order.</strong> The counting problem, then the conformal anomaly and the decomposition of the mass, then the non-analyticity, then the chiral limit, then the routes to the number and which of them predict, then how the lattice computation works, then the spin decomposition, then the Bjorken sum rule as the spin analogue of the previous article's coupling determination, then what "solving" would mean, then the ledger.</p>
 <h2 id="the-counting-problem">The Counting Problem</h2>
@@ -93,13 +93,13 @@
 \frac{8.99}{938.27}=0.96\% .
 $$</p>
 <p>One per cent. The remaining ninety-nine per cent has no home in the quark <em>masses</em>, and adding the strange quark to the valence sum does not help: $m_u+m_d+m_s=1.78\times10^{-28}\ \mathrm{kg}$ is still $10.7\%$, and the proton carries no net valence strangeness at all. That is a statement about the valence content and not about the sea, and the decomposition below draws the distinction sharply: the strange sigma term contributes $4.3\%$ of the mass through the matrix element $\langle p|m_s\bar ss|p\rangle$, which is not the same thing as putting an $s$ into $uud$.</p>
-<p><strong>The escape that does not work.</strong> The constituent quark model assigns each quark a mass of about $M_N/3=5.58\times10^{-28}\ \mathrm{kg}$ and then obtains $M_N=3\times5.58\times10^{-28}\ \mathrm{kg}$. The arithmetic is exact and it is empty: the constituent mass was defined by dividing the nucleon mass by three. The independent handle is the magnetic moment, which gives a constituent mass of about $5.99\times10^{-28}\ \mathrm{kg}$ — and compared with the current mass of the up quark that is a factor</p>
+<p>The escape that does not work. The constituent quark model assigns each quark a mass of about $M_N/3=5.58\times10^{-28}\ \mathrm{kg}$ and then obtains $M_N=3\times5.58\times10^{-28}\ \mathrm{kg}$. The arithmetic is exact and it is empty: the constituent mass was defined by dividing the nucleon mass by three. The independent handle is the magnetic moment, which gives a constituent mass of about $5.99\times10^{-28}\ \mathrm{kg}$ — and compared with the current mass of the up quark that is a factor</p>
 <p>$$
 \frac{336}{2.16}=156 ,
 $$</p>
 <p>so $99.4\%$ of a constituent quark's mass is not the quark's mass. A constituent quark is a quark plus its share of the strong field, and the model has renamed the binding energy as a mass.</p>
-<p><strong>The statement the numbers force.</strong> The proton's mass is the energy of its own field configuration, and the only reason it is a <em>mass</em> rather than an energy is that special relativity converts field energy into rest mass. This is not a poetic reading; it is what the trace of the energy–momentum tensor says, and the next section makes it an equation.</p>
-<p><strong>The one number that does have a home in the Lagrangian.</strong> The neutron–proton splitting,</p>
+<p>The statement the numbers force. The proton's mass is the energy of its own field configuration, and the only reason it is a <em>mass</em> rather than an energy is that special relativity converts field energy into rest mass. This is not a poetic reading; it is what the trace of the energy–momentum tensor says, and the next section makes it an equation.</p>
+<p>The one number that does have a home in the Lagrangian. The neutron–proton splitting,</p>
 <p>$$
 m_n-m_p=2.3055\times10^{-30}\ \mathrm{kg},
 \qquad
@@ -119,7 +119,7 @@ $$</p>
 +\sum_f m_f\,\bar q_f q_f ,
 $$</p>
 <p>with $b_0=11-\tfrac23N_f$ from <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article</a>. The first term is the anomaly, and it survives in the chiral limit; the second is the explicit breaking by the quark masses, and it vanishes with them. <a href="the-conformal-anomaly-in-biquaternionic-form.html">The conformal anomaly article</a> established the framework's reading of the first term — the central scalar coefficient multiplying the curvature invariant, distinguished there from the phase of the $\theta$ term.</p>
-<p><strong>The mass as a matrix element.</strong> In the standard relativistic normalisation,</p>
+<p>The mass as a matrix element. In the standard relativistic normalisation,</p>
 <p>$$
 m_p=\frac{1}{2m_p}\langle p|\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}|p\rangle ,
 $$</p>
@@ -152,14 +152,14 @@ $$</p>
 </tbody>
 </table></div>
 <p>The quark-mass contribution to the mass is about $9\%$, not $1\%$, and the difference between the two numbers is itself informative: $\sigma_{\pi N}/(m_u+m_d)\approx6.4$ on the chiral inputs ($45/7.0$), or $6.6$ on the $\overline{\mathrm{MS}}$ sum ($45/6.83$), because the matrix element $\langle\bar qq\rangle$ is enhanced by the condensate. A light quark propagating in the QCD vacuum is not a light quark propagating in empty space, and the enhancement factor is a direct measure of <a href="the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">the chiral condensate</a>. The $9\%$ figure carries a real uncertainty: $\sigma_{\pi N}$ is quoted between $40$ and $1.1\times10^{-28}\ \mathrm{kg}$ depending on whether it comes from $\pi N$ scattering or from the lattice, and $\sigma_s$ between $20$ and $1.1\times10^{-28}\ \mathrm{kg}$. The anomaly's share is $91\%$ with an error of a few per cent, and no reasonable variation of the inputs brings it near zero.</p>
-<p><strong>Why one per cent, five per cent and nine per cent are all right.</strong> Three statements about the same proton, and they answer three different questions. Add the current quark masses and the sum is $1\%$ of $m_p$: that is the statement about the <em>Lagrangian's parameters</em>, and it is what <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article</a> recorded. Take the light-quark sigma term and the share is $5\%$: that is the statement about the <em>light-quark matrix element</em>, larger than the masses alone by the condensate enhancement. Add the strange sigma term and the share is $9\%$: that is the statement about all the quark-mass terms in the trace. The step from $1\%$ to $5\%$ is the condensate; the step from $5\%$ to $9\%$ is the strange quark, and attributing that step to the condensate as well would be a different error.</p>
+<p>Why one per cent, five per cent and nine per cent are all right. Three statements about the same proton, and they answer three different questions. Add the current quark masses and the sum is $1\%$ of $m_p$: that is the statement about the <em>Lagrangian's parameters</em>, and it is what <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article</a> recorded. Take the light-quark sigma term and the share is $5\%$: that is the statement about the <em>light-quark matrix element</em>, larger than the masses alone by the condensate enhancement. Add the strange sigma term and the share is $9\%$: that is the statement about all the quark-mass terms in the trace. The step from $1\%$ to $5\%$ is the condensate; the step from $5\%$ to $9\%$ is the strange quark, and attributing that step to the condensate as well would be a different error.</p>
 <h2 id="why-no-finite-order-can-produce-it">Why No Finite Order Can Produce It</h2>
-<p><strong>The mechanism, in one line.</strong> Dimensional transmutation turns the dimensionless coupling into a dimensionful scale:</p>
+<p>The mechanism, in one line. Dimensional transmutation turns the dimensionless coupling into a dimensionful scale:</p>
 <p>$$
 \Lambda=\mu\exp\left[-\frac{2\pi}{b_0\,\alpha_s(\mu)}\right] ,
 $$</p>
 <p>with $b_0=9$ at three flavours. The same formula is <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article's</a>; what this article does with it is examine its analytic structure.</p>
-<p><strong>The values, at three scales.</strong> Every entry in the coupling column is a higher-order value — PDG's at $1.6\times10^{-10}$ J, the running article's two-loop entries at $2$ and $4$ — and none is the one-loop value:</p>
+<p>The values, at three scales. Every entry in the coupling column is a higher-order value — PDG's at $1.6\times10^{-10}$ J, the running article's two-loop entries at $2$ and $4$ — and none is the one-loop value:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -229,11 +229,11 @@ $$</p>
 </tbody>
 </table></div>
 <p>The coefficient grows without bound as the coupling falls, by a factor of thirty when $\alpha_s$ halves from $0.20$ to $0.10$. That divergence is the definition of an essential singularity, and its consequence is exact: the Taylor series of $e^{-c/\alpha_s}$ about $\alpha_s=0$ is identically zero, so <em>the perturbative expansion cannot see the scale at all: every order assigns it the value zero</em>.</p>
-<p><strong>What this forbids, stated plainly.</strong> No calculation at any finite order in $\alpha_s$ can produce a proton mass. Not because the calculation is hard, but because the answer is not in the space of functions that finite-order perturbation theory spans. The mass is the first quantity in this series whose existence is a statement about the failure of the expansion rather than about a coefficient in it.</p>
-<p><strong>What it does not forbid.</strong> It does not forbid a numerical evaluation of the path integral, because the path integral is not an expansion in $\alpha_s$. That is the lattice, and it is why the lattice is not an optional refinement of the perturbative programme — it is the only route to the number that does not begin by assuming the answer is analytic.</p>
+<p>What this forbids, stated plainly. No calculation at any finite order in $\alpha_s$ can produce a proton mass. Not because the calculation is hard, but because the answer is not in the space of functions that finite-order perturbation theory spans. The mass is the first quantity in this series whose existence is a statement about the failure of the expansion rather than about a coefficient in it.</p>
+<p>What it does not forbid. It does not forbid a numerical evaluation of the path integral, because the path integral is not an expansion in $\alpha_s$. That is the lattice, and it is why the lattice is not an optional refinement of the perturbative programme — it is the only route to the number that does not begin by assuming the answer is analytic.</p>
 <h2 id="the-chiral-limit">The Chiral Limit</h2>
 <p><strong>The limit, defined.</strong> Send $m_u,m_d\to0$ holding $\Lambda$ fixed. The Lagrangian acquires an exact $SU(2)_L\times SU(2)_R$ symmetry, and the vacuum breaks it to the diagonal $SU(2)_V$. Goldstone's theorem then gives three massless bosons: the pions.</p>
-<p><strong>The relation that measures the breaking.</strong> At leading order in the quark mass,</p>
+<p>The relation that measures the breaking. At leading order in the quark mass,</p>
 <p>$$
 m_\pi^2f_\pi^2=-\left(m_u+m_d\right)\langle\bar qq\rangle ,
 $$</p>
@@ -242,7 +242,7 @@ $$</p>
 \left(-\langle\bar qq\rangle\right)^{1/3}=5.113\times10^{-28}\ \mathrm{kg},
 $$</p>
 <p>which is the standard range and is the consistency the relation is meant to express: the pion mass vanishes with the quark masses because the condensate does not.</p>
-<p><strong>What happens to the nucleon.</strong> Almost nothing. The nucleon mass in the chiral limit is not zero, because the nucleon is not a Goldstone boson; it is a soliton-like bound state whose mass is set by $\Lambda$ and not by the symmetry-breaking. Lattice extrapolations give</p>
+<p>What happens to the nucleon. Almost nothing. The nucleon mass in the chiral limit is not zero, because the nucleon is not a Goldstone boson; it is a soliton-like bound state whose mass is set by $\Lambda$ and not by the symmetry-breaking. Lattice extrapolations give</p>
 <p>$$
 m_N(m_\pi\to0)\approx1.569\times10^{-27}\ \mathrm{kg},
 $$</p>
@@ -251,8 +251,8 @@ $$</p>
 m_N(m_\pi)-m_N(0)=\int_0^{m_\pi^2}\frac{\sigma_{\pi N}(m'{}^2)}{m'{}^2}\,dm'{}^2=\sigma_{\pi N}
 $$</p>
 <p>is an identity rather than an estimate. A movement of $1.1\times10^{-28}\ \mathrm{kg}$ therefore says $\sigma_{\pi N}\approx1.1\times10^{-28}\ \mathrm{kg}$, and not the $8.0\times10^{-29}\ \mathrm{kg}$ of the mass table. The two numbers are extracted by different routes from overlapping data: $45$ from a direct evaluation of the matrix element $\langle p|\bar qq|p\rangle$ at the physical point, $60$ from the slope of the extrapolated $m_N(m_\pi)$, the same slope that produced the $1.57\times10^{-27}$ kg. They differ by $2.7\times10^{-29}\ \mathrm{kg}$, and the difference is a live discrepancy in the field rather than an arithmetic slip in this article.</p>
-<p><strong>Why this is the right diagnostic.</strong> A bound state whose mass vanished in the chiral limit would be a Goldstone boson. A bound state whose mass did not move at all would be decoupled from the symmetry breaking. The nucleon is neither, and the size of its movement, $6\%$, is the slope value of $\sigma_{\pi N}$ read through Feynman–Hellmann — the larger of the two determinations, which is why the diagnostic is a measurement and not a tautology. The chiral limit is therefore not a formal device here: it is the axis along which the bound-state problem is calibrated.</p>
-<p><strong>The two limits that must not be confused.</strong> $m_q\to0$ with $\Lambda$ fixed is the chiral limit, and it makes the pion massless. $\Lambda\to0$ with $m_q$ fixed is the trivial theory, and it makes everything massless. The proton mass is a function of both, and the statement $m_p\sim\Lambda$ means that the $\Lambda$ dependence is the leading one.</p>
+<p>Why this is the right diagnostic. A bound state whose mass vanished in the chiral limit would be a Goldstone boson. A bound state whose mass did not move at all would be decoupled from the symmetry breaking. The nucleon is neither, and the size of its movement, $6\%$, is the slope value of $\sigma_{\pi N}$ read through Feynman–Hellmann — the larger of the two determinations, which is why the diagnostic is a measurement and not a tautology. The chiral limit is therefore not a formal device here: it is the axis along which the bound-state problem is calibrated.</p>
+<p>The two limits that must not be confused. $m_q\to0$ with $\Lambda$ fixed is the chiral limit, and it makes the pion massless. $\Lambda\to0$ with $m_q$ fixed is the trivial theory, and it makes everything massless. The proton mass is a function of both, and the statement $m_p\sim\Lambda$ means that the $\Lambda$ dependence is the leading one.</p>
 <h2 id="two-routes-one-bridge-and-one-that-is-circular">Two Routes, One Bridge, and One That Is Circular</h2>
 <p><strong>The comparison.</strong> The proton mass is over-determined, but by fewer methods than a count suggests. One computation predicts it from first principles, one model predicts it, one framework interpolates it and cannot predict it, and one construction assumes it.</p>
 <div class="table-scroll"><table>
@@ -296,13 +296,13 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>What the last two rows are doing there.</strong> Both are circular, for different reasons. The constituent mass has no independent definition that does not use a baryon mass, so the model's success is a consistency check on its bookkeeping and not a prediction; the magnetic moment gives an independent handle at $5.99\times10^{-28}\ \mathrm{kg}$, and it agrees — a real, if weak, success of the picture. The chiral row is circular differently: $m_N$ is itself a low-energy constant of the chiral Lagrangian, fitted to $1.67\times10^{-27}\ \mathrm{kg}$, so the framework cannot predict the number it was fitted to. What it does supply is the <em>shape</em> of $m_N(m_\pi)$, and that shape is what carries the lattice result from the simulated pion masses to the physical point. It is the bridge the lattice crosses, not a route to the other side, and counting it as a third independent method would credit the same calculation twice.</p>
-<p><strong>What the Skyrme number means.</strong> The skyrmion mass is proportional to $f_\pi/e$ times a pure number from the profile, and with the physical $f_\pi$ and the standard $e$ it comes out some $20$–$40\%$ high. <a href="the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form.html">The Skyrme article</a> records this and records why the framework does not supply the model's dynamical hypothesis. The $30\%$ error is not a defect of the method; it is the expected size of a leading-order truncation of the derivative expansion, and it is why the model is used for ratios and quantum numbers rather than for masses.</p>
+<p>What the last two rows are doing there. Both are circular, for different reasons. The constituent mass has no independent definition that does not use a baryon mass, so the model's success is a consistency check on its bookkeeping and not a prediction; the magnetic moment gives an independent handle at $5.99\times10^{-28}\ \mathrm{kg}$, and it agrees — a real, if weak, success of the picture. The chiral row is circular differently: $m_N$ is itself a low-energy constant of the chiral Lagrangian, fitted to $1.67\times10^{-27}\ \mathrm{kg}$, so the framework cannot predict the number it was fitted to. What it does supply is the <em>shape</em> of $m_N(m_\pi)$, and that shape is what carries the lattice result from the simulated pion masses to the physical point. It is the bridge the lattice crosses, not a route to the other side, and counting it as a third independent method would credit the same calculation twice.</p>
+<p>What the Skyrme number means. The skyrmion mass is proportional to $f_\pi/e$ times a pure number from the profile, and with the physical $f_\pi$ and the standard $e$ it comes out some $20$–$40\%$ high. <a href="the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form.html">The Skyrme article</a> records this and records why the framework does not supply the model's dynamical hypothesis. The $30\%$ error is not a defect of the method; it is the expected size of a leading-order truncation of the derivative expansion, and it is why the model is used for ratios and quantum numbers rather than for masses.</p>
 <p><strong>Why the lattice wins.</strong> It is the only route that does not truncate the coupling: its approximations are the spacing, the volume and the quark mass, each with a controlled extrapolation and none of them an expansion in $\alpha_s$. The path integral is evaluated with an invariant regulator, the continuum limit is taken, the volume is taken large, and the inputs are one dimensionful quantity measured elsewhere — a hadron mass or a decay constant, which fixes the lattice spacing — together with the dimensionless ratios that fix the quark masses. The coupling is not an input: $\Lambda a$ is computed, $\Lambda$ follows from the measured $a$, and every $\alpha_s$ in this corpus is then a prediction of the same computation. Lattice determinations quote $0.118$ against the $Z$ pole's $0.1179$, which is the check that the chain closes. Everything else — the binding, the condensate, the anomaly's matrix element, the spin decomposition — comes out of the same computation.</p>
 <h2 id="how-the-lattice-computation-works">How the Lattice Computation Works</h2>
 <p><strong>The four steps, named.</strong> Discretise the path integral on a four-dimensional grid with spacing $a$; evaluate it by Monte Carlo with importance sampling; extrapolate $a\to0$ and $V\to\infty$; extrapolate in the quark masses to the physical point.</p>
 <p><strong>Where the scale enters.</strong> A lattice calculation produces dimensionless numbers: $m_pa$, the proton mass times the grid spacing. To convert to kilograms one needs $a$, which is fixed by matching some dimensionful quantity to its measured value — a hadron mass, a decay constant, or the bottomonium spectrum. That matching is where $\Lambda$ enters, and it is the reason the calculation is a prediction of <em>ratios</em> and of $m_p$ given one scale. Nothing about this is a weakness: once the quark masses are given, and they enter only as dimensionless ratios, the theory has one overall scale, so one measured number must fix it and every other mass is then a prediction.</p>
-<p><strong>The error budget, and its shape.</strong></p>
+<p>The error budget, and its shape.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -340,7 +340,7 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>The output that matters.</strong> The calculation reproduces $m_p$ and $m_n$ to about one per cent, and it reproduces the $2.30\times10^{-30}\ \mathrm{kg}$ splitting — a $0.14\%$ effect — because the two contributions to it are separately computable. That is the sense in which the bound-state problem is solved: not that there is a formula, but that there is an algorithm whose error is under control and which uses no parameter that is not measured independently.</p>
-<p><strong>What the lattice does not give.</strong> It does not give a wavefunction in the sense of a few-body quantum mechanics; the proton on a lattice is a correlation function with a tower of excited states, and the ground-state projection is a numerical procedure. It does not give an analytic understanding of why the mass is $938$ rather than $900$; it gives the number and the decomposition.</p>
+<p>What the lattice does not give. It does not give a wavefunction in the sense of a few-body quantum mechanics; the proton on a lattice is a correlation function with a tower of excited states, and the ground-state projection is a numerical procedure. It does not give an analytic understanding of why the mass is $938$ rather than $900$; it gives the number and the decomposition.</p>
 <h2 id="the-spin-decomposition">The Spin Decomposition</h2>
 <p><strong>The sum rule.</strong> The proton has spin $\tfrac12$, and the angular momentum sum rule partitions it:</p>
 <p>$$
@@ -379,9 +379,9 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>What was surprising, and what was not.</strong> The 1988 EMC measurement found $\delta\Sigma=0.12\pm0.09\pm0.14$, consistent with zero, which would have said that essentially none of the proton's spin is quark spin. The modern value is $0.32$: the quark spin carries about a third, the gluon and the orbital motion carry the rest. The historical episode is worth recording because the reaction to it was a category error — the sum rule was never in doubt, only the value of one of its terms, and a term of a sum rule cannot "violate" the sum rule.</p>
-<p><strong>Why the decomposition is hard.</strong> $L_q$ is not directly measurable. It is defined by a matrix element of an operator whose quark–gluon separation depends on the scheme, and different decompositions — Ji's, Jaffe–Manohar's — attribute different pieces to "orbital" and "spin". The sum, $\tfrac12$, is scheme-independent; the split is not. An article that quoted $L_q=0.09$ without saying so would be over-claiming, and the number above is marked as a subtraction rather than a measurement.</p>
-<p><strong>What the axial charges say.</strong> The same quark spin densities appear in the axial charges. The identity below is between $\overline{\mathrm{MS}}$ matrix elements at one scale, and the two sides are measured at different ones: $g_A$ in $\beta$ decay at $Q^2=0$, the densities in polarised deep inelastic scattering at $Q^{2}\approx8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$, with the perturbative coefficient of the next section — $0.87$ at that scale — between them. The densities quoted here are consistent with $1.2754$ because the global fits impose $a_3\equiv\delta u-\delta d=g_A$ as a constraint taken from $\beta$ decay; released, the DIS combination carries that coefficient.</p>
+<p>What was surprising, and what was not. The 1988 EMC measurement found $\delta\Sigma=0.12\pm0.09\pm0.14$, consistent with zero, which would have said that essentially none of the proton's spin is quark spin. The modern value is $0.32$: the quark spin carries about a third, the gluon and the orbital motion carry the rest. The historical episode is worth recording because the reaction to it was a category error — the sum rule was never in doubt, only the value of one of its terms, and a term of a sum rule cannot "violate" the sum rule.</p>
+<p>Why the decomposition is hard. $L_q$ is not directly measurable. It is defined by a matrix element of an operator whose quark–gluon separation depends on the scheme, and different decompositions — Ji's, Jaffe–Manohar's — attribute different pieces to "orbital" and "spin". The sum, $\tfrac12$, is scheme-independent; the split is not. An article that quoted $L_q=0.09$ without saying so would be over-claiming, and the number above is marked as a subtraction rather than a measurement.</p>
+<p>What the axial charges say. The same quark spin densities appear in the axial charges. The identity below is between $\overline{\mathrm{MS}}$ matrix elements at one scale, and the two sides are measured at different ones: $g_A$ in $\beta$ decay at $Q^2=0$, the densities in polarised deep inelastic scattering at $Q^{2}\approx8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$, with the perturbative coefficient of the next section — $0.87$ at that scale — between them. The densities quoted here are consistent with $1.2754$ because the global fits impose $a_3\equiv\delta u-\delta d=g_A$ as a constraint taken from $\beta$ decay; released, the DIS combination carries that coefficient.</p>
 <p>$$
 g_A=\delta u-\delta d=1.2754 ,
 \qquad
@@ -398,7 +398,7 @@ $$</p>
 \int_0^1\left[g_1^p(x,Q^2)-g_1^n(x,Q^2)\right]dx=\frac{g_A}{6}\left[1-\frac{\alpha_s}{\pi}-3.58\left(\frac{\alpha_s}{\pi}\right)^2-20.2\left(\frac{\alpha_s}{\pi}\right)^3-\dots\right] .
 $$</p>
 <p>This is the spin analogue of the Gross–Llewellyn Smith sum rule in <a href="the-parton-model-and-deep-inelastic-scattering.html">the parton-model article</a>: a first moment, protected against the parton densities, with a purely perturbative coefficient.</p>
-<p><strong>The series, term by term.</strong> With $g_A/6=0.2126$ and the one-loop coupling from <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article's</a> line — one loop, so that the coefficient of the order being tested is not mixed with a higher-order running:</p>
+<p>The series, term by term. With $g_A/6=0.2126$ and the one-loop coupling from <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article's</a> line — one loop, so that the coefficient of the order being tested is not mixed with a higher-order running:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -445,14 +445,14 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The comparison with the measurement.</strong> The first row is at $Q=9.25\times10^{-19}$ kg m s$^{-1}$ because that is where the measurement sits: $Q^{2}=8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$. There the measured value is</p>
+<p>The comparison with the measurement. The first row is at $Q=9.25\times10^{-19}$ kg m s$^{-1}$ because that is where the measurement sits: $Q^{2}=8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$. There the measured value is</p>
 <p>$$
 \Gamma_1^{p-n}=0.192\pm0.004 ,
 $$</p>
 <p>against the predicted $0.184$. The difference of $0.008$ is the size of the higher-twist correction, of order $\mu_4^2/Q^2$ with $\mu_4^2$ a few hundredths of a (kg m s$^{-1}$)$^{2}$, which a leading-twist series does not contain; at the $Z$ the same correction is negligible but the data are less precise. The table shows why the truncation is not a precision statement at $8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$: the three corrections are $0.090$, $0.029$ and $0.015$, and their successive ratios are $0.32$ and $0.50$ — growing, not shrinking like $\alpha_s$. A series whose terms stop falling is at the end of what it can say, and the fourth term is expected at about $0.01$, more than twice the measurement error. The same ratios at $M_Z$ are $0.13$ and $0.22$, so the series is far better behaved where the coupling is smaller. It is asymptotic, useful for three terms at the $Z$ and for fewer at low $Q^2$, which is the behaviour <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article</a> described for the coupling itself.</p>
-<p><strong>Why this belongs here rather than in the parton-model article.</strong> Because it is a statement about the proton's <em>spin</em>, and the spin is the part of the bound-state problem that the decomposition above organises. It also makes the sharpest point in the article: a quantity defined by the bound state's internal structure, integrated over all $x$, is predicted by a perturbative coefficient with no model of the bound state at all. That is factorisation, and it is the reason the bound-state problem is tractable at all — not because the bound state is understood, but because its <em>moments</em> are not sensitive to the details.</p>
+<p>Why this belongs here rather than in the parton-model article. Because it is a statement about the proton's <em>spin</em>, and the spin is the part of the bound-state problem that the decomposition above organises. It also makes the sharpest point in the article: a quantity defined by the bound state's internal structure, integrated over all $x$, is predicted by a perturbative coefficient with no model of the bound state at all. That is factorisation, and it is the reason the bound-state problem is tractable at all — not because the bound state is understood, but because its <em>moments</em> are not sensitive to the details.</p>
 <h2 id="what-solving-the-bound-state-problem-would-mean">What "Solving" the Bound-State Problem Would Mean</h2>
-<p><strong>Three grades of answer, and which is available.</strong></p>
+<p>Three grades of answer, and which is available.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -465,27 +465,27 @@ $$</p>
 <tr>
 <td>Numerical</td>
 <td>A controlled algorithm that reproduces the mass with a stated error</td>
-<td><strong>Achieved</strong>: lattice, $\sim1\%$</td>
+<td>Achieved: lattice, $\sim1\%$</td>
 </tr>
 <tr>
 <td>Structural</td>
 <td>The decomposition into terms, each computable or measurable</td>
-<td><strong>Achieved</strong>: the conformal anomaly decomposition</td>
+<td>Achieved: the conformal anomaly decomposition</td>
 </tr>
 <tr>
 <td>Analytic</td>
 <td>A closed expression in $\Lambda$, $N_c$ and the quark masses</td>
-<td><strong>Not achieved, and not expected</strong></td>
+<td>Not achieved, and not expected</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Why the third grade is not expected.</strong> QCD at long distance is a strongly coupled theory with no small parameter. The only known expansions are the large-$N_c$ limit, which is qualitatively right and quantitatively $30\%$ off, and the derivative expansion of the chiral effective theory, which is an expansion in $m_\pi/\Lambda$ and not in the coupling. Neither is a route to a closed form. The absence is a statement about the theory's structure, not about the state of the art.</p>
-<p><strong>Why the second grade is the informative one.</strong> The decomposition says <em>where</em> the mass is: $91\%$ in the gluon field, $9\%$ in the quark mass terms, with the split measurable. That is more useful than a fit, because it tells you which knob moves the number and by how much. It is what allows a statement such as "varying the light quark masses by $10\%$ moves the proton by $0.5\%$" to be a prediction rather than an extrapolation.</p>
-<p><strong>The one structural question the decomposition raises.</strong> The anomaly's matrix element $\langle p|G^2|p\rangle$ is a property of the proton state, and the proton state is a solution of the theory. So the decomposition is exact and not yet an explanation: it says the mass is the gluon energy, and it does not say why the gluon energy has the value it does. That gap is where the lattice does its work, and it is honest to call it a gap.</p>
+<p>Why the third grade is not expected. QCD at long distance is a strongly coupled theory with no small parameter. The only known expansions are the large-$N_c$ limit, which is qualitatively right and quantitatively $30\%$ off, and the derivative expansion of the chiral effective theory, which is an expansion in $m_\pi/\Lambda$ and not in the coupling. Neither is a route to a closed form. The absence is a statement about the theory's structure, not about the state of the art.</p>
+<p>Why the second grade is the informative one. The decomposition says <em>where</em> the mass is: $91\%$ in the gluon field, $9\%$ in the quark mass terms, with the split measurable. That is more useful than a fit, because it tells you which knob moves the number and by how much. It is what allows a statement such as "varying the light quark masses by $10\%$ moves the proton by $0.5\%$" to be a prediction rather than an extrapolation.</p>
+<p>The one structural question the decomposition raises. The anomaly's matrix element $\langle p|G^2|p\rangle$ is a property of the proton state, and the proton state is a solution of the theory. So the decomposition is exact and not yet an explanation: it says the mass is the gluon energy, and it does not say why the gluon energy has the value it does. That gap is where the lattice does its work, and it is honest to call it a gap.</p>
 <h2 id="what-the-framework-supplies">What the Framework Supplies</h2>
 <p><strong>Declared, item by item.</strong> The framework's contribution to this article is representation, not derivation, and the boundary is stated before the list.</p>
 <p><strong>What it supplies.</strong> The proton as an effective spin-$\tfrac12$ field of $\mathbb{B}$, established in <a href="the-proton-in-biquaternionic-form.html">The Proton</a> and <a href="the-neutron-in-biquaternionic-form.html">The Neutron</a>: a Dirac field whose charge operator and magnetic moment are computed, and whose compositeness is absorbed into imported parameters. The chiral condensate as an order parameter with a gap equation and a critical coupling, in <a href="the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">the condensate article</a>. The conformal anomaly as a central scalar coefficient of the determinant, in <a href="the-conformal-anomaly-in-biquaternionic-form.html">the conformal anomaly article</a>. The group manifold on which a winding number lives, in <a href="the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form.html">the Skyrme article</a>. And the lattice formulation itself, in <a href="lattice-connection-theory-and-the-biquaternion-path-integral.html">the lattice article</a>, which is where the numerical route of this article is set out.</p>
-<p><strong>What it does not supply, stated as a declaration.</strong> No triplet, so no quarks in the algebraic sense. No gluon. No Wilson loop, no area law, no string tension. No many-body bound-state formalism. No measure on which $\int d^3p/2E$ is an algebraic operation. The bound-state problem of this article is therefore entirely standard physics, transcribed into the corpus's notation, and the framework's role is to say what it can represent and to say so plainly.</p>
+<p>What it does not supply, stated as a declaration. No triplet, so no quarks in the algebraic sense. No gluon. No Wilson loop, no area law, no string tension. No many-body bound-state formalism. No measure on which $\int d^3p/2E$ is an algebraic operation. The bound-state problem of this article is therefore entirely standard physics, transcribed into the corpus's notation, and the framework's role is to say what it can represent and to say so plainly.</p>
 <p><strong>The ledger.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -497,67 +497,67 @@ $$</p>
 <tbody>
 <tr>
 <td>$2m_u+m_d=1.6\times10^{-29}\ \mathrm{kg}$, $0.96\%$ of $m_p$</td>
-<td><strong>Imported</strong> quark masses; arithmetic here</td>
+<td>Imported quark masses; arithmetic here</td>
 </tr>
 <tr>
 <td>The constituent mass and its factor $156$</td>
-<td><strong>Imported</strong> model; the factor computed here</td>
+<td>Imported model; the factor computed here</td>
 </tr>
 <tr>
 <td>$\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=\frac{\beta}{2g}G^2+\sum m_f\bar q_fq_f$</td>
-<td><strong>Imported.</strong> The anomaly's framework reading is in the conformal-anomaly article</td>
+<td>Imported. The anomaly's framework reading is in the conformal-anomaly article</td>
 </tr>
 <tr>
 <td>$m_p=\langle p\vert\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}\vert p\rangle/(2m_p)$</td>
-<td><strong>Imported</strong></td>
+<td>Imported</td>
 </tr>
 <tr>
 <td>$\sigma_{\pi N}\approx8.0\times10^{-29}\ \mathrm{kg}$, $\sigma_s\approx7.1\times10^{-29}\ \mathrm{kg}$</td>
-<td><strong>Imported</strong>; the shares computed here</td>
+<td>Imported; the shares computed here</td>
 </tr>
 <tr>
 <td>$\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$</td>
-<td><strong>Imported</strong>; the three values and the singularity table computed here</td>
+<td>Imported; the three values and the singularity table computed here</td>
 </tr>
 <tr>
 <td>$m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar qq\rangle$</td>
-<td><strong>Imported</strong>; the numerical check in the pion article</td>
+<td>Imported; the numerical check in the pion article</td>
 </tr>
 <tr>
 <td>$m_N(m_\pi\to0)\approx1.57\times10^{-27}$ kg</td>
-<td><strong>Imported</strong> lattice extrapolation</td>
+<td>Imported lattice extrapolation</td>
 </tr>
 <tr>
 <td>The lattice computation and its error budget</td>
-<td><strong>Imported</strong>; the framework hosts the formulation</td>
+<td>Imported; the framework hosts the formulation</td>
 </tr>
 <tr>
 <td>$\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$ and the values</td>
-<td><strong>Imported</strong> measurements</td>
+<td>Imported measurements</td>
 </tr>
 <tr>
 <td>$g_A=1.2754$ and the axial charges</td>
-<td><strong>Imported</strong></td>
+<td>Imported</td>
 </tr>
 <tr>
 <td>The Bjorken sum rule and its series</td>
-<td><strong>Imported</strong>; the three-term table computed here</td>
+<td>Imported; the three-term table computed here</td>
 </tr>
 <tr>
 <td>The proton as an effective $\mathbb{B}$ field</td>
-<td><strong>Framework</strong>: represented, not composed</td>
+<td>Framework: represented, not composed</td>
 </tr>
 <tr>
 <td>The condensate, the anomaly's central term, the winding number</td>
-<td><strong>Framework</strong>: each in its own article</td>
+<td>Framework: each in its own article</td>
 </tr>
 <tr>
 <td>The strong group, confinement, the string tension, a many-body formalism</td>
-<td><strong>Not available</strong>, per the ceiling</td>
+<td>Not available, per the ceiling</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>What this article does not do.</strong> It does not compute a lattice correlator, does not solve the Skyrme profile, does not fit $\sigma_{\pi N}$, and does not prove the spin sum rule's scheme independence. It states the decomposition, computes every arithmetic consequence it quotes, and marks the boundary.</p>
+<p>What this article does not do. It does not compute a lattice correlator, does not solve the Skyrme profile, does not fit $\sigma_{\pi N}$, and does not prove the spin sum rule's scheme independence. It states the decomposition, computes every arithmetic consequence it quotes, and marks the boundary.</p>
 <h2 id="summary">Summary</h2>
 <p>The proton's current quark masses total $1.6\times10^{-29}\ \mathrm{kg}$, $0.96\%$ of its $1.673\times10^{-27}\ \mathrm{kg}$. The constituent quark mass of $5.99\times10^{-28}\ \mathrm{kg}$ is $156$ times the up quark's, so $99.4\%$ of it is binding energy under another name. The mass is the matrix element of the trace of the energy–momentum tensor, and that trace is the beta function: $91\%$ of the mass is gluon field energy and anomaly, $9\%$ is the quark mass terms, and the gap between the $1\%$ of the masses and the $9\%$ of the matrix elements is the chiral condensate, with $\sigma_{\pi N}/(m_u+m_d)\approx6.4$.</p>
 <p>The mass is $\Lambda$ up to a coefficient, and $\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$ has an essential singularity at $\alpha_s=0$. Three running pairs give $212$, $195$ and $2.98\times10^{-28}\ \mathrm{kg}$, which do not agree — because those couplings are two-loop values fed to a one-loop formula, and the exponent carries $1/\alpha_s$ — while the one-loop line returns $2.53\times10^{-28}\ \mathrm{kg}$ at all three scales. The coefficient needed to imitate the exponential with $\alpha_s^{10}$ grows from $1.7\times10^{4}$ to $9.3\times10^{6}$ as the coupling falls from $0.30$ to $0.10$. So no finite order can produce the mass, and the lattice is not a refinement of the perturbative programme but the only route that does not assume the answer is analytic.</p>

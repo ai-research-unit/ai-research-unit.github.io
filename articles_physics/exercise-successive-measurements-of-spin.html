@@ -79,22 +79,22 @@
 <p>Each exercise in the series is solved twice: first in the standard way, then in the biquaternion way. The results agree, as they must: the two formulations are the same mathematics in different notation. To keep the two solutions strictly parallel, each is presented in the same steps, and the final result is stated in the same form.</p>
 <p>The first exercise treated the Born rule for a single measurement. The second exercise treated the time evolution of a spin state. This third exercise treats <strong>successive measurements</strong>: what happens when a spin state is measured twice in a row, along different directions.</p>
 <h2 id="the-exercise">The Exercise</h2>
-<p>A spin-$\tfrac{1}{2}$ particle is prepared in the <strong>spin-up state along the $z$-axis</strong>. It is then measured along a direction $\vec u_x$ that makes an angle $\theta_1$ with the $z$-axis, and immediately after, it is measured along a direction $\vec u_y$ that makes an angle $\theta_2$ with the $z$-axis. Both directions lie in the $xz$-plane. What is the <strong>joint probability of both outcomes being spin-up</strong>?</p>
+<p>A spin-$\tfrac{1}{2}$ particle is prepared in the <strong>spin-up state along the $z$-axis</strong>. It is then measured along a direction $\vec u_x$ that makes an angle $\theta_1$ with the $z$-axis, and immediately after, it is measured along a direction $\vec u_y$ that makes an angle $\theta_2$ with the $z$-axis. Both directions lie in the $xz$-plane. What is the joint probability of both outcomes being spin-up?</p>
 <p>This exercise illustrates two structural features of quantum physics: the Born rule for a single measurement (already treated in Exercise: Measuring Spin Along an Arbitrary Direction), and the fact that a measurement <strong>changes the state</strong>, so that successive measurements are not independent.</p>
 <h2 id="solution-in-the-standard-formulation">Solution in the Standard Formulation</h2>
 <h3 id="step-1-the-initial-state">Step 1: The initial state</h3>
 <p>The spin-up state along the $z$-axis is the eigenvalue-$+1$ eigenvector of the Pauli matrix $\sigma_3$:</p>
 <p>$$
-|+z\rangle = \begin{pmatrix} 1 \ 0 \end{pmatrix}.
+|+z\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}.
 $$</p>
 <h3 id="step-2-the-eigenstates-along-the-measurement-directions">Step 2: The eigenstates along the measurement directions</h3>
 <p>The spin-up state along a direction $\vec u = (\sin\theta, 0, \cos\theta)$ in the $xz$-plane is the eigenvalue-$+1$ eigenvector of $\vec u\cdot\boldsymbol{\sigma}$:</p>
 <p>$$
-|+n(\theta)\rangle = \begin{pmatrix} \cos(\theta/2) \ \sin(\theta/2) \end{pmatrix}.
+|+n(\theta)\rangle = \begin{pmatrix} \cos(\theta/2) \\ \sin(\theta/2) \end{pmatrix}.
 $$</p>
 <p>In particular, the states for the two measurement directions are</p>
 <p>$$
-|+\vec u_x\rangle = \begin{pmatrix} \cos(\theta_1/2) \ \sin(\theta_1/2) \end{pmatrix}, \qquad |+\vec u_y\rangle = \begin{pmatrix} \cos(\theta_2/2) \ \sin(\theta_2/2) \end{pmatrix}.
+|+\vec u_x\rangle = \begin{pmatrix} \cos(\theta_1/2) \\ \sin(\theta_1/2) \end{pmatrix}, \qquad |+\vec u_y\rangle = \begin{pmatrix} \cos(\theta_2/2) \\ \sin(\theta_2/2) \end{pmatrix}.
 $$</p>
 <h3 id="step-3-the-joint-probability">Step 3: The joint probability</h3>
 <p>The joint probability of the two measurements both yielding the outcome spin-up is the product of the probability of the first outcome and the conditional probability of the second outcome given the first:</p>
@@ -172,36 +172,46 @@ $$</p>
 $$</p>
 <h2 id="limiting-cases">Limiting Cases</h2>
 <p>Both formulations give the same result, and both give the same limits.</p>
-<p><strong>Case $\theta_1 = 0$, $\theta_2 = 0$</strong> (both measurements along $z$). Then</p>
+<p>Case $\theta_1 = 0$, $\theta_2 = 0$ (both measurements along $z$). Then</p>
 <p>$$
 p(+,+) = \cos^2(0) \cdot \cos^2(0) = 1.
 $$</p>
 <p>Measuring $z$ twice in a row gives the same result with certainty.</p>
-<p><strong>Case $\theta_1 = \pi/2$, $\theta_2 = 0$</strong> (measure $x$, then measure $z$). Then</p>
+<p>Case $\theta_1 = \pi/2$, $\theta_2 = 0$ (measure $x$, then measure $z$). Then</p>
 <p>$$
 p(+,+) = \cos^2(\pi/4) \cdot \cos^2(\pi/4) = \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}.
 $$</p>
 <p>This is the canonical "successive Stern–Gerlach" result: after measuring along $x$, the information about $z$ is scrambled, and the subsequent measurement along $z$ is equally likely to be $+$ or $-$.</p>
-<p><strong>Case $\theta_1 = \pi/2$, $\theta_2 = \pi/2$</strong> (measure $x$ twice). Then</p>
+<p>Case $\theta_1 = \pi/2$, $\theta_2 = \pi/2$ (measure $x$ twice). Then</p>
 <p>$$
 p(+,+) = \cos^2(\pi/4) \cdot \cos^2(0) = \frac{1}{2} \cdot 1 = \frac{1}{2}.
 $$</p>
 <p>Here the two factors have a clean interpretation. The first measurement along $x$ has probability $1/2$ of giving $+$, since the initial state is spin-up along $z$, not along $x$. Conditionally on the first outcome being $+$, the state has collapsed to spin-up along $x$, and the second measurement along the same direction is then certain to give $+$ again. So the joint probability is $1/2 \cdot 1 = 1/2$. This illustrates that two successive measurements along the <strong>same</strong> direction are perfectly correlated, once the state has been collapsed.</p>
-<p><strong>Case $\theta_1 = 0$, $\theta_2 = \pi/2$</strong> (measure $z$, then measure $x$). Then</p>
+<p>Case $\theta_1 = 0$, $\theta_2 = \pi/2$ (measure $z$, then measure $x$). Then</p>
 <p>$$
 p(+,+) = \cos^2(0) \cdot \cos^2(\pi/4) = 1 \cdot \frac{1}{2} = \frac{1}{2}.
 $$</p>
 <p>Measuring $z$ first leaves the state unchanged (it is already spin-up along $z$), and then measuring $x$ gives $+$ with probability $1/2$.</p>
 <p>These agree with the physical expectation: a measurement along a direction $\vec u$ destroys the previous information about the spin along any non-parallel direction, and the information about parallel directions is preserved.</p>
 <h2 id="what-the-biquaternion-solution-illustrates">What the Biquaternion Solution Illustrates</h2>
-<p><strong>1. The normalised Hermitian form applies to successive measurements.</strong> The joint probability of two successive measurements is a <strong>product of two normalised Hermitian forms</strong>, each read through the trace last:</p>
+<ol>
+<li>The normalised Hermitian form applies to successive measurements. The joint probability of two successive measurements is a <strong>product of two normalised Hermitian forms</strong>, each read through the trace last:</li>
+</ol>
 <p>$$
 p(+,+) = \frac{\langle\tilde\Pi_{\mathrm{id},\vec u_x},\tilde\Pi_{\mathrm{id},z}\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id},z},e_t\rangle_{*}} \cdot \frac{\langle\tilde\Pi_{\mathrm{id},\vec u_y},\tilde\Pi_{\mathrm{id},\vec u_x}\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id},\vec u_x},e_t\rangle_{*}}.
 $$</p>
 <p>The first factor is the Born rule for the initial measurement; the second factor is the Born rule for the conditional measurement. Both use the same Hermitian form on $\mathbb{B}_{\Psi}$, whose trace reading is the final step at normalisation.</p>
-<p><strong>2. Measurement is a projection onto an idempotent.</strong> After the first measurement, the state is not the original $\tilde\Pi_{\mathrm{id},z}$ but the new idempotent $\tilde\Pi_{\mathrm{id},\vec u_x}$. This is the algebraic content of the "state update" or "collapse" rule. The biquaternion framework expresses this as a <strong>change of the idempotent</strong>: from $\tilde\Pi_{\mathrm{id},z}$ to $\tilde\Pi_{\mathrm{id},\vec u_x}$.</p>
-<p><strong>4. The geometry enters through the algebra.</strong> The angle between the measurement directions enters through the scalar product $\vec u_y \cdot \vec u_x = \cos(\theta_2 - \theta_1)$, which appears in the pairing formula through the product $\vec u_y \vec u_x$. The Bloch sphere geometry is encoded in the multiplication rules of the algebra.</p>
-<p><strong>5. The result agrees with the standard formulation.</strong> This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B} \cong M_2(\mathbb{C})$, and the reduction formula corresponds exactly to $2\,\mathrm{Sc}(P_{\vec u_y}P_{\vec u_x})$ for rank-one projectors. But seeing the same result emerge from the algebra is a useful sanity check on the framework.</p>
+<ol>
+<li>
+<p>Measurement is a projection onto an idempotent. After the first measurement, the state is not the original $\tilde\Pi_{\mathrm{id},z}$ but the new idempotent $\tilde\Pi_{\mathrm{id},\vec u_x}$. This is the algebraic content of the "state update" or "collapse" rule. The biquaternion framework expresses this as a <strong>change of the idempotent</strong>: from $\tilde\Pi_{\mathrm{id},z}$ to $\tilde\Pi_{\mathrm{id},\vec u_x}$.</p>
+</li>
+<li>
+<p>The geometry enters through the algebra. The angle between the measurement directions enters through the scalar product $\vec u_y \cdot \vec u_x = \cos(\theta_2 - \theta_1)$, which appears in the pairing formula through the product $\vec u_y \vec u_x$. The Bloch sphere geometry is encoded in the multiplication rules of the algebra.</p>
+</li>
+<li>
+<p>The result agrees with the standard formulation. This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B} \cong M_2(\mathbb{C})$, and the reduction formula corresponds exactly to $2\,\mathrm{Sc}(P_{\vec u_y}P_{\vec u_x})$ for rank-one projectors. But seeing the same result emerge from the algebra is a useful sanity check on the framework.</p>
+</li>
+</ol>
 <h2 id="comparison-with-exercises-measuring-spin-along-an-arbitrary-direction-and-spin-precession-in-a-magnetic-field">Comparison with Exercises: Measuring Spin Along an Arbitrary Direction and Spin Precession in a Magnetic Field</h2>
 <div class="table-scroll"><table>
 <thead>

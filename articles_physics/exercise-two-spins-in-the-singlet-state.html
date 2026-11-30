@@ -84,7 +84,7 @@
 <p>$$
 |\tilde{Ξ}_\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle - |\downarrow\uparrow\rangle\right).
 $$</p>
-<p>Particle 1 is measured along a direction $\vec u_a$ that makes an angle $\theta_a$ with the $z$-axis, and particle 2 is measured along a direction $\vec u_b$ that makes an angle $\theta_b$ with the $z$-axis. Both directions lie in the $xz$-plane. What is the <strong>joint probability $p(+,+)$ of both outcomes being spin-up</strong>?</p>
+<p>Particle 1 is measured along a direction $\vec u_a$ that makes an angle $\theta_a$ with the $z$-axis, and particle 2 is measured along a direction $\vec u_b$ that makes an angle $\theta_b$ with the $z$-axis. Both directions lie in the $xz$-plane. What is the joint probability $p(+,+)$ of both outcomes being spin-up?</p>
 <p>This is the canonical <strong>EPR/Bell</strong> exercise. It illustrates that the two particles are <strong>entangled</strong>: the joint state is not a product state, and the joint probabilities depend on the angle between the two measurement directions.</p>
 <h2 id="solution-in-the-standard-formulation">Solution in the Standard Formulation</h2>
 <h3 id="step-1-the-state">Step 1: The state</h3>
@@ -185,32 +185,46 @@ p(+,+) = \frac{1}{4}\left(1 - \cos\theta\right) = \frac{1}{2}\sin^2\!\left(\frac
 $$</p>
 <h2 id="limiting-cases">Limiting Cases</h2>
 <p>Both formulations give the same result, and both give the same limits.</p>
-<p><strong>Case $\vec u_a = \vec u_b$</strong> (both measurements along the same direction, $\theta = 0$). Then</p>
+<p>Case $\vec u_a = \vec u_b$ (both measurements along the same direction, $\theta = 0$). Then</p>
 <p>$$
 p(+,+) = \frac{1}{4}(1 - 1) = 0.
 $$</p>
 <p>The two outcomes with the <strong>same sign</strong> have probability $0$, and the two with <strong>different signs</strong> have probability $1/2$ each. Both particles are never found spin-up along the same direction: the singlet has perfectly anti-correlated spins along any common axis.</p>
-<p><strong>Case $\vec u_a = -\vec u_b$</strong> (opposite directions, $\theta = \pi$). Then</p>
+<p>Case $\vec u_a = -\vec u_b$ (opposite directions, $\theta = \pi$). Then</p>
 <p>$$
 p(+,+) = \frac{1}{4}(1 - (-1)) = \frac{1}{2}.
 $$</p>
 <p>The two outcomes with the <strong>same sign</strong> have probability $1/2$ each, and the two with <strong>different signs</strong> have probability $0$. This is the <strong>opposite</strong> of the previous case, and it is a direct consequence of the perfect anti-correlation along $\vec u_a$: the outcome "spin-up along $\vec u_b$" for particle 2 coincides with "spin-down along $\vec u_a$", so the two spins are found with the same sign label when measured in their respective directions.</p>
-<p><strong>Case $\vec u_a \perp \vec u_b$</strong> (perpendicular directions, $\theta = \pi/2$). Then</p>
+<p>Case $\vec u_a \perp \vec u_b$ (perpendicular directions, $\theta = \pi/2$). Then</p>
 <p>$$
 p(+,+) = \frac{1}{4}(1 - 0) = \frac{1}{4}.
 $$</p>
 <p>All four outcomes are equally likely with probability $1/4$, by the symmetry $\vec u_a \to -\vec u_a$, $\vec u_b \to -\vec u_b$ of the singlet state and the perpendicularity $\vec u_a\cdot\vec u_b = 0$.</p>
 <p>These agree with the physical expectation: the singlet state is perfectly anti-correlated along any direction, and the joint probabilities depend only on the angle between the two measurement directions.</p>
 <h2 id="what-the-biquaternion-solution-illustrates">What the Biquaternion Solution Illustrates</h2>
-<p><strong>1. Entanglement as a non-product state.</strong> The singlet state $\tilde\Pi_{\mathrm{id,singlet}}$ is an element of $\mathbb{B}\otimes\mathbb{B}$ that is <strong>not</strong> of the form $\tilde\Pi_{\mathrm{id},1}\otimes\tilde\Pi_{\mathrm{id},2}$ for any single-qubit idempotents $\tilde\Pi_{\mathrm{id},1}, \tilde\Pi_{\mathrm{id},2}$. This is the algebraic content of entanglement: the joint state is not a product of the two subsystems' states.</p>
-<p><strong>2. The contraction formula generalizes to two qubits.</strong> The joint probability is</p>
+<ol>
+<li>
+<p>Entanglement as a non-product state. The singlet state $\tilde\Pi_{\mathrm{id,singlet}}$ is an element of $\mathbb{B}\otimes\mathbb{B}$ that is <strong>not</strong> of the form $\tilde\Pi_{\mathrm{id},1}\otimes\tilde\Pi_{\mathrm{id},2}$ for any single-qubit idempotents $\tilde\Pi_{\mathrm{id},1}, \tilde\Pi_{\mathrm{id},2}$. This is the algebraic content of entanglement: the joint state is not a product of the two subsystems' states.</p>
+</li>
+<li>
+<p>The contraction formula generalizes to two qubits. The joint probability is</p>
+</li>
+</ol>
 <p>$$
 p(+,+) = 4\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id,singlet}}\circ \tilde\Pi_{\mathrm{id},++}(\vec u_a,\vec u_b)\right),
 $$</p>
 <p>the natural pairing between the joint state and the joint measurement operator. The contraction factorises over the two factors, $4\,\mathrm{Sc}(x\otimes y) = 2\,\mathrm{Sc}(x)\cdot 2\,\mathrm{Sc}(y)$.</p>
-<p><strong>3. The correlations arise from the tensor-product structure.</strong> The single-qubit idempotents $\tilde\Pi_{\mathrm{id}}(\vec u_a)$ and $\tilde\Pi_{\mathrm{id}}(\vec u_b)$ are independent, but the joint state $\tilde\Pi_{\mathrm{id,singlet}}$ is entangled. The correlation $\vec u_a\cdot\vec u_b$ enters through the cross terms $\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath}$ in the singlet idempotent, which couple the two qubits.</p>
-<p><strong>4. The geometry enters through the algebra.</strong> The angle $\theta$ enters through the scalar product $\vec u_a\cdot\vec u_b$, which appears in the contraction formula through the products $\vec e_{\jmath}\vec u_a$ and $\vec e_{\jmath}\vec u_b$. The Bloch sphere geometry of each qubit is thus combined into the joint probability through the algebra of $\mathbb{B}\otimes\mathbb{B}$.</p>
-<p><strong>5. The result agrees with the standard formulation.</strong> This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, and the singlet idempotent corresponds exactly to the rank-one projector $|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_|$ under the isomorphism. But seeing the same result emerge from the algebra is a useful sanity check on the framework, and it illustrates the structural claim of the companion articles: <strong>the kinematics of two qubits is contained in the tensor product $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$, with the Born rule given by the tensor-product contraction.</strong></p>
+<ol>
+<li>
+<p>The correlations arise from the tensor-product structure. The single-qubit idempotents $\tilde\Pi_{\mathrm{id}}(\vec u_a)$ and $\tilde\Pi_{\mathrm{id}}(\vec u_b)$ are independent, but the joint state $\tilde\Pi_{\mathrm{id,singlet}}$ is entangled. The correlation $\vec u_a\cdot\vec u_b$ enters through the cross terms $\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath}$ in the singlet idempotent, which couple the two qubits.</p>
+</li>
+<li>
+<p>The geometry enters through the algebra. The angle $\theta$ enters through the scalar product $\vec u_a\cdot\vec u_b$, which appears in the contraction formula through the products $\vec e_{\jmath}\vec u_a$ and $\vec e_{\jmath}\vec u_b$. The Bloch sphere geometry of each qubit is thus combined into the joint probability through the algebra of $\mathbb{B}\otimes\mathbb{B}$.</p>
+</li>
+<li>
+<p>The result agrees with the standard formulation. This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, and the singlet idempotent corresponds exactly to the rank-one projector $|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_|$ under the isomorphism. But seeing the same result emerge from the algebra is a useful sanity check on the framework, and it illustrates the structural claim of the companion articles: the kinematics of two qubits is contained in the tensor product $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$, with the Born rule given by the tensor-product contraction.</p>
+</li>
+</ol>
 <h2 id="comparison-with-exercises-measuring-spin-along-an-arbitrary-direction-spin-precession-in-a-magnetic-field-and-successive-measurements-of-spin">Comparison with Exercises: Measuring Spin Along an Arbitrary Direction, Spin Precession in a Magnetic Field and Successive Measurements of Spin</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -323,8 +337,8 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li>A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" <em>Physical Review</em> <strong>47</strong> (1935) 777–780, for the original EPR argument.</li>
-<li>J. S. Bell, "On the Einstein–Podolsky–Rosen paradox," <em>Physics</em> <strong>1</strong> (1964) 195–200, for the Bell inequalities and the singlet correlations.</li>
+<li>A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" <em>Physical Review</em> 47 (1935) 777–780, for the original EPR argument.</li>
+<li>J. S. Bell, "On the Einstein–Podolsky–Rosen paradox," <em>Physics</em> 1 (1964) 195–200, for the Bell inequalities and the singlet correlations.</li>
 <li>Michael A. Nielsen and Isaac L. Chuang, <em>Quantum Computation and Quantum Information</em> (Cambridge, 2000), for the standard treatment of entanglement and Bell states.</li>
 <li>J. J. Sakurai and Jim Napolitano, <em>Modern Quantum Mechanics</em> (Pearson, 2017), for the standard textbook treatment of the singlet state.</li>
 <li>The companion articles of this series: <a href="quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>, <a href="spin-1-2-quantum-physics-in-biquaternionic-form.html">Spin-1/2 Quantum Physics in Biquaternionic Form</a>, <a href="exercise-measuring-spin-along-an-arbitrary-direction.html">Exercise: Measuring Spin Along an Arbitrary Direction</a>, <a href="exercise-spin-precession-in-a-magnetic-field.html">Exercise: Spin Precession in a Magnetic Field</a>, and <a href="exercise-successive-measurements-of-spin.html">Exercise: Successive Measurements of Spin</a>.</li>

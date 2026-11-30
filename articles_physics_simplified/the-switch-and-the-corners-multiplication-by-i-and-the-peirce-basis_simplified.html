@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The algebra is cut twice — into two sectors of four real dimensions by Hermitian conjugation, and into four corners of two real dimensions by an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-switch-and-the-corners-how-multiplication-by-math0-meets-a-peirce-basis-simplified"><strong>The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The algebra is cut twice — into two sectors of four real dimensions by Hermitian conjugation, and into four corners of two real dimensions by an idempotent — and the two cuts intersect in a fixed way: every corner is a complex line that multiplication by $i$ rotates by $90^{\circ}$, the sector split cuts the two diagonal corners into two real lines each and cuts the two off-diagonal corners not at all.</p>
+<p><strong>Why it matters.</strong> It is the algebra's own answer to how "relativity in one sector and quantum physics in the other" relates to "a measurement basis": the axis of a basis is a <strong>material</strong> element, the projector it yields is an <strong>informational</strong> element, and multiplication by $i$ is the map between them.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-cuts-of-one-eight-dimensional-space">1. Two cuts of one eight-dimensional space</h3>
+<p>The biquaternion algebra $\mathbb{B}$ (the complexified quaternions) has eight real dimensions. Hermitian conjugation ${}^{*}$ (conjugate the complex numbers and negate the vector units) splits it into</p>
+<p>$$
+\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi},\qquad \mathbb{B}_{\Psi}\ (\text{Hermitian, the informational sector}),\quad \mathbb{B}_{\Phi}\ (\text{anti-Hermitian, the material sector}),
+$$</p>
+<p>four real dimensions each. A <strong>root</strong> is an element whose square is $\pm$ the identity $e_t$; from a root $\tilde Z$ of $+e_t$ one builds the idempotent pair (elements squaring to themselves)</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm\tilde Z\bigr),\qquad \tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,
+$$</p>
+<p>and the <strong>Peirce corners</strong> $A_{ij}=\tilde\Pi_{\mathrm{id},i}\mathbb{B}\tilde\Pi_{\mathrm{id},j}$ split the same eight dimensions as $2+2+2+2$. Neither cut refines the other; the article's content is their intersection.</p>
+<h3 id="2-every-corner-is-a-complex-line-and-math14-is-its-quarter-turn">2. Every corner is a complex line, and $i$ is its quarter turn</h3>
+<p>Because $i$ is central (it commutes with everything), multiplying a corner element by $i$ keeps it in the same corner: $\tilde\Pi_{\mathrm{id},i}(i\tilde X)\tilde\Pi_{\mathrm{id},j}=i\tilde\Pi_{\mathrm{id},i}\tilde X\tilde\Pi_{\mathrm{id},j}$. Inside a corner $i^{2}=-1$, so the corner is a two-real-dimensional space with a complex structure and $i$ acts as a quarter turn. <strong>The switch is therefore block-diagonal in any Peirce basis: four quarter turns, one per corner.</strong> Verified to $0$ residual on all four corners, with $i^{2}\tilde X=-\tilde X$ exact.</p>
+<p>Hermitian conjugation does something different: it fixes the two diagonal corners ($A_{11}$, $A_{00}$) and <strong>swaps</strong> the two mixed ones ($A_{10}\leftrightarrow A_{01}$), verified to $0$ residual.</p>
+<h3 id="3-the-sector-split-cuts-two-corners-and-misses-two">3. The sector split cuts two corners and misses two</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>intersection with $\mathbb{B}_{\Psi}$</th>
+<th>with $\mathbb{B}_{\Phi}$</th>
+<th>image in each sector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_{11}$ (diagonal)</td>
+<td>the line spanned by $\tilde\Pi_{\mathrm{id},+}$</td>
+<td>the line spanned by $i\tilde\Pi_{\mathrm{id},+}$</td>
+<td>$1$ real dimension</td>
+</tr>
+<tr>
+<td>$A_{00}$ (diagonal)</td>
+<td>the line spanned by $\tilde\Pi_{\mathrm{id},-}$</td>
+<td>the line spanned by $i\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$1$ real dimension</td>
+</tr>
+<tr>
+<td>$A_{10}$ (mixed)</td>
+<td>only $0$</td>
+<td>only $0$</td>
+<td>$2$ real dimensions</td>
+</tr>
+<tr>
+<td>$A_{01}$ (mixed)</td>
+<td>only $0$</td>
+<td>only $0$</td>
+<td>$2$ real dimensions</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle rows are the surprise: <strong>no nonzero element of a mixed corner is Hermitian or anti-Hermitian.</strong> Proof: if $\tilde X\in A_{10}$ and $\tilde X^{*}=\tilde X$ then $\tilde X=\tilde X^{*}\in A_{01}$, so $\tilde X\in A_{10}\cap A_{01}=\{0\}$. A coherence between two outcomes is neither material nor informational — it is a third thing, and the sector split has nothing to say about it. Verified: for $\tilde X=\tilde\Pi_{\mathrm{id},+}(i\vec w)\tilde\Pi_{\mathrm{id},-}$ with $\vec w\neq0$ perpendicular to the axis, neither $\tilde X$ nor $i\tilde X$ is Hermitian ($10^{-12}$).</p>
+<p>The images in the last column still add up, because the two mixed corners are conjugate and share one image:</p>
+<p>$$
+\mathbb{B}_{\Psi}=\mathrm{pr}_{\Psi}(A_{11})\oplus\mathrm{pr}_{\Psi}(A_{00})\oplus\mathrm{pr}_{\Psi}(A_{10}),\qquad 1+1+2=4\ \text{(verified)} .
+$$</p>
+<p><strong>Each sector is assembled from three corners, not four</strong>: two population lines and one coherence plane.</p>
+<p><strong>The same theorem in matrices, in one line.</strong> In the representation of <a href="../articles_physics/matrix-representations-conventions.html">Matrix Representations Conventions</a>, $e_t\mapsto I_2$ and $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, the two sectors become the Hermitian and the anti-Hermitian matrices, and at the axis $\vec u=\vec e_z$ the four corners become the four matrix units $\mathbb{C}\mathsf E_{11}$, $\mathbb{C}\mathsf E_{22}$, $\mathbb{C}\mathsf E_{12}$, $\mathbb{C}\mathsf E_{21}$. A nonzero element of $A_{10}$ is then $c\mathsf E_{12}$, whose adjoint is $\bar c\mathsf E_{21}$ — never equal to it unless $c=0$. <strong>The echo of the proof in matrix units is the reason the theorem is not a numerical accident.</strong></p>
+<p>The one identity worth remembering: for $\vec w$ perpendicular to the axis, $\tilde\Pi_{\mathrm{id},+}(i\vec w)\tilde\Pi_{\mathrm{id},-}=\tfrac12\bigl(i\vec w+\vec u\times\vec w\bigr)$, so the Hermitian part of a coherence is exactly half of $i\vec w$ (verified to $5.6\times10^{-17}$ on ten random cases).</p>
+<h3 id="4-roots-of-math69-live-in-one-sector-only-and-that-is-why-the-axis-is-material">4. Roots of $+1$ live in one sector only, and that is why the axis is material</h3>
+<p>In $\mathbb{B}_{\Psi}$, with $\tilde Z=h_te_t+i\vec h$ and $(i\vec h)^{2}=+\lvert\vec h\rvert^{2}e_t$, one gets $\tilde Z^{2}=(h_t^{2}+\lvert\vec h\rvert^{2})e_t+2h_t i\vec h$. So $\tilde Z^{2}=+e_t$ exactly on the unit sphere $h_t^{2}+\lvert\vec h\rvert^{2}=1$, and $\tilde Z^{2}=-e_t$ is impossible. In $\mathbb{B}_{\Phi}$, with $\tilde Z=ir'_te_t+\vec v$ and $\vec v^{2}=-\lvert\vec v\rvert^{2}e_t$, one gets $\tilde Z^{2}=-(r_t^{\prime2}+\lvert\vec v\rvert^{2})e_t+2ir'_t\vec v$: roots of $-e_t$ exactly on the unit sphere, roots of $+e_t$ impossible. <strong>The switch maps one sphere onto the other</strong>, since $i(ir'_te_t+\vec v)=-r'_te_t+i\vec v$ preserves the coordinate norm.</p>
+<p>Hence a measurement axis is a <strong>material</strong> element — a real unit direction $\vec u$ with $\vec u^{2}=-e_t$ — and its projector is the switched, halved image:</p>
+<p>$$
+\tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),\qquad \vec u\in\mathbb{B}_{\Phi}.
+$$</p>
+<p>The form is <strong>forced, not chosen</strong>: a Hermitian $\tilde\Pi=ae_t+i\vec v$ satisfies $\tilde\Pi^{2}=\tilde\Pi$ only if $a^{2}+\lvert\vec v\rvert^{2}=a$ and $2a\vec v=\vec v$, whose solutions are exactly $(0,0)$, $(1,0)$ and $(\tfrac12,\tfrac12)$ — so every non-trivial projector is $\tfrac12(e_t\pm i\vec u)$ with $\lvert\vec u\rvert=1$, and $i\vec u$ being Hermitian forces $\vec u$ to be material. The material sector supplies the direction and the informational sector the pair, and neither side of that sentence is optional. The switch does <strong>not</strong> transport the projector back: for $\tilde A=-i\tilde\Pi_{\mathrm{id},+}$ one has $\tilde A^{2}=-i\tilde A$ (residual $0$) and not $\tilde A^{2}=\tilde A$ (fails by $1/\sqrt2$ at $\vec u=\vec e_x$). No scalar repairs it, because the defect is exactly the $i$ that makes the switch non-multiplicative: $(i\vec e_x)(i\vec e_y)=-\vec e_z$ against $i(\vec e_x\vec e_y)=i\vec e_z$.</p>
+<h3 id="5-an-observable-in-a-basis-two-populations-and-two-coherences">5. An observable in a basis: two populations and two coherences</h3>
+<p>With $\tilde H_\Psi=h_te_t+i\vec h_\Psi$, $h_\parallel=\vec h_\Psi\cdot\vec u$ and $\vec h_\perp=\vec h_\Psi-h_\parallel\vec u$,</p>
+<p>$$
+\tilde H_\Psi=\bigl(h_t+h_\parallel\bigr)\tilde\Pi_{\mathrm{id},+}+\bigl(h_t-h_\parallel\bigr)\tilde\Pi_{\mathrm{id},-}+\tilde\Pi_{\mathrm{id},+}\bigl(i\vec h_\perp\bigr)\tilde\Pi_{\mathrm{id},-}+\tilde\Pi_{\mathrm{id},-}\bigl(i\vec h_\perp\bigr)\tilde\Pi_{\mathrm{id},+}
+$$</p>
+<p>(verified to $4.4\times10^{-16}$ over twenty random roots and observables). The two diagonal numbers are the <strong>populations</strong> in that basis; the two mixed terms are the <strong>coherences</strong>. The populations equal the eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$ <strong>only when the root is the observable's own axis</strong> — for $h_t=1$, $\vec h_\Psi=(0.3,0.4,0.25)$ and $\vec u=\vec e_x$ the diagonal reads $1.3000,\ 0.7000$ while the spectrum is $0.4410,\ 1.5590$ (expansion residual $5.6\times10^{-17}$). A diagonal is a basis-dependent list; a spectrum is not.</p>
+<p>For a state $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s)$ the same expansion gives diagonal entries $(1\pm\vec s\cdot\vec u)/2$, which are exactly the Born weights $p_\pm=\mathrm{Sc}(\tilde\varrho_\Psi\tilde\Pi_{\mathrm{id},\pm})/\mathrm{Sc}\tilde\varrho_\Psi$. For $\vec s=(0.3,0.4,0.25)$, $\vec u=\vec e_x$: $p_+=0.6500$, $p_-=0.3500$, coherence magnitude $\lvert\vec s_\perp\rvert/2=0.2358$, expansion residual $2.8\times10^{-17}$.</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The proof that mixed corners hold no sector element, and the dimension count $1+1+2=4$ per sector.</li>
+<li>Every residual quoted above; nothing is rounded or dropped.</li>
+<li>The qualifications: the switch is an isometry but not a homomorphism; the Peirce data depend on the chosen root while the sector split does not; no dynamics, no measurement postulate, and nothing claimed beyond a single algebra factor (the corpus's primordial carrier $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}$ is untouched).</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The article's source table and its inventory of which article owns which Peirce fact.</li>
+<li>The three worked cases' arithmetic, the ledger table of the twelve preserved or reversed structures, and the discussion of the non-Hermitian idempotents, which lie in neither sector.</li>
+<li>The index-convention table, the provenance note on the residuals, the Section <em>What This Is Not</em> in full, and the Further Reading.</li>
+</ul>
+<p>Kept: the two cuts with their dimensions; the corner table and the emptiness of the mixed corners, including the matrix-unit form of the proof; the two root spheres, the forcing of the projector's shape and the material axis; the population-versus-eigenvalue distinction with its numbers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

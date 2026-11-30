@@ -80,9 +80,9 @@
 <p>$$
 \boxed{\;\text{truncation with error}\;\to\;\text{arrow}\;\to\;\text{known check}\;\to\;\text{named failure}\;}
 $$</p>
-<p><strong>Why four and not one.</strong> An error bar alone says how wrong the answer might be; it does not say what the answer is. The arrow says what was discarded and therefore what the answer should be. The check says whether the arrow was drawn correctly, by comparing against a case that is already known independently. The failure says where the corner ends, which is the information a reader needs in order to know whether the corner applies to the problem in front of them.</p>
+<p>Why four and not one. An error bar alone says how wrong the answer might be; it does not say what the answer is. The arrow says what was discarded and therefore what the answer should be. The check says whether the arrow was drawn correctly, by comparing against a case that is already known independently. The failure says where the corner ends, which is the information a reader needs in order to know whether the corner applies to the problem in front of them.</p>
 <h2 id="the-operation-the-discipline-governs">The Operation the Discipline Governs</h2>
-<p><strong>The four requirements below all attach to one subtraction, printed before it is disciplined.</strong> The general display is $\mathcal L^{(4)}$ of <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">the lattice</a>, and every corner of this section is</p>
+<p>The four requirements below all attach to one subtraction, printed before it is disciplined. The general display is $\mathcal L^{(4)}$ of <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">the lattice</a>, and every corner of this section is</p>
 <p>$$
 \mathcal L_{\mathrm{corner}}=\mathcal L^{(4)}-\mathcal L_{\mathrm{discarded}} .
 $$</p>
@@ -137,9 +137,9 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Requirement one is a statement about the third column, and the two columns before it say why it cannot always be read the same way.</strong> The error is the size of what the second column holds, measured against what the third holds. For cases $3$–$7$ that is a ratio of terms and the error is a power of the corner's coordinate, which is what the article's error bars compute. For case $2$ the second column holds no term of $\mathcal L$ at all — a loop is a correction to a coefficient — so its error is a power of $\alpha$ and not the size of a deleted term. For case $8$ the second column is empty and the first requirement has nothing to attach to, which is why that corner's entry in the ledger is a refusal and not a number.</p>
+<p>Requirement one is a statement about the third column, and the two columns before it say why it cannot always be read the same way. The error is the size of what the second column holds, measured against what the third holds. For cases $3$–$7$ that is a ratio of terms and the error is a power of the corner's coordinate, which is what the article's error bars compute. For case $2$ the second column holds no term of $\mathcal L$ at all — a loop is a correction to a coefficient — so its error is a power of $\alpha$ and not the size of a deleted term. For case $8$ the second column is empty and the first requirement has nothing to attach to, which is why that corner's entry in the ledger is a refusal and not a number.</p>
 <h2 id="the-four-requirements">The Four Requirements</h2>
-<p><strong>Each requirement, and the failure mode it excludes.</strong></p>
+<p>Each requirement, and the failure mode it excludes.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -176,14 +176,14 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The fourth is the one that distinguishes a systematic study from a collection of claims.</strong> A corner that reproduces five known results and silently misses a sixth has been validated on the five; the sixth is where the reader learns the boundary.</p>
+<p>The fourth is the one that distinguishes a systematic study from a collection of claims. A corner that reproduces five known results and silently misses a sixth has been validated on the five; the sixth is where the reader learns the boundary.</p>
 <h2 id="requirement-one-the-truncation-and-its-error">Requirement One: The Truncation and Its Error</h2>
-<p><strong>The statement has a fixed form.</strong> <em>"To $\mathcal{O}(x^n)$ in the coordinate $x$, with the other coordinates at the stated values, the error is the size of the first neglected term."</em> Nothing shorter is usable, because the reader cannot reconstruct which coordinate dominated.</p>
-<p><strong>A worked example, in hydrogen.</strong> The electron's speed is $v=Z\alpha c$, so the non-relativistic coordinate is $Z\alpha=7.3\times10^{-3}$ and its square is $5.3\times10^{-5}$. A calculation that keeps terms to $\mathcal{O}(v^2/c^2)$ therefore carries a relative error of order $10^{-5}$ from that coordinate alone, and the honest statement is "error $\approx10^{-5}$, dominated by the relativistic expansion". The fine structure is itself of order $(Z\alpha)^2$, which means a leading-order calculation and a fine-structure calculation differ by an amount comparable to the error of the leading one — the truncation order must be quoted together with the term being discussed, not separately.</p>
+<p>The statement has a fixed form. <em>"To $\mathcal{O}(x^n)$ in the coordinate $x$, with the other coordinates at the stated values, the error is the size of the first neglected term."</em> Nothing shorter is usable, because the reader cannot reconstruct which coordinate dominated.</p>
+<p>A worked example, in hydrogen. The electron's speed is $v=Z\alpha c$, so the non-relativistic coordinate is $Z\alpha=7.3\times10^{-3}$ and its square is $5.3\times10^{-5}$. A calculation that keeps terms to $\mathcal{O}(v^2/c^2)$ therefore carries a relative error of order $10^{-5}$ from that coordinate alone, and the honest statement is "error $\approx10^{-5}$, dominated by the relativistic expansion". The fine structure is itself of order $(Z\alpha)^2$, which means a leading-order calculation and a fine-structure calculation differ by an amount comparable to the error of the leading one — the truncation order must be quoted together with the term being discussed, not separately.</p>
 <p><strong>Dominance and quadrature.</strong> Errors from independent coordinates add in quadrature; errors from the same coordinate do not. A calculation at $\mathcal{O}(\alpha)$ and $\mathcal{O}(v^2/c^2)$ has two independent remainders, of order $2.3\times10^{-3}$ and $5.3\times10^{-5}$, and the sum in quadrature is $2.3\times10^{-3}$ — the electroweak one dominates by a factor of forty, and quoting $10^{-5}$ as "the" error would be false. The budget is not a decoration; it decides which correction is worth computing.</p>
-<p><strong>One coordinate can swamp another completely.</strong> A tree-level width and the same width with one loop differ by $\mathcal{O}(\alpha)$; a matching coefficient computed to $\mathcal{O}(p^2/\Lambda^2)$ but used at $p/\Lambda=1$ has no error bar at all, because the expansion has no small parameter where it is being used. In that case the requirement is to say so and to change corner, not to quote a number.</p>
+<p>One coordinate can swamp another completely. A tree-level width and the same width with one loop differ by $\mathcal{O}(\alpha)$; a matching coefficient computed to $\mathcal{O}(p^2/\Lambda^2)$ but used at $p/\Lambda=1$ has no error bar at all, because the expansion has no small parameter where it is being used. In that case the requirement is to say so and to change corner, not to quote a number.</p>
 <h2 id="requirement-two-the-arrow">Requirement Two: The Arrow</h2>
-<p><strong>An arrow is a derivation, and there are only three ways to draw one.</strong></p>
+<p>An arrow is a derivation, and there are only three ways to draw one.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -210,10 +210,10 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Every arrow starts at a row of the complete Lagrangian.</strong> The scalar's kinetic row produces the phase and therefore the Hamilton–Jacobi function of case 2; the $W$ mass row and the charged-current rows together produce the four-fermion operator of case 6; the fermion kinetic row, expanded in $1/m$, produces the Pauli terms of case 4. An arrow that cannot be traced to a row is not an arrow, and an approximation that needs a term the eight lines do not contain is not a corner of this lattice.</p>
-<p><strong>The arrow also fixes what is not dropped.</strong> Integrating out the $W$ does not merely delete it; the deletion generates a contact term with a coefficient fixed by the mass and the coupling that were removed. A corner with no generated term is a truncation, not an integration, and the difference matters as soon as a loop is computed inside the corner.</p>
+<p>Every arrow starts at a row of the complete Lagrangian. The scalar's kinetic row produces the phase and therefore the Hamilton–Jacobi function of case 2; the $W$ mass row and the charged-current rows together produce the four-fermion operator of case 6; the fermion kinetic row, expanded in $1/m$, produces the Pauli terms of case 4. An arrow that cannot be traced to a row is not an arrow, and an approximation that needs a term the eight lines do not contain is not a corner of this lattice.</p>
+<p>The arrow also fixes what is not dropped. Integrating out the $W$ does not merely delete it; the deletion generates a contact term with a coefficient fixed by the mass and the coupling that were removed. A corner with no generated term is a truncation, not an integration, and the difference matters as soon as a loop is computed inside the corner.</p>
 <h2 id="requirement-three-the-known-check">Requirement Three: The Known Check</h2>
-<p><strong>Each corner has a result it must reproduce, and reproducing it validates the arrow.</strong></p>
+<p>Each corner has a result it must reproduce, and reproducing it validates the arrow.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -268,18 +268,18 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The check is independent or it is nothing.</strong> Reproducing a result that was used to construct the corner proves only consistency. The Thomas factor is a genuine check because it is measured, not assumed; the muon lifetime is a genuine check because $G_F$ is measured at low energy and the lifetime follows; the instanton action is a genuine check because the exponential is not visible in any order of perturbation theory.</p>
+<p>The check is independent or it is nothing. Reproducing a result that was used to construct the corner proves only consistency. The Thomas factor is a genuine check because it is measured, not assumed; the muon lifetime is a genuine check because $G_F$ is measured at low energy and the lifetime follows; the instanton action is a genuine check because the exponential is not visible in any order of perturbation theory.</p>
 <h2 id="requirement-four-the-named-failure">Requirement Four: The Named Failure</h2>
-<p><strong>Every corner fails somewhere, and the failure is part of its specification.</strong></p>
-<p><strong>Case 2 has no anomalous moment.</strong> At tree level $g=2$ exactly, so the corner predicts $a_e=0$ against a measured $1.16\times10^{-3}$. A reader who uses case 2 for a magnetic moment gets an answer wrong in the third digit and has no way to know it from within the corner.</p>
-<p><strong>Case 3 loses the Lamb shift, and it loses it twice.</strong> The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1057.845\ \mathrm{MHz}$, and it is a loop effect, so the corner that sets $h\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure <em>partial</em> and not fine structure complete.</p>
-<p><strong>Case 4 loses pair production, and therefore positronium.</strong> The non-relativistic corner keeps the electron and the photon and deletes the positron; a bound state of an electron and a positron is outside it, and so is every process above the pair threshold. The running of $\alpha$ above $2m_e$ is likewise outside: the corner has a fixed $\alpha$ and the logarithm must be put in by matching.</p>
-<p><strong>Case 5 fails at a turning point.</strong> The WKB wavefunction diverges where the momentum vanishes, and the region around the turning point has to be replaced by an Airy function with connection formulas. The failure is localised and repairable, which is what makes the corner useful; a failure that is not localised would make it useless.</p>
-<p><strong>Case 6 cannot produce the $W$'s own width.</strong> The $W$ has been integrated out, so its decay is a matching condition on the four-fermion coefficient and not a process of the corner. Any question about a $W$ resonance is a question for case 1.</p>
-<p><strong>Case 7 has no quantum potential.</strong> The mean-field corner drops the term $\frac{h^{2}}{4\pi^{2}}\nabla^2\sqrt\rho/\sqrt\rho$, which is exactly the term that produces interference between separated packets. It reproduces the Euler equation and the quantised circulation and it cannot reproduce the double slit.</p>
-<p><strong>Case 8 has no error bar.</strong> This is the honest failure of the non-perturbative corner: in general there is no expansion parameter, and a number computed there is either exact by a symmetry, controlled by a lattice spacing, or uncontrolled. <a href="strong-field-the-non-perturbative-corner.html">Strong Field: The Non-Perturbative Corner</a> states the three exceptions.</p>
+<p>Every corner fails somewhere, and the failure is part of its specification.</p>
+<p>Case 2 has no anomalous moment. At tree level $g=2$ exactly, so the corner predicts $a_e=0$ against a measured $1.16\times10^{-3}$. A reader who uses case 2 for a magnetic moment gets an answer wrong in the third digit and has no way to know it from within the corner.</p>
+<p>Case 3 loses the Lamb shift, and it loses it twice. The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1057.845\ \mathrm{MHz}$, and it is a loop effect, so the corner that sets $h\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure <em>partial</em> and not fine structure complete.</p>
+<p>Case 4 loses pair production, and therefore positronium. The non-relativistic corner keeps the electron and the photon and deletes the positron; a bound state of an electron and a positron is outside it, and so is every process above the pair threshold. The running of $\alpha$ above $2m_e$ is likewise outside: the corner has a fixed $\alpha$ and the logarithm must be put in by matching.</p>
+<p>Case 5 fails at a turning point. The WKB wavefunction diverges where the momentum vanishes, and the region around the turning point has to be replaced by an Airy function with connection formulas. The failure is localised and repairable, which is what makes the corner useful; a failure that is not localised would make it useless.</p>
+<p>Case 6 cannot produce the $W$'s own width. The $W$ has been integrated out, so its decay is a matching condition on the four-fermion coefficient and not a process of the corner. Any question about a $W$ resonance is a question for case 1.</p>
+<p>Case 7 has no quantum potential. The mean-field corner drops the term $\frac{h^{2}}{4\pi^{2}}\nabla^2\sqrt\rho/\sqrt\rho$, which is exactly the term that produces interference between separated packets. It reproduces the Euler equation and the quantised circulation and it cannot reproduce the double slit.</p>
+<p>Case 8 has no error bar. This is the honest failure of the non-perturbative corner: in general there is no expansion parameter, and a number computed there is either exact by a symmetry, controlled by a lattice spacing, or uncontrolled. <a href="strong-field-the-non-perturbative-corner.html">Strong Field: The Non-Perturbative Corner</a> states the three exceptions.</p>
 <h2 id="the-failure-ledger">The Failure Ledger</h2>
-<p><strong>One table, and it is the most useful page of the section.</strong></p>
+<p>One table, and it is the most useful page of the section.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -326,7 +326,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The ledger is the section's summary in advance.</strong> A reader who knows which row their problem is in knows which corner to use and which of its failures will bite.</p>
+<p>The ledger is the section's summary in advance. A reader who knows which row their problem is in knows which corner to use and which of its failures will bite.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The count. Four requirements, and each closes a distinct failure mode.</li>

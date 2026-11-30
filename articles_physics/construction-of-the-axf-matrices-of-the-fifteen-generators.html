@@ -75,30 +75,30 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p><strong>Everything on this page is built from six arrays.</strong> The six are the axis-free arrays of left and right multiplication by the three vector units $\vec e_x,\vec e_y,\vec e_z$. With the two identities of the scalar unit they are eight arrays, and every one of the fifteen generators is one of three operations applied to them: <strong>halve one array</strong>, <strong>multiply one array by $i$</strong>, or <strong>add and subtract two arrays</strong> (two, once, for each diagonal). No array below is chosen, and no array below is a Pauli array or a gamma array. <strong>The six halved arrays are printed here too, and they are not generators</strong>: they are the six planes of $\mathfrak{so}(4)$, a real subalgebra of the fifteen, and §<em>Part I</em> states exactly what they are.</p>
-<p><strong>The order of the article is the order of the construction.</strong> §<em>Part I</em> prints the six arrays of $\mathfrak{so}(4)$, which are the raw arrays halved. §<em>Part II</em> builds the fifteen of $\mathfrak{su}(4)$ in three steps: the eight arrays, the sixteen words, the six pairs. §<em>Part III</em> reads the result back: one table of properties, one boson per array, and the mass each one gets.</p>
-<p><strong>The counts, in one display.</strong>
+<p>Everything on this page is built from six arrays. The six are the axis-free arrays of left and right multiplication by the three vector units $\vec e_x,\vec e_y,\vec e_z$. With the two identities of the scalar unit they are eight arrays, and every one of the fifteen generators is one of three operations applied to them: <strong>halve one array</strong>, <strong>multiply one array by $i$</strong>, or <strong>add and subtract two arrays</strong> (two, once, for each diagonal). No array below is chosen, and no array below is a Pauli array or a gamma array. The six halved arrays are printed here too, and they are not generators: they are the six planes of $\mathfrak{so}(4)$, a real subalgebra of the fifteen, and §<em>Part I</em> states exactly what they are.</p>
+<p>The order of the article is the order of the construction. §<em>Part I</em> prints the six arrays of $\mathfrak{so}(4)$, which are the raw arrays halved. §<em>Part II</em> builds the fifteen of $\mathfrak{su}(4)$ in three steps: the eight arrays, the sixteen words, the six pairs. §<em>Part III</em> reads the result back: one table of properties, one boson per array, and the mass each one gets.</p>
+<p>The counts, in one display.
 $$
 \underbrace{16}_{4\times4}-\underbrace{1}_{\text{the trace}}=15,
 \qquad
 \underbrace{6}_{\text{pairs}}\times2+\underbrace{3}_{\text{diagonals}}=15 .
 $$
-<strong>Six composites beside fifteen generators is not a contradiction</strong>, and it is why the article prints the six half-arrays beside them: <strong>the six are a second basis of a six-dimensional subspace, and §<em>The Fifteen, Counted</em> proves it with a rank.</strong></p>
+Six composites beside fifteen generators is not a contradiction, and it is why the article prints the six half-arrays beside them: the six are a second basis of a six-dimensional subspace, and §<em>The Fifteen, Counted</em> proves it with a rank.</p>
 <p><strong>The frame.</strong> The axis-free frame of <a href="the-axf-matrices-axis-free-integer-entries.html">The AXF Matrices: Axis-Free, Integer Entries</a>. The array of an operator is read by columns, the $j$-th column being the product with the $j$-th unit:
 $$
 L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Q\,e_{\jmath}\bigr]_{\imath},\qquad
 R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\,\tilde Q\bigr]_{\imath},
 \qquad e_\mu\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}.
 $$
-<strong>The order is $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product is $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ is the matrix unit in that order.</strong> The scalar unit $e_t$ is the identity of the algebra, so $e_t\vec X=\vec Xe_t=\vec X$: the temporal line is the lepton line of the model, and that is the whole of the identification.</p>
-<p><strong>Two words that name a side and not a chirality.</strong> $L$ and $R$ name the side of the multiplication in the algebra, left or right. <strong>They do not name group factor of this model</strong>: the six arrays they index are a real basis of $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, and no fermion chirality is assigned to a side here. <strong>The chirality assignment is a declaration made below $M_{\mathrm{VR}}$</strong>, in the next section of the corpus.</p>
+The order is $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product is $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ is the matrix unit in that order. The scalar unit $e_t$ is the identity of the algebra, so $e_t\vec X=\vec Xe_t=\vec X$: the temporal line is the lepton line of the model, and that is the whole of the identification.</p>
+<p>Two words that name a side and not a chirality. $L$ and $R$ name the side of the multiplication in the algebra, left or right. They do not name group factor of this model: the six arrays they index are a real basis of $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, and no fermion chirality is assigned to a side here. The chirality assignment is a declaration made below $M_{\mathrm{VR}}$, in the next section of the corpus.</p>
 <h2 id="part-i-the-six-arrays-of-math19-from-the-axis-free-arrays">Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays</h2>
-<p><strong>The definition, and the only number in it.</strong>
+<p>The definition, and the only number in it.
 $$
 T_{L,a}:=\tfrac12\,L_{\mathrm{axf}}(\vec e_a),\qquad
 T_{R,a}:=\tfrac12\,R_{\mathrm{axf}}(\vec e_a),\qquad a=x,y,z .
 $$
-<strong>These six are not generators of the model.</strong> They are the six planes of $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen with rank two, and they add no direction to it. <strong>They are printed first because they are the input of Part II</strong>: the raw arrays $\ell_a,r_a$ are twice them, and the pair resolution of §<em>Step 3</em> is written in terms of them. <strong>What they are, and what they are not, is settled in §<em>The Fifteen, Counted</em>.</strong></p>
+These six are not generators of the model. They are the six planes of $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen with rank two, and they add no direction to it. They are printed first because they are the input of Part II: the raw arrays $\ell_a,r_a$ are twice them, and the pair resolution of §<em>Step 3</em> is written in terms of them. What they are, and what they are not, is settled in §<em>The Fifteen, Counted</em>.</p>
 <p><strong>The three left arrays.</strong> Each is a signed permutation, read by columns: the $j$-th column is $\vec e_a e_j$.</p>
 <p>$$
 \ell_x:=L_{\mathrm{axf}}(\vec e_x)=\begin{pmatrix}0 &amp; -1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \\ 0 &amp; 0 &amp; 1 &amp; 0\end{pmatrix}
@@ -119,18 +119,18 @@ $$</p>
 <p>$$
 r_z:=R_{\mathrm{axf}}(\vec e_z)=\begin{pmatrix}0 &amp; 0 &amp; 0 &amp; -1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0\end{pmatrix}
 $$</p>
-<p><strong>The one structural fact about the six, and it is visible in the two arrays of the same direction.</strong> $\ell_x$ and $r_x$ are the same signed permutation and differ only in the signs of the second plane. Both send $e_t\mapsto\vec e_x$ and $\vec e_x\mapsto-e_t$; both send the pair $\{\vec e_y,\vec e_z\}$ to itself; <strong>the block $\{t,x\}$ is identical and the block $\{y,z\}$ is opposite</strong>. The same holds for $y$ and $z$ with the complement cycled. <strong>That single fact is the reason a sum can isolate a plane</strong>, and Part II Step 3 is nothing but that fact used six times.</p>
-<p><strong>The properties inherited from the algebra.</strong>
+<p>The one structural fact about the six, and it is visible in the two arrays of the same direction. $\ell_x$ and $r_x$ are the same signed permutation and differ only in the signs of the second plane. Both send $e_t\mapsto\vec e_x$ and $\vec e_x\mapsto-e_t$; both send the pair $\{\vec e_y,\vec e_z\}$ to itself; the block $\{t,x\}$ is identical and the block $\{y,z\}$ is opposite. The same holds for $y$ and $z$ with the complement cycled. That single fact is the reason a sum can isolate a plane, and Part II Step 3 is nothing but that fact used six times.</p>
+<p>The properties inherited from the algebra.
 $$
 \ell_a^{2}=r_a^{2}=-\mathrm I_4,\qquad \ell_x\ell_y=\ell_z,\qquad r_xr_y=-r_z,\qquad \ell_a r_b=r_b\ell_a .
 $$
-<strong>The first is $\vec e_a^2=-1$; the second says left multiplication is a homomorphism; the third says right multiplication is an anti-homomorphism</strong>, $R_AR_B=R_{BA}$; <strong>the fourth is associativity</strong>, $(\vec e_a\tilde X)\vec e_b=\vec e_a(\tilde X\vec e_b)$, and it will be the reason the two triples commute.</p>
-<p><strong>The model's six, at their own normalisation.</strong> One direction printed left next to right, so that the two signs of the second plane stand in one picture.</p>
+The first is $\vec e_a^2=-1$; the second says left multiplication is a homomorphism; the third says right multiplication is an anti-homomorphism, $R_AR_B=R_{BA}$; <strong>the fourth is associativity</strong>, $(\vec e_a\tilde X)\vec e_b=\vec e_a(\tilde X\vec e_b)$, and it will be the reason the two triples commute.</p>
+<p>The model's six, at their own normalisation. One direction printed left next to right, so that the two signs of the second plane stand in one picture.</p>
 <p>$$
 T_{L,x}=\tfrac12\ell_x=\begin{pmatrix}0 &amp; -\tfrac12 &amp; 0 &amp; 0 \\ \tfrac12 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -\tfrac12 \\ 0 &amp; 0 &amp; \tfrac12 &amp; 0\end{pmatrix},\qquad
 T_{R,x}=\tfrac12 r_x=\begin{pmatrix}0 &amp; -\tfrac12 &amp; 0 &amp; 0 \\ \tfrac12 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; \tfrac12 \\ 0 &amp; 0 &amp; -\tfrac12 &amp; 0\end{pmatrix}
 $$</p>
-<p><strong>The same pattern, for the six, with the entries and not the displays.</strong></p>
+<p>The same pattern, for the six, with the entries and not the displays.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -158,8 +158,8 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Read the table as row then column, and read the two blocks as two planes.</strong> $T_{L,a}$ sends $e_t\mapsto\tfrac12 e_a$ and $e_a\mapsto-\tfrac12 e_t$, so it turns the plane $\{t,a\}$; and it sends $e_b\mapsto\tfrac12 e_c$ and $e_c\mapsto-\tfrac12 e_b$, so it turns the plane $\{b,c\}$. <strong>Two planes, four cells, one array.</strong> $T_{R,a}$ agrees on the first plane and reverses on the second. The entries are the same six numbers in both rows, and the difference is two signs.</p>
-<p><strong>Why the half, in one line.</strong> The raw arrays close with $2$ in the structure constants,
+<p>Read the table as row then column, and read the two blocks as two planes. $T_{L,a}$ sends $e_t\mapsto\tfrac12 e_a$ and $e_a\mapsto-\tfrac12 e_t$, so it turns the plane $\{t,a\}$; and it sends $e_b\mapsto\tfrac12 e_c$ and $e_c\mapsto-\tfrac12 e_b$, so it turns the plane $\{b,c\}$. <strong>Two planes, four cells, one array.</strong> $T_{R,a}$ agrees on the first plane and reverses on the second. The entries are the same six numbers in both rows, and the difference is two signs.</p>
+<p>Why the half, in one line. The raw arrays close with $2$ in the structure constants,
 $$
 [\ell_a,\ell_b]=2\epsilon_{abc}\,\ell_c ,
 $$
@@ -167,30 +167,30 @@ so
 $$
 [T_{L,a},T_{L,b}]=\epsilon_{abc}\,T_{L,c}
 $$
-with no constant left over. <strong>The half is the number that removes the $2$, and it is the only number in the definition of the six.</strong></p>
-<p><strong>The three brackets, all exact.</strong>
+with no constant left over. The half is the number that removes the $2$, and it is the only number in the definition of the six.</p>
+<p>The three brackets, all exact.
 $$
 [T_{L,a},T_{L,b}]=\epsilon_{abc}T_{L,c},\qquad
 [T_{R,a},T_{R,b}]=-\epsilon_{abc}T_{R,c},\qquad
 [T_{L,a},T_{R,b}]=0 .
 $$
-<strong>The minus in the second is the anti-homomorphism of the properties display above</strong>, and it is a sign inside the triple, not a different algebra: $\{-T_{R,a}\}$ closes with $+\epsilon_{abc}$. <strong>The third line is the one that matters for the model.</strong> Two triples that commute span $\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, a six-dimensional real subalgebra of $\mathfrak{su}(4)$. <strong>It is not the model's weak pair.</strong> The weak factors arrive with the doublet index at the restructuring, and no generator of them is among the fifteen.</p>
-<p><strong>The six halves split $\mathfrak{so}(4)$ into its self-dual and anti-self-dual parts, and the star says which is which.</strong> Read an array as the two-form $\omega=\tfrac12\sum_{j,k}\varepsilon_{j}\varepsilon_{k}\omega_{jk}\,dx_{j}\wedge dx_{k}$ with $\omega_{jk}=M_{jk}$, and fix the star by
+The minus in the second is the anti-homomorphism of the properties display above, and it is a sign inside the triple, not a different algebra: $\{-T_{R,a}\}$ closes with $+\epsilon_{abc}$. The third line is the one that matters for the model. Two triples that commute span $\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, a six-dimensional real subalgebra of $\mathfrak{su}(4)$. It is not the model's weak pair. The weak factors arrive with the doublet index at the restructuring, and no generator of them is among the fifteen.</p>
+<p>The six halves split $\mathfrak{so}(4)$ into its self-dual and anti-self-dual parts, and the star says which is which. Read an array as the two-form $\omega=\tfrac12\sum_{j,k}\varepsilon_{j}\varepsilon_{k}\omega_{jk}\,dx_{j}\wedge dx_{k}$ with $\omega_{jk}=M_{jk}$, and fix the star by
 $$
 \star(dt\wedge dx)=dy\wedge dz,\qquad \star(dt\wedge dy)=dz\wedge dx,\qquad \star(dt\wedge dz)=dx\wedge dy .
 $$
-<strong>The star here is the star of $\mathbb{R}^4$ with the Euclidean metric, the four signs all plus</strong>, which is the metric of the frame and the one the Rotors article uses; on two-forms it satisfies $\star^2=+1$, so its eigenvalues are $\pm1$ and the split below is a split into eigenspaces. <strong>With the Minkowski star the same computation would give $\star^2=-1$ and eigenvalues $\pm i$, and the self-dual statement would be false as written</strong> — the definiteness is what is being used.</p>
+The star here is the star of $\mathbb{R}^4$ with the Euclidean metric, the four signs all plus, which is the metric of the frame and the one the Rotors article uses; on two-forms it satisfies $\star^2=+1$, so its eigenvalues are $\pm1$ and the split below is a split into eigenspaces. With the Minkowski star the same computation would give $\star^2=-1$ and eigenvalues $\pm i$, and the self-dual statement would be false as written — the definiteness is what is being used.</p>
 <p>Then, for every one of the six,
 $$
 \star\,\omega(T_{L,a})=+\omega(T_{L,a}),\qquad \star\,\omega(T_{R,a})=-\omega(T_{R,a}),
 $$
-six checks and six hits. <strong>So the left triple spans the self-dual three-space of $\Lambda^{2}\mathbb{R}^{4}$, the right triple the anti-self-dual one, and $\mathfrak{so}(4)=\mathfrak{su}(2)_{+}\oplus\mathfrak{su}(2)_{-}$ is this display read as a statement about algebras.</strong> For $a=x$ the coefficients are $\omega_{tx}=\omega_{yz}=-\tfrac12$ on the left and $\omega_{tx}=-\tfrac12$, $\omega_{yz}=+\tfrac12$ on the right: the same number on the plane $\{t,x\}$ and opposite numbers on $\{y,z\}$. <strong>The same split is visible in the three brackets of §<em>Part I</em> with no star at all</strong>: the left triple closes with $+\epsilon_{abc}$ and the right with $-\epsilon_{abc}$, and that sign is what distinguishes the two eigenspaces.</p>
-<p><strong>The properties of the six, in one line each.</strong> Anti-Hermitian, because they are real and antisymmetric. Traceless. $\operatorname{tr}(X^{\dagger}X)=1$. Spectrum $\pm\tfrac i2$, each twice. Four cells. <strong>No array of the six is one cell wide</strong>, and that is already the reason the fifteen are built in pairs.</p>
-<p><strong>The doublet reading, three sentences, and then dropped.</strong> The same abstract generator also acts on a two-row doublet, where it is $\tfrac i2$ times a $2\times2$ array of Pauli type. <strong>That array belongs to the copy index of the sixteen and not to the quartet</strong>, so it is a different carrier and a different array, and it is not printed here. What is printed here is the carrier's reading, which is the one the two-sided action supplies — <strong>and it is the reading that shows the six sitting inside the fifteen rather than beside it.</strong></p>
+six checks and six hits. So the left triple spans the self-dual three-space of $\Lambda^{2}\mathbb{R}^{4}$, the right triple the anti-self-dual one, and $\mathfrak{so}(4)=\mathfrak{su}(2)_{+}\oplus\mathfrak{su}(2)_{-}$ is this display read as a statement about algebras. For $a=x$ the coefficients are $\omega_{tx}=\omega_{yz}=-\tfrac12$ on the left and $\omega_{tx}=-\tfrac12$, $\omega_{yz}=+\tfrac12$ on the right: the same number on the plane $\{t,x\}$ and opposite numbers on $\{y,z\}$. The same split is visible in the three brackets of §<em>Part I</em> with no star at all: the left triple closes with $+\epsilon_{abc}$ and the right with $-\epsilon_{abc}$, and that sign is what distinguishes the two eigenspaces.</p>
+<p>The properties of the six, in one line each. Anti-Hermitian, because they are real and antisymmetric. Traceless. $\operatorname{tr}(X^{\dagger}X)=1$. Spectrum $\pm\tfrac i2$, each twice. Four cells. No array of the six is one cell wide, and that is already the reason the fifteen are built in pairs.</p>
+<p>The doublet reading, three sentences, and then dropped. The same abstract generator also acts on a two-row doublet, where it is $\tfrac i2$ times a $2\times2$ array of Pauli type. That array belongs to the copy index of the sixteen and not to the quartet, so it is a different carrier and a different array, and it is not printed here. What is printed here is the carrier's reading, which is the one the two-sided action supplies — and it is the reading that shows the six sitting inside the fifteen rather than beside it.</p>
 <h2 id="part-ii-the-fifteen-of-math100-in-three-steps">Part II. The Fifteen of $\mathfrak{su}(4)$ in Three Steps</h2>
-<p><strong>The construction is the one of <a href="../articles_internal/structures/structure-SU4-basis-construction.html">Building the Two Bases of $\mathfrak{su}(4)$ from the Axis-Free Left and Right Matrices</a>, and it has three steps.</strong> Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. <strong>Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array.</strong> The choice is not arbitrary even so: §<em>The Unique Property of the Physics Base</em> of that article proves the pair resolution is the only basis of the fifteen that a diagonal adjoint $M^2$ admits, with "one plane", "eigenline of the pair" and "diagonal mass matrix" three names for one condition.</p>
+<p>The construction is the one of <a href="../articles_internal/structures/structure-SU4-basis-construction.html">Building the Two Bases of $\mathfrak{su}(4)$ from the Axis-Free Left and Right Matrices</a>, and it has three steps. Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array. The choice is not arbitrary even so: §<em>The Unique Property of the Physics Base</em> of that article proves the pair resolution is the only basis of the fifteen that a diagonal adjoint $M^2$ admits, with "one plane", "eigenline of the pair" and "diagonal mass matrix" three names for one condition.</p>
 <h3 id="step-1-eight-arrays-two-of-them-the-identity">Step 1. Eight Arrays, Two of Them the Identity</h3>
-<p><strong>Both families are linear in the algebra element</strong>, so the array of a general element is a combination of four arrays per side, and the eight
+<p>Both families are linear in the algebra element, so the array of a general element is a combination of four arrays per side, and the eight
 $$
 L_{\mathrm{axf}}(e_\mu),\quad R_{\mathrm{axf}}(e_\nu),\qquad \mu,\nu\in\{t,x,y,z\},
 $$
@@ -198,10 +198,10 @@ are the whole input. <strong>Six are distinct and two coincide</strong>, because
 $$
 L_{\mathrm{axf}}(e_t)=R_{\mathrm{axf}}(e_t)=\mathrm I_4 .
 $$
-<strong>The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §<em>Part I</em>.</strong> Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\mu t}$. <strong>$\mathrm I_4$ is the degenerate member of the same family</strong>, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.</p>
-<p><strong>Nothing here is a frame chosen for the occasion.</strong> The eight arrays are the multiplication table of the algebra read twice, once from each side. <strong>A reader who wants to know where $\ell_x$ comes from is answered by four words: left multiplication by $\vec e_x$.</strong></p>
+The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §<em>Part I</em>. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\mu t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.</p>
+<p>Nothing here is a frame chosen for the occasion. The eight arrays are the multiplication table of the algebra read twice, once from each side. A reader who wants to know where $\ell_x$ comes from is answered by four words: left multiplication by $\vec e_x$.</p>
 <h3 id="step-2-the-sixteen-words-minus-one-times-math111">Step 2. The Sixteen Words, Minus One, Times $i$</h3>
-<p><strong>The definition of a word.</strong> A product of one left array with one right array:
+<p>The definition of a word. A product of one left array with one right array:
 $$
 W_{\mu\nu}:=L_{\mathrm{axf}}(e_\mu)\,R_{\mathrm{axf}}(e_\nu).
 $$
@@ -209,12 +209,12 @@ $$
 $$
 \operatorname{tr}\bigl(W_{\mu\nu}^{\mathsf T}W_{\mu'\nu'}\bigr)=4\,\delta_{\mu\mu'}\delta_{\nu\nu'} .
 $$
-<strong>Both checks are recomputed here: $256$ pairs, $256$ hits.</strong></p>
-<p><strong>The six with one scalar index are the raw arrays again</strong>, $W_{ta}=r_a$ and $W_{at}=\ell_a$, and they are real antisymmetric, so they are anti-Hermitian as they stand. <strong>The nine with both indices vector are real symmetric</strong>, so they need the factor $i$ and nothing else:
+Both checks are recomputed here: $256$ pairs, $256$ hits.</p>
+<p>The six with one scalar index are the raw arrays again, $W_{ta}=r_a$ and $W_{at}=\ell_a$, and they are real antisymmetric, so they are anti-Hermitian as they stand. The nine with both indices vector are real symmetric, so they need the factor $i$ and nothing else:
 $$
 iN_{jk}:=i\,W_{jk}=i\,\ell_jr_k,\qquad j,k=x,y,z .
 $$</p>
-<p><strong>The nine, one to a display.</strong></p>
+<p>The nine, one to a display.</p>
 <p>$$
 iN_{xx}=\begin{pmatrix}-i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -i &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; i &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; i\end{pmatrix}
 $$</p>
@@ -242,18 +242,18 @@ $$</p>
 <p>$$
 iN_{zz}=\begin{pmatrix}-i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; i &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; i &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -i\end{pmatrix}
 $$</p>
-<p><strong>Why the factor $i$ is forced and not chosen.</strong> Every generator of $\mathfrak{su}(4)$ is anti-Hermitian. A real antisymmetric array is anti-Hermitian already; a real symmetric one is Hermitian and must be multiplied by $i$. <strong>The split $6+9$ is the count of scalar indices, and the $i$ is the sign of the nine.</strong></p>
-<p><strong>Deleting the trace is deleting one word, and that is why the count is $15$.</strong> Exactly one of the sixteen has a trace, namely $W_{tt}=\mathrm I_4$, the product of the two scalar units. <strong>So "remove the trace" is not an operation on a sum: it is the deletion of a single word</strong>, and $16-1=15$ is a count of index pairs. The same fifteen is the number of cells of the $4\times4$ grid with the corner dropped.</p>
-<p><strong>The fifteen as they stand are a basis of the corpus, the maths base.</strong> Nothing is added, halved or rescaled: six raw arrays and nine products times $i$. Its trace form is inherited from the words, $\operatorname{tr}(G^{\dagger}G)=4$ on each.</p>
-<p><strong>What the maths base spends.</strong> A word moves four cells, $\ell_x$ moves the pairs $(t,x)$ and $(y,z)$. <strong>Taking the words whole therefore means that no generator of this basis is one cell wide</strong>, and a reader looking for a single particle finds two planes in one array. That is the whole of the choice Step 3 makes.</p>
+<p>Why the factor $i$ is forced and not chosen. Every generator of $\mathfrak{su}(4)$ is anti-Hermitian. A real antisymmetric array is anti-Hermitian already; a real symmetric one is Hermitian and must be multiplied by $i$. The split $6+9$ is the count of scalar indices, and the $i$ is the sign of the nine.</p>
+<p>Deleting the trace is deleting one word, and that is why the count is $15$. Exactly one of the sixteen has a trace, namely $W_{tt}=\mathrm I_4$, the product of the two scalar units. So "remove the trace" is not an operation on a sum: it is the deletion of a single word, and $16-1=15$ is a count of index pairs. The same fifteen is the number of cells of the $4\times4$ grid with the corner dropped.</p>
+<p>The fifteen as they stand are a basis of the corpus, the maths base. Nothing is added, halved or rescaled: six raw arrays and nine products times $i$. Its trace form is inherited from the words, $\operatorname{tr}(G^{\dagger}G)=4$ on each.</p>
+<p>What the maths base spends. A word moves four cells, $\ell_x$ moves the pairs $(t,x)$ and $(y,z)$. Taking the words whole therefore means that no generator of this basis is one cell wide, and a reader looking for a single particle finds two planes in one array. That is the whole of the choice Step 3 makes.</p>
 <h3 id="step-3-the-six-pairs-sum-and-difference">Step 3. The Six Pairs, Sum and Difference</h3>
-<p><strong>One operation, applied to pairs of words.</strong> For each of the six unordered index pairs $\{\mu,\nu\}$ replace the two words of the pair by their half-sum and half-difference:
+<p>One operation, applied to pairs of words. For each of the six unordered index pairs $\{\mu,\nu\}$ replace the two words of the pair by their half-sum and half-difference:
 $$
 P_{+,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}+W_{\nu\mu}\bigr),\qquad
 P_{-,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}-W_{\nu\mu}\bigr).
 $$
-<strong>Why it works is the structural fact of §<em>Part I</em>, used six times.</strong> The two words of a pair are the same signed permutation and differ only in the signs of one of the two planes they move. <strong>So the sum keeps the plane on which they agree, the difference keeps the plane on which they disagree, and both results are supported on a single plane.</strong> Two four-cell words give two two-cell arrays.</p>
-<p><strong>The six pairs and their twelve outputs.</strong> The sign of a half-difference is the orientation sign of the four indices $(\mu,\nu,\mu',\nu')$ against $(t,x,y,z)$, with $\{\mu',\nu'\}$ the complementary pair written in ascending order.</p>
+Why it works is the structural fact of §<em>Part I</em>, used six times. The two words of a pair are the same signed permutation and differ only in the signs of one of the two planes they move. So the sum keeps the plane on which they agree, the difference keeps the plane on which they disagree, and both results are supported on a single plane. Two four-cell words give two two-cell arrays.</p>
+<p>The six pairs and their twelve outputs. The sign of a half-difference is the orientation sign of the four indices $(\mu,\nu,\mu',\nu')$ against $(t,x,y,z)$, with $\{\mu',\nu'\}$ the complementary pair written in ascending order.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -302,15 +302,15 @@ $$
 </tr>
 </tbody>
 </table></div>
-<p><strong>Read the third column as one sentence.</strong> The half-sum is always <strong>minus</strong> the array on the pair's own two indices; the half-difference is <strong>plus or minus</strong> the array on the complementary pair. <strong>Take the pair $\{t,a\}$: the agreement is the plane $\{t,a\}$, which is a leptoquark plane, and the disagreement is the plane $\{b,c\}$, which is a spatial plane.</strong> Take the pair $\{b,c\}$: the agreement is the real spatial array $-S_{bc}$ and the disagreement is the real leptoquark array $\pm S_{ta}$.</p>
-<p><strong>Six of the twelve outputs are generators as they stand and six are not.</strong> The three outputs on a pair $\{t,a\}$ are real antisymmetric, $A_{ta}$ and $A_{bc}$, which is $\mathfrak{su}(4)$ already; the three outputs on a pair $\{b,c\}$ are real symmetric, $S_{bc}$ and $S_{ta}$, and they take the factor $i$ of Step 2 like the other symmetric words. <strong>That is why the displays below write $iS_{jk}$ and not $S_{jk}$, and it is the same rule as before, not a second one.</strong></p>
-<p><strong>The identity behind the table, in one line.</strong> For $\{a,b,c\}=\{x,y,z\}$ cyclic, with $A_{bc}$ written on the complement in that same cyclic order,
+<p>Read the third column as one sentence. The half-sum is always <strong>minus</strong> the array on the pair's own two indices; the half-difference is <strong>plus or minus</strong> the array on the complementary pair. Take the pair $\{t,a\}$: the agreement is the plane $\{t,a\}$, which is a leptoquark plane, and the disagreement is the plane $\{b,c\}$, which is a spatial plane. Take the pair $\{b,c\}$: the agreement is the real spatial array $-S_{bc}$ and the disagreement is the real leptoquark array $\pm S_{ta}$.</p>
+<p>Six of the twelve outputs are generators as they stand and six are not. The three outputs on a pair $\{t,a\}$ are real antisymmetric, $A_{ta}$ and $A_{bc}$, which is $\mathfrak{su}(4)$ already; the three outputs on a pair $\{b,c\}$ are real symmetric, $S_{bc}$ and $S_{ta}$, and they take the factor $i$ of Step 2 like the other symmetric words. That is why the displays below write $iS_{jk}$ and not $S_{jk}$, and it is the same rule as before, not a second one.</p>
+<p>The identity behind the table, in one line. For $\{a,b,c\}=\{x,y,z\}$ cyclic, with $A_{bc}$ written on the complement in that same cyclic order,
 $$
 A_{ta}=-\tfrac12\bigl(W_{ta}+W_{at}\bigr),\qquad
 A_{bc}=+\tfrac12\bigl(W_{ta}-W_{at}\bigr),
 $$
-<strong>and this is the sentence the model is built on</strong>: the leptoquark plane is where left and right multiplication agree, and the spatial plane is where they disagree. <strong>The half is what makes these two lines integral.</strong></p>
-<p><strong>The six mixed planes, three displays.</strong> $A_{jk}=E_{jk}-E_{kj}$ and $iS_{jk}=i(E_{jk}+E_{kj})$.</p>
+and this is the sentence the model is built on: the leptoquark plane is where left and right multiplication agree, and the spatial plane is where they disagree. The half is what makes these two lines integral.</p>
+<p>The six mixed planes, three displays. $A_{jk}=E_{jk}-E_{kj}$ and $iS_{jk}=i(E_{jk}+E_{kj})$.</p>
 <p>$$
 A_{tx}=\begin{pmatrix}0 &amp; 1 &amp; 0 &amp; 0 \\ -1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0\end{pmatrix},\qquad iS_{tx}=\begin{pmatrix}0 &amp; i &amp; 0 &amp; 0 \\ i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0\end{pmatrix}
 $$</p>
@@ -320,7 +320,7 @@ $$</p>
 <p>$$
 A_{tz}=\begin{pmatrix}0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ -1 &amp; 0 &amp; 0 &amp; 0\end{pmatrix},\qquad iS_{tz}=\begin{pmatrix}0 &amp; 0 &amp; 0 &amp; i \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ i &amp; 0 &amp; 0 &amp; 0\end{pmatrix}
 $$</p>
-<p><strong>The six spatial arrays, three displays.</strong></p>
+<p>The six spatial arrays, three displays.</p>
 <p>$$
 A_{xy}=\begin{pmatrix}0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0\end{pmatrix},\qquad iS_{xy}=\begin{pmatrix}0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; i &amp; 0 \\ 0 &amp; i &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0\end{pmatrix}
 $$</p>
@@ -330,32 +330,32 @@ $$</p>
 <p>$$
 A_{yz}=\begin{pmatrix}0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; -1 &amp; 0\end{pmatrix},\qquad iS_{yz}=\begin{pmatrix}0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; i \\ 0 &amp; 0 &amp; i &amp; 0\end{pmatrix}
 $$</p>
-<p><strong>And the three diagonals, which the same rule produces.</strong> The diagonal takes the two words of the pair $\{t,j\}$ and their half difference, in the three words $W_{tt}$, $W_{jj}$, and <strong>all three carry the factor $i$ of the nine</strong>:
+<p>And the three diagonals, which the same rule produces. The diagonal takes the two words of the pair $\{t,j\}$ and their half difference, in the three words $W_{tt}$, $W_{jj}$, and all three carry the factor $i$ of the nine:
 $$
 M_j=\tfrac12\bigl(W_{tt}-W_{jj}\bigr),\qquad G_j=iM_j,\qquad j=x,y,z .
 $$
 $$
 iM_x=\begin{pmatrix}-i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; i &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0\end{pmatrix},\qquad iM_y=\begin{pmatrix}-i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; i &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0\end{pmatrix},\qquad iM_z=\begin{pmatrix}-i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; i\end{pmatrix}
 $$</p>
-<p><strong>The three are the frame, and the trace direction is their sum and not a fourth member.</strong>
+<p>The three are the frame, and the trace direction is their sum and not a fourth member.
 $$
 iM_x+iM_y+iM_z=iD=\begin{pmatrix}-3i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; i &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; i &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; i\end{pmatrix}
 $$
-<strong>The permutation of $x,y,z$ permutes the three of them</strong>, because $W_{tt}$ is common to all three and each carries only its own $W_{jj}$; the sum, being fixed, is the direction the breaking singles out. <a href="the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame</a> takes this apart, including why $\mathfrak{su}(3)$ cannot do the same.</p>
-<p><strong>The factor $i$ on the diagonals is the factor the nine planes carry, and a construction that drops it produces a real Hermitian array that is not in $\mathfrak{su}(4)$.</strong> Written without the $i$, $M_j=E_{jj}-E_{tt}$ is a real diagonal with entries $\pm1$ and $0$, and $D=\sum_jM_j$ is the real diagonal $\operatorname{diag}(-3,1,1,1)$; <strong>the generators are $iM_j$, the generator of the trace direction is $iD$, and $D$ is the array that carries $B-L$</strong>, with $B-L=\tfrac13D$ on $\mathbf4$.</p>
-<p><strong>The broken-phase names are combinations of the frame, and the two relations are the whole change of label.</strong>
+The permutation of $x,y,z$ permutes the three of them, because $W_{tt}$ is common to all three and each carries only its own $W_{jj}$; the sum, being fixed, is the direction the breaking singles out. <a href="the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame</a> takes this apart, including why $\mathfrak{su}(3)$ cannot do the same.</p>
+<p>The factor $i$ on the diagonals is the factor the nine planes carry, and a construction that drops it produces a real Hermitian array that is not in $\mathfrak{su}(4)$. Written without the $i$, $M_j=E_{jj}-E_{tt}$ is a real diagonal with entries $\pm1$ and $0$, and $D=\sum_jM_j$ is the real diagonal $\operatorname{diag}(-3,1,1,1)$; the generators are $iM_j$, the generator of the trace direction is $iD$, and $D$ is the array that carries $B-L$, with $B-L=\tfrac13D$ on $\mathbf4$.</p>
+<p>The broken-phase names are combinations of the frame, and the two relations are the whole change of label.
 $$
 d_2=\tfrac i2\bigl(M_x-M_y\bigr),\qquad d_3=\tfrac i2\bigl(M_y-M_z\bigr),
 $$
 so the two spatial diagonals $T_{c,3}$, $T_{c,8}$ are the two differences and $B'$ is the sum, exactly as before; what changes is that the frame does not put $iD$ in the list.</p>
-<p><strong>One array worked from end to end, because the mechanism is worth seeing once.</strong>
+<p>One array worked from end to end, because the mechanism is worth seeing once.
 $$
 \tfrac12\bigl(W_{tx}+W_{xt}\bigr)=\tfrac12\left[\begin{pmatrix}0 &amp; -1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; -1 &amp; 0\end{pmatrix}+\begin{pmatrix}0 &amp; -1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \\ 0 &amp; 0 &amp; 1 &amp; 0\end{pmatrix}\right]=\begin{pmatrix}0 &amp; -1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0\end{pmatrix}=-A_{tx}
 $$
-<strong>The two words of the pair agree on the plane $\{t,x\}$ and disagree on $\{y,z\}$; the sum kills the disagreement; the survivor is one leptoquark plane.</strong> The first display of the strong group does the same on the imaginary side: $iS_{tz}=i\tfrac12(W_{xy}-W_{yx})$ keeps $\{t,z\}$.</p>
-<p><strong>The count.</strong> Six pairs give twelve arrays, the three diagonal words give three, $12+3=15$. <strong>The arithmetic of the construction is the arithmetic of the grid</strong>: twelve off-diagonal planes and three diagonal arrays.</p>
+The two words of the pair agree on the plane $\{t,x\}$ and disagree on $\{y,z\}$; the sum kills the disagreement; the survivor is one leptoquark plane. The first display of the strong group does the same on the imaginary side: $iS_{tz}=i\tfrac12(W_{xy}-W_{yx})$ keeps $\{t,z\}$.</p>
+<p><strong>The count.</strong> Six pairs give twelve arrays, the three diagonal words give three, $12+3=15$. The arithmetic of the construction is the arithmetic of the grid: twelve off-diagonal planes and three diagonal arrays.</p>
 <h3 id="the-fifteen-counted">The Fifteen, Counted</h3>
-<p><strong>The six halves are sums and differences of the fifteen, and the coefficients are integers after the halving.</strong>
+<p>The six halves are sums and differences of the fifteen, and the coefficients are integers after the halving.
 $$
 A_{ta}=-\bigl(T_{L,a}+T_{R,a}\bigr),\qquad
 A_{bc}=-\epsilon_{abc}\bigl(T_{L,a}-T_{R,a}\bigr),
@@ -365,13 +365,13 @@ $$
 T_{L,a}=-\tfrac12\bigl(A_{ta}+\epsilon_{abc}A_{bc}\bigr),\qquad
 T_{R,a}=-\tfrac12\bigl(A_{ta}-\epsilon_{abc}A_{bc}\bigr).
 $$
-<strong>The $\epsilon$ is a convention and not a sign of the algebra.</strong> $A_{bc}$ is written with $b&lt;c$ throughout, and $\epsilon_{abc}=+1$ when $(a,b,c)$ is a cyclic order of $(x,y,z)$. For $a=x$ and $a=z$ the cyclic pair is already ascending, so the second line reads with a minus; for $a=y$ the cyclic pair is $(z,x)$ and the ascending one is $(x,z)$, so the same array carries the opposite sign. <strong>Write the pairs in cyclic order and $\epsilon=+1$ everywhere; write them with $b&lt;c$ and $\epsilon$ is the price.</strong></p>
-<p><strong>Check one, in four cells.</strong> The two halves agree on the $\{t,a\}$ block, so their sum keeps it doubled and its half is the leptoquark plane; they differ on the $\{b,c\}$ block, so their difference keeps it doubled and its half is the spatial plane. <strong>The half in the definition of $T$ is exactly what makes those two lines integral.</strong></p>
-<p><strong>Fifteen generators, six halves.</strong> The six relations are independent, so the six add no direction: the rank over $\mathbb{Q}(i)$ — equivalently over $\mathbb{R}$, the entries being Gaussian integers — is fifteen with them and fifteen without them, and each of the six is distinct from the fifteen. <strong>Both statements are needed and neither is a defect</strong>: one array per generator, and six arrays that are two-term sums of the other fifteen.</p>
-<p><strong>The normalisation, said once.</strong> The fifteen are Gaussian-integer arrays, every entry in $\{0,\pm1,\pm i\}$, with $\operatorname{tr}(X^{\dagger}X)=2$ on all fifteen. <strong>The entry $-3$ survives only in the sum</strong>, $D=M_x+M_y+M_z$, which is not a generator of the list, and its norm $|D|^{2}=12$ is the norm of that sum and not of any member. The six are real half-integer arrays, entries in $\{0,\pm\tfrac12\}$, with $1$. <strong>No display mixes them</strong>, and every relation above holds with the halves as written.</p>
+The $\epsilon$ is a convention and not a sign of the algebra. $A_{bc}$ is written with $b&lt;c$ throughout, and $\epsilon_{abc}=+1$ when $(a,b,c)$ is a cyclic order of $(x,y,z)$. For $a=x$ and $a=z$ the cyclic pair is already ascending, so the second line reads with a minus; for $a=y$ the cyclic pair is $(z,x)$ and the ascending one is $(x,z)$, so the same array carries the opposite sign. Write the pairs in cyclic order and $\epsilon=+1$ everywhere; write them with $b&lt;c$ and $\epsilon$ is the price.</p>
+<p>Check one, in four cells. The two halves agree on the $\{t,a\}$ block, so their sum keeps it doubled and its half is the leptoquark plane; they differ on the $\{b,c\}$ block, so their difference keeps it doubled and its half is the spatial plane. The half in the definition of $T$ is exactly what makes those two lines integral.</p>
+<p><strong>Fifteen generators, six halves.</strong> The six relations are independent, so the six add no direction: the rank over $\mathbb{Q}(i)$ — equivalently over $\mathbb{R}$, the entries being Gaussian integers — is fifteen with them and fifteen without them, and each of the six is distinct from the fifteen. Both statements are needed and neither is a defect: one array per generator, and six arrays that are two-term sums of the other fifteen.</p>
+<p><strong>The normalisation, said once.</strong> The fifteen are Gaussian-integer arrays, every entry in $\{0,\pm1,\pm i\}$, with $\operatorname{tr}(X^{\dagger}X)=2$ on all fifteen. The entry $-3$ survives only in the sum, $D=M_x+M_y+M_z$, which is not a generator of the list, and its norm $|D|^{2}=12$ is the norm of that sum and not of any member. The six are real half-integer arrays, entries in $\{0,\pm\tfrac12\}$, with $1$. <strong>No display mixes them</strong>, and every relation above holds with the halves as written.</p>
 <h2 id="part-iii-the-properties-of-the-fifteen-and-the-boson-in-each">Part III. The Properties of the Fifteen, and the Boson in Each</h2>
 <h3 id="one-table-of-properties">One Table of Properties</h3>
-<p><strong>Six families, and every numeric entry in the table is recomputed in §<em>The Checks</em>.</strong></p>
+<p>Six families, and every numeric entry in the table is recomputed in §<em>The Checks</em>.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -441,28 +441,28 @@ $$
 </tr>
 </tbody>
 </table></div>
-<p><strong>The table has two behaviours, not six.</strong> A real array has a real orthogonal exponential, so it turns planes and fixes the rest; an imaginary one has a complex exponential, so it does not preserve the real quartet. <strong>That is the $6+9$ split read at the level of the group, and it is the reason the fifteen are not fifteen rotations of one kind.</strong></p>
+<p>The table has two behaviours, not six. A real array has a real orthogonal exponential, so it turns planes and fixes the rest; an imaginary one has a complex exponential, so it does not preserve the real quartet. That is the $6+9$ split read at the level of the group, and it is the reason the fifteen are not fifteen rotations of one kind.</p>
 <p><strong>One exponential, exactly.</strong> For the real planes and the six arrays of $\mathfrak{so}(4)$ there is a closed form, and the two differ by the half:
 $$
 \exp\bigl(\theta A_{tx}\bigr)e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad
 \exp\bigl(\theta T_{L,x}\bigr)e_t=\cos\tfrac{\theta}{2}\,e_t+\sin\tfrac{\theta}{2}\,e_x .
 $$
-<strong>At $\theta=0.4$ the first gives $(0.921061,\,-0.389418,\,0,\,0)$</strong>, and $\exp(\theta A_{tx})$ fixes $e_y$ and $e_z$. <strong>The half-angle in the second is the half in the definition of $T_{L,x}$ and nothing else.</strong> $T_{L,x}$ turns both its planes by $\tfrac{\theta}{2}$ in the same sense; $T_{R,x}$ turns $\{t,x\}$ by $\tfrac{\theta}{2}$ and $\{y,z\}$ by $-\tfrac{\theta}{2}$.</p>
-<p><strong>The Gram, and the three entries that are not orthogonal.</strong> The fifteen are pairwise orthogonal in the trace form except the three of the frame,
+<strong>At $\theta=0.4$ the first gives $(0.921061,\,-0.389418,\,0,\,0)$</strong>, and $\exp(\theta A_{tx})$ fixes $e_y$ and $e_z$. The half-angle in the second is the half in the definition of $T_{L,x}$ and nothing else. $T_{L,x}$ turns both its planes by $\tfrac{\theta}{2}$ in the same sense; $T_{R,x}$ turns $\{t,x\}$ by $\tfrac{\theta}{2}$ and $\{y,z\}$ by $-\tfrac{\theta}{2}$.</p>
+<p>The Gram, and the three entries that are not orthogonal. The fifteen are pairwise orthogonal in the trace form except the three of the frame,
 $$
 \operatorname{tr}\bigl(M_jM_k\bigr)=2\delta_{jk}+\bigl(1-\delta_{jk}\bigr),\qquad \operatorname{tr}\bigl(t_jt_k\bigr)=\tfrac12\delta_{jk}+\tfrac14\bigl(1-\delta_{jk}\bigr),
 $$
-<strong>which is the array form of the statement that a basis on the spatial block is a choice and the algebra is not, and the price of choosing the symmetric one.</strong> The orthogonal frame is the same three directions rotated by an integer matrix,
+which is the array form of the statement that a basis on the spatial block is a choice and the algebra is not, and the price of choosing the symmetric one. The orthogonal frame is the same three directions rotated by an integer matrix,
 $$
 A_j=W_{jj}=\sum_kM_k-2M_j,\qquad \operatorname{tr}\bigl(A_jA_k\bigr)=4\delta_{jk},\qquad \operatorname{tr}\bigl(-\tfrac{A_j}{\sqrt8}\,,\,-\tfrac{A_k}{\sqrt8}\bigr)=\tfrac12\delta_{jk},
 $$
-<strong>so the trace form is diagonal on $A$ and sheared on $M$, and the passage from one to the other is $J-2\mathbb 1$, which is invertible.</strong> The six halves are not orthogonal to the fifteen, and cannot be: they are sums of them. Their overlap is exactly the two planes they are made of,
+so the trace form is diagonal on $A$ and sheared on $M$, and the passage from one to the other is $J-2\mathbb 1$, which is invertible. The six halves are not orthogonal to the fifteen, and cannot be: they are sums of them. Their overlap is exactly the two planes they are made of,
 $$
 \operatorname{tr}\bigl(T_{L,a}A_{ta}\bigr)=1,\qquad \operatorname{tr}\bigl(T_{L,a}A_{bc}\bigr)=\epsilon_{abc},
 $$
-with $\operatorname{tr}(T_{L,a}T_{L,b})=-\delta_{ab}$ and $\operatorname{tr}(T_{L,a}T_{R,b})=0$. <strong>The $\epsilon$ in the second is the same $\epsilon$ as above, and it is the orientation of the pair $(b,c)$ and not a sign of the algebra.</strong></p>
+with $\operatorname{tr}(T_{L,a}T_{L,b})=-\delta_{ab}$ and $\operatorname{tr}(T_{L,a}T_{R,b})=0$. The $\epsilon$ in the second is the same $\epsilon$ as above, and it is the orientation of the pair $(b,c)$ and not a sign of the algebra.</p>
 <h3 id="the-grid-and-the-boson-in-each-cell">The Grid, and the Boson in Each Cell</h3>
-<p><strong>The grid is $4\times4$, rows from and columns to, cell $(i,j)$ moving index $j$ into index $i$.</strong> Each cell carries a name; the pair of mirrored cells holds the two amplitudes of one plane, and therefore two particles.</p>
+<p>The grid is $4\times4$, rows from and columns to, cell $(i,j)$ moving index $j$ into index $i$. Each cell carries a name; the pair of mirrored cells holds the two amplitudes of one plane, and therefore two particles.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -475,28 +475,28 @@ with $\operatorname{tr}(T_{L,a}T_{L,b})=-\delta_{ab}$ and $\operatorname{tr}(T_{
 </thead>
 <tbody>
 <tr>
-<td><strong>$t$ lepton</strong></td>
+<td>$t$ lepton</td>
 <td>$B'$</td>
 <td>$\bar X_{r}$</td>
 <td>$\bar X_{g}$</td>
 <td>$\bar X_{b}$</td>
 </tr>
 <tr>
-<td><strong>$x$ red</strong></td>
+<td>$x$ red</td>
 <td>$X_{r}$</td>
 <td>$T_{c,3}$</td>
 <td>$g_{1}$</td>
 <td>$g_{4}$</td>
 </tr>
 <tr>
-<td><strong>$y$ green</strong></td>
+<td>$y$ green</td>
 <td>$X_{g}$</td>
 <td>$g_{2}$</td>
 <td>$T_{c,8}$</td>
 <td>$g_{6}$</td>
 </tr>
 <tr>
-<td><strong>$z$ blue</strong></td>
+<td>$z$ blue</td>
 <td>$X_{b}$</td>
 <td>$g_{5}$</td>
 <td>$g_{7}$</td>
@@ -504,7 +504,7 @@ with $\operatorname{tr}(T_{L,a}T_{L,b})=-\delta_{ab}$ and $\operatorname{tr}(T_{
 </tr>
 </tbody>
 </table></div>
-<p><strong>The blocks, and the count of each.</strong></p>
+<p>The blocks, and the count of each.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -553,13 +553,13 @@ with $\operatorname{tr}(T_{L,a}T_{L,b})=-\delta_{ab}$ and $\operatorname{tr}(T_{
 </tr>
 </tbody>
 </table></div>
-<p><strong>The two counts of the frame's decomposition.</strong>
+<p>The two counts of the frame's decomposition.
 $$
 \underbrace{6}_{\text{leptoquarks}}+\underbrace{8}_{\text{gluons}}+\underbrace{1}_{B-L}=15,
 \qquad
 \underbrace{6}_{\text{mixed cells}}+\underbrace{9}_{3\times3}+\underbrace{1}_{(t,t)}=16 .
 $$</p>
-<p><strong>One array per generator, one boson per array.</strong> The identification, with the cells each array moves and the mass each boson gets <strong>below VR</strong> at tree level. <strong>Above VR every entry in the last column is $0$</strong>, because no vacuum has formed and the mass matrix has nothing to act with; the non-zero entries are the condensate's and are read in <em>Biquaternion Universe Vacuum Restructuring (VR)</em>. <strong>The names <em>gluon</em> and <em>leptoquark</em> in the last column are the broken phase's</strong>, and <a href="classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons</a>'s §<em>The Names, and Which Phase They Belong To</em> says exactly what each is on deposit for: above $M_{\mathrm{VR}}$ no $\mathrm{SU}(3)$ is made local, and the eight are named by the lines they connect.</p>
+<p>One array per generator, one boson per array. The identification, with the cells each array moves and the mass each boson gets <strong>below VR</strong> at tree level. Above VR every entry in the last column is $0$, because no vacuum has formed and the mass matrix has nothing to act with; the non-zero entries are the condensate's and are read in <em>Biquaternion Universe Vacuum Restructuring (VR)</em>. The names <em>gluon</em> and <em>leptoquark</em> in the last column are the broken phase's, and <a href="classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons</a>'s §<em>The Names, and Which Phase They Belong To</em> says exactly what each is on deposit for: above $M_{\mathrm{VR}}$ no $\mathrm{SU}(3)$ is made local, and the eight are named by the lines they connect.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -627,19 +627,19 @@ $$</p>
 <tr>
 <td>$T_{L,a}$, $T_{R,a}$</td>
 <td>four cells each: one mixed plane and one spatial plane</td>
-<td><strong>no boson</strong></td>
+<td>no boson</td>
 <td>$32v^{2}$ on one half, $0$ on the other</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Two conventions live in that table, and both are named.</strong> <strong>Which of a plane's two amplitudes carries which of the pair's two names is a choice</strong> — the two names of a mirrored pair could be exchanged without changing a number. <strong>And the real and imaginary amplitudes of one plane are the two components of one complex field</strong>, so calling $A_{tx}$ the particle and $iS_{tx}$ the antiparticle is the $i$ convention and not a physical distinction. <strong>What is not a choice is the count</strong>: fifteen arrays, two amplitudes per plane, one boson per amplitude — <strong>and the six $\mathfrak{so}(4)$ arrays outside the count, which are coherences of a heavy and a massless direction and therefore not bosons at all.</strong></p>
-<p><strong>Nine massless and six massive is this model's whole spectrum.</strong> The nine are the gluon octet and $B'$; the six are the leptoquarks. <strong>There is no $W$, no $Z$ and no photon here, and their absence is not a gap</strong>: they need the weak factors, the three neutral directions and the second vacuum, and all three arrive at the restructuring. <a href="classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons</a> has the ledger; <a href="rank-five-from-three-the-weak-factors-as-a-condensate-index.html">Rank Five From Three</a> has where the rest come from.</p>
+<p>Two conventions live in that table, and both are named. Which of a plane's two amplitudes carries which of the pair's two names is a choice — the two names of a mirrored pair could be exchanged without changing a number. And the real and imaginary amplitudes of one plane are the two components of one complex field, so calling $A_{tx}$ the particle and $iS_{tx}$ the antiparticle is the $i$ convention and not a physical distinction. What is not a choice is the count: fifteen arrays, two amplitudes per plane, one boson per amplitude — and the six $\mathfrak{so}(4)$ arrays outside the count, which are coherences of a heavy and a massless direction and therefore not bosons at all.</p>
+<p>Nine massless and six massive is this model's whole spectrum. The nine are the gluon octet and $B'$; the six are the leptoquarks. There is no $W$, no $Z$ and no photon here, and their absence is not a gap: they need the weak factors, the three neutral directions and the second vacuum, and all three arrive at the restructuring. <a href="classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons</a> has the ledger; <a href="rank-five-from-three-the-weak-factors-as-a-condensate-index.html">Rank Five From Three</a> has where the rest come from.</p>
 <h3 id="the-mass-and-the-one-difference-that-decides-it">The Mass, and the One Difference That Decides It</h3>
-<p><strong>The scalar that breaks $\mathrm{SU}(4)$ takes its value along the lepton line</strong>, $Ξ_0=vD$ with $D=\operatorname{diag}(-3,1,1,1)$, and the adjoint mass matrix of the fifteen is
+<p>The scalar that breaks $\mathrm{SU}(4)$ takes its value along the lepton line, $Ξ_0=vD$ with $D=\operatorname{diag}(-3,1,1,1)$, and the adjoint mass matrix of the fifteen is
 $$
 M^{2}_{XY}=\operatorname{tr}\bigl([X,Ξ_0]^{\dagger}[Y,Ξ_0]\bigr).
 $$
-<strong>In the physics basis it is diagonal, with one number per plane.</strong>
+In the physics basis it is diagonal, with one number per plane.
 $$
 M^{2}=2v^{2}\bigl(\lambda_j-\lambda_k\bigr)^{2}\ \text{ on a plane }\{j,k\},\qquad \lambda=\operatorname{eig}(D),
 $$
@@ -647,12 +647,12 @@ $$
 $$
 M^{2}=\operatorname{diag}\bigl(\underbrace{32v^{2},\dots,32v^{2}}_{6},\underbrace{0,\dots,0}_{9}\bigr).
 $$</p>
-<p><strong>Read $32$ off the eigenvalues.</strong> $32=2\times4^{2}$, and $4=1-(-3)$ is a diagonal entry minus the lepton eigenvalue. <strong>The strong group is unbroken because $D$ is a multiple of the identity on the three spatial lines</strong>, and every diagonal direction is untouched because $[iM_j,D]=0$ for all three, so the corner is too; the nine zeros are those two facts and nothing else.</p>
-<p><strong>The matrix has its own article.</strong> <a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model</a> derives the matrix from the double commutator, states the commutator lemma that produces it, names the nine-dimensional kernel as $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$, and gives the spectrum at a general vacuum.</p>
+<p>Read $32$ off the eigenvalues. $32=2\times4^{2}$, and $4=1-(-3)$ is a diagonal entry minus the lepton eigenvalue. The strong group is unbroken because $D$ is a multiple of the identity on the three spatial lines, and every diagonal direction is untouched because $[iM_j,D]=0$ for all three, so the corner is too; the nine zeros are those two facts and nothing else.</p>
+<p>The matrix has its own article. <a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model</a> derives the matrix from the double commutator, states the commutator lemma that produces it, names the nine-dimensional kernel as $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$, and gives the spectrum at a general vacuum.</p>
 <h3 id="three-things-the-arrays-do-not-do">Three Things the Arrays Do Not Do</h3>
 <p><strong>They do not boost.</strong> No exponential of the fifteen is a Lorentz boost. The generator of the boost in a plane is the Hermitian $-i$ times the cell, and it is not in the algebra; <a href="the-rotors-of-the-fifteen-generators.html">The Rotors of the Fifteen Generators</a> proves it three ways.</p>
-<p><strong>They do not identify the carrier with spacetime.</strong> The quartet is a formal copy of the carrier, and a rotor of its three-space is a rotor of that three-space. The theorem and its consequence are in <a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model</a>, §<em>The Carrier Is a Copy</em>.</p>
-<p><strong>They do not fix a coupling.</strong> The model's one coupling is symbolic, so the numbers in the mass column are coefficients of $v^{2}$ and not predictions in kilograms. <a href="the-one-coupling-that-returns-the-standard-model.html">The One Coupling That Returns the Standard Model</a> records what the model does and does not supply.</p>
+<p>They do not identify the carrier with spacetime. The quartet is a formal copy of the carrier, and a rotor of its three-space is a rotor of that three-space. The theorem and its consequence are in <a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model</a>, §<em>The Carrier Is a Copy</em>.</p>
+<p>They do not fix a coupling. The model's one coupling is symbolic, so the numbers in the mass column are coefficients of $v^{2}$ and not predictions in kilograms. <a href="the-one-coupling-that-returns-the-standard-model.html">The One Coupling That Returns the Standard Model</a> records what the model does and does not supply.</p>
 <h2 id="the-checks">The Checks</h2>
 <p>Twenty-nine recomputations, at $\operatorname{tr}$ in the fundamental, quartet ordered $(t,x,y,z)$ and the product fixed by $\vec e_x\vec e_y=\vec e_z$.</p>
 <div class="table-scroll"><table>
@@ -786,9 +786,9 @@ $$</p>
 </tbody>
 </table></div>
 <h2 id="summary">Summary</h2>
-<p><strong>The fifteen generators are printed as fifteen four-row axis-free arrays, and the six halves follow them in the order they are made.</strong> The six arrays of $\mathfrak{so}(4)$ are half the raw arrays $\ell_a$, $r_a$; the fifteen are the sixteen words minus the trace word, with $i$ on the nine symmetric ones, and then the six pairs replaced by half-sum and half-difference.</p>
-<p><strong>The left and right triples differ by one sign on two entries per array</strong>, they commute because the algebra is associative, and their brackets carry opposite signs because right multiplication is an anti-homomorphism. <strong>As two-forms they are the self-dual and anti-self-dual halves of $\mathfrak{so}(4)$</strong>, and the six real planes of $\mathfrak{su}(4)$ are their sums and differences: $A_{ta}=-(T_{L,a}+T_{R,a})$ and $A_{bc}=-\epsilon_{abc}(T_{L,a}-T_{R,a})$. Twenty-one arrays, fifteen generators.</p>
-<p><strong>Every property in Part III is one number.</strong> Two cells or four; $2$, $12$ or $1$ under $\operatorname{tr}(X^{\dagger}X)$; spectrum $0,0,\pm i$ or $\pm\tfrac i2$ twice; a real rotation or a complex one. <strong>And every array of the fifteen is one boson</strong>: six leptoquarks, eight gluons and $B'$. <strong>The six $\mathfrak{so}(4)$ arrays are not bosons</strong>: each is half heavy and half massless, and the four-factor phase is what names them. <strong>The mass is $2v^{2}$ times the square of the difference of two eigenvalues of $D$</strong>, which is $32v^{2}$ across the lepton line and zero across anything spatial, and that single difference is the whole of the nine-and-six split.</p>
+<p>The fifteen generators are printed as fifteen four-row axis-free arrays, and the six halves follow them in the order they are made. The six arrays of $\mathfrak{so}(4)$ are half the raw arrays $\ell_a$, $r_a$; the fifteen are the sixteen words minus the trace word, with $i$ on the nine symmetric ones, and then the six pairs replaced by half-sum and half-difference.</p>
+<p>The left and right triples differ by one sign on two entries per array, they commute because the algebra is associative, and their brackets carry opposite signs because right multiplication is an anti-homomorphism. As two-forms they are the self-dual and anti-self-dual halves of $\mathfrak{so}(4)$, and the six real planes of $\mathfrak{su}(4)$ are their sums and differences: $A_{ta}=-(T_{L,a}+T_{R,a})$ and $A_{bc}=-\epsilon_{abc}(T_{L,a}-T_{R,a})$. Twenty-one arrays, fifteen generators.</p>
+<p>Every property in Part III is one number. Two cells or four; $2$, $12$ or $1$ under $\operatorname{tr}(X^{\dagger}X)$; spectrum $0,0,\pm i$ or $\pm\tfrac i2$ twice; a real rotation or a complex one. And every array of the fifteen is one boson: six leptoquarks, eight gluons and $B'$. The six $\mathfrak{so}(4)$ arrays are not bosons: each is half heavy and half massless, and the four-factor phase is what names them. The mass is $2v^{2}$ times the square of the difference of two eigenvalues of $D$, which is $32v^{2}$ across the lepton line and zero across anything spatial, and that single difference is the whole of the nine-and-six split.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
