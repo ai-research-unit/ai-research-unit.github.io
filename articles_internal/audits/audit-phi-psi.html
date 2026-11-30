@@ -69,11 +69,11 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="audit-the-sector-glyphs-math154-and-math155">Audit: the sector glyphs $\Phi$ and $\Psi$</h1>
+        <h1 id="audit-the-sector-glyphs-math231-and-math232">Audit: the sector glyphs $\Phi$ and $\Psi$</h1>
 <p><em>What this file is.</em> The reservation of the two sector letters, the sites that break it, the glyph each site takes, and the order in which the sites are repaired. It is a measurement and a plan, not a rule: where a count disagrees with the conventions articles, the count is evidence and the rule is a claim.</p>
 <p><em>How the counts are made.</em> One site is one occurrence inside a math span. Prose is not counted, and a token inside <code>\mathrm{…}</code>, <code>\text{…}</code> and their kin is not counted. Each occurrence is filed by position: <strong>subscript</strong>, where the letter labels a carrier read on that sector; <strong>base</strong>, where it stands on its own; <strong>lowercase</strong>, which is a site wherever it stands. The scanner is <code>_reserve/py/audit-phi-psi.py</code>; the repair tool is <code>_reserve/py/fix-phi-psi.py</code>.</p>
 <h2 id="status">Status</h2>
-<p><strong>Unfinished. Five of seven phases are closed, one is open, one is pending.</strong></p>
+<p><strong>The repair is closed. Six of the seven phases are closed, and only the encoding pass remains.</strong></p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -96,7 +96,7 @@
 <tr>
 <td>2</td>
 <td>the rest of physics, 430 sites</td>
-<td><strong>done</strong>, zero outside the whitelist</td>
+<td><strong>done</strong>, zero outside the whitelist; <strong>re-closed 2026-11-30</strong> after the corpus grew</td>
 </tr>
 <tr>
 <td>3</td>
@@ -105,8 +105,8 @@
 </tr>
 <tr>
 <td>4</td>
-<td>the <code>\Xi</code> to <code>Ξ</code> encoding, 5 817 sites</td>
-<td><strong>not started</strong>, waits on phase 6</td>
+<td>the <code>\Xi</code> to <code>Ξ</code> encoding, 7 226 sites</td>
+<td><strong>not started</strong>, waits on nothing now</td>
 </tr>
 <tr>
 <td>5</td>
@@ -115,12 +115,103 @@
 </tr>
 <tr>
 <td>6</td>
-<td>the two root digests, 221 sites in 2 files</td>
-<td><strong>open</strong>, 41 of 121 comment lines repaired</td>
+<td>the two root digests, 234 sites in 2 files</td>
+<td><strong>done 2026-11-30</strong>, zero</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>What a reader should conclude.</strong> The articles are closed. Two blocks — mathematics and the internal block — read zero on every file, and so does physics; the 221 sites that remain are all in the two master digests at the repository root, in 80 comment lines out of some 900, and every one of them is a copy of a repaired article's letter — and two of them, the root-system lines, are copies of a letter the scanner never counted. The scanner prints <code>base=53 lower=168 sub=46 038</code> for the whole corpus today, against 3 338 base and 453 lowercase at the start: 3 285 base sites and 285 lowercase sites are gone, and no article carries one. The blocks were closed in the order the plan fixed — physics, mathematics, internal, digests — and the digest is the only residue because it was repaired last, as it had to be.</p>
+<p><strong>What a reader should conclude.</strong> Every block reads zero. The scanner prints <code>base=0 lower=0 sub=45 975</code> for the whole corpus on 2026-11-30, against 3 338 base and 453 lowercase at the start: 3 338 base sites and 453 lowercase sites are gone, no article and no digest carries one, and the 105 base and 32 lowercase letters the scanner still finds are the whitelisted rule statements and sector nouns. The articles were reopened once by their own growth — §<em>The batch after the close</em> records the sixty articles written after this table and the 205 sites they carried — and the digests were reopened by the same growth, from 221 sites to 234. The blocks were closed in the order the plan fixed — physics, mathematics, internal, digests — and §<em>The digest batch</em> records the last one. What remains is the encoding pass of phase 4, which changes no letter but its encoding.</p>
+<h2 id="the-batch-after-the-close-sixty-new-articles-28-files-205-sites">The batch after the close: sixty new articles, 28 files, 205 sites</h2>
+<p><strong>The audit closed physics, and the corpus kept writing.</strong> Sixty physics articles were added after the article pass, and twenty-eight of them were drafted in the received notation: 205 sites, 188 lowercase and 17 base, in files the scanner had never seen. The measurement that closed phase 2 was true of a corpus of 834 files and false of a corpus of 894. <strong>A corpus that grows reopens a phase, and the only defence is to re-run the scanner before quoting the table.</strong></p>
+<p><strong>The families, and what each became.</strong> Every file was read before it was edited, and no two files took the same label without the same object behind it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th style="text-align: right;">sites</th>
+<th style="text-align: right;">files</th>
+<th>target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the real scalar φ of the thermal block</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">4</td>
+<td>$\xi_{\mathrm{scl}}$</td>
+</tr>
+<tr>
+<td>the components φ of the condensate $\Xi$</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">6</td>
+<td>$\Xi_i$</td>
+</tr>
+<tr>
+<td>the off-block triplet φ of the $\mathrm{SU}(3)$ block</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">1</td>
+<td>$\Xi_{\mathrm{ofb}}$, $J_{\mathrm{ofb}}$ for its source</td>
+</tr>
+<tr>
+<td>the mode amplitude φ of the eikonal chart</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1</td>
+<td>$\Xi_{\mathrm{mdl}}$</td>
+</tr>
+<tr>
+<td>the Dirac and Pauli spinor ψ</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">4</td>
+<td>$\tilde\Xi_{\mathrm{sp}}$</td>
+</tr>
+<tr>
+<td>the spin-one order parameter ψ</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">2</td>
+<td>$\Xi_{\mathrm{wfn}}$</td>
+</tr>
+<tr>
+<td>the canonical real scalar φ of the tree-level block</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">3</td>
+<td>$\xi$</td>
+</tr>
+<tr>
+<td>the Rayleigh dissipation function $\Phi_{\mathrm{dis}}$</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">1</td>
+<td>$\digamma_{\mathrm{dis}}$</td>
+</tr>
+<tr>
+<td>the classical flow $\Phi_t$</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td>$\digamma_{\mathrm{evl},t}$</td>
+</tr>
+<tr>
+<td>the off-block source $J_{\varphi}$</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td>$J_{\mathrm{ofb}}$</td>
+</tr>
+<tr>
+<td>the electric scalar potential $q\varphi$</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td>$q\,\omicron_{\mathrm{pot}}$</td>
+</tr>
+<tr>
+<td>the sector noun in prose, three sentences</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td>whitelisted by line, as a rule mention</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three labels were added, and each was checked free first.</strong> $\mathrm{ofb}$ the off-block block of a condensate, $\mathrm{dis}$ a Rayleigh dissipation function, $\mathrm{mdl}$ the complex bookkeeping form of one real mode. $\mathrm{evl}$ already carried the evolution family, $\mathrm{wfn}$ the wave function, $\mathrm{scl}$ the central scalar and $\mathrm{sp}$ the Dirac field, and the batch repaired into them rather than beside them.</p>
+<p><strong>Two of the repairs were not substitutions.</strong> The $\mathrm{SU}(3)$ block's $\varphi$ is an off-block triplet and its $J_{\varphi}$ an off-block source, so the two take one label and two glyphs; the electroweak article's $\varphi$ is the doublet's modulus and became the same $\xi_{\mathrm{scl}}$ the scalar block already writes. The Pauli Hamiltonian's $q\varphi$ is the vector potential's partner, not a field, and took $\omicron_{\mathrm{pot}}$. <strong>Each file carries one translation note in prose, naming the received letter where it is first used</strong>, as phase 1 fixed.</p>
+<p><strong>The batch closed on the audit's own acceptance test.</strong> The scanner prints <code>base=0 lower=0</code> for <code>articles_physics</code>, the 28 files render 1 724 math spans through KaTeX with no failure, and the double-subscript scan finds none — one <code>\tilde\Xi_{\mathrm{sp}}_{\uparrow}</code> was produced by the merge and repaired to <code>\tilde\Xi_{\mathrm{sp},\uparrow}</code> before the file was closed, which is the defect the acceptance list predicts and the glyph count cannot see.</p>
+<p><strong>What remains is what the audit already owed.</strong> The digests read 234 sites, not 221, because eleven comment lines came in with the new articles; that growth is what the phase-6 batch closed, and phase 4 stays pending behind it. The <code>\Xi</code> count of phase 4 has grown with the new articles, from 5 817 to 7 226, and none of them is repaired here.</p>
 <h2 id="the-rule">The rule</h2>
 <p><strong>The two uppercase letters are the two sectors and nothing else.</strong> The material sector is $\Phi$, the informational one $\Psi$, and the pair is the whole of the sector vocabulary.</p>
 <p><strong>They occur in two positions and no others.</strong> As a subscript on a carrier read on that sector — $\mathbb{B}_{\Phi}$, $\tilde Q_{\Psi}$, $\tilde\nabla_{\Phi}$, $\lambda_{\Phi}$ — and as a bare noun naming the sector in a sentence. A base $\Phi$ or $\Psi$ that names an object is a defect, whatever the object is called in the received literature.</p>
@@ -136,7 +227,7 @@
 <th></th>
 <th style="text-align: right;">start of the audit</th>
 <th style="text-align: right;">close of the article pass</th>
-<th style="text-align: right;">now</th>
+<th style="text-align: right;">now (2026-11-30)</th>
 </tr>
 </thead>
 <tbody>
@@ -144,39 +235,39 @@
 <td>occurrences inside math spans</td>
 <td style="text-align: right;">46 836</td>
 <td style="text-align: right;">47 946</td>
-<td style="text-align: right;">46 259</td>
+<td style="text-align: right;">46 112</td>
 </tr>
 <tr>
 <td>sector subscripts, legal</td>
 <td style="text-align: right;">43 045</td>
 <td style="text-align: right;">46 241</td>
-<td style="text-align: right;">46 038</td>
+<td style="text-align: right;">45 975</td>
 </tr>
 <tr>
 <td>base, a site</td>
 <td style="text-align: right;">3 338</td>
 <td style="text-align: right;">1 349</td>
-<td style="text-align: right;">53</td>
+<td style="text-align: right;">0</td>
 </tr>
 <tr>
 <td>lowercase, a site</td>
 <td style="text-align: right;">453</td>
 <td style="text-align: right;">356</td>
-<td style="text-align: right;">168</td>
+<td style="text-align: right;">0</td>
 </tr>
 <tr>
 <td><strong>patch sites, whitelist removed</strong></td>
 <td style="text-align: right;"><strong>3 658</strong></td>
 <td style="text-align: right;"><strong>1 705</strong></td>
-<td style="text-align: right;"><strong>221</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Three columns, and the third is the only one that is a verdict.</strong> The first two are a census of a corpus at two moments; the third is the corpus read again after the reports of every phase were written, and it is the state the article now describes. The subscript row falls from the middle column because two digest lines gave up their $\Phi$ for the plain letter of a root system, which is the only place in the corpus where a repair has ever <em>reduced</em> the legal count.</p>
 <p><strong>The last row of the middle column was 1 450 until the root digests were measured, and that is the second time this audit has found its own scope too narrow.</strong> <code>physics.md</code> and <code>maths.md</code> sit at the repository root and are neither physics nor mathematics as the collections are enumerated: they are the two master digests, an annotated index of every article with a long comment on each, and the comments carry the received letters 255 times. A scan that walks <code>articles_*</code> and stops has missed them.</p>
-<p><strong>The first two columns do not cover the same set of files, and that is the finding of the article pass.</strong> The start column measured the two public collections, physics and mathematics, enumerated with <code>listdir</code>. The middle column measured five blocks, because the internal articles were added in phase 5 and the two root digests in phase 6: 2 620 subscripts, 102 base and 188 lowercase sites in the internal block, and 419 subscripts, 87 base and 168 lowercase in the digests, none of which any earlier count had seen. Both of those blocks are closed in the third column, which is why it prints zero for them and 221 for the digests. Read down the base and lowercase rows for the repair, and read the subscript row as a census, not as progress.</p>
-<p><strong>This file is excluded from the site rows of every column.</strong> It states the rule, so it writes the letters the rule is about, and counting them would make the table move every time a sentence was added to it. It is whitelisted whole for that reason, and the whitelist census below is stated without it — thirty-five entries, thirty-four of them counted. Its legal sector subscripts stay in the census row, like every other article's.</p>
-<p><strong>The whitelist is 133 sites outside this file, and it is closed.</strong> It is a file, <code>_reserve/phi-psi-whitelist.txt</code>, with thirty-five entries: twenty-two conventions articles and audits named whole and thirteen single lines elsewhere. A whole-file entry suppresses only the base and the lowercase sites of that file; the legal sector subscripts of a conventions article are still counted, because a rule article writes $\mathbb{B}_{\Phi}$ as often as any other. The same is true of a line entry: it drops the base and the lowercase of that line and keeps its subscripts. 101 base letters that name the sector as a noun, and 32 lowercase letters that a rule statement must print in order to forbid them: seventy-three sites in physics, fifty-one in mathematics, five in the internal block, four in the two digests — the two heads that restate the convention. Every one was read before it was whitelisted: a rule statement that names the sector, or prints the forbidding letter, is legal; anything else is a site.</p>
+<p><strong>The first two columns do not cover the same set of files, and that is the finding of the article pass.</strong> The start column measured the two public collections, physics and mathematics, enumerated with <code>listdir</code>. The middle column measured five blocks, because the internal articles were added in phase 5 and the two root digests in phase 6: 2 620 subscripts, 102 base and 188 lowercase sites in the internal block, and 419 subscripts, 87 base and 168 lowercase in the digests, none of which any earlier count had seen. Both of those blocks are closed in the third column, which is why it prints zero for them and zero for the digests. Read down the base and lowercase rows for the repair, and read the subscript row as a census, not as progress.</p>
+<p><strong>This file is excluded from the site rows of every column.</strong> It states the rule, so it writes the letters the rule is about, and counting them would make the table move every time a sentence was added to it. It is whitelisted whole for that reason, and the whitelist census below is stated without it — forty entries, thirty-nine of them counted. Its legal sector subscripts stay in the census row, like every other article's.</p>
+<p><strong>The whitelist is 137 sites outside this file, and it is closed.</strong> It is a file, <code>_reserve/phi-psi-whitelist.txt</code>, with forty entries: twenty-two conventions articles and audits named whole and eighteen single lines elsewhere. A whole-file entry suppresses only the base and the lowercase sites of that file; the legal sector subscripts of a conventions article are still counted, because a rule article writes $\mathbb{B}_{\Phi}$ as often as any other. The same is true of a line entry: it drops the base and the lowercase of that line and keeps its subscripts. 105 base letters that name the sector as a noun, and 32 lowercase letters that a rule statement must print in order to forbid them: seventy-six sites in physics, fifty-one in mathematics, five in the internal block, five in the two digests — the two heads that restate the convention, the restated convention at <code>physics.md:104</code>, and the sector noun at <code>physics.md:1934</code>. Every one was read before it was whitelisted: a rule statement that names the sector, or prints the forbidding letter, is legal; anything else is a site.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -335,14 +426,14 @@
 </tr>
 <tr>
 <td>the two root digests</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">53</td>
-<td style="text-align: right;">168</td>
-<td style="text-align: right;"><strong>221</strong></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>0</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The shape of the residue, and the shape it had.</strong> The three article blocks are closed and their remaining letters are rule mentions, whitelisted by file and by line. Mathematics was a pure base problem: every base letter there named an object, and no lowercase survived outside the whitelist. The internal block was the opposite — 188 of its 290 sites were lowercase, because its articles were written in the received notation and carried the scalar $\phi$, the spinor $\psi$ and the angles $\varphi$ straight through. What survives is one block and one reason: the digests copy the articles, so every letter the articles carried was carried twice, and the copy is repaired only after the article it copies.</p>
+<p><strong>The shape of the residue, and that it is empty.</strong> Every block is closed and its remaining letters are rule mentions, whitelisted by file and by line. Mathematics was a pure base problem: every base letter there named an object, and no lowercase survived outside the whitelist. The internal block was the opposite — 188 of its 290 sites were lowercase, because its articles were written in the received notation and carried the scalar $\phi$, the spinor $\psi$ and the angles $\varphi$ straight through. The digests went last and went the same way: they copy the articles, so every letter the articles carried was carried twice, and the copy was repaired only after the article it copied.</p>
 <h2 id="what-the-conventions-say-now">What the conventions say now</h2>
 <p>Twelve articles carry the rule, and they agree.</p>
 <div class="table-scroll"><table>
@@ -401,7 +492,7 @@
 </table></div>
 <p><strong>Two of them state the encoding of the field glyph, and they differ by corpus.</strong> The physics convention writes the complex field as the Unicode <code>Ξ</code>, U+039E, and never as <code>\Xi</code>; the mathematics convention writes <code>\Xi</code>. The two render identically. A physics article that writes <code>\Xi</code> for the field has written the wrong source glyph and is a separate repair: <strong>5 817 <code>\Xi</code> in the physics corpus</strong>, against 10 130 Unicode <code>Ξ</code>.</p>
 <h2 id="where-the-corpus-stands-and-the-strategy-to-clean-it">Where the corpus stands, and the strategy to clean it</h2>
-<p><strong>One table, three blocks, one rule.</strong> The corpus is 3 652 articles in three collections; the two letters appear 47 946 times inside math spans at the close of the article pass, and 46 241 of those were legal sector subscripts that must not be touched. The repair is therefore not a text substitution at scale: it is one judgement per site — 3 658 at the start, 221 today — each about what one letter in one article means.</p>
+<p><strong>One table, three blocks, one rule.</strong> The corpus is 3 652 articles in three collections; the two letters appear 47 946 times inside math spans at the close of the article pass, and 46 241 of those were legal sector subscripts that must not be touched. The repair is therefore not a text substitution at scale: it is one judgement per site — 3 658 at the start, none today — each about what one letter in one article means.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -439,13 +530,13 @@
 <tr>
 <td>the two root digests</td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;"><strong>221</strong></td>
-<td>168 lowercase, 53 base, copies of article prose, 80 lines</td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td>closed; 232 copies of article prose repaired line by line</td>
 </tr>
 <tr>
 <td><strong>total</strong></td>
 <td style="text-align: right;"><strong>3 652</strong></td>
-<td style="text-align: right;"><strong>221</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
 <td></td>
 </tr>
 </tbody>
@@ -1107,6 +1198,21 @@ python3 _reserve/py/fix-phi-psi.py FILE --lower-phi S --lower-varphi S --lower-p
 <td>the restructuring's doublet, $\Xi_{\mathrm{dbl}}$</td>
 <td style="text-align: right;">3, added by this repair</td>
 </tr>
+<tr>
+<td>$\mathrm{ofb}$</td>
+<td>the off-block block of a condensate, $\Xi_{\mathrm{ofb}}$, and its source $J_{\mathrm{ofb}}$</td>
+<td style="text-align: right;">added after the close</td>
+</tr>
+<tr>
+<td>$\mathrm{dis}$</td>
+<td>a Rayleigh dissipation function, $\digamma_{\mathrm{dis}}$</td>
+<td style="text-align: right;">added after the close</td>
+</tr>
+<tr>
+<td>$\mathrm{mdl}$</td>
+<td>one real mode's complex bookkeeping form, $\Xi_{\mathrm{mdl}}$</td>
+<td style="text-align: right;">added after the close</td>
+</tr>
 </tbody>
 </table></div>
 <p><strong>Added by Phase 5, the internal block.</strong> The angle labels are not new: $\theta_{\mathrm{axr}}$, $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{pha}}$ and $\theta_{\mathrm{phs}}$ already carried 8 200 sites, and the internal articles are repaired into them. The new labels are $\mathrm{scf}$ the scalar field, $\mathrm{fer}$ the Dirac or Weyl field, $\mathrm{hgg}$ the sQED doublet, $\mathrm{stt}$ the state behind $\vartheta$, $\mathrm{chf}$ the chiral superfield behind $\Xi$, $\mathrm{dyn}$ the Dynkin series, $\mathrm{g2f}$ the $G_2$ three-form, $\mathrm{flv}$ the flavon and the alignment angle of the same subject — $\Xi_{\mathrm{flv}}$ the field and $\theta_{\mathrm{flv}}$ the angle, one label because they are one object. Each was checked free before use.</p>
@@ -1121,10 +1227,10 @@ python3 _reserve/py/fix-phi-psi.py FILE --lower-phi S --lower-varphi S --lower-p
 <p><strong>Phase 2, done.</strong> The rest of physics: 430 sites, whitelist zero. One file at a time; the Newtonian articles first, because $\Phi$ there is a potential and the neighbour glyph $\varphi$ is an azimuthal coordinate in the same display; then the path integral, then the Dirac articles, then Newman–Penrose. A file is finished when the scanner prints zero for it.</p>
 <p><strong>Phase 3, done.</strong> All 220 mathematics files read zero outside the whitelist. The last 166 files were worked in batches of fourteen and fifteen, two calls to a batch: one to read the sites with their spans, one to patch them with an explicit label per file, then the scanner on every file of the batch and a re-read of any file it refused. <strong>No cross-file replace.</strong> The letter names a different object in almost every file, and a batch replace across two files is a corruption, not a repair. The tail was not twelve files of one object as this section once guessed: it was 63 families — the cyclotomic $\Phi_n$, the Coxeter matrix, the Cayley map, the Fierz aggregate, the conditional distribution $\Phi$ of the central limit theorem, the row $\psi$ of the spinor coordinates — each with its own label, and several of them met in a single file.</p>
 <p><strong>Phase 5, done.</strong> All 179 internal files read zero, the audits and the digests of the block included. The block was measured late, and that is the lesson of the batch: a corpus is not three collections because its directories say three. <code>articles_internal</code> holds 179 files, five directories deep, and 933 sites that no earlier count covered. <strong>A phase is not closed until every directory has been walked with <code>os.walk</code>, not <code>listdir</code>.</strong></p>
-<p><strong>Phase 6, open: the root digests.</strong> 221 sites in 80 comment lines of <code>physics.md</code> and <code>maths.md</code>, after the blocks they index, and after the article of every line is closed. The comment under each link restates the article, and the article's formula is what the comment must now say. The section below carries the count, the three ways a mechanical copy goes wrong, the dozen objects that cover the mathematics half, and the two sites the count cannot see.</p>
-<p><strong>Phase 4, pending: the encoding.</strong> Normalise <code>\Xi</code> to <code>Ξ</code> in the physics corpus, 5 817 sites, after the glyph repairs and not before: the two touch the same lines.</p>
-<h2 id="phase-6-open-the-two-root-digests-221-sites-in-2-files">Phase 6, open: the two root digests, 221 sites in 2 files</h2>
-<p><strong>The digests are copies, and a copy inherits the defect.</strong> <code>physics.md</code> and <code>maths.md</code> are the master indexes: one <code>&lt;a&gt;</code> per article, and under it a comment that restates the article — its objects, its displays, its claims. The comments were written by copying the article's own opening paragraph, so every illegal letter the article carried is in the digest too, and the digests are the files an outside reader meets first.</p>
+<p><strong>Phase 6, done.</strong> The root digests: 234 sites in 92 comment lines of <code>physics.md</code> and <code>maths.md</code>, repaired after the blocks they index and after the article of every line was closed. The comment under each link restates the article, and the article's formula is what the comment now says. The section below carries the count, the three ways a mechanical copy goes wrong, the dozen objects that cover each half, and the seven sites the count cannot see.</p>
+<p><strong>Phase 4, pending: the encoding.</strong> Normalise <code>\Xi</code> to <code>Ξ</code> in the physics corpus, 7 226 sites, after the glyph repairs and not before: the two touch the same lines.</p>
+<h2 id="phase-6-closed-the-two-root-digests-234-sites-in-2-files">Phase 6, closed: the two root digests, 234 sites in 2 files</h2>
+<p><strong>The digests are copies, and a copy inherits the defect.</strong> <code>physics.md</code> and <code>maths.md</code> are the master indexes: one <code>&lt;a&gt;</code> per article, and under it a comment that restates the article — its objects, its displays, its claims. The comments were written by copying the article's own opening paragraph, so every illegal letter the article carried is in the digest too, and the digests are the files an outside reader meets first. The batch closed on 2026-11-30 with 234 sites in 92 comment lines — 123 in <code>physics.md</code> and 111 in <code>maths.md</code>, seven of them named rather than used — and the scanner reads zero on both.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -1138,28 +1244,32 @@ python3 _reserve/py/fix-phi-psi.py FILE --lower-phi S --lower-varphi S --lower-p
 <tbody>
 <tr>
 <td><code>physics.md</code></td>
-<td style="text-align: right;">112</td>
-<td style="text-align: right;">37</td>
-<td style="text-align: right;">75</td>
-<td style="text-align: right;">48</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">57</td>
 </tr>
 <tr>
 <td><code>maths.md</code></td>
-<td style="text-align: right;">109</td>
-<td style="text-align: right;">16</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">18</td>
 <td style="text-align: right;">93</td>
-<td style="text-align: right;">34</td>
+<td style="text-align: right;">35</td>
 </tr>
 </tbody>
 </table></div>
-<p>The first pass moved 39 of the 121 lines that carried a site: eight in <code>maths.md</code> and thirty-one in <code>physics.md</code> where a line carried one kind of letter and the article behind it carried one label, and the copy was mechanically exact. A second pass moved two more, at <code>maths.md:1608</code> and <code>1 788</code>, where <code>\Gamma_{\Phi}</code> and <code>W_{\Phi}</code> were a pin group and a reflection group of a root system $R$ and became <code>\Gamma_R</code> and <code>W_R</code>: eight occurrences in subscripts, the only repairs in the audit that lowered the legal subscript count rather than the site count. What is left is 80 lines, and it is the part that a rule cannot do; the reasons are worth recording, because the next pass will meet them on the first line it opens.</p>
-<p><strong>The copy is not verbatim, and the letter is not always the one the article repaired.</strong> The digest line abbreviates, so the formula in the comment and the formula in the article differ in more than the letter: the article may have repaired the object by <em>renaming it to a plain letter</em> rather than by giving it a label. The replaced <code>\varphi</code> of the hyperbolic angle is <code>y</code> in <em>Polar Decomposition of Split-Complex Numbers</em>; the replaced <code>\varphi</code> of the scalar functional is <code>\ell</code> in <em>Hermitian Forms on a Sesqualgebra</em>; the replaced <code>\psi</code> of the Dirac spinor is <code>v</code> in <em>Spinor Adjoints and the Dirac Adjoint</em>. A copy of the article's <em>label</em> is therefore the wrong rule for these lines; the rule is a copy of the article's <em>formula</em>, and where the article renamed, the digest renames too.</p>
-<p><strong>A label cannot be predicted from the article's inventory, and the attempt fails in a specific way.</strong> Running the dominant label of the linked article over its own digest line produced three classes of error in <code>maths.md</code> alone, each caught before it was written: an angle turned into an operator (<code>\exp(\phi j)</code> became <code>\exp(\digamma_{\mathrm{map}}j)</code> at line 5 522), a row vector turned into an operator (<code>\psi=(X_{k1},\dots,X_{kn})</code> became <code>\digamma_{\mathrm{map}}</code> at line 7 775), and a two-sided index turned into an operator (<code>T_{u,\phi}</code> became <code>T_{u,\digamma_{\mathrm{map}}}</code> at line 5 694). <strong>The article's inventory says what the article uses, never what the digest's letter means.</strong> Each site is read in its own span.</p>
-<p><strong>The families are small, and that is what makes the tail worth finishing.</strong> The 80 lines carry a dozen recurring objects, not 80. In the mathematics digest the recurring ones are the spinor, which the articles write <code>Ξ_{\mathrm{wfn}}</code> with its own index (<code>ψ_k</code> becomes <code>Ξ_{\mathrm{wfn},k}</code>; the six digest lines that carry it are 7 775 and 8 079 in the two <code>spinors-as-peirce-coordinates</code> articles and 8 367, 8 571, 8 945, 9 036 in the four <code>spinors-as-coordinates</code> ones); the scalar functional of a Hermitian form, <code>\ell</code>; the structure isomorphism of the two-sided operators, <code>\Xi</code>; the splitting map of the two halves, <code>\digamma_{\mathrm{dcm}}</code>; the eigenvector matrix of the inverse problem, which stays a letter; and the hyperbolic angle, <code>y</code> in the split-complex family and <code>\theta_{\mathrm{hpa}}</code> in <em>Hyperbolic Rotations</em>. A dozen more are one-offs and must be read where they stand: the value function of the optimal-control article, the quantile <code>\varphi_x</code> of <em>Self-Similar Groups</em>, the azimuthal coordinate of the Hamilton–Jacobi separation, the field <code>\Phi</code> of the Dirac–Kähler equation, the multiplicities <code>\Phi_3\oplus\Phi_2\oplus\Phi_2^*\oplus\Phi_0</code> of the SU(3) mass formula. In the physics digest the recurring ones are the Higgs multiplet, <code>\Xi_{\mathrm{Hig}}</code>; the spinor of the fluid articles, <code>\Xi_{\mathrm{wfn}}</code>; the gauge angle; and the field of the standard-model block, <code>\Xi</code>. <strong>One line per family, then the family's remaining lines are a copy of the first — and a one-off is read alone.</strong></p>
-<p><strong>Two sites in the digests are rule mentions, and they are now whitelisted.</strong> The head of each digest restates the convention — <code>the two sectors $\Phi$ and $\Psi$ uppercase</code> at <code>maths.md:43</code> and <code>physics.md:101</code> — and a statement that names the letters must print them. Both are <code>path:line</code> entries in <code>_reserve/phi-psi-whitelist.txt</code>, which is where the audit expects a rule to be, and the scanner now reads 221 and not 225.</p>
+<p><strong>An earlier pass had moved 41 of the 121 lines, and it worked because the copy was verbatim.</strong> Eight in <code>maths.md</code> and thirty-three in <code>physics.md</code> carried one kind of letter and the article behind them carried one label. A second pass moved two more, at <code>maths.md:1608</code> and <code>1 788</code>, where <code>\Gamma_{\Phi}</code> and <code>W_{\Phi}</code> were a pin group and a reflection group of a root system $R$ and became <code>\Gamma_R</code> and <code>W_R</code>: eight occurrences in subscripts, the only repairs in the audit that lowered the legal subscript count rather than the site count. What was left was the part a rule cannot do.</p>
+<p><strong>The dictionary is the git history, not the current file.</strong> A digest written before its article was repaired copies the article's <em>former</em> letter, and a reader who compares the two files today sees only the letters the article kept. The map was recovered per file from the oldest blob against <code>HEAD</code>: <code>hyperbolic-rotations</code> gives <code>\phi</code> to <code>\theta_{\mathrm{hpa}}</code> at 160 occurrences against 134, <code>four-dimensional-rotations</code> gives <code>\phi</code> to <code>\digamma_{\mathrm{map}}</code> and <code>\Phi</code> to <code>\digamma</code> 18 of 18, <code>hermitian-forms-on-a-sesqualgebra</code> gives <code>\Psi</code> to <code>\digamma_{\mathrm{sesq,l}}</code>, <code>\Phi</code> to <code>\digamma_{\mathrm{sesq,r}}</code> and <code>\varphi</code> to <code>\ell</code> 48 of 48, and <code>m2c-defining-representation-operators</code> gives <code>\phi</code> to <code>\digamma_{\mathrm{map}}</code> 126 of 127. The same instrument answers the one question the scanner cannot: which of the article's <em>current</em> letters was the digest's letter before the repair.</p>
+<p><strong>The copy is not verbatim, and the letter is not always the one the article repaired.</strong> The digest line abbreviates, so the formula in the comment and the formula in the article differ in more than the letter: the article may have repaired the object by <em>renaming it to a plain letter</em> rather than by giving it a label. The replaced <code>\varphi</code> of the hyperbolic angle is <code>\theta</code> in <em>Polar Decomposition of Split-Complex Numbers</em>, whose <code>q'_{\log}</code> it also is; the replaced <code>\varphi</code> of the scalar functional is <code>\ell</code> in <em>Hermitian Forms on a Sesqualgebra</em>; the replaced <code>\psi</code> of the Dirac spinor is <code>\Xi_{\mathrm{wfn}}</code> in <em>Spinor Adjoints and the Dirac Adjoint</em>. A copy of the article's <em>label</em> is therefore the wrong rule for these lines; the rule is a copy of the article's <em>formula</em>, and where the article renamed, the digest renames too.</p>
+<p><strong>A label cannot be predicted from the article's inventory, and the attempt fails in a specific way.</strong> Running the dominant label of the linked article over its own digest line produced three classes of error in <code>maths.md</code> alone, each caught before it was written: an angle turned into an operator (<code>\exp(\phi j)</code> became <code>\exp(\digamma_{\mathrm{map}}j)</code> at line 5 522), a row vector turned into an operator (<code>\psi=(X_{k1},\dots,X_{kn})</code> became <code>\digamma_{\mathrm{map}}</code> at line 7 775), and a two-sided index turned into an operator (<code>T_{u,\phi}</code> became <code>T_{u,\digamma_{\mathrm{map}}}</code> at line 5 694). <strong>The article's inventory says what the article uses, never what the digest's letter means.</strong> Each site is read in its own span, and the three errors are the three shapes that reading catches.</p>
+<p><strong>The families are small, and that is what made the tail finishable.</strong> The 89 lines carry a dozen recurring objects, not 89. In the mathematics digest: the spinor, which the articles write <code>\Xi_{\mathrm{wfn}}</code> with its own index (<code>\psi_k</code> becomes <code>\Xi_{\mathrm{wfn},k}</code>, six lines), the scalar functional of a Hermitian form, <code>\ell</code>; the structure isomorphism of the two-sided operators, <code>\Xi</code>; the splitting map of the two halves, <code>\digamma_{\mathrm{dcm}}</code>; the eigenvector matrix of the inverse problem, <code>\digamma_{\mathrm{mtx}}</code>; the automorphism <code>\digamma_{\mathrm{map},c}</code>; and the hyperbolic angle, <code>\theta</code> in the split-complex family, <code>\theta_{\mathrm{hpa}}</code> in <em>Hyperbolic Rotations</em> and <code>\theta_{\mathrm{rpd}}</code> in the reduced-biquaternion one. In the physics digest: the spinor field, <code>\tilde\Xi</code>, with its own refinements (<code>\tilde\Xi_f</code>, <code>\tilde\Xi_{\mathrm{sp},R/L}</code>, <code>\tilde\Xi_{\mathrm{dkl}}</code>) and the fluid spinor <code>\Xi_{\mathrm{wfn}}</code>; the Higgs multiplet <code>\Xi_{\mathrm{Hig}}</code>, <code>\omicron_{\mathrm{hgs}}</code> and the coupling <code>\varpi_{\mathrm{cpl}}</code>; the electric potential <code>\omicron_{\mathrm{pot}}</code>; the real scalar <code>\xi_{\mathrm{scl}}</code> and the velocity potential <code>\xi_{\mathrm{pot}}</code>; the flux <code>\digamma_{\mathrm{flx}}</code>; the gauge multiplet <code>\Xi</code>; and Liu's s-vector spinor <code>u</code>, which the article itself keeps as <code>u</code>. One line per family, then the family's remaining lines are a copy of the first.</p>
+<p><strong>A paraphrase is read, and the reading is recorded on the line.</strong> Where no article span scored above 0.45, no automatic substitution was allowed and the site was decided from the object: <code>the-electroweak-symmetry-group-and-the-hypercharge-assignment</code> [2 888] writes the hypercharge of the doublet, and the article's label is <code>Y_{\tilde\omicron_{\mathrm{hgs}}}</code>; <code>no-confinement-above-m-c</code> [1 934] says the group is broken by the sector, a bare noun, and keeps <code>\Phi</code>; the source's differential <code>d\eta=\Phi\,dZ\,\xi</code> [3 438] is the corpus's <code>dF=L\,dZ\,R</code>; the paper's product <code>\tilde F=-i\boldsymbol\varphi</code> [3 833] is the corpus's <code>\tilde F=i\vec E-c\vec B</code>; and the residual <code>-\sigma_{\mathrm{dsp}}^{2}\alpha_{\mathrm{src}}^{2}\psi/(2r^{4})</code> [5 009] is the article's <code>\Xi_{\mathrm{wfn}}</code> on its own line 134.</p>
+<p><strong>Seven sites in the digests are named rather than used, and they are whitelisted.</strong> The head of each digest restates the convention — <code>maths.md:43</code> and <code>physics.md:101</code>; <code>physics.md:104</code> restates it again with both letters; and <code>physics.md:1934</code> names the sector as a noun in a sentence. They are <code>path:line</code> entries in <code>_reserve/phi-psi-whitelist.txt</code>, which is where the audit expects a rule to be.</p>
+<p><strong>One defect of the earlier digest pass was found by this batch and repaired with it.</strong> Fifty-two double subscripts stood in <code>physics.md</code> — <code>\tilde\nabla_\digamma_{\mathrm{mix}}</code>, <code>\vec h_\digamma_{\mathrm{cb}}</code>, <code>\partial_t\digamma_{\mathrm{...}}</code> — each a label written after an unbraced subscript, which scans clean and renders wrongly; the repair is <code>_{\digamma_{\mathrm{...}}}</code>. <strong>The check that finds them is not the scanner</strong>: the glyph count returns zero on a broken formula.</p>
+<p><strong>The digest's mathematics lives in HTML comments, and a checker that strips comments tests nothing there.</strong> The batch was verified with a comment-inclusive render (<code>katex.renderToString</code>, <code>throwOnError</code>), and it found three defects the edit had introduced — <code>\gamma^\mu</code> followed by <code>u</code> merging into <code>\muu</code> twice, and <code>U_\digamma_{\mathrm{map}}</code> as a double subscript — all three fixed before the file was accepted. <strong>Twenty-two spans still fail and all of them predate the batch</strong>: <code>\x27</code> for a prime in <code>maths.md:7723</code>, <code>7 726</code> and <code>7 803</code>, a doubled <code>\mathcal \mathcal{T}</code> at <code>maths.md:8 672</code>, backslashes eaten by the generator at <code>physics.md:1 531</code>, <code>1 533</code>, <code>1 534</code>, <code>1 539</code> and <code>1 540</code> (<code>lpha</code>, <code> heta</code>, <code> o</code>), <code>-\ϙ</code> at <code>physics.md:4 270</code>, and <code>\slashed</code> at <code>physics.md:3 143</code>, which the site defines. They are HTML-escaping debris, not letters, and they are a separate repair.</p>
 <p><strong>They are repaired last, and never first.</strong> A digest repair that runs before the article repair is thrown away: the next regeneration of the comment copies the article's letters again. The order is article, then digest, then a diff of the digest against the article to confirm the same substitutions landed in both.</p>
 <p><strong>The comment is not the article, and one reading is not enough.</strong> The digest line for an article abbreviates it, so a letter that the article uses for one object may appear in the comment for two. Each digest site is checked against the article it belongs to, and the article's label is copied — never chosen afresh. Where the digest and the article disagree, the article wins and the digest line is corrected to match.</p>
-<p><strong>A regeneration is better than a repair if the generator exists.</strong> The digests contain, for each article, a title and a comment; both are derivable from the article's front matter. <strong>No generator is in <code>_reserve/py</code> today</strong>, so the repair is manual and line-keyed; if one is written, it is written to produce the substituted form directly, and the 221 sites disappear with the regeneration rather than being edited twice.</p>
+<p><strong>A regeneration is better than a repair if the generator exists.</strong> The digests contain, for each article, a title and a comment; both are derivable from the article's front matter. <strong>No generator is in <code>_reserve/py</code> today</strong>, so the repair was manual and line-keyed; if one is written, it is written to produce the substituted form directly, and the 234 sites disappear with the regeneration rather than being edited twice.</p>
 <p><strong>What <code>_reserve/py</code> does have is a reader's aid, and it is not a patcher.</strong> <code>align-digest-sites.py</code> prints, for every math span of a digest line that still carries a letter, the closest span of the article behind it, with the similarity score. <code>python3 _reserve/py/align-digest-sites.py maths.md --min 0.45</code> is the first call of every batch. It writes nothing, and the score is a hint: 1.00 means the comment quotes the article and the repair is a copy; 0.7 with the letter in the same place means the article renamed the object and the digest must rename too (<code>\Gamma_{\Phi}</code> against <code>\Gamma_R</code>, <code>\psi\mapsto R\psi</code> against <code>v\mapsto RvR^{-1}</code>); below 0.45 the comment is a paraphrase and the line is read in the article, not aligned.</p>
 <h2 id="the-hazards">The hazards</h2>
 <ul>
@@ -1181,7 +1291,7 @@ python3 _reserve/py/fix-phi-psi.py FILE --lower-phi S --lower-varphi S --lower-p
 <li><strong>$\xi$ as a coupling is a separate defect.</strong> The standard-model minimal-coupling article writes the non-minimal coupling $\xi$, which spends the field letter on a constant; the repair is $\digamma_{\mathrm{cpl}}$, and it is not this audit.</li>
 </ul>
 <h2 id="acceptance">Acceptance</h2>
-<p><strong>Green</strong> when the scanner prints: every file zero outside the whitelist, and inside it nothing but the whitelisted sites — the base letters that name the sector as a noun and the lowercase letters that a rule statement must print in order to forbid them. Today the scanner prints 221 sites to go, all of them in the two root digests: 109 in <code>maths.md</code> and 112 in <code>physics.md</code>, against 1 705 when the phase list above was written. <strong>Red</strong> when a base letter in an article's math span names an object, when a lowercase letter stands outside a rule mention, when one label carries two senses in one article, or when a math span has unbalanced braces or a double subscript.</p>
+<p><strong>Green</strong> when the scanner prints: every file zero outside the whitelist, and inside it nothing but the whitelisted sites — the base letters that name the sector as a noun and the lowercase letters that a rule statement must print in order to forbid them. Today the scanner prints no site to go: the two root digests read zero, against 1 705 when the phase list above was written. <strong>Red</strong> when a base letter in an article's math span names an object, when a lowercase letter stands outside a rule mention, when one label carries two senses in one article, or when a math span has unbalanced braces or a double subscript.</p>
 <p><strong>The rendered check is not optional.</strong> KaTeX accepts <code>\Xi_{\mathrm{Hig}}</code>, <code>\tilde\Xi_{\mathrm{sp},L}</code>, <code>\bar{\tilde\Xi}_{f}</code>, <code>\xi_{\mathrm{grv}}</code>, <code>\digamma_{\mathrm{npo},00}</code> and <code>\digamma_{\mathrm{sesq,r}}</code>; it does not accept an unbraced multi-character subscript, and it does not accept a Unicode $\Phi$ inside <code>\mathrm</code>. Every repaired file was checked for dollar parity, brace balance per math span, and the double-subscript shape, a label slot immediately followed by an underscore, before it was closed.</p>
       </div>
     </main>

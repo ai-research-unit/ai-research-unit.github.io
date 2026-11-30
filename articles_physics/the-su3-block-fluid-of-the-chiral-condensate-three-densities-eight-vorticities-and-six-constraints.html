@@ -90,11 +90,12 @@ $$</p>
 <p>$$
 \Xi=
 \begin{pmatrix}
-\sigma &amp; \varphi^{\dagger}\\
-\varphi &amp; \Xi_{3}
+\sigma &amp; \Xi_{\mathrm{ofb}}^{\dagger}\\
+\Xi_{\mathrm{ofb}} &amp; \Xi_{3}
 \end{pmatrix},
 $$</p>
-<p><strong>with $\sigma$ real, $\varphi$ a complex three-vector and $\Xi_{3}$ Hermitian $3\times3$.</strong> The count is $1+6+9=16$, which is the parent's sixteen real components and not a truncation of them. <strong>The strong sector's condensate is the block $\Xi_{3}$; the singlet $\sigma$ and the off-block vector $\varphi$ are the two pieces the stabiliser does not act on in the same way.</strong></p>
+<p><strong>with $\sigma$ real, $\Xi_{\mathrm{ofb}}$ a complex three-vector and $\Xi_{3}$ Hermitian $3\times3$.</strong> The count is $1+6+9=16$, which is the parent's sixteen real components and not a truncation of them. <strong>The strong sector's condensate is the block $\Xi_{3}$; the singlet $\sigma$ and the off-block vector $\Xi_{\mathrm{ofb}}$ are the two pieces the stabiliser does not act on in the same way.</strong></p>
+<p><strong>The received letters, recorded once.</strong> The literature writes this off-block triplet φ; this article writes $\Xi_{\mathrm{ofb}}$ for the triplet and $J_{\mathrm{ofb}}$ for its source. The letter Φ is otherwise the material sector alone, in $\mathbb{B}_{\Phi}$ and $\tilde\nabla_{\Phi}$.</p>
 <p><strong>The eight connections act on the three.</strong> The adjoint of $\mathrm{SU}(3)$ is eight-dimensional; the breaking that produces the group supplies $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$, so one abelian direction sits beside the eight, the $B-L$ direction of <a href="the-symmetry-group-su3-of-the-strong-force.html">the symmetry article</a>. <strong>That direction is the trace of the frame that diagonalises the block</strong>: a $\mathrm{U}(3)$ frame has nine parameters, six of them the physical off-diagonal velocities, and the three diagonal ones are the frame's gauge directions, whose sum is $B-L$. <strong>So the strong sector's vorticity has eight components and its frame has the ninth beside them.</strong></p>
 <p><strong>The three densities are the eigenvalues of the block, and the labels are signed as at the parent rung.</strong> They are densities on the branch where all three are non-negative, which is the branch the chiral condensate occupies; off it they are eigenvalue labels and carry no positivity. Write</p>
 <p>$$
@@ -117,7 +118,7 @@ S_{3}=\int\mathrm{d}^{4}r\;\Bigl\{\operatorname{tr}(D_{\imath}\Xi_{3})^{\dagger}
 -V_{3}(\sigma,\Xi_{3})
 +\bar\xi_{f}(-i\gamma_{\imath}D_{\imath})\xi_{f}\Bigr\}.
 $$</p>
-<p><strong>The kinetic term is the parent's with $\varphi=0$ and $\sigma$ constant.</strong> Expanding the parent's $\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ gives $\operatorname{tr}(D\Xi_{3})^{\dagger}(D\Xi_{3})+2(D\varphi)^{\dagger}(D\varphi)+(\partial\sigma)^{2}$; <strong>setting the off-block to zero drops the second term and leaves the first</strong>. The potential is the parent's $V(\Xi)$ restricted to the block, and it is a function of the three invariants $\operatorname{tr}\Xi_{3}^{n}$ and of $\sigma$.</p>
+<p><strong>The kinetic term is the parent's with $\Xi_{\mathrm{ofb}}=0$ and $\sigma$ constant.</strong> Expanding the parent's $\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ gives $\operatorname{tr}(D\Xi_{3})^{\dagger}(D\Xi_{3})+2(D\Xi_{\mathrm{ofb}})^{\dagger}(D\Xi_{\mathrm{ofb}})+(\partial\sigma)^{2}$; <strong>setting the off-block to zero drops the second term and leaves the first</strong>. The potential is the parent's $V(\Xi)$ restricted to the block, and it is a function of the three invariants $\operatorname{tr}\Xi_{3}^{n}$ and of $\sigma$.</p>
 <p><strong>The fluid's object table is the parent's, cut down.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -173,16 +174,16 @@ $$</p>
 <p><strong>The failure is one term and it is the same term as the vorticity's transport.</strong> No linear combination of the eight is ordinarily conserved: such a combination would be a central element of $\mathfrak{su}(3)$, and $\mathfrak{su}(3)$ is simple. <strong>So the strong fluid conserves its current covariantly and conserves no colour charge ordinarily</strong>, exactly as the primordial fluid conserves none of the fifteen.</p>
 <p><strong>The Gauss law is the constraint in place of an incompressibility.</strong> The temporal component of the Yang–Mills equation carries no $\partial_{t}^{2}$ of $A_{0}$ because the eight have no mass term; it fixes $A_{0}$ from the charges. <strong>The fluid has no pressure-driven incompressibility; it has a Gauss law</strong>, and that is the same structural statement the parent makes for the fifteen.</p>
 <h2 id="the-six-constraints-and-the-price-of-the-restriction">The Six Constraints, and the Price of the Restriction</h2>
-<p><strong>Setting $\varphi=0$ is a choice, and a choice must be maintained.</strong> The off-block components of the parent's scalar equation at $\varphi=0$ read</p>
+<p><strong>Setting $\Xi_{\mathrm{ofb}}=0$ is a choice, and a choice must be maintained.</strong> The off-block components of the parent's scalar equation at $\Xi_{\mathrm{ofb}}=0$ read</p>
 <p>$$
-D_{\imath}D_{\imath}\varphi+\frac{\partial V}{\partial\varphi^{\dagger}}\Big|_{\varphi=0}=J_{\varphi}.
+D_{\imath}D_{\imath}\Xi_{\mathrm{ofb}}+\frac{\partial V}{\partial\Xi_{\mathrm{ofb}}^{\dagger}}\Big|_{\Xi_{\mathrm{ofb}}=0}=J_{\mathrm{ofb}}.
 $$</p>
-<p><strong>If the potential is a polynomial in the invariants, its derivative at zero vanishes</strong>, because every invariant that carries $\varphi$ carries it at least quadratically; the six equations then reduce to $D^{2}\varphi=J_{\varphi}$. For $\varphi=0$ to persist, the off-block source must vanish:</p>
+<p><strong>If the potential is a polynomial in the invariants, its derivative at zero vanishes</strong>, because every invariant that carries $\Xi_{\mathrm{ofb}}$ carries it at least quadratically; the six equations then reduce to $D^{2}\Xi_{\mathrm{ofb}}=J_{\mathrm{ofb}}$. For $\Xi_{\mathrm{ofb}}=0$ to persist, the off-block source must vanish:</p>
 <p>$$
-J_{\varphi}=0.
+J_{\mathrm{ofb}}=0.
 $$</p>
 <p><strong>This is the restriction's price, and it is six equations.</strong> They are not fluid equations: they do not involve the three densities or the flow, and they constrain the source instead. <strong>A reader who omits them has assumed that the strong sector is closed under the parent's dynamics, which it is not.</strong></p>
-<p><strong>The boundary is sharp and it is honest.</strong> The strong fluid is the $3\times3$ block's chart on the surface $J_{\varphi}=0$. Where the quark source populates the off-block direction, the chart is not a solution and the restriction is only a parametrisation. <strong>The corpus's own tier language calls this a Layer-B statement</strong>: the group has an address, and the algebra is not entered.</p>
+<p><strong>The boundary is sharp and it is honest.</strong> The strong fluid is the $3\times3$ block's chart on the surface $J_{\mathrm{ofb}}=0$. Where the quark source populates the off-block direction, the chart is not a solution and the restriction is only a parametrisation. <strong>The corpus's own tier language calls this a Layer-B statement</strong>: the group has an address, and the algebra is not entered.</p>
 <h2 id="the-equation-of-state">The Equation of State</h2>
 <p><strong>The potential is a function of the block's invariants, and it is not barotropic in general.</strong></p>
 <p>$$
@@ -197,7 +198,7 @@ $$</p>
 <p><strong>The pressure is not the trace anomaly.</strong> <a href="the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">The sector's thermodynamics</a> supplies the anomaly identity $\varepsilon-3p=(\beta/2g)\langle F^{2}\rangle$, which is one combination. <strong>The equation of state above is the piece the thermal closure was missing</strong>, and it is available here because the block's potential is available.</p>
 <h2 id="their-solutions">Their Solutions</h2>
 <p><strong>Three exact configurations, and no generic solution.</strong></p>
-<p><em>The homogeneous condensate.</em> $\Xi_{3}=\rho\,\mathbb{1}_{3}$, $\varphi=0$, $A=0$, $\sigma$ constant. The block's equation reduces to $\partial V_{3}/\partial\rho=0$, which is the minimum condition. The fluid is at rest, the vorticity vanishes, and the pressure is $-V_{3}$. <strong>This is the sector's vacuum and it is the only configuration in which all three densities are equal.</strong></p>
+<p><em>The homogeneous condensate.</em> $\Xi_{3}=\rho\,\mathbb{1}_{3}$, $\Xi_{\mathrm{ofb}}=0$, $A=0$, $\sigma$ constant. The block's equation reduces to $\partial V_{3}/\partial\rho=0$, which is the minimum condition. The fluid is at rest, the vorticity vanishes, and the pressure is $-V_{3}$. <strong>This is the sector's vacuum and it is the only configuration in which all three densities are equal.</strong></p>
 <p><em>The symmetric-point wave.</em> $\Xi_{3}=\rho(x)\,\mathbb{1}_{3}$ with $\rho$ a function of one coordinate. The block's equation becomes the Klein–Gordon equation for $\rho$ with the potential $V_{3}(\rho,\sigma)$; <strong>the three labels move together and the fluid has one degree of freedom.</strong> The solution is the strong sector's condensate wave, and it is a solution of the restricted chart, not of the parent.</p>
 <p><em>The pure-gauge configuration.</em> $\Xi_{3}=\rho\,\mathbb{1}_{3}$ and $A_{\imath}=i g_{3}^{-1}U_{3}\partial_{\imath}U_{3}^{\dagger}$ with $U_{3}(x)$ unitary. The condensate is central, so $D_{\imath}\Xi_{3}=0$; the curvature vanishes, the current vanishes, and continuity is exact. <strong>The flow is a gauge artefact and the fluid is at rest</strong>, which is the strong sector's version of the parent's pure-gauge configuration.</p>
 <p><strong>No generic solution is known.</strong> The eight Yang–Mills equations are not integrable in closed form, and the block's equation couples the three labels to them. <strong>The article's claim is the chart and the three exact configurations, not a solution of the sector.</strong></p>
@@ -207,11 +208,11 @@ $$</p>
 <li>The eight connections are the adjoint of the stabiliser; the ninth direction is the $\mathrm{U}(3)$ trace, identified with $B-L$.</li>
 <li>The ordinary continuity fails by $-g_{3}f_{abc}A_{b}j_{c}$, the same term as the vorticity's transport.</li>
 <li>No linear combination of the eight is ordinarily conserved, because $\mathfrak{su}(3)$ is simple.</li>
-<li>The restriction is consistent only on $J_{\varphi}=0$; the six off-block equations are constraints and not fluid equations.</li>
+<li>The restriction is consistent only on $J_{\mathrm{ofb}}=0$; the six off-block equations are constraints and not fluid equations.</li>
 <li>At the symmetric point the three densities collapse to one and $\operatorname{tr}\Xi_{3}=3\rho$ is the chiral condensate.</li>
 </ol>
 <h2 id="open-questions">Open Questions</h2>
-<p><strong>The six constraints' dynamics.</strong> The chart is restricted to $J_{\varphi}=0$. Whether the off-block components can be integrated out, and what stress they leave behind, is not computed.</p>
+<p><strong>The six constraints' dynamics.</strong> The chart is restricted to $J_{\mathrm{ofb}}=0$. Whether the off-block components can be integrated out, and what stress they leave behind, is not computed.</p>
 <p><strong>The condensate's value.</strong> $\operatorname{tr}\Xi_{3}=3\rho$ is the chart's reading of the condensate. The dynamics that fixes $\rho$, and the finite-temperature potential the thermal slot waits on, are not computed.</p>
 <h2 id="summary">Summary</h2>
 <p><strong>The strong sector's fluid is the primordial fluid restricted to the $3\times3$ block of the condensate: three densities, a $\mathrm{U}(3)$ frame, eight vorticities and the block's potential.</strong> The equations are the block's equation and the eight Yang–Mills equations; continuity is covariant and no colour charge is ordinarily conserved; the Gauss law replaces an incompressibility.</p>
@@ -230,7 +231,7 @@ $$</p>
 <td>the $3\times3$ block of the Hermitian condensate</td>
 </tr>
 <tr>
-<td>$\sigma,\varphi$</td>
+<td>$\sigma,\Xi_{\mathrm{ofb}}$</td>
 <td>the singlet and the off-block triplet</td>
 </tr>
 <tr>
@@ -250,7 +251,7 @@ $$</p>
 <td>the restricted potential</td>
 </tr>
 <tr>
-<td>$J_{3},J_{\varphi}$</td>
+<td>$J_{3},J_{\mathrm{ofb}}$</td>
 <td>the triplet and off-block sources</td>
 </tr>
 <tr>
