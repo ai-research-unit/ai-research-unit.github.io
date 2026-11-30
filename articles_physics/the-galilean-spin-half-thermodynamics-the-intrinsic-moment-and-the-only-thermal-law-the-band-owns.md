@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** Of all the thermal slots this is the one where **the physics is closest to being written**: the two-level system with a Zeeman splitting is the smallest thermal object there is, and this band supplies the object and its energy and not the average.
 
-**The scope.** The Galilean spin-half carrier with an intrinsic moment, no $\hbar$ as a quantum of action, no occupations.
+**The scope.** The Galilean spin-half carrier with an intrinsic moment, no $h$ as a quantum of action, no occupations.
 
 **Position.** Second of the two Galilean thermal articles whose fluid slots state an absence.
 
@@ -32,7 +32,7 @@ $$
 
 ## Why There Is No Bath Here
 
-**A bath needs a state space with cells, and this band's state space has none.** The corpus's thermal closure is written for a density operator on a Hilbert space: the Gibbs weight $e^{-\beta H}$ is a trace, and a trace counts states. **A band with no $\hbar$ has no cell in phase space**, so the same construction would be an integral over field configurations and not a trace — which is what the classical rungs say in their own slots, that a classical spinor has no occupation numbers and a thermal state would be a distribution over configurations rather than over states.
+**A bath needs a state space with cells, and this band's state space has none.** The corpus's thermal closure is written for a density operator on a Hilbert space: the Gibbs weight $e^{-\beta H}$ is a trace, and a trace counts states. **A band with no $h$ has no cell in phase space**, so the same construction would be an integral over field configurations and not a trace — which is what the classical rungs say in their own slots, that a classical spinor has no occupation numbers and a thermal state would be a distribution over configurations rather than over states.
 
 **So the object that is missing is the measure and not the formula.** $\langle\mu\rangle=\mu\tanh(\mu B/T)$ presupposes a sum over two states; **this band supplies the two energies and not the sum**, and no rearrangement of $U_{\pm}$ produces a trace.
 
@@ -55,7 +55,7 @@ $$
 1. $U_{\pm}=\mp\mu B$ and $\Delta U=2\mu B$.
 2. The Boltzmann average needs $T$, which the band does not supply.
 3. $\langle\mu\rangle\to\mu$ as $B/T\to\infty$.
-4. The Gibbs weight is a trace over states, so a band with no $\hbar$ and no cell has no trace to take.
+4. The Gibbs weight is a trace over states, so a band with no $h$ and no cell has no trace to take.
 5. At $J=\tfrac12$ the Curie constant is three times the classical one, and $J$ is not a datum of this band.
 
 ## Summary

@@ -42,7 +42,7 @@ $$
 $$
 p=\tfrac12\dot\varphi^{2}-\tfrac16(\partial\varphi)^{2}-V
 \qquad\text{with}\qquad
-Q_{\mathrm{qnt}}=-\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+Q_{\mathrm{qnt}}=-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 **so a state whose density varies has a pressure that varies with direction.** The stress is not isotropic, **and an anisotropic stress has no scalar equation of state at all** — it has three principal pressures, of which the closure's $p$ is the average.
@@ -81,7 +81,7 @@ $$
 | symbol | meaning |
 |---|---|
 | $\varphi$, $\rho$ | the scalar and its number density |
-| $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{\hbar^{2}}{2m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ |
+| $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{h^{2}}{8\pi^{2}m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ |
 | $w\in[-1,1]$ | the equation-of-state parameter's range over the roll |
 
 ## Further Reading

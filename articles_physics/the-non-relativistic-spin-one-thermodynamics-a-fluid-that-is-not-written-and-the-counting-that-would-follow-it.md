@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** The band's absence is **one object wide**: the density is available as $|\psi|^{2}$ summed over the three components and the order parameter is written, **and what is missing is the flow**, without which no pressure can be defined in the band's own variables.
 
-**The scope.** The non-relativistic spin-one field: three components, Galilean, $\hbar$, no pair creation. **No coupling.**
+**The scope.** The non-relativistic spin-one field: three components, Galilean, $h$, no pair creation. **No coupling.**
 
 **Position.** First of the non-relativistic quantum band's thermal articles, and one of the two whose fluid slot carries no flow.
 

@@ -7,14 +7,14 @@
 **The answer.**
 
 $$
-\boxed{\;n=\sum_{a}\lvert\psi_{a}\rvert^{2}\ \text{exists},\qquad \text{the order parameter}\in\mathbb{CP}^{2}\ \text{exists},\qquad \vec v=\frac{\hbar}{m}\nabla S\ \text{does not};\qquad g=3,\ p=\tfrac23\varepsilon\ \text{at high }T.\;}
+\boxed{\;n=\sum_{a}\lvert\psi_{a}\rvert^{2}\ \text{exists},\qquad \text{the order parameter}\in\mathbb{CP}^{2}\ \text{exists},\qquad \vec v=\frac{h}{2\pi m}\nabla S\ \text{does not};\qquad g=3,\ p=\tfrac23\varepsilon\ \text{at high }T.\;}
 $$
 
 **Two statements, and the second is the boundary.** The band supplies the density and the order parameter: $n$ is the modulus squared of the three-component field, and the direction of that field up to a phase is the spin-one condensate's order parameter, a point of $\mathbb{CP}^{2}$. **It does not supply the flow**, because the band writes a state space and a condensate functional and no phase dynamics.
 
 **The article's thesis.** The absence is **one object wide**. A fluid needs a density, a velocity and a stress; the band has the first and the order parameter that would orient the second, and it has neither the second nor the third. **The counting of quanta is exact and can be stated without the flow**, and that is the one quantitative statement the slot can make.
 
-**The scope.** The non-relativistic spin-one field: three complex components, Galilean kinematics, $\hbar$ present, no pair creation, no coupling. **The band's action slot is empty**, and this article does not pretend to an action it does not have.
+**The scope.** The non-relativistic spin-one field: three complex components, Galilean kinematics, $h$ present, no pair creation, no coupling. **The band's action slot is empty**, and this article does not pretend to an action it does not have.
 
 **Position.** The band's fluid slot, before [the band's thermal slot](the-non-relativistic-spin-one-thermodynamics-a-fluid-that-is-not-written-and-the-counting-that-would-follow-it.html). It states the missing object the thermal article inherits.
 
@@ -27,7 +27,7 @@ $$
 | density | $n=\sum_{a}\lvert\psi_{a}\rvert^{2}$ | available |
 | order parameter | the direction of $\psi$ up to a phase, a point of $\mathbb{CP}^{2}$ | available |
 | spin density | the vector $\vec P=\psi^{\dagger}\vec S\psi$ | available |
-| flow | $\vec v=\frac{\hbar}{m}\nabla S$ | **missing** |
+| flow | $\vec v=\frac{h}{2\pi m}\nabla S$ | **missing** |
 | stress and pressure | the stress of the three-component field | **missing** |
 
 **The count of the order parameter is four.** A nonzero complex three-vector has six real components; the modulus is one and the overall phase is one, so the direction up to a phase is a point of $\mathbb{CP}^{2}$, of real dimension four. **The band's condensate article writes exactly that object**, and it is the same four-parameter order parameter the spin-one literature uses.
@@ -41,8 +41,8 @@ $$
 **A flow is a derivative of a phase, and the band has no phase equation.**
 
 $$
-\psi_{a}=\sqrt{n}\,\xi_{a}\,e^{iS/\hbar},\qquad
-\vec v=\frac{\hbar}{m}\nabla S,
+\psi_{a}=\sqrt{n}\,\xi_{a}\,e^{2\pi iS/h},\qquad
+\vec v=\frac{h}{2\pi m}\nabla S,
 $$
 
 **with $\xi^{\dagger}\xi=1$.** The decomposition is exact wherever $\psi\neq0$; the density is $n$, the order parameter is the class of $\xi$ up to a phase, and the velocity is the phase's gradient. **The band writes $n$ and the class of $\xi$; it does not write $S$.**
@@ -78,7 +78,7 @@ $$
 ## Checks
 
 1. A nonzero complex three-vector has $6$ real components $=1$ modulus $+1$ phase $+4$ order parameter.
-2. The density $n=\sum_{a}\lvert\psi_{a}\rvert^{2}$ exists; the velocity $\frac{\hbar}{m}\nabla S$ does not.
+2. The density $n=\sum_{a}\lvert\psi_{a}\rvert^{2}$ exists; the velocity $\frac{h}{2\pi m}\nabla S$ does not.
 3. The spin density $\vec P=\psi^{\dagger}\vec S\psi$ is bounded by the density and saturates on the polar and ferromagnetic states.
 4. Three components, Bose statistics, $g=3$, $p=\tfrac23\varepsilon$ at high $T$.
 5. A uniform condensate has zero pressure and zero flow; a vortex needs the missing phase.

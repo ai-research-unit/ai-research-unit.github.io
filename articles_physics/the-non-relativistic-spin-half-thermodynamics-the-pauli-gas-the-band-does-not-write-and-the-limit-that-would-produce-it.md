@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** This is the cleanest case in the block of a thermal state that **exists but is not the band's**: it belongs to the non-relativistic quantum band's physical content and to the free spin-half band's derivation, **and the band's fluid is written while its thermal state is not, because the fluid has stresses and no equation of state.**
 
-**The scope.** The Pauli field: two components, Galilean, $\hbar$, spin one half. **No coupling; the flow is the Pauli fluid's.**
+**The scope.** The Pauli field: two components, Galilean, $h$, spin one half. **No coupling; the flow is the Pauli fluid's.**
 
 **Position.** Second of the two non-relativistic quantum thermal articles whose fluid slots are written.
 

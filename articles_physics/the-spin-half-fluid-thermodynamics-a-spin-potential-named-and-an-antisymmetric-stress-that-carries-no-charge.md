@@ -40,7 +40,7 @@ $$
 \mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n+\mu_{\mathrm{spn}}\,\mathrm{d}s .
 $$
 
-**The third term is the article's whole content.** In the corpus's spin-fluid articles the object $\mu_{\mathrm{spn}}$ appears as the potential conjugate to the spin density; **in this band it is not computed, not bounded and not named in any action.** The band's action has one coupling, $\hbar$ and $m$, and neither is a spin potential.
+**The third term is the article's whole content.** In the corpus's spin-fluid articles the object $\mu_{\mathrm{spn}}$ appears as the potential conjugate to the spin density; **in this band it is not computed, not bounded and not named in any action.** The band's action carries the constants $\frac{h}{2\pi}$ and $m$, and neither is a spin potential.
 
 **The consequence is a determinacy failure with a concrete witness.** Two configurations with the same $n$ and the same $\varepsilon$ and different spin density are both solutions of the same equations; **their entropies differ**, because the spin degree of freedom is a phase space of its own. **So $\sigma$ is not a function of the closure's three data**, and no manipulation of the free Dirac field supplies the missing variable.
 

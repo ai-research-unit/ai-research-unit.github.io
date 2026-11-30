@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The non-quantum Proca band](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html) has a stress and no $\hbar$. **What survives of the thermodynamic closure when the field is classical, and what is the one thing that cannot survive?**
+**The question.** [The non-quantum Proca band](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html) has a stress and no $h$. **What survives of the thermodynamic closure when the field is classical, and what is the one thing that cannot survive?**
 
 **The answer.**
 
@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** The band is **exact in its mechanics and empty in its statistics**, and the substitution is precise: where the quantised band counts three polarisations, this one has a constraint and a longitudinal mode that is a functional of the transverse one.
 
-**The scope.** The Proca field with $\hbar\to0$: four components, a primary constraint, the longitudinal mode determined. **No occupation numbers, no Fock space.**
+**The scope.** The Proca field with $h\to0$: four components, a primary constraint, the longitudinal mode determined. **No occupation numbers, no Fock space.**
 
 **Position.** First of the three relativistic non-quantum thermal articles, all of which have fluid slots.
 
@@ -26,7 +26,7 @@ $$
 \varepsilon=p=\tfrac12m^{2}r^{2},\qquad c_{s}^{2}=1 .
 $$
 
-**The non-quantum limit changes the action's derivative count and not its algebra**, so the only equation of state the band can have is the stiff one. **That is worth stating because it is a case where a limit does nothing**: the thermal content is the same at $\hbar\neq0$ and $\hbar=0$ for the single-mode configuration.
+**The non-quantum limit changes the action's derivative count and not its algebra**, so the only equation of state the band can have is the stiff one. **That is worth stating because it is a case where a limit does nothing**: the thermal content is the same at $h\neq0$ and $h=0$ for the single-mode configuration.
 
 **What the limit does change is the counting.**
 

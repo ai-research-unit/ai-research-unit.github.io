@@ -10,7 +10,7 @@ $$
 \boxed{\;\text{an action, a Hamilton--Jacobi equation and a flow; no propagator, no path integral and no interference.}\;}
 $$
 
-**Two statements.** **The action is the classical functional, and its variation is the equation of motion**, so the apparatus-shaped object is the flow that the action generates. **And the action is not exponentiated into an amplitude**: the only place $e^{iS/\hbar}$ appears in the band is the stationary-phase lemma that derives the classical path from a sum over histories, and that lemma is used to remove the sum, not to keep it.
+**Two statements.** **The action is the classical functional, and its variation is the equation of motion**, so the apparatus-shaped object is the flow that the action generates. **And the action is not exponentiated into an amplitude**: the only place $e^{2\pi iS/h}$ appears in the band is the stationary-phase lemma that derives the classical path from a sum over histories, and that lemma is used to remove the sum, not to keep it.
 
 **The scope.** Non-relativistic, non-quantum, spin-zero origin: the classical free particle, the harmonic oscillator, the central-force problem and the classical Coulomb problem. **The carrier is a worldline, not a field.**
 
@@ -34,7 +34,7 @@ $$
 
 **and the flow is $\dot q=\partial H/\partial p$.** The action is a generating function, not a phase.
 
-**The action is not exponentiated into an amplitude.** A quantum apparatus uses $e^{iS/\hbar}$ and sums over paths; the band uses the same phase once, in the stationary-phase lemma, and what the lemma leaves is the stationary path and its flow. **$h$ enters there as the inverse scale of the phase and nowhere in the equation of motion.**
+**The action is not exponentiated into an amplitude.** A quantum apparatus uses $e^{2\pi iS/h}$ and sums over paths; the band uses the same phase once, in the stationary-phase lemma, and what the lemma leaves is the stationary path and its flow. **$h$ enters there as the inverse scale of the phase and nowhere in the equation of motion.**
 
 ## The Flow as the Propagator-Shaped Object
 
@@ -84,7 +84,7 @@ $$
 2. The Hamilton--Jacobi equation is the phase-space form of the same statement.
 3. The flow is the classical analogue of a propagator.
 4. The Van Vleck determinant is a classical second variation, not a quantum correction.
-5. The phase $e^{iS/\hbar}$ appears only in the stationary-phase lemma, and there is no sum over paths and no interference.
+5. The phase $e^{2\pi iS/h}$ appears only in the stationary-phase lemma, and there is no sum over paths and no interference.
 6. There is no state space and no Born rule, and $h$ enters only as the phase's inverse scale.
 7. The central-force and Coulomb symmetries are classical consequences of the action.
 

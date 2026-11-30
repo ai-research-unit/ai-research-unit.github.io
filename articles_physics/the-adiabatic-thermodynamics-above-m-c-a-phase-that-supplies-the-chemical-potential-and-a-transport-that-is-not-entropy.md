@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** The corner supplies one of the closure's three independent data — the frequency — and cannot supply the other two, because a phase carries one frequency and no occupation. **What the corner does add is a controlled statement about accuracy**: the thermal error and the eikonal error are the same order, so a distribution of the width the corner can resolve smears the phase by exactly the corner's own parameter.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, one fast phase, one slow amplitude, $\hbar$ restored. **"Adiabatic" here never means isentropic**, and the corpus's scope line says so.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, one fast phase, one slow amplitude, $h$ restored. **"Adiabatic" here never means isentropic**, and the corpus's scope line says so.
 
 **Position.** Fourth article above VR: [the action](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) writes the corner, [the field equations](the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html) derive its pair, [the fluid](the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html) reads it as flow, and this one reads the state.
 
@@ -56,7 +56,7 @@ $$
 
 **Three cases, and the third is the corner's error statement.**
 
-**A plane wave in vacuum.** $S=k\!\cdot\!x$, $A$ constant: $\mu=\hbar\omega$, $\sigma=0$, $\varepsilon=0$. **The closure's every relation holds trivially and none of them is tested.**
+**A plane wave in vacuum.** $S=k\!\cdot\!x$, $A$ constant: $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$, $\varepsilon=0$. **The closure's every relation holds trivially and none of them is tested.**
 
 **A slowly varying amplitude.** $A=A(x)$ with $\varepsilon\ll1$: the phase is unchanged to first order and the current is conserved to $O(\varepsilon^{2})$. **The state is still a single mode**, so the entropy is still zero and the "thermodynamics" is the degenerate one.
 

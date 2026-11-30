@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** This is the one band where the closure is **already in the fluid**, and the master section says so: for an ordinary fluid the thermodynamic closure *is* the equation of state, and the band writes it. **What the band lacks is a state**, and its absence has a precise cost: it can say how much mechanical energy is lost and not how much entropy is gained.
 
-**The scope.** The non-relativistic, non-quantum fluid: Euler, continuity, vorticity, a barotropic equation of state, a viscous stress. **No $\hbar$, no $c$, no density operator.**
+**The scope.** The non-relativistic, non-quantum fluid: Euler, continuity, vorticity, a barotropic equation of state, a viscous stress. **No $h$, no $c$, no density operator.**
 
 **Position.** The band's thermal slot, and the one place in the block where the closure is an identification rather than an absence.
 

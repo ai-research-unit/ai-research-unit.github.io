@@ -36,7 +36,7 @@ $$
 
 **The rotor is not a path integral.** It is the exponential of the generator $\vec B\cdot\vec J$, and it acts on a single vector; there is no sum over histories, no coherent state and no phase space. **The equation is an ODE, not a field equation**, and its solution is a one-parameter family of rotations.
 
-**The angle is the Larmor phase**, and it is a classical angle: it is the product $\pm\omega_L t$, not an action over $\hbar$. **The band has no $\hbar$**, so the phase cannot be split into a quantum phase and a classical correction.
+**The angle is the Larmor phase**, and it is a classical angle: it is the product $\pm\omega_L t$, not an action over $\frac{h}{2\pi}$. **The band has no $h$**, so the phase cannot be split into a quantum phase and a classical correction.
 
 ## The Moment Without a Density
 
@@ -62,7 +62,7 @@ $$
 
 **No coherent state.** The moment is a classical vector, and its orientations are a sphere; a coherent state would be a quantum state over that sphere, and the band has no quantum state.
 
-**No Planck constant.** The Larmor frequency is $\gamma B$, not an energy over $\hbar$; no equation of motion carries $h$, and the precession angle is a classical phase.
+**No Planck constant.** The Larmor frequency is $\gamma B$, not an energy over $\frac{h}{2\pi}$; no equation of motion carries $h$, and the precession angle is a classical phase.
 
 **No density and no flow.** The moment is primitive; the magnetization is a fluid object and the band does not write the fluid.
 
@@ -72,7 +72,7 @@ $$
 
 **The Einstein--de Haas and Barnett effects.** The reciprocity of the gyromagnetic coupling, written as rotor equations. **They are the band's applications**, and they do not need a propagator.
 
-**The classical $g=2$.** The double-cover factor of the rotor, with the moment's magnitude imported because it needs the absent $\hbar$. **That is the band's sharpest statement about spin**, and it is a statement about the rotor rather than a Feynman rule.
+**The classical $g=2$.** The double-cover factor of the rotor, with the moment's magnitude imported because it needs the absent $h$. **That is the band's sharpest statement about spin**, and it is a statement about the rotor rather than a Feynman rule.
 
 ## Checks
 
@@ -82,7 +82,7 @@ $$
 4. The moment is primitive and the density is absent.
 5. A spin path integral would need a coherent state and a density, neither of which the band has.
 6. $g=2$ comes from the rotor's double cover, and the anomaly is outside the band.
-7. There is no $\hbar$, no coherent state and no magnetization.
+7. There is no $h$, no coherent state and no magnetization.
 
 ## Summary
 

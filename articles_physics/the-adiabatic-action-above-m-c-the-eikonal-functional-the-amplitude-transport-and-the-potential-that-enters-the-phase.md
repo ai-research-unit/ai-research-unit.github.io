@@ -7,7 +7,7 @@
 **The answer, in one box.**
 
 $$
-\boxed{\;\mathcal{L}\bigl[A e^{iS/\hbar}\bigr]\;\longrightarrow\;\underbrace{(\partial S)^{2}=\frac{V'(A)}{A}}_{\text{one equation for }S}\quad+\quad\underbrace{\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0}_{\text{one equation for }A^{2}}\;}
+\boxed{\;\mathcal{L}\bigl[A e^{2\pi iS/h}\bigr]\;\longrightarrow\;\underbrace{(\partial S)^{2}=\frac{V'(A)}{A}}_{\text{one equation for }S}\quad+\quad\underbrace{\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0}_{\text{one equation for }A^{2}}\;}
 $$
 
 **The adiabatic corner replaces one field equation by two equations**, and the two are the real and imaginary parts of one substituted action. **The first is the eikonal equation**: the phase's gradient is the local mass shell, and the potential enters it because $V'(A)/A$ is an effective mass. **The second is the transport of the amplitude squared**, and it is the current's conservation written in the corner's variables.
@@ -23,14 +23,14 @@ $$
 **One substitution, written on the scalar and then on the other two sectors.**
 
 $$
-\Xi(x)=A(x)\,e^{iS(x)/\hbar},
+\Xi(x)=A(x)\,e^{2\pi iS(x)/h},
 \qquad
 A=A^{\dagger},
 \qquad
 S\ \text{real},
 $$
 
-**with $A$ varying on a scale long compared with $1/|\partial S|$**, in the units $\hbar=1$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. **The corpus's corner writes the same object with $h$** — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, $\hbar=h/2\pi$: the displays below carry no $\hbar$ because the units remove it, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; **the two orders that survive are the two equations of the box**, and the next order is the corner's error.
+**with $A$ varying on a scale long compared with $1/|\partial S|$**, in the units of $\frac{h}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. **The corpus's corner writes the same object with $h$** — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; **the two orders that survive are the two equations of the box**, and the next order is the corner's error.
 
 **The substitution is made one mode at a time, and that is a fact about this phase rather than about the method.** $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; **what the corner approximates is each of the sixteen real modes separately**, which is [the corner](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html)'s phrase *one scalar mode at a time*. **The complex form is then a bookkeeping device for a real mode's two quadratures**, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. **A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.**
 
@@ -39,7 +39,7 @@ $$
 $$
 \mathcal{L}=\tfrac12(\partial\varphi)^{2}-V(\varphi),
 \qquad
-\varphi=A\,e^{iS/\hbar}
+\varphi=A\,e^{2\pi iS/h}
 \quad\Longrightarrow\quad
 \tfrac12(\partial\varphi)^{2}=\tfrac12\Bigl[(\partial A)^{2}-A^{2}(\partial S)^{2}+2iA\,\partial A\!\cdot\!\partial S-iA^{2}\partial^{2}S\Bigr].
 $$
@@ -83,10 +83,10 @@ $$
 **The potential enters the phase, and the entrance is additive along the ray.** For a background potential $V$ the accumulated phase is the corner's
 
 $$
-\chi=-\frac{2\pi}{h v}\int V\,dz=-\frac{1}{\hbar v}\int V\,dz,
+\chi=-\frac{2\pi}{h v}\int V\,dz,
 $$
 
-**with $v$ the velocity along the ray**; the $h$ is the one factor a normalisation cannot drop, since $\int V\,dz/v$ is an action and a phase is a number. **At $\hbar=1$ the display reads $\chi=-\int V\,dz/v$**, and the additive form is the content. **A potential therefore does not bend the ray in this approximation; it shifts the phase**, and the bending is the next order.
+**with $v$ the velocity along the ray**; the $h$ is the one factor a normalisation cannot drop, since $\int V\,dz/v$ is an action and a phase is a number. **With the action measured in units of $\frac{h}{2\pi}$ the display reads $\chi=-\int V\,dz/v$**, and the additive form is the content. **A potential therefore does not bend the ray in this approximation; it shifts the phase**, and the bending is the next order.
 
 **Above $M_{\mathrm{VR}}$ the potential is the scalar's own**, so the phase shift is the field's self-interaction, and it vanishes where the amplitude does. **Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential**, which is why the corner is written above $M_{\mathrm{VR}}$ and not at a vacuum.
 
@@ -151,7 +151,7 @@ $$
 
 ## Checks
 
-1. $\tfrac12(\partial\varphi)^{2}$ with $\varphi=Ae^{iS/\hbar}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.
+1. $\tfrac12(\partial\varphi)^{2}$ with $\varphi=Ae^{2\pi iS/h}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.
 2. $(\partial S)^{2}=V'(A)/A+\partial^{2}A/A$ is an identity once the field equation holds; the corner is the neglect of the second term.
 3. $\partial\!\cdot\!(A^{2}\partial S)=0$ is the current's conservation and is exact.
 4. On the trace direction $V'(A)/A=\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}A^{2}$, which is the coefficient multiplying $c$ in the trace-direction equation $\partial^{2}c+c[\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}c^{2}]=0$.
@@ -171,10 +171,10 @@ $$
 
 | symbol | meaning |
 |---|---|
-| $A$, $S$ | the slow amplitude and the fast phase, $\Xi=Ae^{iS/\hbar}$ |
+| $A$, $S$ | the slow amplitude and the fast phase, $\Xi=Ae^{2\pi iS/h}$ |
 | eikonal equation | $(\partial S)^{2}=V'(A)/A$, the local mass shell |
 | transport equation | $\partial\!\cdot\!(A^{2}\partial S)=0$, the current's conservation |
-| $\chi$ | the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ at $\hbar=1$ |
+| $\chi$ | the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ with the action in units of $\frac{h}{2\pi}$ |
 | $\partial^{2}A/A$ | the corner's error, the quantum potential |
 | commuting wave | a connection along one generator or the Cartan, where the exchange vanishes |
 

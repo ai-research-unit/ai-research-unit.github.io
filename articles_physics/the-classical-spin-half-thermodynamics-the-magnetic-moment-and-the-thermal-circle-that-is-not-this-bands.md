@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** The classical spinor's thermal content is **a single alignment formula that the corpus derives elsewhere**, in the thermal circle's band, and this band can name it and not derive it. **That is the useful shape of the refusal**: the object is known, its law is known, and the law is not this band's.
 
-**The scope.** The non-quantum Dirac field: four components, $\hbar\to0$, the BMT precession, no exclusion principle because there are no occupations.
+**The scope.** The non-quantum Dirac field: four components, $h\to0$, the BMT precession, no exclusion principle because there are no occupations.
 
 **Position.** Second of the three relativistic non-quantum thermal articles, all with fluid slots.
 

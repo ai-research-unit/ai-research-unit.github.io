@@ -7,10 +7,10 @@
 **The answer.**
 
 $$
-\boxed{\;\text{no } c,\ \text{no }\hbar\ \Longrightarrow\ \text{no energy scale but the kinetic one};\qquad \text{the Galilean law of velocity addition is kinematic};\qquad \text{closure: none}.\;}
+\boxed{\;\text{no } c,\ \text{no }h\ \Longrightarrow\ \text{no energy scale but the kinetic one};\qquad \text{the Galilean law of velocity addition is kinematic};\qquad \text{closure: none}.\;}
 $$
 
-**Two statements.** **The band has one energy scale**, the kinetic energy, because it has neither $c$ nor $\hbar$ — so a temperature would be a unit and not a parameter of the theory. **And its one structural addition, the Galilean velocity addition, is a composition law for frames** and enters no Gibbs relation.
+**Two statements.** **The band has one energy scale**, the kinetic energy, because it has neither $c$ nor $h$ — so a temperature would be a unit and not a parameter of the theory. **And its one structural addition, the Galilean velocity addition, is a composition law for frames** and enters no Gibbs relation.
 
 **The article's thesis.** A thermodynamic closure needs a stress and a scale; **this band has a stress in its fluid slot and no scale that is not the kinetic one**, and stating that is the slot's content.
 
@@ -48,7 +48,7 @@ $$
 
 ## Checks
 
-1. The band has no $c$ and no $\hbar$, so the kinetic energy is the only scale.
+1. The band has no $c$ and no $h$, so the kinetic energy is the only scale.
 2. $\vec v=\vec v_{1}+\vec v_{2}$ is a composition of frames.
 3. No Gibbs relation contains a composition law.
 4. $p=nT$ with $T$ external is the only equation of state available.

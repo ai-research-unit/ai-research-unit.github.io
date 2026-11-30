@@ -14,7 +14,7 @@ $$
 
 **The article's thesis.** The band's thermal content is a single number and a sign. **The number is $\tfrac23$**, which is the equation of state of every non-relativistic monatomic gas and therefore the one place the corpus's thermal vocabulary can be checked against ordinary thermodynamics. **The sign is the trace's**, and it follows from $\varepsilon$ counting kinetic energy only.
 
-**The scope.** The non-relativistic scalar in the polar word: Schrödinger, mass $m$, $\hbar$, no rest energy, no pair creation. **The band's own error is the limit's**, $\epsilon^{2}$ on the amplitude's gradient.
+**The scope.** The non-relativistic scalar in the polar word: Schrödinger, mass $m$, $h$, no rest energy, no pair creation. **The band's own error is the limit's**, $\epsilon^{2}$ on the amplitude's gradient.
 
 **Position.** Third of the non-relativistic quantum band's thermal articles, and the one with a fluid to read: [the fluid equations](schrodinger-fluid-equations-from-the-polar-action.html) supply the density and the current.
 
@@ -23,7 +23,7 @@ $$
 **One display, and the standard result is the band's answer.**
 
 $$
-\varepsilon=\frac{\hbar^{2}}{2m}n\bigl\langle k^{2}\bigr\rangle,\qquad p=\frac{2}{3}\varepsilon,\qquad p=nT\ \text{(classical)},\qquad p\propto n^{5/3}\ \text{(degenerate)} .
+\varepsilon=\frac{h^{2}}{8\pi^{2}m}n\bigl\langle k^{2}\bigr\rangle,\qquad p=\frac{2}{3}\varepsilon,\qquad p=nT\ \text{(classical)},\qquad p\propto n^{5/3}\ \text{(degenerate)} .
 $$
 
 **The $\tfrac23$ is the equipartition count**: three translational degrees of freedom, each carrying $\tfrac12T$, against an energy that counts no rest mass. **The relativistic band's $\tfrac13$ is the same argument with $\varepsilon=3p$**, so the two numbers differ by the trace and not by a convention.

@@ -10,7 +10,7 @@ $$
 \boxed{\;\text{one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift; no new vertex, no new ghost and no new gauge parameter.}\;}
 $$
 
-**Two statements.** **A phase $e^{iS/\hbar}$ is an external wave and not a vertex**: the seven vertex types, the propagators and the one gauge parameter are the band's, and none of them moves. **And the phase shift is nonzero**: above $M_{\mathrm{VR}}$ the potential that enters the eikonal is the scalar's own six-term potential, so the accumulated phase is nonzero wherever the amplitude is. Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential, which is why the corner is written above $M_{\mathrm{VR}}$.
+**Two statements.** **A phase $e^{2\pi iS/h}$ is an external wave and not a vertex**: the seven vertex types, the propagators and the one gauge parameter are the band's, and none of them moves. **And the phase shift is nonzero**: above $M_{\mathrm{VR}}$ the potential that enters the eikonal is the scalar's own six-term potential, so the accumulated phase is nonzero wherever the amplitude is. Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential, which is why the corner is written above $M_{\mathrm{VR}}$.
 
 **The scope.** Above $M_{\mathrm{VR}}$, with the scalar's eikonal $(\partial S)^{2}=V'(A)/A$ and the transport $\partial\!\cdot\!(A^{2}\partial S)=0$, and with the fermion and connection sectors read at the same order. **The corner is a counting of gradient orders, not a momentum limit**, so its error is the amplitude's second derivative against the phase's squared.
 
@@ -20,14 +20,14 @@ $$
 
 **A semiclassical external leg is a solution of the eikonal equation, not a new interaction.** The vertex list is unchanged: three-connection, four-connection, fermion--connection, scalar--connection two- and three-point, scalar self-coupling and Yukawa. **The propagators are unchanged**, because the quadratic part of the action is the same quadratic part; the phase is a particular configuration of the scalar, not a new field.
 
-**What changes is the external wave function.** A leg that would carry a plane wave $e^{ikx}$ now carries $A(x)e^{iS(x)/\hbar}$, with $A$ slowly varying and $S$ fast. **That is a substitution in the external state**, and it produces no new Feynman rule: the vertex still couples the same fields with the same constant.
+**What changes is the external wave function.** A leg that would carry a plane wave $e^{ikx}$ now carries $A(x)e^{2\pi iS(x)/h}$, with $A$ slowly varying and $S$ fast. **That is a substitution in the external state**, and it produces no new Feynman rule: the vertex still couples the same fields with the same constant.
 
 **The one object the corner adds is the propagator between two such states.** In the standard semiclassical form,
 
 $$
-K(x,x')\simeq\frac{1}{(2\pi i\hbar)^{n/2}}
+K(x,x')\simeq\frac{1}{(i h)^{n/2}}
 \sqrt{\left|\det\left(-\frac{\partial^{2}S}{\partial x\,\partial x'}\right)\right|}\,
-e^{iS(x,x')/\hbar},
+e^{2\pi iS(x,x')/h},
 $$
 
 **where $S(x,x')$ is the classical action between the endpoints and the determinant is the Van Vleck factor.** This is the corner's only apparatus-like object, and it is a propagator with a phase and a determinant rather than a vertex.
@@ -52,7 +52,7 @@ $$
 **The accumulated phase along a ray is**
 
 $$
-\chi=-\frac{2\pi}{h\,v}\int V\,dz=-\frac{1}{\hbar\,v}\int V\,dz,
+\chi=-\frac{2\pi}{h\,v}\int V\,dz,
 $$
 
 **with $v$ the velocity along the ray.** The potential does not bend the ray at this order; it shifts the phase, and the bending is the next order. **The shift is additive along the ray**, and that is the content of the formula.

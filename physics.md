@@ -2262,7 +2262,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 ### The action
 
 <!-- the substitution and the two orders it produces, written as one boxed pair: the eikonal equation and the transport,
-     with $\hbar$ restored so that the phase shift is the one the corner quotes. -->
+     with $h$ restored so that the phase shift is the one the corner quotes. -->
 
 <a href="articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html">The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase</a>
 <!-- **the substitution and the two orders it produces.** One fast phase and one slow amplitude turn the scalar equation
@@ -2282,7 +2282,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <a href="articles_physics/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$: Hamilton–Jacobi, the Transport Equation and the Commuting Wave That Is Exact</a>
 <!-- **the corner's equations derived rather than substituted.** The scalar's splits into Hamilton–Jacobi and transport
-     with the $\hbar$ restored, so $\chi=-(2\pi/\hbar v)\int V\,dz$ is a phase shift and the corner's error is the
+     with $h$ restored, so $\chi=-(2\pi/h\,v)\int V\,dz$ is a phase shift and the corner's error is the
      amplitude's $\partial^{2}$ against $(\partial S)^{2}$. **The fermion's** leading order is the massless on-shell
      condition and its transport is a Wilson line, so the helicity does not precess — **for two reasons, not one**:
      masslessness removes the rest frame the BMT equation needs, and the cut removes the Pauli operator
@@ -4467,7 +4467,7 @@ and the tower above dimension four, which changes the value of the action and no
 #### The fluid's equations and their solutions
 
 <a href="articles_physics/the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band.html">The Pauli Fluid: Continuity, the Guidance Equation and the Spin Current in the Non-Relativistic Quantum Band</a>
-<!-- the Pauli equation read as a fluid: $\rho=\chi^{\dagger}\chi$, $\vec v=\frac{\hbar}{m}\nabla S-\frac{q}{m}\vec A$, $\vec s=\frac{\hbar}{2}\chi^{\dagger}\vec\sigma\chi$; exact continuity, a guidance equation with Lorentz, quantum and Stern–Gerlach forces, and the Larmor precession. The band's action slot is the only gap. -->
+<!-- the Pauli equation read as a fluid: $\rho=\chi^{\dagger}\chi$, $\vec v=\frac{h}{2\pi m}\nabla S-\frac{q}{m}\vec A$, $\vec s=\frac{h}{4\pi}\chi^{\dagger}\vec\sigma\chi$; exact continuity, a guidance equation with Lorentz, quantum and Stern–Gerlach forces, and the Larmor precession. The band's action slot is the only gap. -->
 
 #### The Thermodynamic equations and their solutions
 
@@ -4969,7 +4969,7 @@ and the tower above dimension four, which changes the value of the action and no
 #### The quantum apparatus
 
 <a href="articles_physics/the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude.html">The Quantum Apparatus of Classical Mechanics: The Action Without an Amplitude</a>
-<!-- the action is not exponentiated into an amplitude: classical mechanics has an action, a Hamilton–Jacobi equation and a flow, and the phase $e^{iS/\hbar}$ appears only in the stationary-phase lemma that derives the classical path from a sum over histories. **There is no propagator, path integral, interference or state space**, and $h$ enters nowhere in the equation of motion; the Van Vleck determinant is a classical second variation, and the Hamilton–Jacobi generating function is the nearest object to a propagator. -->
+<!-- the action is not exponentiated into an amplitude: classical mechanics has an action, a Hamilton–Jacobi equation and a flow, and the phase $e^{2\pi iS/h}$ appears only in the stationary-phase lemma that derives the classical path from a sum over histories. **There is no propagator, path integral, interference or state space**, and $h$ enters nowhere in the equation of motion; the Van Vleck determinant is a classical second variation, and the Hamilton–Jacobi generating function is the nearest object to a propagator. -->
 
 #### The applications
 

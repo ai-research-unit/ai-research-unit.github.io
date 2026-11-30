@@ -51,7 +51,7 @@ $$
 
 **No propagator.** A propagator is the inverse of a quantum operator with a time-ordering prescription; the classical Green's function of the elastic operator is its inverse with a boundary condition. **The band writes the normal modes and not the propagator.**
 
-**No path integral.** A path integral over displacement histories needs a phase $e^{iS/\hbar}$ and a measure over histories; the band has a classical action, and the only phase it uses is the stationary-phase weight by which the classical path is picked out of such a sum. **The action is a classical functional**, and the least-action principle is its only variational statement.
+**No path integral.** A path integral over displacement histories needs a phase $e^{2\pi iS/h}$ and a measure over histories; the band has a classical action, and the only phase it uses is the stationary-phase weight by which the classical path is picked out of such a sum. **The action is a classical functional**, and the least-action principle is its only variational statement.
 
 **No statistics.** The normal modes have no occupation numbers and no Bose enhancement; **a reader who counts three polarisations has counted degrees of freedom, not particles.**
 

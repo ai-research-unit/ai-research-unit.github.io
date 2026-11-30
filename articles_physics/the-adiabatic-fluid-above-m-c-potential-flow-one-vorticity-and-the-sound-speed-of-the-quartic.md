@@ -16,7 +16,7 @@ $$
 
 **What does not change, and it is the larger half.** The fifteen connections keep their vorticity, their transport and their exchange term. **The corner makes the condensate's flow irrotational and does not touch the vorticity**, so the two objects the parent separates stay separated — and in the corner they are separated maximally, one being a pure gradient and the other a dynamical two-form.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, fifteen massless connections. **The units are $\hbar=1$**, and "adiabatic" here means *slowly varying* and carries no thermodynamic sense; the corpus's thermodynamic adiabaticity is a different word and appears in no display below.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, fifteen massless connections. **The units are those of $\frac{h}{2\pi}$**, and "adiabatic" here means *slowly varying* and carries no thermodynamic sense; the corpus's thermodynamic adiabaticity is a different word and appears in no display below.
 
 **Position.** Third article of this category: [the action](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) writes the functional, [the field equations](the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html) derive the corner, and this one reads it as a flow.
 

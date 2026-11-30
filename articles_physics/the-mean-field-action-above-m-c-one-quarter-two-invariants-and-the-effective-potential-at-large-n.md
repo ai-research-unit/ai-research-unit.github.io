@@ -34,7 +34,7 @@ $$
 \Gamma[\bar\Xi]=S_{\mathrm{cl}}[\bar\Xi]+\frac{N}{2}\operatorname{tr}\ln\Bigl(\frac{\delta^{2}S}{\delta\Xi\,\delta\Xi}\Big[\bar\Xi\Big]\Bigr),
 $$
 
-**with $N$ counting the colours in the trace and the factor $\tfrac12$ the usual one for a bosonic loop.** The first term is the tree action and the second is one loop; **the mean-field approximation is the neglect of two loops and beyond**, which is a statement about powers of $1/N$ and not about powers of $\hbar$.
+**with $N$ counting the colours in the trace and the factor $\tfrac12$ the usual one for a bosonic loop.** The first term is the tree action and the second is one loop; **the mean-field approximation is the neglect of two loops and beyond**, which is a statement about powers of $1/N$ and not about powers of the quantum of action.
 
 **So "mean field" is a large-$N$ truncation and not a weak-coupling one**, and the two are different: the coupling can be large while the trace-log's corrections are small, because the correction is $1/N$ and the colour sum is what makes it so.
 
