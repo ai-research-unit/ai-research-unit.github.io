@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;p=p(\rho)\ \Longrightarrow\ T\,\mathrm{d}\sigma=\mathrm{d}\varepsilon-\mu\,\mathrm{d}n=(\ \cdots)\mathrm{d}\rho\ \Longrightarrow\ \sigma=\sigma(\rho);\qquad T\dot\sigma=\Phi_{\mathrm{dis}},\ \ \Phi_{\mathrm{dis}}\ \text{known},\ T\ \text{not}.\;}
+\boxed{\;p=p(\rho)\ \Longrightarrow\ T\,\mathrm{d}\sigma=\mathrm{d}\varepsilon-\mu\,\mathrm{d}n=(\ \cdots)\mathrm{d}\rho\ \Longrightarrow\ \sigma=\sigma(\rho);\qquad T\dot\sigma=\digamma_{\mathrm{dis}},\ \ \digamma_{\mathrm{dis}}\ \text{known},\ T\ \text{not}.\;}
 $$
 
 **Two statements, and the second is the band's limit.** **Barotropy implies isentropy**: if the pressure is a function of the density alone, the Gibbs relation makes the entropy a function of the density alone, and continuity then conserves it along every flow. **The dissipation is computable and the entropy production is not**, because the conversion factor is a temperature the band does not have.
@@ -17,6 +17,8 @@ $$
 **The scope.** The non-relativistic, non-quantum fluid: Euler, continuity, vorticity, a barotropic equation of state, a viscous stress. **No $h$, no $c$, no density operator.**
 
 **Position.** The band's thermal slot, and the one place in the block where the closure is an identification rather than an absence.
+
+**The received letters, recorded once.** The literature writes the Rayleigh dissipation function Φ with a dis subscript; this article writes $\digamma_{\mathrm{dis}}$.
 
 ## Barotropy Implies Isentropy
 
@@ -43,12 +45,12 @@ $$
 **The Rayleigh function is computable and the entropy production is not.**
 
 $$
-\Phi_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S^{ij}+\zeta\,\theta^{2},\qquad T\dot\sigma=\Phi_{\mathrm{dis}} .
+\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S^{ij}+\zeta\,\theta^{2},\qquad T\dot\sigma=\digamma_{\mathrm{dis}} .
 $$
 
-**The left side is known and the right side's conversion factor is not.** The band's [viscosity article](viscosity-and-the-rayleigh-dissipation-function.html) computes $\Phi_{\mathrm{dis}}$ from the strain and the two coefficients; **what it cannot do is say how much entropy that is**, because $T$ is a state variable the band does not carry.
+**The left side is known and the right side's conversion factor is not.** The band's [viscosity article](viscosity-and-the-rayleigh-dissipation-function.html) computes $\digamma_{\mathrm{dis}}$ from the strain and the two coefficients; **what it cannot do is say how much entropy that is**, because $T$ is a state variable the band does not carry.
 
-**The consequence is stated as a sign and not a value.** Heating is always positive, so $\dot\sigma\ge0$ follows from $\Phi_{\mathrm{dis}}\ge0$ **for any positive $T$** — the second law is a statement the band can make. **The magnitude is a conversion and the band cannot make it.**
+**The consequence is stated as a sign and not a value.** Heating is always positive, so $\dot\sigma\ge0$ follows from $\digamma_{\mathrm{dis}}\ge0$ **for any positive $T$** — the second law is a statement the band can make. **The magnitude is a conversion and the band cannot make it.**
 
 **That is a cleaner statement than "the thermodynamics is missing".** The mechanics of dissipation is complete; the thermal bookkeeping needs one number per state.
 
@@ -60,15 +62,15 @@ $$
 
 **A barotropic flow.** $p\propto\rho^{\gamma}$: $\sigma=\sigma(\rho)$, isentropic, with the sound speed $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\rho$ a function of the density. **The band's exact case**, and the one [the equation-of-state article](the-equation-of-state-and-the-barotropic-condition.html) writes.
 
-**A dissipative flow.** $\Phi_{\mathrm{dis}}>0$: entropy is produced, the sign is known and the amount is $T$-dependent. **The band's one open thermal number.**
+**A dissipative flow.** $\digamma_{\mathrm{dis}}>0$: entropy is produced, the sign is known and the amount is $T$-dependent. **The band's one open thermal number.**
 
 ## Checks
 
 1. $p=p(\rho)$, $\varepsilon=\varepsilon(\rho)$ and $n=n(\rho)$ make every term in the Gibbs relation a multiple of $\mathrm{d}\rho$.
 2. $\sigma=\sigma(\rho)$ and continuity make $\sigma$ conserved along a streamline.
 3. An incompressible fluid has constant $\sigma$ and no equation of state.
-4. $T\dot\sigma=\Phi_{\mathrm{dis}}$ with $\Phi_{\mathrm{dis}}=2\mu S_{ij}S^{ij}+\zeta\theta^{2}$.
-5. $\Phi_{\mathrm{dis}}\ge0$ gives $\dot\sigma\ge0$ for any $T>0$, so the second law is a sign statement.
+4. $T\dot\sigma=\digamma_{\mathrm{dis}}$ with $\digamma_{\mathrm{dis}}=2\mu S_{ij}S^{ij}+\zeta\theta^{2}$.
+5. $\digamma_{\mathrm{dis}}\ge0$ gives $\dot\sigma\ge0$ for any $T>0$, so the second law is a sign statement.
 6. $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\rho$ for a barotropic fluid.
 
 ## Summary
@@ -82,8 +84,8 @@ $$
 | symbol | meaning |
 |---|---|
 | $\sigma(\rho)$ | the entropy of a barotropic fluid, a function of the density |
-| $\Phi_{\mathrm{dis}}$ | the Rayleigh dissipation function |
-| $T\dot\sigma=\Phi_{\mathrm{dis}}$ | the conversion the band cannot complete |
+| $\digamma_{\mathrm{dis}}$ | the Rayleigh dissipation function |
+| $T\dot\sigma=\digamma_{\mathrm{dis}}$ | the conversion the band cannot complete |
 
 ## Further Reading
 

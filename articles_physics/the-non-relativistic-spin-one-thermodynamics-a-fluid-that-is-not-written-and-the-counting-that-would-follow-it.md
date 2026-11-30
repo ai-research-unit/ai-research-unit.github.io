@@ -12,11 +12,13 @@ $$
 
 **Two statements, and the second is the honest boundary.** **The counting is unambiguous**: a non-relativistic spin-one field has three components, so its quanta are a Bose gas with three internal states, and a polarised state is a distinct state of the same field. **The state cannot be written**, because the band writes a state space and a condensate functional and not a hydrodynamics.
 
-**The article's thesis.** The band's absence is **one object wide**: the density is available as $|\psi|^{2}$ summed over the three components and the order parameter is written, **and what is missing is the flow**, without which no pressure can be defined in the band's own variables.
+**The article's thesis.** The band's absence is **one object wide**: the density is available as $|\Xi_{\mathrm{wfn}}|^{2}$ summed over the three components and the order parameter is written, **and what is missing is the flow**, without which no pressure can be defined in the band's own variables.
 
 **The scope.** The non-relativistic spin-one field: three components, Galilean, $h$, no pair creation. **No coupling.**
 
 **Position.** First of the non-relativistic quantum band's thermal articles, and one of the two whose fluid slot carries no flow.
+
+**The received letters, recorded once.** The literature writes the three-component field ψ with a component index; this article writes $\Xi_{\mathrm{wfn},a}$.
 
 ## What Is Available and What Is Not
 
@@ -24,7 +26,7 @@ $$
 
 | datum | status |
 |---|---|
-| $n=\sum_{a}\lvert\psi_{a}\rvert^{2}$ | available: the modulus of the three-component field |
+| $n=\sum_{a}\lvert\Xi_{\mathrm{wfn},a}\rvert^{2}$ | available: the modulus of the three-component field |
 | $P$ | available in principle: the spin density the band's Bloch-ball article writes |
 | $\vec u$ | **missing**: no polar decomposition of the three-component field is written |
 | $p$ | **missing**, because a pressure is a stress and the stress needs the flow |
@@ -45,7 +47,7 @@ $$
 
 1. A three-component non-relativistic field has $g=3$ per species.
 2. $p=\tfrac23\varepsilon$ at high $T$ with $g_{*}=3$: the count matches the free Proca band's and the $w$ does not.
-3. The density $\sum_{a}\lvert\psi_{a}\rvert^{2}$ exists; the flow $\vec u$ does not.
+3. The density $\sum_{a}\lvert\Xi_{\mathrm{wfn},a}\rvert^{2}$ exists; the flow $\vec u$ does not.
 4. A uniform condensate has $p=0$ and maximal spin density.
 5. The band's state space is the Bloch ball, not a thermodynamic surface.
 
@@ -59,7 +61,7 @@ $$
 
 | symbol | meaning |
 |---|---|
-| $n=\sum_{a}\lvert\psi_{a}\rvert^{2}$ | the density the band supplies |
+| $n=\sum_{a}\lvert\Xi_{\mathrm{wfn},a}\rvert^{2}$ | the density the band supplies |
 | $P$ | the spin density, available in principle |
 | $g=3$ | the count per species |
 

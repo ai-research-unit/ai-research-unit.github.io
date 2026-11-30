@@ -16,6 +16,8 @@ $$
 
 **Position.** The apparatus article of the spin-zero block of *Biquaternion Universe Non Relativistic Non Quantum Approximation*. The content and the applications are the companion articles'; this one states why the apparatus slot is an action and a flow rather than a propagator.
 
+**The received letters, recorded once.** The literature writes the classical flow Φ with a t subscript; this article writes $\digamma_{\mathrm{evl},t}$.
+
 ## The Action and Its Variation
 
 **The classical action is**
@@ -38,7 +40,7 @@ $$
 
 ## The Flow as the Propagator-Shaped Object
 
-**The classical flow $\Phi_t$ carries an initial point to a final point.** For a free particle,
+**The classical flow $\digamma_{\mathrm{evl},t}$ carries an initial point to a final point.** For a free particle,
 
 $$
 q(t)=q_0+v_0t,
@@ -98,7 +100,7 @@ $$
 | --- | --- |
 | $S[q]$ | the classical action functional |
 | $H(q,p,t)$ | the Hamiltonian |
-| $\Phi_t$ | the classical flow |
+| $\digamma_{\mathrm{evl},t}$ | the classical flow |
 | $\det(-\partial^{2}S/\partial q\,\partial q')$ | the Van Vleck determinant |
 
 ## Further Reading

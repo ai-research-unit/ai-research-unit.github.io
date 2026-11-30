@@ -18,17 +18,19 @@ $$
 
 **Position.** Third of the three relativistic non-quantum thermal articles, all with fluid slots.
 
+**The received letters, recorded once.** The literature writes the real scalar φ; this article writes $\xi_{\mathrm{scl}}$.
+
 ## The Interval Survives the Limit
 
 **One display, and it is unchanged from the quantised band.**
 
 $$
-\varepsilon=\tfrac12\dot\varphi^{2}+V,\qquad p=\tfrac12\dot\varphi^{2}-V,\qquad w=\frac{\tfrac12\dot\varphi^{2}-V}{\tfrac12\dot\varphi^{2}+V}\in[-1,1].
+\varepsilon=\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V,\qquad p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V,\qquad w=\frac{\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V}{\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V}\in[-1,1].
 $$
 
 **The interval is a ratio and ratios do not carry $h$**, so the non-quantum limit leaves it exactly where it was. **That is why the band's equation of state is the most robust object in the block**: it is the same at $h\neq0$ and $h=0$, and it does not depend on which of the two the reader has in mind.
 
-**What the limit removes is the gradient's quantum part.** The classical stress still has the $-\tfrac16(\partial\varphi)^{2}$ term, but there is no $Q_{\mathrm{qnt}}$: **the anisotropy is the field's and not the density's second derivative's.**
+**What the limit removes is the gradient's quantum part.** The classical stress still has the $-\tfrac16(\partial\xi_{\mathrm{scl}})^{2}$ term, but there is no $Q_{\mathrm{qnt}}$: **the anisotropy is the field's and not the density's second derivative's.**
 
 ## No Zero-Point Sum
 
@@ -46,15 +48,15 @@ $$
 
 **Two, and the first is why the band is used.**
 
-**A field at rest.** $w=-1$, $\varepsilon=V(\varphi)$, $p=-V$: **a potential-dominated configuration, indistinguishable in equation of state from a cosmological constant and distinguishable in origin.**
+**A field at rest.** $w=-1$, $\varepsilon=V(\xi_{\mathrm{scl}})$, $p=-V$: **a potential-dominated configuration, indistinguishable in equation of state from a cosmological constant and distinguishable in origin.**
 
 **A fast roll.** $w\to+1$: the stiff end, **reached by a classical field with no quantum potential to spoil it.**
 
 ## Checks
 
-1. $w=(\tfrac12\dot\varphi^{2}-V)/(\tfrac12\dot\varphi^{2}+V)\in[-1,1]$, independent of $h$.
+1. $w=(\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V)/(\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V)\in[-1,1]$, independent of $h$.
 2. $E_{\mathrm{zp}}\propto h\to0$, so the classical vacuum energy vanishes.
-3. The classical stress keeps $-\tfrac16(\partial\varphi)^{2}$ and loses $Q_{\mathrm{qnt}}$.
+3. The classical stress keeps $-\tfrac16(\partial\xi_{\mathrm{scl}})^{2}$ and loses $Q_{\mathrm{qnt}}$.
 4. $w=-1$ at rest with $\varepsilon=V$, a potential's energy and not a constant's.
 
 ## Summary

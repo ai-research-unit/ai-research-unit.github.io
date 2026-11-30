@@ -7,12 +7,14 @@
 **The answer.**
 
 $$
-\boxed{\;N=4,\quad \frac1N=\tfrac14;\qquad 16\ \text{components}\to2\ \text{invariants};\qquad \rho-3p=4V-\sum_{i=1}^{16}\dot\varphi_{i}^{2}\;}
+\boxed{\;N=4,\quad \frac1N=\tfrac14;\qquad 16\ \text{components}\to2\ \text{invariants};\qquad \rho-3p=4V-\sum_{i=1}^{16}\dot\Xi_{i}^{2}\;}
 $$
 
 **What the corner produces, and what it must not be asked for.** It produces a scalar free energy that depends on two invariants and not on sixteen components, and a stress whose trace has one source: the scalar sector. **It does not produce a condensate**, because the phase's only homogeneous stationary point is $\Xi=0$, and **it does not by itself produce a radiation-like equation of state**, because a coherent field and a gas of quanta are two different things and only the second gives $p=\rho/3$.
 
 **The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, fifteen massless connections, sixteen massless Weyl fields, sixteen scalars at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$. **The fluid below $M_{\mathrm{VR}}$ is a different fluid**, and this article does not use it.
+
+**The received letters, recorded once.** The literature writes the sixteen scalar components φ; this article writes the components $\Xi_i$ of the condensate $\Xi$.
 
 ## The Two Moves of the Corner
 
@@ -49,24 +51,24 @@ $$
 **For a homogeneous configuration the corpus's own stress gives the identity the corner needs, and the identity is not the one a reader expects.**
 
 $$
-\Theta_{00}=\tfrac12\sum_{i}\dot\varphi_{i}^{2}+V\equiv\rho,
+\Theta_{00}=\tfrac12\sum_{i}\dot\Xi_{i}^{2}+V\equiv\rho,
 \qquad
-\Theta_{\imath\imath}=\tfrac12\sum_{i}\dot\varphi_{i}^{2}-V\equiv p,
+\Theta_{\imath\imath}=\tfrac12\sum_{i}\dot\Xi_{i}^{2}-V\equiv p,
 $$
 
 **as [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) prints them in the all-low reading.** Subtracting three times the second from the first,
 
 $$
-\rho-3p=4V-\sum_{i}\dot\varphi_{i}^{2}.
+\rho-3p=4V-\sum_{i}\dot\Xi_{i}^{2}.
 $$
 
 **Three consequences, and each corrects an expectation.**
 
-**First, a static configuration at the quadratic order has $\rho-3p=2\sum m_{i}^{2}\varphi_{i}^{2}$**, because $V=\tfrac12\sum m_{i}^{2}\varphi_{i}^{2}$ and the derivatives vanish — with fifteen masses equal to $\mu_{\Xi}$ and one equal to $\mu_{\Xi}+4\mu_{s}$, from [the mass content](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). **So the trace is filled by the scalar masses and by nothing else**: no connection and no Weyl field appears in it, because the Lagrangian has no mass term for either.
+**First, a static configuration at the quadratic order has $\rho-3p=2\sum m_{i}^{2}\Xi_{i}^{2}$**, because $V=\tfrac12\sum m_{i}^{2}\Xi_{i}^{2}$ and the derivatives vanish — with fifteen masses equal to $\mu_{\Xi}$ and one equal to $\mu_{\Xi}+4\mu_{s}$, from [the mass content](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). **So the trace is filled by the scalar masses and by nothing else**: no connection and no Weyl field appears in it, because the Lagrangian has no mass term for either.
 
-**Second, a coherent configuration is not radiation-like even when its field is massless.** A homogeneous $\dot\varphi^{2}$-dominated configuration has $p\approx\rho$, not $p=\rho/3$; **the radiation-like equation of state belongs to a gas of quanta, not to a single coherent mode.** That is the correction a reader of the broken-phase fluid articles needs, because there $p=\rho/3$ is quoted for a thermal bath and not for a condensate.
+**Second, a coherent configuration is not radiation-like even when its field is massless.** A homogeneous $\dot\Xi^{2}$-dominated configuration has $p\approx\rho$, not $p=\rho/3$; **the radiation-like equation of state belongs to a gas of quanta, not to a single coherent mode.** That is the correction a reader of the broken-phase fluid articles needs, because there $p=\rho/3$ is quoted for a thermal bath and not for a condensate.
 
-**Third, a gas of the massless fields does give $p=\rho/3$ exactly.** The fifteen connections and the sixteen Weyl fields carry no mass, so at any temperature their contribution to the trace is zero, and the same is true of the scalars once $T\gg m=\sqrt{\mu_{\Xi}}$. **The trace is therefore a thermometer for the scalar sector**: it is zero in the massless limit and it is $2\sum m_{i}^{2}\varphi_{i}^{2}$ in the static massive one.
+**Third, a gas of the massless fields does give $p=\rho/3$ exactly.** The fifteen connections and the sixteen Weyl fields carry no mass, so at any temperature their contribution to the trace is zero, and the same is true of the scalars once $T\gg m=\sqrt{\mu_{\Xi}}$. **The trace is therefore a thermometer for the scalar sector**: it is zero in the massless limit and it is $2\sum m_{i}^{2}\Xi_{i}^{2}$ in the static massive one.
 
 ## What the Corner Refuses
 
@@ -96,8 +98,8 @@ $$
 2. The comparison. Colour's $1/3=0.33$, so the above-VR corner is worse by $4/3$.
 3. The stationary point. $\Xi=0$ for $\mu_{\Xi}>0$ and $\mu_{s}>0$, so the mean field is zero and no direction appears in $F$.
 4. The invariants. Two, so sixteen components reduce to two.
-5. The trace identity. $\rho-3p=4V-\sum\dot\varphi_{i}^{2}$, from $\Theta_{00}$ and $\Theta_{\imath\imath}$.
-6. The static quadratic case. $V=\tfrac12\sum m_{i}^{2}\varphi_{i}^{2}$ and $\dot\varphi=0$, so $\rho-3p=2\sum m_{i}^{2}\varphi_{i}^{2}$.
+5. The trace identity. $\rho-3p=4V-\sum\dot\Xi_{i}^{2}$, from $\Theta_{00}$ and $\Theta_{\imath\imath}$.
+6. The static quadratic case. $V=\tfrac12\sum m_{i}^{2}\Xi_{i}^{2}$ and $\dot\Xi=0$, so $\rho-3p=2\sum m_{i}^{2}\Xi_{i}^{2}$.
 7. The massless gas. No mass term for the connections or the Weyl fields, so their trace is zero and $p=\rho/3$ for a bath of them.
 8. The coherent case. A homogeneous kinetic-dominated mode has $p\approx\rho$, which is why the corner does not claim radiation-like behaviour for it.
 9. The gradient scale. $\ell=5.0\times10^{-21}\ \mathrm{m}$, the parameter $(\ell/L)^{2}$.
@@ -107,7 +109,7 @@ $$
 
 The large-$N$ corner transfers above $M_{\mathrm{VR}}$ with an expansion parameter of $\tfrac14$ — worse than colour's $\tfrac13$ — and with a mean field that is zero. **Its content is therefore structural: sixteen components reduce to two invariants, and a thermodynamic calculation becomes two-dimensional.**
 
-The trace is the corner's one sharp number, and it must be derived rather than guessed: **$\rho-3p=4V-\sum\dot\varphi_{i}^{2}$**, so the trace is $2\sum m_{i}^{2}\varphi_{i}^{2}$ for a static configuration at quadratic order, zero for a gas of massless quanta, and neither for a single coherent mode. **Only the scalar sector fills it**, because the Lagrangian has no mass term for a connection or a Weyl field.
+The trace is the corner's one sharp number, and it must be derived rather than guessed: **$\rho-3p=4V-\sum\dot\Xi_{i}^{2}$**, so the trace is $2\sum m_{i}^{2}\Xi_{i}^{2}$ for a static configuration at quadratic order, zero for a gas of massless quanta, and neither for a single coherent mode. **Only the scalar sector fills it**, because the Lagrangian has no mass term for a connection or a Weyl field.
 
 What the corner refuses is a condensate, a direction, an equation of state beyond that identity and any error bar. **What it supplies is the counting**, and above VR the counting is all there is to supply.
 
@@ -118,7 +120,7 @@ What the corner refuses is a condensate, a direction, an equation of state beyon
 | large-$N$ corner | the truncation in $1/N$ with the quantum potential dropped |
 | $N$ | the number of lines, four; $1/N=\tfrac14$ is the corner's expansion parameter |
 | $Q$ | the quantum potential $-\frac{h^{2}}{4\pi^{2}}\nabla^{2}\sqrt\rho/(2m\sqrt\rho)$, dropped by the gradient expansion |
-| $\rho-3p$ | the trace of the stress; $4V-\sum\dot\varphi_{i}^{2}$ for a homogeneous configuration |
+| $\rho-3p$ | the trace of the stress; $4V-\sum\dot\Xi_{i}^{2}$ for a homogeneous configuration |
 | two invariants | $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$, the arguments of the free energy |
 | $\ell$ | the scalar's Compton wavelength, $5.0\times10^{-21}\ \mathrm{m}$, the gradient scale |
 

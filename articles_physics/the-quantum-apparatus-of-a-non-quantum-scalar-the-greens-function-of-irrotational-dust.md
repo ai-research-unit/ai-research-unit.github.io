@@ -16,12 +16,14 @@ $$
 
 **Position.** The apparatus article of the spin-zero block of *Biquaternion Universe Relativistic Non Quantum Approximation*. The action and the equation are the two companion articles'; this one states what the apparatus slot can contain.
 
+**The received letters, recorded once.** The literature writes the classical scalar φ; this article writes $\xi$.
+
 ## The Classical Green's Function
 
 **The Klein--Gordon equation is**
 
 $$
-\left(\Box-k_m^{2}\right)\phi=j,
+\left(\Box-k_m^{2}\right)\xi=j,
 $$
 
 **and its Green's function is**

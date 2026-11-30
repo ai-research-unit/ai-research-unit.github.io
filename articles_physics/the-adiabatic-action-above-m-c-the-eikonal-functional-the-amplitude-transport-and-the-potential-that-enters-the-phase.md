@@ -34,14 +34,16 @@ $$
 
 **The substitution is made one mode at a time, and that is a fact about this phase rather than about the method.** $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; **what the corner approximates is each of the sixteen real modes separately**, which is [the corner](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html)'s phrase *one scalar mode at a time*. **The complex form is then a bookkeeping device for a real mode's two quadratures**, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. **A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.**
 
+**The received letter, recorded once.** The literature writes this mode φ; this article writes $\Xi_{\mathrm{mdl}}$, the complex bookkeeping form of one real mode.
+
 **The computation, for one real scalar with a potential, because the matrix case is the same computation sixteen times.**
 
 $$
-\mathcal{L}=\tfrac12(\partial\varphi)^{2}-V(\varphi),
+\mathcal{L}=\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}-V(\Xi_{\mathrm{mdl}}),
 \qquad
-\varphi=A\,e^{2\pi iS/h}
+\Xi_{\mathrm{mdl}}=A\,e^{2\pi iS/h}
 \quad\Longrightarrow\quad
-\tfrac12(\partial\varphi)^{2}=\tfrac12\Bigl[(\partial A)^{2}-A^{2}(\partial S)^{2}+2iA\,\partial A\!\cdot\!\partial S-iA^{2}\partial^{2}S\Bigr].
+\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}=\tfrac12\Bigl[(\partial A)^{2}-A^{2}(\partial S)^{2}+2iA\,\partial A\!\cdot\!\partial S-iA^{2}\partial^{2}S\Bigr].
 $$
 
 **The term quadratic in $\partial S$ is the real part's leading piece and it is what produces the eikonal equation**; the terms linear in $\partial S$ give the transport equation and a total derivative; **the terms with no $\partial S$ at all are the amplitude's own kinetic energy and the potential.** The counting is the whole method: **the mass shell is quadratic in the gradient, the current is linear, and the back-reaction of the amplitude on itself is the zeroth order.**
@@ -151,7 +153,7 @@ $$
 
 ## Checks
 
-1. $\tfrac12(\partial\varphi)^{2}$ with $\varphi=Ae^{2\pi iS/h}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.
+1. $\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}$ with $\Xi_{\mathrm{mdl}}=Ae^{2\pi iS/h}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.
 2. $(\partial S)^{2}=V'(A)/A+\partial^{2}A/A$ is an identity once the field equation holds; the corner is the neglect of the second term.
 3. $\partial\!\cdot\!(A^{2}\partial S)=0$ is the current's conservation and is exact.
 4. On the trace direction $V'(A)/A=\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}A^{2}$, which is the coefficient multiplying $c$ in the trace-direction equation $\partial^{2}c+c[\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}c^{2}]=0$.

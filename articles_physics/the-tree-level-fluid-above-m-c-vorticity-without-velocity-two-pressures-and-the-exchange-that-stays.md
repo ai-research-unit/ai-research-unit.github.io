@@ -23,6 +23,8 @@
 
 **Position.** Third article of this category: [the action](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html) writes the functional, [the field equations](the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html) solve it, and this one reads the solutions as a fluid. **Its parent is [the $\mathrm{SU}(4)$ fluid article](su4-fluid-equations-from-the-primordial-action.html) and its sibling at $g_{4}=0$ is [the force-free fluid](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html).**
 
+**The received letters, recorded once.** The literature writes the sixteen scalar components φ; this article writes the components $\Xi_i$ of the condensate $\Xi$.
+
 ## The Chart at the Vacuum, and the Degeneracy That Is Physical
 
 **The polar decomposition, and where it fails.**
@@ -127,7 +129,7 @@ $$
 **The trace identity holds and is trivial at the vacuum.**
 
 $$
-\rho-3p=4V-\sum_{i}\dot\varphi_{i}^{2}.
+\rho-3p=4V-\sum_{i}\dot\Xi_{i}^{2}.
 $$
 
 **At $\rho=0$ both sides vanish**, so the identity is satisfied by the empty state and carries no information there. **What it carries is the statement that only the scalar sector fills the trace**, which is a property of the stress tensor and not of the state, and which the mean-field article turns into a thermometer.

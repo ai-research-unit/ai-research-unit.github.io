@@ -18,6 +18,8 @@ $$
 
 **Position.** The strong sector's thermal slot: it follows [the sector's fluid slot](../physics.html), which carries the block chart, and states the one thing the chart does not supply.
 
+**The received letters, recorded once.** The literature writes the off-block source $J$ of the block chart with a φ subscript; this article writes $J_{\mathrm{ofb}}$.
+
 ## One Identity, and Why It Is One
 
 **The anomaly is exact and it is a trace.**
@@ -60,7 +62,7 @@ $$
 2. A conformal sector has $\beta=0$ and $\varepsilon=3p$; the strong sector has $\beta\neq0$.
 3. A pressure needs a volume derivative of a partition function, hence a zero-temperature subtraction.
 4. The condensate supplies a modulus and not a number density.
-5. The block chart descends the $\mathrm{SU}(4)$ label chart to $\mathrm{SU}(3)$, conditionally on $J_{\varphi}=0$.
+5. The block chart descends the $\mathrm{SU}(4)$ label chart to $\mathrm{SU}(3)$, conditionally on $J_{\mathrm{ofb}}=0$.
 
 ## Summary
 

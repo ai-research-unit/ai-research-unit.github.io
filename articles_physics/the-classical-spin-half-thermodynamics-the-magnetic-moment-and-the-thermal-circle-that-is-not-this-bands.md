@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;\text{a classical spinor has no occupation};\qquad \text{Curie's law } \langle\mu\rangle=\mu\tanh(\mu B/T)\ \text{needs a bath this band lacks};\qquad \varepsilon-3p=\langle m\bar\psi\psi\rangle .\;}
+\boxed{\;\text{a classical spinor has no occupation};\qquad \text{Curie's law } \langle\mu\rangle=\mu\tanh(\mu B/T)\ \text{needs a bath this band lacks};\qquad \varepsilon-3p=\langle m\bar{\tilde\Xi}_{\mathrm{sp}}\tilde\Xi_{\mathrm{sp}}\rangle .\;}
 $$
 
 **Two statements.** **The band's object is a moment and a precession**, so the only thermal statement available is the alignment of moments in a field — Curie's law — and it needs a bath. **The stress's trace is the mass term's**, exactly as in the quantised band, because the trace is algebraic.
@@ -17,6 +17,8 @@ $$
 **The scope.** The non-quantum Dirac field: four components, $h\to0$, the BMT precession, no exclusion principle because there are no occupations.
 
 **Position.** Second of the three relativistic non-quantum thermal articles, all with fluid slots.
+
+**The received letters, recorded once.** The literature writes the Dirac spinor ψ; this article writes $\tilde\Xi_{\mathrm{sp}}$.
 
 ## What a Classical Spinor Can and Cannot Have
 

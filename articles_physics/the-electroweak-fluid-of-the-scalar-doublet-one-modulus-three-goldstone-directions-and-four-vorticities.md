@@ -18,6 +18,8 @@ $$
 
 **Position.** The electroweak sector's fluid slot, between [the sector's field equation](../physics.html) and [the sector's thermodynamics](the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html).
 
+**The received letters, recorded once.** The literature writes the doublet's modulus φ; this article writes $\xi_{\mathrm{scl}}$.
+
 ## The Doublet as a Word
 
 **A nonzero complex doublet has four real components, and they split as one modulus and three directions.**
@@ -119,7 +121,7 @@ $$
 
 *The vacuum.* $H=(0,v/\sqrt{2})$, constant, $A^{a}_{\imath}=B_{\imath}=0$. The modulus is at the minimum, $\partial V/\partial\rho=0$, the flow vanishes, and $p=-V(v)$. **The fluid is at rest and its pressure is the vacuum energy**, which is the sector's cosmological term.
 
-*The homogeneous modulus.* $H=(0,\varphi(t)/\sqrt{2})$, $A=B=0$. The modulus equation is the scalar's, $\ddot\varphi+3H\dot\varphi+V'(\varphi)=0$ in a cosmological background or $\ddot\varphi+V'(\varphi)=0$ in flat space; **the equation of state sweeps $w\in[-1,+1]$**. This is the sector's rolling condensate, and it is the only solution with a non-trivial density.
+*The homogeneous modulus.* $H=(0,\xi_{\mathrm{scl}}(t)/\sqrt{2})$, $A=B=0$. The modulus equation is the scalar's, $\ddot\xi_{\mathrm{scl}}+3H\dot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in a cosmological background or $\ddot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in flat space; **the equation of state sweeps $w\in[-1,+1]$**. This is the sector's rolling condensate, and it is the only solution with a non-trivial density.
 
 *The abelian limit's vortex.* In the $g\to0$ limit the sector reduces to $\mathrm{U}(1)_{Y}$ with a charged scalar; the Nielsen–Olesen vortex $H=\rho(r)e^{in\theta}$, $B_{\theta}=n/(g_{Y}r)$ is a static solution with quantised vorticity $n$. **The solution is standard and it is the abelian limit's, not the full electroweak sector's**; the full sector's $Z$ vortex is not stable, and the corpus does not claim one.
 

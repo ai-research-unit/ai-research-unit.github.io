@@ -7,12 +7,14 @@
 **The answer.**
 
 $$
-\boxed{\;p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V\ \text{(one pressure)},\qquad \pi_{k}=\frac{\partial V}{\partial\rho_{k}}\ \text{(four potentials)},\qquad \varepsilon-3p=4V-\sum_{k}\dot\varphi_{k}^{2}.\;}
+\boxed{\;p=\tfrac12\sum_{k}\dot\Xi_{k}^{2}-V\ \text{(one pressure)},\qquad \pi_{k}=\frac{\partial V}{\partial\rho_{k}}\ \text{(four potentials)},\qquad \varepsilon-3p=4V-\sum_{k}\dot\Xi_{k}^{2}.\;}
 $$
 
-**Three statements of three different standing.** The **pressure** is one object, the stress's spatial trace, and it is exact: $p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V$, equal to $-V$ at rest and to $+\tfrac12\sum\dot\varphi_{k}^{2}-V$ at maximal roll. The **four label potentials** $\pi_{k}=\partial V/\partial\rho_{k}$ are exact too, and Euler's theorem for a potential homogeneous of degree two makes them sum to $2V$ rather than to the pressure. The **trace identity** is exact for the scalar sector and zero for the other two; and the **chemical potential**, the phase's frequency, is the one place the action supplies a thermal datum.
+**Three statements of three different standing.** The **pressure** is one object, the stress's spatial trace, and it is exact: $p=\tfrac12\sum_{k}\dot\Xi_{k}^{2}-V$, equal to $-V$ at rest and to $+\tfrac12\sum\dot\Xi_{k}^{2}-V$ at maximal roll. The **four label potentials** $\pi_{k}=\partial V/\partial\rho_{k}$ are exact too, and Euler's theorem for a potential homogeneous of degree two makes them sum to $2V$ rather than to the pressure. The **trace identity** is exact for the scalar sector and zero for the other two; and the **chemical potential**, the phase's frequency, is the one place the action supplies a thermal datum.
 
 **The article's thesis.** The closure is exact and it is **not a thermodynamics**: with the four densities as data the pressure follows, but the temperature does not. **A temperature is an occupation and the chart has amplitudes**, so the thermal parameter enters from outside the phase — and the honest statement of the band is that it closes the mechanical half of the closure and names the half it cannot.
+
+**The received letters, recorded once.** The literature writes the four mode amplitudes φ; this article writes $\Xi_{k}$, the components of the condensate $\Xi$ whose moduli are the densities $\rho_{k}$.
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, four label densities, fifteen massless connections, sixteen massless Weyl fields, seventy-eight real components. **No coupling is set to zero and no limit is taken**, which is why this rung is the block's own.
 
@@ -23,12 +25,12 @@ $$
 **The energy is the chart's; the pressure is the stress's spatial trace and the four potentials are the potential's derivatives.**
 
 $$
-\varepsilon=\tfrac12\sum_{k}\dot\varphi_{k}^{2}+V(\rho),\qquad
-p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V,\qquad
+\varepsilon=\tfrac12\sum_{k}\dot\Xi_{k}^{2}+V(\rho),\qquad
+p=\tfrac12\sum_{k}\dot\Xi_{k}^{2}-V,\qquad
 \mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\sum_{k}\pi_{k}\,\mathrm{d}\rho_{k}.
 $$
 
-**Euler's theorem is applied to the potential and not to the pressure.** $V$ is homogeneous of degree two in the four densities, so $\sum_{k}\rho_{k}\partial V/\partial\rho_{k}=2V$ identically: the four potentials are exact, and they are not independent of $V$. **The pressure is a different object** — the stress's spatial trace, $p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V$ — and a reader who takes $\partial V/\partial\rho_{k}$ for the pressure will get $w=+1$ where the field has $w=-1$.
+**Euler's theorem is applied to the potential and not to the pressure.** $V$ is homogeneous of degree two in the four densities, so $\sum_{k}\rho_{k}\partial V/\partial\rho_{k}=2V$ identically: the four potentials are exact, and they are not independent of $V$. **The pressure is a different object** — the stress's spatial trace, $p=\tfrac12\sum_{k}\dot\Xi_{k}^{2}-V$ — and a reader who takes $\partial V/\partial\rho_{k}$ for the pressure will get $w=+1$ where the field has $w=-1$.
 
 **Four potentials, not one, and that is the chart's content.** The four densities are the eigenvalues of $\Xi$, so a generic configuration has four different $\pi_{k}$; **the potential is a four-component object and becomes a function of one variable only where the labels are equal.** That is the same degeneracy [the tree-level fluid](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html) counts as "four pressures that are two", read here as thermodynamics: the degenerate corner is where the chart's four labels collapse to one amplitude and one trace.
 
@@ -42,7 +44,7 @@ $$
 
 ## The Temperature, and Why the Chart Does Not Carry It
 
-**A density is an amplitude; an occupation is a number.** The chart's $\rho_{k}$ is $|\varphi_{k}|^{2}$ for a matrix eigenvalue, and the equilibrium occupation of a mode at temperature $T$ is $(e^{\beta\omega}-1)^{-1}$. **The two are different functions of the same state**, and no manipulation of $\rho_{k}$ produces the second.
+**A density is an amplitude; an occupation is a number.** The chart's $\rho_{k}$ is $|\Xi_{k}|^{2}$ for a matrix eigenvalue, and the equilibrium occupation of a mode at temperature $T$ is $(e^{\beta\omega}-1)^{-1}$. **The two are different functions of the same state**, and no manipulation of $\rho_{k}$ produces the second.
 
 **So the thermal parameter is an input, and the corpus says which one.** $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ is the rapidity of the thermal family, a datum of a state and not of an action; the phase supplies $\beta$ nowhere. **The one exception is the chemical potential**, and it is exact:
 
@@ -68,23 +70,23 @@ $$
 
 **so $w=-1$: a static configuration sitting in its potential has the equation of state of a cosmological constant**, while its four potentials sum to twice the potential and the pressure does not appear in the sum. **That is not a curiosity**: it is why a scalar's $w=-1$ is not evidence of a vacuum, and the radiation-like $w=\tfrac13$ appears only when a bath equipartitions the modes.
 
-**A rolling configuration.** $\tfrac12\sum_{k}\dot\varphi_{k}^{2}\gg V$ gives $w\to+1$ with $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\varepsilon=1$ at fixed $V$ — the stiff end of the same interval, and the same stiff limit [the spin-zero fluid](the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html) states one rung down as $w\in[-1,+1]$.
+**A rolling configuration.** $\tfrac12\sum_{k}\dot\Xi_{k}^{2}\gg V$ gives $w\to+1$ with $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\varepsilon=1$ at fixed $V$ — the stiff end of the same interval, and the same stiff limit [the spin-zero fluid](the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html) states one rung down as $w\in[-1,+1]$.
 
 **A bath of quanta.** With the occupations supplied from outside, $p=\varepsilon/3$ and $\varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4}$ with $g_{*}=74$ — fifteen vectors at two polarisations, sixteen scalars, sixteen Weyl fields at the fermionic weight, against $78$ counted components. **The difference of four is $32/8$ and is the only place the chart's count and the thermal weight disagree.**
 
 ## Checks
 
-1. $p=\tfrac12\sum\dot\varphi^{2}-V$ is $-V$ at rest and $+\tfrac12\sum\dot\varphi^{2}-V$ at maximal roll, so $w$ sweeps $[-1,+1]$.
+1. $p=\tfrac12\sum\dot\Xi^{2}-V$ is $-V$ at rest and $+\tfrac12\sum\dot\Xi^{2}-V$ at maximal roll, so $w$ sweeps $[-1,+1]$.
 2. At $\rho_{k}=0$: $p=0$, $\varepsilon=0$, and $T$ is undefined rather than zero.
 3. $\sum_{k}\rho_{k}\pi_{k}=2V$ for $V$ homogeneous of degree two, so the four potentials sum to the potential and not to the pressure.
-4. $\varepsilon-3p=(\tfrac12\dot\varphi^{2}+V)-3(\tfrac12\dot\varphi^{2}-V)=4V-\sum\dot\varphi^{2}$.
+4. $\varepsilon-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\sum\dot\Xi^{2}$.
 5. $g_{*}=30+16+\tfrac78\cdot32=74$ against $78$ components; $78-74=4$.
 6. $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a frequency and carries the phase's units; no amplitude appears in it.
 7. $\sum_{k}\rho_{k}\mathrm{d}\pi_{k}=\mathrm{d}V$ identically, because the four $\pi_{k}$ are partial derivatives of one $V$.
 
 ## Summary
 
-**The band's closure is exact and incomplete, and the split is sharp.** The pressure is one object fixed by the roll, $p=\tfrac12\sum\dot\varphi_{k}^{2}-V$, and it sweeps $w\in[-1,+1]$; the four label potentials are the derivatives of one $V$, and Euler's theorem sums them to $2V$; the trace is the scalar sector's alone; Gibbs–Duhem holds because the potentials are derivatives of one function. **What does not follow is the temperature**: a density is an amplitude, an occupation is a number, and only the chemical potential — the phase's frequency — crosses from the action to the thermal state.
+**The band's closure is exact and incomplete, and the split is sharp.** The pressure is one object fixed by the roll, $p=\tfrac12\sum\dot\Xi_{k}^{2}-V$, and it sweeps $w\in[-1,+1]$; the four label potentials are the derivatives of one $V$, and Euler's theorem sums them to $2V$; the trace is the scalar sector's alone; Gibbs–Duhem holds because the potentials are derivatives of one function. **What does not follow is the temperature**: a density is an amplitude, an occupation is a number, and only the chemical potential — the phase's frequency — crosses from the action to the thermal state.
 
 **Every thermodynamic statement about the primordial phase therefore has the same shape**: exact in the cold variables, conditional on a distribution in the thermal ones.
 
@@ -93,7 +95,7 @@ $$
 | symbol | meaning |
 |---|---|
 | $\rho_{k}$, $\pi_{k}$ | the four label densities and the four label potentials $\partial V/\partial\rho_{k}$ |
-| $p$, $\varepsilon$ | the pressure $\tfrac12\sum\dot\varphi_{k}^{2}-V$ and the energy density |
+| $p$, $\varepsilon$ | the pressure $\tfrac12\sum\dot\Xi_{k}^{2}-V$ and the energy density |
 | $\pi_{k}$, $\mu_{\mathrm{chm}}$ | the four label potentials $\partial V/\partial\rho_{k}$; the chemical potential $-\partial_{t'}S$ |
 | $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ | the thermal rapidity, a state's datum and not the action's |
 | $g_{*}=74$ | the thermal weight against $78$ components |

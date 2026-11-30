@@ -7,7 +7,7 @@
 **The answer.**
 
 $$
-\boxed{\;p=\tfrac12\dot\varphi^{2}-\tfrac16(\partial\varphi)^{2}-V,\qquad p=\varepsilon-2V(\varphi),\qquad w\in[-1,+1]\ \text{as the roll varies}.\;}
+\boxed{\;p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-\tfrac16(\partial\xi_{\mathrm{scl}})^{2}-V,\qquad p=\varepsilon-2V(\xi_{\mathrm{scl}}),\qquad w\in[-1,+1]\ \text{as the roll varies}.\;}
 $$
 
 **Two statements and a corollary.** **The pressure is $\varepsilon$ minus twice the potential**, so at fixed $\varepsilon$ it takes every value the potential takes on the shell of that energy. **So integrability is the test that fails**, and it fails for a reason no fit can repair: the same energy density corresponds to many pressures.
@@ -18,29 +18,31 @@ $$
 
 **Position.** Third of the three spin-rung thermal articles, and the counterpart of the stiff one: [the spin-one fluid](the-spin-one-fluid-thermodynamics-stiffness-as-a-closed-form-and-the-one-parameter-a-thermal-state-carries.html) pins $w=+1$ and this one finds the whole interval.
 
+**The received letters, recorded once.** The literature writes the real scalar φ; this article writes $\xi_{\mathrm{scl}}$.
+
 ## The Interval, and Why It Is an Interval
 
 **One display, and it is the article.**
 
 $$
-\varepsilon=\tfrac12\dot\varphi^{2}+V,\qquad p=\tfrac12\dot\varphi^{2}-V,\qquad
-w=\frac{p}{\varepsilon}=\frac{\tfrac12\dot\varphi^{2}-V}{\tfrac12\dot\varphi^{2}+V}.
+\varepsilon=\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V,\qquad p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V,\qquad
+w=\frac{p}{\varepsilon}=\frac{\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V}{\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V}.
 $$
 
-**At rest $\dot\varphi=0$:** $w=-1$, the potential-dominated end, **which is why a static scalar mimics a cosmological constant and why the corpus warns that a scalar's $w=-1$ is not evidence of a vacuum.**
+**At rest $\dot\xi_{\mathrm{scl}}=0$:** $w=-1$, the potential-dominated end, **which is why a static scalar mimics a cosmological constant and why the corpus warns that a scalar's $w=-1$ is not evidence of a vacuum.**
 
-**At maximal roll $\dot\varphi^{2}\gg V$:** $w\to+1$, the stiff end, **the same value the Proca fluid has exactly.**
+**At maximal roll $\dot\xi_{\mathrm{scl}}^{2}\gg V$:** $w\to+1$, the stiff end, **the same value the Proca fluid has exactly.**
 
 **Between them every value occurs, once per ratio.** The scalar's equation-of-state parameter is therefore not a property of the field but of its trajectory, **and that is the sharpest statement in the article.**
 
-**The pressure at fixed energy density is not unique.** With $\varepsilon$ given, $\dot\varphi^{2}=2(\varepsilon-V)$ and $p=2\varepsilon-\ldots$; more exactly $p=\varepsilon-2V(\varphi)$, **and $V$ is not a function of $\varepsilon$.** Two configurations at the same $\varepsilon$ and different $\varphi$ have different $p$ — so no $p(\varepsilon)$ exists.
+**The pressure at fixed energy density is not unique.** With $\varepsilon$ given, $\dot\xi_{\mathrm{scl}}^{2}=2(\varepsilon-V)$ and $p=2\varepsilon-\ldots$; more exactly $p=\varepsilon-2V(\xi_{\mathrm{scl}})$, **and $V$ is not a function of $\varepsilon$.** Two configurations at the same $\varepsilon$ and different $\xi_{\mathrm{scl}}$ have different $p$ — so no $p(\varepsilon)$ exists.
 
 ## The Gradient Term and the Quantum Stress
 
 **The spatial gradient is the third argument, and it is the one the quantum potential lives in.**
 
 $$
-p=\tfrac12\dot\varphi^{2}-\tfrac16(\partial\varphi)^{2}-V
+p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-\tfrac16(\partial\xi_{\mathrm{scl}})^{2}-V
 \qquad\text{with}\qquad
 Q_{\mathrm{qnt}}=-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
@@ -55,20 +57,20 @@ $$
 
 **Three, and the first two are the interval's ends.**
 
-**A field at rest.** $\dot\varphi=0$: $p=-V$, $\varepsilon=V$, $w=-1$. **A vacuum-like equation of state from a non-vacuum configuration**, which is the identity the corpus's $w=-1$ warnings rely on.
+**A field at rest.** $\dot\xi_{\mathrm{scl}}=0$: $p=-V$, $\varepsilon=V$, $w=-1$. **A vacuum-like equation of state from a non-vacuum configuration**, which is the identity the corpus's $w=-1$ warnings rely on.
 
-**A fast roll.** $\dot\varphi^{2}\gg V$: $p\approx\varepsilon$, $w\approx+1$, **the stiff end and the Proca value.**
+**A fast roll.** $\dot\xi_{\mathrm{scl}}^{2}\gg V$: $p\approx\varepsilon$, $w\approx+1$, **the stiff end and the Proca value.**
 
 **A nodal configuration.** $\rho\to0$ somewhere: $Q_{\mathrm{qnt}}$ diverges there, the pressure's anisotropy diverges with it, **and the closure stops — not numerically but structurally**, because the density is not a good variable where it vanishes.
 
 ## Checks
 
-1. $\varepsilon=\tfrac12\dot\varphi^{2}+V$ and $p=\tfrac12\dot\varphi^{2}-V$, so $p=\varepsilon-2V$.
+1. $\varepsilon=\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V$ and $p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V$, so $p=\varepsilon-2V$.
 2. $w=-1$ at rest and $w\to+1$ at maximal roll, so the interval is $[-1,1]$.
-3. At fixed $\varepsilon$, $p$ varies with $V(\varphi)$, so no $p(\varepsilon)$ exists.
-4. $p=\tfrac12\dot\varphi^{2}-\tfrac16(\partial\varphi)^{2}-V$ from $T^{i}{}_{i}/3$.
+3. At fixed $\varepsilon$, $p$ varies with $V(\xi_{\mathrm{scl}})$, so no $p(\varepsilon)$ exists.
+4. $p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-\tfrac16(\partial\xi_{\mathrm{scl}})^{2}-V$ from $T^{i}{}_{i}/3$.
 5. $Q_{\mathrm{qnt}}$ enters through the density's second derivative, so the repaired equation of state is a functional.
-6. The trace identity $4V-\dot\varphi^{2}$ is filled by this one field.
+6. The trace identity $4V-\dot\xi_{\mathrm{scl}}^{2}$ is filled by this one field.
 
 ## Summary
 
@@ -80,7 +82,7 @@ $$
 
 | symbol | meaning |
 |---|---|
-| $\varphi$, $\rho$ | the scalar and its number density |
+| $\xi_{\mathrm{scl}}$, $\rho$ | the scalar and its number density |
 | $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{h^{2}}{8\pi^{2}m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ |
 | $w\in[-1,1]$ | the equation-of-state parameter's range over the roll |
 

@@ -18,6 +18,8 @@ $$
 
 **Position.** The band's fluid slot, between [the band's content](spin-1-2-quantum-physics-in-biquaternionic-form.html) and [the band's thermal slot](the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html). It is the Galilean companion of [the Schrödinger fluid](the-schrodinger-fluid.html).
 
+**The received letters, recorded once.** The literature writes the electric scalar potential φ; this article writes $\omicron_{\mathrm{pot}}$.
+
 ## The Spinor and Its Three Bilinears
 
 **One spinor, three objects.**
@@ -49,7 +51,7 @@ $$
 $$
 i\frac{h}{2\pi}\frac{\partial\chi}{\partial t}
 =\left[\frac{1}{2m}\Bigl(-i\frac{h}{2\pi}\nabla-q\vec A\Bigr)^{2}
--\frac{gq}{2m}\frac{h}{4\pi}\vec\sigma\cdot\vec B+q\varphi\right]\chi .
+-\frac{gq}{2m}\frac{h}{4\pi}\vec\sigma\cdot\vec B+q\,\omicron_{\mathrm{pot}}\right]\chi .
 $$
 
 **Multiply by $\chi^{\dagger}$ and take the imaginary part.**

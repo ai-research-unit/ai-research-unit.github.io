@@ -16,12 +16,14 @@ $$
 
 **Position.** The apparatus article of the spin-half block of *Biquaternion Universe Relativistic Non Quantum Approximation*. The equation and the action are the two companion articles'; this one isolates the apparatus question.
 
+**The received letters, recorded once.** The literature writes the classical spinor ψ; this article writes $\tilde\Xi_{\mathrm{sp}}$.
+
 ## The Classical Green's Function
 
 **The Dirac equation is**
 
 $$
-\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-k_m\right)\psi=0,
+\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-k_m\right)\tilde\Xi_{\mathrm{sp}}=0,
 $$
 
 **and its Green's function is the inverse of the first-order operator**,
@@ -89,7 +91,7 @@ $$
 | $k_m$ | the mass wave number |
 | $S(x-y)$ | the classical spinor Green's function |
 | $\gamma_{\imath}$ | the Dirac matrices |
-| $\psi$ | the classical spinor |
+| $\tilde\Xi_{\mathrm{sp}}$ | the classical spinor |
 
 ## Further Reading
 

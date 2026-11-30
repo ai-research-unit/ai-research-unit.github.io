@@ -18,12 +18,14 @@ $$
 
 **Position.** Second of the two non-relativistic quantum thermal articles whose fluid slots are written.
 
+**The received letters, recorded once.** The literature writes the Pauli spinor ψ; this article writes $\tilde\Xi_{\mathrm{sp}}$.
+
 ## What the Band Has
 
 **One display, and it is a statement about objects rather than values.**
 
 $$
-n=\lvert\psi_{\uparrow}\rvert^{2}+\lvert\psi_{\downarrow}\rvert^{2},\qquad \vec s=\psi^{\dagger}\vec\sigma\psi,\qquad \vec u:\ \text{absent},\qquad p:\ \text{absent}.
+n=\lvert\tilde\Xi_{\mathrm{sp},\uparrow}\rvert^{2}+\lvert\tilde\Xi_{\mathrm{sp},\downarrow}\rvert^{2},\qquad \vec s=\tilde\Xi_{\mathrm{sp}}^{\dagger}\vec\sigma\tilde\Xi_{\mathrm{sp}},\qquad \vec u:\ \text{absent},\qquad p:\ \text{absent}.
 $$
 
 **The density and the spin density are in the band's variables**; the flow and the pressure are not. **So the closure's determinacy question can be posed and not answered**: $(n,\vec s)$ do not fix a state, and the missing variables are exactly the ones that would.
@@ -69,7 +71,7 @@ $$
 
 | symbol | meaning |
 |---|---|
-| $\vec s=\psi^{\dagger}\vec\sigma\psi$ | the spin density, in the band's variables |
+| $\vec s=\tilde\Xi_{\mathrm{sp}}^{\dagger}\vec\sigma\tilde\Xi_{\mathrm{sp}}$ | the spin density, in the band's variables |
 | $g=2$ | the count per species, falling to $1$ under full polarisation |
 
 ## Further Reading

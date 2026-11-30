@@ -16,6 +16,8 @@ $$
 
 **What this article is not.** It is not [the corner article](tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) again. That article says what the cut costs; **this one writes the object the cut acts on and reads its content out**: the rows at their tree values, the quadratic form and its sixteen eigenvalues, and the one relation between two vertices that the tree theory fixes and a loop moves.
 
+**The received letters, recorded once.** The literature writes the canonical scalar φ; this article writes $\xi$.
+
 ## The Eleven Rows, at Their Tree Values
 
 **"Tree level" is not a shorter expression.** It is the same expression, read as a classical functional: no loop has been evaluated, so every coefficient stands at the value the ledger gives it and nothing is shifted. **The action is therefore the whole action**, and the phrase "the theory at tree level" names an evaluation and not a truncation.
@@ -66,7 +68,7 @@ V=\mu_{\Xi}\operatorname{tr}\Xi_{0}^{2}+4\bigl(\mu_{\Xi}+4\mu_{s}\bigr)c^{2}+\cd
 m^{2}_{\text{traceless}}=\mu_{\Xi},\quad m^{2}_{\text{trace}}=\mu_{\Xi}+4\mu_{s}.
 $$
 
-**The second equality needs the canonical normalisation and it is where a reader loses a factor of two.** Along the trace the kinetic term is $\operatorname{tr}(\partial\Xi)^{2}=4(\partial c)^{2}$, so the canonical field is the one with $\tfrac12(\partial\phi)^{2}=4(\partial c)^{2}$, i.e. $\phi=\sqrt8\,c$; substituting $c^{2}=\phi^{2}/8$ into $V$ gives $\tfrac12(\mu_{\Xi}+4\mu_{s})\phi^{2}$. **The $4$ in $\operatorname{tr}\Xi^{2}$ cancels between the potential and the kinetic term, and the $4$ that survives is the ratio $16/4$ that $(\operatorname{tr}\Xi)^{2}$ carries**, which is $\operatorname{tr}\mathbb 1$ computed once. **A reader who writes $\mu_{\Xi}+2\mu_{s}$ has normalised the trace field by $\mathbb 1/2$ and then read the potential as if it had been normalised by $\mathbb 1/4$**, counting the trace's factor once instead of twice.
+**The second equality needs the canonical normalisation and it is where a reader loses a factor of two.** Along the trace the kinetic term is $\operatorname{tr}(\partial\Xi)^{2}=4(\partial c)^{2}$, so the canonical field is the one with $\tfrac12(\partial\xi)^{2}=4(\partial c)^{2}$, i.e. $\xi=\sqrt8\,c$; substituting $c^{2}=\xi^{2}/8$ into $V$ gives $\tfrac12(\mu_{\Xi}+4\mu_{s})\xi^{2}$. **The $4$ in $\operatorname{tr}\Xi^{2}$ cancels between the potential and the kinetic term, and the $4$ that survives is the ratio $16/4$ that $(\operatorname{tr}\Xi)^{2}$ carries**, which is $\operatorname{tr}\mathbb 1$ computed once. **A reader who writes $\mu_{\Xi}+2\mu_{s}$ has normalised the trace field by $\mathbb 1/2$ and then read the potential as if it had been normalised by $\mathbb 1/4$**, counting the trace's factor once instead of twice.
 
 | projection | count | mass$^{2}$ | what fixes it |
 |---|---|---|---|
@@ -135,7 +137,7 @@ $$
 
 1. $15=1+2+4+8$: one coupling, two masses, four quartics, eight Yukawa numbers.
 2. $11$ rows, and rows $4$ and $5$ are the only ones of operator dimension two, each with a coefficient of dimension two.
-3. $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$ with $\Xi=\Xi_{0}+c\,\mathbb 1$; the canonical field is $\phi=\sqrt8\,c$, and the trace's mass is $\mu_{\Xi}+4\mu_{s}$ and not $\mu_{\Xi}+2\mu_{s}$.
+3. $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$ with $\Xi=\Xi_{0}+c\,\mathbb 1$; the canonical field is $\xi=\sqrt8\,c$, and the trace's mass is $\mu_{\Xi}+4\mu_{s}$ and not $\mu_{\Xi}+2\mu_{s}$.
 4. The $4$ in $\operatorname{tr}\Xi^{2}$ cancels between the potential and the kinetic term; the $4$ that survives is the ratio $16/4$, which is $\operatorname{tr}\mathbb 1$.
 5. $\binom{15}{2}=105$ pairs, $80$ nonzero, $25$ zero.
 6. $15\cdot16/2=120$ symmetric pairs, which is the count of the quartic's realisations and of $AA\Xi\Xi$.

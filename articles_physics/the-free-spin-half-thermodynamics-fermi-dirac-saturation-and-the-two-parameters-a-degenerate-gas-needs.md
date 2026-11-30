@@ -18,6 +18,8 @@ $$
 
 **Position.** Second of the three free-rung thermal articles. [The Fock space](the-fermionic-fock-space-in-biquaternionic-form.html) supplies the occupations, [the spin-half fluid](the-spin-half-energy-momentum-tensor.html) supplies the stress, and this one supplies the state.
 
+**The received letters, recorded once.** The literature writes the Dirac spinor ψ; this article writes $\tilde\Xi_{\mathrm{sp}}$.
+
 ## The Bounded Occupation
 
 **One inequality, and everything follows from it.**
@@ -52,7 +54,7 @@ $$
 **The trace is the mass term's and is exact.**
 
 $$
-\varepsilon-3p=\frac{g\,m}{(2\pi)^{3}}\int\!\mathrm{d}^{3}k\,\frac{m}{\omega}f_{F}=\bigl\langle m\bar\psi\psi\bigr\rangle ,
+\varepsilon-3p=\frac{g\,m}{(2\pi)^{3}}\int\!\mathrm{d}^{3}k\,\frac{m}{\omega}f_{F}=\bigl\langle m\bar{\tilde\Xi}_{\mathrm{sp}}\tilde\Xi_{\mathrm{sp}}\bigr\rangle ,
 $$
 
 **which vanishes for $m=0$ and is positive for every finite mass.** **That is the fermionic counterpart of the scalar's trace identity**: the trace measures the condensate and not the occupation.
@@ -71,7 +73,7 @@ $$
 
 1. $0\le f_{F}\le1$ per mode, so the occupation saturates.
 2. $p\propto n^{5/3}$ non-relativistically and $n^{4/3}$ relativistically at $T=0$.
-3. $\varepsilon-3p=\langle m\bar\psi\psi\rangle$, zero at $m=0$.
+3. $\varepsilon-3p=\langle m\bar{\tilde\Xi}_{\mathrm{sp}}\tilde\Xi_{\mathrm{sp}}\rangle$, zero at $m=0$.
 4. $\mu\ll m$ is the non-degenerate limit, where $n$ and $T$ suffice.
 5. Polarisation is a third variable with no conjugate potential.
 6. The Dirac sea is the zero-point sum and is refused.
@@ -88,7 +90,7 @@ $$
 |---|---|
 | $f_{F}$ | the Fermi–Dirac occupation, bounded by one |
 | $k_{F}=(6\pi^{2}n/g)^{1/3}$ | the Fermi momentum at $T=0$ |
-| $\langle m\bar\psi\psi\rangle$ | the trace, the condensate's contribution |
+| $\langle m\bar{\tilde\Xi}_{\mathrm{sp}}\tilde\Xi_{\mathrm{sp}}\rangle$ | the trace, the condensate's contribution |
 | $P$ | the polarisation, a variable whose potential the corpus defines and no band here computes |
 
 ## Further Reading

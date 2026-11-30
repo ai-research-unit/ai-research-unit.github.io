@@ -20,6 +20,8 @@ $$
 
 **Position.** Third article of this category: [the action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the sector, [the equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) solve it, and this one asks what a fluid can be made of it.
 
+**The received letters, recorded once.** The literature writes the scalar sector's φ; this article writes $\Xi$.
+
 ## The Vorticity That Equals Its Dual
 
 **Self-duality in the fluid's variables.**
@@ -95,12 +97,12 @@ $$
 
 **The identity is a property of self-dual two-forms**: contracting one with itself gives a multiple of the identity, so the traceless part vanishes and the trace with it. **So the sector contributes nothing to the stress configuration by configuration**, and this is the precise content of the corner's "a trace that stays zero".
 
-**The contrast with the mean field is the article's last structural point.** There the trace was $4V-\sum\dot\varphi^{2}$, a scalar-sector quantity that vanishes at the vacuum and is nonzero for a configuration. **Here the trace is zero for the configuration itself**, because a self-dual field is conformal by construction. **Two different zeros: one a state's and one a solution's.**
+**The contrast with the mean field is the article's last structural point.** There the trace was $4V-\sum\dot\Xi^{2}$, a scalar-sector quantity that vanishes at the vacuum and is nonzero for a configuration. **Here the trace is zero for the configuration itself**, because a self-dual field is conformal by construction. **Two different zeros: one a state's and one a solution's.**
 
 | sector | classical trace | why |
 |---|---|---|
 | the vacuum, tree level | $0$ | $V=0$ and nothing moving |
-| a scalar configuration | $4V-\sum\dot\varphi^{2}$ | the potential has a scale |
+| a scalar configuration | $4V-\sum\dot\Xi^{2}$ | the potential has a scale |
 | one instanton | $0$ | self-duality makes the stress vanish |
 | the gas | **not computed** | a volume average, and the corpus does not evaluate it |
 

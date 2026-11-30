@@ -16,6 +16,8 @@ $$
 
 **Position.** This article is the **parent** of [the field equations of the case with no force](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html), which is what becomes of the system at $g_{4}=0$. **The relation is exact and the article uses it as the main check**: every term below either survives the limit or is the term the limit deletes.
 
+**The received letters, recorded once.** The literature writes the canonical scalar φ; this article writes $\xi$.
+
 ## The Three Variations, With the Coupling Restored
 
 **One variation per field, and the middle column is where the coupling sits.**
@@ -88,14 +90,14 @@ $$
 **Linearising about the vacuum is two lines, and they are the spectrum.**
 
 $$
-\Xi=\Xi_{0}+\frac{\phi}{\sqrt 8}\,\mathbb 1
+\Xi=\Xi_{0}+\frac{\xi}{\sqrt 8}\,\mathbb 1
 \quad\Longrightarrow\quad
 \partial^{2}\Xi_{0}+\mu_{\Xi}\Xi_{0}=0,
 \qquad
-\partial^{2}\phi+\bigl(\mu_{\Xi}+4\mu_{s}\bigr)\phi=0 .
+\partial^{2}\xi+\bigl(\mu_{\Xi}+4\mu_{s}\bigr)\xi=0 .
 $$
 
-**The $\sqrt 8$ is what makes $\phi$ canonical**: $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12\sum_{a}(\partial\chi_{a})^{2}+\tfrac12(\partial\phi)^{2}$ with $\Xi_{0}=\sum_{a}\chi_{a}t_{a}$, **so the two equations above are the spectrum in the field variables whose kinetic term has coefficient $\tfrac12$** — and the four in $\mu_{\Xi}+4\mu_{s}$ is $\operatorname{tr}\mathbb 1$, exactly as in [the force-free article](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html). **The argument is unchanged because the covariant terms vanish at $\Xi=0$.**
+**The $\sqrt 8$ is what makes $\xi$ canonical**: $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12\sum_{a}(\partial\chi_{a})^{2}+\tfrac12(\partial\xi)^{2}$ with $\Xi_{0}=\sum_{a}\chi_{a}t_{a}$, **so the two equations above are the spectrum in the field variables whose kinetic term has coefficient $\tfrac12$** — and the four in $\mu_{\Xi}+4\mu_{s}$ is $\operatorname{tr}\mathbb 1$, exactly as in [the force-free article](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html). **The argument is unchanged because the covariant terms vanish at $\Xi=0$.**
 
 **On the trace direction the equation is one scalar equation with an exact coefficient.** Setting $\Xi=c\,\mathbb 1$ annihilates every commutator with $A$ — the identity commutes — so the covariant d'Alembertian collapses to the ordinary one and
 
