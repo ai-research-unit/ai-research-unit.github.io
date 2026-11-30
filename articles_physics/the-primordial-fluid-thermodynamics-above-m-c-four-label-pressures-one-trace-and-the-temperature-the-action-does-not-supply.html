@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply — Biquaternion Universe</title>
+  <meta name="description" content="The question. The fluid equations give four label densities, fifteen vorticities and a covariant continuity. What closes that fluid into a substance, what…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-primordial-fluid-above-math0-four-label-potentials-one-trace-and-the-temperature-the-action-does-not-supply"><strong>The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ fluid equations</a> give four label densities, fifteen vorticities and a covariant continuity. <strong>What closes that fluid into a substance, what is its equation of state, and where does its temperature come from?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V\ \text{(one pressure)},\qquad \pi_{k}=\frac{\partial V}{\partial\rho_{k}}\ \text{(four potentials)},\qquad \varepsilon-3p=4V-\sum_{k}\dot\varphi_{k}^{2}.\;}
+$$</p>
+<p><strong>Three statements of three different standing.</strong> The <strong>pressure</strong> is one object, the stress's spatial trace, and it is exact: $p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V$, equal to $-V$ at rest and to $+\tfrac12\sum\dot\varphi_{k}^{2}-V$ at maximal roll. The <strong>four label potentials</strong> $\pi_{k}=\partial V/\partial\rho_{k}$ are exact too, and Euler's theorem for a potential homogeneous of degree two makes them sum to $2V$ rather than to the pressure. The <strong>trace identity</strong> is exact for the scalar sector and zero for the other two; and the <strong>chemical potential</strong>, the phase's frequency, is the one place the action supplies a thermal datum.</p>
+<p><strong>The article's thesis.</strong> The closure is exact and it is <strong>not a thermodynamics</strong>: with the four densities as data the pressure follows, but the temperature does not. <strong>A temperature is an occupation and the chart has amplitudes</strong>, so the thermal parameter enters from outside the phase — and the honest statement of the band is that it closes the mechanical half of the closure and names the half it cannot.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, four label densities, fifteen massless connections, sixteen massless Weyl fields, seventy-eight real components. <strong>No coupling is set to zero and no limit is taken</strong>, which is why this rung is the block's own.</p>
+<p><strong>Position.</strong> The band's thermal instance, following its fluid slot. The rung and its three tests are stated once, in <em>From the Fluid Equations to the Thermodynamic Equations</em> under <em>Biquaternion Universe Action</em>, and are used here rather than restated.</p>
+<h2 id="the-closure-written-once">The Closure, Written Once</h2>
+<p><strong>The energy is the chart's; the pressure is the stress's spatial trace and the four potentials are the potential's derivatives.</strong></p>
+<p>$$
+\varepsilon=\tfrac12\sum_{k}\dot\varphi_{k}^{2}+V(\rho),\qquad
+p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V,\qquad
+\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\sum_{k}\pi_{k}\,\mathrm{d}\rho_{k}.
+$$</p>
+<p><strong>Euler's theorem is applied to the potential and not to the pressure.</strong> $V$ is homogeneous of degree two in the four densities, so $\sum_{k}\rho_{k}\partial V/\partial\rho_{k}=2V$ identically: the four potentials are exact, and they are not independent of $V$. <strong>The pressure is a different object</strong> — the stress's spatial trace, $p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V$ — and a reader who takes $\partial V/\partial\rho_{k}$ for the pressure will get $w=+1$ where the field has $w=-1$.</p>
+<p><strong>Four potentials, not one, and that is the chart's content.</strong> The four densities are the eigenvalues of $\Xi$, so a generic configuration has four different $\pi_{k}$; <strong>the potential is a four-component object and becomes a function of one variable only where the labels are equal.</strong> That is the same degeneracy <a href="the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html">the tree-level fluid</a> counts as "four pressures that are two", read here as thermodynamics: the degenerate corner is where the chart's four labels collapse to one amplitude and one trace.</p>
+<p><strong>Gibbs–Duhem holds, and it is Euler's theorem differentiated.</strong></p>
+<p>$$
+\sum_{k}\rho_{k}\,\mathrm{d}\pi_{k}=\mathrm{d}V=\sum_{k}\pi_{k}\,\mathrm{d}\rho_{k}.
+$$</p>
+<p><strong>That is the consistency test and the band passes it structurally</strong>: the four $\pi_{k}$ are four partial derivatives of one function, so the Maxwell relations are that function's calculus, and a fitted potential fails them.</p>
+<h2 id="the-temperature-and-why-the-chart-does-not-carry-it">The Temperature, and Why the Chart Does Not Carry It</h2>
+<p><strong>A density is an amplitude; an occupation is a number.</strong> The chart's $\rho_{k}$ is $|\varphi_{k}|^{2}$ for a matrix eigenvalue, and the equilibrium occupation of a mode at temperature $T$ is $(e^{\beta\omega}-1)^{-1}$. <strong>The two are different functions of the same state</strong>, and no manipulation of $\rho_{k}$ produces the second.</p>
+<p><strong>So the thermal parameter is an input, and the corpus says which one.</strong> $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ is the rapidity of the thermal family, a datum of a state and not of an action; the phase supplies $\beta$ nowhere. <strong>The one exception is the chemical potential</strong>, and it is exact:</p>
+<p>$$
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu},
+$$</p>
+<p><strong>the phase's frequency, which the eikonal corner computes and the action therefore determines.</strong> A charged band couples to this object and to nothing else thermal, which is why the corpus can say "three independent local data" and mean the density, the flow and this frequency.</p>
+<p><strong>The consequence is stated as a refusal.</strong> The band closes the equation of state and <strong>cannot close the entropy</strong>: $\sigma$ is a functional of the distribution, and the distribution is not in the chart. <strong>Determinacy of the closure therefore holds for a rigid flow and fails for the general one</strong>, at the same order the master section says the quantum part of the pressure fails.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Four configurations: three exact, and the fourth conditional on a distribution.</strong></p>
+<p><strong>The vacuum.</strong> $\rho_{k}=0$ for all $k$ gives $V=0$, $p=0$, $\varepsilon=0$. <strong>The temperature is undefined rather than zero</strong>, because there are no occupations to distribute; a vacuum has a stress and no state, and that is the sentence <a href="the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html">the primordial vacuum</a> writes about the trace.</p>
+<p><strong>A potential-dominated configuration.</strong> For $V=\tfrac12\mu_{\Xi}^{2}\sum_{k}\rho_{k}^{2}$ a static field has</p>
+<p>$$
+p=-V=-\varepsilon,\qquad w=-1,\qquad \sum_{k}\rho_{k}\pi_{k}=2V,
+$$</p>
+<p><strong>so $w=-1$: a static configuration sitting in its potential has the equation of state of a cosmological constant</strong>, while its four potentials sum to twice the potential and the pressure does not appear in the sum. <strong>That is not a curiosity</strong>: it is why a scalar's $w=-1$ is not evidence of a vacuum, and the radiation-like $w=\tfrac13$ appears only when a bath equipartitions the modes.</p>
+<p><strong>A rolling configuration.</strong> $\tfrac12\sum_{k}\dot\varphi_{k}^{2}\gg V$ gives $w\to+1$ with $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\varepsilon=1$ at fixed $V$ — the stiff end of the same interval, and the same stiff limit <a href="the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html">the spin-zero fluid</a> states one rung down as $w\in[-1,+1]$.</p>
+<p><strong>A bath of quanta.</strong> With the occupations supplied from outside, $p=\varepsilon/3$ and $\varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4}$ with $g_{*}=74$ — fifteen vectors at two polarisations, sixteen scalars, sixteen Weyl fields at the fermionic weight, against $78$ counted components. <strong>The difference of four is $32/8$ and is the only place the chart's count and the thermal weight disagree.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$p=\tfrac12\sum\dot\varphi^{2}-V$ is $-V$ at rest and $+\tfrac12\sum\dot\varphi^{2}-V$ at maximal roll, so $w$ sweeps $[-1,+1]$.</li>
+<li>At $\rho_{k}=0$: $p=0$, $\varepsilon=0$, and $T$ is undefined rather than zero.</li>
+<li>$\sum_{k}\rho_{k}\pi_{k}=2V$ for $V$ homogeneous of degree two, so the four potentials sum to the potential and not to the pressure.</li>
+<li>$\varepsilon-3p=(\tfrac12\dot\varphi^{2}+V)-3(\tfrac12\dot\varphi^{2}-V)=4V-\sum\dot\varphi^{2}$.</li>
+<li>$g_{*}=30+16+\tfrac78\cdot32=74$ against $78$ components; $78-74=4$.</li>
+<li>$\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a frequency and carries the phase's units; no amplitude appears in it.</li>
+<li>$\sum_{k}\rho_{k}\mathrm{d}\pi_{k}=\mathrm{d}V$ identically, because the four $\pi_{k}$ are partial derivatives of one $V$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The band's closure is exact and incomplete, and the split is sharp.</strong> The pressure is one object fixed by the roll, $p=\tfrac12\sum\dot\varphi_{k}^{2}-V$, and it sweeps $w\in[-1,+1]$; the four label potentials are the derivatives of one $V$, and Euler's theorem sums them to $2V$; the trace is the scalar sector's alone; Gibbs–Duhem holds because the potentials are derivatives of one function. <strong>What does not follow is the temperature</strong>: a density is an amplitude, an occupation is a number, and only the chemical potential — the phase's frequency — crosses from the action to the thermal state.</p>
+<p><strong>Every thermodynamic statement about the primordial phase therefore has the same shape</strong>: exact in the cold variables, conditional on a distribution in the thermal ones.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho_{k}$, $\pi_{k}$</td>
+<td>the four label densities and the four label potentials $\partial V/\partial\rho_{k}$</td>
+</tr>
+<tr>
+<td>$p$, $\varepsilon$</td>
+<td>the pressure $\tfrac12\sum\dot\varphi_{k}^{2}-V$ and the energy density</td>
+</tr>
+<tr>
+<td>$\pi_{k}$, $\mu_{\mathrm{chm}}$</td>
+<td>the four label potentials $\partial V/\partial\rho_{k}$; the chemical potential $-\partial_{t'}S$</td>
+</tr>
+<tr>
+<td>$\Theta=\beta\lvert\vec h_{\Psi}\rvert$</td>
+<td>the thermal rapidity, a state's datum and not the action's</td>
+</tr>
+<tr>
+<td>$g_{*}=74$</td>
+<td>the thermal weight against $78$ components</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action</a>. The label chart this closure differentiates.</li>
+<li><a href="the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html">The Tree-Level Fluid Above $M_{\mathrm{VR}}$</a>. The same equation of state at the loop cut.</li>
+<li><a href="the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html">The Mean-Field Fluid Above $M_{\mathrm{VR}}$</a>. The gas of quanta, with the trace identity written out.</li>
+<li><a href="../physics.html">From the Fluid Equations to the Thermodynamic Equations</a>. The rung and its three tests, stated once.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

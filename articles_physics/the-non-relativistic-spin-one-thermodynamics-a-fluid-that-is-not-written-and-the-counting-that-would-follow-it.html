@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Relativistic Spin-One Thermodynamics: A Fluid That Is Not Written and the Counting That Would Follow It — Biquaternion Universe</title>
+  <meta name="description" content="The question. The band&#x27;s fluid slot is empty for spin one. What would a thermal state of a non-relativistic spin-one field be, what would the closure&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-relativistic-spin-one-thermodynamics-a-fluid-that-is-not-written-and-the-counting-that-would-follow-it"><strong>The Non-Relativistic Spin-One Thermodynamics: A Fluid That Is Not Written and the Counting That Would Follow It</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The band's fluid slot</a> is empty for spin one. <strong>What would a thermal state of a non-relativistic spin-one field be, what would the closure's three data be, and what does the band already have that a closure would use?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{a Bose gas of }g=3\ \text{per species};\qquad (n,\ T,\ P)\ \text{would be the data};\qquad \text{the order parameter exists, the flow does not}.\;}
+$$</p>
+<p><strong>Two statements, and the second is the honest boundary.</strong> <strong>The counting is unambiguous</strong>: a non-relativistic spin-one field has three components, so its quanta are a Bose gas with three internal states, and a polarised state is a distinct state of the same field. <strong>The state cannot be written</strong>, because the band writes a state space and a condensate functional and not a hydrodynamics.</p>
+<p><strong>The article's thesis.</strong> The band's absence is <strong>one object wide</strong>: the density is available as $|\psi|^{2}$ summed over the three components and the order parameter is written, <strong>and what is missing is the flow</strong>, without which no pressure can be defined in the band's own variables.</p>
+<p><strong>The scope.</strong> The non-relativistic spin-one field: three components, Galilean, $\hbar$, no pair creation. <strong>No coupling.</strong></p>
+<p><strong>Position.</strong> First of the non-relativistic quantum band's thermal articles, and one of the two whose fluid slot is empty.</p>
+<h2 id="what-is-available-and-what-is-not">What Is Available and What Is Not</h2>
+<p><strong>Two of the three data exist in the band's own language.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>datum</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n=\sum_{a}\lvert\psi_{a}\rvert^{2}$</td>
+<td>available: the modulus of the three-component field</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>available in principle: the spin density the band's Bloch-ball article writes</td>
+</tr>
+<tr>
+<td>$\vec u$</td>
+<td><strong>missing</strong>: no polar decomposition of the three-component field is written</td>
+</tr>
+<tr>
+<td>$p$</td>
+<td><strong>missing</strong>, because a pressure is a stress and the stress needs the flow</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So the band is one object short of a closure</strong>, and it is the same object the classical bands miss from the other side: the classical bands have a stress and no state, and this one has a state and no stress.</p>
+<p><strong>The counting can be stated exactly and it is worth stating.</strong> Three components, Bose statistics, so $g=3$ per species and the high-temperature pressure is $p=\tfrac23\varepsilon$ — <strong>the same count the free Proca band has</strong>, which is the one number the two bands share. <strong>The equation-of-state parameter is not shared</strong>: a non-relativistic gas has $w=\tfrac23$ at every temperature a gas exists, and the Proca gas has $w=\tfrac13$ only in its ultrarelativistic limit and $w\to0$ below it.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>None, and the two reasons are different.</strong></p>
+<p><strong>No fluid, so no closure.</strong> The three tests need a state space; the band's state space is the generalised Bloch ball of a three-level system, <strong>which is a quantum state space and not a thermodynamic one.</strong></p>
+<p><strong>One limit is available.</strong> A condensate at $T=0$: all the field in one component, $p=0$ for a uniform condensate, <strong>and the spin density maximal</strong> — the band's ferromagnetic state, with the equation of state $p=0$ trivially.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>A three-component non-relativistic field has $g=3$ per species.</li>
+<li>$p=\tfrac23\varepsilon$ at high $T$ with $g_{*}=3$: the count matches the free Proca band's and the $w$ does not.</li>
+<li>The density $\sum_{a}\lvert\psi_{a}\rvert^{2}$ exists; the flow $\vec u$ does not.</li>
+<li>A uniform condensate has $p=0$ and maximal spin density.</li>
+<li>The band's state space is the Bloch ball, not a thermodynamic surface.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The non-relativistic spin-one band has the density and the order parameter and not the flow</strong>, so its thermal slot is empty for a reason one object wide.</p>
+<p><strong>The counting is exact and matches the free Proca band's</strong>, which is the one quantitative statement available without the closure.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n=\sum_{a}\lvert\psi_{a}\rvert^{2}$</td>
+<td>the density the band supplies</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>the spin density, available in principle</td>
+</tr>
+<tr>
+<td>$g=3$</td>
+<td>the count per species</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="spin-1-condensates-and-the-spinor-order-parameter-in-biquaternionic-form.html">Spin-1 Condensates and the Spinor Order Parameter</a>. The order parameter this band has.</li>
+<li><a href="the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html">The Generalized Bloch Ball for Spin 1</a>. The state space the closure would need to replace.</li>
+<li><a href="the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html">The Free Spin-One Thermodynamics</a>. The relativistic band with the same count.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

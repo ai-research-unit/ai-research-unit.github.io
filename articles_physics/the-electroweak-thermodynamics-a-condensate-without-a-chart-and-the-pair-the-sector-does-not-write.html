@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Electroweak Sector&#x27;s Thermodynamics: A Condensate Without a Chart and the Pair the Sector Does Not Write — Biquaternion Universe</title>
+  <meta name="description" content="The question. The electroweak case has a scalar condensate and four connections, and its fluid slot is empty. What would a thermal state of that sector…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-electroweak-sectors-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write"><strong>The Electroweak Sector's Thermodynamics: A Condensate Without a Chart and the Pair the Sector Does Not Write</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The electroweak case</a> has a scalar condensate and four connections, and its fluid slot is empty. <strong>What would a thermal state of that sector be, which charges would label it, and what does the corpus already know about the one charge that survives everything?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu_{B}\,\mathrm{d}n_{B}+\mu_{L}\,\mathrm{d}n_{L}\ \text{(perturbatively)},\qquad \text{exactly one charge, }B-L,\ \text{survives};\qquad \text{the chart does not exist}.\;}
+$$</p>
+<p><strong>Two statements, and the second is the reason the first is written in the conditional.</strong> A thermal state of the sector would be labelled by <strong>two</strong> numbers perturbatively and by <strong>one</strong> exactly: $B$ and $L$ are separately conserved by the renormalisable couplings, and only their difference survives the sector's own non-perturbative dynamics. <strong>And no article writes the chart that would make the two densities</strong>: the fluid reading exists once, above $M_{\mathrm{VR}}$, and is not descended to $\mathrm{SU}(2)\times\mathrm{U}(1)$.</p>
+<p><strong>The article's thesis.</strong> The sector's thermodynamics is fixed in its <em>bookkeeping</em> and missing in its <em>dynamics</em>. <strong>The bookkeeping is a symmetry statement and is exact</strong>: which charges exist, which are broken, and which combination is untouched by the condensate. <strong>The dynamics is a partition function and is not available</strong>, for the same reason the fluid is not.</p>
+<p><strong>The scope.</strong> Below $M_{\mathrm{VR}}$: the four-factor group $\mathrm{SU}(3)_{c}\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_{L}\times\mathrm{SU}(2)_{R}$, above which everything is unified into $\mathrm{SU}(4)$; this sector keeps the $\mathrm{SU}(2)_{L}\times\mathrm{U}(1)_{Y}$ factor, whose hypercharge is the derived combination $Y=T_{3R}+\tfrac12(B-L)$. <strong>The sector owns the condensate's phase and the surviving charge</strong>; the colour sector owns the rest.</p>
+<p><strong>Position.</strong> The electroweak thermal slot, following its empty fluid slot. It states the charge bookkeeping and refuses the dynamics, and it points to the corpus's one place where a two-charge thermal state is actually closed.</p>
+<h2 id="the-charges-which-are-exact">The Charges, Which Are Exact</h2>
+<p><strong>What the condensate does to the symmetry is a statement about what survives.</strong></p>
+<p><strong>A condensate breaking $\mathrm{SU}(2)\times\mathrm{U}(1)\to\mathrm{U}(1)$ leaves one unbroken generator</strong>, so <strong>three of the four gauge directions are constraints and not charges</strong> — exactly as the fifteen are above $M_{\mathrm{VR}}$. <strong>The two-charge bookkeeping below is a statement about global labels and not about generators</strong>: $B$ and $L$ are separately conserved by the renormalisable couplings, and only their difference survives the sector's own dynamics.</p>
+<p><strong>So the sector's would-be state space is two-dimensional in the charges perturbatively</strong>, and its thermodynamic identity would be</p>
+<p>$$
+\mathrm{d}p=\sigma\,\mathrm{d}T+n_{B}\,\mathrm{d}\mu_{B}+n_{L}\,\mathrm{d}\mu_{L},
+$$</p>
+<p><strong>with the two potentials independent</strong> — which is the whole of what can be said without a chart.</p>
+<p><strong>The corpus's own statement is sharper than a general argument.</strong> <a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The restructuring</a> keeps $B-L$ as the surviving global label, and <strong>the sector's thermodynamics inherits exactly that one number</strong>; the baryon and lepton numbers separately are redistributed by the sector's own dynamics and not by its symmetry.</p>
+<h2 id="the-dynamics-which-is-missing">The Dynamics, Which Is Missing</h2>
+<p><strong>A pressure needs a free energy and a free energy needs the chart.</strong></p>
+<p><strong>What the corpus would have to supply</strong>: the condensate's modulus as a density, the four connections as a flow, and a potential whose minimisation gives the state. <strong>None of the three is written</strong>, because the fluid reading is not descended from $\mathrm{SU}(4)$ to $\mathrm{SU}(2)\times\mathrm{U}(1)$.</p>
+<p><strong>The missing piece is not the anomaly.</strong> Unlike the strong sector, this one is not even in a position to quote $\varepsilon-3p$: <strong>the trace anomaly's coefficient for the electroweak factor is a number the corpus does not carry</strong>, and quoting the Standard Model's would import a computation the ledger does not contain.</p>
+<p><strong>What can be said without the chart is a statement about orders of magnitude of the <em>variables</em> and not of the values</strong>: the sector's temperature range is bounded below by the condensate's scale and above by $M_{\mathrm{VR}}$, and <strong>that interval is where a thermal electroweak description would live.</strong></p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>None, and the reason is the same one twice.</strong></p>
+<p><strong>The closure cannot be run</strong>, because determinacy needs a state, consistency needs a Gibbs–Duhem relation with two variables, and integrability needs a potential; <strong>the sector supplies the first two in form and none in value.</strong></p>
+<p><strong>The one solution that exists is the vacuum</strong> — the condensate at its minimum, $T=0$, both densities zero — and it is not a thermal state but its boundary.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\mathrm{SU}(2)\times\mathrm{U}(1)\to\mathrm{U}(1)$ leaves one unbroken generator and three constraints; the two global labels $B$ and $L$ survive the renormalisable couplings and only $B-L$ survives the non-perturbative ones.</li>
+<li>Broken generators are constraints and not charges, as the fifteen are above $M_{\mathrm{VR}}$.</li>
+<li>$\mathrm{d}p=\sigma\mathrm{d}T+n_{B}\mathrm{d}\mu_{B}+n_{L}\mathrm{d}\mu_{L}$ is Gibbs–Duhem in the two perturbative charges.</li>
+<li>The sector's temperature window is the condensate's scale to $M_{\mathrm{VR}}$.</li>
+<li>No chart below $M_{\mathrm{VR}}$ exists, so no pressure follows.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The electroweak sector's thermal state is fixed in its charge bookkeeping and missing in its dynamics.</strong> Two charges, $B$ and $L$, survive the condensate perturbatively and one combination, $B-L$, survives the corpus's own restructuring; the pressure would need a chart the corpus does not write.</p>
+<p><strong>That is the slot's content</strong>: an exact statement about labels and an explicit refusal about values.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{B}$, $\mu_{L}$</td>
+<td>the two surviving potentials</td>
+</tr>
+<tr>
+<td>$B-L$</td>
+<td>the combination the restructuring leaves intact</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the upper end of the sector's thermal window</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../physics.html">The Electroweak Force</a>. The sector and its empty slots.</li>
+<li><a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model</a>. The vacuum split into four factors, and the label that survives.</li>
+<li><a href="the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">The Strong Sector's Thermodynamics</a>. The same refusal, with one identity available.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

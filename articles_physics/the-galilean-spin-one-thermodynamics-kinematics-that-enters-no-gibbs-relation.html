@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation — Biquaternion Universe</title>
+  <meta name="description" content="The question. The band&#x27;s fluid slot is empty for the vector carrier. Can a thermal closure exist for a Galilean vector field at all, and what does the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation"><strong>The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="../physics.html">The band's fluid slot</a> is empty for the vector carrier. <strong>Can a thermal closure exist for a Galilean vector field at all, and what does the band add that a closure would have to ignore?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{no } c,\ \text{no }\hbar\ \Longrightarrow\ \text{no energy scale but the kinetic one};\qquad \text{the Galilean law of velocity addition is kinematic};\qquad \text{closure: none}.\;}
+$$</p>
+<p><strong>Two statements.</strong> <strong>The band has one energy scale</strong>, the kinetic energy, because it has neither $c$ nor $\hbar$ — so a temperature would be a unit and not a parameter of the theory. <strong>And its one structural addition, the Galilean velocity addition, is a composition law for frames</strong> and enters no Gibbs relation.</p>
+<p><strong>The article's thesis.</strong> A thermodynamic closure needs a stress and a scale; <strong>this band has neither a stress in its own variables nor a scale that is not the kinetic one</strong>, and stating that is the slot's content.</p>
+<p><strong>The scope.</strong> The non-relativistic, non-quantum vector field: three components, Galilean, no constants beyond the mass.</p>
+<p><strong>Position.</strong> First of the two Galilean thermal articles whose fluid slots are empty.</p>
+<h2 id="why-the-closure-has-no-handle">Why the Closure Has No Handle</h2>
+<p><strong>One display, and it is a list of absences.</strong></p>
+<p>$$
+\varepsilon=\tfrac12\rho\lvert\vec v\rvert^{2},\qquad p:\ \text{from a stress the band does not write},\qquad \sigma:\ \text{undefined}.
+$$</p>
+<p><strong>The energy is kinetic and the velocity is Galilean</strong>, so the only equation of state available is the ideal gas's $p=nT$ with $T$ an external unit. <strong>Nothing in the band fixes $T$ and nothing in the band is fixed by it.</strong></p>
+<p><strong>The velocity addition law is the band's own content and it is not thermal</strong>: $\vec v=\vec v_{1}+\vec v_{2}$ is a composition of frames, <strong>and no Gibbs relation contains a composition law.</strong></p>
+<h2 id="why-the-temperature-is-a-unit-here">Why the Temperature Is a Unit Here</h2>
+<p><strong>In this corpus a temperature is a rapidity, and a rapidity is defined by its composition.</strong> <a href="inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity</a> states it exactly: a boost translates $\Theta=\beta\lvert\vec h_\Psi\rvert$ by $\Theta'=\Theta-\theta$, rapidities add, and radii compose by the law of velocity addition, $\tanh\theta_2$ after $\tanh\theta_1$ giving $\tanh(\theta_1+\theta_2)$. <strong>The parameter is what it is because that composition exists</strong>: it labels a one-parameter family, it adds, and it puts the unreachable end at infinity.</p>
+<p><strong>This band's composition is the additive one.</strong> $\vec v=\vec v_1+\vec v_2$ is the small-rapidity limit of the $\tanh$ law, so the group under which the thermal parameter is defined <strong>degenerates here to translations</strong>. A quantity defined by a composition and then stripped of it is not a parameter of the theory: <strong>it is a unit</strong>, and that is the difference between $T$ as a datum and $T$ as a conversion factor.</p>
+<p><strong>The same degeneration removes the bound that made the two limits one.</strong> The corpus's identification of $T\to0$ with $v\to c$ rests on $r&lt;1$, which bounds both and recedes as $1-r\simeq2e^{-2\Theta}$. <strong>With no $c$ there is no $r$ and no bound</strong>, so the band has no limit a temperature could be measured against — the same conclusion as "the kinetic energy is the only scale", reached from the group rather than from the units.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Two, and neither is a thermal state.</strong></p>
+<p><strong>A uniform flow.</strong> $\rho$ and $\vec v$ constant: $\varepsilon$ fixed, $p$ absent, <strong>the band's only exact configuration.</strong></p>
+<p><strong>A Galilean boost.</strong> The same state in another frame, with the velocity composed and the energy shifted by the boost — <strong>the shift is the band's substitute for a thermal relation and it is kinematic.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The band has no $c$ and no $\hbar$, so the kinetic energy is the only scale.</li>
+<li>$\vec v=\vec v_{1}+\vec v_{2}$ is a composition of frames.</li>
+<li>No Gibbs relation contains a composition law.</li>
+<li>$p=nT$ with $T$ external is the only equation of state available.</li>
+<li>$\Theta'=\Theta-\theta$ with $\tanh$ composition is the law the thermal parameter is defined by, and $\vec v=\vec v_1+\vec v_2$ is its additive limit.</li>
+<li>$r&lt;1$ bounds $T\to0$ and $v\to c$ together; with no $c$ there is neither $r$ nor a bound.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The Galilean vector band has kinematics and no thermodynamics.</strong> Its energy is kinetic, its one law is the additive composition of frames — the limit in which the corpus's thermal rapidity stops being a rapidity — and its closure has no handle.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec v$</td>
+<td>the Galilean velocity</td>
+</tr>
+<tr>
+<td>$\vec v=\vec v_{1}+\vec v_{2}$</td>
+<td>the composition law, kinematic and additive</td>
+</tr>
+<tr>
+<td>$\Theta=\beta\lvert\vec h_\Psi\rvert$</td>
+<td>the thermal rapidity, undefined here for want of the composition</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../physics.html">The Non-Relativistic Non-Quantum Approximation</a>. The band and its vector carrier.</li>
+<li><a href="inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity</a>. The composition this band's kinematics degenerates.</li>
+<li><a href="the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">The Classical Fluid's Thermodynamics</a>. The nearest band with a closure.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

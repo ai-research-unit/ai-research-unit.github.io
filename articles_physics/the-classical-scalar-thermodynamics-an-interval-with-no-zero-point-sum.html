@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum — Biquaternion Universe</title>
+  <meta name="description" content="The question. The non-quantum Klein–Gordon band has a stress and no. What is its equation of state, and what does the absence of remove from the closure…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum"><strong>The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html">The non-quantum Klein–Gordon band</a> has a stress and no $\hbar$. <strong>What is its equation of state, and what does the absence of $\hbar$ remove from the closure that no other band can remove?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;w\in[-1,+1]\ \text{(the roll)};\qquad \text{no zero-point sum, hence no vacuum energy};\qquad \sigma\ \text{undefined}.\;}
+$$</p>
+<p><strong>Two statements, and the second is the band's advantage.</strong> <strong>The equation of state sweeps the same interval</strong> the quantised scalar's does, because the interval is the ratio of kinetic to potential and carries no $\hbar$. <strong>And the band has no zero-point sum</strong>, because a zero-point sum is $\tfrac12\hbar\omega$ per mode and the band has no $\hbar$: <strong>its vacuum energy is zero by construction and not by a subtraction.</strong></p>
+<p><strong>The article's thesis.</strong> Every other band in the block either refuses the zero-point sum or leaves it open. <strong>This one cannot have one</strong>, and that makes it the only band where the cosmological constant problem does not appear — as an artefact of the limit and not as a solution.</p>
+<p><strong>The scope.</strong> The classical Klein–Gordon field: one component, no $\hbar$, no pair creation, $w\in[-1,1]$.</p>
+<p><strong>Position.</strong> Third of the three relativistic non-quantum thermal articles, all with empty fluid slots.</p>
+<h2 id="the-interval-survives-the-limit">The Interval Survives the Limit</h2>
+<p><strong>One display, and it is unchanged from the quantised band.</strong></p>
+<p>$$
+\varepsilon=\tfrac12\dot\varphi^{2}+V,\qquad p=\tfrac12\dot\varphi^{2}-V,\qquad w=\frac{\tfrac12\dot\varphi^{2}-V}{\tfrac12\dot\varphi^{2}+V}\in[-1,1].
+$$</p>
+<p><strong>The interval is a ratio and ratios do not carry $\hbar$</strong>, so the non-quantum limit leaves it exactly where it was. <strong>That is why the band's equation of state is the most robust object in the block</strong>: it is the same at $\hbar\neq0$ and $\hbar=0$, and it does not depend on which of the two the reader has in mind.</p>
+<p><strong>What the limit removes is the gradient's quantum part.</strong> The classical stress still has the $-\tfrac16(\partial\varphi)^{2}$ term, but there is no $Q_{\mathrm{qnt}}$: <strong>the anisotropy is the field's and not the density's second derivative's.</strong></p>
+<h2 id="no-zero-point-sum">No Zero-Point Sum</h2>
+<p><strong>One sentence, and it is arithmetic.</strong></p>
+<p>$$
+E_{\mathrm{zp}}=\sum_{\text{modes}}\tfrac12\hbar\omega\ \xrightarrow{\ \hbar\to0\ }\ 0 .
+$$</p>
+<p><strong>Every mode's zero-point energy is proportional to $\hbar$</strong>, so the classical vacuum's energy is exactly zero and no subtraction is needed. <strong>The block's other bands either refuse the sum, as <a href="the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html">the tree-level corner</a> does, or leave it open, as the free bands do; this one has nothing to refuse.</strong></p>
+<p><strong>The corollary is worth stating carefully.</strong> The classical band's $w=-1$ configuration has $p=-\varepsilon$ with $\varepsilon=V$ and not $\varepsilon=\Lambda$: <strong>a potential's energy and a vacuum's are the same equation of state and different origins</strong>, and the band separates them by having no constant term at all.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Two, and the first is why the band is used.</strong></p>
+<p><strong>A field at rest.</strong> $w=-1$, $\varepsilon=V(\varphi)$, $p=-V$: <strong>a potential-dominated configuration, indistinguishable in equation of state from a cosmological constant and distinguishable in origin.</strong></p>
+<p><strong>A fast roll.</strong> $w\to+1$: the stiff end, <strong>reached by a classical field with no quantum potential to spoil it.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$w=(\tfrac12\dot\varphi^{2}-V)/(\tfrac12\dot\varphi^{2}+V)\in[-1,1]$, independent of $\hbar$.</li>
+<li>$E_{\mathrm{zp}}\propto\hbar\to0$, so the classical vacuum energy vanishes.</li>
+<li>The classical stress keeps $-\tfrac16(\partial\varphi)^{2}$ and loses $Q_{\mathrm{qnt}}$.</li>
+<li>$w=-1$ at rest with $\varepsilon=V$, a potential's energy and not a constant's.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The classical scalar keeps the full equation-of-state interval and loses the zero-point sum.</strong> Its vacuum energy is zero by construction, which is a property of the limit and not a solution to anything.</p>
+<p><strong>That combination — the block's most robust equation of state and its only unconditional zero vacuum energy — is the band's thermal content.</strong></p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$w\in[-1,1]$</td>
+<td>the interval, $\hbar$-independent</td>
+</tr>
+<tr>
+<td>$E_{\mathrm{zp}}=\sum\tfrac12\hbar\omega$</td>
+<td>the zero-point sum, vanishing as $\hbar\to0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html">The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit</a>. The limit whose terms this article counts.</li>
+<li><a href="the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html">The Spin-Zero Fluid's Thermodynamics</a>. The same interval with $Q_{\mathrm{qnt}}$ present.</li>
+<li><a href="the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html">The Tree-Level Thermodynamics</a>. The corner that refuses the zero-point sum where it exists.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

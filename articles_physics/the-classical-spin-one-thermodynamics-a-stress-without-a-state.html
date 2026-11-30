@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Spin-One Thermodynamics: A Stress Without a State — Biquaternion Universe</title>
+  <meta name="description" content="The question. The non-quantum Proca band has a stress and no. What survives of the thermodynamic closure when the field is classical, and what is the one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-spin-one-thermodynamics-a-stress-without-a-state"><strong>The Classical Spin-One Thermodynamics: A Stress Without a State</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html">The non-quantum Proca band</a> has a stress and no $\hbar$. <strong>What survives of the thermodynamic closure when the field is classical, and what is the one thing that cannot survive?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;p=\varepsilon=\tfrac12m^{2}r^{2}\ \text{(inherited, exact)};\qquad \sigma\ \text{undefined};\qquad \text{the constraint replaces the third polarisation}.\;}
+$$</p>
+<p><strong>Two statements and a substitution.</strong> <strong>The equation of state survives the non-quantum limit unchanged</strong>, because it was never quantum: the stiff relation is the mass term's algebraicity. <strong>The entropy does not survive</strong>, because a classical field has configurations and no occupations.</p>
+<p><strong>The article's thesis.</strong> The band is <strong>exact in its mechanics and empty in its statistics</strong>, and the substitution is precise: where the quantised band counts three polarisations, this one has a constraint and a longitudinal mode that is a functional of the transverse one.</p>
+<p><strong>The scope.</strong> The Proca field with $\hbar\to0$: four components, a primary constraint, the longitudinal mode determined. <strong>No occupation numbers, no Fock space.</strong></p>
+<p><strong>Position.</strong> First of the three relativistic non-quantum thermal articles, all of which have empty fluid slots.</p>
+<h2 id="the-equation-of-state-that-does-not-move">The Equation of State That Does Not Move</h2>
+<p><strong>One line, and it is inherited rather than derived here.</strong></p>
+<p>$$
+\varepsilon=p=\tfrac12m^{2}r^{2},\qquad c_{s}^{2}=1 .
+$$</p>
+<p><strong>The non-quantum limit changes the action's derivative count and not its algebra</strong>, so the only equation of state the band can have is the stiff one. <strong>That is worth stating because it is a case where a limit does nothing</strong>: the thermal content is the same at $\hbar\neq0$ and $\hbar=0$ for the single-mode configuration.</p>
+<p><strong>What the limit does change is the counting.</strong></p>
+<p>$$
+\partial_{\mu}F^{\mu\nu}=m^{2}A^{\nu}\ \Longrightarrow\ \text{one primary constraint},\qquad A_{0}\ \text{determined by the transverse part}.
+$$</p>
+<p><strong>So the third degree of freedom is present as a constrained variable and not as an independent oscillator</strong> — the classical shadow of the longitudinal polarisation, and the reason <a href="the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html">the quantised band's</a> $g_{*}=3$ has no classical counterpart in a count of modes.</p>
+<h2 id="why-there-is-no-entropy">Why There Is No Entropy</h2>
+<p><strong>A state is a distribution, and a classical field has none.</strong></p>
+<p><strong>The corpus's closure is written for a density operator or for a distribution function.</strong> A classical field's "state" is a point in the space of solutions, and a point has no entropy. <strong>A thermal description would need a measure on that space</strong> — a functional probability — and the corpus writes such measures only in the path integral, where they are weights and not states.</p>
+<p><strong>That is the band's boundary and it is not a gap in the physics.</strong> A classical field coupled to a bath has a Langevin description, and the corpus's stochastic articles are elsewhere; <strong>what is missing here is the coupling to a bath, and with it any temperature.</strong></p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Two, and the second is the band's own.</strong></p>
+<p><strong>A single mode.</strong> $\varepsilon=p=\tfrac12m^{2}r^{2}$, the stiff fluid, <strong>unchanged from the quantised band's classical limit.</strong></p>
+<p><strong>A constrained configuration.</strong> With $A_{0}$ eliminated, the energy is a functional of the transverse field alone and <strong>the pressure is the same function of the same $r$</strong> — so the constraint does not alter the equation of state, only the count of variables.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\varepsilon=p=\tfrac12m^{2}r^{2}$ and $c_{s}^{2}=1$, inherited from the mass term.</li>
+<li>The Proca equation gives one primary constraint and determines $A_{0}$.</li>
+<li>A point in solution space has no entropy.</li>
+<li>A thermal state would need a functional measure, which the band does not write.</li>
+<li>The constraint is the classical shadow of the longitudinal polarisation.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The classical Proca band keeps the equation of state and loses the state.</strong> Stiffness is algebraic and limit-independent; entropy needs a distribution and a bath, and neither is in the band.</p>
+<p><strong>Its one structural addition is the constraint</strong>, which is where the third polarisation goes when the oscillators are removed.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$r=\sqrt{-A^{2}}$</td>
+<td>the amplitude that fixes both $\varepsilon$ and $p$</td>
+</tr>
+<tr>
+<td>$c_{s}^{2}=1$</td>
+<td>the stiff sound speed</td>
+</tr>
+<tr>
+<td>constraint</td>
+<td>the primary relation replacing the third oscillator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html">The Lagrangian and the Proca Equation in the Non-Quantum Limit</a>. The constraint analysis this article reads.</li>
+<li><a href="the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html">The Free Spin-One Thermodynamics</a>. The quantised band whose limit this is.</li>
+<li><a href="the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html">The Classical Spin-Half Thermodynamics</a>. The neighbouring rung, with the same absence.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

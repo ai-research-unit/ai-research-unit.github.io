@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Scalar Thermodynamics: Bose Enhancement, One Potential and a Trace That Measures Coherence — Biquaternion Universe</title>
+  <meta name="description" content="The question. The quantised scalar field has unbounded occupations. What is its closure, why is the trace the interesting quantity here, and what state…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-scalar-thermodynamics-bose-enhancement-one-potential-and-a-trace-that-measures-coherence"><strong>The Free Scalar Thermodynamics: Bose Enhancement, One Potential and a Trace That Measures Coherence</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-quantized-scalar-field-in-biquaternionic-form.html">The quantised scalar field</a> has unbounded occupations. <strong>What is its closure, why is the trace the interesting quantity here, and what state has a non-zero trace with zero entropy?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;p=\frac{\pi^{2}T^{4}}{90}\ \text{at }T\gg m,\quad g_{*}=1;\qquad \varepsilon-3p=m^{2}\bigl\langle\varphi^{2}\bigr\rangle ;\qquad \text{a squeezed vacuum has } \bigl\langle\varphi^{2}\bigr\rangle \neq0\ \text{and } S=0.\;}
+$$</p>
+<p><strong>Two statements and a puzzle.</strong> <strong>The trace is the field's variance</strong>, so any state with a spread in $\varphi$ has a trace. <strong>A squeezed vacuum has a spread and no entropy</strong>, so the trace is neither the entropy nor a temperature — <strong>it is a measure of coherence</strong>, and that is the article's title.</p>
+<p><strong>The article's thesis.</strong> The bosonic band is the one where the closure's three data are all computable and where the trace nevertheless refuses its usual role. <strong>A thermal bath and a squeezed vacuum have the same trace at different temperatures, and different entropies at the same trace</strong> — so no function of the trace recovers the state.</p>
+<p><strong>The scope.</strong> The free scalar, mass $m$, quantised, one species, $g_{*}=1$. <strong>No coupling; the state is a density operator on the scalar Fock space.</strong></p>
+<p><strong>Position.</strong> Third of the three free-rung thermal articles; <a href="the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html">the spin-zero fluid</a> is its classical counterpart.</p>
+<h2 id="the-closure-and-the-one-potential">The Closure, and the One Potential</h2>
+<p><strong>Bose enhancement leaves a one-parameter family at each density, and the potential is that parameter.</strong></p>
+<p>$$
+n=\int\!\frac{\mathrm{d}^{3}k}{(2\pi)^{3}}\frac{1}{e^{\beta\omega_{k}}-1},\qquad p=\frac{1}{3}\int\!\frac{\mathrm{d}^{3}k}{(2\pi)^{3}}\frac{k^{2}}{\omega_{k}}\frac{1}{e^{\beta\omega_{k}}-1},\qquad \mu=0 .
+$$</p>
+<p><strong>At $T\gg m$:</strong> $p=\pi^{2}T^{4}/90$ and $\varepsilon=3p$, with $g_{*}=1$ — <strong>the smallest thermal weight in the block and the unit the others are counted in.</strong></p>
+<p><strong>At $T\ll m$:</strong> $n=(mT/2\pi)^{3/2}e^{-m/T}$ and $p=nT$, <strong>the classical gas</strong>, which is the one regime where the equation of state is $p=nT$ exactly.</p>
+<p><strong>The chemical potential is zero for the neutral scalar and is the charge's for the charged one</strong>, and <strong>that is the whole of the closure's second datum</strong>: this band has one potential and it is $\mu$, not a spin potential. <strong>Which is why the scalar is the one spin rung with no missing variable.</strong></p>
+<h2 id="the-trace-which-is-a-variance">The Trace, Which Is a Variance</h2>
+<p><strong>One display, and it is the article.</strong></p>
+<p>$$
+\varepsilon-3p=m^{2}\bigl\langle\varphi^{2}\bigr\rangle ,
+$$</p>
+<p><strong>the field's variance times the mass squared.</strong> For a thermal bath at $T\gg m$ the variance is $\langle\varphi^{2}\rangle\propto T^{2}$, so the trace is $O(m^{2}T^{2})$ — <strong>the mass's suppression of a conformal theory's zero trace</strong>.</p>
+<p><strong>For a coherent state of amplitude $\varphi_{0}$ the variance is $\varphi_{0}^{2}/2$ and the trace is $m^{2}\varphi_{0}^{2}/2$</strong>, independent of any temperature. <strong>So a cold coherent state and a hot bath can have the same trace</strong>, and this is the first reason the trace is not a thermometer.</p>
+<p><strong>For a squeezed vacuum the variance is non-zero and the entropy is zero.</strong> The state is pure, its entropy vanishes identically, and its trace is $m^{2}\sinh^{2}r$ for squeezing parameter $r$. <strong>So the trace is non-zero where the entropy is exactly zero</strong>, and the second reason follows: <strong>no function of the trace recovers the entropy</strong>, and no function of the entropy recovers the trace.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Four, and the fourth is the puzzle's statement.</strong></p>
+<p><strong>The vacuum.</strong> $\langle\varphi^{2}\rangle=0$ at $m\neq0$ only in the Fock vacuum: $p=\varepsilon=0$, trace zero.</p>
+<p><strong>A thermal bath.</strong> $p=\pi^{2}T^{4}/90$ at high $T$, trace $O(m^{2}T^{2})$, entropy $s=2\pi^{2}T^{3}/45$.</p>
+<p><strong>A coherent state.</strong> $\langle\varphi^{2}\rangle=\varphi_{0}^{2}/2$, entropy zero, <strong>a classical configuration with a quantum trace.</strong></p>
+<p><strong>A squeezed vacuum.</strong> $\langle\varphi^{2}\rangle=\sinh^{2}r$, entropy zero, <strong>the state that separates the trace from the entropy and is why the band's trace is called a measure of coherence.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$g_{*}=1$ and $p=\pi^{2}T^{4}/90$ at $T\gg m$.</li>
+<li>$\varepsilon-3p=m^{2}\langle\varphi^{2}\rangle$ vanishes at $m=0$.</li>
+<li>A thermal bath at $T\gg m$ has $\langle\varphi^{2}\rangle\propto T^{2}$.</li>
+<li>A coherent state has entropy zero and $\langle\varphi^{2}\rangle=\varphi_{0}^{2}/2$.</li>
+<li>A squeezed vacuum has entropy zero and $\langle\varphi^{2}\rangle=\sinh^{2}r$.</li>
+<li>$p=nT$ at $T\ll m$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The bosonic closure is complete — one density, one potential, one distribution — and its trace is a variance.</strong> The trace is non-zero for a coherent and for a squeezed state alike, at zero entropy.</p>
+<p><strong>So the band's lesson is negative and exact</strong>: the trace cannot stand in for the entropy, and the corpus's habit of reading a trace as a thermometer is valid only for a bath.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{*}=1$</td>
+<td>the scalar's thermal weight</td>
+</tr>
+<tr>
+<td>$\langle\varphi^{2}\rangle$</td>
+<td>the field's variance, the trace's content</td>
+</tr>
+<tr>
+<td>$r$</td>
+<td>the squeezing parameter</td>
+</tr>
+<tr>
+<td>$s=2\pi^{2}T^{3}/45$</td>
+<td>the bath's entropy density</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-quantized-scalar-field-in-biquaternionic-form.html">The Quantized Scalar Field in Biquaternionic Form</a>. The expansion these occupations come from.</li>
+<li><a href="the-scalar-fock-space-in-biquaternionic-form.html">The Scalar Fock Space in Biquaternionic Form</a>. Coherent and squeezed states as Fock-space objects.</li>
+<li><a href="the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html">The Spin-Zero Fluid's Thermodynamics</a>. The classical counterpart, where the same trace appears.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

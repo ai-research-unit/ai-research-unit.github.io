@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Truncated Fluid Above $M_{\mathrm{VR}}$: The Second-Order Flow and the Korteweg Stress the Tower Would Add — Biquaternion Universe</title>
+  <meta name="description" content="The question. The truncated field equations are two second-order systems and one first-order pair. What is that truncation in the fluid&#x27;s variables, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-truncated-fluid-above-math0-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add"><strong>The Truncated Fluid Above $M_{\mathrm{VR}}$: The Second-Order Flow and the Korteweg Stress the Tower Would Add</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">The truncated field equations</a> are two second-order systems and one first-order pair. <strong>What is that truncation in the fluid's variables, and what does the first excluded operator add to the flow?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\underbrace{\partial\!\cdot\!j=0,\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath}}_{\text{two derivatives, no gradient stress}}\qquad\text{against}\qquad \underbrace{\sigma_{\imath\jmath}=\frac{\kappa}{\Lambda^{2}}\bigl(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\partial^{2}\rho\bigr)}_{\text{the Korteweg stress the tower adds}}\;}
+$$</p>
+<p><strong>The truncated fluid is a second-order fluid in the strict sense</strong>: its equations carry two derivatives of the fields and no more, so no stress is built from gradients of the density. <strong>The first excluded operator supplies exactly such a stress</strong>, and it is the fluid's Korteweg term — the stress a real liquid has at a vapour interface, here derived rather than postulated.</p>
+<p><strong>The article's structural claim, stated first because everything else depends on it.</strong> In this chart the fluid's gradient expansion and the operator's derivative count are <strong>the same expansion</strong>. The chart $\Xi\mapsto(\rho_{k},U_{\mathrm{frm}})$ is an exact algebraic reparametrisation, so a derivative of a field is a derivative of a fluid variable; <strong>a fluid term with two gradients of the density is therefore a field operator with two more derivatives</strong>, and the truncation is a truncation of the fluid's gradient expansion in the ordinary hydrodynamic sense.</p>
+<p><strong>Why that is unusual and worth a sentence.</strong> In an ordinary fluid the gradient expansion is a derivative expansion over a mean free path, and it is unrelated to the Lagrangian's operator content: Navier–Stokes is first order in gradients and the underlying theory is renormalisable at any order in the same counting. <strong>Here the two coincide because the fluid variables are the fields</strong>, and that coincidence is why the derivative cut can be read as a statement about the fluid at all.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, fifteen massless connections. <strong>The truncation's error is $(E/\Lambda)$ at dimension five and $(E/\Lambda)^{2}$ at dimension six</strong>; both are <a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">the truncated action</a>'s and neither is re-derived.</p>
+<p><strong>Position.</strong> Third article of this category: <a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">the action</a> grades the rows, <a href="the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">the equations</a> count the orders, and this one reads both in flow variables.</p>
+<h2 id="the-truncated-fluid-written-out">The Truncated Fluid, Written Out</h2>
+<p><strong>The two equations, in the chart's variables.</strong></p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\partial_{\imath}\rho_{k}
+=-\tfrac12\frac{\partial V}{\partial\rho_{k}}
++2\sum_{l\ne k}\bigl(\rho_{k}-\rho_{l}\bigr)\sum_{\imath}\varepsilon_{\imath}\bigl|\Omega_{\imath,kl}\bigr|^{2},
+\qquad
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{a,\imath}=0 .
+$$</p>
+<p><strong>The first is the label's equation, second order in $\rho_{k}$; the second is the current's covariant conservation, first order in $j$ and therefore second order in the connection.</strong> Neither contains a third derivative, and neither contains a derivative of the pressure.</p>
+<p><strong>The three terms of the label's equation are the fluid's three objects, and the correspondence is exact.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>fluid reading</th>
+<th>derivative order</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\partial^{2}\rho_{k}$</td>
+<td>the density's inertia</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$-\tfrac12\partial V/\partial\rho_{k}$</td>
+<td>the label's pressure force</td>
+<td>$0$ in derivatives</td>
+</tr>
+<tr>
+<td>$2(\rho_{k}-\rho_{l})|\Omega_{kl}|^{2}$</td>
+<td>the centrifugal drive of the frame's rotation</td>
+<td>$0$ in derivatives</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The second row is the statement that the fluid is barotropic</strong>: the pressure force is a gradient in the label coordinates and carries no derivative at all. <strong>The third row is the statement that the flow can stratify</strong>: a rotating frame pushes labels apart where they differ.</p>
+<p><strong>The pressure itself, and its one derivative-free definition.</strong></p>
+<p>$$
+p_{k}=\frac{\partial V}{\partial\rho_{k}},
+\qquad
+c_{s}^{2}\Big|_{k}=\tfrac12\frac{\partial^{2}V}{\partial\rho_{k}^{2}},
+$$</p>
+<p><strong>so the equation of state is a function of the labels alone</strong> and the sound speed is its derivative. <strong>A fluid whose pressure has no gradients in it has no surface tension</strong>, and that is the truncated fluid's defining property.</p>
+<h2 id="the-gradient-stress-the-tower-adds">The Gradient Stress the Tower Adds</h2>
+<p><strong>The tower's first scalar entry with two gradients of the density, in flow variables, is a stress.</strong></p>
+<p>$$
+\frac{1}{\Lambda^{2}}\operatorname{tr}\bigl(D_{\imath}D_{\jmath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}D^{\jmath}\Xi\bigr)
+\quad\longrightarrow\quad
+\sigma_{\imath\jmath}=\frac{\kappa}{\Lambda^{2}}\Bigl(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\,\partial^{2}\rho\Bigr),
+$$</p>
+<p><strong>which is the Korteweg form</strong>: a traceless-in-the-fluid-frame stress built from two gradients of the density, with a coefficient of dimension minus two. <strong>It is the stress a liquid carries at an interface</strong>, where the density varies rapidly, and it is the reason a liquid has a surface tension at all.</p>
+<p><strong>Three properties of that identification, and each is worth stating.</strong></p>
+<p><strong>It is the first entry of the tower the fluid can feel, and the corner's four examples cannot be felt at all.</strong> The Pauli term and $\bar\xi\xi\operatorname{tr}\Xi^{2}$ touch the fermions, $(\bar\xi\xi)^{2}$ touches the potential's shape through the fermion determinant, and $\operatorname{tr}F^{3}$ touches the vorticity at third order; <strong>only a two-gradient operator changes the label's equation as a fluid equation</strong> — and <a href="the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">the corner</a>'s list is illustrative, so the two-gradient scalar is the tower's entry the corner does not print.</p>
+<p><strong>Its coefficient is $1/\Lambda^{2}$, so the stress is small where the density varies slowly.</strong> For a variation of scale $L$ the stress is $\kappa\rho/(\Lambda^{2}L^{2})$ against a pressure $\sim\rho m^{2}$, <strong>so the ratio is $1/(\Lambda L)^{2}$</strong> — the fluid's own version of the truncation's error.</p>
+<p><strong>It is not the fluid's gradient expansion of a kinetic theory.</strong> A Navier–Stokes stress is first order in the velocity's gradient and comes from a mean free path; <strong>this one is second order in the density's gradient and comes from an operator's dimension.</strong> The two are the same expansion here only because the chart's variables are the fields, and a reader who imports the kinetic-theory intuition will get the order wrong.</p>
+<p><strong>What the tower would do to the two equations, term by term.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>operator</th>
+<th>in flow variables</th>
+<th>the equation it changes</th>
+<th>order added</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>two-gradient scalar</td>
+<td>Korteweg stress</td>
+<td>the label's, by a third derivative of $\rho$</td>
+<td>$+2$</td>
+</tr>
+<tr>
+<td>two-gradient gauge</td>
+<td>a gradient stress on the vorticity</td>
+<td>the Euler equation</td>
+<td>$+2$</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}F^{3}$</td>
+<td>a cubic vorticity term</td>
+<td>the Euler equation, to third order</td>
+<td>$+3$</td>
+</tr>
+<tr>
+<td>four-fermion</td>
+<td>a contact pressure</td>
+<td>the equation of state</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first two rows are the ones that matter for a fluid</strong>, and both are second-order stresses of the Korteweg type. <strong>The third is the ghost</strong>, and it appears here as a third-order term in the vorticity's equation — the fluid's face of the same disease.</p>
+<h2 id="why-the-truncation-is-what-makes-the-fluid-well-posed">Why the Truncation Is What Makes the Fluid Well Posed</h2>
+<p><strong>The stability statement, in fluid language.</strong></p>
+<p><strong>A Korteweg stress makes the label's equation fourth order</strong>, since the stress carries two derivatives and enters the equation's divergence. <strong>A fourth-order equation needs four data per label and has a mode with negative energy</strong>, which in fluid language is a growing short-wavelength mode: <strong>a gradient instability.</strong></p>
+<p><strong>That instability has a name in hydrodynamics and it is not a pathology of this model.</strong> A fluid with a Korteweg stress is unstable at wavelengths shorter than $1/\Lambda$ unless the coefficient's sign is chosen and a stabilising term of the same order is added. <strong>The truncation removes the whole question by removing the term</strong>, and that is the fluid's version of <a href="the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">the field equations article's</a> Ostrogradsky statement.</p>
+<p><strong>The two statements are one statement and the corpus should say it once.</strong> A fourth-order equation is the ghost; a growing short-wavelength mode is the ghost's dispersion; a Korteweg stress with the wrong sign is the ghost's coefficient. <strong>Three descriptions of one absence, and the cut is what makes all three absent.</strong></p>
+<p><strong>The objection.</strong> <em>A fluid without surface tension is a fluid without interfaces, so the truncation has deleted a physical effect.</em> <strong>It has deleted an effect whose size is $1/(\Lambda L)^{2}$</strong>, and at the phase's scales that is smaller than the truncation's own error. <strong>A reader who wants interfaces must go below $M_{\mathrm{VR}}$</strong>, where the condensate's stratification supplies a length scale — and there <a href="su4-fluid-equations-from-the-primordial-action.html">the parent's</a> four pressures and three sound speeds are the interface's thermodynamics.</p>
+<h2 id="the-two-expansions-kept-apart">The Two Expansions, Kept Apart</h2>
+<p><strong>The article's closing distinction, because it is the one most easily lost.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>expansion</th>
+<th>parameter</th>
+<th>what it counts</th>
+<th>where it is used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the operator truncation</td>
+<td>$E/\Lambda$</td>
+<td>derivatives of the fields, hence of the chart's variables</td>
+<td>this category</td>
+</tr>
+<tr>
+<td>the fluid's gradient expansion</td>
+<td>$\ell/L$</td>
+<td>derivatives of the fluid variables over a mean free path</td>
+<td>nowhere above $M_{\mathrm{VR}}$</td>
+</tr>
+<tr>
+<td>the adiabatic corner</td>
+<td>$\partial^{2}A/(\partial S)^{2}$</td>
+<td>the amplitude's variation against the phase's</td>
+<td>the adiabatic corner of this corpus</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>All three count derivatives and only the first two can coincide.</strong> The truncation and the chart's gradient expansion coincide because the chart is exact; <strong>the corner's does not, because the corner's expansion is over the amplitude's variation and not over the operator content.</strong></p>
+<p><strong>So a statement like "the fluid is second order" has three possible meanings</strong>, and this article's is the first: two derivatives of the fields, no Korteweg stress, no ghost. <strong>The other two are different claims and are true in different places.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The label's equation is second order in $\rho_{k}$, and the pressure term carries no derivative.</li>
+<li>The Korteweg stress $\kappa(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\partial^{2}\rho)$ carries two derivatives and has a coefficient of dimension minus two.</li>
+<li>The stress-to-pressure ratio is $1/(\Lambda L)^{2}$ for a variation of scale $L$.</li>
+<li>A fourth-order label equation needs four initial data per label; the truncated one needs two.</li>
+<li>The corner's four illustrative entries give a third-order vorticity term and a contact pressure; the Korteweg stresses are the tower's scalar and gauge two-gradient entries, which the corner's list does not print.</li>
+<li>$\operatorname{tr}F^{3}$ is third order and appears as a cubic term in the vorticity's equation.</li>
+<li>The chart is an exact reparametrisation, so a derivative count in the fields is a derivative count in $(\rho_{k},U_{\mathrm{frm}})$.</li>
+<li>The truncated fluid has no surface tension because its pressure depends on the labels alone.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The truncated fluid carries two derivatives of the fields and no gradient stress</strong>, so it is a second-order fluid in the strict sense: its pressure depends on the labels alone and it has no surface tension.</p>
+<p><strong>The first excluded operator adds a Korteweg stress</strong>, a two-gradient stress with coefficient $1/\Lambda^{2}$; in fluid language that stress makes the label's equation fourth order and produces a short-wavelength instability of exactly the Ostrogradsky kind.</p>
+<p><strong>So the truncation is what makes the fluid well posed</strong>, and the three descriptions — fourth-order equation, growing mode, Korteweg stress — are one absence seen three ways. <strong>The two gradient expansions coincide here because the chart is exact, and they should still be named separately</strong>, since the adiabatic corner's does not.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho_{k}$, $p_{k}$</td>
+<td>the label densities and the label pressures $\partial V/\partial\rho_{k}$</td>
+</tr>
+<tr>
+<td>Korteweg stress</td>
+<td>a stress built from two gradients of the density, $\kappa(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\partial^{2}\rho)$</td>
+</tr>
+<tr>
+<td>$\kappa/\Lambda^{2}$</td>
+<td>its coefficient, of dimension minus two</td>
+</tr>
+<tr>
+<td>second-order fluid</td>
+<td>here: equations with two derivatives of the fields and no gradient stress</td>
+</tr>
+<tr>
+<td>$\ell/L$</td>
+<td>the kinetic-theory gradient parameter, which is not the truncation's</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">The Truncated Field Equations Above $M_{\mathrm{VR}}$</a>. The orders this article reads in flow variables.</li>
+<li><a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$</a>. The ceiling and the three kinds of absence.</li>
+<li><a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations</a>. The exact chart this article truncates.</li>
+<li><a href="ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html">Ostrogradsky, or Why No Rung Goes Past Two Derivatives</a>. The theorem in field variables.</li>
+<li><a href="causal-dissipative-fluid-physics-in-biquaternionic-form.html">Causal Dissipative Fluid Physics</a>. Where a gradient stress is the physics rather than an error.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

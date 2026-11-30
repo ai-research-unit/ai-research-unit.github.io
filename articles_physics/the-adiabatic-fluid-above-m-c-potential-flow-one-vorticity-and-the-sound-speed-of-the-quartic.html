@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Adiabatic Fluid Above $M_{\mathrm{VR}}$: Potential Flow, One Vorticity and the Sound Speed of the Quartic — Biquaternion Universe</title>
+  <meta name="description" content="The question. The fluid article insists that its velocity is internal — a -valued frame derivative on the fibre — and that the fluid therefore has no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-adiabatic-fluid-above-math0-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic"><strong>The Adiabatic Fluid Above $M_{\mathrm{VR}}$: Potential Flow, One Vorticity and the Sound Speed of the Quartic</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ fluid article</a> insists that its velocity is <em>internal</em> — a $\mathfrak{u}(4)$-valued frame derivative on the fibre — and that the fluid therefore has no worldline and no material derivative. <strong>What happens to that fluid in the adiabatic corner, where the field is one phase times one amplitude?</strong></p>
+<p><strong>The answer.</strong> The corner converts the velocity into a gradient on the base.</p>
+<p>$$
+\boxed{\;\vec v=\frac{\partial S}{m},\qquad \nabla\times\vec v=0,\qquad \oint_{\mathcal C}\vec v\!\cdot\!d\vec l=\frac{2\pi n}{m},\qquad c_{s}^{2}=V''(A)=\bigl(\mu_{\Xi}+4\mu_{s}\bigr)+6\Lambda_{4}A^{2}.\;}
+$$</p>
+<p><strong>Three statements, and the first two are the corner's gift.</strong> The velocity is a gradient, so the phase's flow is <strong>irrotational</strong> and its circulation is quantised. <strong>The third — the material derivative — is the trap this article springs</strong>: $d/ds=\partial_{\imath}S\,\partial^{\imath}$ does exist in the corner, and the velocity it differentiates along is the <em>phase's</em> and not the frame's.</p>
+<p><strong>The trade, stated before it is used, and it is a substitution of one object for another.</strong> The parent's chart is exact and has no rays because its velocity is the frame's $\Omega$; the corner has rays because its velocity is a gradient on the base. <strong>But a gradient on the base is a scalar's phase gradient and not the frame's derivative</strong>, so what the corner supplies is a worldline for the condensate's phase — which is the free theory's — and not for the fifteen. <strong>That is why the corner's new half is empty in the fluid's own variables</strong>, and why the display it produces is a guidance equation wearing an Euler equation's name.</p>
+<p><strong>What does not change, and it is the larger half.</strong> The fifteen connections keep their vorticity, their transport and their exchange term. <strong>The corner makes the condensate's flow irrotational and does not touch the vorticity</strong>, so the two objects the parent separates stay separated — and in the corner they are separated maximally, one being a pure gradient and the other a dynamical two-form.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, fifteen massless connections. <strong>The units are $\hbar=1$</strong>, and "adiabatic" here means <em>slowly varying</em> and carries no thermodynamic sense; the corpus's thermodynamic adiabaticity is a different word and appears in no display below.</p>
+<p><strong>Position.</strong> Third article of this category: <a href="the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html">the action</a> writes the functional, <a href="the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">the field equations</a> derive the corner, and this one reads it as a flow.</p>
+<h2 id="the-velocity-becomes-a-gradient">The Velocity Becomes a Gradient</h2>
+<p><strong>The parent's velocity, and the corner's substitution.</strong></p>
+<p>$$
+\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}
+\qquad\longrightarrow\qquad
+\Omega_{\imath}\ \text{replaced by}\ i\,\partial_{\imath}S\,\mathbb 1\ \text{on the trace direction},
+$$</p>
+<p><strong>because on $\Xi=c\,e^{iS}\mathbb 1$ the frame is the phase's and the polar velocity is the phase's gradient.</strong> The substitution is exact on that direction and approximate on the general matrix, <strong>and it changes the object's type</strong>: $\Omega$ is $\mathfrak{u}(4)$-valued and lives on the fibre, while $\partial S$ is a covector on the base.</p>
+<p><strong>That change of type is the article's subject, and it is not bookkeeping.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>the parent</th>
+<th>the corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the velocity</td>
+<td>internal, $\mathfrak{u}(4)$-valued, twelve physical directions</td>
+<td>a gradient on the base, one direction per label</td>
+</tr>
+<tr>
+<td>the material derivative</td>
+<td><strong>does not exist</strong> — there is no trajectory</td>
+<td>exists for the phase, <strong>not</strong> for the frame</td>
+</tr>
+<tr>
+<td>the condensate's vorticity</td>
+<td>not derived from the velocity</td>
+<td><strong>zero</strong>, identically</td>
+</tr>
+<tr>
+<td>the connection's vorticity</td>
+<td>dynamical, sourced, transported</td>
+<td><strong>unchanged</strong></td>
+</tr>
+<tr>
+<td>the continuity equation</td>
+<td>covariant, on shell</td>
+<td>the transport equation, exact</td>
+</tr>
+<tr>
+<td>sound speeds at the vacuum</td>
+<td>two, from the Hessian</td>
+<td>two, growing with the amplitude</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The third row and the fourth are the pair that makes the chart coherent.</strong> A fluid with a zero vorticity and a dynamical vorticity sounds contradictory and is not: <strong>the zero is the condensate's and the dynamics is the connection's</strong>, and the parent's rung mark is precisely that these are two objects and not one.</p>
+<h2 id="potential-flow-and-the-circulation-that-is-quantised">Potential Flow, and the Circulation That Is Quantised</h2>
+<p><strong>The irrotationality, and its exact statement.</strong></p>
+<p>$$
+\vec v=\frac{\partial S}{m}
+\quad\Longrightarrow\quad
+\nabla\times\vec v=\frac{1}{m}\nabla\times\nabla S=0
+$$</p>
+<p><strong>for every single-valued $S$.</strong> So the corner's condensate is <strong>potential flow</strong>: the velocity is a gradient, the flow has no local rotation, and every vortex line of the condensate sector is absent.</p>
+<p><strong>The global statement is not zero and it is the interesting one.</strong> Around a non-contractible loop the phase can return to itself up to $2\pi n$, so</p>
+<p>$$
+\oint\vec v\cdot d\vec l=\frac{2\pi n}{m},
+\qquad n\in\mathbb{Z},
+$$</p>
+<p><strong>and the circulation is quantised.</strong> The quantum is <a href="the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html">the force-free fluid</a>'s, which states it as the topological invariant of the corner; <strong>here it is derived from the phase's single-valuedness</strong> and not assumed.</p>
+<p><strong>Two statements that a reader will want to run together and must not.</strong></p>
+<p><strong>The condensate's vorticity vanishes and the fluid's does not.</strong> The fifteen connections keep $\mathbb F_{a,\imath\jmath}$, and its equation is unchanged by the corner because the corner substitutes only into the scalar's sector. <strong>So the corner's fluid is potential in one object and rotational in the other</strong>, and the two objects are the parent's two.</p>
+<p><strong>Quantised circulation does not quantise the vorticity.</strong> The $2\pi n$ is a property of a gradient; the connection's vorticity is not a gradient of anything, and its flux through a surface is not quantised in this chart. <strong>The quantisation belongs to the condensate and the dynamics to the connections</strong>, and a reader who transfers the quantum across has transferred it between two objects.</p>
+<h2 id="the-material-derivative-and-why-it-belongs-to-the-phase">The Material Derivative, and Why It Belongs to the Phase</h2>
+<p><strong>The derivative the parent could not write.</strong></p>
+<p>$$
+\frac{d}{ds}\equiv\partial_{\imath}S\,\partial^{\imath},
+\qquad
+\frac{d\vec v}{ds}=\bigl(\partial_{\imath}S\,\partial^{\imath}\bigr)\partial_{\jmath}S=\tfrac12\partial_{\jmath}\bigl((\partial S)^{2}\bigr),
+$$</p>
+<p><strong>so the acceleration is the gradient of the eikonal function's square, which is the gradient of the effective mass.</strong> The corner's Euler equation is therefore</p>
+<p>$$
+\frac{d\vec v}{ds}=-\nabla m_{\mathrm{eff}}(A),
+\qquad
+m^{2}_{\mathrm{eff}}(A)=\frac{V'(A)}{A},
+$$</p>
+<p><strong>which is a force law in the ordinary sense</strong>: a material derivative on the left and a gradient of a potential on the right. <strong>The display is true and it is not the fluid's</strong>, and the difference is the article's: the $d/ds$ is built from $\partial S$, so the trajectory it differentiates along is the condensate's, while the fifteen connections have no $d/ds$ at all, because their velocity $\Omega$ is not a gradient of anything.</p>
+<p><strong>The consequence for the corpus's vocabulary is one sentence.</strong> <em>Euler equation</em> is the right name for the display and the wrong name for the object: <strong>it is the guidance equation of one scalar's phase</strong>, which <a href="the-primordial-force-law-and-the-two-wong-terms.html">the force-law article</a> writes at the exact level, and its geometric-optics limit is exactly what the display is. <strong>So the corner does not pay the parent's debt</strong>; it restates in the language of rays a force law the corpus already had.</p>
+<p><strong>The cost is stated in the same breath.</strong> The parent's exact chart has no $d/ds$ because it has no trajectory; the corner has both because it has assumed a phase. <strong>A reader who wants an exact Euler equation and an exact material derivative is asking for a trajectory in a chart that has none</strong>, and no amount of algebra supplies one.</p>
+<p><strong>The sharper objection, and it is not the one about approximation.</strong> <em>A force law that belongs to a scalar's phase is a force law of the empty half.</em> <strong>Yes</strong>: the corner's rays are the condensate's, and the condensate is the free theory's, so the display adds nothing the corpus did not have. <strong>What the article records is that the debt is not payable in this currency</strong>, and a reader who takes the display for the fluid's Euler equation has taken a substitution for a solution.</p>
+<h2 id="the-sound-speed-of-the-quartic">The Sound Speed of the Quartic</h2>
+<p><strong>The pressure, the curvature and the speed.</strong></p>
+<p>$$
+p_{k}=\frac{\partial V}{\partial\rho_{k}},
+\qquad
+c_{s}^{2}\Big|_{\text{label }k}=\tfrac12\frac{\partial^{2}V}{\partial\rho_{k}^{2}},
+$$</p>
+<p><strong>so in the eigenvalue chart the sound speed is half the Hessian's eigenvalue</strong> — the $\tfrac12$ is the label equation's — <strong>and the corner's contribution is that it is evaluated at an amplitude and not at the vacuum.</strong> In the canonically normalised amplitude the two coincide and $c_{s}^{2}=V''$, which is how <a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">the corner</a> prints it. On the trace direction, in the canonically normalised trace amplitude,</p>
+<p>$$
+V(c)=\tfrac12\bigl(\mu_{\Xi}+4\mu_{s}\bigr)c^{2}+\tfrac12\Lambda_{4}c^{4},
+\qquad
+c_{s}^{2}(c)=\bigl(\mu_{\Xi}+4\mu_{s}\bigr)+6\Lambda_{4}c^{2}.
+$$</p>
+<p><strong>The quartic's contribution is $6\Lambda_{4}c^{2}$, and the six is a count of contractions and not a convention.</strong> $V''$ of $\tfrac12\Lambda_{4}c^{4}$ is $6\Lambda_{4}c^{2}$; <strong>a reader who reports $2\Lambda_{4}c^{2}$ has differentiated $\tfrac12\Lambda_{4}c^{4}$ twice as if it were quadratic</strong>, and a reader who reports $3\Lambda_{4}c^{2}$ has used $\tfrac14\Lambda_{4}c^{4}$.</p>
+<p><strong>Three properties of that formula, and each is a statement about the phase.</strong></p>
+<p><strong>The speed never vanishes</strong> for $\mu_{\Xi}&gt;0$ and $\Lambda_{4}&gt;0$, so the corner has no soft point on the trace direction. <strong>A vanishing sound speed would be a phase transition</strong>, and the symmetric phase's is at $\mu_{\Xi}=0$, which is the boundary <a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">the potential article</a> identifies.</p>
+<p><strong>The speed grows with the square of the amplitude</strong>, so the corner's fluid is stiffer where the field is larger. <strong>That is the opposite of a gas</strong>, whose speed falls with density, and it is the signature of a quartic: the medium is its own pressure.</p>
+<p><strong>At the vacuum the quartic contributes nothing</strong>, and this is the same statement <a href="the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html">the tree-level fluid</a> makes: the Hessian at $\rho=0$ is two blocks and the quartics are of degree four. <strong>So the corner's speed reduces to the tree-level one at zero amplitude</strong>, which is the check that the two articles are the same formula in two limits.</p>
+<p><strong>The two speeds and not four.</strong> Above $M_{\mathrm{VR}}$ the labels are degenerate at the vacuum, so the trace direction and the fifteen traceless directions are the two eigenspaces; <strong>the corner does not change that count</strong>, it only evaluates the curvature away from the origin. <strong>A reader who wants four speeds must go below $M_{\mathrm{VR}}$</strong>, where the labels split and the parent's $4\times4$ Hessian has three distinct eigenvalues and one mixing angle.</p>
+<h2 id="the-continuity-and-the-exchange-that-is-still-there">The Continuity, and the Exchange That Is Still There</h2>
+<p><strong>The transport equation, in fluid variables.</strong></p>
+<p>$$
+\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0
+\qquad\Longleftrightarrow\qquad
+\partial\!\cdot\!\bigl(\rho\,\vec v\bigr)=0,
+\qquad
+\rho=A^{2},
+$$</p>
+<p><strong>which is the continuity equation of a compressible flow with no source.</strong> The corner's flow is compressible — the density is the amplitude squared and it varies along the ray — <strong>and it is source-free, so the corner's continuity is an ordinary conservation law.</strong></p>
+<p><strong>That is a reversal with respect to the parent, and the article must state it precisely.</strong> The parent's continuity is covariant and its ordinary version fails by the exchange; <strong>the corner's continuity is the scalar sector's transport</strong>, and the scalar's current is the phase's own. <strong>The connection's current still fails ordinarily</strong>, because the connection's equation is untouched — <strong>so the corner's fluid has two currents, one conserved ordinarily and one not.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>current</th>
+<th>ordinary conservation?</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the condensate's, $\rho\vec v$</td>
+<td><strong>yes</strong></td>
+<td>it is a gradient's flux</td>
+</tr>
+<tr>
+<td>the fifteen, $j_{a,\imath}$</td>
+<td><strong>no</strong></td>
+<td>the exchange $-g_{4}f_{abc}A_{b}j_{c}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two rows are the parent's rung mark in the corner's variables</strong>, and the corner separates them more sharply than the parent can: <strong>one is exactly conserved and the other exactly fails</strong>, and neither statement is approximate.</p>
+<p><strong>The baroclinic torque vanishes, and in the corner the reason is one line.</strong> The potential is a function of the labels only, so $\nabla p$ is parallel to $\nabla\rho$ label by label, <strong>so the flow cannot generate vorticity from a pressure gradient.</strong> With the vorticity already zero in the condensate sector, the statement is doubly true there; <strong>and it says nothing about the connections' vorticity, which is not generated by a pressure gradient either — it is sourced by the current.</strong></p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\vec v=\partial S/m$ gives $\nabla\times\vec v=0$ for single-valued $S$, and $\oint\vec v\cdot d\vec l=2\pi n/m$ around a non-contractible loop.</li>
+<li>$d\vec v/ds=(\partial S\!\cdot\!\partial)\partial S=\tfrac12\nabla((\partial S)^{2})$, which with $(\partial S)^{2}=m^{2}_{\mathrm{eff}}$ is the phase's force law.</li>
+<li>$V(c)=\tfrac12(\mu_{\Xi}+4\mu_{s})c^{2}+\tfrac12\Lambda_{4}c^{4}$ gives $V'(c)/c=\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}c^{2}$ and $V''(c)=\mu_{\Xi}+4\mu_{s}+6\Lambda_{4}c^{2}$.</li>
+<li>At $c=0$ the speed is $\mu_{\Xi}+4\mu_{s}$ on the trace and $\mu_{\Xi}$ on the traceless block, which is the tree-level Hessian halved.</li>
+<li>The transport $\partial\!\cdot\!(A^{2}\partial S)=0$ is exact and needs no approximation.</li>
+<li>The fifteen currents fail ordinarily by one term, $-g_{4}f_{abc}A_{b}j_{c}$, which the corner does not touch.</li>
+<li>The quartic's contribution to the sound speed is $6\Lambda_{4}c^{2}$ for the potential $\tfrac12\Lambda_{4}c^{4}$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The corner converts the fluid's internal velocity into a gradient on the base, and the conversion substitutes one object for another.</strong> Potential flow and quantised circulation are exact statements about the phase; <strong>the material derivative and the ordinary Euler equation belong to the phase and not to the fifteen</strong>, which is why the corner's genuinely new half is empty here as it is everywhere else in this category.</p>
+<p><strong>The condensate's vorticity is zero and the connection's is not.</strong> One is a gradient, the other a dynamical two-form, and the corner separates them maximally without confusing them; <strong>the circulation's quantum $2\pi n$ belongs to the first and not to the second.</strong></p>
+<p><strong>The quartic's sound speed is $\mu_{\Xi}+4\mu_{s}+6\Lambda_{4}c^{2}$ on the trace direction</strong>, it never vanishes in the symmetric phase, and it reduces to the tree-level value at zero amplitude — the two articles are one formula in two limits.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec v=\partial S/m$</td>
+<td>the corner's velocity, a gradient on the base</td>
+</tr>
+<tr>
+<td>$d/ds=\partial_{\imath}S\,\partial^{\imath}$</td>
+<td>the material derivative the exact chart does not have</td>
+</tr>
+<tr>
+<td>$2\pi n/m$</td>
+<td>the quantised circulation of the condensate's potential flow</td>
+</tr>
+<tr>
+<td>$c_{s}^{2}$</td>
+<td>the sound speed: half the label Hessian's eigenvalue, and $V''$ in the canonical amplitude</td>
+</tr>
+<tr>
+<td>$\rho=A^{2}$</td>
+<td>the corner's density, the amplitude squared</td>
+</tr>
+<tr>
+<td>baroclinic torque</td>
+<td>$\nabla\rho\times\nabla p$, zero because $V$ depends on the labels alone</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action</a>. The exact chart, its internal velocity and its missing material derivative.</li>
+<li><a href="the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html">The Adiabatic Action Above $M_{\mathrm{VR}}$</a>. The eikonal functional this flow is the gradient of.</li>
+<li><a href="the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$</a>. The equations whose real part is this Hamilton–Jacobi equation.</li>
+<li><a href="the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html">The Tree-Level Fluid Above $M_{\mathrm{VR}}$</a>. The same Hessian at zero amplitude.</li>
+<li><a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">WKB and Eikonal Above $M_{\mathrm{VR}}$</a>. The corner's own statement.</li>
+<li><a href="five-steps-from-a-lagrangian-to-fluid-equations.html">Five Steps from a Lagrangian to Fluid Equations</a>. The test a fluid equation has to pass.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

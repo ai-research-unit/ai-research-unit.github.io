@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Spin-Half Thermodynamics: Fermi–Dirac Saturation and the Two Parameters a Degenerate Gas Needs — Biquaternion Universe</title>
+  <meta name="description" content="The question. The quantised Dirac field has a Fock space of bounded occupations. What does the bound do to the closure, why does a degenerate gas need two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-spin-half-thermodynamics-fermidirac-saturation-and-the-two-parameters-a-degenerate-gas-needs"><strong>The Free Spin-Half Thermodynamics: Fermi–Dirac Saturation and the Two Parameters a Degenerate Gas Needs</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-quantized-dirac-field-in-biquaternionic-form.html">The quantised Dirac field</a> has a Fock space of bounded occupations. <strong>What does the bound do to the closure, why does a degenerate gas need two parameters where a classical one needs one, and what happens to the spin potential here?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;n=\frac{g}{(2\pi)^{3}}\int\!\mathrm{d}^{3}k\,f_{F}(\omega-\mu),\quad f_{F}=\bigl(e^{\beta(\omega-\mu)}+1\bigr)^{-1},\quad p=\frac{g}{3(2\pi)^{3}}\int\!\mathrm{d}^{3}k\,\frac{k^{2}}{\omega}f_{F}.\;}
+$$</p>
+<p><strong>Two statements and a return.</strong> <strong>The occupation is bounded</strong>, so the gas has a pressure at zero temperature — a degeneracy pressure no classical fluid and no Bose gas has. <strong>The finite-temperature closure needs two parameters</strong>, $n$ and $T$, and the equation of state is a surface rather than a curve.</p>
+<p><strong>The article's thesis.</strong> This is the band where the closure is <strong>complete and constrained at once</strong>: complete because the Fock space supplies the distribution, constrained because exclusion makes the zero-temperature state a filled Fermi sphere rather than a vacuum. <strong>And the spin potential is still missing</strong>, now with a sharper face: the Fock space knows the spin, and the closure still has no variable for its polarisation.</p>
+<p><strong>The scope.</strong> The free Dirac field, mass $m$, four components, two spin states, one species; the thermal state is a Gibbs state on the fermionic Fock space.</p>
+<p><strong>Position.</strong> Second of the three free-rung thermal articles. <a href="the-fermionic-fock-space-in-biquaternionic-form.html">The Fock space</a> supplies the occupations, <a href="the-spin-half-energy-momentum-tensor.html">the spin-half fluid</a> supplies the stress, and this one supplies the state.</p>
+<h2 id="the-bounded-occupation">The Bounded Occupation</h2>
+<p><strong>One inequality, and everything follows from it.</strong></p>
+<p>$$
+0\le f_{F}(\omega)\le1\ \text{for every }\omega,\qquad \text{so the }T=0\text{ state is a filled sphere and not a vacuum}.
+$$</p>
+<p><strong>The bound is on the occupation per mode</strong>, which is the statement that a state cannot hold two quanta of the same momentum and spin. <strong>Its thermodynamic face is the degeneracy pressure</strong>: at $T=0$ the gas fills the Fermi sphere to $k_{F}=(6\pi^{2}n/g)^{1/3}$ and</p>
+<p>$$
+p=\frac{g}{30\pi^{2}m}\bigl(6\pi^{2}n/g\bigr)^{5/3}=\frac{1}{5m}\Bigl(\frac{6\pi^{2}}{g}\Bigr)^{2/3}n^{5/3}\ \text{(non-relativistic)},\qquad p\propto n^{4/3}\ \text{(ultrarelativistic)} .
+$$</p>
+<p><strong>Two powers and they are exact</strong>, and the difference between them is the same statement the trace makes: a relativistic gas has $\varepsilon=3p$ and a non-relativistic one $\varepsilon\propto n^{5/3}$.</p>
+<p><strong>So the equation of state is a function of the density at $T=0$ and of two variables at $T&gt;0$</strong>, which is the contrast with the scalar and the vector bands.</p>
+<h2 id="two-parameters-and-the-trace">Two Parameters, and the Trace</h2>
+<p><strong>The count of independent data is the article's accounting.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>data</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T=0$</td>
+<td>$n$</td>
+<td>the Fermi momentum fixes everything</td>
+</tr>
+<tr>
+<td>$T&gt;0$, non-degenerate</td>
+<td>$n$, $T$</td>
+<td>the classical limit, $\mu\ll m$</td>
+</tr>
+<tr>
+<td>$T&gt;0$, degenerate</td>
+<td>$n$, $T$</td>
+<td>the pressure is the Fermi pressure plus a $T^{2}$ correction</td>
+</tr>
+<tr>
+<td>spin-polarised</td>
+<td>$n$, $T$, $P$</td>
+<td>the polarisation is a third variable, and no band of this block computes its potential</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fourth row is the return of <a href="the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge.html">the classical band's gap</a></strong>, and here it is not a formality: the Fock space has a spin label, so a polarised state is a distinct state of the same field, <strong>and the closure has no $\mu_{\mathrm{spn}}$ to price it.</strong></p>
+<p><strong>The trace is the mass term's and is exact.</strong></p>
+<p>$$
+\varepsilon-3p=\frac{g\,m}{(2\pi)^{3}}\int\!\mathrm{d}^{3}k\,\frac{m}{\omega}f_{F}=\bigl\langle m\bar\psi\psi\bigr\rangle ,
+$$</p>
+<p><strong>which vanishes for $m=0$ and is positive for every finite mass.</strong> <strong>That is the fermionic counterpart of the scalar's trace identity</strong>: the trace measures the condensate and not the occupation.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Three, and the second is where the two parameters earn their place.</strong></p>
+<p><strong>The vacuum.</strong> $\mu=0$, $T=0$: no quanta above the Dirac sea, $p=\varepsilon=0$. <strong>The sea itself is the zero-point sum and the ledger refuses it</strong>, exactly as it refuses the bosonic one.</p>
+<p><strong>A degenerate gas.</strong> $T\to0$, $n$ fixed: $p\propto n^{5/3}$ non-relativistically and $n^{4/3}$ relativistically, <strong>both exact and both functions of the density alone.</strong></p>
+<p><strong>A polarised gas.</strong> $P\neq0$ at fixed $n$ and $T$: the pressure changes because the Fermi surfaces of the two spin species differ, <strong>and the closure cannot say by how much without a spin potential.</strong> That is the band's one open thermodynamic variable, and it is open for the same reason one rung up.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$0\le f_{F}\le1$ per mode, so the occupation saturates.</li>
+<li>$p\propto n^{5/3}$ non-relativistically and $n^{4/3}$ relativistically at $T=0$.</li>
+<li>$\varepsilon-3p=\langle m\bar\psi\psi\rangle$, zero at $m=0$.</li>
+<li>$\mu\ll m$ is the non-degenerate limit, where $n$ and $T$ suffice.</li>
+<li>Polarisation is a third variable with no conjugate potential.</li>
+<li>The Dirac sea is the zero-point sum and is refused.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The fermionic band closes and is constrained</strong>: Fermi–Dirac supplies the distribution, exclusion gives a pressure at zero temperature, and the trace is the condensate's.</p>
+<p><strong>Two parameters at finite temperature, one at zero, and a third — the polarisation — for which no band of this block computes a potential.</strong></p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$f_{F}$</td>
+<td>the Fermi–Dirac occupation, bounded by one</td>
+</tr>
+<tr>
+<td>$k_{F}=(6\pi^{2}n/g)^{1/3}$</td>
+<td>the Fermi momentum at $T=0$</td>
+</tr>
+<tr>
+<td>$\langle m\bar\psi\psi\rangle$</td>
+<td>the trace, the condensate's contribution</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>the polarisation, a variable whose potential the corpus defines and no band here computes</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-quantized-dirac-field-in-biquaternionic-form.html">The Quantized Dirac Field in Biquaternionic Form</a>. The expansion whose occupations these are.</li>
+<li><a href="the-fermionic-fock-space-in-biquaternionic-form.html">The Fermionic Fock Space in Biquaternionic Form</a>. The space the Gibbs state lives on.</li>
+<li><a href="the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge.html">The Spin-Half Fluid's Thermodynamics</a>. The classical band, where the same potential is missing.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

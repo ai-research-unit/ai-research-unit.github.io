@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add — Biquaternion Universe</title>
+  <meta name="description" content="The question. The truncated action is a ceiling on operator dimension. What order are its equations, how much initial data does each need, and what would…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-truncated-field-equations-above-math0-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add"><strong>The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The truncated action</a> is a ceiling on operator dimension. <strong>What order are its equations, how much initial data does each need, and what would the excluded operators do if they were restored?</strong></p>
+<p><strong>The answer, in one table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>equation</th>
+<th>order</th>
+<th>initial data per component</th>
+<th>restored tower would give</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td><strong>order $3$</strong> from $\operatorname{tr}F^{3}/\Lambda^{2}$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td><strong>order $4$</strong> from $\Xi D^{4}\Xi/\Lambda^{2}$</td>
+</tr>
+<tr>
+<td>fermions</td>
+<td>$\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>order $1$ still, with a Pauli term</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two second-order systems and one first-order pair, and the count of initial data is the reason the truncation is a stability condition and not only a bookkeeping rule.</strong> A second-order equation needs two data per component and no more; <strong>a fourth-order equation needs four, one of which carries negative energy.</strong> That is Ostrogradsky's theorem, and the truncation is what keeps the phase on the right side of it.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, sixteen Weyl fields, sixteen real scalars. <strong>The equations are the tree-level ones</strong>; the truncation's error, $(E/\Lambda)$, is <a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">the truncated action</a>'s and is not re-derived.</p>
+<p><strong>Position.</strong> Second article of this category: <a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">the action</a> grades the rows, this one asks what order they propagate at, and <a href="the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html">the fluid</a> asks the same question in flow variables.</p>
+<h2 id="two-second-order-systems-and-one-first-order-pair">Two Second-Order Systems and One First-Order Pair</h2>
+<p><strong>The gauge equation, and why its order is two and not more.</strong></p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath},
+\qquad
+F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}].
+$$</p>
+<p><strong>The curvature carries one derivative of the connection, and the covariant divergence carries one more, so the equation is second order in $A$ and first order in $F$.</strong> The nonlinearity is in the commutators and it does not raise the order: <strong>a quadratic first-order term is still first order.</strong></p>
+<p><strong>The scalar's equation, and the same count.</strong></p>
+<p>$$
+D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y},
+\qquad
+D^{2}\Xi=\partial^{2}\Xi+\text{(terms with at most one derivative of }\Xi\text{)}.
+$$</p>
+<p><strong>Again two derivatives and no more</strong>, the commutator terms carrying one derivative of $\Xi$ or one of $A$. <strong>The potential is order zero and the Yukawa source is order zero in derivatives</strong>, so neither raises the count.</p>
+<p><strong>The fermion's equation is first order, and that is the standard exception and not an inconsistency.</strong></p>
+<p>$$
+\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0,
+\qquad
+D\!\!\!/\,=\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}.
+$$</p>
+<p><strong>One derivative, one initial datum per real component.</strong> A first-order equation's square is second order, <strong>which is why the fermion's dispersion is the same $p^{2}=m^{2}$ as a scalar's</strong> — the order changes and the mass shell does not.</p>
+<p><strong>The count of initial data, and the constraint that reduces it.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>components</th>
+<th>data per component</th>
+<th>on shell</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$4\times15=60$</td>
+<td>$2$</td>
+<td>$2\times15=30$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$16$</td>
+<td>$2$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>fermions</td>
+<td>$32$</td>
+<td>$1$</td>
+<td>$32$</td>
+</tr>
+<tr>
+<td><strong>total</strong></td>
+<td></td>
+<td></td>
+<td>$78$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The subtraction is the Gauss law's and it is two components per generator</strong>, because each of the fifteen is first class and a first-class constraint removes a canonical pair from a four-component field: <strong>$4\times15\to2\times15$, which is <a href="the-lagrangian-and-the-primordial-model.html">the Lagrangian article</a>'s count of the connections' thirty.</strong> The scalar and the fermion rows need no constraint, and the three on-shell rows add to the phase's seventy-eight. <strong>A reader who subtracts the ghosts a second time gets zero for the vectors</strong>: the ghosts restore unitarity in loops and are not asymptotic states, which is why the corpus counts them at zero.</p>
+<p><strong>The objection.</strong> <em>A first-order equation among second-order ones means the system is not of a single type, so "second-order theory" is a misnomer.</em> <strong>The truncation is a statement about the Lagrangian's operator content and not about the equations' orders</strong>: dimension four means every term has at most one derivative per field, and a term with one derivative on a fermion bilinear is dimension four while a term with two is not. <strong>The orders differ because the fields' dimensions differ</strong>, and the Lagrangian's grading is the uniform object.</p>
+<h2 id="what-the-tower-would-do-operator-by-operator">What the Tower Would Do, Operator by Operator</h2>
+<p><strong>Four operators, and only one of them raises the order.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>operator</th>
+<th>added to</th>
+<th>the equation becomes</th>
+<th>order</th>
+<th>ghost?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\bar\xi\sigma_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$</td>
+<td>fermion</td>
+<td>first order with a magnetic-moment term</td>
+<td>$1$</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\operatorname{tr}\Xi^{2}/\Lambda$</td>
+<td>scalar</td>
+<td>cubic in $\xi$, still second order</td>
+<td>$2$</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>$(\bar\xi\xi)^{2}/\Lambda^{2}$</td>
+<td>scalar</td>
+<td>quartic in $\xi$, still second order</td>
+<td>$2$</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>$\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}/\Lambda^{2}$</td>
+<td>gauge</td>
+<td>$D(F^{2})$, three derivatives of $A$</td>
+<td>$3$</td>
+<td><strong>yes</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three of the four are excluded by renormalisability alone and would not destabilise anything.</strong> The Pauli term changes the fermion's magnetic moment and therefore its helicity's precession; the two scalar-coupled fermion terms change the potential's shape. <strong>None of the three raises the derivative count.</strong></p>
+<p><strong>The fourth does, and it is the one the truncation is really about.</strong> Varying $\operatorname{tr}F^{3}$ produces a term with a derivative acting on $F^{2}$, so the gauge equation becomes third order in $A$; <strong>a third-order equation needs three data per component and its Hamiltonian is linear in one of the conjugate momenta</strong>, which is Ostrogradsky's ghost. <a href="ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html">The Ostrogradsky article</a> proves the theorem; <strong>this article's point is only that the ceiling is what keeps the phase away from it.</strong></p>
+<p><strong>The scalar tower's first ghost is not on the corner's four-item list and is the archetype.</strong> $\Xi\,D^{4}\Xi/\Lambda^{2}$ is dimension six, so the same ceiling excludes it, <strong>and it is the textbook case</strong>: a Lagrangian with second derivatives of the field, hence a fourth-order equation, hence two extra data and a negative-energy mode. <strong>A reader who wants the mechanism should look there rather than at $\operatorname{tr}F^{3}$</strong>, which is the gauge sector's version of the same disease.</p>
+<p><strong>Why the corner's list has four items and the tower has more.</strong> The list is <em>illustrative of the first two excluded dimensions</em>, and the count at each dimension is finite and larger; the corpus does not compute it. <strong>So the four are examples chosen because a reader of the broken phase recognises them</strong>, and no argument in this article depends on the list being complete.</p>
+<h2 id="the-cut-is-a-stability-condition">The Cut Is a Stability Condition</h2>
+<p><strong>The equivalence, stated as the article's claim.</strong></p>
+<p>$$
+\text{dimension four}\quad\Longleftrightarrow\quad\text{renormalisable}\quad\Longleftrightarrow\quad\text{equations of order at most two}.
+$$</p>
+<p><strong>The first equivalence is the standard one</strong>: a coupling of negative mass dimension needs a scale, hence infinitely many counterterms, hence a truncation. <strong>The second is the one this article supplies</strong>: a Lagrangian term with more than two derivatives on a bosonic field produces an equation of order greater than two, and Ostrogradsky's theorem then gives an energy unbounded below. <strong>So the same ceiling that makes the theory predictive makes it stable</strong>, and the two facts are one fact about operator dimension.</p>
+<p><strong>The fermions are outside the equivalence and the reason is their dimension.</strong> A fermion bilinear with one derivative is dimension four, so the fermion's first-order equation sits <em>at</em> the ceiling and not below it; <strong>the equivalence's second clause should be read as "at most two derivatives on a boson and at most one on a fermion"</strong>, which is the same statement once the fields' dimensions are counted.</p>
+<p><strong>What the equivalence does not say.</strong> It does not say the theory is stable — a bounded potential is a separate condition, and the phase's is bounded only on a cone. <strong>It says the truncation does not <em>introduce</em> an instability</strong>, which is a different and weaker claim, and the one that is true.</p>
+<p><strong>The objection.</strong> <em>A theory can be renormalisable and unstable, so the equivalence proves nothing about the phase.</em> <strong>It proves what it claims</strong>: the ceiling removes the operators that would make the equations higher than second order. <strong>Whether the remaining second-order system has a stable vacuum is <a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">the potential article</a>'s question</strong>, and the two conditions are independent and both needed.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The gauge and scalar equations carry exactly two derivatives; the commutator terms carry one derivative of the field and one of the connection.</li>
+<li>The fermion's equation carries one derivative, and its square gives the same $p^{2}=m^{2}$ as a scalar's.</li>
+<li>$4\times15=60\to2\times15=30$: two components removed per Gauss law, and the fifteen laws are first class.</li>
+<li>The Pauli term adds no derivative: $\sigma_{\imath\jmath}F^{\imath\jmath}$ is order zero in derivatives acting on $\xi$.</li>
+<li>$\operatorname{tr}F^{3}$ is third order in $A$, hence three data per component, hence a ghost.</li>
+<li>$\Xi D^{4}\Xi$ is fourth order, hence the textbook Ostrogradsky case, and is dimension six.</li>
+<li>Each excluded operator's coefficient has negative dimension, so each requires the one scale $\Lambda$.</li>
+<li>Four excluded operators, one ghost; the ghost count is one and not four.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The truncated theory's equations are two second-order systems and one first-order pair</strong>, and the count of initial data is two per bosonic component and one per fermionic. <strong>The fifteen Gauss laws are first class and remove two components per generator, leaving thirty of the sixty.</strong></p>
+<p><strong>Of the four excluded operators only one raises the order</strong>, $\operatorname{tr}F^{3}$, and it is the one that would introduce Ostrogradsky's ghost; the other three are excluded by renormalisability alone.</p>
+<p><strong>So the ceiling is a stability condition as well as a bookkeeping rule</strong>, and the equivalence <em>dimension four, renormalisable, order at most two</em> is the article's claim — with the fermions' first order sitting at the ceiling rather than below it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>order</td>
+<td>the highest derivative of the field in its equation</td>
+</tr>
+<tr>
+<td>initial data per component</td>
+<td>two for a second-order equation, one for a first-order</td>
+</tr>
+<tr>
+<td>first-class constraint</td>
+<td>a Gauss law, removing one canonical pair each</td>
+</tr>
+<tr>
+<td>Ostrogradsky ghost</td>
+<td>the negative-energy mode a higher-derivative Lagrangian carries</td>
+</tr>
+<tr>
+<td>tower</td>
+<td>the operators above dimension four, with coefficients $1/\Lambda^{n}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$</a>. The ceiling these equations sit under.</li>
+<li><a href="the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">The Derivative Cut Above $M_{\mathrm{VR}}$</a>. The corner and its error bar.</li>
+<li><a href="ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html">Ostrogradsky, or Why No Rung Goes Past Two Derivatives</a>. The theorem behind the third-order verdict.</li>
+<li><a href="the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$</a>. The same equations without the truncation's reading.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>. Boundedness, which the truncation does not supply.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

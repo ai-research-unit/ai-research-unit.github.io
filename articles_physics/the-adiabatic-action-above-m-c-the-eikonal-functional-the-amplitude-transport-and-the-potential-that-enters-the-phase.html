@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase — Biquaternion Universe</title>
+  <meta name="description" content="The question. The adiabatic corner states its three products and its three refusals. Which action is being approximated, and what does the approximation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-adiabatic-action-above-math0-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase"><strong>The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">The adiabatic corner</a> states its three products and its three refusals. <strong>Which action is being approximated, and what does the approximation produce as a functional?</strong></p>
+<p><strong>The answer, in one box.</strong></p>
+<p>$$
+\boxed{\;\mathcal{L}\bigl[A e^{iS/\hbar}\bigr]\;\longrightarrow\;\underbrace{(\partial S)^{2}=\frac{V'(A)}{A}}_{\text{one equation for }S}\quad+\quad\underbrace{\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0}_{\text{one equation for }A^{2}}\;}
+$$</p>
+<p><strong>The adiabatic corner replaces one field equation by two equations</strong>, and the two are the real and imaginary parts of one substituted action. <strong>The first is the eikonal equation</strong>: the phase's gradient is the local mass shell, and the potential enters it because $V'(A)/A$ is an effective mass. <strong>The second is the transport of the amplitude squared</strong>, and it is the current's conservation written in the corner's variables.</p>
+<p><strong>What the corner is, in one sentence.</strong> A substitution — one fast phase, one slow amplitude — and a counting of gradient orders; <strong>it is not a limit on the momentum and not a statement about any particular solution.</strong> What it approximates is the action, and the error it makes is the amplitude's second derivative measured against the phase's.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, sixteen Weyl fields, fifteen massless connections. <strong>The article's three cases are the scalar's, the fermion's and the connection's</strong>, and the last is where the corner is exact and empty at the same time.</p>
+<p><strong>Position.</strong> First article of this category: this one writes the action in the corner's variables, <a href="the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">the field equations</a> derive the corner's two equations from them, and <a href="the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html">the fluid</a> reads them as a flow.</p>
+<h2 id="the-ansatz-and-the-two-orders-it-produces">The Ansatz, and the Two Orders It Produces</h2>
+<p><strong>One substitution, written on the scalar and then on the other two sectors.</strong></p>
+<p>$$
+\Xi(x)=A(x)\,e^{iS(x)/\hbar},
+\qquad
+A=A^{\dagger},
+\qquad
+S\ \text{real},
+$$</p>
+<p><strong>with $A$ varying on a scale long compared with $1/|\partial S|$</strong>, in the units $\hbar=1$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. <strong>The corpus's corner writes the same object with $h$</strong> — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, $\hbar=h/2\pi$: the displays below carry no $\hbar$ because the units remove it, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; <strong>the two orders that survive are the two equations of the box</strong>, and the next order is the corner's error.</p>
+<p><strong>The substitution is made one mode at a time, and that is a fact about this phase rather than about the method.</strong> $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; <strong>what the corner approximates is each of the sixteen real modes separately</strong>, which is <a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">the corner</a>'s phrase <em>one scalar mode at a time</em>. <strong>The complex form is then a bookkeeping device for a real mode's two quadratures</strong>, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. <strong>A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.</strong></p>
+<p><strong>The computation, for one real scalar with a potential, because the matrix case is the same computation sixteen times.</strong></p>
+<p>$$
+\mathcal{L}=\tfrac12(\partial\varphi)^{2}-V(\varphi),
+\qquad
+\varphi=A\,e^{iS/\hbar}
+\quad\Longrightarrow\quad
+\tfrac12(\partial\varphi)^{2}=\tfrac12\Bigl[(\partial A)^{2}-A^{2}(\partial S)^{2}+2iA\,\partial A\!\cdot\!\partial S-iA^{2}\partial^{2}S\Bigr].
+$$</p>
+<p><strong>The term quadratic in $\partial S$ is the real part's leading piece and it is what produces the eikonal equation</strong>; the terms linear in $\partial S$ give the transport equation and a total derivative; <strong>the terms with no $\partial S$ at all are the amplitude's own kinetic energy and the potential.</strong> The counting is the whole method: <strong>the mass shell is quadratic in the gradient, the current is linear, and the back-reaction of the amplitude on itself is the zeroth order.</strong></p>
+<p><strong>The exact rearrangement, which is the honest way to state the approximation.</strong></p>
+<p>$$
+(\partial S)^{2}=\frac{V'(A)}{A}+\frac{\partial^{2}A}{A},
+\qquad
+\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0 .
+$$</p>
+<p><strong>The first equation is exact as an identity</strong> once the field equation holds; <strong>the corner is the statement that the second term is negligible</strong>, i.e. that the amplitude's second derivative is small compared with $A$ on the scale $(\partial S)^{2}$. <strong>So the corner's error is not an expansion in a coupling</strong> and it is not the $\alpha_{4}/\pi$ of the loop cut: it is $\partial^{2}A/A$ against $V'(A)/A$, a statement about how fast the amplitude varies.</p>
+<p><strong>The second equation is exact, not approximate, and this is worth separating.</strong> $\partial\!\cdot\!(A^{2}\partial S)=0$ is the conservation of the current $A^{2}\partial S$ and follows from the phase's own redefinition; <strong>it is the statement that the corner's amplitude is a density and its current is a flux</strong>, and it holds to every order in the derivative expansion.</p>
+<h2 id="the-eikonal-functional-the-phase-carries-the-potential">The Eikonal Functional: The Phase Carries the Potential</h2>
+<p><strong>The first equation, read as Hamilton–Jacobi.</strong></p>
+<p>$$
+(\partial S)^{2}=m^{2}_{\mathrm{eff}}(A),
+\qquad
+m^{2}_{\mathrm{eff}}(A)=\frac{V'(A)}{A}.
+$$</p>
+<p><strong>For the six-term potential this is one line and it is the article's central formula</strong>, because the potential is a polynomial and the division is exact:</p>
+<p>$$
+m^{2}_{\mathrm{eff}}(A)=\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}A^{2}+\cdots
+$$</p>
+<p><strong>on the trace direction</strong>, where the ellipsis is the traceless block's own gradients and $\Lambda_{4}$ is the quartic combination of <a href="the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html">the tree-level action</a>. <strong>So the phase's local mass shell moves with the amplitude</strong>, and the motion is the one a quartic supplies: the phase is faster where the field is larger.</p>
+<p><strong>The three statements this produces, and each is the corner's.</strong></p>
+<p><strong>The eikonal equation is a Hamilton–Jacobi equation, so the rays are the characteristics of a first-order equation and not trajectories of the field.</strong> The ray velocity is $\partial S/|\partial S|$ in the massless case and $\partial S/\sqrt{(\partial S)^{2}}$ in general, <strong>so the corner has rays and no worldlines</strong>, which is the correct statement for a field whose "velocity" is internal.</p>
+<p><strong>The potential enters the phase, and the entrance is additive along the ray.</strong> For a background potential $V$ the accumulated phase is the corner's</p>
+<p>$$
+\chi=-\frac{2\pi}{h v}\int V\,dz=-\frac{1}{\hbar v}\int V\,dz,
+$$</p>
+<p><strong>with $v$ the velocity along the ray</strong>; the $h$ is the one factor a normalisation cannot drop, since $\int V\,dz/v$ is an action and a phase is a number. <strong>At $\hbar=1$ the display reads $\chi=-\int V\,dz/v$</strong>, and the additive form is the content. <strong>A potential therefore does not bend the ray in this approximation; it shifts the phase</strong>, and the bending is the next order.</p>
+<p><strong>Above $M_{\mathrm{VR}}$ the potential is the scalar's own</strong>, so the phase shift is the field's self-interaction, and it vanishes where the amplitude does. <strong>Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential</strong>, which is why the corner is written above $M_{\mathrm{VR}}$ and not at a vacuum.</p>
+<p><strong>The objection.</strong> <em>An eikonal equation with $V'(A)/A$ is not linear, so there is no superposition of phases.</em> <strong>Correct, and it is the corner's content rather than its defect</strong>: the eikonal equation is the classical Hamilton–Jacobi equation of a nonlinear theory, its solutions do not superimpose, and the superposition principle returns only in the linearised corner where $V'(A)/A\to m^{2}$ is a constant.</p>
+<h2 id="the-transport-equation-is-current-conservation">The Transport Equation Is Current Conservation</h2>
+<p><strong>The second equation, and its identity with a familiar statement.</strong></p>
+<p>$$
+\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0
+\qquad\Longleftrightarrow\qquad
+\partial\!\cdot\!j=0,
+\qquad
+j^{\imath}=A^{2}\partial^{\imath}S .
+$$</p>
+<p><strong>The current of a complex scalar in the polar chart is exactly this object</strong>, so the transport equation is not a new equation: it is the conservation law that the phase's redefinition makes available. <strong>The corner therefore has one equation for the phase and one for the density, and the second is a conservation law rather than a dynamics</strong> — which is why the corner's amplitude is a density in the fluid reading.</p>
+<p><strong>For the matrix the same statement holds label by label, and the labels' currents do not mix at leading order.</strong></p>
+<p>$$
+\partial\!\cdot\!\bigl(\rho_{k}^{2}\,\partial S\bigr)=0,
+\qquad k=1,\dots,4,
+$$</p>
+<p><strong>because the label kinetic term is diagonal in the chart at the vacuum</strong>, the cross terms being weighted by $(\rho_{k}-\rho_{l})^{2}$. <strong>So the corner's transport is four conservation laws and not one</strong>, and they coincide only where the four labels coincide — which is the symmetric vacuum itself.</p>
+<p><strong>The one-phase assumption is a choice and the article labels it.</strong> The corner assumes one $S$ for the whole matrix, hence one phase and one frequency; <strong>a general $\Xi$ has four label phases</strong>, and the reduction from sixteen to two is a consequence of the assumption and not of the algebra. <strong>A reader who wants sixteen phases has the parent's chart and not this article's</strong>, and the difference is exactly the difference between a corner and a chart.</p>
+<h2 id="the-gauge-sector-exact-and-empty-for-the-same-reason">The Gauge Sector: Exact, and Empty for the Same Reason</h2>
+<p><strong>The connection's eikonal is the transverse plane wave, and it is exact for a commuting wave.</strong></p>
+<p>$$
+A_{a,\imath}=\varepsilon_{\imath}\,e^{ik\cdot x}t_{a},
+\qquad
+k\!\cdot\!\varepsilon=0,
+\qquad
+k^{2}=0,
+$$</p>
+<p><strong>and this is exact at any amplitude when the wave lies along a single generator</strong>, because then $[A_{\imath},A_{\jmath}]\propto[t_{a},t_{a}]=0$ and the curvature is the abelian one. <strong>The same holds for a wave spanning the Cartan</strong>, whose generators commute pairwise. <strong>So "the gauge sector is a free wave and exact" is true and its truth has a condition</strong>: exactness is the commutator's vanishing and not the coupling's.</p>
+<p><strong>Where the wave spans non-commuting directions the corner is leading order only.</strong> The exchange term $-g_{4}f_{abc}A_{b}X_{c}$ is quadratic in the amplitude and therefore of the same order as the zeroth-order terms, <strong>so it is not a correction to the eikonal equation; it is a correction to the amplitude's equation.</strong> That is why the corner's gauge sector is exact and empty: <strong>what it can describe exactly is the commuting wave, and the commuting wave has no self-interaction to describe.</strong></p>
+<p><strong>The count is the corner's and it is the phase's.</strong> Two polarisations per label at $k^{2}=0$, thirty in all, and the corner preserves the count because it changes no kinematics. <strong>What it drops is the amplitude's back-reaction</strong>, which is where the thirty's interactions live.</p>
+<h2 id="what-the-corner-cannot-supply">What the Corner Cannot Supply</h2>
+<p><strong>Four refusals, and each is the derivative expansion's.</strong></p>
+<p><strong>No caustic.</strong> At a caustic $\partial^{2}A/A$ is not small, the second-derivative term is comparable to the eikonal term, and the corner's two equations fail together. <strong>The failure is the corner's, not the theory's</strong>: the field equation still holds and the WKB parametrisation stops being useful.</p>
+<p><strong>No interference between rays.</strong> The corner propagates one phase along one ray; two rays meeting require the amplitude to be a sum, and a sum of two WKB solutions is not a WKB solution of the same form.</p>
+<p><strong>No statement below $M_{\mathrm{VR}}$.</strong> The corner's small parameter is the amplitude's variation, and at a condensate the amplitude is constant by definition, so the corner is exact there and trivial. <strong>The interesting regime is the phase's, where the amplitude varies because the potential does.</strong></p>
+<p><strong>No loop.</strong> The gradient count in this article is not a loop count; <strong>the corner is not a weak-coupling approximation</strong>, which is why it composes with the loop cut instead of replacing it.</p>
+<p><strong>The strongest objection.</strong> <em>An approximation whose error is $\partial^{2}A/A$ is not quantified anywhere, so the corner is unverifiable.</em> <strong>The reply is that the corner's error is a derivative count and not a number</strong>: it is the ratio of the amplitude's scale to the phase's, and it is small exactly when the rays are well defined. <strong>A corner is allowed to have a conditional error</strong>, and this one's condition is stated.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\tfrac12(\partial\varphi)^{2}$ with $\varphi=Ae^{iS/\hbar}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.</li>
+<li>$(\partial S)^{2}=V'(A)/A+\partial^{2}A/A$ is an identity once the field equation holds; the corner is the neglect of the second term.</li>
+<li>$\partial\!\cdot\!(A^{2}\partial S)=0$ is the current's conservation and is exact.</li>
+<li>On the trace direction $V'(A)/A=\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}A^{2}$, which is the coefficient multiplying $c$ in the trace-direction equation $\partial^{2}c+c[\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}c^{2}]=0$.</li>
+<li>The label transport is four equations, coinciding only where the labels coincide.</li>
+<li>For $A_{\imath}=\varepsilon_{\imath}e^{ik\cdot x}t_{a}$, $[A_{\imath},A_{\jmath}]=0$, so $F=\mathrm{d}A$ and the free equation is solved at any amplitude.</li>
+<li>$k\!\cdot\!\varepsilon=0$ with $k^{2}=0$ gives two polarisations per label, $30$ in all.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The adiabatic corner is one substitution applied to the action, and it produces two equations</strong>: an eikonal equation for the phase and a transport equation for the amplitude squared. <strong>The first carries the potential as an effective mass</strong>, which is why the phase shifts where the field is large; <strong>the second is current conservation</strong> and is exact.</p>
+<p><strong>The corner's error is $\partial^{2}A/A$ and not $\alpha_{4}/\pi$</strong>, so the corner and the loop cut are two different approximations that compose. <strong>Its exact sector is the commuting wave</strong>, exact for a reason that is the commutator's vanishing rather than the coupling's.</p>
+<p><strong>What the corner cannot supply are the caustic, the interference, and the amplitude's back-reaction</strong> — three failures of one expansion, and none of them a failure of the phase's equations.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$, $S$</td>
+<td>the slow amplitude and the fast phase, $\Xi=Ae^{iS/\hbar}$</td>
+</tr>
+<tr>
+<td>eikonal equation</td>
+<td>$(\partial S)^{2}=V'(A)/A$, the local mass shell</td>
+</tr>
+<tr>
+<td>transport equation</td>
+<td>$\partial\!\cdot\!(A^{2}\partial S)=0$, the current's conservation</td>
+</tr>
+<tr>
+<td>$\chi$</td>
+<td>the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ at $\hbar=1$</td>
+</tr>
+<tr>
+<td>$\partial^{2}A/A$</td>
+<td>the corner's error, the quantum potential</td>
+</tr>
+<tr>
+<td>commuting wave</td>
+<td>a connection along one generator or the Cartan, where the exchange vanishes</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">WKB and Eikonal Above $M_{\mathrm{VR}}$</a>. The corner's three products and three refusals.</li>
+<li><a href="the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$</a>. The same content derived from the equations of motion.</li>
+<li><a href="the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html">The Adiabatic Fluid Above $M_{\mathrm{VR}}$</a>. The corner read as a flow.</li>
+<li><a href="the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html">The Tree-Level Action Above $M_{\mathrm{VR}}$</a>. The potential's coefficients that enter $m^{2}_{\mathrm{eff}}$.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>. $V'(A)/A$ and the trace direction.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Relativistic Scalar&#x27;s Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Schrödinger fluid is the scalar band with the relativistic limit taken. What is its equation of state, what does the non-relativistic…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-relativistic-scalars-thermodynamics-math0-a-negative-trace-and-the-order-of-two-limits"><strong>The Non-Relativistic Scalar's Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="schrodinger-fluid-equations-from-the-polar-action.html">The Schrödinger fluid</a> is the scalar band with the relativistic limit taken. <strong>What is its equation of state, what does the non-relativistic trace look like, and does the limit commute with the thermal average?</strong></p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;p=\tfrac23\varepsilon,\quad w=\tfrac23;\qquad \varepsilon-3p=-\varepsilon;\qquad \text{the two limits commute for the free band and not for the interacting one}.\;}
+$$</p>
+<p><strong>Two statements and one caveat.</strong> <strong>A non-relativistic gas has $w=\tfrac23$</strong>, not $\tfrac13$, and the difference is the rest mass's absence from the energy. <strong>Its trace is negative</strong>, $-\varepsilon$, and this is the block's only negative trace at a physical state.</p>
+<p><strong>The article's thesis.</strong> The band's thermal content is a single number and a sign. <strong>The number is $\tfrac23$</strong>, which is the equation of state of every non-relativistic monatomic gas and therefore the one place the corpus's thermal vocabulary can be checked against ordinary thermodynamics. <strong>The sign is the trace's</strong>, and it follows from $\varepsilon$ counting kinetic energy only.</p>
+<p><strong>The scope.</strong> The non-relativistic scalar in the polar word: Schrödinger, mass $m$, $\hbar$, no rest energy, no pair creation. <strong>The band's own error is the limit's</strong>, $\epsilon^{2}$ on the amplitude's gradient.</p>
+<p><strong>Position.</strong> Third of the non-relativistic quantum band's thermal articles, and the one with a fluid to read: <a href="schrodinger-fluid-equations-from-the-polar-action.html">the fluid equations</a> supply the density and the current.</p>
+<h2 id="the-equation-of-state-and-the-two-thirds">The Equation of State, and the Two-Thirds</h2>
+<p><strong>One display, and the standard result is the band's answer.</strong></p>
+<p>$$
+\varepsilon=\frac{\hbar^{2}}{2m}n\bigl\langle k^{2}\bigr\rangle,\qquad p=\frac{2}{3}\varepsilon,\qquad p=nT\ \text{(classical)},\qquad p\propto n^{5/3}\ \text{(degenerate)} .
+$$</p>
+<p><strong>The $\tfrac23$ is the equipartition count</strong>: three translational degrees of freedom, each carrying $\tfrac12T$, against an energy that counts no rest mass. <strong>The relativistic band's $\tfrac13$ is the same argument with $\varepsilon=3p$</strong>, so the two numbers differ by the trace and not by a convention.</p>
+<p><strong>The two limits of the equation of state are both exact for a free gas</strong>: $p=nT$ when $n\lambda_{T}^{3}\ll1$ and $p\propto n^{5/3}$ when $n\lambda_{T}^{3}\gg1$, with $\lambda_{T}=h/\sqrt{2\pi mT}$ the thermal wavelength. <strong>The crossover is at $n\lambda_{T}^{3}\sim1$</strong> and it is the band's only scale.</p>
+<p><strong>And the trace is negative.</strong></p>
+<p>$$
+\varepsilon-3p=\varepsilon-2\varepsilon=-\varepsilon ,
+$$</p>
+<p><strong>which is the statement that a non-relativistic stress has a spatial part smaller than its temporal part by the rest mass's absence.</strong> No other band in the block has a negative trace at a physical state, <strong>and the reason is that no other band drops the rest energy.</strong></p>
+<h2 id="the-order-of-two-limits">The Order of Two Limits</h2>
+<p><strong>The band takes the non-relativistic limit and then the thermal average.</strong></p>
+<p><strong>For the free band the two orders agree.</strong> The dispersion $\omega_{k}=k^{2}/2m$ is the limit of $\sqrt{k^{2}+m^{2}}-m$ term by term, <strong>and a free gas's partition function is a sum over modes, so the limit acts on each term separately.</strong></p>
+<p><strong>For the interacting band they would not agree</strong>, because the limit changes the measure of the momentum integrals and the interaction's retardation at once; <strong>the corpus's own caution about the limit's order is aimed at that case, and this band's freedom is what makes the caution vacuous here.</strong></p>
+<p><strong>The consequence for the closure is one sentence</strong>: the band's thermal state is the limit of the relativistic one, and not an independent construction, <strong>so the closure's three tests give the same answers as the relativistic band's, in the limit.</strong></p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p><strong>Three, and the third is where the quantum potential is dropped.</strong></p>
+<p><strong>A plane wave.</strong> $n$ constant, $\langle k^{2}\rangle=k^{2}$: $p=\tfrac23\varepsilon$, $w=\tfrac23$, <strong>and the quantum potential vanishes</strong> because $\nabla^{2}\sqrt{n}=0$.</p>
+<p><strong>A classical gas.</strong> $n\lambda_{T}^{3}\ll1$: $p=nT$ and $\varepsilon=\tfrac32nT$, <strong>the ideal gas, with $\tfrac32$ and $\tfrac23$ reciprocal as they must be.</strong></p>
+<p><strong>A degenerate gas.</strong> $n\lambda_{T}^{3}\gg1$: $p\propto n^{5/3}$ and <strong>the pressure is a function of the density alone</strong>, which is the band's one exact barotropic statement.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$p=\tfrac23\varepsilon$ from three translational degrees of freedom and no rest energy.</li>
+<li>$\varepsilon-3p=-\varepsilon$, negative and unique in the block.</li>
+<li>$p=nT$ and $\varepsilon=\tfrac32nT$ are consistent with $p=\tfrac23\varepsilon$.</li>
+<li>$p\propto n^{5/3}$ at $n\lambda_{T}^{3}\gg1$.</li>
+<li>The free dispersion is the term-by-term limit of the relativistic one, so the limits commute.</li>
+<li>$\nabla^{2}\sqrt{n}=0$ for a plane wave, so $Q_{\mathrm{qnt}}=0$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p><strong>The non-relativistic scalar's closure is the ordinary gas's</strong>: $w=\tfrac23$, a negative trace $-\varepsilon$, and two exact limits, $p=nT$ and $p\propto n^{5/3}$.</p>
+<p><strong>The band's only subtlety is the order of two limits</strong>, and the free field makes it moot: the limit of the state is the state of the limit.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$w=\tfrac23$</td>
+<td>the non-relativistic equation-of-state parameter</td>
+</tr>
+<tr>
+<td>$\varepsilon-3p=-\varepsilon$</td>
+<td>the negative trace</td>
+</tr>
+<tr>
+<td>$\lambda_{T}=h/\sqrt{2\pi mT}$</td>
+<td>the thermal wavelength</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="schrodinger-fluid-equations-from-the-polar-action.html">Schrödinger Fluid Equations from the Polar Action</a>. The density and current this closure uses.</li>
+<li><a href="charged-schrodinger-fluid-equations-from-the-polar-action.html">The Charged Schrödinger Fluid</a>. The same band with a gauge field.</li>
+<li><a href="the-free-scalar-thermodynamics-bose-enhancement-one-potential-and-a-trace-that-measures-coherence.html">The Free Scalar Thermodynamics</a>. The relativistic band this one is the limit of.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
