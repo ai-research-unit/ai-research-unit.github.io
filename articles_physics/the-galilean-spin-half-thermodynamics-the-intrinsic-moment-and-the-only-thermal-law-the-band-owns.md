@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The band's intrinsic-magnetism slot](../physics.html) has an empty fluid slot and a spin that couples to a field. **Is any thermal statement the band's own, and what is the one it can make without a bath?**
+**The question.** [The band's intrinsic-magnetism slot](../physics.html) has a fluid slot that states an absence, and a spin that couples to a field. **Is any thermal statement the band's own, and what is the one it can make without a bath?**
 
 **The answer.**
 
@@ -12,11 +12,11 @@ $$
 
 **Two statements.** **The band owns the object**: an intrinsic magnetic moment in an external field, with the Zeeman energy and its two orientations. **It does not own the statistics**: the alignment $\langle\mu\rangle=\mu\tanh(\mu B/T)$ is a bath statement, and the band has no bath.
 
-**The article's thesis.** Of all the empty thermal slots this is the one where **the physics is closest to being written**: the two-level system with a Zeeman splitting is the smallest thermal object there is, and this band supplies the object and its energy and not the average.
+**The article's thesis.** Of all the thermal slots this is the one where **the physics is closest to being written**: the two-level system with a Zeeman splitting is the smallest thermal object there is, and this band supplies the object and its energy and not the average.
 
 **The scope.** The Galilean spin-half carrier with an intrinsic moment, no $\hbar$ as a quantum of action, no occupations.
 
-**Position.** Second of the two Galilean thermal articles whose fluid slots are empty.
+**Position.** Second of the two Galilean thermal articles whose fluid slots state an absence.
 
 ## The Object, and Its Two Energies
 

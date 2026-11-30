@@ -16,7 +16,7 @@ $$
 
 **The scope.** The classical Klein–Gordon field: one component, no $\hbar$, no pair creation, $w\in[-1,1]$.
 
-**Position.** Third of the three relativistic non-quantum thermal articles, all with empty fluid slots.
+**Position.** Third of the three relativistic non-quantum thermal articles, all with fluid slots.
 
 ## The Interval Survives the Limit
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The band's fluid slot](../physics.html) is empty for the vector carrier. **Can a thermal closure exist for a Galilean vector field at all, and what does the band add that a closure would have to ignore?**
+**The question.** [The band's fluid slot](../physics.html) carries the elastic displacement's chart. **Can a thermal closure exist for a Galilean vector field at all, and what does the band add that a closure would have to ignore?**
 
 **The answer.**
 
@@ -12,18 +12,18 @@ $$
 
 **Two statements.** **The band has one energy scale**, the kinetic energy, because it has neither $c$ nor $\hbar$ — so a temperature would be a unit and not a parameter of the theory. **And its one structural addition, the Galilean velocity addition, is a composition law for frames** and enters no Gibbs relation.
 
-**The article's thesis.** A thermodynamic closure needs a stress and a scale; **this band has neither a stress in its own variables nor a scale that is not the kinetic one**, and stating that is the slot's content.
+**The article's thesis.** A thermodynamic closure needs a stress and a scale; **this band has a stress in its fluid slot and no scale that is not the kinetic one**, and stating that is the slot's content.
 
 **The scope.** The non-relativistic, non-quantum vector field: three components, Galilean, no constants beyond the mass.
 
-**Position.** First of the two Galilean thermal articles whose fluid slots are empty.
+**Position.** First of the two Galilean thermal articles whose fluid slots are written.
 
 ## Why the Closure Has No Handle
 
 **One display, and it is a list of absences.**
 
 $$
-\varepsilon=\tfrac12\rho\lvert\vec v\rvert^{2},\qquad p:\ \text{from a stress the band does not write},\qquad \sigma:\ \text{undefined}.
+\varepsilon=\tfrac12\rho\lvert\vec v\rvert^{2},\qquad p:\ \text{from the elastic stress the fluid slot writes},\qquad \sigma:\ \text{undefined}.
 $$
 
 **The energy is kinetic and the velocity is Galilean**, so the only equation of state available is the ideal gas's $p=nT$ with $T$ an external unit. **Nothing in the band fixes $T$ and nothing in the band is fixed by it.**
@@ -42,7 +42,7 @@ $$
 
 **Two, and neither is a thermal state.**
 
-**A uniform flow.** $\rho$ and $\vec v$ constant: $\varepsilon$ fixed, $p$ absent, **the band's only exact configuration.**
+**A uniform flow.** $\rho$ and $\vec v$ constant: $\varepsilon$ fixed, $p=-K\theta$ from the elastic stress, **the band's only exact configuration.**
 
 **A Galilean boost.** The same state in another frame, with the velocity composed and the energy shifted by the boost — **the shift is the band's substitute for a thermal relation and it is kinematic.**
 

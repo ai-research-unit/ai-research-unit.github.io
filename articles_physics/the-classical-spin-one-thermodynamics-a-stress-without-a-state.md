@@ -16,7 +16,7 @@ $$
 
 **The scope.** The Proca field with $\hbar\to0$: four components, a primary constraint, the longitudinal mode determined. **No occupation numbers, no Fock space.**
 
-**Position.** First of the three relativistic non-quantum thermal articles, all of which have empty fluid slots.
+**Position.** First of the three relativistic non-quantum thermal articles, all of which have fluid slots.
 
 ## The Equation of State That Does Not Move
 

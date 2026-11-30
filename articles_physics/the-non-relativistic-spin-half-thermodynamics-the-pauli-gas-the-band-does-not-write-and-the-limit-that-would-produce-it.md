@@ -2,21 +2,21 @@
 
 ## Introduction
 
-**The question.** [The band's fluid slot](../physics.html) is empty for spin one half. **Is a thermal state nevertheless well defined, and what would it be in the corpus's own variables?**
+**The question.** [The band's fluid slot](../physics.html) carries the Pauli fluid. **Is a thermal state nevertheless well defined, and what would it be in the corpus's own variables?**
 
 **The answer.**
 
 $$
-\boxed{\;\text{a Fermi gas of }g=2\ \text{per species with }p=nT\ (n\lambda_{T}^{3}\ll1)\ \text{and } p\propto n^{5/3}\ (n\lambda_{T}^{3}\gg1);\qquad \vec u\ \text{and } p\ \text{are not written}.\;}
+\boxed{\;\text{a Fermi gas of }g=2\ \text{per species with }p=nT\ (n\lambda_{T}^{3}\ll1)\ \text{and } p\propto n^{5/3}\ (n\lambda_{T}^{3}\gg1);\qquad \vec u\ \text{is written and } p\ \text{is not}.\;}
 $$
 
-**Two statements.** **The thermal state is well defined and standard**: the non-relativistic limit of the free Dirac band's Fermi gas, which [the free spin-half thermodynamics](the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html) states. **The band does not write it**, because the band's own fluid slot is empty and the closure is required to follow it.
+**Two statements.** **The thermal state is well defined and standard**: the non-relativistic limit of the free Dirac band's Fermi gas, which [the free spin-half thermodynamics](the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html) states. **The band does not write it**, because the band's own action slot is empty: the Pauli fluid supplies the density and the flow, and the pressure needs the action the band does not have.
 
-**The article's thesis.** This is the cleanest case in the block of a thermal state that **exists but is not the band's**: it belongs to the non-relativistic quantum band's physical content and to the free spin-half band's derivation, **and the band's own slot is empty because its fluid is.**
+**The article's thesis.** This is the cleanest case in the block of a thermal state that **exists but is not the band's**: it belongs to the non-relativistic quantum band's physical content and to the free spin-half band's derivation, **and the band's fluid is written while its thermal state is not, because the fluid has stresses and no equation of state.**
 
-**The scope.** The Pauli field: two components, Galilean, $\hbar$, spin one half. **No coupling; no flow.**
+**The scope.** The Pauli field: two components, Galilean, $\hbar$, spin one half. **No coupling; the flow is the Pauli fluid's.**
 
-**Position.** Second of the two non-relativistic quantum thermal articles whose fluid slots are empty.
+**Position.** Second of the two non-relativistic quantum thermal articles whose fluid slots are written.
 
 ## What the Band Has
 

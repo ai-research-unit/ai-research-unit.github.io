@@ -16,7 +16,7 @@ $$
 
 **The scope.** The non-quantum Dirac field: four components, $\hbar\to0$, the BMT precession, no exclusion principle because there are no occupations.
 
-**Position.** Second of the three relativistic non-quantum thermal articles, all with empty fluid slots.
+**Position.** Second of the three relativistic non-quantum thermal articles, all with fluid slots.
 
 ## What a Classical Spinor Can and Cannot Have
 

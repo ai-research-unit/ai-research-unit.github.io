@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The band's fluid slot](../physics.html) is empty for spin one. **What would a thermal state of a non-relativistic spin-one field be, what would the closure's three data be, and what does the band already have that a closure would use?**
+**The question.** [The band's fluid slot](../physics.html) carries the density and the order parameter and no flow. **What would a thermal state of a non-relativistic spin-one field be, what would the closure's three data be, and what does the band already have that a closure would use?**
 
 **The answer.**
 
@@ -16,7 +16,7 @@ $$
 
 **The scope.** The non-relativistic spin-one field: three components, Galilean, $\hbar$, no pair creation. **No coupling.**
 
-**Position.** First of the non-relativistic quantum band's thermal articles, and one of the two whose fluid slot is empty.
+**Position.** First of the non-relativistic quantum band's thermal articles, and one of the two whose fluid slot carries no flow.
 
 ## What Is Available and What Is Not
 
@@ -51,7 +51,7 @@ $$
 
 ## Summary
 
-**The non-relativistic spin-one band has the density and the order parameter and not the flow**, so its thermal slot is empty for a reason one object wide.
+**The non-relativistic spin-one band has the density and the order parameter and not the flow**, so its thermal closure is blocked for a reason one object wide.
 
 **The counting is exact and matches the free Proca band's**, which is the one quantitative statement available without the closure.
 

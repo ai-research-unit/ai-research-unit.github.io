@@ -3294,20 +3294,17 @@ and the tower above dimension four, which changes the value of the action and no
 
 ### The fluid's equations and their solutions
 
-<!-- to write: *The Fluid Equations of the Strong Sector*, which would read the chiral condensate as a
-     density and the eight connections as a flow. **Empty, and not for want of a case**: the fluid
-     reading exists once, in *Biquaternion Universe Primordial Model Relativistic Quantum Theory*, and
-     no article descends it to $\mathrm{SU}(3)$ yet. -->
+<a href="articles_physics/the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints.html">The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate: Three Densities, Eight Vorticities and Six Constraints</a>
+<!-- the block restriction of the primordial fluid: $4=\mathbf1\oplus\mathbf3$, three density labels from $\Xi_{3}$, a $\mathrm{U}(3)$ frame, eight vorticities, and the six constraints the frozen off-block costs. The chiral condensate is the block's trace; the equation of state is the restricted potential. -->
 
 ### The Thermodynamic equations and their solutions
 
-<a href="articles_physics/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">The Strong Sector's Thermodynamics: A Condensate Without a Chart and a Closure That Waits on the Fluid</a>
-<!-- the article above, and it stands behind the fluid slot's own absence. **A closure needs a density and a pressure**, and this
-     band's density would be the chiral condensate's — which the case does not supply, because the fluid reading is
-     written once above VR and is not descended to $\mathrm{SU}(3)$. **So the thermal slot has the fluid's reason for its
-     emptiness and the article adds none of its own**: what a condensed sector would give, a number density and a pressure with a
-     baryon chemical potential, is named and not computed. The rung and its three tests are stated once, in *From the
-     Fluid Equations to the Thermodynamic Equations* above. -->
+<a href="articles_physics/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits</a>
+<!-- the article above, and it stands behind the fluid slot's chart. **A closure needs a density, a flow and a pressure**; the
+     block chart supplies the first two and not the third, because the finite-temperature free energy below $M_{\mathrm{VR}}$
+     is not computed. **So the thermal slot's gap is the free energy and not the chart**: what a condensed sector would give,
+     a number density and a pressure with a baryon chemical potential, is named and not computed. The rung and its three tests
+     are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 ## Biquaternion Universe Electroweak Force: Particular Cases
 
@@ -3413,17 +3410,16 @@ and the tower above dimension four, which changes the value of the action and no
 
 ### The fluid's equations and their solutions
 
-<!-- to write: the electroweak sector's fluid equations. **Empty**: the fluid reading exists once, in
-     *Biquaternion Universe Primordial Model Relativistic Quantum Theory*, and no article descends it
-     to $\mathrm{SU}(2)\times\mathrm{U}(1)$. -->
+<a href="articles_physics/the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities.html">The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities</a>
+<!-- the doublet's exact polar chart: $4=1+3$, one modulus and three Goldstone directions; the four connections are the vorticities; the flow is the phase and is pure gauge, so the physical fluid is one density with no independent velocity. -->
 
 ### The Thermodynamic equations and their solutions
 
-<a href="articles_physics/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html">The Electroweak Sector's Thermodynamics: A Condensate Without a Chart and the Pair the Sector Does Not Write</a>
-<!-- the article above, and its reason is the fluid slot's and not a second one. **This case has a condensate** — the
-     scalar's expectation — **but not a fluid chart**: the density would be that expectation's modulus and the pressure
-     a function of it, and no article writes the pair. **The closure therefore waits on the fluid and not on the thermal
-     side**, since the three tests are the master section's and are not restated per band. -->
+<a href="articles_physics/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html">The Electroweak Sector's Thermodynamics: The Doublet Chart, the Two Charges and the Free Energy the Sector Does Not Write</a>
+<!-- the article above, and its reason is the free energy's and not a second one. **This case has a condensate and a fluid chart** —
+     the doublet's one modulus and three Goldstone directions — **but not a finite-temperature potential**: the density is the
+     modulus and the flow is pure gauge, and the pressure is the free energy's derivative. **The closure therefore waits on the
+     free energy and not on the fluid**, since the three tests are the master section's and are not restated per band. -->
 
 ## Biquaternion Universe Force-Free
 
@@ -4391,12 +4387,15 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+<a href="articles_physics/the-non-relativistic-spin-one-fluid-the-density-and-the-order-parameter-without-a-flow.html">The Non-Relativistic Spin-One Fluid: Density, Order Parameter and the Missing Flow</a>
+<!-- the band's density and order parameter exist and the flow does not: the order parameter is a point of $\mathbb{CP}^{2}$, the velocity would be the phase's gradient, and the counting is $g=3$ with $p=\tfrac23\epsilon$. -->
+
 #### The Thermodynamic equations and their solutions
 
 <a href="articles_physics/the-non-relativistic-spin-one-thermodynamics-a-fluid-that-is-not-written-and-the-counting-that-would-follow-it.html">The Non-Relativistic Spin-One Thermodynamics: A Fluid That Is Not Written and the Counting That Would Follow It</a>
-<!-- the article above, and it stands because the fluid slot above it is empty. **A non-relativistic spin-one fluid would need a density
-     and a velocity from this band's action**, and the band writes neither: its content is the state space and the
-     condensate functional, not a hydrodynamics. **The thermal slot inherits the fluid's absence and the article adds no reason of
+<!-- the article above, and it stands because the fluid slot above it has a density and an order parameter and no flow. **A non-relativistic
+     spin-one fluid would need a velocity from this band's action**, and the band writes no phase: its content is the state space and the
+     condensate functional, not a hydrodynamics. **The thermal slot inherits the missing flow and the article adds no reason of
      its own**; the rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic
      Equations* above. -->
 
@@ -4480,13 +4479,16 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+<a href="articles_physics/the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band.html">The Pauli Fluid: Continuity, the Guidance Equation and the Spin Current in the Non-Relativistic Quantum Band</a>
+<!-- the Pauli equation read as a fluid: $\rho=\chi^{\dagger}\chi$, $\vec v=\frac{\hbar}{m}\nabla S-\frac{q}{m}\vec A$, $\vec s=\frac{\hbar}{2}\chi^{\dagger}\vec\sigma\chi$; exact continuity, a guidance equation with Lorentz, quantum and Stern–Gerlach forces, and the Larmor precession. The band's action slot is the only gap. -->
+
 #### The Thermodynamic equations and their solutions
 
 <a href="articles_physics/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html">The Non-Relativistic Spin-Half Thermodynamics: The Pauli Gas the Band Does Not Write and the Limit That Would Produce It</a>
-<!-- the article above, and its reason is the fluid slot's. **The band's fluid equations are not written**, so there is no
-     density and no pressure to close; what the band does have is a spinor whose non-relativistic limit is the Pauli
-     field, and a thermal reading of it is the fermionic gas the relativistic quantum band above already states. **The
-     rung and its three tests are stated once**, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
+<!-- the article above, and its reason is the pressure's. **The band's fluid is written** — the Pauli fluid — **and its pressure is not**, because
+     the band has no action; what the band does have is a spinor whose non-relativistic limit is the Pauli field, and a thermal
+     reading of it is the fermionic gas the relativistic quantum band above already states. **The rung and its three tests are stated once**,
+     in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 ### Spin 0
 #### The content
@@ -4747,14 +4749,17 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+<a href="articles_physics/the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint.html">The Classical Spin-One Fluid: The Proca Current, the Stiff Equation of State and the Constraint</a>
+<!-- the Proca chart as a fluid: the field is the current, continuity is the Lorenz condition, the Euler equation is the transverse projection, and $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ is stiff. The third polarisation is a constraint; the non-quantum limit is patchwise. -->
+
 #### The Thermodynamic equations and their solutions
 
 <a href="articles_physics/the-classical-spin-one-thermodynamics-a-stress-without-a-state.html">The Classical Spin-One Thermodynamics: A Stress Without a State</a>
-<!-- the article above, and it stands because the fluid slot above it is empty. **A classical spin-one fluid is the Proca fluid of the
-     free bands one category up** — a density, a flow and a stiff equation of state — and this band does not descend
-     it. **The thermal slot has two reasons and states both**: there is no fluid to close, and a classical field has a
-     stress without a state, so a temperature would have to be added from outside the band. The rung and its three
-     tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
+<!-- the article above, and it stands because the fluid slot above it is the Proca fluid. **A classical spin-one fluid is the Proca fluid of the
+     free bands one category up** — a density, a flow and a stiff equation of state — and this band now descends
+     it. **The thermal slot has one reason and states it**: a classical field has a stress without a state, so a temperature
+     would have to be added from outside the band. The rung and its three tests are stated once, in *From the Fluid
+     Equations to the Thermodynamic Equations* above. -->
 
 ### Spin 1/2 origin: effects and non-quantum limits
 
@@ -4791,13 +4796,15 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+<a href="articles_physics/the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport.html">The Classical Spin-Half Fluid: Continuity, the Lorentz Force and the BMT Spin Transport</a>
+<!-- the Dirac non-quantum limit's three transport laws: continuity, the Lorentz force, and the BMT precession. The density, current and spin are exact; the pressure is $\tfrac13(\epsilon-mc^{2}\Omega)$ with a free shear. -->
+
 #### The Thermodynamic equations and their solutions
 
 <a href="articles_physics/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html">The Classical Spin-Half Thermodynamics: The Magnetic Moment and the Thermal Circle That Is Not This Band's</a>
 <!-- the article above, and its reason is sharper than in the neighbouring spins. **A classical spinor has no occupation
      numbers**, so a thermal state would be a distribution over field configurations, and the corpus's closure is
-     written for a state on a Hilbert space rather than for a functional measure. **The band's fluid slot is empty as
-     well**, so the article records the wait and does not pre-empt it. The rung and its three tests are stated once, in
+     written for a state on a Hilbert space rather than for a functional measure. **The band's fluid slot is written** — the classical spin-half fluid — **and its thermal state is not**, so the article records the wait and does not pre-empt it. The rung and its three tests are stated once, in
      *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 ### Spin 0 origin: effects and non-quantum limits
@@ -4835,11 +4842,14 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+<a href="articles_physics/the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html">The Classical Scalar Fluid: Energy Density, the Scalar Pressure and the Gradient Flow</a>
+<!-- the real scalar's perfect fluid: the velocity is the gradient's direction, the density is the energy, $p=\tfrac12n^{2}-V$, and the vorticity vanishes identically. The equation of state is a surface and the interval is $[-1,+1]$; the static field and the plane wave are outside the chart. -->
+
 #### The Thermodynamic equations and their solutions
 
 <a href="articles_physics/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html">The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum</a>
 <!-- the article above, for a reason this band alone can state cleanly. **Its scalar is the classical Klein–Gordon field**,
-     whose fluid is the spin-zero fluid one category up and whose thermal state is the Bose gas the relativistic
+     whose fluid is the classical scalar fluid above and whose thermal state is the Bose gas the relativistic
      quantum band states; **what is missing is not the closure but the band's own instance**, since a classical field
      has a stress and no state, so a temperature would have to be added. The rung and its three tests are stated once,
      in *From the Fluid Equations to the Thermodynamic Equations* above. -->
@@ -4898,12 +4908,15 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+<a href="articles_physics/the-galilean-vector-fluid-the-displacement-rate-as-a-velocity-the-strain-as-a-stress-and-the-two-speeds.html">The Galilean Vector Fluid: The Displacement Rate as a Velocity, the Strain as a Stress and the Two Speeds</a>
+<!-- the elastic displacement as a continuum: $\vec v=\partial_{t}\vec u$, Hooke's stress, $c_{L}^{2}=(\lambda+2\mu)/\rho$ and $c_{T}^{2}=\mu/\rho$. The shear modulus is the boundary: the fluid limit $\mu\to0$ leaves one sound speed. -->
+
 #### The Thermodynamic equations and their solutions
 
 <a href="articles_physics/the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation.html">The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation</a>
 <!-- the article above, and the band's position is the reason. **This is the corpus's deepest approximation** — non
      relativistic and non quantum — so the field is classical, the flow is Galilean and the fluid slot above it is
-     empty. **A thermodynamics here would be the classical hydrodynamic limit the Action band already closes**, and the
+     the elastic chart. **A thermodynamics here would be the classical hydrodynamic limit the Action band already closes**, and the
      one thing the band adds, the Galilean law of velocity addition, is kinematic and enters no Gibbs relation — more sharply, it is the additive limit of
      the composition by which the corpus's thermal rapidity is defined, so $\Theta=\beta\lvert\vec h_\Psi\rvert$ degenerates here into a unit. The
      rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
@@ -4931,13 +4944,16 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+<a href="articles_physics/the-galilean-spin-half-fluid-an-intrinsic-moment-and-a-precession-without-a-density.html">The Galilean Spin-Half Fluid: Intrinsic Moment, Larmor Precession and the Missing Density</a>
+<!-- the classical moment and its precession, with no density and no flow: the Larmor equation is an ODE for a vector, not a field equation, and the moment is primitive here while the magnetization $n\vec\mu$ is derived in a fluid. The slot is two objects wide. -->
+
 #### The Thermodynamic equations and their solutions
 
 <a href="articles_physics/the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns.html">The Galilean Spin-Half Thermodynamics: The Intrinsic Moment and the Only Thermal Law the Band Owns</a>
 <!-- the article above, and this is the corpus's only band where the spin slots are the content. **A non-relativistic non-quantum
      spinor is a classical magnetic-moment density**, and its thermal reading is the Curie problem the corpus treats in
      *Curie's Law for the Bloch Radius*, which belongs to the thermal circle's band and not to this one. **The fluid
-     slot above is empty**, so the closure waits on it. The rung and its three tests are stated once, in *From the
+     slot above states an absence** — a moment and no density — so the closure waits on a density the band does not write. The rung and its three tests are stated once, in *From the
      Fluid Equations to the Thermodynamic Equations* above. -->
 
 ### Effects without intrinsic magnetism (spin 0 origin)
