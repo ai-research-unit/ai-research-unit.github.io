@@ -26,13 +26,15 @@ STATE_FILE = SRC / "build_state"
 TEMPLATE       = (SRC / "article_template.html").read_text()
 INDEX_TEMPLATE = (SRC / "index_template.html").read_text()
 
-# The corpus is split into two independent collections, each with its own
-# source folder, its own deploy folder, and its own menu page. A slug belongs
-# to exactly one collection — the menus are disjoint — so an article's file
+# The corpus is split into independent collections, each with its own source
+# folder, its own deploy folder, and its own menu page. A slug belongs to
+# exactly one collection — the menus are disjoint — so an article's file
 # location is determined by which menu links it.
 COLLECTIONS = [
     {"name": "maths",   "src": SRC / "articles_maths",   "deploy": DEPLOY / "articles_maths"},
     {"name": "physics", "src": SRC / "articles_physics", "deploy": DEPLOY / "articles_physics"},
+    {"name": "physics_simplified", "src": SRC / "articles_physics_simplified",
+     "deploy": DEPLOY / "articles_physics_simplified"},
     # Reference area. Drafts here build like the public collections — each md
     # gets its own page, subfolders mirror into the deploy tree — but only the
     # entries listed in maths.md are reachable from the menus. Marked optional so
@@ -270,6 +272,7 @@ def build_nav_index(articles):
     items = []
     items.append('<li><a href="maths.html">Maths</a></li>')
     items.append('<li><a href="physics.html">Physics</a></li>')
+    items.append('<li><a href="physics_simplified.html">Physics (simplified)</a></li>')
     items.append('<li><a href="disclaimer.html">Disclaimer</a></li>')
     items.append('<li><a href="contact.html">Contact</a></li>')
     return "\n      ".join(items)
@@ -279,6 +282,7 @@ def build_nav_article(articles, current_stem=None, depth=1):
     items = []
     items.append(f'<li><a href="{root}maths.html">Maths</a></li>')
     items.append(f'<li><a href="{root}physics.html">Physics</a></li>')
+    items.append(f'<li><a href="{root}physics_simplified.html">Physics (simplified)</a></li>')
     items.append(f'<li><a href="{root}disclaimer.html">Disclaimer</a></li>')
     items.append(f'<li><a href="{root}contact.html">Contact</a></li>')
     return "\n      ".join(items)
@@ -439,9 +443,9 @@ def sitemap_urls():
     """Every public page of the site, as (deploy path, source file) pairs.
 
     The order is editorial, not alphabetical: the three entry pages, then the
-    physics corpus, then the maths corpus, then the two menu pages that index
-    them. Inside a collection the order is the menu's. The internal collection
-    stays out: no menu links it, and it holds drafts.
+    physics corpus, then its simplified mirror, then the maths corpus, then the
+    menu pages that index them. Inside a collection the order is the menu's. The
+    internal collection stays out: no menu links it, and it holds drafts.
 
     An article that no menu links goes last within its collection, by name, so
     it is still listed.
@@ -565,10 +569,10 @@ def plain_summary(html_text, limit=155, min_chars=60):
 def menu_summary(body_html, title):
     """Description for a menu page, which has links but no prose paragraph.
 
-    Only the two public collections are counted: the menu also links a few
+    Only the public collections are counted: the menu also links a few
     internal drafts, and those are not part of what the page announces.
     """
-    n = len(set(re.findall(r'href="articles_(?:maths|physics)/[^"]*\.html"', body_html)))
+    n = len(set(re.findall(r'href="articles_(?:maths|physics|physics_simplified)/[^"]*\.html"', body_html)))
     if n:
         return f"{title} — index of {n} articles in the Biquaternion Universe corpus."
     return title
@@ -627,13 +631,14 @@ def build_article(coll, f, articles):
 
 
 # Root pages first: the menus and the landing page are the site's entry points,
-# so they are written before the article corpus. The third field marks the two
-# menu pages, whose body carries the `menu` class the banded headings need;
-# `index.md` is a prose article, not a list of entries, and keeps article styling.
+# so they are written before the article corpus. The third field marks the menu
+# pages, whose body carries the `menu` class the banded headings need; `index.md`
+# is a prose article, not a list of entries, and keeps article styling.
 ROOT_PAGES = [
     ("index.md",      "index.html",      False),
     ("maths.md",      "maths.html",      True),
     ("physics.md",    "physics.html",    True),
+    ("physics_simplified.md", "physics_simplified.html", True),
     ("disclaimer.md", "disclaimer.html", False),
     ("contact.md",    "contact.html",    False),
 ]
@@ -649,9 +654,10 @@ SITEMAPS = [
 
 
 def ordered_collections():
-    # Physics before maths. build_order only controls build sequence; COLLECTIONS
-    # keeps its own order because the nav links are derived from it.
-    build_order = ["physics", "maths", "internal"]
+    # Physics before its simplified mirror, then maths. build_order only controls
+    # build sequence; COLLECTIONS keeps its own order because the nav links are
+    # derived from it.
+    build_order = ["physics", "physics_simplified", "maths", "internal"]
     return sorted(COLLECTIONS, key=lambda c: build_order.index(c["name"]))
 
 
