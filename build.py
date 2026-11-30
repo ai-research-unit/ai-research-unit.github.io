@@ -327,6 +327,13 @@ INDEX_TITLE = "AI unifies quantum physics and relativity"
 
 _INDEX_H1 = re.compile(r"^#\s*__.+?__\s*$")
 
+# The landing page has no simplified twin: `_simplified` articles mirror the
+# catalogue entries, not the front page, so the link would point at nothing.
+# It is dropped here, in the copy, rather than from the introduction, which
+# keeps its own.
+_INDEX_SIMPLIFIED = re.compile(
+    r'^\s*-+>\s*<a href="[^"]*_simplified\.html">Simplified version of this article</a>\s*$')
+
 
 def index_text(source):
     """Copy the introduction, keeping only its H1 replaced by INDEX_TITLE."""
@@ -338,7 +345,20 @@ def index_text(source):
         if _INDEX_H1.match(s):
             lines[i] = f"# __{INDEX_TITLE}__\n"
         break
-    return "".join(lines)
+    kept = []
+    i = 0
+    while i < len(lines):
+        if _INDEX_SIMPLIFIED.match(lines[i]):
+            # the link, its explanatory comment and one spare blank line
+            i += 1
+            if i < len(lines) and lines[i].startswith("<!--"):
+                i += 1
+            if kept and not kept[-1].strip() and i < len(lines) and not lines[i].strip():
+                kept.pop()
+            continue
+        kept.append(lines[i])
+        i += 1
+    return "".join(kept)
 
 
 def sync_index():
