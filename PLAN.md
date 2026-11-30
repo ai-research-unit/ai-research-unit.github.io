@@ -15,12 +15,15 @@
 **DO NOT MODIFY THE BUILD FILES WITHOUT APPROVAL**
 **DO NOT MODIFY THE BUILD FILES WITHOUT APPROVAL**
 
+**DO NOT CREATE OR MODIFY ANY PERSISTENT MEMORY FILE OR ANY PLAN WITHOUT APPROBAL**
 
 **CHECK THE PERSISTENT MEMORY FILE BEFORE EACH MESSAGE** /home/hp/.openhands/memory/MEMORY.md
 
 **CHECK THE PLAN GENERAL RULES BEFORE EACH MESSAGE** /home/hp/Documents/1_Doc/Projects/ai-research/ai-research-unit/PLAN.md
 
-**DO NOT CREATE OR MODIFY ANY PERSISTENT MEMORY FILE OR ANY PLAN WITHOUT APPROBAL**
+The physics menu is here : /home/hp/Documents/1_Doc/Projects/ai-research/ai-research-unit/physics.md
+
+The maths menu is here : /home/hp/Documents/1_Doc/Projects/ai-research/ai-research-unit/maths.md
 
 **DO NOT LAUNCH SUB AGENTS WITHOUT APPROVAL**
 

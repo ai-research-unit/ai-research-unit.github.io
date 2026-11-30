@@ -1152,11 +1152,13 @@
      own — the count of independent local data, which is the standard one only because the entropy is not a field,
      and the quantum part of the pressure, which fails determinacy in a stated way at a stated order, the failure
      being the content rather than the defect. The band's slot follows its fluid slot and carries the instance; it
-     is emitted in the six bands that have fluid equations and will be emitted in the others as they acquire them.
+     is emitted in every band that has a fluid slot — twenty-four of them, at the band's own rung where the band is a
+     category and at the sub-rung where the band splits by spin — and each carries its own instance rather than
+     restating the tests.
      The order is the order of the closure: the definition, the state, the bridge that makes it local data, the closure and its
      tests, the departures when the tests fail, and the ledger. **The two articles the section owed, both inputs it names and does not
      derive, are written.** *The Free-Energy Functional at Finite
-     Temperature* is the potential whose stationarity is the state and whose value is the pressure: it turns the
+     Temperature* is the potential whose stationarity is the state and whose value is the grand potential: it turns the
      equation of state from a stipulation into a variation, it makes Euler, Gibbs–Duhem and the Maxwell relations one
      functional's calculus, and it shows the three tests to be its integrability, its consistency and its truncated
      determinacy. *The Chemical Potential Is the Phase's Frequency* identifies $\mu_{\mathrm{chm}}=-\partial_{t'}S
@@ -1216,7 +1218,7 @@
      and the direction of the trace; what it does not supply is a spectrum, and no temperature is derived in this
      subsection. **The subsection also carries the closure's variational principle**, *The Free-Energy Functional at
      Finite Temperature*: the Legendre transform of $\log Z$, whose stationarity is the field equation at $\beta$
-     and whose value is the pressure, so that Euler's relation, Gibbs–Duhem and the Maxwell relations are one
+     and whose value is $\Omega_\beta=-pV_0$, so that Euler's relation, Gibbs–Duhem and the Maxwell relations are one
      functional's calculus and the three tests of the local state are its properties. **The subsection also carries the
      entropy functional**, *Coarse-Graining and the Biquaternion Entropy Functional*: the state space of the informational
      sector, the entropy as a function of the biquaternion norm alone, and monotonicity under coarse-graining, which is the
@@ -1707,7 +1709,12 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      cut, the adiabatic ratio, the derivative cut, the large-$N$ corner and the non-perturbative corner. **The
      corners that expand in a mass, in a velocity or in a ratio of two couplings do not transfer**, because the
      phase has no condensate and one coupling; **the comparison is drawn at the head of the broken phase's own
-     section**, and it is drawn as a difference of parameter kinds rather than as a count. -->
+     section**, and it is drawn as a difference of parameter kinds rather than as a count.
+     **Each corner's worked articles now stand in a category of its own below**: *Biquaternion Universe Primordial
+     Model Tree Level*, *... WKB and Eikonal*, *... Derivative Cut*, *... Mean Field* and *... Strong Field*, three
+     articles each — the action, the field equations and the fluid — with the apparatus and the applications
+     sections empty and each stating why. The overview article of each corner stays here, and is not repeated in
+     the category it opens. -->
 
 <a href="articles_physics/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
 <!-- the band's account of what a case is, and the placement argument every case in the category below rests on.
@@ -1934,13 +1941,29 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- the worked case, and the one that closes the count: one display varied into one equation and
      fifteen Gauss laws, then the condensate's four components read as density and flow, at full
      relativistic quantum status — neither limit taken, which is why the fluid stands here and not in
-     one of the global approximation bands. **No thermal section stands anywhere in the primordial
-     block**: the band's fluid equations close into thermodynamic ones in *From the Fluid Equations to
-     the Thermodynamic Equations*, under *Biquaternion Universe Action*, which states the rung and its
-     three tests once and is not restated. -->
+     one of the global approximation bands. **The thermal slot follows this one in every case below**:
+     the rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic
+     Equations* under *Biquaternion Universe Action*, and each band carries its own instance rather
+     than restating them. -->
 
 <a href="articles_physics/su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity</a>
 <!-- the primordial action read as a fluid, the block's missing hydrodynamics: the four densities are the scalar matrix's eigenvalues and the velocity is its frame's covariant logarithmic derivative $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$, so the kinetic term decouples into the four densities' gradients plus the frame's rotation weighted by $(\rho_{k}-\rho_{l})^{2}$ — the connection reaching the frame and never the densities, and the $\mathrm{U}(1)$ direction invisible to a Hermitian condensate; the vorticity is the fifteen connections' curvature, a fundamental field with its own equation rather than the derived object it was at all eight matter rungs; continuity and Helmholtz covariant with the ordinary versions failing by one and the same term, the connection contracted with the field it transports, and no combination of the fifteen ordinarily conserved because a closed combination would be a central element of a simple algebra; the Gauss law as the constraint in place of an incompressibility, since the fifteen have no mass term; the six heavy vectors as the six frame directions the vacuum's eigenvalue splitting singles out, with mass $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$, the Higgs mechanism read as the frame's inertia against a density difference; $\theta_{4}$ as the flow's helicity, a total derivative absent from the equations -->
+
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply.html">The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply</a>
+<!-- the band's fluid equations closed into thermodynamic ones, and the instance every case above VR inherits. **The
+     four derivatives $\pi_{k}=\partial V/\partial\rho_{k}$ are label potentials and not pressures**, so the
+     potential is a four-component object and becomes a function of one variable only where the labels are equal; the
+     pressure itself is one object, $p=\tfrac12\sum_{k}\dot\varphi_{k}^{2}-V$, which is $-V$ at rest and reaches the
+     stiff end as the roll grows — $w\in[-1,+1]$, the interval the spin-zero rung states. **The trace
+     identity** $\varepsilon-3p=4V-\sum_{k}\dot\varphi_{k}^{2}$ fills the scalar sector alone, since no connection and
+     no Weyl field carries a mass term — which is what makes the trace a scalar thermometer rather than a total.
+     **The article above is the band's own rung**: the closure's three tests are stated once, in *From the Fluid
+     Equations to the Thermodynamic Equations* above, and the instance is written out where the chart is non-degenerate
+     and the gas is exact, at the vacuum, as in [the mean-field fluid](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html).
+     **What the band cannot supply is the temperature itself**: $\rho_{k}$ is an amplitude and not an occupation, so the
+     thermal parameter enters from outside the action. -->
 
 ## Biquaternion Universe Primordial Model Force-Free
 
@@ -2115,7 +2138,490 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      **That statement is worth an article and is not written**, and it belongs here rather than in the band
      above, because it is a property of the value and not of the phase. -->
 
+### The Thermodynamic equations and their solutions
 
+<a href="articles_physics/the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered.html">The Thermodynamics of the Case With No Force: Two Decoupled Baths and a Trace the Coupling Never Entered</a>
+<!-- the closure at $g_{4}=0$, and the split the substitution forces. **Two sectors, two gases**: with the exchange term
+     absent the fifteen connections decouple from the condensate at every amplitude, so the thermal state factorises
+     and the two sectors need not share a temperature — the fluid slot's two fluids become two baths, and that is the
+     whole thermodynamic difference between this case and its parent. **The trace identity is untouched**, since it
+     never contained the coupling: the scalar fills it and the connections do not, at every $g_{4}$. **The equation of
+     state is the parent's read at equal densities**, and the mass $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ is absent for
+     every splitting, so no thermal mass is generated anywhere in the band. The rung and its three tests are stated
+     once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
+
+## Biquaternion Universe Primordial Model Tree Level
+
+<!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases and Approximations* states what the
+     corner deletes; **this category works it out as a functional, as a system of equations and as a fluid**, and the
+     three articles below are that work. **The expansion parameter is $\alpha_{4}/\pi$** — $1.85\%$ at $M_X$ and
+     $0.53\%$ at $M_{P}$ — and it falls as the energy rises because the phase is asymptotically free, which is the one
+     place the above-$M_{\mathrm{VR}}$ reading inverts the below-$M_{\mathrm{VR}}$ one. **Nothing in the display moves**:
+     eleven rows, seven types and fifteen constants are the same before and after, because a loop is not a row. **What
+     the corner removes is four corrections that are not rows** — the running with $b_{0}=\tfrac{26}{3}$, the one-loop
+     potential, the trace anomaly and the zero-point sum — and each is named with the article that carries it. **The
+     apparatus and the applications are empty and each says why**: an apparatus is what a loop needs and this is the
+     loop cut, so the rules are the band's unchanged, and an application needs a width, a running or a bound state,
+     none of which the corner has. **The category holds three articles, and the band's overview article stands one
+     section up**, under *The Particular Cases and Approximations*. -->
+
+### The action
+
+<!-- the expression at its own order, and the two exact statements a template is worth: the spectrum and the vertex
+     ratio. **Nothing is deleted**, so the section's subject is what the corner refuses rather than what it removes. -->
+
+<a href="articles_physics/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html">The Tree-Level Action Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, the Sixteen Tree Masses and the Ratio a Loop Would Spoil</a>
+<!-- **the corner at its own order, and it deletes nothing from the display.** Eleven rows, seven types and fifteen
+     constants before and after, because a loop is not a row; **the article's subject is the silence the census already
+     kept**, and the four corrections it names are the ones that are not rows. **The quadratic part**, with
+     $\Xi=\Xi_{0}+\phi\mathbb 1/\sqrt8$, gives sixteen masses from two numbers — fifteen at $\mu_{\Xi}$ and the trace at
+     $\mu_{\Xi}+4\mu_{s}$ — the $15+1$ split being $\mathrm{U}(4)$'s and not a coincidence. **The vertex ratio**: the
+     quartic is the commutator's square, so $g_{AAAA}=g_{AAA}^{2}$ at tree level and a loop spoils it through the one
+     running coupling, which is this phase's analogue of $g=2$. **The parameter count** $15=1+2+4+8$, with one matched
+     number ($\alpha_{4}(M_X)=0.058$) and fourteen free, eight after the Yukawa tie. **And five refusals**, each a value
+     the action does not carry: no running, no anomaly, no width, no matching beyond the coupling, no vacuum energy and
+     no non-relativistic companion, since $62$ of $78$ degrees of freedom are massless. -->
+
+### The field equation and its solutions
+
+<!-- the variation made once with the coupling restored, and the test of whether the corner is a rewriting or a real
+     system. Three equations, one coupling, and one word that separates this table from the force-free one: the source. -->
+
+<a href="articles_physics/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact</a>
+<!-- **the variation made once, and the test of whether the corner is a rewriting or a real system.** Three variations,
+     three equations and one coupling: **the connection's** is sourced and nonlinear, with fifteen Gauss laws and $15$
+     first-class constraints reducing $2\times15=30$ polarisations; **the scalar's** is the covariant matrix wave equation
+     $D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$, exact on the trace direction, where the identity commutes with every
+     connection and $\Lambda_{4}=\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$; **the fermion's** is sixteen
+     first-order systems with $\mathbb M(\Xi)=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, which vanishes at the vacuum and
+     leaves the phase's fermions massless while the Yukawas are not zero. **The four families** and which are exact:
+     connections at any amplitude, the scalar alone, the fermions in a prescribed $\Xi$, and the coupled system never.
+     **What changes against the force-free case is one word in one column**, the source, and the two tables are printed
+     side by side so the difference can be read down one side of the page. -->
+
+### The quantum apparatus
+
+<!-- to write: none, and the reason is the corner's own definition. **An apparatus is what a loop needs** — propagators,
+     vertices, symmetry factors, a fixing and ghosts — and the tree corner is the loop cut, so the machinery it would
+     print is [the band's](articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html)
+     unchanged: seven vertex types, sixteen propagators, one gauge parameter. **A corner that changes no vertex has no
+     apparatus of its own**, and an article here would be a copy with a footnote. What the corner does change is the
+     value of a loop, and that is the sections above. -->
+
+### The applications
+
+<!-- to write: none, and the two reasons are one. **An application needs a width, a running or a bound state**, and the
+     tree action has none of the three: the sixteen Weyl fields are massless, the coupling is a number, and the cubic
+     $\operatorname{tr}\Xi^{3}$ is set to zero by declaration, so no channel opens. **What the corner offers instead is
+     an error bar**, $\alpha_{4}/\pi$, which is a statement about the approximation and not about the world, and it is
+     stated in [the action article](articles_physics/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html).
+     A section here would be a second statement of the same number. -->
+
+### The fluid's equations and their solutions
+
+<!-- the chart at the vacuum, where the corner is a rewriting and the reading costs nothing: the exchange at full
+     strength, the stratification mass zero for a reason about the state, and four pressures that are two. -->
+
+<a href="articles_physics/the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html">The Tree-Level Fluid Above $M_{\mathrm{VR}}$: Vorticity Without Velocity, Two Pressures and the Exchange That Stays</a>
+<!-- **the polar chart at the vacuum, and the degeneracy that is physical.** The frame degenerates at $\Xi=0$, so the
+     velocity is a gauge artefact and the twelve frame directions carry no physics while the curvature stays the only
+     fluid object with content. **The exchange term $-g_{4}f_{abc}A_{b}X_{c}$ survives at full strength**, so the
+     vorticity transports itself, continuity fails ordinarily, and no combination of the fifteen currents closes,
+     since a closed combination would be a central element of a simple algebra. **The stratification mass**
+     $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ vanishes at the vacuum because the weight does, not because the coupling does, so
+     the six heavy vectors are light above $M_{\mathrm{VR}}$ for a reason about the state. **The Hessian at the origin is
+     two blocks** — three traceless directions in the chart at $\mu_{\Xi}$, the trace at $\mu_{\Xi}+4\mu_{s}$, and the
+     frame's twelve joining the traceless value — so four pressures are two, and the quartics enter no pressure there.
+     **And the four loop corrections are invisible to the chart**: the running, the anomaly, the one-loop potential and
+     the zero-point sum each shift a term the chart already has. -->
+
+
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html">The Tree-Level Thermodynamics Above $M_{\mathrm{VR}}$: A Gas That Is Exact and Four Corrections That Are Not Rows</a>
+<!-- the rung's closure applied at this corner, and the answer is that at the corner's order the state is a free gas.
+     **Tree level means the spectrum's gas and no interaction correction to it**, so the free energy is a sum over the
+     seventy-eight real components and the three tests pass for a reason that carries no dynamics: **determinacy** holds
+     because the occupation is the equilibrium one, **consistency** because Euler's and Gibbs–Duhem's relations are
+     algebraic identities of a sum, and **integrability** because the free energy is a sum of one term per component. **The equation of state is therefore
+     $p=\varepsilon/3$ exactly**, with $g_{*}=74$ thermally weighted against $78$ counted, and the corner adds one
+     parameter — a temperature — and fixes none of the fourteen. **The instance is written once and belongs to two
+     corners**, here and at mean field, and it is [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html);
+     a second article repeating it with a different heading would be the same number twice. **What the corner cannot
+     supply is the interaction correction that would make a test bite**: with no vertex in the thermal sum there is no
+     correction to compute, and a section that produced one would be computing a loop. -->
+
+## Biquaternion Universe Primordial Model WKB and Eikonal
+
+<!-- **Above VR only, and the corner of the adiabatic ratio.** One fast phase and one slow amplitude; **the expansion
+     parameter is the amplitude's second derivative against the phase's squared**, and above $M_{\mathrm{VR}}$ that ratio
+     is the velocity coordinate inverted — for a massive scalar whose only scale is its Compton wavelength
+     $\varepsilon=1/(\gamma\beta)$, so this corner and the scalar non-relativistic band count one number twice. **Two of
+     the corner's three products transfer** — the phase and the amplitude transport — and **the third has no carrier**:
+     the sixteen Weyl fields are massless, so the spin is the helicity and there is no rest frame for the BMT equation.
+     **The eikonal survives as a formula and has no potential to apply to**, because the only background that gives a
+     connection a potential is one that breaks $\mathrm{SU}(4)$ — the restructuring's work, one category down — while a
+     uniform identity background commutes with all fifteen. **The exact island shrinks to the free theory**, since the
+     primordial quartic does not terminate the WKB series. **The apparatus and the applications are empty and each says
+     why**: a phase is an external leg and not a new vertex, and a phase shift needs a potential the phase does not have
+     above its own vacuum. -->
+
+### The action
+
+<!-- the substitution and the two orders it produces, written as one boxed pair: the eikonal equation and the transport,
+     with $\hbar$ restored so that the phase shift is the one the corner quotes. -->
+
+<a href="articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html">The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase</a>
+<!-- **the substitution and the two orders it produces.** One fast phase and one slow amplitude turn the scalar equation
+     into $(\partial S)^{2}=V'(A)/A$ and $\partial\!\cdot\!(A^{2}\partial S)=0$: **the eikonal equation**, whose right
+     side is an effective mass and where the potential therefore enters the phase, and **the transport**, which is
+     current conservation written in the corner's variables. **What the corner is**: a counting of gradient orders and
+     not a momentum limit, so its error is the amplitude's second derivative against the phase's squared. **The gauge
+     sector is exact and empty at once** — exact for a wave along one generator, because $[t_{a},t_{a}]=0$, and empty
+     because a commuting wave has no self-interaction. **And the refusals are stated in place**: no spin product
+     (massless), no potential to apply to (no background breaks $\mathrm{SU}(4)$), no terminating WKB series (quartic). -->
+
+### The field equation and its solutions
+
+<!-- the two equations derived from the field equations rather than substituted into them, with the fermion's reason for
+     not precessing split into two, and the exact island identified as the Cartan's. -->
+
+<a href="articles_physics/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$: Hamilton–Jacobi, the Transport Equation and the Commuting Wave That Is Exact</a>
+<!-- **the corner's equations derived rather than substituted.** The scalar's splits into Hamilton–Jacobi and transport
+     with the $\hbar$ restored, so $\chi=-(2\pi/\hbar v)\int V\,dz$ is a phase shift and the corner's error is the
+     amplitude's $\partial^{2}$ against $(\partial S)^{2}$. **The fermion's** leading order is the massless on-shell
+     condition and its transport is a Wilson line, so the helicity does not precess — **for two reasons, not one**:
+     masslessness removes the rest frame the BMT equation needs, and the cut removes the Pauli operator
+     $\sigma_{\imath\jmath}F_{\imath\jmath}$ that would rotate the spin, so a spin that does not precess is the
+     truncation's statement as much as the corner's. **The connection's** is exact for a wave along a commuting generator
+     and leading order otherwise, so the corner's exact sector is the Cartan's, of dimension three. **And the caustic**
+     is where the two equations fail together, because the phase's error and the transport's are the same order there. -->
+
+### The quantum apparatus
+
+<!-- to write: none. **The corner's apparatus is the tree apparatus with one leg substituted**, since a phase
+     $e^{iS/\hbar}$ is an external wave and not a new vertex: the seven types, the sixteen propagators and the one gauge
+     parameter are [the band's](articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html)
+     and none of them moves. **The one object the corner would add is the semiclassical propagator**, with its Van Vleck
+     determinant, and above $M_{\mathrm{VR}}$ it has no potential to carry, because the only background that gives a
+     connection a potential is the restructuring's, one category down. -->
+
+### The applications
+
+<!-- to write: none, and the absence is a statement about the phase. **The eikonal's application is a phase shift through a
+     potential**, and above $M_{\mathrm{VR}}$ the only potential is the scalar's, which vanishes at the vacuum and is
+     $\mathrm{SU}(4)$-invariant when it does not: a uniform $\Xi\propto\mathbb 1$ commutes with all fifteen, so it exerts
+     no force on a connection. **A massless probe is not deflected by an identity background**, and a deflection needs a
+     background that breaks the group, which is the restructuring's and below $M_{\mathrm{VR}}$. -->
+
+### The fluid's equations and their solutions
+
+<!-- the fluid in the corner's variables and the trade it makes, with the quartic's sound speed and the vorticity left
+     dynamical because the corner only ever made the condensate's flow irrotational. -->
+
+<a href="articles_physics/the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html">The Adiabatic Fluid Above $M_{\mathrm{VR}}$: Potential Flow, One Vorticity and the Sound Speed of the Quartic</a>
+<!-- **the fluid in the corner's variables, and the trade it makes.** The velocity becomes a gradient, $\vec v=\partial S/m$,
+     so the phase's flow is irrotational with $\oint_{\mathcal C}\vec v\!\cdot\!d\vec l=2\pi n/m$; **the material
+     derivative exists and differentiates along the phase's velocity, not the frame's** — the trap the article springs,
+     since the parent's velocity is internal and has no worldline while the corner's is a scalar's gradient. **The sound
+     speed of the quartic** is $c_{s}^{2}=V''(A)=(\mu_{\Xi}+4\mu_{s})+6\Lambda_{4}A^{2}$, the one place the potential's
+     four couplings enter a speed, and the chart's $\tfrac12$ is kept apart from the eigenvalue chart's halving rather
+     than silently chosen. **What does not move**: the fifteen connections keep their vorticity, their transport and the
+     exchange term, so the corner makes the condensate irrotational and leaves the vorticity dynamical. -->
+
+
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy.html">The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$: A Phase That Supplies the Chemical Potential and a Transport That Is Not Entropy</a>
+<!-- the section exists first to keep two words apart and then to state the one place they meet. **"Adiabatic" in this
+     category is slow variation of the phase, not the thermodynamic adiabatic**, and the corpus says so in the corner's
+     own scope line; a thermal section must therefore not read the phase's slowness as entropy conservation. **The two
+     coincide in exactly one regime and the regime is named**: an expansion slow against the relaxation rate, which is a
+     small Knudsen number, and above $M_{\mathrm{VR}}$ that regime exists because $w=\tfrac13$ makes the bulk viscosity
+     vanish and leaves only the shear scale. **What the corner does contribute is the closure's last free parameter**,
+     since the chemical potential is the phase's frequency, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu$,
+     and the eikonal corner is exactly where that frequency is on shell and therefore computable — [the potential's
+     article](articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html)
+     writes the phase that supplies it. **What it cannot do is close the equation of state from the same equation**: the
+     transport equation is the entropy current's conservation and not the entropy's functional form, so the corner
+     supplies one of the closure's two halves. **The test that fails is determinacy**, at the same order the master
+     section says the quantum part of the pressure fails it: a phase is one frequency and a thermal state needs a
+     distribution. -->
+
+## Biquaternion Universe Primordial Model Derivative Cut
+
+<!-- **Above VR only, and the corner that is the band's premise rather than a corner beside the others.** Every one of the
+     eleven rows is dimension four or below, so the number eleven is this cut's result, and so are the seven types —
+     **and the absence of the Pauli term and of the four-fermion term is the cut's statement and not a symmetry's**,
+     which is the difference a reader is most likely to mis-state. **The ceiling is one inequality**,
+     $d_{\mathrm{op}}+d_{\text{coeff}}\le4$, and the ledger is $11=19-1-1-6$; **three kinds of absence look alike and
+     are not** — above the cut, forbidden by the group, declined by the ledger — and the vector mass is the example that
+     passes the dimension count and fails gauge invariance. **The error bar has no value**: the neglected term is
+     $(E/\Lambda)^{2}$ and $\Lambda$ is not a parameter of the phase, so the corner asserts $\Lambda>M_X$ and nothing
+     more, and the two evaluations that exist, $3.6\times10^{-28}$ at $M_{P}$ and $1$ at $M_X$, are quoted with the
+     second excluded. **The apparatus and the applications are empty for one reason each**: the cut removes no vertex at
+     dimension four, so the rules are the band's, and a truncation's only application is an error bar that cannot be
+     evaluated. -->
+
+### The action
+
+<!-- the ceiling written as a ledger: the dimension of each row, the four operators above it, and the three absences
+     separated one from another. -->
+
+<a href="articles_physics/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It and Three Kinds of Absence</a>
+<!-- **the ceiling written as a ledger, and the three absences separated.** $11=19-1-1-6$ is the census's ladder and
+     not a new count: nineteen candidates, one removed as a total derivative ($\theta_{4}$), one by canonical
+     normalisation, six by coefficient declaration. **The article's claim is that three statements of absence look alike
+     and are not**: an operator can be above the cut, forbidden by the group, or declined by the ledger, and the vector
+     mass is the example — operator dimension two, admitted by the count and refused by gauge invariance, a symmetry's
+     absence sitting inside the cut's ceiling and invisible to it. **The four above the ceiling** are named with their
+     dimensions; **the error is $(E/\Lambda)^{2}$ and $\Lambda$ is not a parameter of the phase**, so the two evaluations
+     are quoted and the second excludes itself. -->
+
+### The field equation and its solutions
+
+<!-- what order the ceiling's equations are, and why the order is the content: two second-order systems, one first-order
+     pair, and the tower's upgrade to three and four derivatives as Ostrogradsky's line. -->
+
+<a href="articles_physics/the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add</a>
+<!-- **what order the ceiling's equations are, and why the order is the content.** Two second-order systems and one
+     first-order pair: the connections at order two with two data per component, the scalar at order two, the fermions
+     at order one; **the tower would raise the connections to three** through $\operatorname{tr}F^{3}/\Lambda^{2}$ **and
+     the scalar to four** through $\Xi D^{4}\Xi/\Lambda^{2}$, and a fourth-order equation carries four data, one of them
+     of negative energy. **That is Ostrogradsky's theorem and the article's thesis**: the cut is a stability condition
+     and not only a bookkeeping rule. **The count is redone from the constraint side** — $4\times15\to2\times15=30$,
+     plus $16$ and $32$, $78$ — so that the truncated theory's content matches the band's. -->
+
+### The quantum apparatus
+
+<!-- to write: none. **The cut removes no vertex at dimension four**, so the rules are the band's unchanged; what it
+     removes is a set of operators that would appear as higher-dimension vertices with a $1/\Lambda$ each. **Printing
+     them is the tower's arithmetic and not the apparatus's**, and the one number the section could carry, the error
+     $(E/\Lambda)^{2}$, is [the action article's](articles_physics/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html),
+     with the honest admission that $\Lambda$ is not a parameter of the phase. -->
+
+### The applications
+
+<!-- to write: none, and the reason is the cut's nature. **A truncation's only application is an error bar**, and above
+     $M_{\mathrm{VR}}$ the bar cannot be evaluated: $\Lambda$ is not named by the phase, so the corner can assert
+     $\Lambda>M_X$ and nothing more. **The two evaluations that exist** are [the band's](articles_physics/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html),
+     and repeating them here would make a second statement of the same number. -->
+
+### The fluid's equations and their solutions
+
+<!-- the truncation read in flow variables, where it becomes a statement about the gradient expansion and where the first
+     excluded operator supplies a Korteweg stress the corner's own four do not carry. -->
+
+<a href="articles_physics/the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html">The Truncated Fluid Above $M_{\mathrm{VR}}$: The Second-Order Flow and the Korteweg Stress the Tower Would Add</a>
+<!-- **the truncation read in flow variables, where it becomes a statement about the gradient expansion.** The truncated
+     fluid is second order in the strict sense — two derivatives and no stress built from gradients of the density — and
+     **the first excluded operator supplies exactly such a stress**, the Korteweg term
+     $\sigma_{\imath\jmath}=(\kappa/\Lambda^{2})(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\partial^{2}\rho)$.
+     **Why the two expansions coincide here** is the chart's exactness: $\Xi\mapsto(\rho_{k},U_{\mathrm{frm}})$ is an
+     algebraic reparametrisation, so one gradient of a field is one gradient of a fluid variable, which is why a
+     derivative cut can be read as a statement about a fluid at all. **The attribution is stated honestly**: the
+     Korteweg stress is the tower's two-gradient scalar and not any of the corner's four printed operators, none of
+     which carries a density gradient. -->
+
+
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute.html">The Truncated Thermodynamics Above $M_{\mathrm{VR}}$: An Equation of State That Stops and a Surface Tension the Ledger Declares and Does Not Compute</a>
+<!-- the corner and the closure are the same expansion, and that is the section's one statement. **A thermodynamic equation
+     of state written as a gradient series is a derivative expansion over a mean free path**; the cut is a derivative
+     expansion over $\Lambda$; and in this chart the two coincide, because $\Xi\mapsto(\rho_{k},U_{\mathrm{frm}})$ is an
+     algebraic reparametrisation and one gradient of a field is one gradient of a fluid variable. **So the cut bounds the
+     equation of state's series and nothing else does**, and the bulk equation of state is finite here for a reason a
+     continuum fluid's is not: it is a polynomial that stops. **The Korteweg stress's contribution to the pressure is a
+     divergence and not a bulk term**, so it changes the pressure at a wall and leaves the homogeneous equation of state
+     alone — which is why [the fluid article](articles_physics/the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html)
+     can state the flow without stating a capillary coefficient. **Integrability is the test the cut passes best and a
+     fitted equation of state passes worst**, since a truncated polynomial in the fields is one potential's calculus by
+     construction. **What the section cannot supply is the surface tension's value**: $\kappa$ is a coefficient the ledger
+     declares and does not compute, and a number there would be a new input rather than a solution. -->
+
+## Biquaternion Universe Primordial Model Mean Field
+
+<!-- **Above VR only, and the corner of the large-$N$ coordinate.** $N=4$ because the group is $\mathrm{SU}(4)$, so the
+     expansion parameter is $1/N=25\%$ — worse than colour's $33\%$ — and the lattice's rule is quoted unchanged: a $1/N$
+     corner warns about which terms are leading and never bounds a number. **The identification $N=4$ is the corner's one
+     modelling choice and is named as one.** **The mean field is the zero matrix**, because $V$ is even and
+     $\mu_{\Xi}>0$, so the corner describes a gas of quanta and not a condensate; **the free energy is a function of two
+     invariants**, $u=\operatorname{tr}\bar\Xi^{2}/N$ and $w=(\operatorname{tr}\bar\Xi)^{2}/N^{2}$, so a thermodynamic
+     calculation is two-dimensional and a third invariant is an $O(1/N)$ object; **and only the scalar sector fills the
+     trace**, since no connection and no Weyl field has a mass term. **The apparatus and the applications are empty and
+     each says why**: the corner's apparatus is one saddle and one fluctuation operator, both written in the gap
+     equation, and every application of a mean field is an application of a condensate that does not exist here. -->
+
+### The action
+
+<!-- the effective potential on the two-invariant plane, with the 't Hooft rescaling stated and the four quartics
+     collapsed to three combinations. -->
+
+<a href="articles_physics/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$</a>
+<!-- **what the corner evaluates, and where the simplification actually is.** On the two invariants,
+     $V/N=\mu_{\Xi}u+\mu_{s}w+(\lambda_{1}+\lambda_{2})u^{2}+\lambda_{3}uw+\lambda_{4}w^{2}$: **the four quartics
+     collapse to three combinations, $\lambda_{1}$ and $\lambda_{2}$ become indistinguishable, and sixteen components
+     become two variables.** **The thesis is a negative one** — the mean-field action is the tree action plus one
+     trace-log, and the trace-log is not where the simplification is; the simplification is multi-trace factorisation
+     at leading order. **The 't Hooft rescaling is stated** rather than assumed, since without it $V/N$ is not $O(1)$ in
+     the invariants; **the mean field is the zero matrix** because $V$ is even, and the neglected correction is
+     $1/N=25\%$. -->
+
+### The field equation and its solutions
+
+<!-- the saddle, why its triviality is a symmetry's rather than the approximation's, and the fluctuation operator whose
+     two self-energies are the $15+1$ pattern surviving the correction. -->
+
+<a href="articles_physics/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html">The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$: A Trivial Saddle by Symmetry and Two Self-Energies at Order $1/N$</a>
+<!-- **the saddle, and why its triviality is a symmetry's rather than the approximation's.** $\operatorname{tr}\Xi^{3}$ is
+     dimensionally admissible and declined, so $V(-\Xi)=V(\Xi)$ and $\bar\Xi=0$ is stationary at every order in $1/N$;
+     **a gap equation trivial by symmetry cannot be made non-trivial by a correction**, which is the sharpest difference
+     between this category and a condensate's. **The fluctuations are the content**: the operator about the symmetric
+     saddle is $\mathrm{U}(4)$-invariant, so its self-energy takes two values, one on the traceless block and one on the
+     trace, and the $15+1$ pattern survives the correction. **The fermions at order $1/N$** are massless still, because
+     the mass matrix is linear in the mean field and the mean field is zero. -->
+
+### The quantum apparatus
+
+<!-- to write: none. **The corner's apparatus is one saddle and one fluctuation operator**, and both are written in
+     [the gap equation](articles_physics/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html):
+     the saddle is the origin at every order in $1/N$, and the operator's self-energy takes two values,
+     $\delta m^{2}_{15}$ and $\delta m^{2}_{\mathrm{tr}}$, because $\mathrm{U}(4)$ survives the correction. **What a
+     section here would add is the propagator at the shifted masses**, a two-line substitution into the band's tree
+     propagators and not a structure. -->
+
+### The applications
+
+<!-- to write: none, and the reason is the corner's missing order parameter. **Every application of a mean field is an
+     application of a condensate** — a gap, a Goldstone mode, a vortex, a directional sound speed — and here the mean
+     field is the zero matrix, so there is no condensate to apply. **What survives is thermodynamics**, and it is
+     [the fluid article's](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html):
+     a gas of quanta with $g_{*}=74$ and $w=\tfrac13$, and a trace that only the scalars fill. -->
+
+### The fluid's equations and their solutions
+
+<!-- the gas of quanta, the two-invariant state space, the trace identity and the scale at which the uniform description
+     stops being right. -->
+
+<a href="articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html">The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill</a>
+<!-- **the fluid the corner supports, and it is a gas.** The trace identity $\varepsilon-3p=4V-\sum\dot\varphi^{2}$ is
+     exact for the scalar sector and zero for the fifteen massless connections and the sixteen Weyl fields, so **the
+     trace is a scalar sector's thermometer**: zero at the vacuum, zero for a bath of quanta, non-zero for a coherent
+     mode. **The equation of state is $p=\varepsilon/3$ with $g_{*}=30+16+\tfrac78\cdot32=74$**, and the $78$ against the
+     $74$ is the difference between counting components and weighting them thermally. **The state space is the
+     two-invariant plane, a surface and not a curve**, and what collapses it to a curve is the distribution and not the
+     theory. **And the length** $\ell=1/\sqrt{\mu_{\Xi}}\approx5.0\times10^{-21}\ \mathrm{m}$ is where uniformity fails —
+     an illustration of a formula, since the corpus has no value for $\mu_{\Xi}$. -->
+
+
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-mean-field-thermodynamics-above-m-c-two-densities-one-surface-and-a-determinacy-that-fails-at-one-quarter.html">The Mean-Field Thermodynamics Above $M_{\mathrm{VR}}$: Two Densities, One Surface and a Determinacy That Fails at One Quarter</a>
+<!-- the corner whose object is already a thermodynamic potential, and the section's content is what the two invariants
+     are as densities. **$u$ and $w$ are two volume densities**, so the closure carries two conjugate potentials and a
+     bulk equation of state that is a surface rather than a curve until a distribution collapses it; **[the free
+     energy](articles_physics/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) is
+     the potential whose stationarity is the state and whose value is $\Omega=-pV$**, which is the master section's
+     requirement satisfied rather than assumed. **The three tests at this corner**: consistency holds to the order kept
+     because $V/N$ is one function of two variables, so Euler, Gibbs–Duhem and Maxwell are its calculus; integrability
+     holds by construction for the same reason; **determinacy fails at $1/N=25\%$ and fails in a stated way**, which is
+     the corpus's rule that a large-$N$ corner names which terms lead and never bounds a number. **The instance is
+     written** — [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html),
+     with $g_{*}=74$, $w=\tfrac13$ and the trace that only the scalars fill — and the section links it instead of
+     repeating it. -->
+
+## Biquaternion Universe Primordial Model Strong Field
+
+<!-- **Above VR only, and the corner of the non-perturbative coordinate — empty, and honest about it.** Three ingredients a
+     non-perturbative corner needs and none of them present: a coupling that grows ($\alpha_{4}$ falls,
+     $b_{0}=\tfrac{26}{3}>0$), a condensate, and a confining group. **The winding sectors exist**,
+     $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, and the tunnelling between them does not: $e^{-2\pi/\alpha_{4}}$ is
+     $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$, and the prefactor $(2\pi/\alpha_{4})^{8}$ lifts
+     those to $1.7\times10^{-31}$ and $1.8\times10^{-145}$. **The angle is removable twice**, by the census as a total
+     derivative and by a chiral rotation of massless fermions, so the phase has no $CP$ violation at all rather than a
+     suppressed one. **The three articles are the weight, the equation that saturates it and the fluid that can be made
+     of it** — a quantised helicity and nothing else. **The apparatus and the applications are empty and each says
+     why**: an apparatus needs the running at $1/\rho$ and a vertex with sixteen legs, neither of which exists at
+     dimension four, and an application would be a confinement, a condensate, an $\eta'$ or a soliton, none of which the
+     corner supplies. -->
+
+### The action
+
+<!-- the Euclidean action, its bound, the weight with its prefactor, the sixteen moduli and the angle that rotates away. -->
+
+<a href="articles_physics/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">The Strong-Field Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away</a>
+<!-- **the Euclidean sector, its weight and its moduli.** $S_{E}\ge(2\pi/\alpha_{4})|n|$ with equality on (anti-)self-dual
+     fields; **the weight** $e^{-2\pi/\alpha_{4}}$ is $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$,
+     and the prefactor $(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ and $4.4\times10^{20}$, so the contribution is
+     $1.7\times10^{-31}$ and $1.8\times10^{-145}$ — **the corner's quoted range is the exponential's, and the article
+     says so**. **Sixteen moduli** split $4+1+11$, the eleven orientations being $4N-8=8$ embeddings plus the
+     instanton's own three rotations, which is the count a reader who stops at the coset gets wrong. **$\theta_{4}$
+     rotates away twice**: the census removes it as a total derivative, and a chiral rotation of the sixteen massless
+     Weyl fields removes it again. -->
+
+### The field equation and its solutions
+
+<!-- the first-order equation whose solutions saturate the bound, the BPST transcription, and the boundary where the
+     transcription stops being a derivation. -->
+
+<a href="articles_physics/the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates</a>
+<!-- **the equation whose solutions saturate the bound, transcribed and then bounded.** $F=\pm\tilde F$ implies the
+     second-order equation by the Bianchi identity; **the BPST configuration sits in an $\mathrm{SU}(2)$ subgroup** and
+     reaches the fifteen through it, with $S_{E}=8\pi^{2}/g_{4}^{2}$ and sixteen zero modes — and no vertex with sixteen
+     legs at dimension four, so the configuration is not reachable perturbatively. **The negative thesis is the boundary
+     of the transcription**: the biquaternion norm has rank two, so there is no algebra-invariant cubic form and no
+     winding number inside the algebra, and the topological charge needs the fundamental trace of $\mathrm{SU}(4)$.
+     **So the sector is imported and the article says exactly which step is imported** — and the moduli are not a
+     condensate, since a sum over sectors is not a background. -->
+
+### The quantum apparatus
+
+<!-- to write: none, and the reason is a measure and a missing vertex. **A gas of instantons is a sum over sectors whose
+     measure is $\int d\rho/\rho^{5}$ with the running coupling at $1/\rho$**, so an apparatus would need the running,
+     which is the loop cut's and is refused here. **The other reason is dimensional**: there is no vertex with sixteen
+     legs at dimension four, so there is no diagram to draw. What the corpus does state is the diluteness parameter, and
+     it is [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). -->
+
+### The applications
+
+<!-- to write: none, and the absence is the sector's own refusal. **An application would be a confinement, a chiral
+     condensate, an $\eta'$ mass or a soliton**, and the corner supplies none: the coupling falls, the vacuum is
+     $\Xi=0$, and the algebra cannot write the winding number without the fundamental trace. **What the sector contributes
+     is a weight and a helicity**, both computed and neither an observable above $M_{\mathrm{VR}}$, because there is
+     nothing to scatter. -->
+
+### The fluid's equations and their solutions
+
+<!-- the one variable the sector offers, quantised, and the four absences that follow from it; the trace that stays zero,
+     and the gas whose energy the corpus does not compute. -->
+
+<a href="articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity and a Trace That Stays Zero</a>
+<!-- **what a fluid can be made of the sector, and the answer is one variable.** Self-duality makes $B=E$ in the
+     self-dual frame, so the vorticity equals its dual and the configuration is maximally helical; the Chern–Simons
+     integral takes values in $8\pi^{2}\mathbb{Z}$, so **the helicity is quantised and a variable with integer values
+     supports a counting law and no flow**. **The absences follow**: no velocity because $\Xi=0$ leaves no frame, no
+     density because there is no condensate, no stratification because all labels are equal, no pressure because
+     $p=\partial V/\partial\rho_{k}$ needs a label. **The trace stays zero** because a self-dual field's stress vanishes
+     identically, a statement about the solution and not about the ensemble; **and the gas is dilute**, with parameter
+     $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}$ equal to $1.7\times10^{-31}$ at $M_X$. -->
+
+
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">The Strong-Field Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative</a>
+<!-- the sector writes an energy and no pressure, and the section exists to say why that is not the vacuum-energy answer.
+     **Each unit's stress vanishes identically**, because a self-dual field's energy–momentum tensor is zero pointwise
+     and not only in the trace, so at leading order in diluteness the gas has $\varepsilon\neq0$ and $p=0$ — **a dust of
+     units, $w=0$, and not the $w=-1$ a $\theta$-vacuum reading would give**; the difference between the two is the
+     section's whole content and a reader who assumes the second will get the sign of the pressure wrong. **The pressure
+     would have to come from the moduli measure's dependence on the box**, which is the apparatus this category refuses,
+     so the corner states the leading order and stops. **No $\theta$-dependent equation of state exists either**, since
+     the angle rotates away twice — by the census as a total derivative and by a chiral rotation of massless fermions.
+     **And there is no bath to thermalise against**: the density is $1.7\times10^{-31}$ at $M_X$, and the phase above
+     $M_{\mathrm{VR}}$ supplies no reservoir whose temperature the gas could take. The zero trace is
+     [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html),
+     and this section is the thermodynamic reading of the same sentence. -->
 
 ## Biquaternion Universe Vacuum Restructuring (VR)
 
@@ -2793,6 +3299,16 @@ and the tower above dimension four, which changes the value of the action and no
      reading exists once, in *Biquaternion Universe Primordial Model Relativistic Quantum Theory*, and
      no article descends it to $\mathrm{SU}(3)$ yet. -->
 
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">The Strong Sector's Thermodynamics: A Condensate Without a Chart and a Closure That Waits on the Fluid</a>
+<!-- the article above, and it stands behind the fluid slot's own absence. **A closure needs a density and a pressure**, and this
+     band's density would be the chiral condensate's — which the case does not supply, because the fluid reading is
+     written once above VR and is not descended to $\mathrm{SU}(3)$. **So the thermal slot has the fluid's reason for its
+     emptiness and the article adds none of its own**: what a condensed sector would give, a number density and a pressure with a
+     baryon chemical potential, is named and not computed. The rung and its three tests are stated once, in *From the
+     Fluid Equations to the Thermodynamic Equations* above. -->
+
 ## Biquaternion Universe Electroweak Force: Particular Cases
 
 <!-- the electroweak sector's worked articles, gathered out of the carrier census one category above: the
@@ -2901,6 +3417,13 @@ and the tower above dimension four, which changes the value of the action and no
      *Biquaternion Universe Primordial Model Relativistic Quantum Theory*, and no article descends it
      to $\mathrm{SU}(2)\times\mathrm{U}(1)$. -->
 
+### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html">The Electroweak Sector's Thermodynamics: A Condensate Without a Chart and the Pair the Sector Does Not Write</a>
+<!-- the article above, and its reason is the fluid slot's and not a second one. **This case has a condensate** — the
+     scalar's expectation — **but not a fluid chart**: the density would be that expectation's modulus and the pressure
+     a function of it, and no article writes the pair. **The closure therefore waits on the fluid and not on the thermal
+     side**, since the three tests are the master section's and are not restated per band. -->
 
 ## Biquaternion Universe Force-Free
 
@@ -3015,7 +3538,17 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/the-spin-one-fluid.html">The Spin-One Fluid</a>
 <!-- the Proca polar word read as fluid data: the two branches and the exact 4-for-4 count, the timelike branch alone being a flow, the potential as the current $A_\mu=ru_\mu$ with $r=\sqrt{-A^{2}}$ so that the density is the field's own norm and the sign $\varepsilon$ is a branch label and not a derived function, unlike the spinor case; the Lorenz condition as the continuity equation outright and the polar article's denial read as a denial of the pair and not of the single equation; the Euler equation $a_\mu=-\nabla_\mu\ln r-E_\mu/r$ checked to zero in four components, with the gradient force the pressure force of a stiff fluid $p=\epsilon=\tfrac12m^{2}r^{2}$ read off $\mathrm{d}p/(\epsilon+p)=\mathrm{d}\ln r$ and confirmed by projecting the mass term of the stress, and the field strength the only non-gradient force in any of the three field fluids; geodesic iff $E_\mu=-\nabla_\mu r$ and irrotational flows geodesic by the two-line $u=\partial\phi$ argument; the decomposition $F=\mathrm{d}r\wedge u+r\omega$ checked to zero in sixteen slots, so that the vorticity is what is left of the field strength when the density gradient is subtracted, the baroclinic torque absent because the pressure is barotropic and the generator being $E/r$ instead; $\omega\wedge\omega=0$ for every unit timelike flow against $\det F=0.3176$ generically, so the vorticity can never reach a rank the field strength reaches; the two polar equations read as a density equation with the rapidity gradient as its source and a conservation law $\partial_\mu(r^{2}\partial^\mu\theta)=0$ whose current is not the number current, hence no guidance and no quantum potential; the stress as a stiff perfect-fluid mass term plus a traceless anisotropic field-strength part the four parameters cannot carry, the word under-describing its field where the Dirac word over-describes its fluid; the table of the three fluids by word, density, velocity, force, vorticity, spin, equation of state and degenerate set; and the lightlike set as a hypersurface rather than a nodal set, the plane wave's rigid geodesic flow closing the Euler equation against its own word and reading a density and not a motion; twelve properties listed; and the correspondence set against the other two: the forward arrow exact and total, the reverse arrow defined on the whole fluid state space and not on a class, closure being $\partial_\nu F^{\nu\mu}=m^{2}ru^{\mu}$ — Maxwell with the fluid's own current as source, the London response of a charged fluid — so that the three fields pick the three ways a medium exceeds a dust, Korteweg for the scalar, London for the Proca, Cosserat for the spinor, with the pair one scalar and one vector and the counts $2,4,8$; the continuity equation forced by the mass and evaporating at $m=0$; and the quantum content a shear energy rather than a guidance term, the home being the quantum fluid-physics plasma and not Bohmian mechanics. -->
 
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-spin-one-fluid-thermodynamics-stiffness-as-a-closed-form-and-the-one-parameter-a-thermal-state-carries.html">The Spin-One Fluid's Thermodynamics: Stiffness as a Closed Form and the One Parameter a Thermal State Carries</a>
+<!-- the closure at the band whose equation of state is algebraic. **The stiff relation** $\epsilon=p=\tfrac12m^{2}r^{2}$
+     is the one case in the block where the equation of state is a closed form rather than a functional, so
+     integrability holds in one line and consistency in two: the pressure is a function of the density alone and the
+     Gibbs relation is its derivative. **Determinacy holds exactly**, because the fluid's data are the field's own norm
+     and its phase and nothing else, and the sound speed is $c$ — a barotropic fluid whose pressure equals its energy
+     density. **The one datum the band does not supply is a chemical potential independent of the mass**: the only
+     scale in the action is $m$, so a thermal state carries one parameter and it is the mass shell. The rung and its
+     three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 #### Neighbouring objects
 
@@ -3106,7 +3639,17 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/the-spin-half-energy-momentum-tensor.html">The Spin-Half Energy-Momentum Tensor</a>
 <!-- the stress of the Dirac field and the antisymmetric part that carries the spin; the count sixteen, ten and six against the element's eight and its four usable slots, and why the count is not a defeat, the antisymmetric part being the divergence of the spin tensor and carrying no charge; the spin tensor's twenty-four components cut to twelve by the Frenkel condition and to three at an event, one Hermitian element with a vanishing scalar slot; the pair of conservation laws, the spin current's divergence read off the rotor's own equation with a torque that vanishes when the connection turns about the spin; the Gordon spin term as a bound current distinguished from the vorticity; and the Frenkel condition as the vanishing of the scalar part. -->
 
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge.html">The Spin-Half Fluid's Thermodynamics: A Spin Potential Named and an Antisymmetric Stress That Carries No Charge</a>
+<!-- the closure for the band whose stress carries an antisymmetric part. **The spin's slot needs a spin potential**, the
+     $\mu_{\mathrm{spn}}$ the corpus's spin-fluid articles define and no band of this block computes, so the band names it as uncomputed rather than computing it.
+     **What the antisymmetric part does not do is the section's content**: it is the divergence of the spin tensor and
+     carries no charge, so it enters no Euler or Gibbs–Duhem relation and the thermal state is blind to it at leading
+     order. **Integrability is the test that would fail first**, since a spin-dependent equation of state is one
+     potential per proper volume only when the spin potential is a derivative of that potential, which this action does
+     not make it. The rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic
+     Equations* above. -->
 
 #### Neighbouring objects
 
@@ -3185,7 +3728,15 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/the-nodal-set-and-quantized-circulation.html">The Nodal Set and Quantized Circulation</a>
 <!-- the nodal set as the zero-divisor cone, where the phase is undefined and the flow is no longer irrotational; what the winding of the phase around a nodal line carries, and whether a circulation is quantized; the algebra rather than the phase as the carrier of the charge; closes open question 2 of the scalar polar form; and the scalar exception, that the identification of the nodal set with the chart's boundary does not survive to the spinor case. -->
 
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html">The Spin-Zero Fluid's Thermodynamics: A Pressure That Is Not a Function of the Density and the Trace One Field Fills</a>
+<!-- the closure for the scalar, and the test it fails. **The equation of state is not algebraic**: $Q_{\mathrm{qnt}}$
+     carries the first two derivatives of $\ln\rho_{\mathrm{num}}$ and the quantum stress is anisotropic, so the
+     pressure is not a function of the density, and integrability — one potential per proper volume — is met only after
+     the quantum potential is folded into the potential. **The trace identity is exact here and is the only one of the
+     three fluids' that a single field fills.** The rung and its three tests are stated once, in *From the Fluid
+     Equations to the Thermodynamic Equations* above. -->
 
 #### Neighbouring objects
 
@@ -3425,13 +3976,15 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/the-charged-spin-one-fluid.html">The Charged Spin-One Fluid: Three Currents and a Compressibility</a>
 <!-- the covariant Proca equation read as a self-acting compressible medium, the case where the coupling changes most because the free fluid *was* its field: the carrier doubles to the eight-parameter word and the free word is its real slice $\theta_{\mathrm{pha}}\in\{0,\pi\}$ with the rotor trivial; the domain shrinks from the lightlike wall to $r=0$, so the free article's hypersurface of failure becomes an ordinary origin; the density is not the field's norm, since $\tilde A\tilde A^{\natural}=r^{2}e^{2i\theta_{\mathrm{pha}}}$ is complex and the mass term's invariant $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})$ is $r^{2}$ only where the rotor is trivial, checked to machine precision, so $r$ is an amplitude and not a density; three currents where the free article had one — the response $m^{2}\tilde A$, the direction $\tilde A/r$ and the conserved charge bilinear that vanishes on the real slice; the Lorenz condition no longer continuity but a constraint, the ordinary divergence fixed on it by the identity $\mathrm{Sc}(\tilde\nabla^{\natural}\tilde A)=-\frac{2\pi\,iϙ}{h}r^{2}e^{2i\theta_{\mathrm{pha}}}$, with real part $\frac{2\pi\,ϙ}{h}r^{2}\sin2\theta_{\mathrm{pha}}$ and imaginary part $-\frac{2\pi\,ϙ}{h}r^{2}\cos2\theta_{\mathrm{pha}}$, so the free incompressibility was the mass's gift and the charged fluid's expansion is its amplitude; the stiff equation of state surviving as a formula on the $F=0$ sector and dying as a law; the field's own stress inside the fluid's stress, with the self-interaction term in the covariant field strength; and the massless limit keeping the current and losing the constraint, which locates the free article's "the photon has no fluid" at the constraint and not at the spin. -->
 
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
 
-<!-- the band's fluid equations closed into thermodynamic ones: the local thermal state, its equation of
-     state, the entropy current and the departures from equilibrium, with the band's own count of independent data.
-     Empty until the band's fluid equations are read thermally; the rung and its three tests are stated once, in
-     *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion Universe Action*, and are not
-     restated here. -->
+<a href="articles_physics/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html">The Free Spin-One Thermodynamics: Occupations From the Mode Expansion and the Third Polarisation the Density Is</a>
+<!-- the closure at the rung where the fluid is quantum from the start. **The mode expansion supplies the occupations**,
+     so the thermal state is a density operator on the Fock space of the band's polarisations and the equation of state
+     is read off the dispersion rather than stipulated — the advantage this band has over the two approximation bands
+     it borders. **The mass is the only scale**, so the state carries one parameter, and the gas is not stiff at any
+     temperature: $w=\tfrac13$ at high $T$, $w\to0$ at low $T$, and $w=1$ belongs to the single coherent mode. The rung and its three tests are stated
+     once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 #### Neighbouring objects
 
@@ -3588,13 +4141,16 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not.html">The Charged Spin-Half Fluid: Charge Couples to the Lorentz Force, Spin Does Not</a>
 <!-- the coupled Dirac equation in polar variables read as a Cosserat medium in a background: the connection is central per component, so by type it reaches the phase and boost brackets and can reach neither the scale bracket nor the rotor bracket, which is the article's proof and not a case check; the density and the spin direction are therefore untouched, the velocity is the kinetic one named by the covariant wavevector $\tilde K_{\Phi,\mathrm{gco}}=ik_m\tilde U_{\Psi,\mathrm b}^{-2}$ with $\tilde K_\Phi=\tilde K_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi\frac{2\pi}{h}$, and $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ for every field, the normalisation being kinematical where the scalar one is dynamical; the vorticity is the frame's logarithmic derivative and contains no connection, its proper part rank two for every solution, the singular values $0.19442,0.19442,0,0$ against $0.20582,0.20582,0.02742,0.02742$ for the raw derivative, so $ϙF/m$ is not transferable and the sum is a two-form of a different kind; the loop invariant a Lorentz transformation times a phase, an element of $\mathbb{C}^{\ast}\times SL(2,\mathbb{C})$, the frozen-frame sector's circulation becoming that phase; the Gordon split surviving with a charge-blind bound current; the coupling adding a force and no torque, the Larmor precession second order through the frame's transport rather than a rotor term, $g=2$ being where the composition is carried out; and the three open items of the free article surviving the coupling, the reason stated as a fact of type, the missing closure living in the bracket the connection cannot reach. -->
 
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
 
-<!-- the band's fluid equations closed into thermodynamic ones: the local thermal state, its equation of
-     state, the entropy current and the departures from equilibrium, with the band's own count of independent data.
-     Empty until the band's fluid equations are read thermally; the rung and its three tests are stated once, in
-     *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion Universe Action*, and are not
-     restated here. -->
+<a href="articles_physics/the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html">The Free Spin-Half Thermodynamics: Fermi–Dirac Saturation and the Two Parameters a Degenerate Gas Needs</a>
+<!-- the closure for the band whose occupations are bounded. **Fermi–Dirac rather than Gibbs** is the one structural
+     difference from the scalar's slot: the occupation saturates, so the gas has a pressure at zero temperature — the
+     degeneracy pressure, $p\propto n^{5/3}$ non-relativistically and $n^{4/3}$ ultrarelativistically — and at finite
+     temperature the equation of state is a surface $p(\varepsilon,n)$ and not the curve a classical gas has. **The
+     spin potential is again the uncomputed datum**, for the neighbouring Proca band's reason — the antisymmetric part
+     of the stress carries no charge — and the trace is filled by the mass term alone. The rung and its three tests are stated
+     once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 #### Neighbouring objects
 
@@ -3736,13 +4292,15 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html">The Quantum Stress Tensor of the Biquaternion Scalar Field</a>
 <!-- the energy density, the stress and the flux in one element $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$; the count, ten components against eight and four usable slots; the quantum potential as its divergence; imported from the stress-energy and Noether articles rather than re-derived; and the pointer to the spinor case, where the antisymmetric part is a total divergence and the spin needs another element. -->
 
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
 
-<!-- the band's fluid equations closed into thermodynamic ones: the local thermal state, its equation of
-     state, the entropy current and the departures from equilibrium, with the band's own count of independent data.
-     Empty until the band's fluid equations are read thermally; the rung and its three tests are stated once, in
-     *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion Universe Action*, and are not
-     restated here. -->
+<a href="articles_physics/the-free-scalar-thermodynamics-bose-enhancement-one-potential-and-a-trace-that-measures-coherence.html">The Free Scalar Thermodynamics: Bose Enhancement, One Potential and a Trace That Measures Coherence</a>
+<!-- the closure for the scalar, and the band where the third test is the interesting one. **Bose enhancement leaves the
+     pressure a function of the density and the temperature through one potential**, so integrability holds exactly for
+     a Gibbs state and fails for any truncated occupation the mode expansion would fit. **The trace identity**
+     $\varepsilon-3p=4V-\dot\varphi^{2}$ is exact here, vanishes at the vacuum and for a bath of quanta, and is
+     non-zero for a coherent mode — which is the statement that the scalar's trace measures coherence. The rung and its
+     three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 ### Focus on informational aspects
 
@@ -3833,6 +4391,15 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-non-relativistic-spin-one-thermodynamics-a-fluid-that-is-not-written-and-the-counting-that-would-follow-it.html">The Non-Relativistic Spin-One Thermodynamics: A Fluid That Is Not Written and the Counting That Would Follow It</a>
+<!-- the article above, and it stands because the fluid slot above it is empty. **A non-relativistic spin-one fluid would need a density
+     and a velocity from this band's action**, and the band writes neither: its content is the state space and the
+     condensate functional, not a hydrodynamics. **The thermal slot inherits the fluid's absence and the article adds no reason of
+     its own**; the rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic
+     Equations* above. -->
+
 ### Spin 1/2
 
 #### The content
@@ -3912,6 +4479,14 @@ and the tower above dimension four, which changes the value of the action and no
 <!-- the number and its two inputs, the pair of positions and the pair of tangents, and the orientation the definition needs; the three operations fixed from the corpus's own definitions, inversion as the anti-automorphism $\tilde Q\mapsto\tilde Q^{\natural}$ giving $\vec r\mapsto-\vec r$, the reversal of one component, and charge conjugation acting on the internal factor alone; the table of signs, invariant under proper rotations and odd under every improper one, symmetric under exchange; the Hopf-link value $-1.000000$ and the three sign changes measured to six places, together with the unlinked configuration that returns zero and the reason it does; the consequences, that $CP$ invariance forces the unlink, that the charge is quantised and protected by deformation invariance, and that the two $CP$-odd objects of the corpus, the linking number and the theta angle, are the discrete and the continuous member of one pair; and the ledger, the algebra supplying the two discrete operations and importing the integrality and the deformation invariance of the integral. -->
 
 #### The fluid's equations and their solutions
+
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html">The Non-Relativistic Spin-Half Thermodynamics: The Pauli Gas the Band Does Not Write and the Limit That Would Produce It</a>
+<!-- the article above, and its reason is the fluid slot's. **The band's fluid equations are not written**, so there is no
+     density and no pressure to close; what the band does have is a spinor whose non-relativistic limit is the Pauli
+     field, and a thermal reading of it is the fermionic gas the relativistic quantum band above already states. **The
+     rung and its three tests are stated once**, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 ### Spin 0
 #### The content
@@ -4033,13 +4608,16 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/charged-schrodinger-fluid-equations-from-the-polar-action.html">The Charged Schrödinger Fluid from the Polar Action: The Connection Shifts the Potential and Not the Continuity</a>
 <!-- the coupled polar action varied; the connection as a central imaginary addition that joins the phase's bracket and no other, so continuity survives with the mechanical momentum as the velocity and Madelung's quantum potential is charge-blind; the vorticity as an identity of the chart rather than of the equation, $\vec\omega=\varkappa\vec B/m$ because the curl of a gradient vanishes; the quadratic term in $A$ as the interaction and the reason the stress is gauge-invariant; the chart's redundant direction as the phase, whose conjugate momentum is the charge; the four vanishing momenta unchanged -->
 
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
 
-<!-- the band's fluid equations closed into thermodynamic ones: the local thermal state, its equation of
-     state, the entropy current and the departures from equilibrium, with the band's own count of independent data.
-     Empty until the band's fluid equations are read thermally; the rung and its three tests are stated once, in
-     *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion Universe Action*, and are not
-     restated here. -->
+<a href="articles_physics/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits.html">The Non-Relativistic Scalar's Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits</a>
+<!-- the closure for the band's scalar, and the one place the non-relativistic limit simplifies the first two tests.
+     **The ordering is stated rather than assumed**: the band takes its limit before the thermal average, so the
+     equation of state it closes is the limit's and not the quantum one's. **Where the quantum potential is dropped the
+     pressure becomes a power of the density**, integrability is a one-line check and determinacy holds to the order
+     kept; where $Q_{\mathrm{qnt}}$ is kept the pressure is again not a function of the density and the third test fails
+     exactly as it does one category up. The rung and its three tests are stated once, in *From the Fluid Equations to
+     the Thermodynamic Equations* above. -->
 
 #### Neighbouring objects
 
@@ -4169,6 +4747,15 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-classical-spin-one-thermodynamics-a-stress-without-a-state.html">The Classical Spin-One Thermodynamics: A Stress Without a State</a>
+<!-- the article above, and it stands because the fluid slot above it is empty. **A classical spin-one fluid is the Proca fluid of the
+     free bands one category up** — a density, a flow and a stiff equation of state — and this band does not descend
+     it. **The thermal slot has two reasons and states both**: there is no fluid to close, and a classical field has a
+     stress without a state, so a temperature would have to be added from outside the band. The rung and its three
+     tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
+
 ### Spin 1/2 origin: effects and non-quantum limits
 
 #### The content
@@ -4204,6 +4791,15 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html">The Classical Spin-Half Thermodynamics: The Magnetic Moment and the Thermal Circle That Is Not This Band's</a>
+<!-- the article above, and its reason is sharper than in the neighbouring spins. **A classical spinor has no occupation
+     numbers**, so a thermal state would be a distribution over field configurations, and the corpus's closure is
+     written for a state on a Hilbert space rather than for a functional measure. **The band's fluid slot is empty as
+     well**, so the article records the wait and does not pre-empt it. The rung and its three tests are stated once, in
+     *From the Fluid Equations to the Thermodynamic Equations* above. -->
+
 ### Spin 0 origin: effects and non-quantum limits
 
 #### The content
@@ -4238,6 +4834,15 @@ and the tower above dimension four, which changes the value of the action and no
 <!-- the centre as the scalar's value space; the classical action and the field equation; plane waves and the range of the field; the static central solution; the field energy and the stress–energy; the test particle and the reduction to the central-force problem; why there is no intrinsic magnetism. -->
 
 #### The fluid's equations and their solutions
+
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html">The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum</a>
+<!-- the article above, for a reason this band alone can state cleanly. **Its scalar is the classical Klein–Gordon field**,
+     whose fluid is the spin-zero fluid one category up and whose thermal state is the Bose gas the relativistic
+     quantum band states; **what is missing is not the closure but the band's own instance**, since a classical field
+     has a stress and no state, so a temperature would have to be added. The rung and its three tests are stated once,
+     in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 ### Focus on informational aspects
 
@@ -4293,6 +4898,16 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The fluid's equations and their solutions
 
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation.html">The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation</a>
+<!-- the article above, and the band's position is the reason. **This is the corpus's deepest approximation** — non
+     relativistic and non quantum — so the field is classical, the flow is Galilean and the fluid slot above it is
+     empty. **A thermodynamics here would be the classical hydrodynamic limit the Action band already closes**, and the
+     one thing the band adds, the Galilean law of velocity addition, is kinematic and enters no Gibbs relation — more sharply, it is the additive limit of
+     the composition by which the corpus's thermal rapidity is defined, so $\Theta=\beta\lvert\vec h_\Psi\rvert$ degenerates here into a unit. The
+     rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
+
 ### Effects with intrinsic magnetism (spin 1/2 origin)
 
 #### The content
@@ -4315,6 +4930,15 @@ and the tower above dimension four, which changes the value of the action and no
 <!-- the gyromagnetic factor; the convective theorem and why it gives $g=1$; why convection does not give $g=2$; the algebraic factor two; consistency checks; the measured value and the anomaly. -->
 
 #### The fluid's equations and their solutions
+
+#### The Thermodynamic equations and their solutions
+
+<a href="articles_physics/the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns.html">The Galilean Spin-Half Thermodynamics: The Intrinsic Moment and the Only Thermal Law the Band Owns</a>
+<!-- the article above, and this is the corpus's only band where the spin slots are the content. **A non-relativistic non-quantum
+     spinor is a classical magnetic-moment density**, and its thermal reading is the Curie problem the corpus treats in
+     *Curie's Law for the Bloch Radius*, which belongs to the thermal circle's band and not to this one. **The fluid
+     slot above is empty**, so the closure waits on it. The rung and its three tests are stated once, in *From the
+     Fluid Equations to the Thermodynamic Equations* above. -->
 
 ### Effects without intrinsic magnetism (spin 0 origin)
 
@@ -4374,12 +4998,13 @@ and the tower above dimension four, which changes the value of the action and no
 
 <a href="articles_physics/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map.html">Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map</a>
 <!-- the one physical case in which the nonlinear reverse map is written down and measured: the order parameter, its Madelung pair with the contact pressure $p_{\mathrm{th}}=\tfrac12g\rho_{\mathrm{num}}^{2}$ and $g=\frac{h^{2}}{\pi}a_{\mathrm{sc}}/m$; the exact solutions, the uniform state with $\mu_{\mathrm{chm}}=g\rho_0$, the sound speed $\sqrt{g\rho_0/m}$, the healing length $\frac{h}{2\pi \sqrt2\,mc_{\mathrm{s}}}$, the Thomas–Fermi radius and the bright soliton whose amplitude and width are both fixed by $\mu_{\mathrm{chm}}$; the linear Schrödinger equation as the $g=0$ limit, in which the fluid's pressure also vanishes; the direction as the order parameter to the fluid, with the two-fluid model of helium as the historical case and the same $h/m$; and the reading's denial restated, the sharing being of formulas and not of objects, with the healing length as the formula where the two part company. -->
-#### The fluid's thermodynamic equations and their solutions
+#### The Thermodynamic equations and their solutions
 
+<a href="articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert</a>
 <!-- the band's fluid equations closed into thermodynamic ones: for an ordinary fluid the closure is one of the
      equations, and this band states it in its fluid slot — *The Equation of State and the Barotropic Condition* and
-     *Viscosity and the Rayleigh Dissipation Function* — so the rung is empty of new articles and names the two that
-     already carry it. What the band does not have is a state: it has a density and an action, not a density operator,
+     *Viscosity and the Rayleigh Dissipation Function* — so the article names the two that already carry it and states the
+     identification. What the band does not have is a state: it has a density and an action, not a density operator,
      and the thermal parameter that would make the closure a thermodynamics is the missing input. The rung and its
      three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion
      Universe Action*. -->
