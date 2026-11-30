@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the Case With No Force: Two Decoupled Baths and a Trace the Coupling Never Entered (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At the entropy becomes additive, the trace identity does not move, and the fifteen currents become fifteen chemical potentials — fourteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-case-with-no-force-two-decoupled-baths-and-a-trace-the-coupling-never-entered-simplified"><strong>The Thermodynamics of the Case With No Force: Two Decoupled Baths and a Trace the Coupling Never Entered (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At $g_4=0$ the entropy becomes additive, the trace identity does not move, and the fifteen currents become fifteen chemical potentials — fourteen independent — so the parent has fewer thermal parameters than its limiting case, which is the opposite of what a reader expects; the reason is that a gauge symmetry's charges are constraints and a global symmetry's charges are numbers.</p>
+<p>$$
+\sigma=\sigma_{\mathrm{sca}}+\sigma_{\mathrm{cxn}},\qquad \varepsilon-3p=4V-\sum_k\dot\Xi_k^2\ \text{unchanged},\qquad 15\ \text{currents, 14 independent potentials, where the parent has none}.
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-baths-and-why-the-entropy-separates">1. Two baths, and why the entropy separates</h3>
+<p>$$
+S[g_4=0]=S_{\mathrm{sca}}[\Xi,\xi]+S_{\mathrm{cxn}}[A],\qquad \frac{\delta S}{\delta A}=0\ \text{contains no }\Xi .
+$$</p>
+<p>The exchange term $-g_4f_{abc}A_bX_c$ is the only place the connection meets the scalar, so with $g_4=0$ the two sectors' equations separate and their partition functions multiply — and a product of partition functions is a sum of entropies, which is the whole content of "two baths".</p>
+<p>What follows is a caution and not a result: two sectors that do not interact need not share a temperature, so equilibrium between them is an assumption about their common history and not a consequence of the action. A reader who writes one $T$ for the phase at $g_4=0$ has imposed a constraint the theory does not impose — and in the early universe the constraint is exactly what a coupling would have enforced.</p>
+<h3 id="2-the-trace-does-not-move-because-the-coupling-was-never-in-it">2. The trace does not move, because the coupling was never in it</h3>
+<p>The parent's trace identity is $4V-\sum\dot\Xi^2$ for the scalars and zero for the connections and the fermions, and no term in it carries $g_4$, so a substitution that deletes the coupling deletes nothing from the trace. The consequence is sharp at the vacuum: with $g_4\ne0$ the six heavy vectors have mass $g_4^2(\rho_k-\rho_l)^2$ and a mass term fills the trace of their stress, while with $g_4=0$ that mass vanishes for every splitting, so the connections are massless at every background and their trace is zero everywhere. The case's trace is the scalar's at every point of the chart, while the parent's is the scalar's only where the labels are equal.</p>
+<h3 id="3-fifteen-chemical-potentials-fourteen-of-them-independent">3. Fifteen chemical potentials, fourteen of them independent</h3>
+<p>At $g_4\ne0$ no combination of the fifteen currents is ordinarily conserved, because a closed combination would be a central element of a simple algebra and $\mathfrak{su}(4)$ has none — so the fifteen charges are not numbers but Gauss constraints: they fix the state and do not label it. At $g_4=0$ the algebra is abelian and fifteen ordinary continuities hold, each with a conserved charge, and a conserved charge is a thermodynamic variable, so the state space acquires fifteen chemical potentials:</p>
+<p>$$
+\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\sum_k\mu_k\,\mathrm{d}\rho_k+\sum_{a=1}^{15}\varkappa_a\,\mathrm{d}q_a,
+$$</p>
+<p>with $\mu_k$ the four label potentials, $q_a$ the fifteen conserved charges and $\varkappa_a$ their conjugates.</p>
+<p>One of the fifteen is not independent of the densities: the condensate's $\mathrm{U}(1)$ direction is the trace flow and its charge is a function of $\sum_k\rho_k$, so the count is fifteen currents and fourteen independent charges — the same trace direction the spectrum meets as the sixteen scalars' fifteen-plus-one split, met once as a mass and once as a constraint.</p>
+<p>And nothing is charged under them: the case's fluid article proves the condensate's currents close exactly and the source's only as far as the Yukawa is flavour-blind, and a chemical potential whose charge nothing carries is a parameter with no conjugate density — so the honest statement is that the fifteen $\varkappa_a$ are unpopulated.</p>
+<h3 id="4-three-states-and-the-third-is-the-signature">4. Three states, and the third is the signature</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>state</th>
+<th>what is fixed</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the vacuum</td>
+<td>$\rho_k=0$</td>
+<td>$p=\varepsilon=0$, no temperature — unchanged from the parent</td>
+</tr>
+<tr>
+<td>a scalar-only bath</td>
+<td>connections at their vacuum, scalar at $T_{\mathrm{s}}$</td>
+<td>$\varepsilon-3p=4V-\sum\dot\Xi^2$ is non-zero for a coherent mode and zero for a bath, and $g_*$ counts only the scalar's sixteen</td>
+</tr>
+<tr>
+<td>a two-temperature state</td>
+<td>$T_{\mathrm{cxn}}\ne T_{\mathrm{sca}}$</td>
+<td>the stress is the sum of two equilibrium stresses and is not an equilibrium stress; the total $\varepsilon-3p$ is the sum of two zeros, so the trace still vanishes</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third row carries the warning: a reader who takes a vanishing trace as a sign of equilibrium has drawn a conclusion the case does not support. And it is the sharpest thermal difference between the case and its parent: at $g_4\ne0$ the exchange term drives the two temperatures together, and at $g_4=0$ nothing does.</p>
+<h3 id="5-the-scope-and-what-the-substitution-leaves-alone">5. The scope, and what the substitution leaves alone</h3>
+<p>Above $M_{\mathrm{VR}}$ with the substitution $D\to\partial$ and the source multiplied by zero, and nothing else: the potential, the Yukawa block and the label chart are untouched, which is why this is a case and not a truncation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Because the exchange term $-g_4f_{abc}A_bX_c$ is the only place the connection meets the scalar, $g_4=0$ separates the action and makes the entropy a sum of two sectors' entropies.</li>
+<li>Two non-interacting sectors need not share a temperature, so one $T$ for the phase is an assumption about history rather than a consequence of the action.</li>
+<li>The trace $4V-\sum\dot\Xi^2$ contains no $g_4$ and does not move, and the connection mass $g_4^2(\rho_k-\rho_l)^2$ vanishes for every splitting, so the trace is the scalar's everywhere.</li>
+<li>Fifteen abelian continuities bring fifteen chemical potentials, fourteen independent because the trace direction's charge is a function of the densities, and none of them is populated.</li>
+<li>A two-temperature state has a vanishing total trace without being in equilibrium, and nothing in the action drives the two temperatures together.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>At $g_4=0$ the closure's equations are untouched but its state space grows: the entropy adds, the trace stays the scalar's everywhere, and fifteen unpopulated chemical potentials appear — fourteen independent — with no mechanism to equalise the two baths' temperatures.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the received-letters note.</li>
+</ul>
+<p>Kept: the boxed three statements; the additivity argument with the exchange term; the temperature caution; the trace's invariance and the vacuum consequence; the Gauss-constraint reading of the parent's charges; the extended differential with $\varkappa_a$; the fourteen-count and its trace-direction reason; the unpopulated-potential honesty; all three states; the vanishing-trace warning; and the no-equalisation conclusion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

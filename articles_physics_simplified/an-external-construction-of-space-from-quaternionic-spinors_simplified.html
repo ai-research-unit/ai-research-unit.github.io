@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>An External Construction of Space from Quaternionic Spinors (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. An external paper builds a tetrad, a torsion and a contorsion as bilinear composites of a biquaternionic spinor and claims to derive the Dirac…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="an-external-construction-of-space-from-quaternionic-spinors-simplified"><strong>An External Construction of Space from Quaternionic Spinors (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/an-external-construction-of-space-from-quaternionic-spinors.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> An external paper builds a tetrad, a torsion and a contorsion as bilinear composites of a biquaternionic spinor and claims to derive the Dirac, Einstein–Cartan and spin–torsion equations from one action; on recomputation the four algebraic displays under test do not reproduce, the composite tetrad vanishes identically on every free plane wave (verified to $4\times10^{-16}$), and the teleparallel constraint mixes three powers of mass in one equation — so the construction is a proposal with errors, not a framework result.</p>
+<p><strong>Symbols:</strong> $\tilde\Xi$ the source's quaternionic spinor field with $[\tilde\Xi]=M^{3/2}$, $\tilde\Xi_{R},\tilde\Xi_{L}$ its right and left parts; $q_0=1$ and $q_{\imath}$ the quaternion units with $q_{\imath}^{2}=-1$, $\mathbb H$ the quaternions, $\mathrm{Tr}_{\mathbb H}$ their trace, $\mathrm{Re}$ the real part, $\mathrm{ReTr}$ the real trace; $\varepsilon=(1,-1,-1,-1)$ the metric signs, $e_t,e_\imath$ the algebra units, $R_\imath$ coordinates; $\tilde\nabla_\Phi=\sum_\imath e_\imath\partial/\partial R_\imath$ the corpus gradient, $(\tilde\nabla_\Phi)^{\natural}$ its natural adjoint, $\Box_\Phi=\mathrm{Sc}(\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural})=\partial^{2}/\partial R_t^{2}+\Delta_\Phi$ with $\Delta_\Phi$ the spatial Laplacian, $\mathrm{Sc}$ the scalar part; $C_t,C_\imath,\mathsf V_{\mathrm{vol}}$ the four generators, $C_{\imath\jmath}=\frac12[C_\imath,C_\jmath]$ bivectors; $\kappa\equiv8\pi G$ with $G$ Newton's constant and $[\kappa]=M^{-2}$; $e_{a\imath}$ the composite tetrad, $T_\rho{}_{\imath\jmath}$ torsion, $N_{\mathrm{cont},\imath ab}$ contorsion, $\Sigma_{\rho\imath\jmath}$ the spin density, $\mathrm{Alt}$ normalised antisymmetrisation; $\omega_{\imath ab}$ the spin connection, $\mathrm{Riem}$ its curvature with $[\mathrm{Riem}]=M^{2}$; $\tau(x)=\mathrm{Arg}_{\mathbb H}\tilde\Xi(x)$ the quaternionic phase, $q_5=q_1q_2q_3$; $Q_T$ the torsion Bohm potential with coefficient $\beta$, $Q_H$ the total; $J_{S\imath}=\alpha\epsilon_{\imath\jmath\rho\sigma}T_{\jmath\rho\sigma}$ the entropy current with $\alpha=1/(3\cdot8\pi G)$; $\nu_m$ the mass frequency, $\nu_{\Phi,\imath}$ wave-vector components.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-article-does-and-the-standard-it-applies">1. What the article does, and the standard it applies</h3>
+<p>The corpus meets the quaternion algebra from inside its own programme, where the algebra is chosen and the physical interpretations are made afterwards; this article records an external source that builds a four-generator representation from quaternions, and it tests every display that can be tested by recomputation, with all indices written low. The derivatives on the corpus's side are the biquaternionic gradient $\tilde\nabla_\Phi=\sum_\imath e_\imath\partial/\partial R_\imath$, its adjoint $(\tilde\nabla_\Phi)^{\natural}=\sum_\imath\varepsilon_\imath e_\imath\partial/\partial R_\imath$, and $\Box_\Phi=\mathrm{Sc}(\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural})=\partial^{2}/\partial R_t^{2}+\Delta_\Phi$, which on the material sector reads $\Delta_\Phi-\partial^{2}/\partial r_t'^{2}$. The source's generators are actions on the field — $C_t:\tilde\Xi\mapsto i\tilde\Xi\vec e_x$, $C_\imath:\tilde\Xi\mapsto i\vec e_\imath\tilde\Xi\vec e_y$, $\mathsf V_{\mathrm{vol}}:\tilde\Xi\mapsto-i\tilde\Xi\vec e_z$ — and its Dirac adjoint is a pairing of two states, $\langle\tilde\Xi,\Xi\rangle:=\tilde\Xi^{\dagger}i\Xi\vec e_x$, not an element of the algebra and not a multiplier of any field. Nothing here endorses the source's programme or uses it as evidence for the corpus's: one paper that finds the algebra natural shows the algebra can be found, not that it must be.</p>
+<h3 id="2-the-four-algebraic-displays-and-what-is-wrong-with-each">2. The four algebraic displays, and what is wrong with each</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Display</th>
+<th>Defect on recomputation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>block map of the generators</td>
+<td>off by the factor $i$: $G_\imath^{2}=-q_\imath^{2}=+1$</td>
+</tr>
+<tr>
+<td>trace normalisation</td>
+<td>gives $2\varepsilon_\imath\delta_{\imath\jmath}$, not $2\delta_{\imath\jmath}$</td>
+</tr>
+<tr>
+<td>completeness relation</td>
+<td>runs over four elements, not sixteen</td>
+</tr>
+<tr>
+<td>Fierz identity</td>
+<td>coefficient unfixed, and the identity is empty</td>
+</tr>
+</tbody>
+</table></div>
+<p>The printed square $G_\imath^{2}=-q_\imath^{2}$ is $+1$ on every generator, so $\{G_\imath,G_\imath\}=+2$ where the signs demand otherwise; and the trace normalisation $\mathrm{Tr}_{\mathbb H}(q_\imath q_\jmath)=2\varepsilon_\imath\delta_{\imath\jmath}$ with $\varepsilon=(1,-1,-1,-1)$ is the normalisation of the embedding with $+i$ in place of $-i$ — the same substitution that repairs the block map, so one change of convention repairs both. The completeness relation is written over a four-element basis with a $\frac12$ coefficient, but the list its own Appendix B.1 uses has $1+4+6+4+1=16$ elements, $\{e_t,\mathsf V_{\mathrm{vol}},C_\imath,\mathsf V_{\mathrm{vol}}C_\imath,C_{\imath\jmath}\}$, so the ellipsis must supply the twelve graded products the listed terms never reach. The Fierz identity is ambiguous because $\mathrm{Re}$ alone is not the $\mathrm{ReTr}$ its derivation cites, and it is empty in either reading since the three non-scalar terms vanish identically — $\mathrm{Re}\langle\tilde\Xi,q_\imath\tilde\Xi\rangle=0$ for the imaginary units and every field — leaving only multiplicativity of the quaternion norm; over complex coefficients the left side is the complex number $\lvert\langle\tilde\Xi,\Xi\rangle\rvert^{2}=\lvert\tilde\Xi\rvert^{2}\lvert\Xi\rvert^{2}$, so the identity still carries no new content.</p>
+<h3 id="3-the-composite-geometry-fails-at-its-first-display">3. The composite geometry fails at its first display</h3>
+<p>With $\kappa\equiv8\pi G$ the source defines $e_{a\imath}=\kappa^{-1}\mathrm{ReTr}\langle\tilde\Xi,C_a\partial\tilde\Xi/\partial x_\imath\rangle$, $T_\rho{}_{\imath\jmath}=\kappa\,\mathrm{ReTr}\langle\tilde\Xi,\frac12[q_\imath,q_\jmath]q_\rho\tilde\Xi\rangle$ and $N_{\mathrm{cont},\imath ab}=\kappa\,\mathrm{ReTr}\langle\tilde\Xi,C_{ab}\partial\tilde\Xi/\partial x_\imath\rangle$, identifying them with the tetrad, torsion and contorsion. For a plane wave $\tilde\Xi=\tilde\Xi\exp(ik\cdot x)$ with constant $\tilde\Xi$ the derivative gives $e_{a\imath}=n\kappa^{-1}2\pi\nu_{\Phi,\imath}\mathrm{Re}(i\langle\tilde\Xi,C_a\tilde\Xi\rangle)=0$ — the composite tetrad vanishes identically on every free Dirac solution, verified to $4\times10^{-16}$, so the construction assigns no metric to the field it is built from. The three consistency checks offered are tautologies or false: antisymmetry in $\imath,\jmath$ follows from the commutator regardless of content, the halved anticommutator that should vanish is $\varepsilon_\imath$ at one index, and the printed contorsion–torsion relation carries the last index in the wrong order, $N_{\mathrm{cont},ab\imath}=\frac12(T_{\imath ab}-T_{ab\imath}+T_{ba\imath})$ instead of $N_{\mathrm{cont},\imath ab}=\frac12(T_{\imath ab}-T_{ab\imath}+T_{b\imath a})$ — a sign convention rather than an arithmetic slip, and the more awkward defect for being one.</p>
+<h3 id="4-the-teleparallel-constraint-is-dimensionally-impossible">4. The teleparallel constraint is dimensionally impossible</h3>
+<p>The teleparallel sector adds a Lagrange multiplier enforcing $\mathrm{Riem}_{\imath\jmath ab}(\omega)=0$ and identifies the Weitzenböck frame, whose connection is curvature-free by construction; what is not correct is what the source puts into that identity, since the teleparallel fixing condition must equal $-\omega_{\imath ab}(e)$ of the composite tetrad, an over-determined differential equation on $\tilde\Xi$ rather than a consequence of anything. The display that states the constraint puts three different powers of mass in one equation: with $[\tilde\Xi]=M^{3/2}$, $[\partial]=M$ and $[\kappa]=M^{-2}$, its members scale as $[\mathrm{Riem}]=M^{2}$, $[2\kappa D\,\mathrm{ReTr}\langle\tilde\Xi,\partial_\imath\tilde\Xi\rangle]=M^{-2}MM^{4}=M^{3}$ and $[2\kappa^{2}(\mathrm{ReTr}\langle\tilde\Xi,\partial_\imath\tilde\Xi\rangle)^{2}]=M^{-4}M^{8}=M^{4}$, so a single equation cannot hold at three different orders — it is dimensionally impossible before any of its content is examined.</p>
+<h3 id="5-kozyrev-time-the-bohm-potential-and-the-torsion-wave">5. Kozyrev time, the Bohm potential, and the torsion wave</h3>
+<p>The Kozyrev "time current" is embedded as the quaternionic phase $\tau(x)=\mathrm{Arg}_{\mathbb H}\tilde\Xi(x)$ with $\partial\tau/\partial x_\imath=\mathrm{Re}\langle\tilde\Xi,q_5q_\imath\tilde\Xi\rangle/\mathrm{Re}\langle\tilde\Xi,\tilde\Xi\rangle$ and $q_5=q_1q_2q_3$ described as an imaginary unit anticommuting with $q_\imath$; that description cannot be right, and the failure is complete rather than partial, since in the quaternion units the product is a real multiple of the identity. The torsion Bohm potential is written $Q_T=\beta T_{\imath\jmath\rho}T_{\imath\jmath\rho}$ with $\beta=(h\,c\,h/(mc))/(32\pi\cdot\pi)$ and, in the comparison box of the same section, with a negative sign, so the paper carries both signs within one section with no statement of which is correct; the box's third term is built on a Pauli vector and a spatial gradient that are not the bivector $C_{\imath\jmath}$ of the frame actions, and the three terms do not share a dimension. The torsion wave equation $\Box_\Phi T_{k\imath\jmath}=0$ is not derived: the chain applies $\sum_\jmath\varepsilon_\jmath D_\jmath D_\jmath$ to the Dirac equation, pairs the result with $C_\imath\tilde\Xi$ and invokes a Fierz relation whose factor is the one already found wanting, and the curvature term is not removed. Nor does the entropy current's conservation follow: $J_{S\imath}=\alpha\epsilon_{\imath\jmath\rho\sigma}T_{\jmath\rho\sigma}$ with $\alpha=1/(3\cdot8\pi G)$ has a divergence that is an epsilon contraction of the gradient, and the epsilon needs four distinct indices, so only the totally antisymmetric part survives; the explicit case $J_{S0}=\alpha\epsilon_{0123}T_{123}=\alpha x_0$ gives $\partial J_{S\imath}/\partial x_\imath=\alpha\neq0$, verified directly, and conservation would hold only if the torsion were the dual of the gradient of a harmonic potential. Since the torsion is defined from the field and carries no independent dynamics, $\Box_\Phi T=0$ is not an independent equation anyway.</p>
+<h3 id="6-the-empirical-claims-and-what-a-framework-claim-would-need">6. The empirical claims, and what a framework claim would need</h3>
+<p>The empirical claims — magnetar X-ray polarimetry, entangled atom interferometry, a cryogenic high-frequency torsion-wave search — have their evidentiary problem upstream: each number is computed from a coupling that failed the checks above, and the torsion amplitude comes from a composite that vanishes on exactly the components it needs. Appendix D's phase $\delta\theta=2\pi q\Xi_B/h+(2\pi\beta\Xi_T/h)\delta s_z$ with $\beta=\frac12$ carries its own dimensional gap, since the magnetic term is dimensionally complete while the torsion term is not, and $\Xi_T$ is never defined. Two smaller items: the torsion-free limit $\sqrt{-g}\,\frac{1}{2\cdot8\pi G}R=\frac{1}{16\pi G}R$ agrees with the source's own equation — the one place the paper's counting works — while Table 1's condition $w_4(TM)=0$ for "quaternionic triviality" is not the standard spin condition it is presented beside. What would make it a framework claim: a nonzero composite tetrad on the free solutions; a torsion of the claimed size, agreeing with the antisymmetrised spin density; an identity chain that carries its factor $i$; a constraint that constrains, or an action that is what it says; a conservation law that follows; and one dimension per object. None of these is a philosophical objection and none requires the corpus's conventions: they are the arithmetic and index checks any such construction must pass, and on this pass it does not.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the source's programme is impossible, nor that the algebra is wrong: it shows one construction fails. It does not claim the algebra must be found: one paper that finds it natural is not evidence for the corpus. It does not claim the empirical proposals are refuted by experiment: they fail upstream, at the couplings. It does not claim every display in the paper is wrong: the torsion-free limit checks out. It does not claim a framework result is established anywhere in the source.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The source builds a tetrad, torsion and contorsion as bilinear composites of a biquaternionic spinor and claims to derive the Dirac, Einstein–Cartan and spin–torsion equations from one action.</li>
+<li>Its four algebraic displays fail: the block map is off by $i$, the trace normalisation carries $\varepsilon_\imath$, the completeness relation runs over four elements instead of sixteen, and the Fierz identity is empty.</li>
+<li>The composite tetrad vanishes on every free plane wave to $4\times10^{-16}$, and the teleparallel constraint mixes $M^{2}$, $M^{3}$ and $M^{4}$.</li>
+<li>The Kozyrev phase's $q_5$ description is impossible, the Bohm potential carries both signs, the torsion wave equation is not derived, and the entropy current is not conserved.</li>
+<li>The empirical claims inherit these failures, one display does check out, and the six conditions for a framework claim are all unmet.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>An external quaternionic construction of spacetime from spinors is tested display by display and fails at the algebraic identities, the vanishing composite tetrad, the dimensional bookkeeping and the conservation law, leaving a proposal with errors rather than a framework result.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full derivation chains for the composite geometry and the teleparallel sector; the detailed appendix arithmetic; notation and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the recomputation standard and corpus gradient; the four-display table and each defect; the vanishing tetrad with its tolerance; the tautological checks and the index-order slip; the three mass powers; the Kozyrev, Bohm, wave-equation and entropy-current objections with $\alpha$ and the explicit counterexample; the empirical inheritance; the six conditions; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

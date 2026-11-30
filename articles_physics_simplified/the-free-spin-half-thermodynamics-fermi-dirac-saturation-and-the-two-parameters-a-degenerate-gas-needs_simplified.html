@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Spin-Half Thermodynamics: Fermi–Dirac Saturation and the Two Parameters a Degenerate Gas Needs (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The quantised Dirac field&#x27;s Fock space has bounded occupations, so for every and the gas has a pressure at zero temperature; the finite-temperature…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-spin-half-thermodynamics-fermidirac-saturation-and-the-two-parameters-a-degenerate-gas-needs-simplified"><strong>The Free Spin-Half Thermodynamics: Fermi–Dirac Saturation and the Two Parameters a Degenerate Gas Needs (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The quantised Dirac field's Fock space has bounded occupations, so $0\le f_F(\omega)\le1$ for every $\omega$ and the gas has a pressure at zero temperature; the finite-temperature closure nonetheless needs two parameters, $n$ (the number density) and $T$ (the temperature), where the scalar and vector bands need fewer, and a third, the polarisation $P$, has no conjugate potential computed anywhere in the block.</p>
+<p><strong>Symbols:</strong> $g$ the degeneracy factor, $n$ the number density, $p$ the pressure, $\varepsilon$ the energy density, $\omega=\sqrt{k^{2}+m^{2}}$ the mode energy with $k$ the wave number and $m$ the mass, $\beta$ the inverse temperature, $\mu$ the chemical potential, $T$ the temperature, $f_F=(e^{\beta(\omega-\mu)}+1)^{-1}$ the Fermi–Dirac occupation, $k_F=(6\pi^{2}n/g)^{1/3}$ the Fermi momentum, $P$ the polarisation, $\tilde\Xi_{\mathrm{sp}}$ the spinor field, $\bar{\tilde\Xi}_{\mathrm{sp}}$ its adjoint.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-bounded-occupation-and-its-thermodynamic-face">1. The bounded occupation and its thermodynamic face</h3>
+<p>One inequality carries the article: $0\le f_F(\omega)\le1$ for every $\omega$, so the $T=0$ state is a filled sphere and not a vacuum. The bound is on the occupation per mode — a state cannot hold two quanta of the same momentum and spin — and its thermodynamic face is the degeneracy pressure: $p=\frac{g}{30\pi^{2}m}(6\pi^{2}n/g)^{5/3}=\frac{1}{5m}(\frac{6\pi^{2}}{g})^{2/3}n^{5/3}$ non-relativistically, and $p\propto n^{4/3}$ ultrarelativistically. Both powers are exact, and the difference between them is the same statement the trace makes: a relativistic gas has $\varepsilon=3p$ and a non-relativistic one $\varepsilon\propto p$. So the equation of state is a function of the density alone at $T=0$ and of two variables at $T&gt;0$ — the contrast with the scalar and vector bands.</p>
+<h3 id="2-two-parameters-and-the-trace">2. Two parameters, and the trace</h3>
+<p>The count of independent data is the article's accounting:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>data</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T=0$</td>
+<td>$n$</td>
+<td>the Fermi momentum fixes everything</td>
+</tr>
+<tr>
+<td>$T&gt;0$, non-degenerate</td>
+<td>$n$, $T$</td>
+<td>the classical limit, $\mu\ll m$</td>
+</tr>
+<tr>
+<td>$T&gt;0$, degenerate</td>
+<td>$n$, $T$</td>
+<td>the pressure is the Fermi pressure plus a $T^{2}$ correction</td>
+</tr>
+<tr>
+<td>spin-polarised</td>
+<td>$n$, $T$, $P$</td>
+<td>the polarisation is a third variable, and no band of this block computes its potential</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fourth row is the return of the classical band's gap. The trace is the mass term's and is exact: $\varepsilon-3p=\frac{gm}{(2\pi)^{3}}\int\mathrm d^{3}k\frac{m}{\omega}f_F=\langle m\bar{\tilde\Xi}_{\mathrm{sp}}\tilde\Xi_{\mathrm{sp}}\rangle$, which vanishes for $m=0$ and is positive for every finite mass; it is the fermionic counterpart of the scalar's trace identity, measuring the condensate and not the occupation.</p>
+<h3 id="3-the-three-solutions">3. The three solutions</h3>
+<p>The vacuum: $\mu=0$, $T=0$, no quanta above the Dirac sea, $p=\varepsilon=0$ — the sea itself is the zero-point sum and the ledger refuses it, exactly as it refuses the bosonic one. A degenerate gas: $T\to0$ at fixed $n$, $p\propto n^{5/3}$ non-relativistically and $n^{4/3}$ relativistically, both exact and both functions of the density alone. A polarised gas: $P\ne0$ at fixed $n$ and $T$, the pressure changes because the Fermi surfaces of the two spin species differ, and the closure cannot say by how much without a spin potential.</p>
+<h3 id="4-the-distributions-that-give-the-closure">4. The distributions that give the closure</h3>
+<p>The closure is complete and constrained at once: complete because the Fock space supplies the distribution, constrained because exclusion bounds it. The occupations and pressure are $n=\frac{g}{(2\pi)^{3}}\int\mathrm d^{3}k\,f_F(\omega-\mu)$ and $p=\frac{g}{3(2\pi)^{3}}\int\mathrm d^{3}k\frac{k^{2}}{\omega}f_F$, with the distribution $f_F=(e^{\beta(\omega-\mu)}+1)^{-1}$; the free field has mass $m$, four components, two spin states, one species, and the thermal state is a Gibbs state on the fermionic Fock space. Checks: the occupation saturates per mode; the two density powers hold at $T=0$; the trace vanishes at $m=0$; $\mu\ll m$ is the non-degenerate limit where $n$ and $T$ suffice; polarisation is a third variable with no conjugate potential; and the Dirac sea is the zero-point sum and is refused.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Fermi–Dirac occupation is bounded by one per mode, so the zero-temperature state is a filled sphere and the gas has a degeneracy pressure.</li>
+<li>That pressure is $\frac{1}{5m}(\frac{6\pi^{2}}{g})^{2/3}n^{5/3}$ non-relativistically and proportional to $n^{4/3}$ ultrarelativistically, both exact.</li>
+<li>The equation of state needs $n$ alone at $T=0$ and $n$ and $T$ at $T&gt;0$, with polarisation a third variable whose potential the block does not compute.</li>
+<li>The trace $\varepsilon-3p=\langle m\bar{\tilde\Xi}_{\mathrm{sp}}\tilde\Xi_{\mathrm{sp}}\rangle$ measures the condensate, vanishing at $m=0$.</li>
+<li>The three solutions are the refused vacuum, the degenerate gas fixed by density, and the polarised gas the closure cannot quantify.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the Dirac field's occupations are bounded by one, the free spin-half gas saturates into a degenerate Fermi sphere with exact $n^{5/3}$ and $n^{4/3}$ pressures, closes with two parameters at finite temperature, and leaves polarisation a third variable without a computed potential.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The article's framing as the second of three free-rung thermal articles, the received-letter note on the spinor symbol, the derivation of the integrated expressions, and the notation table with its further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the bound and both density powers with the $\varepsilon=3p$ remark; the four-row data table and the trace; the three solutions; and the checks with the refused Dirac sea.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

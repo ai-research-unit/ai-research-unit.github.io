@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Self-duality is a first-order equation whose solutions solve the second-order one by the Bianchi identity; the BPST configuration is transcribed…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-self-dual-field-equations-above-math0-the-bpst-transcription-and-the-sixteen-collective-coordinates-simplified"><strong>The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Self-duality is a first-order equation whose solutions solve the second-order one by the Bianchi identity; the BPST configuration is transcribed into the fifteen connections through an $\mathrm{SU}(2)$ subgroup, where it is exact — but the transcription is not a derivation, because the biquaternion norm is of rank two and a topological charge needs a cubic invariant, so the charge is imported from the fundamental trace of $\mathrm{SU}(4)$.</p>
+<p>$$
+F_{a,\imath\jmath}=\pm\tilde{F}_{a,\imath\jmath}\ \Longrightarrow\ \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0,\qquad A^a_{\imath}=\frac{2\eta^a_{\imath\nu}x_{\nu}}{x^2+\rho^2},\qquad S_E=\frac{8\pi^2}{g_4^2},\qquad 16\ \text{moduli}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-self-duality-and-why-it-is-not-the-equation-of-motion">1. Self-duality, and why it is not the equation of motion</h3>
+<p>$$
+F_{a,\imath\jmath}=\pm\tfrac12\varepsilon_{\imath\jmath\kappa\lambda}F_{a,\kappa\lambda}\qquad\Longrightarrow\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0
+$$</p>
+<p>the implication being the Bianchi identity's: the covariant divergence of $F$ vanishes identically when contracted with the cyclic sum, and for a self-dual field the divergence is proportional to that same cyclic sum, so the equation of motion follows. The converse does not hold: every solution of the second-order equation is a sum of a self-dual and an anti-self-dual piece, and only the pure cases saturate the bound.</p>
+<p>So self-duality is a stronger equation and a smaller solution space, and its virtue is that it is first order — a first-order equation for the connection is a gradient flow, and its solutions are the minima of the action in their sector, which is why the strong-field bound is attained exactly here. A self-dual configuration is not a small fluctuation: it is a solution whose action is $8\pi^2/g^2$ and whose topological charge is one, and no expansion in $g_4$ produces it — which is why the strong-field corner is a corner and not a term in a series.</p>
+<h3 id="2-the-bpst-solution-transcribed">2. The BPST solution, transcribed</h3>
+<p>$$
+A^a_{\imath}=\frac{2\eta^a_{\imath\nu}x_{\nu}}{x^2+\rho^2},\qquad F^a_{\imath\jmath}=-\frac{4\eta^a_{\imath\jmath}\rho^2}{\bigl(x^2+\rho^2\bigr)^2},\qquad \int d^4x\,\tfrac14F^a_{\imath\jmath}F^a_{\imath\jmath}=\frac{8\pi^2}{g^2},
+$$</p>
+<p>with $\eta$ 't Hooft's symbol, $x$ the Euclidean coordinate and $\rho$ the instanton size: the field is concentrated in a shell of thickness $\rho$ at the origin, and its action is independent of $\rho$ — that $\rho$-independence is the dilatation modulus and the reason the moduli space has a scale direction at all.</p>
+<p>The transcription to the fifteen is an embedding: take the $\mathrm{SU}(2)$ generated by three of the fifteen, set the other twelve connections to zero, and use the same profile. This solves the $\mathrm{SU}(4)$ equation because the configuration lies in a subgroup — the commutators close inside the $\mathrm{SU}(2)$, the Bianchi identity holds there, and the embedding's only effect is that the trace in the action is the $\mathrm{SU}(4)$ trace — so the solution is exact and its derivation is the subgroup's, which is the sense in which it is a transcription. The action's normalisation and the topological charge survive the embedding, because both are computed with the trace and the embedded configuration's trace is the $\mathrm{SU}(2)$ trace, so the bound is saturated in the fifteen by a configuration that lives in three of them.</p>
+<p>The objection that a solution using three of the fifteen does not test the other twelve is correct and is what makes the transcription cheap: the other twelve are spectators, and a genuinely $\mathrm{SU}(4)$ configuration would have to use all fifteen — so the twelve are not absent but untested. The eleven orientation parameters split as eight for the orbit of the embedding, $\mathrm{SU}(4)$ modulo the stabiliser $\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{U}(1)$ of dimension $15-7=8$, and three rotating the solution inside its own $\mathrm{SU}(2)$.</p>
+<h3 id="3-why-it-is-a-transcription-and-not-a-derivation">3. Why it is a transcription and not a derivation</h3>
+<p>The biquaternion algebra's invariant norm is of rank two: there is an invariant symmetric form of degree two — the trace of a product of two — and no invariant of degree three, because the algebra's structure constants are those of a product of algebras with a two-index invariant only.</p>
+<p>A topological charge needs a cubic invariant: the winding number is $\int\operatorname{tr}(F\wedge F)$, and the trace there is the fundamental's, its integrality resting on the cubic structure of $\mathrm{SU}(4)$ — so the charge is defined by the matrix algebra and not by the biquaternion algebra, and that is the import. What this costs and what it does not: the configuration, its action and its field strength are statements inside the algebra and are exact, while the integrality of $n$, the bound's saturation and the $\theta$-angle's periodicity are statements about the fundamental representation's trace and are imported with the embedding — the step outside the algebra is not the solution but the charge.</p>
+<p>The check that the distinction is real: if the algebra had a cubic invariant, the $\theta$ term would be an algebra statement and the census would have to justify its coefficient differently — it does not, and the census justifies it as a total derivative of the fundamental's Chern–Simons form, the same import seen from the action's side.</p>
+<h3 id="4-sixteen-zero-modes-and-the-vertex-that-cannot-weigh">4. Sixteen zero modes and the vertex that cannot weigh</h3>
+<p>Each of the sixteen Weyl fields has one zero mode in the instanton's background: the index theorem gives one for the $\mathbf{4}$ and one for the $\bar{\mathbf{4}}$ per instanton, and the phase has two copies of each, so</p>
+<p>$$
+n_0=16 .
+$$</p>
+<p>The vertex is the product of all sixteen zero modes, the only fermion operator the sector generates; its coefficient is $e^{-2\pi/\alpha_4}$ times the strong-field prefactor, and it carries sixteen external fermion legs. And it cannot generate a mass: a mass term needs a $\bar\xi\xi$ insertion, i.e. two legs contracted with a mass, while the vertex has sixteen legs, all external, and nothing to contract them with — so the sector's contribution is a sixteen-fermion interaction and not a mass.</p>
+<p>This is the sharpest consequence of the phase being above $M_{\mathrm{VR}}$: in a theory with a condensate the instanton vertex is dressed by expectation values and becomes a mass term, and here there is none, so the vertex is a contact interaction that does nothing to the spectrum. A sixteen-fermion operator with coefficient $10^{-48}$ is unobservable at any accessible energy, but its existence is the statement that the sector is not empty — the distinction between small and absent.</p>
+<h3 id="5-the-moduli-are-not-a-condensate">5. The moduli are not a condensate</h3>
+<p>They are not an expectation value: a modulus is a parameter of a solution and a condensate a property of the vacuum, so the moduli space is integrated over and the integral is what gives the sector its weight — no field takes a value. They are not a collective mode of the vacuum: the solution is a saddle of the Euclidean action and not a state, and its Minkowski continuation is a tunnelling event and not a background. They are not sixteen independent fields: the sixteen are coordinates on one solution's moduli space, and a reader who promotes them to fields has written a different theory. And they are not all of the same kind: four are translations and one is a scale — the scale being the one that runs, since a large instanton probes small momenta — while the other eleven are orientations.</p>
+<p>The consequence for the vocabulary is one sentence: the strong-field corner has a sector, not a phase, its content being a weight per winding number and not a background — which is why the corner's fluid article finds no fluid.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Self-duality is first order and implies the second-order equation by the Bianchi identity, while the converse fails and only pure cases saturate the bound.</li>
+<li>The BPST profile, with its $\rho$-independent action $8\pi^2/g^2$, is embedded in three of the fifteen connections and is exact there because the commutators close in the subgroup.</li>
+<li>The transcription is exact but not a derivation, since the algebra's norm is of rank two and the topological charge needs the fundamental cubic trace of $\mathrm{SU}(4)$.</li>
+<li>Sixteen zero modes make a sixteen-leg vertex with coefficient proportional to $e^{-2\pi/\alpha_4}$, which cannot generate a mass because there is no condensate to dress it.</li>
+<li>The sixteen collective coordinates are parameters of one saddle, integrated over rather than fields, four translations, one running scale and eleven orientations.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The instanton is exact algebra inside an $\mathrm{SU}(2)$ subgroup of the fifteen, but its topological charge is imported from the fundamental trace, and its sixteen zero modes make a contact vertex that cannot weigh anything.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the position paragraph.</li>
+</ul>
+<p>Kept: the boxed chain; the self-duality display and Bianchi argument; the non-converse; the gradient-flow reading; the no-expansion-in-$g_4$ point; the profile, field strength and action integral; the $\rho$ independence; the embedding prescription; the subgroup-exactness argument; normalisation and charge survival; the twelve-spectators objection; the $8+3=11$ orientation split; the rank-two obstruction; the cubic-invariant requirement and the imported charge; the cubic-would-change-the-census check; $n_0=16$; the sixteen-leg vertex and $10^{-48}$; the four "not a condensate" statements; and the sector-not-a-phase conclusion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

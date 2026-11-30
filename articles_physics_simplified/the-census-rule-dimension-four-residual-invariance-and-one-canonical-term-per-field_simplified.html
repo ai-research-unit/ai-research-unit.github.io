@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Census Rule: Dimension Four, Residual Invariance, and One Canonical Term per Field (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Lagrangian of the Standard Model, written in the broken phase and in the mass basis, is a list, and this article states the rule that generates…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field-simplified"><strong>The Census Rule: Dimension Four, Residual Invariance, and One Canonical Term per Field (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Lagrangian of the Standard Model, written in the broken phase and in the mass basis, is a list, and this article states the rule that generates the list before it counts it — so that a reader with a pencil can add the rows up and get the same number:</p>
+<p>$$
+47=4+8+17+18,\qquad 49=47+2,\qquad 53=47+6,\qquad 20=47-27.
+$$</p>
+<p>Every piece in the list is standard theory: nothing is derived from the biquaternion algebra and no coefficient is computed. What the article and its companions add is a criterion saying which pieces are possible, a proof that nothing else is, and a count with its rule attached.</p>
+<p>Why a rule and not a list: a list of terms is unfalsifiable — given a Lagrangian a reader can delete a term and ask why it was there, and "it is in the Standard Model" is circular — while a criterion makes every term answerable, since it is in the list because it is a dimension-four invariant of the residual group, and every such invariant is in the list.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-criterion-four-conditions-all-required">1. The criterion: four conditions, all required</h3>
+<p>A piece is admissible when it is a Lorentz scalar, invariant under the residual group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, of mass dimension at most four, and built from the fields the broken phase contains. The first two are symmetries, the third is renormalisability, and the fourth is what makes this a broken-phase list rather than a symmetric-phase one: the fields are the mass eigenstates, so a piece is built from $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W_{\pm,\mu}$, $h$ and the twelve fermion species, and not from $W_{a,\mu}$, $B_\mu$ and the doublet.</p>
+<p>Why the broken phase: because the list is then one list. In the symmetric phase a piece may be built from a doublet, and the number of pieces depends on how the scalar is written, on whether the conjugate doublet is a second object, and on how many components are counted separately; in the broken phase every field has a definite mass, one scalar remains, and the residual group is a product of a colour factor and a phase.</p>
+<p>The price, stated at once: residual invariance alone is too weak. A Majorana mass $\tfrac12m_\nu\bar\nu^c_L\nu_L$ is a dimension-three invariant of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ and would be admitted; it is excluded not by this criterion but by a second one — every piece must descend from an invariant of the <em>unbroken</em> group, or from its vacuum.</p>
+<h3 id="2-four-counting-conventions">2. Four counting conventions</h3>
+<p>A count needs a convention as much as a criterion needs a rule, and four are used:</p>
+<ul>
+<li>one piece per canonical term — a sum over colour, and a sum over the species of one type, is one piece, which excludes counting eighteen quark kinetic terms separately;</li>
+<li>$\mathrm{h.c.}$ counted once — a term and its Hermitian conjugate are one piece, which excludes doubling the charged current;</li>
+<li>self-interactions inside the curvature — the triple and quartic gauge vertices are sub-structures of the curvatures, counted as vertices and not as pieces, which excludes six extra rows;</li>
+<li>coefficient-blind — two pieces differing only by a coefficient are one piece, which excludes counting $h\bar uu$ and $h\bar dd$ as different kinds.</li>
+</ul>
+<p>The second convention decides the total: the charged current has two terms, one with quarks and one with leptons, and they are two rows and not one, its Hermitian conjugate making a third and a fourth term of the same two pieces. The third decides between the two counts: with the self-interactions folded in the count is $47$, with them separated it is $53$, the six added structures being the two triple vertices $\gamma W_+W_-$ and $ZW_+W_-$ and the four quartic vertices $W_+W_-W_+W_-$, $W_+W_-AA$, $W_+W_-ZZ$ and $W_+W_-AZ$. The fourth keeps the count finite: nine $h\bar ff$ rows differ only by which species carries the coefficient, and they are nine and not one because a piece is a monomial with definite field content.</p>
+<h3 id="3-the-summation">3. The summation</h3>
+<p>$$
+\underbrace{4}_{\text{curvatures}}+\underbrace{8}_{\text{scalar}}+\underbrace{17}_{\text{fermion kinetic and interactions}}+\underbrace{18}_{\text{Yukawa}}=47.
+$$</p>
+<p>The blocks: four curvatures — gluon, photon, $Z$, $W$; eight scalar rows — kinetic, mass, $hWW$, $hZZ$, $hhWW$, $hhZZ$, $h^3$, $h^4$; seventeen fermion rows — twelve kinetics, QCD, QED, two charged currents, neutral current; and eighteen Yukawa rows — nine masses and nine $h\bar ff$.</p>
+<p>The two rows the summation excludes: the $W$ and $Z$ masses are not invariants of the unbroken group, exist only after the vacuum is chosen, and are counted separately — so the row count is $47+2=49$. The forty-seven counts rows with an ancestor term; the forty-nine counts rows.</p>
+<h3 id="4-the-three-counts-and-why-they-differ">4. The three counts, and why they differ</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Count</th>
+<th>Value</th>
+<th>The question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pieces</td>
+<td>$47$</td>
+<td>how many monomials with distinct field content and coefficient</td>
+</tr>
+<tr>
+<td>rows</td>
+<td>$49$</td>
+<td>how many monomials including the two Proca masses</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>$53$</td>
+<td>how many Feynman rules at tree level</td>
+</tr>
+<tr>
+<td>blocks</td>
+<td>$20$</td>
+<td>how many structures once the flavour sums are folded</td>
+</tr>
+<tr>
+<td>constants</td>
+<td>$18$</td>
+<td>how many numbers carry the rows</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>$19$</td>
+<td>how many numbers the theory has</td>
+</tr>
+</tbody>
+</table></div>
+<p>They do not contradict each other because they count different objects — a monomial, a vertex, a structure with a sum inside it — and the list has three purposes, to enumerate terms, to draw diagrams and to count parameters. The piece count is smaller than the vertex count because six structures are vertices and not pieces, each a monomial in the field strength rather than in the fields: a vertex is what a diagram uses, a piece is what a Lagrangian writes. The block count is smaller because a block is a piece with its colour and flavour sums folded — twelve kinetic rows are one block since they share a coefficient and a tensor structure, likewise nine masses and nine $h\bar ff$; the folding is $47-11-8-8=20$. Vertices come from $47+6=53$; constants are eighteen, and nineteen with the vacuum angle.</p>
+<h3 id="5-what-the-count-is-not">5. What the count is not</h3>
+<p>It is not a count of measurements: the nineteen parameters are nineteen measurements in principle, but several are measured once and determine many rows — a count of rows would be a count of observables only if every row were measured separately, and most are not. It is not a derivation: the rule says which terms are possible, not why the content is the content, why the group is the group, or why the couplings have the values they have.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A piece is admissible only if it is a Lorentz scalar, invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, of dimension at most four, and built from broken-phase fields — the fourth condition being what makes the list a single list.</li>
+<li>Four conventions fix the counting, and the one folding gauge self-interactions into the curvatures is what makes the piece count $47$ rather than $53$.</li>
+<li>The pieces sum as $4+8+17+18=47$, add two Proca masses for $49$ rows, and unfold into six more vertices for $53$.</li>
+<li>Folding flavour and colour sums gives $20$ blocks, eighteen constants and nineteen parameters — different questions asked of one list.</li>
+<li>Residual invariance alone would admit a Majorana mass, so a second criterion is required: every piece must descend from an invariant of the unbroken group or its vacuum, and the count is neither a count of measurements nor a derivation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The rule is four conditions — scalar, residual invariance, dimension four, broken-phase fields — and applying it under four stated conventions gives $47=4+8+17+18$ pieces, $49$ rows, $53$ vertices, $20$ blocks and nineteen parameters.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the checks section, and the companion-article citations behind the gauge self-interaction and vertex rows.</li>
+</ul>
+<p>Kept: the claim; the boxed count identities; the standing; the unfalsifiability argument; all four conditions and the broken-phase rationale; the Majorana price and the second criterion; all four conventions with what each excludes; the charged-current row argument; the six added vertex structures named; the nine-$h\bar ff$ argument; the summation display with all four block contents; the two excluded Proca rows with $49$; the full six-row count table; the three-purpose argument; the vertex-versus-piece and block-versus-piece explanations with the folding arithmetic; and the two "not a count of" statements.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

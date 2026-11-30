@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Coupled Dirac Equation in the Non-Quantum Limit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent prints two actions, one for the operator setting with the frame&#x27;s gradient terms and one boxed without them, and the boxed action is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-coupled-dirac-equation-in-the-non-quantum-limit-simplified"><strong>The Lagrangian and the Coupled Dirac Equation in the Non-Quantum Limit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-coupled-dirac-equation-in-the-non-quantum-limit.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The parent prints two actions, one for the operator setting with the frame's gradient terms and one boxed without them, and the boxed action is the non-quantum one because the deleted terms are exactly the quantum potential's in the spin-half-fluid form: three gradients, all order two, and nothing else.</p>
+<p><strong>Symbols:</strong> $S_{\mathrm{op}}$ the operator-setting action and $S_{\mathrm{box}}$ the boxed one, $S_{\mathrm{box}}=\int d^{4}\varrho[-\frac{h}{2\pi}c\rho_{\mathrm{num}}\partial_{r_t'}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}}V-mc^{2}\varrho^{2}]$ with $\rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; $\varrho$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\theta_{\mathrm{rpd}}$ the rapidity, $\theta_{\mathrm{axr}}$ the rotor's angle; $V$ the potential; $ϙ=-q$ the parent's coupling letter, with $q$ the charge, $\vec A$ the vector potential, $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$ the mechanical variables; $\epsilon$ the slowness parameter.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-displays-and-the-whole-premise">1. The two displays, and the whole premise</h3>
+<p>The operator-setting action carries terms in $\vec\nabla_\Phi\varrho$ and $\vec\nabla_\Phi\theta_{\mathrm{pha}}$; the boxed action keeps only the phase's rate, the frame potential and the mass term. The parent states that the gradient terms are the quantum potential's in the spin-half-fluid form, and that is the article's entire premise: the boxed action is the operator-setting action with those terms deleted. Unlike the scalar families, where the deleted term sits in the same display as the rest, here the two displays are printed side by side, so the limit's ledger is an inspection and not a reconstruction — the only family in the corpus where that is true.</p>
+<h3 id="2-what-is-deleted-and-what-survives">2. What is deleted, and what survives</h3>
+<p>$\Delta S=-\int d^{4}\varrho[\text{terms in }\vec\nabla_\Phi\varrho,\vec\nabla_\Phi\theta_{\mathrm{rpd}},\vec\nabla_\Phi\theta_{\mathrm{axr}}]$ — three gradients and not eight: the phase's gradient is not among them, and neither are the rotor's angles, because those enter the one-form and not the potential. The ledger: the $\lvert\nabla\varrho\rvert^{2}$-type term at order $2$ was the density's curvature, the scalar quantum potential; the $\lvert\nabla\theta_{\mathrm{rpd}}\rvert^{2}$-type at order $2$ was the velocity field's curvature; the $\lvert\nabla\theta_{\mathrm{axr}}\rvert^{2}$-type at order $2$ was the spin field's curvature. All three are order two and quadratic in gradients, so the deletion removes the entire order-two content and nothing else, and their size is the free size, $\epsilon^{2}$ against the leading term. What survives is one term linear in the phase's rate, the frame potential and the mass term: the surviving action is first order in the phase and algebraic in the frame, so its Euler–Lagrange equations are the guidance equation and the constraints.</p>
+<h3 id="3-the-couplings-reach-is-fixed-by-type">3. The coupling's reach is fixed by type</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Bracket</th>
+<th>Type</th>
+<th>Temporal slot</th>
+<th>What the potential does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scale</td>
+<td>real central scalar</td>
+<td>density</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>phase</td>
+<td>central imaginary</td>
+<td>guidance</td>
+<td>shifts the momentum</td>
+</tr>
+<tr>
+<td>boost</td>
+<td>Hermitian</td>
+<td>spatial slots</td>
+<td>shifts the velocity</td>
+</tr>
+<tr>
+<td>rotor</td>
+<td>real vector part</td>
+<td>none</td>
+<td>nothing</td>
+</tr>
+</tbody>
+</table></div>
+<p>The potential is central and Hermitian, so it joins the phase bracket where the momentum is read and the boost bracket where the velocity is read; it cannot join the scale's, which is real central, and it cannot join the rotor's, which is a real vector part. In the one-form the only change is $d\theta_{\mathrm{pha}}\mapsto d\theta_{\mathrm{pha}}-\frac{2\pi ϙ}{h}\tilde A_\Phi$, and the rotor's term is untouched because the connection is central. Hence the density and the spin direction are exactly where the coupling does not reach; order zero's polarisation condition is unaffected, order one's density law is unaffected except through the velocity it carries, and order one's velocity law carries the connection.</p>
+<h3 id="4-cost-and-gain">4. Cost and gain</h3>
+<p>It costs the spin's curvature and the velocity's curvature — the order-two terms that would bend the density, the velocity field and the spin's frame. It costs nothing of the coupling, since the potential sits in the phase and boost slots while the deleted terms are gradients of the scale, the rapidity and the rotor angle — the two sets are disjoint. It buys the constraint structure as an exact statement: the boxed action's equations are the frame's algebra and the guidance equation, both exact about the chart, whereas a principle that kept the gradients would have a quantum potential in the way. It buys the comparison above, which no other family can make by inspection.</p>
+<h3 id="5-the-variation-seven-momenta-and-two-evolution-equations">5. The variation: seven momenta and two evolution equations</h3>
+<p>The boxed action is first order in seven of the eight coordinates, containing $\partial_{r_t'}\theta_{\mathrm{pha}}$ and no other rate, so seven momenta are $p_x=A_x(q)=0$ or fixed, and the phase gives the one non-trivial momentum $p_{\theta_{\mathrm{pha}}}=-\frac{h}{2\pi}c\rho_{\mathrm{num}}$. The Euler–Lagrange equations of the density and the guidance angle give the two evolution equations, the continuity equation for $\rho_{\mathrm{num}}$ and the guidance equation; the six remaining equations are the vanishing momenta. No boundary term appears, because a first-order action has no second derivative to integrate by parts, so the variation produces no surface term and no boundary condition. No multiplier is introduced: the parameterisation is exact, so the unit conditions of the boost and the rotor hold identically, and the constraints are the frame's algebra — the rapidity, the boost's axis and the rotor's three angles determined by the coordinates they are conjugate to.</p>
+<h3 id="6-currents-and-what-survives">6. Currents, and what survives</h3>
+<p>The phase's momentum is $-\frac{h}{2\pi}c\rho_{\mathrm{num}}$, so the particle density is $\rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ and the charge density follows, untouched by the coupling. The spin current is the free one, the rotor's conjugate momentum $-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$, because the rotor's bracket is a real vector part and the connection is central. The mass term removes the phase from the dynamics of the density and puts it into the guidance equation, so the charge is conserved without the mass appearing in its conservation law; the energy carries the mass. Covariance survives: the parent action is invariant and the limit touches no term, so the truncated functional is invariant and the truncation cannot break the local symmetry, because there is no truncation.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not derive the force: the type table says where the potential acts, not what the resulting motion is — the force is read from the gradient of the mass shell, in the equation-route companion. It does not settle the constraint algebra: whether the six constraints are first class or second class is the parent's central open question, and the limit inherits it. It does not produce a second current: the action has one symmetry and the word has two flows, and the mismatch is inherited. It does not make the anomalous moment appear: the rotor's bracket is unreachable by the coupling, so the boxed action has no slot for a moment that rotates the spin independently of the boost. It does not select a class of solutions, because it is not an approximation to anything: nothing is lost and nothing gained. The word exists where $N(\tilde\Xi)\ne0$, and the action is written in the chart's eight real coordinates.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The boxed action is the operator-setting action with the frame's gradient terms deleted, and those terms are the quantum potential's.</li>
+<li>Three quadratic gradient terms go, all at order two — the curvatures of density, rapidity and rotor angle — and nothing else.</li>
+<li>The potential reaches the phase and boost brackets and never the scale or rotor brackets, so the charge and the spin current are untouched.</li>
+<li>The variation gives seven fixed or vanishing momenta, one momentum $-\frac{h}{2\pi}c\rho_{\mathrm{num}}$, and two evolution equations, with no boundary term and no multiplier.</li>
+<li>Covariance survives exactly, while the constraint algebra, the force and any anomalous moment remain outside the article's reach.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The coupled Dirac non-quantum limit is the parent's boxed action, obtained by deleting three quadratic frame gradients — the quantum potential's terms — which leaves the guidance equation and the frame's constraints exact while the coupling reaches the phase and boost brackets only.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions section; the notation table and further reading; the verification notes; the extended discussion of the Madelung–Takabayasi correspondence.</li>
+</ul>
+<p>Kept: the claim; the symbol list; both displays and the premise; the deletion list and the three-row ledger; the bracket table and the type argument; the cost-and-gain accounting; the variation with its momentum count; the currents and the mass term's role; every non-claim and the domain restriction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coupled Klein–Gordon Equation in the Non-Quantum Limit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The connection enters the parent&#x27;s factorisation as one additive term inside the phase&#x27;s gradient, so it changes the mass shell, the transport…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-coupled-kleingordon-equation-in-the-non-quantum-limit-simplified"><strong>The Coupled Klein–Gordon Equation in the Non-Quantum Limit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The connection enters the parent's factorisation as one additive term inside the phase's gradient, so it changes the mass shell, the transport current and the criterion but changes no order: order zero becomes a mass shell whose gradient is exactly the Lorentz force, order one the mechanical current, and order two the unchanged quantum potential.</p>
+<p><strong>Symbols:</strong> $\tilde\nabla_{\mathrm{gco},\Phi}$ the gauge-covariant material gradient with $\kappa_{\mathrm{kin},\imath}=\partial_\imath\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_\imath$; $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $q$ the charge ($ϙ=-q$); $\omicron_{\mathrm{pot}}$ the scalar potential, $\vec A$ the vector potential, $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$; $\vec\pi=\vec\nabla_\Phi S-q\vec A$ the mechanical momentum, $\mathcal E=E-q\omicron_{\mathrm{pot}}$ the mechanical energy; $\rho_{\mathrm{num}}$ the proper density, $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}\mathcal E/(mc^{2})$, $\vec j_{\mathrm{mech}}=\rho_{\mathrm{num}}\vec\pi/m$; $\epsilon=1/(\pi_\Phi L)$ with $\pi_\Phi=2\pi\lvert\vec\pi\rvert/h$; $\delta$ the one-particle parameter; $Q_{\mathrm{qnt}}$ the quantum potential; $\digamma_{\mathrm{flx}}$ the magnetic flux.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-connection-term-two-substitutions">1. One connection term, two substitutions</h3>
+<p>The parent's exact identity is $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho e^{i\theta_{\mathrm{pha}}}e_t)=e^{i\theta_{\mathrm{pha}}}(\partial_\imath\varrho+i\varrho\kappa_{\mathrm{kin},\imath})e_t$ with $\kappa_{\mathrm{kin},\imath}=\partial_\imath\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_\imath$; the parenthesis is central, so the derivation is a computation among scalars and the connection enters once, as an additive term in one scalar. The pair is the free pair with two substitutions: $(\frac{\partial S}{\partial r_t'}+\frac{q\omicron_{\mathrm{pot}}}{c})^{2}-\lvert\vec\nabla_\Phi S-q\vec A\rvert^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{\varrho}$ and $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec\pi)+\frac{\partial}{\partial r_t'}(\rho_{\mathrm{num}}(\partial_{r_t'}S+\frac{q\omicron_{\mathrm{pot}}}{c}))=0$; the second's temporal bracket is $-\mathcal E/c$. The mass shell in mechanical variables is $\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}$: the quantum potential is the free one, because it is built from the scale, the scale is inert under the symmetry group, and no derivative of the potential reaches it.</p>
+<h3 id="2-the-criterion-must-be-written-on-the-mechanical-momentum">2. The criterion must be written on the mechanical momentum</h3>
+<p>$\epsilon=1/(\pi_\Phi L)$ with $\pi_\Phi=\frac{2\pi\lvert\vec\pi\rvert}{h}$ and $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$, because the covariant derivative differentiates the phase's gradient minus the potential's contribution. The canonical gradient fails: under $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+\frac{2\pi q\Gamma}{h}$ it shifts by $q\vec\nabla_\Phi\Gamma$ while $\vec A$ shifts by $\vec\nabla_\Phi\Gamma$, and the two cancel inside $\vec\pi$, which is invariant. The order table is the free table with one substitution.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Object</th>
+<th>Order in $\epsilon$</th>
+<th>Kept by the limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal E$, $\vec\pi$</td>
+<td>$0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\frac{h}{2\pi}\vec\nabla_\Phi\ln\varrho$</td>
+<td>$1$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/\varrho$</td>
+<td>$2$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nothing in the table mentions the potential's strength: a large potential shifts the leading terms and creates no parameter, so the coupling costs no accuracy. The second parameter $\delta=1/(2\pi\nu_mL)$ does not involve the connection, because the Compton wavelength is the field's and not the potential's; the coupling changes neither parameter.</p>
+<h3 id="3-order-zero-the-mass-shell-and-the-lorentz-force">3. Order zero: the mass shell and the Lorentz force</h3>
+<p>Deleting the quantum potential gives $\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}$, the mass shell of a charge $q$ in the potentials, written in mechanical energy and momentum — the two invariant combinations, the free article's invariants being their limits; the eikonal is again a normalisation and not an energy balance. The flow is $\vec v=\frac{d\vec x}{dt'}=\frac{c^{2}\vec\pi}{\mathcal E}$ with $\lvert\vec v\rvert&lt;c$ where $\mathcal E^{2}&gt;0$, so velocity is mechanical momentum over mechanical energy and the bound is the shell's own content. The shell's gradient is the Lorentz force exactly: with $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$ and $\vec B=\vec\nabla_\Phi\times\vec A$, $-\frac{c^{2}}{2\mathcal E}\partial_i(\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2})=\frac{d\pi_i}{dt'}-q(\vec E+\vec v\times\vec B)_i$, so on the shell $\frac{d\vec\pi}{dt'}=q(\vec E+\vec v\times\vec B)$ with $\vec v=\frac{c^{2}\vec\pi}{\mathcal E}$. Two identities carry it: the mixed derivatives of $S$ commute, producing $-\partial_{t'}\pi_i-q\partial_{t'}A_i$; and $\vec\pi$ is a gradient minus $q\vec A$, producing the curl of $\vec A$ with the right sign. The force bracket is the non-relativistic companion's but the kinematics is not: there $\vec\pi=m\vec v$ and here $\vec\pi=\gamma m\vec v$. The magneto-static check: for $\vec E=0$ and uniform $\vec B$, the characters are helices with $p_\parallel$ constant and $p_\perp$ turning at the relativistic Larmor rate $qB/\gamma m$, reducing to the classical one as $\beta\to0$.</p>
+<h3 id="4-order-one-the-mechanical-current-and-two-vorticities">4. Order one: the mechanical current and two vorticities</h3>
+<p>The transport is $\frac{\partial\rho_{\mathrm{chg}}}{\partial r_t'}+\vec\nabla_\Phi\cdot\vec j_{\mathrm{mech}}=0$ with $\vec j_{\mathrm{mech}}=\frac{\rho_{\mathrm{num}}}{m}\vec\pi$ and $\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}\mathcal E}{mc^{2}}$, the mechanical energy in the charge density and the mechanical momentum in the current; both are invariant and the free pair's were not. It is exact and the limit does not touch it: no term is dropped at any order, and the current's carrier is the mechanical momentum. The current velocity's vorticity is the field's exactly: with $\vec V=\vec\pi/m$, $\vec\nabla_\Phi\times\vec V=\frac{1}{m}\vec\nabla_\Phi\times(\vec\nabla_\Phi S-q\vec A)=-\frac{q}{m}\vec B$, because the curl of a gradient vanishes — the canonical flow is irrotational and the current flow rotational exactly where the field is, both inherited. The kinematic velocity's vorticity is not: with $\vec v=c^{2}\vec\pi/\mathcal E$ and $\Gamma=\mathcal E/c^{2}$, $\vec\nabla_\Phi\times\vec v=-\frac{q}{\Gamma}\vec B+\vec\nabla_\Phi(\frac{1}{\Gamma})\times\vec\pi$, whose second term is absent non-relativistically because there $\Gamma=m$ is constant and the two velocities coincide — a relativistic flow in a static electric field is rotational even where $\vec B$ vanishes. The circulation inherits the quantisation with the flux: for a loop bounding a surface no node crosses, $\oint\vec\pi\cdot d\vec l=hn-q\digamma_{\mathrm{flx}}$, the relativistic circulation of the mechanical momentum, which the limit neither produces nor modifies.</p>
+<h3 id="5-order-two-unchanged-and-what-the-coupling-costs">5. Order two unchanged, and what the coupling costs</h3>
+<p>The discarded term is $Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}=-\frac{hc}{8\pi^{2}\nu_m}[\frac12\Box_\Phi\ln\rho_{\mathrm{num}}+\frac14(\partial\ln\rho_{\mathrm{num}})^{2}]$, the free article's two forms, with nothing about the coupling in either. Its size is the free size in both denominators: against the rest energy $\delta^{2}=\frac{h^{2}}{4\pi^{2}}/(m^{2}c^{2}L^{2})$, against the kinetic energy $\epsilon^{2}$; neither involves $q$, so a strong potential does not make the approximation worse. The coupling costs nothing in accuracy — the three orders are the free three, the deleted term the free term, both parameters the free parameters: it is leading in the value of every term and absent from the count of all of them. It costs one hypothesis, stated and not met: $\vec\pi$ contains $\vec A$, so the criterion's meaning requires the potential to vary slowly on the length $L$. It gains three exact statements — the current is invariant, the current velocity's vorticity is the field's, the circulation is quantised with the flux — none semiclassical. It changes one thing qualitatively: the vorticities, since the kinematic and current velocities coincide non-relativistically and here differ by $\gamma$, so there are two statements and the second carries the energy's gradient.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the coupling costs accuracy: a large potential shifts the leading terms and creates no parameter. It does not claim the canonical gradient can carry the criterion, and it does not claim the slow-potential hypothesis is met — only stated. It does not claim the circulation quantisation or the vorticity results as semiclassical: they are the exact pair's, and the limit's role is to leave them. The covariant Madelung pair for a charged scalar, the mass shell in mechanical variables, the Lorentz force from a Hamilton–Jacobi equation and the vorticity of a charged flow are standard; the ordering of the parent's pair and the two vorticities are what is added. The restriction is the parent's central field.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The connection enters as one additive term inside the phase's gradient, giving the free pair with two substitutions and an unchanged quantum potential.</li>
+<li>The criterion must be written on the invariant mechanical momentum, and the order table mentions no potential strength.</li>
+<li>Order zero is the mass shell in mechanical variables, whose gradient is exactly the Lorentz force with relativistic kinematics.</li>
+<li>Order one is the exact transport with an invariant current, whose vorticity is the field's while the kinematic velocity's vorticity is not.</li>
+<li>The coupling costs no accuracy, one stated slow-potential hypothesis, and changes only the vorticities qualitatively.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the connection adds one term inside the phase gradient, the coupled non-quantum limit is the free one with two substitutions: the same three orders, an unchanged quantum potential, and at order zero a mass shell whose gradient is exactly the Lorentz force.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions; the notation table, further reading and verification; the summary's restatement.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the factorisation and substitutions; the criterion argument and order table; the mass shell, flow, exact force derivation and magneto-static check; the mechanical current, both vorticities and the flux-quantised circulation; the quantum potential's forms and sizes; the costs, gains and qualitative change; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

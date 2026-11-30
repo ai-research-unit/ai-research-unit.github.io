@@ -71,6 +71,9 @@
     <main class="article">
       <div class="article-body">
         <h1 id="the-computational-cost-of-biquaternion-arithmetic"><strong>The Computational Cost of Biquaternion Arithmetic</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-computational-cost-of-biquaternion-arithmetic_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 <h2 id="introduction">Introduction</h2>
 <p>The companion articles develop the biquaternion algebra as mathematics: its conjugations, its subspaces, its ideals, its spectrum. This article asks a different question about the same object. <strong>What does one product cost?</strong> A biquaternion has four complex coefficients, hence eight real parameters, and the naive count of the real multiplications needed to multiply two of them is not sixteen but <strong>sixty-four</strong>. That count can be reduced to <strong>twenty-four</strong>, and the reduction is not a programming trick: it is a bilinear identity, of the same family as Gauss's three-multiplication rule for complex numbers and as Karatsuba's rule for polynomials.</p>
 <p>The result is interesting for a reason worth stating at the outset. The algebra $\mathbb{B}$ is isomorphic to the complex matrix algebra $M_2(\mathbb{C})$, and an isomorphism usually means that the two objects cost the same. They do — but the biquaternion form stores the same information in a smaller working array, and the bilinear identity exploits exactly the redundancy that the isomorphism creates. The algebra is therefore not a more expensive way of writing a complex matrix; it is a way of writing it that leaves the arithmetic cheaper or equal, component by component.</p>

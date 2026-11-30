@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Coupling and the Total Action with the Standard Model (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Minimal coupling is a substitution and nothing else — the Einstein–Hilbert term plus the flat-space Standard Model Lagrangian under, in every…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="minimal-coupling-and-the-total-action-with-the-standard-model-simplified"><strong>Minimal Coupling and the Total Action with the Standard Model (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/minimal-coupling-and-the-total-action-with-the-standard-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Minimal coupling is a substitution and nothing else — the Einstein–Hilbert term plus the flat-space Standard Model Lagrangian under $\partial_\imath\to D_\imath$, $\digamma_{\mathrm{met}}\to G_{\imath\jmath}$ in every contraction and $1\to\sqrt{|g|}$ on the measure — and the substitution is exactly blind to the internal group, fixes none of four curvature couplings, and does not survive the vacuum energy quantitatively.</p>
+<p><strong>Symbols:</strong> $\tilde E_{\Phi,\imath}$ the frame legs with Gram matrix $g_{\imath\jmath}$, inverse $G_{\imath\jmath}$, dual frame $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$, volume density $\sqrt{|g|}$; $\Theta_{\imath\jmath}$ the source array, $R$ the scalar curvature, $\mathcal G_{\imath\jmath}$ the Einstein tensor; $\Xi_{\mathrm{Hig}}$ the Higgs doublet, $\tilde\Xi_f,\tilde\Xi_g$ fermion fields, $Y_{fg}$ Yukawa couplings, $V$ the scalar potential, $\xi$ the dimensionless coefficient of $R\,\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$; $A_{a,\imath}t_a$ the gauge connection in the adjoint, $F_{a,\imath\jmath}=\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}+g_4f_{abc}A_{b,\imath}A_{c,\jmath}$ the field strength, $g_4$ the gauge coupling, $f_{abc}$ the structure constants; $\vec\Gamma_\imath$ the spin connection in the six-dimensional Lie subspace, $\gamma_\imath$ the gamma matrices, $D_\imath$ the covariant derivative; $\mathcal L_{\mathrm{gf}},\mathcal L_{\mathrm{gh}}$ gauge-fixing and ghost terms; $S_{cab}$ the spin tensor; $m_f$ fermion masses, $G$ Newton's constant, $c$ the light speed, $m_p$ the proton mass, $e$ the charge, $\epsilon_0$ the permittivity, $M_{\mathrm{Pl}}$ the Planck mass, $M_{\mathrm{VR}}$ the corpus's scale, $\Lambda$ the cosmological constant, $E$ an energy, $\Lambda_{\mathrm{cut}}$ a cutoff, $T$ the trace, $\rho$ and $p$ density and pressure, $\Box$ the wave operator.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-coupling-is-blind-to-the-internal-group-exactly">1. The coupling is blind to the internal group, exactly</h3>
+<p>A frame is a quadruple of elements of $\mathbb B_\Phi$, an internal index labels a copy of the field, and the two structures are a tensor product, so every term of the matter Lagrangian is an internal singlet and the gravitational coupling of a gauge multiplet is the coupling of its spin and nothing else. The claim follows: the gravitational coupling of a field depends on the field's spin alone, and its gauge representation, colour, hypercharge and generation number are invisible to the frame — so one article serves both phases of the content, and $\Theta$ is a sum over spin structures, not over particles.</p>
+<h3 id="2-the-three-entries-sector-by-sector">2. The three entries, sector by sector</h3>
+<p>The preceding article separates the three ways a frame enters an action; applied to the content, the separation is the article's transcription.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Sector</th>
+<th>Measure</th>
+<th>Inverse Gram</th>
+<th>Intrinsic legs</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar, Higgs</td>
+<td>yes</td>
+<td>yes</td>
+<td>no</td>
+<td>$\partial_\imath\Xi_{\mathrm{Hig}}$ contracted with $G$; no spin</td>
+</tr>
+<tr>
+<td>gauge</td>
+<td>yes</td>
+<td>twice</td>
+<td>no</td>
+<td>$F$ is a two-form and needs no connection</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td>$\gamma_\imath$ and $\vec\Gamma_\imath$ are not functions of $g$</td>
+</tr>
+<tr>
+<td>ghost</td>
+<td>yes</td>
+<td>yes</td>
+<td>no</td>
+<td>a scalar with the wrong statistics</td>
+</tr>
+<tr>
+<td>gravity</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td>the frame is the variable, not a field on it</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gauge row is the surprising one: the field strength contains no connection beyond the gauge one, because it is a two-form. The fermion row is the expensive one and the only expedient the standard construction also needs: in ordinary general relativity the metric cannot contract with a spinor, so a vierbein must be introduced, whereas here the frame is already the primitive and the vierbein is not an addition — that is the framework's structural gain.</p>
+<h3 id="3-the-total-action-and-the-assembled-source">3. The total action and the assembled source</h3>
+<p>The action is $S=\int d^{4}x\sqrt{|g|}[(c^{4}/16\pi G)R+\mathcal L_{\mathrm{SM}}]$ with $\mathcal L_{\mathrm{SM}}$ the gauge term $-\frac14G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}$, the fermion term $-\sum_f\bar{\tilde\Xi}_f\gamma_\imath D_\imath\tilde\Xi_f$, the Higgs term $-\frac12G_{\imath\jmath}(D_\imath\Xi_{\mathrm{Hig}})^{\dagger}(D_\jmath\Xi_{\mathrm{Hig}})-V$, the Yukawa term $-(Y_{fg}\bar{\tilde\Xi}_f\Xi_{\mathrm{Hig}}\tilde\Xi_g+\text{h.c.})$, plus $\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}$, with $D_\imath\tilde\Xi=(\partial_\imath+\vec\Gamma_\imath+A_{a,\imath}t_a)\tilde\Xi$ and $D_\imath\Xi_{\mathrm{Hig}}=(\partial_\imath+A_{a,\imath}t_a)\Xi_{\mathrm{Hig}}$. Four places a reader loses a factor: the two connections are added and they commute, acting on different tensor factors; the scalar carries no spin connection, since a scalar is blind to it and writing it in is the standard error; the Yukawa term needs no derivative and enters $\Theta$ only through the measure, which is why fermion masses are invisible to the frame; and the measure is one and not many, since $\det E=\sqrt{|g|}$ for a frame whose Gram matrix is $g$. The source is the sum of four contributions — gauge $\Theta_{\mathrm{g},\imath\jmath}=F_{a,\imath n}F_{a,\jmath}{}^{n}-\frac14g_{\imath\jmath}F_a^{2}$, scalar $\Theta_{\mathrm{s},\imath\jmath}=\partial_\imath\Xi_{\mathrm{Hig}}^{\dagger}\partial_\jmath\Xi_{\mathrm{Hig}}+g_{\imath\jmath}\mathcal L_{\mathrm{Higgs}}$, fermion $\Theta_{\mathrm{f},\imath\jmath}=\Theta_{\mathrm{can},\imath\jmath}+\text{(Belinfante)}$, and Yukawa $\Theta_{\mathrm{Y},\imath\jmath}=g_{\imath\jmath}\mathcal L_{\mathrm{Yukawa}}$ — and the trace is the physics: $\sum_\imath\varepsilon_\imath\Theta_{\imath\imath}=-(\partial\Xi_{\mathrm{Hig}})^{2}-4V-\sum_fm_f\bar{\tilde\Xi}_f\tilde\Xi_f$, with the scalar masses already inside $-4V$ since $V$ carries $-\mu^{2}\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$. The gauge trace vanishes classically; QCD's contribution to the trace is the anomaly term $(\beta(g_4)/2g_4)\sum\varepsilon_\imath\varepsilon_\jmath F^{2}$, which is not a mass at all; and the fermion's antisymmetric part $-\frac12\sum_c\varepsilon_c\partial_cS_{cab}$ is a total divergence carrying no charge, so it is neither lost nor needed.</p>
+<h3 id="4-the-improvement-verified">4. The improvement, verified</h3>
+<p>The dictionary is exact for every $\mathcal L$, so two Lagrangians differing by a term with no effect on the equations of motion give different sources; the difference for a real scalar is $\Delta\Theta_{\imath\jmath}=\xi(\digamma_{\mathrm{met},\imath\jmath}\Box-\partial_\imath\partial_\jmath)\xi_{\mathrm{scl}}^{2}$, which is exactly what the variation of $\xi R\xi_{\mathrm{scl}}^{2}$ produces at leading order. Four verified statements: the divergence vanishes identically, $\partial_\imath\Delta\Theta_{\imath\jmath}=\xi(\partial_\jmath\Box-\Box\partial_\jmath)\xi_{\mathrm{scl}}^{2}=0$, by commuting derivatives; the total charges are unchanged exactly, since $\Delta\Theta_{00}=-\xi\Delta_{\mathrm{space}}\xi_{\mathrm{scl}}^{2}$ is a spatial divergence; the local density moves by about half its magnitude, the period-averaged ratio $\int|\Delta\Theta_{00}|/\int|\Theta_{00}|$ being $0.50$ at $\xi=1/6$ and peaking at $0.82$; and the trace fixes the value of $\xi$, since $\sum_\imath\varepsilon_\imath\Theta_{\imath\imath}=(6\xi-1)(\partial\xi_{\mathrm{scl}})^{2}+6\xi\xi_{\mathrm{scl}}\Box\xi_{\mathrm{scl}}-4V$, so on shell $\sum_\imath\varepsilon_\imath\Theta_{\imath\imath}=(6\xi-1)(\partial\xi_{\mathrm{scl}})^{2}+6\xi\xi_{\mathrm{scl}}V'(\xi_{\mathrm{scl}})-4V$, and $\xi=1/6$ is the unique value at which the derivative term disappears, leaving $\xi_{\mathrm{scl}}V'-4V$, the potential's own response to a rescaling. So the source of a matter action on a frame is not unique, and the non-uniqueness is exactly the freedom to add $\xi R\xi_{\mathrm{scl}}^{2}$ — the improvement and that coupling are one freedom, not two.</p>
+<h3 id="5-four-couplings-the-content-does-not-fix-and-the-two-numbers-that-set-the-scale">5. Four couplings the content does not fix, and the two numbers that set the scale</h3>
+<p>Power counting finds thirteen dimension-four entries, four of which couple to the frame's own curvature and none of which minimal coupling selects: $\xi R\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$, which changes the source locally by $O(1)$ and is fixed by nothing in the content; $R\,F^{2}$ and $R\,\bar{\tilde\Xi}\tilde\Xi$, the same for the other sectors, also fixed by nothing; the two curvature squares $R^{2}$ and the Ricci square, suppressed by $(E/M_{\mathrm{VR}})^{2}$; and $\Lambda$, the vacuum's energy, measured and unexplained. The ambiguity cannot be argued away as a total derivative, because gravity is local: the dictionary is a pointwise variation, so a total derivative changes the local source even when it changes no charge. The two numbers that set the scale: for two protons, $Gm_p^{2}/(e^{2}/4\pi\epsilon_0)=8.1\times10^{-37}$ and $(m_p/M_{\mathrm{Pl}})^{2}=5.9\times10^{-39}$, so at single-particle energies the gravitational contribution is smaller than the electromagnetic one by thirty-six orders of magnitude — a statement about the ratio, not about measurement. And the vacuum energy is where the substitution visibly fails: the potential's minimum contributes $\langle V\rangle$ to $\Theta$ and hence to $\Lambda$, the zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}$, and three cutoffs give three unacceptable answers — Planck, $1.2\times10^{19}\ \mathrm{GeV}$, an excess of $5.5\times10^{120}$; electroweak, $246\ \mathrm{GeV}$, $9.1\times10^{53}$; QCD, $0.2\ \mathrm{GeV}$, $4.0\times10^{41}$ — the dependence on the cutoff being the point, since the prescription has no cutoff-free meaning for the vacuum. Left open: the spin connection's equation, since the Dirac sector computes the form of the frame variation but not the equation for $\vec\Gamma_\imath$; the functional whose frame variation is $\mathcal G_{\imath\jmath}$; the value of $\xi$ and of the three curvature-square coefficients, the last three suppressible below $M_{\mathrm{VR}}$ with a stated cost while $\xi$ is not suppressed and cannot be; the vacuum energy; and the quantum-to-classical passage.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim minimal coupling selects the curvature couplings: it fixes none of the four. It does not claim the improvement is a total derivative in a sense that makes it irrelevant: gravity is local. It does not claim $\xi$ is determined by the content: it is not, and the corpus's domain does not suppress it. It does not claim the vacuum energy is explained: it is measured and unexplained. It does not claim the spin connection is derived or its equation solved. It does not claim the functional whose variation is the Einstein tensor exists. It does not claim the fermion's antisymmetric part is lost: it is charge-free and retained locally.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Minimal coupling is the substitution of covariant derivative, inverse Gram matrix and volume density into the flat-space Standard Model action plus the Einstein–Hilbert term.</li>
+<li>It is exactly blind to the internal group, so the gravitational coupling depends on spin alone and one source serves gauge, scalar and fermion sectors.</li>
+<li>The gauge sector needs no spin connection, the scalar none, and the fermion one the corpus does not derive, while the vierbein stops being an addition.</li>
+<li>The source is not unique: the freedom is exactly the $\xi R\xi_{\mathrm{scl}}^{2}$ coupling, whose improvement leaves charges fixed, moves the local density by $0.50$ at $\xi=1/6$, and fixes $\xi=1/6$ through the trace.</li>
+<li>Four curvature couplings are unfixed and the vacuum energy fails by $5.5\times10^{120}$ at the Planck cutoff, while the gravitational coupling is smaller than the electromagnetic by thirty-six orders at particle energies.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Minimal coupling writes the Standard Model on a frame and is exactly blind to internal quantum numbers, but it is a substitution that fixes none of four curvature couplings, leaves the source ambiguous up to one improvement term and fails quantitatively on the vacuum energy.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The detailed factor bookkeeping in the displayed Lagrangian; the three failed arguments against the ambiguity; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the blindness argument; the five-row sector table; the action, both derivatives, the four factor remarks, the four source contributions and the trace with the QCD anomaly; the improvement with $0.50$, $0.82$ and $\xi=1/6$; the four unfixed couplings; the two scale ratios; all three vacuum-energy cutoffs and excesses; every open item and non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

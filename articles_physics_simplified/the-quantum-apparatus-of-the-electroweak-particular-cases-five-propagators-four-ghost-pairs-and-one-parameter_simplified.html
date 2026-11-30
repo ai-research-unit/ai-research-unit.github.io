@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every worked electroweak article in this category uses one borrowed apparatus — five propagator types, four ghost pairs, and the single parameter —…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter-simplified"><strong>The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every worked electroweak article in this category uses one borrowed apparatus — five propagator types, four ghost pairs, and the single $R_\xi$ parameter $\zeta$ — with the Goldstone equivalence theorem as the physical statement, and the inventory is a count of the parent article's construction, not a second construction.</p>
+<p><strong>Symbols:</strong> $\Pi\equiv-\sum_\imath p_\imath p_\imath$ the positive momentum invariant ($M^2$ on shell); $P_{\imath\jmath}=\delta_{\imath\jmath}+p_\imath p_\jmath/\Pi$ the transverse projector and $L_{\imath\jmath}=-p_\imath p_\jmath/\Pi$ the longitudinal one; $\zeta$ the gauge parameter; $\xi_a$ ($a=1,2$) and $\xi_0$ the charged and neutral Goldstones; $c_\pm,c^Z,c^A$ the ghost pairs; $M_W,M_Z,M_H$ the masses. Scope: the theory below $M_{\mathrm{VR}}$ in the basis $(W_1,W_2,W_3,B)$ rotated to $(W^\pm,Z,A)$, with the doublet's three Goldstones and the Higgs. The fermion propagators belong to the matter sector and are not part of this gauge-and-scalar count.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-formula-covers-the-whole-family">1. One formula covers the whole family</h3>
+<p>$$
+D_{\imath\jmath}(p)=\frac{P_{\imath\jmath}}{\Pi-M^{2}}+\frac{\zeta\,L_{\imath\jmath}}{\Pi-\zeta M^{2}} .
+$$</p>
+<p>The five types are simply the five fields this formula covers:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>propagator</th>
+<th>pole</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>massive vector</td>
+<td>$\dfrac{P_{\imath\jmath}}{\Pi-M^{2}}+\dfrac{\zeta L_{\imath\jmath}}{\Pi-\zeta M^{2}}$</td>
+<td>$\Pi=M^{2}$, $\Pi=\zeta M^{2}$</td>
+</tr>
+<tr>
+<td>photon</td>
+<td>$\dfrac{P_{\imath\jmath}}{\Pi}+\dfrac{\zeta_A L_{\imath\jmath}}{\Pi}$</td>
+<td>$\Pi=0$ only</td>
+</tr>
+<tr>
+<td>Goldstone</td>
+<td>$\dfrac{1}{\Pi-\zeta M^{2}}$</td>
+<td>$\Pi=\zeta M^{2}$</td>
+</tr>
+<tr>
+<td>ghost</td>
+<td>$\dfrac{1}{\Pi-\zeta M^{2}}$</td>
+<td>$\Pi=\zeta M^{2}$</td>
+</tr>
+<tr>
+<td>physical scalar</td>
+<td>$\dfrac{1}{\Pi-M_H^{2}}$</td>
+<td>$\Pi=M_H^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The massive vector type is realised three times ($W^+$, $W^-$, $Z$), the photon once, the Goldstone three times (two charged, one neutral), the ghost four times (two charged, one neutral, one photonic), the physical scalar once. The physical count is $12$: three massive vectors at three polarisations each, the photon at two, the Higgs at one — the three Goldstones and four ghosts are unphysical and contribute nothing.</p>
+<p>The photon is the $M=0$ case of the same formula: its longitudinal term is $\zeta_A L_{\imath\jmath}/\Pi$ and the pole at $\Pi=0$ is the only one, because it has no mass to make a $\zeta$-pole. The transverse residue at $\Pi=M^2$ is $P_{\imath\jmath}$ and carries no $\zeta$; the longitudinal pole at $\Pi=\zeta M^2$ is the unphysical one.</p>
+<h3 id="2-four-functionals-four-ghost-pairs-and-the-one-electroweak-addition">2. Four functionals, four ghost pairs, and the one electroweak addition</h3>
+<p>The ghost sector is the Faddeev–Popov determinant of four functionals: $G_a=\partial\!\cdot\!W_a-\zeta M_W\xi_a$ for $a=1,2$, $G^Z=\partial\!\cdot\!Z-\zeta M_Z\xi_0$, and $G^A=\partial\!\cdot\!A$ — four functionals, hence four parameters if weighted independently, or one if a common $\zeta$ is used.</p>
+<p>The $-\zeta M\xi$ insertion is the one addition the electroweak theory makes to the Yang–Mills functional. The ghosts are four pairs, $c_\pm$ with multiplicity two, $c^Z$ with multiplicity one, $c^A$ with multiplicity one, and their masses follow the Goldstones: $\zeta M_W^2$ for the charged pair, $\zeta M_Z^2$ for the neutral, and $0$ for the photon's ghost — that zero being the statement that $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken.</p>
+<p>The relative minus of a closed ghost loop is the measure's, not the propagator's; ghost number is $+1$ for $c$ and $-1$ for $\bar{c}$, and the ghost fields live in the Grassmann envelope $\mathbb{B}\otimes\Lambda$, not in $\mathbb{B}$ itself.</p>
+<h3 id="3-the-one-parameter-is-a-coordinate-and-its-three-limits-are-why-the-family-is-used">3. The one parameter is a coordinate, and its three limits are why the family is used</h3>
+<p>$\zeta$ is not a physical parameter, but it is renormalised: three things move with it — the Goldstone mass, the ghost mass, and the position of the longitudinal pole — and none of them appears in an $S$-matrix element, so a calculation that quotes one of them as a result has quoted a coordinate.</p>
+<p>The three standard limits: at $\zeta=1$ the propagator is diagonal in the Lorentz indices, the Goldstone and ghost have mass $M$, and the cancellation is between fields of equal mass — the Feynman–'t Hooft condition. At $\zeta=0$ the longitudinal term is absent, the Goldstone and ghost become massless and their poles move to $\Pi=0$ — the Landau condition, the best representative for ultraviolet questions. At $\zeta\to\infty$ the vector propagator tends to the Proca form and the Goldstone and ghost masses diverge and decouple — the unitary condition, exact for tree-level questions about the physical spectrum and wrong for loops.</p>
+<p>The unitary limit is exact because $p_\imath p_\jmath=-\Pi L_{\imath\jmath}$, and the deviation at finite $\zeta$ is $\Pi L_{\imath\jmath}/(M^2(\Pi-\zeta M^2))$, of order $1/\zeta$ and not of order of the off-shellness — so the Proca propagator is the $\zeta\to\infty$ limit and not a separate object.</p>
+<h3 id="4-the-goldstone-equivalence-theorem-is-the-physical-statement">4. The Goldstone equivalence theorem is the physical statement</h3>
+<p>At high energy an external longitudinal $W$ or $Z$ is equivalent to the corresponding Goldstone, up to corrections of order $M/E$; this is why the Goldstones can be counted as degrees of freedom without being observed.</p>
+<p>The $\zeta$-pole is shared by the Goldstone and the ghost at $\Pi=\zeta M^2$, and at $\zeta=1$ all three poles coincide with the physical one — the structural reason the $\zeta$-dependent parts cancel in loops, a statement about pole positions rather than about diagrams.</p>
+<p>The theorem is not a new vertex: it is a relation between amplitudes, holding because the longitudinal polarisation vector grows with energy while the Goldstone coupling does not, and it is the reason the table's unphysical entries are allowed to exist.</p>
+<h3 id="5-what-the-count-does-not-do">5. What the count does not do</h3>
+<p>It does not re-derive the fixing: the Faddeev–Popov identity, the ghost action and the $R_\xi$ propagator are the parent article's, and this section counts them. It does not add a sixth propagator type: the fermions are the matter sector's and a "fermion propagator" would be a different sector's line, not a sixth gauge-and-scalar type. It does not make $\zeta$ physical: the spectrum is the same at every $\zeta$, and the $\zeta$-pole is not promoted to a particle. And the inventory is not a second derivation — it is the place the later articles cite.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One formula, a transverse part $P/(\Pi-M^2)$ plus a longitudinal part $\zeta L/(\Pi-\zeta M^2)$, covers all five propagator types: massive vector, photon, Goldstone, ghost and physical scalar.</li>
+<li>The types are realised as three massive vectors, one photon, three Goldstones, four ghosts and one scalar, giving a physical count of $12$.</li>
+<li>Four Faddeev–Popov functionals give four ghost pairs whose masses follow the Goldstones, $\zeta M_W^2$, $\zeta M_Z^2$ and $0$, the zero being the unbroken electromagnetic group.</li>
+<li>$\zeta$ is a coordinate, not a parameter, with three limits — Feynman–'t Hooft at $\zeta=1$, Landau at $\zeta=0$, unitary at $\zeta\to\infty$, where the Proca form is recovered exactly up to corrections of order $1/\zeta$.</li>
+<li>The Goldstone equivalence theorem, with corrections of order $M/E$, is the physical statement that makes the unphysical entries permissible, and the whole inventory is borrowed rather than re-derived.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The electroweak apparatus is five propagator types, four ghost pairs and the one coordinate $\zeta$ — the spectral content of the Goldstone equivalence theorem — and this article counts it once so the category's worked articles can cite a single place.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's two framing statements and the position note, the checks list, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim and scope with the excluded fermion lines; the symbol list; the master propagator formula; the full five-row table with poles; the multiplicity of each type and the count of $12$; the photon as the $M=0$ case with its single pole and $\zeta$-free transverse residue; the four functionals with the $-\zeta M\xi$ insertion; the four ghost pairs with their three masses and the meaning of the zero; the ghost-number and Grassmann remarks; the $\zeta$ coordinate argument; all three limits; the $1/\zeta$ deviation and $p_\imath p_\jmath=-\Pi L_{\imath\jmath}$; the equivalence theorem with $M/E$; the shared pole and the $\zeta=1$ coincidence; the "not a new vertex" statement; and the three things the count does not do.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

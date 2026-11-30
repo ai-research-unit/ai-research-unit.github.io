@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Coupled Proca Equation in Polar Variables (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Substituting the exact four-factor polar word into the coupled Proca action turns it into a quadratic form in the eight gradients with a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-coupled-proca-equation-in-polar-variables-simplified"><strong>The Lagrangian and the Coupled Proca Equation in Polar Variables (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Substituting the exact four-factor polar word $\tilde A=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\hat u_{\mathrm b})\tilde u_{\mathrm r}(\theta_{\mathrm{axr}},\hat u_{\mathrm r})$ into the coupled Proca action turns it into a quadratic form in the eight gradients with a field-dependent metric and a mass potential $\varrho^{2}R(\text{frame})$, the connection entering as a shift of the phase gradient alone — and because the word is a bijection onto one branch of the N-regular set, no Lagrange multipliers are needed, but the branch itself is an input and not an output.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$; $\tilde A$ the complex potential; $\varrho&gt;0$ the scale (modulus); $\theta_{\mathrm{pha}}$ the central phase; $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\hat u_{\mathrm b})$ the boost factor with rapidity $\theta_{\mathrm{rpd}}$ and boost axis $\hat u_{\mathrm b}$; $\tilde u_{\mathrm r}(\theta_{\mathrm{axr}},\hat u_{\mathrm r})$ the rotor with rotor angle $\theta_{\mathrm{axr}}$ and rotor axis $\hat u_{\mathrm r}$; $\tilde F$ the field strength; $\operatorname{Sc}$ scalar part, $\natural$ quaternion conjugation, $*$ Hermitian conjugation; $\nu_m=\frac{mc}{h}$; $ϙ$ the charge, $A_\imath$ the connection components; $q=(q_1,\dots,q_8)$ the eight parameters, $G$ the chart's metric, $(G^{-1})_{ab}$ its inverse; $\mathcal L$ the Lagrangian density; $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ a constant central unit; $\rho_{\mathrm{chg}}$ the charge density; $r_t^{\prime}$ the material time; $R(\text{frame})$ the frame function in the mass term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-word-is-exact-so-nothing-is-constrained">1. The word is exact, so nothing is constrained</h3>
+<p>The substitution is a four-factor word with eight real parameters — scale, central phase, boost (rapidity plus axis) and rotor (angle plus axis) — and it is a bijection onto the N-regular set, so the eight parameters are coordinates on the carrier's units and the substitution loses nothing and adds no constraint. Hence no Lagrange multiplier is needed for the unit conditions: the frame is invertible by construction, $\tilde U\tilde U^{\natural}=1$ and $\tilde u\tilde u^{\natural}=1$ are not constraints on the eight parameters, and the phases and angles are coordinates rather than constrained variables. The Hessian with respect to the eight velocities is the metric $G$ and not a matrix with zero eigenvalues, since the action is second order in the material time.</p>
+<h3 id="2-the-mass-term-becomes-scale-squared-times-a-frame-function">2. The mass term becomes scale squared times a frame function</h3>
+<p>Substituting the word into the invariant length gives $\operatorname{Sc}(\tilde A^{*}\tilde A^{\natural})=\varrho^{2}R(\text{frame})$, with $R$ a function of the frame's angles alone: the central phase cancels between $\tilde A^{*}$ and $\tilde A^{\natural}$, the scalar and vector potentials have become the scale and the frame, and the mass term depends on them only through the invariant length. With the rotor trivial the function is one, $\operatorname{Sc}(\tilde A^{*}\tilde A^{\natural})=\varrho^{2}$ for every rapidity and boost axis, to $10^{-14}$ over random draws, because the boost is a Lorentz transformation and the invariant length is Lorentz invariant. With the rotor engaged the value departs from $\varrho^{2}$, and the departure separates two cases: axis parallel or antiparallel to the boost's gives one ratio, a general axis another. The consequence the article draws: because the mass term carries no derivative it cannot change the rank of the kinetic Hessian, and because it depends on the frame it is what makes the longitudinal direction massive.</p>
+<h3 id="3-the-field-term-is-a-quadratic-form-with-a-field-dependent-metric">3. The field term is a quadratic form with a field-dependent metric</h3>
+<p>In the chart $\frac12\operatorname{Re}\operatorname{Sc}(\tilde F\tilde F)=\frac12\sum_\imath(G^{-1})_{ab}(q)\partial_\imath q_a\partial_\imath q_b+(\text{terms linear in the gradients and in the connection})$, with $q$ the eight parameters and $G$ the metric built from the frame; the display is structural and $G$ is not written in full. The connection cannot change the metric: the covariant derivative adds one central scalar per slot to the logarithmic derivative, and a central scalar is a multiple of the identity in the frame's own basis, so the metric is untouched. The connection's only entry is a shift of one gradient in one coordinate, $\partial_\imath\theta_{\mathrm{pha}}\mapsto\partial_\imath\theta_{\mathrm{pha}}+\frac{2\piϙ}{h}A_\imath$, the other seven parameters' gradients being untouched — one substitution, in one slot, which is the chart's form of the classical $\vec p\mapsto\vec p+ϙ\vec A$.</p>
+<h3 id="4-eight-equations-and-what-they-do-and-do-not-simplify">4. Eight equations, and what they do and do not simplify</h3>
+<p>Eight parameters give eight second-order equations: the variation with respect to $\varrho$ gives a Klein–Gordon-type equation whose free form has a source quadratic in the frame's connection, and the coupling does not change its structure; the variation with respect to $\theta_{\mathrm{pha}}$ is the chart's version of the constraint, but an equation of motion for the phase rather than a constraint on parameters; and the variations with respect to rapidity, the two boost angles, the rotor angle and the two rotor angles are the frame's equations, the chart's version of the scalar-free part of the element equation. The parameter basis is not the bracket basis: the eight parameters are coordinates and the four brackets are types — scale real, phase central imaginary, boost Hermitian, rotor a real vector — and the Jacobian between them mixes the roles. What the chart does not do is turn the coupled Proca equation into a simpler system; it turns it into a system whose variables have physical names. The middle cross term $-\frac12S^{2}$, with $S$ the scalar part of the conjugate gradient, is the pairing that carries the constraint's content, and a multiplier for the Lorenz condition is not needed because the condition is the trace of the equation, a consequence and not something to impose.</p>
+<h3 id="5-translation-of-one-coordinate-and-the-sign-of-the-mass">5. Translation of one coordinate, and the sign of the mass</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element-form object</th>
+<th>chart form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Sc}(\tilde A^{*}\tilde A^{\natural})$</td>
+<td>$\varrho^{2}R(\text{frame})$, equal to $\varrho^{2}$ with the rotor trivial</td>
+</tr>
+<tr>
+<td>$\frac12\operatorname{Re}\operatorname{Sc}(\tilde F\tilde F)$</td>
+<td>$\frac12(G^{-1})_{ab}\partial_\imath q_a\partial_\imath q_b$ plus linear terms</td>
+</tr>
+<tr>
+<td>connection $\frac{iϙ}{h}\tilde A_\Phi$</td>
+<td>$\partial_\imath\theta_{\mathrm{pha}}\mapsto\partial_\imath\theta_{\mathrm{pha}}+\frac{2\piϙ}{h}A_\imath$, one slot only</td>
+</tr>
+<tr>
+<td>constant phase rotation</td>
+<td>$\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+\vartheta_{\mathrm{cph}}$, exact to $10^{-16}$, other seven parameters fixed</td>
+</tr>
+<tr>
+<td>charge current temporal slot</td>
+<td>$\rho_{\mathrm{chg}}=\partial\mathcal L/\partial(\partial_{r_t^{\prime}}\theta_{\mathrm{pha}})=\operatorname{Sc}(\tilde A^{*}i\tilde\nabla_{\mathrm{gco},\Phi,t}\tilde A)$</td>
+</tr>
+<tr>
+<td>stress tensor temporal slot</td>
+<td>Hamiltonian density: the metric's quadratic form in the velocities plus the mass potential</td>
+</tr>
+</tbody>
+</table></div>
+<p>The local transformation is the translation of one coordinate: a constant central unit multiplies the word exactly, $\digamma_{\mathrm{cph}}\tilde A=\varrho e^{i(\theta_{\mathrm{pha}}+\vartheta_{\mathrm{cph}})}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, to $10^{-16}$; the action depends on the phase only through its gradient, so a constant translation leaves it invariant and a local one is compensated by the connection's shift. The range caveat: a finite translation may carry $\theta_{\mathrm{pha}}$ outside $-\pi/2&lt;\theta_{\mathrm{pha}}\le\pi/2$, where the word's first factor is no longer in normal form — the field is unaffected and the chart is.</p>
+<h3 id="6-the-branch-is-an-input-and-the-currents">6. The branch is an input, and the currents</h3>
+<p>The word can be inverted on a branch, the two norms giving $\varrho$ and the angles, but the branch is an input and not an output: the two branches differ by the sign of the algebraic mass term, $+\frac12\nu_m^{2}\varrho^{2}$ on the timelike one and $-\frac12\nu_m^{2}\varrho^{2}$ on the other. The domain has limits: $\varrho&gt;0$ excludes the zero element, so a field reaching $\varrho=0$ leaves the chart — for the Proca field a boundary, since the mass shell's two branches meet only through the origin; the rotor's angle must be closed at $2\pi$ or the word misses every element whose rotor factor is $-e_t$; and the phase ranges over a half-open interval of length $\pi$, because the element and its negative are identified. The hand check: set the frame to the identity, so $\theta_{\mathrm{rpd}}=0$ and $\vec A=0$; the Hessian vanishes, the chart degenerates and the pure-scale configuration has no kinetic term at all, while the mass term is still $\varrho^{2}$ — so the frame is what supplies the kinetics the mass term cannot. The currents: the charge is the momentum conjugate to the phase, the chart's cleanest statement, its spatial slots the conjugate momenta to the phase's gradients forming a divergence-free object, and the stress tensor's temporal slot the Hamiltonian density; no spin current exists, because the frame's rotor is an internal rotation and not a spin density.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The exact four-factor polar word makes the eight parameters coordinates, so the unit conditions need no multipliers and the kinetic Hessian is the metric.</li>
+<li>The mass term becomes $\varrho^{2}R(\text{frame})$, equal to $\varrho^{2}$ with a trivial rotor to $10^{-14}$, and it makes the longitudinal direction massive without touching the kinetic rank.</li>
+<li>The field term is a quadratic form in the eight gradients with a frame-built metric that the central connection cannot alter, the connection shifting only the phase gradient.</li>
+<li>The eight second-order equations are the modulus, phase and frame equations, the phase equation being an equation of motion rather than a constraint, and the local phase transformation is a translation of one coordinate to $10^{-16}$.</li>
+<li>The branch and the domain limits are inputs, the pure-scale configuration loses its kinetic term, the charge is the momentum conjugate to the phase, and there is no spin current.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In polar variables the coupled Proca action becomes a quadratic form in eight gradients with a frame-dependent metric, a frame-dependent mass function and a single shifted phase gradient, with no multipliers needed and the choice of branch left as an input.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full conventions section, the explicit construction of the metric $G$, the component-level bracket analysis, the open questions list, and the notation table.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the bijection and the no-multiplier argument with the Hessian statement; the mass term's frame function, its $\varrho^{2}$ limit to $10^{-14}$ and its two consequences; the quadratic field term, the metric's immunity to the connection, and the single-slot shift; the eight equations and the parameter-versus-bracket distinction; the comparison table of chart forms with the $10^{-16}$ phase translation and the range caveat; the branch sign, the three domain limits, the degenerate hand check, and both currents.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

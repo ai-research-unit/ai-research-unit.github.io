@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electromagnetism as a Particular Case of the SMEFT Lagrangian: The Projection, the Decoupling, and the Boundary of the Category (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. This category is the electromagnetic sector of the display, the display is the dimension-four term of the SMEFT Lagrangian, and the chain between…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category-simplified"><strong>Electromagnetism as a Particular Case of the SMEFT Lagrangian: The Projection, the Decoupling, and the Boundary of the Category (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> This category is the electromagnetic sector of the display, the display is the dimension-four term of the SMEFT Lagrangian, and the chain between them is four arrows long — remove the tower, project, decouple, transcribe — of which only the first two change a count.</p>
+<p><strong>Symbols:</strong> $\mathcal L_{\mathrm{SMEFT}}$ the full Lagrangian with its tower of higher-dimension terms; $\Lambda$ the tower's scale with $p$ the momentum; $\mathcal L^{(4)}$ the dimension-four term; $\mathcal L_{\mathrm{em}}$ the electromagnetic sector; $g$, $g_{\mathrm Y}$ the $\mathrm{SU}(2)$ and hypercharge couplings; $e$ the electric charge; $Q=T_3+Y$ the charge generator; $F_{\mu\nu}$ the field strength with $\varepsilon_\mu$ the metric signs; $\theta_W$ the weak mixing angle; $\tilde F$ the biquaternion field strength; $\mathbb{B}$ the biquaternion algebra.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-chain-and-the-three-kinds-of-operation">1. The chain, and the three kinds of operation</h3>
+<p>$\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{em}}\to\mathcal L_{\text{Maxwell}+\text{matter}}\to\mathcal L_{\text{biquaternion}}$, the first arrow taking $p/\Lambda\to0$ (removing the tower), the second the projection, the third the decoupling, the fourth the dictionary. Four arrows, three kinds of operation: the projection is a specialisation and moves nineteen parameters to ten; the decoupling is an expansion and moves no parameter, only the spectrum; the dictionary is neither, rewriting the surviving terms in the algebra and moving nothing at all. In one line: electromagnetism is what the display becomes when the gauge group is reduced to its unbroken abelian factor, the heavy carriers are integrated out, and the surviving twenty rows are transcribed into $\mathbb{B}$.</p>
+<h3 id="2-what-the-category-is-block-by-block">2. What the category is, block by block</h3>
+<p>Of the blocks, the first two are the particular case exactly, the third is the particular case with an added background, and the fourth is not a case at all: <em>Generalities</em> uses row $2$ and the identity $dF=0$ exactly; <em>Null Fields, Radiation and Congruences</em> uses rows $2$ and $26$ exactly at this order; <em>The Field in Media</em> uses the same rows plus external constitutive parameters; and <em>Deformations, Speculative Sectors and External Programmes</em> — non-commutative Maxwell, nonlinear Maxwell, electro-gravimagnetic — carries postulates of its own.</p>
+<p>The boundary of the fourth block is a theorem, not a matter of taste: the projection removes the gauge self-coupling structures, so the abelian sector has no $AA$ vertex and the field equation cannot become nonlinear at dimension four — $F^3$ has zero trace, $F\tilde F$ is a total derivative whose coefficient is the omitted $\theta$ angle, and $F^4$ and $(F\tilde F)^2$ are dimension eight. A nonlinear Maxwell equation therefore needs a coefficient that is not one of the nineteen, or a loop, and either way it is not a row of the display.</p>
+<h3 id="3-no-spin-subdivision-because-there-is-one-carrier">3. No spin subdivision, because there is one carrier</h3>
+<p>Every other particular category here is organised by spin and this one by problem, and the reason is a count: the sector carries one carrier — the photon has one spin, one mass and one coupling, so there is no "spin 1 block" to set beside a spin-$\tfrac12$ block, and the only fermions in the sector are the sources, entering through row $26$ rather than through a Lagrangian of their own. That is a structural consequence of the projection: in the free layer the four curvatures, two scalar rows, twelve kinetic terms and nine masses are independent enough to need twelve articles apiece, while here they collapse.</p>
+<h3 id="4-one-number-separates-this-category-from-the-free-layer">4. One number separates this category from the free layer</h3>
+<p>The free layer contains a free Maxwell field and this category Maxwell's equations with a source, and the difference is $e$: the charge is bounded by the couplings it is made of, $e=\frac{gg_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}}\le\min(g,g_{\mathrm Y})$, so the de-gauging ray, which sends both couplings to zero, sends the charge to zero with them. The two categories are therefore complementary rather than nested: the free layer is the sector with the vertex deleted, the sector is the free layer with the vertex restored, and no coupling limit moves between them.</p>
+<h3 id="5-the-biquaternion-form-is-a-dictionary-not-a-move">5. The biquaternion form is a dictionary, not a move</h3>
+<p>A transcription cannot change a parameter, a row or a count, so every claim the category makes about the display survives the rewriting. Three things the dictionary does, none a change of theory: it compresses rows $2$ and $26$ into one equation, the field strength becoming a biquaternion element and the derivative the biquaternion gradient, so Maxwell's four equations become the corpus's $\tilde\nabla\tilde F=-\tilde R$; it makes the invariants algebraic, since $\vec E^2-\vec B^2$ and $2\vec E\cdot\vec B$ are the real and imaginary parts of one norm and duality rotation is multiplication by the local $i$; and it supplies a complex structure the display does not name, the local $i$ being a complex structure on the tangent space at each point, read as an optical metric in the media section, where the display has a Lorentzian metric and no such structure. A reader who takes the dictionary for a move will over-read the category in one of two directions — as a different theory that happens to reduce to Maxwell, or as a derivation of Maxwell from the algebra — and it is neither: the twenty rows come from the display, and the algebra says what they are.</p>
+<h3 id="6-the-ledger-of-survivors">6. The ledger of survivors</h3>
+<p>Twenty rows survive in four groups: $1+9+1+9$ — the curvature, nine charged fermion kinetic terms, the vertex and nine fermion masses.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Row</th>
+<th>The piece</th>
+<th>What it supplies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$-\frac14\sum_{\mu\nu}\varepsilon_\mu\varepsilon_\nu F_{\mu\nu}F_{\mu\nu}$</td>
+<td>what the field <em>is</em></td>
+</tr>
+<tr>
+<td>$13$–$21$</td>
+<td>nine charged fermion kinetic terms</td>
+<td>what a source <em>is</em></td>
+</tr>
+<tr>
+<td>$26$</td>
+<td>$-e\bar{\tilde\Xi}\sum_\mu\varepsilon_\mu\gamma_\mu A_\mu Q\tilde\Xi$</td>
+<td>the only place the two meet</td>
+</tr>
+<tr>
+<td>$30$–$38$</td>
+<td>nine fermion masses</td>
+<td>the source's dispersion relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The correspondence is one-to-one between a group and a kind of article. The photon's composition is stated in two frames and the two should not be confused: in the display the neutral connection is a mixture of two, $(W^3,B)$ rotated by $\theta_W$ into $(Z,A)$; in the four-line frame it is a different statement. What is absent is as legible as what is present: no $hAA$ or $hZA$ because the photon has no mass term to multiply by $(v+h)^2$; no photon mass row, since there is no row $50$ and the residual group is unbroken; no six gauge self-couplings, because $\mathrm{U}(1)$ is abelian; no $AA$ scattering, since there is no vertex at dimension four and Euler–Heisenberg is dimension eight; and no charged or neutral currents, since the $W$ and $Z$ are decoupled.</p>
+<h3 id="7-what-the-naming-changes-and-does-not-change">7. What the naming changes and does not change</h3>
+<p>Not one equation is touched: the articles were written as electrodynamics and remain electrodynamics, and the naming adds the answer to a question none asked — of what is this a case? Three things change and all are about placement: it fixes the category's position relative to the free layer, which is now two selections from one Lagrangian differing by one vertex; it fixes the position relative to the lattice, electromagnetism being a specialisation and not a corner, its classical, non-relativistic, eikonal and fluid faces being corners composed within it; and it fixes what the category cannot be asked for — charge quantisation, a monopole, a running coupling at tree level or a resolution of the hierarchy will not be found, and the reason is a counted one: twenty rows, ten parameters, no scalar, no second carrier. The residual group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with colour dropped, the abelian factor kept and $Q=T_3+Y$, and the linearity is exact because $\mathrm{U}(1)$ has no structure constants, so superposition holds.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The chain from the SMEFT Lagrangian to this category is four arrows long, and only the projection and the derivative cut change a count.</li>
+<li>Of the category's blocks, two are the particular case exactly, one is that case with an external background, and one is not a case at all.</li>
+<li>The sector has one carrier, so it is organised by problem rather than by spin.</li>
+<li>One vertex separates it from the free layer, and since $e\le\min(g,g_{\mathrm Y})$ no coupling limit crosses the gap.</li>
+<li>The biquaternion form is a dictionary that changes no parameter, row or count, and twenty rows in four groups are what survive.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Electromagnetism is the display with its tower removed, its gauge group projected onto the unbroken abelian factor, its heavy carriers decoupled and its twenty surviving rows transcribed into the biquaternion algebra.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The open questions, the notation table, the further reading, and the frame-by-frame comparison of the photon's composition.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the arrow chain with the three operation types and the one-line statement; all four block types with their row citations; the dimension-four nonlinearity theorem with the trace, total-derivative and dimension-eight reasons; the one-carrier count and the free-layer contrast; the charge bound and the complementarity; the dictionary's three functions including the complex-structure reading and the over-reading warning; the survivor table with all four row groups; the two-frame warning; the five absences with their reasons; and the placement changes with the residual group and linearity.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Galilean Spin-Half Thermodynamics: The Intrinsic Moment and the Only Thermal Law the Band Owns (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The band owns an intrinsic moment in a field with Zeeman energies and splitting, and owns no statistics: the alignment needs a bath, because the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns-simplified"><strong>The Galilean Spin-Half Thermodynamics: The Intrinsic Moment and the Only Thermal Law the Band Owns (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The band owns an intrinsic moment $\mu$ in a field with Zeeman energies $U_\pm=\mp\mu B$ and splitting $\Delta U=2\mu B$, and owns no statistics: the alignment $\langle\mu\rangle=\mu\tanh(\mu B/T)$ needs a bath, because the missing object is a trace over states, which a band with no $h$ cannot take.</p>
+<p><strong>Symbols:</strong> $\mu$ the intrinsic moment, $B$ the magnetic field, $U_\pm$ the two Zeeman energies, $\Delta U$ their splitting; $T$ the temperature; $\langle\mu\rangle$ the thermal average; $h$ the action quantum, $\beta=1/T$; $J$ the angular-momentum quantum number; $\Theta$ the rapidity; $e$ the base of exponentials.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-display-half-the-bands-and-half-a-baths">1. One display, half the band's and half a bath's</h3>
+<p>The whole of the band's thermal content is $U_\pm=\mp\mu B$, $\Delta U=2\mu B$, $\langle\mu\rangle=\mu\frac{e^{\mu B/T}-e^{-\mu B/T}}{e^{\mu B/T}+e^{-\mu B/T}}$. The first two terms are the band's and the third is the bath's: the Zeeman splitting is exact and classical, while the Boltzmann average is a statistical statement the band cannot make without a temperature. A reader who has the object and the formula has everything except the theory that relates them, and that is exactly this band's position.</p>
+<h3 id="2-why-there-is-no-bath-here">2. Why there is no bath here</h3>
+<p>A bath needs a state space with cells, and this band's state space has none: the corpus's thermal closure is written for a density operator on a Hilbert space, where the Gibbs weight $e^{-\beta H}$ is a trace, and a trace counts states. A band with no $h$ has no cell in phase space, so the same construction would be an integral over field configurations without a measure. The missing object is the measure and not the formula: $\langle\mu\rangle=\mu\tanh(\mu B/T)$ presupposes a sum over two states, and this band supplies the two energies and not the sum — no rearrangement of $U_\pm$ produces a trace.</p>
+<h3 id="3-the-curie-constant-and-the-factor-the-band-cannot-fix">3. The Curie constant and the factor the band cannot fix</h3>
+<p>The corpus's treatment of the two-level Gibbs state is written one band over: it gives the whole curve at once — the linear term with relative error $\Theta^{2}/3$, the exponential approach to saturation with halving step $\ln2/2$, and the vanishing of the law when the rapidity diverges. It also fixes the Curie constant, and that fixing is quantum: at $J=\frac12$ the two-level constant is three times the classical one, three being $(J+1)/J$, and the classical limit itself is outside the algebra. This band is that limit and carries no $J$, so it can neither quote the three nor derive the constant.</p>
+<h3 id="4-the-two-solutions">4. The two solutions</h3>
+<p>A moment in a field: two orientations, energies $\mp\mu B$, the band's exact solution, with no temperature. Saturation: $\langle\mu\rangle\to\mu$ as $B/T\to\infty$, the alignment limit, reachable only with a bath.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the Boltzmann average: that needs $T$, which the band does not supply. It does not claim a bath or a trace: the Gibbs weight is a trace over states, and a band with no $h$ and no cell has no trace to take. It does not claim to fix the Curie constant: at $J=\frac12$ it is three times the classical one, and $J$ is not a datum of this band. It does not claim the saturation limit without a bath. It does not claim to own the statistics: it owns the object and not its average.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The band's thermal content is the Zeeman pair $U_\pm=\mp\mu B$ with splitting $2\mu B$.</li>
+<li>The Boltzmann average is a bath statement, not the band's.</li>
+<li>A bath needs a state space with cells and a trace, and a band without $h$ has neither.</li>
+<li>The missing object is the measure, and no rearrangement of the two energies produces it.</li>
+<li>The Curie constant's factor three at $J=\frac12$ needs a $J$ the band does not carry.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Galilean intrinsic-moment band owns the smallest thermal object — two Zeeman levels split by $2\mu B$ — and not its average, because the alignment needs a trace over states that a band with no action quantum cannot supply.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the further reading and the summary's restatement; the article's position-in-the-corpus framing.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the one display; the trace argument; the Curie constant with $\Theta^{2}/3$, $\ln2/2$ and $(J+1)/J=3$; the two solutions; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

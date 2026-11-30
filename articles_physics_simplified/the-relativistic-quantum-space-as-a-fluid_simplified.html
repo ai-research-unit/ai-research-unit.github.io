@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Relativistic Quantum Space as a Fluid (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The object of the corpus&#x27;s relativistic quantum theory is one element at each event, and its polar word — a scale, an angle, a boost and a rotor…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-relativistic-quantum-space-as-a-fluid-simplified"><strong>The Relativistic Quantum Space as a Fluid (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-relativistic-quantum-space-as-a-fluid.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The object of the corpus's relativistic quantum theory is one element $\tilde{\Xi}\in\mathbb{B}$ at each event, and its polar word $\tilde{\Xi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm{r}}$ — a scale, an angle, a boost and a rotor, four algebraically distinct factors consuming all eight real data with $1+1+3+3=8$ — reads that element as a fluid's density, action, four-velocity and spin direction: the fluid is not a model laid over the theory but the algebra's own factorisation of one element, exact on the $N$-regular elements and undefined on the zero-divisor cone.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-object-and-why-relativistic-and-quantum-are-properties-of-the-algebra">1. The object, and why "relativistic" and "quantum" are properties of the algebra</h3>
+<p>$$
+\tilde{\Xi}=\Xi_t e_t+\Xi_x\vec e_x+\Xi_y\vec e_y+\Xi_z\vec e_z,
+$$</p>
+<p>with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$: four complex coefficients, eight real numbers. Nothing stands behind the element — no column, no spinor index, no separate state space, no minimal left ideal, no projector, no Clifford algebra; the field is the element and the operator is an element. The two equations of the reading are the algebra's own operators acting on it: the scalar case the biquaternionic Klein–Gordon equation $(\Box_{\Phi}-4\pi^{2}\nu_{m}^{2})\tilde{\Xi}=0$ with $\nu_{m}=mc/h$ (and $\Box_{\Phi}$ central with real coefficients, so the one biquaternion equation is four complex equations, one per coefficient); the spinor case the biquaternionic Dirac equation, one element acting on another by left multiplication,</p>
+<p>$$
+\tilde{\nabla}_{\Phi}\tilde{\Xi}_{R}=2\pi\nu_{m}\tilde{\Xi}_{L},\qquad(\tilde{\nabla}_{\Phi})^{\natural}\tilde{\Xi}_{L}=2\pi\nu_{m}\tilde{\Xi}_{R}.
+$$</p>
+<p>"Relativistic" is a property of the algebra and not an add-on: a Lorentz transformation is an invertible multiplication $\tilde{\Xi}\mapsto\tilde{M}\tilde{\Xi}$ with $N(\tilde{M})=1$ (the quaternionic norm unchanged), and $N$ is central so it is carried into itself; the d'Alembertian is central too, so the covariance <em>is</em> the multiplication. "Quantum" here is quantum-mechanical and not quantized: $\frac{h}{2\pi}$ enters twice — through $\nu_{m}=mc/h$ and through the phase, which carries the action in units of $\frac{h}{2\pi}$ — and there is one field, no Fock space, no creation operator, no vacuum, no trace.</p>
+<h3 id="2-why-a-fluid-is-the-right-word-the-count-and-the-four-types">2. Why a fluid is the right word: the count, and the four types</h3>
+<p>The objection must come first: any complex field can be written as modulus times phase and the modulus called a density, and a rewriting that decorates an equation with fluid words has explained nothing. The answer is the count, and the count is exact. The element has eight real data; the word has a scale (one number), an angle (one), a boost (a rapidity and a unit axis, three) and a rotor (an angle and a unit axis, three), and $1+1+3+3=8$ uses every datum and leaves no parameter free. A re-description whose parameters can vary is a model of the field; one whose parameters cannot vary is the field in other coordinates — the word is the second kind.</p>
+<p>The factors are of four different types, which is why the reading is a fluid and not a relabelling: the scale is real and central, the phase central imaginary, the boost Hermitian positive, the rotor a real unit quaternion. The word is</p>
+<p>$$
+\tilde U_{\Psi,\mathrm{b}}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm{b}},\qquad
+\tilde u_{\mathrm{r}}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm{r}},
+$$</p>
+<p>with $\varrho&gt;0$, $-\tfrac{\pi}{2}&lt;\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$, $\theta_{\mathrm{rpd}}\ge0$ and $\theta_{\mathrm{axr}}\in[0,2\pi]$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>factor</th>
+<th>type</th>
+<th>range</th>
+<th>fluid variable</th>
+<th>read from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varrho$</td>
+<td>real, positive</td>
+<td>$\varrho&gt;0$</td>
+<td>density, $\rho_{\mathrm{num}}=\varrho^{2}$</td>
+<td>the scale</td>
+</tr>
+<tr>
+<td>$e^{i\theta_{\mathrm{pha}}}$</td>
+<td>central imaginary</td>
+<td>$-\tfrac{\pi}{2}&lt;\theta_{\mathrm{pha}}\le\tfrac{\pi}{2}$</td>
+<td>action, $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$</td>
+<td>the phase</td>
+</tr>
+<tr>
+<td>$\tilde U_{\Psi,\mathrm{b}}$</td>
+<td>Hermitian positive</td>
+<td>$\theta_{\mathrm{rpd}}\ge0$, unit axis $\vec u_{\mathrm{b}}$</td>
+<td>four-velocity, $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$</td>
+<td>the boost</td>
+</tr>
+<tr>
+<td>$\tilde u_{\mathrm{r}}$</td>
+<td>real unit</td>
+<td>$\theta_{\mathrm{axr}}\in[0,2\pi]$, unit axis $\vec u_{\mathrm{r}}$</td>
+<td>spin direction, $\vec s=\tilde u_{\mathrm{r}}\vec e_z\tilde u_{\mathrm{r}}^{\natural}$</td>
+<td>the rotor</td>
+</tr>
+</tbody>
+</table></div>
+<p>The velocity and the spin are the two non-central factors, each read by its own bilinear; the boost is the Hermitian factor and the rotor the real-unitary one, so the algebra separates what a fluid separates — motion and internal rotation:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>bilinear</th>
+<th>value</th>
+<th>reads</th>
+<th>does not read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$</td>
+<td>$ic\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v$</td>
+<td>$\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$ (spinor case)</td>
+<td>$\theta_{\mathrm{pha}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm{r}}$</td>
+</tr>
+<tr>
+<td>$\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\vec s$</td>
+<td>a Hermitian element along $\vec s$</td>
+<td>$\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm{r}}$</td>
+<td>$\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$</td>
+</tr>
+<tr>
+<td>$\langle\tilde{\Xi}\rangle_{\natural}$</td>
+<td>$\rho_{\mathrm{num}}e^{2i\theta_{\mathrm{pha}}}$</td>
+<td>$\rho_{\mathrm{num}}$, $2\theta_{\mathrm{pha}}$</td>
+<td>the two frames</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third row is where the angle lives: it enters no current and no spin, which is the precise sense in which the field carries an angle that no bilinear of the algebra sees, and why the phase can be moved between the factors without consequence. The velocity row is the spinor row; the scalar case reads its velocity from the phase — a central field has $\tilde U_{\Psi,\mathrm{b}}=e_t$, so $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ returns $ic\,e_t$, the velocity of a field at rest whatever its momentum, whereas the scalar fluid's velocity is the phase gradient $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ with $\tilde P_{\Phi}=\tilde{\nabla}_{\Phi}S$, the two agreeing in form $\gamma(ic\,e_t+\vec v)$ because the momentum carries in its temporal component the $\gamma$ the collapsed boost cannot supply. The factor of two in the angle is not decoration: the field carries $e^{i\theta_{\mathrm{pha}}}$ and the norm $e^{2i\theta_{\mathrm{pha}}}$, so every bilinear built from the norm runs at twice the field's rate — for a superposition of two branches the density beats at the difference of their rates and the norm's argument runs at their sum, and the density is insensitive to the sign of the angle.</p>
+<h3 id="3-the-domain-math66-regularity-and-the-cone">3. The domain: $N$-regularity, and the cone</h3>
+<p>The word is a parametrisation of the invertibles, so it exists exactly on them. The quaternionic norm is the determinant of the $2\times2$ image, and the invertibles are the elements of nonzero norm:</p>
+<p>$$
+\text{the complete polar decomposition of }\tilde{\Xi}\text{ exists}\iff N(\tilde{\Xi})\neq0\iff\tilde{\Xi}\text{ is }N\text{-regular}.
+$$</p>
+<p>The complement is the zero-divisor cone, a complex hypersurface — two real conditions, real codimension two, measure zero — and there is no third case and no extension to $N=0$. The domain is a condition at each event, not an invariant of the flow: $N(\tilde{\Xi})\neq0$ is asked at an event and is not conserved. The Klein–Gordon equation is second order, so a field that vanishes with a non-zero time derivative is off the nodal set at once — with $\Xi_t(0,x)=0$, $\partial_{t'}\Xi_t(0,x)$ an invertible element packet of width $2$ and $2\pi\nu_{m}=1$, the maximum modulus is $0.050$ at $t=0.05$ and $0.198$ at $t=0.2$. The Dirac field leaves the cone too, because the mass couples the two chiral pieces and a field carrying one piece alone does not keep one alone: the determinant's modulus rises from zero to $0.196$ at $t=0.2$ and $0.369$ at $t=0.4$. Only the Schrödinger flow, left multiplication by an invertible element, has a multiplicative norm and a preserved cone — so the word is a chart on the field at an event, and the field can leave the chart's domain without leaving the equation.</p>
+<p>In the scalar case the cone is the nodal set: on the centre $\langle\tilde{\Xi}\rangle_{\natural}=\Xi_t^{2}$, so $N=0$ iff $\Xi_t=0$, and what fails at the node is the differentiability of the action, not the density, which vanishes with it. In the spinor case the cone is strictly larger than the nodal set: two families lie on it with a density that is nowhere zero — a part of definite value, $\tilde X\vec e_z=\pm i\tilde X$, is a zero divisor at every amplitude because $\tilde X(\vec e_z\mp ie_t)=0$ with a nonzero bracket; and a one-sided plane wave, $\tilde\Upsilon_{\Phi}\tilde\Xi_{0}=0$ with $\tilde\Upsilon_{\Phi}$ null, has $N(\tilde\Xi_{0})=0$ everywhere, since a null $\tilde\Upsilon_{\Phi}$ is itself a non-zero zero divisor that annihilates $\tilde\Xi_{0}$. What survives on the cone is the two-factor decomposition $\tilde{\Xi}=\tilde\Xi_{H}\tilde\Xi_{0}$ with $\tilde\Xi_{H}$ Hermitian positive semidefinite and $\tilde\Xi_{0}$ a partial isometry, defined on the whole algebra; the four-factor word is the finer decomposition, and it is the one a fluid needs because only it separates velocity from spin. The restriction is not an approximation: nothing is expanded in a small parameter and nothing is dropped at a boundary — a field that reaches the cone has no fluid description at the event where it reaches it.</p>
+<h3 id="4-the-two-cases">4. The two cases</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>scalar case</th>
+<th>spinor case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>element</td>
+<td>central, $\tilde{\Xi}=\Xi_t e_t$</td>
+<td>general, four coefficients</td>
+</tr>
+<tr>
+<td>word</td>
+<td>$\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$</td>
+<td>four factors</td>
+</tr>
+<tr>
+<td>data at an event</td>
+<td>$\rho_{\mathrm{num}}$, $S$, $\varepsilon=\pm1$</td>
+<td>$\rho_{\mathrm{num}}$, $S$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm{b}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm{r}}$</td>
+</tr>
+<tr>
+<td>equations</td>
+<td>two real equations from one complex one</td>
+<td>four coupled brackets</td>
+</tr>
+<tr>
+<td>closure</td>
+<td>closed: continuity and energy</td>
+<td>not closed: the brackets are constrained and not determined</td>
+</tr>
+<tr>
+<td>vorticity</td>
+<td>the four-velocity is a gradient</td>
+<td>not a gradient: the frame's curl is the source</td>
+</tr>
+<tr>
+<td>domain</td>
+<td>the cone is the nodal set</td>
+<td>the cone is strictly larger than the nodal set</td>
+</tr>
+</tbody>
+</table></div>
+<p>The scalar case closes because the boost has nothing to carry: with a central field the boost is $e_t$ and the rotor is $\varepsilon e_t$, so two of the four factors collapse to the identity and a sign. A central element has $B^{2}=0$, so it lies on $\Sigma_{10}$, and there $\varepsilon=\pm1$ exactly; off that sector the sign of the scalar part is not a sign. One complex equation separates into two real ones — the relativistic Madelung–Takabayasi system, a continuity equation and an energy equation. The spinor case does not close, and the failure is structural: the derivative of the word separates into four brackets — scale, phase, boost connection, rotor connection — of four different algebraic types, the equation constrains them, and no rule of the algebra fixes one from another because the types are distinct. That non-closure is the underdetermination of the spin-half-fluid formulation.</p>
+<h3 id="5-what-the-presentation-is-not">5. What the presentation is not</h3>
+<p>Not second quantization. One element is not a field operator: no Fock space, no creation or annihilation operator, no vacuum, no Wick theorem, no $S$-matrix; the reading is first-quantized throughout, the quantized field being the subject of another section, and the polar decomposition of the field <em>operator</em> is not made here.</p>
+<p>Not thermodynamics. A density and a velocity are not a thermal state: no temperature, no entropy, no partition function, no equation of state at a point. A fluid needs a state as well as a kinematics, and that state is put on the same field elsewhere. The reading and the thermal block meet at exactly one object — the scalar field's stress tensor, which is both an article of this reading and the object the thermal equation of state is built on — and the meeting is not a dependency.</p>
+<p>Not a hidden-variable ontology. The word adds no beable: the reading is a re-coordinatisation of one equation into two or four real equations, each of which is the original equation; nothing is added, no particle trajectories are posited, no measurement theory proposed. The guidance equation is a reading and not a postulate — that $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ is the definition of the phase gradient in a fluid that has one, and the corpus states it as an identity: the Bohmian programme's algebra is here and its ontology deliberately absent.</p>
+<p>Not a superfluid. The words agree and the objects do not: in condensed matter a quantum fluid is a many-body state with a macroscopic wave function, an order parameter and a spectrum of excitations, whereas here there is one element and the "wave function" is the field itself. The vocabulary is used because the algebra supplies those variables, not because a condensate is present. The one place the vocabulary pays is the nodal set, where the quantisation of circulation around a nodal line is a theorem about this field and the same theorem a superfluid's circulation obeys — an agreement of formulas with the physical difference named.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the reading is an approximation: it is exact where it exists, and its domain is the invertibles.</li>
+<li>It does not claim the fluid is the fundamental object and the field derived from it: the order is the reverse — the element is given and the fluid read from it.</li>
+<li>It does not claim every solution has a fluid description: the cone is the exception, and it is populated.</li>
+<li>It does not claim the fluid deserves the name as a matter of algebra alone: that the variables <em>are</em> a fluid's is the programme's step, supported by the limits (the Madelung system non-relativistically, the same variables under other names in the tensor formulation of the spinor case).</li>
+<li>It does not claim to be second quantization, thermodynamics, a hidden-variable ontology, or a superfluid.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The field is one element with eight real data and no hidden structure, and its two equations are the algebra's own operators acting on it, relativistic covariance being the central multiplication.</li>
+<li>The polar word's four factors are of four algebraically distinct types and consume all eight data as $1+1+3+3=8$, so the fluid variables are a re-coordinatisation and not a model.</li>
+<li>The current reads scale and boost (or scale and phase, in the scalar case), the spin reads scale and rotor, and the phase is read only by the argument of the norm, at twice the field's rate.</li>
+<li>The word exists exactly on the $N$-regular elements, the cone being the nodal set in the scalar case and strictly larger in the spinor case, and the field can leave the chart without leaving the equation.</li>
+<li>The scalar case closes into continuity and energy while the spinor case does not, and the reading is neither second quantization, nor thermodynamics, nor a hidden-variable ontology, nor a superfluid.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In biquaternion form the relativistic quantum field is one element per event whose polar decomposition into scale, angle, boost and rotor is a fluid's density, action, velocity and spin — an exact re-coordinatisation on the invertibles, a chart with a domain, and nothing more.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's survey of the thirty-five-article fluid family and the roadmap, the derivation of the word (cited to its own articles), the discussion of the cone's geometry and its own article, and the summary, notation and further reading.</li>
+</ul>
+<p>Kept: the element and its basis; both equations with the centrality remarks; the "relativistic"/"quantum" readings; the count $1+1+3+3=8$ with the model-versus-coordinates distinction; the four factor types with ranges and the two tables; the scalar velocity remark and the factor-of-two argument; the $N$-regularity box and the cone's two real conditions; the two numerical excursions with all quoted values; the scalar and spinor cone descriptions; the two-factor decomposition; the scalar/spinor table with closure and vorticity; the four denials; and the established/interpretation/not-claimed split.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

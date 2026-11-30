@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Putting one Dirac fermion on a lattice yields species — sixteen in four dimensions — because the naive lattice symbol vanishes at the sixteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fermion-doubling-and-the-nielsenninomiya-theorem-in-biquaternionic-form-simplified"><strong>Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/fermion-doubling-and-the-nielsen-ninomiya-theorem-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Putting one Dirac fermion on a lattice yields $2^{d}$ species — sixteen in four dimensions — because the naive lattice symbol $\tilde\Upsilon_\Phi(p)=a^{-1}\sum_\imath\sin(p_\imath a)e_\imath$ vanishes at the sixteen corners $ap_\imath=\pi_{A\imath}$ with entries $0$ or $\pi$, and the biquaternion framework does not evade this: the doubling is a property of the difference operator — locality, hermiticity, translation invariance and oddness about $p=0$ — not of the algebra, and the Nielsen–Ninomiya theorem forbids any lattice theory carrying a single chiral species.</p>
+<p><strong>Symbols:</strong> $\tilde\Xi$ the biquaternion field; $\tilde\nabla_\Phi=\sum_\imath e_\imath\partial/\partial R_\imath$ the biquaternionic gradient, $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ the d'Alembertian; $a$ the lattice spacing; $D_\imath\tilde\Xi_n=\frac{\tilde\Xi_{n+\vec u_\imath}-\tilde\Xi_{n-\vec u_\imath}}{2a}$ the symmetric difference; $p$ the momentum; $m$ the mass; $\xi$ the chirality element, $\xi\tilde Q=-i\tilde Q\vec e_z$, with $L,R$ the two chiralities; $\pi_A$ the sixteen corner vectors; $\mathcal S(p)$ the propagator; $\operatorname{Sc}$ the scalar part.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-naive-discretization-one-field-symmetric-differences-one-scalar-pole-condition">1. Naive discretization: one field, symmetric differences, one scalar pole condition</h3>
+<p>The dynamics is the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$ with massless limit $\tilde\nabla_\Phi\tilde\Xi=0$; chirality is a right action $\xi\tilde Q=-i\tilde Q\vec e_z$ of spectrum $+1,+1,-1,-1$, and the side of the action is part of the definition. On a lattice of spacing $a$ each derivative becomes the symmetric difference, and the naive action is $S_{F,L}[\tilde\Xi]=a^{4}\sum_n\operatorname{Sc}[\tilde\Xi_n^{*}\tilde\nabla_{\Phi,L}\tilde\Xi_n]$ with $\tilde\nabla_{\Phi,L}=\sum_\imath e_\imath D_\imath$; the mass is not a term of this one-field action but the second line of the pair. The coordinates are the frame's own, with form $\sum_\imath Q_\imath^{2}$ having all four coefficients equal: the lattice is imposed on a Euclidean coordinate.</p>
+<h3 id="2-the-propagator-and-the-sixteen-poles">2. The propagator and the sixteen poles</h3>
+<p>On a plane wave the difference carries $i\sin(p_\imath a)/a$, so the lattice gradient becomes $2\pi i\tilde\Upsilon_\Phi(p)$ with $\tilde\Upsilon_\Phi(p)=a^{-1}\sum_\imath\sin(p_\imath a)e_\imath$, whose quaternion norm $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=a^{-2}\sum_\imath\sin^{2}(p_\imath a)$ is a scalar — verified at residual $5\times10^{-15}$ over $200$ random real momenta, with rank four of left multiplication wherever the norm is nonzero. The massive propagator is $\mathcal S(p)=-\frac{1}{m^{2}+a^{-2}\sum_\imath\sin^{2}(p_\imath a)}\begin{pmatrix}m&amp;2\pi i\tilde\Upsilon_\Phi\\2\pi i\tilde\Upsilon_\Phi^{\natural}&amp;m\end{pmatrix}$ with $\det\mathcal P(p)=(m^{2}+a^{-2}\sum_\imath\sin^{2}(p_\imath a))^{4}$, verified at residual $0$ for the inverse and $1\times10^{-12}$ for the determinant. The denominator vanishes at $m=0$ when $\sin(p_\imath a)=0$ for all four directions, i.e. $ap_\imath=\pi_{A\imath}$ with entries $0$ or $\pi$: sixteen points, one the origin and fifteen the doublers, each a distinct species. In lattice units $a=1$ the dispersion $\sinh^{2}\omega(\vec p)=m^{2}+\sum_{\imath\in\{x,y,z\}}\sin^{2}p_\imath$ has eight spatial minima, and the temporal direction doubles each since $\sin^{2}(p_ta)$ has period $\pi/a$: eight spatial corners times two.</p>
+<h3 id="3-the-degeneracy-is-of-the-difference-operator-not-of-the-algebra">3. The degeneracy is of the difference operator, not of the algebra</h3>
+<p>There are no sixteen species of the field to permute: the field is one element and its symbol is one element. The pole condition is one scalar equation depending on $\sin^{2}(p_\imath a)$ alone, so shifting $p_\imath\mapsto p_\imath+\pi/a$ on any subset $A$ of the four directions gives $\tilde\Upsilon_\Phi(p+\pi_A/a)=a^{-1}\sum_\imath(-1)^{\delta_{\imath\in A}}\sin(p_\imath a)e_\imath$, reversing signs only. The sixteen poles are exactly degenerate in the free theory, and cannot be discarded in an interacting theory because the lattice conserves momentum only modulo the zone.</p>
+<h3 id="4-the-nielsenninomiya-theorem-a-no-go-for-one-chiral-species">4. The Nielsen–Ninomiya theorem: a no-go for one chiral species</h3>
+<p>Take $H=\sum_{x,y}\tilde\Xi^{\dagger}(x)F(x,y)\tilde\Xi(y)$ with a conserved charge $Q$; the theorem assumes translation invariance $F(x,y)=F(x-y)$, locality (fast enough decay for continuous Fourier derivatives), hermiticity $F(x)^{\dagger}=F(-x)$, and a local, quantized, exactly conserved charge. Under these, no regularized chiral fermion theory can simultaneously have the correct global symmetry, unequal numbers of $L$ and $R$ Weyl species, the correct chiral anomaly, and an action bilinear in the Weyl fields; the proof uses Poincaré–Hopf: locality makes the Fourier transform a continuous field on the Brillouin zone, and the count of $L$ and $R$ species is a topological identity, so the numbers are equal. It does not say how many doublers appear, only that at least one partner is forced, and it is vacuous in odd dimensions, where no chirality operator anticommutes appropriately.</p>
+<h3 id="5-every-resolution-sacrifices-a-hypothesis">5. Every resolution sacrifices a hypothesis</h3>
+<p>Any lattice fermion formulation must give up at least one hypothesis of the theorem, or the bilinear form of the action:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Route</th>
+<th>What it sacrifices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wilson</td>
+<td>adds a second-difference term; doublers get mass of order $1/a$, chiral symmetry explicitly broken</td>
+</tr>
+<tr>
+<td>Ginsparg–Wilson</td>
+<td>keeps only a remnant $\{D,\xi\}=aD\xi D$ in place of the continuum anticommutator</td>
+</tr>
+<tr>
+<td>Domain wall</td>
+<td>extra dimension; bulk mass breaks chirality explicitly, restored as the dimension grows</td>
+</tr>
+<tr>
+<td>Staggered (Kogut–Susskind)</td>
+<td>sixteen tastes reduced to four, leaving only a discrete remnant of translation symmetry</td>
+</tr>
+<tr>
+<td>Twisted-mass Wilson</td>
+<td>adds a chirally twisted mass; twist protects a remnant of chiral symmetry</td>
+</tr>
+<tr>
+<td>Symmetric mass generation</td>
+<td>non-perturbative, gaps mirror fermions without breaking symmetries, evading the bilinear assumption</td>
+</tr>
+<tr>
+<td>Non-local (perfect, SLAC, Stacey)</td>
+<td>discontinuous propagator; non-local</td>
+</tr>
+<tr>
+<td>One-sided differences</td>
+<td>non-hermitian, so the hermiticity hypothesis fails; non-covariant and hard to renormalize</td>
+</tr>
+</tbody>
+</table></div>
+<p>What survives with experimental consequences is the correct anomaly structure in lattice QCD and the impossibility of a chirally invariant lattice discretization of a chiral connection theory. The framework supplies a continuum equation and a multivector structure whose natural discretization is the staggered one; it does not supply a lattice, a chirally invariant lattice formulation, a resolution of the doubling, or any modification of the theorem. Not claimed: no evasion of Nielsen–Ninomiya, and the one positive structural point — the biquaternion field sitting in the even part of a Dirac–Kähler multivector — is a proximity, not a solution.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Naive discretization replaces each derivative by a symmetric difference, giving the symbol $\tilde\Upsilon_\Phi(p)=a^{-1}\sum_\imath\sin(p_\imath a)e_\imath$.</li>
+<li>Its scalar norm vanishes at the sixteen corners $ap_\imath=\pi_{A\imath}$, giving one species and fifteen doublers, eight spatial minima doubled by the temporal direction.</li>
+<li>The degeneracy follows from the scalar pole condition and sign reversals, so it belongs to the difference operator and not to the biquaternion algebra.</li>
+<li>Nielsen–Ninomiya forbids a single chiral species under translation invariance, locality, hermiticity and a conserved local charge, with equality of $L$ and $R$ counts as a topological identity.</li>
+<li>Every known resolution instead gives up one hypothesis, and the framework itself evades nothing.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Lattice fermions double because the symmetric-difference symbol vanishes at sixteen zone corners, and no biquaternion structure evades the topological theorem that forces chiral partners.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's operator conventions; the taste-permutation discussion in full; the proof of the theorem; the Dirac–Kähler and index-theoretic remarks; the open questions; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the naive action; the propagator with its verification residuals; the pole count and dispersion; the operator-not-algebra statement; the theorem's hypotheses and content; and the resolution table with what the framework does not supply.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

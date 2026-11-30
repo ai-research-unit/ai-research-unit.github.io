@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Zeeman and Stark Effects in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Both effects are one algebraic object — a scalar-free Hermitian element of — and they differ only in where that element sits in the energy…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-zeeman-and-stark-effects-in-biquaternionic-form-simplified"><strong>The Zeeman and Stark Effects in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-zeeman-and-stark-effects-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Both effects are one algebraic object — a scalar-free Hermitian element $i\vec h_\Psi$ of $\mathbb B_\Psi$ — and they differ only in where that element sits in the energy eigenbasis: the magnetic coupling $\tilde H_{\Psi,Z}=-\frac{hf_{\mathrm{frq},L}}{2}i\vec u$ is diagonal there because a spin-$\frac12$ carries a permanent magnetic dipole, giving a linear, isotropic splitting $\frac{h}{2\pi}\lvert\gamma\rvert B$, while the electric coupling $\tilde H_{\Psi,S}=-Ed\,i\vec e_x$ is off-diagonal because definite parity forbids a diagonal dipole, giving linear splitting $\pm dE$ only at degeneracy and a quadratic shift $-\frac12\alpha E^{2}$ with $\alpha=\frac{2d^{2}}{hf_{\mathrm{frq},0}}$ otherwise.</p>
+<p><strong>Symbols:</strong> $\vec\mu=\gamma\vec S$ the magnetic moment; $\gamma$ the gyromagnetic ratio; $\vec B=B\vec u$ the field with $\vec u=\vec B/B$; $\omega_L=\gamma B$ the Larmor frequency; $\tilde S_\Psi(\vec u)=\frac{h}{4\pi}i\vec u$; $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\frac12(e_t\pm i\vec u)$; $\vec d$ the electric dipole, $d$ its off-diagonal matrix element; $\vec E$ the electric field; $hf_{\mathrm{frq},0}$ the unperturbed splitting; $\alpha$ the static polarizability; $g_{ij}$ the g-tensor.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-zeeman-coupling-and-its-isotropic-linear-splitting">1. The Zeeman coupling and its isotropic linear splitting</h3>
+<p>$\tilde H_{\Psi,Z}=-\gamma\vec B\cdot\tilde S_\Psi=-\frac{hf_{\mathrm{frq},L}}{2}i\vec u$, which under the isomorphism goes to $-\frac{hf_{\mathrm{frq},L}}{2}\vec u\cdot\boldsymbol\sigma$, and decomposes as $-\frac{hf_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},1}(\vec u)+\frac{hf_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},2}(\vec u)$ since $\vec u\cdot\tilde S_\Psi\tilde\Pi_{\mathrm{id},1,2}=\pm\frac{h}{4\pi}\tilde\Pi_{\mathrm{id},1,2}$. The eigenvalues are $E_\pm=\pm\frac{hf_{\mathrm{frq},L}}{2}$, so the Zeeman splitting is $\frac{h}{2\pi}\lvert\omega_L\rvert=\frac{h}{2\pi}\lvert\gamma\rvert B$ — linear in the field and independent of its direction. The direction enters only through the eigenstates: rotating the field rotates the eigenbasis on the Bloch sphere and leaves the two levels fixed. For an electron $\gamma=-\frac{2\pi g_e\mu_B}{h}$ with $g_e\approx2.0023$, so the splitting is $g_e\mu_BB$; the magnitude and $\gamma$ itself are external data the algebra does not determine.</p>
+<h3 id="2-anisotropy-crossings-and-the-selection-rule">2. Anisotropy, crossings, and the selection rule</h3>
+<p>The most general linear magnetic coupling is $\tilde H_{\Psi,Z}=\frac{2\pi\mu_B}{h}B_ig_{ij}\tilde S_{\Psi,j}$ with real $3\times3$ g-tensor $g_{ij}$, still Hermitian of the form $ih_j\vec e_j$ with $h_j=\frac{\mu_B}{2}g_{ij}B_i$, so the spectrum is $\pm\frac12\mu_B\lvert g\vec B\rvert$ and the splitting $\mu_B\lvert g\vec B\rvert$ depends on the angle between field and principal axes. Because the splitting is proportional to $B$ for $B&gt;0$, a spin-$\frac12$ has a single crossing at $B=0$, where the idempotents become degenerate and any axis is an eigenbasis; there is no accidental degeneracy. The selection rule is a commutator: $[\tilde H_{\Psi,Z},dE\,i\vec e_x]=-2(-\frac{hf_{\mathrm{frq},L}}{2}\vec u)\times(dE\,\vec u_x)=hf_{\mathrm{frq},L}\,dE\,\vec u\times\vec u_x$, non-zero precisely when the transverse coupling is not parallel to the field — so $\delta m=\pm1$ for a transverse drive and $\delta m=0$ for a longitudinal one is the vanishing or non-vanishing of this cross product.</p>
+<h3 id="3-linear-stark-at-degeneracy">3. Linear Stark at degeneracy</h3>
+<p>The electric coupling is $\tilde H_{\Psi,S}=-\vec d\cdot\vec E=-Ed\,i\vec e_x$ in the two-level truncation, with the dipole along the field and only the off-diagonal element retained: a physical dipole is odd under inversion, so its diagonal elements between states of definite parity vanish and only the off-diagonal one survives. For a pair of opposite parity and equal unperturbed energy, $\tilde H_\Psi=-Ed\,i\vec e_x$ has $\vec h_\Psi=(-dE,0,0)$ and eigenvalues $E_\pm=\pm dE$ — a linear Stark splitting, with eigenstates $\tilde\Pi_{\mathrm{id},1,2}(\vec u_x)$ carrying opposite permanent dipole moments $\pm d$ along $\vec u_x$. In the algebra this is only the spectral decomposition of a scalar-free Hermitian element with vector part along the field axis: $-dE\,i\vec e_x=-dE(\tilde\Pi_{\mathrm{id},1}(\vec u_x)-\tilde\Pi_{\mathrm{id},2}(\vec u_x))$.</p>
+<h3 id="4-quadratic-stark-and-the-polarizability">4. Quadratic Stark and the polarizability</h3>
+<p>For a non-degenerate pair with splitting $hf_{\mathrm{frq},0}$ and the same coupling, $\tilde H_\Psi=-\frac{hf_{\mathrm{frq},0}}{2}i\vec e_z-Ed\,i\vec e_x$, the endpoints are $E_\pm(E)=\pm\sqrt{(\frac{hf_{\mathrm{frq},0}}{2})^{2}+(Ed)^{2}}$; for $\lvert Ed\rvert\ll hf_{\mathrm{frq},0}$ expansion gives $E_\pm=\pm\frac{hf_{\mathrm{frq},0}}{2}\pm\frac{E^{2}d^{2}}{hf_{\mathrm{frq},0}}+O(E^{4})$. The ground state therefore shifts by $\delta E_0=-\frac{E^{2}d^{2}}{hf_{\mathrm{frq},0}}=-\frac12\alpha E^{2}$ with $\alpha=\frac{2d^{2}}{hf_{\mathrm{frq},0}}$: second order, because the first-order shift vanishes for states of definite parity and no permanent moment. The same result reads as level repulsion: the separation $\sqrt{(hf_{\mathrm{frq},0})^{2}+(2Ed)^{2}}$ grows from $hf_{\mathrm{frq},0}$ toward $2\lvert Ed\rvert$, and at $\lvert Ed\rvert=\frac{hf_{\mathrm{frq},0}}{2}$ the exact lower shift is $-0.20711\,hf_{\mathrm{frq},0}$ against the quadratic prediction $-0.25\,hf_{\mathrm{frq},0}$. The two-level $\alpha$ is the truncation of the standard second-order tensor $\alpha_{ij}=2\sum_{n\neq0}\frac{\langle0\lvert d_i\rvert n\rangle\langle n\lvert d_j\rvert0\rangle}{E_n-E_0}$; for hydrogen the sum gives $\alpha_{\mathrm H}=\frac92a_0^{3}$ in atomic units, i.e. $4\pi\epsilon_0\cdot\frac92a_0^{3}$ in SI, dominated by the $2p$ states.</p>
+<h3 id="5-the-two-couplings-compared-and-the-avoided-crossing">5. The two couplings compared, and the avoided crossing</h3>
+<p>Both couplings are of the form $i\vec h_\Psi$ with real $\vec h_\Psi$, both traceless when permanent moments vanish, and the difference is the placement in the $\vec u_z$ eigenbasis:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Zeeman</th>
+<th>Stark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coupling</td>
+<td>$-\frac{hf_{\mathrm{frq},L}}{2}i\vec e_z$</td>
+<td>$-E(d_1i\vec e_x+d_2i\vec e_y)$</td>
+</tr>
+<tr>
+<td>Position in $\vec u_z$ eigenbasis</td>
+<td>diagonal</td>
+<td>off-diagonal</td>
+</tr>
+<tr>
+<td>Permanent moment</td>
+<td>yes (magnetic)</td>
+<td>no (parity)</td>
+</tr>
+<tr>
+<td>First-order shift</td>
+<td>linear, $\pm\frac{hf_{\mathrm{frq},L}}{2}$</td>
+<td>zero unless degenerate</td>
+</tr>
+<tr>
+<td>Degenerate case</td>
+<td>crossing at $B=0$</td>
+<td>linear, $\pm dE$</td>
+</tr>
+<tr>
+<td>Non-degenerate case</td>
+<td>—</td>
+<td>quadratic, $-\frac12\alpha E^{2}$</td>
+</tr>
+<tr>
+<td>Mixes eigenstates</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>The magnetic coupling is diagonal because the two spin states carry definite opposite magnetic moments; the electric coupling is off-diagonal because they carry no definite electric dipole moment. The Stark Hamiltonian is also the standard avoided-crossing problem: without coupling the levels would cross at zero detuning, and the coupling $Ed$ opens a gap $2\lvert Ed\rvert$ there. Not claimed: the effects are standard and reproduced exactly, and $\gamma$, $\mu_B$, $d$ and the level spacing are external data.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Zeeman and Stark couplings are both scalar-free Hermitian elements of $\mathbb B_\Psi$, differing by position in the energy eigenbasis.</li>
+<li>The magnetic coupling is diagonal, giving the isotropic linear splitting $\frac{h}{2\pi}\lvert\gamma\rvert B$, or $\mu_B\lvert g\vec B\rvert$ with a g-tensor.</li>
+<li>The electric coupling is off-diagonal, so first-order shifts vanish except at degeneracy, where the linear Stark splitting is $\pm dE$.</li>
+<li>Away from degeneracy the shift is quadratic, $-\frac12\alpha E^{2}$ with $\alpha=\frac{2d^{2}}{hf_{\mathrm{frq},0}}$, the truncation of the standard polarizability tensor.</li>
+<li>The selection rule and the avoided crossing follow from the same commutator and level-repulsion algebra.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Zeeman and Stark are one algebraic coupling seen diagonally and off-diagonally, which is why one splits linearly and isotropically and the other only at degeneracy or else quadratically.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's advance list; the sign conventions discussion; the open questions; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the Zeeman coupling with splitting and g-tensor; the commutator selection rule; linear and quadratic Stark; the polarizability with the hydrogen value and the $-0.20711$ check; and the comparison table with the avoided crossing.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

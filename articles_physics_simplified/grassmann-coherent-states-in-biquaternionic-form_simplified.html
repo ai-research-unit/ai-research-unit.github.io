@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grassmann Coherent States in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The fermionic coherent states are eigenstates of with the Grassmann eigenvalue, and their labels live not in but in the minimal odd extension of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="grassmann-coherent-states-in-biquaternionic-form-simplified"><strong>Grassmann Coherent States in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/grassmann-coherent-states-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The fermionic coherent states $|\varkappa\rangle=(1+\varkappa a_{\mathrm{fop}}^{\dagger})|0\rangle$ are eigenstates of $a_{\mathrm{fop}}$ with the Grassmann eigenvalue $\varkappa$, and their labels live not in $\mathbb B$ but in the minimal odd extension $\mathcal G=\mathbb C\oplus\operatorname{span}_\mathbb C\{\varkappa,\varkappa^{*}\}\oplus\mathbb C\varkappa\varkappa^{*}$ of dimension four, so the labels extend the algebra while the states — even density matrices — remain its states.</p>
+<p><strong>Symbols:</strong> $\mathbb B$ the biquaternion algebra, purely even; $\mathcal G$ the Grassmann algebra with generators $\varkappa,\varkappa^{*}$ and $\varkappa^{2}=\varkappa^{*2}=0$, $\varkappa\varkappa^{*}=-\varkappa^{*}\varkappa$; $\mathcal G_0,\mathcal G_1$ its even and odd parts; $a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}$ the mode annihilation and creation operators with $a_{\mathrm{fop}}|0\rangle=0$ and $|1\rangle=a_{\mathrm{fop}}^{\dagger}|0\rangle$; $|\varkappa\rangle$ the coherent state and $\langle\varkappa|=\langle0|+\varkappa^{*}\langle1|$; $O$ an operator, $\operatorname{Sc}$ the scalar part, $\operatorname{Tr}$ the trace; $\varepsilon$ the mode energy, $\rho_\varkappa$ the density matrix, $\tilde\varpi_{\Psi,\varkappa}$ the state element; $(-1)^{N}$ the parity; $\beta$ the inverse temperature, $\tau$ imaginary time, $\omega_n$ the Matsubara frequency, $\mathcal B$ the imaginary-time period.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-grassmann-algebra-is-the-minimal-odd-extension">1. The Grassmann algebra is the minimal odd extension</h3>
+<p>$\mathbb B$ has no odd part, all four units $e_t,\vec e_x,\vec e_y,\vec e_z$ being even, so a coherent-state label cannot be an element of it; the label is an odd generator adjoined to the coefficients, and $\mathcal G$ is graded by the number of generators, with even part $\mathcal G_0=\mathbb C\oplus\mathbb C\varkappa\varkappa^{*}\cong\mathbb C^{2}$ and odd part $\mathcal G_1=\operatorname{span}_\mathbb C\{\varkappa,\varkappa^{*}\}$, so $g_ig_j=(-1)^{|i||j|}g_jg_i$ and $g^{2}=0$ for odd $g$. The extension is minimal and preserves $\mathbb B$: $(\mathbb B\otimes\mathcal G)_0=\mathbb B\otimes\mathcal G_0=\mathbb B\oplus\mathbb B\varkappa\varkappa^{*}$, so every element of $\mathbb B$ remains even and no relation inside $\mathbb B$ is altered. The product is the graded (Koszul) one, $(\tilde Q\otimes g)(\tilde Q_2\otimes g_2)=(-1)^{|g||\tilde Q_2|}(\tilde Q\tilde Q_2)\otimes(gg_2)$, and because every $\tilde Q$ is even the rule reduces to the ordinary product of algebra parts.</p>
+<h3 id="2-the-states-their-eigenvalue-property-and-the-non-positive-overlap">2. The states, their eigenvalue property, and the non-positive overlap</h3>
+<p>The series terminates because $\varkappa^{2}=0$, so $|\varkappa\rangle=|0\rangle+\varkappa|1\rangle=\exp(\varkappa a_{\mathrm{fop}}^{\dagger})|0\rangle$ exactly, with no convergence question — a feature of fermionic coherent states and not a truncation. Acting with $a_{\mathrm{fop}}$ gives $a_{\mathrm{fop}}|\varkappa\rangle=\varkappa|0\rangle=\varkappa|\varkappa\rangle$, since $\varkappa^{2}=0$ kills the second term: the eigenvalue is the Grassmann number, and both sides carry the same parity. The overlap is $\langle\varkappa|\varsigma_{\mathrm{grs}}^{\prime}\rangle=1+\varkappa^{*}\varsigma_{\mathrm{grs}}^{\prime}=\exp(\varkappa^{*}\varsigma_{\mathrm{grs}}^{\prime})$, because the cross terms vanish, and it is not positive: $\langle\varkappa|\varkappa\rangle=1+\varkappa^{*}\varkappa$. The resolution of the identity is $\int\mathrm d\varkappa^{*}\mathrm d\varkappa\exp(-\varkappa^{*}\varkappa)|\varkappa\rangle\langle\varkappa|=1$, and its sign is fixed by the Berezin convention and by nothing else: with the opposite convention $\int\varkappa\varkappa^{*}=-1$ the same computation gives $-1$. Tracing brings an extra minus, because the bra must be taken at $-\varkappa$: $2\operatorname{Sc}O=\int\mathrm d\varkappa^{*}\mathrm d\varkappa\exp(-\varkappa^{*}\varkappa)\langle-\varkappa|O|\varkappa\rangle$.</p>
+<h3 id="3-the-analytic-representation">3. The analytic representation</h3>
+<p>A general state becomes a function of the odd variable, $|\tilde\Xi\rangle=\tilde\Xi_0|0\rangle+\tilde\Xi_1|1\rangle\leftrightarrow\tilde\Xi(\varkappa^{*})=\tilde\Xi_0+\tilde\Xi_1\varkappa^{*}$, and the mode operators become $a_{\mathrm{fop}}=\frac{\partial}{\partial\varkappa^{*}}$ and $a_{\mathrm{fop}}^{\dagger}=\varkappa^{*}\times$, acting on the left. The canonical anticommutator is then the anticommutator of derivation and multiplication, $\{\frac{\partial}{\partial\varkappa^{*}},\varkappa^{*}\}=\mathrm{id}$, verified by the Leibniz rule on the two-dimensional space of polynomials. The inner product is the Berezin integral $\langle\tilde\Xi|\xi_{\mathrm{alt}}\rangle=\int\mathrm d\varkappa^{*}\mathrm d\varkappa\exp(-\varkappa^{*}\varkappa)\overline{\tilde\Xi(\varkappa^{*})}\xi_{\mathrm{alt}}(\varkappa^{*})$, and the two basis states come out orthonormal. The normal symbol is $O(\varkappa^{*},\varkappa)=\langle\varkappa|O|\varkappa\rangle$, and for one mode $H=\varepsilon a_{\mathrm{fop}}^{\dagger}a_{\mathrm{fop}}$ the symbol is $\langle\varkappa|H|\varkappa\rangle=-\varepsilon\varkappa^{*}\varkappa$, a top-form element: the operator is even, its symbol is even, and its expectation in $|\varkappa\rangle$ is a Grassmann number rather than a number — the fermionic feature that makes the symbol calculus necessary.</p>
+<h3 id="4-the-biquaternion-reading-labels-extend-states-do-not">4. The biquaternion reading: labels extend, states do not</h3>
+<p>The variable $\varkappa$ is not a biquaternion; the algebra's role is in the states. The density matrix $\rho_\varkappa=|\varkappa\rangle\langle\varkappa|$ is even, and an even operator in the finite Fock space is an element of the observable algebra, so its biquaternion transcription is a state in the framework's sense: $\tilde\varpi_{\Psi,\varkappa}\in\mathbb B_\Psi$ with $\tilde\varpi_{\Psi,\varkappa}=\tilde\varpi_{\Psi,\varkappa}^{*}$ and $2\operatorname{Sc}\tilde\varpi_{\Psi,\varkappa}=1$, the doubled scalar part being the algebraic reduction $2Q_t$. The operator $|\varkappa\rangle\langle\varkappa|$ is a rank-one projector but not a pure state of the algebra unless the label vanishes, and expectations are $\langle O\rangle_\varkappa=2\operatorname{Sc}(\tilde\varpi_{\Psi,\varkappa}O^{*})=2\operatorname{Sc}(\tilde\varpi_{\Psi,\varkappa}O)$, which is the coherent-state content of the sector assignment: fields and generators in $\mathbb B_\Phi$, states and observables in $\mathbb B_\Psi$. Parity is the degree, and $(-1)^{N}|\varkappa\rangle=(1-\varkappa a_{\mathrm{fop}}^{\dagger})|0\rangle=|-\varkappa\rangle$: the parity is the reflection of the label, in agreement with the trace formula's need for $\langle-\varkappa|$, and for one mode $(-1)^{N}=i\vec e_z$ as the parents record.</p>
+<h3 id="5-the-thermal-kernel-and-the-antiperiodic-boundary">5. The thermal kernel and the antiperiodic boundary</h3>
+<p>For one mode the trace formula gives $2\operatorname{Sc}\exp(-\beta H)=\int\mathrm d\varkappa^{*}\mathrm d\varkappa\exp(-\varkappa^{*}\varkappa)\langle-\varkappa|\exp(-\beta H)|\varkappa\rangle$; since $\exp(-\beta H)|\varkappa\rangle=|0\rangle+\exp(-\beta\varepsilon)\varkappa|1\rangle$ and $\langle-\varkappa|=\langle0|-\varkappa^{*}\langle1|$, the matrix element is $1-\exp(-\beta\varepsilon)\varkappa^{*}\varkappa$ and the integral gives $1+\exp(-\beta\varepsilon)$, the trace of the two-dimensional thermal density matrix, with the vanishing of the $\varkappa^{*}\varkappa$ coefficient and the sign of the surviving term both recomputed. The larger lesson is the boundary condition: the Grassmann variables of the path-integral representation of the trace must be antiperiodic in imaginary time, $\tilde\Xi(\tau+\beta)=-\tilde\Xi(\tau)$, which is the statement that the fermionic Matsubara frequencies are the half-integer ones $\omega_n=\frac{(2n+1)\pi}{\beta}$. The antiperiodicity was checked directly: for $n=0,1,2$ and $\beta=2.7$, $\tau=0.83$, the ratio of the two exponentials equals $-1$ to nine decimal places; the angle is $\theta_{\mathrm{mat}}=\omega_n\tau$, real because both factors are real. The sign is the fermionic one and the same sign as the anticommutator. Standard, transcribed: the Grassmann algebra and Berezin integration, the coherent states and their eigenvalue property, the Gaussian overlap, the resolution of the identity, the analytic representation and the trace formula; the algebra's own: the Grassmann algebra as the minimal odd extension with $\mathbb B$ preserved, the sector reading of the states, and the parity as label reflection; open: whether a superalgebra containing $\mathbb B$ as its even part can be built intrinsically, the infinite-mode Berezin measure, and the fact that positivity is used but not derived, only the even subspace carrying the Hilbert space.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The labels live in a four-dimensional Grassmann algebra adjoined to $\mathbb B$, which stays purely even inside the extension.</li>
+<li>The states $(1+\varkappa a^{\dagger})|0\rangle$ are exact $\varkappa$-eigenstates of $a_{\mathrm{fop}}$, with Gaussian overlap $1+\varkappa^{*}\varsigma$ that is not positive, and a resolution of the identity whose sign is purely conventional.</li>
+<li>In the analytic representation $a_{\mathrm{fop}}=\partial/\partial\varkappa^{*}$ and $a_{\mathrm{fop}}^{\dagger}=\varkappa^{*}\times$, whose anticommutator is the identity, and the normal symbol of the mode Hamiltonian is the Grassmann number $-\varepsilon\varkappa^{*}\varkappa$.</li>
+<li>The labels extend the algebra but the even density matrix is a state element of $\mathbb B_\Psi$, with parity acting as the label reflection $|\varkappa\rangle\mapsto|-\varkappa\rangle$ and $(-1)^{N}=i\vec e_z$ for one mode.</li>
+<li>The thermal trace gives $1+\exp(-\beta\varepsilon)$ and forces antiperiodic Grassmann variables with $\omega_n=(2n+1)\pi/\beta$, verified to nine decimal places.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Fermionic coherent states need an odd label algebra adjoined to the purely even biquaternions, and once adjoined they give exact eigenstates, a Berezin-integral representation of the identity and of the trace, a state-element reading of the even density matrix, and the antiperiodic imaginary-time boundary that produces the half-integer Matsubara frequencies.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full verification of the resolution of the identity, the bilinear-pairing discussion, the companion-article list, the open-questions detail and the notation table.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the Grassmann extension with its dimension and graded product; the states with the eigenvalue, the overlap, the resolution sign and the trace minus; the analytic representation with the anticommutator and the symbol; the biquaternion reading with the state element, parity and sector assignment; and the thermal kernel with $1+\exp(-\beta\varepsilon)$, antiperiodicity and the nine-decimal check.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

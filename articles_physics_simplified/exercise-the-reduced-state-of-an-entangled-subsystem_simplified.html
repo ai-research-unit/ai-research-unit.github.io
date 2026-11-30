@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise: The Reduced State of an Entangled Subsystem (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For the singlet state of two spin- particles the state of particle 1 alone is the maximally mixed state — in the standard formulation, in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="exercise-the-reduced-state-of-an-entangled-subsystem-simplified"><strong>Exercise: The Reduced State of an Entangled Subsystem (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/exercise-the-reduced-state-of-an-entangled-subsystem.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> For the singlet state of two spin-$\frac12$ particles the state of particle 1 alone is the maximally mixed state — $\rho_1=\frac12I$ in the standard formulation, $\tilde Ϛ_{\Psi,1}=\frac12e_t$ in the biquaternion one — with purity $\frac12$ and von Neumann entropy $\log2$, whereas a product state leaves particle 1 pure.</p>
+<p><strong>Symbols:</strong> $\lvert\tilde\Xi_-\rangle=\frac{1}{\sqrt2}(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle)$ the singlet; $\rho$ the joint density operator; $\rho_1=\mathrm{Tr}_2(\rho)$ the reduced density matrix, with $\mathrm{Tr}_2(A\otimes B)=A\cdot2\mathrm{Sc}(B)$; $\tilde\Pi_{\mathrm{id}}(\vec u)=\frac12(e_t+i\vec u)$ a single-qubit pure state; $\tilde\Pi_{\mathrm{id,singlet}}=\frac14(e_t\otimes e_t+\vec e_x\otimes\vec e_x+\vec e_y\otimes\vec e_y+\vec e_z\otimes\vec e_z)$ the joint idempotent; $\mathrm{Sc}_2$ the scalar part in the second factor with $\mathrm{Sc}_2(a\otimes b)=a\mathrm{Sc}(b)$; $\tilde Ϛ_{\Psi,1}=2\mathrm{Sc}_2(\tilde\Pi_{\mathrm{id,singlet}})$ the reduced state; $\vec s_\Psi$ the Bloch vector; $\tilde Q$ a rotor with $\tilde Q\tilde Q^{*}=e_t$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-exercise">1. The exercise</h3>
+<p>Two spin-$\frac12$ particles are prepared in the singlet; particle 1 alone is measured, along any direction; the question is the state of particle 1, ignoring particle 2. The answer is that it is the maximally mixed state, not a pure state — the quantum-mechanical mark of entanglement, since the information about particle 1 is not contained in any pure state of particle 1.</p>
+<h3 id="2-standard-route-partial-trace-term-by-term">2. Standard route: partial trace term by term</h3>
+<p>The joint state is $\rho=\lvert\tilde\Xi_-\rangle\langle\tilde\Xi_-\rvert=\frac12(\lvert\uparrow\downarrow\rangle\langle\uparrow\downarrow\rvert-\lvert\uparrow\downarrow\rangle\langle\downarrow\uparrow\rvert-\lvert\downarrow\uparrow\rangle\langle\uparrow\downarrow\rvert+\lvert\downarrow\uparrow\rangle\langle\downarrow\uparrow\rvert)$; the partial trace over particle 2 uses $\mathrm{Tr}_2(A\otimes B)=A\cdot2\mathrm{Sc}(B)$ extended by linearity. The two diagonal terms give $\frac12\lvert\uparrow\rangle\langle\uparrow\rvert$ and $\frac12\lvert\downarrow\rangle\langle\downarrow\rvert$, and the cross terms vanish because $\lvert\uparrow\rangle$ and $\lvert\downarrow\rangle$ are orthogonal. Result: $\rho_1=\frac12I$, with $2\mathrm{Sc}(\rho_1^{2})=\frac12$ and $S(\rho_1)=-2\mathrm{Sc}(\rho_1\log\rho_1)=\log2$ — a mixed state carrying the maximum entropy a qubit admits.</p>
+<h3 id="3-biquaternion-route-the-partial-scalar-part">3. Biquaternion route: the partial scalar part</h3>
+<p>A single-qubit pure state is an idempotent of $\mathbb{B}_\Psi$; the two-qubit state space is $\mathbb{B}\otimes\mathbb{B}$, and the singlet corresponds to the idempotent $\tilde\Pi_{\mathrm{id,singlet}}=\frac14(e_t\otimes e_t+\vec e_x\otimes\vec e_x+\vec e_y\otimes\vec e_y+\vec e_z\otimes\vec e_z)$. The reduced state is the partial scalar part in the second factor, $\tilde Ϛ_{\Psi,1}=2\mathrm{Sc}_2(\tilde\Pi_{\mathrm{id,singlet}})$, with the factor $2$ being the trace of a single qubit, $2\mathrm{Sc}(e_t)=2$, paid once when the second factor is collapsed. Term by term: the first term contributes $\frac14e_t\cdot2=\frac12e_t$, and each $\frac14\vec e_\imath\otimes\vec e_\imath$ contributes $\frac14\vec e_\imath\cdot2\mathrm{Sc}(\vec e_\imath)=0$, since $\mathrm{Sc}(\vec e_\imath)=0$; the result is $\tilde Ϛ_{\Psi,1}=\frac12e_t$, with $2\mathrm{Sc}(\tilde Ϛ_{\Psi,1}^{2})=2\cdot\frac14=\frac12$ and $S(\tilde Ϛ_{\Psi,1})=-2\mathrm{Sc}(\frac12e_t\log\frac12e_t)=\log2$ — the same values as the standard formulation.</p>
+<h3 id="4-three-properties-of-the-reduced-state">4. Three properties of the reduced state</h3>
+<p>It is mixed: a general state is $\frac12(e_t+i\vec s_\Psi)$ with $\lvert\vec s_\Psi\rvert\le1$, and the pure states are those with $\lvert\vec s_\Psi\rvert=1$, whereas here $\vec s_\Psi=0$. It is invariant under all $*$-unitary transformations, $\tilde Q(\frac12e_t)\tilde Q^{*}=\frac12\tilde Q\tilde Q^{*}=\frac12e_t$ — a specific property of the maximally mixed state. And it is the state of maximum ignorance, entropy $\log2$ in nats, reflecting that it contains no information about which pure state particle 1 is in.</p>
+<h3 id="5-contrast-with-a-product-state">5. Contrast with a product state</h3>
+<p>For the product state $\lvert\uparrow\uparrow\rangle$ the reduced state is $\lvert\uparrow\rangle\langle\uparrow\rvert$ (times $2\mathrm{Sc}(\lvert\uparrow\rangle\langle\uparrow\rvert)=1$); in the biquaternion form $\tilde\Pi_{\mathrm{id,prod}}=\tilde\Pi_{\mathrm{id},1}\otimes\tilde\Pi_{\mathrm{id},1}$ with $\tilde\Pi_{\mathrm{id},1}=\frac12(e_t+i\vec e_z)$, and $\tilde Ϛ_{\Psi,\mathrm{prod},1}=2\mathrm{Sc}_2(\tilde\Pi_{\mathrm{id,prod}})=\tilde\Pi_{\mathrm{id},1}\cdot2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1})=\tilde\Pi_{\mathrm{id},1}$, using $2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1})=1$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Reduced state $\tilde Ϛ_{\Psi,1}$</th>
+<th>Purity</th>
+<th>Entropy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Singlet</td>
+<td>$\frac{1}{2}e_t$, mixed</td>
+<td>$\frac{1}{2}$</td>
+<td>$\log 2$</td>
+</tr>
+<tr>
+<td>Product</td>
+<td>$\frac{1}{2}(e_t+i\vec e_z)$, pure</td>
+<td>$1$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The contrast is the operational mark of entanglement: product states have pure reduced states, entangled states have mixed ones, and the more entangled the joint state, the more mixed the reduced state.</p>
+<h3 id="6-what-the-construction-shows">6. What the construction shows</h3>
+<p>The reduction is a partial scalar part, linear from $\mathbb{B}\otimes\mathbb{B}$ to $\mathbb{B}$, with $2\mathrm{Sc}_2$ paying the single-qubit trace once; entanglement is carried by the tensor-product terms $\vec e_\imath\otimes\vec e_\imath$, which the reduction kills; and purity and entropy sit naturally on $\mathbb{B}_\Psi$ as $2\mathrm{Sc}(\tilde Ϛ^{2})$ and $-2\mathrm{Sc}(\tilde Ϛ\log\tilde Ϛ)$. The two formulations agree because they are the same mathematics in different notation.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>The exercise is pedagogical: the two presentations are not different physics, and the results agree as they must. The reduction is defined by the partial scalar part in the second factor with the factor $2$, and no claim is made that the reduced state is defined without choosing a factor.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The question is the state of particle 1 in the singlet, and the answer is the maximally mixed state.</li>
+<li>In the standard formulation the partial trace kills the cross terms and leaves $\rho_1=\frac12I$, with purity $\frac12$ and entropy $\log2$.</li>
+<li>In the biquaternion formulation the partial scalar part kills the vector–vector terms and leaves $\tilde Ϛ_{\Psi,1}=\frac12e_t$, with the same purity and entropy.</li>
+<li>The result is mixed, invariant under all $*$-unitary transformations, and carries maximum ignorance.</li>
+<li>A product state instead leaves a pure reduced state with purity $1$ and entropy $0$, which is the operational mark of entanglement.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Reducing the singlet over one factor gives the maximally mixed state with entropy $\log2$ in both formulations, while a product state gives a pure state with entropy $0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The term-by-term cross-term computation in full; the comparison table with the other exercises of the series; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the exercise; both routes with all numbers; the three properties; the product-state contrast with its two-row table; the closing illustrations; the agreement statement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

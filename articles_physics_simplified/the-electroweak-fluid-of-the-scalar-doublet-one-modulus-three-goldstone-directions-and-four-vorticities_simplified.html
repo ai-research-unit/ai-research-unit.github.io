@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The doublet admits the exact polar decomposition with and, so the counting is — one modulus and three directions — and because two of those…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities-simplified"><strong>The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The doublet admits the exact polar decomposition $H=\rho U\chi_0$ with $\rho&gt;0$ and $U\in\mathrm{SU}(2)$, so the counting is $4=1+3$ — one modulus and three directions — and because two of those directions are the $\mathrm{SU}(2)/\mathrm{U}(1)$ coset and the third is the phase, the electroweak fluid exists as a chart but is one-dimensional as a physical fluid: its velocity is a gauge direction, and the phase is eaten.</p>
+<p><strong>Symbols:</strong> $H$ the complex doublet of hypercharge $Y=\tfrac12$; $\rho$ the modulus; $\chi_0=(1,0)$; $U\in\mathrm{SU}(2)$ the orientation; $A^a_\imath$ ($a=1,2,3$) and $B_\imath$ the four connections; $\mathbb{F}^a_{\imath\jmath}$ and $B_{\imath\jmath}$ their field strengths; $g,g_Y$ the couplings; $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$ the potential; $w$ the equation-of-state ratio; $M_{\mathrm{VR}}$ the scale below which the chart is drawn.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-word-is-one-modulus-and-three-directions-and-the-phase-is-one-of-them">1. The word is one modulus and three directions, and the phase is one of them</h3>
+<p>A nonzero complex doublet has four real components splitting as $H=\rho U\chi_0$ with $\rho&gt;0$ and $U\in\mathrm{SU}(2)$: the count is $1+3=4$, exactly the doublet's real dimension. There is no separate phase factor — the phase is one of the three directions of $U$, and the other two are the coset $\mathrm{SU}(2)/\mathrm{U}(1)$; a reader who writes $H=\rho e^{i\theta}\chi$ has chosen a gauge and counted the phase twice.</p>
+<p>The potential depends on $H^{\dagger}H=\rho^2$ alone, so every direction of $U$ is flat at tree level and three are eaten by the gauge fields; the modulus is the only scalar that remains physical.</p>
+<h3 id="2-the-covariant-derivative-splits-the-word">2. The covariant derivative splits the word</h3>
+<p>$D_\imath H=(\partial_\imath-igA^a_\imath\frac{\tau_a}{2}-ig_YYB_\imath)H$. The bracket $H^{\dagger}D_\imath H$ has a real part, the density's transport, and an imaginary part, the phase's gradient; the orientation's connection is the Hermitian traceless part. The fluid's velocity is the phase's gradient over the modulus, and it is exactly the direction the gauge field eats.</p>
+<h3 id="3-the-five-fluid-objects-one-of-them-not-independent">3. The five fluid objects, one of them not independent</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>in the doublet chart</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>density</td>
+<td>$\rho^2=H^{\dagger}H$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>flow</td>
+<td>the phase gradient, a direction in $\mathfrak{su}(2)\oplus\mathfrak{u}(1)_Y$</td>
+<td>$1$, pure gauge</td>
+</tr>
+<tr>
+<td>orientation</td>
+<td>$U\in\mathrm{SU}(2)$ modulo the phase</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>vorticity</td>
+<td>$\mathbb{F}^a_{\imath\jmath}$ and $B_{\imath\jmath}$</td>
+<td>$4$ connections</td>
+</tr>
+<tr>
+<td>equation of state</td>
+<td>$V(\rho)=-\mu^2\rho^2+\lambda\rho^4$</td>
+<td>$1$ variable</td>
+</tr>
+</tbody>
+</table></div>
+<p>The density and the equation of state are physical; the vorticity is the gauge sector's; the flow and the orientation are the Goldstone directions and are pure gauge once the symmetry is broken. The equation of state is the single scalar's: $\varepsilon=\tfrac12\dot\rho^2+V(\rho)$, $p=\tfrac12\dot\rho^2-V(\rho)$ and $w=\frac{\frac12\dot\rho^2-V}{\frac12\dot\rho^2+V}\in[-1,+1]$ — the sector adds no second density, because the potential has one invariant.</p>
+<h3 id="4-the-equations-and-where-the-flow-goes">4. The equations, and where the flow goes</h3>
+<p>The doublet's equation is $D_\imath D_\imath H+\frac{\partial V}{\partial H^{\dagger}}=0$. Split along $H$ and orthogonal to it: the along-$H$ equation is $\Box_\Phi\rho+\rho\mathcal{A}^2+\frac{\partial V}{\partial\rho}=0$, with $\mathcal{A}^2=\frac{g^2}{4}A^a_\imath A^a_\imath+\frac{g_Y^2}{4}B_\imath B_\imath$ — the Higgs equation with the gauge fields' contribution; the three orthogonal equations are the Goldstone equations, which in unitary gauge are the longitudinal modes.</p>
+<p>The four Yang–Mills equations are the vorticity's: $\sum_\imath\varepsilon_\imath D_\imath\mathbb{F}^a_{\imath\jmath}=gj^a_\jmath$ and $\sum_\imath\varepsilon_\imath\partial_\imath B_{\imath\jmath}=g_Yj_{Y,\jmath}$, with the doublet's current $j^a_\jmath=i(H^{\dagger}\tau^aD_\jmath H-(D_\jmath H)^{\dagger}\tau^aH)/2$ and its hypercharge partner. The $B$ equation is abelian with vanishing ordinary divergence; the three $\mathrm{SU}(2)$ ones are non-abelian and their ordinary divergences fail to vanish. The Gauss law is the temporal constraint: no $\partial_t^2$ of $A^a_0,B_0$ appears because the connections have no tree-level mass, so the potentials are fixed by the charges; after breaking, one combination is the photon's Gauss law and the other the weak bosons'. Continuity is the phase's equation: the phase direction's current is the hypercharge current, whose ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and whose covariant divergence states the doublet's charge conservation.</p>
+<h3 id="5-the-flow-is-not-gauge-invariant-and-that-is-the-sectors-mark">5. The flow is not gauge invariant, and that is the sector's mark</h3>
+<p>$H\mapsto e^{i\alpha(x)}H$ shifts the phase by $\alpha(x)$: a velocity that shifts by a gradient is a pure gauge field's velocity, not a fluid's. The density is invariant, the two coset directions are Goldstones, the phase is the third; after the gauge choice $H=(0,(v+h)/\sqrt2)$ the flow vanishes and the orientation is fixed. So the physical fluid is one density with no independent velocity, with the four connections' curvature as vorticity and $p=-V$ at the vacuum.</p>
+<p>This is a negative mark: the strong sector's fluid also has a gauge-dependent flow, but its density labels are gauge invariant and its three labels are physical; here the flow and the two coset directions are the same Goldstone directions, and the same $1+3$ count serves both as the chart and as the list of what is eaten.</p>
+<h3 id="6-three-configurations-and-what-is-not-claimed">6. Three configurations, and what is not claimed</h3>
+<p>The vacuum $H=(0,v/\sqrt2)$, constant, $A^a_\imath=B_\imath=0$, with $\partial V/\partial\rho=0$ and $p=-V(v)$: the fluid at rest, its pressure the vacuum energy, which is the sector's cosmological term. The homogeneous modulus $H=(0,\xi_{\mathrm{scl}}(t)/\sqrt2)$, $A=B=0$, obeying $\ddot\xi_{\mathrm{scl}}+3H\dot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in a cosmological background or $\ddot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in flat space. The abelian limit's vortex: for $g\to0$ the sector reduces to $\mathrm{U}(1)_Y$ with a charged scalar, and the Nielsen–Olesen solution $H=\rho(r)e^{in\theta}$, $B_\theta=n/(g_Yr)$ is static with quantised vorticity $n$ — a standard solution of the abelian limit, not a non-abelian one.</p>
+<p>No generic non-abelian solution is known: the four Yang–Mills equations coupled to one modulus are not integrable in closed form, and the three Goldstone equations are the constraints that remove the flow. The full sector's $Z$ vortex is not claimed, and no gauge-invariant velocity is constructed — whether one exists, by a Wilson line or in a fixed gauge, is not attempted, and the finite-temperature free energy is not written.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The doublet's polar decomposition is exact and gives $4=1+3$: one modulus $\rho$, three directions in $U\in\mathrm{SU}(2)$, with the phase one of the three so that no separate phase factor exists.</li>
+<li>The five fluid objects are the density $\rho^2$, the flow as a pure-gauge phase gradient, two coset orientation directions, four connection vorticities and the single-scalar equation of state with $w\in[-1,+1]$.</li>
+<li>The equations are the modulus equation with the gauge quadratic form $\mathcal{A}^2$, three Goldstone equations, four Yang–Mills equations with the doublet's current, the Gauss constraint, and the phase equation as hypercharge continuity.</li>
+<li>The flow shifts by a gradient under a gauge transformation, so after unitary gauge the physical fluid is one density with no independent velocity, and this $1+3$ coincidence is the sector's negative mark.</li>
+<li>The exact vacuum, the homogeneous modulus and the abelian Nielsen–Olesen vortex with quantised $n$ are the solutions, while no generic non-abelian solution and no gauge-invariant velocity are claimed.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The doublet admits an exact $4=1+3$ polar chart — modulus, coset, phase — but because the phase and the two coset directions are precisely the Goldstones, the electroweak fluid is one-dimensional: a density, a single-scalar equation of state, four connection vorticities and a velocity that is pure gauge.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's placement of the article in the electroweak sector, the note on the corpus's symbol $\xi_{\mathrm{scl}}$ against the literature's $\phi$, the discussion of the phase count and the received convention, the checks list, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the polar decomposition with the phase-count warning; the flatness of $U$ and the eaten directions; the covariant derivative and the real/imaginary split of the bracket; the five-object table; the equation of state and its interval; the modulus equation with $\mathcal{A}^2$ and the orthogonal Goldstone equations; both Yang–Mills equations with the current; the divergence remarks; the Gauss law; the phase continuity; the gauge-shift argument and the unitary-gauge reduction; the strong-sector contrast; all three solutions including $p=-V(v)$ and the quantised vortex; and the non-claim about non-abelian solutions, the $Z$ vortex and a gauge-invariant velocity.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

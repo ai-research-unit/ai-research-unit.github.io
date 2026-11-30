@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Relativistic Scalar&#x27;s Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A non-relativistic gas has and, not, its trace is negative, — the block&#x27;s only negative trace at a physical state — and the non-relativistic and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-relativistic-scalars-thermodynamics-math0-a-negative-trace-and-the-order-of-two-limits-simplified"><strong>The Non-Relativistic Scalar's Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A non-relativistic gas has $p=\frac23\varepsilon$ and $w=\frac23$, not $\frac13$, its trace is negative, $\varepsilon-3p=-\varepsilon$ — the block's only negative trace at a physical state — and the non-relativistic and thermal limits commute for the free band and not for the interacting one.</p>
+<p><strong>Symbols:</strong> $n$ the number density; $\varepsilon$ the energy density; $p$ the pressure; $w=p/\varepsilon$ the equation-of-state ratio; $T$ the temperature; $m$ the mass; $\langle k^{2}\rangle$ the mean squared wave number; $\lambda_T=h/\sqrt{2\pi mT}$ the thermal wavelength; $Q_{\mathrm{qnt}}$ the quantum potential.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-thirds-is-an-equipartition-count-without-rest-mass">1. The two-thirds is an equipartition count without rest mass</h3>
+<p>$\varepsilon=\frac{h^{2}}{8\pi^{2}m}n\langle k^{2}\rangle$ and $p=\frac23\varepsilon$; the $\frac23$ comes from three translational degrees of freedom, each carrying $\frac12T$, against an energy that counts no rest mass. The relativistic band's $\frac13$ is the same argument with $\varepsilon=3p$, so the two numbers differ by exactly the trace.</p>
+<h3 id="2-the-trace-is-negative-and-that-is-unique-in-the-block">2. The trace is negative, and that is unique in the block</h3>
+<p>$\varepsilon-3p=\varepsilon-2\varepsilon=-\varepsilon$: a non-relativistic stress has a spatial part smaller than its temporal part by the rest mass's absence. No other band in the block has a negative trace at a physical state, and the reason is that no other band drops the rest energy.</p>
+<h3 id="3-the-two-limits-commute-for-the-free-band-only">3. The two limits commute for the free band only</h3>
+<p>The band takes the non-relativistic limit and then the thermal average. For the free band the orders agree: the dispersion $\omega_k=k^{2}/2m$ is the limit of $\sqrt{k^{2}+m^{2}}-m$ term by term, and a free gas's partition function is a sum over modes, so the limit acts on each term separately. For the interacting band they would not agree, because the limit changes the measure of the momentum integrals and the interaction's retardation at once; the corpus's caution about the order is aimed at that case. Consequently the band's thermal state is the limit of the relativistic one, not an independent construction, and the closure's three tests give the same answers as the relativistic band's, in the limit.</p>
+<h3 id="4-the-equation-of-state-has-two-exact-regimes">4. The equation of state has two exact regimes</h3>
+<p>Both limits are exact for a free gas: $p=nT$ when $n\lambda_T^{3}\ll1$, and $p\propto n^{5/3}$ when $n\lambda_T^{3}\gg1$, with $\lambda_T=h/\sqrt{2\pi mT}$; the crossover is at $n\lambda_T^{3}\sim1$.</p>
+<h3 id="5-three-solutions-the-third-exact-as-a-barotropic-statement">5. Three solutions, the third exact as a barotropic statement</h3>
+<p>A plane wave: $n$ constant, $\langle k^{2}\rangle=k^{2}$, so $p=\frac23\varepsilon$, $w=\frac23$, and the quantum potential vanishes because $\nabla^{2}\sqrt{n}=0$. A classical gas: $n\lambda_T^{3}\ll1$, so $p=nT$ and $\varepsilon=\frac32nT$, the ideal gas, with $\frac32$ and $\frac23$ reciprocal as they must be. A degenerate gas: $n\lambda_T^{3}\gg1$, so $p\propto n^{5/3}$ and the pressure is a function of the density alone — the band's one exact barotropic statement.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>The band is the non-relativistic scalar in the polar word only: Schrödinger, mass $m$, $h$, no rest energy, no pair creation; its own error is the limit's, $\epsilon^{2}$ on the amplitude's gradient. The $\frac23$ is a check of the corpus's thermal vocabulary against ordinary thermodynamics, not a new prediction, and the commuting of limits is asserted for the free band, with the interacting case explicitly excluded.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The energy density is $\frac{h^{2}}{8\pi^{2}m}n\langle k^{2}\rangle$ and the pressure is $\frac23$ of it, by equipartition without rest mass.</li>
+<li>The trace $\varepsilon-3p=-\varepsilon$ is negative, uniquely in the block.</li>
+<li>The limits commute for the free band and not for the interacting one.</li>
+<li>The equation of state is $p=nT$ for $n\lambda_T^{3}\ll1$ and $p\propto n^{5/3}$ for $n\lambda_T^{3}\gg1$.</li>
+<li>Plane wave, classical gas and degenerate gas are the three solutions, the last being exactly barotropic.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The non-relativistic scalar's thermodynamics is $w=\frac23$ with a negative trace $-\varepsilon$, and its limits commute only because the free band's dispersion is a term-by-term limit.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The block context and cross-references; the notation table and further reading; the check list is folded into the ideas above.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the two-thirds count; the negative trace and its uniqueness; the limit-order statement with the interacting exclusion; both exact regimes; the three solutions with the quantum-potential vanishing.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

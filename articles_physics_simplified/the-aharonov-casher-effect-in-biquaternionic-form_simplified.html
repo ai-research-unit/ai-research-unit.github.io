@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Aharonov–Casher Effect in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A magnetic dipole encircling an electric field acquires the geometric phase, which is the holonomy of a -valued connection — an connection for…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-aharonovcasher-effect-in-biquaternionic-form-simplified"><strong>The Aharonov–Casher Effect in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-aharonov-casher-effect-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A magnetic dipole encircling an electric field acquires the geometric phase $\theta_{\mathrm{pha},AC}=\frac{2\pi}{hc^{2}}\oint(\vec E\times\vec\mu)\cdot d\vec r$, which is the holonomy of a $\mathbb B_\Psi$-valued connection $\mathcal A_{AC}=\frac{\gamma}{2c^{2}}(\vec E\times i\mathbf e)\cdot d\vec r$ — an $\mathrm{SU}(2)$ connection for spin-$\frac12$ — and it is the electric–magnetic dual of the Aharonov–Bohm phase, with charge dual to flux and the magnetic dipole dual to the electric field.</p>
+<p><strong>Symbols:</strong> $\vec\mu=\gamma\vec S$ the magnetic dipole moment; $\gamma$ the gyromagnetic ratio; $\vec E,\vec B$ the fields; $\vec v$ the velocity; $c$ the speed of light; $\mathbf e$ the vector of quaternion units with $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_k$; $\mathcal A_{AC}$ the AC connection; $\theta_{\mathrm{pha},AC}$ the AC phase; $\varrho_{\mathrm{chg}}$ the line charge density; $\epsilon_0$ the permittivity; $R$ the circle radius; $\Omega_{\mathrm{sgn}}$ the oriented solid angle; $\mathcal P$ path ordering; $\operatorname{Sc}$ the scalar part.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-phase-comes-from-the-rest-frame-field-through-the-action">1. The phase comes from the rest-frame field, through the action</h3>
+<p>In its rest frame a moving dipole sees $\vec B_2=\vec B-\frac{1}{c^2}\vec v\times\vec E$ (the low-velocity boost; the electric field acquires $\vec E_2=\vec E+\vec v\times\vec B$, which does not couple to a magnetic dipole at this order), and the extra coupling is $\frac{1}{c^{2}}\vec\mu\cdot(\vec v\times\vec E)=\frac{1}{c^{2}}(\vec E\times\vec\mu)\cdot\vec v$ by the cyclic invariance of the triple product. This is a term linear in velocity, of the same kind as the minimal coupling $\varrho\vec A\cdot\vec v$ of a charge, so it enters the Lagrangian as $L_{AC}=\frac{1}{c^{2}}(\vec E\times\vec\mu)\cdot\vec v$ and the action fixes the phase $\delta\theta_{\mathrm{pha}}=\frac{2\pi}{h}\int L_{AC}dr'_t=\frac{2\pi}{hc^{2}}\int_{\mathcal C}(\vec E\times\vec\mu)\cdot d\vec r$, using $\vec v\,dr'_t=d\vec r$. For a closed path this is the AC phase, with the sign convention that gives the Aharonov–Bohm phase $+\frac{2\pi\varrho}{h}\oint\vec A\cdot d\vec r$; it depends on the path and the field, not on the speed.</p>
+<h3 id="2-for-spin-math28-the-connection-is-an-math29-connection">2. For spin-$\frac12$ the connection is an $\mathrm{SU}(2)$ connection</h3>
+<p>With $\vec\mu=\gamma\vec S=\frac{h\gamma}{4\pi}i\mathbf e$ the connection becomes $\mathcal A_{AC}=\frac{\gamma}{2c^{2}}(\vec E\times i\mathbf e)\cdot d\vec r$, a one-form with values in the Hermitian subspace $\mathbb B_\Psi$ (the components $i\vec e_k$ are Hermitian). Its integral is the generator of a rotor, and the phase for a given state is the expectation $\theta_{\mathrm{pha},AC}=\langle\frac{\gamma}{2c^{2}}\oint(\vec E\times i\mathbf e)\cdot d\vec r\rangle$ read through the Hermitian form $\langle\tilde\varpi_\Psi,\mathcal A_{AC}\rangle_*=\operatorname{Sc}(\tilde\varpi_\Psi\mathcal A_{AC}^{*})$, i.e. $2\operatorname{Sc}(\tilde\varpi_\Psi\mathcal A_{AC}^{*})$ at normalisation. For a superposition the transport is the path-ordered $\tilde U=\mathcal P\exp(\frac{i\gamma}{2c^{2}}\oint\vec E\times i\mathbf e\cdot d\vec r)$; the factor $i$ makes the exponent anti-Hermitian, so it is $i\mathcal A_{AC}$ that generates a $*$-unitary transport, and the holonomy is a genuine $\mathrm{SU}(2)$ rotor. In the adiabatic limit this reduces to the Berry phase $-\frac12\Omega_{\mathrm{sgn}}$, one half the oriented solid angle of the effective field's loop, but the AC form is the more primitive one since it needs no adiabaticity.</p>
+<h3 id="3-why-the-closed-integral-does-not-vanish-three-mechanisms">3. Why the closed integral does not vanish: three mechanisms</h3>
+<p>A curl-free field might suggest a vanishing loop integral, but three things prevent it: (1) the moment is an operator, so its components need not commute and the integral is path-ordered rather than a number — the non-abelian content; (2) the integrand is not curl-free, since $\vec\nabla_\Phi\times(\vec E\times\vec\mu)=(\vec\mu\cdot\vec\nabla_\Phi)\vec E$, so the loop measures the gradient of the field along the moment — not topological, and present for any field configuration along the path; (3) the path may enclose a charge, so that no smooth surface spans it, Stokes' theorem does not apply, and the charge contributes a term depending only on the enclosed charge. In the line-charge geometry the three separate cleanly: the field is radial and axial-independent, so the second contribution vanishes for an axial moment, the moment is conserved so the first does not act, and the third gives the whole effect.</p>
+<h3 id="4-duality-ab-ac-and-the-hmw-triangle">4. Duality: AB, AC, and the HMW triangle</h3>
+<p>The AB phase is $\frac{2\pi\varrho}{h}\oint\vec A\cdot d\vec r=\frac{2\pi\varrho}{h}\Xi_B$ (enclosed flux $\Xi_B$) with a $\mathrm{U}(1)$ connection; the AC phase is the dipole's counterpart with an $\mathrm{SU}(2)$ connection; the He–McKellar–Wilkens phase $\frac{2\pi}{h}\oint(\vec B\times\vec d)\cdot d\vec r$ is the further dual for an electric dipole $\vec d$ in a magnetic field, coupling to the motional field $\vec v\times\vec B$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Aharonov–Bohm</th>
+<th>Aharonov–Casher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source</td>
+<td>magnetic flux $\Xi_B$</td>
+<td>electric field $\vec E$</td>
+</tr>
+<tr>
+<td>Coupling</td>
+<td>electric charge $\varrho$</td>
+<td>magnetic dipole $\vec\mu$</td>
+</tr>
+<tr>
+<td>Connection</td>
+<td>$\frac{2\pi\varrho}{h}\vec A\cdot d\vec r$</td>
+<td>$\frac{2\pi}{hc^{2}}(\vec E\times\vec\mu)\cdot d\vec r$</td>
+</tr>
+<tr>
+<td>Structure group</td>
+<td>$\mathrm{U}(1)$</td>
+<td>$\mathrm{SU}(2)$ for spin-$\frac12$</td>
+</tr>
+<tr>
+<td>Observability</td>
+<td>interference of charged beams</td>
+<td>interference of neutral dipoles</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both phases are geometric: neither depends on traversal speed, and both are defined modulo $2\pi$; the AC connection is non-abelian for a genuine spin-$\frac12$ because its components do not commute when the effective field direction varies along the path. The three effects form the electric–magnetic dual triangle, all integrals of connections in the framework.</p>
+<h3 id="5-a-line-charge-gives-a-closed-form-independent-of-radius">5. A line charge gives a closed form, independent of radius</h3>
+<p>For a line charge of density $\varrho_{\mathrm{chg}}$ along $\vec u_z$ the field is $\vec E=\frac{\varrho_{\mathrm{chg}}}{2\pi\epsilon_0r}\vec u_r$; a dipole $\vec\mu=\mu_z\vec u_z$ circling once at radius $R$ has $(\vec E\times\vec\mu)\cdot d\vec r=-E\mu_zR\,d\theta_{\mathrm{azm}}$, so $\theta_{\mathrm{pha},AC}=-\frac{2\pi}{hc^{2}}\cdot2\pi RE\mu_z=-\frac{2\pi\varrho_{\mathrm{chg}}\mu_z}{hc^{2}\epsilon_0}$ — depending on the enclosed line charge and the axial moment, not on $R$ or the speed, and reversed by reversing the traversal. Magnitudes, with $\frac{h}{2\pi}c^{2}=1.0546\times10^{-34}\times(2.998\times10^{8})^{2}\approx9.48\times10^{-18}\,\mathrm{J\,m}$: a neutron ($\mu_n\approx1.913\mu_N\approx9.66\times10^{-27}\,\mathrm{J/T}$) on a $0.1\,\mathrm{m}$ path with $E=10^{7}\,\mathrm{V/m}$ gives $\approx1.02\times10^{-3}\,\mathrm{rad}$; an electron ($\mu_e\approx9.28\times10^{-24}\,\mathrm{J/T}$) gives $\approx0.98\,\mathrm{rad}$; and a line charge of $10^{-8}\,\mathrm{C/m}$ with the neutron moment gives $\approx1.15\times10^{-6}\,\mathrm{rad}$. The phase is not an overall phase but spin-dependent: an arm that reverses the spin doubles it, $\delta\theta_{\mathrm{pha},\uparrow\downarrow}=2\theta_{\mathrm{pha},AC}$, so the neutron's $\approx1.0\times10^{-3}\,\mathrm{rad}$ is a fringe shift of $\approx1.6\times10^{-4}$ of a period and the spin-flip difference $\approx3.2\times10^{-4}$. The neutron experiment of Cimmino and collaborators, and the atom interferometry of Sangster and collaborators, observed it; reversal of travel, of the enclosed charge, or of the spin reverses the phase, while changing the speed does not — the geometric character. Not claimed: the effect is standard and reproduced exactly; the reformulation adds no deviation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The rest-frame field $\vec B-\frac{1}{c^2}\vec v\times\vec E$ gives a velocity-linear action term and hence the AC phase.</li>
+<li>For spin-$\frac12$ that phase is the holonomy of a $\mathbb B_\Psi$-valued $\mathrm{SU}(2)$ connection whose transport is a path-ordered rotor.</li>
+<li>The closed integral survives through operator ordering, the non-zero curl $(\vec\mu\cdot\vec\nabla_\Phi)\vec E$, and enclosure of charge.</li>
+<li>It is the dual of Aharonov–Bohm, and of He–McKellar–Wilkens for an electric dipole, forming a dual triangle.</li>
+<li>A line charge gives $-\frac{2\pi\varrho_{\mathrm{chg}}\mu_z}{hc^{2}\epsilon_0}$ independent of radius, measured by neutron and atom interferometry.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Aharonov–Casher phase is the $\mathrm{SU}(2)$ holonomy of a spin connection built from the rest-frame field, dual to Aharonov–Bohm and measurable as a spin-dependent fringe shift.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's advance list; the Lagrangian route detail; the spin-orbit/Rashba paragraph; the open questions; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the rest-frame derivation; the spin-$\frac12$ connection and non-abelian transport; the three mechanisms; the duality table; the line-charge closed form with magnitudes, doubling and reversal tests.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

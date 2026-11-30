@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coefficients the List Carries: Eighteen Constants and the One That Multiplies No Piece (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The forty-seven pieces carry eighteen constants and the theory has nineteen parameters, the nineteenth multiplying no piece:">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece-simplified"><strong>The Coefficients the List Carries: Eighteen Constants and the One That Multiplies No Piece (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The forty-seven pieces carry eighteen constants and the theory has nineteen parameters, the nineteenth multiplying no piece:</p>
+<p>$$
+18=1+1+1+1+1+9+4,\qquad 18+1=19.
+$$</p>
+<p>The map from constant to rows, both parametrisations of the eighteen, and the reason the nineteenth is counted apart are the whole article. Every constant appears as a symbol and every relation as an equation, because the corpus prints a measured strength only where the data boundary allows, and this category is not one of those places. The eighteen are the Standard Model's, transcribed; the one structural point the bookkeeping makes visible is that the parameter count is the same in the broken phase and in the symmetric one, and the maps between them are invertible.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-eighteen-by-group-with-the-rows-each-fixes">1. The eighteen, by group, with the rows each fixes</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Constant</th>
+<th>Pieces it fixes</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_s$ (strong coupling)</td>
+<td>gluon kinetic, QCD</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$e$ (electric charge)</td>
+<td>photon kinetic, QED, $\gamma W_+W_-$, $W_+W_-AA$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\theta_W$ (mixing angle)</td>
+<td>$Z$ kinetic, $ZWW$, $WWZZ$, $WWAZ$, neutral current, $hZZ$, $hhZZ$</td>
+<td>$7$</td>
+</tr>
+<tr>
+<td>$v$ (vacuum value)</td>
+<td>$W$ and $Z$ masses, $hWW$, $hZZ$, $hhWW$, $hhZZ$, nine $h\bar ff$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>$m_h$ (scalar mass)</td>
+<td>Higgs mass, $h^3$, $h^4$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$m_f$ (one per species)</td>
+<td>that species' mass, that species' $h\bar ff$</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>four mixing parameters</td>
+<td>the two charged-current pieces</td>
+<td>$2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rows are shared, and the column does not sum to forty-seven: the $W_+W_-ZZ$ vertex needs both $e$ and $\theta_W$, a mass needs $v$ and the species' constant, an $h\bar ff$ piece needs $v$ and the species' mass — a map from parameters to rows is not a partition, and the article does not present it as one.</p>
+<p>The nine masses are the nine Yukawa eigenvalues times the vacuum value; writing them as masses rather than couplings is the choice the broken phase makes, since in the mass basis each of the nine rows carries one number and the mixing is carried by the two charged-current pieces alone. The four mixing parameters are three angles and one phase; they enter no mass, no kinetic term and no neutral-current piece at tree level, only the charged current, and through it every flavour-changing process.</p>
+<h3 id="2-two-parametrisations-the-same-count">2. Two parametrisations, the same count</h3>
+<p>Broken and symmetric, with the same number of entries and invertible relations:</p>
+<ul>
+<li>$g_s$ is identical on both sides;</li>
+<li>$e$ on one side is $g$ and $g_{\mathrm Y}$ on the other, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and $\tan\theta_W=g_{\mathrm Y}/g$ — a change of coordinates on a plane, invertible as $g=e/\sin\theta_W$ and $g_{\mathrm Y}=e/\cos\theta_W$;</li>
+<li>$v$ on one side is $\mu^2$ and $\varpi_{\mathrm{cpl}}$ on the other, with $v^2=\mu^2/\varpi_{\mathrm{cpl}}$, and the map back is $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$ and $\mu^2=\varpi_{\mathrm{cpl}}v^2=m_h^2/2$ — a change of coordinates and not a simplification, the broken pair looking more physical while carrying the same two numbers;</li>
+<li>$m_h$ on one side is $\varpi_{\mathrm{cpl}}$ and $v$ on the other, with $m_h^2=2\varpi_{\mathrm{cpl}}v^2$;</li>
+<li>$m_f$ on one side is the Yukawa eigenvalue $y_f$ and $v$ on the other, with $m_f=y_fv/\sqrt2$ — nine to nine, and what the change buys is that the $h\bar ff$ coupling becomes a number in units of $v$, which is the statement that the Higgs couples in proportion to mass;</li>
+<li>the four mixing parameters on one side are the Yukawa matrices on the other, being the mismatch of the two diagonalisations.</li>
+</ul>
+<h3 id="3-the-nineteen-in-two-columns">3. The nineteen in two columns</h3>
+<p>Ten masses, one scale, eight dimensionless numbers. The ten are the nine fermion masses and $m_h$; the one is $v$; the eight are $g_s$, $e$, $\theta_W$, the four mixing parameters and $\theta_{\mathrm{QCD}}$ — so $10+1+8=19$, and the same table read without the vacuum angle is $10+1+7=18$, the count of the constants that carry rows.</p>
+<p>The Higgs mass sits with the masses because it is a mass and is measured like one; putting it with the couplings because it comes from $\varpi_{\mathrm{cpl}}$ would be a statement about the symmetric variables and not about the broken list. $v$ is alone because it is the only number with the dimension of mass that is not a particle's mass: it is what converts the nine Yukawa eigenvalues into masses. The vacuum angle sits in the third column although it multiplies no row, because the columns are sorted by dimension and not by the census.</p>
+<h3 id="4-the-one-that-multiplies-no-piece">4. The one that multiplies no piece</h3>
+<p>$\theta_{\mathrm{QCD}}$ multiplies $\sum_a\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, which is a total derivative: it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and it has physical consequences. A piece changes a vertex and this parameter changes none; it changes the vacuum, and through the vacuum the neutron's electric dipole moment — the distinction between a coupling and a vacuum angle.</p>
+<p>So nineteen comes from this: eighteen constants multiply the forty-seven rows, and the nineteenth multiplies the operator that is not a row — a count that omitted it would be a count of the couplings of the list and not of the parameters of the theory.</p>
+<h3 id="5-why-symbols-and-not-values">5. Why symbols and not values</h3>
+<p>A page that printed the eighteen values would be a fifteenth entry in the register of the data boundary, and the register is closed, so the category prints relations: $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v$ and $m_f=y_fv/\sqrt2$. A relation is checkable and a number is not: a reader can verify that $m_f=y_fv/\sqrt2$ has the dimensions of a mass, that $M_Z=M_W/\cos\theta_W$ gives $\rho=1$, and that $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ makes the cubic and quartic self-couplings functions of one number — a table of values would show none of the three. The cost is paid deliberately: a reader who wants the numbers must go to the parameter table of <em>The Standard Model: Content, Quantum Numbers and the Nineteen Parameters</em>, where they are printed once with scheme and scale.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The forty-seven rows carry eighteen constants, distributed as $1+1+1+1+1+9+4$, and the theory has nineteen parameters because one multiplies no row.</li>
+<li>The map from constant to row is not a partition: the $W_+W_-ZZ$ vertex needs both $e$ and $\theta_W$, a mass needs $v$ and the species' constant, and an $h\bar ff$ piece needs both.</li>
+<li>The broken and symmetric parametrisations carry the same count and are related invertibly, by $e=g\sin\theta_W$, $v^2=\mu^2/\varpi_{\mathrm{cpl}}$, $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ and $m_f=y_fv/\sqrt2$.</li>
+<li>The nineteen sort as ten masses, one scale $v$ and eight dimensionless numbers, and dropping the vacuum angle gives the eighteen that carry rows.</li>
+<li>$\theta_{\mathrm{QCD}}$ is a parameter and not a piece because its operator is a total derivative contributing no vertex, yet no field redefinition removes it and it changes the vacuum, and through it the neutron's electric dipole moment.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Eighteen constants, listed by the rows each fixes, carry the forty-seven pieces, and the nineteenth is a vacuum angle whose operator is a total derivative and so multiplies no piece — the count of parameters of the theory rather than of its couplings.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the ten numbered checks, and the cross-referenced detail of the theta-parameter and full-Lagrangian articles.</li>
+</ul>
+<p>Kept: the claim with the boxed decomposition and $18+1=19$; the no-values policy and its reason; the standing with the broken/symmetric invariance; the full seven-row constant table with all row counts; the shared-rows argument with its three examples; the Yukawa-eigenvalue reading and the mass-basis choice; the mixing-parameter scope; all six parametrisation relations from both directions, including $\mu^2=m_h^2/2$ and the nine-to-nine remark; the ten/one/eight column table with $10+1+8=19$ and $10+1+7=18$; the three why-questions of the columns; the theta argument with the operator, the total-derivative status, the two reasons for counting it, and the neutron dipole moment; the four printed relations and the three things a table of values would not show; and the deliberate cost.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

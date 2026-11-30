@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fourier Transform and the Charged Schrödinger Fluid: The Vorticity Is the Curvature (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The charged Schrödinger fluid&#x27;s vorticity is exactly, and is a property of the connection and not of the wave, so the mode basis of this fluid is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fourier-transform-and-the-charged-schrodinger-fluid-the-vorticity-is-the-curvature-simplified"><strong>The Fourier Transform and the Charged Schrödinger Fluid: The Vorticity Is the Curvature (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fourier-transform-and-the-charged-schrodinger-fluid.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The charged Schrödinger fluid's vorticity is $\vec\nabla_\Phi\times\vec v=\frac{\varkappa}{m}\vec B$ exactly, and $\vec B$ is a property of the connection and not of the wave, so the mode basis of this fluid is the mode basis of the flat connections: a constant connection leaves the mode a mode with $\vec v=\frac{h\vec\nu_\Phi-q\vec A}{m}$ and zero curl, a curvature is invisible to that basis, and the only circulation a single mode carries is the flux quantum $\varkappa\digamma_{\mathrm{flx}}$, not the winding quantum $hn$.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$; $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ the connection with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, $\varkappa$ the coupling, minus the electric charge, $q$ the charge; $\vec B=\vec\nabla_\Phi\times\vec A$ the curvature, $\digamma_{\mathrm{flx}}=\int_S\vec B\cdot\mathrm d\vec S$ the enclosed flux; $\tilde\Xi=ae^{i(2\pi\vec\nu_\Phi\cdot\vec r-\omega t^{\prime})}e_t$ a plane wave with amplitude $a$, $\vec\nu_\Phi$ the wave number, $\omega$ the frequency; $\vec\pi=h\vec\nu_\Phi-q\vec A$ the mechanical momentum, $\vec v=\frac{\vec\pi}{m}$ the velocity; $\theta_{\mathrm{pha}}$ the phase, $m$ the mass, $h$ the action quantum, $c$ the speed of light, $\nu_m=\frac{mc}{h}$; $\tilde\Upsilon_\Phi$ the canonical label and $\tilde\Upsilon_{\Phi,\mathrm{gco}}$ the kinetic one; $\chi$ the gauge function, $\mathcal E$ the energy; $n$ the winding number.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-constant-connection-leaves-the-mode-a-mode">1. A constant connection leaves the mode a mode</h3>
+<p>With $\tilde A_\Phi$ constant, so that $\vec B=0$ and $\omicron_{\mathrm{pot}}$ is constant, a plane wave is still a solution, with $\vec\pi=h\vec\nu_\Phi-q\vec A$, $\vec v=\frac{h\vec\nu_\Phi-q\vec A}{m}$ and $\vec\nabla_\Phi\times\vec v=0$. The velocity is constant and its curl is exactly zero: on one hundred events the check gave $\max\lvert\nabla\times\vec v\rvert=2.5\times10^{-16}$ for a constant $\vec A$. The constant connection is a pure gradient, so the mode is free in disguise: with $\vec A=\vec\nabla_\Phi\chi$ and $\omicron_{\mathrm{pot}}=-\partial_{t^{\prime}}\chi$ the local transformation removes it. The two labels differ by the potential, $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-\frac{\varkappa}{h}\tilde A_\Phi$, so the canonical label is the free one and the kinetic label is the free one plus the potential, and the transform is chart-dependent here for the first time in this rung.</p>
+<h3 id="2-the-curvature-is-what-a-multiplier-cannot-carry">2. The curvature is what a multiplier cannot carry</h3>
+<p>The identity is one line, $\vec\nabla_\Phi\times\vec v=\frac{1}{m}\vec\nabla_\Phi\times(\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}-q\vec A)=\frac{\varkappa}{m}\vec B$, since the curl of a gradient vanishes wherever the phase is twice differentiable; on one hundred events with a uniform field $\vec B=0.6\vec e_z$ and a phase carrying a cross term, the residual was $5.0\times10^{-16}$. Read as a statement about profiles, the vorticity is the connection's second derivative and nothing else.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the connection</th>
+<th>its curvature</th>
+<th>its transform</th>
+<th>what the fluid does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>constant</td>
+<td>zero</td>
+<td>a delta</td>
+<td>one mode, no vorticity, representative-removable</td>
+</tr>
+<tr>
+<td>linear</td>
+<td>constant</td>
+<td>a derivative of a delta</td>
+<td>no mode survives; the vorticity is the constant</td>
+</tr>
+<tr>
+<td>smooth bump</td>
+<td>localised</td>
+<td>a narrow kernel</td>
+<td>a few neighbours; a localised eddy</td>
+</tr>
+<tr>
+<td>a spike</td>
+<td>a distribution</td>
+<td>a nearly flat kernel</td>
+<td>every mode; vorticity everywhere</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first two rows are the theorem and the last two the illustration: the vorticity is read from the curvature and the curvature from the profile's second derivative. A constant connection has zero curvature, a linear one has constant curvature, and the mode count makes the same point in the coupled Dirac article's numbers, which transfer.</p>
+<h3 id="3-a-mode-carries-the-flux-quantum-not-the-winding-quantum">3. A mode carries the flux quantum, not the winding quantum</h3>
+<p>The charged companion's circulation is $\oint\vec\pi\cdot\mathrm d\vec l=hn+\varkappa\digamma_{\mathrm{flx}}$ around a loop that links a nodal line of winding $n$; a mode has no node, so $n=0$ and what remains is $\oint\vec\pi\cdot\mathrm d\vec l=\varkappa\digamma_{\mathrm{flx}}$, exact and the only circulation a single mode has. The quantum of winding is inter-mode and the quantum of flux is not: the first needs a pair of waves, the second only a loop and a field. The statement is the Aharonov–Bohm phase read on a loop: the flux term is the phase $\exp(\frac{2\pi i\varkappa\digamma_{\mathrm{flx}}}{h})$ a mode acquires on going round. The objection that the flux term is a representative artefact in a simply connected region with vanishing curvature is answered by the fact that the curvature, not the representative, is what the vorticity reports.</p>
+<h3 id="4-two-supports-one-field-and-the-one-invariant">4. Two supports, one field, and the one invariant</h3>
+<p>In the canonical variable the support is the free shell and in the kinetic variable it is the translated one, so which support a transform has depends on the variable. The fluid's velocity is $\vec\pi/m$, the kinetic label over the mass, so a mode's velocity is read from the kinetic support. What is invariant is the curvature and it is the only thing that is: the mode count, the support, the envelope and the label all change with the chart, and $\vec B$ does not. Not claimed: the mode basis belongs to flat connections, so a curvature is invisible to it; and the winding quantum, being inter-mode, cannot be seen in any single mode.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A constant connection leaves a plane wave a plane wave, with velocity $\frac{h\vec\nu_\Phi-q\vec A}{m}$ and curl zero to $2.5\times10^{-16}$ on one hundred events.</li>
+<li>The vorticity is $\frac{\varkappa}{m}\vec B$ exactly, with residual $5.0\times10^{-16}$ for a uniform $0.6\vec e_z$ field, so it is the connection's second derivative and nothing else.</li>
+<li>The mode basis of the charged fluid is therefore the mode basis of flat connections: a constant connection is a delta, a linear one a derivative of a delta, and a spike a nearly flat kernel.</li>
+<li>A mode has no node, so its only circulation is $\varkappa\digamma_{\mathrm{flx}}$ — the flux quantum, the Aharonov–Bohm phase — while the winding quantum $hn$ is inter-mode.</li>
+<li>Of the mode count, support, envelope and label, only the curvature survives a change of chart.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the charged Schrödinger fluid's vorticity is exactly $\varkappa\vec B/m$ and the curvature belongs to the connection rather than to the wave, the mode basis covers only flat connections, a single mode carries the flux quantum and not the winding quantum, and the curvature is the one object no change of chart moves.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions restatement; the coupled Dirac article's mode-count numbers in full; the limits-of-validity section; the open questions; the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the flat-connection mode with the $2.5\times10^{-16}$ check; the vorticity identity with the $5.0\times10^{-16}$ residual and the four-row profile table; the circulation with the Aharonov–Bohm reading; and the two-supports statement with the not-claimed list.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

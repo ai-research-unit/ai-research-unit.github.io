@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Of the phase&#x27;s three sectors the fifteen connections are massless by theorem, the sixteen Weyl fields are massless by choice, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-mass-content-above-math0-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter-simplified"><strong>The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Of the phase's three sectors the fifteen connections are massless by theorem, the sixteen Weyl fields are massless by choice, and the sixteen-component scalar carries two masses by parameter — three verdicts of three different kinds, and the difference of kinds matters more than the numbers.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>count</th>
+<th>spin</th>
+<th>mass</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connection $A_{\imath}$</td>
+<td>$15$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>gauge invariance forbids it</td>
+</tr>
+<tr>
+<td>Weyl fields $\xi$</td>
+<td>$16$</td>
+<td>$\tfrac12$</td>
+<td>$0$</td>
+<td>chosen, not protected</td>
+</tr>
+<tr>
+<td>scalar $\Xi$</td>
+<td>$16$</td>
+<td>$0$</td>
+<td>$\ne0$</td>
+<td>nothing forbids it</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-seventy-eight-degrees-of-freedom-three-different-objects">1. Seventy-eight degrees of freedom, three different objects</h3>
+<p>$$
+\underbrace{15\times2}_{\text{connections}}+\underbrace{16\times2}_{\text{Weyl fields}}+\underbrace{16}_{\text{scalars}}=78 .
+$$</p>
+<p>The three rows are three different objects and not three copies of one: the connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling; the sixteen Weyl fields are two copies of $\mathbf{4}\oplus\bar{\mathbf{4}}$; the scalar is one Hermitian matrix whose sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf{1}$. A mass is a quadratic term in one of the three kinetic structures, and the three candidates are</p>
+<p>$$
+\tfrac12m^2A_{a,\imath}A_{a,\imath},\qquad \sum_{\alpha,\beta}m_{\alpha\beta}\,\bar\xi_\alpha\xi_\beta,\qquad \mu_{\Xi}\operatorname{tr}\Xi^2+\mu_s\bigl(\operatorname{tr}\Xi\bigr)^2 .
+$$</p>
+<p>The first is written and destroyed, the second written and set to zero, the third written and kept.</p>
+<h3 id="2-the-vectors-zero-is-forbidden-and-it-is-the-one-protected-zero">2. The vector's zero is forbidden, and it is the one protected zero</h3>
+<p>$\tfrac12m^2A_{a,\imath}A_{a,\imath}$ is untouched by the adjoint action $A\mapsto UAU^{\dagger}$, so it is a singlet and the group raises no objection; it is destroyed by the shifted action</p>
+<p>$$
+A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\frac{i}{g_4}U\partial_{\imath}U^{\dagger},
+$$</p>
+<p>because the shift contributes a piece linear in $A_{\imath}$ that no quadratic term can cancel. So the obstruction is locality and not invariance, and it is not repairable: a quadratic term cannot be made gauge invariant, and a term of higher order is not a mass. The fifteen are therefore massless exactly and not approximately — an unbroken local symmetry forbids the mass at every order in the loop expansion, and no correction restores what the classical action cannot write. And it is one statement about all fifteen: one coupling, one factor, one prohibition, since the fifteen differ by what they act on and not by what they cost — they are degenerate at zero exactly, because the symmetry that protects one protects all.</p>
+<h3 id="3-the-fermions-zero-is-declined-invariant-unwritten-and-doubly-zero">3. The fermion's zero is declined: invariant, unwritten, and doubly zero</h3>
+<p>Because $\mathbf{4}\otimes\bar{\mathbf{4}}=\mathbf{15}\oplus\mathbf{1}$ contains a singlet, the contraction $\sum_{\alpha,\beta}m_{\alpha\beta}\bar\xi_\alpha\xi_\beta$ exists at every scale and the local symmetry permits it — nothing in $\mathrm{SU}(4)$ forbids it. What is written has two numbers in it and not eight: $m$ is $2\times2$ in the copy index, hence four complex entries, but the copy index is not made local and rotates freely, so a rotation of the two $\mathbf{4}$ copies against the two $\bar{\mathbf{4}}$ copies brings $m$ to a diagonal with two positive entries — the physical content of $m=0$ is two masses set to zero, and no symmetry protects either.</p>
+<p>The zero is exact and it is a choice: a nonzero $m$ would make the sixteen massive at every scale, at a size the group does not fix, while the observed fermion masses sit many orders below the only scale the phase has — setting two masses to zero is a statement the author can state, tuning them to a tiny fraction of the primordial scale is a coincidence he cannot. There is a second, independent zero: the Yukawa $\bar\xi\Xi\xi$ is the only other channel, and at $\langle\Xi\rangle=0$ it contributes nothing — so the sixteen are massless twice over, one zero a coefficient and one a property of the phase. And the vector-like content is exactly why the zero is a choice: a chiral theory would have forbidden the mass term outright.</p>
+<h3 id="4-the-scalars-mass-is-permitted-twice-and-the-ordering-is-a-theorem">4. The scalar's mass is permitted twice, and the ordering is a theorem</h3>
+<p>A scalar mass term is a quadratic invariant, and the invariant ring of a Hermitian $4\times4$ has exactly two of them, $\operatorname{tr}\Xi^2$ and $(\operatorname{tr}\Xi)^2$ — so the phase admits two masses and not one and not sixteen, and a third would have to be built from the same two, since no third monomial of degree two exists. Neither is excluded by anything: no symmetry destroys them, no gauge shift touches them, and no locality obstruction arises, a Lorentz scalar having a legitimate quadratic term at every order — the one sector where the mass is neither forbidden nor declined but simply there. With $\mu_\Xi&gt;0$ and $\mu_s&gt;0$ the minimum sits at $\Xi=0$, the group is exact there and every component is massive: that is the definition of the phase, the scalar massive with a zero vacuum; a symmetry protecting the scalar mass would have to be a shift symmetry, and the phase declares none.</p>
+<p>There is no list of sixteen numbers, only two numbers and two blocks, and the blocks are orthogonal:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>entries</th>
+<th>field</th>
+<th>mass squared</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$–$15$</td>
+<td>$\chi_a$, the traceless part $\Xi_0=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb{1}$</td>
+<td>$\mu_\Xi$</td>
+</tr>
+<tr>
+<td>$16$</td>
+<td>$\tau=\operatorname{tr}\Xi/\sqrt2$, the trace</td>
+<td>$\mu_\Xi+4\mu_s$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fifteen are degenerate by the group's own logic — fifteen directions at one number is what a single degree-two invariant means, and a split would need a second quadratic invariant, which does not exist. The trace is one real component split away by $4\mu_s$, where the four is $\operatorname{tr}\mathbb{1}$; the canonical field is $\tau=\operatorname{tr}\Xi/\sqrt2$ and not $\operatorname{tr}\Xi$, because the kinetic term is $\operatorname{tr}(\partial\Xi)^2=\tfrac14(\partial\operatorname{tr}\Xi)^2$, and in the unnormalised coordinate the Hessian is half the physical mass.</p>
+<p>$$
+[\mu_\Xi]=[\mu_s]=2,\qquad m_1^2=\mu_\Xi,\qquad m_2^2=\mu_\Xi+4\mu_s,\qquad m_2=m_1\sqrt{1+4\rho}\ \text{ with }\ \rho=\mu_s/\mu_\Xi .
+$$</p>
+<p>Two numbers reduce to one scale and one ratio, no field redefinition removes $\rho$ (a canonical rescaling moves both masses together), and the ordering is a theorem: since $\mu_s&gt;0$, $\rho&gt;0$ and $m_2&gt;m_1$ — the singlet is strictly heavier than the multiplet, not by a fit but by the sign of one coefficient in the region that defines the phase. Neither constant is $m_h$, a symbol of a different phase, and neither is a vacuum expectation: a phase with $\mu_\Xi&gt;0$ has no condensate at all.</p>
+<h3 id="5-an-order-of-magnitude-read-at-the-bound-and-labelled-as-an-estimate">5. An order of magnitude, read at the bound and labelled as an estimate</h3>
+<p>No article of the corpus computes the two masses and this one does not either; what can be done is arithmetic on the one scale the phase has, bounded from below. The bound: $K_L\to\mu e$ requires</p>
+<p>$$
+M_{\mathrm{VR}}\gtrsim4.0\times10^{-5}\ \mathrm{J},
+$$</p>
+<p>one-sided — a lower bound and never an upper one. The assumption: take $m_1\simeq M_{\mathrm{VR}}/c^2$, since a scalar much lighter would itself be a tuning the corpus does not make — an Occam reading and not a result. The arithmetic:</p>
+<p>$$
+m_1\simeq\frac{4.0\times10^{-5}\ \mathrm{J}}{c^2}=4.5\times10^{-22}\ \mathrm{kg},
+$$</p>
+<p>which is $2.7\times10^5$ proton masses, $4.9\times10^8$ electron masses and $1.4\times10^3$ times the heaviest quark; the third ratio is the one that decides whether any experiment can see it. Its wave number is $\nu_{m_1}=m_1c/h=2.0\times10^{20}\ \mathrm{m^{-1}}$, so its Compton wavelength is $\lambda_{m_1}=5.0\times10^{-21}\ \mathrm{m}$ — four orders below a proton radius, so a particle whose own wavelength is smaller than any hadron is not a constituent of anything the colliders have built, and no resonance at that scale has been seen.</p>
+<p>Three caveats, each the reason the estimate is not a prediction: the scale is a bound, and a larger $M_{\mathrm{VR}}$ scales $m_1$ up in proportion, so the numbers above are the smallest the reading allows; the scalar may be lighter, since nothing forbids $m_1\ll M_{\mathrm{VR}}/c^2$ and the corpus simply does not make the tuning; and the second mass is the first times $\sqrt{1+4\rho}$, so if $\rho$ is of order one the table describes both, while if $\rho\gg1$ the singlet is heavier by the square root of $\rho$.</p>
+<h3 id="6-what-the-article-does-not-say">6. What the article does not say</h3>
+<ul>
+<li>It does not say the model predicts a mass: the two constants are free and every number above is arithmetic on a lower bound; a reader who quotes $4.5\times10^{-22}\ \mathrm{kg}$ as the model's scalar mass has quoted the bound, and the bound is one-sided.</li>
+<li>It does not say the scalar is observable: the phase exists above a scale no collider reaches, the content has no hadronic structure, and no collider built or planned carries the energy to pair-produce a $4.5\times10^{-22}\ \mathrm{kg}$ state.</li>
+<li>It does not say the sixteen decay: the corpus declares the potential even under $\Xi\to-\Xi$, which removes the three cubic monomials and the fifth quartic, so no vertex carries an odd number of scalars — the scalars of this phase do not decay into one another, a statement about the declared potential and not a computed lifetime.</li>
+<li>And it does not say the masses are natural: nothing protects $\mu_\Xi$ from corrections at the scale of the theory, the corpus claims no solution, and this article invents none.</li>
+</ul>
+<p>Every statement holds at $E&gt;M_{\mathrm{VR}}$, where the group is $\mathrm{SU}(4)$ and the vacuum is $\Xi=0$; the phase below is the restructuring's subject, with no vacuum, no condensate, no eaten component and no mass made at a lower scale here.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The phase has seventy-eight real degrees of freedom — thirty from the fifteen connections, thirty-two from the sixteen Weyl fields, sixteen from the scalar — and the three sectors answer the mass question in three different kinds of way.</li>
+<li>The fifteen are massless by theorem, since the shift in the gauge transformation contributes a term linear in $A_{\imath}$ that no quadratic can cancel, and the degeneracy at zero is exact because the symmetry protects all fifteen at once.</li>
+<li>The sixteen are massless by choice: $\mathbf{4}\otimes\bar{\mathbf{4}}$ contains a singlet, so an invariant mass with two physical values exists, and it is set to zero — as is the Yukawa contribution, the vacuum being zero — with vector-like content the reason no symmetry forbids it.</li>
+<li>The scalar has exactly two quadratic invariants, giving the traceless fifteen a mass squared $\mu_\Xi$ and the trace field $\tau$ a mass squared $\mu_\Xi+4\mu_s$, with $m_2=m_1\sqrt{1+4\rho}$ and $m_2&gt;m_1$ a theorem because $\mu_s&gt;0$.</li>
+<li>Reading $m_1$ at the bound $M_{\mathrm{VR}}\gtrsim4.0\times10^{-5}\ \mathrm{J}$ gives $4.5\times10^{-22}\ \mathrm{kg}$ and a Compton wavelength $5.0\times10^{-21}\ \mathrm{m}$, an estimate of a bound and not a prediction, with the scalars neither observable at any collider nor able to decay into one another.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Fifteen zeros by gauge theorem, two zeros by explicit choice and two masses by free parameter sum the phase's mass content, with the only printed number, $4.5\times10^{-22}\ \mathrm{kg}$, being arithmetic on a one-sided bound and not a prediction.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's status paragraph, the enumeration of the sixteen components beyond the two blocks, the checks table, and the summary, notation table and further reading.</li>
+</ul>
+<p>Kept: the three-row verdict table and the three candidate terms; the 78 count; the vector prohibition with its shift; the fermion singlet, the two singular values and both zeros; the two scalar invariants with the phase definition; the block table with the canonical $\tau$; $\rho$ and the ordering theorem; the full estimate with all ratios, the wave number and wavelength; the three caveats and all four disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

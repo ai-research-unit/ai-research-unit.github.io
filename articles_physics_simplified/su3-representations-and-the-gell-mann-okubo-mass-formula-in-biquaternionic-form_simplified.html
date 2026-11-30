@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The representation theory used to organise the hadron spectrum — traceless bisymmetric tensors of degree, the Okubo basis with its three…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="su3-representations-and-the-gell-mannokubo-mass-formula-in-biquaternionic-form-simplified"><strong>SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/su3-representations-and-the-gell-mann-okubo-mass-formula-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The $\mathrm{SU}(3)$ representation theory used to organise the hadron spectrum — traceless bisymmetric tensors of degree $N(n,n_{\mathrm{dyn}})$, the Okubo basis with its three $\mathfrak{su}(2)$ subalgebras, the admissibility condition $n-m\equiv0\pmod3$, the octet's reduction and the Gell-Mann–Okubo formula — is not an algebra of $\mathbb{B}$; it is external machinery the corpus transcribes because the spinor-structure programme attaches it to the spinor factors.</p>
+<p>The standing, stated at the outset so it is not misread as a framework result: the algebra's compact structure reaches $\mathrm{SU}(2)$ and stops, so no $\mathfrak{su}(3)$ with an octet of generators can be built from $\mathbb{B}$ — the Okubo matrices are $3\times3$, and the algebra of three-by-three matrices is not the biquaternion algebra.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-representations-as-traceless-bisymmetric-tensors">1. Representations as traceless bisymmetric tensors</h3>
+<p>An irreducible representation is carried by a traceless bisymmetric tensor $L_{a_1\dots a_n}R_{\,b_1\dots b_{n_{\mathrm{dyn}}}}$, the first group fundamental and the second antifundamental, symmetric within each group of indices and traceless on any contraction. The pair $(n,n_{\mathrm{dyn}})$ of non-negative integers labels it, and its degree — the particle count of the supermultiplet — is</p>
+<p>$$
+N(n,n_{\mathrm{dyn}})=\tfrac12(n+1)(n_{\mathrm{dyn}}+1)(n+n_{\mathrm{dyn}}+2).
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N(n,n_{\mathrm{dyn}})$</th>
+<th>$n_{\mathrm{dyn}}=0$</th>
+<th>$n_{\mathrm{dyn}}=1$</th>
+<th>$n_{\mathrm{dyn}}=2$</th>
+<th>$n_{\mathrm{dyn}}=3$</th>
+<th>$n_{\mathrm{dyn}}=4$</th>
+<th>$n_{\mathrm{dyn}}=5$</th>
+<th>$n_{\mathrm{dyn}}=6$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n=0$</td>
+<td>$1$</td>
+<td>$3$</td>
+<td>$6$</td>
+<td>$10$</td>
+<td>$15$</td>
+<td>$21$</td>
+<td>$28$</td>
+</tr>
+<tr>
+<td>$n=1$</td>
+<td>$3$</td>
+<td>$8$</td>
+<td>$15$</td>
+<td>$24$</td>
+<td>$35$</td>
+<td>$48$</td>
+<td>$63$</td>
+</tr>
+<tr>
+<td>$n=2$</td>
+<td>$6$</td>
+<td>$15$</td>
+<td>$27$</td>
+<td>$42$</td>
+<td>$60$</td>
+<td>$81$</td>
+<td>$105$</td>
+</tr>
+<tr>
+<td>$n=3$</td>
+<td>$10$</td>
+<td>$24$</td>
+<td>$42$</td>
+<td>$64$</td>
+<td>$90$</td>
+<td>$120$</td>
+<td>$154$</td>
+</tr>
+<tr>
+<td>$n=4$</td>
+<td>$15$</td>
+<td>$35$</td>
+<td>$60$</td>
+<td>$90$</td>
+<td>$125$</td>
+<td>$165$</td>
+<td>$210$</td>
+</tr>
+<tr>
+<td>$n=5$</td>
+<td>$21$</td>
+<td>$48$</td>
+<td>$81$</td>
+<td>$120$</td>
+<td>$165$</td>
+<td>$216$</td>
+<td>$273$</td>
+</tr>
+<tr>
+<td>$n=6$</td>
+<td>$28$</td>
+<td>$63$</td>
+<td>$105$</td>
+<td>$154$</td>
+<td>$210$</td>
+<td>$273$</td>
+<td>$343$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The singlet is $(0,0)$, degree $1$; the fundamental triplet is $(1,0)$, degree $3$, and its conjugate $(0,1)$; the adjoint (the octet) is $(1,1)$, degree $8$; the decuplet is $(3,0)$, degree $10$; $(2,2)$ is the $27$ — the degrees the programme's assignments use.</p>
+<h3 id="2-the-okubo-basis-and-the-three-math87-subalgebras">2. The Okubo basis and the three $\mathfrak{su}(2)$ subalgebras</h3>
+<p>Okubo's basis $A_{i\imath}$ of $\mathfrak{su}(3)$ has</p>
+<p>$$
+A_{11}=\operatorname{diag}\bigl(\tfrac23,-\tfrac13,-\tfrac13\bigr),\quad A_{22}=\operatorname{diag}\bigl(-\tfrac13,\tfrac23,-\tfrac13\bigr),\quad A_{33}=\operatorname{diag}\bigl(-\tfrac13,-\tfrac13,\tfrac23\bigr),
+$$</p>
+<p>with $A_{11}+A_{22}+A_{33}=0$ and the off-diagonal units carrying one entry; the pair is mixed, the first slot fundamental and the second antifundamental, so the position records the representation and not a frame slot. The commutators are</p>
+<p>$$
+\bigl[A_{i\imath},A_{l\,n_{\mathrm{mag}}}\bigr]=\delta_{im}A_{l\imath}-\delta_{l\imath}A_{im}.
+$$</p>
+<p>Projecting with a fixed index gives $a_{ij}=A_{ij}-\tfrac12\delta_{ij}\sum_{\imath}A_{\imath\imath}$, whose units satisfy the $\mathfrak{su}(2)$ relations, so I-spin is $\mathfrak{su}(2)$ in the $(1,2)$ plane. Since the rank is two, any Cartan operator is a combination of $A_{11}$ and $A_{33}$, and the three choices of which $\mathfrak{su}(2)$ to single out give</p>
+<p>$$
+I_3=A_{11}+\tfrac12A_{33},\qquad U_3=A_{33}+\tfrac12A_{11},\qquad V_3=A_{11}+\tfrac12A_{22},
+$$</p>
+<p>the I-, U- and V-spin of the eightfold way. A charge operator on a representation of degree $N$ then has the form</p>
+<p>$$
+\varrho^{(N)}=\alpha\,A_{11}(N)+\beta\,A_{33}(N)+\gamma\,\mathbf{1}_N,
+$$</p>
+<p>with $\gamma$ a shift; the three subalgebras matter because different mass relations are statements in different ones — Gell-Mann–Okubo is a U-spin statement and the decuplet's equal spacing an I-spin statement.</p>
+<h3 id="3-admissible-supermultiplets">3. Admissible supermultiplets</h3>
+<p>Hadrons sit in supermultiplets of equal baryon number, spin and parity, one per irreducible representation, and a representation can carry hadrons only if the charge and hypercharge eigenvalues on it are integers. That selects the admissible representations</p>
+<p>$$
+n-m\equiv0\pmod3,
+$$</p>
+<p>that is $n-m\in\{0,\pm3,\pm6,\dots\}$, with admissible degrees</p>
+<p>$$
+1,\,8,\,10,\,27,\,28,\,35,\,55,\,64,\,80,\,81,\,91,\,125,\,136,\,143,\,154,\dots
+$$</p>
+<p>For example $N(0,0)=1$, $N(1,1)=8$, $N(3,0)=N(0,3)=10$, $N(2,2)=27$, $N(0,6)=N(6,0)=28$, $N(4,1)=N(1,4)=35$, $N(0,9)=55$, $N(1,7)=80$, $N(5,2)=81$, $N(3,3)=64$, $N(4,4)=125$, $N(3,6)=N(6,3)=154$, all satisfying $n-m\equiv0\pmod3$. The non-admissible degrees — $3$, $6$, $15$, $24$, $42$, $48$, $60$, $\dots$ — correspond to fractional charge eigenvalues: the quark and antiquark are the degrees of freedom, which is why the triplet is not an admissible hadron supermultiplet while the octet built from it is.</p>
+<h3 id="4-the-octet-reduction-into-isospin-multiplets">4. The octet reduction into isospin multiplets</h3>
+<p>On $\mathrm{SU}(2)\subset\mathrm{SU}(3)$ the adjoint is reducible, and its reduction is</p>
+<p>$$
+\mathrm{sym}_0^{(1,1)}=\Xi_3\oplus\Xi_2\oplus\Xi^{*}_2\oplus\Xi_0,
+$$</p>
+<p>an isospin triplet, a doublet, its conjugate and a singlet, with dimensions $3+2+2+1=8$. The baryon octet $F_{1/2}$ reduces to $\Xi_3=\{\Sigma^+,\Sigma^0,\Sigma^-\}$, $\Xi_2=\{p,n\}$, $\Xi^{*}_2=\{\Z^-,\Z^0\}$, $\Xi_0=\{\Lambda\}$, and the meson octets $B_0$ (spin $0$, negative parity) and $B_1$ (spin $1$, negative parity) reduce in the same pattern, with $\Xi_3=\{\pi_+,\pi_,\pi_\}$, $\Xi_2=\{K_-,K^0\}$, $\Xi^{*}_2=\{K_+,K^0\}$ conjugate, $\Xi_0=\{\digamma_{\mathrm{mes}}\}$ for $B_0$. That is the representation-theoretic content of "the eightfold way": the eight states fall into one triplet, two doublets and one singlet, the doublets conjugate because they carry opposite hypercharge; the spin–charge article's charge multiplets are this reduction, each isospin multiplet carrying its members' charge values.</p>
+<h3 id="5-the-gell-mannokubo-formula">5. The Gell-Mann–Okubo formula</h3>
+<p>Within a supermultiplet the masses differ, and $\mathrm{SU}(3)$ alone predicts the form of the splitting, following the Zeeman analogy: in the atomic Zeeman effect $H=H_0+H_1$ with $H_1=\sum_{\alpha,\beta}d_{\alpha\beta}H_{\alpha\beta}$, a magnetic moment contracted with the field; the mass operator splits in the same way,</p>
+<p>$$
+m^2=m_0^2+\delta m^2,
+$$</p>
+<p>where $m_0^2$ is $\mathrm{SU}(3)$-symmetric — proportional to the identity on the representation — and $\delta m^2=\sum_{i,\imath}D_{i\imath}Z_{\imath i}$ is a $*$-unitary moment $D$ contracted with a $*$-unitary field $Z$,</p>
+<p>$$
+D_{i\imath}=\digamma_{\mathrm{cff}}\delta_{i\imath}\mathbf{1}+\mu A_{i\imath}+\jmath\sum_lA_{il}A_{l\imath}+\dots,
+$$</p>
+<p>$$
+Z=C\begin{pmatrix}\tfrac13&amp;0&amp;0\\0&amp;\tfrac13&amp;0\\0&amp;0&amp;-\tfrac23\end{pmatrix}+C_2\begin{pmatrix}\tfrac23&amp;0&amp;0\\0&amp;-\tfrac13&amp;0\\0&amp;0&amp;-\tfrac13\end{pmatrix},\qquad |C_2|\ll|C|.
+$$</p>
+<p>The first term of $Z$ splits the supermultiplet into I-multiplets of different hypercharge $Y$; the second, much smaller, splits the members within an I-multiplet by charge $\varrho$. Writing the two contributions as $\delta m^2=\zeta A_{33}+\digamma_{\mathrm{mes}}\sum_lA_{3l}A_{l3}$ and $\delta m_2^2=\zeta_2A_{11}+\digamma_{\mathrm{mes,2}}\sum_lA_{1l}A_{l1}$ with $\zeta_2=\theta\zeta$, $\digamma_{\mathrm{mes,2}}=\theta\digamma_{\mathrm{mes}}$, $|\theta|\ll1$, and expressing them through the Casimirs of $\mathrm{SU}(3)$ and $\mathrm{SU}(2)$, gives</p>
+<p>$$
+m^2=m_0^2+\alpha+\beta Y+\gamma\Bigl(I(I+1)-\tfrac14Y^2\Bigr)+\alpha_2+\beta_2Y+\gamma_2\Bigl(U(U+1)-\tfrac14\varrho^2\Bigr),\qquad \frac{\alpha_2}{\alpha}=\frac{\beta_2}{\beta}=\frac{\gamma_2}{\gamma}=\theta,
+$$</p>
+<p>the subscript-2 terms the charge splitting, the others the hypercharge splitting, and $\theta$ the small parameter. Since the charge splitting is small, the leading hypercharge splitting is the linear form</p>
+<p>$$
+m=m_0+\alpha+\beta Y+\gamma\Bigl(I(I+1)-\tfrac14Y^2\Bigr),
+$$</p>
+<p>valid when $\delta m^2/m_0^2\ll1$.</p>
+<p>For the baryon octet $F_{1/2}$ the hypercharge splitting gives four masses — $\Z$ at $I=\tfrac12$, $Y=-1$ with $m_{\mathrm{exp}}=1318$; $\Sigma$ at $I=1$, $Y=0$ with $1192$; $\Lambda$ at $I=0$, $Y=0$ with $1115$; $N$ at $I=\tfrac12$, $Y=1$ with $939$ — and eliminating $m_0,\alpha,\beta,\gamma$ gives</p>
+<p>$$
+m_\Z+m_N=\tfrac12\bigl(3m_\Lambda+m_\Sigma\bigr),\qquad m_\Z+m_N=2m_0+2\alpha+\gamma,
+$$</p>
+<p>the first being the Gell-Mann–Okubo relation for the baryon octet and the second identifying that combination with the sum, so that with $m_0=\tfrac14(m_N+m_\Lambda+m_\Sigma+m_\Z)$ the relation becomes a statement about the octet average.</p>
+<p>The check, with the Particle Data Group values $m_N=938.918$, $m_\Lambda=1115.683$, $m_\Sigma=1193.154$, $m_\Z=2.3495\times10^{-27}\ \mathrm{kg}$:</p>
+<p>$$
+m_N+m_\Z=4.0233\times10^{-27}\ \text{kg},\qquad \tfrac12(3m_\Lambda+m_\Sigma)=4.0468\times10^{-27}\ \text{kg},
+$$</p>
+<p>a discrepancy of $0.58\%$ — the relation satisfied to better than one percent by the physical masses, the standard statement of $\mathrm{SU}(3)$ flavour symmetry's accuracy, and a genuine test because the four masses are independent inputs.</p>
+<h3 id="6-the-supermultiplet-mass-math199">6. The supermultiplet mass $m_0$</h3>
+<p>$m_0$ is $\mathrm{SU}(3)$-invariant and therefore not determined by $\mathrm{SU}(3)$: it is an external parameter, one value per supermultiplet, the average of the masses of the charge multiplets — for the baryon octet</p>
+<p>$$
+m_0=\tfrac14\bigl(m_N+m_\Lambda+m_\Sigma+m_\Z\bigr).
+$$</p>
+<p>The programme closes the system by identifying $m_0$ with the mass of the spin representation carrying the supermultiplet — the companion formula's $m^{(s)}=\frac{\mu_0}{4}\deg\tau^{l\bar l}$, with $l,\bar l$ the octet's spin line — so the representation degree fixes the <em>centre</em> of the mass multiplet and the Gell-Mann–Okubo formula fixes the <em>splitting</em> about that centre; the companion numbers $1770\,m_e$, $2278\,m_e$ and $264.5\,m_e$ for the nucleon, $\Sigma$ and $\pi$ are these centres.</p>
+<h3 id="7-the-biquaternion-reading">7. The biquaternion reading</h3>
+<p>What the framework can host is the <em>structure</em> of the splitting: the formula separates a symmetric part $m_0$ from a symmetry-breaking part $\delta m$ built from Cartan directions, and the framework knows the analogous separation — a central, $\mathrm{SU}(2)$-invariant part and a breaking part along a distinguished direction — in its own sector structure and in the hypercharge direction of the charge factor. Whether the hypercharge splitting has a biquaternion image is not established here; the honest statement is that the algebra hosts the singlet/triplet/doublet structure and not the $3\times3$ matrices.</p>
+<p>One point the programme itself flags: the $*$-unitary field $Z$ — the analogue of the external magnetic field — has, by its own statement, no known physical sense; it differs between supermultiplets only by two real parameters, and it is suggested that it be read as a non-local substrate in the sense of decoherence, a field whose coupling localises particles into a supermultiplet's energy levels.</p>
+<p>Established and recomputed: the degree formula and table values; the admissibility condition and the degree list; the octet reduction with $3+2+2+1=8$; and the Gell-Mann–Okubo relation against the PDG masses, a $0.58\%$ discrepancy. Transcribed, not derived: the Okubo basis, commutators, three subalgebras and charge operator; the Zeeman analogy and the derivation through the Casimirs; and the particle content together with the identification of $m_0$ with Varlamov's formula. Gaps left visible: $\mathrm{SU}(3)$ is not an algebra of $\mathbb{B}$; the physical sense of $Z$ is unknown; and $\theta$ with $\alpha,\beta,\gamma$ are fitted to measured masses, symmetry predicting the form of the splitting and not its size.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Irreducible $\mathrm{SU}(3)$ representations are traceless bisymmetric tensors with degree $N(n,n_{\mathrm{dyn}})=\tfrac12(n+1)(n_{\mathrm{dyn}}+1)(n+n_{\mathrm{dyn}}+2)$, giving $1$, $3$, $8$, $10$, $27$ for the familiar cases.</li>
+<li>Only representations with $n-m\equiv0\pmod3$ can carry hadrons, since charge and hypercharge must be integral — hence the admissible degrees $1,8,10,27,28,35,55,64,80,81,91,125,136,143,154,\dots$ and not the triplet.</li>
+<li>The Okubo basis with $A_{11}+A_{22}+A_{33}=0$ yields the I-, U- and V-spin $\mathfrak{su}(2)$ subalgebras, and the adjoint reduces as $\Xi_3\oplus\Xi_2\oplus\Xi^{*}_2\oplus\Xi_0$, $3+2+2+1=8$.</li>
+<li>The mass splitting follows a Zeeman analogy and gives the linear Gell-Mann–Okubo form $m=m_0+\alpha+\beta Y+\gamma(I(I+1)-\tfrac14Y^2)$, whose octet consequence $m_\Z+m_N=\tfrac12(3m_\Lambda+m_\Sigma)$ holds to $0.58\%$ against the PDG masses.</li>
+<li>None of this is an algebra of $\mathbb{B}$: the machinery is external, $m_0$ is an external parameter per supermultiplet, $\theta$ and the coefficients are fitted, and the field $Z$ has no known physical sense.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The $\mathrm{SU}(3)$ representation theory and the Gell-Mann–Okubo splitting are transcribed external machinery, giving degrees, admissibility, the octet reduction and a $0.58\%$-accurate mass relation, none of it an algebra of the biquaternions.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, the notation table, further reading and the open-questions list (including the hypercharge-image question in full); and the extended discussion of the decuplet's equal spacing and the Gell-Mann–Oakes–Renner comparison.</li>
+</ul>
+<p>Kept: the claim and the standing paragraph with the $3\times3$ argument; the traceless bisymmetric tensor description; the degree formula and the full $7\times7$ table; the named degrees $1,3,3,8,10,27$; the Okubo diagonal entries with $A_{11}+A_{22}+A_{33}=0$; the commutator display; the $a_{ij}$ projection and the $(1,2)$ plane; the $I_3$, $U_3$, $V_3$ display; the charge-operator display with $\gamma$; the I-spin/U-spin attribution of the two relations; the admissibility congruence with its set and the full degree list; the named degree correspondences; the non-admissible list and the fractional-charge reason; the octet reduction display with $3+2+2+1=8$; the baryon and meson multiplet contents including $\digamma_{\mathrm{mes}}$; the Zeeman paragraph with $H_1$; the $m^2$ splitting; the $D$ and $Z$ displays with $|C_2|\ll|C|$; the $\zeta$, $\digamma_{\mathrm{mes}}$, $\theta$ relations; the full quadratic formula with the $\theta$ ratio; the linear form and its validity condition; the four baryon masses with $I$ and $Y$; both octet relations; the $m_0$ average; the PDG check with all four masses and the $0.58\%$ discrepancy; the external status of $m_0$; the Varlamov identification with $1770\,m_e$, $2278\,m_e$, $264.5\,m_e$; the reading on the structure of the splitting; the no-known-sense status of $Z$; and the established/transcribed/gap ledger.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilson Loops in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The connection&#x27;s own field strength is not an observable — in the non-abelian theory under a local transformation, so only invariant combinations…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilson-loops-in-biquaternionic-form-simplified"><strong>Wilson Loops in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/wilson-loops-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The connection's own field strength is not an observable — in the non-abelian theory $\tilde{F}\mapsto Q\tilde{F}Q^{-1}$ under a local transformation, so only invariant combinations carry physical meaning — and the simplest such observable is the holonomy around a closed curve, the Wilson loop, the trace of the path-ordered exponential of the connection:</p>
+<p>$$
+W(C)=\mathrm{Tr}\,\mathcal{P}\exp\Bigl(\frac{2\pi\varkappa}{h}\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),
+$$</p>
+<p>with $\varkappa$ the charge, $h$ the action quantum, $\varepsilon=(1,-1,-1,-1)$ the plain weight of the algebra so that $\sum_{\imath}\varepsilon_{\imath}A_{\imath}dx_{\imath}=A_0dx_0-\sum_{\imath\in\{x,y,z\}}A_{\imath}dx_{\imath}$, and $\mathcal{P}$ path ordering.</p>
+<p>Without the trace the holonomy is a group element $U(C)$; with it, an invariant number — it is the phase a charged particle acquires transported around the curve, the continuum generalisation of the Aharonov–Bohm phase, and the order parameter of confinement.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-abelian-loop-is-the-flux-and-the-non-abelian-one-needs-a-surface">1. The abelian loop is the flux, and the non-abelian one needs a surface</h3>
+<p>For an abelian connection the holonomy is $W(C)=\exp\bigl(\frac{2\pi\varkappa}{h}\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}dx_{\imath}\bigr)$, the $i$ of the phase being carried by the material sector itself through $\tilde{A}_{\Phi,\imath}=iA_{\imath}e_t$, so that the line integral is a central imaginary scalar whose exponential is a phase; by Stokes' theorem it equals the enclosed flux, which is the Aharonov–Bohm statement, holding whether or not the field vanishes on the loop.</p>
+<p>For the non-abelian theory the surface form is not the naive exponentiation of the flux: because the field strength does not commute with itself at different points, the surface integral must itself be path ordered,</p>
+<p>$$
+U(\partial S)=\mathcal{P}_S\exp\Bigl(i\int_S\mathcal{F}\Bigr),\qquad \mathcal{F}(r_x)=U(r_{0x},r_x)F_{\imath\jmath}(r_x)U(r_x,r_{0x})\,dx_{\imath}\wedge dx_{\jmath},
+$$</p>
+<p>with the field strength transported back to a common base point $r_{0x}$ before being integrated and the ordering along the surface — and the trace is independent of the choice of base point and of the transport, which is why the Wilson loop is well defined.</p>
+<h3 id="2-a-small-loop-exponentiates-the-field-strength">2. A small loop exponentiates the field strength</h3>
+<p>For a loop of area $\ell^2$ in the $\imath\jmath$ plane the holonomy expands as $W(C)=1+i\ell^2F_{\imath\jmath}+O(\ell^4)$, and in the non-abelian case as $W=1+i\ell^2\sum_aF_{\imath\jmath a}T_a+O(\ell^4)$; this was verified for a small abelian plaquette of side $\ell=10^{-3}$, where the ratio of the plaquette's deviation from unity to $\ell^2F$ was unity to six significant figures.</p>
+<p>Those scalars are the biquaternion content of the Maxwell field: writing $\tilde{F}=\sum_{\imath\in\{x,y,z\}}(iE_{\imath}-H_{\imath})\vec{e}_{\imath}$, its square is central,</p>
+<p>$$
+\tilde{F}^2=\bigl(|\vec{E}|^2-|\vec{H}|^2\bigr)e_t+2i\,\vec{E}\cdot\vec{H}\,e_t,
+$$</p>
+<p>so the two Lorentz invariants of the Maxwell field are the real and imaginary scalar parts of $\tilde{F}^2$ — verified in the $2\times2$ representation $\vec{e}_{\imath}=-i\sigma_{\imath}$.</p>
+<p>For a constant field the expansion becomes exact: $\oint_C\sum\varepsilon_{\imath}A_{\imath}dx_{\imath}=\frac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}\Sigma_{\imath\jmath}$ and $W(C)=\exp\bigl(\frac i2\sum\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}\Sigma_{\imath\jmath}\bigr)$ with $\Sigma_{\imath\jmath}$ the oriented area bivector, so a loop in the $xy$ plane of area $\mathcal{A}$ measures only the magnetic component, $W=\exp(iB_3\mathcal{A})$, a loop in the $xr'_t$ plane measures only the electric one, and a tilted loop measures a combination.</p>
+<h3 id="3-the-gaussian-average-is-a-double-integral-of-the-propagator">3. The Gaussian average is a double integral of the propagator</h3>
+<p>With the source replaced by the loop's line current $J_{\imath}(x)=\oint_Cdx_{\imath}\delta^{(4)}(x-z(\tau))$, the fixed-representative Gaussian average is</p>
+<p>$$
+\langle W(C)\rangle=\exp\Bigl(-\frac{i}{2}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\oint_Cdx_{\imath}\oint_Cdy_{\jmath}\,D_{\imath\jmath}(x-y)\Bigr),
+$$</p>
+<p>the double integral of the propagator $D_{\imath\jmath}$ along the loop: the quantum effect is the self-interaction of the loop's line current.</p>
+<p>Its divergent part is $-\frac{i\kappa_{\mathrm{div}}}{2}\mathrm{perim}(C)$ with $\kappa_{\mathrm{div}}$ a real divergent coefficient, so the divergence is a phase proportional to the perimeter — the Minkowski form of the perimeter law — and it is absorbed by the mass renormalisation of the external sources the loop describes.</p>
+<h3 id="4-the-area-law-is-confinement">4. The area law is confinement</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Behaviour</th>
+<th>Potential</th>
+<th>Phase</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\langle W(C)\rangle\sim\exp(-\kappa\,\mathrm{perim}(C))$</td>
+<td>flattens at large $L$</td>
+<td>flux spreads</td>
+</tr>
+<tr>
+<td>$\langle W(C)\rangle\sim\exp(-\sigma\,\mathrm{area}(C))$</td>
+<td>$V(L)=\sigma L$, linearly rising</td>
+<td>confining flux tube, $\sigma$ the string tension</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both laws are quoted in the Euclidean case, where the exponent is real and negative. The rectangular loop of width $L$ and temporal extent $T\gg L$ is the worldline of a pair of static sources, with $\langle W(C_{L\times T})\rangle\sim\exp(-iTV(L))$, so an area law corresponds to a linearly rising potential and a perimeter law to one that flattens.</p>
+<p>In the framework the order parameter is the expectation of the scalar part of the holonomy of a material-sector connection, $\langle W(C)\rangle=\bigl\langle\mathrm{Tr}\,\mathcal{P}\exp\bigl(\frac{2\pi\varkappa}{h}\oint_C\sum\varepsilon_{\imath}\tilde{A}_{\Phi,\imath}dx_{\imath}\bigr)\bigr\rangle$, with the trace over the informational realisation of the symmetry group and the average over material-sector configurations — the two fixed-point sectors appearing in the two operations.</p>
+<h3 id="5-the-loop-is-a-worldline-phase">5. The loop is a worldline phase</h3>
+<p>Coupling a charge by the minimal prescription $D_{\imath}=\partial/\partial x_{\imath}+igA_{\imath}$, the amplitude for propagation along a worldline acquires $\exp\bigl(ig\oint_C\sum\varepsilon_{\imath}A_{\imath}dx_{\imath}\bigr)$: the Wilson loop is the closed-worldline phase, the sum of phases accumulated along it, and the closed loop is the smallest worldline on which the shift of a local transformation cancels — which is the covariance of the minimal coupling.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The field strength is not itself observable in the non-abelian theory, so the observable built from the connection is the traced, path-ordered holonomy around a closed curve.</li>
+<li>The abelian loop equals the enclosed flux by Stokes' theorem, giving the Aharonov–Bohm phase, while the non-abelian surface form requires path ordering with transport to a common base point.</li>
+<li>A small loop exponentiates the field strength, $W=1+i\ell^2F+O(\ell^4)$, verified to six significant figures at $\ell=10^{-3}$, and for a constant field it measures only the components in its own plane.</li>
+<li>The free-theory average is a double propagator integral along the loop whose divergence is a perimeter phase absorbed by source mass renormalisation.</li>
+<li>An area law $\exp(-\sigma\,\mathrm{area})$ with linearly rising $V(L)=\sigma L$ is confinement, a perimeter law is not, and the loop is also the phase of a charged worldline.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Wilson loop is the traced holonomy of the connection — the only simple gauge-invariant observable, equal to the flux in the abelian case, exponentiating $\ell^2F$ for small loops, and diagnostic of confinement through the area law $\exp(-\sigma\,\mathrm{area})$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's companion-article list, the detailed local-invariance computations, the loop equation, the section on spin and the loop, the algebra-supplies discussion, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim with the non-abelian obstruction, the loop definition, and the weight convention; the abelian flux form with the material-sector phase and Aharonov–Bohm; the non-abelian Stokes form with transport to a base point and base-point independence; the small-loop expansion with $\ell=10^{-3}$ and six figures; $\tilde{F}^2$ with both invariants and the $2\times2$ check; the constant-field exact form with the three loop orientations; the line-current Gaussian average with the propagator integral; the perimeter divergence with its renormalisation reading; the perimeter/area table with $V(L)=\sigma L$; the rectangular-loop exponentiation; the order-parameter form with the two sectors; and the worldline-phase reading with minimal coupling.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

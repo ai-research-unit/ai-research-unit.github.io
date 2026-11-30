@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viscosity and the Rayleigh Dissipation Function (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Viscosity removes no datum — the barotropic fluid still has its four — but it removes the phase: the viscous force is not the variation of a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="viscosity-and-the-rayleigh-dissipation-function-simplified"><strong>Viscosity and the Rayleigh Dissipation Function (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/viscosity-and-the-rayleigh-dissipation-function.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Viscosity removes no datum — the barotropic fluid still has its four — but it removes the phase: the viscous force is not the variation of a functional, because the dissipation it produces has a fixed sign and no action built from the flow alone can carry a fixed-sign term, so the energy falls at the rate $\mathrm{d}E/\mathrm{d}t'=-2\int F_{\mathrm{rlh}}$ and the linear equivalent that does exist, Hopf–Cole into the heat equation, is a diffusion and not a wave.</p>
+<p><strong>Symbols:</strong> $S_{ij}=\frac12(\partial_iv_j+\partial_jv_i)$ the strain rate, $\vec v$ velocity, $\vec\nabla_\Phi$ the material gradient; $\sigma_{ij}$ the stress, $p_{\mathrm{th}}$ pressure, $\digamma_{\mathrm{vis}}$ shear viscosity, $\zeta_{\mathrm{blk}}$ bulk viscosity, $\delta_{ij}$ the Kronecker delta; $\rho_{\mathrm{mass}}$ mass density, $\digamma_{\mathrm{kin}}=\digamma_{\mathrm{vis}}/\rho_{\mathrm{mass}}$ the kinematic viscosity; $F_{\mathrm{rlh}}$ the Rayleigh dissipation function; $E$ energy, $s_{\mathrm{spc}}$ specific entropy, $s_{\mathrm{ent}}$ entropy density, $T$ temperature, $t'$ time; $\mathrm{Lag}$ the Lagrangian, $q_i$ coordinates, $F$ a Rayleigh function; $u$ a one-dimensional velocity, $x$ the coordinate, $Ξ_{\mathrm{wfn}}$ the Hopf–Cole potential; $k$ wavenumber, $\omega$ frequency, $c$ wave speed, $\tau_{\mathrm{dmp}}$ a relaxation time.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-newtonian-stress-and-the-equation-of-motion">1. The Newtonian stress and the equation of motion</h3>
+<p>The strain rate is the symmetric part of the velocity gradient, $S_{ij}=\frac12(\partial_iv_j+\partial_jv_i)$, with trace $\delta_{ij}S_{ij}=\vec\nabla_\Phi\cdot\vec v$; the stress is $\sigma_{ij}=-p_{\mathrm{th}}\delta_{ij}+2\digamma_{\mathrm{vis}}S_{ij}+\zeta_{\mathrm{blk}}\delta_{ij}\vec\nabla_\Phi\cdot\vec v$, with $\digamma_{\mathrm{vis}}$ the shear viscosity and $\zeta_{\mathrm{blk}}$ the bulk viscosity. Its three parts have different status: the pressure is a datum fixed by the law of state, the shear term is what makes a fluid stick to a wall, and the bulk term resists compression. The equation of motion is the stress's divergence: $\partial_{t'}\vec v+(\vec v\cdot\nabla)\vec v=-\frac{1}{\rho_{\mathrm{mass}}}\vec\nabla_\Phi p_{\mathrm{th}}+\frac{1}{\rho_{\mathrm{mass}}}\partial_j\sigma_{\mathrm{vsc},ij}+\vec f_{\mathrm{ext}}$ with $\sigma_{\mathrm{vsc},ij}=2\digamma_{\mathrm{vis}}S_{ij}+\zeta_{\mathrm{blk}}\delta_{ij}\vec\nabla_\Phi\cdot\vec v$; for constant $\digamma_{\mathrm{vis}}$ and incompressible flow this is $\digamma_{\mathrm{kin}}\Delta_\Phi\vec v$ with $\digamma_{\mathrm{kin}}=\digamma_{\mathrm{vis}}/\rho_{\mathrm{mass}}$, giving Navier–Stokes.</p>
+<h3 id="2-the-dissipation-function-exact-and-non-negative">2. The dissipation function, exact and non-negative</h3>
+<p>Define $F_{\mathrm{rlh}}=\digamma_{\mathrm{vis}}S_{ij}S_{ij}+\frac12\zeta_{\mathrm{blk}}(\vec\nabla_\Phi\cdot\vec v)^{2}$, the continuum Rayleigh dissipation function; then $\sigma_{\mathrm{vsc},ij}\partial_jv_i=2F_{\mathrm{rlh}}$ by expansion, the shear part contributing $2\digamma_{\mathrm{vis}}S_{ij}S_{ij}$ because $\sum_{ij}(\partial_jv_i)S_{ij}=\sum_{ij}S_{ij}S_{ij}$, and the bulk part $\zeta_{\mathrm{blk}}(\vec\nabla_\Phi\cdot\vec v)^{2}$. The energy of an isolated viscous flow decreases: with no external force and no boundary flux, $\mathrm{d}E/\mathrm{d}t'=-2\int F_{\mathrm{rlh}}\,\mathrm{d}^{3}r\leq0$, equality only at rest, since $F_{\mathrm{rlh}}$ is a sum of squares vanishing exactly when strain rate and divergence vanish together. The same quantity is entropy production: with no heat conduction, $\rho_{\mathrm{mass}}T\,\mathrm{d}s_{\mathrm{spc}}/\mathrm{d}t'=2F_{\mathrm{rlh}}$, hence $\partial_{t'}s_{\mathrm{ent}}+\vec\nabla_\Phi\cdot(s_{\mathrm{ent}}\vec v)=\frac{2F_{\mathrm{rlh}}}{T}\geq0$ — the sign of the second law, and a fixed-sign term cannot be the variation of a functional even in the velocities.</p>
+<h3 id="3-why-there-is-no-action">3. Why there is no action</h3>
+<p>Rayleigh's device inserts the force rather than deriving it: it keeps the equations in Lagrangian form by putting the viscous force on the right, $\frac{\mathrm{d}}{\mathrm{d}t'}\frac{\partial\mathrm{Lag}}{\partial(\mathrm{d}q_i/\mathrm{d}t')}-\frac{\partial\mathrm{Lag}}{\partial q_i}=-\frac{\partial F}{\partial(\mathrm{d}q_i/\mathrm{d}t')}$, at the cost that the force is added by hand, energy stops being conserved and the formalism's symmetry content is spent. Variational formulations exist — doubling variables, an auxiliary field, a dissipation functional — and all reproduce the viscous equations at a price: the action is not the flow's. The cleanest statement is time reversal: the viscous term is odd under $t'\mapsto-t'$ and has a fixed sign, whereas an action built from the flow alone is even in the time derivatives. So viscosity removes the phase and not a datum: the four data of the barotropic fluid are untouched and the count is unchanged, but the object whose gradient would be the velocity — the phase that exists when the flow extremises an action — is gone.</p>
+<h3 id="4-the-one-dimensional-exception-burgers-to-heat">4. The one-dimensional exception: Burgers to heat</h3>
+<p>In one dimension the obstruction is removable and the result is linear: Burgers' equation $\partial_{t'}u+u\,\partial_xu=\digamma_{\mathrm{kin}}\partial_{xx}u$ (one-dimensional Navier–Stokes with no pressure) is carried by the Hopf–Cole transformation $u=-2\digamma_{\mathrm{kin}}\partial_x\lnΞ_{\mathrm{wfn}}$ into the heat equation $\partial_{t'}Ξ_{\mathrm{wfn}}=\digamma_{\mathrm{kin}}\partial_{xx}Ξ_{\mathrm{wfn}}$, exact for every positive $\digamma_{\mathrm{kin}}$. On the heat kernel $Ξ_{\mathrm{wfn}}=(t')^{-1/2}\exp(-x^{2}/(4\digamma_{\mathrm{kin}}t'))$ this gives $u=x/t'$, which solves Burgers with no pressure since $\partial_{t'}u=-x/t'^{2}$, $u\partial_xu=x/t'^{2}$ and $\digamma_{\mathrm{kin}}\partial_{xx}u=0$ — the inviscid rarefaction in similarity form. In three dimensions the transformation survives only for potential flow, $\vec v=-2\digamma_{\mathrm{kin}}\vec\nabla_\Phi\lnΞ_{\mathrm{wfn}}$ with $Ξ_{\mathrm{wfn}}$ solving $\partial_{t'}Ξ_{\mathrm{wfn}}=\digamma_{\mathrm{kin}}\Delta_\PhiΞ_{\mathrm{wfn}}$.</p>
+<h3 id="5-why-the-heat-equation-is-not-a-wave-equation">5. Why the heat equation is not a wave equation</h3>
+<p>The dispersion relation decides: a heat mode $\exp(i(kx-\omega t'))$ has $-i\omega=-\digamma_{\mathrm{kin}}k^{2}$, so $\omega=-i\digamma_{\mathrm{kin}}k^{2}$, purely imaginary, decaying at a rate proportional to $k^{2}$ and not oscillating; a wave mode has $\omega=\pm ck$, real, oscillating and not decaying, so no heat solution interferes. The kernels agree: the heat kernel is positive everywhere for $t'&gt;0$, so a disturbance is felt everywhere immediately with decaying amplitude, while a wave kernel is supported on the cone. The heat equation is the overdamped limit of the damped wave equation $\partial_{t'}^{2}u+\frac{1}{\tau_{\mathrm{dmp}}}\partial_{t'}u=c^{2}\Delta_\Phi u$: for disturbances slow on $\tau_{\mathrm{dmp}}$ the second derivative is negligible and the equation closes to a diffusion, while the damped wave's frequencies $\omega=-i/(2\tau_{\mathrm{dmp}})\pm\sqrt{c^{2}k^{2}-1/(4\tau_{\mathrm{dmp}}^{2})}$ oscillate while they decay. So the exception confirms the thesis: the linear equivalent exists and is a diffusion, the overdamped face of a damped wave equation, and what viscosity removes is the sustained oscillation.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim no variational principle exists for a viscous fluid: several do, at the named price. It does not claim the Hopf–Cole transformation works for a general three-dimensional flow: it works for potential flow and not for a rotational one. It does not claim viscosity is the only source of dissipation: heat conduction also produces entropy, and the entropy balance assumes it away. It does not claim viscosity removes a datum: the count is unchanged. It does not claim the absence of an action is a proven necessity rather than the programme's reading: the parity argument is exact, but that parity is what an oscillatory reading requires is an interpretation, and calling the heat equation "not a wave equation" is a definition resting on the imaginary spectrum and the cone-supported kernel.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Newtonian stress is symmetric and linear in the strain rate, with pressure, shear and bulk parts of different status.</li>
+<li>Its work rate is twice the Rayleigh dissipation function, so an isolated viscous flow's energy falls and its entropy production is $2F_{\mathrm{rlh}}/T\geq0$.</li>
+<li>No action can carry that fixed-sign term, because it is odd under time reversal, so viscosity removes the phase and no datum.</li>
+<li>In one dimension the Hopf–Cole transformation carries Burgers' equation exactly into the linear heat equation, and in three dimensions only for potential flow.</li>
+<li>The heat equation is not a wave equation: its frequency is imaginary and its kernel is not cone-supported, being the overdamped limit of a damped wave equation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Viscosity removes no datum but removes the phase, because its dissipation has a fixed sign that no action of the flow can carry, and its one linear equivalent — Hopf–Cole into the heat equation — is a diffusion, the overdamped face of a damped wave equation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The component expansion of $\sigma_{\mathrm{vsc},ij}\partial_jv_i=2F_{\mathrm{rlh}}$; the full variational-formulation catalogue; the three-dimensional Hopf–Cole detail; the notation table and further reading; the summary's restatement.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the stress and equation of motion; the dissipation function, energy decay and entropy production; the no-action parity argument; the Burgers/heat transformation with the $u=x/t'$ check; the dispersion and kernel comparison and the overdamped limit; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

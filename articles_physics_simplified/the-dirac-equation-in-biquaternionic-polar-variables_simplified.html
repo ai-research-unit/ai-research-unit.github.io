@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac Equation in Biquaternionic Polar Variables (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Substituting the complete polar word into the biquaternionic Dirac pair reads the algebra&#x27;s objects off the word&#x27;s factors: the momentum is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dirac-equation-in-biquaternionic-polar-variables-simplified"><strong>The Dirac Equation in Biquaternionic Polar Variables (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-dirac-equation-in-biquaternionic-polar-variables.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Substituting the complete polar word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ into the biquaternionic Dirac pair reads the algebra's objects off the word's factors: the momentum is the gradient of the angle, the velocity is the boost, the mass is not a number in the word but the four-vector factor the boost supplies ($\tilde\Xi_0^L=-\mathcal B_\Psi\tilde\Xi_0^R$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$), the mass shell is the statement that the boost is a boost, and the word fails exactly on the zero divisors — which are the one-sided fields.</p>
+<p><strong>Symbols:</strong> $\varrho&gt;0$ the scale with $\rho_{\mathrm{num}}=\varrho^2$; $-\pi/2&lt;\theta_{\mathrm{pha}}\le\pi/2$ the word's angle; $\theta_{\mathrm{rpd}}\ge0$ the boost rapidity with $\tilde U_{\Psi,\mathrm b}=\exp(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$; $\theta_{\mathrm{axr}}\in[0,2\pi]$ the rotor angle with $\tilde u_{\mathrm r}=\exp(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$; $N$ the determinant; $\tilde V_\Phi$ the four-velocity; $\tilde P_\Phi$ the four-momentum; $\gamma=\cosh\theta_{\mathrm{rpd}}$; $\tilde J_\Phi$ the current; $\tilde S_\Psi$ the spin; $\hat s$ the unit spin direction.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-word-is-a-bijection-on-the-math17-regular-set-and-it-is-not-a-split">1. The word is a bijection on the $N$-regular set, and it is not a split</h3>
+<p>The boost factor is not a phase: $(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})^2=+\frac{\theta_{\mathrm{rpd}}^2}{4}e_t$ is positive, so the series sums to $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ — real scalar part at least one, growing instead of turning. The rotor is the opposite case: no $i$ stands in front, $\vec u_{\mathrm r}^2=-e_t$ makes the argument square negative, and $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$.</p>
+<p>The word has eight real parameters against the element's eight real components and on its domain is a bijection: it adds no object and drops no datum. The domain is the article's first qualification: the complete polar decomposition exists if and only if $N(\tilde\Xi)\neq0$, that is if and only if $\tilde\Xi$ is $N$-regular, and it fails on every $N$-degenerate element — there is no third case and no extension of the word to $N=0$, so every statement is a statement about the $N$-regular field.</p>
+<p>Two disciplines: the word is not a split of the field but a re-coordinatisation of the element, every factor read from the element with the product equal to the element; and the word brings nothing in behind it — no module, no ideal, no projector, no column, no state space.</p>
+<h3 id="2-the-logarithmic-derivative-separates-into-four-brackets-of-four-types">2. The logarithmic derivative separates into four brackets of four types</h3>
+<p>$\frac{\partial\tilde\Xi}{\partial R_\imath}=\tilde\Xi[\frac12\frac{\partial\ln\rho_{\mathrm{num}}}{\partial R_\imath}+i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_\imath}+\tilde u_{\mathrm r}^{-1}(\tilde U_{\Psi,\mathrm b}^{-1}\frac{\partial\tilde U_{\Psi,\mathrm b}}{\partial R_\imath})\tilde u_{\mathrm r}+\tilde u_{\mathrm r}^{-1}\frac{\partial\tilde u_{\mathrm r}}{\partial R_\imath}]$, with no remainder.</p>
+<p>The terms have four different types: $\frac12\partial_\imath\ln\varrho^2$ a real central scalar, zero when the density is constant; $i\partial_\imath\theta_{\mathrm{pha}}$ central imaginary, zero when the angle is constant; the boost term Hermitian, zero when the boost is constant; the rotor term a real vector part, zero when the rotor is constant.</p>
+<p>In the fluid reading each bracket is one transport law: the scale bracket the continuity equation for $\rho_{\mathrm{num}}$, the phase bracket the guidance equation with $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$. The scale enters only through $\ln\rho_{\mathrm{num}}$, so a field of uniform density carries no scale term at all: the scale is a multiplier, not a source. A plane wave is the case in which the last three vanish, so the derivative is the phase term alone and the equation becomes algebraic.</p>
+<h3 id="3-the-phase-gradient-is-the-momentum-the-boost-is-the-velocity">3. The phase gradient is the momentum, the boost is the velocity</h3>
+<p>Since $\partial/\partial R_t=-i\partial/\partial r_t^{\prime}$ and $\partial/\partial R_\imath=\partial/\partial r_\imath$, $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=-i\frac{\partial\theta_{\mathrm{pha}}}{\partial r_t^{\prime}}e_t+\vec\nabla_\Phi\theta_{\mathrm{pha}}=i\frac{E}{hc}e_t+\frac{\vec p}{h}=\tilde\Upsilon_\Phi$, with $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{h}{2\pi}c\,\partial\theta_{\mathrm{pha}}/\partial r_t^{\prime}$. The reading is exact for a plane wave, where the angle is linear and the gradient is the wavevector; for a general field it is the eikonal reading, defining the momentum at each event.</p>
+<p>The boost is the velocity: $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ice_t+\vec v)$, $\tilde P_\Phi=imc\tilde U_{\Psi,\mathrm b}^{-2}$, $\vec v=c\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$, since squaring the boost gives $\cosh\theta_{\mathrm{rpd}}e_t+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ and its inverse flips the sign of the vector part.</p>
+<p>The inverse square is not decoration: the velocity of this field is bilinear in the field, so the frame appears twice — once in the boost the word deposits, once again when the four-vector is formed. And $\langle\tilde V_\Phi\rangle_\natural=i^2c^2\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^2=-c^2$, so the four-velocity is a unit timelike element for every field, not only for a plane wave.</p>
+<h3 id="4-the-mass-term-is-an-operator-not-a-number-and-the-shell-is-unitarity">4. The mass term is an operator, not a number — and the shell is unitarity</h3>
+<p>Substituting $\tilde\Upsilon_\Phi=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ into the first line of the momentum-space system gives $\tilde\Xi_0^L=-\mathcal B_\Psi\tilde\Xi_0^R$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$, and the second line is then satisfied identically because $2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^L=i\,2\pi i\nu_m\tilde U_{\Psi,\mathrm b}^2(-\mathcal B_\Psi\tilde\Xi_0^R)=2\pi\nu_m\tilde\Xi_0^R$, the natural conjugation leaving the central $i$ alone.</p>
+<p>The relation between the two parts carries no $\nu_m$: the scalar cancels against the momentum it multiplies, and what is left is the frame factor. The scale is not lost with it — it sits in the momentum, $\tilde\Upsilon_\Phi=i\nu_m\mathcal B_\Psi$, and $\mathcal B_\Psi$ has unit natural norm, so $\nu_m$ is exactly the norm of $\tilde\Upsilon_\Phi$ and nothing besides. Nothing here denies that the standard theory has a scalar coupling the two chiral parts; what the chart adds is where the scalar goes in the frame. At rest the factor is the identity and the relation reduces to $\tilde\Xi_0^L=-\tilde\Xi_0^R$ — the whole structure is then the sign and the whole motion is the frame. It is the four-vector factor and not the frame because the mass needs $\tilde U_{\Psi,\mathrm b}^{-2}$, the square of the boost.</p>
+<p>The mass shell is not an independent equation: if $\tilde\Upsilon_\Phi=i\nu_m\tilde M$ with $N(\tilde M)=1$ then $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2$, and conversely every $\tilde\Upsilon_\Phi$ with that property is of that form. The proposition is a restatement and not a result — its hypothesis defines $\tilde\Upsilon_\Phi$ as $i\nu_m$ times an invertible element, so the two halves are one half — but its geometric content is textbook: the normalized four-momentum is a point of the unit hyperboloid, that hyperboloid is the Lorentz orbit of the time axis, and in the spinor language the orbit is the space of boosts. That is why the plane-wave system closes: the relation that looks like a fourth equation is the statement that the boost in the word is a boost.</p>
+<p>What the general field leaves open: the four brackets are fixed in a plane wave and free in a general field, and substituting the word produces a coupled system for them with no canonical rule fixing one from another; a second-order equation in one central function closes, while this one is first order in an element, and the separation into four brackets is the closest the algebra comes to a closed system.</p>
+<h3 id="5-the-current-is-the-density-times-the-velocity-the-spin-the-density-times-the-rotor">5. The current is the density times the velocity, the spin the density times the rotor</h3>
+<p>$\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi=ic\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v$ — the display contains four of the eight parameters, the density multiplying and the boost supplying rapidity and direction, with the angle and the rotor absent.</p>
+<p>The obvious bilinear is not the current: $i\tilde\Xi\tilde\Xi^{*}=i\rho_{\mathrm{num}}(\cosh\theta_{\mathrm{rpd}}e_t+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b})=\rho_{\mathrm{num}}(i\cosh\theta_{\mathrm{rpd}}e_t-\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b})$, whose temporal slot agrees in sign and whose spatial part is opposite — it is the current of the mirror image of the motion, up to the factor $c$. The reason is one line: the star conjugation fixes the boost and inverts the rotor, so the bilinear carries the velocity twice and the spin not at all. The current needs the velocity once and a fixed timelike direction once, and that fixed direction is the odd element the even algebra does not contain; nothing here denies that the standard theory has a conserved current — it says which object of the algebra is it, and the answer is none without the odd element.</p>
+<p>The spin is carried by the rotor: $\tilde S_\Psi=\rho_{\mathrm{num}}\frac{h}{4\pi}i\hat s$ with $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ and $\hat s^2=-e_t$, a real unit vector because the rotor is real and unitary. The axis is not a new choice: $\vec e_z$ is the frame's third direction, already declared as the direction the value test uses, so the spin costs no declaration the equation did not already make. The spin is a direction and not a plane: the element is a multiple of one real unit vector, and the plane is what the algebra supplies once the vector is named, the same plane for every field.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>observable</th>
+<th>reads</th>
+<th>does not read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde J_\Phi$</td>
+<td>$\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$</td>
+<td>$\theta_{\mathrm{pha}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\tilde S_\Psi$</td>
+<td>$\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$</td>
+<td>$\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$</td>
+</tr>
+<tr>
+<td>$\langle\tilde\Xi\rangle_\natural$</td>
+<td>$\rho_{\mathrm{num}}$, $2\theta_{\mathrm{pha}}$</td>
+<td>the two frames</td>
+</tr>
+</tbody>
+</table></div>
+<p>The angle lives in exactly one place, the argument of the quaternionic norm; nothing in the current and nothing in the spin reads it, which is why the angle can be moved between factors of the word without consequence.</p>
+<h3 id="6-where-the-word-ends-the-cone-and-what-the-failure-does-not-mean">6. Where the word ends: the cone, and what the failure does not mean</h3>
+<p>The word exists where $\langle\tilde\Xi\rangle_\natural\neq0$ and nowhere else; the condition is one complex equation on eight real components, so its zero set has real dimension six. On that set every factor fails together: $\rho_{\mathrm{num}}=0$ so there is no scale; the boost and rotor are read by dividing by $\rho_{\mathrm{num}}$, so there is neither; and the angle is the argument of zero, so there is no angle — the failure is not one parameter running out but all of them at once.</p>
+<p>Two physical families lie there: a part of definite value, since $\tilde X\vec e_z=\pm i\tilde X$ is a zero divisor with $N=0$ at every amplitude and every event; and a one-sided plane wave, since $\tilde\Upsilon_\Phi\tilde\Xi_0=0$ with $\tilde\Upsilon_\Phi$ null makes $\tilde\Xi_0$ a zero divisor. This is not the nodal set: for a central field the two sets coincide, but here they separate.</p>
+<p>What the failure does not mean: the field is not zero, since $N=0$ says nothing about the density and the Hermitian norm $\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})$ is positive and of order one — what vanishes is the quaternionic norm and with it the scale; masslessness does not put the field on the cone, since the pieces are one-sided but their sum generally is invertible, with the cross term carrying the mass; and the equation does not stop — what fails is the parametrisation, not the physics, and the pair, the current and the spin need no word.</p>
+<p>What survives on the cone: every element factors as $\tilde\Xi=\tilde\Xi_H\tilde\Xi_0$ with $\tilde\Xi_H$ Hermitian positive semidefinite and $\tilde\Xi_0$ a partial isometry — unitary off the cone, not unitary on it — so the two-factor decomposition is available always and the four-factor word only on the units. Boundary values exist: a family with $\varrho=Re^{-\Xi_{\mathrm{wfn}}/2}$ and $\theta_{\mathrm{rpd}}=\Xi_{\mathrm{wfn}}$ has a nonzero limit as $\Xi_{\mathrm{wfn}}\to\infty$, the collapsing scale and diverging boost cancelling, so the cone is reachable and the degenerate case is a boundary of the same theory — but the generator has no limit and the limit is path-dependent, so the boundary value is not a chart.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The complete polar word is a bijection from eight parameters on the $N$-regular set, and it is a re-coordinatisation of one element rather than a split of it.</li>
+<li>Its logarithmic derivative separates into four brackets of four types — scale, phase, boost, rotor — which in the fluid reading are four transport laws.</li>
+<li>The phase gradient is the four-momentum and the boost is the four-velocity, unit timelike for every field because the inverse square is the frame factor appearing twice.</li>
+<li>The mass term is the operator $\tilde\Xi_0^L=-\mathcal B_\Psi\tilde\Xi_0^R$ carrying no $\nu_m$, and the mass shell is the statement that the boost is a boost, a restatement with textbook geometric content that closes the plane-wave system.</li>
+<li>The current reads the density and the boost, the spin reads the density and the rotor, neither reads the angle, and the word fails on the zero divisors, which are the one-sided fields rather than the zeros of the density.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In polar variables the Dirac pair reads the four-momentum off the angle, the four-velocity off the boost, the mass off a frame factor rather than a number, and the current and spin off disjoint triples of the eight parameters, with the whole parametrisation failing only on the zero divisors that the one-sided fields occupy.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The norms section, the derivation details of the word's existence, the non-relativistic limit section, the comparison of what the polar word adds, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the boost expansion and its positivity; the rotor expansion; the eight-parameter bijection; the $N$-regular iff condition with its no-third-case statement; the two disciplines; the four-bracket logarithmic derivative with each type and its constancy condition; the fluid transport reading; the scale-as-multiplier remark; the plane-wave reduction; the momentum identification with $\vec p$ and $E$; the eikonal qualification; the velocity and momentum formulas with $\vec v$, $\gamma$ and the inverse-square reason; the unit timelike norm $-c^2$; the mass relation and its cancellation; $\nu_m$ as the norm of $\tilde\Upsilon_\Phi$; the standard-reading remark; the rest-frame sign; the squared-boost reason; the shell proposition with both directions and the objection's admission; the hyperboloid reading; the closure of the plane-wave system; the open general field; the current's four parameters; the bilinear's temporal/spatial comparison with its one-line reason and the odd-element conclusion; the spin formulas with the already-declared axis and the direction-not-plane remark; the three-row observable table; the angle's single location; the cone's real dimension six; the simultaneous factor failure; both physical families; the nodal-set contrast; the three things the failure does not mean; the two-factor decomposition; and the boundary-value result with its path dependence.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

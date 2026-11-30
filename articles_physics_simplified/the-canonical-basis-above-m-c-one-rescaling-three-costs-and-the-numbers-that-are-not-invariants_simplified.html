@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Canonical Basis Above $M_{\mathrm{VR}}$: One Rescaling, Three Costs and the Numbers That Are Not Invariants (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One shift of the trace mode,, leaves the traceless part fixed and rescales the trace by, and it moves exactly three things — the scalar kinetic…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-canonical-basis-above-math0-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants-simplified"><strong>The Canonical Basis Above $M_{\mathrm{VR}}$: One Rescaling, Three Costs and the Numbers That Are Not Invariants (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One shift of the trace mode, $\Xi\to\Xi+b(\operatorname{tr}\Xi)\mathbb{1}$, leaves the traceless part fixed and rescales the trace by $1+4b$, and it moves exactly three things — the scalar kinetic term, the potential and one of the two Yukawa matrices — while the count of structures never moves, so the numbers that move are coordinates and not invariants.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-shift-and-why-anything-that-moves-was-never-physical">1. The shift, and why anything that moves was never physical</h3>
+<p>$$
+\Xi=\Xi_0+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \operatorname{tr}\Xi_0=0,\qquad \operatorname{tr}\Xi\longrightarrow(1+4b)\operatorname{tr}\Xi .
+$$</p>
+<p>$\Xi_0$ (the traceless part) is unchanged; the redefinition is invertible for $1+4b\ne0$ and changes no path integral, so anything that moves was never physical and only its count survives.</p>
+<h3 id="2-the-first-cost-the-kinetic-coefficient">2. The first cost: the kinetic coefficient</h3>
+<p>$$
+\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)=\operatorname{tr}(D_{\imath}\Xi_0)^{\dagger}(D_{\imath}\Xi_0)+\tfrac14\bigl(\partial_{\imath}\operatorname{tr}\Xi\bigr)^2,
+$$</p>
+<p>with no cross term, because $\operatorname{tr}(D\Xi_0)^{\dagger}=0$. A general kinetic term adds $c\,(\partial\operatorname{tr}\Xi)^2$, so the total $\tfrac14+c$ scales as $(1+4b)^2(\tfrac14+c)$: $c$ is removable, and canonical normalisation sets $1+4b=(1+4c)^{-1/2}$.</p>
+<h3 id="3-the-second-cost-the-potential-where-four-couplings-move-differently">3. The second cost: the potential, where four couplings move differently</h3>
+<p>$$
+\operatorname{tr}\Xi^2=\operatorname{tr}\Xi_0^2+\tfrac14s^2,\qquad s\equiv\operatorname{tr}\Xi,
+$$</p>
+<p>$\mu_{\Xi}$ (the coefficient of $\operatorname{tr}\Xi_0^2$) fixed while the trace mass $\mu_{\Xi}+4\mu_s$ is not; and</p>
+<p>$$
+\operatorname{tr}\Xi^4=\operatorname{tr}\Xi_0^4+s\operatorname{tr}\Xi_0^3+\tfrac38s^2\operatorname{tr}\Xi_0^2+\tfrac{1}{64}s^4,
+$$</p>
+<p>so the four pieces scale as $(1+4b)^{0,1,2,4}$: one shift moves four couplings, and their number stays four because one parameter cannot collapse four directions.</p>
+<h3 id="4-the-third-cost-the-yukawa-matrices">4. The third cost: the Yukawa matrices</h3>
+<p>$$
+\bar\xi_{\alpha}\Xi\,\xi_{\beta}=\bar\xi_{\alpha}\Xi_0\,\xi_{\beta}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta},\qquad y\longrightarrow y,\qquad y'\longrightarrow\frac{y'}{1+4b},\qquad \frac{y'}{y}\longrightarrow\frac{1}{1+4b}\,\frac{y'}{y}.
+$$</p>
+<p>The ratio moves; the pair's eight numbers stay eight, and $y$'s spectrum alone is invariant.</p>
+<h3 id="5-what-moves-and-what-the-count-does">5. What moves, and what the count does</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>under the shift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the eleven rows</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>$\Xi_0$, $\operatorname{tr}\Xi_0^2$</td>
+<td>fixed</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\Xi$</td>
+<td>$\times(1+4b)$</td>
+</tr>
+<tr>
+<td>kinetic coefficient</td>
+<td>$\times(1+4b)^2$</td>
+</tr>
+<tr>
+<td>trace mass $\mu_{\Xi}+4\mu_s$</td>
+<td>moves</td>
+</tr>
+<tr>
+<td>the four $\lambda$'s</td>
+<td>move, each differently</td>
+</tr>
+<tr>
+<td>$y$</td>
+<td>fixed</td>
+</tr>
+<tr>
+<td>$y'$</td>
+<td>$\times(1+4b)^{-1}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Anything built on $\Xi_0$ is invariant and anything touching the trace is not; the count never moves, a coordinate change being no change in the invariant ring.</p>
+<h3 id="6-the-declared-zeros-are-basis-statements">6. The declared zeros are basis statements</h3>
+<p>$$
+\operatorname{tr}\Xi^3=\operatorname{tr}\Xi_0^3+\tfrac34s\operatorname{tr}\Xi_0^2+\tfrac{1}{16}s^3 .
+$$</p>
+<p>A basis with no cubic is not a basis with no cubic after a trace shift, so "declared zero" means zero in the canonical basis: a reader who shifts and finds a cubic has changed coordinates, not found an error.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One shift $\Xi\to\Xi+b(\operatorname{tr}\Xi)\mathbb{1}$ fixes the traceless part and rescales the trace by $1+4b$, invertibly and with no change to any path integral.</li>
+<li>It multiplies the kinetic coefficient $\tfrac14+c$ by $(1+4b)^2$, so canonical normalisation sets $1+4b=(1+4c)^{-1/2}$.</li>
+<li>It moves the trace mass $\mu_{\Xi}+4\mu_s$ and the four quartic couplings with powers $(1+4b)^{0,1,2,4}$, keeping their number at four.</li>
+<li>It fixes $y$ and divides $y'$ by $1+4b$, so the ratio $y'/y$ moves while the pair's eight numbers and $y$'s spectrum do not.</li>
+<li>The eleven rows are the same in every basis, and the declared zeros hold only in the canonical one, where a trace shift would turn on a cubic and a second kinetic term.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The canonical basis is a choice of $b$ removing the second scalar kinetic term, priced by moving the kinetic coefficient, the trace mass, the four quartics and $y'$, while the count and everything built on the traceless part stay put.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The census framing, the checks list, the summary, and the notation table and further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

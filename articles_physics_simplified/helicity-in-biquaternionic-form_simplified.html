@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helicity in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Helicity is met on two levels and they are one object seen from two sides: on a carrier it is the operator — the spin projected on a declared…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="helicity-in-biquaternionic-form-simplified"><strong>Helicity in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/helicity-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Helicity is met on two levels and they are one object seen from two sides: on a carrier it is the operator $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ — the spin projected on a declared momentum axis, with spectrum $\frac{h}{2\pi}h$, $h\in\{-s,\dots,s\}$ — and on a null momentum it is the weight of the little group's scaling, because a rank-one momentum factors as $\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ and an object of helicity $h$ scales as $r_t^{\prime-2h}$.</p>
+<p><strong>Symbols:</strong> $\vec p$ the momentum; $\vec u_p=\vec p/|\vec p|$ the declared axis; $\vec S$ the rotation generator on the carrier; $\digamma_{\mathrm{hlc}}$ the helicity operator; $h$ the helicity eigenvalue (and, separately, Planck's constant in $\frac{h}{2\pi}$); $s$ the spin; $\tilde P_\Phi=\frac{iE}{c}e_t+\vec p$ the momentum element; $\langle\tilde Q\rangle_{\natural}$ the biquaternion norm; $\mathsf{M}_2$ the $2\times2$ matrix representation; $\varpi_{\mathrm{twz}},\bar\varpi_{\mathrm{twz}}$ the two spinor factors; $r_t^{\prime}$ the scaling; $d_\imath,d_{\bar k}$ the spinor degrees; $\epsilon$ the symplectic form.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-operator-the-axis-and-the-spectrum">1. The operator, the axis, and the spectrum</h3>
+<p>The axis $\vec u_p=\vec p/|\vec p|$ is declared — a datum of the state and not a property of the algebra — and with it the helicity operator is $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$, Hermitian, belonging to $\mathbb{B}_\Psi$, with the helicity the eigenvalue $\frac{h}{2\pi}h$ in units of $\frac{h}{2\pi}$.</p>
+<p>On a carrier of spin $s$ the spectrum is $\frac{h}{2\pi}h$ with $h\in\{-s,-s+1,\dots,s\}$, the largest $h$ being the spin, because the spectrum of $\vec u\cdot\vec S$ is independent of the unit vector and its maximum is the carrier's spin. So spin is a property of the carrier and helicity a property of the state: the carrier fixes the list, the axis orders it, the state selects a member — and the list is the same at every axis, so a rotation cannot change the values available, only which of them a given state holds.</p>
+<h3 id="2-the-orbital-part-contributes-nothing">2. The orbital part contributes nothing</h3>
+<p>$\vec L\cdot\vec p=(\vec r\times\vec p)\cdot\vec p=0$, and in the algebra this is one line: the orbital operator is $\vec L=\mathrm{Vect}(\vec r\tilde p)$ with $\tilde p=-i\frac{h}{2\pi}\vec\nabla_\Phi$, so its projection on the momentum vanishes identically.</p>
+<p>The orbital part occupies the central scalar slot $e_t$ and the spin part the vector slots $i\vec e_\imath$; the vanishing is what makes that asymmetry harmless for this one projection.</p>
+<h3 id="3-a-null-momentum-is-a-zero-divisor-and-rank-one-is-factorisability">3. A null momentum is a zero divisor, and rank one is factorisability</h3>
+<p>A nonzero biquaternion is a zero divisor exactly when its biquaternion norm vanishes; for $\tilde P_\Phi=\frac{iE}{c}e_t+\vec p$ the norm is $-\frac{E^2}{c^2}+\vec p^2=-m^2c^2$, so at $m=0$ the element is a zero divisor — the light cone of $\mathbb{B}_\Phi$ <em>is</em> the zero-divisor cone — while at $m\neq0$ it is invertible and the matrix has rank two.</p>
+<p>At $m=0$, $\det\mathsf{M}_2(\tilde P_\Phi)=0$ with $\mathsf{M}_2\neq0$, so $\mathsf{M}_2(\tilde P_\Phi)=i(\frac{E}{c}I_2-\vec p\cdot\boldsymbol\sigma)$ has rank exactly one, and the parenthesised matrix $p_{\alpha\bar\beta}=\frac{E}{c}\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$ is the standard Hermitian spinor-helicity bispinor.</p>
+<p>Rank one is factorisability: a nonzero $2\times2$ matrix has rank one if and only if $M=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ for nonzero columns, unique up to scaling — so $\mathsf{M}_2(\tilde P_\Phi)=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ with the factors in $S$ and $\bar S$, which is the spinor-helicity factorisation $p_{\alpha\bar\beta}=\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta}$, not an analogy. For a real momentum the matrix is anti-Hermitian of the form $iuu^{\dagger}$, so the factors are conjugate up to a phase, $\bar\varpi_{\mathrm{twz}}\sim\varpi_{\mathrm{twz}}^*$; for a complexified momentum they become independent, flagged as an extension off $\mathbb{B}_\Phi$.</p>
+<p>The two brackets $\langle ij\rangle=\varpi_{\mathrm{twz},i}^T\epsilon\varpi_{\mathrm{twz},j}=-\langle ji\rangle$ and $[ij]=\bar\varpi_{\mathrm{twz},i}^T\epsilon\bar\varpi_{\mathrm{twz},j}=-[ji]$ are the symplectic form's antisymmetry and nothing else, each the $2\times2$ determinant of two spinors in the convention $\epsilon_{12}=+1$.</p>
+<h3 id="4-helicity-is-the-weight-of-the-scaling">4. Helicity is the weight of the scaling</h3>
+<p>Sending $\varpi_{\mathrm{twz}}\mapsto r_t^{\prime}\varpi_{\mathrm{twz}}$ and $\bar\varpi_{\mathrm{twz}}\mapsto r_t^{\prime-1}\bar\varpi_{\mathrm{twz}}$ leaves the momentum invariant; for a real momentum the reality condition fixes the modulus and leaves the phase, so the freedom is a $U(1)$, realised inside the algebra as the rotation about $\vec p$.</p>
+<p>An object of helicity $h$ scales as $r_t^{\prime-2h}$, so a monomial of $\varpi$-degree $d_\imath$ and $\bar\varpi$-degree $d_{\bar k}$ in a particle of definite helicity has $h=\frac12(d_{\bar k}-d_\imath)$. The spinor has $d_\imath=+1$ and hence $h=-\frac12$, its conjugate $h=+\frac12$: the fundamental carrier is the object of weight $\pm\frac12$, which is the operator's own statement at the momentum axis.</p>
+<p>Two qualifications stay explicit: the full little group of a massless particle is $ISO(2)$ and not $U(1)$, and only the compact part acts nontrivially on finite-helicity states — that is the part the factorisation exhibits.</p>
+<h3 id="5-the-massless-limit-is-singular-though-the-operator-is-not">5. The massless limit is singular, though the operator is not</h3>
+<p>For $m\neq0$ the matrix is invertible and of rank two, so there is no one-term factorisation: the massive bispinor needs two terms, $p_{\alpha\bar\beta}=\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta}+\mu_\alpha\bar\mu_{\bar\beta}$, one per physical polarization, and the little group is $SU(2)$ rather than $U(1)$. The defect measures the discontinuity: $\tilde P_\Phi^2=2\frac{iE}{c}\tilde P_\Phi+m^2c^2e_t$, so the zero-divisor relation $\tilde P_\Phi^2=2P_t\tilde P_\Phi$ holds only at $m=0$ and the departure is additive of order $m^2$.</p>
+<p>Three things fail to be continuous — the rank drops from two to one, the factorisation from two terms to one, and the little group from $SU(2)$ to $U(1)$ — while the operator is continuous through the limit: it never divides by the mass, and $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ is defined at every $m$. What fails is not the operator but the identification of its values with a little-group weight.</p>
+<h3 id="6-chirality-is-not-helicity">6. Chirality is not helicity</h3>
+<p>Chirality is the eigenvalue of $\xi=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier carrying one chiral half to minus itself and the other to plus itself — a slot, not a central sign. Helicity is the eigenvalue of $\digamma_{\mathrm{hlc}}$, a projection on the momentum, fixed by the little group and dependent on it.</p>
+<p>So they differ in kind: chirality is a fixed side, the same in every frame and for every momentum; helicity needs a momentum to exist. At $m=0$ the two labels agree on a positive-energy state, because the little group is then the $U(1)$ that the chiral basis operator also defines; at $m\neq0$ they part, the mass being the off-diagonal pair that exchanges the two chiral parts, central in coefficient and odd under the basis operator. Helicity is conserved because $\vec J\cdot\vec u_p$ has both factors conserved by free motion, and chirality is not, because the mass term flips it.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Helicity is the projection $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ on a declared momentum axis, with spectrum $\frac{h}{2\pi}h$ for $h$ from $-s$ to $s$, so the carrier fixes the list and the state selects a member.</li>
+<li>The orbital part contributes nothing, $\vec L\cdot\vec p=0$, because the orbital operator's projection on the momentum vanishes identically in the algebra.</li>
+<li>At $m=0$ the momentum is a zero divisor of rank one and therefore factorises as $\varpi\bar\varpi^T$, which is the spinor-helicity construction rather than an analogy, with the brackets being the symplectic form's antisymmetry.</li>
+<li>The little group's scaling $r_t^{\prime}$ gives helicity as a weight, $h=\frac12(d_{\bar k}-d_\imath)$, so the fundamental spinor has $h=-\frac12$ and its conjugate $+\frac12$.</li>
+<li>The limit $m\to0$ is singular in rank, factorisation and little group — the defect being the additive $m^2c^2e_t$ in $\tilde P_\Phi^2=2\frac{iE}{c}\tilde P_\Phi+m^2c^2e_t$ — while the operator itself is continuous, and chirality differs from helicity in being a fixed slot rather than a projection.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Helicity is one object on two levels — the spin projected on a declared momentum axis, and the weight of the $U(1)$ scaling of a factorised null momentum — and the algebra supplies the factorisation, the pairing and the weight while the singular massless limit is where the two readings coincide.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's three-way division into standard, algebraic and transcribed statements, the discussion of the two letter collisions, the treatment of the higher carriers (adjoint and symmetric square), the reversal-rotation-boost section, the little-group invariance section in full, the spinor-calculus remarks, the "what the algebra supplies" ledger, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the declared axis and the operator with its spectrum and the carrier/state distinction; the orbital vanishing with the slot asymmetry; the zero-divisor criterion and the rank-one matrix; the factorisation lemma with uniqueness up to scaling and the reality condition; both brackets and the $+1$ convention; the scaling invariance, the $U(1)$ and the rotor remark; the weight formula with both spinor degrees; the $ISO(2)$ qualification; the two-term massive factorisation and $SU(2)$; the defect identity with its $m^2$ order; the three discontinuities and the operator's continuity; and the chirality-versus-helicity contrast with the $m=0$ coincidence and the conservation argument.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

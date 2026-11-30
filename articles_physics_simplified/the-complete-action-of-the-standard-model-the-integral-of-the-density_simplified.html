@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete Action of the Standard Model: The Integral of the Density (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The action is the density integrated over the four coordinates of the material four-position, divided once by the speed of light,">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complete-action-of-the-standard-model-the-integral-of-the-density-simplified"><strong>The Complete Action of the Standard Model: The Integral of the Density (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-complete-action-of-the-standard-model-the-integral-of-the-density.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The action is the density integrated over the four coordinates of the material four-position, divided once by the speed of light,</p>
+<p>$$
+S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\;\mathcal{L},\qquad [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h],
+$$</p>
+<p>and integrating it adds no row, no vertex, no block and no parameter — because the integral is linear, every count of the density survives it, and the only thing that changes is the dimension.</p>
+<p>The scope is the same as the density article's: this is $S_{\mathrm{SM}}$, the integral of the dimension-four truncation, the leading term of the SMEFT action and not the whole of it — the tower above dimension four adds integrals of higher-dimension operators, changes the value of $S$ and leaves its dimension alone.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-measure-the-conversion-and-the-dimension">1. The measure, the conversion, and the dimension</h3>
+<p>The measure is four lengths: $d^{4}r_\Phi=dr'_t\,dr_x\,dr_y\,dr_z$, the product of the four coordinates of the material four-position, each in metres, with the temporal coefficient $r'_t$ a length and $r'_{t}$ never written $x^0$. In the older writing $d^{4}x=dt\,d^{3}x=(dr'_t/c)\,d^{3}r=d^{4}r_\Phi/c$, so the two displays are the same number: one counts a time and three lengths, the other four lengths and a division by $c$.</p>
+<p>The dimension is fixed twice over. The measure contributes</p>
+<p>$$
+[d^{4}r_\Phi]=[dr'_t][dr_x][dr_y][dr_z]=L^{4},\qquad [1/c]=TL^{-1},
+$$</p>
+<p>and the density is an energy per volume, $[\mathcal{L}]=ML^{2}T^{-2}/L^{3}=ML^{-1}T^{-2}$, so</p>
+<p>$$
+[S]=[1/c][\mathcal{L}][d^{4}r_\Phi]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1},
+$$</p>
+<p>a joule-second — an energy times a time, a momentum times a length. The conversion and measure together are $L^{3}T$, a volume times a time, and they meet the density as the four-volume did; read without the $1/c$ the integral would be $ML^{3}T^{-2}$, an action times a velocity, which is wrong.</p>
+<p>Units are kept honest: time, length and mass remain three dimensions $T$, $L$, $M$, with neither $c$ nor $h$ set to one, and the constant of action is written $\frac{h}{2\pi}$ and never given a private name — a dimension check made with $h$ at $2\pi$ beside $c$ at one would be checking the shortcut rather than the density.</p>
+<h3 id="2-what-the-integral-adds-and-what-it-does-not">2. What the integral adds, and what it does not</h3>
+<p>A functional rather than a function: $\mathcal{L}(r)$ depends on the fields and their first derivatives at one point, while $S$ depends on the field configuration over the whole region, so two configurations agreeing at a point and differing elsewhere have the same density there and different actions — every statement about a functional, stationarity, convexity, the Legendre transform, belongs to the integral.</p>
+<p>A variational principle: the equations of motion are the stationarity conditions of $S$ under variations vanishing on the boundary,</p>
+<p>$$
+\frac{\delta S}{\delta\tilde{\Xi}(r)}=\frac{\partial\mathcal{L}}{\partial\tilde{\Xi}}-\sum_\mu\varepsilon_\mu\frac{\partial}{\partial r_\mu}\frac{\partial\mathcal{L}}{\partial\bigl(\partial\tilde{\Xi}/\partial r_\mu\bigr)}=0,
+$$</p>
+<p>with $\tilde{\Xi}$ the generic algebra-valued field and $\varepsilon=(1,-1,-1,-1)$ the metric weight — the right-hand side is local and the left-hand side an integral, and only the action states what is held fixed at the boundary and why the boundary term may be dropped.</p>
+<p>A coupling to the phase: the action is what the path integral exponentiates, no local density is exponentiated, and this is the one place where the dimension becomes a physical statement rather than bookkeeping, since $2\pi S/h$ must be an angle. A global object with boundary data: the value of $S$ depends on the region and the boundary conditions, and two Lagrangians differing by a total derivative give the same equations of motion and different actions on a region with a boundary.</p>
+<p>What the integral does not add: no parameter, because it is linear and carries no coefficient; no vertex, because the vertices sit inside the curvatures; no field, because the measure integrates the fields the density is built from; and no row, because the only local term integrating to something with no density counterpart is a total derivative.</p>
+<h3 id="3-boundary-terms-and-the-parameter-with-no-row">3. Boundary terms and the parameter with no row</h3>
+<p>A total derivative integrates to a surface term,</p>
+<p>$$
+\frac{1}{c}\int_\Omega d^{4}r_\Phi\sum_\mu\varepsilon_\mu\frac{\partial V_\mu}{\partial r_\mu}=\oint_{\partial\Omega}\sum_\mu\varepsilon_\mu\,d\Sigma_\mu V_\mu,
+$$</p>
+<p>so such a term contributes nothing to the equations of motion in the interior and a boundary term to the action — which is why the density's census excludes it before the row count begins, and the action is where that exclusion becomes visible as a boundary condition rather than a deletion.</p>
+<p>The one parameter with no row is a property of the integral: the vacuum angle multiplies the topological density, which integrates to a surface term, so it is a number in the action's accounting and not a row of its pieces.</p>
+<h3 id="4-the-truncation-and-the-tower">4. The truncation and the tower</h3>
+<p>$S_{\mathrm{SM}}$ is the leading term of an effective action,</p>
+<p>$$
+S_{\mathrm{SMEFT}}=\frac{1}{c}\int d^{4}r_\Phi\Bigl[\mathcal{L}_{\mathrm{SM}}^{(4)}+\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal{O}_i^{(d)}\Bigr],
+$$</p>
+<p>with $\Lambda$ the scale of the tower: an operator $\mathcal{O}_i^{(d)}$ has mass dimension $d$ and its coefficient $C_i/\Lambda^{d-4}$ has dimension $4-d$, so the product carries four powers like every row of the truncation — the tower changes the value of $S$, not its dimension, and the truncation's error is the integral of the tower, whose first neglected term is dimension five.</p>
+<p>The loop expansion is an expansion in the constant of action, $\Gamma=S+\frac{h}{2\pi}\Gamma_1+\left(\frac{h}{2\pi}\right)^2\Gamma_2+\cdots$ with $\Gamma_1$ dimensionless, so every term carries the dimension of $h$ — which is why the dimension of the action is not decoration but the expansion parameter of the quantum theory, the classical action being its zeroth term.</p>
+<h3 id="5-what-the-integral-does-not-change">5. What the integral does not change</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>In the density</th>
+<th>In the action</th>
+<th>Why the number is the same</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>terms</td>
+<td>$47$</td>
+<td>$47$</td>
+<td>the integral of a sum of $47$ terms is a sum of $47$ integrals</td>
+</tr>
+<tr>
+<td>Proca rows</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>rows $48$ and $49$ are integrated with line 3</td>
+</tr>
+<tr>
+<td>rows, total</td>
+<td>$49$</td>
+<td>$49$</td>
+<td>the two counts above add to the same total</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>$53$</td>
+<td>$53$</td>
+<td>$53=47+6$: the rows at their own order plus the six gauge structures</td>
+</tr>
+<tr>
+<td>blocks</td>
+<td>$20$</td>
+<td>$20$</td>
+<td>the integral preserves a grouping closed under the gauge symmetry</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>$19$</td>
+<td>$19$</td>
+<td>the integral carries no coefficient, so no number is introduced or removed</td>
+</tr>
+<tr>
+<td>dimension of each row</td>
+<td>$ML^{-1}T^{-2}$</td>
+<td>$ML^{2}T^{-1}$</td>
+<td>the measure and the conversion contribute $L^{3}T$, the dimension of $h$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The one entry that changes is a dimension, and it changes by the measure: everything that counts pieces is untouched, and the only consequence is that a density becomes an action, which is the density times $L^{3}T$. The row count is closed under integration: a closed list of forty-nine rows whose pieces all carry the density's dimension integrates to a closed list of forty-nine integrals, with no term of the action that is not the integral of a row or of a total derivative — so a reader who wants to enumerate the action enumerates the density and writes an integral sign in front.</p>
+<p>The invariance remark: the density before a gauge is fixed is a gauge scalar, since a gauge transformation is a field redefinition at each point and the measure over a region with fixed metric is invariant; the display is written after the gauge is fixed, in unitary gauge, so its gauge invariance is not manifest — it is one representative of the scalar and not the scalar itself.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The action is the density integrated over four lengths and divided once by $c$, with the integrand unchanged from the density article.</li>
+<li>Its dimension is fixed by the measure $L^{4}$, the conversion $TL^{-1}$ and the density $ML^{-1}T^{-2}$, giving $ML^{2}T^{-1}$, the dimension of $h$.</li>
+<li>The integral adds a functional, a variational principle, a phase coupling with $2\pi S/h$ an angle, and boundary data, and adds no parameter, vertex, field or row.</li>
+<li>Total derivatives integrate to surface terms, which is why they are excluded from the row count and why the vacuum angle is a parameter of the action rather than a piece.</li>
+<li>The tower above dimension four changes the value of $S$ and not its dimension, and the loop expansion in $h/(2\pi)$ makes that dimension the expansion parameter of the quantum theory.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Integrating the density over four lengths and dividing by $c$ leaves every count — forty-seven, forty-nine, fifty-three, twenty, nineteen — intact and changes only the dimension, from an energy per volume to a joule-second.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The notation table, further reading, the printed eight-line integrand reproduced in full, the five checks section, the discussion of the point $r$ and the index letters, the field-dimension table, and the cross-references to the density, gravitational-action, SMEFT and $\mathrm{SU}(4)$ articles.</li>
+</ul>
+<p>Kept: the claim with the boxed action and dimension; the scope statement with the SMEFT caveat; the measure's four lengths with the older-writing equivalence; the full dimension derivation with both counter-checks; the unit discipline about $c$, $h$ and $\frac{h}{2\pi}$; all four things the integral adds; all four things it does not; the surface-term identity; the vacuum angle's status; the SMEFT action with the $d$ and $4-d$ dimension count and the error being an integral; the loop expansion; the seven-row unchanged-counts table with every number; the dimension-changes-by-the-measure conclusion; the closure under integration; and the unitary-gauge invariance remark.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

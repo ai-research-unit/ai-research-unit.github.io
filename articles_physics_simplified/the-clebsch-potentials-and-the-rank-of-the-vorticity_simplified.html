@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Clebsch Potentials and the Rank of the Vorticity (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A rotational flow cannot be written with one potential, and the reason is a classification rather than an obstruction: the Clebsch form costs three…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-clebsch-potentials-and-the-rank-of-the-vorticity-simplified"><strong>The Clebsch Potentials and the Rank of the Vorticity (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-clebsch-potentials-and-the-rank-of-the-vorticity.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A rotational flow cannot be written with one potential, and the reason is a classification rather than an obstruction: the Clebsch form $v_{\Phi,\imath}=\partial_\imath\xi_{\mathrm{pot},\mathrm{clb}}+\alpha_{\mathrm{clb}}\partial_\imath\beta_{\mathrm{clb}}$ costs three functions and has vorticity $\omega=\mathrm{d}\alpha_{\mathrm{clb}}\wedge\mathrm{d}\beta_{\mathrm{clb}}$, and a medium that also carries an orientation is the general case — seven data, two vorticities and an antisymmetric stress — of which the classical fluid is the constrained member.</p>
+<p><strong>Symbols:</strong> $R_\imath$ the coordinates, $v_{\Phi,\imath}$ the velocity one-form components, $\xi_{\mathrm{pot},\mathrm{clb}}$ the Clebsch scalar, $(\alpha_{\mathrm{clb}},\beta_{\mathrm{clb}})$ the Clebsch pair; $\omega_{\imath\jmath}$ the vorticity two-form, $\vec E_{\mathrm{vrt}}=(\omega_{01},\omega_{02},\omega_{03})$ its electric part, $\vec B_{\mathrm{vrt}}=(\omega_{23},\omega_{31},\omega_{12})$ its magnetic part; $\digamma_{\mathrm{vel}}$ a velocity potential; $\vec e_{\mathrm{mic},i}$ the material triad, $\chi_{\mathrm{mic},\imath}$ its infinitesimal rotation vector, $\kappa_{\imath\jmath}$ the wryness; $\sigma_{ij}$ the stress, $\mu_{\mathrm{cpl},ij}$ the couple stress, $\tau_i$ the torque density, $\varepsilon_{\imath\jmath\ell}$ the Levi-Civita symbol; $\vec v$ velocity, $\vec\omega_{\mathrm{vrt}}$ vorticity vector, $\mathcal H$ the helicity, $\mathrm{d}V$ the volume element.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-clebsch-representation-three-functions-one-of-which-carries-all-the-vorticity">1. The Clebsch representation: three functions, one of which carries all the vorticity</h3>
+<p>In the Clebsch–Lin form $v_{\Phi,\imath}=\frac{\partial\xi_{\mathrm{pot},\mathrm{clb}}}{\partial R_\imath}+\alpha_{\mathrm{clb}}\frac{\partial\beta_{\mathrm{clb}}}{\partial R_\imath}$ a velocity one-form with vorticity uses three functions in place of a gradient's one. Taking the exterior derivative, $\omega_{\imath\jmath}=\frac{\partial v_{\Phi,\jmath}}{\partial R_\imath}-\frac{\partial v_{\Phi,\imath}}{\partial R_\jmath}=\frac{\partial\alpha_{\mathrm{clb}}}{\partial R_\imath}\frac{\partial\beta_{\mathrm{clb}}}{\partial R_\jmath}-\frac{\partial\alpha_{\mathrm{clb}}}{\partial R_\jmath}\frac{\partial\beta_{\mathrm{clb}}}{\partial R_\imath}$, so $\omega=\mathrm{d}\alpha_{\mathrm{clb}}\wedge\mathrm{d}\beta_{\mathrm{clb}}$ and the scalar $\xi_{\mathrm{pot},\mathrm{clb}}$ drops out: the pair carries all the vorticity, the scalar none. The pair is not a trick but the general solution of the closure question: asking $v_{\Phi,\imath}=\partial_\imath S$ is asking a one-form to be exact, one function's worth of data.</p>
+<h3 id="2-the-rank-of-the-vorticity-and-its-test">2. The rank of the vorticity and its test</h3>
+<p>The vorticity is a two-form, and in four dimensions its rank is $0$, $2$ or $4$: rank zero is the closed one-form, rank two is the wedge of two one-forms, rank four is neither. The test splits $\omega$ into an electric and a magnetic part, $\vec E_{\mathrm{vrt}}=(\omega_{01},\omega_{02},\omega_{03})$ and $\vec B_{\mathrm{vrt}}=(\omega_{23},\omega_{31},\omega_{12})$, and finds $\omega\wedge\omega=(\vec E_{\mathrm{vrt}}\cdot\vec B_{\mathrm{vrt}})\mathrm{d}V$ and $\det\omega=(\vec E_{\mathrm{vrt}}\cdot\vec B_{\mathrm{vrt}})^{2}$, both checked symbolically on a general antisymmetric array — so simplicity is $\vec E_{\mathrm{vrt}}\cdot\vec B_{\mathrm{vrt}}=0$ and the rank is four exactly when that product is not zero.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rank of $\omega$</th>
+<th>Condition</th>
+<th>Potentials</th>
+<th>What it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$\omega=0$</td>
+<td>$\xi_{\mathrm{pot},\mathrm{clb}}$ alone</td>
+<td>one function</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\vec E_{\mathrm{vrt}}\cdot\vec B_{\mathrm{vrt}}=0$</td>
+<td>$\xi_{\mathrm{pot},\mathrm{clb}}$, $\alpha_{\mathrm{clb}}$, $\beta_{\mathrm{clb}}$</td>
+<td>three functions</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\vec E_{\mathrm{vrt}}\cdot\vec B_{\mathrm{vrt}}\ne0$</td>
+<td>two pairs</td>
+<td>five functions</td>
+</tr>
+</tbody>
+</table></div>
+<p>A potential flow is the first row and nothing else: its velocity is $\partial_\imath\digamma_{\mathrm{vel}}$, a closed one-form, so rank zero exactly and its vorticity vanishes identically. In three spatial dimensions the third row does not occur, which is why a Galilean fluid cannot show the effect: a two-form there has three independent components and its four-form vanishes identically, so every Galilean vorticity is simple. A projected vorticity is always simple, $\omega_{\mathrm{vrt}}\wedge\omega_{\mathrm{vrt}}=0$, so the rank of a vorticity is two; the rank-four row belongs to the raw derivative and to the acceleration, since the four-form of the whole derivative is proportional to $v_\Phi\wedge a\wedge\omega_{\mathrm{vrt}}$. The rank is one scalar of the flow, decidable on any solution.</p>
+<h3 id="3-the-spinning-fluid-a-second-vorticity-and-an-antisymmetric-stress">3. The spinning fluid: a second vorticity and an antisymmetric stress</h3>
+<p>A medium carrying an orientation at each material point is a Cosserat (micropolar) medium: its kinematics are a position field and, independently, a triad $\vec e_{\mathrm{mic},i}$ that rotates as the point moves. It has two vorticities where the classical fluid has one: the curl of the velocity, and the wryness $\kappa_{\imath\jmath}=\frac{\partial\chi_{\mathrm{mic},\jmath}}{\partial R_\imath}-\frac{\partial\chi_{\mathrm{mic},\imath}}{\partial R_\jmath}$ with $\chi_{\mathrm{mic},\imath}$ the triad's infinitesimal rotation vector — a medium whose triad is constant is a classical fluid, one whose triad varies has a second vorticity the velocity knows nothing about. Its stress is not symmetric, and the antisymmetry is a torque, not a force: with $\mu_{\mathrm{cpl},ij}$ the couple stress and $\tau_i=\varepsilon_{\imath\jmath\ell}\sigma_{j\imath}$ the torque density, the moment balance is $\partial_j\mu_{\mathrm{cpl},ij}=-\tau_i$. With no couple stress the stress is symmetric and the fluid classical; with one, the antisymmetric part is fixed by the couple stress's divergence and is a density of internal angular momentum. The count is seven data — mass density, velocity, orientation triad, $1+3+3=7$ — and eight with the internal energy. The wryness is what a triad contributes and a velocity cannot: a medium can be at rest with non-zero $\kappa_{\imath\jmath}$, as a solid with disclinations or a twisted liquid crystal does, and the macro-vorticity is blind to it.</p>
+<h3 id="4-the-classical-fluid-as-the-constrained-case">4. The classical fluid as the constrained case</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Velocity</th>
+<th>Orientation</th>
+<th>Vorticity rank</th>
+<th>Stress</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Potential flow</td>
+<td>a gradient</td>
+<td>none</td>
+<td>$0$</td>
+<td>symmetric</td>
+</tr>
+<tr>
+<td>Classical rotational fluid</td>
+<td>a Clebsch field</td>
+<td>none</td>
+<td>$2$ in three dimensions</td>
+<td>symmetric</td>
+</tr>
+<tr>
+<td>Cosserat medium</td>
+<td>a Clebsch field or any field</td>
+<td>an independent triad</td>
+<td>$0$, $2$ or $4$</td>
+<td>antisymmetric</td>
+</tr>
+</tbody>
+</table></div>
+<p>The classical fluid is not a different theory but the constrained Cosserat medium: if the microrotation is not independent but carried and rotated by the deformation, the couple stress is determined by the velocity and the medium reduces — the observation of Cosserat and Cosserat, and later Koiter. The reduction takes two independent steps, which the table separates; the middle row is the one the fluid layer carries, since Euler and continuity, the vorticity form, viscosity, the equation of state and the reverse maps are all written for a medium with a velocity and no triad. So a potential flow is not the general case but its lowest member, with the smallest value of every entry in the table.</p>
+<h3 id="5-what-the-criterion-becomes-and-the-invariant">5. What the criterion becomes, and the invariant</h3>
+<p>The first two clauses merge: "the velocity is a gradient" and "the flow is irrotational" are one clause, the general form being a statement about the vorticity's rank. The third clause becomes two, the second being the couple stress's: "every force is a gradient" is about the longitudinal part of the stress, and a medium with orientation departs in the transverse part. The fourth clause is untouched and decides whether the fluid reads a free or an interacting equation: a potential that is a function of the density makes the wave equation nonlinear, one that is not makes it linear. So the criterion generalises towards more structure, not less, and the scalar case is the member with one potential, no triad and a symmetric stress. The conserved quantity of the rank-zero case is the circulation, fixed only by boundary conditions; its general counterpart is the helicity $\mathcal H=\int\vec v\cdot\vec\omega_{\mathrm{vrt}}\,\mathrm{d}V$, conserved for a barotropic inviscid flow and not for a general one; for a medium with orientation the invariant is built from spin and vorticity together. The change from a topological invariant to a differential one is the right expectation and not a loss.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim any given flow reaches the rank-four row: the condition is the acceleration's alignment with the vorticity, the test is written down, and no solution of a field equation is examined. It does not claim a potential flow is the only fluid satisfying the four-item criterion: the Gross–Pitaevskii fluid also does, being irrotational, and the fourth clause distinguishes them. It does not claim the spinning fluid's helicity is the axial charge: that identification is quoted from the literature and not derived. It does not claim a particular Cosserat constitutive law is right for a given medium: the kinematics is fixed and the closure is open. It does not claim the rank-four case occurs in a Galilean fluid: every two-form in three dimensions is simple. It does not claim the orientation medium is more than kinematics and stress: identifying it with a Weyssenhoff–Raabe spin fluid is an identification of kinematics and stress, and a constitutive law would be a further statement.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A rotational velocity still has a potential representation, but the Clebsch form costs three functions and its vorticity is the wedge of the pair.</li>
+<li>Two-forms are classified by rank $0$, $2$ or $4$, tested by $\vec E_{\mathrm{vrt}}\cdot\vec B_{\mathrm{vrt}}$, and a Galilean fluid can only reach ranks zero and two.</li>
+<li>A Cosserat medium carries an independent triad, giving it a second vorticity, a couple stress and seven data at a point.</li>
+<li>The classical fluid is the constrained Cosserat medium whose triad is tied to the velocity gradient, so potential flow is the lowest member of a hierarchy.</li>
+<li>The criterion generalises towards more structure, and the circulation's general counterpart is the helicity, conserved only for barotropic inviscid flow.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Clebsch potentials cost three functions and carry all the vorticity in a wedge, the vorticity's rank classifies what a flow can be, and the classical fluid is the constrained case of an orientation-carrying medium with a second vorticity and an antisymmetric stress.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The four-form check details; the acceleration/vorticity rank argument in full; the relativistic spin-fluid discussion; the notation table and further reading; the summary's restatement.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the Clebsch representation and its vorticity identity; both tables with all rows; the rank test and the three-dimensional remark; the Cosserat kinematics, moment balance and count; the criterion's rewriting; the helicity; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

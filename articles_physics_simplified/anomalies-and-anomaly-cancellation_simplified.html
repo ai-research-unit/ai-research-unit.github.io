@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anomalies and Anomaly Cancellation: Four Conditions Become None (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. An anomaly is a classical symmetry that quantisation destroys — exactly, at one loop, and unrenormalised — and in this framework the axial…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="anomalies-and-anomaly-cancellation-four-conditions-become-none-simplified"><strong>Anomalies and Anomaly Cancellation: Four Conditions Become None (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/anomalies-and-anomaly-cancellation.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> An anomaly is a classical symmetry that quantisation destroys — exactly, at one loop, and unrenormalised — and in this framework the axial anomaly's density is $-\frac{e^2}{2\pi^2}I_2$, a multiple of the field invariant $\vec E\cdot\vec B$, while the framework's own $\mathrm{U}(1)$ and $\mathrm{SU}(2)$ are anomaly-free identically, so the Standard Model's four cancellation conditions are transcribed and satisfied rather than derived.</p>
+<p><strong>Symbols:</strong> $\tilde{\Xi}$ the state, an element of $\mathbb{B}$; $\nu_m=\frac{mc}{h}$ the mass wave number; $\mathsf{V}_{\mathrm{vol}}$ the chirality (volume-element) basis operator, equal to $-iR_{\vec e_z}$ and to $i$ times the fifth basis operator; $\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ the Dirac adjoint, a pairing and not a basis operator; $j_{5\imath}$ the axial current; $F_{\imath\jmath}$ the field strength with $F_{r'_ti}=E_i$, $F_{ij}=\epsilon_{\imath\jmath\ell}B_\imath$; $I_2=\vec E\cdot\vec B$; $Y$ the hypercharge; $T_a$ the symmetry generators; $\varkappa$ the central charge.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-anomalies-and-they-are-different-in-kind">1. Two anomalies, and they are different in kind</h3>
+<p>The axial (Adler–Bell–Jackiw) anomaly breaks a <em>global</em> symmetry the classical theory has, and it is physical: it makes the neutral pion decay to two photons and makes the axial $\mathrm{U}(1)$ of quantum chromodynamics not a symmetry of the quantum theory. The gauge anomaly threatens a <em>local</em> symmetry: if the triangle with three currents does not vanish, the current is not conserved, longitudinal modes do not decouple, and unitarity and renormalisability fail — so a chiral connection theory is consistent only if the anomaly cancels.</p>
+<h3 id="2-the-density-is-built-from-one-basis-operator-and-it-is-a-pseudoscalar-total-derivative">2. The density is built from one basis operator, and it is a pseudoscalar total derivative</h3>
+<p>The axial current carries the basis operator, $j_{5\imath}=\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}(e_\imath\tilde{\Xi}\vec e_z\vec e_{\mathrm{spt}(\imath)})$, the $i$ of the frame operator and the $-i$ of the chirality operator reducing by $i(-i)=+1$ and the right multipliers composing in the order they act. The divergence is</p>
+<p>$$
+\langle\tilde{\nabla}_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=2m\,\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}(\tilde{\Xi}\vec e_z)-\frac{e^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
+$$</p>
+<p>the first term the classical explicit breaking by the mass, the second the anomaly, present even at $m=0$, with the standard Adler–Bell–Jackiw coefficient.</p>
+<p>With $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=8\vec E\cdot\vec B$ the anomaly term is $-\frac{e^2}{2\pi^2}\vec E\cdot\vec B$, that is $\mathcal{A}(x)=-\frac{e^2}{2\pi^2}I_2$. The sign is a notation matter: the series writes the symbol all-low with $\epsilon_{0123}=+1$ and raises no index, so its boxed minus with lower indices is the textbook plus with upper indices; the magnitude, the parity and the proportionality do not depend on the notation.</p>
+<p>Three structural facts: the density is a <em>pseudoscalar</em>, parity-odd like $I_2$, which is why it can sit on the right of the divergence of an axial parity-odd current; it is a <em>total derivative</em> in the abelian case, $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=2\langle\tilde{\nabla}_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_\natural$ with $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_\jmath F_{\rho\sigma}$, which is why it is not renormalised and is fixed by topology; and the axial rotation is generated by the basis operator itself, $\tilde{\Xi}\mapsto e^{i\theta_{\mathrm{axr}}\mathsf{V}_{\mathrm{vol}}}\tilde{\Xi}$.</p>
+<p>Why it is exact: the Adler–Bardeen theorem gives the one-loop coefficient, and the integrated anomaly is the index of the Dirac operator, an integer topological invariant that a continuous deformation cannot change. Concretely $\int d^4r\,\langle\tilde{\nabla}_\Phi,\tilde J_{\Phi,5}\rangle_\natural=2\,\mathrm{ind}(D)$ with $\mathrm{ind}(D)=n_R-n_L$, and the axial charge follows the Chern–Simons charge, $\delta Q_5=-\frac{e^2}{8\pi^2}\delta N_{\mathrm{CS}}$.</p>
+<h3 id="3-the-triangle-coefficient-and-the-frameworks-two-factors-vanish-identically">3. The triangle coefficient, and the framework's two factors vanish identically</h3>
+<p>The coefficient of the triangle for generators $T_a$ on a left-handed Weyl fermion in $R$ is the symmetrised trace $A_{abc}(R)=\mathrm{Tr}_R[T_a\{T_b,T_c\}]$, and the consistency condition is $\sum_{\text{L}}A_{abc}-\sum_{\text{R}}A_{abc}=0$; for an abelian factor this is $\sum Y^3=0$ with the right-handed sign.</p>
+<p>The $\mathrm{SU}(2)$ factor vanishes identically, because there is no cubic Casimir. The same vanishing without a trace: on the generators themselves $\mathrm{Sc}(\vec e_a\vec e_b\vec e_c)=-\varepsilon_{abc}$, totally antisymmetric, and a totally antisymmetric symbol summed over all six permutations gives zero — a statement about the algebra and not about a module. Or with $\{T_b,T_c\}=\tfrac12\delta_{bc}\mathrm{I}$, $T_a\{T_b,T_c\}=\tfrac12\delta_{bc}T_a$ and $\mathrm{Tr}_RT_a=0$ because $T_a$ lies in the derived algebra; no array enters. The same holds for every $SU(2)$ representation — each is real or pseudoreal, the cubic invariant does not exist — verified on spins $\tfrac12$, $1$, $\tfrac32$ and $2$.</p>
+<p>The abelian factor: the central phase acts as a scalar, multiplying every coefficient of a state by the same factor, so the left and right spectra of the charge coincide and $\sum_{\text{L}}\varkappa^3-\sum_{\text{R}}\varkappa^3=0$ identically, for every state and every charge. This is the algebraic statement that the framework's abelian factor is <em>vector-like</em> — and the reason it cannot be weak hypercharge, which is chiral.</p>
+<h3 id="4-the-standard-models-four-conditions-verified-exactly">4. The Standard Model's four conditions, verified exactly</h3>
+<p>For $SU(3)_c\times SU(2)_L\times\mathrm{U}(1)_Y$ the vanishing of the triangle coefficients gives four independent conditions on one generation, read left-handed minus right-handed: $\sum Y=0$ (gravitational/$\mathrm{U}(1)_Y$), $\sum Y^3=0$ ($\mathrm{U}(1)_Y^3$), $\sum_{\text{doublets}}Y=0$ ($SU(2)_L^2\mathrm{U}(1)_Y$) and $\sum_{\text{triplet}}Y=0$ ($SU(3)_c^2\mathrm{U}(1)_Y$); the remaining conditions vanish identically rather than by adjustment.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>$SU(3)_c$</th>
+<th>$SU(2)_L$</th>
+<th>$Y$</th>
+<th>chirality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Q_L=(u_L,d_L)$</td>
+<td>$3$</td>
+<td>$2$</td>
+<td>$1/6$</td>
+<td>L</td>
+</tr>
+<tr>
+<td>$u_R$</td>
+<td>$3$</td>
+<td>$1$</td>
+<td>$2/3$</td>
+<td>R</td>
+</tr>
+<tr>
+<td>$d_R$</td>
+<td>$3$</td>
+<td>$1$</td>
+<td>$-1/3$</td>
+<td>R</td>
+</tr>
+<tr>
+<td>$L_L=(\xi_{\mathrm{neu},L},e_L)$</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$-1/2$</td>
+<td>L</td>
+</tr>
+<tr>
+<td>$e_R$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$-1$</td>
+<td>R</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each condition was computed exactly in rational arithmetic and each returns $0$. The arithmetic is instructive in one respect: the cubic sum does not vanish separately for left and right — for the left-handed content it is $-2/9$ and for the right-handed content also $-2/9$ — so the cancellation is a genuine left–right conspiracy and not a per-chirality accident.</p>
+<p>What the conditions constrain and what they do not: they constrain the hypercharges, the triplet assignments and the weak representations, but they do not fix the values uniquely, since four homogeneous equations have a family of solutions. They say nothing about the number of generations. A sterile right-handed neutrino with $Y=0$ and no other charge contributes zero to all four sums, so cancellation gives no information about sterile fermions.</p>
+<h3 id="5-the-frameworks-own-structure-passes-automatically-and-that-is-both-a-strength-and-a-limit">5. The framework's own structure passes automatically, and that is both a strength and a limit</h3>
+<p>The biquaternion framework's own connections pass the anomaly consistency test automatically: the centre is vector-like and the $\mathrm{SU}(2)$ inside $\mathbb{B}_\Phi$ has no cubic Casimir, and the sign rule makes the latter statement independent of the fermion content. An anomaly is a failure mode the framework does not have.</p>
+<p>What the framework also does not have is a <em>chiral</em> symmetry group — a factor assigning independent charges to the two chiral parts of a state — so it cannot derive the Standard Model's chiral spectrum from which the conditions are read; it transcribes the conditions and hosts their solution but does not select it. There is also a second, discrete consistency condition: Witten's global $SU(2)$ anomaly makes an $SU(2)$ theory with an odd number of Weyl doublets inconsistent, because the fermion determinant changes sign under a large local transformation.</p>
+<p>The 't Hooft vertex, stated and not developed: for $N_f$ massless flavours one instanton generates the $2N_f$-fermion determinant $\mathcal{L}_{\text{'t Hooft}}\propto\det_{f,f'}(\tilde{\Xi}_{fL}^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}_{f'R})+\text{h.c.}$, which breaks the axial $\mathrm{U}(1)_A$ and leaves $SU(N_f)_L\times SU(N_f)_R$ intact; the full resolution involves the $\theta_{\mathrm{vac}}$ parameter and — if it is a symmetry — the axion, neither of which is treated here.</p>
+<p>The two traces and the one that is not involved: every coefficient in the article is a product of the spinor trace, over the four complex dimensions, which supplies $\epsilon_{\imath\jmath\rho\sigma}$, and the symmetry trace over the representation. The chirality-weighted trace is a difference, and $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$ is the identity that keeps it free of an identity term, so the anomaly is a total derivative rather than a shift of the vacuum energy. The framework's state pairing $2\,\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$, the pairing of the Hermitian sector $\mathbb{B}_\Psi$, is not the object the anomaly uses.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>An anomaly is a classical symmetry lost to quantisation, exactly and at one loop, and the two kinds are the axial anomaly that breaks a global symmetry physically and the gauge anomaly that would make a chiral connection theory inconsistent.</li>
+<li>The axial divergence carries the classical mass term plus the anomaly term $-\frac{e^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, which contracts to $-\frac{e^2}{2\pi^2}I_2$ — a parity-odd total derivative, hence unrenormalised and topological, with the integrated form twice the Dirac index.</li>
+<li>The triangle coefficient is $\mathrm{Tr}_R[T_a\{T_b,T_c\}]$; it vanishes identically for $SU(2)$ because $\mathrm{Sc}(\vec e_a\vec e_b\vec e_c)=-\varepsilon_{abc}$ is totally antisymmetric, and for the central $\mathrm{U}(1)$ because that phase is vector-like.</li>
+<li>The Standard Model's four conditions — $\sum Y$, $\sum Y^3$, the doublet sum and the triplet sum — are transcribed and each verified to return $0$ in exact rational arithmetic, with the cubic sums equal at $-2/9$ on each chirality so the cancellation is a genuine conspiracy.</li>
+<li>The framework's own factors are therefore anomaly-free automatically, but it has no chiral symmetry group to derive the spectrum from, and the conditions do not fix the hypercharges uniquely, say nothing about the number of generations, and give no information about sterile fermions.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The anomaly is the one-loop, exact and topological failure of a classical symmetry, whose density in this framework is $-\frac{e^2}{2\pi^2}I_2$ built from the chirality basis operator, and while the framework's own vector-like centre and cubic-Casimir-free $SU(2)$ pass the consistency test identically, the Standard Model's four cancellation conditions are transcribed and verified rather than derived.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's framing and list of established, transcribed and gap items, the notation preamble on cited objects, the field-strength component discussion, the non-abelian consistency problem and the covariant-versus-conserved obstruction in full, anomaly matching beyond one sentence, the legacy Pauli–gamma section, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the distinction between the two anomaly kinds with the pion decay and unitarity consequences; the axial current with the $i(-i)$ reduction and multiplier order; the boxed divergence; the $8\vec E\cdot\vec B$ contraction and the density $-\frac{e^2}{2\pi^2}I_2$; the sign and notation remark; the three structural facts with the Chern–Simons current; Adler–Bardeen and the index with $\mathrm{ind}(D)=n_R-n_L$ and $\delta Q_5=-\frac{e^2}{8\pi^2}\delta N_{\mathrm{CS}}$; the triangle coefficient and condition; both proofs of the $SU(2)$ vanishing with the four verified spins; the vector-like abelian argument; the full spectrum table and the four conditions each returning $0$; the $-2/9$ remark; the "does not fix uniquely", generation and sterile-fermion statements; the framework's automatic passing; the Witten global anomaly; the 't Hooft vertex with its flavour determinant; and the two-trace structure with $\mathrm{tr}(\mathsf{V}_{\mathrm{vol}})=0$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

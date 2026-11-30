@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac Oscillator in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Dirac oscillator is obtained by the non-minimal substitution, which is a shift of the odd part of the gradient and nothing else; in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dirac-oscillator-in-biquaternionic-form-simplified"><strong>The Dirac Oscillator in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-dirac-oscillator-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Dirac oscillator is obtained by the non-minimal substitution $\vec p\to\vec p-im\omega\beta\vec r$, which is a shift of the odd part of the gradient and nothing else; in the biquaternion algebra the coupled pair squares to the exact operator identity $\mathcal Q_+\mathcal Q_-=\vec p^{2}+m^{2}\omega^{2}\vec r^{2}-3\frac{h}{2\pi}m\omega-2m\omega\sum_\imath L_{\mathrm{orb},k}i\vec e_\imath$, whose spectrum is the two-branch Dirac-oscillator spectrum with a gap $E^{2}\ge m^{2}c^{4}$ at every frequency.</p>
+<p><strong>Symbols:</strong> $\mathbb B$ the biquaternion algebra with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_\imath^{2}=-e_t$; $\tilde\nabla_\Phi$ the corpus gradient with conjugate $(\tilde\nabla_\Phi)^{\natural}$ and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\frac{\partial^{2}}{\partial R_t^{2}}+\Delta_\Phi$; $\vec\nabla_\Phi$ its spatial part; $\vec p$ the momentum with $p_\imath=-i\frac{h}{2\pi}\partial/\partial R_\imath$; $m$ the mass, $\omega$ the oscillator frequency (a real scalar), $c$ the speed of light, $h$ the action quantum, $f_{\mathrm{frq}}=\frac{\omega}{2\pi}$, $\nu_m=\frac{mc}{h}$; $\beta:\tilde\Xi\mapsto i\tilde\Xi\vec e_x$ the frame action, $\omega=-\vec e_z$ the pseudoscalar; $\tilde\Xi_\pm$ the two frame parts; $\mathcal Q_\pm$ the first-order actions; $E$ the energy, $N=2n_r+l$ the oscillator number, $n_r$ the radial number, $l$ the orbital number, $s_{\mathrm{tot}}$ the total; $L_{\mathrm{orb},k}$ the orbital angular momentum, $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_\imath$ the spin element, $S=\sum_\imath L_{\mathrm{orb},k}i\vec e_\imath$, $\mathcal S=\frac{2\pi S}{h}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-substitution-is-a-shift-of-the-odd-part">1. The substitution is a shift of the odd part</h3>
+<p>Minimal coupling adds a vector potential through $\sum_\imath\alpha_\imath A_\imath$; this substitution instead adds a term linear in position, and it multiplies the position by $\beta$ — $\vec p\to\vec p-im\omega\beta\vec r$, not $-im\omega\vec r$ — so that because $\beta$ anticommutes with every $\alpha_\imath$, the product $\beta\alpha_\imath$ is a fixed right multiplication and the term is a shift whose position acts first. The coefficient is imaginary and the term Hermitian: $c\sum_\imath\alpha_\imath(-im\omega\beta Q_\imath)\tilde\Xi=-cm\omega\sum_\imath\vec e_\imath(Q_\imath\tilde\Xi)\vec e_y$, where the coefficient is real and $Q\mapsto\vec e_\imath Q\vec e_y$ is Hermitian since the adjoint of $Q\mapsto aQb$ is $Q\mapsto a^{*}Qb^{*}$. It is linear in the position, so it grows without bound: the spectrum is discrete and the model is a relativistic confinement model. In gradient form $\vec p-im\omega\beta\vec r=-i\frac{h}{2\pi}(\vec\nabla_\Phi+\frac{\omega2\pi\nu_m}{c}\beta\vec r)$, so the shift is of the spatial part of the gradient and of nothing else, carrying $\beta$ as a right action. The source's one-field equation is two equations in the algebra, because the operator that multiplies the mass is the frame action: $(E-mc^{2})\tilde\Xi_+=i\frac{h}{2\pi}c(\vec\nabla_+\tilde\Xi_-)\omega$ and $(E+mc^{2})\tilde\Xi_-=i\frac{h}{2\pi}c(\vec\nabla_-\tilde\Xi_+)\omega$, with $\omega=-\vec e_z$ the pseudoscalar, $\omega^{2}=-e_t$, an element and not the central $i$. Each right-hand side is the shifted gradient followed by one fixed right factor $\omega$; the position enters the shift and nothing else.</p>
+<h3 id="2-the-frame-split-and-the-coupled-pair">2. The frame split and the coupled pair</h3>
+<p>A state splits in exactly one way under $\beta$: $\tilde\Xi=\tilde\Xi_++\tilde\Xi_-$ with $\tilde\Xi_+=\frac12(\tilde\Xi+i\tilde\Xi\vec e_x)$ and $\tilde\Xi_-=\frac12(\tilde\Xi-i\tilde\Xi\vec e_x)$, the split read on the element and not chosen in a basis. Eliminating the small part gives $\tilde\Xi_-=\frac{ihc}{2\pi E+mc^{2}}(\vec\nabla_-\tilde\Xi_+)\omega$ and the second-order equation $(E^{2}-m^{2}c^{4})\tilde\Xi_+=c^{2}\mathcal Q_+\mathcal Q_-\tilde\Xi_+$ with $\mathcal Q_\pm:i\frac{h}{2\pi}\tilde\Xi\mapsto(\vec\nabla_\mp\tilde\Xi)\omega$. The two first-order actions are adjoints up to sign, $\mathcal Q_+^{\dagger}=-\mathcal Q_-$, since the adjoint of $\vec\nabla_-$ is $-\vec\nabla_+$.</p>
+<h3 id="3-the-square-of-the-coupled-operator">3. The square of the coupled operator</h3>
+<p>The product is computed from the multiplication table of the three spatial units and from $[Q_\imath,p_\imath]=i\frac{h}{2\pi}$, with no matrix identity. The diagonal part sums three commutators to $\vec p^{2}+m^{2}\omega^{2}\vec r^{2}+im\omega\sum_\imath[Q_\imath,p_\imath]=\vec p^{2}+m^{2}\omega^{2}\vec r^{2}-3\frac{h}{2\pi}m\omega$, and the cross part gives $2im\omega\sum_l\epsilon_{j\imath l}L_{\mathrm{orb},l}$, so $Q\mapsto-2m\omega\sum_\imath L_{\mathrm{orb},k}i\vec e_\imath Q$; the identity is $\mathcal Q_+\mathcal Q_-=\vec p^{2}+m^{2}\omega^{2}\vec r^{2}-3\frac{h}{2\pi}m\omega-2m\omega\sum_\imath L_{\mathrm{orb},k}i\vec e_\imath$. The product is not the d'Alembertian: both factors are pure vectors, each its own negative under the quaternion conjugate, and neither is the conjugate of the other. The two orders differ, $\vec\nabla_+\vec\nabla_-\neq\vec\nabla_-\vec\nabla_+$, in the cross term of $\partial/\partial R_\imath$ with $Q_\imath$. This load-bearing identity was checked by exact differentiation on generic polynomial states of total degree at most three with random complex coefficients. The first two terms are $2mH_{\mathrm{osc}}$ with the spectrum $hf_{\mathrm{frq}}(N+\tfrac32)$ and $N=2n_r+l$, and the constant $-3\frac{h}{2\pi}m\omega$ removes exactly the zero point. The last term: with $(i\vec e_\imath)^{2}=e_t$ one gets $S^{2}=\vec L^{2}-\frac{h}{2\pi}S$, so on a state of orbital number $l$ the operator $S$ takes the two values $+\frac{h}{2\pi}l$ for $s_{\mathrm{tot}}=l+\tfrac12$ and $-\frac{h}{2\pi}(l+1)$ for $s_{\mathrm{tot}}=l-\tfrac12$.</p>
+<h3 id="4-the-spectrum">4. The spectrum</h3>
+<p>$E^{2}=m^{2}c^{4}+2\frac{h}{2\pi}m\omega c^{2}(N-\mathcal S)$, that is $E^{2}=m^{2}c^{4}+4\frac{h}{2\pi}mc^{2}\omega n_r$ on the aligned branch $s_{\mathrm{tot}}=l+\tfrac12$ and $E^{2}=m^{2}c^{4}+2\frac{h}{2\pi}m\omega c^{2}(2n_r+2l+1)$ on the anti-aligned branch $s_{\mathrm{tot}}=l-\tfrac12$. The ground state has $n_r=0$, $l=0$, $s_{\mathrm{tot}}=\tfrac12$ and $E=\pm mc^{2}$; the first excited level stands at $E^{2}=m^{2}c^{4}+4\frac{h}{2\pi}mc^{2}\omega$. The formula was checked by direct diagonalisation in a truncated oscillator basis, energy squared in units of $(hf_{\mathrm{frq}})^{2}$ and truncation $n_x+n_y+n_z\le8$: the distinct values are $1,5,7,9,11,13,15,17,19,23,27,31,35$ — the aligned tower $1+4n_r$ together with the anti-aligned $1+2(2n_r+2l+1)$ restricted to $l\ge1$, with $3$ absent because the anti-aligned branch needs $l\ge1$ and $21,25,29,33$ absent because the aligned states carrying them need more than eight quanta. The aligned branch depends on $n_r$ and not on $l$: for every $l$ with $s_{\mathrm{tot}}=l+\tfrac12$ the state with $n_r=0$ has $E=\pm mc^{2}$, so the ground level is infinitely degenerate and so is every other level of that branch; this follows from the exact identity, the value $+\frac{h}{2\pi}l$ of $S$ cancelling the orbital content of $N$ precisely for the aligned states, and it is the reason the model is called a pseudo-oscillator. The anti-aligned case requires $l\ge1$; at $l=0$ the only state is aligned with $S=0$. The structure agrees with the published two-branch spectra, here obtained directly from the operator identity without a radial decomposition.</p>
+<h3 id="5-the-one-dimensional-case-the-non-relativistic-limit-and-the-gap">5. The one-dimensional case, the non-relativistic limit, and the gap</h3>
+<p>In one dimension, with the single action $\alpha:Q\mapsto\vec e_xQ\vec e_z$ and no second spatial unit to carry a remainder, $\mathcal Q_+\mathcal Q_-=p^{2}+m^{2}\omega^{2}Q^{2}-\frac{h}{2\pi}m\omega$ — the leading minus is not a convention, it is $\vec e_x\vec e_x=-e_t$ — and since $p^{2}+m^{2}\omega^{2}Q^{2}$ has eigenvalues $2\frac{h}{2\pi}m\omega(n+\tfrac12)$ the constant removes the zero point exactly, giving $E^{2}=m^{2}c^{4}+2\frac{h}{2\pi}m\omega c^{2}n$ for $n=0,1,2,\dots$, a single tower with the ground state at $E=\pm mc^{2}$. Non-relativistically $\frac{\mathcal Q_+\mathcal Q_-c}{2mc}=\frac{\vec p^{2}}{2m}+\tfrac12m\omega^{2}\vec r^{2}-\tfrac32hf_{\mathrm{frq}}-\omega S$, so the zero point is removed and a spin–orbit term of order $\omega$ is added with no factor of $1/c^{2}$, with values $-hf_{\mathrm{frq}}l$ and $+hf_{\mathrm{frq}}(l+1)$; this gives $E-mc^{2}\approx hf_{\mathrm{frq}}(N-\mathcal S)$, reproducing the two branches, and treating that spin–orbit term as a small perturbation is not legitimate. In the free theory the spin–orbit coupling is a $1/c^{2}$ correction from eliminating the small part; here it is of order $\omega$ — that is where the relativistic content lives. The identity says the spectrum is gapped for every frequency, $E^{2}\ge m^{2}c^{4}$ for every level at every oscillator frequency, so the positive branch begins at $mc^{2}$ and no level lies strictly inside the gap. The stability is a property of the side and not of the strength: the free mass shell $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, equivalently $\nu_t^{\prime2}=\nu_\Phi^{2}+\nu_m^{2}$ with $\nu_t^{\prime}=\frac{E}{hc}$ and $\nu_\Phi=\frac{p}{h}$, has the temporal coefficient on the left and the spatial part on the right, and the substitution acts on the spatial part only; a step in the mass is the third case and is stable for the same reason, since the mass is the chirality-mixing term and a change of it shifts no frequency.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The non-minimal substitution multiplies position by $\beta$ and by $i$, so it is a Hermitian shift of the odd part of the spatial gradient, linear in position and therefore confining, and it splits the source's one equation into a coupled pair.</li>
+<li>Squaring the coupled operator gives the exact identity $\mathcal Q_+\mathcal Q_-=\vec p^{2}+m^{2}\omega^{2}\vec r^{2}-3\frac{h}{2\pi}m\omega-2m\omega S$, computed from the unit multiplication table and one commutator, and verified on generic polynomial states.</li>
+<li>The spectrum is $E^{2}=m^{2}c^{4}+4\frac{h}{2\pi}mc^{2}\omega n_r$ on the aligned branch and $m^{2}c^{4}+2\frac{h}{2\pi}m\omega c^{2}(2n_r+2l+1)$ on the anti-aligned, with the aligned branch independent of $l$ and the check values $1,5,7,\dots,35$ at truncation eight.</li>
+<li>In one dimension the tower is $E^{2}=m^{2}c^{4}+2\frac{h}{2\pi}m\omega c^{2}n$ with ground state $\pm mc^{2}$, and non-relativistically the spin–orbit term is of order $\omega$ rather than $1/c^{2}$, which is where the relativistic content lives.</li>
+<li>The spectrum is gapped for every frequency, $E^{2}\ge m^{2}c^{4}$, because the substitution acts on the spatial side of the mass shell only.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Dirac oscillator's non-minimal substitution shifts the odd part of the biquaternion gradient by a position-linear Hermitian term, and the exact square of the resulting coupled operator yields the two-branch Dirac-oscillator spectrum with its $l$-independent aligned tower and its gap $E^{2}\ge m^{2}c^{4}$ at every frequency.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions' gradient display and the argument for two mass fields, the derivation of the second-order elimination, the full cross-term algebra, the supersymmetric zero-mode reading, the notation table, the further-reading list and the summary's restatement.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the substitution and its Hermiticity/shift argument with the coupled pair; the exact operator identity with its checks and non-d'Alembertian remark; both spectrum branches with the numerical check values, the degeneracy and the $l\ge1$ restriction; the one-dimensional tower, the non-relativistic spin–orbit order and the gap argument through the mass shell.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

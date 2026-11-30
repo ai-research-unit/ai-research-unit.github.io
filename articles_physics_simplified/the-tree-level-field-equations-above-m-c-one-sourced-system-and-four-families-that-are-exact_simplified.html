@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. With the coupling restored, the tree-level Euler–Lagrange system is three equations — a sourced, nonlinear Yang–Mills equation for the fifteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tree-level-field-equations-above-math0-one-sourced-yangmills-system-one-matrix-wave-equation-and-four-families-that-are-exact-simplified"><strong>The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> With the coupling restored, the tree-level Euler–Lagrange system is three equations — a sourced, nonlinear Yang–Mills equation for the fifteen connections, one covariant matrix wave equation for the sixteen real scalars, and a first-order equation for the fermions whose mass matrix vanishes at the vacuum — and only four families of solution can be written down, because the system is coupled where the force-free case decoupled.</p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}\quad\big|\quad D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}\quad\big|\quad\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-variations-with-the-coupling-in-the-middle-column">1. The three variations, with the coupling in the middle column</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>varied field</th>
+<th>equation</th>
+<th>order</th>
+<th>linear?</th>
+<th>coupled to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_{a,\imath}$</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}$</td>
+<td>$2$</td>
+<td>no — $D$ contains $A$</td>
+<td>$\xi\bar\xi$ and $\Xi$</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>$D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$</td>
+<td>$2$</td>
+<td>no — quartic and covariant</td>
+<td>$\xi\bar\xi$</td>
+</tr>
+<tr>
+<td>$\bar\xi$</td>
+<td>$\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0$</td>
+<td>$1$</td>
+<td>in $\xi$, given $A$ and $\Xi$</td>
+<td>$A$ and $\Xi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Against the force-free table, where the first row reads <em>yes</em> and the last column reads <em>nothing</em>, here the connection is sourced and therefore nonlinear, and the equation it obeys is the one the fluid chart calls the Euler equation. The two covariant derivatives are the two ways the connection acts, both carrying the single coupling:</p>
+<p>$$
+D_{\imath}\Xi=\partial_{\imath}\Xi-ig_4\sum_aA_{a,\imath}[t_a,\Xi],\qquad D_{\imath}\xi_f=\partial_{\imath}\xi_f-ig_4\sum_aA_{a,\imath}\bigl(t_a\otimes\mathbb{1}_2\bigr)\xi_f,
+$$</p>
+<p>the scalar in the adjoint and the fermion in the fundamental times a blind copy index, so the commutator and the matrix are two representations and not two conventions.</p>
+<h3 id="2-the-connection-equation-sourced-nonlinear-and-fifteen-at-once">2. The connection equation: sourced, nonlinear and fifteen at once</h3>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath},\qquad j_{a,\jmath}=\sum_f\bar\xi_f\gamma_{\jmath}t_a\xi_f+2i\operatorname{tr}\bigl((D_{\jmath}\Xi)[t_a,\Xi]\bigr).
+$$</p>
+<p>The first piece is the fermion's and the second the scalar's, and they are not of the same kind: the fermion bilinear is a number per label, while the scalar piece is bilinear in $\Xi$ and carries a derivative, so it is the current of a field that is itself charged — and that second piece is the fluid chart's centrifugal current, a flow of a stratified condensate carrying charge in its internal rotation.</p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=-g_4\sum_{\imath}\varepsilon_{\imath}f_{abc}A_{b,\imath}F_{c,\imath\jmath}+g_4j_{a,\jmath}.
+$$</p>
+<p>The middle term is the transport and it is the reason no superposition holds: a sum of two solutions fails because the transport is quadratic in the fields, and a theory whose vorticity is transported by its own potential has no linear sector outside $g_4=0$. The temporal component is the Gauss law, fifteen times, with no second time derivative of $A_{a,t}$, so it constrains the canonical data — fifteen first-class constraints, each generating one gauge transformation and removing one canonical pair, leaving $2$ polarisations per label and $30$ in all. And the divergence of the equation is continuity: contracting with $D$ kills the left side identically, because a matrix commutes with itself, leaving $\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{a,\imath}=0$ on shell — so continuity is not an independent equation here either, and its ordinary version fails by the same commutator the vorticity's transport fails by.</p>
+<p>None of this survives at $g_4=0$, and the first check is that it becomes the force-free article exactly: the source goes, the transport goes, $D\to\partial$, and the fifteen become one prototype repeated — the equation does not degenerate, it decouples.</p>
+<h3 id="3-the-scalar-equation-the-covariant-matrix-wave-equation">3. The scalar equation: the covariant matrix wave equation</h3>
+<p>$$
+D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y},\qquad \nabla_{\Xi}V=2\mu_{\Xi}\Xi+2\mu_s\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1}+(\text{four quartic gradients}),
+$$</p>
+<p>with $\mathcal{Y}$ the variation of the Yukawa rows, a bilinear in $\xi$ and therefore a source and not a coefficient. The covariant d'Alembertian is where the coupling re-enters:</p>
+<p>$$
+D^2\Xi=\partial^2\Xi-2ig_4\sum_{\imath}\varepsilon_{\imath}\bigl[A_{\imath},\partial_{\imath}\Xi\bigr]-ig_4\sum_{\imath}\varepsilon_{\imath}\bigl[\partial_{\imath}A_{\imath},\Xi\bigr]-g_4^2\sum_{\imath}\varepsilon_{\imath}\bigl[A_{\imath},[A_{\imath},\Xi]\bigr],
+$$</p>
+<p>and the last term is a mass-like contribution with the connection's amplitude in place of a mass, which the fluid chart reads as the centrifugal drive of the frame's rotation — so the scalar's mass is not only the potential's: in a background connection the effective curvature is shifted by the $g_4^2$ of the flow.</p>
+<p>Linearising about the vacuum gives the spectrum: with $\Xi=\Xi_0+\frac{c}{\sqrt8}\mathbb{1}$, $\partial^2\Xi_0+\mu_{\Xi}\Xi_0=0$ for the fifteen traceless modes at $\mu_{\Xi}$, and $\partial^2c+(\mu_{\Xi}+4\mu_s)c=0$ for the trace mode. The trace direction is the one place the scalar equation is exactly the force-free equation, because a connection cannot act on the identity: on $\Xi=c\,\mathbb{1}$ every commutator with $A$ vanishes, and the quartic coefficient is $\Lambda_4=\lambda_1+4\lambda_2+16\lambda_3+64\lambda_4$, the four monomials evaluating to $4c^4$, $16c^4$, $64c^4$, $256c^4$, all divided by $4c^4$. The general solution is not available in closed form, and the obstruction is the force-free one plus one: the quartics couple the trace to the traceless part, the covariant terms couple $\Xi$ to $A$, and there is no superposition and no Fourier basis that diagonalises the system.</p>
+<h3 id="4-the-fermion-equation-a-mass-matrix-that-vanishes-at-the-vacuum">4. The fermion equation: a mass matrix that vanishes at the vacuum</h3>
+<p>$$
+\mathbb{M}(\Xi)=y\,\Xi_0+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0 .
+$$</p>
+<p>The mass matrix splits as $\Xi$ does, one term on the traceless block and one on the trace, which is why there are two Yukawa matrices and eight numbers; at the vacuum $\mathbb{M}(0)=0$, since every term is linear in $\Xi$, so the equation is the free prototype sixteen times. In a constant background the matrix can be diagonalised and its eigenvalues are the masses: $\Xi_0$ acts on the quartet index, so its four eigenvalues supply four masses, and $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which — at $\bar\Xi=0$ all four vanish and all sixteen fields are massless. Squaring the equation is legitimate only where the background is constant: with $\Xi$ varying, $\mathbb{M}(\Xi)$ does not commute with $D\!\!\!/\,$, so the square produces $D\!\!\!/\,\mathbb{M}$ terms that are not a mass — which is why the corpus never quotes a position-dependent fermion mass. And the covariant derivative is where the coupling reaches the fermions, the same $g_4$ as in the other two equations, so the three equations carry one parameter between them.</p>
+<h3 id="5-the-four-families-and-which-are-exact">5. The four families, and which are exact</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>family</th>
+<th>exact for the whole system?</th>
+<th>what it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$ alone, $\Xi=\xi=0$</td>
+<td>yes, but not closed-form</td>
+<td>the sourceless Yang–Mills equation is nonlinear</td>
+</tr>
+<tr>
+<td>$\Xi$ alone, $A=\xi=0$</td>
+<td>yes</td>
+<td>the connection is trivial</td>
+</tr>
+<tr>
+<td>$\xi$ alone, $A=\Xi=0$</td>
+<td>yes</td>
+<td>the source is free</td>
+</tr>
+<tr>
+<td>$\xi$ in a fixed $\Xi$</td>
+<td>no — back-reaction omitted</td>
+<td>the bilinear source in both equations</td>
+</tr>
+<tr>
+<td>coupled</td>
+<td>not in closed form</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gauge sector alone means $\Xi=0$, $\xi=0$ and $A$ solving $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0$ — pure gauge, or an instanton, or a superposition of well-separated ones — exact for the whole system but exact and not closed-form. The scalar sector alone takes $A=0$, $\xi=0$ and $\partial^2\Xi+\tfrac12\nabla V=0$, the force-free scalar problem verbatim. The fermions alone take $A=0$, $\Xi=0$, leaving $i\partial\!\!\!/\,\xi=0$, sixteen massless Weyl fields with no interaction because $\Xi=0$ kills the Yukawa vertex. The mixed family is exact for that background and not a solution of the coupled system, because $\xi\ne0$ puts the bilinear $\mathcal{Y}$ into the scalar equation and $j$ into the connection equation. The sharpest statement of what the coupling costs: the force-free family <em>connections at any amplitude with everything else at the vacuum</em> exists here too, but the connection's equation inside it is nonlinear, so "any amplitude" becomes "any solution of a nonlinear equation" — a difference in what is known and not in what is true.</p>
+<h3 id="6-what-changes-when-the-coupling-returns">6. What changes when the coupling returns</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>at $g_4=0$</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the connection's equation</td>
+<td>sourceless, linear, decoupled</td>
+<td>sourced, nonlinear, coupled</td>
+</tr>
+<tr>
+<td>the fifteen labels</td>
+<td>exactly degenerate</td>
+<td>split by the source's orientation</td>
+</tr>
+<tr>
+<td>superposition</td>
+<td>exact at any amplitude</td>
+<td>false, from the transport term</td>
+</tr>
+<tr>
+<td>the scalar's covariant d'Alembertian</td>
+<td>ordinary</td>
+<td>three extra terms, one of them mass-like</td>
+</tr>
+<tr>
+<td>the fermion's mass matrix</td>
+<td>zero at the vacuum</td>
+<td>zero at the vacuum — unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is unchanged and worth saying: the Yukawa mass needs a nonzero $\Xi$ to multiply, and the coupling does not supply one — so the phase is asymptotically free in the gauge sector and massless in the fermion sector at once, which is the tree-level content of the corner's "nothing is eaten".</p>
+<p>The strongest objection — that a system with no closed-form solution and no small parameter has no content beyond its definitions — is answered by the four families and the two exact reductions: the trace direction, the constant-background fermion spectrum, the gauge sector's known solutions and the linearised spectrum about the vacuum. That is a solution space described by its islands rather than by its general element, and the islands are exact.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>With the coupling restored the connection's equation is sourced by a fermion bilinear and a derivative-carrying scalar current, so it is nonlinear, its fifteen labels are coupled through a transport term, and superposition fails.</li>
+<li>Its temporal component is fifteen first-class Gauss constraints giving thirty polarisations, and its divergence is the covariant continuity that holds only on shell.</li>
+<li>The scalar obeys one covariant matrix equation whose d'Alembertian adds three terms, the last mass-like, while its trace direction reduces exactly to the force-free equation with $\Lambda_4=\lambda_1+4\lambda_2+16\lambda_3+64\lambda_4$.</li>
+<li>The fermion mass matrix is linear in $\Xi$ and vanishes at the vacuum, giving sixteen massless fields, with masses read from its eigenvalues only in a constant background.</li>
+<li>Four families are exact — gauge alone, scalar alone, fermions alone, and fermions in a fixed background — and the coupled system is described by those islands rather than by a general element.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Restoring the coupling sources the Yang–Mills equation and couples all three equations through one parameter, leaving four exact families and a solution space known by its islands.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the component-count check.</li>
+</ul>
+<p>Kept: the three-equation box; the variation table; both covariant derivatives; the current with both pieces; the ordinary-derivative form and the transport argument; the Gauss-law count of thirty; the on-shell continuity; the decoupling remark; the scalar equation with $\mathcal{Y}$; the four-term $D^2$; the linearised spectrum; the trace reduction with $\Lambda_4$ and $1,4,16,64$; the obstruction; the mass matrix and its four eigenvalues; the squaring condition; the one-parameter remark; the five-row family table with its reasoning; the six-row change table; the asymptotic-freedom remark; and the objection with the islands reply.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

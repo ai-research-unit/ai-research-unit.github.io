@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two-Sided Derivative and the Star Eigenvalue (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Because the rotor acts on the material sector by conjugation,, a covariant derivative must compensate on both sides,; and since the star acts on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-sided-derivative-and-the-star-eigenvalue-simplified"><strong>The Two-Sided Derivative and the Star Eigenvalue (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-two-sided-derivative-and-the-star-eigenvalue.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Because the rotor acts on the material sector by conjugation, $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$, a covariant derivative must compensate on both sides, $D_\imath\tilde Q=\partial_\imath\tilde Q+\vec\Gamma_\imath\tilde Q+\tilde Q\vec\Gamma_\imath^{*}$; and since the star acts on the six-dimensional scalar-free subspace with eigenvalues $-1$ on rotations and $+1$ on boosts, that two-sided derivative is exactly a commutator on the rotation half plus an anticommutator on the boost half.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ the biquaternion algebra with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$ ($\vec e_\imath^{2}=-e_t$), $\mathrm{Sc}$ the scalar part, $^{*}$ the star (quaternion conjugation, negating the vector and conjugating the coefficient), $^{\natural}$ the other conjugation used for norms; $\mathrm{SL}(2,\mathbb C)_{\mathbb R}=\{\vec G:\mathrm{Sc}(\vec G)=0\}$ the six-real-dimensional scalar-free subspace, with rotations $\vec e_\imath$ and boosts $i\vec e_\imath$; $\tilde U$ a unit-norm rotor, $\tilde Q$ a material element with coordinates $(q'_t,q_x,q_y,q_z)$, $\partial_\imath$ a partial derivative, $\vec\Gamma_\imath=\vec\omega_\imath+\vec\beta_\imath$ the connection with rotation part $\vec\omega_\imath$ and boost part $\vec\beta_\imath$, $D_\imath$ the covariant derivative; $\xi_{\mathrm{pot}}$ a rotation angle, $\theta$ a rapidity, $\vec u$ a unit spatial vector; $g_{\jmath\rho}$ the Gram metric, $\vec F_{\imath\jmath}$ the curvature two-form.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-lie-algebra-of-the-frame-and-the-action-that-forces-the-shape">1. The Lie algebra of the frame, and the action that forces the shape</h3>
+<p>The frame's local freedom is a copy of $SL(2,\mathbb C)$ at each point, with Lie algebra the scalar-free subspace $\{\vec G:\mathrm{Sc}(\vec G)=0\}$ spanned by $\vec e_x,\vec e_y,\vec e_z$ (rotation generators, anti-Hermitian, closing on $\mathfrak{su}(2)$) and $i\vec e_x,i\vec e_y,i\vec e_z$ (boost generators, Hermitian); it is closed under multiplication modulo the scalar, and every element of it is invertible. The counting: six real generator dimensions times four coordinate directions gives twenty-four real connection components, which is twelve complex — the spin coefficients. To first order $\tilde U=e_t+\epsilon\vec G$ gives $(e_t+\epsilon\vec G)\tilde Q(e_t+\epsilon\vec G^{*})=\tilde Q+\epsilon(\vec G\tilde Q+\tilde Q\vec G^{*})$, so the infinitesimal generator is $\vec G\tilde Q+\tilde Q\vec G^{*}$ — two products, which a connection must subtract on both sides. The separating test: for the boost $\vec G=i\vec e_x$ and $\tilde Q=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, $\vec G\tilde Q+\tilde Q\vec G^{*}=(-2q_x)ie_t+(-2q'_t)\vec e_x$, i.e. $\delta q'_t=-2q_x$ and $\delta q_x=-2q'_t$, the standard infinitesimal boost with both coordinates moving. The two is not decoration: it is the factor by which a bivector acts twice on a vector, once through each of its two vector factors.</p>
+<h3 id="2-the-star-eigenvalue-splits-the-connection">2. The star eigenvalue splits the connection</h3>
+<p>Applying the star to the basis gives $\vec e_\imath^{*}=-\vec e_\imath$ and $(i\vec e_\imath)^{*}=+i\vec e_\imath$, because conjugation reverses the sign of $i$ and negates the vector, so the two signs cancel on $i\vec e_\imath$. Hence the scalar-free subspace is a direct sum of two three-dimensional eigenspaces, $\mathrm{SL}(2,\mathbb C)_{\mathbb R}=\mathrm{span}\{\vec e_x,\vec e_y,\vec e_z\}_{\sigma=-1}\oplus\mathrm{span}\{i\vec e_x,i\vec e_y,i\vec e_z\}_{\sigma=+1}$, and every connection value splits as $\vec\Gamma_\imath=\vec\omega_\imath+\vec\beta_\imath$ with $\vec\omega_\imath^{*}=-\vec\omega_\imath$ and $\vec\beta_\imath^{*}=+\vec\beta_\imath$ — the rotation and boost parts. The eigenvalues are real and the decomposition is canonical, an eigenspace decomposition and not a choice of basis. The identity: for scalar-free $\vec G$ with $\vec G^{*}=\sigma\vec G$, $\sigma=\pm1$, $\vec G\tilde Q+\tilde Q\vec G^{*}=\vec G\tilde Q+\sigma\tilde Q\vec G$, which is the commutator $[\vec G,\tilde Q]$ for $\sigma=-1$ and the anticommutator $\{\vec G,\tilde Q\}$ for $\sigma=+1$. Component by component, $D_\imath\tilde Q=\partial_\imath\tilde Q+[\vec\omega_\imath,\tilde Q]+\{\vec\beta_\imath,\tilde Q\}$, checked on a hundred random connections and material elements with no residual. The anticommutator is not optional: a commutator-only derivative preserves the scalar part identically, since $\mathrm{Sc}([\vec G,\tilde Q])=0$ for every $\vec G$, but a boost does not preserve it.</p>
+<h3 id="3-the-rotor-level-twin">3. The rotor-level twin</h3>
+<p>A rotation rotor $\tilde U=\cos(\xi_{\mathrm{pot}}/2)e_t+\sin(\xi_{\mathrm{pot}}/2)\vec u$ with unit spatial $\vec u$ satisfies $\tilde U^{*}=\tilde U^{-1}$; a boost rotor $\tilde U=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u$ satisfies $\tilde U^{*}=\tilde U$. These are the rotor-level twin of the eigenvalue split: the compact half satisfies $\tilde U^{*}=\tilde U^{-1}$, the noncompact half satisfies $\tilde U^{*}=\tilde U$, and no element of the group does both except the identity. Consequently an action written with $\tilde U^{-1}$ agrees with rotor conjugation on rotations and disagrees on boosts.</p>
+<h3 id="4-why-the-commutator-prescription-fails-and-what-it-is-right-for">4. Why the commutator prescription fails, and what it is right for</h3>
+<p>The commutator prescription is the covariant derivative of the adjoint action: correct, and the right derivative, for a field transforming in the adjoint representation — a bivector, a connection. The failure on the frame is therefore not an algebraic slip a factor could repair but a representation-theoretic mismatch: the commutator derivative belongs to the adjoint representation and the frame is in the vector representation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Transformation</th>
+<th>Correct derivative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>frame $\tilde E_{\Phi,\imath}$, four-vector</td>
+<td>$\tilde U\tilde E\tilde U^{*}$</td>
+<td>$\partial_\imath\tilde E+\vec\Gamma_\imath\tilde E+\tilde E\vec\Gamma_\imath^{*}$</td>
+</tr>
+<tr>
+<td>bivector, connection</td>
+<td>$\tilde U\tilde Q\tilde U^{-1}$</td>
+<td>$\partial_\imath\tilde Q+[\vec\Gamma_\imath,\tilde Q]$</td>
+</tr>
+<tr>
+<td>rotation-only field</td>
+<td>$\tilde U\tilde Q\tilde U^{-1}$, $\tilde U$ compact</td>
+<td>$\partial_\imath\tilde Q+[\vec\omega_\imath,\tilde Q]$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third line is a special case of the second and is not available for a boost. The one-sided alternative has a defensible core and an indefensible extension: on the rotation subgroup the two-sided and commutator derivatives coincide, because $\tilde U^{*}=\tilde U^{-1}$ for compact $\tilde U$, but a boost is a Lorentz transformation and the frame's covariance group contains it, so requiring covariance under the full local Lorentz group makes the commutator form fail on the boost half. The proposal keeps recurring because the commutator form is shorter, is the standard expression for the adjoint representation, and agrees with the two-sided form on every rotation-only example.</p>
+<h3 id="5-the-logarithmic-derivative-and-where-the-framework-stops">5. The logarithmic derivative, and where the framework stops</h3>
+<p>For a frame built from a rotor field, $\tilde E_{\Phi,\imath}=\tilde U\vec e_\imath\tilde U^{*}$ with $\vec e_0=ie_t$, the candidate connection is the rotor's logarithmic derivative, and it is scalar-free: differentiating $\tilde U^{\natural}\tilde U=e_t$ gives $(\partial_\imath\tilde U^{\natural})\tilde U+\tilde U^{\natural}\partial_\imath\tilde U=0$, so $\vec A=\tilde U^{\natural}\partial_\imath\tilde U$ satisfies $\vec A^{\natural}=-\vec A$ and has zero scalar part. The same holds for $\partial_\imath\tilde U\,\tilde U^{\natural}$, and the two are related by conjugation, so both one-sided logarithmic derivatives live in the six-dimensional Lie subspace, which is exactly what a connection needs; the numerical check along a one-parameter rotation rotor with a finite-difference derivative gave a scalar part at the $10^{-11}$ level, the finite-difference noise floor. But the logarithmic derivative is not a connection for an arbitrary frame, only for a frame that is a pure rotor of the rigid frame. Four statements in sequence: the shape is a consequence of the conjugacy of the action, with no alternative for a four-vector; the values are not determined — $\vec\Gamma_\imath$ is an independent field with six real components per direction, and the algebra supplies the space but does not choose a point of it; metric compatibility, $D_\imath g_{\jmath\rho}=0$, is a condition on the values that forces antisymmetry in the frame's index pair, reducing the sixty-four components of a general connection; and torsion-freedom is a second, separate condition, which the framework has no action to prefer or forbid. The curvature is the ordinary one, $\vec F_{\imath\jmath}=\partial_\imath\vec\Gamma_\jmath-\partial_\jmath\vec\Gamma_\imath+[\vec\Gamma_\imath,\vec\Gamma_\jmath]$, a $\mathbb B$-valued two-form; and the path-ordered exponential is the one operation in the chain connection–curvature–holonomy that $\mathbb B$ does not generate.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the two-sided derivative is an unnecessary complication: it is forced by the conjugacy of the action, and the external summary calling it one is a misreading. It does not claim two-sidedness is a convention: nothing is assumed and no alternative is available for a four-vector. It does not claim the algebra determines the connection's values, metric compatibility, torsion-freedom, or a dynamics. It does not claim the commutator prescription is wrong in general: it is correct for the adjoint representation. It does not claim the one-sided alternative is without merit: it is right on the rotation subgroup and wrong on boosts. It does not claim the logarithmic derivative is a general connection: it works only for a pure-rotor frame. It does not claim the algebra generates holonomy.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The rotor's conjugated action forces a derivative with two products, one on each side.</li>
+<li>The star splits the six scalar-free generators into rotations with eigenvalue $-1$ and boosts with eigenvalue $+1$.</li>
+<li>Hence the two-sided derivative is a commutator on the rotation half plus an anticommutator on the boost half, and a commutator alone would wrongly preserve the scalar part.</li>
+<li>At the rotor level this is $\tilde U^{*}=\tilde U^{-1}$ for rotations and $\tilde U^{*}=\tilde U$ for boosts, so the commutator prescription is the adjoint derivative and mismatches the frame's vector representation.</li>
+<li>The logarithmic derivative of a pure-rotor frame is scalar-free and lies in the Lie subspace, but the connection's values, metric compatibility, torsion-freedom and holonomy remain outside the algebra's reach.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The two-sided derivative is forced by conjugate rotor action and splits by the star eigenvalue into a commutator on rotations plus an anticommutator on boosts, which is why a commutator-only connection cannot be covariant for the frame.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full proof of the logarithmic-derivative claim; the component-counting argument for one-sidedness; the summary of notation and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the Lie algebra and the boost test case; the eigenvalue split and the identity with its hundred-run check; the rotor-level twin; the table; the logarithmic derivative with its $10^{-11}$ check; the four sequential statements; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

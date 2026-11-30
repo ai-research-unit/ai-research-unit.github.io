@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Twelve Fermion Kinetic Pieces: Nine Massive Species, Three Neutrinos and Their Currents (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The list has twelve fermion kinetic pieces, one per species — six quarks summed over colour, three charged leptons, three neutrinos — and twelve…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents-simplified"><strong>The Twelve Fermion Kinetic Pieces: Nine Massive Species, Three Neutrinos and Their Currents (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The list has twelve fermion kinetic pieces, one per species — six quarks summed over colour, three charged leptons, three neutrinos — and twelve and not nine because nine species have a mass and three do not, but all twelve propagate:</p>
+<p>$$
+\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f,\qquad \tilde\Xi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\},
+$$</p>
+<p>$$
+12=6+3+3,\qquad 12\ \text{kinetic pieces},\quad 9\ \text{mass pieces}.
+$$</p>
+<p>A list that gives a field a coupling to a current and no free term is not a Lagrangian, and the count of kinetic pieces is the count of fields, not the count of masses.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-line-twelve-rows">1. One line, twelve rows</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Species</th>
+<th>Colour</th>
+<th>Chirality</th>
+<th>Piece</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$u,c,t$</td>
+<td>$\mathbf3$</td>
+<td>$L$, $R$</td>
+<td>$i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour</td>
+</tr>
+<tr>
+<td>$d,s,b$</td>
+<td>$\mathbf3$</td>
+<td>$L$, $R$</td>
+<td>the same, with the down-type flavour sum</td>
+</tr>
+<tr>
+<td>$e,\mu,\tau$</td>
+<td>$\mathbf1$</td>
+<td>$L$, $R$</td>
+<td>$i\bar\ell\gamma_\mu\partial_\mu\ell$</td>
+</tr>
+<tr>
+<td>$\nu_e,\nu_\mu,\nu_\tau$</td>
+<td>$\mathbf1$</td>
+<td>$L$ only</td>
+<td>$i\bar\nu_L\gamma_\mu\partial_\mu\nu_L$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The coefficient is one for all twelve — the one place in the list where twelve rows share a coefficient, and that coefficient is fixed by the canonical anticommutator rather than measured. That is why the twelve can be written as one sum and still counted as twelve rows: the census counts canonical terms.</p>
+<p>The colour sum is inside one piece: a quark kinetic term summed over three colours is one row, because the three colours share one coefficient and one mass, and the same convention makes the three flavours of the up type one row and the three of the down type one row.</p>
+<h3 id="2-the-difference-between-the-nine-and-the-three">2. The difference between the nine and the three</h3>
+<p>The nine are Dirac, the three are Weyl:</p>
+<p>$$
+i\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f\qquad\text{and}\qquad i\bar\nu_L\gamma_\mu\partial_\mu\nu_L=\tfrac12\,i\,\bar\nu\gamma_\mu(1-\gamma_5)\partial_\mu\nu,
+$$</p>
+<p>with $\gamma_\mu$ the Dirac matrices, $\gamma_5$ the chirality matrix and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.</p>
+<p>A Dirac field has two chiral components and a mass term couples them; a neutrino in this content has one, because there is no right-handed neutrino to couple to — the kinetic term survives the loss of the second component, the mass term does not. The difference is not a defect: the kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group, since $\nu_L$ has $Q=0$ and no colour, and it is the <em>mass</em> term that the content forbids.</p>
+<p>The projector $\tfrac12(1-\gamma_5)$ is idempotent — it squares to itself — so writing the Weyl piece with it twice would give the same term; the display uses it once, which is why the factor is $\tfrac12$ and not $\tfrac14$.</p>
+<h3 id="3-the-two-currents-each-piece-defines">3. The two currents each piece defines</h3>
+<p>$$
+j_{V,f,\mu}=\bar{\tilde\Xi}_f\gamma_\mu\tilde\Xi_f,\qquad j_{A,f,\mu}=\bar{\tilde\Xi}_f\gamma_\mu\gamma_5\tilde\Xi_f.
+$$</p>
+<p>Eleven and one, in effect: a Dirac species defines both currents, while a left-handed neutrino defines one combination only, $j_V-j_A$, because $(1-\gamma_5)$ acting on a left-handed field returns twice the field — so the count of independent currents is $9\times2+3\times1=21$.</p>
+<p>The currents matter here rather than in the interaction articles because each interaction piece couples one of them to one connection: the photon to $j_V$ with the charge as coefficient, the gluon to the colour current, the $Z$ to a fixed combination of $j_V$ and $j_A$, and the $W$ to the left-handed charged current — the kinetic pieces are what make the currents conserved.</p>
+<p>The axial current is not conserved by the mass: $\partial_\mu j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$ (summed with the weight), so the mass pieces break the axial symmetry explicitly, and that divergence is the axial anomaly's classical partner.</p>
+<h3 id="4-why-the-pieces-are-not-nine">4. Why the pieces are not nine</h3>
+<p>The propagation argument: a field that appears in a current must have a propagator, and the propagator is the inverse of the quadratic operator the kinetic piece supplies — deleting the three neutrino kinetic terms would leave the neutral-current and charged-current pieces with external neutrino legs and no internal ones, which is not a theory of anything.</p>
+<p>The counting argument: the forty-seven is a count of the terms of one Lagrangian, and a term coupling $\bar\nu$ to $e$ and $W$ is in the list while a term propagating $\nu$ is not — the second is required for the first to be usable; the asymmetry would also show in the parameters, since the three neutrino kinetic pieces carry no parameter, so deleting them would remove three rows and no constants.</p>
+<p>The one reading under which nine is correct: if the census counted only pieces with free parameters, the neutrino kinetics, the photon kinetic, the gluon kinetic and the $W$ kinetic would all be excluded, and the count would be a count of parameters in disguise — the category does not use that convention, and says so once in the census rule.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Twelve kinetic pieces, $6+3+3$, give one free term per species with a single coefficient fixed by the canonical anticommutator, while the colour and flavour sums sit inside single rows.</li>
+<li>Nine of the species are Dirac with two chiral components and a mass, and three are Weyl with one component and no mass term, the neutrino's piece carrying the projector $\tfrac12(1-\gamma_5)$ once because it is idempotent.</li>
+<li>Each Dirac species defines a vector and an axial current while each neutrino defines only $j_V-j_A$, giving $9\times2+3\times1=21$ independent currents.</li>
+<li>The mass breaks the axial current explicitly, with divergence $2im_f$ times the pseudoscalar bilinear, which is the classical partner of the axial anomaly.</li>
+<li>The count is not nine because a field that appears in a current must propagate, and because the three neutrino kinetics carry no parameter — only a count of parameter-carrying pieces would give nine.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Twelve fermion kinetic pieces, one per species with a single canonical coefficient, are nine Dirac and three Weyl, define twenty-one independent currents, and must number twelve because a field that carries a current has to propagate.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the checks section, and the cross-references to the Dirac-equation, census, nine-masses and anomaly articles.</li>
+</ul>
+<p>Kept: the claim with both boxed displays; the twelve-not-nine reason; the standing; the full four-row species table; the single-coefficient argument and its anticommutator origin; the colour-sum convention with the flavour reading; both Dirac and Weyl pieces with the projector identity; the chirality-content argument; the not-a-defect argument with $Q=0$ and colour; the idempotence and the $\tfrac12$-versus-$\tfrac14$ remark; both current definitions; the $j_V-j_A$ reading and the $9\times2+3\times1=21$ count; the interaction-coupling list; the axial divergence with $2im_f$ and the anomaly link; and all three arguments of the "why not nine" section.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

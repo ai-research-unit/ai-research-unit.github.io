@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A dilute Bose gas at zero temperature has an order parameter as its fundamental object, and its Madelung pair — continuity plus Hamilton–Jacobi…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="superfluids-and-becs-the-grosspitaevskii-equation-as-the-nonlinear-reverse-map-simplified"><strong>Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A dilute Bose gas at zero temperature has an order parameter $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS/h}$ as its fundamental object, and its Madelung pair — continuity plus Hamilton–Jacobi with the quantum potential — is exactly the reverse map's pair with the quadratic pressure $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$, so the linear Schrödinger equation is the $g=0$ idealisation and not the law.</p>
+<p><strong>Symbols:</strong> $Ξ_{\mathrm{wfn}}$ the order parameter (complex amplitude), $n_{\mathrm{num}}$ its modulus with $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$ (number density), $n_0,\rho_0$ reference values, $S$ the action, $h$ the action quantum; $m$ the particle mass, $\vec v$ the condensate velocity, $\vec\nabla_\Phi$ the material gradient, $\Delta_\Phi$ the Laplacian, $t'$ time, $\nu_m$ a mass parameter; $g$ the contact coupling, $p_{\mathrm{th}}$ pressure, $\rho_{\mathrm{mass}}$ mass density, $a_{\mathrm{sc}}$ the s-wave scattering length; $\mu_{\mathrm{chm}}$ the chemical potential, $c_{\mathrm{s}}$ sound speed, $\xi$ the healing length; $V_{\mathrm{tr}}=\frac12m\omega_{\mathrm{tr}}^{2}r^{2}$ the harmonic trap with frequency $\omega_{\mathrm{tr}}$, $R_{\mathrm{TF}}$ the Thomas–Fermi radius; $g_{\mathrm{att}}$ the attractive coupling magnitude, $n_{\mathrm{sol}}$ the soliton amplitude, $Q_{\mathrm{qnt}}$ the quantum potential.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-order-parameter-and-its-madelung-pair">1. The order parameter and its Madelung pair</h3>
+<p>The condensate is one complex function, $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS/h}$ with $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$ and $\vec v=\frac1m\vec\nabla_\Phi S$, obeying the Gross–Pitaevskii equation $i\frac{h}{2\pi}\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}+g\lvertΞ_{\mathrm{wfn}}\rvert^{2}Ξ_{\mathrm{wfn}}$, with $g$ the contact coupling, positive for repulsion and negative for attraction. Its Madelung pair is the reverse map's pair with a quadratic pressure: the imaginary part is continuity, the real part the Hamilton–Jacobi equation with the quantum potential and $V=g\rho_{\mathrm{num}}$, and the pressure is $p_{\mathrm{th}}=\frac g2\rho_{\mathrm{num}}^{2}$ — the polytrope of exponent $2$. So the contact interaction and the quadratic pressure are one datum. For a dilute gas of hard spheres $g=4\pi\frac{h^{2}}{4\pi^{2}}a_{\mathrm{sc}}/m$ with $a_{\mathrm{sc}}$ the s-wave scattering length, so the nonlinear term is fixed by a two-body scattering measurement.</p>
+<h3 id="2-two-exact-solutions-uniform-condensate-and-bright-soliton">2. Two exact solutions: uniform condensate and bright soliton</h3>
+<p>The uniform condensate fixes the chemical potential and the healing length: with $Ξ_{\mathrm{wfn}}=n_0\exp(-i\mu_{\mathrm{chm}}2\pi t'/h)$ and $\mu_{\mathrm{chm}}=g\rho_0$ the equation holds identically; a long-wavelength disturbance propagates at $c_{\mathrm{s}}^{2}=\frac{\mathrm{d}p_{\mathrm{th}}}{\mathrm{d}\rho_{\mathrm{mass}}}=\frac{g\rho_0}{m}$, and a short-wavelength one is cut off at the healing length $\xi=\frac{h}{2\pi\sqrt{2mg\rho_0}}=\frac{h}{2\pi\sqrt{2}\,m\,c_{\mathrm{s}}}$ — the distance over which the density recovers from a boundary value, the two scales differing by the only dimensionless combination the uniform state has. In a harmonic trap $V_{\mathrm{tr}}=\frac12m\omega_{\mathrm{tr}}^{2}r^{2}$ the quantum potential is negligible where the density is large, and the balance of trap against interaction gives $g\rho_{\mathrm{num}}(r)=\mu_{\mathrm{chm}}-\frac12m\omega_{\mathrm{tr}}^{2}r^{2}$ with $R_{\mathrm{TF}}=\sqrt{\frac{2\mu_{\mathrm{chm}}}{m\omega_{\mathrm{tr}}^{2}}}$ — an inverted parabola vanishing at the radius, legitimate when $R_{\mathrm{TF}}\gg\xi$ and failing at the edge. With $g=-g_{\mathrm{att}}&lt;0$ the equation admits $n_{\mathrm{sol}}\,\mathrm{sech}(\frac{2\pi\sqrt{2m\mu_{\mathrm{chm}}}}{h}x)e^{i\mu_{\mathrm{chm}}2\pi t'/h}$ with $n_{\mathrm{sol}}^{2}=2\mu_{\mathrm{chm}}/g_{\mathrm{att}}$, checked by substitution: its density is sech squared, its velocity zero, and the shape is preserved because the kinetic dispersion and the interaction's steepening cancel exactly.</p>
+<h3 id="3-the-linear-limit-is-the-non-interacting-idealisation">3. The linear limit is the non-interacting idealisation</h3>
+<p>With $g=0$ the equation is the free equation of the trilogy, $i\frac{h}{2\pi}\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}$; in the fluid's variables the pressure vanishes, so the limit is the pressureless, second-gradient fluid. So the linear equation is the non-interacting limit and not the fundamental law: the order parameter is the same object in both cases, and what changes is whether the interaction is present. In the one condensed-matter system where a Schrödinger-like equation is fundamental, the fundamental equation is the nonlinear one, the linear one being the idealisation obtained by turning the interaction off.</p>
+<h3 id="4-the-direction-order-parameter-first-fluid-read-from-it">4. The direction: order parameter first, fluid read from it</h3>
+<p>The theory's variable is $Ξ_{\mathrm{wfn}}$; density and velocity are defined from it by the polar decomposition; the pressure is not an independent datum but a function of the density, and the constant $\frac{h}{2\pi}$ here is the map's $\sigma_{\mathrm{dsp}}$ at the condensate's value — a length squared over a time, fixed by the medium. The condensate fraction, the healing length around a defect, the Thomas–Fermi radius and the soliton's width are all measured, and each measures the order parameter's parameters, none a pressure in a fluid. Superfluid helium's normal and superfluid components, with the superfluid flow irrotational and its circulation quantised in units of $c/\nu_m$, are derived from the condensate's order parameter.</p>
+<h3 id="5-the-caveat-formulas-agree-objects-do-not">5. The caveat: formulas agree, objects do not</h3>
+<p>The reading denies it is a superfluid, and the denial is about the object, not the formulas: both write a complex function as modulus times phase, both read the phase's gradient as a velocity, and both find the circulation quantised when the phase winds — and that sharing is why the vocabulary transfers, not evidence that the objects coincide. A condensate's healing length is a physical length set by $g$ and $\rho_0$; the reading's field has no healing length, because it has no interaction and no density to heal to — so the two agree in formulas using only $\frac{h}{2\pi}$ and disagree on the object that fixes it, which is the sharpest test of the difference.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim every superfluid is a dilute Bose gas: helium is strongly interacting and its two-fluid model is not the Gross–Pitaevskii equation. It does not claim the reading's field is a condensate in any limit: it is not, and the thesis does not need it to be. It does not claim the bright soliton is stable in three dimensions without a trap: in three dimensions an attractive condensate collapses, and the soliton is a one-dimensional object. It does not claim the agreement of the circulation quantum with the field's is an agreement of objects: it is an agreement of formulas. It does not claim the Thomas–Fermi profile holds at the edge: the approximation neglects the quantum potential and fails there. It does not claim the linear equation is the fundamental one.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A dilute Bose gas's order parameter obeys Gross–Pitaevskii, whose Madelung pair is the reverse map's pair with the quadratic contact pressure.</li>
+<li>The uniform condensate gives $\mu_{\mathrm{chm}}=g\rho_0$, the sound speed $c_{\mathrm{s}}^{2}=g\rho_0/m$ and the healing length $\xi$.</li>
+<li>The trapped condensate gives the Thomas–Fermi parabola and radius, and the attractive one a bright sech-squared soliton.</li>
+<li>Setting $g=0$ gives the free linear equation, so the linear Schrödinger equation is the non-interacting idealisation, not the law.</li>
+<li>The order parameter is written first and the fluid read from it, with the formulas shared by superfluidity but the objects different.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Gross–Pitaevskii order parameter's Madelung pair is the reverse map with a quadratic pressure, so the linear Schrödinger equation is only its non-interacting limit and the fluid is the reading of an object that is not itself a superfluid.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The substitution checks for the uniform state and soliton; the full Thomas–Fermi derivation; the superfluid-helium exposition; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the order parameter and both maps; the uniform state, sound speed and healing length; the Thomas–Fermi profile and radius; the bright soliton; the $g=0$ limit; the direction and the caveat; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

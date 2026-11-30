@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scattering for the Quaternionic Dirac Operator: The Lippmann–Schwinger Equation, the Radiation Condition and Faddeev&#x27;s Green&#x27;s Function (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The three-dimensional scattering problem for the quaternionic Dirac operator — incident wave, compactly supported quaternion potential, outgoing…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="scattering-for-the-quaternionic-dirac-operator-the-lippmannschwinger-equation-the-radiation-condition-and-faddeevs-greens-function-simplified"><strong>Scattering for the Quaternionic Dirac Operator: The Lippmann–Schwinger Equation, the Radiation Condition and Faddeev's Green's Function (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The three-dimensional scattering problem for the quaternionic Dirac operator $D_3$ — incident wave, compactly supported quaternion potential, outgoing radiation condition — is equivalent to a Lippmann–Schwinger integral equation that has exactly one solution, and Faddeev's plane-wave conjugation turns the non-invertible symbol into an invertible one on the complex domain $\operatorname{Im}z&gt;0$.</p>
+<p><strong>Symbols:</strong> $D_3=\sum_\imath\vec e_\imath\partial/\partial R_\imath$ with $D_3^2=-\Delta_\Phi$, acting as $D_3u=-\operatorname{div}u+\operatorname{curl}u$ on a vector field $u$; $L_a$, $R_a$ left and right multiplication by $a$; $2\pi\vec\nu_\Phi$ the vector wave number, $2\pi\nu_\Phi=\omega/c$ its modulus; $\nu_\Phi=\omega/(2\pi c)$; $N=n+i\kappa$ the complex refractive index with extinction coefficient $\kappa$; $Z=\sqrt{\mu/\epsilon}$; $\vec{\mathcal E}=\vec E$, $\vec{\mathcal H}=Z\vec H$ the integer-dimension fields; $F_\imath$ the outgoing Helmholtz kernel, $C_\imath$ the shifted kernel; $m(x)$ the potential; $u_{\mathrm{inc}}$, $u_{\mathrm{sc}}$, $u$ incident, scattered and total fields; $\digamma_{\mathrm{wvn}}$, $t$, $\gamma$ Faddeev's wave-vector splitting; $g_\gamma$ Faddeev's Green's operator.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-identity-makes-the-algebra-a-language-for-maxwell">1. One identity makes the algebra a language for Maxwell</h3>
+<p>On a pure-vector field the Moisil–Theodoresco operator acts as $D_3u=-\operatorname{div}u+\operatorname{curl}u$: the scalar part is minus the divergence and the vector part is the curl. This is what makes an equation whose scalar part is a divergence and whose vector part is a curl the natural object of the algebra, and it is also why the two one-sided multiplications $L_a$ and $R_a$ must be kept apart throughout — the scattering equations multiply on the right. In an isotropic medium obeying Ohm's law the time-harmonic Maxwell system becomes the Dirac-type pair $D_\epsilon\vec{\mathcal E}=-2\pi i\nu_\Phi\vec{\mathcal H}-\rho/\epsilon$ and $D_\mu\vec{\mathcal H}=2\pi i\nu_\Phi\vec{\mathcal E}+Z\vec j$ with $D_\alpha=D_3+\frac12\operatorname{grad}\ln\alpha$, the physical fields being $\vec E=\vec{\mathcal E}$ and $\vec H=\vec{\mathcal H}/Z$. The medium's optical constants enter through $N^2=\mu_r\epsilon_r$, $N=n+i\kappa$ — the quantity a tomographic reconstruction determines. The force-free magnetic field of magnetohydrodynamics, $\operatorname{div}\vec B=0$ and $\operatorname{curl}\vec B+\alpha(x)\vec B=0$, is the one variable-coefficient instance: it reads $D_\alpha\vec B=0$ with $D_\alpha=D_3+R_{\alpha(x)}$.</p>
+<h3 id="2-two-factorisations-and-only-the-vector-one-serves-scattering">2. Two factorisations, and only the vector one serves scattering</h3>
+<p>The scalar factorisation is $-\Delta_\Phi-4\pi^2\nu_\Phi^2=(D_3+2\pi\nu_\Phi)(D_3-2\pi\nu_\Phi)$, with the two branches $D_{3\pm2\pi\nu_\Phi}$ and their fundamental solutions. The vector factorisation uses a vector parameter $2\pi\vec\nu_\Phi$ and either multiplication side: $(D_3+L_\imath)(D_3-L_\imath)=(D_3-L_\imath)(D_3+L_\imath)=-\Delta_\Phi+|2\pi\vec\nu_\Phi|^2$ for the real parameter, and $(D_3+L_{i2\pi\vec\nu_\Phi})(D_3-L_{i2\pi\vec\nu_\Phi})=-\Delta_\Phi-|2\pi\vec\nu_\Phi|^2$ for the imaginary one, using $4\pi^2\vec\nu_\Phi^2=-|2\pi\vec\nu_\Phi|^2$. The second line is what yields the Helmholtz sign the scattering theory needs; the first does not. The sign conventions must not be mixed: the source's wave operator is the negative of the corpus's $\Box_\Phi$.</p>
+<h3 id="3-the-kernel-the-boundary-representation-and-the-radiation-condition">3. The kernel, the boundary representation and the radiation condition</h3>
+<p>The outgoing Helmholtz kernel is $F_\imath(x-y)=-\frac{\exp(2\pi i\nu_\Phi|x-y|)}{4\pi|x-y|}$ for $x\neq y$, with range angle $\theta_{\mathrm{rgh}}=2\pi\nu_\Phi|x-y|$; it solves $\Delta_\Phi u+4\pi^2\nu_\Phi^2u=0$ away from $y$, and its far field is $\exp(-2\pi i\nu_\Phi\vec u_x\cdot y)$ times the free kernel plus $O(|x|^{-2})$, which is what makes every integral of the theory an outgoing field. Applying the shifted operator gives the Dirac-type kernel: $-D_{-2\pi\nu_\Phi}F_\imath=C_\imath$ with $C_\imath=(2\pi\nu_\Phi+\frac{\vec r}{|\vec r|^2}-i2\pi\nu_\Phi\vec u_x)\frac{\exp(i2\pi\nu_\Phi|\vec r|)}{4\pi|\vec r|}$, which is exactly the corpus's $\mathcal V_{\mathrm{vek},+2\pi\nu_\Phi}$ — so the corpus's kernel sign, not the source's, is the one to keep. On a bounded Lipschitz domain with outward normal $n$ the fundamental solution represents solutions by their boundary values, $u(r_x)=-\int_{\partial G}C_\imath(r_x-r_y)n(r_y)u(r_y)dy$, with $2\pi\nu_\Phi=\sqrt{4\pi^2\nu_\Phi^2}$ chosen so that $\operatorname{Im}(2\pi\nu_\Phi)\ge0$. The radiation condition selects the outgoing solution: if $f\in H^1_{\mathrm{loc}}(G^c)$ lies in $\ker(D_3+2\pi\nu_\Phi)$ and $(2\pi\nu_\Phi-\frac{\vec r}{|\vec r|^2}+i2\pi\nu_\Phi\vec u_x)f(\vec r)=o(r^{-1})$ as $r\to\infty$, then $f=-C_\imath[f]$ on $G^c$; and if $2\pi\vec\nu_\Phi$ is a zero divisor the source assumes in addition $f(\vec r)=o(1)$. The representation is true for quaternion-valued functions, but the paper restricts itself to vector fields.</p>
+<h3 id="4-the-lippmannschwinger-equation-and-its-equivalence">4. The Lippmann–Schwinger equation and its equivalence</h3>
+<p>With $m(x)$ a quaternion-valued potential of compact support $G$ and $2\pi\vec\nu_\Phi$ a fixed vector, the incident field satisfies $D_3u_{\mathrm{inc}}+u_{\mathrm{inc}}2\pi\vec\nu_\Phi=0$ in $\mathbb R^3$, and the scattering problem asks for $u_{\mathrm{sc}}$ such that $u=u_{\mathrm{inc}}+u_{\mathrm{sc}}$ solves $D_3u+u2\pi\vec\nu_\Phi=um(x)2\pi\vec\nu_\Phi$ with $2\pi\vec\nu_\Phi u_{\mathrm{sc}}+\frac{ix}{|x|}u_{\mathrm{sc}}2\pi\vec\nu_\Phi=o(|x|^{-1})$. Then $u$ restricted to $G$ solves $u(x)=u_{\mathrm{inc}}(x)-\int_G[(-D_3F_\imath)(x-y)u(y)m(y)2\pi\vec\nu_\Phi+u(y)m(y)2\pi\vec\nu_\Phi F_\imath(x-y)2\pi\vec\nu_\Phi]dy$, and conversely every solution of that equation solves the scattering problem. The equivalence is not a formality: both directions are computed, and the multiplication is on the right throughout. Two hypotheses on the potential are used with the theorem, not after it: $\max_G|m_j|\le C_1$ and $\max_G|\operatorname{grad}m_j|\le C_2$ for constants $C_1,C_2$ and each component $m_j$ — a merely bounded and compactly supported potential does not suffice for the argument.</p>
+<h3 id="5-uniqueness-comes-from-compactness-plus-unique-continuation">5. Uniqueness comes from compactness plus unique continuation</h3>
+<p>The integral operator is compact because its kernels are weakly singular; the homogeneous equation has only the trivial solution by the unique continuation principle applied to the reduced system, which is where the gradient bound on $m$ is used. The two inputs together give the uniqueness theorem: for $2\pi\vec\nu_\Phi\in\mathbb{C}^3\setminus\{0\}$ the scattering problem has exactly one solution, and it depends continuously on the incident field. This is a theorem about the direct problem — existence, uniqueness and stability for a given incident field — and not about the inverse problem.</p>
+<h3 id="6-faddeevs-greens-function-conjugate-by-a-plane-wave">6. Faddeev's Green's function: conjugate by a plane wave</h3>
+<p>Faddeev's idea is to conjugate the operator by a plane wave, which converts a kernel with oscillatory behaviour at infinity into an invertible symbol. The substitution identities are $(\Delta_\Phi+4\pi^2\nu_\Phi^2)(\exp(i\theta_{\mathrm{spa}})b)=\exp(i\theta_{\mathrm{spa}})(\Delta_\Phi+2i2\pi\vec\nu_\Phi\cdot\nabla)b$ with $\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot x$; $(D_3-L_{i2\pi\vec\nu_\Phi})(\exp(2\pi i\vec\nu_\Phi\cdot x)b)=\exp(2\pi i\vec\nu_\Phi\cdot x)D_3b$, the plane wave being annihilated exactly; and for the shifted operator the two extra terms $2\pi i\vec\nu_\Phi b$ and $b\,2\pi i\vec\nu_\Phi$ appear, one from the derivative and one from the shift, which is where the multiplication side shows. Writing $2\pi\vec\nu_\Phi=\digamma_{\mathrm{wvn}}+t\gamma$ with $\gamma\in S^2$, $\digamma_{\mathrm{wvn}}\cdot\gamma=0$, and replacing the real $t$ by $z\in\mathbb{C}_+=\{\operatorname{Im}z&gt;0\}$ gives the operator $-\Delta_\Phi-2iz\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^2\nu_\Phi^2-z^2$, whose Fourier symbol $\zeta^2+2z\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2$ is non-degenerate for $\operatorname{Im}z\neq0$. Hence $g_\gamma(\digamma_{\mathrm{spc}},z)f=\frac{1}{h^3}\int\frac{\exp(ix\cdot\zeta)}{\zeta^2+2z\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2}f(\zeta)d\zeta$ converges absolutely for Schwartz $f$, with boundary value $g_\gamma(\digamma_{\mathrm{spc}},t+i0)$ for real $t$. Applying the first-order operator to $g_\gamma$ gives the two Green's functions of the shifted operators:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>factorisation</th>
+<th>Green's function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>left multiplication</td>
+<td>$(D_3+L_{iz\gamma}-2\pi\nu_\Phi)(D_3+L_{iz\gamma}+2\pi\nu_\Phi)=-\Delta_\Phi-2iz\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$</td>
+<td>$G_{\mathrm{lor},\gamma}=(D_3+L_{iz\gamma}-2\pi\nu_\Phi)g_\gamma$</td>
+</tr>
+<tr>
+<td>right multiplication</td>
+<td>the same with $R$ in place of $L$</td>
+<td>$G_{\mathrm R,\gamma}=(D_3+L_{iz\gamma}-R_{i\imath})g_\gamma$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two differ because the two sides of the multiplication differ. Isozaki's bounds give $\|g_\gamma(\digamma_{\mathrm{spc}},z)\|_{(L^{2,s}\to H^{\alpha,s})}\le\frac{C}{(\digamma_{\mathrm{spc}}+|z|)^{1-\alpha}}$ for $\digamma_{\mathrm{spc}}+|z|\ge\delta_0$ and $s&gt;\frac12$, with analyticity in $z\in\mathbb{C}_+$.</p>
+<h3 id="7-what-is-established-transcribed-and-left-open">7. What is established, transcribed, and left open</h3>
+<p>Recomputed here: the vector factorisation and the plane-wave substitution identities in both orderings, and the identification $C_\imath=\mathcal V_{\mathrm{vek},+2\pi\nu_\Phi}$. Transcribed from the source: the far-field asymptotics, the boundary representation, both forms of the radiation condition, the Lippmann–Schwinger equation and its equivalence, the compactness and unique-continuation inputs, and Faddeev's construction with its bounds. Not established, and left visible: the inverse problem itself — the motivation is inverse scattering but what the uniqueness theorem decides is the direct problem; a quaternion-valued scattering theory, since the vector-field restriction is carried through the whole paper and the scalar part is exactly the part the Maxwell interpretation constrains; the zero-divisor case, handled by adding the hypothesis $u_{\mathrm{sc}}=o(1)$ rather than by a theory; and compatibility with the corpus's $D_\alpha$, since the source's variable-coefficient operator of the force-free section is a third operator, distinct from both the corpus's constant-parameter shift and the gradient-coefficient operator. One printed bound is inconsistent: a second estimate $\|g_\gamma\|_{(L^{2,s}\to H^{\alpha,s})}\le C(\digamma_{\mathrm{spc}}+|z|)^{\alpha}$ has the opposite dependence on $\digamma_{\mathrm{spc}}+|z|$ from the proposition above it, and the two ranges of $\alpha$ do not coincide.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>On vector fields $D_3$ is minus the divergence plus the curl, which makes the algebra the natural language for Maxwell's equations and makes the side of the multiplication matter.</li>
+<li>The Helmholtz equation factorises twice, and the vector factorisation supplies the outgoing kernel $F_\imath$ and its shifted Dirac companion $C_\imath$.</li>
+<li>The radiation condition selects the outgoing solution, and the scattering problem is equivalent to a Lippmann–Schwinger integral equation over the compact support of the potential.</li>
+<li>Compactness of the integral operator plus unique continuation give existence, uniqueness and continuous dependence for every nonzero complex wave vector, for the direct problem only.</li>
+<li>Faddeev's plane-wave conjugation makes the symbol invertible on $\operatorname{Im}z&gt;0$, yielding two Green's functions that differ by the side of the multiplication.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The quaternionic Dirac scattering problem with a compactly supported potential is equivalent to a Lippmann–Schwinger equation with a unique solution selected by the outgoing radiation condition, and Faddeev's plane-wave conjugation provides the invertible Green's operator on which an inversion would have to be built.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full expansion of the far-field asymptotics, the two computed directions of the equivalence proof, the weak-singularity estimates behind compactness, the unique continuation argument, and the open questions and notation table.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the $D_3u$ identity, the Dirac-type Maxwell pair with $N=n+i\kappa$ and the force-free instance; both factorisations with the sign that matters; the kernel, boundary representation and both radiation conditions with the zero-divisor hypothesis; the Lippmann–Schwinger equation, its two-way equivalence and the two potential hypotheses; the compactness-plus-continuation uniqueness theorem with its direct-problem scope; Faddeev's substitutions, symbol, Green's operator, the two-row table and the bounds; and the established/transcribed/open division including the inconsistent printed estimate.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

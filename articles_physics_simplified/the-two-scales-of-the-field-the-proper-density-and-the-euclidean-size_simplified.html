@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Scales of the Field: The Proper Density and the Euclidean Size (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The field carries two numbers, not one — the proper density (the invariant length, the scale) and the Euclidean size (the real sum of squared…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size-simplified"><strong>The Two Scales of the Field: The Proper Density and the Euclidean Size (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The field carries two numbers, not one — the proper density $\rho_{\mathrm{num}}=\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ (the invariant length, $\varrho$ the scale) and the Euclidean size $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$ (the real sum of squared coefficient moduli) — and their ratio is exactly the boost: off the null cone $\langle\tilde\Xi\rangle_{*}/\lvert N(\tilde\Xi)\rvert=\cosh\theta_{\mathrm{rpd}}$ (the flow's Lorentz factor, $\theta_{\mathrm{rpd}}$ its rapidity), so the proper density is the Euclidean size divided by the flow's own $\gamma$ and the two names are one four-vector's invariant length and its time component.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-numbers-and-why-only-one-is-invariant">1. Two numbers, and why only one is invariant</h3>
+<p>$$
+N(\tilde\Xi)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}\ \Rightarrow\ \lvert N(\tilde\Xi)\rvert=\varrho^{2}=\rho_{\mathrm{num}},\qquad \langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}=n .
+$$</p>
+<p>The second is not multiplicative: $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have Euclidean size $2$ and their product is $0$, so $\langle\cdot\rangle_{*}$ is not a homomorphism while the modulus $N$ is. What the size has instead is a definite transformation law: phase and rotor act on the four complex coefficients by unitary transformations and leave it fixed, the boost acts hyperbolically and moves it. The invariant is the modulus, the frame-dependent number is the size.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>$N$</th>
+<th>$\lvert N\rvert$</th>
+<th>$\langle\cdot\rangle_{*}$</th>
+<th>ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e_t+\vec e_x$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$2e_t+i\vec e_z$</td>
+<td>$3$</td>
+<td>$3$</td>
+<td>$5$</td>
+<td>$5/3=1.6667$</td>
+</tr>
+<tr>
+<td>$e_t+(1+i)\vec e_x$</td>
+<td>$1+2i$</td>
+<td>$\sqrt5=2.2361$</td>
+<td>$3$</td>
+<td>$1.3416$</td>
+</tr>
+<tr>
+<td>$e_t+i\vec e_z$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$2$</td>
+<td>no value</td>
+</tr>
+<tr>
+<td>$\vec e_x+i\vec e_y$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$2$</td>
+<td>no value</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row is real, rapidity zero, and the numbers agree; the second is a pure boost with $\varrho=\sqrt3$ and $\cosh\theta_{\mathrm{rpd}}=5/3$; the third carries a central phase the ratio does not see; the last two are on the cone, where the ratio has no value and the Euclidean size is still two — not small, not zero, and not tending to zero.</p>
+<h3 id="2-the-inequality-a-boost-costs-euclidean-size-at-fixed-modulus">2. The inequality: a boost costs Euclidean size at fixed modulus</h3>
+<p>$$
+\lvert N(\tilde Q)\rvert\le\langle\tilde Q\rangle_{*},
+$$</p>
+<p>because $\lvert\sum_{\imath}Q_{\imath}^{2}\rvert\le\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ is the triangle inequality, with equality exactly when the coefficients have a common argument modulo $\pi$, i.e. $\tilde Q=\varkappa\tilde R$ with $\varkappa$ a complex unit and $\tilde R$ real (the summands must be non-negative real multiples of one another, $Q_{\imath}^{2}=\varkappa^{2}r_{\imath}^{2}$, and the signs absorb into real coefficients). So a boost costs Euclidean size at fixed modulus: the word's scale is a modulus and its velocity a direction, and the size charges for the direction — which is why the ratio can be a kinematic quantity at all, being the price of the velocity rather than an arbitrary function of eight real numbers.</p>
+<h3 id="3-the-gap-is-the-boost-a-lorentzian-pair-and-lagranges-identity">3. The gap is the boost: a Lorentzian pair and Lagrange's identity</h3>
+<p>Write $Q_{\imath}=a_{\imath}+ib_{\imath}$ with $a,b\in\mathbb{R}^{4}$:</p>
+<p>$$
+N(\tilde Q)=\bigl(\lvert a\rvert^{2}-\lvert b\rvert^{2}\bigr)+2i\,a\cdot b,\qquad \langle\tilde Q\rangle_{*}=\lvert a\rvert^{2}+\lvert b\rvert^{2},
+$$</p>
+<p>a difference of squares and a sum of squares of the same two lengths — a Lorentzian pair, missing only the angle between them, which enters through Lagrange's identity in $\mathbb{R}^{4}$:</p>
+<p>$$
+\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4A^{2},\qquad A^{2}=\sum_{j&lt;k}\bigl(a_jb_{\imath}-a_{\imath}b_j\bigr)^{2}=\lvert a\rvert^{2}\lvert b\rvert^{2}-(a\cdot b)^{2},
+$$</p>
+<p>with $A$ (the area of the parallelogram spanned by $a$ and $b$) summed over the six coordinate planes of $\mathbb{R}^{4}$; the first form displays the geometry, the second makes it algebraic. Dividing by $\lvert N\rvert^{2}$ turns the square into a hyperbolic identity:</p>
+<p>$$
+\Bigl(\frac{\langle\tilde Q\rangle_{*}}{\lvert N\rvert}\Bigr)^{2}-\Bigl(\frac{2A}{\lvert N\rvert}\Bigr)^{2}=1\ \Rightarrow\ \cosh\theta_{\mathrm{rpd}}=\frac{\langle\tilde Q\rangle_{*}}{\lvert N\rvert},\quad \tanh\theta_{\mathrm{rpd}}=\frac{2A}{\langle\tilde Q\rangle_{*}} .
+$$</p>
+<p>What this says and does not say: the pair $(\langle\cdot\rangle_{*},2A)$ lies on a hyperbola of radius $\lvert N\rvert$ and $\tanh\theta\le1$ is a property of that hyperbola — it does not derive physical causality, since a velocity bound follows only after $\vec v/c$ is identified with a tangent of the angle, which is the reading's input and not the algebra's output.</p>
+<p>Measured on three boosted elements with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$ (second column from the eight real coordinates alone, third from the word's parameters):</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\theta_{\mathrm{rpd}}$</th>
+<th>$\langle\cdot\rangle_{*}/\lvert N\rvert$</th>
+<th>$\cosh\theta_{\mathrm{rpd}}$</th>
+<th>$2A/\langle\cdot\rangle_{*}$</th>
+<th>$\tanh\theta_{\mathrm{rpd}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.5493$</td>
+<td>$1.1547005$</td>
+<td>$1.1547005$</td>
+<td>$0.5000000$</td>
+<td>$0.5000000$</td>
+</tr>
+<tr>
+<td>$1.0986$</td>
+<td>$1.6666667$</td>
+<td>$1.6666667$</td>
+<td>$0.8000000$</td>
+<td>$0.8000000$</td>
+</tr>
+<tr>
+<td>$3.0000$</td>
+<td>$10.0676620$</td>
+<td>$10.0676620$</td>
+<td>$0.9950548$</td>
+<td>$0.9950548$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both columns agree to the seven decimals printed, a residual below $5\times10^{-8}$ — a check of the identity, not its proof.</p>
+<h3 id="4-the-size-is-a-time-component-the-modulus-is-a-scalar">4. The size is a time component; the modulus is a scalar</h3>
+<p>Boost an element by $\tilde U_{\mathrm{b}}=\cosh\frac{\xi_{\mathrm{pot}}}{2}+i\sinh\frac{\xi_{\mathrm{pot}}}{2}\vec u_{\xi_{\mathrm{pot}}}$. The modulus does not move, because $N(\tilde U_{\mathrm{b}})=\cosh^{2}\frac{\xi_{\mathrm{pot}}}{2}-\sinh^{2}\frac{\xi_{\mathrm{pot}}}{2}=1$ and $N$ is multiplicative: $\lvert N(\tilde\Xi')\rvert=\varrho^{2}$ — the invariant length is invariant. The size moves as a time component: with $\chi$ the angle between the boost axis $\vec u_{\mathrm{b}}$ and $\vec u_{\xi_{\mathrm{pot}}}$,</p>
+<p>$$
+\langle\tilde\Xi'\rangle_{*}=\varrho^{2}\bigl(\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}+\sinh\theta_{\mathrm{rpd}}\sinh\xi_{\mathrm{pot}}\cos\chi\bigr),
+$$</p>
+<p>which is $\gamma_{\xi_{\mathrm{pot}}}(u_{t}+\beta_{\xi_{\mathrm{pot}}}\vec u_{\xi_{\mathrm{pot}}}\cdot\vec u)$ for the four-velocity $u_{\imath}=(\cosh\theta_{\mathrm{rpd}},\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{b}})$, scaled by $\varrho^{2}$. The memorable cases: a boost along the flow gives $\varrho^{2}\cosh(\theta_{\mathrm{rpd}}+\xi_{\mathrm{pot}})$ — rapidities add; a boost perpendicular gives $\varrho^{2}\cosh\theta_{\mathrm{rpd}}\cosh\xi_{\mathrm{pot}}$ — Lorentz factors multiply.</p>
+<p>So the ratio is the flow's Lorentz factor and transforms as one, and "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory, $\langle\cdot\rangle_{*}$ is not, so "the field's size" is misleading wherever it appears in the reading: there is no Lorentz-invariant Euclidean size, only an invariant modulus and a frame-dependent time component. Verified with $\varrho=1$, $\theta_{\mathrm{rpd}}=1.0986$, $\xi_{\mathrm{pot}}=0.7$: the measured size and the displayed law agree to $1.3\times10^{-15}$ at $\chi=0^{\circ},30^{\circ},60^{\circ},90^{\circ},180^{\circ}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.</p>
+<h3 id="5-the-size-is-the-currents-time-component-at-the-spinor-rung">5. The size <em>is</em> the current's time component at the spinor rung</h3>
+<p>The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ with $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ and $\tilde U_{\Psi,\mathrm{b}}^{-2}=\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{b}}$, so</p>
+<p>$$
+\tilde J_{\Phi}=ic\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v .
+$$</p>
+<p>The corpus writes four-vector time components with an imaginary coefficient ($\tilde P_{\Phi}=i\frac{E}{c}e_t+\vec p$), so the coefficient of $e_t$ in a current is $i$ times the physical time component:</p>
+<p>$$
+\mathrm{Sc}(\tilde J_{\Phi})=ic\,\gamma\rho_{\mathrm{num}}=ic\,\langle\tilde\Xi\rangle_{*},\quad\text{so}\quad \langle\tilde\Xi\rangle_{*}=\frac{\mathrm{Sc}(\tilde J_{\Phi})}{ic}=\frac{j_{0}}{c},
+$$</p>
+<p>with $j_{0}=\gamma\rho_{\mathrm{num}}c=\mathrm{Im}\,\mathrm{Sc}(\tilde J_{\Phi})$ the real time component. The bare $\mathrm{Sc}(\tilde J_{\Phi})/c$ is wrong by a factor $i$ and would give an imaginary density. Checked on three words — $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$ with $\theta_{\mathrm{rpd}}\in\{0,1.0986\}$, and $\varrho=0.7$, $\theta_{\mathrm{pha}}=-2$, $\theta_{\mathrm{rpd}}=2.5$ — the two sides agree to $4\times10^{-16}$, and $\mathrm{Re}\,\mathrm{Sc}(\tilde J_{\Phi})$ vanishes to $0$.</p>
+<p>So the pair is one four-vector's invariant length and time component: proper density $=$ invariant length$/c$, Euclidean size $=$ time component$/c$, ratio $=$ the flow's Lorentz factor. Two names, and one letter twice: a reader taking $\rho_{\mathrm{num}}=\varrho^{2}$ for the field's size is reading $j_{0}/\gamma$; one taking $n$ for the proper density is reading $j_{0}/c$ unnormalised — neither name is wrong, and the error is using one where the other is meant, costing exactly $\cosh\theta_{\mathrm{rpd}}$: one at rest, unbounded near the cone, precisely where the two get confused.</p>
+<h3 id="6-the-scalar-rungs-show-nothing-and-the-cone-has-no-ratio">6. The scalar rungs show nothing, and the cone has no ratio</h3>
+<p>A central element has $a$ and $b$ collinear (both along one real line through the origin), so $A=0$ and $\langle\tilde\Xi\rangle_{*}=\lvert N(\tilde\Xi)\rvert$. The reason is dimensional: the eight coordinates occupy a two-dimensional real subspace, the parallelogram has no area, and no boost exists in one complex dimension, so $\cosh\theta_{\mathrm{rpd}}=1$ identically and the Schrödinger and Klein–Gordon rungs have one scale. That is why the reading could be written below the spinor rung and exhibit none of this: the boost, the velocity and the $\gamma$ are exactly what the first-order rung lacks.</p>
+<p>On the cone the ratio is not merely large — it has no value, diverging along every approach to a nonzero cone point (a path whose amplitude also vanishes can give any ratio and carries no information). At fixed field size the two numbers behave oppositely:</p>
+<p>$$
+\rho_{\mathrm{num}}=\lvert N\rvert\to0,\qquad \langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}\to\langle\tilde\Xi\rangle_{*}\neq0 .
+$$</p>
+<p>The clean case is a chiral field with $\tilde\Xi\vec e_z=-i\tilde\Xi$: $N=0$ and $\langle\tilde\Xi\rangle_{*}=2$ for $\tilde\Xi=e_t+i\vec e_z$, with no word to read. The cone is reached at infinite rapidity with vanishing scale — $\varrho\to0$, $\theta_{\mathrm{rpd}}\to\infty$, with $\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}$ finite — sending $\rho_{\mathrm{num}}\to0$ while the size tends to twice the square of the surviving half-amplitude (for the chiral element, $2$, and $j_{0}/c=2$). So the cone is where the ratio is undefined and the pair is not: $\cosh\theta_{\mathrm{rpd}}$ diverges and $\varrho^{2}$ vanishes separately while the size is continuous, so a limit on the ratio is meaningless and a limit on $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>off the cone</th>
+<th>on the cone</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho_{\mathrm{num}}=\varrho^{2}=\lvert N\rvert$</td>
+<td>$&gt;0$</td>
+<td>$0$</td>
+<td>the norm vanishes</td>
+</tr>
+<tr>
+<td>$\langle\tilde\Xi\rangle_{*}$</td>
+<td>$\ge\rho_{\mathrm{num}}$</td>
+<td>$&gt;0$</td>
+<td>definite on the whole algebra</td>
+</tr>
+<tr>
+<td>$n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$</td>
+<td>$=\langle\tilde\Xi\rangle_{*}$</td>
+<td>$=\langle\tilde\Xi\rangle_{*}$</td>
+<td>the same number throughout</td>
+</tr>
+<tr>
+<td>$\cosh\theta_{\mathrm{rpd}}$</td>
+<td>finite, $\ge1$</td>
+<td>no value</td>
+<td>the word's factor does not exist</td>
+</tr>
+<tr>
+<td>$\vec v=c\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm{b}}$</td>
+<td>$\lvert\vec v\rvert&lt;c$</td>
+<td>word absent; $\lvert\vec v\rvert\to c$ on the limiting flow</td>
+<td>the boost cannot be normalised</td>
+</tr>
+<tr>
+<td>$\varrho$</td>
+<td>$&gt;0$</td>
+<td>$0$</td>
+<td>the modulus does not exist</td>
+</tr>
+<tr>
+<td>$A$</td>
+<td>$\le\langle\tilde\Xi\rangle_{*}/2$</td>
+<td>$=\langle\tilde\Xi\rangle_{*}/2$</td>
+<td>equality is $\tanh\theta=1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fourth and last rows are one statement: a zero divisor has $\lvert N\rvert=0$ and $A=\langle\cdot\rangle_{*}/2$, so its real and imaginary parts span a maximal parallelogram — as non-parallel as two vectors of fixed lengths allow — and the flow that would carry it moves at $c$ in the limit.</p>
+<h3 id="7-rung-by-rung-and-the-factor-of-two">7. Rung by rung, and the factor of two</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rung</th>
+<th>element</th>
+<th>$\langle\cdot\rangle_{*}/\lvert N\rvert$</th>
+<th>the density in use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schrödinger, Klein–Gordon</td>
+<td>central</td>
+<td>$1$</td>
+<td>$\rho_{\mathrm{num}}=\varrho^{2}$</td>
+</tr>
+<tr>
+<td>spin, spinor</td>
+<td>$\tilde\Xi$</td>
+<td>$\cosh\theta_{\mathrm{rpd}}$</td>
+<td>$\rho_{\mathrm{num}}=\varrho^{2}$ and $n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$</td>
+</tr>
+<tr>
+<td>Proca, spin one</td>
+<td>$\tilde A_{\Phi}$ timelike</td>
+<td>$\cosh 2\theta_{\mathrm{rpd}}$</td>
+<td>$\varrho=mc=\sqrt{-N(\tilde A_{\Phi})}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the vector row $N(\tilde A_{\Phi})=-m^{2}c^{2}$, $\varrho=mc$, $\langle\tilde A_{\Phi}\rangle_{*}=m^{2}c^{2}\cosh2\theta_{\mathrm{rpd}}$: the modulus is the mass and the density is the mass, while the Euclidean size is the energy squared over $c^{2}$ at that rapidity. The sign in $\sqrt{-N}$ is what makes $\varrho$ real and positive on the timelike branch, where the norm is negative; each column is an exact identity for its carrier, and the difference between rows is the action of the boost on that carrier, not a hierarchy of accuracy.</p>
+<p>One boost, two angles, and the difference is how the carrier transforms: a spinor transforms by left multiplication, $\xi\mapsto\tilde U\xi$, so a boost of rapidity $\theta_{\mathrm{rpd}}$ enters at half the rapidity; a four-vector by congruence, $X\mapsto\tilde UX\tilde U^{*}$, so the same boost enters at full rapidity. Hence $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ on a spinor and $\lvert N(\tilde A_{\Phi})\rvert\cosh2\theta_{\mathrm{rpd}}$ on a four-vector, both for an element boosted from rest by $\theta_{\mathrm{rpd}}$. For the vector, with $\tilde A_{\Phi}=mc(i\cosh\theta_{\mathrm{rpd}}e_t+\sinh\theta_{\mathrm{rpd}}\vec u)$: $N=-m^{2}c^{2}(\cosh^{2}-\sinh^{2})=-m^{2}c^{2}$ and $\langle\cdot\rangle_{*}=m^{2}c^{2}(\cosh^{2}+\sinh^{2})=m^{2}c^{2}\cosh2\theta_{\mathrm{rpd}}$. The factor of two is the carrier's: the four-vector carries the boost twice, once in each factor of the congruence — which explains why the vector-case ratio is $\cosh\theta_{\mathrm{rpd},w}$ and not $\cosh\theta_{\mathrm{rpd}}$, by the half-angle and not by a convention.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim a new algebraic theorem: the identity $\langle\tilde Q\rangle_{*}^{2}=\lvert N\rvert^{2}+4A^{2}$ is Lagrange's in $\mathbb{R}^{4}$; the contribution is the relation between the corpus's two names.</li>
+<li>It does not derive physical causality: $\tanh\theta\le1$ is a property of the hyperbola, and the velocity bound enters only with the reading's identification $\vec v/c\leftrightarrow\tanh$.</li>
+<li>It does not extend the reading of the size as $j_{0}/c$ beyond the spinor rung: at the vector rung the current is the field strength's.</li>
+<li>It does not settle whether a physical field puts an event on the cone.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The proper density is the modulus of the quaternionic norm while the Euclidean size is the sum of squared coefficient moduli, and the norm never exceeds the size in modulus, with equality only for a real element up to a complex unit.</li>
+<li>Writing the element as two real four-vectors makes the pair $(\lvert N\rvert,\langle\cdot\rangle_{*})$ a difference and sum of squares, and Lagrange's identity puts them on a hyperbola whose rapidity is exactly the ratio.</li>
+<li>Under a boost the modulus is invariant and the size moves as a time component, so the ratio is the flow's Lorentz factor.</li>
+<li>At the spinor rung the size is the current's time component over $c$ (with the $i$ of the corpus's convention), so the two numbers are one four-vector's invariant length and time component.</li>
+<li>The scalar rungs show nothing because there is no boost in one complex dimension, the cone is where the ratio has no value while the pair stays finite, and the Proca row's $\cosh2\theta_{\mathrm{rpd}}$ is the factor of two belonging to the carrier.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In biquaternion form the field's two numbers are one current's invariant length and its time component, their ratio being exactly the flow's Lorentz factor, which is why "density" and "size" differ by $\cosh\theta_{\mathrm{rpd}}$ — one at rest, unbounded at the cone.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's provenance and citation survey, the conventions section, the appendix's four proofs (triangle inequality, Lagrange identity, polar ratio, boost composition) and the residual tables, and the summary, notation and further reading.</li>
+</ul>
+<p>Kept: the two displays and non-multiplicativity remark; the five-element table; the inequality with its equality case; the real-four-vector split with Lagrange's identity and the hyperbolic ratio; the non-causality caveat; the three-row boost check and the $5\times10^{-8}$ residual; the transformation law with both special cases and the $1.3\times10^{-15}$, $2\times10^{-16}$ checks; the current identification with the $i$ caveat and the $4\times10^{-16}$ check; the scalar-rung argument; the cone discussion with the massless path; the off/on-cone table; the rung table; and the factor-of-two argument with the vector proof.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

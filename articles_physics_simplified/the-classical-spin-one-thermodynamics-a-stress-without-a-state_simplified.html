@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Spin-One Thermodynamics: A Stress Without a State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The classical Proca band keeps the equation of state and loses the state: with is inherited unchanged because it was never quantum, entropy is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-spin-one-thermodynamics-a-stress-without-a-state-simplified"><strong>The Classical Spin-One Thermodynamics: A Stress Without a State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-spin-one-thermodynamics-a-stress-without-a-state.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The classical Proca band keeps the equation of state and loses the state: $p=\varepsilon=\frac12m^{2}r^{2}$ with $c_s^{2}=1$ is inherited unchanged because it was never quantum, entropy is undefined because a classical field has no distribution, and the constraint replaces the third polarisation.</p>
+<p><strong>Symbols:</strong> $A^\nu$ the Proca field with $F^{\mu\nu}=\partial^\mu A^\nu-\partial^\nu A^\mu$; $r$ the field's amplitude, with $m$ the mass; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $\sigma$ the entropy; $A_0$ the scalar potential, eliminated in favour of the transverse part.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-equation-of-state-does-not-move">1. The equation of state does not move</h3>
+<p>$\varepsilon=p=\frac12m^{2}r^{2}$ with $c_s^{2}=1$, inherited rather than derived here: the non-quantum limit changes the action's derivative count and not its algebra, so the only equation of state the band can have is the stiff one. It is worth stating because it is a case where a limit does nothing: the relation is algebraic and limit-independent.</p>
+<h3 id="2-what-the-limit-does-change-is-the-counting">2. What the limit does change is the counting</h3>
+<p>$\partial_\mu F^{\mu\nu}=m^{2}A^{\nu}$ gives one primary constraint, with $A_0$ determined by the transverse part, so the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation. The constraint is the band's one structural addition, and it is where the third polarisation goes when the oscillators are removed.</p>
+<h3 id="3-why-there-is-no-entropy">3. Why there is no entropy</h3>
+<p>A state is a distribution, and a classical field has none: the corpus's closure is written for a density operator or for a distribution function, whereas a classical field's state is a point in the space of solutions, and a point has no entropy. A thermal description would need a measure on that space — a functional probability — which the corpus does not write, and this is the band's boundary rather than a gap in the physics: a classical field coupled to a bath has a Langevin description, and what is missing here is the coupling to a bath, and with it any temperature.</p>
+<h3 id="4-the-solutions">4. The solutions</h3>
+<p>A single mode: $\varepsilon=p=\frac12m^{2}r^{2}$, the stiff fluid, unchanged from the quantised band's classical limit. A constrained configuration: with $A_0$ eliminated the energy is a functional of the transverse field alone and the pressure is the same function of the same $r$, so the constraint alters the count of variables and not the equation of state.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim an entropy, a thermal state, occupation numbers or a Fock space. It does not claim that the equation of state changes under the limit. It does not claim that a temperature enters anywhere: the band has no bath. The scope is the Proca field with $h\to0$: four components, a primary constraint, the longitudinal mode determined.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The stiff equation of state $\varepsilon=p=\frac12m^{2}r^{2}$, $c_s^{2}=1$, is inherited unchanged, since it is the mass term's algebraicity.</li>
+<li>The limit changes the counting: one primary constraint, with $A_0$ determined by the transverse part.</li>
+<li>The third degree of freedom survives as a constrained variable rather than an oscillator.</li>
+<li>Entropy is undefined, because a point in solution space has no distribution and a thermal state would need a functional measure.</li>
+<li>So the band is exact in its mechanics and empty in its statistics, the missing piece being a bath.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The classical spin-one band keeps the stiff equation of state exactly, has no entropy because it has no state, and replaces the third polarisation by a constraint.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The position statement among the three relativistic non-quantum thermal articles; the notation table and further reading; the checks list, whose items are absorbed above.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the inherited equation of state and the reason it cannot move; the constraint and its reading as the longitudinal mode's shadow; the entropy argument including the bath qualification; both solution classes; the scope and every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

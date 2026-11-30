@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spin-Zero Fluid&#x27;s Thermodynamics: A Pressure That Is Not a Function of the Density and the Trace One Field Fills (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The scalar&#x27;s pressure is its energy density minus twice the potential, so its equation-of-state parameter sweeps the interval as the roll varies…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spin-zero-fluids-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-trace-one-field-fills-simplified"><strong>The Spin-Zero Fluid's Thermodynamics: A Pressure That Is Not a Function of the Density and the Trace One Field Fills (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The scalar's pressure is its energy density minus twice the potential, so its equation-of-state parameter sweeps the interval $[-1,+1]$ as the roll varies, no function $p(\varepsilon)$ exists, and the quantum potential adds a third, directional argument that the standard repair absorbs by making the equation of state a functional of the density.</p>
+<p><strong>Symbols:</strong> $\xi_{\mathrm{scl}}$ the real scalar (written $\varphi$ in the literature); $\dot\xi_{\mathrm{scl}}$ its time derivative; $V$ the potential; $\varepsilon$ the energy density; $p$ the pressure; $w=p/\varepsilon$ the equation-of-state parameter; $\partial\xi_{\mathrm{scl}}$ the spatial gradient; $\rho$ the density; $Q_{\mathrm{qnt}}=-\frac{h^2}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}$ the quantum potential; $T^i{}_i$ the stress trace.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-interval-and-why-it-is-an-interval">1. The interval, and why it is an interval</h3>
+<p>One display is the article: $\varepsilon=\frac12\dot\xi_{\mathrm{scl}}^2+V$, $p=\frac12\dot\xi_{\mathrm{scl}}^2-V$, $w=\frac{p}{\varepsilon}=\frac{\frac12\dot\xi_{\mathrm{scl}}^2-V}{\frac12\dot\xi_{\mathrm{scl}}^2+V}$. At rest, $\dot\xi_{\mathrm{scl}}=0$, $w=-1$ — the potential-dominated end, which is why a static scalar mimics a cosmological constant and why the corpus warns that a scalar's $w=-1$ is not evidence of a vacuum. At maximal roll, $\dot\xi_{\mathrm{scl}}^2\gg V$, $w\to+1$ — the stiff end, the same value the Proca fluid has exactly. Between them every value occurs, once per ratio, so the equation-of-state parameter is not a property of the field but of its trajectory, and that is the sharpest statement in the article.</p>
+<h3 id="2-the-pressure-at-fixed-energy-density-is-not-unique">2. The pressure at fixed energy density is not unique</h3>
+<p>With $\varepsilon$ given, $\dot\xi_{\mathrm{scl}}^2=2(\varepsilon-V)$ and, more exactly, $p=\varepsilon-2V(\xi_{\mathrm{scl}})$ — and $V$ is not a function of $\varepsilon$. So at fixed $\varepsilon$ the pressure takes every value the potential takes on the shell of that energy, and integrability is the test that fails: a single number cannot be the equation of state, and a closure that has one density and no second variable cannot reproduce the interval.</p>
+<h3 id="3-the-gradient-term-and-the-quantum-stress">3. The gradient term and the quantum stress</h3>
+<p>The spatial gradient is the third argument, and it is where the quantum potential lives: $p=\frac12\dot\xi_{\mathrm{scl}}^2-\frac16(\partial\xi_{\mathrm{scl}})^2-V$ with $Q_{\mathrm{qnt}}=-\frac{h^2}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}$, computed from $T^i{}_i/3$. So a state whose density varies has a pressure that varies with direction; the stress is not isotropic, and an anisotropic stress has no scalar equation of state at all — it has three principal pressures, of which the closure's $p$ is the average. Folding $Q_{\mathrm{qnt}}$ into the potential is the standard repair and is what makes the closure work in the quantum fluid articles: $V\to V+Q_{\mathrm{qnt}}$ makes the pressure a function of the density again, at a stated price. The price stated exactly: the repaired $p$ depends on $\nabla^2\sqrt{\rho}/\sqrt{\rho}$, so it is a functional and not a function, and integrability in the strict sense is recovered only for a state whose density is linear in the coordinates.</p>
+<h3 id="4-three-solutions-and-the-ends-of-the-interval">4. Three solutions, and the ends of the interval</h3>
+<p>A field at rest, $\dot\xi_{\mathrm{scl}}=0$: $p=-V$, $\varepsilon=V$, $w=-1$ — a vacuum-like equation of state from a non-vacuum configuration, the identity the corpus's $w=-1$ warnings rely on. A fast roll, $\dot\xi_{\mathrm{scl}}^2\gg V$: $p\approx\varepsilon$, $w\approx+1$, the stiff end and the Proca value. A nodal configuration, $\rho\to0$ somewhere: $Q_{\mathrm{qnt}}$ diverges there, the pressure's anisotropy diverges with it, and the closure stops — not numerically but structurally, because the density is not a good variable where it vanishes.</p>
+<h3 id="5-what-the-trace-fills">5. What the trace fills</h3>
+<p>The trace identity $4V-\dot\xi_{\mathrm{scl}}^2$ is filled by this one field: the scalar is the field whose equation of state sweeps an interval, where the spin-one fluid pins $w=+1$ exactly. The scope is the free scalar in the polar word, mass $m$, four parameters, no coupling, no quantisation; the quantised band is one category down.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The energy density and the pressure are $\frac12\dot\xi_{\mathrm{scl}}^2\pm V$, so $w$ runs from $-1$ at rest to $+1$ at maximal roll.</li>
+<li>Since $p=\varepsilon-2V(\xi_{\mathrm{scl}})$ and $V$ is not a function of $\varepsilon$, no equation of state $p(\varepsilon)$ exists.</li>
+<li>The spatial gradient adds a third argument, so a varying density gives an anisotropic stress with three principal pressures and no scalar equation of state.</li>
+<li>Folding the quantum potential into the potential restores a density-dependent pressure, but as a functional rather than a function.</li>
+<li>The three solutions are the two ends of the interval and a nodal configuration where the closure stops structurally.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The scalar's pressure is its energy density minus twice the potential, so its equation-of-state parameter sweeps $[-1,+1]$ with the roll and no function $p(\varepsilon)$ exists.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The open questions, the notation table, the further reading, and the comparison with the spin-one and spin-half thermal articles.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the central display with both ends, the interval and the trajectory reading; the non-uniqueness of $p$ at fixed $\varepsilon$ with the integrability failure; the gradient term from $T^i{}_i/3$, the anisotropy and three principal pressures, the repair and its exact price; the three solutions including the nodal case and its structural stop; the $4V-\dot\xi_{\mathrm{scl}}^2$ trace identity with the spin-one contrast; and the scope.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

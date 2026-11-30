@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Truncated Thermodynamics Above $M_{\mathrm{VR}}$: An Equation of State That Stops and a Surface Tension the Ledger Declares and Does Not Compute (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bulk equation of state is a polynomial that stops at — a truncated Lagrangian in the fields being a truncated potential in the densities —…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-truncated-thermodynamics-above-math0-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute-simplified"><strong>The Truncated Thermodynamics Above $M_{\mathrm{VR}}$: An Equation of State That Stops and a Surface Tension the Ledger Declares and Does Not Compute (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bulk equation of state is a polynomial that stops at $\rho^4$ — a truncated Lagrangian in the fields being a truncated potential in the densities — while the first operator above the cut is a total derivative in the bulk and a surface tension at a wall, so the cut's own exclusion produces a capillary coefficient the ledger declares without computing.</p>
+<p>$$
+p(\rho)=p_4(\rho)\ \text{a polynomial, stopping at }\rho^4;\qquad \Delta p=\sigma_{\mathrm{srf}}\,\mathcal{K},\quad \sigma_{\mathrm{srf}}=\int\!\mathrm{d}n\,\kappa\bigl(\partial_n\rho\bigr)^2;\qquad \kappa\ \text{declared, not computed}.
+$$</p>
+<p>The price of the closure is that the equation of state's accuracy is the cut's accuracy, and the cut's scale $\Lambda$ (the scale the excluded operators would introduce) is not a parameter of the phase — so the thermal error bar is the truncation's unnamed scale wearing a temperature.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-polynomial-equation-of-state">1. A polynomial equation of state</h3>
+<p>$$
+V(\rho)=\mu_{\Xi}\sum_k\rho_k^2+\mu_s\Bigl(\sum_k\rho_k\Bigr)^2+\lambda_1\sum_k\rho_k^4+\dots+\lambda_4\Bigl(\sum_k\rho_k\Bigr)^4,\qquad p=\sum_k\rho_k\frac{\partial V}{\partial\rho_k}-V .
+$$</p>
+<p>Every term of the cut is a monomial of degree at most four in the fields, and the label densities $\rho_k$ are quadratic in the fields, so the pressure is a polynomial of degree at most four in $\rho$ with no term beyond it: the equation of state is finite, closed and exact for the truncated theory, a stronger statement than any fitted equation of state can make.</p>
+<p>The sound speed follows by two derivatives and is a polynomial too,</p>
+<p>$$
+c_s^2=\frac{\partial p}{\partial\varepsilon}=\frac{p'(\rho)}{\varepsilon'(\rho)},\qquad \varepsilon=V\ \text{(cold)},
+$$</p>
+<p>with $\varepsilon$ the energy density, so the whole thermodynamic response of the corner is a finite algebraic object — nothing in it is an integral, a fit or a table. And integrability is the test this corner passes best: a fitted equation of state violates "one potential per proper volume" generically, whereas here the potential is the Lagrangian's own $V$, so the Euler, Gibbs–Duhem and Maxwell relations are one polynomial's calculus.</p>
+<h3 id="2-the-capillary-term-the-cut-excludes">2. The capillary term the cut excludes</h3>
+<p>$$
+\mathcal{L}_5=\frac{\kappa}{\Lambda^2}\bigl(\partial_{\imath}\rho\bigr)\bigl(\partial^{\imath}\rho\bigr)\ \Longrightarrow\ p_5=\frac{\kappa}{\Lambda^2}\Bigl(\bigl(\partial\rho\bigr)^2-2\rho\,\partial^2\rho\Bigr),
+$$</p>
+<p>and the second term is a total derivative in a homogeneous state, so the excluded operator changes the pressure at a boundary and not in the bulk — exactly the truncated fluid's Korteweg stress read as a thermodynamic statement. The surface tension is its integral across the interface,</p>
+<p>$$
+\sigma_{\mathrm{srf}}=\frac{\kappa}{\Lambda^2}\int\!\mathrm{d}n\,\bigl(\partial_n\rho\bigr)^2,
+$$</p>
+<p>which is finite, positive for $\kappa&gt;0$, and proportional to the one coefficient the ledger declares without computing — so the corner can say "there is a surface tension" and cannot say "it is this large", a stronger statement than the fluid article's, which has the stress and not the coefficient. The bulk equation of state is untouched by the capillary term, which is why a gas of this phase can be described by $p(\rho)$ alone at leading order and needs a second coefficient only at a wall.</p>
+<h3 id="3-their-solutions">3. Their solutions</h3>
+<p>A homogeneous state: $p=p_4(\rho)$ and $c_s^2=p_4'/\varepsilon'$, both polynomials — exact for the truncated theory, with no $\Lambda$ in the answer at all. An interface: $\Delta p=\sigma_{\mathrm{srf}}\mathcal{K}$ with $\sigma_{\mathrm{srf}}\propto\kappa/\Lambda^2$, so the pressure jump carries the truncated scale explicitly, the one place a thermodynamic observable is proportional to $1/\Lambda^2$. A state at the cut's own energy: here the expansion parameter is $(E/\Lambda)^2$, and $\Lambda$ is not named by the phase, so the corner can compute the answer and cannot state the error — a thermal quantity inherits the truncation's ignorance exactly, the same unnamed scale appearing in the equation of state's correction and in the entropy's.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A monomial of degree at most four in the fields is one of degree at most four in the label densities, so the pressure stops at $\rho^4$ and is exact for the truncated theory.</li>
+<li>The sound speed is a ratio of polynomials, so integrability is automatic and the thermodynamic response is algebraic.</li>
+<li>The first excluded operator contributes a total derivative in the bulk and a surface tension $\sigma_{\mathrm{srf}}\propto\kappa/\Lambda^2$ at a wall, with $\kappa$ declared and not computed.</li>
+<li>The bulk equation of state is therefore unaffected, and only the interface carries $1/\Lambda^2$ explicitly.</li>
+<li>A state at the cut's own energy inherits the unnamed scale, so the error bar is the truncation's rather than a number.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The truncated theory's thermodynamics closes into a polynomial equation of state with an algebraic sound speed, at the price of an uncomputed capillary coefficient and an unnamed scale in the error.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the position paragraph.</li>
+</ul>
+<p>Kept: the boxed claim; the full potential with the Euler-relation pressure; the degree count; the sound-speed ratio with $\varepsilon=V$; the fitted-equation-of-state contrast; the $\mathcal{L}_5$ display with the total-derivative remark; the surface-tension integral with $\kappa&gt;0$; the declared-not-computed statement; the bulk-untouched remark; all three solution cases with $1/\Lambda^2$ and $(E/\Lambda)^2$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

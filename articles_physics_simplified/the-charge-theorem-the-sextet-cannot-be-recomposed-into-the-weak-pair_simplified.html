@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The sextet fails twice over, on quantum numbers and on size: every member has, so any strong-singlet built from sextets has charge an even integer…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair-simplified"><strong>The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The sextet fails twice over, on quantum numbers and on size: every member has $Q=\pm\tfrac23$, so any strong-singlet built from sextets has charge an even integer and $Q=\pm1$ is unreachable; and a bound state cannot be lighter than the scale that binds it, which is $M_{\mathrm{VR}}\gtrsim250$ TeV, so no $80$ GeV composite exists.</p>
+<p>$$
+Q=\pm\tfrac23\ \text{on every member}\quad\Longrightarrow\quad \text{singlets have }Q\in2\mathbb{Z}\quad\Longrightarrow\quad Q=\pm1\text{ is unreachable}
+$$</p>
+<p>$$
+m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}\quad\Longrightarrow\quad \text{no }80\ \mathrm{GeV}\text{ composite}
+$$</p>
+<p>The first failure needs no dynamics at all — it is a count on charges that stays true at every coupling; the second needs one line of dimensional analysis.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-charge-theorem">1. The charge theorem</h3>
+<p>Every generator of the sextet carries one lepton index and one index, so $B-L=\pm\tfrac43$ and $Q=\tfrac12(B-L)=\pm\tfrac23$.</p>
+<blockquote>
+<p>Theorem. Let $\lvert\Xi\rangle$ be any state with zero triality built from sextet states — in particular any singlet. Then $Q(\Xi)\in2\mathbb{Z}$.</p>
+</blockquote>
+<p>Proof: suppose $\Xi$ contains $n$ sextet constituents of charge $+\tfrac23$ and $m$ of charge $-\tfrac23$, so its charge is $Q(\Xi)=\tfrac23(n-m)$. Strong-sector neutrality requires zero triality, and each sextet member carries triality $+1$ or $-1$, so $n-m\equiv0\pmod3$, say $n-m=3k$ — substituting,</p>
+<p>$$
+Q(\Xi)=\tfrac23\cdot3k=2k\in2\mathbb{Z} .
+$$</p>
+<p>The smallest non-zero charges available to a singlet built from sextets are $\pm2$, $\pm4$ and so on: the charge $\pm1$ is not merely difficult to reach, it is not in the arithmetic.</p>
+<p>The same result by parity, which is shorter: a sum of $N$ terms each $\pm\tfrac23$ equals $\tfrac23(2j-N)$ for integer $j$, so it equals $\pm1$ only if $2(2j-N)=\pm3$ — an odd number equal to an even one — and no such $j$ exists. The two routes agree because singlet neutrality forces the count difference to be a multiple of three, and three is what turns the thirds into wholes. And this is a theorem of the model and not of the notation: the charges are fixed by the index structure — one lepton index at $B-L=-1$, one index at $+\tfrac13$ — and the triality condition is singlet neutrality, which any state that could be mistaken for a weak boson must satisfy; nothing depends on a coupling, a scale, a basis or a vacuum.</p>
+<h3 id="2-the-best-channel-computed">2. The best channel, computed</h3>
+<p>The most favourable configuration is a sextet member and an anti-member, since that pair can be a singlet:</p>
+<p>$$
+\mathbf{3}_{+4/3}\otimes\bar{\mathbf{3}}_{-4/3}=\mathbf{1}_0\oplus\mathbf{8}_0 .
+$$</p>
+<p>The singlet is neutral identically: its $B-L$ is $+\tfrac43-\tfrac43=0$, hence $Q=\tfrac12\cdot0=0$ — not by cancellation among constituents but because the two contributions are exactly opposite. Spin it: a $\mathbf{1}$ of the strong group with a vector bound state has $J=1$ and therefore three spin states, $m_J=+1,0,-1$, with $Q=0$ for all three — three neutral states from one channel, where the weak pair needs four charged and two neutral. Do it twice, once per chirality: two chiralities give six neutral vectors and no charged one — six for six, and the six are all neutral; the count matches and the charge is inverted.</p>
+<p>And no other channel helps: a singlet needs equal numbers of $\mathbf3$ and $\bar{\mathbf3}$ in triality, hence $n-m\in3\mathbb{Z}$, hence charge $2k$ by the theorem — every channel is closed by the same argument at once, and there is no cleverer combination to find.</p>
+<h3 id="3-what-the-six-identities-do-show">3. What the six identities do show</h3>
+<p>$$
+T_{L,x}=-\tfrac12\bigl(A_{tx}+A_{yz}\bigr),\qquad T_{R,x}=-\tfrac12\bigl(A_{tx}-A_{yz}\bigr),
+$$
+$$
+T_{L,y}=-\tfrac12\bigl(A_{ty}-A_{xz}\bigr),\qquad T_{R,y}=-\tfrac12\bigl(A_{ty}+A_{xz}\bigr),
+$$
+$$
+T_{L,z}=-\tfrac12\bigl(A_{tz}+A_{xy}\bigr),\qquad T_{R,z}=-\tfrac12\bigl(A_{tz}-A_{xy}\bigr).
+$$</p>
+<p>Three things follow, and all three are worth having. First, the six halves are in $\mathfrak{su}(4)$: each is a sum of two plane generators of the fifteen, so $\mathfrak{so}(4)$, spanned by the six arrays, is a real subalgebra of $\mathfrak{su}(4)$ — this is true and it is not the obstruction, and a reader who thinks the identities prove the weak pair is a fragment of the primordial force has confused <em>the arrays are in the algebra</em> with <em>the pairs are the sextet</em>. Second, every identity is one leptoquark plane and one spatial plane, in equal halves — in this basis each half is half primordial and half strong, and a vector built on it would be a coherence between a leptoquark direction and a adjoint direction. Third, the identities are the pair resolution: a canonical rotation inside each $2\times2$ block, holding in every basis with no reference to any dynamics — which is exactly why they cannot encode the mixing, since a statement that is true whatever happens cannot say what happens.</p>
+<h3 id="4-the-mass-table-which-is-the-point">4. The mass table, which is the point</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>array</th>
+<th>the two halves</th>
+<th>$m^2$ of each half</th>
+<th>mass eigenstate?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T_{L,x}$</td>
+<td>$A_{tx}$ and $A_{yz}$</td>
+<td>$32v^2$ and $0$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$T_{R,x}$</td>
+<td>$A_{tx}$ and $A_{yz}$</td>
+<td>$32v^2$ and $0$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$T_{L,y},T_{R,y}$</td>
+<td>$A_{ty}$ and $A_{xz}$</td>
+<td>$32v^2$ and $0$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$T_{L,z},T_{R,z}$</td>
+<td>$A_{tz}$ and $A_{xy}$</td>
+<td>$32v^2$ and $0$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every half is a sum of a state at $32v^2$ and a state at $0$: a sum of a heavy and a massless state is a coherence, it has no mass of its own, and it is not a particle.</p>
+<p>In the pair basis the mass matrix is visible: since $A_{tx}=-(T_{L,x}+T_{R,x})$ and $A_{yz}=-(T_{L,x}-T_{R,x})$, the block reads</p>
+<p>$$
+M^2=32v^2\begin{pmatrix}1&amp;1\\[2pt]1&amp;1\end{pmatrix},\qquad\text{eigenvalues }64v^2,0,
+$$</p>
+<p>with the heavy eigenvector $T_{L,x}+T_{R,x}$, which is $-A_{tx}$, a leptoquark plane, and the massless one $T_{L,x}-T_{R,x}$, which is $-A_{yz}$, a spatial plane — the physical states are the leptoquark and the adjoint direction, and the halves are the $45^\circ$ rotated basis.</p>
+<p>What a mixing angle needs, and what is missing: mass mixing requires degeneracy — $W^3$ and $B$ mix into $Z$ and $\gamma$ because both are massless before the breaking — while here the two halves are split $32v^2$ against $0$, maximally non-degenerate, so there is nothing for them to mix with; the condensate destroys degeneracy by design, and that is what makes the identities bookkeeping rather than dynamics.</p>
+<h3 id="5-the-math89-and-the-factor-math90">5. The $45^\circ$, and the factor $2.16$</h3>
+<p>The coefficients are $\pm\tfrac12$ with equal magnitudes, so the rotation between the plane basis and the pair basis is exactly $45^\circ$, $\cos\theta=\sin\theta=1/\sqrt2$, $\sin^2\theta=0.5$. The measured value is $\sin^2\theta_W=0.23122$, and $0.5/0.23122=2.16$ — a factor of $2.16$ that cannot be adjusted, because the $45^\circ$ comes from the $\tfrac12$ in the identities, which comes from the normalisation of the six halves, which comes from the algebra: any change that moves the angle also breaks the algebra.</p>
+<p>What this falsifies and what it does not: it falsifies the reading that the six identities are the electroweak mixing; it does not falsify the identities, which remain exact, and it does not falsify the companion construction, which never uses the identities as a mixing — the correct mixing is three neutral fields, two vacua, rank two, one null direction, computed where the $Z$ and the photon actually are.</p>
+<h3 id="6-the-second-closure-confinement-scale">6. The second closure: confinement scale</h3>
+<p>A bound state weighs at least the scale that binds it, $m_{\text{composite}}\gtrsim\Lambda_{\text{confine}}$; this is not a dynamical preference but what a bound state is — in QCD the lightest vector is $776$ MeV against constituents of about $330$ MeV each, a ratio of $1.18$, the confinement scale being what the mass is made of.</p>
+<p>In this model the confinement scale is fixed by experiment: the sextet's own bound is</p>
+<p>$$
+M_X=M_{\mathrm{VR}}\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
+$$</p>
+<p>from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine. So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts, while an $80.4$ GeV composite would need a confinement scale of order $80$ GeV — this model's is above that by at least three and a half decades, and it is not a parameter that can be dialled, since lowering it would put the sextet inside the reach of a kaon decay that has not been seen.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>where $M_{\mathrm{VR}}$ sits</th>
+<th>$M_{\mathrm{VR}}/M_W$</th>
+<th>decades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the flavour floor, $2.5\times10^{5}$ GeV</td>
+<td>$3.1\times10^{3}$</td>
+<td>$3.49$</td>
+</tr>
+<tr>
+<td>the unification preference, $\sim10^{13}$ GeV</td>
+<td>$1.2\times10^{11}$</td>
+<td>$11.1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both close the route, and the floor is the number quoted above, because the floor holds whatever one believes about unification; twenty-two is sometimes quoted, from a $10^{15}$ GeV proton-decay bound that this sector does not carry.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Every sextet member has $Q=\pm\tfrac23$, so a zero-triality state built from them has $n-m=3k$ and charge $2k$, an even integer.</li>
+<li>Hence the weakest channel, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$, gives six neutral vectors from two chiralities and no charged one.</li>
+<li>The six exact identities are a $45^\circ$ basis rotation of exact algebra, whose halves each mix a $32v^2$ state with a $0$ state, so they are not mass eigenstates.</li>
+<li>Reading them as the electroweak mixing would fix $\sin^2\theta=0.5$ against the measured $0.23122$, wrong by a factor $2.16$.</li>
+<li>The confinement scale is at least $250$ TeV, so a bound state above it cannot be an $80.4$ GeV composite.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The sextet fails as a weak pair both arithmetically, since singlets it builds carry even charge and never $\pm1$, and dimensionally, since any bound state of it weighs at least $250$ TeV.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the position paragraphs.</li>
+</ul>
+<p>Kept: both boxed closures; the index-structure origin of the charges; the theorem with the $n-m=3k$ proof; the parity argument; the independence from coupling, scale, basis and vacuum; the $\mathbf3\otimes\bar{\mathbf3}$ channel; the identically neutral singlet; the three spin states; the two-chirality six-neutral count; the all-channels-closed argument; all six identity displays; the three consequences including the $\mathfrak{so}(4)$ remark; the mass table with $32v^2$ and $0$; the $2\times2$ mass matrix with eigenvalues $64v^2$ and $0$; the degenerate-mixing argument; the $45^\circ$ with $0.5$ and $2.16$ against $0.23122$; the falsified reading; the bound-state argument with QCD's $776$ and $330$ MeV; the $4.0\times10^{-5}$ J $=250$ TeV bound from $K_L\to\mu e$ with dimension nine; the $80.4$ GeV comparison; and the two-row decades table with $22$'s provenance.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Write the parent&#x27;s polar action for the central field, delete the scale&#x27;s kinetic term — one Lorentz scalar, — and the two variations of what is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-kleingordon-equation-in-the-non-quantum-limit-simplified"><strong>The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Write the parent's polar action for the central field, delete the scale's kinetic term — one Lorentz scalar, $(\partial_{r_t'}\varrho)^{2}-\lvert\vec\nabla_\Phi\varrho\rvert^{2}$ — and the two variations of what is left are the mass shell and the transport equation: the scale becomes an auxiliary field, and the theory is a constrained system whose constraint is the mass shell.</p>
+<p><strong>Symbols:</strong> the parent's central action $S_{\mathrm{central}}=\int d^{4}x[(\partial_{r_t'}\varrho)^{2}-\lvert\vec\nabla_\Phi\varrho\rvert^{2}+\varrho^{2}((\partial_{r_t'}\theta_{\mathrm{pha}})^{2}-\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2})-\nu_m^{2}\varrho^{2}]$ with scale $\varrho$ and phase $\theta_{\mathrm{pha}}$; $\Box_\Phi$ the central d'Alembertian; $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ the action variable; $\nu_m=mc/h$; $\epsilon=1/(2\pi\nu_\Phi L)$ the slowness parameter with $\delta=1/(2\pi\nu_mL)$ the second one; $\rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ the density, which becomes $\varrho^{2}$; $\vec v$ the transport velocity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-blocks-and-one-deletion">1. Three blocks, and one deletion</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it carries</th>
+<th>Order in $\epsilon$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(\partial_{r_t'}\varrho)^{2}-\lvert\vec\nabla_\Phi\varrho\rvert^{2}$</td>
+<td>two derivatives of the scale</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\varrho^{2}((\partial_{r_t'}\theta_{\mathrm{pha}})^{2}-\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2})$</td>
+<td>scale squared, two derivatives of the phase</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$-\nu_m^{2}\varrho^{2}$</td>
+<td>scale squared, no derivative</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first block is one object and not two: $\partial_{r_t'}$ and $\vec\nabla_\Phi$ carry the same power, because the scale varies on the length $L$ in space and on the same $L$ in the material time $r_t'=ct'$. The middle block is the mass shell before it is a shell: its bracket is $\lvert\partial\theta_{\mathrm{pha}}\rvert^{2}$ with the material signs, so the truncated action says this bracket equals $\nu_m^{2}$. Deleting the first block leaves $S_{\mathrm{cl}}=\int d^{4}x\,\varrho^{2}[(\partial\theta_{\mathrm{pha}})^{2}-4\pi^{2}\nu_m^{2}]$ — one block, no derivatives of the scale, degenerate in $\varrho$, and that degeneracy is the limit's content. The deletion is Lorentz invariant, and that is the family's theorem: $(\partial_{r_t'}\varrho)^{2}-\lvert\vec\nabla_\Phi\varrho\rvert^{2}$ is the material sector's invariant contraction of one gradient with itself, so the truncation commutes with a boost — unlike the first-order family, where the deleted $\lvert\vec\nabla_\Phi\varrho\rvert^{2}$ is not boost-invariant and the limit is a statement in a chosen frame. What is not deleted matters: the phase's block keeps both material signs, so the truncated action is neither Euclidean nor static.</p>
+<h3 id="2-the-error-is-the-deleted-block-of-order-two">2. The error is the deleted block, of order two</h3>
+<p>The truncated action differs from the parent by $(\partial\varrho)^{2}$ in the material signs, and each factor of $\partial$ carries one power of the parameter, so the error is of order $\epsilon^{2}$; restoring the block gives the parent's scale equation plus the divergence term the corpus calls the quantum potential, $\Box_\Phi\varrho/\varrho$. The error is a functional of the amplitude alone: the deleted block contains no phase and no potential, so the correction cannot move the phase's equation or the current. It is covariant, because the deleted block is a Lorentz scalar built from the invariant scale's gradient. It is not a bound on any solution: the expansion is asymptotic in $\epsilon$ and is not claimed to converge, so the statement is that the truncated equations hold to order $\epsilon^{2}$ for amplitudes varying on the length $L$. What survives exactly: the transport is unchanged verbatim, because the deleted block contains no phase; the mass shell is exact on the class where the amplitude is constant along the flow; the density and charge are first integrals of the transport; covariance is preserved; and the amplitude's dynamics is what does not survive — any solution whose density varies on the Compton scale is outside the truncated theory.</p>
+<h3 id="3-varying-the-scale-gives-the-mass-shell">3. Varying the scale gives the mass shell</h3>
+<p>Because there is no $\partial\varrho$, the scale's variation is algebraic: $2\varrho[(\partial\theta_{\mathrm{pha}})^{2}-4\pi^{2}\nu_m^{2}]=0$, so away from the node $\varrho=0$, $(\partial_{r_t'}\theta_{\mathrm{pha}})^{2}-\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}=4\pi^{2}\nu_m^{2}$, which with $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ is $(\partial_{r_t'}S)^{2}-\lvert\vec\nabla_\Phi S\rvert^{2}=m^{2}c^{2}$. On the full action the same variation carries the quantum potential: keeping the block, $2\varrho[(\partial\theta_{\mathrm{pha}})^{2}-4\pi^{2}\nu_m^{2}]-2\Box_\Phi\varrho=0$, which divided by $2\varrho$ is $(\partial\theta_{\mathrm{pha}})^{2}-4\pi^{2}\nu_m^{2}=\Box_\Phi\varrho/\varrho$, the parent's amplitude line. The scale is a Lagrange multiplier and the constraint is the mass shell; a degenerate Lagrangian of this shape has no independent momentum for the scale, and the Legendre transform produces the mass-shell condition as the only constraint.</p>
+<h3 id="4-there-is-one-constraint-and-it-is-not-a-fixing-condition">4. There is one constraint, and it is not a fixing condition</h3>
+<p>The scale loses its momentum: no term of the truncated density carries a time derivative of $\varrho$, so the conjugate momentum vanishes identically. Restoring the block turns the constraint back into an equation, because the quantum potential is exactly the deleted block. The constraint's content is the energy relation tying the amplitude to the phase's gradient and the mass at each instant, so the constraint and the limit's leading result are the same statement. It is not a fixing condition, since the invariance here is global, and it is not a Gauss law, since no connection equation is varied; the phase's transport is untouched by the deletion, and that asymmetry is the point.</p>
+<h3 id="5-varying-the-phase-gives-the-transport-unchanged">5. Varying the phase gives the transport, unchanged</h3>
+<p>The phase's variation is $\partial_{r_t'}(\varrho^{2}\partial_{r_t'}S)-\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S)=0$, the parent's transport with the material d'Alembertian's sign; it is identical on the full action because the deleted block has no $\theta_{\mathrm{pha}}$, so no rearrangement is needed. The current follows from the same variation: differentiating $\varrho^{2}(\partial\theta)^{2}$ with respect to $\partial_\imath\theta$ returns $2\varrho^{2}\partial_\imath\theta$. The pair the limit produces is, in the parent's words, relativistic irrotational dust: a pressureless flow along the phase gradient, with the density carried by the flow and the four-velocity normalised to $mc$.</p>
+<h3 id="6-the-currents-and-what-the-variational-route-adds">6. The currents, and what the variational route adds</h3>
+<p>The phase's momentum is the density, $\rho=\varrho^{2}\cosh\theta_{\mathrm{rpd}}\to\varrho^{2}$, and the phase's Euler–Lagrange equation is the continuity equation $\partial_{r_t'}\rho+\vec\nabla_\Phi\cdot(\rho\vec v)=0$ with $\vec v$ the transport velocity; the limit does not change the equation, it removes the terms that made $\rho$ differ from $\varrho^{2}$. The charge is the integral of $\rho$ times the coupling where the field is charged, and it carries no mass; the energy is the mass shell's value and carries the mass — a split exact in the parent and surviving here. The deleted term is a gradient of the scale, and a gradient cannot change a charge; it can change the energy's value at a given configuration but not its conservation. What the principle adds: that the deletion is covariant, that the scale's lost dynamics is visible as degeneracy, and that the constraint structure is explicit — the Hamiltonian is the mass shell and the density is a multiplier, the covariant form of the fluid's pressurelessness. What it does not add: the second parameter $\delta=1/(2\pi\nu_mL)$ does not appear in the term count, because both blocks carry two derivatives; deleting the block changes the natural boundary condition on the scale, the full action needing a Neumann datum at the boundary and the truncated one not; and the same rule applied to the sigma-model form would delete the scale's diagonal block of the metric $g_{ab}$ and keep the angular blocks, a truncation that is not performed.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim that the error is a bound on any solution: the expansion is asymptotic in $\epsilon$ and not claimed to converge. It does not claim the truncated theory describes varying density on the Compton scale, and it does not claim the amplitude's dynamics survives. It does not claim the second parameter in the term count, and it does not claim the sigma-model truncation. The relativistic Madelung action, the Lagrange-multiplier mass-shell form and the irrotational-dust reading are standard, not new. The restriction is the parent's: the central field is $\theta_{\mathrm{rpd}}=0$ with the rotor a sign, invariant only under a central Hamiltonian.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The parent's central action has three blocks — scale kinetic at order two, phase kinetic at order zero, mass at order zero.</li>
+<li>Deleting the scale's block is Lorentz invariant and leaves a degenerate action with the scale as an auxiliary field.</li>
+<li>The error is the deleted block at order $\epsilon^{2}$, a functional of the amplitude alone, asymptotic and not a bound; the transport survives verbatim and the mass shell exactly on the constant-amplitude class.</li>
+<li>Varying the scale gives the mass shell as the sole constraint; varying the phase gives the unchanged transport and its current.</li>
+<li>The currents split charge from energy as in the parent, and the flow is relativistic irrotational dust.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Klein–Gordon non-quantum limit is the parent's action with the scale's kinetic block deleted, which is a Lorentz-invariant deletion of order $\epsilon^{2}$ leaving the scale an auxiliary field whose variation is the mass shell and whose phase variation is the unchanged transport.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions section; the notation table and further reading; the verification section's numerical checks; the summary's restatement of the blocks.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the three-block table with orders; the deletion, its covariance and its contrast with the first-order family; the full error discussion including the asymptotic caveat; the scale variation with the quantum-potential comparison; the constraint and its status; the phase variation, current and dust reading; the current split; the adds and non-adds; every non-claim and the domain restriction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Multi-Qubit Split, I: The Antilinear Obstruction and the Corner Collapse (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material/informational split of one factor does not pass to the complex tensor product — the partial star fails to descend through the quotient…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-multi-qubit-split-i-the-antilinear-obstruction-and-the-corner-collapse-simplified"><strong>The Multi-Qubit Split, I: The Antilinear Obstruction and the Corner Collapse (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-multi-qubit-split-i-the-antilinear-obstruction-and-the-corner-collapse.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The material/informational split of one factor does not pass to the complex tensor product — the partial star $\sigma_1={}^{*}\otimes\mathrm{id}$ fails to descend through the quotient $\mathbb B\otimes_\mathbb C\mathbb B=(\mathbb B\otimes_{\mathbb R}\mathbb B)/(i\otimes e_t-e_t\otimes i)$ because its image class is $-2i\mathrm I_4$, nonzero — while the total star ${}^{*}\otimes{}^{*}$ does descend, so the $2^{n}$ labelled corners collapse pairwise onto two spaces, the Hermitian and anti-Hermitian parts, distinguished only by the parity of the number of material factors: one bit, and not a $\mathbb Z_2$-grading.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, real dimension eight, basis $e_t,\vec e_x,\vec e_y,\vec e_z$, central scalar $i$; $^{*}$ Hermitian conjugation, fixing $\mathbb B_\Psi$ and negating $\mathbb B_\Phi$; $\sigma_1={}^{*}\otimes\mathrm{id}$ the partial star on the first factor and $\sigma_{\mathrm{tot}}={}^{*}\otimes{}^{*}$ the total star; $I=(i\otimes e_t-e_t\otimes i)$ the quotient ideal, $i\mathrm I_4$ its image in $M_4(\mathbb C)$; $C_{\Psi\Psi}=\operatorname{span}_{\mathbb R}\{a\otimes b:a,b\in\mathbb B_\Psi\}$ and the three other corners; $k$ the number of material factors; $\sigma_\imath$ the Pauli matrices; $\operatorname{Herm}$ and $\mathrm{anti\text{-}Herm}$ the Hermitian and anti-Hermitian parts.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-quotient-and-the-descent-criterion">1. The quotient and the descent criterion</h3>
+<p>The complex tensor product has complex dimension sixteen, real dimension thirty-two, and is the real tensor product modulo the relation $i\otimes e_t=e_t\otimes i$ — the relation that makes the two factors share one central scalar. A real-linear map $f$ descends to $A/I$ exactly when $f(I)\subseteq I$; if not, no induced map exists and no choice of representative repairs it, because the failure is a statement about the ideal and not about a particular element.</p>
+<h3 id="2-the-partial-star-does-not-descend">2. The partial star does not descend</h3>
+<p>On the generator, $\sigma_1(i\otimes e_t-e_t\otimes i)=(-i)\otimes e_t-e_t\otimes i$; modulo $I$ the two terms have the same class, so the class of the image is that of $-2(i\otimes e_t)$, which is $-2i\mathrm I_4$ under the isomorphism with $M_4(\mathbb C)$ — nonzero, so the image does not lie in $I$. In one sentence: the partial star reverses the sign of the central scalar, and the relation defining the quotient identifies two of its values, so a map that flips the scalar cannot preserve it. This is not a failure of the star, which is a perfectly good involution of $\mathbb B$; what it is not is a map of pairs — it acts on one factor and knows nothing about the other, while the quotient has made the factors share the one thing the star wants to reverse. For $n$ factors the same two lines applied in the $j$-th slot kill every partial star $\sigma_j$, so the conclusion is uniform: there is no per-subsystem sector label at any $n\ge2$.</p>
+<h3 id="3-the-total-star-descends-and-labels-the-whole">3. The total star descends, and labels the whole</h3>
+<p>$\sigma_{\mathrm{tot}}(i\otimes e_t-e_t\otimes i)=(-i)\otimes e_t-e_t\otimes(-i)=-(i\otimes e_t-e_t\otimes i)\in I$, so the total star descends and induces the canonical involution of $M_4(\mathbb C)$, whose fixed space is $\operatorname{Herm}(M_4(\mathbb C))$ of real dimension sixteen. Of the four involutions built from the two stars — identity, two partials, total — exactly one survives, and it labels the whole and not a part: its two eigenspaces are the Hermitian and anti-Hermitian parts of the joint algebra, the two $*$-sectors of $M_4(\mathbb C)$ itself.</p>
+<h3 id="4-the-corners-merge-pairwise">4. The corners merge pairwise</h3>
+<p>The identity $C_{\Psi\Psi}=C_{\Phi\Phi}$ follows because $(i\vec e_\imath)\otimes(i\vec e_\imath)=(i\otimes i)(\vec e_\imath\otimes\vec e_\imath)=-(\vec e_\imath\otimes\vec e_\imath)$, since $i\otimes i$ has class $i^{2}=-1$: the left side is informational in both slots and the right material in both, so each corner contains the other, and each has dimension sixteen. Likewise $C_{\Psi\Phi}=C_{\Phi\Psi}$, because $(\mathrm ia)\otimes b=-(a\otimes\mathrm ib)$, and this common space is the anti-Hermitian part. So $\mathbb B\otimes_\mathbb C\mathbb B=C_+\oplus C_-$ with $C_+=C_{\Psi\Psi}=C_{\Phi\Phi}=\operatorname{Herm}(M_4(\mathbb C))$ and $C_-=C_{\Psi\Phi}=C_{\Phi\Psi}$ its anti-Hermitian part, each of real dimension sixteen. The corners do not fail to extend; they merge, pairwise, and the merging is exact — every two-qubit observable is entirely informational or entirely material, and neither description is preferred because the two describe the same element.</p>
+<h3 id="5-the-parity-rule-and-why-it-is-not-a-grading">5. The parity rule, and why it is not a grading</h3>
+<p>Each material factor contributes a sign because $x^{*}=-x$ for $x\in\mathbb B_\Phi$, so $(x_1\otimes\cdots\otimes x_n)^{*\otimes n}=(-1)^{k}x_1\otimes\cdots\otimes x_n$ with $k$ the number of material factors; the span of tensors with exactly $k$ material factors is therefore the eigenspace for $(-1)^{k}$, and the $2^{n}$ corners collapse onto two spaces, $\bigoplus_{k\ \mathrm{even}}C_\imath=\operatorname{Herm}(M_{2^{n}}(\mathbb C))$ and $\bigoplus_{k\ \mathrm{odd}}C_\imath=\mathrm{anti\text{-}Herm}(M_{2^{n}}(\mathbb C))$, each of real dimension $4^{n}/2=2^{2n-1}$. The numbers: at $n=2$, four corners give two spaces of real dimension $16$ summing to $32=\dim_{\mathbb R}M_4(\mathbb C)$; at $n=3$, eight corners give two spaces of $64$ summing to $128=\dim_{\mathbb R}M_8(\mathbb C)$. The split could in principle distinguish $2^{n}$ sectors and distinguishes two, so the collapse costs exactly one bit — the parity of the number of material factors, a property of the whole list and not of any member. The parity rule is not a grading: the two spaces are eigenspaces of an antilinear involution and multiplication by $i$ exchanges them, $iC_+=C_-$, so neither is closed under the product, and a $\mathbb Z_2$-grading would require $\mathbb C$-linearity and a product law. The rank check: in the Pauli model the sixteen tensors $\mathrm I\otimes\mathrm I$, $-\sigma_\imath\otimes\mathrm I$, $-\mathrm I\otimes\sigma_\imath$ and $\sigma_\imath\otimes\sigma_\ell$ are linearly independent and span the Hermitian part, and a random-element check confirmed both spans Hermitian to machine precision with agreement on a sample of sixteen independent vectors.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The complex tensor product is the real one modulo the relation identifying the two factors' central units.</li>
+<li>The partial star moves that relation to a nonzero class $-2i\mathrm I_4$, so it does not descend and there is no per-factor label.</li>
+<li>The total star does descend, and its two eigenspaces are the Hermitian and anti-Hermitian parts of the joint algebra.</li>
+<li>The four corners merge pairwise, $C_{\Psi\Psi}=C_{\Phi\Phi}$ and $C_{\Psi\Phi}=C_{\Phi\Psi}$, because $i\otimes i$ has class $-1$.</li>
+<li>What survives is one bit of parity, not a $\mathbb Z_2$-grading, since multiplication by $i$ exchanges the two eigenspaces.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The split does not survive composition as a per-factor label because the partial star does not descend through the complex quotient, but the total star does, collapsing the $2^{n}$ corners onto the Hermitian and anti-Hermitian parts by parity of material factor count.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's section map; the proof details of the parity theorem and the corner identity beyond the representative cases; the Bell-basis reading; the discussion of what the notation does and does not assert; the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the quotient and descent criterion; the obstruction with its class; the total star; the corner merging; and the parity rule with all its dimensions and the rank check.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

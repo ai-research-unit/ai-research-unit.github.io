@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Newtonian Limit: Closing the Chain (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The chain from a static density to Newton&#x27;s potential closes — — with one constant calibrated rather than chosen and produced for free, but the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-newtonian-limit-closing-the-chain-simplified"><strong>The Newtonian Limit: Closing the Chain (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-newtonian-limit-closing-the-chain.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The chain from a static density to Newton's potential closes — $\rho\to\bar h_{00}=4GM/(c^{2}r)\to g_{00}=-(1-r_{s}/r)\to\xi_{\mathrm{grv}}=-GM/r$ — with one constant calibrated rather than chosen and $\gamma=1$ produced for free, but the head of the chain, the equation $\Box_\Phi\bar h_{\imath\jmath}=-(16\pi G/c^{4})T_{\imath\jmath}$, is transcribed and not derived.</p>
+<p><strong>Symbols:</strong> $\rho$ the mass density, $M$ a point mass, $r$ radius, $T_{\imath\jmath}$ the energy–momentum array with $T_{00}=\rho c^{2}$; $h_{\imath\jmath}$ the metric perturbation with $|h_{\imath\jmath}|\ll1$, $\bar h_{\imath\jmath}=h_{\imath\jmath}-\frac12\digamma_{\imath\jmath}h$ its trace-reversed form, $h$ the trace, $\digamma_{\mathrm{met}}=\mathrm{diag}(-1,1,1,1)$; $\Box_\Phi=-\partial^{2}_{r'_t}+\partial^{2}_{r_x}+\partial^{2}_{r_y}+\partial^{2}_{r_z}$ the biquaternionic d'Alembertian in material coordinates $x_\imath=(r'_t,r_x,r_y,r_z)$ with $r'_t=ct$, $\Delta_\Phi$ its spatial part; $\mathcal G_{\imath\jmath}=-\frac12\Box_\Phi\bar h_{\imath\jmath}$ the linearised Einstein tensor; $g_{\imath\jmath}$ the metric, $G_{\imath\jmath}$ its inverse, $\sqrt{|g|}$ the volume density, $\Gamma_{k,00}$ the Christoffel symbol; $\xi_{\mathrm{grv}}=-GM/r$ the Newtonian potential, $r_s=2GM/c^{2}$ the Schwarzschild radius, $\kappa^{2}=16\pi G/c^{4}$ the coupling; $\gamma$ the parametrised post-Newtonian parameter; $\tilde E_{\Phi,\imath}$ the frame legs, $f^{2}=1-r_s/r$, $\theta,\theta_{\mathrm{azm}}$ spherical angles; $G$ Newton's constant, $c$ the light speed, $\tau$ proper time.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-source-in-the-static-weak-field-and-the-trace-reversal">1. The source in the static weak field, and the trace reversal</h3>
+<p>A static, non-relativistic distribution has one component that matters, $T_{00}=\rho c^{2}$, and the corpus's linearised equation in the harmonic fixing is $\Box_\Phi\bar h_{\imath\jmath}=-(16\pi G/c^{4})T_{\imath\jmath}$, with $\mathcal G_{\imath\jmath}=-\frac12\Box_\Phi\bar h_{\imath\jmath}$ the linearised Einstein tensor; static fields have no time dependence, so $\Delta_\Phi\bar h_{00}=-(16\pi G/c^{4})\rho c^{2}=-(16\pi G/c^{2})\rho$. With $\Delta_\Phi(1/r)=-4\pi\delta^{(3)}(\vec r)$ and a point mass $M$ at the origin, the solution vanishing at infinity is $\bar h_{00}=(16\pi G/c^{2})M(1/4\pi r)=4GM/(c^{2}r)=2r_s/r$. Only $\bar h_{00}$ is nonzero at this order, so $\bar h=\digamma_{00}\bar h_{00}=-\bar h_{00}=-2r_s/r$, and the inverse transformation gives $h_{00}=\bar h_{00}-\frac12\digamma_{00}\bar h=2r_s/r-\frac12(-1)(-2r_s/r)=r_s/r$ and $h_{ij}=\bar h_{ij}-\frac12\digamma_{ij}\bar h=0-\frac12(+1)(-2r_s/r)=+r_s/r$ for $i=j\in\{x,y,z\}$, the off-diagonal entries zero. The interval is then $g_{00}=-1+r_s/r=-(1-r_s/r)$ and $g_{ij}=(1+r_s/r)\delta_{ij}$; comparing with the Newtonian form $g_{00}=-(1+2\xi_{\mathrm{grv}}/c^{2})$ gives $2\xi_{\mathrm{grv}}/c^{2}=-r_s/r=-2GM/(c^{2}r)$, hence $\xi_{\mathrm{grv}}=-GM/r$. Nothing was inserted between the density and the potential except the transcribed equation and one trace reversal: one equation, one source component, one reversal, one identification, of which three are arithmetic and one is the imported input.</p>
+<h3 id="2-the-constant-is-calibrated-not-chosen">2. The constant is calibrated, not chosen</h3>
+<p>Carry $\kappa^{2}$ through as an unknown: the Poisson equation becomes $\Delta_\Phi\bar h_{00}=-\kappa^{2}\rho c^{2}$, whose solution is $\bar h_{00}=\kappa^{2}Mc^{2}/(4\pi r)$, and the potential read off is $\xi_{\mathrm{grv}}=-\kappa^{2}Mc^{4}/(16\pi r)$ — the factor sixteen rather than eight coming from the trace reversal, which halves the time-time entry at this order, since $\bar h_{00}=2h_{00}$ and $\xi_{\mathrm{grv}}$ reads $h_{00}$ and not $\bar h_{00}$. Matching $\xi_{\mathrm{grv}}=-GM/r$ fixes $\kappa^{2}=16\pi G/c^{4}$ uniquely. It is not fixed by the algebra, and that is the corpus's position: the coupling constant is transcribed, and whether any normalisation intrinsic to the algebra fixes it is open — a derivation would be a genuine result and would make the framework predictive rather than transcriptionally faithful, and the Newtonian limit cannot decide between the two.</p>
+<h3 id="3-the-spatial-part-and-math59-for-free">3. The spatial part, and $\gamma=1$ for free</h3>
+<p>The trace reversal did two things at once: $h_{ij}=(r_s/r)\delta_{ij}$ came out of the same operation that gave $h_{00}=r_s/r$, with no additional input. In the parametrised post-Newtonian form $g_{00}=-(1-2GM/(c^{2}r))$, $g_{ij}=(1+2\gamma GM/(c^{2}r))\delta_{ij}$, and $2GM/(c^{2}r)=r_s/r$, so the framework's carried metric has $\gamma=1$. That is not nothing, since $\gamma$ is measured — the Shapiro delay, the deflection of light and the Cassini bound constrain it at the $10^{-5}$ level — but the qualification must be kept: $\gamma=1$ is exactly general relativity's value, so in this sector the framework makes <em>no</em> prediction that differs from general relativity.</p>
+<h3 id="4-the-frames-that-carry-it">4. The frames that carry it</h3>
+<p>A metric is carried when a frame exists whose Gram matrix is that metric, and both the weak-field and the exact static metrics are exhibited. The weak-field frame in isotropic coordinates is $\tilde E_{\Phi,0}=i\sqrt{1-r_s/r}\,e_t$ and $\tilde E_{\Phi,k}=\sqrt{1+r_s/r}\,\vec e_k$ for $k\in\{x,y,z\}$, whose Gram matrix is $\mathrm{diag}(-(1-r_s/r),1+r_s/r,1+r_s/r,1+r_s/r)$ by $\langle ie_t,ie_t\rangle_{\natural}=-1$ and $\langle\vec e_k,\vec e_l\rangle_{\natural}=\delta_{kl}$, the cross terms vanishing. The exact frame carries the Schwarzschild exterior $ds^{2}=-f^{2}c^{2}dt^{2}+dr^{2}/f^{2}+r^{2}d\Omega^{2}$ with $f^{2}=1-r_s/r$ through $\tilde E_{\Phi,0}=if\,e_t$, $\tilde E_{\Phi,r}=(1/f)\vec e_r$, $\tilde E_{\Phi,\theta}=r\vec e_\theta$ and $\tilde E_{\Phi,\theta_{\mathrm{azm}}}=r\sin\theta\,\vec e_{\theta_{\mathrm{azm}}}$, whose Gram matrix is $\mathrm{diag}(-f^{2},1/f^{2},r^{2},r^{2}\sin^{2}\theta)$. The check: evaluated at $r=3r_s$ and $r=10r_s$ with $\theta=0.9$ and $\theta_{\mathrm{azm}}=1.3$, the diagonal entries reproduce $-f^{2}$, $1/f^{2}$ and $r^{2}$ to machine precision, and the largest off-diagonal entry at $r=10r_s$ is $3.5\times10^{-8}$ against $g_{\theta\theta}=8.7\times10^{8}$ — a relative $4\times10^{-17}$, the round-off of the arithmetic and not a residual of the frame.</p>
+<h3 id="5-matter-falls-with-the-potential-it-made">5. Matter falls with the potential it made</h3>
+<p>For the static weak metric, $\Gamma_{k,00}=-\frac12\partial_k g_{00}=\partial_k\xi_{\mathrm{grv}}/c^{2}$ to first order, and the geodesic equation for a slow test mass with $x^{0}=ct$ and $dx^{0}/d\tau\approx c$ gives $d^{2}x_k/d\tau^{2}=-\Gamma_{k,00}(dx^{0}/d\tau)^{2}\approx-\partial_k\xi_{\mathrm{grv}}$, so $\ddot{\vec r}=-\nabla\xi_{\mathrm{grv}}$: a test mass accelerates toward the source with the potential the source produced. The content is that the $\xi_{\mathrm{grv}}$ in the acceleration is the $\xi_{\mathrm{grv}}$ in $g_{00}$, and $g_{00}$ is the component the density produced — there is no second potential and no second constant, which is what makes the chain a theory rather than a parametrisation. The same conclusion follows from the source side alone, through the divergence identity the corpus's conservation article records. What is not closed: the head of the chain, since the equation is transcribed and an action for the frame would replace transcription by derivation; the non-linear completion, since the chain is first order in $h$ and an exact-in-$r_s/r$ solution requires the full equation; the cosmological term, for which there is no field equation to sit in, no trace-free structure to make it an integration constant, and no reading; and the empirical content, since nothing in the chain predicts a deviation from general relativity.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the equation is derived: it is transcribed, and that is the break. It does not claim the coupling is chosen: it is calibrated by the Newtonian limit. It does not claim the algebra fixes $\kappa^{2}$. It does not claim a prediction beyond general relativity: $\gamma=1$ is exactly its value. It does not claim the non-linear completion is reached. It does not claim $\Lambda$ has a reading here. It does not claim the chain is empirical: it reproduces, and does not distinguish.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A static density produces $\bar h_{00}=4GM/(c^{2}r)$ through the transcribed linearised equation, and one trace reversal turns it into $g_{00}=-(1-r_s/r)$.</li>
+<li>The potential read off is $\xi_{\mathrm{grv}}=-GM/r$, with nothing inserted but the equation and the reversal.</li>
+<li>The coupling $\kappa^{2}=16\pi G/c^{4}$ is fixed by matching and by nothing in the algebra, which is the corpus's stated position.</li>
+<li>The same reversal gives the spatial part with $\gamma=1$ for free, matching general relativity exactly and therefore predicting nothing new.</li>
+<li>Matter falls with the potential it produced, and the frame carries both the weak-field and exact static metrics; the head of the chain, the non-linear completion and any cosmological reading remain open.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Newtonian chain closes from density to potential with one calibrated constant and $\gamma=1$ for free, resting on a transcribed equation whose derivation, non-linear completion and cosmological extension are all still owed.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The detailed Grassmann-index bookkeeping of the trace reversal; the full conservation cross-reference; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the source, solution, trace reversal and interval with every factor; the calibration argument with the factor sixteen; $\gamma=1$ and the $10^{-5}$ Cassini bound; both frames and the check at $r=3r_s$, $10r_s$; the geodesic link; the four unclosed items; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

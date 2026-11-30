@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From a Hermitian Element to a Measurement: The Construction in Eleven Steps, with Worked Cases — Biquaternion Universe</title>
+  <meta name="description" content="The question. A Hermitian element of is a number quadruple. A measurement is a probability distribution. What happens in between, in what order, and which…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="from-a-hermitian-element-to-a-measurement-the-construction-in-eleven-steps-with-worked-cases">From a Hermitian Element to a Measurement: The Construction in Eleven Steps, with Worked Cases</h1>
+<h2 id="what-this-note-answers">What This Note Answers</h2>
+<p><strong>The question.</strong> A Hermitian element of $\mathbb{B}_{\Psi}$ is a number quadruple. A measurement is a probability distribution. <strong>What happens in between, in what order, and which step is a theorem rather than a choice?</strong> This note answers that in full, one step at a time, with every step proved and with a numerical worked case attached. It exists because a compressed summary of the same chain reads as a list of assertions, and a list of assertions about states and probabilities cannot be checked by a reader who does not already know the answer.</p>
+<p><strong>The one-sentence answer.</strong> Nothing is constructed out of the Hermitian element and nothing is added to it: <strong>the observable, the state and the probability are three readings of one convex cone in one real four-space, and the only thing "added" is that one of the two forms on that space is used for normalisation and the other for positivity.</strong></p>
+<p><strong>The thesis, stated once and argued below.</strong> Positivity of a state is <strong>not</strong> a condition on the indefinite quaternionic norm alone, and <strong>not</strong> a condition on the definite Hermitian norm alone. It is the pair:</p>
+<p>$$
+\tilde H_\Psi\ \text{is positive}\iff \operatorname{tr}\mathsf M_2(\tilde H_\Psi)\ge0\ \text{and}\ \det\mathsf M_2(\tilde H_\Psi)\ge0\iff 2\,\mathrm{Sc}(\tilde H_\Psi)\ge0\ \text{and}\ N(\tilde H_\Psi)\ge0 ,
+$$</p>
+<p>and that is <strong>Sylvester's criterion for a $2\times2$ Hermitian matrix and nothing else.</strong> The definite form supplies the trace, the indefinite form is the determinant, and a $2\times2$ positive matrix needs both. A reader who tries to build positivity from $N$ alone gets the double cone and not its positive half; a reader who tries to build it from $\mathrm{Sc}$ alone gets every Hermitian element. This single fact dissolves most of the confusion this note was written to remove.</p>
+<h2 id="conventions-locked-once">Conventions, Locked Once</h2>
+<p>Everything below uses the corpus's own letters. <strong>The table is the whole of the notation</strong>, and a reader who fixes it here will not need to consult anything else.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>symbol</th>
+<th>definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the algebra</td>
+<td>$\mathbb{B}$</td>
+<td>$\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, $\dim_{\mathbb{R}}=8$, $\vec e_{\imath}^{2}=-e_t$, $\vec e_x\vec e_y=\vec e_z$</td>
+</tr>
+<tr>
+<td>the star</td>
+<td>${}^{*}$</td>
+<td>$\bar{\cdot}\circ{}^{\natural}$: bar conjugates the complex coefficients, $\natural$ negates the vector part</td>
+</tr>
+<tr>
+<td>the Hermitian sector</td>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>fixed set of ${}^{*}$: $h_te_t+i\vec h_\Psi$, $h_t,\vec h_\Psi$ real</td>
+</tr>
+<tr>
+<td>the material sector</td>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>the $+1$ eigenspace of $\flat=-{}^{*}$: $ir'_te_t+\vec r_\Phi$, $r'_t,\vec r_\Phi$ real</td>
+</tr>
+<tr>
+<td>the scalar part</td>
+<td>$\mathrm{Sc}$</td>
+<td>the coefficient of $e_t$</td>
+</tr>
+<tr>
+<td>the quaternionic norm</td>
+<td>$N$</td>
+<td>$\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, <strong>equal to $\det\mathsf M_2(\tilde Q)$</strong></td>
+</tr>
+<tr>
+<td>the Hermitian norm</td>
+<td>$H$</td>
+<td>$\langle\tilde Q\rangle_{*}=\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}$</td>
+</tr>
+<tr>
+<td>the Hermitian pairing</td>
+<td>$\langle\cdot,\cdot\rangle_{*}$</td>
+<td>$\mathrm{Sc}(\tilde X\tilde Y^{*})$</td>
+</tr>
+<tr>
+<td>the matrix image</td>
+<td>$\mathsf M_2$</td>
+<td>$\mathsf M_2(e_t)=I_2$, $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$</td>
+</tr>
+<tr>
+<td>the state</td>
+<td>$\tilde{Ϛ}_\Psi$</td>
+<td>$\tfrac12(e_t+i\vec s_\Psi)$, $\lvert\vec s_\Psi\rvert\le1$</td>
+</tr>
+<tr>
+<td>the state vector</td>
+<td>$\tilde\Xi$</td>
+<td>an element of the module, the carrier of the flow</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two identities make the table usable.</strong> $\operatorname{tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$, and $\det\mathsf M_2(\tilde Q)=N(\tilde Q)$. <strong>The factor $2$ in the trace is the dimension of the carrier and cancels in every ratio; there is no factor in the determinant.</strong> Both are stated in <a href="../articles_physics/norm-and-pairing-conventions.html">Norm and Pairing Conventions</a> and both are used below.</p>
+<p><strong>The two forms do two different jobs, and this is the crux of the whole construction.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value on $\mathbb{B}_{\Psi}$</th>
+<th>inertia on $\mathbb{B}$</th>
+<th>job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H=\langle\cdot\rangle_{*}$</td>
+<td>$\lvert Q_t\rvert^{2}+\lvert\vec Q\rvert^{2}$: <strong>positive definite</strong></td>
+<td>$(8,0)$</td>
+<td>normalisation, probabilities, purity, unitarity</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$: <strong>indefinite</strong></td>
+<td>$(4,4)$; $(1,3)$ on the sector</td>
+<td>the cone, causality, mixedness, zero divisors</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The counterintuitive row is the second on the sector.</strong> For a <em>state</em> the definite form measures <strong>purity</strong> and the indefinite form measures <strong>impurity</strong>: $\langle\tilde{Ϛ}_\Psi\rangle_{*}=\tfrac14(1+r^{2})$ and $N(\tilde{Ϛ}_\Psi)=\tfrac14(1-r^{2})$. The form that is positive definite is the one that grows with knowledge, and the form that is indefinite is the one that grows with ignorance. This is not a paradox: they are the two coefficients of one quadratic, $\lambda^{2}-2h_t\lambda+N$, read at the two ends.</p>
+<h2 id="the-shape-of-the-construction">The Shape of the Construction</h2>
+<p><strong>Eleven steps, and each has a status.</strong> The status column is the point of the table: one step is a definition, eight are theorems of the algebra, one is a choice of representative, and one is an import that no algebra can supply.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>step</th>
+<th>input</th>
+<th>output</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>the element</td>
+<td>a quadruple of reals</td>
+<td>$\tilde H_\Psi=h_te_t+i\vec h_\Psi$</td>
+<td>definition</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>the spectrum</td>
+<td>$\tilde H_\Psi$</td>
+<td>$\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$, two idempotents</td>
+<td><strong>theorem</strong></td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>positivity</td>
+<td>$\tilde H_\Psi$</td>
+<td>the cone $h_t\ge\lvert\vec h_\Psi\rvert$</td>
+<td><strong>theorem</strong> (Sylvester)</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>the state</td>
+<td>the cone plus a slice</td>
+<td>$\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>convention</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>the weight</td>
+<td>state and observable</td>
+<td>$h_t+\vec s_\Psi\cdot\vec h_\Psi$</td>
+<td><strong>theorem</strong></td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>the variance</td>
+<td>state and observable</td>
+<td>$\lvert\vec h_\Psi\rvert^{2}(1-r^{2}\cos^{2}\theta)$</td>
+<td><strong>theorem</strong></td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>the effect</td>
+<td>the order interval $[0,e_t]$</td>
+<td>a POVM</td>
+<td><strong>theorem</strong></td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>the generator</td>
+<td>a central unit and $\tilde H_\Psi$</td>
+<td>$G=-\tilde Z\tilde H_\Psi/c$, anti-Hermitian</td>
+<td><strong>theorem</strong></td>
+</tr>
+<tr>
+<td>$9$</td>
+<td>the flow</td>
+<td>$G$</td>
+<td>$\exp(Gr'_t)$, norm-preserving</td>
+<td><strong>theorem</strong></td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>the reading</td>
+<td>$iA$ for $A\in\mathbb{B}_{\Phi}$</td>
+<td>a real number</td>
+<td><strong>theorem</strong></td>
+</tr>
+<tr>
+<td>$11$</td>
+<td>the frequencies</td>
+<td>the weight</td>
+<td>an observed number</td>
+<td><strong>import</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>And the imports that are not steps.</strong> Which $\tilde H_\Psi$ generates time, which axis a measurement uses, that the weights are frequencies, and what the state is after a measurement. Those four are outside the table because they are not consequences of anything in it.</p>
+<h2 id="step-1-the-element">Step 1 — The Element</h2>
+<p><strong>The definition is four real numbers and nothing else.</strong> A Hermitian element is</p>
+<p>$$
+\tilde H_\Psi=h_t\,e_t+i\bigl(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z\bigr)=h_t\,e_t+i\vec h_\Psi ,
+\qquad h_t,h'_x,h'_y,h'_z\in\mathbb{R},
+$$</p>
+<p>and it is Hermitian because the star leaves $h_te_t$ alone and turns $i\vec h_\Psi$ into $\overline{(i\vec h_\Psi)^{\natural}}=i\vec h_\Psi$. <strong>The scalar slot is real and the three vector slots are purely imaginary</strong>, which is the entire content of "$\Psi$" in the glyph.</p>
+<p><strong>The matrix image is the general qubit observable.</strong> With $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$,</p>
+<p>$$
+\mathsf M_2(\tilde H_\Psi)=h_tI_2+h'_x\sigma_1+h'_y\sigma_2+h'_z\sigma_3 ,
+$$</p>
+<p>which is every Hermitian $2\times2$ matrix and every Hermitian $2\times2$ matrix only. <strong>"Hermitian biquaternion" and "qubit observable" are therefore one object under two names</strong>, and no identification is being made that is not an isomorphism of $\mathbb{C}$-algebras.</p>
+<p><strong>Why the observable lives in $\mathbb{B}_{\Psi}$ and not in $\mathbb{B}$.</strong> A general element has complex coefficients in all four slots and its eigenvalues are complex. The corpus states the reason exactly: the sector, not the algebra, is the home of the observables, because every element of the sector has a real spectrum and its spectral projectors lie in the sector again. Step 2 proves both halves of that sentence.</p>
+<h2 id="step-2-the-spectrum">Step 2 — The Spectrum</h2>
+<h3 id="the-theorem">The theorem</h3>
+<p><strong>Statement.</strong> Every $\tilde H_\Psi\in\mathbb{B}_{\Psi}$ factors through two idempotents of its own axis with real eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$:</p>
+<p>$$
+\tilde H_\Psi=\bigl(h_t+\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},1}(\vec u_\Psi)+\bigl(h_t-\lvert\vec h_\Psi\rvert\bigr)\tilde\Pi_{\mathrm{id},2}(\vec u_\Psi),
+\qquad
+\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
+$$</p>
+<p>with $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$.</p>
+<p><strong>Proof.</strong> One multiplication, and it is the single algebraic accident on which the whole of quantum mechanics rests in this framework:</p>
+<p>$$
+(i\vec u)^{2}=i^{2}\vec u^{2}=(-e_t)\bigl(-\lvert\vec u\rvert^{2}e_t\bigr)=+\lvert\vec u\rvert^{2}e_t=+e_t .
+$$</p>
+<p><strong>The element $i\vec u$ is a square root of $+e_t$, not of $-e_t$.</strong> Hence $\tilde\Pi^{2}=\tfrac14(e_t+2i\vec u+(i\vec u)^{2})=\tfrac14(2e_t+2i\vec u)=\tilde\Pi$; the two cross terms cancel, $\tilde\Pi_1\tilde\Pi_2=\tfrac14(e_t-(i\vec u)^{2})=0$; and $\tilde\Pi_1+\tilde\Pi_2=e_t$. Expanding the right-hand side returns $h_te_t+i\vec h_\Psi$. ∎</p>
+<p><strong>The sign in $(i\vec u)^2=+e_t$ is the whole difference between the two sectors.</strong> In $\mathbb{B}_{\Phi}$ the corresponding candidate is $\tfrac12(e_t+\vec u)$ with $\vec u$ a <em>real</em> unit vector, and $\vec u^{2}=-\lvert\vec u\rvert^{2}e_t=-e_t$, so</p>
+<p>$$
+\bigl(\tfrac12(e_t+\vec u)\bigr)^{2}=\tfrac14\bigl(e_t+2\vec u+\vec u^{2}\bigr)=\tfrac14\bigl(2\vec u\bigr)=\tfrac12\vec u\ne\tfrac12(e_t+\vec u).
+$$</p>
+<p><strong>There are no idempotents of that shape in the material sector, and therefore no spectral projectors and therefore no measurements.</strong> This is not a convention about where to put the observables; it is the arithmetic of $\vec e_{\imath}^{2}=-e_t$ against $(i\vec e_{\imath})^{2}=+e_t$. <a href="../articles_maths/the-spin-one-anti-hermitian-subspace.html">The Spin-One Anti-Hermitian Subspace</a> states the same fact from the other side: the carrier of spin one is the vector part, and its closure is $\mathbb{B}_{\Phi}$, which is a Lie algebra and not an observable algebra.</p>
+<h3 id="worked-case-1-an-observable-all-four-numbers">Worked case 1 — an observable, all four numbers</h3>
+<p><strong>Take</strong> $h_t=1$, $\vec h_\Psi=(0.3,0.4,0)$, so $\lvert\vec h_\Psi\rvert=0.5$ and $\vec u=(0.6,0.8,0)$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+<th>check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde H_\Psi$</td>
+<td>$1.0\,e_t+0.3i\vec e_x+0.4i\vec e_y$</td>
+<td>$\tilde H_\Psi^{*}=\tilde H_\Psi$ ✓</td>
+</tr>
+<tr>
+<td>eigenvalues</td>
+<td>$\eta_+=1.5$, $\eta_-=0.5$</td>
+<td>sum $2=2h_t$ ✓, product $0.75=N$ ✓</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},1}$</td>
+<td>$0.5\,e_t+0.3i\vec e_x+0.4i\vec e_y$</td>
+<td>$\tilde\Pi^{2}=\tilde\Pi$ to $10^{-16}$ ✓</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},2}$</td>
+<td>$0.5\,e_t-0.3i\vec e_x-0.4i\vec e_y$</td>
+<td>$\tilde\Pi_1\tilde\Pi_2=0$ ✓</td>
+</tr>
+<tr>
+<td>reconstruction</td>
+<td>$1.5\tilde\Pi_1+0.5\tilde\Pi_2$</td>
+<td>residual $5.6\times10^{-17}$ ✓</td>
+</tr>
+<tr>
+<td>$\mathrm{Sc}\tilde\Pi_{\mathrm{id}}$</td>
+<td>$0.5$</td>
+<td>equal for both, which is what makes the pair a partition of the unit</td>
+</tr>
+<tr>
+<td>$N(\tilde\Pi_{\mathrm{id}})$</td>
+<td>$0$ to $10^{-17}$</td>
+<td><strong>the projector is null</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two entries of the table are worth naming now and using later.</strong> $\mathrm{Sc}\tilde\Pi=\tfrac12$ makes the resolution of the unit a partition of one; $N(\tilde\Pi)=0$ makes the projector a zero divisor, which is Step 4's "a pure state is a null element".</p>
+<h3 id="the-projectors-are-a-two-sphere-and-that-sphere-is-the-state-spaces-boundary">The projectors are a two-sphere, and that sphere is the state space's boundary</h3>
+<p>The family $\{\tilde\Pi_{\mathrm{id},1}(\vec u):\lvert\vec u\rvert=1\}$ is indexed by the unit sphere $S^{2}$, with $\tilde\Pi_{\mathrm{id},1}(-\vec u)=\tilde\Pi_{\mathrm{id},2}(\vec u)$, so the <em>unordered pair</em> is indexed by $\mathbb{RP}^{2}$ and the ordered pair by $S^{2}$. <strong>The Bloch sphere appears here, before any state is mentioned, as the set of measurement axes.</strong> The mathematics is <a href="../articles_maths/the-spectral-theorem-the-hermitian-case-and-the-sphere-of-idempotents.html">The Spectral Theorem: the Hermitian Case and the Sphere of Idempotents</a>, which proves the same statement for $\mathrm{Herm}(2)$ without the biquaternion letters; the two are the same theorem.</p>
+<h2 id="step-3-positivity-why-it-is-a-condition-on-the-pair-math147">Step 3 — Positivity: Why It Is a Condition on the Pair $(\mathrm{Sc},N)$</h2>
+<h3 id="the-four-equivalent-forms-proved">The four equivalent forms, proved</h3>
+<p><strong>Statement.</strong> For $\tilde H_\Psi=h_te_t+i\vec h_\Psi$,</p>
+<p>$$
+\tilde H_\Psi\ge0\iff\eta_+\ge0\ \text{and}\ \eta_-\ge0\iff h_t\ge\lvert\vec h_\Psi\rvert\iff N(\tilde H_\Psi)\ge0\ \text{and}\ h_t\ge0 .
+$$</p>
+<p><strong>Proof.</strong> The first equivalence is the definition of positivity by the spectrum. The second is Step 2's eigenvalues: $h_t-\lvert\vec h_\Psi\rvert\ge0$ is the stronger of the two conditions. For the third, note $N=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}=(h_t-\lvert\vec h_\Psi\rvert)(h_t+\lvert\vec h_\Psi\rvert)$, so $N\ge0$ with $h_t\ge0$ is exactly the second. ∎</p>
+<p><strong>The third form is Sylvester's criterion.</strong> For a $2\times2$ Hermitian matrix $\mathsf M$, positivity is $\operatorname{tr}\mathsf M\ge0$ and $\det\mathsf M\ge0$ — because the two roots of $\lambda^{2}-(\operatorname{tr}\mathsf M)\lambda+\det\mathsf M$ are non-negative exactly when their sum and product are. <strong>And in this algebra $\operatorname{tr}\mathsf M_2=2\,\mathrm{Sc}$ and $\det\mathsf M_2=N$.</strong> So:</p>
+<p>$$
+\boxed{\ \tilde H_\Psi\ge0\iff 2\,\mathrm{Sc}(\tilde H_\Psi)\ge0\ \text{and}\ N(\tilde H_\Psi)\ge0\ }
+$$</p>
+<p><strong>Two forms, one criterion, neither sufficient alone.</strong> The definite form gives the sum of the roots; the indefinite form gives their product. <strong>This is the whole answer to "how can an indefinite form define a positive state": it cannot, and it is not asked to. It supplies the product and the other form supplies the sum.</strong></p>
+<h3 id="what-each-form-does-not-do">What each form does <em>not</em> do</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the false statement</th>
+<th>the counterexample</th>
+<th>what it gets wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"$N\ge0$ is positivity"</td>
+<td>$\tilde H_\Psi=-e_t$: $N=1\ge0$, eigenvalues $-1,-1$</td>
+<td>the double cone, not the positive half</td>
+</tr>
+<tr>
+<td>"$2\,\mathrm{Sc}\ge0$ is positivity"</td>
+<td>$\tilde H_\Psi=0.3e_t+0.4i\vec e_x$: $2\,\mathrm{Sc}=0.6&gt;0$ but $N=-0.07$, eigenvalue $-0.1$</td>
+<td>the trace half-space, not the cone</td>
+</tr>
+<tr>
+<td>"positivity is $H\ge0$"</td>
+<td>$H$ is positive definite on the whole sector, so every element passes</td>
+<td>vacuous</td>
+</tr>
+<tr>
+<td>"$N=0$ is the boundary of positivity"</td>
+<td>$N=0$ is the <strong>whole</strong> zero-divisor cone, of which only the half with $h_t\ge0$ is the boundary</td>
+<td>past-pointing null elements are excluded</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The second row is the one that catches readers, and it is worth a full worked case.</strong></p>
+<h3 id="worked-case-2-an-element-with-a-positive-trace-that-is-not-positive">Worked case 2 — an element with a positive trace that is not positive</h3>
+<p><strong>Take</strong> $\tilde H'=0.3\,e_t+0.4i\vec e_x$. Then $2\,\mathrm{Sc}\tilde H'=0.6&gt;0$, and $N=0.09-0.16=-0.07&lt;0$. The eigenvalues are $0.7$ and $-0.1$. <strong>The trace is positive and the element is not an observable of a positive quantity</strong>: one outcome is negative. A state built on it would assign a negative probability, and the criterion detects the failure in the second form and not in the first.</p>
+<h3 id="the-geometric-picture-and-what-cut-by-the-weight-means">The geometric picture, and what "cut by the weight" means</h3>
+<p>The set $\{h_t\ge\lvert\vec h_\Psi\rvert\}\subset\mathbb{R}^{4}$ is a <strong>circular cone</strong> with apex at the origin, opening along the $e_t$ axis, of half-angle $45^{\circ}$. Its closure is the future light cone of a four-vector in the metric $\mathrm{diag}(1,-1,-1,-1)$, which is $-N$. <strong>The cone of positive observables and the future causal cone of the interval are the same cone in the same four coordinates</strong>; the only difference is the name, which is "energy" in one reading and "positivity" in the other.</p>
+<p><strong>"Cut by the weight" is an affine hyperplane.</strong> Intersecting the cone with $\{\mathrm{Sc}=\tfrac12\}$ gives a compact convex body: the cone is $4$-dimensional and homogeneous, the slice is $3$-dimensional and bounded. <strong>The slice is the state space, and the cone is the space of unnormalised states and of observables at once.</strong> Unnormalised, the two are the same set; the difference between an observable and a state is <em>only</em> which of them has been put on the slice.</p>
+<p><strong>The weight is not a fourth coordinate and not a functional of the state alone.</strong> It is the linear functional $\mathrm{Sc}$; the slice is its level set; the value $\tfrac12$ is chosen so that $2\,\mathrm{Sc}\tilde e_t=1$, that is, so that the unit has weight one.</p>
+<h2 id="step-4-the-state">Step 4 — The State</h2>
+<h3 id="the-definition-and-why-the-slice-is-a-convention-while-the-functional-is-not">The definition, and why the slice is a convention while the functional is not</h3>
+<p><strong>Definition.</strong> A state is a positive element at unit weight:</p>
+<p>$$
+\tilde{Ϛ}_\Psi=\tfrac12\bigl(e_t+i\vec s_\Psi\bigr),\qquad \lvert\vec s_\Psi\rvert\le1 ,
+$$</p>
+<p>so that $2\,\mathrm{Sc}\tilde{Ϛ}_\Psi=1$ and $\tilde{Ϛ}_\Psi\ge0$ are the two conditions, and the four real numbers of a general sector element have been reduced to three by the first and confined to a ball by the second.</p>
+<p><strong>Among positive functionals the scalar part is the only invariant one.</strong> A positive functional on the cone is $X\mapsto\langle A,X\rangle_{*}$ with $A\ge0$, so demanding invariance under the unitary action, $f(\tilde UX\tilde U^{*})=f(X)$ for every unitary $\tilde U$, forces $A$ to commute with every unitary, hence to be central, hence $A=\lambda e_t$. <strong>So the normalisation is unique up to scale</strong>, and the scale is the only freedom.</p>
+<p><strong>The same uniqueness in the algebra's own terms.</strong> A linear functional vanishing on commutators is a multiple of the trace, because $M_2$ is simple and $[M_2,M_2]=\mathfrak{sl}_2$ has codimension one; in the algebra that is $\mathrm{Sc}(XY)=\mathrm{Sc}(YX)$. <strong>One theorem, two statements, one addressed to the group and one to the product.</strong></p>
+<p><strong>The value is the convention.</strong> Choosing the scale is choosing what the unit weighs. $\tau=\tfrac12$ is the choice $2\,\mathrm{Sc}\tilde{Ϛ}=1$, that is $\operatorname{tr}\mathsf M_2(\tilde{Ϛ})=1$, which is the statement that the two outcomes of a projective measurement sum to one. <strong>Any other $\tau$ gives the same probabilities</strong>, because the weight is a ratio; proper normalisation is a slice and not a law.</p>
+<p><strong>The pairing is the only one compatible with the product.</strong> Suppose a sesquilinear form $\beta$ satisfies $\beta(AX,Y)=\beta(X,A^{*}Y)$ for every $A$ — the statement that an element can be moved across the product. Every sesquilinear form is $\beta(X,Y)=\mathrm{Sc}(X^{*}CY)$ for a unique $C$; the demand becomes $A^{*}C=CA^{*}$ for every $A$, so $C$ commutes with the whole algebra, hence is central, hence $C=\lambda e_t$. <strong>Therefore $\beta=\lambda\langle\cdot,\cdot\rangle_{*}$: the probability pairing is not chosen from a menu, it is the only one there is.</strong> What is chosen is again the scale.</p>
+<h3 id="purity-and-impurity-are-the-two-forms">Purity and impurity are the two forms</h3>
+<p>$$
+\langle\tilde{Ϛ}_\Psi\rangle_{*}=\tfrac14\bigl(1+r^{2}\bigr),\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\bigl(1-r^{2}\bigr),\qquad r=\lvert\vec s_\Psi\rvert .
+$$</p>
+<p>The purity is usually written $2\langle\tilde{Ϛ}\rangle_{*}=\tfrac12(1+r^{2})$ and equals $\operatorname{tr}\bigl(\mathsf M_2(\tilde{Ϛ})^{2}\bigr)$; the linear entropy is $S_{\mathrm{lin}}=2N=\tfrac12(1-r^{2})$ and equals $1-\operatorname{tr}\bigl(\mathsf M_2(\tilde{Ϛ})^{2}\bigr)$. <strong>They are complementary, and the two forms are the two halves of the same statement.</strong> At $r=0$, $\langle\cdot\rangle_{*}=\tfrac14$ and $N=\tfrac14$: the maximally mixed state is the one place where the definite and indefinite forms agree on the sector.</p>
+<h3 id="worked-case-3-a-mixed-state-every-number">Worked case 3 — a mixed state, every number</h3>
+<p><strong>Take</strong> $\vec s_\Psi=(0.3,0.4,0)$, $r=0.5$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+<th>check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde{Ϛ}_\Psi$</td>
+<td>$0.5\,e_t+0.15i\vec e_x+0.2i\vec e_y$</td>
+<td>$2\,\mathrm{Sc}=1$ ✓</td>
+</tr>
+<tr>
+<td>$\mathsf M_2(\tilde{Ϛ}_\Psi)$</td>
+<td>$\begin{pmatrix}0.5&amp;0.15-0.2i\\ 0.15+0.2i&amp;0.5\end{pmatrix}$</td>
+<td>Hermitian ✓, $\operatorname{tr}=1$ ✓</td>
+</tr>
+<tr>
+<td>eigenvalues</td>
+<td>$0.75$, $0.25$</td>
+<td>$\tfrac12(1\pm r)$ ✓</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$0.1875$</td>
+<td>$=\det\mathsf M_2$ ✓ $=\tfrac14(1-r^{2})$ ✓</td>
+</tr>
+<tr>
+<td>$\langle\cdot\rangle_{*}$</td>
+<td>$0.3125$</td>
+<td>$=\tfrac14(1+r^{2})$ ✓</td>
+</tr>
+<tr>
+<td>purity</td>
+<td>$0.625$</td>
+<td>$=\tfrac12(1+r^{2})$ ✓</td>
+</tr>
+<tr>
+<td>$S_{\mathrm{lin}}$</td>
+<td>$0.375$</td>
+<td>$=\tfrac12(1-r^{2})=2N$ ✓</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The matrix column is the bridge to the standard formalism, and its two entries are the two forms</strong>: the trace is $2\,\mathrm{Sc}$ and the determinant is $N$. A reader who knows the density matrix will recognise the table as $\varrho=\tfrac12(I+\vec s\cdot\vec\sigma)$ with $\operatorname{tr}\varrho=1$ and $\det\varrho=\tfrac14(1-\lvert\vec s\rvert^{2})$.</p>
+<h3 id="the-pure-states-are-the-null-elements-and-this-is-why-the-state-is-a-ray">The pure states are the null elements, and this is why the state is a ray</h3>
+<p><strong>At $r=1$</strong> the eigenvalues are $1$ and $0$, so $\tilde{Ϛ}_\Psi=\tilde\Pi_{\mathrm{id},1}(\vec u_s)$, an idempotent. Then $N=0$ and $\mathrm{Sc}=\tfrac12$: <strong>the state of maximal information is annihilated by the quaternionic norm while the Hermitian norm is at its maximum</strong>, $\langle\cdot\rangle_{*}=\tfrac12$. Both statements hold because the two forms are different, and confusing them produces the false claim that a pure state is "trivial".</p>
+<p><strong>$N=0$ means no inverse.</strong> $N$ is the determinant, so a pure state is a zero divisor: there is no element whose product with it returns the unit. <strong>"A state is a ray and not a vector" is the geometric name for that algebra</strong>, and the central phase is what the rank-one map $\xi\mapsto\xi\xi^{*}$ loses.</p>
+<h3 id="worked-case-4-the-pure-state-and-the-zero-divisor">Worked case 4 — the pure state, and the zero divisor</h3>
+<p><strong>Take</strong> $\vec s_\Psi=(0.6,0.8,0)$, $r=1$.</p>
+<p>$N=\tfrac14(1-1)=0$ to $10^{-17}$; eigenvalues $1$ and $0$; $\tilde{Ϛ}_\Psi^{2}=\tilde{Ϛ}_\Psi$; $\mathrm{Sc}=\tfrac12$. <strong>A pure state is simultaneously an idempotent, a projector, a null element, a zero divisor, an extreme point of the ball and a point of the two-sphere.</strong> Six names, one element, and every one of them is a theorem about $N$ and $\mathrm{Sc}$.</p>
+<h3 id="worked-case-5-the-state-of-a-particle-of-definite-velocity">Worked case 5 — the state of a particle of definite velocity</h3>
+<p><strong>The corpus's own reading, and its numbers.</strong> For a particle of mass $m$ and velocity $\vec v$,</p>
+<p>$$
+\vec s_\Psi=-\frac{\vec v}{c},\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}=\tfrac14\gamma^{-2},\qquad S_{\mathrm{lin}}=\tfrac12\gamma^{-2}.
+$$</p>
+<p><strong>At $\beta=0.6$</strong>: $\gamma=1.25$, $r=0.6$, $N=\tfrac14(0.8)^{2}=0.16$, $S_{\mathrm{lin}}=0.32$. The state is mixed, the ball's radius is the speed fraction, and the centre of the ball is the particle at rest with $S_{\mathrm{lin}}=\tfrac12$.</p>
+<p><strong>The positivity of the state and the causality of the momentum are one inequality.</strong> $\lvert\vec s_\Psi\rvert\le1\iff\lvert\vec v\rvert\le c\iff E\ge\lvert\vec p\rvert c\iff$ the four-momentum is future timelike or null. <strong>A spacelike momentum gives $\lvert\vec s\rvert&gt;1$, which is not a state; a null momentum gives a pure state; the boundary of the ball is the speed of light.</strong> The ball is the Klein model of hyperbolic three-space and a boost is a hyperbolic translation.</p>
+<p><strong>This is the sharpest statement in the whole construction and it is worth pausing on.</strong> The same cone that Step 3 identified with the positivity of an observable is, under the reading $\vec s_\Psi=-\vec v/c$, the causal cone of relativistic kinematics. The two readings are not analogous; they are the same inequality on the same coordinates.</p>
+<h2 id="step-5-the-born-weight">Step 5 — The Born Weight</h2>
+<h3 id="the-derivation-in-full">The derivation, in full</h3>
+<p><strong>Definition.</strong></p>
+<p>$$
+\langle\tilde H_\Psi\rangle_{\tilde{Ϛ}_\Psi}=\frac{\langle\tilde{Ϛ}_\Psi,\tilde H_\Psi\rangle_{*}}{\langle\tilde{Ϛ}_\Psi,e_t\rangle_{*}}=\frac{\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*}\bigr)}{\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\bigr)} .
+$$</p>
+<p><strong>The numerator, computed.</strong> With $\tilde{Ϛ}=\tfrac12(e_t+i\vec s)$ and $\tilde H=h_te_t+i\vec h$,</p>
+<p>$$
+\tilde{Ϛ}\tilde H=\tfrac12\Bigl[\bigl(h_t+\vec s\cdot\vec h\bigr)e_t+i\bigl(h_t\vec s+\vec h\bigr)-\vec s\times\vec h\Bigr],
+$$</p>
+<p>because $-\vec s\vec h=\vec s\cdot\vec h-\vec s\times\vec h$. <strong>The cross product is a real pure quaternion and has no scalar part</strong>, so the scalar part of the product is already $\tfrac12(h_t+\vec s\cdot\vec h)$, and the weight is that scalar part over $\mathrm{Sc}\tilde{Ϛ}=\tfrac12$:</p>
+<p><strong>The quotient</strong> is</p>
+<p>$$
+\boxed{\ \langle\tilde H_\Psi\rangle_{\tilde{Ϛ}_\Psi}=h_t+\vec s_\Psi\cdot\vec h_\Psi\ }
+$$</p>
+<p><strong>Three structural remarks.</strong> The weight is affine in the observable's four numbers and linear in the state's three; <strong>it is the only such function</strong>, because the pairing is fixed by the product (Step 4). The star in the numerator is the identity on the sector, so on Hermitian arguments the weight is the symmetric bilinear form $h_{1t}h_{2t}+\vec h_1\cdot\vec h_2$ — <strong>the Euclidean inner product of $\mathbb{R}^{4}$, restricted to the cone.</strong> It is kept in the formula because it is the pairing that is positive definite on the whole algebra and because it survives the extension to maps.</p>
+<h3 id="the-three-probability-properties-are-theorems">The three probability properties are theorems</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>why</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>reality</strong></td>
+<td>for two Hermitian elements the star is the identity twice, so the pairing is real</td>
+<td>theorem</td>
+</tr>
+<tr>
+<td><strong>positivity</strong></td>
+<td>if $\tilde{\mathcal E}\ge0$ and $\tilde{Ϛ}\ge0$ then $2\,\mathrm{Sc}(\tilde{\mathcal E}\tilde{Ϛ})\ge0$: write both in one idempotent family, and the scalar part is a sum of products of non-negative numbers</td>
+<td>theorem</td>
+</tr>
+<tr>
+<td><strong>normalisation</strong></td>
+<td>a resolution of the unit sums to $e_t$, and the pairing is linear in its first slot</td>
+<td>theorem</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The positivity proof is the only one that needs work, and it needs the spectral theorem of Step 2.</strong> The product of two positive elements is not Hermitian — $(i\vec e_x)(i\vec e_y)=-\vec e_z$ is anti-Hermitian — but its <strong>scalar part</strong> is real and non-negative, and the reason is that both elements can be written in the same idempotent family, where the scalar part becomes $\sum_k\eta_k(\tilde{\mathcal E})\,\eta_k(\tilde{Ϛ})$ with every factor $\ge0$. <strong>This is why the framework can use a product of elements where the standard formalism uses a trace</strong>: the trace of a product of positive matrices is positive for the same reason, and the scalar part <em>is</em> half that trace.</p>
+<h3 id="worked-case-6-the-weight-computed-three-ways">Worked case 6 — the weight, computed three ways</h3>
+<p><strong>With case 1's observable and case 3's state</strong>: $h_t+\vec s\cdot\vec h=1+0.3\cdot0.3+0.4\cdot0.4=1+0.25=1.25$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>route</th>
+<th>computation</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>coordinates</td>
+<td>$h_t+\vec s_\Psi\cdot\vec h_\Psi$</td>
+<td>$1.25$</td>
+</tr>
+<tr>
+<td>pairing</td>
+<td>$\mathrm{Sc}(\tilde{Ϛ}\tilde H^{*})/\mathrm{Sc}(\tilde{Ϛ})=0.625/0.5$</td>
+<td>$1.25$</td>
+</tr>
+<tr>
+<td>matrix</td>
+<td>$\operatorname{tr}(\mathsf M_2(\tilde{Ϛ})\mathsf M_2(\tilde H))/\operatorname{tr}\mathsf M_2(\tilde{Ϛ})$</td>
+<td>$1.25$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>All three agree, and the third is the standard formula.</strong> The factor two of the trace cancels in the ratio, as it must.</p>
+<h3 id="worked-case-7-a-two-outcome-measurement">Worked case 7 — a two-outcome measurement</h3>
+<p><strong>The projector along the observable's own axis</strong>, $\tilde\Pi_{\mathrm{id},1}(\vec u)=\tfrac12(e_t+i\vec u)$ with $\vec u=(0.6,0.8,0)$:</p>
+<p>$$
+p_+=\frac{\mathrm{Sc}\bigl(\tilde{Ϛ}\tilde\Pi_{\mathrm{id},1}\bigr)}{\mathrm{Sc}\tilde{Ϛ}}=\tfrac12\bigl(1+\vec u\cdot\vec s_\Psi\bigr)=\tfrac12\bigl(1+0.5\bigr)=0.75,\qquad p_-=0.25,\qquad p_++p_-=1 .
+$$</p>
+<p><strong>The two weights sum to one because the two projectors sum to the unit</strong>, and the pairing is linear in its first slot. <strong>This is an analyser transmission law</strong>, and its content is exhausted by the two numbers.</p>
+<h3 id="worked-case-8-the-half-angle-law-and-the-double-cover">Worked case 8 — the half-angle law and the double cover</h3>
+<p><strong>A pure state at $60^{\circ}$ from the measurement axis</strong>: $\vec u\cdot\vec s=\cos 60^{\circ}=0.5$, so $p_+=\tfrac12(1.5)=0.75$, and $\cos^{2}(60^{\circ}/2)=\cos^{2}30^{\circ}=0.75$ ✓.</p>
+<p><strong>The factor of a half in the angle is the double cover.</strong> The state lives in the sector, where the axis is a direction in $\mathbb{R}^{3}$; the state vector lives in the module, where the same ray is reached by a spinor and the spinor's angle is half the direction's. <strong>The sector sees $\cos^{2}(\theta/2)=\tfrac12(1+\cos\theta)$, which is quadratic in the spinor and affine in the direction.</strong></p>
+<h2 id="step-6-the-variance">Step 6 — The Variance</h2>
+<p><strong>Definition and formula.</strong></p>
+<p>$$
+\bigl\langle\tilde H_\Psi^{2}\bigr\rangle-\bigl\langle\tilde H_\Psi\bigr\rangle^{2}=\bigl(1-r^{2}\cos^{2}\theta\bigr)\lvert\vec h_\Psi\rvert^{2}.
+$$</p>
+<p><strong>Proof.</strong> $\tilde H^{2}=(h_t^{2}+\lvert\vec h\rvert^{2})e_t+2h_ti\vec h$, whose weight is $h_t^{2}+\lvert\vec h\rvert^{2}+2h_t\vec s\cdot\vec h$; subtract $(h_t+\vec s\cdot\vec h)^{2}$ and use $\vec s\cdot\vec h=r\lvert\vec h\rvert\cos\theta$. ∎</p>
+<p><strong>The two factors are the two reasons for failing to predict</strong>: a direction that is not the observable's ($\cos^{2}\theta&lt;1$) and a radius below one ($r&lt;1$). <strong>The variance vanishes exactly at $r=1$ and $\cos^{2}\theta=1$</strong>, which is the statement that only a pure state can be an eigenstate of anything. On its own axis a mixed state still has the residue $(1-r^{2})\lvert\vec h\rvert^{2}$.</p>
+<h3 id="worked-case-9-the-variance-both-ways">Worked case 9 — the variance, both ways</h3>
+<p><strong>Case 1's observable, case 3's state, on the same axis</strong> ($\cos\theta=1$, $r=0.5$, $\lvert\vec h\rvert=0.5$): the formula gives $0.25(1-0.25)=0.1875$.</p>
+<p><strong>Direct</strong>: $\langle\tilde H^{2}\rangle=1.75$ and $\langle\tilde H\rangle^{2}=1.5625$, so the variance is $0.1875$ ✓. <strong>At $r=0$ it is $\lvert\vec h\rvert^{2}=0.25$, its largest value; at $r=1$ it is zero.</strong></p>
+<h2 id="step-7-effects-and-povms">Step 7 — Effects and POVMs</h2>
+<p><strong>An effect is an element of the order interval.</strong></p>
+<p>$$
+\tilde{\mathcal E}_\Psi=ae_t+i\vec w\in[0,e_t]\iff a\ge\lvert\vec w\rvert\ \text{and}\ 1-a\ge\lvert\vec w\rvert\iff0\le a\le1,\ \lvert\vec w\rvert\le\min(a,1-a).
+$$</p>
+<p><strong>The two inequalities are Step 3 applied twice</strong>, to $\tilde{\mathcal E}\ge0$ and to $e_t-\tilde{\mathcal E}\ge0$. The interval is a double cone with apexes at $0$ and at $e_t$ and widest at $a=\tfrac12$; <strong>the projections are its extreme points and no projection is in its interior.</strong></p>
+<p><strong>A resolution of the unit is a measurement.</strong> For $\{\tilde{\mathcal E}_k\}$ with $\tilde{\mathcal E}_k\ge0$ and $\sum_k\tilde{\mathcal E}_k=e_t$,</p>
+<p>$$
+p_k=\frac{\mathrm{Sc}\bigl(\tilde{\mathcal E}_k\tilde{Ϛ}\bigr)}{\mathrm{Sc}\tilde{Ϛ}}=a_k+\vec w_k\cdot\vec s_\Psi,\qquad \sum_k a_k=1,\qquad \sum_k\vec w_k=0 .
+$$</p>
+<p><strong>The sum of the $a_k$ is one and the sum of the $\vec w_k$ is zero because the resolution sums to $e_t$</strong>, whose scalar part is one and whose vector part is zero. <strong>This is the biquaternion form of a POVM, and it is a theorem, not an axiom.</strong></p>
+<h3 id="worked-case-10-a-three-outcome-povm">Worked case 10 — a three-outcome POVM</h3>
+<p><strong>Take</strong> $\vec s_\Psi=(0.3,0.4,0)$ and the three effects with $a=(0.5,0.25,0.25)$ and</p>
+<p>$$
+\vec w_1=0.25\,(0.6,0.8,0),\qquad \vec w_2=\vec w_3=-0.125\,(0.6,0.8,0).
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sum a_k$</td>
+<td>$1$ ✓</td>
+</tr>
+<tr>
+<td>$\sum\vec w_k$</td>
+<td>$(0,0,0)$ ✓</td>
+</tr>
+<tr>
+<td>$\lvert\vec w_1\rvert\le a_1$ and $\le 1-a_1$</td>
+<td>$0.25\le0.5$ ✓</td>
+</tr>
+<tr>
+<td>$\lvert\vec w_2\rvert\le a_2$ and $\le1-a_2$</td>
+<td>$0.125\le0.25$ ✓</td>
+</tr>
+<tr>
+<td>$p_k=a_k+\vec w_k\cdot\vec s$</td>
+<td>$(0.625,\ 0.1875,\ 0.1875)$</td>
+</tr>
+<tr>
+<td>$\sum p_k$</td>
+<td>$1.0$ ✓</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The unsharpness is visible in the numbers</strong>: the first effect has $a_1=\tfrac12$ and $\lvert\vec w_1\rvert=0.25$, so it is intermediate between the sharp projector ($\lvert\vec w\rvert=a=\tfrac12$) and the trivial effect ($\vec w=0$).</p>
+<p><strong>What the interval does not supply is the post-measurement state.</strong> The interval gives statistics and nothing else; the update needs Kraus operators, which the algebra does not fix. <a href="../articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels</a> supplies them and proves the two facts that matter here: <strong>a completely positive map that is multiplicative is a conjugation</strong> (Choi rank one $\iff$ a single Kraus operator $\iff$ $N$ preserved), because $\mathbb{B}$ is simple and its only two-sided ideals are $0$ and itself; <strong>and so no channel is internal.</strong> Irreversibility and non-multiplicativity are one statement: any map that contracts the ball must carry the destroyed information somewhere the algebra does not reach.</p>
+<h2 id="step-8-dynamics-why-the-generator-is-anti-hermitian-and-why-math378-is-forced">Step 8 — Dynamics: Why the Generator Is Anti-Hermitian and Why $i$ Is Forced</h2>
+<h3 id="the-flow">The flow</h3>
+<p><strong>The equation and the generator.</strong></p>
+<p>$$
+\dot{\tilde\Xi}=G\tilde\Xi,\qquad G=-\frac{\tilde Z\tilde H_\Psi}{c},\qquad \tilde Z^{2}=-e_t,\qquad \tilde Z=\pm i ,
+$$</p>
+<p>so that $G=\mp i\tilde H_\Psi/c$ and $\tilde\Xi(r'_t)=\exp(Gr'_t)\tilde\Xi(0)$. <strong>Either root gives an anti-Hermitian $G$</strong> — $G^{*}=+\tilde Z\tilde H_\Psi/c=-G$, because $\tilde Z^{*}=-\tilde Z$ — so the pair $\pm i$ is the pair of time arrows and not a degeneracy of the construction; the sign is fixed by which direction of $r'_t$ the evolution runs.</p>
+<p><strong>Norm preservation is one line.</strong></p>
+<p>$$
+\frac{d}{dr'_t}2\,\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr)=2\,\mathrm{Sc}\bigl(\tilde\Xi^{*}(G^{*}+G)\tilde\Xi\bigr),
+$$</p>
+<p>which vanishes identically when $G^{*}+G=0$. <strong>The generator is anti-Hermitian, and the statement is not postulated: it is imposed by the demand that the norm not change.</strong></p>
+<h3 id="the-theorem-that-forces-math389-into-the-centre">The theorem that forces $i$ into the centre</h3>
+<p><strong>Statement.</strong> The norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for <strong>every</strong> Hermitian $\tilde H_\Psi$ exactly when $G$ is anti-Hermitian, and with $G=-\tilde Z\tilde H_\Psi/c$ this is exactly</p>
+<p>$$
+\tilde H_\Psi\tilde Z=\tilde Z\tilde H_\Psi\qquad\text{for every }\tilde H_\Psi\in\mathbb{B}_{\Psi},
+$$</p>
+<p>that is, $\tilde Z$ commutes with the whole sector, hence with the algebra the sector generates together with $i$ — that is, with $\mathbb{B}$ — so $\tilde Z$ lies in the centre $\mathbb{C}$, and with $\tilde Z^{2}=-e_t$ this gives $\tilde Z=\pm i$.</p>
+<p><strong>The argument has a converse that is the interesting half.</strong> Over the <strong>real quaternions</strong> $\mathbb{H}$ the Hermitian elements are the reals alone — too few to generate the algebra — so a non-central root such as $\vec e_x$ generates a norm-preserving flow for the Hamiltonians $\mathbb{H}$ admits. <strong>Over the biquaternions the Hermitian elements are rich enough that the exceptional roots fail.</strong> The complex numbers are therefore not a convenience of notation: <strong>they are the smallest coefficient field in which a Hermitian generator is available and the unit is central.</strong> This is the corpus's own argument, and it is the strongest structural statement in the state article.</p>
+<h3 id="worked-case-11-the-norm-conserved-and-the-norm-that-explodes">Worked case 11 — the norm conserved, and the norm that explodes</h3>
+<p><strong>Take</strong> $\tilde H_\Psi$ of case 1, $c=1$, and a random state vector $\tilde\Xi_0=(1+0i,\ 0.2+0.3i,\ 0,\ 0.1)$ with $2\,\mathrm{Sc}(\tilde\Xi_0^{*}\tilde\Xi_0)=2.28$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>generator</th>
+<th>$t=0$</th>
+<th>$t=0.5$</th>
+<th>$t=1$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G=-i\tilde H_\Psi$ (anti-Hermitian)</td>
+<td>$2.280000000000$</td>
+<td>$2.280000000000$</td>
+<td>$2.280000000000$</td>
+</tr>
+<tr>
+<td>$G=+\tilde H_\Psi$ (Hermitian)</td>
+<td>$2.28$</td>
+<td>—</td>
+<td>$33.08$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The first row is constant to twelve digits; the second explodes by a factor of fourteen in one unit of time.</strong> The difference is one factor of $i$, and it is the difference between an oscillation and an exponential.</p>
+<h3 id="worked-case-12-the-non-central-root-fails">Worked case 12 — the non-central root fails</h3>
+<p><strong>Take</strong> $\tilde Z=\vec e_x$ and $\tilde H_\Psi$ of case 1: $[\tilde H_\Psi,\vec e_x]$ has residual $0.8$, not zero. <strong>With $\tilde Z=i$ the commutator vanishes identically (residual $0.0$).</strong> So the exceptional root fails and the central one works, exactly as the theorem says.</p>
+<h3 id="remark-a-factor-of-math426-in-the-displayed-equation">Remark — a factor of $i$ in the displayed equation</h3>
+<p><strong>The corpus's display in <a href="../articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a> is</strong></p>
+<p>$$
+i\,c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad \tilde Z^{2}=-e_t,\qquad \text{solution }\exp(Gr'_t),\qquad G=-\frac{\tilde Z\tilde H_\Psi}{c}.
+$$</p>
+<p><strong>Solving the equation gives $G=-\frac{i\tilde Z\tilde H_\Psi}{c}$, which with $\tilde Z=i$ is $G=+\tilde H_\Psi/c$ — Hermitian, and therefore norm-<em>increasing</em>.</strong> The displayed <em>solution</em> is the correct one: $G=-\tilde Z\tilde H_\Psi/c$ with $\tilde Z=i$ is $-i\tilde H_\Psi/c$, anti-Hermitian, and it conserves the norm to twelve digits in worked case 11. <strong>So the two displays differ by a factor of $i$, and the physics selects the second</strong>: the equation consistent with the printed solution is</p>
+<p>$$
+i\,c\,\frac{\partial}{\partial r'_t}\tilde\Xi=-i\,\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad\text{equivalently}\qquad \frac{\partial}{\partial r'_t}\tilde\Xi=-\frac{\tilde Z\tilde H_\Psi}{c}\tilde\Xi .
+$$</p>
+<p><strong>This is a typographical defect in the parent article and it does not affect any conclusion there</strong>, because every later statement uses $G$'s anti-Hermiticity rather than the equation's exact form; but a reader who tries to verify the equation as printed will find the sign wrong, and that reader is the reason this remark exists.</p>
+<h2 id="step-9-the-two-sectors-meet-exactly-once-the-reading">Step 9 — The Two Sectors Meet Exactly Once: The Reading</h2>
+<p><strong>Every observable is $i$ times a material element.</strong> Since $i\,\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$, every $\tilde H_\Psi$ is uniquely $\tilde H_\Psi=iA$ with $A\in\mathbb{B}_{\Phi}$, namely $A=-i\tilde H_\Psi$ — which is the same element as Step 8's generator, $G=A/c$. <strong>The observable's generator and the anti-Hermitian element behind it are one object.</strong></p>
+<p><strong>The weight against the material element.</strong></p>
+<p>$$
+\langle iA\rangle_{\tilde{Ϛ}}=\frac{\mathrm{Sc}\bigl(\tilde{Ϛ}(iA)^{*}\bigr)}{\mathrm{Sc}\tilde{Ϛ}}=\frac{i\,\mathrm{Sc}\bigl(\tilde{Ϛ}A\bigr)}{\mathrm{Sc}\tilde{Ϛ}},
+$$</p>
+<p><strong>and the numerator is purely imaginary, so the factor $i$ makes the weight real.</strong> The reason is the sectors: $\tilde{Ϛ}$ is Hermitian, $A$ is anti-Hermitian, so $\tilde{Ϛ}A$ is anti-Hermitian, so its scalar part is purely imaginary. <strong>The $i$ of the map is exactly the $i$ that converts an imaginary scalar part into a real reading.</strong></p>
+<p><strong>This is where the two sectors interact, and it is the only place.</strong> An observable is an element of one sector; its material mirror is an element of the other; the weight pairs a state of one sector with an element of the other and the central $i$ is the conversion. <strong>Energy is the scalar part of a material element</strong> — the four-momentum's $E/c$ — and reading it requires an informational element to pair it with.</p>
+<h3 id="worked-case-13-the-reading-with-the-imaginary-numerator">Worked case 13 — the reading, with the imaginary numerator</h3>
+<p><strong>Case 1's observable and case 3's state.</strong> $A=-i\tilde H_\Psi=-ie_t+(0.3,0.4,0)$.</p>
+<p>$\mathrm{Sc}(\tilde{Ϛ}A)=-0.625i$; then $i(-0.625i)/0.5=+1.25$ ✓, real to $0$ imaginary part, and equal to $\langle\tilde H_\Psi\rangle$ computed directly. <strong>The imaginary numerator and the $i$ in front are one mechanism seen twice.</strong></p>
+<h3 id="the-dissipative-case-is-the-same-split">The dissipative case is the same split</h3>
+<p><strong>The effective generator</strong> with an eliminated channel is</p>
+<p>$$
+\tilde H_{\Psi,\mathrm{eff}}=\tilde H_\Psi-\tfrac{i}{2}\tilde\Gamma,\qquad \tilde\Gamma=\tilde\Gamma^{*}\ge0,
+$$</p>
+<p>that is $G=-i\tilde H_{\Psi,\mathrm{eff}}=-\tfrac12\tilde\Gamma-i\tilde H_\Psi$: <strong>Hermitian part $-\tfrac12\tilde\Gamma$, anti-Hermitian part $-i\tilde H_\Psi$.</strong> The squared norm obeys $\frac{d}{dr'_t}\langle\tilde\Xi\rangle_{*}=-\langle\tilde\Xi,\tilde\Gamma\tilde\Xi\rangle_{*}\le0$, so <strong>the sign of $\tilde\Gamma$ decides loss against gain</strong>, and an indefinite $\tilde\Gamma$ produces growth. <strong>The anti-Hermitian part of an effective generator is not a new element of the algebra</strong>: it describes the branch on which no jump has occurred, and the norm it loses is exactly the probability that a jump has occurred.</p>
+<p><strong>The same warning on the state space.</strong> With the Hilbert–Schmidt form $\langle X,Y\rangle_{\mathrm{HS}}=2\,\mathrm{Sc}(X^{*}Y)$, the commutator map $-i[\tilde H_\Psi,\cdot]$ is anti-Hermitian and preserves the norm; <strong>the jump part is generally neither Hermitian nor anti-Hermitian</strong> (the corpus measures the smallest distance to either form as $1.24$ over random single-jump terms). So anti-Hermiticity marks the reversible generator and nothing else.</p>
+<h2 id="step-10-the-group-and-why-it-is-math469">Step 10 — The Group, and Why It Is $U(2)$</h2>
+<p><strong>Two forms, two groups, one intersection.</strong></p>
+<p>$$
+\mathrm{Sc}\bigl(\Gamma_{\tilde U}(\tilde X)^{*}\Gamma_{\tilde U}(\tilde X)\bigr)=\mathrm{Sc}(\tilde X^{*}\tilde X)\ \forall\tilde X\iff\tilde U^{*}\tilde U=e_t\iff\tilde U\in U(2),
+$$</p>
+<p>$$
+\langle\Gamma_{\tilde U}(\tilde X)\rangle_{\natural}=\lvert N(\tilde U)\rvert^{2}\langle\tilde X\rangle_{\natural}\iff \lvert N(\tilde U)\rvert=1\iff\tilde U\in U(1)\cdot SL(2,\mathbb{C}).
+$$</p>
+<p><strong>Positivity alone survives every invertible congruence</strong> — the eigenvalues of $\tilde U\tilde X\tilde U^{*}$ keep their signs — <strong>and the slice survives only the unitary group. The state space is the intersection</strong>, which is $U(2)$ and nothing larger.</p>
+<p><strong>The physical content is a relativistic statement.</strong> A boost is not unitary in this sense: it is $\exp(i\theta\vec u/2)$, Hermitian of unit $N$, and it moves a mixed state off the slice. <strong>A preparation is Lorentz-covariant as a ray and not as a normalised state.</strong></p>
+<h3 id="worked-case-14-a-boost-and-the-velocity-addition-law">Worked case 14 — a boost, and the velocity-addition law</h3>
+<p><strong>Take</strong> $\theta=0.5$ along $\vec e_x$ and case 3's state with $r=0.5$ on the same axis. The rotor is $\tilde U_{\mathrm b}=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec e_x$, Hermitian with $N=1$.</p>
+<p>$\Gamma_{\tilde U_{\mathrm b}}(\tilde{Ϛ})=\tilde U\tilde{Ϛ}\tilde U^{*}$ evaluates to</p>
+<p>$$
+0.6941\,e_t+0.5425\,i\vec e_x ,
+$$</p>
+<p>whose scalar part is $0.6941$ — <strong>not $\tfrac12$, so the image is not a state</strong> — while $0.6941=\tfrac12(\cosh\theta+r\sinh\theta)$ exactly. Renormalised, the radius is</p>
+<p>$$
+r'=\frac{0.5425}{0.6941}=0.7815=\frac{r+\tanh\theta}{1+r\tanh\theta},
+$$</p>
+<p><strong>the velocity-addition law, to the last digit.</strong> The mixed state's radius has <em>increased</em>, so the boost has made the state <strong>more pure</strong>, and in the limit of the speed of light it is pure — which is the same statement as $N=\tfrac14\gamma^{-2}$ falling with $\gamma$. Rapidity adds like a velocity and the ball is the Klein model.</p>
+<h2 id="step-11-two-readings-that-are-not-steps">Step 11 — Two Readings That Are Not Steps</h2>
+<p><strong>Both are quoted in the corpus as readings of $N$ and neither adds a law.</strong></p>
+<p><strong>Thermal.</strong> The Gibbs state of $\tilde H_\Psi$ is the state with $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$. Then $p_+=\tfrac12(1-\tanh(\beta\lvert\vec h\rvert))=1/(1+e^{2\beta\lvert\vec h\rvert})$ and $p_-/p_+=e^{2\beta\lvert\vec h\rvert}$, <strong>the Boltzmann ratio of two levels split by $2\lvert\vec h\rvert$.</strong> At small $\beta$, $\lvert\vec s\rvert\approx\beta\lvert\vec h\rvert$: <strong>Curie's law.</strong> The centre of the ball is the infinite-temperature state and the boundary is unreachable at finite temperature.</p>
+<p><strong>Entanglement.</strong> For a pure state of two carrier copies the reduced state of one copy is a state of the sector and its concurrence is $\mathcal{C}=2\sqrt{N}$. <strong>A maximally entangled pair has $N=\tfrac14$ and $\mathcal{C}=1$; a product state has $N=0$ and $\mathcal{C}=0$.</strong></p>
+<h3 id="worked-case-15-gibbs-curie-and-the-boltzmann-ratio">Worked case 15 — Gibbs, Curie, and the Boltzmann ratio</h3>
+<p><strong>Take</strong> $\beta=1.3$, $\lvert\vec h\rvert=0.5$. Then $\tanh(0.65)=0.5717$, $p_+=0.21417$, and $1/(1+e^{1.3})=0.21417$ ✓. The ratio is $3.6693$ and $e^{1.3}=3.6693$ ✓.</p>
+<p><strong>Curie</strong>: $\lvert\vec s\rvert/(\beta\lvert\vec h\rvert)$ is $0.7616$ at $\beta=2$, $0.9242$ at $\beta=1$, $0.9948$ at $\beta=0.25$ — <strong>tending to one as $\beta\to0$, which is the linear regime.</strong></p>
+<h3 id="worked-case-16-concurrence">Worked case 16 — concurrence</h3>
+<p><strong>Take</strong> $\lvert\psi\rangle=\cos\alpha\lvert00\rangle+\sin\alpha\lvert11\rangle$, whose reduced state is $\tfrac12(e_t+i\cos2\alpha\,\vec e_z)$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\alpha$</th>
+<th>$r=\cos2\alpha$</th>
+<th>$N$</th>
+<th>$2\sqrt N$</th>
+<th>$\sin2\alpha$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\pi/4$</td>
+<td>$0$</td>
+<td>$0.25$</td>
+<td>$1.000$</td>
+<td>$1.000$</td>
+</tr>
+<tr>
+<td>$\pi/8$</td>
+<td>$0.7071$</td>
+<td>$0.125$</td>
+<td>$0.7071$</td>
+<td>$0.7071$</td>
+</tr>
+<tr>
+<td>$0$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The middle row is the check that matters</strong>: the concurrence of the pure pair equals $\sin2\alpha$ to four digits, and it is computed from the norm of the <em>mixed</em> half. <strong>The mixedness of a half and the entanglement of the whole are one number.</strong></p>
+<h2 id="where-the-construction-stops-layer-two">Where the Construction Stops: Layer Two</h2>
+<p><strong>Every step above lives in $\mathbb{B}\cong M_2$.</strong> The primordial action's scalar $\Xi$ is a Hermitian $4\times4$ of $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}$, and the construction does not transport to it. The reason is arithmetic and it is the same Sylvester criterion:</p>
+<p><strong>For $2\times2$, positivity is $\operatorname{tr}\ge0$ and $\det\ge0$. For $4\times4$ it is not.</strong> The matrix $\mathrm{diag}(-1,-1,1,1)$ has $\operatorname{tr}=0\ge0$ and $\det=1\ge0$ and is not positive. <strong>So no pair of numbers can certify positivity at layer two, and there is no biquaternion analogue of the two-form criterion.</strong></p>
+<p><strong>And $\Xi$ fails even the two-number test.</strong> At the declared vacuum $\langle\Xi\rangle=v\,\mathrm{diag}(-3,1,1,1)$: $\operatorname{tr}=0$ and $\det=-3v^{4}&lt;0$. <strong>A negative determinant is a negative eigenvalue, so $\Xi$ is not a positive element and not a state</strong>; it is an observable-valued field, and no choice of normalisation makes it a state.</p>
+<p><strong>The bridge that exists is thin.</strong> $L(\tilde Q)^{\dagger}=L(\tilde Q^{*})$ makes left multiplication a $\ast$-homomorphism, so a Hermitian element of $\mathbb{B}$ becomes a Hermitian $4\times4$ — verified, residual $0$ on random elements. <strong>The image of the whole informational sector is a four-real-dimensional plane inside the sixteen of $\mathrm{Herm}(4)$</strong>, and the other twelve directions are reached by no left multiplication at all. That plane is where the layer-one construction lives inside the layer-two theory, and it is the only place it lives.</p>
+<h2 id="the-scorecard">The Scorecard</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what a quantum theory needs</th>
+<th>supplied by</th>
+<th>the step</th>
+<th>what it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>observables with real spectra</td>
+<td>$\mathbb{B}_{\Psi}$, $(i\vec u)^{2}=+e_t$</td>
+<td>$1$–$2$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>spectral projectors</td>
+<td>the idempotents, a two-sphere</td>
+<td>$2$</td>
+<td><strong>an axis must be declared</strong></td>
+</tr>
+<tr>
+<td>a positive cone</td>
+<td>$(\mathrm{Sc},N)$ and Sylvester</td>
+<td>$3$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>states</td>
+<td>the slice $\mathrm{Sc}=\tfrac12$</td>
+<td>$4$</td>
+<td>the value $\tfrac12$ is a convention</td>
+</tr>
+<tr>
+<td>pure states as rays</td>
+<td>$N=0$, zero divisors</td>
+<td>$4$</td>
+<td>none — and the phase is <em>explained</em></td>
+</tr>
+<tr>
+<td>probabilities real, positive, normalised</td>
+<td>the unique invariant pairing</td>
+<td>$5$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>the rule's <em>form</em></td>
+<td>uniqueness of the trace form</td>
+<td>$5$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>variance and uncertainty</td>
+<td>the two factors of $(1-r^{2}\cos^{2}\theta)$</td>
+<td>$6$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>POVMs</td>
+<td>the order interval $[0,e_t]$</td>
+<td>$7$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>unitary evolution</td>
+<td>$G$ anti-Hermitian, $\tilde Z=\pm i$</td>
+<td>$8$–$9$</td>
+<td><strong>which $\tilde H$ is imported</strong></td>
+</tr>
+<tr>
+<td>energy as a reading</td>
+<td>$\tilde H_\Psi=iA$, the imaginary numerator</td>
+<td>$9$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>relativistic covariance of the ray</td>
+<td>$U(2)$ is the stabiliser of the slice</td>
+<td>$10$</td>
+<td>a boost is not a symmetry of the state</td>
+</tr>
+<tr>
+<td><strong>frequencies</strong></td>
+<td>—</td>
+<td>—</td>
+<td><strong>imported: the Born rule</strong></td>
+</tr>
+<tr>
+<td><strong>post-measurement state</strong></td>
+<td>—</td>
+<td>—</td>
+<td><strong>imported: Kraus / collapse</strong></td>
+</tr>
+<tr>
+<td><strong>the Hamiltonian</strong></td>
+<td>—</td>
+<td>—</td>
+<td><strong>imported</strong></td>
+</tr>
+<tr>
+<td><strong>the axis of a measurement</strong></td>
+<td>—</td>
+<td>—</td>
+<td><strong>imported</strong></td>
+</tr>
+<tr>
+<td>the interior metric</td>
+<td>flat, not Bures</td>
+<td>—</td>
+<td><strong>not supplied</strong></td>
+</tr>
+<tr>
+<td>two carriers</td>
+<td>$\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}$ is an assumption</td>
+<td>—</td>
+<td><strong>not a theorem</strong></td>
+</tr>
+<tr>
+<td>$[x,p]$</td>
+<td>—</td>
+<td>—</td>
+<td><strong>not in the algebra</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count is the conclusion.</strong> Twelve rows are supplied, four are imported, three are absent. <strong>A theory of the <em>structure</em> of quantum probability is what the algebra gives, and it gives it exactly; a dynamics, a measurement postulate and a composite structure are what it does not give, and no amount of algebra will.</strong></p>
+<h2 id="twelve-confusions-each-corrected">Twelve Confusions, Each Corrected</h2>
+<p><strong>1. "An indefinite form cannot define a positive state."</strong> Correct, and it is not asked to. Positivity is the pair: $2\,\mathrm{Sc}\ge0$ gives the sum of the eigenvalues and $N\ge0$ gives their product. Sylvester, in two dimensions.</p>
+<p><strong>2. "But $N$ is the determinant, and a determinant can be positive for a non-positive matrix."</strong> Only above $2\times2$. In two dimensions $\operatorname{tr}\ge0$ and $\det\ge0$ is <em>equivalent</em> to positivity, and that equivalence is exactly what fails at layer two.</p>
+<p><strong>3. "A state is a vector, so the formalism needs a Hilbert space."</strong> The state is an element; the vector is in the module, one rank-one map away, and the map loses the phase. <strong>The phase is unobservable because it is central, and that is an explanation rather than a postulate.</strong></p>
+<p><strong>4. "If a pure state has $N=0$, it is trivial."</strong> $N=0$ is nullness for the <em>indefinite</em> form; the Hermitian norm is at its maximum, $\tfrac12$. Two forms, two verdicts, both true.</p>
+<p><strong>5. "The Born weight should depend on the normalisation."</strong> It is a ratio, so it does not; and $\mathrm{Sc}$ is the unique invariant functional, so there is nothing else to normalise by.</p>
+<p><strong>6. "The probabilities are the squared overlap, so something is still postulated."</strong> What is derived is reality, positivity, normalisation and the half-angle form. What is postulated is that these numbers are observed frequencies. <strong>The corpus states both halves of that sentence in the same paragraph</strong>, and a reader who takes only the second half will think the framework claims more than it does.</p>
+<p><strong>7. "Positivity of a state and causality of a momentum are two conditions."</strong> One inequality, two readings: $\lvert\vec s_\Psi\rvert\le1$ is $\lvert\vec v\rvert\le c$ under $\vec s_\Psi=-\vec v/c$.</p>
+<p><strong>8. "The generator is anti-Hermitian by assumption."</strong> It is anti-Hermitian because the unit is central, and the unit is central because a non-central root fails to commute with the sector. <strong>Worked case 12 measures the failure: $0.8$.</strong></p>
+<p><strong>9. "Why is the state's radius $\vec s_\Psi=-\vec v/c$ with a minus?"</strong> Because the series uses $-i$ for the map from an object to its observable, the sign that makes a four-momentum's scalar part positive. <strong>The minus sign in the Bloch vector and the plus sign of the energy are the same convention.</strong></p>
+<p><strong>10. "The variance is the standard deviation of a distribution."</strong> It is, and its two factors are structural: a wrong axis and a mixed preparation. <strong>Only a pure state on the observable's axis has zero variance</strong>, which is why only a pure state is an eigenstate.</p>
+<p><strong>11. "Effects are a separate axiom."</strong> They are the order interval of the cone, and the POVM sum rules follow from the resolution of the unit. <strong>Worked case 10 checks all four sum rules.</strong></p>
+<p><strong>12. "The primordial model's $\Xi$ is a state because it is Hermitian."</strong> Hermitian is necessary and not sufficient, and at four-by-four neither trace nor determinant decides. $\Xi$'s vacuum has $\det&lt;0$, so it is not positive, so it is not a state.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde H_\Psi=h_te_t+i\vec h_\Psi$</td>
+<td>the observable: four reals, real scalar slot and imaginary vector slots</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12(e_t\pm i\vec u)$</td>
+<td>the spectral projectors, a two-sphere, null and of scalar part $\tfrac12$</td>
+</tr>
+<tr>
+<td>$\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$</td>
+<td>the two real eigenvalues; sum $2h_t$, product $N$</td>
+</tr>
+<tr>
+<td>$h_t\ge\lvert\vec h_\Psi\rvert$</td>
+<td>positivity: trace and determinant both non-negative</td>
+</tr>
+<tr>
+<td>$\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>the state: the cone at unit weight, $\lvert\vec s_\Psi\rvert\le1$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sc}=h_t$, $N=h_t^{2}-\lvert\vec h\rvert^{2}$</td>
+<td>the sum and the product of the eigenvalues, in the algebra's own forms</td>
+</tr>
+<tr>
+<td>$r=\lvert\vec s_\Psi\rvert$</td>
+<td>the radius; purity $\tfrac12(1+r^{2})$, impurity $\tfrac14(1-r^{2})$</td>
+</tr>
+<tr>
+<td>$\langle\tilde H_\Psi\rangle=h_t+\vec s_\Psi\cdot\vec h_\Psi$</td>
+<td>the Born weight, the unique pairing compatible with the product</td>
+</tr>
+<tr>
+<td>$\tilde{\mathcal E}_\Psi\in[0,e_t]$</td>
+<td>an effect; a resolution of the unit is a POVM</td>
+</tr>
+<tr>
+<td>$G=-i\tilde H_\Psi/c$</td>
+<td>the anti-Hermitian generator; norm-preserving</td>
+</tr>
+<tr>
+<td>$\tilde Z=\pm i$</td>
+<td>the forced central root of $-e_t$</td>
+</tr>
+<tr>
+<td>$\tilde H_\Psi=iA$, $A\in\mathbb{B}_{\Phi}$</td>
+<td>the reading: an observable is $i$ times a material element</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="where-each-step-is-proved">Where Each Step Is Proved</h2>
+<ul>
+<li>The two forms, the trace, the determinant and the pairing: <a href="../articles_physics/norm-and-pairing-conventions.html">Norm and Pairing Conventions</a>.</li>
+<li>The sector split, the glyphs and the two readings: <a href="../articles_physics/algebra-and-element-conventions.html">Algebra and Element Conventions</a>.</li>
+<li>The observable, the state, the weight, the effects and the group: <a href="../articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>.</li>
+<li>The channels, the Kraus operators and the Choi rank: <a href="../articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels</a>.</li>
+<li>The effective generator, the damping and the branch reading: <a href="../articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>.</li>
+<li>The spectral theorems: <a href="../articles_maths/the-spectral-theorem-the-hermitian-case-and-the-sphere-of-idempotents.html">the Hermitian case</a>, <a href="../articles_maths/the-spectral-theorem-the-anti-hermitian-case-and-the-two-imaginary-eigenvalues.html">the anti-Hermitian case</a>.</li>
+<li>The two halves, the Jordan and Lie structures and the positive cone: <a href="../articles_maths/hermitian-and-anti-hermitian-elements.html">Hermitian and Anti-Hermitian Elements</a>, <a href="../articles_maths/hermitian-squares-and-the-algebraic-positive-cone.html">Hermitian Squares and the Algebraic Positive Cone</a>.</li>
+<li>The spin-one carrier and the absence of projectors in $\mathbb{B}_{\Phi}$: <a href="../articles_maths/the-spin-one-anti-hermitian-subspace.html">The Spin-One Anti-Hermitian Subspace</a>.</li>
+<li>The obstructions that bound the construction: <a href="../articles_physics/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do</a>.</li>
+<li>The inventory of which object is an element and which is not: <a href="./the-hermitian-and-anti-hermitian-inventory-and-the-biquaternion-test.html">The Hermitian and Anti-Hermitian Inventory</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Base-Valued versus Internal Flow Velocity: A Test Separating Force Laws from Momentum Balances (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Whether a rung&#x27;s fluid ends in a force law or in a momentum balance is decided at the first line of the derivation by a property of the velocity…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances-simplified"><strong>Base-Valued versus Internal Flow Velocity: A Test Separating Force Laws from Momentum Balances (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Whether a rung's fluid ends in a force law or in a momentum balance is decided at the first line of the derivation by a property of the velocity the rung supplies: is the fluid's velocity a single distinguished vector of the base, or a family of internal elements indexed by the base's directions? — and because a force law is an equation for the acceleration of a trajectory, while an internal velocity supplies no tangent vector to differentiate along, the matrix rung's equation relates a momentum's divergence to a curvature and is not an equation for an acceleration.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-test-as-two-clauses">1. The test, as two clauses</h3>
+<p>The base is the material sector $\mathbb{B}_{\Phi}$ with gradient $\partial_{\imath}$, $\imath\in\{t,x,y,z\}$; the fibre is whatever the rung's word puts over the base (a phase circle, a frame, an $\mathrm{SU}(4)$ frame). A base vector is a section of $T\mathbb{B}_{\Phi}$: at each point one element of the tangent space, differentiable along itself. An internal element is a section of a bundle whose fibre is an algebra, its derivative along a base direction being a covariant derivative on the fibre. A connection is neither: it assigns one algebra element <em>per base direction</em>, a one-form with values in the algebra — it has four components where a base vector has one, and its index is a base index.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>clause</th>
+<th>the question</th>
+<th>what passing means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first</td>
+<td>does the rung supply a <em>distinguished</em> base vector to be the flow?</td>
+<td>the velocity is one vector field, not a family indexed by directions</td>
+</tr>
+<tr>
+<td>second</td>
+<td>is the velocity's value at each point an element of the base's tangent space?</td>
+<td>the velocity can be differentiated along itself</td>
+</tr>
+</tbody>
+</table></div>
+<p>A force law is $a_{\imath}=F_{\imath}/m$ — an acceleration equated to a force, the acceleration being a derivative along a base vector. A momentum balance is $\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}\Pi_{\jmath\imath}=\mathcal F_{\imath}$ — a divergence of a flux equated to a source, with no trajectory anywhere. Both are equations of motion; only the first is an equation for a worldline.</p>
+<p>The first clause fails at the matrix rung structurally: $\Omega_{\imath}$ is indexed by $\imath$, there are four of them, and none is distinguished by the rung — "along itself" would require choosing one member as <em>the</em> direction, which the rung does not do. The second fails for any internal velocity: an internal value is not a tangent vector, so the derivative along the flow would be a covariant derivative on the fibre. The clauses are stated separately because the corpus's shorthand — <em>in</em> the base or <em>on</em> it — fuses them, and a future rung could fail only one. What the test does not ask: whether the rung is non-abelian, whether the fibre is trivial, whether the group is compact, how many internal indices the velocity carries — those are properties of the fibre, and the test is about the base.</p>
+<h3 id="2-three-encodings-three-verdicts">2. Three encodings, three verdicts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rung</th>
+<th>the velocity</th>
+<th>a distinguished base vector?</th>
+<th>a base-valued value?</th>
+<th>the verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schrödinger, Klein–Gordon</td>
+<td>$\vec\nabla_{\Phi}S/m$, $\partial_{\imath}S/m$</td>
+<td>yes, the gradient</td>
+<td>yes</td>
+<td>force law</td>
+</tr>
+<tr>
+<td>Dirac, Proca</td>
+<td>$ic\tilde U_{\Psi,\mathrm{b}}^{-2}$, $A_{\imath}/\varrho$</td>
+<td>yes, the frame's direction</td>
+<td>yes</td>
+<td>force law</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(4)$</td>
+<td>$\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$</td>
+<td>no, four members, none distinguished</td>
+<td>no</td>
+<td>momentum balance</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gradient rungs pass because a gradient of a scalar is a vector: $\vec\nabla_{\Phi}S$ is one field, distinguished by being the gradient of the action, tangent to the base, and $\vec v\cdot\vec\nabla_{\Phi}$ is a derivative along $\vec v$ because $\vec v$ is a base vector. The frame rungs pass because a direction is a vector: $A_{\imath}/\varrho$ is a unit vector at each point, distinguished by the field — and although the velocity being a direction rather than a gradient is why their manufacturing is a projection, the test's verdict is the same, because the direction is a base vector; S5 is about <em>where</em> the velocity lives, not <em>how</em> the law is obtained. The matrix rung fails both: $\Omega_{\imath}$ has a base index and an algebra value, its four members are the four directions' worth of frame change, none is distinguished (the frame's eigenvalue decomposition picks no base direction), so the rung has a connection and not a velocity — a fluid <em>on</em> the material sector (its variables are functions on the base) and not <em>in</em> it (they are not tangent to the base).</p>
+<h3 id="3-why-an-internal-velocity-has-no-material-derivative">3. Why an internal velocity has no material derivative</h3>
+<p>For a base-valued velocity $u_{\imath}$ the material derivative of any quantity $\mathcal Q$ is</p>
+<p>$$
+\frac{\mathrm{D}\mathcal Q}{\mathrm{D}\tau}=\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}\mathcal Q ,
+$$</p>
+<p>and it exists because $u_{\imath}$ is a vector: the contraction eats the index; the acceleration is $\mathrm{D}u_{\imath}/\mathrm{D}\tau$, and a force law says it equals a force over a mass. Run the construction with $\Omega_{\imath}$ and it stops at the first symbol: the nearest analogue is $\sum_{\jmath}\varepsilon_{\jmath}u_{\jmath}\partial_{\jmath}\Omega_{\imath}$, but there is no $u$ — the only velocity-like object is $\Omega$ itself, and contracting it with $\partial$ would require choosing one of its four members as the direction, the very choice the rung does not make.</p>
+<p>The honest repair fails: one <em>can</em> write $\sum_{\jmath}\varepsilon_{\jmath}\Omega_{\jmath}D_{\jmath}\Omega_{\imath}$, but the result contracts a one-form with a covariant derivative and produces a two-form, its meaning a curvature's derivative rather than a trajectory's acceleration, and it carries no trajectory — calling it an acceleration would be a naming, not a derivation.</p>
+<p>What the rung has instead:</p>
+<p>$$
+\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}\Pi_{\jmath,\imath,kl}=[\text{curvature}]_{kl}+[\text{transport}]_{kl}+\Omega_{kl}\partial_{\imath}q_{kl},
+$$</p>
+<p>a divergence of a matrix-valued flux equated to a matrix-valued source — a conservation law for the fibre's momentum, holding at every point. A force law would say how a test trajectory accelerates; the balance says how the field's momentum is transported; the two answer different questions and neither implies the other. The structural reason: a trajectory is a curve in the base with a base-vector tangent, and the matrix rung's fluid has no curve because it has no flow — the word decomposes the field into a frame and four densities, and neither carries a preferred base direction. A fluid without a direction has no streamlines, and without streamlines no acceleration along them.</p>
+<h3 id="4-the-discriminator-is-not-abelian-ness">4. The discriminator is not abelian-ness</h3>
+<p>The natural hypothesis — force laws are abelian, balances non-abelian — is false, and the corpus has both counterexamples. Wong's equations (a particle with an $\mathrm{SU}(2)$ charge moving on the base) are a force law, $\dot u_{\imath}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}Q_{a}F_{a,\imath\jmath}u_{\jmath}$ with $\dot Q_{a}$ given by the bracket — non-abelian and a law, because $u$ is a base vector and only the charge is internal. A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity with values in $\mathfrak{u}(1)$, and its equation $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}F_{\nu\mu}=j_{\mu}$ is a balance — abelian and a balance, because the velocity is internal.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>base-valued velocity</th>
+<th>internal velocity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>abelian fibre</td>
+<td>a charged dust with a $\mathrm{U}(1)$ charge: force law</td>
+<td>the $\mathrm{U}(1)$ connection itself: balance</td>
+</tr>
+<tr>
+<td>non-abelian fibre</td>
+<td>a particle with an $\mathrm{SU}(2)$ charge, Wong's equations: force law</td>
+<td>the $\mathrm{SU}(4)$ frame's connection: balance</td>
+</tr>
+</tbody>
+</table></div>
+<p>The horizontal axis decides, the vertical does not. The corpus's own wording says this: in Wong's equations the velocity is a vector on the base and the charge is a matrix in the fibre, whereas in the primordial fluid the velocity <em>is</em> the matrix — not a vector velocity with extra indices but a different kind of object, and the kind decides. The table must not be read as saying an internal velocity's equation is "really" a force law in disguise, or vice versa: the two equations have different logical forms.</p>
+<h3 id="5-what-each-verdict-buys-and-what-an-internal-rung-loses">5. What each verdict buys, and what an internal rung loses</h3>
+<p>A force law buys trajectories and the classical vocabulary — a mass shell, a conserved energy and momentum per worldline, a test particle — so the gradient and frame rungs' fluids are fluids in the classical sense, their Euler equations being equations for streamlines, and a streamline a worldline. A balance buys a conservation law per point and the field-theoretic vocabulary — a conserved stress, a conserved momentum density, the fibre's momentum transported and created only by curvature — so the matrix rung's fluid has densities, fluxes and sources and no streamlines. It is not less than a fluid; it is a fluid of a different kind. The honest asymmetry: a force law determines a trajectory from initial data, a balance a field from initial data and boundary conditions — different kinds of prediction, and "which predicts more" has no answer until the comparison is made prediction by prediction. What the internal rung loses is the material derivative, and with it the acceleration slot as an equation for a rate: the six slots survive, but the acceleration slot's content is a balance's divergence, not a trajectory's rate.</p>
+<h3 id="6-the-corpuss-instance-and-the-natural-objections">6. The corpus's instance, and the natural objections</h3>
+<p>The matrix rung is the corpus's one internal-velocity fluid: $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with $P=\mathrm{diag}(\rho_{1},\dots,\rho_{4})$, densities the four eigenvalues, "velocity" $\Omega_{\imath}\in\mathfrak{u}(4)$, the manufactured equation the pair's momentum balance. Why the eigenvalues cannot supply the flow: their gradients are base vectors, but no one of them is distinguished — the four are symmetric under the frame's permutations and the algebraic term is symmetric up to the recorded splitting, so choosing one would be a choice the rung does not make; a gradient of a symmetric function of the four is the direction in which that function changes, not the fluid's velocity. Why the frame cannot either: an $\mathrm{SU}(4)$ element has no preferred vector — its action is a rotation, and a rotation in four dimensions has no axis the way one in three does — so the connection is the closest thing to a velocity the rung has.</p>
+<p>The phrase does not demote: <em>on</em> is not "not really a fluid"; the balance is the strongest statement the corpus makes about the primordial fluid's dynamics, and it is a balance because the physics is a balance. Objection — "the real velocity is whatever moves the energy": at this rung the energy flux $\Pi_{\imath,kl}$ is matrix-valued too, so there is no base-valued energy current for the internal velocity to stand in for; the test is not a choice of variables but a statement about what the rung contains. Objection — "then drop the word velocity": the word is retained with its meaning narrowed — the velocity is the object entering the transport terms, and here that is a connection. Objection — "does the test depend on the chart?" No: both clauses are chart-independent statements about the bundle, and the word's singular locus does not affect the verdict, which is about the velocity's <em>type</em>.</p>
+<h3 id="7-three-limits-the-test-has-to-survive">7. Three limits the test has to survive</h3>
+<p>The massless limit answers "no" by having no velocity to sort: at $m=0$ there is no rest frame, the boost chart does not exist, and the velocity is not a section of anything — the question is not reached, and this is one of the few places where the honest answer to a two-way test is that the object has left its domain. In one spatial dimension the first clause is vacuous: a one-form in one dimension is always closed, every flow is a gradient and irrotational, and the answer is "base-valued" before the field is inspected; what decides there is the pressure alone — no pressure gives Hopf's equation, a diffusive term Burgers', a dispersion Korteweg–de Vries, the last the only one with a soliton — so the test must be applied in two or more spatial dimensions. The condensate is where the two answers coincide and the objects differ: the Gross–Pitaevskii velocity $(\frac{h}{2\pi m})\vec\nabla\theta$ is a gradient, base-valued, with a law, but the condensate has a healing length set by the interaction and the density, and the reading's field has no such length — the formulas agree and the objects do not, and the healing length is the test that shows it. None of the three limits is about a group: one is decided by the mass, one by the dimension, one by the interaction.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim a momentum balance is a defective force law: they are different logical forms, and a balance is the correct form at a rung with no flow; the ladder is not a ranking.</li>
+<li>It does not claim the test is a theorem: it is a diagnosis agreeing with the corpus's five rungs and the table's four cells, and it states what would refute it — an internal velocity whose equation is a trajectory's, or a base-valued velocity whose equation is a balance.</li>
+<li>It does not claim a non-abelian charge makes an equation a balance: the vertical axis is inert.</li>
+<li>It does not claim the matrix rung's fluid has no velocity in any sense: it has one in the narrowed sense, and that object is a connection, not a vector.</li>
+<li>It does not claim the eigenvalues supply no dynamics: they do — their equation is second order and sourced; what they do not supply is a direction.</li>
+<li>It does not claim the balance's three terms are settled here: their assignment belongs to the primordial force law article.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The test has two clauses — a distinguished base vector, and a base-valued value — and the gradient and frame rungs pass both while the matrix rung fails both.</li>
+<li>The matrix rung's object is a connection, one algebra element per base direction, so it has no single direction and cannot be differentiated along itself.</li>
+<li>Without a velocity there is no material derivative, so the manufactured equation is a divergence of a matrix-valued flux equated to a matrix-valued source, not an acceleration equated to a force.</li>
+<li>The discriminator is where the velocity lives, not abelian-ness: Wong's non-abelian equations are a law, a $\mathrm{U}(1)$ connection's equation a balance.</li>
+<li>A balance is a law of a different kind — it determines a field, not a trajectory — and the test is falsifiable in both directions.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A fluid's force law requires a distinguished, base-valued velocity, and where the rung supplies only a connection — one algebra element per base direction, as at the matrix rung — the manufactured equation is necessarily a momentum balance, and the group's size has nothing to do with it.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's framing and position as S5, the conventions on the fibre and connection, the objections section in full, the adds-and-relabels ledger, and the open questions, summary, notation table and further reading.</li>
+</ul>
+<p>Kept: the two-clause test with its force-law and balance definitions and the "does not ask" list; the three-encoding table; the material-derivative construction with the failed repair; the balance display; the two-by-two table with Wong's and $\mathrm{U}(1)$ counterexamples; what each verdict buys; the eigenvalue and frame objections; the three limits (massless, one dimension, condensate); and every qualification.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

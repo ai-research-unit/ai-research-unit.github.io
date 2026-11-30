@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ether and Photons in the Electro-Gravimagnetic Programme (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Naming the electro-gravimagnetic field the &quot;ether&quot; and its monochromatic solutions &quot;photons&quot; changes no equation — the EGM field is the classical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ether-and-photons-in-the-electro-gravimagnetic-programme-simplified"><strong>The Ether and Photons in the Electro-Gravimagnetic Programme (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-ether-and-photons-in-the-electro-gravimagnetic-programme.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Naming the electro-gravimagnetic field the "ether" and its monochromatic solutions "photons" changes no equation — the EGM field is the classical biquaternion Maxwell field with the zero-scalar-part restriction dropped — and the programme's two substantive additions are a longitudinal free mode that vacuum electromagnetism forbids and a claim that no pure gravitational waves exist, which observation contradicts.</p>
+<p><strong>Symbols:</strong> $\tilde A_\Phi=i\alpha-i\tilde F$ the tension biquaternion, with $\alpha$ the paper's ether density and $-i\tilde F=\vec E+ic\vec B=\vec E+iZ\vec H$ the dual field strength; $\vec\nabla_+=\partial/\partial\tau+i\vec\nabla_\Phi$ and $\vec\nabla_-=\partial/\partial\tau-i\vec\nabla_\Phi$ the mutual complex gradients, $\tau=r_t^{\prime}$; $\tilde J_{\Phi,\mathrm{eg}}=i\rho+\vec J$ the charge–current biquaternion; $\tilde\Xi$ the monochromatic biamplitude, $\omega&gt;0$ the frequency; $\theta_{\mathrm{mat}}=\omega_n\tau$ the Matsubara angle with $\omega_n=2\pi n/\mathcal{B}$ real; $\theta_{\mathrm{spa}}=(2\pi\vec\nu_\Phi,\vec r)$ the spatial angle with wave vector $2\pi\vec\nu_\Phi$, $|\vec\nu_\Phi|=\omega$; $\vec u_\Phi=2\pi\vec\nu_\Phi/\omega$; $r=|\vec r|$; $Z$ the impedance; $\xi=\exp(i\theta_{\mathrm{spa}})$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-ether-is-one-dropped-constraint">1. The "ether" is one dropped constraint</h3>
+<p>The programme's postulate is $\vec\nabla_+\tilde A_\Phi=\tilde J_{\Phi,\mathrm{eg}}$: the sources are the bigradient of the field. The classical biquaternion form of Maxwell's equations requires the scalar part of the field biquaternion to vanish — that constraint is what makes the complex three-vector $-i\tilde F$ the whole field — and the programme drops it, naming the returning scalar part the density of the ether. That is the entire extension, and it is the cleanest statement of what the programme is; the object is the one the companion article already records, and the consistency check at $\alpha=0$ collapses to the classical energy density and Poynting vector. The paper states its interpretation in one sentence — the field is primary, substance secondary, substance the physical manifestation of the heterogeneity and motion of the ether — and the name is a choice, not a derivation, exactly like the magnetic-charge–mass identification. It is also not the nineteenth-century ether: no equation singles out a rest frame, and the field equations are the same covariant ones, so the name is misleading to a reader who expects a medium — the ether is the field under another name. Two corrections belong with the framing: the paper credits the complex character of the field to Hamilton, whereas the corpus dates the Riemann–Silberstein vector to Silberstein in 1907; and the programme presents itself as generalising Maxwell <em>and</em> Dirac, while only the Maxwell half appears here.</p>
+<h3 id="2-the-photon-equation-is-the-same-postulate-and-its-frequency-is-free">2. The photon equation is the same postulate, and its frequency is free</h3>
+<p>For a monochromatic field $\tilde A_\Phi=\tilde\Xi(\vec r,\omega)\exp(-i\theta_{\mathrm{mat}})$, the substitution $\partial/\partial\tau\to-i\omega$ turns the postulate into the programme's photon equation $(\omega-\vec\nabla_\Phi)\tilde\Xi=i\tilde J_{\Phi,\mathrm{eg}}(\vec r,\omega)$, in which the frequency plays the part mass plays in a massive wave equation. The two $\omega$-gradients are the corpus's complex gradients with the time dependence divided out, $\omega+\vec\nabla_\Phi=iD_-$ and $\omega-\vec\nabla_\Phi=iD_+$ at fixed frequency, so the photon equation is the EGM postulate and nothing further, the factor $i$ being convention. Because $\vec\nabla_\Phi\circ\vec\nabla_\Phi=-\Delta_\Phi$, the factorisation $(\omega-\vec\nabla_\Phi)(\omega+\vec\nabla_\Phi)=(\omega+\vec\nabla_\Phi)(\omega-\vec\nabla_\Phi)=\omega^2+\Delta_\Phi$ gives the scalar Helmholtz operator, so the biamplitude solves Helmholtz and every Helmholtz potential generates a solution by one application of $\omega+\vec\nabla_\Phi$. The cost is the one the harmonic article records: Helmholtz is an eigenvalue equation only with a boundary condition, the programme supplies none, and the frequency is a free continuous parameter of every solution below — the visible band appearing later is put in by hand. The reduction also changes type: the biwave equation is hyperbolic, eight first-order equations in the paper's count, while the stationary equation is elliptic — and the type change is the sharpest statement of the cost, since an elliptic equation is a boundary-value problem, which is what an eigenvalue problem would need and what the programme does not supply.</p>
+<h3 id="3-the-elementary-photon-is-a-helmholtz-kernel-differentiated">3. The elementary photon is a Helmholtz kernel differentiated</h3>
+<p>The inverse is built from the outgoing fundamental solution $\tilde\Xi=-\frac{\exp(i\omega r)}{4\pi r}$, whose flux through a small sphere is exactly $+1$ and which solves $(\Delta_\Phi+\omega^2)\tilde\Xi=\delta(\vec r)$ away from the origin, so the photon biquaternion of any monochromatic source is $\tilde\Xi=i(\omega+\vec\nabla_\Phi)\{\tilde J_{\Phi,\mathrm{eg}}*\tilde\Xi\}$; the class of solutions is the tempered distributions, which is what makes the convolved and layered sources legitimate. For a concentrated charge $\tilde J_{\Phi,\mathrm{eg}}=-i\delta(\vec r)$ the elementary photon has amplitudes $|\alpha_0|=\frac{\omega}{4\pi r}$, $\|\tilde F_0\|=\frac{\sqrt{\omega^2+1/r^2}}{4\pi r}$ and direction $\vec u_x=\vec r/r$: a spherical wave propagating at the speed of the field, decaying as $r^{-1}$, with density and tension amplitudes proportional to the frequency. Its energy bracket $\frac12\tilde\Xi_0\tilde\Xi^{0*}=w+i\vec P$ is $w\propto\omega^2+1/(2r^2)$ and $i\vec P\propto i\omega^2\vec u_x$ under one shared prefactor; the paper's overall prefactor is not self-consistent between its two displays, so the corpus carries the bracket and not the number. The two powers of $r$ in the tension are the near field and the radiated field, standard for a spherical wave; what the programme adds is the packaging in one biquaternion and the reading of the scalar part as ether density.</p>
+<h3 id="4-free-photons-four-modes-two-dimensions-one-forbidden-polarisation">4. Free photons: four modes, two dimensions, one forbidden polarisation</h3>
+<p>The free equation $(\omega-\vec\nabla_\Phi)\tilde\Xi=0$ has, with $\xi=\exp(i\theta_{\mathrm{spa}})$ and $|\vec\nu_\Phi|=\omega$, the modes $\tilde\Xi_{\vec\nu_\Phi,0}=\omega\xi(1+i\vec u_\Phi)$ and $\tilde\Xi_{\vec\nu_\Phi,j}=\xi(\omega\vec e_j-i\nu_{\Phi,j}+i[\vec\nu_\Phi,\vec e_j])$ for $j=1,2,3$, all four satisfying the equation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mode</th>
+<th>ether (scalar) density</th>
+<th>polarisation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar potential, $j=0$</td>
+<td>non-zero, $\omega$</td>
+<td>longitudinal: $\vec E=-\omega\sin\theta\,\vec u_\Phi$, $\vec H=(\omega\cos\theta/Z)\vec u_\Phi$, both along the wave vector</td>
+</tr>
+<tr>
+<td>vector potential with $\vec e_j\perp\vec\nu_\Phi$</td>
+<td>zero, $\alpha=-2\pi\nu_j\xi=0$</td>
+<td>transverse tensional wave: $\vec E\perp\vec\nu_\Phi$, $\vec H\perp\vec\nu_\Phi$, $\vec E\perp\vec H$</td>
+</tr>
+<tr>
+<td>vector potential with $\nu_j\neq0$</td>
+<td>non-zero</td>
+<td>carries a longitudinal part</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two structural facts correct the paper's presentation. First, the four modes are not four independent polarisations: the free plane equation is an eigenvector equation $\tilde\Xi=i\vec u_\Phi\tilde\Xi$ whose solution space is two complex dimensions, the rank of the four amplitudes is two, and the four modes span that space twice over, so the four coefficients carry four real parameters, not eight. Second, the energy density is $\omega^2$, independent of position, for every mode, with flux $i\omega^2\vec u_\Phi$ along the wave vector; the paper's own display instead puts the vector-potential modes' flux along their polarisation axis, $\omega^2\cos\gamma_j\vec e_j$, vanishing for the tensional wave, and that does not reproduce from the paper's own amplitude formula — the corpus carries the recomputed direction and records the disagreement rather than resolving it. The tensional wave is exactly the mode whose scalar part vanishes, i.e. the member surviving when the classical restriction is reimposed: the classically admissible photons and the ether-density-free photons are the same photons, and the programme's extra content sits entirely in the modes the classical restriction excludes. So the programme's free photons include a longitudinal polarisation, which vacuum electromagnetism forbids — the sharpest thing it says and the thing that is false if its field is the electromagnetic field.</p>
+<h3 id="5-light-as-a-cloud-and-the-gravitational-wave-claim">5. Light as a cloud, and the gravitational-wave claim</h3>
+<p>Because the source enters linearly, representations compose: every emitted monochromatic field is a superposition of elementary photons weighted by the source, and "light" is the spectral integral of that over a band — which is the retarded Helmholtz representation, correct and already the corpus's own Green-function machinery. The paper's negative conclusion is that no pure gravitational waves exist, because any change of the gravitational field entails a change of the electromagnetic field and the gravitational component of an EGM wave determines light pressure. Two claims are tangled there. The first — that the two fields cannot be varied independently — is true inside the construction and a consequence of it: the electric and gravimagnetic halves are real and imaginary parts of one biquaternion, and in the programme's own free modes they are locked together, no mode having one half identically zero (all recomputed); but that is a statement about a biquaternion, not about the world. The second — that nature contains no pure gravitational waves — is testable and it fails: a pure gravitational wave is precisely what direct detection observes, the events arrive with no electromagnetic counterpart, and the one event with a counterpart, GW170817, is famous because the joint observation was exceptional; the corpus's own linearised gravitational wave has two polarisations and is not an EGM biquaternion. The light-pressure remark is weaker still: the pressure follows from the momentum the electromagnetic field carries with no gravitational component required, and re-reading an already explained effect is not evidence for the interpretation.</p>
+<h3 id="6-what-the-corpus-takes">6. What the corpus takes</h3>
+<p>Four things, and they are small: the one-line description of the EGM field as the classical biquaternion Maxwell form with the zero-scalar-part restriction dropped, which is exactly true as algebra and locates the whole difference in one constraint; the exact plane-mode amplitudes and the locking of the two halves; the longitudinal mode as the programme's characteristic prediction, a member of the same family the corpus's shock and front articles carry; and the reduction of a monochromatic emitted field to a source convolved with one kernel. The corpus does not take the ether, the photon interpretation — a monochromatic classical wave under a quantum name — the cloud, the ball-lightning remark, or the gravitational-wave claim, which is contradicted by the observation it would have to survive.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The ether is the EGM field under another name, the classical biquaternion Maxwell field with the zero-scalar-part restriction dropped, and a name the algebra does not force.</li>
+<li>The monochromatic reduction gives the photon equation, which is the same postulate, and factors into the Helmholtz operator with a frequency that no boundary condition fixes.</li>
+<li>The elementary photon is a Helmholtz kernel differentiated: amplitudes $\omega/(4\pi r)$ and $\sqrt{\omega^2+1/r^2}/(4\pi r)$ with the bracket $w\propto\omega^2+1/(2r^2)$.</li>
+<li>The four free modes span a two-complex-dimensional space, include a longitudinal mode forbidden by vacuum electromagnetism, and have energy density $\omega^2$ with flux along the wave vector.</li>
+<li>The claim that no pure gravitational waves exist is true of the biquaternion and false of nature, since direct detection observes them.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The programme's ether and photons are the EGM field and its monochromatic solutions renamed, algebraically exact but adding a longitudinal mode and a denial of pure gravitational waves that observation refutes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The layered and ball-lightning discussions, the full recomputation details of the kernel flux and the four amplitudes, the spectral-band construction, the paper's history remarks beyond the priority correction, and the notation table.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the postulate, the dropped constraint, the ether ontology with both objections and the two framing corrections; the photon equation, the gradient dictionary, the factorisation and the free-frequency cost with the type change; the elementary photon with all amplitudes and the inconsistent prefactor; the mode table, the rank-two correction, the energy/flux disagreement, the tensional-mode identification and the longitudinal prediction; the cloud as composed representation; both halves of the gravitational-wave claim with the GW170817 counter-evidence and the light-pressure objection; and the take/not-take division.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

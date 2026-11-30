@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The adiabatic corner adds exactly two objects to the Feynman rules — one semiclassical propagator with its Van Vleck determinant and one eikonal…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-adiabatic-quantum-apparatus-above-math0-the-semiclassical-propagator-and-the-eikonal-phase-shift-simplified"><strong>The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The adiabatic corner adds exactly two objects to the Feynman rules — one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift — and no new vertex, no new ghost and no new gauge parameter, because a phase is an external wave and not an interaction.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-rules-are-the-tree-rules-with-one-leg-substituted">1. The rules are the tree rules with one leg substituted</h3>
+<p>The vertex list is unchanged — three-connection, four-connection, fermion–connection, scalar–connection two- and three-point, scalar self-coupling and Yukawa — and the propagators are unchanged, because the quadratic part of the action is the same quadratic part: the phase is a particular configuration of the scalar, not a new field.</p>
+<p>What changes is the external wave function: a leg that would carry a plane wave $e^{ikx}$ now carries $A(x)e^{2\pi iS(x)/h}$, with $A$ (the slow amplitude) varying slowly and $S$ (the fast phase) fast — a substitution in the external state, which produces no new Feynman rule, since the vertex still couples the same fields with the same constant.</p>
+<h3 id="2-the-one-object-the-corner-adds">2. The one object the corner adds</h3>
+<p>$$
+K(x,x')\simeq\frac{1}{(ih)^{n/2}}\sqrt{\left|\det\left(-\frac{\partial^2S}{\partial x\,\partial x'}\right)\right|}\,e^{2\pi iS(x,x')/h},
+$$</p>
+<p>where $S(x,x')$ is the classical action between the endpoints, $h$ the constant setting the phase's scale and $n$ the number of coordinates — so the corner's only apparatus-like object is a propagator with a phase and a determinant rather than a vertex.</p>
+<p>The Van Vleck factor is not free: it is the second variation of the classical action, and because the eikonal's potential is the scalar's own six-term potential it carries the amplitude's focusing and the caustics — so a reader who sets it to one has discarded the focusing of the wave, not the potential.</p>
+<h3 id="3-the-eikonal-phase-shift">3. The eikonal phase shift</h3>
+<p>$$
+(\partial S)^2=\frac{V'(A)}{A},\qquad V(A)=\mu_{\Xi}\operatorname{tr}A^2+\mu_s(\operatorname{tr}A)^2+\lambda_1\operatorname{tr}A^4+\lambda_2(\operatorname{tr}A^2)^2+\lambda_3(\operatorname{tr}A^2)(\operatorname{tr}A)^2+\lambda_4(\operatorname{tr}A)^4 .
+$$</p>
+<p>For the six-term potential the division is exact, so $V'(A)/A$ is a polynomial and the eikonal is one line; the phase's gradient is the local mass shell, and the potential is what makes it local. The accumulated phase along a ray is</p>
+<p>$$
+\chi=-\frac{2\pi}{hv}\int V\,dz,
+$$</p>
+<p>with $v$ the velocity along the ray: the potential does not bend the ray at this order, it shifts the phase, and the bending is the next order, the shift being additive along the ray.</p>
+<p>Above $M_{\mathrm{VR}}$ the potential is the scalar's own six-term potential, so the shift is nonzero wherever the amplitude is and vanishes where the amplitude does; below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential, which is why the corner is written above $M_{\mathrm{VR}}$ and not at a vacuum.</p>
+<h3 id="4-the-fermion-and-connection-sectors">4. The fermion and connection sectors</h3>
+<p>The fermion's leading order is the massless on-shell condition and its transport is a Wilson line, and the helicity does not precess for two reasons: masslessness removes the rest frame the BMT equation needs, and the derivative cut removes the Pauli operator $\sigma_{\imath\jmath}F_{\imath\jmath}$ that would rotate the spin — neither reason is a new vertex; both are absences in the rules. The connection's leading order is the free equation with the exact commuting wave as the island, and the corner adds no connection–connection vertex: the three- and four-connection vertices are the general ones and are simply not used at leading order. The would-be spin product is absent: above $M_{\mathrm{VR}}$ the sixteen Weyl fields are massless, so the spin is the helicity and there is no rest frame for a precession, and a semiclassical propagator for a spinning particle would need a spin connection and a Pauli term, of which the corner has neither.</p>
+<h3 id="5-what-the-corner-cannot-supply">5. What the corner cannot supply</h3>
+<p>No new vertex: a phase is an external wave, the seven vertex types are unchanged and no rule carries a factor of the phase. No new ghost: the fixing and the ghosts are as everywhere, and the phase is a configuration of the scalar and not a gauge choice. No new gauge parameter: the one gauge parameter is unchanged and the corner adds no condition or determinant. No terminating WKB series: the primordial quartic does not terminate the expansion, so the semiclassical propagator is an asymptotic series and not an exact formula, and the exact island is the free theory and the commuting wave, not the interacting scalar. And no spin product: masslessness removes the rest frame, the derivative cut removes the Pauli term, the spin does not precess, and there is no spin vertex to print.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A phase is an external wave rather than a vertex, so the seven vertex types, the propagators and the single gauge parameter are all unchanged.</li>
+<li>The one object added is the semiclassical propagator $K$, carrying a classical action and a Van Vleck determinant that is the action's second variation and therefore carries the focusing.</li>
+<li>The eikonal is $(\partial S)^2=V'(A)/A$, exact as a division for the six-term potential, so the phase's gradient is a local mass shell.</li>
+<li>The accumulated phase is $\chi=-\frac{2\pi}{hv}\int V\,dz$, additive along the ray, nonzero above $M_{\mathrm{VR}}$ where the potential is the scalar's own.</li>
+<li>No ghost, gauge parameter, terminating series or spin product is added, and helicity does not precess because the fields are massless and the Pauli term is cut.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The adiabatic corner prints only a semiclassical propagator with a Van Vleck determinant and an eikonal phase shift, leaving every vertex, ghost and gauge parameter untouched.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the position paragraph.</li>
+</ul>
+<p>Kept: the unchanged vertex list and propagators; the external-leg substitution; the $K$ display with the Van Vleck reading; the eikonal with the full six-term potential; the exact division; the phase shift with $v$; the no-bending statement; the above/below $M_{\mathrm{VR}}$ contrast; the fermion's two reasons; the connection's island and the unadded vertex; and all five impossibilities.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

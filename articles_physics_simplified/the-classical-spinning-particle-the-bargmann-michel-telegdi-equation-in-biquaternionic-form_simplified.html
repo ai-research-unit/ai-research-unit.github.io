@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The spin of a classical charged particle obeys the two-term Bargmann–Michel–Telegdi equation, and the biquaternion algebra fixes the equation&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-spinning-particle-the-bargmannmicheltelegdi-equation-in-biquaternionic-form-simplified"><strong>The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The spin of a classical charged particle obeys the two-term Bargmann–Michel–Telegdi equation $\frac{dS_\imath}{d\tau}=\frac{ϙ}{m}[\frac{g}{2}\sum_\jmath F_{\imath\jmath}S_\jmath-(\frac{g}{2}-1)\frac{1}{c^{2}}v_\imath B]$, and the biquaternion algebra fixes the equation's structure — two terms and no others, with coefficients tied by orthogonality — while leaving $g$ to the particle.</p>
+<p><strong>Symbols:</strong> $\tilde V_\Phi=\gamma(ice_t+\vec v)$ the four-velocity with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$; $\tilde S_\Psi=iS_0e_t+\vec S_{\mathrm{vec}}\in\mathbb{B}_\Phi$ the spin four-vector with $\langle\tilde S_\Psi,\tilde V_\Phi\rangle=\mathrm{Sc}(\tilde S_\Psi\tilde V_\Phi^{\natural})=0$; $\vec s$ the rest-frame spin, $S_0=\vec S_{\mathrm{vec}}\cdot\vec v/c$; $F$ the field strength with components $F_{tk}=E_\imath/c$, $F_{j\imath}=\epsilon_{j\imath l}B_l$; $B=\sum_{k,\jmath}S_\imath F_{k\jmath}v_\jmath$ the invariant spin–field–velocity scalar; $ϙ=-q$ the charge letter, $m$ the mass, $\tau$ proper time; $g$ the gyromagnetic factor, $\gamma_g=gϙ/2m$ and $\vec\mu=\gamma_g\vec s$; $\mathrm{F}(\tilde V_\Phi)=-\frac{1}{c}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)$ the field action with $P_{\mathbb{B}_\Phi}(\tilde Q)=\frac12(\tilde Q-\tilde Q^{*})$; $\langle\tilde S_\Psi\rangle_{\natural}=\vec s^{2}$ the invariant magnitude; $\vec\omega_L$ the Larmor rate, $\vec\omega_T$ the Thomas rate.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-spin-is-a-four-vector-orthogonal-to-the-four-velocity">1. The spin is a four-vector orthogonal to the four-velocity</h3>
+<p>Orthogonality, $\mathrm{Sc}(\tilde S_\Psi\tilde V_\Phi^{\natural})=0$, is what makes the spin a property of the particle rather than of the frame: it says the time component vanishes in the momentary rest frame. It solves for that component, $S_0=\vec S_{\mathrm{vec}}\cdot\vec v/c$, so the four components carry exactly the three of the rest-frame spin $\vec s=\tilde U_{\mathrm{lor},\vec v}\tilde S_\Psi\tilde U_{\mathrm{lor},\vec v}^{*}|_{\mathrm{vec}}$. The magnitude $\langle\tilde S_\Psi\rangle_{\natural}=\vec s^{2}$ is a Lorentz invariant, constant on any solution, the classical counterpart of the fixed spin quantum number $\frac{h}{4\pi}$. The moment is $\vec\mu=\gamma_g\vec s$ with $\gamma_g=gϙ/2m$, defined in the instantaneous rest frame, whose covariant completion is the pair $(\tilde S_\Psi,\gamma_g)$. The spin vector is the classical intrinsic angular momentum, not the little-group quantum number, which only fixes its magnitude; the spin-tensor description $S_\imath=\frac{1}{2c}\epsilon_{\imath\jmath\rho\sigma}v_\jmath S_{\rho\sigma}$ makes orthogonality automatic and is the one that extends to extended bodies.</p>
+<h3 id="2-two-structures-and-only-two">2. Two structures, and only two</h3>
+<p>The right side must be a four-vector, linear in $F$ and $S$, and the available contractions are $(F\cdot S)_\imath=\sum_\jmath F_{\imath\jmath}S_\jmath$ and $(F\cdot v)_\imath=\sum_\jmath F_{\imath\jmath}v_\jmath$ with $\sum_{\imath,\jmath}F_{\imath\jmath}v_\imath v_\jmath=0$ by antisymmetry; the relevant scalar is $B=\sum_{k,\jmath}S_\imath F_{k\jmath}v_\jmath$, and $S_\imath$ itself is excluded because it would change the fixed invariant $\langle\tilde S_\Psi\rangle_{\natural}$. So the ansatz is $\frac{dS_\imath}{d\tau}=\frac{ϙ}{m}[\alpha(F\cdot S)_\imath+\beta v_\imath B]$ with $\alpha,\beta$ dimensionless, and the magnitude is preserved automatically. Orthogonality forces one relation: using $m\,du_\imath/d\tau=ϙ\sum_\jmath F_{\imath\jmath}v_\jmath$ and $\sum_{\imath,\jmath}v_\imath F_{\imath\jmath}S_\jmath=-B$, one gets $v_\imath dS_\imath/d\tau=-\frac{ϙ}{m}(\alpha+\beta c^{2})B$, while $0=\frac{d}{d\tau}\langle\tilde S_\Psi,\tilde V_\Phi\rangle$ gives $-\frac{ϙ}{m}B$, hence $\alpha+\beta c^{2}=1$ and $\beta=(1-\alpha)/c^{2}$. Orthogonality is thus preserved identically, for every field, by a one-parameter family; the second coefficient is not independent.</p>
+<h3 id="3-the-rest-frame-torque-fixes-the-remaining-coefficient">3. The rest-frame torque fixes the remaining coefficient</h3>
+<p>In the instantaneous rest frame $v_\imath=(c,\mathbf{0})$, $\tilde S_\Psi=(0,\vec s)$, the second term vanishes, and the field term gives $\frac{d\vec s}{d\tau}=\frac{ϙ}{m}\alpha\,\vec s\times\vec B$ because $S_0=0$ removes the electric contribution. Matching the gyromagnetic torque $\frac{d\vec s}{d\tau}=\gamma_g\vec s\times\vec B=(gq/2m)\vec s\times\vec B$ gives $\alpha=\frac{g}{2}$ and $\beta=\frac{1}{c^{2}}(1-\frac{g}{2})=-\frac{1}{c^{2}}(\frac{g}{2}-1)$. The division of labour is the point: the algebra does not choose $g$, a dynamical property of the particle, but it chooses the structure.</p>
+<h3 id="4-the-biquaternion-form">4. The biquaternion form</h3>
+<p>With the field action $\mathrm{F}(\tilde V_\Phi)=-\frac{1}{c}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)$, whose anti-Hermitian projection lies in the material sector, and the lemma that $\mathrm{F}(\tilde V_\Phi)=\tilde\Sigma_\Psi$ with $W_\imath=\sum_\jmath F_{\imath\jmath}V_\jmath$ for $\tilde F=i\vec E-c\vec B$, $\vec B=\mu\vec H$, the invariant becomes a material pairing: $\langle\tilde S_\Psi,\mathrm{F}(\tilde V_\Phi)\rangle=\mathrm{Sc}(\tilde S_\Psi\mathrm{F}(\tilde V_\Phi)^{\natural})=B$. So the equation is $\frac{d\tilde S_\Psi}{d\tau}=\frac{ϙ}{m}[\frac{g}{2}\mathrm{F}(\tilde S_\Psi)-(\frac{g}{2}-1)\frac{1}{c^{2}}\langle\tilde S_\Psi,\mathrm{F}(\tilde V_\Phi)\rangle\tilde V_\Phi]$, every object an element of $\mathbb{B}_\Phi$ or a real scalar, and manifestly a statement inside the material sector, verified by recomputation on random field and velocity configurations. The $-1/c$ cancels the field strength's normalisation: the electric half of $\tilde F$ is the Hermitian part $i\vec E$ and the magnetic half the anti-Hermitian part $-c\vec B$.</p>
+<h3 id="5-what-math69-means-and-the-degenerate-case-math70">5. What $g$ means, and the degenerate case $g=2$</h3>
+<p>At rest, $\mathrm{F}(\tilde S_\Psi)|_{\mathrm{rest}}=(\frac{\vec E\cdot\vec s}{c},\vec s\times\vec B)$ and $B=\vec E\cdot\vec s$, so the spatial equation is $\frac{d\vec s}{d\tau}=\frac{ϙ}{m}\frac{g}{2}\vec s\times\vec B=\frac{gϙ}{2m}\vec s\times\vec B=\vec\mu\times\vec B$, which defines $\vec\mu$, while the time equation combines its two contributions into the single value that keeps orthogonality as the velocity begins to change — not a second dynamical law. The gyromagnetic factor is not determined by the classical model; the relativistic quantum theory gives the tree-level $g=2$, and the classical particle with $g=2$ reproduces the corresponding classical limit. At $g=2$ the second term vanishes and $\frac{dS_\imath}{d\tau}=\frac{ϙ}{m}\sum_\jmath F_{\imath\jmath}S_\jmath$ — the same equation as the Lorentz force for the four-velocity, so the transport is the same for every four-vector; in a purely magnetic field $\frac{dX_\imath}{d\tau}=\frac{ϙ}{m}(\vec X\times\vec B)_\imath$, and $S_{\mathrm{vec}}$ and $\gamma\vec v$ precess about $\vec B$ at the same proper-time rate $\lvert ϙ\rvert\lvert\vec B\rvert/m$. For $g\ne2$ the departure from spin-follows-velocity is $\frac{dS_\imath}{d\tau}-\frac{ϙ}{m}\sum_\jmath F_{\imath\jmath}S_\jmath=-(\frac{g}{2}-1)\frac{ϙ}{m}\frac{1}{c^{2}}v_\imath B$, governed by $(g/2-1)$ and by $B$ — the term whose non-relativistic limit is the anomalous precession measured in the $g-2$ experiments.</p>
+<h3 id="6-the-laboratory-limit-larmor-plus-thomas">6. The laboratory limit: Larmor plus Thomas</h3>
+<p>For $\vec v\to\mathbf{0}$, $\gamma\to1$, $S_0\to0$ and $d/d\tau\to d/dt'=c\,d/dr_t'$, so $c\frac{d\vec S_{\mathrm{vec}}}{dr_t'}\to\frac{ϙ}{m}\frac{g}{2}\vec S_{\mathrm{vec}}\times\vec B=\vec\mu\times\vec B$, the Larmor equation with $\vec\omega_L=-(gq/2m)\vec B$. The relativistic corrections organise by term: the first transports the spin along the worldline and by itself does not preserve orthogonality, and the second supplies the compensation, whose kinematic part is the Thomas precession $\vec\omega_T=\frac{1}{c^{2}}\frac{\gamma^{2}}{\gamma+1}\vec a\times\vec v$, non-relativistically $\frac{1}{2c^{2}}\vec a\times\vec v$. That is why the naive spin–orbit term built from the rest-frame motional field is twice the observed one. In a pure magnetic field the invariant $B=S_{\mathrm{vec}}\cdot(\vec v\times\vec B)$ is first order in $v/c$, so the second term is of order $(g/2-1)v/c$ relative to the first and the leading precession is Larmor's.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the BMT equation as novel: it is the standard result of Bargmann, Michel and Telegdi (1959), and the covariant derivation by orthogonality and rest-frame conditions is the standard one. It does not determine $g$: the classical equation is agnostic, and the quantum electrodynamic value $g=2+2a$ needs the quantised field, which the non-quantum framework excludes. The rest-frame torque, the Larmor limit, the spin-follows-velocity property and the Thomas identification are transcribed, not added. The spin tensor, the Papapetrou–Dixon equations, radiation reaction and curved spacetime lie outside the point-particle scope. The equation's content is a statement about structure, verified by recomputation and not by integrating solutions.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The spin is a four-vector orthogonal to the four-velocity, with invariant magnitude $\vec s^{2}$ and moment $\vec\mu=(gϙ/2m)\vec s$.</li>
+<li>Only two covariant structures exist, and orthogonality forces $\alpha+\beta c^{2}=1$, leaving one parameter.</li>
+<li>The rest-frame torque fixes $\alpha=g/2$, giving the two-term BMT equation in biquaternion form.</li>
+<li>At $g=2$ the spin follows the velocity, and $(g/2-1)$ measures the departure.</li>
+<li>The laboratory limit is Larmor plus Thomas, which is why the naive spin–orbit term is twice the observed one.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The BMT equation follows from the two available covariant structures plus orthogonality and the rest-frame torque, with the biquaternion algebra supplying its sector-preserving form and leaving $g$ as the particle's own dynamical property.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The open questions; the notation table and further reading; the spin-tensor extension; the detailed verification recomputation and the two isolated limits' algebra.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the spin four-vector with orthogonality, invariant and moment; the two-structure enumeration and the $\alpha+\beta c^{2}=1$ derivation; the rest-frame matching; the field action and the biquaternion transcription; the $g=2$ degeneracy with its shared-rate value; the $(g/2-1)$ departure; the Larmor–Thomas laboratory limit; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

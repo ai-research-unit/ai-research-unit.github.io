@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel and Six Leptoquarks at $32v^{2}$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The adjoint action of the vacuum sorts the fifteen connections into a nine-dimensional kernel that stays massless and a sextet that takes one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-mass-matrix-of-the-fifteen-connections-a-nine-dimensional-kernel-and-six-leptoquarks-at-math0-simplified"><strong>The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel and Six Leptoquarks at $32v^{2}$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-mass-matrix-of-the-fifteen-connections.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The adjoint action of the vacuum sorts the fifteen connections into a nine-dimensional kernel that stays massless and a sextet that takes one common mass, $32v^{2}$.</p>
+<p>$$
+\operatorname{ad}(iD):\quad 0^{9}\ \oplus\ (-4i)^{3}\ \oplus\ (+4i)^{3},\qquad 15=9+6 .
+$$</p>
+<p>The connection content is the fifteen generators of $\mathfrak{su}(4)$ and nothing else: there is no weak factor in the algebra and no weak connection in the ledger — $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-blocks">1. The two blocks</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>generators</th>
+<th>$\mathrm{SU}(3)$</th>
+<th>charge</th>
+<th>mass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spatial block</td>
+<td>$8$</td>
+<td>$\mathbf{8}$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$B-L$</td>
+<td>$1$</td>
+<td>$\mathbf{1}$</td>
+<td>$0$</td>
+<td>$0$ at $M_{\mathrm{VR}}$</td>
+</tr>
+<tr>
+<td>leptoquark</td>
+<td>$6$</td>
+<td>$\mathbf{3}$ and $\bar{\mathbf{3}}$</td>
+<td>$\pm\tfrac23$</td>
+<td>$32v^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two blocks, three rows: the nine is the kernel and it is printed as two rows only below $M_{\mathrm{VR}}$, where the frame partitions it; the six is the sextet, and $9+6=15$.</p>
+<p>Why the split is exact: a mass term is quadratic in two generators and linear in the vacuum that produces it, and every vacuum of the chain is a singlet with $Q=0$, so the mass term is invariant under the strong group and under electric charge and vanishes between two generators whose representations of the strong group or charges differ — the blocks are the eigenspaces of (representation of the strong group, $Q$), and no correction preserving those can move a mass across them.</p>
+<p>What the split is not: it is not a statement about ideals — $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)$ is the stabiliser of the vacuum and the sextet is its complement as a vector space, neither is an ideal of $\mathfrak{su}(4)$, and the sextet is not closed under the bracket; the split is a statement about the vacuum's quantum numbers, and it is why each block can be computed on its own. And why two blocks and not four: a count of four would count the weak directions, which are not in the fifteen — the four rows a left–right ledger prints mix two scales and two lists of fields.</p>
+<h3 id="2-the-spatial-block-eight-zeros">2. The spatial block: eight zeros</h3>
+<p>The eight adjoint directions are massless at every scale, exactly, for two reasons. The first vacuum: $D=\operatorname{diag}(-3,1,1,1)$ is a multiple of the identity on the three spatial lines, so every generator of the spatial block commutes with it — the spatial planes have $\lambda_j=\lambda_k$ and the two spatial diagonals commute with it — and a generator that commutes with the vacuum has zero mass. The second vacuum: $H$ is a singlet, so its vacuum expectation value does not couple to a generator of the block at all; the same holds for $\Xi$, whose vacuum lies along the lepton line, and the lepton line is a singlet.</p>
+<h3 id="3-the-math34-direction-the-ninth-zero">3. The $B-L$ direction: the ninth zero</h3>
+<p>The corner is the vacuum's own direction, and its mass term vanishes identically: $D$ is the $B-L$ generator up to normalisation, so the mass functional $2v^2\langle[D,[D,A]],A\rangle$ at $A=D$ is $2v^2\langle[D,[D,D]],D\rangle=0$. The ninth zero is not a stabiliser accident but the statement that $B'$ is the direction the vacuum points along. $B'$ is massless at $M_{\mathrm{VR}}$ and acquires a mass only through the mixing that forms the photon, below the restructuring: its masslessness here is not a claim about the low-energy spectrum, but the statement that the fifteen have nine zeros at the restructuring.</p>
+<h3 id="4-the-leptoquark-block-six-at-math43">4. The leptoquark block: six at $32v^{2}$</h3>
+<p>The six leptoquark directions are the six planes through the lepton line, and they all take the same mass at the first breaking — $32v^{2}$ times the identity of dimension six:</p>
+<p>$$
+M^2_{\text{lepto}}=32v^{2}\,\mathrm{I}_6,\qquad 32=2\cdot4^{2},\qquad 4=1-(-3).
+$$</p>
+<p>The reason is the identity that the mass on a plane is twice the square of the vacuum's eigenvalue difference across it; the six are equal because the vacuum has one lepton line and three equal spatial lines, so all six differences are the same number. The later breaking adds nothing: $H$ is blind to the block, and the leptoquarks have already left the unbroken algebra at $M_{\mathrm{VR}}$, so the block stays $32v^{2}$ at tree level.</p>
+<h3 id="5-the-count-and-two-ranks-that-must-not-be-confused">5. The count, and two ranks that must not be confused</h3>
+<p>$$
+\underbrace{9}_{\mathfrak{u}(3)}=\text{massless},\qquad \underbrace{6}_{\text{leptoquark}}=\text{massive},\qquad 9+6=15 .
+$$</p>
+<p>The nine is $\mathfrak{u}(3)$, the stabiliser of the vacuum, unbroken because no vacuum of the chain breaks it — one object, counted once, whose partition into an octet and an abelian direction takes the frame $D$ and is written below $M_{\mathrm{VR}}$ only. The six are one scale, one eigenvalue, one reason: exactly the set of planes the lepton line crosses, each with the same difference $1-(-3)$. The matrix has six nonzero eigenvalues, all $32v^{2}$, and nine zeros, so its own rank is six — a count of the directions that acquire mass; the rank of the algebra is a different number and does not move, $3\to3$, and the matrix has no other eigenvalue in the minimal content because no other direction exists.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<ul>
+<li>It does not fix a coupling: $g_4$ is symbolic, and so is the matching that produces $g_3$ and $g_{B-L}$ below it.</li>
+<li>It does not compute the sextet's mass beyond tree level; threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.</li>
+<li>It does not treat the weak bosons: they are not generators of the model and have no row in this matrix.</li>
+<li>It does not treat a $(\mathbf{15},2,2)$ bidoublet: its components include octets, and a vacuum expectation value in them would break the strong group directly, making the spatial block nonzero and losing the two-block split — that is a different model, not a correction to this one.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The vacuum's adjoint action splits the fifteen connections into $0^{9}\oplus(-4i)^{3}\oplus(+4i)^{3}$, that is $15=9+6$.</li>
+<li>The split is exact because every vacuum of the chain is a singlet with $Q=0$, so blocks are eigenspaces of representation and charge.</li>
+<li>The eight spatial directions and the $B-L$ direction $D$ itself are massless — the ninth zero is the direction the vacuum points along.</li>
+<li>The six leptoquark planes take $32v^{2}\,\mathrm{I}_6$, since $32=2\cdot4^{2}$ and the eigenvalue difference is $1-(-3)=4$ on all six.</li>
+<li>The matrix's rank is six while the algebra's rank does not move, $3\to3$, and the weak bosons are not in this matrix at all.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fifteen connections split exactly into nine massless directions — eight spatial and the vacuum's own $B-L$ line — and six leptoquark planes at the common mass $32v^{2}$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks table, the summary, the notation table and further reading; the entry-by-entry leakage computation and the derivation of the plane-mass identity, both cited from the restructuring article; and the partition of $\mathfrak{u}(3)$ into octet plus abelian direction, written below $M_{\mathrm{VR}}$ elsewhere.</li>
+</ul>
+<p>Kept: the adjoint decomposition; the not-in-the-algebra statement about the weak bosons; the three-row block table with charges $\pm\tfrac23$; the exactness argument; the not-an-ideal and not-four-blocks paragraphs; the two reasons for the eight zeros; the $B-L$ functional $2v^2\langle[D,[D,A]],A\rangle$ evaluated at $A=D$; the ninth-zero reading and the $B'$ caveat; the $32v^{2}\mathrm{I}_6$ display with $32=2\cdot4^2$ and $4=1-(-3)$; the equality argument and the later-breaking remark; the $9+6=15$ count; the one-object remark; the matrix-rank-six against algebra-rank $3\to3$ distinction; and all four "does not" items.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

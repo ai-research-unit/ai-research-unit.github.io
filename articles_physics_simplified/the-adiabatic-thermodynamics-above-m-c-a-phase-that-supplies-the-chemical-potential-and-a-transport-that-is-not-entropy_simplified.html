@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$: A Phase That Supplies the Chemical Potential and a Transport That Is Not Entropy (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The eikonal corner supplies exactly one of the closure&#x27;s three independent data — the frequency, hence the chemical potential, computed and on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-adiabatic-thermodynamics-above-math0-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy-simplified"><strong>The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$: A Phase That Supplies the Chemical Potential and a Transport That Is Not Entropy (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The eikonal corner supplies exactly one of the closure's three independent data — the frequency, hence the chemical potential, computed and on shell — and cannot supply the other two, because a phase carries one frequency and no occupation; its transport equation is a number current and not the entropy current.</p>
+<p>$$
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^2\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.
+$$</p>
+<p>A reader who identifies the transport with the entropy current has read a conservation law as a closure.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-where-the-two-words-meet">1. Where the two words meet</h3>
+<p>Thermodynamic adiabaticity is $T\,\mathrm{d}\sigma=0$; mechanical adiabaticity here is $\varepsilon=|\partial S|^{-1}|\partial A/A|\ll1$, the ratio of the amplitude's variation to the phase's — with $A$ the slow amplitude, $S$ the fast phase and $\sigma$ the entropy density. The two coincide when the flow's expansion rate is slow against the relaxation rate, a small Knudsen number,</p>
+<p>$$
+\mathrm{Kn}=\frac{\tau_{\mathrm{rel}}\,\partial\!\cdot\!u}{1}\ll1,
+$$</p>
+<p>with $\tau_{\mathrm{rel}}$ the relaxation time and $u$ the flow velocity.</p>
+<p>Above $M_{\mathrm{VR}}$ that regime exists for a stated reason: the equation of state is $w=\tfrac13$, so the bulk viscosity vanishes and only the shear scale survives, and a shear relaxation time is the shortest one the phase has — so the corner's slowness and the fluid's isentropy are two conditions that can hold together, and neither implies the other. And the corner does not know the Knudsen number: its parameter is $\varepsilon$, while $\mathrm{Kn}$ contains $\tau_{\mathrm{rel}}$, a one-loop transport coefficient the loop cut refuses — so the two adiabaticities can be stated to be compatible and not shown to be simultaneously satisfied without the loop.</p>
+<h3 id="2-the-chemical-potential-and-the-half-it-does-not-supply">2. The chemical potential, and the half it does not supply</h3>
+<p>$$
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu},\qquad \omega_{\mu}=\partial_{t'}S,
+$$</p>
+<p>with $\omega_{\mu}$ the mode's frequency, so a state with one frequency has one chemical potential and no entropy — the $n\to0$ limit of a Bose gas. The corner therefore supplies the $T\to0$, $n\to0$ edge of the closure exactly and supplies nothing at finite occupation.</p>
+<p>What it cannot supply is the distribution: the transport equation conserves the amplitude-squared current, and that current is a number current — it counts what flows, not how it is distributed. The entropy current is $\sigma u^{\mu}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it; the two agree only in the degenerate limit, where both reduce to the same single mode. That is why the corner is not a thermodynamics: the closure's first test, determinacy, asks whether the local data fix the state, and here they do not, by one whole function.</p>
+<h3 id="3-their-solutions">3. Their solutions</h3>
+<p>A plane wave in vacuum: $S=k\!\cdot\!x$ with $A$ constant, so $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$ and $\varepsilon=0$ — every relation of the closure holds trivially and none is tested. A slowly varying amplitude: with $A=A(x)$ and $\varepsilon\ll1$ the phase is unchanged to first order and the current is conserved to $O(\varepsilon^2)$, but the state is still a single mode, so the entropy is still zero and the thermodynamics is the degenerate one.</p>
+<p>A narrow distribution: if the state is a spread of modes of width $\Delta\omega/\omega\sim\varepsilon$ — the widest the corner can resolve — then the phase is smeared by $\varepsilon$, and the thermal correction and the eikonal error are the same order. That is the corner's one quantitative thermal statement, and it is a statement about the approximation rather than about the world.</p>
+<h3 id="4-the-scope">4. The scope</h3>
+<p>Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, one fast phase, one slow amplitude, with $h$ restored — and "adiabatic" here never means isentropic.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Mechanical adiabaticity (slow amplitude against fast phase) and thermodynamic adiabaticity ($T\,\mathrm{d}\sigma=0$) coincide only at small Knudsen number, which the corner can state but not evaluate without the loop's relaxation time.</li>
+<li>The chemical potential is exact, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu}$, and corresponds to the $T\to0$, $n\to0$ limit of a Bose gas.</li>
+<li>The transport equation conserves a number current rather than the entropy current, which is a functional of the occupation.</li>
+<li>The two currents agree only in the degenerate single-mode limit, so the closure's determinacy test fails by one whole function.</li>
+<li>A distribution of the corner's own resolvable width smears the phase by the same order as the eikonal error, which is the corner's one quantitative thermal statement and is about the approximation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The corner yields the chemical potential exactly from the phase's frequency and nothing thermal beyond it, leaving the entropy unsupplied and its accuracy limited by the same parameter that measures the phase's slowness.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the position paragraph.</li>
+</ul>
+<p>Kept: the boxed supplied/not-supplied pair; the two adiabaticities with $\varepsilon$ and $T\,\mathrm{d}\sigma$; the Knudsen number with $\tau_{\mathrm{rel}}$; the $w=\tfrac13$ reason and the bulk-viscosity vanishing; the loop-cut gap; the chemical-potential display; the Bose $n\to0$ reading; the number-versus-entropy current; the determinacy failure; all three solution cases with $O(\varepsilon^2)$ and $O(\varepsilon)$; and the isentropic disclaimer.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

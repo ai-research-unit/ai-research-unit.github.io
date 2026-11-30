@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The framework hosts the Peccei–Quinn symmetry natively — it is the exact central of the algebra, and the axion is the phase of a central scalar —…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-axion-and-the-pecceiquinn-mechanism-in-biquaternionic-form-simplified"><strong>The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The framework hosts the Peccei–Quinn symmetry natively — it is the exact central $\mathrm{U}(1)$ of the algebra, and the axion is the phase of a central scalar — but it does not supply the QCD anomaly that gives the axion its mass.</p>
+<p>$$
+\tilde{\Xi}=\frac{\rho}{\sqrt2}\exp\!\bigl(i\,a/f_a\bigr)e_t\in\mathbb{B}_C,\qquad a\longmapsto a+2\pi f_a,
+$$</p>
+<p>with $\mathbb{B}_C=\mathrm{span}_\mathbb{R}\{e_t,ie_t\}\cong\mathbb{C}$ the centre, $\rho$ the radial mode, $a$ the axion field and $f_a$ its decay constant.</p>
+<p>The problem it answers: the theta term of QCD is forbidden by no symmetry, so its coefficient should be of order unity, yet the bound on the neutron electric dipole moment requires $|\bar\theta|\lesssim10^{-10}$ — and the Peccei–Quinn mechanism resolves this by promoting $\bar\theta$ to a field that relaxes to zero.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-symmetry-and-the-two-modes-of-the-central-scalar">1. The symmetry, and the two modes of the central scalar</h3>
+<p>The unimodular part of the centre is the group of central phases $\mathrm{U}(1)_{\mathbb{B}}=\{\exp(i\theta_{\mathrm{cen}})e_t\}$, and a central scalar $\tilde{\Xi}=\xi e_t$ with $\xi=\frac{\rho}{\sqrt2}\exp(i\theta_{\mathrm{axn}})$ transforms as $\tilde{\Xi}\mapsto\exp(i\theta_{\mathrm{cen}})\tilde{\Xi}$, i.e. $\theta_{\mathrm{axn}}=a/f_a\mapsto a/f_a+\theta_{\mathrm{cen}}$.</p>
+<p>The kinetic term of the central scalar shows the two modes:</p>
+<p>$$
+-\mathrm{Sc}\bigl((\tilde{\nabla}_\Phi)^{\natural}\tilde{\Xi}^{*}\tilde{\nabla}_\Phi\tilde{\Xi}\bigr)=\frac12\bigl[(\partial\rho/\partial r'_t)^2-(\vec{\nabla}_\Phi\rho)^2\bigr]+\frac{\rho^2}{2f_a^2}\bigl[(\partial a/\partial r'_t)^2-(\vec{\nabla}_\Phi a)^2\bigr],
+$$</p>
+<p>the radial mode $\rho=\sqrt2v_0+\cdots$ massive from the Peccei–Quinn potential, and the angular mode $a$ canonical once $\rho$ is replaced by its expectation value $\sqrt2v_0=f_a$. The angular field is the axion, and its coupling to the rest of the theory is entirely through the symmetry-breaking.</p>
+<p>The symmetry must be global: the framework's abelian minimal coupling attaches the group to the centre and makes it local, whereas the Peccei–Quinn symmetry must be global — and the same central phase has two possible fates at breaking, either eaten by the abelian connection and made massive, as in the Higgs mechanism, or surviving as the axion.</p>
+<h3 id="2-the-anomaly-generated-potential-relaxes-math18-to-zero">2. The anomaly-generated potential relaxes $\bar\theta$ to zero</h3>
+<p>Nonperturbative QCD generates</p>
+<p>$$
+V(\bar\theta_{\text{eff}})=\Lambda^4\Bigl[1-\cos\Bigl(\bar\theta+\frac{a}{f_a}\Bigr)\Bigr]+O\Bigl(\frac{\partial^2}{f_a^2}\Bigr),
+$$</p>
+<p>with $\Lambda$ the QCD scale and the omission denoting higher-derivative terms of the chiral expansion; the potential is periodic in the total angle with period $2\pi$, exactly as the theta dependence is, and its minimum sits at $a/f_a+\bar\theta=0\pmod{2\pi}$, hence $\bar\theta_{\text{eff}}=0$ — the dynamical relaxation of strong CP.</p>
+<p>Expanding about the minimum, $V(a)=\frac{\Lambda^4}{2f_a^2}a^2+O(a^4)$, so $m_a^2=\Lambda^4/f_a^2$ and $m_a=\Lambda^2/f_a$: the mass is inversely proportional to the breaking scale, and the axion is light when $f_a$ is large.</p>
+<h3 id="3-the-mass-matched-to-the-chiral-lagrangian">3. The mass, matched to the chiral Lagrangian</h3>
+<p>The coefficient $\Lambda^2$ is fixed by matching the theta vacuum's topological susceptibility to the chiral Lagrangian:</p>
+<p>$$
+\Lambda^2=\frac{\sqrt{m_um_d}}{m_u+m_d}m_\pi f_\pi,
+$$</p>
+<p>the geometric mean of the light-quark masses over their sum times the pion mass and decay constant.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>inputs</td>
+<td>$m_\pi=2.41\times10^{-34}$ kg, $f_\pi=1.64\times10^{-34}$ kg, $\sqrt{m_um_d}/(m_u+m_d)=0.466$</td>
+</tr>
+<tr>
+<td>$\Lambda^2$</td>
+<td>$1.84\times10^{-56}\ \mathrm{kg^2}$</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>$1.357\times10^{-28}$ kg — the QCD scale, as it must be</td>
+</tr>
+<tr>
+<td>$m_a$</td>
+<td>$1.033\times10^{-41}\ \mathrm{kg}\times\frac{1.6\times10^{2}\ \mathrm{J}}{f_a}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The mass formula matches the standard value of about $1.02\times10^{-41}$ kg at $f_a=1.6\times10^{2}$ J, to within the spread of the quark-mass inputs. The couplings are the anomaly's, not the algebra's: $g_{a\gamma\gamma}=\frac{\alpha}{2\pi f_a}\bigl(\frac{E}{N}-1.92\bigr)$ to two photons, and derivative couplings suppressed by $1/f_a$ to fermions, both model-dependent in the anomaly ratio $E/N$; the misalignment abundance $\Omega_ah^2\sim0.1\bigl(f_a/1.6\times10^{2}\ \mathrm{J}\bigr)^{7/6}$ makes $f_a\sim1.6\times10^{1}$–$1.6\times10^{2}$ J the window in which the axion can be the dark matter.</p>
+<h3 id="4-the-anomalous-coupling-is-compatible-with-the-periodicity">4. The anomalous coupling is compatible with the periodicity</h3>
+<p>The Peccei–Quinn current is anomalous, its divergence being the topological density,</p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}\frac{\partial j_{PQ,\imath}}{\partial R_{\imath}}=\frac{1}{32\pi^2}\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a},
+$$</p>
+<p>and that density is itself a total derivative, $\sum F F_{\mathrm{dual}}=\sum\varepsilon_{\imath}\partial J_{\mathrm{cs},\imath}/\partial R_{\imath}$ with $J_{\mathrm{cs}}$ the Chern–Simons current.</p>
+<p>So the axion can couple to the connections through the topological density, and the theta term's charge is quantised, $\frac{1}{32\pi^2}\int d^4r\,FF_{\mathrm{dual}}=\varkappa\in\mathbb{Z}$: under the shift $a\to a+2\pi f_a$ the action changes by $2\pi\varkappa$ and $\exp(i\delta S)=1$, so the periodicity of the axion field is compatible with the anomaly.</p>
+<p>The potential is exactly the theta vacuum's energy dependence on the theta parameter, $V(\bar\theta_{\text{eff}})=E_{\text{vac}}(\bar\theta_{\text{eff}})-E_{\text{vac}}(0)$, so the mechanism promotes that parameter to a field rather than computing it.</p>
+<h3 id="5-what-the-framework-does-and-does-not-supply">5. What the framework does and does not supply</h3>
+<p>It supplies the exact global phase symmetry and the periodic field: the one exact global $\mathrm{U}(1)$ of the classical biquaternion algebra is the central phases, the Peccei–Quinn symmetry is precisely a global $\mathrm{U}(1)$ of scalar phases, and the axion is a central and hence singlet field — no isospin, no triplet index, no electric charge — whose kinetic term is the central scalar's with the radial mode frozen.</p>
+<p>It does not supply the anomaly that breaks the symmetry, the value of $\theta_{\mathrm{vac}}$, or the axion's couplings to photons and fermions: the coupling $\frac{a}{f_a}FF_{\mathrm{dual}}$ requires the QCD field strength, its dual, and the fermionic measure that makes the axial rotation anomalous, and those belong to the general connection apparatus and the spinor sector. The framework supplies the density and the periodicity, not the value.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The strong CP problem is that the theta term is forbidden by no symmetry yet $|\bar\theta|\lesssim10^{-10}$ is required, and the Peccei–Quinn mechanism answers it by making $\bar\theta$ a field.</li>
+<li>The framework's centre is a $\mathrm{U}(1)$ of central phases, so the Peccei–Quinn symmetry is native and the axion is the phase $a$ of a central scalar, with $a\mapsto a+2\pi f_a$.</li>
+<li>The anomaly generates $V=\Lambda^4[1-\cos(\bar\theta+a/f_a)]$, whose minimum at $a/f_a+\bar\theta=0\pmod{2\pi}$ relaxes $\bar\theta_{\text{eff}}$ to zero and whose curvature gives $m_a=\Lambda^2/f_a$.</li>
+<li>Matching to the chiral Lagrangian gives $\Lambda^2=\frac{\sqrt{m_um_d}}{m_u+m_d}m_\pi f_\pi=1.84\times10^{-56}\ \mathrm{kg^2}$ and a mass matching about $1.02\times10^{-41}$ kg at $f_a=1.6\times10^{2}$ J.</li>
+<li>The anomaly's charge is an integer, so the shift changes the action by $2\pi\varkappa$ and the periodicity survives — but the anomaly, $\theta_{\mathrm{vac}}$ and the photon and fermion couplings are imported, not supplied.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The framework supplies the Peccei–Quinn symmetry as its own central phase and the axion as that phase's field, while the anomaly that gives the axion its potential and mass $m_a=\Lambda^2/f_a$ — and so the relaxation of $\bar\theta$ to zero — remains imported.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's companion-article list, the theta-parameter section's derivation, the eaten-Goldstone discussion in full, the biquaternion-reading section, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim with the central-scalar parametrisation and the shift; the strong CP statement with the $10^{-10}$ bound; the central $\mathrm{U}(1)$ and its transformation law; the two-mode kinetic term with $\rho=\sqrt2v_0$ and $f_a$; the global-versus-local distinction and the two fates of the central phase; the potential with its period and minimum; $\bar\theta_{\text{eff}}=0$; $m_a^2=\Lambda^4/f_a^2$; the chiral matching formula and every numerical input and output in the table; the $\sim1.02\times10^{-41}$ kg comparison; $g_{a\gamma\gamma}$ with $E/N$; the derivative fermion couplings; the misalignment abundance with $7/6$ and the $1.6\times10^{1}$–$1.6\times10^{2}$ J window; the anomalous divergence and its total-derivative character; the quantised charge and $2\pi\varkappa$ shift; the theta-vacuum energy identification; and the singlet status of the axion with the three unsupplied items.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every Kraus operator factors as with Hermitian positive semidefinite and a partial isometry — the strength and the backaction — and the strength…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary-simplified"><strong>The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every Kraus operator factors as $\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$ with $\tilde M_{\mathrm{kraus},H}$ Hermitian positive semidefinite and $\tilde M_{\mathrm{kraus},0}$ a partial isometry — the strength and the backaction — and the strength alone is what the outcome probability sees, while the backaction is what the probability discards.</p>
+<p><strong>Symbols:</strong> $\tilde M_{\mathrm{kraus}}$ a Kraus operator (the amplitude of one outcome); $\tilde M_{\mathrm{kraus},H}$ its positive factor; $\tilde M_{\mathrm{kraus},0}$ its partial-isometry factor; $\tilde M_{\mathrm{kraus},H}^{+}$ the Moore–Penrose inverse; $\sigma_i$ the singular values with right and left vectors $v_i,u_i$; $\tilde{\mathcal E}_\Psi=\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}$ the effect; $2\mathrm{Sc}(\cdot)$ the trace in the matrix model; $\varrho$ the scale; $\theta_{\mathrm{pha}}$ the phase; $\theta_{\mathrm{rpd},w}$ the rapidity of the boost $\tilde U_{\Psi,\mathrm b}$; $\tilde u_{\mathrm r}$ the rotor with angle $\theta_{\mathrm{axr}}$; $\digamma_{\mathrm{kra}}$ the unsharpness parameter; $p_y$ an outcome probability; $\tilde Ϛ_\Psi$ a state.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-factorization-and-the-two-readings">1. The factorization, and the two readings</h3>
+<p>For every $\tilde M_{\mathrm{kraus}}\in\mathbb{B}$, including $0$, there is exactly one pair with $\tilde M_{\mathrm{kraus},H}$ Hermitian positive semidefinite and $\operatorname{ran}\tilde M_{\mathrm{kraus},H}=\operatorname{ran}\tilde M_{\mathrm{kraus}}$, $\tilde M_{\mathrm{kraus},0}$ a partial isometry with $\tilde M_{\mathrm{kraus},0}\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},0}$, and $\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$; boxed, $\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}}$, $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},H}^{+}\tilde M_{\mathrm{kraus}}$. In singular value form, with at most two terms because $\mathbb{B}\cong M_2(\mathbb{C})$, $\tilde M_{\mathrm{kraus}}=\sum_i\sigma_iu_iv_i^{*}$, $\tilde M_{\mathrm{kraus},H}=\sum_i\sigma_iu_iu_i^{*}$, $\tilde M_{\mathrm{kraus},0}=\sum_iu_iv_i^{*}$ with $\sigma_i\ge0$ and $u_i,v_i$ orthonormal. The strength is the unordered pair $\{\sigma_1,\sigma_2\}$ — basis-independent, the list of singular values; the backaction is the partial isometry carrying $v_i$ to $u_i$, $*$-unitary off the cone and rank one on it. The effect has eigenvalues $\sigma_i^{2}$, so two amplitudes with the same singular values but different $\tilde M_{\mathrm{kraus},0}$ have the same statistics and differ only in backaction.</p>
+<h3 id="2-trace-preservation-is-the-triviality-of-the-strength">2. Trace preservation is the triviality of the strength</h3>
+<p>For a one-Kraus channel, $\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}=e_t$ makes $\tilde M_{\mathrm{kraus}}$ invertible with inverse $\tilde M_{\mathrm{kraus}}^{*}$, hence $\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}=e_t$ too, so $\tilde M_{\mathrm{kraus},H}=e_t$ and $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus}}$ is $*$-unitary; conversely that pair forces trace preservation. So a one-Kraus channel is trace preserving if and only if its positive factor is trivial, and it is then conjugation by a $*$-unitary — the reversible case read in polar language, with the Hamiltonian in $\mathbb{B}_\Psi$ generating the $*$-unitary factor. What trace preservation does not say: an instrument satisfies $\sum_y\tilde M_{\mathrm{kraus},y}^{*}\tilde M_{\mathrm{kraus},y}=e_t$ while a single term need not, so trace preservation of a channel is not trace preservation of an outcome.</p>
+<h3 id="3-the-four-factors-off-the-cone-and-the-contraction-bound">3. The four factors off the cone, and the contraction bound</h3>
+<p>Off the null cone the two factors refine to $\tilde M_{\mathrm{kraus}}=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\tilde M_{\mathrm{kraus},H}=\varrho\tilde U_{\Psi,\mathrm b}$ and $\tilde M_{\mathrm{kraus},0}=e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$ — a scale $\varrho$ greater than $0$ with one parameter, a phase $\theta_{\mathrm{pha}}$ with $0\le\theta_{\mathrm{pha}}&lt;2\pi$ and one parameter, a boost $\tilde U_{\Psi,\mathrm b}$ of rapidity $\theta_{\mathrm{rpd},w}\ge0$ about a unit $\vec u_{\mathrm b}$ with three parameters, and a rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{axr}}$ with $0\le\theta_{\mathrm{axr}}&lt;2\pi$ about a unit $\vec u_{\mathrm r}$ with three parameters — the scale sitting with the boost and the phase with the rotor, a change of coordinates on the eight real parameters of the invertibles. The effect is the conjugated square, $\tilde{\mathcal E}_\Psi=\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},H}^{2}\tilde M_{\mathrm{kraus},0}=\tilde u_{\mathrm r}^{-1}\varrho^{2}\tilde U_{\Psi,\mathrm b}^{2}\tilde u_{\mathrm r}$, with the phase cancelling because it is central; since $\tilde U_{\Psi,\mathrm b}^{2}=\exp(i\theta_{\mathrm{rpd},w}\vec u_{\mathrm b})$ the effect's eigenvalues are $\varrho^{2}e^{+\theta_{\mathrm{rpd},w}}$ and $\varrho^{2}e^{-\theta_{\mathrm{rpd},w}}$, and its eigenvector for the larger one is $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}$. The rotor conjugates and rotates the Bloch vector, while the boost changes the trace, mixing the scalar and parallel parts and leaving the transverse part alone; normalising gives $r'_\parallel=(s_\parallel+\tanh\theta_{\mathrm{rpd},w})/(1+s_\parallel\tanh\theta_{\mathrm{rpd},w})$ and $\vec s_{\Psi,\perp}'=\vec s_{\Psi,\perp}/(\cosh\theta_{\mathrm{rpd},w}+s_\parallel\sinh\theta_{\mathrm{rpd},w})$, fixing the poles $\pm\vec u_{\mathrm b}$, mapping the boundary sphere to itself and moving every interior point toward $+\vec u_{\mathrm b}$ — velocity addition along the boost axis. Admissibility is boxed as $\tilde{\mathcal E}_\Psi\le e_t\iff\varrho^{2}e^{\theta_{\mathrm{rpd},w}}\le1$, which forces $\varrho\le1$: scale and rapidity trade against each other.</p>
+<h3 id="4-effects-as-squares-the-effect-does-not-determine-the-split">4. Effects as squares: the effect does not determine the split</h3>
+<p>The effect is the conjugated square, so it keeps only four of the eight parameters generically, and it does not determine the split: the null example $\tilde M_{\mathrm{kraus}}=i\vec e_x-\vec e_y$ with $\langle\tilde M_{\mathrm{kraus}}\rangle_{\natural}=i^{2}+(-1)^{2}=0$ has singular values $2$ and $0$, with $\tilde M_{\mathrm{kraus},H}=e_t+i\vec e_z=2\tilde\Pi_{\mathrm{id},\vec e_z}$ and $\tilde M_{\mathrm{kraus},0}=\frac i2\vec e_x-\frac12\vec e_y=\frac12\tilde M_{\mathrm{kraus}}$, and boxed $\tilde{\mathcal E}_\Psi=4\tilde\Pi_{\mathrm{id},-\vec e_z}=2e_t-2i\vec e_z$ against $\tilde M_{\mathrm{kraus},H}^{2}=4\tilde\Pi_{\mathrm{id},\vec e_z}=2e_t+2i\vec e_z$ — different rank-one elements on opposite Bloch points, because the partial isometry carries the initial line to the final one.</p>
+<h3 id="5-the-three-strata-and-the-measurement-boundary">5. The three strata and the measurement boundary</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stratum</th>
+<th>$\operatorname{rank}\tilde M_{\mathrm{kraus}}$</th>
+<th>$\tilde M_{\mathrm{kraus},H}$</th>
+<th>$\tilde M_{\mathrm{kraus},0}$</th>
+<th>Effect $\tilde{\mathcal E}_\Psi$</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$*$-unitary</td>
+<td>$2$</td>
+<td>$e_t$</td>
+<td>$\tilde M_{\mathrm{kraus}}$, $*$-unitary</td>
+<td>$e_t$</td>
+<td>reversible one-Kraus channel</td>
+</tr>
+<tr>
+<td>invertible, not $*$-unitary</td>
+<td>$2$</td>
+<td>positive definite, $\ne e_t$</td>
+<td>$*$-unitary, $\ne\tilde M_{\mathrm{kraus}}$</td>
+<td>positive definite, $&lt;e_t$</td>
+<td>unsharp outcome</td>
+</tr>
+<tr>
+<td>null, rank one</td>
+<td>$1$</td>
+<td>$\sigma\tilde\Pi_{\mathrm{id},\mathrm f}$, $\sigma&gt;0$</td>
+<td>rank-one partial isometry</td>
+<td>$\sigma^{2}\tilde\Pi_{\mathrm{id},\mathrm i}$</td>
+<td>sharp or soft outcome</td>
+</tr>
+<tr>
+<td>zero</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>null outcome</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sharp measurement sits on the null cone: for the rank-one Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\frac12(e_t+i\vec u)$ with $\vec u^{2}=-e_t$, which is a zero divisor with $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$, the amplitude is a partial isometry, not a $*$-unitary; the collapse is the rank drop, and a projective measurement is the pair of null idempotents summing to $e_t$. Weak (unsharp) measurement sits in the invertible stratum: the post-measurement state is $\tilde Ϛ_{\Psi,y}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}\tilde Ϛ_\Psi\tilde M_{\mathrm{kraus},0}^{*}\tilde M_{\mathrm{kraus},H}/p_y$ — the order fixed by the word, the $*$-unitary factor first, then the positive filter. Worked unsharp outcome: with $\tilde H_{\Psi,0}=0.8e_t-0.2i\vec e_z$ (parameter $\digamma_{\mathrm{kra}}=0.6$, eigenvalues $0.6$ and $1$) and backaction $\tilde Q_{\mathrm{ba}}=0.866025404e_t+0.5\vec e_x$, a rotation by $60^{\circ}$ about $\vec e_x$, the effect is $\tilde{\mathcal E}_\Psi=\tilde H_{\Psi,0}^{2}=0.68e_t-0.32i\vec e_z=0.36\tilde\Pi_{\mathrm{id},\vec e_z}+\tilde\Pi_{\mathrm{id},-\vec e_z}$ with eigenvalues $0.36$ and $1$; the strength is $\{0.6,1\}$ and the effect sees its squares, the complement $e_t-\tilde{\mathcal E}_\Psi=0.64\tilde\Pi_{\mathrm{id},\vec e_z}$ being rank one with Kraus operator $0.8\tilde\Pi_{\mathrm{id},\vec e_z}$. This saturates the admissibility bound: $\varrho=\sqrt{0.6}=0.7746$, $\theta_{\mathrm{rpd},w}=\ln(1/0.6)=0.5108$, and $\varrho^{2}e^{\theta_{\mathrm{rpd},w}}=0.6\times1.6667=1$ exactly. The null cone is the measurement boundary in a limited sense: the locus where the amplitude loses rank and the boundary between invertible and rank-one outcomes — not a boundary in space or time, and not a dynamical condition; and the channel-level statement is that reversibility is minimal Kraus rank, not the triviality of one factor.</p>
+<h2 id="what-this-does-not-claim">What This Does Not Claim</h2>
+<p>It does not prove the generalized polar decomposition; existence, uniqueness and projection conditions are the mathematical article's. It does not classify channels by the polar factor of one Kraus operator: the channel dichotomy is the minimal Kraus rank, and the polar factor is a property of a term. It does not identify $\tilde M_{\mathrm{kraus},H}$ with a physical field or $\tilde M_{\mathrm{kraus},0}$ with a force: strength and backaction are readings of the amplitude, not new dynamics. It does not claim the null cone is a physical boundary in space or time — it is the singular locus of the algebra. It does not resolve the measurement problem: it restates the classification of the acting element, and the selection of the outcome and of the unitary-versus-idempotent case is not in the algebra. It does not treat continuous POVMs, non-completely-positive maps, or the polar decomposition of a channel as a superoperator.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Every Kraus operator splits uniquely into a positive strength and a partial-isometry backaction.</li>
+<li>Trace preservation of a one-Kraus channel makes the strength trivial and the channel unitary conjugation.</li>
+<li>Off the cone the pair refines into scale, phase, boost and rotor, with admissibility $\varrho^{2}e^{\theta_{\mathrm{rpd},w}}\le1$.</li>
+<li>The effect is the conjugated square, so it keeps only part of the amplitude and does not determine the split.</li>
+<li>The strata run from unitary through invertible and null to zero, with sharp measurement on the null cone and unsharp measurement in the invertible one.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The polar decomposition separates a measurement outcome's strength from its backaction, and the effect, being the conjugated square of the strength, records the statistics while discarding the split.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The table of prerequisite results; the derivation of the boost's action on the Bloch ball; the discussion of dephasing as a rank counterexample; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the factorization and both readings; trace preservation and what it does not say; the four factors with ranges and the admissibility bound; the null counterexample with its numbers; the four-stratum table; sharp, unsharp and the saturating worked example; all six disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

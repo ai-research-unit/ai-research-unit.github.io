@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In there are separable states with positive quantum discord — for the Bell-diagonal family, parametrised by the three plain-form readings, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form-simplified"><strong>Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In $\mathbb{B}\otimes\mathbb{B}$ there are separable states with positive quantum discord — for the Bell-diagonal family, parametrised by the three plain-form readings $c_j=4\mathrm{Sc}(\tilde Ϛ_{\Psi,AB}\tilde H_{\Psi,j}^{*})$, the state with $(c_1,c_2,c_3)=(0.4,0.35,0.2)$ is separable since $\sum_j\lvert c_j\rvert=0.95\le1$ yet has $D(A\lvert B)=0.2308$ bits — so entanglement is one kind of quantum correlation and discord a broader one.</p>
+<p><strong>Symbols:</strong> $\tilde Ϛ_{\Psi,AB}$ a two-qubit state with $\tilde Ϛ_{\Psi,AB}\ge0$ and $4\mathrm{Sc}(\tilde Ϛ_{\Psi,AB})=1$; reductions $\tilde Ϛ_{\Psi,A}=2\mathrm{Sc}_B\tilde Ϛ_{\Psi,AB}$ and $\tilde Ϛ_{\Psi,B}=2\mathrm{Sc}_A\tilde Ϛ_{\Psi,AB}$ via $2\mathrm{Sc}_2(a\otimes b)=a2\mathrm{Sc}(b)$; $S$ the von Neumann entropy; $I(A:B)$ the quantum mutual information; $J(A\lvert B)$ the classical mutual information extractable by a measurement on $B$; $D(A\lvert B)$ the discord; $\tilde\Pi_{\mathrm{id},\epsilon}$ the Bell idempotents with probabilities $p_\epsilon$; $\tilde H_{\Psi,j}=-\vec e_j\otimes\vec e_j$; $c_j$ the three readings; $\vec u$ a measurement direction on $B$; $h_2$ the binary entropy in bits; $S_1=-\vec e_x\otimes\vec e_x$, $S_3=-\vec e_z\otimes\vec e_z$ the stabilizer pair.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-mutual-information-and-discord">1. Mutual information and discord</h3>
+<p>$I(A:B)=S(\tilde Ϛ_{\Psi,A})+S(\tilde Ϛ_{\Psi,B})-S(\tilde Ϛ_{\Psi,AB})\ge0$ by subadditivity, symmetric and monotone under local operations, measuring total correlation and vanishing exactly for product states; the classical part is $J(A\lvert B)=S(\tilde Ϛ_{\Psi,A})-S(\tilde Ϛ_{\Psi,A\mid\{\tilde\Pi_{\mathrm{id},k}\}})$, the entropy of the post-measurement state of $A$ after a projective measurement on $B$, and the discord is $D(A\lvert B)=I(A:B)-\max_{\vec u}J(A\lvert B)_{\vec u}$. With $p_\pm=4\mathrm{Sc}[(e_t\otimes\tilde\Pi_{\mathrm{id},1,2})\tilde Ϛ_{\Psi,AB}]$ and $\tilde Ϛ_{\Psi,A\mid\pm}=2\mathrm{Sc}_B[(e_t\otimes\tilde\Pi_{\mathrm{id},1,2})\tilde Ϛ_{\Psi,AB}(e_t\otimes\tilde\Pi_{\mathrm{id},1,2})]/p_\pm$, discord is non-negative by the data-processing inequality; it vanishes exactly when some measurement on $B$ extracts all the mutual information. It is generally asymmetric, because the measurement is on one side only, $D(A\lvert B)\ne D(B\lvert A)$.</p>
+<h3 id="2-the-bell-diagonal-family-is-controlled-by-three-numbers">2. The Bell-diagonal family is controlled by three numbers</h3>
+<p>The states $\tilde Ϛ_{\Psi,AB}=\sum_\epsilon p_\epsilon\tilde\Pi_{\mathrm{id},\epsilon}$ with $p_\epsilon\ge0$, $\sum_\epsilon p_\epsilon=1$, are exactly those with correlation structure fixed by $c_j=4\mathrm{Sc}(\tilde Ϛ_{\Psi,AB}\tilde H_{\Psi,j})$, equivalently $\tilde Ϛ_{\Psi,AB}=\frac14(e_t\otimes e_t+\sum_{j=1}^{3}c_j(i\vec e_j)\otimes(i\vec e_j))$, with $p_\epsilon=\frac14(1-\sum_jc_j\epsilon_j)$ and $c_j=-\langle\epsilon_j\rangle$. Both marginals are maximally mixed, $\tilde Ϛ_{\Psi,A}=\tilde Ϛ_{\Psi,B}=\frac12e_t$ with entropy $1$ bit, because the scalar part of every $i\vec e_\imath$ vanishes; the eigenvalues are $\frac14(1-\sum_jc_j\epsilon_j)$, so $S(\tilde Ϛ_{\Psi,AB})=-\sum_\epsilon\frac14(1-\sum_jc_j\epsilon_j)\log_2\frac14(1-\sum_jc_j\epsilon_j)$ and $I(A:B)=2-S(\tilde Ϛ_{\Psi,AB})$ — the two-qubit analogue of the single-qubit statement that entropy is a function of the biquaternion norm. Separability: the state is separable if and only if $\sum_j\lvert c_j\rvert\le1$.</p>
+<h3 id="3-discord-of-the-family-in-closed-form">3. Discord of the family in closed form</h3>
+<p>A measurement of the coordinate $i\vec e_j$ on $B$ has equal outcomes $\frac12$ and leaves $A$ in $\tilde Ϛ_{\Psi,A\mid\pm}=\frac12(e_t\pm c_ji\vec e_j)$, whose eigenvalues $\frac12(1\pm c_j)$ give conditional entropy $h_2(\frac{1+\lvert c_j\rvert}{2})$; minimizing over the three coordinates gives $J(A\lvert B)=1-\min_jh_2(\frac{1+\lvert c_j\rvert}{2})$ and $D(A\lvert B)=1-S(\tilde Ϛ_{\Psi,AB})+\min_jh_2(\frac{1+\lvert c_j\rvert}{2})$. That the minimum over all projective measurements is attained on a coordinate axis is standard (Luo) and is cited; the values were in addition checked against the explicit $4\times4$ state.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$(c_1,c_2,c_3)$</th>
+<th>$\sum_j\lvert c_j\rvert$</th>
+<th>$S(\tilde Ϛ_{\Psi,AB})$</th>
+<th>$I(A:B)$</th>
+<th>$J(A\lvert B)$</th>
+<th>$D(A\lvert B)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(0.3,\ 0,\ 0)$</td>
+<td>$0.30$</td>
+<td>$1.9341$</td>
+<td>$0.0659$</td>
+<td>$0.0659$</td>
+<td>$0.0000$</td>
+</tr>
+<tr>
+<td>$(0.5,\ 0.3,\ 0.1)$</td>
+<td>$0.90$</td>
+<td>$1.6689$</td>
+<td>$0.3311$</td>
+<td>$0.1887$</td>
+<td>$0.1424$</td>
+</tr>
+<tr>
+<td>$(0.4,\ 0.35,\ 0.2)$</td>
+<td>$0.95$</td>
+<td>$1.6504$</td>
+<td>$0.3496$</td>
+<td>$0.1187$</td>
+<td>$0.2308$</td>
+</tr>
+<tr>
+<td>$(0.6,\ 0.5,\ 0.4)$</td>
+<td>$1.50$</td>
+<td>$1.5823$</td>
+<td>$0.4177$</td>
+<td>$0.2781$</td>
+<td>$0.1397$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row is separable with exactly zero discord: it is a quantum–classical state, since $\frac14(I+c_1X\otimes X)$ with $X=\sigma_x$ is diagonal after a measurement of $X$ on $B$, so the measurement extracts the entire mutual information.</p>
+<h3 id="4-the-separable-example-by-hand">4. The separable example by hand</h3>
+<p>For $(c_1,c_2,c_3)=(0.4,0.35,0.2)$ the four eigenvalues are $\frac14(1-0.4\epsilon_1-0.35\epsilon_2-0.2\epsilon_3)=0.2875$, $0.3125$, $0.3875$, $0.0125$, summing to one, so $S(\tilde Ϛ_{\Psi,AB})=1.6504$ bits; the marginals give $S=1$ each and $I(A:B)=1+1-1.6504=0.3496$ bits. The conditional entropies are $h_2(0.7)=0.8813$, $h_2(0.675)=0.9097$, $h_2(0.6)=0.9710$, smallest at the largest coefficient $\lvert c_1\rvert=0.4$, giving $J(A\lvert B)=1-0.8813=0.1187$ and $D(A\lvert B)=0.3496-0.1187=0.2308$ bits. The state is separable because $0.4+0.35+0.2=0.95\le1$, yet the discord is positive; every figure was checked against the explicit $4\times4$ state.</p>
+<h3 id="5-what-the-framework-adds">5. What the framework adds</h3>
+<p>It writes the mutual information and the discord entirely in terms of the reduction over one factor, the plain form and entropies of elements of $\mathbb{B}_\Psi^{\otimes2}$; it identifies the Bell-diagonal family with the convex hull of the Bell idempotents and parametrises it by the three readings; it gives entropy and mutual information as functions of the triple; and it exhibits and verifies a separable state with positive discord. The physical meaning: a separable state can still be quantumly correlated, in that no measurement on one subsystem leaves the other in a state consistent with the correlations actually present.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not compute the discord for general two-qubit states; the Bell-diagonal restriction is what makes the computation tractable and the pairing parametrisation exact. It does not prove Luo's result that the optimal measurement is along a coordinate axis; that is cited as standard. It does not resolve the interpretation of discord, nor claim discord is a resource in every operational sense. It does not extend the biquaternion-norm interpretation to two qubits generally: the biquaternion norm of a two-qubit state is not a single number, and only the Bell-diagonal family is controlled by three readings of the plain form. And it predicts nothing beyond standard quantum information theory; the discord values are the standard ones.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Discord is the mutual information minus what a measurement on one side can extract, non-negative and generally asymmetric.</li>
+<li>The Bell-diagonal family is fixed by three readings $c_j$, with maximally mixed marginals and entropy a function of the triple.</li>
+<li>Minimising the conditional entropy over coordinate measurements gives $J$ and $D$ in closed form.</li>
+<li>For $(0.4,0.35,0.2)$ the state is separable by $\sum_j\lvert c_j\rvert=0.95\le1$ and yet has discord $0.2308$ bits.</li>
+<li>So discord is a broader quantum correlation than entanglement, verified numerically in the algebra.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Bell-diagonal states show discord $0.2308$ bits on a state that is separable by the criterion $\sum_j\lvert c_j\rvert\le1$, so quantum correlation outruns entanglement.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The stabilizer derivation of the eigenvalues; the open questions on a two-qubit biquaternion norm and the tetrahedron geometry; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; mutual information and discord definitions with the post-measurement formulas; the family, its parametrisation, marginals, entropy and separability criterion; the closed-form discord; the four-state table with all values; the hand computation with every number; the framework's contributions; all five disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

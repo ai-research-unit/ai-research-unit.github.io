@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Move two coordinates, and move them in this order — (the constant of action) first, then (the velocity over the speed of light) — and the result is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="classical-non-relativistic-math0-first-then-math1-simplified"><strong>Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/classical-non-relativistic-planck-first-then-velocity.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Move two coordinates, and move them in this order — $h\to0$ (the constant of action) first, then $v/c\to0$ (the velocity over the speed of light) — and the result is Newtonian mechanics with a spin, whose spin–orbit coupling carries one half of the coefficient a naive substitution gives:</p>
+<p>$$
+H=\frac{p^2}{2m}+V+\underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\,\mathbf{L}\cdot\mathbf{S}}_{\text{one half of the naive coefficient}}+\cdots
+$$</p>
+<p>That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic. The order is the content: the reversed order gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it — both orders are legitimate limits of the same Lagrangian, they are limits of different sequences, and the difference between them is a physical term rather than a remainder.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-both-limits-act-on-one-row-and-the-second-deletes-a-term">1. Both limits act on one row, and the second deletes a term</h3>
+<p>$$
+\bar{\tilde{\Xi}}\bigl(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m\bigr)\tilde{\Xi}\;\xrightarrow{h\to0\ \text{at tree level}}\;\xrightarrow{v/c\to0}\;\tilde{\Xi}^\dagger\Bigl(\frac{\mathbf{p}^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf{L}\cdot\mathbf{S}\Bigr)\tilde{\Xi},
+$$</p>
+<p>with $\mathbf{L}$ the orbital angular momentum, $\mathbf{S}$ the spin and $V(r)$ the central potential. The corner's Lagrangian is the point-particle one, the spin–orbit term being the whole content of the second arrow:</p>
+<p>$$
+L=\tfrac12m\mathbf{v}^2-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf{L}\cdot\mathbf{S}+\mathcal{O}\!\left(\frac{v^4}{c^4}\right),
+$$</p>
+<p>and in field language the same expression is a Pauli density with the gauge sector shrunk to the Coulomb field. What is deleted is the lower Dirac component, the magnetic field's radiation, and every $\mathcal{O}(v^4/c^4)$ term; what is kept is one component, one scalar potential, and the $1/2$ in the spin–orbit coefficient — and read the other way round the coefficient comes out twice too large and the half has to be inserted by hand.</p>
+<h3 id="2-the-arrow-larmor-plus-thomas">2. The arrow: Larmor plus Thomas</h3>
+<p>Step one is $h\to0$: the fermion is a classical spinning particle with a trajectory $x_\mu(\tau)$, a four-velocity $u_\mu$, and a spin four-vector $s_\mu$ with $s\cdot u=0$, obeying the BMT precession equation, and the gauge fields and the scalar are classical — the spin is a <em>vector</em> and not a two-component object.</p>
+<p>Step two is $v/c\to0$: expanding the BMT equation in powers of $v/c$ and keeping the leading correction splits the precession rate into two pieces of different origin.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Origin</th>
+<th>Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Larmor precession</td>
+<td>the magnetic field in the particle's rest frame</td>
+<td>$\mathcal{O}(v/c)$</td>
+</tr>
+<tr>
+<td>Thomas precession</td>
+<td>the rotation of the comoving frame, i.e. the Wigner rotation</td>
+<td>$\mathcal{O}(v^2/c^2)$, opposite sign</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a central potential the two give $\boldsymbol{\omega}_{\mathrm{L}}=\tfrac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\mathbf{L}$ and $\boldsymbol{\omega}_{\mathrm{T}}=-\tfrac12\boldsymbol{\omega}_{\mathrm{L}}$, so the net coefficient is one half of the Larmor value — in the atom this is the spin–orbit coupling, and in a storage ring it is the dominant precession.</p>
+<p>Where a naive calculation goes wrong: a scalar's orbital angular momentum in a central field precesses at the Larmor rate, and treating the spin as a small vector carried along by that precession omits the fact that the frame in which the spin is defined is itself rotating as the particle turns — that rotation is the Thomas term, and a calculation starting from a Galilean spin has no frame left to rotate.</p>
+<h3 id="3-the-two-readings-of-the-same-expansion">3. The two readings of the same expansion</h3>
+<p>The expansion is shared; what differs is whether the phase is a variable or an operator.</p>
+<p>Read as classical mechanics, the result is a Kepler problem with a spin: the orbit is an ellipse, the spin precesses about the orbital angular momentum, and the precession rate contains the Thomas term — the observable being the polarisation of a stored beam. Read as quantum mechanics, re-quantising the same expanded Hamiltonian gives the Pauli equation with its relativistic corrections: the spin–orbit term just derived, the Darwin term from the non-relativistic reduction of the Dirac equation, and the relativistic kinetic correction $-\mathbf{p}^4/8m^3c^2$ — the three together giving the fine structure of hydrogen.</p>
+<p>The two readings agree because the half is kinematic: it comes from the Lorentz group and not from the quantisation, so it is the same number whether the spin is a classical vector or a Pauli matrix — which is why the factor is quoted as a property of the corner rather than of the representation.</p>
+<h3 id="4-what-the-corner-reproduces">4. What the corner reproduces</h3>
+<p>The Bohr spectrum: the leading non-relativistic Hamiltonian is $p^2/2m-e^2/4\pi r$ and its spectrum is $E_n=-13.6\ \mathrm{eV}/n^2$, reproduced as the corner's zeroth order — a check on the potential and not on the expansion.</p>
+<p>The fine structure in its $j$-dependent part: expanding the exact Dirac spectrum in $(Z\alpha)^2$ gives levels depending on $j$ and not on $\ell$, and the corner's expansion reproduces that dependence including the correct coefficient of the spin–orbit term — a genuine check because the exact Dirac spectrum is known independently.</p>
+<p>The Thomas factor from a measurement: the precession of a polarised muon beam in a storage ring is measured to high precision and the rate contains the Thomas term with the factor one half, so a corner producing the Larmor value alone would disagree by the size of the Thomas term. The classical limit of the orbit: for $\mathbf{S}\to0$ the corner reduces to the Kepler problem with zero perihelion advance — correctly, because the relativistic precession of the <em>orbit</em> is a different term of order $(Z\alpha)^2$ that this corner keeps only partially.</p>
+<h3 id="5-three-failures-and-the-error-bar">5. Three failures, and the error bar</h3>
+<p>The Lamb shift is absent at every order: the corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it, while the measured splitting is $1057.845\ \mathrm{MHz}$ and is a loop effect the corner has removed — no rearrangement of its series produces it, so the failure is structural, which is why the fine structure is called partial.</p>
+<p>The anomalous moment does not enter, so the fine structure is off by a computable amount: with $g=2$ exactly here, the terms involving $g$ are off by a relative $\alpha/2\pi\approx1.2\times10^{-3}$ of their own size, and since the fine structure is a $(Z\alpha)^2$ effect the correction is $(Z\alpha)^2\alpha/2\pi=6\times10^{-8}$ in hydrogen. The hyperfine structure is present only in its leading form: the dipole–dipole interaction is in the corner, but the proton's structure enters as a form factor and a Zemach radius, both matching coefficients from a lower-energy corner, so the $1420\ \mathrm{MHz}$ line is reproduced to the accuracy of the proton's magnetic radius and not better.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Size in hydrogen</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the non-relativistic expansion at $\mathcal{O}(v^2/c^2)$</td>
+<td>$5.3\times10^{-5}$</td>
+<td>the coordinate of this corner</td>
+</tr>
+<tr>
+<td>the next order, $\mathcal{O}(v^4/c^4)$</td>
+<td>$2.8\times10^{-9}$</td>
+<td>the first neglected term of the same series</td>
+</tr>
+<tr>
+<td>the loop, absent by construction</td>
+<td>$1.2\times10^{-3}$</td>
+<td>larger than both, and not in the series</td>
+</tr>
+</tbody>
+</table></div>
+<p>This table is the article's most important statement: a reader who takes the corner's fine structure as "hydrogen to $10^{-5}$" has quoted the smallest of the three numbers, since the correction the corner omits is a hundred times larger than the term it keeps beyond leading order.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Taking $h\to0$ before $v/c\to0$ yields a Pauli Hamiltonian whose spin–orbit coupling carries one half of the naive coefficient, the Thomas half.</li>
+<li>That half is the sum of Larmor precession at $\mathcal{O}(v/c)$ and Thomas precession at $\mathcal{O}(v^2/c^2)$ with the opposite sign, the latter being the Wigner rotation of the comoving frame.</li>
+<li>The corner reproduces the Bohr spectrum at $-13.6\ \mathrm{eV}/n^2$, the $j$-dependent fine structure, the measured Thomas factor and the zero perihelion advance of a spinless orbit.</li>
+<li>It cannot produce the Lamb shift at $1057.845\ \mathrm{MHz}$, is off by $(Z\alpha)^2\alpha/2\pi=6\times10^{-8}$ in the fine structure, and keeps the hyperfine structure only to the proton's magnetic radius.</li>
+<li>Its three error sources are $5.3\times10^{-5}$, $2.8\times10^{-9}$ and $1.2\times10^{-3}$, and the largest is the loop it deliberately removed.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Taking the classical limit before the non-relativistic one keeps the Thomas half in the spin–orbit coupling, making this corner a fine-structure theory at $10^{-5}$ of the fine structure whose largest error, $1.2\times10^{-3}$, is the loop it removed.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the checks section, the printed Pauli density, the fine-structure expansion details, and the cross-references to the lattice, classical-relativity, Thomas-precession, Madelung and Pauli-exercise articles.</li>
+</ul>
+<p>Kept: the claim with the boxed Hamiltonian and the half; the order-is-the-content argument with the reversed-order result; the two-step row reduction with every deleted item named; the point-particle Lagrangian and the Coulomb-shrunk field version; the two precession pieces table with their sizes; the $\tfrac12$ relation and both physical settings; the naive-calculation failure; both readings with the Darwin and $-\mathbf{p}^4/8m^3c^2$ terms; the kinematic explanation of the half; all four reproductions with $-13.6\ \mathrm{eV}/n^2$; all three failures with $1057.845\ \mathrm{MHz}$, $1.2\times10^{-3}$ and $6\times10^{-8}$ and $1420\ \mathrm{MHz}$; and the three-row error table with its hundred-times remark.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

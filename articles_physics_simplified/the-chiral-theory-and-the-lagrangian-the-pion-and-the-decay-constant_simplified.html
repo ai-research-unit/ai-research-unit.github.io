@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chiral Theory and the Lagrangian: The Pion and the Decay Constant (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The pion is the Goldstone boson of the spontaneously broken chiral symmetry, and in the biquaternion framework it is the adjoint of the compact…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant-simplified"><strong>The Chiral Theory and the Lagrangian: The Pion and the Decay Constant (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The pion is the Goldstone boson of the spontaneously broken chiral symmetry $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\to\mathrm{SU}(2)_V$, and in the biquaternion framework it is the adjoint of the compact $\mathrm{SU}(2)$ inside the material sector, carried by the unit real quaternion</p>
+<p>$$
+\tilde{U}=\exp\!\left(\frac{\vec{\pi}}{f_\pi}\right),\qquad \langle\tilde{U}\rangle_\natural=\tilde{U}\tilde{U}^{\natural}=e_t,\qquad \vec{\pi}=\sum_{\imath\in\{x,y,z\}}\pi_{\imath}\vec{e}_{\imath}\in\mathfrak{su}(2)\subset\mathbb{B}_\Phi,
+$$</p>
+<p>with $f_\pi$ the pion decay constant and $\langle\cdot\rangle_\natural$ the Minkowski norm — so the chiral Lagrangian is the framework's principal chiral model with the decay constant of two-flavour QCD.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-kinetic-term-and-where-its-coefficient-comes-from">1. The kinetic term, and where its coefficient comes from</h3>
+<p>$$
+\mathcal{L}_\pi^{(2)}=-\frac{f_\pi^2}{2}\sum_{\imath}\mathrm{Sc}\!\left(\frac{\partial\tilde{U}}{\partial R_{\imath}}\frac{\partial\tilde{U}^{\natural}}{\partial R_{\imath}}\right),
+$$</p>
+<p>with $\mathrm{Sc}$ the scalar part, and it gives the canonical pion kinetic term $\tfrac12\sum_{\imath\in\{x,y,z\}}\bigl((\partial\pi_{\imath}/\partial r'_t)^2-(\vec{\nabla}_\Phi\pi_{\imath})^2\bigr)$ with coefficient exactly one.</p>
+<p>The normalisation is read from the plain weight of the units, $\mathrm{Sc}(\vec{e}_j\vec{e}_{\imath})=-\delta_{j\imath}$ and $\mathrm{Sc}(T_jT_{\imath})=\tfrac14\delta_{j\imath}$, so the framework contributes the normalisation in which $f_\pi$ appears — and hence the normalisation in which the Gell-Mann–Oakes–Renner relation and the PCAC matrix element are stated. The isovector assignment is likewise not imposed: it is the adjoint of the framework's compact group.</p>
+<h3 id="2-the-mass-term-and-the-gell-mannoakesrenner-relation">2. The mass term and the Gell-Mann–Oakes–Renner relation</h3>
+<p>The symmetry-breaking term is the one transforming like the quark mass element, at lowest order in the derivative expansion and first order in $M$:</p>
+<p>$$
+\mathcal{L}_{\pi,\text{mass}}=f_\pi^2B_0\,\mathrm{Sc}\bigl(M\tilde{U}+M^{*}\tilde{U}^{*}\bigr),\qquad M=\frac{m_u+m_d}{2}e_t+i\frac{m_u-m_d}{2}\vec{e}_z,\qquad B_0=-\frac{\langle\bar{q}q\rangle}{f_\pi^2},
+$$</p>
+<p>with $B_0$ a mass-dimensioned constant setting the condensate scale, fixed so that the constant term $2f_\pi^2B_0\mathrm{Sc}(M)$ is the vacuum energy shift of the quark masses, and $\langle\bar{q}q\rangle$ the quark condensate.</p>
+<p>Since $\tilde{U}+\tilde{U}^{*}=2\cos\frac{|\pi|}{f_\pi}e_t$ is central, the vector part of $M$ does not enter the mass term at any order in $|\pi|$: the leading-order Lagrangian is blind to $m_u-m_d$, and the isospin splitting is a next-order and electromagnetic effect. Hence $m_{\pi_\pm}^2=m_{\pi_0}^2=B_0(m_u+m_d)$ — the three masses exactly degenerate in the mass term and not merely as an isospin limit, since the term depends only on $|\pi|$ — while the observed splitting $m_{\pi_\pm}-m_{\pi_0}\approx8.20\times10^{-30}$ kg is the electromagnetic-plus-next-order effect this Lagrangian does not capture.</p>
+<p>Eliminating $B_0$ gives the GOR relation,</p>
+<p>$$
+m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar{q}q\rangle,
+$$</p>
+<p>the standard statement that the pion mass-squared is the product of the explicit breaking $m_u+m_d$ and the condensate scale.</p>
+<p>The numerical check, with $m_\pi=2.489\times10^{-28}$ kg, $f_\pi=1.642\times10^{-28}$ kg and $m_u+m_d=1.248\times10^{-29}$ kg: the relation defines $B_0=m_\pi^2/(m_u+m_d)=4.963\times10^{-27}$ kg and hence $-\langle\bar{q}q\rangle=B_0f_\pi^2=1.34\times10^{-82}\ \mathrm{kg}^3$, whose cube root is $5.115\times10^{-28}$ kg.</p>
+<h3 id="3-the-vector-current-is-a-noether-current-the-axial-one-is-not">3. The vector current is a Noether current; the axial one is not</h3>
+<p>The unbroken isospin current is the Noether current of the diagonal $\mathrm{SU}(2)_V$ acting as $\tilde{U}\mapsto g_V\tilde{U}g_V^{*}$, built from the Maurer–Cartan form:</p>
+<p>$$
+j_{\imath\imath}=-\frac{f_\pi^2}{2}\mathrm{Sc}\!\left(\frac{\partial\tilde{U}^{\natural}}{\partial R_{\imath}}\bigl[\vec{e}_{\imath},\tilde{U}\bigr]\right)+\cdots=-\sum_{j,l}\epsilon_{\imath jl}\,\pi_j\frac{\partial\pi_l}{\partial R_{\imath}}+\cdots,
+$$</p>
+<p>the standard isovector current of the pion triplet, the two minus signs from $\partial\tilde{U}^{\natural}/\partial R_{\imath}=-\partial\tilde{U}/\partial R_{\imath}$ and $\mathrm{Sc}(\vec{e}_j\vec{e}_{\imath})=-\delta_{j\imath}$ cancelling to give the conventional normalisation.</p>
+<p>The axial current is <em>not</em> the Noether current of a symmetry of the algebra: it is the quark axial current of the underlying theory, which fixes its nature and its anomalous divergence, and what the framework contributes is the product of elements carrying the vertex — the frame basis operator with the right multiplier $\vec{e}_z\vec{e}_{\mathrm{spt}(\imath)}$, obtained as the product $C_{\imath}\xi$ where $\xi:\tilde{Q}\mapsto-i\tilde{Q}\vec{e}_z$ is the fifth basis operator, the two central imaginaries multiplying to one.</p>
+<p>In the isospin limit its divergence is the mass bilinear and, at the level of the chiral Lagrangian, proportional to the pion field itself,</p>
+<p>$$
+\langle\tilde{\nabla}_\Phi,\tilde{J}_{\Phi,5k}\rangle_\natural=f_\pi m_\pi^2\pi_{\imath}+\cdots,\qquad \langle0|j_{5\imath\imath}(0)|\pi_l(p)\rangle=if_\pi p_{\imath}\delta_{\imath l},
+$$</p>
+<p>which is PCAC and the defining matrix element of the decay constant.</p>
+<p>And because every pion coupling is a derivative, the amplitude with an extra soft pion is proportional to its momentum and vanishes as that momentum goes to zero — the Adler zero — while the axial coupling to the nucleon obeys the Goldberger–Treiman relation $g_A m_N=f_\pi g_{\pi NN}$, connecting the axial charge, the nucleon mass and the pion–nucleon coupling.</p>
+<h3 id="4-what-the-framework-establishes-interprets-and-leaves-as-a-gap">4. What the framework establishes, interprets, and leaves as a gap</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the pion triplet as the adjoint of the compact $\mathrm{SU}(2)$</td>
+<td>established and recomputed — the isovector assignment is not imposed</td>
+</tr>
+<tr>
+<td>the chiral field as a unit real quaternion</td>
+<td>established — $\tilde{U}\tilde{U}^{\natural}=e_t$, the unbroken isospin being conjugation by a single rotor</td>
+</tr>
+<tr>
+<td>the kinetic normalisation, and hence $f_\pi$'s placement</td>
+<td>established — from the plain weight of the units</td>
+</tr>
+<tr>
+<td>the GOR relation and the PCAC matrix element</td>
+<td>standard, recomputed in the framework's normalisation</td>
+</tr>
+<tr>
+<td>the axial half of the chiral group</td>
+<td>a gap, left visible — the centre is vector-like, and no axial generator of the centre acts on the triplet</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gap is the article's sharpest statement: the algebra supplies the diagonal isospin $\mathrm{SU}(2)_V$ and its adjoint action on the pion triplet, but no axial generator of the centre does; the fifth basis operator is an operator of the frame and not an element of the centre, so it can carry the vertex but cannot make the axial symmetry a symmetry of the algebra.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The pion is the Goldstone boson of $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\to\mathrm{SU}(2)_V$, realised in the framework as the material-sector adjoint carried by the rotor $\tilde{U}=\exp(\vec{\pi}/f_\pi)$.</li>
+<li>The two-derivative Lagrangian gives the canonical pion kinetic term with coefficient exactly one, the normalisation coming from the plain weight of the units.</li>
+<li>The mass term yields $m_{\pi_\pm}^2=m_{\pi_0}^2=B_0(m_u+m_d)$ with exact degeneracy and the GOR relation $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar{q}q\rangle$, checked numerically to $B_0=4.963\times10^{-27}$ kg.</li>
+<li>The vector current is the Noether current of the diagonal isospin, while the axial current is imported from the quark theory and appears through the frame's fifth basis operator, giving PCAC, the Adler zero and the Goldberger–Treiman relation.</li>
+<li>The framework supplies the field and the normalisation of $f_\pi$ but not the axial generator, so the chiral group's axial half is a gap left visible.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion chiral Lagrangian reproduces the pion's kinetic term with coefficient one and the GOR relation with exact isospin degeneracy, supplies the normalisation of $f_\pi$, and fails to supply the axial generator of the chiral group.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's companion-article list, the fermionic derivation of chiral symmetry and its breaking, the pion-adjoint derivation, the frame-basis-operator algebra in full, the two-sided chiral-pair equations, the biquaternion-reading section, the open questions, the legacy Pauli gamma formulation, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim with the chiral field and its two constraints; the framework's established/interpreted/gap framing; the kinetic Lagrangian with its coefficient-one result and both trace normalisations; the mass term with $M$, $M^*$, $B_0$ and the condensate; the $|\pi|$ argument for exact degeneracy and $8.20\times10^{-30}$ kg; the GOR relation; every numerical input and output including $1.34\times10^{-82}\ \mathrm{kg}^3$ and the cube root; the vector current with its sign cancellation; the axial current's non-Noether status with $C_{\imath}\xi$ and $\xi$; PCAC with both formulae; the Adler zero; Goldberger–Treiman; and the four-row status table with the vector-like-centre gap.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

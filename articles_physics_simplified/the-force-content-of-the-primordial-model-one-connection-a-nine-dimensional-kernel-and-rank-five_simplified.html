@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The model writes exactly one connection — fifteen generators, one bracket, one coupling, the same multiplying the representative, the fermion and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five-simplified"><strong>The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The model writes exactly one connection — fifteen generators, one bracket, one coupling $g_4$, the same $g_4$ multiplying the representative, the fermion and the scalar — and of the interactions physics calls forces, the strong group is what the vacuum commutes with, the weak pair arrives with the breaking on a doublet index, and gravity was never in the connection at all.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>where it lives</th>
+<th>status</th>
+<th>test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the primordial force</td>
+<td>the fifteen, above $M_{\mathrm{VR}}$</td>
+<td>the one connection</td>
+<td>one $g_4$ in three kinetic terms</td>
+</tr>
+<tr>
+<td>the strong group</td>
+<td>the kernel of $\operatorname{ad}(iD)$</td>
+<td>survives</td>
+<td>$[iD,X]=0$ on the eight</td>
+</tr>
+<tr>
+<td>$B-L$</td>
+<td>the kernel, ninth direction</td>
+<td>survives</td>
+<td>the same test</td>
+</tr>
+<tr>
+<td>the weak pair</td>
+<td>an index on the condensate</td>
+<td>arrives</td>
+<td>rank $3+1+1=5$</td>
+</tr>
+<tr>
+<td>gravity</td>
+<td>the frame, not the fifteen</td>
+<td>no slot</td>
+<td>no generator carries it</td>
+</tr>
+</tbody>
+</table></div>
+<p>The strongest objection, stated first: the $\mathrm{SU}(4)$ action is a transcription onto the algebra and not a derivation from it — the compact group of $\mathbb{B}$ is $\mathrm{U}(2)$, of real dimension four, and fifteen generators do not fit inside four — so <em>one force</em> is a claim about the model's Lagrangian, not a theorem about $\mathbb{B}$.</p>
+<p>And <em>one</em> does not mean one parameter: the scalar's six coefficients, the Yukawa matrix, the parameter $\zeta$ and the topological angle $\theta_4$ are nine more numbers, and the group fixes none of them; <em>one force</em> names the number of connection couplings and nothing else.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-display-and-what-one-means-in-it">1. The display, and what <em>one</em> means in it</h3>
+<p>$$
+\mathcal{L}=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}+\sum_f\bar\xi_f\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_f+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)-V(\Xi)+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}}
+$$</p>
+<p>with one covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_a$ and one connection coupling. The identity that carries the word: the coupling is the same $g_4$ in the representative's kinetic term, in the fermion's and in the scalar's — nothing else in the display says <em>one force</em>, since there are seven terms, four dynamical pieces and a sum over fifteen generators, and the single coupling appearing three times at the same value is the whole content.</p>
+<p>What the display does not contain: no $W$, no $Z$, no photon, no mixing angle, no mass, no Yukawa eigenvalue — the fermion piece has no mass and no chirality projection, because both need a second structure and the group supplies neither, and the potential is written and not derived.</p>
+<p>Where the display stands: $\mathrm{SU}(2)$ is written <em>in</em> the algebra and $\mathrm{SU}(4)$ is written <em>on</em> it; the distinction is the corpus's ceiling and is not repaired here. Of the interactions the model writes, exactly one is a connection — that is the claim, and every later section is about the fate of that one connection or about an object that is not it.</p>
+<h3 id="2-the-strong-group-the-kernel-not-a-second-connection">2. The strong group: the kernel, not a second connection</h3>
+<p>The model's one load-bearing declaration is the split $\mathbf{4}=\mathbf{1}\oplus\mathbf{3}$, with $e_t$ the lepton and the other three lines the spatial lines; the scalar carries one $\mathrm{SU}(4)$ index, so its value is a vector in the carrier, and the declaration says which direction is available. Trace-freeness then forces the pattern up to scale:</p>
+<p>$$
+D=\operatorname{diag}(-3,1,1,1),\qquad iD=\operatorname{diag}(-3i,i,i,i),
+$$</p>
+<p>and the adjoint action is the whole theorem:</p>
+<p>$$
+\operatorname{ad}(iD):\ 0^9\oplus(-4i)^3\oplus(+4i)^3,\qquad 15=9+3+3,\qquad \ker\operatorname{ad}(iD)=\mathfrak{u}(3),\ \dim=9,
+$$</p>
+<p>with the six moved directions the leptoquark sextet, $\mathbf{3}_{+4/3}\oplus\bar{\mathbf{3}}_{-4/3}$, each at $32v^2=2(1-(-3))^2v^2$.</p>
+<p>The strong group is therefore a stabiliser: $\mathrm{SU}(3)_c$ is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$ — the word is <em>residual</em>, as it already is for QCD, and nothing new is switched on at $M_{\mathrm{VR}}$, since the eight arrays are the same eight matrices that were among the fifteen above it, the bracket is the same bracket and the coupling at the matching is the same number. Above the restructuring they are eight directions of one multiplet and not an octet, which is why the corpus keeps the word <em>gluon</em> for the phase below it.</p>
+<p>The coupling across the boundary: at $M_{\mathrm{VR}}$ the strong coupling is matched to the primordial one, $g_3(M_{\mathrm{VR}})=g_4$ — a boundary condition taken from experiment and not a prediction, and one number and not two. Below the restructuring the same number runs with a different coefficient, because the content that screens it has changed: eight Dirac fermions and one Hermitian $\mathbf{15}\oplus\mathbf{1}$ above, quarks and gluons below — so $\alpha_s$ is not a second constant of nature in this model, it is $g_4$ read at a lower scale with a different beta function.</p>
+<p>Three objections and their answers: QCD's own angle exists and the model does not supply it — $\theta_4$ is the topological angle of the fifteen, free in the Lagrangian and redundant above $M_{\mathrm{VR}}$ because the sixteen are massless and one chiral rotation removes it, and it is not the strong-$CP$ parameter $\bar\theta$ below the restructuring, so the model inherits the strong-$CP$ problem rather than solving it; confinement is a regime of the same coupling at long distance, not a second interaction, and the model has no confining phase above $M_{\mathrm{VR}}$ at all; and $\Lambda_{\mathrm{QCD}}$ is dimensional transmutation of the one coupling, and a scale is not an interaction.</p>
+<p>One correction to <em>degenerates into the strong force</em>: what survives is the strong group <em>and</em> one abelian factor, $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$ — the degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, the extra direction being the sum of the three frame diagonals, $iD=T_x+T_y+T_z$, which is why the rank does not move, $3\to3$. The sentence to keep: the strong force is the primordial force read through a vacuum that fixes nine of the fifteen directions.</p>
+<h3 id="3-why-the-weak-pair-cannot-be-debris-two-theorems">3. Why the weak pair cannot be debris: two theorems</h3>
+<p>The natural guess writes itself: six vectors are moved out of the spectrum at $M_{\mathrm{VR}}$, the weak pair needs six generators, so the debris becomes the weak force. The guess is false before any dynamics is chosen, and two theorems close different halves.</p>
+<p>The rank lemma: if $\mathfrak{h}\subseteq\mathfrak{g}$ then $\operatorname{rank}\mathfrak{h}\le\operatorname{rank}\mathfrak{g}$ — a maximal torus of $\mathfrak{h}$ is an abelian subalgebra of $\mathfrak{g}$ of semisimple elements, so it lies in a maximal torus of $\mathfrak{g}$ and its dimension cannot exceed it. Applied to the endpoint: $\operatorname{rank}\mathfrak{su}(4)=3$ and the endpoint needs $2+1+1+1=5$, and no chain of breakings reaches five from three, in any order, at any temperature, with any dynamics, because rank is not dynamical — the endpoint costs more than the opening balance.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subgroup</th>
+<th>structure</th>
+<th>rank</th>
+<th>what it buys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{U}(3)$</td>
+<td>one algebra, kernel of $\operatorname{ad}(iD)$</td>
+<td>$3$</td>
+<td>the kernel at the restructuring</td>
+</tr>
+<tr>
+<td>$\mathrm{S}(\mathrm{U}(2)\times\mathrm{U}(2))$</td>
+<td>$\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{U}(1)$</td>
+<td>$1+1+1=3$</td>
+<td>weak-times-weak and one abelian factor</td>
+</tr>
+</tbody>
+</table></div>
+<p>The block needs two ranks and the weak pair needs two, and four exceeds three: two ways to spend three, not two halves of five — and the two rows cannot both be exact, since their brackets generate all fifteen and $\mathfrak{su}(4)$ is simple, so a vacuum annihilated by both would break nothing.</p>
+<p>The charge theorem closes the other half: every member of the sextet carries $Q=\pm\tfrac23$ and $B-L=\pm\tfrac43$, and the best channel it can form is</p>
+<p>$$
+\mathbf{3}_{+4/3}\otimes\bar{\mathbf{3}}_{-4/3}=\mathbf{1}_0\oplus\mathbf{8}_0,
+$$</p>
+<p>whose singlet is neutral identically, so no combination reaches $Q=\pm1$; the weak arrays are in $\mathfrak{su}(4)$ and each is half leptoquark and half spatial, so none is a weak boson. And the mass table separates an identity from a particle: the sextet sits at $32v^2$ and the weak pair at $0$ until $v$, and an array at thirty-two times the vacuum and an array at zero are not the same particle, whatever identities can be written between them. So the weak pair is not a residual in the group-theoretic sense of the previous section: it is not a subgroup of anything the vacuum fixed, and the word is unavailable for it.</p>
+<h3 id="4-what-arrives-and-what-it-costs">4. What arrives, and what it costs</h3>
+<p>The object that carries the index: the restructuring's scalar is not only a $\mathrm{SU}(4)$ vector, it carries one index of the larger group and one doublet index,</p>
+<p>$$
+\Xi_{\mathrm{dbl}}\in(\mathbf{4},\mathbf{1},\mathbf{2}),
+$$</p>
+<p>so the same object breaks the primordial force and announces a two-dimensional space — the primordial force breaks, and the object that breaks it carries a doublet index.</p>
+<p>The rank ledger: $2+1$ from the kernel plus $1+1$ from the arriving pair is five — rank rises at an arrival because rank is additive across independent factors, and falls inside an algebra because rank is monotone under inclusion; the two lines are different, and the whole migration lives in the difference.</p>
+<p>The price, in one word: the doublet index is a postulate — why the condensate carries it is not derived, why it splits into two chiral factors rather than one is a second assumption inherited from the corpus, and the dynamics of the condensation is not derived either, for any sector.</p>
+<p>And rank five has no width: the group at $M_{\mathrm{VR}}$ is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, exact at rank five and dimension fifteen, and the same vacuum that produces it makes the right-handed vectors heavy, so the stage lasts no interval of energy; below $M_{\mathrm{VR}}$ the description is the Standard Model's, and the left factor's three vectors plus the abelian $B'$ recombine at $v$ into $W_\pm$, $Z$ and the photon.</p>
+<p>What the algebra supplies for the weak vertex: the chiral vertex is one basis operator,</p>
+<p>$$
+\bigl(\Gamma_{\imath}(g_V-g_A\xi)\bigr)^2=\varepsilon_{\imath}(g_V^2-g_A^2)I_4,
+$$</p>
+<p>so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ and nothing else; with the right multiplier normalised to the Peirce pair the left multipliers are the informational-sector frame, and the two chiralities differ only by a sign — maximal parity violation is nullity, and that is a theorem.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the chiral vertex as one basis operator</td>
+<td>supplied</td>
+</tr>
+<tr>
+<td>nilpotency at $\lvert g_A\rvert=\lvert g_V\rvert$</td>
+<td>supplied</td>
+</tr>
+<tr>
+<td>the Peirce pair as right multipliers</td>
+<td>supplied</td>
+</tr>
+<tr>
+<td>the contact coefficient $G_{\mathrm{F}}/\sqrt2=g^2/(8M_W^2)$</td>
+<td>transcribed</td>
+</tr>
+<tr>
+<td>$g$, $v$, $M_W$</td>
+<td>imported</td>
+</tr>
+<tr>
+<td>only the left half couples</td>
+<td>not supplied</td>
+</tr>
+<tr>
+<td>a chiral connection action</td>
+<td>gap</td>
+</tr>
+<tr>
+<td>generations, mixing, $CP$</td>
+<td>outside</td>
+</tr>
+</tbody>
+</table></div>
+<p>So <em>not fundamental</em> means one thing and not another: the weak pair is not in the Lagrangian above $M_{\mathrm{VR}}$, but it is not made of the primordial force either — it arrives beside the breaking, with a strength the model does not predict.</p>
+<h3 id="5-two-senses-of-residual-and-why-the-weak-force-fits-only-one">5. Two senses of <em>residual</em>, and why the weak force fits only one</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sense</th>
+<th>definition</th>
+<th>example</th>
+<th>what it predicts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>group-theoretic</td>
+<td>a subgroup a vacuum fixes</td>
+<td>the strong group; $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$</td>
+<td>the coupling is the same at the matching</td>
+</tr>
+<tr>
+<td>effective</td>
+<td>a low-energy contact from integrating out a heavy carrier</td>
+<td>the nuclear force; the weak contact</td>
+<td>an expansion parameter and a new low-energy coupling</td>
+</tr>
+</tbody>
+</table></div>
+<p>The strong group is a residual in the first sense, and the nuclear force and the weak contact in the second; the confusion in <em>the weak force is a residual like the nuclear force</em> is that it mixes the two.</p>
+<p>The weak contact is a residual, and exactly: below $M_W$, eliminating the $W$ from the charged-current action gives</p>
+<p>$$
+S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\sum_{\imath}J_{+,\imath}J_{-,\imath},\qquad \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2},
+$$</p>
+<p>and the elimination is exact as a Gaussian integration, the momentum expansion being the approximation applied to the resulting non-local term — at a momentum transfer of $1.602\times10^{-11}$ J the ratio $(q/M_W)^2$ is $1.55\times10^{-6}$, so the contact is accurate to a part per million in nuclear beta decay and the $W$ never appears as a propagating degree of freedom. What the process sees is the vertex, and the vertex is the residual; and the range is a residual of the breaking, the $W$ being heavy because the doublet condenses.</p>
+<p>The disanalogy with the nuclear force, stated plainly: the nuclear force is a residual of a confining theory — its expansion parameter is $1/(QR)$ with $R$ the confinement size, its carriers are composite, and there is no nuclear gauge group at any scale; the weak contact is a residual of a Higgsed theory — its parameter is $q^2/M_W^2$, its carrier is elementary, and above $v$ there is an unbroken $\mathrm{SU}(2)_L$ with a coupling of its own; the two are residuals of different mechanisms and are not evidence for each other.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sentence</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the weak contact is a low-energy residual of the $W$</td>
+<td>true, and computed</td>
+</tr>
+<tr>
+<td>above $v$ the weak force is not separate from electromagnetism</td>
+<td>true, one electroweak interaction</td>
+</tr>
+<tr>
+<td>the weak pair is not among the fifteen of the primordial force</td>
+<td>true, by the rank lemma</td>
+</tr>
+<tr>
+<td>the weak pair is a fragment of the primordial force</td>
+<td>false, by two theorems</td>
+</tr>
+</tbody>
+</table></div>
+<p>The correction in one line: the weak force is not fundamental in this model, but its non-fundamentality is an <em>arrival</em>, not a <em>residue</em> — the primordial force does not contain it, and the breaking does not manufacture it from debris: it supplies the index the weak pair rides in on.</p>
+<h3 id="6-gravity-no-slot-in-the-connection">6. Gravity: no slot in the connection</h3>
+<p>In GR the trajectory of a test body is a geodesic and the geodesic equation carries no force term; the Christoffel symbol can be removed at any one point by a choice of coordinates, which is the equivalence principle in its local form — <em>gravity is not a force</em> is precise in exactly that sense, the gravitational term being absorbable into the frame, and no other interaction's term is.</p>
+<p>The model's structural statement: the connection is valued in the adjoint of the group and acts on the carrier, a formal copy of $\mathbb{C}^4$, while gravity's data are the frame and the metric — no generator among the fifteen is the graviton and no cell of the grid holds it, and the absence is not an oversight of the classification, which is exhaustive over the fifteen.</p>
+<p>The algebraic result behind the absence: curvature cannot reside in the algebra, since $\mathbb{B}$ is the same at every point and its norm has constant coefficients, so a curved metric can be carried only by the field that attaches the algebra to the manifold,</p>
+<p>$$
+g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural},
+$$</p>
+<p>with $\tilde E_{\Phi,\imath}(x)\in\mathbb{B}_\Phi$ a frame of four elements — the carrier of gravity is a frame, not an element. Why no single biquaternion can carry the perturbation: a symmetric $h_{\imath\jmath}$ in four dimensions has ten components and a biquaternion has eight real dimensions, so the natural single-element carrier $\sum_{\imath\jmath}h_{\imath\jmath}\,\varepsilon_{\imath}\varepsilon_{\jmath}^{\natural}=h\,e_t$ equals the trace times the unit and is blind to the scalar-free part, which carries the two gravitational-wave polarisations; the frame perturbation splits as $16=10+6$, the six being the infinitesimal local Lorentz transformations.</p>
+<p>What exists and what does not: the quadratic action exists as the second variation of Einstein–Hilbert, its variation gives the linearised equation, its time–time component is a constraint, its orbit is the linearised diffeomorphism, and the count is ten minus four minus four, which is two — what does not exist is the non-linear completion, a derivation of the field equation, a representation of diffeomorphism invariance, and any fixing of $\kappa^2=16\pi G/c^4$ by the algebra.</p>
+<p>Three objections: gravity is a gauge theory — yes, in the Palatini, MacDowell–Mansouri and tetrad formulations, where the group acts on the frame bundle and the connection is the spin connection, and the model has no tangent-bundle connection, so the reformulation and the model's absence are compatible; the other forces are also geometry — yes, every connection is a fibre-bundle connection, so the sharp distinction is that an internal connection acts on a fibre and couples to a charge that can vanish, while the gravitational one acts on the tangent bundle and couples to energy–momentum universally, and a universal charge can be removed by a frame choice at a point while a non-universal one cannot; gravity has a spin-two quantum — that is a statement about a quantisation programme, not about this model.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>action in the family</th>
+<th>carried by the algebra</th>
+<th>quantised in the family</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>electromagnetic</td>
+<td>yes, free and coupled</td>
+<td>exactly, the $\mathrm{U}(1)$ connection</td>
+<td>no</td>
+</tr>
+<tr>
+<td>electroweak</td>
+<td>yes, both phases</td>
+<td>partly, $\mathrm{U}(1)$ exact and $\mathrm{SU}(2)$ partial</td>
+<td>no</td>
+</tr>
+<tr>
+<td>strong</td>
+<td>no</td>
+<td>no, $\mathrm{SU}(3)$ outside the algebra's own action</td>
+<td>no</td>
+</tr>
+<tr>
+<td>gravitational</td>
+<td>yes, quadratic only</td>
+<td>partly, by a frame and not an element</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The honest sentence: the model's silence about the graviton is not evidence about nature — the geometric reading of gravity is independent of the model, and the model's agreement with it is a consequence of the gap rather than a result of the construction; what the model establishes is narrower: if the one connection is the whole of the connection sector, then gravity is not in it.</p>
+<h3 id="7-the-ledger-and-the-count">7. The ledger, and the count</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stage</th>
+<th>what is present</th>
+<th>rank</th>
+<th>coupling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>above $M_{\mathrm{VR}}$</td>
+<td>$\mathrm{SU}(4)$, fifteen directions, all massless</td>
+<td>$3$</td>
+<td>$g_4$</td>
+</tr>
+<tr>
+<td>at $M_{\mathrm{VR}}$</td>
+<td>$\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, nine massless; the weak pair arrives; the sextet and the right vectors heavy</td>
+<td>$5$, no width</td>
+<td>$g_4$ matched</td>
+</tr>
+<tr>
+<td>between $M_W$ and $v$</td>
+<td>$\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the weak vectors heavy</td>
+<td>$3$ conserved</td>
+<td>$g_4$ run</td>
+</tr>
+<tr>
+<td>below $M_W$</td>
+<td>the same, plus the four-fermion contact</td>
+<td>$3$</td>
+<td>$G_{\mathrm{F}}$ from $g$ and $M_W$</td>
+</tr>
+<tr>
+<td>all scales</td>
+<td>the frame and the metric</td>
+<td>—</td>
+<td>not fixed by the algebra</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rank chain reads $3\to5\to4\to3$: three above, five at the arrival, four once the right factor is broken in the same vacuum, three at the bottom — the two middle numbers being the two different operations, since rank rises at an arrival and falls inside a breaking.</p>
+<p>On counting four forces: before any breaking the Standard Model has three group factors and two couplings, so four is not a count of couplings; after breaking it has two unbroken factors, and the weak channel exists because the $W$ and $Z$ are heavy and not because a fourth group survives — four is a low-energy bookkeeping of interaction channels, not a list of fundamental connections, and in this model the bookkeeping is shorter still: one connection above $M_{\mathrm{VR}}$, and at the bottom two unbroken factors plus one frame.</p>
+<p>What the ledger says in one sentence: one connection is written; the breaking leaves a kernel; an index arrives; a mass makes the arriving pair short-ranged; and gravity was never in the connection.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ol>
+<li>$\mathrm{SU}(4)$ is not derived from $\mathbb{B}$ — the compact group is $\mathrm{U}(2)$ and the fifteen are transcribed.</li>
+<li>The scalar potential is not derived, so the condensation is not derived; the article establishes what follows once the condensate exists.</li>
+<li>The doublet index is a postulate — the one new assumption of the migration, and what makes the weak pair an arrival.</li>
+<li>$\mathrm{SU}(2)_L$ as a chiral group is not built; the framework's own symmetry group is central and therefore vector-like, and a chiral group needs a non-central action.</li>
+<li>Gravity's dynamics and its coupling are not derived — the quadratic action is transcribed and the frame route supplies no field equation.</li>
+</ol>
+<p>Why the statuses survive these gaps: the kernel, the rank, the charge theorem and the frame counting are statements about a spectrum and an inclusion, and they do not depend on the dynamics that produced the vacuum.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One connection with one $g_4$ in three kinetic terms is the whole force content of the model, and <em>one force</em> names the number of connection couplings and nothing else.</li>
+<li>The strong group is the kernel of $\operatorname{ad}(iD)$, $\mathfrak{u}(3)$ of dimension nine, a stabiliser of the lepton line rather than a second connection.</li>
+<li>The weak pair cannot be debris: the rank lemma forbids reaching rank five from rank three, and the charge theorem leaves no sextet combination at $Q=\pm1$.</li>
+<li>It arrives instead on a doublet index, $\Xi_{\mathrm{dbl}}\in(\mathbf{4},\mathbf{1},\mathbf{2})$, giving rank five with no width, at the price of a postulate.</li>
+<li>Gravity has no slot, since curvature is carried by a frame and not by an element, and the rank chain reads $3\to5\to4\to3$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One connection, one coupling: the strong force is its nine-dimensional kernel, the weak pair arrives on a postulated doublet index to rank five, and gravity is a frame that was never in the fifteen.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks table, the summary, the notation table and further reading; the plan paragraph; the detail of the transcription and rescaling of the printed arrays; and the quantisation of the biquaternion graviton field.</li>
+</ul>
+<p>Kept: the five-row status table; the $\mathrm{U}(2)$-dimension-four objection; the nine-other-numbers caveat; the full Lagrangian display and the three-appearances identity; the list of what the display lacks; the in/on the algebra distinction; the $\mathbf{4}=\mathbf{1}\oplus\mathbf{3}$ declaration; the $D$ and $iD$ displays; the $\operatorname{ad}(iD)$ spectrum with $15=9+3+3$; $\ker=\mathfrak{u}(3)$; the sextet with $\mathbf{3}_{+4/3}\oplus\bar{\mathbf{3}}_{-4/3}$ and $32v^2=2(1-(-3))^2v^2$; the stabiliser statement; $g_3(M_{\mathrm{VR}})=g_4$ and the two beta functions; the three objections with $\theta_4$, $\bar\theta$, confinement and $\Lambda_{\mathrm{QCD}}$; the $\mathfrak{u}(3)$-not-$\mathfrak{su}(3)$ correction and $3\to3$; the rank lemma and its application; the two-spendings table with $1+1+1=3$; the charge theorem with the $\mathbf{1}_0\oplus\mathbf{8}_0$ product; the mass-table argument; the $(\mathbf{4},\mathbf{1},\mathbf{2})$ index; the rank ledger; the postulate price; rank five with no width; the nilpotency formula and the Peirce pair; the supplied/imported/not-supplied table with $G_{\mathrm{F}}/\sqrt2=g^2/(8M_W^2)$; the two senses of residual; the exact Gaussian elimination with $1.602\times10^{-11}$ J, $1.55\times10^{-6}$ and a part per million; the nuclear-force disanalogy; the four-sentence scorecard; the arrival-not-residue correction; the whole gravity section with the frame formula, the $16=10+6$ split and the ten-minus-four-minus-four count; the four-sector table; the ledger table with $3\to5\to4\to3$; the four-forces bookkeeping point; and all five gaps.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Strong-Field Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A self-dual configuration&#x27;s stress vanishes pointwise, so its energy is not the integral of a but the integral of a topological density fixed by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-strong-field-thermodynamics-above-math0-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative-simplified"><strong>The Strong-Field Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A self-dual configuration's stress vanishes pointwise, so its energy is not the integral of a $T^{00}$ but the integral of a topological density fixed by the unit count and independent of the box — and that independence is why the pressure is zero: the gas is a dust with $w=0$, not a cosmological constant with $w=-1$.</p>
+<p>$$
+T^{\mu\nu}_{\text{one unit}}=0\ \text{identically for a self-dual field};\qquad \varepsilon&gt;0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon\ \text{because }\theta_4\ \text{rotates away}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-stress-of-one-unit">1. The stress of one unit</h3>
+<p>$$
+F=\pm\tilde{F}\ \Longrightarrow\ T^{\mu\nu}=2\operatorname{tr}\bigl(F^{\mu\alpha}F^{\nu}{}_{\alpha}-\tfrac14\eta^{\mu\nu}F^2\bigr)=0\ \text{pointwise},\qquad E=\frac{1}{g_4^2}\int\!\mathrm{d}^3x\,\operatorname{tr}\bigl(F\wedge\star F\bigr),
+$$</p>
+<p>with $\vec{B}=\pm\vec{E}$ and $\eta^{\mu\nu}$ the metric. The two statements are not in conflict, because the energy is the topological charge's and not the stress's: $T^{00}$ vanishes with the rest of the stress, while what is positive is $E$, the integral of $\operatorname{tr}(F\wedge\star F)$, which is $8\pi^2/g_4^2=2\pi/\alpha_4$ per unit and does not depend on the box.</p>
+<p>So the pressure is zero and the energy is positive: a gas of such units at density $n$ has $\varepsilon=n\cdot2\pi/\alpha_4$ and $p=0$ — a dust. The trace vanishes for the ordinary reason too, which is why the two articles agree: a conformal field's stress has zero trace, and a (anti-)self-dual one has a zero stress.</p>
+<h3 id="2-why-not-math15">2. Why not $w=-1$</h3>
+<p>$$
+T^{\mu\nu}_{\text{vac}}=-\varepsilon_{\text{vac}}\,\eta^{\mu\nu}\ (w=-1)\qquad\text{against}\qquad T^{\mu\nu}_{\text{unit}}=0\ (w=0),
+$$</p>
+<p>the two differing in the pressure's sign and in the pressure's existence. A $\theta$-vacuum would give the first, and this phase has no $\theta$ dependence at all: $\theta_4$ is a total derivative by the census and removable again by a chiral rotation of the sixteen massless Weyl fields — so the sector's energy cannot be the $\theta$-dependent vacuum energy, and its equation of state cannot be $-1$.</p>
+<p>The magnitude settles it independently: $\varepsilon_{\text{vac}}$ would be the zero-point sum, which the ledger refuses, while the gas's energy is $n\cdot2\pi/\alpha_4$ with $n$ carrying the diluteness $1.7\times10^{-31}$ — so the two differ by the reciprocal of the diluteness and not by a factor of order one.</p>
+<h3 id="3-their-solutions">3. Their solutions</h3>
+<p>The dilute gas: $\varepsilon=n\,2\pi/\alpha_4$, $p=0$, $w=0$, and no temperature — a dust has a stress and no state, so the closure's first datum is missing and the other two are vacuous. A single unit: the same with $n=1/V$, the energy a boundary term and the pressure zero, and the configuration is not in equilibrium with anything because there is nothing to equilibrate with.</p>
+<p>And a hypothetical gas with a box-dependent measure: if the moduli measure depended on the volume, $p=-\partial E/\partial V$ would be nonzero and computable only with the running at $1/\rho$ — the loop quantity this corner refuses — which is the honest statement of what the pressure would cost: not a sign, but an apparatus the category does not have.</p>
+<h3 id="4-the-scope">4. The scope</h3>
+<p>Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, diluteness $(2\pi/\alpha_4)^8e^{-2\pi/\alpha_4}=1.7\times10^{-31}$ at $M_X$, with no condensate, no confined phase and no bath.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A self-dual field has vanishing stress pointwise, so its energy comes from the topological density and equals $2\pi/\alpha_4$ per unit, independent of the box.</li>
+<li>Since the energy does not depend on the volume, $p=-\partial E/\partial V=0$ and the gas is a dust with $w=0$.</li>
+<li>It is not a vacuum energy with $w=-1$, because $\theta_4$ rotates away and the phase has no $\theta$ dependence at all.</li>
+<li>The magnitudes differ by the reciprocal of the diluteness $1.7\times10^{-31}$ rather than by a factor of order one, so the two readings are not interchangeable.</li>
+<li>The dilute gas and the single unit both have $p=0$ and no temperature, and a box-dependent measure would require the running coupling the corner refuses.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A gas of self-dual units has positive energy per unit and zero pressure because its energy is a topological count and not a stress integral, which makes it a dust rather than a vacuum energy.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the position paragraph.</li>
+</ul>
+<p>Kept: the boxed statement; the pointwise-vanishing stress with its energy integral; the not-in-conflict argument with $2\pi/\alpha_4$ per unit; the dust's $\varepsilon$ and $p$; the conformal-trace remark; the vacuum-versus-unit contrast display; the total-derivative and chiral-rotation reasons; the magnitude argument with $1.7\times10^{-31}$; all three solution cases including the box-dependent measure and the $1/\rho$ running; and the scope line.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

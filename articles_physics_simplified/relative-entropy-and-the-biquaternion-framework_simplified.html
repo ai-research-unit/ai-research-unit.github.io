@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relative Entropy and the Biquaternion Framework (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For two biquaternion states the relative entropy has a closed form in their Bloch data,, because both the state and its logarithm are elements of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="relative-entropy-and-the-biquaternion-framework-simplified"><strong>Relative Entropy and the Biquaternion Framework (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/relative-entropy-and-the-biquaternion-framework.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> For two biquaternion states the relative entropy has a closed form in their Bloch data, $S(\tilde\varpi_{\Psi,1}\|\tilde\varpi_{\Psi,2})=\frac12\log\frac{1-\lvert\vec s_\Psi\rvert^{2}}{1-\lvert\vec s\rvert^{2}}+\lvert\vec s_\Psi\rvert(\operatorname{artanh}\lvert\vec s_\Psi\rvert-\operatorname{artanh}\lvert\vec s\rvert\cos\gamma)$, because both the state and its logarithm are elements of the algebra and the doubled scalar part is the scalar pairing — with the log existing exactly on the faithful states, that is in the interior of the Bloch ball, and failing on the pure boundary where the state is a zero divisor.</p>
+<p><strong>Symbols:</strong> $\mathbb B\cong M_2(\mathbb C)$ with units $e_t=1,\vec e_x,\vec e_y,\vec e_z$ and Hermitian subspace $\mathbb B_\Psi$; $\tilde\varpi_\Psi=\frac12(e_t+i\vec s_\Psi\cdot\mathbf e)$ a state with $\mathbf e=(\vec e_x,\vec e_y,\vec e_z)$ and Bloch vector $\vec s_\Psi\in\mathbb R^{3}$; $\eta_\pm=\frac12(1\pm\lvert\vec s_\Psi\rvert)$ its eigenvalues; $\langle\tilde\varpi_\Psi\rangle_\natural=\det\mathsf M_2(\tilde\varpi_\Psi)$ the determinant; $\operatorname{Sc}$ the scalar part; $\gamma$ the angle with $\cos\gamma=\vec s_\Psi\cdot\vec s/(\lvert\vec s_\Psi\rvert\lvert\vec s\rvert)$; $\operatorname{artanh}$ the inverse hyperbolic tangent; $\mathcal M_{\omega,\xi_{\mathrm{alt}}}$ Araki's relative modular operator; $\theta_{\mathrm{rpd}}$ a rapidity; $\nu_m$ the modular parameter.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-states-eigenvalues-and-where-the-logarithm-lives">1. States, eigenvalues, and where the logarithm lives</h3>
+<p>Every state on $\mathbb B$ is $\omega(\tilde Q_2)=2\operatorname{Sc}(\tilde\varpi_\Psi\tilde Q_2)$ with $\tilde\varpi_\Psi$ positive and normalized; with $\tilde\varpi_\Psi=\frac12(e_t+i\vec s_\Psi\cdot\mathbf e)$ the eigenvalues are $\eta_\pm=\frac12(1\pm\lvert\vec s_\Psi\rvert)$, so $\tilde\varpi_\Psi$ is a state exactly when $\lvert\vec s_\Psi\rvert\le1$. It is pure on the Bloch sphere $\lvert\vec s_\Psi\rvert=1$, where it is a minimal idempotent with $\tilde\varpi_\Psi^{2}=\tilde\varpi_\Psi$; faithful on the open ball $\lvert\vec s_\Psi\rvert&lt;1$, where both eigenvalues are positive; and the trace state at the centre. The logarithm is again an element of the algebra: using $\exp(\theta_{\mathrm{rpd}}i\vec u_s)=\cosh\theta_{\mathrm{rpd}}e_t+i\sinh\theta_{\mathrm{rpd}}\vec u_s$ and $\det\mathsf M_2(\tilde\varpi_\Psi)=\eta_+\eta_-=\frac14(1-\lvert\vec s_\Psi\rvert^{2})=\langle\tilde\varpi_\Psi\rangle_\natural$, one gets $\log\tilde\varpi_\Psi=\frac12\log\frac{1-\lvert\vec s_\Psi\rvert^{2}}{4}e_t+i\operatorname{artanh}(\lvert\vec s_\Psi\rvert)\vec u_s$ for $\lvert\vec s_\Psi\rvert&lt;1$, checked by exponentiating and recovering $\tilde\varpi_\Psi$ coefficient by coefficient. On the pure boundary the determinant vanishes, the state is a zero divisor, and $\log\tilde\varpi_\Psi$ does not exist as an element of $\mathbb B$: the formal expression diverges — not a defect of the framework but its zero-divisor structure appearing in the quantity.</p>
+<h3 id="2-the-closed-form-and-what-it-is-not-a-function-of">2. The closed form, and what it is not a function of</h3>
+<p>The von Neumann entropy follows from the logarithm and the pairing, $S(\tilde\varpi_\Psi)=-\frac12\log\frac{1-\lvert\vec s_\Psi\rvert^{2}}{4}-\lvert\vec s_\Psi\rvert\operatorname{artanh}\lvert\vec s_\Psi\rvert$, returning $\log2$ at $\vec s_\Psi=0$ and tending to $0$ as $\lvert\vec s_\Psi\rvert\to1$. The cross term is $2\operatorname{Sc}(\tilde\varpi_{\Psi,1}\log\tilde\varpi_{\Psi,2})=\frac12\log\frac{1-\lvert\vec s\rvert^{2}}{4}+\lvert\vec s_\Psi\rvert\operatorname{artanh}\lvert\vec s\rvert\cos\gamma$, giving the boxed $S(\tilde\varpi_{\Psi,1}\|\tilde\varpi_{\Psi,2})=\frac12\log\frac{1-\lvert\vec s_\Psi\rvert^{2}}{1-\lvert\vec s\rvert^{2}}+\lvert\vec s_\Psi\rvert(\operatorname{artanh}\lvert\vec s_\Psi\rvert-\operatorname{artanh}\lvert\vec s\rvert\cos\gamma)$. Two things are worth naming: it is not a function of the Bloch distance $\lvert\vec s_\Psi-\vec s\rvert$ alone, depending on the two radii and the angle and so on the direction of the vectors; and it is manifestly asymmetric. The limits are the expected ones — zero at coincidence; $S(\frac12e_t\|\tilde\varpi_{\Psi,2})=-\frac12\log(1-\lvert\vec s\rvert^{2})$ from the trace state, finite for every faithful second state and diverging only as that state approaches the pure boundary; and a finite limit on the pure boundary when the second state is faithful, the whole value then being the cross term since the entropy of a pure state vanishes.</p>
+<h3 id="3-the-numerical-verification">3. The numerical verification</h3>
+<p>The closed form was checked against explicit $2\times2$ complex matrices in the representation $\mathsf M_2$, with the matrix logarithm from the spectral decomposition. For the generic pair $\vec s_\Psi=(\frac35,-\frac{3}{10},\frac25)$ and $\vec s=(\frac15,\frac12,-\frac1{10})$, with $\lvert\vec s_\Psi\rvert^{2}=\frac{61}{100}$, $\lvert\vec s\rvert^{2}=\frac{3}{10}$ and $\cos\gamma=-0.163633\ldots$, the results are $S(\tilde\varpi_{\Psi,1}\|\tilde\varpi_{\Psi,2})=0.6046559092$ and $S(\tilde\varpi_{\Psi,2}\|\tilde\varpi_{\Psi,1})=0.7233102495$, both agreeing with the matrix computation to twelve decimal places, with asymmetry $0.118654\ldots$. The same check was run at five further pairs, including pairs on the boundary of the Bloch ball and pairs with one argument at the centre.</p>
+<h3 id="4-positivity-with-a-geometric-edge-and-arakis-operator">4. Positivity with a geometric edge, and Araki's operator</h3>
+<p>Klein's inequality is not re-derived: it is a theorem about density matrices and these are density matrices; what the framework adds is where it is tight. The formula vanishes exactly when $\lvert\vec s_\Psi\rvert=\lvert\vec s\rvert$ and $\cos\gamma=1$, and near coincidence it expands as $S(\tilde\varpi_{\Psi,1}\|\tilde\varpi_{\Psi,2})=\frac{\lvert\delta\vec s_\Psi\rvert^{2}}{2(1-\lvert\vec s_\Psi\rvert^{2})}+O(\lvert\delta\vec s_\Psi\rvert^{3})$, verified by recomputation at small displacements; the coefficient is finite in the interior and diverges as the pure boundary is approached, where the eigenvalue gap $1-\lvert\vec s_\Psi\rvert^{2}$ closes. The general definition, available also for a field, is Araki's: on a von Neumann algebra with faithful normal states, $S(\omega\|\xi_{\mathrm{alt}})=\langle\Omega_\omega,\log\mathcal M_{\omega,\xi_{\mathrm{alt}}}\Omega_\omega\rangle$, agreeing with Umegaki's form in finite dimensions and obeying the relative modular flow with the Connes cocycle. Inside the algebra it is explicit: $\log\mathcal M_{\omega,\xi_{\mathrm{alt}}}(\tilde Q_2)=\log\tilde\varpi_{\Psi,\omega}\tilde Q_2-\tilde Q_2\log\tilde\varpi_{\Psi,\mathrm{alt},\xi}$, and evaluated on $\Omega_\omega=\tilde\varpi_{\Psi,\omega}^{1/2}$ it returns $2\operatorname{Sc}(\tilde\varpi_{\Psi,\omega}\log\tilde\varpi_{\Psi,\omega})-2\operatorname{Sc}(\tilde\varpi_{\Psi,\omega}\log\tilde\varpi_{\Psi,\mathrm{alt},\xi})$, the boxed expression, the two checked against each other on the generic pair. In field theory, entanglement entropy is not defined for a local algebra (type III, no trace, no density matrix), whereas relative entropy is finite for states differing by a local excitation and is the object the Reeh–Schlieder property makes available — standard facts transcribed into their finite-dimensional shadow, not derived here. Not claimed: the quantity is standard and only its closed form and reading are recomputed; the algebra houses the interpretation and does no new physics; the logarithm exists only on faithful states, so the algebra carries a pair's relative entropy only when the second state is interior, the pure boundary being an imported limit; and no state selection or dynamics is supplied.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A biquaternion state is the Bloch ball $\lvert\vec s_\Psi\rvert\le1$, and its logarithm is an algebra element exactly in the open ball.</li>
+<li>The logarithm's closed form $\frac12\log\frac{1-\lvert\vec s_\Psi\rvert^{2}}{4}e_t+i\operatorname{artanh}(\lvert\vec s_\Psi\rvert)\vec u_s$ yields the entropy and the relative entropy.</li>
+<li>The boxed relative entropy is asymmetric and depends on radii and angle, not on Bloch distance alone.</li>
+<li>It matches explicit matrix computation to twelve decimals, with $0.6046559092$ and $0.7233102495$ on the generic pair.</li>
+<li>It vanishes only at coincidence, has quantum-Fisher coefficient $\frac{1}{2(1-\lvert\vec s_\Psi\rvert^{2})}$ near it, and agrees with Araki's relative modular operator.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Relative entropy in the biquaternion framework is a closed elementary function of the two Bloch vectors, exact because the logarithm of a faithful state is an algebra element, and undefined as an algebra element on the pure boundary where the state is a zero divisor.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's three-part framing; the standard properties (monotonicity, joint convexity, additivity) beyond a mention; the full Araki construction and cocycle details; the open-questions list; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the states and logarithm with the zero-divisor boundary; the closed form with the entropy and limits; the numerical verification and asymmetry; positivity with the quadratic expansion; Araki's operator and the field-theory motivation; and the established-versus-interpretation boundary.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

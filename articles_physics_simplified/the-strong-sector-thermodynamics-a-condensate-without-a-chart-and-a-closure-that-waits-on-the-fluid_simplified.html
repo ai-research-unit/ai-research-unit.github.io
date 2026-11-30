@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Strong Sector&#x27;s Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The strong sector has exactly one thermodynamic identity — the trace anomaly — and it is one equation in two unknowns; what is missing is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-strong-sectors-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits-simplified"><strong>The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The strong sector has exactly one thermodynamic identity — the trace anomaly $T^{\mu}{}_{\mu}=\varepsilon-3p=\frac{\beta(g)}{2g}\langle F^{a}_{\mu\nu}F^{a\mu\nu}\rangle$ — and it is one equation in two unknowns; what is missing is the pressure, and it is missing because the free energy below $M_{\mathrm{VR}}$ (the scale below which the corpus's strong-sector description applies) is not computed, not because the chart is absent.</p>
+<p><strong>Symbols:</strong> $\varepsilon$ the energy density, $p$ the pressure, $\beta(g)$ the beta function of the strong coupling $g$, $F^{a}_{\mu\nu}$ the field strength with colour index $a$ summed, and the angle brackets a vacuum-and-thermal expectation.</p>
+<p>The anomaly is available; the pressure needs a free energy, and the finite-temperature potential is what the corpus does not compute — so a thermodynamics is not forbidden by the phase but blocked by the free energy, not by the chart.</p>
+<p>Scope: group $\mathrm{SU}(3)_c$, a chiral condensate, eight connections, and the quark fields reduced to three colours; the descent is the block chart and this article uses it without re-deriving it. The literature writes the off-block source of that chart with a φ subscript; this article writes $J_{\mathrm{ofb}}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-anomaly-is-exact-and-it-is-only-one-combination">1. The anomaly is exact, and it is only one combination</h3>
+<p>The trace of the energy–momentum tensor is $\varepsilon-3p$ and equals the anomaly term, the standard statement used elsewhere in the corpus at the primordial vacuum. For a conformal sector the right side vanishes and $\varepsilon=3p$; for this sector it does not, because the coupling runs — and the running is what makes the condensate possible.</p>
+<p>So the sector supplies one equation in two unknowns. A closure needs $\varepsilon$ and $p$ separately, which needs the partition function, which needs the chart: the density to differentiate against, the flow to boost, and the volume to vary. The anomaly gives the difference and not either term.</p>
+<p>That is stronger than "not written": the sector says exactly which combination it knows, and why the other is missing.</p>
+<h3 id="2-what-a-closure-would-have-to-supply">2. What a closure would have to supply</h3>
+<p>Three data, and each is named:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>datum</th>
+<th>what it is</th>
+<th>why it is missing or present</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n_B$</td>
+<td>the baryon density, conjugate to a conserved charge</td>
+<td>the block chart supplies three labels; the baryon combination is not fixed</td>
+</tr>
+<tr>
+<td>$u^{\mu}$</td>
+<td>the flow, the frame's derivative</td>
+<td>supplied: the $\mathrm{U}(3)$ frame of the block</td>
+</tr>
+<tr>
+<td>$p(n_B,T)$</td>
+<td>the equation of state</td>
+<td>needs the free energy, which needs the zero-temperature subtraction</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third row is the one still missing: a pressure is a difference of partition functions at fixed volume, and below $M_{\mathrm{VR}}$ the vacuum's energy is not computed by the corpus either — the ledger refuses it above VR and nothing supplies it below. What the chart supplies is the condensate's three labels and its flow; what it does not supply is the free energy that would turn the labels into a pressure. The modulus is there; the potential is not.</p>
+<h3 id="3-no-solutions-and-why-the-one-statable-limit-is-the-wrong-end">3. No solutions, and why the one statable limit is the wrong end</h3>
+<p>There are no solutions, and the reason is the free energy rather than the chart. The closure's three tests cannot be run, because a test needs a potential: determinacy is not failed but undefined; consistency would be Gibbs–Duhem, and the chart's variables have no free energy to relate; integrability would need one potential per pressure.</p>
+<p>The one limit that could be stated is the conformal one, where the anomaly vanishes and $\varepsilon=3p$ — but the strong sector is precisely where the anomaly does not vanish, so that limit is the wrong end of the theory.</p>
+<h3 id="4-stating-this-is-the-slots-content">4. Stating this is the slot's content</h3>
+<p>The sector names the combination it knows, the chart it has, and the datum it lacks.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The trace anomaly gives $\varepsilon-3p=(\beta/2g)\langle F^2\rangle$, the sector's one exact thermodynamic identity, and it holds because the coupling runs.</li>
+<li>That identity is one equation in two unknowns, and a closure needs $\varepsilon$ and $p$ separately, hence the partition function, hence the chart's density, flow and volume.</li>
+<li>Of the three data a closure needs, the flow is supplied by the $\mathrm{U}(3)$ frame and the baryon density is not fixed by the three labels, while the pressure needs a free energy.</li>
+<li>The free energy below $M_{\mathrm{VR}}$ is not computed, so no solution exists and the three closure tests are undefined rather than failed, with the conformal limit $\varepsilon=3p$ being the wrong end of the theory.</li>
+<li>What the slot states is exactly this: the combination the sector knows, the chart it has, and the datum it lacks — the modulus is there, the potential is not.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The strong sector's thermodynamics consists of one exact identity, the trace anomaly, one equation short of a closure because the pressure requires a free energy below $M_{\mathrm{VR}}$ that the corpus does not compute — a statement of the sector's silence made in the closure's own vocabulary, not a thermodynamic model.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The position-in-the-series paragraphs, the full introduction framing, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim with the anomaly identity and its symbols; the two statements and the refusal; the scope; the $J_{\mathrm{ofb}}$ naming note; the conformal comparison; the one-equation-two-unknowns argument and what a closure needs; the three-row table in full including the zero-temperature subtraction and the ledger's refusal above VR; the modulus-versus-potential sentence; the three undefined tests; the conformal-limit warning; and the four checks plus the closing statement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

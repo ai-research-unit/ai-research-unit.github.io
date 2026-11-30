@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Higgs Kinetic and Mass Pieces, and the Tadpole Condition That Fixes $v$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The scalar contributes two quadratic pieces to the list,">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-math0-simplified"><strong>The Higgs Kinetic and Mass Pieces, and the Tadpole Condition That Fixes $v$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The scalar contributes two quadratic pieces to the list,</p>
+<p>$$
+\mathcal{L}_h=\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2,
+$$</p>
+<p>and a condition that is not a piece: the coefficient of the term linear in $h$ vanishes. That condition is what fixes $v$ (the vacuum value), and it is why $v$ is derived from the potential's two parameters rather than added to them:</p>
+<p>$$
+m_h^2=2\varpi_{\mathrm{cpl}}v^2,\qquad v\bigl(\varpi_{\mathrm{cpl}}v^2-\mu^2\bigr)=0.
+$$</p>
+<p>A term linear in $h$ is a dimension-three invariant and would be in the list if present; it is absent not by accident of the potential but because the expansion point is the minimum — a reader who expands about any other point gets a tadpole piece and a different mass.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-pieces-and-their-coefficients">1. The two pieces, and their coefficients</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Coefficient</th>
+<th>Where the coefficient comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tfrac12\partial_\mu h\,\partial_\mu h$</td>
+<td>$\tfrac12$</td>
+<td>fixed by the canonical commutator, in the normalisation that makes it $\tfrac12$</td>
+</tr>
+<tr>
+<td>$-\tfrac12m_h^2h^2$</td>
+<td>$\tfrac12$ with $m_h^2=2\varpi_{\mathrm{cpl}}v^2$</td>
+<td>the reality of $h$: one real field, one half</td>
+</tr>
+</tbody>
+</table></div>
+<p>The field $h$ is the one real component of the doublet that survives the gauge choice $G_\pm=G^0=0$. The factor $\tfrac12$ on the mass piece is the reality of $h$: the $Z$ mass piece carries the same fraction for the same reason, and the $W$ mass piece does not, because the charged field is complex.</p>
+<p>The scalar has no partner piece because the doublet's other three components are the Goldstones: they have no kinetic piece in the list, being set to zero, and their degrees of freedom are the longitudinal polarisations of the three massive vectors — the scalar sector contributes two rows and not eight, since $4-3=1$ component survives.</p>
+<h3 id="2-the-tadpole-condition">2. The tadpole condition</h3>
+<p>One expansion gives three pieces and one constant:</p>
+<p>$$
+V(v+h)=-\frac{\varpi_{\mathrm{cpl}}v^4}{4}+\varpi_{\mathrm{cpl}}v^2h^2+\varpi_{\mathrm{cpl}}vh^3+\frac{\varpi_{\mathrm{cpl}}}{4}h^4.
+$$</p>
+<p>The linear term is zero by construction: with $V=-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ and $H^\dagger H=\tfrac12(v+h)^2$, the coefficient of $h$ is $v(\varpi_{\mathrm{cpl}}v^2-\mu^2)$, and it vanishes exactly when $v^2=\mu^2/\varpi_{\mathrm{cpl}}$.</p>
+<p>What the condition does: it converts two parameters of the potential into one parameter and one derived scale — the two parameters are $\mu^2$ and $\varpi_{\mathrm{cpl}}$, the derived scale is $v$, and the mass is $m_h^2=2\varpi_{\mathrm{cpl}}v^2=2\mu^2$. What the condition is not: it is not a piece of the list and it is not a prediction — it is the statement that the vacuum is the minimum, and it holds by the definition of the expansion point.</p>
+<p>The constant term is the one row with no fields: $-\varpi_{\mathrm{cpl}}v^4/4$ is the vacuum energy density, of dimension zero, changing no vertex, and excluded from the list as the only candidate with no field content — its exclusion is why the scalar contributes two pieces and not three.</p>
+<h3 id="3-why-math32-is-derived">3. Why $v$ is derived</h3>
+<p>Two parameters, one scale, one mass: the potential has two numbers, the condition removes one combination leaving $v$, and the curvature at the minimum is the other leaving $m_h$ — two in and two out. The map is invertible both ways: given $(\mu^2,\varpi_{\mathrm{cpl}})$ the condition gives $v$ and the curvature gives $m_h$; given $(v,m_h)$ the relations give $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$ and $\mu^2=m_h^2/2$, and neither direction loses information.</p>
+<p>Why this matters for the whole list: every mass in the broken list carries $v$ — the two vector masses, the nine fermion masses, and every $hVV$ and $h\bar ff$ coupling — so a $v$ that were a free parameter would make the list look as though it had one more number than it does; the tadpole condition is what ties the scale to the potential's parameters and keeps the count at nineteen.</p>
+<p>The Taylor coefficients tie the two pieces to the self-pieces: comparing the expansion gives $\varpi_{\mathrm{cpl}}v^2=\tfrac12m_h^2$, $\varpi_{\mathrm{cpl}}v=\lambda_3/3!$ and $\varpi_{\mathrm{cpl}}/4=\lambda_4/4!$, with $\lambda_3$ and $\lambda_4$ the cubic and quartic couplings, so the two self-couplings are functions of one number. The dimensions check — $\partial h\partial h$ and $m_h^2h^2$ both have dimension four — and the two rows are the fifth and sixth of the forty-seven.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The scalar contributes exactly two quadratic pieces, a kinetic term with coefficient $\tfrac12$ and a mass term with coefficient $\tfrac12$ and $m_h^2=2\varpi_{\mathrm{cpl}}v^2$.</li>
+<li>The linear term in $h$ is absent because the expansion point is the minimum, and its vanishing, $v(\varpi_{\mathrm{cpl}}v^2-\mu^2)=0$, is a condition and not a piece.</li>
+<li>That condition converts the potential's two parameters into one derived scale $v$ and one mass $m_h$, with the map to $(\mu^2,\varpi_{\mathrm{cpl}})$ invertible in both directions.</li>
+<li>The constant term $-\varpi_{\mathrm{cpl}}v^4/4$ is vacuum energy, dimension zero and vertex-free, and its exclusion is why the scalar gives two rows and not three.</li>
+<li>Because every broken-phase mass carries $v$, deriving the scale rather than adding it is what keeps the parameter count at nineteen.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Two quadratic scalar pieces plus a vanishing tadpole condition that derives $v$ from $\mu^2$ and $\varpi_{\mathrm{cpl}}$ — the condition being the statement that the expansion point is the minimum, which is why $v$ is a derived scale and not a twentieth parameter.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the eight numbered checks in their original numbering, and the cross-references to the Higgs-field, symmetry-breaking, completeness and coefficient articles.</li>
+</ul>
+<p>Kept: the claim with both boxed displays; the condition-not-piece argument; the standing; both pieces with their coefficient origins and the $Z$-versus-$W$ comparison; the surviving-component identification with $G_\pm=G^0=0$; the two-rows-not-eight and $4-3=1$ statement; the full Taylor expansion; the tadpole coefficient with $v^2=\mu^2/\varpi_{\mathrm{cpl}}$; the two-in-two-out reading with $m_h^2=2\mu^2$; the not-a-prediction caveat; the vacuum-energy constant with its dimension-zero and no-vertex reasons; the invertible map in both directions including $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$ and $\mu^2=m_h^2/2$; the every-mass-carries-$v$ argument and the count of nineteen; the three Taylor coefficient identities with $\lambda_3/3!$ and $\lambda_4/4!$; the dimension check; and the row numbering.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

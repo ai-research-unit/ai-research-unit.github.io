@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scalar Fock Space in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The scalar Fock space is the symmetric algebra of the one-particle space, with — a module over the centre of the algebra on which the non-central…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-scalar-fock-space-in-biquaternionic-form-simplified"><strong>The Scalar Fock Space in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-scalar-fock-space-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The scalar Fock space is the symmetric algebra of the one-particle space, $\mathcal F=\bigoplus_{n\ge0}\mathrm{sym}^n\mathcal H_1$ with $\mathcal H_1=L^{2}(\mathbb R^{3},\frac{\mathrm d^{3}p}{h^{3}\frac{hc}{4\pi E_{\vec p}}})$ — a module over the centre of the algebra on which the non-central part does not act — and it is not an object of $\mathbb B$: the trace of the canonical commutator forces the central constant to be zero, $\mathrm{Sc}([a,a^{\dagger}])=\frac{c}{2}\cdot2=0$ hence $c=0$, so no bosonic ladder lives inside the finite-dimensional algebra, while the fermionic ladder does.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with centre $\mathbb B_C$; $\mathcal H_1$ the one-particle space of positive-frequency solutions with inner product $\langle f,g\rangle=\int\frac{\mathrm d^{3}p}{h^{3}\frac{hc}{4\pi E_{\vec p}}}f^{*}(\vec p)g(\vec p)$; $\mathrm{sym}^n\mathcal H_1=(\mathcal H_1^{\otimes n})_{+}$ the symmetric tensors, $\mathcal F$ the Fock space; $a_{\vec p}$, $a_{\vec p}^{\dagger}$ (and $b_{\vec p}$, $b_{\vec p}^{\dagger}$ for the complex field) the annihilators and creators; $\lvert\vec p\rangle=a_{\vec p}^{\dagger}\lvert0\rangle$ a one-particle state, $\lvert n_{\vec p_1},\dots\rangle$ the occupation basis; $N$ the number operator, $Ϙ_{\mathrm{fop}}$ the charge; $h$ the action quantum, $c$ the speed of light, $E_{\vec p}$ the mode energy, $\mu$ the mass; $\Lambda$ a Lorentz transformation, $U(\Lambda)$ its unitary; $\mathrm{Sc}$ the scalar part, $e_t$ the central unit, $\vec e_z$ a spatial unit; $\tilde Ϛ_\Psi$ a positive state in the informational sector $\mathbb B_\Psi$, $\tilde H_\Psi$ an observable; $\theta_{\mathrm{cen}}$ a coherent-state label, $D$ the displacement; $z$ a formal variable, $d$ the mode count.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-one-particle-space-is-a-module-over-the-centre">1. The one-particle space is a module over the centre</h3>
+<p>$\mathcal H_1$ is the completion of the complex functions of momentum in the Lorentz-invariant inner product above; the orthochronous Lorentz group acts by the trivial spin-$0$ representation, the translations by a central phase, and the $\mathrm U(1)$ by the central scalar imaginary $i$. The module statement is precise: $\tilde Q\in\mathbb B_C$ acts as a scalar and $\tilde Q\notin\mathbb B_C$ does not act on a spin-$0$ state, so every commutator $[\tilde Q_2,\tilde Q_1]$ acts as zero and only the central part is seen. The little group fixes the space up to $*$-unitary equivalence by two inputs, the mass shell and the little-group representation: $U(\Lambda)\lvert\vec p\rangle=\lvert\Lambda\vec p\rangle$, one state per momentum, with no polarization label and no Wigner rotation.</p>
+<h3 id="2-the-symmetric-algebra-and-its-occupation-basis">2. The symmetric algebra and its occupation basis</h3>
+<p>The Fock space is $\mathcal F=\bigoplus_{n\ge0}\mathrm{sym}^n\mathcal H_1$, with $a^{\dagger}(\vec p):\mathrm{sym}^n\to\mathrm{sym}^{n+1}$ and $a(\vec p):\mathrm{sym}^n\to\mathrm{sym}^{n-1}$; the occupation basis $\lvert n_{\vec p_1},n_{\vec p_2},\dots\rangle=\prod_i\frac{(a_{\vec p_i}^{\dagger})^{n_i}}{\sqrt{n_i!}}\lvert0\rangle$ has the standard bosonic normalization with $n_i\in\mathbb N$ unbounded above, and for the complex field the creators come in two families. Equivalently, $\mathrm{sym}(\mathcal H_1)=T(\mathcal H_1)/I$ with $I$ the ideal generated by $x\otimes y-y\otimes x$, the algebraic encoding of bosonic statistics. The dimension count is the point: for a $d$-mode system $\sum_{n\ge0}\dim\mathrm{sym}^n\mathbb C^{d}z^{n}=(1-z)^{-d}=\sum_n\binom{d+n-1}{n}z^{n}$, so a truncation to total occupation at most $n_{\max}$ has dimension $\binom{d+n_{\max}}{n_{\max}}$. The direct sum consists of finite-number states and is dense in the Fock space, which is its completion.</p>
+<h3 id="3-the-vacuum-and-the-two-gradings">3. The vacuum, and the two gradings</h3>
+<p>The vacuum spans $\mathrm{sym}^0\mathcal H_1=\mathbb C$, is annihilated by every annihilation operator, $a_{\vec p}\lvert0\rangle=0$ for all $\vec p$, has $\langle0\vert0\rangle=1$, and is the unique normalizable state of zero total number and, for the complex field, zero charge. The number operator $N=\int\frac{\mathrm d^{3}p}{h^{3}}(a_{\vec p}^{\dagger}a_{\vec p}+b_{\vec p}^{\dagger}b_{\vec p})$ grades $\mathcal F$ by total occupation, $N\vert_{\mathcal F_n}=n$, with $[N,a_{\vec p}^{\dagger}]=+a_{\vec p}^{\dagger}$ and $[N,a_{\vec p}]=-a_{\vec p}$. The complex field carries a second grading by the charge, $Ϙ_{\mathrm{fop}}\vert_{\mathcal F_Ϙ}=Ϙ$, whose sectors are the $\mathrm U(1)$ superselection sectors. There is no $\mathbb Z/2$ parity grading, because the bosonic modes commute and no graded-commutativity is imposed — the parity grading belongs to the fermionic operator algebra. Normal ordering makes the positivity explicit: $\langle\tilde\Xi\vert N_{\vec p}\vert\tilde\Xi\rangle=\lVert a_{\vec p}\tilde\Xi\rVert^{2}\ge0$, a sum of squared norms, so the spectrum is non-negative and integer.</p>
+<h3 id="4-why-there-is-no-scalar-fock-space-inside-the-algebra">4. Why there is no scalar Fock space inside the algebra</h3>
+<p>If $a$ and $a^{\dagger}$ were elements of $\mathbb B$ with $[a,a^{\dagger}]=c\,e_t$ for a central $c$, then taking the scalar part gives $0=2\mathrm{Sc}([a,a^{\dagger}])=c\,2\mathrm{Sc}(e_t)=2c$, hence $c=0$; and since the centre is the complex span of $e_t$ there is no other candidate for the right-hand side. The dimension count says the same thing: a single bosonic mode truncated at $n_{\max}=1$ needs dimension $2$ and at $n_{\max}=2$ needs dimension $3$, both fitting inside the four-dimensional algebra, but $n_{\max}=3$ gives dimension $4=\dim_\mathbb C\mathbb B$ and $n_{\max}=4$ gives $5&gt;4$, so every truncation from $n_{\max}\ge3$ reaches or passes the algebra's capacity, and the full mode needs its infinite ladder. The fermionic contrast is exact: the exterior algebra has $\dim\bigwedge\mathbb C^{d}=2^{d}$ and occupations $0$ or $1$, so one fermionic mode needs a two-dimensional space, which is available inside $\mathbb B=M_2(\mathbb C)$ — the occupied state the idempotent $\frac12(e_t-i\vec e_z)$ and the vacuum its complement. The scalar Fock space is therefore not a subspace, a subalgebra or an ideal of $M_2(\mathbb C)$.</p>
+<h3 id="5-the-informational-overlap-and-the-imported-bosonic-structures">5. The informational overlap, and the imported bosonic structures</h3>
+<p>The framework's Born rule is the normalised trace pairing, $\langle\tilde H_\Psi\rangle_{\tilde Ϛ_\Psi}=2\mathrm{Sc}(\tilde Ϛ_\Psi\tilde H_\Psi^{*})=2\mathrm{Sc}(\tilde Ϛ_\Psi\tilde H_\Psi)$, and it applies to the scalar number operator only on finite truncations, where the operator is $\mathrm{diag}(0,1,\dots,n)$ and the diagonal of the truncated density matrix is the occupation distribution. The vacuum of the truncation is $\rho_0=\lvert0\rangle\langle0\rvert$ with $\langle N\rangle=0$ and the one-particle state $\rho_1=\lvert1\rangle\langle1\rvert$ with $\langle N\rangle=1$; the overlap of the two constructions shrinks to nothing as the truncation is removed. The standard bosonic structures do live on the module: the coherent state $\lvert\theta_{\mathrm{cen}}\rangle=e^{-\lvert\theta_{\mathrm{cen}}\rvert^{2}/2}\sum_{n\ge0}\frac{\theta_{\mathrm{cen}}^{n}}{\sqrt{n!}}\lvert n\rangle$ is an eigenstate of $a$, generated from the vacuum by $D(\theta_{\mathrm{cen}})=e^{\theta_{\mathrm{cen}}a^{\dagger}-\theta_{\mathrm{cen}}^{*}a}$. Not claimed: the scalar vacuum is not a density operator in $\mathbb B_\Psi$, and no empirical prediction distinguishes the construction from standard scalar field theory. Left open: whether the central module is the only one available; whether an infinite-dimensional algebra attached to the framework would supply the bosonic ladder; and whether the charge grading is the only grading the scalar sector supports.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The one-particle space is the positive-frequency solutions in the Lorentz-invariant measure, a module over the centre on which the non-central algebra does not act.</li>
+<li>The Fock space is its symmetric algebra, with the standard occupation basis and the dimension count $\binom{d+n_{\max}}{n_{\max}}$ for a truncation.</li>
+<li>The vacuum is the degree-zero term, and the state space carries a number grading and a charge grading but no parity grading.</li>
+<li>No bosonic ladder lives in $\mathbb B$: the trace of the canonical commutator forces $c=0$, and any truncation at $n_{\max}\ge3$ already reaches the algebra's four dimensions.</li>
+<li>The Born rule applies only to finite truncations, and the coherent states are the imported bosonic construction on the algebra's module.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The scalar Fock space is the symmetric algebra of a central module and therefore lives outside the biquaternion algebra — the trace identity forces the canonical commutator's central constant to vanish and the dimension count shows the ladder cannot fit — so the algebra supplies the module and the phases but never the bosonic ladder itself.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions restatement; the quotient and completion discussion in full; the normal-ordering derivation from the field; the trace formula's application to the fermionic mode; the list of what is standard and what is open; the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the central module; the symmetric algebra with the dimension count; the vacuum and the two gradings; the trace and dimension obstructions with the $n_{\max}=3$ and $n_{\max}=4$ numbers; the fermionic contrast; and the informational overlap with the not-claimed list.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

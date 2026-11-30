@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The eleven rows give two second-order systems and one first-order pair, and the count of initial data is why the truncation is a stability…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-truncated-field-equations-above-math0-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add-simplified"><strong>The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The eleven rows give two second-order systems and one first-order pair, and the count of initial data is why the truncation is a stability condition and not only a bookkeeping rule: a fourth-order equation needs four data per component, one of which carries negative energy — Ostrogradsky's theorem — so the ceiling on dimension is what keeps the phase on the right side of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>equation</th>
+<th>order</th>
+<th>initial data per component</th>
+<th>restored tower would give</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>order $3$ from $\operatorname{tr}F^3/\Lambda^2$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>order $4$ from $\Xi D^4\Xi/\Lambda^2$</td>
+</tr>
+<tr>
+<td>fermions</td>
+<td>$\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>order $1$ still, with a Pauli term</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-second-order-systems-and-one-first-order-pair">1. Two second-order systems and one first-order pair</h3>
+<p>The gauge equation is second order in $A$ and first order in $F$,</p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath},\qquad F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_4[A_{\imath},A_{\jmath}],
+$$</p>
+<p>with $A$ the connection, $F$ the curvature and $j$ the current: the curvature carries one derivative of the connection and the covariant divergence one more, and the nonlinearity is in the commutators, which does not raise the order — a quadratic first-order term is still first order.</p>
+<p>The scalar's equation has the same count,</p>
+<p>$$
+D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y},\qquad D^2\Xi=\partial^2\Xi+\text{(terms with at most one derivative of }\Xi\text{)},
+$$</p>
+<p>with $\Xi$ the scalar and $\mathcal{Y}$ the Yukawa source: two derivatives and no more, the commutator terms carrying one derivative of $\Xi$ or one of $A$, while the potential and the Yukawa source are order zero in derivatives and so raise nothing.</p>
+<p>The fermion's equation is first order, and that is the standard exception and not an inconsistency:</p>
+<p>$$
+\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0,\qquad D\!\!\!/\,=\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath},
+$$</p>
+<p>one derivative, one initial datum per real component — and a first-order equation's square is second order, which is why the fermion's dispersion is the same $p^2=m^2$ as a scalar's: the order changes and the mass shell does not. The objection that a first-order equation among second-order ones means the system is not of a single type is answered by the truncation being a statement about the Lagrangian's operator content and not about the equations' orders: dimension four means every term has at most one derivative per field, a term with one derivative on a fermion bilinear is dimension four while a term with two is not — so the orders differ because the fields' dimensions differ, and the Lagrangian's grading is the uniform object.</p>
+<h3 id="2-the-count-of-initial-data-and-the-constraint-that-reduces-it">2. The count of initial data, and the constraint that reduces it</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>components</th>
+<th>data per component</th>
+<th>on shell</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$4\times15=60$</td>
+<td>$2$</td>
+<td>$2\times15=30$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$16$</td>
+<td>$2$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>fermions</td>
+<td>$32$</td>
+<td>$1$</td>
+<td>$32$</td>
+</tr>
+<tr>
+<td>total</td>
+<td></td>
+<td></td>
+<td>$78$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The subtraction is the Gauss law's and it is two components per generator, because each of the fifteen is first class and a first-class constraint removes a canonical pair from a four-component field: $4\times15\to2\times15$, the Lagrangian article's count of the connections' thirty. The scalar and fermion rows need no constraint, and the three on-shell rows add to the phase's seventy-eight; a reader who subtracts the ghosts a second time gets zero for the vectors, since the ghosts restore unitarity in loops and are not asymptotic states, which is why the corpus counts them at zero.</p>
+<h3 id="3-what-the-tower-would-do-operator-by-operator">3. What the tower would do, operator by operator</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>operator</th>
+<th>added to</th>
+<th>the equation becomes</th>
+<th>order</th>
+<th>ghost?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\bar\xi\sigma_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$</td>
+<td>fermion</td>
+<td>first order with a magnetic-moment term</td>
+<td>$1$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\operatorname{tr}\Xi^2/\Lambda$</td>
+<td>scalar</td>
+<td>cubic in $\xi$, still second order</td>
+<td>$2$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$(\bar\xi\xi)^2/\Lambda^2$</td>
+<td>scalar</td>
+<td>quartic in $\xi$, still second order</td>
+<td>$2$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}/\Lambda^2$</td>
+<td>gauge</td>
+<td>$D(F^2)$, three derivatives of $A$</td>
+<td>$3$</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three of the four are excluded by renormalisability alone and would not destabilise anything: the Pauli term changes the fermion's magnetic moment and therefore its helicity's precession, and the two scalar-coupled fermion terms change the potential's shape — none of the three raises the derivative count.</p>
+<p>The fourth does, and it is the one the truncation is really about: varying $\operatorname{tr}F^3$ produces a term with a derivative acting on $F^2$, so the gauge equation becomes third order in $A$, and a third-order equation needs three data per component with a Hamiltonian linear in one of the conjugate momenta, which is Ostrogradsky's ghost. And the scalar tower's first ghost is not on the corner's four-item list and is the archetype: $\Xi D^4\Xi/\Lambda^2$ is dimension six, so the same ceiling excludes it, and it is the textbook case — a Lagrangian with second derivatives of the field, hence a fourth-order equation, hence two extra data and a negative-energy mode; a reader who wants the mechanism should look there rather than at $\operatorname{tr}F^3$, which is the gauge sector's version of the same disease. The list itself is illustrative of the first two excluded dimensions and the count at each dimension is finite and larger, so the four are examples chosen because a reader of the broken phase recognises them and no argument here depends on the list being complete.</p>
+<h3 id="4-the-cut-is-a-stability-condition">4. The cut is a stability condition</h3>
+<p>$$
+\text{dimension four}\quad\Longleftrightarrow\quad\text{renormalisable}\quad\Longleftrightarrow\quad\text{equations of order at most two}
+$$</p>
+<p>The first equivalence is the standard one: a coupling of negative mass dimension needs a scale, hence infinitely many counterterms, hence a truncation. The second is the one this article supplies: a Lagrangian term with more than two derivatives on a bosonic field produces an equation of order greater than two, and Ostrogradsky's theorem then gives an energy unbounded below — so the same ceiling that makes the theory predictive makes it stable, and the two facts are one fact about operator dimension.</p>
+<p>The fermions are outside the equivalence, for their dimension: a fermion bilinear with one derivative is dimension four, so the fermion's first-order equation sits at the ceiling and not below it, and the second clause reads "at most two derivatives on a boson and at most one on a fermion". What the equivalence does not say is that the theory is stable: a bounded potential is a separate condition, and the phase's is bounded only on a cone — it says the truncation does not introduce an instability, which is a weaker claim and the one that is true; whether the remaining second-order system has a stable vacuum is the potential article's question, and the two conditions are independent and both needed.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The gauge and scalar equations are second order and the fermion's is first order, the difference coming from the fields' dimensions rather than from any inconsistency.</li>
+<li>On shell the connections contribute $2\times15=30$ data after the Gauss law removes two components per first-class generator, the scalars $16$ and the fermions $32$, totalling $78$.</li>
+<li>Of the four restored operators only $\operatorname{tr}F^3/\Lambda^2$ raises the order, to third, and it brings Ostrogradsky's ghost.</li>
+<li>The scalar tower's $\Xi D^4\Xi/\Lambda^2$ is the archetype: dimension six, fourth order, two extra data and a negative-energy mode.</li>
+<li>Dimension four, renormalisability and equations of order at most two are one condition, and it says the truncation introduces no instability, not that the vacuum is stable.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The truncation yields two second-order systems and one first-order pair with seventy-eight on-shell data, and its ceiling is exactly the condition that no restored operator turns an equation third or fourth order and thereby installs an Ostrogradsky ghost.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the position paragraph.</li>
+</ul>
+<p>Kept: the three-row master table; the gauge and scalar order arguments; the fermion's square and mass shell; the single-type objection and its answer; the $4\times15=60\to30$ Gauss-law subtraction with the ghost remark; the four-operator tower table; the three harmless exclusions; the $\operatorname{tr}F^3$ derivation and the third-order ghost; the $\Xi D^4\Xi$ archetype; the illustrative-list disclaimer; the three-way equivalence; the fermion clause; the bounded-on-a-cone qualification; and the independence of stability from the ceiling.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

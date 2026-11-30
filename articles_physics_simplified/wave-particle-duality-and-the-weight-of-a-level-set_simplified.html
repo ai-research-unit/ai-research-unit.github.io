@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wave–Particle Duality and the Weight of a Level Set: Coarea, Exponential Type and the Projection That Cannot Be Local (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A level set is a set and a set carries no measure, so the count of states needs a density on the shell — the coarea weight, one over the gradient…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="waveparticle-duality-and-the-weight-of-a-level-set-coarea-exponential-type-and-the-projection-that-cannot-be-local-simplified"><strong>Wave–Particle Duality and the Weight of a Level Set: Coarea, Exponential Type and the Projection That Cannot Be Local (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/wave-particle-duality-and-the-weight-of-a-level-set.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A level set is a set and a set carries no measure, so the count of states needs a density on the shell — the coarea weight, one over the gradient of the dispersion — and the same reading of a transform of an indicator gives the reach of a state and the impossibility of a sharp, local cut.</p>
+<p><strong>Symbols:</strong> $\sigma_{\mathcal{P}}$ the symbol; $\nu_t^{\prime}(\vec\nu_\Phi)$ the dispersion; $\kappa$ a value of the energy wave number; $S_\kappa$ the shell at that value; $\rho(\kappa)$ the weight (density of labels per unit energy); $\nu_m=mc/h$; $R$ the support radius; $B$ the band half-width; $\chi$ a multiplier symbol; $P$ a multiplier; $K(x)$ a kernel; $\mathcal{F}$ the transform.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-weight-is-a-jacobian">1. The weight is a Jacobian</h3>
+<p>The density of states is a delta on the symbol's zero set: $\rho(\kappa)=\int_{\mathbb{R}^3}\delta(\nu_t^{\prime}(\vec\nu_\Phi)-\kappa)d^3\nu_\Phi$, the delta saying only the labels on the shell contribute and the integral that all of them do, with nothing assumed about a state — the number is a property of the symbol alone. Evaluating the delta by a change of variable, with $\nu_t^{\prime}$ normal to the shell and $S_\kappa$ the shell, gives $\rho(\kappa)=\oint_{\nu_t^{\prime}=\kappa}\frac{dS}{|\partial\nu_t^{\prime}/\partial\vec\nu_\Phi|}$ — the coarea formula, which contains no dynamics. A steep dispersion carries little weight and a flat one a great deal, because the same interval of energy spans a thin or a thick slab of wave-number space. That Jacobian is one over the derivative of the dispersion and nothing else: two symbols with the same zero set have different weights whenever their gradients differ.</p>
+<p>The relativistic instance exactly: for $\nu_t^{\prime}=\sqrt{\nu_\Phi^2+\nu_m^2}$ the gradient is $\vec\nu_\Phi/\nu_t^{\prime}$ with modulus $\nu_\Phi/\nu_t^{\prime}$, the shell at fixed $\kappa$ is a sphere of radius $\nu_\Phi=\sqrt{\kappa^2-\nu_m^2}$ and area $4\pi\nu_\Phi^2$, so the weight is $4\pi\nu_\Phi^2\frac{\kappa}{\nu_\Phi}=4\pi\nu_\Phi\kappa$ — a form with a threshold and no other structure: at $\kappa=\nu_m$ the momentum vanishes and the weight with it, and above the threshold it grows without bound. One factor is easy to miss: if the delta is written in the symbol instead of in the dispersion, the integral returns $1/(2\nu_t^{\prime})$ times the weight.</p>
+<h3 id="2-the-weight-checked">2. The weight checked</h3>
+<p>On a lattice the histogram is the definition, not an approximation to it, and the coarea formula is a claim about it: the measured bin counts and shell integrals agree with relative differences from $2.9\times10^{-3}$ down to $3.3\times10^{-4}$, the finest bin tried. The residual is the bin width and not the formula, degrading on either side of the best bin because a narrower bin counts fewer points and a wider one averages. The symmetry is a check the counting cannot fake: the symbol satisfies $\sigma(-\vec\nu_\Phi)=-\sigma(\vec\nu_\Phi)$, so the weight at $+E$ equals the weight at $-E$, and the measured counts are equal to every printed digit. The relativistic identity closes to six digits: a narrow Gaussian stand-in for the delta at $\nu_m=1$ gives $0.084960558$ against $0.084960395$ at $\kappa=1.5$ (relative difference $1.9\times10^{-6}$), $0.175493633$ against $0.175493438$ at $\kappa=2.0$ ($1.1\times10^{-6}$), and $0.429869578$ against $0.429869376$ at $\kappa=3.0$ ($4.7\times10^{-7}$) — the error falling as the shell moves from the threshold, which is the mark of a Gaussian standing in for a delta.</p>
+<h3 id="3-three-shapes-of-symbol-three-weights">3. Three shapes of symbol, three weights</h3>
+<p>The weight is a property of the gradient, so it classifies symbols by their gradients and not by their equations: a linear symbol has a constant gradient, which is the whole graphene result; a hyperbolic symbol has a gradient vanishing at the threshold, which is the whole massive result; a constant symbol has no gradient and the formula fails at the only place it is used.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>dispersion</th>
+<th>gradient</th>
+<th>level set</th>
+<th>weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v\nu_\Phi$, linear</td>
+<td>the constant $v$</td>
+<td>a sphere</td>
+<td>$\kappa^2/(2\pi^2v^3)$</td>
+</tr>
+<tr>
+<td>$\sqrt{\nu_\Phi^2+\nu_m^2}$, hyperbolic</td>
+<td>$\nu_\Phi/\nu_t^{\prime}$, zero at the threshold</td>
+<td>a sphere in $\vec\nu_\Phi$ at each $\kappa$</td>
+<td>$\nu_\Phi\kappa/(2\pi^2)$</td>
+</tr>
+<tr>
+<td>constant</td>
+<td>zero</td>
+<td>a surface of positive measure</td>
+<td>a delta on that surface</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the linear case the gradient has modulus $v$ everywhere, the shell is a sphere of area $4\pi\kappa^2/v^2$, so $\rho(\kappa)=4\pi\frac{\kappa^2}{v^2}\frac{1}{v}=\frac{4\pi\kappa^2}{v^3}$; measured against a numerical delta integral at $v=1,2,4$ and $\kappa=0.2,0.4$, the relative differences are $1.0\times10^{-4}$ and $2.5\times10^{-5}$. The third row is not a pathology: a flat band is a symbol with no gradient on a set, and the weight's divergence there is the exact statement that the set has positive measure.</p>
+<h3 id="4-where-the-weight-becomes-infinite">4. Where the weight becomes infinite</h3>
+<p>The formula fails where the gradient vanishes, and the failure is local: a regular point has a neighbourhood in which the shell is a graph, a critical point has none. A saddle gives a logarithmic divergence with coefficient exactly $1/(2\pi^2)$: on the square lattice with $\sigma=-2(\cos k_x+\cos k_y)$ the critical points are the four where both sines vanish, and the seven successive slopes against $\log E$ are $-0.050889$, $-0.050242$, $-0.050585$, $-0.050350$, $-0.051021$, $-0.050520$, $-0.050115$ against $-1/(2\pi^2)=-0.050661$ from the saddle's quadratic form. A periodic symbol must have critical points, and that is why the weight is a distribution on every lattice: a continuous function on a compact set attains a maximum and a minimum, and at each the gradient of the symbol vanishes.</p>
+<h3 id="5-the-reach-of-a-state-is-exponential-type">5. The reach of a state is exponential type</h3>
+<p>By Paley–Wiener, a state supported in a ball of radius $R$ has a transform of exponential type $R$, entire and obeying the bound, so $R=\lim_{b\to\infty}\frac{1}{b}\log|\mathcal{F}[\tilde F](ib)|$ — proved for $\mathbb{B}$-valued functions in the companion article. The limit is approached from below, and how far below is arithmetic: for the indicator of an interval of half-width $1$ the estimate at finite $b$ is exactly $1+b^{-1}\log[(1-e^{-2b})/b]$, which is $0.94522467$ at $b=80$ and $0.96828016$ at $b=160$; on a $C^\infty$ bump of the same radius it is $0.39795817$, $0.58025586$, $0.71150692$, $0.80287960$, $0.86541704$ at $b=10,20,40,80,160$ — the smoother the state, the further out the limit is pushed. Two things the maths articles do not carry: a front moves the type at exactly the speed of the front, since for $u(x,t)=f(x-t)$ with $f$ the indicator the transform acquires the factor $e^{i\theta}$ of a shift and no more; and the degree of the symbol decides whether that rate is finite at all, since for the heat equation the multiplier $e^{-\zeta^2t}$ at $\zeta=ib$ is $e^{b^2t}$ and the estimate grows like $bt$. A decay rate and a support radius are numbers read at the two ends of one axis, and the exclusivity is already a corollary: the retarded Green's function is supported on the cone and has no decay constant, the Euclidean one has the decay constant $\nu_m$ and infinite support.</p>
+<h3 id="6-the-cut-that-cannot-be-sharp-and-the-tail-it-forces">6. The cut that cannot be sharp, and the tail it forces</h3>
+<p>An exact projection is an indicator, in one line: for a multiplier $P$ with symbol $\chi$, $P^2=P$ if and only if $\chi^2=\chi$ pointwise if and only if $\chi\in\{0,1\}$ pointwise — idempotence is a pointwise condition on the symbol, so a projection selects a set. Measured, $\max|\chi^2-\chi|$ is exactly $0$ for the indicator of an interval and $0.250000$ for the Gaussian. The transform of an indicator is a sinc and a sinc has a $1/x$ tail: for the band $[-B,B]$, $K(x)=\frac{1}{2\pi}\int_{-B}^{B}e^{-i\zeta x}d\zeta=\frac{\sin(Bx)}{\pi x}$, whose envelope is exactly $1/(\pi x)$; measured at the six points where $\sin(Bx)=\pm1$ with $B=3$, the product $xK(x)$ is $0.31830989$ at each. The tail's order is the order of the symbol's first broken derivative — the same ladder as the weight: an indicator jumps, so its kernel decays as $1/x$; a tent has a broken slope, so its kernel decays as $1/x^2$. So resolution and range are conjugate and the trade is quantitative: a sharp band edge acts by convolution with a $1/(\pi x)$ kernel and its range is infinite, while a graded edge has finite range. On the lattice the obstruction disappears: every symbol is periodic, the band is closed by construction, and an idempotent multiplier is available with no tail.</p>
+<h3 id="7-the-three-are-one-statement-and-what-it-does-to-the-duality">7. The three are one statement, and what it does to the duality</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the set</th>
+<th>its indicator</th>
+<th>the transform</th>
+<th>the number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the shell $\nu_t^{\prime}=\kappa$</td>
+<td>$\delta(\nu_t^{\prime}(\vec\nu_\Phi)-\kappa)$</td>
+<td>the weight $1/\lvert\partial\nu_t^{\prime}/\partial\vec\nu_\Phi\rvert$</td>
+<td>a density of labels per unit energy</td>
+</tr>
+<tr>
+<td>a ball of radius $R$</td>
+<td>the indicator of the ball</td>
+<td>a function of exponential type $R$</td>
+<td>the reach of the state</td>
+</tr>
+<tr>
+<td>a band $[-B,B]$</td>
+<td>the multiplier's symbol</td>
+<td>$\sin(Bx)/(\pi x)$</td>
+<td>the range of the projection</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle row looks different and is not: a support is a set in position space, its indicator is a state, and the transform's growth at infinity is the set's radius, so the radius is read off the transform exactly as the weight is read off the gradient. In the duality, the wave arm is a level set and the particle arm a count, and the weight is the only place the two meet: a level set alone cannot be counted and a count alone has no set — the count is the level set plus the weight, a spectrum being a measure, and a measure a set and a density. The two defects and their repairs sit one sentence apart: a count built on the quaternion norm would count nothing because the norm vanishes on the state module, and a count built on a level set would count nothing because a set has no measure. Nothing is added to the duality — no form, no arm, no equation — only one property of the zero set the earlier articles located.</p>
+<p>Limits: the weight is a distribution and not always a function, unusable as a density at a critical point or a flat band; coarea needs a non-vanishing gradient, so the first result is a statement about regular points; the density counts labels, and that a label is a state is an identification imported from the quantum articles, not derived here; Paley–Wiener is stated in one variable and used on a four-dimensional transform, the type being the larger of the two sides; the reach is a property of a particular solution and not of the algebra; the sinc tail does not make measurement impossible, only forbids an exact projection with a finite range; and none of the ingredients — coarea, density of states, van Hove singularity, Paley–Wiener, the sinc kernel, the resolution–range trade — is claimed as new physics.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A set carries no measure, so the count of states on the mass shell needs a density, and that density is one over the gradient of the dispersion.</li>
+<li>The coarea formula gives that weight, with the relativistic case $4\pi\nu_\Phi\kappa$, and the lattice counts and Gaussian checks confirm it to $3.3\times10^{-4}$ and six digits.</li>
+<li>The weight classifies symbols by their gradients, diverges logarithmically at a saddle with coefficient $1/(2\pi^2)$, and is a distribution on every lattice.</li>
+<li>The same reading of a transform of an indicator gives the reach of a state as an exponential type, and forbids a sharp, local cut because an indicator's kernel has a $1/(\pi x)$ tail.</li>
+<li>The three — weight, reach, range — are one operation on three sets, and together they supply the density the earlier articles' level set lacked.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The count of states is the level set plus the weight, and the same transform-of-an-indicator reading gives the reach of a state and the impossibility of a sharp, local projection.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The open questions, the summary, the notation table, the further reading, and the middle rows of the measured histograms and slope tables.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the delta definition, the coarea box and the slab reading; the "two symbols, two weights" remark; the full relativistic computation and the $1/(2\nu_t^{\prime})$ factor; the lattice-as-definition statement, the $3.3\times10^{-4}$ best agreement and the residual explanation; the symmetry check; all three Gaussian comparisons with their relative differences; the three-shapes table, the linear computation and its measured differences, and the flat-band remark; the regular-versus-critical distinction; the saddle coefficient with all seven slopes and $-0.050661$; the compactness argument; the Paley–Wiener formula with $0.94522467$; the front and heat-equation statements; the decay-rate-versus-support exclusivity; the idempotence equivalence with both measured residuals; the sinc display, envelope and $0.31830989$; the derivative ladder and the resolution–range trade; the lattice escape; the three-set table and its middle-row explanation; the duality reading with the two defects; and every limit including the no-novelty disclaimer.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

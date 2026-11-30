@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Differentiable Field: One Primary Equation and the Linear Sector of the Biquaternion Universe (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Take the algebra and the derivative as the only input, and the demand that a function be differentiable forces its gradient to be null — — so the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-differentiable-field-one-primary-equation-and-the-linear-sector-of-the-biquaternion-universe-simplified"><strong>The Differentiable Field: One Primary Equation and the Linear Sector of the Biquaternion Universe (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Take the algebra and the derivative as the only input, and the demand that a function be differentiable forces its gradient to be null — $\left(\frac{\partial\Sigma}{\partial z_0}\right)^2-\left(\frac{\partial\Sigma}{\partial z_1}\right)^2-\left(\frac{\partial\Sigma}{\partial z_2}\right)^2-\left(\frac{\partial\Sigma}{\partial z_3}\right)^2=0$ — so the light cone, the celestial sphere, the shear-free congruence and the field equations all follow as consequences rather than postulates, at the price of no action principle, no superposition, and an imported $\frac{h}{2\pi}$.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}$ the biquaternion algebra; $\Sigma$ the generating function (the eikonal); $z_0,\vec z$ the trace and traceless parts; $\digamma_{\mathrm{frm}},\digamma_{\mathrm{scl}},\digamma_{\mathrm{cfm}}$ the frame, scale and conformal factors of the rescaled object; $\Xi$ the left semi-derivative carrying the field; $\zeta$ a spinor; $A$ the potential; $F=dA+[A,A]$ the field tensor; $N$ the quaternion norm and, separately, an integer winding number; $q$ the charge; $\natural$ the quaternion conjugation; $\sigma=z_1^2+z_2^2+z_3^2$; $T,\vec X$ the real combinations below.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-ways-to-use-the-algebra-and-only-one-of-them-is-a-derivation">1. Two ways to use the algebra, and only one of them is a derivation</h3>
+<p>Translation takes an equation of physics as given, writes it in $\mathbb{B}$ and reads what the algebra adds; derivation takes the algebra and a definition of the derivative as the only input, asks what a differentiable function must obey, and reads the equations of physics as consequences. The corpus has committed to translation — the arena is derived and the dynamics is imported: the interval, the Lorentz group, the cone and the state space follow from the algebra, while the Dirac and Maxwell equations are transcribed and $\frac{h}{2\pi}$ is imported, nowhere derived.</p>
+<p>The derivation route closes that gap from the differentiable side, and the two routes are not rivals: a translation is the dictionary in which a derived equation set can be compared with the known one.</p>
+<h3 id="2-the-primary-equation-and-the-fields-as-semi-derivatives">2. The primary equation, and the fields as semi-derivatives</h3>
+<p>A function is differentiable when its differential factorises, $dF=L\,dZ\,R$, with no inverse taken; in the matrix model $\mathbb{B}\cong M_2(\mathbb{C})$ this says the gradient is a zero divisor, and its scalar form is the null equation above, homogeneous of degree two in the gradient.</p>
+<p>What plays the role of the field is not $\Sigma$ but the multiplier: the condition splits as $d\digamma_{\mathrm{frm}}=\Xi\,dZ\,\zeta$ with $\Xi$ the left semi-derivative carrying the field and $\digamma_{\mathrm{frm}},\zeta$ two $SL(2,\mathbb{C})$ spinors. The direction of implication is reversed from the corpus's other articles: there the potential is introduced to compensate a symmetry varying from event to event and the coupling is the postulate; here the potential is what a differentiable function carries.</p>
+<p>The chain is short: a null gradient gives a direction field; a direction field gives a congruence of rays; the programme's form of the solution makes the congruence shear-free and geodesic; and such a null congruence is the principal direction of a null field.</p>
+<h3 id="3-three-objects-the-gradient-meets-necessarily-not-by-choice">3. Three objects the gradient meets — necessarily, not by choice</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Object</th>
+<th>In the corpus</th>
+<th>In the derivation route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zero-divisor cone</td>
+<td>the light cone, the pure-state locus, the zero set of the norm</td>
+<td>where every gradient lives</td>
+</tr>
+<tr>
+<td>Celestial sphere</td>
+<td>the sphere of null directions and the little-group phase</td>
+<td>the target of the gradient map</td>
+</tr>
+<tr>
+<td>Shear-free congruence</td>
+<td>the principal direction of a null field</td>
+<td>the ray system the solution generates</td>
+</tr>
+</tbody>
+</table></div>
+<p>The cone is both the light cone of the material sector and the locus of pure states of the informational sector, a pure state being a rank-one projector and a rank-one matrix having zero determinant. The sphere is the geometry of null directions with the little group's phase attached; the congruence is the Mariot–Robinson statement that the direction field of a null Maxwell solution is tangent to a geodesic shear-free congruence and conversely. What the derivation adds is that all three are met necessarily.</p>
+<h3 id="4-what-the-derivation-buys-status-scale-and-singularities">4. What the derivation buys: status, scale, and singularities</h3>
+<p>The gain is not a new equation but a new status for the old ones: Maxwell and Yang–Mills become identities, and the coupling becomes a theorem about the obstruction a differentiable function carries.</p>
+<p>The scale question is the one place with real physical content. The eikonal alone is scale covariant — its condition is homogeneous of degree two, so $N(\digamma_{\mathrm{scl}}g)=\digamma_{\mathrm{scl}}^2N(g)$ and any constant multiple survives. The field tensor is not: $F(\digamma_{\mathrm{scl}}A)=\digamma_{\mathrm{scl}}F(A)+(\digamma_{\mathrm{scl}}^2-\digamma_{\mathrm{scl}})[A,A]$, one term linear in the potential and one quadratic, so a solution of the self-duality relation $F=iF^*$ survives a rescaling only for $\digamma_{\mathrm{cfm}}=1$ — or for a commutator term itself (anti)self-dual in the same sense, which a generic potential does not have.</p>
+<p>That is where a fixed amplitude can come from, and it is not a quantum assumption: a linear theory cannot prefer an amplitude, because every multiple of a solution is a solution, while a theory whose field equations carry a quadratic term can. The step from a fixed amplitude to a discrete charge is the programme's further claim, not a corollary: its value is $q=N/4$ with $N$ an integer winding number.</p>
+<p>The singular locus of a solution is the branch set of the generating function, $d\Pi/dG=0$, and it is simultaneously the singularity of the semi-derivative, of the electromagnetic field and of the effective geometry — one locus, three readings.</p>
+<h3 id="5-what-it-costs">5. What it costs</h3>
+<p>No action principle: the generating system is over-determined, eight equations for six unknowns, and the over-determination denies it a variational principle of the usual kind, which is what canonical quantisation needs. The programme's own position is narrower — the primary system has no Lagrangian while the secondary fields associated with it do, since they are ordinary field equations once the congruence is given, so the action exists one storey down.</p>
+<p>No superposition: the eikonal is quadratic, so the sum of two solutions is not a solution — for two null gradients the norm of the sum is twice their polar form, which does not vanish; on 100 random pairs of complex null gradients normalised to $\sum_\imath|g_\imath|^2=1$ the smallest value of $|N(g_1+g_2)|$ was $0.063$ against a median of $0.96$, so the failure is generic and neither rare nor small. The cost is narrower than it sounds: every solution the programme constructs is harmonic, so the class sits inside the linear space of solutions of $\Box_\Phi\Sigma=0$ and the nonlinear condition is an algebraic selection within it — what fails is additivity of the class, not the existence of a linear ambient space. It is still the deepest cost, because the quantum sector rests on the linearity of the state space.</p>
+<p>The real slice is not natural: the programme's rule is invariance under $\mathrm{Aut}(\mathbb{B})\cong SO(3,\mathbb{C})$, and the Hermitian form is not invariant under it, so the restriction to the real slice is called artificial — this is the point at which the two routes cannot both have the primitive object.</p>
+<h3 id="6-the-fork-conjugation-first-or-product-first">6. The fork: conjugation first or product first</h3>
+<p>The corpus is built on $\natural$, the $\mathbb{C}$-linear involution: it cuts the algebra into material and informational sectors, gives the interval its signs, and makes the two slots of one product physically distinct. The derivation route is built on the product: its derivative is defined by multiplication alone, its invariants are the automorphism invariants, and a structure the product does not preserve is not a structure of the theory.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Conjugation first</th>
+<th>Product first, with the phase extension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primitive</td>
+<td>$\natural$, the split $\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$</td>
+<td>the product, its automorphisms and the complex three-vector</td>
+</tr>
+<tr>
+<td>The real slice</td>
+<td>the physical sector</td>
+<td>induced, and only the causal domain</td>
+</tr>
+<tr>
+<td>The Hermitian form</td>
+<td>the probability form</td>
+<td>outside the theory</td>
+</tr>
+<tr>
+<td>What a boost is</td>
+<td>a motion, not an automorphism</td>
+<td>an automorphism of the three-vector, not of the algebra</td>
+</tr>
+<tr>
+<td>The two sectors</td>
+<td>material and informational</td>
+<td>a coordinate artefact</td>
+</tr>
+<tr>
+<td>The arena</td>
+<td>Minkowski, assumed</td>
+<td>Minkowski-type, derived: $S^2=T^2-\lvert\vec X\rvert^2\ge0$</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>a coordinate of either sign</td>
+<td>$T=\vec z\cdot\vec z^*\ge0$, future only</td>
+</tr>
+<tr>
+<td>Extra invariant</td>
+<td>none</td>
+<td>the phase $\alpha$ of $\sigma$, a fibre coordinate</td>
+</tr>
+</tbody>
+</table></div>
+<p>The product-first route is not left without geometry: $\mathrm{Aut}(\mathbb{B})\cong SO(3,\mathbb{C})$ fixes the trace $z_0=\tfrac12(\upsilon+v)$ and rotates the traceless part as a complex three-vector, whose one invariant is $\sigma=z_1^2+z_2^2+z_3^2$, obeying the Lagrange identity $\sigma\sigma^*=T^2-|\vec X|^2$ with $T=\vec z\cdot\vec z^*$ and $\vec X=i[\vec z\times\vec z^*]$, both real — so a Minkowski-type interval is recovered as an identity rather than postulated, non-negative by construction and with future-only time.</p>
+<p>Neither column is refuted by the other and the article does not choose: both produce a Minkowski-type arena and they differ in whether that arena is assumed or derived.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Translation assumes the dynamics and explains its shape, derivation produces it from the derivative alone, and the corpus has so far translated — deriving the arena and importing the dynamics.</li>
+<li>The one primary input is that a differentiable function's gradient is a zero divisor, hence null, hence a direction field whose rays form a shear-free geodesic congruence.</li>
+<li>The gradient therefore meets the zero-divisor cone, the celestial sphere and the shear-free congruence necessarily, and Maxwell and Yang–Mills become identities rather than postulates.</li>
+<li>The derivation buys a fixed amplitude through the field tensor's mixed scaling $F(\digamma A)=\digamma F(A)+(\digamma^2-\digamma)[A,A]$ and singular loci that carry particle data, but costs an action principle, superposition — the smallest $|N(g_1+g_2)|$ being $0.063$ against a median of $0.96$ on 100 normalised pairs — and a natural real slice.</li>
+<li>The fork is between primitive conjugation and primitive product, both of which yield a Minkowski-type arena, one assumed and one derived as $\sigma\sigma^*=T^2-|\vec X|^2$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Demanding only that a function be differentiable forces a null gradient, and from that single condition the light cone, the null-direction sphere, the shear-free ray congruence and the field equations follow — at the price of over-determination, lost superposition and an unnaturally imposed real slice.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's quotation of the framework's own test question, the full input ledger table with its eight rows and owners, the derivation of the eikonal's inversion of the WKB relation, the details of the semi-derivative split, the discussion of the celestial-sphere phase, the programme's arena construction in full, the "where the two agree" section, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the translation-versus-derivation distinction and the derived-arena/imported-dynamics ledger in one line; the function-factorisation condition and its matrix reading; the semi-derivative and the reversed implication; the short chain from null gradient to principal direction; the three-object table; the cone's double role; the Mariot–Robinson statement; the identity-status gain; the scale-covariance contrast with the field tensor's mixed scaling and the $\digamma_{\mathrm{cfm}}=1$ condition; the fixed-amplitude argument and $q=N/4$; the singular locus; the $8$-for-$6$ over-determination; the one-storey-down Lagrangian remark; the superposition failure with both the $0.063$ and the $0.96$ median; the harmonic ambient space; the real-slice objection; the two-column fork table; the $SO(3,\mathbb{C})$, $\sigma$ and Lagrange identity construction; and the refusal to choose.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

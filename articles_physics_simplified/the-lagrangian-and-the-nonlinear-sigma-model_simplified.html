@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Nonlinear Sigma Model (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The nonlinear sigma model has an action whose Euler–Lagrange condition is exactly the conservation of its Maurer–Cartan current, so the equation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-nonlinear-sigma-model-simplified"><strong>The Lagrangian and the Nonlinear Sigma Model (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-nonlinear-sigma-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The nonlinear sigma model has an action whose Euler–Lagrange condition is exactly the conservation of its Maurer–Cartan current, so the equation and the conservation law are the same statement — and the model's only content is a derivative expansion whose successive terms are suppressed by the decay constant $f=f_\pi$:</p>
+<p>$$
+S[\tilde{U}]=-\frac{f^2}{2}\int d^4r\;\mathrm{Sc}\bigl(\bar{j}_{\imath}j_{\imath}\bigr),\qquad j_{\imath}=\tilde{U}^{\natural}\frac{\partial\tilde{U}}{\partial R_{\imath}},\qquad \frac{\partial\bar{j}_{\imath}}{\partial R_{\imath}}=0\iff\frac{\partial}{\partial R_{\imath}}\Bigl(\tilde{U}^{\natural}\frac{\partial\tilde{U}}{\partial R_{\imath}}\Bigr)=0,
+$$</p>
+<p>with $\tilde{U}$ the group-valued chiral field, $j_{\imath}$ the current, $\mathrm{Sc}(\cdot)$ the scalar part of a biquaternion and $R_{\imath}$ the corpus's four coordinates.</p>
+<p>It is the unique term with two derivatives invariant under $\tilde{U}\mapsto g_L\tilde{U}g_R^{*}$, and $f^2$ is the only free number in it. What is not new: the model, its target, its current and its power counting are standard and the physics is imported whole — what the algebra supplies is the carrier, the target being a submanifold of $\mathbb{H}$, the metric the biquaternion norm, and the current an algebra-valued one-form whose flatness is a commutator identity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-variation-returns-the-conservation-law">1. The variation returns the conservation law</h3>
+<p>Write $\delta\tilde{U}=\tilde{U}\tilde{\alpha}$ with $\tilde{\alpha}\in\mathfrak{su}(2)$ vanishing at the boundary; the constraint $\tilde{U}\tilde{U}^{\natural}=e_t$ forces $\tilde{\alpha}$ anti-Hermitian, so the variation runs over three directions and not four, and $\delta j_{\imath}=\frac{\partial\tilde{\alpha}}{\partial R_{\imath}}+[j_{\imath},\tilde{\alpha}]$, the covariant derivative of $\tilde{\alpha}$ with $j_{\imath}$ as connection.</p>
+<p>Substituting and integrating by parts gives $\delta S=f^2\int d^4r\,\mathrm{Sc}\bigl(\tilde{\alpha}\frac{\partial\bar{j}_{\imath}}{\partial R_{\imath}}\bigr)$: the commutator term drops because $\mathrm{Sc}(\bar{j}_{\imath}[j_{\imath},\tilde{\alpha}])$ is the trace of a commutator, and the boundary term drops because $\tilde{\alpha}$ vanishes there — so the bracket vanishes for every $\tilde{\alpha}$ in the three-dimensional variation space, which is the parent's equation.</p>
+<p>That coincidence is not an accident of this model: it is what flatness buys, because a flat connection's divergence is the equation of motion of its own norm. In components the equation reads $\partial_{\imath}j_{\imath}=0$ with the corpus's sign rule, so the time component is conserved with a plus sign and each spatial one with a minus sign, a static configuration obeying $\sum_j\partial_jj_j=0$ and a spatially constant one $\partial_tj_t=0$.</p>
+<h3 id="2-the-constraint-is-the-model">2. The constraint is the model</h3>
+<p>The constraint $\tilde{U}\tilde{U}^{\natural}=e_t$ removes one of four components: the field lives on a three-dimensional surface inside a four-dimensional algebra, so the variation runs over three directions and the four equations a free variation would give reduce to three independent ones, the fourth being the constraint differentiated along the orbit.</p>
+<p>Differentiating the constraint gives $\partial_{\imath}\tilde{U}\tilde{U}^{\natural}+\tilde{U}\partial_{\imath}\tilde{U}^{\natural}=0$, hence $\partial_{\imath}\tilde{U}^{\natural}=-\tilde{U}^{\natural}\partial_{\imath}\tilde{U}\tilde{U}^{\natural}$ and $j_{\imath}^{\natural}=-j_{\imath}$ automatically. Four components of $\mathbb{H}$ minus one constraint gives three fields, and three is the dimension of $\mathrm{SU}(2)$: the degree-of-freedom count, the target's dimension and the number of Goldstone bosons of the broken chiral group are the same number read three ways, which is the content of Goldstone's theorem here.</p>
+<p>And the nonlinearity is the constraint, not an interaction added by hand: a linear sigma model would carry four fields and a Mexican-hat potential, and the nonlinear model is what remains when the radial field is removed — the two descriptions agree below the radial mass and differ above it, which is why the sigma model is an effective theory and the linear mode is not.</p>
+<h3 id="3-one-term-now-a-series-later">3. One term now, a series later</h3>
+<p>Every invariant of the target built from derivatives has even degree, so</p>
+<p>$$
+\mathcal{L}=\mathcal{L}_2+\mathcal{L}_4+\mathcal{L}_6+\cdots,\qquad \mathcal{L}_{2n}\sim\frac{f^2}{\Lambda^{2n-2}}\,\partial^{2n},
+$$</p>
+<p>with $\Lambda$ the mass of the sector integrated out; in four spacetime dimensions a term with $2n\ge4$ derivatives has dimension greater than four and is non-renormalizable in the power-counting sense, so the series is an expansion in $p/\Lambda$ and not a definition — which is why the model is predictive below $4\pi f$ and silent above it.</p>
+<p>That is a consequence of the action and not an assumption: a renormalizable action in four dimensions needs terms of dimension at most four, and the target admits no dimension-two or dimension-zero invariant except a constant, so the only action the target permits is non-renormalizable and the model's status as an effective theory follows from the geometry.</p>
+<h3 id="4-two-chiral-currents-one-broken">4. Two chiral currents, one broken</h3>
+<p>Invariance under $\tilde{U}\mapsto g_L\tilde{U}g_R^{*}$ with constant $g_L,g_R$ gives a left and a right current, $j^{(L)}_{\imath}=\frac{\partial\tilde{U}}{\partial R_{\imath}}\tilde{U}^{\natural}$ and $j^{(R)}_{\imath}=\tilde{U}^{\natural}\frac{\partial\tilde{U}}{\partial R_{\imath}}$ — the second being the $j_{\imath}$ of the action — and both are conserved on shell, their sum and difference being the vector and axial currents.</p>
+<p>The vector current is the unbroken one: the diagonal $g_L=g_R=g_V$ leaves the vacuum invariant and gives a conserved current with no Goldstone boson, while the axial combination is the one whose conservation fails in the presence of a mass and whose would-be Goldstone is the $\vec{\pi}$ itself — the distinction being a statement about which symmetry is realised linearly.</p>
+<p>Translation invariance gives $T_{\imath\jmath}=f^2\mathrm{Sc}(\bar{j}_{\imath}j_{\jmath})-g_{\imath\jmath}\mathcal{L}$, whose trace in four dimensions vanishes for the two-derivative action, which is the statement that the classical sigma model is conformally invariant — a mass term or a four-derivative term would break it. And no current carries a central phase, because the carrier has none: there is no $\mathrm{U}(1)$ current to compare with the Dirac one, and the model's currents are all chiral.</p>
+<h3 id="5-what-the-action-adds-and-what-it-relabels">5. What the action adds and what it relabels</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>current conservation</td>
+<td>given a variational origin — flatness is why the equation and the conservation law coincide</td>
+</tr>
+<tr>
+<td>the coefficient $f^2$</td>
+<td>explained — it multiplies an action that does not depend on $f$, visible only when the action is written</td>
+</tr>
+<tr>
+<td>the constraint</td>
+<td>given a single place to enter — the restricted variation, from which the degree-of-freedom count follows</td>
+</tr>
+<tr>
+<td>the word "nonlinear"</td>
+<td>relabelled — it is the constraint, not a nonlinearity added to a linear theory</td>
+</tr>
+<tr>
+<td>the derivative expansion</td>
+<td>relabelled — it is the complete list of terms the target admits, ordered by dimension</td>
+</tr>
+<tr>
+<td>the decay constant</td>
+<td>relabelled — it is not a coupling but the coefficient of the only term, and it cancels from the classical equation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The distinction that matters: the action is local in content and integral in form — the integrand is a function of the field and its first derivative at a point, the equation a differential identity at each point — and what the integral adds is the selection principle, the constraint on the variation, which is what makes the difference between a current that happens to be conserved and one that is conserved because the functional is stationary.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The sigma model's action, built from the Maurer–Cartan current with the single coefficient $f^2$, has current conservation as its Euler–Lagrange condition.</li>
+<li>That equation and that conservation law coincide because the current is flat, and the commutator term in the variation vanishes as a trace.</li>
+<li>The unit-norm constraint removes one of four components, leaving three fields — the dimension of $\mathrm{SU}(2)$ and the number of Goldstone bosons — and that constraint is the model's nonlinearity.</li>
+<li>The action can only be the first term of a derivative expansion, $\mathcal{L}_{2n}\sim f^2\partial^{2n}/\Lambda^{2n-2}$, because the target admits no lower-dimension invariant, so the model is predictive below $4\pi f$ only.</li>
+<li>Its two chiral currents split into a conserved vector and a broken axial one, its stress tensor is traceless at two derivatives, and $f$ is a coefficient that cancels from the equation rather than a coupling.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The nonlinear sigma model is the unique two-derivative action on a group-valued field, whose stationarity is current conservation by flatness, whose nonlinearity is the unit-norm constraint, and whose only content is a derivative expansion valid below $4\pi f$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's framing of the parent article, the conventions section, the element-form derivation of the field and its expansion, the spatial-component checks, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim with the action, the current and the equivalence; the uniqueness and the single free coefficient; the imported-physics caveat with the algebra's three contributions; the full variation with the anti-Hermitian parameter, the commutator dropping and the boundary term; the flatness explanation; the component form with the sign rule; the constraint's component count and $\mathrm{SU}(2)$ dimension; $j^{\natural}=-j$; the linear-versus-nonlinear comparison; the derivative series with $f^2/\Lambda^{2n-2}$ and $4\pi f$; the renormalizability argument from geometry; both chiral currents with the vector/axial split and the $\vec{\pi}$; the traceless stress tensor and the absent central phase; and the adds/relabels table with the local-versus-integral closing distinction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

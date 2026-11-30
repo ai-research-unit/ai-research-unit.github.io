@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gibbs Path Is Not a Group Orbit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Gibbs family over is a diameter of the Bloch ball, and although the congruence group acts on it transitively — a boost along its axis…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gibbs-path-is-not-a-group-orbit-simplified"><strong>The Gibbs Path Is Not a Group Orbit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gibbs-path-is-not-a-group-orbit.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Gibbs family over $\beta$ is a diameter of the Bloch ball, and although the congruence group acts on it transitively — a boost along its axis translating $\beta$ exactly by $\theta/\lvert\vec h_{\Psi}\rvert$ — no group element that changes the temperature is affine, hence none that changes it is a channel, and the channel that does change it is affine but not a group element; each category supplies exactly one half of what a thermal change needs, so the thermal path is not an orbit in the category where orbits mean something.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-path-is-a-geodesic-of-both-metrics-and-the-two-rulers-disagree-at-the-boundary">1. The path is a geodesic of both metrics, and the two rulers disagree at the boundary</h3>
+<p>The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, the Gibbs state $\vec s_{\Psi}(\beta)=-\tanh(\beta\lvert\vec h_{\Psi}\rvert)\vec u_{\Psi}$, the radius $r=\lvert\vec s_{\Psi}\rvert=\tanh(\beta\lvert\vec h_{\Psi}\rvert)$, the linear entropy $N=\tfrac14(1-r^{2})=\tfrac14\operatorname{sech}^{2}(\beta\lvert\vec h_{\Psi}\rvert)$; the projected map $\mathrm{Rp}_{\tilde U}$ is the congruence followed by normalisation by $2\,\mathrm{Sc}$ (twice the scalar part).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\beta$</th>
+<th>$r$</th>
+<th>$N$</th>
+<th>$S_{\mathrm{vN}}$</th>
+<th>$d_{K}$ from the centre</th>
+<th>$d_{B}$ from the centre</th>
+<th>Bures density</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.0$</td>
+<td>$0.000000000$</td>
+<td>$0.250000000$</td>
+<td>$1.000000000$</td>
+<td>$0.000000000$</td>
+<td>$0.000000000$</td>
+<td>$0.850000000$</td>
+</tr>
+<tr>
+<td>$0.2$</td>
+<td>$0.327477395$</td>
+<td>$0.223189639$</td>
+<td>$0.921196015$</td>
+<td>$0.340000000$</td>
+<td>$0.166816257$</td>
+<td>$0.803130162$</td>
+</tr>
+<tr>
+<td>$0.5$</td>
+<td>$0.691069470$</td>
+<td>$0.130605747$</td>
+<td>$0.620902735$</td>
+<td>$0.850000000$</td>
+<td>$0.381483826$</td>
+<td>$0.614370091$</td>
+</tr>
+<tr>
+<td>$1.0$</td>
+<td>$0.935409071$</td>
+<td>$0.031252468$</td>
+<td>$0.205775994$</td>
+<td>$1.700000000$</td>
+<td>$0.604707140$</td>
+<td>$0.300532247$</td>
+</tr>
+<tr>
+<td>$2.0$</td>
+<td>$0.997774928$</td>
+<td>$0.001111298$</td>
+<td>$0.012520285$</td>
+<td>$3.400000000$</td>
+<td>$0.752037275$</td>
+<td>$0.056671440$</td>
+</tr>
+<tr>
+<td>$4.0$</td>
+<td>$0.999997519$</td>
+<td>$0.000001240$</td>
+<td>$0.000026129$</td>
+<td>$6.800000000$</td>
+<td>$0.784284389$</td>
+<td>$0.001893415$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read the two distance columns against each other: the Klein distance grows without bound and is exactly the thermal parameter times the Hamiltonian; the Bures distance converges — at $\beta=4$ it is already $0.784284$, and the limit is $\pi/4=0.785398$. The same path, one ruler saying the end is infinitely far and the other a quarter of a radian away.</p>
+<p>$$
+d_{K}\bigl(\vec s(\beta_1),\vec s(\beta_2)\bigr)=\lvert\vec h_{\Psi}\rvert\,\lvert\beta_2-\beta_1\rvert ,
+$$</p>
+<p>exactly, with no case split, because $z=-\tanh(\beta\lvert\vec h_{\Psi}\rvert)$ and $\operatorname{artanh}z=-\beta\lvert\vec h_{\Psi}\rvert$ for both signs: from $\beta=0.2$ to $0.9$ it is $1.190000000$ against $1.190000000$, and across the centre from $-1$ to $2.5$ both give $5.950000000$. The Bures distance is bounded and also exact:</p>
+<p>$$
+d_{B}\bigl(\vec s(\beta_1),\vec s(\beta_2)\bigr)=\tfrac12\bigl\lvert\arcsin(\tanh\beta_2\lvert\vec h_{\Psi}\rvert)-\arcsin(\tanh\beta_1\lvert\vec h_{\Psi}\rvert)\bigr\rvert ,
+$$</p>
+<p>the path geodesic here too: from $\beta=-1$ to $2.5$ the direct distance $1.375842036883$ equals the route through any of six intermediate points to $2.2\times10^{-16}$, and the ends $\beta=\mp40$ are at $1.570796326795=\pi/2$, so the family is a geodesic of length $\pi/2$, the half-family $\pi/4$.</p>
+<p>The difference is the density of arc length:</p>
+<p>$$
+\frac{d d_{K}}{d\beta}=\lvert\vec h_{\Psi}\rvert,\qquad \frac{d d_{B}}{d\beta}=\tfrac12\lvert\vec h_{\Psi}\rvert\operatorname{sech}\bigl(\beta\lvert\vec h_{\Psi}\rvert\bigr).
+$$</p>
+<p>The first is constant; the second decays like $e^{-\beta\lvert\vec h_{\Psi}\rvert}$ and integrates over the half-line to $\tfrac12\arcsin1=\pi/4$. This is the third law in one line: a ruler of constant density puts the pure boundary at infinity, one of integrable density at a finite distance no finite parameter reaches — the boundary is unreachable because the parameter must be infinite, not because the distance is infinite; the distance is $\pi/4$.</p>
+<p>The sign of $\beta$ is not a distance: the radius is even in $\beta$, both metrics are functions of the radius, so neither can tell cooling from heating; $\beta$ and $-\beta$ are antipodal points of equal radius, $d_{B}(\beta,-\beta)=0.878632$ at $\beta=0.6$ (the distance across the centre), and the Klein distance between them is $2\lvert\beta\rvert\lvert\vec h_{\Psi}\rvert$. The arrow is in the parameter and in the channel that drives it, not in the geometry.</p>
+<h3 id="2-the-group-does-act-genuinely-and-transitively-and-that-is-worthless">2. The group does act, genuinely and transitively — and that is worthless</h3>
+<p>$$
+\lVert\mathrm{Rp}_{\tilde U_2}\mathrm{Rp}_{\tilde U_1}(\vec s)-\mathrm{Rp}_{\tilde U_2\tilde U_1}(\vec s)\rVert=4.3\times10^{-16}\ \text{(boosts)},\qquad 1.0\times10^{-16}\ \text{(rotations)},
+$$</p>
+<p>normalisation being a quotient by a positive scalar, so a quotient of a linear action is a well-defined action. The action is transitive: from $-\tfrac12\vec e_z$ the projected boosts reach radii from $0.100949$ to $0.997636$ on four hundred random draws, and rotations rotate the directions continuously, so every interior state is in the orbit of every other. A transitive action has one orbit, the whole ball, so the word cannot distinguish the thermal path from any other curve — being an orbit is not a property a curve can fail to have.</p>
+<p>What the group does on the axis is exact: for a boost of rapidity $\theta$ along $\vec u_{\Psi}$,</p>
+<p>$$
+\beta'=\beta-\frac{\theta}{\lvert\vec h_{\Psi}\rvert},
+$$</p>
+<p>verified to $4.6\times10^{-16}$ on two hundred random pairs, i.e. $r'=\tanh(\theta-\operatorname{artanh}r)$. The translation passes through both ends: at $\beta=0.5$, $\theta=0.85=\beta\lvert\vec h_{\Psi}\rvert$ lands on the centre (infinite temperature), and $\theta=0.935$ gives $\beta'=-0.05$ with inverted populations. That is why the group looks like a thermal machine and is not one — no congruence that is not a rotation preserves $2\,\mathrm{Sc}$ on the whole slice, so the translation moves mixtures as no physical process could.</p>
+<p>The orbit picture supplies only the negative result: if the thermal path were an orbit of a group of <em>channels</em>, a temperature change would be reversible, entropy conserved, and the second law would have nothing to say; the orbit picture is available only because the group is larger than the channel group, and the excess is exactly the part that moves the radius.</p>
+<h3 id="3-the-affine-test-affine-exactly-on-the-rotations">3. The affine test: affine exactly on the rotations</h3>
+<p>A map on the ball is affine when it preserves mixtures, and the congruence passes exactly when it is a rotation. Over two hundred random mixtures the deviation</p>
+<p>$$
+\bigl\lVert \mathrm{Rp}_{\tilde U}\bigl(\digamma_{\mathrm{mix}}\vec a+(1-\digamma_{\mathrm{mix}})\vec b\bigr)-\bigl(\digamma_{\mathrm{mix}}\,\mathrm{Rp}_{\tilde U}\vec a+(1-\digamma_{\mathrm{mix}})\mathrm{Rp}_{\tilde U}\vec b\bigr)\bigr\rVert
+$$</p>
+<p>is $3.0\times10^{-16}$ for a $40^\circ$ rotation and $2.9\times10^{-16}$ for $120^\circ$; for a boost it is $0.101822$ at rapidity $0.3$, $0.141042$ at $1$ and $0.070345$ at $2$.</p>
+<p>The proof is the scalar part: the congruence is linear and normalisation divides by $2\,\mathrm{Sc}$, so the map is affine exactly when the divisor is one on the whole slice; under the congruence $2\,\mathrm{Sc}$ becomes $\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$ ($s_{\parallel}$ the component along the axis), constant in $\vec s$ only when $\sinh\theta_{\mathrm{rpd}}=0$. The consequence is a prohibition: an affine group element is a rotation, a rotation preserves the radius, the radius is $\tanh(\beta\lvert\vec h_{\Psi}\rvert)$ — no group element that is a channel changes a temperature. A thermal operation must move the radius and preserve mixtures, and the maps satisfying both are the affine contractions of the ball toward a fixed point, which are not congruences.</p>
+<h3 id="4-the-semigroup-that-does-the-work-and-its-fixed-point">4. The semigroup that does the work, and its fixed point</h3>
+<p>The simplest channel is the mixture with the identity, with exact biquaternion form for $\digamma_{\mathrm{mix}}\in[0,1]$:</p>
+<p>$$
+\mathcal E_{\imath}(\tilde Q)=(1-\digamma_{\mathrm{mix}})\tilde Q+\digamma_{\mathrm{mix}}\,\mathrm{Sc}(\tilde Q)\,e_t ,
+$$</p>
+<p>i.e. $\vec s\mapsto(1-\digamma_{\mathrm{mix}})\vec s$ on the slice — affine by construction, preserving $2\,\mathrm{Sc}$, fixing the centre. Its semigroup law is exact: the parameters compose as $(1-\digamma_{\mathrm{mix},1})(1-\digamma_{\mathrm{mix},2})=1-(\digamma_{\mathrm{mix},1}+\digamma_{\mathrm{mix},2}-\digamma_{\mathrm{mix},1}\digamma_{\mathrm{mix},2})$ with numerical check returning $0.0$, an algebraic identity.</p>
+<p>Its effect on the thermal parameter is a contraction, not a translation:</p>
+<p>$$
+\tanh\bigl(\beta'\lvert\vec h_{\Psi}\rvert\bigr)=(1-\digamma_{\mathrm{mix}})\tanh\bigl(\beta\lvert\vec h_{\Psi}\rvert\bigr),
+$$</p>
+<p>so $\beta'$ is defined for every $\beta$ and $\digamma_{\mathrm{mix}}$ and is closer to zero; for $\lvert\vec h_{\Psi}\rvert=1.7$, $\beta=1.2$, $\digamma_{\mathrm{mix}}=0.5$ gives $\beta'=0.310222$ ($\tanh(1.2\cdot1.7)=0.966747$ becoming $0.483374$), and $\digamma_{\mathrm{mix}}=0.8$ gives $0.115185$ from $0.193349$. It never crosses the centre and has the centre as limit. The group translates and the channel contracts; only the second is a physical operation on a state an observer holds.</p>
+<p>The generator is not a derivation: differentiating at $\digamma_{\mathrm{mix}}=0$ with rate $\gamma$,</p>
+<p>$$
+\frac{d\vec s}{dt}=-\gamma\,\vec s ,
+$$</p>
+<p>residual $1.8\times10^{-11}$ at $\Delta t=10^{-6}$; in the algebra $\dot{\tilde Q}=-\gamma(\tilde Q-\mathrm{Sc}(\tilde Q)e_t)$. A commutator generator would leave the radius constant and the purity $\tfrac12(1+r^{2})$ conserved (a rotation of $0.9$ rad changes the radius by $0.0$); the thermal generator gives</p>
+<p>$$
+\frac{d}{dt}\tfrac12(1+r^{2})=-2\gamma\bigl(P-\tfrac12\bigr),
+$$</p>
+<p>measured $-0.379999810$ against $-0.380000000$ at $\gamma=1$, $r^{2}=0.38$. The purity decreases, so the flow is toward infinite temperature: the depolarising channel is a heating channel with the centre as fixed point.</p>
+<p>Which state a channel fixes is the channel's property: the depolarising member fixes the centre; a damping member</p>
+<p>$$
+\vec s\mapsto\sqrt{1-p}\,\vec s_{\perp}+(1-p)s_{\parallel}\vec e_z+p\,\vec e_z
+$$</p>
+<p>fixes the pole $+\vec e_z$, the ground state of the Hamiltonian along $-\vec e_z$, affine to $1.1\times10^{-16}$; a prescribed fixed point $\vec s_{*}=-r_{*}\vec e_z$ gives</p>
+<p>$$
+\vec s\mapsto\sqrt{1-p}\,\vec s_{\perp}+\bigl((1-p)s_{\parallel}-p\,r_{*}\bigr)\vec e_z ,
+$$</p>
+<p>returning $-r_{*}\vec e_z$ for every $p$, verified at $r_{*}=0.3$ and $0.7$ (complete positivity narrows admissible $p$; the fixed point does not depend on the choice). A thermodynamics of states needs two data: the family, which is geometry, and the fixed point, which is the bath.</p>
+<h3 id="5-the-two-categories-side-by-side-and-the-transversal">5. The two categories side by side, and the transversal</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>the congruence group</th>
+<th>the channels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2\,\mathrm{Sc}$</td>
+<td>moved by a boost</td>
+<td>preserved</td>
+</tr>
+<tr>
+<td>the map on the ball</td>
+<td>projective, non-affine</td>
+<td>affine</td>
+</tr>
+<tr>
+<td>the affine members</td>
+<td>the rotations, exactly</td>
+<td>all</td>
+</tr>
+<tr>
+<td>the orbit of a state</td>
+<td>the whole ball</td>
+<td>the sphere of constant radius</td>
+</tr>
+<tr>
+<td>the action on $\beta$</td>
+<td>a translation, $\beta-\theta/\lvert\vec h_{\Psi}\rvert$</td>
+<td>a contraction toward the fixed point</td>
+</tr>
+<tr>
+<td>the purity</td>
+<td>constant, on any orbit</td>
+<td>monotone</td>
+</tr>
+<tr>
+<td>what it can do to a temperature</td>
+<td>change it, not as an operation</td>
+<td>change it, as an operation</td>
+</tr>
+<tr>
+<td>the fixed point</td>
+<td>none</td>
+<td>the state of the bath</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each column is complete on one axis and empty on the other: the group has the exact action and no physical operation, the channels the operation and no group parameter. The unitary orbits are the spheres of constant radius, and the thermal path is a diameter, meeting each sphere in a pair of antipodal points — once per value of $\lvert\beta\rvert$. The path is therefore a transversal to the orbit foliation of the reversible group, and the Klein metric makes it a geodesic meeting every orbit orthogonally. That is the precise sense in which it is not an orbit: a reversible operation stays on a sphere, and a thermal change is a motion between spheres.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not say the boost is unphysical: as a change of frame it is exact and useful; it is not an operation an observer performs on a system.</li>
+<li>It does not give a master equation: $\dot{\vec s}=-\gamma\vec s$ is the simplest exactly solvable member; deriving a bath's $\gamma$ and fixed point is outside the article.</li>
+<li>It does not claim the thermal family is unique: any one-parameter family with a fixed axis has the same geometry; the claim is about the temperature and the two categories.</li>
+<li>It does not prove no other group element acts affinely: it proves the equivalence with $2\,\mathrm{Sc}$ and quotes the computation of $\cosh\theta_{\mathrm{rpd}}+s_{\parallel}\sinh\theta_{\mathrm{rpd}}$ — the equivalence is the proof.</li>
+<li>It does not identify the translation with the relativistic $T/\gamma$: that is read from the period of the thermal element along imaginary time, while the translation is a property of the projected congruence of one state, with no period entering.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Gibbs family is a diameter, a geodesic of both metrics, with Klein distance $\beta\lvert\vec h_{\Psi}\rvert$ and Bures distance $\tfrac12\arcsin(\tanh\beta\lvert\vec h_{\Psi}\rvert)$, both exact.</li>
+<li>The arc-length densities are $\lvert\vec h_{\Psi}\rvert$ and $\tfrac12\lvert\vec h_{\Psi}\rvert\operatorname{sech}(\beta\lvert\vec h_{\Psi}\rvert)$, putting the boundary at infinity for one ruler and at $\pi/4$ for the other — the third law.</li>
+<li>The congruence group acts genuinely (composition to $4.3\times10^{-16}$) and transitively (radii $0.100949$ to $0.997636$), and translates $\beta$ exactly to $4.6\times10^{-16}$, so orbit language says nothing.</li>
+<li>No group element changing the temperature is affine — non-affinity $0.101822$ at rapidity $0.3$, $0.141042$ at $1$, $0.070345$ at $2$, against $3.0\times10^{-16}$ for a rotation — hence none is a channel.</li>
+<li>The channel is the mixture with the identity, contracting $\tanh\beta\lvert\vec h_{\Psi}\rvert$, lowering the purity at $-2\gamma(P-\tfrac12)$ ($-0.379999810$ measured), with the fixed point set by the bath.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Gibbs path is a diameter that the congruence group translates exactly but only non-affinely, while the affine maps that could be channels only contract toward a fixed point — so no single category both changes the temperature and respects mixtures, and the path is the transversal to the reversible orbits rather than one of them.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's numbered findings and notation, the objection section in full, the "what an affine map would have to do" paragraph, and the summary, notation table and further reading.</li>
+</ul>
+<p>Kept: the six-row table with both distance columns; both distance formulas and the density pair with the $\pi/4$ integral; the sign of $\beta$; the composition bounds and transitivity range; the translation law with its two ends; the affine test with the scalar-part proof and three non-affinity values; the channel with semigroup law, contraction values, generator, purity rate and three fixed points; and the eight-row two-category table.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

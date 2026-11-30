@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Self-Interactions: Two Triple Vertices and Four Quartic Vertices Inside Four Field Strengths (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The four field strengths contain six interaction structures in the electroweak sector — two triple vertices and four quartic — and the gluon field…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices-inside-four-field-strengths-simplified"><strong>The Gauge Self-Interactions: Two Triple Vertices and Four Quartic Vertices Inside Four Field Strengths (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The four field strengths contain six interaction structures in the electroweak sector — two triple vertices and four quartic — and the gluon field strength contains the colour analogues of two of them, and no new constant appears: every coefficient is a product of couplings the quadratic pieces already carry.</p>
+<p>$$
+\{3g,4g\}\subset-\tfrac14GG,\qquad\{\gamma WW,\ ZWW,\ W^4,\ WWAA,\ WWZZ,\ WWAZ\}\subset-\tfrac12W_+W_-.
+$$</p>
+<p>Eight and not six because the gluon piece contributes the three-gluon and four-gluon vertices, the colour analogues of the first two; the census separates the six electroweak structures, which is why the piece count is forty-seven and the vertex count fifty-three. All eight are standard, and what the article adds is that the eight are one family with one tensor structure per pair of leg types.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gluon-pair-one-number-squared-and-one-number">1. The gluon pair: one number squared and one number</h3>
+<p>$$
+\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-g_sf_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+$$</p>
+<p>with all momenta incoming, $g_s$ the strong coupling and $f_{abc}$ the structure constants; the colour factor is the structure constant and nothing else, and the Lorentz structure is antisymmetric under exchange of two legs, as the colour factor is.</p>
+<p>$$
+\Gamma_{abcd,\mu\nu\rho\sigma}=-i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].
+$$</p>
+<p>The two coefficients are one number squared and one number: the four-gluon vertex is the square of the three-gluon vertex's colour factor because both come from the same commutator term. A theory with a three-gluon vertex of strength $\kappa g_s$ would have a four-gluon vertex of strength $\kappa^2g_s^2$, and the equality is the statement that the curvature is the commutator of one covariant derivative and not an independent object.</p>
+<h3 id="2-the-electroweak-triples-one-tensor-structure-two-coefficients-one-ratio">2. The electroweak triples: one tensor structure, two coefficients, one ratio</h3>
+<p>$$
+\Gamma_{\gamma WW,\mu\nu\rho}=ie\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+$$</p>
+<p>and the $Z$ rule is the same with $e$ replaced by $g\cos\theta_W$ (with $e$ the electric charge, $g$ the weak coupling and $\theta_W$ the mixing angle), so</p>
+<p>$$
+\frac{g_{ZWW}}{g_{\gamma WW}}=\frac{g\cos\theta_W}{e}=\frac{\cos\theta_W}{\sin\theta_W}=\cot\theta_W.
+$$</p>
+<p>There is no three-$W$ vertex because of charge conservation: three $W$ fields carry charges $\pm1$ and cannot sum to zero unless one is neutral, and the neutral member of the triplet is $W^3$, whose couplings are the $\gamma$ and $Z$ rules above — the absence is the $\mathrm{U}(1)_{\mathrm{em}}$ selection rule and not an artefact of normalisation.</p>
+<h3 id="3-the-electroweak-quartics-four-structures-one-tensor-bracket-four-coefficients">3. The electroweak quartics: four structures, one tensor bracket, four coefficients</h3>
+<p>$$
+\Gamma_{4V}=-i\,c_{4V}\bigl[2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}\bigr],
+$$</p>
+<p>with $c_{4V}$ one entry of the table and the indices $\mu\nu$ on one $W$ pair, $\rho\sigma$ on the other.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>$c_{4V}$</th>
+<th>Written with $e$ and $\theta_W$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W_+W_-W_+W_-$</td>
+<td>$g^2$</td>
+<td>$e^2/\sin^4\theta_W$ is not the useful form; the coefficient is $g^2$</td>
+</tr>
+<tr>
+<td>$W_+W_-AA$</td>
+<td>$e^2$</td>
+<td>$g^2\sin^2\theta_W$</td>
+</tr>
+<tr>
+<td>$W_+W_-ZZ$</td>
+<td>$g^2\cos^2\theta_W$</td>
+<td>$e^2\cot^2\theta_W$</td>
+</tr>
+<tr>
+<td>$W_+W_-AZ$</td>
+<td>$eg\cos\theta_W$</td>
+<td>$e^2\cot\theta_W$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four coefficients are one product: each is the product of the two couplings the corresponding pair of legs carries — the charged pair carries $g$ twice, through its two $W^3$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have, the $AZ$ entry carrying one of each. The ratio test is one line: $c_{WWAA}c_{WWZZ}=c_{WWZ}^2$, because the middle entry is a geometric mean — an identity checking that the four come from one square and not from four independent parameters.</p>
+<h3 id="4-four-families-and-eight-monomials">4. Four families and eight monomials</h3>
+<p>The eight monomials group by tensor structure: one triple-gluon, one quartic-gluon, two triple electroweak sharing one structure, and four quartic electroweak sharing one structure — four families. It is the six electroweak structures that the census adds to the piece count, giving $47+6=53$. And the family is the useful unit because it is the object one gauge invariance constrains: the two triple electroweak couplings are tied by the same rotation angle and the four quartic ones by the same two couplings — counting families counts constraints, and counting monomials counts measurement channels.</p>
+<h3 id="5-why-no-new-constant">5. Why no new constant</h3>
+<p>Gauge invariance, as a counting statement: the eight coefficients are functions of three numbers — $g_s$ for the gluon pair, and $e$ and $\theta_W$ for the six electroweak structures — and a theory with independent triple and quartic couplings would fail the Ward identities that the gauge invariance of the four kinetic pieces enforces.</p>
+<p>The precise form: if the triple coupling is written $\kappa g\cos\theta_W$ and the quartic $g^2\cos^2\theta_W$, then $\kappa\neq1$ is a theory in which the curvature is not the commutator of the covariant derivative that couples to the fermions; the deviation is measurable, since it changes the $W$ pair production cross section, and the measurement is a measurement of $\kappa=1$ and not of a new parameter.</p>
+<p>What the corpus's framework adds is nothing: the eight coefficients are imported with the rest, and the algebra's role is exhausted at the $\mathrm{U}(2)$ ceiling. The one structural statement it makes is that the gluon pair has no algebra element to live in.</p>
+<h3 id="6-what-the-structures-cost">6. What the structures cost</h3>
+<p>The pieces do not change — the four kinetic pieces are four rows of the forty-seven — but the vertex count does: four pieces, eight structures inside them, and $53=47+6$ vertices of the list. The eight are not eight parameters but eight functions of three: a reader who counts vertices and calls them parameters will overcount the theory by five, and the parameter count of eighteen constants is the correction.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The four field strengths hide eight interaction structures: two triple and four quartic in the electroweak sector, plus the three-gluon and four-gluon vertices as the colour analogues of the first two.</li>
+<li>The four-gluon coefficient is the square of the three-gluon one because both descend from a single commutator term in the curvature.</li>
+<li>The $\gamma WW$ and $ZWW$ rules share one tensor structure with ratio $\cot\theta_W$, and no three-$W$ vertex exists because charge conservation forbids it.</li>
+<li>The four quartic coefficients are products of the couplings on their legs — $g^2$, $e^2$, $g^2\cos^2\theta_W$, $eg\cos\theta_W$ — tied by $c_{WWAA}c_{WWZZ}=c_{WWZ}^2$.</li>
+<li>All eight coefficients are functions of three numbers, so $\kappa=1$ is measured rather than chosen, the vertex count rises from $47$ to $53$, and counting vertices as parameters would overcount by five.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Eight gauge self-interaction vertices sit inside four kinetic pieces as products of only three couplings, with the four-gluon strength the square of the three-gluon one and the electroweak quartics tied together by a geometric-mean identity.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the checks section, and the cross-references to the QCD, $W$–$Z$ and $\mathrm{U}(2)$-ceiling articles.</li>
+</ul>
+<p>Kept: the claim with both containment relations; the eight-versus-six explanation; the standing; both gluon vertices with their full tensor structures and the $\kappa$, $\kappa^2$ argument; both triple electroweak rules; the $\cot\theta_W$ ratio; the no-three-$W$ charge argument with $W^3$; the quartic tensor bracket; the full four-row coefficient table; the product-of-couplings explanation; the geometric-mean ratio test; the four-family grouping with $47+6=53$; the constraints-versus-channels remark; the three-numbers argument and the Ward-identity reason; the $\kappa\neq1$ measurable deviation and cross-section consequence; the framework-adds-nothing statement; the colocation argument; the pieces/structures/vertices counts; and the overcount-by-five warning.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

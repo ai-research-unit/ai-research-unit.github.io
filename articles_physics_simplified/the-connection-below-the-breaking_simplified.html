@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The one covariant derivative is not rewritten when the group breaks but restricted — fifteen connections and one above, twelve connections and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-connection-below-the-restructuring-three-pieces-three-couplings-and-one-relation-from-orthogonality-simplified"><strong>The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-connection-below-the-breaking.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The one covariant derivative is not rewritten when the group breaks but <em>restricted</em> — fifteen connections and one $g_4$ above $M_{\mathrm{VR}}$, twelve connections and three couplings in between, nine massless connections and two couplings below $M_W$ — and hypercharge's coupling is not a fourth input but a combination, $1/g_Y^2=1/g_R^2+1/(2g_{B-L})^2$, with the factor of two being the same $\tfrac12$ that appears in $Y=T_{3R}+\tfrac12(B-L)$.</p>
+<p>$$
+D_\mu=\partial_\mu-ig_s\sum_a G_{a,\mu}T_a-ig\sum_a\frac{\tau_a}{2}W_{a,\mu}-ig_YYB_\mu,
+$$</p>
+<p>with $a=1,\dots,8$ for the strong group and $a=1,2,3$ for isospin.</p>
+<p>$$
+g_s=g_4,\qquad g=g_L,\qquad \frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{(2g_{B-L})^2},\qquad \frac{1}{e^2}=\frac{1}{g^2}+\frac{1}{g_Y^2},\qquad \tan\theta_W=\frac{g_Y}{g}.
+$$</p>
+<p>The single idea: the couplings belong to the factors, and the factors change exactly once — at $M_{\mathrm{VR}}$, where one group becomes four. What the article does not establish: no numerical value — $g_4$, $g_L$, $g_R$ are symbols here, and the running that would give them values is a separate article.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-derivative-at-the-top">1. One derivative at the top</h3>
+<p>$$
+D_\mu=\partial_\mu-ig_4A_{A,\mu}T_A,\qquad A=1,\dots,15,
+$$</p>
+<p>with $T_A$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$ — no $W$, no $V$, no $\tau_a$, no $\sigma_a$, since none of those exists above the restructuring.</p>
+<p>Fifteen connections, because there are fifteen generators; one coupling, because there is one simple factor. A simple group has one coupling by definition: the generators of $\mathrm{SU}(4)$ cannot carry different couplings without breaking the invariance that makes them a basis of one algebra.</p>
+<p>Why <em>fifteen and one</em> matters: any statement that separates couplings above $M_{\mathrm{VR}}$ — <em>the leptoquark coupling is different from the gluon coupling</em>, <em>the weak coupling is a second parameter</em> — is false, because there is one parameter. Below $M_{\mathrm{VR}}$ the four factors are not equal in status: the strong group and $B-L$ are subalgebras of the algebra that carried $g_4$, so their couplings are $g_4$ by inheritance, exactly; the weak pair is not a subalgebra — it is born at $M_{\mathrm{VR}}$ with the index, and its two couplings are free parameters whose equality to $g_4$ is the corpus's threshold assumption and not a derivation.</p>
+<p>The reality condition: each connection is real, each generator anti-Hermitian in the physicists' convention or Hermitian with the $i$ absorbed, and the whole expression is anti-Hermitian, $D^{\dagger}=-D$ — which is what makes $D_\mu$ a derivative rather than a field, and why the algebra's anti-Hermitian subspace is the one that carries the connection.</p>
+<h3 id="2-the-same-derivative-in-the-residual-basis">2. The same derivative in the residual basis</h3>
+<p>No new object: a change of basis, applied twice, and the restriction is exact.</p>
+<p>After $M_{\mathrm{VR}}$, split the fifteen into the eight $\mathfrak{su}(3)$ directions, the one $B-L$ direction and the six leptoquark directions:</p>
+<p>$$
+g_4A_AT_A\ \longrightarrow\ g_4\sum_a G_aT_a+g_4B\,T^{15}+g_4\Bigl(\sum_a X_{a,\mu}T_{a,t}+\text{h.c.}\Bigr),
+$$</p>
+<p>with $T_{a,t}$ the six mixed generators — the gluon and $B-L$ pieces residual, the mixed piece heavy. All three carry the same $g_4$: the split is a split of generators, not of couplings.</p>
+<p>The weak pieces are not a split of the fifteen: they are new connections, appearing because the two copies of $\mathrm{SU}(2)$ arrive at $M_{\mathrm{VR}}$ with the index the breaking object carries. So the derivative below $M_{\mathrm{VR}}$ is the restriction of the one above it plus six connections whose couplings are not inherited — $g_L$ and $g_R$ are free parameters, matched to $g_4$ only by the threshold assumption — while the six mixed generators are a different object: inside the fifteen, the ones that became heavy, with coupling $g_4$ like the rest.</p>
+<p>At $M_{\mathrm{VR}}$ the right triplet splits into a surviving $\mathrm{U}(1)_R$ and two heavy directions, and the surviving piece combines with $B-L$ into hypercharge:</p>
+<p>$$
+g_4B\,T^{15}+g_RV^3\frac{\sigma^3}{2}\ \longrightarrow\ g_YB'Y+g_R(\text{heavy neutral}),
+$$</p>
+<p>with $B'$ the hypercharge field and the heavy neutral the combination orthogonal to it; the mixing angle is fixed by the two couplings, not chosen.</p>
+<p>After $M_W$ the left triplet splits into the surviving $\mathrm{U}(1)$ and two heavy directions, and the neutral fields mix again:</p>
+<p>$$
+gW^3\frac{\tau^3}{2}+g_YB'Y\ \longrightarrow\ eAQ+g(\text{heavy neutral}),
+$$</p>
+<p>with $Q=T_{3L}+Y$ and $A$ the photon, and the angle here $\theta_W$.</p>
+<p>The observation: in all three lines the heavy field sits in the same bracket as the light one, because both come from the same derivative — the difference between them is not their origin but whether they annihilate the vacuum.</p>
+<h3 id="3-what-each-piece-multiplies">3. What each piece multiplies</h3>
+<p>Three pieces, three modules; a coupling without a module is a number, and a piece with a module is a physical statement.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>piece</th>
+<th>coupling</th>
+<th>algebra</th>
+<th>multiplies</th>
+<th>acts on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gluon</td>
+<td>$g_s=g_4$</td>
+<td>$\mathfrak{su}(3)$</td>
+<td>the triplet index of every non-singlet field</td>
+<td>$\mathbb{C}^3$</td>
+</tr>
+<tr>
+<td>weak</td>
+<td>$g=g_L$</td>
+<td>$\mathfrak{su}(2)_L$</td>
+<td>the $L$ doublet index, and only on left fields</td>
+<td>$\mathbb{C}^2_L$</td>
+</tr>
+<tr>
+<td>hypercharge</td>
+<td>$g_Y$</td>
+<td>$\mathfrak{u}(1)_Y$</td>
+<td>the number $Y$ of every field</td>
+<td>the whole generation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The strong piece multiplies nothing but the triplet index: it is blind to flavour, to chirality and to the lepton line — in indices $(T_a)_{ij}$ with $i,j\in\{r,g,b\}$ and no other free index. The left piece multiplies the doublet index and is absent on right-handed fields, because the right block has no $L$ index — that absence is what <em>the weak interaction is chiral</em> means at the level of the derivative, since a right-handed singlet has no $\tau_a$ to multiply. The hypercharge piece multiplies a number, not an index, and acts on every field of the generation — which is why $Y$ can distinguish $u_R$ from $d_R$ while the strong group cannot, and why the two right-handed states degenerate above $M_{\mathrm{VR}}$ split below it.</p>
+<p>The three heavy pieces, for contrast: the leptoquark piece multiplies a triplet index and a lepton index at once; the $W_R$ piece multiplies only the $R$ index; the heavy neutral pieces multiply the two combinations orthogonal to $Y$ and to $Q$ — none appears in the table because none survives.</p>
+<h3 id="4-the-three-couplings-and-the-two-matching-relations">4. The three couplings and the two matching relations</h3>
+<p>The one relation that is an equality: $g_s=g_{B-L}=g_4$ at the matching scale, because $\mathfrak{su}(3)$ and the $B-L$ direction are subalgebras of $\mathfrak{su}(4)$ — the generators are literally the same generators, so no normalisation enters. The weak pair is not in this class: $\mathrm{SU}(2)_L$ and $\mathrm{SU}(2)_R$ are not subalgebras of $\mathrm{SU}(4)$, they arrive with the index, so $g=g_L$ below $M_{\mathrm{VR}}$ names a free parameter whose equality to $g_4$ is the threshold assumption.</p>
+<p>The second relation is a combination: hypercharge is $Y=T_{3R}+\tfrac12(B-L)$, so the field $B'$ is a unit vector in the plane of the two neutral fields, and its component along each is fixed by the coupling:</p>
+<p>$$
+A_R=\frac{g_Y}{g_R}B',\qquad A_{B-L}=\frac{g_Y}{2g_{B-L}}B',\qquad A_R^2+A_{B-L}^2=B'^2,
+$$</p>
+<p>and dividing through by $B'^2$ gives $g_Y^2/g_R^2+g_Y^2/(2g_{B-L})^2=1$, hence $1/g_Y^2=1/g_R^2+1/(2g_{B-L})^2$.</p>
+<p>The factor of two is the same $\tfrac12$: it is the $\tfrac12$ in $Y=T_{3R}+\tfrac12(B-L)$, passing through the orthogonality of the two fields — and a reader who writes $g_Y^{-2}=g_R^{-2}+g_{B-L}^{-2}$ has normalised $B-L$ by its half-charge. The same construction one step later gives</p>
+<p>$$
+\frac{1}{e^2}=\frac{1}{g^2}+\frac{1}{g_Y^2},\qquad e=g\sin\theta_W=g_Y\cos\theta_W,\qquad \tan\theta_W=\frac{g_Y}{g},
+$$</p>
+<p>and the angle is a rotation of the basis, not a coupling.</p>
+<p>The unification statement: the model's threshold assumption is $g_4=g_L=g_R$ at one scale — that single equation is what makes the chain a unification rather than a product of three independent theories, and it is also the assumption that the running fails to reproduce.</p>
+<h3 id="5-why-the-couplings-are-not-independent">5. Why the couplings are not independent</h3>
+<p>The relation: $g_Y$ is determined by $g_R$ and $g_{B-L}$ at the matching scale, so the coupling is not carried below $M_{\mathrm{VR}}$ — the low-energy theory has three where the group at the restructuring had four.</p>
+<p>The counting:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stage</th>
+<th>factors</th>
+<th>independent couplings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>above $M_{\mathrm{VR}}$</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>$g_4$</td>
+</tr>
+<tr>
+<td>at $M_{\mathrm{VR}}$</td>
+<td>$\mathrm{SU}(3)$, $\mathrm{U}(1)_{B-L}$, $\mathrm{SU}(2)_L$, $\mathrm{SU}(2)_R$</td>
+<td>$g_s$, $g_{B-L}$, $g_L$, $g_R$</td>
+</tr>
+<tr>
+<td>between $M_{\mathrm{VR}}$ and $M_W$</td>
+<td>$\mathrm{SU}(3)$, $\mathrm{SU}(2)_L$, $\mathrm{U}(1)_Y$</td>
+<td>$g_s$, $g$, $g_Y$</td>
+</tr>
+<tr>
+<td>below $M_W$</td>
+<td>$\mathrm{SU}(3)$, $\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td>$g_s$, $e$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count runs $1\to4\to3\to2$: it jumps at $M_{\mathrm{VR}}$ and falls twice, and the jump is the point — one factor becoming four leaves four couplings where there was one. They are four values at the threshold, not four independent inputs, and two of them, $g_s$ and $g_{B-L}$, are fixed by inheritance rather than assumed — a counting that reads the four factors back above $M_{\mathrm{VR}}$ gets the first step wrong, and wrong in the direction of more parameters than the model has.</p>
+<p>The consequence for a fit: a fit to the low-energy data determines $g$ and $g_Y$, and the model then predicts $g_R$ and $g_{B-L}$ through the relation, given the scale — that prediction is the model's content, and it is the one the running tests.</p>
+<h3 id="6-what-is-left-out-and-where-it-goes">6. What is left out, and where it goes</h3>
+<p>The heavy pieces are removed, not deleted. Below $M_{\mathrm{VR}}$ the leptoquark piece is absent from the derivative: fields coupled by it are no longer coupled — the lepton and the quark do not share a connection, and the local symmetry that would have related them is gone. The removal leaves operators: four-fermion terms with coefficients $\sim g_4^2/M_X^2$, which is why the leptoquarks can be bounded without being produced.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Above $M_{\mathrm{VR}}$ there is one derivative, fifteen connections and one coupling $g_4$, because a simple group has one coupling by definition.</li>
+<li>Below it the derivative is restricted: the fourteen-to-eight split leaves the gluon and $B-L$ pieces, the six mixed generators go heavy, and six weak connections arrive with the index, their couplings free.</li>
+<li>$g_s=g_{B-L}=g_4$ by inheritance, while $g_L$ and $g_R$ are matched to $g_4$ only by the threshold assumption $g_4=g_L=g_R$ at one scale.</li>
+<li>Hypercharge's coupling follows from orthogonality, $1/g_Y^2=1/g_R^2+1/(2g_{B-L})^2$, with the $\tfrac12$ carried over from $Y=T_{3R}+\tfrac12(B-L)$, and $1/e^2=1/g^2+1/g_Y^2$ with $\tan\theta_W=g_Y/g$.</li>
+<li>The independent couplings run $1\to4\to3\to2$, and the removed heavy pieces leave four-fermion operators of coefficient $\sim g_4^2/M_X^2$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One derivative, restricted rather than rewritten: fifteen connections and one $g_4$ above $M_{\mathrm{VR}}$, four couplings at it of which two are inherited, three in between with hypercharge fixed by orthogonality, and two below $M_W$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks table, the summary of notation, further reading and the distinctions section; the cross-references to the matching, rank-five, restructuring, heavy-sector, one-coupling, Weinberg-angle and leptoquark-bound articles; and the generic covariant-derivative construction.</li>
+</ul>
+<p>Kept: the claim and both boxed displays; the single idea and the no-numerical-value qualification; the top derivative with all fifteen generators and the absent fields; the simple-group argument; the below-$M_{\mathrm{VR}}$ status asymmetry between inherited and arriving couplings; $D^{\dagger}=-D$ and the anti-Hermitian subspace; the $M_{\mathrm{VR}}$ split display with all three pieces at the same $g_4$; the new-connections statement; the $M_{\mathrm{VR}}$ and $M_W$ combination displays with $B'$, $Q$, $A$ and $\theta_W$; the heavy-in-the-same-bracket observation; the three-piece table with all couplings, algebras, modules and dimensions; the triplet-index, doublet-index and number readings with the $u_R$/$d_R$ remark; the three heavy pieces; the inheritance argument for $g_s$ and $g_{B-L}$; the component orthogonality display and the divided relation; the factor-of-two and half-charge warning; the electromagnetic relations with $e=g\sin\theta_W=g_Y\cos\theta_W$; the threshold assumption $g_4=g_L=g_R$ and its failure under running; the $1\to4\to3\to2$ table and the four-values-not-four-inputs warning; the fit consequence; and the removal leaving $g_4^2/M_X^2$ operators.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

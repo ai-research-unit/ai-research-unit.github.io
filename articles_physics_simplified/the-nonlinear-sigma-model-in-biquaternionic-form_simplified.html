@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nonlinear Sigma Model in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The framework supplies two nonlinear sigma models — one on the central phase and one on the unit real quaternions — and on both the two-derivative…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-nonlinear-sigma-model-in-biquaternionic-form-simplified"><strong>The Nonlinear Sigma Model in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-nonlinear-sigma-model-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The framework supplies two nonlinear sigma models — one on the central phase $\mathrm{U}(1)\cong\mathbb{S}^1$ and one on the unit real quaternions $\mathbb{H}^1_{\mathbb{B}}\cong\mathrm{SU}(2)\cong\mathbb{S}^3$ — and on both the two-derivative Lagrangian is the biquaternion norm of the field's derivative, so the target manifold's invariant metric is the algebra's own norm:</p>
+<p>$$
+\mathcal{L}_2=-\frac{f^2}{2}\,\mathrm{Sc}\!\left(\overline{\partial\tilde{U}/\partial R_{1,\imath}}\;\partial\tilde{U}/\partial R_{1,\imath}\right),
+$$</p>
+<p>with $\tilde{U}$ the group-valued field, $f$ the decay constant (dimensions of mass), $\mathrm{Sc}$ the scalar part, and the overall minus sign the one that makes the kinetic term positive.</p>
+<p>A nonlinear sigma model is a field theory whose fields take values in a curved target manifold and whose Lagrangian is the kinetic energy of the map from spacetime into that manifold; its construction begins with the coset of a spontaneously broken continuous symmetry, the field transforming as $\tilde{U}\mapsto g_L\tilde{U}g_R^{*}$ with $g_L,g_R$ in the group, the diagonal $g_L=g_R$ being the unbroken subgroup realised linearly and $g_L=g_R^{*}$ the broken directions.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-coset-count-fixes-the-number-of-fields">1. The coset count fixes the number of fields</h3>
+<p>There are $\dim(G/H)$ Goldstone fields, one per broken generator and no more; a linear model with the same symmetry contains the same number of Goldstones plus a heavy radial field, and the nonlinear model is the limit in which the radial field is removed, the scale of that freezing being the decay constant $f$.</p>
+<p>The nonlinear sigma model is therefore not postulated: it is what the linear model becomes below the mass of its radial mode, and the reduction fixes the decay constant of the framework's own field.</p>
+<h3 id="2-the-non-abelian-target-is-the-unit-sphere-math12">2. The non-abelian target is the unit sphere $\mathbb{S}^3$</h3>
+<p>The framework's non-abelian compact group is</p>
+<p>$$
+\mathbb{H}^1_{\mathbb{B}}=\bigl\{\tilde{U}\in\mathbb{B}_H:\tilde{U}\tilde{U}^{\natural}=e_t\bigr\},
+$$</p>
+<p>which is $\mathrm{SU}(2)$, with manifold the unit sphere $\mathbb{S}^3\subset\mathbb{B}_H$; its Lie algebra is spanned by the three anti-Hermitian generators $e_a$, so the Goldstone field is $\vec{\pi}=\sum_a\pi_ae_a\in\mathfrak{su}(2)\subset\mathbb{B}_\Phi$ and $\tilde{U}=\exp(\vec{\pi}/f)$.</p>
+<p>Because $\vec{\pi}^2=-|\pi|^2e_t$, the exponential is explicit,</p>
+<p>$$
+\tilde{U}=\cos\frac{|\pi|}{f}\,e_t+\frac{\sin(|\pi|/f)}{|\pi|/f}\,\frac{\vec{\pi}}{f},
+$$</p>
+<p>and the unit-norm condition is the identity $\cos^2+\sin^2=1$. The group element itself is neither Hermitian nor anti-Hermitian; only its generator $\vec{\pi}$ has a definite sector.</p>
+<p>Expanding at quadratic order, $\tilde{U}=e_t+\vec{\pi}/f+\cdots$ with $\mathrm{Sc}(e_ae_b)=-\delta_{ab}$, gives $\mathcal{L}_2=\tfrac12\bigl[\sum_a\bigl((\partial\pi_a/\partial r'_t)^2-(\vec{\nabla}_\Phi\pi_a)^2\bigr)\bigr]+O(\pi^4)$, the canonical kinetic term of three real Goldstone fields; the higher terms are the interactions, all of them derivative and all fixed by the geometry, each coefficient being the corresponding structure constant of $\mathrm{SU}(2)$ contracted with the momenta.</p>
+<h3 id="3-the-abelian-target-the-central-phase-and-the-axion">3. The abelian target, the central phase and the axion</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Target</th>
+<th>Field</th>
+<th>Two-derivative Lagrangian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>abelian</td>
+<td>$\mathrm{U}(1)\cong\mathbb{S}^1$</td>
+<td>$\tilde{U}=\exp(i\pi/f)e_t\in\mathbb{B}_C$</td>
+<td>$\tfrac12\bigl[(\partial\pi/\partial r'_t)^2-(\vec{\nabla}_\Phi\pi)^2\bigr]$, exactly</td>
+</tr>
+<tr>
+<td>non-abelian</td>
+<td>$\mathrm{SU}(2)\cong\mathbb{S}^3$</td>
+<td>$\tilde{U}=\exp(\vec{\pi}/f)$</td>
+<td>abelian form plus derivative interactions</td>
+</tr>
+</tbody>
+</table></div>
+<p>The abelian equality is exact because the phase field's biquaternion norm carries no $\pi$-dependent factor: the abelian model is free. Its target is the circle of phases, with the shift symmetry $\pi\to\pi+\text{const}$ realised nonlinearly, and the compactness of the phase is the statement $\pi\sim\pi+2\pi f$ — the statement that makes the axion's potential periodic.</p>
+<h3 id="4-the-derivative-expansion-is-what-makes-the-model-effective">4. The derivative expansion is what makes the model effective</h3>
+<p>The Lagrangian is a sum of terms with increasing numbers of derivatives,</p>
+<p>$$
+\mathcal{L}=\mathcal{L}_2+\mathcal{L}_4+\mathcal{L}_6+\cdots,\qquad \mathcal{L}_{2n}\sim\frac{f^2}{\Lambda^{2n-2}}\,\partial^{2n},
+$$</p>
+<p>with $\Lambda$ the scale of the sector integrated out — in the framework the radial mass $m_h=\sqrt{\digamma_{\mathrm{qtc}}}\,v_0$ — and each term carrying a coefficient of order one in units of $f$ and $\Lambda$. The two-derivative term fixes the target geometry and the decay constant; the four-derivative terms correct it.</p>
+<p>The coset count then reads: abelian, $G=\mathrm{U}(1)$, $H=\{1\}$, one field on $\mathbb{S}^1$; non-abelian, $G=\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ broken to the diagonal $H=\mathrm{SU}(2)_V$, three fields on $\mathbb{S}^3$.</p>
+<p>One exception is worth stating: in two spacetime dimensions the $O(N)$ nonlinear sigma model is asymptotically free and its coupling grows in the infrared, so it is a genuine interacting quantum field theory rather than only a low-energy expansion.</p>
+<h3 id="5-what-the-framework-supplies-and-what-it-does-not">5. What the framework supplies and what it does not</h3>
+<p>The derivative expansion and the power counting are standard and imported; the framework's contribution is that the target manifold, its invariant metric and the flat connection of the group-valued field are all read off from the algebra — the target is the compact subgroup manifold, the metric is the biquaternion norm, $ds^2=\tfrac12\mathrm{Sc}\bigl(\overline{\tilde{U}^{*}d\tilde{U}}\,\tilde{U}^{*}d\tilde{U}\bigr)$, and a unit real quaternion is the framework's rotation element, so the sigma-model field is a spacetime-dependent rotor.</p>
+<p>The flatness is established and recomputed: $j_{\imath}=\tilde{U}^{*}\partial_{\imath}\tilde{U}$ satisfies $\partial_{\imath}j_{\jmath}-\partial_{\jmath}j_{\imath}+[j_{\imath},j_{\jmath}]=0$, verified numerically to the finite-difference error, and $\mathcal{L}_2$ is invariant under the global left–right action, verified exactly.</p>
+<p>The gap, left visible: the framework's group-valued field realises a <em>global</em> $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ symmetry of the principal chiral model, but it does not supply the axial–vector decomposition of currents tied to chirality, nor the Wess–Zumino–Witten term, nor the anomaly — the WZW term being the topological term, a five-dimensional integral whose variation is a four-dimensional total derivative, with a quantised coefficient tied to the anomaly — because those belong to the spinor sector and to the general connection apparatus.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A nonlinear sigma model is the low-energy limit of a broken symmetry, with $\dim(G/H)$ Goldstone fields transforming as $\tilde{U}\mapsto g_L\tilde{U}g_R^{*}$.</li>
+<li>The framework's non-abelian target is $\mathbb{H}^1_{\mathbb{B}}\cong\mathrm{SU}(2)\cong\mathbb{S}^3$, with $\tilde{U}=\exp(\vec{\pi}/f)$ whose unit norm is the identity $\cos^2+\sin^2=1$.</li>
+<li>Its two-derivative Lagrangian, the biquaternion norm of the derivative, expands to the canonical kinetic term of three Goldstones with all interactions derivative and fixed by the geometry.</li>
+<li>The abelian target is the central phase circle $\mathbb{S}^1$, where the model is exactly free and the compactness $\pi\sim\pi+2\pi f$ makes the axion's potential periodic.</li>
+<li>The derivative expansion with $\mathcal{L}_{2n}\sim f^2\partial^{2n}/\Lambda^{2n-2}$ is imported, while the target, metric and flat connection come from the algebra — but the axial current decomposition, the Wess–Zumino–Witten term and the anomaly do not.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>On targets $\mathbb{S}^1$ and $\mathbb{S}^3$ the framework's two-derivative sigma model is the biquaternion norm of the field's derivative, giving free abelian and interacting non-abelian Goldstone dynamics from the algebra's own metric, with the WZW term and the anomaly left to the spinor sector.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's survey of the general model, the companion-article list, the full coset-construction derivation, the linear-to-nonlinear reduction with the potential, the metric's line-element derivation, the biquaternion-reading section, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim with the two targets and the boxed Lagrangian; the definition of the model and the left–right action; the $\dim(G/H)$ count and the radial-field removal; the $\mathbb{H}^1$ definition with the explicit exponential and the $\cos^2+\sin^2$ identity; the sector caveat on the generator; the quadratic expansion to the canonical term and the structure-constant interactions; the abelian-versus-non-abelian table with the exact free result; the compactness $\pi\sim\pi+2\pi f$; the derivative series with $m_h=\sqrt{\digamma_{\mathrm{qtc}}}\,v_0$; the two coset counts; the two-dimensional $O(N)$ exception; the metric with its line element; the numerically verified flatness and exact invariance; and the three-part gap including the WZW description.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Move the velocity coordinate and leave the loop coordinate alone, and the result is non-relativistic quantum electrodynamics — electrons, photons…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-non-relativistic-math0-alone-and-the-terms-that-survive-simplified"><strong>Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Move the velocity coordinate and leave the loop coordinate alone, and the result is non-relativistic quantum electrodynamics — electrons, photons and nuclei, in which the electron may still radiate, still carry an anomalous moment and still be bound, but in which the positron has been integrated out:</p>
+<p>$$
+\mathcal{L}_{\mathrm{NRQED}}=\tilde{\Xi}^\dagger\Bigl(iD_0+\frac{\mathbf{D}^2}{2m}+\frac{\mathbf{D}^4}{8m^3}+c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf{B}+c_D\frac{e}{8m^2}\nabla\cdot\mathbf{E}+\cdots\Bigr)\tilde{\Xi}-\tfrac14\sum_{\mu\nu}\varepsilon_\mu\varepsilon_\nu F_{\mu\nu}F_{\mu\nu},
+$$</p>
+<p>with $D_0=\partial_0+ieA_0$, $\mathbf{D}=\nabla-ie\mathbf{A}$, and the coefficients $c_F,c_D,\dots$ fixed by matching to QED at the electron mass. It is the corner in which the most precisely verified predictions in physics live.</p>
+<p>Why it is not the previous corner: that one also sends $v/c\to0$ but sends $h\to0$ first, and the difference is decisive — there the spin–orbit coefficient was a classical kinematic fact, here the $c_F$ multiplying the magnetic moment is $1+\alpha/\pi+\cdots$ and the entire Lamb shift is a loop that survives the velocity limit.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-limit-applied-to-two-rows-with-the-antiparticle-put-inside-the-coefficients">1. The limit, applied to two rows, with the antiparticle put inside the coefficients</h3>
+<p>$$
+\sum_f\bar{\tilde{\Xi}}_f\bigl(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m_f\bigr)\tilde{\Xi}_f-\tfrac14\sum_{\mu\nu}\varepsilon_\mu\varepsilon_\nu F_{\mu\nu}F_{\mu\nu}\;\xrightarrow{\ v/c\to0\ }\;\mathcal{L}_{\mathrm{NRQED}},
+$$</p>
+<p>with the antiparticle integrated out rather than dropped, so that it reappears in the coefficients.</p>
+<p>The deleted set is the lower component and the negative-energy states; the surviving set is the upper component and its first relativistic corrections — and $c_F=1+\frac{\alpha}{\pi}+\cdots$ is where the antiparticle went, not absent from the corner but inside a coefficient, which is the difference between this corner and a truncation that simply deletes the positron. The field row passes through untouched, because Maxwell's density is already velocity-free; and of the four operators three are corrections while the fourth, $\mathbf{D}^2/2m$ surviving with its minimal coupling intact, is the reason the corner is not the free layer — the four-point and three-point couplings are still there, only their relativistic relatives are gone.</p>
+<h3 id="2-three-routes-that-must-agree">2. Three routes that must agree</h3>
+<p>Route one, Foldy–Wouthuysen: apply a unitary transformation block-diagonalising the Dirac Hamiltonian in powers of $1/m$, whose upper block becomes a two-component Hamiltonian with the kinetic correction $\mathbf{p}^4/8m^3$, the spin–orbit term, the Darwin term and the magnetic coupling — the transformation is a series, and truncating it is the corner's truncation.</p>
+<p>Route two, integrate out the antiparticle: the Dirac field splits into a large and a small two-component part, the small part is solved for and substituted, and since its energy cost is $2m$ (it is <em>heavy</em>) removing it is an integration at the scale $2m$ whose price is a set of contact terms.</p>
+<p>Route three, match: write every operator allowed by the symmetries — Hermiticity, rotational invariance, parity, charge conjugation and the residual $\mathrm{U}(1)$ — with arbitrary coefficients, and fix them by computing the same observable in full QED and in the corner. This is the route that makes the corner predictive beyond its leading terms, because it produces $c_F$ rather than assuming it.</p>
+<p>What the three share: each produces the same operator list, and each produces coefficients that are not free but functions of $\alpha$ and $\log(m/\mu)$ — the corner has no new parameters, only matched ones.</p>
+<h3 id="3-what-the-corner-reproduces">3. What the corner reproduces</h3>
+<p>The hydrogen spectrum to the fine structure: the leading terms give the Bohr levels, the relativistic correction, the spin–orbit and Darwin terms, and the $j$-dependent fine structure follows — shared with the previous corner and not the achievement.</p>
+<p>The Lamb shift, $1057.845\ \mathrm{MHz}$ for $n=2$: the loop produces a $\log(m/\mu)$ that the corner's own operators carry as a coefficient, the physical prediction is independent of $\mu$, and this is the first corner in the section that can reproduce the measured splitting.</p>
+<p>The hyperfine splitting, $1420.405751\ \mathrm{MHz}$ for the $1s$ level: the spin–spin interaction is a tree-level operator of the corner, its precision limited by the proton's magnetic structure, a matching coefficient from the quark level and not an object of this theory.</p>
+<p>The electron's anomalous moment to twelve digits: $a_e=1.15965218059(13)\times10^{-3}$ measured, and the corner's series in $\alpha$ reproduces it to the precision of the measurement — the corner's signature, because it requires the loop and forbids the pair, the leading term being $\alpha/2\pi$. And the $1s$–$2s$ transition in hydrogen, measured to a relative $10^{-15}$ and predicted to that accuracy once the proton radius is supplied, the corner not being the limit but the radius.</p>
+<h3 id="4-what-the-corner-cannot-reproduce">4. What the corner cannot reproduce</h3>
+<p>No pairs, so no positronium and no $e^+e^-\to\ldots$: the positron has been integrated out, and a bound state of an electron and a positron is a state of the deleted field, so any process above $2m_e$ is outside.</p>
+<p>No running of $\alpha$ above $2m_e$: the corner has a fixed coupling and a matching scale, the logarithm that would be the running is inside $c_F$ and the other coefficients, and a process at $10\ \mathrm{GeV}$ is described not here but by the corner that integrates out the $W$.</p>
+<p>The proton radius is an input and not an output: the muonic-hydrogen Lamb shift is measured to $202.37\ \mathrm{meV}$ and the theory is limited by the proton charge radius, whose two determinations — from electronic hydrogen and from muonic hydrogen — differ by about $4\%$ in the radius, and that discrepancy is the statement that the radius is a matching coefficient of a lower-energy theory. And the Uehling potential's long tail is a matching, not a derivation: the vacuum-polarisation correction is a loop of the deleted field, appearing in the corner as a contact term plus a series valid only at distances longer than $1/m$, so at distances of order $1/m$ the corner has nothing to say.</p>
+<h3 id="5-the-error-bar-and-why-the-corner-beats-it">5. The error bar, and why the corner beats it</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Size</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the non-relativistic expansion</td>
+<td>$(Z\alpha)^2=5.3\times10^{-5}$</td>
+<td>the truncation of the $1/m$ series</td>
+</tr>
+<tr>
+<td>the omitted pair terms</td>
+<td>$\exp(-2mr)$</td>
+<td>exponentially small at atomic distances, and this is why the corner works so well</td>
+</tr>
+<tr>
+<td>the matching coefficients</td>
+<td>$\mathcal{O}(\alpha^n)$</td>
+<td>order by order in $\alpha$, known to high $n$</td>
+</tr>
+<tr>
+<td>external inputs</td>
+<td>the proton radius</td>
+<td>the actual limitation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reason the corner beats its own expansion parameter is the exponential: the deleted field's effects are suppressed by $e^{-2mr}$, which at the Bohr radius is $e^{-2/\alpha}\approx e^{-274}$ — an astronomically small number — so a corner that deletes a field heavier than the inverse distance of interest pays an exponential rather than a power of the small parameter.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Taking $v/c\to0$ while keeping the loop gives NRQED, whose operators carry coefficients fixed by matching rather than new parameters.</li>
+<li>The antiparticle is integrated out and reappears inside $c_F=1+\alpha/\pi+\cdots$, which is why the Lamb shift survives here and not in the previous corner.</li>
+<li>Foldy–Wouthuysen, integrating out the antiparticle, and matching all agree on the operator list and on coefficients that are functions of $\alpha$ and $\log(m/\mu)$.</li>
+<li>The corner reproduces the Lamb shift at $1057.845\ \mathrm{MHz}$, the hyperfine splitting at $1420.405751\ \mathrm{MHz}$, $a_e$ to twelve digits and the $1s$–$2s$ transition to $10^{-15}$.</li>
+<li>It has no pairs, no running above $2m_e$, and its real limitation is the proton radius, while its expansion parameter $5.3\times10^{-5}$ is beaten by the exponential $e^{-274}$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Sending $v/c\to0$ without touching the loop yields NRQED, whose matched coefficients hide the integrated-out positron and whose exponential suppression makes it the most accurate corner of the section.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the checks section, the boxed display's repetition in the derivation, the fine-structure operator detail, and the cross-references to the classical non-relativistic, Thomas-precession and matching articles.</li>
+</ul>
+<p>Kept: the claim with the full NRQED Lagrangian and the definitions of $D_0$ and $\mathbf{D}$; the earlier-corner contrast with $c_F$ and the Lamb shift; the row-by-row reduction; the deleted and surviving sets with the $c_F$ explanation; the field row and the minimal-coupling survival; all three routes with their mechanisms and the $2m$ scale; the no-new-parameters statement; all five reproductions with $1057.845\ \mathrm{MHz}$, $1420.405751\ \mathrm{MHz}$, $1.15965218059(13)\times10^{-3}$, $\alpha/2\pi$ and $10^{-15}$; all four failures with $2m_e$, $10\ \mathrm{GeV}$, $202.37\ \mathrm{meV}$ and the $4\%$ radius discrepancy and the $1/m$ distance; and the four-row error table with $e^{-274}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

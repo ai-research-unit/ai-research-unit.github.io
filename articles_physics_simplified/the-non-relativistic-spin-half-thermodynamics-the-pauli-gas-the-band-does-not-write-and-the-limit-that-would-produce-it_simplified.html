@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Relativistic Spin-Half Thermodynamics: The Pauli Gas the Band Does Not Write and the Limit That Would Produce It (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A thermal state of the Pauli field exists, is standard, and is not this band&#x27;s: the band writes the density and the spin density but not the flow…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it-simplified"><strong>The Non-Relativistic Spin-Half Thermodynamics: The Pauli Gas the Band Does Not Write and the Limit That Would Produce It (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A thermal state of the Pauli field exists, is standard, and is not this band's: the band writes the density $n=\lvert\tilde\Xi_{\mathrm{sp},\uparrow}\rvert^{2}+\lvert\tilde\Xi_{\mathrm{sp},\downarrow}\rvert^{2}$ and the spin density $\vec s=\tilde\Xi_{\mathrm{sp}}^{\dagger}\vec\sigma\tilde\Xi_{\mathrm{sp}}$ but not the flow $\vec u$ or the pressure $p$, so the closure's determinacy question can be posed and not answered — and the missing spin potential costs a factor $2^{2/3}=1.5874$ in the pressure at fixed density.</p>
+<p><strong>Symbols:</strong> $\tilde\Xi_{\mathrm{sp}}$ the Pauli spinor (the literature's $\psi$); $\uparrow,\downarrow$ the two spin components; $n$ the density; $\vec s$ the spin density; $\vec u$ the flow; $p$ the pressure; $g$ the degeneracy; $m$ the mass; $T$ the temperature; $\lambda_T$ the thermal wavelength; $\vec\sigma$ the Pauli matrices.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-band-has-and-what-it-does-not">1. What the band has, and what it does not</h3>
+<p>The band's one display is a statement about objects rather than values: $n$ and $\vec s$ are in the band's variables, while $\vec u$ and $p$ are absent. So the closure's determinacy question can be posed and not answered: $(n,\vec s)$ do not fix a state, and the missing variables are exactly the ones that would. The spin density is the interesting one, because it is the variable the classical band names a potential for, defines and does not compute — and here it is again defined and not computed.</p>
+<h3 id="2-the-state-is-well-defined-and-inherited">2. The state is well defined and inherited</h3>
+<p>The thermal state is the non-relativistic limit of the free Dirac band's Fermi gas, and it is standard: $p=nT$ in the classical regime $n\lambda_T^{3}\ll1$ and $p\propto n^{5/3}$ in the degenerate regime $n\lambda_T^{3}\gg1$, both exact for the free Pauli field. Both belong to the free band's article, not to this one: no other solution is the band's, because no other solution is written — the absence is of the derivation and not of the state.</p>
+<h3 id="3-the-polarisation-sets-the-degeneracy-and-the-count-shows-it">3. The polarisation sets the degeneracy, and the count shows it</h3>
+<p>Writing the degeneracy pressure out, $p=\frac{1}{5m}(\frac{6\pi^{2}}{g})^{2/3}n^{5/3}$, the degeneracy $g$ is the variable the polarisation sets: two unpolarised species give $g=2$, a fully polarised gas gives $g=1$. At the same density the pressures differ by $2^{2/3}=1.5874$, and the Fermi momentum by $2^{1/3}$. That is the determinacy failure with a magnitude attached: two states with the same $n$ and opposite polarisation are both solutions and have different pressures; the closure's data are $(n,\vec s)$ and its output is a single number, so the map is off by a factor of order one.</p>
+<h3 id="4-the-gap-worth-naming">4. The gap worth naming</h3>
+<p>The one gap worth naming is the spin potential: defined by the corpus and computed by no band, here as one category up. Its absence is what costs the factor $2^{2/3}$ in the pressure at fixed density.</p>
+<h3 id="5-the-scope-and-the-status">5. The scope and the status</h3>
+<p>The scope is the Pauli field — two components, Galilean kinematics, $h$ present, spin one half — with no coupling, the flow being the Pauli fluid's. The status is the cleanest case in the block of a thermal state that exists but is not the band's: it belongs to the non-relativistic quantum band's physical content and to the free spin-half band's derivation, and not to a derivation written here. Not claimed: no coupling is included, and no pressure or flow is derived from the band itself.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The band writes the density and the spin density, and not the flow or the pressure.</li>
+<li>So the closure's data $(n,\vec s)$ do not determine a state, which is the determinacy failure.</li>
+<li>The thermal state that does exist is the non-relativistic free Fermi gas, with $p=nT$ classically and $p\propto n^{5/3}$ when degenerate.</li>
+<li>Polarisation changes the degeneracy from $g=2$ to $g=1$, giving a pressure ratio $2^{2/3}=1.5874$ at fixed density.</li>
+<li>The spin potential is defined but computed by no band, and that is the gap the factor measures.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Pauli gas is a standard thermal state the band does not derive, and the missing spin potential shows up as a $2^{2/3}$ ambiguity in the pressure at fixed density.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's positioning; the full checks list; the notation table and further reading; the cross-references to the companion bands.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the objects the band has and lacks; the inherited Fermi-gas limits; the pressure formula with both degeneracies and the ratios; and the spin-potential gap.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

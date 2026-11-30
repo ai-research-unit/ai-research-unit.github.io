@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A restructuring does two opposite things at once and they are not two mechanisms: a breaking lowers the dimension and holds the rank, an arrival…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-centraliser-the-complement-and-the-index-dimension-falls-at-a-breaking-rank-rises-at-an-arrival-simplified"><strong>The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-centraliser-the-complement-and-the-index-dimension-and-rank.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A restructuring does two opposite things at once and they are not two mechanisms: a breaking lowers the dimension and holds the rank, an arrival raises the rank beside the algebra, and the two are compatible because they act on different objects — the first on the algebra, the second on the representation the condensate carries.</p>
+<p>$$
+\text{a subgroup that leaves: dimension falls, rank does not rise;}\qquad \text{an index that arrives: rank rises, and no subgroup was involved.}
+$$</p>
+<p>The process has one name, vacuum restructuring: a rank-preserving breaking plus a rank-raising arrival, at one vacuum and one scale. The name is needed because "symmetry breaking" names the first operation and stops: no breaking inside an algebra raises the rank, and the weak pair needs the rank raised — a name for this process must cover a loss and an acquisition at once, and <em>breaking</em> is a verb of loss. The other candidates fail too: <em>phase transition</em> asserts a temperature, a potential and an order, none of which the corpus derives; <em>condensation</em> names a mechanism, and a condensate is a number times a direction and cannot raise a rank; <em>emergence</em> asserts a composite spectrum, which the charge theorem forbids; <em>duplication</em> asserts a copy of a factor of the algebra, and the copy is of the representation; <em>reorganisation</em> asserts rearrangement, and nothing is rearranged — nine directions stay, six are eaten, six arrive.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-operations-and-what-each-requires">1. The three operations, and what each requires</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>operation</th>
+<th>object it acts on</th>
+<th>what must be true</th>
+<th>example in this model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>survives</td>
+<td>a subalgebra</td>
+<td>the vacuum is annihilated by it</td>
+<td>the strong group, $\mathrm{SU}(3)_c$</td>
+</tr>
+<tr>
+<td>breaks</td>
+<td>a complement</td>
+<td>the vacuum does not commute with it</td>
+<td>the sextet, $\mathfrak{m}$</td>
+</tr>
+<tr>
+<td>arrives</td>
+<td>a factor</td>
+<td>the restructuring carries an index</td>
+<td>$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three are not degrees of the same process: <em>survives</em> and <em>breaks</em> are statements about a single algebra and a single vacuum, the vacuum splitting the algebra into a centraliser and a complement — both decided by one computation, $[iD,\cdot\,]$, with $iD$ the direction the vacuum picks — and both therefore reversible in principle, since a different vacuum gives a different split. Arrives is different: it does not say which piece of the algebra survives but that the list of factors has grown, and no computation on $\mathfrak{su}(4)$ alone can produce it, because the list of factors before the restructuring has no weak entries to preserve or destroy.</p>
+<p>Hence three false phrasings: "the weak force survives as a subalgebra", "the weak force emerges from the debris", "the weak force is the complement of the strong group" — all three are phrased in a vocabulary that cannot express arrival, and all three are false for that reason before any calculation is done.</p>
+<h3 id="2-the-rank-account-downward-inside-free-across">2. The rank account: downward inside, free across</h3>
+<p>$$
+\operatorname{rank}\bigl(\text{subalgebra}\bigr)\ \le\ \operatorname{rank}\bigl(\text{algebra}\bigr),\qquad \operatorname{rank}(G\times H)=\operatorname{rank}G+\operatorname{rank}H .
+$$</p>
+<p>Inside one algebra rank is monotone, because a torus of a subalgebra lies in a torus of the algebra; across independent factors rank is additive, because a maximal torus of $G\times H$ is a torus of $G$ times a torus of $H$. The first line forbids the weak force inside $\mathrm{SU}(4)$; the second forbids nothing, because it is not a statement about inclusion — a construction using only the first line will fail, one using the second will succeed if and only if it can produce the factors as separate factors.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>operation</th>
+<th>rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>start</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>breaks</td>
+<td>$\mathrm{SU}(4)\to\mathrm{SU}(3)\times\mathrm{U}(1)$</td>
+<td>$3$, unchanged: $2+1$</td>
+</tr>
+<tr>
+<td>arrives</td>
+<td>$\times\,\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$</td>
+<td>$3+1+1=5$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle row is why the first row's number never changes: a rank-preserving breaking followed by an arrival of two ranks — no step breaks the lemma, and the endpoint has rank five.</p>
+<h3 id="3-the-obstruction-in-its-sharpest-form">3. The obstruction, in its sharpest form</h3>
+<blockquote>
+<p>Theorem. There is no $g\in\mathrm{SU}(4)$ and no subspace $\mathfrak{h}$ of $\mathfrak{su}(4)$ with $\operatorname{Ad}_g\mathfrak{m}=\mathfrak{h}$ and $\mathfrak{h}$ closed under brackets of dimension $6$ — in particular, $\mathfrak{so}(4)$ is not a conjugate of the sextet.</p>
+</blockquote>
+<p>Step one: conjugation preserves brackets, $[gXg^{-1},gYg^{-1}]=g[X,Y]g^{-1}$; so $\operatorname{Ad}_g([\mathfrak{a},\mathfrak{a}])=[\operatorname{Ad}_g\mathfrak{a},\operatorname{Ad}_g\mathfrak{a}]$ and the dimension of the bracket span is an invariant of the orbit. Step two: the invariant differs —</p>
+<p>$$
+\dim[\mathfrak{m},\mathfrak{m}]=9\ \ (\text{it is all of }\mathfrak{u}(3)),\qquad \dim[\mathfrak{so}(4),\mathfrak{so}(4)]=6\ \ (\text{it is all of }\mathfrak{so}(4)),
+$$</p>
+<p>nine is not six, so the two subspaces lie on different orbits.</p>
+<p>Why the number nine matters: the sextet's brackets close on the <em>strong</em> force and on nothing else, so the sextet is not a reservoir of weak directions but a reservoir of adjoint directions — its own algebra regenerates what the strong group already is. In one sentence: a closed set can only be carried to a closed set, and the sextet's closure is nine-dimensional while any six-dimensional closed set's closure is six-dimensional — a dimension count on a closure, which is why it survives every change of basis, ordering and dynamics.</p>
+<h3 id="4-four-dimensions-that-describe-the-relation">4. Four dimensions that describe the relation</h3>
+<p>$$
+\dim\mathfrak{u}(3)=9,\qquad \dim\mathfrak{s}\bigl(\mathfrak{u}(2)\oplus\mathfrak{u}(2)\bigr)=7,\qquad \dim\bigl(\mathfrak{u}(3)+\mathfrak{s}\bigr)=12,
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\dim\mathfrak{u}(3)$</td>
+<td>$9$</td>
+<td>the spatial block plus $B-L$</td>
+</tr>
+<tr>
+<td>$\dim\mathfrak{s}(\mathfrak{u}(2)\oplus\mathfrak{u}(2))$</td>
+<td>$7$</td>
+<td>weak pair plus $B-L$</td>
+</tr>
+<tr>
+<td>their span</td>
+<td>$12$</td>
+<td>$9+7-4$</td>
+</tr>
+<tr>
+<td>their intersection</td>
+<td>$4$</td>
+<td>$\operatorname{span}\{A_{xy},A_{xz},A_{yz},iD\}$</td>
+</tr>
+<tr>
+<td>their Lie closure</td>
+<td>$15$</td>
+<td>all of $\mathfrak{su}(4)$</td>
+</tr>
+<tr>
+<td>the closure defect</td>
+<td>$3$</td>
+<td>the span misses three directions of the fifteen</td>
+</tr>
+</tbody>
+</table></div>
+<p>The intersection is the three group rotation planes plus $B-L$: what the strong group and the weak pair share, in this basis, is the rotation part of the block and the abelian direction, and nothing else. Twelve plus brackets gives fifteen — the two readings generate the algebra between them, which is the algebraic reason they cannot both be exact, since a vacuum annihilated by both would be annihilated by all fifteen generators and $\mathfrak{su}(4)$ is simple. And the three directions in neither are the ones carrying leptoquark content, which is why the weak planes, containing leptoquark components, are not available as factors of the surviving algebra.</p>
+<h3 id="5-why-six-keeps-appearing-and-why-that-is-the-trap">5. Why six keeps appearing, and why that is the trap</h3>
+<p>$$
+\underbrace{15}_{\mathfrak{su}(4)}=\underbrace{9}_{\mathfrak{u}(3)}+\underbrace{6}_{\mathfrak{m}},\qquad \underbrace{15}_{\text{endpoint}}=\underbrace{9}_{\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}}+\underbrace{3+3}_{6}
+$$</p>
+<p>The same fifteen, the same nine, the same six, split two ways: in the first the six is a complement and is not closed, in the second the six is two factors and is closed — the numbers agree and the algebra does not, which is exactly the configuration that produces a plausible and wrong story.</p>
+<p>The wrong story costs nothing to write, because the reader supplies the missing step — that the six can be rearranged into the six — and that step is the one the theorem forbids. The correction is not pedantry: the two splits differ measurably, the first having a six-dimensional subspace whose brackets span nine and the second a six-dimensional subalgebra whose brackets span six — a prediction that depends on the sextet's brackets is a prediction about the first split, and nothing in it knows about the second. Equal dimension is not equal structure: nine plus six open is $\mathfrak{su}(4)$, nine plus three plus three closed is the world after the restructuring, and the difference between the two sixes is closure.</p>
+<h3 id="6-what-an-index-is-and-why-only-an-index-can-arrive">6. What an index is, and why only an index can arrive</h3>
+<p>At a restructuring a theory has four kinds of object: a vacuum, a condensate, a scalar multiplet and a set of couplings. A vacuum cannot carry a factor — it is a point of a coset, and choosing a point removes symmetry, never adds a group. A condensate cannot, by itself: it is a number times a direction, and a direction is annihilated or not annihilated, with no third option. A coupling cannot: it is a number multiplying an invariant, and an invariant is built from the groups that already exist. A scalar multiplet can, and only a multiplet can: a multiplet is specified by its indices, and an index names a space on which a group acts — when a multiplet appears in the spectrum carrying an index, a factor exists whether or not anyone has written it down.</p>
+<p>That is the precise content of "arrives with the index": the weak force is not manufactured, it was never absent from the representation theory, only from the algebra; the restructuring makes the index dynamical by making its scalar condense. And it is why the word is "index" and not "sector": a new sector would be new fields with new couplings — a new group, a new scale, a new dynamics — whereas an index is a property of a field the model already has.</p>
+<p>"Emergent" was the wrong word for two reasons: it presupposed a composite — an emergent symmetry is a symmetry of a composite spectrum, requiring bound states, and this model has none, the charge theorem and the confinement-scale theorem forbidding the composites needed — and it described the wrong direction, since emergence says the group appears from below out of constituents, whereas here it appears from the side out of the representation of one field, the rank rising by two while the constituents stay put. "Arrives" is weaker than "emergent" and it is the weaker claim that is true: the factor is there because the index is there, and the index is there because the restructuring's scalar is a doublet.</p>
+<h2 id="the-ledger-side-by-side">The Ledger, Side by Side</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>the breaking</th>
+<th>the birth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>object acted on</td>
+<td>the algebra $\mathfrak{su}(4)$</td>
+<td>the representation of $\Xi$</td>
+</tr>
+<tr>
+<td>operation</td>
+<td>centraliser of $iD$</td>
+<td>the $\mathbf{2}$ index</td>
+</tr>
+<tr>
+<td>rank change</td>
+<td>$3\to3$</td>
+<td>$3\to5$</td>
+</tr>
+<tr>
+<td>dimension change</td>
+<td>$15\to9$</td>
+<td>$9\to15$</td>
+</tr>
+<tr>
+<td>what is removed</td>
+<td>six directions</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>what is added</td>
+<td>nothing</td>
+<td>six directions, in three plus three</td>
+</tr>
+<tr>
+<td>what it costs</td>
+<td>six vectors at $32v^2$</td>
+<td>one postulated representation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The breaking removes six directions and the birth adds six, at different scales, by different mechanisms, with different statuses — a reader who conflates them concludes that the restructuring does nothing, and a reader who keeps them apart sees the whole structure in two lines. Any claim assigning the weak force a rank inside $\mathfrak{su}(4)$ contradicts the lemma; any claim assigning it a rank beside $\mathfrak{su}(4)$ is compatible with everything here, and there is no third possibility.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Inside an algebra rank is monotone downwards and across factors it is additive, so no subgroup of $\mathrm{SU}(4)$ can hold the weak pair and a factor beside it can.</li>
+<li>The restructuring's breaking is rank-preserving, $3\to3$ and $15\to9$, while its arrival is rank-raising, $3\to5$ and $9\to15$.</li>
+<li>The sextet cannot be conjugated into a six-dimensional closed subalgebra, because its brackets span nine dimensions against six, a dimension count on a closure.</li>
+<li>The two maximal-rank readings share four dimensions, span twelve and close on all fifteen, so one vacuum cannot keep both.</li>
+<li>Only a scalar multiplet, through its index, can bring a factor, which makes the weak force an arrival rather than an emergence.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A single vacuum both lowers the dimension of the algebra it breaks and raises the rank of the factor list through an index, and the two are separate operations on separate objects — which is why the weak force arrives rather than emerges and why the sextet can never be rearranged into it.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The two proof-end steps' full bookkeeping, the checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the position and "not established" paragraphs; the dynamics question of whether the index arrives with or is required by the condensation, which the article states and refuses to answer.</li>
+</ul>
+<p>Kept: both boxed statements; the process name with all five rejected alternatives and their reasons; the three-operation table with the single computation $[iD,\cdot\,]$; the three false phrasings; the two rank formulas; the three-step rank table; the obstruction theorem with its two-step proof and both closure dimensions; the nine-matters reading; the four-dimension display and six-row table with the intersection, closure and defect readings; the two splits of fifteen; the equal-dimension warning and its measurable consequence; the four candidate objects and why only a multiplet works; the index-not-sector distinction; both reasons "emergent" fails; the breaking-versus-birth ledger with $32v^2$ and the one postulated representation; and the exhaustiveness remark.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

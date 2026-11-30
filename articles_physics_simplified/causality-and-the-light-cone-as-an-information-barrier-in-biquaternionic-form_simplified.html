@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Causality and the Light Cone as an Information Barrier in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the material sector the interval between events is the biquaternion norm of their displacement, and its sign — invariant under rotor conjugation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form-simplified"><strong>Causality and the Light Cone as an Information Barrier in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the material sector the interval between events is the biquaternion norm $\langle\tilde Q_{qp}\rangle_{\natural}=\tilde Q_{qp}\tilde Q_{qp}^{\natural}=-c^{2}(\delta r_t')^{2}+\lvert\delta\vec r\rvert^{2}$ of their displacement, and its sign — invariant under rotor conjugation and constant off the cone — makes the light cone a barrier no continuous causal process crosses.</p>
+<p><strong>Symbols:</strong> $\tilde R_\Phi=ir_t'e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ an event in $\mathbb{B}_\Phi$; $\tilde Q_{qp}=\tilde Q_q-\tilde Q_p=ic\,\delta r_t'e_t+\delta\vec r$ a displacement; $\langle\cdot\rangle_{\natural}$ the biquaternion norm, $\tilde Q^{\natural}$ the conjugate; $\preceq$ the causal order; $\mathcal Z$ the zero-divisor cone; $\tilde U_{\mathrm{lor}}$ a Lorentz rotor with $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}^{\natural}=e_t$; $\tilde V_\Phi=\gamma(ice_t+\vec v)$ a four-velocity with $\gamma=(1-\vec v^{2}/c^{2})^{-1/2}$ and $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$; $\gamma_{\mathrm{rel}}$ the relative Lorentz factor, $\beta_i=\lvert\vec v_i\rvert/c$; $\theta_{\mathrm{rpd}}$ the rapidity; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ the d'Alembertian; $J_\pm(p)$ the causal future and past, $E(p)$ the elsewhere; $c$ the local speed of light.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-interval-three-classes-and-the-causal-order">1. The interval, three classes, and the causal order</h3>
+<p>$\langle\tilde Q_{qp}\rangle_{\natural}=-c^{2}(\delta r_t')^{2}+\lvert\delta\vec r\rvert^{2}$, and the minus sign in the time–time term is the algebraic consequence of $i^{2}=-1$, not an independent postulate of the metric; the time orientation is carried by $\mathrm{Sc}(\tilde Q_{qp})=ic\,\delta r_t'$, so $\delta r_t'$ is recovered as $\mathrm{Im}\,\mathrm{Sc}(\tilde Q_{qp})/c$. The three signs define the causal classes: spacelike ($&gt;0$, too far apart for any signal), null ($=0$, joinable by a light signal), timelike ($&lt;0$, joinable by a slower signal). $p\preceq q$ means $\langle\tilde Q_{qp}\rangle_{\natural}\le0$ with $\delta r_t'\ge0$; the relation is reflexive since $\tilde Q_{pp}=0$ has $N=0$ and $\delta r_t'=0$, and it is a partial order, with transitivity following from the triangle inequality in the algebra.</p>
+<h3 id="2-the-cone-is-the-zero-divisor-set-and-the-propagation-locus">2. The cone is the zero-divisor set and the propagation locus</h3>
+<p>$\mathcal Z=\{\tilde Q_1\in\mathbb{B}_\Phi:\tilde Q_1\ne0,\langle\tilde Q_1\rangle_{\natural}=0\}=\{ir_t'e_t+\vec r:\lvert\vec r\rvert=c\lvert r_t'\rvert\}$, the light cone of Minkowski space; a nonzero biquaternion is $N$-degenerate if and only if it is a zero divisor, so every nonzero displacement is invertible except the null ones. The material cone is the idempotent-multiple branch, $\tilde R_\Phi=ir_t'(e_t-i\vec u_x)=2ir_t'\tilde\Pi_{\mathrm{id}}(-\vec u_x)$ with $\tilde\Pi_{\mathrm{id}}(-\vec u_x)=\frac12(e_t-i\vec u_x)$, while the nilpotent branch would require complex spatial components — the cone is the locus at which elements of the algebra fail to be invertible. It is also the propagation locus: $\Box_\Phi f(s)=\langle\tilde P_\Phi\rangle_{\natural}\frac{d^{2}f}{ds^{2}}(s)$ with $\langle\tilde P_\Phi\rangle_{\natural}=-\omega^{2}/c^{2}+\lvert2\pi\vec\nu_\Phi\rvert^{2}$ for the phase $s$, so the massless shell is the cone. It is the common boundary of the three regions, since the norm is continuous and its sign is locally constant off $\mathcal Z$.</p>
+<h3 id="3-the-barrier-the-rotors-preserve-and-why-it-is-a-barrier">3. The barrier the rotors preserve, and why it is a barrier</h3>
+<p>Under $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ the norm is multiplicative and $\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=1$ in $\mathbb{C}$, so $\langle\tilde R_{\Phi,2}\rangle_{\natural}=\langle\tilde R_\Phi\rangle_{\natural}$: the interval and its sign are invariant, and no element of the Lorentz group moves a displacement from one causal class to another. Under $SO^{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$ the future-directed nonzero null elements form one orbit and the three regions are the algebra's invariant strata: two timelike-separated events can be brought to a standard form by a rotor, two spacelike-separated ones cannot be brought to a timelike one. The barrier follows: the sign is invariant under $SU(2)$ and locally constant off the cone, so a physical process that transforms a configuration continuously — a sequence of causal steps — cannot cross from one sign to another except through $\mathcal Z$. The complement of the cone has exactly three connected components, so a continuous worldline reaches the elsewhere only through the cone.</p>
+<h3 id="4-the-relative-velocity-barrier">4. The relative-velocity barrier</h3>
+<p>The contraction $-\frac{1}{c^{2}}\mathrm{Sc}(\tilde V_{\Phi,1}\tilde V_{\Phi,2}^{\natural})=\gamma_1\gamma_2(1-\beta_1\beta_2\cos\theta)\equiv\gamma_{\mathrm{rel}}$ is the relative Lorentz factor, with $\theta$ the angle between the velocities. Squaring gives $\gamma_{\mathrm{rel}}^{2}-1=\frac{g(\theta)}{(1-\beta_1^{2})(1-\beta_2^{2})}$ with $g(x)=\beta_1^{2}\beta_2^{2}x^{2}-2\beta_1\beta_2x+\beta_1^{2}+\beta_2^{2}-\beta_1^{2}\beta_2^{2}$ for $x=\cos\theta$; its vertex is at $x_0=1/(\beta_1\beta_2)&gt;1$, so on $[-1,1]$ the minimum is at $x=1$, giving $g\ge(\beta_1-\beta_2)^{2}\ge0$. Hence $\gamma_{\mathrm{rel}}\ge1$ with equality only for $\vec v_1=\vec v_2$; since $v_{\mathrm{rel}}=c\sqrt{1-\gamma_{\mathrm{rel}}^{-2}}$, every pair of distinct observers has $v_{\mathrm{rel}}&lt;c$ — the contraction of two future timelike four-velocities is bounded above by $-c^{2}$, attained only at coincidence. Two evaluations fix the formula: for $\vec v_1=0.6c\,\vec u_x$ and $\vec v_2=0.8c\,\vec u_x$, $\gamma_{\mathrm{rel}}=\frac54\cdot\frac53(1-\frac{12}{25})=\frac{13}{12}\approx1.0833333$ and $v_{\mathrm{rel}}=\frac{5}{13}c\approx0.3846154\,c$, the velocity-subtraction value; for $\vec v_1=0.6c\,\vec u_x$ and $\vec v_2=0.6c\,\vec u_y$, $\gamma_{\mathrm{rel}}=(\frac54)^{2}=\frac{25}{16}=1.5625$ and $v_{\mathrm{rel}}=\frac{\sqrt{369}}{25}c\approx0.7683749\,c$.</p>
+<h3 id="5-the-rapidity-barrier">5. The rapidity barrier</h3>
+<p>A boost is generated by $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ with $\tanh\theta_{\mathrm{rpd}}=v/c$, $\cosh\theta_{\mathrm{rpd}}=\gamma$, $\sinh\theta_{\mathrm{rpd}}=\gamma\beta$; rapidity is additive, so two boosts along a common direction compose to the summed rapidity and velocities compose by $w=\frac{v_1+v_2}{1+v_1v_2/c^{2}}$. The velocity is a bounded monotone function, $\beta=\tanh\theta_{\mathrm{rpd}}\in(-1,1)$ for every finite real $\theta_{\mathrm{rpd}}$, approached only as $\theta_{\mathrm{rpd}}\to\infty$: $1-\tanh\theta_{\mathrm{rpd}}=\frac{2}{\exp(2\theta_{\mathrm{rpd}})+1}\to0$. A finite composition of boosts has finite total rapidity, hence speed strictly below $c$; reaching the cone would need infinite rapidity, and no finite sequence of subluminal operations attains it. The bound covers fixed rapidities — changes between inertial frames; a rotor whose rapidity varies along the trajectory is not covered.</p>
+<h3 id="6-the-analytic-barrier-the-automorphisms-and-the-information-form">6. The analytic barrier, the automorphisms, and the information form</h3>
+<p>The cone is the characteristic cone of $\Box_\Phi=\partial^{2}/\partial R_{1t}^{2}+\Delta_\Phi$, so the standard finite-propagation-speed theorem for hyperbolic operators confines the support of a solution to the causal future of its source — the barrier is analytic as well as geometric. A causal bijection of Minkowski space is a Lorentz transformation composed with a translation and a positive dilation (Aleksandrov–Zeeman), so the cone and its time orientation characterize the relativity group rather than merely being preserved by it; within the full Lorentz group the proper orthochronous component is the one realized by rotors with $\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=e_t$. In information-theoretic form, with $J_{+}(p)=\{q:p\preceq q\}$, $J_{-}(p)=\{q:q\preceq p\}$ and $E(p)=\mathbb{B}_\Phi\setminus(J_{+}(p)\cup J_{-}(p))$: a signal emitted at $p$ can be received exactly at the events of $J_{+}(p)$, with delay bounded below by the straight-line light travel time, and no admissible signal connects $p$ to any event of $E(p)$. The honest qualification is that the second statement is a physical postulate, not a theorem of the algebra: the algebra contains spacelike elements with $N&gt;0$ and assigns them an inverse and a well-defined norm. There is no corresponding barrier for observers at a single event: two observers may coincide and separate, and each later event of either worldline lies in the causal future of that coincidence.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the exclusion of spacelike signalling as a theorem of the algebra; that exclusion is a physical postulate. It does not extend the relative-velocity and rapidity bounds to a rotor whose rapidity varies along the trajectory, nor to accelerated frames. It does not claim a barrier between observers at a single event. It does not use "information" in a quantum sense: a signal is a physical process that can carry a message, and the question is which pairs of events can be joined by one — this is classical. The theorem on causal bijections is cited as the standard Aleksandrov–Zeeman result, not reproved.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The interval is the biquaternion norm of the displacement, whose sign sorts pairs of events into spacelike, null and timelike, and the causal order is a partial order.</li>
+<li>The cone is the zero-divisor set, the propagation locus and the common boundary of the three regions.</li>
+<li>Rotor conjugation preserves the norm, so the causal classes are invariant strata and a continuous process crosses them only through the cone.</li>
+<li>The contraction of two four-velocities gives $\gamma_{\mathrm{rel}}\ge1$, so distinct observers have relative speed below $c$, and rapidity $\beta=\tanh\theta_{\mathrm{rpd}}$ puts the barrier at infinite rapidity.</li>
+<li>The cone is the characteristic cone of the wave operator, causal bijections are Lorentz transformations up to translation and dilation, and the information form separates what can be exchanged from what cannot.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the biquaternion norm's sign is invariant under rotor conjugation and locally constant off its vanishing set, the light cone divides events into an inside reachable by signals and an elsewhere unreachable by any continuous causal process, and the same barrier appears as $\gamma_{\mathrm{rel}}\ge1$ and as infinite rapidity.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The transitivity and antisymmetry proofs' details; the orbit-structure proof; the symmetric-cone remark; the extensive companion-article list; the notation table and further reading; the summary's numbered restatement.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the interval and trichotomy; the causal order's reflexivity and transitivity; the cone's zero-divisor, idempotent, propagation and boundary properties; norm invariance, orbits and the topological barrier; the full relative-velocity proof and both numerical evaluations; rapidity additivity and its boundary; the analytic barrier; Aleksandrov–Zeeman; the information form and its postulate status; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

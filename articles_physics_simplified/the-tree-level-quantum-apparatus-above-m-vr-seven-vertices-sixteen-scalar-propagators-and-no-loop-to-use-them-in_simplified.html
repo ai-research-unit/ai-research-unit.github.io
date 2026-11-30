@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The tree corner has no apparatus of its own: an apparatus is what a loop needs — propagators, vertices, symmetry factors, a fixing and ghosts — and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tree-level-quantum-apparatus-above-math0-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in-simplified"><strong>The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The tree corner has no apparatus of its own: an apparatus is what a loop needs — propagators, vertices, symmetry factors, a fixing and ghosts — and the corner is defined by putting the loop order to zero, so the machinery is the general one, present but unused, and a corner that changes no vertex cannot print a new rule.</p>
+<p>No: the apparatus is the general one unchanged — seven vertex types, the sixteen-component scalar and the fifteen connections, one gauge parameter, and no loop in which to use them.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-corner-is-a-cut-in-the-loop-coordinate-and-in-nothing-else">1. The corner is a cut in the loop coordinate and in nothing else</h3>
+<p>The Lagrangian is not rewritten, no row is removed, no coupling is set to zero and no field is integrated out: the eleven rows, seven vertex types and fifteen constants are the same before and after, because a loop is not a row. What the corner removes is four corrections that are not rows — the running with $b_0=26/3$, the one-loop potential, the trace anomaly and the zero-point sum — none of which is a vertex and none of which changes a propagator at tree level, so the apparatus remains exactly the general apparatus.</p>
+<p>The expansion parameter is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.53\%$ at $M_P$, and it is an error bar and not a coupling in a vertex: no rule carries $\alpha_4/\pi$, because a loop correction is what the number multiplies and the loop is what the corner sets to zero.</p>
+<h3 id="2-the-seven-vertex-types-unchanged">2. The seven vertex types, unchanged</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>fields</th>
+<th>carries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>three-connection</td>
+<td>three connections</td>
+<td>$g_4f_{abc}$</td>
+</tr>
+<tr>
+<td>four-connection</td>
+<td>four connections</td>
+<td>$g_4^2$</td>
+</tr>
+<tr>
+<td>fermion–connection</td>
+<td>two fermions and one connection</td>
+<td>$g_4t_a$</td>
+</tr>
+<tr>
+<td>scalar–connection two-point</td>
+<td>two scalars and one connection</td>
+<td>$g_4$</td>
+</tr>
+<tr>
+<td>scalar–connection three-point</td>
+<td>two scalars and two connections</td>
+<td>$g_4^2$</td>
+</tr>
+<tr>
+<td>scalar self-coupling</td>
+<td>four scalars</td>
+<td>$\lambda_1,\dots,\lambda_4$</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>two fermions and one scalar</td>
+<td>$y,y'$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The list is the general one and the corner does not contract it: a tree amplitude is a product of these vertices and propagators with no closed loop, the same rules read at the lowest order of the loop expansion. The one place a tree reader might expect a change is the scalar cubic, absent by the ledger at every loop order because $\operatorname{tr}\Xi^3$ is declined rather than generated. And the vertex ratio is the tree statement worth carrying: the quartic is the commutator's square, so $g_{AAAA}=g_{AAA}^2$ at tree level and a loop spoils the relation through the one running coupling — the phase's analogue of $g=2$, a tree relation a loop corrects and therefore a number the tree corner cannot see.</p>
+<h3 id="3-the-propagators-at-the-vacuum">3. The propagators at the vacuum</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>count</th>
+<th>mass$^2$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen connections</td>
+<td>$15$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the fifteen ghosts</td>
+<td>$15$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the sixteen Weyl fields</td>
+<td>$16$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the traceless scalar block</td>
+<td>$15$</td>
+<td>$\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>the scalar trace</td>
+<td>$1$</td>
+<td>$\mu_{\Xi}+4\mu_s$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The sixteen tree values are the scalar masses squared, and the $15+1$ split is $\mathrm{U}(4)$'s; the connections and the fermions are massless at this vacuum, so every vector and every fermion propagator is the massless one, and the scalar propagator has two forms — one on the traceless block, one on the trace — and that difference is the only mass splitting the tree corner has.</p>
+<p>The gauge parameter is one: the fixing is the general one, with a common $\zeta$ if the four functionals are weighted together, the ghost propagators are massless at this vacuum, and the ghost–connection vertex remains because the vacuum does not remove it, though it belongs to the fixing's row and not to the seven. No propagator mixes with another, because no direction of the adjoint is distinguished at $\Xi=0$. And the propagators are not used at tree order to close a loop but to build external legs and internal lines: the same lines, the same vertices, and no closed circuit.</p>
+<h3 id="4-what-the-corner-cannot-supply">4. What the corner cannot supply</h3>
+<p>No running: a running coupling needs a loop, and with the loop order at zero $g_4$ is a number and $b_0=26/3$ is a statement about the order above it, so the apparatus has no renormalisation-scale dependence. No width: a width needs a channel that opens, and the sixteen Weyl fields are massless, the scalar cubic is declined and the only massive states are the scalars, whose sector has no three-point vertex — so no propagator carries a width and the tree apparatus is a set of stable lines. No bound state: one needs a resummation or a non-perturbative input, and the corner has neither — the apparatus can describe scattering and cannot describe a pole that is not in the Lagrangian. And no new gauge parameter: the fixing is the general one with the same $\zeta$, and a tree corner that changed the gauge structure would have changed a row, and no row moves.</p>
+<h3 id="5-the-scope">5. The scope</h3>
+<p>Above $M_{\mathrm{VR}}$, at loop order zero, with the full $\mathrm{SU}(4)$ Lagrangian and the vacuum $\Xi=0$; the tree masses are the sixteen scalar masses, fifteen at $m^2=\mu_{\Xi}$ and the trace at $m^2=\mu_{\Xi}+4\mu_s$, and the connections and fermions are massless at this vacuum.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The tree corner is a cut in the loop coordinate only, so the eleven rows, seven vertex types and fifteen constants are unchanged, because a loop is not a row.</li>
+<li>What it removes — the running with $b_0=26/3$, the one-loop potential, the trace anomaly and the zero-point sum — are four corrections and not vertices.</li>
+<li>All seven vertex types are present, including the relation $g_{AAAA}=g_{AAA}^2$ that a loop would spoil, while the scalar cubic is declined by the ledger at every order.</li>
+<li>The propagators are the massless ones for the fifteen connections, fifteen ghosts and sixteen Weyl fields, plus the scalar's $15+1$ split at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_s$, with one gauge parameter and no mixing.</li>
+<li>No running, width, bound state or new gauge parameter is available, and the only number the corner supplies is the error bar $\alpha_4/\pi$ — $1.85\%$ at $M_X$ and $0.53\%$ at $M_P$ — which is not a Feynman rule.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The tree-level apparatus is the general apparatus used with no closed loop: seven unchanged vertex types, the usual massless and scalar propagators, one gauge parameter, and an error bar $\alpha_4/\pi$ instead of any new rule.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, the notation table and further reading; the position paragraph naming the parent article.</li>
+</ul>
+<p>Kept: the boxed refusal; the cut argument and the four corrections; both error percentages; the full seven-type table; the cubic's absence and the vertex ratio; the full propagator table with the $15+1$ remark; the single gauge parameter and no-mixing statement; all four impossibilities; and the scope with both scalar masses.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

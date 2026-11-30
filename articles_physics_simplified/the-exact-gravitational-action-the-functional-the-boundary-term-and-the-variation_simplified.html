@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Exact Gravitational Action: The Functional, the Boundary Term and the Variation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The framework has one gravitational action, exact at second order in the frame perturbation and varied to the linearised Einstein tensor, but no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation-simplified"><strong>The Exact Gravitational Action: The Functional, the Boundary Term and the Variation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The framework has one gravitational action, exact at second order in the frame perturbation and varied to the linearised Einstein tensor, but no exact functional in frame letters; the obstacle is not the functional, which Lovelock's theorem fixes to $aR-2\Lambda$ in four dimensions, but three missing pieces — the exact frame-written action, the Gibbons–Hawking–York boundary term, and a matter source that is not traceless — plus the coefficients.</p>
+<p><strong>Symbols:</strong> $\tilde E_{\Phi,\imath}\in\mathbb B_\Phi$ the frame field, $\vec\Gamma_\imath$ a connection, $G_{\imath\jmath}$ and $g$ the Gram metric and metric with determinant $\det G$, $R$ the scalar curvature, $\Lambda$ the cosmological constant, $\tilde F_{\imath\jmath}=\partial_\imath\vec\Gamma_\jmath-\partial_\jmath\vec\Gamma_\imath+[\vec\Gamma_\imath,\vec\Gamma_\jmath]$ the curvature two-form; $\mathrm{Sc}$ the scalar part, $\langle\cdot,\cdot\rangle_{\natural}$ the bilinear form, $\mathrm{tr}$ the trace, $\Box_{g,\Phi}$ the connection Laplacian, $\tilde F_\imath D_\imath$ the biquaternion Dirac operator, $(\cdot)^{2}$ its square; $T_{\imath\jmath}$ the symmetric source, $\tilde{\mathcal T}$ its biquaternion packaging, $\rho$ and $p$ energy density and pressure, $\mathfrak U_0,\mathfrak U_\imath$ the fluid frame legs with $\lambda_0^{2}=\rho$, $\lambda^{2}=p$; $K$ the trace of the extrinsic curvature, $h$ the induced Gram matrix, $n_\imath$ the unit normal, $\varepsilon_\imath$ signature signs; $G$ Newton's constant, $c$ the light speed, $\kappa$ the gravitational coupling, $M$ the manifold and $\partial M$ its boundary.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-an-action-needs-and-the-one-thing-the-algebra-cannot-supply">1. What an action needs, and the one thing the algebra cannot supply</h3>
+<p>A local action in four dimensions needs a scalar density, a volume element, a derivative, and a boundary term; the algebra has the scalar part $\mathrm{Sc}$, the bilinear form and the determinant of the matrix image, but every operation it owns is algebraic — products, the natural involution, the scalar part, the determinant — and a derivative is not among them. The algebra can constrain the <em>algebraic shape</em> of an integrand, but not its derivative order, and no algebra counts derivatives: $SU(3)\times SU(2)\times U(1)$ does not, the tangent space of a manifold does not, and a derivative order is a choice made outside any of them. What the algebra can do instead, and it is the more important half, is write every operator on the menu: the menu is finite at any given dimension — with the frame dimensionless and $\partial$ of dimension one — so the selection problem is not "which algebraic combination" but "which derivative order".</p>
+<h3 id="2-the-natural-algebra-action-is-not-einsteins">2. The natural algebra action is not Einstein's</h3>
+<p>The functional the algebra suggests most strongly is the quadratic one, $S_{\mathrm{YM}}[\vec\Gamma]=\int d^{4}x\sqrt{|\det G|}\,\mathrm{Sc}(\tilde F_{\imath\jmath}\tilde F_{\imath\jmath}^{\natural})$, the exact analogue of the Maxwell action the corpus already varies. Einstein's is a different functional of different variables, $S_{\mathrm{EH}}[g]=(1/16\pi G)\int d^{4}x\sqrt{|g|}\,R[g]$, second order in the metric and linear in its second derivatives, whose variation gives second-order equations with the wave operator on the trace-reversed perturbation as principal symbol.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>natural algebra action</th>
+<th>Einstein–Hilbert action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>variable</td>
+<td>a connection $\vec\Gamma_\imath$</td>
+<td>a frame / metric</td>
+</tr>
+<tr>
+<td>derivative order</td>
+<td>one derivative of a connection</td>
+<td>two derivatives of a frame</td>
+</tr>
+<tr>
+<td>mass dimension in four dimensions</td>
+<td>four</td>
+<td>four</td>
+</tr>
+<tr>
+<td>local invariance</td>
+<td>frame-route local Lorentz freedom</td>
+<td>diffeomorphism invariance</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two comparisons commonly got wrong: the two cannot be separated by dimensions, since both integrands have mass dimension four, so no scaling argument distinguishes them and any claim that the algebra's natural action is the only marginal one is false; and they cannot be separated by local invariance, since both are invariant under their respective groups and the frame route's local Lorentz freedom is exactly the redundancy the Hilbert action has. What separates them is derivative order and variable — one derivative of a connection against two derivatives of a frame — and the algebra sees neither.</p>
+<h3 id="3-lovelocks-theorem-selects-second-order-field-equations-not-two-derivatives">3. Lovelock's theorem selects second-order field equations, not two derivatives</h3>
+<p>In four dimensions the only symmetric rank-two tensor built from the metric and its first two derivatives, linear in the second derivative and divergence-free, is a combination of the Einstein tensor and the metric; so the only local action $\int d^{4}x\sqrt{|\det G|}\,\mathcal L(g,\partial g,\partial^{2}g)$ invariant under diffeomorphisms and yielding second-order field equations is $\int d^{4}x\sqrt{|\det G|}(aR-2\Lambda)$ up to a total derivative, with $a$ and $\Lambda$ the only free numbers; in five or more dimensions the Gauss–Bonnet combination joins the list, and in four it is itself a total derivative and contributes nothing, which is why four dimensions is special. The theorem does not derive the derivative count from nothing: the premise that does the work is <em>second-order field equations</em>, not <em>two derivatives</em>, and it uses three premises — locality, diffeomorphism invariance and second order — of which the corpus has none as a derived property. What it does settle is that the functional is unique once the premises hold, so writing "the Einstein–Hilbert action" is not a choice among rivals; and it sharpens what a no-go would have to say, namely that no functional of the frame alone can produce a source with a traceless part.</p>
+<h3 id="4-two-constructions-that-work-one-as-a-trace-and-one-as-a-source">4. Two constructions that work, one as a trace and one as a source</h3>
+<p>Route one: the companion article proves the Lichnerowicz identity $(\tilde F_\imath D_\imath)^{2}=-\Box_{g,\Phi}+\frac14R$ for the biquaternion Dirac operator on a curved background, and read backwards it gives the scalar curvature as a trace, $R=\mathrm{tr}[(\tilde F_\imath D_\imath)^{2}+\Box_{g,\Phi}]$, because the constant term contributes $\frac14R$ on each of the four basis elements and $4\cdot\frac14=1$; so the Hilbert action can be written as $S=(1/16\pi G)\int d^{4}x\sqrt{|\det G|}\,\mathrm{tr}[(\tilde FD)^{2}+\Box]$ without naming the Riemann tensor. This is a genuine rewriting and must not be oversold: it is not a derivation, since the right-hand side needs $\Box$, which needs the connection, which is the same datum the left-hand side needs; its virtue is that the Hilbert action becomes algebra-writable with no tensor named, and its limit is that it does not make the choice of two derivatives algebraic. Route two: the natural packaging of a symmetric source is $\tilde{\mathcal T}=\sum_{\imath\jmath}T_{\imath\jmath}\tilde E_{\Phi,\imath}\tilde E_{\Phi,\jmath}^{\natural}$, whose scalar part is the trace, $\mathrm{Sc}\,\tilde{\mathcal T}=\sum_\imath T_{\imath\imath}$; for a perfect fluid $T=\mathrm{diag}(\rho,p,p,p)$ this gives $(-\rho+3p)e_t$, so the two independent functions collapse to one combination. But the carrier is not the missing object: no single-element packaging can be faithful, and the perfect fluid with $\mathfrak U_0=-\lambda_0e_t$, $\mathfrak U_\imath=\lambda\vec e_\imath$, $\lambda_0^{2}=\rho$, $\lambda^{2}=p$ has Gram matrix exactly $\mathrm{diag}(\rho,p,p,p)$ — the two functions are squared leg norms and are independent, the traceless part living in the <em>shape</em> of the frame rather than in a trace, and the count $10&gt;8$ forbids only the single-element carrier, not the frame. So the action problem is a pairing problem: an action pairs a field with a source through an integral, and the framework's only integral is the scalar part, which is a trace.</p>
+<h3 id="5-the-boundary-term-and-what-is-owed">5. The boundary term, and what is owed</h3>
+<p>Varying the Hilbert action gives a bulk term and a surface term, and the surface term contains the <em>normal derivative</em> of the metric variation; holding $\delta g_{\imath\jmath}=0$ on the boundary does not kill it, because the normal derivative is still free. The repair is the Gibbons–Hawking–York term, $S_{\mathrm{GHY}}=(c^{4}/8\pi G)\int_{\partial M}d^{3}x\sqrt{|\det h|}\,K$, with $K$ the trace of the extrinsic curvature of the boundary in the ambient metric; its variation cancels the normal-derivative piece exactly, leaving a surface term that vanishes under $\delta g_{\imath\jmath}|_{\partial M}=0$. The sign: $K$ changes sign with the orientation of $n_\imath$, and the cancellation is exact only when the normal's convention matches the one used in the bulk variation — the one place in the construction where a bookkeeping choice is decisive. It costs something: the term is built from the extrinsic curvature of the boundary, which is a frame object the corpus supplies only in part; and the corpus already leans on it, since the entropy $A/4G$ is obtained from the Euclidean action, where the bulk term vanishes on shell and the York term survives. Four items are owed, in the order they would be paid: the exact functional in frame letters, $S=(1/16\pi G)\int d^{4}x\sqrt{|\det G|}\,R$ with no tensor named; its variation with respect to the frame, reproducing the Einstein equation with non-linear terms intact, and with respect to the connection, reproducing metric compatibility and vanishing torsion; the boundary term with its two missing objects, the induced Gram matrix of the boundary's legs and the extrinsic curvature of its normal; and the matter part, producing a source that is not traceless, whose carrier is the frame and whose dynamics the functional must still supply. Not on the list, and why: the coefficients — Lovelock leaves two constants at two derivatives and four at four, this article calibrates none, and the Newtonian limit fixes $\kappa^{2}=16\pi G/c^{4}$ uniquely.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the framework has no gravitational action: the sector carries one, exact at second order in the frame perturbation. It does not claim the natural algebra action is Einstein's, nor that dimensions or local invariance separate them. It does not claim the trace identity derives the Hilbert action: it presupposes the connection. It does not claim a single biquaternion can carry a general symmetric source. It does not claim the boundary term is supplied by the algebra in full, nor that $\mathrm{sym}^{4}S$-type apparatus makes the derivative choice algebraic. It does not claim the gap is an inconsistency or that the algebra is too small: the ingredients are present and the operators sit on a finite menu. It does not claim any coefficient is derived here.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>An action needs a scalar density, a volume element, a derivative and a boundary term, and the algebra lacks only the derivative.</li>
+<li>The algebra's natural quadratic action is a Yang–Mills functional, which differs from Einstein's by derivative order and variable, not by dimension or invariance.</li>
+<li>Lovelock's theorem fixes the functional to $aR-2\Lambda$ once locality, diffeomorphism invariance and second-order equations are assumed, and those premises are not derived.</li>
+<li>The scalar curvature can be written as $\mathrm{tr}[(\tilde FD)^{2}+\Box]$ and the source can be carried by a frame's Gram matrix, but neither is a derivation and neither is a single algebra element.</li>
+<li>The boundary term is the Gibbons–Hawking–York functional with its sign convention, and four items remain owed, in order, with the coefficients calibrated only by the Newtonian limit.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The functional is not the problem — Lovelock fixes it — the problem is that the exact frame-written action, its boundary term and a faithful source are owed, while the algebra supplies no derivative and no single-element carrier for a rank-two source.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The sector-by-sector ledger of actions in the corpus; the Jordan differential-forms route and other external proposals; the variational identity in full detail; the summary of notation and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the four requirements and the missing derivative; the Yang–Mills versus Einstein–Hilbert comparison with its two common errors; Lovelock with its premises and consequences; the trace identity, its virtue and limit; the source packaging, the perfect-fluid Gram matrix and the $10&gt;8$ count; the GHY term with sign and $A/4G$; the four owed items and the coefficient statement; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

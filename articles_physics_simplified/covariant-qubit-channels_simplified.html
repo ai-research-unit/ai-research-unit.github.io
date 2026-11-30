@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Covariance under conjugation by every unit rotor cuts the qubit channels down to the one-parameter mixture family, unitality gives that family its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="covariant-qubit-channels-the-mixture-family-unitality-and-choi-rank-simplified"><strong>Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/covariant-qubit-channels.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Covariance under conjugation by every unit rotor cuts the qubit channels down to the one-parameter mixture family $\mathcal E_\imath(\tilde Q)=(1-\digamma_{\mathrm{mix}})\tilde Q+\digamma_{\mathrm{mix}}\mathrm{Sc}(\tilde Q)e_t$, unitality gives that family its arrow of time, and the abandoning of multiplicativity is counted by the Choi rank, which for the mixture is $4$ for every $\digamma_{\mathrm{mix}}$ greater than $0$ up to $1$.</p>
+<p><strong>Symbols:</strong> $\tilde Q\in\mathbb{B}$ an algebra element with $\mathbb{B}\cong M_2(\mathbb{C})$, $\dim_\mathbb{C}\mathbb{B}=4$ and $\dim_\mathbb{R}\mathbb{B}=8$; $\mathbb{B}=\mathbb{B}_\Phi\oplus\mathbb{B}_\Psi$, each sector four real dimensions; $\tilde Ϛ_\Psi=\frac12(e_t+i\vec s_\Psi)$ a state; $M$ a real $3\times3$ matrix and $\vec t\in\mathbb{R}^{3}$ the affine Bloch data; $\tilde\Upsilon_l$ Kraus operators; $\mathcal E$ a channel; $\digamma_{\mathrm{mix}}$ the mixture weight; $c=1-\digamma_{\mathrm{mix}}$; $r=\lvert\vec s_\Psi\rvert$ the Bloch radius; $N=\frac14(1-r^{2})$ the norm; $g$ a Kraus weight.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-no-channel-is-internal-simplicity-is-the-reason">1. No channel is internal: simplicity is the reason</h3>
+<p>$\mathbb{B}$ is simple — its only two-sided ideals are $0$ and itself — so a nonzero algebra endomorphism is injective, and an injective endomorphism of a finite-dimensional algebra is an automorphism, hence inner and unitary conjugation; the chain is boxed as multiplicative $\Leftrightarrow$ Choi rank $1$ $\Leftrightarrow$ conjugation by a unit $\Leftrightarrow$ $N$ preserved. Verified on a random inner endomorphism $\mathcal E(\tilde Q)=\mathcal G\tilde Q\mathcal G^{-1}$ of unit determinant: multiplicativity to $5.0\times10^{-16}$, unitality to $2.6\times10^{-16}$. So a channel is exactly a map that has given up the product: irreversibility and non-multiplicativity are one statement, and it is not about size. A Lorentz boost is a congruence with a single factor preserving $N$, but it does not preserve $2\mathrm{Sc}$, so it is not a state map at all.</p>
+<h3 id="2-covariance-selects-the-mixture-family">2. Covariance selects the mixture family</h3>
+<p>A channel acts affinely, $\vec s_\Psi\mapsto M\vec s_\Psi+\vec t$; requiring $\mathcal E(\tilde U\tilde Q\tilde U^{*})=\tilde U\mathcal E(\tilde Q)\tilde U^{*}$ for every unit rotor $\tilde U$ twirls the data, and averaging $RMR^{\mathsf T}$ over the rotation group gives $\frac13\operatorname{tr}(M)I$, so what survives is $\mathcal E_\imath(\tilde Q)=(1-\digamma_{\mathrm{mix}})\tilde Q+\digamma_{\mathrm{mix}}\mathrm{Sc}(\tilde Q)e_t$, i.e. $\vec s_\Psi\mapsto(1-\digamma_{\mathrm{mix}})\vec s_\Psi$ — the mixture with the centre at weight $\digamma_{\mathrm{mix}}$. It is covariant, trace-preserving and centre-fixing, and covariance holds to $3.3\times10^{-16}$ over three hundred random unitaries and states. Two conditions bound the affine data: trace preservation $\sum_l\tilde\Upsilon_l^{*}\tilde\Upsilon_l=e_t$ keeps a state a state, and unitality $\sum_l\tilde\Upsilon_l\tilde\Upsilon_l^{*}=e_t$ keeps the centre fixed; the second is not implied by the first — dephasing satisfies both, amplitude damping only the first.</p>
+<h3 id="3-three-boundaries-and-the-physical-segment">3. Three boundaries, and the physical segment</h3>
+<p>With $c=1-\digamma_{\mathrm{mix}}$ the family is $\digamma_{\mathrm{map},c}(\tilde Ϛ)=c\tilde Ϛ+(1-c)\mathrm{Sc}(\tilde Ϛ)e_t$, whose Choi eigenvalues are $\frac{1+3c}{2}$ once and $\frac{1-c}{2}$ three times, and for a pure input the image's eigenvalues are $\frac12(1+c)$ and $\frac12(1-c)$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Range of $c$</th>
+<th>Range of $\digamma_{\mathrm{mix}}$</th>
+<th>What fails outside</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>complete positivity</td>
+<td>$c\ge-\frac13$</td>
+<td>$\digamma_{\mathrm{mix}}\le\frac43$</td>
+<td>the Choi matrix has a negative eigenvalue</td>
+</tr>
+<tr>
+<td>positivity, so states map to states</td>
+<td>$-1\le c\le1$</td>
+<td>$0\le\digamma_{\mathrm{mix}}\le2$</td>
+<td>the image leaves the ball</td>
+</tr>
+<tr>
+<td>a convex mixture of the state and the centre</td>
+<td>$0\le c\le1$</td>
+<td>$0\le\digamma_{\mathrm{mix}}\le1$</td>
+<td>the map reflects the Bloch vector instead of shrinking it</td>
+</tr>
+</tbody>
+</table></div>
+<p>The physical segment is the last row, and it is forced rather than chosen: a mixture with weight in $[0,1]$ is the only reading under which $\digamma_{\mathrm{mix}}$ is a probability. None of the three is approximate; all follow from the two eigenvalue formulas. The semigroup law is inherited, $\mathcal E_{k_1}\circ\mathcal E_{k_2}=\mathcal E_{k_1+k_2-k_1k_2}$.</p>
+<h3 id="4-unitality-is-the-arrow-of-time">4. Unitality is the arrow of time</h3>
+<p>For a unital channel the Bloch radius cannot grow, so $r'=\lvert M\vec s_\Psi+\vec t\rvert\le r$ implies $N'\ge N$, purity non-increasing and entropy non-decreasing; verified over four hundred random unital channels, each an average of Haar conjugations, with the largest change in radius $r'-r=-1.8\times10^{-4}$ and never positive. The centre is the only state every unital channel fixes: fixed by each conjugation and hence by every average, to $1.6\times10^{-16}$ over two hundred draws. The sign of the escape is the physics: a non-unital channel can lower $N$, which is refrigeration rather than failure — damping with Kraus weight $g=0.447$ takes $r$ from $0.2000$ to $0.8400$ and $N$ from $0.240000$ to $0.073600$.</p>
+<h3 id="5-the-staircase-of-choi-ranks-and-the-two-ceilings">5. The staircase of Choi ranks, and the two ceilings</h3>
+<p>The Choi rank is the minimal number of Kraus operators and, by Stinespring, the minimal environment dimension in a dilation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Choi rank</th>
+<th>Minimal dilated algebra</th>
+<th>Real dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>unitary conjugation</td>
+<td>$1$</td>
+<td>$\mathbb{B}\cong M_2(\mathbb{C})$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>dephasing, damping</td>
+<td>$2$</td>
+<td>$\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$</td>
+<td>$32$</td>
+</tr>
+<tr>
+<td>mixture, depolarising</td>
+<td>$4$</td>
+<td>$M_2(\mathbb{C})\otimes M_4(\mathbb{C})\cong M_8(\mathbb{C})$</td>
+<td>$128$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rank does not interpolate: at $\digamma_{\mathrm{mix}}=0$ the channel is the identity and the rank is $1$, while for every $\digamma_{\mathrm{mix}}$ greater than $0$ up to $1$ the rank is $4$. So the selected channel sits one rung above everything the corpus has dilated: $\mathbb{B}\otimes\mathbb{B}$ covers the rank-$\le2$ channels — dephasing and damping and the one-qubit environment they need. Two ceilings must be kept apart: the fixed ceiling, where a unital family's contraction stops at the centre, and the dimensional ceiling, the Stinespring staircase in which rank $k$ needs an environment of dimension $k$; a channel that stopped nowhere would have rank $1$ and be a rotation.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>The value of $\digamma_{\mathrm{mix}}$ is not derived, and neither is the identity of the bath: covariance, complete positivity and the mixture reading force the shape of the family, not which member a given physical situation realises, nor the temperature at which the bath sits. The classification of qubit channels is imported whole and not improved; the article adds which sub-family survives the algebraic requirements, and at what rank. Irreversibility is never internal — this is a theorem, since a completely positive multiplicative map is a $*$-homomorphism, hence inner, hence unitary conjugation, hence rank $1$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Simplicity of $\mathbb{B}$ makes every multiplicative channel inner, so no channel with an environment lives inside the algebra.</li>
+<li>Covariance under all unit rotors collapses the affine data to the mixture family with one weight.</li>
+<li>Complete positivity, positivity and the mixture reading cut three different ranges of that weight, the last being the physical one.</li>
+<li>Unitality gives the arrow: radius cannot grow, purity cannot rise, and only the centre is universally fixed.</li>
+<li>Choi rank jumps from $1$ to $4$ and never interpolates, so the mixture needs a larger dilation than dephasing or damping.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Covariance leaves only the mixture family, unitality makes it contract, and its Choi rank of $4$ is the price the algebra pays for irreversibility.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The discussion of "admission" as a non-goal; the detailed twirl computation; the comparison of the two ceilings with the compact-sector article; the open questions; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; simplicity and the verified identities; the covariance twirl and the family; the three-boundary table with all ranges; the arrow of time with all four verifications and the damping numbers; the rank table with dimensions and the non-interpolation; the two ceilings; all disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

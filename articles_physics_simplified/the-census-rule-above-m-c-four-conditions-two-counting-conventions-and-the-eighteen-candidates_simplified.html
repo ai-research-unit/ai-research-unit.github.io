@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Census Rule Above $M_{\mathrm{VR}}$: Four Conditions, Two Counting Conventions and the Eighteen Candidates (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Nineteen candidates become eighteen admissible because of one condition — a structure must not be a total derivative — and the structure that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-census-rule-above-math0-four-conditions-two-counting-conventions-and-the-eighteen-candidates-simplified"><strong>The Census Rule Above $M_{\mathrm{VR}}$: Four Conditions, Two Counting Conventions and the Eighteen Candidates (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Nineteen candidates become eighteen admissible because of one condition — a structure must not be a total derivative — and the structure that condition removes here is $\theta_4$, whose removal is not a judgement about importance but the statement that a total derivative integrates to a surface term:</p>
+<p>$$
+19\ \xrightarrow{\ \text{not a total derivative}\ }\ 18 .
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-conditions-and-the-fourth-is-the-one-that-works">1. The four conditions, and the fourth is the one that works</h3>
+<p>A structure is admissible when all four hold: it is a Lorentz scalar; it is invariant under the local $\mathrm{SU}(4)$; it has dimension four or below; and it is not a total derivative. The first condition excludes anything carrying a free vector or spinor index, and $A_{\imath}$ alone fails it and fails invariance as well; the third excludes higher-dimension operators such as $F^3$ and the Pauli term; and the fourth excludes surface terms and with them $\theta_4$. The fourth condition is the one that does work here: the first three are shared with every effective field theory, and the fourth is what makes the census a list of operators rather than a list of integrands, applied identically above and below $M_{\mathrm{VR}}$.</p>
+<p>Dimension four or below is a counting fact: a derivative has dimension one, a vector field one, a scalar one, a fermion $\tfrac32$, and with $d\le4$ the field count is bounded, so the candidate set is finite. Locality is the hidden fourth-and-a-half: the density depends on the fields and finitely many derivatives, which is what stops an infinite tower of $\partial^n$ terms from qualifying.</p>
+<h3 id="2-the-two-counting-conventions-and-where-counts-go-wrong">2. The two counting conventions, and where counts go wrong</h3>
+<p>Two conventions sit on top of the four conditions and neither is a condition. The hermitian conjugate counts once: $\mathcal{O}^{\dagger}$ is not a second structure but the same structure's conjugate, and the pair is written as one row with $+\text{h.c.}$ A structure counts once per field it can be built on, and the coefficient is not looked at — a row exists because the group admits it, and whether its coefficient is zero is a second question answered in a different column, which is why the census can print six zeros as rows and still count what exists.</p>
+<p>These two conventions are where most miscounts happen: a count that double-counted conjugates would report thirty-eight, and a count that dropped zero-coefficient rows would report eleven and call it the group's number — the error the census's ladder is designed to expose.</p>
+<h3 id="3-the-eighteen-by-class-and-the-potential-is-eleven-of-the-nineteen">3. The eighteen, by class, and the potential is eleven of the nineteen</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>count</th>
+<th>rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>curvature square</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>total derivative</td>
+<td>$1$</td>
+<td>$\theta_4$</td>
+</tr>
+<tr>
+<td>fermion kinetic</td>
+<td>$1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>fermion mass</td>
+<td>$1$</td>
+<td>$12$</td>
+</tr>
+<tr>
+<td>scalar kinetic</td>
+<td>$2$</td>
+<td>$3$, and $(\partial\operatorname{tr}\Xi)^2$</td>
+</tr>
+<tr>
+<td>scalar potential</td>
+<td>$11$</td>
+<td>$4$–$9$, $13$–$17$</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$2$</td>
+<td>$10$, $11$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$\mathbf{19}$</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The class sum is $1+1+1+1+2+11+2=19$, and the potential's eleven is the whole story of the count: a doublet's potential has two monomials at degree four or below and a Hermitian $4\times4$ has eleven, by the partition count $1,2,3,5$ for degrees $1,2,3,4$. And there are two kinetic terms for one scalar, of which only one survives normalisation: both are invariant, both dimension four, neither a total derivative, so both are admissible and the second is removed at the next rung — the rule admits it, the normalisation declines it, and the two are related by one field redefinition.</p>
+<h3 id="4-the-one-removal-math37-is-admissible-by-three-conditions-and-excluded-by-the-fourth">4. The one removal: $\theta_4$ is admissible by three conditions and excluded by the fourth</h3>
+<p>$$
+\mathcal{L}_{\theta}=\theta_4\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}=\theta_4\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}K_{\imath},
+$$</p>
+<p>$$
+K_{\imath}=2\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}\bigl(A_{\jmath}\partial_{\kappa}A_{\lambda}-\tfrac{2i}{3}g_4A_{\jmath}A_{\kappa}A_{\lambda}\bigr).
+$$</p>
+<p>It is a Lorentz scalar, it is invariant, and it is dimension four — and it is a total derivative, so it integrates to a surface term, and a surface term is a boundary condition and not a coupling. The broken phase does exactly the same with $\theta_{\mathrm{QCD}}$: there the parameter is "present as a parameter and absent as a row", and $\theta_4$ is that object above $M_{\mathrm{VR}}$, the phrase transferring unchanged. So the parameter stays and the row goes: $\theta_4$ is one of the parameters and none of the rows.</p>
+<h3 id="5-why-the-rule-is-not-modified-here">5. Why the rule is not modified here</h3>
+<p>One could add a fifth condition — "not a topological term" — or subtract the fourth — "total derivatives allowed". Both would produce a different census, and neither would be this one. The rule is stated once and applied twice: above $M_{\mathrm{VR}}$ and below it the same four conditions run on different content, and the difference in the answer comes from the content and not from the rule — which is what makes the two censuses comparable, a rule that changed with the phase making them incomparable. Its provenance is the broken phase's, and the article says so rather than deriving it again.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Four conditions define admissibility — Lorentz scalar, local $\mathrm{SU}(4)$ invariant, dimension four or below, not a total derivative — and the fourth is the one that moves the count here.</li>
+<li>Dimension and locality together bound the candidate set, so the list is finite rather than an infinite tower of derivative terms.</li>
+<li>Two conventions sit on top and are not conditions: conjugates count once and rows exist whatever their coefficient, and miscounting either gives thirty-eight or eleven instead of nineteen.</li>
+<li>The nineteen split as $1+1+1+1+2+11+2$, with the potential's eleven monomials being the whole story and the second scalar kinetic term admitted by the rule but removed by normalisation.</li>
+<li>$\theta_4$ passes the first three conditions and fails the fourth because it integrates to a surface term, exactly as $\theta_{\mathrm{QCD}}$ is present as a parameter and absent as a row below $M_{\mathrm{VR}}$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One condition — no total derivative — turns nineteen candidates into eighteen by removing $\theta_4$, and the rule is the broken phase's applied unchanged to smaller content.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list of seven items, the summary, and the notation table and further reading.</li>
+</ul>
+<p>Kept: all four conditions with their examples; the dimension and locality bounds; both counting conventions with the thirty-eight and eleven miscounts; the class table with the sum; the eleven-monomial explanation; the two kinetic terms and their normalisation; the $\theta_4$ display with $K_{\imath}$; the $\theta_{\mathrm{QCD}}$ parallel; and the argument against modifying the rule.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

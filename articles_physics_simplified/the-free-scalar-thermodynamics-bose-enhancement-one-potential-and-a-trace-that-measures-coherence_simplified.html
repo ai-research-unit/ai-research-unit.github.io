@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Scalar Thermodynamics: Bose Enhancement, One Potential and a Trace That Measures Coherence (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic closure is complete — one density, one potential, one distribution — and its trace is the field&#x27;s variance,, so a thermal bath and a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-scalar-thermodynamics-bose-enhancement-one-potential-and-a-trace-that-measures-coherence-simplified"><strong>The Free Scalar Thermodynamics: Bose Enhancement, One Potential and a Trace That Measures Coherence (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-scalar-thermodynamics-bose-enhancement-one-potential-and-a-trace-that-measures-coherence.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic closure is complete — one density, one potential $\mu$, one distribution — and its trace is the field's variance, $\varepsilon-3p=m^{2}\langle\xi_{\mathrm{scl}}^{2}\rangle$, so a thermal bath and a squeezed vacuum can share a trace while only one of them has entropy: the trace is a measure of coherence and cannot stand in for the entropy.</p>
+<p><strong>Symbols:</strong> $\xi_{\mathrm{scl}}$ the central scalar coefficient of the field; $n$ the number density, $p$ the pressure, $\varepsilon$ the energy density, $\mu$ the chemical potential; $T$ the temperature, $\beta=1/T$; $\omega_{k}$ the mode frequency with $k$ the wave number; $m$ the mass; $g_{*}$ the thermal weight; $s$ the entropy density; $r$ the squeezing parameter; $\xi_{\mathrm{scl},0}$ the coherent amplitude; $\langle\xi_{\mathrm{scl}}^{2}\rangle$ the variance.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-bose-enhancement-leaves-one-free-parameter-and-it-is-math17">1. Bose enhancement leaves one free parameter, and it is $\mu$</h3>
+<p>$n=\int\frac{\mathrm d^{3}k}{(2\pi)^{3}}\frac{1}{e^{\beta\omega_{k}}-1}$ and $p=\frac13\int\frac{\mathrm d^{3}k}{(2\pi)^{3}}\frac{k^{2}}{\omega_{k}}\frac{1}{e^{\beta\omega_{k}}-1}$, with $\mu=0$ for the neutral scalar and the charge's for the charged one. That is the whole of the closure's second datum: this band has one potential and it is $\mu$, not a spin potential, which is why the scalar is the one spin rung with no missing variable. At $T\gg m$: $p=\frac{\pi^{2}T^{4}}{90}$ and $\varepsilon=3p$, with $g_{*}=1$ — the smallest thermal weight in the block and the unit the others are counted in. At $T\ll m$: $n=(\frac{mT}{2\pi})^{3/2}e^{-m/T}$ and $p=nT$, the classical gas and the one regime where the equation of state is $p=nT$ exactly.</p>
+<h3 id="2-the-trace-is-a-variance">2. The trace is a variance</h3>
+<p>One display, and it is the article: $\varepsilon-3p=m^{2}\langle\xi_{\mathrm{scl}}^{2}\rangle$, the field's variance times the mass squared. For a thermal bath at $T\gg m$ the variance is $\langle\xi_{\mathrm{scl}}^{2}\rangle\propto T^{2}$, so the trace is $O(m^{2}T^{2})$ — the mass's suppression of a conformal theory's zero trace. For a coherent state of amplitude $\xi_{\mathrm{scl},0}$ the variance is $\frac{\xi_{\mathrm{scl},0}^{2}}{2}$ and the trace is $\frac{m^{2}\xi_{\mathrm{scl},0}^{2}}{2}$, independent of any temperature; so a cold coherent state and a hot bath can have the same trace, which is the first reason the trace is not a thermometer. For a squeezed vacuum the variance is non-zero and the entropy is zero: the state is pure, its entropy vanishes identically, and its trace is $m^{2}\sinh^{2}r$ for squeezing parameter $r$.</p>
+<h3 id="3-the-four-solutions-and-the-puzzle">3. The four solutions, and the puzzle</h3>
+<p>The vacuum: $\langle\xi_{\mathrm{scl}}^{2}\rangle=0$ at $m\ne0$ only in the Fock vacuum, with $p=\varepsilon=0$ and trace zero. A thermal bath: $p=\frac{\pi^{2}T^{4}}{90}$ at high $T$, trace $O(m^{2}T^{2})$, entropy $s=\frac{2\pi^{2}T^{3}}{45}$. A coherent state: $\langle\xi_{\mathrm{scl}}^{2}\rangle=\frac{\xi_{\mathrm{scl},0}^{2}}{2}$, entropy zero — a classical configuration with a quantum trace. A squeezed vacuum: $\langle\xi_{\mathrm{scl}}^{2}\rangle=\sinh^{2}r$, entropy zero — the state that separates the trace from the entropy and is why the band's trace is called a measure of coherence. Hence neither object recovers the other: no function of the trace gives the entropy, and no function of the entropy gives the trace. Not claimed: the article claims no failure of the closure — the closure is complete — only the negative, exact statement that the trace cannot stand in for the entropy, and that the corpus's habit of reading a trace as a thermometer is valid only for a bath.</p>
+<h3 id="4-the-checks">4. The checks</h3>
+<p>$g_{*}=1$ and $p=\frac{\pi^{2}T^{4}}{90}$ at $T\gg m$; $\varepsilon-3p=m^{2}\langle\xi_{\mathrm{scl}}^{2}\rangle$ vanishes at $m=0$; a thermal bath at $T\gg m$ has $\langle\xi_{\mathrm{scl}}^{2}\rangle\propto T^{2}$; a coherent state has entropy zero and $\langle\xi_{\mathrm{scl}}^{2}\rangle=\frac{\xi_{\mathrm{scl},0}^{2}}{2}$; a squeezed vacuum has entropy zero and $\langle\xi_{\mathrm{scl}}^{2}\rangle=\sinh^{2}r$; and $p=nT$ at $T\ll m$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Bose enhancement fixes the distribution, leaving one potential $\mu$ as the whole of the closure's freedom.</li>
+<li>The high-temperature limit gives $p=\frac{\pi^{2}T^{4}}{90}$ with $g_{*}=1$, and the low-temperature limit the classical gas $p=nT$.</li>
+<li>The trace is the mass squared times the field's variance, hence $O(m^{2}T^{2})$ for a hot bath.</li>
+<li>A coherent state carries a temperature-independent trace and a squeezed vacuum a trace $m^{2}\sinh^{2}r$ with exactly zero entropy.</li>
+<li>So the trace measures coherence rather than temperature, and neither it nor the entropy determines the other.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The free scalar's closure is complete with one potential and one distribution, and its trace is the field's variance — non-zero at zero entropy for both coherent and squeezed states — so it measures coherence and not temperature.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions restatement; the framing of the question and the thesis paragraph in full; the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the one-parameter closure with both temperature limits; the trace as variance with all three cases; the four solutions; the six checks; and the not-claimed note.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The derivative cut is not a corner of the phase beside the others but the premise of the whole category — the condition under which the eleven rows…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-derivative-cut-above-math0-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name-simplified"><strong>The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The derivative cut is not a corner of the phase beside the others but the premise of the whole category — the condition under which the eleven rows are the entire story rather than the first term of one:</p>
+<p>$$
+11\ \text{rows}\ =\ \text{every operator of dimension}\le4;\qquad \text{error}=\frac{E}{\Lambda}\ \text{at the first excluded dimension};\qquad \Lambda\ \text{is not a parameter of this phase}
+$$</p>
+<p>and what the phase does not supply is the radius.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-cut-is-the-premise-not-a-check">1. The cut is the premise, not a check</h3>
+<p>A derivative has dimension one, a vector field one, a scalar one, a fermion $\tfrac32$; with $d\le4$ the field count at each vertex is bounded, and the candidate set is finite — without the cut the set is not finite and the number eleven does not exist. So a reader who writes the eleven rows has already taken the cut, whether or not he has said so, and the article's job is to say what he bought and what he did not pay for. The sharpest difference from the broken phase: there the tower's scale has a floor, $\Lambda&gt;M_W$, because the $W$ is in the content and anything below would have been seen; above VR the content is complete by construction, the census having admitted every field the algebra supplies, so nothing in the phase bounds $\Lambda$ from below and the corner is taken without a radius.</p>
+<h3 id="2-every-row-is-dimension-four-and-the-cut-is-a-ceiling-on-the-row">2. Every row is dimension four, and the cut is a ceiling on the row</h3>
+<p>Rows $1$, $2$, $3$, $6$–$9$, $10$ and $11$ each carry one or more dimension-four operators — $F_{\imath\jmath}F_{\imath\jmath}$; $\bar\xi\gamma_{\imath}D_{\imath}\xi$ with one Lorentz structure; $(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$; the four quartics; and $\bar\xi\Xi\xi$ and $(\operatorname{tr}\Xi)\bar\xi\xi$. Rows $4$ and $5$ carry the only operators below four — $\operatorname{tr}\Xi^2$ and $(\operatorname{tr}\Xi)^2$ are dimension two, and their coefficients $\mu_{\Xi}$ and $\mu_s$ are dimension two as well, so each row totals four. The cut is a ceiling on the row's dimension and not a floor on the operator's, and a mass term sits exactly at the ceiling rather than under it; everything the cut admits is written, which is the claim the word "complete" makes.</p>
+<h3 id="3-the-tower-the-census-excludes">3. The tower the census excludes</h3>
+<p>Four operators of the first two excluded dimensions: $\bar\xi\sigma_{\imath\jmath}\xi F^{\imath\jmath}$ at dimension $5$, an anomalous moment of a massless fermion; $\bar\xi\xi\operatorname{tr}\Xi^2$ at $5$, a mass generated by the scalar's own bilinear; $(\bar\xi\xi)^2$ at $6$, a four-fermion contact term; and $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}$ at $6$, a third-order gauge self-coupling.</p>
+<h3 id="4-the-error-and-the-scale-the-phase-does-not-name">4. The error, and the scale the phase does not name</h3>
+<p>$$
+\frac{\delta\mathcal{L}}{\mathcal{L}}\sim\Bigl(\frac{E}{\Lambda}\Bigr)^{d-4},\qquad\text{so}\qquad \Bigl(\frac{E}{\Lambda}\Bigr)\ \text{for}\ d=5,\quad \Bigl(\frac{E}{\Lambda}\Bigr)^{2}\ \text{for}\ d=6 .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>choice of $\Lambda$</th>
+<th>$E/\Lambda$ at $E=M_X$</th>
+<th>what it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda=M_P$</td>
+<td>$1.9\times10^{-14}$</td>
+<td>the cut is invisible everywhere the phase is used</td>
+</tr>
+<tr>
+<td>$\Lambda=M_X$</td>
+<td>$1$</td>
+<td>the cut fails at the very scale the coupling is matched at</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table quotes the first excluded dimension, which is five, because a truncation's error is set by its first neglected operator and not by its last — the dimension-six entries are smaller by another power, $3.6\times10^{-28}$ at $\Lambda=M_P$, and quoting them instead would be a flattering choice made without a reason. The two rows are not a range but the two ends of an ignorance: $\Lambda=M_X$ is excluded, a truncation that fails at the matching scale not being a truncation, so $\Lambda&gt;M_X$ is a requirement and the phase cannot say how much greater — the error bar of this corner exists and has no value.</p>
+<p>And $M_{\mathrm{VR}}$ is not $\Lambda$: $M_{\mathrm{VR}}$ is where the description ends from below, the group changing there, while $\Lambda$ is where it ends from above, new operators appearing there — two ends of one window, and the phase names neither value. "No scale" is the phase's own declaration that it does not carry one.</p>
+<h3 id="5-what-the-corner-reproduces">5. What the corner reproduces</h3>
+<p>The count eleven, finite because the dimension is bounded and equal to eleven because the content is what it is. The seven interaction types, since a type is a monomial of dimension four or less and the type list is the cut read as a list. The absence of a Pauli term and of a four-fermion term, both above the cut — so a reader who says "the phase has no anomalous moment" is saying "the phase is truncated at four", and the two sentences are the same sentence. And the irrelevance of the tower to every number the phase quotes: $\alpha_4$, $b_0=\tfrac{26}{3}$, the sixteen masses and the eighty brackets are all dimension-four quantities, which a dimension-five operator shifts at order $1/\Lambda$ and a dimension-six at $1/\Lambda^2$ — the corner's error and not a correction the phase can compute.</p>
+<h3 id="6-three-refusals">6. Three refusals</h3>
+<p>It cannot state its own validity: the error is $E/\Lambda$ at the first excluded dimension and $\Lambda$ is unnamed, so the corner cannot say at which energy it stops being true, and a reader who wants to know whether the phase is a good description at $M_P$ gets no answer from the phase. It cannot be improved in place: improving a truncated expansion means computing a coefficient of the next operator, and that coefficient is not a function of the retained ones — the tower has to be matched to something, and above VR there is nothing to match it to, because the phase is the top of the corpus's ladder and not the bottom. And it cannot be checked against a measurement: a truncation is checked by measuring the first neglected coefficient, while the phase's measurements are below $M_{\mathrm{VR}}$, where the group is different and the coefficients are different, so no above-VR tower coefficient is measurable in principle.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The cut bounds the dimension at four, which bounds the field count at each vertex and makes the candidate set finite, so the eleven rows are the truncation and not a list beside it.</li>
+<li>Every row is dimension four, rows $4$ and $5$ reaching four through a dimension-two operator times a dimension-two coefficient, so the cut is a ceiling on the row and not a floor on the operator.</li>
+<li>The tower's first two dimensions supply a Pauli term, a scalar-generated mass, a four-fermion contact and a third-order gauge coupling, none of them written.</li>
+<li>The error is one power of $E/\Lambda$ per dimension above four, $1.9\times10^{-14}$ at $\Lambda=M_P$ and $1$ at $\Lambda=M_X$, and since $\Lambda=M_X$ is excluded, $\Lambda&gt;M_X$ is a requirement the phase cannot quantify.</li>
+<li>The corner reproduces eleven, seven, the absent Pauli and four-fermion terms, and the irrelevance of the tower to $\alpha_4$, $b_0=\tfrac{26}{3}$, the masses and the eighty brackets, while refusing to state its validity, improve in place or be checked.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Eleven rows are every operator of dimension four or below, which is what the cut buys; the error is $E/\Lambda$ at the first excluded dimension and $\Lambda$ is a number the phase does not name, so the corner cannot state its own validity, be improved in place or be checked.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The scope paragraph listing the four conditions, the checks list, the summary, the notation table and further reading.</li>
+</ul>
+<p>Kept: the boxed statement; the field-dimension argument and the no-eleven-without-the-cut claim; the broken-phase floor contrast; the row-by-row dimension table in prose with the $4$/$5$ remark; the four tower operators; the error formula and both tables' values including $3.6\times10^{-28}$; the two-ends-of-ignorance reading; the $M_{\mathrm{VR}}$ versus $\Lambda$ distinction; all four reproductions; and all three refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

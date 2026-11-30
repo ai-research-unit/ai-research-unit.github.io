@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Connection Carrier of the Material Sector: Why the Action Is One-Sided (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The matter field of this framework is an element of the algebra and the connection acts on it by left multiplication, and that single fact decides…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided-simplified"><strong>The Connection Carrier of the Material Sector: Why the Action Is One-Sided (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The matter field of this framework is an element of the algebra and the connection acts on it by left multiplication, and that single fact decides everything else: the carrier is a minimal left ideal, the action is a module action and not an automorphism, and a one-sided action cannot be chiral.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-carrier-is-a-minimal-left-ideal">1. The carrier is a minimal left ideal</h3>
+<p>The connection action is left multiplication, so the carrier must be closed under it; a left ideal is exactly a subspace closed under left multiplication, and a <em>minimal</em> left ideal is one with no proper such subspace — so the carrier is minimal by the demand that the representation be irreducible. For $\mathbb{B}\cong M_2(\mathbb{C})$ the minimal left ideals have complex dimension two, so the carrier is $\mathbb{C}^2$ as a complex vector space; this is the spinor module, and the spin representation is what acts on it.</p>
+<p>The rotor picture: a unit real quaternion — an element of $\mathrm{SU}(2)=\mathrm{Spin}(3)$, the double cover of the spatial rotations — does two different things, and the difference is the whole of this article. It can turn, which is the Hermitian pair $\mathrm{Sd}_{\tilde u}(\vec v)=\tilde u\vec v\tilde u^{*}$ on the vector part, a two-sided map, a similarity, the spatial rotation; or it can carry, which is left multiplication $L_{\tilde u}$ on the module. The matter field is carried and not turned.</p>
+<p>Why one side and not two: a right multiplication does not preserve a left ideal, since $\Xi_{\mathrm{wfn}}a$ need not lie in $I$ when $\Xi_{\mathrm{wfn}}$ does. So the action that carries the ideal is one-sided by necessity, and a two-sided action on a minimal ideal is not available — the structural reason the framework's matter coupling is a left multiplication and cannot be made symmetric in the two sides.</p>
+<h3 id="2-first-result-the-left-family-is-multiplicative-in-its-parameter">2. First result: the left family is multiplicative in its parameter</h3>
+<p>For elements $a,b$ of the algebra, $L_a\circ L_b=L_{ab}$, so $a\mapsto L_a$ is multiplicative: it is a representation of the algebra on itself, the regular one. This matters because a local transformation must compose as the group composes: since the parameter multiplies, a product of two local transformations is the local transformation of the product parameter, and the coupling can be written as a single element multiplying the field — which is what makes</p>
+<p>$$
+D_{\imath}\tilde\Xi=\frac{\partial\tilde\Xi}{\partial R_{\imath}}+i\kappa\,\mathcal{A}_{\imath}\tilde\Xi
+$$</p>
+<p>a covariant derivative rather than a formal symbol. What it does not say: being multiplicative in the parameter does not make the left family an <em>algebra</em> endomorphism, and that is the second result.</p>
+<h3 id="3-second-result-the-single-operator-is-not-an-endomorphism">3. Second result: the single operator is not an endomorphism</h3>
+<p>$L_a(xy)=a\,xy$, whereas $L_a(x)L_a(y)=a\,x\,a\,y$, and the two agree only when $a$ is central; so $L_a$ is a linear map of the algebra to itself, multiplicative in its parameter, and not a homomorphism of the algebra's own product. Consequence for the group: restricted to the unit elements, left multiplication gives a group acting on a module, not a group of automorphisms of the algebra — a symmetry in the automorphism sense, preserving the algebraic structure and hence both sectors and the star, is conjugation, and conjugation is not what the connection does.</p>
+<p>This is the technical form of the sector's central claim: a connection in a non-central generator acts on matter by an operator that is not an automorphism, so the "internal symmetry" reading fails at the level of the definition and not at the level of the physics. The field is a connection on a module, and the geometric reading follows: a connection in the adjoint of $\mathrm{Spin}(3)$ is the spatial part of a spin connection.</p>
+<h3 id="4-third-result-the-left-action-is-the-spin-representation">4. Third result: the left action is the spin representation</h3>
+<p>Restricted from the algebra to the spin group, left multiplication is the representation that carries the spinors: it is irreducible, because the ideal is simple, and its commutant is a division algebra, because the module is simple. The word "spin" is not decorative: the representation a field carries is fixed by its spin, since the group is the spin group, so the carrier is not a choice among representations but the module the algebra has for spin half.</p>
+<h3 id="5-the-trace-discriminator">5. The trace discriminator</h3>
+<p>A unit quaternion $\tilde Q$ can rotate an element, $\tilde QX\tilde Q^{-1}$, or carry it, $\tilde QX$; both are linear, both invertible, and they are not the same operation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Conjugation $\tilde QX\tilde Q^{-1}$</th>
+<th>Left product $\tilde QX$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>multiplicative in the pair</td>
+<td>yes, an inner automorphism</td>
+<td>no, not an endomorphism</td>
+</tr>
+<tr>
+<td>preserves the trace</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>preserves the star</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>preserves Hermiticity</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>Over two thousand random elements and random rotors the trace is preserved by conjugation to a residual of $2\times10^{-15}$, while the left product returns a trace that is generically nonzero — of order one on a normally distributed element; the star is preserved by conjugation for every unitary $\tilde Q$, and never by the left product unless the element is central. Why the trace and not something else: it is the shortest invariant that separates the two, and it separates them exactly, since the trace of a commutator vanishes so any conjugation preserves it while the left product changes it whenever the multiplier is non-central — the discriminator is a proof and not a numerical accident.</p>
+<h3 id="6-what-the-carrier-supplies-and-what-it-does-not">6. What the carrier supplies and what it does not</h3>
+<p>Supplied: a carrier for spin-half matter, irreducible and uniquely determined; a connection action that composes; and the trace criterion identifying it as a module action rather than an automorphism. Imported: nothing — the three results are computations about the algebra. Not supplied: a chiral carrier, because the action is left multiplication and left multiplication ignores the letter, so both chiral values are carried by one module and acted on by one matrix. The carrier is therefore vector-like: the material sector has a carrier, the carrier is a minimal left ideal, the action is left multiplication, and an action that is one-sided cannot be chiral.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The carrier must be closed under left multiplication, so it is a minimal left ideal of $\mathbb{B}\cong M_2(\mathbb{C})$, of complex dimension two — the spinor module — and a right multiplication would not preserve it, so the action is one-sided by necessity.</li>
+<li>The left family is multiplicative in its parameter, $L_a\circ L_b=L_{ab}$, which is what makes the covariant derivative $D_{\imath}\tilde\Xi=\partial_{\imath}\tilde\Xi+i\kappa\mathcal{A}_{\imath}\tilde\Xi$ a genuine covariant derivative.</li>
+<li>Yet a single $L_a$ is not an algebra endomorphism, since $L_a(xy)=a\,xy$ differs from $L_a(x)L_a(y)=a\,x\,a\,y$ unless $a$ is central, so the connection acts as a module action and not as an automorphism.</li>
+<li>Restricted to the spin group the left action is the irreducible spin representation, whose commutant is a division algebra.</li>
+<li>The trace discriminator separates the two operations exactly — conjugation preserves the trace, the star and Hermiticity, the left product preserves none of them, with a residual of $2\times10^{-15}$ over two thousand random cases — so the carrier is a module carrier and not a chiral one.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The matter carrier is the minimal left ideal on which left multiplication acts, and because that action composes but is not an automorphism and cannot read the chirality letter, the material sector has a carrier that is vector-like rather than chiral.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the section "Where the Alternative Filing Is" and the corpus's filing argument, and the citations of the three mathematics articles where the proofs live.</li>
+</ul>
+<p>Kept: the claim; the rotor turn-versus-carry contrast with $\mathrm{Sd}_{\tilde u}$; the minimal-ideal argument with complex dimension two; the right-multiplication obstruction; the multiplicativity result with the covariant derivative display; the non-endomorphism result with both products; the automorphism-versus-module reading and the spin-connection remark; the spin-representation result with simplicity and division-algebra commutant; the full four-row trace table; the two-thousand-case numbers with $2\times10^{-15}$ and order one; the commutator argument; and the supplied/imported/not-supplied ledger.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Particular Case of the SMEFT Lagrangian: Dimension Four, the Coupling-Blind Tower, and Why the Truncation Comes First (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Biquaternion Universe Force-Free is a particular case of the SMEFT Lagrangian, reached by three operations in a fixed order — truncate the tower at…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first-simplified"><strong>A Particular Case of the SMEFT Lagrangian: Dimension Four, the Coupling-Blind Tower, and Why the Truncation Comes First (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> <em>Biquaternion Universe Force-Free</em> is a particular case of the SMEFT Lagrangian, reached by three operations in a fixed order — truncate the tower at dimension four, de-gauge, then cut the field content to one field per spin — and the order is forced because the tower is coupling-blind: contact operators survive the de-gauging ray untouched and Higgs-multiplicity operators diverge under it.</p>
+<p><strong>Symbols:</strong> $\mathcal{L}_{\mathrm{SMEFT}}=\mathcal{L}^{(4)}+\sum_{d\ge5}\frac{C_i}{\Lambda^{d-4}}\mathcal{O}_i$; $\Lambda$ the new-physics scale; $C_i$ the Wilson coefficients; $p$ the momentum; $v$ the vacuum expectation value; $H$ the Higgs doublet with $H^{\dagger}H=(v+h)^2/2$; $g$, $g_{\mathrm{Y}}$, $y_f$, $\varpi_{\mathrm{cpl}}$ the couplings the de-gauging ray touches; $\mathcal{O}_{ll}$ a four-lepton contact operator; $\mathcal{O}_6=(H^{\dagger}H)^3$; $G_F$ the Fermi constant; $M_W$ the $W$ mass.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-objects-have-been-called-the-theory-and-they-have-three-parameter-counts">1. Three objects have been called the theory, and they have three parameter counts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Object</th>
+<th>What it is</th>
+<th>Parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{L}_{\mathrm{SMEFT}}$</td>
+<td>every operator the fields admit</td>
+<td>$19$ plus $\Lambda$ plus the $C_i$, a countable infinity</td>
+</tr>
+<tr>
+<td>$\mathcal{L}^{(4)}$</td>
+<td>the display, the census</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>$\mathcal{L}_{\mathrm{free}}$</td>
+<td>the de-gauged leading term</td>
+<td>$10$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The SMEFT field content is the broken phase's — twelve gauge fields, one real scalar, twelve species in twenty-four chiral slots — and the census's four conditions are: a Lorentz scalar, invariant under the residual group, built from those fields, and of dimension at most four. The fourth condition is the truncation, and with it the enumeration returns forty-seven invariant rows plus two Proca rows, forty-nine; and $18$ constants plus the vacuum angle, $19$.</p>
+<p>So "the theory has nineteen parameters" is a statement about the leading term and nothing else — and the tower's count is $19$ plus $\Lambda$ plus the $C_i$, a countable infinity, not $19$.</p>
+<h3 id="2-the-chain-and-what-each-operation-is">2. The chain, and what each operation is</h3>
+<p>$$
+\mathcal{L}_{\mathrm{SMEFT}}\xrightarrow[\text{remove the tower}]{\ p/\Lambda\to0\ }\mathcal{L}^{(4)}\xrightarrow[\text{change }19\to10]{\text{de-gauging}}\mathcal{L}_{\mathrm{free}}\xrightarrow[\text{reduce the multiplicity}]{\text{field-content truncation}}\mathcal{L}_{\text{Force-Free}}
+$$</p>
+<p>The first operation removes a parameter set — $\Lambda$ and every $C_i$ — and it is an expansion, so its error is a power of $p/\Lambda$; the second changes the surviving set from nineteen to ten; the third changes no parameter's kind and only reduces the multiplicity.</p>
+<p>The last link is inclusion, not identity: $\mathcal{L}_{\mathrm{free}}$ carries twelve vectors, twelve fermions and one real scalar, because de-gauging removes vertices and not multiplicities, while the category carries one field per spin. So "particular case" means: every equation of the force-free category is an Euler–Lagrange equation of the dimension-four SMEFT Lagrangian after de-gauging, restricted to the fields the category keeps.</p>
+<h3 id="3-the-tower-is-coupling-blind">3. The tower is coupling-blind</h3>
+<p>De-gauging acts on $g$, $g_{\mathrm{Y}}$, $y_f$ and $\varpi_{\mathrm{cpl}}$ and nothing else — it is a path in the space of the display's couplings at $v\to\infty$ with the masses held — whereas a tower coefficient $C_i$ is not a function of those couplings.</p>
+<p>Two behaviours, and neither is zero.</p>
+<p>Contact operators pass through untouched: $\mathcal{O}_{ll}=\tfrac12(\bar\ell\gamma_\mu\ell)(\bar\ell\gamma_\mu\ell)$ with coefficient $C_{ll}/\Lambda^2$ contains no $g$, no $y_f$, no $v$ and no $H$, so the ray leaves it and its four-point vertex in place — a theory carrying it has a non-zero vertex count however the couplings are chosen.</p>
+<p>Higgs-multiplicity operators diverge: $\frac{C_6}{\Lambda^2}(H^{\dagger}H)^3=\frac{C_6}{8\Lambda^2}(v+h)^6$ contains $\frac{C_6}{8\Lambda^2}h^6+\frac{3C_6v}{4\Lambda^2}h^5+\frac{15C_6v^2}{8\Lambda^2}h^4+\frac{5C_6v^3}{2\Lambda^2}h^3$. The six-point vertex carries no $v$ and every vertex below it grows — $v^1$, $v^2$, $v^3$ — so the operator is not merely present in the limit but present at every order below it, unbounded as $v\to\infty$. Gauge-field operators sit in the first class with a qualification: a dimension-six three-gluon operator carries powers of $g_s$ through the field strength's definition.</p>
+<h3 id="4-why-the-truncation-comes-first">4. Why the truncation comes first</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Order</th>
+<th>What is computed</th>
+<th>Is it the free layer?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>truncate, then de-gauge</td>
+<td>$\mathcal{L}^{(4)}\big\lvert_{\text{ray}}=\mathcal{L}_{\mathrm{free}}$</td>
+<td>yes, finite and vertex-free</td>
+</tr>
+<tr>
+<td>de-gauge, then truncate</td>
+<td>$\mathcal{L}^{(4)}\big\lvert_{\text{ray}}$ plus the tower at every order</td>
+<td>no, at any truncation order</td>
+</tr>
+</tbody>
+</table></div>
+<p>The second row is not a different answer but an undefined procedure: truncating at dimension $D$ leaves the contact operators of every dimension up to $D$ in place, so the result has vertices for every finite $D$, and letting $D\to\infty$ leaves the Higgs-multiplicity class growing. This is a third non-commutation of limits in the corpus, after the two the approximation lattice carries, and it makes the derivative cut a precondition of the de-gauging rather than a neighbour of it.</p>
+<h3 id="5-the-one-qualification-that-keeps-the-claim-honest">5. The one qualification that keeps the claim honest</h3>
+<p>If the tower is not written by hand but generated by the display's own fields — integrated out, as the $W$ is integrated out to produce the Fermi operator — then its coefficients carry $g^2$ and do vanish under the ray: $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}\to0$ at fixed $M_W$.</p>
+<p>In that reading the two operations do commute, and the reason is that the tower has stopped being independent: a generated tower is a function of the display's parameters, a general tower is not. The two readings must be kept apart — and the distinction cuts both ways, because the Fermi operator is the tower's archetype and exactly the operator the free layer is defined by not containing.</p>
+<h3 id="6-what-this-changes-and-what-it-does-not">6. What this changes, and what it does not</h3>
+<p>The de-gauging arithmetic is untouched, because all of it is at dimension four: $49\to29$ rows, $53\to0$ vertices, $20\to10$ blocks, $19\to10$ parameters, and the trichotomy $10+1+8$. The lattice is untouched: its sixth coordinate is the derivative cut, so the lattice already contained the operation whose priority is established here — what is new is an ordering constraint between coordinates. The free layer's content is untouched: the polar forms, momentum-space forms, free fluids and $\mathrm{SU}(1)$ reading are rewritings, and the chain says where those equations come from, not how they are written.</p>
+<p>What changes is one sentence in three places: the de-gauging article's general case becomes the leading term of the SMEFT Lagrangian, the category's introduction becomes a particular case at that order, and the reader's "particular case of what?" gets an answer.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The SMEFT Lagrangian is $\mathcal{L}^{(4)}$ plus a tower, carrying $19$ parameters plus $\Lambda$ plus every $C_i$; the corpus's display is the first term with its dimension-at-most-four condition acting as the truncation.</li>
+<li>The free layer is reached by truncating, de-gauging $19\to10$, and cutting the field content to one field per spin, the last being inclusion because de-gauging removes vertices and not multiplicities.</li>
+<li>The tower is coupling-blind: $\mathcal{O}_{ll}$ carries no coupling and keeps its four-point vertex through the ray, while $\mathcal{O}_6$ produces $h^6$ and lower vertices scaling as $v$, $v^2$, $v^3$, unbounded as $v\to\infty$.</li>
+<li>Hence truncate-then-de-gauge is finite and vertex-free while de-gauge-then-truncate has vertices at every order — an ordering constraint, not a new coordinate.</li>
+<li>A tower generated by the display's own fields has $G_F/\sqrt2=g^2/8M_W^2\to0$ and does commute, but that is a different reading from a hand-written tower and must not be merged with it.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The force-free layer is the dimension-four SMEFT Lagrangian de-gauged and cut to one field per spin, and the order truncate-then-de-gauge is forced because the tower is coupling-blind — contact operators persist, Higgs-multiplicity operators diverge — unless the tower is generated rather than written, in which case $G_F/\sqrt2=g^2/8M_W^2\to0$ and the operations commute.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's two-errors framing, the enumeration of the broken-phase field content, the table placing the seven Generalities articles, the discussion of why they are one topic rather than seven, the checks list, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the three-object parameter table; the field content and census conditions with the $47+2=49$ and $18+1=19$ counts; the chain with all three operations and their kinds; the inclusion-not-identity argument; the coupling-blind argument with both operator classes and every coefficient in the $\mathcal{O}_6$ expansion; the three-gluon qualification; the order table and the undefined-procedure argument; the third non-commutation; the generated-tower qualification with $G_F$; the sharp either-way consequence; and the untouched/one-sentence-changed ledger including $49\to29$, $53\to0$, $20\to10$, $19\to10$ and $10+1+8$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

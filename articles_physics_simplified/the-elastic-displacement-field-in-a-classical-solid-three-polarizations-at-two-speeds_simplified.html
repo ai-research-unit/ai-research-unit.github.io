@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Elastic Displacement Field in a Classical Solid: Three Polarizations at Two Speeds (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The elastic displacement is a spin-one vector whose gradient splits as — dilatation, local rotation, shear — but the energy prices only the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds-simplified"><strong>The Elastic Displacement Field in a Classical Solid: Three Polarizations at Two Speeds (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The elastic displacement is a spin-one vector whose gradient splits as $3\otimes3=1\oplus3\oplus5$ — dilatation, local rotation, shear — but the energy prices only the spin-zero dilatation and the spin-two shear, so the local rotation is free and the field carries three polarisations at exactly two speeds.</p>
+<p><strong>Symbols:</strong> $\vec u(\vec r,t)=\sum_\imath u_\imath\vec e_\imath$ the displacement, a pure real quaternion; $\theta=\sum_\imath\partial_\imath u_\imath$ the dilatation; $\Omega_{\imath\jmath}=\frac12(\partial_\imath u_\jmath-\partial_\jmath u_\imath)$ the local rotation; $\Sigma_{\imath\jmath}=\frac12(\partial_\imath u_\jmath+\partial_\jmath u_\imath)-\frac13\theta\delta_{\imath\jmath}$ the shear; $\rho$ density; $\lambda,\mu$ Lamé parameters, $K=\lambda+\frac23\mu$ the bulk modulus; $\mathcal E$ energy density, $\sigma_{\imath\jmath}$ stress; $c_L,c_T$ longitudinal and transverse speeds; $\omega$ frequency, $\vec k$ angular wavevector, $\vec\nu=\vec k/2\pi$ wave number vector; $\hat\epsilon$ polarisation amplitude; $\nu$ Poisson ratio; $D=\sum_\imath\vec e_\imath\partial_\imath$ the vector derivative.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-displacement-is-spin-one-and-the-gradient-has-three-irreducible-pieces">1. The displacement is spin one and the gradient has three irreducible pieces</h3>
+<p>$\vec u$ lies in the vector part of the material sector, the same three directions as position, and it is spin one; the mass density, the Lamé moduli, the energy density and the dilatation are central scalars. Its gradient splits under rotations as $\partial_\imath u_\jmath=\frac13\theta\delta_{\imath\jmath}+\Omega_{\imath\jmath}+\Sigma_{\imath\jmath}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Object</th>
+<th>Dimension</th>
+<th>Spin</th>
+<th>Elastic role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dilatation</td>
+<td>$\theta$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>volume change; priced by the bulk modulus</td>
+</tr>
+<tr>
+<td>Local rotation</td>
+<td>$\Omega_{\imath\jmath}$</td>
+<td>$3$</td>
+<td>$1$</td>
+<td>rigid rotation; priced by nothing</td>
+</tr>
+<tr>
+<td>Shear</td>
+<td>$\Sigma_{\imath\jmath}$</td>
+<td>$5$</td>
+<td>$2$</td>
+<td>shape change at fixed volume; priced by the shear modulus</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count is $3\otimes3=1\oplus3\oplus5$: nine gradient components, one scalar, three rotation, five shear; only six of the nine are dynamical, and the three that are not are exactly the spin-one ones. The algebra's own products reach the decomposition: $D\vec u=-\theta+\nabla\times\vec u$ and $\vec u\,D=-\theta-\nabla\times\vec u$, so $D\vec u+\vec u\,D=-2\theta e_t$ and $D\vec u-\vec u\,D=2\nabla\times\vec u$ — the symmetric product gives the dilatation, the antisymmetric the local rotation, and nothing else. The divergence lands on $e_t$ and is Hermitian (informational), the curl on the vector directions and is anti-Hermitian (material).</p>
+<h3 id="2-the-energy-sees-two-of-the-three">2. The energy sees two of the three</h3>
+<p>The isotropic elastic energy density is $\mathcal E=\frac12\lambda\theta^{2}+\mu\,\varepsilon_{\imath\jmath}\varepsilon_{\imath\jmath}=\frac12K\theta^{2}+\mu\,\Sigma_{\imath\jmath}\Sigma_{\imath\jmath}$; the cross term between shear and trace vanishes because $\Sigma$ is traceless, and the local rotation does not appear at all. The energy is the price of volume change plus the price of shape change at fixed volume, the bulk modulus pricing the spin-zero piece and the shear modulus the spin-two piece; the spin-one piece is free, since a body rotated as a whole stores nothing. The stress $\sigma_{\imath\jmath}=K\theta\delta_{\imath\jmath}+2\mu\Sigma_{\imath\jmath}$ inherits the same absence: no term carries $\Omega$. The claim is not that three components give three modes — a three-component field can be constrained to two as Maxwell's is, or keep three as Proca's does; rather, the elastic field takes the massive route and keeps all three.</p>
+<h3 id="3-the-equation-of-motion-and-the-two-speeds">3. The equation of motion and the two speeds</h3>
+<p>Momentum balance $\rho\ddot u_\imath=\sum_\jmath\partial_\jmath\sigma_{\imath\jmath}$ gives $\rho\ddot{\vec u}=(K+\frac13\mu)\nabla\theta+\mu\nabla^{2}\vec u=(\lambda+\mu)\nabla(\nabla\cdot\vec u)+\mu\nabla^{2}\vec u$. The Helmholtz decomposition $\vec u=\nabla\xi_{\mathrm{scl}}+\nabla\times\vec A$ with $\nabla\cdot\vec A=0$ separates the branches. For a plane wave $\vec u=\hat\epsilon e^{i\theta_{\mathrm{pwp}}}$ with $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$, $\rho\omega^{2}\hat\epsilon=\mu k^{2}\hat\epsilon+(K+\frac13\mu)\vec k(\vec k\cdot\hat\epsilon)$, whose eigen-directions give two cases.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Condition</th>
+<th>Dispersion</th>
+<th>Speed</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Transverse</td>
+<td>$\hat\epsilon\cdot\vec k=0$</td>
+<td>$\rho\omega^{2}=\mu k^{2}$</td>
+<td>$c_T=\sqrt{\mu/\rho}$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>Longitudinal</td>
+<td>$\hat\epsilon\parallel\vec k$</td>
+<td>$\rho\omega^{2}=(K+\frac43\mu)k^{2}$</td>
+<td>$c_L=\sqrt{(K+\frac43\mu)/\rho}$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The transverse branch is doubly degenerate and the longitudinal single: three polarisations in total, at two speeds; the triad $\{\hat k,\hat e_1,\hat e_2\}$ is an orthonormal basis of the adjoint, and the transverse pair is degenerate because rotations about $\hat k$ leave the wavevector fixed.</p>
+<h3 id="4-one-number-sets-the-split-and-one-limit-removes-the-third-polarisation">4. One number sets the split, and one limit removes the third polarisation</h3>
+<p>The ratio is fixed by the Poisson ratio $\nu=\lambda/[2(\lambda+\mu)]$: $\frac{c_L^{2}}{c_T^{2}}=\frac{\lambda+2\mu}{\mu}=\frac{2(1-\nu)}{1-2\nu}$, increasing monotonically over the stability range $-1&lt;\nu\le\frac12$. At $\nu=\frac14$ it is $\sqrt3\approx1.73$, the value a lattice of central forces gives, where $\lambda=\mu$. It is bounded below and unbounded above, running from $\sqrt{4/3}\approx1.15$ in the auxetic limit $\nu\to-1$, where the bulk modulus vanishes, to infinity as $\nu\to\frac12$; the longitudinal branch is always the faster. The moduli are recoverable from the speeds — $\nu=\frac{c_L^{2}-2c_T^{2}}{2(c_L^{2}-c_T^{2})}$ and $\mu/\rho=c_T^{2}$ — but are not separately visible in them; the algebra fixes the count and the degeneracy, no number. As $\nu\to\frac12$ the bulk modulus and $c_L$ diverge, the dilatation is driven to zero, and the constraint $\nabla\cdot\vec u=0$ replaces the longitudinal branch — the classical image of a constrained field losing a polarisation, though honestly the incompressible solid does not lose the mode from its equations, only from the acoustic window.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim three modes follow from three components: a vector field may be constrained to two or keep three, and the elastic field takes the massive route. It does not claim the spin-one piece of the gradient is dynamical: the local rotation is free. It does not claim the algebra fixes any number: the speeds are material constants, and nothing in $\mathbb{B}$ selects $\nu=\frac14$ over $\nu=0.3$. It does not claim an incompressible solid loses a mode from its equations, only from the acoustic window; at finite frequency the third branch is present. It does not claim the moduli are separately visible in the speeds.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The displacement is a spin-one vector whose gradient splits into dilatation, local rotation and shear, dimensions $1$, $3$ and $5$.</li>
+<li>The energy prices only dilatation and shear, leaving the local rotation free, and the stress carries no $\Omega$.</li>
+<li>Momentum balance and the Helmholtz decomposition give one longitudinal and two transverse branches at $c_L=\sqrt{(K+\frac43\mu)/\rho}$ and $c_T=\sqrt{\mu/\rho}$.</li>
+<li>The polarisation triad is the adjoint basis, with the transverse degeneracy from rotations about the wavevector.</li>
+<li>One Poisson ratio sets the speed ratio, and the incompressible limit pushes the longitudinal branch out of the acoustic window.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The elastic displacement's gradient splits into spin-zero dilatation, free spin-one rotation and spin-two shear, and because the energy prices only the first and last, the field carries three polarisations — one longitudinal and two degenerate transverse — at two speeds whose ratio is set by the Poisson ratio alone.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The companion-article list; the sector-placement detail; the Helmholtz-decomposition algebra; the discussion of the subcategory's spin assignments; the notation table and further reading; the summary's restatement.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the gradient decomposition and its table; the algebra's symmetric and antisymmetric products; the energy, stress and free rotation; the equation, plane-wave symbol and speed table; the adjoint reading; the Poisson-ratio formula, its values and limits; the incompressible limit with its qualification; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Fluid&#x27;s Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For the barotropic fluid the thermodynamic closure is already one of the fluid&#x27;s own equations — forces and an isentropic flow — and the one thing…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-fluids-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert-simplified"><strong>The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> For the barotropic fluid the thermodynamic closure is already one of the fluid's own equations — $p=p(\rho)$ forces $\sigma=\sigma(\rho)$ and an isentropic flow — and the one thing the band cannot do is convert mechanical dissipation into entropy, because $T\dot\sigma=\digamma_{\mathrm{dis}}$ has a known left side and an unknown factor $T$.</p>
+<p><strong>Symbols:</strong> $p$ pressure, $\rho$ density, $\varepsilon$ energy density, $n$ number density, $\sigma$ entropy density, $T$ temperature, $\mu$ chemical potential, $\vec u$ velocity, $t$ time; $\digamma_{\mathrm{dis}}$ the Rayleigh dissipation function; $\mu_{\mathrm{vis}}$ shear viscosity, $\zeta$ bulk viscosity, $S_{ij}$ the strain rate, $\theta=\nabla\cdot\vec u$ the divergence, $c_s$ sound speed, $\gamma$ the polytropic exponent.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-barotropy-implies-isentropy-in-three-lines">1. Barotropy implies isentropy, in three lines</h3>
+<p>With the Gibbs relation $\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n$ and $p=p(\rho)$, both $\varepsilon=\varepsilon(\rho)$ and $n=n(\rho)$, so every differential is a multiple of $\mathrm{d}\rho$ and $\mathrm{d}\sigma=\frac{1}{T}(\frac{\mathrm{d}\varepsilon}{\mathrm{d}\rho}-\mu\frac{\mathrm{d}n}{\mathrm{d}\rho})\mathrm{d}\rho\equiv\sigma'(\rho)\mathrm{d}\rho$. Two exact consequences: the state space is one-dimensional, density fixing pressure, energy and entropy; and continuity, $\partial_t\rho+\nabla\cdot(\rho\vec u)=0$, conserves $\sigma$ along every streamline — so the flow is isentropic without any assumption of adiabaticity. The converse is the useful half: a non-barotropic equation of state, with an independent thermal variable, is exactly what makes a flow non-isentropic, so the band's exclusion of such an equation is its exclusion of a temperature. The incompressible limit is the degenerate case: constant $\rho$ makes $\sigma$ constant globally and the equation of state vacuous — an incompressible fluid has no thermodynamics at all, only a pressure set by the constraint.</p>
+<h3 id="2-the-dissipation-is-computable-the-entropy-production-is-not">2. The dissipation is computable, the entropy production is not</h3>
+<p>The Rayleigh function $\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S^{ij}+\zeta\theta^{2}$ is computed from the strain and the two coefficients, but $T\dot\sigma=\digamma_{\mathrm{dis}}$ cannot be evaluated because $T$ is a state variable the band does not carry. The consequence is a sign and not a value: heating is always positive, so $\dot\sigma\geq0$ follows from $\digamma_{\mathrm{dis}}\geq0$ for any positive $T$ — the second law is a statement the band can make, while the magnitude is a conversion it cannot. This is cleaner than saying the thermodynamics is missing: the mechanics of dissipation is complete and the thermal bookkeeping needs one number per state.</p>
+<h3 id="3-the-three-solutions-and-the-bands-limit">3. The three solutions, and the band's limit</h3>
+<p>An incompressible flow: constant $\rho$, constant $\sigma$, no equation of state, pressure from the constraint — thermodynamics trivial and exact. A barotropic flow $p\propto\rho^{\gamma}$: $\sigma=\sigma(\rho)$, isentropic, with $c_s^{2}=\mathrm{d}p/\mathrm{d}\rho$ a function of the density — the band's exact case. A dissipative flow: $\digamma_{\mathrm{dis}}&gt;0$, entropy produced, the sign known and the amount $T$-dependent — the band's one open thermal number.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the band is missing thermodynamics: the closure is already in the fluid, and barotropy makes it exact. It does not claim $\dot\sigma$ can be computed: only its sign is available. It does not claim adiabaticity is assumed: isentropy follows from barotropy and continuity alone. It does not cover relativity or quantum fluids: no $h$, no $c$, no density operator.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Barotropy makes every differential in the Gibbs relation a multiple of $\mathrm{d}\rho$, so the state space is one-dimensional.</li>
+<li>Continuity then conserves the entropy along every streamline, so the flow is isentropic without assuming adiabaticity.</li>
+<li>The Rayleigh function is computable, but the entropy production is not, because its factor $T$ is not carried.</li>
+<li>Only the sign $\dot\sigma\geq0$ survives, for any positive $T$.</li>
+<li>The three cases are the trivial incompressible flow, the exact barotropic flow and the dissipative flow with one open thermal number.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>For a barotropic fluid the thermodynamic closure is one of the fluid's own equations — pressure fixes entropy and the flow is isentropic — and the band's only gap is that converting dissipation into entropy needs a temperature it does not have.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The boxed master display; the received-letters note on $\digamma_{\mathrm{dis}}$; the six-item check list; the block-position framing; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the three-line derivation and both consequences; the converse and the incompressible limit; the dissipation/sign distinction; the three solutions; every qualification.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

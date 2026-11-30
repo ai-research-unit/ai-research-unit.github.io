@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$: What a $4\times4$ Matrix Admits and a Doublet Does Not (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A Hermitian scalar has eleven invariant monomials at degree four or below — at degrees to, summing to — where a doublet has two, and that factor of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="five-quartics-and-three-cubics-above-math0-what-a-math1-matrix-admits-and-a-doublet-does-not-simplified"><strong>Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$: What a $4\times4$ Matrix Admits and a Doublet Does Not (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A Hermitian $4\times4$ scalar has eleven invariant monomials at degree four or below — $1,2,3,5$ at degrees $1$ to $4$, summing to $11$ — where a doublet has two, and that factor of five and a half is the whole reason this phase's census is not shorter than the broken phase's.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-partition-count-which-is-a-theorem-and-not-a-choice">1. The partition count, which is a theorem and not a choice</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>degree</th>
+<th>partitions into $\le4$ parts</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$2$; $1+1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$3$; $2+1$; $1+1+1$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$4$; $3+1$; $2+2$; $2+1+1$; $1+1+1+1$</td>
+<td>$5$</td>
+</tr>
+</tbody>
+</table></div>
+<p>An invariant is a product of traces, $\operatorname{tr}(\Xi^{k_1})\cdots\operatorname{tr}(\Xi^{k_r})$ with $k_1+\dots+k_r=d$; Cayley–Hamilton makes $\operatorname{tr}\Xi^k$ independent only for $k\le4$, so each part is at most $4$, and since $d\le4$ no part exceeds $d$ anyway — the monomials are the partitions of $d$ into at most four parts, and the count is the table. The count is the Hilbert series of the invariant ring of a $4\times4$ Hermitian matrix under $\mathrm{U}(4)$ conjugation, and $1,2,3,5$ is its coefficient sequence up to degree four.</p>
+<h3 id="2-the-eleven-named-four-written-and-seven-zeros">2. The eleven, named: four written and seven zeros</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>degree</th>
+<th>monomials</th>
+<th>coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$\operatorname{tr}\Xi$</td>
+<td>$c$ (declared zero)</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\operatorname{tr}\Xi^2$; $(\operatorname{tr}\Xi)^2$</td>
+<td>$\mu_{\Xi}$; $\mu_s$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\operatorname{tr}\Xi^3$; $\operatorname{tr}\Xi^2\operatorname{tr}\Xi$; $(\operatorname{tr}\Xi)^3$</td>
+<td>$c_1,c_2,c_3$ (declared zero)</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\operatorname{tr}\Xi^4$; $\operatorname{tr}\Xi^3\operatorname{tr}\Xi$; $(\operatorname{tr}\Xi^2)^2$; $\operatorname{tr}\Xi^2(\operatorname{tr}\Xi)^2$; $(\operatorname{tr}\Xi)^4$</td>
+<td>$\lambda_1$–$\lambda_4$ and $\lambda_5$ (the fifth declared zero)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four quartics are $\operatorname{tr}\Xi^4$, $(\operatorname{tr}\Xi^2)^2$, $\operatorname{tr}\Xi^2(\operatorname{tr}\Xi)^2$ and $(\operatorname{tr}\Xi)^4$; the fifth, $\operatorname{tr}\Xi^3\operatorname{tr}\Xi$, is row $17$ with a zero coefficient.</p>
+<p>The linear term is forced to zero and not declared: a symmetric vacuum at $\Xi=0$ requires the gradient to vanish there, and $\partial_{\Xi}\operatorname{tr}\Xi=\mathbb{1}\ne0$, so $c=0$ follows from the vacuum and not from a convention — which is why row $13$'s warrant reads "forced" and rows $14$–$17$'s read "declared".</p>
+<h3 id="3-why-the-cubics-are-declared-zero-evenness">3. Why the cubics are declared zero: evenness</h3>
+<p>$$
+\Xi\to-\Xi:\qquad \operatorname{tr}\Xi^3\to-\operatorname{tr}\Xi^3,\qquad \operatorname{tr}\Xi^3\operatorname{tr}\Xi\to-\operatorname{tr}\Xi^3\operatorname{tr}\Xi .
+$$</p>
+<p>A potential even under $\Xi\to-\Xi$ excludes all three cubics and the fifth quartic at once, and the reason is not aesthetic: a $\mathbb{Z}_2$ on the scalar is what keeps the symmetric point a minimum with no cubic instability, and it is the same discrete symmetry that leaves the scalar sector with no cubic counterterm. "A potential with only quartics" is therefore a potential with a discrete symmetry, and the census says so rather than presenting the zeros as a minimality principle. The fifth quartic is a separate declaration: evenness does remove $\operatorname{tr}\Xi^3\operatorname{tr}\Xi$ because $\operatorname{tr}\Xi^3$ is odd, but the corpus declares it zero separately because a reader might restore the even symmetry and keep it.</p>
+<h3 id="4-what-a-doublet-admits-and-this-does-not">4. What a doublet admits and this does not</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>degree $2$</th>
+<th>degree $4$</th>
+<th>total to degree $4$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>doublet</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$4\times4$ Hermitian</td>
+<td>$2$</td>
+<td>$5$</td>
+<td>$7$ (plus $1$ and $3$ at degrees $1$ and $3$)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The difference is the number of independent traces: a doublet's invariant is one real number $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$, while a matrix's invariants are traces of powers and there are as many as there are partitions. This is why eleven of the nineteen candidates are scalar monomials: the scalar is not a bigger version of a doublet but a different kind of object with a richer invariant ring, and the census's size follows from that and not from adding fields.</p>
+<h3 id="5-boundedness-is-a-condition-on-values-not-on-admissibility">5. Boundedness is a condition on values, not on admissibility</h3>
+<p>$$
+\lambda_1+\lambda_2\ge0,\qquad \lambda_1+4\lambda_2\ge0,
+$$</p>
+<p>from $\tfrac14x^2\le s_2\le x^2$, where $s_2=\operatorname{tr}\Xi^2$ and $x=\operatorname{tr}\Xi$, the two binding directions being the identity and a single entry. A structure is admissible whether or not its coefficient keeps the potential bounded, so boundedness is checked on the values and not on the list.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The invariant monomials are products of traces indexed by partitions of the degree into at most four parts, giving $1,2,3,5$ and eleven in all.</li>
+<li>The eleven are one linear, two quadratic, three cubic and five quartic, of which four quartics are written and seven coefficients are zero.</li>
+<li>The linear term is forced to zero because $\partial_{\Xi}\operatorname{tr}\Xi=\mathbb{1}\ne0$ at a symmetric vacuum, while the cubics and the fifth quartic are declared zero.</li>
+<li>Evenness under $\Xi\to-\Xi$ is the discrete symmetry behind those declarations, keeping the symmetric point a minimum and the scalar sector free of cubic counterterms.</li>
+<li>A doublet has two monomials to this matrix's eleven because a doublet has one invariant and a matrix has as many traces as there are partitions, and boundedness is a condition on the values rather than on the list.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Eleven monomials, four written quartics and seven zeros: the invariant ring of a $4\times4$ Hermitian matrix has partition counts $1,2,3,5$, and a doublet's two monomials are five and a half times fewer for exactly that reason.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list of seven items, the summary, and the notation table and further reading.</li>
+</ul>
+<p>Kept: the partition table with all parts; the Cayley–Hamilton bound; the Hilbert-series remark; the named eleven with every coefficient; the forced linear term; the evenness argument with its $\mathbb{Z}_2$ reading and the fifth-quartic remark; the doublet comparison table; and both boundedness inequalities with their derivation range.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

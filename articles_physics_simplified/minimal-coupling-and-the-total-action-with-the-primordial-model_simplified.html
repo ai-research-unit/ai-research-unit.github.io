@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Coupling and the Total Action with the Primordial Model (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Above the substitution is the Standard Model&#x27;s, unchanged, but the content&#x27;s scalar is a Hermitian whose derivative is a commutator, so its trace…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="minimal-coupling-and-the-total-action-with-the-primordial-model-simplified"><strong>Minimal Coupling and the Total Action with the Primordial Model (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/minimal-coupling-and-the-total-action-with-the-primordial-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Above $M_{\mathrm{VR}}$ the substitution is the Standard Model's, unchanged, but the content's scalar is a Hermitian $4\times4$ whose derivative is a commutator, so its trace direction is annihilated by all fifteen connections and sees only the frame, the potential and one Yukawa — which gives three curvature–scalar channels instead of one, a conformal point that is a single point $(\xi_1,\xi_2)=(1/6,0)$, and an odd dimension-three coupling $\xi_R R\,\mathrm{tr}\,\Xi$ that is the corpus's only relevant matter–curvature coupling and displaces the vacuum along the singlet.</p>
+<p><strong>Symbols:</strong> $\tilde E_{\Phi,\imath}$ the frame legs with Gram matrix $g_{\imath\jmath}$, inverse $G_{\imath\jmath}$, dual frame $\tilde F_{\Phi,\imath}$, volume density $\sqrt{|g|}$; $\Xi$ the Hermitian $4\times4$ scalar with components $\Xi_i$ and trace $\mathrm{tr}\,\Xi$, $\Xi_0=\Xi-\frac14(\mathrm{tr}\,\Xi)\mathbb 1$ its traceless part, $\sigma$ the singlet amplitude; $\xi_f$ the sixteen Weyl fields, $f=1,\dots,16$, $A_{a,\imath}$ the fifteen connections with coupling $g_4$, $t_a$ the generators, $F_{a,\imath\jmath}$ the field strength; $V(\Xi)$ the six-coefficient potential with $\mu_\Xi,\mu_s,\lambda_1,\dots$; $y_{\alpha\beta},y'_{\alpha\beta}$ Yukawa matrices, $\theta_4$ the vacuum angle; $\xi_1,\xi_2,\xi_R$ the three curvature–scalar coefficients, $\xi_{\mathrm{eff},i}$ their effective per-direction values; $R$ the scalar curvature, $\mathcal G_{\imath\jmath}$ the Einstein tensor, $\Theta_{\imath\jmath}$ the source array, $T$ the trace, $\Box$ the wave operator, $\digamma_{\mathrm{met}}$ the flat metric, $\varepsilon_\imath$ its signs; $M_{\mathrm{VR}}$ the restructuring energy, $m$ a mass, $\Lambda$ the cosmological constant, $c$ and $G$ the light speed and Newton's constant.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-substitution-is-unchanged-and-blindness-is-sharper-not-weaker">1. The substitution is unchanged, and blindness is sharper not weaker</h3>
+<p>The action is $S=\int d^{4}x\sqrt{|g|}[(c^{4}/16\pi G)R+\mathcal L_{\mathrm{primordial}}]$ under $\partial_\imath\to D_\imath$, $\digamma_{\mathrm{met}}\to G_{\imath\jmath}$ in every contraction and $1\to\sqrt{|g|}$ on the measure, exactly as below $M_{\mathrm{VR}}$. A frame carries no internal index, the fifteen act on a carrier labelled by the same four lines the frame is labelled by, and the coincidence of labels manufactures no coupling, because the two index sets carry different transformation laws — the corpus's line-letter rule is what prevents the identification. The sector table is the Standard Model's with one row changed: scalar $\Xi$ (measure and inverse Gram, no intrinsic legs, a commutator and no spin), fifteen connections (measure, inverse Gram twice, no intrinsic legs, since $F$ is a two-form), sixteen Weyl fields (all three, because $\gamma_\imath$ and $\vec\Gamma_\imath$ are not functions of $g$), fifteen ghosts, and gravity itself.</p>
+<h3 id="2-the-scalars-trace-direction-is-annihilated-by-all-fifteen">2. The scalar's trace direction is annihilated by all fifteen</h3>
+<p>The derivatives are $D_\imath\xi_f=\partial_\imath\xi_f-ig_4\sum_aA_{a,\imath}(t_a\otimes\mathbb 1_2)\xi_f$ for the fermions and $D_\imath\Xi=\partial_\imath\Xi-ig_4\sum_aA_{a,\imath}[t_a,\Xi]$ for the scalar, both carrying the one coupling, and they are not the same operator. Because a commutator annihilates the identity, the trace direction of $\Xi$ is invisible to the gauge sector: one component of the content sees the frame, the potential and one Yukawa, and nothing else. That is the article's second result, and it is why the potential is eleven rows and not one — a Hermitian $4\times4$ carries eleven polynomial invariants at degree four or below where a doublet carries two — and why the two Yukawa rows, traceless and trace contractions with the same external fields, are one vertex shape and two rows, the trace row being the singlet's only non-gravitational coupling.</p>
+<h3 id="3-three-curvature-channels-and-the-conformal-point-is-a-point">3. Three curvature channels, and the conformal point is a point</h3>
+<p>Above $M_{\mathrm{VR}}$ the content admits three curvature–scalar couplings: $\xi_1R\,\mathrm{tr}\,\Xi^{2}$, $\xi_2R(\mathrm{tr}\,\Xi)^{2}$ and $\xi_RR\,\mathrm{tr}\,\Xi$; the first two are different invariant channels, since the invariants of a Hermitian matrix are generated by $\mathrm{tr}\,\Xi^{k}$ and the two are different contractions of four indices, so a single number placed on them is two different physical couplings — the singlet is weighted by one against four, $\mathrm{tr}\,\Xi^{2}=\sigma^{2}+\mathrm{tr}\,\Xi_0^{2}$ against $(\mathrm{tr}\,\Xi)^{2}=4\sigma^{2}$. Each channel's contribution is a total divergence, verified symbolically in all four components and numerically, where $\int\Delta\Theta_{00}=2.2\times10^{-14}$ against $\int\Theta_{00}=2.51$, so every charge is unchanged to the grid's error and the improvement is a redistribution, not a change of energy; the local redistribution is $0.50$ at an effective coupling of $1/6$ and $1.98$ at $2/3$, so a value of $\xi$ is a statement about the channel as well as about the coefficient. The trace is $\sum_\imath\varepsilon_\imath\Theta_{\imath\imath}=\sum_i[(6\xi_{\mathrm{eff},i}-1)(\partial\Xi_i)^{2}+6\xi_{\mathrm{eff},i}\Xi_i\Box\Xi_i]-4V$, and on shell with $\Box\Xi_i=\partial V/\partial\Xi_i$ it becomes $\sum_i(6\xi_{\mathrm{eff},i}-1)(\partial\Xi_i)^{2}+\sum_i6\xi_{\mathrm{eff},i}\Xi_i\partial V/\partial\Xi_i-4V$. Setting every $\xi_{\mathrm{eff}}=1/6$ leaves $\sum_i\Xi_i\partial V/\partial\Xi_i-4V$ — the potential's response to a rescaling and nothing else, zero for a homogeneous quartic and $-m^{2}\Xi^{2}$ for a mass — and the condition is two equations because the map $(\xi_1,\xi_2)\mapsto(\xi_{\mathrm{eff},\text{singlet}},\xi_{\mathrm{eff},\text{traceless}})=(\xi_1+4\xi_2,\xi_1)$ has determinant $-4$ and is invertible, so requiring both directions conformal pulls back to the single point $6\xi_1=1$, $6(\xi_1+4\xi_2)=1$, that is $(\xi_1,\xi_2)=(1/6,0)$. The invertibility is exactly the statement that $\mathrm{tr}\,\Xi^{2}$ retains a traceless piece; a singlet-only content would give $\mathrm{tr}\,\Xi^{2}=\sigma^{2}$ and $(\mathrm{tr}\,\Xi)^{2}=4\sigma^{2}$ and no such separation. That this is compatible with the declared vacuum is no accident: the corpus's vacuum $D=\mathrm{diag}(-3,1,1,1)$ is trace-free, so $\langle\mathrm{tr}\,\Xi\rangle=0$ at the restructuring.</p>
+<h3 id="4-the-odd-channel-moves-the-vacuum">4. The odd channel moves the vacuum</h3>
+<p>The term $\xi_RR\,\mathrm{tr}\,\Xi$ adds to the potential a source proportional to the frame's curvature, and the stationarity condition becomes $\partial_\Xi[V+\xi_RR\,\mathrm{tr}\,\Xi]=2\mu_\Xi\Xi+2\mu_s(\mathrm{tr}\,\Xi)\mathbb 1+(\text{quartics})+\xi_RR\,\mathbb 1=0$. At $\Xi=0$ the left side is $\xi_RR\,\mathbb 1$ and not zero, so the symmetric point is not stationary unless $\xi_R=0$; writing $\Xi=c\,\mathbb 1$ plus a traceless block and minimising gives $\langle\mathrm{tr}\,\Xi\rangle=4c_{\min}=-2\xi_RR/(\mu_\Xi+4\mu_s)$. It is the only one of the three that carries a power of mass — $\xi_1$ and $\xi_2$ are dimensionless, $\xi_R$ multiplies a dimension-three operator — which makes it the only relevant matter–curvature coupling in the corpus. The group stays exact, and that is what makes the term survivable: the displacement is along $\mathbb 1$, which commutes with all fifteen, so the stabiliser of the shifted vacuum is the whole of $\mathfrak{su}(4)$. What it costs is the primordial potential's central claim, that with $\mu_\Xi&gt;0$, $\mu_s&gt;0$ and a bounded quartic the minimum sits at $\Xi=0$ and the group is exact; and what keeps it from being a crisis is that the shift is proportional to $R$, so in a frame of small curvature it is small in the same sense the curvature is, and the mode it displaces is heavy — the linearised minimisation stops being valid once $R\sim M_{\mathrm{VR}}^{2}$. The measured side, so that the term is testable rather than decorative: a singlet scalar coupled to $R$ and to nothing else light would mediate a fifth force with a strength set by $\xi_R$.</p>
+<h3 id="5-the-ledger-above-and-below">5. The ledger, above and below</h3>
+<p>The flat-frame census counts nineteen candidates at dimension four or below and writes eleven; on a frame nine are added — $\Lambda$ (dimension $0$, one), $R$ ($2$, one), $\xi_RR\,\mathrm{tr}\,\Xi$ ($3$, one), $\xi_1R\,\mathrm{tr}\,\Xi^{2}$ and $\xi_2R(\mathrm{tr}\,\Xi)^{2}$ ($4$, two), $R\,\bar\xi\xi$ ($5$, one), $RF^{2}$ ($6$, one), $R^{2}$ and the Ricci square ($4$, two) — of which five are matter–curvature couplings and one is relevant, with the Gauss–Bonnet density removing the third curvature square from the dynamical list.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Standard Model below $M_{\mathrm{VR}}$</th>
+<th>Primordial above $M_{\mathrm{VR}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>curvature–scalar channels</td>
+<td>$1$ ($R\,\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$)</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>conformal condition</td>
+<td>one equation, one unknown</td>
+<td>two equations, invertible, one point</td>
+</tr>
+<tr>
+<td>lowest-degree curvature coupling</td>
+<td>$4$, marginal</td>
+<td>$3$, relevant, and odd</td>
+</tr>
+<tr>
+<td>does it move the vacuum?</td>
+<td>no</td>
+<td>yes, along the singlet</td>
+</tr>
+<tr>
+<td>classical trace on shell</td>
+<td>the QCD anomaly</td>
+<td>$-4V$, with the masses inside it</td>
+</tr>
+<tr>
+<td>classical vacuum energy</td>
+<td>$\langle V\rangle&lt;0$ at the Higgs minimum</td>
+<td>$0$ exactly</td>
+</tr>
+<tr>
+<td>classical vacuum stress</td>
+<td>$\eta_{\imath\jmath}V_{\min}\neq0$</td>
+<td>$0$ identically</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last two rows are one fact stated twice: above $M_{\mathrm{VR}}$ the minimum is at $\Xi=0$ with $V(0)=0$, so the classical vacuum energy is exactly zero and the classical vacuum stress is zero. The assembled source is $15+16+16$ contributions; the classical trace above $M_{\mathrm{VR}}$ is the scalar sector's alone, the fifteen and the sixteen being massless, and the one-loop trace is the same $b_0=26/3$ that makes the force asymptotically free.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the coincidence of line labels creates a coupling: the index sets transform differently. It does not claim the trace direction couples to the gauge sector: a commutator annihilates the identity. It does not claim a single $\xi$ suffices above $M_{\mathrm{VR}}$: the singlet is weighted by one and by four, so the numeral is not channel-independent. It does not claim $\xi_RR\,\mathrm{tr}\,\Xi$ breaks the group: the shift is along the identity and the stabiliser is all of $\mathfrak{su}(4)$. It does not claim the vacuum displacement is valid at $R\sim M_{\mathrm{VR}}^{2}$, where the linearised minimisation fails. It does not claim $\xi_1,\xi_2,\xi_R$ are fixed: nothing above $M_{\mathrm{VR}}$ fixes them. It does not claim the spin connection's equation, the gravitational functional, or the transition through the restructuring are settled.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The substitution onto a frame is the Standard Model's, and blindness to internal labels holds exactly, the coincident line labels manufacturing nothing.</li>
+<li>The scalar's derivative is a commutator, so its trace direction sees only the frame, the potential and one Yukawa.</li>
+<li>Three curvature–scalar channels result, each a total divergence with charges unchanged to $2.2\times10^{-14}$ against $2.51$, and the conformal point is the single point $(1/6,0)$ because the coefficient map is invertible.</li>
+<li>The odd dimension-three coupling $\xi_RR\,\mathrm{tr}\,\Xi$ displaces the vacuum to $\langle\mathrm{tr}\,\Xi\rangle=-2\xi_RR/(\mu_\Xi+4\mu_s)$ while leaving $\mathfrak{su}(4)$ exact.</li>
+<li>On a frame nine operators are added, five matter–curvature and one relevant, and above $M_{\mathrm{VR}}$ the classical vacuum energy and stress both vanish exactly.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Above the restructuring the Standard Model's substitution meets a matrix-valued scalar whose trace direction is gauge-blind, giving three curvature channels with a single conformal point and one relevant odd coupling that shifts the vacuum without breaking the group.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The eleven-row potential census; the gauge-fixing and ghost details; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the unchanged substitution and the label argument; the sector table in prose; the commutator and the eleven invariants; the three channels, the numerical checks, $0.50$ and $1.98$, the trace formulas, $(1/6,0)$ and the determinant; the odd channel with its shift formula and group argument; the nine additions; the full comparison table; the $b_0=26/3$; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

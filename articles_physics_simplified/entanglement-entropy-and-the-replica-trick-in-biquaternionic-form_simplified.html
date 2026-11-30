@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entanglement Entropy and the Replica Trick in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the biquaternion framework the replica trick is exact rather than a trick: the replica moments are the explicit power sums of the reduced…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entanglement-entropy-and-the-replica-trick-in-biquaternionic-form-simplified"><strong>Entanglement Entropy and the Replica Trick in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/entanglement-entropy-and-the-replica-trick-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the biquaternion framework the replica trick is exact rather than a trick: the replica moments are the explicit power sums $Z_n=2\operatorname{Sc}\rho_A^{n}=\sum_i\eta_i^{n}$ of the reduced state's eigenvalues, the entropy is their derivative $S_A=-\frac{d}{dn}\log Z_n\big|_{n=1}$, and the field-theoretic $n$-sheeted cover is replaced by the tensor power $\mathbb B^{\otimes n}$ with its cyclic shift, $Z_n=2^{n}\operatorname{Sc}[(\rho_{AB})^{\otimes n}\mathsf C_n]$.</p>
+<p><strong>Symbols:</strong> $\rho_{AB}$ a state of $\mathcal H_A\otimes\mathcal H_B$; $\rho_A=2\operatorname{Sc}_B\rho_{AB}$ the reduced state, with $\operatorname{Sc}_B(a\otimes b)=a\operatorname{Sc}(b)$; $\eta_i$ the eigenvalues of $\rho_A$; $S_A=-2\operatorname{Sc}(\rho_A\log\rho_A)$ the entanglement entropy; $Z_n=2\operatorname{Sc}\rho_A^{n}$ the replica moments; $S_n=\frac{1}{1-n}\log Z_n$ the Rényi entropies; $\mathsf C_n$ the cyclic shift $A_1\to A_2\to\cdots\to A_n\to A_1$ with the $B_i$ fixed; $\mathbb F_{AA_{\mathrm r}}$ the swap on two copies of $A$; $\vec r_A$ the Bloch vector of a single-mode reduced state, $r_A=\lvert\vec r_A\rvert$; $h(p)$ the binary entropy; $\theta$ the state parameter.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-definitions-and-the-entropy-as-the-math23-limit">1. The definitions, and the entropy as the $n\to1$ limit</h3>
+<p>The reduced state is $\rho_A=2\operatorname{Sc}_B\rho_{AB}$ and the entanglement entropy is its von Neumann entropy, $S_A=-2\operatorname{Sc}(\rho_A\log\rho_A)$; it vanishes exactly when $\rho_{AB}$ is a product across the bipartition, is symmetric ($S_A=S_B$ for pure $\rho_{AB}$) and is basis-independent. The Rényi entropies are $S_n=\frac{1}{1-n}\log(2\operatorname{Sc}\rho_A^{n})=\frac{1}{1-n}\log Z_n$ with replica moments $Z_n=2\operatorname{Sc}\rho_A^{n}$; $Z_1=1$, $Z_2=2\operatorname{Sc}\rho_A^{2}$ is the purity with $1/Z_2$ the participation ratio, and the Rényi entropies are non-increasing in $n$, with $S_n\to\log\operatorname{rank}\rho_A$ as $n\to0$. Writing $Z_n=\sum_i\eta_i^{n}$, L'Hôpital gives $\lim_{n\to1}S_n=-\frac{dZ_n/dn|_{n=1}}{1}=-\sum_i\eta_i\log\eta_i=S_A$ using $\frac{dZ_n}{dn}|_{n=1}=\sum_i\eta_i\log\eta_i$, so $S_A=\lim_{n\to1}S_n=-\frac{d}{dn}\log Z_n|_{n=1}$, a derivation using only that the spectrum is finite and hence holding verbatim here.</p>
+<h3 id="2-the-trick-an-entire-function-in-finite-dimension-a-geometry-in-the-tensor-power">2. The trick: an entire function in finite dimension, a geometry in the tensor power</h3>
+<p>In a field theory the reduced density matrix of a region does not exist but the moments do, as partition functions on an $n$-sheeted cover with $A$ as branch locus, and $S_n=\frac{1}{1-n}\log\frac{Z_n}{Z_1^{n}}$ removes the non-universal volume term. In finite dimension the continuation is immediate because $Z_n=\sum_i\eta_i^{n}$ is an entire function of $n$ for integer $n\ge1$; the single-mode eigenvalues are $\frac12(1\pm r_A)$, and the closed form $S_A=-\frac12\log\frac{1-r_A^{2}}{4}-r_A\operatorname{artanh}(r_A)$ is a second route to the same number. The replica structure of the tensor power: the $n$ replicas are the factors of $\mathbb B^{\otimes n}$, the shift is the cyclic permutation of the $A$ factors alone with the $B_i$ fixed, and $Z_n=2^{n}\operatorname{Sc}[(\rho_{AB})^{\otimes n}\mathsf C_n]$ — the sheets are the replicas, the branch locus is the $A$ factor, and the cyclic joining is the cyclic permutation. For $n=2$ the shift is the swap and $Z_2=2\operatorname{Sc}\rho_A^{2}=4\operatorname{Sc}[(\rho_{AB}\otimes\rho_{A_{\mathrm r}B_{\mathrm r}})\mathbb F_{AA_{\mathrm r}}]$, checked on the two-qubit state at $\theta=0.4$, where both sides equal $0.7427001194$, agreeing with $\cos^{4}\theta+\sin^{4}\theta$ to twelve digits.</p>
+<h3 id="3-schmidt-decomposition-and-the-entanglement-spectrum">3. Schmidt decomposition and the entanglement spectrum</h3>
+<p>Every pure bipartite state can be written $\lvert\tilde\Xi\rangle=\sum_i\sqrt{\eta_i}\lvert a_i\rangle\otimes\lvert b_i\rangle$ with orthonormal sets and $\eta_i\ge0$, $\sum_i\eta_i=1$, whereupon $\rho_A=\sum_i\eta_i\lvert a_i\rangle\langle a_i\rvert$ and $\rho_B=\sum_i\eta_i\lvert b_i\rangle\langle b_i\rvert$: the two reductions share a spectrum, hence $S_A=S_B$ and the same moments $Z_n$. The entanglement spectrum is $\{-\log\eta_i\}$, the spectrum of the reduced state's modular Hamiltonian; a product state has one coefficient equal to one and the rest zero.</p>
+<h3 id="4-a-worked-two-qubit-example-with-numbers">4. A worked two-qubit example, with numbers</h3>
+<p>For $\lvert\tilde\Xi_\theta\rangle=\cos\theta\lvert00\rangle+\sin\theta\lvert11\rangle$, tracing out $B$ gives $\rho_A=\cos^{2}\theta\lvert0\rangle\langle0\rvert+\sin^{2}\theta\lvert1\rangle\langle1\rvert=\frac12(e_t+i\cos(2\theta)\vec e_z)$, a Bloch-ball state with $\vec r_A=\cos(2\theta)\vec u_z$, $r_A=\lvert\cos2\theta\rvert$ and $\eta_\pm=\cos^{2}\theta,\sin^{2}\theta$; the purity is $Z_2=\cos^{4}\theta+\sin^{4}\theta$ and the entropy is $S_A=h(\cos^{2}\theta)$. The closed form with $r_A=\lvert\cos2\theta\rvert$ equals the binary entropy as an identity, checked numerically: at $\theta=0.2$ both give $0.1662545197$, at $\theta=0.4$ both give $0.4255547593$, at $\theta=\pi/4$ both give $\log2=0.6931471806$. The moments are $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$ and $S_n=\frac{1}{1-n}\log(\cos^{2n}\theta+\sin^{2n}\theta)$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\theta$</th>
+<th>$Z_2$</th>
+<th>$S_1$</th>
+<th>$S_2$</th>
+<th>$S_3$</th>
+<th>$S_5$</th>
+<th>$S_\infty$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.2$</td>
+<td>$0.9241767$</td>
+<td>$0.1662545$</td>
+<td>$0.0788520$</td>
+<td>$0.0603696$</td>
+<td>$0.0503369$</td>
+<td>$0.0402695$</td>
+</tr>
+<tr>
+<td>$0.4$</td>
+<td>$0.7427001$</td>
+<td>$0.4255548$</td>
+<td>$0.2974629$</td>
+<td>$0.2438393$</td>
+<td>$0.2055269$</td>
+<td>$0.1644580$</td>
+</tr>
+<tr>
+<td>$\pi/4$</td>
+<td>$0.5000000$</td>
+<td>$0.6931472$</td>
+<td>$0.6931472$</td>
+<td>$0.6931472$</td>
+<td>$0.6931472$</td>
+<td>$0.6931472$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three regimes show: near the product state ($\theta=0.2$, $r_A=0.921$) the entropies are small and strongly ordered by $n$; at maximal entanglement ($\theta=\pi/4$, $r_A=0$) all Rényi entropies equal $\log2$, as they must for a maximally mixed reduction; $\theta=0.4$ interpolates. A second example, the W state reduced to two qubits, is $\rho_{AB}=\frac13\lvert00\rangle\langle00\rvert+\frac13(\lvert01\rangle+\lvert10\rangle)(\langle01\rvert+\langle10\rvert)$, rank two with eigenvalues $\frac23,\frac13,0,0$; hence $Z_n=(\frac23)^{n}+(\frac13)^{n}$, $Z_2=\frac59=0.555556$, $Z_3=\frac13=0.333333$, and $S_1=h(1/3)=0.636514$, $S_2=0.587787$, $S_3=0.549306$, $S_5=0.499138$, $S_\infty=-\log(2/3)=0.405465$. Not claimed: the definitions, ordering, limits and the field-theoretic cover are imported standard results; the framework supplies the exact finite-dimensional evaluation, and the interpretation of the cyclic shift as the replica geometry is an interpretation, the algebra doing no new physics.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Entanglement entropy is the von Neumann entropy of the reduced state, and the Rényi entropies are its one-parameter family with the entropy as the $n\to1$ limit.</li>
+<li>The replica moments are explicit power sums of the reduced spectrum, so the continuation is immediate in finite dimension.</li>
+<li>The replica geometry is the tensor power with its cyclic shift, $Z_n=2^{n}\operatorname{Sc}[(\rho_{AB})^{\otimes n}\mathsf C_n]$.</li>
+<li>The Schmidt decomposition gives both reductions the same spectrum and hence the same entropy and moments.</li>
+<li>The two-qubit example matches the closed form to twelve digits, with all Rényi entropies equal to $\log2=0.6931471806$ at maximal entanglement.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The replica trick in biquaternion form is the exact statement that $Z_n$ is a power sum and the entropy its logarithmic derivative at $n=1$, with the $n$-sheeted cover realised as the tensor power acted on by a cyclic shift.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's framing; the detailed field-theoretic cover; the general higher-$n$ shift statement; the established-versus-interpretation section in full; the open-questions list; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the definitions and the L'Hôpital derivation; the finite-dimensional and tensor-power replicas with the swap check; the Schmidt decomposition and entanglement spectrum; and the worked examples with their tables.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

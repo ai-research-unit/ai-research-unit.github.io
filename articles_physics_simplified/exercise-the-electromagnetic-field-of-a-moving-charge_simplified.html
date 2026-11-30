@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise: The Electromagnetic Field of a Moving Charge (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Liénard–Wiechert field of a charge splits exactly into a velocity part that falls as and is of electric type, and an acceleration part that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="exercise-the-electromagnetic-field-of-a-moving-charge-simplified"><strong>Exercise: The Electromagnetic Field of a Moving Charge (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/exercise-the-electromagnetic-field-of-a-moving-charge.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Liénard–Wiechert field of a charge splits exactly into a velocity part that falls as $1/R^2$ and is of electric type, and an acceleration part that falls as $1/R$ and is null — a zero divisor $\tilde F_a^2=0$ — so that radiation is the pointwise realisation of the zero-divisor cone.</p>
+<p><strong>Symbols:</strong> $ϙ$ the charge, $\vec v$ and $\vec\beta=\vec v/c$ the velocity, $\gamma=1/\sqrt{1-\beta^2}$; $t_{\mathrm{ret}}^{\prime}=t^{\prime}-R/c$ the retarded time; $\vec R$ the retarded separation, $R=|\vec R|$, $\vec u_R=\vec R/R$; $\kappa=1-\vec u_R\cdot\vec\beta$, $D=R\kappa$; $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ the four-velocity with $\langle\tilde V_\Phi\rangle_\natural=-c^2$; $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential; $\tilde\Lambda_{\Phi,\mathrm{ret}}=(\tilde\nabla_\Phi)^\natural t_{\mathrm{ret}}^{\prime}$; $g=\mu ϙ/4\pi$; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-retarded-time-has-a-denominator-math20">1. The retarded time has a denominator $\kappa$</h3>
+<p>The retarded time is defined implicitly, $t_{\mathrm{ret}}^{\prime}=t^{\prime}-R/c$ with $R$ the distance to the emission point at that same time, so the observation point enters twice and the two must be kept apart. Differentiating at fixed field point, $\partial R/\partial t^{\prime}=-\vec u_R\cdot\vec v\,\partial t_{\mathrm{ret}}^{\prime}/\partial t^{\prime}$, hence $(1-\vec u_R\cdot\vec\beta)\partial t_{\mathrm{ret}}^{\prime}/\partial t^{\prime}=1$ and $\partial t_{\mathrm{ret}}^{\prime}/\partial t^{\prime}=1/\kappa$; for the gradient, $\kappa\vec\nabla_\Phi t_{\mathrm{ret}}^{\prime}=-\vec u_R/c$ and $\vec\nabla_\Phi t_{\mathrm{ret}}^{\prime}=-\vec u_R/(c\kappa)$. $\kappa=1-\vec u_R\cdot\vec\beta$ is not bounded below by $1$: for a receding charge $\vec u_R\cdot\vec\beta&lt;0$ and $\kappa&gt;1$.</p>
+<h3 id="2-the-potential-is-one-null-element-paired-with-one-timelike-element">2. The potential is one null element paired with one timelike element</h3>
+<p>The retarded convolution gives $\tilde A_\Phi=\frac{\mu ϙ}{4\pi D}\tilde V_\Phi/\gamma$ with $D=R-\vec R\cdot\vec\beta=R\kappa$, and the scalar identity is $-\frac1c\operatorname{Sc}((\tilde V_\Phi/\gamma)(iRe_t+\vec R)^\natural)=D$, since that scalar is $(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$. The retarded separation is null, $\langle iRe_t+\vec R\rangle_\natural=(iR)^2+|\vec R|^2=-R^2+R^2=0$, a zero divisor and a point of the light cone; the four-velocity is timelike with $\langle\tilde V_\Phi\rangle_\natural=\gamma^2[(ic)^2+\vec v^2]=-c^2\gamma^2(1-\beta^2)=-c^2$, so the coordinate velocity has $\langle\tilde V_\Phi/\gamma\rangle_\natural=-c^2/\gamma^2$. The whole construction is therefore built from one null and one timelike element of $\mathbb{B}_\Phi$, paired through the single scale $D$, and extracting components with $\epsilon\mu c^2=1$ gives $\xi_{\mathrm{scp}}=ϙ/(4\pi\epsilon D)$ and $\vec A=(\mu ϙ/4\pi D)\vec v=(\vec v/c^2)\xi_{\mathrm{scp}}$. These identities were checked on accelerated worldlines: $|D+ \operatorname{Sc}((\tilde V_\Phi/\gamma)(iRe_t+\vec R)^\natural)/c|\le4\times10^{-16}$.</p>
+<h3 id="3-differentiation-along-the-retarded-time-is-a-null-operator">3. Differentiation along the retarded time is a null operator</h3>
+<p>For any source quantity depending only on $t_{\mathrm{ret}}^{\prime}$, the chain rule gives $(\tilde\nabla_\Phi)^\natural\tilde Q=\tilde\Lambda_{\Phi,\mathrm{ret}}d\tilde Q/dt_{\mathrm{ret}}^{\prime}$ with $\tilde\Lambda_{\Phi,\mathrm{ret}}=\frac{1}{c\kappa}(-ie_t+\vec u_R)$, and $N(-ie_t+\vec u_R)=(-i)^2+|\vec u_R|^2=-1+1=0$. So the gradient of the retarded time is itself a null biquaternion, a zero divisor: the light-cone structure enters the differentiation itself, not only the answer. The denominator $D$ is not a function of $t_{\mathrm{ret}}^{\prime}$ alone, since at fixed $t_{\mathrm{ret}}^{\prime}$ it still depends on the observation point through $R$ and $\vec u_R$, so $(\tilde\nabla_\Phi)^\natural D=-(\vec u_R-\vec\beta)+\tilde\Lambda_{\Phi,\mathrm{ret}}dD/dt_{\mathrm{ret}}^{\prime}$ with $dD/dt_{\mathrm{ret}}^{\prime}=-c\vec u_R\cdot\vec\beta+c\beta^2-\vec R\cdot d\vec\beta/dt_{\mathrm{ret}}^{\prime}$. Applying this to the potential gives an exact structural split: $\tilde F_v$, what survives uniform motion, is independent of $d\vec\beta/dt_{\mathrm{ret}}^{\prime}$, and $\tilde F_a$ is linear in it and vanishes for unaccelerated motion — both pure vectors, their vanishing scalar parts being the Lorenz condition.</p>
+<h3 id="4-the-two-fields-and-their-falloffs">4. The two fields, and their falloffs</h3>
+<p>The components are $B=\frac1c\vec u_R\times\vec E$ and</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+<th>falloff</th>
+<th>invariants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>velocity</td>
+<td>$\vec E_v=\frac{ϙ}{4\pi\epsilon}\frac{(1-\beta^2)(\vec u_R-\vec\beta)}{\kappa^3R^2}$</td>
+<td>$1/R^2$</td>
+<td>$I_{1,v}&gt;0$, $I_{2,v}=0$</td>
+</tr>
+<tr>
+<td>acceleration</td>
+<td>$\vec E_a=\frac{ϙ}{4\pi\epsilon c}\frac{\vec u_R\times[(\vec u_R-\vec\beta)\times d\vec\beta/dt_{\mathrm{ret}}^{\prime}]}{\kappa^3R}$</td>
+<td>$1/R$</td>
+<td>$I_{1,a}=I_{2,a}=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the compact single form $\vec E=\frac{ϙ}{4\pi\epsilon D^3}[(1-\beta^2)(\vec R-R\vec\beta)+\frac1c\vec R\times((\vec R-R\vec\beta)\times d\vec\beta/dt_{\mathrm{ret}}^{\prime})]$, whose first term reproduces $\vec E_v$ and second $\vec E_a$ when $D=R\kappa$ and $\vec R=R\vec u_R$. The two factors $1-\beta^2$ and $d\vec\beta/dt_{\mathrm{ret}}^{\prime}$ make the parts transform differently.</p>
+<h3 id="5-velocity-field-electric-type-not-radiation">5. Velocity field: electric type, not radiation</h3>
+<p>Holding the retarded configuration fixed and scaling $R$, $R^2|\vec E_v|$ is independent of $R$; numerically, with $R$ taken through $2.5,\,5,\,10,\,20$, it stayed at $0.110513$. Since $\vec B_v=\frac1c\vec u_R\times\vec E_v$, $I_{1,v}=\vec E_v^2-|\vec u_R\times\vec E_v|^2=(\vec u_R\cdot\vec E_v)^2$ and $\vec u_R\cdot\vec E_v=\frac{ϙ}{4\pi\epsilon}\frac{1-\beta^2}{\kappa^2R^2}$, so $I_{1,v}=(\frac{ϙ}{4\pi\epsilon}\frac{1-\beta^2}{\kappa^2R^2})^2&gt;0$ and $I_{2,v}=0$: the velocity field is of electric type with a nonzero longitudinal component and is not a radiation field, $\langle\tilde F_v\rangle_\natural=-\epsilon I_{1,v}\neq0$. At $\vec\beta=0$, $\kappa=1$ and $\vec E_v=\frac{ϙ}{4\pi\epsilon}\vec u_R/R^2$ with $\vec B_v=0$: the Coulomb field, pointing radially away from a positive charge, with the acceleration field vanishing.</p>
+<h3 id="6-acceleration-field-transverse-null-a-zero-divisor">6. Acceleration field: transverse, null, a zero divisor</h3>
+<p>$R|\vec E_a|$ is independent of $R$ where the velocity field falls one power faster; the same run gave $R|\vec E_a|=0.067453$ for $R=2.5$ through $20$, so at large $R$ the acceleration field dominates and $|\vec E_v|/|\vec E_a|$ falls as $1/R$ — the ratio went $4.905$ at $R=1$, $2.453$ at $R=2$, $1.226$ at $R=4$ and $0.613$ at $R=8$, halving as $R$ doubles, and the crossover where $|\vec E_a|&gt;|\vec E_v|$ for fixed retarded data occurred near $R\approx5$. Transversality is immediate from the double cross product, $\vec u_R\cdot\vec E_a\propto\vec u_R\cdot\{\vec u_R\times[(\vec u_R-\vec\beta)\times d\vec\beta/dt_{\mathrm{ret}}^{\prime}]\}=0$. With $\vec B_a=\frac1c\vec u_R\times\vec E_a$ this gives $\vec E_a\perp\vec B_a$ and $|\vec E_a|=c|\vec B_a|$, hence $I_{1,a}=0$ and $I_{2,a}=0$: the acceleration field is null, $\langle\tilde F_a\rangle_\natural=0$, and for a pure vector with vanishing norm $\tilde F_a^2=0$. Numerically $\vec u_R\cdot\vec E_a$ vanished to $10^{-18}$, and $I_{1,a}$, $I_{2,a}$ to $10^{-19}$. At an instant of rest, $\vec E_a=-\frac{ϙ}{4\pi\epsilon c}\,d\vec\beta_\perp/dt_{\mathrm{ret}}^{\prime}/R$, opposing the retarded transverse acceleration.</p>
+<h3 id="7-the-boost-law-for-the-field-is-a-similarity-not-a-four-vector-conjugation">7. The boost law for the field is a similarity, not a four-vector conjugation</h3>
+<p>The field strength is a rank-two object, so the four-vector law $\tilde Q\mapsto\tilde U\tilde Q\tilde U^*$ does not apply to it; the correct boost is the similarity $\tilde F_2=\tilde U_{\Psi,\mathrm b}^\natural\tilde F\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{-1}\tilde F\tilde U_{\Psi,\mathrm b}$, which reproduces $\vec E_{\parallel,2}=\vec E_\parallel$, $\vec E_{\perp,2}=\gamma(\vec E_\perp+\vec v_b\times\vec B_\perp)$ and $\vec B_{\perp,2}=\gamma(\vec B_\perp-\frac{1}{c^2}\vec v_b\times\vec E_\perp)$. Across six random boosts and random test fields the similarity matched the standard formulas to $4\times10^{-16}$. Boosting the rest-frame Coulomb field to the lab reproduces the velocity field exactly: for $\vec v=(0.35,-0.25,0.45)c$ with $R=2.609$ and $\kappa=0.439$, the two agreed to $7\times10^{-18}$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The retarded time is implicit and its derivatives carry the denominator $\kappa=1-\vec u_R\cdot\vec\beta$, which is not bounded below by one.</li>
+<li>The Liénard–Wiechert potential pairs a null retarded separation with a timelike four-velocity through the single scale $D=R\kappa$.</li>
+<li>Differentiating along the retarded time multiplies by the null biquaternion $\tilde\Lambda_{\Phi,\mathrm{ret}}$, and the field splits structurally into a velocity part and an acceleration part.</li>
+<li>The velocity field falls as $1/R^2$ with $I_{1,v}&gt;0$ and $I_{2,v}=0$, while the acceleration field falls as $1/R$, is transverse, and is null with $\tilde F_a^2=0$.</li>
+<li>The field boosts by the similarity $\tilde U^\natural\tilde F\tilde U$, which reproduces the standard transformation and turns the rest-frame Coulomb field into the velocity field.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Liénard–Wiechert field is a $1/R^2$ electric-type velocity part plus a $1/R$ null acceleration part, obtained by differentiating a potential built from one null and one timelike biquaternion along the retarded time.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The further problems, the summary, the notation table, the further reading, the detailed gap list about the parent's asserted differentiation, and the explicit κ and charge-sign tables for the two test worldlines.</li>
+</ul>
+<p>Kept: the claim; the symbol list; both retarded-time derivatives and the $\kappa$ remark; the potential with the $D$ identity, the null separation, the timelike norms, the component extraction and the $4\times10^{-16}$ check; the chain rule, the null $\tilde\Lambda$, the explicit-versus-retarded split of $D$ and the structural $\tilde F_v$-$\tilde F_a$ split; the component table, the falloffs and the compact form; the $0.110513$ scaling run, the invariants of $\vec E_v$ and the Coulomb limit; the $0.067453$, the crossover near $R\approx5$, transversality, the null invariants, $\tilde F_a^2=0$, the $10^{-18}$ and $10^{-19}$ figures and the rest limit; and the similarity boost law with $4\times10^{-16}$ and $7\times10^{-18}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spin-Half Fluid&#x27;s Thermodynamics: A Spin Potential Named and an Antisymmetric Stress That Carries No Charge (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The spin-half fluid&#x27;s thermodynamic closure needs a third potential, (the spin potential conjugate to the spin density ), and this band cannot…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spin-half-fluids-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge-simplified"><strong>The Spin-Half Fluid's Thermodynamics: A Spin Potential Named and an Antisymmetric Stress That Carries No Charge (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The spin-half fluid's thermodynamic closure needs a third potential, $\mu_{\mathrm{spn}}$ (the spin potential conjugate to the spin density $s$), and this band cannot supply it: the antisymmetric stress is a divergence and carries no charge, so it cannot be the conjugate of anything, and the free field's own solutions escape the resulting determinacy failure only because each is a single mode.</p>
+<p><strong>Symbols:</strong> $n$ the number density, $\varepsilon$ the energy density, $\sigma$ the entropy density, $T$ the temperature, $\mu$ the chemical potential; $s$ the spin density; $\mu_{\mathrm{spn}}$ the spin potential; $T^{\mu\nu}=T^{\mu\nu}_{\mathrm{sym}}+T^{\mu\nu}_{\mathrm{ant}}$ the stress; $S^{\lambda\mu\nu}$ the spin tensor.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-thermodynamics-sees-the-symmetric-stress-and-is-blind-to-the-antisymmetric-one">1. Thermodynamics sees the symmetric stress and is blind to the antisymmetric one</h3>
+<p>The stress splits as $T^{\mu\nu}=T^{\mu\nu}_{\mathrm{sym}}+T^{\mu\nu}_{\mathrm{ant}}$ with $T^{\mu\nu}_{\mathrm{ant}}=\frac12\nabla_\lambda(S^{\lambda\mu\nu}-S^{\lambda\nu\mu})$. The symmetric part is a pressure and an energy density; the antisymmetric part is a divergence and integrates to a surface term, which is why it "carries no charge". A pressure is what a thermodynamic identity differentiates and a surface term is not differentiated by anything local, so the closure sees $T_{\mathrm{sym}}$ and is blind to $T_{\mathrm{ant}}$ — exactly, not approximately.</p>
+<p>The spin tensor is nonetheless a density: its three components at an event, one Hermitian element with a vanishing scalar slot, are a local spin density in the same sense that $n$ is a local number density — something that can be transported, and therefore something a thermodynamic identity must price.</p>
+<h3 id="2-a-density-without-a-potential-is-a-state-variable-with-no-price">2. A density without a potential is a state variable with no price</h3>
+<p>The identity is $\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n+\mu_{\mathrm{spn}}\,\mathrm{d}s$, and the third term is the article's whole content. In the corpus's spin-fluid articles $\mu_{\mathrm{spn}}$ appears as the potential conjugate to the spin density; in this band it is not computed, not bounded and not named in any action — the band's action has one coupling, so no spin potential can be read from it.</p>
+<h3 id="3-the-determinacy-failure-its-witness-and-why-it-is-not-fatal">3. The determinacy failure, its witness, and why it is not fatal</h3>
+<p>Two configurations with the same $n$ and the same $\varepsilon$ and different spin density are both solutions of the same equations, and their entropies differ, because the spin degree of freedom is a phase space of its own. Why it is not fatal: a free field's spin density is fixed by the state once the state is a mode, so the ambiguity appears only when a distribution is present, and this band has no distribution — the band's own solutions are unambiguous and the closure's general form is incomplete.</p>
+<h3 id="4-the-three-solutions">4. The three solutions</h3>
+<p>A plane-wave mode: $n$ and $\varepsilon$ from the spinor, spin along the momentum — one state, one entropy (zero), no ambiguity. A mode with spin reversed: the same $n$ and $\varepsilon$, the opposite polarisation — still one state, still zero entropy, and the two are related by a global rotation. A two-mode state: the spin density can trade against the orbital one at fixed $n$ and $\varepsilon$, and the entropy depends on the trade — the ambiguity, exactly where a spin potential would be needed and is absent.</p>
+<h3 id="5-the-checks">5. The checks</h3>
+<ol>
+<li>$T_{\mathrm{ant}}$ is a divergence and integrates to a surface term.</li>
+<li>The spin tensor's count is $24\to12\to3$ under the Frenkel condition.</li>
+<li>$\mathrm{d}\varepsilon$ needs a third term conjugate to the spin density.</li>
+<li>The band's action has one coupling, so no spin potential can be read from it.</li>
+<li>Two modes of opposite polarisation share $n$ and $\varepsilon$ and are related by a rotation.</li>
+<li>Entropy differs between polarisations only when a distribution is present.</li>
+</ol>
+<p>Scope: the free Dirac field, mass $m$, eight parameters, the Frenkel condition cutting twenty-four to twelve to three; no coupling and no quantum — the quantised bands are one category down.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The stress splits into a symmetric pressure-and-energy part and an antisymmetric divergence, and the thermodynamic closure is exactly blind to the second.</li>
+<li>The spin tensor is still a genuine local density, so the identity needs a third term $\mu_{\mathrm{spn}}\,\mathrm{d}s$, and no band computes or even names that potential.</li>
+<li>Two states with the same $n$ and $\varepsilon$ but different spin density are both solutions with different entropies, a determinacy failure.</li>
+<li>It is not fatal because the band's solutions are single modes, where the spin density is fixed once the mode is fixed.</li>
+<li>The ambiguity opens only with a two-mode state, where spin trades against orbital density at fixed $n$ and $\varepsilon$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The spin-half fluid needs a spin potential in its thermodynamic identity that the antisymmetric stress cannot supply and no band computes, so the closure is incomplete even though the free field's single-mode solutions stay unambiguous.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the antisymmetric-stress divergence, the relation to the broader spin-fluid literature, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the stress split with its explicit divergence form and the surface-term argument; the exact blindness; the spin tensor as a transportable density with its vanished scalar slot; the full identity with the third term; the not-computed, not-bounded, no-action statements with the one-coupling reason; the determinacy failure with both its witness and its non-fatality; all three solutions with their entropies; all six checks; and the scope statement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

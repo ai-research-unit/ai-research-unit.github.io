@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$\mathrm{SU}(4)$ Adjoint Under the Spatial Permutation: Five Triplet Orbits and the Multiple-of-Three Rule for Boson Decompositions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The fifteen carry exactly five orbits of three directions each under the permutation of, so a group of bosons stable under that permutation has…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math0-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule-for-boson-decompositions-simplified"><strong>$\mathrm{SU}(4)$ Adjoint Under the Spatial Permutation: Five Triplet Orbits and the Multiple-of-Three Rule for Boson Decompositions (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/su4-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The fifteen carry exactly five orbits of three directions each under the permutation of $x,y,z$, so a group of bosons stable under that permutation has size $0$, $3$, $6$, $9$, $12$ or $15$ — and any census containing a group of size $1$, $2$, $4$ or $8$ is not a census of the fifteen.</p>
+<p>$$
+15=3+3+3+3+3\ \text{under }S_3 .
+$$</p>
+<p>The test is not a matter of taste: the lepton line $t$ is declared and fixed at every scale, what remains is a symmetry the theory never uses up — $x,y,z$ are interchangeable, and every statement about the fifteen must survive their permutation. A decomposition that moves when two spatial lines are swapped is not a decomposition of the object but of one frame.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-action-and-the-one-sign-that-matters">1. The action, and the one sign that matters</h3>
+<p>The group $S_3$ permutes $(x,y,z)$ and fixes $t$, acting by conjugation: $P_{\sigma}E_{jk}P_{\sigma}^{-1}=E_{\sigma(j)\sigma(k)}$. Conjugation by a real permutation matrix preserves the two kinds of plane — a real antisymmetric plane stays real and antisymmetric, an imaginary symmetric plane stays imaginary and symmetric — so the $A$-planes permute among $A$-planes and the $S$-planes among $S$-planes, and the symmetry never mixes the two kinds. Writing the planes with ordered indices, $A_{jk}=E_{jk}-E_{kj}$ and $iS_{jk}=i(E_{jk}+E_{kj})$ for $j&lt;k$, a permutation that reverses a pair's order sends $A_{jk}$ to $-A_{jk}$ while leaving $iS_{jk}$ fixed, because the symmetric plane does not know the order: the antisymmetric planes change sign on an odd permutation and the symmetric ones do not, and this single asymmetry is what the character finds. The three diagonals $M_j=E_{jj}-E_{tt}$ are one orbit, $P_{\sigma}M_jP_{\sigma}^{-1}=M_{\sigma(j)}$, and are independent because the temporal entry absorbs the trace — that is what the fourth line buys: with three lines the traceless diagonals are dependent, and $t$ is what makes them a genuine triplet.</p>
+<h3 id="2-the-five-orbits-and-the-one-that-behaves-differently">2. The five orbits, and the one that behaves differently</h3>
+<p>Each orbit is stable and transitively permuted, each member naming one spatial line or one pair.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>orbit</th>
+<th>directions</th>
+<th>span</th>
+<th>module</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mixed $A$</td>
+<td>$A_{tx}$, $A_{ty}$, $A_{tz}$</td>
+<td>$3$</td>
+<td>$\mathbf{1}\oplus\mathbf{2}$</td>
+</tr>
+<tr>
+<td>mixed $S$</td>
+<td>$iS_{tx}$, $iS_{ty}$, $iS_{tz}$</td>
+<td>$3$</td>
+<td>$\mathbf{1}\oplus\mathbf{2}$</td>
+</tr>
+<tr>
+<td>spatial $A$</td>
+<td>$A_{xy}$, $A_{xz}$, $A_{yz}$</td>
+<td>$3$</td>
+<td>$\mathbf{1}'\oplus\mathbf{2}$</td>
+</tr>
+<tr>
+<td>spatial $S$</td>
+<td>$iS_{xy}$, $iS_{xz}$, $iS_{yz}$</td>
+<td>$3$</td>
+<td>$\mathbf{1}\oplus\mathbf{2}$</td>
+</tr>
+<tr>
+<td>diagonal</td>
+<td>$M_x$, $M_y$, $M_z$</td>
+<td>$3$</td>
+<td>$\mathbf{1}\oplus\mathbf{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four orbits behave alike and one does not: the mixed planes touch the fixed temporal line, so no transposition reverses their index order; the spatial $S$ orbit is symmetric, so order cannot matter; the diagonal orbit is permuted with no sign — but swap $y$ and $z$ and $A_{yz}$ goes to $-A_{yz}$, so on the spatial $A$ triplet the permutation acts as a sign times a permutation, which is why its module is $\mathbf{1}'\oplus\mathbf{2}$.</p>
+<h3 id="3-the-character-computed-by-counting-directions">3. The character, computed by counting directions</h3>
+<p>Identity: all fifteen fixed, character $15$. A transposition $y\leftrightarrow z$: $A_{tx}$, $iS_{tx}$, $M_x$ fixed outright, $iS_{yz}$ fixed, and $A_{yz}$ fixed with a minus — $1+1+1+1-1=3$. A three-cycle: every orbit is a single cycle, character $0$. A count that forgets the minus gives five and is wrong. With the irreducible characters $\mathbf{1}=(1,1,1)$, $\mathbf{1}'=(1,-1,1)$, $\mathbf{2}=(2,0,-1)$ and class sizes $1,3,2$:</p>
+<p>$$
+m_{\mathbf{1}}=\tfrac16(15+9)=4,\qquad m_{\mathbf{1}'}=\tfrac16(15-9)=1,\qquad m_{\mathbf{2}}=\tfrac16(30)=5,
+$$</p>
+<p>so $\mathbf{15}=4\cdot\mathbf{1}\oplus\mathbf{1}'\oplus\mathbf{2}\oplus5\cdot\mathbf{2}$, with $4+1+10=15$ — which locates the one term the frame article does not: the $\mathbf{1}'$ is carried by the antisymmetric spatial orbit, and by no other. An orbit contributes an invariant direction exactly when the permutation acts on it without a sign; the antisymmetric spatial orbit does not, and contributes $\mathbf{1}'$ instead. So the count of stable three-element sets is five, the trivial multiplicity is four, and the missing one is accounted for by name.</p>
+<h3 id="4-the-rule-and-the-splits-that-exist">4. The rule, and the splits that exist</h3>
+<p>A group of directions is stable only if the permutation maps it to itself; every orbit has size three, so a stable group is a union of orbits and $\lvert S\rvert\in\{0,3,6,9,12,15\}$ — arithmetic, not physics: no coupling, no vacuum, no coefficient enters, and there are $2^5=32$ stable groups and exactly six stable sizes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>split</th>
+<th>what it separates</th>
+<th>orbits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$15$</td>
+<td>the whole adjoint</td>
+<td>five</td>
+</tr>
+<tr>
+<td>$12+3$</td>
+<td>the twelve planes from the three Cartan directions</td>
+<td>four and one</td>
+</tr>
+<tr>
+<td>$9+6$</td>
+<td>the nine that fix the declared line from the six that move it</td>
+<td>three and two</td>
+</tr>
+<tr>
+<td>$9+3+3$</td>
+<td>the nine, then the two plane types among the spatial three</td>
+<td>three, one, one</td>
+</tr>
+<tr>
+<td>$6+6+3$</td>
+<td>mixed from spatial from Cartan</td>
+<td>two, two, one</td>
+</tr>
+<tr>
+<td>$3+3+3+3+3$</td>
+<td>the orbits themselves</td>
+<td>five</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two splits that name something are $9+6$ and $12+3$: the nine is the stabiliser of the declared line, the six its complement, the twelve the roots and the three the Cartan.</p>
+<h3 id="5-what-the-rule-excludes-the-octet-and-math96">5. What the rule excludes: the octet, and $1+2+4+8$</h3>
+<p>No group of one, two, four or eight directions is stable, because a union of three-element orbits has size divisible by three. The eight is the case that looks structural and is not: the octet of the unbroken reading is the six spatial planes together with two of the three diagonals — the six are two orbits and stable, the two are one half of the diagonal orbit, and which two survive is the frame's decision; omit a different line and the octet changes. This is the arithmetic form of the corpus's own sentence that writing the fifteen as an octet beside an abelian direction names a degeneration at one value of the frame's parameter: $8\not\equiv0\pmod 3$. So the octet is not a part of the fifteen at any scale; below $M_{\mathrm{VR}}$ it is a multiplet of a subgroup, a different object with a different owner.</p>
+<p>The split $15=1+2+4+8$ fails four times, and no repair reaches the first failure: no part is stable (sizes $1,2,4,8$ are each impossible); the parts do not belong to one ledger (the $8$ is a count of real entries in a $2\times2$ Yukawa matrix, a fermion coupling, while the fifteen counts bosonic generators — a fermion-sector count cannot be part of a boson-generator dimension); the total is not invariant (the Yukawa tie $y'=\tfrac14y$ removes six Yukawa numbers and takes the parameter total from $15$ to $9$, while $\dim\mathfrak{su}(4)$ does not move, and a number a fermion convention changes cannot be a group dimension); and the summands are heterogeneous (one gauge coupling, two masses of dimension two, four quartics, eight Yukawa entries — four blocks of different dimension and sector, whose sum being fifteen is a fact about the addition). The rule that follows: the boson dimension decomposes into multiples of three, the coefficients of the action are counted on their own ledger by rows, and the two ledgers are never added to one another nor set beside one another as though one explained the other.</p>
+<h3 id="6-stability-is-not-closure">6. Stability is not closure</h3>
+<p>The permutation's test is stability; the bracket's test is closure, and the two must be kept apart.</p>
+<ul>
+<li>The nine is stable and closed: $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$, $9=8+1$ — the diagonal orbit with the two spatial plane orbits.</li>
+<li>The six is stable and not closed: $[A_{tx},iS_{tx}]=2i(E_{tt}-E_{xx})=-2iM_x$, a Cartan direction outside the six — a complement of a subalgebra is not a subalgebra, and the sextet is a coset.</li>
+<li>The twelve is stable and not closed: the four plane orbits, and the same bracket leaves them.</li>
+<li>The eight is not stable at all, so its closure question does not arise.</li>
+</ul>
+<p>Only the three and the nine pass both tests, and that is why the two closed stable parts of a fifteen are its Cartan and its line stabiliser.</p>
+<h3 id="7-the-rank-and-two-notions-kept-apart">7. The rank, and two notions kept apart</h3>
+<p>The rank is the size of the diagonal orbit: $\operatorname{rank}\mathfrak{su}(4)=3$, the maximal torus being one $S_3$-orbit — and its invariant element is the corner $D=M_x+M_y+M_z$, the one combination the permutation leaves fixed, which is why a symmetric condensate can point only along it. The broken phase's direction is the invariant line of a stable orbit, and the $12+3$ split is the split that isolates it.</p>
+<p>A partition into groups of directions is not a decomposition into invariant subspaces, and this article claims only the first. The representation does have one-dimensional invariant subspaces — $D$ itself, the symmetric sums $iS_{tx}+iS_{ty}+iS_{tz}$ and $iS_{xy}+iS_{xz}+iS_{yz}$, and the corresponding sums of mixed antisymmetric planes — and every orbit contains a two-dimensional submodule as well, the antisymmetric spatial orbit being the one orbit with no invariant line at all, which is the $\mathbf{1}'$ seen from the subspace side. A census part is stable when the permutation maps the group to itself; a "part of size $4$" is not a small subspace but a claim that four named directions form a natural group, and the arithmetic of the orbits refutes it without any statement about invariant subspaces.</p>
+<h2 id="questions-the-article-answers">Questions the Article Answers</h2>
+<ul>
+<li>Why not $5+5+5$? No group of five is stable, because five is not a sum of threes.</li>
+<li>Why $S_3$ and not $S_4$? Because $S_4$ does not permute the fifteen: it permutes the four lines, and the three $M_j$ are not a four-element set — the temporal entry is what makes the spatial three independent, and moving the temporal line destroys the orbit. The declaration of the lepton line reduces the symmetry to $S_3$.</li>
+<li>Does the sign break the rule? No, and it is what makes the rule precise: stability is set-stability, which is what a census needs, and the sign shows up in the module ledger as $\mathbf{1}'$.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Because the lepton line is declared and fixed, the three spatial lines are interchangeable, and a stable group of the fifteen must be a union of the five three-element orbits, so its size is $0$, $3$, $6$, $9$, $12$ or $15$.</li>
+<li>The five orbits are the mixed antisymmetric, mixed symmetric, spatial antisymmetric, spatial symmetric planes and the diagonal, all spanning $\mathbf{1}\oplus\mathbf{2}$ except the spatial antisymmetric, which spans $\mathbf{1}'\oplus\mathbf{2}$ because a transposition sends $A_{yz}$ to $-A_{yz}$.</li>
+<li>The character is $(15,3,0)$ with the transposition's count $1+1+1+1-1=3$, giving $\mathbf{15}=4\cdot\mathbf{1}\oplus\mathbf{1}'\oplus5\cdot\mathbf{2}$, the $\mathbf{1}'$ localised in the antisymmetric spatial orbit.</li>
+<li>The admissible splits are $15$, $12+3$, $9+6$, $9+3+3$, $6+6+3$ and $3+3+3+3+3$; the octet fails because it is half a diagonal orbit, $8\not\equiv0\pmod 3$, and $1+2+4+8$ fails on stability, on sector, on invariance and on heterogeneity.</li>
+<li>Stability is not closure — only the three and the nine pass both — the rank is the diagonal orbit's size with $D$ its invariant corner, and the claim is about partitions of directions, not about invariant subspaces.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fifteen bosons fall into five orbits of three under the spatial permutation, so every stable part has a size that is a multiple of three, the octet and the split $1+2+4+8$ are excluded by arithmetic rather than taste, and only the three and the nine are both stable and closed.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs written out at length, the discussion of what the census is counting, the summary, notation table and further reading; the objections section is condensed to its three one-line answers.</li>
+</ul>
+<p>Kept: the action with conjugation and the sign reversal; the five orbits with their modules; the character with its multiplicities; the rule with all six splits; the exclusion of the octet and the four failures of $1+2+4+8$; stability versus closure with the escaping brackets; the rank and $D$; and the census/subspace distinction with the invariant lines named.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

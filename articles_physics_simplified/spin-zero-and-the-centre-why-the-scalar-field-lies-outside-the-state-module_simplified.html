@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A scalar field takes its value in the centre (the elements fixed by conjugation under every rotation) and not in the carrier of states, and it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="spin-zero-and-the-centre-why-the-scalar-field-lies-outside-the-state-module-simplified"><strong>Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/spin-zero-and-the-centre-why-the-scalar-field-lies-outside-the-state-module.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A scalar field takes its value in the centre $\mathbb{B}_C$ (the elements fixed by conjugation under every rotation) and not in the carrier of states, and it escapes that carrier for three reasons that are one reason seen three ways: no one-dimensional module exists, the rotation-invariant subspace is the centre, and the trivial representation lives in a product of two states.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}$ the algebra; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ a state, with its label $L$ or $R$; $\tilde\Pi_{\mathrm{id}}(\vec u)$ the pure state of the informational sector with unit direction $\vec u$; $\tilde r$ a unit real quaternion; $\tilde S_{\Psi,k}$ the rotation generators; $\tilde Q=\sum_\imath Q_\imath e_\imath$ a general element; $\mathbb{B}_C$ the centre; $\Box_\Phi$ the central scalar d'Alembertian; $\nu_m=mc/h$; $\tilde U$ a Lorentz element; $\mathfrak b(\tilde\Xi,\tilde\xi)=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\xi)$ the mixed pairing.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-state-carries-spin-one-half-and-no-state-is-rotationally-invariant">1. A state carries spin one-half and no state is rotationally invariant</h3>
+<p>Left multiplication keeps the label, so the $L$ part is a carrier of the left action in its own right, and the rotation subgroup acts on it by $\tilde\Xi\mapsto\tilde r\tilde\Xi$ with generators $\tilde S_{\Psi,k}$ whose squares sum to $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2+\tilde S_{\Psi,3}^2=\frac{3h^2}{16\pi^2}e_t$, exact by recomputation.</p>
+<p>No nonzero state is rotation-invariant: if $\tilde r\tilde\Xi=\tilde\Xi$ for every invertible real unit quaternion, the choice $\tilde r=-e_t$ gives $-\tilde\Xi=\tilde\Xi$, hence $\tilde\Xi=0$. The pure state carries the direction the preparation supplies — a rotor of angle $1.1$ about the normalized axis $(0.3,-0.7,0.5)$ sends $\vec e_z$ to $(-0.586,-0.524,0.618)$, a unit vector — while a rotation about $\vec u$ fixes it. A scalar field is the opposite: it has no axis, and no rotation may move it.</p>
+<h3 id="2-the-rotation-invariant-elements-are-exactly-the-centre">2. The rotation-invariant elements are exactly the centre</h3>
+<p>Asking which $\tilde Q$ satisfy $[\vec e_\jmath,\tilde Q]=0$ for $\jmath\in\{x,y,z\}$: with $\vec e_x^2=-e_t$, $\vec e_x\vec e_y=\vec e_z$ and $\vec e_x\vec e_z=-\vec e_y$, one finds $[\vec e_x,\tilde Q]=2Q_y\vec e_z-2Q_z\vec e_y$, so the first commutator forces $Q_y=Q_z=0$, the second then forces $Q_x=Q_z=0$, and together $Q_x=Q_y=Q_z=0$. Hence the invariant set is $\mathbb{B}_C$, the centre — a result confirmed independently by solving over the eight real coordinates, where the system has rank six and nullity two, so the solution space is the real two-dimensional subspace spanned by $e_t$ and $ie_t$.</p>
+<p>Two features matter: the centre is a field isomorphic to $\mathbb{C}$, since $(Q_te_t)(R_te_t)=(Q_tR_t)e_t$, fixed pointwise by quaternion conjugation; and it is not stable under left multiplication, since $(Q_te_t)\tilde Q=Q_t\tilde Q$ lies in the centre only if $\tilde Q$ does. The centre meets the states only at zero: if $Q_te_t$ carried a pure state, $Q_t(\tilde\Pi_{\mathrm{id}}(\vec u)-e_t)=0$, and the difference is nonzero with $e_t$ invertible, so $Q_t=0$. A second, more elementary face: a state carrying a pure state is a zero divisor, while a nonzero central element $Q_te_t$ is invertible with inverse $Q_t^{-1}e_t$.</p>
+<h3 id="3-first-obstruction-no-one-dimensional-module">3. First obstruction: no one-dimensional module</h3>
+<p>Suppose a one-dimensional subspace is carried into itself by every left multiplication; for nonzero $\tilde\Xi$ in it, $\tilde Q\tilde\Xi=\varsigma_{\mathrm{ctr}}(\tilde Q)\tilde\Xi$. Then $\varsigma_{\mathrm{ctr}}(\vec e_\imath)^2=-1$, so $\varsigma_{\mathrm{ctr}}(\vec e_\imath)=\pm i$ for each spatial direction, and from $\vec e_x\vec e_y=\vec e_z$ one needs $\varsigma_{\mathrm{ctr}}(\vec e_x)\varsigma_{\mathrm{ctr}}(\vec e_y)=\varsigma_{\mathrm{ctr}}(\vec e_z)$ — but a product of two numbers each $\pm i$ is $\pm1$ while the right side is $\pm i$. The equation has no solution, and the check was repeated over all eight sign choices. Consequence: a scalar field carries the trivial action, so if its value were a carrier of the left action that carrier would be one-dimensional and invariant, and no such subspace exists.</p>
+<h3 id="4-second-obstruction-the-invariant-subspace-is-the-centre-which-is-a-subalgebra-and-not-a-module">4. Second obstruction: the invariant subspace is the centre, which is a subalgebra and not a module</h3>
+<p>Under the rotation subgroup the algebra separates into spin $0$ and spin $1$; the spin-$0$ carrier is the centre, and its carrier is the adjoint action. It is a subalgebra and not a module because it is not stable under left multiplication, and because the nonzero central elements are invertible while states that carry pure states are zero divisors — the structural separation of scalar from state.</p>
+<h3 id="5-third-obstruction-the-trivial-representation-lives-in-a-product">5. Third obstruction: the trivial representation lives in a product</h3>
+<p>The Lorentz scalars come from two pairings: the antisymmetric pairing of two states of one label is invariant, and the mixed pairing $\mathfrak b(\tilde\Xi,\tilde\xi)=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\xi)$ is invariant when the second state carries the dual transformation $\tilde\xi\mapsto(\tilde U^{*})^{\natural}\tilde\xi$, because $\tilde U^{*}$ and $(\tilde U^{*})^{\natural}$ cancel. The four-vector channel is the Hermitian product $H=\frac12(\tilde\Xi\tilde\xi^{*}+\tilde\xi\tilde\Xi^{*})\in\mathbb{B}_\Psi$, Hermitian for every pair unlike the single product $\tilde\Xi\tilde\xi^{*}$; its scalar part is $\sigma=\mathrm{Sc}\,H$, and the physical four-vector is $iH\in\mathbb{B}_\Phi$. This is the algebraic content of the standard fact that a spin-$0$ object can be built from two spin-$\frac12$ objects but is not itself one: the trivial action sits in the product, not in either factor.</p>
+<h3 id="6-the-sector-question-and-the-scalar-field-written-down">6. The sector question, and the scalar field written down</h3>
+<p>The centre meets each sector in exactly one real direction: $e_t$ lies in $\mathbb{B}_\Psi$ and $ie_t$ in $\mathbb{B}_\Phi$, so $\Xi=\xi_{\mathrm{scl},1}e_t+\xi_{\mathrm{scl},2}ie_t$ and the sector decomposition of a scalar field is just the decomposition of a complex number into real and imaginary parts.</p>
+<p>Three operations stay distinct: multiplication by $i$ is central and exchanges the sectors; complex conjugation acts on the coefficients and preserves each sector, reflecting the imaginary part; Hermitian conjugation is the involution whose eigenspaces define the sectors and agrees with conjugation on the centre — so there are three maps but only two distinct actions on the scalar line.</p>
+<p>A spin-$0$ field of mass $m$ is a function into the centre, $\Xi(r_x)=\xi_{\mathrm{scl}}(r_x)e_t$ with $\xi_{\mathrm{scl}}\in\mathbb{C}$, obeying $(\Box_\Phi-4\pi^2\nu_m^2)\Xi=0$; because $\Box_\Phi$ is central and scalar it acts coefficient by coefficient, giving the ordinary complex Klein–Gordon equation $(\Box_\Phi-4\pi^2\nu_m^2)\xi_{\mathrm{scl}}=0$ with no additional content. The plane-wave solutions exhibit it: $\Xi=\xi_{\mathrm{scl},0}\exp(i(2\pi\vec\nu_\Phi\cdot\vec r-\omega r_t^{\prime}/c))e_t$, central exponential, with mass shell $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\frac{\omega^2}{c^2}+4\pi^2\nu_x^2+4\pi^2\nu_y^2+4\pi^2\nu_z^2=-\nu_m^2$, which is the standard dispersion relation — the scalar field's entire algebraic content is the biquaternion norm of a four-vector, not the action of the algebra on a state. The only operator the scalar equation uses is the central scalar $\Box_\Phi$; the framework's first-order operators act on states and change their content, and the scalar has no such action.</p>
+<h3 id="7-the-composite-route-and-the-check">7. The composite route, and the check</h3>
+<p>The obstructions do not say states are irrelevant to scalar physics: the invariant scalar built from two states is $\sigma=\mathrm{Sc}\,H=\mathrm{Re}\,\mathrm{Sc}(\tilde\Xi\tilde\xi^{*})$, real, and under $\tilde\Xi\mapsto\tilde U\tilde\Xi$ it maps as $H\mapsto\tilde UH\tilde U^{*}$, the four-vector action, with the physical four-vector $iH$. The scalar part is invariant under the rotation subgroup, where $\tilde U^{*}=\tilde U^{-1}$, but not under boosts. Check: with $\tilde\Xi=\tilde\Pi_{\mathrm{id}}(\vec e_z)$ and $\tilde\xi=\tilde\Pi_{\mathrm{id}}(\vec e_z)+0.3\vec e_x$, a rotation of angle $1.1$ about the normalized axis $(0.3,-0.7,0.5)$ leaves $\sigma$ unchanged with residual $0$, while a boost of rapidity $1.3$ along $\vec e_x$ multiplies $\sigma$ by $\cosh1.3=1.9709$. A state is an element and carries spin $\frac12$ whether or not it solves any equation; a field built from two states can be a scalar, and that is why the scalar field lies outside the state module.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A state is an element carrying spin one-half under left multiplication, and no nonzero state is invariant under every rotation.</li>
+<li>The elements invariant under the rotation subgroup are exactly the centre, computed as the centralizer with rank six and nullity two, a subalgebra that is not a module and meets the states only at zero.</li>
+<li>No one-dimensional invariant subspace exists, so a scalar value cannot be a carrier; the trivial action of the rotations lives in a product of two states, not in either factor.</li>
+<li>The centre meets each sector in one real direction, so a scalar's sector decomposition is just a complex number's real and imaginary parts, and its whole algebraic content is the norm of a four-vector.</li>
+<li>The composite route builds a real scalar from two states, invariant under rotations but not boosts, which is why spin zero lies outside the state module.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A scalar field takes its value in the centre rather than in the carrier of states, because no one-dimensional invariant subspace exists and the trivial rotation action lives only in a product of two spin-half states.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The open questions, the legacy Pauli gamma formulation and its two displays, the detailed argument locating the scalar between the two sectors, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the spin-half generator sum at $3h^2/16\pi^2$; the $-e_t$ invariance argument; the $1.1$-angle rotor check with all three components; the full commutator computation; the rank-six/nullity-two confirmation with the two-dimensional span; the field-isomorphism and left-multiplication instability; the centre-meets-states-at-zero argument; the zero-divisor versus invertible contrast; the no-one-dimensional-module sign contradiction with all eight sign choices; the spin-0/spin-1 separation and the subalgebra-not-module statement; both invariant pairings with the dual transformation; the Hermitian product with its scalar part and four-vector; the product-not-factor reading; the sector directions and the complex-number reading; the three operations and the two distinct actions; the field definition, both Klein–Gordon forms and the no-additional-content verdict; the plane-wave solution, the mass-shell norm and the dispersion relation; the first-order-operator contrast; the composite scalar with its transformation and rotation-versus-boost behaviour; the residual-$0$ and $\cosh1.3=1.9709$ check; and the outside-the-module conclusion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

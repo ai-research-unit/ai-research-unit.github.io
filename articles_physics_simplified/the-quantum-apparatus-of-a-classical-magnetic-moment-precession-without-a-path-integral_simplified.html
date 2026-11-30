@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of a Classical Magnetic Moment: Precession Without a Path Integral (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The apparatus of a classical magnetic moment is the rotor solution of the Larmor equation — a one-parameter rotation carrying the moment from one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-a-classical-magnetic-moment-precession-without-a-path-integral-simplified"><strong>The Quantum Apparatus of a Classical Magnetic Moment: Precession Without a Path Integral (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-quantum-apparatus-of-a-classical-magnetic-moment-precession-without-a-path-integral.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The apparatus of a classical magnetic moment is the rotor solution of the Larmor equation — a one-parameter rotation carrying the moment from one time to another — with no propagator, no spin path integral, no coherent state and no Planck constant.</p>
+<p><strong>Symbols:</strong> $\vec\mu$ the magnetic moment, $\vec B$ the prescribed magnetic field, $\gamma$ the gyromagnetic ratio; $R_{\vec B}$ the rotation about $\vec B$; $\omega_L=\lvert\gamma\rvert B$ the Larmor frequency; $g$ the gyromagnetic factor; $h$ the action quantum; $\vec J$ the rotation generator; $n$ the number density.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-equation-is-an-ode-and-its-solution-is-a-rotor">1. The equation is an ODE and its solution is a rotor</h3>
+<p>The classical moment precesses as $d\vec\mu/dt=\gamma\,\vec\mu\times\vec B$; for a constant field the solution is a rotation about $\vec B$ by the angle $-\gamma Bt$, whose sense is fixed by the sign of $\gamma$: $\vec\mu(t)=R_{\vec B}(-\gamma Bt)\vec\mu(0)$ with $\omega_L=\lvert\gamma\rvert B$. The rotor $R_{\vec B}(-\gamma Bt)$ is the band's propagator-shaped object: it carries the initial moment to the final moment and is an element of $\mathrm{SO}(3)$ or, in the double cover, of $\mathrm{Spin}(3)$. But it is not a path integral: it is the exponential of the generator $\vec B\cdot\vec J$ acting on a single vector, with no sum over histories, no coherent state and no phase space; the equation is an ODE, not a field equation, so its solution is a one-parameter family of rotations. The Larmor phase is a classical angle, the product $\pm\omega_Lt$, not an action over $h/2\pi$: the band has no $h$, so the phase cannot be split into a quantum phase and a classical correction.</p>
+<h3 id="2-the-moment-is-primitive-and-the-density-is-absent">2. The moment is primitive, and the density is absent</h3>
+<p>A fluid would have a magnetization $n\vec\mu$, a density times a moment; the band writes the moment and no density, so the magnetization is not available. A spin path integral would need a coherent state and a density — a sum over orientations with a Berry phase and a measure — and the band has neither, the moment being a single vector rather than a field. The missing density is the same absence seen from the fluid side: the Galilean spin-half fluid has an intrinsic moment and a precession and no density, and the apparatus slot inherits that missing density.</p>
+<h3 id="3-the-gyromagnetic-factor-is-the-rotors-double-cover">3. The gyromagnetic factor is the rotor's double cover</h3>
+<p>A charge distribution proportional to the mass gives $g=1$, and no classical distribution gives exactly two without fine tuning; the algebraic factor two comes from the rotor's double cover, and the measured value is $2$ plus the anomalous correction. The Einstein–de Haas and Barnett effects are the reciprocity of the same coupling — a change of magnetization rotates the body, a rotation magnetizes it — and both are rotor equations needing no propagator. The measured anomaly is outside the band: the classical rotor gives $g=2$ and not $g-2$, the anomaly being a loop effect and the band having no loop. The moment's magnitude is imported, because it needs the absent $h$.</p>
+<h3 id="4-what-the-apparatus-does-not-contain">4. What the apparatus does not contain</h3>
+<p>No propagator: the rotor is a finite rotation, not the inverse of a differential operator — no momentum-space denominator, no pole. No spin path integral and no coherent state: the moment is a classical vector whose orientations are a sphere, and a coherent state would be a quantum state over that sphere. No Planck constant: the Larmor frequency is $\gamma B$, not an energy over $h/2\pi$, and no equation of motion carries $h$. No density and no flow: the moment is primitive and the magnetization is a fluid object the band does not write. What it does supply is the Larmor equation and its rotor, the Larmor theorem and the gyromagnetic ratio — apparatus-shaped content that is a classical rotation — together with the two reciprocity effects and the classical $g=2$, a statement about the rotor rather than a Feynman rule.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a propagator, a spin path integral, a coherent state or a Planck constant. It does not claim a density, a flow or a magnetization; the moment is primitive. It does not claim the anomalous correction $g-2$: that is a loop effect and the band has no loop. It does not claim the moment's magnitude from the algebra: it is imported, because it needs the absent $h$. It does not claim the Larmor phase is quantum: it is the classical product $\pm\omega_Lt$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Larmor equation is an ODE whose constant-field solution is a rotor about $\vec B$ by $-\gamma Bt$.</li>
+<li>That rotor is the band's propagator-shaped object, a finite rotation and not a sum over histories.</li>
+<li>The moment is primitive and no density, magnetization or coherent state exists in the band.</li>
+<li>$g=2$ is the rotor's double-cover factor, with the magnitude imported, and the anomaly lies outside the band.</li>
+<li>The apparatus contains no propagator, path integral, coherent state or $h$, only the Larmor equation, its rotor, the reciprocity effects and the classical ratio.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A classical magnetic moment's apparatus is the rotor solution of the Larmor equation — a finite rotation about the field, with $g=2$ from the double cover and the magnitude imported — and not a propagator, path integral, coherent state or Planck constant.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list; the notation table; the further reading; the summary's restatement; the article's position-in-the-corpus framing.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the Larmor equation, rotor and classical phase; the missing density and its fluid-side reading; $g=2$, the reciprocity effects and the imported magnitude; the four absences and the supplied content; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

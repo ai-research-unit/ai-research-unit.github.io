@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thomson and Compton Scattering: The Biquaternion Polarization Algebra (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Photon–electron scattering is where the photon&#x27;s polarization becomes an observable, and in the biquaternion framework the polarization states are…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="thomson-and-compton-scattering-the-biquaternion-polarization-algebra-simplified"><strong>Thomson and Compton Scattering: The Biquaternion Polarization Algebra (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/thomson-and-compton-scattering-the-biquaternion-polarization-algebra.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Photon–electron scattering is where the photon's polarization becomes an observable, and in the biquaternion framework the polarization states are native to the material sector $\mathbb B_\Phi$, the Thomson amplitude is the single pairing $\operatorname{Sc}(\vec\varepsilon_{\mathrm{out}}^{*}\vec\varepsilon)$ with the cross-section its modulus squared, the electron spin is a Hermitian element of $\mathbb B_\Psi$, and the one external scale of the whole process is the electron mass.</p>
+<p><strong>Symbols:</strong> $\mathbb B$ the biquaternion algebra with central scalar $i$ ($i^{2}=-1$), units $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_\imath^{2}=-e_t$; $\mathbb B_\Phi$ the material and $\mathbb B_\Psi$ the informational sector; $\tilde P_{\Phi,\mathrm{ph}}=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi$ the photon wave biquaternion, $\omega$ the angular frequency; $\vec\varepsilon$ the polarization biquaternion (a pure vector), $\varepsilon_{\mathrm{fop}}$ a linear polarization unit vector, $\varepsilon_{\mathrm{fop},\pm}$ the circular ones; $\tilde F=i\vec E-c\vec B$ the field-strength biquaternion with $\vec E,\vec B$ the fields; $\vec u_\Phi$ the propagation direction, $\theta$ the scattering angle, $\theta_{\mathrm{azm}}$ an azimuth, $\theta_{\mathrm{pwt}}=\omega r_t^{\prime}/c$ the plane-wave time angle; $e$ the elementary charge, $m$ the electron mass, $c$ the speed of light, $h$ the action quantum, $f_{\mathrm{frq}}=\frac{\omega}{2\pi}$, $\epsilon_0$ the permittivity, $r_e=\frac{e^{2}}{4\pi\epsilon_0mc^{2}}$ the classical electron radius; $\sigma_T$ the Thomson cross-section, $\sigma_{\mathrm{KN}}$ the Klein–Nishina one, $x=\frac{hf_{\mathrm{frq}}}{mc^{2}}$; $\tilde\varpi_{\Psi,e}=\frac12(e_t+i\vec s)$ the electron spin biquaternion with Bloch vector $\vec s$; $D(p)$ the spin-sum action, $\Sigma_s,B_s$ the resolved-spin actions; $\digamma_{\mathrm{hlc}}=\frac{i}{2}\mathrm{ad}_{\vec u_\Phi}$ the helicity operator; $I,Q,\mathcal U,\mathcal V$ the Stokes parameters.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-polarization-biquaternions">1. The polarization biquaternions</h3>
+<p>A plane wave has a pure-vector polarization $\vec\varepsilon$ with transversality $\vec u_\Phi\cdot\vec\varepsilon=0$, so the polarization lies in the plane of the vector part of $\mathbb B_\Phi$ orthogonal to the propagation direction; two real orthonormal vectors give the linear basis, and the circular states $\varepsilon_{\mathrm{fop},\pm}=\frac{\varepsilon_{\mathrm{fop},1}\pm i\varepsilon_{\mathrm{fop},2}}{\sqrt2}$ are complex combinations lying in the complexification of the vector part but not in $\mathbb B_\Phi$ itself, characterised by $\vec u_\Phi\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$ and null under the complex-bilinear dot product, $\varepsilon_{\mathrm{fop},\pm}\cdot\varepsilon_{\mathrm{fop},\mp}=1$, $\varepsilon_{\mathrm{fop},\pm}\cdot\varepsilon_{\mathrm{fop},\pm}=0$. The two signs are the two helicities, the helicity operator being $\digamma_{\mathrm{hlc}}=\vec u_\Phi\cdot\vec S=\frac{i}{2}\mathrm{ad}_{\vec u_\Phi}$ with $\digamma_{\mathrm{hlc}}\varepsilon=\operatorname{Vect}(i\vec u_\Phi\varepsilon)$, the spin measured in units of $\frac{h}{2\pi}$ and the spin-one generators $\vec S_\imath=i\vec e_\imath$. The coherence biquaternion $\tilde\varpi_\Psi$ is the element of $\mathbb B_\Psi$ whose direction is the normalised Stokes vector and whose scale is the intensity, and the polarization purity is the biquaternion norm, $P^{2}=1-\frac{\langle\tilde\varpi_\Psi\rangle_\natural}{\operatorname{Sc}(\tilde\varpi_\Psi)^{2}}$, so pure states are the cone and depolarisation is departure from it. The photon polarization is a pure vector, not an idempotent and not in $\mathbb B_\Psi$; the geometric factor of the scattering is the transverse projector $\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$, which is the polarization sum.</p>
+<h3 id="2-thomson-scattering-one-pairing-one-cross-section">2. Thomson scattering: one pairing, one cross-section</h3>
+<p>A free electron in a plane wave acquires $\vec v=\frac{e\vec E}{mi\omega}$, and averaging gives $\langle\frac{\mathrm dP}{\mathrm d\Omega}\rangle=\frac{e^{4}E_0^{2}}{32\pi^{2}\epsilon_0c^{3}m^{2}}|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}|^{2}$, the factor $\tfrac12$ coming from $\langle\cos^{2}\omega r_t^{\prime}/c\rangle$; dividing by the incident intensity $I=\frac12\epsilon_0cE_0^{2}$ gives $\frac{\mathrm d\sigma_T}{\mathrm d\Omega}=r_e^{2}|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}|^{2}$ with $r_e=\frac{e^{2}}{4\pi\epsilon_0mc^{2}}$. In the algebra the geometric factor is $\operatorname{Sc}(\vec\varepsilon_{\mathrm{out}}^{*}\vec\varepsilon)$, because for a real pure vector $\vec\varepsilon^{*}=-\vec\varepsilon$ and $\operatorname{Sc}(\vec\varepsilon_{\mathrm{out}}\vec\varepsilon)=-\vec\varepsilon_{\mathrm{out}}\cdot\vec\varepsilon$, so the amplitude's polarization dependence is a single pairing of two elements of $\mathbb B_\Phi$ and the cross-section its modulus squared — exactly as a quantum-mechanical cross-section. The polarization sum gives $\sum_{k_{\mathrm{out}}}|\varepsilon_{\mathrm{fop}}\cdot\varepsilon_{\mathrm{fop},\mathrm{out},\mathrm h_{\mathrm{out}}}|^{2}=1-(\varepsilon_{\mathrm{fop}}\cdot\vec u_{\mathrm{out},k})^{2}=\sin^{2}\theta_{\mathrm{sct}}$, verified on one hundred random geometries to $10^{-15}$. The helicity amplitudes obey $|M_{++}|=\frac{1+\cos\theta}{2}$ and $|M_{+-}|=\frac{1-\cos\theta}{2}$, so the flip-to-conserve ratio is $\frac{1-\cos\theta}{1+\cos\theta}$ and $|M_{++}|^{2}+|M_{+-}|^{2}=\frac{1+\cos^{2}\theta}{2}$, verified on six scattering angles; these are not extra structure but the two components of the polarization biquaternion in the basis the algebra's multiplication provides. Averaging over incident polarizations gives $\frac{\mathrm d\sigma_T}{\mathrm d\Omega}=r_e^{2}\frac{1+\cos^{2}\theta}{2}$ and, integrating, $\sigma_T=\frac{8\pi}{3}r_e^{2}=6.6524587\times10^{-29}$ m$^{2}$, the angular integral returning $8\pi r_e^{2}/3$ exactly. The full polarization content is the Stokes map $I_{\mathrm{out}}=\frac{r_e^{2}}{2}[(1+\cos^{2}\theta)I+\sin^{2}\theta Q]$, $Q_{\mathrm{out}}=\frac{r_e^{2}}{2}[\sin^{2}\theta I+(1+\cos^{2}\theta)Q]$, $\mathcal U_{\mathrm{out}}=r_e^{2}\cos\theta\,\mathcal U$, $\mathcal V_{\mathrm{out}}=r_e^{2}\cos\theta\,\mathcal V$, giving the linear degree $P(\theta)=\frac{\sin^{2}\theta}{1+\cos^{2}\theta}$ (zero forward and backward, one at $90^\circ$, verified at six angles) and the circular degree $P_c(\theta)=\frac{2\cos\theta}{1+\cos^{2}\theta}$ (one forward, zero at $90^\circ$, reversed beyond).</p>
+<h3 id="3-the-one-scale">3. The one scale</h3>
+<p>The Thomson cross-section's frequency independence is a statement about scales: the limit is $x=\frac{hf_{\mathrm{frq}}}{mc^{2}}\to0$, and what is scale-free is the field, not the charge — the source-free Maxwell action in four dimensions carries no dimensional parameter, so the incident and radiated waves have no intrinsic length, and the only length is $r_e$, hence the cross-section must be $r_e^{2}$ times a dimensionless function of the angles and no frequency can appear, since a second length would be needed to make one. The mass is the scale that matters, not its absence.</p>
+<h3 id="4-compton-scattering">4. Compton scattering</h3>
+<p>The Compton shift, from four-momentum conservation $\tilde P_{\Phi,\mathrm{ph}}+\tilde P_{\Phi,e}=\tilde P_{\Phi,\mathrm{ph},\mathrm{out}}+\tilde P_{\Phi,e,\mathrm{out}}$ with the norm statements $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_\natural=0$ and $\langle\tilde P_{\Phi,e}\rangle_\natural=-m^{2}c^{2}$ — the photon on the null cone, the electron on its mass shell — is $\omega_{\mathrm{out}}=\frac{\omega}{1+\frac{hf_{\mathrm{frq}}}{mc^{2}}(1-\cos\theta)}$, verified by an independent route that puts the recoil electron on its mass shell. The recoil azimuth obeys $\tan\theta_{\mathrm{azm},e}=\frac{\omega_{\mathrm{out}}\sin\theta}{\omega-\omega_{\mathrm{out}}\cos\theta}$, which in the Thomson limit is $\theta_{\mathrm{azm},e}=90^\circ-\theta/2$, so electron and scattered photon separate by $90^\circ+\theta/2$. The Klein–Nishina differential cross-section is $\frac{\mathrm d\sigma_{\mathrm{KN}}}{\mathrm d\Omega}=\frac{r_e^{2}}{2}(\frac{\omega_{\mathrm{out}}}{\omega})^{2}(\frac{\omega}{\omega_{\mathrm{out}}}+\frac{\omega_{\mathrm{out}}}{\omega}-\sin^{2}\theta)$, whose integral is $\sigma_{\mathrm{KN}}(x)=2\pi r_e^{2}[\frac{1+x}{x^{3}}(\frac{2x(1+x)}{1+2x}-\ln(1+2x))+\frac{\ln(1+2x)}{2x}-\frac{1+3x}{(1+2x)^{2}}]$; the differential formula was integrated at five energies $x=0.01,0.1,0.5,1,5$ and agreed with the analytic total to a relative error below $10^{-9}$ at every one. For $x\gg1$ the total falls as $\sigma_{\mathrm{KN}}(x)\approx\frac{\pi r_e^{2}}{x}(\ln2x+\tfrac12)$, verified numerically: the ratio of the exact value to the asymptotic form is $0.989$ at $x=100$, $0.997$ at $x=500$ and $0.999$ at $x=1000$ ($0.9893$, $0.9975$, $0.9987$ before rounding), so the law is approached from below. Polarization: an unpolarized beam scatters linearly polarized with the electric vector preferentially perpendicular to the scattering plane; a beam polarized along $\vec\varepsilon$ gives $\frac{\mathrm d\sigma_{\mathrm{KN}}}{\mathrm d\Omega}=\frac{r_e^{2}}{2}(\frac{\omega_{\mathrm{out}}}{\omega})^{2}[\frac{\omega_{\mathrm{out}}}{\omega}+\frac{\omega}{\omega_{\mathrm{out}}}-2\sin^{2}\theta\cos^{2}\theta_{\mathrm{azm}}]=A+B\cos2\theta_{\mathrm{azm}}$ with $B=-\frac{r_e^{2}}{2}(\frac{\omega_{\mathrm{out}}}{\omega})^{2}\sin^{2}\theta$, so the analysing power is $|\frac BA|=\frac{\sin^{2}\theta}{\omega_{\mathrm{out}}/\omega+\omega/\omega_{\mathrm{out}}-\sin^{2}\theta}$; averaging over $\theta_{\mathrm{azm}}$ returns the unpolarized formula, verified on one hundred values of $(x,\theta)$. A polarized electron adds the magnetic Compton asymmetry $\delta\frac{\mathrm d\sigma_{\mathrm{KN}}}{\mathrm d\Omega}\propto\vec s\cdot(\vec u_\Phi\times\vec u_{\mathrm{out},k})f(\omega,\theta)$, odd in the spin, with the normal to the scattering plane as its geometric factor.</p>
+<h3 id="5-the-electron-spin-as-a-hermitian-biquaternion">5. The electron spin as a Hermitian biquaternion</h3>
+<p>A spin-$\tfrac12$ state is $\tilde\varpi_{\Psi,e}=\frac12(e_t+i\vec s)\in\mathbb B_\Psi$ with $\langle\tilde\varpi_{\Psi,e}\rangle_\natural=\frac14(1-|\vec s|^{2})$ and $\vec s=\sum_\imath s_\imath\vec e_\imath$, the $i$ putting the vector part in the imaginary-vector direction that membership in $\mathbb B_\Psi$ requires. Averaging over the electron spin replaces $\tilde\varpi_{\Psi,e}$ by $\frac12e_t$, and the whole sum is one written action: with $D(p):\tilde\Xi\mapsto ip_0\tilde\Xi\vec e_x-\sum_\imath ip_\imath\vec e_\imath\tilde\Xi\vec e_y+\nu_m\tilde\Xi$ ($p_0=E/c$), one has $\sum_{r=1}^{2}\tilde w^{(r)}(\vec p)\langle\tilde w^{(r)}(\vec p),\tilde\Xi\rangle_{\mathrm D}=D(p)\tilde\Xi$ for every $\tilde\Xi$, with covariant normalisation $\langle\tilde w,\tilde w\rangle_{\mathrm D}=2mc$ and $\langle\tilde\Xi,\tilde\Xi\rangle_{\mathrm D}=2\operatorname{Sc}(\tilde\Xi^{*}\tilde\Xi i\vec e_x)$; on shell $D(p)(D(p)\tilde\Xi)=2mcD(p)\tilde\Xi$, so divided by $2mc$ the action is a projector. This is not the two-sided dictionary equation. Resolving the spin replaces that action by two: the spin action $\Sigma_s:\tilde\Xi\mapsto is_0\tilde\Xi\vec e_x-\sum_\imath is_\imath\vec e_\imath\tilde\Xi\vec e_y$ with square $s\cdot s$ times the identity, and the bracket $B_s:\tilde\Xi\mapsto\tilde\Xi+s_0\tilde\Xi\vec e_y+\sum_\imath s_\imath\vec e_\imath\tilde\Xi\vec e_x$, half of which is a projection with $B_s+B_{-s}=2$, so $D_s(p)=\frac12D(p)(B_s\cdot)$ and $D_{-s}(p)=\frac12D(p)(B_{-s}\cdot)$ add term by term to $D(p)$; verified at $m=1.3$ and $\vec p=(0.4,-0.7,0.9)$ with $s$ a unit spacelike four-vector orthogonal to $p$, each half being a rank-one projection. That difference is the magnetic Compton asymmetry, whose geometric factor is the normal to the scattering plane $\vec u_\Phi\times\vec u_{\mathrm{out},k}$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The photon's polarization is a pure vector of the material sector, with linear and circular bases distinguished by the helicity eigenvalue and with the coherence biquaternion in the informational sector carrying the Stokes data and the purity as its norm.</li>
+<li>The Thomson amplitude is the single pairing $\operatorname{Sc}(\vec\varepsilon_{\mathrm{out}}^{*}\vec\varepsilon)$, whose modulus squared is the cross-section, and the polarization sum gives $\sin^{2}\theta$, verified to $10^{-15}$ on a hundred geometries.</li>
+<li>The unpolarized Thomson cross-section is $r_e^{2}\frac{1+\cos^{2}\theta}{2}$ integrating to $6.6524587\times10^{-29}$ m$^{2}$, and its frequency independence follows because the only length available is $r_e$.</li>
+<li>Compton scattering adds the shift $\omega_{\mathrm{out}}=\frac{\omega}{1+x(1-\cos\theta)}$, the Klein–Nishina formula checked to $10^{-9}$ at five energies, and the $1/x$ asymptotic approached from below at ratios $0.989$, $0.997$, $0.999$.</li>
+<li>The electron's spin is the Hermitian element $\frac12(e_t+i\vec s)$, whose spin sum is the single action $D(p)$ and whose resolution splits it into two rank-one projections, the difference being the magnetic Compton asymmetry.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In biquaternion form photon–electron scattering becomes a polarization algebra: the Thomson cross-section is the squared modulus of one material-sector pairing, the Klein–Nishina formula reduces to the single scale $x=\frac{hf_{\mathrm{frq}}}{mc^{2}}$, and the electron spin enters as a Hermitian element of the informational sector whose resolved actions produce the magnetic asymmetry.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The polarization-ellipse and self-dual split sections, the derivation of the Thomson radiation integral, the Mueller-matrix checks in detail, the resolved-spin verification, the "polarization algebra in one place" survey, the legacy Pauli gamma section, the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the polarization bases, helicity and purity; the Thomson pairing with all its angular formulas, the $\sin^{2}\theta$ verification and the $6.6524587\times10^{-29}$ m$^{2}$ value; the one-scale argument; the Compton shift, recoil, Klein–Nishina with the $10^{-9}$ and asymptotic checks, and the polarization modulation; and the spin biquaternion with the sum and resolved actions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

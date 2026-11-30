@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The framework&#x27;s position on the Einstein field equations is a result with a boundary: the linearised dictionary — frame perturbation, the count…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap-simplified"><strong>The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The framework's position on the Einstein field equations is a result with a boundary: the linearised dictionary — frame perturbation, the count $16=10+6$, trace reversal, residual gauge freedom, the $10\to6\to2$ polarisation count and the quadrupole formula — is established, while the full non-linear equation is not reached, and whether it can be reached is open in the strong sense that the framework has not even derived the linearised equation from an action.</p>
+<p><strong>Symbols:</strong> $\tilde E_{\Phi,\imath}\in\mathbb B_\Phi$ the frame field, $\delta\tilde E_{\Phi,\imath}$ its perturbation, $h_{\imath\jmath}$ the metric perturbation, $\bar h_{\imath\jmath}$ the trace-reversed one, $\Box_\Phi$ the biquaternionic d'Alembertian, $R_\imath$ the coordinates; $\vec\Gamma_\imath$ the connection valued in the six-dimensional Lie subspace $\mathrm{span}_{\mathbb R}\{\vec e_\imath,i\vec e_\imath\}$, $\mathbb B_\Phi$ the material and $\mathbb B_\Psi$ the informational sector; $\langle\cdot,\cdot\rangle_{\natural}$ the polar form, $\delta_{\imath\jmath}=(1,1,1,1)$ the unit metric on the units; $G$ Newton's constant, $c$ the light speed, $T_{\imath\jmath}$ the energy–momentum tensor, $\mathcal Q_{ij}$ the quadrupole moment; $s_\imath$ the frame vectors of the external construction, $\Omega_{\imath\jmath}$ its curvature, $\mathcal F_{\mathrm{med},\imath\jmath}$ the medial field strength, $g$ a coupling, $\kappa$ the gravitational coupling; $L$ a Lagrangian density.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-kinds-of-statement-must-be-kept-apart">1. Three kinds of statement must be kept apart</h3>
+<p>The article's discipline is a classification, because the failure it exists to prevent is the promotion of a transcribed result into a framework result.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Examples</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(i) transcribed from general relativity</td>
+<td>the harmonic condition $\partial_{R_\imath}\bar h_{k\jmath}=0$ and its residual freedom; the transverse-traceless plane wave and its two amplitudes; the wave equation $\Box_\Phi\bar h_{\imath\jmath}=0$; the quadrupole formula</td>
+<td>inherited, checked, not framework-derived</td>
+</tr>
+<tr>
+<td>(ii) reproduced independently within the algebra</td>
+<td>the polar form $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}$, whose natural form on $e_t,\vec e_x,\vec e_y,\vec e_z$ is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$; the count $16=10+6$; the representative image; the trace-reversal</td>
+<td>real computations inside the algebra</td>
+</tr>
+<tr>
+<td>(iii) framework-specific and still unverified</td>
+<td>the physical reality of $\mathbb B_\Psi$ as an informational sector; the locality of the complex structure as a physical claim; that $\mathbb B$ is nature's algebra rather than a notation</td>
+<td>unverified</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two promotions are especially easy: reading the verified count $16=10+6$ as a derivation of the frame, and reading the transcribed wave equation as the algebra's own dynamics. A promotion in the other direction matters too: a row of (ii) is a real achievement — a dictionary that got its signs, factors of two and trace convention wrong would be wrong — but it is not a row of (i) and does not become one by being correct.</p>
+<h3 id="2-what-the-inherited-articles-establish">2. What the inherited articles establish</h3>
+<p>The kinematical route: the algebra can carry an arbitrary Lorentzian metric in a frame field with $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$, and then supplies the pointwise $SL(2,\mathbb C)$, its vector representation and its Lie algebra — and none of the dynamics. The linearised sector adds: the perturbation is carried by a frame perturbation, $h_{\imath\jmath}=\langle\varepsilon_\imath,\delta\tilde E_{\Phi,\jmath}\rangle_{\natural}+\langle\delta\tilde E_{\Phi,\imath},\varepsilon_\jmath\rangle_{\natural}$, every symmetric $h$ arising this way; the sixteen frame components split as $16=10+6$ with the six-dimensional kernel of infinitesimal local Lorentz transformations; the linearised local transformation is $\delta\tilde E_{\Phi,\imath}\mapsto\delta\tilde E_{\Phi,\imath}-\partial_{R_\imath}\tilde Q_{\Phi,\mathrm d}$; the metric perturbation is not an element of $\mathbb B_\Phi$ and not a single biquaternion at all, since the natural packaging $h_{\imath\jmath}\varepsilon_\imath\varepsilon_\jmath^{\natural}$ collapses to $h\,e_t$ and keeps only the trace; the wave operator, the harmonic condition, the $10\to6\to2$ count, the two polarisations and the quadrupole formula are all present. What those articles did not establish is the subject of the rest: no action, no field equation, no derivation, no representation of diffeomorphism invariance, and no handle on $6\to2$.</p>
+<h3 id="3-the-non-linear-equation-is-not-reached">3. The non-linear equation is not reached</h3>
+<p>The central question — whether the framework reproduces the full non-linear Einstein equations or only the linearised sector — is open, and open in a stronger sense than "the proof has not been written", for three reasons each about what linearisation discards: a linear equation does not determine a non-linear completion, since infinitely many non-linear theories share a given linearisation and reproducing $\Box_\Phi\bar h_{\imath\jmath}=0$ at first order constrains a candidate action barely at all; the carrier is linear by construction, since the dictionary is a first-order expansion; and the wave-sector count is a property of the linear potential, since $10\to6\to2$, the transverse-traceless amplitudes and the quadrupole formula belong to the weak-field, slow-motion expansion. A fourth, methodological reason: the framework's independent results are kinematic — the carrier, $16=10+6$, the representative image, the trace-reversal, the residual condition $\Box_\Phi\zeta_\jmath=0$ — and kinematics cannot decide dynamics.</p>
+<h3 id="4-what-would-settle-it-an-action-its-variation-and-one-decisive-question">4. What would settle it: an action, its variation, and one decisive question</h3>
+<p>The question is settled by producing or ruling out one object, a biquaternion-valued action functional of the frame and the connection, $S[\tilde E_{\Phi,\imath},\vec\Gamma_\imath]=\int\mathcal L(\tilde E_{\Phi,\imath},\vec\Gamma_\imath,\partial_{R_\imath}\tilde E_{\Phi,\jmath},\partial_{R_\imath}\vec\Gamma_\jmath)$, with the connection valued in $\mathrm{span}_{\mathbb R}\{\vec e_\imath,i\vec e_\imath\}$. The computation that would settle it is the variation $\delta S/\delta\tilde E_{\Phi,\imath}=0$ and $\delta S/\delta\vec\Gamma_\imath=0$, followed by two checks and one decisive question: check (a), that the linearisation about the flat basis reduces to the established linearised Einstein equation in the form $\Box_\Phi\bar{\delta\tilde E_\Phi}=0$; check (b), the non-linear identity, that the exact field equation coincides with $G_{\imath\jmath}=(8\pi G/c^{4})T_{\imath\jmath}$ written on the frame; and the decisive question, whether the variation produces the Einstein tensor off-shell, or only some symmetric divergence-free rank-two tensor built from the frame and its first and second derivatives — for there are many such tensors. Two weaker closures also count: a no-go, proving that no local functional of $\tilde E_{\Phi,\imath}$ and $\vec\Gamma_\imath$, built from the algebra's operations and invariant under the local frame freedom, yields the Einstein tensor; and a partial derivation, an action whose linearised variation is the linearised Einstein equation, which would move the linearised sector from kind (i) to kind (ii). Two candidate densities from an external source, with that source's own verdict: the Einstein–Hilbert analogue $(1/\kappa)L=\mathrm{Riem}_{\imath\jmath\imath\jmath}(\Gamma)=-2\,\mathrm{Re}\langle s_\imath s_\jmath,\Omega_{\imath\jmath}\rangle$, judged "less than optimal" because it produces no quadratic term in the abelian field strength $F_{\imath\jmath}$; and $(1/\kappa)L=\mathrm{Re}\langle\Omega_{\imath\jmath},\Omega_{\imath\jmath}\rangle=\mathrm{Re}\langle\mathcal F_{\mathrm{med},\imath\jmath},\mathcal F_{\mathrm{med},\imath\jmath}\rangle-g^{2}F_{\imath\jmath}\cdots$, which does yield the quadratic Maxwell term, the split following from $\langle x,y\rangle=0$ for $x\in\mathbb C\otimes\mathrm{Scal}(\mathbb H)$ and $y\in\mathbb C\otimes\mathrm{Vec}(\mathbb H)$. The identity these rest on is $\mathrm{Riem}_{\imath\jmath\rho\sigma}(\Gamma)=-\langle s_\imath,\Omega_{\rho\sigma}s_\jmath+s_\jmath\bar\Omega_{\rho\sigma}^{*}\rangle=\langle s_\imath,[\nabla_\rho,\nabla_\sigma]s_\jmath\rangle$.</p>
+<h3 id="5-the-remaining-items-from-the-dynamics-outward">5. The remaining items, from the dynamics outward</h3>
+<p>Each remaining item is stated with what is known, what is open, and what would close it: an action for the frame (known: no action, no field equation, no Einstein equation, the frame selected by nothing); a representation of diffeomorphism invariance (known: the algebra carries the <em>form</em> of the linearised diffeomorphism, not its origin); the coupling constant and matter coupling (known: the source term carries $8\pi G/c^{4}$ and the quadrupole power $G/5c^{5}$, both transcribed, with $T_{\imath\jmath}$ a symmetric rank-two object the algebra cannot natively carry); a faithful carrier of traceless rank-two content (known: none, the natural packaging collapsing to the trace); the polarisation count and helicity $\pm2$ (known: $10\to6\to2$ verified as standard computation, with no natural handle on $6\to2$, the number inherited); Weyl curvature and the Newman–Penrose scalars (known: the invariant content is the Weyl part, the linearised curvature carried as a bivector-valued two-form); the local-scale route and its metric class (known: read as a temporal-coordinate definition it produces no curvature, read as a coefficient on the clock differential it produces a one-function class in which Ricci-flatness forces flatness); a wider class with an external instance (known: the class widens as soon as the frame is free, with a worked spatially stretched $c$-metric outside the framework); the informational sector on a curved background (known: the two-sector decomposition survives pointwise, but the pairing is a fibre trace with no measure, so the pointwise expectation value has no global analogue); global and topological structure (known: the algebra is a point and cannot see causal structure, singularity theorems, horizons or manifold topology, nor even the existence of spinor fields); the source, back-reaction and the Isaacson stress–energy tensor (known: the source and quadrupole moment are symmetric rank-two, which the framework annihilates in traceless form); and empirical content (known: nothing in the linearised or wave sector predicts a deviation from standard general relativity, the framework being a faithful transcription and therefore empirically indistinguishable on every domain developed).</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the framework reproduces the full non-linear Einstein equations: the question is open in a strong sense. It does not claim the linearised results settle the non-linear one: a linearisation constrains a completion barely at all. It does not claim the count $16=10+6$ derives the frame, nor that the transcribed wave equation is the algebra's dynamics. It does not claim the external densities succeed: one is judged "less than optimal", the other yields only the Maxwell term. It does not claim a no-go: no such proof is given. It does not claim a representation of diffeomorphism invariance, a coupling-constant derivation, a carrier of traceless rank-two content, a handle on $6\to2$, global structure, or any empirical deviation from general relativity. It does not claim the informational sector has a global analogue.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Three kinds of statement must be separated: transcribed, independently reproduced, and framework-specific but unverified.</li>
+<li>The inherited articles establish the kinematical route and the linearised dictionary, including $16=10+6$ and the collapse of single-biquaternion packaging to the trace.</li>
+<li>The non-linear equation is not reached, because linearisation discards precisely what would determine a completion.</li>
+<li>An action for the frame and connection, with its variation and two checks, would settle the question, as would a no-go or a partial derivation.</li>
+<li>The remaining items run from dynamics outward to global structure and empirical content, and each is stated with what is known, what is open, and what would close it.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The framework has an exact linearised dictionary and no derivation of the Einstein equations, so its status on gravity is a precise boundary: the non-linear equation is not reached, and even the linearised one is transcribed rather than produced.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The structural proposals from the external source and their requirements; the full twelve-item text; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the three-kinds table; what the inherited articles establish and did not; the three plus one reasons; the action, both checks and the decisive question; the no-go and partial-derivation alternatives; both external densities with their verdicts; the remaining items in condensed form; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

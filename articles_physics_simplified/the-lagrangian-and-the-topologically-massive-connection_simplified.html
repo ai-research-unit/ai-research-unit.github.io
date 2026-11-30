@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Topologically Massive Connection (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The topologically massive connection is one elimination of a single parent action that is linear in one field and quadratic in the other, so the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-topologically-massive-connection-simplified"><strong>The Lagrangian and the Topologically Massive Connection (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-topologically-massive-connection.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The topologically massive connection is one elimination of a single parent action that is linear in one field and quadratic in the other, so the two reduced theories — the Dirac one and the second-order one whose mass carries a single derivative and no metric — are two exact Gaussian reductions of one functional rather than two theories matched by hand, and the mass so carried cannot be tuned to zero without changing the degree-of-freedom count.</p>
+<p><strong>Symbols:</strong> $G_\imath$ the s-vector (a complex four-vector, the Dirac field in the vector representation), $H_\imath$ its dual potential, $B_\imath$ the three-dimensional potential, $\xi$ the scalar of the three-dimensional pair $(G_\imath;\xi)$, $(B_\imath;\xi)$; $m$ the mass, $a$ the $a$-term's coupling, $\check c_{\jmath\imath k}$ the structure-constant array, $\check\varepsilon_{\imath\jmath k}$ the slice's Levi-Civita symbol, $\epsilon=(1,-1,-1,-1)$ the sign vector; $\tilde\nabla_\Phi$ the gradient, $G^{*}$ conjugation; $F_{\jmath\imath}$ the field strength, $F^{*}$ its dual, $F\tilde F$ the pseudoscalar; $J_{\mathrm{CS},\imath}=\varepsilon_{\imath\jmath k\rho}F_{\jmath k}B_\rho$ the Chern–Simons current, $T_{\imath\jmath}$ the energy–momentum; $\Lambda$ the gauge function, $Z_0$ the total divergence the corpus removes.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-parent-action-two-exact-eliminations">1. One parent action, two exact eliminations</h3>
+<p>With $G_\imath$ the complex four-vector and $H_\imath$ its dual potential, the parent action $S_{GH}=\int\mathrm{d}^{4}r[(G_\jmath+\frac12H_\jmath)^{*}i\check c_{\jmath\imath k}\tilde\nabla_{\Phi,\imath}H_\imath-(\tilde\nabla_{\Phi,\imath}H_\jmath)^{*}i\check c_{\jmath\imath k}(G_\imath+\frac12H_\imath)]$ has the two stationarity conditions $\sum\epsilon\epsilon\check c\tilde\nabla_{\Phi,\jmath}G_\imath=\sum\epsilon\epsilon\check c\tilde\nabla_{\Phi,\jmath}H_\imath$ and $(m-a)G_\imath=\sum\epsilon\epsilon(\tilde\nabla_{\Phi,\imath}H_\jmath)^{*}i\check c_{\jmath\imath k}$, one linear in $H$ and one linear in $G$. Eliminating $H$ leaves the Dirac Lagrangian in the vector representation, where the mass couples $G$ to $G^{*}$ — the two chiral halves — which is why the s-vector is not two independent complex vectors; eliminating $G$ leaves the second-order Lagrangian for $H$. The two eliminations cannot both be applied: each uses the other field's equation, and applying both imposes both equations simultaneously, which is consistent only on shell. The eliminations are Gaussian and exact because the action is linear in one field and quadratic in the other.</p>
+<h3 id="2-the-two-settings-differ-in-the-masss-character-not-in-the-method">2. The two settings differ in the mass's character, not in the method</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>setting</th>
+<th>parent</th>
+<th>reduction</th>
+<th>the mass's character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>four-dimensional</td>
+<td>$G_\imath,H_\imath$ four-vectors</td>
+<td>Dirac theory; the mass couples the two chiral halves</td>
+<td>a coupling of the two halves</td>
+</tr>
+<tr>
+<td>three-dimensional</td>
+<td>the pairs $(G_\imath;\xi)$ and $(B_\imath;\xi)$ with the same $\xi$</td>
+<td>Maxwell plus Chern–Simons</td>
+<td>first order in the derivative, one power of the mass, one Levi-Civita symbol</td>
+</tr>
+</tbody>
+</table></div>
+<p>In four dimensions the antisymmetric symbol has four indices and the one-derivative term $H^{*}\check c\,\partial H$ reduces differently than in three; the duality is a statement about the parent and not about the dimension, and the same parent structure read in four or three dimensions gives two theories whose masses differ in kind. The three-dimensional topological equation $\sum_\jmath\epsilon_\jmath\partial F_{\jmath\imath}/\partial x_\jmath+\frac{m}{2}\sum_{\jmath,k}\epsilon_\jmath\epsilon_\imath\check\varepsilon_{\imath\jmath k}F^{*}_{\jmath k}=0$ must be invariant under the local transformation of $B_\imath$, and it is, because the variation of the Chern–Simons term is a total derivative; were the factor $\frac{m}{2}$ written $\frac{m}{4}$, the invariance would fail.</p>
+<h3 id="3-three-components-one-degree-of-freedom">3. Three components, one degree of freedom</h3>
+<p>In three dimensions a vector has three components; the local symmetry removes one, and the Chern–Simons term makes the remaining two into one massive mode, so the count is one. A plain mass term $m^{2}B_\imath B_\imath$ would make the temporal component propagate and would give a second degree of freedom; the Chern–Simons term does not, and that is why the constraint survives the mass. The parent's kernel in $G$ is $(m-a)I$ plus derivative terms and is invertible for $m\neq a$, and the reduced kinetic operator's invertibility is the condition for the reduction to be legitimate.</p>
+<h3 id="4-a-mass-with-one-derivative-cannot-be-removed">4. A mass with one derivative cannot be removed</h3>
+<p>The topological mass is fixed by the structure and not by a parameter in the potential: it cannot be tuned to zero without the theory changing its degree-of-freedom count. It is called topological because the Chern–Simons term is the integral of a three-form built from the connection, its variation is a boundary term, and its value on a closed manifold is quantised. In the corpus's classification it is the third kind of mass: the family's other masses come from a scalar's expectation or from a Dirac bilinear, while this one comes from a term with no metric. What the structure does not give: no four-dimensional topological mass, since the Chern–Simons term exists only in odd dimensions, and no explanation of why a theory would have one — it describes one.</p>
+<h3 id="5-two-currents-one-of-them-identically-conserved">5. Two currents, one of them identically conserved</h3>
+<p>The reduced action is invariant under $B_\imath\mapsto B_\imath+\partial_\imath\Lambda$ up to a boundary term, and the conserved current is the field strength's divergence. The topological term defines $J_{\mathrm{CS},\imath}=\varepsilon_{\imath\jmath k\rho}F_{\jmath k}B_\rho$, whose divergence is $F\tilde F$; it is conserved identically in three dimensions because the term is a total derivative, and it is the three-dimensional analogue of the QCD Chern–Simons current. Translation invariance gives $T_{\imath\jmath}$ with a contribution from each term, the static energy is positive for one sign of $m$, and the trace is nonzero because of the Chern–Simons term. What there is not: no central phase, no second connection current, and no topological charge of the winding kind — the sector's current content is one connection current and one identically conserved Chern–Simons current.</p>
+<h3 id="6-what-the-principle-adds-and-what-it-relabels">6. What the principle adds and what it relabels</h3>
+<p>It adds one functional behind two theories, which is stronger than a matching of equations; the exactness of both eliminations, visible in the linearity in one field and quadraticity in the other; and the derivative count as the definition of "topological", readable from the action's terms rather than from a name. It relabels three things: the "dual" is not a strong–weak duality but an exact change of variable in one functional; the topological mass is not a mass added with a special name but a mass carried by a one-derivative term; and the auxiliary field is not a physical field but the variable whose elimination defines which theory one is describing. The parent is exact and the descriptions are partial: each reduced theory is the parent with one field solved for, and neither reduction is privileged except by which field one keeps. The Dirac and topologically massive theories are not the same theory in two notations — they have different fields, different dimensions and different masses — they are the same parent read two ways; and where the family's Proca articles write a plain mass and count three modes in four dimensions, this theory writes a first-order mass and counts one.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A single parent action, linear in the auxiliary field and quadratic in the s-vector, has two stationarity conditions, and eliminating either field gives the Dirac or the second-order theory exactly.</li>
+<li>Both eliminations cannot hold at once, since each uses the other's equation, and they are exact because of the action's linearity in one field and quadraticity in the other.</li>
+<li>Read in three dimensions the parent gives Maxwell plus Chern–Simons, with the mass first order in the derivative, and the $m/2$ coefficient is fixed by the invariance of the equation.</li>
+<li>Three components lose one to the local symmetry and the Chern–Simons term turns the remaining two into one massive mode, so the mass cannot be removed without changing the count.</li>
+<li>The sector has one connection current and one identically conserved Chern–Simons current, and the duality is relabelled an exact change of variable rather than a strong–weak duality.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One parent action with two Gaussian eliminations produces both the Dirac theory and the Maxwell-plus-Chern–Simons theory, whose one-derivative mass is structural rather than tunable, so the "duality" is an exact change of variable in a single functional and not a strong–weak pairing.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions section, the full Lagrangian expansions and total divergences, the comparisons with other formulations, the open questions and the notation table.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the parent action with both conditions and the two eliminations plus the cannot-both rule; the settings table with the $m/2$ invariance check; the degree-of-freedom count with the plain-mass contrast; the topological mass's structural status with the third-kind classification and the no-4D statement; the two currents with $F\tilde F$ and the energy positivity; and the adds/relabels list.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quantum Apparatus of a Non-Quantum Spinor: A Classical Propagator and No Fermi Sea (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A classical spinor has a classical matrix-valued Green&#x27;s function and a polarisation constraint, and no Feynman propagator, no Fermi sea, no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea-simplified"><strong>The Quantum Apparatus of a Non-Quantum Spinor: A Classical Propagator and No Fermi Sea (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A classical spinor has a classical matrix-valued Green's function and a polarisation constraint, and no Feynman propagator, no Fermi sea, no Grassmann path integral and no fermion sign: the Dirac operator is first order and invertible without a fixing condition, and a classical spinor is a wave, not a particle.</p>
+<p><strong>Symbols:</strong> $\tilde\Xi_{\mathrm{sp}}$ the classical spinor (the literature's $\psi$); $\gamma_\imath$ the Dirac matrices with $\varepsilon_\imath$ the sign factors; $k_m$ the mass wave number, $k$ the momentum; $S(x-y)$ the classical Green's function; $i\epsilon$ the contour prescription; $\varrho$ the amplitude; the mass bilinear and the frame's third direction fix the polarisation.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-greens-function-is-the-inverse-and-no-fixing-condition-is-needed">1. The Green's function is the inverse, and no fixing condition is needed</h3>
+<p>The Dirac equation $(-i\sum_\imath\varepsilon_\imath\gamma_\imath\partial_\imath-k_m)\tilde\Xi_{\mathrm{sp}}=0$ has the Green's function $S(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\frac{i(k_m-\sum_\imath\varepsilon_\imath\gamma_\imath k_\imath)}{k^{2}-k_m^{2}}e^{ik(x-y)}$, with a contour chosen by the boundary condition. The numerator is the operator's adjugate and carries the spin sum; the pole is the mass shell; the matrix structure is the spinor's. The inverse exists without a fixing condition: the Dirac operator is not a gauge connection, it has no flat direction, and the mass term makes the pole definite, so there is no ghost and no Faddeev–Popov determinant, because there is no gauge orbit in the spinor sector. The contour is not a Fermi sea: retarded gives the classical response, a Feynman contour would give a time-ordered correlation, but there is no quantum state to order and no filled negative-energy sea to define — the $i\epsilon$ is a boundary condition, not a particle content.</p>
+<h3 id="2-the-polarisation-constraint-and-the-limit-as-a-reading">2. The polarisation constraint, and the limit as a reading</h3>
+<p>The action is a one-form plus a potential, so the limit is first order: the amplitude's derivative enters linearly and there is no $(\partial\varrho)^{2}$ group to delete, making the limit a reading of the constraint structure rather than a truncation of a kinetic term. The mass term fixes a transverse direction: without it the mass bilinear vanishes on the chirality parts, so the polarisation is a requirement and not an assumption, and the direction it fixes is the frame's own third direction — which is why the polarisation is inherited rather than added. No multiplier is introduced by hand, in contrast with the Takabayasi spin-fluid formulation; the band's constraint structure is exact, and the price is that there is nothing to size and no quantum potential. Three momenta vanish and the Hessian vanishes for all eight, so the limit splits one first-order system into constraints and flow, the flow transporting the density, the velocity and the spin — a classical constraint count rather than a quantisation.</p>
+<h3 id="3-what-the-apparatus-does-not-contain">3. What the apparatus does not contain</h3>
+<p>No Fermi sea: the Dirac sea and hole theory are quantum constructions requiring the filling of negative-energy states and the reading of a hole as an antiparticle, and the classical spinor has no vacuum and no filling. No anticommutation: the classical spinor's components commute, and the Grassmann algebra is a quantum bookkeeping for fermionic statistics, so no anticommutator and no Grassmann path integral are available. No loop: a fermion loop needs a quantum field and a closed circuit, and the classical Green's function can solve a source problem but cannot close a loop. No fermion sign: the minus of a closed fermion loop is the measure's, and without a path integral there is no measure and no sign — the band's spinor has no statistics. No particle content: the mode expansion has classical amplitudes and not occupation numbers, with no Pauli principle and no spin-statistics theorem, so counting two spin states counts components, not particles.</p>
+<h3 id="4-what-the-band-does-supply">4. What the band does supply</h3>
+<p>The equation and the action, with the action a one-form plus a potential, the equation its variation and the Green's function the equation's inverse. The constraint structure: three vanishing momenta, one removed rate, and a first-order flow transporting the density, the velocity and the spin, with no multiplier because the parameterisation is exact — a structural statement and not a quantisation. The classical spin dynamics: Thomas precession and the Bargmann–Michel–Telegdi equation are the band's applications, classical rotor and spin-vector equations that need no quantum apparatus, and they are the nearest objects to a propagator the band has.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a Feynman propagator, a Fermi sea, anticommutation, a Grassmann path integral, a fermion sign, a loop or any particle content. It does not claim that Thomas precession or BMT is a quantum apparatus: both are classical applications. It does not claim a truncation at all, since the limit is a substitution of the symbol for the operator, not a truncation of a term. The scope is relativistic, non-quantum, spin one half; the equation and the action belong to the companion articles.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Dirac operator is first order and its classical inverse is the matrix-valued Green's function with the mass-shell pole.</li>
+<li>It is invertible without a fixing condition, so no ghost and no Faddeev–Popov determinant appear.</li>
+<li>The contour is a boundary condition, not a Fermi sea.</li>
+<li>The mass term fixes the transverse polarisation, and the limit reads the constraint structure without truncating anything.</li>
+<li>Hence there is no Fermi sea, anticommutation, loop, fermion sign or particle content, only a classical spin dynamics.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The non-quantum spinor has a classical matrix-valued Green's function and a mass-fixed polarisation, and no Fermi sea, anticommutation, loop, fermion sign or particle content.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The position statement among the corpus's blocks; the notation table and further reading; the enumerated checks list, absorbed above.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the Green's function and its parts; the no-fixing argument; the contour discussion; the polarisation constraint and the reading-not-truncation point; the five absences; the supplied equation, constraint structure and spin dynamics; the scope and every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

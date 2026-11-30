@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Schrödinger Equation in Momentum Space (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For a field of one frequency,, the parent&#x27;s real action becomes the quadratic form whose kernel is the symbol, and the article&#x27;s sharpest result is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-schrodinger-equation-in-momentum-space-simplified"><strong>The Lagrangian and the Schrödinger Equation in Momentum Space (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-schrodinger-equation-in-momentum-space.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> For a field of one frequency, $\tilde\Xi=e^{-i\omega t'}\tilde X$, the parent's real action becomes the quadratic form $S_\omega[\tilde X]=\int\mathrm{d}t'\,\langle\tilde X,\sigma(\omega)\tilde X\rangle$ whose kernel is the symbol $\sigma(\omega)=hf_{\mathrm{frq}}e_t-\tilde H_\Psi$, and the article's sharpest result is a separation: the action stays real for every anti-Hermitian root of $-e_t$, but the spectrum is real only for the central one, so the variational principle says nothing about whether the frequency is real.</p>
+<p><strong>Symbols:</strong> $\tilde X$ the constant amplitude; $\omega$ the frequency; $f_{\mathrm{frq}}=\omega/2\pi$; $h$ Planck's constant; $\sigma(\omega)$ the symbol; $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ the Hermitian Hamiltonian coefficient; $\tilde Z$ a root, $\tilde Z^{2}=-e_t$; $\langle X,Y\rangle=\mathrm{Sc}(X^{*}Y)$ the Hermitian pairing; $Q_N$ the charge; $E$ the energy; $c_j$ the mode coefficients; $\vec\nu_\Phi$ the wave numbers.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-substitution-turns-the-action-into-a-quadratic-form-whose-kernel-is-the-symbol">1. One substitution turns the action into a quadratic form whose kernel is the symbol</h3>
+<p>Put $\tilde\Xi=e^{-i\omega t'}\tilde X$ with $\tilde X$ constant: then $\partial\tilde\Xi=-i\omega\tilde\Xi$, the antisymmetrised kinetic density is $hf_{\mathrm{frq}}\mathrm{Sc}(\tilde X^{*}\tilde X)$, and the action becomes $S_\omega[\tilde X]=\int\mathrm{d}t'\,\mathrm{Sc}[\tilde X^{*}(hf_{\mathrm{frq}}e_t-\tilde H_\Psi)\tilde X]=\int\mathrm{d}t'\,\langle\tilde X,\sigma(\omega)\tilde X\rangle$. The quadratic form's kernel is the companion article's symbol, element for element, verified over one hundred draws of $(\tilde X,h_t,\vec h_\Psi,\omega)$ with difference zero to machine precision. The form is the action's density, not its value: the frequency is a parameter of the functional; stationarity returns $\sigma(\omega)\tilde X=0$, and on shell the form vanishes because a solution is a kernel vector. The substitution does not discretise and does not assume a single frequency for a general field, which is a sum of such terms.</p>
+<h3 id="2-reality-of-the-action-is-weaker-than-reality-of-the-spectrum">2. Reality of the action is weaker than reality of the spectrum</h3>
+<p>With the root written in, the kinetic density is $K=\frac{hc}{4\pi}(\tilde\Xi^{*}\tilde Z\partial\tilde\Xi-(\partial\tilde\Xi^{*})\tilde Z\tilde\Xi)$, whose conjugate equals it exactly when $\tilde Z^{*}=-\tilde Z$: the action is real exactly when the root is anti-Hermitian, and every root of $-e_t$ is — verified for all four roots on a grid of sixty-four points to $8.7\times10^{-16}$ on the imaginary part. Reality uses only the root's type: not its centrality, not any commutation with the Hamiltonian. The spectrum is another matter — the frequencies are the zeros of $\det(hf_{\mathrm{frq}}(-i\tilde Z)-\tilde H_\Psi)$, which for $\tilde Z=\vec e_z$ is $(h_t^{2}-(hf_{\mathrm{frq}}+h_z)^{2}-h_\perp^{2})^{2}$ with $h_\perp^{2}=h_x^{2}+h_y^{2}$, verified to $1.4\times10^{-14}$, giving $hf_{\mathrm{frq}}=-h_z\pm\sqrt{h_t^{2}-h_\perp^{2}}$, real exactly on the cone $h_t^{2}\ge h_x^{2}+h_y^{2}$. One hundred draws with coefficients uniform in $[-1,1]$ measure the gap:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Root</th>
+<th>Real action</th>
+<th>Real spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$i$</td>
+<td>$100/100$</td>
+<td>$100/100$</td>
+</tr>
+<tr>
+<td>$\vec e_z$</td>
+<td>$100/100$</td>
+<td>$32/100$</td>
+</tr>
+<tr>
+<td>$\vec e_x$</td>
+<td>$100/100$</td>
+<td>$30/100$</td>
+</tr>
+<tr>
+<td>$(\vec e_x+\vec e_z)/\sqrt2$</td>
+<td>$100/100$</td>
+<td>$37/100$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The parent's uniformity requirement is a commutant condition, $\tilde H_\Psi\tilde Z^{-1}=\tilde Z^{-1}\tilde H_\Psi$, satisfied for every Hamiltonian only by the central root; the two requirements are genuinely different, and reality of the spectrum does not imply a real action for a non-Hermitian coefficient.</p>
+<h3 id="3-the-boundary-term-the-legendre-transform-and-the-constraint">3. The boundary term, the Legendre transform, and the constraint</h3>
+<p>Varying $\tilde\Xi^{*}$ and integrating by parts gives $\delta S=\int\mathrm{d}t'\mathrm{Sc}[\delta\tilde\Xi^{*}(\frac{h}{2\pi}c\tilde Z\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi)]-\frac{hc}{4\pi}[\mathrm{Sc}(\delta\tilde\Xi^{*}\tilde Z\tilde\Xi)]_{\mathrm{bdy}}$, and the boundary term vanishes when the variation vanishes at both ends — a condition on the variation and not on the field's value, the same for every root. Because the action is real, $\delta S=2\operatorname{Re}\int\mathrm{d}t'\mathrm{Sc}[\delta\tilde\Xi^{*}E]$ with $E=\frac{h}{2\pi}c\tilde Z\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi$, so two variations cost one; the bracket vanishes as an element by non-degeneracy of $\mathrm{Sc}(XY)$, and for $X=E^{*}$ the Hermitian pairing gives $\mathrm{Sc}(E^{*}E)=\sum_\imath\lvert E_\imath\rvert^{2}$, a sum of moduli. The Legendre transform is trivial and non-degenerate: $\partial\sigma/\partial\omega=\frac{h}{2\pi}$ for every $\tilde H_\Psi$, verified by a central difference at $\omega=0.7$ giving $1.000000000000$ at a step of $10^{-2}$, so the map from frequency to time derivative is invertible everywhere, there is no constraint surface and no multiplier. The constraint the action imposes is therefore the frequency itself: the variation at fixed frequency is algebraic, and the constraint is purely kinematic — no Gauss law, no boundary condition, no constraint on the amplitude at a root.</p>
+<h3 id="4-the-charge-per-mode-and-parseval-as-its-transform">4. The charge per mode, and Parseval as its transform</h3>
+<p>At one mode the Noether charge's summand is $\mathcal Q(\vec\nu_\Phi)=\frac{h}{2\pi}\mathrm{Sc}[X^{*}(\vec\nu_\Phi)X(\vec\nu_\Phi)]$ up to the parent's normalisation, the step from position space being Parseval's identity and nothing else. Writing $\tilde\Xi=\sum_jc_je^{-i\omega_jt'}\tilde X_j$ with orthonormal $\tilde X_j$ of unit Hermitian norm gives $Q_N=\sum_j\lvert c_j\rvert^{2}$; on a grid of $4096$ points a superposition of three integer modes gave $\sum_j\lvert c_j\rvert^{2}=1.562500000000$, equal to the grid norm to the last printed digit. The energy is $E=\sum_jhf_{\mathrm{frq},j}\lvert c_j\rvert^{2}$, the same grid giving $4.867427$ against $4.867500$ from the coefficients, the difference $7.3\times10^{-5}$ being the finite-difference gradient's error and not structural. $Q_N$ counts and $E$ weighs; the weights are the symbol's eigenvalues, which is the sense in which the symbol is the action's Legendre transform. Not claimed: the coefficients are not probabilities and are not normalised — the charge is a real number and the algebra supplies no probability rule.</p>
+<h3 id="5-what-the-principle-adds-and-what-it-relabels">5. What the principle adds and what it relabels</h3>
+<p>It adds one identity and one separation: the symbol is the fixed-frequency action's kernel, so the two companion articles describe one object; and the reality of the action is weaker than the reality of the spectrum. All four roots are variational and only one gives a real spectrum for every Hamiltonian — the sharpest statement of the article, and one the element-form and polar companions cannot make, because they do not vary the root. It adds no new prediction, no new solution and no closure of the operator setting; the variational principle is the parent's and the transform is the companion's, and the article joins them.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A single-frequency field reduces the action to a quadratic form whose kernel is the symbol $hf_{\mathrm{frq}}e_t-\tilde H_\Psi$.</li>
+<li>The action is real for every anti-Hermitian root, but the spectrum is real only for the central root.</li>
+<li>The boundary term vanishes with the variation, the on-shell action is zero, and the Legendre transform has slope $\frac{h}{2\pi}$ with no constraint.</li>
+<li>The charge per mode is $\frac{h}{2\pi}\mathrm{Sc}(X^{*}X)$, so Parseval gives $Q_N=\sum_j\lvert c_j\rvert^{2}$ and $E=\sum_jhf_{\mathrm{frq},j}\lvert c_j\rvert^{2}$.</li>
+<li>Variationality follows from the root's type alone and therefore cannot decide whether the frequency is real.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In momentum space the action is the symbol's quadratic form, and its reality constrains only the root's Hermiticity, not the reality of the spectrum.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions section; the constant-coefficient licence; the zero-pole-resolvent discussion; the free-case degeneracy; the operator-setting limits; the open questions; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the quadratic form with its verification; the reality-versus-spectrum separation with the four-root table and both determinant checks; the boundary term and Legendre slope; the mode charge with the grid numbers; and the added/relabelled ledger.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

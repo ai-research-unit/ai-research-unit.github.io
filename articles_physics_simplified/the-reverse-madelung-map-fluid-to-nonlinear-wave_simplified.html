@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Reverse Madelung Map: Fluid to Nonlinear Wave (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On the barotropic irrotational inviscid second-gradient class the reverse map returns a wave equation whose nonlinear term is the fluid&#x27;s own…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-reverse-madelung-map-fluid-to-nonlinear-wave-simplified"><strong>The Reverse Madelung Map: Fluid to Nonlinear Wave (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-reverse-madelung-map-fluid-to-nonlinear-wave.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> On the barotropic irrotational inviscid second-gradient class the reverse map returns a wave equation whose nonlinear term is the fluid's own pressure law, $V$ with $\mathrm{d}V=\mathrm{d}p_{\mathrm{th}}/\rho_{\mathrm{mass}}$ — so the output is linear exactly when the fluid is pressureless, and an ordinary first-order fluid is not in the image at all, the missing term being the second-gradient stress $Q_{\mathrm{kor}}$.</p>
+<p><strong>Symbols:</strong> $Ξ_{\mathrm{wfn}}$ the complex amplitude, $n_{\mathrm{num}}$ its modulus with $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$ (number density), $\digamma_{\mathrm{vel}}$ the velocity potential, $\sigma_{\mathrm{dsp}}$ the wave equation's dispersion constant; $\vec v$ velocity, $\vec\nabla_\Phi$ the material gradient, $\Delta_\Phi$ the Laplacian, $t'$ time; $V_{\mathrm{ext}}$ an external potential, $V$ the map's potential, $Q_{\mathrm{kor}}=-\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\frac{\Delta_\Phi n_{\mathrm{num}}}{n_{\mathrm{num}}}$ the second-gradient (Korteweg) term; $\rho_{\mathrm{mass}}$ mass density, $p_{\mathrm{th}}$ pressure, $h$ specific enthalpy; $\kappa$ a constant, $\gamma$ the polytropic exponent, $g$ a coupling; $Q_{\mathrm{src}}$ a source strength, $r$ radius, $\vec e_r$ the radial unit vector, $\alpha_{\mathrm{src}}=Q_{\mathrm{src}}/(4\pi\sigma_{\mathrm{dsp}})$, $\ell$ a length, $n_0,\rho_0$ reference values.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-forward-map-continuity-plus-hamiltonjacobi-with-a-second-gradient-term">1. The forward map: continuity plus Hamilton–Jacobi with a second-gradient term</h3>
+<p>Writing $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{i\digamma_{\mathrm{vel}}/\sigma_{\mathrm{dsp}}}$ with $\vec v=\vec\nabla_\Phi\digamma_{\mathrm{vel}}$ and $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$, the linear equation $i\sigma_{\mathrm{dsp}}\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\Delta_\PhiΞ_{\mathrm{wfn}}+V_{\mathrm{ext}}Ξ_{\mathrm{wfn}}$ splits exactly into two real equations: the imaginary part is continuity, $\partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$, and the real part is the Hamilton–Jacobi equation with a second-gradient term, $\partial_{t'}\digamma_{\mathrm{vel}}+\frac{\lvert\nabla\digamma_{\mathrm{vel}}\rvert^{2}}{2}+V_{\mathrm{ext}}+Q_{\mathrm{kor}}=0$ with $Q_{\mathrm{kor}}=-\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\frac{\Delta_\Phi n_{\mathrm{num}}}{n_{\mathrm{num}}}$. The gradient of the second gives the acceleration law of a pressureless fluid with $-\vec\nabla_\Phi Q_{\mathrm{kor}}$ as its only acceleration, and the term is not optional: it carries two derivatives of the density's square root. For the Gaussian $\rho_{\mathrm{num}}=\exp(-x^{2}/\ell^{2})$ in one dimension, $Q_{\mathrm{kor}}=\frac{\sigma_{\mathrm{dsp}}^{2}}{2\ell^{2}}(1-\frac{x^{2}}{\ell^{2}})$; two profiles agreeing at a point but differing in curvature differ in $Q_{\mathrm{kor}}$ there, so no function of the density's value reproduces it. The phase is not an action, and the map is written on the velocity potential, not on an action.</p>
+<h3 id="2-the-reverse-map-the-pressure-law-is-the-nonlinear-term">2. The reverse map: the pressure law is the nonlinear term</h3>
+<p>Given a barotropic irrotational inviscid flow, define $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}\exp(i\digamma_{\mathrm{vel}}/\sigma_{\mathrm{dsp}})$ and $V$ by $\frac{\mathrm{d}V}{\mathrm{d}\rho_{\mathrm{num}}}=\frac{1}{\rho_{\mathrm{mass}}}\frac{\mathrm{d}p_{\mathrm{th}}}{\mathrm{d}\rho_{\mathrm{num}}}$, i.e. $\mathrm{d}p_{\mathrm{th}}=\rho_{\mathrm{mass}}\,\mathrm{d}V$; then $Ξ_{\mathrm{wfn}}$ solves $i\sigma_{\mathrm{dsp}}\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\Delta_\PhiΞ_{\mathrm{wfn}}+V(\rho_{\mathrm{num}})Ξ_{\mathrm{wfn}}$ with $\rho_{\mathrm{num}}=\lvertΞ_{\mathrm{wfn}}\rvert^{2}$. The relation $\mathrm{d}p_{\mathrm{th}}=\rho_{\mathrm{mass}}\mathrm{d}V$ is Gibbs–Duhem in the map's variables, stating that $V$ is the specific enthalpy, $V=h$ up to a constant. So the pressure law and the nonlinear term are the same function written twice: the output cannot be linear while the fluid has a pressure. The formula is defined on every barotropic irrotational inviscid flow, but the equivalence holds only on the image.</p>
+<h3 id="3-what-class-the-map-is-defined-on-and-the-worked-failure">3. What class the map is defined on, and the worked failure</h3>
+<p>A fluid is in the image when its Euler equation reads $\partial_{t'}\vec v+(\vec v\cdot\nabla)\vec v=-\frac{1}{\rho_{\mathrm{mass}}}\vec\nabla_\Phi p_{\mathrm{th}}-\vec\nabla_\Phi Q_{\mathrm{kor}}$ for some constant $\sigma_{\mathrm{dsp}}$ and some $Q_{\mathrm{kor}}$ of that form; an ordinary first-order fluid lacks the third term, and the $\Xi_{\mathrm{wfn}}$ built from it obeys the wave equation with $-Q_{\mathrm{kor}}\Xi_{\mathrm{wfn}}$ removed by hand — a term nonlocal in $\Xi_{\mathrm{wfn}}$, so no local operation restores it. The exact statement is a recognition: the wave equation is recognised in a fluid that has the term. A worked failure shows the three conditions are insufficient: the incompressible point source $\vec v=\frac{Q_{\mathrm{src}}}{4\pi r^{2}}\vec e_r$ with $\rho_{\mathrm{num}}=\rho_0$ constant is irrotational (curl vanishing by symmetry, $\digamma_{\mathrm{vel}}=-Q_{\mathrm{src}}/(4\pi r)$), inviscid and gradient-forced, yet not barotropic in the constitutive sense, since the density does not vary while the pressure does. Its inversion gives $Ξ_{\mathrm{wfn}}=n_0e^{-i\alpha_{\mathrm{src}}/r}$ with $\alpha_{\mathrm{src}}=Q_{\mathrm{src}}/(4\pi\sigma_{\mathrm{dsp}})$ and $\Delta_\PhiΞ_{\mathrm{wfn}}=-\frac{\alpha_{\mathrm{src}}^{2}}{r^{4}}Ξ_{\mathrm{wfn}}$, so $(i\sigma_{\mathrm{dsp}}\partial_{t'}+\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\Delta_\Phi)Ξ_{\mathrm{wfn}}=-\frac{\sigma_{\mathrm{dsp}}^{2}\alpha_{\mathrm{src}}^{2}}{2r^{4}}Ξ_{\mathrm{wfn}}$: it solves the free equation only with the potential $-\sigma_{\mathrm{dsp}}^{2}\alpha_{\mathrm{src}}^{2}/(2r^{4})$. That one number exhibits the insufficiency.</p>
+<h3 id="4-linearity-the-nonlinear-family-and-the-one-constant">4. Linearity, the nonlinear family, and the one constant</h3>
+<p>The output is linear exactly when the pressure's derivative vanishes: $V$ constant if and only if $p_{\mathrm{th}}$ constant if and only if $\vec\nabla_\Phi p_{\mathrm{th}}=0$ — pressureless dust; the free linear equation is the pressureless second-gradient fluid. An external potential does not break linearity, because it does not depend on the unknown. There is no expansion in the pressure that reaches the linear equation: a small-pressure fluid has a small nonlinearity and is not linear. The nonlinear family is indexed by the polytropic exponent: $V(\rho_{\mathrm{num}})=\frac{\kappa\gamma}{\gamma-1}\rho_{\mathrm{num}}^{\gamma-1}$, logarithmic at $\gamma=1$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Exponent</th>
+<th>$p_{\mathrm{th}}$</th>
+<th>$V$</th>
+<th>Equation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\gamma=1$</td>
+<td>$\kappa\rho_{\mathrm{num}}$</td>
+<td>$\kappa\ln\rho_{\mathrm{num}}$</td>
+<td>logarithmic nonlinear wave</td>
+</tr>
+<tr>
+<td>$\gamma=4/3$</td>
+<td>$\kappa\rho_{\mathrm{num}}^{4/3}$</td>
+<td>$4\kappa\rho_{\mathrm{num}}^{1/3}$</td>
+<td>power-law nonlinear wave</td>
+</tr>
+<tr>
+<td>$\gamma=5/3$</td>
+<td>$\kappa\rho_{\mathrm{num}}^{5/3}$</td>
+<td>$\frac52\kappa\rho_{\mathrm{num}}^{2/3}$</td>
+<td>power-law nonlinear wave</td>
+</tr>
+<tr>
+<td>$\gamma=2$</td>
+<td>$\kappa\rho_{\mathrm{num}}^{2}$</td>
+<td>$2\kappa\rho_{\mathrm{num}}$</td>
+<td>cubic nonlinear wave</td>
+</tr>
+</tbody>
+</table></div>
+<p>With $\kappa=g/2$ the cubic row gives $V=g\rho_{\mathrm{num}}=g\lvertΞ_{\mathrm{wfn}}\rvert^{2}$ and the equation $i\sigma_{\mathrm{dsp}}\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{\sigma_{\mathrm{dsp}}^{2}}{2}\Delta_\PhiΞ_{\mathrm{wfn}}+g\lvertΞ_{\mathrm{wfn}}\rvert^{2}Ξ_{\mathrm{wfn}}$: nonlinear Schrödinger, whose instances are the envelope of weakly nonlinear dispersive wave trains. $\sigma_{\mathrm{dsp}}$ is supplied by the map and not found in the fluid: the fluid's data are density, velocity and pressure, and no combination has the dimension of a dispersion constant — so the reverse map is a one-parameter family of reconstructions.</p>
+<h3 id="5-superposition-fails-and-the-count">5. Superposition fails, and the count</h3>
+<p>The map is a bijection of states, not a linear map of solutions: two fluid solutions do not add, because the pressure force is not additive. A fluid's equations being nonlinear does not mean the wave equation behind it is: the free equation's fluid is nonlinear through $Q_{\mathrm{kor}}$ alone, the cubic's through $Q_{\mathrm{kor}}$ and $V$, and the fluid's nonlinearity does not distinguish them — which is why the thesis cannot be read off the fluid. The image's term is a stress, not a pressure: a pressure is a function of the density's value, $Q_{\mathrm{kor}}$ a function of its second derivatives, so it cannot be an equation of state and a first-order fluid is not in the image. The count: an irrotational barotropic inviscid second-gradient fluid carries two data (density and potential), matching the amplitude's two (modulus and phase); an ordinary fluid carries four or five and is not mapped.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim no other map exists between a fluid and a wave equation: the heat equation is a linear equation reached from a fluid, and it is not a wave equation. It does not claim the constant is arbitrary: it is fixed by the medium whose wave equation is being read, and the map is silent on which medium that is. It does not claim the three conditions suffice: the point source shows they do not. It does not claim the second-gradient term is a pressure: it is the divergence of a stress. It does not claim a small-pressure fluid is nearly linear: no expansion in the pressure reaches the linear equation. It does not claim the fluid's nonlinearity reveals the wave equation's: it does not distinguish the free from the cubic case. It does not claim the equivalence holds on all fluids: only on the image, though the formula is written on every barotropic irrotational inviscid flow.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The forward map splits the linear wave equation into continuity and a Hamilton–Jacobi equation carrying the second-gradient term $Q_{\mathrm{kor}}$.</li>
+<li>The reverse map turns the fluid's pressure law into the wave equation's nonlinear term through $\mathrm{d}V=\mathrm{d}p_{\mathrm{th}}/\rho_{\mathrm{mass}}$.</li>
+<li>Only fluids carrying $Q_{\mathrm{kor}}$ are in the image: an ordinary fluid, and even the irrotational inviscid point source, fails.</li>
+<li>The output is linear exactly when the fluid is pressureless, and the polytropic exponents give the logarithmic, power-law and cubic families, the cubic being nonlinear Schrödinger.</li>
+<li>Superposition fails because the map is a change of variables, and the dispersion constant comes from the wave equation, not the fluid.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The reverse Madelung map recognises a nonlinear wave equation in a barotropic irrotational inviscid second-gradient fluid, with the pressure law as the nonlinear term, so its output is linear only for pressureless dust and an ordinary fluid is excluded by the missing Korteweg stress.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full split identity check; the Gaussian $Q_{\mathrm{kor}}$ differentiation; the point-source inversion detail beyond the residual; the Gross–Pitaevskii and condensate discussion; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; both maps with all formulae; the image condition and the worked failure with $\alpha_{\mathrm{src}}$; the linearity condition; the four-row family table and the cubic nonlinear Schrödinger equation; superposition and the count; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

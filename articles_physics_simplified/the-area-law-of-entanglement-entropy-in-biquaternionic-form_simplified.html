@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Area Law of Entanglement Entropy in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The area law is a locality statement — entanglement in a local state lives on the boundary, at most of the bond dimension per cut bond — and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-area-law-of-entanglement-entropy-in-biquaternionic-form-simplified"><strong>The Area Law of Entanglement Entropy in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-area-law-of-entanglement-entropy-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The area law is a locality statement — entanglement in a local state lives on the boundary, at most $\log$ of the bond dimension per cut bond — and the biquaternion framework realises it discretely and exactly: for a chain of qubit modes $S_A\le\lvert\partial A\rvert\log2$, attained by a product of nearest-neighbour Bell pairs whose entropy is precisely the number of cut pairs times $\log2$, while the field-theoretic divergence $\kappa\lvert\partial A\rvert/\epsilon^{d-1}$ is imported and not derived.</p>
+<p><strong>Symbols:</strong> $A$ a region with boundary $\partial A$ and complement $\bar A$; $S_A$ its entanglement entropy; $\epsilon$ a short-distance cutoff; $\kappa$ a non-universal coefficient; $d$ the spatial dimension; $q$ a site Hilbert-space dimension; $D$ circuit depth; $\xi$ bond dimension; $\mathbb B^{\otimes N}\cong M_{2^{N}}(\mathbb C)$ the chain algebra; $\lvert\partial A\rvert$ the number of bonds between $A$ and its complement; $\rho_A=\operatorname{Tr}_{\bar A}\rho$; $Z_n$ replica moments; $c$ the number of cut dimers; $G_N$ Newton's constant; $\gamma_A$ the minimal surface homologous to $A$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-statement-and-the-contrast-with-a-random-state">1. The statement, and the contrast with a random state</h3>
+<p>For the ground state of a gapped local Hamiltonian in $d$ dimensions, $S_A=\kappa\lvert\partial A\rvert/\epsilon^{d-1}+c_{d-1}\lvert\partial A\rvert/\epsilon^{d-2}+\cdots+\text{(universal terms)}$: the leading term is proportional to the boundary area, so the entropy is not proportional to the volume, the degrees of freedom inside $A$ are not independently entangled, and the entanglement is carried by the boundary. The contrast is sharp: a state drawn uniformly from the Hilbert space of $n_A$ qubits has $S_A\simeq\min(n_A,n_B)\log2$ with high probability — a volume law — while a gapped ground state has $S_A=O(\lvert\partial A\rvert)$. The cases are standard: gapped $d=1$ gives $S_A=O(1)$, constant in the interval length (Hastings); gapless $d=1$ gives $S_A=\frac{c}{3}\log\frac{L}{\epsilon}$ with central charge $c$, the logarithmic violation (Holzhey–Larsen–Wilczek, Calabrese–Cardy); gapped $d\ge2$ has the leading area term plus a universal constant whose monotonicity is the $F$-theorem in two dimensions; gapless $d\ge2$ remains boundary-proportional where known, with logarithmic factors at special points. The coefficient $\kappa$ is non-universal for the leading term and universal for the finite terms; in holography it is fixed by Ryu–Takayanagi, $S_A=\operatorname{Area}(\gamma_A)/(4G_N)$.</p>
+<h3 id="2-the-bond-cutting-bound-and-matrix-product-states">2. The bond-cutting bound, and matrix-product states</h3>
+<p>For a chain of $N$ sites of dimension $q$, a state built from a product state by a finite-depth circuit of nearest-neighbour gates has $S_A\le\lvert\partial A\rvert\cdot D\cdot\log q$, so in one dimension $S_A\le2D\log q$ independent of the interval's length; the bound is sharp and it is why gapped ground states obey the law, being well approximated by such constructions by the Lieb–Robinson bound. Equivalently, a chain state of bond dimension $\xi$ has $S_A\le2\log\xi$ for an interval, saturated when the transfer matrices are injective: a bond of dimension $\xi$ carries at most $\log\xi$ nats and an interval's two boundaries at most $2\log\xi$.</p>
+<h3 id="3-the-discrete-law-in-the-biquaternion-chain">3. The discrete law in the biquaternion chain</h3>
+<p>For $N$ modes in $\mathbb B^{\otimes N}\cong M_{2^{N}}(\mathbb C)$, each site carrying a qubit and each bond at most $\log2$ of entanglement, the discrete area law is $S_A\le\lvert\partial A\rvert\log2$ with $\lvert\partial A\rvert$ the number of cut bonds; a state whose entropy grows with the number of sites is the discrete volume law. The dimer state — a product of nearest-neighbour Bell pairs, $\rho=\lvert\Xi^{+}\rangle\langle\Xi^{+}\rvert_{(1,2)}\otimes\lvert\Xi^{+}\rangle\langle\Xi^{+}\rvert_{(3,4)}$ with $\lvert\Xi^{+}\rangle=\frac{1}{\sqrt2}(\lvert00\rangle+\lvert11\rangle)$ — attains the bound: uncorrelated dimers contribute nothing if wholly inside or outside a region and their full $\log2$ if cut. The reduced states were computed by explicit partial trace of the $16\times16$ density matrix:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Region $A$</th>
+<th>sites</th>
+<th>$\lvert\partial A\rvert$</th>
+<th>$S_A$</th>
+<th>$\lvert\partial A\rvert\log2$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\{1\}$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$0.693147$</td>
+<td>$0.693147$</td>
+</tr>
+<tr>
+<td>$\{2\}$</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$0.693147$</td>
+<td>$1.386294$</td>
+</tr>
+<tr>
+<td>$\{1,2\}$</td>
+<td>$2$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\{1,4\}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$1.386294$</td>
+<td>$1.386294$</td>
+</tr>
+<tr>
+<td>$\{2,3\}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$1.386294$</td>
+<td>$1.386294$</td>
+</tr>
+<tr>
+<td>$\{1,2,3\}$</td>
+<td>$3$</td>
+<td>$1$</td>
+<td>$0.693147$</td>
+<td>$0.693147$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The single site $\{1\}$ has $\log2$, the region $\{1,2\}$ has zero because it contains a whole dimer, and $\{1,2,3\}$ again has $\log2$ because it cuts only the second dimer: in every row the entropy is fixed by the number of cut bonds, not by the number of sites. A random state of the same four sites would have $S_A\simeq\min(\lvert A\rvert,4-\lvert A\rvert)\log2$ — for $A=\{1,2\}$ that is $2\log2$ where the dimer gives $0$ — and the gap between the two is what the area law asserts.</p>
+<h3 id="4-why-the-boundary-appears-the-rank-bound-and-the-flat-spectrum">4. Why the boundary appears: the rank bound and the flat spectrum</h3>
+<p>If correlations across each bond are carried by a single two-state ancilla, the biquaternion one-particle module, then $\operatorname{rank}\rho_A\le2^{\lvert\partial A\rvert}$, and since entropy never exceeds the logarithm of the rank, $S_A\le\log\operatorname{rank}\rho_A\le\lvert\partial A\rvert\log2$ — the boundary enters and the volume does not because only boundary bonds enter the rank bound; with a module of dimension $\xi$ the same argument gives $S_A\le\lvert\partial A\rvert\log\xi$. At the level of moments, a region cutting $c$ dimers has $\rho_A=\bigotimes_{k=1}^{c}\frac12\mathrm I_2=2^{-c}\mathrm I_{2^{c}}$, so $Z_n=2^{c}\cdot2^{-cn}=2^{c(1-n)}$ and $S_n=\frac{1}{1-n}\log2^{c(1-n)}=c\log2$: every Rényi entropy equals the number of cuts times $\log2$, the entanglement spectrum is completely flat, and the law holds at all orders, not merely at $n\to1$, checked at $c=1$ and $c=2$ for $n=2,3,5$. Not claimed: the framework is finite-dimensional, with no ultraviolet divergence and no geometry, so it cannot reproduce the coefficient $\kappa$ or the $1/\epsilon^{d-1}$ divergence; the universal subleading constants, the logarithmic violation in gapless systems and the Ryu–Takayanagi formula are imported field theory, transcribed as the completion of the finite statement rather than derived.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The area law says the entanglement entropy of a gapped local ground state scales with boundary area, not volume, against a random state's volume law $\min(n_A,n_B)\log2$.</li>
+<li>Locality gives the bond-cutting bound $S_A\le\lvert\partial A\rvert D\log q$, and bond dimension $\xi$ gives $S_A\le2\log\xi$ for an interval.</li>
+<li>In a biquaternion chain of qubit modes the exact discrete law is $S_A\le\lvert\partial A\rvert\log2$.</li>
+<li>The dimer state attains it, with entropies $0.693147$ or $1.386294$ set by the number of cut bonds and zero for a whole dimer.</li>
+<li>The rank bound $\operatorname{rank}\rho_A\le2^{\lvert\partial A\rvert}$ explains why the boundary appears, and the field coefficient is imported, not derived.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The area law is realised exactly and discretely in a biquaternion chain as $S_A\le\lvert\partial A\rvert\log2$, saturated by a dimer state whose every Rényi entropy is the number of cut bonds times $\log2$, while the divergent field coefficient remains imported.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's three-part framing; the field-theoretic section in full; the volume-law suppression and the strong-subadditivity relation; the established-versus-interpretation section; the open-questions list; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the statement with gapped/gapless cases and the coefficient; the locality bounds; the discrete law, the dimer table and the random-state contrast; the rank bound and flat Rényi spectrum; and the imported-coefficient caveat.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

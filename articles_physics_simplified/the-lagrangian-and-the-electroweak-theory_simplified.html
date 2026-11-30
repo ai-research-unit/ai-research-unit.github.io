@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Electroweak Theory (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The electroweak theory is one action with two phases — the breaking is a classical statement about where a potential&#x27;s minimum sits, not a change…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-electroweak-theory-simplified"><strong>The Lagrangian and the Electroweak Theory (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-electroweak-theory.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The electroweak theory is one action with two phases — the breaking is a classical statement about where a potential's minimum sits, not a change of action — and the vector masses $m_W=gv/2$ and $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ are the coefficients its scalar gradient term produces about that minimum.</p>
+<p><strong>Symbols:</strong> $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_\imath$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a=\sigma_a/2$ the generators in the doublet (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qtc}}$ the quartic coupling.</p>
+<p>The action, in four terms:</p>
+<p>$$
+S=\int\mathrm{d}^4x\,\Bigl\{-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}+(D_\imath\omicron_{\mathrm{hgs}})^{\dagger}D_\imath\omicron_{\mathrm{hgs}}-V(\omicron_{\mathrm{hgs}})+\mathcal{L}_{\mathrm{matter}}\Bigr\},
+$$</p>
+<p>with $D_\imath\omicron_{\mathrm{hgs}}=(\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath)\omicron_{\mathrm{hgs}}$, $V(\omicron_{\mathrm{hgs}})=-\mu^2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\digamma_{\mathrm{qtc}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^2$ with $\mu^2&gt;0$, and $\mathcal{L}_{\mathrm{matter}}$ the fermion kinetic terms and Yukawa couplings, which the article names and does not expand.</p>
+<p>One convention is a warning: the corpus carries the $\mathrm{U}(1)$ connection and the $\mathrm{SU}(2)$ group exactly — the compact factor being the unit real quaternions $\mathrm{Spin}(3)=S^3$ — but not the way electroweak theory uses that group, so the group is the algebra's and the representation is imported.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-action-two-phases-and-why-the-same-action-has-them">1. One action, two phases, and why the same action has them</h3>
+<p>The potential's minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qtc}}\equiv v^2/2$ — a circle of minima and not a point. If $\mu^2&lt;0$ the minimum is at $\omicron_{\mathrm{hgs}}=0$ and the ground state is symmetric; if $\mu^2&gt;0$ it is not; the action does not change.</p>
+<p>In the unitary chart, $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v+h}$ with $h$ the physical scalar, the gradient term becomes</p>
+<p>$$
+(D_\imath\omicron_{\mathrm{hgs}})^{\dagger}D_\imath\omicron_{\mathrm{hgs}}\supset\frac{v^2}{8}\Bigl[g^2((W_{1,\imath})^2+(W_{2,\imath})^2)+(gW_{3,\imath}-g_{\mathrm Y}B_\imath)^2\Bigr]+\frac{g^2v}{2}h\,W_+W_-+\cdots,
+$$</p>
+<p>a mass term for $W_\pm=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^2+g_{\mathrm Y}^2}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^2+g_{\mathrm Y}^2}$: the masses are $m_W=gv/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.</p>
+<p>The display is not a fixing term and not a quantisation: it is the same action evaluated at a chosen vacuum with the scalar's fluctuations kept, and the chart is called unitary because it keeps only the physical scalar — the quantised theory's $R_\xi$ charts are a different construction and are not in this article.</p>
+<h3 id="2-the-variation-gives-three-equations-and-four-constraints">2. The variation gives three equations and four constraints</h3>
+<p>Varying $W_{a,\imath}$ and $B_\imath$ gives $D_\imath W_{a,\imath\jmath}=J_{a,\jmath}$ and $\partial_\imath B_{\imath\jmath}=J_{Y,\jmath}$ with the covariant divergence on the left because the field strength is non-abelian; varying $\omicron_{\mathrm{hgs}}^{\dagger}$ gives the covariant Klein–Gordon equation $D_\imath D_\imath\omicron_{\mathrm{hgs}}=-\partial V/\partial\omicron_{\mathrm{hgs}}^{\dagger}$; varying the fermions gives their covariant Dirac equations.</p>
+<p>Taking the time components gives Gauss's law for each generator — four constraints and not evolution equations — and the divergence of the spatial equations reproduces them, because the currents are covariantly conserved by the matter equations.</p>
+<p>What the variation does not give: the ghost terms, the fixing terms or the BRST structure, which belong to the quantised theory this family does not contain.</p>
+<h3 id="3-the-count-is-preserved-twelve-modes-before-and-after">3. The count is preserved: twelve modes before and after</h3>
+<p>Before breaking: four connections, two polarisations each if massless — eight; one complex doublet, four real scalars; total twelve. After breaking: three massive vectors, three polarisations each — nine; one massless vector, two — two; one physical scalar — one; total twelve.</p>
+<p>The constraint is not the choice of representative: the constraint is the action's content, the choice of representative is a selection — and the unitary chart fixes that selection by putting the Goldstone modes inside the vectors. A massive vector's time component is still constrained, so its three polarisations are two transverse and one longitudinal, the longitudinal one being the Goldstone mode in this chart. The corpus can therefore state the Higgs mechanism as a count and not as a mechanism.</p>
+<h3 id="4-the-masses-are-couplings-times-a-vacuum-value-and-that-forbids-treating-them-as-parameters">4. The masses are couplings times a vacuum value, and that forbids treating them as parameters</h3>
+<p>The hand check: expanding the doublet at its minimum, the $W$ parts of the gradient term give $\frac{g^2v^2}{8}[(W_1)^2+(W_2)^2]$, which is the mass term, and the $1/\sqrt2$ is already inside $\omicron_{\mathrm{hgs}}$.</p>
+<p>What follows without a further assumption: the ratio $m_W/m_Z=\cos\theta_W$ with $\tan\theta_W=g_{\mathrm Y}/g$; the photon's masslessness, because $A$ is the direction the doublet does not see; and the $W$'s and $Z$'s coupling to the scalar, $\frac{g^2v}{2}hW_+W_-=2M_W^2hW_+W_-/v$, which uses the same $v$.</p>
+<p>What the claim forbids: treating the vector masses as independent parameters and then adding a scalar with a tuned coupling — the action has one $v$, one $g$, one $g_{\mathrm Y}$, and the masses and trilinear couplings are all read from them.</p>
+<h3 id="5-three-currents-one-of-which-survives-the-breaking">5. Three currents, one of which survives the breaking</h3>
+<p>The $\mathrm{SU}(2)$ currents $J_{a,\imath}$ and the hypercharge current $J_{Y,\imath}$ are conserved in the unbroken phase; after breaking the three combinations corresponding to broken generators are not, and $Q=T_3+Y$ is.</p>
+<p>A current survives the breaking if its generator annihilates the vacuum: the vacuum is neutral under $Q$ and not under $T_1$, $T_2$ or $T_3-Y$ separately, so exactly one combination of the four generators leaves it invariant — the same statement as the photon's masslessness, read on the currents.</p>
+<p>The sign of the electric charge is the sign of the eigenvalue of $Q$, with $Q$'s normalisation fixed by $Y_{\mathrm{hch}}=+\tfrac12$ and $T_3=\pm\tfrac12$: the electron sits in the lepton doublet with hypercharge $-\tfrac12$ and $T_3=-\tfrac12$, and the two sum to $-1$. The energy density is the sum of the connections', the scalar's and the fermions'; in the broken phase the vector masses contribute $\frac12m^2A_0^2$ terms, positive term by term, with no cross term of indefinite sign.</p>
+<h3 id="6-what-is-added-what-is-relabelled-and-where-the-article-stops">6. What is added, what is relabelled, and where the article stops</h3>
+<p>Adds: the two phases as one action, the mass relation as a computation, and the count as a consequence of the constraints and the orbit — each checkable from the displays and none needing a quantisation. Relabels: the corpus's electroweak statements — group, hypercharge, doublet, potential, masses, quotient, parity lock — are all recoverable from the action, and the action adds no number to them.</p>
+<p>What it does not reach, and this family does not either: the quantised theory — the fixing of the representative and the ghosts, the $R_\xi$ charts, the Ward identities, the running of $g$ and $g_{\mathrm Y}$, the oblique parameters, the precision observables. The honest sentence: this family's electroweak content is a classical connection theory with a classical breaking, exact and checkable, and it is not the Standard Model; the gap is quantisation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The unbroken action is the $\mathrm{SU}(2)\times\mathrm{U}(1)$ connection action with one complex doublet and its potential, and varying it gives the Yang–Mills and Maxwell equations, the covariant Klein–Gordon equation and four Gauss laws.</li>
+<li>The two phases are two positions of the same potential's minimum, and at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qtc}}=v^2/2$ the gradient term becomes $m_W=gv/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.</li>
+<li>The mode count is preserved, twelve before and twelve after, because the three Goldstones become the longitudinal polarisations, so the Higgs mechanism is a count rather than a mechanism.</li>
+<li>The masses are couplings times one vacuum value, which also fixes $m_W/m_Z=\cos\theta_W$ and the trilinear coupling $2M_W^2hW_+W_-/v$ and forbids treating the masses as independent parameters.</li>
+<li>Of the four generators only $Q=T_3+Y$ annihilates the vacuum, so only its current survives, and the article stops at the classical theory — the gap to the Standard Model is quantisation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One classical $\mathrm{SU}(2)\times\mathrm{U}(1)$ action with a doublet holds both electroweak phases, its minimum producing $m_W=gv/2$ and $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ from one vacuum value, preserving the twelve-mode count and leaving exactly one unbroken current $Q=T_3+Y$ — exact and checkable, but not the Standard Model, because quantisation is absent.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's framing of what the corpus has and lacks, the conventions section in full, the discussion of why each term is what it is, the boundary-term paragraph, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the full action with the covariant derivative, the potential and $\mathcal{L}_{\mathrm{matter}}$; the $\mathrm{Spin}(3)=S^3$ warning; the circle of minima and both signs of $\mu^2$; the unitary-chart expansion with $W_\pm$, $Z$, $A$ and all three masses; the "not a fixing term" qualification; all three variations; the four Gauss laws and their reproduction; the absent ghosts and BRST; the full twelve-to-twelve count; the constraint-versus-representative distinction; the massive-vector polarisation remark; the $v^2/8$ hand check; the ratio, photon masslessness and trilinear coupling; the prohibition on independent masses; the current survival argument with $T_1$, $T_2$, $T_3-Y$; the electron's charge arithmetic; the positive energy terms; the adds-and-relabels ledger; and the excluded quantised theory with its list.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

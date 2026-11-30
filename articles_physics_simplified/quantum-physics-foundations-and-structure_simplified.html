@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Physics: Foundations and Structure (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Standard quantum physics rests on four postulates — states are density matrices, observables are Hermitian operators, closed-system dynamics is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-physics-foundations-and-structure-simplified"><strong>Quantum Physics: Foundations and Structure (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quantum-physics-foundations-and-structure.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Standard quantum physics rests on four postulates — states are density matrices, observables are Hermitian operators, closed-system dynamics is $*$-unitary, and measurement is projective — and everything else, including the Born rule, entanglement and decoherence, is a consequence or an application of them.</p>
+<p><strong>Symbols:</strong> $\mathcal H$ the complex Hilbert space; $\rho$ the state operator (density matrix) with $\rho\ge0$ and $\operatorname{Tr}\rho=1$; $A$ an observable, self-adjoint, $A=A^\dagger$, with spectral decomposition $A=\sum_a aP_a$ over orthogonal projectors $P_a$ summing to the identity; $r_t^{\prime}$ the time coordinate; $U(r_t^{\prime},r_{t,0}^{\prime})$ the $*$-unitary evolution operator; $H$ the Hamiltonian; $h$ the action quantum, $c$ the speed of light; $p(a)$ the probability of outcome $a$; $|\tilde\Xi(r_t^{\prime})\rangle$ a pure state vector, $\theta_{\mathrm{prp}}=(r_t^{\prime}-r_{t,0}^{\prime})\frac{2\pi}{hc}$ the propagation angle; $A_H$ a Heisenberg-picture observable; $\mathcal H_A\otimes\mathcal H_B$ a composite space; $\rho_A=\operatorname{Tr}_B\rho$ a reduced state; $a_{ij}$ the coefficients of a composite observable.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-postulates-and-what-each-supplies">1. The four postulates, and what each supplies</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>postulate</th>
+<th>object</th>
+<th>rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1, states</td>
+<td>density matrix $\rho$ on $\mathcal H$</td>
+<td>$\rho\ge0$, $\operatorname{Tr}\rho=1$; rank-one projectors are pure, the rest mixed</td>
+</tr>
+<tr>
+<td>2, observables</td>
+<td>self-adjoint $A=A^\dagger$</td>
+<td>the possible results of measuring $A$ are its eigenvalues</td>
+</tr>
+<tr>
+<td>3, dynamics</td>
+<td>$U(r_t^{\prime},r_{t,0}^{\prime})$</td>
+<td>$\rho(r_t^{\prime})=U\rho(r_{t,0}^{\prime})U^\dagger$ with $i\frac{h}{2\pi}c\frac{d}{dr_t^{\prime}}U=HU$ and $U(r_{t,0}^{\prime},r_{t,0}^{\prime})=I$</td>
+</tr>
+<tr>
+<td>4, measurement</td>
+<td>projectors $P_a$ of $A=\sum_aaP_a$</td>
+<td>$p(a)=\operatorname{Tr}(P_a\rho)$ and post-measurement $\rho_2=\frac{P_a\rho P_a}{\operatorname{Tr}(P_a\rho)}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>These four are the foundation; the uncertainty principle, the no-cloning theorem, entanglement and decoherence are consequences or applications of them. An observable's spectral decomposition has $P_aP_b=\delta_{ab}P_a$ and $\sum_aP_a=I$, and its trace is $\operatorname{Tr}A=\sum_aa\dim P_a$; only the traceless part determines measurement properties, up to a shift of all eigenvalues by a constant. Two observables are compatible — simultaneously measurable — if and only if they commute, $[A,B]=AB-BA=0$; if they do not, they cannot be measured simultaneously with arbitrary precision. Dynamics is reversible because $U^\dagger U=UU^\dagger=I$, whereas the projection $P_a$ of measurement is not, and that asymmetry is one of the structural features of the theory.</p>
+<h3 id="2-the-born-rule-is-the-bridge-and-it-is-a-postulate">2. The Born rule is the bridge, and it is a postulate</h3>
+<p>For $A=\sum_aaP_a$ in state $\rho$ the probability of outcome $a$ is $p(a)=\operatorname{Tr}(P_a\rho)$, and the expectation value is $\langle A\rangle_\rho=\sum_aap(a)=\operatorname{Tr}(A\rho)$, a real number since both operators are Hermitian. The rule is the bridge between the formalism and the empirical content, and its status is axiomatic: it is a postulate, not a theorem, of standard quantum physics. It can be motivated by Gleason's theorem, by decision-theoretic arguments or by envariance, but it is not derived from the other postulates in a universally accepted way.</p>
+<h3 id="3-two-pictures-one-prediction">3. Two pictures, one prediction</h3>
+<p>In the Schrödinger picture the state evolves and the observables are fixed, for a pure state by $i\frac{h}{2\pi}c\frac{\partial}{\partial r_t^{\prime}}|\tilde\Xi\rangle=H|\tilde\Xi\rangle$ with solution $|\tilde\Xi(r_t^{\prime})\rangle=U|\tilde\Xi(r_{t,0}^{\prime})\rangle$, $U=\exp(-i\theta_{\mathrm{prp}}H)$ for a time-independent $H$, and for a density matrix by the von Neumann equation $i\frac{h}{2\pi}c\frac{\partial\rho}{\partial r_t^{\prime}}=[H,\rho]$. In the Heisenberg picture the state is fixed and $A_H(r_t^{\prime})=U^\dagger AU$, obeying $i\frac{h}{2\pi}c\frac{dA_H}{dr_t^{\prime}}=[A_H,H]$. The two pictures are related by a $*$-unitary transformation and give the same predictions.</p>
+<h3 id="4-qubits-and-the-generalised-measurement">4. Qubits, and the generalised measurement</h3>
+<p>A two-state system has $\mathcal H\cong\mathbb{C}^2$; its pure states are rays on the Bloch sphere, its observables are built from the Pauli matrices, and the Born rule specialises to the Bloch-vector formula. The projective measurement of Postulate 4 is the sharp case of a wider class: POVMs replace orthogonal projectors by positive operators summing to the identity, and Kraus operators describe the state update of an open system, i.e. a quantum channel. This generality is what makes the formalism applicable to noisy and open systems without changing the postulates.</p>
+<h3 id="5-composite-systems-and-what-entanglement-is">5. Composite systems, and what entanglement is</h3>
+<p>A composite system has $\mathcal H=\mathcal H_A\otimes\mathcal H_B$, of dimension the product of the two, with observables $A=\sum_{ij}a_{ij}A_i\otimes B_j$; two qubits give $\mathbb{C}^2\otimes\mathbb{C}^2\cong\mathbb{C}^4$. A product state is $\rho=\rho_A\otimes\rho_B$; a pure state that is not a product state is entangled, while for mixed states the criterion is separability — a convex combination of product states — and entanglement is its failure. The canonical examples are the Bell states $|\Xi_\pm\rangle=\frac{1}{\sqrt2}(|00\rangle\pm|11\rangle)$ and $|\tilde\Xi_\pm\rangle=\frac{1}{\sqrt2}(|01\rangle\pm|10\rangle)$, maximally entangled, violating Bell inequalities and not writable as convex combinations of product states. Reducing by the partial trace, $\rho_A=\operatorname{Tr}_B\rho$, gives $\rho_A$ and $\rho_B$ for a product state, but for an entangled state the reduced states are mixed even when the composite is pure — and that mixedness is what makes entanglement a resource rather than a correlation.</p>
+<h3 id="6-the-checklist-and-the-open-issues">6. The checklist, and the open issues</h3>
+<p>A comprehensive quantum theory must contain ten items: a state space; a description of observables; a Born rule; a dynamics; a measurement rule; a composition rule with tensor product and partial trace; a symmetry group; a relativistic extension with the Lorentz group; a classical limit; and an interpretation. The first six are the mathematical skeleton, items 7–9 structural constraints, and item 10 interpretive; any reformulation must reproduce all ten, explain why one is not needed, or replace it with something structurally better. Five open issues remain: the measurement problem, since the theory has two kinds of time evolution and does not say when each applies; the Born rule, a postulate rather than a theorem; quantisation, since canonical, path-integral and deformation quantisation can give different results and the right one is not always known; quantum gravity, where the problem of time, non-renormalisability and the role of the observer all appear; and interpretation, where the meaning of the state, the role of measurement and the status of probabilities remain debated.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Four postulates — states as density matrices, observables as Hermitian operators, dynamics as $*$-unitary, measurement as projective — generate the whole theory.</li>
+<li>The Born rule $p(a)=\operatorname{Tr}(P_a\rho)$ is the bridge to experiment and is itself a postulate.</li>
+<li>The Schrödinger and Heisenberg pictures are $*$-unitary-equivalent descriptions with identical predictions, and the projective rule generalises to POVMs and Kraus operators.</li>
+<li>Composite systems use tensor products, and entanglement is the failure of separability, with the Bell states as the maximal examples and mixed reduced states as the signature.</li>
+<li>Ten items define a comprehensive theory, and five open issues — measurement, the Born rule, quantisation, quantum gravity, interpretation — motivate reformulation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Standard quantum physics is four postulates — density matrices, Hermitian observables, $*$-unitary dynamics and projective measurement — from which the Born rule, the two pictures, generalised measurements, entanglement and the ten-item checklist all follow, while the measurement problem, the axiomatic Born rule, quantisation ambiguity, quantum gravity and interpretation remain open.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Bloch-sphere parametrisation and Pauli-matrix algebra, the spectral-decomposition and purity proofs, the POVM and Kraus constructions in detail, the Bell-inequality discussion, the notation table, and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the four postulates as a table with their exact rules; compatibility, tracelessness and reversibility; the Born rule with its axiomatic status and the three motivations; both pictures with their equations and the propagation angle; qubits, POVMs and channels; tensor products, separability, the Bell states and the partial trace; the ten-item checklist with its three-part division; and all five open issues.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

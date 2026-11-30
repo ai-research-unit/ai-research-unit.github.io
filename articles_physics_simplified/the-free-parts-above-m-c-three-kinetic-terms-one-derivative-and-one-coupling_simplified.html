@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Parts Above $M_{\mathrm{VR}}$: Three Kinetic Terms, One Derivative and One Coupling (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Rows, and are the only rows of the eleven that carry no parameter, and their coefficients, and are not choices: each is fixed by the demand that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-parts-above-math0-three-kinetic-terms-one-derivative-and-one-coupling-simplified"><strong>The Free Parts Above $M_{\mathrm{VR}}$: Three Kinetic Terms, One Derivative and One Coupling (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Rows $1$, $2$ and $3$ are the only rows of the eleven that carry no parameter, and their coefficients $\tfrac14$, $1$ and $1$ are not choices: each is fixed by the demand that one real component of one field propagate canonically, and the three differ because the three fields carry different multiplicities of the trace — the curvature two generators, the fermion none, the scalar one index of each kind.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-rows-three-coefficients-one-coupling">1. Three rows, three coefficients, one coupling</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>piece</th>
+<th>coefficient</th>
+<th>propagates</th>
+<th>real components</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$-\tfrac14\sum_aF_aF_a$</td>
+<td>$\tfrac14$</td>
+<td>fifteen vectors</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$+\sum_f\bar\xi\,(-i\sum\varepsilon\gamma D)\xi$</td>
+<td>$1$</td>
+<td>sixteen Weyl fields</td>
+<td>$32$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$+\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$</td>
+<td>$1$</td>
+<td>one Hermitian matrix</td>
+<td>$16$</td>
+</tr>
+</tbody>
+</table></div>
+<p>One coupling sits in all three, because the covariant derivative sits in rows $2$ and $3$ and the curvature is the derivative of the connection in row $1$ — so the free parts already contain every interaction of the category that carries a derivative. And "free" here means the quadratic piece of a row, the part that produces a propagator and no vertex: rows $1$ and $3$ also make the $AAA$, $AAAA$, $A\Xi\Xi$ and $AA\Xi\Xi$ vertices, which this article does not read. Above $M_{\mathrm{VR}}$ there is no vacuum, so no field has a mass and "free" means kinetic — a free part with a mass term in it is a broken-phase object.</p>
+<h3 id="2-row-1-the-fourth-and-the-factor-of-two-between-two-bases">2. Row 1: the fourth, and the factor of two between two bases</h3>
+<p>$$
+\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)=\tfrac12\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath},\qquad F_{\imath\jmath}=\sum_aF_{a,\imath\jmath}t_a,\qquad \operatorname{tr}(t_at_b)=\tfrac12\delta_{ab},
+$$</p>
+<p>so $-\tfrac14\sum FF=-\tfrac12\operatorname{tr}FF$, and a display written $-\tfrac14\operatorname{tr}FF$ is half the canonical value: the factor of two is the trace norm and not a convention of sign or metric — an article writing $\tfrac14$ in front of a trace has either halved its fields or doubled its coupling, and the only defence is to print the normalisation beside the coefficient. Why $\tfrac14$ is canonical: the quadratic part is</p>
+<p>$$
+-\tfrac14\sum_{a,\mu,\nu}\bigl(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}\bigr)^2=-\tfrac12\sum_{a,\mu,\nu}\bigl(\partial_\mu A_{a,\nu}\bigr)^2+\tfrac12\sum_a\bigl(\partial\cdot A_a\bigr)^2+\text{total derivative},
+$$</p>
+<p>which is $\tfrac12$ of $(\partial A)^2$ per real component and per Lorentz index, fifteen times over — the $30$ components are $15\times4$ and each is canonical once the coefficient is $\tfrac14$, so the number is fixed by one requirement and not fifteen. Written with the printed arrays $G_a$ instead of $t_a$ the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, so no uniform coefficient works: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner — which is why every vertex is read from $t_a$.</p>
+<p>What the row does not carry: no mass, since $\operatorname{tr}\sum_\mu\varepsilon_\mu A_\mu A_\mu$ is invariant globally and not locally; no cubic $F^3$, the curvature carrying dimension two so the cube carries six; no derivative of the curvature, dimension five; and no $\theta_4$, the topological density being a total derivative.</p>
+<h3 id="3-row-2-the-fermion-and-why-there-is-no-half">3. Row 2: the fermion, and why there is no half</h3>
+<p>A fermion has no $\tfrac12$ because it has no real component to halve: a real scalar needs $\tfrac12(\partial\xi)^2$ so that its conjugate momentum is $\dot\xi$, while a Grassmann field's kinetic term already carries the right coefficient at $1$.</p>
+<p>$$
+-\sum_{f=1}^{16}\xi_f^{\dagger}\,i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}D_{\imath}\,\xi_f,\qquad D_{\imath}\xi_f=\partial_{\imath}\xi_f-ig_4A_{a,\imath}\bigl(t_a\otimes\mathbb{1}_2\bigr)\xi_f,
+$$</p>
+<p>the coefficient one and the field complex belonging together: a complex field has two real components and a first-order equation, so the $\tfrac12$ a real second-order field needs has nowhere to go. The $-i$ and the weight are the Dirac operator written with its sum out, and the overall sign is a convention and not a second theory — the other sign is reached by $\xi\mapsto\gamma_5\xi$ together with $g_4\mapsto-g_4$, and the free spectrum is $\pm\sqrt{k^2}$ under both — but it fixes the printed sign of the $\bar\xi A\xi$ vertex and of the fermion's term in $j_a$, so no reader should flip it alone. The sixteen are $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ and the covariant derivative is block-diagonal: the quartet half carries $t_a\otimes\mathbb{1}_2$ and the conjugate half $-t_a^{T}\otimes\mathbb{1}_2$, the minus not a convention — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^3$ index $+4$ instead of $0$. The copy index is untouched by every generator: the algebra acts on the quartet index alone, and the commutant of that action is where the family lives. The row carries no mass, no chirality projection, no second structure: a mass is $m\bar\xi\xi$, invariant because the content is vector-like, and it is row $12$ with a zero coefficient.</p>
+<h3 id="4-row-3-the-scalar-and-the-half-the-trace-supplies">4. Row 3: the scalar, and the half the trace supplies</h3>
+<p>The coefficient is $1$ and the fifteen components are canonical because the trace supplies the $\tfrac12$. With $\Xi=\chi_at_a+\tfrac14s\,\mathbb{1}$ and $s\equiv\operatorname{tr}\Xi$,</p>
+<p>$$
+\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^2=\tfrac12\sum_a\bigl(\partial_{\imath}\chi_a\bigr)^2+\tfrac14\bigl(\partial_{\imath}s\bigr)^2,
+$$</p>
+<p>the cross term absent because $\operatorname{tr}t_a=0$ — the traceless part and the trace orthogonal under the trace form, the same statement as the decomposition being canonical. The fifteen are canonical at coefficient $1$ and the trace is not: $\tfrac14(\partial s)^2$ is $\tfrac12(\partial\tau)^2$ for $\tau\equiv s/\sqrt2$,</p>
+<p>$$
+\tfrac14\bigl(\partial\operatorname{tr}\Xi\bigr)^2=\tfrac12\Bigl(\partial\tfrac{\operatorname{tr}\Xi}{\sqrt2}\Bigr)^2,
+$$</p>
+<p>so the canonical trace field is $\operatorname{tr}\Xi/\sqrt2$ and not $\operatorname{tr}\Xi$, and "the scalar carries no $\tfrac12$" is true about the fifteen and incomplete about the trace. In the $s$ coordinate the trace mass reads $2(\mu_{\Xi}/4+\mu_s)$, differing from $\mu_{\Xi}+4\mu_s$ by exactly that $\sqrt2$. A second kinetic term $c\,(\partial\operatorname{tr}\Xi)^2$ exists, is invariant, dimension four and admissible, and is not written: it is counted at the rung below and removed by one rescaling, so the coefficient $1$ is a choice of basis and not a group-theoretic fact — the price being that four potential coefficients and one Yukawa matrix move when the basis changes. The row carries no mass, no quartic, and no potential: rows $4$–$9$ are affine in $V(\Xi)$ and carry no derivative, so they make masses and vertices and never a propagator's momentum dependence.</p>
+<h3 id="5-what-the-free-parts-do-not-carry-and-the-four-propagators">5. What the free parts do not carry, and the four propagators</h3>
+<p>No mass for any field: the fifteen vectors cannot have one and the sixteen fermions decline one, and the scalar's two masses are rows $4$ and $5$. No ghost kinetic term among the eleven: $-\partial\bar cDc$ exists and belongs to the gauge-fixing row. And no $\tfrac12$ that is not a trace and no $2$ that is not a $\mathrm{U}(1)$: a display with $\tfrac12$ on the fermion or on the scalar's trace mode has moved a normalisation into a coefficient, and the count of parameters will not show it.</p>
+<p>The propagators are four from three rows: $-i\delta_{\mu\nu}/k^2$ for $A_{a,\mu}$ at $\zeta=1$, $i\bar\sigma\cdot k/k^2$ for $\xi_f$, $i/k^2$ for each of the fifteen $\chi_a$, and $i/k^2$ for $\tau=\operatorname{tr}\Xi/\sqrt2$ — the fourth being the trace mode that row $3$ contains without naming it, which is why the scalar counts as sixteen real fields and not fifteen.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Three rows with coefficients $\tfrac14$, $1$ and $1$ carry no parameter, and each coefficient is fixed by one real component propagating canonically.</li>
+<li>The curvature's $\tfrac14$ on the component sum is $\tfrac12$ on the trace, the factor of two being the trace norm, and it makes fifteen real vectors canonical.</li>
+<li>The fermion's coefficient is one because a Grassmann field is complex and first-order, with the minus sign on the conjugate block forced by the transpose-inverse.</li>
+<li>The scalar's coefficient is one because $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ supplies the $\tfrac12$, leaving the trace mode a $\sqrt2$ short of canonical at $\operatorname{tr}\Xi/\sqrt2$.</li>
+<li>No free part carries a mass, no ghost sits among the eleven, and the three rows buy four propagators — three of them $i/k^2$ or $-i\delta_{\mu\nu}/k^2$ and one $i\bar\sigma\cdot k/k^2$ — with every derivative interaction already inside them through the one coupling.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Three kinetic rows with coefficients $\tfrac14$, $1$ and $1$ are fixed by canonical normalisation alone, carry no parameter, no mass and no ghost, and already contain every derivative interaction of the phase through one coupling.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's scope paragraphs on interactions and the broken phase, the summary, and the notation table and further reading.</li>
+</ul>
+<p>Kept: the three-row table with components; the single-coupling remark; the free-means-quadratic caveat; both trace-normalisation displays with the $\tfrac14$-on-a-trace warning; the canonical quadratic form and the $15\times4$ count; the non-uniform printed frame with norms $2$ and $12$; all four absences in row $1$; the Grassmann argument with both displays, the sign convention, the transpose-inverse and the $\mathrm{SU}(4)^3$ index; the scalar's split, the $\sqrt2$, the $s$-coordinate mass and the basis remark; the three "does not carry" statements; and all four propagators.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

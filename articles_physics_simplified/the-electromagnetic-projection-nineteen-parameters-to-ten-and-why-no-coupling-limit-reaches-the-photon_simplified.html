@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Electromagnetism is a particular case of the display, and it is reached by a move that de-gauging cannot make — a projection of the gauge group…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon-simplified"><strong>The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Electromagnetism is a particular case of the display, and it is reached by a move that de-gauging cannot make — a projection of the gauge group onto its unbroken abelian factor followed by a decoupling of every carrier that is not the photon — because the electric charge is bounded above by the couplings:</p>
+<p>$$
+e=g\sin\theta_W=\frac{g\,g_{\mathrm Y}}{\sqrt{g^{2}+g_{\mathrm Y}^{2}}}\le\min(g,g_{\mathrm Y})\qquad\Longrightarrow\qquad \bigl[g,g_{\mathrm Y}\to0\bigr]\ \text{gives}\ e\to0.
+$$</p>
+<p>De-gauging reaches the free layer, where Maxwell's equations hold and nothing is charged; the electromagnetic sector is reached by keeping $e$ and projecting everything else away, and the difference between the two is precisely the source term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-line-of-algebra-rules-out-every-coupling-limit">1. One line of algebra rules out every coupling limit</h3>
+<p>The charge is a harmonic-mean-like combination of two couplings and is bounded by both:</p>
+<p>$$
+e^{2}=\frac{g^{2}g_{\mathrm Y}^{2}}{g^{2}+g_{\mathrm Y}^{2}}\le g^{2},\qquad e^{2}\le g_{\mathrm Y}^{2}\qquad\Longrightarrow\qquad e\le\min(g,g_{\mathrm Y}),
+$$</p>
+<p>with $g$ and $g_{\mathrm Y}$ the $\mathrm{SU}(2)$ and hypercharge couplings — so the de-gauging ray, which sends $g,g_{\mathrm Y}\to0$ along $v\to\infty$, annihilates the photon's coupling, and that is not a defect of the ray: what the free layer contains is a <em>free</em> Maxwell field, a field with no source, which is exactly what $e=0$ means.</p>
+<p>The consequence runs the other way too, and it is the sharper half: to keep $e\ne0$ one must keep at least one of $g$ and $g_{\mathrm Y}$ away from zero, so a limit that holds $e$ fixed holds at least part of the gauge structure fixed and cannot remove the other gauge fields by making their couplings small — no path in the coupling space leads from the display to this category, and the move has to be of another kind.</p>
+<h3 id="2-the-move-a-projection-and-a-decoupling">2. The move: a projection and a decoupling</h3>
+<p>The projection restricts the gauge group to its unbroken abelian factor $\mathrm{U}(1)_{\mathrm{em}}$, and it is a specialisation that changes the parameter count, $19\to10$. The decoupling gives every carrier that is not the photon a mass above the scale and integrates it out, and it is an expansion that changes nothing, its error being $(E/M)^{2}$.</p>
+<p>The projection is onto what the vacuum leaves unbroken: the residual group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, so the colour factor is dropped because nothing in this category is coloured and the abelian factor is kept, the charge being the generator of what is kept, $Q=T_3+Y$. The display already writes the photon separately — row 2 is its kinetic term, row 3 the $Z$'s and row 4 the $W$'s — so the projection is a selection of rows and not a rotation of them.</p>
+<p>The decoupling is what makes the sector renormalisable and predictive: the $W$, the $Z$ and the $h$ are heavy, and below their masses their effects are corrections of order $(E/M)^2$ with the electromagnetic sector as the leading term — the projection without the decoupling would be a theory with a photon and a heavy charged vector, which is not electromagnetism but electroweak theory with the photon kept.</p>
+<p>One consequence before any counting: the photon's mass is not zero by assumption but because the census contains no row for it — the two vector-mass rows are 48 and 49 and they are $W$ and $Z$, there is no third, and a photon mass would need a row, a coefficient, and hence a twentieth parameter.</p>
+<h3 id="3-twenty-of-the-forty-nine-rows-survive">3. Twenty of the forty-nine rows survive</h3>
+<p>$$
+\mathcal{L}_{\mathrm{em}}=\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}}_{2}+\underbrace{\sum_{f}\bar{\tilde{\Xi}}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde{\Xi}_f}_{13\text{–}21}-\underbrace{e\,\bar{\tilde{\Xi}}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde{\Xi}}_{26}-\underbrace{\sum_{f}m_f\bar{\tilde{\Xi}}_f\tilde{\Xi}_f}_{30\text{–}38},
+$$</p>
+<p>with $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ the photon's field strength, $A_\mu$ the photon field and $Q$ the charge matrix — the photon kinetic term, the nine charged fermion kinetics (rows 13–21), the QED interaction (row 26) and the nine fermion masses (rows 30–38), and each survivor is a row this category's articles use.</p>
+<h3 id="4-why-maxwell-is-linear-here">4. Why Maxwell is linear here</h3>
+<p>The six gauge self-interaction structures of the display are proportional to the structure constants, and the abelian factor has none: rows 1, 3 and 4 are the $G$, $W$ and $B$ curvatures and each contains an $AAA$ piece and an $AAAA$ piece carrying $g_s$ or $g$, while row 2, the photon's, contains neither, because $\mathrm{U}(1)$ is abelian and its field strength has nothing added.</p>
+<p>Two consequences follow, both used by the category's articles: superposition is exact, so every null-field result resting on the sum of solutions being a solution holds; and light does not scatter off light at this order, because with no $AA$ or $AAAA$ structure there is no photon-photon vertex — the Euler–Heisenberg term is a loop-induced operator of dimension eight, its coefficient not one of the nineteen.</p>
+<h3 id="5-nineteen-to-ten-and-a-coincidence">5. Nineteen to ten, and a coincidence</h3>
+<p>The count moves the same distance as de-gauging's and not one entry of it is the same: the masses column goes $10\to9$ (the nine fermion masses survive, $m_h$ goes with the scalar), the scale column $1\to0$ (no vacuum survives the projection), and the dimensionless column $8\to1$ (only $e$ survives, $g_s$, $\theta_W$, the four mixing parameters and $\theta_{\mathrm{QCD}}$ going).</p>
+<p>Ten survive, and the ten are nine masses and one coupling; the free layer's ten are ten masses and no coupling — same cardinality, disjoint content, and the difference is the whole point: one particular case keeps the masses because a free theory's parameters are masses, the other keeps one coupling because a coupling is what makes a field have a source.</p>
+<p>The mixing parameters go without argument, being the mismatch of two diagonalisations of the Yukawa matrices while the vertex they rotate, the charged current of rows 27 and 28, is gone — a rotation no surviving term sees is not a parameter. $\theta_{\mathrm{QCD}}$ goes for the third time: in the display it multiplies $g_s^2G\tilde G$, de-gauged $g_s\to0$ and it multiplies nothing, projected the gluon is not in the group at all and no operator is left to multiply — three routes to the same disappearance, and only the middle one leaves the parameter standing.</p>
+<p>And the same distinction applies to $e$ in the opposite direction: in the display $e$ is derived, $g\sin\theta_W$, while in this sector it is primitive, because $g$ and $\theta_W$ are both gone and there is nothing to derive it from — the projection does not merely select parameters, it promotes one of them from derived to fundamental.</p>
+<h3 id="6-three-fates-of-math56">6. Three fates of $\theta_W$</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>The status of $\theta_W$</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the display</td>
+<td>a free parameter, one of the nineteen</td>
+<td>it rotates $(W^3,B)$ into $(Z,A)$ and both masses are free</td>
+</tr>
+<tr>
+<td>the free layer</td>
+<td>determined, not free: $\cos\theta_W=M_W/M_Z$</td>
+<td>both masses are held, so their ratio fixes it</td>
+</tr>
+<tr>
+<td>the electromagnetic sector</td>
+<td>absent</td>
+<td>there is no $Z$ left to rotate against, so the angle indexes nothing</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three are genuinely distinct and none is a refinement of another: the free layer's angle is a function of two surviving parameters, while this sector's angle is neither a parameter nor a function of one, because the pair that would determine it has been decoupled — a reader who carries "$\theta_W$ survives determined" from the de-gauging article into this one will be wrong.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Electromagnetism cannot be reached by any coupling limit, because $e=gg_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$ forces $e\to0$ whenever both couplings vanish.</li>
+<li>It is reached instead by projecting the gauge group onto $\mathrm{U}(1)_{\mathrm{em}}$ and decoupling the $W$, the $Z$ and the $h$, at a cost of order $(E/M)^2$.</li>
+<li>Twenty of the forty-nine rows survive: the photon kinetic term, nine charged fermion kinetics, the QED vertex and nine masses.</li>
+<li>Maxwell's linearity is a consequence of the abelian factor having no structure constants, so superposition is exact and light-by-light scattering is loop-induced and dimension eight.</li>
+<li>Nineteen parameters become nine masses and the single charge, the same cardinality as the free layer with disjoint content, and $\theta_W$ is absent here where it was determined there.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the electric charge is bounded by the two gauge couplings, only a projection onto $\mathrm{U}(1)_{\mathrm{em}}$ plus a decoupling of the heavy carriers yields electromagnetism — twenty rows and ten parameters, with $e$ promoted from derived to primitive and $\theta_W$ gone.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the checks section, the composition-with-each-corner table and its two flagged cases, the section on what the sector cannot do, and the cross-references to de-gauging, null-field, plane-wave, nonlinear-Maxwell and media articles.</li>
+</ul>
+<p>Kept: the claim with the full bound chain; the free-layer contrast; the harmonic-mean algebra with both inequalities and both directions of the argument; the projection-and-decoupling table's content in prose with the $19\to10$ count and $(E/M)^2$ error; the residual group with $Q=T_3+Y$; the rows-already-separate remark; the decoupling rationale; the photon-mass-is-no-row argument; the surviving-Lagrangian display with the four row groups; the abelian-linearity argument and both consequences including the dimension-eight Euler–Heisenberg status; the full $19\to10$ column movements; the cardinality-versus-content comparison; the mixing and $\theta_{\mathrm{QCD}}$ arguments with all three routes; the $e$ derived-versus-primitive promotion; and the three-fates table with the carry-over warning.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

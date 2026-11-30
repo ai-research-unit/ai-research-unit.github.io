@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Data Boundary: Two Claims, Sixteen Measured Strengths, and a Deletion Test (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corpus keeps one coupling statement — in The One Coupling That Returns the Standard Model — and the rule that follows is that no article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-data-boundary-two-claims-sixteen-measured-strengths-and-a-deletion-test-simplified"><strong>The Data Boundary: Two Claims, Sixteen Measured Strengths, and a Deletion Test (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-data-boundary.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The corpus keeps one coupling statement — in <em>The One Coupling That Returns the Standard Model</em> — and the rule that follows is that no article outside that one may carry a value, a boundary condition, a running, a matching, or a ratio called exact; the difficulty is that much of the corpus is Standard Model physics transcribed, and transcribed physics arrives with numbers, so the rule needs a boundary, and a boundary written only in prose cannot be checked.</p>
+<p>The test that draws it is one question: does the sentence survive the deletion of every strength value in it? This article carries no strength value of its own — a page that quoted the numbers it classifies would be the first entry in its own table.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-categories-one-test">1. Three categories, one test</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>test</th>
+<th>what it may print</th>
+<th>where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>structural</td>
+<td>survives</td>
+<td>symbols, generators, multiplicities, charges, anomaly identities</td>
+<td>everywhere</td>
+</tr>
+<tr>
+<td>claim</td>
+<td>does not survive</td>
+<td>the value, the boundary condition, the running, the matching</td>
+<td>one article per part, and no more</td>
+</tr>
+<tr>
+<td>data</td>
+<td>survives only because a measurement supplies the value</td>
+<td>the measured number, marked as measured, with its source</td>
+<td>the articles whose subject <em>is</em> the comparison</td>
+</tr>
+</tbody>
+</table></div>
+<p>A structural statement is checked by the algebra — a trace identity catches an error in it. A claim is checked by nothing in the algebra: it is imposed, so an error in it is invisible until an experiment, and it moves when the scale moves — which is why it is kept in one place. A data article does not assert that the model produces the number; it asserts that the world contains the number, and then asks what follows from it.</p>
+<h3 id="2-the-claim-register-two-articles">2. The claim register: two articles</h3>
+<p>The first stands inside the coupling section of the menu, which exists for it: it claims the matching at the second threshold, the trace identity behind it, the one scale, the leptoquark floor, the four-decade failure of the unified case, and the Yukawa conditions with their measured comparison. The second stands in the electroweak part, where the angle is a claim about two strengths and not a measured number: it claims the mixing as a ratio of two strengths, the form the generators fix, and the rotation that makes the photon pure charge. Nothing may state the first article's equation, and nothing may state the second's measured angle as a prediction of this model; both are linked from the menu, and neither is duplicated.</p>
+<h3 id="3-the-data-register-sixteen-articles">3. The data register: sixteen articles</h3>
+<p>Sixteen articles print a measured strength, each naming the quantity and not its value — the value is in the article, with its source:</p>
+<ul>
+<li>the strong strength at the pole, the one-loop coefficient and the hadronic scale, in the asymptotic-freedom article, whose subject <em>is</em> the running of a measured quantity;</li>
+<li>the strong strength inside the structure functions and the coefficient, in the parton-model article, where the comparison is with measured structure functions;</li>
+<li>the strong strength in the three-jet rate and in the splitting functions, in the jets article, where every number is a measured or computed QCD rate;</li>
+<li>the strong strength and the hadronic scale in the sigma terms, in the hadron-structure article, whose subject is the measured hadron spectrum;</li>
+<li>the three one-loop coefficients and the near-miss spread at the Planck scale, in the Landau-pole article — the coefficients are computed from group data, the spread is a property of the measured strengths;</li>
+<li>three strengths among the nineteen inputs, in the Standard Model content article, which is an inventory of the model's inputs;</li>
+<li>the fine-structure value, the angle and the Fermi constant used to reach the vacuum value, in the electroweak-breaking article, where two routes to the same masses disagree and that disagreement is the point;</li>
+<li>the measured angle and measured $\rho$, in the $W$ and $Z$ article, which compares the framework's $\rho=1$ with the measured one;</li>
+<li>the fine-structure input, the Fermi constant and the pole masses, in the oblique-parameters article, which is a comparison with precision data throughout;</li>
+<li>the Fermi constant as the contact's normalisation, in the Lagrangian article, that normalisation being what makes the contact comparable to a lifetime;</li>
+<li>the same constant with the boson mass, to reach the weak charge, in the weak-force article, where the weak charge is measured and only its symbol is derived;</li>
+<li>the mixing parameters as standard input, in the meson-mixing article, a closure test against measured flavour data;</li>
+<li>standard input transcribed, in the proton article, whose subject is a measured object;</li>
+<li>standard input transcribed, in the three-gaps article, which audits the model's open questions rather than this one's strengths;</li>
+<li>the measured strengths, to test the meeting, in the compact-sector article, where the meeting of measured strengths is the test and it fails on data;</li>
+<li>the fine-structure value inside an empirical leptonic formula, in the Petiau article, which says the formula is empirical.</li>
+</ul>
+<p>Two articles make a claim, sixteen print a measured strength, and every other article is structural: they state a group, a carrier, a multiplet list, a charge, an anomaly identity, a boson count, a dimension budget or a diagram, with every strength a symbol and no value attached — they are not listed, because the list would be the corpus.</p>
+<h3 id="4-the-five-tests-a-new-article-must-pass">4. The five tests a new article must pass</h3>
+<p>An article may print a strength value only if all five hold; if one fails, the value belongs in the coupling article instead.</p>
+<ol>
+<li>The subject is the measurement: the article's argument is about what the world contains, not about what the algebra produces — a value in an article whose subject is the algebra is a claim in disguise.</li>
+<li>The value is marked as measured, with a scheme and a scale, or with the statement that neither applies.</li>
+<li>Nothing in the article predicts it: if the article's own machinery produces the number, the number is a claim and the article is in the wrong category.</li>
+<li>The value is used, not displayed: a value entering a comparison is data, a value decorating a paragraph is a leak.</li>
+<li>Its removal would break the article's argument — the test that decides: if the argument survives without the number, the number goes.</li>
+</ol>
+<h3 id="5-what-the-boundary-does-not-license">5. What the boundary does not license</h3>
+<p>First, relabelling: a measured value may not be used as a prediction by relabelling — writing a measured angle in an article about the model's own sector and calling it "a standard input" does not make it data, and the fourth test decides, since a value that settles a question the article could not otherwise settle is a claim in the wrong place.</p>
+<p>Second, the smuggled equality: an equality may not be smuggled in as a definition. The relation between the electric charge, the weak strength and the angle is a definition and carries no scale — the angle <em>is</em> the ratio — so a definition of that kind is structural and may stand anywhere; a numerical value for it is data; an assertion that the model produces the value is a claim. The three are different sentences that look alike.</p>
+<p>Third, the computed coefficient: it is not data. The one-loop coefficients of the strong and electroweak groups are computed from triplet and isospin data and may be stated anywhere with their values, because no measurement enters them — the gluon article and the framework's QCD article quote a coefficient and stay structural, since their coefficient is a count of diagrams.</p>
+<p>Fourth, the model's own sector: the boundary may not be widened to cover it. "The Standard Model is data" is true; "the fourth line's couplings are the Standard Model's" is not, and it is the smuggling route the coupling rule closes — the two sectors share a low-energy limit, they do not share a coupling statement.</p>
+<h3 id="6-the-checks">6. The checks</h3>
+<p>The register is complete: every menu entry tested for a strength value gives two claims, sixteen data, every other entry structural. The register obeys its own rule: the article itself searched for a numeric strength and found none. The claim articles sit where the rule allows; the definition is distinguished from a value by reading the charge–angle relation three ways — definition structural, value data, prediction a claim; a computed coefficient is admitted because it is computed from group data; the totals are consistent, with the menu count less the two claims and the sixteen data giving the structural remainder and no entry in two rows; and the categories are exhaustive, every article falling in exactly one.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One coupling statement exists in the corpus, and no other article may carry a value, a boundary condition, a running, a matching, or an exact ratio.</li>
+<li>The boundary is a single test — does the sentence survive the deletion of every strength value — sorting articles into structural, claim and data.</li>
+<li>Two articles make claims, one in the coupling section and one in the electroweak part, and sixteen print a measured strength whose source is named and whose value stays in that article.</li>
+<li>A new article may print a value only if the subject is the measurement, the value is marked measured, nothing in the article predicts it, it is used rather than displayed, and its removal would break the argument.</li>
+<li>Four abuses are refused — relabelling, the smuggled definition, the computed coefficient misread as data, and extending "the Standard Model is data" to the model's own couplings.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The data boundary is a deletion test — a sentence that survives the removal of every strength value is structural, one that does not is a claim kept in a single article, and one that survives only because a measurement supplies the value is data, marked and sourced.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, and further reading; the full check table's row-by-row layout, compressed here to one paragraph; and the full menu-position discussion of the two claim articles.</li>
+</ul>
+<p>Kept: the claim and the rule; the self-referential note that this page quotes no value; the three-category table in full with all four columns; the algebra-checked versus imposed distinction and the scale-movement argument; the data article's assertion structure; both claim articles with their full contents; all sixteen data rows with the quantity and the reason, values withheld as the article withholds them; the exhaustive-count statement; the five tests word for word in substance; and all four abuses with their deciding arguments.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

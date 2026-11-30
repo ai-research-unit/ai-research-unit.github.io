@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Each sector is a pair — an algebra and a module — so of dimension acts on, of dimension acts on, and of dimension acts on the singlet line, with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one-simplified"><strong>The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Each sector is a pair — an algebra and a module — so $\mathfrak{su}(3)$ of dimension $8$ acts on $\mathbb{C}^3$, $\mathfrak{su}(2)_L\oplus\mathfrak{su}(2)_R$ of dimension $3+3$ acts on $\mathbb{C}^2\oplus\mathbb{C}^2$, and $\mathfrak{u}(1)_{B-L}$ of dimension $1$ acts on the singlet line, with $9+3+3=15\to9+3=12\to9$ and the two derived abelian factors $\mathfrak{u}(1)_Y=\langle T_{3R}+\tfrac12(B-L)\rangle$ and $\mathfrak{u}(1)_{\mathrm{em}}=\langle T_{3L}+Y\rangle$.</p>
+<p>The single idea: the algebra alone does not name the sector, because $\mathfrak{su}(2)_L$ and $\mathfrak{su}(2)_R$ are the same algebra and what distinguishes them is which doublet they act on. And of the two non-abelian factors only the weak ones come from the biquaternion algebra — the rotors are a copy of $\mathrm{SU}(2)$ — while the strong algebra is posited as an algebra on three of the carrier's four dimensions.</p>
+<p>What the article does not establish: no coupling, no dynamics, no spectrum. And the ceiling: the biquaternion algebra has three imaginary units and its rotors form $\mathrm{SU}(2)$, it has no eight-dimensional compact real form, so the strong algebra is an input.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-inventory-two-sectors-six-algebras-three-of-them-at-the-bottom">1. The inventory: two sectors, six algebras, three of them at the bottom</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>algebra</th>
+<th>dimension</th>
+<th>module</th>
+<th>where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>strong</td>
+<td>$\mathfrak{su}(3)$</td>
+<td>$8$</td>
+<td>$\mathbb{C}^3\subset\mathbb{C}^4$</td>
+<td>posited on the triplet</td>
+</tr>
+<tr>
+<td>strong, abelian</td>
+<td>$\mathfrak{u}(1)_{B-L}$</td>
+<td>$1$</td>
+<td>the singlet line</td>
+<td>the surviving $\mathrm{SU}(4)$ Cartan</td>
+</tr>
+<tr>
+<td>electroweak, left</td>
+<td>$\mathfrak{su}(2)_L$</td>
+<td>$3$</td>
+<td>$\mathbb{C}^2_L$</td>
+<td>the rotor algebra</td>
+</tr>
+<tr>
+<td>electroweak, right</td>
+<td>$\mathfrak{su}(2)_R$</td>
+<td>$3$</td>
+<td>$\mathbb{C}^2_R$</td>
+<td>the rotor algebra</td>
+</tr>
+<tr>
+<td>electroweak, hypercharge</td>
+<td>$\mathfrak{u}(1)_Y$</td>
+<td>$1$</td>
+<td>the whole generation</td>
+<td>derived: $T_{3R}+\tfrac12(B-L)$</td>
+</tr>
+<tr>
+<td>electromagnetic</td>
+<td>$\mathfrak{u}(1)_{\mathrm{em}}$</td>
+<td>$1$</td>
+<td>one dimension per charge</td>
+<td>derived: $T_{3L}+Y$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reading: the strong sector is $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$ at $M_{\mathrm{VR}}$ and $\mathfrak{su}(3)$ alone at the bottom, because $B-L$ is absorbed into hypercharge by the same restructuring that broke it; the electroweak sector is $\mathfrak{su}(2)_L\oplus\mathfrak{su}(2)_R\oplus\mathfrak{u}(1)_{B-L}$ at $M_{\mathrm{VR}}$ and $\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y$ at the bottom; the electromagnetic sector is one $\mathfrak{u}(1)$.</p>
+<h3 id="2-the-strong-group-math41-on-three-dimensions">2. The strong group: $\mathfrak{su}(3)$ on three dimensions</h3>
+<p>Eight generators, one module, and a statement about what they can see. The algebra acts on $\mathbb{C}^3$, the triplet left by the split $\mathbf{4}\to\mathbf{3}\oplus\mathbf{1}$; its eight generators are the two diagonal ($\lambda_3$, $\lambda_8$) and six off-diagonal Gell-Mann directions, and they annihilate the singlet line:</p>
+<p>$$
+\mathfrak{su}(3)=\{X\in\mathfrak{su}(4):\ Xe_t=0\}.
+$$</p>
+<p>The module is the triplet: every quark field is a vector in it, every gluon is an endomorphism of it, and no strong-sector object carries an index outside it. What the strong group cannot see: it is blind to the lepton line and blind to both weak factors, and that blindness is not an accident of the embedding but the content of $Xe_t=0$, which says the algebra annihilates the fourth direction — every statement about the block's blindness reduces to that equation.</p>
+<p>Why the algebra is posited: the biquaternion algebra has three imaginary units and its rotors form $\mathrm{SU}(2)$, it has no eight-dimensional compact real form, so no amount of reading the algebra produces $\mathfrak{su}(3)$ acting on three complex dimensions — the strong algebra is an input, the model declares a $\mathfrak{su}(3)$ on the triplet, and everything downstream is consistent with that declaration rather than derived from it.</p>
+<h3 id="3-weak-isospin-two-copies-two-modules-one-algebra">3. Weak isospin: two copies, two modules, one algebra</h3>
+<p>The isomorphism is not the physics — this is the distinction the sector lives or dies by. The algebra: $\mathfrak{su}(2)$ is spanned by three generators obeying $[T_a,T_b]=i\varepsilon_{abc}T_c$, and the model has two copies, one per weak factor; as abstract algebras they are isomorphic, and as subalgebras of $\mathfrak{su}(4)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(2)$ they are different subspaces.</p>
+<p>The two modules: the left copy acts on $\mathbb{C}^2_L$ and the right on $\mathbb{C}^2_R$, and the carrier sees neither, since both weak factors are external to the $\mathbf{4}$ and act on the two-index structure $(\mathbf{2},\mathbf{1})$ and $(\mathbf{1},\mathbf{2})$ — so the copies are told apart by their modules and by nothing else.</p>
+<p>The rotor identification: each copy is the rotor algebra of the biquaternion algebra — a unit quaternion rotates, three imaginary units span the rotation algebra, and the group is $\mathrm{SU}(2)$; this is the one place where the two sectors differ in provenance, since the weak algebras are read off the algebra and the strong one is not.</p>
+<p>The parity exchange: the two copies are exchanged by the $L\leftrightarrow R$ swap, which is parity in this frame — a model with one copy has parity violated explicitly, a model with two and a vacuum that treats them unequally has it violated spontaneously, and that distinction is what makes the left–right model a different claim from the Standard Model.</p>
+<h3 id="4-the-abelian-factors-two-of-the-three-are-derived-the-third-is-a-limit">4. The abelian factors: two of the three are derived, the third is a limit</h3>
+<p>$B-L$, a Cartan direction: not a factor of the top group but the diagonal of $\mathfrak{su}(4)$ orthogonal to $\mathfrak{su}(3)$,</p>
+<p>$$
+\mathfrak{u}(1)_{B-L}=\bigl\langle \operatorname{diag}(-1,\tfrac13,\tfrac13,\tfrac13)\bigr\rangle,
+$$</p>
+<p>which becomes a factor only after the first breaking.</p>
+<p>$Y$, a diagonal subgroup of two factors: hypercharge is the span of $T_{3R}+\tfrac12(B-L)$, so $\mathfrak{u}(1)_Y$ is a one-dimensional subspace of $\mathfrak{su}(2)_R\oplus\mathfrak{u}(1)_{B-L}$ and not a factor of anything. Geometrically it is the diagonal subgroup along which the two phases turn together, with the $B-L$ parameter at half the rate of the $T_{3R}$ one, and the weight $\tfrac12$ is not a second parameter but one number written on two normalisations of one direction — which is why $g_Y$ is not independent at the breaking scale, being fixed by $g_R$ and $g_{B-L}$ through the normalisation of the combination.</p>
+<p>The counting, which is the sharp form of the same statement: four generators survive to the Standard Model and they draw on five raw directions.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Standard Model generator</th>
+<th>count</th>
+<th>drawn from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^1_L,W^2_L,W^3_L$</td>
+<td>$3$</td>
+<td>$\mathrm{SU}(2)_L$, as a factor</td>
+</tr>
+<tr>
+<td>$Y$</td>
+<td>$1$</td>
+<td>one direction of $\mathrm{SU}(2)_R$ and one of $\mathrm{SU}(4)$, mixed</td>
+</tr>
+</tbody>
+</table></div>
+<p>The surplus is not an error in the count: the two neutral raw directions span a plane, $Y$ is one direction in it, and the orthogonal direction is a physical state, the $Z_R$, which becomes massive at $M_{\mathrm{VR}}$ — so the step $5\to4$ is the step in which one connection acquires a mass, entirely inside that plane.</p>
+<p>And the vacuum is a vector, not a line: $T_{3R}$ gives $+\tfrac12$ on $v_Ce_\uparrow$ and $B-L$ gives $-1$, so neither annihilates it and the kernel is the single combination $Y$. The line count and the generator count disagree and both are right: a doublet has one line up to phase, so the line stabiliser is $\mathrm{U}(1)_R$ and the step reads $3\to1$; the generator that survives is one of the four directions of $\mathfrak{su}(2)_R\oplus\mathfrak{u}(1)_{B-L}$, so the step reads $4\to1$ — a stabiliser of a vector is smaller than the stabiliser of its line, and a scalar vacuum is a vector.</p>
+<p>$Q$, a combination of a combination: the electric charge is the span of</p>
+<p>$$
+T_{3L}+Y=T_{3L}+T_{3R}+\tfrac12(B-L),
+$$</p>
+<p>the unique direction annihilated by both vacuum lines, which is why it survives — the two conditions $Q\Xi_0=0$ and $QH_0=0$ leave exactly one dimension among the five Cartan directions of $B-L$, $T_{3L}$ and $T_{3R}$.</p>
+<p>The rank budget, read as an algebra statement: $3\to5\to4\to3$, the Cartan rank of the residual algebra, computed as the dimension of the maximal torus that survives. The first step adds two directions, because the two weak $\mathrm{SU}(2)$ factors arrive with the doublet index at $M_{\mathrm{VR}}$ and bring their Cartans, while the sextet that leaves is off-diagonal and removes no torus direction. The second removal is in the same vacuum as the first: the right factor is broken by the doublet index of the same field, so the rank is five at $M_{\mathrm{VR}}$ and four immediately below it. The third removes $T_{3L}$ and $Y$ and keeps their sum, at $v$.</p>
+<h3 id="5-the-photon-on-one-dimension">5. The photon on one dimension</h3>
+<p>The module of the last algebra is one-dimensional, and that is what <em>on one</em> means: a $\mathrm{U}(1)$ acts on a one-dimensional complex space by a phase $e^{i\alpha Q}$, so the module of $\mathfrak{u}(1)_{\mathrm{em}}$ is one complex dimension for each value of $Q$, and the algebra is a single number times the identity on it.</p>
+<p>Why this is not a triviality: it fixes what the photon can and cannot do — it cannot change a charge, so it cannot connect two different species; it cannot change the triplet index, so it commutes with $\mathfrak{su}(3)$; and it cannot change the generation, so it is diagonal in flavour; every selection rule of electromagnetism is the one-dimensionality of the module written out.</p>
+<p>The photon as a direction in a three-dimensional space: the algebra is one-dimensional, but the field that realises it is a particular vector in the three-dimensional neutral space spanned by $W^3_L$, $W^3_R$ and $B$ — the one dimension is the algebra's, the three-dimensional space is the neutral block's, and the map between them is the mixing, which is why <em>the photon is a mixture</em> and <em>the photon's algebra is one-dimensional</em> are both true and do not contradict. One statement is about the module, the other about the basis.</p>
+<h3 id="6-what-the-reduction-loses">6. What the reduction loses</h3>
+<p>Six dimensions at the first step, six at the second and third, and the losses are not all of a kind.</p>
+<p>The first loss, triplet–lepton mixing: the six leptoquark directions of $\mathfrak{su}(4)/(\mathfrak{su}(3)\oplus\mathfrak{u}(1))$ are the endomorphisms that map the lepton line to the triplet and back; they carry a triplet index, they carry $B-L=\pm\tfrac43$, and no residual algebra contains them — their module structure under the residual group is a non-singlet pair, which is why they can be integrated out covariantly rather than dropped. The second loss, the right-handed charged pair: $\mathfrak{su}(2)_R/\mathfrak{u}(1)_R$ is two-dimensional and carries $T_{3R}=\pm1$ in the adjoint, so below $M_{\mathrm{VR}}$ no operator rotates the members of a right doublet into each other, no mass term can be forbidden by that symmetry, and the observed splitting is allowed. The third loss, the left-handed charged pair and the neutral mixing: $(\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y)/\mathfrak{u}(1)_{\mathrm{em}}$ is four-dimensional — the two $W_\pm$ and the two directions that become $Z$ and the photon — and the one that survives is the combination annihilating both vevs.</p>
+<p>What is not lost: $\mathfrak{su}(3)$ and $\mathfrak{u}(1)_{\mathrm{em}}$ are subalgebras at every stage, and $B-L$ is a factor at $M_{\mathrm{VR}}$, absorbed into hypercharge by the same vacuum, so it survives no interval of its own — the claim that the strong group is a stabiliser at every scale is exactly $\mathfrak{su}(3)\subset\mathfrak{h}_i$ for all three $\mathfrak{h}_i$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A sector is an algebra plus a module, so the inventory runs $\mathfrak{su}(3)$ of dimension $8$ on $\mathbb{C}^3$, two $\mathfrak{su}(2)$ of dimension $3$ each on $\mathbb{C}^2_L$ and $\mathbb{C}^2_R$, and three $\mathfrak{u}(1)$ of dimension $1$.</li>
+<li>The strong algebra is posited, since the rotors give only $\mathrm{SU}(2)$ and $\mathfrak{su}(3)=\{X\in\mathfrak{su}(4):Xe_t=0\}$ is a declaration; the weak algebras are read off the rotors.</li>
+<li>The two weak copies are told apart by their modules alone, since they are the same algebra, and their $L\leftrightarrow R$ exchange is parity.</li>
+<li>$B-L$ is a Cartan direction that becomes a factor only after the first breaking, $Y=T_{3R}+\tfrac12(B-L)$ is a diagonal subspace of two factors, and $Q=T_{3L}+Y$ is the one direction annihilated by both vacuum lines.</li>
+<li>The dimension falls $15\to12\to9$ with losses at each step — the sextet at $\pm\tfrac43$, the right-handed pair, and the left-handed pair with the neutral mixing — while $\mathfrak{su}(3)$ and $\mathfrak{u}(1)_{\mathrm{em}}$ survive throughout.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Each sector is an algebra and a module: $\mathfrak{su}(3)$ posited on three dimensions, two rotor-derived $\mathfrak{su}(2)$s on two copies told apart only by their modules, and derived $\mathfrak{u}(1)$s down to a photon whose algebra is one-dimensional while its field is a direction in a three-dimensional neutral space.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks table, the summary of notation, further reading and the distinctions section; the details of the compact-sector argument that rules out $\mathfrak{su}(3)$ among the biquaternion operators; the connection article's derivation of $g_Y$; and the $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ article's treatment of the parity exchange.</li>
+</ul>
+<p>Kept: the claim with all six dimensions and the two derived factors; the algebra-versus-module single idea; the no-coupling/no-dynamics qualification and the compact-sector ceiling; the six-row inventory table; the reading of the table at $M_{\mathrm{VR}}$ and at the bottom; the $\mathfrak{su}(3)$ definition with $\lambda_3$ and $\lambda_8$; the module statement; the blindness equation $Xe_t=0$; the posited-algebra argument from the rotors; the $[T_a,T_b]=i\varepsilon_{abc}T_c$ statement; the two modules with $(\mathbf{2},\mathbf{1})$ and $(\mathbf{1},\mathbf{2})$; the rotor identification; the parity exchange and the explicit/spontaneous distinction; the $B-L$ diagonal display; the $Y$ span with the half-rate remark and the $g_Y$ relation; the four-of-five counting table; the $Z_R$ and the $5\to4$ step; the vector-versus-line stabiliser with $+\tfrac12$, $-1$, $3\to1$ and $4\to1$; the $Q$ display and the five Cartan directions; the $3\to5\to4\to3$ rank budget with all three steps; the $\mathrm{U}(1)$ phase action; the three selection rules; the photon-as-direction paragraph; all three losses with the dimensions six, two and four and the $\pm\tfrac43$ sextet; and the not-lost statement with $\mathfrak{su}(3)\subset\mathfrak{h}_i$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

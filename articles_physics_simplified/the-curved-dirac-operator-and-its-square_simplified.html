@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Curved Dirac Operator and Its Square (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The curved Dirac operator is — the dual frame contracted with a one-sided covariant derivative — and its square, taken on the basis operator, is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-curved-dirac-operator-and-its-square-simplified"><strong>The Curved Dirac Operator and Its Square (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-curved-dirac-operator-and-its-square.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The curved Dirac operator is $\tilde F_\imath D_\imath$ — the dual frame contracted with a one-sided covariant derivative — and its square, taken on the basis operator, is the Lichnerowicz formula $(\tilde F_\imath D_\imath)^{2}=-\Box_{g,\Phi}+\frac14\mathrm{Ric}$, whose coefficient $\frac14$ agrees with the Clifford-algebra derivation that never uses the biquaternion algebra.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ the biquaternion algebra with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$ ($\vec e_\imath^{2}=-e_t$), $\mathbb B_\Phi$ the material sector, $\mathrm{Sc}$ the scalar part, $^{\natural}$ the anti-automorphism used for conjugation, $^{*}$ the star; $\tilde E_{\Phi,\imath}$ the frame, $\tilde F_\imath=g_{\imath\jmath}\tilde E_{\Phi,\jmath}$ the dual frame with $\langle\tilde F_\imath,\tilde E_{\Phi,\jmath}\rangle_{\natural}=\delta_{\imath\jmath}$; $g_{\imath\jmath}$ the Gram metric, $G_{\imath\jmath}$ its inverse, $\det g$ its determinant, $\mathrm{Ric}$ its scalar curvature, $\Box_{g,\Phi}$ the Laplace–Beltrami operator; $\vec\Gamma_\imath$ the connection in the Lie subspace $\mathrm{SL}(2,\mathbb C)_{\mathbb R}=\{\vec G:\mathrm{Sc}(\vec G)=0\}$, $D_\imath$ the covariant derivative, $\partial_\imath$ a partial derivative, $x_\imath=(r'_t,r_x,r_y,r_z)$ the physical coordinates; $\tilde{Ξ}$ the Dirac field with chiral halves $\tilde{Ξ}_R,\tilde{Ξ}_L$, $\nu_m$ the mass parameter; $A_\imath$ the electromagnetic potential, $F_{\imath\jmath}$ its field strength, $S_{\imath\jmath}$ the spin basis operator; $\gamma_a$ Clifford generators, $\nabla_a$ the spin connection, $R_{ab}$ the curvature two-form, $R_{abcd}$ the Riemann tensor.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-derivatives-because-two-different-objects">1. Two derivatives, because two different objects</h3>
+<p>The frame is a four-vector transforming by rotor conjugation, $\tilde E_{\Phi,\imath}\mapsto\tilde U\tilde E_{\Phi,\imath}\tilde U^{*}$, so its derivative compensates on both sides, $D_\imath\tilde Q=\partial_\imath\tilde Q+\vec\Gamma_\imath\tilde Q+\tilde Q\vec\Gamma_\imath^{*}$; the Dirac field transforms by left multiplication alone, $\tilde{Ξ}\mapsto\tilde U\tilde{Ξ}$, so its derivative is one-sided, $D_\imath\tilde{Ξ}=\partial_\imath\tilde{Ξ}+\vec\Gamma_\imath\tilde{Ξ}$. The two actions differ in the number of rotor factors, and the derivatives differ with them; both connections live in the same six-real-dimensional Lie subspace. Covariance fixes the connection's law: $D_\imath\tilde{Ξ}\mapsto\tilde U D_\imath\tilde{Ξ}$ precisely when $\vec\Gamma_\imath\mapsto\tilde U\vec\Gamma_\imath\tilde U^{-1}-(\partial_\imath\tilde U)\tilde U^{-1}$, the inhomogeneous law of a connection on the field. The inhomogeneous term is what makes the field's equation invariant — a reader who has seen the two-sided derivative called an unnecessary complication has usually not seen this.</p>
+<h3 id="2-the-operator-and-the-two-equations">2. The operator and the two equations</h3>
+<p>The biquaternion gradient in the physical coordinates is $\tilde\nabla_\Phi=-ie_t\partial_{r'_t}+\sum_{\imath\in\{x,y,z\}}\vec e_\imath\partial_{x_\imath}$, because $\partial_{r'_t}=i\partial_{R_t}$ and $(-i)\cdot i=+1$; its curved replacement substitutes the frame field for the rigid material frame $\tilde E_{\Phi,0}=ie_t$, $\tilde E_{\Phi,k}=\vec e_\imath$ (dual $\tilde F_0=-ie_t$, $\tilde F_\imath=\vec e_\imath$) and the one-sided derivative for the partial derivative. The rigid frame is not the algebra basis $e_\imath=(e_t,\vec e_x,\vec e_y,\vec e_z)$, because $e_t$ is not in $\mathbb B_\Phi$, and a term-by-term replacement is invalid — the commonest error in a first calculation. The equations are then immediate: the massless one $\tilde F_\imath D_\imath\tilde{Ξ}=0$, and the massive one as a chiral pair $\tilde F_\imath D_\imath\tilde{Ξ}_R=2\pi\nu_m\tilde{Ξ}_L$ and $(\tilde F_\imath D_\imath)^{\natural}\tilde{Ξ}_L=2\pi\nu_m\tilde{Ξ}_R$, where $^{\natural}$ reverses the order of factors so the conjugate frame and connection appear in the opposite order. The mass must be a chiral pair and not a right multiplication: a right multiplication by a fixed algebra element acts within each chiral half, whereas the mass term must exchange the two halves.</p>
+<h3 id="3-the-flat-limit-is-exact-and-the-squares-reading">3. The flat limit is exact, and the square's reading</h3>
+<p>With the rigid frame and $\vec\Gamma_\imath=0$, $\tilde F_\imath D_\imath=\tilde F_\imath\partial_\imath=-ie_t\partial_{r'_t}+\sum_\imath\vec e_\imath\partial_{x_\imath}=e_t\partial_{R_t}+\sum_\imath\vec e_\imath\partial_{R_\imath}=\tilde\nabla_\Phi$ using $Q_t=iq'_t$, so the curved object is a strict generalisation: nothing added at flatness, nothing lost. The square is $(\tilde F_\imath D_\imath)^{2}=-\Box_{g,\Phi}+\frac14\mathrm{Ric}$, with $\mathrm{Ric}$ the scalar curvature of the Gram metric and $\Box_{g,\Phi}=\sum_{\imath,\jmath}G_{\imath\jmath}\nabla_\imath\nabla_\jmath=\frac{1}{\sqrt{-\det g}}\sum_{\imath,\jmath}\partial_\imath(\sqrt{-\det g}\,G_{\imath\jmath}\partial_\jmath)$ the Laplace–Beltrami operator on the field; with $\vec\nabla_\Phi^{*}\vec\nabla_\Phi=-\Box_{g,\Phi}$ this is the standard Lichnerowicz form. The square is taken on the basis operator — the operator acting on $\mathbb B$ read as a four-dimensional complex vector space, its left-regular representation — not on the algebra element: squaring the algebra element leaves a vector remainder, and the rigid $\tilde\nabla_\Phi^{2}$ carries $-2i\sum_\imath\vec e_\imath\partial^{2}_{r'_tx_\imath}$. The basis operators satisfy the Clifford relations $\{iL_{\mathrm{axf},e_a}R_{\mathrm{axf},\vec e_{\mathrm{spt}(a)}},iL_{\mathrm{axf},e_b}R_{\mathrm{axf},\vec e_{\mathrm{spt}(b)}}\}=2\varepsilon_a\delta_{ab}I_4$, which is why the result is the Lichnerowicz formula rather than another second-order operator. The sign is fixed by the flat limit: the basis operators square to $+I_4$ on the time leg and $-I_4$ on each spatial leg, so the rigid square is $\partial^{2}_{r'^2_t}-\Delta_\Phi=-\Box_{g,\Phi}$, and the curvature term must carry the opposite sign; the identity was recomputed on a conformal metric in two dimensions in both sign conventions, with the connection taken from the frame, and held identically in the geometer's convention, in which the basis operators square to minus the norm, the sign flipping with the convention as it must.</p>
+<h3 id="4-where-the-one-quarter-comes-from">4. Where the one quarter comes from</h3>
+<p>The Clifford derivation: with $\gamma_a\gamma_b+\gamma_b\gamma_a=2\delta_{ab}$ and $D=\sum_a\gamma_a\nabla_a$, $D^{2}=\sum_{a,b}\gamma_a\gamma_b\nabla_a\nabla_b=\nabla^{*}\nabla+\frac12\sum_{a,b}\gamma_a\gamma_bR_{ab}$, the symmetric part being the connection Laplacian up to the frame's own curvature. With the spin generators $S_{cd}=\frac14[\gamma_c,\gamma_d]$ and $[\gamma_c,\gamma_d]=2\gamma_c\gamma_d$ for $c\neq d$, $R_{ab}=\frac14R_{abcd}\gamma_c\gamma_d$, so $\frac12\sum_{a,b}\gamma_a\gamma_bR_{ab}=\frac18\sum_{a,b,c,d}R_{abcd}\gamma_a\gamma_b\gamma_c\gamma_d=\frac18\cdot2\,\mathrm{Ric}=\frac14\mathrm{Ric}$, using $\sum_{a,b,c,d}R_{abcd}\gamma_a\gamma_b\gamma_c\gamma_d=2R$. The coefficient is representation-independent — the $\frac18$ is forced by the Clifford algebra and the $\frac14$ in the spin generators — while the curvature is not. Two checks that it is not adjustable: the flat limit forbids rescaling the whole right side, since the flat square must be exactly $-\Box$, and dimensional analysis forbids rescaling the curvature term alone. With minimal coupling $D_\imath\to D_\imath+A_\imath$, the square gains the Pauli-type term $\sum_{\imath,\jmath}F_{\imath\jmath}S_{\imath\jmath}$ with $F_{\imath\jmath}$ the field strength and $S_{\imath\jmath}$ a quarter of the commutator of two frame basis operators — derived in form rather than in coefficient, and the only place in the curved equation where the electromagnetic field couples to spin rather than charge.</p>
+<h3 id="5-what-it-does-not-settle">5. What it does not settle</h3>
+<p>Nothing in the algebra or the equation fixes $\tilde E_{\Phi,\imath}$ or $\vec\Gamma_\imath$, selects the Levi-Civita lift over a torsionful one, or supplies an action — so no Einstein equation. The equation is on a background: the correct curved-space transcription of the matter equation on a geometry inserted by hand. Whether the substitution form is what a variation produces is separate: for a gravitationally coupled fermion in the vierbein formulation the substitution $\partial_\imath\to D_\imath$ and the Euler–Lagrange form differ. The source is outside the algebra: the conserved current carries a basis operator rather than an algebra product, and the closed sourced system, with the current feeding a curved biquaternion Maxwell equation, is not written. The global question is untouched — whether the field exists on the manifold at all is a topological condition no local operator answers — and the Born weight has no curved analogue. The Dirac–Kähler alternative does give a square with no curvature term, but at a price: its field decomposes into differential forms of definite degree, and on a curved background that decomposition does not coincide with the Lorentz-covariant decomposition the framework needs.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the field's one-sided derivative is inconsistent with the frame's two-sided one: the objects transform differently. It does not claim the square is the square of an algebra element: it is the square of a basis operator. It does not claim the $\frac14$ is adjustable or algebra-specific: it is representation-independent and agrees with the Clifford derivation. It does not claim the frame or connection are determined, or an action supplied. It does not claim the equation is more than a background transcription, nor that the substitution form equals a varied form. It does not claim a closed sourced system or any global/topological statement, and it does not claim a curved Born weight.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Dirac field transforms by left multiplication, so its derivative is one-sided and its connection obeys an inhomogeneous law.</li>
+<li>The operator $\tilde F_\imath D_\imath$ gives the massless equation and the massive chiral pair, and its flat limit is exactly the flat gradient.</li>
+<li>Its basis-operator square is $-\Box_{g,\Phi}+\frac14\mathrm{Ric}$, with the sign fixed by the flat limit.</li>
+<li>The $\frac14$ is reproduced by the Clifford derivation, which is why it is not adjustable.</li>
+<li>Nothing determines the frame, connection or action, and the source, global questions and curved Born weight remain outside.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The curved Dirac operator's basis-operator square is the Lichnerowicz formula with coefficient $\frac14$, matching the Clifford derivation exactly, on a frame and connection that are still inserted by hand.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The informational-sector section; the full Dirac–Kähler discussion; the notation table and further reading; the derivation's intermediate algebra in full.</li>
+</ul>
+<p>Kept: the claim; the symbol list; both derivatives and the connection law; the operator, flat limit, both equations, the chiral-pair reason; the square, its reading, the Clifford relations, the sign and the two-dimensional conformal check; the $\frac14$ derivation and its two checks; the Pauli term; all six limits.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

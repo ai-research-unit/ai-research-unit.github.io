@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise: Measuring Spin Along an Arbitrary Direction (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A spin- particle prepared spin-up along and measured along a direction at angle in the -plane is found up with probability, and the biquaternion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="exercise-measuring-spin-along-an-arbitrary-direction-simplified"><strong>Exercise: Measuring Spin Along an Arbitrary Direction (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/exercise-measuring-spin-along-an-arbitrary-direction.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A spin-$\frac12$ particle prepared spin-up along $z$ and measured along a direction $\vec u_x$ at angle $\theta$ in the $xz$-plane is found up with probability $p_+=\cos^{2}(\theta/2)=(1+\cos\theta)/2$, and the biquaternion solution obtains the same number with idempotents in place of kets: the probability is the normalised Hermitian form $\operatorname{Sc}(\tilde\Pi_{\mathrm{id},n}\tilde\Pi_{\mathrm{id},z}^{*})/\operatorname{Sc}(\tilde\Pi_{\mathrm{id},z})$, which evaluates to $2\cdot\frac14(1+\cos\theta)$.</p>
+<p><strong>Symbols:</strong> $\lvert+z\rangle=(1,0)$ the spin-up-$z$ ket; $\vec u_x=(\sin\theta,0,\cos\theta)=\sin\theta\,\vec e_x+\cos\theta\,\vec e_z$ the measurement direction; $\vec S=\frac{h}{4\pi}\boldsymbol\sigma$ the spin; $\sigma_1,\sigma_2,\sigma_3$ the Pauli matrices; $\tilde\Pi_{\mathrm{id}}(\vec u)=\frac12(e_t+i\vec u)$ an idempotent; $\tilde H_\Psi=\frac{h}{4\pi}i\vec u_x$ the measurement operator; $\operatorname{Sc}$ the scalar part.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-exercise-in-the-standard-formulation">1. The exercise in the standard formulation</h3>
+<p>Step 1, the state: $\lvert+z\rangle=\begin{pmatrix}1\\0\end{pmatrix}$, the $+1$ eigenvector of $\sigma_3$. Step 2, the measurement operator: $\vec u_x\cdot\vec S=\frac{h}{4\pi}\vec u_x\cdot\boldsymbol\sigma=\frac{h}{4\pi}\begin{pmatrix}\cos\theta&amp;\sin\theta\\\sin\theta&amp;-\cos\theta\end{pmatrix}$. Step 3, the eigenstate for the $+\frac{h}{4\pi}$ outcome: $\lvert+n\rangle=\begin{pmatrix}\cos(\theta/2)\\\sin(\theta/2)\end{pmatrix}$. Step 4, the probability: $p_+=\lvert\langle+n\mid+z\rangle\rvert^{2}=\lvert\cos(\theta/2)\rvert^{2}=\cos^{2}(\theta/2)=\frac{1+\cos\theta}{2}$.</p>
+<h3 id="2-the-exercise-in-the-biquaternion-formulation">2. The exercise in the biquaternion formulation</h3>
+<p>Step 1, the state: the pure state is the idempotent $\tilde\Pi_{\mathrm{id},z}=\frac12(e_t+i\vec e_z)$ of $\mathbb B_\Psi$. Step 2, the measurement operator: $\tilde H_\Psi=\frac{h}{4\pi}i\vec u_x$, the Hermitian element for the spin projection along $\vec u_x$. Step 3, the outcome idempotent: $\tilde\Pi_{\mathrm{id},n}=\frac12(e_t+i\vec u_x)$. Step 4, the probability: $p_+=\langle\tilde\Pi_{\mathrm{id},n},\tilde\Pi_{\mathrm{id},z}\rangle_*/\langle\tilde\Pi_{\mathrm{id},z},e_t\rangle_*$, and with the product $\tilde\Pi_{\mathrm{id},n}\circ\tilde\Pi_{\mathrm{id},z}=\frac14[e_t+i\vec e_z+i\vec u_x-\vec u_x\vec e_z]$ and $\vec u_x\vec e_z=-\sin\theta\,\vec e_y-\cos\theta\,e_t$, this is $\frac14[e_t+i\vec e_z+i\vec u_x+\sin\theta\,\vec e_y+\cos\theta\,e_t]$: the scalar part is $\frac14(1+\cos\theta)$, and the trace reading gives $p_+=2\cdot\frac14(1+\cos\theta)=\cos^{2}(\theta/2)=\frac{1+\cos\theta}{2}$.</p>
+<h3 id="3-the-limits-agree-and-so-does-the-expectation-value">3. The limits agree, and so does the expectation value</h3>
+<p>Both formulations give the same limits:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\theta$</th>
+<th>Measurement along</th>
+<th>$p_+$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$z$</td>
+<td>$\cos^{2}(0)=1$</td>
+</tr>
+<tr>
+<td>$\pi/2$</td>
+<td>$x$</td>
+<td>$\cos^{2}(\pi/4)=1/2$</td>
+</tr>
+<tr>
+<td>$\pi$</td>
+<td>$-z$</td>
+<td>$\cos^{2}(\pi/2)=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The expectation value follows the same pattern: $\langle\vec u_x\cdot\vec S\rangle_{+z}=\frac{h}{4\pi}\cos\theta$ in the standard formulation, and in the algebra $\langle\tilde H_\Psi\rangle_{\tilde\Pi_{\mathrm{id},z}}=2\operatorname{Sc}(\tilde\Pi_{\mathrm{id},z}\circ\tilde H_\Psi)$ with $\tilde\Pi_{\mathrm{id},z}\circ\tilde H_\Psi=\frac{h}{8\pi}(i\vec u_x-\vec e_z\vec u_x)=\frac{h}{8\pi}(i\vec u_x-\sin\theta\,\vec e_y+\cos\theta\,e_t)$ and scalar part $\frac{h}{8\pi}\cos\theta$, giving $\frac{h}{4\pi}\cos\theta$.</p>
+<h3 id="4-what-the-two-routes-show-and-what-is-not-new">4. What the two routes show, and what is not new</h3>
+<p>States and observables are elements of the same subspace $\mathbb B_\Psi$: both $\tilde\Pi_{\mathrm{id},z}$ and $\tilde\Pi_{\mathrm{id},n}$ are idempotents, and the whole calculation uses only the quaternion product rules and extraction of the scalar part, with no complex column vectors and no inner product. The geometry enters through the single scalar product $\vec u_x\cdot\vec e_z=\cos\theta$, which is where the $\cos\theta$ in the result originates. The agreement is not surprising, since the formulations are the same mathematics in different notation: $\mathbb B\cong M_2(\mathbb C)$, and $\tilde\Pi_{\mathrm{id}}(\vec u_x)=\frac12(e_t+i\vec u_x)$ corresponds exactly to the projector onto $\lvert+n\rangle$. Not claimed: this is a worked exercise, not new physics — there is no dynamics and no interaction in it.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Prepare spin-up along $z$ and measure along a direction at angle $\theta$ in the $xz$-plane.</li>
+<li>In the standard formulation the probability is $\lvert\langle+n\mid+z\rangle\rvert^{2}=\cos^{2}(\theta/2)=(1+\cos\theta)/2$.</li>
+<li>In the biquaternion formulation it is the normalised Hermitian form of two idempotents, whose scalar part $\frac14(1+\cos\theta)$ doubles to the same answer.</li>
+<li>The limits $1$, $1/2$ and $0$ at $\theta=0,\pi/2,\pi$ agree, as does the expectation value $\frac{h}{4\pi}\cos\theta$.</li>
+<li>Both routes compute the same mathematics, the algebra replacing kets and inner products with idempotents and the scalar part.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The spin measurement probability $\cos^{2}(\theta/2)$ comes out identically from kets and from the biquaternion pairing of two idempotents, because the two formulations are one mathematics in two notations.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's rationale for parallel presentations; the pedagogical commentary in full; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the four standard steps; the four biquaternion steps with the product computation; the limiting-case table; the expectation-value calculation; and the structural observations with the no-new-physics caveat.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

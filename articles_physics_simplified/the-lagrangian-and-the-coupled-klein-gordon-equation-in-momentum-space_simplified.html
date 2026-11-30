@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Coupled Klein–Gordon Equation in Momentum Space (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Read at constant coefficients, the action of the coupled scalar theory is a modulus squared and its Euler–Lagrange operator is the squared one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-coupled-kleingordon-equation-in-momentum-space-simplified"><strong>The Lagrangian and the Coupled Klein–Gordon Equation in Momentum Space (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-coupled-klein-gordon-equation-in-momentum-space.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Read at constant coefficients, the action of the coupled scalar theory is a modulus squared and its Euler–Lagrange operator is the squared one, $(\partial_{R_t}+c_t)^{2}$, not the paired $\partial_{R_t}^{2}-c_t^{2}$; so the parent's recorded mismatch between action and equation does not exist, the reality of the action is not the criterion for the reality of the symbol (the criterion is the parity lemma), and the parent's two ambiguities — the sign of the charge and the ordering of the two factors — are one operation.</p>
+<p><strong>Symbols:</strong> $\mathbb B$ the biquaternion algebra; $\Xi$ (written $\tilde\Xi$ in position space) the scalar field; $\tilde\nabla_\Phi\mapsto2\pi i\tilde\Upsilon_\Phi$ and $\Box_\Phi\mapsto-\langle\tilde\Upsilon_\Phi\rangle_{\natural}$ the momentum-space images, with $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$, $\nu_t^{\prime}=\frac{E_{\vec p}}{hc}$, $\vec\nu_\Phi=\frac{\vec p}{h}$, $E_{\vec p}$ the energy, $\vec p$ the momentum, $h$ the action quantum, $c$ the speed of light, $\langle\cdot\rangle_\natural$ the scalar part of the quaternion conjugate; $c_\imath=\frac{2\pi iϙ}{h}A_\imath$ the connection coefficient, so $c_t=-\frac{2\piϙa_t^{\prime}}{h}$ real and $c_\imath=i\frac{2\piϙ}{h}A_\imath$ imaginary in a spatial slot, with $ϙ$ the charge adjoined by the unit $ϙ$, $A_\imath$ the connection components, $a_t^{\prime}$ the temporal one; $\nu_m=\frac{mc}{h}$ the mass wave number, $m$ the mass; $\mathcal S(\omega,2\pi\vec\nu_\Phi)$ the symbol, $X$ the amplitude, $Q$ the mode quadratic form, $\mathcal Q$ the charge per mode, $\digamma_{\mathrm{tst}}$ a test function, $\omega$ the frequency, $\vec\kappa$ the transverse wave vector; $\tilde A_\Phi$ the connection, ${}^{*}$ the Hermitian conjugation, $\operatorname{Sc}$ the scalar part.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-actions-operator-is-the-squared-one-measured-not-assumed">1. The action's operator is the squared one — measured, not assumed</h3>
+<p>For the temporal slot with a constant $c_t$ the functional is $S_t=\int\lvert(\partial_{R_t}+c_t)\Xi\rvert^{2}$; its variation was computed twice, analytically as $(\partial_{R_t}+c_t)^{2}\Xi$ and by differencing the functional at $\Xi\pm h\digamma_{\mathrm{tst}}$ with $h=10^{-5}$ and a two-mode probe, and the linear term of the difference is $96.374889164$ against the analytic prediction $2\operatorname{Re}\langle(\partial_{R_t}+c_t)^{2}\Xi,\digamma_{\mathrm{tst}}\rangle=96.374889162$, a ratio of $1.000000000020$. On a plane wave with $2\pi\nu_t^{\prime}=3$ and $c_t=-0.31$ the functional's density is $10.956100$, the squared symbol is $10.956100$, and the paired symbol is $8.903900$; the two candidates differ by $2.0522$ and the action is on the squared side by the whole of it, exactly and not approximately. Hence $\frac{\delta S_c}{\delta\Xi^{*}}=-(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2})\Xi$, repeated to two parts in $10^{11}$; the parent's second display $(\partial_{R_t}-\frac{2\piϙa_t^{\prime}}{h})^{2}$ is the action's slot with $c_t=-\frac{2\piϙa_t^{\prime}}{h}$, so the parent's first display $\partial_{R_t}^{2}-(\frac{2\piϙa_t^{\prime}}{h})^{2}$ is a third object, the paired form, and the correction is an attribution, not an equation.</p>
+<h3 id="2-the-two-ambiguities-are-one">2. The two ambiguities are one</h3>
+<p>The paired form is the product of the two charge-conjugate first-order operators $(\partial_{R_t}-\bar c_t)$ and $(\partial_{R_t}+c_t)$, while the squared form is one factor with itself, and the corpus's own identity is $(\partial+c_t)^{2}-(\partial^{2}-c_t^{2})=2c_t(\partial+c_t)$ — first order in the derivative and in the potential. In momentum space the difference is one number per wave number: the identity's symbol is $2c_t(\sigma_t+c_t)$ with $\sigma_t=-2\pi\nu_t^{\prime}$, i.e. $2c_t(c_t-2\pi\nu_t^{\prime})=2.0522$. Flipping the charge translates the roots and leaves their separation: the squared shell is $(2\pi\nu_t^{\prime}-c_t)^{2}=\lvert\vec\kappa\rvert^{2}+4\pi^{2}\nu_m^{2}$, and at $2\pi\nu_m=0.7$ and $\lvert\vec\kappa\rvert=3$ its roots with $c_t=-0.31$ are $+2.770584$ and $-3.390584$ and with $c_t=+0.31$ are $+3.390584$ and $-2.770584$: the separation is $6.161169$ in both cases, the pair translates by $-2c_t=0.62$, and the symbol at a fixed wave number moves from $10.956100$ to $7.236100$. So the sign of the charge is the sign of the linear response, and exchanging the two factors is charging one of them oppositely: the two questions are one, and the ordering decides whether the cross term survives at all. The paired form's own functional is therefore the residual question: both operators are self-adjoint at constant coefficients, so both are the Euler–Lagrange operators of some real quadratic functional, which the article does not identify.</p>
+<h3 id="3-reality-of-the-action-is-weaker-than-reality-of-the-symbol">3. Reality of the action is weaker than reality of the symbol</h3>
+<p>A modulus squared is real for every complex coefficient, so the action cannot be the criterion for the reality of a symbol; that criterion is the parity lemma of the main article — the symbol is real in a slot exactly when the connection's coefficient has the reality of that slot's gradient symbol, which in the corpus's slots is the anti-Hermitian writing $\tilde A_\Phi^{*}=-\tilde A_\Phi$. The gap between the two conditions is one slot deep: for a real $A_t$, which is what a four-potential in ordinary coordinates suggests, $c_t$ is imaginary and the action is still real while the symbol is not; in a spatial slot $\bar c_\imath=-c_\imath$, the cross term vanishes identically, and the action, the squared form and the paired form agree. The three statements of the invariant agree — the parity lemma slot by slot, the anti-Hermiticity of $\tilde A_\Phi$ once, and the requirement that the operator's coefficients be real — but none of them chooses between the readings; what the invariant marks is the writing in which either can be real.</p>
+<h3 id="4-the-variation-is-algebraic-the-constraint-is-the-vanishing-symbol">4. The variation is algebraic; the constraint is the vanishing symbol</h3>
+<p>The mode form $Q$ is a quadratic form in the amplitude, so $\delta Q=\operatorname{Sc}[\delta X^{*}\mathcal S(\omega,2\pi\vec\nu_\Phi)X]$ with no integration by parts, no surface term and no boundary condition, and stationarity for every $\delta X^{*}$ forces $\mathcal S(\omega,2\pi\vec\nu_\Phi)X=0$. The zero of the symbol is the pole of the propagator; the coupled symbol is the free one with a translated argument, so its zero is the free zero moved by the connection; on shell the amplitude is a null vector and the mode action vanishes; and where the symbol has a degenerate zero the propagator has a double pole, the free case being exactly that. The legendre transform inverts and is two-valued, because the mode action is quadratic in the frequency; the two roots are not the same state twice, since the density per mode carries the sign of the derivative, and the transform does not choose between them. What the action constrains is the four-momentum: the symbol $\langle\tilde\Upsilon_{\mathrm{gco},\Phi}\rangle_\natural+4\pi^{2}\nu_m^{2}$, with $\tilde\Upsilon_{\mathrm{gco},\Phi}=\tilde\Upsilon_\Phi+c_\imath e_\imath$, is singular exactly on the mass shell translated by the connection's symbol; at $\nu_m=0$ that is the cone; and there is no Gauss law because the connection is a fixed background at a mode, no boundary condition because a mode has no boundary, and no constraint surface in field space because the variation is algebraic. What is lost must be said: the variation at a mode cannot see a boundary condition, a topological charge or a spatially varying coefficient.</p>
+<h3 id="5-the-charge-per-mode">5. The charge per mode</h3>
+<p>By Parseval the Noether charge becomes a sum over modes, and at one mode the summand is $\mathcal Q(\vec\nu_\Phi)=\frac{h}{2\pi}\operatorname{Sc}[X^{*}(\vec\nu_\Phi)X(\vec\nu_\Phi)]$, up to the normalisation the element article fixes. The energy is the symbol at zero frequency, $E=\mathcal S(0,2\pi\vec\nu_\Phi)$ — the Hamiltonian is the generator of the frequency — and the mass term shifts neither the charge nor the reality of the bilinear, entering the symbol and leaving the pairing alone. Not claimed: no arbitration between the readings, since the article is a clarification; nothing added to the physics, no new current and no equation the parent did not already solve; and no reach into the boundary term, the varying coefficient or the operator ordering, the first two needing position space and the third being invisible at a constant symbol.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>At constant coefficients the action is the modulus squared $\int\lvert(\partial_{R_t}+c_t)\Xi\rvert^{2}$, whose Euler–Lagrange operator is the squared one, confirmed by a finite difference at $h=10^{-5}$ to a ratio of $1.000000000020$ and by the densities $10.956100$ against $8.903900$.</li>
+<li>The parent's mismatch therefore does not exist, its first display $\partial_{R_t}^{2}-(\frac{2\piϙa_t^{\prime}}{h})^{2}$ being the paired form, a third object.</li>
+<li>The paired form is the product of the two charge-conjugate factors, so flipping the charge and reordering the factors are one operation, recorded in the cross term $2c_t(c_t-2\pi\nu_t^{\prime})=2.0522$.</li>
+<li>The criterion that survives is the reality of the symbol, given by the parity lemma and the anti-Hermitian writing $\tilde A_\Phi^{*}=-\tilde A_\Phi$, not the reality of the action, which holds for every connection.</li>
+<li>The mode variation is algebraic, its constraint is the vanishing symbol, and the charge per mode is $\frac{h}{2\pi}\operatorname{Sc}[X^{*}X]$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In momentum space the coupled scalar action is a modulus squared whose operator is the squared covariant d'Alembertian, which removes the parent's apparent mismatch and reduces its two ambiguities to the single cross term $2c_t(\partial_{R_t}+c_t)$, with the reality of the symbol — not of the action — left as the only criterion.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full symbol computations, the legendre transform's details, the selection-rule discussion, the open questions, the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the measured operator identification with its numbers; the cross-term identity and the charge-flip numbers; the reality criterion and the one-slot gap; the algebraic variation, zero/pole and constraint; and the charge per mode with the not-claimed list.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

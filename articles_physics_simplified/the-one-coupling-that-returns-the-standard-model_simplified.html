@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The coupling that returns the Standard Model is one equation, the matching of hypercharge to the two abelian factors above it —">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-coupling-that-returns-the-standard-model-one-equation-one-scale-one-content-statement-simplified"><strong>The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-coupling-that-returns-the-standard-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The coupling that returns the Standard Model is one equation, the matching of hypercharge to the two abelian factors above it —</p>
+<p>$$
+\frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2}\quad\text{at }M_{\mathrm{VR}}
+$$</p>
+<p>— and it is enough to recover the Standard Model's three measured couplings, because the arithmetic is on the group's own normalisations rather than a hope.</p>
+<p>Three declarations, and they are listed together because two of them alone prove nothing: the equation; a scale $M_{\mathrm{VR}}$ at which the equation is imposed; and a content statement — below $M_{\mathrm{VR}}$ the matter is exactly the Standard Model's, three generations with one doublet. An equation without a scale is not a statement, and a scale without content is not a prediction.</p>
+<p>What "returns the Standard Model" means, separated from two things it does not mean: it is a recovery and not a derivation — given the group above, the measured numbers below are mutually consistent at one scale through one relation, and it does not say why the numbers have the values they have; and it fixes no number by itself, since the equation has two unknowns $g_R$ and $g_{B-L}$ against one measured $g_Y$ and needs a further relation, the normalisation $g_{B-L}^2=\tfrac38g_4^2$ (a trace identity, $\operatorname{tr}(T^{15})^2=\tfrac12$, not a dynamical statement), to close. Its one output is $g_R$, and that output is a function of the scale rather than a number the theory fixes, so it must not be quoted as though it were a prediction.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-arithmetic-which-is-exact">1. The arithmetic, which is exact</h3>
+<p>At the threshold the $\mathrm{SU}(4)$ coupling is one and the $B-L$ field is the fifteenth Cartan: $g_3=g_4$ and $g_{B-L}^2=\tfrac38g_4^2$. Hypercharge is the combination $Y=T_{3R}+\tfrac12(B-L)$, so its field is a mixture and its coupling the harmonic sum, with the coefficient $\tfrac12$ squared:</p>
+<p>$$
+\frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2}.
+$$</p>
+<p>Composed with $g_R=g_4$:</p>
+<p>$$
+\frac{1}{g_Y^2}=\frac{1}{g_4^2}+\frac{1}{4\cdot\tfrac38g_4^2}=\frac{1}{g_4^2}+\frac{2}{3g_4^2}=\frac{5}{3g_4^2}\ \Longrightarrow\ g_Y^2=\tfrac35g_4^2 .
+$$</p>
+<p>The three denominators are $1$, $1$ and $\tfrac23$, and their sum $\tfrac83$ is why the answer is $\tfrac38$ — every appearance of $\tfrac38$ in this subject traces back to that addition. The photon's coupling is the same sum with $g_L$ in place of $g_R$:</p>
+<p>$$
+\frac{1}{e^2}=\frac{1}{g_L^2}+\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2}=\frac{1}{g_4^2}\left(1+1+\frac23\right)=\frac{8}{3g_4^2}\ \Longrightarrow\ e^2=\tfrac38g_4^2,\qquad \sin^2\theta_W(M_U)=\frac{e^2}{g_L^2}=\frac38 .
+$$</p>
+<p>The same sum from generators: writing $Y=q\,T^{15}+t\,T_{3R}$ and reading the coefficients off the charges gives the identical sum,</p>
+<p>$$
+\frac{1}{g_Y^2}=\frac{q^2}{g_4^2}+\frac{1}{g_R^2}=\frac{2/3}{g_4^2}+\frac{1}{g_4^2}=\frac{5}{3g_4^2},
+$$</p>
+<p>and it must, since the first route uses the normalisation of a generator and the second its expansion, and a framework in which they disagreed would have a wrong normalisation somewhere. The number $\tfrac38$ is not a measurement and not a guess: it is the trace normalisation of one Cartan generator, added to one.</p>
+<h3 id="2-the-one-scale-and-what-it-confirms">2. The one scale, and what it confirms</h3>
+<p>The scale is free: the equation is imposed at a scale, and that single sentence is the limitation of the recovery. It is bounded below and unbounded above: $K_L\to\mu e$ limits the leptoquark mass, and the leptoquark mass is set by the same vacuum that sets $M_X$,</p>
+<p>$$
+M_X^2=16\,g_4^2\,v_C^2,
+$$</p>
+<p>one mass and one vacuum and no second ratio to fix, with no intermediate particle entering the translation of the bound.</p>
+<p>The output moves. Solving the matching equation at a chosen pair of scales gives</p>
+<p>$$
+\frac{1}{g_R^2}=\frac{1}{g_Y^2(M_{\mathrm{VR}})}-\frac{1}{4g_{B-L}^2(M_{\mathrm{VR}})},
+$$</p>
+<p>and the solution exists only while the bracket is positive. Two consequences: $g_R$ comes out below $g_L$, between $0.62$ and $0.73$ of it over the admissible region, so the fourth line's right-handed sector is weaker than its left-handed one at the threshold; and the ratio $M_X/M_{W_R}=8g_4/g_R$ — $8$ at equal couplings and rising with $g_4/g_R$ — lies between $12$ and $18$, so a leptoquark floor of $3.2\times10^{-5}$ J corresponds to a $W_R$ floor of $1.8$ to $2.6\times10^{-6}$ J, an order of magnitude weaker, which is the sense in which the $W_R$ is the lighter of the two.</p>
+<p>What it confirms is nothing: the relation reproduces $\alpha_{\mathrm{em}}$, $\alpha_s$ and $\sin^2\theta_W$ at $M_Z$ exactly and for any admissible pair of scales, because each is built from those three numbers at $M_Z$ and run up — $\alpha^{-1}(M_Z)=127.95$ and $\sin^2\theta_W=0.23122$ among them — and the relation is imposed on top of them. A statement that reproduces its own inputs is a consistency condition, and a consistency condition confirms nothing.</p>
+<h3 id="3-the-one-number-a-coupling-produces">3. The one number a coupling produces</h3>
+<p>Above the $W_R$ floor the model's single contact with data is $K_L\to\mu e$: the operator is $g_4^2/(2M_X^2)$ times $U_{de}U_{s\imath}^{*}$ times a hadronic matrix element, the rate scales as $M_X^{-4}$, and the coupling is fixed by $g_3=g_4$ at $M_{\mathrm{VR}}$:</p>
+<p>$$
+g_4^2=4\pi\alpha_s(M_X),\qquad \Gamma(K_L\to\mu e)=\frac{g_4^4\,\lvert U_{de}U_{s\imath}\rvert^2 f_K^2 m_\mu^2 m_K}{128\pi\,M_X^4}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$M_X$</th>
+<th>$g_4^2$</th>
+<th>$\mathcal{B}(K_L\to\mu e)$</th>
+<th>against $4.7\times10^{-12}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$3.2\times10^{-5}$ J</td>
+<td>$0.736$</td>
+<td>$8.9\times10^{-12}$</td>
+<td>excluded</td>
+</tr>
+<tr>
+<td>$3.73\times10^{-5}$ J</td>
+<td>$0.730$</td>
+<td>$4.7\times10^{-12}$</td>
+<td>at the limit</td>
+</tr>
+<tr>
+<td>$4.81\times10^{-5}$ J</td>
+<td>$0.718$</td>
+<td>$1.7\times10^{-12}$</td>
+<td>allowed, margin $2.8$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table takes $|U_{de}U_{s\imath}|=1$, the largest value; a smaller entry multiplies every rate by its fourth power and lowers the bound by its square root, and the identity branch gives zero at every mass. The bound is $M_X\gtrsim3.69\times10^{-5}$ J for that largest value and under that assumption, and it is a band of a factor of two rather than an order of magnitude, because the rate carries the fourth power of the mass. This is the only number in the model that a search can contradict, and it is a coupling's number: the rate is proportional to $g_4^4$, and the bound follows only once $g_4$ is replaced by a measured $\alpha_s$.</p>
+<h3 id="4-the-boundary-condition-and-why-it-fails">4. The boundary condition, and why it fails</h3>
+<p>The equal-coupling case is $g_4=g_L=g_R$ at one scale, and it is the only case in which $\tfrac38$ is a prediction rather than a condition: written as a boundary condition it is one sentence, and written as a check it is two numbers.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>the scale where it holds</th>
+<th>what is wrong there</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sin^2\theta_W=\tfrac38$</td>
+<td>$1.63\times10^{3}$ J</td>
+<td>$\alpha_3^{-1}=36.8$ against $\alpha_L^{-1}=42.4$, $13\%$ short</td>
+</tr>
+<tr>
+<td>$g_4=g_L$</td>
+<td>$1.57\times10^{7}$ J</td>
+<td>$\sin^2\theta_W=0.4365$ against $\tfrac38$, $16\%$ high</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two scales are four decades apart and no single scale is both: one boundary value cannot satisfy two conditions that hold at different energies. Why: the condition ties a coupling that runs at $c_4=\tfrac{32}{3}$ to one that runs at $c_2=\tfrac{19}{6}$, and their difference accumulates — the failure is not a mistake in the arithmetic but the statement that the equality is not preserved by the matter content between the thresholds. What the failure does not touch: it destroys the prediction $\tfrac38$ and not the group, the sixteen, the charges, the anomalies, the boson count or the leptoquark content, which are algebraic and depend on no coupling value.</p>
+<h3 id="5-the-extra-scale-variant-and-why-it-does-not-rescue-it">5. The extra-scale variant, and why it does not rescue it</h3>
+<p>The proposal: impose $g_4=g_L=g_R$ at $M_U&gt;M_{\mathrm{VR}}$ and change nothing below. Two conditions on two scales is a curve and not a point, so the variant is not empty; what it does not do is close the gap. The obstruction: above $M_{\mathrm{VR}}$ the content is parity-symmetric, so every $\mathrm{SU}(2)_L$ multiplet has an $\mathrm{SU}(2)_R$ partner of the same dimension,</p>
+<p>$$
+c_{2L}=c_{2R}\ \Longrightarrow\ \frac{1}{\alpha_L(M_U)}-\frac{1}{\alpha_R(M_U)}=\frac{1}{\alpha_L(M_{\mathrm{VR}})}-\frac{1}{\alpha_R(M_{\mathrm{VR}})},
+$$</p>
+<p>and equal coefficients transport the gap unchanged, so $g_L(M_U)=g_R(M_U)\iff g_L(M_{\mathrm{VR}})=g_R(M_{\mathrm{VR}})$. In words: the extra scale moves the meeting of $g_4$ with $g_L$, because $c_4\ne c_2$, and does nothing to the meeting of $g_R$ with $g_L$, because parity makes their running identical — the extra running fixes exactly the half that was not the problem.</p>
+<p>Closing the gap would take parity breaking above $M_{\mathrm{VR}}$, and the gap is $44.6$ in inverse-coupling units against $27$ e-folds to the strong-group meeting:</p>
+<p>$$
+\Delta c_2\simeq2\pi\frac{44.6}{27}\simeq10 .
+$$</p>
+<p>A single Weyl doublet moves $c_2$ by $\tfrac13$, so this asks for about thirty more left doublets than right doublets — not a threshold correction but a different theory.</p>
+<h3 id="6-the-yukawa-sector-the-same-question">6. The Yukawa sector: the same question</h3>
+<p>Two relations with a scale attached, $m_d=m_e$ and $m_u=m_{\jmath}$ at $M_U$, and neither survives as a statement about this model's couplings: they are the one-bidoublet boundary conditions, the first falsified by data and the second falsified by data by seven orders of magnitude.</p>
+<p>What survives is counting: one bidoublet carries one Yukawa matrix and applies it to both the down-type quarks and the charged leptons,</p>
+<p>$$
+\mathcal{L}_Y=\digamma_{\mathrm{yuk}}\,\bar{\tilde\Xi}_LH\,\tilde\Xi_R+\text{h.c.}\quad\Longrightarrow\quad M_d\propto M_e,
+$$</p>
+<p>which is a statement about the number of matrices and not about any value — one matrix serving two sectors forces the two mass matrices to be proportional, and proportional matrices have proportional spectra, a scale-free fact that holds at every scale, in every scheme, with any normalisation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>ratio</th>
+<th>measured</th>
+<th>against a common proportionality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$m_d/m_e$</td>
+<td>$9.1$</td>
+<td>fails by a factor $9$</td>
+</tr>
+<tr>
+<td>$m_s/m_\mu$</td>
+<td>$0.88$</td>
+<td>holds to $12\%$</td>
+</tr>
+<tr>
+<td>$m_b/m_\tau$</td>
+<td>$2.35$ at $m_b$</td>
+<td>converges to unity once the running from $M_U$ to $m_b$ is included</td>
+</tr>
+<tr>
+<td>$m_u/m_{\jmath}$</td>
+<td>about $4\times10^{7}$</td>
+<td>fails outright</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last column is where the scale enters, and twice: in the ratio "at $m_b$" and in the phrase "once the running is included". What the counting leaves standing is independent of all these numbers: one bidoublet gives one matrix for two sectors, the data do not show proportional spectra, therefore the sector needs a second matrix — a second bidoublet $(\mathbf{1},\mathbf{2},\mathbf{2})$, or the singlet component of a $(\mathbf{15},\mathbf{2},\mathbf{2})$, and what the arithmetic adds is the size of the miss, not its existence. The scalar potential's quartic is a coupling with a value at a scale and a running like any other, and it belongs in the same place.</p>
+<h2 id="what-the-relation-does-and-does-not-fix">What the Relation Does and Does Not Fix</h2>
+<ul>
+<li>What it is: a single relation, derived twice, tying the hypercharge coupling at $M_{\mathrm{VR}}$ to the $\mathrm{SU}(4)$ coupling at the same scale; a scale at which it is imposed; a content statement below that scale; and a statement of what it does not fix.</li>
+<li>It is not a unification: the three couplings are not required to be equal anywhere, and the model's own position is that they are not.</li>
+<li>It is not a prediction of $\alpha_{\mathrm{em}}$, $\alpha_s$ or $\sin^2\theta_W$: those are measured at $M_Z$ and the relation is imposed on top of them.</li>
+<li>It is not a claim that the model is confirmed by the agreement it manufactures.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One equation, $1/g_Y^2=1/g_R^2+1/(4g_{B-L}^2)$ at $M_{\mathrm{VR}}$, plus a scale and a content statement, is the whole recovery of the Standard Model.</li>
+<li>With $g_3=g_4$ and $g_{B-L}^2=\tfrac38g_4^2$ the sum gives $g_Y^2=\tfrac35g_4^2$, $e^2=\tfrac38g_4^2$ and $\sin^2\theta_W=\tfrac38$, the $\tfrac38$ being a trace normalisation added to one.</li>
+<li>The output is $g_R$ alone, between $0.62$ and $0.73$ of $g_L$, and it moves with the free scale $M_{\mathrm{VR}}$, so it is not a prediction.</li>
+<li>The equal-coupling boundary condition fails: $\tfrac38$ holds at $1.63\times10^{3}$ J with $\alpha_3^{-1}$ $13\%$ short and $g_4=g_L$ at $1.57\times10^{7}$ J with $\sin^2\theta_W$ $16\%$ high, and an extra scale cannot fix it because parity transports the gap unchanged.</li>
+<li>The one contact with data is $K_L\to\mu e$, giving $M_X\gtrsim3.69\times10^{-5}$ J at $|U_{de}U_{s\imath}|=1$, while the one-bidoublet Yukawa sector is falsified by $m_d/m_e=9.1$ and $m_u/m_{\jmath}\approx4\times10^{7}$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One matching equation at one free scale recovers the three measured couplings as a consistency condition rather than a prediction, leaves $g_R$ between $0.62$ and $0.73$ of $g_L$, and yields the model's single searchable number, $M_X\gtrsim3.69\times10^{-5}$ J.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the derivation of the $K_L\to\mu e$ channel's quantum numbers, tree-level character and the $K_S$ comparison; and the algebra of the second-bidoublet repair beyond its statement.</li>
+</ul>
+<p>Kept: the boxed matching equation; the three declarations; the recovery-not-derivation and fixes-no-number points with $g_{B-L}^2=\tfrac38g_4^2$ and $\operatorname{tr}(T^{15})^2=\tfrac12$; the single output $g_R$; all three arithmetic steps with the $1+\tfrac23=\tfrac53$ and $1+1+\tfrac23=\tfrac83$ sums, $g_Y^2=\tfrac35g_4^2$, $e^2=\tfrac38g_4^2$, $\sin^2\theta_W=\tfrac38$; the generator-route expansion with $q=2/3$; the free scale and $M_X^2=16g_4^2v_C^2$; the $g_R$ bracket $0.62$–$0.73$; $M_X/M_{W_R}$ between $12$ and $18$ with the $3.2\times10^{-5}$ J and $1.8$–$2.6\times10^{-6}$ J floors; the consistency-condition verdict with $127.95$ and $0.23122$; the rate formulas with $4\pi\alpha_s(M_X)$ and the $M_X^{-4}$ scaling; the three-row table with $0.736$, $0.730$, $0.718$ and the three branching ratios; $|U_{de}U_{s\imath}|=1$, the factor-of-two band and $3.69\times10^{-5}$ J; the failure table with $1.63\times10^{3}$ J, $36.8$ against $42.4$, $13\%$, $1.57\times10^{7}$ J, $0.4365$, $16\%$; $c_4=\tfrac{32}{3}$ and $c_2=\tfrac{19}{6}$; the parity obstruction with the transported gap and the equivalence; $44.6$, $27$, $\Delta c_2\simeq10$ and about thirty doublets; both Yukawa relations with seven orders of magnitude; $M_d\propto M_e$; the four ratios $9.1$, $0.88$ to $12\%$, $2.35$, $4\times10^{7}$; the two scalar repairs; and the four "what it is not" items.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

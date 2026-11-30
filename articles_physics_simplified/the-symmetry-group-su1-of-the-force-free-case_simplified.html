@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Symmetry Group SU(1) of the Force-Free Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The force group of the force-free category is the trivial group — one element, no generator, — and its triviality is not a defect but a place on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-symmetry-group-su1-of-the-force-free-case-simplified"><strong>The Symmetry Group SU(1) of the Force-Free Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-symmetry-group-su1-of-the-force-free-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The force group of the force-free category is the trivial group $\mathrm{Sym}=\mathrm{SU}(1)=\{e\}=\{\mathbf{1}\}$ — one element, no generator, $\dim\mathfrak{su}(1)=1^2-1=0$ — and its triviality is not a defect but a place on the nested ladder $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$.</p>
+<p><strong>Symbols:</strong> $\tilde\nabla_\Phi$ the biquaternionic gradient; $\tilde A_\Phi=\sum_a\tilde A_{\Phi,a}T_a$ the connection with $T_a$ a Lie-algebra basis; $\kappa$ the coupling; $\mathfrak{g}$ a Lie algebra and $\dim\mathfrak{g}$ its dimension; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $e_t$ the scalar basis unit; $\mathrm{Stab}$ a stabiliser subgroup.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-force-group-indexes-what-a-category-gauges">1. A force group indexes what a category gauges</h3>
+<p>Throughout the series a category's force group is the internal group whose generators the category gauges — the group of the connection its covariant derivative carries, $\tilde\nabla_\Phi\mapsto\tilde\nabla_\Phi+i\kappa\tilde A_\Phi$ — and the category's count is the number of those generators, $\dim\mathfrak{g}$.</p>
+<p>This is the definition the neighbouring categories use, and the only one that puts them on a common scale: the primordial force is fifteen generators because its connection has fifteen components, the strong force eight because its connection has eight. A force, in this series, is a gauged generator.</p>
+<h3 id="2-the-free-layer-gauges-nothing-so-its-group-is-trivial">2. The free layer gauges nothing, so its group is trivial</h3>
+<p>The block defines the category by setting every internal coupling to zero, so $\kappa=0$ throughout; at $\kappa=0$ the covariant derivative is the plain gradient, and a connection that appears nowhere in the equations cannot be said to be gauged. Therefore the count is zero.</p>
+<p>A group with no generator is the one-element group: a connected Lie group is generated by the exponentials of its algebra, so $\dim\mathfrak{g}=0$ gives $\mathfrak{g}=0$ and the group is a single point — $\mathrm{SU}(1)$ is the group of $1\times1$ unitary matrices of determinant one, which is $\{1\}$.</p>
+<h3 id="3-the-ladder-and-where-the-rung-sits">3. The ladder, and where the rung sits</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rung</th>
+<th>Category</th>
+<th>Group</th>
+<th>Generators</th>
+<th>$\dim=n^2-1$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>primordial force</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>$15$</td>
+<td>$16-1$</td>
+</tr>
+<tr>
+<td>3</td>
+<td>strong force</td>
+<td>$\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$</td>
+<td>$8$</td>
+<td>$9-1$</td>
+</tr>
+<tr>
+<td>2</td>
+<td>weak factors</td>
+<td>$\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$</td>
+<td>$3+1$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>1</td>
+<td>force-free</td>
+<td>$\mathrm{SU}(1)=\{e\}$</td>
+<td>$0$</td>
+<td>$1-1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The nesting is containment, not analogy: $\mathrm{SU}(n)\subset\mathrm{SU}(n+1)$ as the maps fixing the last basis vector, and the corpus states the strong group as the stabiliser of a line inside the primordial one. The increments are the rungs: between consecutive rungs the count grows by $2n-1$ — three from $\mathrm{SU}(1)$ to $\mathrm{SU}(2)$, five to $\mathrm{SU}(3)$, seven to $\mathrm{SU}(4)$, and $3+5+7=15$.</p>
+<p>$\mathrm{SU}(1)$ is the unique minimal element of the chain and is reached from $\mathrm{SU}(2)$ by the same containment that reaches $\mathrm{SU}(2)$ from $\mathrm{SU}(3)$: a subgroup of $\mathrm{SU}(1)$ is $\mathrm{SU}(1)$ itself, so the free layer is the bottom rung and not a rung beside the ladder. Continuity is the requirement and it is met exactly — a group "out of nowhere" would sit off the chain or at a position inconsistent with the category's generator count, and $\mathrm{SU}(1)$ does neither.</p>
+<h3 id="4-the-norms-unit-group-is-the-arena-not-the-rung">4. The norm's unit group is the arena, not the rung</h3>
+<p>$\mathrm{U}(1)\cdot SL(2,\mathbb{C})=\{\tilde Q:|\langle\tilde Q\rangle_{\natural}|=1\}$ preserves the biquaternion norm, but the norm is a property of the algebra alone — $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\det\mathsf{M}_2(\tilde Q)$ depends on no coupling, no connection and no category — so the isometry group of the norm is rung-independent.</p>
+<p>An answer of the form "the free layer's group is $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$" assigns to one rung a group shared by all rungs, leaving the free rung distinguished by nothing and the series' four categories told apart by nothing. The correction does not delete that group, it relocates it: it is the arena — the kinematic and norm-preserving structure every category carries — whose kinematic factor is the Lorentz group $SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$.</p>
+<h3 id="5-what-the-trivial-rung-still-asserts">5. What the trivial rung still asserts</h3>
+<p>De-gauging has this category as its fixed point: setting the coupling to zero in any category lands on $\mathrm{SU}(1)$, independent of the starting point, because at $\kappa=0$ the connection decouples and the covariant derivative becomes the plain gradient everywhere.</p>
+<p>So the free layer is the series' zero, not its exception — the common limit of the other three, and the rung whose count $0$ makes $3$, $8$ and $15$ counts rather than labels. "Trivial" does not mean empty of structure: the four free equations exist, the norm exists, the mass shell exists, and the arena's group acts on all of them; it means the category gauges no generator.</p>
+<p>What the category does not supply, stated as boundaries: a generator to gauge (the absence is the answer, not a gap); a value (no mass, no coupling, no constant is fixed — the count is a dimension, not a number); the upper rungs (their generators belong to the articles that own them); and a different arena (the arena is the same at every rung).</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A force group is the internal group whose generators a category gauges, and its count is the dimension of that group's algebra.</li>
+<li>The free layer sets every coupling to zero, so its connection is absent, its count is zero, and its group is $\mathrm{SU}(1)=\{e\}$ with $\dim\mathfrak{su}(1)=1^2-1=0$.</li>
+<li>That places it at the bottom of the nested ladder $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$, whose increments $3+5+7=15$ are measured from it.</li>
+<li>The norm-preserving group $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$ cannot be the rung because it is the same at every rung; it is the arena, and relocating it removes the discontinuity the first drafts produced.</li>
+<li>The trivial rung is the fixed point of de-gauging and the series' zero, asserting no generator, no value, no upper rungs and no new arena.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The force-free category gauges no generator, so its force group is $\mathrm{SU}(1)=\{e\}$ with zero generators — the bottom rung of the $\mathrm{SU}(n)$ ladder, whose count of zero is what makes the counts above it counts, and whose norm-preserving structure is the shared arena rather than a group of its own.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's account of the category's contents, the first-draft correction narrative in full, the algebraic verification of the corollary, the remark on why the arena is not seven-dimensional in the equations, the detailed proofs of the containment and fixed-point propositions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the definition of the force group with the covariant derivative and the count; the vanishing coupling and the trivial-group corollary; the ladder table; the containment and increment arithmetic; the minimal-element and continuity arguments; the norm's rung-independence and the discontinuity it produced; the arena relocation with the Lorentz group; the de-gauging fixed point; the "zero not exception" corollary; the "trivial does not mean empty" clarification; and the four stated boundaries.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The classical scalar keeps the full equation-of-state interval because that interval is a ratio and ratios carry no, while losing the zero-point…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum-simplified"><strong>The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The classical scalar keeps the full equation-of-state interval $w\in[-1,+1]$ because that interval is a ratio and ratios carry no $h$, while losing the zero-point sum entirely — so its vacuum energy is exactly zero and its entropy density $\sigma$ is undefined.</p>
+<p><strong>Symbols:</strong> $\xi_{\mathrm{scl}}$ the real classical scalar (the literature's $\varphi$); $\varepsilon=\frac12\dot\xi_{\mathrm{scl}}^{2}+V$ the energy density, $p=\frac12\dot\xi_{\mathrm{scl}}^{2}-V$ the pressure, $V$ the potential; $w=p/\varepsilon$; $h$ the quantum of action; $E_{\mathrm{zp}}$ the zero-point energy; $Q_{\mathrm{qnt}}$ the quantum potential; $\Lambda$ a vacuum constant; $\sigma$ the entropy density.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-interval-survives-the-limit">1. The interval survives the limit</h3>
+<p>$\varepsilon=\frac12\dot\xi_{\mathrm{scl}}^{2}+V$, $p=\frac12\dot\xi_{\mathrm{scl}}^{2}-V$, and $w=\frac{\frac12\dot\xi_{\mathrm{scl}}^{2}-V}{\frac12\dot\xi_{\mathrm{scl}}^{2}+V}\in[-1,1]$ — one display, unchanged from the quantised band. The interval is a ratio and ratios do not carry $h$, so the non-quantum limit leaves it exactly where it was: the band's equation of state is the most robust object in the block, the same at $h\ne0$ and $h=0$, and not dependent on which of the two the reader has in mind. What the limit removes is the gradient's quantum part: the classical stress still has the $-\frac16(\partial\xi_{\mathrm{scl}})^{2}$ term, but there is no $Q_{\mathrm{qnt}}$ — the anisotropy is the field's and not the density's second derivative's.</p>
+<h3 id="2-no-zero-point-sum">2. No zero-point sum</h3>
+<p>The arithmetic is one line: $E_{\mathrm{zp}}=\sum_{\mathrm{modes}}\frac{h}{4\pi}\omega\to0$ as $h\to0$, because every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum or leave it open; this one cannot have one, which makes it the only band where the cosmological constant problem does not appear — as an artefact of the limit, not as a solution. The corollary: the classical band's $w=-1$ configuration has $p=-\varepsilon$ with $\varepsilon=V$ and not $\varepsilon=\Lambda$ — a potential's energy and a vacuum's are the same equation of state with different origins, and the band separates them by having no constant term at all.</p>
+<h3 id="3-two-solutions">3. Two solutions</h3>
+<p>A field at rest: $w=-1$, $\varepsilon=V(\xi_{\mathrm{scl}})$, $p=-V$ — a potential-dominated configuration, indistinguishable in equation of state from a cosmological constant and distinguishable in origin. A fast roll: $w\to+1$, the stiff end, reached by a classical field with no quantum potential to spoil it. These two are why the band is used.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim to solve the cosmological constant problem: the zero vacuum energy is a property of the limit and not a solution to anything. It does not claim a vacuum energy from a constant: the $w=-1$ case has $\varepsilon=V$, a potential's energy. It does not define an entropy density: $\sigma$ is undefined. It does not claim the quantum potential's anisotropy survives, and it does not claim pair creation. The scope is the classical Klein–Gordon field: one component, no $h$, no pair creation, $w\in[-1,1]$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The equation of state keeps the interval $w\in[-1,+1]$, because the interval is a ratio and carries no $h$.</li>
+<li>The limit removes the gradient's quantum part, leaving the $-\frac16(\partial\xi_{\mathrm{scl}})^{2}$ term and no $Q_{\mathrm{qnt}}$.</li>
+<li>Every mode's zero-point energy is proportional to $h$, so the classical vacuum energy is exactly zero without subtraction.</li>
+<li>The $w=-1$ solution has $\varepsilon=V$ rather than a constant, so a potential's energy differs from a vacuum's in origin.</li>
+<li>The two solutions are the field at rest and the fast roll, and the entropy density is undefined.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The classical scalar keeps the quantised band's full equation-of-state interval because the interval carries no $h$, and loses the zero-point sum entirely, so its vacuum energy is zero by construction rather than by cancellation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The position statement among the three thermal articles; the notation table and further reading; the checks list, absorbed above.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the interval and its $h$-independence; the removed quantum part; the zero-point arithmetic and the cosmological-constant corollary; both solutions; the scope and every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

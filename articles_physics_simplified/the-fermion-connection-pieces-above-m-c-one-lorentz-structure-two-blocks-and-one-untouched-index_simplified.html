@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$: One Lorentz Structure, Two Blocks and One Untouched Index (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Row produces one interaction —, with one gamma structure, fifteen generators, two representation blocks and the copy index inert — its strength…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fermionconnection-pieces-above-math0-one-lorentz-structure-two-blocks-and-one-untouched-index-simplified"><strong>The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$: One Lorentz Structure, Two Blocks and One Untouched Index (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Row $2$ produces one interaction — $\bar\xi A\xi$, with one gamma structure, fifteen generators, two representation blocks and the copy index inert — its strength being $g_4$, row $1$'s constant and not a second coupling.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-blocks-and-the-same-coupling-in-both">1. Two blocks, and the same coupling in both</h3>
+<p>$$
+D_{\imath}\xi_i=\partial_{\imath}\xi_i-ig_4\sum_a\sum_jA_{a,\imath}(t_a)_{ij}\xi_j,\qquad D_{\imath}\bar\xi_i=\partial_{\imath}\bar\xi_i+ig_4\sum_aA_{a,\imath}\sum_j\bar\xi_j(t_a)_{ji},
+$$</p>
+<p>one carrying the index up and the other down, which is the whole of the sign difference; for $\xi\in\bar{\mathbf4}$ the generator matrices are $-t_a^{T}$, the conjugate representation's matrices, and the count of them is the same fifteen. The same $g_4$ in both blocks is the statement that this is one force: a theory with different couplings for $\mathbf4$ and $\bar{\mathbf4}$ would not be a gauge theory of the connection it writes, and the identity of the coupling across representations is what makes the sector a sector.</p>
+<h3 id="2-one-lorentz-structure-at-dimension-four">2. One Lorentz structure at dimension four</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>candidate</th>
+<th>verdict</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\gamma_{\imath}$</td>
+<td>admitted</td>
+<td>vector, dimension four</td>
+</tr>
+<tr>
+<td>$\sigma_{\imath\jmath}=\tfrac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$</td>
+<td>excluded</td>
+<td>the Pauli term is dimension five</td>
+</tr>
+<tr>
+<td>$\gamma_{\imath}\gamma_5$</td>
+<td>excluded</td>
+<td>parity-odd and equivalent to the vector up to a total derivative, or axial with no partner</td>
+</tr>
+<tr>
+<td>$\mathbb{1}$</td>
+<td>excluded</td>
+<td>a scalar density with a fermion bilinear and no derivative, dimension four but not a current</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the vertex is one shape and not four; the axial current is a member of the same $\gamma_{\imath}$ structure for a massless field, and it is not written separately because for a Weyl field the vector and axial combinations are the same bilinear.</p>
+<h3 id="3-one-hundred-and-twenty-eight-entries-per-block-and-the-copy-index-nowhere">3. One hundred and twenty-eight entries per block, and the copy index nowhere</h3>
+<p>Each block is a $4\times4$ matrix of gamma structures times a $4\times4$ matrix of generators, so entries per block $=4\times4\times4\times2=128$, counting the four gamma components, the four-by-four generator matrix and the two chiralities of the Weyl field — two blocks give a doubled structure, and the doubling is the representation's and not a second vertex. The vertex is $\bar\xi_f\gamma_{\imath}t_a\xi_f$, with $f$ summed and $\alpha$ nowhere: the copy index is a commutant, $[X\otimes\mathbb{1}_2,\mathbb{1}_4\otimes M]=0$, so no generator sees $\alpha$ and a rotation mixing the two copies commutes with every generator and is not gauged.</p>
+<h3 id="4-three-consequences-of-the-inert-copy-index">4. Three consequences of the inert copy index</h3>
+<p>First, the Yukawa matrix can live on $\alpha$ and nowhere else: it cannot carry a quartet index (invariance), cannot carry a momentum (locality), and can carry $\alpha$ because $\alpha$ is the one label the group does not touch — which is why the Yukawa block is a $2\times2$ matrix and not a $16\times16$ one. Second, flavour has no gauge quantum number above $M_{\mathrm{VR}}$: the two copies are degenerate in every gauge interaction, so the fermion–connection vertex is diagonal in $\alpha$ and the only place flavour appears is the Yukawa. Third, the copy basis is unobservable: a $\mathrm{U}(2)$ acting on $\alpha$ is a symmetry of the whole Lagrangian except the Yukawa, and it is what removes six of a Yukawa matrix's eight entries.</p>
+<h3 id="5-the-current-covariantly-conserved-ordinarily-not">5. The current: covariantly conserved, ordinarily not</h3>
+<p>$$
+j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_f\gamma_{\imath}t_a\xi_f,\qquad \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\ne0,\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0,
+$$</p>
+<p>so no conserved charge exists in this phase: a conserved current requires a global symmetry of the full Lagrangian, and the only global symmetry here is the copy $\mathrm{U}(2)$, which acts on $\alpha$ and not on the connection. This is the phase's sharpest difference from the Standard Model: there flavour currents are conserved at tree level and the charges are physical, while here the gauge current is covariantly conserved and its charge is not, because the connection itself carries the charge.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Row $2$ gives one vertex with one gamma structure, fifteen generators, two blocks and the same coupling $g_4$ in both.</li>
+<li>The two blocks differ only by a sign and a transpose, the conjugate representation using $-t_a^{T}$ with the same fifteen matrices.</li>
+<li>Dimension four admits only $\gamma_{\imath}$, the Pauli term carrying dimension five and the other candidates failing on parity or on being no current.</li>
+<li>Each block carries $4\times4\times4\times2=128$ entries, and the copy index appears nowhere, being a commutant of the gauge action.</li>
+<li>That inertness puts the Yukawa matrix on $\alpha$ as a $2\times2$ object, leaves flavour with no gauge quantum number, and makes the copy $\mathrm{U}(2)$ the unobservable basis — while the current is covariantly conserved and ordinarily not, so no conserved charge exists.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One vertex $\bar\xi A\xi$ with one gamma structure, two blocks and an untouched copy index, and a current whose covariant divergence vanishes while its ordinary divergence does not, so the phase has no conserved charge.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list of seven items, the summary, and the notation table and further reading.</li>
+</ul>
+<p>Kept: both covariant derivatives and the conjugate sign; the single-coupling remark; all four Lorentz candidates with reasons and the axial remark; the $128$ count; the commutator statement; all three consequences with the $2\times2$ Yukawa and the six removed entries; the current display; and the Standard Model contrast.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

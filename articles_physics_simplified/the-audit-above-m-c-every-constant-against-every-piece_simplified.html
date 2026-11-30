@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Audit Above $M_{\mathrm{VR}}$: Every Constant Against Every Piece (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Three independently derived lists describe one Lagrangian — eleven written structures, fifteen constants and seven vertex types — and checking them…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-audit-above-math0-every-constant-against-every-piece-simplified"><strong>The Audit Above $M_{\mathrm{VR}}$: Every Constant Against Every Piece (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-audit-above-m-c-every-constant-against-every-piece.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Three independently derived lists describe one Lagrangian — eleven written structures, fifteen constants and seven vertex types — and checking them against each other in both directions, every constant reaches a vertex and every vertex traces to a row, with nothing orphaned.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-lists-whose-agreement-is-evidence">1. The three lists, whose agreement is evidence</h3>
+<p>Eleven written and nineteen admitted structures come from the invariant ring, fifteen constants from the coefficients, and seven vertex types from the Feynman rules; the sizes agree by no formula — eleven rows give seven types because the four quartics are one type with four monomials, and fifteen constants give seven types because eight Yukawa numbers are one type — and each list is derived independently, which is what makes their agreement evidence rather than arithmetic.</p>
+<h3 id="2-constant-by-constant">2. Constant by constant</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>constant</th>
+<th>rows</th>
+<th>types</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_4$</td>
+<td>$1$, $2$, $3$</td>
+<td>$AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_s$</td>
+<td>$4$, $5$</td>
+<td>$\Xi\Xi$</td>
+</tr>
+<tr>
+<td>$\lambda_1$–$\lambda_4$</td>
+<td>$6$–$9$</td>
+<td>$\Xi\Xi\Xi\Xi$</td>
+</tr>
+<tr>
+<td>$y$, $y'$</td>
+<td>$10$, $11$</td>
+<td>$\bar\xi\xi\Xi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$g_4$ reaches five types because the covariant derivative sits in all three kinetic terms; the masses reach one, the two-point vertex, and not the four-point one, because a quadratic monomial has no fourth derivative — $\partial^4$ of $\mu_{\Xi}\operatorname{tr}\Xi^2$ vanishes identically; and the quartics and the Yukawa matrices reach one each, with no vertex shape separating them: the four-point scalar vertex carries the sum $\lambda_1\mathcal{O}_1+\dots+\lambda_4\mathcal{O}_4$ and only that sum.</p>
+<h3 id="3-vertex-by-vertex-and-the-audit-is-a-union">3. Vertex by vertex, and the audit is a union</h3>
+<p>$AAA$ and $\bar\xi A\xi$ and $A\Xi\Xi$ carry $g_4$, $AAAA$ and $AA\Xi\Xi$ carry $g_4^2$, $\Xi\Xi\Xi\Xi$ carries four constants from rows $6$–$9$ and $\bar\xi\xi\Xi$ eight from rows $10$ and $11$. Every type carries at least one constant, and these are constants and not realisations — $A\Xi\Xi$ has fifteen realisations and one constant, $AA\Xi\Xi$ a hundred and twenty pairs and one.</p>
+<p>$$
+\{g_4\}\cup\{\mu_{\Xi},\mu_s\}\cup\{\lambda_1,\dots,\lambda_4\}\cup\{y,y'\}=15,
+$$</p>
+<p>a union and not a sum: adding appearances would give twenty-one, and the answer is fifteen.</p>
+<h3 id="4-the-three-failures-two-of-which-are-not-failures">4. The three failures, two of which are not failures</h3>
+<p>A constant with no vertex: $\theta_4$ is this case and is the control — it is a parameter, it multiplies no row, and it correctly reaches nothing. A vertex with no row: none found, the nearest miss being the ghost vertex, which comes from $\zeta$'s gauge-fixing row and not from the eleven. A constant counted twice: the quietest, since $g_4$ is one parameter in three rows and five vertices.</p>
+<h3 id="5-what-the-audit-cannot-do">5. What the audit cannot do</h3>
+<p>It cannot check a value, so it says nothing about whether $\lambda_2$ is $0.3$ or $3$; it cannot check a sign; and it cannot check completeness, because it compares three descriptions of one Lagrangian and cannot see a structure nobody wrote.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Three lists of sizes eleven, fifteen and seven are derived independently, so their agreement is evidence.</li>
+<li>Constant by constant, $g_4$ reaches five types, the two masses one, the four quartics one and the two Yukawa matrices one.</li>
+<li>Vertex by vertex, every type carries at least one constant, and the counts are constants rather than realisations.</li>
+<li>The audit is a union giving fifteen, where a sum of appearances would give twenty-one.</li>
+<li>$\theta_4$ reaches nothing as a control, no vertex lacks a row, $g_4$ is the one constant appearing in several places, and the audit checks presence, row and power but not a value, a sign or completeness.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Eleven structures, fifteen constants and seven vertex types close in both directions, with $g_4$ one constant behind five types, many constants behind one shape, and $\theta_4$ the control that reaches nothing.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the summary, and the notation table and further reading; the three lists, both tables, the union, the three failures and the three limits are kept.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Jordan–Wigner Transformation in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A spin- chain and a chain of fermionic modes are one algebra read through two lists of generators, and the change between them is the map with the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-jordanwigner-transformation-in-biquaternionic-form-simplified"><strong>The Jordan–Wigner Transformation in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-jordan-wigner-transformation-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A spin-$\frac12$ chain and a chain of fermionic modes are one algebra read through two lists of generators, and the change between them is the map $\tilde C_j=(\prod_{k&lt;j}\tilde Z_\imath)\frac{2\pi\tilde S_{\Psi,+,j}}{h}$ with $\tilde Z_\imath=i\vec e_z$ the site parity: the one-site case is an identity of the algebra, while the string is the tensor product of the one-site parities and is therefore not in $\mathbb B$ for $N\ge2$ — the biquaternion content of the transformation.</p>
+<p><strong>Symbols:</strong> $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_k$ the spin of a site; $\tilde S_{\Psi,\pm}=\tilde S_{\Psi,x}\pm i\tilde S_{\Psi,y}$ the ladder elements; $\tilde Z_\imath=i\vec e_z$ the site parity, spin-down value $-1$ occupied; $\tilde Z_{&lt;j}=\prod_{k&lt;j}\tilde Z_\imath$ the string, $\tilde Z_{&lt;1}=e_t$; $\tilde C_j$ the mode and $\tilde C_j^{*}$ its star; $\tilde N_j=\tilde C_j^{*}\tilde C_j$ the site number; $J$ the XY coupling; $\bigotimes_j\mathbb B_j$ the chain algebra.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-one-site-case-is-an-identity-not-a-transformation">1. The one-site case is an identity, not a transformation</h3>
+<p>With $\tilde S_{\Psi,\pm}=\frac{h}{4\pi}(i\vec e_x\mp\vec e_y)$, the squares vanish because $(i\vec e_x\pm\vec e_y)^{2}=i^{2}\vec e_x^{2}\pm i(\vec e_x\vec e_y+\vec e_y\vec e_x)+\vec e_y^{2}=(-1)(-e_t)\pm0-e_t=0$, and the products are $\tilde S_{\Psi,+}\tilde S_{\Psi,-}=\frac{h^{2}}{8\pi^{2}}(e_t+i\vec e_z)$, $\tilde S_{\Psi,-}\tilde S_{\Psi,+}=\frac{h^{2}}{8\pi^{2}}(e_t-i\vec e_z)$. Hence $\tilde S_{\Psi,+}^{2}=0$, $\tilde S_{\Psi,-}^{2}=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{h^{2}}{4\pi^{2}}e_t$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\frac{h^{2}}{4\pi^{2}}\vec e_z$. The pair is fermionic, and the commutator is not central: the centre is $\mathbb C e_t$, while $i\vec e_z$ is a Hermitian element of $\mathbb B_\Psi$. The one-site mode is $\frac{2\pi\tilde S_{\Psi,+}}{h}$: this is the one-site Jordan–Wigner transformation, an identity inside $\mathbb B$ rather than a transformation.</p>
+<h3 id="2-the-many-site-map-its-anticommutators-and-the-inverse">2. The many-site map, its anticommutators, and the inverse</h3>
+<p>For $N$ sites define $\tilde C_j=\tilde Z_{&lt;j}\frac{2\pi\tilde S_{\Psi,+,j}}{h}$ and $\tilde C_j^{*}=\tilde Z_{&lt;j}\frac{2\pi\tilde S_{\Psi,-,j}}{h}$, the second the star of the first because $\tilde Z_\imath^{*}=\tilde Z_\imath$ and $\tilde S_{\Psi,+,j}^{*}=\tilde S_{\Psi,-,j}$, with $\tilde Z_{&lt;j}^{*}=\tilde Z_{&lt;j}$ and $\tilde Z_{&lt;j}^{2}=e_t$. Then $\{\tilde C_i,\tilde C_j\}=0$ and $\{\tilde C_i,\tilde C_j^{*}\}=\delta_{ij}e_t$, all three identities verified by exact computation on chains of up to four sites; the cancellation requires the sites be ordered, so the relative sign is carried by the string. The number and parity are one element read twice: $\tilde N_j=\tilde C_j^{*}\tilde C_j=\frac12(e_t-\tilde Z_j)$ and $\tilde Z_j=e_t-2\tilde N_j$, with the occupied value the spin-down value. The hopping identity $\tilde C_j^{*}\tilde C_{j+1}+\tilde C_{j+1}^{*}\tilde C_j=-\frac12((\vec e_x)_j(\vec e_x)_{j+1}+(\vec e_y)_j(\vec e_y)_{j+1})$ and the inverse $(i\vec e_x)_j=\tilde Z_{&lt;j}(\tilde C_j+\tilde C_j^{*})$, $(i\vec e_y)_j=-i\tilde Z_{&lt;j}(\tilde C_j-\tilde C_j^{*})$, $(i\vec e_z)_j=e_t-2\tilde N_j$ were verified bond by bond and site by site on the four-site chain. The asymmetry is visible: recovering a spin element requires the same string the mode carried.</p>
+<h3 id="3-the-string-is-a-product-of-one-site-parities">3. The string is a product of one-site parities</h3>
+<p>$\tilde Z_{&lt;j}=\prod_{k&lt;j}\tilde Z_\imath=\prod_{k&lt;j}(-1)^{n_\imath}$ with $(-1)^{n}=i\vec e_z=\frac{2\pi\,2\tilde S_{\Psi,z}}{h}$, so the string is the tensor product of one-site biquaternion parities, an element of $\bigotimes_{k=1}^{j-1}\mathbb B_\imath$. This explains both structural features at once: one site needs no string because the empty product is the identity, and the string is not in $\mathbb B$ for $N\ge2$ because it is a tensor product with at least one nontrivial factor, outside the diagonal copy of $\mathbb B$ — the algebra has no way to express a parity of one site inside another.</p>
+<h3 id="4-the-map-is-a-change-of-generators-graded-by-parity">4. The map is a change of generators, graded by parity</h3>
+<p>The $3N$ spin elements generate the chain algebra and so do the $2N$ modes, so the two lists generate one algebra of complex dimension $4^{N}$, and the change between them is the transformation. The whole-chain parity $\prod_j\tilde Z_j$ is one element, the same on both lists — the transformation does not transport it because there is nothing to transport — and elements are even or odd by commuting or anticommuting with it; each $\tilde Z_j$ is even, each mode odd. The transformation respects that parity but not locality; it is a choice of square root, since the modes are odd and their products span the elements commuting with the whole-chain parity — at $N=2$ an algebra of complex dimension $8$. The string is also a multiplicative one-cocycle of the site ordering: $\tilde Z_{&lt;j+1}=\tilde Z_{&lt;j}\tilde Z_j$ and $\tilde Z_{&lt;j}\tilde Z_{&lt;i}^{-1}=\prod_{i\le k&lt;j}\tilde Z_\imath$ for $i&lt;j$, so the relative string of two sites is the parity of the interval between them.</p>
+<h3 id="5-consequences-for-the-chain">5. Consequences for the chain</h3>
+<p>The hopping identity makes the XY Hamiltonian $H_{XY}=-J\sum_j((\vec e_x)_j(\vec e_x)_{j+1}+(\vec e_y)_j(\vec e_y)_{j+1})$ equal to $2J\sum_j(\tilde C_j^{*}\tilde C_{j+1}+\tilde C_{j+1}^{*}\tilde C_j)$, free in the modes and diagonalised by a Bogoliubov transformation in momentum space; the transverse-field Ising chain reaches the same form up to a pairing term $\tilde C_j\tilde C_{j+1}+\tilde C_j^{*}\tilde C_{j+1}^{*}$. For $N=2$ the two sides are one element with spectrum $\{-2J,0,0,+2J\}$: a non-degenerate lowest value, a non-degenerate highest, and a doubly degenerate zero — the free spectrum of two modes with hopping on. The nonlocality has a physical place, at the chain's ends: the whole-chain parity commutes with $H_{XY}$ but the boundary term distinguishes the two parity sectors. Not claimed: the transformation, the string, the anticommutators, the identities and the free solutions are all standard and transcribed with explicit signs; the biquaternion content is the one-site identity and the parity reading of the string.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One site already contains a fermionic mode: the ladder squares vanish and the anticommutator is $\frac{h^{2}}{4\pi^{2}}e_t$, so the one-site map is an identity.</li>
+<li>For $N$ sites the mode carries the string $\tilde Z_{&lt;j}=\prod_{k&lt;j}i\vec e_z$, giving the anticommutators $\{\tilde C_i,\tilde C_j\}=0$ and $\{\tilde C_i,\tilde C_j^{*}\}=\delta_{ij}e_t$.</li>
+<li>Number and parity are one element, $\tilde Z_j=e_t-2\tilde N_j$, and the inverse map needs the same string.</li>
+<li>The string is the tensor product of one-site parities, which is why one site needs none and why it lies outside $\mathbb B$ for $N\ge2$.</li>
+<li>The two lists generate one algebra of dimension $4^{N}$, the transformation preserves parity but not locality, and the XY chain becomes free.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Jordan–Wigner is one algebra in two lists of generators, with the string being exactly the product of the one-site parities $i\vec e_z$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's advance list; the declared-axis and frame discussion; the legacy Pauli gamma formulation; the open questions; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the one-site identities; the many-site map with anticommutators, number/parity, hopping and inverse; the parity reading of the string; the grading and cocycle; and the XY consequences with the two-site spectrum.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

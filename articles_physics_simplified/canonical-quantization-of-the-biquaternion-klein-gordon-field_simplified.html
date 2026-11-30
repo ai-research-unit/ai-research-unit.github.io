@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canonical Quantization of the Biquaternion Klein–Gordon Field (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Quantizing the biquaternion Klein–Gordon field is standard scalar field theory transcribed without a remainder: the field is central-valued, with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="canonical-quantization-of-the-biquaternion-kleingordon-field-simplified"><strong>Canonical Quantization of the Biquaternion Klein–Gordon Field (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/canonical-quantization-of-the-biquaternion-klein-gordon-field.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Quantizing the biquaternion Klein–Gordon field is standard scalar field theory transcribed without a remainder: the field is central-valued, $\tilde\Xi=\xi e_t$ with $\xi:\mathbb R^{1,3}\to\mathbb C$, so the Legendre transform is regular, the equal-time brackets are commutators imposed directly, the mode commutators are $[a_{\vec p},a_{\vec p^{\,\prime}}^{\dagger}]=[b_{\vec p},b_{\vec p^{\,\prime}}^{\dagger}]=h^{3}\delta^{(3)}(\vec p-\vec p^{\,\prime})$, the Hamiltonian is positive after normal ordering, the charge counts particles minus antiparticles, and the commutator function is a c-number that vanishes at equal times and outside the light cone — the algebra $\mathbb B$ supplies no bosonic ladder of its own.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ with centre $\mathbb B_C$; $\tilde R_\Phi=ir_t^{\prime}e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ the position element with $r_t^{\prime}$ a length; $\tilde\Xi=\xi e_t$ the field with $\xi:\mathbb R^{1,3}\to\mathbb C$, $\xi_{\mathrm{fop}}$ the quantized field operator, $\pi=(\partial\xi/\partial r_t^{\prime})^{*}$ the conjugate momentum with $\pi_{\mathrm{fop}}$ its operator; $\mathcal L$ the Lagrangian density, $S$ the action; $\nu_m=\frac{mc}{h}$ the mass wave number, $m$ the mass, $c$ the speed of light, $h$ the action quantum; $\tilde\Upsilon_\Phi=\tilde P_\Phi/h=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the four-wave-number with $2\pi\nu_t^{\prime}=\frac{\omega}{c}$ and $\nu_\Phi=\lvert\vec\nu_\Phi\rvert=\frac{p}{h}$; $\langle\cdot\rangle_{\natural}$ the norm; $E_{\vec p}=c\sqrt{\vec p^{\,2}+m^{2}c^{2}}$; $a_{\vec p}$ and $b_{\vec p}$ the particle and antiparticle annihilators; $\theta_{\mathrm{pwp}}=\frac{2\pi p\cdot x}{h}$ the plane-wave angle, $\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot\vec r$ its spatial part; $\mathcal P_{\mathrm{PJ}}$ the Pauli–Jordan function; $H$, $P_{\mathrm{fop}}$, $Ϙ_{\mathrm{fop}}$ the Hamiltonian, momentum and charge; $\operatorname{Sc}$ the scalar part, ${}^{\natural}$ the quaternion conjugation, ${}^{\dagger}$ the Hermitian adjoint, $V$ the volume.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-classical-field-and-why-no-constraint-appears">1. The classical field, and why no constraint appears</h3>
+<p>The field is $\tilde\Xi(\tilde R_\Phi)=\xi(\tilde R_\Phi)e_t$ with $\xi$ complex-valued, and the Lagrangian written in physical time is $\mathcal L=\lvert\partial\xi/\partial r_t^{\prime}\rvert^{2}-\lvert\vec\nabla_\Phi\xi\rvert^{2}-4\pi^{2}\nu_m^{2}\lvert\xi\rvert^{2}$. The conjugate momentum is $\pi=(\partial\xi/\partial r_t^{\prime})^{*}$, and the Legendre transform is regular: $\pi$ determines $\partial\xi/\partial r_t^{\prime}$ and conversely, so the phase space is the full space of pairs $(\xi,\pi)$ and no constraint appears — unlike the Dirac and Maxwell cases. Varying the action returns the parent's equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$.</p>
+<h3 id="2-the-value-space-is-the-centre-structurally">2. The value space is the centre, structurally</h3>
+<p>A spin-zero field carries no Lorentz index, so the framework's scalar field is central: $\tilde\Xi=\frac{1}{\sqrt2}(\xi_1e_t+\xi_2ie_t)$ with $\operatorname{Sc}(\tilde\Xi^{*}\tilde\Xi)=\frac12(\xi_1^{2}+\xi_2^{2})$, that is two real scalar fields in the normalization whose kinetic term is $\frac12[(\partial\xi_1)^{2}+(\partial\xi_2)^{2}]$. The quadratic form is the biquaternion norm, $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_t^{\prime\,2}+\nu_\Phi^{2}=-\nu_m^{2}$, a central scalar of $\mathbb B_C$ rather than a multiple of $e_t$. This is the article's structural finding: the algebra supplies no bosonic ladder of its own, and the second-quantized structure comes from the standard construction applied to a central-valued field.</p>
+<h3 id="3-the-equal-time-relations-and-the-mode-algebra">3. The equal-time relations, and the mode algebra</h3>
+<p>Quantization promotes $\xi$, $\xi^{\dagger}$, $\pi$, $\pi^{\dagger}$ to operators and imposes $[\xi_{\mathrm{fop}}(\vec r,r_t^{\prime}),\pi_{\mathrm{fop}}(\vec y,r_t^{\prime})]=[\xi_{\mathrm{fop}}^{\dagger},\pi_{\mathrm{fop}}^{\dagger}]=i\frac{h}{2\pi}\delta^{(3)}(\vec r-\vec y)$, all other brackets among these vanishing, including each field's cross relations with the other's momentum. The brackets are commutators and the choice is forced, established by the spin–statistics companion with three operative reasons. The scalar case has one feature the Dirac and Maxwell cases do not: because the field is single-component and the Legendre transform regular, the canonical relation is imposed directly, with no constraint to solve. The mode expansion, $\xi_{\mathrm{fop}}(x)=\int\frac{\mathrm d^{3}p}{h^{3}}A_{\vec p}(a_{\vec p}e^{-i\theta_{\mathrm{pwp}}}+b_{\vec p}^{\dagger}e^{+i\theta_{\mathrm{pwp}}})$, has central exponentials — the biquaternion form replaces the scalar phase by a central $*$-unitary element built from the material four-wave-number, with $\operatorname{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^{\natural})=-\frac{p\cdot x}{h}$ — so the field operator at each event is an operator times $e_t$. A real (neutral) field forces $b_{\vec p}=a_{\vec p}$. The mode algebra follows, $[a_{\vec p},a_{\vec p^{\,\prime}}^{\dagger}]=[b_{\vec p},b_{\vec p^{\,\prime}}^{\dagger}]=h^{3}\delta^{(3)}(\vec p-\vec p^{\,\prime})$ with $[a_{\vec p},b_{\vec p^{\,\prime}}^{\dagger}]=0$, and it recovers the equal-time relation.</p>
+<h3 id="4-the-fock-space-the-hamiltonian-and-the-charge">4. The Fock space, the Hamiltonian and the charge</h3>
+<p>The Fock space is the symmetric algebra of the one-particle space, $\mathcal F=\bigoplus_{n\ge0}(\mathcal H_1^{\otimes n})_{+}$ with $\mathcal H_1=L^{2}(\mathbb R^{3},\frac{\mathrm d^{3}p}{h^{3}\frac{hc}{4\pi E_{\vec p}}})$, the occupation basis and a vacuum annihilated by every $a_{\vec p}$ and $b_{\vec p}$. The Hamiltonian before normal ordering is $H=\int\frac{\mathrm d^{3}p}{h^{3}}E_{\vec p}(a_{\vec p}^{\dagger}a_{\vec p}+b_{\vec p}^{\dagger}b_{\vec p})$ plus a c-number $\int\mathrm d^{3}r\int\frac{\mathrm d^{3}p}{h^{3}}E_{\vec p}$, quartically divergent and proportional to the volume, $V\int\frac{\mathrm d^{3}p}{h^{3}}E_{\vec p}$ — the zero-point energy of the two real fields that make up the complex one. After normal ordering $:\!H\!:$ is a positive operator, particles and antiparticles both contributing $+E_{\vec p}$; $:\!P_{\mathrm{fop}}\!:$ carries $\vec p$ for both, and $Ϙ_{\mathrm{fop}}=\int\frac{\mathrm d^{3}p}{h^{3}}(a_{\vec p}^{\dagger}a_{\vec p}-b_{\vec p}^{\dagger}b_{\vec p})$ is the Noether charge of the parent's $\mathrm U(1)$ current, so particles and antiparticles carry opposite charge.</p>
+<h3 id="5-microcausality">5. Microcausality</h3>
+<p>The commutator of two field operators is not an operator but a multiple of the identity: $[\xi_{\mathrm{fop}}(x),\xi_{\mathrm{fop}}^{\dagger}(y)]=i\mathcal P_{\mathrm{PJ}}(x-y)$, a c-number, the commutator function times a central unit, with $\delta\tilde R_\Phi$ the element joining the two events. At equal times it vanishes, because the integrand of the momentum integral is odd under $\vec p\to-\vec p$ — the statement that the field is a canonical coordinate and not its own momentum — and for spacelike separations it vanishes as well, which is microcausality. Not claimed: no empirical content distinguishing the framework from standard scalar field theory is offered. Left open: whether the quantized scalar field should be central-valued or $\mathbb B$-valued; whether there is a Fock space native to $\mathbb B$; whether any element pair in $\mathbb B$ realizes $[a,a^{\dagger}]=e_t$, the bosonic gap; whether the algebra singles out a regularization of the quartically divergent zero-point constant or gives it geometric meaning; and whether the $\mathbb B$-intrinsic Lagrangian and conjugate momentum are fixed by anything.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The field is central-valued, $\tilde\Xi=\xi e_t$ with $\xi$ complex, so the Legendre transform is regular and the phase space is the full space of $(\xi,\pi)$ pairs with no constraint.</li>
+<li>Quantization promotes the field and momentum to operators and imposes the equal-time commutators directly, the bracket being a commutator rather than an anticommutator by the spin–statistics theorem.</li>
+<li>The mode expansion has central exponentials built from the material four-wave-number, and its commutators $[a_{\vec p},a_{\vec p^{\,\prime}}^{\dagger}]=h^{3}\delta^{(3)}(\vec p-\vec p^{\,\prime})$ recover the equal-time relation.</li>
+<li>The Fock space is symmetric, the normal-ordered Hamiltonian is positive with a quartically divergent c-number removed, and the charge counts particles minus antiparticles.</li>
+<li>The field commutator is a c-number that vanishes at equal times and outside the light cone, so microcausality holds exactly as in the standard theory.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Every piece of the second-quantized structure here is the standard scalar field's transcribed onto central-valued fields, and the only thing the algebra $\mathbb B$ contributes is that centrality — it supplies no bosonic ladder, no native Fock space and no prediction of its own.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions restatement; the three reasons for commutators stated at length; the derivation of the mode commutators from the equal-time relation; the full list of what is standard and what is open; the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the classical field with the regular Legendre transform; the centrality argument with the norm; the equal-time relations and the mode algebra; the Fock space, Hamiltonian and charge with the quartically divergent c-number; and microcausality with the not-claimed list.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

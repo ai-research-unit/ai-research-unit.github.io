@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power Counting on a Frame (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Because the frame is dimensionless in the units where the Gram matrix multiplies coordinate differentials carrying length, the operator menu at…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="power-counting-on-a-frame-simplified"><strong>Power Counting on a Frame (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/power-counting-on-a-frame.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Because the frame is dimensionless in the units where the Gram matrix multiplies coordinate differentials carrying length, the operator menu at mass dimension four is finite and enumerable — thirteen entries for the corpus's field content — and the three curvature squares are not independent in four dimensions, the Gauss–Bonnet combination being a total derivative, so only $R^{2}$ and the Ricci square carry dynamics while the coefficients $\Lambda$, $\alpha$ and $\beta$ remain unfixed.</p>
+<p><strong>Symbols:</strong> $\tilde E_{\Phi,\imath}$ the frame legs with Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ (dimensionless in these units), $G_{\imath\jmath}$ its inverse, $\varepsilon_\imath$ signature signs, $D_\imath$ the frame derivative; $\Xi_{\mathrm{Hig}}$ the Higgs doublet, $\tilde\Xi$ the fermion field, $\gamma_\imath$ the gamma matrices, $F_{\imath\jmath}$ the gauge field strength; $R_{\imath\jmath kl}$ the Riemann tensor, $R_{\imath\jmath}$ the Ricci tensor, $R$ the curvature scalar, $C_{\imath\jmath kl}$ the trace-free (Weyl) part, $\mathrm{GB}$ the Gauss–Bonnet density; $M$ the mass, $L$ the de Sitter length, $f=1-2M/r+r^{2}/L^{2}$, $r,\theta,\theta_{\mathrm{azm}}$ coordinates; $\Lambda$ the cosmological constant, $\alpha,\beta$ curvature-square couplings, $G$ Newton's constant, $c$ the light speed, $M_{\mathrm{VR}}$ the corpus's scale above which the local-scale conversion applies, $E$ an energy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-premise-the-frame-is-dimensionless-so-the-menu-is-finite">1. The premise: the frame is dimensionless, so the menu is finite</h3>
+<p>The Gram matrix is the metric, and the metric is dimensionless in the units where it multiplies $dx_\imath dx_\jmath$ with the coordinate differentials carrying length; so the frame is dimensionless and an action is a sum of terms of dimension four, each multiplied by a coupling that makes up the difference. With the field content the corpus has — the frame, its connection, one complex scalar doublet, one fermion generation — the menu is short enough to write out.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Derivatives</th>
+<th>Entries</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>$\Lambda$; the scalar mass $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$; the scalar quartic $\Xi_{\mathrm{Hig}}^{4}$; the fermion quartic $(\bar{\tilde\Xi}\tilde\Xi)^{2}$; the Yukawa $\bar{\tilde\Xi}\tilde\Xi\,\Xi_{\mathrm{Hig}}$</td>
+<td>5</td>
+</tr>
+<tr>
+<td>1</td>
+<td>the fermion kinetic $\bar{\tilde\Xi}\sum_\imath\varepsilon_\imath\gamma_\imath D_\imath\tilde\Xi$</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>the scalar kinetic $\sum_\imath\varepsilon_\imath D_\imath\Xi_{\mathrm{Hig}}D_\imath\Xi_{\mathrm{Hig}}^{\dagger}$; the gauge kinetic $\sum_{\imath\jmath}\varepsilon_\imath\varepsilon_\jmath F_{\imath\jmath}F_{\imath\jmath}$; the conformal coupling $\xi R\,\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$; $R$ itself</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>$R^{2}$; the Ricci square; the Riemann square</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<p>Thirteen entries in all, from the cosmological constant to the three curvature squares.</p>
+<h3 id="2-the-identity-that-trims-the-four-derivative-list">2. The identity that trims the four-derivative list</h3>
+<p>Decomposing the curvature into trace-free and trace parts, $R_{\imath\jmath kl}=C_{\imath\jmath kl}+\frac12(g_{\imath k}R_{\jmath l}-g_{\imath l}R_{\jmath k}-g_{\jmath k}R_{\imath l}+g_{\jmath l}R_{\imath k})-\frac{R}{6}(g_{\imath k}g_{\jmath l}-g_{\imath l}g_{\jmath k})$, and squaring gives $C^{2}=R_{\imath\jmath kl}R^{\imath\jmath kl}-2R_{\imath\jmath}R^{\imath\jmath}+\frac{R^{2}}{3}$ and hence $\mathrm{GB}=R_{\imath\jmath kl}R^{\imath\jmath kl}-4R_{\imath\jmath}R^{\imath\jmath}+R^{2}$. Both identities were verified exactly, not to a tolerance, on Schwarzschild–de Sitter, $ds^{2}=-f\,dt^{2}+dr^{2}/f+r^{2}d\theta^{2}+r^{2}\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2}$ with $f=1-2M/r+r^{2}/L^{2}$, computed symbolically in $M$, $L$, $r$ and $\theta$ so the result holds for every parameter value and not at a point. The four invariants come out in closed form: $R^{2}=144/L^{4}$, the Ricci square $36/L^{4}$, the Riemann square $48M^{2}/r^{6}+24/L^{4}$, and $C^{2}=48M^{2}/r^{6}$; substituting them makes both identities vanish identically — the first because $48M^{2}/r^{6}+24/L^{4}-72/L^{4}+48/L^{4}=48M^{2}/r^{6}$, the second because $-144/L^{4}+144/L^{4}=0$. The two limiting cases are weaker checks made earlier: with $M\to0$ the metric is de Sitter, $C^{2}=0$ because de Sitter is conformally flat; with $L\to\infty$ it is Schwarzschild, $R=0$ and the Ricci square $0$, and the whole Gauss–Bonnet density is the trace-free square $48M^{2}/r^{6}$. Since the Gauss–Bonnet density is a total derivative in four dimensions — the Gauss–Bonnet theorem, quoted, not re-derived here — of the three curvature squares only two combinations carry dynamics, $\{R^{2},\ \text{Ricci}^{2}\}$, with the Riemann square fixed by the total derivative and the Euler density; in five dimensions the third entry returns, and in four, two is the number.</p>
+<h3 id="3-why-the-algebra-is-not-asked-to-count">3. Why the algebra is not asked to count</h3>
+<p>Derivative order is not an algebraic property: no algebra counts derivatives — not the gauge group, not the Clifford algebra, not the tangent space — and the order of a field equation is fixed by power counting, by the demand that the equations be second order, and by renormalisability, none of which is algebraic. What the algebra is asked to do it can do: every entry in the table is a product of frame bilinears and curvature two-forms, and the corpus writes both. So the correct reading of the table is not a list of what is missing but a list of what has to be matched by coefficients once the framework's own action is written — a measurement problem rather than an algebraic one.</p>
+<h3 id="4-what-the-coefficients-cost">4. What the coefficients cost</h3>
+<p>Lovelock's theorem leaves two constants at second order and the two curvature squares at fourth, so the framework's gravitational action is $S=\int d^{4}x\sqrt{|\det G|}[(1/16\pi G)(R-2\Lambda)+\alpha R^{2}+\beta R_{\imath\jmath}R^{\imath\jmath}]$, with three numbers the corpus does not fix: $\Lambda$, $\alpha$ and $\beta$. One is calibrated: the Newtonian limit fixes $16\pi G/c^{4}$ uniquely, and the article that does it records the coefficient as calibrated rather than chosen — the strongest statement the corpus can make about a coefficient. Two are not: $\Lambda$ is measured and enters as an additive number, and $\alpha$ and $\beta$ are either zero by fiat or measured, with no observation in the corpus's own articles constraining them. The consequence for the claim that the action is "Einstein's": if $\alpha=\beta=0$ the action is the Hilbert one, and the corpus's choice is a choice — nothing in the framework selects it.</p>
+<h3 id="5-observability-and-why-the-corpus-can-postpone-the-choice">5. Observability, and why the corpus can postpone the choice</h3>
+<p>The curvature squares are suppressed relative to $R$ by two powers of the ratio of the field's curvature scale to the scale at which the terms are generated, and the corpus has such a scale in $M_{\mathrm{VR}}$, the scale above which the local-scale conversion applies. Any prediction depending on $\alpha$ or $\beta$ is therefore suppressed by $(E/M_{\mathrm{VR}})^{2}$ at energy $E$, so a corpus whose stated domain is below $M_{\mathrm{VR}}$ can set them to zero without contradicting itself. The cost is one observable: a theory with curvature squares predicts a different gravitational-wave dispersion and a different conformal coupling of the scalar sector, and the corpus predicts neither, so it cannot be tested against those. What is open: the count is for the corpus's present field content — adding a right-handed neutrino, an axion or a second doublet lengthens the table mechanically; and the frame-letter form of $R^{2}$ and of the Ricci square has the same defect as the frame-letter form of $R$, since the two-derivative operator is still presupposed and not produced.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the algebra counts derivatives: no algebra does, and the count is fixed by power counting and second-order demand. It does not claim the thirteen entries exhaust all possible field content: adding fields lengthens the table mechanically. It does not claim the three curvature squares are independent: Gauss–Bonnet is a total derivative in four dimensions. It does not claim $R^{2}$ or the Ricci square is derivable in frame letters without presupposing the two-derivative operator. It does not claim $\alpha$ or $\beta$ is determined: they are zero by fiat or measured. It does not claim the corpus predicts a gravitational-wave dispersion deviation: it predicts neither of the two observables the squares would give.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A dimensionless frame makes the dimension-four operator menu finite: thirteen entries for the corpus's field content.</li>
+<li>The trace decomposition plus squaring gives the Gauss–Bonnet identity, verified exactly on Schwarzschild–de Sitter with four closed-form invariants.</li>
+<li>Because Gauss–Bonnet is a total derivative in four dimensions, only $R^{2}$ and the Ricci square carry dynamics.</li>
+<li>The algebra can write every entry but counts no derivatives, so the menu is a coefficient-matching problem, and only $16\pi G/c^{4}$ is calibrated.</li>
+<li>Below $M_{\mathrm{VR}}$ the curvature squares are suppressed by $(E/M_{\mathrm{VR}})^{2}$, so the corpus may set them to zero at the cost of two observables.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The frame's dimensionless legs make the dimension-four menu thirteen finite entries, of which only $R^{2}$ and the Ricci square are dynamical in four dimensions, and what remains open is the three coefficients and the frame-letter form of the squares.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full thirteen-row table in its original form; the detailed symbolic computation; the summary and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the dimension-four premise and the count of thirteen; the trace decomposition, both identities with the exact Schwarzschild–de Sitter check and all four closed-form values; the two weaker limits; the trimming and the four-versus-five-dimensional count; the power-counting point; the action with three coefficients and the calibrated one; the $(E/M_{\mathrm{VR}})^{2}$ suppression and the lost observables; the open items; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Excitation Ladder Theory of Flavour (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The three copies of the fermion table are the three rungs of one tower of combined excitation, and the hypothesis fails if the rungs are counted in…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-excitation-ladder-theory-of-flavour-simplified"><strong>The Excitation Ladder Theory of Flavour (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-excitation-ladder-theory-of-flavour.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The three copies of the fermion table are the three rungs of one tower of combined excitation, and the hypothesis fails if the rungs are counted in mass but works if they are counted in the square root of the mass, where the two steps grow by $3.3326$, which is $10/3$ to $0.02$ per cent — a reading of the spacings and no derivation of them.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-hypothesis-and-what-is-new-in-it">1. The hypothesis, and what is new in it</h3>
+<p>There are no elementary particles, only fields and their levels of combined excitation: flavour 1 is the ground level, flavour 2 the first combined level, flavour 3 the second, and the ladder has three rungs with no fourth. The ontology is not new — quantum field theory already holds that a particle is a pole of a propagator, that fields are primary, and that no object has a measured radius; what is new is only the second clause, that the flavours are rungs of a single tower, so that rung $n+1$ is built from the same medium as rung $n$, and everything below tests that clause and nothing else. The verdict can be given first: the ladder fails if its rungs are counted in mass, works if they are counted in the square root of the mass, and that is a reading of the spacings and no derivation of them. A resonance here means a pole of the propagator, not a geometric singularity; a rung is a pole with a real part and, above rung 1, a width.</p>
+<h3 id="2-flavour-is-a-level-not-a-charge">2. Flavour is a level, not a charge</h3>
+<p>The claim rests on the inertness of the copy index: the fermions of one sector form a module $S$ of the algebra, and a copy index of dimension $n$ multiplies it with the algebra acting trivially on the index, $S\to S\otimes\mathbb{C}^n$ with $\tilde Q\cdot(\Xi\otimes f)=(\tilde Q\cdot\Xi)\otimes f$, so every operator the model builds from the group is the same operator on every rung, $O\otimes\mathbb{1}_n$. Here $S$ is the sixteen and $n=2$; the ladder's $n=3$ lies below $M_{\mathrm{VR}}$, and the hypothesis is about that phase. No measurement of charge, the triplet index, weak isospin or $B-L$ can distinguish one rung from another, so flavour cannot be a charge and must be a quantity a spectrum produces: an energy, a mass, a level spacing.</p>
+<p>A second reason to expect the rungs to be ordered rather than equivalent: a level decays only if a lower level exists with the same quantum numbers and enough phase space, so rung 1 — the bottom of its tower — is stable by conservation rather than by accident. That is why $e$, $u$, $d$ and $\xi_{\mathrm{neu},e}$ sit at the top of their rows in the classification: they are the ground states, and nothing beneath them carries their charges. No new dynamics is needed to stabilise rung 1, and none is claimed.</p>
+<h3 id="3-the-ladder-fails-in-mass-and-the-corpus-warns-of-it-independently">3. The ladder fails in mass, and the corpus warns of it independently</h3>
+<p>For the charged leptons the two steps are</p>
+<p>$$
+\frac{m_\mu}{m_e}=206.77,\qquad \frac{m_\tau}{m_\mu}=16.82,
+$$</p>
+<p>so the step shrinks by a factor $12.3$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the ladder in mass</th>
+<th>predicted</th>
+<th>measured</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>geometric, equal steps</td>
+<td>$m_3/m_2=m_2/m_1$</td>
+<td>$16.82$ against $206.77$</td>
+<td>fails by $12.3$</td>
+</tr>
+<tr>
+<td>integer quanta, $1:2:3$</td>
+<td>$2$ and $3$</td>
+<td>$207$ and $3477$</td>
+<td>fails by $10^{2}$ and $10^{3}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The naive form of the theory is therefore excluded, and a theory that survives must not count rungs in mass. The corpus's own algebra gives an independent warning: the biquaternion algebra is a field-first framework with a module and spin structures and has no dispersion relation, so it cannot produce a ladder in any variable, because a ladder is dynamics and the algebra is kinematics — the same reason the corpus cannot count generations.</p>
+<h3 id="4-the-ladder-works-in-the-square-root">4. The ladder works in the square root</h3>
+<p>With $\rho_i:=m_i/m_1$ (so $\rho_1=1$, and the ratio carries no unit), the ladder's variable is its root $\sqrt{\rho_i}$, and the charged leptons give</p>
+<p>$$
+\sqrt{\rho_2}=14.379,\qquad \sqrt{\rho_3}=58.968,
+$$</p>
+<p>so the steps in the square root grow where the steps in mass shrank:</p>
+<p>$$
+14.379-1=13.379,\qquad 58.968-14.379=44.589,\qquad \frac{44.589}{13.379}=3.3326 .
+$$</p>
+<p>The consecutive mass ratios fall by $12.3$; the steps in the square root grow by $3.3326$, which is $10/3$ to $0.02$ per cent — the second is the statement in which the two steps are comparable in size. No variable gives a constant step (the log steps $5.332$ and $2.822$ shrink by $1.889$), so the ladder is not an equal-spacing tower in any variable; that is the honest reading, and it moves the question from the spacing to the count.</p>
+<p>The square root has a name in the coupling sector: a fermion's mass is its Yukawa coupling to the vacuum value, $y_f=\sqrt2m_f/v$, so the ratios are ratios of couplings, $\rho_i=y_i/y_1$, whose roots are the rungs; a mass ratio is dimensionless, so its root is a number and not a half power of a unit, and no wave equation enters its definition. The variable is chosen because the two steps are then in a constant ratio — a property of the measured spectrum, not a derivation.</p>
+<h3 id="5-koides-relation-stated-measured-neither-derived-nor-used">5. Koide's relation: stated, measured, neither derived nor used</h3>
+<p>$$
+Q=\frac{1+\rho_2+\rho_3}{\left(1+\sqrt{\rho_2}+\sqrt{\rho_3}\right)^2}=\frac23,
+$$</p>
+<p>with the PDG masses $m_e=0.510\,998\,95\ \mathrm{MeV}$, $m_\mu=105.658\,375\,5\ \mathrm{MeV}$ and $m_\tau=1776.86\ \mathrm{MeV}$ giving $\rho_2=206.768\,28$, $\sqrt{\rho_2}=14.379\,44$, $\rho_3=3477.228\,28$, $\sqrt{\rho_3}=58.968\,03$, $1+\rho_2+\rho_3=3684.996\,56$, $(1+\sqrt{\rho_2}+\sqrt{\rho_3})^2=5527.545\,88$ and $Q=0.666\,660\,51$. The measured $Q$ falls below $\tfrac23$ by $6.2\times10^{-6}$ in absolute value, which is $9.2$ parts per million of $\tfrac23$, on two measured ratios; nothing in the display carries a unit.</p>
+<p>Written in the ladder's own variable, $Q=\tfrac13(1+(\sigma/\mu)^2)$ with $\mu$ the mean of the three $\sqrt{\rho_i}$ and $\sigma$ their standard deviation — an identity, not a fit — so $Q=\tfrac23$ is exactly the statement $\sigma/\mu=1$: the three roots are as spread as their own mean. The measured spread is $0.999\,990\,8$, not $1$ by $9\times10^{-6}$, and the same number read as an angle, $\arccos(1/\sqrt{3Q})$, is $44.9997^\circ$.</p>
+<p>Why it is not evidence for the ladder: the ladder sets an interval between neighbouring rungs and places no condition on a combination of the three masses, so Koide's relation is neither derived nor used here — it is a measured arithmetic on three numbers, recorded as one. The numeral $\tfrac23$ also appears as a trace ratio of one to three in the charge-quantisation article, and the two are not the same statement: one is a dimension of a representation, the other a ratio of masses; that they coincide in value is recorded and not explained.</p>
+<h3 id="6-no-exact-closure-and-the-count-is-three">6. No exact closure, and the count is three</h3>
+<p>The square-root ladder fixes spacings and predicts no sum, so the article claims no exact numerical closure: a ladder sets the interval between neighbouring rungs and places no condition on a combination of three masses, and Koide's is the sharpest case of such a combination — two measured ratios land near a simple fraction, the ladder neither derives nor uses it, and it is not counted as evidence. No mass and no scale is predicted.</p>
+<p>The count, however, is taken from the data, and that is where the name comes from and where the theory is most exposed: a tower of three rungs is described by two numbers, a scale and a starting phase, so the three rungs contain one prediction and nothing is fitted. Three rungs reproduce the three measured masses and every shorter count fails outright; no fourth rung can be added, because a closed ladder does not grow upward — extra rungs are squeezed between the ones already present, so a fourth would have to sit in a region already searched and already empty. The bounds agree on three:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>bound</th>
+<th>value</th>
+<th>what it constrains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Z$ invisible width</td>
+<td>$N_\nu=2.984\pm0.008$</td>
+<td>light neutrinos with standard couplings</td>
+</tr>
+<tr>
+<td>big-bang nucleosynthesis</td>
+<td>$N_{\mathrm{eff}}\approx3$ at $1.16\times10^{13}\ \mathrm{K}$</td>
+<td>rungs light and coupled at that temperature</td>
+</tr>
+<tr>
+<td>$H\to gg$, $H\to\gamma\gamma$</td>
+<td>matches three</td>
+<td>families at any mass</td>
+</tr>
+<tr>
+<td>direct search</td>
+<td>none below about $1.6\times10^{-7}\ \mathrm{J}$</td>
+<td>new charged or non-singlet states</td>
+</tr>
+</tbody>
+</table></div>
+<p>A fourth family is excluded at any mass and not only at low mass, because it does not decouple: the Yukawa grows with the mass, so its contribution to $H\to gg$ and $H\to\gamma\gamma$ approaches a constant, and the measured Higgs rates match three.</p>
+<h3 id="7-the-early-universe-and-what-temperature-cannot-do">7. The early universe, and what temperature cannot do</h3>
+<p>A medium at temperature $T$ populates a rung of mass $m$ by the Boltzmann factor $n_2/n_1=e^{-(m_2-m_1)/T}$, so upper rungs are rare when the bath is cold and common when it is hot: at $5.80\times10^{11}\ \mathrm{K}$ the muon-to-electron ratio is $0.122$ and the tau's $3.7\times10^{-16}$; at $1.16\times10^{13}\ \mathrm{K}$ they are $0.900$ and $0.169$; at $2.97\times10^{13}\ \mathrm{K}$, $0.960$ and $0.500$. Heavy rungs are rare and hot baths light them — not a hypothesis but the measured thermal history of the universe in inverse mass order: cooling removes the heavy rungs first.</p>
+<p>Two corrections keep the reading honest: the ratio approaches parity and never passes it, so the bath stops penalising a heavy rung without ever favouring it; and detailed balance forbids accumulation, since the same agitation that builds a rung destroys it — exceeding equilibrium needs a conserved charge, a chemical potential, or a departure from equilibrium, all compatible with a rung that is an elementary field. One thing temperature cannot do is change the count: at every temperature above $2.32\times10^{10}\ \mathrm{K}$ there are three generations — temperature decides how many rungs are lit, never how many exist.</p>
+<h3 id="8-what-the-theory-owes-and-what-would-falsify-it">8. What the theory owes, and what would falsify it</h3>
+<p>Three debts remain. A dispersion relation: a medium has $\omega(k)$, and a tower is the eigenvalue problem of that relation; without one the spectrum is undefined and the rung count is not a well-posed question. A composition rule that produces the constant step from its own structure and explains why the rungs are equally spaced in phase. A width rule: rung 1 is settled by conservation, and the theory must say why rungs 2 and 3 have the widths they have, which for the charged leptons is the fifth-power law. The corpus supplies exactly the ontology this theory wants and none of the dynamics — the biquaternion algebra is field-first, with a module, spin structures and no points, and it has no dispersion relation because it is kinematics; the first debt is therefore one the corpus cannot pay, and claiming otherwise would be the one unrecoverable error available here. What the theory does not owe is a derivation of three: three is what the charged-lepton tower measures, the count is an input, and a theory that owed three would have assumed its own answer.</p>
+<p>Falsification: a fourth family would end the theory as written, and that one is already excluded — the ladder is therefore a ladder of a medium and not of chiral families, carrying three rungs, and the exclusion of a fourth is a measured fact rather than a prediction. Confirmation would be a deviation from QED in $e^+e^-\to\mu^+\mu_-$, since a structure of size $1/\Lambda$ gives</p>
+<p>$$
+\sigma=\sigma_{\mathrm{QED}}\Bigl(1+O\Bigl(\frac{s}{\Lambda^2}\Bigr)\Bigr),
+$$</p>
+<p>and present data put $\Lambda&gt;1.6\times10^{-6}\ \mathrm{J}$; continued absence pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The hypothesis is that the three copies are rungs of one tower of combined excitation, with flavour a level rather than a charge, because the copy index is inert and no charge measurement can tell the rungs apart.</li>
+<li>The ladder fails in mass — successive ratios $206.77$ and $16.82$ shrink by $12.3$ — but works in the square root, where the steps $13.379$ and $44.589$ grow by $3.3326$, which is $10/3$ to $0.02$ per cent.</li>
+<li>The square root variable is the root of the coupling ratio $y_i/y_1$, chosen because the steps are then in a constant ratio, and it predicts no sum: Koide's relation is quoted with $Q=0.666\,660\,51$, $9.2$ parts per million from $\tfrac23$, and is neither derived nor used.</li>
+<li>The count is three, taken from data and costing one prediction, with the $Z$ width $N_\nu=2.984\pm0.008$, nucleosynthesis $N_{\mathrm{eff}}\approx3$, the Higgs rates and direct search all agreeing, and a fourth family excluded at any mass by non-decoupling.</li>
+<li>Temperature lights the rungs but cannot change their number, and the theory still owes a dispersion relation, a composition rule and a width rule, with a fourth family as its falsifier and a QED deviation at $\Lambda&gt;1.6\times10^{-6}\ \mathrm{J}$ as its confirmer.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The three copies are three rungs of one tower, countable in the square root of the mass ratio where the steps grow by $3.3326\approx10/3$, with the count of three taken from measurement and a dispersion relation, composition rule and width rule still owed.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The ledger table of statuses in full, the reference to the internal ladder-arithmetic article and its fits, the Laplace-style detail of the thermal table's remaining rows, the checks table, and the notation summary and further reading.</li>
+</ul>
+<p>Kept: the hypothesis and its ontology; the inertness argument and the rung-1 stability; both mass-ladder failures with the $12.3$; all square-root numbers and the $10/3$; Koide's full arithmetic, the identity and the angle; the no-closure statement; the count with all four bounds and non-decoupling; the Boltzmann examples and the two corrections; the three debts and the falsification/confirmation pair.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

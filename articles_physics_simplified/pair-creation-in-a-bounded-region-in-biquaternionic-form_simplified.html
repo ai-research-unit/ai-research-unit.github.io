@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pair Creation in a Bounded Region in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A well of depth and width is the Klein step with a finite region: as the well deepens the lowest level descends and at a definite depth,, it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="pair-creation-in-a-bounded-region-in-biquaternionic-form-simplified"><strong>Pair Creation in a Bounded Region in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/pair-creation-in-a-bounded-region-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A well of depth $V_0$ and width $L$ is the Klein step with a finite region: as the well deepens the lowest level descends and at a definite depth, $V_{\mathrm{cr},0}=mc^{2}[1+\sqrt{1+(\frac{n_{\mathrm w}\pi}{2\pi\nu_mL})^{2}}]$, it reaches the lower edge $E=-mc^{2}$ and crosses into the lower continuum — an exact level crossing — and because the electrostatic term shifts the temporal side of the mass shell, the vacuum becomes charged, with $Q=-eN(V_0,L)$ in one dimension.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_\mathbb R\mathbb H$ with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_\imath^{2}=-e_t$; $ξ$ the electrostatic potential, $ϙ$ the charge, $V(r_x)=ϙξ(r_x)$ the potential energy, $-V_0$ the well depth inside $|r_x|&lt;L/2$ and zero outside, $a=L/2$; $m$ the mass, $c$ the speed of light, $h$ the action quantum, $E$ the total energy, $\varepsilon=E+mc^{2}$; $\tildeΞ_1,\tildeΞ_2$ the two spinor components; $\nu_{\Phi,\mathrm w}$ the wave number inside the well, $\nu_{\Phi,\mathrm{ev}}$ the decay constant outside, $\nu_m=\frac{mc}{h}$; $n_{\mathrm w}$ the half-wavelength count; $V_{\mathrm{cr},0}$ the critical depth, $N(V_0,L)$ the number of dived levels, $L_{\min}$ the minimum width; $\tilde\Upsilon_\Phi$ the four-wavevector with $\nu_t^{\prime}=\frac{E}{hc}$ and $\nu_\Phi=\frac{p}{h}$; $\mathcal Q_\pm$ the oscillator's first-order actions, $\omega$ the oscillator frequency; $\tilde J_\Phi=icj_0e_t+\vec j$ the conserved current in $\mathbb B_\Phi$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-well-the-two-spectra-and-the-matching-conditions">1. The well, the two spectra, and the matching conditions</h3>
+<p>The equation is the reduced parent pair $i\frac{h}{2\pi}c\frac{\partial\tildeΞ_1}{\partial r_x}=(E-V(r_x)+mc^{2})\tildeΞ_2$ and $i\frac{h}{2\pi}c\frac{\partial\tildeΞ_2}{\partial r_x}=(E-V(r_x)-mc^{2})\tildeΞ_1$, and outside the well a solution with $|E|&lt;mc^{2}$ is evanescent — a bound level; the problem is one-dimensional and the reduction has already spent the spin state, so each level is counted once, while in three dimensions each level carries the spin degeneracy. Inside the well $\nu_{\Phi,\mathrm w}=\frac{2\pi\sqrt{(E+V_0)^{2}-m^{2}c^{4}}}{hc}$, outside $2\pi\nu_{\Phi,\mathrm{ev}}=\frac{2\pi\sqrt{m^{2}c^{4}-E^{2}}}{hc}$, real in the gap and the inverse decay length — and it is the second that vanishes at the threshold. For the even solution $\tildeΞ_1=\cos(2\pi\nu_{\Phi,\mathrm w}r_x)$ inside and $\exp(-2\pi\nu_{\Phi,\mathrm{ev}}r_x)$ outside, matching gives $\frac{\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=\frac{\nu_{\Phi,\mathrm w}\tan(\nu_{\Phi,\mathrm w}a)}{E+V_0+mc^{2}}$; for the odd solution, $\frac{\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=-\frac{\nu_{\Phi,\mathrm w}\cot(\nu_{\Phi,\mathrm w}a)}{E+V_0+mc^{2}}$. The two lines are the whole of the problem: each is the continuity of one ratio at one wall, the same statement the Klein article writes at a step, with the exponential tail kept and no approximation entering.</p>
+<h3 id="2-the-threshold-is-a-level-crossing">2. The threshold is a level crossing</h3>
+<p>As $E\to-mc^{2}$ from above the decay constant vanishes but $E+mc^{2}$ vanishes faster, since $\frac{2\pi\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=\frac{2\pi}{hc}\sqrt{\frac{mc^{2}-E}{mc^{2}+E}}\to\frac{2\pi}{hc}\sqrt{\frac{2mc^{2}}{\varepsilon}}$ diverges as $\varepsilon^{-1/2}$; the left side diverges while the right stays finite, so the tangent must diverge and the cotangent vanish, giving $\cos(2\pi\nu_{\Phi,\mathrm w}a)=0$ (even) and $\sin(2\pi\nu_{\Phi,\mathrm w}a)=0$ (odd), that is $2\pi\nu_{\Phi,\mathrm w}a=n_{\mathrm w}\frac{\pi}{2}$ for $n_{\mathrm w}=1,2,3,\dots$. Odd $n_{\mathrm w}$ is the even solution and the nodeless state of the well is $n_{\mathrm w}=1$. At $E=-mc^{2}$ the depth follows in closed form: $\nu_{\Phi,\mathrm w}^{2}=\frac{(V_0-mc^{2})^{2}-m^{2}c^{4}}{(\frac{h}{2\pi}c)^{2}}$ and $\nu_m^{2}=\frac{(2\pi)^{2}m^{2}c^{2}}{h^{2}}$, so $(V_0/mc^{2}-1)^{2}=1+(\frac{n_{\mathrm w}\pi}{2\pi\nu_mL})^{2}$ and $V_{\mathrm{cr},0}=mc^{2}[1+\sqrt{1+(\frac{n_{\mathrm w}\pi}{2\pi\nu_mL})^{2}}]$. The threshold depends on $n_{\mathrm w}$ and $L$ only through the ratio $n_{\mathrm w}/(\nu_mL)$, and the excess over $2mc^{2}$ is $V_{\mathrm{cr},0}-2mc^{2}\simeq\frac{n_{\mathrm w}^{2}\pi^{2}h^{2}}{8\pi^{2}mL^{2}}$, the kinetic energy of a particle confined to width $L$: a bounded region needs a deeper potential than a step, and the extra depth is exactly the price of confinement.</p>
+<h3 id="3-the-numbers">3. The numbers</h3>
+<p>The formula was checked against the matching conditions solved numerically, the wave number computed from the energy at each step and the ratios bisected to machine precision:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\nu_mL$</th>
+<th>$n_{\mathrm w}=1$</th>
+<th>$n_{\mathrm w}=2$</th>
+<th>$n_{\mathrm w}=3$</th>
+<th>excess at $n_{\mathrm w}=1$</th>
+<th>leading term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$5$</td>
+<td>$2.181010$</td>
+<td>$2.605969$</td>
+<td>$3.133789$</td>
+<td>$0.181010$</td>
+<td>$0.197392$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$2.048187$</td>
+<td>$2.181010$</td>
+<td>$2.374141$</td>
+<td>$0.048187$</td>
+<td>$0.049348$</td>
+</tr>
+<tr>
+<td>$20$</td>
+<td>$2.012262$</td>
+<td>$2.048187$</td>
+<td>$2.105471$</td>
+<td>$0.012262$</td>
+<td>$0.012337$</td>
+</tr>
+<tr>
+<td>$40$</td>
+<td>$2.003080$</td>
+<td>$2.012262$</td>
+<td>$2.027383$</td>
+<td>$0.003080$</td>
+<td>$0.003084$</td>
+</tr>
+<tr>
+<td>$\infty$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The excess approaches the leading term from below, the agreement improving with width; and the descent of the lowest even level of a well of width $2\pi\nu_mL=10$, threshold $2.048187\,mc^{2}$, was followed:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$(V_{\mathrm{cr},0}-V_0)/mc^{2}$</th>
+<th>$E/mc^{2}$</th>
+<th>$(E+mc^{2})/mc^{2}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.1$</td>
+<td>$-0.902023$</td>
+<td>$9.798\times10^{-2}$</td>
+</tr>
+<tr>
+<td>$0.03$</td>
+<td>$-0.971095$</td>
+<td>$2.891\times10^{-2}$</td>
+</tr>
+<tr>
+<td>$0.01$</td>
+<td>$-0.990625$</td>
+<td>$9.375\times10^{-3}$</td>
+</tr>
+<tr>
+<td>$0.003$</td>
+<td>$-0.997334$</td>
+<td>$2.666\times10^{-3}$</td>
+</tr>
+<tr>
+<td>$0.001$</td>
+<td>$-0.999185$</td>
+<td>$8.149\times10^{-4}$</td>
+</tr>
+<tr>
+<td>$0.0003$</td>
+<td>$-0.999793$</td>
+<td>$2.067\times10^{-4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The level descends monotonically and does not jump: at $V_{\mathrm{cr},0}$ the even condition vanishes at $E=-mc^{2}$ to $3\times10^{-10}$. Below the threshold the level is a normalizable state of the well and its energy is a property of the well; at it the level is degenerate with the lower continuum; above it there is no normalizable state.</p>
+<h3 id="4-how-many-levels-have-dived">4. How many levels have dived</h3>
+<p>Inverting the threshold — fix the depth and ask how many levels have crossed — gives $\frac{n_{\mathrm w}\pi}{\nu_mL}\le\sqrt{(\frac{V_0}{mc^{2}}-1)^{2}-1}$, so $N(V_0,L)=\lfloor\frac{2\pi\nu_mL}{\pi}\sqrt{(\frac{V_0}{mc^{2}}-1)^{2}-1}\rfloor$ for $V_0&gt;2mc^{2}$ and $N=0$ otherwise, the floor being a count of half-wavelengths. The count is zero until the root reaches $\pi/(\nu_mL)$, so the first dive needs $L_{\min}=\frac{\pi hc}{2\pi\sqrt{V_0^{2}-2V_0mc^{2}}}$ and the $n_{\mathrm w}$-th dive comes at $n_{\mathrm w}L_{\min}$ exactly, the dive widths being equally spaced. The count grows with the width, not with the narrowness; the opposite is often assumed and it is wrong. The count was verified without the closed form, by asking which level survives:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\nu_mL$</th>
+<th>$N$ from the formula</th>
+<th>$\nu_{\Phi,\mathrm w}a$ of the lowest surviving level</th>
+<th>$(N+1)\pi/2$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2.50$</td>
+<td>$0$</td>
+<td>$1.4913$</td>
+<td>$1.5708$</td>
+</tr>
+<tr>
+<td>$2.81$</td>
+<td>$1$</td>
+<td>$2.7275$</td>
+<td>$3.1416$</td>
+</tr>
+<tr>
+<td>$3.50$</td>
+<td>$1$</td>
+<td>$2.8615$</td>
+<td>$3.1416$</td>
+</tr>
+<tr>
+<td>$5.00$</td>
+<td>$1$</td>
+<td>$3.0474$</td>
+<td>$3.1416$</td>
+</tr>
+<tr>
+<td>$10.00$</td>
+<td>$3$</td>
+<td>$6.1800$</td>
+<td>$6.2832$</td>
+</tr>
+<tr>
+<td>$20.00$</td>
+<td>$7$</td>
+<td>$12.4582$</td>
+<td>$12.5664$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each measured value lies just below the predicted multiple of $\pi/2$, as it must, since the level that crossed sat exactly on it. In one dimension each crossed level contributes one unit, so the region carries $Q=-eN(V_0,L)$, and $-2eN$ in three dimensions where each level carries both spin states.</p>
+<h3 id="5-which-side-of-the-mass-shell">5. Which side of the mass shell</h3>
+<p>The parent's mass shell separates into the temporal coefficient and the spatial part: $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, equivalently $\nu_t^{\prime2}=\nu_\Phi^{2}+\nu_m^{2}$ with $\nu_t^{\prime}=\frac{E}{hc}$ and $\nu_\Phi=\frac{p}{h}$. The electrostatic potential shifts the left side, $E\mapsto E-ϙξ$ hence $\nu_t^{\prime}=\frac{E}{hc}\mapsto\frac{E-ϙξ}{hc}$, a shift by a central scalar. The Dirac oscillator's substitution shifts the other side — $\vec\nabla_\Phi\pm\frac{2\pi\omega\nu_m}{c}\vec r$ — and its product $\mathcal Q_+\mathcal Q_-=\vec p^{2}+m^{2}\omega^{2}\vec r^{2}-3\frac{h}{2\pi}m\omega-2m\omega\sum_\imath L_{\mathrm{orb},k}i\vec e_\imath$ is bounded below by zero with lowest eigenvalue zero on the aligned states at $n_r=0$, so $E^{2}\ge m^{2}c^{4}$ for every level and frequency. The criterion is which side the term acts on, not its strength:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>confinement</th>
+<th>where it enters</th>
+<th>mass shell</th>
+<th>levels</th>
+<th>pairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>electrostatic well</td>
+<td>energy, temporal coefficient</td>
+<td>shifted</td>
+<td>descend, cross at $V_{\mathrm{cr},0}$</td>
+<td>created above threshold</td>
+</tr>
+<tr>
+<td>step in the mass</td>
+<td>mass term, chirality-off-diagonal</td>
+<td>local rest energy raised</td>
+<td>no threshold crossing, total reflection</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Dirac oscillator</td>
+<td>spatial part, $+m^{2}\omega^{2}r^{2}$</td>
+<td>unshifted</td>
+<td>$E^{2}\ge m^{2}c^{4}$ always</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>The mass step is the bag-model mechanism of Bardeen, Chanowitz, Drell, Weinstein and Yan: a scalar step shifts no frequency, so it cannot exchange the two mass-shell roots.</p>
+<h3 id="6-the-charged-vacuum">6. The charged vacuum</h3>
+<p>In the step the pair is emitted as a current running away to infinity; here the imbalance sits in a single level: once the level has crossed the threshold it is degenerate with the filled sea, so an electron can occupy it and the region carries a net charge. The well is external, produced by a charge distribution on the walls which is not part of the field being solved for, and the Coulomb case applies the same bookkeeping to a nucleus: the dived $1s$ level is occupied in the vacuum and the positrons are emitted. The algebra records the level, the gap and the crossing, and the current as the material-sector element $\tilde J_\Phi=icj_0e_t+\vec j\in\mathbb B_\Phi$, but not the second-quantized statements — the pair number, the Bogoliubov mixing and the vacuum persistence amplitude are imported. Open: the fermionic pair source; the thickness of the wall, as the bounded analogue of Sauter's smoothed step; the width of a crossed level, which the Hermitian one-particle operator cannot give; the spin count and whether the framework's spin element supports it; and the closed cavity, where there is no asymptotic region for the positron.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A well of depth $V_0$ and width $L$ reduces to matching two ratios at the walls, with the decay constant vanishing faster at the edge than $E+mc^{2}$, which forces half-wavelengths in the well.</li>
+<li>That gives the closed-form threshold $V_{\mathrm{cr},0}=mc^{2}[1+\sqrt{1+(\frac{n_{\mathrm w}\pi}{2\pi\nu_mL})^{2}}]$, confirmed numerically to the tabulated values and to $3\times10^{-10}$ at the crossing.</li>
+<li>Inverting it counts the dived levels $N=\lfloor\frac{2\pi\nu_mL}{\pi}\sqrt{(\frac{V_0}{mc^{2}}-1)^{2}-1}\rfloor$, equally spaced in width at $n_{\mathrm w}L_{\min}$ and growing with the box, verified by the surviving level's wave number.</li>
+<li>The criterion for pair creation is which side of the mass shell the confinement enters: the electrostatic well shifts the temporal coefficient, the oscillator shifts the spatial part and stays gapped, the mass step shifts neither and cannot cross.</li>
+<li>The bounded region keeps the imbalance in one level, so the vacuum becomes charged with $Q=-eN$ in one dimension and $-2eN$ in three, while the second-quantized statements are imported rather than derived.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In a bounded well the deepest occupied level reaches $E=-mc^{2}$ at the exact depth $V_{\mathrm{cr},0}=mc^{2}[1+\sqrt{1+(\frac{n_{\mathrm w}\pi}{2\pi\nu_mL})^{2}}]$ and beyond it the vacuum carries the charge $Q=-eN(V_0,L)$ — pair creation happening because the electrostatic term shifts the temporal side of the mass shell, which the oscillator's spatial shift cannot do.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions restatement, the standing dictionary back to the biquaternion field, the detailed external-source idealisation, the overcritical Coulomb account in full, the five open questions at length, the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the well's two spectra and both matching conditions; the threshold derivation with the divergence, the half-wavelength condition and the confinement-price expansion; both numerical tables with all values; the dive count with its table and the charge; and the three-confinement comparison with the charged-vacuum and open-question statements.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conservation as a Consequence (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corpus&#x27;s four conservation laws are Noether consequences of one identity, but that identity uses a constant translation — a symmetry of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="conservation-as-a-consequence-simplified"><strong>Conservation as a Consequence (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/conservation-as-a-consequence.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The corpus's four conservation laws are Noether consequences of one identity, but that identity uses a <em>constant</em> translation — a symmetry of the flat frame and not of a general one — so on a curved frame the ordinary divergence of the stress is not zero and should not be, being the force density, while the covariant divergence vanishes only to the order the hydrostatic balance holds, leaving the identity pointwise correct and globally insufficient.</p>
+<p><strong>Symbols:</strong> $\tilde E_{\Phi,\imath}$ the frame legs with Gram matrix $g_{\imath\jmath}$, inverse $G_{\imath\jmath}$, volume density $\sqrt{|g|}$; $\partial\cdot T\equiv\sum_\imath\partial_\imath T_{\imath\jmath}$ the ordinary divergence, $\nabla\cdot T\equiv\sum_\imath\nabla_\imath T_{\imath\jmath}=\partial\cdot T+\sum_{\imath\lambda}\Gamma_{\imath\imath\lambda}T_{\lambda\jmath}+\sum_{\imath\lambda}\Gamma_{\jmath\imath\lambda}T_{\imath\lambda}$ the covariant one, $\Gamma_{\imath\lambda\mu}$ the Christoffel symbols; $T_{\imath\jmath}=(\rho+p)u_\imath u_\jmath+pG_{\imath\jmath}$ the perfect-fluid stress with $\sum_\imath\varepsilon_\imath u_\imath u_\imath=-1$, $\rho$ density, $p$ pressure, $u_\imath$ four-velocity, $\varepsilon_\imath$ signs; $\tilde\Xi$ a matter field, $\mathcal L$ the Lagrangian, $J_\imath$ a Noether current, $S_{\imath\jmath k}$ the spin current, $\tau_{\jmath k}$ the torque; $\xi_{\mathrm{grv}}=-GM/r$ the Newtonian potential, $M$ a mass, $r$ radius, $G$ Newton's constant, $c$ the light speed; $\zeta$ a translation parameter, $\alpha,\beta$ phase parameters, $D_\imath$ the covariant derivative, $\vec\Gamma_\imath$ the spin connection, $\vec\Omega_\imath$ the rotor connection, $\mathcal G_{\imath\jmath}$ the Einstein tensor, $p'$ the pressure gradient.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-where-the-identity-comes-from-and-the-hypothesis-it-uses">1. Where the identity comes from, and the hypothesis it uses</h3>
+<p>For an action $S=\int\mathcal L(\tilde\Xi,\partial\tilde\Xi)d^{4}x$ invariant under $x\mapsto x+\zeta$ with $\zeta$ constant, the stress is $T_{\imath\jmath}=(\partial\mathcal L/\partial(\partial_\imath\tilde\Xi))\partial_\jmath\tilde\Xi-G_{\imath\jmath}\mathcal L$ and the invariance gives $\sum_\imath\partial_\imath T_{\imath\jmath}=0$ on shell — the corpus's derivation, and the standard one. What the derivation uses, and it is a hypothesis the corpus states, is that the translation is constant in the coordinates: $\partial_\imath\zeta=0$ is used twice, once to move the derivative off the parameter and once to drop a boundary term. Two ways out exist and the corpus takes neither: diffeomorphism invariance, which would give $\sum_\imath\nabla_\imath T_{\imath\jmath}=0$ with the extra terms combining into the connection; and the contracted Bianchi identity, which would need a gravitational action to give $\sum_\imath\nabla_\imath\mathcal G_{\imath\jmath}=0$ and a field equation to convert it. So the conservation laws are flat-frame results, exact there and not transportable by the same derivation.</p>
+<h3 id="2-the-two-divergences-differ-and-by-the-force-density">2. The two divergences differ, and by the force density</h3>
+<p>On a curved frame the ordinary divergence of the stress is not zero and should not be: it is the force density, the rate at which energy and momentum are exchanged with the gravitational field. The verification uses a static, spherically symmetric fluid in the weak field, with $\xi_{\mathrm{grv}}=-GM/r$, $g_{00}=-(1+2\xi_{\mathrm{grv}})$, $g_{\imath\jmath}=(1-2\xi_{\mathrm{grv}})\delta_{\imath\jmath}$ and a pressure in hydrostatic balance.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$r$</th>
+<th>$\xi_{\mathrm{grv}}$</th>
+<th>$p'=-\rho\xi_{\mathrm{grv}}'$</th>
+<th>$\partial\cdot T$ (radial slot)</th>
+<th>$\nabla\cdot T$ (radial slot)</th>
+<th>ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.2$</td>
+<td>$-5.0\times10^{-3}$</td>
+<td>$-2.50\times10^{-2}$</td>
+<td>$-2.45\times10^{-2}$</td>
+<td>$3.8\times10^{-4}$</td>
+<td>$1.5\times10^{-2}$</td>
+</tr>
+<tr>
+<td>$0.5$</td>
+<td>$-2.0\times10^{-3}$</td>
+<td>$-4.00\times10^{-3}$</td>
+<td>$-3.97\times10^{-3}$</td>
+<td>$2.4\times10^{-5}$</td>
+<td>$6.2\times10^{-3}$</td>
+</tr>
+<tr>
+<td>$1.0$</td>
+<td>$-1.0\times10^{-3}$</td>
+<td>$-1.00\times10^{-3}$</td>
+<td>$-9.96\times10^{-4}$</td>
+<td>$3.1\times10^{-6}$</td>
+<td>$3.1\times10^{-3}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things in the table are worth reading: the ordinary divergence is the pressure gradient, matching $p'=-\rho\xi_{\mathrm{grv}}'$ to about one per cent, the residual being the $\mathcal{O}(\xi_{\mathrm{grv}})$ corrections to the metric's spatial part; and the covariant divergence is smaller by $|\xi_{\mathrm{grv}}|$, the ratio falling linearly as $GM$ is reduced — $6.5\times10^{-2}$, $6.2\times10^{-3}$, $7.0\times10^{-4}$, $1.6\times10^{-4}$ for $GM=10^{-2}$ down to $10^{-5}$. The reading: the corpus's identity $\sum_\imath\partial_\imath T_{\imath\jmath}=0$ is the statement that no force acts — true on a flat frame, because no force does act; on a curved frame a force does act, and the ordinary divergence measures it.</p>
+<h3 id="3-riemann-normal-coordinates-and-what-the-identity-is-worth">3. Riemann normal coordinates, and what the identity is worth</h3>
+<p>At any point $p$ there are coordinates in which $\Gamma_{\imath\lambda\mu}(p)=0$, and there the two divergences agree at $p$: $\nabla\cdot T|_p=\partial\cdot T|_p$ whenever $\Gamma(p)=0$. So the corpus's identity, evaluated in Riemann normal coordinates at a point, <em>is</em> the covariant law at that point; nothing in it is wrong, and what it lacks is the passage from the point to the neighbourhood, which costs the connection. Three consequences: the identity is pointwise true and globally insufficient, since a conservation law at a point is not a conservation law; it is nevertheless the right statement for the source dictionary, which never used conservation — $\delta S/\delta E_{\imath a}=\sqrt{|g|}\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ is a chain rule and holds whatever the divergence does; and the identity's failure on a frame is the framework's failure restated in one line, since the corpus can write $\partial\cdot T=0$ and verify it flat but cannot derive $\nabla\cdot T=0$.</p>
+<h3 id="4-the-four-laws-and-their-frame-versions">4. The four laws and their frame versions</h3>
+<p>The one identity yields four laws, and on a frame each acquires a frame-dependent term of the same kind: the phase law $\sum_\imath\partial_\imath J_\imath=0$ becomes $\sum_\imath\nabla_\imath J_\imath=0$, supplied by the connection in $D_\imath$; the translation law becomes the covariant divergence of $T$, supplied by the Christoffels; the rotation law $\sum_\imath\partial_\imath S_{\imath\jmath k}=\tau_{\jmath k}$ becomes its covariant form, supplied by the contortion if torsion is present; and the probability law $\sum_\imath\partial_\imath(\bar{\tilde\Xi}\gamma_\imath\tilde\Xi)=0$ becomes the same with $\nabla$, supplied by the connection, which cancels for a $U(1)$ phase. Two entries deserve a sentence: the rotation law is already a torque even flat, its right-hand side not zero, computed by the spin-half article as a commutator with the rotor connection; and the probability law's connection cancels because $\gamma_\imath$ is covariantly constant in a metric-compatible connection.</p>
+<h3 id="5-what-is-established-and-what-is-left-open">5. What is established and what is left open</h3>
+<p>Established: the laws are Noether consequences of one identity whose hypothesis is a constant translation; on a curved frame the ordinary divergence is the force density, verified at $p'=-\rho\xi_{\mathrm{grv}}'$ to one per cent; the covariant divergence vanishes at the order the balance holds, with the residual a relative $|\xi_{\mathrm{grv}}|$, verified across four decades of $GM$; the two agree at a point in Riemann normal coordinates; and the four laws' frame versions differ from their flat forms in the connection, two of them — translation and rotation — ending at the same open object. Left open: $\mathrm{Diff}(M)$, since without a representation of diffeomorphisms there is no derivation of the covariant law from the matter action's invariance; the Bianchi identity, since without a gravitational action there is no $\nabla\cdot\mathcal G=0$ and hence no second route to $\nabla\cdot T=0$; and the connection, since $\vec\Gamma_\imath$ is undetermined by the matter action and is the object that would carry all four laws from the point to the neighbourhood.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the corpus's identity is wrong: it is pointwise correct in Riemann normal coordinates. It does not claim the ordinary divergence vanishes on a curved frame: it is the force density. It does not claim the covariant divergence vanishes exactly: it vanishes at the order the balance holds, with residual of relative size $|\xi_{\mathrm{grv}}|$. It does not claim a conservation law at a point is a conservation law. It does not claim the corpus derives the covariant law: it lacks $\mathrm{Diff}(M)$ and the Bianchi route. It does not claim the spin connection is determined. It does not claim the source dictionary needs conservation: it is a chain rule.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The four conservation laws follow from one Noether identity, and that identity assumes a constant translation, a symmetry of the flat frame only.</li>
+<li>On a curved frame the ordinary divergence of the stress equals the force density, matching the pressure gradient to about one per cent.</li>
+<li>The covariant divergence is smaller by $|\xi_{\mathrm{grv}}|$, falling linearly across four decades of $GM$ in the verification.</li>
+<li>In Riemann normal coordinates the two agree at a point, so the identity is pointwise correct and globally insufficient, and the source dictionary never needed it.</li>
+<li>Each of the four laws takes a frame-dependent connection term, and diffeomorphism invariance, the Bianchi identity and the connection itself remain open.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Conservation is a consequence of a flat-frame identity, and on a curved frame it degrades exactly into the force density plus a residual of relative size $|\xi_{\mathrm{grv}}|$, which is why it must be repaired by a connection the corpus does not yet determine.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full Noether derivation; the detailed fluid solution; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the constant-translation hypothesis and the two unused ways out; the numerical table with every entry and the four-decade ratio list; the Riemann-normal-coordinate reconciliation and its three consequences; the four laws in prose; the established and open lists; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

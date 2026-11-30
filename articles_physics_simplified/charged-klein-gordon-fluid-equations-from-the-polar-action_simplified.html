@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Charged Klein–Gordon Fluid from the Polar Action: Two Shifted Slots and the Frame Untouched (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Varying the coupled polar action gives the charged scalar fluid&#x27;s equations, and the connection lands in exactly two brackets because it is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-charged-kleingordon-fluid-from-the-polar-action-two-shifted-slots-and-the-frame-untouched-simplified"><strong>The Charged Klein–Gordon Fluid from the Polar Action: Two Shifted Slots and the Frame Untouched (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/charged-klein-gordon-fluid-equations-from-the-polar-action.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Varying the coupled polar action gives the charged scalar fluid's equations, and the connection lands in exactly two brackets because it is a central imaginary addition — real in the temporal slot, where it joins the scale's, and imaginary in the three spatial slots, where it joins the phase's — so continuity $\partial_{r_t^{\prime}}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$ keeps its form with the mechanical current, the mass shell becomes $\sum_\imath\varepsilon_\imath\pi_\imath\pi_\imath=-m^{2}c^{2}-\frac{2mQ_{\mathrm{qnt}}}{c^{2}}$, the six frame equations are the free ones untouched, and the vorticity is the field strength up to the coupling.</p>
+<p><strong>Symbols:</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$; $\tilde\Xi$ the field with amplitude $\varrho$ and phase $\theta_{\mathrm{pha}}$, $\rho_{\mathrm{num}}=\varrho^{2}$ its density; $\mathcal A_{\mathrm{gco},\imath}$ the shifted bracket with $\mathcal A$ the free one; $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the connection with real $a_t^{\prime}$, $\vec A$, coupling $ϙ$, charge $q=-ϙ$, $h$ the action quantum; $S$ the action, $\mathcal L$ the Lagrangian density, $\varepsilon_\imath$ the metric signs; $V_{\mathrm{gco},\Phi,\imath}$ the mechanical four-velocity, $\vec v=\vec\pi/m$ the velocity with $\vec\pi$ the mechanical momentum and $m$ the mass; $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})$ the charge density, $E$ the energy, $c$ the speed of light; $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho}$ the quantum potential, $\Box_\Phi$ the d'Alembertian; $F_{\imath\jmath}$ the field strength, $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ the action variable; $\tilde J_\Phi$ the Noether current; $\operatorname{Sc}$ the scalar part.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-shift-is-additive-and-it-splits-over-two-slots">1. The shift is additive, and it splits over two slots</h3>
+<p>The action is the free polar action with the bracket replaced, and because the connection is a multiple of the identity in the frame's own basis, it adds to the bracket and multiplies nothing: the substitution is additive and that is the whole of it. Expanding gives three pieces — the free kinetic term, the interaction $\frac{2\pi iϙ}{h}\operatorname{Sc}[\tilde\Xi^{*}\tilde\Xi(A\mathcal A^{*}-\mathcal A A)]$, and the potential-squared term $\frac{(2\pi)^{2}ϙ^{2}}{h^{2}}\operatorname{Sc}[\tilde\Xi^{*}\tilde\Xi]A^{2}$ — and the third is the term a "current times potential" presentation omits; it is what makes the exponent invariant under the local transformation. In the temporal slot the addition is real, so it joins the scale's bracket; in the three spatial slots it is imaginary, so it joins the phase's — hence two brackets and not one, and the reason is the signature of the temporal slot.</p>
+<h3 id="2-continuity-same-form-mechanical-content">2. Continuity: same form, mechanical content</h3>
+<p>Varying $\theta_{\mathrm{pha}}$ gives $\sum_\imath\varepsilon_\imath\partial_\imath(\rho_{\mathrm{num}}V_{\mathrm{gco},\Phi,\imath})=0$, which on the central class is $\partial_{r_t^{\prime}}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$ with $\vec v=\vec\pi/m$ — the charged scalar fluid's continuity equation. Continuity is unchanged in form and shifted in content: the divergence is an ordinary one and the current is the mechanical one, and no source term appears because the connection is not a factor. The conserved density is the proper density and the conserved charge is the time component of the same current, $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})$ on shell. The equation is not the Lorenz condition: that is the divergence of the potential, while this is the divergence of the current, and at this rung the two are related by the mass shell.</p>
+<h3 id="3-the-mass-shell-becomes-mechanical-and-the-quantum-potential-is-untouched">3. The mass shell becomes mechanical, and the quantum potential is untouched</h3>
+<p>Varying $\varrho$ gives $\sum_\imath\varepsilon_\imath\pi_\imath\pi_\imath=-m^{2}c^{2}-\frac{2mQ_{\mathrm{qnt}}}{c^{2}}$ with $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho}$, $\pi_{r_t^{\prime}}=\mathcal E/c$ and $\vec\pi$ the mechanical momentum. The coupling replaces the canonical momentum by the mechanical one and leaves the quantum potential alone, because the quantum potential is the scale's variation and the connection's temporal part joins the scale's bracket as a shift inside the square. A reader looking for the Lorentz force as a displayed term will not find it, and the reason is that it is not a term: it is what the mechanical momentum means in the equation's coefficients.</p>
+<h3 id="4-the-frame-is-untouched-and-the-vorticity-is-the-field-strength">4. The frame is untouched, and the vorticity is the field strength</h3>
+<p>The connection reaches neither the boost's bracket nor the rotor's, so the six frame equations are the free ones with the mechanical momentum in place of the canonical one. The four-velocity is $\tilde V_{\mathrm{gco},\Phi}=\tilde\pi/m$, and $\partial_\imath V_{\mathrm{gco},\jmath}-\partial_\jmath V_{\mathrm{gco},\imath}=\frac{q}{m}F_{\imath\jmath}+\frac{1}{m}(\partial_\imath\partial_\jmath-\partial_\jmath\partial_\imath)S_{\tilde\Xi}$, the second term being the curl of a gradient and vanishing identically on the central class. So on the central class the vorticity is the field strength up to the coupling. What the identity costs at this rung: the velocity is a four-vector whose norm the mass shell fixes, so the vorticity's rank is not bounded by two as at the non-relativistic rung.</p>
+<h3 id="5-no-constraint-one-redundancy-and-the-currents">5. No constraint, one redundancy, and the currents</h3>
+<p>The action is second order and regular, as in the free case, and the coupling does not change the metric because it is a shift and not a factor, so the Hessian is non-degenerate and no constraint appears. One redundancy does: the local transformation translates the phase and shifts the connection, and the pair is invariant — in the chart it is a translation of one coordinate. The Noether currents follow: the phase shift gives $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde\pi/m$, continuity's current and the source of the connection's equation; translation gives the stress, with the coupling in the mechanical momentum of the dust term and the linear term in $A$ that is a total derivative on shell; and the rotor's bracket is untouched, so there is no spin — the charged scalar fluid is a charged fluid without spin. Not claimed: no new equation and no new solution; minimal coupling is standard; and the free article's open item, the explicit frame gradients, remains open. Left open: whether the frame's gradient terms acquire any connection term, and whether the linear term in $A$ is a total derivative off shell, which decides the interaction's energy.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The coupled polar action varies into the charged fluid's equations, the connection entering additively in exactly two brackets because it is real in the temporal slot and imaginary in the spatial ones.</li>
+<li>Continuity keeps its form with the mechanical current, and the conserved charge is the time component of that same current.</li>
+<li>The mass shell becomes mechanical with the quantum potential untouched, and there is no displayed Lorentz force because the mechanical momentum is the whole of it.</li>
+<li>The six frame equations are the free ones, and the vorticity is the field strength up to the coupling on the central class.</li>
+<li>There is no constraint but one redundancy, the Noether charge is continuity's current, the stress carries the coupling, and the rotor's untouchness is the statement of no spin.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the connection adds to the polar bracket as a central imaginary term, it splits into the scale's bracket and the phase's, which is why the mass shell becomes mechanical, continuity keeps its form with a mechanical current, the frame's six equations are untouched, and the vorticity comes out as the field strength.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions restatement; the objection-and-answer paragraph in full; the discussion of what the alternative route adds, relabels and does not add; the open questions in full; the notation table and the further-reading list.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the additive shift with its three pieces and the two slots; continuity with its three statements; the mechanical mass shell; the frame and vorticity identity; and the constraint, redundancy and current structure with the not-claimed list.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

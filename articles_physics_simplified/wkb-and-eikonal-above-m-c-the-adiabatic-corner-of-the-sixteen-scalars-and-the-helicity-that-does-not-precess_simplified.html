@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The adiabatic corner moves two coordinates together and produces three things — a phase carried along a trajectory, an amplitude transported by the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wkb-and-eikonal-above-math0-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess-simplified"><strong>WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The adiabatic corner moves two coordinates together and produces three things — a phase carried along a trajectory, an amplitude transported by the current, and a spin precessed by the BMT equation — and above $M_{\mathrm{VR}}$ the first two survive for the scalar sector while the third does not exist, a massless fermion having no rest frame:</p>
+<p>$$
+\varepsilon=\frac{\lambda\lvert\partial^2S\rvert}{\lvert\partial S\rvert^2}\ \text{defined for the sixteen scalars};\qquad \text{BMT empty (massless helicity)};\qquad \text{eikonal empty (no background)} .
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-coordinates-and-the-phases-one-intrinsic-length">1. The two coordinates, and the phase's one intrinsic length</h3>
+<p>The loop order is the first coordinate and the same one the tree-level corner already moved, the corner being taken with the loop cut because the WKB ansatz is a statement about a classical action. The adiabatic ratio is the second and needs a length: with $L$ the potential's variation scale and $\lambda$ the de Broglie wavelength, $\lambda/L$ small is the statement that the action varies rapidly compared with the wavelength, and below VR the two names of the corner differ only in whether the trajectory is closed — WKB for bound states, eikonal for scattering.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>length</th>
+<th>value above VR</th>
+<th>what it can serve as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Compton wavelength of the scalar</td>
+<td>$5.0\times10^{-21}\ \mathrm{m}$ at $M_{\mathrm{VR}}$</td>
+<td>the only intrinsic scale the phase has</td>
+</tr>
+<tr>
+<td>the scale of a scalar configuration</td>
+<td>none named</td>
+<td>nothing: the phase has no soliton</td>
+</tr>
+<tr>
+<td>the separation of two particles</td>
+<td>the process's</td>
+<td>a scattering length, and hence a process statement</td>
+</tr>
+</tbody>
+</table></div>
+<p>The consequence, used throughout: the corner above VR has an intrinsic length and no external one — the reverse of the broken phase, where the Coulomb length, the atomic radius and the curvature of a potential all supply $L$ from outside.</p>
+<h3 id="2-what-the-corner-keeps-the-phase-and-the-transport">2. What the corner keeps: the phase and the transport</h3>
+<p>$$
+\Xi(x)\sim\frac{1}{\sqrt{\lvert\mathbf{p}\rvert}}\exp\!\Bigl(\frac{2\pi i}{h}\int\mathbf{p}\cdot d\mathbf{x}\Bigr),\qquad \partial_{\imath}\bigl(\lvert\Xi\rvert^2\partial^{\imath}S\bigr)=0,
+$$</p>
+<p>the first the ansatz and the second current conservation along the flow, both statements about one scalar mode at a time — and since the fifteen traceless ones share one mass, the transport equation is the same equation sixteen times with two masses. The eikonal formula survives as a formula: for a potential $V$ and an impact parameter $\mathbf{b}$,</p>
+<p>$$
+\chi(\mathbf{b})=-\frac{2\pi}{hv}\int V\,dz,
+$$</p>
+<p>and its content above VR is the question of what $V$ is, the connections having no potential of their own — no mass term, no external field, no condensate — so the only object that can act on a connection is $\Xi$ through the $A\Xi\Xi$ vertex of row $3$. What is exact and therefore cannot fail: the geometric-optics limit of a free connection is a plane wave, which is the exact solution, so for the fifteen connections the corner is exact and empty.</p>
+<h3 id="3-the-exact-island-shrinks-to-the-free-theory">3. The exact island shrinks to the free theory</h3>
+<p>Below VR the corner has two exact islands, the Coulomb problem and the oscillator, and they are why the corner is trusted; above VR the primordial potential is quartic, and WKB is not exact for a quartic — the series is asymptotic and there is no termination. The one exact island is the quadratic truncation at the origin, where the potential is sixteen decoupled oscillators, fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_s$, and WKB is exact for the oscillator — so the corner is exact precisely where the potential is free, and where it is free the corner is not needed. That is a structural statement about this phase: below VR the exact islands are interacting problems, while above VR the only exact island is the non-interacting one, and the region where the corner would earn its keep is the region where the quartics matter, which is where the corner is approximate.</p>
+<h3 id="4-three-refusals">4. Three refusals</h3>
+<p>No spin precession, and this is the one that separates the phase from the broken one: the BMT equation needs a rest frame, all sixteen Weyl fields are massless above VR, so no rest frame exists and the spin degree of freedom is the helicity, which for a vector-like coupling is conserved at tree level — the corner's third product, the spin that precesses, has no carrier. Below VR the same corner describes the muon $g-2$ experiment; above VR there is no experiment for it to describe, because there is no mass to precess.</p>
+<p>No eikonal phase for the connections unless the group is broken first: the vertex $A\Xi\Xi$ produces a potential only for a background that does not commute with the generator, and the identity direction commutes with all fifteen ($[t_a,\tfrac{\rho}{2}\mathbb{1}]=0$), so a uniform background along it gives the connections nothing; a background along a traceless direction gives them something, but that background is not a solution of the phase — it breaks $\mathrm{SU}(4)$ to a stabiliser, which is the restructuring's work — and a uniform background would give no phase in any case, since a constant mixing produces no $\int V\,dz$, so the eikonal needs the background to vary, which needs a configuration the phase is defined by not having.</p>
+<p>No caustics, because there are no trajectories to focus: the repair machinery — the Airy connection, the Stokes phase — is a statement about a family of classical paths, and above VR the only paths are free, so the family is straight lines, the caustic set is empty and the repair is never needed.</p>
+<h3 id="5-the-error-bar-which-the-phase-cannot-supply">5. The error bar, which the phase cannot supply</h3>
+<p>$$
+\varepsilon=\frac{\lambda\lvert\partial^2S\rvert}{\lvert\partial S\rvert^2}=\frac{\lambda}{L},
+$$</p>
+<p>and $L$ is the quantity the phase does not fix. For a massive scalar whose only scale is its own Compton wavelength, $L=\frac{h}{2\pi mc}$ and</p>
+<p>$$
+\varepsilon=\frac{2\pi\lambda mc}{h}=\frac{mc}{p}=\frac{1}{\gamma\beta},
+$$</p>
+<p>the inverse of the velocity coordinate. So for the scalars the corner's error bar is the non-relativistic expansion's error bar read backwards: the corner is good when the scalar is fast and the velocity corner is good when it is slow — the two are not independent, and a reader who quotes both as separate errors has counted one number twice. For the connections $\varepsilon$ is not defined at all, because there is no potential and hence no $L$: the honest statement is one number for the scalars, equal to $1/(\gamma\beta)$, and no number for the rest.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner moves the loop cut and the adiabatic ratio, and above VR the phase supplies one intrinsic length, the scalar Compton wavelength of $5.0\times10^{-21}\ \mathrm{m}$ at $M_{\mathrm{VR}}$, and no external one.</li>
+<li>The WKB ansatz and current conservation survive for the sixteen scalars, and the eikonal formula survives as a formula with no potential to apply it to.</li>
+<li>The only exact island is the quadratic truncation at the origin, where the corner is exact and unnecessary, because WKB does not terminate for a quartic.</li>
+<li>Spin precession has no carrier because massless fermions have only conserved helicity, the eikonal needs a broken group plus a varying background, and the caustic machinery has no curves to focus.</li>
+<li>The error bar is $\varepsilon=1/(\gamma\beta)$ for the scalars, the velocity coordinate's error read backwards, and undefined for the connections.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Two of the corner's three products transfer — the phase and the transport for the sixteen scalars — while the spin precession has no carrier in a phase whose fermions are all massless, and the error bar is one number, $1/(\gamma\beta)$, for the scalars alone.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list of ten items, the summary, the notation table and further reading; the scope paragraph's field-list reminder.</li>
+</ul>
+<p>Kept: the boxed statement; both coordinates; the three-length table with the $5.0\times10^{-21}\ \mathrm{m}$ value; both displays and the sixteen-times reading; the eikonal formula and its $V$ question; the exact-island comparison; all three refusals with the commutator and the uniform-background argument; and the error-bar derivation with $1/(\gamma\beta)$ and its undefined case.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

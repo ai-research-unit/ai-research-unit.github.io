@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Harmonic Oscillator in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The claim that the complexification defining makes the material sector and the informational sector behave as two oscillators is not realised: both…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-harmonic-oscillator-in-biquaternionic-form-simplified"><strong>The Harmonic Oscillator in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-harmonic-oscillator-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The claim that the complexification defining $\mathbb{B}$ makes the material sector $\mathbb{B}_{\Phi}$ and the informational sector $\mathbb{B}_{\Psi}$ behave as two oscillators is not realised: both of a mode's quadratures are observables in $\mathbb{B}_{\Psi}$, and the canonical relation $[\tilde H_{\Psi,1},\tilde H_{\Psi,2}]=i\frac{h}{2\pi}e_t$ has no solution in $\mathbb{B}_{\Psi}$ — what the algebra does carry is the two-level truncation, together with a structural account of where the sectors genuinely enter.</p>
+<p><strong>Symbols:</strong> $a_{\mathrm{fop}}$, $a_{\mathrm{fop}}^{\dagger}$ the ladder operators; $\tilde Q_1=\frac{a+a^{\dagger}}{\sqrt2}$, $\tilde Q_2=\frac{a-a^{\dagger}}{i\sqrt2}$ the Hermitian quadratures; $\tilde H_\Psi$ the energy; $\tilde Q_{\mathrm{osc},1}$, $\tilde Q_{\mathrm{osc},2}$ the squeeze generators; $\tilde Q_{\mathrm{osc},3}=a^{\dagger}a+\frac12$ the number; $h_{t}$, $\vec h_\Psi$ the scalar and vector parts; $\theta_{\mathrm{rpd}}$ the rapidity; $i$ the central scalar imaginary.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-sectors-are-not-the-two-quadratures">1. The two sectors are not the two quadratures</h3>
+<p>Every $\tilde Q\in\mathbb{B}$ decomposes uniquely as $\tilde Q=\tilde Q_H+\tilde Q_X$ with $\tilde Q_H=\frac12(\tilde Q+\tilde Q^{*})\in\mathbb{B}_{\Psi}$ and $\tilde Q_X=\frac12(\tilde Q-\tilde Q^{*})\in\mathbb{B}_{\Phi}$: the Hermitian/anti-Hermitian split, which is also what multiplication by $i$ performs, since $i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$. A mode's two real degrees of freedom are its two quadratures, and both are observables, hence both in $\mathbb{B}_{\Psi}$; the $\mathbb{B}_{\Phi}$ partner of a quadrature is $i$ times it, a generator rather than a second observable. So the sectors are not two oscillators but the Hermitian and anti-Hermitian parts of one complex operator.</p>
+<h3 id="2-the-canonical-relation-cannot-live-in-math27">2. The canonical relation cannot live in $\mathbb{B}_{\Psi}$</h3>
+<p>Writing $\tilde H_{\Psi,1}=h_{t,1}e_t+i\vec h_{\Psi,1}$ and $\tilde H_{\Psi,2}=h_{t,2}e_t+i\vec h_{\Psi,2}$, the cross products cancel in the scalar part and the commutator is $[\tilde H_{\Psi,1},\tilde H_{\Psi,2}]=-2\vec h_{\Psi,1}\times\vec h_{\Psi,2}$: a real pure quaternion, so $\mathrm{Sc}[\tilde H_{\Psi,1},\tilde H_{\Psi,2}]=0$ identically. The commutator of two observables lies in $\mathrm{span}(\vec e_x,\vec e_y,\vec e_z)$, the spacelike part of the material sector, and never reaches the scalar direction. The canonical relation demands exactly that direction, $[\tilde H_{\Psi,1},\tilde H_{\Psi,2}]=i\frac{h}{2\pi}e_t$ with $\mathrm{Sc}(i\frac{h}{2\pi}e_t)=i\frac{h}{2\pi}\ne0$, so it can hold only if $h=0$: there is no Heisenberg pair in $\mathbb{B}_{\Psi}$. The obstruction is structural: the bracket of two observables is spacelike, and observables generate the space-like directions of $\mathbb{B}_{\Phi}$, never its time-like one. Checked on independent cases: for $\tilde H_{\Psi,1}=i\vec e_x$, $\tilde H_{\Psi,2}=i\vec e_y$ the commutator is $-2\vec e_z$.</p>
+<h3 id="3-what-fits-is-the-two-level-truncation-and-its-failures-are-diagnostic">3. What fits is the two-level truncation, and its failures are diagnostic</h3>
+<p>$\mathbb{B}\cong M_2(\mathbb{C})$ is finite-dimensional while a mode is not, so no full oscillator is represented; the part that is, is the truncation to the two lowest levels, with $\vec\Pi_{\mathrm{nil},x}=\lvert0\rangle\langle1\rvert=\frac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},y}=\lvert1\rangle\langle0\rvert=\frac12(i\vec e_x+\vec e_y)$ and $\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\lvert1\rangle_{*}\langle1\rvert=\frac12(e_t-i\vec e_z)$ — exactly the two-state system. The truncation is not faithful, and the failures say why: $[\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}]=\sigma_3=i\vec e_z\ne e_t$, so the canonical relation fails by boundary terms; the number operator is an idempotent, not an operator with integer spectrum; and the squeeze generator $\vec\Pi_{\mathrm{nil},x}^{\dagger2}-\vec\Pi_{\mathrm{nil},x}^{2}=0$ vanishes identically, because a two-level truncation cannot represent a two-photon process. Squeezing, the operation that most clearly distinguishes an oscillator from a two-state system, is therefore invisible in the truncation.</p>
+<h3 id="4-raising-and-lowering-straddle-the-sectors">4. Raising and lowering straddle the sectors</h3>
+<p>The truncation ladders split as $\vec\Pi_{\mathrm{nil},x}=\frac12i\vec e_x-\frac12\vec e_y$ and $\vec\Pi_{\mathrm{nil},y}=\frac12i\vec e_x+\frac12\vec e_y$: each is one $\mathbb{B}_{\Psi}$ element plus one $\mathbb{B}_{\Phi}$ element of equal magnitude, and conjugation flips the sign of the $\mathbb{B}_{\Phi}$ part while leaving the $\mathbb{B}_{\Psi}$ part fixed. That is the correct survival of raising and lowering: the operators that climb the spectrum are exactly the elements that straddle the two sectors. They are also nilpotent and null, $\vec\Pi_{\mathrm{nil},x}^{2}=0$ and $\langle\vec\Pi_{\mathrm{nil},x}\rangle_\natural=0$.</p>
+<h3 id="5-the-phase-is-the-sector-exchange-and-squeezing-is-a-boost">5. The phase is the sector exchange and squeezing is a boost</h3>
+<p>In the truncation $[\tilde\Pi_{\mathrm{id},-},\vec\Pi_{\mathrm{nil},x}]=-\vec\Pi_{\mathrm{nil},x}$, so the number operator generates the phase: $\exp(-i\theta_{\mathrm{cen}})$ rotates the $\mathbb{B}_{\Psi}$ quadrature $\tilde Q_1$ into the $\mathbb{B}_{\Phi}$ content of the amplitude and back — the oscillator's phase is literally the rotation that mixes the two sectors. Squeezing is the other structural entry: with quadratures $\tilde Q_1\mapsto\tilde Q_1\cosh r-\tilde Q_2\sinh r$ and $\tilde Q_2\mapsto\tilde Q_2\cosh r-\tilde Q_1\sinh r$, the boost of $\mathbb{B}_{\Phi}$ acts as $r'_{t,2}=\cosh\theta_{\mathrm{rpd}}r'_t-\sinh\theta_{\mathrm{rpd}}x$, $x_2=\cosh\theta_{\mathrm{rpd}}x-\sinh\theta_{\mathrm{rpd}}r'_t$, so the null combinations scale as $r'_t\pm x\mapsto\exp(\mp\theta_{\mathrm{rpd}})(r'_t\pm x)$. Identifying the oscillator's phase plane with the $(r'_t,x)$ plane by $\tilde Q_1\pm\tilde Q_2\leftrightarrow r'_t\pm x$ makes each squeeze a boost, and at the group level $Sp(2,\mathbb{R})\cong SU(1,1)$, the subgroup of $SL(2,\mathbb{C})$ fixing a space-like direction. Two cautions: the boost acts on $\mathbb{B}_{\Phi}$ while the quadratures are observables in $\mathbb{B}_{\Psi}$, and the osculating identification is by the phase plane and not by the sectors. The $su(1,1)$ itself closes as $[\tilde Q_{\mathrm{osc},1},\tilde Q_{\mathrm{osc},2}]=2i\tilde Q_{\mathrm{osc},3}$, its generators in $\mathbb{B}_{\Psi}$ and its brackets in $\mathbb{B}_{\Phi}$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The two sectors are the Hermitian and anti-Hermitian parts of one operator, not two oscillators.</li>
+<li>The commutator of two observables is a real spacelike vector with no scalar part, so the canonical relation has no solution in $\mathbb{B}_{\Psi}$.</li>
+<li>The algebra carries only the two-level truncation, whose commutator is $i\vec e_z$ and whose squeeze generator vanishes.</li>
+<li>Ladder operators straddle the sectors with equal magnitudes and are nilpotent.</li>
+<li>The phase is the sector exchange generated by $ie_t$, and squeezing is a boost of the spacelike stabilizer.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternionic oscillator is a two-level truncation plus a structural account of the sectors, not two oscillators in two sectors.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The oscillator algebra's setup with the $su(1,1)$ generators in full; the check cases of the commutator formula; the dynamical reading of the phase; the group-theoretic asides; the open questions; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the sector claim and its refutation; the commutator obstruction with the boxed scalar-part identity; the truncation with its three diagnostic failures; the straddling ladders; and the phase and squeeze readings.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QED Piece: One Charge Matrix and the Charge Table It Fixes (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The electromagnetic interaction contributes one row to the forty-seven, containing every charged field in the content through one matrix whose…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes-simplified"><strong>The QED Piece: One Charge Matrix and the Charge Table It Fixes (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The electromagnetic interaction contributes one row to the forty-seven, containing every charged field in the content through one matrix $Q$ whose entries are fixed by the hypercharges — the matrix is not a parameter but a table, and the table is the charge assignment of the twelve species:</p>
+<p>$$
+\mathcal{L}_{\mathrm{QED}}=-e\sum_f\bar{\tilde\Xi}\gamma_\mu Q_f\tilde\Xi\,A_\mu,\qquad Q=\mathrm{diag}\Bigl(\tfrac23,\tfrac23,\tfrac23,-\tfrac13,-\tfrac13,-\tfrac13,-1,-1,-1,0,0,0\Bigr).
+$$</p>
+<p>One row and not twelve because the piece is one monomial with one coupling and one matrix, the twelve species entering as the entries of the matrix — a reader who writes twelve separate terms has written the same row expanded.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-charge-table-and-the-rule-behind-it">1. The charge table, and the rule behind it</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Species</th>
+<th>$T_3$</th>
+<th>$Y$</th>
+<th>$Q=T_3+Y$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$u,c,t$</td>
+<td>$+\tfrac12$</td>
+<td>$+\tfrac16$</td>
+<td>$+\tfrac23$</td>
+</tr>
+<tr>
+<td>$d,s,b$</td>
+<td>$-\tfrac12$</td>
+<td>$+\tfrac16$</td>
+<td>$-\tfrac13$</td>
+</tr>
+<tr>
+<td>$e,\mu,\tau$</td>
+<td>$-\tfrac12$</td>
+<td>$-\tfrac12$</td>
+<td>$-1$</td>
+</tr>
+<tr>
+<td>$\nu_e,\nu_\mu,\nu_\tau$</td>
+<td>$+\tfrac12$</td>
+<td>$-\tfrac12$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rule is $Q=T_3+Y$, with $T_3$ the weak isospin of the left-handed component and $Y$ the hypercharge, and every entry is a rational number fixed by the two columns on its left.</p>
+<p>The matrix is diagonal because the photon couples to the charge and the charge is a property of the species: no charged current flows through the photon at tree level, since the photon is neutral, and a flavour-changing photon coupling would need an off-diagonal entry in $Q$, which is diagonal in the mass basis by construction.</p>
+<h3 id="2-what-the-table-fixes">2. What the table fixes</h3>
+<p>The charges of the composite states: a proton is $uud$, so its charge is $\tfrac23+\tfrac23-\tfrac13=+1$, and a neutron is $udd$, so $\tfrac23-\tfrac13-\tfrac13=0$ — the neutrality of the hydrogen atom is then the statement that the electron's $-1$ cancels the proton's $+1$, and it follows from the same table.</p>
+<p>The anomaly conditions: the sum of the charges over a generation, weighted by colour and by chirality, vanishes — the table is not arbitrary, since a different assignment would produce a triangle anomaly and the theory would not be renormalisable, and the condition is a constraint on the content and not a piece of the list. The relation to the weak couplings: $e=g\sin\theta_W$, so the QED coupling is not independent of the two unbroken ones but the combination that survives the rotation, which is why the row costs one constant and not a new pair.</p>
+<p>The charge of the $W$ is $\pm1$, and its coupling to the photon is not in this row: it is a triple gauge vertex inside the field strength, counted among the six gauge self-interaction vertices — the distinction the census makes everywhere, a fermion–fermion–photon structure being a row and a three-gauge structure not being one.</p>
+<h3 id="3-what-the-row-does-not-fix">3. What the row does not fix</h3>
+<p>It does not fix the masses: the charge matrix is flavour-blind within a charge class, since $u$, $c$ and $t$ share one entry and the row cannot tell them apart, and the masses are nine separate rows from the Yukawa term. It does not fix the mixing: the photon coupling is diagonal in the mass basis, so there is no electromagnetic analogue of $V_{\mathrm{CKM}}$, and a reader who expects a mixing matrix in QED is expecting the charged current's structure where the gauge field is neutral. It does not fix the value of $e$: the row carries the symbol and not the number, the value being a measurement and belonging to the data boundary.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>QED is one row: one monomial, one coupling $e$, and one diagonal matrix $Q$ whose four distinct entries are $\tfrac23$, $-\tfrac13$, $-1$ and $0$.</li>
+<li>The entries are not free — $Q=T_3+Y$ fixes them from the weak isospin and hypercharge columns, so the matrix is a table.</li>
+<li>The table yields the proton's $+1$ and the neutron's $0$ as sums of three entries, and its charge sums cancel per generation, which is the anomaly condition on the content.</li>
+<li>The coupling is not independent but $e=g\sin\theta_W$, which is why the row costs one constant, while the $W$'s coupling to the photon is a triple vertex and not a row.</li>
+<li>The row is diagonal and flavour-blind, so it fixes neither a mass nor a mixing matrix nor the numerical value of $e$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Electromagnetism is one row carrying one constant and one diagonal charge matrix whose entries are all fixed by $Q=T_3+Y$, so the row fixes the charge table and the proton and neutron charges while fixing no mass and no mixing.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the ten numbered checks, and the cross-references to the census, coefficient, gauge-self-interaction and data-boundary articles.</li>
+</ul>
+<p>Kept: the claim with the boxed row and the diagonal matrix; the one-row-not-twelve reason; the standing; the full four-row charge table; the $Q=T_3+Y$ rule; the diagonal argument with the tree-level and mass-basis reasons; the proton and neutron arithmetic with hydrogen neutrality; the anomaly condition and its non-renormalisability consequence; $e=g\sin\theta_W$; the $W$'s $\pm1$ charge and its triple-vertex status; and all three "does not fix" statements including the $V_{\mathrm{CKM}}$ comparison and the data-boundary remark.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

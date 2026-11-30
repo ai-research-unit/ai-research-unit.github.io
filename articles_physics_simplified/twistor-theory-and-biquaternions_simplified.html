@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twistor Theory and Biquaternions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Twistor space and the biquaternion algebra share the same spinor foundation — is exactly the Dirac module — but they are different module…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="twistor-theory-and-biquaternions-simplified"><strong>Twistor Theory and Biquaternions (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/twistor-theory-and-biquaternions.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Twistor space and the biquaternion algebra share the same spinor foundation — $T=S\oplus\bar S$ is exactly the Dirac module $\Delta_\Phi$ — but they are different module structures on $\mathbb C^{4}$, twistor space has no product, and the two programmes diverge in group, in what complexification means and in what the equations are for: the honest agreement is the null cone, not an identification.</p>
+<p><strong>Symbols:</strong> $T\cong\mathbb C^{4}$ twistor space with $Z=(\omega_A,\pi_{\bar A})$, $A,\bar A\in\{0,1\}$, $\omega$ left-handed and $\pi$ right-handed two-spinors, $\mathbb{PT}=\mathbb{CP}^{3}$ projective twistor space; $S=\mathbb C^{2}$ the left-handed Weyl module, $\bar S$ its conjugate, $S^{*}$ the dual, $\Delta_\Phi$ the Dirac module; $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the biquaternion algebra, $\tilde Q$ an element, $\tilde U\in SL(2,\mathbb C)$ with image $A$, $\tilde Q^{*}$ conjugation, $\tilde Q^{\natural}$ the natural adjoint; $\langle\tilde Q\rangle_{\natural}=\sum_\imath Q_\imath^{2}=\det\mathsf M_2(\tilde Q)$ the biquaternion norm; $h$ the Hermitian form of inertia $(2,2)$, $x_{A\bar A}$ a point of complexified Minkowski space, $\det(x-y)$ the interval, $\varepsilon_{\bar A\bar B}$ the invariant spinor form, $p_{A\bar A}=\bar\pi_A\pi_{\bar A}$ a null momentum; $\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$ the reduced biquaternions with characters $(\digamma_{\mathrm{chr}},\imath)$ and idempotents $\Pi_\pm=\frac12(1\pm j)$; $\varepsilon$ the spinor-module invariant form; $i$ the scalar imaginary of $\mathbb B$ versus the twistor's $i$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-shared-foundation-is-the-dirac-module">1. The shared foundation is the Dirac module</h3>
+<p>The corpus's spinor article develops $\mathbb B\cong M_2(\mathbb C)$, its unique simple module $S=\mathbb C^{2}$ and the Dirac module; every one of those objects is a twistor-theory object, and this is the honest common ground: $T=S\oplus\bar S=(\frac12,0)\oplus(0,\frac12)=\Delta_\Phi$. A twistor is a Dirac spinor on which the conformal group, not merely the Lorentz group, acts; the extra structure distinguishing a twistor from a Dirac spinor is the incidence relation and the Hermitian form. Both programmes therefore start from the same representation-theoretic fact and inherit the same kinematics of the double cover.</p>
+<h3 id="2-three-module-structures-on-the-same-math36">2. Three module structures on the same $\mathbb C^{4}$</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Space</th>
+<th>Action of $SL(2,\mathbb C)$</th>
+<th>Isomorphism class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B$</td>
+<td>left multiplication, $\tilde Q\mapsto\tilde U\tilde Q$</td>
+<td>$S\oplus S=(\frac12,0)\oplus(\frac12,0)$</td>
+</tr>
+<tr>
+<td>$\mathbb B$</td>
+<td>conjugation, $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$</td>
+<td>$S\otimes\bar S=(\frac12,\frac12)$</td>
+</tr>
+<tr>
+<td>$T$</td>
+<td>fundamental representation of $SU(2,2)$, restricted</td>
+<td>$S\oplus\bar S=(\frac12,0)\oplus(0,\frac12)=\Delta_\Phi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>It is tempting to identify the two four-dimensional complex spaces and say twistor space "is" the algebra, but the table forbids it: the first line is the algebra as a module over itself, the second is the vector representation carried by the material sector $\mathbb B_\Phi$, and the third is the twistor (Dirac) module. The third line's concrete form is $\omega\mapsto A\omega$ and $\pi\mapsto(A^{\dagger})^{-1}\pi$, the second factor being the conjugate defining representation in disguise, since $(A^{\dagger})^{-1}=\epsilon\bar A\epsilon^{-1}$; under $SU(2,2)$ this becomes the conformal action. A caution about the symbol $i$: in the framework $i$ is the scalar imaginary of $\mathbb B$, whose appearance in the time coordinate $ir'_t$ is what makes the signs Lorentzian, while in the incidence relation $i$ is a fixed numerical factor — the two are not the same object.</p>
+<h3 id="3-why-two-spaces-parity-and-incidence">3. Why two spaces: parity and incidence</h3>
+<p>The pair $S\oplus\bar S$ is usually read as two chiralities, which is correct but incomplete, because two different reasons produce it. The first is parity: $S=(\frac12,0)$ and $\bar S=(0,\frac12)$ are the two inequivalent conjugate representations, and parity and complex conjugation exchange them. The second is incidence: in the twistor programme the two components are of opposite chirality but are not two independent chiral fields — the second is the dual of the first, so $T\cong S\oplus S^{*}$, the same splitting because $S^{*}\cong\bar S$. The incidence relation $\omega_A=i\sum_{\bar A}x_{A\bar A}\pi_{\bar A}$ then has a mechanical reading: the co-spinor $\pi$ fixes the null four-momentum of the ray, $p_{A\bar A}=\bar\pi_A\pi_{\bar A}$. The Hermitian form is the pairing of the two spaces, crosswise — the $\omega$ of one twistor with the $\pi$ of the other and vice versa — with matrix $\begin{pmatrix}0&amp;I_2\\ I_2&amp;0\end{pmatrix}$ and eigenvalues $+1,+1,-1,-1$, complex inertia $(2,2)$, and inertia $(4,4)$ on the underlying real space. The two reasons coincide because in four dimensions with the $\varepsilon$ form $S^{*}\cong\bar S$: the dual of a left-handed spinor is right-handed.</p>
+<h3 id="4-no-product-on-twistor-space">4. No product on twistor space</h3>
+<p>An algebra is a vector space with a product; twistor space has the vector space and not the product — no product $T\times T\to T$ is defined or used, and there is no unit. Four operations do the work a product does elsewhere, and none multiplies two twistors into a twistor: the tensor product $S\otimes\bar S$, which is the vector representation $(\frac12,\frac12)$ and the tangent space of spacetime, a product of two spinor spaces rather than of twistors; the exterior square $\wedge^{2}T$, where a decomposable bivector $Z\wedge W$ determines a point of the Klein quadric in $\mathbb P(\wedge^{2}T)$, complexified compactified Minkowski space; the incidence composition $\omega=ix\pi$, which is an off-diagonal action of the space of $2\times2$ matrices, external to $T$; and the pointwise product of holomorphic functions, since the nonlinear graviton and the Ward correspondence deform the complex structure and the deformed object is a sheaf of algebras of functions. The bivector statement was checked: for two points $x,y$, the lines $L_x,L_y\subset\mathbb{PT}$ meet in a nonzero twistor exactly when $\det(x-y)=0$, verified on a hundred random pairs. So every comparison in the article is of modules, of groups or of null structures; none can be a comparison of products, and the absence is not a gap in twistor theory but its design.</p>
+<h3 id="5-the-reduced-biquaternions-as-a-module-and-the-null-cone">5. The reduced biquaternions as a module, and the null cone</h3>
+<p>The reduced biquaternions $\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$ act on a twistor as $(\digamma_{\mathrm{chr}},\imath)\cdot(\omega,\pi)=(\digamma_{\mathrm{chr}}\omega,\imath\pi)$; on invertible elements with $\digamma_{\mathrm{chr}}\mu\neq0$ this is a two-dimensional torus of independent rescalings, and on projective twistor space only the ratio survives. Verified on a hundred random elements and vectors: additivity holds to $2\times10^{-15}$, the idempotent relations $\Pi_+^{2}=\Pi_+$, $\Pi_-\Pi_+=0$, $\Pi_++\Pi_-=1$ hold, and the action is injective. What is absent: for every $y\in\mathbb B_{\mathrm{red}}$ both off-diagonal blocks vanish, $\Pi_-y\Pi_+=\Pi_+y\Pi_-=0$, so the algebra cannot move a twistor from one chirality to the other; and the same holds for the full algebra, where $\mathbb B\cong\mathrm{End}(S)$ acts on $T=S\oplus\bar S$ without mixing the factors. The caveat: as bare complex vector spaces $T\cong\mathbb C^{4}\cong\mathbb B_{\mathrm{red}}\oplus\mathbb B_{\mathrm{red}}$ is trivial, so the content is in the module structures, not the dimensions. The one substantive geometric agreement is the null cone: on the biquaternion side the norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_\imath Q_\imath^{2}=\det\mathsf M_2(\tilde Q)$ is the light cone, and on the twistor side the same projective space and spinor lines carry the metric through incidence; but the quadrics are different objects, the biquaternion norm being a symmetric plain bilinear form where the twistor's is Hermitian of inertia $(2,2)$, and the null directions projectivise to the celestial two-sphere $S^{2}=\mathbb{CP}^{1}$.</p>
+<h3 id="6-where-the-aims-diverge">6. Where the aims diverge</h3>
+<p>The differences are not algebraic errors on either side but differences in purpose. Group: twistor theory is conformally invariant, with the fifteen-dimensional conformal group $SO(2,4)$ realised linearly on $T$ by $SU(2,2)$, of which the Lorentz group is the six-dimensional subgroup preserving a chosen point. Complexification: the framework's observable sector $\mathbb B_\Phi$ is real — imaginary scalar part $ir'_t$, real spatial part — and its complex structure is a physical object, whereas the twistor programme complexifies spacetime outright. Field equations: the framework writes wave equations in the algebra, the biquaternion Maxwell and Dirac equations with mass terms, at a point of $\mathbb B_\Phi$ or of $\mathbb B$, while twistor theory's deepest result, the nonlinear graviton, reduces half-flat Ricci-flat complex spacetimes to deformed twistor spaces. So the framework's representation theory contains the twistor's module but not its programme: no self-duality reduction, no deformed complex structure, no conformal linearisation of the metric content.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim twistor space is the biquaternion algebra: they are different modules on the same $\mathbb C^{4}$. It does not claim twistor space has a product: it has none, by design. It does not claim the two null cones are the same quadric: one is symmetric, one Hermitian. It does not claim the reduction is a defect for the reduced case: the full algebra does not mix chiralities either. It does not claim the programmes are equivalent: the groups, the complexification and the equations differ. It does not claim the framework reproduces the nonlinear graviton or the Ward correspondence.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Twistor space $T=S\oplus\bar S$ is exactly the biquaternion framework's Dirac module, which is the honest common ground.</li>
+<li>The two spaces are different module structures on the same $\mathbb C^{4}$ — left multiplication, conjugation, and the fundamental $SU(2,2)$ action — so they are not the same object.</li>
+<li>The pair's two factors arise from parity and from incidence, with $T\cong S\oplus S^{*}$ and the crosswise Hermitian form of inertia $(2,2)$ complex and $(4,4)$ real.</li>
+<li>Twistor space carries no product; four other operations, including the exterior square checked on a hundred random pairs, do the work instead.</li>
+<li>The reduced biquaternions act by independent rescalings with additivity to $2\times10^{-15}$ but cannot mix chiralities, the null cone is the one real agreement, and group, complexification and field equations diverge.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Twistor space and the biquaternion algebra share the Dirac module and the null cone but are different structures — no product on the twistor side, no chirality mixing on the algebra side, and different groups and purposes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The spinor-module article's derivations; the two further senses of <em>twistor</em>; notation and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the shared module; the three-module table with the $i$ caution; parity and incidence with the crosswise form; the four operations and the hundred-pair check; the reduced-biquaternion action with $2\times10^{-15}$ and the idempotents; the null-cone agreement and the $S^{2}$ reading; the three divergences; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

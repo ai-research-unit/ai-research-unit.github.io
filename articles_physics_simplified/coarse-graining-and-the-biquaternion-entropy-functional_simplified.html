@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coarse-Graining and the Biquaternion Entropy Functional (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The entropy functional of the informational sector, (twice the scalar part of the state times its logarithm, the density), depends on the state…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="coarse-graining-and-the-biquaternion-entropy-functional-simplified"><strong>Coarse-Graining and the Biquaternion Entropy Functional (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The entropy functional of the informational sector $\mathbb{B}_{\Psi}$, $\mathcal{S}(\tilde{Ϛ}_{\Psi})=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$ (twice the scalar part of the state times its logarithm, $\tilde{Ϛ}_{\Psi}$ the density), depends on the state only through its biquaternion norm — $\mathcal{S}=h\bigl(\sqrt{1-4\,\mathrm{Sc}\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}\bigr)$, with $h$ the binary entropy function — so that zero entropy and the zero-divisor cone are the same locus, and a coarse-graining, being a conditional expectation (a unital completely positive idempotent map), can only increase that entropy, never decrease it.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-state-space-and-the-biquaternion-norm-as-depth-inside-the-cone">1. The state space, and the biquaternion norm as depth inside the cone</h3>
+<p>A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})\in\mathbb{B}_{\Psi}$ with $\vec s_{\Psi}=r_1\vec e_x+r_2\vec e_y+r_3\vec e_z\in\mathbb{R}^{3}$ the Bloch vector ($e_t$ the algebra's unit); its scalar part is real, its vector part purely imaginary, and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$. Positivity is exactly the closed unit ball, $\tilde{Ϛ}_{\Psi}\ge0\Leftrightarrow\lvert\vec s_{\Psi}\rvert\le1$, so the states form the Bloch ball, whose boundary sphere is the pure states, the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\tfrac12(e_t\pm i\vec u)$, $\lvert\vec u\rvert=1$, $\tilde\Pi_{\mathrm{id},1,2}^{2}=\tilde\Pi_{\mathrm{id},1,2}$, with $\tilde\Pi_{\mathrm{id},1}\tilde\Pi_{\mathrm{id},2}=0$ and $\tilde\Pi_{\mathrm{id},1}+\tilde\Pi_{\mathrm{id},2}=e_t$.</p>
+<p>The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath}Q_{\imath}^{2}$ evaluates on a state to a scalar multiple of the identity:</p>
+<p>$$
+\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14\bigl(1-\lvert\vec s_{\Psi}\rvert^{2}\bigr)e_t .
+$$</p>
+<p>This single identity carries the geometry: the norm is positive inside the ball, zero on its boundary and negative outside, so the state space is exactly the unit-weight slice of the future cone, and its boundary is the zero-divisor cone — the pure states are the elements of $\mathbb{B}_{\Psi}$ that fail to be invertible. The norm measures how far inside the cone a state lies, and its vanishing is the algebraic statement of purity. Three numbers coincide: the norm, the deviation from idempotency $\tilde{Ϛ}_{\Psi}^{2}-\tilde{Ϛ}_{\Psi}=\tfrac14(\lvert\vec s_{\Psi}\rvert^{2}-1)e_t$, and the purity $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}^{2})=\tfrac12(1+\lvert\vec s_{\Psi}\rvert^{2})$, all being readings of $\lvert\vec s_{\Psi}\rvert^{2}$.</p>
+<h3 id="2-the-entropy-functional-built-from-the-algebras-own-logarithm-and-singular-exactly-at-purity">2. The entropy functional: built from the algebra's own logarithm, and singular exactly at purity</h3>
+<p>The logarithm exists exactly on the invertibles $\mathbb{B}^{\times}=\{\tilde Q:\langle\tilde Q\rangle_{\natural}\neq0\}$ and on no larger set — the polar decomposition $\tilde Q=R\exp(\Theta\vec u)$, $R=\sqrt{\langle\tilde Q\rangle_{\natural}}$, failing precisely at zero norm — and it is not unique, its fibre being all $L$ with $\exp L=\tilde Q$; for a positive state the spectral branch is the one that makes the entropy real. Hence a state in the ball's interior has $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})e_t\neq0$ and a logarithm, while a pure state has zero norm, is a zero divisor, has no logarithm, and the entropy is defined there only by continuity. The locus where the functional is analytically singular is exactly the locus of purity — the geometric content of the whole subject.</p>
+<p>In its own basis, with $\vec u_s=\vec s_{\Psi}/\lvert\vec s_{\Psi}\rvert$,</p>
+<p>$$
+\tilde{Ϛ}_{\Psi}=\eta_{+}\tilde\Pi_{\mathrm{id},1}(\vec u_s)+\eta_{-}\tilde\Pi_{\mathrm{id},2}(\vec u_s),\qquad \eta_{\pm}=\tfrac12(1\pm\lvert\vec s_{\Psi}\rvert),
+$$</p>
+<p>the classical probabilities of the two pointer outcomes, non-negative and summing to one; $\log\tilde{Ϛ}_{\Psi}=(\log\eta_{+})\tilde\Pi_{\mathrm{id},1}+(\log\eta_{-})\tilde\Pi_{\mathrm{id},2}$ is the principal branch, and with $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2})=\tfrac12$,</p>
+<p>$$
+\mathcal{S}(\tilde{Ϛ}_{\Psi})=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=-\eta_{+}\log\eta_{+}-\eta_{-}\log\eta_{-}=h(\lvert\vec s_{\Psi}\rvert),\qquad h(r_x)=-\tfrac{1+r_x}{2}\log\tfrac{1+r_x}{2}-\tfrac{1-r_x}{2}\log\tfrac{1-r_x}{2},
+$$</p>
+<p>with $h(0)=\log2$ and $h(1)=0$. A real number, computed from the algebra's product, logarithm and trace — the classical Shannon entropy of the two-outcome distribution. Checked on the interior superposition $\tilde{Ϛ}_{\Psi}=\tfrac12(\tilde\Pi_{\mathrm{id},1}(\vec e_x)+\tilde\Pi_{\mathrm{id},1}(\vec e_y))$, where $\lvert\vec s_{\Psi}\rvert=1/\sqrt2$ and both routes give</p>
+<p>$$
+\mathcal{S}=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=0.4164955307\ldots,
+$$</p>
+<p>matching $h(1/\sqrt2)$ to machine precision.</p>
+<p>Three elemental properties: the range $0\le\mathcal{S}\le\log2$, lower bound exactly on the pure states and upper exactly at $\tilde{Ϛ}_{\Psi}=\tfrac12e_t$ ($\eta_{\pm}=\tfrac12$); symmetry under $\eta_{+}\leftrightarrow\eta_{-}$, i.e. $\vec s_{\Psi}\mapsto-\vec s_{\Psi}$, and invariance under every rotation of the ball, being a function of the radius; and concavity, $\mathcal{S}(p\tilde{Ϛ}_{\Psi,1}+(1-p)\tilde{Ϛ}_{\Psi,2})\ge p\mathcal{S}(\tilde{Ϛ}_{\Psi,1})+(1-p)\mathcal{S}(\tilde{Ϛ}_{\Psi,2})$ — a mixture is never less entropic than the average of its constituents, the elementary second law for the sector. The comparison is against the average, not each constituent: mixing the maximally mixed state equally with a pure state gives $\mathcal{S}=h(\tfrac12)=0.5623351$, below the $\log2=0.6931472$ of the maximally mixed state alone. The functional is in nats; multiplying by $k_B$ gives a thermodynamic entropy, the unit a convention of thermodynamics and not of the algebra.</p>
+<h3 id="3-the-central-identity-entropy-is-a-function-of-the-biquaternion-norm">3. The central identity: entropy is a function of the biquaternion norm</h3>
+<p>Inverting the norm identity gives $\lvert\vec s_{\Psi}\rvert=\sqrt{1-4\,\mathrm{Sc}\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}$, and substituting,</p>
+<p>$$
+\mathcal{S}(\tilde{Ϛ}_{\Psi})=h\Bigl(\sqrt{1-4\,\mathrm{Sc}\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}\Bigr).
+$$</p>
+<p>The entropy of a state is a function of its biquaternion norm and of nothing else — the norm is the quantitatively meaningful invariant, the entropy a monotone reparametrisation of it. Three consequences: zero entropy is the zero-divisor cone ($\mathcal{S}=0\Leftrightarrow\lvert\vec s_{\Psi}\rvert=1\Leftrightarrow\langle\cdot\rangle_{\natural}=0$, the pure states being informationless because non-invertible); the entropy strictly increases with the norm on the positive cone, from zero at the boundary to $\log2$ at the centre where $\langle\cdot\rangle_{\natural}$ reaches $\tfrac14e_t$, with $\partial\mathcal{S}/\partial\,\mathrm{Sc}\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=2\,\mathrm{artanh}\lvert\vec s_{\Psi}\rvert/\lvert\vec s_{\Psi}\rvert&gt;0$; and it is invariant under every operation preserving the norm, in particular rotor conjugation. The same holds for a coarse-grained state, since that is a state — which is what makes the coarse-grained entropy tractable: the second law reduces to a statement about the norm of the image.</p>
+<h3 id="4-a-coarse-graining-is-a-conditional-expectation">4. A coarse-graining is a conditional expectation</h3>
+<p>A coarse-graining is a map $\Xi:\mathbb{B}_{\Psi}\to\mathbb{B}_{\Psi}$ with four conditions, each operational: linearity (a coarse-graining of a mixture is the mixture of coarse-grainings, the description acting on the preparation); complete positivity (positivity preserved jointly with any reference system, which distinguishes a physical operation); preservation of the scalar part, $2\,\mathrm{Sc}(\Xi(\tilde{Ϛ}_{\Psi}))=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, equivalently $\Xi^{*}(e_t)=e_t$, so a state goes to a state; and idempotency and unitality, $\Xi\circ\Xi=\Xi$ (discarding a distinction twice is discarding it once) and $\Xi(e_t)=e_t$ (the maximally mixed state is already as coarse as possible).</p>
+<p>Such a map is a conditional expectation: it projects the state space onto the states of a commutative subalgebra — the quantities the description retains. For a single qubit the commutative subalgebras are two-dimensional, generated by a pair of orthogonal idempotents, and the expectation onto the one generated by $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$ is the fully dephasing map</p>
+<p>$$
+\Xi_{\vec u}(\tilde{Ϛ}_{\Psi})=\tilde\Pi_{\mathrm{id},1}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},1}(\vec u)+\tilde\Pi_{\mathrm{id},2}(\vec u)\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id},2}(\vec u),
+$$</p>
+<p>which on the Bloch vector acts by $\vec s_{\Psi}\mapsto(\vec u\cdot\vec s_{\Psi})\vec u$, annihilating the transverse component and retaining the axial one; the image is the diameter of the ball along $\vec u$, the classical bit retained.</p>
+<p>The binary limitation must be said plainly: a coarse-graining of a single qubit is binary, for an algebraic reason and not a shortcoming — $\mathbb{B}_{\Psi}$ has only two orthogonal idempotents at a time, so a commutative subalgebra of $\mathbb{B}$ is at most two-dimensional and an expectation retains at most one classical bit. A partition into three or more basis operators is not a conditional expectation of $\mathbb{B}$ and has no image in the sector; it requires $\mathbb{B}^{\otimes n}$. What the single-qubit framework supplies is the <em>mechanism</em> — the conditional expectation, its idempotency, its contraction of the ball — and that is what the entropy functional needs.</p>
+<p>The coarse-grained entropy is the functional on the image, and for $\Xi_{\vec u}$ the image has eigenvalues $p_{\pm}=\tfrac12(1\pm\vec u\cdot\vec s_{\Psi})$, so</p>
+<p>$$
+\mathcal{S}_{\mathrm{cg}}[\tilde{Ϛ}_{\Psi};\Xi_{\vec u}]=-p_{+}\log p_{+}-p_{-}\log p_{-}=h(\lvert\vec u\cdot\vec s_{\Psi}\rvert),
+$$</p>
+<p>the entropy of the classical record, depending on the retained component alone.</p>
+<h3 id="5-monotonicity-the-contraction-plus-the-monotone-radius">5. Monotonicity: the contraction plus the monotone radius</h3>
+<p>Coarse-graining cannot decrease the entropy, and the proof has two standard steps. First, a unital completely positive map preserving the scalar part is a contraction of the Bloch ball — the Kadison–Schwarz inequality $\Xi(\tilde Q)^{2}\le\Xi(\tilde Q^{2})$ gives, on taking twice the scalar part and using the preservation,</p>
+<p>$$
+2\,\mathrm{Sc}(\Xi(\tilde Q)^{2})\le2\,\mathrm{Sc}(\Xi(\tilde Q^{2}))=2\,\mathrm{Sc}(\tilde Q^{2}),
+$$</p>
+<p>which at $\tilde Q=\tilde{Ϛ}_{\Psi}$ is the purity inequality, and by the purity formula exactly $\lvert\vec s_{\Psi,\Xi}\rvert\le\lvert\vec s_{\Psi}\rvert$: the map does not push a state outward (equivalently it is a contraction in the trace distance, half the Euclidean distance between Bloch vectors for a qubit). Second, $h$ is decreasing on $[0,1]$. Composing,</p>
+<p>$$
+\mathcal{S}(\Xi(\tilde{Ϛ}_{\Psi}))=h(\lvert\vec s_{\Psi,\Xi}\rvert)\ge h(\lvert\vec s_{\Psi}\rvert)=\mathcal{S}(\tilde{Ϛ}_{\Psi}).
+$$</p>
+<p>The inequality is strict unless the state already lies in the image of $\Xi$, so a genuine coarse-graining strictly increases the entropy of every state outside it.</p>
+<p>Unitality matters: a completely positive map preserving the scalar part but not unital can <em>lower</em> the entropy — that is refrigeration, exporting entropy to an environment, and it is not a coarse-graining in this sense, which keeps no ledger of what it exported.</p>
+<p>The dephasing family interpolates between the identity and the coarse-graining: at strength $p\in[0,1]$ along $\vec u$, $\vec s_{\Psi}\mapsto(1-p)\vec s_{\Psi}+p(\vec u\cdot\vec s_{\Psi})\vec u$, so $\lvert\vec s_{\Psi,\mathrm{cg}}\rvert^{2}=(\vec u\cdot\vec s_{\Psi})^{2}+(1-p)^{2}(\lvert\vec s_{\Psi}\rvert^{2}-(\vec u\cdot\vec s_{\Psi})^{2})\le\lvert\vec s_{\Psi}\rvert^{2}$, with equality only at $p=0$ or for states already on the axis; the entropy increases monotonically with $p$, from $\mathcal{S}(\tilde{Ϛ}_{\Psi})$ to $h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$, maximised over the axis by $\vec u\perp\vec s_{\Psi}$, which returns $\log2$. In continuous time, with $\Gamma$ a decay per unit material length $r'_t=ct'$ ($c$ the speed of light, $t'$ the time), $s(r'_t)=\sqrt{s_\parallel^{2}+s_\perp(r'_t)^{2}}$, $s_\perp(r'_t)=\exp(-\Gamma r'_t)s_\perp(0)$,</p>
+<p>$$
+\frac{d}{dr'_t}\mathcal{S}(\tilde{Ϛ}_{\Psi}(r'_t))=-\frac{ds}{dr'_t}\mathrm{artanh}\,s=\Gamma\frac{s_\perp(r'_t)^{2}}{s(r'_t)}\mathrm{artanh}\,s(r'_t)\ge0,
+$$</p>
+<p>supported by the instantaneous transverse component — the initial component alone overstates the rate at every $r'_t&gt;0$. The decisive check uses $\vec s_{\Psi}=(0.3,0.4,0.5)$, $\vec u=\vec e_z$, $\Gamma=0.7$, so $s_\parallel=0.5$, $s_\perp(0)=0.5$: at $r'_t=1$ the finite-difference derivative is $0.0487233141$, matching $\Gamma s_\perp(r'_t)^{2}\mathrm{artanh}\,s(r'_t)/s(r'_t)=0.0487233141$, whereas using $s_\perp(0)$ gives $0.1975827817$. On the earlier superposition with $\vec u=\vec e_z$ the axial part vanishes, $s_\perp=s$, and at $r'_t=0$ the rate is $\Gamma r\,\mathrm{artanh}\,r=0.4362576681$ — that case cannot separate the two interpretations, which is why the state with $s_\parallel\neq0$ is decisive. The rate vanishes when the transverse component vanishes and at the maximally mixed state, and diverges on the boundary sphere off the pointer axis — where $\mathrm{artanh}\,s$ blows up while the transverse component stays positive: a nearly pure state nearly orthogonal to the axis has the most information left to lose and loses it fastest, so the rate is unbounded above over the ball with no finite maximum.</p>
+<h3 id="6-fine-and-coarse-liouville-and-why-the-pair-is-needed">6. Fine and coarse: Liouville, and why the pair is needed</h3>
+<p>Reversible flow preserves the fine-grained entropy. A reversible evolution is a rotor conjugation $\tilde{Ϛ}_{\Psi}(r'_t)=\tilde Q(r'_t)\tilde{Ϛ}_{\Psi}(0)\tilde Q(r'_t)^{*}$ with $\tilde Q\tilde Q^{*}=e_t$; it rotates the Bloch vector without changing its length, so $\mathcal{S}$ and the biquaternion norm are invariant — the biquaternion form of Liouville's theorem, the fine-grained description carrying a constant amount of information that the flow merely permutes.</p>
+<p>Coarse-graining produces the increase. Applying a fixed $\Xi$ to the reversible flow gives $\mathcal{S}_{\mathrm{cg}}(r'_t)\ge\mathcal{S}(\tilde{Ϛ}_{\Psi}(0))$ at every instant, but it need not grow: the rotor can carry the transverse component onto the axis and back, so the coarse-grained entropy oscillates with no trend, and a single application raises it once and then leaves it fixed ($\Xi$ idempotent). Neither a reversible flow nor a fixed coarse-graining produces a monotone increase alone; what does is a one-parameter family of contractions applied along the flow — the dephasing semigroup being the canonical example, and for it the entropy rises monotonically. Both are needed for the inequality to bite, and the second law of the sector is a statement about the pair, exactly the classical structure of the Gibbs and Boltzmann entropies in the algebra's own instruments. Quantitatively, the fine-grained value is the conserved reference, the rate is as above, and the total production over infinite time is $h(\lvert\vec u\cdot\vec s_{\Psi}(0)\rvert)-h(\lvert\vec s_{\Psi}(0)\rvert)$, the retained bit's entropy less the state's.</p>
+<p>Why the fine-grained value is the right reference: for a preparation $\tilde{Ϛ}_{\Psi}=\sum_a w_a\tilde\Pi_{\mathrm{id}}(\vec u_a)$ with weights $w_a$, the standard theorem gives $\mathcal{S}(\tilde{Ϛ}_{\Psi})\le H(w)=-\sum_a w_a\log w_a$, with equality exactly for the spectral ensemble — so the fine-grained entropy is the minimum over preparations, the least coarse description the state admits. Verified on the three-point ensemble $w=(0.5,0.3,0.2)$, $\vec u=(\vec e_x,\vec e_y,-\vec e_z)$: $\lvert\vec s_{\Psi}\rvert=0.6164414$, $\mathcal{S}=0.4887927$, $H=1.0296530$. Merging the first two into one basis operator of weight $0.8$ gives the ensemble $\{\vec e_x,\vec e_y\}\mid\{-\vec e_z\}$ assembling a <em>different</em> state, radius $\sqrt{0.68}=0.8246211$ and entropy $0.2971592$, against which the merged $H=0.5004024&gt;0.2971592$ — merging lowers $H$ (from $1.0296530$ to $0.5004024$) and moves the assembled state outward, so both ends change; the bound holds at either level, and what it does not license is reading the merged $H$ against the entropy of the unmerged state.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim a quantum entropy: the treatment is classical, the entropy the Shannon entropy of a coarse description; $\mathcal{S}$ coincides numerically on the matrix representative with the von Neumann entropy of that $2\times2$ density matrix, and the reader should not be misled by the coincidence — that entropy and the entropies of POVMs and entanglement belong elsewhere in the corpus.</li>
+<li>It does not select which coarse-graining is physically realised: the pointer axis $\vec u$ is an input to the conditional expectation, not an output of it.</li>
+<li>It does not derive a dynamics for the environment, and therefore does not derive the rate $\Gamma$.</li>
+<li>It does not support a partition into more than two basis operators on a single qubit.</li>
+<li>It predicts no departure from the classical entropy accounting it reformulates.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The states of $\mathbb{B}_{\Psi}$ are the Bloch ball, and the biquaternion norm $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})e_t$ measures depth inside its future cone, vanishing exactly on the zero divisors.</li>
+<li>The entropy functional $-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$ equals $h(\lvert\vec s_{\Psi}\rvert)$, the binary entropy of the two pointer probabilities, exists only in the ball's interior and is singular exactly at purity.</li>
+<li>It is a function of the biquaternion norm and nothing else, so zero entropy and the zero-divisor cone coincide and the entropy increases strictly with depth.</li>
+<li>A coarse-graining is a conditional expectation — the dephasing map retaining one classical bit, binary because a commutative subalgebra of $\mathbb{B}$ is at most two-dimensional — and its entropy $h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$ never falls below the state's.</li>
+<li>Reversible flow conserves the fine-grained entropy while a family of contractions along it produces the monotone increase, with rate $\Gamma s_\perp^{2}\mathrm{artanh}\,s/s$ and total production $h(\lvert\vec u\cdot\vec s_{\Psi}(0)\rvert)-h(\lvert\vec s_{\Psi}(0)\rvert)$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion entropy functional is a monotone reparametrisation of the state's biquaternion norm — vanishing on the zero-divisor cone and maximal at the centre — and coarse-graining, being a conditional expectation that contracts the Bloch ball, can only increase it.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's conventions and its warnings about quantum entropy, the derivation of the spectral logarithm's branch, the detailed contraction-in-trace-distance argument, the full preparations section beyond its theorem and check, and the summary, notation table and further reading.</li>
+</ul>
+<p>Kept: the state space and norm identity; the logarithm's domain and the purity singularity; the spectral evaluation with its $0.4164955307$ check and the range, symmetry and concavity with the $0.5623351$/$0.6931472$ comparison; the central identity and its three consequences; the four conditions, the dephasing map and the binary limitation; the Kadison–Schwarz contraction, the dephasing rate with all its numbers, and its divergence; the Liouville stricture and the pair-needed-for-the-second-law point; the minimum-ensemble theorem with both ensemble checks; and every "not supplied" qualification.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

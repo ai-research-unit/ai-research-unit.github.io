@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Maxwell Sector on a Frame (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corpus&#x27;s bigeneral bilinear is exactly the electromagnetic stress on an orthonormal frame, up to a fixed sign pattern of index placement, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-maxwell-sector-on-a-frame-simplified"><strong>The Maxwell Sector on a Frame (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-maxwell-sector-on-a-frame.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The corpus's bigeneral bilinear $\Pi_{\imath\jmath}=\frac12\mathrm{Sc}(\tilde F e_\imath\tilde F^{*}e_\jmath)$ is exactly the electromagnetic stress on an orthonormal frame, up to a fixed sign pattern of index placement, and it fails on every other frame — because it is homogeneous of degree two in the legs while the stress involves the inverse metric — so the object that transports is the metric formula, not the algebraic bilinear.</p>
+<p><strong>Symbols:</strong> $\tilde F=i\vec E-c\vec B$ the field strength (pure vector), $\tilde F^{*}=i\vec E+c\vec B$ its Hermitian conjugate, $\vec E$ and $\vec B$ the electric and magnetic fields; $e_\imath$ the algebra units with $e_0=ie_t$, $\mathrm{Sc}$ the scalar part over the four slots; $\Pi_{\imath\jmath}$ the bigeneral bilinear, $\Pi^{\mathsf T}$ its transpose; $\tilde E_{\Phi,\imath}=iE_{\imath0}e_t+E_{\imath1}\vec e_x+E_{\imath2}\vec e_y+E_{\imath3}\vec e_z$ the frame legs, $g_{\imath\jmath}$ the Gram matrix, $G_{\imath\jmath}$ its inverse, $\digamma_{\mathrm{met}}=\mathrm{diag}(-1,1,1,1)$, $\varepsilon_\imath$ signature signs; $W=\frac12(\epsilon\vec E^{2}+\mu^{-1}\vec B^{2})$ the energy density, $\vec S=\vec E\times\vec H$ the Poynting vector, $T_{\imath\jmath}$ the electromagnetic stress, $\sigma_{\imath\jmath}$ its spatial part, $F_{\imath\jmath}$ the field components, $F^{2}=\sum_{ab}\varepsilon_a\varepsilon_bF_{ab}F_{ab}$; $c$ the light speed, $\epsilon,\mu$ the permittivity and permeability, $Z$ an impedance, $\tilde J_\Phi$ a current, $A_\jmath$ a potential; $k_\imath$ a null wave covector.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-on-the-flat-frame-the-bilinear-is-the-stress-exactly">1. On the flat frame the bilinear is the stress, exactly</h3>
+<p>With $\Pi_{\imath\jmath}=\frac12\mathrm{Sc}(\tilde F e_\imath\tilde F^{*}e_\jmath)$ and $\mathrm{Sc}$ the scalar part of the biquaternion's four slots, and with $\vec E=(0.7,-0.3,0.5)$, $\vec B=(0.2,0.9,-0.4)$, the algebra gives a $4\times4$ array whose four blocks are the corpus's four blocks exactly: $\Pi_{00}=-W=-0.92$; $\Pi_{0\jmath}=S_\jmath=(-0.330,0.380,0.690)$ with $\vec S=\vec E\times\vec B$; $\Pi_{\jmath0}=-S_\jmath$; and $\Pi_{\jmath\imath}=-\sigma_{\jmath\imath}$ up to the sign pattern. It is not symmetric: $\Pi_{01}=-0.330$ against $\Pi_{10}=+0.330$, a difference of $0.66$ that is the whole of the corpus's dressing remark, and a statement about index placement rather than about the frame. For a plane wave with null wave vector $k$ the local stress is a null dust, $T_{\imath\jmath}\propto k_\imath k_\jmath$, rank one, with constant exactly $W$: for $k=(-1,\hat n)$ with $\omega=1$, amplitude $0.7$ and $B=\hat n\times E$, the array $T-Wk_\imath k_\jmath$ has largest entry $6\times10^{-17}$; and $p=\rho/3$ is its isotropic average.</p>
+<h3 id="2-on-any-other-frame-it-does-not-transport">2. On any other frame it does not transport</h3>
+<p>Replacing the units by the frame's legs, $e_\imath\mapsto\tilde E_{\Phi,\imath}$, gives a perfectly well-defined array, and the question is whether it is the stress. Three frames were used with the same field $\tilde F$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Frame</th>
+<th>Gram matrix</th>
+<th>$\max\lvert\Pi-\Pi^{\mathsf T}\rvert$</th>
+<th>Ratio $\Pi/T$ range</th>
+<th>Weighted trace of $\Pi$</th>
+<th>Trace of $T$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>flat</td>
+<td>$\digamma_{\mathrm{met}}$</td>
+<td>$1.38$</td>
+<td>exactly $\pm1$</td>
+<td>$+1.84$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>diagonal, legs $1.07,1.03,0.97,1.05$</td>
+<td>diagonal</td>
+<td>$1.55$</td>
+<td>$\lvert r\rvert\in[1.10,1.65]$</td>
+<td>$+1.84$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>general, non-diagonal</td>
+<td>non-diagonal</td>
+<td>$1.46$</td>
+<td>$\lvert r\rvert\in[0.43,1.94]$</td>
+<td>$+1.84$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three readings of the table: the ratio is exactly $\pm1$ entrywise in the flat frame, so the construction is the stress up to the sign pattern of the dressing, while on the diagonal frame the modulus lies between $1.10$ and $1.65$ and on the general frame spans $0.43$ to $1.94$; the weighted trace stays $+1.84=2W$ in all three frames, independent of the frame, while the metric stress is traceless identically in any frame; and $\Pi$ is not symmetric in any frame, including the flat one, the asymmetry being the dressing's. Why it cannot transport, and this is the whole of it: $\Pi_{\imath\jmath}$ is a product of the field with two legs and is homogeneous of degree two, $\Pi_{\imath\jmath}(s_\imath\tilde E_{\Phi,\imath},s_\jmath\tilde E_{\Phi,\jmath})=s_\imath s_\jmath\Pi_{\imath\jmath}$, whereas the stress involves the inverse metric and is not; the frame's legs are units exactly when $g_{\imath\jmath}=(\digamma_{\mathrm{met}})_{\imath\jmath}$, which is the definition of an orthonormal frame, and every other frame's legs are not units.</p>
+<h3 id="3-the-repair-is-the-metric-formula-and-it-is-not-algebraic">3. The repair is the metric formula, and it is not algebraic</h3>
+<p>The object that transports is $T_{\imath\jmath}=F_{\imath a}\sum_a\varepsilon_aF_{\jmath a}-\frac14g_{\imath\jmath}\sum_{ab}\varepsilon_a\varepsilon_bF_{ab}F_{ab}$, which is traceless identically — for any antisymmetric $F$, in any frame — and reduces to the corpus's bilinear on the orthonormal frame up to the sign pattern. It needs $G_{\imath\jmath}$ for the contractions, so it is a metric formula and not an algebraic one, and that is the sector's sharpest negative result: the sharpest negative in the section, because the bilinear is the corpus's most algebraic object.</p>
+<h3 id="4-the-trace-is-the-diagnostic">4. The trace is the diagnostic</h3>
+<p>The weighted trace $\sum_{\imath\jmath}\varepsilon_\imath\varepsilon_\jmath G_{\imath\jmath}\Pi_{\imath\jmath}$ equals $2W=1.84$ in all three frames, independent of the frame, while the stress is traceless in every frame tested. So the trace does not detect the failure: it is frame-independent while the entries are not, which is exactly the signature of an object built from legs rather than from the metric. What survives is the covariant statement: the metric formula needs no algebraic assumption and is the electromagnetic stress in any frame.</p>
+<h3 id="5-what-the-sector-establishes-and-what-it-leaves-open">5. What the sector establishes and what it leaves open</h3>
+<p>Established: the bigeneral bilinear is exactly the electromagnetic stress on an orthonormal frame up to a fixed sign pattern, ratio $\pm1$ entrywise, verified; it does not transport — on a frame with leg scales $1.03$ to $1.07$ the ratio's modulus spreads over $[1.10,1.65]$ and on a general frame over $[0.43,1.94]$, while $\Pi$'s weighted trace stays $2W$ and the stress's is identically zero; the metric formula is the transporting object, traceless in every frame tested, agreeing with the bilinear on the orthonormal frame; and the local stress is a null dust, rank one along the wave vector, with $p=\rho/3$ its isotropic average. Left open: the field equation on a frame, since Maxwell's equation $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$ is the flat-frame form and its covariant generalisation needs the frame's connection and is transcribed, not derived; minimal coupling, since whether the field strength should be the exterior derivative of the potential, $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, or the curvature of a connection, is undecided; and the coupling to the frame's own geometry, since whether $\tilde F$ couples to torsion is untouched here.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the bilinear transports: it fails on every non-orthonormal frame. It does not claim the failure is a small correction: the ratio spreads to $[0.43,1.94]$ on a general frame. It does not claim the trace detects the failure: it is $2W$ in all three frames. It does not claim $\Pi$ is symmetric: it is not, in any frame. It does not claim the repair is algebraic: the metric formula needs the inverse metric. It does not claim the field equation on a frame is derived: it is transcribed. It does not claim minimal coupling or the torsion coupling is settled.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The bigeneral bilinear reproduces the electromagnetic stress on an orthonormal frame up to a fixed sign pattern of index placement.</li>
+<li>It does not transport, because it is homogeneous of degree two in the legs while the stress contracts with the inverse metric.</li>
+<li>On a frame with leg scales $1.03$ to $1.07$ the ratio spreads to $[1.10,1.65]$, and on a general frame to $[0.43,1.94]$.</li>
+<li>The weighted trace stays $2W$ in every frame while the stress is traceless, and the metric formula is the object that transports.</li>
+<li>The local stress is a null dust with $p=\rho/3$ on average, and the field equation, minimal coupling and torsion coupling are left open.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The corpus's most algebraic object is the electromagnetic stress only on an orthonormal frame, because it is quadratic in the legs while the stress needs the inverse metric, and the object that transports is the metric formula.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The index-bookkeeping of the flat construction; the detailed dressing discussion; the notation table and further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the flat-frame components, the $0.66$ asymmetry and the null-dust check at $6\times10^{-17}$; the three-frame table with every entry; the homogeneity argument; the metric repair; the trace diagnostic; the established and open lists; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

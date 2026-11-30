@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Spin-One Thermodynamics: Occupations From the Mode Expansion and the Third Polarisation the Density Is (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The quantised Proca field has thermal weight against for a massless vector, because a Proca solution has three polarisations and not two, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is-simplified"><strong>The Free Spin-One Thermodynamics: Occupations From the Mode Expansion and the Third Polarisation the Density Is (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The quantised Proca field has thermal weight $g_{*}=3$ against $2$ for a massless vector, because a Proca solution has three polarisations and not two, and the third — the longitudinal one — is the fluid's density, so it contributes one third of a relativistic bath's pressure.</p>
+<p><strong>Symbols:</strong> $A^{\nu}$ the potential, $F^{\mu\nu}$ the field strength, $m$ the mass, $k$ the momentum, $k^{2}=m^{2}$ the mass shell, $\varepsilon_\lambda$ the polarisation vectors with $\varepsilon_\lambda\cdot k=0$ and $\lambda=1,2,3$; $g_{*}$ the thermal weight (number of polarisations counted); $p$ the pressure, $\varepsilon$ the energy density, $T$ the temperature, $\beta=1/T$, $\omega_k=\sqrt{k^{2}+m^{2}}$ the frequency, $\mu$ the chemical potential; $r=\sqrt{-A^{2}}$ the fluid's scale (density); $M_{\mathrm{VR}}$ the symmetry-breaking scale above which the fifteen vectors are massless; $w=p/\varepsilon$ the equation-of-state ratio.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-polarisations-and-the-third-is-not-an-artefact">1. Three polarisations, and the third is not an artefact</h3>
+<p>The Proca equation $\partial_\mu F^{\mu\nu}=m^{2}A^{\nu}$ implies $k^{2}=m^{2}$ and $\varepsilon_\lambda\cdot k=0$ with $\lambda=1,2,3$: two transverse and one longitudinal. The longitudinal polarisation is not a gauge artefact, because the Proca field has no gauge symmetry and the constraint $\partial\cdot A=0$ is a consequence of the equation rather than a choice. In the fluid's language the longitudinal mode is the density fluctuation, $r=\sqrt{-A^{2}}$; at $m=0$ the third mode decouples, the density is not a variable, and the fluid has a scale but no density equation — which is the mass term's contribution to the fluid reading.</p>
+<h3 id="2-the-thermal-state-is-a-sum-of-three-free-gas-integrals">2. The thermal state is a sum of three free-gas integrals</h3>
+<p>The pressure is $p=\frac13\sum_\lambda\int\frac{\mathrm{d}^{3}k}{(2\pi)^{3}}\frac{k^{2}}{\omega_k}\frac{1}{e^{\beta\omega_k}-1}$ with $\omega_k=\sqrt{k^{2}+m^{2}}$, the chemical potential zero for the neutral field and equal to the charge's for the charged one. At $T\gg m$ every helicity is relativistic, so $p=\varepsilon/3$ with $g_{*}=3$; at $T\ll m$ each helicity is Boltzmann suppressed by $(mT/2\pi)^{3/2}e^{-m/T}$. The free band's thermal weight is therefore three, and the massless phase's two is the $m\to0$ limit of the same count: above $M_{\mathrm{VR}}$ the fifteen vectors are massless and count two each, thirty components. In the free band the mass is the whole content, and the mass is what turns the third polarisation on.</p>
+<h3 id="3-a-mode-and-a-bath-are-different-objects">3. A mode and a bath are different objects</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading</th>
+<th>equation-of-state ratio</th>
+<th>what counts the pressure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one coherent mode</td>
+<td>$p=\varepsilon$, so $w=+1$</td>
+<td>no thermodynamic count: the closure needs many quanta</td>
+</tr>
+<tr>
+<td>a bath at $T\gg m$</td>
+<td>$p=\varepsilon/3$, so $w=1/3$</td>
+<td>$g_{*}=3$, each helicity contributing one third</td>
+</tr>
+<tr>
+<td>a bath at $T\ll m$</td>
+<td>$p\to0$</td>
+<td>Boltzmann suppression per helicity</td>
+</tr>
+</tbody>
+</table></div>
+<p>The stiff relation $w=+1$ is not a limit of the gas at all: the same field read as one mode and as a bath gives $w=+1$ and $w=1/3$, and no temperature carries one into the other, because the two are different objects. The third case's sharpest form is the single quantum: energy $m$, and the pressure of one quantum is not a thermodynamic quantity at all, since the closure needs many. At the other end the vacuum has no quanta, $p=\varepsilon=0$, and no temperature. A computation that counts two polarisations therefore underestimates a relativistic bath's pressure by a third.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Proca equation forces $k^{2}=m^{2}$ with three polarisations satisfying $\varepsilon_\lambda\cdot k=0$, and the longitudinal one is physical because there is no gauge symmetry to remove it.</li>
+<li>In the fluid reading that third polarisation is the density fluctuation, so the $m=0$ decoupling of the mode is the loss of the density equation.</li>
+<li>The pressure is a sum of three free-gas integrals, giving $g_{*}=3$ and $p=\varepsilon/3$ at $T\gg m$, with Boltzmann suppression per helicity at $T\ll m$.</li>
+<li>A single coherent mode gives $p=\varepsilon$ while a bath gives $p=\varepsilon/3$, and no temperature connects the two readings.</li>
+<li>Counting two polarisations instead of three therefore underestimates a relativistic bath's pressure by one third.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The free Proca field's thermal weight is three because its third polarisation is the fluid's density, so a relativistic bath of massive vectors gives $p=\varepsilon/3$ with one third of the pressure from that helicity, while a single coherent mode of the same field gives $p=\varepsilon$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full derivation of the mode expansion and the Fock-space conventions, the position of the article in the thermal block, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the polarisation counting with the gauge remark and the density identification; the pressure integral with both temperature regimes and the fifteen-vector count; the three-row mode/bath table with the no-temperature-connects-them statement and the single-quantum case; and the one-third pressure share.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
