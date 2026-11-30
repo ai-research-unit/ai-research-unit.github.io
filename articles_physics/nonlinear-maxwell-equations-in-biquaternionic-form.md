@@ -1,5 +1,8 @@
 # __Nonlinear Maxwell Equations in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/nonlinear-maxwell-equations-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus states Maxwell's equations as one biquaternionic equation, $\tilde\nabla_\Phi\tilde F = -Z\,\tilde J_{\Phi}$, in *Maxwell's Equations in the Biquaternionic Formulation*, and that article's section *Relationship Between the Two Formulations* records four routes to a single equation: the field-strength route, the potential route, the elimination route that loses equivalence by adding a longitudinal sector, and the matrix route of Gottlieb. The paper recorded here is a **fifth route**, and it is a different kind of claim. The equations are not written down and then compacted: they are **derived**, from the conservation of the energy–momentum flow of the field through space and time, and the derivation is said to presuppose a wider system of which Maxwell's equations are the linear part.

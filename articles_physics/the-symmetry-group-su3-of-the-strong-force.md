@@ -1,5 +1,8 @@
 # __The Symmetry Group SU(3) of the Strong Force__
 
+----> <a href="../articles_physics_simplified/the-symmetry-group-su3-of-the-strong-force_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The category *Biquaternion Universe Strong Force* is the rung below the primordial one: the strong sector as the residual of the group above $M_{\mathrm{VR}}$, and the sector where the algebra meets its wall. The question this article answers is: **which group does the category carry?**

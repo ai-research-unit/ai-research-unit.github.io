@@ -1,5 +1,8 @@
 # __The Differentiable Field: One Primary Equation and the Linear Sector of the Biquaternion Universe__
 
+----> <a href="../articles_physics_simplified/the-differentiable-field-one-primary-equation-and-the-linear-sector_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The framework states its own test. *Introduction to the Biquaternion Universe* asks, in its first open question, "Is the biquaternion algebra merely a convenient reformulation of known physics, or does the structure of the universe genuinely follow the algebra?", and answers that "A structural hypothesis of this kind can only be evaluated by the richness of the consequences it produces". The present article is about one way of producing such consequences, and about its exact price.

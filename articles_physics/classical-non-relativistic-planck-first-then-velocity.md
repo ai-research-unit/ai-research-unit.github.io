@@ -1,5 +1,8 @@
 # __Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$__
 
+----> <a href="../articles_physics_simplified/classical-non-relativistic-planck-first-then-velocity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Move two coordinates, and move them in this order: $h\to0$ first, then $v/c\to0$. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that appears has a coefficient of one half of the value a naive substitution gives. That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic.

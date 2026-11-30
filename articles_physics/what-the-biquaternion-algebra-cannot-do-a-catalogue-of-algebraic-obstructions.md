@@ -1,5 +1,8 @@
 # __What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions__
 
+----> <a href="../articles_physics_simplified/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ supplies the state space, the biquaternion norm, the plain form, the unitarity group and the centre that the preceding articles of this subcategory have put to work. It is equally important to record what it does **not** supply. This article is a catalogue of the algebraic obstructions: statements of the form "there is no element, subalgebra, or operation of $\mathbb{B}$ with such-and-such a property", each proved from the algebra's structure, each with its consequence for the framework and its minimal remedy.

@@ -1,86 +1,89 @@
 # __Aberration and the Sky: The Boost as a Möbius Flow (simplified)__
 
-**Claim.** **The sky is the sphere of light directions, a boost does not deform it but moves every direction by a Möbius map whose two fixed points are the ends of the boost axis, and although the angle between two stars is not preserved the *conformal* structure is — the boost rescales the round metric by a direction-dependent factor, so shapes are distorted while angles at a point are kept.**
+----> <a href="../articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The sky is the sphere of light directions, a boost does not deform it but moves every direction by a Möbius map whose two fixed points are the ends of the boost axis, and although the angle between two stars is not preserved the *conformal* structure is — the boost rescales the round metric by a direction-dependent factor, so shapes are distorted while angles at a point are kept.
 
 ## The Load-Bearing Ideas
 
 ### 1. The sky, and the coordinate adapted to a boost
 
-**A light direction is a future-pointing null vector up to positive scale, and the set of them is the two-sphere:**
+A light direction is a future-pointing null vector up to positive scale, and the set of them is the two-sphere:
 
 $$
 \text{sky}=\{[\tilde X]:N(\tilde X)=0,\ X_t>0\}\cong S^{2},
 $$
 
-**here $N$ being the biquaternion norm and $\tilde X$ the element; every observer sees the sky this way, and two observers' skies are related by the boost that separates them — aberration is that relation.**
+here $N$ being the biquaternion norm and $\tilde X$ the element; every observer sees the sky this way, and two observers' skies are related by the boost that separates them — aberration is that relation.
 
-**A point of the sky is a spinor up to phase, so a coordinate is a ratio of the spinor's two components,**
+A point of the sky is a spinor up to phase, so a coordinate is a ratio of the spinor's two components,
 
 $$
 w=\frac{\xi_2}{\xi_1}\in\mathbb{CP}^{1},\qquad \lvert w\rvert=\cot\frac{\theta}{2},
 $$
 
-**with $\theta$ the angle from the chosen axis and $\arg w$ the azimuth; the favourable coordinate for boosts along that axis is**
+with $\theta$ the angle from the chosen axis and $\arg w$ the azimuth; the favourable coordinate for boosts along that axis is
 
 $$
 z=\cot\frac{\theta}{2}\,e^{i\theta_{\mathrm{azm}}},
 $$
 
-**which sends the forward direction to infinity and the backward direction to zero.** **The coordinate is adapted because its two poles are the two points of the axis, and those are exactly the fixed points of a boost along the axis: the geometry picks the coordinate, and the coordinate makes the flow trivial.**
+which sends the forward direction to infinity and the backward direction to zero. The coordinate is adapted because its two poles are the two points of the axis, and those are exactly the fixed points of a boost along the axis: the geometry picks the coordinate, and the coordinate makes the flow trivial.
 
-**The Lorentz group acts on the sky by**
+The Lorentz group acts on the sky by
 
 $$
 z\longmapsto\frac{az+b}{cz+d},\qquad \begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb{C}),
 $$
 
-**the projective version of the defining action on the spinor — the matrix multiplies $\binom{\xi_1}{\xi_2}$ and the ratio transforms fractionally-linearly — so the sky's symmetry group is $PGL_2(\mathbb{C})\cong PSL_2(\mathbb{C})$, which the group covers two-to-one.**
+the projective version of the defining action on the spinor — the matrix multiplies $\binom{\xi_1}{\xi_2}$ and the ratio transforms fractionally-linearly — so the sky's symmetry group is $PGL_2(\mathbb{C})\cong PSL_2(\mathbb{C})$, which the group covers two-to-one.
 
 ### 2. The aberration formula, from the congruence
 
-**Let an observer move with velocity $\beta c$ ($\beta$ the speed in units of $c$) along the $z$ axis; a ray the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at $\theta'$ with**
+Let an observer move with velocity $\beta c$ ($\beta$ the speed in units of $c$) along the $z$ axis; a ray the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at $\theta'$ with
 
 $$
 \cos\theta'=\frac{\cos\theta+\beta}{1+\beta\cos\theta},
 $$
 
-**in the convention that the moving observer sees the stars crowd toward the direction of motion; the inverse is the same formula with $\beta\to-\beta$.** **The derivation: take the null element**
+in the convention that the moving observer sees the stars crowd toward the direction of motion; the inverse is the same formula with $\beta\to-\beta$. The derivation: take the null element
 
 $$
 \tilde X=\tfrac12\bigl(e_t+i\sin\theta\,\vec e_x+i\cos\theta\,\vec e_z\bigr)
 $$
 
-**and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $\tanh\theta_{\mathrm{rpd}}=\beta$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\cos\theta)$, and dividing the $z$ component by it gives the formula.** **It is verified at three angles with $\beta=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.**
+and apply the boost $\tilde B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec e_z$ by the congruence, $\tilde X'=\mathrm{Cg}_{\tilde B}(\tilde X)=\tilde B\tilde X\tilde B^{*}$, with $\tanh\theta_{\mathrm{rpd}}=\beta$; the transformed element is again null, its time component is $\tfrac12(\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\cos\theta)$, and dividing the $z$ component by it gives the formula. It is verified at three angles with $\beta=0.6$: $\theta=0.2$ gives $\theta'=0.100250626$, $\theta=1$ gives $\theta'=0.533293254$, $\theta=2.5$ gives $\theta'=1.968525471$, each matching to nine digits.
 
-**The right-hand side is the restriction to the diagonal of a Möbius transformation — the projection of $z\mapsto\digamma_{\mathrm{mlt}}z$ onto the axis of symmetry, with $\digamma_{\mathrm{mlt}}=\sqrt{(1+\beta)/(1-\beta)}$ (the boost's multiplier) — so aberration is not special; it is one real slice of a fractional linear map.**
+The right-hand side is the restriction to the diagonal of a Möbius transformation — the projection of $z\mapsto\digamma_{\mathrm{mlt}}z$ onto the axis of symmetry, with $\digamma_{\mathrm{mlt}}=\sqrt{(1+\beta)/(1-\beta)}$ (the boost's multiplier) — so aberration is not special; it is one real slice of a fractional linear map.
 
 ### 3. The boost is a flow, not a rotation
 
-**In the coordinate $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$ a boost along $z$ is**
+In the coordinate $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$ a boost along $z$ is
 
 $$
 z\longmapsto\digamma_{\mathrm{mlt}}z,\qquad \digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rpd}}}=\sqrt{\frac{1+\beta}{1-\beta}},
 $$
 
-**verified exactly: at $\beta=0.6$ the ratio $z'/z$ is $2.000000000$ for three different sky points, and $\sqrt{(1+\beta)/(1-\beta)}=2$ for that velocity.**
+verified exactly: at $\beta=0.6$ the ratio $z'/z$ is $2.000000000$ for three different sky points, and $\sqrt{(1+\beta)/(1-\beta)}=2$ for that velocity.
 
-**Letting the rapidity vary gives a one-parameter group of Möbius maps,**
+Letting the rapidity vary gives a one-parameter group of Möbius maps,
 
 $$
 \digamma_{\mathrm{map},s}(z)=e^{s}z,\qquad s\in\mathbb{R},
 $$
 
-**the flow of the vector field $z\partial_z$ on the sky — a continuous motion of every star along a curve, generated by one vector field, with the group law $\digamma_{\mathrm{map},s}\circ\digamma_{\mathrm{map},t}=\digamma_{\mathrm{map},s+t}$ inherited from the additivity of rapidities along one axis.** **Its orbits are the rays from the origin in the $z$ plane, which are the circles through the two poles on the sphere — the meridian semicircles through the forward and backward directions — so each star moves along a meridian from the backward pole toward the forward pole and never leaves its own meridian.**
+the flow of the vector field $z\partial_z$ on the sky — a continuous motion of every star along a curve, generated by one vector field, with the group law $\digamma_{\mathrm{map},s}\circ\digamma_{\mathrm{map},t}=\digamma_{\mathrm{map},s+t}$ inherited from the additivity of rapidities along one axis. Its orbits are the rays from the origin in the $z$ plane, which are the circles through the two poles on the sphere — the meridian semicircles through the forward and backward directions — so each star moves along a meridian from the backward pole toward the forward pole and never leaves its own meridian.
 
-**A rotation is also a one-parameter group of Möbius maps, but its orbits are closed circles and its parameter periodic; the boost's orbits are open arcs and its parameter is not periodic, $s\to\infty$ taking every star to the forward pole and $s\to-\infty$ to the backward one.** **So the two kinds of frame transformation are distinguished on the sky by the topology of their orbits.**
+A rotation is also a one-parameter group of Möbius maps, but its orbits are closed circles and its parameter periodic; the boost's orbits are open arcs and its parameter is not periodic, $s\to\infty$ taking every star to the forward pole and $s\to-\infty$ to the backward one. So the two kinds of frame transformation are distinguished on the sky by the topology of their orbits.
 
 ### 4. Two fixed points: attracting forward, repelling backward
 
-**The map $z\mapsto\digamma_{\mathrm{mlt}}z$ fixes $z=0$ and $z=\infty$, the backward and forward directions of the axis — the two points where the axis meets the sky, and the only directions whose aberration is zero.** **Every other direction moves from the backward pole toward the forward one as the rapidity grows; the star exactly at either pole stays, and every other star traverses the open arc between them.**
+The map $z\mapsto\digamma_{\mathrm{mlt}}z$ fixes $z=0$ and $z=\infty$, the backward and forward directions of the axis — the two points where the axis meets the sky, and the only directions whose aberration is zero. Every other direction moves from the backward pole toward the forward one as the rapidity grows; the star exactly at either pole stays, and every other star traverses the open arc between them.
 
-**A boost is a hyperbolic element, and a hyperbolic Möbius transformation has exactly two fixed points; a null rotation (parabolic) has one, and a rotation has two with closed orbits — so the fixed-point count alone does not separate rotation from boost, the orbit topology does.** **The forward pole is attracting and the backward pole repelling for $\digamma_{\mathrm{mlt}}>1$, so the flow has a stable and an unstable fixed point, the stable one being the direction the observer moves toward: that is the geometric content of "the stars crowd forward".**
+A boost is a hyperbolic element, and a hyperbolic Möbius transformation has exactly two fixed points; a null rotation (parabolic) has one, and a rotation has two with closed orbits — so the fixed-point count alone does not separate rotation from boost, the orbit topology does. The forward pole is attracting and the backward pole repelling for $\digamma_{\mathrm{mlt}}>1$, so the flow has a stable and an unstable fixed point, the stable one being the direction the observer moves toward: that is the geometric content of "the stars crowd forward".
 
-**The three Möbius classes are exactly the three kinds of frame change on the sky:**
+The three Möbius classes are exactly the three kinds of frame change on the sky:
 
 | kind | normal form | fixed points | frame change |
 |---|---|---|---|
@@ -88,55 +91,55 @@ $$
 | parabolic | $z\mapsto z+1$ | one, double | a null translation, the wall element |
 | loxodromic | $z\mapsto\digamma_{\mathrm{mlt}}z$, $\lvert\digamma_{\mathrm{mlt}}\rvert\neq1$ | two, the axis directions | a boost times a rotation about the axis |
 
-**The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rpd}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{axr}}$ ($\theta_{\mathrm{axr}}$ the rotation angle about the axis).** **So a boost is the loxodromic case with real positive $\digamma_{\mathrm{mlt}}$, a rotation the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case the one with multiplier $1$ and a single fixed point — the unipotent element the exponential chart reaches only in a limit; a pure boost therefore sits in the loxodromic class, "hyperbolic" naming the real-positive subcase.**
+The multiplier is the frame's spectrum read on the sky: $\lvert\digamma_{\mathrm{mlt}}\rvert=e^{\theta_{\mathrm{rpd}}}$ and $\arg\digamma_{\mathrm{mlt}}=\theta_{\mathrm{axr}}$ ($\theta_{\mathrm{axr}}$ the rotation angle about the axis). So a boost is the loxodromic case with real positive $\digamma_{\mathrm{mlt}}$, a rotation the elliptic case with $\lvert\digamma_{\mathrm{mlt}}\rvert=1$, and the parabolic case the one with multiplier $1$ and a single fixed point — the unipotent element the exponential chart reaches only in a limit; a pure boost therefore sits in the loxodromic class, "hyperbolic" naming the real-positive subcase.
 
-**The check is the cross-ratio, which every Möbius map preserves:**
+The check is the cross-ratio, which every Möbius map preserves:
 
 $$
 \mathrm{CR}=\frac{(z_1-z_3)(z_2-z_4)}{(z_1-z_4)(z_2-z_3)} .
 $$
 
-**Four directions with angles and azimuths $(0.3,0.2)$, $(1.0,1.1)$, $(2.0,4.0)$, $(2.6,-0.7)$ give $\mathrm{CR}=0.839076+0.192655i$; after the map $z\mapsto(3z+i)/(iz+2)$ — an element of $SL_2(\mathbb{C})$ with all four coefficients nonzero, hence a boost composed with a rotation — the same four points give the same value, the difference being $0$ to twelve digits; the dilation $z\mapsto2z$ of the boost at $\beta=0.6$ preserves it too, as any dilation must.**
+Four directions with angles and azimuths $(0.3,0.2)$, $(1.0,1.1)$, $(2.0,4.0)$, $(2.6,-0.7)$ give $\mathrm{CR}=0.839076+0.192655i$; after the map $z\mapsto(3z+i)/(iz+2)$ — an element of $SL_2(\mathbb{C})$ with all four coefficients nonzero, hence a boost composed with a rotation — the same four points give the same value, the difference being $0$ to twelve digits; the dilation $z\mapsto2z$ of the boost at $\beta=0.6$ preserves it too, as any dilation must.
 
 ### 5. The conformal factor
 
-**The round metric of the sphere in $\theta,\theta_{\mathrm{azm}}$ is**
+The round metric of the sphere in $\theta,\theta_{\mathrm{azm}}$ is
 
 $$
 ds^{2}=d\theta^{2}+\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2},
 $$
 
-**which in the $z$ coordinate reads**
+which in the $z$ coordinate reads
 
 $$
 ds^{2}=\frac{4\,\lvert dz\rvert^{2}}{(1+\lvert z\rvert^{2})^{2}},
 $$
 
-**the two forms agreeing because $\lvert dz/d\theta\rvert=\frac{1}{2\sin^{2}(\theta/2)}$ and $1+\lvert z\rvert^{2}=\csc^{2}(\theta/2)$.** **Under a boost the metric is rescaled, $g\mapsto\Omega^{2}g$, with**
+the two forms agreeing because $\lvert dz/d\theta\rvert=\frac{1}{2\sin^{2}(\theta/2)}$ and $1+\lvert z\rvert^{2}=\csc^{2}(\theta/2)$. Under a boost the metric is rescaled, $g\mapsto\Omega^{2}g$, with
 
 $$
 \Omega=\frac{\sqrt{1-\beta^{2}}}{1+\beta\cos\theta},
 $$
 
-**$g$ being the round metric of the sky; verified at $\theta=1$, $\beta=0.6$, where the ratio of the transformed metric to the original is $0.364993406$ in both the $\theta$ and the $\theta_{\mathrm{azm}}$ direction, both equal to $(1-\beta^{2})/(1+\beta\cos\theta)^{2}$.**
+$g$ being the round metric of the sky; verified at $\theta=1$, $\beta=0.6$, where the ratio of the transformed metric to the original is $0.364993406$ in both the $\theta$ and the $\theta_{\mathrm{azm}}$ direction, both equal to $(1-\beta^{2})/(1+\beta\cos\theta)^{2}$.
 
-**The equality of the two ratios is the statement that the map is conformal: it distorts lengths but not angles — a property of Möbius maps in general, and here it says a boost does not twist the sky.** **So aberration stretches the sky in the direction of motion and compresses it in the other, but a small shape goes to a similar small shape, rotated only by the map's own conformal rotation.** **That is the reason the sky's *shape* information is not destroyed by a boost: the cosmic microwave background's acoustic peaks are shifted and rescaled by a boost but not blurred, because the map is conformal; it is also why the celestial sphere's conformal structure, not its metric, is the Lorentz-invariant object.** **An observer's sky is a conformal sphere and the observer's state of motion a point of the Möbius group, so "the sky looks the same to everyone up to a Möbius map" is exact, the group implementing it being the block's group modulo its centre.**
+The equality of the two ratios is the statement that the map is conformal: it distorts lengths but not angles — a property of Möbius maps in general, and here it says a boost does not twist the sky. So aberration stretches the sky in the direction of motion and compresses it in the other, but a small shape goes to a similar small shape, rotated only by the map's own conformal rotation. That is the reason the sky's *shape* information is not destroyed by a boost: the cosmic microwave background's acoustic peaks are shifted and rescaled by a boost but not blurred, because the map is conformal; it is also why the celestial sphere's conformal structure, not its metric, is the Lorentz-invariant object. An observer's sky is a conformal sphere and the observer's state of motion a point of the Möbius group, so "the sky looks the same to everyone up to a Möbius map" is exact, the group implementing it being the block's group modulo its centre.
 
 ### 6. The two limits
 
-**Small velocity: expanding the formula gives $\theta'\approx\theta-\beta\sin\theta$, so the displacement is proportional to the velocity and maximal at $\theta=\pi/2$, where it equals $\beta$ radians.** **Checked at $\beta=0.001$: the ratio $(\theta-\theta')/\beta$ is $0.479215$ at $\theta=0.5$, $0.931870$ at $\theta=1.2$ and $0.675712$ at $\theta=2.4$, against $\sin\theta=0.479426$, $0.932039$ and $0.675463$.** **The transverse displacement is $\beta\sin\theta$ because the boost moves the observer sideways relative to the line of sight by $\beta\sin\theta$ per unit time and the angle changes by that displacement divided by the unit distance; the $\sin\theta$ is the only geometric factor available.**
+Small velocity: expanding the formula gives $\theta'\approx\theta-\beta\sin\theta$, so the displacement is proportional to the velocity and maximal at $\theta=\pi/2$, where it equals $\beta$ radians. Checked at $\beta=0.001$: the ratio $(\theta-\theta')/\beta$ is $0.479215$ at $\theta=0.5$, $0.931870$ at $\theta=1.2$ and $0.675712$ at $\theta=2.4$, against $\sin\theta=0.479426$, $0.932039$ and $0.675463$. The transverse displacement is $\beta\sin\theta$ because the boost moves the observer sideways relative to the line of sight by $\beta\sin\theta$ per unit time and the angle changes by that displacement divided by the unit distance; the $\sin\theta$ is the only geometric factor available.
 
-**Large velocity: as $\beta\to1$ the whole sky crowds into a small cap around the forward direction, $\theta'\to0$ for every $\theta<\pi$.** **At $\beta=0.9999$, $\theta=1$ is seen at $0.0077$ and $\theta=3$ at $0.199$; the star exactly at $\theta=\pi$ stays at $\pi$ for every $\beta$, the second fixed point surviving the limit.**
+Large velocity: as $\beta\to1$ the whole sky crowds into a small cap around the forward direction, $\theta'\to0$ for every $\theta<\pi$. At $\beta=0.9999$, $\theta=1$ is seen at $0.0077$ and $\theta=3$ at $0.199$; the star exactly at $\theta=\pi$ stays at $\pi$ for every $\beta$, the second fixed point surviving the limit.
 
-**There is no direction with zero aberration except the axis: at $\theta=\pi/2$ the formula gives $\cos\theta'=\beta$, so $\theta'=\arccos\beta$, a substantial displacement at high speed — the perpendicular direction is not undistorted, and the only undistorted directions are the two poles.** **The aberration of starlight is a $\beta=10^{-4}$ effect for the Earth's orbital motion, of order $20$ arcseconds, measured in 1728; the relativistic formula's deviations from the classical one are of order $\beta^{2}\sim10^{-8}$ for the Earth and are measured for particles, not for stars.**
+There is no direction with zero aberration except the axis: at $\theta=\pi/2$ the formula gives $\cos\theta'=\beta$, so $\theta'=\arccos\beta$, a substantial displacement at high speed — the perpendicular direction is not undistorted, and the only undistorted directions are the two poles. The aberration of starlight is a $\beta=10^{-4}$ effect for the Earth's orbital motion, of order $20$ arcseconds, measured in 1728; the relativistic formula's deviations from the classical one are of order $\beta^{2}\sim10^{-8}$ for the Earth and are measured for particles, not for stars.
 
 ## What the Article Does Not Claim
 
-- **The boost does not preserve angles between different directions**: it preserves only the conformal structure, i.e. angles between directions at the same point.
-- **The perpendicular direction is not undistorted**: at $\theta=\pi/2$ the displacement is $\arccos\beta$, not zero.
-- **The fixed-point count alone does not distinguish a boost from a rotation**; the orbit topology does.
-- **Aberration is not a special formula**: it is one real slice of a Möbius map.
-- **The relativistic deviations are not measured for stars** at the Earth's $10^{-4}$; they are measured for particles.
+- The boost does not preserve angles between different directions: it preserves only the conformal structure, i.e. angles between directions at the same point.
+- The perpendicular direction is not undistorted: at $\theta=\pi/2$ the displacement is $\arccos\beta$, not zero.
+- The fixed-point count alone does not distinguish a boost from a rotation; the orbit topology does.
+- Aberration is not a special formula: it is one real slice of a Möbius map.
+- The relativistic deviations are not measured for stars at the Earth's $10^{-4}$; they are measured for particles.
 
 ## Five-Sentence Summary
 

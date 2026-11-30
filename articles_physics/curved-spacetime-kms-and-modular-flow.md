@@ -1,5 +1,8 @@
 # __Curved-Spacetime KMS and Modular Flow__
 
+----> <a href="../articles_physics_simplified/curved-spacetime-kms-and-modular-flow_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 On a Killing horizon the KMS condition carries one number for the flow and a function of position for the observers, and the two are related by the redshift factor. The number is the inverse temperature of the horizon flow, $\beta_H=2\pi c/\kappa=2\pi/\kappa_\omega$ with $\kappa$ the surface gravity. The function is the local inverse temperature of a static observer, $\beta(x)=\beta_H\,\ell(x)$ with $\ell(x)$ the lapse. The horizon is where the lapse vanishes, so the observers' thermal circle collapses there while the flow's stays fixed.

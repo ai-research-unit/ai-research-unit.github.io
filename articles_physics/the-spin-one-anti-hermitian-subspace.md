@@ -1,5 +1,8 @@
 # __Introduction to the Spin-One Anti-Hermitian Subspace__
 
+----> <a href="../articles_physics_simplified/the-spin-one-anti-hermitian-subspace_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the last of the three carriers: the vector part, the anti-Hermitian space that closes it, and the object a boson carries at each event. The mathematics is one article and its two companions, and its answer is the simplest of the three in one respect and the richest in another. The carrier is the vector part, of real dimension three, and it is not a family: there is one triple, it depends on no axis, and every rotation of the frame is a symmetry of the whole structure. What makes the case rich is that the triple is not closed, and its closure is the half of the algebra that the rest of the corpus calls the material sector.

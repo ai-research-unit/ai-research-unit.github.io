@@ -1,5 +1,8 @@
 # __The Lagrangian and the Skyrme Model__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-skyrme-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the Skyrme model as an extremum of an action in the algebra, and shows what the second term buys that the first cannot. It is the action-first companion of *The Skyrme Model and the Topological Baryon in Biquaternionic Form*, which states the two terms and the soliton; this article asks what functional has the Skyrme equation as its stationary condition, and why one term is not enough.

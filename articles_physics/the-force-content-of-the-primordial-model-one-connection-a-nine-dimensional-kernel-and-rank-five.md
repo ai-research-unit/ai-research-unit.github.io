@@ -1,5 +1,8 @@
 # __The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five__
 
+----> <a href="../articles_physics_simplified/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The model writes one connection. Fifteen generators, one bracket, one coupling $g_4$, and the same $g_4$ multiplies the representative, the fermion and the scalar. That identity is what the words *one force* mean here, and it is a statement about the action and not about the algebra.

@@ -1,5 +1,8 @@
 # __The Symmetry Group SU(1) of the Force-Free Case__
 
+----> <a href="../articles_physics_simplified/the-symmetry-group-su1-of-the-force-free-case_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The category *Biquaternion Universe Force-Free* is the free layer of the series: the four free Lagrangians, the free Proca, Dirac and Klein–Gordon equations, their polar and momentum-space forms, the free fluid of each spin, and the free operator and free kinematics, with every internal coupling set to zero. The question this article answers is the one the block raises by its silence: **which group does the category carry?**

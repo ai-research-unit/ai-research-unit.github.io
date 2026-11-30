@@ -1,5 +1,8 @@
 # __The Relativistic Particle in an External Field, in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-relativistic-particle-in-an-external-field-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A particle of rest mass $m$ and charge $ϙ$ moving in a prescribed electromagnetic field is the simplest interacting system of classical relativistic mechanics. In the four-vector language its equation of motion is the Lorentz force, $dP_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$, and the field enters the dynamics through one prescription: **the coupling**, the replacement of the free four-momentum by $P \to P - ϙ\tilde{A}_{\Phi}$. This article develops that prescription inside the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the read-list articles, and makes explicit a distinction that is easy to pass over:

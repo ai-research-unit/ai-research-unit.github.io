@@ -1,5 +1,8 @@
 # __The Scalar Sector on a Frame__
 
+----> <a href="../articles_physics_simplified/the-scalar-sector-on-a-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is the first of the section's three sectoral articles, and it is the shortest test of the dictionary. The preceding article stated that the source of the field equation is the derivative of the matter action with respect to the frame; this one takes the simplest matter action the corpus owns, puts it on a frame, and computes that derivative.

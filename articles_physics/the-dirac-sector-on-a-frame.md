@@ -1,5 +1,8 @@
 # __The Dirac Sector on a Frame__
 
+----> <a href="../articles_physics_simplified/the-dirac-sector-on-a-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Dirac field is the only matter in the corpus that sees the frame rather than only the metric, and that single fact is what makes this article the section's test of its own central claim. The preceding article showed that a source built from the metric is a symmetric rank-two object and that the frame variation of a metric-built action is symmetric by construction. The Dirac field's action is not metric-built. It contains the dual frame and a spin connection, and the third route of the dictionary therefore opens.

@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Dirac Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-dirac-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Dirac operator is mixed in position space and pure in momentum space, and the transform is the difference. *The Dirac Equation in Biquaternionic Form* writes the dynamics as the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$. One term of the operator there is the anti-Hermitian gradient and the other is the Hermitian mass coefficient, so the two Hermiticity characters stand in the same equation with opposite signs of character. Nothing in position space separates them, because the operator there is differential and its character is a statement about its adjoint rather than about a multiplier.

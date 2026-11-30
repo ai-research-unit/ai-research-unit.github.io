@@ -1,5 +1,8 @@
 # __Torsion, Contorsion and the Spin Connection in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/torsion-contorsion-and-the-spin-connection-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus's gravity series already carries a connection. Route Three of *Curved Spacetime and the Biquaternion Framework* shows that the Lie algebra of $SU(2)$ is the six-dimensional scalar-free subspace of $\mathbb{B}$, the span of the rotation generators $\vec e_{\imath}$ and the boost generators $i\vec e_{\imath}$, so that a spin connection one-form $\vec\Gamma_{\imath}$ and its curvature are objects the algebra can hold in its own notation. That article then states its boundary exactly: **metric compatibility and the vanishing of torsion are conditions, not consequences; nothing in the algebra selects the Levi-Civita lift.** A second article names the missing piece outright. *The Nonlinear Dirac Equation and the Thirring Model in Biquaternionic Form* lists, among the open items it inherits, "torsion in the framework's own notation": the antisymmetric part of the connection, and the algebraic elimination that produces the Hehl–Datta term, are not written in the framework's notation. This article supplies that item.

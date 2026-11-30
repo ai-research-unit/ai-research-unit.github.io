@@ -1,5 +1,8 @@
 # __Strong Field Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-165}$__
 
+----> <a href="../articles_physics_simplified/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** [The non-perturbative corner of the approximation lattice](strong-field-the-non-perturbative-corner.html) is the corner in which the coupling is large and the expansion in it fails. **Above $M_{\mathrm{VR}}$ the corner exists and is empty**: the phase is asymptotically free, so the coupling is smallest where the phase is best defined, and the non-perturbative weight is a number the phase can compute and cannot use.

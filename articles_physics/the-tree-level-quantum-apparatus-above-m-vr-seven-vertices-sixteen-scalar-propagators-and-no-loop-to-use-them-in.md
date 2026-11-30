@@ -1,5 +1,8 @@
 # __The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In__
 
+----> <a href="../articles_physics_simplified/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The tree-level corner is the loop coordinate cut. **Does a corner that changes no vertex have an apparatus of its own?**

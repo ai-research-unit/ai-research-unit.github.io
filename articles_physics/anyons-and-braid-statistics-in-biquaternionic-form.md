@@ -1,5 +1,8 @@
 # __Anyons and Braid Statistics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/anyons-and-braid-statistics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In three or more spatial dimensions the exchange of two identical particles is described by the symmetric group: exchanging them twice returns the wavefunction to itself, and the only possibilities are the two one-dimensional representations, bosons and fermions. In two spatial dimensions this conclusion fails, because the worldlines of two particles can wind around one another without colliding, and the topology of the configuration space is that of the **braid group** rather than the symmetric group. The braid group admits one-dimensional representations labelled by a continuous angle, and particles whose exchange produces a phase $\exp(i\theta_{\mathrm{any}})$ for arbitrary $\theta_{\mathrm{any}}$ are **anyons**. This article develops the anyon and the braid statistics in the biquaternion framework, the last case of the higher-spin subcategory: the one that lies outside the integer-or-half-integer classification that the preceding articles used.

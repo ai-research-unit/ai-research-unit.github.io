@@ -1,5 +1,8 @@
 # __The Time-Harmonic Maxwell Operator and the Quaternionic Cauchy Integral__
 
+----> <a href="../articles_physics_simplified/the-time-harmonic-maxwell-operator-and-the-quaternionic-cauchy-integral_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Two articles of this series already treat Maxwell's equations quaternionically: *Maxwell's Equations in the Biquaternionic Formulation* reduces the full time-dependent system to the single equation $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\Phi}$, and *Maxwell's Equations in Chiral Media: The Quaternionic Reformulation* diagonalises the time-harmonic system of a magnetoelectric medium into two Beltrami equations. What neither carries is the **ordinary** time-harmonic system — the one of a homogeneous isotropic medium, possibly lossy, with charges and currents — and the integral theory that belongs to it. That is the subject of this article, and the medium here has no chirality: it is the $\beta=0$ case of the chiral reduction, but with sources, and with the operator theory that the sources require.

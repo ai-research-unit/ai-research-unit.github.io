@@ -1,5 +1,8 @@
 # __The Non-Relativistic Spin-One Thermodynamics: A Fluid That Is Not Written and the Counting That Would Follow It__
 
+----> <a href="../articles_physics_simplified/the-non-relativistic-spin-one-thermodynamics-a-fluid-that-is-not-written-and-the-counting-that-would-follow-it_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The band's fluid slot](../physics.html) carries the density and the order parameter and no flow. **What would a thermal state of a non-relativistic spin-one field be, what would the closure's three data be, and what does the band already have that a closure would use?**

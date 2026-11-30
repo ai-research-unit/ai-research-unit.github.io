@@ -1,5 +1,8 @@
 # __The Galilean Vector Fluid: The Displacement Rate as a Velocity, the Strain as a Stress and the Two Speeds__
 
+----> <a href="../articles_physics_simplified/the-galilean-vector-fluid-the-displacement-rate-as-a-velocity-the-strain-as-a-stress-and-the-two-speeds_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The Galilean vector carrier's fluid slot](../physics.html) has a displacement field and no fluid chart. **The band's vector field is an elastic displacement with three polarisations at two speeds; what fluid does its rate of change describe, and where does the description stop being a fluid?**

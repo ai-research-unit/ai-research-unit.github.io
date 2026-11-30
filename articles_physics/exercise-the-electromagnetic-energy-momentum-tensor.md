@@ -1,5 +1,8 @@
 # __Exercise: The Electromagnetic Energy–Momentum Tensor__
 
+----> <a href="../articles_physics_simplified/exercise-the-electromagnetic-energy-momentum-tensor_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is an exercise in the electromagnetism series. It constructs the **electromagnetic energy–momentum tensor** from the field-strength biquaternion $\tilde F$, and it uses the framework and the notation of the companion article *The Field-Strength Biquaternion and Its Invariants* together with its parent, *Maxwell's Equations in the Biquaternionic Formulation*. Those two articles are the parents of this exercise: they fix the field strength, the medium conventions, and the Hermitian form. What follows applies them. The three universal articles — *Introduction to the Biquaternion Universe*, *Four-Vectors and the Interval*, and *States, Observables and the Born Weight* — supply the algebra and the fixed-point subspace names, which are inherited without change.

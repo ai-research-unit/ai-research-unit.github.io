@@ -1,5 +1,8 @@
 # __The Thermal Circle: Inverse Temperature Is an Inverse Time__
 
+----> <a href="../articles_physics_simplified/the-thermal-circle-inverse-temperature-is-an-inverse-time_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Temperature enters the informational sector as a parameter of a state, and the parameter has the dimensions of an inverse energy. Multiplied by $\frac{h}{2\pi}$, an inverse energy is a time, which is the inverse frequency it is read as below. The article takes that dimensional statement seriously and shows that it is structural: $\beta$ is the circumference of a circle, and the circle is an orbit of the algebra's compact flow.

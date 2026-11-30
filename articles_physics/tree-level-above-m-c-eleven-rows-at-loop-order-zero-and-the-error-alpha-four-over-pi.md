@@ -1,5 +1,8 @@
 # __Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.53\%$ and $1.85\%$__
 
+----> <a href="../articles_physics_simplified/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** [The classical corner of the approximation lattice](classical-relativity-the-corner-with-no-quanta.html) takes $h\to0$ and moves nothing else. Above $M_{\mathrm{VR}}$ the move transfers, and it transfers in a form the broken phase does not have: **it deletes no row, no vertex and no field**, because no loop is written in the eleven rows of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). What it deletes is the correction that is not a row — the running, the one-loop effective potential, the trace anomaly and the zero-point energy. **The primordial phase as written is already the tree-level corner, and the corner's error is $\alpha_4/\pi$.**

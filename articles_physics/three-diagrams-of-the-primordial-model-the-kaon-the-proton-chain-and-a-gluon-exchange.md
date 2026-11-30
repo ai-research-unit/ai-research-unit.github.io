@@ -1,5 +1,8 @@
 # __Three Diagrams of the Primordial Model: The Kaon, the Proton Chain, and a Gluon Exchange__
 
+----> <a href="../articles_physics_simplified/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Three diagrams, and each is chosen to exercise one part of the rules that the corpus had not previously applied.** [The rules article](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html) prints the vertices; this article puts three of them on external legs and carries each to a number, a power, or a group factor.

@@ -1,5 +1,8 @@
 # __Matching at $M_{\mathrm{VR}}$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It__
 
+----> <a href="../articles_physics_simplified/matching-at-m-c_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The layer.** This is the interface article. Everything in it is a statement about which quantities cross a scale and which do not, and its Layer-A content is one sentence: **the vacuum is the same vacuum on both sides of the matching, so no eigenvalue moves.**

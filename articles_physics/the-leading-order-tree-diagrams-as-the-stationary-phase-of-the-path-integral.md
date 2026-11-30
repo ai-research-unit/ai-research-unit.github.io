@@ -1,5 +1,8 @@
 # __The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables__
 
+----> <a href="../articles_physics_simplified/the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The diagram series has a leading term, and the leading term is the field equation. Evaluating the path integral by stationary phase gives $\delta S=0$ at leading order; the Gaussian about the stationary point gives the determinant; and the expansion about that point reproduces the tree diagrams order by order in the coupling. The tree diagrams are the perturbative solution of the classical equation, and each loop is one power of the action quantum on top of it. The two routes — solve the equation, or draw the diagrams — are one computation organised two ways.

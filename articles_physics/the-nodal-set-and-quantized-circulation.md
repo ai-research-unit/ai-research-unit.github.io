@@ -1,5 +1,8 @@
 # __The Nodal Set and Quantized Circulation__
 
+----> <a href="../articles_physics_simplified/the-nodal-set-and-quantized-circulation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The scalar flow is irrotational everywhere except on the set where the field vanishes, and around that set the circulation is an integer multiple of $c/\nu_m$. Both halves of the sentence are exact. The first is the closure of the velocity one-form, which [The Spin-Zero Fluid](the-spin-zero-fluid.html) proves: the velocity is the gradient of the

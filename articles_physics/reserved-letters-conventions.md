@@ -1,5 +1,8 @@
 # __Reserved Letters Conventions__
 
+----> <a href="../articles_physics_simplified/reserved-letters-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article is the tenth and last of the conventions articles of the physics corpus. It gathers the glyphs that the corpus spends once — eleven scalar letters and four element families — together with the glyph that every other scalar takes, so that a reader who meets a scalar or an element anywhere in the series finds the rule in one place. Five of them were fixed in the first statement of the rule and are repeated here unchanged: the angle, the scale, the wave number, the wavelength and the eigenvalue. Six were added when the same rule was read on the glyphs that a reader meets most often and least uniformly: the scalar imaginary, the speed of light, the two sector letters, the proper time and the mass. The element families are reserved too, and they are not new: *Algebra and Element Conventions* fixes $Q$ as the only generic letter and $\xi$ as the only field, and *Special Element Conventions* fixes $Ζ$ for the roots and $\Pi$ for the idempotent and the nilpotent.

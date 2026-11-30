@@ -1,5 +1,8 @@
 # __Multi-Partite Entanglement: GHZ, W and the Three-Qubit Classification__
 
+----> <a href="../articles_physics_simplified/multi-partite-entanglement-ghz-w-and-the-three-qubit-classification_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Three qubits are the first case where the number of kinds of entanglement exceeds one. Two qubits have a single entanglement type: every entangled pure state is locally equivalent to the singlet, and one measure settles everything. Three qubits have two, and no measure of degree two can tell them apart.

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Charged Spin-Zero Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-charged-spin-zero-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 At this rung the coupling adds no term to the action; it changes one variable. The two terms of [The Lagrangian and the Spin-Zero Fluid](the-lagrangian-and-the-spin-zero-fluid.html) survive intact, and the only change is that the four-velocity is the mechanical one, $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ with $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$. That is the minimal coupling stated covariantly, and it is why the density is untouched: a substitution inside one square cannot reach a term that carries no phase.

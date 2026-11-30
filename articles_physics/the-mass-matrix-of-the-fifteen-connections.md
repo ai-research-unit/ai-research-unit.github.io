@@ -1,5 +1,8 @@
 # __The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel and Six Leptoquarks at $32v^{2}$__
 
+----> <a href="../articles_physics_simplified/the-mass-matrix-of-the-fifteen-connections_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks.** The kernel's nine directions stay massless — $\mathfrak{u}(3)$, one object, not an octet beside an abelian direction;

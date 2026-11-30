@@ -1,5 +1,8 @@
 # __Viscosity and the Rayleigh Dissipation Function__
 
+----> <a href="../articles_physics_simplified/viscosity-and-the-rayleigh-dissipation-function_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Viscosity is the one obstruction of the section that counting does not see. The vorticity of the previous article removes two data and the law of state removes one; viscosity removes none. A viscous fluid at a point carries the same density and the same three velocity components as an inviscid one. So the count of [The Euler and Continuity Equations in Biquaternionic Form](the-euler-and-continuity-equations-in-biquaternionic-form.html) closes for both, and the obstruction that viscosity raises has to be found somewhere else.

@@ -1,5 +1,8 @@
 # __The Neutrino and Majorana Fermions in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-neutrino-and-majorana-fermions-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Three words name three fermions, and the difference between them is a difference between three conditions on one field. A **Dirac** fermion has two independent chiral parts and a mass that pairs one part with the other. A **Weyl** fermion keeps one part and carries no mass while its chirality is protected. A **Majorana** fermion is its own antiparticle: one field instead of two, half the components, and a mass that pairs the field with its own conjugate. The neutrino is the particle on which the three meet, because it is the only fermion whose mass the symmetry quantum numbers do not settle.

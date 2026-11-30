@@ -1,5 +1,8 @@
 # __The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit__
 
+----> <a href="../articles_physics_simplified/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Dirac Equation in Biquaternionic Form* stated the biquaternionic Dirac equation as a chiral pair and fixed its setting: one element $\tilde{Ξ}$ of the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, split into two parts, named $L$ and $R$, with the mass a central coefficient that relates the two parts and no term of that pair moving a value across. It fixed the plane-wave ansatz, $\tilde{Ξ}=\tilde{Ξ}_{0}\exp\!\left(i\,\mathrm{Sc}\frac{2\pi \tilde{\mathcal P}\,\tilde{Q}^{\natural}}{h}\right)$, and the mass-shell condition $\tilde{\mathcal P}\tilde{\mathcal P}^{\natural}=-m^2c^2$, and it noted that the massive solution space is four-dimensional over $\mathbb{C}$. The present article writes the pair differently, with an action that reverses the value, so that its two lines become one equation on one element.

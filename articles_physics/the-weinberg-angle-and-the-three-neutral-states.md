@@ -1,5 +1,8 @@
 # __The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators__
 
+----> <a href="../articles_physics_simplified/the-weinberg-angle-and-the-three-neutral-states_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The angle $\theta_W$ is not a third coupling. It is the one angle by which the two neutral connections must be rotated to make the photon couple as pure electric charge, and once it is so defined the $Z$ coupling follows with no further freedom:

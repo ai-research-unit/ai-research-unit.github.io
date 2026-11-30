@@ -1,5 +1,8 @@
 # __The Gauge Self-Interactions: Two Triple Vertices and Four Quartic Vertices Inside Four Field Strengths__
 
+----> <a href="../articles_physics_simplified/the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The four field strengths contain six interaction structures in the electroweak sector — two triple vertices and four quartic — and the gluon field strength contains the colour analogues of two of them. No new constant appears. Every coefficient is a product of couplings that the quadratic pieces already carry.

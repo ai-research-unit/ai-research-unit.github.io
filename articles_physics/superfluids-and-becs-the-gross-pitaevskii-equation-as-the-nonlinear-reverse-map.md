@@ -1,5 +1,8 @@
 # __Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map__
 
+----> <a href="../articles_physics_simplified/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The previous articles argued that a fluid with a pressure maps to a nonlinear wave equation; this one exhibits the fluid, the equation and the measurement. A dilute Bose gas at zero temperature has an order parameter, the order parameter obeys the Gross–Pitaevskii equation, and the fluid's density and phase obey the Madelung pair with a quadratic pressure.

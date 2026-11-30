@@ -1,5 +1,8 @@
 # __The Little Group of a Null Momentum: $E(2)$__
 
+----> <a href="../articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A massless particle's little group is the stabiliser of a null momentum. It is not compact, and that single fact determines everything: the massless labels are one-dimensional instead of $(2j+1)$-dimensional, the spin's third component survives as the helicity while the other two components are removed by a choice of representative, and a second, unphysical family of representations exists with a continuous label.

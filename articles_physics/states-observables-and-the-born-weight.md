@@ -1,5 +1,8 @@
 # __States, Observables and the Born Weight__
 
+----> <a href="../articles_physics_simplified/states-observables-and-the-born-weight_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry is the third of section I.12, and it reads the informational sector as a state space. The sector is the Hermitian half of the algebra, four real dimensions, and it carries both of the objects that a physical theory of probability needs: the thing that is measured and the thing that is prepared. The entry states what the algebra supplies to each of them, what it refuses, and which of the standard quantum statements are theorems rather than postulates.

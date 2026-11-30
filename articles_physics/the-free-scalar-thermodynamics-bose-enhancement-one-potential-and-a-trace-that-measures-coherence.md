@@ -1,5 +1,8 @@
 # __The Free Scalar Thermodynamics: Bose Enhancement, One Potential and a Trace That Measures Coherence__
 
+----> <a href="../articles_physics_simplified/the-free-scalar-thermodynamics-bose-enhancement-one-potential-and-a-trace-that-measures-coherence_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The quantised scalar field](the-quantized-scalar-field-in-biquaternionic-form.html) has unbounded occupations. **What is its closure, why is the trace the interesting quantity here, and what state has a non-zero trace with zero entropy?**

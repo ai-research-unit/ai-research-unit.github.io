@@ -1,5 +1,8 @@
 # __The Gluon: An Octet Outside the Biquaternion Algebra__
 
+----> <a href="../articles_physics_simplified/the-gluon-an-octet-outside-the-biquaternion-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The gluon is the connection of the strong interaction: massless, electrically neutral, non-singlet, and eightfold degenerate, transforming in the adjoint representation of $SU(3)$. It is the object that closes this subcategory, because it is the connection the framework cannot host. The companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* establishes the general theorem; this article works out the gluon case, states the three distinct ways in which the octet fails to fit, and records the one structure that would carry it and the price of reaching it.

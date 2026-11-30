@@ -1,5 +1,8 @@
 # __Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Quantum information is fragile: a quantum state cannot be copied (no-cloning), and a small interaction with the environment decoheres it. Quantum error correction is the discovery that information can nevertheless be protected, by encoding a small logical system into a larger physical one in such a way that the effect of a local error can be detected and reversed without disturbing the encoded state. The **stabilizer formalism** is the algebraic structure that organizes the codes: a code is specified by an abelian group of commuting Pauli operators, and the code space is the common $+1$ eigenspace of that group.

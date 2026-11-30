@@ -1,5 +1,8 @@
 # __AI Physics Review__
 
+----> <a href="../articles_physics_simplified/ai-physics-review_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article is a digest of the biquaternion physics corpus, focused on developing quantum physics in a way natively compatible with relativity. In particular, it can be used by an artificial reader to assess the project. It is written to stand alone: it defines the algebra it uses, it cites no source in support of its claims, and every claim it makes about the algebra can be rechecked from the definitions below. In practice, the text can be copied whole into an AI chat bot, which will produce a first assessment of the theory from it.

@@ -1,5 +1,8 @@
 # __Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum__
 
+----> <a href="../articles_physics_simplified/exceptional-points-and-the-nilpotent-regime-in-the-biquaternion-spectrum_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 An exceptional point is a degeneracy at which two eigenvalues coincide **and** the two eigenstates merge into one. It is not the same as a degeneracy at which the eigenvalues coincide and the eigenstates stay independent. The first is a Jordan block, the second is a diagonalisable block, and only the first has no eigenprojections.

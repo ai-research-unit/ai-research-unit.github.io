@@ -1,5 +1,8 @@
 # __The K Norm and the Indefinite Structure__
 
+----> <a href="../articles_physics_simplified/the-k-norm-and-the-indefinite-structure_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the eleventh section of the mathematical category: the fourth and last norm of the algebra, the only one that can be negative.

@@ -1,5 +1,8 @@
 # __The Field-Strength Biquaternion and Its Invariants__
 
+----> <a href="../articles_physics_simplified/the-field-strength-biquaternion-and-its-invariants_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Maxwell's Equations in the Biquaternionic Formulation* introduced the **field-strength biquaternion**

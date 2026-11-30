@@ -1,5 +1,8 @@
 # __The Coefficients Above $M_{\mathrm{VR}}$: Fifteen Constants, One Gauge Parameter and One Angle Without a Row__
 
+----> <a href="../articles_physics_simplified/the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The eleven written rows of [the census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) carry fifteen constants.

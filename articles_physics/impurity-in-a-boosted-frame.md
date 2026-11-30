@@ -1,5 +1,8 @@
 # __Impurity in a Boosted Frame: The Invariant and the Read Value__
 
+----> <a href="../articles_physics_simplified/impurity-in-a-boosted-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A boost sends a state to an element that is not a state. The scalar part of the image is not one, so the image is a point of the cone and not of the slice, and the only way to read it as a state is to divide by that scalar. The operation is a projection, it is not invertible, and everything in this article follows from taking it seriously.

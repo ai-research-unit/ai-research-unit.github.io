@@ -1,5 +1,8 @@
 # __The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase__
 
+----> <a href="../articles_physics_simplified/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The adiabatic corner](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html) states its three products and its three refusals. **Which action is being approximated, and what does the approximation produce as a functional?**

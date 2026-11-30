@@ -1,5 +1,8 @@
 # __The Adiabatic Fluid Above $M_{\mathrm{VR}}$: Potential Flow, One Vorticity and the Sound Speed of the Quartic__
 
+----> <a href="../articles_physics_simplified/the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The $\mathrm{SU}(4)$ fluid article](su4-fluid-equations-from-the-primordial-action.html) insists that its velocity is *internal* — a $\mathfrak{u}(4)$-valued frame derivative on the fibre — and that the fluid therefore has no worldline and no material derivative. **What happens to that fluid in the adiabatic corner, where the field is one phase times one amplitude?**

@@ -1,5 +1,8 @@
 # __Canonical Quantization of the Biquaternion Klein–Gordon Field__
 
+----> <a href="../articles_physics_simplified/canonical-quantization-of-the-biquaternion-klein-gordon-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Klein–Gordon Equation in Biquaternionic Form* closes on a two-fold defect. The equation $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0$ is second order in the time coordinate and has no first-order square root inside $\mathbb{B}$, and its conserved density is not positive definite, so that it admits no one-particle interpretation, the negative-frequency branch carrying the sign of the frequency. Canonical quantization is the standard resolution of both defects at once: the field becomes an operator, the negative-frequency branch becomes an antiparticle branch, and the non-positive density becomes the charge of a many-particle theory. This article carries that resolution out for the framework's scalar field. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.

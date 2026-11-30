@@ -1,5 +1,8 @@
 # __The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate__
 
+----> <a href="../articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus sets its frame with a complex coordinate. In the $\mathbb{B}$ frame the four coefficients of an element are $Q_{\imath}\in\mathbb{C}$, the interval is

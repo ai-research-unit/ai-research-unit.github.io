@@ -1,5 +1,8 @@
 # __The Coupled Dirac Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-coupled-dirac-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The limit in one sentence. The coupling is one addition to the phase's bracket, so the limit's order zero is the mechanical mass shell with the boost carrying the kinetic velocity, order one is the three transport laws in the mechanical variables, and the spin's own transport stays the free one.

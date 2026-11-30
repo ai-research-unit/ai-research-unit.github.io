@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Schrödinger Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-schrodinger-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Path Integral and the Schrödinger Equation in Biquaternionic Form* sums $\exp(\frac{2\pi iS}{h})$ over the free field, evaluates the generating functional, and identifies the two-point function with the propagator. This article puts the electromagnetic connection into that integral. The replacement is one rule, the ordinary derivative becomes a covariant one, and the potential is one term added to the action; the two are the coupled variational companion's, cited and not re-derived.

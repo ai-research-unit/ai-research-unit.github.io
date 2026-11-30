@@ -1,5 +1,8 @@
 # __Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form: The Canonical Tensor, Its Improvement and Its Ambiguity__
 
+----> <a href="../articles_physics_simplified/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The preceding articles of this subcategory treat the particle's kinematics, the causal cone, the Lorentz group and its topology. Each of these is a statement about a single object or a single transformation. The present article treats the quantity that ties the objects together under evolution: the **stress–energy tensor**, and the **action** from which both the field equations and the conservation laws follow.

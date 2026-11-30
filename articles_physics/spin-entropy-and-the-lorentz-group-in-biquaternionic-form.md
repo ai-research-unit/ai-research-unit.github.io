@@ -1,5 +1,8 @@
 # __Spin Entropy and the Lorentz Group in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/spin-entropy-and-the-lorentz-group-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The entropy of a spin state measures the observer's ignorance about the spin, and in a relativistic theory the natural question is how that ignorance changes from frame to frame. The framework answers it with a single algebraic object. A state of the qubit is a positive unit-weight element of the Hermitian sector,

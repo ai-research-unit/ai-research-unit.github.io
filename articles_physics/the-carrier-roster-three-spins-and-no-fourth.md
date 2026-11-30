@@ -1,5 +1,8 @@
 # __The Carrier Roster: Three Spins and No Fourth, Fixed Before Any Group Acts__
 
+----> <a href="../articles_physics_simplified/the-carrier-roster-three-spins-and-no-fourth_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The biquaternion algebra carries exactly three carriers — **the line $\mathbb{R}e_t$, the plane $\Sigma(\vec u)$, and the vector part $\mathfrak{k}$** — and their representation-space dimensions are $1$, $2$ and $3$. That roster is complete, and it is fixed by the algebra alone. **No force is named in its derivation, and no group can extend it.** A sector may decline to use a carrier, and a sector may fail to reach one; neither can add a fourth.

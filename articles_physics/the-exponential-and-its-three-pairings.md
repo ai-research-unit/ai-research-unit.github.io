@@ -1,5 +1,8 @@
 # __The Exponential and Its Three Pairings__
 
+----> <a href="../articles_physics_simplified/the-exponential-and-its-three-pairings_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the polar-decomposition subsection of the mathematical category. Sixteen articles, one object and one split. The object is a biquaternion written as a scale, a phase and two exponentials of a unit axis. The split is the grouping of those four factors into two, and there are exactly three ways to make it. The mathematics carries out the split twice, once on the sector where the element has two distinct eigenvalues and once on the sector where it has one.

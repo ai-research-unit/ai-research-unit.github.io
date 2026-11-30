@@ -1,5 +1,8 @@
 # __The Reverse Madelung Map: Fluid to Nonlinear Wave__
 
+----> <a href="../articles_physics_simplified/the-reverse-madelung-map-fluid-to-nonlinear-wave_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The reverse map exists exactly on the class the count fixes, and on that class it returns a nonlinear equation whenever the fluid has a pressure. That is the article's claim, and both halves of it are conditional. The class is the barotropic irrotational inviscid one, of [The Equation of State and the Barotropic Condition](the-equation-of-state-and-the-barotropic-condition.html) and [The Vorticity Form and the Irrotational Condition](the-vorticity-form-and-the-irrotational-condition.html). On that class the two fluid equations are equivalent to one complex equation for one complex unknown, and the pressure law becomes the equation's nonlinear term.

@@ -1,5 +1,8 @@
 # __Larmor Precession and the Classical Magnetic Moment in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A magnetic moment placed in a magnetic field experiences a torque, and a torque on a moment that is rigidly tied to an angular momentum makes the momentum precess. This is the **Larmor precession**, and it is the simplest motion of an intrinsic magnetic moment. Its frequency, the **Larmor frequency** $\omega_L = |\gamma|B$, is fixed by the gyromagnetic ratio $\gamma$ of the system, and it is the quantity on which magnetic resonance, the Einstein–de Haas and Barnett effects, and the classical account of the gyromagnetic factor all rest.

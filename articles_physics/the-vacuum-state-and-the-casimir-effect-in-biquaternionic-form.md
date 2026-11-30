@@ -1,5 +1,8 @@
 # __The Vacuum State and the Casimir Effect in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-vacuum-state-and-the-casimir-effect-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **vacuum state** $|0\rangle$ is the no-particle state of a quantized field, and the **zero-point energy** is what the field costs when it is in that state: half a quantum of energy per mode, summed over all modes. In ordinary quantum field theory that sum is quartically divergent and is discarded by normal ordering, but its **dependence on the boundary conditions** is finite, universal, and observable. Two parallel conducting plates, separated by a distance $a$ and otherwise isolating a region of the vacuum, change the permitted modes; the resulting change in the zero-point energy is the **Casimir energy**, and the force that follows is the **Casimir force**. This article asks what the biquaternion framework of this series says about the vacuum state and about that force, and it separates sharply what the algebra supplies from what the standard theory supplies.

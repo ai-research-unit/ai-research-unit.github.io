@@ -1,5 +1,8 @@
 # __Energy and Information: Four Conservation Laws from One Identity (simplified)__
 
+----> <a href="../articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The biquaternion algebra attaches two numbers to an element — twice the scalar part, $2\,\mathrm{Sc}\,\tilde X=2X_t$ (with $\mathrm{Sc}$ the scalar part, the coefficient of $e_t=1$), which is the sum of the element's two eigenvalues, and the quaternionic norm $\langle\tilde X\rangle_{\natural}=\tilde X\tilde X^{\natural}$, which is their product — and conjugation by a $*$-unitary element fixes both; read on the material sector that one identity gives conservation of energy and of mass, and read on the informational sector it gives conservation of normalisation and of information.
 
 ## The Load-Bearing Ideas
@@ -39,7 +42,7 @@ The temporal reading is the reason each conserved number is a temporal coefficie
 
 ### 4. Conservation is not invariance
 
-The two words are not synonyms. **Conservation** means fixed by the dynamics, a $*$-unitary conjugation; **invariance** means fixed by the change of frame, a unit-norm congruence. The groups differ — a boost is a unit element and not a $*$-unitary one — so a boost fixes the quaternionic norm and moves the doubled scalar part. Applied to a four-momentum at rest, with $\theta_{\mathrm{rpd}}$ the rapidity:
+The two words are not synonyms. Conservation means fixed by the dynamics, a $*$-unitary conjugation; invariance means fixed by the change of frame, a unit-norm congruence. The groups differ — a boost is a unit element and not a $*$-unitary one — so a boost fixes the quaternionic norm and moves the doubled scalar part. Applied to a four-momentum at rest, with $\theta_{\mathrm{rpd}}$ the rapidity:
 
 | $\theta_{\mathrm{rpd}}$ | $E/(mc^{2})$ | $\langle\tilde P_{\Phi}\rangle_{\natural}/(-m^{2}c^{2})$ | $\lvert BB^{*}-e_t\rvert$ |
 |---|---|---|---|
@@ -66,17 +69,17 @@ The word "fixed" therefore covers two freedoms: on $\mathbb{B}_{\Phi}$ "the doub
 
 ## What the Identity Does Not Give
 
-- **No additive decomposition.** Energy is not the sum of a mass term and an information term; the doubled scalar part is one number on each sector, one imaginary and one real.
-- **No sector charge.** The split is a grading of the operations and not a central decomposition of the state space; the algebra carries no additive label counting material against informational content.
-- **No additivity of the conserved quantities.** The doubled scalar part is additive for a sum and the norm is multiplicative for a product, so the norm of a sum carries a cross term: mass is conserved as the norm of the total, not as a sum of masses, and information as the norm of the whole, not as a share per part.
-- **No dynamics.** It says what a $*$-unitary flow leaves fixed, not what the flow is; the Hamiltonian is an input.
-- **No falling probability from an anti-Hermitian element.** An anti-Hermitian element generates a $*$-unitary flow and carries no rate. A survival probability can fall — measured, and irreversible over the life of a resonance — but the fall belongs to a reduced description in which a channel has been dropped, not to either sector.
+- No additive decomposition. Energy is not the sum of a mass term and an information term; the doubled scalar part is one number on each sector, one imaginary and one real.
+- No sector charge. The split is a grading of the operations and not a central decomposition of the state space; the algebra carries no additive label counting material against informational content.
+- No additivity of the conserved quantities. The doubled scalar part is additive for a sum and the norm is multiplicative for a product, so the norm of a sum carries a cross term: mass is conserved as the norm of the total, not as a sum of masses, and information as the norm of the whole, not as a share per part.
+- No dynamics. It says what a $*$-unitary flow leaves fixed, not what the flow is; the Hamiltonian is an input.
+- No falling probability from an anti-Hermitian element. An anti-Hermitian element generates a $*$-unitary flow and carries no rate. A survival probability can fall — measured, and irreversible over the life of a resonance — but the fall belongs to a reduced description in which a channel has been dropped, not to either sector.
 
 ## The Candidate $h_0$
 
 The corpus contains three constants and one unit, and none of them is an information quantum: $c$ is the unit conversion of the temporal slot, setting the null cone at $\lvert\vec p\rvert=E/c$; $\frac{h}{2\pi}$ enters through the phase $\exp(i\theta_{\mathrm{act}})$ and the spin generators; $k_B$ enters the thermodynamic entropy as $S_{\mathrm{th}}=k_BS$; and the bit is $\log2$, the capacity of the two-dimensional carrier, algebraic from $\dim S=2$. Only the bit is informational, and it is independent of $\frac{h}{2\pi}$, which appears nowhere in the Born rule.
 
-Four readings of an $h_0$ are available and have different dimensions: action per nat, $h_0=\frac{h}{2\pi}$ (a convention, $1$ nat $=1$ radian); action per bit, $h_0=\frac{h}{2\pi}\log2$ (a convention joining two units); the Landauer quantum $h_0=k_BT\log2$ (energy, temperature-dependent, not a constant of nature); and $h_0=h$ as a phase-space basis operator (semiclassical, imported). **The verdict: the corpus has no $h_0$.** The slot a naive $h_0$ would occupy is already occupied twice, by two different rates — $c^{2}$ in mechanics, exact, with $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$; and $T$ in thermodynamics, a state variable, with $Q_{\min}=k_BT\log2$ per bit erased. What would fix $h_0$ is a derivation of $\frac{h}{2\pi}$ from the algebra, and the corpus does not have one.
+Four readings of an $h_0$ are available and have different dimensions: action per nat, $h_0=\frac{h}{2\pi}$ (a convention, $1$ nat $=1$ radian); action per bit, $h_0=\frac{h}{2\pi}\log2$ (a convention joining two units); the Landauer quantum $h_0=k_BT\log2$ (energy, temperature-dependent, not a constant of nature); and $h_0=h$ as a phase-space basis operator (semiclassical, imported). The verdict: the corpus has no $h_0$. The slot a naive $h_0$ would occupy is already occupied twice, by two different rates — $c^{2}$ in mechanics, exact, with $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$; and $T$ in thermodynamics, a state variable, with $Q_{\min}=k_BT\log2$ per bit erased. What would fix $h_0$ is a derivation of $\frac{h}{2\pi}$ from the algebra, and the corpus does not have one.
 
 ## Established and Proposed
 

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Proca Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-proca-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupled variational parent ends with a precise complaint and this article answers the part of it that frequency space can answer. *The Lagrangian and the Coupled Proca Equation* states the action, proves the mass term's exact invariance, states the field term's exact non-invariance, and records that the symmetric pairing $\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$ is invariant under the phase "only when the phase's square is one". **The complaint is that the algebra's single field strength cannot carry a complex bivector's Lagrangian.** The article's first finding is the frequency-space form of that complaint, and it is one number.

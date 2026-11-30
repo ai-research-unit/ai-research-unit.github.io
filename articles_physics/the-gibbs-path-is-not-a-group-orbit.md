@@ -1,5 +1,8 @@
 # __The Gibbs Path Is Not a Group Orbit__
 
+----> <a href="../articles_physics_simplified/the-gibbs-path-is-not-a-group-orbit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A state at temperature $1/\beta$ is a point of the Bloch ball, and the family over $\beta$ is a curve in it. The question of this article is what kind of curve. The answer decides whether a temperature change is a motion of the reversible group or an operation of the channel category, and the two answers are mutually exclusive.

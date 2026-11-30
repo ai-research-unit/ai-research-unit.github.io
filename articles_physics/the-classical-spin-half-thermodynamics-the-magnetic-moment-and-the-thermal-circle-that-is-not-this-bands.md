@@ -1,5 +1,8 @@
 # __The Classical Spin-Half Thermodynamics: The Magnetic Moment and the Thermal Circle That Is Not This Band's__
 
+----> <a href="../articles_physics_simplified/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The classical spinning particle](the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html) has a magnetic moment and a precession law. **Is there a thermodynamics of that object, and why does the one thermal law it suggests belong to another band?**

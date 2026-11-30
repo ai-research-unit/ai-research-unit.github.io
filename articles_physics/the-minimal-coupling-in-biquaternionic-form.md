@@ -1,5 +1,8 @@
 # __The Minimal Coupling in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-minimal-coupling-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **minimal coupling** is the statement that a symmetry which holds *globally* — the same at every point of spacetime — can be promoted to a symmetry which holds *locally*, from point to point, at the price of introducing a new field, the **connection**, and of replacing the ordinary derivative by a **covariant derivative**. The field strength of the new field is then the **curvature** of the connection. This article develops that principle inside the biquaternion algebra $\mathbb{B}$ of *Algebra and Element Conventions*, in the notation of the companion articles.

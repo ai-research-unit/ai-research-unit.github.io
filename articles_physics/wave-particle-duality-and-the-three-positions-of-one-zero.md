@@ -1,5 +1,8 @@
 # __Wave–Particle Duality and the Three Positions of One Zero: Bound States, Resonances and Decay__
 
+----> <a href="../articles_physics_simplified/wave-particle-duality-and-the-three-positions-of-one-zero_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A bound state, a resonance and a decay are not three equations. They are one equation solved at three places. The equation is the vanishing of the symbol, the places are three regions of the complexified frequency, and the three names record the region and nothing else. This article states the partition, shows that exactly three positions can hold a mode that deserves the name of a state, and records what each position does to the space and to the time.

@@ -1,5 +1,8 @@
 # __Particular Cases and Approximations in the Primordial Phase, and What the Standard Model Adds__
 
+----> <a href="../articles_physics_simplified/particular-cases-and-approximations-in-the-primordial-phase-and-what-the-standard-model-adds_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The articles of this section take the Standard Model's corners one at a time: the classical corner, the two non-relativistic ones, the adiabatic corner, the derivative cut, the large-$N$ corner and the non-perturbative corner, together with the two specialisations that lower the parameter count. [The primordial phase has a section of its own](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html), and it is shorter and quieter. **A reader who has read both will ask why, and whether the primordial phase is therefore the poorer object.**

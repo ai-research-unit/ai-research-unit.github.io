@@ -1,5 +1,8 @@
 # __The Foldy–Wouthuysen Transformation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-foldy-wouthuysen-transformation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Dirac equation describes particles and antiparticles on the same footing, and its solutions mix the two. The Foldy–Wouthuysen (FW) transformation, introduced by Leslie Foldy and Siegfried Wouthuysen in 1950, is the $*$-unitary transformation that separates them. It diagonalises the Dirac Hamiltonian: one part of the field becomes the positive-frequency (particle) sector and the other the negative-frequency (antiparticle) sector. In doing so it produces the systematic expansion of the relativistic Hamiltonian in powers of $1/c$ whose leading terms are the Schrödinger and Pauli Hamiltonians. The non-relativistic reductions of this corpus are built on it, and the companion articles on the electron and on the hydrogen atom presuppose it.

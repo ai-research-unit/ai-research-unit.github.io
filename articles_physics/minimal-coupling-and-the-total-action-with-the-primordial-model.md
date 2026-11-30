@@ -1,5 +1,8 @@
 # __Minimal Coupling and the Total Action with the Primordial Model__
 
+----> <a href="../articles_physics_simplified/minimal-coupling-and-the-total-action-with-the-primordial-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The domain, first, because every sentence below is a statement about it.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring*. **Above it the group is $\mathrm{SU}(4)$ and this article's content is the theory; below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this article's content is not.** Nothing here is a broken-phase statement, and no result here is carried across the transition.

@@ -1,5 +1,8 @@
 # __The Curved Dirac Operator and Its Square__
 
+----> <a href="../articles_physics_simplified/the-curved-dirac-operator-and-its-square_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The curved Dirac equation is the one place in the curved-space programme where a calculation produces a number that can be checked against an independent derivation. The operator itself is short,

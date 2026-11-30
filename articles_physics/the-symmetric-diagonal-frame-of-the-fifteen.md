@@ -1,5 +1,8 @@
 # __The Symmetric Diagonal Frame of the Fifteen: Rank Three, and the Fourth Line the Eight Lacks__
 
+----> <a href="../articles_physics_simplified/the-symmetric-diagonal-frame-of-the-fifteen_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Three of the fifteen generators are diagonal. Up to this point they have been written as one trace direction and two differences, $iD$, $d_2$ and $d_3$. That choice singles out one spatial line and then chains the other two, so it is not symmetric in the three vector units.

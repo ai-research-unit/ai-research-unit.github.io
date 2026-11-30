@@ -1,5 +1,8 @@
 # __The Neutron in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-neutron-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The neutron is the electrically neutral, spin-$\tfrac12$ baryon: in the Standard Model a bound singlet composite of one up quark and two down quarks, with mass $m_n = 1.6749\times10^{-27}$ kg, magnetic moment $\mu_n = -1.9130427\,\mu_N$, mean lifetime about $880$ s, and baryon number one. All of these are measured facts, and standard physics accounts for them within the strong connection theory and its bound states. This article asks a narrower question than *what is the neutron*: **which properties of the neutron does the biquaternion framework of this series reach, which does it merely represent, and which does it not reach at all?**

@@ -1,5 +1,8 @@
 # __Introduction to the Biquaternion Algebra Physical Interpretations__
 
+----> <a href="../articles_physics_simplified/introduction-to-the-biquaternion-algebra-physical-interpretations_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This category is derived from the Mathematical menu and inherits its order.** It takes the one hundred and fifty articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is thirty-three articles in twenty-three subsections. This introduction is the thirty-fourth entry and it is the index of the other thirty-three.

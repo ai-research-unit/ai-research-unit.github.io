@@ -1,5 +1,8 @@
 # __The Dirac Pair and the Mass Term__
 
+----> <a href="../articles_physics_simplified/the-dirac-pair-and-the-mass-term_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A single Weyl spinor is a spin-$\tfrac12$ field of one chirality. It cannot carry a mass, because a mass term pairs the field with a second field and a single spinor has no second field to pair with. The Dirac spinor is that second field added: the direct sum of the two inequivalent spinor representations, of complex dimension four, and the mass is the bilinear that couples the two halves.

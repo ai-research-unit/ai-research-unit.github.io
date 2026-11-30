@@ -1,5 +1,8 @@
 # __The Non-Relativistic Spin-One Fluid: Density, Order Parameter and the Missing Flow__
 
+----> <a href="../articles_physics_simplified/the-non-relativistic-spin-one-fluid-the-density-and-the-order-parameter-without-a-flow_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The band's fluid slot](../physics.html) has a density and an order parameter for spin one, and no flow. **What does a non-relativistic three-component field supply toward a fluid, and which single object is missing?**

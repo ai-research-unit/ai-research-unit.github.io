@@ -1,5 +1,8 @@
 # __Extrinsic Curvature on a Frame__
 
+----> <a href="../articles_physics_simplified/extrinsic-curvature-on-a-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The object.** The Gibbons–Hawking–York term needs the extrinsic curvature of a boundary, written in the frame's own letters. The name appears in two articles of this corpus — in *The Lagrangian and Linearised Gravity*, where the quadratic part of the term is said to cancel the surface term, and in [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), where it is listed as owed — and in neither place is the object constructed. This article constructs it, checks its trace against three closed forms, writes the Gauss–Codazzi decomposition that pairs it with the induced Gram matrix, records the normalisation error the corpus's leg conventions invite, and states what the boundary term still needs.

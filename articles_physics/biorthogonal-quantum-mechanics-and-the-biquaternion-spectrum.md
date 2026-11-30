@@ -1,5 +1,8 @@
 # __Biorthogonal Quantum Mechanics and the Biquaternion Spectrum__
 
+----> <a href="../articles_physics_simplified/biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A non-normal element still has a spectral decomposition. What it loses is the orthogonality of the two pieces. The eigenvalues stay distinct, the two idempotents stay complete and orthogonal as idempotents, but the idempotents are no longer Hermitian, and the two eigendirections are no longer orthogonal in the Hilbert space of the algebra.

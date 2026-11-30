@@ -1,5 +1,8 @@
 # __The Coupled Klein–Gordon Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-coupled-klein-gordon-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The limit in one sentence. The connection enters the parent's factorisation as one additive term inside the phase's gradient, so it changes the mass shell, the transport current and the criterion, and it changes no order: order zero becomes a mass shell in the mechanical four-momentum, and its gradient is the Lorentz force.

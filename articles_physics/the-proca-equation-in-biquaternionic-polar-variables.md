@@ -1,5 +1,8 @@
 # __The Proca Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-proca-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the Proca field in the polar variables of the material sector. It is the polar companion of *The Proca Equation: Massive Spin 1 in Biquaternionic Form*, and it depends on three articles: that element form for the equation and the Lorenz condition, *The Dirac Equation in Biquaternionic Polar Variables* for the complete polar decomposition and the logarithmic derivative, and *The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane* for the carrier and its complex structure.

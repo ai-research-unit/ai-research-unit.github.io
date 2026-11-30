@@ -1,5 +1,8 @@
 # __The QED Piece: One Charge Matrix and the Charge Table It Fixes__
 
+----> <a href="../articles_physics_simplified/the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The electromagnetic interaction contributes one row to the forty-seven. The row contains every charged field in the content, and it contains them through one matrix $Q$ whose entries are fixed by the hypercharges. The matrix is not a parameter: it is a table, and the table is the charge assignment of the twelve species.

@@ -1,5 +1,8 @@
 # __The Complex-Displaced Singularity and the Circle Electron__
 
+----> <a href="../articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In the biquaternion interpretation of electrodynamics, the vacuum Maxwell equation $\tilde\nabla_\Phi\tilde{F}=0$ is the four-dimensional Cauchy–Riemann condition, and a charged particle is a **singularity** of the field rather than a source (*Maxwell's Equations in the Biquaternionic Formulation*, *Radiation from Accelerated Charges in Biquaternionic Form*). Lanczos, in the doctoral dissertation of 1919, took that interpretation one step further and asked a question that the source-free equation makes natural: if the field is a function of the biquaternionic position, what fixes the **position of the singularity**? Nothing in the vacuum equation does. The second half of his chapter on the electron as a singularity therefore perturbs the singularity's position off the material slice, into what he calls complexified space, and shows that the perturbation does not destroy the field theory — it replaces the point charge by a **ring**.

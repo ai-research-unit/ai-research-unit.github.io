@@ -1,5 +1,8 @@
 # __The Conformal Group in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-conformal-group-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles have established the homogeneous Lorentz group inside the biquaternion algebra exactly. The unit-norm biquaternions form $SL(2,\mathbb{C})$, the double cover of the restricted Lorentz group $SO^+(1,3)$, and rotor conjugation

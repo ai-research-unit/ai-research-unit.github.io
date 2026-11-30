@@ -1,5 +1,8 @@
 # __The Spare Derivative in the Polar Chart: Manufacturing the Acceleration Law from the Guidance Relation__
 
+----> <a href="../articles_physics_simplified/the-spare-derivative-in-the-polar-chart_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Every fluid in this corpus has an acceleration law, and at no rung is that law one of the action's variations. At the Schrödinger rung the two coordinates are the scale and the phase, and their two Euler–Lagrange equations are the amplitude's equation and continuity. Euler is neither. It is obtained by differentiating something else, and the something else is what this article is about.

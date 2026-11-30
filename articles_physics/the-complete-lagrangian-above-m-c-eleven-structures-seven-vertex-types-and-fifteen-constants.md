@@ -1,5 +1,8 @@
 # __The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$__
 
+----> <a href="../articles_physics_simplified/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** What is the whole Lagrangian of this phase, written once, and which of its pieces are interactions?

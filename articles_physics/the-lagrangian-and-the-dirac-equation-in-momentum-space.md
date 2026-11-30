@@ -1,5 +1,8 @@
 # __The Lagrangian and the Dirac Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-dirac-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In momentum space the Dirac action stops being a functional of neighbouring events and becomes an algebraic quadratic form at each wave number. *The Lagrangian and the Dirac Equation* writes the action, varies it to the chiral pair, and derives the currents. This article performs the transform on that action and reads what the transform does to the three objects the variation rests on: the real part, the integration by parts and the Hessian.

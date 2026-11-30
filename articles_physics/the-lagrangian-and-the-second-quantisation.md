@@ -1,5 +1,8 @@
 # __The Lagrangian and the Second Quantisation: From the Action to the Commutator__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-second-quantisation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The sentence this article exists to explain. The corpus's one-particle field articles state it: *it does not quantise: the fields are one-particle fields, and the second quantisation is the next step, stated once as a postulate in the section that follows and applied in each field's own band.* The Klein–Gordon, Dirac and Proca actions are one-particle actions; their fields are wavefunctions and not operators; there is no Fock space, no creation or annihilation operator, no interacting quantum field theory and no Standard Model. This article describes the route from the one-particle action to the quantised theory, states exactly which step the corpus takes and which it does not, and stops where the corpus stops.

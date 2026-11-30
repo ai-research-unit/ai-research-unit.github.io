@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The polar parent states the identity that generates everything below. At its §*The Momentum and the Current* it writes that the biquaternionic gradient of the action is the four-momentum, $\tilde\nabla_\Phi S_{\tilde\Xi}=\tilde P_\Phi$, and it notes that $\tilde\Upsilon_\Phi=\frac{\tilde P_\Phi}{h}=\frac{\tilde\nabla_\Phi S_{\tilde\Xi}}{h}$. The identity is used there to read the amplitude equation as a norm. It is stated, used, and not followed to the transform.

@@ -1,5 +1,8 @@
 # __The Tree-Level Action Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, the Sixteen Tree Masses and the Ratio a Loop Would Spoil__
 
+----> <a href="../articles_physics_simplified/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The classical corner above $M_{\mathrm{VR}}$](tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) states that the corner deletes no row and carries the error $\alpha_4/\pi$. **Which action does that corner compute with, term by term, what does this action fix exactly, and what does it leave free?**

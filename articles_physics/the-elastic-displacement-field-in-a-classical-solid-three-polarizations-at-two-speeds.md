@@ -1,5 +1,8 @@
 # __The Elastic Displacement Field in a Classical Solid: Three Polarizations at Two Speeds__
 
+----> <a href="../articles_physics_simplified/the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The other sections of this subcategory classify classical effects by the spin of the carrier that produces them. The spin-zero effects are those of a structureless point: a central energy, a vector position, no internal direction. The spin-$\tfrac12$ effects are those of intrinsic magnetism, where the orientation is a rotor and not a direction. The other-spin effects are those of a quadrupole, where the object needed is a symmetric traceless tensor. This article supplies the missing case. **The configuration of a classical solid is a material vector, and the material vector is the spin-one carrier.** Its plane waves come in three polarizations, at two speeds, and the two speeds are fixed by the two Lamé moduli.

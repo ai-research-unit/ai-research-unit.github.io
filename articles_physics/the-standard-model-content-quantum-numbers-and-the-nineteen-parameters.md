@@ -1,5 +1,8 @@
 # __The Standard Model: Content, Quantum Numbers and the Nineteen Parameters__
 
+----> <a href="../articles_physics_simplified/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The Standard Model is a short list of objects and a short list of numbers. This article prints both. It prints the symmetry group, the fifteen Weyl fields of one generation with their quantum numbers, the twelve connections, the scalar doublet, and the nineteen parameters with the value and the scheme of each. It derives nothing, and it decides nothing on behalf of the model.

@@ -1,5 +1,8 @@
 # __Black Hole Thermodynamics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/black-hole-thermodynamics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A black hole is a thermodynamic system. Its horizon carries a temperature and an entropy, its mass satisfies a first law against variations of its area and its charges, and the relation among its mass and those charges is the Euler relation of a homogeneous system. The purpose of this article is to set out that thermodynamics inside the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the companion articles.

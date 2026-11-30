@@ -1,5 +1,8 @@
 # __Wigner's Classification: Two Casimirs, Three Orbits__
 
+----> <a href="../articles_physics_simplified/wigners-classification-two-casimirs-three-orbits_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A relativistic particle is an irreducible unitary representation of the Poincaré group, and Wigner's classification reduces the problem to two steps: classify the orbits of momentum space, then classify the representations of the stabiliser of a point on each orbit. Momentum space has three orbits with physical meaning — timelike, null, spacelike, in the order of the sign of $N$, from negative to positive — and their stabilisers are $SU(2)$, $E(2)$ and $SU(1,1)$.

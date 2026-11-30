@@ -1,6 +1,9 @@
 # __The Conformal Anomaly in Biquaternionic Form (simplified)__
 
-**Claim.** A classically scale-invariant theory responds to a local stretching of its arena at the quantum level, and the response $\mathcal{A}_{\mathrm{cfa}}=\sum_{\imath,\jmath}g_{\imath\jmath}T_{\imath\jmath}$ (the diagonal sum of the stress-tensor components) is fixed by the regulated determinant — specifically by the heat-kernel coefficient $a_{d/2}$ — so that the biquaternion framework contributes to the conformal anomaly only the **multiplicity of the fibre**: four complex (eight real) components per field, multiplying per-component weights the algebra does not fix.
+----> <a href="../articles_physics/the-conformal-anomaly-in-biquaternionic-form.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** A classically scale-invariant theory responds to a local stretching of its arena at the quantum level, and the response $\mathcal{A}_{\mathrm{cfa}}=\sum_{\imath,\jmath}g_{\imath\jmath}T_{\imath\jmath}$ (the diagonal sum of the stress-tensor components) is fixed by the regulated determinant — specifically by the heat-kernel coefficient $a_{d/2}$ — so that the biquaternion framework contributes to the conformal anomaly only the multiplicity of the fibre: four complex (eight real) components per field, multiplying per-component weights the algebra does not fix.
 
 ## The Load-Bearing Ideas
 
@@ -45,7 +48,7 @@ $$
 \delta_{\sigma}\Gamma_{1}=\frac{1}{(4\pi)^{d/2}}\int d^{d}x\sqrt{\lvert g\rvert}\,\sigma\,a_{d/2}:
 $$
 
-the response is local and proportional to the single coefficient $a_{d/2}$, which is why the anomaly is a one-loop, one-coefficient statement rather than a tower of terms — $a_{d/2}$ is local and the higher coefficients are not. For a **central** operator the biquaternion coefficient is the scalar problem's coefficient times the dimension of the fibre; the operator's geometry supplies the curvature invariants, the algebra supplies only the dimension.
+the response is local and proportional to the single coefficient $a_{d/2}$, which is why the anomaly is a one-loop, one-coefficient statement rather than a tower of terms — $a_{d/2}$ is local and the higher coefficients are not. For a central operator the biquaternion coefficient is the scalar problem's coefficient times the dimension of the fibre; the operator's geometry supplies the curvature invariants, the algebra supplies only the dimension.
 
 ### 3. The multiplicity: four complex, eight real — and what it is not
 
@@ -61,7 +64,7 @@ $$
 
 for central $c$ — verified on $100$ random complex pairs with residual below $2\times10^{-11}$ on every pair, the third exact to machine precision. A central multiplier acts on the fibre as one scalar, four times; a general two-sided operator mixes the coordinates and its determinant is the product of the two norms, not a fourth power of a scalar part.
 
-The finite-dimensional shadow: for a complex $K$ on a space of dimension $n$, $\det(e^{s}K)=e^{ns}\det K$, hence $\partial_{s}\log\det(e^{s}K)|_{s=0}=n$ and $\partial_{s}\det(e^{s}K)|_{s=0}=n\det K$ — the first exact, so the others exact, a central difference with $h=10^{-6}$ returning the dimension to ten digits and, on a space of dimension four, returning $4$. **The number two is not this field**: $2\,\mathrm{Sc}\tilde Q$ is the scalar part of one element with the factor of the $2\times2$ image, and the state pairing $2\,\mathrm{Sc}(\tilde\zeta_{\Psi}\tilde H_{\Psi})$ counts nothing and regulates nothing — no determinant is taken with it.
+The finite-dimensional shadow: for a complex $K$ on a space of dimension $n$, $\det(e^{s}K)=e^{ns}\det K$, hence $\partial_{s}\log\det(e^{s}K)|_{s=0}=n$ and $\partial_{s}\det(e^{s}K)|_{s=0}=n\det K$ — the first exact, so the others exact, a central difference with $h=10^{-6}$ returning the dimension to ten digits and, on a space of dimension four, returning $4$. The number two is not this field: $2\,\mathrm{Sc}\tilde Q$ is the scalar part of one element with the factor of the $2\times2$ image, and the state pairing $2\,\mathrm{Sc}(\tilde\zeta_{\Psi}\tilde H_{\Psi})$ counts nothing and regulates nothing — no determinant is taken with it.
 
 ### 4. The coefficients in two and four dimensions
 
@@ -102,7 +105,7 @@ At level 1 the form is the biquaternion norm with metric $\delta_{\imath\jmath}$
 
 ### 6. Relation to the beta function, and why one loop is final
 
-For a coupling $g$ multiplying a marginal operator the response is proportional to the beta function, $\mathcal{A}_{\mathrm{cfa}}\supset\frac{\beta(g)}{2g}O$: the anomaly and the beta function are the same coefficient read in two ways, which is why the anomaly cannot be removed by a counterterm — removing it would contradict the running. In a conformal theory the anomaly is **one-loop exact**: higher loops add no new term of the anomalous form, because $a_{d/2}$ is local and the variation of the determinant is exhausted by it (Adler–Bardeen non-renormalisation) — so a one-loop anomaly computed here is not a first approximation.
+For a coupling $g$ multiplying a marginal operator the response is proportional to the beta function, $\mathcal{A}_{\mathrm{cfa}}\supset\frac{\beta(g)}{2g}O$: the anomaly and the beta function are the same coefficient read in two ways, which is why the anomaly cannot be removed by a counterterm — removing it would contradict the running. In a conformal theory the anomaly is one-loop exact: higher loops add no new term of the anomalous form, because $a_{d/2}$ is local and the variation of the determinant is exhausted by it (Adler–Bardeen non-renormalisation) — so a one-loop anomaly computed here is not a first approximation.
 
 Where the operator is massive with a mass term carrying one chirality into the other, the determinant does not factor and acquires a phase (the eta invariant of the operator family); the anomaly remains the curvature statement and the phase is its topological partner, which is what the $\theta$ vacuum reads. The mass term is right multiplication $\tilde\Xi\mapsto\nu_{m}\tilde\Xi(i\vec e_{x})$ with $\nu_{m}=mc/h$, and since the chirality basis operator multiplies on the right too and the two basis operators anticommute ($\vec e_{x}\vec e_{z}=-\vec e_{z}\vec e_{x}$), it exchanges $\tilde\Xi_{L}$ (the $-1$ chirality part) with $\tilde\Xi_{R}$ (the $+1$ part). The gradient multiplies on the left, where it commutes with the chirality operator, so the free pair is central; the massive operator is not block-diagonal, its determinant is not the product of the two free determinants, and the multiplicity of four is exact only for the free operator and the leading term of the massive one.
 

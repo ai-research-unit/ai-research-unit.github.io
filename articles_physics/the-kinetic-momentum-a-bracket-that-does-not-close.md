@@ -1,5 +1,8 @@
 # __The Kinetic Momentum: A Bracket That Does Not Close__
 
+----> <a href="../articles_physics_simplified/the-kinetic-momentum-a-bracket-that-does-not-close_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Minimal coupling replaces the canonical momentum by the mechanical one, $\vec p\to\vec\pi=\vec p-q\vec A$. The canonical commutation relation is written for the canonical momentum. The two statements sit side by side in every textbook, and the question this article answers is what the relation can and cannot see of the replacement.

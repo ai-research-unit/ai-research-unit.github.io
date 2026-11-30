@@ -1,5 +1,8 @@
 # __Geometric Phases of Non-Relativistic Spin in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/geometric-phases-of-non-relativistic-spin-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A spin-1/2 whose Bloch vector is carried around a closed curve on the Bloch sphere returns to its initial **state** but not necessarily to its initial **spinor**: the state is an idempotent, and the idempotent returns exactly, while the spinor returns only up to a phase. That phase has two parts. One is **dynamical** and proportional to the elapsed time and to the energy; the other is **geometric**, depends only on the curve, and for a spin-1/2 equals minus one half of the oriented solid angle that the curve subtends at the origin. This is the geometric phase of non-relativistic spin.

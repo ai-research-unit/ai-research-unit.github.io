@@ -1,5 +1,8 @@
 # __The Pauli Fluid: Continuity, the Guidance Equation and the Spin Current in the Non-Relativistic Quantum Band__
 
+----> <a href="../articles_physics_simplified/the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The band's fluid slot](../physics.html) has a two-component spinor and no action. **Can a fluid be read from the Pauli equation itself, and what does the spin add to the Schrödinger fluid one rung below?**

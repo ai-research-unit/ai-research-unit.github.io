@@ -1,5 +1,8 @@
 # __Which Terms Survive, and What Invariance Cannot Decide: A Linear Condition and the Coefficients It Leaves Open__
 
+----> <a href="../articles_physics_simplified/which-terms-survive-invariance-as-a-linear-condition-on-a-density_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Once a carrier is accepted and a pairing is chosen, the set of candidate terms is fixed by the carrier, and the *subset* that survives is fixed by invariance. **Admissibility is therefore a computation and not a preference**: for each candidate the group's infinitesimal action is applied to it, and the term is kept exactly when the result vanishes. There is no third step and no judgement call — and the second half of the claim is what the filter leaves behind. Invariance is a filter and not a selector: it fixes the *shape* of the admitted space and never the point inside it, so every coefficient, sign and normalisation in the corpus is either **forced by the basis**, **fixed by a requirement outside invariance**, or **declared**. **The third category is the large one, and a corpus that does not label it is claiming more than it has.**

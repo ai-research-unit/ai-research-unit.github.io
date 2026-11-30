@@ -1,5 +1,8 @@
 # __The Wick Theorem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-wick-theorem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Wick theorem** is the identity that reduces the vacuum expectation value of a time-ordered product of fields to a sum over products of two-point functions. It is the reason Feynman diagrams exist: the Dyson series of the S-matrix can be contracted term by term into propagators joined at vertices, and the perturbation series of a field theory becomes a sum over graphs. The theorem is standard, and this article does not re-derive it for fields. It asks instead what the biquaternion algebra $\mathbb{B}$ contributes to it.

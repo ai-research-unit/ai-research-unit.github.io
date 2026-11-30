@@ -1,5 +1,8 @@
 # __Norm and Pairing Conventions__
 
+----> <a href="../articles_physics_simplified/norm-and-pairing-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 These are the conventions of the norms and of the pairings. The norm of a form is the form at its two equal arguments, so the four norms are fixed with the four forms; the article assumes the products and the forms of *Product and Form Conventions* and the base of *Algebra and Element Conventions*.

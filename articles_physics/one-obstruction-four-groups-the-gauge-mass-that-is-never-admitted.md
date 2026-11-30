@@ -1,5 +1,8 @@
 # __One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted__
 
+----> <a href="../articles_physics_simplified/one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The argument that forbids a mass term for the gluon forbids one identically for the photon, for the $W$ and the $Z$ before breaking, and for the fifteen generators of $\mathrm{SU}(4)$. **It is one argument with four instantiations, and the corpus states it four times without ever saying so.** This article states it once.

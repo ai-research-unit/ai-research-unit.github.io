@@ -1,5 +1,8 @@
 # __FLRW in the Frame Route__
 
+----> <a href="../articles_physics_simplified/flrw-in-the-frame-route_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The cosmology article says that the frame route carries the FLRW metric, and it says it in a paragraph. This article says it in a computation. The difference matters, because "carried" is the word that does the most work in the corpus's gravitational writing and the easiest word to leave unearned. A metric is carried when a frame field exists whose Gram matrix is that metric, and that is a statement that can be exhibited rather than asserted.

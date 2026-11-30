@@ -42,7 +42,7 @@
     are not getting.
 11. has the same title than the original article, except (simplified) it added at the end of the title, and _simplified is added at the end of the slugs. -->
 
-<a href="physics.html">Full physics menu</a>
+----> <a href="physics.html">Full physics menu</a>
 <!-- link back to the full physics menu, which lists the original articles. -->
 
 ## Biquaternion Universe

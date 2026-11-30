@@ -1,5 +1,8 @@
 # __The Closed-Time-Path Action: One Action on Two Branches__
 
+----> <a href="../articles_physics_simplified/the-closed-time-path-action-one-action-on-two-branches_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** A dissipative equation has no action on one history — that is [Helmholtz's theorem](two-filters-that-never-meet-invariance-and-helmholtz.html), and it is exact. It has an action on **two** histories: one forward along the contour and one backward, with the two branches identified at the final time. **The closed-time-path action is that object**, and it is how the corpus's dissipative fluid acquires a variational origin without pretending that the theorem does not hold.

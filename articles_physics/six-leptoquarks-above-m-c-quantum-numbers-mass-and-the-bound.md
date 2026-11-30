@@ -1,5 +1,8 @@
 # __Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$__
 
+----> <a href="../articles_physics_simplified/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The layer.** The sextet is the off-diagonal block of the fifteen, so this article is a statement about the complement of a stabiliser in $\mathfrak{su}(4)$ — and about what a heavy non-singlet vector does to the experiments that could see it.

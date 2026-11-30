@@ -1,5 +1,8 @@
 # __Curie's Law for the Bloch Radius: Expansion, Error and Saturation__
 
+----> <a href="../articles_physics_simplified/curies-law-for-the-bloch-radius_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Gibbs state of a two-level Hamiltonian has a radius $\lvert\vec s_\Psi\rvert=\tanh\Theta$ with $\Theta=\beta\lvert\vec h_\Psi\rvert$. That single line contains two laws and they live at opposite ends of the same curve. At small $\Theta$ the tangent is its own argument and the radius is proportional to the inverse temperature: that is Curie's law. At large $\Theta$ the tangent is its own asymptote and the radius approaches the bound without reaching it: that is saturation. The article's subject is the whole curve, and the reason it is worth a separate article is that the two ends fail in different ways and neither failure is a defect of the framework.

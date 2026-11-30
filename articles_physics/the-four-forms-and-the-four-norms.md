@@ -1,5 +1,8 @@
 # __The Four Forms and the Four Norms__
 
+----> <a href="../articles_physics_simplified/the-four-forms-and-the-four-norms_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A product of two biquaternions returns a biquaternion, and its scalar part returns a complex number. Each of the four general products of the previous entry therefore carries one function of two elements, and the four functions are the four forms. Read at their two equal arguments the four forms give four functions of one element, and those are the four algebraic norms. The two arities are the two bracket shapes, $\langle\tilde Q_1,\tilde Q_2\rangle$ for the form and $\langle\tilde Q\rangle$ for the norm.

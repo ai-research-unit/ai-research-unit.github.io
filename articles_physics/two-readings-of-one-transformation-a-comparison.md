@@ -1,5 +1,8 @@
 # __Two Readings of One Transformation: A Comparison__
 
+----> <a href="../articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 One group, two slices, two actions. The element that carries one frame to another is a single unit-norm biquaternion, and it acts on the material slice and on the informational slice by the same formula, $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The article sets the two readings side by side, states which comparisons are exact identities of the algebra, and states where the comparison stops.

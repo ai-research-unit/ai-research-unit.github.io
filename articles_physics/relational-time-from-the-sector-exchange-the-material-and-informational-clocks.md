@@ -1,5 +1,8 @@
 # __Relational Time from the Sector Exchange: The Material and Informational Clocks__
 
+----> <a href="../articles_physics_simplified/relational-time-from-the-sector-exchange-the-material-and-informational-clocks_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The framework has no external time parameter. The material time is the imaginary coefficient $i r'_t$ of an element of the anti-Hermitian sector $\mathbb{B}_{\Phi}$, the informational time is the real coefficient $h_t$ of an element of the Hermitian sector $\mathbb{B}_{\Psi}$, and multiplication by the central imaginary $i$ exchanges the two sectors. The exchange is therefore an operation of the algebra on the two times, and the question of this article is what that operation is worth as a **clock**.

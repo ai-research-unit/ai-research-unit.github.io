@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of a Non-Quantum Vector Field: The Green's Function Without a Loop__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The relativistic non-quantum band keeps the Proca equation and removes the loop. **What apparatus does a classical vector field have?**

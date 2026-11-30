@@ -1,5 +1,8 @@
 # __The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **chiral condensate** is a nonzero vacuum expectation value of a fermion bilinear, $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle\neq0$, in a theory whose Lagrangian contains no such term. It is the order parameter of a symmetry that the Lagrangian respects and the vacuum does not: the fermion field is massless as written, the vacuum pairs its two chiralities, and the fermion propagates with a mass it was never given. The mechanism is **dynamical symmetry breaking**, and it is why the pion is light: the pion is the Goldstone boson of a symmetry that the Lagrangian has and the vacuum does not.

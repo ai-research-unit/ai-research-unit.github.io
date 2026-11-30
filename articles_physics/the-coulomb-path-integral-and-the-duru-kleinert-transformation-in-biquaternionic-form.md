@@ -1,5 +1,8 @@
 # __The Coulomb Path Integral and the Duru–Kleinert Transformation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-coulomb-path-integral-and-the-duru-kleinert-transformation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The path integral for the Coulomb problem — the hydrogen atom, a charge bound by the potential $V(r)=-\kappa/r$ — is the elementary case that the standard time-slicing construction does not reach. Feynman's short-time kernel presumes that the potential is bounded over the short interval between slices, and the $1/r$ singularity at the origin destroys that presumption: paths that pass near the origin give an action whose potential term diverges faster than the kinetic term can compensate, and the limit of the sliced integral does not exist as written. The remedy, found by Duru and Kleinert in 1979, is a transformation of the path integral in two parts: the physical time $r'_t$ is replaced by a **path-dependent pseudo-time**, and the position is carried by a **coordinate transformation** that renders the transformed action harmonic, hence exactly integrable.

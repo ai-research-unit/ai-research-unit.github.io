@@ -1,5 +1,8 @@
 # __The Coupled Schrödinger Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-coupled-schrodinger-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The connection enters the parent's polar chart as a translation of one coordinate, so it changes two terms of the free pair and no order of either: the transport is carried by the kinetic momentum instead of the gradient, and the potential energy appears beside it, while the quantum potential is untouched.

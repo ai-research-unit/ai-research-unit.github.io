@@ -1,5 +1,8 @@
 # __The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill__
 
+----> <a href="../articles_physics_simplified/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The gap equation](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html) has a trivial saddle, so the mean-field phase is a gas and not a condensate. **What are that gas's fluid variables, what equation of state does it have, and what fills the trace of its stress?**

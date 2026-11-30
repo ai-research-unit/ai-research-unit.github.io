@@ -1,5 +1,8 @@
 # __Shock Electromagnetic Waves__
 
+----> <a href="../articles_physics_simplified/shock-electromagnetic-waves_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **shock wave** is a discontinuity in a field or a medium that propagates through space. The concept is familiar from fluid dynamics (sonic booms, detonations) and from magnetohydrodynamics (solar flares, astrophysical jets), where the equations of motion are **nonlinear** and the nonlinearity causes smooth initial data to steepen into a discontinuity in finite time.

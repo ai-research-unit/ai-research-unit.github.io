@@ -1,5 +1,8 @@
 # __The Eigenspinor: The Lorentz Rotor as a Function of Proper Time__
 
+----> <a href="../articles_physics_simplified/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles use the Lorentz rotor as a **fixed** transformation. *The Lorentz Transformation as a Biquaternionic Rotation* builds the boost biquaternion $\tilde U_{\Psi,\mathrm b}$ — the unit-norm biquaternion that implements the Lorentz transformation — once, from the four-velocity, and applies the same rotor conjugation to every four-vector of the problem. *The Spinor Module in Biquaternionic Form and Its Lorentz Action* treats the module on which rotors act one-sidedly. In both, the rotor is a constant of the motion, an object that labels a frame rather than one that evolves.

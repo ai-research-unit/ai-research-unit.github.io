@@ -1,5 +1,8 @@
 # __The Classical Scalar Fluid: Energy Density, the Scalar Pressure and the Gradient Flow__
 
+----> <a href="../articles_physics_simplified/the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The non-quantum spin-zero band](../physics.html) has a stress and no conserved number. **Can a real classical scalar field be read as a fluid, and what plays the role of the density when the field has no phase?**

@@ -1,5 +1,8 @@
 # __The Truncated Thermodynamics Above $M_{\mathrm{VR}}$: An Equation of State That Stops and a Surface Tension the Ledger Declares and Does Not Compute__
 
+----> <a href="../articles_physics_simplified/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The derivative cut](the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) keeps every operator of dimension four or below and refuses the rest. **What is that cut in the thermodynamic variables, what does the first excluded operator do to the equation of state, and which thermal coefficient does the ledger therefore not supply?**

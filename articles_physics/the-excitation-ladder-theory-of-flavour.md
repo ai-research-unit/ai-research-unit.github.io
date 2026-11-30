@@ -1,5 +1,8 @@
 # __The Excitation Ladder Theory of Flavour__
 
+----> <a href="../articles_physics_simplified/the-excitation-ladder-theory-of-flavour_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 *Ledger note.* Every mass, lifetime and ratio in this article is measured data, transcribed from the Particle Data Group and marked as data where it is used. No coupling statement is made here; the corpus's single scale-bearing coupling statement lives in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). What is tested is exact arithmetic on measured numbers, and the verdicts are stated as verdicts.
 
 ## Introduction

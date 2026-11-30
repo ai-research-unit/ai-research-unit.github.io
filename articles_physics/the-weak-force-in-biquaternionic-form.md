@@ -1,5 +1,8 @@
 # __The Weak Force in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-weak-force-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **weak force** is the interaction that changes flavour. A neutron becomes a proton by emitting an electron and an antineutrino, a muon becomes an electron, an antineutrino and a muon neutrino, and a strange quark becomes an up quark. The interaction is short-ranged, and below the W mass it is described by a **four-fermion contact**: four fermion fields at one point, with no propagator between them. Enrico Fermi wrote the first such contact in 1934 for beta decay, with a vector coupling. The modern form was fixed in 1958 by Feynman and Gell-Mann and, independently, by Marshak and Sudarshan: the current is $V-A$, the difference of a vector and an axial vector, and the difference is what makes the interaction **maximally parity-violating**, established experimentally by Wu and her collaborators in 1957 on polarized cobalt-60.

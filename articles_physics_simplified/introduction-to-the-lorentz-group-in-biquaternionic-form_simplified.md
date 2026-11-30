@@ -1,12 +1,15 @@
 # __Introduction to the Lorentz Group in Biquaternionic Form (simplified)__
 
-**Claim.** The restricted Lorentz group $\mathrm{SO}^{+}(1,3)$ — the linear maps of flat spacetime that keep the interval and preserve spatial orientation and the direction of time — **sits inside the biquaternion algebra as the unit elements acting by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$**, and the operators so obtained are *exactly* its transformations.
+----> <a href="../articles_physics/introduction-to-the-lorentz-group-in-biquaternionic-form.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The restricted Lorentz group $\mathrm{SO}^{+}(1,3)$ — the linear maps of flat spacetime that keep the interval and preserve spatial orientation and the direction of time — sits inside the biquaternion algebra as the unit elements acting by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators so obtained are *exactly* its transformations.
 
 ## The Load-Bearing Ideas
 
 ### 1. The group is fixed by one quadratic form
 
-With $\delta=\operatorname{diag}(1,-1,-1,-1)$ and $s^{2}(x)=x^{\mathsf T}\delta x=(x_0)^{2}-\lvert\mathbf{x}\rvert^{2}$, the maps preserving the form are those with $\Lambda^{\mathsf T}\delta\Lambda=\delta$; **this one indefinite form, whose zero set is the light cone, carries the causal structure of flat spacetime.** The condition leaves $\det\Lambda=\pm1$ and forces $(\Lambda_{00})^{2}=1+\sum_{\imath}(\Lambda_{\imath 0})^{2}\ge1$, so $\Lambda_{00}$ never vanishes and cannot change sign continuously: **two discrete signs are available, and the restricted group is the part with $\det\Lambda=+1$ and $\Lambda_{00}\ge1$** — connected, containing the identity, and left by no continuous motion of an observer. Counting gives $16-10=6$ parameters, matching the antisymmetric infinitesimal array with $\binom{4}{2}=6$ entries: **three planes containing the time axis and one space direction (boosts), three containing two space directions (rotations).**
+With $\delta=\operatorname{diag}(1,-1,-1,-1)$ and $s^{2}(x)=x^{\mathsf T}\delta x=(x_0)^{2}-\lvert\mathbf{x}\rvert^{2}$, the maps preserving the form are those with $\Lambda^{\mathsf T}\delta\Lambda=\delta$; this one indefinite form, whose zero set is the light cone, carries the causal structure of flat spacetime. The condition leaves $\det\Lambda=\pm1$ and forces $(\Lambda_{00})^{2}=1+\sum_{\imath}(\Lambda_{\imath 0})^{2}\ge1$, so $\Lambda_{00}$ never vanishes and cannot change sign continuously: two discrete signs are available, and the restricted group is the part with $\det\Lambda=+1$ and $\Lambda_{00}\ge1$ — connected, containing the identity, and left by no continuous motion of an observer. Counting gives $16-10=6$ parameters, matching the antisymmetric infinitesimal array with $\binom{4}{2}=6$ entries: three planes containing the time axis and one space direction (boosts), three containing two space directions (rotations).
 
 ### 2. Every element is a boost times a rotation, and the product is not a product of groups
 
@@ -14,7 +17,7 @@ $$
 \Lambda=\Lambda_{\mathrm b}(\vec\beta)\,\Lambda_{\mathrm{rot}}(\hat{\mathbf n},\theta),\qquad \beta=\tanh w,\quad\gamma=\cosh w,
 $$
 
-and the parameters are unique: the first column is $(\gamma,-\gamma\vec\beta)$, so $\vec\beta$ is read off, and what remains after the boost is removed fixes the time axis and is a rotation — **a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else.** **The parameter of a rotation is periodic and bounded, the parameter of a boost is not**, so two collinear boosts of rapidities $w_1$ and $w_2$ compose to rapidity $w_1+w_2$ (the addition theorem of the hyperbolic tangent), and the rotations form a compact set while the boosts do not. **This is not $\mathrm{Boost}\times\mathrm{SU}(2)$**: two boosts about different axes compose to a boost *and* a rotation, so the boosts are not closed and only the set of elements is a product. **The half-angle enters every boost**, with $\cosh\tfrac w2=\sqrt{(\gamma+1)/2}$ and $\sinh\tfrac w2=\sqrt{(\gamma-1)/2}$; at $\beta=0.6$, $\gamma=1.25$, $w=0.693147$ and $\cosh\tfrac w2=1.060660$.
+and the parameters are unique: the first column is $(\gamma,-\gamma\vec\beta)$, so $\vec\beta$ is read off, and what remains after the boost is removed fixes the time axis and is a rotation — a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else. The parameter of a rotation is periodic and bounded, the parameter of a boost is not, so two collinear boosts of rapidities $w_1$ and $w_2$ compose to rapidity $w_1+w_2$ (the addition theorem of the hyperbolic tangent), and the rotations form a compact set while the boosts do not. This is not $\mathrm{Boost}\times\mathrm{SU}(2)$: two boosts about different axes compose to a boost *and* a rotation, so the boosts are not closed and only the set of elements is a product. The half-angle enters every boost, with $\cosh\tfrac w2=\sqrt{(\gamma+1)/2}$ and $\sinh\tfrac w2=\sqrt{(\gamma-1)/2}$; at $\beta=0.6$, $\gamma=1.25$, $w=0.693147$ and $\cosh\tfrac w2=1.060660$.
 
 ### 3. In the algebra the interval is preserved by multiplicativity, not by imposition
 
@@ -24,7 +27,7 @@ $$
 G=\{\tilde U\in\mathbb{B}:N(\tilde U)=1\}\cong\mathrm{SL}(2,\mathbb{C})
 $$
 
-form a group — one complex equation on four complex coordinates, hence complex dimension $3$, real dimension $6$ — with inverse $\tilde U^{\natural}$. **Four-vectors are the anti-Hermitian elements**, with imaginary scalar and real vector, and a unit element acts by
+form a group — one complex equation on four complex coordinates, hence complex dimension $3$, real dimension $6$ — with inverse $\tilde U^{\natural}$. Four-vectors are the anti-Hermitian elements, with imaginary scalar and real vector, and a unit element acts by
 
 $$
 \tilde X\longmapsto\tilde U\tilde X\tilde U^{*},
@@ -36,17 +39,17 @@ $$
 N(\tilde U\tilde X\tilde U^{*})=N(\tilde U)N(\tilde X)N(\tilde U^{*})=N(\tilde X),
 $$
 
-because $N(\tilde U^{*})=\overline{N(\tilde U)}=1$. **The invariance of the interval is not imposed; it is the multiplicativity of the norm.**
+because $N(\tilde U^{*})=\overline{N(\tilde U)}=1$. The invariance of the interval is not imposed; it is the multiplicativity of the norm.
 
 ### 4. The operator group is the restricted Lorentz group
 
-Writing $\Theta_{\tilde U}$ for that map, it is a homomorphism, $\Theta_{\tilde U}\Theta_{\tilde V}=\Theta_{\tilde U\tilde V}$, and every $\Theta_{\tilde U}$ lies in $\mathrm{SO}^{+}(1,3)$. **The kernel is $\{\pm e_t\}$**: an operator that is the identity fixes every anti-Hermitian element, and those span the algebra over $\mathbb{C}$, so $\tilde U$ is central, hence a complex scalar, and $N(\tilde U)=1$ leaves $\pm e_t$. That kernel is discrete, so the image has dimension six, **and a six-dimensional subgroup of a connected six-dimensional group is open, hence all of $\mathrm{SO}^{+}(1,3)$**:
+Writing $\Theta_{\tilde U}$ for that map, it is a homomorphism, $\Theta_{\tilde U}\Theta_{\tilde V}=\Theta_{\tilde U\tilde V}$, and every $\Theta_{\tilde U}$ lies in $\mathrm{SO}^{+}(1,3)$. The kernel is $\{\pm e_t\}$: an operator that is the identity fixes every anti-Hermitian element, and those span the algebra over $\mathbb{C}$, so $\tilde U$ is central, hence a complex scalar, and $N(\tilde U)=1$ leaves $\pm e_t$. That kernel is discrete, so the image has dimension six, and a six-dimensional subgroup of a connected six-dimensional group is open, hence all of $\mathrm{SO}^{+}(1,3)$:
 
 $$
 G/\{\pm e_t\}\cong\mathrm{SO}^{+}(1,3).
 $$
 
-**The correspondence is one-to-one on operators**: $\tilde U$ and $-\tilde U$ are different elements giving the same operator, and nothing else is lost.
+The correspondence is one-to-one on operators: $\tilde U$ and $-\tilde U$ are different elements giving the same operator, and nothing else is lost.
 
 | the standard object | the algebra's object |
 |---|---|
@@ -63,17 +66,17 @@ $$
 \tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r},\qquad \tilde U_{\mathrm b}=\exp\Bigl(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr),\qquad \tilde u_{\mathrm r}=\exp\Bigl(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
 $$
 
-with $\vec u_{\mathrm b},\vec u_{\mathrm r}\in S^{2}$, $\theta_{\mathrm{rpd}}\ge0$ and $\theta_{\mathrm{axr}}\in[0,2\pi]$: the boost factor $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ is **Hermitian**, the rotation factor $\cos\tfrac{\theta_{\mathrm{axr}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ is **real**, both have norm one, and **conversely every unit element is such a product.**
+with $\vec u_{\mathrm b},\vec u_{\mathrm r}\in S^{2}$, $\theta_{\mathrm{rpd}}\ge0$ and $\theta_{\mathrm{axr}}\in[0,2\pi]$: the boost factor $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ is Hermitian, the rotation factor $\cos\tfrac{\theta_{\mathrm{axr}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ is real, both have norm one, and conversely every unit element is such a product.
 
-**The endpoint $2\pi$ belongs to the range**: at $\theta_{\mathrm{axr}}=2\pi$ the rotor is $-e_t$ whatever the axis, and no angle below $2\pi$ produces it — a half-open interval would leave $-e_t$, and every element whose rotation factor is $-e_t$, outside the image of the word. Verified: on one hundred random unit elements the word reproduces the element to $7.6\times10^{-15}$ with $\theta_{\mathrm{axr}}<2\pi$, and one hundred elements built with rotation factor $-e_t$ all require $\theta_{\mathrm{axr}}=2\pi$. **The product is unique**, by the left polar decomposition $\tilde H=(\tilde U\tilde U^{*})^{1/2}$, $\tilde\Upsilon=\tilde H^{-1}\tilde U$ a real quaternion fixing the time axis, so $\tilde U=\tilde H\tilde\Upsilon$ with three parameters in each factor — the $3+3=6$.
+The endpoint $2\pi$ belongs to the range: at $\theta_{\mathrm{axr}}=2\pi$ the rotor is $-e_t$ whatever the axis, and no angle below $2\pi$ produces it — a half-open interval would leave $-e_t$, and every element whose rotation factor is $-e_t$, outside the image of the word. Verified: on one hundred random unit elements the word reproduces the element to $7.6\times10^{-15}$ with $\theta_{\mathrm{axr}}<2\pi$, and one hundred elements built with rotation factor $-e_t$ all require $\theta_{\mathrm{axr}}=2\pi$. The product is unique, by the left polar decomposition $\tilde H=(\tilde U\tilde U^{*})^{1/2}$, $\tilde\Upsilon=\tilde H^{-1}\tilde U$ a real quaternion fixing the time axis, so $\tilde U=\tilde H\tilde\Upsilon$ with three parameters in each factor — the $3+3=6$.
 
-**Acting, each factor gives back its own transformation**, and the rotation may be taken first: $\tilde X\mapsto\tilde U_{\mathrm b}(\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{*})\tilde U_{\mathrm b}^{*}$, whose congruences are the boost matrix and $R(\hat{\mathbf n},\theta)$. **The angle is halved in the element and whole in its action, because the congruence squares it** — the parameters acting on a four-vector are $\theta_{\mathrm{rpd}}$ and $\theta_{\mathrm{axr}}$, not half of them. **The half-angle is not a convenience**: the eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{rpd}}/2}$, and $\tilde u_{\mathrm r}$ is minus the identity at $\theta_{\mathrm{axr}}=2\pi$ while its congruence is the identity — **the half is what the algebra needs so that its own elements square to the transformation, and the sign it produces is the two-to-one cover.**
+Acting, each factor gives back its own transformation, and the rotation may be taken first: $\tilde X\mapsto\tilde U_{\mathrm b}(\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{*})\tilde U_{\mathrm b}^{*}$, whose congruences are the boost matrix and $R(\hat{\mathbf n},\theta)$. The angle is halved in the element and whole in its action, because the congruence squares it — the parameters acting on a four-vector are $\theta_{\mathrm{rpd}}$ and $\theta_{\mathrm{axr}}$, not half of them. The half-angle is not a convenience: the eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{rpd}}/2}$, and $\tilde u_{\mathrm r}$ is minus the identity at $\theta_{\mathrm{axr}}=2\pi$ while its congruence is the identity — the half is what the algebra needs so that its own elements square to the transformation, and the sign it produces is the two-to-one cover.
 
 ## What the Article Does Not Claim
 
 - It does not derive the dynamics of any field, and it does not state that the biquaternion formulation predicts anything beyond the group; the identification made is of groups and of operators.
 - It does not claim the boosts form a subgroup, and it does not claim the decomposition is a direct product of groups.
-- The sign in $N(\tilde X)=-s^{2}(x)$ is a convention: **only the invariance is used, and it is the same for both signs.**
+- The sign in $N(\tilde X)=-s^{2}(x)$ is a convention: only the invariance is used, and it is the same for both signs.
 
 ## Five-Sentence Summary
 

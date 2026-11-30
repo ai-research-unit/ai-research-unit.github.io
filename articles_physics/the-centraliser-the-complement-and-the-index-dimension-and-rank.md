@@ -1,5 +1,8 @@
 # __The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival__
 
+----> <a href="../articles_physics_simplified/the-centraliser-the-complement-and-the-index-dimension-and-rank_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The layer.** This article is about the vocabulary of the restructuring, and its Layer-A content is the two ways a symmetry can appear or disappear when a vacuum is chosen. **It proves one theorem, computes four dimensions, and settles three words: the two operations, and the name of the event they belong to.**

@@ -1,5 +1,8 @@
 # __The Charged Schrödinger Fluid: The Vorticity Is the Magnetic Field__
 
+----> <a href="../articles_physics_simplified/the-charged-schrodinger-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The claim of this article is that the coupling does three things and no more: it turns the vorticity from zero into the field, it adds the Lorentz force to the acceleration law, and it splits the momentum into a canonical and a kinetic half. The free fluid's vorticity is zero identically; the charged fluid's is $\vec\omega=\varkappa\vec B/m$, the field itself, exactly and at every solution. Everything else is untouched: the density, the quantum potential and the quantum stress do not move. The reason is a fact of type — the connection is a central imaginary number in every slot, so it joins the phase bracket and cannot reach the scale — and the rest of the article is that fact read in fluid words.

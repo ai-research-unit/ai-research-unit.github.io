@@ -1,5 +1,8 @@
 # __The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **classical spinning particle** is a point particle of mass $m$ and charge $ϙ$ that carries, in addition to its four-velocity $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$, an intrinsic angular momentum, the **spin four-vector** $\tilde{S}_{\Psi}\in\mathbb{B}_{\Phi}$, together with an intrinsic magnetic moment proportional to it. The spin four-vector is orthogonal to the four-velocity, $\langle\tilde{S}_{\Psi},\tilde{V}_{\Phi}\rangle=0$, so that in the momentary rest frame it has a purely spatial representative $\vec s$, the spin; the constant of proportionality between moment and spin is the gyromagnetic ratio $\gamma_g=g\,ϙ/2m$. The classical model captures the two features of the intrinsic magnetism of a particle with spin $\tfrac12$ that survive in the limit $h\to0$: an angular momentum that is not orbital, and a magnetic moment locked to it with a factor $g$ close to $2$.

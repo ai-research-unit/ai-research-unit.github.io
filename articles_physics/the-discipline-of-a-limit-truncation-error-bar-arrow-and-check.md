@@ -1,5 +1,8 @@
 # __The Discipline of a Limit: Truncation, Error Bar, Arrow and Check__
 
+----> <a href="../articles_physics_simplified/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Every corner of [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) is reached by discarding something from the eight-line Lagrangian, and every discard costs a known amount. Four requirements make the cost explicit, and a calculation that omits any of them is a claim rather than a result. The requirements are not stylistic. Each one closes a way in which a limit can be wrong while looking right.

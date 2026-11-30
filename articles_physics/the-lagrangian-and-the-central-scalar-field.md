@@ -1,5 +1,8 @@
 # __The Lagrangian and the Central Scalar Field__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-central-scalar-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the real central scalar field as the extremum of an action, and uses that action to state precisely what the centre does and does not carry. It is the action-first companion of *The Central Scalar Field: Classical Dynamics in the Biquaternion Centre*, which treats the field's dynamics and its Green functions; this article asks what functional produces the central wave equation, and what the answer says about the scalar's place in the algebra.

@@ -1,5 +1,8 @@
 # __The Partition Function in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-partition-function-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **partition function**

@@ -1,5 +1,8 @@
 # __The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge__
 
+----> <a href="../articles_physics_simplified/the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Below $M_{\mathrm{VR}}$ the corpus writes $r\bar g$ on eight gluons and calls them line names. **What are they, and why eight?**

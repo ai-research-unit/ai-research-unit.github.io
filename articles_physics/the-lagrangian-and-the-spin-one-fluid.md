@@ -1,5 +1,8 @@
 # __The Lagrangian and the Spin-One Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-spin-one-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Proca field is $A_{\imath}=r\,u_{\imath}$: a magnitude and a direction, which are a density and a velocity. So the fluid is not a reading of a polar decomposition imposed from outside — it is the field's own parameterisation, and the action written in it is the Proca action and nothing else.

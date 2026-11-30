@@ -1,5 +1,8 @@
 # __The Lagrangian and the Nonlinear Sigma Model__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-nonlinear-sigma-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the nonlinear sigma model as an extremum of an action in the algebra, and reads what the action's structure gives. It is the action-first companion of *The Nonlinear Sigma Model in Biquaternionic Form*, which states the target geometry and the power counting as facts about a known model; this article asks the prior question, what functional has the sigma-model equation as its stationary condition, and what the algebra contributes to the answer.

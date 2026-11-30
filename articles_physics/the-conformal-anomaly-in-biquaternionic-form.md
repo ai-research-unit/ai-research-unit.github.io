@@ -1,5 +1,8 @@
 # __The Conformal Anomaly in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-conformal-anomaly-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A theory that is invariant under a local rescaling of its arena has an action that does not respond to the rescaling, and a quantised version of it generally does. The classical action of a massless field returns the same number when the arena is stretched point by point. The regulated one-loop action does not. The residue is the **conformal anomaly**: its coefficient is fixed by the field content, its form by the symmetries, and it is not an artifact of one regulator. It is the obstruction to defining the regulated determinant in a way that preserves the symmetry of the classical action.

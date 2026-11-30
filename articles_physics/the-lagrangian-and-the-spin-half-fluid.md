@@ -1,5 +1,8 @@
 # __The Lagrangian and the Spin-Half Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-spin-half-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The spinor case is the one in which the action's canonical structure has a closed form, and the closed form says something the equations do not. In [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html) the fluid is a triple at each event — a density, a frame and a spin direction — and the system does not close. Here the same field is written as an action in those variables, and the action's canonical structure is computed rather than asserted: which of the triple's data are canonical and which are not, with what weights.

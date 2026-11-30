@@ -1,5 +1,8 @@
 # __The $h\bar ff$ Pieces: Nine Couplings Fixed by Nine Masses__
 
+----> <a href="../articles_physics_simplified/the-hff-pieces-nine-couplings-fixed-by-nine-masses_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Nine pieces couple the scalar to a fermion bilinear, and each carries the mass of the same species:

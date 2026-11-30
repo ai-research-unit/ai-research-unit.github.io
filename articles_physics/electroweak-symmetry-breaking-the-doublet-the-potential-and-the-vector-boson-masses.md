@@ -1,5 +1,8 @@
 # __Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses__
 
+----> <a href="../articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The claim. The electroweak sector breaks $SU(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$ through one scalar doublet. The doublet's four real components become one massive scalar and three longitudinal polarisations, and the connections acquire the masses

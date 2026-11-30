@@ -1,12 +1,15 @@
 # __The Computational Cost of Biquaternion Arithmetic (simplified)__
 
+----> <a href="../articles_physics/the-computational-cost-of-biquaternion-arithmetic.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** Multiplying two general biquaternions — elements of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with four complex coefficients, hence eight real parameters — costs sixty-four real multiplications in the naive component-wise scheme and twenty-four under the bilinear identity that the source's library implements, and the reduction is not a programming trick but an identity of the same family as Gauss's three-multiplication rule for complex numbers.
 
 ## The Load-Bearing Ideas
 
 ### 1. What is being counted
 
-An element is $\tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\imath}=q_{\imath}+iq'_{\imath}\in\mathbb{C}$ (so $q_{\imath}$ and $q'_{\imath}$ are the eight real parameters), the basis satisfying $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, $\vec e_x\vec e_y=-\vec e_y\vec e_x=\vec e_z$, and $i$ central. The count is of **real multiplications**, additions being free. Two levels are named: a **coefficient product** multiplies a coefficient of one factor by a coefficient of the other; a **real product** multiplies two real numbers. A complex multiplication costs four real multiplications naively and three under Gauss's rule, so the naive biquaternion count is four times its coefficient count, while the reduced count exploits both the algebra and the complex arithmetic. Both reductions are exact — no approximation, no special case.
+An element is $\tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\imath}=q_{\imath}+iq'_{\imath}\in\mathbb{C}$ (so $q_{\imath}$ and $q'_{\imath}$ are the eight real parameters), the basis satisfying $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, $\vec e_x\vec e_y=-\vec e_y\vec e_x=\vec e_z$, and $i$ central. The count is of real multiplications, additions being free. Two levels are named: a coefficient product multiplies a coefficient of one factor by a coefficient of the other; a real product multiplies two real numbers. A complex multiplication costs four real multiplications naively and three under Gauss's rule, so the naive biquaternion count is four times its coefficient count, while the reduced count exploits both the algebra and the complex arithmetic. Both reductions are exact — no approximation, no special case.
 
 The extreme cases are fixed by the algebra's slices: an element of the real-quaternion subspace $\mathbb{B}_{H}$ has all four coefficients real, an element of the antiquaternion subspace $\mathbb{B}_{iH}$ has all four purely imaginary, and these are the two cheapest cases — the ones corresponding to the time-reversal symmetric and antisymmetric matrix structures of the source.
 
@@ -18,11 +21,11 @@ $$
 \tilde Q_1\tilde Q_2=\bigl(S_1S_2-\vec V_1\cdot\vec V_2\bigr)+\bigl(S_1\vec V_2+S_2\vec V_1+\vec V_1\times\vec V_2\bigr),
 $$
 
-with the plus on the cross term in the corpus's convention (the source reverses the vector-unit order and carries the opposite sign, a relabelling that changes no count). The coefficient products are $1$ for $S_1S_2$, $3$ for $\vec V_1\cdot\vec V_2$, $3$ for $S_1\vec V_2$, $3$ for $S_2\vec V_1$ and $6$ for $\vec V_1\times\vec V_2$: sixteen complex multiplications, that is **sixty-four real multiplications**. On either slice the same scheme costs $4\times4=16$ real multiplications.
+with the plus on the cross term in the corpus's convention (the source reverses the vector-unit order and carries the opposite sign, a relabelling that changes no count). The coefficient products are $1$ for $S_1S_2$, $3$ for $\vec V_1\cdot\vec V_2$, $3$ for $S_1\vec V_2$, $3$ for $S_2\vec V_1$ and $6$ for $\vec V_1\times\vec V_2$: sixteen complex multiplications, that is sixty-four real multiplications. On either slice the same scheme costs $4\times4=16$ real multiplications.
 
 ### 3. The bilinear product: sixty-four to twenty-four
 
-The reduction writes the four coefficients of the product as fixed linear combinations of **eight** intermediate products: four "corner" products of individual components and four Hadamard products of the coefficient vectors with the rows of the order-four Sylvester sign matrix. With $\tilde Q_1=M_0e_t+\dots+M_3\vec e_z$, $\tilde Q_2=N_0e_t+\dots+N_3\vec e_z$ and
+The reduction writes the four coefficients of the product as fixed linear combinations of eight intermediate products: four "corner" products of individual components and four Hadamard products of the coefficient vectors with the rows of the order-four Sylvester sign matrix. With $\tilde Q_1=M_0e_t+\dots+M_3\vec e_z$, $\tilde Q_2=N_0e_t+\dots+N_3\vec e_z$ and
 
 $$
 H_1=(M_0+M_1+M_2+M_3)(N_0+N_1+N_2+N_3),
@@ -60,7 +63,7 @@ $$
 (M_R+iM_I)(N_R+iN_I)=(T_1-T_2)+i(T_3-T_1-T_2),\qquad T_1=M_RN_R,\ T_2=M_IN_I,\ T_3=(M_R+M_I)(N_R+N_I),
 $$
 
-evaluates each in three real multiplications instead of four, so the total is $8\times3=24$. The source reports that no further reduction is possible for the algebra as a whole: twenty-four is the multiplication rank of the biquaternion product, as three is the rank of the complex product. On the slices the scheme already terminates at the coefficient level — the coefficients are real or purely imaginary, so the eight products stand alone — giving **eight** real multiplications against the naive sixteen. The reduction is a factor of two on each slice and of $64/24\approx2.7$ on the full algebra.
+evaluates each in three real multiplications instead of four, so the total is $8\times3=24$. The source reports that no further reduction is possible for the algebra as a whole: twenty-four is the multiplication rank of the biquaternion product, as three is the rank of the complex product. On the slices the scheme already terminates at the coefficient level — the coefficients are real or purely imaginary, so the eight products stand alone — giving eight real multiplications against the naive sixteen. The reduction is a factor of two on each slice and of $64/24\approx2.7$ on the full algebra.
 
 ### 4. Matrix-valued biquaternions cost the same
 

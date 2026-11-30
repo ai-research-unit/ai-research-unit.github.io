@@ -1,5 +1,8 @@
 # __The Skyrme Model and the Topological Baryon in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Skyrme model** is the proposal that the baryon is a soliton of the pion field. Its field is the group-valued chiral field of the pion, its Lagrangian is the chiral Lagrangian augmented by a fourth-order term, and its solutions are localized, finite-energy configurations whose **winding number** — the degree of the map from space to the group — is identified with baryon number. The identification is topological rather than dynamical: the conservation of baryon number becomes the conservation of a topological charge, and the proton and neutron appear as the quantised rotational states of a single soliton. The idea is old (Skyrme 1961, 1962) and the modern justification is that the skyrmion is the soliton of the large-$N_c$ limit of QCD, in which the pion effective theory is exact at low energy.

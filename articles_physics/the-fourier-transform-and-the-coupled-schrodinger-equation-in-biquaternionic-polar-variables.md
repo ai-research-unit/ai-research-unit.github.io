@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Coupled Schrödinger Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-coupled-schrodinger-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The transform's kernel is a central unit, and the local transformation is a central unit too. So the two commute, and the transform of a locally transformed field is the locally transformed transform. That one sentence is the whole of the article's first section, and it fixes the chart's reading of the coupling: the symmetry group translates the phase and the transform commutes with the translation.

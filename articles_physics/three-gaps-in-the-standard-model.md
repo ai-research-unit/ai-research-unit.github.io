@@ -1,5 +1,8 @@
 # __Three Gaps in the Standard Model: Dark Matter, Baryogenesis and the Sphaleron__
 
+----> <a href="../articles_physics_simplified/three-gaps-in-the-standard-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Two of the model's failures are exact and quantitative, and a third — the one usually listed with them — is neither. The article separates the three, prints the numbers behind the separation, and records that the framework contributes to one of them the mechanism that makes it possible and to the other two nothing.

@@ -1,5 +1,8 @@
 # __Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime__
 
+----> <a href="../articles_physics_simplified/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) carries fifteen constants and eleven rows. **Which of them may be given a value, what does each value do, and what is the difference between taking a value and taking a regime?**

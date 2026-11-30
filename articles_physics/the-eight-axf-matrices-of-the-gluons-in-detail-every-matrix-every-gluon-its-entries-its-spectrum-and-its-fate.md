@@ -1,5 +1,8 @@
 # __The Eight AXF Matrices of the Gluons in Detail: Every Matrix, Every Gluon, Its Entries, Its Spectrum and Its Fate__
 
+----> <a href="../articles_physics_simplified/the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article takes the eight arrays of the spatial block one at a time, in eight sections, one per array, and it is the strong-force counterpart of [The Fifteen AXF Matrices of the Bosons in Detail](the-15-axf-matrices-of-the-bosons-in-detail.html).** That article prints the fifteen and gives each its display, its cells, its spectrum and its fate. **This one does the same for the eight, and it adds the one thing the fifteen do not need: the address of each array in the block, which is the pair of rows it turns or the two rows it weighs.**

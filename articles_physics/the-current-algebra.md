@@ -1,5 +1,8 @@
 # __The Current Algebra__
 
+----> <a href="../articles_physics_simplified/the-current-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The word has four factors, the algebra has three independent bilinears, and the whole observable content of the fluid is that mismatch. The bilinears of the complete polar decomposition are the current, the spin and the quaternionic norm. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and it reads the scale and the boost. The spin is $\rho_{\mathrm{num}}\frac{h}{4\pi}i\hat s$ and it reads the scale and the rotor. The norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and it reads the scale and the phase. Each reads two of the four factors, none reads three, and between them they read all four exactly once except for the scale, which appears in all three.

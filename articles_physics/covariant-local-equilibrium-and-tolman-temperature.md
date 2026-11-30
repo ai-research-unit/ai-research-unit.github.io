@@ -1,5 +1,8 @@
 # __Covariant Local Equilibrium and Tolman Temperature__
 
+----> <a href="../articles_physics_simplified/covariant-local-equilibrium-and-tolman-temperature_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Covariant local equilibrium is one equation on the fluid's velocity, and the pointwise temperature of the corpus satisfies it. The equation is the rigidity condition, written on the component spelling of the element on the pattern of $\nu_{\Phi,\imath}$:

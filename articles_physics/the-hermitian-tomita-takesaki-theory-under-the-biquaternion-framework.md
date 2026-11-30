@@ -1,5 +1,8 @@
 # __The Hermitian Tomita–Takesaki Theory under the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Tomita–Takesaki theory** attaches to a state on a von Neumann algebra a canonical one-parameter group of automorphisms. Let $M$ be a von Neumann algebra acting on a Hilbert space $\mathcal{H}$, and let $\Omega\in\mathcal{H}$ be **cyclic** and **separating** for $M$. On the dense domain $M\Omega$ define the anti-linear map

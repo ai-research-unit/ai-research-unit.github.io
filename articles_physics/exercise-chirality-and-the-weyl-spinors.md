@@ -1,5 +1,8 @@
 # __Exercise: Chirality and the Weyl Spinors__
 
+----> <a href="../articles_physics_simplified/exercise-chirality-and-the-weyl-spinors_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is one of the articles of the Dirac exercise series accompanying the biquaternion Dirac equation, and the one that stays inside the algebra from the first line to the last. It is a worked exercise: the structures are taken from the parent article *The Spinor Module in Biquaternionic Form and Its Lorentz Action* and then applied. The value is in the solutions.

@@ -1,5 +1,8 @@
 # __The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name__
 
+----> <a href="../articles_physics_simplified/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** [The derivative cut of the approximation lattice](local-and-low-energy-the-derivative-cut.html) cuts the tower at a scale $\Lambda$ and keeps the operators of lowest dimension. Above $M_{\mathrm{VR}}$ the cut is not a corner of the phase beside the others: **it is the premise of the whole category**, the condition under which the eleven rows are the entire story rather than the first term of one. **What the phase does not supply is the radius.**

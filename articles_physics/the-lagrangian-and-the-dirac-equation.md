@@ -1,5 +1,8 @@
 # __The Lagrangian and the Dirac Equation__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-dirac-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Dirac Equation in Biquaternionic Form* writes the equation as a pair,

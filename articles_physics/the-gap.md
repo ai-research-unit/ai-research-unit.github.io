@@ -1,5 +1,8 @@
 # __The Gap: Three Native Objects and Three Transcribed, with $\mathrm{sym}^4S$ Outside the Algebra__
 
+----> <a href="../articles_physics_simplified/the-gap_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The four preceding articles each ended with the same sentence in different words: the algebra supplies a home and not an inhabitant. This article collects the sentence once, itemises it, and states the one negative structural finding the section produced.

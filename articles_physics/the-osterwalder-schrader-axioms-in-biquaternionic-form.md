@@ -1,5 +1,8 @@
 # __The Osterwalder–Schrader Axioms in Biquaternionic Form: Reflection Positivity and the Reconstruction of a Relativistic Theory__
 
+----> <a href="../articles_physics_simplified/the-osterwalder-schrader-axioms-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The five Osterwalder–Schrader axioms are conditions on the Euclidean correlation functions of a field theory. They are the conditions under which those correlations are the shadow of a relativistic quantum field theory, and the reconstruction theorem is the statement that they are sufficient. This article states the five in the biquaternion chart, identifies the reflection they use, and proves the one of them that the algebra can prove: that reflection positivity is the positivity of the transfer matrix.

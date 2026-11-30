@@ -1,5 +1,8 @@
 # __Bispinor Fields and the Fundamental Solution of the Generalized Maxwell–Dirac Equation__
 
+----> <a href="../articles_physics_simplified/bispinor-fields-and-the-fundamental-solution-of-the-generalized-maxwell-dirac-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Biquaternion D'Alembertian and Its Green's Functions* owns the shifted gradient $\tilde\nabla_\Phi + \kappa$, the **generalized Maxwell–Dirac equation** $(\tilde\nabla_\Phi + \kappa)B = F$, the scalar operator the source calls the **Klein–Gordon–Fock–Schrödinger equation** (KGFSh), its symbol $(\omega/c - \kappa)^2 - \|\vec\nu_\Phi\|^2$, and the real-$\kappa$ dichotomy that selects the case with non-trivial homogeneous solutions. That section closed with an explicit gap: the source's own fundamental solution — the displayed equation the corpus's record calls "the source's explicit Eq. (36)" — was **not stated**, because the degraded text of the paper then at hand did not allow its signs to be checked, and the corpus does not state an equation it cannot verify. The article also deferred the source's first-order integral representation of the solution.

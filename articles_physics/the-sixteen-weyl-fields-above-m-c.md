@@ -1,5 +1,8 @@
 # __The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Theorem, Massless by Assumption, Anomaly-Free by Counting__
 
+----> <a href="../articles_physics_simplified/the-sixteen-weyl-fields-above-m-c_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article is about a phase and not about a multiplet. *Classification of the Fermions* counts the sixteen, assigns $B-L$ off the grid and writes the conjugation as a permutation; *The Primordial Model* declares the content and proves the anomaly cancels by counting. **Neither says what the sixteen does above $M_{\mathrm{VR}}$**, and the phase has three properties that no other article states together: the fields are massless, the content is vector-like in pairs, and both facts are consequences of the vacuum and not of the local symmetry.

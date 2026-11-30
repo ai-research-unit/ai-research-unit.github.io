@@ -1,5 +1,8 @@
 # __The Free Parts Above $M_{\mathrm{VR}}$: Three Kinetic Terms, One Derivative and One Coupling__
 
+----> <a href="../articles_physics_simplified/the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Rows $1$, $2$ and $3$ are the only rows of the eleven that carry no parameter. **What fixes their coefficients, and what does each of them propagate?**

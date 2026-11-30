@@ -1,5 +1,8 @@
 # __Minimal Coupling and the Total Action with the Standard Model__
 
+----> <a href="../articles_physics_simplified/minimal-coupling-and-the-total-action-with-the-standard-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The section has computed the source one field at a time: a scalar, a Maxwell field, a Dirac field, in three sectoral articles. The Standard Model is not three fields. It is twelve connections, sixteen Weyl fields and one scalar doublet in the broken phase, with a potential, Yukawa couplings, a gauge-fixing term and ghosts. What happens when all of it is put on a frame at once, what is the Lagrangian that results, and what does the substitution leave undetermined?

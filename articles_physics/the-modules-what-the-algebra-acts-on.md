@@ -1,5 +1,8 @@
 # __The Modules: What the Algebra Acts On__
 
+----> <a href="../articles_physics_simplified/the-modules-what-the-algebra-acts-on_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the fourth section of the mathematical category: the module structure of the algebra, that is, the algebra acting on a space rather than on itself. Five mathematics articles establish it.

@@ -1,5 +1,8 @@
 # __The Massless Regime__
 
+----> <a href="../articles_physics_simplified/the-massless-regime_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the stratum on which the spectral splitting survives and the norm does not.

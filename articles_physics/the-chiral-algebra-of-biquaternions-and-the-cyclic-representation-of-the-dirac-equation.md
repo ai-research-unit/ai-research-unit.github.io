@@ -1,5 +1,8 @@
 # __The Chiral Algebra of Biquaternions and the Cyclic Representation of the Dirac Equation__
 
+----> <a href="../articles_physics_simplified/the-chiral-algebra-of-biquaternions-and-the-cyclic-representation-of-the-dirac-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus already carries several biquaternionic readings of the Dirac equation. *The Dirac Equation in Biquaternionic Form* writes it in the corpus's own units $e_t, \vec e_x, \vec e_y, \vec e_z$, with the Hamilton product and the elliptic factorisation $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$. *Matrix Representations Conventions*, §*The Clifford Structure and the Frame*, records the comparison with $\mathrm{Cl}_{1,3}$. *Exercise: Chirality and the Weyl Spinors* treats the two chiral halves by their two values. The article recorded here is a fourth interpretation, and it is built on a purpose-made algebra rather than on the corpus's units.

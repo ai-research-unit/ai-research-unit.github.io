@@ -1,5 +1,8 @@
 # __AI Physics Review (simplified)__
 
+----> <a href="../articles_physics/ai-physics-review.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions over the reals) already contains the formal structures of both special relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (the material sector) carries the four-vectors and the Lorentz group, its Hermitian subspace $\mathbb{B}_{\Psi}$ (the informational sector) carries states, observables and probabilities, and multiplication by the central scalar imaginary $i$ (with $i^{2}=-1$) exchanges the two.
 
 ## The Load-Bearing Ideas
@@ -63,7 +66,7 @@ So the reversible and the irreversible are one algebraic operation under two nor
 - On $\mathbb{B}_{\Phi}$: $2\,\mathrm{Sc}$ is energy, $E=-ic\,\mathrm{Sc}\,\tilde P_{\Phi}$ for $\tilde P_{\Phi}=i(E/c)e_t+\vec p$; the norm is mass, $\langle\tilde P_{\Phi}\rangle_{\natural}=-E^{2}/c^{2}+p^{2}=-m^{2}c^{2}$.
 - On $\mathbb{B}_{\Psi}$: $2\,\mathrm{Sc}$ is normalisation, $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1$; the norm is information, $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, and the von Neumann entropy is a function of that norm alone, $S=h\bigl(\tfrac{1+\sqrt{1-4\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}}{2}\bigr)$, with $h$ the binary entropy.
 
-**Conservation is not invariance.** A $*$-unitary flow fixes both numbers. A boost does not: it is Hermitian and of unit norm, not $*$-unitary, so it fixes the norm and moves the doubled scalar part, $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$ (with $\theta_{\mathrm{rpd}}$ the rapidity). Energy is therefore conserved and frame-dependent; mass is conserved and frame-independent. The slogan "energy equals mass plus information" is exact as a duality of readings and false as an additive decomposition; the exact additive split is rest energy plus kinetic energy, $E=mc^{2}+T$.
+Conservation is not invariance. A $*$-unitary flow fixes both numbers. A boost does not: it is Hermitian and of unit norm, not $*$-unitary, so it fixes the norm and moves the doubled scalar part, $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$ (with $\theta_{\mathrm{rpd}}$ the rapidity). Energy is therefore conserved and frame-dependent; mass is conserved and frame-independent. The slogan "energy equals mass plus information" is exact as a duality of readings and false as an additive decomposition; the exact additive split is rest energy plus kinetic energy, $E=mc^{2}+T$.
 
 ### 5. A boost moves the reading and leaves the invariant
 

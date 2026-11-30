@@ -1,5 +1,8 @@
 # __Spin-Velocity Locking on the Degenerate Sector__
 
+----> <a href="../articles_physics_simplified/spin-velocity-locking-on-the-degenerate-sector_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 On the spectrally degenerate sector the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy

@@ -1,5 +1,8 @@
 # __Gravitation as Curvature: The Tidal Tensor Survives the Equivalence Principle__
 
+----> <a href="../articles_physics_simplified/gravitation-as-curvature_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** There are four interactions in the standard list and three in the other list. Is gravity the fourth force, or is it the shape of the stage on which the other three act? The two lists are not a disagreement about the world; they are a disagreement about which description to call fundamental, and this article separates the part of the question that has a frame-independent answer from the part that does not.

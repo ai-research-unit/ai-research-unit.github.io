@@ -1,5 +1,8 @@
 # __The Index Theorem and the Zero-Mode Count in Biquaternionic Form (simplified)__
 
+----> <a href="../articles_physics/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The Atiyah–Singer index of the biquaternionic Dirac operator — the difference $n_{+}-n_{-}$ between positive- and negative-chirality zero modes — is $2T(R)Q$ (twice the Dynkin index of the representation times the instanton charge), so the charge that classifies the field and the number of zero modes it supports are the same number up to a representation-theoretic factor: $n_{+}=k$ in the defining module and $n_{+}=4k$ in the adjoint, one and four modes for the unit self-dual instanton.
 
 ## The Load-Bearing Ideas

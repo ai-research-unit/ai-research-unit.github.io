@@ -1,5 +1,8 @@
 # __Local and Low Energy: The Derivative Cut and the Fermi Theory__
 
+----> <a href="../articles_physics_simplified/local-and-low-energy-the-derivative-cut_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Move the derivative coordinate, $p/\Lambda\to0$, and keep everything else. Every operator of dimension five and above is suppressed by a power of $\Lambda$, so the theory reduces to the renormalisable one: the eight lines, forty-nine rows, nineteen parameters. This is the corner the category has been written in from the beginning, and saying so makes the census rule a truncation rather than a postulate.

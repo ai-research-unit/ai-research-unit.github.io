@@ -1,5 +1,8 @@
 # __The Bisognano–Wichmann Theorem under the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/the-bisognano-wichmann-theorem-under-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Bisognano–Wichmann theorem** states that for a **wedge** region of Minkowski space the modular structure of the vacuum is geometric. For the right wedge

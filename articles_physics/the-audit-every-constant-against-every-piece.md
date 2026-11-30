@@ -1,5 +1,8 @@
 # __The Audit: Every Constant Against Every Piece__
 
+----> <a href="../articles_physics_simplified/the-audit-every-constant-against-every-piece_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Every one of the forty-nine rows has a coefficient, and every coefficient is one of the nineteen parameters or a canonical normalisation. The table below writes each row against the numbers that fix it.

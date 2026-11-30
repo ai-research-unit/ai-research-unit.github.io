@@ -1,5 +1,8 @@
 # __The Measurement Problem in Algebraic Form__
 
+----> <a href="../articles_physics_simplified/the-measurement-problem-in-algebraic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The measurement problem is the unresolved question of how the definite, single outcomes of measurement are related to a formalism whose states evolve deterministically and linearly. It has been argued for a century, and it is not settled. The biquaternion framework of the companion articles is a **reformulation of standard quantum physics**: it reproduces the standard predictions, introduces no new empirical content, and therefore cannot settle an interpretive or empirical dispute that standard quantum physics does not settle. This article proposes no solution.

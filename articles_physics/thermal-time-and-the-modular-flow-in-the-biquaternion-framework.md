@@ -1,5 +1,8 @@
 # __Thermal Time and the Modular Flow in the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/thermal-time-and-the-modular-flow-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **modular flow** of a state is the one-parameter group of automorphisms that the state defines on its algebra through the Tomita–Takesaki construction. The **thermal time hypothesis** of Connes and Rovelli is the proposal that this flow *is* the physical flow of time: that a state, not a Hamiltonian, is what specifies time, and that the modular flow of the state is the time evolution an observer in that state would measure. The proposal is radical where it is nontrivial: on a type III algebra there is no Hamiltonian and no density matrix, so the modular flow is the only canonical flow available, and it is outer.

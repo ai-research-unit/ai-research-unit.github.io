@@ -1,5 +1,8 @@
 # __The Non-Relativistic Spin-Half Thermodynamics: The Pauli Gas the Band Does Not Write and the Limit That Would Produce It__
 
+----> <a href="../articles_physics_simplified/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The band's fluid slot](../physics.html) carries the Pauli fluid. **Is a thermal state nevertheless well defined, and what would it be in the corpus's own variables?**

@@ -1,5 +1,8 @@
 # __An External Construction of Space from Quaternionic Spinors__
 
+----> <a href="../articles_physics_simplified/an-external-construction-of-space-from-quaternionic-spinors_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus meets the quaternion algebra from inside its own programme: the algebra is chosen, the **physical interpretations** are made afterwards, and every claim is a claim about what follows from the choice. This article records a source that arrives from the opposite direction. Its author is not working in the biquaternion programme and does not use the corpus's conventions; he takes a **bi-quaternionic field** as the primary object and reports that the tetrad, the torsion and the contorsion are all bilinear composites of it, so that the spacetime metric is *precipitated by the field* rather than assumed. The paper is Julian G. B. Northey, "An External Construction of Space: Unifying Dirac and Einstein–Cartan through Quaternionic Spinors", *International Journal of Quantum Foundations* **11** (2025) 444–469.

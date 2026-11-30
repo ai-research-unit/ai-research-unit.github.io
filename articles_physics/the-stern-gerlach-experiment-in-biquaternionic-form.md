@@ -1,5 +1,8 @@
 # __The Stern–Gerlach Experiment in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-stern-gerlach-experiment-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Stern–Gerlach experiment passes a beam of neutral atoms through an inhomogeneous magnetic field and finds the beam split into a discrete number of components rather than smeared into a continuum. For a spin-1/2 atom the beam splits into exactly two, and the two deflections are equal and opposite. The experiment is the original demonstration of **space quantisation**, and it is the canonical physical realisation of a projective measurement of a spin component.

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Klein–Gordon Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-klein-gordon-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 The limit in one sentence. Write the parent's coupled polar action, delete the scale's kinetic term — the same Lorentz scalar the free family deletes — and the two variations of what is left are the mechanical mass shell and the covariant transport equation.
 

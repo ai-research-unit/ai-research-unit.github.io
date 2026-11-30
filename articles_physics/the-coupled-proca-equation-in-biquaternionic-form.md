@@ -1,5 +1,8 @@
 # __The Coupled Proca Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-coupled-proca-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article couples the Proca field to an electromagnetic connection and reads what the coupling does to the field, to the equation, and to the algebra's own bookkeeping. It is the element-form companion of *The Coupled Proca Equation in Biquaternionic Polar Variables*, and it depends on *The Proca Equation in Biquaternionic Form* for the free equation, on *The Minimal Coupling in Biquaternionic Form* for the localization of the central phase, and on *The Covariant Derivative and Connection in Biquaternionic Form* for the operator identity.

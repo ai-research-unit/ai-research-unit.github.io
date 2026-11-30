@@ -1,5 +1,8 @@
 # __The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact__
 
+----> <a href="../articles_physics_simplified/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The tree-level action](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html) writes eleven rows and fixes sixteen masses. **What equations does it produce, and which of their solutions can be written down?**

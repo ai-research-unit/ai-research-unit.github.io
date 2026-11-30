@@ -1,5 +1,8 @@
 # __The CPT Theorem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-cpt-theorem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **CPT theorem** is the statement that a relativistic quantum field theory on Minkowski space whose Lagrangian is local, Hermitian and Lorentz invariant is invariant under the composition of **charge conjugation** $C$, **parity** $P$ and **time reversal** $T$, taken in any order. Its force is that the composition survives when the factors do not: a theory may violate $C$, $P$ and $T$ separately, and even the product $CP$, while $CPT$ remains exact. The proof requires locality (fields commute or anticommute outside the light cone), the positivity of the inner product, and the spin–statistics connection, and it is one of the deepest general results of quantum field theory.

@@ -1,5 +1,8 @@
 # __The Two-Sided Derivative and the Star Eigenvalue__
 
+----> <a href="../articles_physics_simplified/the-two-sided-derivative-and-the-star-eigenvalue_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A frame field that carries a curved metric needs a derivative before anything can be computed with it, and the derivative the framework uses is two-sided:

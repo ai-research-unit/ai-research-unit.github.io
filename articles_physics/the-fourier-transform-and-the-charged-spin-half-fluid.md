@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Charged Spin-Half Fluid: A Phase Cannot Rotate a Rotor__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-charged-spin-half-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The whole of the coupling's action on a mode is a translation of its label, in all four slots, and a translation of a label cannot reach the rotor. That is the article's one sentence, and its reason is a counting argument rather than a type argument. The covariant label of a mode is $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$: a timelike element of $\mathbb{B}_\Phi$ of fixed norm, which is the boost multiplied by the mass wave number. The label therefore has room for the momentum and the frame, and no room for the rotor. The representative acts on the label as a translation. So the representative cannot turn the spin.

@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The electroweak particular cases have a broken phase, a fixing and ghosts. **What is the apparatus, counted once, that every worked article in this category uses?**

@@ -1,5 +1,8 @@
 # __Introduction to the Spin-Zero Centre Subspace__
 
+----> <a href="../articles_physics_simplified/the-spin-zero-centre-subspace_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the first of the three carriers in detail: the fixed line, the centre, and the complex number that a scalar field carries at each event. The mathematics is one short article and its two companions, and it answers four questions. Which subspace is fixed by every rotation. How many real dimensions it has and how many its closure has. What the norm does on it. What its spectrum is. The answers are the smallest numbers in the whole classification, and they are also the sharpest: the carrier has one real dimension, its closure two, the norm vanishes at one point only, and the spectrum has one value with multiplicity two.

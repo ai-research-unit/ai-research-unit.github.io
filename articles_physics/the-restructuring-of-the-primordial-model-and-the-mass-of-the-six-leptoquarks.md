@@ -1,5 +1,8 @@
 # __The Restructuring of the Primordial Model: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks__
 
+----> <a href="../articles_physics_simplified/the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The layer.** The vacuum restructuring at $M_{\mathrm{VR}}$ has two operations, and this article states the first: the breaking. Its Layer-A content is one diagonal element and its adjoint action. Nothing here needs a potential, a temperature, or a cosmological history: **the breaking of the primordial force is the adjoint action of one direction on fifteen arrays, and everything else is arithmetic on its spectrum.**

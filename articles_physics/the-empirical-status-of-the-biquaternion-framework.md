@@ -1,5 +1,8 @@
 # __The Empirical Status of the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/the-empirical-status-of-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article asks what would count as an **empirical test** of the biquaternion framework: a measurement whose outcome the framework predicts will differ from the prediction of standard physics. It is an article, and its subject is the criteria a candidate must meet, not a catalogue of confident predictions.

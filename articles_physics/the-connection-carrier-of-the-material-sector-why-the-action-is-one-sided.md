@@ -1,5 +1,8 @@
 # __The Connection Carrier of the Material Sector: Why the Action Is One-Sided__
 
+----> <a href="../articles_physics_simplified/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The carrier exists, and it is a side. The matter field of this framework is an element of the algebra, and the connection action on it is left multiplication. That single fact decides everything else: what the carrier is, what the action preserves, and why the sector has a carrier but not a chiral one.

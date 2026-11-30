@@ -1,5 +1,8 @@
 # __The Dirac Sea, Hole Theory and Antimatter in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-dirac-sea-hole-theory-and-antimatter-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In 1928 Dirac found that his equation has solutions of negative energy as well as positive. The free equation has two branches, and nothing in the classical theory forbids an electron from descending the negative branch without limit, so a stable ground state seemed to be impossible. Dirac's answer, in 1930, was the **hole theory**: the negative-energy states are all occupied by an unobservable **sea** of electrons, and the **holes** left in this sea are the antiparticles — the positrons. The idea predicted antimatter, and it shaped the physics of the vacuum for a decade. It was superseded after 1934, when it was understood that the same results follow from the second-quantized theory without any filled sea, by reinterpreting the negative-frequency modes as positive-energy antiparticles. The modern vacuum is the empty state of a Fock space, and the sea survives as a heuristic and as a real object in condensed matter.

@@ -1,5 +1,8 @@
 # __Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/fermion-doubling-and-the-nielsen-ninomiya-theorem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Putting a single Dirac fermion on a lattice produces more than one fermion. The naive discretization of the Dirac action in $d$ Euclidean dimensions yields $2^d$ identical species — sixteen in four dimensions — called **tastes** of the fermion. The extra states are **doublers**, and they are not an artefact of one careless choice of difference operator: the **Nielsen–Ninomiya theorem** states that under very general assumptions a lattice regularization of chiral fermions must carry equal numbers of $L$ and $R$ species — the two values of the chirality subscript of *Matrix Representations Conventions*. A chiral connection theory therefore cannot be put on a lattice without giving up one of the assumptions. The obstruction is one of the sharpest in lattice field theory, and it is the reason lattice QCD uses modified fermions — Wilson, staggered, Ginsparg–Wilson, domain-wall, overlap, twisted-mass — each of which pays a price to the theorem rather than escaping it.

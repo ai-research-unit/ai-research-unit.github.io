@@ -1,5 +1,8 @@
 # __Spin Conservation and the Frenkel Condition__
 
+----> <a href="../articles_physics_simplified/spin-conservation-and-the-frenkel-condition_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The spin tensor's conservation law is the rotor's equation of motion read in components, and the Frenkel condition is the statement that the spin has no component along the momentum. Both statements are framework content: the algebra supplies the first through the rotor's logarithmic derivative, and it supplies the second through the fact that the complete polar decomposition carries the spin in a rotation and not in a boost.

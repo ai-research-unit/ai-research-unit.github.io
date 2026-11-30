@@ -1,5 +1,8 @@
 # __The Invariant Measure on the Mass Shell__
 
+----> <a href="../articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A mass shell is a homogeneous space, and a homogeneous space of a unimodular group carries an invariant measure. For the Lorentz group that measure is the density $\frac{d^{3}p}{2p_0}$ on the hyperboloid, or equivalently the four-dimensional integral $d^{4}p\,\delta(N+m^{2}c^{2})\,\mathrm{H}_{\mathrm{hvs}}(p_0)$, with $\mathrm{H}_{\mathrm{hvs}}$ the Heaviside step that keeps the energy positive. Every Lorentz-invariant integral over momenta is written with it, and every normalisation convention in field theory is a convention about it.

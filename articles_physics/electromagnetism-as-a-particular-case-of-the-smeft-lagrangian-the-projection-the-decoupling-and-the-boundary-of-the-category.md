@@ -1,5 +1,8 @@
 # __Electromagnetism as a Particular Case of the SMEFT Lagrangian: The Projection, the Decoupling, and the Boundary of the Category__
 
+----> <a href="../articles_physics_simplified/electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** This category is the electromagnetic sector of the display, and the display is the dimension-four term of the SMEFT Lagrangian. So every article here whose equations are Maxwell's equations is a particular case of that Lagrangian — **at its leading order in $p/\Lambda$, and after two moves that no other particular case in the corpus makes in the same order.**

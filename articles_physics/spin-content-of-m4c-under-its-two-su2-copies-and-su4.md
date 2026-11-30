@@ -1,5 +1,8 @@
 # __Spin Content of $M_4(\mathbb{C})$ Under Its Two $\mathrm{SU}(2)$ Copies and $\mathrm{SU}(4)$: Label $2$ Names a Composite, Label $\tfrac32$ Names a Module__
 
+----> <a href="../articles_physics_simplified/spin-content-of-m4c-under-its-two-su2-copies-and-su4_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The mathematical corpus reads the algebra of order four and reports spins $0,1,2,3$ on it and a module of spin $\tfrac32$. The algebra $\mathfrak{su}(4)$ is a subalgebra of that same matrix algebra, and $\mathrm{SU}(4)$ is the gauge group of this block. **Do those numbers name a spin that a field of this corpus can carry?**

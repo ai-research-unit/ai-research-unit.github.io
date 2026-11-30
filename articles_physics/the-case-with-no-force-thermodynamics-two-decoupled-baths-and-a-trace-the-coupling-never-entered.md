@@ -1,5 +1,8 @@
 # __The Thermodynamics of the Case With No Force: Two Decoupled Baths and a Trace the Coupling Never Entered__
 
+----> <a href="../articles_physics_simplified/the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The fluid equations of the case with no force](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html) report two fluids where the parent had one. **What does $g_{4}=0$ do to the thermal state, which of the closure's statements move, and what new thermal data appear when the coupling goes?**

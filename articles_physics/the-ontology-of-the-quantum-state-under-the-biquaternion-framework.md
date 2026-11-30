@@ -1,5 +1,8 @@
 # __The Ontology of the Quantum State under the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/the-ontology-of-the-quantum-state-under-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 What is the quantum state? The question is as old as the formalism, and it is usually posed as a choice among interpretations: is the state a real physical entity, a catalogue of an observer's knowledge, or a relation between a system and a measurement context? This article asks the question inside the biquaternion framework of the companion articles, where the state is not a primitive to be interpreted on its own but an **element of a fixed algebra**.

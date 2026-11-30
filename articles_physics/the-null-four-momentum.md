@@ -1,5 +1,8 @@
 # __The Null Four-Momentum: The Cone Derives $c$, the Mass Term Is Added__
 
+----> <a href="../articles_physics_simplified/the-null-four-momentum_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A massless particle carries a four-momentum of vanishing biquaternion norm: a **null four-momentum**, an element of the material sector that lies on the zero-divisor cone. The photon is the leading case, and every massless field of the framework shares the same null shell; the roster is that of *The Zero-Divisor Cone and the Massless Spectrum*. The identification is a statement about the zero-divisor cone, and the cone is the one object in this series that carries a long list of derived results. It is therefore worth asking, carefully, how much of the massless characterization the cone actually delivers.

@@ -1,5 +1,8 @@
 # __A Particular Case of the SMEFT Lagrangian: Dimension Four, the Coupling-Blind Tower, and Why the Truncation Comes First__
 
+----> <a href="../articles_physics_simplified/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** *Biquaternion Universe Force-Free* is a particular case of the SMEFT Lagrangian. The corpus has said the weaker thing about **the free layer** until now: that it is a particular case of *the general display*, and that the display is *the census*. Both names are the corpus's own, and both leave the same gap — the display is not a theory with a name, it is the **dimension-four term** of one. A particular case of a truncation is a particular case of the theory only at that truncation order, and saying which order is the whole content of the sentence.

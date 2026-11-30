@@ -1,5 +1,8 @@
 # __Continuum Yang–Mills Without a Measure: Correlation Functions, Reconstruction, and the Subsequential Limit__
 
+----> <a href="../articles_physics_simplified/continuum-yang-mills-without-a-measure-correlations-reconstruction-and-the-subsequential-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The continuum Yang–Mills theory can be defined without a measure on the space of connections. The theory is defined by its Euclidean correlation functions of gauge-invariant local polynomials, taken as a limit of lattice correlations, and the Hilbert space is recovered from those correlations by reconstruction. The measure is not written at any step, and none is produced at the end.

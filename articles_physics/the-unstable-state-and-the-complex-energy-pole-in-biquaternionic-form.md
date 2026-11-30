@@ -1,5 +1,8 @@
 # __The Unstable State and the Complex Energy Pole in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 An **unstable state** is a state that is not an eigenstate of the Hamiltonian that governs it. A system prepared in it does not remain in it, and the probability of finding the system still in the initial state falls away from one. That probability is the **survival probability**, and the rate of its fall is the **decay rate**. The unstable state is one of the few objects in quantum theory whose natural description is not a real number: it is described by a **complex energy** whose imaginary part is half the width of the state.

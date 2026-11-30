@@ -1,5 +1,8 @@
 # __Quantum Physics: Foundations and Structure__
 
+----> <a href="../articles_physics_simplified/quantum-physics-foundations-and-structure_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article presents the foundations of standard quantum physics. Its purpose is twofold: to serve as an introduction for readers who are new to the subject, and to prepare the ground for a subsequent article on quantum physics in the biquaternion framework. The presentation here is entirely conventional: no biquaternions are used, and the formalism is the standard one found in textbooks.

@@ -1,5 +1,8 @@
 # __Composition of Two Boosts: The Commutator Table and Non-Additivity__
 
+----> <a href="../articles_physics_simplified/composition-of-two-boosts-the-commutator-table-and-non-additivity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Two boosts do not compose to a boost. Their product is a boost times a rotation, and the rotation is not small: it grows like the product of the two rapidities and vanishes only when the two directions are collinear. That rotation is the Thomas–Wigner rotation, and in this algebra it is a single term of a product.

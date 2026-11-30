@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Schrödinger Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-schrodinger-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The parent writes the equation and solves it. The transform is the lens that is missing. *The Schrödinger Equation in Biquaternionic Form* writes $i \frac{h}{2\pi}\,c\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ and gives the flow $\tilde Q(r'_t)=\exp(-\frac{2\pi i\tilde H_\Psi r'_t}{h\,c})$. This article takes the transform of that equation and reads what the transform returns: one element of $\mathbb{B}$ in place of one differential operator.

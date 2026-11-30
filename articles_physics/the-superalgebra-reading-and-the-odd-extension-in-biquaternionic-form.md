@@ -1,5 +1,8 @@
 # __The Superalgebra Reading and the Odd Extension in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra is the even part of a graded algebra $A=A^0\oplus A^1$. The grading itself, its Hermitian operator and the parity of one mode are [The

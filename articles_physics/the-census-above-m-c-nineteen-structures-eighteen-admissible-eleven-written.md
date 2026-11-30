@@ -1,5 +1,8 @@
 # __The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written__
 
+----> <a href="../articles_physics_simplified/the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim, and its scope.** In this corpus's Primordial Model — one connection, sixteen Weyl fields, one Hermitian $4\times4$ scalar, and the coefficient declarations the corpus makes — the group admits **nineteen** structures at dimension four or below. **Eighteen are admissible**, because the rule's fourth condition removes the total derivative. **Seventeen survive canonical normalisation**, which removes a second scalar kinetic term. **Eleven carry a nonzero coefficient**, and the other six are declared zero and printed with their warrants.

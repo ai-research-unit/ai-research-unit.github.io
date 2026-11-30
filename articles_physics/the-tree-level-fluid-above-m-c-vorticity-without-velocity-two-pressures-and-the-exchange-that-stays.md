@@ -1,5 +1,8 @@
 # __The Tree-Level Fluid Above $M_{\mathrm{VR}}$: Vorticity Without Velocity, Two Pressures and the Exchange That Stays__
 
+----> <a href="../articles_physics_simplified/the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The $\mathrm{SU}(4)$ fluid article](su4-fluid-equations-from-the-primordial-action.html) reads the full action as a fluid and evaluates its labels at a condensate. **What is that fluid at tree level, at the phase's own vacuum, where the condensate is zero?**

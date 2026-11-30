@@ -1,5 +1,8 @@
 # __Idempotents, Ideals and Observables__
 
+----> <a href="../articles_physics_simplified/idempotents-ideals-and-observables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the third section of the mathematical category: the roots of $+1$ and of $0$, the idempotents, the nilpotents, the minimal left ideals and the Peirce decomposition. Seven mathematics articles establish those objects.

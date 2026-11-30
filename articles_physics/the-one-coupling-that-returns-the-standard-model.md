@@ -1,5 +1,8 @@
 # __The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement__
 
+----> <a href="../articles_physics_simplified/the-one-coupling-that-returns-the-standard-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **One coupling.** The coupling that returns the Standard Model is a single equation. It is the matching of hypercharge to the two abelian factors above it:

@@ -1,5 +1,8 @@
 # __The Gordon Decomposition of the Dirac Current in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Gordon decomposition** is an identity for the conserved current of a solution of the Dirac equation. It splits the current into two pieces of different physical character: a **convection** part, which is the orbital current carried by the momentum, and a **spin** part, which is the divergence of a spin density and is the source of the magnetisation. The identity is due to Walter Gordon (1926). The spin part is the term whose coefficient fixes the tree-level gyromagnetic factor at $g=2$, and whose radiative correction is the anomalous magnetic moment.

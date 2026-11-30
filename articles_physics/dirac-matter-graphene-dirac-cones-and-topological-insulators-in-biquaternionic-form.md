@@ -1,5 +1,8 @@
 # __Dirac Matter: Graphene, Dirac Cones and Topological Insulators in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/dirac-matter-graphene-dirac-cones-and-topological-insulators-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Dirac matter** is the name for the solids whose low-energy electronic excitations obey, not the Schrödinger equation, but an equation of Dirac type. The prototype is monolayer graphene, where the honeycomb lattice leaves electrons near the Fermi level massless and linearly dispersing, forming the **Dirac cones** of the Brillouin zone. The same structure appears in the surface states of three-dimensional **topological insulators**, where the bulk is gapped and insulating and the boundary carries a gapless Dirac cone protected by time-reversal symmetry. In both cases a two-component spinor, a $\boldsymbol{\sigma}\cdot\vec p$ kinetic term and a mass term that opens a gap organise the physics; these are exactly the three objects the biquaternion framework names as its own.

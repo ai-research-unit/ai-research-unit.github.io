@@ -1,5 +1,8 @@
 # __The Finite-Dimensional Representations and Their Unitarity Defect__
 
+----> <a href="../articles_physics_simplified/the-finite-dimensional-representations-and-their-unitarity-defect_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The finite-dimensional representations of the Lorentz algebra are labelled $(\tfrac{j_1}{2},\tfrac{j_2}{2})$ with $j_1,j_2$ non-negative integers, and their dimension is $(j_1+1)(j_2+1)$. None of them except the trivial one is unitary. The failure is measured by a single number, the **unitarity defect**: the largest eigenvalue of a boost generator, which is $\tfrac12(j_1+j_2)$ and which grows without bound along any direction in the representation.

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Schrödinger Equation__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-schrodinger-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Lagrangian and the Schrödinger Equation* gives the free field's action, its variation and its two Noether currents. This article adds the electromagnetic connection to that action and asks what the addition changes: what the variation produces, what the symmetry delivers, and what the coupling costs.

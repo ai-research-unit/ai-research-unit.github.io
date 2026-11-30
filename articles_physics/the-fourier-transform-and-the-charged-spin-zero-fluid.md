@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Charged Spin-Zero Fluid: The Support Is the Translated Shell__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-charged-spin-zero-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A constant potential translates the support of the transform and leaves its radius alone. That is one sentence and it carries three results. The kinetic mass shell is the free shell with its centre moved to $-\varkappa\tilde A_\Phi$, so a constant potential shifts every branch and opens no gap. The Klein threshold $\varkappa a_t'=mc^{2}$ is the value of the shift at which the translated shell touches the zero-frequency plane. And the energy offset of every mode is the potential itself, linearly and with no factor.

@@ -1,5 +1,8 @@
 # __The Field Equations of the Case With No Force: Fifteen Free Connection Equations, One Matrix Wave Equation and Sixteen Massless Weyl Systems__
 
+----> <a href="../articles_physics_simplified/the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The action article](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html) writes the Lagrangian at $g_{4}=0$ and collapses it to four terms. **What equations follow from it, and which of them can actually be solved?**

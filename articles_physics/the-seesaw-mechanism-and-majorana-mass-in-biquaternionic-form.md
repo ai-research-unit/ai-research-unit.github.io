@@ -1,5 +1,8 @@
 # __The Seesaw Mechanism and Majorana Mass in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **seesaw mechanism** explains why the neutrinos are so light: a neutrino of Dirac mass $m_D$ mixes with a heavy state of Majorana mass $M_R$, and the light eigenvalue of the resulting mass matrix is suppressed by the ratio of the two,

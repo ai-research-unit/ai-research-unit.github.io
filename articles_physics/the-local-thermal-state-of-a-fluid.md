@@ -1,5 +1,8 @@
 # __The Local Thermal State of a Fluid__
 
+----> <a href="../articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The local thermal state of the fluid is three fields at an event — a density, a pressure and a flow — read at the pointwise temperature that [Covariant Local Equilibrium and Tolman Temperature](covariant-local-equilibrium-and-tolman-temperature.html) established. This article writes those three fields in the corpus's letters, states what the element form of the flow does and does not allow, and states what a *local equation of state* must satisfy for the three fields to determine each other. It does not argue that a local temperature exists; that is the gate article's verdict and this article takes it as given.

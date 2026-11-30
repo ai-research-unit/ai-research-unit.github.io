@@ -1,5 +1,8 @@
 # __The Principal Series and the Complementary Series__
 
+----> <a href="../articles_physics_simplified/the-principal-series-and-the-complementary-series_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The unitary representations of the Lorentz group are almost all infinite-dimensional, and they come in two continuous families: the principal series, unitary for a purely imaginary parameter, and the complementary series, unitary for a real parameter in a bounded interval. The finite-dimensional representations of *The Finite-Dimensional Representations and Their Unitarity Defect* are the exceptions at the reducibility points, not the rule.

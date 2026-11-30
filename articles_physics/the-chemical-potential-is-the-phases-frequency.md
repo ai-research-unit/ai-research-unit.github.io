@@ -1,5 +1,8 @@
 # __The Chemical Potential Is the Phase's Frequency__
 
+----> <a href="../articles_physics_simplified/the-chemical-potential-is-the-phases-frequency_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The chemical potential of this corpus's fluid is not a new field: it is the rate at which the polar word's phase advances. Written out, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu$ with $\omega_\mu=-\partial_{t'}\theta_{\mathrm{pha}}$ the phase's frequency. **Two things follow, and both are already claims the corpus makes without this article.** The chemical potential is not an independent datum, which is why the local thermal state has three independent fields and not four; and the thermal weight's $\mu$ is a holonomy, the phase's advance around one turn of the imaginary-time circle. This article states the identification, carries the constants, and says what it does not give.

@@ -1,5 +1,8 @@
 # __Lattice Connection Theory and the Biquaternion Path Integral__
 
+----> <a href="../articles_physics_simplified/lattice-connection-theory-and-the-biquaternion-path-integral_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The functional integral of the companion article *The Functional Integral in Biquaternionic Form* is a formal object: the measure $\mathcal{D}\mathcal{A}$ is a product over uncountably many field components, the action is a four-dimensional integral, and the Gaussian evaluations that make the integral computable are the evaluations of a finite-dimensional approximation. The companion article *The Connection Path Integral in Biquaternionic Form* removes the redundancy but keeps the continuum; the result is an integral over orbits, still formal. This article supplies the regulator. A lattice discretization replaces the continuum by a finite set of variables whose number is proportional to the volume in lattice units, replaces the formal measure by a finite product of compact-group integrals, and replaces the ill-defined continuum limit by a limit in which the lattice spacing is taken to zero together with a renormalization of the coupling. The result is the only construction in the subcategory in which the path integral is a genuine finite-dimensional integral, and it is the setting in which the confining behaviour of the non-abelian theory is established rather than inferred.

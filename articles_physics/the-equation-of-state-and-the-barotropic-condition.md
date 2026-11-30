@@ -1,5 +1,8 @@
 # __The Equation of State and the Barotropic Condition__
 
+----> <a href="../articles_physics_simplified/the-equation-of-state-and-the-barotropic-condition_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Euler's equation and the continuity equation carry a pressure and never say what it is; the law of state is the extra relation that closes them, and the choice of that relation is the choice of a fluid. Without it the system is one equation short and the pressure is an independent unknown.

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Proca Equation__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-proca-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article asks what action has the coupled Proca equation as its Euler–Lagrange equation, and what the action's symmetries give. It is the variational companion of *The Coupled Proca Equation in Biquaternionic Form*, its polar companion is *The Lagrangian and the Coupled Proca Equation in Polar Variables*, and its free counterpart is *The Lagrangian and the Proca Equation*.

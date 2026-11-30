@@ -1,5 +1,8 @@
 # __$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$: Two Sides, Six Generators, One Group__
 
+----> <a href="../articles_physics_simplified/su2l-times-su2r-two-sides-six-generators-one-group_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The frame's symmetry group carries two $\mathrm{SU}(2)$ factors, one on each side. Where does a doubled $\mathrm{SU}(2)$ come from in this algebra, and what does it act on?

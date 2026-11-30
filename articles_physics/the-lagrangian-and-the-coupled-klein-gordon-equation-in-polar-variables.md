@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Klein–Gordon Equation in Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-klein-gordon-equation-in-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the action of the coupled Klein–Gordon theory in the coordinates of the complete polar decomposition and varies it. It is the polar companion of *The Lagrangian and the Coupled Klein–Gordon Equation*, and it continues *The Lagrangian and the Klein–Gordon Equation in Polar Variables*, whose bracket form of the kinetic term, metric, Legendre analysis and Jacobian argument it takes over. Its subject is the one thing the coupling changes in that structure, and the one thing it leaves alone.

@@ -1,5 +1,8 @@
 # __The Covariant Derivative and Connection in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-covariant-derivative-and-connection-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **minimal coupling** article of the companion series localized the central phase symmetry of the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ and found that the price of locality is a connection and a new derivative. It established, and this article inherits unchanged, the transformation law of the connection,

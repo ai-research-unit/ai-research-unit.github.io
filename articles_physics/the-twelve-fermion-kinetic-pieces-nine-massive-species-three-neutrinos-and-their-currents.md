@@ -1,5 +1,8 @@
 # __The Twelve Fermion Kinetic Pieces: Nine Massive Species, Three Neutrinos and Their Currents__
 
+----> <a href="../articles_physics_simplified/the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The list has twelve fermion kinetic pieces, one per species: six quarks summed over colour, three charged leptons, three neutrinos.

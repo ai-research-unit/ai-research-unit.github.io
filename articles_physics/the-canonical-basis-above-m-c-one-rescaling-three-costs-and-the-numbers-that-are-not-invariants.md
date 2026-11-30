@@ -1,5 +1,8 @@
 # __The Canonical Basis Above $M_{\mathrm{VR}}$: One Rescaling, Three Costs and the Numbers That Are Not Invariants__
 
+----> <a href="../articles_physics_simplified/the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) quotes eleven structures with fifteen coefficients. This article states the coordinates they are quoted in.

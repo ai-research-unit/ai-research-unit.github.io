@@ -1,5 +1,8 @@
 # __The S-Matrix in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-s-matrix-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **S-matrix** is the operator that carries the state of a scattering experiment from the remote past to the remote future. In the interaction picture it is the time-ordered exponential of the interaction Hamiltonian,

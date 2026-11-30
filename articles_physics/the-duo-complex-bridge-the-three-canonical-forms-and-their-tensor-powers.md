@@ -1,5 +1,8 @@
 # __The Duo-Complex Bridge: The Three Canonical Forms and Their Tensor Powers__
 
+----> <a href="../articles_physics_simplified/the-duo-complex-bridge-the-three-canonical-forms-and-their-tensor-powers_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The pair of systems has a positive theory, and it was in the corpus all along. The two previous articles prove what the material/informational split cannot do under composition: it cannot label a subsystem, and it collapses two corners into one. This article proves what the duo-complex space can do. It carries three canonical forms, each tensors, and the three tensor powers are the three structures of the $n$-qubit theory: the inner product, the norm, and the entanglement pairing.

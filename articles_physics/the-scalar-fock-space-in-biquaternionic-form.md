@@ -1,5 +1,8 @@
 # __The Scalar Fock Space in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-scalar-fock-space-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Canonical Quantization of the Biquaternion Klein–Gordon Field* builds the scalar Fock space as the symmetric algebra of the one-particle space, and the companion article *The Quantized Scalar Field in Biquaternionic Form* exhibits the field operator that acts on it. This article asks what that state space is in the framework: what its one-particle space is as a module, how its symmetric algebra is organised, what its vacuum and its gradings are, and whether any of it is an object of the algebra $\mathbb{B}$.

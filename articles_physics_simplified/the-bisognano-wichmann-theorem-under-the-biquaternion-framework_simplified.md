@@ -1,0 +1,52 @@
+# __The Bisognano–Wichmann Theorem under the Biquaternion Framework (simplified)__
+
+----> <a href="../articles_physics/the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** For a wedge the modular structure of the vacuum is geometric — $\mathcal M_{\mathrm{mod}}=\exp(-2\pi H_{\mathrm{modular,boost}})$ with the modular flow the boost of rapidity $2\pi s$, and the modular conjugation $J=\Theta U(R_W)$ the PCT/reflection operator — and the framework verifies the boost generator and the rapidity exactly, while the identification of the modular flow with the boost is imported and the finite-dimensional algebra cannot host the theorem's field-algebra setting.
+
+**Symbols:** $W_R=\{x:x_1>|x_0|\}$ the right wedge, $W_L$ its opposite, $M(\mathcal O)$ the net of local algebras, $\Omega$ the vacuum vector; $\mathcal M_{\mathrm{mod}}$ the modular operator, $H_{\mathrm{modular,boost}}$ the boost generator, $\sigma_s$ the modular flow with parameter $s$, $\zeta=c\,\partial/\partial\upsilon_{\mathrm{rnd}}$ the boost Killing vector, $\upsilon_{\mathrm{rnd}}$ Rindler time; $J$ the modular conjugation, $\Theta$ the PCT operator, $U(R_W)$ the unitary of the rotation by $\pi$ leaving the wedge's characteristic two-plane invariant, $r_W$ the geometric reflection $(r'_t,x_1,x_2,x_3)\mapsto(-r'_t,-x_1,x_2,x_3)$; $S=J\mathcal M_{\mathrm{mod}}^{1/2}$ the Tomita operator; $\tilde R_\Phi$ a material-sector point, $G_1=i\vec e_x$ the boost generator in $\mathbb B_\Psi$, $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})=\cosh(\theta_{\mathrm{rpd}}/2)+i\sinh(\theta_{\mathrm{rpd}}/2)\vec e_x$ the boost rotor with rapidity $\theta_{\mathrm{rpd}}$, $\tilde{Ϛ}_\Psi$ a faithful state with Bloch vector $\vec s_\Psi$, $\tilde H_{\Psi,\mathrm{modular}}$ its modular Hamiltonian; $\beta$ inverse temperature, $a$ acceleration, $c$ light speed, $Z$ the partition function, $\mathrm{Sc}$ the scalar part, $\mathbb B_\Phi$ the material sector, $\mathbb B_\Psi$ the informational sector.
+
+## The Load-Bearing Ideas
+
+### 1. The theorem, and its three conclusions
+
+Everything in the article is a restatement, a check or a statement of where the finite-dimensional model stops: the theorem is established physics due to Bisognano and Wichmann (1975, 1976), not a theorem of the biquaternion framework. Its three conclusions: the modular operator of the pair $(M(W_R),\Omega)$ is $\mathcal M_{\mathrm{mod}}=\exp(-2\pi H_{\mathrm{modular,boost}})$, with $H_{\mathrm{modular,boost}}$ the generator of the boosts preserving $W_R$ normalised so that $\zeta=c\,\partial/\partial\upsilon_{\mathrm{rnd}}$, so $\sigma_s(\tilde Q_1)=\mathcal M_{\mathrm{mod}}^{is}\tilde Q_1\mathcal M_{\mathrm{mod}}^{-is}$ is the boost of rapidity $2\pi s$; the modular conjugation is $J=\Theta U(R_W)$, hence anti-unitary, with $J(z\tilde Q_1)=\bar zJ(\tilde Q_1)$, $JiJ=-i$, $J^{2}=1$, $J\mathcal M_{\mathrm{mod}}J\mathcal M_{\mathrm{mod}}=1$, realising the reflection that exchanges the wedges and giving wedge duality $JM(W_R)J=M(W_R)_{\mathrm c}=M(W_L)$; and the wedge vacuum is KMS for the boost at $\beta=2\pi c/a$. The hypotheses are load-bearing: the state is the vacuum, a distinguished Poincaré-invariant state, not an arbitrary one, and the region is a wedge.
+
+### 2. Why the wedge, and not a general region
+
+The wedge is a region preserved by a boost Killing vector, and it is because of that vector that the modular flow can be geometric; for a general region the modular Hamiltonian is nonlocal, and the wedge is exactly the case in which it is a geometric generator. That is also the limit of the framework's reach here: it reproduces the wedge, and it has nothing to say about the modular Hamiltonian of a general region.
+
+### 3. The modular flow reproduces the boost with the right rapidity
+
+The theorem's factor $2\pi$ is the content, not decoration: the modular parameter $s$ in $\sigma_s(A)=\mathcal M_{\mathrm{mod}}^{is}A\mathcal M_{\mathrm{mod}}^{-is}$ is not the rapidity but the rapidity divided by $2\pi$, so on the material sector $\sigma_s(\tilde R_\Phi)=\tilde U_{\Psi,\mathrm b}(-2\pi s)\tilde R_\Phi\tilde U_{\Psi,\mathrm b}(-2\pi s)$, and $\tilde U_{\Psi,\mathrm b}(-2\pi s)$ shifts Rindler time by $\upsilon_{\mathrm{rnd}}\mapsto\upsilon_{\mathrm{rnd}}+2\pi s$. At $s=0$ the derivative is $d\sigma_s(\tilde R_\Phi)/ds=-\pi(G_1\tilde R_\Phi+\tilde R_\Phi G_1)$, which is $-2\pi$ times the boost generator of the preceding section, whose infinitesimal action is $\frac12(G_1\tilde R_\Phi+\tilde R_\Phi G_1)$ — so the factor $2\pi$ is reproduced exactly. The orientation matters too: the sign of $2\pi s$ fixes which of the two one-parameter groups preserving the pair $(W_R,W_L)$ is the modular flow, and $\tilde U_{\Psi,\mathrm b}(-2\pi s)$ advances $\upsilon_{\mathrm{rnd}}$. The rapidity and orientation are recomputed; the identification of the modular flow with the boost is not — it is the theorem, and it is imported.
+
+### 4. The modular conjugation is anti-unitary, and the identities were checked
+
+It is tempting to require the geometric reflection to anticommute with the boost so that $J\mathcal M_{\mathrm{mod}}J\mathcal M_{\mathrm{mod}}=1$ follows from $J\Lambda(s)J=\Lambda(-s)$; the resolution is that the reflection commutes with the boost and the invariance comes instead from the anti-unitarity, $JiJ=-i$. In the finite-dimensional model, with $\tilde{Ϛ}_\Psi\in\mathbb B_\Psi$ faithful, the explicit form is $J(\tilde Q_1)=e^{-\tilde H_{\Psi,\mathrm{modular}}/2}\tilde Q_1^{*}e^{\tilde H_{\Psi,\mathrm{modular}}/2}$, and the four identities $J^{2}=\mathrm{id}$, $J(i\tilde Q_1)=-iJ(\tilde Q_1)$, $J(\tilde{Ϛ}_\Psi)=\tilde{Ϛ}_\Psi$ and $J\mathcal M_{\mathrm{mod}}J\mathcal M_{\mathrm{mod}}=1$ were recomputed in rational arithmetic for two faithful states whose Bloch vectors were chosen after the formulas and not before them: $\vec s_{\Psi,1}=(\frac{12}{25},\frac{16}{25},\frac{12}{25})$ and $\vec s_{\Psi,2}=(\frac23,\frac29,\frac49)$, both of norm less than one and neither along a basis axis, with all four identities holding exactly for both. Geometrically $r_W(r'_t,r_x)=(-r'_t,-r_x)$ is an involution exchanging the two wedges, consistent with $JM(W_R)J=M(W_L)$; and the conjugation of $i$ by $J$ is the same operation as the anti-unitarity of time reversal and of PCT in the corpus's CPT article.
+
+### 5. The rotor gives the same generator, and the identification stops there
+
+The boost rotor's infinitesimal action is the same generator as the modular Hamiltonian's, and the rapidity $2\pi s$ is correct — that is checked. It does not give the same one-parameter $*$-flow inside the finite-dimensional algebra, and there are three distinct obstructions: unitarity, since the modular flow is $*$-unitary, $\mathcal M_{\mathrm{mod}}^{is}(\mathcal M_{\mathrm{mod}}^{is})^{\dagger}=1$, while the finite-dimensional rotor conjugation is not; inner versus two-sided, since in finite dimension the modular flow is inner, $\sigma_s(\tilde Q_1)=e^{-is\tilde H_{\Psi,\mathrm{modular}}}\tilde Q_1e^{is\tilde H_{\Psi,\mathrm{modular}}}$, acting by the commutator, which vanishes on the boost plane, while the geometric boost acts by the two-sided anticommutator; and state selection, since the theorem identifies $\mathcal M_{\mathrm{mod}}$ with the boost for the vacuum, whereas the framework's modular theory requires a faithful state and selects none, the tracial state giving the trivial flow. For the boost-thermal state the identification does hold exactly: $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_\Psi=\beta G_1+(\log Z)e_t$ with $Z=2\mathrm{Sc}(\exp(-\beta G_1))$, proportional to $G_1$ modulo the central term, verified numerically to machine precision; but for a generic faithful state it does not. The gaps, left visible: the theorem is imported; the geometric boost is not inner on $\mathbb B_\Phi$; there is no state selection; the field-algebra setting is absent, since the wedge algebra is a type III von Neumann algebra while $\mathbb B$ is type I$_2$ and cannot host the outer modular flow; there is no general-region statement; and there is no empirical consequence.
+
+## What the Article Does Not Claim
+
+It does not derive Bisognano–Wichmann: it imports it, and makes no attempt to derive it. It does not claim the geometric boost is inner on $\mathbb B_\Phi$. It does not claim a state is selected: the framework supplies $S$ and a family of faithful states, and no dynamics chooses the boost-thermal one. It does not claim the finite-dimensional algebra hosts the theorem's setting: type III is absent. It does not claim the result for a general region: only the wedge. It does not claim an empirical prediction distinguishing this interpretation from standard field theory. It does not claim the theorem holds for an arbitrary state: the state hypothesis is the vacuum.
+
+## Five-Sentence Summary
+
+1. For the vacuum and a wedge, the modular operator is the exponential of minus $2\pi$ times the boost generator, and the modular flow is the boost of rapidity $2\pi s$.
+2. The modular conjugation is the anti-unitary PCT/reflection operator, giving wedge duality and the reflection that exchanges the wedges.
+3. The framework checks the factor $2\pi$, the orientation, and the four conjugation identities in rational arithmetic for two independently chosen states.
+4. The boost rotor supplies the same generator with the right rapidity, but not the same $*$-flow, for reasons of unitarity, inner versus two-sided action, and state selection.
+5. The theorem, the field-algebra setting and any general-region statement remain imported or absent, and no empirical consequence follows.
+
+## One-Sentence Version
+
+The modular structure of a wedge vacuum is the boost with rapidity $2\pi s$ and a PCT reflection, which the framework reproduces at the level of the generator and four checked identities but cannot realise as an inner flow of its finite-dimensional algebra.
+
+## What This Simplification Omits
+
+- The detailed rapidity and reflection algebra; the link to the CPT article; the summary of notation and further reading.
+
+Kept: the claim; the symbol list; the three conclusions and the two hypotheses; the wedge restriction; the rapidity, orientation and generator derivative; the anti-unitarity resolution and the two Bloch vectors with all four identities; the three obstructions and the boost-thermal special case; every gap and non-claim.

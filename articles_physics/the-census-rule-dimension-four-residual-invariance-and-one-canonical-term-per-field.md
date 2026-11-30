@@ -1,5 +1,8 @@
 # __The Census Rule: Dimension Four, Residual Invariance, and One Canonical Term per Field__
 
+----> <a href="../articles_physics_simplified/the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The Lagrangian of the Standard Model, written in the broken phase and in the mass basis, is a list. This article states the rule that generates the list and then counts it. The count is not the point. The point is that the rule is stated before the list, so that a reader with a pencil can add the rows up and get the same number.

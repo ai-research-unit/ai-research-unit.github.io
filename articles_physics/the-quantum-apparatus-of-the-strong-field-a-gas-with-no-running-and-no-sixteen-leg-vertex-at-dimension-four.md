@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of the Strong Field: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The strong-field corner is the non-perturbative coordinate, and it is empty. **What apparatus would a gas of instantons need, and why does the band not have it?**

@@ -1,5 +1,8 @@
 # __Subluminal and Superluminal Electromagnetic Waves in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article records an external programme, that of Waldyr Alves Rodrigues Jr. and Jayme Vaz Jr. as presented in *Subluminal and Superluminal Electromagnetic Waves and the Lepton Mass Spectrum* (arXiv:hep-th/9607231, 1996). It works in the **bundle of differential forms** over Minkowski spacetime and studies the single equation

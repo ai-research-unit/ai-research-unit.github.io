@@ -1,5 +1,8 @@
 # __The Harmonic Analysis: The Transform as a Change of Description__
 
+----> <a href="../articles_physics_simplified/the-harmonic-analysis-a-change-of-description_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Eight articles, one construction. The construction is a transform, and the transform is a change of description: it rewrites a function of one variable as a function of another without adding and without deleting anything. The mathematics establishes when that rewriting is invertible, when it preserves a norm, what it does to a differential operator, and what it costs at the points where the algebra ceases to be a division algebra. Those four answers are the subject, and each of them is a physical statement before it is a mathematical one.

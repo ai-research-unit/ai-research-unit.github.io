@@ -1,5 +1,8 @@
 # __The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$__
 
+----> <a href="../articles_physics_simplified/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Entangled Subsystems in the Biquaternion Framework* fixed the two-qubit arena used here. It introduced the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, the scalar part $\mathrm{Sc}(x\otimes y)=\mathrm{Sc}(x)\cdot\mathrm{Sc}(y)$, the partial scalar parts $\mathrm{Sc}_1$ and $\mathrm{Sc}_2$ with their reductions, and the singlet idempotent

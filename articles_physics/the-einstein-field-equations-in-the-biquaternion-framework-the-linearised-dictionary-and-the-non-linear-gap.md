@@ -1,5 +1,8 @@
 # __The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap__
 
+----> <a href="../articles_physics_simplified/the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article establishes the framework's position on the Einstein field equations as a result with a boundary. What the gravity series establishes is the linearised dictionary: the perturbation is carried by a frame perturbation, the counting is $16=10+6$ with a six-dimensional local-Lorentz kernel, the local transformation, the trace-reversal and the reduction to $\Box_\Phi\bar h_{\imath\jmath}=0$ all hold, and the wave sector's two transverse-traceless polarisations follow from them. What it does not establish is the non-linear equation, and the sharper finding is that even the linearised sector is carried and transcribed rather than derived: **the dynamics was imported from general relativity.** The article's discipline is the separation of three kinds of statement, because the failure it exists to prevent is the promotion of a transcribed result into a framework result.

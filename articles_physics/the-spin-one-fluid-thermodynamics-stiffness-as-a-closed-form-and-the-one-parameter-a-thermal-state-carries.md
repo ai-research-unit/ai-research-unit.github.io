@@ -1,5 +1,8 @@
 # __The Spin-One Fluid's Thermodynamics: Stiffness as a Closed Form and the One Parameter a Thermal State Carries__
 
+----> <a href="../articles_physics_simplified/the-spin-one-fluid-thermodynamics-stiffness-as-a-closed-form-and-the-one-parameter-a-thermal-state-carries_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The spin-one fluid](the-spin-one-fluid.html) has a stiff equation of state read off the Proca mass. **What does stiffness do to the closure, how many parameters does a thermal state then have, and what is left of the temperature when the state is a single mode?**

@@ -1,5 +1,8 @@
 # __Five Steps from a Lagrangian to Fluid Equations: A Derivation Common to Scalar, Spinor, Vector and Matrix Fields__
 
+----> <a href="../articles_physics_simplified/five-steps-from-a-lagrangian-to-fluid-equations_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus reads five fields as fluids, and the readings were made one at a time. The Schrödinger field was read in [The Schrödinger Fluid](the-schrodinger-fluid.html), the scalar in [The Spin-Zero Fluid](the-spin-zero-fluid.html), the spinor in [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html), the vector in [The Spin-One Fluid](the-spin-one-fluid.html), the matrix in [The SU(4) Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html). Each article states its own derivation, and each derivation was written without the others in view.

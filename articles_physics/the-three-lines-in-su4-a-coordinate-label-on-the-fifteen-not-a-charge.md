@@ -1,5 +1,8 @@
 # __The Three Lines in $\mathrm{SU}(4)$: A Coordinate Label on the Fifteen, Not a Charge__
 
+----> <a href="../articles_physics_simplified/the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The corpus writes $r\bar g$, $r\bar b$ and $b\bar\ell$ on the fifteen connections, and it calls them line names. **Are they charges?**

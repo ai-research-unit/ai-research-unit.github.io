@@ -1,5 +1,8 @@
 # __Pair Creation in a Bounded Region in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/pair-creation-in-a-bounded-region-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Klein Paradox in Biquaternionic Form* treats the electrostatic step, and it states the finding in three parts: the potential is central, it shifts the mass shell, and the shifted state sits on the other root, so that the pair the step creates leaves for infinity. Its first open question records what the step cannot show. This article supplies one half of that answer by changing the potential and nothing else. The region of strong potential has a **finite width**, the created charge cannot escape, and the same central shift is read on a **bound level** rather than on a scattering state.

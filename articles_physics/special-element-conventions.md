@@ -1,5 +1,8 @@
 # __Special Element Conventions__
 
+----> <a href="../articles_physics_simplified/special-element-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 These are the conventions of the central map and of the special elements. The central map is the restriction of multiplication by the scalar imaginary $i$ to the remarkable subspaces, and the series reads it in four places under four names. The special glyphs — root, idempotent, nilpotent, chirality, spin and the two spinors — are notational, and the article fixes what each glyph promises about the object that carries it.

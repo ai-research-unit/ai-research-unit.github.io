@@ -1,5 +1,8 @@
 # __The Classical Spin-One Fluid: The Proca Current, the Stiff Equation of State and the Constraint__
 
+----> <a href="../articles_physics_simplified/the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The non-quantum spin-one band](../physics.html) has a stress and no state. **What are the fluid equations of a classical massive vector field, and what does the absence of a phase do to them?**

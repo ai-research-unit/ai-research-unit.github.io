@@ -1,5 +1,8 @@
 # __The Fluid–Wave Correspondence: Which Constant Each Field Carries__
 
+----> <a href="../articles_physics_simplified/the-fluid-wave-correspondence-which-constant-each-field-carries_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A wave equation carries one constant of dimension action per mass — $\frac{h}{2\pi}$ when the wave equation is the quantum one, $\sigma_{\mathrm{dsp}}$ when it is a classical dispersion relation — and the constant is what the map's exponential needs. A fluid carries no such constant, and its data never supply one. Where a wave equation is fundamental, the fluid is derived from it by the forward map, exactly and generally. Where a fluid equation is fundamental, no wave equation follows in general, and where one follows it is nonlinear. That asymmetry is not a technicality of the map; it is the statement that the two objects are not on the same footing.

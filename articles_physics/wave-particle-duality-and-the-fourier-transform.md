@@ -1,5 +1,8 @@
 # __Wave–Particle Duality and the Fourier Transform__
 
+----> <a href="../articles_physics_simplified/wave-particle-duality-and-the-fourier-transform_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The paradox is a change of basis mistaken for a change of object. A quantum object is said to behave sometimes as a wave and sometimes as a particle. The two descriptions are Fourier transforms of each other, and a Fourier transform is unitary. Nothing is created and nothing is destroyed when a state is written one way or the other, so there is nothing for an object to switch between. There is one object and two bases.

@@ -1,5 +1,8 @@
 # __Similitudes Between Biquaternion Rotors and Hamiltonian Flow__
 
+----> <a href="../articles_physics_simplified/similitudes-between-biquaternion-rotors-and-hamiltonian-flow_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **biquaternion rotor** is a biquaternion $R$ of unit norm, $\langle R\rangle_{\natural} = R R^{\natural} = e_t$, which acts on the algebra by the **rotor conjugation**

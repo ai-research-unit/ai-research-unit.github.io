@@ -1,5 +1,8 @@
 # __Quantum Thermodynamics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/quantum-thermodynamics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Quantum thermodynamics is the thermodynamics of systems whose state is a density operator: equilibrium is the Gibbs state, and the thermodynamic quantities — internal energy, entropy, free energy, heat capacity — are functionals of that state. This article asks what the biquaternion framework adds to that account, and it keeps the answer modest: the framework supplies an **interpretation** of the standard objects, not a new law.

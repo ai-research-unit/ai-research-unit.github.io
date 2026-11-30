@@ -1,5 +1,8 @@
 # __Radiation from Accelerated Charges in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/radiation-from-accelerated-charges-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Radiation is the part of an electromagnetic field that does not remain attached to its source. A charge at rest, or in uniform motion, is surrounded by a field that is carried along with it; only the field of an accelerating charge has a piece that escapes to infinity at the speed of light. This article develops that distinction in the biquaternion framework, starting from the retarded solution of the biquaternionic Maxwell equation established in the companion article *Maxwell's Equations in the Biquaternionic Formulation*.

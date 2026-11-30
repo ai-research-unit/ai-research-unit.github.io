@@ -1,5 +1,8 @@
 # __The Electric Dipole Moment and the Biquaternion Anti-Hermitian Structure__
 
+----> <a href="../articles_physics_simplified/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 An **electric dipole moment** (EDM) is a permanent electric dipole along the spin axis of a particle. For a spin-$\tfrac12$ particle the interaction is

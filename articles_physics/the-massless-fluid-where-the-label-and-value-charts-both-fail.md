@@ -1,5 +1,8 @@
 # __The Massless Fluid: Where the Label and Value Charts Both Fail__
 
+----> <a href="../articles_physics_simplified/the-massless-fluid-where-the-label-and-value-charts-both-fail_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article separates two statements about mass that are easy to run together, and it keeps them apart throughout. The first is about a fluid that exists. The second is about what is left when the fluid's own variables have gone to zero or to infinity. **They are not the same statement, and the difference is not a matter of emphasis: in the first the fluid equations hold everywhere, and in the second there is no fluid at all.**

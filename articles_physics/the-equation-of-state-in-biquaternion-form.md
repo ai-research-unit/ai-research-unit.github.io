@@ -1,5 +1,8 @@
 # __The Equation of State in Biquaternion Form__
 
+----> <a href="../articles_physics_simplified/the-equation-of-state-in-biquaternion-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The equation of state of the biquaternion fluid is $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, a function of the proper density $\rho_{\mathrm{num}}$ and the inverse temperature $\beta$, with the first term thermal and the second a gradient correction. This article gives both terms, states what each is a function of, and says exactly where the two-part form comes from and where it stops being exact.

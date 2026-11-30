@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Klein–Gordon Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-klein-gordon-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article puts the coupled scalar action into the functional integral. *The Path Integral and the Klein–Gordon Equation in Biquaternionic Form* defines the integral over central-valued fields and evaluates the free Gaussian. *The Lagrangian and the Coupled Klein–Gordon Equation* supplies the action with the covariant derivative in every slot. Joining the two costs one substitution and produces one new structure, and the structure is the subject of the article.

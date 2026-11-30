@@ -1,5 +1,8 @@
 # __The Lagrangian and the Proca Equation__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the Proca field as the extremum of an action in the algebra, and reads what the action's symmetries give. It is the element-form companion of *The Lagrangian and the Proca Equation in Polar Variables*, and it depends on two articles: *The Proca Equation: Massive Spin 1 in Biquaternionic Form* for the equation, the implied Lorenz condition and the polarizations, and *The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane* for the field strength and its complex structure.

@@ -1,5 +1,8 @@
 # __Newman–Penrose and General Relativity: The Equivalence That Is a Change of Basis__
 
+----> <a href="../articles_physics_simplified/newman-penrose-and-general-relativity-the-equivalence-that-is-a-change-of-basis_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Newman–Penrose formalism is exactly equivalent to tensor general relativity. This is a change of basis and not a new theory: the same metric, the same Levi-Civita connection, the same Riemann, Ricci and Weyl tensors, resolved in a null tetrad instead of a holonomic or orthonormal frame. That equivalence is old — Newman and Penrose, 1962 — and uncontroversial.

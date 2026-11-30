@@ -1,5 +1,8 @@
 # __Spin-One Fluid Equations from the Proca Polar Action: A Divergence, a Projection and a Stiff Equation of State__
 
+----> <a href="../articles_physics_simplified/spin-one-fluid-equations-from-the-proca-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Spin-One Fluid](the-spin-one-fluid.html) reads the Proca equation and finds that the Lorenz condition is the continuity equation, that the mass term is a stiff fluid with $\epsilon=p=\tfrac12m^{2}\varrho^{2}$, and that the vorticity has no baroclinic source. [The Lagrangian and the Proca Equation in Polar Variables](the-lagrangian-and-the-proca-equation-in-polar-variables.html) writes the action in the four parameters of the material sector and finds the scale equation and the frame transport.

@@ -1,5 +1,8 @@
 # __The Coupled Klein–Gordon Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-coupled-klein-gordon-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article couples the biquaternion Klein–Gordon field to an electromagnetic connection and reads what the coupling does to the equation and to the algebra's own bookkeeping. It is the element-form companion of *The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables*, and it is the scalar member of a series whose vector and spinor members are *The Coupled Proca Equation in Biquaternionic Form* and *The Coupled Dirac Equation in Biquaternionic Form*. It depends on *The Klein–Gordon Equation in Biquaternionic Form* for the free equation and its current, on *The Minimal Coupling in Biquaternionic Form* for the localization of the central phase, and on *The Covariant Derivative and Connection in Biquaternionic Form* for the operator identity that carries this article's central finding.

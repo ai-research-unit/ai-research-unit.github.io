@@ -1,5 +1,8 @@
 # __The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case__
 
+----> <a href="../articles_physics_simplified/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The hydrogen atom is the Coulomb problem: a particle of mass $m$ bound by the central potential $V(r)=-\kappa/r$, where $\kappa = Ze^2/(4\pi\epsilon_0)$ for a nucleus of charge $Ze$. In the standard non-relativistic treatment the problem is solved by separating the Laplacian in spherical coordinates, reducing it to a radial equation. The bound-state energies are

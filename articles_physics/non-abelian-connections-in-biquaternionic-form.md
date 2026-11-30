@@ -1,5 +1,8 @@
 # __Non-Abelian Connections in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/non-abelian-connections-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Covariant Derivative and Connection in Biquaternionic Form* develops the structure that the localization of a **central** phase forces on the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$. Its connection is one-sided and its symmetry group is the $*$-unitary part of the centre, $\mathrm{U}(1)$: it works with a connection whose coefficients are central, and it records that it is not the two-sided gravitational connection. It closes with an explicit gap, in its own words that "the non-abelian extension still needs a reality condition selecting a compact algebra". This article takes that gap up.

@@ -1,5 +1,8 @@
 # __Exercise: Entanglement Entropy and the Partial Trace__
 
+----> <a href="../articles_physics_simplified/exercise-entanglement-entropy-and-the-partial-trace_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article is one of a series of **worked exercises** that illustrate quantum physics in two parallel presentations: the standard Hilbert-space formulation, and the biquaternion formulation developed in the companion articles. The goal is not to derive new physics, but to give a concrete, computationally explicit demonstration of the correspondence between the two formalisms.

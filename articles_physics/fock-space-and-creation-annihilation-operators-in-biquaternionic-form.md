@@ -1,5 +1,8 @@
 # __Fock Space and Creation/Annihilation Operators in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/fock-space-and-creation-annihilation-operators-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The two companion articles on canonical quantization each end by leaving the same object unspecified. *Canonical Quantization of the Biquaternion Dirac Field* promotes the spinor-module representative of the biquaternion Dirac field to an operator-valued field, imposes the equal-time anticommutators, expands the field in the parent article's plane waves, builds the mode algebra, and obtains a Fock space — and then records that "the biquaternion Fock space" is not constructed. *Canonical Quantization of the Biquaternion Maxwell Field* does the same for the electromagnetic field by Gupta–Bleuler and records that whether there is a Fock space native to $\mathbb{B}$ is the subject of the planned companion article on the Fock space. This is that article.

@@ -1,5 +1,8 @@
 # __The Nonlinear Dirac Equation and the Thirring Model in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-nonlinear-dirac-equation-and-the-thirring-model-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **nonlinear Dirac equation** is a Dirac equation with a self-interaction term. The free equation is linear in the field, so that solutions superpose; a term built from the field itself destroys that superposability and makes the equation describe a fermion that acts on itself. The best-motivated case is geometric. In the **Einstein–Cartan–Sciama–Kibble** extension of general relativity, the spin of matter is the source of the antisymmetric part of the connection, the torsion; that torsion couples to the axial current of the field, and when it is eliminated from the field equations it leaves an effective **axial-axial spin–spin self-interaction** that is cubic in the field. The resulting equation is the standard example of a nonlinearly self-interacting Dirac field, and it is a toy model for the idea that the self-interaction of the fermion regulates its own short-distance behaviour.

@@ -1,5 +1,8 @@
 # __The Dirac–Hestenes Equation and Spacetime Algebra in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-dirac-hestenes-equation-and-spacetime-algebra-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Spacetime algebra** (STA) is the real algebra $\mathrm{Cl}_{1,3}(\mathbb R)$ of Minkowski space. David Hestenes and others use it as a coordinate-free language for relativistic physics, written in the algebra itself and never in an array. In STA the Dirac equation becomes one real equation for a field of the algebra,

@@ -1,5 +1,8 @@
 # __The Group of Invertibles, the Cone and the Orders__
 
+----> <a href="../articles_physics_simplified/the-group-of-invertibles-the-cone-and-the-orders_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The multiplication of the biquaternion algebra is defined on the whole algebra, but it is a group operation only on the invertible elements. Those elements form the **group of invertibles** $\mathbb{B}^{\times}$, the **$N$-regular set**; their complement is the **$N$-degenerate set**, the **zero-divisor cone** $\mathcal{N}$. The pair is the algebraic form of a distinction physics uses everywhere: the operations that can be undone and the operations that cannot. The cone is also the set on which a multiplication loses rank, and the orders are the discrete subsets of the real slice on which the group of invertibles becomes finite.

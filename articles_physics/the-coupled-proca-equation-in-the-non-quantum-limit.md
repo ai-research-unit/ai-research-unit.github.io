@@ -1,5 +1,8 @@
 # __The Coupled Proca Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-coupled-proca-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupled Proca field lives on the complex carrier, so the complete polar decomposition regains a phase, and with the phase the non-quantum limit returns: order zero is the mechanical mass shell with a transverse polarisation, and the amplitude is the envelope.

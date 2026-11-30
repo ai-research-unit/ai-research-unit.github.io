@@ -1,5 +1,8 @@
 # __The Multi-Qubit Split, II: The Sign Condition, the Concurrence Form and the Central Bit__
 
+----> <a href="../articles_physics_simplified/the-multi-qubit-split-ii-the-sign-condition-the-concurrence-form-and-the-central-bit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Three objects are computed here, and they are one object seen three times. The pair of systems has a positivity condition that the single system cannot express, an entanglement measure that the single system cannot write, and a central bit that the single system does not possess. Each is a positive residue of the failure proved in [The Multi-Qubit Split, I](the-multi-qubit-split-i-the-antilinear-obstruction-and-the-corner-collapse.html): the label is gone, and what the label would have organised reappears as a constraint, a form, and a charge.

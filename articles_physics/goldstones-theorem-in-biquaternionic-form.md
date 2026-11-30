@@ -1,5 +1,8 @@
 # __Goldstone's Theorem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/goldstones-theorem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The scalar sector is the sector in which a continuous symmetry can be broken by the vacuum. A complex scalar field with a potential that depends only on its modulus has a continuum of degenerate minima; the theory must choose one, the chosen minimum defines an order parameter, and the modes that move along the degenerate set cost no energy. The statement that a broken continuous symmetry produces one massless scalar for each broken generator is **Goldstone's theorem**, and this article presents it for the scalar sector of the biquaternion framework.

@@ -1,5 +1,8 @@
 # __The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop__
 
+----> <a href="../articles_physics_simplified/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The chain removes twelve connections and a scalar sector at two thresholds. Is the removal exact, or is it an approximation? What happens to the effects of the fields that are removed, and what is computed when one says "the couplings are matched at one loop"?

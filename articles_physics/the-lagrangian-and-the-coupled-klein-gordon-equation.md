@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Klein–Gordon Equation__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-klein-gordon-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the action of the coupled Klein–Gordon theory and reads what its variations deliver. It is the variational companion of *The Coupled Klein–Gordon Equation in Biquaternionic Form*, and it continues *The Lagrangian and the Klein–Gordon Equation*, whose free action, conjugation checks and pairing it inherits without change. The vector and spinor members of the series are the two coupled Proca articles and the two coupled Dirac articles.

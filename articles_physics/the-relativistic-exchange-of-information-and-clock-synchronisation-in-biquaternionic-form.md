@@ -1,5 +1,8 @@
 # __The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Causality and the Light Cone as an Information Barrier in Biquaternionic Form* establishes what the causal structure of the material sector forbids. No admissible signal crosses a spacelike separation; the light cone is the invariant boundary between the events that can influence one another and those that cannot; the relative speed of two observers is strictly below $c$; and the cone is the characteristic cone of the algebra's wave operator. This article treats what is nevertheless possible within that barrier. One event can send a signal to another precisely when their displacement is null, and the round trip of a light signal is the operation by which observers who never share a clock establish a common time. The subject is therefore the relativistic exchange of information and the synchronisation of clocks, read in the biquaternion algebra.

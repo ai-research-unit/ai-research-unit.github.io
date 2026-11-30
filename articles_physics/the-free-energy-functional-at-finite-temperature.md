@@ -1,5 +1,8 @@
 # __The Free-Energy Functional at Finite Temperature__
 
+----> <a href="../articles_physics_simplified/the-free-energy-functional-at-finite-temperature_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The closure of this corpus's chain — from the fluid's equations to its thermodynamics — needs one object that the chain has been assuming and never writing: a functional whose stationarity is the fluid's state and whose value is its thermodynamic potential. That object is the **free-energy functional**, the Legendre transform of $\log Z$ at inverse temperature $\beta$, and in the effective-action language it is $\Gamma_\beta$. **It is the finite-temperature face of the action**: the same stationarity, one Legendre transform later, with the thermodynamic potential as the on-shell value.

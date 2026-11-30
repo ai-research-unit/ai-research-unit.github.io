@@ -1,5 +1,8 @@
 # __The Modular Hamiltonian and the First Law of Entanglement in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **modular Hamiltonian** of a state is the negative logarithm of its modular operator, $H_{\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}$; in finite dimension, where the state is a density matrix, it is $H_{\mathrm{modular}}=-\log\rho$. It is the generator of the modular flow of the preceding article, and in the entanglement literature it is called the **entanglement Hamiltonian**, because for a reduced state it is the operator whose correlations reproduce the entanglement of the region. The **first law of entanglement** is the statement that a small perturbation of a state changes its entropy and its modular energy by equal amounts:

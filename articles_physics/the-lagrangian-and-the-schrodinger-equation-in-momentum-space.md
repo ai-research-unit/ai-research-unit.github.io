@@ -1,5 +1,8 @@
 # __The Lagrangian and the Schrödinger Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-schrodinger-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The action is a functional of the field, and the transform turns it into a quadratic form. *The Lagrangian and the Schrödinger Equation* writes one real functional whose Euler–Lagrange equation is the parent's equation. Take a field of one frequency, $\tilde\Xi=e^{-i\omega t'}\tilde X$, and the functional becomes a quadratic form in $\tilde X$ whose kernel is the symbol of *The Fourier Transform and the Schrödinger Equation in Biquaternionic Form*. The symbol is not a second object beside the action; it is the action's density at fixed frequency, and that identity is the first thing below.

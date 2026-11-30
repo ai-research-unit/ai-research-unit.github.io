@@ -1,5 +1,8 @@
 # __The Exact Gravitational Action: The Functional, the Boundary Term and the Variation__
 
+----> <a href="../articles_physics_simplified/the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question, in one line.** Which gravitational action can this framework write, and which can it not? The answer is a ledger, and the ledger is short enough to read at the door.

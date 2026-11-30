@@ -1,5 +1,8 @@
 # __The Maxwell Sector on a Frame__
 
+----> <a href="../articles_physics_simplified/the-maxwell-sector-on-a-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The electromagnetic stress is the corpus's most algebraic object. It is a bigeneral quaternionic bilinear, $\Pi_{\imath\jmath}=\tfrac12\mathrm{Sc}(\tilde F e_{\imath}\tilde F^{*}e_{\jmath})$, and it produces all sixteen components from one expression with the four units supplying the two index directions. This article asks what happens to that construction when the units are replaced by a frame.

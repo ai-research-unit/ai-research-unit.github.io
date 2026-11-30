@@ -1,5 +1,8 @@
 # __The Theta Vacuum in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-theta-vacuum-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A connection theory whose configuration space splits into topological sectors does not have a single vacuum. The classical vacua are labelled by an integer, the winding number, and the true vacuum of the quantum theory is a superposition of them,

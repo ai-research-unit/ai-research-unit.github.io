@@ -1,5 +1,8 @@
 # __The Photon as the Unbroken Mixture: One Null Direction, Three Parents__
 
+----> <a href="../articles_physics_simplified/the-photon-as-the-unbroken-mixture_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The electromagnetism section of this category is a set of articles whose equations are exact and whose field is one field. The Primordial Model adds a group with three neutral connections instead of two. What does that addition change in the section, given that Maxwell's equations are not touched?

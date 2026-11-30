@@ -1,5 +1,8 @@
 # __Mass in Motion: The Region of Both Invariants__
 
+----> <a href="../articles_physics_simplified/the-region-of-mass-in-motion_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the second of the five parts of the tenth section: the open stratum on which both predicates hold.

@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Schrödinger Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-schrodinger-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The transform has a phase, and the polar chart has a name for every factor of it. The kernel of the transform is $e^{-i\theta_{\mathrm{pwp}}}$ with $\theta_{\mathrm{pwp}}=\omega t'-2\pi\vec\nu_\Phi\cdot\vec r$, so the kernel is a central unit times a sign. In the complete polar decomposition of *The Schrödinger Equation in Biquaternionic Polar Variables* that kernel is the most degenerate element there is: scale one, no boost, rotor equal to a sign. **The transform is the operation that reads a field's phase and leaves everything else in place**, and the chart shows why.

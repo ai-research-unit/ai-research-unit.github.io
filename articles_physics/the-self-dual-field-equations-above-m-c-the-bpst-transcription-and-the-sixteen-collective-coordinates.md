@@ -1,5 +1,8 @@
 # __The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates__
 
+----> <a href="../articles_physics_simplified/the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The strong-field action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) has a bound saturated by (anti-)self-dual fields. **What is the equation, what is its solution in the fifteen, and where does the transcription stop being a derivation?**

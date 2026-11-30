@@ -1,5 +1,8 @@
 # __The AXF Matrices: Axis-Free, Integer Entries__
 
+----> <a href="../articles_physics_simplified/the-axf-matrices-axis-free-integer-entries_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This entry reads the AXF matrices of the biquaternion algebra.** The label $\mathrm{axf}$ is short for *axis-free*: it names the family built in the coefficient basis, whose four vectors are the four units themselves, and it names the one thing the display does not do, which is to choose a direction. The label is a name in lowercase roman letters and not an exponent.

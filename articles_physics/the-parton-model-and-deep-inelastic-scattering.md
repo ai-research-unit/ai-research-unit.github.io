@@ -1,5 +1,8 @@
 # __The Parton Model and Deep Inelastic Scattering__
 
+----> <a href="../articles_physics_simplified/the-parton-model-and-deep-inelastic-scattering_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The standing of this article. Everything quantitative below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result.

@@ -1,5 +1,8 @@
 # __The Klein–Gordon Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the biquaternionic Klein–Gordon equation in the polar variables of the $N$-regular element. On the central class the word collapses to a scale, an angle and a sign, and the equation separates into two exact real equations: a relativistic continuity equation for $\rho_{\mathrm{num}}=\varrho^{2}$ and a relativistic quantum Hamilton–Jacobi equation with quantum potential $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$. The pair is the relativistic Madelung fluid, exact and not an approximation, away from the nodal set. The reading is explicit: the density is $\rho_{\mathrm{num}}=\varrho^{2}$, the four-velocity is the phase gradient over the mass, $\tilde V_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, the flow is irrotational off the nodes, and the quantum potential is the logarithmic curvature of that density, so it depends on the density and not on the phase. That fluid is Takabayasi's spin-$0$ quantum fluid, and it is the relativistic analogue of Madelung's pair. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode.

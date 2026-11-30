@@ -1,5 +1,8 @@
 # __The Wigner Rotation in a Single State and in a Traced Pair__
 
+----> <a href="../articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The polar split of a frame change writes it as $\tilde U=\tilde L\tilde R$ with $\tilde L$ Hermitian and $\tilde R$ unitary. The companion establishes that $\tilde R$ is the Wigner rotation, that it is an isometry of the Bures angle while $\tilde L$ is not, and that $\tilde R$ is the part of a frame change the Bures geometry cannot see. This article takes the next step and asks what $\tilde R$ is *about*. The answer is short and it closes a door: **no single state registers $\tilde R$, and only a comparison does.**

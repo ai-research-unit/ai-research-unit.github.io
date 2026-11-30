@@ -1,5 +1,8 @@
 # __The Four Kinds of Frame Transformation__
 
+----> <a href="../articles_physics_simplified/the-four-kinds-of-frame-transformation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Frames can be rotated, boosted, sheared, or screwed. The four words name the four conjugacy classes of the Lorentz group, and the classifier is one number: the trace. In this algebra the trace is $\operatorname{tr}\mathsf{M}_2(\tilde U)=2Q_t$, so the classifier is the complex number $Q_t$, and the four classes are the four ways $Q_t$ can sit relative to the real line and the interval $[-1,1]$.

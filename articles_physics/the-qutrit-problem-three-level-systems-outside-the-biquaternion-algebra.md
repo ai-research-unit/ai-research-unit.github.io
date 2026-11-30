@@ -1,5 +1,8 @@
 # __The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra__
 
+----> <a href="../articles_physics_simplified/the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra is the algebra of a two-state system. Its defining module is two-dimensional, its observables are the Hermitian elements of $\mathbb{B}$, its states are the positive elements of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (trace one in the $2\times2$ image), and its state space is the Bloch ball, the state slice of the future light cone of the biquaternion norm. Every one of these statements rests on the same number: the module has two levels.

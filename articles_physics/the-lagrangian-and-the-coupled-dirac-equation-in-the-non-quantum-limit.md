@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Dirac Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-dirac-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 The limit in one sentence. The parent prints two actions — one for the operator setting, with gradient terms, and one boxed for the constant setting, without — and the difference is exactly the quantum potential's terms in the spin-half-fluid form, so the boxed action *is* the non-quantum action.
 

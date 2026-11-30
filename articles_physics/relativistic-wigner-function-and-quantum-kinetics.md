@@ -1,5 +1,8 @@
 # __The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping__
 
+----> <a href="../articles_physics_simplified/relativistic-wigner-function-and-quantum-kinetics_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The kinetic equation of this article is the $\frac{h}{2\pi}$-expansion of the Wigner element of the preceding one, and its content is two terms: a classical drift and a correction at order $\frac{h^{2}}{4\pi^{2}}$. Nothing else is derived. The drift moves the phase-space density along the flow's worldlines; the correction, a third derivative in momentum weighted by the third derivative of the potential, is the first place the expansion differs from the classical transport equation.

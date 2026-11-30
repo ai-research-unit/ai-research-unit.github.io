@@ -1,5 +1,8 @@
 # __Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source__
 
+----> <a href="../articles_physics_simplified/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article states what the biquaternion framework carries of cosmology, and where the carrying stops. The positive half is exact and constructive: the frame route carries the FLRW line element for all three signs of spatial curvature, with an arbitrary scale factor and an arbitrary lapse, and the frame is written out explicitly in [FLRW in the Frame Route](flrw-in-the-frame-route.html). The negative half is equally exact: the framework's invariants are rank-two and its natural packaging of a rank-two tensor collapses to a trace, so the source the Friedmann equations need cannot be formed. **No scale factor, no Hubble rate, and no equation of state is derived here; none exists in the framework.** Each claim below is marked as one or the other, so that a carried standard metric is never mistaken for a framework result.

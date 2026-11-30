@@ -1,5 +1,8 @@
 # __The Four Field Strengths: One Kinetic Piece per Gauge Field__
 
+----> <a href="../articles_physics_simplified/the-four-field-strengths-one-kinetic-piece-per-gauge-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The first four pieces of the list are the squared curvatures of the four gauge fields, $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$, $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$, $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}Z_{\mu\nu}$ and $-\tfrac12\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{+,\mu\nu}W_{-,\mu\nu}$. One piece per field, no cross terms, and three of the four are not linear in the fields.

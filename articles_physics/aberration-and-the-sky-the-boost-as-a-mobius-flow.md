@@ -1,5 +1,8 @@
 # __Aberration and the Sky: The Boost as a Möbius Flow__
 
+----> <a href="../articles_physics_simplified/aberration-and-the-sky-the-boost-as-a-mobius-flow_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The sky is the sphere of light directions. A boost does not deform it: it moves every direction by a Möbius map, and the map's fixed points are the two points on the boost axis. The angle between two stars is not preserved, but the *conformal* structure is: the boost rescales the round metric by a factor that depends on the direction, so shapes are distorted and angles between directions at the same point are preserved.

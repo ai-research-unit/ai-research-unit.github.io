@@ -1,5 +1,8 @@
 # __The Schwinger–Keldysh Formalism in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-schwinger-keldysh-formalism-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Schwinger–Keldysh formalism** — the closed-time-path or *in-in* formalism — is the real-time functional-integral method for a quantum field in an arbitrary state, thermal or not. Its device is a contour in complex time that runs forward and then backward, so that every field is doubled into a **plus** branch and a **minus** branch, and the correlation functions become a $2\times2$ matrix indexed by the branch. A rotation in branch space (the **Keldysh rotation**) brings the matrix to a form in which its entries are the retarded, advanced, and Keldysh Green's functions, and the last of these carries the state's statistical information. It is the standard language of non-equilibrium field theory, and at equilibrium it is equivalent to the Matsubara formalism.

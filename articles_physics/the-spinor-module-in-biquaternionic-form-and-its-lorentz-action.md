@@ -1,5 +1,8 @@
 # __The Spinor Module in Biquaternionic Form and Its Lorentz Action__
 
+----> <a href="../articles_physics_simplified/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is simple, and it has one simple module. The Lorentz group acts on that module by multiplication on one side. Those two facts are the subject of this article.

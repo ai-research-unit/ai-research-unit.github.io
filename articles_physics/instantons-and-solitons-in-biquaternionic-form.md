@@ -1,5 +1,8 @@
 # __Instantons and Solitons in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/instantons-and-solitons-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article is the strong sector's account of the general theory of topological charge.** It states the density and its primitivity, the self-duality condition and the Bogomolny bound, and it then does the part that no sector-free statement can do: it sets the objects in the framework's compact factor, exhibits the solution, and answers what the framework's own invariants supply for them and what they do not. The general statements are proved here rather than cited elsewhere, so the article can be read on its own; the sector's content is the non-perturbative configurations of the strong connection theory.

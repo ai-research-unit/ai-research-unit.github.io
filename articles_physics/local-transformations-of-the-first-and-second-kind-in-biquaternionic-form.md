@@ -1,5 +1,8 @@
 # __Local Transformations of the First and Second Kind in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/local-transformations-of-the-first-and-second-kind-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 M. Tanişli's *Gauge transformation and electromagnetism with biquaternions* (*Europhysics Letters* **74** (2006) 569–573) writes the source-free Maxwell equations as the single biquaternion equation $\vec\nabla_\Phi F=0$, gives them a first-order Lagrangian density $\mathrm{Lag}=F^*\cdot\nabla F$, and derives the local energy conservation law from what the paper calls a **biquaternionic local transformation of the first kind**, $F\to((1+\alpha)e_t F)$, with $\alpha$ an infinitesimal function of $x$ and $r'_t$. The stated result is the Poynting theorem; the stated purpose is to obtain it without translation invariance, and the paper suggests the same procedure for the momentum and the angular momentum.

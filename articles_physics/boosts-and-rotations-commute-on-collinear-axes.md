@@ -1,5 +1,8 @@
 # __Boosts and Rotations Commute on Collinear Axes: The Normal Transformations__
 
+----> <a href="../articles_physics_simplified/boosts-and-rotations-commute-on-collinear-axes_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A boost and a rotation commute exactly when their axes are parallel, or when one of the two is the identity. The proof is one line of quaternion algebra, and it gives the exact criterion

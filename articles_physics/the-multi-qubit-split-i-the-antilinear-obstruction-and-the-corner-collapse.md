@@ -1,5 +1,8 @@
 # __The Multi-Qubit Split, I: The Antilinear Obstruction and the Corner Collapse__
 
+----> <a href="../articles_physics_simplified/the-multi-qubit-split-i-the-antilinear-obstruction-and-the-corner-collapse_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Two results are proved here, and they are the two halves of one statement. The first is negative: the material/informational split of one factor does not pass to the tensor product of two factors, so there is no per-subsystem sector label. The second is positive and surprising: the four corners that the label would have separated do not scatter. They collapse, two onto one, and what remains of the four is a single global distinction.

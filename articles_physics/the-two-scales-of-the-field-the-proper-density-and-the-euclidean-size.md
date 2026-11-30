@@ -1,5 +1,8 @@
 # __The Two Scales of the Field: The Proper Density and the Euclidean Size__
 
+----> <a href="../articles_physics_simplified/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The fluid reading calls one number the density and never asks what the field's size is. The polar word writes $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, and every article of the reading reads the scale $\varrho$ as the density, $\rho_{\mathrm{num}}=\varrho^{2}$. The element also has a second number, the Euclidean size $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, which the algebra supplies without a chart and which no article of the reading uses.

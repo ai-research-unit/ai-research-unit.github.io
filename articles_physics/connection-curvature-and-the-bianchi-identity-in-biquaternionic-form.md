@@ -1,5 +1,8 @@
 # __Connection Curvature and the Bianchi Identity in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/connection-curvature-and-the-bianchi-identity-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Covariant Derivative and Connection in Biquaternionic Form* recorded the identity $[D_{\imath}, D_{\jmath}] =i\kappa F_{\imath\jmath}$ in the abelian sector and closed by naming the biquaternion form of that identity as the subject of a planned companion. The companion *Non-Abelian Connections in Biquaternionic Form* let the connection take values in the vector part of the material sector, the real Lie algebra $\mathfrak{su}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, and recorded in a single section that the curvature is the commutator of covariant derivatives and that the Bianchi identity follows from the Jacobi identity. This article takes those two statements as its whole subject and develops them.

@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-klein-gordon-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The parent states the obstruction in one clause and moves on. *The Klein–Gordon Equation in Biquaternionic Form* writes, at its §*Second Order in Time and the Conjugate Pair*, that the scalar Klein–Gordon operator does not factor into first-order scalar operators in $\mathbb{B}$. The proof is given, in position space, by anticommutation: the cross terms cancel only for an element that anticommutes with all three spatial units, and such an element is zero. The sentence is then dropped, and the article turns to the conjugate pair. This article finishes it.

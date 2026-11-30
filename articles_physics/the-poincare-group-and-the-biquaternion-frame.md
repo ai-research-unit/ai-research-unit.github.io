@@ -1,5 +1,8 @@
 # __The Poincaré Group and the Biquaternion Frame__
 
+----> <a href="../articles_physics_simplified/the-poincare-group-and-the-biquaternion-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion description of a Lorentz transformation is a description of the **homogeneous** part of relativistic kinematics: it reorients a frame and changes its state of motion, but it holds the origin fixed. A change of inertial frame also shifts the origin, and the group that contains both operations is the **Poincaré group**, the ten-parameter group of transformations

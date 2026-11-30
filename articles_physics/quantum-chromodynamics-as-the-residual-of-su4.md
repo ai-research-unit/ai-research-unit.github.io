@@ -1,5 +1,8 @@
 # __Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated__
 
+----> <a href="../articles_physics_simplified/quantum-chromodynamics-as-the-residual-of-su4_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Quantum chromodynamics (QCD) is the Yang–Mills theory of the strong interaction: a connection theory with group $SU(3)$, quarks in the fundamental three-dimensional representation, gluons in the adjoint, a coupling that becomes weak at short distances, and a spectrum from which the non-singlet states are absent — confinement. This article's finding is that the framework reaches the general machinery of a Yang–Mills theory and stops before the strong group: no $SU(3)$, no triplet, and no confinement mechanism is available on the present construction.

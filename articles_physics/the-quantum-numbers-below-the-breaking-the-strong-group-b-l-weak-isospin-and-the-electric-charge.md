@@ -1,5 +1,8 @@
 # __The Quantum Numbers Below the Restructuring: The Strong Group, $B-L$, Weak Isospin and the Electric Charge__
 
+----> <a href="../articles_physics_simplified/the-quantum-numbers-below-the-breaking-the-strong-group-b-l-weak-isospin-and-the-electric-charge_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Which charges survive the chain exactly, which survive only above a scale, and by what criterion? Is there one rule that decides all of them?

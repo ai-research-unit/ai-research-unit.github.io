@@ -1,5 +1,8 @@
 # __The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components: $0.0570\lambda_1^{2}$__
 
+----> <a href="../articles_physics_simplified/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** What does one loop add to the potential of [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html), and does the correction leave the symmetric minimum standing?

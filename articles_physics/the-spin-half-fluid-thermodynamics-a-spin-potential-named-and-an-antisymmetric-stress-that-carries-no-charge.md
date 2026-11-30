@@ -1,5 +1,8 @@
 # __The Spin-Half Fluid's Thermodynamics: A Spin Potential Named and an Antisymmetric Stress That Carries No Charge__
 
+----> <a href="../articles_physics_simplified/the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The spin-half fluid](the-spin-half-energy-momentum-tensor.html) has an antisymmetric part in its stress and a spin tensor cut to three components at an event. **Does a spin density enter the thermodynamic identity, and what is the one potential the closure needs and the corpus nowhere has?**

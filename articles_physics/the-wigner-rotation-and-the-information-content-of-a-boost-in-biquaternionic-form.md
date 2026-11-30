@@ -1,5 +1,8 @@
 # __The Wigner Rotation and the Information Content of a Boost in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A boost is the elementary operation that changes the frame of a relativistic system, and in the biquaternion framework it is a single element of the algebra: a Hermitian unit-norm biquaternion. Its action on the material sector is a congruence and is completely transparent — a four-vector is carried to a four-vector by a linear map that preserves the biquaternion norm. Its action on the informational sector is not transparent, and it is not a pure rotation: the left action on the spinor is non-$*$-unitary, and the little-group part of it depends on the momentum. The residue of that momentum dependence is the **Wigner rotation**, and the purpose of this article is to reconstruct it from the algebra and to ask what information a boost carries.

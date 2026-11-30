@@ -1,5 +1,8 @@
 # __The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses__
 
+----> <a href="../articles_physics_simplified/the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the whole Lagrangian of the phase once: eleven rows, seven vertex types, fifteen constants, plus a fixing, its ghosts and a vacuum angle outside the count. The case read here — the primordial rung at full relativistic quantum status, with neither the non-relativistic nor the classical limit taken — needs one thing from that article: **which Lagrangian does it use, and what of the general expression survives into it?**

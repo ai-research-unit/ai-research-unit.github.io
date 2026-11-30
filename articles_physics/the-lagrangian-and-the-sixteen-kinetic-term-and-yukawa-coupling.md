@@ -1,5 +1,8 @@
 # __The Lagrangian and the Sixteen: The Kinetic Term and the Yukawa Coupling__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** What do the sixteen Weyl fields contribute to the $\mathrm{SU}(4)$ action, and what does the scalar couple to them through?

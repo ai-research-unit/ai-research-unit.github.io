@@ -1,5 +1,8 @@
 # __The Area Law of Entanglement Entropy in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-area-law-of-entanglement-entropy-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The area law** is the geometric statement that the entanglement entropy of a region of a local quantum system is controlled by the size of the region's boundary rather than by the region's volume. For the ground state of a gapped local Hamiltonian in $d$ spatial dimensions,

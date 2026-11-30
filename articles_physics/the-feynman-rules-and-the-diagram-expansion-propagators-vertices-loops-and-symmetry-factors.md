@@ -1,5 +1,8 @@
 # __The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude__
 
+----> <a href="../articles_physics_simplified/the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The four stages that come after the list are one article because they are one sentence: here is the integral, here is the one part of it that closes, here is the expansion of the rest, and here are the instructions for reading what the expansion produced. Stage $1$ defines the object that is computed, the generating functional $Z[J]$, of which every correlator is a derivative. Stage $2$ integrates its quadratic part exactly, and the inverse of that part is the propagator. Stage $3$ expands the polynomial part in the coupling: one monomial is one vertex, and Wick's theorem pairs the fields into lines. Stage $4$ reads the resulting graphs by four rules and turns a correlator into an $S$-matrix element by amputation and the mass shell.

@@ -1,5 +1,8 @@
 # __The Complete Action of a Model: The Integral of Any Density__
 
+----> <a href="../articles_physics_simplified/the-complete-action-of-a-model-the-integral-of-any-density_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The Lagrangian of a Model](the-lagrangian-of-a-model-four-declarations-fix-one-density.html) writes one real scalar density from a model's four declarations, and [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) says which pairing that density is written on. **What is added when the density is integrated over the four coordinates of the material four-position — and in what sense does the result carry the dimension of action, for any density and not for one model's?**

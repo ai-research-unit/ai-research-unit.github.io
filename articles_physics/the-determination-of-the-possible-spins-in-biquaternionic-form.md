@@ -1,5 +1,8 @@
 # __The Determination of the Possible Spins in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-determination-of-the-possible-spins-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The observed elementary particles carry spin $0$, $\tfrac12$ or $1$: the Higgs is a scalar, the quarks and leptons are spinors, and the photon, the $W_{\pm}$, the $Z$ and the gluons are vectors. No observed elementary particle carries another spin. This article asks what the biquaternion framework says about that list, and what it does not say.

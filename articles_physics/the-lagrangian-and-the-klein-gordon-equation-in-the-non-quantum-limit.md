@@ -1,5 +1,8 @@
 # __The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 The limit in one sentence. Write the parent's polar action for the central field, delete the scale's kinetic term — one Lorentz scalar — and the two variations of what is left are the mass shell and the transport equation.
 

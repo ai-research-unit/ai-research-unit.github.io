@@ -1,5 +1,8 @@
 # __The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply__
 
+----> <a href="../articles_physics_simplified/the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The $\mathrm{SU}(4)$ fluid equations](su4-fluid-equations-from-the-primordial-action.html) give four label densities, fifteen vorticities and a covariant continuity. **What closes that fluid into a substance, what is its equation of state, and where does its temperature come from?**

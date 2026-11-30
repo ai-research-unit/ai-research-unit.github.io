@@ -1,5 +1,8 @@
 # __The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$: One Lorentz Structure, Two Blocks and One Untouched Index__
 
+----> <a href="../articles_physics_simplified/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Row $2$ is $\bar\xi\,\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi$ for sixteen Weyl fields. **What interaction does it produce, how many group components does that interaction have, and what does it leave alone?**

@@ -1,5 +1,8 @@
 # __The Coupled Dirac Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-coupled-dirac-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **coupled Dirac equation** is the biquaternion Dirac equation with the gradient replaced by the covariant derivative of *The Minimal Coupling in Biquaternionic Form*. The connection is the potential biquaternion $\tilde A_{\Phi}$ of *Maxwell's Equations in the Biquaternionic Formulation*, its transformation law is

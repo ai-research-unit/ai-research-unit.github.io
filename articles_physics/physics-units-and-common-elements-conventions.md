@@ -1,5 +1,8 @@
 # __Physics Units and Common Elements Conventions__
 
+----> <a href="../articles_physics_simplified/physics-units-and-common-elements-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article collects two catalogues, and they answer two different questions. The first fixes the physical units: the seven base dimensions of the SI, the five of them the corpus writes, the two tables of quantities, and the two writings of the temporal slot. The second fixes the glyphs a reader meets in every article: the tilde-marked elements, with their role, their formula, their dimension, their space and their meaning.

@@ -1,5 +1,8 @@
 # __Wave–Particle Duality and the Count of Degrees of Freedom: The Symbol's Rank On and Off the Cone__
 
+----> <a href="../articles_physics_simplified/wave-particle-duality-and-the-count-of-degrees-of-freedom_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The number of polarisations a field has is one integer, and that integer is a rank. A massive vector field carries three polarisation states at each wave number and a massless one carries two. The count is usually made with a connection argument and a constraint. It can be made once, for both, by asking how many directions of the amplitude the symbol of the gradient carries into the algebra. That number is three off the light cone and two on it, and the direction that is lost on the cone is exactly one circular polarisation.

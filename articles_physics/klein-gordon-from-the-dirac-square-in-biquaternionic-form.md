@@ -1,5 +1,8 @@
 # __Klein–Gordon from the Dirac Square in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/klein-gordon-from-the-dirac-square-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternionic Dirac equation is first order. Its mass term is the central scalar $m$, and the equation is the pair

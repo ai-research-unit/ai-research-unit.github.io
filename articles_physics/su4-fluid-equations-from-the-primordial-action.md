@@ -1,5 +1,8 @@
 # __The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity__
 
+----> <a href="../articles_physics_simplified/su4-fluid-equations-from-the-primordial-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 > **Scope.** This article is a chart of the action **above VR**: the polar decomposition $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ is a reparametrisation of the sixteen real components and holds wherever $\Xi$ is defined, so the Euler equation, the covariant continuity and the vorticity identity below are statements of the primordial force and of nothing else. **Every place this article evaluates at $P_{0}=\operatorname{diag}(v,v,v,-3v)$ — the four densities, the six heavy vectors, the four pressures — is a below-VR illustration borrowed from *Biquaternion Universe Vacuum Restructuring (VR)*, where the condensate is taken and the pairs split.** Above VR the same chart reads $\rho_{k}=0$ on all four labels and the split is absent; the pattern is what survives, not the numbers.
 
 > **What this chart is, and is not.** This is a **fluid-like chart** of the $\mathrm{SU}(4)$ action — an exact algebraic re-charting — **not** a hydrodynamic limit and **not** a derivation of Euler's equation. Throughout, "Euler equation" is shorthand for the Yang–Mills equation and carries the scare quotes; the velocity is an *internal* frame derivative, so there is no material derivative $d/ds$ and the force slot is a momentum balance, not a force law. **A convention check (§*Appendix A*) and a symbolic Hessian check (§*Appendix B*) close the article.**

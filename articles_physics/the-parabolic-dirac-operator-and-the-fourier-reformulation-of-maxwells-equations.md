@@ -1,5 +1,8 @@
 # __The Parabolic Dirac Operator and the Fourier Reformulation of Maxwell's Equations__
 
+----> <a href="../articles_physics_simplified/the-parabolic-dirac-operator-and-the-fourier-reformulation-of-maxwells-equations_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The series already carries two routes into Maxwell's equations quaternionically: *Maxwell's Equations in the Biquaternionic Formulation* reduces the full time-dependent system to the single equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$, and *The Time-Harmonic Maxwell Operator and the Quaternionic Cauchy Integral* diagonalises the stationary system of a lossy isotropic medium into two conjugate Cauchy–Riemann equations. Both are algebraic or elliptic. The third route recorded here is different in kind: it factors the **wave operator itself** into two first-order operators and inverts them **by Fourier analysis**, and it is the object of the source paper of this article.

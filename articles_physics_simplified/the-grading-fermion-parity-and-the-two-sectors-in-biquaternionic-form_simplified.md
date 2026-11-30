@@ -1,68 +1,71 @@
 # __The Grading, Fermion Parity and the Two Sectors in Biquaternionic Form (simplified)__
 
-**Claim.** **The biquaternion algebra is the even part of the ambient Minkowski Clifford algebra, $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$, and that ambient algebra is $\mathbb{Z}/2$-graded — the even slot is the bosonic sector and is the algebra itself, the odd slot is the fermionic sector carrying the Dirac generators and the anticommuting modes — so fermion parity is a scalar sign on the parameter, never a factor of the operator, and is invisible on $\mathbb{B}$ because every element of it is even.**
+----> <a href="../articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The biquaternion algebra is the even part of the ambient Minkowski Clifford algebra, $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$, and that ambient algebra is $\mathbb{Z}/2$-graded — the even slot is the bosonic sector and is the algebra itself, the odd slot is the fermionic sector carrying the Dirac generators and the anticommuting modes — so fermion parity is a scalar sign on the parameter, never a factor of the operator, and is invisible on $\mathbb{B}$ because every element of it is even.
 
 ## The Load-Bearing Ideas
 
 ### 1. The grading is the parity table, and $\mathbb{B}$ is its even slot
 
-**$\mathrm{Cl}_{1,3}=\mathrm{Cl}^{0}\oplus\mathrm{Cl}^{1}$ with $\mathrm{Cl}^{i}\mathrm{Cl}^{j}\subseteq\mathrm{Cl}^{i+j}$; the even part $\mathrm{Cl}^{0}$ is $\mathbb{B}$ and the odd part is the slot containing the generators, so every element the series computes with is even.** **The multiplication table read physically is the parity table — even·even = even, even·odd = odd, odd·even = odd, odd·odd = even, the parity of a product being the sum of the parities — and the single sentence holding it: a product of an odd number of fermionic objects is fermionic, a product of an even number is bosonic.** **The generator of a coordinate $x_{\imath}$ is odd; a product of two generators is even because it acts by a bivector with one factor $i^{2}=-1$ in front; the volume element, the product of the four, is even; and one generator squared is $\pm e_{t}$, a scalar.** **So the identification $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$ is not merely "$\mathbb{B}$ is a subalgebra" but says *which* slot it is — which is why the parity sign is invisible in the whole physics series.**
+$\mathrm{Cl}_{1,3}=\mathrm{Cl}^{0}\oplus\mathrm{Cl}^{1}$ with $\mathrm{Cl}^{i}\mathrm{Cl}^{j}\subseteq\mathrm{Cl}^{i+j}$; the even part $\mathrm{Cl}^{0}$ is $\mathbb{B}$ and the odd part is the slot containing the generators, so every element the series computes with is even. The multiplication table read physically is the parity table — even·even = even, even·odd = odd, odd·even = odd, odd·odd = even, the parity of a product being the sum of the parities — and the single sentence holding it: a product of an odd number of fermionic objects is fermionic, a product of an even number is bosonic. The generator of a coordinate $x_{\imath}$ is odd; a product of two generators is even because it acts by a bivector with one factor $i^{2}=-1$ in front; the volume element, the product of the four, is even; and one generator squared is $\pm e_{t}$, a scalar. So the identification $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$ is not merely "$\mathbb{B}$ is a subalgebra" but says *which* slot it is — which is why the parity sign is invisible in the whole physics series.
 
 ### 2. The operator is the Hermitian pair, and the sign sits on the parameter
 
-**The operator is $\mathrm{Sd}_{x}(y)=x\,y\,x^{*}$ — the Hermitian adjoint on the right and no second factor — and the parity enters as the sign character $\varepsilon_{x}=(-1)^{\lvert x\rvert}$ of a homogeneous element, a scalar, not a factor of the operator.** **The grade involution acts on the element, $\alpha(x)=\varepsilon_{x}x$; multiplying a parameter by $\varepsilon_{x}$ multiplies the two-sided operator by the same scalar, and on the algebra $\varepsilon_{x}=+1$ identically, so the parity is a property of the parameter that the operator may report as a sign and not a second operator.** **Two consequences are used throughout: every computation of the series is a computation with the unsigned two-sided operator, and the signed operators of the maths corpus, which are maps on the full $\mathrm{Cl}_{1,3}$, reduce on the even slot to $\mathrm{Sd}_{x}$.** **The composition is exact with no correction factor,**
+The operator is $\mathrm{Sd}_{x}(y)=x\,y\,x^{*}$ — the Hermitian adjoint on the right and no second factor — and the parity enters as the sign character $\varepsilon_{x}=(-1)^{\lvert x\rvert}$ of a homogeneous element, a scalar, not a factor of the operator. The grade involution acts on the element, $\alpha(x)=\varepsilon_{x}x$; multiplying a parameter by $\varepsilon_{x}$ multiplies the two-sided operator by the same scalar, and on the algebra $\varepsilon_{x}=+1$ identically, so the parity is a property of the parameter that the operator may report as a sign and not a second operator. Two consequences are used throughout: every computation of the series is a computation with the unsigned two-sided operator, and the signed operators of the maths corpus, which are maps on the full $\mathrm{Cl}_{1,3}$, reduce on the even slot to $\mathrm{Sd}_{x}$. The composition is exact with no correction factor,
 
 $$
 \mathrm{Sd}_{x}\circ\mathrm{Sd}_{z}=\mathrm{Sd}_{xz},
 $$
 
-**since $\mathrm{Sd}_{xz}(y)=xz\,y\,z^{*}x^{*}$ and the dagger is an anti-automorphism — so two odd steps compose to an even one, the parity of the parameter being the sum of the parities while the operator carries none.** **And the generators each carry one factor $i$ — $Q\mapsto ie_{t}Q\vec e_{x}$, $Q\mapsto i\vec e_{x}Q\vec e_{y}$, $Q\mapsto i\vec e_{y}Q\vec e_{y}$, $Q\mapsto i\vec e_{z}Q\vec e_{y}$ for $t,x,y,z$ — so a product of two carries $i^{2}=-1$ and of four carries $i^{4}=+1$.**
+since $\mathrm{Sd}_{xz}(y)=xz\,y\,z^{*}x^{*}$ and the dagger is an anti-automorphism — so two odd steps compose to an even one, the parity of the parameter being the sum of the parities while the operator carries none. And the generators each carry one factor $i$ — $Q\mapsto ie_{t}Q\vec e_{x}$, $Q\mapsto i\vec e_{x}Q\vec e_{y}$, $Q\mapsto i\vec e_{y}Q\vec e_{y}$, $Q\mapsto i\vec e_{z}Q\vec e_{y}$ for $t,x,y,z$ — so a product of two carries $i^{2}=-1$ and of four carries $i^{4}=+1$.
 
 ### 3. The dagger is even, and the two sectors are *not* the grading
 
-**The dagger is $\mathbb{C}$-antilinear, involutive and an anti-automorphism, and it preserves the degree modulo two, $(\mathrm{Cl}^{k})^{*}\subseteq\mathrm{Cl}^{k}$, so $\lvert x^{*}\rvert=\lvert x\rvert$: coefficient conjugation acts on coefficients and not on degree, and quaternion conjugation reverses the order of factors, so a product of $k$ generators stays a product of $k$.** **Its fixed and anti-fixed loci are the two remarkable subspaces — the informational $\mathbb{B}_{\Psi}$ and the material $\mathbb{B}_{\Phi}$ — with $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$, and this eigen-decomposition is *not* an algebra grading: $(i\vec e_{x})(i\vec e_{y})=-\vec e_{z}$ is anti-Hermitian, so the product of two Hermitian elements need not be Hermitian, and the splitting grades only the symmetrized product.** **Two derived facts matter: for every invertible $x$,**
+The dagger is $\mathbb{C}$-antilinear, involutive and an anti-automorphism, and it preserves the degree modulo two, $(\mathrm{Cl}^{k})^{*}\subseteq\mathrm{Cl}^{k}$, so $\lvert x^{*}\rvert=\lvert x\rvert$: coefficient conjugation acts on coefficients and not on degree, and quaternion conjugation reverses the order of factors, so a product of $k$ generators stays a product of $k$. Its fixed and anti-fixed loci are the two remarkable subspaces — the informational $\mathbb{B}_{\Psi}$ and the material $\mathbb{B}_{\Phi}$ — with $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$, and this eigen-decomposition is *not* an algebra grading: $(i\vec e_{x})(i\vec e_{y})=-\vec e_{z}$ is anti-Hermitian, so the product of two Hermitian elements need not be Hermitian, and the splitting grades only the symmetrized product. Two derived facts matter: for every invertible $x$,
 
 $$
 x^{*}=\sigma(\langle x\rangle_{\natural})\,\sigma(x)^{-1}
 $$
 
-**(with $\langle x\rangle_{\natural}$ the quaternionic norm and $\sigma$ the coefficient conjugation), so the dagger equals the inverse exactly when $\sigma(x)=\sigma(\langle x\rangle_{\natural})x$ — in particular on the unit real quaternions $\mathrm{SU}(2)$, which is why the two maps agree there and differ elsewhere by a scalar; and the Hermitian pair scales the norm by the modulus squared,**
+(with $\langle x\rangle_{\natural}$ the quaternionic norm and $\sigma$ the coefficient conjugation), so the dagger equals the inverse exactly when $\sigma(x)=\sigma(\langle x\rangle_{\natural})x$ — in particular on the unit real quaternions $\mathrm{SU}(2)$, which is why the two maps agree there and differ elsewhere by a scalar; and the Hermitian pair scales the norm by the modulus squared,
 
 $$
 \langle x\,y\,x^{*}\rangle_{\natural}=\lvert\langle x\rangle_{\natural}\rvert^{2}\,\langle y\rangle_{\natural},
 $$
 
-**preserving it exactly on the norm-one slice, whereas the inner conjugation $xyx^{-1}$ preserves it exactly and the two maps differ by right multiplication by $xx^{*}$, coinciding precisely on the $*$-unitary slice $x^{*}x=e_{t}$.**
+preserving it exactly on the norm-one slice, whereas the inner conjugation $xyx^{-1}$ preserves it exactly and the two maps differ by right multiplication by $xx^{*}$, coinciding precisely on the $*$-unitary slice $x^{*}x=e_{t}$.
 
 ### 4. The parity sign is conjugation by the pseudoscalar
 
-**The volume element $\Omega$ (the product of the four generators) acts on the algebra as right multiplication by $-\vec e_{z}$, $Q\mapsto-Q\vec e_{z}$; $\Omega^{2}=-1$; $\Omega$ commutes with the even slot and anticommutes with every generator; and for homogeneous $x$**
+The volume element $\Omega$ (the product of the four generators) acts on the algebra as right multiplication by $-\vec e_{z}$, $Q\mapsto-Q\vec e_{z}$; $\Omega^{2}=-1$; $\Omega$ commutes with the even slot and anticommutes with every generator; and for homogeneous $x$
 
 $$
 \Omega\,x\,\Omega^{-1}=(-1)^{\lvert x\rvert}x=\alpha(x).
 $$
 
-**The proof's content is arithmetic: the four factors carry $i^{4}=+1$; on the left $e_{t}\vec e_{x}\vec e_{y}\vec e_{z}=-e_{t}$ because $\vec e_{x}\vec e_{y}=\vec e_{z}$ and $\vec e_{z}^{2}=-e_{t}$; on the right the multipliers compose in reverse, giving $\vec e_{z}$; moving one generator past the four factors costs $(-1)^{3}=-1$, so $\Omega$ anticommutes with each generator; and $\Omega^{-1}=-\Omega$.** **Under the dictionary $i\mapsto-\Omega$ the same statement reads that the grade involution is conjugation by $-\Omega$, the image of the central scalar imaginary.** **The sign is a scalar and not a factor of the operator, and it is a property of the parameter — which is why no observable of the framework distinguishes the unsigned operator from the signed variant, the two being the same map up to the scalar $\varepsilon_{x}$.**
+The proof's content is arithmetic: the four factors carry $i^{4}=+1$; on the left $e_{t}\vec e_{x}\vec e_{y}\vec e_{z}=-e_{t}$ because $\vec e_{x}\vec e_{y}=\vec e_{z}$ and $\vec e_{z}^{2}=-e_{t}$; on the right the multipliers compose in reverse, giving $\vec e_{z}$; moving one generator past the four factors costs $(-1)^{3}=-1$, so $\Omega$ anticommutes with each generator; and $\Omega^{-1}=-\Omega$. Under the dictionary $i\mapsto-\Omega$ the same statement reads that the grade involution is conjugation by $-\Omega$, the image of the central scalar imaginary. The sign is a scalar and not a factor of the operator, and it is a property of the parameter — which is why no observable of the framework distinguishes the unsigned operator from the signed variant, the two being the same map up to the scalar $\varepsilon_{x}$.
 
 ### 5. The odd slot is a coset, not a second algebra
 
-**$\mathrm{Cl}^{1}\mathrm{Cl}^{1}\subseteq\mathbb{B}$, so the odd slot is not a subalgebra but a single coset of the even slot: fixing an odd unit $u$, every odd element is $us$ with $s$ even, and the odd slot is the copy $u\mathbb{B}$.** **It is a module over the algebra with the scalar-valued Hermitian form $\langle s,t\rangle=\mathrm{Sc}(s^{*}t)$, for which**
+$\mathrm{Cl}^{1}\mathrm{Cl}^{1}\subseteq\mathbb{B}$, so the odd slot is not a subalgebra but a single coset of the even slot: fixing an odd unit $u$, every odd element is $us$ with $s$ even, and the odd slot is the copy $u\mathbb{B}$. It is a module over the algebra with the scalar-valued Hermitian form $\langle s,t\rangle=\mathrm{Sc}(s^{*}t)$, for which
 
 $$
 \langle su,tu\rangle=-q(u)\,\langle s,t\rangle,\qquad \langle s,tu\rangle=0
 $$
 
-**with $q$ the ambient quadratic form — the form on the fermionic sector is the algebra's form up to the scalar $-q(u)$, and the two slots are orthogonal, as the dagger's parity preservation requires.** **One warning: the elementwise identity $(su)^{*}(tu)=-q(u)s^{*}t$ is false in general, because a generator need not commute with an even element and the contraction terms spoil it — the odd slot carries a Hermitian form, not a copy of the algebra's product.** **And the two slots are not two independent subalgebras: two independent copies would have no rule for the product of two odd elements, and the rule odd·odd = even is exactly what would be lost, with the reflection and the parity along with it.**
+with $q$ the ambient quadratic form — the form on the fermionic sector is the algebra's form up to the scalar $-q(u)$, and the two slots are orthogonal, as the dagger's parity preservation requires. One warning: the elementwise identity $(su)^{*}(tu)=-q(u)s^{*}t$ is false in general, because a generator need not commute with an even element and the contraction terms spoil it — the odd slot carries a Hermitian form, not a copy of the algebra's product. And the two slots are not two independent subalgebras: two independent copies would have no rule for the product of two odd elements, and the rule odd·odd = even is exactly what would be lost, with the reflection and the parity along with it.
 
 ### 6. The reflection, and the two signs that must not be conflated
 
-**On the odd slot the dagger is minus the generator, $a^{*}=-a$ for a real vector $a$, which is where the odd slot parts company with the reversion: the corpus's $\mathrm{rev}={}^{*}\circ\sigma$ holds on the even slot and picks up the grade sign on the odd one, $\alpha\circ\mathrm{rev}={}^{*}\circ\sigma$.** **Hence, for a real vector $a$ and the reflection $\rho_{a}(v)=v-2b(a,v)a/q(a)$ (with $b$ the polar form of $q$),**
+On the odd slot the dagger is minus the generator, $a^{*}=-a$ for a real vector $a$, which is where the odd slot parts company with the reversion: the corpus's $\mathrm{rev}={}^{*}\circ\sigma$ holds on the even slot and picks up the grade sign on the odd one, $\alpha\circ\mathrm{rev}={}^{*}\circ\sigma$. Hence, for a real vector $a$ and the reflection $\rho_{a}(v)=v-2b(a,v)a/q(a)$ (with $b$ the polar form of $q$),
 
 $$
 \mathrm{Sd}_{a}(v)=q(a)\,\rho_{a}(v),
 $$
 
-**the computation being $a\,v\,(-a)=-2b(a,v)a+a^{2}v$ with $a^{2}=q(a)$: on the timelike generator $q=+1$ and the two-sided operator *is* the reflection, on each spatial generator $q=-1$ and it is *minus* the reflection.** **The sign is the mark of the vector, $q(a)=\pm1$, sitting in front of the reflection and not a parity factor of the operator; and on the algebra's own Euclidean structure (the three Hermitian units $i\vec e_{\imath}$, each squaring to $+e_{t}$) the same formula gives minus the reflection — the two signs, the parity sign $\varepsilon_{x}$ of the parameter and the sign $q(a)$ of the vector, are the two a reader must not conflate, and this is where they part.**
+the computation being $a\,v\,(-a)=-2b(a,v)a+a^{2}v$ with $a^{2}=q(a)$: on the timelike generator $q=+1$ and the two-sided operator *is* the reflection, on each spatial generator $q=-1$ and it is *minus* the reflection. The sign is the mark of the vector, $q(a)=\pm1$, sitting in front of the reflection and not a parity factor of the operator; and on the algebra's own Euclidean structure (the three Hermitian units $i\vec e_{\imath}$, each squaring to $+e_{t}$) the same formula gives minus the reflection — the two signs, the parity sign $\varepsilon_{x}$ of the parameter and the sign $q(a)$ of the vector, are the two a reader must not conflate, and this is where they part.
 
 ### 7. Five $\mathbb{Z}/2$'s, and what the grading does not supply
 
@@ -70,19 +73,19 @@ $$
 |---|---|---|
 | parity (this article) | $\mathrm{Cl}_{1,3}=\mathrm{Cl}^{0}\oplus\mathrm{Cl}^{1}$, bosonic/fermionic | yes, of the ambient algebra only |
 | chirality (left/right) | the side of the operator; the element carries $\tilde Q_{L}$ or $\tilde Q_{R}$ | no; a side is not a grading |
-| sector splitting $\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ | the Hermitian dagger, informational/material | **no**; it grades the symmetrized product only |
+| sector splitting $\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ | the Hermitian dagger, informational/material | no; it grades the symmetrized product only |
 | frame grading $\beta$ | large/small components, Foldy–Wouthuysen | no; a frame-dependent split |
 | number grading $N$ | the Fock space by total particle number | a grading of the state space |
 
-**Chirality is a label with two values — a $\mathbb{Z}/2$ of the module and not a split of the algebra, since a product carries the letter of its right factor and left multiplication keeps the letter — and the element that reads the label is the action $Q\mapsto-iQ\vec e_{z}$.** **What the grading does not supply is the parity of a many-mode field: it is a product over the modes, $\Gamma(-I)=(-1)^{N_{\mathrm{fop}}}=\prod_{\text{modes}}(i\vec e_{z})_{(\text{mode})}$, and that product is not an element of $\mathbb{B}$ — the field's parity is external to the algebra.** **For one mode $(-1)^{F}=i\vec e_{z}$ is an element of the algebra and is even, as the grading requires of a parity operator: the operator measuring fermion parity is itself bosonic — and in the Hermitian reading it is Hermitian, $(-1)^{F}\in\mathbb{B}_{\Psi}$, the parity operator of one mode lying in the informational sector.**
+Chirality is a label with two values — a $\mathbb{Z}/2$ of the module and not a split of the algebra, since a product carries the letter of its right factor and left multiplication keeps the letter — and the element that reads the label is the action $Q\mapsto-iQ\vec e_{z}$. What the grading does not supply is the parity of a many-mode field: it is a product over the modes, $\Gamma(-I)=(-1)^{N_{\mathrm{fop}}}=\prod_{\text{modes}}(i\vec e_{z})_{(\text{mode})}$, and that product is not an element of $\mathbb{B}$ — the field's parity is external to the algebra. For one mode $(-1)^{F}=i\vec e_{z}$ is an element of the algebra and is even, as the grading requires of a parity operator: the operator measuring fermion parity is itself bosonic — and in the Hermitian reading it is Hermitian, $(-1)^{F}\in\mathbb{B}_{\Psi}$, the parity operator of one mode lying in the informational sector.
 
 ## What the Article Does Not Claim
 
-- **It does not claim the sector splitting is a grading**, nor that the parity multiplies a two-sided operator.
-- **It does not claim the dagger is the inverse**: the two coincide only where $\sigma(x)=\sigma(\langle x\rangle_{\natural})x$, in particular on the unit real quaternions.
-- **It does not claim the elementwise identity $(su)^{*}(tu)=-q(u)s^{*}t$**, which is false in general.
-- **It does not claim the odd slot is a second algebra**: it is a single coset $u\mathbb{B}$ with a Hermitian form.
-- **It does not claim the framework can see a parity difference on the even sector**; and it does not claim the many-mode parity is an algebra element.
+- It does not claim the sector splitting is a grading, nor that the parity multiplies a two-sided operator.
+- It does not claim the dagger is the inverse: the two coincide only where $\sigma(x)=\sigma(\langle x\rangle_{\natural})x$, in particular on the unit real quaternions.
+- It does not claim the elementwise identity $(su)^{*}(tu)=-q(u)s^{*}t$, which is false in general.
+- It does not claim the odd slot is a second algebra: it is a single coset $u\mathbb{B}$ with a Hermitian form.
+- It does not claim the framework can see a parity difference on the even sector; and it does not claim the many-mode parity is an algebra element.
 
 ## Five-Sentence Summary
 

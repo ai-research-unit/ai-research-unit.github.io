@@ -1,4 +1,7 @@
 # __The Lagrangian and the Pauli Equation__
+
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-pauli-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 ## Introduction
 The question. The Dirac action is the corpus's relativistic spin-$\tfrac12$ article. The Schrödinger action is its non-relativistic one. Between them sits the Pauli action, the non-relativistic theory of a spin-$\tfrac12$ particle with a magnetic moment, and the parent — *The Non-Relativistic Limit and the Pauli Equation* — states the equation. This article derives the action from the Dirac one and states what the derivation fixes.
 

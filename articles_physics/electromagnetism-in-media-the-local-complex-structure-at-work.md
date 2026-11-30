@@ -1,5 +1,8 @@
 # __Electromagnetism in Media: The Local Complex Structure at Work__
 
+----> <a href="../articles_physics_simplified/electromagnetism-in-media-the-local-complex-structure-at-work_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Maxwell's equations in a material medium are usually introduced as a small modification of the vacuum equations: replace $\epsilon_0$ and $\mu_0$ by the permittivity $\epsilon$ and the permeability $\mu$ of the medium, and read off the consequences. In the biquaternionic formulation the emphasis is reversed. The medium is the general case and the vacuum is its limit, because the complex structure of the algebra is **local**. The material subspace $\mathbb{B}_{\Phi}$ is coordinatised by $(i r'_t,\,r_x,\,r_y,\,r_z)$, and the factor $i$ that marks the temporal direction is paired with the **speed of light in the medium**,

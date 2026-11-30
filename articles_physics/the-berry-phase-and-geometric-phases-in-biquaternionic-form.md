@@ -1,5 +1,8 @@
 # __The Berry Phase and Geometric Phases in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-berry-phase-and-geometric-phases-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A quantum system whose Hamiltonian is varied slowly around a closed loop in a parameter space need not return to its original state: beside the **dynamical phase** $-\frac{2\pi}{h}\int  E_n\,dr'_t$, which grows with the duration of the journey, an eigenstate can acquire a **geometric phase** that depends only on the loop. This is the **Berry phase**. Its two defining features are that it is a functional of the path rather than of the speed, and that for a closed path it is defined only modulo $2\pi$.

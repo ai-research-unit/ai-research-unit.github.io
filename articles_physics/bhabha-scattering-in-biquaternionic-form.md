@@ -1,5 +1,8 @@
 # __Bhabha Scattering in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/bhabha-scattering-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Bhabha scattering** is electron–positron scattering, $e^+e^-\to e^+e^-$, in quantum electrodynamics. Homi Bhabha derived it in 1936, in *The scattering of positrons by electrons with exchange on Dirac's theory of the positron*. At the tree level it receives two contributions with a **relative sign difference**: the **$t$-channel scattering** diagram, in which the electron and positron exchange a photon, and the **$s$-channel annihilation** diagram, in which the pair annihilates into a photon that recreates the pair. The two diagrams interfere, and the interference term is negative. By **crossing symmetry**, the Bhabha amplitude is the Møller amplitude $e^-e^-\to e^-e^-$ with one particle line crossed from the initial to the final state, and the two describe the same analytic object.

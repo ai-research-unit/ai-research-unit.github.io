@@ -1,5 +1,8 @@
 # __Strong Field: The Non-Perturbative Corner and What It Refuses__
 
+----> <a href="../articles_physics_simplified/strong-field-the-non-perturbative-corner_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Every other corner is reached by sending a coordinate to zero. This one is reached by refusing to: the coupling is not small, so the expansion in $\alpha_s$ does not exist, and the objects that survive are the ones that cannot be expanded — solitons, instantons, condensates, and confinement. It is the only corner of the lattice whose error bar this section cannot supply, and it is also the only one where a total derivative becomes physical.

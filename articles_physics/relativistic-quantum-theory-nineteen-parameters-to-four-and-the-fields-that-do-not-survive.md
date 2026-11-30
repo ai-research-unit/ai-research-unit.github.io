@@ -1,5 +1,8 @@
 # __Relativistic Quantum Theory: Nineteen Parameters to Four, and the Fields That Do Not Survive__
 
+----> <a href="../articles_physics_simplified/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The problem this article exists to solve.** The section's other two cases are reached by a limit. De-gauging takes the couplings to zero along a ray and the display becomes the free layer; the projection puts the display on $\mathrm{U}(1)_{\mathrm{em}}$ and it becomes electrodynamics. Each is a move in *parameter space*, and each prints a number: nineteen goes to ten, twice. **Relativistic quantum theory is not reached by a limit of any kind**, and the lattice nevertheless files it under Case 1 with the words "nothing moved". A reader is owed the reconciliation: how is the theory of one electron a particular case of a display that contains twelve fermions, four vectors and a scalar, when no parameter is set to anything?

@@ -1,5 +1,8 @@
 # __Phases Without a Centre: Extremal States and the Gelfand Decomposition of the Field Algebra__
 
+----> <a href="../articles_physics_simplified/phases-without-a-centre-extremal-states-and-the-gelfand-decomposition_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra is central simple. Its centre is the complex scalars, its only central idempotents are $0$ and the identity, and it has one irreducible module. *The Material-Informational Split as a Superselection Structure* proves this and draws the conclusion that the framework has no superselection sectors of the standard kind. The proof is correct.

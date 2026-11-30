@@ -1,5 +1,8 @@
 # __The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane__
 
+----> <a href="../articles_physics_simplified/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ carries four-dimensional real slices, whose elements are the four-vectors of physics when a slice is read as spacetime, and it carries a unique simple module, the spinor module, whose elements are the spinors. The two objects have different transformation characters under the Lorentz group, and the difference is the reason that the framework treats half-integer spin and integer spin by different means. A spinor is an element of a module over the algebra; a four-vector is an element of the algebra itself, and it transforms by conjugation rather than by multiplication. Spin one has to be found in the second setting.

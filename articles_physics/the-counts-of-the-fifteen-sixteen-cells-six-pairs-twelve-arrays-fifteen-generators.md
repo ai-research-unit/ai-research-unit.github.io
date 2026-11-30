@@ -1,5 +1,8 @@
 # __The Counts of the Fifteen: Sixteen Cells, Six Pairs, Twelve Arrays, Fifteen Generators__
 
+----> <a href="../articles_physics_simplified/the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Four different objects are called "the fifteen" in this block of the corpus, and each has its own count.** The counts are $16$ cells, $6$ geometric pairs, $12$ plane arrays, and $15$ generators. **Each is arithmetically right and none is the others**, and most of the slips in the boson articles are a slide from one to the next.

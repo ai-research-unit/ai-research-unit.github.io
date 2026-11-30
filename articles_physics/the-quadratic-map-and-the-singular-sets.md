@@ -1,5 +1,8 @@
 # __The Quadratic Map and the Singular Sets__
 
+----> <a href="../articles_physics_simplified/the-quadratic-map-and-the-singular-sets_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the one category of the mathematical corpus that is a dynamics and not a carrier: the biquaternion quadratic map and the sets its iteration singles out. Eight articles supply it, and they are named in the table of the next section. The reading has to answer a question that the seven previous entries of the propagation list did not ask. A carrier is a subspace, a representation is a linear action, and a closure is a space of values; all three are algebra. A map is not. So the question is what a map of the algebra is worth as physics when the algebra carries no time.

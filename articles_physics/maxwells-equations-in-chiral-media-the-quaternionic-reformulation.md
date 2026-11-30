@@ -1,5 +1,8 @@
 # __Maxwell's Equations in Chiral Media: The Quaternionic Reformulation__
 
+----> <a href="../articles_physics_simplified/maxwells-equations-in-chiral-media-the-quaternionic-reformulation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **chiral medium** responds to an electric excitation with a magnetic polarisation and to a magnetic excitation with an electric one. This *magnetoelectric* coupling is what makes such a medium **optically active**: the two circular polarisations propagate with different wavenumbers, so the plane of a linearly polarised wave rotates as the wave advances. The effect is not exotic. A multitude of organic molecules, among them the DNA molecule, are chiral at some frequencies, the pupil of the eye is a chiral medium, and chiral materials are now manufactured and used in engineering [Kravchenko and Oviedo 2003].

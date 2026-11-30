@@ -1,5 +1,8 @@
 # __The Non-Quantum Limit of the Action Principle and the Lagrangian__
 
+----> <a href="../articles_physics_simplified/the-non-quantum-limit-of-the-action-principle-and-the-lagrangian_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Two formulations and two statements are joined in this article.** Classical mechanics admits a Lagrangian formulation, in which a system is specified by a configuration space and a function $\mathrm{Lag}(q,dq/dt',r'_t)$ whose variational principle selects the motion, and a Hamiltonian formulation, in which the same system is specified by a phase space and a Hamiltonian $H(q,p,r'_t)$ obtained by the Legendre transform. The principle those formulations serve is the **action principle**: the physical trajectory is the one at which the action is stationary,

@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Dirac Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-dirac-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The word carries four factors; the transform keeps the support, its direction and two signs, and discards the factorization. *The Dirac Equation in Biquaternionic Polar Variables* writes the field as $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and proves one identity that this article uses as its starting point: the gradient of the word's angle is the four-momentum, $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_\Phi$. That identity is exactly the statement that the Fourier variable is a coefficient the field already carries.

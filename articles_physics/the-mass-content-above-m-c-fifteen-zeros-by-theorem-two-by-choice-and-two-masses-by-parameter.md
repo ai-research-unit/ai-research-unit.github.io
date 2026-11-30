@@ -1,5 +1,8 @@
 # __The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter__
 
+----> <a href="../articles_physics_simplified/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The phase has three sectors: fifteen connections, sixteen Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. **Which of them carries a mass, and on whose authority?**

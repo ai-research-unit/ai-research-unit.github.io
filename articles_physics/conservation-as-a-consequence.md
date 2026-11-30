@@ -1,5 +1,8 @@
 # __Conservation as a Consequence__
 
+----> <a href="../articles_physics_simplified/conservation-as-a-consequence_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article closes the section's logic. The first article said the source is the derivative of the matter action with respect to the frame and that the dictionary needs no conservation postulate; the three sectoral articles computed the derivative for a scalar, a Maxwell field and a Dirac field. What none of them explained is why no conservation law had to be imposed. This article explains it, and in doing so it locates one more place where the framework's missing half shows.

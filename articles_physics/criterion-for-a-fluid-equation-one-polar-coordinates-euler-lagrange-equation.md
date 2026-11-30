@@ -1,5 +1,8 @@
 # __Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination__
 
+----> <a href="../articles_physics_simplified/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus claims a fluid reading at every rung of its ladder, and one at the primordial rung for the fifteen connections. The Schrödinger, Klein–Gordon, Dirac and Proca fields are each said to *be* a fluid, and the claim is not that they resemble one. A reader is entitled to the test, and this article states it.

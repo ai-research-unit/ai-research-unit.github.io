@@ -1,5 +1,8 @@
 # __The Yang–Mills Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-yang-mills-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *Maxwell's Equations in the Biquaternionic Formulation* compresses the four Maxwell equations into a single biquaternion equation, $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$, in which a biquaternionic field strength is sourced by a biquaternionic current. *Non-Abelian Connections in Biquaternionic Form* then lets the connection of the same framework take values in the compact factor $\mathrm{SU}(2) = \mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$ of the material sector, obtains the non-abelian curvature

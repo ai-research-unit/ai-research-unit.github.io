@@ -1,5 +1,8 @@
 # __The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift__
 
+----> <a href="../articles_physics_simplified/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The adiabatic corner replaces a field by a fast phase and a slow amplitude. **What does that substitution add to the Feynman rules?**

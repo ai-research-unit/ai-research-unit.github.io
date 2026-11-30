@@ -1,5 +1,8 @@
 # __The Native Qubit and the Defining Module of the Biquaternion Algebra__
 
+----> <a href="../articles_physics_simplified/the-native-qubit-and-the-defining-module-of-the-biquaternion-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles develop a formulation of quantum physics in which states and observables are elements of the Hermitian subspace $\mathbb{B}_{\Psi}$ of the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, and in which the Born rule is the normalised Hermitian form $\langle\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}\rangle_{*}/\langle\tilde{H}_{\Psi,1},e_t\rangle_{*}$, whose doubled value is $2\,\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$. That development presupposes a carrier for the state: a two-dimensional complex vector space on which the elements of $\mathbb{B}$ act. The purpose of this article is to say precisely what that carrier is, and why, in this framework, it is not an additional postulate.

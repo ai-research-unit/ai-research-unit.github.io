@@ -1,5 +1,8 @@
 # __The Functional Integral in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-functional-integral-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **functional integral**, or field integral, is the field-theoretic generalization of the Feynman path integral: instead of summing over the paths of one particle, it sums over all field configurations,

@@ -1,5 +1,8 @@
 # __The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality__
 
+----> <a href="../articles_physics_simplified/the-connection-below-the-breaking_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The model has one covariant derivative at the top and one coupling. After the chain, how many pieces does that derivative have, what does each piece multiply, and are the three low-energy couplings independent?

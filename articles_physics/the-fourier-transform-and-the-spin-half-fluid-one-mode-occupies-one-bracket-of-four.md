@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Spin-Half Fluid: One Mode Occupies One Bracket of Four__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-spin-half-fluid-one-mode-occupies-one-bracket-of-four_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A mode of the Dirac field occupies one of the four brackets of the complete polar decomposition and leaves the other three constant, so the fluid it carries is a rigid body in uniform translation with a fixed orientation. The scale is a constant, the boost is a constant, the rotor is a constant, and the phase alone carries the wave number. The density, the velocity, the vorticity, the spin direction and the magnetisation current are then one number and four zeros, and the four zeros are the finding.

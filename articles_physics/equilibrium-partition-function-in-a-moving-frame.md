@@ -1,5 +1,8 @@
 # __Equilibrium Partition Function in a Moving Frame__
 
+----> <a href="../articles_physics_simplified/equilibrium-partition-function-in-a-moving-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The partition function of an equilibrium state does not change when the state is boosted; what changes is the thermal element that appears in its exponent, and with it the temperature a boosted observer reads. This article writes that statement in the corpus's letters and does nothing else.

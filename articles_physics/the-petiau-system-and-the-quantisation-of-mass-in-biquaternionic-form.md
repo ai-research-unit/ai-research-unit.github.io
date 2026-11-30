@@ -1,5 +1,8 @@
 # __The Petiau System and the Quantisation of Mass in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The masses of the elementary particles are the one part of the Standard Model that the theory does not explain. The renormalisable Lagrangian carries a Yukawa coupling for every charged fermion, and each of those couplings is a free parameter fixed only by measurement; the theory is consistent for any values, and no principle internal to it selects the ones nature uses. The same is true of the connection masses, which follow from one scalar parameter of the potential. Mass is an input, not an output.

@@ -1,5 +1,8 @@
 # __The Fourth Generator: The Abelian Factor on the Ladder, and Why the Chain Is Not Broken__
 
+----> <a href="../articles_physics_simplified/the-fourth-generator-the-abelian-factor-on-the-ladder_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The confusion, stated in the reader's voice.** The ladder of this series is

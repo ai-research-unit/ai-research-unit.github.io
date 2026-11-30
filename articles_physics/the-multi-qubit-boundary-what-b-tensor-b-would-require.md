@@ -1,5 +1,8 @@
 # __The Multi-Qubit Boundary: What $\mathbb{B}\otimes\mathbb{B}$ Would Require__
 
+----> <a href="../articles_physics_simplified/the-multi-qubit-boundary-what-b-tensor-b-would-require_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The informational sector carries one qubit, and it carries it exactly: the states are the points of the Bloch ball, the observables are the Hermitian elements, the channels are the $*$-unitary congruences, and the Born weight is one scalar part. The article asks what the same construction gives for two qubits, and the answer is a boundary rather than a generalisation.

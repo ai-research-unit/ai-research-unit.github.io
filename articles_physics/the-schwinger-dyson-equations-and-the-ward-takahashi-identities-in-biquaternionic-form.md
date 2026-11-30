@@ -1,5 +1,8 @@
 # __The Schwinger–Dyson Equations and the Ward–Takahashi Identities in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The classical equations of motion are the statement that the action is stationary. Two exact relations of the quantum theory descend from that statement by one and the same device — the integration of a total derivative in field space — and they are the subject of this article.

@@ -1,5 +1,8 @@
 # __The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics__
 
+----> <a href="../articles_physics_simplified/the-lorentz-group-on-the-bloch-ball_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 One group acts on both sectors of the algebra, and the two sectors are not the same space. A unit-norm element acts by congruence on a four-momentum and on a state, and in both cases it preserves the biquaternion norm. That single fact is the whole reason the word Lorentz appears on both sides of the corpus. It is also the whole reason a careless table inverts the physics: the group preserves the norm, so the norm is the invariant in both sectors, and every quantity that runs is a coordinate of a space the group does not leave alone.

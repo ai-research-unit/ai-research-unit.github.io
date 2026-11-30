@@ -1,5 +1,8 @@
 # __Scalar Pair Creation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/scalar-pair-creation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles *Canonical Quantization of the Biquaternion Klein–Gordon Field*, *The Quantized Scalar Field in Biquaternionic Form* and *The Scalar Fock Space in Biquaternionic Form* quantize the free scalar field in a fixed spacetime and build its state space. The first physical process that a quantized field can undergo is the creation of particles from the vacuum by a **background that varies in time**, and this article treats that process for the scalar sector. Its subject is scalar pair creation: the production of a particle–antiparticle pair by a classical background that breaks time-translation invariance.

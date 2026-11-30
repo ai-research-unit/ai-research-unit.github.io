@@ -1,5 +1,8 @@
 # __The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation__
 
+----> <a href="../articles_physics_simplified/the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The band's fluid slot](../physics.html) carries the elastic displacement's chart. **Can a thermal closure exist for a Galilean vector field at all, and what does the band add that a closure would have to ignore?**

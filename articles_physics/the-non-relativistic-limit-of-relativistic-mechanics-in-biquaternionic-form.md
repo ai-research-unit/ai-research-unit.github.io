@@ -1,5 +1,8 @@
 # __The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Relativistic mechanics in biquaternion form rests on one element and one constraint. The element is the four-velocity, $\tilde V_{\Phi}=\gamma\left(ic\,e_{t}+\vec v\right)$, a biquaternion of the material sector. The constraint is its norm, $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$, the same for every particle and in every frame. The four-momentum, the four-wave-number, the four-current and the potential of one charge are that element multiplied by a scale.

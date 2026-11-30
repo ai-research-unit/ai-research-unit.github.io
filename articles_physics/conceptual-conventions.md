@@ -1,5 +1,8 @@
 # __Conceptual Conventions__
 
+----> <a href="../articles_physics_simplified/conceptual-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The rule.** A concept is used in this corpus only when two conditions hold together. It must be consistent with mathematics. And no result of experiment may contradict it. A concept that fails either condition is left out here.

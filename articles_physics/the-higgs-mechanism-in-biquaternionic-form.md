@@ -1,5 +1,8 @@
 # __The Higgs Mechanism in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-higgs-mechanism-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Higgs mechanism** is the statement that a local symmetry which is exact in the action can be hidden by the vacuum, and that the hiding is not free. A connection mass term, $m^2\sum_{\imath} A_{\imath} A_{\imath}$, is forbidden: it is not invariant under the transformation law $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ that the companion articles derive for the connection. The mass is generated instead from the one place the symmetry permits — the **kinetic term of the scalar field**, evaluated at a vacuum expectation value that does not respect the symmetry. The connection acquires a mass whose square is the coefficient of the quadratic term that the kinetic term thereby produces, and the would-be Goldstone mode of the scalar, which the vacuum makes massless, is absorbed into the connection as its longitudinal polarization. Both facts follow from the same coupling. Neither is a term written into the action by hand, and avoiding that is the whole content of the mechanism.

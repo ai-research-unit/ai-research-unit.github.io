@@ -1,5 +1,8 @@
 # __The Weyl Curvature Hypothesis and Twistor Space as the Arena__
 
+----> <a href="../articles_physics_simplified/the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Two of Roger Penrose's proposals belong together, and this section of the corpus is their home.** The first is the **Weyl curvature hypothesis** of 1979: that the gravitational field carried no Weyl curvature at the initial singularity, and that its growth since then is the arrow of time. The second is **twistor space**, proposed in 1967 as the arena from which spacetime itself emerges.

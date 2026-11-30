@@ -1,5 +1,8 @@
 # __The Two Vector Masses: Proca as the Representative of the Condensate__
 
+----> <a href="../articles_physics_simplified/the-two-vector-masses-proca-as-the-representative-of-the-condensate_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Two pieces of the list give the vector fields their masses,

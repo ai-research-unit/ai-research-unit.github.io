@@ -1,5 +1,8 @@
 # __The Klein–Gordon Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-klein-gordon-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Klein–Gordon equation for a relativistic field of rest mass $m$ is

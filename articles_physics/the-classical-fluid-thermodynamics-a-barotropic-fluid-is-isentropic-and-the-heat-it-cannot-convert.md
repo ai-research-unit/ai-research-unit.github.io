@@ -1,5 +1,8 @@
 # __The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert__
 
+----> <a href="../articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The classical fluid band](the-equation-of-state-and-the-barotropic-condition.html) writes an equation of state as a stipulation and a dissipation as a Rayleigh function. **Is the thermodynamic closure an extra equation or one of these, and what does the band compute and fail to convert?**

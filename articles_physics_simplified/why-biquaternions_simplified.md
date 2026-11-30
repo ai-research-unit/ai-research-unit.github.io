@@ -1,5 +1,8 @@
 # __Why Biquaternions? (simplified)__
 
+----> <a href="../articles_physics/why-biquaternions.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions over the reals) writes three bodies of physics — relativity, wave mechanics, and the fluid physics of the Dirac field — with one product, one element per point, one element per field and one element per derivative, and no matrix, column, minimal ideal, projector or basis anywhere in the equations.
 
 The claim is about pertinence, not novelty: the framework predicts no number the standard formalism does not predict. What it offers is economy of one specific kind, and the article's own summary of the objection is that it is a reformulation — a claim the corpus accepts.

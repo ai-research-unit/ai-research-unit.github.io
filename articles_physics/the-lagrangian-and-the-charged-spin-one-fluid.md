@@ -1,5 +1,8 @@
 # __The Lagrangian and the Charged Spin-One Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-charged-spin-one-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Proca action has a derivative term and an algebraic one; the coupling replaces $\partial_{\imath}$ by $D_{\imath}$ in the first and cannot touch the second, because the second is the magnitude's and a connection reaches derivatives. So the charged spin-one fluid keeps its pressure and loses its continuity, which is the reverse of what the other charged articles of this layer do.

@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Charged Schrödinger Fluid: The Vorticity Is the Curvature__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-charged-schrodinger-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The charged Schrödinger fluid's vorticity is $\varkappa\vec B/m$, and $\vec B$ is a property of the connection and not of the wave. That single fact decides the whole of the momentum-space reading. A connection that is constant is a multiplier, it carries no curvature, and it mixes no modes; a connection with curvature is not a multiplier and cannot be tested mode by mode. So the fluid's rotation is exactly the part of the physics that a mode basis cannot represent, and the four statements below are that sentence unwound.

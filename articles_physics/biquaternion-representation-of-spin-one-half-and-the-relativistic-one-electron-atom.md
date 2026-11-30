@@ -1,5 +1,8 @@
 # __Biquaternion Representation of Spin One Half and the Relativistic One-Electron Atom__
 
+----> <a href="../articles_physics_simplified/biquaternion-representation-of-spin-one-half-and-the-relativistic-one-electron-atom_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The article records one external source. Alejandro Arias Jiménez, *Biquaternion representation of the spin one half and it's application on the relativistic one electron atom*, arXiv:2403.02344v1 [quant-ph], 28 February 2024, Department of Physics, Universidad de las Américas Puebla. It is a short student preprint with no peer review indicated, and its derivations are treated here as claims to be checked, not as results to be quoted.

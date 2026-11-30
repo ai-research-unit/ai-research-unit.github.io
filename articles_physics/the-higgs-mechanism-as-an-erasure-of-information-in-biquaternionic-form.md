@@ -1,5 +1,8 @@
 # __The Higgs Mechanism as an Erasure of Information in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Higgs mechanism is the statement that a local symmetry which is exact in the action can be hidden by the vacuum, and that the hiding is not free. The scalar acquires a vacuum expectation value $\langle|\xi|\rangle = v/\sqrt{2}$; the would-be Goldstone mode of the scalar, which the vacuum makes massless, is absorbed into the connection as its longitudinal polarization; and the connection acquires the mass $M_A =\frac{2\pi ϙ\,v}{h}$. The two events are one event, and the degree-of-freedom count records it: the symmetric phase has $2$ real scalar degrees of freedom and $2$ transverse longitudinal polarisations, the broken phase has $1$ real scalar and $3$ longitudinal polarisations, and $2+2 = 1+3$.

@@ -1,5 +1,8 @@
 # __Parra's Four Options of the Dirac Equation and the Discrete Symmetries__
 
+----> <a href="../articles_physics_simplified/parras-four-options-of-the-dirac-equation-and-the-discrete-symmetries_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Parra's observation, taken up and used by Fauser, is that the Dirac theory, written out in its eight real equations, admits a **vectorial** reading — each equation a statement about a scalar and a pair of three-vectors — and that the reading can be set up in four inequivalent ways. The four readings give four equations, which differ only in the relative signs of the derivative term and of the coupling term. One of the four is the Dirac–Hestenes equation; one of the others is Daviau's space formulation; the remaining two are new to the corpus.

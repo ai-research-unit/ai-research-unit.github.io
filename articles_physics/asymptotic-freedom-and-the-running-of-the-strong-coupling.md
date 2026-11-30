@@ -1,5 +1,8 @@
 # __Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale__
 
+----> <a href="../articles_physics_simplified/asymptotic-freedom-and-the-running-of-the-strong-coupling_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The exemption this article claims.** This article is data. Every number in it is the measured strong force, transcribed, and it states no coupling of the Primordial Model: no $g_4$, no $M_{\mathrm{VR}}$, no matching relation, no boundary condition at a scale. So it stands under the corpus's data boundary, and its values stay; a running of a measured quantity is not a claim the algebra makes. The model's own couplings are in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html), and nothing here duplicates them. The word *coupling* does not stand in a title outside the flagged section.

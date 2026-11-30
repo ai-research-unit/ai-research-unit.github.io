@@ -1,5 +1,8 @@
 # __Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 When polarized light is passed through a sequence of polarizers, the interference phase between the initial and final beams contains a part that is not accumulated by propagation. Pancharatnam showed in 1956 that for three polarizations the effect is a phase equal to minus one half of the solid angle of the spherical triangle they define on the **Poincaré sphere**, the sphere whose points are the polarization states of a monochromatic beam. This **Pancharatnam phase** is the optical geometric phase, and it is classical: it is observed by the shift of interference fringes, with no reference to photons or to a quantised field.

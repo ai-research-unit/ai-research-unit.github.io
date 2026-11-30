@@ -1,5 +1,8 @@
 # __The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis__
 
+----> <a href="../articles_physics_simplified/the-electro-gravimagnetic-field-and-the-magnetic-charge-mass-hypothesis_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternionic formulation of Maxwell's equations is usually presented as a rewriting: one equation, one field strength, no new physics. The companion article *Maxwell's Equations in the Biquaternionic Formulation* takes that view, and its section on the three-vector form is explicit that the complex three-vector $-i\tilde F$ is the Hodge-dual field strength and not an independent object. The corpus likewise treats magnetic charge as the source half of the dual, and stops at the algebra.

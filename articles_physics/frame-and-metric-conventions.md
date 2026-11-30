@@ -1,5 +1,8 @@
 # __Frame and Metric Conventions__
 
+----> <a href="../articles_physics_simplified/frame-and-metric-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In this article a *frame* means a spacetime frame: a choice of coordinates on the biquaternion space. There are two, the $\mathbb{B}$ frame and the $\mathbb{B}_{\Phi}$ frame, and every display in the series is written in one of them. A reader who mixes the two changes a sign or a factor of $i$ and has no way to see it in the result.

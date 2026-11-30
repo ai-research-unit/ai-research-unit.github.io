@@ -1,5 +1,8 @@
 # __The Fermion–Connection Vertex in the Quartet Basis: The Fifteen Read on the Sixteen__
 
+----> <a href="../articles_physics_simplified/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article prints the fermion side of the connection interaction: the fifteen arrays of $\mathfrak{su}(4)$ acting on the sixteen fields, entry by entry, with the quantum numbers of every entry.** It is the companion of [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), which states the rule $\Gamma_{a,\imath}=-ig_{4}\gamma_{\imath}(t_{a}\otimes\mathbb{1}_{2})$ and hands the matrices to this article.

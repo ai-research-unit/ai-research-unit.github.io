@@ -1,5 +1,8 @@
 # __Linearized Gravity in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/linearized-gravity-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Linearized gravity is general relativity's weak-field limit. The metric is the flat interval plus a small perturbation,

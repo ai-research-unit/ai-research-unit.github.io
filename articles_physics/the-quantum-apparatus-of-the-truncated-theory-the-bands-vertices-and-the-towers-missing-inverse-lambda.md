@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of the Truncated Theory: The Band's Vertices and the Tower's Missing $1/\Lambda$__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-inverse-lambda_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The derivative cut is the band's premise: every row is dimension four or below. **What apparatus does a truncation have?**

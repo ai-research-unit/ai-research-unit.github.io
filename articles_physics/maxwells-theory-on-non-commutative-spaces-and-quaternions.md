@@ -1,5 +1,8 @@
 # __Maxwell's Theory on Non-Commutative Spaces and Quaternions__
 
+----> <a href="../articles_physics_simplified/maxwells-theory-on-non-commutative-spaces-and-quaternions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article records a short external programme, that of S. I. Kruglov as presented in *Maxwell's Theory on Non-Commutative Spaces and Quaternions* (arXiv:hep-th/0110059, 2001). The arena is different from the corpus's. The coordinates do not commute,

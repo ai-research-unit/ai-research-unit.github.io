@@ -1,5 +1,8 @@
 # __Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound__
 
+----> <a href="../articles_physics_simplified/inverse-temperature-as-a-rapidity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A boost of rapidity $\theta$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta/\lvert\vec h_\Psi\rvert$. The statement is exact, and it says that the quantity that a boost translates is not the temperature but the product of the temperature's reciprocal with the Hamiltonian magnitude. That product is dimensionless, it is additive under composition of boosts, and it is the distance from the maximally mixed state in the Klein metric of the ball. It is a rapidity.

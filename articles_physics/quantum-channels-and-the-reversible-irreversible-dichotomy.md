@@ -1,5 +1,8 @@
 # __Quantum Channels and the Reversible/Irreversible Dichotomy__
 
+----> <a href="../articles_physics_simplified/quantum-channels-and-the-reversible-irreversible-dichotomy_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Quantum Physics in Biquaternionic Form* developed the qubit in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$: states and observables are elements of the Hermitian subspace $\mathbb{B}_{\Psi}$; reversible evolution is rotor conjugation $\tilde{Ϛ}_{\Psi} \mapsto \tilde Q\tilde{Ϛ}_{\Psi}\tilde Q^{*}$ by a $*$-unitary biquaternion; measurement is the two-sided operation $\tilde{Ϛ}_{\Psi} \mapsto \tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}$. It listed the dynamics of *open* systems — dissipation, decoherence, and the Lindblad equation — among its open questions.

@@ -1,5 +1,8 @@
 # __The Charged-Current Piece: Two Terms, One CKM Matrix, One Purely Left Vertex__
 
+----> <a href="../articles_physics_simplified/the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The charged current is one block with two terms and not one term,

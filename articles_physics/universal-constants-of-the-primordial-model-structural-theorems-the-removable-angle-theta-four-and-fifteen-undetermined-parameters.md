@@ -1,5 +1,8 @@
 # __Universal Constants of the Primordial Model: Structural Theorems, the Removable Angle $\theta_4$, and Fifteen Undetermined Parameters__
 
+----> <a href="../articles_physics_simplified/universal-constants-of-the-primordial-model-structural-theorems-the-removable-angle-theta-four-and-fifteen-undetermined-parameters_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** If the primordial model is the theory nature uses, which of its numbers are fixed rather than chosen, and the same everywhere in the theory?

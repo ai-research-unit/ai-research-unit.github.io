@@ -1,5 +1,8 @@
 # __Why Complexify Spacetime?__
 
+----> <a href="../articles_physics_simplified/why-complexify-spacetime_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## The Question
 
 Why would anyone propose that the fundamental arena of physics is not real Minkowski space $\mathbb{R}^{3,1}$, but a complexified space whose coordinates are biquaternions?

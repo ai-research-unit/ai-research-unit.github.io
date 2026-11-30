@@ -1,5 +1,8 @@
 # __The Non-Quantum Limit of the Biquaternion Model__
 
+----> <a href="../articles_physics_simplified/the-non-quantum-limit-of-the-biquaternion-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The non-relativistic limit of *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* truncates one element by a ratio of its own coefficients. The element is $\tilde V_{\Phi}=\gamma\left(ic\,e_{t}+\vec v\right)$ and the ratio is $\beta=\lvert\vec v\rvert/c$. The parameter, the error and the smallness are all internal to the element.

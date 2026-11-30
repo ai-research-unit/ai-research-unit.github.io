@@ -1,5 +1,8 @@
 # __The Klein–Gordon Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-klein-gordon-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The limit in one sentence. Take the parent's polar word, count one spatial derivative of the scale as the small parameter, and the parent's boxed pair separates into a mass shell at order zero, a continuity equation that no order touches, and a quantum potential at order two.

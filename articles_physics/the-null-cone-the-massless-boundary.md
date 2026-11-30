@@ -1,5 +1,8 @@
 # __The Null Cone: The Massless Boundary__
 
+----> <a href="../articles_physics_simplified/the-null-cone-the-massless-boundary_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The set of elements of zero norm is the null cone. In the algebra it is the determinant-zero set, in the real slice it is the light cone, and its rays are the points of the sky. Every massless statement of this block is a statement about this cone: the massless representations are the limit of the massive ones as the orbit approaches it, the celestial sphere is its projectivisation, and the conformal group is the group of its projective transformations.

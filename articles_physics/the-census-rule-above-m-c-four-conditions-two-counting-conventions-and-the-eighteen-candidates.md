@@ -1,5 +1,8 @@
 # __The Census Rule Above $M_{\mathrm{VR}}$: Four Conditions, Two Counting Conventions and the Eighteen Candidates__
 
+----> <a href="../articles_physics_simplified/the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) reports nineteen candidates and eighteen admissible. **What test separates them, and where does the test come from?** This article states the test and runs it once.

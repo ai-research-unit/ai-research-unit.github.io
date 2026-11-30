@@ -1,5 +1,8 @@
 # __The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers__
 
+----> <a href="../articles_physics_simplified/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the first section of the mathematical category: the algebra, the element, the four conjugations, the six subspaces, the square, the cone and the roots. Seven mathematics articles establish those objects. This entry states what they establish, once, and then gives the physical readings.

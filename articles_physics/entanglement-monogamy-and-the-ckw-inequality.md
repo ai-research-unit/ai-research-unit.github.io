@@ -1,5 +1,8 @@
 # __Entanglement Monogamy and the CKW Inequality__
 
+----> <a href="../articles_physics_simplified/entanglement-monogamy-and-the-ckw-inequality_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Entanglement is not shareable without limit. If one system is entangled with a second, its capacity to be entangled with a third is reduced. The Coffman–Kundu–Wootters inequality makes this quantitative for three qubits, and it is the only exact form of the statement in the literature.

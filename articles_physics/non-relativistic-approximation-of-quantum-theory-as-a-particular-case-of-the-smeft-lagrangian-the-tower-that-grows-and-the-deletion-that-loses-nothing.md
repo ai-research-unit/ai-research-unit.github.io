@@ -1,5 +1,8 @@
 # __Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian: The Tower That Grows, and the Deletion That Loses Nothing__
 
+----> <a href="../articles_physics_simplified/non-relativistic-approximation-of-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-tower-that-grows-and-the-deletion-that-loses-nothing_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** This category is Case $4$ of the section *The Particular Cases and Approximations*: the velocity coordinate is cut and the loop coordinate is kept. The result is non-relativistic quantum theory — the Schrödinger equation, spin, and the whole apparatus of quantum information — and, for the electromagnetic sector, non-relativistic QED: electrons, photons and nuclei, with the positron **integrated out rather than dropped**, so that its content reappears inside matched coefficients.

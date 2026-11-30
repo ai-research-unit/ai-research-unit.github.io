@@ -1,5 +1,8 @@
 # __Entanglement Entropy and the Replica Trick in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/entanglement-entropy-and-the-replica-trick-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Entanglement entropy** is the von Neumann entropy of the reduced state of a subsystem, $S_A=-2\,\mathrm{Sc}(\rho_A\log\rho_A)$ with $\rho_A=2\,\mathrm{Sc}_B\,\rho_{AB}$, the scalar part in the second factor doubled. It is not a quantity one computes directly in a field theory: the reduced density matrix of a region does not exist as a density matrix, the local algebra being type III, and $S_A$ is ultraviolet divergent. The **replica trick** is the standard method for computing it anyway. One computes the moments $Z_n=2\,\mathrm{Sc}\,\rho_A^n$ for positive integers $n$ — which are well defined, and in a field theory are partition functions on an $n$-sheeted cover — and then continues analytically to $n\to1$, where

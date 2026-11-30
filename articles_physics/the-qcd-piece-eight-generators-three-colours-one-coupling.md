@@ -1,5 +1,8 @@
 # __The QCD Piece: Eight Generators, Three Colours, One Coupling__
 
+----> <a href="../articles_physics_simplified/the-qcd-piece-eight-generators-three-colours-one-coupling_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The strong interaction contributes one row to the forty-seven: a single monomial with one coupling, one colour structure and a sum over six flavours and three colours folded inside it. The eight generators enter the row through the matrix $T_a$, the three colours through the trace that multiplies it, and the coupling is the same for every quark. Nothing in the row depends on which flavour carries the colour.

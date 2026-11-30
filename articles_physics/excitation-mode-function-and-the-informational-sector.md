@@ -1,5 +1,8 @@
 # __Excitation, Mode Function, and the Informational Sector__
 
+----> <a href="../articles_physics_simplified/excitation-mode-function-and-the-informational-sector_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In the second quantization of a free field, two different objects are routinely called "the state", and the biquaternion framework places them in different sectors. The first is a **mode function**: one definite solution of the free wave equation, carrying a definite momentum and a definite spin or polarization label,

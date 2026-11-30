@@ -1,0 +1,52 @@
+# __Hannay's Angles and the Classical Geometric Phase in Biquaternionic Form (simplified)__
+
+----> <a href="../articles_physics/hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** When a classical system's parameters are cycled slowly it acquires, besides its dynamical phase, Hannay's angle — and in the biquaternion algebra that angle is the holonomy of the rotor $\vec u_x=\tilde u\vec e_z\tilde u^{*}$ that carries a fixed axis to the slowly varying direction, equal for a cycle of directions to the enclosed solid angle $\theta_{\mathrm{sol}}$.
+
+**Symbols:** $\theta_\imath$ angle variables, $I_\imath$ their conjugate actions; $R$ the slowly varying parameters, $\epsilon\ll1$ the slowness, $T$ the period; $\omega_\imath=\partial H_0/\partial I_\imath$ the frequencies; $\tilde u\in\mathbb{B}_H$ a unit rotor, $\langle\tilde u\rangle_{\natural}=e_t$; $\vec u_x$ the spin direction, $\tilde u_g$ the geodesic rotor; $\theta_0$ the polar angle, $\theta_{\mathrm{azm}}$ the azimuth, $\theta_{\mathrm{sol}}$ the solid angle; $\vec\omega_b$ the body-frame angular velocity; $\mathcal A=(1-\cos\theta)d\theta_{\mathrm{azm}}$ the connection one-form, $\mathcal F$ its curvature; $\tilde S_\Psi$ the spin biquaternion of norm $S$; $\gamma$ the Berry phase; $c$ light speed; $r_t'$ time.
+
+## The Load-Bearing Ideas
+
+### 1. The angle, separated into dynamical and geometric parts
+
+For action-angle variables with $H=H_0(\theta,I;R)$ and $R=R(\epsilon r_t')$ periodic with period $T$, the angle is $\theta_\imath(r_t')=\theta_\imath(0)+\int_0^{r_t'}\frac{\omega_\imath(I,R(\epsilon\tau))}{c}d\tau+\delta\theta_\imath$: the first two terms are dynamical, accumulated at the instantaneous frequency, and the third is the Hannay angle. It is independent of the speed of the cycle to leading order, depends only on the geometric cycle of $R$, and is $\delta\theta_\imath=-\frac{\partial}{\partial I_\imath}\oint\sum_\imath\mathcal A_\imath(R)dR_\imath$, where $\mathcal A$ is the Berry connection of the quantised problem and $\gamma=\oint\sum_\imath\mathcal A_\imath dR_\imath$ its Berry phase — so Hannay's angle is the derivative of the Berry phase with respect to the action. The sketch of the derivation: expand $\theta=\theta^{(0)}+\epsilon\theta^{(1)}+\cdots$ and $I=I^{(0)}+\epsilon I^{(1)}+\cdots$; at order $\epsilon^{0}$, $I^{(0)}$ is constant and is the adiabatic invariant; $I^{(1)}$ is found by integrating $-\partial H_0/\partial\theta$ along the fast motion and averaging, and its effect on $\theta^{(1)}$ averages to the connection integral.
+
+### 2. The rotor field, and the twist that the angle measures
+
+Take $\vec\omega(r_t')=\omega_0\vec u_x(\epsilon r_t')$ with $\lvert\vec\omega\rvert=\omega_0$ constant; the spin follows $\vec u_x$ adiabatically and the direction defines a rotor field $\vec u_x=\tilde u\vec e_z\tilde u^{*}$, defined up to rotations about $\vec e_z$ — exactly the freedom of a frame about the direction. The adiabatic (geodesic) rotor is the shortest rotation carrying $\vec e_z$ to $\vec u_x$, $\tilde u_g=\cos\frac{\theta_0}{2}+\sin\frac{\theta_0}{2}\vec u_y$ with $\vec u_y=\frac{\vec e_z\times\vec u_x}{\sin\theta_0}=-\sin\theta_{\mathrm{azm}}\vec e_x+\cos\theta_{\mathrm{azm}}\vec e_y$, and the residual turn about the direction is fixed by that requirement. Along a cycle of constant polar angle with increasing azimuth its body-frame angular velocity has, about the direction, $\omega_b^{\parallel}=-(1-\cos\theta_0)d\theta_{\mathrm{azm}}/dr_t'$ — the rate at which the geodesic frame turns relative to the parallel-carried frame — and integrating, $\delta\theta_{\mathrm{Hannay}}=-\oint\omega_b^{\parallel}dr_t'=\oint(1-\cos\theta_0)d\theta_{\mathrm{azm}}=2\pi(1-\cos\theta_0)=\theta_{\mathrm{sol}}$. So Hannay's angle for the classical spin vector is the solid angle of the loop on the sphere of directions.
+
+### 3. It is a holonomy, and constant curvature makes it robust
+
+Parallel transport on the sphere is transport in which the frame does not rotate about the direction of motion beyond the motion itself; the geodesic rotor is exactly that, and the angle is the holonomy of the connection $\mathcal A=(1-\cos\theta)d\theta_{\mathrm{azm}}$. Its curvature is $\mathcal F=d\mathcal A=\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$, the area form of the unit sphere, so by Stokes' theorem $\delta\theta_{\mathrm{Hannay}}=\iint_{\text{enclosed}}\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}=\Omega_{\text{enclosed}}$ — the enclosed solid angle for every loop, not only a small circle. Shape does not matter because the curvature is constant; and the angle is robust because no matter how the parameter field is realised — a spin in a precessing field, a polarised wave transported around a loop of directions, a rigid body carried around a path of orientations — the number is the same. The sign is fixed by two independent conventions, the orientation of the loop and the reference frame, and both must be stated. In the rotor itself, $\tilde u^{\natural}d\tilde u=+\frac12\vec\omega_bdr_t'$ is the pullback of the connection, and the angle is the integral of its component along the generator that stabilises the direction.
+
+### 4. The independent checks: uniform precession and the Foucault pendulum
+
+For $\vec u_x=(\sin\theta_0\cos\epsilon r_t',\sin\theta_0\sin\epsilon r_t',\cos\theta_0)$ with $\vec\omega=\omega_0\vec u_x$, the frame rotating about $\vec e_z$ at material twist $\epsilon$ sees a static field with $\vec\omega_{\mathrm{eff}}=\omega_0\vec u_x(0)-\epsilon\vec e_z$ and $\lvert\vec\omega_{\mathrm{eff}}\rvert=\omega_0-\epsilon\cos\theta_0+O(\epsilon^{2})$; over $T=2\pi/\epsilon$ the spin precesses by $\Theta=\frac{2\pi\omega_0}{\epsilon}-2\pi\cos\theta_0+O(\epsilon)$, whose second term is the geometric remainder, so $\delta\theta_{\mathrm{Hannay}}=-2\pi\cos\theta_0+2\pi=2\pi(1-\cos\theta_0)=\theta_{\mathrm{sol}}$, in agreement with the twist computation by a different method. For the Foucault pendulum, with colatitude $\theta_{\mathrm{foc}}=\frac{\pi}{2}-\theta_{\mathrm{lat}}$, the swing plane turns at $\Omega_E\cos\theta_{\mathrm{foc}}=\Omega_E\sin\theta_{\mathrm{lat}}$ — $2\pi\sin\theta_{\mathrm{lat}}$ per sidereal day, vanishing at the equator and a full turn at the pole. The holonomy of the loop turns a tangent vector by $\Omega_{\mathrm F}=2\pi(1-\cos\theta_{\mathrm{foc}})=2\pi(1-\sin\theta_{\mathrm{lat}})\pmod{2\pi}$, and the signed turn in the co-rotating frame is $-2\pi\cos\theta_{\mathrm{foc}}=-2\pi\sin\theta_{\mathrm{lat}}$; the two differ by a full turn and describe the same rotation.
+
+### 5. The double cover, the adiabatic invariant, and the classical character
+
+The spin-$\frac12$ state's adiabatic phase around the same cycle is half the classical angle, $\gamma_{\text{spinor}}=-\theta_{\mathrm{sol}}/2$, the factor $2$ being the double cover $\tilde u\to-\tilde u$; the general relation is $\gamma=-S\theta_{\mathrm{sol}}$, and $\delta\theta_{\mathrm{Hannay}}=-\frac{\partial}{\partial S}(-S\theta_{\mathrm{sol}})=\theta_{\mathrm{sol}}$ — the classical spin knows the full solid angle and the spinor half of it. The adiabatic invariant is the biquaternion norm, $S=\sqrt{\langle\tilde S_\Psi\rangle_{\natural}}=\sqrt{\vec S^{2}}$, conserved exactly and not merely adiabatically because it is the Casimir of $\{S_\imath,S_\jmath\}=\varepsilon_{\imath\jmath k}S_k$, hence a constant of motion for every Hamiltonian on the orbit. For a general rotor — a rigid body carried around a loop of orientations — the same structure holds: transport is parallel with respect to a connection on the group, and the holonomy is a rotor. The phase is classical: it is measured by the orientation of the motion after a cycle — a pendulum's swing plane, a spin's phase in a slowly turned field — and needs no measurement postulate; the quantum counterpart enters only through $\delta\theta=-\partial\gamma/\partial I$, used as a standard result.
+
+## What the Article Does Not Claim
+
+It does not claim to develop the Berry phase: the relation $\delta\theta=-\partial\gamma/\partial I$ is used as the standard statement, and the companion article owns the quantum side. It does not claim the angle depends on the speed of the cycle to leading order: it depends only on the geometric cycle. It does not claim the result only for small loops: constant curvature makes the solid-angle answer hold for any loop. It does not claim $S$ is conserved only in the adiabatic limit; it is exact, as the Casimir. It does not claim the spinor phase equals the classical angle: it is half of it, by the double cover.
+
+## Five-Sentence Summary
+
+1. A slowly cycled classical system's angle splits into a dynamical integral and Hannay's angle, the action-derivative of the Berry phase around the parameter cycle.
+2. The spin direction defines a rotor field, and Hannay's angle is the accumulated twist of the geodesic rotor about that direction.
+3. The twist integrates to the enclosed solid angle, and by Stokes' theorem with constant curvature this holds for every loop.
+4. The uniformly precessing field reproduces the solid angle by a different route, and the Foucault pendulum is the mechanical instance, turning at $2\pi\sin\theta_{\mathrm{lat}}$ per sidereal day.
+5. The spinor phase is half the vector angle by the double cover, the adiabatic invariant is the biquaternion norm, and the phase is classical throughout.
+
+## One-Sentence Version
+
+Hannay's angle is the classical geometric phase of a slowly cycled system, realised in the biquaternion algebra as the holonomy of the geodesic rotor on the sphere of directions and equal to the enclosed solid angle for every loop, with the spinor's Berry phase half of it by the double cover.
+
+## What This Simplification Omits
+
+- The adiabatic-theorem recap; the full perturbative derivation; the discussion of the sign's two conventions in detail; the coadjoint-orbit formulation; the notation table and further reading; the summary's itemised restatement.
+
+Kept: the claim; the symbol list; the split of the angle and Hannay's formula; the rotor field, geodesic rotor and twist integration; the connection, curvature, Stokes argument and robustness; the uniform-precession and Foucault checks with their numbers; the double cover and the Casimir invariant; the classical character; every non-claim.

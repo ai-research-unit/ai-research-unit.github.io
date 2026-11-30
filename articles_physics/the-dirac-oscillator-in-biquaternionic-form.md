@@ -1,5 +1,8 @@
 # __The Dirac Oscillator in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-dirac-oscillator-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Dirac oscillator is the relativistic quantum system obtained from the free Dirac Hamiltonian by the non-minimal substitution

@@ -1,5 +1,8 @@
 # __Canonical Quantization of the Biquaternion Dirac Field__
 
+----> <a href="../articles_physics_simplified/canonical-quantization-of-the-biquaternion-dirac-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Quantum Physics in Biquaternionic Form* raises, as the second of its list of open questions, a precise one:

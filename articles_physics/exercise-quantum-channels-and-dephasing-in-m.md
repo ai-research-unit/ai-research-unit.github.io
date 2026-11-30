@@ -1,5 +1,8 @@
 # __Exercise: Quantum Channels and Dephasing in M+__
 
+----> <a href="../articles_physics_simplified/exercise-quantum-channels-and-dephasing-in-m_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is one of a series of **worked exercises** on quantum physics in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$. Earlier exercises treated the kinematics of a qubit and of a pair of qubits; each was a single problem solved twice, once in the standard Hilbert-space formulation and once in the biquaternion formulation of the Hermitian subspace $\mathbb{B}_{\Psi}$. This exercise is different in structure. Its parent is the article *Quantum Channels and the Reversible/Irreversible Dichotomy*, which develops the general state map on $\mathbb{B}_{\Psi}$ — the quantum channel, its Kraus representation, complete positivity, the Choi matrix, and the reversible/irreversible dichotomy. The reader is assumed to have that formalism and is asked to apply it.

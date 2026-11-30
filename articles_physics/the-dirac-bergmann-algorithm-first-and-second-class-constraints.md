@@ -1,5 +1,8 @@
 # __The Dirac–Bergmann Algorithm: First- and Second-Class Constraints__
 
+----> <a href="../articles_physics_simplified/the-dirac-bergmann-algorithm-first-and-second-class-constraints_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** When a Legendre transform is singular, the Hamiltonian formulation does not fail: it gains constraints, and the constraints carry the whole of the gauge structure. The algorithm that extracts them — primary, then secondary by a consistency condition, then the split into first and second class, then the bracket that replaces the Poisson bracket — is Dirac's and Bergmann's, and in this corpus it does two jobs. It supplies the numbers that the fluid block's closure test has been quoting in components, and it distinguishes the polar frame from the gauge transformation, which is the distinction the criterion article could name but not derive.

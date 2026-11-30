@@ -1,5 +1,8 @@
 # __The Harmonic Oscillator in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-harmonic-oscillator-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The harmonic oscillator is the simplest quantum system with an infinite spectrum, and its algebra is completely explicit. A single mode is one complex degree of freedom, created and destroyed by operators $a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}$ with $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=1$; the Hamiltonian is $H=hf_{\mathrm{frq}}\,(a_{\mathrm{fop}}^{\dagger}a_{\mathrm{fop}}+\tfrac12)$, and the spectrum is $\frac{h}{2\pi}\,(n+\tfrac12)\,\omega$. The single complex degree of freedom is two real degrees of freedom, the two quadratures; the phase is a $\mathrm{U}(1)$, and the quadratic symmetries are the squeezing transformations forming the symplectic group $Sp(2,\mathbb{R})$.

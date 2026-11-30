@@ -1,5 +1,8 @@
 # __Why Biquaternions?__
 
+----> <a href="../articles_physics_simplified/why-biquaternions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 An element of the biquaternion algebra holds eight real numbers. The claim of this article is that this one algebra writes three bodies of physics — relativity, wave mechanics, and the fluid physics of the Dirac field — with one product, and that the physical content of the corpus is that product applied at successive levels.

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Dirac Equation in Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-dirac-equation-in-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article substitutes the complete polar decomposition into the coupled action of *The Lagrangian and the Coupled Dirac Equation* and reads what the substitution gives. It is the fourth member of the coupled quartet: the element equation, the polar equation, the element action, and this one.

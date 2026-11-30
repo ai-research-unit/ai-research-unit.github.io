@@ -1,5 +1,8 @@
 # __The s-Vector Representation of the Dirac Spinor in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-s-vector-representation-of-the-dirac-spinor-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Cartan observed that the spin group $\mathrm{Spin}(8)$ has three eight-dimensional real representations — the vector $8_v$ and the two half-spin representations $8_s, 8_c$ — and that they are permuted by an outer automorphism of order three, the *triality* of $D_4$. Triality itself is special to dimension eight: there, and only there, the three representations have the same dimension *and* an outer automorphism of order three permutes them, and the composition law that comes with the permutation is the octonion product.

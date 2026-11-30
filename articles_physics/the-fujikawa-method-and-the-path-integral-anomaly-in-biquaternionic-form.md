@@ -1,5 +1,8 @@
 # __The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article carries the Fujikawa derivation itself, and then runs it on one generation.** The measure, the Jacobian and the regulated trace are developed here rather than taken from a sector-free statement; what the sector adds is the content: the chiral spectrum of one generation, the representation each field carries, and the four conditions the anomaly must satisfy.

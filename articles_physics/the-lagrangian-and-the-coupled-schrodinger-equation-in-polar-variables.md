@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Schrödinger Equation in Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Lagrangian and the Schrödinger Equation in Polar Variables* computes the free polar Lagrangian exactly,

@@ -1,5 +1,8 @@
 # __The Strong-Field Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative__
 
+----> <a href="../articles_physics_simplified/the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The dilute instanton gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) has an energy and a vanishing trace. **What pressure does that gas exert, why is the answer not the $-1$ a vacuum-energy reading would give, and what would be needed for a pressure at all?**

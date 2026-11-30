@@ -1,5 +1,8 @@
 # __The Derivative, the Field and the Transform__
 
+----> <a href="../articles_physics_simplified/the-derivative-the-field-and-the-transform_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This entry reads the analysis block of the mathematical category.** Ten articles, one construction.

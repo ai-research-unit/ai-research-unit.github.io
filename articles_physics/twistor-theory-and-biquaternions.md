@@ -1,5 +1,8 @@
 # __Twistor Theory and Biquaternions__
 
+----> <a href="../articles_physics_simplified/twistor-theory-and-biquaternions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Twistor theory is the programme, initiated by Roger Penrose in the 1960s, that recasts spacetime physics in the complex geometry of a four-dimensional complex vector space, **twistor space** $T$ [Penrose 1967; Penrose and Rindler 1986]. Its elementary object, the **twistor**, is built from a pair of two-component Weyl spinors, and its central observation is that the conformal and null structure of complexified Minkowski space is encoded in the incidence geometry of twistors.

@@ -1,5 +1,8 @@
 # __The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-coupled-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article substitutes the complete polar decomposition into the coupled Klein–Gordon equation and reads what the substitution makes visible. It is the polar companion of *The Coupled Klein–Gordon Equation in Biquaternionic Form*, and it depends on that article for the equation, on *The Klein–Gordon Equation in Biquaternionic Polar Variables* for the word, the pair of real equations and the quantum potential, and on *The Complete Polar Decomposition of an N-Regular Biquaternion* for the word itself.

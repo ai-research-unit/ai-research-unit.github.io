@@ -1,5 +1,8 @@
 # __The Non-Relativistic Scalar's Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits__
 
+----> <a href="../articles_physics_simplified/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The Schrödinger fluid](schrodinger-fluid-equations-from-the-polar-action.html) is the scalar band with the relativistic limit taken. **What is its equation of state, what does the non-relativistic trace look like, and does the limit commute with the thermal average?**

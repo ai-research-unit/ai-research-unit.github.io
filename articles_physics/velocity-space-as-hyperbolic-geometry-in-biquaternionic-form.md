@@ -1,5 +1,8 @@
 # __Velocity Space as Hyperbolic Geometry in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A Lorentz boost is fixed by a velocity, so the set of boosts is the set of velocities; and that set is not a vector space. It has a boundary, the light cone, which no boost reaches; the composition of two boosts is not the parallelogram rule; and a closed path of boosts need not return the spin, the residue being the Wigner rotation. These three facts are one fact, and the fact is geometric: the velocity space of a massive particle is a **hyperbolic three-space of curvature $-1/c^2$**. In it the rapidity is the geodesic distance from rest, the light cone is the boundary at infinity, the velocity-addition law is the trigonometry of geodesic triangles, and the Wigner rotation is the curvature of the boost connection, with an angle equal to the hyperbolic area the loop encloses.

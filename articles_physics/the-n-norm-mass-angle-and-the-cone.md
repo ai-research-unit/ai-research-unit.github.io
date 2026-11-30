@@ -1,5 +1,8 @@
 # __The N Norm: Mass, Angle and the Cone__
 
+----> <a href="../articles_physics_simplified/the-n-norm-mass-angle-and-the-cone_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The question is what a product is allowed to change. The Hermitian norm of the previous entry is the measure that survives the largest group of motions of the algebra: left and right multiplication by the compact group leave it alone, and nothing larger does. The quaternionic norm answers the other question. It is the measure that survives multiplication itself, because it is the only one of the four with a product law,

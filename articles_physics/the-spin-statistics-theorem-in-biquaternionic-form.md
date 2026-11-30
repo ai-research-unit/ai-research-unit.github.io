@@ -1,5 +1,8 @@
 # __The Spin–Statistics Theorem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-spin-statistics-theorem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **spin–statistics theorem** is the statement that the spin of a field and the bracket that quantizes it are not independent. In a relativistic quantum field theory on Minkowski space whose inner product is positive definite and whose Hamiltonian is bounded below, a field of integer spin must be quantized with **commutators** and a field of half-integer spin with **anticommutators**: integer-spin fields are bosons, half-integer-spin fields are fermions. The theorem is a statement about the *choice of bracket*, not about the representation of the Lorentz group; the representation fixes the spin, and the theorem says that locality, positivity and Lorentz invariance together fix the bracket that goes with it.

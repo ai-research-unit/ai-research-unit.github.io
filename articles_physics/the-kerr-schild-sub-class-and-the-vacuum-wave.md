@@ -1,5 +1,8 @@
 # __The Kerr–Schild Sub-class and the Vacuum Wave__
 
+----> <a href="../articles_physics_simplified/the-kerr-schild-sub-class-and-the-vacuum-wave_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The frame route carries any Lorentzian metric, and its verdict is that the algebra contributes nothing beyond a bilinear form. There is one family of frames in which it contributes a little more, and it happens to be the family in which the exact solutions the corpus's neighbouring articles work with are written. It is the **Kerr–Schild form**,

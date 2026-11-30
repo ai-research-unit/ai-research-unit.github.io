@@ -1,5 +1,8 @@
 # __The Galilean Spin-Half Fluid: Intrinsic Moment, Larmor Precession and the Missing Density__
 
+----> <a href="../articles_physics_simplified/the-galilean-spin-half-fluid-an-intrinsic-moment-and-a-precession-without-a-density_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The band's fluid slot](../physics.html) states an absence for the classical spin-$\tfrac12$ carrier. **What does a classical intrinsic magnetic moment supply toward a fluid, and which objects are missing?**

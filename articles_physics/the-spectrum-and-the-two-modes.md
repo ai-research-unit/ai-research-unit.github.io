@@ -1,5 +1,8 @@
 # __The Spectrum and the Two Modes__
 
+----> <a href="../articles_physics_simplified/the-spectrum-and-the-two-modes_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The question is what a single element does when it multiplies. Left multiplication by $\tilde Q$ is a linear operator on the algebra, so it has eigenvalues and eigenspaces; the section computes them, decides when an eigenbasis exists, and classifies the elements for which it does not.

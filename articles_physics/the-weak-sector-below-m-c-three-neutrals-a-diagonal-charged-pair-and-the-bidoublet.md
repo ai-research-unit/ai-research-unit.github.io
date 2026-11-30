@@ -1,5 +1,8 @@
 # __The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level__
 
+----> <a href="../articles_physics_simplified/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Seven weak vector fields stand below the restructuring under five names: three neutral, $W^3_L$, $W^3_R$ and $B'$, and two charged pairs, $W_{+,L}$ with $W_{-,L}$ and $W_{+,R}$ with $W_{-,R}$, each pair one complex field. Two

@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Spin-One Fluid: The Frame Carries No Momentum__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-spin-one-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The spin-one fluid puts the wave number in the scale and not in the phase, because its word has no phase. [The Proca Equation in Biquaternionic Polar Variables](the-proca-equation-in-biquaternionic-polar-variables.html) states the fact that makes this article: a plane wave is a *constant frame* with an oscillating scale, so the whole of the spacetime dependence sits in $r$ and the boost is fixed. That is the exact opposite of the scalar and spinor rungs, where the wave number occupies the phase and the scale is momentum-free, and it inverts every mode statement of the three rungs below.

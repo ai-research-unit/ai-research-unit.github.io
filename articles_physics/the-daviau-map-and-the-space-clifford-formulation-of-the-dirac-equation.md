@@ -1,5 +1,8 @@
 # __The Daviau Map and the Space Clifford Formulation of the Dirac Equation__
 
+----> <a href="../articles_physics_simplified/the-daviau-map-and-the-space-clifford-formulation-of-the-dirac-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Daviau writes the Dirac equation as one equation for a general element of the biquaternion algebra. The formulation is called the space Clifford formulation. This article reads it in the corpus's conventions, and it is the third of the three equivalent rewritings of Dirac theory that the corpus records, beside the matrix formulation of *The Dirac Equation in Biquaternionic Form* and the spacetime-algebra formulation of *The Dirac–Hestenes Equation and Spacetime Algebra in Biquaternionic Form*. The equivalence of the three is the subject of a short paper of Fauser, whose statements this article transcribes.

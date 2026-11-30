@@ -1,5 +1,8 @@
 # __The Classical Coulomb Problem and Its Hidden SO(4) Symmetry in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-classical-coulomb-problem-and-its-hidden-so4-symmetry-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The classical Coulomb problem is the motion of a charged particle in the inverse-square electrostatic field of a fixed charge. Its force law,

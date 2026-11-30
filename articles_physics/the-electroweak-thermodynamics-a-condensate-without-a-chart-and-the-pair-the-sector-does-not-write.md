@@ -1,5 +1,8 @@
 # __The Electroweak Sector's Thermodynamics: The Doublet Chart, the Two Charges and the Free Energy the Sector Does Not Write__
 
+----> <a href="../articles_physics_simplified/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The electroweak case](../physics.html) has a scalar condensate and four connections, and its fluid slot carries the doublet chart. **What would a thermal state of that sector be, which charges would label it, and what does the corpus already know about the one charge that survives everything?**

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Electroweak Theory__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-electroweak-theory_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 What the corpus has and what it lacks. The corpus has the electroweak group, its hypercharge assignment, its doublet, its potential, its connection masses, its quotient and its parity lock. It does not have the electroweak Lagrangian in one display, and this family has no quantised electroweak theory at all. This article writes the one Lagrangian in its two phases — unbroken and broken — and states what the variational principle says about each.

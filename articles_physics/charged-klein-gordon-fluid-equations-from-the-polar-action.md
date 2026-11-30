@@ -1,5 +1,8 @@
 # __The Charged Klein–Gordon Fluid from the Polar Action: Two Shifted Slots and the Frame Untouched__
 
+----> <a href="../articles_physics_simplified/charged-klein-gordon-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Charged Spin-Zero Fluid](the-charged-spin-zero-fluid.html) reads the coupled Klein–Gordon equation and finds that the vorticity is the field strength and the charge density is the time component of the current. [The Lagrangian and the Coupled Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-coupled-klein-gordon-equation-in-polar-variables.html) writes the coupled action in the eight coordinates and reports that the connection shifts two slots and spares the frame.

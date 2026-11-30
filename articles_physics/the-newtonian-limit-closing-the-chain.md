@@ -1,5 +1,8 @@
 # __The Newtonian Limit: Closing the Chain__
 
+----> <a href="../articles_physics_simplified/the-newtonian-limit-closing-the-chain_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The preceding article fixed the source: the derivative of a matter action with respect to the frame is a symmetric rank-two array, and the dictionary that produces it was verified to one part in $10^{10}$. This article runs that source the rest of the way, through the transcribed field equation, to the one place where the framework's gravity can be checked against the oldest measurement in physics.

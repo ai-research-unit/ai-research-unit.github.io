@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Klein–Gordon Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The integral is the companion's and this article reads it in the chart. *The Path Integral and the Coupled Klein–Gordon Equation in Biquaternionic Form* builds the functional integral over central fields with the covariant derivative in the exponent, splits that exponent into three terms, and identifies the operator the Gaussian inverts. This article substitutes the complete polar decomposition and reads where the connection lands.

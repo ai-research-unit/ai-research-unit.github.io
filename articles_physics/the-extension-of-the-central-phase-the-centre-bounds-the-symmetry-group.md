@@ -1,5 +1,8 @@
 # __The Extension of the Central Phase: The Centre Bounds the Symmetry Group__
 
+----> <a href="../articles_physics_simplified/the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The framework's continuous symmetry is the **central phase**, the group of central unitaries

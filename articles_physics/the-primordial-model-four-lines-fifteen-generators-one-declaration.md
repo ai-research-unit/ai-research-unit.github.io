@@ -1,5 +1,8 @@
 # __The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three__
 
+----> <a href="../articles_physics_simplified/the-primordial-model-four-lines-fifteen-generators-one-declaration_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The model is one group.** One simple group acting on one four-dimensional complex space, with no second factor beside it.

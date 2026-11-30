@@ -1,5 +1,8 @@
 # __The Scalar's Two Indices: One Trace and the Count Sixteen__
 
+----> <a href="../articles_physics_simplified/the-scalars-two-indices-and-the-count-sixteen_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** How many real components does the scalar have, and which of its labels does the group act on?

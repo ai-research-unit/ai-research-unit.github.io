@@ -1,5 +1,8 @@
 # __The Hierarchy Problem and Naturalness__
 
+----> <a href="../articles_physics_simplified/the-hierarchy-problem-and-naturalness_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is standard physics, and one of the two places where the model is widely agreed to be incomplete from the inside. Nothing here is a framework result. The framework's contribution is stated in one section and consists of a *reason for silence*, which is worth having only because it is exact.

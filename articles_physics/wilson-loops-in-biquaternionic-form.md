@@ -1,5 +1,8 @@
 # __Wilson Loops in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/wilson-loops-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The connection's own field strength is not an observable. In the abelian theory $\tilde{F}$ is invariant, but in the non-abelian theory it transforms by conjugation, $\tilde{F}\mapsto Q\tilde{F}Q^{-1}$, and only its invariant combinations carry physical meaning. The simplest observable built from the connection is its **holonomy** around a closed curve — the Wilson loop — and it is the object that this article treats in the biquaternion framework.

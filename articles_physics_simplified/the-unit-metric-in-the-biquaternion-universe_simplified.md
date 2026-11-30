@@ -1,5 +1,8 @@
 # __The Unit Metric in the Biquaternion Universe (simplified)__
 
+----> <a href="../articles_physics/the-unit-metric-in-the-biquaternion-universe.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The series carries one metric, the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ — diagonal, all four coefficients $+1$, the matrix of the interval $\sum_{\imath}Q_{\imath}^{2}$ — and it is read off the multiplication table rather than postulated, leaves no index to raise, and makes the Lorentzian minus a fact of arithmetic instead of a convention each article must declare.
 
 ## The Load-Bearing Ideas
@@ -20,7 +23,7 @@ A frame carries a coordinate, not a metric: both the $\mathbb{B}$ frame and the 
 
 ### 2. The order is inverted: norm primitive, metric derived
 
-Two bilinear forms live on the algebra and differ in one slot. The plain form is $\mathrm{Sc}(\tilde Q_1\tilde Q_2)$; the quaternionic form conjugates the first slot, $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, and it is the one the quaternion conjugation supplies. On the base they read $\mathrm{Sc}(e_{\imath}e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ and $\mathrm{Sc}(e_{\imath}^{\natural}e_{\jmath})=\delta_{\imath\jmath}$, with $\varepsilon=(1,-1,-1,-1)$ the plain weight: the conjugation leaves the temporal unit and negates the three space units, so the two forms differ by the weight applied entrywise, and the weight squares to the identity. **The metric is what is left when the weight has been applied twice.**
+Two bilinear forms live on the algebra and differ in one slot. The plain form is $\mathrm{Sc}(\tilde Q_1\tilde Q_2)$; the quaternionic form conjugates the first slot, $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, and it is the one the quaternion conjugation supplies. On the base they read $\mathrm{Sc}(e_{\imath}e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ and $\mathrm{Sc}(e_{\imath}^{\natural}e_{\jmath})=\delta_{\imath\jmath}$, with $\varepsilon=(1,-1,-1,-1)$ the plain weight: the conjugation leaves the temporal unit and negates the three space units, so the two forms differ by the weight applied entrywise, and the weight squares to the identity. The metric is what is left when the weight has been applied twice.
 
 Solving the first display gives $\delta_{\imath\jmath}=\mathrm{Sc}(e_{\imath}e_{\jmath})/\mathrm{Sc}(e_{\imath}e_{\imath})$, since $\mathrm{Sc}(e_{\imath}e_{\imath})=\varepsilon_{\imath}$ and $\varepsilon_{\imath}^{2}=1$. Nothing on the right is a convention; the scalar part of a product of invertibles is computed from the multiplication.
 
@@ -57,8 +60,8 @@ What it costs: the $i$ is relocated rather than removed, sitting inside an objec
 
 ## Two Objections
 
-- **From gravity.** General relativity needs a metric that varies from point to point, so a constant identity cannot be the metric of spacetime. The two objects are different and the series keeps both: the unit metric is the flat form of the algebra at a point, the Gram matrix of the norm with constant coefficients, saying nothing about curvature; a curved metric is a field attaching the algebra to a manifold, carried by a tetrad. Curvature cannot reside in the algebra, which is the same at every point and whose norm has constant coefficients. The identity metric is not a rival of the dynamical $g_{\imath\jmath}(x)$ but the local flat form the dynamical metric reduces to at a point.
-- **From invariants.** Without a metric you cannot form an invariant or raise an index. The invariant is the norm, and the norm is a product: a boost is the rotor $B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ for a unit real vector $\vec u$ (with $\theta_{\mathrm{rpd}}$ the rapidity), acting by conjugation $\tilde Q\mapsto B\tilde Q B^{*}$, and the proof that the norm is fixed uses no metric, since $BB^{\natural}=1$ gives $B^{\natural}=B^{-1}$ and $B^{*}\bar B=\langle B^{*}\rangle_{\natural}=1$. As for the index, with $\delta$ the identity raising returns the same slot, so there is nothing to raise.
+- From gravity. General relativity needs a metric that varies from point to point, so a constant identity cannot be the metric of spacetime. The two objects are different and the series keeps both: the unit metric is the flat form of the algebra at a point, the Gram matrix of the norm with constant coefficients, saying nothing about curvature; a curved metric is a field attaching the algebra to a manifold, carried by a tetrad. Curvature cannot reside in the algebra, which is the same at every point and whose norm has constant coefficients. The identity metric is not a rival of the dynamical $g_{\imath\jmath}(x)$ but the local flat form the dynamical metric reduces to at a point.
+- From invariants. Without a metric you cannot form an invariant or raise an index. The invariant is the norm, and the norm is a product: a boost is the rotor $B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ for a unit real vector $\vec u$ (with $\theta_{\mathrm{rpd}}$ the rapidity), acting by conjugation $\tilde Q\mapsto B\tilde Q B^{*}$, and the proof that the norm is fixed uses no metric, since $BB^{\natural}=1$ gives $B^{\natural}=B^{-1}$ and $B^{*}\bar B=\langle B^{*}\rangle_{\natural}=1$. As for the index, with $\delta$ the identity raising returns the same slot, so there is nothing to raise.
 
 ## The Plain Weight Is Not the Metric
 

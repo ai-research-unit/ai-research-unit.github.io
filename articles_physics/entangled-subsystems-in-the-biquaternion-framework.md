@@ -1,5 +1,8 @@
 # __Entangled Subsystems in the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/entangled-subsystems-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Entanglement is the part of quantum physics where the conceptual debates are sharpest. The EPR argument, Bell's theorem, the measurement problem, the tension between instantaneous correlations and relativistic causality, and the dispute over whether "classical entanglement" deserves the name — all of these have been argued for decades, and none of them is settled. When a new formulation of quantum physics appears, it is natural to ask whether it brings new light to these debates.

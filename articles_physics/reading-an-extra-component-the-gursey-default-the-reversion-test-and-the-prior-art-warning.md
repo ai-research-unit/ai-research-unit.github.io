@@ -1,5 +1,8 @@
 # __Reading an Extra Component: The Gürsey Default, the Reversion Test, and the Prior-Art Warning__
 
+----> <a href="../articles_physics_simplified/reading-an-extra-component-the-gursey-default-the-reversion-test-and-the-prior-art-warning_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Every biquaternion reformulation of a standard equation doubles something. Replace the two-component spinor by a single element of the algebra and the element has more components than the field it replaced; promote the mass from a scalar to an element and the count rises again. The extra components have to be *read*, and the reading is not neutral: the same doubling can be presented as a discovery or as a bookkeeping artefact, and the two presentations differ by nothing in the algebra.

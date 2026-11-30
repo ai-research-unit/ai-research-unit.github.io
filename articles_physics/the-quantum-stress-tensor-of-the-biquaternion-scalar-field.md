@@ -1,5 +1,8 @@
 # __The Quantum Stress Tensor of the Biquaternion Scalar Field__
 
+----> <a href="../articles_physics_simplified/the-quantum-stress-tensor-of-the-biquaternion-scalar-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The energy, the energy flux and the stress of the biquaternion scalar field assemble into one Hermitian element, and the quantum potential is twice the scalar part of the amplitude stress inside it. The element is

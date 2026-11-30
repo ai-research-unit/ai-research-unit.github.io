@@ -1,5 +1,8 @@
 # __The Lagrangian and the Klein–Gordon Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-klein-gordon-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The variational parent states one sentence in passing and drops it. At its §*The Action on the Carrier and on the Algebra* it writes that for a constant $\tilde M$ the plane-wave problem becomes the eigenvalue problem $(\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, "whose four branches are the four eigenvalues". The sentence is stated, used as a remark about what a non-central coefficient would do, and not developed. This article develops it.

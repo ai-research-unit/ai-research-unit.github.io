@@ -1,5 +1,8 @@
 # __The Dirac Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-dirac-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The limit in one sentence. The word has four factors, its derivative has four brackets, and the limit assigns an order to each bracket: the phase's is order zero, the scale's and the frame's are order one, and the terms quadratic in them are order two.

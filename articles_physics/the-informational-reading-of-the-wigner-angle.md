@@ -1,5 +1,8 @@
 # __The Informational Reading of the Wigner Angle__
 
+----> <a href="../articles_physics_simplified/the-informational-reading-of-the-wigner-angle_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A frame change is not an operation on a state. It moves the observer, and the state is what it is; what the observer registers changes because the observables have been carried, not because the state has been transformed. The informational sector says something sharper than that, and it says it about the *product* of two frame changes rather than about one.

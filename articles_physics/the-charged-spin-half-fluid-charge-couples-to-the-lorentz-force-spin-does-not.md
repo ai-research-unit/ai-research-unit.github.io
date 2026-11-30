@@ -1,5 +1,8 @@
 # __The Charged Spin-Half Fluid: Charge Couples to the Lorentz Force, Spin Does Not__
 
+----> <a href="../articles_physics_simplified/the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The charge reaches the momentum and the frame's rapidity, and it cannot reach the spin. That is the whole of what the coupling does to the spin-half fluid, and the article's work is to draw out what follows: the velocity is still an invertible element, the vorticity is still the frame's, the spin direction is still invariant and still coupling-blind, and the three open items of the free article — no vorticity transport law, no closure, no spin dynamics in a background — survive the coupling untouched. The charge adds a force and an angle shift; it does not add a constitutive law.

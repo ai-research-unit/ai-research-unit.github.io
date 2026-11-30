@@ -1,5 +1,8 @@
 # __The Complete Action of the Standard Model: The Integral of the Density__
 
+----> <a href="../articles_physics_simplified/the-complete-action-of-the-standard-model-the-integral-of-the-density_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) writes the broken-phase density once: eight lines, forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. **What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?**

@@ -1,5 +1,8 @@
 # __The Third Polarization and the Self-Dual Split of the Massive Field Strength__
 
+----> <a href="../articles_physics_simplified/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The self-dual and anti-self-dual split is the framework's home for integer spin. On a real field strength the Hodge dual acts as $-\,$left multiplication by the central imaginary, its projectors decompose the complexified vector part into two three-dimensional complex spaces, and the two halves are the two representations $(1,0)$ and $(0,1)$ of the Lorentz group — two pure spin-one multiplets with no scalar admixture. For the massless field the halves are the two helicities: $\vec E+ic\vec B$ carries helicity $+1$, $\vec E-ic\vec B$ carries helicity $-1$, and the longitudinal direction belongs to the propagation vector, where the redundancy removes it.

@@ -1,5 +1,8 @@
 # __Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary__
 
+----> <a href="../articles_physics_simplified/bures-isometries-of-the-bloch-ball_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The state space of the informational sector carries two metrics, and they disagree about which transformations are motions. The Cayley–Klein metric is preserved by every congruence, so its isometry group is the whole six-dimensional group of the sector. The Bures metric is preserved by the rotations alone, so its isometry group is three-dimensional. The gap between the two is not a matter of taste. It is the gap between frames and channels, and it has a one-line proof.

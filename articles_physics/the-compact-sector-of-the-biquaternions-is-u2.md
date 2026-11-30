@@ -1,5 +1,8 @@
 # __The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators__
 
+----> <a href="../articles_physics_simplified/the-compact-sector-of-the-biquaternions-is-u2_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles *Non-Abelian Connections in Biquaternionic Form* and *Instantons and Solitons in Biquaternionic Form* build their Yang–Mills theory on the compact factor

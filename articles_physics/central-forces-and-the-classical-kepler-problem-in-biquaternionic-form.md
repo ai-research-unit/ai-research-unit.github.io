@@ -1,5 +1,8 @@
 # __Central Forces and the Classical Kepler Problem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/central-forces-and-the-classical-kepler-problem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Kepler problem is the motion of a particle in the inverse-square force $F(r) = -\kappa/r^2$. For the gravitational two-body problem the constant is $\kappa = GMm$, and the problem is the historical origin of both Newtonian gravitation and the calculus of central forces. The preceding article of this subcategory has set the stage: the configuration is a real vector in the material sector, a central force commutes with the position, the angular momentum is $\vec L = \tfrac12[\vec r,\vec p]$, and the orbit is governed by Binet's equation. This article solves the Kepler problem in that language.

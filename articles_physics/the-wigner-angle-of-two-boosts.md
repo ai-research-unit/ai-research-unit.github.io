@@ -1,5 +1,8 @@
 # __The Wigner Angle of Two Boosts: Closed Form, Axis and Composition__
 
+----> <a href="../articles_physics_simplified/the-wigner-angle-of-two-boosts_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Two frame changes compose to a frame change and a rotation. The rotation is one angle, and the addition of velocities is not associative because of it. This article computes that angle, its axis and the laws it obeys.

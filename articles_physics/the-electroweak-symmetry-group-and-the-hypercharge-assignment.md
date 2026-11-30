@@ -1,5 +1,8 @@
 # __The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$__
 
+----> <a href="../articles_physics_simplified/the-electroweak-symmetry-group-and-the-hypercharge-assignment_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The claim. The electroweak factor of the Standard Model is $SU(2)_L\times \mathrm{U}(1)_Y$, and the hypercharges of the fifteen fields of one generation are not chosen one by one. They are the solution of a system of four equations, and the system has exactly three solution rays. This article writes the group, writes the system, solves it, and shows that one of the three rays is the observed assignment and one is excluded.

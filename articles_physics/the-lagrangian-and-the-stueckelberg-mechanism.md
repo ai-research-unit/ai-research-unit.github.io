@@ -1,5 +1,8 @@
 # __The Lagrangian and the Stueckelberg Mechanism__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-stueckelberg-mechanism_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the Stueckelberg action for a massive abelian vector and shows that its two ways of counting the same physics — the unitary fixing condition and the covariant fixing conditions — are two readings of one functional. It is the action-first companion of *The Stueckelberg Mechanism in Biquaternionic Form*, which states the mechanism and the degree-of-freedom count; this article asks what action makes a mass term invariant, and at what price.

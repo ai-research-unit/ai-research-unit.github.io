@@ -1,5 +1,8 @@
 # __The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame and Fifteen Ordinary Continuities__
 
+----> <a href="../articles_physics_simplified/the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The $\mathrm{SU}(4)$ fluid article](su4-fluid-equations-from-the-primordial-action.html) reads the action above VR as one fluid: fifteen vorticity potentials, a four-component condensate whose frame is the velocity, and one covariant continuity whose ordinary version fails. **What happens to that fluid when the coupling is set to zero?**

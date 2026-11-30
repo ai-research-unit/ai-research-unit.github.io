@@ -1,5 +1,8 @@
 # __Integrating Out, Matching and the Dictionary: From One Member of the Family to Another__
 
+----> <a href="../articles_physics_simplified/integrating-out-and-matching-from-one-effective-field-theory-to-another_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** A member of the family of [the parameterised action](the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram.html) can be *derived* from another member, rather than postulated beside it, by two operations performed in a fixed order. First the field whose scale lies outside the regime of interest is integrated out. Then the coefficients of what remains are fixed by requiring that it reproduce the parent's observables to the required order. The first operation alone gives a density with undetermined coefficients; the second alone gives coefficients with no origin; together they define what it means for one rung to stand on another. **A third operation, running, moves the coefficients between labels, and it is not part of either.**

@@ -1,5 +1,8 @@
 # __Biquaternion Physical Interpretation of Operator Chirality__
 
+----> <a href="../articles_physics_simplified/biquaternion-physical-interpretation-of-operator-chirality_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** What does the operator chirality of the biquaternion algebra predict, and what does it leave to physics?

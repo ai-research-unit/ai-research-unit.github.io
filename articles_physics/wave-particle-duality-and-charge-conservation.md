@@ -1,5 +1,8 @@
 # __Wave–Particle Duality and Charge Conservation: The Cokernel of Maxwell's Symbol__
 
+----> <a href="../articles_physics_simplified/wave-particle-duality-and-charge-conservation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Charge conservation is the cokernel of Maxwell's symbol. Off the light cone the symbol maps the three complex directions of the field strength into the four of the algebra, and the single direction it misses is read by one functional. That functional is the transform of $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)$, and its vanishing is the continuity equation. Charge conservation is therefore not a second law standing beside the field equation. It is the one condition the field equation places on its source, and the cokernel is where that condition lives. The word "is" names an identification through the dual, not an identity of two objects. The cokernel is a quotient and charge conservation is the vanishing of one functional on the source, and §*The cokernel is a space of multipliers* makes them the same piece of data.

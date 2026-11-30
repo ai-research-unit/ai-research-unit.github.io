@@ -1,5 +1,8 @@
 # __The Lagrangian and the Klein–Gordon Equation__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-klein-gordon-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Klein–Gordon Equation in Biquaternionic Form* writes the equation as

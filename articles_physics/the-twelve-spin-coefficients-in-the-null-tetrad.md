@@ -1,5 +1,8 @@
 # __The Twelve Spin Coefficients in the Null Tetrad__
 
+----> <a href="../articles_physics_simplified/the-twelve-spin-coefficients-in-the-null-tetrad_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A frame is not a theory. The null tetrad of the companion article is a choice of four legs at a point, and a connection is what a derivative needs in order to compare legs at neighbouring points. In a frame the connection appears as its coefficients, and this article writes them in the framework's tetrad, counts them three times, and derives the one piece of structure the count does not show: the twelve fall into three groups of four, and the grouping is the multiplication table $lm=\sigma m$, $ml=0$ read as a statement about derivatives.

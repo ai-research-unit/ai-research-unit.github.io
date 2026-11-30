@@ -1,5 +1,8 @@
 # __Frame-Dependent Entanglement and Relativistic Quantum Information in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/frame-dependent-entanglement-and-relativistic-quantum-information-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Entanglement is a property of a joint state, and a change of inertial frame is a change of the joint state. It is therefore not obvious that the entanglement of two particles should be the same for two observers in relative motion, and the relativistic quantum information literature has established that in general it is not: the reduced entropy of a particle's spin is frame-dependent when its momentum is uncertain, and the spin entanglement of a pair of wave packets changes under a boost. The mechanism is not a direct action of the boost on the spin. It is the **momentum dependence of the Wigner rotation**: at definite momentum a Lorentz transformation acts on the spin by a $*$-unitary element of the little group, and a momentum-independent $*$-unitary cannot change entanglement; when the momentum is a superposition, the Wigner rotation differs from branch to branch, the boost correlates spin with momentum, and tracing the momentum leaves a spin state whose entanglement has changed.

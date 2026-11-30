@@ -1,5 +1,8 @@
 # __Exercise: Duality Rotation and the Riemann–Silberstein Vector__
 
+----> <a href="../articles_physics_simplified/exercise-duality-rotation-and-the-riemann-silberstein-vector_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is an exercise in the electromagnetism series. It applies *The Field-Strength Biquaternion and Its Invariants* and its parent *Maxwell's Equations in the Biquaternionic Formulation*: the field-strength biquaternion, the Riemann–Silberstein vector, the two invariants, the duality rotation, the energy density and the Poynting vector are inherited from those articles unchanged. The universal three — *Introduction to the Biquaternion Universe*, *Four-Vectors and the Interval* and *States, Observables and the Born Weight* — supply the algebra and the fixed-point subspace names.

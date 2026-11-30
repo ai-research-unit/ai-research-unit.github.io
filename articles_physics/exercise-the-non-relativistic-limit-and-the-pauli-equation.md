@@ -1,5 +1,8 @@
 # __Exercise: The Non-Relativistic Limit and the Pauli Equation__
 
+----> <a href="../articles_physics_simplified/exercise-the-non-relativistic-limit-and-the-pauli-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is one of the worked exercises attached to the article *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*. That article states the two forms of the biquaternion Dirac equation, constructs the plane-wave solutions of the one-sided pair, and carries the pair into the non-relativistic regime far enough to exhibit the Pauli equation and the gyromagnetic factor $g=2$. This exercise takes the limiting procedure as given and executes it in full: every order that contributes to the first corrections is kept, every coefficient is derived, and every claim is checked.

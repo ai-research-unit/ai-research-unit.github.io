@@ -1,5 +1,8 @@
 # __Jets, the QCD Cross Section and the Infrared Structure__
 
+----> <a href="../articles_physics_simplified/jets-the-qcd-cross-section-and-the-infrared-structure_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest boundary in this corpus: by [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html), no compact algebra inside $\mathbb{B}$ has real dimension above four and no $\mathbb{B}$-module has odd complex dimension, so neither $SU(3)$ nor a triplet is available. The strong sector is transcribed, and this article is the one where the transcription has to confront the fact that its own perturbation series is divergent term by term.

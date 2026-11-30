@@ -1,5 +1,8 @@
 # __The Vorticity Form and the Irrotational Condition__
 
+----> <a href="../articles_physics_simplified/the-vorticity-form-and-the-irrotational-condition_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Irrotationality is not an assumption about how fluids behave; it is the statement that three components of the velocity are one datum. A flow whose curl vanishes is the gradient of a scalar, so its three velocity components are the three derivatives of one function. A flow whose curl does not vanish carries two further numbers at each point, and those two numbers have no place in a description that carries only a density and a potential. This article states the obstruction, states the exception, and says which curl is meant.ne case the algebra was built for.

@@ -1,5 +1,8 @@
 # __Confinement and the Loss of Partonic Information in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Confinement is the statement that the non-singlet degrees of freedom of a non-abelian connection theory do not appear in the spectrum. No isolated quark and no isolated gluon is an asymptotic state; the observable particles are singlets, and the strong interaction becomes strong at long distances rather than weak. The standard diagnostic is the **Wilson loop**: the holonomy of the connection around a closed curve, whose expectation value distinguishes a **perimeter law**, in which the loop can be screened, from an **area law**, in which the flux is confined to a tube and the potential between two sources rises linearly with their separation.

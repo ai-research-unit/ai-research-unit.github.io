@@ -1,5 +1,8 @@
 # __The Five Weyl Scalars: Ten Real Components, One Quartic__
 
+----> <a href="../articles_physics_simplified/the-five-weyl-scalars-ten-real-components-one-quartic_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Weyl tensor is the part of the curvature that the field equations do not fix at a point: the trace-free part of the Riemann tensor, ten real components, carrying the tidal and gravitational-wave content of a spacetime and vanishing identically in conformally flat ones. The Newman–Penrose formalism resolves it in the null tetrad into five complex scalars, and the resolution is a bijection rather than a projection — ten real numbers in, ten real numbers out, in two notations.

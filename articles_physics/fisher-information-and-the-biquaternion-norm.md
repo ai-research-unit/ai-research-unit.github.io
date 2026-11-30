@@ -1,5 +1,8 @@
 # __Fisher Information and the Biquaternion Norm__
 
+----> <a href="../articles_physics_simplified/fisher-information-and-the-biquaternion-norm_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Fisher information is the geometric measure of information. For a family of probability distributions labelled by a parameter, it measures how sharply the parameter can be resolved by sampling the distribution, and the Cramér–Rao bound turns it into a limit on the precision of any estimator. Read as a quadratic form, it is the metric of the family: the statistical distance between two nearby members, and the second derivative of the relative entropy.

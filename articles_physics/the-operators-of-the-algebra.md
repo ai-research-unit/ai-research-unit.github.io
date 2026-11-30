@@ -1,5 +1,8 @@
 # __The Operators of the Algebra__
 
+----> <a href="../articles_physics_simplified/the-operators-of-the-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the thirteenth section of the mathematical category: the algebra acting on itself.

@@ -1,5 +1,8 @@
 # __Kramers Degeneracy and Antiunitary Symmetry in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/kramers-degeneracy-and-antiunitary-symmetry-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A symmetry that reverses time is not represented by a $*$-unitary operator on the state space; it is represented by an **antiunitary** one, and that one word carries the whole of Kramers' theorem. The companion article *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form* establishes that the biquaternion algebra carries three antilinear involutions — complex conjugation $\bar{\cdot}$, Hermitian conjugation ${}^{*}$, and the anti-Hermitian conjugation $\flat=-{}^{*}$ — alongside the *linear* quaternion conjugation, that their fixed spaces are four distinct subspaces, and that the algebra's real structure $\flat$ and the module's charge conjugation $\mathcal{C}$ are **different real structures on different spaces**. The companion article *Spin-1/2 Quantum Physics in Biquaternionic Form* and the spin–statistics companion fix the $2\pi$ covering sign. This article puts those two ingredients together.

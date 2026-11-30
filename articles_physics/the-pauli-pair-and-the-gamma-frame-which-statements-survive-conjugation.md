@@ -1,5 +1,8 @@
 # __The Pauli Pair and the Gamma Frame: Which Statements Survive Conjugation__
 
+----> <a href="../articles_physics_simplified/the-pauli-pair-and-the-gamma-frame-which-statements-survive-conjugation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Pauli pair is the $2\times2$ image and its $4\times4$ tensor lift, built in the Peirce frame of a root; the gamma frame is the five generators of the complexified Dirac algebra, written inside $M_4(\mathbb{C})$.

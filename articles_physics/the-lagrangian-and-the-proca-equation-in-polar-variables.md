@@ -1,5 +1,8 @@
 # __The Lagrangian and the Proca Equation in Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article substitutes the polar word of the material sector into the Proca action and reads the result. It is the polar companion of *The Lagrangian and the Proca Equation*, and it depends on three articles: *The Proca Equation in Biquaternionic Polar Variables* for the word and the equation in the chart, that element-form Lagrangian article for the action, and *The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane* for the carrier.

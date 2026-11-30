@@ -1,5 +1,8 @@
 # __Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order__
 
+----> <a href="../articles_physics_simplified/particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The algebra has three carriers and they are not on the same footing. One of them costs nothing: the real vector part $\mathfrak{k}\subset\mathbb{B}_{V}$, on which the algebra acts by conjugation, is there before any frame is chosen and stays the same subspace in every frame. The second costs one idempotent: the minimal left ideal $\mathbb{B}\tilde\Pi$ exists only once an axis is chosen, and the axis is a frame and not a datum. The third is the answer to a question about the first two: the centre is what the conjugation cannot move, and it is therefore named without any choice at all. **The order in which the corpus can build its physics — the operator, then the state, then the invariant — is the order of what each carrier costs, and this article states the criterion, checks it on the three carriers, and reads the particle content in it.**

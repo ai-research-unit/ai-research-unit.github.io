@@ -1,5 +1,8 @@
 # __The Algebrodynamical Programme: Nonlinear Cauchy–Riemann Conditions, Self-Quantized Charge, and Induced Causal Geometry__
 
+----> <a href="../articles_physics_simplified/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The algebrodynamical programme of Vladimir Kassandrov and his collaborators takes the quaternion and biquaternion algebra as the **primary** object and asks what equation a differentiable function of an algebraic variable obeys. The answer is not the Fueter equation and not the Dirac equation. It is a **nonlinear** generalisation of the Cauchy–Riemann conditions, whose integrability conditions turn out to be the free Maxwell and Yang–Mills equations, and whose singular solutions the programme reads as particles — with their electric charge, in the programme's headline claim, **self-quantized**.

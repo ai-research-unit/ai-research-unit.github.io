@@ -1,5 +1,8 @@
 # __The Two Sectors: The Hermitian Split and the Four Bridges__
 
+----> <a href="../articles_physics_simplified/the-two-sectors-the-hermitian-split-and-the-four-bridges_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra splits into the eigenspaces of Hermitian conjugation,

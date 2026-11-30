@@ -1,5 +1,8 @@
 # __Redundancy and the Information in the Orbit in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/redundancy-and-the-information-in-the-orbit-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The minimal coupling in biquaternionic form localizes the central phase of the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ and finds that the price of locality is a connection. Under a phase function $\Gamma$ the connection transforms as

@@ -1,5 +1,8 @@
 # __The Action as Input: The Quadratic Part, the Interaction Part, and the Truncation__
 
+----> <a href="../articles_physics_simplified/the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The first operation of the Lagrangian method is a truncation, not a computation. For the situation at hand — the fields it contains, the group they carry, the derivative order the density may reach — one writes down every term the filters admit up to a stated degree: the kinetic terms, the mass terms, the fixing terms, the ghost terms, every interaction monomial, and the source. The list is finite because the degree bound cuts it, and the cut is the truncation. It is then grouped by degree in the field. What is cut is cut at a stated degree, and its size is stated with it.

@@ -1,5 +1,8 @@
 # __Superdense Coding in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/superdense-coding-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Superdense coding is the protocol by which one qubit, sent from Alice to Bob, carries two classical bits, provided the two parties share a maximally entangled pair beforehand. It is the operational proof that entanglement is a resource for classical communication: a single qubit can transmit at most one bit on its own, and the shared entanglement doubles that. The protocol is the dual of quantum teleportation, which uses two classical bits and a shared entangled pair to transmit one qubit.

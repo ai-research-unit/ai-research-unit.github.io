@@ -1,5 +1,8 @@
 # __The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It and Three Kinds of Absence__
 
+----> <a href="../articles_physics_simplified/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The derivative cut](the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) says the eleven rows are every operator of dimension four or below, and that the cut is therefore the premise rather than a corner beside the others. **What does the cut admit, what does it exclude, and what in the ledger is absent for a reason other than the cut?**

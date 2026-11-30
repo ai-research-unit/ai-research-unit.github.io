@@ -1,5 +1,8 @@
 # __The Biquaternion D'Alembertian and Its Green's Functions__
 
+----> <a href="../articles_physics_simplified/the-biquaternion-dalembertian-and-its-greens-functions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Every relativistic equation of this series is built from a single operator. The Klein–Gordon equation writes it with a scalar mass term, the Dirac equation uses its first-order square root, Maxwell's equations use the same square root on a bivector-valued field, and the retarded potentials use its inverse. That operator is the **biquaternion d'Alembertian**

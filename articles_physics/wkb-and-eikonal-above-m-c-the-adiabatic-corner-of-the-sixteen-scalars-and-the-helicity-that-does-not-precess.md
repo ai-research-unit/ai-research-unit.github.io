@@ -1,5 +1,8 @@
 # __WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess__
 
+----> <a href="../articles_physics_simplified/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** [The adiabatic corner of the approximation lattice](wkb-and-eikonal-the-adiabatic-corner.html) moves two coordinates together, the loop order and the adiabatic ratio, and produces three things: a phase carried along a trajectory, an amplitude transported by the current, and a spin precessed by the BMT equation. **Above $M_{\mathrm{VR}}$ the first two survive for the scalar sector and the third does not exist.** A massless fermion has no rest frame, so its spin is its helicity, and helicity is conserved by the vector-like coupling. **The corner transfers with two of its three pieces, and one of the two collapses into a corner the section already has.**

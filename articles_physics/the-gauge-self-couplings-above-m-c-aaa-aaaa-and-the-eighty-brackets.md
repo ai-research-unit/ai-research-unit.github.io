@@ -1,5 +1,8 @@
 # __The Gauge Self-Couplings Above $M_{\mathrm{VR}}$: $AAA$, $AAAA$ and the Eighty Brackets__
 
+----> <a href="../articles_physics_simplified/the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Row $1$ is one number, $-\tfrac14\sum_{a}F_{a,\imath\jmath}F_{a,\imath\jmath}$. **What interactions does one number contain?** This article expands the row and counts them.

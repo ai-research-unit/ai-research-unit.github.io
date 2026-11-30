@@ -1,5 +1,8 @@
 # __Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature__
 
+----> <a href="../articles_physics_simplified/quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article establishes where the quantisation of the gravitational sector stands, and the result fits in one sentence: there is no quantisation of the gravitational sector here, and the reason is structural rather than unfinished. Quantisation presupposes an action, a field, a conjugate momentum and a constraint algebra, and the gravity series supplies none of them, so the canonical chain has no first link. The companion article on the field equations establishes the prior step — that even the linearised equation is transcribed rather than derived — so the quantisation question sits downstream of a gap that is already open.

@@ -1,5 +1,8 @@
 # __The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters__
 
+----> <a href="../articles_physics_simplified/the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The domain.** **The Standard Model exists below VR only.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*: above it the group is $\mathrm{SU}(4)$ and the fifteen directions are massless, below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the forty-seven rows below are the theory. **Every row here is a below-VR object**, and no row of this census exists above VR.

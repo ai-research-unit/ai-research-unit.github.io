@@ -1,5 +1,8 @@
 # __The Higgs Self-Pieces: Two Couplings and One Quartic__
 
+----> <a href="../articles_physics_simplified/the-higgs-self-pieces-two-couplings-and-one-quartic_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Two pieces of the list contain the scalar three and four times over,

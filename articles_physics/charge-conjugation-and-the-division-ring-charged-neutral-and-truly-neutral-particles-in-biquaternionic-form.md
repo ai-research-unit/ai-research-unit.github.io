@@ -1,5 +1,8 @@
 # __Charge Conjugation and the Division Ring: Charged, Neutral and Truly Neutral Particles in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/charge-conjugation-and-the-division-ring-charged-neutral-and-truly-neutral-particles-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Charge conjugation is the discrete operation that exchanges a particle with its antiparticle. On the biquaternion algebra it is written on the element, $Q_{\mathrm c}=-e_y\bar Qe_y$: the coefficient conjugation, followed by a two-sided product by a fixed product of invertibles. The companion article *The CPT Theorem in Biquaternionic Form* builds the same operation and finds that its internal factor is the single spatial unit $-e_y$, which is anti-Hermitian, so it lies in the material sector $\mathbb{B}_{\Phi}$ and not in the Hermitian one $\mathbb{B}_{\Psi}$. The present article asks the question that computation cannot answer: **when is $C$ trivial?** A symmetry that acts as the identity on the algebra exchanges nothing there; the class of particles on which charge conjugation acts trivially has a name — the **truly neutral** particles — and a place in physics: the photon, the $Z$ boson, and the neutral mesons $\pi_{0}$, $\digamma_{\mathrm{mes}}$ and the phi meson.

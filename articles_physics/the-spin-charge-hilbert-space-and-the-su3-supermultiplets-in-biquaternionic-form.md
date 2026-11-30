@@ -1,5 +1,8 @@
 # __The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The framework carries the Lorentz group and its spinor module, and its minimal coupling article reaches the compact group $\mathrm{SU}(2)$ inside the material sector. It does not carry $\mathrm{SU}(3)$: the companion *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* shows that the algebra's own compact structure stops at $\mathrm{SU}(2)$, and *The Gluon: An Octet Inside the Carrier's Group* states the cost of embedding beyond it. Yet the Standard Model's particle content is organised by $\mathrm{SU}(3)$ and $\mathrm{SU}(2)$ multiplets, and the spinor-structure programme supplies a way to write that content as vectors of a single Hilbert space built from **spin multiplets** and **charge multiplets**. It is worth recording because it is the bridge the programme builds between the spinor structure and the particle classification, and because it makes explicit which parts of the classification the framework can host and which it can only transcribe.

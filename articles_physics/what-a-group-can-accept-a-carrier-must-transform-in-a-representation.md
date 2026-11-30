@@ -1,5 +1,8 @@
 # __What a Group Can Accept: A Carrier Must Transform in a Representation__
 
+----> <a href="../articles_physics_simplified/what-a-group-can-accept-a-carrier-must-transform-in-a-representation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** **Each group decides which of the three carriers exist for it.** The algebra fixes the bound — three spins and no fourth — and the group fixes the content inside that bound: $\mathrm{SU}(3)$ has a spinor and a vector and **no scalar**, $\mathrm{U}(1)$ has a vector and **nothing else**, $\mathrm{SU}(2)\times\mathrm{U}(1)$ has **all three**. **A sector's spin roster is therefore a fact about its group, not a slice of a universal list.** The mechanism is a matching condition — the group must have a representation of the carrier's dimension and reality type — but the output is the sector's carrier content, and that content is what this article exists to state.

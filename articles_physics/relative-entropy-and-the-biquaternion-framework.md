@@ -1,5 +1,8 @@
 # __Relative Entropy and the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/relative-entropy-and-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Relative entropy** is the basic information-theoretic quantity of quantum theory. Given two states $\rho$ and $\sigma$ of a system, it measures how well the two can be told apart, and it does so in a way that is monotone under every physical process: discarding information never increases it. In the finite-dimensional setting it is Umegaki's quantity

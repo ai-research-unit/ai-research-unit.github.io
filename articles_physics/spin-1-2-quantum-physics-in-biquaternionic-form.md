@@ -1,5 +1,8 @@
 # __Spin-1/2 Quantum Physics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/spin-1-2-quantum-physics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ is isomorphic, as an algebra, to the algebra $M_2(\mathbb{C})$ of $2 \times 2$ complex matrices ([Matrix Representations Conventions](matrix-representations-conventions.html)). This is a structural fact: two algebras that are isomorphic have the same abstract structure, and any statement about one translates into a statement about the other.

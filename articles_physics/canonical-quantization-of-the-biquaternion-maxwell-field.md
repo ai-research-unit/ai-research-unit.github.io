@@ -1,5 +1,8 @@
 # __Canonical Quantization of the Biquaternion Maxwell Field__
 
+----> <a href="../articles_physics_simplified/canonical-quantization-of-the-biquaternion-maxwell-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Canonical Quantization of the Biquaternion Dirac Field* closes by calling its own extension **not canonical**. The part of it that works is the standard canonical quantization of the Dirac field, transcribed onto the biquaternion plane waves of the parent solution article; the part that would be genuinely biquaternionic — a $\mathbb{B}$-intrinsic Lagrangian, a native Fock space, the embedding of the $\mathbb{Z}/2$ fermion-parity grading in the algebra — is left open. It leaves the second-quantization question open for any field, and this article takes that question up for the framework's other classical field.

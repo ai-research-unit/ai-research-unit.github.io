@@ -1,5 +1,8 @@
 # __The Non-Uniqueness of the Spin-Half Fluid__
 
+----> <a href="../articles_physics_simplified/the-non-uniqueness-of-the-spin-half-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The word is a section of a map and not the map, and "the spin-half fluid" is three choices made on top of it. The map takes eight parameters to one element. The word chooses the ranges that make the map injective, and it chooses nothing else: every fluid variable is a function of the element and none of the element. That is what makes the reading a re-coordinatisation. What it does not do is fix the fluid, because a fluid also needs a density normalisation, a split of the current into a transport and a bound part, and a transport equation for the spin. The algebra supplies the first two up to a choice and does not supply the third at all.

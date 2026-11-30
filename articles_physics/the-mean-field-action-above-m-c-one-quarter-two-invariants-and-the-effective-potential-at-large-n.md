@@ -1,5 +1,8 @@
 # __The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$__
 
+----> <a href="../articles_physics_simplified/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The mean-field corner](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) states that its free energy is a function of two invariants and that the mean field is zero. **Which action does that corner evaluate, what does "large $N$" do to the potential, and what is the size of the correction it neglects?**

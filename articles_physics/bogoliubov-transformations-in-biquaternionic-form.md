@@ -1,5 +1,8 @@
 # __Bogoliubov Transformations in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/bogoliubov-transformations-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **Bogoliubov transformation** is a linear canonical transformation of creation and annihilation operators that mixes the two: it replaces the ladder $(a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger})$ by

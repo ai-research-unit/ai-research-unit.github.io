@@ -1,5 +1,8 @@
 # __Relativistic Mechanics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/relativistic-mechanics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The equations of relativistic mechanics — the four-position, the invariant interval, the four-velocity, the four-momentum, the mass-shell relation, the four-force, the action, the conserved current, and the relativistic wave equations — are usually written in the language of four-vectors and Minkowski tensors. This article expresses them in the biquaternion algebra $\mathbb{B} = \mathbb{C} \otimes_\mathbb{R} \mathbb{H}$, using the $i r'_t$ convention in which the complex time coordinate absorbs the minus sign of the Minkowski metric.

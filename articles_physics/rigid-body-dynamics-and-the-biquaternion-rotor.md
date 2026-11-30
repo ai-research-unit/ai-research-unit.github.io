@@ -1,5 +1,8 @@
 # __Rigid-Body Dynamics and the Biquaternion Rotor__
 
+----> <a href="../articles_physics_simplified/rigid-body-dynamics-and-the-biquaternion-rotor_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The rotation group of three-dimensional space is the group $SO(3)$ of orientation matrices, and the motion of a rigid body is a path in that group. Describing the path by a matrix, or by Euler angles, obscures two things: the composition law is matrix multiplication, and the group is not simply connected. Both are transparent in the quaternion description. Unit quaternions form the group $SU(2)$, which is the **double cover** of $SO(3)$; the orientation is a unit quaternion, the composition of rotations is quaternion multiplication, and the double cover exhibits the spinor sign — a rotation by $2\pi$ returns the orientation but sends the rotor to its negative.

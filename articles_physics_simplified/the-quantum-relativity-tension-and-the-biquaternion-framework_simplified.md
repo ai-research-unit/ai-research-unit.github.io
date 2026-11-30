@@ -1,5 +1,8 @@
 # __The Quantum–Relativity Tension and the Biquaternion Framework (simplified)__
 
+----> <a href="../articles_physics/the-quantum-relativity-tension-and-the-biquaternion-framework.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions over the reals) offers one common language for quantum mechanics and relativity, in which several of the structural difficulties between them turn from compromises between two formalisms into properties of a single biquaternion space — a smaller claim than a solution, and a larger one than a restatement.
 
 ## The Tension
@@ -28,13 +31,13 @@ with the three cases differing only in which class of element acts.
 | Distinguished real form | $\mathbb{B}_{\Phi}$: four-vectors, interval $-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ | $\mathbb{B}_{\Psi}$: Bloch ball, $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1$, $\tilde{Ϛ}_{\Psi}\ge0$ |
 | Action | $\Gamma_{\tilde U}$ on $\mathbb{B}_{\Phi}$ | $\Gamma_{\tilde Q_2}$ on $\mathbb{B}_{\Psi}$ and on the spinor module |
 
-The two real forms are related by the central imaginary unit, but they are **not** isomorphic as algebras: multiplication by $i$ is not a homomorphism, since $(i\tilde Q_1)(i\tilde Q_3)=-\tilde Q_1\tilde Q_3\neq i(\tilde Q_1\tilde Q_3)$, and neither sector is a subalgebra. The identity between the two faces is an identity of quadratic spaces, with $\langle i\tilde Q_1\rangle_{\natural}=-\langle\tilde Q_1\rangle_{\natural}$, and the commutator does return: $[\mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}]\subseteq\mathbb{B}_{\Phi}$. This common ground is established mathematics, not a proposal.
+The two real forms are related by the central imaginary unit, but they are not isomorphic as algebras: multiplication by $i$ is not a homomorphism, since $(i\tilde Q_1)(i\tilde Q_3)=-\tilde Q_1\tilde Q_3\neq i(\tilde Q_1\tilde Q_3)$, and neither sector is a subalgebra. The identity between the two faces is an identity of quadratic spaces, with $\langle i\tilde Q_1\rangle_{\natural}=-\langle\tilde Q_1\rangle_{\natural}$, and the commutator does return: $[\mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}]\subseteq\mathbb{B}_{\Phi}$. This common ground is established mathematics, not a proposal.
 
 ## The Seven Ideas
 
 ### 1. Put states and observables in one subspace
 
-Idea: make the objects of the quantum description elements of one four-dimensional real space. Mechanism: both are elements of $\mathbb{B}_{\Psi}$ — a state is a positive element $\tilde{Ϛ}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (with $\mathrm{Sc}$ the scalar part, the coefficient of $e_t$), an observable a general Hermitian element $\tilde H_{\Psi}$, and the pairing the normalised Hermitian form $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi}^{*})$. A pure state is an idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$ along a unit axis $\vec u$; a mixed state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, filling the interior of the Bloch ball. Both are read on the spinor module $S=\mathbb{B}\tilde\Pi_{\mathrm{id},1}=\mathbb{C}^{2}$, spanned by one idempotent and one nilpotent, whose Born pairing has Gram matrix $\tfrac12I_2$. Edge: the form gives the probability **formula**, $p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_{\Psi})$, and not the identification of those numbers with physical frequencies. The Born rule is relocated from a postulate to a property of the pairing, not removed.
+Idea: make the objects of the quantum description elements of one four-dimensional real space. Mechanism: both are elements of $\mathbb{B}_{\Psi}$ — a state is a positive element $\tilde{Ϛ}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (with $\mathrm{Sc}$ the scalar part, the coefficient of $e_t$), an observable a general Hermitian element $\tilde H_{\Psi}$, and the pairing the normalised Hermitian form $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi}^{*})$. A pure state is an idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$ along a unit axis $\vec u$; a mixed state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, filling the interior of the Bloch ball. Both are read on the spinor module $S=\mathbb{B}\tilde\Pi_{\mathrm{id},1}=\mathbb{C}^{2}$, spanned by one idempotent and one nilpotent, whose Born pairing has Gram matrix $\tfrac12I_2$. Edge: the form gives the probability formula, $p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_{\Psi})$, and not the identification of those numbers with physical frequencies. The Born rule is relocated from a postulate to a property of the pairing, not removed.
 
 ### 2. Let the symmetries and the operators live in the same space
 

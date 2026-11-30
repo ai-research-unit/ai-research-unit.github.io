@@ -1,5 +1,8 @@
 # __The Eight Corners in One Table__
 
+----> <a href="../articles_physics_simplified/the-eight-corners-in-one-table_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The section has eight corners, and each is specified by the same four things: the coordinates moved and how far, the theory that results, the result it reproduces, and the effect it cannot produce. Written in one table, the lattice becomes a lookup: a reader with an observable in hand can read off which corner computes it and how large that corner's error is.

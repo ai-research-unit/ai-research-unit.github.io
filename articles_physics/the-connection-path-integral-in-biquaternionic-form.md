@@ -1,5 +1,8 @@
 # __The Connection Path Integral in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-connection-path-integral-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The functional integral is the series' general apparatus for the quantum theory of a field, and its general properties — the sum over field configurations weighted by $\exp(i\theta_{\mathrm{act}})$, the generating functional, the effective action — are treated in the subcategory devoted to them and are not repeated here. The present article does one thing: it specializes the functional integral to the **connection**. That specialization is not a matter of substituting one field for another, because the connection's functional integral is ill-defined as it stands. The action is invariant along orbits, the integrand is constant along those orbits, and the integral therefore contains an infinite factor — the volume of the symmetry group — for every orbit. Making the connection path integral finite is the work of the Faddeev–Popov construction, and it is that construction, in the biquaternion framework, that this article develops.

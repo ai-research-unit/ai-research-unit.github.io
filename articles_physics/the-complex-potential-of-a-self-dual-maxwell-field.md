@@ -1,5 +1,8 @@
 # __The Complex Potential of a Self-Dual Maxwell Field__
 
+----> <a href="../articles_physics_simplified/the-complex-potential-of-a-self-dual-maxwell-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus writes the vacuum Maxwell equations as a regularity condition on a biquaternion, and its field is real. There is a second, older way of writing the same equations that the corpus has not recorded, in which the potential rather than the field strength is the primary object and the duality purity of the field is a set of first-order conditions on the potential. It is the form in which the algebrodynamical programme generates its solutions, and the self-duality it imposes is also what makes those solutions carry quantised charge.

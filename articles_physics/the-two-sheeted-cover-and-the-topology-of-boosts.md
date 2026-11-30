@@ -1,5 +1,8 @@
 # __The Two-Sheeted Cover and the Topology of Boosts__
 
+----> <a href="../articles_physics_simplified/the-two-sheeted-cover-and-the-topology-of-boosts_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The preceding article identifies the restricted Lorentz group with the group of rotor conjugations of the biquaternion algebra by the Lorentz rotor $\tilde U_{\mathrm{lor}}$, a unit-norm biquaternion. Explicitly,

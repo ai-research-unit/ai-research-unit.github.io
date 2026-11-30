@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Dirac Equation__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-dirac-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article states the action whose Euler–Lagrange equations are the coupled Dirac equation, and it reads what the action's symmetries give. It is the element-form companion of *The Lagrangian and the Dirac Equation*, and it is the first of two coupled Lagrangian articles. The second substitutes the polar word into the action of this article and reads the constraint structure.

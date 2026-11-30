@@ -1,5 +1,8 @@
 # __Schrödinger Fluid Equations from the Polar Action: Continuity and Guidance as Two Euler–Lagrange Equations__
 
+----> <a href="../articles_physics_simplified/schrodinger-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Schrödinger Fluid](the-schrodinger-fluid.html) reads the wave equation and names a density, a velocity and a quantum potential. [The Lagrangian and the Schrödinger Equation in Polar Variables](the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html) substitutes the polar word into the action and reports the flow. Neither writes the fluid's equations as the variations of a functional.

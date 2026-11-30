@@ -1,5 +1,8 @@
 # __The Lagrangian and the Primordial Model: The $\mathrm{SU}(4)$ Action, One Coupling on Fifteen Generators__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-primordial-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The domain first, because every number below depends on it.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*. **The primordial force exists above VR only**: above it the group is $\mathrm{SU}(4)$ and the fifteen directions are massless; below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this display is no longer the theory. **Nothing in this article is a broken-phase statement.**

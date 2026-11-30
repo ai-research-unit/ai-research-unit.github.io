@@ -1,5 +1,8 @@
 # __The Effective Optical Metric of the Local Complex Structure__
 
+----> <a href="../articles_physics_simplified/the-effective-optical-metric-of-the-local-complex-structure_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The local complex structure of the framework identifies the temporal direction with the imaginary scalar generator, $r'_t\mapsto i r'_t\,e_t$, with $c$ the local speed of light in the medium. It induces at each point the quadratic form

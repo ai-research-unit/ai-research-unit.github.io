@@ -1,5 +1,8 @@
 # __The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$__
 
+----> <a href="../articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A field strength is a two-form, and a two-form in four dimensions has six components — the same six as the Lorentz algebra. The Hodge dual is a complex structure on the six-dimensional space, and its $\pm i$ eigenspaces split the field into two halves of three complex components each. Those halves are the two three-dimensional complex representations of the Lorentz algebra, $(1,0)$ and $(0,1)$, the two commuting complex triples of *The Two Commuting Complex Triples*, and they are the two helicities of the radiation field. So the field strength of a six-component two-form carries exactly the labels $(1,0)\oplus(0,1)$: the same six that the algebra carries in its adjoint, split the same way.

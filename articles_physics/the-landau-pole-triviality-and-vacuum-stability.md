@@ -1,5 +1,8 @@
 # __The Landau Pole, Triviality and Vacuum Stability__
 
+----> <a href="../articles_physics_simplified/the-landau-pole-triviality-and-vacuum-stability_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Three questions about the Standard Model's validity at high energy have one common source: the running of $\varpi_{\mathrm{cpl}}$ and of $g_{\mathrm Y}$. Asked separately they look like three separate worries. Asked together they are one calculation, and the three answers have the same shape — a scale, a bound, and a lifetime.

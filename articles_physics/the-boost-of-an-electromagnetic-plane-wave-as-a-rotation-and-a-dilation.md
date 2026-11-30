@@ -1,5 +1,8 @@
 # __The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation__
 
+----> <a href="../articles_physics_simplified/the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A Lorentz boost acts on a plane wave in three apparently different ways: it shifts the frequency by the Doppler factor, it alters the propagation direction by aberration, and it rotates the polarisation. In the biquaternion algebra these are a single operation. The wave element and the field amplitude of a null wave are carried by a **spatial rotation composed with a dilation**, and the rotation and the dilation are the same for both.

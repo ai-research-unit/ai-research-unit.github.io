@@ -1,5 +1,8 @@
 # __What the List Omits: Ghosts, the Theta Term, Neutrino Mass and Gravity__
 
+----> <a href="../articles_physics_simplified/what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Four things a reader might expect in a Standard Model Lagrangian are not in the list, and each is absent for a different reason: ghosts are not fields of the content, the theta term is a total derivative with no vertex, the neutrino mass has no dimension-four ancestor, and gravity is not a gauge field of this content at all.

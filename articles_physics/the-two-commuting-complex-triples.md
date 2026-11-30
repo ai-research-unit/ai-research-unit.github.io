@@ -1,5 +1,8 @@
 # __The Two Commuting Complex Triples__
 
+----> <a href="../articles_physics_simplified/the-two-commuting-complex-triples_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Lorentz algebra looks like two rotation algebras wearing each other's clothes. Change basis to

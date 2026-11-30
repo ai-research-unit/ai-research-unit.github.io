@@ -1,5 +1,8 @@
 # __Custodial Symmetry and the Rho Parameter: From Accidental to Local__
 
+----> <a href="../articles_physics_simplified/custodial-symmetry-and-the-rho-parameter_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **$\rho$ parameter** is the ratio of the charged to the neutral weak-boson masses divided by the cosine of the weak mixing angle,

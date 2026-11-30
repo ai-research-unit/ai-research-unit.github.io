@@ -1,5 +1,8 @@
 # __Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Landauer's principle is the exchange rate between information and thermodynamics: the erasure of one bit of information requires the dissipation of at least

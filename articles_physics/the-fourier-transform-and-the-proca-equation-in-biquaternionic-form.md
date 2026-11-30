@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Proca Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-proca-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Proca Equation: Massive Spin 1 in Biquaternionic Form* writes the equation, derives the Lorenz condition, and counts three real polarisation directions at each wave number. *Degenerate Solutions of the Biquaternionic Proca Equation* classifies the field values at which the potential loses its causal character. *Wave–Particle Duality and the Count of Degrees of Freedom* counts the rank of left multiplication by $2\pi i\tilde\Upsilon_\Phi$ on the vector part and reads three off the light cone and two on it. None of the three counts the rank of the Proca operator itself, and that is the number this article computes.

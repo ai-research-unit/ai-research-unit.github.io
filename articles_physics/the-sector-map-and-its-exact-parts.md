@@ -1,5 +1,8 @@
 # __The Sector Map and Its Exact Parts__
 
+----> <a href="../articles_physics_simplified/the-sector-map-and-its-exact-parts_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The algebra carries two four-dimensional real slices, and they are the two fixed spaces of one involution. This article writes the map between them, states exactly what it preserves and exactly what it does not, and refuses the inference that a map of the elements is a dictionary of the physics.

@@ -1,5 +1,8 @@
 # __The Polar Decomposition of a Jones Matrix: Diattenuation, Retardance and Polarizers__
 
+----> <a href="../articles_physics_simplified/the-polar-decomposition-of-a-jones-matrix-diattenuation-retardance-and-polarizers_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A Jones matrix is a $2\times2$ complex matrix that carries the transverse electric field of a monochromatic beam through a linear optical element. The corpus reads the same object as a biquaternion: the algebra is isomorphic to $M_2(\mathbb{C})$, the matrix acts on the two-component Jones vector, and composition of elements is composition of optical elements. This article reads the polar decomposition of that element and gives its optical names.

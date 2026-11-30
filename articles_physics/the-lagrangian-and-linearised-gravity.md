@@ -1,5 +1,8 @@
 # __The Lagrangian and Linearised Gravity__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-linearised-gravity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The question, and the answer's shape. *Linearized Gravity in Biquaternionic Form* writes the linearised Einstein equation for a metric perturbation and exhibits its redundancy, its linearised curvature and its two polarisations. This article asks the family's question about it: is there an action whose Euler–Lagrange equation is that equation, what is its variation, and what does the variational principle add? The answer is yes at the level of the quadratic expansion of the Einstein–Hilbert action, and — this is the article's honest core — no at the level of a single biquaternion, because the perturbation is not one.

@@ -1,5 +1,8 @@
 # __Nineteen and Nineteen: The Parameter Count Before and After the Rotation__
 
+----> <a href="../articles_physics_simplified/nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The Standard Model has nineteen parameters. Written in the symmetric phase it displays sixty numbers and nineteen survive; written in the broken phase it displays nineteen and none is redundant. The two counts agree, and this article shows the agreement sector by sector rather than asserting it.

@@ -1,5 +1,8 @@
 # __Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies__
 
+----> <a href="../articles_physics_simplified/lepton-flavour-in-the-primordial-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **No connection vertex changes a lepton's line, and the proof is three matrix statements.** The fifteen act on the sixteen as $X\otimes\mathbb 1_{2}$; the lepton is the temporal line $\mathbb C e_{t}$; and every array either annihilates $e_{t}$, multiplies it by a phase, or sends it into the three lines. **None sends it to itself with a different label, and none sends it to a different lepton.**

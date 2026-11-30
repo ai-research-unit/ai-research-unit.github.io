@@ -1,5 +1,8 @@
 # __The Lagrangian and the Charged Spin-Half Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-charged-spin-half-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The connection is a central element, and a central element decomposes into two of the four brackets and none of the others. That single fact is the whole of the charged spin fluid's structure — the force without a torque, the norms that survive, the vorticity that stays the frame's — and the action is the place where it is one sentence instead of five results.

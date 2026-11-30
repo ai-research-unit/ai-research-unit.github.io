@@ -1,5 +1,8 @@
 # __Harmonic Elementary Particles and the Periodic System of Atoms__
 
+----> <a href="../articles_physics_simplified/harmonic-elementary-particles-and-the-periodic-system-of-atoms_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis* records an external programme: the interpretation of the dual field strength $-i\tilde F$ as an electro-gravimagnetic (EGM) field under the hypothesis that magnetic-charge density is gravitational mass density. That article follows the programme to its law structure — the mutual complex gradients, the field analogues of Newton's laws, the interaction energy, the shocks of the charge–current field.

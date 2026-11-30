@@ -1,5 +1,8 @@
 # __The Replacement $\partial\to D$: Five Blocks and Nothing Else__
 
+----> <a href="../articles_physics_simplified/the-replacement-of-the-derivative-five-blocks-and-nothing-else_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Replacing the ordinary derivative by the covariant one is the operation that produces every interaction in the list. Applied to the broken content it produces five blocks and nothing else: QCD, QED, the charged current, the neutral current, and the scalar's derivative block. The five blocks contain nine rows, and the other thirty-eight rows of the forty-seven come from the field strengths, the fermion kinetic terms, the potential and the Yukawa terms.

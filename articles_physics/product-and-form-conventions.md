@@ -1,5 +1,8 @@
 # __Product and Form Conventions__
 
+----> <a href="../articles_physics_simplified/product-and-form-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 These are the conventions of the twelve products and of the four forms. They assume the algebra, its basis, its element glyphs and its conjugations as fixed in *Algebra and Element Conventions*; what is fixed here is the naming and the reading of everything built by multiplying two elements.

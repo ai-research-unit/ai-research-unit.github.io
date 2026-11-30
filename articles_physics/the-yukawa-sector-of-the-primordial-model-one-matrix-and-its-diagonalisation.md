@@ -1,5 +1,8 @@
 # __The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation__
 
+----> <a href="../articles_physics_simplified/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **One operator, one matrix, two masses, and no phase.** The Yukawa sector of this model is $\mathcal{L}_{Y}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}^{\dagger}Ξ\,\xi_{\beta}+\text{h.c.}$, with $y$ a $2\times2$ complex matrix on the copy index. **That is the whole sector**: no second Higgs, no second condensate, and no matrix whose diagonalisation could disagree with the first one's.

@@ -1,5 +1,8 @@
 # __The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$__
 
+----> <a href="../articles_physics_simplified/the-primordial-potential-one-symmetric-minimum-above-m-c_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The domain.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, and **this article's potential is the primordial force's, which exists above VR only.** Above VR the minimum sits at $\Xi=0$ and the group is exact; the sign flip studied here is what happens *at* VR, and the vacuum it produces belongs to the category below.

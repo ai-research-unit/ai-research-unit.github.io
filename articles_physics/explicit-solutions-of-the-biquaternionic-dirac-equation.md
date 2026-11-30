@@ -1,5 +1,8 @@
 # __Explicit Solutions of the Biquaternionic Dirac Equation__
 
+----> <a href="../articles_physics_simplified/explicit-solutions-of-the-biquaternionic-dirac-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** *The Dirac Equation in Biquaternionic Form* states the equation, its two components and the value of an element, and derives the Klein–Gordon equation for each half. It solves nothing. This article solves it: plane waves in the massless and in the massive case, the completion that turns harmonic scalars into solutions, the spherical and cylindrical families that follow from it, and the reading of the field itself as the gradient of a scalar potential, with its shifted operator, its nullness on the shifted cone and the constrained shift of the potential that leaves the field unchanged.

@@ -1,5 +1,8 @@
 # __The Cartan Subalgebra, the Roots and the Three Real Forms__
 
+----> <a href="../articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-three-real-forms_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The complexified Lorentz algebra has a two-dimensional Cartan subalgebra, four roots arranged as two orthogonal pairs, and a Weyl group of order four. That much is the root system $A_1\times A_1$, and it is a small, completely explicit object. What it does *not* decide is which real algebra one is talking about, because three different real algebras share the complexification: $\mathfrak{so}(4)$, $\mathfrak{so}(1,3)$ and $\mathfrak{so}(2,2)$.

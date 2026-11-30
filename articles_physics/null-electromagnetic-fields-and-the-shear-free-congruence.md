@@ -1,5 +1,8 @@
 # __Null Electromagnetic Fields and the Shear-Free Congruence__
 
+----> <a href="../articles_physics_simplified/null-electromagnetic-fields-and-the-shear-free-congruence_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus reads the null field and the shear-free congruence in separate articles, and states the theorem that unites them only where a chain of argument needs it. *The Field-Strength Biquaternion and Its Invariants* reads the vanishing of the two invariants as the algebraic condition of a **null field**, and observes that the field-strength biquaternion is then a zero divisor and the state a pure one on the boundary of the Bloch ball. *The Algebrodynamical Programme* takes the **shear-free geodesic null congruence** as its primary object, and obtains the linear field equations as integrability conditions of a nonlinear system built on it. The theorem that the two objects are one — a null field determines a null direction field, and that direction field is geodesic and shear-free — appears in the corpus as a classical link in the chain of *The Differentiable Field*. What the corpus does not carry is the computation behind it, an explicit field in which it can be checked, and the statement of how nullness and duality-purity differ, which is the point at which the algebra is easiest to misread. This article supplies those.

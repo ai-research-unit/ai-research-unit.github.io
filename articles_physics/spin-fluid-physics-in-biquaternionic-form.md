@@ -1,5 +1,8 @@
 # __Spin Fluid Physics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/spin-fluid-physics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A fluid whose elements carry spin has a second conserved quantity, and its fluid physics is that of a fluid with two currents: the energy-momentum element and the spin element. The new thermodynamic variable is the spin polarization, whose conjugate intensive quantity is the spin potential $\mu_{\mathrm{spn}}$:

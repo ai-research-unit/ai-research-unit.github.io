@@ -1,5 +1,8 @@
 # __Hawking Radiation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/hawking-radiation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A black hole formed by collapse is not black. A quantum field on the collapsing background is not in a vacuum at late times: an observer far from the horizon finds quanta whose distribution is thermal, at the **Hawking temperature**

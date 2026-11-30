@@ -1,5 +1,8 @@
 # __The Free Spin-One Thermodynamics: Occupations From the Mode Expansion and the Third Polarisation the Density Is__
 
+----> <a href="../articles_physics_simplified/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The quantised Proca field](canonical-quantization-of-the-biquaternion-proca-field.html) has a mode expansion and therefore occupations. **What is its thermal weight, why is it three and not two, and what does the massless phase's counting miss?**

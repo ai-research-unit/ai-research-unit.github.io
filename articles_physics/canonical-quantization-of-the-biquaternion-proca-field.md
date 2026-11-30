@@ -1,5 +1,8 @@
 # __Canonical Quantization of the Biquaternion Proca Field__
 
+----> <a href="../articles_physics_simplified/canonical-quantization-of-the-biquaternion-proca-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The massive vector field is the simplest field that carries spin one without a redundancy. Its classical theory is the Proca theory: the Maxwell Lagrangian augmented by a mass term, with the field equation

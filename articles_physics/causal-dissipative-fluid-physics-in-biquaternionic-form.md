@@ -1,5 +1,8 @@
 # __Causal Dissipative Fluid Physics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/causal-dissipative-fluid-physics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The first-order theory of [The Local Entropy Current](the-local-entropy-current.html) is not a theory of anything that propagates, and the corrections that make it one are Israel–Stewart's.

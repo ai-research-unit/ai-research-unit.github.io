@@ -1,5 +1,8 @@
 # __The Hydrogen Atom in Biquaternionic Form: The Relativistic Case__
 
+----> <a href="../articles_physics_simplified/the-hydrogen-atom-in-biquaternionic-form-the-relativistic-case_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The relativistic hydrogen atom is the **Dirac–Coulomb problem**: a spin-$\tfrac12$ particle of mass $m$ bound by the central potential

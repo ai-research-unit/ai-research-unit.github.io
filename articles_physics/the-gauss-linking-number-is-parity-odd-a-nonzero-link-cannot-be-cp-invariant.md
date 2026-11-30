@@ -1,5 +1,8 @@
 # __The Gauss Linking Number Is Parity-Odd: A Nonzero Link Cannot Be CP-Invariant__
 
+----> <a href="../articles_physics_simplified/the-gauss-linking-number-is-parity-odd-a-nonzero-link-cannot-be-cp-invariant_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus defines the Gauss linking number of two closed curves, computes it for the Hopf link, and uses the resulting integer as the exponent of a braiding phase and as the conserved charge of a braided excitation. The number is treated there as a topological invariant, which it is. One question about it is left unasked. How does it transform under the discrete operations?

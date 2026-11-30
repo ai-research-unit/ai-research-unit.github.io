@@ -1,5 +1,8 @@
 # __The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article carries the effective potential and the one-loop correction, and then works them for the electroweak scalar.** The mechanism — the constant-field reduction, the functional determinant, the coefficient of the logarithm, the condition for a radiatively generated minimum and the scale dependence — is developed here rather than taken from a sector-free statement; what the sector adds is the doublet, its potential, the fields that circulate in the loop and the values they give.

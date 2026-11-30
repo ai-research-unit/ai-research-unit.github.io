@@ -1,5 +1,8 @@
 # __The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest boundary in this corpus: by [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html), any compact algebra inside $\mathbb{B}$ has real dimension at most four and every $\mathbb{B}$-module has even complex dimension, so neither $SU(3)$ nor a triplet is available in the algebra. The strong sector is therefore transcribed, and the article says so before it prints the Lagrangian. What it adds to a textbook display is three things: the Feynman rules derived from this particular Lagrangian rather than quoted, with the sign of every vertex fixed by the same $g_s$; the group arithmetic computed and checked; and one table that separates what is imported from what, if anything, the algebra contributes.

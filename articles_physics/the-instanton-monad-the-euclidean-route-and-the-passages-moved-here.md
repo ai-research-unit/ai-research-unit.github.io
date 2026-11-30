@@ -1,5 +1,8 @@
 # __The Instanton Monad, the Euclidean Route, and the Passages Moved Here__
 
+----> <a href="../articles_physics_simplified/the-instanton-monad-the-euclidean-route-and-the-passages-moved-here_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article holds the twistor material that the rest of the physics corpus carried, moved here verbatim and left whole.** Two of the corpus's articles developed a subject through twistor space rather than through the algebra: *The ADHM Construction and Biquaternion Instanton Data*, whose monad description of the instanton is the Penrose–Ward correspondence, and *The SO(4) Route to the Euclidean Frame*, whose external programme is Woit's Euclidean unification and is stated on projective twistor space. **Both passages are reproduced below without alteration**, so that the corpus keeps the content and loses only the scattering.

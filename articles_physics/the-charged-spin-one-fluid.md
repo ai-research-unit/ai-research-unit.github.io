@@ -1,5 +1,8 @@
 # __The Charged Spin-One Fluid: Three Currents and a Compressibility__
 
+----> <a href="../articles_physics_simplified/the-charged-spin-one-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupling changes the vector fluid more than it changes either of the other two, and the changes are countable. The free fluid's four parameters become eight, because the phase and the rotor return; the density stops being the field's norm; the current splits into three objects where the free article had one; the Lorenz condition stops being the continuity equation; and the fluid gains a compressibility, because the divergence the free article set to zero is now fixed by the field's own amplitude. Each of those is a statement about the same thing: the free vector fluid was the field itself, and the charged one is a field with a connection, which is two objects and not one.

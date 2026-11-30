@@ -1,5 +1,8 @@
 # __Bosonization in Two Dimensions in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/bosonization-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Bosonization is the statement that a theory of fermions in two spacetime dimensions is the same theory as a theory of bosons. The equivalence is exact and non-perturbative: the massless Dirac field is equivalent to a free scalar field, the massive Thirring model is equivalent to the sine-Gordon model, and the correspondence extends to the current algebra, the stress tensor, and the solitons of the bosonic side, which are the fermions of the fermionic side. The construction is standard (Coleman 1975; Mandelstam 1975; and, in the non-abelian case, Witten 1984), and its two-dimensionality is not an accident: it is tied to the current algebra. A massless two-component field carries two chiral currents, and their algebra closes on the derivative of a single real scalar; the central charges match, $c_{\text{Dirac}}=2\times\tfrac12=1=c_{\text{boson}}$. The equivalence is not a naive component count — a real scalar has one real component — but an identity of the operator algebras built on the two sides.

@@ -1,5 +1,8 @@
 # __BRST Symmetry in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/brst-symmetry-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A massless connection has more components than physical states, and the excess is removed by a symmetry. The companion article *Canonical Quantization of the Biquaternion Maxwell Field* removes it by the Gupta–Bleuler route: a covariant mode expansion with an indefinite metric and a subsidiary condition that selects the physical subspace. That route exhibits the physical states but leaves the choice of representative an external input — a choice of representative that the biquaternion algebra does not make. The present article describes the other route, the one that makes the choice of representative itself a symmetry: the **BRST symmetry** of the representative-fixed theory.

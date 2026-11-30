@@ -1,5 +1,8 @@
 # __The Local Complex Structure and the Speed of Light__
 
+----> <a href="../articles_physics_simplified/the-local-complex-structure-and-the-speed-of-light_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion framework reads the Lorentzian sign pattern of spacetime as a consequence of a complex structure rather than as an independent postulate. The minus sign in the Minkowski interval

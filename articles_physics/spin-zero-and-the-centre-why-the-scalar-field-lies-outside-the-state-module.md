@@ -1,5 +1,8 @@
 # __Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module__
 
+----> <a href="../articles_physics_simplified/spin-zero-and-the-centre-why-the-scalar-field-lies-outside-the-state-module_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A scalar field is, in standard relativistic physics, the simplest kind of field: one component at each event, and no axis. A Lorentz transformation moves the event and leaves the value alone,

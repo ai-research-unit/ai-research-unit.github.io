@@ -1,5 +1,8 @@
 # __The Invariant Density: Which Pairing the Action Can Integrate__
 
+----> <a href="../articles_physics_simplified/the-invariant-density-which-pairing-the-action-can-integrate_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** An action is a number. Under the integral it therefore needs a density that is a real scalar, that a local transformation cannot move, and that has one sign. Three requirements, and one functional supplies all three: the matrix trace. This article states why, and it states the criterion that decides *which* trace — the module the field lives on. **The pairing is not chosen by taste; it is read off the transformation law of the field.**

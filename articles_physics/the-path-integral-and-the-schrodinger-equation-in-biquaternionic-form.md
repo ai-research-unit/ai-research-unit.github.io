@@ -1,5 +1,8 @@
 # __The Path Integral and the Schrödinger Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-schrodinger-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The path integral is the third formulation of the same quantum dynamics, and for a field it is a functional integral rather than a sum over trajectories. *The Lagrangian and the Schrödinger Equation* gives the action of the biquaternionic Schrödinger field. This article sums $\exp(\frac{2\pi iS}{h})$ over field configurations, computes the generating functional, identifies the free two-point function with the propagator, and evaluates the two kernels that can be computed exactly: the free particle and the harmonic oscillator.

@@ -1,5 +1,8 @@
 # __The Nonlinear Sigma Model in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-nonlinear-sigma-model-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article carries the nonlinear sigma model itself, and then sets it on the framework's own targets.** The coset construction, the geometric Lagrangian, the flat current and the power counting are developed here rather than taken from a sector-free statement. What the sector adds is the content: the target is the framework's unit quaternions, the symmetry is the chiral one the condensate breaks, and the abelian target carries the axion.

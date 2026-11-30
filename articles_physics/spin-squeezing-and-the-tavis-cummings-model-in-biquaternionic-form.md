@@ -1,5 +1,8 @@
 # __Spin Squeezing and the Tavis–Cummings Model in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/spin-squeezing-and-the-tavis-cummings-model-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A single spin-1/2 is the smallest quantum system with an orientation, and its noise is the smallest quantum noise: a coherent spin state has fluctuations $\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp} =\frac{h}{4\pi}\sqrt{N}$ distributed isotropically in the plane transverse to the mean spin. This is the **standard quantum limit**. When $N$ spin-1/2 particles are coupled collectively — to one another or to a common field — the noise can be redistributed: one transverse component can be squeezed below the standard quantum limit at the expense of the conjugate component. This is **spin squeezing**, and it is the resource of quantum metrology.

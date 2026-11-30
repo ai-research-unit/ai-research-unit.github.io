@@ -1,5 +1,8 @@
 # __Grassmann Coherent States in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/grassmann-coherent-states-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Fock Space and Creation/Annihilation Operators in Biquaternionic Form* constructs the fermionic Fock space and its ladder operators; the companion article *The Spin–Statistics Theorem in Biquaternionic Form* fixes the anticommutator; and the state space is the exterior algebra over the one-particle module. What none of them supplies is a *basis of states labelled by numbers*, in the way that the bosonic coherent states $|\alpha\rangle$ label the oscillator states by complex numbers and turn the modes into derivatives. For a fermionic mode the labels cannot be numbers: two states cannot be added with c-number weights if the weights are to commute, because the mode operator is odd. The labels must anticommute.

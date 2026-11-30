@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Dirac Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-dirac-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The free article reduces the Dirac action to one algebraic quadratic form per wave number and finds three things: the real part becomes redundant, the integration by parts becomes unnecessary, and the second variation becomes one central scalar. This article asks which of the three survive the coupling, and the answer is all three — but the third survives for a different reason, and the difference is the article.

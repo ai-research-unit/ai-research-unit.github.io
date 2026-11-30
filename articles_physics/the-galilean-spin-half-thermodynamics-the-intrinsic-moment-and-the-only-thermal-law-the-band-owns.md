@@ -1,5 +1,8 @@
 # __The Galilean Spin-Half Thermodynamics: The Intrinsic Moment and the Only Thermal Law the Band Owns__
 
+----> <a href="../articles_physics_simplified/the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The band's intrinsic-magnetism slot](../physics.html) has a fluid slot that states an absence, and a spin that couples to a field. **Is any thermal statement the band's own, and what is the one it can make without a bath?**

@@ -1,5 +1,8 @@
 # __The Theta Parameter and Strong CP in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-theta-parameter-and-strong-cp-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Semiclassical Expansion and the Instanton Gas in Biquaternionic Form* showed that the sum over topological sectors forces a dependence on an angle, and *Electric–Magnetic Duality and the Modular Group in Biquaternionic Form* showed that the shift of that angle by $2\pi$ is one generator of the duality group. This article takes the angle seriously as a **parameter of the theory** and follows its consequences: the theta term in the action, its periodicity, and the strong CP problem that its non-observation creates.

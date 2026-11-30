@@ -1,5 +1,8 @@
 # __Introduction to the Lorentz Group in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/introduction-to-the-lorentz-group-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The restricted Lorentz group, written $\mathrm{SO}^{+}(1,3)$, is the group of the Lorentz transformations that preserve both the orientation of space and the direction of time in the theory of relativity. It is the group of the changes of inertial frame: the linear maps of flat spacetime that keep the interval between two events.

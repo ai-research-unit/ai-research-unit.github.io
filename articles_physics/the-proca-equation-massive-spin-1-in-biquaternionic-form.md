@@ -1,5 +1,8 @@
 # __The Proca Equation: Massive Spin 1 in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-proca-equation-massive-spin-1-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Maxwell field is massless, and its masslessness is what reduces four potential components to two physical transverse polarizations: the redundancy removes one combination and the field equation removes another. Give the vector field a mass and the redundancy disappears. The equation of motion then becomes the **Proca equation**, and the third, longitudinal polarization becomes physical, with the two helicities no longer Lorentz-invariant labels. The Proca field is the prototype of a massive spin-one field, and it is the first field equation that the self-dual split of the material sector supports.

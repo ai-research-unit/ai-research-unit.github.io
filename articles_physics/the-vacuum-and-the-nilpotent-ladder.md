@@ -1,5 +1,8 @@
 # __The Vacuum and the Nilpotent Ladder__
 
+----> <a href="../articles_physics_simplified/the-vacuum-and-the-nilpotent-ladder_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the last of the five parts of the tenth section: the stratum on which both predicates fail.

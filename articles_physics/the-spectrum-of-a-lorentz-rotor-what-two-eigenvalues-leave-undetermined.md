@@ -1,5 +1,8 @@
 # __The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined__
 
+----> <a href="../articles_physics_simplified/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A Lorentz rotor has a spectrum, and the spectrum is much smaller than the rotor. Two eigenvalues, whose product is one, carry two real numbers; the rotor carries six. The four that are missing are the axis, the orientation of the eigenbasis, and the sign of the sheet.

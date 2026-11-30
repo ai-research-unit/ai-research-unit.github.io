@@ -1,5 +1,8 @@
 # __The Spin-Zero Fluid__
 
+----> <a href="../articles_physics_simplified/the-spin-zero-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The scalar field's fluid is the simplest fluid the algebra supplies: a positive density, a single action, and one sign. It is [The Relativistic Quantum

@@ -1,5 +1,8 @@
 # __The Aharonov–Casher Effect in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-aharonov-casher-effect-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A charged particle that encircles a region of magnetic flux acquires a phase that depends on the enclosed flux and not on the details of its path; this is the **Aharonov–Bohm (AB) effect**. In 1984 Aharonov and Casher pointed out the electric dual: a **neutral particle carrying a magnetic dipole moment** and moving in a region of electric field acquires a phase

@@ -1,5 +1,8 @@
 # __The H Norm: Amplitude and Frame__
 
+----> <a href="../articles_physics_simplified/the-h-norm-amplitude-and-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The question is what remains of an element when everything that can be moved is moved. Multiplication on the left by one unitary and on the right by another is the largest motion of the algebra that a measure can be asked to ignore. Three of the four measures ignore a part of it. One ignores all of it, and that one is the Hermitian norm.

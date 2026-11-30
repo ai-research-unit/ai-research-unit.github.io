@@ -1,5 +1,8 @@
 # __A Matrix-Valued Charge Cannot Be Contracted: Three Couplings and the Operation the Matrix Rung Uses Instead__
 
+----> <a href="../articles_physics_simplified/a-matrix-valued-charge-cannot-be-contracted-three-couplings-and-the-inner-derivation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Three couplings of a particle to a field appear in the corpus and in the literature around it, and all three are usually written as contractions.** Wong's equations contract an algebraic charge with an algebra-valued field strength and get a force. The classical spinning-particle literature contracts an internal two-form with the field's two-form and gets a coupling. **The corpus's matrix rung does neither, and this article's claim is that it cannot: at that rung there is no charge to contract, and what appears in place of a contraction is a commutator.**

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Schrödinger Equation in Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-schrodinger-equation-in-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Schrödinger Equation in Biquaternionic Polar Variables* substitutes the complete polar decomposition of the field into the equation. This article substitutes the same word into the *action*, and reads the Lagrangian and the Euler–Lagrange equations that come out. The action in element form is the companion's, *The Lagrangian and the Schrödinger Equation*:

@@ -1,5 +1,8 @@
 # __Dual Equivalence of the Dirac and Topologically Massive Connections__
 
+----> <a href="../articles_physics_simplified/dual-equivalence-of-the-dirac-and-topologically-massive-connections_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A massive spin-1 field can acquire its mass in more than one way. The **Proca** mass is second order and scalar: a term $\mu^2\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$ in the Lagrangian and a Klein–Gordon factor in the propagator. A **topological** mass is first order: a term with one derivative, one power of the mass, and a Levi-Civita symbol, which in $2+1$ dimensions is the Chern–Simons term of Deser, Jackiw and Templeton.

@@ -1,5 +1,8 @@
 # __The Spin-One Fluid__
 
+----> <a href="../articles_physics_simplified/the-spin-one-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The label *spin-one* names the fluid by the spin it carries and not by its equation; the fluid is the Proca field's. The word is [The Proca Equation in Biquaternionic Polar Variables](the-proca-equation-in-biquaternionic-polar-variables.html), and it is a *two*-factor word and not a four-factor one. A real four-vector has no phase, so the central angle is absent and with it the whole Madelung apparatus. What is written here is what remains, and it is not a smaller copy of the scalar fluid: it is a different object, with a force.

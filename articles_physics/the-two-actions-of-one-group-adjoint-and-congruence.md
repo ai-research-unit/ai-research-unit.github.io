@@ -1,5 +1,8 @@
 # __The Two Actions of One Group: Adjoint and Congruence__
 
+----> <a href="../articles_physics_simplified/the-two-actions-of-one-group-adjoint-and-congruence_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 One group acts on one algebra in two different ways, and the two are distinguished by which involution sits on the right of the element. The **adjoint** action uses the inverse and preserves the product. The **congruence** uses the star and preserves the two Hermitian sectors together with the indefinite form. A rotation acts the same way in both. A boost does not, and the difference between the two actions is exactly the difference between a rotation and a boost.

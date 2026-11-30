@@ -1,5 +1,8 @@
 # __The Mode Expansion: Peter–Weyl, the Fourier Transform and the Character Expansion__
 
+----> <a href="../articles_physics_simplified/the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Every band of the series asks the same question of its field equation, and asks it in one of two languages. The equation is linear in the field, its symbol is a polynomial in the wave number, and the solutions are wanted in the basis in which that symbol is diagonal. In the bands whose carrier has a phase the basis is plane waves and the language is the Fourier transform. In the bands whose group is simple the plane waves do not exist and the basis is a set of characters, and the language is the character expansion. The two are filed in separate slots, derived from separate premises, and never compared.

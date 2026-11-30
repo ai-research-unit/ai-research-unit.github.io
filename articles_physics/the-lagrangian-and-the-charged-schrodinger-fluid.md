@@ -1,5 +1,8 @@
 # __The Lagrangian and the Charged Schrödinger Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-charged-schrodinger-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupling is one substitution and the action shows it as one substitution. In [The Lagrangian and the Schrödinger Fluid](the-lagrangian-and-the-schrodinger-fluid.html) the Lagrangian has four terms. Here two of the four change in a single way — the phase's derivative becomes a covariant derivative — and the third does not change at all. That asymmetry is the type argument of [The Charged Schrödinger Fluid](the-charged-schrodinger-fluid.html), and the action is where it is visible without a decomposition.

@@ -1,5 +1,8 @@
 # __Two Filters That Never Meet: Invariance and Helmholtz's Conditions__
 
+----> <a href="../articles_physics_simplified/two-filters-that-never-meet-invariance-and-helmholtz_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Not every equation is some action's Euler–Lagrange equation, and the test that decides is a finite list of algebraic and differential identities on the equation itself. Those are Helmholtz's conditions. And the filter that decides which terms a density may contain is invariance. **The two questions are about different objects — an equation and a term — they are decided by different kinds of mathematics, and neither constrains the other.** The corpus's most-quoted sentence is the second filter's (*the viscous term has no action*) and its most-used sentence is the first's (*not admitted, because it is not invariant*), and they are routinely read as one.

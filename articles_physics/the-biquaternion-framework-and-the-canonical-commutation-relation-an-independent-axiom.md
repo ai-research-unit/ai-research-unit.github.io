@@ -1,5 +1,8 @@
 # __The Biquaternion Framework and the Canonical Commutation Relation: An Independent Axiom__
 
+----> <a href="../articles_physics_simplified/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The canonical commutation relation

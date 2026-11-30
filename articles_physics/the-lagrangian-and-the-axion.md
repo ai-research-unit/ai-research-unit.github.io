@@ -1,5 +1,8 @@
 # __The Lagrangian and the Axion__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-axion_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the axion as the extremum of an action whose interaction term is a total derivative and whose potential is periodic by consistency with the topological charge. It is the action-first companion of *The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form*, which states the mechanism and the anomalous coupling; this article asks what functional produces the axion's equation, and why the periodicity of the field is compatible with the anomaly.

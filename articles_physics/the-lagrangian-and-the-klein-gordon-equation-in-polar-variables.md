@@ -1,5 +1,8 @@
 # __The Lagrangian and the Klein–Gordon Equation in Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-klein-gordon-equation-in-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article substitutes the complete polar decomposition into the Klein–Gordon action and reads the result. The word is the one of *The Complete Polar Decomposition of an N-Regular Biquaternion*, in the exponential form of *The Complete Polar Decomposition of an N-Regular Biquaternion*:

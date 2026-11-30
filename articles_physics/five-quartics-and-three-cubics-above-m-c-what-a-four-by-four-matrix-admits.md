@@ -1,5 +1,8 @@
 # __Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$: What a $4\times4$ Matrix Admits and a Doublet Does Not__
 
+----> <a href="../articles_physics_simplified/five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The scalar potential is eleven monomials. **Where does eleven come from, which of the eleven are written, and why does a doublet's potential have only two?**

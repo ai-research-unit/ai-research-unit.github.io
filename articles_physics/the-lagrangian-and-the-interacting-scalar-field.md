@@ -1,5 +1,8 @@
 # __The Lagrangian and the Interacting Scalar Field__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-interacting-scalar-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The question. The corpus's scalar field articles are free: the action is quadratic, the equation is linear, and two solutions can be added. This article writes the smallest action that is not, the quartic self-interaction of one complex scalar, and asks what the variational principle says about it. The answer is short and it is not a scattering theory.

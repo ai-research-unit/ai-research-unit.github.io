@@ -1,5 +1,8 @@
 # __Chiral Fermions in the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/chiral-fermions-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **chiral fermion** is a fermion whose left and right parts carry *inequivalent* representations of the symmetry group. The **vector-like** alternative is a fermion whose two parts carry the same representation; a vector-like fermion may have a mass term that pairs the two parts, and a chiral fermion may not. The distinction is not a technicality: the matter content of the Standard Model is chiral, with the left-handed quarks and leptons in $SU(2)$ doublets and their right-handed partners in singlets, and the immediate kinematic consequence is that no bare fermion mass is invariant. The electron mass appears only after electroweak symmetry breaking, through the coupling of the two parts to the Higgs field, whose vacuum expectation value carries the charge that the mass term lacks.

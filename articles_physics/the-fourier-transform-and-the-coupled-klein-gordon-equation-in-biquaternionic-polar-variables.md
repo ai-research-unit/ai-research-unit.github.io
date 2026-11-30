@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Coupled Klein–Gordon Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-coupled-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The polar parent has a table of what the chart shows and what it hides, and one row of that table is wrong. *The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables* writes, at §*What the Chart Shows and What It Hides*, that "$\tilde F$ does not appear in the pair at all", and calls this "the sharpest statement of what a coordinate system can and cannot show". The chart does show the field strength: its own §*The Current, the Vorticity and the Flux* computes $\vec\nabla_\Phi\times(\vec p-q\vec A)=ϙ\vec B$ exactly. What the chart cannot show is the fork between the two coupled equations, and that is a different property with a different reason.

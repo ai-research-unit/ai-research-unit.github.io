@@ -1,5 +1,8 @@
 # __The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits__
 
+----> <a href="../articles_physics_simplified/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The strong sector's fluid slot](../physics.html) carries the block chart: the condensate is three density labels and the eight connections are a flow. **Can a thermodynamics be written on that chart, and what does the sector still lack?**

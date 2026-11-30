@@ -1,5 +1,8 @@
 # __The Complete Action of the Primordial Model: The Integral of the Density__
 
+----> <a href="../articles_physics_simplified/the-complete-action-of-the-primordial-model-the-integral-of-the-density_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the phase once: eleven rows, seven vertex types, fifteen constants, and a last line of three entries the count excludes — the gauge fixing, its ghosts and the vacuum angle. **What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?**

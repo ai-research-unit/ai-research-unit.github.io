@@ -1,5 +1,8 @@
 # __The Ether and Photons in the Electro-Gravimagnetic Programme__
 
+----> <a href="../articles_physics_simplified/the-ether-and-photons-in-the-electro-gravimagnetic-programme_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles *The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis*

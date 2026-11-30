@@ -1,14 +1,17 @@
 # __The Dirac Pair and the Mass Term (simplified)__
 
-**Claim.** **A single Weyl spinor is a spin-$\tfrac12$ field of one chirality and cannot carry a mass, because a mass term pairs a field with a *second* field; the Dirac spinor is that second field added — the direct sum of the two inequivalent spinor representations, of complex dimension four — and the mass is the off-diagonal bilinear that couples the two halves.**
+----> <a href="../articles_physics/the-dirac-pair-and-the-mass-term.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** A single Weyl spinor is a spin-$\tfrac12$ field of one chirality and cannot carry a mass, because a mass term pairs a field with a *second* field; the Dirac spinor is that second field added — the direct sum of the two inequivalent spinor representations, of complex dimension four — and the mass is the off-diagonal bilinear that couples the two halves.
 
 ## The Load-Bearing Ideas
 
 ### 1. Two inequivalent spinor representations, conjugate to one another
 
-**The two spinor representations of the Lorentz algebra are $(\tfrac12,0)$ and $(0,\tfrac12)$, both of complex dimension two, and they are *inequivalent*: no change of basis takes one to the other.** **They are conjugate to one another, so complex conjugation exchanges them, and that exchange is what parity does.** **On the first, the generators act by left multiplication in the matrix model — $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ for rotations and $i\vec e_{\imath}\mapsto\sigma_{\imath}$ for boosts — which multiplied by $\tfrac i2$ read $\tfrac12\sigma_{\imath}$ and $\tfrac i2\sigma_{\imath}$, the normalisation in which the rotation generator is Hermitian and the boost generator carries the $i$; on the second the sign of the boost part is reversed relative to the rotation part.** **So the two spinors differ by the *sign of the boost*, which is the statement that they are conjugate and not equivalent.**
+The two spinor representations of the Lorentz algebra are $(\tfrac12,0)$ and $(0,\tfrac12)$, both of complex dimension two, and they are *inequivalent*: no change of basis takes one to the other. They are conjugate to one another, so complex conjugation exchanges them, and that exchange is what parity does. On the first, the generators act by left multiplication in the matrix model — $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ for rotations and $i\vec e_{\imath}\mapsto\sigma_{\imath}$ for boosts — which multiplied by $\tfrac i2$ read $\tfrac12\sigma_{\imath}$ and $\tfrac i2\sigma_{\imath}$, the normalisation in which the rotation generator is Hermitian and the boost generator carries the $i$; on the second the sign of the boost part is reversed relative to the rotation part. So the two spinors differ by the *sign of the boost*, which is the statement that they are conjugate and not equivalent.
 
-**In the algebra, the first is the defining module $V_{1/2}=\mathbb{C}^{2}$ and the second its conjugate $\overline{V_{1/2}}$; the algebra acts on the first by left multiplication and the second is reached by complex conjugation.** **A single Weyl spinor is a perfectly good representation — what it is not is a representation containing its own conjugate, so a term pairing it with itself is unavailable without an extra structure.** **That is the whole reason the framework carries a *pair*: not because one spinor is insufficient to describe a massless particle, but because a mass needs two.**
+In the algebra, the first is the defining module $V_{1/2}=\mathbb{C}^{2}$ and the second its conjugate $\overline{V_{1/2}}$; the algebra acts on the first by left multiplication and the second is reached by complex conjugation. A single Weyl spinor is a perfectly good representation — what it is not is a representation containing its own conjugate, so a term pairing it with itself is unavailable without an extra structure. That is the whole reason the framework carries a *pair*: not because one spinor is insufficient to describe a massless particle, but because a mass needs two.
 
 ### 2. The Dirac spinor is the direct sum, and it is the algebra itself
 
@@ -16,19 +19,19 @@ $$
 \Xi_{\mathrm{sp}}=\begin{pmatrix}\xi\\ \upsilon_{\mathrm{spr}}\end{pmatrix},\qquad \xi\in(\tfrac12,0),\quad \upsilon_{\mathrm{spr}}\in(0,\tfrac12),
 $$
 
-**of complex dimension $2+2=4$ — a representation, and the smallest one containing both chiralities.** **The Dirac spinor is also an element of the algebra itself,**
+of complex dimension $2+2=4$ — a representation, and the smallest one containing both chiralities. The Dirac spinor is also an element of the algebra itself,
 
 $$
 \mathbb{B}\cong M_2(\mathbb{C})\cong\mathbb{C}^{2}\otimes\mathbb{C}^{2*}\cong\mathbb{C}^{4},
 $$
 
-**so the four complex dimensions of the algebra are the four of the Dirac spinor; in that reading $\xi$ is the column index and $\upsilon_{\mathrm{spr}}$ the row index, and the two chiralities are the two tensor factors' transformations — which is why the algebra's regular representation is Dirac and not Weyl.** **In the chiral basis — the one in which the grading is diagonal, the basis adapted to the pair — the matrices are built from the two off-diagonal blocks,**
+so the four complex dimensions of the algebra are the four of the Dirac spinor; in that reading $\xi$ is the column index and $\upsilon_{\mathrm{spr}}$ the row index, and the two chiralities are the two tensor factors' transformations — which is why the algebra's regular representation is Dirac and not Weyl. In the chiral basis — the one in which the grading is diagonal, the basis adapted to the pair — the matrices are built from the two off-diagonal blocks,
 
 $$
 \gamma_{0}=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad \gamma_{\imath}=\begin{pmatrix}0&\sigma_{\imath}\\-\sigma_{\imath}&0\end{pmatrix},
 $$
 
-**with the $2\times2$ blocks acting on the two spinors.** **The chiral algebra is checked directly: $\{\gamma_5,\gamma_{\imath}\}=0$ for all four $\mu$, $\gamma_5^{2}=1$, and $\gamma_5$ is diagonal with eigenvalues $(-1,-1,+1,+1)$ — the upper block of $\Xi_{\mathrm{sp}}$ carrying $-1$ and the lower block $+1$ in this convention — all three statements holding exactly in the $4\times4$ realisation.**
+with the $2\times2$ blocks acting on the two spinors. The chiral algebra is checked directly: $\{\gamma_5,\gamma_{\imath}\}=0$ for all four $\mu$, $\gamma_5^{2}=1$, and $\gamma_5$ is diagonal with eigenvalues $(-1,-1,+1,+1)$ — the upper block of $\Xi_{\mathrm{sp}}$ carrying $-1$ and the lower block $+1$ in this convention — all three statements holding exactly in the $4\times4$ realisation.
 
 ### 3. The mass is an off-diagonal coupling
 
@@ -36,11 +39,11 @@ $$
 m\,\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}=m\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}+\upsilon_{\mathrm{spr}}^{\dagger}\xi\bigr)=2m\,\mathrm{Re}\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}\bigr).
 $$
 
-**The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and never pairs a half with itself; with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$, both $\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}$ and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ come out $0.600000000$.** **So the mass is a *coupling* and not a self-energy: it has no diagonal part at all.**
+The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and never pairs a half with itself; with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$, both $\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}$ and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ come out $0.600000000$. So the mass is a *coupling* and not a self-energy: it has no diagonal part at all.
 
-**Parity exchanges the two chiralities, so a bilinear pairing them is parity-invariant while one pairing a half with itself would not be.** **That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, built from one field of each chirality.** **The converse is the reason a single Weyl spinor cannot have a Dirac mass: there is no second chirality in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.**
+Parity exchanges the two chiralities, so a bilinear pairing them is parity-invariant while one pairing a half with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, built from one field of each chirality. The converse is the reason a single Weyl spinor cannot have a Dirac mass: there is no second chirality in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
 
-**The mass is the term that converts one chirality into the other: an equation for one half carries the other half on its right-hand side, with the same coefficient in both lines, and the halves decouple exactly when that coefficient vanishes — the massless case.** **It is not a coupling constant in the usual sense but the *coefficient that ties the halves*: a massless field's halves are independent, a massive field's are locked to each other, with the coefficient fixed by the mass and by nothing else in the algebra.** **It is not a deformation of either half and not a fifth component: it is a bilinear in the pair, and its value is empirical — the framework does not derive it.**
+The mass is the term that converts one chirality into the other: an equation for one half carries the other half on its right-hand side, with the same coefficient in both lines, and the halves decouple exactly when that coefficient vanishes — the massless case. It is not a coupling constant in the usual sense but the *coefficient that ties the halves*: a massless field's halves are independent, a massive field's are locked to each other, with the coefficient fixed by the mass and by nothing else in the algebra. It is not a deformation of either half and not a fifth component: it is a bilinear in the pair, and its value is empirical — the framework does not derive it.
 
 ### 4. Chirality is not helicity
 
@@ -52,29 +55,29 @@ $$
 P_{+}\Xi_{\mathrm{sp}}=\begin{pmatrix}0\\ \upsilon_{\mathrm{spr}}\end{pmatrix},\qquad P_{-}\Xi_{\mathrm{sp}}=\begin{pmatrix}\xi\\ 0\end{pmatrix},
 $$
 
-**in the convention above, the projectors being the chirality projectors and their eigenvalues $\pm1$ the chirality.** **Chirality is a property of the representation; helicity is the projection of the spin on the momentum.** **For a *massless* particle they coincide, because the momentum is null and the little group's rotation is the same as the chirality's generator; for a *massive* one they do not, because a boost can overtake the spin, and the helicity flips while the chirality does not.** **That is why the two words must not be used interchangeably, and why "the mass couples the two chiralities" is stronger than "the mass couples the two helicities".**
+in the convention above, the projectors being the chirality projectors and their eigenvalues $\pm1$ the chirality. Chirality is a property of the representation; helicity is the projection of the spin on the momentum. For a *massless* particle they coincide, because the momentum is null and the little group's rotation is the same as the chirality's generator; for a *massive* one they do not, because a boost can overtake the spin, and the helicity flips while the chirality does not. That is why the two words must not be used interchangeably, and why "the mass couples the two chiralities" is stronger than "the mass couples the two helicities".
 
-**As $m\to0$ the two members of the pair decouple and each half is separately a good field: the Weyl spinors are the massless limit of the pair and the pair is the massive completion.** **The limit is continuous in the equations and discontinuous in the particle content — a massless particle has one helicity, a massive one two.** **A Dirac field describes two spin states of a particle and two of its antiparticle, and the mass does not change that count; what it changes is the *identity* of the states, since a massive particle's spin can be oriented either way about its momentum while a massless one's cannot be flipped without changing its chirality.** **The count is the same at every mass; the labels are not.**
+As $m\to0$ the two members of the pair decouple and each half is separately a good field: the Weyl spinors are the massless limit of the pair and the pair is the massive completion. The limit is continuous in the equations and discontinuous in the particle content — a massless particle has one helicity, a massive one two. A Dirac field describes two spin states of a particle and two of its antiparticle, and the mass does not change that count; what it changes is the *identity* of the states, since a massive particle's spin can be oriented either way about its momentum while a massless one's cannot be flipped without changing its chirality. The count is the same at every mass; the labels are not.
 
 ### 5. The Majorana option is the other pairing
 
-**A Majorana spinor equals its own charge conjugate, $\Xi_{\mathrm{sp}}=\Xi_{\mathrm{sp},c}$ — a *reality condition* and therefore antilinear.** **It reduces the four complex components to four real ones, and it is available only when the conjugation is an involution on the field's space and commutes with the equation.** **With it imposed the mass term becomes a self-pairing: the field is paired with its own conjugate and no second field is needed — so a Majorana mass is possible for a single Weyl spinor, which the Dirac mass is not.**
+A Majorana spinor equals its own charge conjugate, $\Xi_{\mathrm{sp}}=\Xi_{\mathrm{sp},c}$ — a *reality condition* and therefore antilinear. It reduces the four complex components to four real ones, and it is available only when the conjugation is an involution on the field's space and commutes with the equation. With it imposed the mass term becomes a self-pairing: the field is paired with its own conjugate and no second field is needed — so a Majorana mass is possible for a single Weyl spinor, which the Dirac mass is not.
 
-**The precise statement is that the *Dirac mass is linear* and pairs no field with its own conjugate, while the *Majorana mass is antilinear* and pairs a field with its own conjugate, the Majorana condition's reality space being four real dimensional and preserving the mass shell — so the Majorana option is physical and not a formal curiosity.** **Both options exist because the algebra carries more than one conjugation: the linear one gives the Dirac pairing of two halves, the antilinear ones the self-pairing.** **Which one a given fermion uses is empirical — the neutrino is the case where the question is open — and the framework supplies the algebraic distinction without deciding the assignment; it does not derive the masses and does not decide which kind a given fermion carries.**
+The precise statement is that the *Dirac mass is linear* and pairs no field with its own conjugate, while the *Majorana mass is antilinear* and pairs a field with its own conjugate, the Majorana condition's reality space being four real dimensional and preserving the mass shell — so the Majorana option is physical and not a formal curiosity. Both options exist because the algebra carries more than one conjugation: the linear one gives the Dirac pairing of two halves, the antilinear ones the self-pairing. Which one a given fermion uses is empirical — the neutrino is the case where the question is open — and the framework supplies the algebraic distinction without deciding the assignment; it does not derive the masses and does not decide which kind a given fermion carries.
 
-**A caution the corpus records: an algebra-level equation that uses the algebra's real structure as though it were a mass on the module fails on the dispersion relation, the lesson being that the two real structures live on different spaces — the algebra's and the module's.** **So the Majorana condition is stated as a condition on the module, and the algebra's involution is not imported into it.**
+A caution the corpus records: an algebra-level equation that uses the algebra's real structure as though it were a mass on the module fails on the dispersion relation, the lesson being that the two real structures live on different spaces — the algebra's and the module's. So the Majorana condition is stated as a condition on the module, and the algebra's involution is not imported into it.
 
 ### 6. Where the equation goes
 
-**This is representation theory and stops at the carrier and the coupling: the equation itself — the plane-wave solutions, the spin sums, the non-relativistic reduction and the interpretation of the four components — belongs to the free layer, which takes the pair and the mass term as its starting point.** **The division is deliberate: what is representation theory belongs here, and what is a computation with solutions belongs there.**
+This is representation theory and stops at the carrier and the coupling: the equation itself — the plane-wave solutions, the spin sums, the non-relativistic reduction and the interpretation of the four components — belongs to the free layer, which takes the pair and the mass term as its starting point. The division is deliberate: what is representation theory belongs here, and what is a computation with solutions belongs there.
 
 ## What the Article Does Not Claim
 
-- **The framework does not derive the masses** and does not decide whether a given fermion carries a Dirac or a Majorana mass.
-- **Chirality and helicity are not interchangeable**, except for a massless particle.
-- **The mass is not a deformation of either half and not a fifth component.**
-- **The algebra's involution is not imported into the module's Majorana condition** — the two real structures live on different spaces.
-- **The massless limit is not discontinuous in the equations**, only in the particle content.
+- The framework does not derive the masses and does not decide whether a given fermion carries a Dirac or a Majorana mass.
+- Chirality and helicity are not interchangeable, except for a massless particle.
+- The mass is not a deformation of either half and not a fifth component.
+- The algebra's involution is not imported into the module's Majorana condition — the two real structures live on different spaces.
+- The massless limit is not discontinuous in the equations, only in the particle content.
 
 ## Five-Sentence Summary
 

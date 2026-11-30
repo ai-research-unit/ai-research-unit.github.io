@@ -1,5 +1,8 @@
 # __The Variation in Frame Letters__
 
+----> <a href="../articles_physics_simplified/the-variation-in-frame-letters_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **What this article settles.** The dictionary from frame to metric is a quadratic map, and its differential can be written in closed form. This article writes it, verifies it to machine precision, and uses it to locate the exact point at which the chain from frame variation to field equation stops. That point is not the dictionary. It is one term.

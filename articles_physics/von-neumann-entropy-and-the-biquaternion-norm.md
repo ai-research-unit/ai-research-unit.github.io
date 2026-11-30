@@ -1,5 +1,8 @@
 # __Von Neumann Entropy and the Biquaternion Norm__
 
+----> <a href="../articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The von Neumann entropy of a state is the fundamental quantitative measure of the information a quantum state fails to hold: it vanishes on the pure states, is maximal on the maximally mixed state, and quantifies the compression achievable in the quantum source coding theorem. In the biquaternion framework the state space of a qubit is the normalised hyperplane of the positive cone of $\mathbb{B}_{\Psi}$, and the cone is defined by the algebra's biquaternion norm. The question this article answers is what the entropy is, in that geometry.

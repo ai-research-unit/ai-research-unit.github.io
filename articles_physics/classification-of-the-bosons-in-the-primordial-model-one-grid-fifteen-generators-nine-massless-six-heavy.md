@@ -1,5 +1,8 @@
 # __Classification of the Bosons in the Primordial Model: One Grid, Fifteen Generators, Nine Massless and Six Heavy__
 
+----> <a href="../articles_physics_simplified/classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The model has one group. **Which cell of the grid does each connection occupy, which cell holds no boson, which bosons are made of cells rather than sitting in one, and which of the fifteen keep their masslessness when the restructuring comes?**

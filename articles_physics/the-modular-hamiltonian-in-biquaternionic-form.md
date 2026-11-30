@@ -1,5 +1,8 @@
 # __The Modular Hamiltonian in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-modular-hamiltonian-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Tomita–Takesaki theory attaches to a cyclic and separating vector $\Omega$ on a von Neumann algebra $M$ a canonical one-parameter group of automorphisms, the **modular flow**

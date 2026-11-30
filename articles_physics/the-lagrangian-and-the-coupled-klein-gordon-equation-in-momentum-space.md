@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Klein–Gordon Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-klein-gordon-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The variational parent records a mismatch and leaves it open, and the mismatch is not where it says it is. *The Lagrangian and the Coupled Klein–Gordon Equation* writes, at §*The Variation in the Field*, that the action's pairing of the two factors in the temporal slot is $\partial^{2}_{R_t}-(\frac{2\pi ϙa_t'}{h})^{2}$ while the article's equation carries $(\partial_{R_t}-\frac{2\pi ϙa_t'}{h})^{2}$, and it calls the difference "one bookkeeping choice, stated rather than absorbed". The two displays differ by a cross term, and the parent is right that a cross term is at stake. It is wrong about which side of the mismatch each display belongs to.

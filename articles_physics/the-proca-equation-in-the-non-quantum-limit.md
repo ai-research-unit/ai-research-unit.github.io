@@ -1,5 +1,8 @@
 # __The Proca Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-proca-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The finding, in one sentence. The free Proca field has no non-quantum limit in the sense of the other families: its word has no phase, so the oscillation lives in the amplitude, so the parameter that measures slowness is nowhere small.

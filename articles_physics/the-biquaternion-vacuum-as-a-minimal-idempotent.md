@@ -1,5 +1,8 @@
 # __The Biquaternion Vacuum as a Minimal Idempotent__
 
+----> <a href="../articles_physics_simplified/the-biquaternion-vacuum-as-a-minimal-idempotent_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **vacuum state** is the state of lowest energy, the reference state relative to which particles are counted. In the operator formulation of quantum field theory it is the vector $|0\rangle$ annihilated by every annihilation operator, $a_{\mathrm{fop},r}(\vec p)|0\rangle = 0$; in the algebraic formulation it is a state — a positive normalized linear functional — with a definite invariance property, and its reconstruction by the GNS theorem recovers the Hilbert space and the field operators up to $*$-unitary equivalence. Two questions therefore attach to the vacuum. Which state is it, and what object realises it?

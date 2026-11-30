@@ -1,5 +1,8 @@
 # __The Broken Vacuum: The Matrix Direction $iD$, the Negative Minimum and the Classical Source__
 
+----> <a href="../articles_physics_simplified/the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The domain.** This article is a statement of the phase below $M_{\mathrm{VR}}$, where the primordial scalar $\Xi$ has taken a value and the Standard Model's Higgs doublet has taken a value. **The two condensations are different objects at different scales, and both are broken vacua with a negative minimum.** The article's centre is the first, because the first is the matrix and the direction the title asks for; the second is the Standard Model continuation and is stated beside it.

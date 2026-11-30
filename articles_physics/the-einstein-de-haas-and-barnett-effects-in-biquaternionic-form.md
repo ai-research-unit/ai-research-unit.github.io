@@ -1,5 +1,8 @@
 # __The Einstein–de Haas and Barnett Effects in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A magnet and a gyroscope are two faces of one body. Change the magnetization of a freely suspended ferromagnet, and it begins to rotate; set a ferromagnet rotating, and it becomes magnetized. The first is the **Einstein–de Haas effect**, the second the **Barnett effect**, and the two are reciprocal interpretations of a single fact: the magnetization of matter is carried by angular momentum, so a change of one entails a change of the other. This article treats the pair in the biquaternion framework, classically and non-quantum mechanically. The magnetism is intrinsic to the body; the body's rotation is a rotor of the material sector; and the reciprocity is the statement that one bilinear coupling governs both effects.

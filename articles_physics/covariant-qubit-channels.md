@@ -1,5 +1,8 @@
 # __Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank__
 
+----> <a href="../articles_physics_simplified/covariant-qubit-channels_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article closes the structural account. Three of its ingredients are already proved elsewhere in the corpus, and it uses them without re-deriving them. Unitality is the algebraic fixing of the centre, so that a unital map leaves the maximally mixed state where it is. Non-invertibility is the only route across the level sets of the quaternionic norm, so that no reversible motion is a thermal motion. And the semigroup law along the thermal path holds exactly, because its parameter multiplies rather than adds.

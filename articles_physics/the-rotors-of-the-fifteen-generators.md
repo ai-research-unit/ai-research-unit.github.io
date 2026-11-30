@@ -1,5 +1,8 @@
 # __The Rotors of the Fifteen Generators: Three in Space, Three in the Quartet, Nine Complex, with No Boost__
 
+----> <a href="../articles_physics_simplified/the-rotors-of-the-fifteen-generators_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Exponentiate a generator and the result is an element of the group. Whether that element is a **rotor** is a second question, and it has no answer until a real space and a form are named. This article names them, block by block, for the fifteen generators of the Primordial Model.

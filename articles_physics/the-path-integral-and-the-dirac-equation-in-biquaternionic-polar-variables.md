@@ -1,5 +1,8 @@
 # __The Path Integral and the Dirac Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-dirac-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Path Integral and the Dirac Equation in Biquaternionic Form* constructs the integral: a sum over worldlines, each carrying the phase $e^{\frac{2\pi iS}{h}}$ and an algebra-valued spin factor, whose result is the propagator of the chiral pair. This article writes the same integral in the complete polar decomposition.

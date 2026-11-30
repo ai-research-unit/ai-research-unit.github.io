@@ -1,5 +1,8 @@
 # __De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case__
 
+----> <a href="../articles_physics_simplified/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen parameters. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) reaches its eight corners by moving six expansion coordinates, and every one of those moves preserves the parameter count. *Biquaternion Universe Force-Free* is reached by a move of a different kind — de-gauging, every coupling set to zero along the one ray that holds the masses — and that move does not preserve the count. It takes nineteen parameters to ten. **The free layer is therefore a particular case of the general display, and not a corner of the lattice beside it.**

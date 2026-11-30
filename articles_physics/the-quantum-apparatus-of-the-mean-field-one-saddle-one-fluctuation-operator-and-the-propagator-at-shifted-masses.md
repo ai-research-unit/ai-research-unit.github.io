@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of the Mean Field: One Saddle, One Fluctuation Operator and the Propagator at Shifted Masses__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-mean-field-one-saddle-one-fluctuation-operator-and-the-propagator-at-shifted-masses_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The mean-field corner is the large-$N$ coordinate, with $N=4$. **What apparatus does a saddle plus a fluctuation operator amount to?**

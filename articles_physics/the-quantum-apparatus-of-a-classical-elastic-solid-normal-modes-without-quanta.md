@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of a Classical Elastic Solid: Normal Modes Without Quanta__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-a-classical-elastic-solid-normal-modes-without-quanta_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The non-relativistic non-quantum vector band has an elastic displacement field and no quantum. **What apparatus does a classical solid have?**

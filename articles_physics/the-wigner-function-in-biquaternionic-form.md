@@ -1,5 +1,8 @@
 # __The Wigner Function in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-wigner-function-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternionic Wigner function is the standard $x$–$p$ Wigner transform of the field taken in the algebra, and its two marginal moments are the density and the current. The definition is

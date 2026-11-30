@@ -1,5 +1,8 @@
 # __The Two Masses Above $M_{\mathrm{VR}}$: One Traceless Block, One Trace and No Third__
 
+----> <a href="../articles_physics_simplified/the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Rows $4$ and $5$ are the only masses the phase carries. **Why two, what does each of them give a mass to, and why is there no third?**

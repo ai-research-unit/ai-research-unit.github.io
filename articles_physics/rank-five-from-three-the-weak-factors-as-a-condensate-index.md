@@ -1,5 +1,8 @@
 # __Rank Five From Three: The Weak Factors as a Condensate Index, and Two Theorems Against the Composite Route__
 
+----> <a href="../articles_physics_simplified/rank-five-from-three-the-weak-factors-as-a-condensate-index_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The layer.** The vacuum restructuring begins with a breaking of $\mathrm{SU}(4)$ on a formal copy of the carrier, and everything this article proves is either linear algebra on $\mathfrak{su}(4)$ or a count on the endpoint. **The one postulate in it is a choice of representation, and the article names that choice in the section where it is spent.**

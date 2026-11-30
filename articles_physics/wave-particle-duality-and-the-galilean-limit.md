@@ -1,5 +1,8 @@
 # __Wave–Particle Duality and the Galilean Limit: Why the Schrödinger Symbol Is Affine__
 
+----> <a href="../articles_physics_simplified/wave-particle-duality-and-the-galilean-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Galilean limit does not approximate a solution. It truncates the degree of the symbol in the energy, and the residue is affine. The relativistic symbol is quadratic in the energy wave number and carries the constant $-\nu_m^{2}$; the non-relativistic one is linear in the energy above rest. A symbol that is linear in one variable and quadratic in another is called affine, and that word is the whole content of the article. §*What Affine Means* tests the claim by scaling the two kinematic variables with the mass held fixed. §*Degree in the energy, and homogeneity* then says which scalings make either symbol homogeneous, because the naive answer is wrong: neither symbol is homogeneous in the kinematic variables alone, and the two failures are not the same failure.

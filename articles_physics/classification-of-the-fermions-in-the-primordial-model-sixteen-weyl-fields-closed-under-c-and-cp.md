@@ -1,5 +1,8 @@
 # __Classification of the Fermions in the Primordial Model: Sixteen Weyl Fields, Thirty-Two States, Closed Under $C$ and $CP$__
 
+----> <a href="../articles_physics_simplified/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The bosons fill the cells of the grid. Do the fermions fill them too, how many are there, and what happens to a fermion under charge conjugation?

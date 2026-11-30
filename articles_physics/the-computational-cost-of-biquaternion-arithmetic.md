@@ -1,5 +1,8 @@
 # __The Computational Cost of Biquaternion Arithmetic__
 
+----> <a href="../articles_physics_simplified/the-computational-cost-of-biquaternion-arithmetic_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles develop the biquaternion algebra as mathematics: its conjugations, its subspaces, its ideals, its spectrum. This article asks a different question about the same object. **What does one product cost?** A biquaternion has four complex coefficients, hence eight real parameters, and the naive count of the real multiplications needed to multiply two of them is not sixteen but **sixty-four**. That count can be reduced to **twenty-four**, and the reduction is not a programming trick: it is a bilinear identity, of the same family as Gauss's three-multiplication rule for complex numbers and as Karatsuba's rule for polynomials.

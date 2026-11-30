@@ -1,5 +1,8 @@
 # __Composite Systems and the Multi-Qubit Extension: The Module Route and the Algebra Route__
 
+----> <a href="../articles_physics_simplified/composite-systems-and-the-multi-qubit-extension_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A one-qubit formalism has to answer one question before it can be extended: what is the object that composes? Two answers are available. An element composes as an element, and two systems are then one element of a larger algebra. A module composes as a module, and two systems are then one element of a tensor product of modules. The two answers are not the same, and the difference is not a matter of taste: they give the same state space and the same observables, and they differ on exactly one object.

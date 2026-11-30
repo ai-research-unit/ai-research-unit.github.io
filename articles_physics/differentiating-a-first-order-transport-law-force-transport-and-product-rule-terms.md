@@ -1,5 +1,8 @@
 # __Differentiating a First-Order Transport Law: Force, Transport and Product-Rule Terms__
 
+----> <a href="../articles_physics_simplified/differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Every force in this corpus is obtained by differentiating a first-order statement once, and a transport law is the form that statement takes wherever a chart supplies a flow.** That sentence is the whole of the corpus's route from a conservation law to an acceleration law, and it is where the corpus has made its one recorded error. The error was not in the derivation. It was in the *naming*: a display called a product-rule term a force term, and the display had to be repaired.

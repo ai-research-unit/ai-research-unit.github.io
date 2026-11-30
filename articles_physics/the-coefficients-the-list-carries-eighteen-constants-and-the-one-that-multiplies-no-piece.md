@@ -1,5 +1,8 @@
 # __The Coefficients the List Carries: Eighteen Constants and the One That Multiplies No Piece__
 
+----> <a href="../articles_physics_simplified/the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The forty-seven pieces carry eighteen constants, and the theory has nineteen parameters. The nineteenth multiplies no piece. This article prints the map from constant to rows, both parametrisations of the eighteen, and the reason the nineteenth is counted apart.

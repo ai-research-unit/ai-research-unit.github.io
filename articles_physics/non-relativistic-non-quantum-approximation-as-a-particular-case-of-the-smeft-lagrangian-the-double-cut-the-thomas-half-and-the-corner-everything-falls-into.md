@@ -1,5 +1,8 @@
 # __Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Double Cut, the Thomas Half, and the Corner Everything Falls Into__
 
+----> <a href="../articles_physics_simplified/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** This category is Case $3$ of the section *The Particular Cases and Approximations*, and it is the only case in the section defined as an **ordered composition**: $h\to0$ first, then $v/c\to0$. Move the two coordinates the other way round and the result is a different theory — Newtonian mechanics with a Galilean spin that does not precess — so the corner's content is not "both limits" but "both limits in this order". The result is the ground floor: $p^2/2m+V$ with a spin, and a spin–orbit coupling of one half the value a naive substitution gives.

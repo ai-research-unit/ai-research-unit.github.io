@@ -1,5 +1,8 @@
 # __The Path Integral and the Proca Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Path Integral and the Proca Equation in Biquaternionic Form* defines the functional integral over the anti-Hermitian configurations, splits its operator, and computes its determinant. This article substitutes the polar word of the material sector into that integral and asks where each object lands.

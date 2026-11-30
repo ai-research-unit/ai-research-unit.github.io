@@ -1,5 +1,8 @@
 # __The Sign ε and the Rigidity Constraint on Σ₁₀__
 
+----> <a href="../articles_physics_simplified/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The sign $\varepsilon$ is a derived number and not a label, and the sector $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html) divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the spectrally degenerate sector. The second statement is a theorem and this article proves it.

@@ -1,5 +1,8 @@
 # __The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory__
 
+----> <a href="../articles_physics_simplified/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Between 1962 and the end of the twentieth century a sustained attempt was made to build quantum theory on the quaternion algebra. The attempt produced a complete formalism with a name and a literature of its own. It is called **quaternionic quantum theory**; it was founded by David Finkelstein, Josef Jauch, Samuel Schiminovich and David Speiser in 1962, and it was developed to full length by Stephen Adler in 1995. This article is about that theory, and about what the biquaternion universe of this corpus does with it.

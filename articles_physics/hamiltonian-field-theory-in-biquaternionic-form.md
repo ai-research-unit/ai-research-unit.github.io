@@ -1,5 +1,8 @@
 # __Hamiltonian Field Theory in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/hamiltonian-field-theory-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Lagrangian and Hamiltonian Mechanics* ends where the finite-dimensional theory ends: one configuration biquaternion $\tilde q$, one momentum biquaternion $\tilde p$, one phase-space biquaternion $\tilde q+i\tilde p$, and a Poisson bracket on the functions of that finite collection of numbers. A field is not a finite collection of numbers. Its configuration is a *function* of the position, and the variational derivative replaces the partial derivative: the Legendre transform acts on a density, the momentum conjugate to the field is itself a function of the position, and the bracket that survives is a bracket on functionals. This article performs that transcription twice: **once in general**, for a field valued in a module over the algebra, where the transform, its regularity and the bracket are stated with no carrier named; and **once in full for the central scalar field** of the Klein–Gordon articles, which is the Klein–Gordon column of the five in [The Rung Dictionary](the-lagrangian-of-a-model-four-declarations-fix-one-density.html) and the case three later sections of this category take as given.

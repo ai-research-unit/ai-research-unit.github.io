@@ -1,5 +1,8 @@
 # __The Generating Functional and the Effective Action in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-generating-functional-and-the-effective-action-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The generating functional $Z[\tilde J_{\Phi}]$ of the previous article is a bookkeeping device: its functional derivatives with respect to the source $\tilde J_{\Phi}$ produce the correlation functions. Two derived objects carry almost all of the quantum content of a field theory. The first is its logarithm,

@@ -1,5 +1,8 @@
 # __The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair__
 
+----> <a href="../articles_physics_simplified/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The layer.** The sextet is the complement of a stabiliser in $\mathfrak{su}(4)$, and this article proves two negative results about it. **Both are theorems of the model and neither can be repaired by a better calculation**, which is why they are collected here rather than scattered as remarks.

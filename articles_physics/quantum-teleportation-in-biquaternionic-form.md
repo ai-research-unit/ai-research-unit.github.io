@@ -1,5 +1,8 @@
 # __Quantum Teleportation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/quantum-teleportation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Quantum teleportation** is the transmission of an unknown quantum state from one party to another using a pre-shared entangled state and two bits of classical communication. Alice holds the unknown qubit; she and Bob share an entangled pair, one half each. Alice measures her unknown qubit jointly with her half of the pair, in the basis of the four maximally entangled two-qubit states. Each of the four outcomes leaves Bob's half of the pair in one of four *$*$-unitary images* of the unknown state. Alice announces the outcome — two classical bits — and Bob applies the matching $*$-unitary correction. He then holds the unknown state exactly, and no copy of it exists anywhere: Alice's measurement has destroyed the original.

@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Coupled Proca Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-coupled-proca-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Proca Equation in Biquaternionic Polar Variables* tabulates four brackets and finds the phase identically zero on both branches; *The Fourier Transform and the Proca Equation in Biquaternionic Polar Variables* reads that emptiness as the reality of the symbol. *The Coupled Proca Equation in Biquaternionic Polar Variables* then shows that on the complex carrier the phase returns and its motion is the local transformation. This article's first finding is where the returned phase sits in frequency space: not in the momentum, and in the curvature.

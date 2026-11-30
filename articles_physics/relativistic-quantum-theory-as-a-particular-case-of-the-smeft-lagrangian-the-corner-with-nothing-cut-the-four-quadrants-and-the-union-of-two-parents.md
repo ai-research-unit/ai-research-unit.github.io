@@ -1,5 +1,8 @@
 # __Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian: The Corner With Nothing Cut, the Four Quadrants, and the Union of Two Parents__
 
+----> <a href="../articles_physics_simplified/relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The corpus's frame is that every category is a particular case of one general object, the SMEFT Lagrangian, and this article states the case that the frame has the most trouble with. **This category takes no expansion at all**: no article sets $h\to0$ by definition, and no article sets $v/c\to0$ by definition. It therefore sits at the lattice's own first case, the one whose row reads "nothing moved" — and the question the title asks is what "particular case" can mean when no coordinate is moved.

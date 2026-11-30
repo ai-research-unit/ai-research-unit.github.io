@@ -1,5 +1,8 @@
 # __The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism__
 
+----> <a href="../articles_physics_simplified/the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Minimal coupling** is the prescription by which a charged field is coupled to the electromagnetic field: the ordinary derivative is replaced by the **covariant derivative**. In the biquaternion framework both objects are already fixed by the minimal coupling. The connection is the potential biquaternion $\tilde{A}_{\Phi}$ of *Maxwell's Equations in the Biquaternionic Formulation*, its local transformation is

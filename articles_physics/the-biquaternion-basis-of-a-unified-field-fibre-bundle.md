@@ -1,5 +1,8 @@
 # __The Biquaternion Basis of a Unified-Field Fibre Bundle__
 
+----> <a href="../articles_physics_simplified/the-biquaternion-basis-of-a-unified-field-fibre-bundle_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus meets the biquaternion algebra from inside its own programme: the algebra is chosen, the **physical interpretations** are then made, and every claim is a claim about what follows from the choice. This article records a source that arrives from the opposite direction. Its author is not working in the biquaternion programme and does not use the corpus's conventions; he asks what fermionic representations a unified field theory can carry, and reports that the **basis of the principal fibre bundle** underlying that theory is biquaternionic rather than complex. The paper is D. J. Cirilo-Lombardo, "Algebraic structures, physics and geometry from a Unified Field Theoretical framework", arXiv:1411.5493v3 [hep-th] (JINR Dubna, 2015).

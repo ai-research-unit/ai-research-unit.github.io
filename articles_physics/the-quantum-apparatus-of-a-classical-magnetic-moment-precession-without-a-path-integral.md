@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of a Classical Magnetic Moment: Precession Without a Path Integral__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-a-classical-magnetic-moment-precession-without-a-path-integral_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The non-relativistic non-quantum spin-half band has a classical magnetic moment and no density. **What apparatus does a classical moment have?**

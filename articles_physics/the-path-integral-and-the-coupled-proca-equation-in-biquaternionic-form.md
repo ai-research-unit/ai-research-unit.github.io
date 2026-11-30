@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Proca Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-proca-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Path Integral and the Proca Equation in Biquaternionic Form* gives a Gaussian over the anti-Hermitian configurations, a determinant that factorises into a cube and a single eigenvalue, and a ghost that cancels. This article puts the electromagnetic connection into that integral. The result is not a small modification, because the coupled Proca field does not live where the free one lives.

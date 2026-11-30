@@ -1,5 +1,8 @@
 # __The Functional Determinant in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-functional-determinant-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **functional determinant** is what a Gaussian functional integral leaves behind. Integrating out a field with the quadratic operator of the second variation, $S^{(2)}$, produces the factor

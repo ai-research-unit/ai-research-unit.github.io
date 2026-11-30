@@ -1,5 +1,8 @@
 # __The Threshold Scales: One Restructuring, the Bound from $K_L\to\mu e$, and Four Routes to a Value__
 
+----> <a href="../articles_physics_simplified/the-threshold-scales_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The chain has two scales. Which is measured, which is bounded — and what kind of statement would turn a bound into a value?

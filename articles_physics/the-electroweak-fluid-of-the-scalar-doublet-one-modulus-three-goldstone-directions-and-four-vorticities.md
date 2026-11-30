@@ -1,5 +1,8 @@
 # __The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities__
 
+----> <a href="../articles_physics_simplified/the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The electroweak sector's fluid slot](../physics.html) has a scalar doublet and four connections. **What fluid chart does a doublet admit, which of its variables are physical, and what survives of the flow after the gauge is fixed?**

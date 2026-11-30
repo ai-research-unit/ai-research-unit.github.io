@@ -1,5 +1,8 @@
 # __The Fifteen AXF Matrices of the Boson Rotors in Detail: Every Matrix, Every Boson, Its Entries, Its Role__
 
+----> <a href="../articles_physics_simplified/the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [Construction of the AXF Matrices of the Rotors of the Fifteen Generators](construction-of-the-axf-matrices-of-the-rotors.html) gives one closed form per array and proves that the fifteen are elementary. **This article takes the fifteen one at a time, in the boson order, and asks of each what its matrix does**: which lines the array moves, which lines its rotor leaves alone, and what that makes the boson.

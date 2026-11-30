@@ -1,5 +1,8 @@
 # __The Free Particle and Wave Packets in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-free-particle-and-wave-packets-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The free particle is the problem that fixes the representation. Every article in this subcategory — one-dimensional scattering, the semiclassical limit, the path integral, and the external-field problems — is built on the free solutions and on the conventions that the free problem makes explicit: the momentum operator, the kinetic term, the phase, the state module, and the norm that the probabilities are read from. This article treats the free biquaternion Schrödinger equation, its plane-wave solutions, their superpositions into wave packets, and the free propagator.

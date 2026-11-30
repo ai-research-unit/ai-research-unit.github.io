@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Coupled Proca Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-coupled-proca-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Proca field is the first in the corpus whose carrier has to be widened before a connection can be written, and the widening is forced by the connection itself. *The Coupled Proca Equation in Biquaternionic Form* states the reason in its §*The Carrier*: the minimal substitution replaces the gradient by $\tilde\nabla_\Phi+\frac{2\pi i\varkappa}{h}\tilde A_\Phi$, the product of two material potentials is not material because of the $i$ in the time slot, and the field therefore has to be a general biquaternion. The $i$ that breaks closure is the $i$ the mass term needs, which is why the massless Proca field can be a real potential and the massive one cannot.

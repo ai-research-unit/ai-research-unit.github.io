@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Schrödinger Fluid: The Quantum Potential Is Interference__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-schrodinger-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A single mode of the Schrödinger fluid has a constant density, a constant velocity, no node, and a quantum potential equal to zero. That is one statement and not four. The quantum potential is a functional of the scale of the word, the wave number occupies the phase of the word, and the two factors are disjoint. A configuration whose scale is constant therefore has no quantum term, whatever its wave number.

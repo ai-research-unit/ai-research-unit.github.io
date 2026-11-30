@@ -1,5 +1,8 @@
 # __The Completeness of the List: Why No Other Dimension-Four Piece Exists__
 
+----> <a href="../articles_physics_simplified/the-completeness-of-the-list-why-no-other-dimension-four-piece-exists_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The forty-seven pieces of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) are all of them. This article proves it by a method that cannot miss a term: it sorts every candidate by how many fermions it carries and how many derivatives, lists the members of each class by mass dimension, and then answers for each one whether it is in the list, forbidden, a total derivative, or removable.

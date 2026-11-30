@@ -1,5 +1,8 @@
 # __The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Sixteen Weyl Fields and One Hermitian Scalar__
 
+----> <a href="../articles_physics_simplified/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) counts structures. **Before it can, there must be fields to build them from.** This article states the content, counts its degrees of freedom, and says which masses the content permits.

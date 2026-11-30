@@ -1,5 +1,8 @@
 # __The Reflection and the Rotation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-reflection-and-the-rotation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **basis operator** multiplies on the left by one element and on the right by another, with the composition that *Matrix Representations Conventions* fixes. A basis operator is an element of the array algebra that acts on $\mathbb{B}$, so it is at once an object and an operator: an object of the arrays, an operator on the biquaternions.

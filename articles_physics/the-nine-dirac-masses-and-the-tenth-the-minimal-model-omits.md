@@ -1,5 +1,8 @@
 # __The Nine Dirac Masses and the Tenth the Minimal Model Omits__
 
+----> <a href="../articles_physics_simplified/the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Nine pieces of the list are mass terms, one per massive species, and the tenth candidate is excluded by a condition that is not the one usually quoted.

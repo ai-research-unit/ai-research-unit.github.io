@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Dirac Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-dirac-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Path Integral and the Dirac Equation in Biquaternionic Form* constructs the sum over worldlines that produces the free Dirac propagator. This article constructs the same sum for the coupled pair, with the gradient replaced by the covariant derivative of *The Minimal Coupling in Biquaternionic Form*. The weight is $e^{\frac{2\pi iS}{h}}$, the output is the propagator, and the question is what the connection does to the sum over histories.

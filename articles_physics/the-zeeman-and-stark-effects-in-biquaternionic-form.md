@@ -1,5 +1,8 @@
 # __The Zeeman and Stark Effects in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-zeeman-and-stark-effects-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 If an atom is placed in a static magnetic field, its energy levels split; the splitting is the **Zeeman effect**. If it is placed in a static electric field, its levels shift and split; this is the **Stark effect**. The two effects are the elementary static responses of a quantum system to the two classical fields, and together they fix the form of the field couplings that the rest of non-relativistic spin-1/2 physics uses. Magnetic resonance, the Stern–Gerlach deflection and the spin precession all use the Zeeman coupling; the atomic polarizability and Rydberg spectroscopy use the Stark coupling.

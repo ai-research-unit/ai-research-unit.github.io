@@ -1,5 +1,8 @@
 # __The Lagrangian and the Dirac Equation in Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-dirac-equation-in-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Dirac Equation in Biquaternionic Polar Variables* substitutes the complete polar decomposition $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ into the equation. This article substitutes the same word into the *action*, and reads the Lagrangian and the Euler–Lagrange equations that come out.

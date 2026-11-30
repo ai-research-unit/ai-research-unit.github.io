@@ -1,5 +1,8 @@
 # __The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-w-and-z-bosons-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In the electricity-and-magnetism subcategory the framework reaches the photon exactly: the massless, neutral, spin-one field is the self-dual part of the material bivector, and the companion article *The Photon in Biquaternionic Form* identifies it with the propagating solution of the biquaternionic Maxwell system. The W and Z are the other half of the same multiplet structure. They are the **massive** spin-one fields of the weak interaction: the charged $W_{\pm}$ and the neutral $Z$, with masses of order $1.43\times10^{-25}$ and $1.62\times10^{-25}$ kg, plus the massless photon with which the Z mixes in the neutral sector. This article asks what the framework has for them.

@@ -1,5 +1,8 @@
 # __The Path Integral and the Dirac Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-dirac-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The path integral is the third formulation of quantum physics, alongside the operator formulation and the wave-equation formulation. For a particle of spin $\tfrac12$ it presents a difficulty that the scalar case does not: the Dirac operator is first order, and a path integral whose phase is a sum over a Lagrangian is naturally a device for a second-order operator. The history of the subject is the history of two complementary resolutions of that difficulty. Feynman's original "checkerboard" builds the first-order structure into a discrete lattice of directed paths. The proper-time and worldline formulation applies the first-order operator to a scalar path integral, or generates it from an additional odd degree of freedom on the worldline.

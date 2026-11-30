@@ -1,5 +1,8 @@
 # __The Charged Spin-One Fluid from the Polar Action: Compressibility, Covariant Vorticity and Three Currents__
 
+----> <a href="../articles_physics_simplified/charged-spin-one-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Charged Spin-One Fluid: Three Currents and a Compressibility](the-charged-spin-one-fluid.html) lists five changes the coupling makes to the vector fluid and derives each from the coupled equation. [The Lagrangian and the Coupled Proca Equation in Polar Variables](the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html) writes the coupled action in the eight parameters of the complete word and finds a kinetic term of sigma-model type with a field-dependent metric.

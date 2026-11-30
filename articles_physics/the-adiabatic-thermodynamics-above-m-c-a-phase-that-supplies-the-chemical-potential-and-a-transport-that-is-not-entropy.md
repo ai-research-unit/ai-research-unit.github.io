@@ -1,5 +1,8 @@
 # __The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$: A Phase That Supplies the Chemical Potential and a Transport That Is Not Entropy__
 
+----> <a href="../articles_physics_simplified/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The word *adiabatic* names two different things in this corpus: **slow variation of a phase**, in this category, and **entropy conservation**, in the thermodynamic band. **Where do they coincide, which half of the closure does the eikonal corner supply, and which half does it only appear to supply?**

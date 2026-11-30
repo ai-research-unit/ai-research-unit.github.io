@@ -1,5 +1,8 @@
 # __The Relativistic Central Force Problem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-relativistic-central-force-problem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A central force is one whose direction is the line joining the particle to a fixed centre and whose magnitude depends only on the distance. In non-relativistic mechanics the problem is solved by two conserved quantities, the energy and the angular momentum, and the orbit follows from Binet's equation. The companion articles of the sibling category have developed that solution inside the biquaternion algebra: the force is a real vector commuting with the position, the angular momentum is the vector part of the product $\vec r\vec p$, the motion is planar, and for the inverse-square law the orbit is a conic section, with the Runge–Lenz vector conserved as the mark of a hidden symmetry.

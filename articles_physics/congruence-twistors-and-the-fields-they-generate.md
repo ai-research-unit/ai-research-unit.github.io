@@ -1,5 +1,8 @@
 # __Congruence Twistors and the Fields They Generate__
 
+----> <a href="../articles_physics_simplified/congruence-twistors-and-the-fields-they-generate_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus holds the three pieces of one construction, in three different articles, and never joins them. *Twistor Theory and Biquaternions* states the incidence relation $\omega=i\,x\pi$ and the null quadric. *Null Electromagnetic Fields and the Shear-Free Congruence* states that a null field's principal direction is geodesic and shear-free. *The Algebrodynamical Programme* states that the equation of the shear-free congruence is solved by an arbitrary holomorphic function $\Pi$ of the twistor arguments, and that Maxwell, Yang–Mills and the effective geometry all descend from that one function.

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Topologically Massive Connection__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-topologically-massive-connection_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the topologically massive connection as one of the two eliminations of a single parent action, and shows that the mass it carries is topological because the term that carries it has one derivative and no metric. It is the action-first companion of *Dual Equivalence of the Dirac and Topologically Massive Connections*, which performs the two reductions and records the resulting pair of theories; this article asks what functional both theories come from, and why one functional can have two fields as its extremum.

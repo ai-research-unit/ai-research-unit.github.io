@@ -1,5 +1,8 @@
 # __The Boundary of the List Above $M_{\mathrm{VR}}$: The Bare Mass, the Cubics and $\theta_4$__
 
+----> <a href="../articles_physics_simplified/the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Six structures are in the census with zero coefficients, and $\theta_4$ is outside the census altogether. **For each, does the group forbid it or does a coefficient decline it?** The two answers are not the same and the difference is the article.

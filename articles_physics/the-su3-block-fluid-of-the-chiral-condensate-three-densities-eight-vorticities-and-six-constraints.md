@@ -1,5 +1,8 @@
 # __The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate: Three Densities, Eight Vorticities and Six Constraints__
 
+----> <a href="../articles_physics_simplified/the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The strong sector's fluid slot](../physics.html) asks for the chiral condensate read as a density and the eight connections read as a flow. **The chart exists one rung above, in the primordial model; what happens when it is restricted to the stabiliser of a line?**

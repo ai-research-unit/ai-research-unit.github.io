@@ -1,5 +1,8 @@
 # __Paravectors and the Geometry of Spacetime__
 
+----> <a href="../articles_physics_simplified/paravectors-and-the-geometry-of-spacetime_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra is, as a real algebra, the **algebra of physical space**: the real algebra $\mathrm{Cl}_{3,0}$, which is also $M_2(\mathbb{C})$. The corpus records the identification, but it works throughout in the material sector $\mathbb{B}_{\Phi}$, whose time coordinate is the imaginary $i r'_t$. This article works instead in the **paravectors** of the algebra of physical space: the four-dimensional real space spanned by the scalar $e_t$ and the three positive-definite generators. That space is exactly the Hermitian subspace $\mathbb{B}_{\Psi}$ of the corpus, and the material sector is its central-imaginary multiple, $\mathbb{B}_{\Phi}=i\mathbb{B}_{\Psi}$. A paravector is thus a spacetime vector written with a **real** time; the $i$ of the $i r'_t$ convention is not removed but relocated, and the geometry becomes a geometry of physical space and its null elements.

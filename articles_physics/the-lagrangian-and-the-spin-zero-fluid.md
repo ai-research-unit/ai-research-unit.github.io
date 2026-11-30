@@ -1,5 +1,8 @@
 # __The Lagrangian and the Spin-Zero Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-spin-zero-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 At the rung above, the velocity is on a shell, and the action makes the shell an equation rather than a hypothesis. [The Spin-Zero Fluid](the-spin-zero-fluid.html) derives the flow from a mass shell that it states as a constraint: $\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-2Q_{\mathrm{qnt}}/m$. Here the same relation is the Euler–Lagrange equation of the density, so the fluid's kinematics is a consequence of varying an action and not a condition imposed on it.

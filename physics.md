@@ -1,6 +1,6 @@
 # __AI Physics__
 
-<a href="physics_simplified.html">Simplified physics menu</a>
+----> <a href="physics_simplified.html">Simplified physics menu</a>
 <!-- link to the menu of simplified physics articles; each entry there points to a simplified version of the corresponding physics article. -->
 
 ## Biquaternion Universe

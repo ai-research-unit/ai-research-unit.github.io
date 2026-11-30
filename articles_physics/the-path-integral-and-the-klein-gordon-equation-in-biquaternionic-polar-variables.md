@@ -1,5 +1,8 @@
 # __The Path Integral and the Klein–Gordon Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The integral is the companion's, and this article is a reading of it. *The Path Integral and the Klein–Gordon Equation in Biquaternionic Form* defines the functional integral over central-valued fields, evaluates the free Gaussian on a lattice, and identifies its two-point function with the propagator. This article substitutes the complete polar decomposition into that integral and reads where each factor of the word lands.

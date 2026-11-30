@@ -1,5 +1,8 @@
 # __The Central Scalar Field: Classical Dynamics in the Biquaternion Centre__
 
+----> <a href="../articles_physics_simplified/the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra carries a distinguished two-dimensional real subspace that commutes with everything: the **centre** $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$, the fixed-point set of quaternion conjugation. It is the algebra's rotationally invariant subspace, and it is the only place a field with a single Lorentz-scalar component can live. The companion article *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module* established that result representation-theoretically: the state module is the two-dimensional defining module of the algebra and carries spin $\tfrac12$, so a trivial-representation field has no module to occupy and must be valued in the centre instead.

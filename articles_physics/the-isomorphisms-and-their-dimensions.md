@@ -1,5 +1,8 @@
 # __The Isomorphisms and Their Dimensions__
 
+----> <a href="../articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Four statements are needed before any physics of this block can be written, and they are four because they count dimensions differently. The biquaternion algebra is a complex algebra isomorphic to the $2\times2$ complex matrices. Its scalar-free part, read under the commutator, is a real Lie algebra of dimension six, and that algebra is the Lorentz algebra. The whole algebra under the commutator is a larger real Lie algebra, and it is not a Lorentz algebra. The complexification of the Lorentz algebra is a six-dimensional complex algebra that splits into two copies of the three-dimensional complex algebra of traceless matrices.

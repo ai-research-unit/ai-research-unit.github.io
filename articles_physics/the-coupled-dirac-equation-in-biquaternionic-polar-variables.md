@@ -1,5 +1,8 @@
 # __The Coupled Dirac Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-coupled-dirac-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article substitutes the complete polar decomposition into the coupled Dirac equation and reads what the substitution makes visible. It is the polar companion of *The Coupled Dirac Equation in Biquaternionic Form*, and it depends on three articles: the element form of the coupled equation for the equation, *The Dirac Equation in Biquaternionic Polar Variables* for the word and the four brackets, and *The Covariant Derivative and Connection in Biquaternionic Form* for the connection.

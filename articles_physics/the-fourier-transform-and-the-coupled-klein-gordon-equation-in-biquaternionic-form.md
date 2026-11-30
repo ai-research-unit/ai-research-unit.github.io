@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Coupled Klein–Gordon Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-coupled-klein-gordon-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Coupled Klein–Gordon Equation in Biquaternionic Form* writes (E1) $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ and (E2) $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$, records that they coincide in the free limit and differ by the field strength, adopts E2, and puts E1's admissibility in its Open Questions. It also states, at §*The Two Coupled Equations*, that E2 is the equation of the corpus's action for "a connection whose coefficients are purely imaginary in every slot", and calls the electric slot's bookkeeping "the one addition". Those two sentences are the door this article walks through.

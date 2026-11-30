@@ -1,5 +1,8 @@
 # __The Jordan–Wigner Transformation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-jordan-wigner-transformation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A spin-$\tfrac12$ chain and a chain of fermionic modes obey different commutation rules, and in one dimension the two are one algebra read through two lists of generators. The change from one list to the other is the Jordan–Wigner transformation. In the biquaternion framework it has a sharp reading: the transformation is the **extension over sites of a one-site identity that is already inside the algebra**, and the object that extends it — the Jordan–Wigner string — is the product of the one-site parities, the element $i\vec e_z$ that the parents isolate in $\mathbb{B}_{\Psi}$.

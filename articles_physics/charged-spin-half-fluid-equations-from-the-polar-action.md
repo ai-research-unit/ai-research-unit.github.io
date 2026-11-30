@@ -1,5 +1,8 @@
 # __The Charged Spin-Half Fluid from the Polar Action: Charge Reaches the Velocity and Not the Spin__
 
+----> <a href="../articles_physics_simplified/charged-spin-half-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Charged Spin-Half Fluid: Charge Couples to the Lorentz Force, Spin Does Not](the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not.html) states the rung's division of labour in its title. [The Lagrangian and the Coupled Dirac Equation in Polar Variables](the-lagrangian-and-the-coupled-dirac-equation-in-polar-variables.html) writes the coupled action in the eight coordinates and gives the type table that produces the division.

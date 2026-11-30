@@ -1,5 +1,8 @@
 # __The Spin-Half Fluid and the Takabayasi Correspondence__
 
+----> <a href="../articles_physics_simplified/the-spin-half-fluid-and-the-takabayasi-correspondence_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The claim of this article is that the biquaternion polar word and Takabayasi's tensor formulation of 1957 are the same fluid described in two languages, and that the correspondence is exact on the domain where both are defined. Takabayasi's *Relativistic Hydrodynamics of the Dirac Matter* replaces the spinor and the gamma matrices by a set of real tensor fields — a density, a velocity, a spin vector, a momentum and one internal angle. The polar word writes the same field as one element of $\mathbb{B}$ decomposed into four factors. Every variable of the tensor system is a factor of the complete polar decomposition or a component of one.

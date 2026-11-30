@@ -1,5 +1,8 @@
 # __The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum__
 
+----> <a href="../articles_physics_simplified/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The non-quantum Klein–Gordon band](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html) has a stress and no $h$. **What is its equation of state, and what does the absence of $h$ remove from the closure that no other band can remove?**

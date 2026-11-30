@@ -1,5 +1,8 @@
 # __The Charged Spin-Zero Fluid: Vorticity Is the Field Strength__
 
+----> <a href="../articles_physics_simplified/the-charged-spin-zero-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupling changes one property of the scalar fluid and leaves the rest, and the one it changes it changes exactly. The free fluid is irrotational identically, and that is not an approximation: its velocity is a gradient, so its vorticity two-form vanishes for every solution. The charged fluid's vorticity is the field strength divided by the mass,

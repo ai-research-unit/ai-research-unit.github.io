@@ -1,5 +1,8 @@
 # __The Quantized Scalar Field in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-quantized-scalar-field-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Canonical Quantization of the Biquaternion Klein–Gordon Field* promotes the classical central-valued field $\tilde{Ξ}=\xi\,e_t$ to an operator, imposes the equal-time commutators, expands it in the parent's plane waves, and obtains the mode algebra, the Fock space and the Hamiltonian. It leaves one object unexamined for its own sake: the **field operator** $\tilde{Ξ}_{\mathrm{fop}}(\tilde R_\Phi)$ itself. This article is about that object — what kind of thing it is, how it splits, what its algebra is, how it transforms, and what its correlation functions are.

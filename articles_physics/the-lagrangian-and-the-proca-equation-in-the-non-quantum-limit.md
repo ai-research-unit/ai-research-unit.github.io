@@ -1,5 +1,8 @@
 # __The Lagrangian and the Proca Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 The finding, in one sentence. The variational route confirms the local-form companion's result and makes it quantitative: in the Proca action the amplitude's kinetic term and the mass term are of the same size, so deleting one is not an approximation but a change of theory.
 

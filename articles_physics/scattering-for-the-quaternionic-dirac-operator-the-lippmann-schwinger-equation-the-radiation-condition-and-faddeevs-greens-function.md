@@ -1,5 +1,8 @@
 # __Scattering for the Quaternionic Dirac Operator: The Lippmann–Schwinger Equation, the Radiation Condition and Faddeev's Green's Function__
 
+----> <a href="../articles_physics_simplified/scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The corpus's quaternionic function theory is a theory of the **direct** problem. *Biquaternion Regular Functions* states the shifted operator $D_\alpha = D + R_\alpha$, its three parameter branches and its four integral theorems; *Maxwell's Equations in Chiral Media: The Quaternionic Reformulation* uses them to solve the boundary-value problem of a bounded scatterer. In both, the data are given on a closed surface: a Hölder field on $\Gamma$ is the trace of a solution of $D_\alpha g = 0$ in the domain if and only if $P_\alpha f = f$. Nothing in the corpus answers the question optics actually asks, which is the other way round: **given a medium that scatters a wave, what does the field far from it say about the medium?**

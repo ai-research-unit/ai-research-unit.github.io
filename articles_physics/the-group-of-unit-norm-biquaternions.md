@@ -1,5 +1,8 @@
 # __The Group of Unit-Norm Biquaternions__
 
+----> <a href="../articles_physics_simplified/the-group-of-unit-norm-biquaternions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The group of this block is the set of biquaternions of unit norm. It is the spinor group of the restricted Lorentz group, it is the group of $2\times2$ complex matrices of determinant one, and it is the manifold on which the two decompositions of the block are defined. Its elements are the Lorentz rotors. This article states what the set is, proves that it is a group, gives its two descriptions, counts its dimension twice, identifies its compact part, and describes the exponential chart together with the set on which the chart ceases to be one-to-one.

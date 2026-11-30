@@ -1,5 +1,8 @@
 # __The Spin-Half Path Integral in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-spin-half-path-integral-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The path integral expresses the propagator of a quantum system as a sum over histories, each weighted by $\exp(i\theta_{\mathrm{act}})$. For a particle with position degrees of freedom the histories are trajectories, and the action is the integral of a Lagrangian. For a **spin**, there is no position; the histories must be built from the state space itself, and the natural choice is the space of **spin coherent states** — the sphere of directions of the spin. The resulting path integral is the subject of this article, in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the read-list articles.

@@ -1,5 +1,8 @@
 # __A Brief History of Biquaternions in Physics__
 
+----> <a href="../articles_physics_simplified/a-brief-history-of-biquaternions-in-physics_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ is the complexification of Hamilton's quaternions. In its complexified form it is older than the special theory of relativity and older by three quarters of a century than the quantum physics of spin; it is also the algebra in which the Pauli matrices, the two-component spinors, and the double cover of the Lorentz group are written. This article is a history of how $\mathbb{B}$ entered physics: how it was found, how it was used in electromagnetism, how it was published as a language for relativity and then displaced by vectors and tensors, and how it returned in the middle of the twentieth century.

@@ -1,5 +1,8 @@
 # __The Number of Generations and the Biquaternion Algebra__
 
+----> <a href="../articles_physics_simplified/the-number-of-generations-and-the-biquaternion-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Standard Model's fermions come in three generations (families), each an identical copy of the same fixing condition quantum numbers with different masses: $(e,\xi_{\mathrm{neu},e},\mathrm u,d)$, $(\imath,\xi_{\mathrm{neu},\imath},c,s)$, $(\tau,\xi_{\mathrm{neu},\tau},t,b)$. The number of generations is a free parameter of the renormalisable Standard Model — the theory can be written with any number of copies — and it is fixed to three by experiment, chiefly by the measured width of the $Z$ boson, which counts the light neutrino species, and by the observation of the top quark. Why there are three, and whether the number is fixed by some deeper principle, is the flavour puzzle in its counting aspect.

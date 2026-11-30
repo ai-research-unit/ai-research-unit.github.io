@@ -1,5 +1,8 @@
 # __The Commutation Table of the Fifteen Generators: 225 Entries, 105 Independent, 80 Nonzero, and Five Rules That Produce Them All__
 
+----> <a href="../articles_physics_simplified/the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The group block of the corpus quotes one bracket where it needs one bracket. That is enough to prove a point about a sector, and it is not enough to see the object every sector sits on: the bracket of every generator with every other generator.

@@ -1,5 +1,8 @@
 # __Electric–Magnetic Duality and the Modular Group in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The central algebraic fact of electric–magnetic duality in this framework is that the duality rotation acts on the field-strength biquaternion by multiplication by a scalar phase,

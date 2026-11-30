@@ -1,5 +1,8 @@
 # __The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$: A Trivial Saddle by Symmetry and Two Self-Energies at Order $1/N$__
 
+----> <a href="../articles_physics_simplified/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The mean-field action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) gives an effective potential on the $(u,w)$ plane whose saddle is the origin. **Is that saddle trivial by the approximation or by the theory, and what do the fluctuations about it carry?**

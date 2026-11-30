@@ -1,5 +1,8 @@
 # __The Local Thermal Structure: k_B as the Scale of Imaginary Time__
 
+----> <a href="../articles_physics_simplified/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The local complex structure of the framework attaches one number to the algebraic imaginary-time direction: the local speed of light $c=1/\sqrt{\epsilon\mu}$. The imaginary phase is the algebra's fixed $i$, the scale is $c$, and the map $r'_t\mapsto i r'_t\,e_t$ is what turns "the temporal direction is imaginary" into a statement about lengths. The positivity of $c$ is what makes it a rescaling of the imaginary axis rather than a rotation of it (*The Local Complex Structure and the Speed of Light*).

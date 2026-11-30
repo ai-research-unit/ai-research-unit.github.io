@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of a Non-Quantum Scalar: The Green's Function of Irrotational Dust__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The relativistic non-quantum band keeps the Klein--Gordon equation and removes the loop. **What apparatus does a classical scalar have?**

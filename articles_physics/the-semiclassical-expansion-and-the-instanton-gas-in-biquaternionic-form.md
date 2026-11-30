@@ -1,5 +1,8 @@
 # __The Semiclassical Expansion and the Instanton Gas in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-semiclassical-expansion-and-the-instanton-gas-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article is the strong sector's account of the semiclassical expansion, and it carries the general machinery.** Steepest descent, the collective-coordinate measure, the theta vacuum, the dilute gas and the one-loop prefactor are developed here rather than cited elsewhere. What the sector supplies is the content: the configurations are those of the strong connection theory, the theta angle produced by the sum is the strong CP parameter, and the gaps recorded are the framework's.

@@ -1,5 +1,8 @@
 # __The Path Integral and the Schrödinger Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-schrodinger-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The integral is the companion's, and this article is a reading of it. *The Path Integral and the Schrödinger Equation in Biquaternionic Form* defines the functional integral over elements of $\mathbb{B}$, evaluates the generating functional, and identifies the two-point function with the propagator. This article substitutes the complete polar decomposition into that integral and reads where each factor of the word lands. It adds no integral and changes no value.

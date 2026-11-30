@@ -1,5 +1,8 @@
 # __The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone__
 
+----> <a href="../articles_physics_simplified/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The complete polar decomposition exists exactly on the elements of nonzero norm, and that set is not the whole algebra. The word is a parametrisation of the invertibles, so it is defined where the element is invertible and nowhere else. The complement is the zero-divisor cone: the set of elements whose quaternionic norm vanishes. On the cone the field is not zero, the density is usually not zero, and the chart nevertheless fails. That is the article's subject.

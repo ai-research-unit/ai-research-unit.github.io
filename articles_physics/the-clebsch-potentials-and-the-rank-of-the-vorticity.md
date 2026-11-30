@@ -1,5 +1,8 @@
 # __The Clebsch Potentials and the Rank of the Vorticity__
 
+----> <a href="../articles_physics_simplified/the-clebsch-potentials-and-the-rank-of-the-vorticity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A rotational flow cannot be written with one potential, and the reason is a classification and not an obstruction. A gradient is one function; a rotational velocity in three dimensions needs three; a vorticity that is not simple needs five. The gradient is the bottom of a family, the family is indexed by the rank of the vorticity two-form, and the question this article answers is what each rank costs.

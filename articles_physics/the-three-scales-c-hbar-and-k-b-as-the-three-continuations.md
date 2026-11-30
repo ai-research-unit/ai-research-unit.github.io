@@ -1,5 +1,8 @@
 # __The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations__
 
+----> <a href="../articles_physics_simplified/the-three-scales-c-hbar-and-k-b-as-the-three-continuations_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The corpus's chain of arrows crosses a change of unit exactly three times, and it carries exactly three constants for the crossing: $c$ between space and time, $\frac{h}{2\pi}$ between action and phase, $k_B$ between energy and temperature. **Each is an exchange rate between two quantities that the algebra itself does not distinguish**, and each marks one of the three continuations — the causal, the quantum and the thermal — that turn a Lagrangian's solutions into a physical world.

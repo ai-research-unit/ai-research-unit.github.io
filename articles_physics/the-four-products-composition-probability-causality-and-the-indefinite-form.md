@@ -1,5 +1,8 @@
 # __The Four Products: Composition, Probability, Causality and the Indefinite Form__
 
+----> <a href="../articles_physics_simplified/the-four-products-composition-probability-causality-and-the-indefinite-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the sixth section of the mathematical category: the four ways two elements combine, the twelve operations they generate, and the four names the physics puts on them.

@@ -1,5 +1,8 @@
 # __The Exponential Map from Algebra to Group__
 
+----> <a href="../articles_physics_simplified/the-exponential-map-from-algebra-to-group_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The exponential map carries the six-dimensional Lie algebra to the six-dimensional group. On a two-by-two traceless matrix it has a closed form, because Cayley–Hamilton reduces every power to a multiple of the first: for a traceless $\tilde X$,

@@ -4,6 +4,9 @@ title: The Symmetry Group SU(2)_L × U(1)_Y of the Electroweak Force
 
 # __The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force__
 
+----> <a href="../articles_physics_simplified/the-symmetry-group-su2l-times-u1y-of-the-electroweak-force_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The category *Biquaternion Universe Electroweak Force* is the rung below the strong one: the sector built from the group that survives the restructuring. The question this article answers is: **which group does the category carry?**

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Schrödinger Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-schrodinger-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 The limit is the parent's polar action with the one term that carries a spatial derivative of the scale deleted, and the two variations of what is left are the eikonal and the transport equation.
 

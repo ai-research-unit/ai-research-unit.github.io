@@ -1,5 +1,8 @@
 # __Curved Spacetime and the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/curved-spacetime-and-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Every result in the read-list articles is a statement about one fixed algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, evaluated at one point. The biquaternion norm, $SU(2)$, the rotor conjugation, the light cone as the zero-divisor set, the decomposition $\mathbb{B} = \mathbb{B}_{\Psi} \oplus \mathbb{B}_{\Phi}$ — all of them are pointwise and flat. The wave equations written with them presuppose a global coordinate system $(i r'_t,\,r_x,\,r_y,\,r_z)$ carrying a distinguished imaginary time.

@@ -1,5 +1,8 @@
 # __The Primordial Coupling: $b_0=\tfrac{26}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0165$__
 
+----> <a href="../articles_physics_simplified/the-primordial-coupling_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The model has one connection coupling, and this article says where its value comes from, which way the running faces, and what the coefficient of that running is.

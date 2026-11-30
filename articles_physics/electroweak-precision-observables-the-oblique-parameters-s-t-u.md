@@ -1,5 +1,8 @@
 # __Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$__
 
+----> <a href="../articles_physics_simplified/electroweak-precision-observables-the-oblique-parameters-s-t-u_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The material below is standard theory, written in the corpus's language. No number in it is derived from the biquaternion algebra, and §*What the Framework Supplies* separates the linear algebra the algebra can host from the part imported with the particle content. The two sources are Peskin and Takeuchi (1990), where the three parameters are defined, and the electroweak review of the Particle Data Group, where they are fitted.

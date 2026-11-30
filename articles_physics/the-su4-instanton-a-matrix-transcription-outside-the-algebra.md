@@ -1,5 +1,8 @@
 # __The $\mathrm{SU}(4)$ Instanton: A Matrix Transcription Outside the Algebra__
 
+----> <a href="../articles_physics_simplified/the-su4-instanton-a-matrix-transcription-outside-the-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Does the primordial phase have non-perturbative structure, and can that structure be written in the algebra the corpus derives $\mathrm{SU}(2)$ from?

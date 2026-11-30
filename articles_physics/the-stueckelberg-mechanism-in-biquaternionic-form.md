@@ -1,5 +1,8 @@
 # __The Stueckelberg Mechanism in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-stueckelberg-mechanism-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article carries the Stueckelberg construction itself, and then reads it in the algebra.** The obstruction, the shift field, the invariant mass term and the degree-of-freedom count are developed here rather than taken from a sector-free statement. What is added is the framework's own content: which parts of the algebra host the construction, what the abelian restriction means for a central phase, and where the electroweak sector's use of the mechanism stops.

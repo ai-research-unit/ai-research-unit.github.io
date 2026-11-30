@@ -1,5 +1,8 @@
 # __The Yang–Mills Path Integral and the Faddeev–Popov Procedure in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *The Connection Path Integral in Biquaternionic Form* specialises the functional integral to a connection and develops the Faddeev–Popov procedure for the **abelian** case: the orbit, the compensating determinant, and the Gaussian evaluation that yields the propagator. It records the non-abelian determinant only as a structure, $\mathcal{J}_{\mathrm{FP}}=\det(\partial/\partial R_{\imath} D_{\imath})$ up to the overall sign of a determinant, and leaves its development to the present subcategory. This is that development. The companion article *The Yang–Mills Equation in Biquaternionic Form* writes the classical non-abelian field equation $\sum_{\imath} D_{\imath} F_{\imath\jmath}=J_{\jmath}$ and its covariant conservation $\sum_{\jmath} D_{\jmath} J_{\jmath}=0$; the present article places that equation inside the path integral and asks what survives of it as an operator statement.

@@ -1,5 +1,8 @@
 # __Angular Momentum and Spin in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/angular-momentum-and-spin-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ contains two complementary four-dimensional real subspaces, the anti-Hermitian material space $\mathbb{B}_{\Phi}$ and the Hermitian informational space $\mathbb{B}_{\Psi}$, and the companion article *Quantum Physics in Biquaternionic Form* established that $\mathbb{B}_{\Psi}$ is, algebraically, the space of Hermitian observables of a two-state quantum system, whose products generate its full operator algebra. The companion article *Spin-1/2 Quantum Physics in Biquaternionic Form* developed that identification for a single spin: the observables are the Hermitian elements of $\mathbb{B}_{\Psi}$, the pure states are its idempotents, and the Born rule is the normalised Hermitian form, read through the trace. The present article extends the identification from a single spin to the **general angular-momentum algebra**.

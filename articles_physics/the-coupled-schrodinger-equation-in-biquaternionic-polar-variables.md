@@ -1,5 +1,8 @@
 # __The Coupled Schrödinger Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-coupled-schrodinger-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Schrödinger Equation in Biquaternionic Polar Variables* writes the field as a word,

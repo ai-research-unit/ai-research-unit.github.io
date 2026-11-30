@@ -1,5 +1,8 @@
 # __The ADHM Construction and Biquaternion Instanton Data__
 
+----> <a href="../articles_physics_simplified/the-adhm-construction-and-biquaternion-instanton-data_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article is the strong sector's account of the ADHM construction, and it carries the construction itself.** The equations, the quotient and the dimension of the moduli space are stated here, not cited elsewhere; what the sector adds is that the framework's compact factor fixes the rank, and that the quaternionic structure of the datum is the algebra's own left multiplication.

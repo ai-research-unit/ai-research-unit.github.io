@@ -1,5 +1,8 @@
 # __The Central-Scalar Limit of Classical Mechanics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-central-scalar-limit-of-classical-mechanics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The two preceding articles of this subcategory treat systems whose configuration is a real vector — the free particle and the harmonic oscillator — and in both the energy, the frequency and the phase are scalars. The present article isolates the common structure and gives it a name. The **central-scalar limit** of classical mechanics is the restriction of the biquaternion framework in which

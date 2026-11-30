@@ -1,5 +1,8 @@
 # __Similitudes Between the Poisson Bracket and the Quantum Commutator__
 
+----> <a href="../articles_physics_simplified/similitudes-between-the-poisson-bracket-and-the-quantum-commutator_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Classical Hamiltonian mechanics and quantum physics each equip their observables with a bracket. In classical mechanics the observables are real functions on phase space and the bracket is the **Poisson bracket** $\{f,g\}$. In quantum physics the observables are Hermitian operators and the bracket is the **commutator** $[f,g]$. The two brackets have the same abstract shape — each is bilinear, antisymmetric, and satisfies the Jacobi identity — and the standard statement of the correspondence between the two theories is the assignment

@@ -1,5 +1,8 @@
 # __The Wigner–Eckart Theorem and Tensor Operators in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-wigner-eckart-theorem-and-tensor-operators-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupling of two angular momenta, developed in the companion problem of the addition of angular momenta, is the kinematic half of the theory of rotations. The dynamic half is the classification of operators by how they transform, and the theorem that governs their matrix elements: the Wigner–Eckart theorem. A **tensor operator** of rank $k$ is a family of $2k+1$ operators that rotates as a multiplet of spin $k$; the theorem states that the matrix element of such an operator between two angular-momentum multiplets factorises into a Clebsch–Gordan coefficient, which carries all the dependence on the magnetic quantum numbers, and a single reduced matrix element, which carries all the dynamics.

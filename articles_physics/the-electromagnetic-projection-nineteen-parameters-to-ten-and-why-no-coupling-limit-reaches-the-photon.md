@@ -1,5 +1,8 @@
 # __The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon__
 
+----> <a href="../articles_physics_simplified/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** *Biquaternion Universe Electromagnetism* is a particular case of the display, and it is reached by a move that de-gauging cannot make. The move is a **projection of the gauge group onto its unbroken abelian factor**, followed by a **decoupling** of every carrier that is not the photon. Neither step is a limit taken in the couplings, and the reason is arithmetic: the electric charge is bounded above by the couplings it is made of, so any limit that sends those couplings to zero sends the charge to zero with them. **A coupling limit can produce a free Maxwell field. It cannot produce a photon that anything couples to.**

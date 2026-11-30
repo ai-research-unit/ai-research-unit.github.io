@@ -1,5 +1,8 @@
 # __Introduction to the Biquaternion Universe (simplified)__
 
+----> <a href="../articles_physics/introduction-to-the-biquaternion-universe.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions $\mathbb{H}$ over the reals $\mathbb{R}$) is the common space of relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (the material sector) carries the four-vectors of relativity, and its Hermitian subspace $\mathbb{B}_{\Psi}$ (the informational sector) carries the operator algebra of quantum physics.
 
 ## The Load-Bearing Ideas

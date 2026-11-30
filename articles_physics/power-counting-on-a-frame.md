@@ -1,5 +1,8 @@
 # __Power Counting on a Frame__
 
+----> <a href="../articles_physics_simplified/power-counting-on-a-frame_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Which operators can sit in an action built from the frame, and how many of them are there? The answer is a list, and the list is short. This article writes it, verifies the one identity that trims it, and states what the trimming costs in unknown coefficients.

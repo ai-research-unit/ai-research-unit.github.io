@@ -1,5 +1,8 @@
 # __The Lagrangian and the Scalar Matrix: One Field, One Commutator, Four Quartics__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** What is the scalar piece of the $\mathrm{SU}(4)$ action, written once, and what does it imply?

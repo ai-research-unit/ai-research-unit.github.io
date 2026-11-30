@@ -1,5 +1,8 @@
 # __The Unit Metric in the Biquaternion Universe__
 
+----> <a href="../articles_physics_simplified/the-unit-metric-in-the-biquaternion-universe_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The series carries one metric. It is the unit metric,

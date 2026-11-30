@@ -1,5 +1,8 @@
 # __Rotor, Spin, Pair and Carrier: A Survey of the Closure Block__
 
+----> <a href="../articles_physics_simplified/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the block *Rotors, Spins, Carriers and Closures* of the mathematical category: four articles, in the order rotor, spin of a rotor, spin of a pair, carriers and closures. The first three derive the three spins from $SU(2)$; the fourth names, for each spin, the subspace that carries it and the subspace a field takes its values in. The last of them answers a single question — how the rotations act on the algebra, and into what pieces the algebra falls — and its answer is three subspaces of real dimensions one, two and three, carrying the weights zero, one half and one. Everything below is the reading of that answer, and the reading has one sentence at its centre: a field is a function with values in the closure of its carrier, and the spin of the field is the weight of the carrier.

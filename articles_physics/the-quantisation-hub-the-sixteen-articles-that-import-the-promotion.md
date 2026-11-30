@@ -1,5 +1,8 @@
 # __The Quantisation Hub: The Sixteen Articles That Import the Promotion__
 
+----> <a href="../articles_physics_simplified/the-quantisation-hub-the-sixteen-articles-that-import-the-promotion_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **What this page is.** The sixteen articles that turn the corpus's classical actions into a quantum field theory, in the order in which the operation is performed, and the map of the section they sit in — one row per article, at §*The Section, Row by Row*. Each of them imports the standard quantisation and applies it to the biquaternion form; none of them derives it. The page exists so that the import is visible as a list and not read as a derivation.

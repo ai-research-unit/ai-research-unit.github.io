@@ -1,5 +1,8 @@
 # __The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation__
 
+----> <a href="../articles_physics_simplified/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Every Lorentz transformation is a boost followed by a rotation, and on the biquaternion group the statement is a product,

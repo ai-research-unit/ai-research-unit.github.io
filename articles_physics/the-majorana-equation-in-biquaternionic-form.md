@@ -1,5 +1,8 @@
 # __The Majorana Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-majorana-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **Majorana fermion** is a fermion that equals its own antiparticle. Two consequences follow at once: the field carries no conserved charge, and it carries half the coefficients of a Dirac field, because equality with its own conjugate is a condition and not a second field. The equation of such a field is the Dirac equation with the mass term pairing the field with its conjugate instead of with the other chiral half.

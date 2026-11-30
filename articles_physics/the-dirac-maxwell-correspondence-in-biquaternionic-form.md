@@ -1,5 +1,8 @@
 # __The Dirac–Maxwell Correspondence in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-dirac-maxwell-correspondence-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The observation.** In the biquaternion algebra the massless Dirac equation of the member written $R$ and the source-free Maxwell equation are one equation,

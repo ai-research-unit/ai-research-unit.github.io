@@ -1,5 +1,8 @@
 # __Thomas Precession as a Biquaternion Rotor Effect__
 
+----> <a href="../articles_physics_simplified/thomas-precession-as-a-biquaternion-rotor-effect_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A particle that moves on a curved worldline carries an instantaneous rest frame whose orientation changes from one event to the next even when no torque acts on it. The rotation of that frame relative to the laboratory is the **Thomas precession**, and its angular velocity is fixed by the acceleration and the velocity alone,

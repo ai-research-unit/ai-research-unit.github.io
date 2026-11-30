@@ -1,5 +1,8 @@
 # __Strong Subadditivity in the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/strong-subadditivity-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Strong subadditivity** is the fundamental inequality of quantum entropy theory. For a state of three subsystems $A$, $B$, $C$ it reads

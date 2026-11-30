@@ -1,5 +1,8 @@
 # __The Strong-Field Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away__
 
+----> <a href="../articles_physics_simplified/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The strong-field corner](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html) names an angle, a weight and a vanishing. **Which action is being continued to Euclidean signature, what is the weight's arithmetic, and why does the angle carry no physics?**

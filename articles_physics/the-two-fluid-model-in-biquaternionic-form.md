@@ -1,5 +1,8 @@
 # __The Two-Fluid Model in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-two-fluid-model-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A quantum fluid at finite temperature is two fluids in one: a condensate that carries no entropy and a normal component that carries all of it and dissipates. The two flows are elements,

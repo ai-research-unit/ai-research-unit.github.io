@@ -1,5 +1,8 @@
 # __Introduction to the Spin-Half Bispinors Spaces__
 
+----> <a href="../articles_physics_simplified/the-spin-half-bispinor-spaces_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the second of the three carriers in detail: the spinor plane, the two subspaces that close it, and the two-component object that a fermion carries at each event. The mathematics is one article and its two companions, and its answer is longer than the spin-zero answer for a structural reason. The carrier of spin zero needs one closure and has one. The carrier of spin one half needs two, and it has two: the plane is the carrier, the minimal left ideal is its first closure, and the algebra split by a pair of idempotents is the second. A field with values in the first closure is a Weyl spinor; a field with values in the second is a Dirac spinor. Both closings are the same algebraic step repeated, and the entry keeps them apart because physics uses both.

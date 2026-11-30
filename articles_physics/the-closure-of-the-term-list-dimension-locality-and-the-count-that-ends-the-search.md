@@ -1,5 +1,8 @@
 # __The Closure of the Term List: Dimension, Locality and the Count That Ends the Search__
 
+----> <a href="../articles_physics_simplified/the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The list of terms in a density closes because **locality bounds the derivative count, dimension bounds the total degree, and the carrier bounds the available contractions** — and at each dimension the number of ways to contract is finite. The search for terms therefore ends, and it ends by counting. **This is what makes "the only dimension-four invariant" a conclusion and not a boast.**

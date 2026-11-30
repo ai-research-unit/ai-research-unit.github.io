@@ -1,5 +1,8 @@
 # __The Charged Schrödinger Fluid from the Polar Action: The Connection Shifts the Potential and Not the Continuity__
 
+----> <a href="../articles_physics_simplified/charged-schrodinger-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Charged Schrödinger Fluid](the-charged-schrodinger-fluid.html) makes three claims and derives them from the couple equation: the vorticity becomes the magnetic field, the acceleration law gains the Lorentz force, and the momentum splits into a canonical and a kinetic half. [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html) writes the same action in the same word and reports that the connection enters the potential and nothing else.

@@ -1,5 +1,8 @@
 # __The Higgs Kinetic and Mass Pieces, and the Tadpole Condition That Fixes $v$__
 
+----> <a href="../articles_physics_simplified/the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The scalar contributes two quadratic pieces to the list,

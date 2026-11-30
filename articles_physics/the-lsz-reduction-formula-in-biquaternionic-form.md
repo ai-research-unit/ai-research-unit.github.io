@@ -1,5 +1,8 @@
 # __The LSZ Reduction Formula in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-lsz-reduction-formula-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **LSZ reduction formula** (Lehmann, Symanzik, Zimmermann) expresses an S-matrix element as the on-shell residue of a time-ordered correlation function. It is the bridge between the vacuum expectation values that the functional integral produces and the scattering amplitudes that experiment measures. The wave biquaternion is $\tilde Q_{\Phi}=i(E/c)e_t+\vec p$, where $E=p_0$ is the energy component, on or off the shell. The particle's own momentum is $\tilde P_{\Phi}=m\tilde V_{\Phi}$, with $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$ and $N(\tilde P_{\Phi})=-m^{2}c^{2}$; the mass shell is the level set $N(\tilde Q_{\Phi})=-m^{2}c^{2}$, reached when $E=E_{\vec p}=\sqrt{\vec p^{\,2}c^{2}+m^{2}c^{4}}$. For $n_{\mathrm{in}}$ incoming and $n_{\mathrm{out}}$ outgoing particles the formula is, schematically,

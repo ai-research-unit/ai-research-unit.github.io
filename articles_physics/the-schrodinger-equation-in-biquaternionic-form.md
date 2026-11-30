@@ -1,5 +1,8 @@
 # __The Schrödinger Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-schrodinger-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Schrödinger equation in biquaternionic form is

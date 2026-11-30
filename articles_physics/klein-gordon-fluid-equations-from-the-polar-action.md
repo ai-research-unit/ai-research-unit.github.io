@@ -1,5 +1,8 @@
 # __Klein–Gordon Fluid Equations from the Polar Action: Continuity, Mass Shell and the Frame's Transport__
 
+----> <a href="../articles_physics_simplified/klein-gordon-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Spin-Zero Fluid](the-spin-zero-fluid.html) states the mass shell as a condition and derives the flow from it. [The Lagrangian and the Spin-Zero Fluid](the-lagrangian-and-the-spin-zero-fluid.html) removes the condition by writing an action in two variables and varying them. [The Lagrangian and the Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-klein-gordon-equation-in-polar-variables.html) writes the same action in the eight coordinates of the complete word and reports that its Euler–Lagrange equations are the Klein–Gordon equation pulled back to the parameters.

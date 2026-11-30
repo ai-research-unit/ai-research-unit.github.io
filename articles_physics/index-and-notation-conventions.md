@@ -1,5 +1,8 @@
 # __Index and Notation Conventions__
 
+----> <a href="../articles_physics_simplified/index-and-notation-conventions_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 These are the conventions of the marks and of the labels. They assume the base of *Algebra and Element Conventions* and the operators of *Operator and Calculus Conventions*.

@@ -1,5 +1,8 @@
 # __The Majorana Representation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-majorana-representation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A spin-$s$ state has $2s+1$ complex amplitudes, and up to normalization and an overall phase it has $2s$ real parameters. Majorana's observation of 1932 is that these parameters can be read geometrically: the state is represented by $2s$ points on the unit sphere — the **Majorana stars** — which are the roots of a degree-$2s$ polynomial built from the amplitudes. Under a rotation of the physical system the constellation of stars rotates rigidly; the representation is thus the rotationally covariant recasting of the state space as a configuration of points on the sphere. For a spin-1/2 there is exactly one star, and the constellation is the single point already known as the Bloch vector.

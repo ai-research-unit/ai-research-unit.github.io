@@ -1,5 +1,8 @@
 # __The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One__
 
+----> <a href="../articles_physics_simplified/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The strong sector and the electroweak sector are written in different algebras. Which algebra is each, on which module does it act, and which of the two does the biquaternion algebra actually hand over?

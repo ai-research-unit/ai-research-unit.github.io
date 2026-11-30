@@ -1,147 +1,150 @@
 # __Exercise: The Relativistic Kinematics of a Two-Body Decay (simplified)__
 
-**Claim.** **A parent of mass $M$ decaying as $A\to1+2$ has, in its own rest frame (which is the daughters' centre-of-momentum frame), the fixed daughter energies $E_{1,2}^{*}=(M^{2}+m_{1,2}^{2}-m_{2,1}^{2})c^{2}/2M$ and common momentum $p^{*}=\frac{c}{2M}\sqrt{[M^{2}-(m_1+m_2)^{2}][M^{2}-(m_1-m_2)^{2}]}$, and every laboratory result follows by boosting with the biquaternion rotor — so the decay is allowed exactly when $M\ge m_1+m_2$, i.e. when the released energy $Q=(M-m_1-m_2)c^{2}$ is non-negative.**
+----> <a href="../articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** A parent of mass $M$ decaying as $A\to1+2$ has, in its own rest frame (which is the daughters' centre-of-momentum frame), the fixed daughter energies $E_{1,2}^{*}=(M^{2}+m_{1,2}^{2}-m_{2,1}^{2})c^{2}/2M$ and common momentum $p^{*}=\frac{c}{2M}\sqrt{[M^{2}-(m_1+m_2)^{2}][M^{2}-(m_1-m_2)^{2}]}$, and every laboratory result follows by boosting with the biquaternion rotor — so the decay is allowed exactly when $M\ge m_1+m_2$, i.e. when the released energy $Q=(M-m_1-m_2)c^{2}$ is non-negative.
 
 ## The Load-Bearing Ideas
 
 ### 1. In the parent rest frame the kinematics is fixed
 
-**Writing the four-momenta $\tilde P_{\Phi,a}=iE_a/c\,e_t+\vec p_a$ with norm $\langle\tilde P_{\Phi,a}\rangle_{\natural}=-m_a^{2}c^{2}$, the conservation law $\tilde P_{\Phi,A}=\tilde P_{\Phi,1}+\tilde P_{\Phi,2}$ splits, under the scalar and vector projections of $\mathbb{B}_\Phi$, into**
+Writing the four-momenta $\tilde P_{\Phi,a}=iE_a/c\,e_t+\vec p_a$ with norm $\langle\tilde P_{\Phi,a}\rangle_{\natural}=-m_a^{2}c^{2}$, the conservation law $\tilde P_{\Phi,A}=\tilde P_{\Phi,1}+\tilde P_{\Phi,2}$ splits, under the scalar and vector projections of $\mathbb{B}_\Phi$, into
 
 $$
 E_1^{*}+E_2^{*}=Mc^{2},\qquad \vec p_1^{*}+\vec p_2^{*}=0 :
 $$
 
-**the daughters are emitted back to back, $\vec p_1^{*}=-\vec p_2^{*}=\vec p^{*}$, with $p_1^{*2}=p_2^{*2}=p^{*2}$.** **Subtracting the mass-shell relations $E_a^{*2}=m_a^{2}c^{4}+p^{*2}c^{2}$ eliminates $p^{*2}$, giving $(E_1^{*}-E_2^{*})(E_1^{*}+E_2^{*})=(m_1^{2}-m_2^{2})c^{4}$ and hence $E_1^{*}-E_2^{*}=(m_1^{2}-m_2^{2})c^{2}/M$; combining sum and difference,**
+the daughters are emitted back to back, $\vec p_1^{*}=-\vec p_2^{*}=\vec p^{*}$, with $p_1^{*2}=p_2^{*2}=p^{*2}$. Subtracting the mass-shell relations $E_a^{*2}=m_a^{2}c^{4}+p^{*2}c^{2}$ eliminates $p^{*2}$, giving $(E_1^{*}-E_2^{*})(E_1^{*}+E_2^{*})=(m_1^{2}-m_2^{2})c^{4}$ and hence $E_1^{*}-E_2^{*}=(m_1^{2}-m_2^{2})c^{2}/M$; combining sum and difference,
 
 $$
 E_1^{*}=\frac{(M^{2}+m_1^{2}-m_2^{2})c^{2}}{2M},\qquad E_2^{*}=\frac{(M^{2}+m_2^{2}-m_1^{2})c^{2}}{2M},
 $$
 
-**and substituting back and factoring the difference of squares twice,**
+and substituting back and factoring the difference of squares twice,
 
 $$
 p^{*}=\frac{c}{2M}\sqrt{\left[M^{2}-(m_1+m_2)^{2}\right]\left[M^{2}-(m_1-m_2)^{2}\right]} .
 $$
 
-**The speeds follow from $v_a^{*}=p^{*}c^{2}/E_a^{*}$ and $\tanh(\theta_{\mathrm{rpd}})_a^{*}=p^{*}c/E_a^{*}$ (with $\theta_{\mathrm{rpd}}$ the rapidity).**
+The speeds follow from $v_a^{*}=p^{*}c^{2}/E_a^{*}$ and $\tanh(\theta_{\mathrm{rpd}})_a^{*}=p^{*}c/E_a^{*}$ (with $\theta_{\mathrm{rpd}}$ the rapidity).
 
-**Threshold.** **A physical parent has $M>\lvert m_1-m_2\rvert$, so the second factor under the root is positive and the radicand is non-negative exactly when $M\ge m_1+m_2$; at equality $p^{*}=0$ and $E_a^{*}=m_ac^{2}$, the daughters emerging at rest with no kinetic energy to share.** **So the decay is allowed iff $Q:=(M-m_1-m_2)c^{2}\ge0$, and $Q$ is exactly the total kinetic energy of the daughters, $T_{\mathrm{kin},1}+T_{\mathrm{kin},2}=Q$, with the exact partition**
+Threshold. A physical parent has $M>\lvert m_1-m_2\rvert$, so the second factor under the root is positive and the radicand is non-negative exactly when $M\ge m_1+m_2$; at equality $p^{*}=0$ and $E_a^{*}=m_ac^{2}$, the daughters emerging at rest with no kinetic energy to share. So the decay is allowed iff $Q:=(M-m_1-m_2)c^{2}\ge0$, and $Q$ is exactly the total kinetic energy of the daughters, $T_{\mathrm{kin},1}+T_{\mathrm{kin},2}=Q$, with the exact partition
 
 $$
 T_{\mathrm{kin},1}=\frac{Q(2m_2+Q/c^{2})}{2M},\qquad T_{\mathrm{kin},2}=\frac{Q(2m_1+Q/c^{2})}{2M},
 $$
 
-**obtained by writing $M-m_1-m_2=Q/c^{2}$ and $M-m_1+m_2=2m_2+Q/c^{2}$ in $T_{\mathrm{kin},1}=[(M-m_1)^{2}-m_2^{2}]c^{2}/(2M)$.**
+obtained by writing $M-m_1-m_2=Q/c^{2}$ and $M-m_1+m_2=2m_2+Q/c^{2}$ in $T_{\mathrm{kin},1}=[(M-m_1)^{2}-m_2^{2}]c^{2}/(2M)$.
 
 ### 2. The moving parent: one rotor, two directions
 
-**For a parent of lab energy $E=\Gamma Mc^{2}$ and momentum $\vec P=\Gamma M\vec V$, with $\Gamma=(1-V^{2}/c^{2})^{-1/2}$,**
+For a parent of lab energy $E=\Gamma Mc^{2}$ and momentum $\vec P=\Gamma M\vec V$, with $\Gamma=(1-V^{2}/c^{2})^{-1/2}$,
 
 $$
 -\frac{i}{Mc}\tilde P_{\Phi,A}^{\natural}=\frac{E}{Mc^{2}}e_t+i\frac{\vec P}{Mc}=\cosh\theta_{\mathrm{rpd}}e_t+i\sinh\theta_{\mathrm{rpd}}\vec u_V,
 $$
 
-**a unit-norm element of $\mathbb{B}_\Psi$ with $\cosh\theta_{\mathrm{rpd}}=\Gamma$, $\sinh\theta_{\mathrm{rpd}}=\Gamma V/c$, so $\tanh\theta_{\mathrm{rpd}}=V/c$; its principal square root with $\mathrm{Sc}>0$ is the boost biquaternion**
+a unit-norm element of $\mathbb{B}_\Psi$ with $\cosh\theta_{\mathrm{rpd}}=\Gamma$, $\sinh\theta_{\mathrm{rpd}}=\Gamma V/c$, so $\tanh\theta_{\mathrm{rpd}}=V/c$; its principal square root with $\mathrm{Sc}>0$ is the boost biquaternion
 
 $$
 \tilde U_{\rm CM}=\sqrt{-\frac{i}{Mc}\tilde P_{\Phi,A}^{\natural}}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V,\qquad \tilde U_{\rm CM}\tilde U_{\rm CM}^{\natural}=e_t ,
 $$
 
-**and it carries the lab to the COM frame.** **The check is the component action $E_2=\Gamma(E_1-\vec V\cdot\vec P_1)$, $\vec P_2=\vec P_1+\frac{\Gamma-1}{V^{2}}(\vec V\cdot\vec P_1)\vec V-\Gamma\frac{E_1}{c^{2}}\vec V$: with $E_1=\Gamma Mc^{2}$, $\vec P_1=\Gamma M\vec V$ it gives $E_2=\Gamma^{2}Mc^{2}(1-V^{2}/c^{2})=Mc^{2}$ and $\vec P_2=\Gamma M\vec V+(\Gamma-1)\Gamma M\vec V-\Gamma^{2}M\vec V=0$, i.e. $\tilde U_{\rm CM}\tilde P_{\Phi,A}\tilde U_{\rm CM}^{*}=iMc\,e_t$.**
+and it carries the lab to the COM frame. The check is the component action $E_2=\Gamma(E_1-\vec V\cdot\vec P_1)$, $\vec P_2=\vec P_1+\frac{\Gamma-1}{V^{2}}(\vec V\cdot\vec P_1)\vec V-\Gamma\frac{E_1}{c^{2}}\vec V$: with $E_1=\Gamma Mc^{2}$, $\vec P_1=\Gamma M\vec V$ it gives $E_2=\Gamma^{2}Mc^{2}(1-V^{2}/c^{2})=Mc^{2}$ and $\vec P_2=\Gamma M\vec V+(\Gamma-1)\Gamma M\vec V-\Gamma^{2}M\vec V=0$, i.e. $\tilde U_{\rm CM}\tilde P_{\Phi,A}\tilde U_{\rm CM}^{*}=iMc\,e_t$.
 
-**The return is generated by the quaternion conjugate,**
+The return is generated by the quaternion conjugate,
 
 $$
 \tilde U_{\rm CM}^{\natural}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}-i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}(-\vec u_V),
 $$
 
-**the boost of the same rapidity in the opposite direction, so $\tilde P_{\Phi,a}=\tilde U_{\rm CM}^{\natural}\tilde P_{\Phi,a,\rm CM}\tilde U_{\rm CM}^{\natural}{}^{*}$ — the same physical convention as the parent's rest-to-lab rotor, in which a forward-emitted daughter gains energy.** **Applying it with $\gamma=\Gamma$ and $\cos\theta_a^{*}$ the angle between $\vec V$ and $\vec p_a^{*}$,**
+the boost of the same rapidity in the opposite direction, so $\tilde P_{\Phi,a}=\tilde U_{\rm CM}^{\natural}\tilde P_{\Phi,a,\rm CM}\tilde U_{\rm CM}^{\natural}{}^{*}$ — the same physical convention as the parent's rest-to-lab rotor, in which a forward-emitted daughter gains energy. Applying it with $\gamma=\Gamma$ and $\cos\theta_a^{*}$ the angle between $\vec V$ and $\vec p_a^{*}$,
 
 $$
 E_a=\gamma\bigl(E_a^{*}+\vec V\cdot\vec p_a^{*}\bigr)=\gamma E_a^{*}\Bigl(1+\frac{Vv_a^{*}}{c^{2}}\cos\theta_a^{*}\Bigr),\qquad \vec p_a=\vec p_a^{*}+\frac{\gamma-1}{V^{2}}\bigl(\vec V\cdot\vec p_a^{*}\bigr)\vec V+\gamma\frac{E_a^{*}}{c^{2}}\vec V ,
 $$
 
-**so a fixed daughter's lab energy lies in the range $\gamma E_a^{*}(1-Vv_a^{*}/c^{2})\le E_a\le\gamma E_a^{*}(1+Vv_a^{*}/c^{2})$, the ends being backward and forward emission.** **The two lab four-momenta still sum to $\tilde P_{\Phi,A}$ because the rotation is linear and carries $iMc\,e_t$ back to it.**
+so a fixed daughter's lab energy lies in the range $\gamma E_a^{*}(1-Vv_a^{*}/c^{2})\le E_a\le\gamma E_a^{*}(1+Vv_a^{*}/c^{2})$, the ends being backward and forward emission. The two lab four-momenta still sum to $\tilde P_{\Phi,A}$ because the rotation is linear and carries $iMc\,e_t$ back to it.
 
 ### 3. Pair masses in a three-body decay satisfy a sum rule
 
-**For $A\to1+2+3$ with the parent at rest, define each pair mass by $N(\tilde P_{\Phi,i}+\tilde P_{\Phi,j})=-M_{ij}^{2}c^{2}$ with $M_{ij}\ge0$; polarization of the quadratic form gives**
+For $A\to1+2+3$ with the parent at rest, define each pair mass by $N(\tilde P_{\Phi,i}+\tilde P_{\Phi,j})=-M_{ij}^{2}c^{2}$ with $M_{ij}\ge0$; polarization of the quadratic form gives
 
 $$
 M_{ij}^{2}c^{2}=m_i^{2}c^{2}+m_j^{2}c^{2}-2\langle\tilde P_{\Phi,i},\tilde P_{\Phi,j}\rangle ,
 $$
 
-**which needs only that $\mathbb{B}_\Phi$ is a real vector space closed under addition.** **In the parent rest frame $M_{12}^{2}c^{4}=(Mc^{2}-E_3^{*})^{2}-p_3^{*2}c^{2}=M^{2}c^{4}+m_3^{2}c^{4}-2Mc^{2}E_3^{*}$: the pair mass is fixed by the third particle's energy.** **Since that expression decreases with $E_3^{*}$, whose minimum $m_3c^{2}$ (at $\vec p_3^{*}=0$) gives $M_{12,\max}=M-m_3$ and whose maximum**
+which needs only that $\mathbb{B}_\Phi$ is a real vector space closed under addition. In the parent rest frame $M_{12}^{2}c^{4}=(Mc^{2}-E_3^{*})^{2}-p_3^{*2}c^{2}=M^{2}c^{4}+m_3^{2}c^{4}-2Mc^{2}E_3^{*}$: the pair mass is fixed by the third particle's energy. Since that expression decreases with $E_3^{*}$, whose minimum $m_3c^{2}$ (at $\vec p_3^{*}=0$) gives $M_{12,\max}=M-m_3$ and whose maximum
 
 $$
 E_3^{*\max}=\frac{[M^{2}+m_3^{2}-(m_1+m_2)^{2}]c^{2}}{2M}
 $$
 
-**(at $\vec p_1^{*}=-\vec p_2^{*}$, the pair at relative rest, i.e. the effective two-body decay with composite mass $m_1+m_2$) gives $M_{12,\min}=m_1+m_2$, the range is**
+(at $\vec p_1^{*}=-\vec p_2^{*}$, the pair at relative rest, i.e. the effective two-body decay with composite mass $m_1+m_2$) gives $M_{12,\min}=m_1+m_2$, the range is
 
 $$
 m_1+m_2\le M_{12}\le M-m_3,
 $$
 
-**with cyclic permutations — the three boundary curves of the Dalitz plot.** **Summing the squared pair masses and using bilinearity,**
+with cyclic permutations — the three boundary curves of the Dalitz plot. Summing the squared pair masses and using bilinearity,
 
 $$
 \sum_{i<j}\langle\tilde P_{\Phi,i},\tilde P_{\Phi,j}\rangle=\tfrac12\Bigl(\bigl\langle\sum_i\tilde P_{\Phi,i},\sum_j\tilde P_{\Phi,j}\bigr\rangle-\sum_i\langle\tilde P_{\Phi,i}\rangle_{\natural}\Bigr)=\tfrac12\Bigl(-M^{2}c^{2}+\sum_im_i^{2}c^{2}\Bigr),
 $$
 
-**so $\sum_{i<j}M_{ij}^{2}=M^{2}+m_1^{2}+m_2^{2}+m_3^{2}$; for $M=100$ and $(m_1,m_2,m_3)=(20,30,40)$ the right-hand side is $12900$, and the configuration $\vec p_3^{*}=0$ gives $M_{12}=60$, reproducing the same total.**
+so $\sum_{i<j}M_{ij}^{2}=M^{2}+m_1^{2}+m_2^{2}+m_3^{2}$; for $M=100$ and $(m_1,m_2,m_3)=(20,30,40)$ the right-hand side is $12900$, and the configuration $\vec p_3^{*}=0$ gives $M_{12}=60$, reproducing the same total.
 
 ### 4. Threshold, and the opening angle
 
-**The threshold $M\ge m_1+m_2$ is exactly $p^{*2}\ge0$: below it there is no solution with all four-momenta on the future mass shell and real momenta.** **In the COM frame the opening angle is $\pi$, since $\cos\theta=\vec p_1^{*}\cdot\vec p_2^{*}/p^{*2}=-1$: the daughters are collinear and oppositely directed.** **Boosting with $\vec V$ along $\vec u_z$, a daughter with COM angle $\theta^{*}$ has $p_{1\perp}=p^{*}\sin\theta^{*}$ and $p_{1\parallel}=\gamma(p^{*}\cos\theta^{*}+VE_1^{*}/c^{2})$, so**
+The threshold $M\ge m_1+m_2$ is exactly $p^{*2}\ge0$: below it there is no solution with all four-momenta on the future mass shell and real momenta. In the COM frame the opening angle is $\pi$, since $\cos\theta=\vec p_1^{*}\cdot\vec p_2^{*}/p^{*2}=-1$: the daughters are collinear and oppositely directed. Boosting with $\vec V$ along $\vec u_z$, a daughter with COM angle $\theta^{*}$ has $p_{1\perp}=p^{*}\sin\theta^{*}$ and $p_{1\parallel}=\gamma(p^{*}\cos\theta^{*}+VE_1^{*}/c^{2})$, so
 
 $$
 \tan\theta_1=\frac{\sin\theta^{*}}{\gamma(\cos\theta^{*}+\beta/\beta_1^{*})},\qquad \beta=\frac{V}{c},\quad \beta_a^{*}=\frac{p^{*}c}{E_a^{*}}=\frac{v_a^{*}}{c},
 $$
 
-**which for a massless daughter ($\beta_a^{*}=1$) is the classic $\tan\theta_a=\sin\theta^{*}/[\gamma(\cos\theta^{*}+\beta)]$.** **For two massless daughters ($\pi_0\to\gamma\gamma$: $E_1^{*}=E_2^{*}=Mc^{2}/2$, $p^{*}=Mc/2$) the opening angle obeys**
+which for a massless daughter ($\beta_a^{*}=1$) is the classic $\tan\theta_a=\sin\theta^{*}/[\gamma(\cos\theta^{*}+\beta)]$. For two massless daughters ($\pi_0\to\gamma\gamma$: $E_1^{*}=E_2^{*}=Mc^{2}/2$, $p^{*}=Mc/2$) the opening angle obeys
 
 $$
 \cos\theta=\frac{\gamma^{2}-2-\gamma^{2}\beta^{2}\cos^{2}\theta^{*}}{\gamma^{2}(1-\beta^{2}\cos^{2}\theta^{*})},
 $$
 
-**which decreases monotonically in $\cos^{2}\theta^{*}$ (derivative $-2\beta^{2}/[\gamma^{2}(1-\beta^{2}\cos^{2}\theta^{*})^{2}]$, negative for $\gamma>1$), so the cosine is largest at symmetric emission $\cos\theta^{*}=0$ and smallest at collinear emission.** **The minimum opening angle is therefore**
+which decreases monotonically in $\cos^{2}\theta^{*}$ (derivative $-2\beta^{2}/[\gamma^{2}(1-\beta^{2}\cos^{2}\theta^{*})^{2}]$, negative for $\gamma>1$), so the cosine is largest at symmetric emission $\cos\theta^{*}=0$ and smallest at collinear emission. The minimum opening angle is therefore
 
 $$
 \cos\theta_{\min}=1-\frac{2}{\gamma^{2}},\qquad \tan\frac{\theta_{\min}}{2}=\frac{1}{\gamma\beta},
 $$
 
-**and the maximum is $\pi$; for $\gamma\gg1$, $\theta_{\min}\approx2/\gamma$, the familiar collimation into a cone of half-angle $1/\gamma$.** **Numerically $\theta_{\min}=60.00^{\circ}$ at $\gamma=2$ and $23.07^{\circ}$ at $\gamma=5$, the latter within $0.7\%$ of $2/\gamma$ radians.** **For massive daughters the single-daughter formula still holds with $\beta_a^{*}<1$, but the opening angle becomes a more complicated function of $\theta^{*}$.**
+and the maximum is $\pi$; for $\gamma\gg1$, $\theta_{\min}\approx2/\gamma$, the familiar collimation into a cone of half-angle $1/\gamma$. Numerically $\theta_{\min}=60.00^{\circ}$ at $\gamma=2$ and $23.07^{\circ}$ at $\gamma=5$, the latter within $0.7\%$ of $2/\gamma$ radians. For massive daughters the single-daughter formula still holds with $\beta_a^{*}<1$, but the opening angle becomes a more complicated function of $\theta^{*}$.
 
 ### 5. The numbers, and the non-relativistic limit
 
-**With $m_{K_+}=8.8006\times10^{-28}$ kg, $m_{\pi_+}=2.4881\times10^{-28}$ kg, $m_{\pi_0}=2.4062\times10^{-28}$ kg and $m_\mu=1.8835\times10^{-28}$ kg:**
+With $m_{K_+}=8.8006\times10^{-28}$ kg, $m_{\pi_+}=2.4881\times10^{-28}$ kg, $m_{\pi_0}=2.4062\times10^{-28}$ kg and $m_\mu=1.8835\times10^{-28}$ kg:
 
 | decay | $Q$ (J) | $p^{*}c$ exact (J) | $p^{*}c$ from $\sqrt{2\mu Q}$ (J) | error | partition error |
 |---|---|---|---|---|---|
 | $K_+\to\pi_+\pi_0$ | $3.51085\times10^{-11}$ | $3.28667\times10^{-11}$ | $2.77839\times10^{-11}$ | $15.46\%$ | $0.75\%$ |
 | $\Lambda\to p\pi_-$ | $6.06272\times10^{-12}$ | $1.61146\times10^{-11}$ | $1.53634\times10^{-11}$ | $4.66\%$ | $8.9\%$ |
 
-**For $K_+\to\pi_+\pi_0$: $E_{\pi_+}^{*}=3.97525\times10^{-11}$ J, $E_{\pi_0}^{*}=3.93432\times10^{-11}$ J, summing to $7.90958\times10^{-11}$ J $=Mc^{2}$; $v_{\pi_+}^{*}/c=0.826783$ and $v_{\pi_0}^{*}/c=0.835384$; the kinetic energies $1.73909\times10^{-11}$ J and $1.77176\times10^{-11}$ J sum to $Q=3.51085\times10^{-11}$ J, and the mass-shell residual vanishes to round-off.** **With $\mu=m_1m_2/(m_1+m_2)=1.09938\times10^{-11}$ J the approximation $\sqrt{2\mu Q}$ is low by $15.46\%$, and the partition $T_{\mathrm{kin},1}/Q=0.495348$ stands against $m_2/(m_1+m_2)=0.491634$, an error of $0.75\%$ — the momentum formula fails because $Q/(m_1+m_2)\approx0.80$, far from the non-relativistic regime.**
+For $K_+\to\pi_+\pi_0$: $E_{\pi_+}^{*}=3.97525\times10^{-11}$ J, $E_{\pi_0}^{*}=3.93432\times10^{-11}$ J, summing to $7.90958\times10^{-11}$ J $=Mc^{2}$; $v_{\pi_+}^{*}/c=0.826783$ and $v_{\pi_0}^{*}/c=0.835384$; the kinetic energies $1.73909\times10^{-11}$ J and $1.77176\times10^{-11}$ J sum to $Q=3.51085\times10^{-11}$ J, and the mass-shell residual vanishes to round-off. With $\mu=m_1m_2/(m_1+m_2)=1.09938\times10^{-11}$ J the approximation $\sqrt{2\mu Q}$ is low by $15.46\%$, and the partition $T_{\mathrm{kin},1}/Q=0.495348$ stands against $m_2/(m_1+m_2)=0.491634$, an error of $0.75\%$ — the momentum formula fails because $Q/(m_1+m_2)\approx0.80$, far from the non-relativistic regime.
 
-**For $\Lambda\to p\pi_-$ (only $3.51\%$ of the mass sum released): $E_p^{*}=1.51189\times10^{-10}$ J, $E_{\pi_-}^{*}=2.75631\times10^{-11}$ J, $p^{*}c=1.61146\times10^{-11}$ J, $v_p^{*}/c=0.106586$, $v_{\pi_-}^{*}/c=0.584645$, $K_p/Q=0.142057$ against $m_{\pi_-}/(m_p+m_{\pi_-})=0.129491$.** **The limiting checks: for $\pi_0\to\gamma\gamma$, $E_\gamma^{*}=p^{*}c=Mc^{2}/2=1.08128\times10^{-11}$ J and $Q=Mc^{2}$; for $\pi_+\to\mu_+\xi_{\mathrm{neu},\imath}$ with a massless neutrino, $E_{\imath}^{*}=1.75884\times10^{-11}$ J, $E_{\jmath}^{*}=4.77322\times10^{-12}$ J, $p^{*}c=4.77322\times10^{-12}$ J, $v_{\imath}^{*}/c=0.271385$, $Q=5.43330\times10^{-12}$ J and $T_{\mathrm{kin},\imath}=6.6008\times10^{-13}$ J — and there $\mu=0$, so $\sqrt{2\mu Q}$ vanishes and fails completely, a massless ultrarelativistic daughter lying outside the limit.**
+For $\Lambda\to p\pi_-$ (only $3.51\%$ of the mass sum released): $E_p^{*}=1.51189\times10^{-10}$ J, $E_{\pi_-}^{*}=2.75631\times10^{-11}$ J, $p^{*}c=1.61146\times10^{-11}$ J, $v_p^{*}/c=0.106586$, $v_{\pi_-}^{*}/c=0.584645$, $K_p/Q=0.142057$ against $m_{\pi_-}/(m_p+m_{\pi_-})=0.129491$. The limiting checks: for $\pi_0\to\gamma\gamma$, $E_\gamma^{*}=p^{*}c=Mc^{2}/2=1.08128\times10^{-11}$ J and $Q=Mc^{2}$; for $\pi_+\to\mu_+\xi_{\mathrm{neu},\imath}$ with a massless neutrino, $E_{\imath}^{*}=1.75884\times10^{-11}$ J, $E_{\jmath}^{*}=4.77322\times10^{-12}$ J, $p^{*}c=4.77322\times10^{-12}$ J, $v_{\imath}^{*}/c=0.271385$, $Q=5.43330\times10^{-12}$ J and $T_{\mathrm{kin},\imath}=6.6008\times10^{-13}$ J — and there $\mu=0$, so $\sqrt{2\mu Q}$ vanishes and fails completely, a massless ultrarelativistic daughter lying outside the limit.
 
-**The limit itself.** **Writing $M=m_1+m_2+Q/c^{2}$ and $\mu=m_1m_2/(m_1+m_2)$, the exact partition gives $T_{\mathrm{kin},1}=\frac{m_2}{m_1+m_2}Q+O(Q^{2}/((m_1+m_2)c^{2}))$ and $T_{\mathrm{kin},2}=\frac{m_1}{m_1+m_2}Q+O(\cdots)$: the light daughter carries the larger share.** **The two factors under the root are $M^{2}-(m_1+m_2)^{2}=\frac{Q}{c^{2}}(2(m_1+m_2)+Q/c^{2})$ and $M^{2}-(m_1-m_2)^{2}=(2m_1+Q/c^{2})(2m_2+Q/c^{2})$, so keeping leading terms**
+The limit itself. Writing $M=m_1+m_2+Q/c^{2}$ and $\mu=m_1m_2/(m_1+m_2)$, the exact partition gives $T_{\mathrm{kin},1}=\frac{m_2}{m_1+m_2}Q+O(Q^{2}/((m_1+m_2)c^{2}))$ and $T_{\mathrm{kin},2}=\frac{m_1}{m_1+m_2}Q+O(\cdots)$: the light daughter carries the larger share. The two factors under the root are $M^{2}-(m_1+m_2)^{2}=\frac{Q}{c^{2}}(2(m_1+m_2)+Q/c^{2})$ and $M^{2}-(m_1-m_2)^{2}=(2m_1+Q/c^{2})(2m_2+Q/c^{2})$, so keeping leading terms
 
 $$
 p^{*}\approx\sqrt{\frac{2Qm_1m_2}{m_1+m_2}}=\sqrt{2\mu Q},\qquad p^{*}\approx\mu\,v_{\rm rel},
 $$
 
-**the second form from $v_{\rm rel}=v_1^{*}+v_2^{*}=p^{*}(1/m_1+1/m_2)=p^{*}/\mu$; the energies follow as $K_a\approx p^{*2}/(2m_a)$, and $Q\approx\frac12\mu v_{\rm rel}^{2}$ matches the parent's relative-rapidity relation.** **For a moving parent, $E_a\approx m_ac^{2}+\frac12m_a\lvert\vec V+\vec v_a^{*}\rvert^{2}$ and $\vec p_a\approx m_a(\vec V+\vec v_a^{*})$, so velocities add Galileanly and $\sum_a\vec p_a\approx(m_1+m_2)\vec V$ because $\vec p_1^{*}=-\vec p_2^{*}$ makes the internal momenta cancel.** **The relative errors are of order $Q/((m_1+m_2)c^{2})$ and $v_a^{*2}/c^{2}$, which is why $3.5\%$ release gives $4.7\%$ and $8.9\%$ errors while $0.80$ release fails at the $15\%$ level.**
+the second form from $v_{\rm rel}=v_1^{*}+v_2^{*}=p^{*}(1/m_1+1/m_2)=p^{*}/\mu$; the energies follow as $K_a\approx p^{*2}/(2m_a)$, and $Q\approx\frac12\mu v_{\rm rel}^{2}$ matches the parent's relative-rapidity relation. For a moving parent, $E_a\approx m_ac^{2}+\frac12m_a\lvert\vec V+\vec v_a^{*}\rvert^{2}$ and $\vec p_a\approx m_a(\vec V+\vec v_a^{*})$, so velocities add Galileanly and $\sum_a\vec p_a\approx(m_1+m_2)\vec V$ because $\vec p_1^{*}=-\vec p_2^{*}$ makes the internal momenta cancel. The relative errors are of order $Q/((m_1+m_2)c^{2})$ and $v_a^{*2}/c^{2}$, which is why $3.5\%$ release gives $4.7\%$ and $8.9\%$ errors while $0.80$ release fails at the $15\%$ level.
 
 ## What the Exercise Does Not Claim
 
-- **Nothing new is introduced**: every result applies the two-body parent article.
-- **Below threshold there is no solution** with real momenta on the future mass shell — the condition is not merely a soft preference.
-- **The non-relativistic limit requires both daughters non-relativistic** and fails outright when one is massless.
-- **The pair masses of a three-body decay are not two-body masses**; the parent defines the pair mass for a two-body total, and the extension to a subset is the natural Dalitz-plot one.
-- **The lab energy range is bounded by forward and backward emission** and is not a statement about the distribution within it.
+- Nothing new is introduced: every result applies the two-body parent article.
+- Below threshold there is no solution with real momenta on the future mass shell — the condition is not merely a soft preference.
+- The non-relativistic limit requires both daughters non-relativistic and fails outright when one is massless.
+- The pair masses of a three-body decay are not two-body masses; the parent defines the pair mass for a two-body total, and the extension to a subset is the natural Dalitz-plot one.
+- The lab energy range is bounded by forward and backward emission and is not a statement about the distribution within it.
 
 ## Five-Sentence Summary
 

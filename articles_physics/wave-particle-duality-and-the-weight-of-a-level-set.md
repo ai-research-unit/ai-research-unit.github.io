@@ -1,5 +1,8 @@
 # __Wave–Particle Duality and the Weight of a Level Set: Coarea, Exponential Type and the Projection That Cannot Be Local__
 
+----> <a href="../articles_physics_simplified/wave-particle-duality-and-the-weight-of-a-level-set_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The five articles before this one read a zero set. This one reads the measure on it. *The Fourier Transform* reads where the symbol vanishes, *The Count of Degrees of Freedom* reads the rank of the symbol there, *Charge Conservation* reads the cokernel, *The Galilean Limit* reads the degree that makes the zero set a level set, and *The Three Positions of One Zero* reads the analytic position of that vanishing. Each answers a question of the form *where*. A level set is a set, and a set carries no number: it says where a state may live and nothing about how much of the state lives at each of its points. A field on a surface is integrated against a measure, and that measure is not given by the surface. This article supplies it.

@@ -1,5 +1,8 @@
 # __The Temporal Dimension: Why the Temporal Unit Is the Identity__
 
+----> <a href="../articles_physics_simplified/the-temporal-dimension-why-the-temporal-unit-is-the-identity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The base of the biquaternion algebra is written

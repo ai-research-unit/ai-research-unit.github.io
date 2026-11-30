@@ -1,5 +1,8 @@
 # __The Lagrangian and the Goldstone Effective Action__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-goldstone-effective-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the Goldstone field's effective action as an extremum of a functional in which every term carries a derivative, and shows that the resulting soft limit is a property of the action's structure and not of the dynamics that produced it. It is the action-first companion of *Goldstone's Theorem in Biquaternionic Form*, which derives the theorem and the soft limit; this article asks what functional the Goldstone field extremises below the radial mass, and why no term without a derivative can appear in it.

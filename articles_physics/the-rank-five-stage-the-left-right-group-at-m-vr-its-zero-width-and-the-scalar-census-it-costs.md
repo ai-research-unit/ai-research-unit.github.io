@@ -1,5 +1,8 @@
 # __The Rank-Five Stage: The Left–Right Group at $M_{\mathrm{VR}}$, Its Zero Width, and the Scalar Census It Costs__
 
+----> <a href="../articles_physics_simplified/the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The domain.** This article is a statement about one point of the ladder, and the point is the one the corpus passes through without dwelling on: the group that exists at $M_{\mathrm{VR}}$ and *only* at $M_{\mathrm{VR}}$. Above the scale the theory is one simple factor; below it the theory is the Standard Model's strong and electroweak groups. **At the scale itself there is a third group, of the same dimension as the first and of larger rank than either, and it has no width.**

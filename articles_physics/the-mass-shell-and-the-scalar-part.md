@@ -1,5 +1,8 @@
 # __The Mass Shell and the Scalar Part: What a Congruence Preserves__
 
+----> <a href="../articles_physics_simplified/the-mass-shell-and-the-scalar-part_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The slogan of the two sectors is that *mass is what the frame cannot move and information is what the frame leaves free*. The slogan is true, and it is true for a reason that is easy to state one step too strongly. In the material sector two different things pin the same coordinate, and they agree. In the informational sector two different things pin two different coordinates, and they do not. One sector has a redundancy that hides an asymmetry; the other exposes it.

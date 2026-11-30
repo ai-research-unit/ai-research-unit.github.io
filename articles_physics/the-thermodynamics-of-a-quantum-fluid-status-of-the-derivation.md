@@ -1,5 +1,8 @@
 # __The Thermodynamics of a Quantum Fluid: Status of the Derivation__
 
+----> <a href="../articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 **Status, 2026-11-27.** The category this article audits is dissolved. Seventeen of its articles are now the section
 `### From the Fluid Equations to the Thermodynamic Equations` in *Biquaternion Universe Fluid Physics and Thermodynamics* — the state and its
 functionals, the kinetic bridge, the local thermal state and the three tests, the departures from equilibrium, and this

@@ -1,5 +1,8 @@
 # __The Unitary-Gauge Image: The Lineage of Every Piece and Where the Three Goldstones Went__
 
+----> <a href="../articles_physics_simplified/the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** Every row of the broken-phase list is the image of something on the unbroken side, and the image is of two kinds. Forty-seven rows descend from one of the five invariant pieces of the symmetric Lagrangian. Two rows — the two vector masses — descend from nothing: their ancestor is the vacuum value itself. The three scalar fields that are missing from the broken content are the longitudinal polarisations of the three massive vectors, and the field count falls by three while the degree-of-freedom count does not move.

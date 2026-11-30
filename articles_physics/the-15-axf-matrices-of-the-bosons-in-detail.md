@@ -1,5 +1,8 @@
 # __The Fifteen AXF Matrices of the Bosons in Detail: Every Matrix, Every Boson, Its Entries, Its Spectrum and Its Fate__
 
+----> <a href="../articles_physics_simplified/the-15-axf-matrices-of-the-bosons-in-detail_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article takes the fifteen arrays one at a time, in fifteen sections, one per array.** [Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html) builds them: six raw arrays halved, sixteen words minus the trace, six pairs summed and differenced. It states their properties in families. **Here each array gets its display, the entries it carries, the spectrum it has, the plane it turns or the phase it imposes, and the boson it is**.

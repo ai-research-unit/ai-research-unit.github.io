@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Coupled Dirac Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-coupled-dirac-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupled equation adds one term to the Dirac operator, and this article asks what the transform does to that term. *The Coupled Dirac Equation in Biquaternionic Form* replaces the gradient with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi$. The first summand is a derivative and the second is a multiplication, and the transform treats the two differently. Everything below is the reading of that difference.

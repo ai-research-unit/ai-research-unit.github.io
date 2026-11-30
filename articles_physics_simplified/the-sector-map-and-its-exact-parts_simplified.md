@@ -1,44 +1,47 @@
 # __The Sector Map and Its Exact Parts (simplified)__
 
-**Claim.** **Multiplication by the scalar imaginary, $J(\tilde Q)=i\tilde Q$, carries the anti-Hermitian slice exactly onto the Hermitian slice and is exact on four counts and only four: it carries the congruence, negates the quaternionic norm, preserves the Hermitian form, and reverses the product up to a sign — so the two sectors are mirror images rather than copies, and the map is exact enough to compare invariants and too weak to identify theories.**
+----> <a href="../articles_physics/the-sector-map-and-its-exact-parts.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** Multiplication by the scalar imaginary, $J(\tilde Q)=i\tilde Q$, carries the anti-Hermitian slice exactly onto the Hermitian slice and is exact on four counts and only four: it carries the congruence, negates the quaternionic norm, preserves the Hermitian form, and reverses the product up to a sign — so the two sectors are mirror images rather than copies, and the map is exact enough to compare invariants and too weak to identify theories.
 
 ## The Load-Bearing Ideas
 
 ### 1. The slices are the fixed spaces of the star
 
-**For any element, $P_\Psi(\tilde Q)=\frac12(\tilde Q+\tilde Q^{*})$ and $P_\Phi(\tilde Q)=\frac12(\tilde Q-\tilde Q^{*})$ are idempotent, orthogonal in the sense $P_\Psi P_\Phi=0$, and sum to the identity, so $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$ with $\dim_\mathbb{R}\mathbb{B}_\Psi=\dim_\mathbb{R}\mathbb{B}_\Phi=4$.** **Neither projection is an algebra homomorphism, and the defect is one commutator:**
+For any element, $P_\Psi(\tilde Q)=\frac12(\tilde Q+\tilde Q^{*})$ and $P_\Phi(\tilde Q)=\frac12(\tilde Q-\tilde Q^{*})$ are idempotent, orthogonal in the sense $P_\Psi P_\Phi=0$, and sum to the identity, so $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$ with $\dim_\mathbb{R}\mathbb{B}_\Psi=\dim_\mathbb{R}\mathbb{B}_\Phi=4$. Neither projection is an algebra homomorphism, and the defect is one commutator:
 
 $$
 P_\Psi(\tilde Q\tilde Q')-P_\Psi(\tilde Q)P_\Psi(\tilde Q')=\tfrac14\bigl(\tilde Q\tilde Q'-\tilde Q'\tilde Q\bigr)^{*}-\tfrac14\bigl(\tilde Q\tilde Q'-\tilde Q'\tilde Q\bigr),
 $$
 
-**the anti-Hermitian part of the commutator: a product of two Hermitian elements is Hermitian exactly when they commute, which is the source of every non-additivity in the informational sector (the sum of two observables is an observable, the product only when they commute) and, on the material slice, of the fact that the sum of two four-vectors is a four-vector and the product is not.** **The decomposition needs no choice — the star is fixed by the algebra — whereas which slice is called material and which informational is a naming, not a structure.**
+the anti-Hermitian part of the commutator: a product of two Hermitian elements is Hermitian exactly when they commute, which is the source of every non-additivity in the informational sector (the sum of two observables is an observable, the product only when they commute) and, on the material slice, of the fact that the sum of two four-vectors is a four-vector and the product is not. The decomposition needs no choice — the star is fixed by the algebra — whereas which slice is called material and which informational is a naming, not a structure.
 
 ### 2. The map: a real-linear bijection with $J^{2}=-e_t$
 
-**$J:\mathbb{B}_\Phi\to\mathbb{B}_\Psi$, $J(\tilde Q)=i\tilde Q$, is real-linear, injective and onto: a Hermitian $\tilde H$ has the anti-Hermitian preimage $-i\tilde H$, since $(-i\tilde H)^{*}=i\tilde H^{*}=i\tilde H=-(-i\tilde H)$.** **Applying $J$ twice gives $-e_t$, so $J$ is a complex structure on the pair, and the pair is one complex vector space of complex dimension four — the statement $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ read slice by slice.**
+$J:\mathbb{B}_\Phi\to\mathbb{B}_\Psi$, $J(\tilde Q)=i\tilde Q$, is real-linear, injective and onto: a Hermitian $\tilde H$ has the anti-Hermitian preimage $-i\tilde H$, since $(-i\tilde H)^{*}=i\tilde H^{*}=i\tilde H=-(-i\tilde H)$. Applying $J$ twice gives $-e_t$, so $J$ is a complex structure on the pair, and the pair is one complex vector space of complex dimension four — the statement $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ read slice by slice.
 
 ### 3. Four exact statements, one of which costs
 
-**The action is carried.** **For $\tilde U$ of unit norm and $\tilde Q\in\mathbb{B}_\Phi$, $J(\tilde U\tilde Q\tilde U^{*})=i\tilde U\tilde Q\tilde U^{*}=\tilde U(i\tilde Q)\tilde U^{*}$, because $i$ is central and fixed by the star; a Lorentz transformation on one slice is the *same* element on the other, the orbits agreeing up to $J$, so every statement about the group — the six generators, the two Casimirs, the Cartan decomposition, the Wigner angle — is proved once for both slices.**
+The action is carried. For $\tilde U$ of unit norm and $\tilde Q\in\mathbb{B}_\Phi$, $J(\tilde U\tilde Q\tilde U^{*})=i\tilde U\tilde Q\tilde U^{*}=\tilde U(i\tilde Q)\tilde U^{*}$, because $i$ is central and fixed by the star; a Lorentz transformation on one slice is the *same* element on the other, the orbits agreeing up to $J$, so every statement about the group — the six generators, the two Casimirs, the Cartan decomposition, the Wigner angle — is proved once for both slices.
 
-**The quaternionic norm changes sign.** $\langle J\tilde Q\rangle_{\natural}=(i\tilde Q)(i\tilde Q)^{\natural}=i^{2}\tilde Q\tilde Q^{\natural}=-\langle\tilde Q\rangle_{\natural}$; **the norm being a sum of four squares, the complexified interval is negated, and the flip from inertia $(3,1)$ to $(1,3)$ is this identity read on the coordinates.** **On the material slice the physical interval is the norm at a negative value, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}c^{2}$; on the informational slice the same polynomial at a positive value is an indefinite weight and never a state.**
+The quaternionic norm changes sign. $\langle J\tilde Q\rangle_{\natural}=(i\tilde Q)(i\tilde Q)^{\natural}=i^{2}\tilde Q\tilde Q^{\natural}=-\langle\tilde Q\rangle_{\natural}$; the norm being a sum of four squares, the complexified interval is negated, and the flip from inertia $(3,1)$ to $(1,3)$ is this identity read on the coordinates. On the material slice the physical interval is the norm at a negative value, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}c^{2}$; on the informational slice the same polynomial at a positive value is an indefinite weight and never a state.
 
-**The Hermitian form is preserved.** $H(J\tilde Q)=\mathrm{Sc}\bigl((i\tilde Q)(i\tilde Q)^{*}\bigr)=\mathrm{Sc}\bigl(i\tilde Q\cdot(-i\tilde Q^{*})\bigr)=\mathrm{Sc}(\tilde Q\tilde Q^{*})=H(\tilde Q)$, **the two factors of $i$ multiplying to one — the precise sense in which the amplitude of one sector and the weight of the other are one computation.** **The pair of statements is the corpus's asymmetry in one line: on the material side the physical scalar is the negated one, on the informational side the preserved one, so the interval is indefinite and the weight definite — two signs of one map, not a convention.**
+The Hermitian form is preserved. $H(J\tilde Q)=\mathrm{Sc}\bigl((i\tilde Q)(i\tilde Q)^{*}\bigr)=\mathrm{Sc}\bigl(i\tilde Q\cdot(-i\tilde Q^{*})\bigr)=\mathrm{Sc}(\tilde Q\tilde Q^{*})=H(\tilde Q)$, the two factors of $i$ multiplying to one — the precise sense in which the amplitude of one sector and the weight of the other are one computation. The pair of statements is the corpus's asymmetry in one line: on the material side the physical scalar is the negated one, on the informational side the preserved one, so the interval is indefinite and the weight definite — two signs of one map, not a convention.
 
-**The product is reversed.** $J(\tilde Q\tilde Q')=i\tilde Q\tilde Q'=-(i\tilde Q)(i\tilde Q')=-J(\tilde Q)J(\tilde Q')$, **and no rescaling $J_{\imath}=\digamma_{\mathrm{cfm}}\,\mathrm{id}$ repairs it: multiplicativity would need $\digamma_{\mathrm{cfm}}=\digamma_{\mathrm{cfm}}^{2}$, that is $\digamma_{\mathrm{cfm}}\in\{0,1\}$, and the identity does not carry one slice to the other — the sign is the arithmetic of $i^{2}=-1$.** **Read as representations, $J$ is an isomorphism of $\mathbb{B}_\Phi$ with the opposite algebra $\mathbb{B}_{\mathrm{op},\Psi}$, which is why the sectors are mirror images.**
+The product is reversed. $J(\tilde Q\tilde Q')=i\tilde Q\tilde Q'=-(i\tilde Q)(i\tilde Q')=-J(\tilde Q)J(\tilde Q')$, and no rescaling $J_{\imath}=\digamma_{\mathrm{cfm}}\,\mathrm{id}$ repairs it: multiplicativity would need $\digamma_{\mathrm{cfm}}=\digamma_{\mathrm{cfm}}^{2}$, that is $\digamma_{\mathrm{cfm}}\in\{0,1\}$, and the identity does not carry one slice to the other — the sign is the arithmetic of $i^{2}=-1$. Read as representations, $J$ is an isomorphism of $\mathbb{B}_\Phi$ with the opposite algebra $\mathbb{B}_{\mathrm{op},\Psi}$, which is why the sectors are mirror images.
 
-**The trace is not preserved either: $\mathrm{Sc}(i\tilde Q)=i\,\mathrm{Sc}(\tilde Q)$, so $2\,\mathrm{Sc}$ is multiplied by $i$ — the material scalar (an energy, an interval coefficient) and the informational scalar (a normalisation) are numbers of different dimensions and are not compared without that factor.**
+The trace is not preserved either: $\mathrm{Sc}(i\tilde Q)=i\,\mathrm{Sc}(\tilde Q)$, so $2\,\mathrm{Sc}$ is multiplied by $i$ — the material scalar (an energy, an interval coefficient) and the informational scalar (a normalisation) are numbers of different dimensions and are not compared without that factor.
 
 ### 4. The coordinate dictionary is a Wick rotation of elements
 
-**Writing the material element as $\tilde R_\Phi=i\,r'_t e_t+\vec r$ and applying $J$ gives $-r'_t e_t+i(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)$, which is the informational element $ct'e_t+i(x'\vec e_x+y'\vec e_y+z'\vec e_z)$ with**
+Writing the material element as $\tilde R_\Phi=i\,r'_t e_t+\vec r$ and applying $J$ gives $-r'_t e_t+i(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)$, which is the informational element $ct'e_t+i(x'\vec e_x+y'\vec e_y+z'\vec e_z)$ with
 
 $$
 ct'=-r'_t,\qquad x'=r_x,\qquad y'=r_y,\qquad z'=r_z :
 $$
 
-**the map moves the $i$ from the temporal coefficient to the spatial ones and flips the time, and that flip is the sign of the norm computed above, not a separate convention.** **The two readings of the interval are then $\langle\tilde R_\Phi\rangle_{\natural}=-c^{2}t'^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ and $\langle J\tilde R_\Phi\rangle_{\natural}=c^{2}t'^{2}-x'^{2}-y'^{2}-z'^{2}$, of inertia $(3,1)$ and $(1,3)$ — one metric, one tuple of signs, two inertias, the difference being the minus sign of the map.**
+the map moves the $i$ from the temporal coefficient to the spatial ones and flips the time, and that flip is the sign of the norm computed above, not a separate convention. The two readings of the interval are then $\langle\tilde R_\Phi\rangle_{\natural}=-c^{2}t'^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ and $\langle J\tilde R_\Phi\rangle_{\natural}=c^{2}t'^{2}-x'^{2}-y'^{2}-z'^{2}$, of inertia $(3,1)$ and $(1,3)$ — one metric, one tuple of signs, two inertias, the difference being the minus sign of the map.
 
 | object | under $J$ |
 |---|---|
@@ -54,15 +57,15 @@ $$
 
 ### 5. What the map does not carry
 
-**A four-vector is not a state.** **A state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$, of trace one and radius below one; the image of a four-momentum is $J(\tilde P_\Phi)$, of Hermitian form $H(\tilde P_\Phi)$ and norm $+m^{2}c^{2}$, and normalising it by its trace gives an element whose vector part is the spatial momentum scaled by the energy — a generator, not the state of the particle.** **The Born weight is not the interval: the weight of an observable is $\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde A)$, a probability only after state and observable are placed in the same slice, and $J$ carries the algebra of the pairing and not the interpretation.** **And composition is the casualty: because $J$ reverses the product, it cannot carry "the product of these two elements is the evolution", so a reader who composes across the map must insert a sign of $(-1)$ per factor — compare invariants across the map, never compose across it.**
+A four-vector is not a state. A state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$, of trace one and radius below one; the image of a four-momentum is $J(\tilde P_\Phi)$, of Hermitian form $H(\tilde P_\Phi)$ and norm $+m^{2}c^{2}$, and normalising it by its trace gives an element whose vector part is the spatial momentum scaled by the energy — a generator, not the state of the particle. The Born weight is not the interval: the weight of an observable is $\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde A)$, a probability only after state and observable are placed in the same slice, and $J$ carries the algebra of the pairing and not the interpretation. And composition is the casualty: because $J$ reverses the product, it cannot carry "the product of these two elements is the evolution", so a reader who composes across the map must insert a sign of $(-1)$ per factor — compare invariants across the map, never compose across it.
 
 ## What the Article Does Not Claim
 
-- **It does not claim a dictionary of the physics.** The map of elements is not a translation of states, observables or dynamics.
-- **It does not claim a four-vector is a state**, nor that the normalised image of a four-momentum is the state of the particle.
-- **It does not claim a probability and an interval are one functional**, only that one weight serves both sectors through $H$.
-- **It does not claim the naming of the slices is structural**; the decomposition is canonical, the names are not.
-- **It does not repair the reversed product by any rescaling**, and states that the sign cannot be normalised away.
+- It does not claim a dictionary of the physics. The map of elements is not a translation of states, observables or dynamics.
+- It does not claim a four-vector is a state, nor that the normalised image of a four-momentum is the state of the particle.
+- It does not claim a probability and an interval are one functional, only that one weight serves both sectors through $H$.
+- It does not claim the naming of the slices is structural; the decomposition is canonical, the names are not.
+- It does not repair the reversed product by any rescaling, and states that the sign cannot be normalised away.
 
 ## Five-Sentence Summary
 

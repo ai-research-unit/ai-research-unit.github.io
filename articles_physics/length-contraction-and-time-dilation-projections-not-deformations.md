@@ -1,5 +1,8 @@
 # __Length Contraction and Time Dilation: Projections, Not Deformations__
 
+----> <a href="../articles_physics_simplified/length-contraction-and-time-dilation-projections-not-deformations_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A moving rod is shorter and a moving clock is slow. Both statements are true, and both are statements about a comparison between two frames and not about a change in the object. Nothing acts on the rod, no force compresses it, and its own length is exactly what it was. The contraction is a statement about which pairs of events an observer calls simultaneous, and the dilation is the same statement read on the time axis.

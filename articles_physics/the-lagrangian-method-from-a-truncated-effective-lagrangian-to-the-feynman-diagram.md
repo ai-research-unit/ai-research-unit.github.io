@@ -1,5 +1,8 @@
 # __The Lagrangian Method: From a Truncated Effective Lagrangian to the Feynman Diagram__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** A situation in this corpus begins with a truncation: the density for the fields it contains, cut at a stated degree. From that truncation one method returns diagrams. The method has one input and four stages, and the stages are not alternatives. Stage $0$ supplies the input by writing the truncated density; stage $1$ defines the integral; stage $2$ solves its quadratic part exactly; stage $3$ expands the rest; stage $4$ contracts the expansion into graphs. This article states the method once and names it, so that the articles of the corpus that carry its stages can be read as one machine. The density is an effective Lagrangian at a stated cutoff, and the method that works with it is an effective field theory; the vocabulary is fixed in its own section below.

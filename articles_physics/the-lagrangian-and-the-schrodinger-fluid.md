@@ -1,5 +1,8 @@
 # __The Lagrangian and the Schrödinger Fluid__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-schrodinger-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article writes the action in the fluid's variables and varies them. [The Schrödinger Fluid](the-schrodinger-fluid.html) reads the equation and names the density, the velocity and the quantum potential. Here the same field is written as an action over the density and the phase, and the Euler–Lagrange equations are read. Nothing about the equation changes; what changes is which object is primitive.

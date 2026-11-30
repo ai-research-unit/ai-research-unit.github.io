@@ -1,5 +1,8 @@
 # __The Classical Free Particle and Inertial Frames in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-classical-free-particle-and-inertial-frames-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The free particle is the simplest mechanical system, and it is the system on which the notion of an inertial frame is built. Newton's first law says that a particle subject to no force moves with constant velocity; a frame in which that statement holds is inertial; and the principle of relativity says that no inertial frame is preferred. The content of the law is therefore as much about the frames as about the particle.

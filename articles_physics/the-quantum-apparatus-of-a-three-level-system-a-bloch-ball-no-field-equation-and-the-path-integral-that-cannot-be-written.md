@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of a Three-Level System: A Bloch Ball, No Field Equation and the Path Integral That Cannot Be Written__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-a-three-level-system-a-bloch-ball-no-field-equation-and-the-path-integral-that-cannot-be-written_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The spin-one block of the non-relativistic quantum band has a state space and no action. **What apparatus can a three-level system have when the band writes no field equation?**

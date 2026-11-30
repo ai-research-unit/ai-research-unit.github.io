@@ -1,5 +1,8 @@
 # __The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Sixteen__
 
+----> <a href="../articles_physics_simplified/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The group is one group, the coupling is one coupling, and the rules follow from three lines.** The fifteen are the generators of $\mathfrak{su}(4)$; the sixteen are two quartets and two antiquartets of Weyl fields; one covariant derivative couples them. **Everything below is transcription plus one integer rotation and one rescaling**, and the rescaling is the only place a convention can go wrong.

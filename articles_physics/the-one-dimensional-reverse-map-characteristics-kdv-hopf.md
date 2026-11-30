@@ -1,5 +1,8 @@
 # __The One-Dimensional Reverse Map: Characteristics, KdV, Hopf__
 
+----> <a href="../articles_physics_simplified/the-one-dimensional-reverse-map-characteristics-kdv-hopf_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 One dimension is the most favourable case for the reverse map, and it is still not linear. Every one-dimensional flow is irrotational, because a velocity that depends on one coordinate has a curl that vanishes identically. So the obstruction of [The Vorticity Form and the Irrotational Condition](the-vorticity-form-and-the-irrotational-condition.html) is vacuous, the count closes at two data for any barotropic inviscid flow, and the reverse map of [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html) is defined on the whole class. What the map returns is nonlinear, and this article shows why in three successive approximations: the inviscid case, the viscous case and the dispersive case.

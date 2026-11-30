@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Dirac Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-dirac-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Path Integral and the Coupled Dirac Equation in Biquaternionic Form* constructs the sum over worldlines for the coupled pair, with the connection term in the exponent and the spin factor in the weight. This article writes the same integral in the complete polar decomposition and reads where the connection lands.

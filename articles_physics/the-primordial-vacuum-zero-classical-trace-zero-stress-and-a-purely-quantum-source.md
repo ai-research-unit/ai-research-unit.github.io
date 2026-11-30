@@ -1,5 +1,8 @@
 # __The Primordial Vacuum: Zero Classical Trace, Zero Stress and a Purely Quantum Source__
 
+----> <a href="../articles_physics_simplified/the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The primordial vacuum carries **zero classical stress**, and its only source is quantum.

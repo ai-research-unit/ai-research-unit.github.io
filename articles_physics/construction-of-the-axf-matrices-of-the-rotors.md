@@ -1,5 +1,8 @@
 # __Construction of the AXF Matrices of the Rotors: One Closed Form per Array, Half Angles That Add__
 
+----> <a href="../articles_physics_simplified/construction-of-the-axf-matrices-of-the-rotors_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article exponentiates the fifteen arrays that [the construction article](construction-of-the-axf-matrices-of-the-fifteen-generators.html) builds, and prints the fifteen answers.** The construction article supplies the directions; this article supplies the motion along them, one closed form per array, in the same axis-free frame and with the same names. **The order is not the construction article's**, and it is explained in the next paragraph.

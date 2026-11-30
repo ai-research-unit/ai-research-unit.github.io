@@ -1,5 +1,8 @@
 # __No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling__
 
+----> <a href="../articles_physics_simplified/no-confinement-above-m-c_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** $\mathrm{SU}(4)$ is asymptotically free. Asymptotic freedom is usually paired with confinement in the infrared. **So why does the primordial force not confine?**

@@ -1,5 +1,8 @@
 # __The Reeh–Schlieder Theorem under the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/the-reeh-schlieder-theorem-under-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Reeh–Schlieder theorem** is the structural statement about the vacuum and the local algebra. It says that in a relativistic quantum field theory the vacuum vector is **cyclic** and **separating** for the algebra of observables localized in any open region: the local operators applied to the vacuum span the whole Hilbert space, and no nonzero local operator annihilates the vacuum. It was proved by Reeh and Schlieder in 1961, and it is the theorem that makes the algebraic treatment of quantum field theory possible, because a vector that is cyclic and separating for an algebra is exactly the hypothesis of the Tomita–Takesaki modular theory.

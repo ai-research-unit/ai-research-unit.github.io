@@ -1,5 +1,8 @@
 # __Addition of Angular Momenta and Clebsch–Gordan Coefficients in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Angular Momentum and Spin in Biquaternionic Form* established the angular-momentum algebra inside the biquaternion framework: the commutation relations $[\tilde S_{\Psi,\mathrm{tot},i},\tilde S_{\Psi,\mathrm{tot},j}]=i\,\frac{h}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,\mathrm{tot},k}$, the Casimir $\tilde S_{\Psi,\mathrm{tot}}^2$, the ladder operators, the spin-$\tfrac12$ realisation $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$ in $\mathbb{B}_{\Psi}$, and the observation that two spin-$\tfrac12$ degrees of freedom combine in the tensor-product algebra $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}\cong M_4(\mathbb{C})$. That article treated the addition of angular momenta in the case it needed for the hydrogen atom — one spin-$\tfrac12$ coupled to an orbital angular momentum — and recorded the coupling of two algebraic spin factors as a remark.

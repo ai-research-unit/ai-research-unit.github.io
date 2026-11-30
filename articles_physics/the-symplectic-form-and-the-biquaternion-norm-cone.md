@@ -1,5 +1,8 @@
 # __The Symplectic Form and the Biquaternion Norm Cone__
 
+----> <a href="../articles_physics_simplified/the-symplectic-form-and-the-biquaternion-norm-cone_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Hamiltonian mechanics is symplectic geometry. The phase space carries a closed, non-degenerate two-form $\omega$, the Hamiltonian vector field of a function $f$ is defined by $\omega(X_f,\,\cdot\,)=df$, and the Poisson bracket is $\{f,g\}=\omega(X_f,X_g)$. When the phase space is linear and the form is constant, the same data can be presented as a triple: a positive-definite metric $g$, an antisymmetric form $\omega$, and a complex structure $J$ compatible with both, with $g(JQ_x,JQ_y)=g(Q_x,Q_y)$ and $\omega(Q_x,Q_y)=g(JQ_x,Q_y)$. This is the **Kähler** presentation, and it is the one the biquaternion algebra reproduces.

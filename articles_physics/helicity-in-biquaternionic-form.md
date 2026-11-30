@@ -1,5 +1,8 @@
 # __Helicity in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/helicity-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The angular momentum of a particle has a projection on its direction of motion, and the projection is the **helicity**. The corpus meets it on two levels, and the two are one object seen from two sides.

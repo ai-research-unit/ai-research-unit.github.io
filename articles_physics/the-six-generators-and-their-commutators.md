@@ -1,5 +1,8 @@
 # __The Six Generators and Their Commutators__
 
+----> <a href="../articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Lorentz algebra has six generators and fifteen independent brackets. This article writes them, checks the table, extracts the structure constants, computes the invariant bilinear form and its inertia, and defines the quadratic Casimir. It closes with the question a reader will ask on seeing the table for the third time: why does the same table appear in every display?

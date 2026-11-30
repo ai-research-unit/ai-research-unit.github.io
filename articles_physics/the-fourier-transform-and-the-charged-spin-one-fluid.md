@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Charged Spin-One Fluid: The Constraint Is the Amplitude__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-charged-spin-one-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupled Proca constraint is the only constraint in the block that is nonlinear in the momentum space. Its covariant half is a multiplier: $\mathrm{Sc}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)=0$ transforms to a linear condition on the amplitude at each label. Its ordinary half is not: the constraint fixes the multiplier $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A)$ to equal $-\frac{2\pi iϙ}{h}\langle\tilde A\rangle_\natural$, a product, and a product transforms to a correlation of the amplitude with its own conjugate. **So the constraint equates a label-local expression to a label-delocal one**, and that asymmetry is the article's finding.

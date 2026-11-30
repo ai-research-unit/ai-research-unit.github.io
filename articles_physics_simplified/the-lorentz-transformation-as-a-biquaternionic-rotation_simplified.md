@@ -1,6 +1,9 @@
 # __The Lorentz Transformation as a Biquaternionic Rotation (simplified)__
 
-**Claim.** Under the $ir'_t$ convention the Minkowski interval becomes a **Euclidean** quadratic form, so the Lorentz transformation is a **rotation** of the complexified four-dimensional space, implemented on four-vectors by **rotor conjugation** $\tilde Q_2=\tilde U_{\mathrm b}\tilde Q\tilde U_{\mathrm b}^{*}$ with the boost biquaternion $\tilde U_{\mathrm b}=\exp(\tfrac{\theta_{\mathrm{rpd}}}{2}i\vec u_{\mathrm b})$ — **the imaginary unit in the vector part is exactly what makes the transformation a boost rather than a spatial rotation.**
+----> <a href="../articles_physics/the-lorentz-transformation-as-a-biquaternionic-rotation.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** Under the $ir'_t$ convention the Minkowski interval becomes a Euclidean quadratic form, so the Lorentz transformation is a rotation of the complexified four-dimensional space, implemented on four-vectors by rotor conjugation $\tilde Q_2=\tilde U_{\mathrm b}\tilde Q\tilde U_{\mathrm b}^{*}$ with the boost biquaternion $\tilde U_{\mathrm b}=\exp(\tfrac{\theta_{\mathrm{rpd}}}{2}i\vec u_{\mathrm b})$ — the imaginary unit in the vector part is exactly what makes the transformation a boost rather than a spatial rotation.
 
 ## The Load-Bearing Ideas
 
@@ -10,7 +13,7 @@ $$
 ds^{2}=-dr_t'^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2}\ \xrightarrow{\ x_0=ir'_t\ }\ ds^{2}=(x_0)^{2}+(x_1)^{2}+(x_2)^{2}+(x_3)^{2}.
 $$
 
-With $x_0=ir'_t$ and $r'_t$ real the coordinates are complex, so the group that preserves this **general plain bilinear form** is $SO(4,\mathbb{C})$, the group of complex rotations — **the Lorentzian sign pattern has been absorbed into the complex structure of the time coordinate**, and that is what makes the Lorentz transformation a rotation.
+With $x_0=ir'_t$ and $r'_t$ real the coordinates are complex, so the group that preserves this general plain bilinear form is $SO(4,\mathbb{C})$, the group of complex rotations — the Lorentzian sign pattern has been absorbed into the complex structure of the time coordinate, and that is what makes the Lorentz transformation a rotation.
 
 ### 2. The boost biquaternion, and why $i$ appears
 
@@ -18,15 +21,15 @@ $$
 \tilde U_{\Psi,\mathrm b}=\exp\Bigl(\frac{\theta_{\mathrm{rpd}}}{2}i\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
 $$
 
-with **rapidity** $\theta_{\mathrm{rpd}}$ and unit boost direction $\vec u_{\mathrm b}$, tied to the velocity $\vec v_b=v_b\vec u_{\mathrm b}$ by
+with rapidity $\theta_{\mathrm{rpd}}$ and unit boost direction $\vec u_{\mathrm b}$, tied to the velocity $\vec v_b=v_b\vec u_{\mathrm b}$ by
 
 $$
 \cosh\theta_{\mathrm{rpd}}=\gamma,\qquad \sinh\theta_{\mathrm{rpd}}=\gamma\frac{v_b}{c},\qquad \tanh\theta_{\mathrm{rpd}}=\frac{v_b}{c},\qquad \gamma=\frac{1}{\sqrt{1-v_b^{2}/c^{2}}}.
 $$
 
-**Four properties**: it lies in the Hermitian subspace $\mathbb{B}_\Psi$ (real scalar part, purely imaginary vector part); it is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$; it has unit norm, since $\tilde U\tilde U^{\natural}=(\cosh^{2}\tfrac{\theta}{2}-\sinh^{2}\tfrac{\theta}{2})e_t=e_t$ using $\vec u_{\mathrm b}^{2}=-e_t$; and **it is a rotor** — an even element that generates a rotation by conjugation.
+Four properties: it lies in the Hermitian subspace $\mathbb{B}_\Psi$ (real scalar part, purely imaginary vector part); it is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$; it has unit norm, since $\tilde U\tilde U^{\natural}=(\cosh^{2}\tfrac{\theta}{2}-\sinh^{2}\tfrac{\theta}{2})e_t=e_t$ using $\vec u_{\mathrm b}^{2}=-e_t$; and it is a rotor — an even element that generates a rotation by conjugation.
 
-**The imaginary unit is the marker that converts a spacelike rotation into a timelike one.** A spatial rotation about $\vec u_{\mathrm r}$ by $\theta_{\mathrm{axr}}$ has rotor $\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ with a **real** vector part and $\vec u_{\mathrm r}^{2}=-e_t$ (a spacelike bivector); the boost has a **purely imaginary** vector part with $(i\vec u_{\mathrm b})^{2}=+e_t$ (a timelike bivector). **Both are rotors, both satisfy unit norm, both act by conjugation; the difference is the sign of the vector part squared, and that is the algebraic distinction between a rotation in a spacelike plane and one in a timelike plane.**
+The imaginary unit is the marker that converts a spacelike rotation into a timelike one. A spatial rotation about $\vec u_{\mathrm r}$ by $\theta_{\mathrm{axr}}$ has rotor $\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ with a real vector part and $\vec u_{\mathrm r}^{2}=-e_t$ (a spacelike bivector); the boost has a purely imaginary vector part with $(i\vec u_{\mathrm b})^{2}=+e_t$ (a timelike bivector). Both are rotors, both satisfy unit norm, both act by conjugation; the difference is the sign of the vector part squared, and that is the algebraic distinction between a rotation in a spacelike plane and one in a timelike plane.
 
 ### 3. The conjugation, and what it preserves
 
@@ -34,7 +37,7 @@ $$
 \tilde Q_2=\tilde U_{\Psi,\mathrm b}\tilde Q\tilde U_{\Psi,\mathrm b}^{*};
 $$
 
-for a pure boost $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$ (Hermitian rotor) so the conjugation reads $\tilde Q_2=\tilde U\tilde Q\tilde U$, while for a general transformation $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ is not Hermitian and the starred form must be used. The same conjugation applies to every element of the anti-Hermitian subspace $\mathbb{B}_\Phi$ — $\tilde A_{\Phi,2}$, $\tilde V_{\Phi,2}$, $\tilde P_{\Phi,2}$, $\tilde J_{\Phi,2}$ all take the same form. **It preserves $\mathbb{B}_\Phi$** (a unit-norm rotor sandwiching an anti-Hermitian element gives an anti-Hermitian element); **it preserves the biquaternion norm**, $\tilde A_{\Phi,2}\tilde A_{\Phi,2}^{\natural}=\tilde A_\Phi\tilde A_\Phi^{\natural}$, **which is the biquaternion expression of the Lorentz invariance of the Minkowski interval**; and **it is a group action**, since the product of two rotors generates the composition of the two transformations.
+for a pure boost $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$ (Hermitian rotor) so the conjugation reads $\tilde Q_2=\tilde U\tilde Q\tilde U$, while for a general transformation $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ is not Hermitian and the starred form must be used. The same conjugation applies to every element of the anti-Hermitian subspace $\mathbb{B}_\Phi$ — $\tilde A_{\Phi,2}$, $\tilde V_{\Phi,2}$, $\tilde P_{\Phi,2}$, $\tilde J_{\Phi,2}$ all take the same form. It preserves $\mathbb{B}_\Phi$ (a unit-norm rotor sandwiching an anti-Hermitian element gives an anti-Hermitian element); it preserves the biquaternion norm, $\tilde A_{\Phi,2}\tilde A_{\Phi,2}^{\natural}=\tilde A_\Phi\tilde A_\Phi^{\natural}$, which is the biquaternion expression of the Lorentz invariance of the Minkowski interval; and it is a group action, since the product of two rotors generates the composition of the two transformations.
 
 ### 4. The boost is the square root of the four-velocity
 
@@ -44,15 +47,15 @@ $$
 \tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde V_\Phi^{\natural}},
 $$
 
-because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}=\gamma+i\gamma\vec v/c$, and $-i(\tilde V_\Phi/c)^{\natural}=-i\gamma(i e_t-\vec v/c)=\gamma e_t+i\gamma\vec v/c$. **The square root is multivalued by sign**, and the two branches implement the **same** transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; **a boost by $-\theta_{\mathrm{rpd}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$.** The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rpd}}/2)>0$.
+because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}=\gamma+i\gamma\vec v/c$, and $-i(\tilde V_\Phi/c)^{\natural}=-i\gamma(i e_t-\vec v/c)=\gamma e_t+i\gamma\vec v/c$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{rpd}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rpd}}/2)>0$.
 
 ### 5. The group, and the submanifold that is not a subgroup
 
-The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, form a group isomorphic to $SL(2,\mathbb{C})$, the $2\times2$ complex matrices of determinant $1$, and the map to the proper orthochronous Lorentz group $SO^{+}(1,3)$ is **two-to-one**, exactly as in the matrix formulation. **Pure boosts are the Hermitian elements and do not form a subgroup**, because the product of two non-collinear boosts is generally a boost plus a spatial rotation (**the Thomas–Wigner rotation**), which is not Hermitian — so the pure boosts are a symmetric submanifold and not a group. **Pure spatial rotations are the elements with real vector part**, lying in the real quaternion subalgebra and forming $SU(2)\subset SL(2,\mathbb{C})$. The general transformation is the product, a general element of $SL(2,\mathbb{C})$.
+The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, form a group isomorphic to $SL(2,\mathbb{C})$, the $2\times2$ complex matrices of determinant $1$, and the map to the proper orthochronous Lorentz group $SO^{+}(1,3)$ is two-to-one, exactly as in the matrix formulation. Pure boosts are the Hermitian elements and do not form a subgroup, because the product of two non-collinear boosts is generally a boost plus a spatial rotation (the Thomas–Wigner rotation), which is not Hermitian — so the pure boosts are a symmetric submanifold and not a group. Pure spatial rotations are the elements with real vector part, lying in the real quaternion subalgebra and forming $SU(2)\subset SL(2,\mathbb{C})$. The general transformation is the product, a general element of $SL(2,\mathbb{C})$.
 
 ### 6. What the algebra does not fix: the angle and the parameterisation
 
-**Nothing in the algebra forces the boost's rotation angle to be imaginary** — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of $c$ forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and **the rapidity with $\tanh\theta_{\mathrm{rpd}}=v_b/c$ is an interpretation of the experiments and not of the algebra.**
+Nothing in the algebra forces the boost's rotation angle to be imaginary — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of $c$ forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and the rapidity with $\tanh\theta_{\mathrm{rpd}}=v_b/c$ is an interpretation of the experiments and not of the algebra.
 
 | Experiment | Order in $\beta$ | What it measures | Result |
 |---|---|---|---|
@@ -60,17 +63,17 @@ The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, for
 | Light drag in moving water, Fizeau, 1851 | first | the speed of light in water of velocity $v$ | the Fresnel fraction $1-1/n^{2}$ of $v$, which is $0.435$ at $n=1.33$ |
 | Ether drift, Michelson 1881, Michelson and Morley 1887 | second | the round-trip light time in two perpendicular arms | null, where about $0.37$ fringe was expected at $3.0\times10^{4}$ m s$^{-1}$ |
 
-**Aberration settles nothing by itself**: at $v=2.979\times10^{4}$ m s$^{-1}$ one has $v/c=9.94\times10^{-5}$, which is $20.50$ arcsec, the observed shift, and the classical $\tan\alpha=\beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether — the experiment shows a relative velocity, not which kinematics governs it. **Fizeau's drag is first order and partial**: an ether neither dragged nor displaced predicts no dependence, a fully dragged ether the whole $v$, and what is measured is $0.435$ at $n=1.33$ — accommodated historically by postulating a partial drag, so the experiment does not by itself refute Galilean kinematics, though the relativistic velocity-addition formula reproduces Fresnel's fraction exactly at first order. **Michelson–Morley is second order and decisive**: the ether wind enters as $(v/c)^{2}=1.0\times10^{-8}$ at $3.0\times10^{4}$ m s$^{-1}$, the expected shift is that factor times the effective optical path over the wavelength — $0.37$ fringe for an arm of about $11$ m and $\lambda=590$ nm, within the interferometer's reach — and the measured shift was consistent with zero, which made the ether immobile with respect to the Earth and so contradicted both aberration and Fizeau.
+Aberration settles nothing by itself: at $v=2.979\times10^{4}$ m s$^{-1}$ one has $v/c=9.94\times10^{-5}$, which is $20.50$ arcsec, the observed shift, and the classical $\tan\alpha=\beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether — the experiment shows a relative velocity, not which kinematics governs it. Fizeau's drag is first order and partial: an ether neither dragged nor displaced predicts no dependence, a fully dragged ether the whole $v$, and what is measured is $0.435$ at $n=1.33$ — accommodated historically by postulating a partial drag, so the experiment does not by itself refute Galilean kinematics, though the relativistic velocity-addition formula reproduces Fresnel's fraction exactly at first order. Michelson–Morley is second order and decisive: the ether wind enters as $(v/c)^{2}=1.0\times10^{-8}$ at $3.0\times10^{4}$ m s$^{-1}$, the expected shift is that factor times the effective optical path over the wavelength — $0.37$ fringe for an arm of about $11$ m and $\lambda=590$ nm, within the interferometer's reach — and the measured shift was consistent with zero, which made the ether immobile with respect to the Earth and so contradicted both aberration and Fizeau.
 
-**The classical rescue and its price**: the FitzGerald–Lorentz contraction by $1/\gamma$, of order $\beta^{2}/2$, which is $5.0\times10^{-9}$ at the orbital speed, hides the ether wind and **is a deformation inserted against the kinematics, not derived from anything** — which is why it is not the ancestor of the biquaternionic rotor.
+The classical rescue and its price: the FitzGerald–Lorentz contraction by $1/\gamma$, of order $\beta^{2}/2$, which is $5.0\times10^{-9}$ at the orbital speed, hides the ether wind and is a deformation inserted against the kinematics, not derived from anything — which is why it is not the ancestor of the biquaternionic rotor.
 
-**What the experiments do and do not decide**: they select the group $SO^{+}(1,3)$, and **every faithful representation of that group reproduces them**, so they can neither confirm nor refute the biquaternionic reformulation; a reformulation must be judged by what it predicts beyond the group.
+What the experiments do and do not decide: they select the group $SO^{+}(1,3)$, and every faithful representation of that group reproduces them, so they can neither confirm nor refute the biquaternionic reformulation; a reformulation must be judged by what it predicts beyond the group.
 
 ## What the Article Does Not Claim
 
-- **The formulation is a reformulation of the second postulate, not a competitor to it**: the 1905 postulates — the vacuum speed of light the same in every inertial frame whatever the motion of the source, and the laws of physics the same form in every inertial frame — replace the inserted contraction by a kinematics.
-- **Nothing in the experimental section is biquaternionic or a result of this corpus**: the optical experiments, the contraction hypothesis and the two postulates are standard special relativity, recorded from one source and recomputed arithmetically where a number appears.
-- **The formal derivation decides neither the angle nor the parameterisation** — the algebra does not forbid a real angle, and the rapidity is an interpretation.
+- The formulation is a reformulation of the second postulate, not a competitor to it: the 1905 postulates — the vacuum speed of light the same in every inertial frame whatever the motion of the source, and the laws of physics the same form in every inertial frame — replace the inserted contraction by a kinematics.
+- Nothing in the experimental section is biquaternionic or a result of this corpus: the optical experiments, the contraction hypothesis and the two postulates are standard special relativity, recorded from one source and recomputed arithmetically where a number appears.
+- The formal derivation decides neither the angle nor the parameterisation — the algebra does not forbid a real angle, and the rapidity is an interpretation.
 - Nothing below depends on which real slice the rotor is displayed on: the subscripts record the slice, and the two spellings are one element with one multiplication.
 - The bounds that could tell the reformulation apart from the group belong to the empirical-status article, not here.
 

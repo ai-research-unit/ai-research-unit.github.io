@@ -1,5 +1,8 @@
 # __The Classical Spin-Half Fluid: Continuity, the Lorentz Force and the BMT Spin Transport__
 
+----> <a href="../articles_physics_simplified/the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The non-quantum spin-half band](../physics.html) has a classical spinning particle and a stress, and no state. **What are the fluid equations of the Dirac wave in the non-quantum limit, and which of them survive when the quantum potential is dropped?**

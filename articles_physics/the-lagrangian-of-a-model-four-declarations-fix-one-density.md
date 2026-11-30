@@ -1,5 +1,8 @@
 # __The Lagrangian of a Model: Four Declarations Fix One Density__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-of-a-model-four-declarations-fix-one-density_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **What this article is, and why its title is about a model.** A model, in this corpus, is **four declarations and then a density**: the carrier roster it uses, the group and what that group accepts, the field content with its reality type, and the coefficients. [The Filters](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) then cut the candidate terms down, and what survives is **one real scalar density, of one shape, with a ceiling of two derivatives**. That is the whole of the general statement, and it is made in §*The Four Declarations*, §*The Shape* and §*The Order Bound*. **The rest of the article works the case every member of the category inherits** — the relativistic particle and the second-order field, in the scalar column — and §*The Five Rungs* says what each general symbol denotes at the other four columns, so that a one-carrier article elsewhere in the category can state its column and point here for the rest.

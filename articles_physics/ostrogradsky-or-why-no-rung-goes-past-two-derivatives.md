@@ -1,5 +1,8 @@
 # __Ostrogradsky, or Why No Rung Goes Past Two Derivatives__
 
+----> <a href="../articles_physics_simplified/ostrogradsky-or-why-no-rung-goes-past-two-derivatives_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** A nondegenerate Lagrangian that depends on a field's second derivative — or any higher one — has a Hamiltonian that is linear in one of its momenta, and a linear Hamiltonian is unbounded below. **That is Ostrogradsky's theorem**, and it is why every rung of this corpus is built from the field and its first derivative only. The corpus never states the theorem and never needs to: it is a structural reason for a structural fact, and the fact is that no density in the chain contains a second derivative of a field.

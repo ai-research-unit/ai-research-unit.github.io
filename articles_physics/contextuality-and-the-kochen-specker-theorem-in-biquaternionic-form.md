@@ -1,5 +1,8 @@
 # __Contextuality and the Kochen–Specker Theorem in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **context** is a set of observables that can be measured together — a maximal set of mutually commuting Hermitian elements. **Contextuality** is the failure of the assumption that the outcome assigned to an observable is independent of which context it is measured in. The **Kochen–Specker theorem** is the sharpest statement of that failure: in dimension three and higher there is no assignment of definite outcomes to the projectors that is consistent in every context. This article develops contexts, value assignments, and the Kochen–Specker obstruction in the biquaternion language.

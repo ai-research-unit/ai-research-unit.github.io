@@ -1,5 +1,8 @@
 # __The Lagrangian and the Dirac Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 The parent's Dirac action is already first order in every velocity, so there is no kinetic term to delete: the non-quantum limit in this family is the statement that the three vanishing momenta are the order-zero constraints and that the flow they generate is order one.
 

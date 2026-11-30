@@ -1,5 +1,8 @@
 # __Representation Is a Function of Spin__
 
+----> <a href="../articles_physics_simplified/representation-is-a-function-of-spin_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The claim. In this framework the symmetry group *is* the spin group, and therefore the representation a field carries is fixed by its spin. The two cannot be chosen independently, and no amount of further construction will separate them.

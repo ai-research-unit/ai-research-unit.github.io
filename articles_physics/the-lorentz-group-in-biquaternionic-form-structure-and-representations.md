@@ -1,5 +1,8 @@
 # __The Lorentz Group in Biquaternionic Form: Structure and Representations__
 
+----> <a href="../articles_physics_simplified/the-lorentz-group-in-biquaternionic-form-structure-and-representations_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion articles have developed the biquaternion description of a single Lorentz transformation and of the spinor module on which the Lorentz group acts. The present article treats the Lorentz group as an algebraic object in its own right. Its subject is the **group structure**, the **Lie algebra**, and the **representation theory** of the group of unit-norm biquaternions and of the group of invertibles that contains it, finite-dimensional and $*$-unitary. The parametrisation of one transformation, and the construction of the spinor module with its one-sided action, are used here but not re-derived; they belong to the companions cited below.

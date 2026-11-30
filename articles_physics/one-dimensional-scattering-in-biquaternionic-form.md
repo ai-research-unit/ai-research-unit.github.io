@@ -1,5 +1,8 @@
 # __One-Dimensional Scattering in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/one-dimensional-scattering-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 One-dimensional scattering is the simplest problem in which a quantum system meets a potential it cannot be confined by: a wave comes in from the left, and part of it is reflected and part transmitted. It is also the problem in which the two quantities that every later scattering article of this subcategory uses — the **flux** and the **scattering matrix** — are constructed from scratch, in the clearest possible setting. This article treats the one-dimensional biquaternion Schrödinger equation for a piecewise-constant potential, obtains the reflection and transmission amplitudes for the step, the rectangular barrier, the delta potential, and the square well, and reads the results in the algebra.

@@ -1,5 +1,8 @@
 # __The Machinery Under the Primordial Action: The Trace, the Curvature, the Ghosts and the One-Loop Determinant__
 
+----> <a href="../articles_physics_simplified/the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 
 ## Introduction
 

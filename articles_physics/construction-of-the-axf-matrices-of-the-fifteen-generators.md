@@ -1,5 +1,8 @@
 # __Construction of the AXF Matrices of the Fifteen Generators: Fifteen Arrays and Six $\mathfrak{so}(4)$ Halves__
 
+----> <a href="../articles_physics_simplified/construction-of-the-axf-matrices-of-the-fifteen-generators_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **Everything on this page is built from six arrays.** The six are the axis-free arrays of left and right multiplication by the three vector units $\vec e_x,\vec e_y,\vec e_z$. With the two identities of the scalar unit they are eight arrays, and every one of the fifteen generators is one of three operations applied to them: **halve one array**, **multiply one array by $i$**, or **add and subtract two arrays** (two, once, for each diagonal). No array below is chosen, and no array below is a Pauli array or a gamma array. **The six halved arrays are printed here too, and they are not generators**: they are the six planes of $\mathfrak{so}(4)$, a real subalgebra of the fifteen, and §*Part I* states exactly what they are.

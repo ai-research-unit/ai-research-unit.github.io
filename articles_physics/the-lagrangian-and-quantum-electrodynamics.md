@@ -1,5 +1,8 @@
 # __The Lagrangian and Quantum Electrodynamics__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-quantum-electrodynamics_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 What this article is, and what it is not. Quantum electrodynamics is the quantised theory of a charged spin-$\tfrac12$ field and the electromagnetic field it sources. The family has the two classical actions — *The Lagrangian and the Coupled Dirac Equation* and *The Lagrangian and the Electromagnetic Field* — and it has no quantised theory at all. This article assembles the two actions into the one functional that a quantised QED would be built from, states its three variations and its two equations, and then states plainly where the corpus stops.

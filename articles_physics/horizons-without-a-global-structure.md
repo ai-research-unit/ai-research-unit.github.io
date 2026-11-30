@@ -1,5 +1,8 @@
 # __Horizons Without a Global Structure__
 
+----> <a href="../articles_physics_simplified/horizons-without-a-global-structure_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A horizon is the place where the corpus's language quietly stops. The neighbouring articles carry a metric, a frame, a connection, a curvature bivector, a Dirac operator and a thermodynamics of black holes, and every one of those objects is either pointwise or a rewriting of something pointwise. A horizon is not. It is a statement about which events can send signals to which other events, and that is a statement about a whole spacetime at once.

@@ -1,5 +1,8 @@
 # __Matter Into the Frame: The Variation That Defines the Source__
 
+----> <a href="../articles_physics_simplified/matter-into-the-frame-the-variation-that-defines-the-source_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article opens a section on the half of the gravitational field equation that the corpus has written least about: the source. It is the article that states, once and cleanly, how a matter action meets the frame, and it exists because the corpus's own sentences about this are scattered across four articles, none of which is about it.

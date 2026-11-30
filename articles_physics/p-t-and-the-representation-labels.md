@@ -1,5 +1,8 @@
 # __$P$, $T$ and the Representation Labels__
 
+----> <a href="../articles_physics_simplified/p-t-and-the-representation-labels_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Poincaré algebra has two Casimirs: the momentum squared and the Pauli–Lubanski scalar. Their eigenvalues are the two labels of a one-particle representation, the mass and the spin, and the pair $(m,j)$ names the representation up to unitary equivalence. On the null cone one combination degenerates and the labels become $(0,h)$, the mass and the helicity.

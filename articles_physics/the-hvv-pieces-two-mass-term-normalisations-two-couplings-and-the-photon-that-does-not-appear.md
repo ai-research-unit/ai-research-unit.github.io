@@ -1,5 +1,8 @@
 # __The $hVV$ Pieces: Two Mass-Term Normalisations, Two Couplings, and the Photon That Does Not Appear__
 
+----> <a href="../articles_physics_simplified/the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The list has two pieces in which the scalar multiplies a pair of vectors,

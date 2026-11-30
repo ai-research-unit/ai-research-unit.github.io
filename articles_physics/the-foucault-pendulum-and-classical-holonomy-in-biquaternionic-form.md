@@ -1,5 +1,8 @@
 # __The Foucault Pendulum and Classical Holonomy in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-foucault-pendulum-and-classical-holonomy-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 In 1851 Léon Foucault suspended a long pendulum in the Panthéon and watched its plane of oscillation turn. The pendulum is the simplest device that reveals the rotation of the Earth without any reference to the stars, and the angle through which its plane turns in a sidereal day is $2\pi\sin\theta_{\mathrm{foc}}$, where $\theta_{\mathrm{foc}}$ is the latitude of the laboratory. The rate is $\Omega\sin\theta_{\mathrm{foc}}$, with $\Omega$ the angular speed of the Earth.

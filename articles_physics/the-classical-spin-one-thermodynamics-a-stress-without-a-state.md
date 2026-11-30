@@ -1,5 +1,8 @@
 # __The Classical Spin-One Thermodynamics: A Stress Without a State__
 
+----> <a href="../articles_physics_simplified/the-classical-spin-one-thermodynamics-a-stress-without-a-state_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The non-quantum Proca band](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html) has a stress and no $h$. **What survives of the thermodynamic closure when the field is classical, and what is the one thing that cannot survive?**

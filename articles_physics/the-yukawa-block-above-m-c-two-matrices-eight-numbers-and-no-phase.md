@@ -1,5 +1,8 @@
 # __The Yukawa Block Above $M_{\mathrm{VR}}$: Two Matrices, Eight Numbers and No Phase__
 
+----> <a href="../articles_physics_simplified/the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Rows $10$ and $11$ are the two Yukawa structures. **How many matrices does the group require, how many numbers do they carry, and does the sector violate $CP$?**

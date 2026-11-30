@@ -1,5 +1,8 @@
 # __The Path Integral and the Proca Equation in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Proca field is the simplest field in the corpus whose functional integral exists as it stands. It is a real four-component field, it is commuting, its action is quadratic, and its mass term removes the one obstruction that the massless integral has. So the free integral is an ordinary Gaussian, its determinant can be computed exactly, and the answer contains the whole of the theory's particle content: the number three in the determinant's exponent is the three polarizations of the massive vector, and the eigenvalue that sits outside the cube is the ghost.

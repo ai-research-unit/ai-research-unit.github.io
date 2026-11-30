@@ -1,5 +1,8 @@
 # __Spin-Half Fluid Equations from the Dirac Polar Action: Vorticity as the Curl of the Frame's Gradient__
 
+----> <a href="../articles_physics_simplified/spin-half-fluid-equations-from-the-dirac-polar-action_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html) reads the Dirac equation and names the density, the velocity, the spin direction and the vorticity. [The Lagrangian and the Dirac Equation in Polar Variables](the-lagrangian-and-the-dirac-equation-in-polar-variables.html) substitutes the word into the action and finds that the kinetic term closes, that four momenta vanish, and that the mass term needs a fixed direction.

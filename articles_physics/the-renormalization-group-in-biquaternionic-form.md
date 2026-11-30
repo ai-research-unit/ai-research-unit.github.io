@@ -1,5 +1,8 @@
 # __The Renormalization Group in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-renormalization-group-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **renormalization group** (RG) is the statement that the parameters of a quantum field theory are not constants but functions of the scale at which the theory is probed. Integrating out a shell of field modes between two momentum scales changes the effective action; the change is a flow in the space of couplings; and the zeros of that flow — the fixed points — organize the theory's behaviour at long and short distances. This article asks what, if anything, the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ adds to that structure.

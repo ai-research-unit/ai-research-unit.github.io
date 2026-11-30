@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of a Non-Quantum Spinor: A Classical Propagator and No Fermi Sea__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The relativistic non-quantum band keeps the Dirac equation and removes the loop. **What apparatus does a classical spinor have?**

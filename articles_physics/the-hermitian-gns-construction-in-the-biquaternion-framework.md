@@ -1,5 +1,8 @@
 # __The Hermitian GNS Construction in the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/the-hermitian-gns-construction-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **state** on an algebra of observables is a linear functional that assigns to each observable its expectation value. The Gelfand–Naimark–Segal (GNS) construction turns that functional back into a Hilbert space and a representation: from a state $\omega$ on a $C^*$-algebra $\mathcal{A}$ it builds a Hilbert space $\mathcal{H}_\omega$, a $*$-representation $\pi_\omega$ of $\mathcal{A}$ on it, and a cyclic vector $\Omega_\omega$ such that

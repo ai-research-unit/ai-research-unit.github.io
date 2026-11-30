@@ -1,5 +1,8 @@
 # __The Feynman Rules at $g_4=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to Satisfy__
 
+----> <a href="../articles_physics_simplified/the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The force-free case is the primordial Lagrangian with its one coupling set to zero. **What remains of the Feynman rules when the covariant derivative becomes an ordinary one?**

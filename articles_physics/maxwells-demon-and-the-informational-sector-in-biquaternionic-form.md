@@ -1,5 +1,8 @@
 # __Maxwell's Demon and the Informational Sector in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/maxwells-demon-and-the-informational-sector-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Maxwell's demon is a being who watches the molecules of a gas, sorts the fast ones from the slow, and thereby makes a hot region out of a cold one without doing work. The paradox is that the demon seems to convert information into work, and to defeat the second law. The resolution, completed by Landauer and Bennett, is that the demon must keep a record, and that erasing the record costs at least as much work as the sorting can deliver. The cycle closes with nothing gained.

@@ -1,5 +1,8 @@
 # __Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Loop Cut Alone, the Amplitude That Varies Slowly, and the Ledger That Does Not Move__
 
+----> <a href="../articles_physics_simplified/relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** This category is Case $2$ of the section *The Particular Cases and Approximations*: the loop coordinate is cut and the velocity coordinate is kept. The complete Lagrangian becomes its own tree value — every one of the forty-nine rows survives, with every coefficient at its tree value, and what is struck is the sum of loop corrections that no row of the display contains. The result is relativistic classical field theory: Maxwell and Yang–Mills, Proca, the Dirac equation read as a classical spinning particle, a Klein–Gordon equation, and the classical mechanics that follows from each.

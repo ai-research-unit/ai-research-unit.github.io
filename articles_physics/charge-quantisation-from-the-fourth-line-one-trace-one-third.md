@@ -1,5 +1,8 @@
 # __Charge Quantisation from the Fourth Line: One Trace, One Third__
 
+----> <a href="../articles_physics_simplified/charge-quantisation-from-the-fourth-line-one-trace-one-third_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **This article derives; it does not survey.** [The 15 AXF Matrices of the Bosons in Detail](the-15-axf-matrices-of-the-bosons-in-detail.html) prints the fifteen arrays one at a time, and its subsection on $B'$ makes six statements about one array. **Five quotations follow, each a block taken word for word from that subsection.** Each is followed by what it forces. Nothing else is assumed, no array is recomputed, and no vacuum is chosen.

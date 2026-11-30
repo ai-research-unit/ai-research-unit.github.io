@@ -1,5 +1,8 @@
 # __Relativistic Mechanics from the Dirac Wave: The Non-Quantum Limit in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/relativistic-mechanics-from-the-dirac-wave_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternionic Dirac equation is first order and its solutions are waves. At short wavelength a wave stops being one in the sense that matters, and what remains is a particle with a momentum and a mass. This article carries that out: the relativistic Hamilton–Jacobi equation at leading order, the Lorentz force one step later.

@@ -1,5 +1,8 @@
 # __The Audit Above $M_{\mathrm{VR}}$: Every Constant Against Every Piece__
 
+----> <a href="../articles_physics_simplified/the-audit-above-m-c-every-constant-against-every-piece_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Three lists describe one Lagrangian: eleven written structures, fifteen constants, seven vertex types. This article checks them against each other in both directions.

@@ -1,5 +1,8 @@
 # __Spin-1 Condensates and the Spinor Order Parameter in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/spin-1-condensates-and-the-spinor-order-parameter-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A spin-one Bose–Einstein condensate is the physical system in which the three-level structure of the preceding articles is realised as matter. Atoms whose ground state carries hyperfine angular momentum one — sodium-23 and rubidium-87 are the standard examples — condense into a single macroscopic wave function that has three internal components, one for each value of the spin projection. The order parameter is therefore a three-component complex spinor, and its symmetry, its ground states, its defects and its response to fields are all consequences of the spin-one algebra acting on that spinor.

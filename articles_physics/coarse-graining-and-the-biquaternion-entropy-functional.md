@@ -1,5 +1,8 @@
 # __Coarse-Graining and the Biquaternion Entropy Functional__
 
+----> <a href="../articles_physics_simplified/coarse-graining-and-the-biquaternion-entropy-functional_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A **coarse-graining** is a description that discards fine-grained distinctions. The state of a physical system is replaced by a record of which basis operator of a partition it occupies, and the information the record carries is measured by the entropy of the induced basis operator distribution. Coarse-graining is the operation that makes entropy increase: the fine-grained descriptions of classical mechanics are conserved by the reversible flow, while the coarse-grained ones are not, and the difference between the two is the content of the second law.

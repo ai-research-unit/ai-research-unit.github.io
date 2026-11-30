@@ -1,5 +1,8 @@
 # __The Free Spin-Half Thermodynamics: Fermi–Dirac Saturation and the Two Parameters a Degenerate Gas Needs__
 
+----> <a href="../articles_physics_simplified/the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The quantised Dirac field](the-quantized-dirac-field-in-biquaternionic-form.html) has a Fock space of bounded occupations. **What does the bound do to the closure, why does a degenerate gas need two parameters where a classical one needs one, and what happens to the spin potential here?**

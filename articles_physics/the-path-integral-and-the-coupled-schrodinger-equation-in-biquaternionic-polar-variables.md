@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Schrödinger Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-schrodinger-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The integral is the element companion's, and this article reads it in the word. *The Path Integral and the Coupled Schrödinger Equation in Biquaternionic Form* puts the connection into the free integral, splits the exponent into four terms and shows that the measure stays flat. This article substitutes $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}e_t$ into that integral and reads where the connection lands.

@@ -1,5 +1,8 @@
 # __The Gram Matrix as the Only Metric__
 
+----> <a href="../articles_physics_simplified/the-gram-matrix-as-the-only-metric_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Every gravitational article in this series rests on one equation, and the equation is short:

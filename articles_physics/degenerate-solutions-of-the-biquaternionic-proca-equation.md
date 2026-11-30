@@ -1,5 +1,8 @@
 # __Degenerate Solutions of the Biquaternionic Proca Equation__
 
+----> <a href="../articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-proca-equation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 *The Proca Equation in Biquaternionic Polar Variables* writes the potential $\tilde A_\Phi$ in the polar word of the material sector. That word is defined on the potentials whose quaternionic norm does not vanish, so its domain is the open set $\langle\tilde A_\Phi\rangle_\natural\neq0$, and its boundary is the set $\langle\tilde A_\Phi\rangle_\natural=0$, which is the light cone. This article takes the boundary as its subject.

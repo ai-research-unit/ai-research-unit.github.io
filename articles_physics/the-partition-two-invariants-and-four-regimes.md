@@ -1,5 +1,8 @@
 # __The Partition: Two Invariants and Four Regimes__
 
+----> <a href="../articles_physics_simplified/the-partition-two-invariants-and-four-regimes_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the tenth section of the mathematical category: the two invariants of one element taken together, and the four regimes their two truth values produce.

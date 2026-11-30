@@ -1,5 +1,8 @@
 # __The Euler and Continuity Equations in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-euler-and-continuity-equations-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 An ordinary fluid carries five real numbers at each point, and none of them is a wave function's amplitude or phase. The five are a density, a velocity with three components, and a thermodynamic state. The equations that close them are the continuity equation, the Euler equation and a law of state. This article writes that system in the notation of the algebra, and the writing is exact: each equation below is the classical equation with no term added, dropped or rescaled.

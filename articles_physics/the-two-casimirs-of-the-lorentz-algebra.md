@@ -1,5 +1,8 @@
 # __The Two Casimirs of the Lorentz Algebra__
 
+----> <a href="../articles_physics_simplified/the-two-casimirs-of-the-lorentz-algebra_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A Casimir operator is an element of the universal enveloping algebra that commutes with every generator. Its value is therefore constant on an irreducible representation, and a complete set of Casimirs is a set of numbers that names the representation. For the Lorentz algebra there are exactly two, and this article fixes them, normalises them once, computes their eigenvalues on the $(m,n)$ carrier, and shows what the pair decides that either one alone does not.

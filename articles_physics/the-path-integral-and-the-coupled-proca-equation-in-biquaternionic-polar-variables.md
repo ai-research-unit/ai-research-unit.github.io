@@ -1,5 +1,8 @@
 # __The Path Integral and the Coupled Proca Equation in Biquaternionic Polar Variables__
 
+----> <a href="../articles_physics_simplified/the-path-integral-and-the-coupled-proca-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The integral is the coupled element companion's, and this article reads it in the complete polar decomposition. *The Path Integral and the Coupled Proca Equation in Biquaternionic Form* puts the connection into the free integral, changes the carrier from four real components to eight, and shows that the three–one split survives. This article substitutes the word into that enlarged integral and asks what the enlargement buys.

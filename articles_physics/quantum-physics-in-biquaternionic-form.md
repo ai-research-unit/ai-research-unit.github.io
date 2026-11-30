@@ -1,5 +1,8 @@
 # __Quantum Physics in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/quantum-physics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article, *Quantum Physics: Foundations and Structure*, presented standard quantum physics in its conventional form: states are density matrices on a complex Hilbert space, observables are Hermitian operators, dynamics is $*$-unitary, and measurement is projective. It closed with a checklist of ten structural requirements that any comprehensive quantum theory must satisfy.

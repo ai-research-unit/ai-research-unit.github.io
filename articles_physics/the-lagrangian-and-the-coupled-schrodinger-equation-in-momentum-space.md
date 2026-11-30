@@ -1,5 +1,8 @@
 # __The Lagrangian and the Coupled Schrödinger Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-coupled-schrodinger-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The coupled action's fixed-frequency form is the coupled symbol, and its reality is a term-by-term fact. *The Lagrangian and the Coupled Schrödinger Equation* writes the action for $i \frac{h}{2\pi} D_t\tilde\Xi=\frac{1}{2m}\sum(-i \frac{h}{2\pi} D_{\imath})^{2}\tilde\Xi$. Take a mode of one frequency and one wave vector, and the action's density becomes the symbol of *The Fourier Transform and the Coupled Schrödinger Equation in Biquaternionic Form*. The identity is the same identity as in the free case, with two shifted arguments.

@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of Classical Mechanics: The Action Without an Amplitude__
 
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** The non-relativistic non-quantum scalar band is classical mechanics. **What apparatus does a classical particle have?**

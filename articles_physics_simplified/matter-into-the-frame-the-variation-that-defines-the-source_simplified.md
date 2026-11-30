@@ -1,0 +1,61 @@
+# __Matter Into the Frame: The Variation That Defines the Source (simplified)__
+
+----> <a href="../articles_physics/matter-into-the-frame-the-variation-that-defines-the-source.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** In a frame formulation there is no separate source term: matter that lives on a frame depends on the frame, and the derivative of its action with respect to the frame *is* the source, given by the exact dictionary $\delta S_{\mathrm{matter}}=\int d^{4}x\sqrt{|g|}\,\Theta_{\imath\jmath}\langle\delta\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with $\Theta_{\imath\jmath}$ the twice-contravariant energy–momentum array, so mass curving spacetime is one stationary condition rather than an equation between two kinds of thing.
+
+**Symbols:** $\tilde E_{\Phi,\imath}$ the four $\mathbb B_\Phi$-valued frame fields with $g_{\imath\jmath}=\sum_{ab}E_{\imath a}(\digamma_{\mathrm{met}})_{ab}E_{\jmath b}$ the Gram metric, $G_{\imath\jmath}$ its inverse, $|g|=|\det g|$; $e_t,\vec e_x,\vec e_y,\vec e_z$ the algebra units with $\vec e_\imath^{2}=-e_t$, $e_0=ie_t$, $(\digamma_{\mathrm{met}})_{ab}=\mathrm{diag}(-1,1,1,1)$; $\langle\cdot,\cdot\rangle_{\natural}$ the bilinear form, $\mathbb B_\Phi$ the material sector, $\vec\omega$ an element of the six-dimensional Lie subspace; $\mathcal L$ a matter Lagrangian density, $\tilde\Xi$ a matter field, $D_\imath$ the derivative, $\tilde F_{\Phi,\imath}$ the dual frame, $\vec\Gamma_\imath$ a connection; $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}=(2/\sqrt{|g|})\,\delta S_{\mathrm{matter}}/\delta g_{\imath\jmath}$ the source array, $\mathcal G_{\imath\jmath}$ the Einstein tensor; $S_{\mathrm{grav}}$ and $S_{\mathrm{matter}}$ the gravitational and matter actions; $G$ Newton's constant, $c$ the light speed, $r_s$ the Schwarzschild radius, $\rho$ a density, $\bar h_{00}$ a metric perturbation component.
+
+## The Load-Bearing Ideas
+
+### 1. One stationary condition, not two
+
+General relativity writes $\mathcal G_{\imath\jmath}=(8\pi G/c^{4})T_{\imath\jmath}$, which reads as if two different sorts of thing were being equated; in a frame formulation that reading is wrong, because the frame *is* the metric — every metric is the Gram matrix of many frames differing by the pointwise Lorentz group, so the frame field is a parametrisation of the metric with a six-dimensional redundancy at each point. With $S=S_{\mathrm{grav}}[\tilde E_\Phi]+\int d^{4}x\sqrt{|g|}\,\mathcal L(\tilde\Xi,\tilde F_{\Phi,\imath}D_\imath\tilde\Xi)$, stationarity is $\delta S_{\mathrm{grav}}/\delta\tilde E_{\Phi,\imath}+\delta S_{\mathrm{matter}}/\delta\tilde E_{\Phi,\imath}=0$: there is no third object, the source is the second term, and it is not inserted by hand but is what the matter action's dependence on the frame produces.
+
+### 2. Where the frame enters, and the dictionary
+
+The frame enters a matter action in exactly three ways: through the volume element $\sqrt{|g|}=\sqrt{|\det(E\digamma_{\mathrm{met}}E^{\mathsf T})|}$; through the inverse metric, which every contracted derivative index uses, as in $G_{\imath\jmath}\partial_\imath\tilde\Xi\,\partial_\jmath\tilde\Xi$ or $\tilde F_{\Phi,\imath}D_\imath$; and through the frame legs themselves when the action is not built from the metric alone, as for a Dirac field seeing the dual frame and the spin connection. The first two are exhaustive for a bosonic field built from $g$ and its derivatives — a scalar, a Maxwell field, a fluid. Differentiating $S_{\mathrm{matter}}=\int d^{4}x\sqrt{|g|}\mathcal L$ with $\delta\sqrt{|g|}=\frac12\sqrt{|g|}G_{\imath\jmath}\delta g_{\imath\jmath}$ gives $\delta S_{\mathrm{matter}}/\delta g_{\imath\jmath}=\sqrt{|g|}[\frac12G_{\imath\jmath}\mathcal L+\partial\mathcal L/\partial g_{\imath\jmath}]\equiv\frac12\sqrt{|g|}\,\Theta_{\imath\jmath}$, and with $\delta g_{\imath\jmath}=2\langle\delta\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ — the factor two being the two legs and the symmetry of the pairing — the dictionary is $\delta S_{\mathrm{matter}}=\int d^{4}x\sqrt{|g|}\,\Theta_{\imath\jmath}\langle\delta\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ and, by inspection, $\delta S_{\mathrm{matter}}/\delta E_{\imath a}=\sqrt{|g|}\,\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$. Three properties a shorter formula would not have: the second factor is not the dual frame but the frame with its form index lowered, the coefficient matrix of the pairing; the dictionary inverts, since $(E\digamma_{\mathrm{met}})^{-1}=\digamma_{\mathrm{met}}E^{-1}$ and $\Theta_{\imath\jmath}=(1/\sqrt{|g|})(\delta S_{\mathrm{matter}}/\delta E\,\digamma_{\mathrm{met}}\,E^{-1})_{\imath\jmath}$, so frame variation and rank-two source carry the same information; and the dictionary needs no assumption about $\mathcal L$, being a chain rule for any $\mathcal L$ depending on the frame only through $g$.
+
+### 3. The verification, and the size of the traceless part
+
+Two independent frames were used, both non-diagonal and both away from the flat frame, with a scalar Lagrangian carrying a mass term and a prescribed gradient; the derivative was computed by central differences and the dictionary checked by finite differences.
+
+| Quantity | Case one | Case two |
+| --- | --- | --- |
+| relative error of $\delta S/\delta E_{\imath a}=\sqrt{\lvert g\rvert}\,\Theta_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ | $1.1\times10^{-10}$ | $8.2\times10^{-11}$ |
+| relative error of the inversion back to $\Theta$ | $1.2\times10^{-10}$ | $6.9\times10^{-11}$ |
+| largest antisymmetric entry of $\Theta$ | $1.4\times10^{-17}$ | $0$ |
+| norm of the traceless part, as a fraction of the norm of $\Theta$ | $1.22$ | $0.70$ |
+
+The last row matters for what follows: the traceless part is not small, so a dictionary that captured only the trace — the natural single-biquaternion packaging, which collapses to the trace — would lose most of the source.
+
+### 4. The six directions that carry nothing, and why the source is a tensor
+
+A frame has sixteen functions and a metric ten, so the map $E\mapsto g$ has a six-dimensional fibre at each point, the pointwise Lorentz orbit: if $\tilde U(x)\tilde U(x)^{\natural}=e_t$ then $\tilde E_{\Phi,\imath}\mapsto\tilde U\tilde E_{\Phi,\imath}$ leaves $g$ unchanged. The consequence is an identity: for an infinitesimal $\delta\tilde E_{\Phi,\imath}=\vec\omega\tilde E_{\Phi,\imath}-\tilde E_{\Phi,\imath}\vec\omega$ with $\vec\omega$ in the six-dimensional Lie subspace, $\Theta_{\imath\jmath}\langle\vec\omega\tilde E_{\Phi,\imath}-\tilde E_{\Phi,\imath}\vec\omega,\tilde E_{\Phi,\jmath}\rangle_{\natural}=0$ for every $\vec\omega$, identically in $\Theta$ and in the frame — six linear conditions on the sixteen components of the frame derivative, satisfied by construction. Two readings, and they are not the same: it is a redundancy, not a constraint on matter, since the six conditions hold for any $\Theta$ including $\Theta=0$, and nothing about matter is restricted — the frame simply has directions along which nothing physical varies; and it is why the source is a tensor, since the variation is blind to those six directions, the object defined by $\delta S/\delta E_{\imath a}$ is not sixteen independent numbers but the ten of a symmetric rank-two array.
+
+### 5. When the source is not symmetric, and the missing half
+
+The symmetry of $\Theta$ comes from the Lagrangian, not the algebra: it depended on the frame only through $g$, and $g$ is symmetric. For a field whose action depends on the frame intrinsically, through the dual frame and a connection, $\delta S/\delta E_{\imath a}$ need not be symmetric and $\Theta_{\imath\jmath}-\Theta_{\jmath\imath}\neq0$ is possible; the antisymmetric part is six numbers at a point and is the source of torsion, since in a theory with an independent connection the frame variation produces a spin density, and the spin density is what the torsion equation sets equal to. That statement is structural — it says which part of the frame variation can be antisymmetric and what it would mean — and it is not a computation of the Dirac field's frame variation; one consistency requirement is met, since in the torsion-free theory the antisymmetric part is removed by the Belinfante improvement. The missing half, stated exactly: a functional $S_{\mathrm{grav}}[\tilde E_\Phi]$, built from the algebra's own operations, whose variation is $\delta S_{\mathrm{grav}}/\delta E_{\imath a}=-\sqrt{|g|}\,\mathcal G_{\imath\jmath}(E\digamma_{\mathrm{met}})_{\jmath a}$ with $\mathcal G_{\imath\jmath}$ the Einstein tensor of the Gram metric; given that, the stationary condition would be the Einstein equation, and the constant of proportionality would be the one place where $G$ could enter. What is available: the algebra supplies the objects and the corpus has recorded them — the six-dimensional Lie subspace for the connection and its curvature, the dual frame, the two-sided derivative for the matter side; what it does not supply is the functional. The precise sense of the absence: the algebra holds the frame, the connection, the curvature and the source, and generates no functional of the frame; the word for that is not "impossible" but "not yet", and the two things the absence does not touch are the source, which is exact whatever $S_{\mathrm{grav}}$ turns out to be, and the balance, which holds as soon as any $S_{\mathrm{grav}}$ is produced. The one number that is not free — the proportionality between $\mathcal G_{\imath\jmath}$ and $\Theta_{\imath\jmath}$ — is calibrated by the Newtonian limit, which carries the chain from a density $\rho$ through $\bar h_{00}=4GM/(c^{2}r)$ to $g_{00}=-(1-r_s/r)$ and reads $G$ off the result.
+
+## What the Article Does Not Claim
+
+It does not claim the two sides of the Einstein equation are two independent objects: there is one stationary condition. It does not claim the source is inserted by hand: it is the matter action's frame dependence. It does not claim the six invisible directions constrain matter: they are a redundancy that holds for every $\Theta$. It does not claim a general source is symmetric: an intrinsically coupled field can produce an antisymmetric part, which is the torsion source. It does not claim the Dirac field's frame variation is computed here. It does not claim the gravitational functional exists: it is absent, and "not yet" is the precise word. It does not claim the proportionality constant is derived: it is calibrated by the Newtonian limit.
+
+## Five-Sentence Summary
+
+1. In a frame formulation the source of the field equation is the frame derivative of the matter action, so there is one stationary condition rather than an equation between two kinds of thing.
+2. The dictionary relating that derivative to the energy–momentum array is exact, verified to $1.1\times10^{-10}$ and $8.2\times10^{-11}$, and it inverts.
+3. Sixteen frame directions reduce to ten source components because the six Lorentz directions carry nothing, which is why the source is a tensor.
+4. A Lagrangian depending only on the metric gives a symmetric array, and an antisymmetric part is possible only for intrinsic coupling, where it is the torsion source.
+5. The gravitational half of the balance is the missing piece, and the only free number in the balance is calibrated by the Newtonian limit.
+
+## One-Sentence Version
+
+Matter's frame variation is the source, exactly and invertibly, blind to the six Lorentz directions and symmetric whenever the Lagrangian sees only the metric — and what is still missing is the functional whose variation would be the Einstein tensor.
+
+## What This Simplification Omits
+
+- The sectoral computations for the scalar, Maxwell and Dirac fields; the Belinfante argument in full; the notation table and further reading.
+
+Kept: the claim; the symbol list; the single stationary condition; the three entries and the dictionary with its three properties; the verification table with all four rows; the six-direction identity with both readings; symmetry, the torsion source and the missing half; the Newtonian calibration; every non-claim.

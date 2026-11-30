@@ -1,5 +1,8 @@
 # __The Mean-Field Thermodynamics Above $M_{\mathrm{VR}}$: Two Densities, One Surface and a Determinacy That Fails at One Quarter__
 
+----> <a href="../articles_physics_simplified/the-mean-field-thermodynamics-above-m-c-two-densities-one-surface-and-a-determinacy-that-fails-at-one-quarter_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The mean-field action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) gives a free energy per site on a two-invariant plane. **What are those two invariants as thermodynamic densities, what equation of state do they span, and how badly does the closure's first test fail?**

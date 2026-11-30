@@ -1,5 +1,8 @@
 # __The Fourier Transform and the Spin-Zero Fluid: The Mode Is a Unit Velocity__
 
+----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-spin-zero-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The spin-zero fluid's one defect is that its four-velocity is invertible only where the quantum potential vanishes, and a mode is exactly a point where it does. That is the article's finding, and it is a statement about supports. The shell is $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$, so a mode — whose scale is constant and whose $Q_{\mathrm{qnt}}$ therefore vanishes — sits exactly on the mass shell, and it sits there with a unit four-velocity and with no qualification at all.

@@ -1,5 +1,8 @@
 # __The Scalar Field Path Integral in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-scalar-field-path-integral-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A quantum field theory admits three formulations: the equation of motion, the operator algebra, and the functional integral. For the scalar field of this framework the first two are the subjects of the companion articles *The Klein–Gordon Equation in Biquaternionic Form* and *Canonical Quantization of the Biquaternion Klein–Gordon Field*; the third is the subject of this article. The functional integral writes the theory as a sum over field configurations weighted by the central phase $\exp(i\theta_{\mathrm{act}})$, and in doing so it makes the correlation functions of the quantized field the moments of a distribution on the space of classical configurations.

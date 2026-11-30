@@ -1,5 +1,8 @@
 # __The Lorentz Transformation as a Biquaternionic Rotation__
 
+----> <a href="../articles_physics_simplified/the-lorentz-transformation-as-a-biquaternionic-rotation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Lorentz transformation is usually presented as a change of coordinates between inertial frames, expressed by a $4 \times 4$ real matrix $\Lambda_{\imath\jmath}$, with $\mu$ the row and ${\jmath}$ the column, that preserves the Minkowski metric. In the biquaternion formulation, the same transformation appears as a **rotation** — specifically, a rotation in the complexified four-dimensional space whose coordinates are the components of the biquaternion.

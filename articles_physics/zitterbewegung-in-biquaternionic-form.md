@@ -1,5 +1,8 @@
 # __Zitterbewegung in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/zitterbewegung-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The **Zitterbewegung** — the "trembling motion" — is the oscillatory part of the position of a Dirac particle. It was found by Schrödinger in 1930, in the course of solving the free Dirac equation. In the single-particle theory the velocity operator has eigenvalues $\pm c$, so a Dirac particle cannot have a sharp velocity; a wave packet assembled from positive- and negative-frequency plane waves has a mean position whose expectation value carries a rapid oscillation. Its angular frequency is $2c\,2\pi\nu_t^{\prime}$, which equals $2c\,2\pi\nu_m$ for a particle at rest, and its amplitude is of the order of half of one radian of the mass phase, $\dfrac{1}{4\pi\nu_m}$. Here $\nu_m=\frac{mc}{h}$ and $\nu_t^{\prime}=\frac{E}{h\,c}$ are the mass and energy wave numbers.

@@ -1,5 +1,8 @@
 # __Exercise: The Relativistic Kinematics of a Two-Body Decay__
 
+----> <a href="../articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article *The Relativistic Two-Body Problem in Biquaternionic Form*. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Proca Equation in Momentum Space__
 
+----> <a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-momentum-space_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The variational parent states its central structural fact in prose and this article puts a number on it. *The Lagrangian and the Proca Equation* writes the action $\mathcal{L}=\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\tfrac124\pi^{2}\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural$, derives the equation, and then says the sentence the whole subject turns on: the mass term is the obstruction to local invariance. Shifting the potential by a gradient leaves the field term alone and moves the mass term, so the action has no local symmetry and the equation inherits a longitudinal part. The article says the obstruction is the presence of one term in the action. What it does not say is what the term costs.

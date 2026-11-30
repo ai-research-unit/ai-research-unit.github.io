@@ -1,6 +1,9 @@
 # __The Vacuum and the Nilpotent Ladder (simplified)__
 
-**Claim.** The stratum $\Sigma_{00}=\{N=0,\ B^{2}=0\}=\{Q_t=0,\ \vec Q^{2}=0\}=\{\tilde Q:\tilde Q^{2}=0\}$ is the one place where both predicates fail at once, and it fails **totally and for a single reason — the element is square zero** — while keeping a thinner but non-empty structure: a flag, a Jordan block, a shear flow and two annihilators; its material share is the single origin, its physical occupant is the null electromagnetic field, and its state content is a two-rung ladder and no third rung.
+----> <a href="../articles_physics/the-vacuum-and-the-nilpotent-ladder.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The stratum $\Sigma_{00}=\{N=0,\ B^{2}=0\}=\{Q_t=0,\ \vec Q^{2}=0\}=\{\tilde Q:\tilde Q^{2}=0\}$ is the one place where both predicates fail at once, and it fails totally and for a single reason — the element is square zero — while keeping a thinner but non-empty structure: a flag, a Jordan block, a shear flow and two annihilators; its material share is the single origin, its physical occupant is the null electromagnetic field, and its state content is a two-rung ladder and no third rung.
 
 ## The Load-Bearing Ideas
 
@@ -12,7 +15,7 @@ $$
 
 proved by splitting $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ into central and vector parts: null plus spectrally degenerate means scalar part zero and isotropic vector part, and that is square zero. It is a cone of real dimension $4$ (complex dimension $2$), smooth off the origin and singular there, with a smooth conic for a projective base — hence $\mathbb{P}^{1}$ — and fibre $\mathbb{C}^{\times}$.
 
-**The origin is the only square-zero element that is not a nilpotent** (the word is reserved for non-zero elements), so the stratum is the nilpotent cone with its apex adjoined, and the apex behaves differently from every other point.
+The origin is the only square-zero element that is not a nilpotent (the word is reserved for non-zero elements), so the stratum is the nilpotent cone with its apex adjoined, and the apex behaves differently from every other point.
 
 ### 2. The element: a pure isotropic vector, and a defect
 
@@ -22,29 +25,29 @@ $$
 \vec\Pi_{\mathrm{nil}}=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_x^{2}+Q_y^{2}+Q_z^{2}=0,\qquad \vec\Pi_{\mathrm{nil}}^{2}=0,
 $$
 
-with spectrum $\{0\}$ and minimal polynomial $X^{2}$: **a minimal polynomial of degree two over a one-point spectrum is the definition of a defect** — one Jordan block of size two, an eigenspace that does not span, no eigenbasis. Its centraliser is the dual numbers,
+with spectrum $\{0\}$ and minimal polynomial $X^{2}$: a minimal polynomial of degree two over a one-point spectrum is the definition of a defect — one Jordan block of size two, an eigenspace that does not span, no eigenbasis. Its centraliser is the dual numbers,
 
 $$
 \mathbb{C}[\vec\Pi_{\mathrm{nil}}]=\{a\,e_t+b\,\vec\Pi_{\mathrm{nil}}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2}),
 $$
 
-so its only idempotents are $0$ and $e_t$ and no non-trivial idempotent commutes with it — **the sharpest contrast with the massless stratum, whose centraliser was $\mathbb{C}\oplus\mathbb{C}$ and carried four idempotents.**
+so its only idempotents are $0$ and $e_t$ and no non-trivial idempotent commutes with it — the sharpest contrast with the massless stratum, whose centraliser was $\mathbb{C}\oplus\mathbb{C}$ and carried four idempotents.
 
 ### 3. Everything fails at once, and what survives
 
-Invertibility, eigenbasis, the Peirce decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail, and they fail for the one reason. **The algebra keeps working; it is the element that has collapsed.** What survives is a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, a Jordan block, a flow and two annihilators.
+Invertibility, eigenbasis, the Peirce decomposition attached to the element, the spectral decomposition, the polar word and the logarithm all fail, and they fail for the one reason. The algebra keeps working; it is the element that has collapsed. What survives is a flag $0\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\tilde Q}\subset\mathbb{B}$, a Jordan block, a flow and two annihilators.
 
 $$
 L_{\tilde Q}^{2}=R_{\tilde Q}^{2}=0,\qquad \operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=2,\qquad \operatorname{im}L_{\tilde Q}=\ker L_{\tilde Q},
 $$
 
-with $L$ and $R$ the left and right multiplications: **the plane that is annihilated is the plane that is reached**, where on the massless stratum image and kernel were two different planes, so here one plane remains and the operator shifts the whole algebra into it. The two annihilators are different planes exchanged by conjugation:
+with $L$ and $R$ the left and right multiplications: the plane that is annihilated is the plane that is reached, where on the massless stratum image and kernel were two different planes, so here one plane remains and the operator shifts the whole algebra into it. The two annihilators are different planes exchanged by conjugation:
 
 $$
 \ker L_{\tilde Q}=\tilde Q\mathbb{B},\qquad \ker R_{\tilde Q}=\mathbb{B}\tilde Q,\qquad \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde Q,\qquad (\ker L_{\tilde Q})^{\natural}=\ker R_{\tilde Q}.
 $$
 
-**The origin** is scalar, central, semisimple, of rank zero, with minimal polynomial $X$, spectrum $\{0\}$ without defect, both multiplications the zero map, and every idempotent commuting with it — the only element of the stratum admitting a spectral decomposition, the one-term $0=0\cdot e_t$. It lies in the closure of every stratum, because every stratum is invariant under $\tilde Q\mapsto\digamma_{\mathrm{scl}}\tilde Q$ for $\digamma_{\mathrm{scl}}\neq0$, so every punctured neighbourhood of the origin meets all four: **the origin is the point at which the four regimes touch.**
+The origin is scalar, central, semisimple, of rank zero, with minimal polynomial $X$, spectrum $\{0\}$ without defect, both multiplications the zero map, and every idempotent commuting with it — the only element of the stratum admitting a spectral decomposition, the one-term $0=0\cdot e_t$. It lies in the closure of every stratum, because every stratum is invariant under $\tilde Q\mapsto\digamma_{\mathrm{scl}}\tilde Q$ for $\digamma_{\mathrm{scl}}\neq0$, so every punctured neighbourhood of the origin meets all four: the origin is the point at which the four regimes touch.
 
 ### 4. The flow is a shear, and no nilpotent is an exponential
 
@@ -52,7 +55,7 @@ $$
 e^{\theta\tilde Q}=e_t+\theta\tilde Q,\qquad N\bigl(e^{\theta\tilde Q}\bigr)=1,\qquad \bigl\langle e^{\theta\tilde Q}\bigr\rangle_{*}=1+\theta^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2},
 $$
 
-the exponential truncating after one term. The matrix is unipotent — every eigenvalue $1$, determinant $1$, not the identity — so **the flow is a shear and not a rotation**, invertible at every parameter, and the Hermitian norm grows without bound polynomially, never exponentially. **No nilpotent is an exponential**: every exponential has norm $e^{2X_t}$ and every element of the stratum has norm zero, so the stratum is disjoint from the image of the exponential and no nilpotent has a logarithm.
+the exponential truncating after one term. The matrix is unipotent — every eigenvalue $1$, determinant $1$, not the identity — so the flow is a shear and not a rotation, invertible at every parameter, and the Hermitian norm grows without bound polynomially, never exponentially. No nilpotent is an exponential: every exponential has norm $e^{2X_t}$ and every element of the stratum has norm zero, so the stratum is disjoint from the image of the exponential and no nilpotent has a logarithm.
 
 ### 5. Products: null always, light-ray almost always
 
@@ -60,7 +63,7 @@ $$
 \vec\Pi_{\mathrm{nil},2}\vec\Pi_{\mathrm{nil}}=-\vec\Pi_{\mathrm{nil},2}\cdot\vec\Pi_{\mathrm{nil}}+\vec\Pi_{\mathrm{nil},2}\times\vec\Pi_{\mathrm{nil}},\qquad \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
 $$
 
-The product is zero exactly when the two isotropic vectors are proportional and otherwise a light-ray element; its scalar part is minus the bilinear pairing and its vector square minus the square of that pairing. **So the product of two nilpotents is null in every case and spectrally degenerate in none but the proportional case** — the stratum is not closed under multiplication.
+The product is zero exactly when the two isotropic vectors are proportional and otherwise a light-ray element; its scalar part is minus the bilinear pairing and its vector square minus the square of that pairing. So the product of two nilpotents is null in every case and spectrally degenerate in none but the proportional case — the stratum is not closed under multiplication.
 
 ### 6. The ladder needs a pair, and it has two rungs and no third
 
@@ -76,7 +79,7 @@ $$
 \tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tfrac12\bigl(e_t+i\vec e_z\bigr),\qquad \tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12\bigl(e_t-i\vec e_z\bigr),
 $$
 
-idempotent, orthogonal, summing to $e_t$, of vector square $-\tfrac14$ — **so the rungs are not in the stratum but in the massless stratum next door: the ladder straddles the two degenerate strata, its operators here and its states there.** Since the algebra is a full matrix algebra on a two-dimensional module, there are exactly two rungs and no third.
+idempotent, orthogonal, summing to $e_t$, of vector square $-\tfrac14$ — so the rungs are not in the stratum but in the massless stratum next door: the ladder straddles the two degenerate strata, its operators here and its states there. Since the algebra is a full matrix algebra on a two-dimensional module, there are exactly two rungs and no third.
 
 ### 7. The null field: the stratum's occupant, and its two numbers
 
@@ -84,7 +87,7 @@ $$
 \tilde F=i\vec E-c\vec B,\qquad \vec B=\mu\vec H,\qquad c=1/\sqrt{\epsilon\mu},\qquad \tilde F^{2}=\bigl(I_1+2icI_2\bigr)e_t,\qquad I_1=\vec E^{2}-c^{2}\vec B^{2},\quad I_2=\vec E\cdot\vec B,
 $$
 
-checked over fifty random real fields to $4.0\times10^{-15}$. **The stratum's condition on a real field is therefore the classical nullness condition**:
+checked over fifty random real fields to $4.0\times10^{-15}$. The stratum's condition on a real field is therefore the classical nullness condition:
 
 $$
 \tilde F^{2}=0\iff\lvert\vec E\rvert=c\lvert\vec B\rvert\ \text{and}\ \vec E\cdot\vec B=0,
@@ -92,13 +95,13 @@ $$
 
 both directions checked, one hundred constructed null pairs — equal magnitudes in units of $c$ and perpendicular halves — giving a vanishing square in all one hundred. The dictionary is a bijection, $\vec E=\operatorname{Im}\tilde F$, $\vec H=-\operatorname{Re}\tilde F/(c\mu)$, so nothing is lost and nothing added, and the inverse is the same two lines. A member: $\tilde F=iV(\vec e_x+i\vec e_y)$ with $V>0$ gives $\vec E=V\vec e_x$, $\vec B=(V/c)\vec e_y$, perpendicular with $c\lvert\vec B\rvert=\lvert\vec E\rvert$, and the square vanishes because $(\vec e_x+i\vec e_y)^{2}=0$.
 
-**The count is the stratum's dimension in field letters**: six real components of $(\vec E,\vec B)$, two real conditions, four left — the amplitude, the direction of propagation (two angles) and one angle placing the pair inside the transverse plane, $1+2+1$. **The complex scale has two exact readings**, $\tilde F=\digamma_{\mathrm{scl}}\tilde F_0$: the modulus is the amplitude, since for a null field $\lVert\tilde F\rVert^{2}=\lvert\vec E\rvert^{2}+c^{2}\lvert\vec B\rvert^{2}=2\lvert\vec E\rvert^{2}$ and $\lvert\digamma_{\mathrm{scl}}\rvert^{2}=\lVert\tilde F\rVert^{2}/(2\epsilon)$, and the argument is the duality angle, turning $\vec E$ into $\vec B$ and back,
+The count is the stratum's dimension in field letters: six real components of $(\vec E,\vec B)$, two real conditions, four left — the amplitude, the direction of propagation (two angles) and one angle placing the pair inside the transverse plane, $1+2+1$. The complex scale has two exact readings, $\tilde F=\digamma_{\mathrm{scl}}\tilde F_0$: the modulus is the amplitude, since for a null field $\lVert\tilde F\rVert^{2}=\lvert\vec E\rvert^{2}+c^{2}\lvert\vec B\rvert^{2}=2\lvert\vec E\rvert^{2}$ and $\lvert\digamma_{\mathrm{scl}}\rvert^{2}=\lVert\tilde F\rVert^{2}/(2\epsilon)$, and the argument is the duality angle, turning $\vec E$ into $\vec B$ and back,
 
 $$
 \vec E'=\vec E\cos\omicron_{\mathrm{ang}}-c\vec B\sin\omicron_{\mathrm{ang}},\qquad \vec B'=\vec B\cos\omicron_{\mathrm{ang}}+\frac{\vec E}{c}\sin\omicron_{\mathrm{ang}},
 $$
 
-checked over fifty random null fields and angles to $4.4\times10^{-16}$, preserving $\lvert\vec E\rvert=c\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$. **The field straddles the two elementary sectors** — the real part $-c\vec B$ anti-Hermitian, the imaginary part $i\vec E$ Hermitian — so it lies in neither $\mathbb{B}_\Phi$ nor $\mathbb{B}_\Psi$, and neither sector contains a non-zero nilpotent because a real vector part has a positive-definite square and an imaginary one a negative-definite square, while the stratum needs an isotropic one.
+checked over fifty random null fields and angles to $4.4\times10^{-16}$, preserving $\lvert\vec E\rvert=c\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$. The field straddles the two elementary sectors — the real part $-c\vec B$ anti-Hermitian, the imaginary part $i\vec E$ Hermitian — so it lies in neither $\mathbb{B}_\Phi$ nor $\mathbb{B}_\Psi$, and neither sector contains a non-zero nilpotent because a real vector part has a positive-definite square and an imaginary one a negative-definite square, while the stratum needs an isotropic one.
 
 ### 8. Where each reading lives, and the spin
 
@@ -108,14 +111,14 @@ checked over fifty random null fields and angles to $4.4\times10^{-16}$, preserv
 | the ladder | the two minimal left ideals | two complex lines, real dimension $2$ each |
 | the null field | neither elementary sector | the whole stratum, real dimension $4$ |
 
-**The material share is a single point**: for $\tilde Q=iq'_te_t+\vec r$ real, $B^{2}=\lvert\vec r\rvert^{2}$ and $N=-q_t'^{2}+\lvert\vec r\rvert^{2}$, so both conditions force $\vec r=0$ and $q_t'=0$; a definite form has no non-zero isotropic vector, one hundred random material elements gave none in the stratum, and the only material elements with $B^{2}=0$ are on the scalar line, where the norm vanishes only at the origin. Hence $\Sigma_{00}\cap\mathbb{B}_\Phi=\{0\}$, and the same for the centre and the informational sector. Only the minimal left ideals reach it, on one line each: $\Sigma_{00}\cap S_{\pm}=\mathbb{C}(\vec e_x\mp i\vec e_y)$, real dimension $2$. **The field is the only one of the three readings that fills the stratum**, and that is structural: it is the only object that is neither Hermitian nor anti-Hermitian, so its vector part is free to be isotropic. The word *vacuum* names exactly the zero four-momentum, the single point at which the material chart touches the stratum.
+The material share is a single point: for $\tilde Q=iq'_te_t+\vec r$ real, $B^{2}=\lvert\vec r\rvert^{2}$ and $N=-q_t'^{2}+\lvert\vec r\rvert^{2}$, so both conditions force $\vec r=0$ and $q_t'=0$; a definite form has no non-zero isotropic vector, one hundred random material elements gave none in the stratum, and the only material elements with $B^{2}=0$ are on the scalar line, where the norm vanishes only at the origin. Hence $\Sigma_{00}\cap\mathbb{B}_\Phi=\{0\}$, and the same for the centre and the informational sector. Only the minimal left ideals reach it, on one line each: $\Sigma_{00}\cap S_{\pm}=\mathbb{C}(\vec e_x\mp i\vec e_y)$, real dimension $2$. The field is the only one of the three readings that fills the stratum, and that is structural: it is the only object that is neither Hermitian nor anti-Hermitian, so its vector part is free to be isotropic. The word *vacuum* names exactly the zero four-momentum, the single point at which the material chart touches the stratum.
 
-**An element has no spin; a carrier does.** Under the adjoint action $\mathbb{B}=Z\oplus V$ with $Z=\mathbb{C}e_t$ of spin $0$ and $V=\operatorname{span}_{\mathbb{C}}\{\vec e_x,\vec e_y,\vec e_z\}$ of spin $1$, and $Q_t=0$ puts the whole stratum in $V$: **the stratum is a spin-one object and its defining condition removes the singlet.** Under left multiplication the algebra is two spin-half amplitudes of weights $\pm\tfrac12$, each twice, and a nilpotent is a weight vector only in the special case $i\vec e_z\tilde Q=\tilde Q$, that is $\tilde Q=\vec a+i\vec e_z\vec a$ with $\vec a\perp\vec e_z$, a two-real-parameter family; a general nilpotent is a sum of both weights. The rotation group acts transitively on the non-zero nilpotents, so **the invariant data are nullity and the free scale, and the stratum fixes the carrier's spin and never a value inside it**: a null field is spin one, its two circular polarisations are both null, and the stratum is blind to the dual.
+An element has no spin; a carrier does. Under the adjoint action $\mathbb{B}=Z\oplus V$ with $Z=\mathbb{C}e_t$ of spin $0$ and $V=\operatorname{span}_{\mathbb{C}}\{\vec e_x,\vec e_y,\vec e_z\}$ of spin $1$, and $Q_t=0$ puts the whole stratum in $V$: the stratum is a spin-one object and its defining condition removes the singlet. Under left multiplication the algebra is two spin-half amplitudes of weights $\pm\tfrac12$, each twice, and a nilpotent is a weight vector only in the special case $i\vec e_z\tilde Q=\tilde Q$, that is $\tilde Q=\vec a+i\vec e_z\vec a$ with $\vec a\perp\vec e_z$, a two-real-parameter family; a general nilpotent is a sum of both weights. The rotation group acts transitively on the non-zero nilpotents, so the invariant data are nullity and the free scale, and the stratum fixes the carrier's spin and never a value inside it: a null field is spin one, its two circular polarisations are both null, and the stratum is blind to the dual.
 
 ## What the Article Does Not Claim
 
-- No dynamics: a field equation, a propagation law, a Lagrangian and a variational principle are extra structure, and **a null field satisfying the stratum's condition and no field equation is a legitimate point of the stratum**.
-- No statistics: the two-rung ladder is the algebraic form of a mode with two values, and the reading of it as a fermionic mode is a reading; there is no many-particle space, no sign under interchange, no anticommutation among field operators — **"exclusion" names the square zero and is not a theorem about particles**.
+- No dynamics: a field equation, a propagation law, a Lagrangian and a variational principle are extra structure, and a null field satisfying the stratum's condition and no field equation is a legitimate point of the stratum.
+- No statistics: the two-rung ladder is the algebraic form of a mode with two values, and the reading of it as a fermionic mode is a reading; there is no many-particle space, no sign under interchange, no anticommutation among field operators — "exclusion" names the square zero and is not a theorem about particles.
 - No arrow: image-equals-kernel is a statement about one linear map, not a decay, a dissipation or a direction of time; the shear is reversible at every parameter, since $e_t-\theta\tilde Q$ inverts $e_t+\theta\tilde Q$ exactly.
 - No radiation: the condition is algebraic and pointwise; null everywhere, null at one point and null along a congruence are three different conditions and only the first is a statement about a wave.
 - No topology beyond the base: a sphere for a base, a contractible fibre, no winding number, no instanton charge; the single orbit is transitivity and not a classification.

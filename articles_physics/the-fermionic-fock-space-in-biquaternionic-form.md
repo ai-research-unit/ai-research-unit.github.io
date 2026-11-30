@@ -1,5 +1,8 @@
 # __The Fermionic Fock Space in Biquaternionic Form__
 
+----> <a href="../articles_physics_simplified/the-fermionic-fock-space-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The companion article *Fock Space and Creation/Annihilation Operators in Biquaternionic Form* constructs the Fock space of the finite biquaternion algebra, exhibits the one fermionic mode inside $\mathbb{B}$, and shows that its ladder operators are the spin ladder operators. The companion article *The Spin–Statistics Theorem in Biquaternionic Form* fixes which bracket goes with which spin and shows that the spin-$\tfrac12$ field is quantized with anticommutators. Neither article constructs the Fock space of the *field*, and neither asks what the biquaternion structure says about the shape of that space. That is this article's subject.

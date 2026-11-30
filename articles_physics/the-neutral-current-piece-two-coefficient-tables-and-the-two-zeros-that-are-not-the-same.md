@@ -1,5 +1,8 @@
 # __The Neutral-Current Piece: Two Coefficient Tables and the Two Zeros That Are Not the Same__
 
+----> <a href="../articles_physics_simplified/the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The claim.** The list has one neutral-current row,

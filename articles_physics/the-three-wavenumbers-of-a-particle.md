@@ -1,5 +1,8 @@
 # __The Three Wavenumbers of a Particle__
 
+----> <a href="../articles_physics_simplified/the-three-wavenumbers-of-a-particle_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article has one object and one operation. The object is the four-momentum of a particle of mass $m$,

@@ -1,5 +1,8 @@
 # __The Spin-Zero Fluid's Thermodynamics: A Pressure That Is Not a Function of the Density and the Trace One Field Fills__
 
+----> <a href="../articles_physics_simplified/the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** [The spin-zero fluid](the-spin-zero-fluid.html) has an anisotropic quantum stress. **What does that do to the equation of state, why is $p$ not a function of $\varepsilon$ here when it is one one rung up, and which of the closure's tests is therefore the one that fails?**

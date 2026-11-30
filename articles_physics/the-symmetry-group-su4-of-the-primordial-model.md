@@ -1,5 +1,8 @@
 # __The Symmetry Group SU(4) of the Primordial Model__
 
+----> <a href="../articles_physics_simplified/the-symmetry-group-su4-of-the-primordial-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The category *Biquaternion Universe Primordial Model* is the top rung of the series: one compact group, fifteen generators, one coupling, and the quartet of four lines above the restructuring scale $M_{\mathrm{VR}}$. The question this article answers is the one the block raises in its first sentence: **which group does the category carry?**

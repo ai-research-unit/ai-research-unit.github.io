@@ -1,5 +1,8 @@
 # __An Introduction to Flavour: Mass, Lifetime, Decay Pattern, the Three Handles__
 
+----> <a href="../articles_physics_simplified/an-introduction-to-flavour_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 *Ledger note.* Every mass and every lifetime in this article is measured data, transcribed from the Particle Data Group and marked as data where it is used. A mass is used here as an input and never as a prediction. The one exception is the arithmetic of *Lifetime: the One Relation Phase Space Computes*, which is ordinary phase space.
 
 ## Introduction

@@ -1,5 +1,8 @@
 # __The Scalar Content: One Matrix, Sixteen Components, Six Eaten and Ten Survivors__
 
+----> <a href="../articles_physics_simplified/the-scalar-content-one-matrix-and-ten-survivors_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** What carries the vacuum at $M_{\mathrm{VR}}$, how many real components does it have, how many are eaten, and how many survive?

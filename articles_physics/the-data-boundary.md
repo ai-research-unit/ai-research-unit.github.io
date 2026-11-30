@@ -1,5 +1,8 @@
 # __The Data Boundary: Two Claims, Sixteen Measured Strengths, and a Deletion Test__
 
+----> <a href="../articles_physics_simplified/the-data-boundary_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The rule.** The corpus keeps one coupling statement, and it is in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). The rule that follows is easy to state and hard to apply: no article outside that one may carry a value, a boundary condition, a running, a matching, or a ratio called exact.

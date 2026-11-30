@@ -1,5 +1,8 @@
 # __The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase__
 
+----> <a href="../articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 A massless element of the framework is an element of zero biquaternion norm, and its **direction** is the only datum its norm does not remove. The set of those directions is an object with a name and a long history in the relativity of the null cone: the **celestial sphere**. This article gathers the sphere, describes the two chiralities it carries, and records the interpretation that a massless element is a **point of the celestial sphere together with a phase**. It is deliberately short, because most of the machinery it uses is owned elsewhere: the Hopf bundle and its winding numbers belong to *The Hopf Fibration and the Biquaternion Bundle*, the metric geometry of the sphere to *The Fubini–Study Geometry and the Biquaternion Norm*, the little group and the helicity weights to *Helicity in Biquaternionic Form*, and the photon's nullity to *The Null Four-Momentum: The Cone Derives $c$, the Mass Term Is Added*. What this article owns is the **sphere of directions of the null cone** — its definition inside the algebra, its two chiralities, and the sentence that says what a massless element physically is.

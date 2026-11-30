@@ -1,5 +1,8 @@
 # __The Rest Frame and the Exceptional Point__
 
+----> <a href="../articles_physics_simplified/the-rest-frame-and-the-exceptional-point_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This entry reads the third of the five parts of the tenth section: the stratum on which the norm survives and the spectral splitting does not.

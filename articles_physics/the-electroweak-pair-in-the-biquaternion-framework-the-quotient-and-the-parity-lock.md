@@ -1,5 +1,8 @@
 # __The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock__
 
+----> <a href="../articles_physics_simplified/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The framework's compact symmetry group is $\mathrm{U}(2)$, and the electroweak group of the Standard Model is $SU(2)_L\times \mathrm{U}(1)_Y$. The two have the same Lie algebra and the same dimension count, and they are different groups: the framework's is a $\mathbb{Z}_2$ quotient, and the model's is a product. This article states that difference, computes what it forbids, and checks the observed hypercharge table against it.

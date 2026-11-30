@@ -1,5 +1,8 @@
 # __The Schrödinger Fluid__
 
+----> <a href="../articles_physics_simplified/the-schrodinger-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The Schrödinger equation's fluid is the one member of the block on which the fluid reading closes with no qualification at all. [The Spin-Zero Fluid](the-spin-zero-fluid.html) meets the reverse map's criterion with two qualifications, and both are consequences of its equation being second order in time: its four-velocity is invertible only where the quantum potential vanishes, and its acceleration law carries the factor $\gamma^{-1}$. In the first-order case the two qualifications are not repaired, they are absent. The velocity is a velocity, the force is a gradient, and nothing has to be added to say so.

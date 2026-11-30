@@ -1,5 +1,8 @@
 # __The First-Order Root of the Biquaternion Klein–Gordon Operator__
 
+----> <a href="../articles_physics_simplified/the-first-order-root-of-the-biquaternion-klein-gordon-operator_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The biquaternion Klein–Gordon operator has a first-order root, and it is not a single operator. The root is the gradient, and it factorises the operator only together with its conjugate. The square of the gradient is not scalar: the two orders of a mixed derivative add, because $e_t$ commutes with the three spatial units. A single first-order operator therefore has no scalar square in the algebra, and no single field carries a mass that way. The free equation stays first order in one field, and the mass is carried by the chiral pair.

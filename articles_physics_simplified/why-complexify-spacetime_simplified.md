@@ -1,5 +1,8 @@
 # __Why Complexify Spacetime? (simplified)__
 
+----> <a href="../articles_physics/why-complexify-spacetime.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
 **Claim.** The fundamental arena is not real Minkowski space $\mathbb{R}^{3,1}$ but a complexified space whose coordinates are biquaternions; the real slice is a projection, and the complex structure — the imaginary time coordinate $i r'_t$ — is what is being projected, so the Lorentzian sign pattern is an output of the complex structure rather than an axiom.
 
 The article's motivations are structural hints, not proofs: reasons to suspect that the real slice is a projection of something larger, and that the complex structure is doing work the real formalism hides.

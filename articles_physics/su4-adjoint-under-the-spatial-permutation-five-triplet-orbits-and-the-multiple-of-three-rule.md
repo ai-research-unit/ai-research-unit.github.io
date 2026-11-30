@@ -1,5 +1,8 @@
 # __$\mathrm{SU}(4)$ Adjoint Under the Spatial Permutation: Five Triplet Orbits and the Multiple-of-Three Rule for Boson Decompositions__
 
+----> <a href="../articles_physics_simplified/su4-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 **The question.** Which decompositions of the fifteen bosons are structural, and which are bookkeeping? The answer is settled by one test, and the test is not a matter of taste.

@@ -1,5 +1,8 @@
 # __Fundamental and Derived Elements in the Biquaternion Framework__
 
+----> <a href="../articles_physics_simplified/fundamental-and-derived-elements-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The framework presents a large collection of objects: the algebra $\mathbb{B}$, the scalar imaginary $i$, the quaternion units, the four conjugations, the four fixed-point subspaces, the two-sector split $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$, the biquaternion norm, the reduction functional, the roots of $-1$, the idempotents, the polar decompositions. The companion articles use them all. This article asks a different question about them: **which of these objects must be posited, and which follow from the others?**

@@ -1,5 +1,8 @@
 # __Meson Mixing, Rare Decays and the Unitarity Triangle as a Closure Test__
 
+----> <a href="../articles_physics_simplified/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The standing of this article. Standard physics, transcribed. But this is the article where the corpus stops reporting inputs and exhibits a consistency check, and that is a different kind of claim from everything in the four articles before it. Lattice QCD reproduces one number; the triangle reproduces a *shape* from three independent measurements that were each made for a different reason.

@@ -1,5 +1,8 @@
 # __The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group__
 
+----> <a href="../articles_physics_simplified/the-2x2-matrix-model_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 The $2\times2$ matrix model is the working instrument of this block. Every numerical claim in it is checked there, every determinant is read there, and the two walls of the algebra are easiest to see there. But the instrument has a fixed field of view, and the first task of this article is to draw its boundary before any physics is read through it.

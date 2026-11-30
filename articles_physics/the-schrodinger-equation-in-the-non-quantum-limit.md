@@ -1,5 +1,8 @@
 # __The Schrödinger Equation in the Non-Quantum Limit__
 
+----> <a href="../articles_physics_simplified/the-schrodinger-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 Take the complete polar decomposition of the parent, count one spatial derivative of the phase as order one and one spatial derivative of the scale as order $\epsilon$, and the exact pair the parent prints separates into three orders: the Hamilton–Jacobi equation, the transport equation, and the quantum potential.
