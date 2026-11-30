@@ -13,13 +13,13 @@ $$
 \boxed{\;9=\underbrace{1}_{\text{QCD}}+\underbrace{1}_{\text{QED}}+\underbrace{2}_{\text{CC}}+\underbrace{1}_{\text{NC}}+\underbrace{4}_{|DH|^2},\qquad 47=38+9\;}
 $$
 
-**Why the five and not four.** The scalar's derivative block is the fifth, and it is the one a reader is most likely to forget: $|D_\mu H|^2$ produces the two $hVV$ rows and the two $hhVV$ rows, and those four rows are interactions in exactly the sense the other five are. A count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
+Why the five and not four. The scalar's derivative block is the fifth, and it is the one a reader is most likely to forget: $|D_\mu H|^2$ produces the two $hVV$ rows and the two $hhVV$ rows, and those four rows are interactions in exactly the sense the other five are. A count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
 
 **The standing.** The replacement is standard. The corpus's own version is the line $\partial\to\partial+igA$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). What this article adds is the enumeration of what the replacement produces, and the statement of what it does not.
 
 ## One Derivative, One Connection per Factor
 
-**The replacement, before and after the rotation.**
+The replacement, before and after the rotation.
 
 $$
 \partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ig\sum_{a}W_{a,\mu}T_{a}-ig_{\mathrm Y}B_\mu Y ,
@@ -31,13 +31,13 @@ $$
 D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ieQA_\mu-i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu-i\frac{g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr).
 $$
 
-**Each term in the derivative is one block.** Colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current. The scalar carries the same derivative and its block is the fifth.
+Each term in the derivative is one block. Colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current. The scalar carries the same derivative and its block is the fifth.
 
-**The two couplings that are one.** $e=g\sin\theta_W$ and $g_{\mathrm Y}=g\cos\theta_W$ are not extra entries: they are the two unbroken couplings written in the rotated basis, and the replacement is the same replacement. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) states the map.
+The two couplings that are one. $e=g\sin\theta_W$ and $g_{\mathrm Y}=g\cos\theta_W$ are not extra entries: they are the two unbroken couplings written in the rotated basis, and the replacement is the same replacement. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) states the map.
 
 ## The Five Blocks
 
-**Block by block, with the rows it produces.**
+Block by block, with the rows it produces.
 
 | Block | Acted on | Rows | Coefficient |
 |---|---|---|---|
@@ -47,15 +47,15 @@ $$
 | neutral current | every fermion | $1$ | $g/\cos\theta_W$ |
 | scalar derivative | $H$ | $4$ | $g$, $g_{\mathrm Y}$, $v$ |
 
-**Why the charged current is two rows and the others one.** The quark term carries the mixing matrix and the lepton term does not, so the two terms have different coefficients and are two pieces. The other three blocks each have one coefficient for all species, so each is one row with a sum inside it.
+Why the charged current is two rows and the others one. The quark term carries the mixing matrix and the lepton term does not, so the two terms have different coefficients and are two pieces. The other three blocks each have one coefficient for all species, so each is one row with a sum inside it.
 
-**Why the scalar block is four rows.** The square $(v+h)^2$ has three levels and two vectors: the linear level gives $hWW$ and $hZZ$, the quadratic gives $hhWW$ and $hhZZ$, and the constant level gives the two Proca masses, which are the rows outside the forty-seven.
+Why the scalar block is four rows. The square $(v+h)^2$ has three levels and two vectors: the linear level gives $hWW$ and $hZZ$, the quadratic gives $hhWW$ and $hhZZ$, and the constant level gives the two Proca masses, which are the rows outside the forty-seven.
 
-**The nine rows and their pieces.** QCD, QED, the two charged currents, the neutral current, $hWW$, $hZZ$, $hhWW$ and $hhZZ$. Those are the nine, and they are exactly the rows whose coefficient carries a coupling rather than a mass.
+The nine rows and their pieces. QCD, QED, the two charged currents, the neutral current, $hWW$, $hZZ$, $hhWW$ and $hhZZ$. Those are the nine, and they are exactly the rows whose coefficient carries a coupling rather than a mass.
 
 ## What the Replacement Does Not Produce
 
-**The absences are as informative as the presences.** Each is a statement about a quantum number of the broken content.
+The absences are as informative as the presences. Each is a statement about a quantum number of the broken content.
 
 | Absent | Why |
 |---|---|
@@ -66,19 +66,19 @@ $$
 | a flavour-changing neutral current | $T_3$ and $Q$ are diagonal in the mass basis |
 | an $hAA$ or $hZ\gamma$ row | the photon is the combination that annihilates the vacuum |
 
-**The first three are one statement.** A gauge field couples only to the quantum number it gauges, and a field that carries none of it does not couple. The gluon gauges colour, so it couples to colour and to nothing else; the photon gauges charge, so it couples to charge and to nothing else.
+The first three are one statement. A gauge field couples only to the quantum number it gauges, and a field that carries none of it does not couple. The gluon gauges colour, so it couples to colour and to nothing else; the photon gauges charge, so it couples to charge and to nothing else.
 
-**The fourth is a statement about the content.** The charged current is purely left-handed because the only right-handed fields in the content are colour triplets and charged-lepton singlets, and neither carries the weak isospin that the ladder needs. [The Charged-Current Piece](the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex.html) states the consequence for the vertex.
+The fourth is a statement about the content. The charged current is purely left-handed because the only right-handed fields in the content are colour triplets and charged-lepton singlets, and neither carries the weak isospin that the ladder needs. [The Charged-Current Piece](the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex.html) states the consequence for the vertex.
 
-**The fifth is a statement about the basis.** The replacement is written in the mass basis, where the neutral generators are diagonal. In a general flavour basis there would be off-diagonal entries, and the rotation that diagonalises the masses is the same rotation that removes them; this is why the neutral current is diagonal and the charged current is not.
+The fifth is a statement about the basis. The replacement is written in the mass basis, where the neutral generators are diagonal. In a general flavour basis there would be off-diagonal entries, and the rotation that diagonalises the masses is the same rotation that removes them; this is why the neutral current is diagonal and the charged current is not.
 
 ## Why Nothing Else
 
-**Every other row of the forty-seven comes from a different ancestor.** The four field strengths give the four kinetic rows; the fermion kinetic term gives twelve; the potential gives the scalar mass and the two self-pieces; the Yukawa term gives nine masses and nine $h\bar ff$. None of them involves the replacement.
+Every other row of the forty-seven comes from a different ancestor. The four field strengths give the four kinetic rows; the fermion kinetic term gives twelve; the potential gives the scalar mass and the two self-pieces; the Yukawa term gives nine masses and nine $h\bar ff$. None of them involves the replacement.
 
-**The count in one line.** $47=38+9$, where the thirty-eight are $4+12+1+1+1+1+9+9$: four curvatures, twelve fermion kinetics, the $h$ kinetic, the $h$ mass, the two self-pieces, nine masses and nine $h\bar ff$.
+The count in one line. $47=38+9$, where the thirty-eight are $4+12+1+1+1+1+9+9$: four curvatures, twelve fermion kinetics, the $h$ kinetic, the $h$ mass, the two self-pieces, nine masses and nine $h\bar ff$.
 
-**A reader who wants a sixth block will find it in a different derivative.** A second scalar doublet would give a charged-current block on the scalars; a right-handed neutrino would give a neutral-current block on it; a colour-octet fermion would give a different QCD representation. The five blocks are five because the content has five kinds of charge carrier.
+A reader who wants a sixth block will find it in a different derivative. A second scalar doublet would give a charged-current block on the scalars; a right-handed neutrino would give a neutral-current block on it; a colour-octet fermion would give a different QCD representation. The five blocks are five because the content has five kinds of charge carrier.
 
 ## Checks
 

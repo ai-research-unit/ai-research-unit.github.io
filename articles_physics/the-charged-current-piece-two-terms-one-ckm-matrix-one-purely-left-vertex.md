@@ -19,7 +19,7 @@ $$
 \boxed{\;\text{two rows},\qquad \text{one coupling }\frac{g}{\sqrt2},\qquad \text{one mixing matrix in the quark row alone}\;}
 $$
 
-**Why two and not one.** A single piece would need one coefficient for both currents and one mixing matrix for both, and neither is available. The quark current is a colour triplet and the lepton current is a colour singlet; they couple to the same vector but they are different operators, and the sum of two operators with one coefficient is two rows.
+Why two and not one. A single piece would need one coefficient for both currents and one mixing matrix for both, and neither is available. The quark current is a colour triplet and the lepton current is a colour singlet; they couple to the same vector but they are different operators, and the sum of two operators with one coefficient is two rows.
 
 **The standing.** Both pieces are standard, the corpus's own form is $\rho W_{+,\tilde\mu}d\tilde q$ and its conjugate in The Weak Interaction in Biquaternionic Form, and the mixing matrix is [The CKM Matrix and CP Violation](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). What this article explains is why the matrix appears in one row and not in the other.
 
@@ -33,27 +33,27 @@ $$
 -\frac{g}{\sqrt2}\bar\nu_{L}\gamma_\mu e_{L}W_{+,\mu}+\mathrm{h.c.}
 $$
 
-**The coupling, and where each factor comes from.** The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
+The coupling, and where each factor comes from. The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per chirality is therefore $g/(2\sqrt2)$, and since $\bar u_L\gamma_{\mu} d_L=\tfrac12\bar u\gamma_{\mu}(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
 
 **The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar{\tilde\Xi}_L\gamma_{\mu}\tilde\Xi_L$ and that its conjugate is $\bar{\tilde\Xi}_R\gamma_{\mu}\tilde\Xi_R$. A vector current would be the sum of the two; the weak current is one of them.
 
-**The conjugate is inside the piece.** The $+\mathrm{h.c.}$ doubles the field content and not the piece count. Writing the two terms separately would give four rows, and the census of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts a term with its conjugate as one.
+The conjugate is inside the piece. The $+\mathrm{h.c.}$ doubles the field content and not the piece count. Writing the two terms separately would give four rows, and the census of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts a term with its conjugate as one.
 
 ## Why the Mixing Matrix Appears in One Piece Only
 
-**The quark sector has two rotations that do not cancel.** The mass-basis fields are obtained by rotating the up-type and down-type fields separately, and the $W$ couples an up-type field to a down-type one. The product of the two rotations is not the identity, and what survives is $V_{\mathrm{CKM}}$.
+The quark sector has two rotations that do not cancel. The mass-basis fields are obtained by rotating the up-type and down-type fields separately, and the $W$ couples an up-type field to a down-type one. The product of the two rotations is not the identity, and what survives is $V_{\mathrm{CKM}}$.
 
-**The lepton sector has one rotation that is unphysical.** The neutrino is massless in this content, so its mass-basis field is defined only up to a rotation, and that rotation can be used to undo the charged lepton's. The leptonic mixing matrix is therefore absent, and the lepton piece is diagonal in the mass basis.
+The lepton sector has one rotation that is unphysical. The neutrino is massless in this content, so its mass-basis field is defined only up to a rotation, and that rotation can be used to undo the charged lepton's. The leptonic mixing matrix is therefore absent, and the lepton piece is diagonal in the mass basis.
 
 **What the difference costs.** The quark piece carries four parameters — three angles and one phase — and the lepton piece carries none. A reader who expects a symmetric treatment will look for a PMNS matrix in the second piece and will not find one; its absence is a consequence of the masslessness of the neutrinos and not an omission.
 
-**Where the matrix would go.** If the three neutrinos had Dirac masses, a leptonic matrix would appear in the second piece exactly as the quark matrix appears in the first, with four parameters for three generations. [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) prices that extension.
+Where the matrix would go. If the three neutrinos had Dirac masses, a leptonic matrix would appear in the second piece exactly as the quark matrix appears in the first, with four parameters for three generations. [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) prices that extension.
 
 ## The Interaction Count
 
-**This piece is one of the five.** The fermion kinetic ancestor produces five interaction rows, and this article's two are two of them. The other three are the gluon, the photon and the $Z$ ones, and the split of the charged current into two is the reason the number is five and not four.
+This piece is one of the five. The fermion kinetic ancestor produces five interaction rows, and this article's two are two of them. The other three are the gluon, the photon and the $Z$ ones, and the split of the charged current into two is the reason the number is five and not four.
 
-**Why the split is by colour and not by generation.** The colour is a property of the operator; the generation is an index on it. The quark piece carries both colour and generation indices, summed over both, and the second sum is contracted with $V_{\mathrm{CKM}}$, which is why one row carries nine numbers.
+Why the split is by colour and not by generation. The colour is a property of the operator; the generation is an index on it. The quark piece carries both colour and generation indices, summed over both, and the second sum is contracted with $V_{\mathrm{CKM}}$, which is why one row carries nine numbers.
 
 ## Checks
 

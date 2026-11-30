@@ -25,7 +25,7 @@ Charge and Three-Particle Couplings*.
 
 The principle is a single sentence and it covers both disciplines.
 
-> **Every discreteness in the corpus comes from a compactness.**
+> Every discreteness in the corpus comes from a compactness.
 
 A discrete abelian group is the character group of a compact abelian group, and conversely. The corpus's
 discrete data all sit on compact groups, and the discrete datum is the labelling of a representation of that
@@ -58,8 +58,8 @@ central rotation. The thermal theory is usually reached by the Wick rotation $r'
 that same direction as real; the direction itself is the material sector's, and the temperature
 compactifies it rather than rotating it. So the circle whose dual is the Matsubara lattice is the
 central phase compactified, and the discrete thermal spectrum and the discrete charge label are two
-dual readings of one compact phase. That is the unification the article's title names: **the lattice and the
-circle are dual interpretations of the compact central phase, one in the temperature and one in the charge.**
+dual readings of one compact phase. That is the unification the article's title names: the lattice and the
+circle are dual interpretations of the compact central phase, one in the temperature and one in the charge.
 
 **Two objects.** The comparison also shows where the disciplines differ, and the difference is exact. The
 algebraic lattice is a lattice of **invertible elements** inside the **real compact group** $Sp(1)$: it is
@@ -98,15 +98,15 @@ the algebra's is open.
 
 ## Physical Readings
 
-- **Discreteness is a consequence of compactness, never a postulate.** The interpretation is that every discrete
+- Discreteness is a consequence of compactness, never a postulate. The interpretation is that every discrete
   label of the framework — charge, angular momentum, Matsubara frequency, unit lattice — is discrete because
   some group in its construction is compact, so the framework never has to impose a discretisation. Owner:
   the four articles of the table.
-- **The thermal circle is the central phase.** The interpretation is that the imaginary time of the Wick rotation and
+- The thermal circle is the central phase. The interpretation is that the imaginary time of the Wick rotation and
   the central phase of the algebra are one compact direction, so the Matsubara formalism is the central
   rotation at finite temperature. Owner: *The Matsubara Thermal Formalism in Biquaternionic Form* and *The Central
   Rotation*.
-- **A finite lattice and an infinite lattice, one principle.** The interpretation is that the finite groups of invertibles and
+- A finite lattice and an infinite lattice, one principle. The interpretation is that the finite groups of invertibles and
   the infinite Matsubara lattice are the two dual faces of the compactness principle, one a subgroup and one
   a character group, so the corpus's two disciplines of discreteness are one principle with two duals.
   Boundary: a statement of the principle, and the thermal interpretation of the orders is left open.

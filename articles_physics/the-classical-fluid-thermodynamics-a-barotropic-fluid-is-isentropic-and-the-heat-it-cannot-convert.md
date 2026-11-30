@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The classical fluid band](the-equation-of-state-and-the-barotropic-condition.html) writes an equation of state as a stipulation and a dissipation as a Rayleigh function. **Is the thermodynamic closure an extra equation or one of these, and what does the band compute and fail to convert?**
+**The question.** [The classical fluid band](the-equation-of-state-and-the-barotropic-condition.html) writes an equation of state as a stipulation and a dissipation as a Rayleigh function. Is the thermodynamic closure an extra equation or one of these, and what does the band compute and fail to convert?
 
 **The answer.**
 
@@ -13,53 +13,53 @@ $$
 \boxed{\;p=p(\rho)\ \Longrightarrow\ T\,\mathrm{d}\sigma=\mathrm{d}\varepsilon-\mu\,\mathrm{d}n=(\ \cdots)\mathrm{d}\rho\ \Longrightarrow\ \sigma=\sigma(\rho);\qquad T\dot\sigma=\digamma_{\mathrm{dis}},\ \ \digamma_{\mathrm{dis}}\ \text{known},\ T\ \text{not}.\;}
 $$
 
-**Two statements, and the second is the band's limit.** **Barotropy implies isentropy**: if the pressure is a function of the density alone, the Gibbs relation makes the entropy a function of the density alone, and continuity then conserves it along every flow. **The dissipation is computable and the entropy production is not**, because the conversion factor is a temperature the band does not have.
+Two statements, and the second is the band's limit. **Barotropy implies isentropy**: if the pressure is a function of the density alone, the Gibbs relation makes the entropy a function of the density alone, and continuity then conserves it along every flow. The dissipation is computable and the entropy production is not, because the conversion factor is a temperature the band does not have.
 
-**The article's thesis.** This is the one band where the closure is **already in the fluid**, and the master section says so: for an ordinary fluid the thermodynamic closure *is* the equation of state, and the band writes it. **What the band lacks is a state**, and its absence has a precise cost: it can say how much mechanical energy is lost and not how much entropy is gained.
+**The article's thesis.** This is the one band where the closure is **already in the fluid**, and the master section says so: for an ordinary fluid the thermodynamic closure *is* the equation of state, and the band writes it. What the band lacks is a state, and its absence has a precise cost: it can say how much mechanical energy is lost and not how much entropy is gained.
 
-**The scope.** The non-relativistic, non-quantum fluid: Euler, continuity, vorticity, a barotropic equation of state, a viscous stress. **No $h$, no $c$, no density operator.**
+**The scope.** The non-relativistic, non-quantum fluid: Euler, continuity, vorticity, a barotropic equation of state, a viscous stress. No $h$, no $c$, no density operator.
 
 **Position.** The band's thermal slot, and the one place in the block where the closure is an identification rather than an absence.
 
-**The received letters, recorded once.** The literature writes the Rayleigh dissipation function Φ with a dis subscript; this article writes $\digamma_{\mathrm{dis}}$.
+The received letters, recorded once. The literature writes the Rayleigh dissipation function Φ with a dis subscript; this article writes $\digamma_{\mathrm{dis}}$.
 
 ## Barotropy Implies Isentropy
 
-**The argument is three lines and it is the article's core.**
+The argument is three lines and it is the article's core.
 
 $$
 \mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n,\qquad p=p(\rho),\qquad \varepsilon=\varepsilon(\rho),\qquad n=n(\rho)
 $$
 
-**so every differential in the Gibbs relation is a multiple of $\mathrm{d}\rho$**, and therefore
+so every differential in the Gibbs relation is a multiple of $\mathrm{d}\rho$, and therefore
 
 $$
 \mathrm{d}\sigma=\frac{1}{T}\Bigl(\frac{\mathrm{d}\varepsilon}{\mathrm{d}\rho}-\mu\frac{\mathrm{d}n}{\mathrm{d}\rho}\Bigr)\mathrm{d}\rho\equiv \sigma'(\rho)\,\mathrm{d}\rho .
 $$
 
-**Two consequences follow and both are exact for the band.** **First**, the state space is one-dimensional: density determines pressure, energy and entropy. **Second**, the continuity equation $\partial_{t}\rho+\nabla\!\cdot\!(\rho\vec u)=0$ makes $\sigma$ conserved along every streamline, **so the flow is isentropic without any assumption of adiabaticity.**
+Two consequences follow and both are exact for the band. **First**, the state space is one-dimensional: density determines pressure, energy and entropy. **Second**, the continuity equation $\partial_{t}\rho+\nabla\!\cdot\!(\rho\vec u)=0$ makes $\sigma$ conserved along every streamline, so the flow is isentropic without any assumption of adiabaticity.
 
-**The converse is the useful half.** A non-barotropic equation of state — one with an independent thermal variable — is exactly what makes a flow non-isentropic, **and the band's exclusion of such an equation is its exclusion of a temperature.**
+The converse is the useful half. A non-barotropic equation of state — one with an independent thermal variable — is exactly what makes a flow non-isentropic, and the band's exclusion of such an equation is its exclusion of a temperature.
 
-**The incompressible limit is the degenerate case.** $\rho$ constant makes $\sigma$ constant globally and the equation of state vacuous: **an incompressible fluid has no thermodynamics at all**, only a pressure determined by the constraint.
+The incompressible limit is the degenerate case. $\rho$ constant makes $\sigma$ constant globally and the equation of state vacuous: an incompressible fluid has no thermodynamics at all, only a pressure determined by the constraint.
 
 ## The Dissipation That Cannot Be Converted
 
-**The Rayleigh function is computable and the entropy production is not.**
+The Rayleigh function is computable and the entropy production is not.
 
 $$
 \digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S^{ij}+\zeta\,\theta^{2},\qquad T\dot\sigma=\digamma_{\mathrm{dis}} .
 $$
 
-**The left side is known and the right side's conversion factor is not.** The band's [viscosity article](viscosity-and-the-rayleigh-dissipation-function.html) computes $\digamma_{\mathrm{dis}}$ from the strain and the two coefficients; **what it cannot do is say how much entropy that is**, because $T$ is a state variable the band does not carry.
+The left side is known and the right side's conversion factor is not. The band's [viscosity article](viscosity-and-the-rayleigh-dissipation-function.html) computes $\digamma_{\mathrm{dis}}$ from the strain and the two coefficients; what it cannot do is say how much entropy that is, because $T$ is a state variable the band does not carry.
 
-**The consequence is stated as a sign and not a value.** Heating is always positive, so $\dot\sigma\ge0$ follows from $\digamma_{\mathrm{dis}}\ge0$ **for any positive $T$** — the second law is a statement the band can make. **The magnitude is a conversion and the band cannot make it.**
+The consequence is stated as a sign and not a value. Heating is always positive, so $\dot\sigma\ge0$ follows from $\digamma_{\mathrm{dis}}\ge0$ **for any positive $T$** — the second law is a statement the band can make. The magnitude is a conversion and the band cannot make it.
 
-**That is a cleaner statement than "the thermodynamics is missing".** The mechanics of dissipation is complete; the thermal bookkeeping needs one number per state.
+That is a cleaner statement than "the thermodynamics is missing". The mechanics of dissipation is complete; the thermal bookkeeping needs one number per state.
 
 ## Their Solutions
 
-**Three, and the third is the conversion's absence.**
+Three, and the third is the conversion's absence.
 
 **An incompressible flow.** $\rho$ constant: $\sigma$ constant, no equation of state, pressure from the constraint. **The thermodynamics is trivial and exact.**
 
@@ -78,9 +78,9 @@ $$
 
 ## Summary
 
-**For this band the thermodynamic closure is one of the fluid's own equations, and barotropy makes it exact**: one state variable, isentropic flow, a sound speed that is a derivative.
+For this band the thermodynamic closure is one of the fluid's own equations, and barotropy makes it exact: one state variable, isentropic flow, a sound speed that is a derivative.
 
-**The one thing the band cannot do is convert mechanical dissipation into entropy**, because the conversion is a temperature and the band has a density and an action instead of a state.
+The one thing the band cannot do is convert mechanical dissipation into entropy, because the conversion is a temperature and the band has a density and an action instead of a state.
 
 ## Summary of Notation
 

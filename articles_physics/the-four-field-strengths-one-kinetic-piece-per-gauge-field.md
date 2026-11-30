@@ -13,15 +13,15 @@ $$
 \boxed{\;\mathcal{L}_{\mathrm{con}}=-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}Z_{\mu\nu}-\tfrac12\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{+,\mu\nu}W_{-,\mu\nu}\;}
 $$
 
-**Why four and not two.** A reader who expects a Yang–Mills term for the gluons and a Maxwell term for the photon will count two. There are four, because the electroweak sector has two neutral fields and one charged pair after the rotation, and each is a separate gauge field with its own curvature.
+Why four and not two. A reader who expects a Yang–Mills term for the gluons and a Maxwell term for the photon will count two. There are four, because the electroweak sector has two neutral fields and one charged pair after the rotation, and each is a separate gauge field with its own curvature.
 
 **The standing.** All four pieces are standard. The corpus's own derivation of the connection action is [The Lagrangian and the Electroweak Theory](the-lagrangian-and-the-electroweak-theory.html) and [The Lagrangian and Quantum Chromodynamics](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html); this article writes the four mass-basis pieces and states the one structural difference between them.
 
 ## Conventions
 
-**The metric and the indices.** The standard reference writes these pieces with $g_{\mu\nu}=(1,-1,-1,-1)$ and one index raised. The corpus writes the same pieces with every index low and the weight written out, $\sum_{\mu}\varepsilon_{\mu}X_{\mu}Y_{\mu}$ with $\varepsilon=(1,-1,-1,-1)$; the dictionary is that one line, and it is stated in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html).
+The metric and the indices. The standard reference writes these pieces with $g_{\mu\nu}=(1,-1,-1,-1)$ and one index raised. The corpus writes the same pieces with every index low and the weight written out, $\sum_{\mu}\varepsilon_{\mu}X_{\mu}Y_{\mu}$ with $\varepsilon=(1,-1,-1,-1)$; the dictionary is that one line, and it is stated in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html).
 
-**The covariant derivative on the charged field.** On $W_{+,\mu}$,
+The covariant derivative on the charged field. On $W_{+,\mu}$,
 
 $$
 D_{\mu}W_{+,\nu}=\bigl(\partial_{\mu}+ieA_{\mu}+ig\cos\theta_{W}\,Z_{\mu}\bigr)W_{+,\nu} ,
@@ -29,11 +29,11 @@ $$
 
 and on $W_{-,\mu}$ the same with the signs reversed. The two coefficients follow from the charge of the field and its isospin: the photon couples to $Q=+1$ with $e$, and the $Z$ couples to $T_3=+1$ with $g\cos\theta_W$.
 
-**The sign of the kinetic terms.** Each is negative, so that the Hamiltonian is positive. This is the same choice the corpus makes for its curvature term, and the sign is unchanged by the dictionary because the weight over two indices cancels the flip.
+The sign of the kinetic terms. Each is negative, so that the Hamiltonian is positive. This is the same choice the corpus makes for its curvature term, and the sign is unchanged by the dictionary because the weight over two indices cancels the flip.
 
 ## The Four Curvatures
 
-**Three are written with a commutator and one is not.**
+Three are written with a commutator and one is not.
 
 $$
 G_{a,\mu\nu}=\partial_{\mu}G_{a,\nu}-\partial_{\nu}G_{a,\mu}+g_{s}\sum_{b,c}f_{abc}G_{b,\mu}G_{c,\nu} ,
@@ -45,7 +45,7 @@ W_{a,\mu\nu}=\partial_{\mu}W_{a,\nu}-\partial_{\nu}W_{a,\mu}+g\sum_{b,c}\varepsi
 B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu .
 $$
 
-**The rotation and the two neutral curvatures.** With $W_{3,\mu}=\cos\theta_{W}Z_{\mu}+\sin\theta_{W}A_{\mu}$ and $B_\mu=-\sin\theta_WZ_\mu+\cos\theta_WA_\mu$,
+The rotation and the two neutral curvatures. With $W_{3,\mu}=\cos\theta_{W}Z_{\mu}+\sin\theta_{W}A_{\mu}$ and $B_\mu=-\sin\theta_WZ_\mu+\cos\theta_WA_\mu$,
 
 $$
 F_{\mu\nu}=\sin\theta_W\,W_{3,\mu\nu}+\cos\theta_W\,B_{\mu\nu},
@@ -63,9 +63,9 @@ W_{+,\mu\nu}=\partial_{\mu}W_{+,\nu}-\partial_{\nu}W_{+,\mu}+i g\bigl(W_{3,\mu}W
 W_{3,\mu\nu}=\partial_{\mu}W_{3,\nu}-\partial_{\nu}W_{3,\mu}+i g\bigl(W_{-,\mu}W_{+,\nu}-W_{+,\mu}W_{-,\nu}\bigr).
 $$
 
-**The second of these two lines is the one that is usually left out.** It carries the $W_{+}W_{-}$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_\mu W_{+,\nu}-D_\nu W_{+,\mu}|^2$ with an $A$–$Z$ background will miss the $W_{+}W_{-}W_{+}W_{-}$ structure entirely, because the structure comes from the neutral curvature and not from the charged one. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) enumerates all six.
+The second of these two lines is the one that is usually left out. It carries the $W_{+}W_{-}$ bilinear in the neutral curvature, and that bilinear is where the four-vector vertex lives. A treatment that writes only $|D_\mu W_{+,\nu}-D_\nu W_{+,\mu}|^2$ with an $A$–$Z$ background will miss the $W_{+}W_{-}W_{+}W_{-}$ structure entirely, because the structure comes from the neutral curvature and not from the charged one. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) enumerates all six.
 
-**Why the $Z$ curvature has no commutator of its own and still produces self-interactions.** The neutral field's non-abelian self-coupling is carried by the covariant derivative of the charged field and by the commutator in $W_{3,\mu\nu}$. A commutator written directly in $Z_{\mu\nu}$ would require $Z$ to rotate into something, and in the mass basis the residual group is $U(1)_{\mathrm{em}}$, under which $Z$ is neutral and inert. The self-interactions are still there; they have moved into the charged sector.
+Why the $Z$ curvature has no commutator of its own and still produces self-interactions. The neutral field's non-abelian self-coupling is carried by the covariant derivative of the charged field and by the commutator in $W_{3,\mu\nu}$. A commutator written directly in $Z_{\mu\nu}$ would require $Z$ to rotate into something, and in the mass basis the residual group is $U(1)_{\mathrm{em}}$, under which $Z$ is neutral and inert. The self-interactions are still there; they have moved into the charged sector.
 
 ## The Four Pieces
 
@@ -78,9 +78,9 @@ $$
 | $-\tfrac14ZZ$ | $Z$ | linear in the mass basis | none, in this piece |
 | $-\tfrac12W_{+}W_{-}$ | $W_{\pm}$ | non-abelian | the six structures, with the neutral curvature |
 
-**The splitting of the neutral kinetic terms.** Before the rotation the two neutral pieces are $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{3,\mu\nu}W_{3,\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}B_{\mu\nu}B_{\mu\nu}$ and no mixed term exists. After it the same two pieces are $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}Z_{\mu\nu}$, because the rotation is orthogonal. The absence of a $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}F_{\mu\nu}$ piece is the orthogonality of the rotation, not a separate dynamical statement.
+The splitting of the neutral kinetic terms. Before the rotation the two neutral pieces are $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{3,\mu\nu}W_{3,\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}B_{\mu\nu}B_{\mu\nu}$ and no mixed term exists. After it the same two pieces are $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}Z_{\mu\nu}$, because the rotation is orthogonal. The absence of a $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}F_{\mu\nu}$ piece is the orthogonality of the rotation, not a separate dynamical statement.
 
-**No cross term between different fields.** A term $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}W_{a,\mu\nu}$ is forbidden by colour, and $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{+,\mu\nu}F_{\mu\nu}$ by charge. The four pieces are separate because the residual group is a product and each curvature transforms in a different representation.
+No cross term between different fields. A term $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}W_{a,\mu\nu}$ is forbidden by colour, and $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{+,\mu\nu}F_{\mu\nu}$ by charge. The four pieces are separate because the residual group is a product and each curvature transforms in a different representation.
 
 ## Checks
 

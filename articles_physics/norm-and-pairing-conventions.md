@@ -11,11 +11,11 @@ The order follows the reading. The four norms are named by one letter each, with
 
 The article states conventions only; the existence and uniqueness of the word are proved in *The Complete Polar Decomposition of an N-Regular Biquaternion*, and the pairings in *The Polar Decomposition and Its Three Pairings*.
 
-**No contravariant index appears in this article, and none appears anywhere in the series.** The one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_{\imath}\varepsilon_{\imath}$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
+No contravariant index appears in this article, and none appears anywhere in the series. The one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_{\imath}\varepsilon_{\imath}$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
 
 ## The Four Algebraic Norms and the Unitary Convention
 
-**The definition of a norm.** The norm of a form is that form read at its two equal arguments,
+The definition of a norm. The norm of a form is that form read at its two equal arguments,
 
 $$
 \mathrm{Norm}(\tilde{Q}) = \mathrm{Form}(\tilde{Q},\tilde{Q}) ,
@@ -23,7 +23,7 @@ $$
 
 and the convention is one of **notation, not of substance**: the pair is the form and the norm of the statement at hand, and the four forms above and the four norms below are its instances.
 
-**Bars around a complex element are the ordinary complex modulus.** For $Q=q+iq'$,
+Bars around a complex element are the ordinary complex modulus. For $Q=q+iq'$,
 
 $$
 \lvert Q\rvert=\sqrt{Q\bar Q}=\sqrt{q^2+q'{}^2},
@@ -31,7 +31,7 @@ $$
 
 a real and non-negative number. The bars are the modulus and not a bracket of the layer: the algebraic norms keep their bracket, $\langle Q\rangle=Q^2$ and $\langle Q\rangle_{*}=Q\bar Q$. The same bars apply to a complex coefficient of a biquaternion, $\lvert Q_{\imath}\rvert=\sqrt{q_{\imath}^2+{q'_{\imath}}^2}$; over $\mathbb{C}$ the square of the modulus is the Hermitian norm, $\lvert Q\rvert^2=\langle Q\rangle_{*}$.
 
-**The argument of a complex element is written $\arg Q_t$.** For $Q_t\neq0$ it is the angle of the polar form, the register angle $\theta_{\mathrm{pha}}=\arg Q_t$,
+The argument of a complex element is written $\arg Q_t$. For $Q_t\neq0$ it is the angle of the polar form, the register angle $\theta_{\mathrm{pha}}=\arg Q_t$,
 
 $$
 Q_t=\lvert Q_t\rvert\,e^{i\theta_{\mathrm{pha}}},
@@ -59,7 +59,7 @@ The quaternionic norm is the determinant in the $2\times2$ image and is the mult
 | the general plain sesquilinear | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | $H$ | the Hermitian norm $\langle\tilde{Q}\rangle_{*}$ |
 | the general quaternionic sesquilinear | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural*}$ | $\mathrm{Kr}$ | the Krein norm $\langle\tilde{Q}\rangle_{\natural*}$ |
 
-**The base bar is the square root of the Hermitian norm.** Of the four norms one is real and non-negative on every element, the Hermitian norm $H(\tilde{Q})=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ of inertia $(8,0)$. Its root is the base norm of the corpus:
+The base bar is the square root of the Hermitian norm. Of the four norms one is real and non-negative on every element, the Hermitian norm $H(\tilde{Q})=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ of inertia $(8,0)$. Its root is the base norm of the corpus:
 
 $$
 \lVert\tilde{Q}\rVert=\bigl(\langle\tilde{Q}\rangle_{*}\bigr)^{1/2}=\Bigl(\sum_{\imath}\lvert Q_{\imath}\rvert^{2}\Bigr)^{1/2}.
@@ -67,9 +67,9 @@ $$
 
 The bars are not a fifth object beside the four. They are the Hermitian norm under a root, and the other three never take them: the plain and the quaternionic norms are complex, $P(e_t+(1+i)\vec e_x)=1-2i$ and $N(e_t+(1+i)\vec e_x)=1+2i$, and the Krein norm takes both signs, $\mathrm{Kr}(e_t+\vec e_x)=0$ and $\mathrm{Kr}(\vec e_x+e_y+e_z)=-3$. A root of such a value is not a norm.
 
-**The base bar carries no label.** The root is unique among the four, so a label on an element would separate nothing that a reader could confuse, and $\lVert\tilde{Q}\rVert$ is written bare. A label stands on the bar only for a norm that is **not** this one, and the corpus keeps four of them: the nuclear norm $\lVert A\rVert_{\mathrm{nuc}}$, the spectral norm $\lVert f\rVert_{\mathrm{sp}}$, the sup norm $\lVert f\rVert_{\mathrm{sup}}$ and the operator norm $\lVert A\rVert_{\mathrm{op}}$. The last is the one a physical article needs, because there the bare bar is the Hermitian root and the operator norm would otherwise have no spelling.
+The base bar carries no label. The root is unique among the four, so a label on an element would separate nothing that a reader could confuse, and $\lVert\tilde{Q}\rVert$ is written bare. A label stands on the bar only for a norm that is **not** this one, and the corpus keeps four of them: the nuclear norm $\lVert A\rVert_{\mathrm{nuc}}$, the spectral norm $\lVert f\rVert_{\mathrm{sp}}$, the sup norm $\lVert f\rVert_{\mathrm{sup}}$ and the operator norm $\lVert A\rVert_{\mathrm{op}}$. The last is the one a physical article needs, because there the bare bar is the Hermitian root and the operator norm would otherwise have no spelling.
 
-**A matrix or an operator takes the bracket, not the bar.** For $\mathsf M\in M_n(\mathbb{C})$ the Hermitian form is the trace form, $\langle\mathsf M_1,\mathsf M_2\rangle_{*}=\operatorname{tr}(\mathsf M_1^{*}\mathsf M_2)$, and the norm written on it is the same object as the bar:
+A matrix or an operator takes the bracket, not the bar. For $\mathsf M\in M_n(\mathbb{C})$ the Hermitian form is the trace form, $\langle\mathsf M_1,\mathsf M_2\rangle_{*}=\operatorname{tr}(\mathsf M_1^{*}\mathsf M_2)$, and the norm written on it is the same object as the bar:
 
 $$
 \langle\mathsf M\rangle_{*}^{1/2}=\bigl(\operatorname{tr}(\mathsf M^{*}\mathsf M)\bigr)^{1/2}.
@@ -83,15 +83,15 @@ $$
 
 This factor is the dimension of the carrier and nothing else. It is the reason the matrix norm is written with the bracket: the bar belongs to the element, where the scalar part is the one half of the trace.
 
-**The qualified regular and the qualified degenerate.** For a letter $Ξ$ of the four, a biquaternion is **$Ξ$-regular** when $Ξ(\tilde{Q})\neq0$ and **$Ξ$-degenerate** when $Ξ(\tilde{Q})=0$. Only $N$ decides invertibility: $\{N=0\}$ is the origin together with the zero divisors, so $N$-regular is the group of invertibles and $N$-degenerate the non-invertibles. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *regular* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is never omitted.
+The qualified regular and the qualified degenerate. For a letter $Ξ$ of the four, a biquaternion is **$Ξ$-regular** when $Ξ(\tilde{Q})\neq0$ and **$Ξ$-degenerate** when $Ξ(\tilde{Q})=0$. Only $N$ decides invertibility: $\{N=0\}$ is the origin together with the zero divisors, so $N$-regular is the group of invertibles and $N$-degenerate the non-invertibles. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *regular* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is never omitted.
 
 ### The Unitary Convention
 
-**The convention is the unit-element convention, and the heading keeps its old name because the corpus cites it by that name.** The glyphs $U$, $\tilde u$ and $\tilde U$, in the three cases of the case rule, mark an element of **norm one**; for the biquaternion algebra that norm is $N$ and only $N$. It does not mark a $*$-unitary element: the $*$-unitary condition is a different condition, stated at the end of the section.
+The convention is the unit-element convention, and the heading keeps its old name because the corpus cites it by that name. The glyphs $U$, $\tilde u$ and $\tilde U$, in the three cases of the case rule, mark an element of **norm one**; for the biquaternion algebra that norm is $N$ and only $N$. It does not mark a $*$-unitary element: the $*$-unitary condition is a different condition, stated at the end of the section.
 
 A unit element carries its own glyph, the **$u$** in the two cases, beside the root $\tilde{Ζ}$, the idempotent $\tilde\Pi_{\mathrm{id}}$ and the nilpotent $\tilde\pi_{\mathrm{nil}}$, as in the mathematical corpus (§*The Unitary Convention* of *Norm and Unitary Conventions*): the letter $u$ is reserved for a unit element, and a general element is $\tilde q$ or $\tilde Q$. **The exponential is written $\exp(\cdot)$**, never $e^{\cdot}$, the letter $e$ being the base $e_t,\vec e_x,\vec e_y,\vec e_z$.
 
-**"Norm one" is fixed layer by layer.** The glyph names no set by itself. The layers used in the physics are these, and the norm of each is the one in the table:
+"Norm one" is fixed layer by layer. The glyph names no set by itself. The layers used in the physics are these, and the norm of each is the one in the table:
 
 | Layer | Glyph | The norm | The condition | The norm-one elements |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ A unit element carries its own glyph, the **$u$** in the two cases, beside the r
 
 The real, split-complex, dual, reduced-biquaternion and split-biquaternion layers are tabulated in *Norm and Unitary Conventions*, §*The Unitary Convention*. In the quaternion layer the level set is $Sp(1)=\{\tilde u\in\mathbb{H}:\tilde u\tilde u^{\natural}=e_t\}=S^{3}=\mathrm{SU}(2)$, and **the rotors are these elements**: an orientation rotor, of norm $e_t$, is a unit real quaternion and is written $\tilde u$.
 
-**For the biquaternion layer the norm is $N$ and no other.** The glyph $\tilde U$ is the $N$-norm-one element,
+For the biquaternion layer the norm is $N$ and no other. The glyph $\tilde U$ is the $N$-norm-one element,
 
 $$
 \mathbb{B}^{\times}_{1}=\{\tilde Q:\langle\tilde Q\rangle_{\natural}=e_t\}\cong\mathrm{SL}(2,\mathbb{C}),
@@ -113,19 +113,19 @@ and the other three norms of the layer are not unit-element conditions. Their le
 | Letter | Norm | The level set | What it is | Defines $\tilde U$ |
 |---|---|---|---|---|
 | $P$ | $\langle\tilde Q\rangle$ | $Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}=e_t$ | the complex hyperboloid of the plain norm | no |
-| $N$ | $\langle\tilde Q\rangle_{\natural}$ | $Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=e_t$ | $\mathbb{B}^{\times}_{1}$, the norm-one units | **yes** |
+| $N$ | $\langle\tilde Q\rangle_{\natural}$ | $Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=e_t$ | $\mathbb{B}^{\times}_{1}$, the norm-one units | yes |
 | $H$ | $\langle\tilde Q\rangle_{*}$ | $\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}=1$ | the unit sphere of the Hermitian norm | no |
 | $\mathrm{Kr}$ | $\langle\tilde Q\rangle_{\natural*}$ | $\lvert Q_t\rvert^{2}-\lvert Q_x\rvert^{2}-\lvert Q_y\rvert^{2}-\lvert Q_z\rvert^{2}=1$ | the indefinite level set of the Krein norm | no |
 
-**Only $N$ decides invertibility**, which is the reason it is the norm of the glyph: $\{N=0\}$ is the origin together with the zero divisors, while the other three degenerate sets contain units. The phrase "the norm in view" belongs to the polar decompositions, where the author names the norm in the text and takes its level set; it is not a licence to read one glyph under four norms.
+Only $N$ decides invertibility, which is the reason it is the norm of the glyph: $\{N=0\}$ is the origin together with the zero divisors, while the other three degenerate sets contain units. The phrase "the norm in view" belongs to the polar decompositions, where the author names the norm in the text and takes its level set; it is not a licence to read one glyph under four norms.
 
-**$*$-Unitary is not norm one.** The $*$-unitary group is
+$*$-Unitary is not norm one. The $*$-unitary group is
 
 $$
 \mathrm{U}(\mathbb{B})=\{\tilde Q:\tilde Q^{*}\tilde Q=e_t\}\cong\mathrm{U}(2)=S^{1}\cdot S^{3},
 $$
 
-of real dimension four, written upright because it is a group. Its elements are **$*$-unitary elements**, not unit elements, and the two conditions are independent:
+of real dimension four, written upright because it is a group. Its elements are $*$-unitary elements, not unit elements, and the two conditions are independent:
 
 - neither set contains the other: $\mathrm{U}(2)\cap\mathrm{SL}(2,\mathbb{C})=\mathrm{SU}(2)=S^{3}$, the unit quaternions;
 - the Hermitian level set $\{H=1\}$ contains $\mathrm{U}(2)$ strictly, since it is the unit sphere of $\mathbb{R}^{8}$ of dimension seven and $\mathrm{U}(2)$ has dimension four;
@@ -133,15 +133,15 @@ of real dimension four, written upright because it is a group. Its elements are 
 
 A boost is a unit element and is not $*$-unitary: $\tilde U_{\Psi,\mathrm b}$ is $N$-norm one and $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}\neq e_t$. A $*$-unitary element whose norm is not one is $*$-unitary and is not an invertible element. The glyph asserts the first and never the second; an article that needs a $*$-unitary element states $\tilde Q^{*}\tilde Q=e_t$ on it.
 
-**The norm and the group condition exist only where their involution does**: the bar alone over $\mathbb{C}$ and the split-complex numbers, the quaternion sign alone over $\mathbb{H}$ and the split-quaternions, all four marks over $\mathbb{B}$ and the split-biquaternions.
+The norm and the group condition exist only where their involution does: the bar alone over $\mathbb{C}$ and the split-complex numbers, the quaternion sign alone over $\mathbb{H}$ and the split-quaternions, all four marks over $\mathbb{B}$ and the split-biquaternions.
 
-**The case rule splits the glyph**, as for the elements: $\tilde U$ in the biquaternion and split-biquaternion layers, $\tilde u$ in the quaternion and split-quaternion ones, $U$ in the complex, split-complex, dual and reduced biquaternion ones. The pure case carries the arrow, $\vec u$ and $\vec U$.
+The case rule splits the glyph, as for the elements: $\tilde U$ in the biquaternion and split-biquaternion layers, $\tilde u$ in the quaternion and split-quaternion ones, $U$ in the complex, split-complex, dual and reduced biquaternion ones. The pure case carries the arrow, $\vec u$ and $\vec U$.
 
-**The coordinates carry the letter of the unit element**: in $\mathbb{B}$ it is $\tilde U = U_te_t + U_x\vec e_x + U_y\vec e_y + U_z\vec e_z$ with $U_{\imath} = u_{\imath} + iu'_{\imath}$ and vector part $\vec U = \vec u + i\vec u'$; in $\mathbb{H}$ it is $\tilde u = u_te_t + u_x\vec e_x + u_y\vec e_y + u_z\vec e_z$ with real $u_{\imath}$. **A coordinate carries the label of its direction**, as the base does: the scalar coordinate is $U_t$ and the vector coordinates are $U_x, U_y, U_z$, and likewise $u_t, u_x, u_y, u_z$ for the quaternion-layer element $\tilde u$; a role label is written in the upright roman where the statement names a role. **It is allowed to add subscripts when several unit elements are used**, $\tilde U_1, \tilde U_2$.
+The coordinates carry the letter of the unit element: in $\mathbb{B}$ it is $\tilde U = U_te_t + U_x\vec e_x + U_y\vec e_y + U_z\vec e_z$ with $U_{\imath} = u_{\imath} + iu'_{\imath}$ and vector part $\vec U = \vec u + i\vec u'$; in $\mathbb{H}$ it is $\tilde u = u_te_t + u_x\vec e_x + u_y\vec e_y + u_z\vec e_z$ with real $u_{\imath}$. A coordinate carries the label of its direction, as the base does: the scalar coordinate is $U_t$ and the vector coordinates are $U_x, U_y, U_z$, and likewise $u_t, u_x, u_y, u_z$ for the quaternion-layer element $\tilde u$; a role label is written in the upright roman where the statement names a role. It is allowed to add subscripts when several unit elements are used, $\tilde U_1, \tilde U_2$.
 
-**The letter $u$ names a unit element and nothing else.** A velocity, a speed, a Lorentz factor and a rapidity are never written $u$ or $U$: the letter of a motion is $v$, and the four-velocity is the element $\tilde V_{\Phi}$. A $*$-unitary group is written $\mathrm{U}(1)$, $SU(2)$, $SU(3)$, and its Lie algebra in the upright roman, $\mathrm{u}(1)$, $\mathrm{su}(2)$, $\mathrm{su}(3)$.
+The letter $u$ names a unit element and nothing else. A velocity, a speed, a Lorentz factor and a rapidity are never written $u$ or $U$: the letter of a motion is $v$, and the four-velocity is the element $\tilde V_{\Phi}$. A $*$-unitary group is written $\mathrm{U}(1)$, $SU(2)$, $SU(3)$, and its Lie algebra in the upright roman, $\mathrm{u}(1)$, $\mathrm{su}(2)$, $\mathrm{su}(3)$.
 
-**The boost is a unit element, not a letter.** The boost of rapidity $\theta_{\mathrm{rpd}}$ along the unit $\vec u_{\mathrm b}$ is
+The boost is a unit element, not a letter. The boost of rapidity $\theta_{\mathrm{rpd}}$ along the unit $\vec u_{\mathrm b}$ is
 $$
 \tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
 $$
@@ -173,7 +173,7 @@ with the factors of the table. The order is forced: the scale and the phase are 
 | 3 | boost | $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd},w})=\cosh\frac{\theta_{\mathrm{rpd},w}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd},w}}{2}\vec u_{\mathrm b}$ | $\theta_{\mathrm{rpd},w}\ge0$, $\vec u_{\mathrm b}$ a unit real vector | Hermitian positive, $\det=1$ | congruence $X\mapsto\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd},w})X\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd},w})^{*}$ |
 | 4 | rotor | $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}e_t+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | $\theta_{\mathrm{axr}}\in[0,2\pi]$, $\vec u_{\mathrm r}$ a unit real vector | real unit quaternion | conjugation $X\mapsto\tilde u_{\mathrm r}X\tilde u_{\mathrm r}^{*}$ |
 
-**The word is not the exponential.** The four factors are a section of the word map, not of the exponential map; the two coincide only when the exponents commute. The defect is the Baker–Campbell–Hausdorff term, and it is recorded in *The Exponential Word and Its Boundary*.
+The word is not the exponential. The four factors are a section of the word map, not of the exponential map; the two coincide only when the exponents commute. The defect is the Baker–Campbell–Hausdorff term, and it is recorded in *The Exponential Word and Its Boundary*.
 
 ### The Two Norms of the Word
 
@@ -244,7 +244,7 @@ $$
 
 A normalised state therefore has matrix trace one; the factor $2$ belongs in the definition of the trace and cancels in the probability. Dropping it from the trace or inserting it in the ratio are the two opposite mistakes.
 
-**The determinant and the norm.** The companion rule holds here. The determinant is the determinant of the $2\times2$ image, and its value on an element is the quaternionic norm with no factor,
+The determinant and the norm. The companion rule holds here. The determinant is the determinant of the $2\times2$ image, and its value on an element is the quaternionic norm with no factor,
 
 $$
 \det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},
@@ -265,9 +265,9 @@ The three pairings are three bracketings of the same word, and their domains dif
 | Hamilton | $\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\vec U\Theta}$ | $\langle\tilde Q\rangle_{\natural}\neq0$ and $\langle\vec Q,\vec Q\rangle_{\natural}\neq0$ | same | $e_t+\vec e_x+i\vec e_y$: $\langle\tilde Q\rangle_{\natural}=1$ but $\langle\vec Q,\vec Q\rangle_{\natural}=0$ |
 | Cartan | $\tilde Q_H\tilde Q_0$ | $\langle\tilde Q\rangle_{\natural}\neq0$ | same | $e_t+i\vec e_x$: on the cone; the generalized form gives a partial isometry |
 
-**The domains are not nested.** The quaternion construction fails at $\tilde q_r=0$; the Hamilton pairing fails when the vector part is null; the Cartan pairing is the widest and is total off the cone. The generalized polar decomposition extends the Cartan pairing to the cone with a partial isometry, and it is *The Polar Decomposition of a Biquaternion*.
+The domains are not nested. The quaternion construction fails at $\tilde q_r=0$; the Hamilton pairing fails when the vector part is null; the Cartan pairing is the widest and is total off the cone. The generalized polar decomposition extends the Cartan pairing to the cone with a partial isometry, and it is *The Polar Decomposition of a Biquaternion*.
 
-**The tangent equation on the domain of the word.** The equation $\tan\theta_{\mathrm{rpd}}=\tilde q_r^{-1}\tilde q_i$ fails to have a real solution in exactly one case, when $\tilde q_r^{-1}\tilde q_i$ is a unit pure quaternion. That case forces $\langle\tilde Q\rangle_{\natural}=0$: writing $\tilde q_i=\tilde q_rT$ with $T$ a unit pure quaternion makes the real inner product of $\tilde q_r$ and $\tilde q_i$ vanish and their norms equal, so the difference of the squared norms and the cross term both vanish. On the complement of the cone, therefore, the construction exists exactly when $\tilde q_r\neq0$. The condition $\tilde q_r\neq0$ alone is not sufficient on the whole algebra: $e_t+i\vec e_x$ has $\tilde q_r=e_t$ and lies on the cone, where the word does not exist. The article's "exactly" is correct on the word's domain; its claim that the set $\{\tilde q_r\neq0\}$ lies inside that domain is not.
+The tangent equation on the domain of the word. The equation $\tan\theta_{\mathrm{rpd}}=\tilde q_r^{-1}\tilde q_i$ fails to have a real solution in exactly one case, when $\tilde q_r^{-1}\tilde q_i$ is a unit pure quaternion. That case forces $\langle\tilde Q\rangle_{\natural}=0$: writing $\tilde q_i=\tilde q_rT$ with $T$ a unit pure quaternion makes the real inner product of $\tilde q_r$ and $\tilde q_i$ vanish and their norms equal, so the difference of the squared norms and the cross term both vanish. On the complement of the cone, therefore, the construction exists exactly when $\tilde q_r\neq0$. The condition $\tilde q_r\neq0$ alone is not sufficient on the whole algebra: $e_t+i\vec e_x$ has $\tilde q_r=e_t$ and lies on the cone, where the word does not exist. The article's "exactly" is correct on the word's domain; its claim that the set $\{\tilde q_r\neq0\}$ lies inside that domain is not.
 
 ## Summary
 

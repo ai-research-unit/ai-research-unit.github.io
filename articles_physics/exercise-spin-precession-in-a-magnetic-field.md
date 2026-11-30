@@ -31,7 +31,7 @@ This is the classic Larmor precession exercise. It exercises the Hamiltonian, th
 The spin-up state along the $x$-axis is the eigenvalue-$+1$ eigenvector of the Pauli matrix $\sigma_1$:
 
 $$
-|+x\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \ 1 \end{pmatrix}.
+|+x\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix}.
 $$
 
 ### Step 2: The Hamiltonian

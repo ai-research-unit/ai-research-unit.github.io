@@ -19,13 +19,13 @@ $$
 \boxed{\;g_{hff}=\frac{m_f}{v},\qquad \text{nine pieces, no new parameter}\;}
 $$
 
-**Why this is the statement to test.** A reader can check the mass of the top quark in a table and the coupling of the Higgs to the top in another table, and the two numbers must stand in the ratio $1/v$. No other piece of the list makes a prediction of this kind at tree level, because no other piece ties a coupling to a mass without a new constant.
+Why this is the statement to test. A reader can check the mass of the top quark in a table and the coupling of the Higgs to the top in another table, and the two numbers must stand in the ratio $1/v$. No other piece of the list makes a prediction of this kind at tree level, because no other piece ties a coupling to a mass without a new constant.
 
 **The standing.** The nine pieces are standard, and the corpus's Yukawa sector is [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). This article derives the proportionality, states why there is no tenth piece, and counts what the nine cost.
 
 ## The Nine Pieces
 
-**From the invariant term to the broken one.**
+From the invariant term to the broken one.
 
 $$
 -\bar{\tilde\Xi}\frac{y_fH}{\sqrt2}\tilde\Xi+\mathrm{h.c.}\;\longrightarrow\;-\frac{y_f}{\sqrt2}(v+h)\bar{\tilde\Xi}\tilde\Xi
@@ -34,33 +34,33 @@ $$
 
 **One line, two pieces.** The same substitution produces the mass row and the coupling row, and the two share the number $y_f$. That is why the count of Yukawa pieces and the count of mass pieces are both nine: each species contributes one of each, from one term.
 
-**The broken-phase pieces carry the masses and not the eigenvalues.** After diagonalisation the matrices $Y_f$ are diagonal, so the nine couplings are diagonal in the mass basis and there is no $h\bar ds$ piece. The flavour-changing couplings are absent at tree level, and their absence at one loop is the subject of the flavour-changing neutral current literature rather than of this list.
+The broken-phase pieces carry the masses and not the eigenvalues. After diagonalisation the matrices $Y_f$ are diagonal, so the nine couplings are diagonal in the mass basis and there is no $h\bar ds$ piece. The flavour-changing couplings are absent at tree level, and their absence at one loop is the subject of the flavour-changing neutral current literature rather than of this list.
 
 ## The Proportionality
 
-**One number per species, used twice.**
+One number per species, used twice.
 
 $$
 g_{hff}=\frac{m_f}{v},\qquad \frac{g_{hff}}{m_f}=\frac1v\ \text{ for all nine}.
 $$
 
-**The numbers, in the order they are measured.** The top quark's coupling is about $1$ in units of $m_t/v$; the electron's is about $3\times10^{-6}$. The ratio of the two couplings is the ratio of the two masses, and the ratio of either to $1/v$ is the mass.
+The numbers, in the order they are measured. The top quark's coupling is about $1$ in units of $m_t/v$; the electron's is about $3\times10^{-6}$. The ratio of the two couplings is the ratio of the two masses, and the ratio of either to $1/v$ is the mass.
 
-**Why the proportionality is not an accident of the normalisation.** The $v$ cancels between the mass and the coupling because both come from the same term evaluated at the same point. A different expansion point would give a different $v$ in both and the ratio would be unchanged.
+Why the proportionality is not an accident of the normalisation. The $v$ cancels between the mass and the coupling because both come from the same term evaluated at the same point. A different expansion point would give a different $v$ in both and the ratio would be unchanged.
 
-**What a deviation would mean.** A coupling that differed from $m_f/v$ by a factor $\kappa_f$ would mean that the mass and the coupling did not come from one Yukawa matrix. The measurement of $\kappa_f$ for the top and the bottom is one of the quantitative tests of the mechanism, and a deviation would be evidence for a second source of mass.
+What a deviation would mean. A coupling that differed from $m_f/v$ by a factor $\kappa_f$ would mean that the mass and the coupling did not come from one Yukawa matrix. The measurement of $\kappa_f$ for the top and the bottom is one of the quantitative tests of the mechanism, and a deviation would be evidence for a second source of mass.
 
 ## Why There Is No Tenth Piece
 
 **No mass, no coupling.** The three neutrinos have no Dirac mass in this content, and the piece $-\frac{m_\nu}{v}h\bar\nu\nu$ therefore has no $m_\nu$ to carry. The exclusion is the same one as in [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html), seen on the coupling rather than on the mass.
 
-**What a neutrino Yukawa would require.** A right-handed neutrino and a Yukawa matrix for it: three more pieces of this kind, three more mass pieces and three more kinetic pieces. The count would rise by nine, and the parameter count by the entries of the new matrix.
+What a neutrino Yukawa would require. A right-handed neutrino and a Yukawa matrix for it: three more pieces of this kind, three more mass pieces and three more kinetic pieces. The count would rise by nine, and the parameter count by the entries of the new matrix.
 
-**The Majorana alternative has no Higgs coupling at all.** A term $\frac12m_\nu\bar\nu^c_L\nu_L$ contains no scalar, so even if it were admitted it would add no $h\nu\nu$ piece. The two absences are linked: the minimal content has neither a neutrino mass nor a neutrino–Higgs coupling.
+The Majorana alternative has no Higgs coupling at all. A term $\frac12m_\nu\bar\nu^c_L\nu_L$ contains no scalar, so even if it were admitted it would add no $h\nu\nu$ piece. The two absences are linked: the minimal content has neither a neutrino mass nor a neutrino–Higgs coupling.
 
 ## What the Nine Cost
 
-**Nine pieces, one parameter each, and the parameters are the masses.**
+Nine pieces, one parameter each, and the parameters are the masses.
 
 | Count | Value | Note |
 |---|---|---|
@@ -68,7 +68,7 @@ $$
 | new parameters | $0$ | the masses are already counted |
 | rows in the coefficient table | $9$ | each carries $m_f/v$ |
 
-**Why the count of parameters does not move.** The nine masses are in the parameter list because the mass pieces need them. The coupling pieces reuse them, which is why [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) has eighteen constants carrying forty-seven pieces and not twenty-seven.
+Why the count of parameters does not move. The nine masses are in the parameter list because the mass pieces need them. The coupling pieces reuse them, which is why [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) has eighteen constants carrying forty-seven pieces and not twenty-seven.
 
 ## Checks
 

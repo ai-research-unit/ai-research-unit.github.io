@@ -19,7 +19,7 @@ $$
 \boxed{\;\tfrac12\partial_\mu h\partial_\mu h-\tfrac12m_h^2h^2,\qquad m_h^2=2\varpi_{\mathrm{cpl}}v^2,\qquad v\Bigl(\varpi_{\mathrm{cpl}}v^2-\mu^2\Bigr)=0\;}
 $$
 
-**Why a condition and not a piece.** A term linear in $h$ is a dimension-three invariant and would be in the list if it were present. It is absent, and its absence is not an accident of the potential: it is the statement that the expansion point is the minimum. A reader who expands about a point that is not the minimum gets a tadpole piece and a different mass, and [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html) shows the same statement in the corpus's own variables.
+Why a condition and not a piece. A term linear in $h$ is a dimension-three invariant and would be in the list if it were present. It is absent, and its absence is not an accident of the potential: it is the statement that the expansion point is the minimum. A reader who expands about a point that is not the minimum gets a tadpole piece and a different mass, and [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html) shows the same statement in the corpus's own variables.
 
 **The standing.** Both pieces and the condition are standard. The corpus's treatment is [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html) for the potential and the radial variable, and [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) for the expansion that gives the vectors their masses.
 
@@ -41,17 +41,17 @@ $$
 
 with $m_h^2=2\varpi_{\mathrm{cpl}}v^2$. The factor $\tfrac12$ is the reality of $h$: one real field, one half. The $Z$ mass piece carries the same fraction for the same reason, and the $W$ mass piece does not, because the charged field is complex.
 
-**Why the scalar has no partner.** The doublet's other three components are the Goldstones. They have no kinetic piece in the list because they are set to zero, and their degrees of freedom are the longitudinal polarisations of the three massive vectors. The scalar sector contributes two rows and not eight.
+Why the scalar has no partner. The doublet's other three components are the Goldstones. They have no kinetic piece in the list because they are set to zero, and their degrees of freedom are the longitudinal polarisations of the three massive vectors. The scalar sector contributes two rows and not eight.
 
 ## The Tadpole Condition
 
-**One expansion, three pieces and one constant.**
+One expansion, three pieces and one constant.
 
 $$
 V(v+h)=-\frac{\varpi_{\mathrm{cpl}}v^4}{4}+\varpi_{\mathrm{cpl}}v^2h^2+\varpi_{\mathrm{cpl}}vh^3+\frac{\varpi_{\mathrm{cpl}}}{4}h^4 .
 $$
 
-**The linear term is zero by construction.** With $V=-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ and $H^\dagger H=\tfrac12(v+h)^2$, the coefficient of $h$ is $v(\varpi_{\mathrm{cpl}}v^2-\mu^2)$, and it vanishes exactly when
+The linear term is zero by construction. With $V=-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ and $H^\dagger H=\tfrac12(v+h)^2$, the coefficient of $h$ is $v(\varpi_{\mathrm{cpl}}v^2-\mu^2)$, and it vanishes exactly when
 
 $$
 v^2=\frac{\mu^2}{\varpi_{\mathrm{cpl}}} .
@@ -59,17 +59,17 @@ $$
 
 **What the condition does.** It converts two parameters of the potential into one parameter and one derived scale. The two parameters are $\mu^2$ and $\varpi_{\mathrm{cpl}}$; the derived scale is $v$; and the mass is $m_h^2=2\varpi_{\mathrm{cpl}}v^2=2\mu^2$.
 
-**What the condition is not.** It is not a piece of the list and it is not a prediction. It is the statement that the vacuum is the minimum, and a theory expanded about any other point would have a tadpole piece and a wrong mass. The condition holds by the definition of the expansion point.
+What the condition is not. It is not a piece of the list and it is not a prediction. It is the statement that the vacuum is the minimum, and a theory expanded about any other point would have a tadpole piece and a wrong mass. The condition holds by the definition of the expansion point.
 
-**The constant term is the one row with no fields.** $-\frac{\varpi_{\mathrm{cpl}}v^4}{4}$ is the vacuum energy density. It has dimension zero, changes no vertex, and is excluded from the list by [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) as the only candidate with no field content. Its exclusion is the reason the scalar contributes two pieces and not three.
+The constant term is the one row with no fields. $-\frac{\varpi_{\mathrm{cpl}}v^4}{4}$ is the vacuum energy density. It has dimension zero, changes no vertex, and is excluded from the list by [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) as the only candidate with no field content. Its exclusion is the reason the scalar contributes two pieces and not three.
 
 ## Why $v$ Is Derived
 
-**Two parameters, one scale, one mass.** The potential has two numbers. The condition removes one combination, leaving $v$; the curvature at the minimum is the other, leaving $m_h$. The count is two in and two out, and [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) states the map: $(v,m_h)\leftrightarrow(\mu^2,\varpi_{\mathrm{cpl}})$, invertible.
+Two parameters, one scale, one mass. The potential has two numbers. The condition removes one combination, leaving $v$; the curvature at the minimum is the other, leaving $m_h$. The count is two in and two out, and [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) states the map: $(v,m_h)\leftrightarrow(\mu^2,\varpi_{\mathrm{cpl}})$, invertible.
 
-**Why this matters for the whole list.** Every mass in the broken list carries $v$: the two vector masses, the nine fermion masses, and every $hVV$ and $h\bar ff$ coupling. A $v$ that were a free parameter would make the list look as though it had one more number than it does. The tadpole condition is what ties the scale to the potential's parameters and keeps the count at nineteen.
+Why this matters for the whole list. Every mass in the broken list carries $v$: the two vector masses, the nine fermion masses, and every $hVV$ and $h\bar ff$ coupling. A $v$ that were a free parameter would make the list look as though it had one more number than it does. The tadpole condition is what ties the scale to the potential's parameters and keeps the count at nineteen.
 
-**The two directions of the map.** Given $(\mu^2,\varpi_{\mathrm{cpl}})$, the condition gives $v$ and the curvature gives $m_h$. Given $(v,m_h)$, the relations give $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$ and $\mu^2=m_h^2/2$. Neither direction loses information.
+The two directions of the map. Given $(\mu^2,\varpi_{\mathrm{cpl}})$, the condition gives $v$ and the curvature gives $m_h$. Given $(v,m_h)$, the relations give $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$ and $\mu^2=m_h^2/2$. Neither direction loses information.
 
 ## Checks
 

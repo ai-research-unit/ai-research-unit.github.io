@@ -13,7 +13,7 @@ $$
 \boxed{\;\mathcal{L}_{\mathrm{QED}}=-e\sum_{f}\bar{\tilde\Xi}\gamma_\mu Q_f\tilde\Xi\,A_\mu\;,\qquad Q=\mathrm{diag}\Bigl(\tfrac23,\tfrac23,\tfrac23,-\tfrac13,-\tfrac13,-\tfrac13,-1,-1,-1,0,0,0\Bigr)\;}
 $$
 
-**Why one row and not twelve.** The piece is one monomial with one coupling and one matrix. The twelve species enter as the entries of the matrix, and a reader who writes twelve separate terms has written the same row expanded. The first convention of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) folds the sum.
+Why one row and not twelve. The piece is one monomial with one coupling and one matrix. The twelve species enter as the entries of the matrix, and a reader who writes twelve separate terms has written the same row expanded. The first convention of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) folds the sum.
 
 **The standing.** The piece is standard and the charge assignment is the content's. What this article adds is the statement that the matrix fixes the table, that the table has no free entry once the hypercharges are fixed, and that the row therefore costs one constant and not twelve.
 
@@ -36,27 +36,27 @@ with $\tilde\Xi$ running over the twelve species and $Q_f$ the entry of the char
 | $e,\mu,\tau$ | $-\tfrac12$ | $-\tfrac12$ | $-1$ |
 | $\nu_e,\nu_\mu,\nu_\tau$ | $+\tfrac12$ | $-\tfrac12$ | $0$ |
 
-**The rule behind the table.** $Q=T_3+Y$, with $T_3$ the weak isospin of the left-handed component and $Y$ the hypercharge. The table is what the assignment produces, and every entry is a rational number fixed by the two columns on its left.
+The rule behind the table. $Q=T_3+Y$, with $T_3$ the weak isospin of the left-handed component and $Y$ the hypercharge. The table is what the assignment produces, and every entry is a rational number fixed by the two columns on its left.
 
-**Why the matrix is diagonal.** The photon couples to the charge and the charge is a property of the species; no charged current flows through the photon at tree level, because the photon is neutral. A flavour-changing photon coupling would need an off-diagonal entry in $Q$, and $Q$ is diagonal in the mass basis by construction.
+Why the matrix is diagonal. The photon couples to the charge and the charge is a property of the species; no charged current flows through the photon at tree level, because the photon is neutral. A flavour-changing photon coupling would need an off-diagonal entry in $Q$, and $Q$ is diagonal in the mass basis by construction.
 
 ## What the Table Fixes
 
-**The charges of the composite states.** A proton is $uud$, so its charge is $\tfrac23+\tfrac23-\tfrac13=+1$; a neutron is $udd$, so $\tfrac23-\tfrac13-\tfrac13=0$. The neutrality of the hydrogen atom is then the statement that the electron's $-1$ cancels the proton's $+1$, and it follows from the same table.
+The charges of the composite states. A proton is $uud$, so its charge is $\tfrac23+\tfrac23-\tfrac13=+1$; a neutron is $udd$, so $\tfrac23-\tfrac13-\tfrac13=0$. The neutrality of the hydrogen atom is then the statement that the electron's $-1$ cancels the proton's $+1$, and it follows from the same table.
 
 **The anomaly conditions.** The sum of the charges over a generation, weighted by colour and by chirality, vanishes. The table is not arbitrary: a different assignment would produce a triangle anomaly and the theory would not be renormalisable. The condition is a constraint on the content and not a piece of the list.
 
-**The relation to the weak couplings.** $e=g\sin\theta_W$. The QED coupling is not independent of the two unbroken ones; it is the combination that survives the rotation, which is why the row costs one constant and not a new pair. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) places $e$ among the eighteen.
+The relation to the weak couplings. $e=g\sin\theta_W$. The QED coupling is not independent of the two unbroken ones; it is the combination that survives the rotation, which is why the row costs one constant and not a new pair. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) places $e$ among the eighteen.
 
-**The charge of the $W$.** The $W$ carries $\pm1$, and its coupling to the photon is not in this row: it is a triple gauge vertex inside the field strength, counted among the six vertices of [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html). The distinction is the same one the census makes everywhere: a fermion–fermion–photon structure is a row, and a three-gauge structure is a vertex.
+The charge of the $W$. The $W$ carries $\pm1$, and its coupling to the photon is not in this row: it is a triple gauge vertex inside the field strength, counted among the six vertices of [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html). The distinction is the same one the census makes everywhere: a fermion–fermion–photon structure is a row, and a three-gauge structure is a vertex.
 
 ## What the Row Does Not Fix
 
-**It does not fix the masses.** The charge matrix is flavour-blind within a charge class: $u$, $c$ and $t$ have the same entry, and the row cannot tell them apart. The masses are nine separate rows from the Yukawa term.
+It does not fix the masses. The charge matrix is flavour-blind within a charge class: $u$, $c$ and $t$ have the same entry, and the row cannot tell them apart. The masses are nine separate rows from the Yukawa term.
 
-**It does not fix the mixing.** The photon coupling is diagonal in the mass basis, so there is no electromagnetic analogue of $V_{\mathrm{CKM}}$. A reader who expects a mixing matrix in QED is expecting the charged current's structure in a place where the gauge field is neutral.
+It does not fix the mixing. The photon coupling is diagonal in the mass basis, so there is no electromagnetic analogue of $V_{\mathrm{CKM}}$. A reader who expects a mixing matrix in QED is expecting the charged current's structure in a place where the gauge field is neutral.
 
-**It does not fix $e$'s value.** The row carries the symbol and not the number; the value is a measurement and belongs to [The Data Boundary](the-data-boundary.html).
+It does not fix $e$'s value. The row carries the symbol and not the number; the value is a measurement and belongs to [The Data Boundary](the-data-boundary.html).
 
 ## Checks
 

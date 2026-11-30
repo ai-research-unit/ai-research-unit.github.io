@@ -240,7 +240,7 @@ The damping is the Hermitian part and the energy is the anti-Hermitian part. A s
 The state module splits into two orthogonal summands, and a Hamiltonian that couples them can be written in the corresponding block form. Let $\tilde\Pi_{\mathrm{id}}$ be the idempotent of one summand and $S=S_1\oplus S_2$ the splitting $S_1=\tilde\Pi_{\mathrm{id}} S$, $S_2=(e_t-\tilde\Pi_{\mathrm{id}})S$. In the module basis, with $\tilde H_\Psi$ Hermitian, the matrix image of the Hamiltonian is
 
 $$
-H = \begin{pmatrix} H_{\mathrm{c}} & V \ V^{*} & H_{\mathrm{nc}}\end{pmatrix},
+H = \begin{pmatrix} H_{\mathrm{c}} & V \\ V^{*} & H_{\mathrm{nc}}\end{pmatrix},
 $$
 
 where $H_{\mathrm{c}}$ governs the first slot, $H_{\mathrm{nc}}$ the second, and $V$ is the off-diagonal entry through which the two are coupled — the entry into which the non-central part $i\vec h_\Psi$ of $\tilde H_\Psi$ enters. The block identity of *The Resolvent Operator*, applied to this splitting, gives the Green's function of the first slot its reduced form,

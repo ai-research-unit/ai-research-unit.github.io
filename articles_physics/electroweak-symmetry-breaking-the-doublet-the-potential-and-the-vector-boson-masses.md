@@ -42,7 +42,7 @@ Three requirements, and one doublet satisfies all three. A scalar sector that br
 The representation. One complex doublet of hypercharge $\tfrac12$,
 
 $$
-\omicron_{\mathrm{pot}}=\begin{pmatrix}\omicron_{\mathrm{pot}}^+\ \omicron_{\mathrm{pot}}^0\end{pmatrix},
+\omicron_{\mathrm{pot}}=\begin{pmatrix}\omicron_{\mathrm{pot}}^+\\ \omicron_{\mathrm{pot}}^0\end{pmatrix},
 \qquad
 Y_{\mathrm{hch}}=\tfrac12 ,
 $$
@@ -97,7 +97,7 @@ The numbers are reproduced and the carrier is not. Three Goldstones and one surv
 The choice is the breaking. Take
 
 $$
-\langle\omicron_{\mathrm{pot}}\rangle=\frac{1}{\sqrt2}\begin{pmatrix}0\ v\end{pmatrix},
+\langle\omicron_{\mathrm{pot}}\rangle=\frac{1}{\sqrt2}\begin{pmatrix}0\\ v\end{pmatrix},
 \qquad
 \langle\omicron_{\mathrm{pot}}^{\dagger}\omicron_{\mathrm{pot}}\rangle=\frac{v^2}{2} .
 $$
@@ -107,7 +107,7 @@ The charged component is set to zero and the neutral one takes the whole value. 
 What the vacuum is not invariant under. The generator $T_3$ does not annihilate it, since $\sigma_3\binom{0}{1}=-\binom{0}{1}$; the hypercharge generator does not either, since $Y_{\mathrm{hch}}=\tfrac12$. Their sum does:
 
 $$
-Q\,\langle\omicron_{\mathrm{pot}}\rangle=\left(T_3+Y\right)\frac{1}{\sqrt2}\begin{pmatrix}0\ v\end{pmatrix}
+Q\,\langle\omicron_{\mathrm{pot}}\rangle=\left(T_3+Y\right)\frac{1}{\sqrt2}\begin{pmatrix}0\\ v\end{pmatrix}
 =\left(-\tfrac12+\tfrac12\right)\langle\omicron_{\mathrm{pot}}\rangle=0 .
 $$
 
@@ -118,7 +118,7 @@ The stationarity check. The minimum conditions $\partial V/\partial\omicron_{\ma
 The shift. Write the field as the vacuum plus an excitation,
 
 $$
-\omicron_{\mathrm{pot}}=\frac{1}{\sqrt2}\begin{pmatrix}0\ v+h\end{pmatrix},
+\omicron_{\mathrm{pot}}=\frac{1}{\sqrt2}\begin{pmatrix}0\\ v+h\end{pmatrix},
 $$
 
 with $h$ real. Substituting into the potential and expanding gives
@@ -277,7 +277,7 @@ The number of Goldstones equals the number of broken generators. The group has f
 The would-be Goldstones are redundant directions. In a generic fixing condition the doublet is
 
 $$
-\omicron_{\mathrm{pot}}=\exp\left(i\sum_a\theta_{\mathrm{gld},a}\tau_a\right)\frac{1}{\sqrt2}\begin{pmatrix}0\ v+h\end{pmatrix},
+\omicron_{\mathrm{pot}}=\exp\left(i\sum_a\theta_{\mathrm{gld},a}\tau_a\right)\frac{1}{\sqrt2}\begin{pmatrix}0\\ v+h\end{pmatrix},
 $$
 
 and the three fields $\xi_a$ are the would-be Goldstones. The angle is $\theta_{\mathrm{gld},a}=\xi_a/v$, a real Goldstone field over the real vacuum expectation value. A local transformation with parameter $\Gamma_a=-\frac{2}{gv}\xi_a$ removes them, at the price of shifting the connections by $\partial\xi/\partial R_{\imath}$. The combination that is invariant is $W_{a,\imath}+\frac{2}{gv}\partial\xi_a/\partial R_{\imath}$, and it is that combination which carries the mass. The Goldstone is not destroyed: it becomes the longitudinal part of the field that absorbed it.

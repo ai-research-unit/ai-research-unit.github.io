@@ -21,21 +21,21 @@ The answer has four parts. One action has the equation as its Euler–Lagrange e
 
 Two boundaries are stated first, because both are ways of overclaiming.
 
-**This is the element-form variational principle.** The field is the element $\tilde\Xi$ and the variation is over that element. The polar variational principle, in which the scale, the angle and the six frame parameters are the variables, is the companion article *The Lagrangian and the Klein–Gordon Equation in Polar Variables*. The two actions are the same functional written in two coordinate systems, and the two articles differ in what can be computed in each.
+This is the element-form variational principle. The field is the element $\tilde\Xi$ and the variation is over that element. The polar variational principle, in which the scale, the angle and the six frame parameters are the variables, is the companion article *The Lagrangian and the Klein–Gordon Equation in Polar Variables*. The two actions are the same functional written in two coordinate systems, and the two articles differ in what can be computed in each.
 
-**Nothing here is new in the physics.** The action is the standard action of a complex scalar field, rewritten in the algebra. It predicts nothing the parent does not predict. What it supplies is a compact statement of the equation, one derivation of three currents, one exact structural statement about the coefficients, and one statement about which bilinear makes the action real.
+Nothing here is new in the physics. The action is the standard action of a complex scalar field, rewritten in the algebra. It predicts nothing the parent does not predict. What it supplies is a compact statement of the equation, one derivation of three currents, one exact structural statement about the coefficients, and one statement about which bilinear makes the action real.
 
-**The two settings, and a correction to the Schrödinger case.** For the Schrödinger equation the corpus distinguishes a constant coefficient (an ordinary differential equation in time, with a closed-form exponential for its solution) from an operator coefficient (a partial differential equation). The Klein–Gordon equation has no constant-coefficient ordinary case: every member of the family is a field equation, because the operator carries the spatial Laplacian whatever the mass term is. The distinction therefore survives only in a weaker form, between a constant mass wave number and a coefficient that varies in space and time, and §*The Two Settings* states it in that form. The closed-form exponential does not disappear; it moves to the conjugate pair, where it exists for the constant coefficient and only there.
+The two settings, and a correction to the Schrödinger case. For the Schrödinger equation the corpus distinguishes a constant coefficient (an ordinary differential equation in time, with a closed-form exponential for its solution) from an operator coefficient (a partial differential equation). The Klein–Gordon equation has no constant-coefficient ordinary case: every member of the family is a field equation, because the operator carries the spatial Laplacian whatever the mass term is. The distinction therefore survives only in a weaker form, between a constant mass wave number and a coefficient that varies in space and time, and §*The Two Settings* states it in that form. The closed-form exponential does not disappear; it moves to the conjugate pair, where it exists for the constant coefficient and only there.
 
-**What survives, and at what size.** One ordinary differential equation does exist for every $\vec\nu_\Phi$: on a Fourier mode of fixed wave vector the conjugate pair of §*Aside: The Conjugate Pair* obeys a $2\times2$ system with constant coefficients and a closed-form block. What does not exist is an ODE for the field, because a general field is a superposition of modes with different $\nu'_t$ and no single exponential propagates all of them. The distinction is the one the Schrödinger article draws, moved from the field to the mode.
+What survives, and at what size. One ordinary differential equation does exist for every $\vec\nu_\Phi$: on a Fourier mode of fixed wave vector the conjugate pair of §*Aside: The Conjugate Pair* obeys a $2\times2$ system with constant coefficients and a closed-form block. What does not exist is an ODE for the field, because a general field is a superposition of modes with different $\nu'_t$ and no single exponential propagates all of them. The distinction is the one the Schrödinger article draws, moved from the field to the mode.
 
 The formalism is that of *The Lagrangian and Hamiltonian Mechanics*, and the action principle is that of *The Non-Quantum Limit of the Action Principle and the Lagrangian*; this article applies the principle to the Klein–Gordon equation in its element form.
 
 ## Conventions
 
-**The conventions are restated here so that every sign below is checkable from this page alone.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace and $\mathbb{B}_{\Phi}$ the anti-Hermitian one. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The measure is $\mathrm{d}^{4}x=\mathrm{d}r'_t\,\mathrm{d}r_x\,\mathrm{d}r_y\,\mathrm{d}r_z$ with $r'_t=c\,t'$, so the material time is a length and no $c$ appears beside a temporal derivative. The four-position is $\tilde R_\Phi=i r'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$. Each symbol is defined where it first appears, and all of them are collected in §*Summary of Notation*.
+The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace and $\mathbb{B}_{\Phi}$ the anti-Hermitian one. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The measure is $\mathrm{d}^{4}x=\mathrm{d}r'_t\,\mathrm{d}r_x\,\mathrm{d}r_y\,\mathrm{d}r_z$ with $r'_t=c\,t'$, so the material time is a length and no $c$ appears beside a temporal derivative. The four-position is $\tilde R_\Phi=i r'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$. Each symbol is defined where it first appears, and all of them are collected in §*Summary of Notation*.
 
-**The d'Alembertian, and the dispersion relation it fixes.** The gradient is $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$ with $R_t=i r'_t$, and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ on the material sector. On a plane wave $\exp\big(-i(\omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r)\big)$ the operator returns $\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$ times the wave, so the equation requires $\omega^{2}=c^{2}\,4\pi^{2}\nu_{\Phi}^{2}+c^{2}\,4\pi^{2}\nu_m^{2}$. That is the parent's dispersion relation, and it fixes the sign of the mass term in the action below.
+The d'Alembertian, and the dispersion relation it fixes. The gradient is $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$ with $R_t=i r'_t$, and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ on the material sector. On a plane wave $\exp\big(-i(\omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r)\big)$ the operator returns $\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$ times the wave, so the equation requires $\omega^{2}=c^{2}\,4\pi^{2}\nu_{\Phi}^{2}+c^{2}\,4\pi^{2}\nu_m^{2}$. That is the parent's dispersion relation, and it fixes the sign of the mass term in the action below.
 ## The Action in Element Form
 
 The action is
@@ -63,7 +63,7 @@ $$
 
 as an element of $\mathbb{B}$, which is eight real equations. The step is exact for every variation: the two kinetic halves are conjugates, so their sum is twice a real part, and the integration by parts moves the derivatives onto the bracket without a boundary term for a variation of compact support.
 
-**The three signs, from one plane wave.** Write the action with coefficients $(a,b,c)$ in front of the temporal kinetic, the spatial kinetic and the mass term. Its Euler–Lagrange equation is $-a\,\partial^{2}_{r'^{2}_t}\tilde\Xi-b\,\Delta_\Phi\tilde\Xi-c\,4\pi^{2}\nu_m^{2}\tilde\Xi=0$. On a mode $\tilde\Xi_0\exp(i(\vec\nu_\Phi\cdot\vec r-2\pi\nu'_t r'_t))$ the bracket becomes $\big(a \nu_t^{\prime\,2}+b \nu_{\Phi}^{2}-c \nu_m^{2}\big)\tilde\Xi$, so the mode condition is
+The three signs, from one plane wave. Write the action with coefficients $(a,b,c)$ in front of the temporal kinetic, the spatial kinetic and the mass term. Its Euler–Lagrange equation is $-a\,\partial^{2}_{r'^{2}_t}\tilde\Xi-b\,\Delta_\Phi\tilde\Xi-c\,4\pi^{2}\nu_m^{2}\tilde\Xi=0$. On a mode $\tilde\Xi_0\exp(i(\vec\nu_\Phi\cdot\vec r-2\pi\nu'_t r'_t))$ the bracket becomes $\big(a \nu_t^{\prime\,2}+b \nu_{\Phi}^{2}-c \nu_m^{2}\big)\tilde\Xi$, so the mode condition is
 
 $$
 a\,\nu_t^{\prime\,2}+b\,\nu_{\Phi}^{2}=c\,\nu_m^{2}.
@@ -71,9 +71,9 @@ $$
 
 The convention fixed in §*Conventions* is $\Box_\Phi=\Delta_\Phi-\partial^{2}_{r'^{2}_t}$, so the equation must read $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}=+\nu_m^{2}$, and the coefficients are $(a,b,c)=(1,-1,1)$: the temporal term with a plus, the spatial term with a minus, the mass term with a minus. Each choice fails on its own: $c=-1$ gives $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}=-\nu_m^{2}$, the wrong branch of the hyperbola, spacelike where the physical branch is timelike; $b=+1$ gives $\nu_t^{\prime\,2}+\nu_{\Phi}^{2}=\nu_m^{2}$, which forces $\nu_t^{\prime\,2}<\nu_m^{2}$ and makes the spatial gradient a negative contribution to the energy; and $a=-1$ gives $-\nu_t^{\prime\,2}-\nu_{\Phi}^{2}=\nu_m^{2}$, which has no real solution at all. The minus on the mass term is also what makes the potential energy positive, and that is the same statement as the branch being the physical one.
 
-**No factor of one half.** The overall normalization is a convention and this article fixes it once: the action above has no $\tfrac12$, so the charge and the energy below carry the constants written and no others. A factor of $\tfrac12$ in front of $S$ multiplies every Noether current by $\tfrac12$ and changes no equation.
+No factor of one half. The overall normalization is a convention and this article fixes it once: the action above has no $\tfrac12$, so the charge and the energy below carry the constants written and no others. A factor of $\tfrac12$ in front of $S$ multiplies every Noether current by $\tfrac12$ and changes no equation.
 
-**The pairing. The two pairings, stated once.** The bilinear $\mathrm{Sc}(A^{*}B)$ is the Hermitian form and the bilinear $\mathrm{Sc}(A^{\natural}B)$ is the quaternionic one. They agree on real coefficients and differ on complex ones, and the difference is not cosmetic. For $A=\sum_{\imath} a_{\imath} e_{\imath}$ with $a_{\imath}$ complex,
+The pairing. The two pairings, stated once. The bilinear $\mathrm{Sc}(A^{*}B)$ is the Hermitian form and the bilinear $\mathrm{Sc}(A^{\natural}B)$ is the quaternionic one. They agree on real coefficients and differ on complex ones, and the difference is not cosmetic. For $A=\sum_{\imath} a_{\imath} e_{\imath}$ with $a_{\imath}$ complex,
 
 $$
 \mathrm{Sc}(A^{*}A)=\sum_{\imath}\lvert a_{\imath}\rvert^{2},
@@ -83,19 +83,19 @@ $$
 
 the first real and equal to the Hermitian norm, the second complex in general. The two expressions are checked by the one computation $\vec e_{\imath}^{*}\vec e_{\imath}=-\vec e_{\imath}^{2}=e_t$ for a spatial unit and $\vec e_{\imath}^{\natural}\vec e_{\imath}=+\vec e_t$, the two signs of the two conjugations. The first sum is a sum of squares of moduli; the second is a sum of squares of complex numbers, whose real part is $\sum_{\imath}(u_{\imath}^{2}-v_{\imath}^{2})$ for $a_{\imath}=u_{\imath}+i v_{\imath}$ and is negative whenever the imaginary parts dominate.
 
-**The second pairing fails in two ways worth separating, and the quaternionic reading of it is the reason it is tried.**
+The second pairing fails in two ways worth separating, and the quaternionic reading of it is the reason it is tried.
 
 **It is not real.** For $\partial_{r'_t}\tilde\Xi=(1+i)e_t$ at one event, $\mathrm{Sc}(A^{\natural}A)=(1+i)^{2}=2i$, whose real part is zero while the field's rate of change is not. A Lagrangian that vanishes on a nonzero rate of change is not a Lagrangian for that rate of change.
 
-**Its real part is not positive.** For $A=(1+i)e_t$ and $A'=(1-i)e_t$ the two values $2i$ and $-2i$ differ only in sign, so no choice of overall sign makes $\mathrm{Re}\,\mathrm{Sc}(A^{\natural}A)$ a sum of squares. The kinetic energy of the resulting theory would be indefinite already for one coefficient, before any interaction is added and before the spatial part is counted.
+Its real part is not positive. For $A=(1+i)e_t$ and $A'=(1-i)e_t$ the two values $2i$ and $-2i$ differ only in sign, so no choice of overall sign makes $\mathrm{Re}\,\mathrm{Sc}(A^{\natural}A)$ a sum of squares. The kinetic energy of the resulting theory would be indefinite already for one coefficient, before any interaction is added and before the spatial part is counted.
 
-**Why the quaternionic reading looks right, and why it is unavailable here.** For a field with real quaternionic coefficients the two readings coincide, $a_{\imath}^{2}=\lvert a_{\imath}\rvert^{2}$, and $\mathrm{Sc}(A^{\natural}A)$ is then a genuine sum of squares. The Klein–Gordon field of this corpus has complex coefficients: it is $\mathbb{C}^{4}$-valued, and the parent's scalar case is the one complex coefficient $\Xi_t$. With four complex coefficients the equality $a^{2}=\lvert a\rvert^{2}$ fails for every coefficient whose phase is not $0$ or $\pi$, which is almost every field. The Hermitian pairing is the one that survives, and it is also the pairing the parent uses for the density, $\rho_{\mathrm{num}}=\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$.
+Why the quaternionic reading looks right, and why it is unavailable here. For a field with real quaternionic coefficients the two readings coincide, $a_{\imath}^{2}=\lvert a_{\imath}\rvert^{2}$, and $\mathrm{Sc}(A^{\natural}A)$ is then a genuine sum of squares. The Klein–Gordon field of this corpus has complex coefficients: it is $\mathbb{C}^{4}$-valued, and the parent's scalar case is the one complex coefficient $\Xi_t$. With four complex coefficients the equality $a^{2}=\lvert a\rvert^{2}$ fails for every coefficient whose phase is not $0$ or $\pi$, which is almost every field. The Hermitian pairing is the one that survives, and it is also the pairing the parent uses for the density, $\rho_{\mathrm{num}}=\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$.
 
-**What the pairing does not decide.** It fixes the density's reality and nothing about the potential. Which potentials are admissible is the selection rule, and it is read on the potential's type and not on the pairing's (§*The Structural Consequence: Four Scalar Actions*).
+What the pairing does not decide. It fixes the density's reality and nothing about the potential. Which potentials are admissible is the selection rule, and it is read on the potential's type and not on the pairing's (§*The Structural Consequence: Four Scalar Actions*).
 
-**The type of the coefficient. The kinetic term is real.** Every term of the display has the form $\mathrm{Sc}(A^{*}A)$ with $A$ one of the derivatives, and $\mathrm{Sc}(A^{*}A)=\sum_{\imath}\lvert a_{\imath}\rvert^{2}$ is real and non-negative. The kinetic part of the Lagrangian is the difference of two such sums, real term by term. Its temporal part is positive and its spatial part enters with a minus, which is the metric and not an ambiguity: a boost of the four-gradient reverses one sign and not the other.
+The type of the coefficient. The kinetic term is real. Every term of the display has the form $\mathrm{Sc}(A^{*}A)$ with $A$ one of the derivatives, and $\mathrm{Sc}(A^{*}A)=\sum_{\imath}\lvert a_{\imath}\rvert^{2}$ is real and non-negative. The kinetic part of the Lagrangian is the difference of two such sums, real term by term. Its temporal part is positive and its spatial part enters with a minus, which is the metric and not an ambiguity: a boost of the four-gradient reverses one sign and not the other.
 
-**The potential term is real.** Write the coefficient as $\tilde M\in\mathbb{B}_{\Psi}$, Hermitian, with $\tilde M=4\pi^{2}\nu_m^{2}e_t$ for the free field. Then
+The potential term is real. Write the coefficient as $\tilde M\in\mathbb{B}_{\Psi}$, Hermitian, with $\tilde M=4\pi^{2}\nu_m^{2}e_t$ for the free field. Then
 
 $$
 (\tilde\Xi^{*}\tilde M\tilde\Xi)^{*}=\tilde\Xi^{*}\tilde M^{*}\tilde\Xi=\tilde\Xi^{*}\tilde M\tilde\Xi,
@@ -103,9 +103,9 @@ $$
 
 using $(\tilde\Xi^{*})^{*}=\tilde\Xi$ and $\tilde M^{*}=\tilde M$. So the density is Hermitian, and a Hermitian element has a real scalar part, because $\mathbb{B}_{\Psi}$ is the real-linear span of $e_t$ and $i\vec e_{\imath}$. The potential density is therefore real for every Hermitian coefficient, central or not. With $\tilde M=4\pi^{2}\nu_m^{2}e_t$ it is $\nu_m^{2}\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, and the action is real.
 
-**The selection rule. Not at issue here.** The potential is $\tilde M=4\pi^{2}\nu_m^{2}e_t$, central and Hermitian at once, so both sectors pass the test and no sector is excluded. The general potential is the momentum article's subject.
+The selection rule. Not at issue here. The potential is $\tilde M=4\pi^{2}\nu_m^{2}e_t$, central and Hermitian at once, so both sectors pass the test and no sector is excluded. The general potential is the momentum article's subject.
 
-**What reality does not buy. Not at issue here.** The article claims that the density is real and positive; the gap between a real action and a real spectrum opens only where the potential is a free element, which is the momentum reading.
+What reality does not buy. Not at issue here. The article claims that the density is real and positive; the gap between a real action and a real spectrum opens only where the potential is a free element, which is the momentum reading.
 
 ### The Two Settings
 
@@ -119,7 +119,7 @@ The parent distinguishes two objects and this article inherits the distinction i
 
 ## The Variation
 
-**Vary the conjugate and integrate by parts.** The variation is taken with respect to $\tilde\Xi^{*}$, the two halves of a complex field being independent variables of the real functional. Writing $\partial_t=\partial_{r'_t}$ and summing over the spatial slots with their metric signs, the variation of the display of the previous section is
+Vary the conjugate and integrate by parts. The variation is taken with respect to $\tilde\Xi^{*}$, the two halves of a complex field being independent variables of the real functional. Writing $\partial_t=\partial_{r'_t}$ and summing over the spatial slots with their metric signs, the variation of the display of the previous section is
 
 $$
 \delta S=\int\mathrm{d}^{4}x\;\mathrm{Sc}\Bigl[(\partial_t\,\delta\tilde\Xi)^{*}\partial_t\tilde\Xi-\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\,\delta\tilde\Xi)^{*}\partial_{\imath}\tilde\Xi-4\pi^{2}\nu_m^{2}\,\delta\tilde\Xi^{*}\tilde\Xi\Bigr].
@@ -136,7 +136,7 @@ with the spatial second derivative carrying the plus that the metric sign and th
 
 **The boundary term.** On a region whose boundary is held fixed, $\delta\tilde\Xi^{*}=0$ there and the surface term vanishes; on a region that extends to infinity the flux is killed by the fall-off of a solution. The two sentences are the whole of the boundary discussion, and the corpus uses the second.
 
-**The equation is recovered, not assumed.** The bracket is $\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi$ with $\Box_\Phi=\Delta_\Phi-\partial_t^{2}$. Stationarity for every $\delta\tilde\Xi^{*}$ forces the bracket to vanish: if it did not, choosing $\delta\tilde\Xi^{*}$ equal to the bracket itself would make $\mathrm{Sc}(\delta\tilde\Xi^{*}\cdot\text{bracket})=\sum_{\imath}\lvert\text{bracket}_{\imath}\rvert^{2}>0$. Hence
+The equation is recovered, not assumed. The bracket is $\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi$ with $\Box_\Phi=\Delta_\Phi-\partial_t^{2}$. Stationarity for every $\delta\tilde\Xi^{*}$ forces the bracket to vanish: if it did not, choosing $\delta\tilde\Xi^{*}$ equal to the bracket itself would make $\mathrm{Sc}(\delta\tilde\Xi^{*}\cdot\text{bracket})=\sum_{\imath}\lvert\text{bracket}_{\imath}\rvert^{2}>0$. Hence
 
 $$
 \bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0,
@@ -148,15 +148,15 @@ the parent's equation, with the mass term's sign fixed by the dispersion relatio
 
 **The count.** One element $\tilde\Xi$, eight real components, one second-order equation per component, and momenta that are the velocities. The relation is invertible, so there is no primary constraint, no Dirac bracket and no constraint surface.
 
-**Why the absence is the reference case.** The Proca readings have the Lorenz condition, the representative readings have their Gauss laws, the sigma model has its unit surface, and the first-order readings have their second-class pairs. **The scalar has none**, and each of those constraints is easiest to read against this article, where the canonical structure is the simplest in the family.
+Why the absence is the reference case. The Proca readings have the Lorenz condition, the representative readings have their Gauss laws, the sigma model has its unit surface, and the first-order readings have their second-class pairs. **The scalar has none**, and each of those constraints is easiest to read against this article, where the canonical structure is the simplest in the family.
 
-**The one thing that looks like a constraint and is not.** The reality of the density. Reality is a property of the functional and is checked term by term in the action section; it restricts nothing in the variation, and a complex density would be a different action and not an inadmissible configuration.
+The one thing that looks like a constraint and is not. The reality of the density. Reality is a property of the functional and is checked term by term in the action section; it restricts nothing in the variation, and a complex density would be a different action and not an inadmissible configuration.
 
-**What the section does not claim.** It does not claim the theory is trivial, only that its action imposes no relation among the canonical variables. The four scalar actions of the structural consequence inherit that property one by one, which is why the separation into components costs no constraint anywhere.
+What the section does not claim. It does not claim the theory is trivial, only that its action imposes no relation among the canonical variables. The four scalar actions of the structural consequence inherit that property one by one, which is why the separation into components costs no constraint anywhere.
 
 ## The Structural Consequence: Four Scalar Actions
 
-**The spin-zero action is one scalar action.** The field is central, so the Lagrangian is the ordinary complex scalar Lagrangian and the sum below has one term. The separation that follows is exact on the whole algebra, and it is recorded because it is what the restriction rules out: four terms with no cross term are four independent fields, each with its own density, its own charge and its own action, and the carrier admits one.
+The spin-zero action is one scalar action. The field is central, so the Lagrangian is the ordinary complex scalar Lagrangian and the sum below has one term. The separation that follows is exact on the whole algebra, and it is recorded because it is what the restriction rules out: four terms with no cross term are four independent fields, each with its own density, its own charge and its own action, and the carrier admits one.
 
 **The separation.** By $\mathrm{Sc}(A^{*}A)=\sum_{\imath}\lvert a_{\imath}\rvert^{2}$ applied to $A=\partial\tilde\Xi$, and by the same identity applied to $\tilde\Xi$ itself, every term of the Lagrangian is a sum over the four coefficients,
 
@@ -174,7 +174,7 @@ $$
 
 where $S$ on the right is the scalar action of one complex coefficient. There are no cross terms, because the four units are orthogonal for the Hermitian pairing and every off-diagonal product $\vec e_{\imath}^{*}\vec e_{\jmath}$ with ${\imath}\neq\jmath$ is a spatial unit and has no scalar part.
 
-**What follows for the equation.** On the centre there is one coefficient, one action and one solution set $S$. On the whole algebra the four coefficients are independent and the solution space is $\mathbb{C}^{4}\otimes_{\mathbb{C}}S$, which is four fields; the parent's §*A value outside the centre, and the four equations* is the same statement read on the equation. The variational form adds the reason: the independence is the orthogonality of the four units under the pairing, so no choice of coefficients can produce a coupling that the Lagrangian does not contain.
+What follows for the equation. On the centre there is one coefficient, one action and one solution set $S$. On the whole algebra the four coefficients are independent and the solution space is $\mathbb{C}^{4}\otimes_{\mathbb{C}}S$, which is four fields; the parent's §*A value outside the centre, and the four equations* is the same statement read on the equation. The variational form adds the reason: the independence is the orthogonality of the four units under the pairing, so no choice of coefficients can produce a coupling that the Lagrangian does not contain.
 
 **What breaks it.** A non-central Hermitian coefficient $\tilde M$ in the potential term does couple the coefficients. Left multiplication by $\tilde M$ is a real-linear map of $\mathbb{B}$, Hermitian for the $\mathrm{Sc}$ pairing when $\tilde M$ is Hermitian, so the potential term is still real, but it is now a Hermitian $4\times4$ matrix in the basis $e_{\imath}$ rather than four numbers. The equation keeps its form, $\left(\Box_\Phi-\tilde M\right)\tilde\Xi=0$, and the four copies become four coupled channels. For a constant $\tilde M$ the plane-wave problem becomes the eigenvalue problem $(\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, whose four branches are the four eigenvalues. The free field is the case in which $\tilde M$ is central and the branches coincide.
 
@@ -200,7 +200,7 @@ $$
 
 which vanishes on every solution. The identity is exact off shell: its right side is the equation contracted with $\tilde\Xi^{*}$ and projected on the scalar part, so it is zero exactly when the bracket is.
 
-**Where the factor comes from.** On the positive-frequency mode $\Xi_t=A\exp(-2\pi i\nu'_t r'_t)$ the derivative is $\partial_{r'_t}\Xi_t=-2\pi i\nu'_t\Xi_t$ with $2\pi\nu'_t=\omega/c$, so $i(\partial_{r'_t}\Xi_t)^{*}\Xi_t=-2\pi\nu'_t\lvert A\rvert^{2}$ and the temporal component is $j_{r'_t}=-4\pi\nu'_t\lvert A\rvert^{2}$. The parent's density on the same mode is
+Where the factor comes from. On the positive-frequency mode $\Xi_t=A\exp(-2\pi i\nu'_t r'_t)$ the derivative is $\partial_{r'_t}\Xi_t=-2\pi i\nu'_t\Xi_t$ with $2\pi\nu'_t=\omega/c$, so $i(\partial_{r'_t}\Xi_t)^{*}\Xi_t=-2\pi\nu'_t\lvert A\rvert^{2}$ and the temporal component is $j_{r'_t}=-4\pi\nu'_t\lvert A\rvert^{2}$. The parent's density on the same mode is
 
 $$
 \rho_{\mathrm{chg}}=\frac{i}{4\pi\nu_m}\big(\Xi_t^{*}\partial_{r'_t}\Xi_t-\Xi_t\partial_{r'_t}\Xi_t^{*}\big)
@@ -209,7 +209,7 @@ $$
 
 so the ratio is exactly $-2\nu_m$ and the two normalisations account for it: the current here is twice the real part of one product, and the parent's density carries the factor $i/(2\nu_m)$.
 
-**The relation to the parent's current.** For a central field $\tilde\Xi=\Xi_t e_t$ the statement is uniform,
+The relation to the parent's current. For a central field $\tilde\Xi=\Xi_t e_t$ the statement is uniform,
 
 $$
 j_{r'_t}=-4\pi\nu_m\,\rho_{\mathrm{chg}} ,
@@ -217,7 +217,7 @@ $$
 
 with the factor computed above and not fitted. The constant is a normalization convention. The sign is not: it is the sign of the action, and it is the same for every field.
 
-**The defect is visible here.** The density of the action's Noether charge changes sign with the branch, exactly as the parent's does, and for the same reason. On $\tilde\Xi=A e^{-i\omega r'_t/c}$ with $\omega>0$ it is $-2(\omega/c)\lvert A\rvert^{2}$ and on the other branch it is $+2(\omega/c)\lvert A\rvert^{2}$. So the variational principle does not repair the negative-probability problem; it locates the problem in the symmetry current, where it is one line of computation. What the action adds is the converse: a symmetry whose charge is indefinite is a symmetry whose generator is not a number operator, and that is the algebraic content of the parent's §*The Conserved Current and the Two Defects*.
+The defect is visible here. The density of the action's Noether charge changes sign with the branch, exactly as the parent's does, and for the same reason. On $\tilde\Xi=A e^{-i\omega r'_t/c}$ with $\omega>0$ it is $-2(\omega/c)\lvert A\rvert^{2}$ and on the other branch it is $+2(\omega/c)\lvert A\rvert^{2}$. So the variational principle does not repair the negative-probability problem; it locates the problem in the symmetry current, where it is one line of computation. What the action adds is the converse: a symmetry whose charge is indefinite is a symmetry whose generator is not a number operator, and that is the algebraic content of the parent's §*The Conserved Current and the Two Defects*.
 
 ### Time translation: the energy
 
@@ -229,9 +229,9 @@ $$
 
 which is the Hamiltonian of the previous section and is non-negative term by term.
 
-**The contrast with the charge.** The energy is positive on both branches and the charge is not, and the difference is not a matter of normalization. The energy density is a sum of four moduli squared per coefficient; the charge density is a difference of two products of the field and its rate. A plane wave checks both: with $\tilde\Xi=A e^{-i\omega r'_t/c}$ at $\vec\nu_\Phi=0$ the energy density is $\big(\omega^{2}/c^{2}+\nu_m^{2}\big)\lvert A\rvert^{2}$, the same for $+\omega$ and $-\omega$, while the charge density flips sign. So the two defects of the parent are one defect: what fails is the charge, and the energy is what shows that the failure is not a failure of positivity of the theory.
+The contrast with the charge. The energy is positive on both branches and the charge is not, and the difference is not a matter of normalization. The energy density is a sum of four moduli squared per coefficient; the charge density is a difference of two products of the field and its rate. A plane wave checks both: with $\tilde\Xi=A e^{-i\omega r'_t/c}$ at $\vec\nu_\Phi=0$ the energy density is $\big(\omega^{2}/c^{2}+\nu_m^{2}\big)\lvert A\rvert^{2}$, the same for $+\omega$ and $-\omega$, while the charge density flips sign. So the two defects of the parent are one defect: what fails is the charge, and the energy is what shows that the failure is not a failure of positivity of the theory.
 
-**The factor of two, and the trace.** With the convention $2\,\mathrm{Sc}(\tilde Q)=2Q_t$ the energy density is $\mathrm{Sc}\big[(\partial_{r'_t}\tilde\Xi)^{*}\partial_{r'_t}\tilde\Xi+\dots\big]$, which is the form the stress tensor article uses. The two expressions differ by the convention and by nothing else.
+The factor of two, and the trace. With the convention $2\,\mathrm{Sc}(\tilde Q)=2Q_t$ the energy density is $\mathrm{Sc}\big[(\partial_{r'_t}\tilde\Xi)^{*}\partial_{r'_t}\tilde\Xi+\dots\big]$, which is the form the stress tensor article uses. The two expressions differ by the convention and by nothing else.
 
 ### Space translations and rotations: the stress
 
@@ -243,7 +243,7 @@ $$
 
 with $\delta$ the metric of the display in §*The Action in Element Form*, $\mathcal{L}$ the Lagrangian density, and the index pair read with that metric.
 
-**Where the tensor comes from.** The Lagrangian depends on $\tilde\Xi$ and its first derivatives and on no coordinate, so it is invariant under $r_{\imath}\mapsto r_{\imath}+\epsilon_{\imath}$ with constant $\epsilon_{\imath}$, and the Noether current of that translation is
+Where the tensor comes from. The Lagrangian depends on $\tilde\Xi$ and its first derivatives and on no coordinate, so it is invariant under $r_{\imath}\mapsto r_{\imath}+\epsilon_{\imath}$ with constant $\epsilon_{\imath}$, and the Noether current of that translation is
 
 $$
 T_{\imath\jmath}=\mathrm{Sc}\big[(\partial_{\imath}\tilde\Xi)^{*}\partial_{\jmath}\tilde\Xi+(\partial_{\jmath}\tilde\Xi)^{*}\partial_{\imath}\tilde\Xi\big]-\delta_{\imath\jmath}\mathcal{L},
@@ -271,11 +271,11 @@ The ledger is short and it is the reason the article is worth writing.
 
 ## Open Questions
 
-**The current of a general field.** The phase current is a bilinear of the element, and it is additive over the coefficients of a value outside the centre by the identity of §*The Action on the Carrier and on the Algebra*. The parent's §*General Fields* records a second reading, which puts the current in the vector slots of $\mathbb{B}_{\Phi}$ and finds no diagonal term there. The two readings cannot both be the conserved current of a sector-valued element, and this article's variational derivation does not decide between them: it produces the additive one because the action is additive.
+The current of a general field. The phase current is a bilinear of the element, and it is additive over the coefficients of a value outside the centre by the identity of §*The Action on the Carrier and on the Algebra*. The parent's §*General Fields* records a second reading, which puts the current in the vector slots of $\mathbb{B}_{\Phi}$ and finds no diagonal term there. The two readings cannot both be the conserved current of a sector-valued element, and this article's variational derivation does not decide between them: it produces the additive one because the action is additive.
 
-**The stress tensor and its improvement.** The tensor of §*Space Translations and Rotations* is the canonical one. Whether it agrees with the tensor of *The Quantum Stress Tensor of the Biquaternion Scalar Field*, and whether the massless case needs the improvement term that makes the trace vanish, is a comparison this article does not make. The conformal article's improved trace is the object to compare against.
+The stress tensor and its improvement. The tensor of §*Space Translations and Rotations* is the canonical one. Whether it agrees with the tensor of *The Quantum Stress Tensor of the Biquaternion Scalar Field*, and whether the massless case needs the improvement term that makes the trace vanish, is a comparison this article does not make. The conformal article's improved trace is the object to compare against.
 
-**The carrier under a non-central coefficient.** The free equation preserves the carrier: it maps $\mathbb{B}$ to $\mathbb{B}$ and each minimal left ideal to itself, since the operator is central. A non-central Hermitian $\tilde M$ acts by left multiplication and does not commute with a right ideal, so a field started in a Peirce carrier leaves it. Whether the physical restriction to a carrier survives an external potential, and in which representation, is the Klein–Gordon form of the closure question.
+The carrier under a non-central coefficient. The free equation preserves the carrier: it maps $\mathbb{B}$ to $\mathbb{B}$ and each minimal left ideal to itself, since the operator is central. A non-central Hermitian $\tilde M$ acts by left multiplication and does not commute with a right ideal, so a field started in a Peirce carrier leaves it. Whether the physical restriction to a carrier survives an external potential, and in which representation, is the Klein–Gordon form of the closure question.
 
 ## Summary
 
@@ -335,7 +335,7 @@ The second-order structure appears in the variational principle as the conjugate
 
 The equation is second order in the material time, so the action is second order in the velocity and the canonical momentum is not the field but its conjugate. This section states the Legendre transform, because it is the closest analogue in this problem of the parent Schrödinger article's two writings, and because it is where the closed-form exponential survives.
 
-**The momentum and the Hamiltonian.** With $\Pi_\Xi=(\partial_{r'_t}\tilde\Xi)^{*}$ the conjugate in the sense $\delta L=2\,\mathrm{Re}\,\mathrm{Sc}(\Pi_\Xi\,\delta\tilde\Xi)$, the Hamiltonian is
+The momentum and the Hamiltonian. With $\Pi_\Xi=(\partial_{r'_t}\tilde\Xi)^{*}$ the conjugate in the sense $\delta L=2\,\mathrm{Re}\,\mathrm{Sc}(\Pi_\Xi\,\delta\tilde\Xi)$, the Hamiltonian is
 
 $$
 H=\int\mathrm{d}^{3}x\;\mathrm{Sc}\Big[\Pi_\Xi^{*}\Pi_\Xi+\sum_{\imath\in\{x,y,z\}}(\partial_{r_k}\tilde\Xi)^{*}\partial_{r_k}\tilde\Xi+4\pi^{2}\nu_m^{2}\tilde\Xi^{*}\tilde\Xi\Big],
@@ -349,7 +349,7 @@ $$
 
 **Its equations.** Varying $\Pi_\Xi^{*}$ gives $\partial_{r'_t}\tilde\Xi=\Pi_\Xi$ and varying $\tilde\Xi^{*}$ gives $\partial_{r'_t}\Pi_\Xi=\sum_{\imath\in\{x,y,z\}}\partial^{2}_{r_k}\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$, and the two together return the Klein–Gordon equation on elimination. The elimination is exact: differentiating the first equation in $r'_t$ and substituting the second gives $\partial^{2}_{r'^{2}_t}\tilde\Xi=\Delta_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$, which is $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0$.
 
-**Why there is no second writing of the element.** The parent's Schrödinger article has two writings of one equation, with $\tilde H_\Psi$ and with $-i\tilde H_\Psi$, and both are linear in the field. The Klein–Gordon operator admits no such pair, and the parent says why in §*The Lanczos Family and the Spin-0 Member*: a first-order operator $\tilde\nabla_\Phi+\tilde F$ squares to $\Box_\Phi+(\tilde F,\tilde F)+2i(\tilde F,\vec\nabla_\Phi)$, and the cross term cannot be removed while the mass is kept. The first-order readings that do exist are two and neither is a rewriting of one element: the conjugate pair above, which doubles the state, and the spinor square root of the Dirac article, which doubles the carrier. The two doublings are different in kind. The pair keeps one element per coefficient and adds its rate, so the carrier is unchanged and the state space doubles. The root keeps one datum per coefficient and enlarges the carrier to a minimal left ideal and its conjugate, so the number of data per coefficient is unchanged. A second writing of the same element would be neither. The variational principle displays the first of them, since $\Pi_\Xi$ is a second element and the pair $(\tilde\Xi,\Pi_\Xi)$ is the pair the equation needs.
+Why there is no second writing of the element. The parent's Schrödinger article has two writings of one equation, with $\tilde H_\Psi$ and with $-i\tilde H_\Psi$, and both are linear in the field. The Klein–Gordon operator admits no such pair, and the parent says why in §*The Lanczos Family and the Spin-0 Member*: a first-order operator $\tilde\nabla_\Phi+\tilde F$ squares to $\Box_\Phi+(\tilde F,\tilde F)+2i(\tilde F,\vec\nabla_\Phi)$, and the cross term cannot be removed while the mass is kept. The first-order readings that do exist are two and neither is a rewriting of one element: the conjugate pair above, which doubles the state, and the spinor square root of the Dirac article, which doubles the carrier. The two doublings are different in kind. The pair keeps one element per coefficient and adds its rate, so the carrier is unchanged and the state space doubles. The root keeps one datum per coefficient and enlarges the carrier to a minimal left ideal and its conjugate, so the number of data per coefficient is unchanged. A second writing of the same element would be neither. The variational principle displays the first of them, since $\Pi_\Xi$ is a second element and the pair $(\tilde\Xi,\Pi_\Xi)$ is the pair the equation needs.
 
 **The closed form.** For a constant $\nu_m$ and a constant coefficient the pair propagates in closed form. On a plane-wave component of wave vector $\vec\nu_\Phi$ the pair obeys $\partial_{r'_t}\tilde\Xi=\Pi_\Xi$ and $\partial_{r'_t}\Pi_\Xi=-(\kappa^{2}+4\pi^{2}\nu_m^{2})\tilde\Xi$ with $\kappa^{2}=4\pi^{2}\nu_{\Phi}^{2}$, so with $2\pi\nu'_t=\sqrt{\kappa^{2}+4\pi^{2}\nu_m^{2}}$,
 
@@ -366,7 +366,7 @@ which is the parent's two frequency branches $e^{\pm 2\pi i\nu'_t r'_t}$ recombi
 
 **The variation.** The difference quotient of the action was compared with $2\,\mathrm{Re}\int\mathrm{Sc}[\delta\tilde\Xi^{*}(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi]$ on a periodic grid with a random biquaternion field and a random complex variation, and the two agreed to ten significant figures. The step is also exact on paper: the kinetic halves are conjugates and the boundary term of the integration by parts vanishes for a variation of compact support.
 
-**The reality of the action.** The imaginary part of $S$ vanished identically on every field tried, which is the numerical form of the statement that both terms are Hermitian and that $\mathrm{Sc}$ of a Hermitian element is real.
+The reality of the action. The imaginary part of $S$ vanished identically on every field tried, which is the numerical form of the statement that both terms are Hermitian and that $\mathrm{Sc}$ of a Hermitian element is real.
 
 **The current.** The identity $\sum_{\imath}\partial_{\imath} j_{\imath}=-2\,\mathrm{Im}\,\mathrm{Sc}[\tilde\Xi^{*}(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi]$ was checked off shell on a grid with four modes, where the two sides agreed to $10^{-13}$ at every point, and on an exact solution, where the divergence was zero to machine precision. The ratio $j_{r'_t}/\rho_{\mathrm{chg}}=-4\pi\nu_m$ was checked on the mode $\omega=2$, $2\pi\nu_{x}=1$, $2\pi\nu_m=\sqrt3$ in one length unit, where it came out $-2\sqrt3$ and the derivation of §*The Noether Currents* explains why.
 

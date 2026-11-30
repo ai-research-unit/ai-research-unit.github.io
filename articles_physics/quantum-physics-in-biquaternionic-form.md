@@ -76,11 +76,11 @@ where $\vec u = u_x \vec e_x + u_y \vec e_y + u_z \vec e_z$ is a unit pure real 
 
 **Properties of the idempotents:**
 
-1. **Hermitian:** $\tilde\Pi_{\mathrm{id},1,2}^{*} = \tilde\Pi_{\mathrm{id},1,2}$.
-2. **Idempotent:** $\tilde\Pi_{\mathrm{id},1,2}^2 = \tilde\Pi_{\mathrm{id},1,2}$.
-3. **Unit scalar part:** $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2}) = \tfrac12$.
-4. **Complementary:** $\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2} = e_t$, and $\tilde\Pi_{\mathrm{id},1} \tilde\Pi_{\mathrm{id},2} = 0 = \tilde\Pi_{\mathrm{id},2} \tilde\Pi_{\mathrm{id},1}$.
-5. **Zero divisors:** $\langle\tilde\Pi_{\mathrm{id},1,2}\rangle_{\natural} = 0$.
+1. Hermitian: $\tilde\Pi_{\mathrm{id},1,2}^{*} = \tilde\Pi_{\mathrm{id},1,2}$.
+2. Idempotent: $\tilde\Pi_{\mathrm{id},1,2}^2 = \tilde\Pi_{\mathrm{id},1,2}$.
+3. Unit scalar part: $\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2}) = \tfrac12$.
+4. Complementary: $\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2} = e_t$, and $\tilde\Pi_{\mathrm{id},1} \tilde\Pi_{\mathrm{id},2} = 0 = \tilde\Pi_{\mathrm{id},2} \tilde\Pi_{\mathrm{id},1}$.
+5. Zero divisors: $\langle\tilde\Pi_{\mathrm{id},1,2}\rangle_{\natural} = 0$.
 
 The **parametrization** is by the unit sphere $S^2 \subset \mathbb{R}^3$: the direction $\vec u$ determines the idempotent $\tilde\Pi_{\mathrm{id},1}(\vec u)$ uniquely, and the complementary idempotent $\tilde\Pi_{\mathrm{id},2}(\vec u) = \tilde\Pi_{\mathrm{id},1}(-\vec u)$ corresponds to the opposite direction.
 
@@ -129,7 +129,7 @@ $$
 
 So the Bloch ball is the intersection of the affine hyperplane $\{\mathrm{Sc} = \tfrac{1}{2}\}$ with the **future light cone** of the biquaternion norm. The pure states form the boundary of the cone, which is also the set of zero divisors of $\mathbb{B}_{\Psi}$ at the normalisation $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$.
 
-This is a clean geometric characterization: **states are the positive elements of the future light cone of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$; pure states are the normalised elements on the cone itself.**
+This is a clean geometric characterization: states are the positive elements of the future light cone of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$; pure states are the normalised elements on the cone itself.
 
 ## Observables
 
@@ -157,7 +157,7 @@ $$
 
 The eigenvalues are $\eta_{\pm}$, and the eigenvectors are the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u_\Psi)$. So every Hermitian element of $\mathbb{B}_{\Psi}$ has a spectral decomposition in terms of idempotents.
 
-**Observables with no scalar part.** The Hermitian elements $i\vec h_\Psi$ (with $h_t = 0$) are the analogs of the scalar-free observables of the qubit (the Pauli matrices). They have eigenvalues $\pm|\vec h_\Psi|$ and eigenvectors $\tilde\Pi_{\mathrm{id},1,2}(\vec u_\Psi)$.
+Observables with no scalar part. The Hermitian elements $i\vec h_\Psi$ (with $h_t = 0$) are the analogs of the scalar-free observables of the qubit (the Pauli matrices). They have eigenvalues $\pm|\vec h_\Psi|$ and eigenvectors $\tilde\Pi_{\mathrm{id},1,2}(\vec u_\Psi)$.
 
 ### Compatibility
 
@@ -240,7 +240,7 @@ So the state collapses to the idempotent associated with the outcome. This is th
 
 ### Normalisation and the Scalar Part
 
-**Why the unit weight is $\tfrac12$ and not $1$.** The factor is forced by idempotency. Write a rank-one projection as $\tilde\Pi_{\mathrm{id}}=\alpha(e_t+i\vec u)$ with $\vec u$ a unit pure real quaternion. Since $e_t$ is central and $\vec u^2=-e_t$,
+Why the unit weight is $\tfrac12$ and not $1$. The factor is forced by idempotency. Write a rank-one projection as $\tilde\Pi_{\mathrm{id}}=\alpha(e_t+i\vec u)$ with $\vec u$ a unit pure real quaternion. Since $e_t$ is central and $\vec u^2=-e_t$,
 
 $$
 \tilde\Pi_{\mathrm{id}}^2=\alpha^2\left(e_t^2+2i\vec u+(i\vec u)^2\right)=2\alpha^2\,\tilde\Pi_{\mathrm{id}},
@@ -260,13 +260,13 @@ the star being inert because both arguments are Hermitian. The matrix image carr
 
 ### The Schrödinger Picture
 
-**Time evolution of a pure state.** A pure state is an idempotent $\tilde\Pi_{\mathrm{id}} = \tfrac{1}{2}(e_t + i\vec u)$. It evolves in time by conjugation with a one-parameter group of $*$-unitary elements:
+Time evolution of a pure state. A pure state is an idempotent $\tilde\Pi_{\mathrm{id}} = \tfrac{1}{2}(e_t + i\vec u)$. It evolves in time by conjugation with a one-parameter group of $*$-unitary elements:
 
 $$
 \tilde\Pi_{\mathrm{id}}(r'_t) = \tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id}}(0)\,\tilde Q(r'_t)^{*},
 $$
 
-where $r'_t=c\,t'$ is the coordinate time carried as a length (*Physics Units and Common Elements Conventions*) and $\tilde Q(r'_t)$ is a **$*$-unitary biquaternion**, $\tilde Q\tilde Q^{*} = e_t$, satisfying the **Schrödinger equation**
+where $r'_t=c\,t'$ is the coordinate time carried as a length (*Physics Units and Common Elements Conventions*) and $\tilde Q(r'_t)$ is a $*$-unitary biquaternion, $\tilde Q\tilde Q^{*} = e_t$, satisfying the **Schrödinger equation**
 
 $$i\,\frac{h}{2\pi}\,c\,\frac{d}{dr'_{t}}\tilde Q(r'_t) = \tilde H_\Psi\,\tilde Q(r'_t), \qquad \tilde Q(0) = e_t,
 $$
@@ -283,9 +283,9 @@ where $\vec u_\Psi = \vec h_\Psi/|\vec h_\Psi|$ (for $\vec h_\Psi \neq 0$). The 
 
 The angle is $\theta_{\mathrm{evo}}=\frac{2\pi h_t\,r'_t}{h\,c}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$, so that the central scalar in the display is $\exp(-i\theta_{\mathrm{evo}})=\exp(-\frac{2\pi ih_t\,r'_t}{h\,c})$. The generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
-The element $\tilde Q(r'_t)$ is **$*$-unitary**, $\tilde Q(r'_t)\tilde Q(r'_t)^{*} = e_t$, hence an element of the group $\mathrm{U}(2) \subset \mathbb{B}$. It is not Hermitian in general: with $\theta = |\vec h_\Psi|\frac{2\pi r'_{t}}{h\,c}$ its conjugate is $\tilde Q(r'_t)^{*} = \exp(+i\theta_{\mathrm{evo}})\left(\cos\theta\,e_t - \sin\theta\,\vec u_\Psi\right)$, which differs from $\tilde Q(r'_t)$ except at isolated times, and the conjugation it performs is therefore not a projection.
+The element $\tilde Q(r'_t)$ is $*$-unitary, $\tilde Q(r'_t)\tilde Q(r'_t)^{*} = e_t$, hence an element of the group $\mathrm{U}(2) \subset \mathbb{B}$. It is not Hermitian in general: with $\theta = |\vec h_\Psi|\frac{2\pi r'_{t}}{h\,c}$ its conjugate is $\tilde Q(r'_t)^{*} = \exp(+i\theta_{\mathrm{evo}})\left(\cos\theta\,e_t - \sin\theta\,\vec u_\Psi\right)$, which differs from $\tilde Q(r'_t)$ except at isolated times, and the conjugation it performs is therefore not a projection.
 
-**The scalar part of the Hamiltonian does not affect the state.** Since $\exp(-i\theta_{\mathrm{evo}})$ is a central complex scalar, and since the conjugation
+The scalar part of the Hamiltonian does not affect the state. Since $\exp(-i\theta_{\mathrm{evo}})$ is a central complex scalar, and since the conjugation
 
 $$
 \tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id}}\,\tilde Q(r'_t)^{*} = \exp(-i\theta_{\mathrm{evo}})\tilde u\,\tilde\Pi_{\mathrm{id}}\,\exp(+i\theta_{\mathrm{evo}})\tilde u^{*} = \tilde u\,\tilde\Pi_{\mathrm{id}}\,\tilde u^{*}
@@ -293,7 +293,7 @@ $$
 
 (with $\tilde u = \cos(|\vec h_\Psi|\frac{2\pi r'_{t}}{h\,c})e_t + \sin(|\vec h_\Psi|\frac{2\pi r'_{t}}{h\,c})\vec u_\Psi$ a unit real quaternion), the phase $\exp(-i\theta_{\mathrm{evo}})$ cancels out. So only the vector part $\vec h_\Psi$ of the Hamiltonian affects the state evolution. This is the standard result: the scalar part of the Hamiltonian contributes only to a global, unobservable phase.
 
-**Time evolution of a mixed state.** A general state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ evolves by the same conjugation:
+Time evolution of a mixed state. A general state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ evolves by the same conjugation:
 
 $$
 \tilde{Ϛ}_{\Psi}(r'_t) = \tilde Q(r'_t)\,\tilde{Ϛ}_{\Psi}(0)\,\tilde Q(r'_t)^{*}.
@@ -337,7 +337,7 @@ The two pictures are related by a $*$-unitary transformation and give the same p
 
 ### Reversibility
 
-The evolution generated by a Hermitian Hamiltonian is **$*$-unitary**: the element $\tilde Q(r'_t)$ satisfies $\tilde Q(r'_t)\tilde Q(r'_t)^{*} = e_t$. The evolution is therefore **reversible**: the state at any later time can be recovered from an earlier time by applying $\tilde Q(r'_t)^{*}$.
+The evolution generated by a Hermitian Hamiltonian is $*$-unitary: the element $\tilde Q(r'_t)$ satisfies $\tilde Q(r'_t)\tilde Q(r'_t)^{*} = e_t$. The evolution is therefore **reversible**: the state at any later time can be recovered from an earlier time by applying $\tilde Q(r'_t)^{*}$.
 
 Reversibility is one of the structural features of the biquaternion formulation. The $*$-unitary elements form the group $\mathrm{U}(2) \subset \mathbb{B}$, and their conjugation action on $\mathbb{B}_{\Psi}$ preserves the Hermitian form and the biquaternion norm.
 
@@ -347,12 +347,12 @@ In the standard framework, the measurement postulate is stated separately from t
 
 **Projective measurement.** A projective measurement of $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ is specified by the spectral decomposition $\tilde H_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},1} + \eta_{-} \tilde\Pi_{\mathrm{id},2}$, with $\tilde\Pi_{\mathrm{id},1,2} = \tfrac{1}{2}(e_t \pm i\vec u_\Psi)$. The outcome $+$ has:
 
-- **Probability** $p_+=\langle\tilde\Pi_{\mathrm{id},1},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which at normalisation is $2\langle\tilde\Pi_{\mathrm{id},1},\tilde{Ϛ}_{\Psi}\rangle_{*}$.
-- **Post-measurement state** $\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},1}$, from the two-sided operation.
+- Probability $p_+=\langle\tilde\Pi_{\mathrm{id},1},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which at normalisation is $2\langle\tilde\Pi_{\mathrm{id},1},\tilde{Ϛ}_{\Psi}\rangle_{*}$.
+- Post-measurement state $\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},1}$, from the two-sided operation.
 
 **A structural point.** The **reversible–irreversible distinction** is algebraic in the biquaternion framework. $*$-Unitary elements $\tilde Q$ preserve the biquaternion norm of $\mathbb{B}$ and generate reversible evolution. Idempotent elements $\tilde\Pi_{\mathrm{id}}$ do not preserve the biquaternion norm (they satisfy $\tilde\Pi_{\mathrm{id}}^2 = \tilde\Pi_{\mathrm{id}}$ but $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural} = \tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{\natural} = 0$) and generate irreversible projection. The two kinds of process are distinguished by a property of the acting element, not by a separate postulate.
 
-**What the rewriting does not do.** The update says which state follows a given outcome; it does not say why that outcome rather than another occurs. The selection problem is untouched by the algebra and is the same problem as in the standard formalism, stated in different letters (question 6 below).
+What the rewriting does not do. The update says which state follows a given outcome; it does not say why that outcome rather than another occurs. The selection problem is untouched by the algebra and is the same problem as in the standard formalism, stated in different letters (question 6 below).
 
 ## Purity, Entropy, and Fidelity
 
@@ -410,7 +410,7 @@ On pure states the square root vanishes and the fidelity is the transition proba
 
 ### The $*$-Unitary Group
 
-The **$*$-unitary group** $\mathrm{U}(2)$ acts on $\mathbb{B}_{\Psi}$ by conjugation:
+The $*$-unitary group $\mathrm{U}(2)$ acts on $\mathbb{B}_{\Psi}$ by conjugation:
 
 $$
 \tilde{Ϛ}_{\Psi} \;\longmapsto\; \tilde Q\,\tilde{Ϛ}_{\Psi}\,\tilde Q^{*}, \qquad \tilde Q \in \mathrm{U}(2).
@@ -501,7 +501,7 @@ $$
 
 The intersection is the set of unit real quaternions. Its conjugation rotates the Bloch vector of a state in $\mathbb{B}_{\Psi}$ and the spatial three-vector of a four-vector in $\mathbb{B}_{\Phi}$ by the same $SO(3)$ rotation, with the same rotor, so the spin rotation of the qubit and the spatial rotation of the material sector are one algebraic operation. What separates the full groups is the character of the transformation: a $*$-unitary conjugation is an automorphism of $\mathbb{B}$, since it preserves multiplication, while a non-$*$-unitary one is only a congruence. The Euclidean Hermitian form is preserved by $\mathrm{U}(2)$ alone; the Lorentzian biquaternion norm is preserved by both, because $|\langle\tilde Q\rangle_{\natural}| = 1$ for a $*$-unitary element.
 
-**A boost is not a quantum operation.** A pure boost has a Hermitian rotor, hence lies in $\mathbb{B}_{\Psi}$ itself, the complement of the sector it acts on: the rotation generators are material and the boost generators informational. With rapidity $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v/c$,
+A boost is not a quantum operation. A pure boost has a Hermitian rotor, hence lies in $\mathbb{B}_{\Psi}$ itself, the complement of the sector it acts on: the rotation generators are material and the boost generators informational. With rapidity $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v/c$,
 
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}, \qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1 .
@@ -511,29 +511,29 @@ It lies on the norm-one hyperboloid, whereas the states lie on the state slice o
 
 **The shared imaginary unit.** The $i$ of the Schrödinger equation, the $i$ of the phase $\exp(-i\theta_{\mathrm{evo}})$, and the $i$ of the material coordinate $i r'_t$ are one and the same element, the scalar imaginary. The generator of the quantum phase and the Lorentzian sign of the interval are therefore two consequences of one complex structure, and not independent conventions.
 
-**What the compatibility does and does not provide.** The framework supplies a common space and one conjugation formula, with the rotation group as the intersection of the two groups. It does not supply, by itself, a relativistic quantum dynamics: a Lorentz-covariant state space, microcausality, and the many-particle structure lie outside the single-qubit formalism, whose state space is a fixed Bloch ball. Those belong to the biquaternion Dirac equation and to its canonical quantization, where the state space, and not only the transformation group, becomes relativistic.
+What the compatibility does and does not provide. The framework supplies a common space and one conjugation formula, with the rotation group as the intersection of the two groups. It does not supply, by itself, a relativistic quantum dynamics: a Lorentz-covariant state space, microcausality, and the many-particle structure lie outside the single-qubit formalism, whose state space is a fixed Bloch ball. Those belong to the biquaternion Dirac equation and to its canonical quantization, where the state space, and not only the transformation group, becomes relativistic.
 
 ## What Is Structural and What Is New
 
-**What is standard QM, reformulated.** The qubit state space (Bloch ball), the Born rule as the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the dynamics as rotor conjugation, projective measurement as the two-sided operation, the spectral decomposition in idempotents, and the standard forms of entropy and fidelity.
+What is standard QM, reformulated. The qubit state space (Bloch ball), the Born rule as the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the dynamics as rotor conjugation, projective measurement as the two-sided operation, the spectral decomposition in idempotents, and the standard forms of entropy and fidelity.
 
-**What is structurally new or newly visible.**
+What is structurally new or newly visible.
 
-1. **States and observables live in the same subspace, and positivity is a norm condition.** In the standard formalism the two are of different kinds, or Hermitian matrices told apart by a normalisation and a positivity. In $\mathbb{B}_{\Psi}$ both are elements of one four-dimensional real subspace: the state is the positive element normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$, the observable a general element, so the families are nested and a state is itself an observable. The condition $|\vec s_{\Psi}|\le1$ is the sector's norm condition $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}\ge0$.
+1. States and observables live in the same subspace, and positivity is a norm condition. In the standard formalism the two are of different kinds, or Hermitian matrices told apart by a normalisation and a positivity. In $\mathbb{B}_{\Psi}$ both are elements of one four-dimensional real subspace: the state is the positive element normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$, the observable a general element, so the families are nested and a state is itself an observable. The condition $|\vec s_{\Psi}|\le1$ is the sector's norm condition $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}\ge0$.
 
-2. **The state space is canonical.** The idempotents of $\mathbb{B}_{\Psi}$ are canonical objects of the algebra, and the Bloch sphere is their parametrization by $S^2$. The Bloch ball is the intersection of the normalisation hyperplane with the future light cone of the biquaternion norm.
+2. The state space is canonical. The idempotents of $\mathbb{B}_{\Psi}$ are canonical objects of the algebra, and the Bloch sphere is their parametrization by $S^2$. The Bloch ball is the intersection of the normalisation hyperplane with the future light cone of the biquaternion norm.
 
-3. **The Born rule and the state update are algebraic.** Both follow from the Hermitian form and from the two-sided operation, not from independent postulates, and the reversible–irreversible distinction is a property of the acting element.
+3. The Born rule and the state update are algebraic. Both follow from the Hermitian form and from the two-sided operation, not from independent postulates, and the reversible–irreversible distinction is a property of the acting element.
 
-4. **The symmetry group and the observables share the same space.** The $*$-unitary elements of $\mathbb{B}$ act on $\mathbb{B}_{\Psi}$ by conjugation, and their generators lie in $\mathbb{B}_{\Phi}$.
+4. The symmetry group and the observables share the same space. The $*$-unitary elements of $\mathbb{B}$ act on $\mathbb{B}_{\Psi}$ by conjugation, and their generators lie in $\mathbb{B}_{\Phi}$.
 
-5. **The framework contains the algebraic structure for relativity.** The Lorentz group is in the algebra as the group of biquaternions of unit norm, and $\mathbb{B}_{\Phi}$ carries the four-vectors, so the quantum formalism and the relativistic structure coexist in one space.
+5. The framework contains the algebraic structure for relativity. The Lorentz group is in the algebra as the group of biquaternions of unit norm, and $\mathbb{B}_{\Phi}$ carries the four-vectors, so the quantum formalism and the relativistic structure coexist in one space.
 
 ## Open Questions
 
 The idempotent formalism raises several questions.
 
-**1. Extension to many qubits.** The formalism above describes a single qubit. The extension to $n$ qubits requires the tensor product $\mathbb{B}^{\otimes_\mathbb{C} n}$ (over $\mathbb{C}$), which is isomorphic to $M_{2^n}(\mathbb{C})$. How do the idempotents, states, and observables generalize? Is the tensor product natural in the biquaternion framework, or does it require additional structure? The tensor product, the reduction over one factor and the entangled two-qubit states are worked out in *Entangled Subsystems in the Biquaternion Framework*, and the reduced state is computed in *Exercise: Entanglement Entropy and the Partial Trace*.
+1. Extension to many qubits. The formalism above describes a single qubit. The extension to $n$ qubits requires the tensor product $\mathbb{B}^{\otimes_\mathbb{C} n}$ (over $\mathbb{C}$), which is isomorphic to $M_{2^n}(\mathbb{C})$. How do the idempotents, states, and observables generalize? Is the tensor product natural in the biquaternion framework, or does it require additional structure? The tensor product, the reduction over one factor and the entangled two-qubit states are worked out in *Entangled Subsystems in the Biquaternion Framework*, and the reduced state is computed in *Exercise: Entanglement Entropy and the Partial Trace*.
 
 **2. Second quantization.** The formalism is first-quantized. To describe creation and annihilation of particles, one needs a Fock space and operator-valued fields. How does the biquaternion framework extend to this setting? The biquaternion Fock space is built, with its creation and annihilation operators, in *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*.
 
@@ -541,7 +541,7 @@ The idempotent formalism raises several questions.
 
 **4. Relativistic quantum theory.** The biquaternion algebra contains the Lorentz group and the spinor representation, and the biquaternion Dirac equation describes a relativistic spin-1/2 field classically. The quantization of this field, with a Lorentz-covariant state space and a consistent many-particle structure, is carried out in *Canonical Quantization of the Biquaternion Dirac Field*, on the classical equation of *The Dirac Equation in Biquaternionic Form*. The relation between the single-qubit quantum formalism presented here and the relativistic spinor-field theory remains to be worked out in detail.
 
-**5. The interpretation of the informational sector.** The companion article *States, Observables and the Born Weight* proposes an informational interpretation of the Hermitian subspace. Under this interpretation, the idempotents are "pure information states" and the Hermitian elements are "informational observables". The Born rule is the "probability of extracting information". Whether this leads to new structure is an open question.
+5. The interpretation of the informational sector. The companion article *States, Observables and the Born Weight* proposes an informational interpretation of the Hermitian subspace. Under this interpretation, the idempotents are "pure information states" and the Hermitian elements are "informational observables". The Born rule is the "probability of extracting information". Whether this leads to new structure is an open question.
 
 **6. The measurement problem.** The idempotent formalism makes the Born rule and the state update algebraic, but it does not explain why one idempotent is selected in a given measurement. This is the same measurement problem as in standard quantum physics, in different notation. The deformation of an idempotent into a mixed state, and the channel that performs it, are the subject of *Decoherence as Idempotent Projection*; the selection itself is not explained there either.
 
@@ -590,5 +590,5 @@ The extension to many qubits, the second-quantized version, the connection to qu
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the Clifford algebra formulation of spin.
 - Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for the geometric algebra approach to quantum physics.
 - S. L. Adler, *Quaternionic Quantum Mechanics and Quantum Fields* (Oxford, 1995), for the quaternionic formulation, its scalar-product obstruction and the comparison with the complex theory.
-- D. Finkelstein, J. M. Jauch, S. Schiminovich and D. Speiser, "Foundations of quaternion quantum mechanics", *Journal of Mathematical Physics* **3** (1962) 207, for the earliest systematic quaternionic quantum theory.
+- D. Finkelstein, J. M. Jauch, S. Schiminovich and D. Speiser, "Foundations of quaternion quantum mechanics", *Journal of Mathematical Physics* 3 (1962) 207, for the earliest systematic quaternionic quantum theory.
 

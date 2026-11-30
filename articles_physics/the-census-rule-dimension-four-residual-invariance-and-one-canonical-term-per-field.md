@@ -15,11 +15,11 @@ $$
 
 **The standing.** Every piece in the list is standard theory. Nothing here is derived from the biquaternion algebra and no coefficient is computed. What the article and its twenty-three companions add is three things: a criterion that says which pieces are possible, a proof that nothing else is possible, and a count with its rule attached to it.
 
-**Why a rule and not a list.** A list of terms is unfalsifiable. Given a Lagrangian, a reader can delete a term and ask why it was there, and the answer "it is in the Standard Model" is circular. A criterion makes every term answerable: it is in the list because it is a dimension-four invariant of the residual group, and every dimension-four invariant of the residual group is in the list.
+Why a rule and not a list. A list of terms is unfalsifiable. Given a Lagrangian, a reader can delete a term and ask why it was there, and the answer "it is in the Standard Model" is circular. A criterion makes every term answerable: it is in the list because it is a dimension-four invariant of the residual group, and every dimension-four invariant of the residual group is in the list.
 
 ## The Criterion
 
-**Four conditions, and a piece must satisfy all four.**
+Four conditions, and a piece must satisfy all four.
 
 A piece is admissible when it is a Lorentz scalar, invariant under the residual group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, of mass dimension at most four, and built from the fields the broken phase contains.
 
@@ -40,11 +40,11 @@ A count needs a convention as much as a criterion needs a rule. Four are used, a
 | self-interactions inside the curvature | the triple and quartic gauge vertices are sub-structures of the curvatures and are counted as vertices, not pieces | six extra rows in the piece list |
 | coefficient-blind | two pieces differing only by a coefficient are one piece | counting $h\bar uu$ and $h\bar dd$ as different kinds |
 
-**The second convention is the one that decides the total.** The charged current has two terms, one with quarks and one with leptons, and they are two rows and not one. Its Hermitian conjugate is a third and a fourth term of the same two pieces.
+The second convention is the one that decides the total. The charged current has two terms, one with quarks and one with leptons, and they are two rows and not one. Its Hermitian conjugate is a third and a fourth term of the same two pieces.
 
-**The third convention is the one that decides between the two counts.** With the self-interactions folded into the curvatures the count is forty-seven. With them separated the count is fifty-three, and the six added structures are the two triple vertices $\gamma W_{+}W_{-}$ and $ZW^+W_{-}$ and the four quartic vertices $W_{+}W_{-}W_{+}W_{-}$, $W_{+}W_{-}AA$, $W_{+}W_{-}ZZ$ and $W_{+}W_{-}AZ$. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) counts the same six from the tensor structures. The category uses forty-seven for pieces and fifty-three for vertices.
+The third convention is the one that decides between the two counts. With the self-interactions folded into the curvatures the count is forty-seven. With them separated the count is fifty-three, and the six added structures are the two triple vertices $\gamma W_{+}W_{-}$ and $ZW^+W_{-}$ and the four quartic vertices $W_{+}W_{-}W_{+}W_{-}$, $W_{+}W_{-}AA$, $W_{+}W_{-}ZZ$ and $W_{+}W_{-}AZ$. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) counts the same six from the tensor structures. The category uses forty-seven for pieces and fifty-three for vertices.
 
-**The fourth convention is what keeps the count finite.** Nine $h\bar ff$ rows differ only by which species carries the coefficient; they are nine and not one, because the coefficients differ, and the convention that makes them nine is the convention that a piece is a monomial with definite field content.
+The fourth convention is what keeps the count finite. Nine $h\bar ff$ rows differ only by which species carries the coefficient; they are nine and not one, because the coefficients differ, and the convention that makes them nine is the convention that a piece is a monomial with definite field content.
 
 ## The Summation
 
@@ -54,7 +54,7 @@ $$
 \underbrace{4}_{\text{curvatures}}+\underbrace{8}_{\text{scalar}}+\underbrace{17}_{\text{fermion kinetic and interactions}}+\underbrace{18}_{\text{Yukawa}}=47 .
 $$
 
-**The blocks behind the four numbers.**
+The blocks behind the four numbers.
 
 | Block | Rows | What it contains |
 |---|---|---|
@@ -63,7 +63,7 @@ $$
 | fermion kinetic and interactions | $17$ | twelve kinetics, QCD, QED, two charged currents, neutral current |
 | Yukawa | $18$ | nine masses, nine $h\bar ff$ |
 
-**The two rows the summation excludes, and why.** The $W$ and $Z$ masses are not invariants of the unbroken group; they exist only after the vacuum is chosen, and they are counted separately. With them the row count is $47+2=49$. The forty-seven is the count of rows with an ancestor term; the forty-nine is the count of rows.
+The two rows the summation excludes, and why. The $W$ and $Z$ masses are not invariants of the unbroken group; they exist only after the vacuum is chosen, and they are counted separately. With them the row count is $47+2=49$. The forty-seven is the count of rows with an ancestor term; the forty-nine is the count of rows.
 
 **The three derived counts.** Vertices: $47+6=53$. Blocks: folding the three sums of one type gives $47-11-8-8=20$. Parameters: eighteen constants, and nineteen with the vacuum angle. Each is a different question asked of the same list.
 
@@ -80,19 +80,19 @@ $$
 | constants | $18$ | how many numbers carry the rows |
 | parameters | $19$ | how many numbers the theory has |
 
-**Why the three do not contradict each other.** They count different objects: a monomial, a vertex, a structure with a sum inside it. A reader who expects one number is expecting the list to have one purpose, and it has three, because it is used to enumerate terms, to draw diagrams and to count parameters.
+Why the three do not contradict each other. They count different objects: a monomial, a vertex, a structure with a sum inside it. A reader who expects one number is expecting the list to have one purpose, and it has three, because it is used to enumerate terms, to draw diagrams and to count parameters.
 
-**Why the piece count is smaller than the vertex count.** Six structures are vertices and not pieces, and each is a monomial in the field strength rather than in the fields. A vertex is what a diagram uses; a piece is what a Lagrangian writes.
+Why the piece count is smaller than the vertex count. Six structures are vertices and not pieces, and each is a monomial in the field strength rather than in the fields. A vertex is what a diagram uses; a piece is what a Lagrangian writes.
 
-**Why the block count is smaller than the piece count.** A block is a piece with its colour and flavour sums folded. Twelve kinetic rows are one block because they share a coefficient and a tensor structure; the same for nine masses and nine $h\bar ff$.
+Why the block count is smaller than the piece count. A block is a piece with its colour and flavour sums folded. Twelve kinetic rows are one block because they share a coefficient and a tensor structure; the same for nine masses and nine $h\bar ff$.
 
 ## What the Count Is Not
 
-**It is not a count of measurements.** The nineteen parameters are nineteen measurements in principle, but several are measured once and determine many rows. A count of rows would be a count of observables only if every row were measured separately, and most are not.
+It is not a count of measurements. The nineteen parameters are nineteen measurements in principle, but several are measured once and determine many rows. A count of rows would be a count of observables only if every row were measured separately, and most are not.
 
-**It is not a derivation.** The rule says which terms are possible; it does not say why the content is the content, why the group is the group, or why the couplings have the values they have. Those are the questions of [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html), and this article does not answer them.
+It is not a derivation. The rule says which terms are possible; it does not say why the content is the content, why the group is the group, or why the couplings have the values they have. Those are the questions of [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html), and this article does not answer them.
 
-**It is not invariant under a change of convention.** Change the third convention and the piece count moves by six; change the first and it moves by twenty-seven. The invariance is in the rule and not in the number, which is why the rule is printed beside the number in every article of this category.
+It is not invariant under a change of convention. Change the third convention and the piece count moves by six; change the first and it moves by twenty-seven. The invariance is in the rule and not in the number, which is why the rule is printed beside the number in every article of this category.
 
 ## Checks
 

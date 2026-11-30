@@ -115,7 +115,7 @@ $$
 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},s}(\vec u_{\imath})\tilde\Pi_{\mathrm{id},s_2}(\vec u_{\imath})\bigr)
 = \tfrac{1}{4}\cdot 2\,\mathrm{Sc}\bigl(e_t + (s+s_2)i\vec e_{\imath} + ss_2(i\vec e_{\imath})^2\bigr)
 = \tfrac{1}{4}\bigl(2 - 2ss_2\bigr)
-= \begin{cases}1 & s=s_2,\ 0 & s=-s_2.\end{cases}
+= \begin{cases}1 & s=s_2,\\ 0 & s=-s_2.\end{cases}
 $$
 
 The two cases are exactly the normalization and orthogonality of the basis. Thus the same formula produces orthogonality within a basis and unbiasedness across bases, the sign of the unit's square being responsible for the difference. This is the algebraic statement that the three bases are as correlated as possible internally and as uncorrelated as possible externally.

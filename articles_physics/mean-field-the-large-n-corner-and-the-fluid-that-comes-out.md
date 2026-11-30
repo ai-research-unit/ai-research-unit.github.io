@@ -13,25 +13,25 @@ $$
 \boxed{\;\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}(\rho u_{\mu})=0,\qquad \rho\sum_{\nu}\varepsilon_{\nu}u_{\nu}\partial_{\nu}u_{\mu}=\partial_{\mu}p,\qquad \sum_{\nu}\varepsilon_{\nu}u_{\nu}\partial_{\nu}s_{\mu}=\text{BMT},\qquad \text{with } s\cdot u=0\;}
 $$
 
-**Why this corner is not case 2.** [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) removes the loop and keeps every degree of freedom, so its scalar sector is a field equation. Here the loop is not the coordinate being moved: $1/N$ is, together with the gradient, and the result is not a field equation but a closed system for a finite number of hydrodynamic variables. The difference is that a field has infinitely many degrees of freedom and a fluid has five per point.
+Why this corner is not case 2. [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) removes the loop and keeps every degree of freedom, so its scalar sector is a field equation. Here the loop is not the coordinate being moved: $1/N$ is, together with the gradient, and the result is not a field equation but a closed system for a finite number of hydrodynamic variables. The difference is that a field has infinitely many degrees of freedom and a fluid has five per point.
 
 ## The Lagrangian of the Corner
 
-**The amplitude–phase split is exact; the corner's one deletion is the quantum potential.** Substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general Schrödinger-type row gives, identically and with no approximation,
+The amplitude–phase split is exact; the corner's one deletion is the quantum potential. Substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general Schrödinger-type row gives, identically and with no approximation,
 
 $$
 \mathcal L=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{h^{2}}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho},
 $$
 
-**and the corner deletes the second term, which is the quantum potential in its density form**, $-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:
+and the corner deletes the second term, which is the quantum potential in its density form, $-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:
 
 $$
 \mathcal L_{\mathrm{fluid}}=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho).
 $$
 
-**The pressure is the one thing the corner must add rather than delete.** $\varepsilon(\rho)$ is the fluid's own equation of state and it is in no row of the general display: it summarises the interactions of the $N$ constituents whose mean field this is. **So this is the only corner of the eight that both deletes a term and has to supply one**, and that is why its content is a fluid and not a Lagrangian — the display alone under-determines it, and the equation of state is where the physics that survived the deletion is stored.
+The pressure is the one thing the corner must add rather than delete. $\varepsilon(\rho)$ is the fluid's own equation of state and it is in no row of the general display: it summarises the interactions of the $N$ constituents whose mean field this is. So this is the only corner of the eight that both deletes a term and has to supply one, and that is why its content is a fluid and not a Lagrangian — the display alone under-determines it, and the equation of state is where the physics that survived the deletion is stored.
 
-**The two equations it gives are the two the corner is named for:**
+The two equations it gives are the two the corner is named for:
 
 $$
 \dot\rho+\nabla\cdot(\rho\mathbf u)=0,
@@ -45,11 +45,11 @@ with the quantised circulation $\oint\mathbf u\cdot d\mathbf l=h n/m$ the residu
 
 ## The Arrow
 
-**Three steps, and the third one is the truncation.**
+Three steps, and the third one is the truncation.
 
-**Step one: the amplitude–phase split.** Write the wavefunction or the field as $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
+Step one: the amplitude–phase split. Write the wavefunction or the field as $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
 
-**Step two: the quantum potential.** The real part of the equation produces
+Step two: the quantum potential. The real part of the equation produces
 
 $$
 u_\nu\partial_\nu u_\mu=\partial_\mu\Bigl(-\frac{h^{2}}{8\pi^{2}m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\Bigr),
@@ -57,17 +57,17 @@ $$
 
 which is Euler's equation with an extra pressure-like term — the quantum potential. It is the only term in the equation that is not a function of $\rho$ and $u$ alone through a local equation of state, and it is what makes the system quantum.
 
-**Step three: the gradient expansion.** The quantum potential is $\mathcal{O}(\ell^2/L^2)$ where $\ell$ is the scale over which $\rho$ varies at the level of a wavelength and $L$ is the scale over which it varies macroscopically. Dropping it leaves Euler's equation for a perfect fluid, with the pressure supplied by the equation of state. That drop is the corner.
+Step three: the gradient expansion. The quantum potential is $\mathcal{O}(\ell^2/L^2)$ where $\ell$ is the scale over which $\rho$ varies at the level of a wavelength and $L$ is the scale over which it varies macroscopically. Dropping it leaves Euler's equation for a perfect fluid, with the pressure supplied by the equation of state. That drop is the corner.
 
 **Where $1/N$ enters.** For a many-body system the same expansion organises as $1/N$: the leading term is the mean field, the next term is the fluctuation, and the fluctuation is what the corner discards. The two coordinates are therefore the same statement written twice — small gradients and large $N$ both say that the collective variables are slow compared with the microscopic ones.
 
 ## What the Corner Reproduces
 
-**Four results, and the last two are the ones that make it a corner rather than an analogy.**
+Four results, and the last two are the ones that make it a corner rather than an analogy.
 
 **The continuity equation, exactly.** It follows from the imaginary part of the wave equation with nothing discarded, so the corner's first equation is exact in both coordinates.
 
-**Euler's equation with the correct equation of state.** For a relativistic gas the pressure and energy density satisfy $p=\varepsilon/3$ and the sound speed is $c_s^2=1/3$; the corner reproduces the relativistic Euler equation with the enthalpy in place of the mass density, which is the statement that the inertia of a relativistic fluid is its enthalpy and not its mass.
+Euler's equation with the correct equation of state. For a relativistic gas the pressure and energy density satisfy $p=\varepsilon/3$ and the sound speed is $c_s^2=1/3$; the corner reproduces the relativistic Euler equation with the enthalpy in place of the mass density, which is the statement that the inertia of a relativistic fluid is its enthalpy and not its mass.
 
 **Quantised circulation.** The velocity is a gradient, so $\oint u\cdot d\ell=(h/m)\times$ integer about a nodal line. The quantum of circulation survives the corner, because it is a topological statement about the phase and the phase is retained. This is a genuine success of the fluid reading: a quantum number emerging from a classical-looking system.
 
@@ -75,7 +75,7 @@ which is Euler's equation with an extra pressure-like term — the quantum poten
 
 ## What the Corner Cannot Reproduce
 
-**Four failures, and the first is the definition of a mean field.**
+Four failures, and the first is the definition of a mean field.
 
 **No interference.** The double slit requires two packets with a definite phase relation, and the corner has a single-valued velocity field with no room for two branches. The quantum potential, which was dropped, is precisely the term that would produce the fringes; keeping it would make the system quantum again and would remove the closure.
 
@@ -87,7 +87,7 @@ which is Euler's equation with an extra pressure-like term — the quantum poten
 
 ## The Error Bar, Stated
 
-**Two coordinates, and one of them is not small in this theory.**
+Two coordinates, and one of them is not small in this theory.
 
 | Source | Size | Note |
 |---|---|---|
@@ -95,9 +95,9 @@ which is Euler's equation with an extra pressure-like term — the quantum poten
 | the $1/N$ expansion | $1/N=1/3$ for colour | not small, and not improvable by experiment |
 | the neglected quantum potential | $\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/(2m^2\sqrt\rho)$ | zero by construction in the corner |
 
-**The honest statement is that $1/N=1/3$ is not a small parameter.** For QED with one species the expansion is in $1$ and there is no $N$; for QCD with three colours the expansion is in $1/3$, and a $30\%$ error is not an error bar but a warning. This is why the large-$N$ corner is used for *structure* — which operators are leading, which are suppressed, why the meson spectrum is narrow — rather than for numbers.
+The honest statement is that $1/N=1/3$ is not a small parameter. For QED with one species the expansion is in $1$ and there is no $N$; for QCD with three colours the expansion is in $1/3$, and a $30\%$ error is not an error bar but a warning. This is why the large-$N$ corner is used for *structure* — which operators are leading, which are suppressed, why the meson spectrum is narrow — rather than for numbers.
 
-**The corner is exact where the gradient term vanishes.** For a uniform density the quantum potential is zero identically, so the corner is exact for homogeneous systems at any $N$. Its radius is the scale over which the density varies, and its accuracy there is the gradient expansion and nothing else.
+The corner is exact where the gradient term vanishes. For a uniform density the quantum potential is zero identically, so the corner is exact for homogeneous systems at any $N$. Its radius is the scale over which the density varies, and its accuracy there is the gradient expansion and nothing else.
 
 ## Checks
 

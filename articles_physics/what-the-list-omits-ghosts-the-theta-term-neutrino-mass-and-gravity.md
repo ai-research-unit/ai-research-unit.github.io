@@ -11,7 +11,7 @@ $$
 \boxed{\;\text{omitted: ghosts, }G\tilde G,\ \nu\text{ mass, gravity}\;\Longrightarrow\;\text{four reasons, no shared cause}\;}
 $$
 
-**Why the four belong in one article.** A reader who finds an omission and assumes it is an oversight will look for a rule that admits the missing term. There is no single rule; there are four different reasons, and stating them together prevents the mistake of over-generalising any one of them.
+Why the four belong in one article. A reader who finds an omission and assumes it is an oversight will look for a rule that admits the missing term. There is no single rule; there are four different reasons, and stating them together prevents the mistake of over-generalising any one of them.
 
 **The standing.** Each omission has a corpus article of its own, and the four are cited in the sections below. This article is the index and the statement of reasons, not a re-derivation.
 
@@ -19,9 +19,9 @@ $$
 
 **What they are.** The Faddeev–Popov fields that appear when a gauge is fixed covariantly. They are anticommuting scalars in the adjoint representation, they cancel the unphysical polarisations in loops, and they have no asymptotic states.
 
-**Why they are not rows.** They are not fields of the content: they are the determinant that the gauge-fixing procedure introduces, and the determinant is a device for computing the same physical amplitudes that the unitary gauge computes directly. The list is written in unitary gauge, where the ghosts are absent.
+Why they are not rows. They are not fields of the content: they are the determinant that the gauge-fixing procedure introduces, and the determinant is a device for computing the same physical amplitudes that the unitary gauge computes directly. The list is written in unitary gauge, where the ghosts are absent.
 
-**What a reader would see in another gauge.** In an $R_\xi$ gauge the list would contain the gauge-fixing terms, the Goldstones and the ghost terms, and the physical amplitudes would be unchanged. [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) states the same point for the Goldstones.
+What a reader would see in another gauge. In an $R_\xi$ gauge the list would contain the gauge-fixing terms, the Goldstones and the ghost terms, and the physical amplitudes would be unchanged. [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) states the same point for the Goldstones.
 
 **The signature question.** The corpus separately argues that its own operators carry no ghost-like sign in the quadratic form, on account of the metric's signature. That argument is about the algebra and not about the Standard Model list; it is not needed here, because unitary gauge needs no ghosts in the first place.
 
@@ -29,15 +29,15 @@ $$
 
 **What it is.** $\theta_{\mathrm{QCD}}\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, a dimension-four invariant of the unbroken group.
 
-**Why it has no row.** $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
+Why it has no row. $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
 
-**Why it is nevertheless a parameter.** The measure of the fermion path integral is not invariant under the chiral rotation that would remove $\theta_{\mathrm{QCD}}$, so the parameter is not removable by a field redefinition that leaves the rest of the list fixed. Its effect is a neutron electric dipole moment, and the smallness of that moment is the strong CP problem.
+Why it is nevertheless a parameter. The measure of the fermion path integral is not invariant under the chiral rotation that would remove $\theta_{\mathrm{QCD}}$, so the parameter is not removable by a field redefinition that leaves the rest of the list fixed. Its effect is a neutron electric dipole moment, and the smallness of that moment is the strong CP problem.
 
-**The distinction in one line.** Absent as a piece, present as a parameter. The list of forty-seven is a list of vertices, and the list of nineteen is a list of numbers.
+The distinction in one line. Absent as a piece, present as a parameter. The list of forty-seven is a list of vertices, and the list of nineteen is a list of numbers.
 
 ## Neutrino Mass
 
-**Why it has no row.** No dimension-four invariant of the unbroken group produces a neutrino mass. The Majorana bilinear is dimension three and would pass the residual test; what it fails is descent, as [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows with the two tests side by side.
+Why it has no row. No dimension-four invariant of the unbroken group produces a neutrino mass. The Majorana bilinear is dimension three and would pass the residual test; what it fails is descent, as [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows with the two tests side by side.
 
 **What the omission costs.** The three neutrinos are massless in the list, the leptonic mixing matrix is absent, and the neutral current of the neutrino is purely left-handed. Each of the three is a checkable statement about the list and a false statement about nature.
 
@@ -47,9 +47,9 @@ $$
 
 **What is absent.** The metric, its curvature, the Einstein–Hilbert term, and every coupling of the Standard Model fields to the spin connection.
 
-**Why it is not an omission of the same kind.** The other three are terms of the Standard Model that a complete list might have been expected to contain. Gravity is not a term of the Standard Model at all: it is a separate field with a separate gauge principle, and no choice of content or of operator within the Standard Model produces it.
+Why it is not an omission of the same kind. The other three are terms of the Standard Model that a complete list might have been expected to contain. Gravity is not a term of the Standard Model at all: it is a separate field with a separate gauge principle, and no choice of content or of operator within the Standard Model produces it.
 
-**What the corpus says about it.** The corpus's gravitational programme is separate and is not imported here. The Corpus Map says where it sits, and [The Data Boundary](the-data-boundary.html) says what its status is. The list of forty-nine does not depend on that programme's outcome.
+What the corpus says about it. The corpus's gravitational programme is separate and is not imported here. The Corpus Map says where it sits, and [The Data Boundary](the-data-boundary.html) says what its status is. The list of forty-nine does not depend on that programme's outcome.
 
 ## What Else Is Omitted, by Dimension
 

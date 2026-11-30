@@ -136,7 +136,7 @@ held with maximum error $1.1\times10^{-16}$. The Kramers partner is the $\vareps
 **The counting of $\mathcal T$-invariant Hamiltonians.** The degeneracy has a parameter count behind it. On $\mathbb{C}^{2N}$ with $\mathcal T^2=-1$, an invariant Hermitian operator can be written in the block form
 
 $$
-\boxed{\;H=\begin{pmatrix}A & B\ -B^* & A^*\end{pmatrix},
+\boxed{\;H=\begin{pmatrix}A & B\\ -B^* & A^*\end{pmatrix},
 \qquad
 A=A^\dagger ,
 \qquad

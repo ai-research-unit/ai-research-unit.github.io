@@ -5,20 +5,20 @@
 
 ## Introduction
 
-**The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks.** The kernel's nine directions stay massless — $\mathfrak{u}(3)$, one object, not an octet beside an abelian direction;
+The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks. The kernel's nine directions stay massless — $\mathfrak{u}(3)$, one object, not an octet beside an abelian direction;
 six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$.
 
 **The model.** One model, the Primordial Model, set out in [The Primordial Model: Four Lines, Fifteen Generators, Rank
-Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). **Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
-nothing else.** There is no weak factor in the algebra and no weak connection in the ledger: $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this
+Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
+nothing else. There is no weak factor in the algebra and no weak connection in the ledger: $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this
 model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring, in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
 
-**What the article computes, and what it borrows.** It states the two blocks, derives the sextet's mass from the adjoint action of the vacuum, and shows that
+What the article computes, and what it borrows. It states the two blocks, derives the sextet's mass from the adjoint action of the vacuum, and shows that
 the kernel is nine-dimensional. The entry-by-entry leakage is [The Restructuring of the Primordial
 Force](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html)'s; the block structure is stated here once because every later article
 quotes it.
 
-**The one sentence worth carrying away.** The adjoint action of the vacuum separates the fifteen into a kernel and a sextet:
+The one sentence worth carrying away. The adjoint action of the vacuum separates the fifteen into a kernel and a sextet:
 
 $$
 \operatorname{ad}(iD):\quad 0^{9}\ \oplus\ (-4i)^{3}\ \oplus\ (+4i)^{3},
@@ -38,21 +38,21 @@ $$
 
 $9+6=15$. **Two blocks, three rows**: the nine is the kernel and it is printed as two rows only below $M_{\mathrm{VR}}$, where the frame partitions it; the six is the sextet.
 
-**Why the split is exact.** A mass term is quadratic in two generators and linear in the vacuum that produces it. Every vacuum of the chain is a singlet
+Why the split is exact. A mass term is quadratic in two generators and linear in the vacuum that produces it. Every vacuum of the chain is a singlet
 with $Q=0$, so the mass term is invariant under the strong group and under electric charge, and it vanishes between two generators whose representations of the strong group or charges
-differ. **The blocks are the eigenspaces of (representation of the strong group, $Q$)**, and no correction that preserves the strong group and the charge can move a mass across them.
+differ. The blocks are the eigenspaces of (representation of the strong group, $Q$), and no correction that preserves the strong group and the charge can move a mass across them.
 
-**What the split is not.** It is not a statement about ideals. $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)$ is the stabiliser of the vacuum, and the
-sextet is its complement as a vector space; neither is an ideal of $\mathfrak{su}(4)$, and the sextet is not closed under the bracket. **The split is a
-statement about the vacuum's quantum numbers, and it is the reason each block can be computed on its own.**
+What the split is not. It is not a statement about ideals. $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)$ is the stabiliser of the vacuum, and the
+sextet is its complement as a vector space; neither is an ideal of $\mathfrak{su}(4)$, and the sextet is not closed under the bracket. The split is a
+statement about the vacuum's quantum numbers, and it is the reason each block can be computed on its own.
 
-**Why there are two blocks and not four.** A count of four blocks would count the weak directions, and the weak directions are not in the fifteen. **The four
-rows that a left–right ledger prints — spatial block, leptoquark, neutral, charged — mix two scales and two different lists of fields**; the two blocks printed here
+Why there are two blocks and not four. A count of four blocks would count the weak directions, and the weak directions are not in the fifteen. The four
+rows that a left–right ledger prints — spatial block, leptoquark, neutral, charged — mix two scales and two different lists of fields; the two blocks printed here
 are one scale and one list.
 
 ## The Spatial Block: Eight Zeros
 
-**The eight adjoint directions are massless at every scale, exactly.** Two reasons, and both are exact.
+The eight adjoint directions are massless at every scale, exactly. Two reasons, and both are exact.
 
 **The first vacuum.** $D=\operatorname{diag}(-3,1,1,1)$ is a multiple of the identity on the three spatial lines, so every generator of the spatial block commutes with it: the
 spatial planes have $\lambda_j=\lambda_k$ and the two spatial diagonals commute with it. A generator that commutes with the vacuum has zero mass, which is the
@@ -66,17 +66,17 @@ corpus's claim that the strong group is a stabiliser at every scale.
 
 ## The $B-L$ Direction: The Ninth Zero
 
-**The corner is the vacuum's own direction, and its mass term vanishes identically.** $D=\operatorname{diag}(-3,1,1,1)$ is the $B-L$ generator up to
-normalisation, so the mass functional $2v^{2}\langle[D,[D,A]],A\rangle$ at $A=D$ is $2v^{2}\langle[D,[D,D]],D\rangle=0$. **The ninth zero is not a
-stabiliser accident but the statement that $B'$ is the direction the vacuum points along.**
+The corner is the vacuum's own direction, and its mass term vanishes identically. $D=\operatorname{diag}(-3,1,1,1)$ is the $B-L$ generator up to
+normalisation, so the mass functional $2v^{2}\langle[D,[D,A]],A\rangle$ at $A=D$ is $2v^{2}\langle[D,[D,D]],D\rangle=0$. The ninth zero is not a
+stabiliser accident but the statement that $B'$ is the direction the vacuum points along.
 
-**What happens to it later.** $B'$ is massless at $M_{\mathrm{VR}}$ and it acquires a mass only through the mixing that forms the photon, which is below the restructuring and
-is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html)'s computation. **Its masslessness here is not a claim about the
-low-energy spectrum**; it is the statement that the fifteen have nine zeros at the restructuring.
+What happens to it later. $B'$ is massless at $M_{\mathrm{VR}}$ and it acquires a mass only through the mixing that forms the photon, which is below the restructuring and
+is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html)'s computation. Its masslessness here is not a claim about the
+low-energy spectrum; it is the statement that the fifteen have nine zeros at the restructuring.
 
 ## The Leptoquark Block: Six at $32v^{2}$
 
-**The six leptoquark directions are the six planes through the lepton line, and they all take the same mass at the first breaking.** In the physics basis the
+The six leptoquark directions are the six planes through the lepton line, and they all take the same mass at the first breaking. In the physics basis the
 block is $32v^{2}$ times the identity of dimension six:
 
 $$
@@ -86,10 +86,10 @@ $$
 The leakage is the entry-by-entry computation of [The Restructuring of the Primordial
 Force](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html); the reason is the identity of [The Restructuring of the Primordial
 Force](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), which says that the mass on a plane is twice the square of the vacuum's
-eigenvalue difference across it. **The six are equal because the vacuum has one lepton line and three equal spatial lines**, so all six differences are the same
+eigenvalue difference across it. The six are equal because the vacuum has one lepton line and three equal spatial lines, so all six differences are the same
 number.
 
-**The later breaking adds nothing here.** $H$ is blind to the block, and the leptoquarks have already left the unbroken algebra at $M_{\mathrm{VR}}$. The block stays
+The later breaking adds nothing here. $H$ is blind to the block, and the leptoquarks have already left the unbroken algebra at $M_{\mathrm{VR}}$. The block stays
 $32v^{2}$ at tree level; the one-loop shift is the effective-potential article's.
 
 ## The Count
@@ -102,23 +102,23 @@ $$
 \qquad 9+6=15 .
 $$
 
-**The nine.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the vacuum, and it is unbroken because no vacuum of the chain breaks it. **The nine is one object, counted once**; partitioning it into an octet and an abelian direction takes the frame $D$ and is written below $M_{\mathrm{VR}}$ only.
+**The nine.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the vacuum, and it is unbroken because no vacuum of the chain breaks it. The nine is one object, counted once; partitioning it into an octet and an abelian direction takes the frame $D$ and is written below $M_{\mathrm{VR}}$ only.
 
 **The six.** One scale, one eigenvalue, one reason: the sextet is exactly the set of planes the lepton line crosses, and every one of them crosses it with the
 same difference $1-(-3)$.
 
-**The eigenvalues, and the two ranks that must not be confused.** The matrix has six nonzero eigenvalues, all $32v^{2}$, and nine zeros, so its own rank is six — that is a count of the directions that acquire mass. **The rank of the algebra is a different number and it does not move, $3\to3$**, and the matrix has no other eigenvalue in the minimal content, because no other direction exists.
+The eigenvalues, and the two ranks that must not be confused. The matrix has six nonzero eigenvalues, all $32v^{2}$, and nine zeros, so its own rank is six — that is a count of the directions that acquire mass. The rank of the algebra is a different number and it does not move, $3\to3$, and the matrix has no other eigenvalue in the minimal content, because no other direction exists.
 
 ## What the Article Does Not Do
 
-**It does not fix a coupling.** $g_4$ is symbolic, and so is the matching that produces $g_3$ and $g_{B-L}$ below it.
+It does not fix a coupling. $g_4$ is symbolic, and so is the matching that produces $g_3$ and $g_{B-L}$ below it.
 
-**It does not compute the sextet's mass beyond tree level.** Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
+It does not compute the sextet's mass beyond tree level. Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
 
-**It does not treat the weak bosons.** They are not generators of the model and they have no row in this matrix. Their masses, their mixing and
+It does not treat the weak bosons. They are not generators of the model and they have no row in this matrix. Their masses, their mixing and
 the bidoublet that would mix them are [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html)'s.
 
-**It does not treat a $(\mathbf{15},2,2)$ bidoublet.** Its components include octets, and a vacuum expectation value in them breaks the strong group directly;
+It does not treat a $(\mathbf{15},2,2)$ bidoublet. Its components include octets, and a vacuum expectation value in them breaks the strong group directly;
 then the spatial block is no longer zero and the two-block split is lost. That is a different model, not a correction to this one.
 
 ## The Checks
@@ -140,11 +140,11 @@ Eight recomputations, at tree level.
 
 **Two blocks.** The kernel's nine directions massless, leptoquark $6$ at $32v^{2}$; $9+6=15$, one scale, one list of fields.
 
-**Nine zeros, one reason.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the vacuum, and no vacuum of the chain breaks it, so every direction in the nine commutes with the vacuum by definition. **The rank of the algebra does not move, $3\to3$**, and the kernel is the nine-dimensional $\mathfrak{u}(3)$.
+**Nine zeros, one reason.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the vacuum, and no vacuum of the chain breaks it, so every direction in the nine commutes with the vacuum by definition. The rank of the algebra does not move, $3\to3$, and the kernel is the nine-dimensional $\mathfrak{u}(3)$.
 
 **The split is exact.** Every vacuum of the chain is a singlet of definite charge, so no mass crosses a block at any order.
 
-**The weak directions are absent, and their absence is the model.** $W_{\pm}$, $Z$, $Z_R$ and the photon are not cells of this matrix: they arrive at $M_{\mathrm{VR}}$
+The weak directions are absent, and their absence is the model. $W_{\pm}$, $Z$, $Z_R$ and the photon are not cells of this matrix: they arrive at $M_{\mathrm{VR}}$
 with the doublet index of the condensate, and their masses are the weak sector's computation, not this one's.
 
 ## Summary of Notation

@@ -13,13 +13,13 @@ $$
 \boxed{\;18=1+1+1+1+1+9+4,\qquad 18+1=19\;}
 $$
 
-**Why a map and not a table of numbers.** The corpus prints a measured strength only where the [Data Boundary](the-data-boundary.html) allows, and this category is not one of those places. Every constant below appears as a symbol and every relation as an equation, so the article states which pieces are fixed by which parameter and prints no value.
+Why a map and not a table of numbers. The corpus prints a measured strength only where the [Data Boundary](the-data-boundary.html) allows, and this category is not one of those places. Every constant below appears as a symbol and every relation as an equation, so the article states which pieces are fixed by which parameter and prints no value.
 
 **The standing.** The eighteen are the Standard Model's, transcribed. The map is standard bookkeeping, with one structural point the bookkeeping makes visible: the parameter count is the same in the broken phase and in the symmetric one, and the maps between them are invertible.
 
 ## The Eighteen
 
-**By group, with the rows each constant fixes.**
+By group, with the rows each constant fixes.
 
 | Constant | Pieces it fixes | Rows |
 |---|---|---|
@@ -31,15 +31,15 @@ $$
 | $m_f$, one per species | that species' mass, that species' $h\bar ff$ | $18$ |
 | four mixing parameters | the two charged-current pieces | $2$ |
 
-**The rows are shared, and the column does not sum to forty-seven.** The $W_{+}W_{-}ZZ$ vertex needs both $e$ and $\theta_W$; a mass needs $v$ and the species' constant; a $h\bar ff$ piece needs $v$ and the species' mass. A map from parameters to rows is not a partition, and the article does not present it as one.
+The rows are shared, and the column does not sum to forty-seven. The $W_{+}W_{-}ZZ$ vertex needs both $e$ and $\theta_W$; a mass needs $v$ and the species' constant; a $h\bar ff$ piece needs $v$ and the species' mass. A map from parameters to rows is not a partition, and the article does not present it as one.
 
-**The nine masses are the nine Yukawa eigenvalues times the vacuum value.** Writing them as masses rather than as couplings is a choice, and it is the choice the broken phase makes: in the mass basis each of the nine rows carries one number, and the mixing is carried by the two charged-current pieces alone.
+The nine masses are the nine Yukawa eigenvalues times the vacuum value. Writing them as masses rather than as couplings is a choice, and it is the choice the broken phase makes: in the mass basis each of the nine rows carries one number, and the mixing is carried by the two charged-current pieces alone.
 
-**The four mixing parameters are three angles and one phase.** They enter no mass, no kinetic term and no neutral-current piece at tree level; they enter the charged current, and through it every flavour-changing process.
+The four mixing parameters are three angles and one phase. They enter no mass, no kinetic term and no neutral-current piece at tree level; they enter the charged current, and through it every flavour-changing process.
 
 ## The Two Parametrisations
 
-**Broken and symmetric, with the same count.**
+Broken and symmetric, with the same count.
 
 | Broken phase | Symmetric phase | Relation |
 |---|---|---|
@@ -51,15 +51,15 @@ $$
 | $m_f$ | $y_f$, $v$ | $m_f=y_fv/\sqrt2$ |
 | four mixing parameters | the Yukawa matrices | the mismatch of the two diagonalisations |
 
-**The gauge pair is a change of coordinates on a plane.** The symmetric phase carries $g$ and $g_{\mathrm Y}$; the broken phase carries $e$ and $\theta_W$. Two numbers on each side, and the map is invertible: $g=e/\sin\theta_W$ and $g_{\mathrm Y}=e/\cos\theta_W$.
+The gauge pair is a change of coordinates on a plane. The symmetric phase carries $g$ and $g_{\mathrm Y}$; the broken phase carries $e$ and $\theta_W$. Two numbers on each side, and the map is invertible: $g=e/\sin\theta_W$ and $g_{\mathrm Y}=e/\cos\theta_W$.
 
-**The scalar pair is a change of coordinates and not a simplification.** The symmetric phase carries $\mu^2$ and $\varpi_{\mathrm{cpl}}$; the broken phase carries $v$ and $m_h$. The map is invertible: $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$ and $\mu^2=\varpi_{\mathrm{cpl}}v^2=m_h^2/2$. The broken pair looks more physical and carries the same two numbers.
+The scalar pair is a change of coordinates and not a simplification. The symmetric phase carries $\mu^2$ and $\varpi_{\mathrm{cpl}}$; the broken phase carries $v$ and $m_h$. The map is invertible: $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$ and $\mu^2=\varpi_{\mathrm{cpl}}v^2=m_h^2/2$. The broken pair looks more physical and carries the same two numbers.
 
-**The nine masses are nine to nine.** Nine Yukawa eigenvalues become nine masses at one scale $v$. What the change of variables buys is that the $h\bar ff$ coupling is then a number in units of $v$, which is the statement that the Higgs couples in proportion to mass.
+The nine masses are nine to nine. Nine Yukawa eigenvalues become nine masses at one scale $v$. What the change of variables buys is that the $h\bar ff$ coupling is then a number in units of $v$, which is the statement that the Higgs couples in proportion to mass.
 
 ## The Nineteen in Two Columns
 
-**Ten masses, one scale, eight dimensionless numbers.**
+Ten masses, one scale, eight dimensionless numbers.
 
 | Column | Entries | Count |
 |---|---|---|
@@ -67,25 +67,25 @@ $$
 | one scale | $v$ | $1$ |
 | dimensionless | $g_s$, $e$, $\theta_W$, the four mixing parameters, $\theta_{\mathrm{QCD}}$ | $8$ |
 
-**Why the Higgs mass is in the first column.** It is a mass and it is measured like one; putting it with the couplings because it comes from $\varpi_{\mathrm{cpl}}$ would be a statement about the symmetric variables and not about the broken list.
+Why the Higgs mass is in the first column. It is a mass and it is measured like one; putting it with the couplings because it comes from $\varpi_{\mathrm{cpl}}$ would be a statement about the symmetric variables and not about the broken list.
 
 **Why $v$ is alone.** It is the only number with the dimension of mass that is not a particle's mass. Every dimensionful entry is either a mass or this one scale, and the scale is what converts the nine Yukawa eigenvalues into masses.
 
-**Why the vacuum angle is in the third column although it multiplies no row.** The columns are sorted by dimension and not by the census. $\theta_{\mathrm{QCD}}$ is dimensionless, so it belongs with the dimensionless numbers, and the fact that no row carries it is stated in the next section.
+Why the vacuum angle is in the third column although it multiplies no row. The columns are sorted by dimension and not by the census. $\theta_{\mathrm{QCD}}$ is dimensionless, so it belongs with the dimensionless numbers, and the fact that no row carries it is stated in the next section.
 
 **The count.** $10+1+8=19$, and the same table read without the vacuum angle is $10+1+7=18$, which is the count of the constants that carry rows.
 
 ## The One That Multiplies No Piece
 
-**$\theta_{\mathrm{QCD}}$, and why it is counted.** The operator $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ is a total derivative, so it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and its effect is not zero, because the fermion measure is not invariant under the chiral rotation that would remove it.
+$\theta_{\mathrm{QCD}}$, and why it is counted. The operator $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ is a total derivative, so it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and its effect is not zero, because the fermion measure is not invariant under the chiral rotation that would remove it.
 
 **Where nineteen comes from.** Eighteen constants multiply the forty-seven rows, and the nineteenth multiplies the operator that is not a row. A count that omitted it would be a count of the couplings of the list and not of the parameters of the theory, and [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) says which of the two it prints.
 
-**Why it is not a piece.** A piece changes a vertex, and this parameter changes none. It changes the vacuum, and through the vacuum the neutron's electric dipole moment. The distinction is the distinction between a coupling and a vacuum angle, and [The Theta Parameter and Strong CP](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html) carries it.
+Why it is not a piece. A piece changes a vertex, and this parameter changes none. It changes the vacuum, and through the vacuum the neutron's electric dipole moment. The distinction is the distinction between a coupling and a vacuum angle, and [The Theta Parameter and Strong CP](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html) carries it.
 
 ## Why the Symbols
 
-**One rule, obeyed by construction.** A page that printed the eighteen values would be a fifteenth entry in the register of the [Data Boundary](the-data-boundary.html), and the register is closed. The category therefore prints relations: $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v$, $m_f=y_fv/\sqrt2$.
+One rule, obeyed by construction. A page that printed the eighteen values would be a fifteenth entry in the register of the [Data Boundary](the-data-boundary.html), and the register is closed. The category therefore prints relations: $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v$, $m_f=y_fv/\sqrt2$.
 
 **What the symbols buy.** A relation is checkable and a number is not. The reader can verify that $m_f=y_fv/\sqrt2$ has the dimensions of a mass, that $M_Z=M_W/\cos\theta_W$ gives $\rho=1$, and that $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ makes the cubic and quartic self-couplings functions of one number. A table of values would show none of the three.
 

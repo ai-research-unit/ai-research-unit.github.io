@@ -9,11 +9,11 @@ Every band of the series asks the same question of its field equation, and asks 
 
 They are one operation. The operation is expansion in the characters of the group the field is a function on, and its general form is the Peter–Weyl theorem. The Fourier transform is that theorem in the case where every irreducible representation is one-dimensional. The character expansion is that theorem in the case where the function depends on the group element only through its conjugacy class. Neither is a special case of the other; both are special cases of the theorem, and the theorem is what this article states.
 
-**Two groups act on every field, and only one of them can be non-abelian.** The argument of the field is a point of spacetime, and translations act on it. The value of the field lies in a carrier, and the carrier's group acts on it. A mode is labelled by one character of each. The translation group is abelian in every band of the series, whatever the gauge group is, so a momentum label always survives. The carrier's group varies — trivial at the free layer, $\mathrm{U}(1)$ at electromagnetism, $\mathrm{SU}(2)\times\mathrm{U}(1)$ at the electroweak force, $\mathrm{SU}(3)$ at the strong force, $\mathrm{SU}(4)$ at the primordial — and with it varies the second label, which is an integer, a pair of integers, or a triple.
+Two groups act on every field, and only one of them can be non-abelian. The argument of the field is a point of spacetime, and translations act on it. The value of the field lies in a carrier, and the carrier's group acts on it. A mode is labelled by one character of each. The translation group is abelian in every band of the series, whatever the gauge group is, so a momentum label always survives. The carrier's group varies — trivial at the free layer, $\mathrm{U}(1)$ at electromagnetism, $\mathrm{SU}(2)\times\mathrm{U}(1)$ at the electroweak force, $\mathrm{SU}(3)$ at the strong force, $\mathrm{SU}(4)$ at the primordial — and with it varies the second label, which is an integer, a pair of integers, or a triple.
 
-**What is standard, and what the algebra supplies.** Peter–Weyl, the orthogonality relations, the Plancherel theorem, the structure of the unitary dual, and the classification of the irreducible representations of the classical groups are mathematics, and are imported here from the articles named at the end. Nothing in this article proves them. The algebra supplies two things they do not. The first is the identification of the symbol with the algebra's own quadratic form: under the transform the gradient becomes multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, so the dispersion relation of a carrier is the level set of the norm and the zero set of the symbol is the light cone. The second is the split of the label into its two factors, the momentum the translation supplies and the weight the carrier supplies, which is what makes the phrase *a mode of this carrier* mean one thing across the series.
+What is standard, and what the algebra supplies. Peter–Weyl, the orthogonality relations, the Plancherel theorem, the structure of the unitary dual, and the classification of the irreducible representations of the classical groups are mathematics, and are imported here from the articles named at the end. Nothing in this article proves them. The algebra supplies two things they do not. The first is the identification of the symbol with the algebra's own quadratic form: under the transform the gradient becomes multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, so the dispersion relation of a carrier is the level set of the norm and the zero set of the symbol is the light cone. The second is the split of the label into its two factors, the momentum the translation supplies and the weight the carrier supplies, which is what makes the phrase *a mode of this carrier* mean one thing across the series.
 
-**What this does not do.** It does not derive a mass, a coupling, or the representation a physical field sits in. The expansion is defined for every representation of every group in the series, and which representation is occupied is an input the expansion cannot supply. It also does not quantise: the modes are a classical basis, and the promotion of that basis to a Fock space is the separate postulate of the section above.
+What this does not do. It does not derive a mass, a coupling, or the representation a physical field sits in. The expansion is defined for every representation of every group in the series, and which representation is occupied is an input the expansion cannot supply. It also does not quantise: the modes are a classical basis, and the promotion of that basis to a Fock space is the separate postulate of the section above.
 
 ## The Two Groups of a Field
 
@@ -27,9 +27,9 @@ $$
 
 so an irreducible of the product is a pair and its character is a product. The pair is the mode's label. This is why a mode of the electroweak carrier is labelled by $(j,n)$ and not by a single number: the carrier's group is a product, its dual is a product, and the label inherits the product structure.
 
-**The free layer is the case where the second factor is trivial.** At the free layer the carrier's group is $\mathrm{SU}(1)=\{e\}$, which has one irreducible, of dimension one, with trivial character. Its dual is a single point, the label it contributes carries no information, and a mode is labelled by its momentum alone. The band's expansion is therefore the pure translation transform, which is what the free-layer articles use and why they need no group theory at all.
+The free layer is the case where the second factor is trivial. At the free layer the carrier's group is $\mathrm{SU}(1)=\{e\}$, which has one irreducible, of dimension one, with trivial character. Its dual is a single point, the label it contributes carries no information, and a mode is labelled by its momentum alone. The band's expansion is therefore the pure translation transform, which is what the free-layer articles use and why they need no group theory at all.
 
-**A $\mathrm{U}(1)$ factor contributes an integer.** The dual of $\mathrm{U}(1)$ is $\mathbb Z$, the character $n$ is $\chi_n(\theta)=e^{2\pi i n\theta}$, and the label is the winding number. This is the case in which the two groups are of the same kind: a $\mathrm{U}(1)$ factor of the carrier behaves exactly as the translation group does, its characters are exponentials, and its labels add under multiplication.
+A $\mathrm{U}(1)$ factor contributes an integer. The dual of $\mathrm{U}(1)$ is $\mathbb Z$, the character $n$ is $\chi_n(\theta)=e^{2\pi i n\theta}$, and the label is the winding number. This is the case in which the two groups are of the same kind: a $\mathrm{U}(1)$ factor of the carrier behaves exactly as the translation group does, its characters are exponentials, and its labels add under multiplication.
 
 The distinction that the rest of the article turns on is between this case and the case in which the carrier's group is simple. There the dual is not a group, the characters are not exponentials, and the label does not add.
 
@@ -71,15 +71,15 @@ $$
 
 proved by the substitution $x=yz$ and the invariance of Haar measure.
 
-**Three features of this statement govern everything below.** The output is an operator, not a number. The index is a set, not a group. And the diagonalisation is of the convolution algebra, not of a differential operator — the differential operator enters only after the translation factor is separated, which is the subject of the next section.
+Three features of this statement govern everything below. The output is an operator, not a number. The index is a set, not a group. And the diagonalisation is of the convolution algebra, not of a differential operator — the differential operator enters only after the translation factor is separated, which is the subject of the next section.
 
 ## The Abelian Degeneration: the Fourier Transform
 
 Suppose $K$ is abelian. Then every irreducible unitary representation is one-dimensional, so $d_\pi=1$, the operator $(\mathcal F f)(\pi)$ is a scalar, and the index set $\operatorname{Irr}(K)=K^{\vee}$ acquires a group structure: the tensor product of two one-dimensional representations is one-dimensional and irreducible, the product of characters is a character, and the label adds. The scalar is the character, the transform is $\hat f(\chi)=\int_K f\,\overline{\chi}\,dk$, and Peter–Weyl reads: the characters are an orthonormal basis of $L^2(K)$.
 
-**Fourier analysis is exactly this case, and there is nothing else to it.** For $K=\mathbb{R}^n$ the characters are $x\mapsto e^{2\pi i\langle\nu,x\rangle}$; for $K=S^1$ they are $e^{2\pi in\theta}$; for a finite abelian group they are the $|K|$ homomorphisms into the roots of unity, and (b) is the discrete Fourier transform with the Wedderburn decomposition of the group algebra. The four standard cases are one theorem.
+Fourier analysis is exactly this case, and there is nothing else to it. For $K=\mathbb{R}^n$ the characters are $x\mapsto e^{2\pi i\langle\nu,x\rangle}$; for $K=S^1$ they are $e^{2\pi in\theta}$; for a finite abelian group they are the $|K|$ homomorphisms into the roots of unity, and (b) is the discrete Fourier transform with the Wedderburn decomposition of the group algebra. The four standard cases are one theorem.
 
-**The biquaternion transform is the case $K=\mathbb{R}^4$.** The corpus's kernel is built from an element whose square is the unit and a complex scalar beside it,
+The biquaternion transform is the case $K=\mathbb{R}^4$. The corpus's kernel is built from an element whose square is the unit and a complex scalar beside it,
 
 $$
 W(t,\omega)=\exp(-2\pi i\,\tilde{Z}\,\omega t),\qquad \tilde{Z}^{2}=e_t ,
@@ -91,9 +91,9 @@ $$
 W(t,\omega)=e^{-2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},+}+e^{+2\pi i\omega t}\,\tilde\Pi_{\mathrm{id},-},
 $$
 
-and the transform of an algebra-valued function is a pair of ordinary complex transforms on the two Peirce ideals. **The factorization is the abelian case of Peter–Weyl read in the coordinates the root supplies** — one character per one-dimensional summand, two summands, two scalars.
+and the transform of an algebra-valued function is a pair of ordinary complex transforms on the two Peirce ideals. The factorization is the abelian case of Peter–Weyl read in the coordinates the root supplies — one character per one-dimensional summand, two summands, two scalars.
 
-**What the transform does to the equation.** Differentiation becomes multiplication, and the multiplier is a biquaternion:
+What the transform does to the equation. Differentiation becomes multiplication, and the multiplier is a biquaternion:
 
 $$
 \mathcal F\bigl[\partial_t F_{\mathrm{fn}}\bigr](\omega)=2\pi i\,\tilde{Z}\,\omega\,\mathcal F[F_{\mathrm{fn}}](\omega),
@@ -103,7 +103,7 @@ $$
 \tilde\Upsilon_{\Phi}=i\,\nu_t^{\prime}e_t+\vec\nu_{\Phi} .
 $$
 
-The symbol of the d'Alembertian is a scalar and its zero set distinguishes the two operators: $-(2\pi)^2(\omega_0^2+\omega_1^2+\omega_2^2+\omega_3^2)$ vanishes only at the origin, so the elliptic operator has no propagating mode, while $-4\pi^2(\omega_0^2-\omega_1^2-\omega_2^2-\omega_3^2)$ vanishes on the null cone, and the transform of a solution is supported there. **A field equation becomes a polynomial equation on the dual, and its solution set on the dual is the mass shell.** For a carrier of mass wave number $\nu_m$ the polynomial is
+The symbol of the d'Alembertian is a scalar and its zero set distinguishes the two operators: $-(2\pi)^2(\omega_0^2+\omega_1^2+\omega_2^2+\omega_3^2)$ vanishes only at the origin, so the elliptic operator has no propagating mode, while $-4\pi^2(\omega_0^2-\omega_1^2-\omega_2^2-\omega_3^2)$ vanishes on the null cone, and the transform of a solution is supported there. A field equation becomes a polynomial equation on the dual, and its solution set on the dual is the mass shell. For a carrier of mass wave number $\nu_m$ the polynomial is
 
 $$
 -\nu_t^{\prime\,2}+\nu_{\Phi}^{2}=-\nu_m^{2},
@@ -111,7 +111,7 @@ $$
 
 which is the level set of the central quaternion norm $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$.
 
-**The algebra enters only in the multiplication.** The transform itself is the transform of the additive group, and the additive group of a number system is $\mathbb{R}^{n}$ for an $n$ fixed by the system — $\mathbb{R}^{4}$ for the quaternions, $\mathbb{R}^{8}$ for the biquaternions; what differs between the systems is the algebra in which convolution multiplies. This is why one transform serves the real, complex, split-complex, dual-number, quaternion and biquaternion rows alike, and why the series does not need a separate harmonic analysis per system.
+The algebra enters only in the multiplication. The transform itself is the transform of the additive group, and the additive group of a number system is $\mathbb{R}^{n}$ for an $n$ fixed by the system — $\mathbb{R}^{4}$ for the quaternions, $\mathbb{R}^{8}$ for the biquaternions; what differs between the systems is the algebra in which convolution multiplies. This is why one transform serves the real, complex, split-complex, dual-number, quaternion and biquaternion rows alike, and why the series does not need a separate harmonic analysis per system.
 
 ## The Class-Function Degeneration: the Character Expansion
 
@@ -125,15 +125,15 @@ $$
 
 The proof is two lines: conjugating the integral by $\pi(x)$ leaves it unchanged because $f$ and $dk$ are both invariant, so the operator commutes with every $\pi(x)$, and Schur's lemma makes it a scalar; the trace then computes the scalar as the displayed integral.
 
-**Read the two formulas side by side.** The class-function coefficient is the Fourier coefficient with $d_\pi$ left in. Set $d_\pi=1$ and it is $\int f\overline{\chi_\pi}\,dk$ exactly. Character expansion is therefore not a generalisation of Fourier and Fourier is not a special case of character expansion: they are the two ways the operator can collapse to a number, one because the representation is one-dimensional, the other because the function cannot see the non-commutativity.
+Read the two formulas side by side. The class-function coefficient is the Fourier coefficient with $d_\pi$ left in. Set $d_\pi=1$ and it is $\int f\overline{\chi_\pi}\,dk$ exactly. Character expansion is therefore not a generalisation of Fourier and Fourier is not a special case of character expansion: they are the two ways the operator can collapse to a number, one because the representation is one-dimensional, the other because the function cannot see the non-commutativity.
 
-**Where a class function comes from.** A gauge-invariant functional of a connection on a lattice depends on the link variable only through its conjugacy class, because the local transformation acts by conjugation at each end. The simplest such functional is the trace, which is the character. The Wilson action is built from it,
+Where a class function comes from. A gauge-invariant functional of a connection on a lattice depends on the link variable only through its conjugacy class, because the local transformation acts by conjugation at each end. The simplest such functional is the trace, which is the character. The Wilson action is built from it,
 
 $$
 S_W=\beta\sum\Bigl(1-\frac{2}{N}\operatorname{Re}\operatorname{Sc}\tilde U_{\imath\jmath}\Bigr),
 $$
 
-and $\mathrm{Sc}\,\tilde U$ is $d_\pi^{-1}$ times the character of the defining representation evaluated at the plaquette, since the corpus's trace is twice the real scalar part and the defining representation of the unit-quaternion group has dimension two. **The strong-coupling expansion of the lattice path integral is the character expansion**, and its coefficients are the $\lambda_\pi$ of the proposition, indexed by the highest weights.
+and $\mathrm{Sc}\,\tilde U$ is $d_\pi^{-1}$ times the character of the defining representation evaluated at the plaquette, since the corpus's trace is twice the real scalar part and the defining representation of the unit-quaternion group has dimension two. The strong-coupling expansion of the lattice path integral is the character expansion, and its coefficients are the $\lambda_\pi$ of the proposition, indexed by the highest weights.
 
 **Multiplicities replace addition.** The single structural difference from the abelian case is that the product of two characters is not a character:
 
@@ -143,7 +143,7 @@ $$
 m_{\tau,\pi\sigma}=\int_K\chi_\pi\chi_\sigma\overline{\chi_\tau}\,dk ,
 $$
 
-with finitely many nonzero coefficients. In the abelian case $m_{\tau,\pi\sigma}=\delta_{\tau,\pi\sigma}$, the product is a single character, and the labels add — which is momentum conservation. In the non-abelian case they do not add; they fuse, and the coefficients are the structure constants of the representation ring. **This is why the strong-coupling expansion is a tiling expansion and not a term-by-term product**, and why the identity that separates the groups is an integral over two fundamentals: for $N\ge3$ the antisymmetric square of the fundamental contains no singlet and that integral vanishes, whereas for $N=2$ it does not.
+with finitely many nonzero coefficients. In the abelian case $m_{\tau,\pi\sigma}=\delta_{\tau,\pi\sigma}$, the product is a single character, and the labels add — which is momentum conservation. In the non-abelian case they do not add; they fuse, and the coefficients are the structure constants of the representation ring. This is why the strong-coupling expansion is a tiling expansion and not a term-by-term product, and why the identity that separates the groups is an integral over two fundamentals: for $N\ge3$ the antisymmetric square of the fundamental contains no singlet and that integral vanishes, whereas for $N=2$ it does not.
 
 ## The Obstruction: No Scalar Transform of a Simple Group
 
@@ -155,9 +155,9 @@ $$
 
 the class-function part of the dual is a single point, and there is no family $\exp(ik\cdot g)$ to expand a function of $g$ in. The obstruction is not that the transform is hard; it is that the object the abelian transform is indexed by does not exist.
 
-**The characters of the group are not the characters of its representations.** The statement above concerns the homomorphisms $G\to S^1$, of which there is one. The functions $\chi_\pi=\operatorname{Tr}\pi$ exist in abundance, one per irreducible representation, and they are what (d) of Peter–Weyl makes an orthonormal basis of the class functions. The two uses of the word differ, and the corpus's $\mathrm{SU}(N)$ bands use the second.
+The characters of the group are not the characters of its representations. The statement above concerns the homomorphisms $G\to S^1$, of which there is one. The functions $\chi_\pi=\operatorname{Tr}\pi$ exist in abundance, one per irreducible representation, and they are what (d) of Peter–Weyl makes an orthonormal basis of the class functions. The two uses of the word differ, and the corpus's $\mathrm{SU}(N)$ bands use the second.
 
-**What survives is the other factor.** The translations are abelian whatever the carrier's group is, so the momentum label is untouched by the obstruction. A mode of an $\mathrm{SU}(4)$ field still carries a wave number; what it does not carry is a group-valued plane wave. This is why the corpus has articles titled *in momentum space* for the carriers whose group is abelian or trivial and none for the Yang–Mills bands, and why that absence is a statement about one of the two labels and not about the transform as a whole.
+What survives is the other factor. The translations are abelian whatever the carrier's group is, so the momentum label is untouched by the obstruction. A mode of an $\mathrm{SU}(4)$ field still carries a wave number; what it does not carry is a group-valued plane wave. This is why the corpus has articles titled *in momentum space* for the carriers whose group is abelian or trivial and none for the Yang–Mills bands, and why that absence is a statement about one of the two labels and not about the transform as a whole.
 
 ## The Labels of a Mode
 
@@ -176,15 +176,15 @@ The two factors combine as follows. The column *expansion* names which of the tw
 
 The dimension formulas in the table are the Weyl dimension formula and are checkable on the smallest cases: $(1,0)$ of $\mathrm{SU}(3)$ is the fundamental of dimension $3$ and $(1,1)$ the adjoint of dimension $8$; $(1,0,0)$ of $\mathrm{SU}(4)$ is the fundamental of dimension $4$, $(0,1,0)$ the antisymmetric square of dimension $6$, and $(1,0,1)$ the adjoint of dimension $15$.
 
-**Labels restrict, and that is the branching rule.** The series' groups are nested, $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$, with the strong rung the stabiliser of a line in the primordial rung, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$. An irreducible of the larger group therefore restricts to a sum of irreducibles of the smaller, and a mode's label restricts with it: a $(p,q,r)$ becomes a set of $(p^{\prime},q^{\prime})$ each carrying the leftover abelian label. That label is not free. The corpus's breaking is $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, the kernel of $\operatorname{ad}(iD)$ is $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, and the rank moves $3\to2+1$; so the third integer of the $(p,q,r)$ becomes the $B-L$ charge. **A mode's labels are its weights, so the branching of the label set is the branching of the representation**, and the phrase *the mode expansion of the theory after breaking* means the expansion re-indexed along the restriction.
+Labels restrict, and that is the branching rule. The series' groups are nested, $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$, with the strong rung the stabiliser of a line in the primordial rung, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$. An irreducible of the larger group therefore restricts to a sum of irreducibles of the smaller, and a mode's label restricts with it: a $(p,q,r)$ becomes a set of $(p^{\prime},q^{\prime})$ each carrying the leftover abelian label. That label is not free. The corpus's breaking is $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, the kernel of $\operatorname{ad}(iD)$ is $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, and the rank moves $3\to2+1$; so the third integer of the $(p,q,r)$ becomes the $B-L$ charge. A mode's labels are its weights, so the branching of the label set is the branching of the representation, and the phrase *the mode expansion of the theory after breaking* means the expansion re-indexed along the restriction.
 
 ## What the Expansion Gives a Band, and What It Does Not
 
-**It gives a diagonal symbol.** The equation in position space becomes a polynomial equation on the dual, and the polynomial is the algebra's quadratic form evaluated on the wave-number element. Where the corpus says the dispersion relation is the mass shell, this is the operation that produces the statement.
+It gives a diagonal symbol. The equation in position space becomes a polynomial equation on the dual, and the polynomial is the algebra's quadratic form evaluated on the wave-number element. Where the corpus says the dispersion relation is the mass shell, this is the operation that produces the statement.
 
-**It gives the zero set.** The solutions that propagate are the zeros of the symbol, the elliptic operators have none, and the hyperbolic ones have the null cone. A rank statement at a point of the dual is a count of the amplitude directions the symbol can reach, which the corpus reads as a polarisation count: three off the cone and two on it, the branch that crosses being one circular polarisation.
+It gives the zero set. The solutions that propagate are the zeros of the symbol, the elliptic operators have none, and the hyperbolic ones have the null cone. A rank statement at a point of the dual is a count of the amplitude directions the symbol can reach, which the corpus reads as a polarisation count: three off the cone and two on it, the branch that crosses being one circular polarisation.
 
-**It gives the basis the quantisation consumes.** The Fock space is built on the one-particle space, and the one-particle space is spanned by the modes. Nothing in the promotion to a commutator is meaningful without the basis, and the reason the quantisation articles can be written once per carrier and not once per group is that the basis exists in both expansions.
+It gives the basis the quantisation consumes. The Fock space is built on the one-particle space, and the one-particle space is spanned by the modes. Nothing in the promotion to a commutator is meaningful without the basis, and the reason the quantisation articles can be written once per carrier and not once per group is that the basis exists in both expansions.
 
 **It gives nothing dynamical.** No mass, no coupling, no representation assignment, no mechanism for a symmetry to break. The expansion is defined before any of those are chosen, and it is silent about which of its own labels the physical field occupies. The mass shell is read off the symbol, but the symbol contains the mass as a parameter; the expansion does not produce it.
 
@@ -192,25 +192,25 @@ The dimension formulas in the table are the Weyl dimension formula and are check
 
 ## Limits
 
-**The biquaternion transform is not an isometry for every root.** Plancherel holds for the kernel exactly when the root is Hermitian, because the Peirce split is orthogonal for the Euclidean form exactly then. For a general root the transform is not unitary, functions of vanishing norm have transforms that fail to determine them, and the inversion formula has a degenerate set on which it does not apply — the light cone read as a set of frequencies. The abelian theorem quoted above is therefore the Hermitian case of a statement that does not hold in general, and the corpus's transform is a transform of an indefinite theory.
+The biquaternion transform is not an isometry for every root. Plancherel holds for the kernel exactly when the root is Hermitian, because the Peirce split is orthogonal for the Euclidean form exactly then. For a general root the transform is not unitary, functions of vanishing norm have transforms that fail to determine them, and the inversion formula has a degenerate set on which it does not apply — the light cone read as a set of frequencies. The abelian theorem quoted above is therefore the Hermitian case of a statement that does not hold in general, and the corpus's transform is a transform of an indefinite theory.
 
-**The character expansion is a strong-coupling expansion and inherits its convergence.** The series in $\beta$ is asymptotic, and its truncation is a truncation in the number of plaquettes, not in the number of modes. Nothing here establishes convergence beyond the regime in which the expansion is used, and the corpus's lattice results are stated as strong-coupling results for that reason.
+The character expansion is a strong-coupling expansion and inherits its convergence. The series in $\beta$ is asymptotic, and its truncation is a truncation in the number of plaquettes, not in the number of modes. Nothing here establishes convergence beyond the regime in which the expansion is used, and the corpus's lattice results are stated as strong-coupling results for that reason.
 
-**The label set is not a group, so *momentum space* is a misnomer for the second factor.** There is no addition of labels, only fusion, and no conservation law of the kind the abelian case supplies. Reading a $(p,q)$ as a momentum would predict a conservation that does not hold.
+The label set is not a group, so *momentum space* is a misnomer for the second factor. There is no addition of labels, only fusion, and no conservation law of the kind the abelian case supplies. Reading a $(p,q)$ as a momentum would predict a conservation that does not hold.
 
-**The expansion is defined for every representation.** Nothing in it selects one. A band that says *the field sits in the sixteen* has made a choice the expansion cannot check, and the choice is revisable without changing a single coefficient formula.
+The expansion is defined for every representation. Nothing in it selects one. A band that says *the field sits in the sixteen* has made a choice the expansion cannot check, and the choice is revisable without changing a single coefficient formula.
 
-**The dual of a simple group is not classified here.** The article uses the labels $(p,q)$ and $(p,q,r)$ and the two dimension formulas, and stops. The Weyl character formula, the weight multiplicities, and the structure of the representation ring are mathematics the corpus cites and does not develop.
+The dual of a simple group is not classified here. The article uses the labels $(p,q)$ and $(p,q,r)$ and the two dimension formulas, and stops. The Weyl character formula, the weight multiplicities, and the structure of the representation ring are mathematics the corpus cites and does not develop.
 
 ## Open Questions
 
-**Is there a character theory of the algebra's own group?** The corpus has the kernel, the root, the idempotent split and the vanishing-norm issue, and it does not have the dual of $\mathbb{B}^{\times}$: the set of irreducible representations of the seven-dimensional group of unit-modulus biquaternions, with its characters and its Plancherel formula. Peter–Weyl applies to that group because it is compact, and the expansion has not been written.
+Is there a character theory of the algebra's own group? The corpus has the kernel, the root, the idempotent split and the vanishing-norm issue, and it does not have the dual of $\mathbb{B}^{\times}$: the set of irreducible representations of the seven-dimensional group of unit-modulus biquaternions, with its characters and its Plancherel formula. Peter–Weyl applies to that group because it is compact, and the expansion has not been written.
 
-**Does the indefinite case admit a Plancherel formula in a Krein space?** The non-Hermitian root gives a non-unitary transform; the Hermitian GNS construction gives a modular structure in place of positivity. The two are the same failure seen from two sides, and whether the transform has an isometry statement in the indefinite inner product is open in the corpus.
+Does the indefinite case admit a Plancherel formula in a Krein space? The non-Hermitian root gives a non-unitary transform; the Hermitian GNS construction gives a modular structure in place of positivity. The two are the same failure seen from two sides, and whether the transform has an isometry statement in the indefinite inner product is open in the corpus.
 
-**Is the sixteen a single irreducible?** If the fermion multiplet is one irreducible of $\mathrm{SU}(4)$, its label is fixed and its restriction to the Standard Model is forced, and the branching statement above becomes a derivation rather than a bookkeeping. If it is a sum, the assignment is a choice. The corpus's counts bear on the answer, and the mode expansion is the language in which it would be stated.
+Is the sixteen a single irreducible? If the fermion multiplet is one irreducible of $\mathrm{SU}(4)$, its label is fixed and its restriction to the Standard Model is forced, and the branching statement above becomes a derivation rather than a bookkeeping. If it is a sum, the assignment is a choice. The corpus's counts bear on the answer, and the mode expansion is the language in which it would be stated.
 
-**What is the convergence radius of the character expansion on the unit-quaternion lattice?** The lattice group is $\mathrm{SU}(2)$, whose characters are known in closed form, so the expansion is explicit; where it stops converging, and whether the deconfinement transition is visible as a singularity in $\beta$, are not addressed.
+What is the convergence radius of the character expansion on the unit-quaternion lattice? The lattice group is $\mathrm{SU}(2)$, whose characters are known in closed form, so the expansion is explicit; where it stops converging, and whether the deconfinement transition is visible as a singularity in $\beta$, are not addressed.
 
 ## Summary
 

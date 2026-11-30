@@ -38,13 +38,13 @@ The vector annihilated by the massless kernel is $p_{\imath}$, and a field varia
 Breaking the symmetry does not remove the degeneracy; it moves it. The scalar's kinetic term produces a mixing between the vector and the Goldstone, and the flat direction is now a simultaneous shift of both. With the doublet written as in the electroweak article,
 
 $$
-\omicron_{\mathrm{pot}}=\exp\left(i\sum_a\theta_{\mathrm{gld},a}\tau_a\right)\frac{1}{\sqrt2}\begin{pmatrix}0\ v+h\end{pmatrix},
+\omicron_{\mathrm{pot}}=\exp\left(i\sum_a\theta_{\mathrm{gld},a}\tau_a\right)\frac{1}{\sqrt2}\begin{pmatrix}0\\ v+h\end{pmatrix},
 $$
 
 the angle is $\theta_{\mathrm{gld},a}=\xi_{a}/v$, a real Goldstone field over the real vacuum expectation value; the quadratic form in the pair $(A_{\imath},\xi)$ is the vector's kernel coupled to the Goldstone by a term proportional to $p_{\imath}\xi$, and the vector that it annihilates is
 
 $$
-v=\begin{pmatrix}p_{\imath}\ iM\end{pmatrix},
+v=\begin{pmatrix}p_{\imath}\\ iM\end{pmatrix},
 \qquad
 Kv=0 ,
 $$

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The strong-field action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) has a bound saturated by (anti-)self-dual fields. **What is the equation, what is its solution in the fifteen, and where does the transcription stop being a derivation?**
+**The question.** [The strong-field action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) has a bound saturated by (anti-)self-dual fields. What is the equation, what is its solution in the fifteen, and where does the transcription stop being a derivation?
 
 **The answer.**
 
@@ -13,9 +13,9 @@ $$
 \boxed{\;F_{a,\imath\jmath}=\pm\tilde F_{a,\imath\jmath}\ \Longrightarrow\ \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0,\qquad A^{a}_{\imath}=\frac{2\eta^{a}_{\imath\nu}x_{\nu}}{x^{2}+\rho^{2}},\qquad S_{E}=\frac{8\pi^{2}}{g_{4}^{2}},\qquad 16\ \text{moduli}.\;}
 $$
 
-**Self-duality is a first-order equation whose solutions solve the second-order one, and the implication is the Bianchi identity's.** The BPST configuration is the solution, transcribed to the fifteen through an $\mathrm{SU}(2)$ subgroup. **Sixteen moduli and sixteen zero modes — and no vertex with sixteen legs anywhere at dimension four**, which is the sector's standing point: the configuration is not reachable perturbatively.
+Self-duality is a first-order equation whose solutions solve the second-order one, and the implication is the Bianchi identity's. The BPST configuration is the solution, transcribed to the fifteen through an $\mathrm{SU}(2)$ subgroup. Sixteen moduli and sixteen zero modes — and no vertex with sixteen legs anywhere at dimension four, which is the sector's standing point: the configuration is not reachable perturbatively.
 
-**The article's thesis, and it is a negative one with a sharp boundary.** The transcription is exact as algebra and it is **not** a derivation: the biquaternion norm is of rank two, so there is no algebra-invariant cubic form and no winding number inside the algebra. **The topological charge needs the fundamental trace of $\mathrm{SU}(4)$**, which is outside the algebra — **so the sector is imported rather than constructed**, and the article states exactly which step is imported.
+The article's thesis, and it is a negative one with a sharp boundary. The transcription is exact as algebra and it is **not** a derivation: the biquaternion norm is of rank two, so there is no algebra-invariant cubic form and no winding number inside the algebra. The topological charge needs the fundamental trace of $\mathrm{SU}(4)$, which is outside the algebra — so the sector is imported rather than constructed, and the article states exactly which step is imported.
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, sixteen massless Weyl fields. **Euclidean signature throughout**, since the configuration is not static; nothing below $M_{\mathrm{VR}}$ appears.
 
@@ -23,7 +23,7 @@ $$
 
 ## Self-Duality, and Why It Is Not the Equation of Motion
 
-**The equation, and the implication that makes it useful.**
+The equation, and the implication that makes it useful.
 
 $$
 F_{a,\imath\jmath}=\pm\tfrac12\varepsilon_{\imath\jmath\kappa\lambda}F_{a,\kappa\lambda}
@@ -31,15 +31,15 @@ F_{a,\imath\jmath}=\pm\tfrac12\varepsilon_{\imath\jmath\kappa\lambda}F_{a,\kappa
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0 .
 $$
 
-**The implication is two lines and it is the Bianchi identity's.** The covariant divergence of $F$ vanishes identically when contracted with the cyclic sum; **for a self-dual field the divergence is proportional to that same cyclic sum**, so the equation of motion follows. **The converse does not hold**: every solution of the second-order equation is a sum of a self-dual and an anti-self-dual piece, and only the pure cases saturate the bound.
+The implication is two lines and it is the Bianchi identity's. The covariant divergence of $F$ vanishes identically when contracted with the cyclic sum; for a self-dual field the divergence is proportional to that same cyclic sum, so the equation of motion follows. **The converse does not hold**: every solution of the second-order equation is a sum of a self-dual and an anti-self-dual piece, and only the pure cases saturate the bound.
 
-**So self-duality is a stronger equation and a smaller solution space**, and its virtue is that it is first order. **A first-order equation for the connection is a gradient flow**, and its solutions are the minima of the action in their sector — **which is why the bound of [the strong-field article](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) is attained exactly here.**
+So self-duality is a stronger equation and a smaller solution space, and its virtue is that it is first order. A first-order equation for the connection is a gradient flow, and its solutions are the minima of the action in their sector — which is why the bound of [the strong-field article](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) is attained exactly here.
 
-**The count, stated so it is not confused with the perturbative one.** A self-dual configuration is not a small fluctuation; **it is a solution whose action is $8\pi^{2}/g^{2}$ and whose topological charge is one**, and no expansion in $g_{4}$ produces it. **That is why the strong-field corner is a corner and not a term in a series.**
+The count, stated so it is not confused with the perturbative one. A self-dual configuration is not a small fluctuation; it is a solution whose action is $8\pi^{2}/g^{2}$ and whose topological charge is one, and no expansion in $g_{4}$ produces it. That is why the strong-field corner is a corner and not a term in a series.
 
 ## The BPST Solution, Transcribed
 
-**The $\mathrm{SU}(2)$ instanton, in 't Hooft's notation, and its field strength.**
+The $\mathrm{SU}(2)$ instanton, in 't Hooft's notation, and its field strength.
 
 $$
 A^{a}_{\imath}=\frac{2\eta^{a}_{\imath\nu}x_{\nu}}{x^{2}+\rho^{2}},
@@ -49,9 +49,9 @@ F^{a}_{\imath\jmath}=-\frac{4\eta^{a}_{\imath\jmath}\rho^{2}}{\bigl(x^{2}+\rho^{
 \int d^{4}x\,\tfrac14F^{a}_{\imath\jmath}F^{a}_{\imath\jmath}=\frac{8\pi^{2}}{g^{2}} .
 $$
 
-**The size $\rho$ is a modulus and the profile is fixed by it**: the field is concentrated in a shell of thickness $\rho$ at the origin, and its action is independent of $\rho$. **The $\rho$-independence is the dilatation modulus and the reason the moduli space has a scale direction at all.**
+The size $\rho$ is a modulus and the profile is fixed by it: the field is concentrated in a shell of thickness $\rho$ at the origin, and its action is independent of $\rho$. The $\rho$-independence is the dilatation modulus and the reason the moduli space has a scale direction at all.
 
-**The transcription to the fifteen is an embedding.** Take the $\mathrm{SU}(2)$ generated by three of the fifteen, set the other twelve connections to zero, and use the same profile:
+The transcription to the fifteen is an embedding. Take the $\mathrm{SU}(2)$ generated by three of the fifteen, set the other twelve connections to zero, and use the same profile:
 
 $$
 A_{a,\imath}=\frac{2\eta_{a\imath\nu}x_{\nu}}{x^{2}+\rho^{2}}\quad\text{for } a\in\{1,2,3\},
@@ -59,57 +59,57 @@ A_{a,\imath}=\frac{2\eta_{a\imath\nu}x_{\nu}}{x^{2}+\rho^{2}}\quad\text{for } a\
 A_{a,\imath}=0\quad\text{otherwise}.
 $$
 
-**This solves the $\mathrm{SU}(4)$ equation because the configuration lies in a subgroup.** The commutators close inside the $\mathrm{SU}(2)$, the Bianchi identity holds in the subgroup, and the embedding's only effect is that the trace in the action is the $\mathrm{SU}(4)$ trace. **So the solution is exact and its derivation is the subgroup's**, which is the sense in which it is a transcription.
+This solves the $\mathrm{SU}(4)$ equation because the configuration lies in a subgroup. The commutators close inside the $\mathrm{SU}(2)$, the Bianchi identity holds in the subgroup, and the embedding's only effect is that the trace in the action is the $\mathrm{SU}(4)$ trace. So the solution is exact and its derivation is the subgroup's, which is the sense in which it is a transcription.
 
-**The action's normalisation survives the embedding and the topological charge does too**, because both are computed with the trace and the embedded configuration's trace is the $\mathrm{SU}(2)$ trace. **So the bound is saturated in the fifteen by a configuration that lives in three of them.**
+The action's normalisation survives the embedding and the topological charge does too, because both are computed with the trace and the embedded configuration's trace is the $\mathrm{SU}(2)$ trace. So the bound is saturated in the fifteen by a configuration that lives in three of them.
 
-**The objection.** *A solution that uses three of the fifteen does not test the other twelve.* **Correct, and it is what makes the transcription cheap**: the other twelve are spectators, and a genuinely $\mathrm{SU}(4)$ configuration would have to use all fifteen. **The moduli space carries eleven orientation parameters, and the split is the standard one**: eight are the orbit of the embedding, $\mathrm{SU}(4)$ modulo the stabiliser $\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{U}(1)$ of dimension $15-7=8$, and three rotate the solution inside its own $\mathrm{SU}(2)$. **So the twelve spectators are not absent but untested**: the eight are the directions in which the embedding can be moved, and moving it is what changes which generators the configuration uses.
+**The objection.** *A solution that uses three of the fifteen does not test the other twelve.* Correct, and it is what makes the transcription cheap: the other twelve are spectators, and a genuinely $\mathrm{SU}(4)$ configuration would have to use all fifteen. The moduli space carries eleven orientation parameters, and the split is the standard one: eight are the orbit of the embedding, $\mathrm{SU}(4)$ modulo the stabiliser $\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{U}(1)$ of dimension $15-7=8$, and three rotate the solution inside its own $\mathrm{SU}(2)$. So the twelve spectators are not absent but untested: the eight are the directions in which the embedding can be moved, and moving it is what changes which generators the configuration uses.
 
 ## Why It Is a Transcription and Not a Derivation
 
-**The obstruction, stated as a rank.**
+The obstruction, stated as a rank.
 
-**The biquaternion algebra's invariant norm is of rank two.** There is an invariant symmetric form of degree two — the trace of a product of two — **and no invariant of degree three**, because the algebra's structure constants are those of a product of algebras with a two-index invariant only.
+The biquaternion algebra's invariant norm is of rank two. There is an invariant symmetric form of degree two — the trace of a product of two — **and no invariant of degree three**, because the algebra's structure constants are those of a product of algebras with a two-index invariant only.
 
-**A topological charge needs a cubic invariant.** The winding number is $\int\operatorname{tr}(F\wedge F)$, and the trace there is the fundamental's; **its integrality rests on the cubic structure of $\mathrm{SU}(4)$** — the same cubic structure whose vanishing would make the $\theta$ term absent. **So the charge is defined by the matrix algebra and not by the biquaternion algebra**, and that is the import.
+A topological charge needs a cubic invariant. The winding number is $\int\operatorname{tr}(F\wedge F)$, and the trace there is the fundamental's; its integrality rests on the cubic structure of $\mathrm{SU}(4)$ — the same cubic structure whose vanishing would make the $\theta$ term absent. So the charge is defined by the matrix algebra and not by the biquaternion algebra, and that is the import.
 
-**What this costs and what it does not.** The configuration, its action and its field strength are statements inside the algebra and are exact. **The integrality of $n$, the bound's saturation and the $\theta$-angle's periodicity are statements about the fundamental representation's trace**, and they are imported with the embedding.
+What this costs and what it does not. The configuration, its action and its field strength are statements inside the algebra and are exact. The integrality of $n$, the bound's saturation and the $\theta$-angle's periodicity are statements about the fundamental representation's trace, and they are imported with the embedding.
 
-**The corpus's own phrase for this is "a matrix transcription outside the algebra"**, and the article's contribution is to say which step is outside: **not the solution, but the charge.** A reader who wants the sector derived from the algebra will not find it, and the corpus does not pretend otherwise.
+The corpus's own phrase for this is "a matrix transcription outside the algebra", and the article's contribution is to say which step is outside: **not the solution, but the charge.** A reader who wants the sector derived from the algebra will not find it, and the corpus does not pretend otherwise.
 
-**The check that the distinction is real.** If the algebra had a cubic invariant, the $\theta$ term would be an algebra statement and the census would have to justify its coefficient differently. **It does not, and the census justifies it as a total derivative of the fundamental's Chern–Simons form** — which is the same import seen from the action's side.
+The check that the distinction is real. If the algebra had a cubic invariant, the $\theta$ term would be an algebra statement and the census would have to justify its coefficient differently. It does not, and the census justifies it as a total derivative of the fundamental's Chern–Simons form — which is the same import seen from the action's side.
 
 ## Sixteen Zero Modes and the Vertex That Cannot Weigh
 
-**The index, in the phase's content.**
+The index, in the phase's content.
 
-**Each of the sixteen Weyl fields has one zero mode in the instanton's background.** The index theorem gives one for the $\mathbf4$ and one for the $\bar{\mathbf4}$ per instanton, and the phase has two copies of each, so
+Each of the sixteen Weyl fields has one zero mode in the instanton's background. The index theorem gives one for the $\mathbf4$ and one for the $\bar{\mathbf4}$ per instanton, and the phase has two copies of each, so
 
 $$
 n_{0}=16 .
 $$
 
-**The vertex is the product of all sixteen zero modes**, and it is the only fermion operator the sector generates. **Its coefficient is $e^{-2\pi/\alpha_{4}}$ times the prefactor of [the strong-field article](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html)**, and it carries sixteen external fermion legs.
+The vertex is the product of all sixteen zero modes, and it is the only fermion operator the sector generates. Its coefficient is $e^{-2\pi/\alpha_{4}}$ times the prefactor of [the strong-field article](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html), and it carries sixteen external fermion legs.
 
-**And it cannot generate a mass, for the reason the corner gives.** A mass term needs a $\bar\xi\xi$ insertion, i.e. two legs contracted with a mass; **the vertex has sixteen legs, all of them external, and nothing to contract them with.** So the sector's contribution is a sixteen-fermion interaction and not a mass.
+And it cannot generate a mass, for the reason the corner gives. A mass term needs a $\bar\xi\xi$ insertion, i.e. two legs contracted with a mass; the vertex has sixteen legs, all of them external, and nothing to contract them with. So the sector's contribution is a sixteen-fermion interaction and not a mass.
 
-**This is the sharpest consequence of the phase being above $M_{\mathrm{VR}}$.** In a theory with a condensate, the instanton vertex is dressed by expectation values and becomes a mass term; **here there is none**, so the vertex is a contact interaction that does nothing to the spectrum.
+This is the sharpest consequence of the phase being above $M_{\mathrm{VR}}$. In a theory with a condensate, the instanton vertex is dressed by expectation values and becomes a mass term; **here there is none**, so the vertex is a contact interaction that does nothing to the spectrum.
 
-**The count is worth checking against the weight's smallness.** A sixteen-fermion operator with coefficient $10^{-48}$ is unobservable at any accessible energy — **but its existence is the statement that the sector is not empty**, and the corpus's distinction between *small* and *absent* is the one this paragraph draws.
+The count is worth checking against the weight's smallness. A sixteen-fermion operator with coefficient $10^{-48}$ is unobservable at any accessible energy — but its existence is the statement that the sector is not empty, and the corpus's distinction between *small* and *absent* is the one this paragraph draws.
 
 ## The Moduli Are Not a Condensate
 
-**Four statements, each of which the moduli are not.**
+Four statements, each of which the moduli are not.
 
-**They are not an expectation value.** A modulus is a parameter of a solution; a condensate is a property of the vacuum. **The moduli space is integrated over, and the integral is what gives the sector its weight** — no field takes a value.
+They are not an expectation value. A modulus is a parameter of a solution; a condensate is a property of the vacuum. The moduli space is integrated over, and the integral is what gives the sector its weight — no field takes a value.
 
-**They are not a collective mode of the vacuum.** The solution is a saddle of the Euclidean action and not a state; **its Minkowski continuation is a tunnelling event and not a background.**
+They are not a collective mode of the vacuum. The solution is a saddle of the Euclidean action and not a state; its Minkowski continuation is a tunnelling event and not a background.
 
-**They are not sixteen independent fields.** The sixteen are coordinates on one solution's moduli space, and the measure over them is the one-instanton measure. **A reader who promotes them to fields has written a different theory.**
+They are not sixteen independent fields. The sixteen are coordinates on one solution's moduli space, and the measure over them is the one-instanton measure. A reader who promotes them to fields has written a different theory.
 
-**They are not all of the same kind.** Four are translations and one is a scale — **the scale being the one that runs**, since a large instanton probes small momenta. The other eleven are orientations.
+They are not all of the same kind. Four are translations and one is a scale — the scale being the one that runs, since a large instanton probes small momenta. The other eleven are orientations.
 
-**The consequence for the corpus's vocabulary is one sentence.** The strong-field corner has *a sector*, not *a phase*; **its content is a weight per winding number and not a background**, which is why the corner's fluid article finds no fluid.
+The consequence for the corpus's vocabulary is one sentence. The strong-field corner has *a sector*, not *a phase*; its content is a weight per winding number and not a background, which is why the corner's fluid article finds no fluid.
 
 ## Checks
 
@@ -124,11 +124,11 @@ $$
 
 ## Summary
 
-**Self-duality is a first-order equation whose solutions solve the second-order one**, and the BPST configuration transcribed into an $\mathrm{SU}(2)$ subgroup saturates the bound with action $2\pi/\alpha_{4}$.
+Self-duality is a first-order equation whose solutions solve the second-order one, and the BPST configuration transcribed into an $\mathrm{SU}(2)$ subgroup saturates the bound with action $2\pi/\alpha_{4}$.
 
-**The transcription is exact as algebra and imported as topology**: the charge needs a cubic invariant, the biquaternion norm has rank two, and the winding number comes from the fundamental's trace.
+The transcription is exact as algebra and imported as topology: the charge needs a cubic invariant, the biquaternion norm has rank two, and the winding number comes from the fundamental's trace.
 
-**Sixteen zero modes make a sixteen-leg 't Hooft vertex, and it cannot weigh anything** — no mass insertion, no condensate, no mass — **and at dimension twenty-four it is the furthest thing from a row the phase writes**. **The moduli are parameters of a solution and not a background**, which is why the sector has a weight and not a phase.
+Sixteen zero modes make a sixteen-leg 't Hooft vertex, and it cannot weigh anything — no mass insertion, no condensate, no mass — and at dimension twenty-four it is the furthest thing from a row the phase writes. The moduli are parameters of a solution and not a background, which is why the sector has a weight and not a phase.
 
 ## Summary of Notation
 

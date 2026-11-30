@@ -13,7 +13,7 @@ $$
 \boxed{\;49\ \text{rows},\ 19\ \text{numbers},\ \text{and no row unfixed}\;}
 $$
 
-**Why the audit is not a tautology.** A list of forty-nine rows can be assembled from any set of terms, and the question the audit answers is whether the assembly is a theory: if a row's coefficient were a free number not in the list, the count of parameters would be wrong; if a row had no coefficient at all, the row would not be a term. The audit checks both directions on every row.
+Why the audit is not a tautology. A list of forty-nine rows can be assembled from any set of terms, and the question the audit answers is whether the assembly is a theory: if a row's coefficient were a free number not in the list, the count of parameters would be wrong; if a row had no coefficient at all, the row would not be a term. The audit checks both directions on every row.
 
 **The standing.** [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) sorts the nineteen by constant; this article sorts the forty-nine by row. The two views are transposes of one another, and the transposition is the statement that the coefficient map is a well-defined function from rows to numbers.
 
@@ -73,23 +73,23 @@ $$
 
 ## What the Table Shows
 
-**The numbering is the audit's own.** The table groups rows by the kind of number that fixes them, so the masses sit together and the interactions sit last; the display numbers the same forty-nine rows by ancestor. Both orderings contain the same rows, and a reader comparing the two should compare the pieces and not the numbers.
+The numbering is the audit's own. The table groups rows by the kind of number that fixes them, so the masses sit together and the interactions sit last; the display numbers the same forty-nine rows by ancestor. Both orderings contain the same rows, and a reader comparing the two should compare the pieces and not the numbers.
 
-**Seventeen rows carry no parameter.** The four gauge kinetics, the $h$ kinetic and the twelve fermion kinetics are canonical: their coefficients are fixed by the requirement that the fields be the ones whose commutators are the canonical ones. None of the seventeen consumes a number from the nineteen.
+Seventeen rows carry no parameter. The four gauge kinetics, the $h$ kinetic and the twelve fermion kinetics are canonical: their coefficients are fixed by the requirement that the fields be the ones whose commutators are the canonical ones. None of the seventeen consumes a number from the nineteen.
 
-**The rest fall into five groups, and each group is one kind of number.** The nine mass rows are fixed by the nine masses. The nine Higgs–fermion rows are fixed by those masses and by $v$. The six vector rows ($W$ mass, $Z$ mass, $hWW$, $hZZ$, $hhWW$, $hhZZ$) are fixed by $g$, $\theta_W$ and $v$. The two self-pieces and the $h$ mass are fixed by $m_h$ and $v$. The five interaction rows are fixed by $g_s$, $e$ and $\theta_W$.
+The rest fall into five groups, and each group is one kind of number. The nine mass rows are fixed by the nine masses. The nine Higgs–fermion rows are fixed by those masses and by $v$. The six vector rows ($W$ mass, $Z$ mass, $hWW$, $hZZ$, $hhWW$, $hhZZ$) are fixed by $g$, $\theta_W$ and $v$. The two self-pieces and the $h$ mass are fixed by $m_h$ and $v$. The five interaction rows are fixed by $g_s$, $e$ and $\theta_W$.
 
-**The groups sum to forty-nine.** $17+9+9+6+3+5=49$, and the three is the $h$ mass with the two self-pieces.
+The groups sum to forty-nine. $17+9+9+6+3+5=49$, and the three is the $h$ mass with the two self-pieces.
 
-**No row is unfixed and no coefficient is unused except one.** The exception is $\theta_{\mathrm{QCD}}$, whose piece is absent, and it is in the list of parameters precisely because it is the one exception.
+No row is unfixed and no coefficient is unused except one. The exception is $\theta_{\mathrm{QCD}}$, whose piece is absent, and it is in the list of parameters precisely because it is the one exception.
 
 ## The Rows That Share a Number
 
-**A mass appears in two rows.** Each of the nine masses fixes a mass row and a Higgs–fermion row, which is why the nine cost eighteen rows and nine numbers.
+A mass appears in two rows. Each of the nine masses fixes a mass row and a Higgs–fermion row, which is why the nine cost eighteen rows and nine numbers.
 
-**A coupling appears in many.** $g$ fixes the $W$ mass, the $hWW$ row, the $hhWW$ row and the two charged currents; $\theta_W$ fixes the $Z$ mass, the $hZZ$ row, the $hhZZ$ row and the neutral current. The map from numbers to rows is many-to-many, and the audit table is the only place where the whole of it is visible.
+A coupling appears in many. $g$ fixes the $W$ mass, the $hWW$ row, the $hhWW$ row and the two charged currents; $\theta_W$ fixes the $Z$ mass, the $hZZ$ row, the $hhZZ$ row and the neutral current. The map from numbers to rows is many-to-many, and the audit table is the only place where the whole of it is visible.
 
-**The canonical rows and the parameter rows are disjoint.** No canonical row consumes a parameter, and no parameter row is canonical. The partition is exact, which is what makes the count of the forty-nine compatible with the count of the nineteen.
+The canonical rows and the parameter rows are disjoint. No canonical row consumes a parameter, and no parameter row is canonical. The partition is exact, which is what makes the count of the forty-nine compatible with the count of the nineteen.
 
 ## Checks
 

@@ -191,7 +191,7 @@ $$
 
 with $\epsilon_t \equiv 1$. We group the sixteen pairs $(m,m_2)$ into three classes.
 
-**Diagonal pairs $m = m_2$.** For $m = 0$, $e_t e_t = e_t$; for $m = 1, 2, 3$, $e_m e_m = -e_t$. In all four cases the tensor product $(e_m e_m)\otimes(e_m e_m)$ equals $e_t\otimes e_t$, with coefficient $\epsilon_m^2 = 1$. Contribution: $4\,e_t\otimes e_t$.
+Diagonal pairs $m = m_2$. For $m = 0$, $e_t e_t = e_t$; for $m = 1, 2, 3$, $e_m e_m = -e_t$. In all four cases the tensor product $(e_m e_m)\otimes(e_m e_m)$ equals $e_t\otimes e_t$, with coefficient $\epsilon_m^2 = 1$. Contribution: $4\,e_t\otimes e_t$.
 
 **Off-diagonal pairs involving $e_t$.** The pairs $(t,j)$ and $(j,t)$ with $j \in \{x,y,z\}$ both give $\vec e_j\otimes \vec e_j$, with coefficient $\epsilon_j$. Contribution: $2\epsilon_j\,\vec e_j\otimes \vec e_j$ for each $j$.
 
@@ -286,7 +286,7 @@ These match the standard results exactly.
 
 Both formulations give the same results, and both give the same limits. The cleanest way to read the table is by the direction of the measurements.
 
-**Parallel measurements along a coordinate axis.** Set $\vec u_x = \vec u_y = \vec u_{\imath}$; the correlation is the diagonal entry $T_{\imath\imath}$:
+Parallel measurements along a coordinate axis. Set $\vec u_x = \vec u_y = \vec u_{\imath}$; the correlation is the diagonal entry $T_{\imath\imath}$:
 
 | Axis | $\tilde{Ξ}$ | $Ξ^{+}$ | $Ξ^{-}$ | $\tilde{Ξ}$ |
 |---|---|---|---|---|
@@ -304,11 +304,11 @@ $$
 
 This follows from $\langle \sigma_j \otimes I\rangle = \langle I \otimes \sigma_{\imath}\rangle = 0$ in every Bell state: the single-particle expectations vanish, and the Born probabilities reduce to $\tfrac{1}{4}(1 \pm E)$. Exercise: Two Spins in the Singlet State's probability $p(+,+) = \tfrac{1}{4}(1 - \vec u_x\cdot\vec u_y)$ is the special case $E = -\vec u_x\cdot\vec u_y$ for the singlet.
 
-**Consistency with Exercise: Two Spins in the Singlet State.** For the singlet, $E(\vec u_x, \vec u_y) = -\vec u_x\cdot\vec u_y$, so $p(+,+) = \tfrac{1}{4}(1 - \vec u_x\cdot\vec u_y)$, recovering Exercise: Two Spins in the Singlet State.
+Consistency with Exercise: Two Spins in the Singlet State. For the singlet, $E(\vec u_x, \vec u_y) = -\vec u_x\cdot\vec u_y$, so $p(+,+) = \tfrac{1}{4}(1 - \vec u_x\cdot\vec u_y)$, recovering Exercise: Two Spins in the Singlet State.
 
 ## What the Biquaternion Solution Illustrates
 
-**1. The four Bell states have a uniform algebraic form.** Each is an idempotent
+1. The four Bell states have a uniform algebraic form. Each is an idempotent
 
 $$
 \tilde\Pi_{\mathrm{id},\epsilon} = \frac{1}{4}\left(e_t\otimes e_t + \epsilon_1\,\vec e_x\otimes \vec e_x + \epsilon_2\,\vec e_y\otimes \vec e_y + \epsilon_3\,\vec e_z\otimes \vec e_z\right),
@@ -316,13 +316,13 @@ $$
 
 with a sign pattern satisfying $\epsilon_1\epsilon_2\epsilon_3 = +1$. This is the algebraic characterization of the Bell basis: four idempotents, differing only by the sign pattern of the three vector-vector terms.
 
-**2. The correlation function is a bilinear pairing.** The correlation function $E(\vec u_x, \vec u_y) = 4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\epsilon}\tilde{H}_{\Psi,ab}^{*})$ is the tensor-product Hermitian form between the state idempotent and the observable, read as four times the scalar part on the tensor product $\tilde{H}_{\Psi,ab} = (i\vec u_x)\otimes(i\vec u_y)$. The normalised Hermitian form, read through the trace, is the same algebraic operation that gives the Born rule (Exercise: Measuring Spin Along an Arbitrary Direction) and the expectation value (Exercise: Spin Precession in a Magnetic Field).
+2. The correlation function is a bilinear pairing. The correlation function $E(\vec u_x, \vec u_y) = 4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\epsilon}\tilde{H}_{\Psi,ab}^{*})$ is the tensor-product Hermitian form between the state idempotent and the observable, read as four times the scalar part on the tensor product $\tilde{H}_{\Psi,ab} = (i\vec u_x)\otimes(i\vec u_y)$. The normalised Hermitian form, read through the trace, is the same algebraic operation that gives the Born rule (Exercise: Measuring Spin Along an Arbitrary Direction) and the expectation value (Exercise: Spin Precession in a Magnetic Field).
 
-**3. The sign pattern encodes the correlation matrix.** In the standard formulation, the correlation matrix $T$ is computed by expanding the Bell projector in the Pauli-string basis and reading off the coefficients. In the biquaternion formulation, the same coefficients appear directly as the signs $\epsilon_j$ in the idempotent. The matrix $T$ is $-\mathrm{diag}(\epsilon_1,\epsilon_2,\epsilon_3)$.
+3. The sign pattern encodes the correlation matrix. In the standard formulation, the correlation matrix $T$ is computed by expanding the Bell projector in the Pauli-string basis and reading off the coefficients. In the biquaternion formulation, the same coefficients appear directly as the signs $\epsilon_j$ in the idempotent. The matrix $T$ is $-\mathrm{diag}(\epsilon_1,\epsilon_2,\epsilon_3)$.
 
-**4. The singlet is the isotropic case.** Among the four Bell states, only the singlet has all signs equal, giving $T = -I$ and the rotationally invariant correlation $E = -\vec u_x\cdot\vec u_y$. The other three break rotational symmetry; their correlation matrices have one sign pattern of the form $(+,-,+)$ up to permutation, and their correlations depend on the direction of the measurements. The four sign patterns with $\epsilon_1\epsilon_2\epsilon_3 = +1$ correspond exactly to the four Bell states, and no other patterns are possible because the idempotency condition enforces the product to be $+1$.
+4. The singlet is the isotropic case. Among the four Bell states, only the singlet has all signs equal, giving $T = -I$ and the rotationally invariant correlation $E = -\vec u_x\cdot\vec u_y$. The other three break rotational symmetry; their correlation matrices have one sign pattern of the form $(+,-,+)$ up to permutation, and their correlations depend on the direction of the measurements. The four sign patterns with $\epsilon_1\epsilon_2\epsilon_3 = +1$ correspond exactly to the four Bell states, and no other patterns are possible because the idempotency condition enforces the product to be $+1$.
 
-**5. The result agrees with the standard formulation.** This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, and the Bell idempotent $\tilde\Pi_{\mathrm{id},\epsilon}$ corresponds exactly to the rank-one projector $|\tilde{Ξ}_{\epsilon}\rangle\langle\tilde{Ξ}_{\epsilon}|$ under the isomorphism. But seeing the same result emerge from the algebra is a useful sanity check, and it illustrates the structural claim of the companion articles: **the kinematics of two-qubit entanglement is contained in the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}$, with the Born rule given by the tensor-product trace, and the four Bell states are the four idempotents with sign pattern satisfying $\epsilon_1\epsilon_2\epsilon_3 = +1$.**
+5. The result agrees with the standard formulation. This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, and the Bell idempotent $\tilde\Pi_{\mathrm{id},\epsilon}$ corresponds exactly to the rank-one projector $|\tilde{Ξ}_{\epsilon}\rangle\langle\tilde{Ξ}_{\epsilon}|$ under the isomorphism. But seeing the same result emerge from the algebra is a useful sanity check, and it illustrates the structural claim of the companion articles: the kinematics of two-qubit entanglement is contained in the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}$, with the Born rule given by the tensor-product trace, and the four Bell states are the four idempotents with sign pattern satisfying $\epsilon_1\epsilon_2\epsilon_3 = +1$.
 
 ## Comparison with Exercises: Measuring Spin Along an Arbitrary Direction, Spin Precession in a Magnetic Field, Reduced State of an Entangled Subsystem, Successive Measurements of Spin and Two Spins in the Singlet State
 
@@ -367,8 +367,8 @@ The correlation function is the object measured in Bell-inequality experiments, 
 
 ## Further Reading
 
-- A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" *Physical Review* **47** (1935) 777–780, for the original EPR argument.
-- J. S. Bell, "On the Einstein–Podolsky–Rosen paradox," *Physics* **1** (1964) 195–200, for the Bell inequalities and the singlet correlations.
+- A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" *Physical Review* 47 (1935) 777–780, for the original EPR argument.
+- J. S. Bell, "On the Einstein–Podolsky–Rosen paradox," *Physics* 1 (1964) 195–200, for the Bell inequalities and the singlet correlations.
 - Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the standard treatment of the Bell basis and the correlation function.
 - J. J. Sakurai and Jim Napolitano, *Modern Quantum Mechanics* (Pearson, 2017), for the standard textbook treatment of two-spin correlations.
 - The companion articles of this series: [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), [Spin-1/2 Quantum Physics in Biquaternionic Form](spin-1-2-quantum-physics-in-biquaternionic-form.html), [Exercise: Measuring Spin Along an Arbitrary Direction](exercise-measuring-spin-along-an-arbitrary-direction.html), [Exercise: Spin Precession in a Magnetic Field](exercise-spin-precession-in-a-magnetic-field.html), [Exercise: Successive Measurements of Spin](exercise-successive-measurements-of-spin.html), [Exercise: Two Spins in the Singlet State](exercise-two-spins-in-the-singlet-state.html), and [Exercise: The Reduced State of an Entangled Subsystem](exercise-the-reduced-state-of-an-entangled-subsystem.html).

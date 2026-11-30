@@ -163,7 +163,7 @@ $$
 \mathrm{Cov}(\tilde S_{\Psi,\mathrm{tot},\alpha},\tilde S_{\Psi,\mathrm{tot},\beta}) = \tfrac{1}{2}\langle \tilde S_{\Psi,\mathrm{tot},\alpha}\tilde S_{\Psi,\mathrm{tot},\beta} + \tilde S_{\Psi,\mathrm{tot},\beta}\tilde S_{\Psi,\mathrm{tot},\alpha}\rangle - \langle\tilde S_{\Psi,\mathrm{tot},\alpha}\rangle\langle\tilde S_{\Psi,\mathrm{tot},\beta}\rangle ,
 $$
 
-whose eigenvalues are the variances along the principal axes. In the plane perpendicular to the mean spin the covariance reduces to a $2\times2$ matrix $\begin{pmatrix}\langle\mathcal{V}_{\mathrm{var}} J_a^2\rangle & C\ C & \langle\mathcal{V}_{\mathrm{var}} J_b^2\rangle\end{pmatrix}$, and the **squeezing ellipse** is the error ellipse of the two quadratures. The smaller eigenvalue is the squeezed variance; the larger is the anti-squeezed one. The product of the two principal variances obeys the uncertainty relation, so squeezing is a redistribution and never a reduction of the total noise.
+whose eigenvalues are the variances along the principal axes. In the plane perpendicular to the mean spin the covariance reduces to a $2\times2$ matrix $\begin{pmatrix}\langle\mathcal{V}_{\mathrm{var}} J_a^2\rangle & C\\ C & \langle\mathcal{V}_{\mathrm{var}} J_b^2\rangle\end{pmatrix}$, and the **squeezing ellipse** is the error ellipse of the two quadratures. The smaller eigenvalue is the squeezed variance; the larger is the anti-squeezed one. The product of the two principal variances obeys the uncertainty relation, so squeezing is a redistribution and never a reduction of the total noise.
 
 ### One-Axis Twisting
 

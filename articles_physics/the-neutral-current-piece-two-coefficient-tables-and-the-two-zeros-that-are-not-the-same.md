@@ -19,7 +19,7 @@ $$
 \boxed{\;c^f_V=T^f_3-2Q_f\sin^2\theta_W,\qquad c^f_A=T^f_3,\qquad 12+9=21\;}
 $$
 
-**Why one row and not twelve.** The twelve species share one coefficient and one operator structure; they differ only in the two numbers $T_3$ and $Q$. A row is a term with a definite field content and a definite coefficient, and the coefficient here is the common $g/\cos\theta_W$. The species dependence is carried by the quantum numbers inside the sum.
+Why one row and not twelve. The twelve species share one coefficient and one operator structure; they differ only in the two numbers $T_3$ and $Q$. A row is a term with a definite field content and a definite coefficient, and the coefficient here is the common $g/\cos\theta_W$. The species dependence is carried by the quantum numbers inside the sum.
 
 **The standing.** The piece is standard and the corpus's own line is $\frac{\sin\theta_{\mathrm W}}{\cos\theta_{\mathrm W}}QdP_\gamma+\frac{1}{\cos\theta_{\mathrm W}}T_3dZ$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). This article derives the $1/\cos\theta_W$, tabulates the two couplings, and separates the two zeros from the one near-zero.
 
@@ -31,7 +31,7 @@ $$
 -\frac{g}{\cos\theta_W}\sum_f\bar f\gamma_\mu\Bigl(T_3^f\frac{1-\gamma_5}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu .
 $$
 
-**Where $1/\cos\theta_W$ comes from, in three lines.** In the unbroken basis the neutral couplings are $gW^3_\mu T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$. Substituting $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms,
+Where $1/\cos\theta_W$ comes from, in three lines. In the unbroken basis the neutral couplings are $gW^3_\mu T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$. Substituting $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms,
 
 $$
 g\cos\theta_WT_3-\frac{g\sin^2\theta_W}{\cos\theta_W}(Q-T_3)=\frac{g}{\cos\theta_W}\Bigl[T_3(\cos^2\theta_W+\sin^2\theta_W)-Q\sin^2\theta_W\Bigr],
@@ -39,13 +39,13 @@ $$
 
 and the identity $\cos^2\theta_W+\sin^2\theta_W=1$ collapses the bracket to $T_3-Q\sin^2\theta_W$.
 
-**The identity is the whole derivation.** The $Z$ coupling is not a new coupling; it is the $T_3$ coupling divided by $\cos\theta_W$, and the division is what the sum of the two squares produces. The same identity is why the photon coupling is $Q$ and nothing else.
+The identity is the whole derivation. The $Z$ coupling is not a new coupling; it is the $T_3$ coupling divided by $\cos\theta_W$, and the division is what the sum of the two squares produces. The same identity is why the photon coupling is $Q$ and nothing else.
 
-**The $A$ terms cancel in the same step.** Collecting the $A$ terms of the same substitution gives $g\sin\theta_WT_3+g_{\mathrm Y}\cos\theta_WY=g\sin\theta_W(T_3+Q-T_3)=g\sin\theta_WQ$, which is $eQ$ after the identification $e=g\sin\theta_W$. The photon's coupling is the charge and nothing else, and [The Photon Piece](the-photon-as-the-unbroken-mixture.html) writes it.
+The $A$ terms cancel in the same step. Collecting the $A$ terms of the same substitution gives $g\sin\theta_WT_3+g_{\mathrm Y}\cos\theta_WY=g\sin\theta_W(T_3+Q-T_3)=g\sin\theta_WQ$, which is $eQ$ after the identification $e=g\sin\theta_W$. The photon's coupling is the charge and nothing else, and [The Photon Piece](the-photon-as-the-unbroken-mixture.html) writes it.
 
 ## The Two Couplings per Species
 
-**Vector and axial, in one line.**
+Vector and axial, in one line.
 
 $$
 T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)-T_3\gamma_5\Bigr],
@@ -61,17 +61,17 @@ so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\bar f\gamma_\
 | $d_L$, $s_L$, $b_L$ | $-\tfrac12$ | $-\tfrac13$ | $-\tfrac12+\tfrac23\sin^2\theta_W$ | $-\tfrac12$ |
 | all right-handed | $0$ | as charged | $-2Q\sin^2\theta_W$ | $0$ |
 
-**Two entries per Dirac species and one per right-handed fermion.** The table separates the two chiral components because they carry different quantum numbers: a Dirac field is not one entry in this table but two, and its right-handed half has no axial coupling. The distinction is the reason the neutral current is not simply proportional to the charge.
+Two entries per Dirac species and one per right-handed fermion. The table separates the two chiral components because they carry different quantum numbers: a Dirac field is not one entry in this table but two, and its right-handed half has no axial coupling. The distinction is the reason the neutral current is not simply proportional to the charge.
 
 ## The Two Zeros and the One Near-Zero
 
-**First zero, and it is content: $c_A=0$ for right-handed fields.** $T_3$ vanishes on a right-handed field, so the axial coupling vanishes and the right-handed neutral current is purely vector. For the charged fermions this is a consequence of their being singlets; for the neutrino it is a consequence of the field not existing at all. There is no right-handed neutrino, so there is no right-handed neutrino current to have a coupling.
+First zero, and it is content: $c_A=0$ for right-handed fields. $T_3$ vanishes on a right-handed field, so the axial coupling vanishes and the right-handed neutral current is purely vector. For the charged fermions this is a consequence of their being singlets; for the neutrino it is a consequence of the field not existing at all. There is no right-handed neutrino, so there is no right-handed neutrino current to have a coupling.
 
-**Second zero, and it is definitional: $c_V=c_A$ for the neutrino.** The neutrino has $Q=0$, so the vector coupling equals the axial coupling and the combination $(1-\gamma_5)$ survives as a whole. This is the photon's zero read through the $Z$: the same entry of the charge matrix that removes the photon coupling removes the neutrino's vector coupling, and the equality is a rewriting of $Q=0$.
+Second zero, and it is definitional: $c_V=c_A$ for the neutrino. The neutrino has $Q=0$, so the vector coupling equals the axial coupling and the combination $(1-\gamma_5)$ survives as a whole. This is the photon's zero read through the $Z$: the same entry of the charge matrix that removes the photon coupling removes the neutrino's vector coupling, and the equality is a rewriting of $Q=0$.
 
 **The count.** Twelve left-handed species and nine right-handed ones, since the three neutrinos have no right-handed partner, so twenty-one independent numbers. That is the count of the independent currents of [The Twelve Fermion Kinetic Pieces](the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents.html), and the agreement is not a coincidence: the same bilinears are being counted.
 
-**The near-zero that is not a zero.** For the electron, $c_V=-\tfrac12+2\sin^2\theta_W\approx-0.038$, which is small because $\sin^2\theta_W\approx0.23$ is close to $\tfrac14$. A reader who sees a number of order $10^{-2}$ will look for a symmetry that would make it zero and will not find one; the smallness is an accident of the measured angle. The measurement of parity violation in electron scattering is the measurement of this coefficient, and it is a measurement of $\sin^2\theta_W$ and not of a cancellation.
+The near-zero that is not a zero. For the electron, $c_V=-\tfrac12+2\sin^2\theta_W\approx-0.038$, which is small because $\sin^2\theta_W\approx0.23$ is close to $\tfrac14$. A reader who sees a number of order $10^{-2}$ will look for a symmetry that would make it zero and will not find one; the smallness is an accident of the measured angle. The measurement of parity violation in electron scattering is the measurement of this coefficient, and it is a measurement of $\sin^2\theta_W$ and not of a cancellation.
 
 ## Checks
 

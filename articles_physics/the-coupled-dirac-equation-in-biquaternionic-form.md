@@ -29,7 +29,7 @@ $$
 
 with $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}^{\natural}$ the quaternion conjugate of the operator, and with $\nu_m=\frac{mc}{h}$ the mass wave number. In the massless case the two members decouple, $\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_R=0$ and $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\Xi_L=0$.
 
-**Three things are established here.**
+Three things are established here.
 
 *First, the prescription attaches to the pair and not to the two-sided form.* The two-sided form of the parent carries its mass in a conjugation and a right multiplication, so it has no continuous central phase to localize, and minimal coupling cannot be transferred to it. This is a theorem about the two displays, and it is the reason the corpus's coupled equation has the shape it has.
 
@@ -43,7 +43,7 @@ What this article does **not** do is derive the polar form or the action. Those 
 - *The Lagrangian and the Coupled Dirac Equation* states the action, derives the Noether currents, and settles the current question.
 - *The Lagrangian and the Coupled Dirac Equation in Polar Variables* substitutes the word into the *coupled action* and reads the constraint structure.
 
-**What is new here, and what is inherited.** The equation, the transformation law and the covariance proof are the minimal coupling's, read as an operator statement on the Dirac field. Inherited from *The Dirac Equation in Biquaternionic Form* are the field, the pair and the value. New in this article are the solutions in a constant potential, the constants of motion for a static connection, the Larmor rate of the frame, and the theorem that separates the pair from the two-sided form. The article is therefore a structural hub and not a restatement.
+What is new here, and what is inherited. The equation, the transformation law and the covariance proof are the minimal coupling's, read as an operator statement on the Dirac field. Inherited from *The Dirac Equation in Biquaternionic Form* are the field, the pair and the value. New in this article are the solutions in a constant potential, the constants of motion for a static connection, the Larmor rate of the frame, and the theorem that separates the pair from the two-sided form. The article is therefore a structural hub and not a restatement.
 
 ## The Field and Its Phase Symmetry
 
@@ -65,7 +65,7 @@ $$
 
 has the material sector $\mathbb{B}_{\Phi}$ as its fixed space. It is the algebra's real structure and it is not the mass. A mass term built on $\flat$ would acquire the factor $\digamma_{\mathrm{cph}}^{2}$ under a local central phase and would be form-invariant only for $\digamma_{\mathrm{cph}}=\pm1$; the parent's mass term pairs $\tilde\Xi_L$ with $\tilde\Xi_R$ and acquires $\digamma_{\mathrm{cph}}$.
 
-**The symmetry to be localized.** A constant central phase
+The symmetry to be localized. A constant central phase
 
 $$
 \tilde\Xi\longmapsto\exp(i\theta_{\mathrm{cen}})\tilde\Xi
@@ -73,7 +73,7 @@ $$
 
 is a symmetry of the pair, massive or massless, because a central constant commutes with the units and with the derivatives and so passes through both members. Here $\theta_{\mathrm{cen}}$ is real: it is the argument of a unit complex number. One and the same $\digamma_{\mathrm{cph}}$ multiplies both members, so the pair scales uniformly and the linear mass term is invariant.
 
-**What the mass breaks is the relative phase.** With $\varsigma$ a nonzero central constant, the massless pair is invariant under
+What the mass breaks is the relative phase. With $\varsigma$ a nonzero central constant, the massless pair is invariant under
 
 $$
 \tilde\Xi_R\longmapsto\varsigma\,\tilde\Xi_R,
@@ -95,7 +95,7 @@ $$
 
 that is, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}$ acting from the left. The term $\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}\tilde\Xi$ is the **interaction term**, and it is exactly the term the localized central phase forces.
 
-**The conjugate entry is not the negative of the entry.** Since $\natural$ fixes $e_t$ and negates the three spatial units, a potential with real coefficients has
+The conjugate entry is not the negative of the entry. Since $\natural$ fixes $e_t$ and negates the three spatial units, a potential with real coefficients has
 
 $$
 \tilde A_{\Phi}^{\natural}=A_te_t-\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath} .
@@ -103,7 +103,7 @@ $$
 
 For a purely electric potential $\tilde A_{\Phi}^{\natural}=+\tilde A_{\Phi}$, so the two members carry opposite entries; for a purely magnetic one $\tilde A_{\Phi}^{\natural}=-\tilde A_{\Phi}$, so they carry the same entry; for a general potential it is neither. The second member is the conjugate of the first and not the first with $ϙ\to-ϙ$.
 
-**The asymmetry is not a decomposition.** It is tempting to read the electric and magnetic parts as two couplings sharing a coefficient, since each is self-conjugate up to a sign. The transformation law rules this out: the entry absorbs $-\tilde\nabla_\Phi\Gamma$, which has a time part and a space part, so a purely electric potential does not stay purely electric under a general phase function. Purity is a property of a representative and not of the entry. Only the whole covector is covariant.
+The asymmetry is not a decomposition. It is tempting to read the electric and magnetic parts as two couplings sharing a coefficient, since each is self-conjugate up to a sign. The transformation law rules this out: the entry absorbs $-\tilde\nabla_\Phi\Gamma$, which has a time part and a space part, so a purely electric potential does not stay purely electric under a general phase function. Purity is a property of a representative and not of the entry. Only the whole covector is covariant.
 
 **Component form.** Write $\tilde A_{\Phi}=\sum_{\imath} A_{\imath} e_{\imath}$ with complex scalar coefficients $A_{\imath}$ — the abelian case, in which the connection coefficients are central scalars and commute with one another and with the units. Since each $A_{\imath}$ is central, the covariant derivative separates:
 
@@ -115,9 +115,9 @@ $$
 
 with $\partial/\partial R_t=-i\,\partial/\partial r'_t$ and $\partial/\partial R_{\imath}=\partial/\partial x_{\imath}$. Each $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$ is a central scalar operator: the derivative acts on the coefficients only and the $A_{\imath}$ are complex numbers, so every component commutes with every element of $\mathbb{B}$ and with every invertible element.
 
-**That one line is the whole of the polar reading.** Because each component is central, the interaction term passes through the field and can be written on either side of it. It cannot rotate a non-central factor; it multiplies the whole word. The polar companion draws every consequence of that sentence, and this article uses it once, in §*Larmor Precession and the Gyromagnetic Ratio*.
+That one line is the whole of the polar reading. Because each component is central, the interaction term passes through the field and can be written on either side of it. It cannot rotate a non-central factor; it multiplies the whole word. The polar companion draws every consequence of that sentence, and this article uses it once, in §*Larmor Precession and the Gyromagnetic Ratio*.
 
-**The connection is a material-sector object.** For a real phase function $\Gamma$, the transformation law keeps $\tilde A_{\Phi}$ in $\mathbb{B}_{\Phi}$. The coupling is therefore the coupling of the Dirac field to a material-sector connection, and the ingredient $\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}$ is Hermitian,
+The connection is a material-sector object. For a real phase function $\Gamma$, the transformation law keeps $\tilde A_{\Phi}$ in $\mathbb{B}_{\Phi}$. The coupling is therefore the coupling of the Dirac field to a material-sector connection, and the ingredient $\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}$ is Hermitian,
 
 $$
 \bigl(i\tilde A_{\Phi}\bigr)^{*}=-i\,\tilde A_{\Phi}^{*}=i\tilde A_{\Phi},
@@ -133,7 +133,7 @@ $$
 
 is the connection angle. The parent's open question writes the standard physics convention $\partial/\partial R_{\imath}\to\partial/\partial R_{\imath}-\frac{2\pi i\,ϙA_{\imath}}{h}$, with the opposite sign; that is the same coupling with the opposite sign of $ϙ$, and this article inherits the minimal coupling's sign and does not flip it. *Relativistic Mechanics from the Dirac Wave* writes $\vec p-q\vec A$ for the same reason, and the two writings are one coupling.
 
-**Left action, and the mirror through $\natural$.** Every coupling used here acts on the left. The mirror — derivative and connection both on the right — is not a second prescription. The renaming theorem gives
+Left action, and the mirror through $\natural$. Every coupling used here acts on the left. The mirror — derivative and connection both on the right — is not a second prescription. The renaming theorem gives
 
 $$
 \bigl(\tilde\Xi\,\tilde\nabla_{\mathrm{gco},\Phi}\bigr)^{\natural}=(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\,\tilde\Xi^{\natural},
@@ -141,7 +141,7 @@ $$
 
 so the right-action equation on $\tilde\Xi$ is the left-action equation on $\tilde\Xi^{\natural}$, with the operator the second member already carries. The side is given by position, and $\natural$ is what changes it.
 
-**What is not covariant is the mixed insertion.** The left gradient with the connection inserted on the right gives, on a locally transformed field,
+What is not covariant is the mixed insertion. The left gradient with the connection inserted on the right gives, on a locally transformed field,
 
 $$
 \frac{2\pi i\,ϙ}{h}\,\digamma_{\mathrm{cph}}\bigl[\tilde\nabla_\Phi\Gamma,\ \tilde\Xi\bigr],
@@ -163,7 +163,7 @@ $$
 
 with the bar the complex conjugation of the coefficients and $\vec u$ the declared unit of the frame. The mass term combines a conjugation, the central $i$ and a right multiplication. It is not a scalar multiple of the field.
 
-**Under a constant central phase the two terms scale differently.**
+Under a constant central phase the two terms scale differently.
 
 $$
 -(\tilde\nabla_\Phi)^{\natural}\bigl(\digamma_{\mathrm{cph}} F\bigr)=\digamma_{\mathrm{cph}}\bigl(-(\tilde\nabla_\Phi)^{\natural}F\bigr),
@@ -175,7 +175,7 @@ and $\bar\digamma_{\mathrm{cph}}\ne\digamma_{\mathrm{cph}}$ for non-real $\digam
 
 **The theorem.** There is no phase to localize, so there is no covariant derivative to build, so the minimal-coupling prescription cannot be transferred to the two-sided form. Coupling that form would be a different construction and this set of articles does not attempt it.
 
-**The two forms carry the same operator content and are not the same statement.** The difference is located in the mass term, which is where a conjugation and a right multiplication replace a scalar. That is why the biquaternion form of the coupling is not fixed by the free equation alone, and why the question "which equation?" has to be asked before "what coupling?".
+The two forms carry the same operator content and are not the same statement. The difference is located in the mass term, which is where a conjugation and a right multiplication replace a scalar. That is why the biquaternion form of the coupling is not fixed by the free equation alone, and why the question "which equation?" has to be asked before "what coupling?".
 
 ## Covariance
 
@@ -214,13 +214,13 @@ $$
 
 The two $\tilde\nabla_\Phi\Gamma$ terms cancel and the central $\digamma_{\mathrm{cph}}$ moves to the left past $\tilde A_{\Phi}$ and past the field.
 
-**The second member** repeats the computation with $\natural$ throughout, using $\tilde A_{\Phi,2}^{\natural}=\tilde A_{\Phi}^{\natural}-(\tilde\nabla_\Phi)^{\natural}\Gamma$, and gives
+The second member repeats the computation with $\natural$ throughout, using $\tilde A_{\Phi,2}^{\natural}=\tilde A_{\Phi}^{\natural}-(\tilde\nabla_\Phi)^{\natural}\Gamma$, and gives
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi,2}^{\natural}\bigl(\digamma_{\mathrm{cph}}\tilde\Xi_L\bigr)=\digamma_{\mathrm{cph}}\,(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\Xi_L .
 $$
 
-**Both members are homogeneous with the same factor.**
+Both members are homogeneous with the same factor.
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi,2}\tilde\Xi_{R,2}=\digamma_{\mathrm{cph}}\,\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_R,
@@ -254,9 +254,9 @@ $$
 
 because a linear mass term carries the same factor. The two sides transform identically, with $\digamma_{\mathrm{cph}}$ and not $\bar\digamma_{\mathrm{cph}}$. The massive coupled equation is therefore form-invariant under the local phase, exactly as the massless one is.
 
-**This is the biquaternion form of a standard fact.** A mass term linear in the field is compatible with a local continuous $\mathrm{U}(1)$. The two parts acquire the same phase; what the mass forbids is the *opposite* assignment of the two, which is the relative phase of §*The Field and Its Phase Symmetry*.
+This is the biquaternion form of a standard fact. A mass term linear in the field is compatible with a local continuous $\mathrm{U}(1)$. The two parts acquire the same phase; what the mass forbids is the *opposite* assignment of the two, which is the relative phase of §*The Field and Its Phase Symmetry*.
 
-**What the article does not claim.** It does not declare the standard minimal coupling deficient, and with a linear mass term it does not need to. The massive sector is covariant on the same footing as the massless one. What the biquaternion form adds is the location of the coupling in the algebra: a covariant derivative acting from the left, with the central phase passing through the linear mass and the relative phase broken instead.
+What the article does not claim. It does not declare the standard minimal coupling deficient, and with a linear mass term it does not need to. The massive sector is covariant on the same footing as the massless one. What the biquaternion form adds is the location of the coupling in the algebra: a covariant derivative acting from the left, with the central phase passing through the linear mass and the relative phase broken instead.
 
 **The alternative reading.** A mass term built on the real structure $\flat$, with no continuously charged massive field, remains available — but only for a different equation, one genuinely built on $\flat$. That is a statement about the algebra's real structure and not about this pair, and it belongs to *Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form* and to the neutrino article.
 
@@ -264,7 +264,7 @@ because a linear mass term carries the same factor. The two sides transform iden
 
 A constant potential is the one background in which the coupled equation is solved in closed form, and it settles the two things a solution is asked to settle: what the spectrum does and what it does not do.
 
-**A constant potential is pure gradient.** On flat space, constant $A_{\imath}$ is a gradient: with $\Gamma=-\sum_{\imath} A_{\imath} R_{\imath}$ one has $\partial_{\imath}\Gamma=-A_{\imath}$, so $\tilde A_{\Phi}=-\tilde\nabla_\Phi\Gamma$ up to the constant part that adds nothing. Hence the coupled equation with constant $\tilde A_{\Phi}$ is carried to the free equation by the transformation
+A constant potential is pure gradient. On flat space, constant $A_{\imath}$ is a gradient: with $\Gamma=-\sum_{\imath} A_{\imath} R_{\imath}$ one has $\partial_{\imath}\Gamma=-A_{\imath}$, so $\tilde A_{\Phi}=-\tilde\nabla_\Phi\Gamma$ up to the constant part that adds nothing. Hence the coupled equation with constant $\tilde A_{\Phi}$ is carried to the free equation by the transformation
 
 $$
 \tilde\Xi\longmapsto\exp\Bigl(-i\frac{2\pi ϙ}{h}\sum_{\imath} A_{\imath} R_{\imath}\Bigr)\tilde\Xi,
@@ -272,7 +272,7 @@ $$
 
 which is a multiplication by one central phase with a linear argument.
 
-**What that does to a plane wave.** Write $\tilde\Xi=\tilde\Xi_0\exp(i\theta)$ with $\theta$ linear and $\tilde\Xi_0$ constant, and let $\tilde\Upsilon_\Phi=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ be the canonical wavevector. The group factor adds $-\frac{2\pi ϙ}{h}\tilde A_{\Phi}$ to the wavevector of the field, so the canonical wavevector and the covariant one are related by
+What that does to a plane wave. Write $\tilde\Xi=\tilde\Xi_0\exp(i\theta)$ with $\theta$ linear and $\tilde\Xi_0$ constant, and let $\tilde\Upsilon_\Phi=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ be the canonical wavevector. The group factor adds $-\frac{2\pi ϙ}{h}\tilde A_{\Phi}$ to the wavevector of the field, so the canonical wavevector and the covariant one are related by
 
 $$
 \tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_{\Phi},
@@ -288,7 +288,7 @@ $$
 \tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-4\pi^{2}\nu_m^{2}.
 $$
 
-**The mass shell is translated and not resized.** Writing $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\kappa_te_t+\vec\kappa$ with real $\kappa_t$ and real $\vec\kappa$, the third relation is
+The mass shell is translated and not resized. Writing $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\kappa_te_t+\vec\kappa$ with real $\kappa_t$ and real $\vec\kappa$, the third relation is
 
 $$
 \kappa_t^{2}-|\vec\kappa|^{2}=4\pi^{2}\nu_m^{2},
@@ -300,11 +300,11 @@ $$
 \Bigl(\pi_t+\frac{ϙ}{h}A_t\Bigr)^{2}-\Bigl|\vec\pi+\frac{ϙ}{h}\vec A\Bigr|^{2}=4\pi^{2}\nu_m^{2}.
 $$
 
-The two displays are one surface and two origins. The radius is $\nu_m$ in both, the shape is the same, and the potential moves the centre and nothing else. **The translation is the potential's and the gap is $\nu_m$'s**: a uniform $A_t$ moves every level by $ϙA_t$ and leaves every spacing unchanged, and no constant potential opens a gap.
+The two displays are one surface and two origins. The radius is $\nu_m$ in both, the shape is the same, and the potential moves the centre and nothing else. The translation is the potential's and the gap is $\nu_m$'s: a uniform $A_t$ moves every level by $ϙA_t$ and leaves every spacing unchanged, and no constant potential opens a gap.
 
-**The reason, in one line.** A local transformation shifts a wavevector by a gradient, and a shift of a variable cannot change a radius. A gap would need a term with a scale of its own; the algebra has one scalar here, and it is the mass coefficient.
+The reason, in one line. A local transformation shifts a wavevector by a gradient, and a shift of a variable cannot change a radius. A gap would need a term with a scale of its own; the algebra has one scalar here, and it is the mass coefficient.
 
-**The vector part of the curvature vanishes.** For constant $\tilde A_{\Phi}$ the field strength is zero, so the second-order operator of §*Covariance* is the free one with every component shifted at once. That is the same statement from the second-order side, and it agrees.
+The vector part of the curvature vanishes. For constant $\tilde A_{\Phi}$ the field strength is zero, so the second-order operator of §*Covariance* is the free one with every component shifted at once. That is the same statement from the second-order side, and it agrees.
 
 ## Constants of Motion
 
@@ -326,7 +326,7 @@ $$
 
 and again the covariant momentum is the canonical one plus $\frac{2\pi ϙ}{h}\vec A$ in units of $\frac{h}{2\pi}$. A uniform vector potential therefore shifts the momentum and not the dispersion.
 
-**Angular momentum, and the covariant modification.** Under a spatial rotation the potential rotates with the field, so the conserved generator is the sum of the orbital part and the spin part, with the connection entering the orbital part through the covariant derivative:
+Angular momentum, and the covariant modification. Under a spatial rotation the potential rotates with the field, so the conserved generator is the sum of the orbital part and the spin part, with the connection entering the orbital part through the covariant derivative:
 
 $$
 \vec J=\int\mathrm{d}^{3}\varrho\Bigl\{\mathrm{Re}\,\mathrm{Sc}\bigl[\tilde\Xi^{*}\bigl(\vec r\times(-i \frac{h}{2\pi}\nabla_{\mathrm{gco}})\bigr)\tilde\Xi\bigr]+\vec S\Bigr\},
@@ -340,11 +340,11 @@ where $\vec S$ is the spin of the polar companion. **The modification is not opt
 
 The coupled equation contains the magnetic moment, and the place it sits is fixed by the algebra rather than chosen.
 
-**The mechanism, in one sentence.** The factor of the field that carries the velocity also carries the magnetic moment, because both are read from the same boost; a substitution that acts on the gradient cannot give the two different coefficients.
+The mechanism, in one sentence. The factor of the field that carries the velocity also carries the magnetic moment, because both are read from the same boost; a substitution that acts on the gradient cannot give the two different coefficients.
 
 **The polar statement.** In the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$, the velocity is the boost, $\tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm{b}}^{-2}$, and the magnetic moment is the same boost multiplied by the rotor's direction. The connection is central in each component (§*The Coupling Prescription*), so it cannot touch the rotor and it cannot touch the boost either: it multiplies the whole word. What it does is shift the phase gradient, and the phase gradient is the momentum. The magnetic coupling therefore enters as a shift of the momentum and not as a torque on the frame.
 
-**The Larmor rate, read off.** A frame whose boost axis precesses in a magnetic field precesses at
+The Larmor rate, read off. A frame whose boost axis precesses in a magnetic field precesses at
 
 $$
 \omega_{\mathrm{Lar}}=\frac{ϙB}{m},
@@ -352,9 +352,9 @@ $$
 
 which is the classical Larmor frequency for a moment $\mu=ϙ\frac{h}{2\pi 2m}$ in the field $B$. The factor is the one the boost carries: the same $\frac{h}{2\pi 2m}$ that turns the gradient into a velocity turns the field strength into a rotation rate. No second coefficient is available, so the gyromagnetic ratio is two in the units where the orbital one is one.
 
-**What this locates and what it does not derive.** It locates the coupling: the frame factor that carries the velocity also carries the magnetic moment, so a minimal substitution cannot produce two different coefficients. It does not derive the value from first principles, because the value is the statement that the two readings come from one factor, and *The Classical Origin of $g=2$ in Biquaternionic Form* carries the derivation with the expansion. What this article contributes is the reason the two cannot differ: there is one boost in the word, and both readings are functions of it.
+What this locates and what it does not derive. It locates the coupling: the frame factor that carries the velocity also carries the magnetic moment, so a minimal substitution cannot produce two different coefficients. It does not derive the value from first principles, because the value is the statement that the two readings come from one factor, and *The Classical Origin of $g=2$ in Biquaternionic Form* carries the derivation with the expansion. What this article contributes is the reason the two cannot differ: there is one boost in the word, and both readings are functions of it.
 
-**The limit that shows it.** In the non-relativistic limit the whole of the coupling is the substitution $\vec p\mapsto\vec p-q\vec A$ and $E\mapsto E+ϙ\xi_{\mathrm{pot}}$, and the spin term appears at the same order because it comes from the same factor. A coupling that entered at a different order would have to come from a different place in the algebra, and the algebra has one place: the central imaginary bracket.
+The limit that shows it. In the non-relativistic limit the whole of the coupling is the substitution $\vec p\mapsto\vec p-q\vec A$ and $E\mapsto E+ϙ\xi_{\mathrm{pot}}$, and the spin term appears at the same order because it comes from the same factor. A coupling that entered at a different order would have to come from a different place in the algebra, and the algebra has one place: the central imaginary bracket.
 
 ## The Legacy Pauli Gamma Formulation
 
@@ -372,7 +372,7 @@ $$
 
 A single basis operator is a tensor $a\otimes b$ read through $L_aR_b$, so its coefficient matrix has rank one; the basis operators form the cone $\operatorname{rank}c(M)\le1$, and every element of $M_4(\mathbb{C})$ is a sum of at most four of them. $\gamma_5$ is a pure right multiplier, which is what makes it a chirality: its side is the right slot, and its eigenvalues are $\pm1$ with multiplicity two each.
 
-**The current in the older spelling.** The conserved current of the older literature is the bilinear built with the generator of the coordinate and with the adjoint row,
+The current in the older spelling. The conserved current of the older literature is the bilinear built with the generator of the coordinate and with the adjoint row,
 
 $$
 j_{\imath}=\tilde\Xi^{\dagger}iR_{\vec e_x}\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\tilde\Xi,
@@ -382,17 +382,17 @@ $$
 
 Its time component is $\tilde\Xi^{\dagger}\tilde\Xi$ and its spatial components are $\tilde\Xi^{\dagger}\alpha_{\imath}\tilde\Xi$ with $\alpha_{\imath}=L_{\vec e_k}R_{\vec e_z}$.
 
-**The dictionary, and the point of making it.** Every ingredient of that display is a basis operator of the algebra except one: the adjoint row is built on $iR_{\vec e_x}$, a one-sided operator. Read as a pairing, the same object is
+The dictionary, and the point of making it. Every ingredient of that display is a basis operator of the algebra except one: the adjoint row is built on $iR_{\vec e_x}$, a one-sided operator. Read as a pairing, the same object is
 
 $$
 j_{\imath}=\mathrm{Sc}\bigl(\tilde\Xi^{*}\,i\,\bigl(i e_{\imath}\tilde\Xi\,\vec e_{\mathrm{spt}(\imath)}\bigr)\vec e_x\bigr),
 $$
 
-a scalar part of three factors: the field, an invertible element, the field again. **The adjoint row and the right multiplier $\vec e_x$ are the same datum in two spellings.** The older form hides it inside the adjoint; the pairing shows it as the last factor, and the last factor is a frame unit and not a field.
+a scalar part of three factors: the field, an invertible element, the field again. The adjoint row and the right multiplier $\vec e_x$ are the same datum in two spellings. The older form hides it inside the adjoint; the pairing shows it as the last factor, and the last factor is a frame unit and not a field.
 
 **Why this matters here.** It says that the conserved current is available inside the algebra, as a *triple* product with two fixed frame units, and that no fourth object and no second carrier is needed. It also says why the naive bilinear $i\tilde\Xi\tilde\Xi^{*}$ cannot be the current: a product of the field with its conjugate carries no fixed unit, so the two parts enter with the same sign, and the current needs them with opposite signs. The variational companion proves this, computes the repaired object, and shows the failure on an exact solution.
 
-**The identities the corpus cites.** With $\varepsilon=(1,-1,-1,-1)$ the sign vector of the basis operators,
+The identities the corpus cites. With $\varepsilon=(1,-1,-1,-1)$ the sign vector of the basis operators,
 
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,
@@ -427,7 +427,7 @@ $$
 
 With every index low and each slot carrying the interval's weight $\varepsilon_{\imath}$, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_{\imath}=4I_4$, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_{\imath}=-2\gamma_\alpha$, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_\beta\gamma_{\imath}=4\varepsilon_\alpha\delta_{\alpha\beta}I_4$, and $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\gamma\gamma_\beta\gamma_\alpha\gamma_{\imath}=2\gamma_\gamma\gamma_\beta\gamma_\alpha$.
 
-**What this section does not do.** It does not use the gammas as a tool. The coupled equation, its covariance and its solutions are stated in the algebra throughout; the gammas appear here so that a reader who knows them can place the algebra's objects, and nowhere else.
+What this section does not do. It does not use the gammas as a tool. The coupled equation, its covariance and its solutions are stated in the algebra throughout; the gammas appear here so that a reader who knows them can place the algebra's objects, and nowhere else.
 
 ## Open Questions
 
@@ -497,7 +497,7 @@ The naive $i\tilde\Xi\tilde\Xi^{*}$ is invariant and of the density sign, and th
 | $\kappa_t,\vec\kappa$ | Components of $\tilde\Upsilon_{\Phi,\mathrm{gco}}$; $\kappa_t^{2}-|\vec\kappa|^{2}=4\pi^{2}\nu_m^{2}$ |
 | $\pi_t,\vec\pi$ | Components of the canonical $\tilde\Upsilon_\Phi$; the mass shell is displaced by $-\frac{2\pi ϙ}{h}\tilde A_{\Phi}$ |
 | $j_{\imath}=\mathrm{Sc}\bigl(\tilde\Xi^{*}i(i e_{\imath}\tilde\Xi\vec e_{\mathrm{spt}(\imath)})\vec e_x\bigr)$ | The conserved current; two fixed frame units |
-| $\tilde J_{\Phi,\mathrm{sp}}=i\tilde\Xi\tilde\Xi^{*}$ | The naive bilinear; invariant, of the density sign, **not conserved** |
+| $\tilde J_{\Phi,\mathrm{sp}}=i\tilde\Xi\tilde\Xi^{*}$ | The naive bilinear; invariant, of the density sign, not conserved |
 | $\gamma_{\imath},\ \gamma_5$ | Basis operators of the legacy frame; used in one section only |
 
 ## Further Reading
@@ -513,7 +513,7 @@ The naive $i\tilde\Xi\tilde\Xi^{*}$ is invariant and of the density sign, and th
 - [The Classical Origin of $g=2$ in Biquaternionic Form](the-classical-origin-of-g-2-in-biquaternionic-form.html), for the derivation of the gyromagnetic ratio.
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html), for the Lorentz force and the spin term at first order.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the legacy frame is a frame and not the algebra.
-- P. A. M. Dirac, "The quantum theory of the electron," *Proceedings of the Royal Society A* **117** (1928) 610–624, for the original equation and the minimal coupling.
-- Hermann Weyl, "Elektron und Gravitation," *Zeitschrift für Physik* **56** (1929) 330–352, for the local phase.
+- P. A. M. Dirac, "The quantum theory of the electron," *Proceedings of the Royal Society A* 117 (1928) 610–624, for the original equation and the minimal coupling.
+- Hermann Weyl, "Elektron und Gravitation," *Zeitschrift für Physik* 56 (1929) 330–352, for the local phase.
 - J. D. Bjorken and S. D. Drell, *Relativistic Quantum Mechanics* (McGraw-Hill, 1964), for the standard treatment of minimal coupling and the conserved current.
 - Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for the gauge-theoretic reading of the covariant derivative in geometric algebra.

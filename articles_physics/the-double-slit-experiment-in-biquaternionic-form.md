@@ -13,11 +13,11 @@ Throughout this article $\theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S}{h}$ i
 
 The division between what is established and what is interpretation is stated here and kept explicit.
 
-- **Established, and recomputed below.** Two route amplitudes add, $K = K_1 + K_2$, and the intensity is $I = a_1^2 + a_2^2 + 2a_1a_2\cos\delta$ with $\delta$ the relative phase; a common phase shift of both routes is unobservable. The which-path degree of freedom is a qubit whose state is an element $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ of $\mathbb{B}_{\Psi}$. The fringe **visibility** is the length of the equatorial part of its Bloch vector, the **path predictability** is its polar part, and $V^2 + P^2 = |\vec s_{\Psi}|^2 \le 1$, with equality if and only if $\tilde{Ϛ}_{\Psi}$ is pure — that is, if and only if $\tilde{Ϛ}_{\Psi}$ lies on the zero-divisor cone of $\mathbb{B}_{\Psi}$. A which-path measurement, or full dephasing along the path axis, annihilates the equatorial part and with it the fringes. For spinor-valued routes, $I = I_1 + I_2 + 4\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Ξ}_{1}^{\dagger}\tilde{Ξ}_{2})$, and a spin overlap reduces the visibility.
-- **Interpretation.** Interpreting the fringe pattern as the projection of a rotating equatorial Bloch vector, and reading the two-slit arrangement as the place where a material-sector action is converted through the central phase into an informational-sector state, are geometric and structural interpretations of the algebra. The algebra is consistent with them; it does not force them.
-- **Gap, left visible.** The framework supplies the phase and the state geometry but not the **action**, the **measure**, or the space of paths; and it does not select which slit, or which screen point, a given detection realises. The first gap is inherited from the path-integral article, the second from the measurement-problem article; both are restated where they arise and collected in the open questions.
+- Established, and recomputed below. Two route amplitudes add, $K = K_1 + K_2$, and the intensity is $I = a_1^2 + a_2^2 + 2a_1a_2\cos\delta$ with $\delta$ the relative phase; a common phase shift of both routes is unobservable. The which-path degree of freedom is a qubit whose state is an element $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ of $\mathbb{B}_{\Psi}$. The fringe visibility is the length of the equatorial part of its Bloch vector, the path predictability is its polar part, and $V^2 + P^2 = |\vec s_{\Psi}|^2 \le 1$, with equality if and only if $\tilde{Ϛ}_{\Psi}$ is pure — that is, if and only if $\tilde{Ϛ}_{\Psi}$ lies on the zero-divisor cone of $\mathbb{B}_{\Psi}$. A which-path measurement, or full dephasing along the path axis, annihilates the equatorial part and with it the fringes. For spinor-valued routes, $I = I_1 + I_2 + 4\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Ξ}_{1}^{\dagger}\tilde{Ξ}_{2})$, and a spin overlap reduces the visibility.
+- Interpretation. Interpreting the fringe pattern as the projection of a rotating equatorial Bloch vector, and reading the two-slit arrangement as the place where a material-sector action is converted through the central phase into an informational-sector state, are geometric and structural interpretations of the algebra. The algebra is consistent with them; it does not force them.
+- Gap, left visible. The framework supplies the phase and the state geometry but not the action, the measure, or the space of paths; and it does not select which slit, or which screen point, a given detection realises. The first gap is inherited from the path-integral article, the second from the measurement-problem article; both are restated where they arise and collected in the open questions.
 
-One further finding is reported as a **limit on what the double slit demonstrates**. For a beam whose two routes carry the same spin state, the *spin-summed* two-path intensity is unchanged when the central root $i$ of the phase is replaced by a fixed non-central root $\vec{u}$; the difference between the two choices appears only under spin analysis, or when the two routes carry different spin states. The spin-summed double-slit pattern therefore does not by itself witness the centrality of the phase; the framework's grounds for the central root lie in the state-vector equation and in the complex structure of the state module, not in this pattern. The computation is in the section on the phase root below, and it is stated against the pull to claim more for the experiment than it shows.
+One further finding is reported as a limit on what the double slit demonstrates. For a beam whose two routes carry the same spin state, the *spin-summed* two-path intensity is unchanged when the central root $i$ of the phase is replaced by a fixed non-central root $\vec{u}$; the difference between the two choices appears only under spin analysis, or when the two routes carry different spin states. The spin-summed double-slit pattern therefore does not by itself witness the centrality of the phase; the framework's grounds for the central root lie in the state-vector equation and in the complex structure of the state module, not in this pattern. The computation is in the section on the phase root below, and it is stated against the pull to claim more for the experiment than it shows.
 
 The article is organized as follows. The next section writes the two-route amplitude and its interference. The section after that treats the fringe pattern and its standard geometry. The following section identifies the which-path qubit and its Bloch ball. The next proves the visibility–predictability bound and reads it as the cone condition. A section treats which-path detection and dephasing. A section examines the choice of phase root. A section treats spinor-valued routes and spin-dependent fringes. The article closes with what the algebra supplies, what it does not, and the open questions.
 
@@ -47,12 +47,12 @@ $$
 \boxed{\;K(X)K(X)^{*} = I(X)\,e_t, \qquad I(X) = a_1^2 + a_2^2 + 2 a_1 a_2 \cos\delta(X), \qquad \delta(X) := \theta_{\mathrm{pha},1}(X) - \theta_{\mathrm{pha},2}(X)\;}.
 $$
 
-**Only the relative phase is observable.** The substitution $\theta_{\mathrm{pha},j} \mapsto \theta_{\mathrm{pha},j} + c$ with $c$ constant multiplies both amplitudes by the same central element $\exp(ic)$, which cancels in the Hermitian norm $KK^{*}$; and it cancels in any state built from $K$ as well, since $KK^{*} \mapsto \exp(ic)KK^{*} \exp(-ic) = KK^{*}$. This is the path-integral article's statement that the global phase of a path is unobservable and only differences of actions are observable, in its simplest instance. The double slit is the arrangement in which exactly one relative phase, $\delta$, is read off.
+Only the relative phase is observable. The substitution $\theta_{\mathrm{pha},j} \mapsto \theta_{\mathrm{pha},j} + c$ with $c$ constant multiplies both amplitudes by the same central element $\exp(ic)$, which cancels in the Hermitian norm $KK^{*}$; and it cancels in any state built from $K$ as well, since $KK^{*} \mapsto \exp(ic)KK^{*} \exp(-ic) = KK^{*}$. This is the path-integral article's statement that the global phase of a path is unobservable and only differences of actions are observable, in its simplest instance. The double slit is the arrangement in which exactly one relative phase, $\delta$, is read off.
 
 Two observations about where the objects live belong here, because later sections use them.
 
-- **The relative phase is central.** $\delta = \theta_{\mathrm{pha},1} - \theta_{\mathrm{pha},2}$ is a real number, and $i\,\delta \in \mathbb{B}_{C} \cap \mathbb{B}_{\Phi}$ lies along the $i r'_t$ direction, the same axis on which the path-integral article locates the phase exponent and the Feynman-propagator article locates $i\epsilon$. The argument of the complex number $\exp(i\theta_{\mathrm{pha}})$ is supplied by the central imaginary; a non-central root would supply a different kind of argument, and the section on the phase root examines what that changes.
-- **The scalar amplitude carries no spin.** $K$ is a complex scalar times $e_t$; it is not an element of $\mathbb{B}_{\Psi}$ and not a spinor. For a spin-independent beam this is the whole amplitude, and the pattern it produces is a statement about the centre $\mathbb{B}_{C}$. When the two routes can be distinguished by spin, the amplitude is a spinor and the cross term acquires a spin overlap; that is the subject of the later section on spinor-valued routes.
+- The relative phase is central. $\delta = \theta_{\mathrm{pha},1} - \theta_{\mathrm{pha},2}$ is a real number, and $i\,\delta \in \mathbb{B}_{C} \cap \mathbb{B}_{\Phi}$ lies along the $i r'_t$ direction, the same axis on which the path-integral article locates the phase exponent and the Feynman-propagator article locates $i\epsilon$. The argument of the complex number $\exp(i\theta_{\mathrm{pha}})$ is supplied by the central imaginary; a non-central root would supply a different kind of argument, and the section on the phase root examines what that changes.
+- The scalar amplitude carries no spin. $K$ is a complex scalar times $e_t$; it is not an element of $\mathbb{B}_{\Psi}$ and not a spinor. For a spin-independent beam this is the whole amplitude, and the pattern it produces is a statement about the centre $\mathbb{B}_{C}$. When the two routes can be distinguished by spin, the amplitude is a spinor and the cross term acquires a spin overlap; that is the subject of the later section on spinor-valued routes.
 
 ## The Fringe Pattern
 
@@ -72,8 +72,8 @@ Maxima occur where $d\sin\theta = m\lambda$ and nodes where $d\sin\theta = (m + 
 
 Two remarks keep this section honest.
 
-- **Finite slit width adds an envelope, which is standard.** A slit of finite width has its own diffraction pattern, and the observed intensity is the two-slit interference modulated by the single-slit envelope. Nothing about the biquaternion framework changes this; it is ordinary wave optics, and this article does not develop it.
-- **The numbers are inputs, not outputs.** The wavelength, the separation $d$, the distance $D$, and the action $S_j$ itself are not supplied by the algebra. What the biquaternion interpretation supplies is the *identification* of the $i$ in $\exp(i\theta_{\mathrm{act},j})$ with the central scalar imaginary, the *location* of the exponent $\frac{2\pi iS_{j}}{h}$ in $\mathbb{B}_{\Phi}$, and the *statement* that only $\delta$ is observable. It does not supply the action, the measure, or the geometry; that is the path-integral article's central gap, and it is inherited here without change.
+- Finite slit width adds an envelope, which is standard. A slit of finite width has its own diffraction pattern, and the observed intensity is the two-slit interference modulated by the single-slit envelope. Nothing about the biquaternion framework changes this; it is ordinary wave optics, and this article does not develop it.
+- The numbers are inputs, not outputs. The wavelength, the separation $d$, the distance $D$, and the action $S_j$ itself are not supplied by the algebra. What the biquaternion interpretation supplies is the *identification* of the $i$ in $\exp(i\theta_{\mathrm{act},j})$ with the central scalar imaginary, the *location* of the exponent $\frac{2\pi iS_{j}}{h}$ in $\mathbb{B}_{\Phi}$, and the *statement* that only $\delta$ is observable. It does not supply the action, the measure, or the geometry; that is the path-integral article's central gap, and it is inherited here without change.
 
 ## The Which-Path Qubit and the Bloch Ball
 
@@ -107,9 +107,9 @@ $$
 
 Three identifications follow, each of which is a translation rather than a new fact.
 
-1. **The population bias is the polar component,** $s_\parallel = \rho_{11} - \rho_{22} = \dfrac{|A_1|^2 - |A_2|^2}{|A_1|^2 + |A_2|^2}$.
-2. **The coherence is the equatorial component,** with length $|\vec s_{\Psi,\perp}| = 2|\rho_{12}| = \dfrac{2|A_1 A_2|}{|A_1|^2 + |A_2|^2}$.
-3. **The relative phase is the argument of the off-diagonal element,** $\arg \rho_{12} = \arg A_1 - \arg A_2 = \delta(X)$.
+1. The population bias is the polar component, $s_\parallel = \rho_{11} - \rho_{22} = \dfrac{|A_1|^2 - |A_2|^2}{|A_1|^2 + |A_2|^2}$.
+2. The coherence is the equatorial component, with length $|\vec s_{\Psi,\perp}| = 2|\rho_{12}| = \dfrac{2|A_1 A_2|}{|A_1|^2 + |A_2|^2}$.
+3. The relative phase is the argument of the off-diagonal element, $\arg \rho_{12} = \arg A_1 - \arg A_2 = \delta(X)$.
 
 So the central phase does double duty. It is the *global* phase of each route, which cancels in the state, and it is the *complex structure* whose argument is the relative phase stored in the off-diagonal element. As the screen point sweeps and $\delta(x)$ varies, the equatorial vector $(r_1, r_2)$ rotates in the equatorial plane of the Bloch sphere. The normalised intensity is exactly the equatorial component along one axis,
 
@@ -155,7 +155,7 @@ $$
 
 By *The Bloch Ball as the Normalised Slice of the Future Light Cone*, a unit-weight element of $\mathbb{B}_{\Psi}$ is a physical state exactly when it lies in the future light cone of the biquaternion norm, and it is pure exactly when it lies *on* the cone, where it is a zero divisor. Hence
 
-> **maximal fringe contrast is the statement that the which-path state lies on the zero-divisor cone of $\mathbb{B}_{\Psi}$; partial contrast is the statement that it lies in the interior.**
+> maximal fringe contrast is the statement that the which-path state lies on the zero-divisor cone of $\mathbb{B}_{\Psi}$; partial contrast is the statement that it lies in the interior.
 
 Half-filled fringes and a mixed which-path state are the same fact, and it is a fact about the biquaternion norm. This is the framework's translation of the standard two-path duality $V^2 + P^2 \le 1$; the algebra does not change the number, it identifies the bound with the cone condition that the framework already uses for purity.
 
@@ -181,8 +181,8 @@ a reduced contrast rather than a vanished one. The channel is a contractive, inf
 
 Two structural points, both inherited and neither resolved here.
 
-- **Which direction is measured is an input.** The path axis $\vec{u}$ is the pointer direction; the decoherence article records that the framework represents the *consequence* of a system–environment coupling — the channel and its fixed subalgebra — but contains no coupling dynamics from which $\vec{u}$ could be derived. The double slit does not change this: the algebra will kill the coherence along any axis one names, and it does not name the axis.
-- **Which outcome is realised is not supplied.** Full dephasing yields the mixture $p_+\tilde\Pi_{\mathrm{id},1} + p_-\tilde\Pi_{\mathrm{id},2}$; the *measurement-problem article* shows that the mixture and the single outcome are different objects, and that no change of notation makes the outcome a function of the state. The double slit exhibits both facts at once: the fringes disappear when the paths are distinguished, and the formalism says which record was *made* only probabilistically.
+- Which direction is measured is an input. The path axis $\vec{u}$ is the pointer direction; the decoherence article records that the framework represents the *consequence* of a system–environment coupling — the channel and its fixed subalgebra — but contains no coupling dynamics from which $\vec{u}$ could be derived. The double slit does not change this: the algebra will kill the coherence along any axis one names, and it does not name the axis.
+- Which outcome is realised is not supplied. Full dephasing yields the mixture $p_+\tilde\Pi_{\mathrm{id},1} + p_-\tilde\Pi_{\mathrm{id},2}$; the *measurement-problem article* shows that the mixture and the single outcome are different objects, and that no change of notation makes the outcome a function of the state. The double slit exhibits both facts at once: the fringes disappear when the paths are distinguished, and the formalism says which record was *made* only probabilistically.
 
 ## The Phase Root: Central, or Not
 
@@ -214,7 +214,7 @@ So the *spin-summed* two-slit intensity, for a common spin state, is **root-inde
 
 - the amplitude is a quaternion in a plane that must be chosen, rather than a complex scalar;
 - the phase rotates the spin: a spin-resolved intensity *in a basis not aligned with* $\vec{u}$ distinguishes the roots, while the intensity resolved in the $\vec{u}$ eigenbasis does not (the transverse difference is generically of order unity — about $10.9$ on random cases — whereas the $\vec{u}$-resolved difference between the roots agrees with the spin-summed difference to about $4\times10^{-14}$);
-- when the two routes carry **different** spin states the *total* intensity itself differs between the two choices, again generically by an order-unity amount (about $9.5$ on random cases);
+- when the two routes carry different spin states the *total* intensity itself differs between the two choices, again generically by an order-unity amount (about $9.5$ on random cases);
 - the choice of $\vec{u}$ is extra input that the algebra does not supply, whereas the central $i$ is fixed by $\mathbb{C} \subset \mathbb{B}$.
 
 The framework's grounds for the central root therefore lie where the Schrödinger and path-integral articles put them — in the complex structure of the state module and in the unitarity of the state-vector equation, which fail for a non-central generator unless the Hamiltonian commutes with it — and not in the scalar two-slit pattern. This section is written against the temptation to overstate what the experiment shows.
@@ -241,8 +241,8 @@ $$
 
 maximal when the two route spinors are parallel (the scalar case) and vanishing when they are orthogonal, whatever the relative phase. Here the route label $j$ is the index of the two terms, not a second factor of the module; describing a path and a spin together as two qubits would require the tensor-product extension that *Quantum Physics in Biquaternionic Form* leaves open. This is the **spin-dependent double slit** in the framework's language, and it makes two things visible at once.
 
-- **The central phase cannot itself produce spin dependence,** because it multiplies both components of the spinor equally; a spin-dependent pattern requires the two routes to differ in their spin part (or a non-central phase, as the preceding section discusses).
-- **Which-path and which-spin are complementary.** Any measurement that reveals which route was taken — including one performed on the spin, if the two routes carry orthogonal spin states — supplies the which-path information and removes the cross term. In the algebra this is the loss of the off-diagonal element of $\tilde{Ϛ}_{\Psi}$, and it is the same operation as in the preceding two sections, applied to the spin label instead of the path label.
+- The central phase cannot itself produce spin dependence, because it multiplies both components of the spinor equally; a spin-dependent pattern requires the two routes to differ in their spin part (or a non-central phase, as the preceding section discusses).
+- Which-path and which-spin are complementary. Any measurement that reveals which route was taken — including one performed on the spin, if the two routes carry orthogonal spin states — supplies the which-path information and removes the cross term. In the algebra this is the loss of the off-diagonal element of $\tilde{Ϛ}_{\Psi}$, and it is the same operation as in the preceding two sections, applied to the spin label instead of the path label.
 
 ## What the Algebra Supplies and What It Merely Transcribes
 
@@ -250,13 +250,13 @@ maximal when the two route spinors are parallel (the scalar case) and vanishing 
 
 - The sum of two route amplitudes, the relative-phase interference formula, the nodes and maxima, the fringe geometry, and the diffraction envelope are all standard. None is new, and none depends on the biquaternion structure beyond the identification of the phase's imaginary unit.
 
-**What the biquaternion notation provides.**
+What the biquaternion notation provides.
 
-- A **canonical complex structure.** The $i$ of the phase and of the relative phase is the central scalar imaginary, fixed by the algebra rather than chosen; the amplitude is a complex scalar, and the relative phase is the argument of the off-diagonal element of $\tilde{Ϛ}_{\Psi}$.
-- A **home for the amplitude.** Each route amplitude is a central element of $\mathbb{B}_{C}$, and the exponent $\frac{2\pi iS_{j}}{h}$ lies in the material sector $\mathbb{B}_{\Phi}$ along $i r'_t$, as the path-integral article establishes.
-- A **state geometry for the which-path degree of freedom.** The which-path state is an element $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ of $\mathbb{B}_{\Psi}$; visibility and predictability are its equatorial and polar components; and the duality bound $V^2 + P^2 \le 1$ is exactly the unit-weight-slice-of-the-cone condition of the Bloch-ball article, with equality on the zero-divisor cone.
-- **Measurement and dephasing as algebraic operations.** The projective two-sided operator and the dephasing channel are the same operations the framework uses elsewhere; the double slit is an application, not a new mechanism.
-- **The sector chain, restated.** A material-sector quantity (the action along a route in $\mathbb{B}_{\Phi}$) is converted, through the central complex structure, into a central phase, and the state it produces, $\tilde{Ϛ}_{\Psi} = \tilde{Ξ}\tilde{Ξ}^{\dagger}/2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$, lies in the informational sector $\mathbb{B}_{\Psi}$.
+- A canonical complex structure. The $i$ of the phase and of the relative phase is the central scalar imaginary, fixed by the algebra rather than chosen; the amplitude is a complex scalar, and the relative phase is the argument of the off-diagonal element of $\tilde{Ϛ}_{\Psi}$.
+- A home for the amplitude. Each route amplitude is a central element of $\mathbb{B}_{C}$, and the exponent $\frac{2\pi iS_{j}}{h}$ lies in the material sector $\mathbb{B}_{\Phi}$ along $i r'_t$, as the path-integral article establishes.
+- A state geometry for the which-path degree of freedom. The which-path state is an element $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$ of $\mathbb{B}_{\Psi}$; visibility and predictability are its equatorial and polar components; and the duality bound $V^2 + P^2 \le 1$ is exactly the unit-weight-slice-of-the-cone condition of the Bloch-ball article, with equality on the zero-divisor cone.
+- Measurement and dephasing as algebraic operations. The projective two-sided operator and the dephasing channel are the same operations the framework uses elsewhere; the double slit is an application, not a new mechanism.
+- The sector chain, restated. A material-sector quantity (the action along a route in $\mathbb{B}_{\Phi}$) is converted, through the central complex structure, into a central phase, and the state it produces, $\tilde{Ϛ}_{\Psi} = \tilde{Ξ}\tilde{Ξ}^{\dagger}/2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$, lies in the informational sector $\mathbb{B}_{\Psi}$.
 
 **What is interpretation.**
 
@@ -264,25 +264,25 @@ maximal when the two route spinors are parallel (the scalar case) and vanishing 
 
 **What remains open.**
 
-- **The action, the measure, and the space of paths.** The algebra supplies the phase and its imaginary unit; it does not supply $S$, $\mathcal{D}x$, or the (infinite-dimensional) domain of integration. This is the path-integral article's gap, unchanged.
-- **The preferred direction and the selected outcome.** The framework represents the effect of a which-path coupling, not the coupling; and it yields the mixture, not the realised record. These are the decoherence article's and the measurement-problem article's gaps, unchanged.
-- **Empirical content.** For a two-path system the framework reproduces the standard predictions exactly. It supplies no deviation here.
+- The action, the measure, and the space of paths. The algebra supplies the phase and its imaginary unit; it does not supply $S$, $\mathcal{D}x$, or the (infinite-dimensional) domain of integration. This is the path-integral article's gap, unchanged.
+- The preferred direction and the selected outcome. The framework represents the effect of a which-path coupling, not the coupling; and it yields the mixture, not the realised record. These are the decoherence article's and the measurement-problem article's gaps, unchanged.
+- Empirical content. For a two-path system the framework reproduces the standard predictions exactly. It supplies no deviation here.
 
 ## Open Questions
 
-1. **The measure and the action.** Can the algebra supply a distinguished measure or action for the paths, or is the double-slit pattern irreducibly an analytic construction laid on biquaternion-valued fibres? (Inherited from *The Path Integral in Biquaternionic Form*.)
+1. The measure and the action. Can the algebra supply a distinguished measure or action for the paths, or is the double-slit pattern irreducibly an analytic construction laid on biquaternion-valued fibres? (Inherited from *The Path Integral in Biquaternionic Form*.)
 
-2. **The which-path coupling.** The dephasing channel is the consequence of a system–environment coupling that the framework does not contain. Can a biquaternion field equation produce the coupling, and with it the pointer direction $\vec{u}$? (*Decoherence as Idempotent Projection* leaves this open.)
+2. The which-path coupling. The dephasing channel is the consequence of a system–environment coupling that the framework does not contain. Can a biquaternion field equation produce the coupling, and with it the pointer direction $\vec{u}$? (*Decoherence as Idempotent Projection* leaves this open.)
 
-3. **Spin-dependent routes from first principles.** The spin-dependent fringe formula above is standard once the route spinors differ. Does the framework produce the spin-path coupling of its own accord — for instance through a non-central phase generated by a spinor field equation — or must the route spinors be put in by hand? (Compare *The Path Integral in Biquaternionic Form*, open question 2.)
+3. Spin-dependent routes from first principles. The spin-dependent fringe formula above is standard once the route spinors differ. Does the framework produce the spin-path coupling of its own accord — for instance through a non-central phase generated by a spinor field equation — or must the route spinors be put in by hand? (Compare *The Path Integral in Biquaternionic Form*, open question 2.)
 
-4. **Does the cone interpretation add content?** The identity $V^2 + P^2 = 1 - 4\,\mathrm{Sc}(\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural})$ identifies the duality bound with the biquaternion-norm cone. Is that identification merely a restatement, or does the cone's Lorentzian geometry constrain interference in ways the standard inequality does not?
+4. Does the cone interpretation add content? The identity $V^2 + P^2 = 1 - 4\,\mathrm{Sc}(\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural})$ identifies the duality bound with the biquaternion-norm cone. Is that identification merely a restatement, or does the cone's Lorentzian geometry constrain interference in ways the standard inequality does not?
 
-5. **More than two paths.** The which-path state of a two-slit experiment is a qubit, and its state space is the Bloch ball. A three-slit experiment is a three-state system, whose framework state space would require the tensor or module extension that *Quantum Physics in Biquaternionic Form* leaves open. Does the cone picture survive, and in what dimension?
+5. More than two paths. The which-path state of a two-slit experiment is a qubit, and its state space is the Bloch ball. A three-slit experiment is a three-state system, whose framework state space would require the tensor or module extension that *Quantum Physics in Biquaternionic Form* leaves open. Does the cone picture survive, and in what dimension?
 
-6. **The local complex structure.** The series makes the complex structure local through $c = 1/\sqrt{\epsilon\mu}$, hence a medium-dependent wavelength $\lambda = c/f_{\mathrm{frq}}$; but the $i$ of the phase is a global central element. The relation between the local frame and the global phase is unresolved here, as in the Schrödinger and path-integral articles.
+6. The local complex structure. The series makes the complex structure local through $c = 1/\sqrt{\epsilon\mu}$, hence a medium-dependent wavelength $\lambda = c/f_{\mathrm{frq}}$; but the $i$ of the phase is a global central element. The relation between the local frame and the global phase is unresolved here, as in the Schrödinger and path-integral articles.
 
-7. **Empirical content.** As everywhere in the framework, the unresolved question is whether any of this yields a prediction distinguishing it from standard quantum physics. The double slit, on the evidence of this article, does not.
+7. Empirical content. As everywhere in the framework, the unresolved question is whether any of this yields a prediction distinguishing it from standard quantum physics. The double slit, on the evidence of this article, does not.
 
 ## Summary
 

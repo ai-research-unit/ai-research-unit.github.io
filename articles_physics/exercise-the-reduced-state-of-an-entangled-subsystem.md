@@ -179,9 +179,9 @@ The same values as in the standard formulation.
 
 The reduced state $\tilde{Ϛ}_{\Psi,1} = \frac{1}{2} e_t$ has three notable properties.
 
-**1. It is a mixed state.** In the biquaternion framework, a general state of $\mathbb{B}_{\Psi}$ has the form $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ with $|\vec s_{\Psi}| \leq 1$. The pure states are the ones with $|\vec s_{\Psi}| = 1$ (the idempotents), and the maximally mixed state is the one with $\vec s_{\Psi} = 0$. The reduced state $\tilde{Ϛ}_{\Psi,1} = \frac{1}{2} e_t$ corresponds to $\vec s_{\Psi} = 0$, i.e., the centre of the Bloch ball. It is a mixed state, at the maximal distance from the pure states.
+1. It is a mixed state. In the biquaternion framework, a general state of $\mathbb{B}_{\Psi}$ has the form $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ with $|\vec s_{\Psi}| \leq 1$. The pure states are the ones with $|\vec s_{\Psi}| = 1$ (the idempotents), and the maximally mixed state is the one with $\vec s_{\Psi} = 0$. The reduced state $\tilde{Ϛ}_{\Psi,1} = \frac{1}{2} e_t$ corresponds to $\vec s_{\Psi} = 0$, i.e., the centre of the Bloch ball. It is a mixed state, at the maximal distance from the pure states.
 
-**2. It is invariant under all $*$-unitary transformations.** Under a rotor conjugation $\tilde{Ϛ}_{\Psi,1} \mapsto \tilde Q\tilde{Ϛ}_{\Psi,1}\tilde Q^{*}$ with $\tilde Q\tilde Q^{*} = e_t$, the reduced state is unchanged:
+2. It is invariant under all $*$-unitary transformations. Under a rotor conjugation $\tilde{Ϛ}_{\Psi,1} \mapsto \tilde Q\tilde{Ϛ}_{\Psi,1}\tilde Q^{*}$ with $\tilde Q\tilde Q^{*} = e_t$, the reduced state is unchanged:
 
 $$
 \tilde{U}\left(\tfrac{1}{2}e_t\right)\tilde{U}^{*} = \tfrac{1}{2}\tilde{U}\tilde{U}^{*} = \tfrac{1}{2}e_t.
@@ -189,7 +189,7 @@ $$
 
 This invariance is a specific property of the maximally mixed state.
 
-**3. It is the state of maximum ignorance.** The von Neumann entropy is $\log 2$ in nats, the maximum possible for a qubit. This reflects that the reduced state contains no information about which pure state particle 1 is in, because the information is stored entirely in the correlations with particle 2.
+3. It is the state of maximum ignorance. The von Neumann entropy is $\log 2$ in nats, the maximum possible for a qubit. This reflects that the reduced state contains no information about which pure state particle 1 is in, because the information is stored entirely in the correlations with particle 2.
 
 ## Comparison with a Product State
 
@@ -232,19 +232,19 @@ This is in sharp contrast with the singlet case.
 | Singlet $|\tilde{Ξ}_\rangle$ | $\frac{1}{2}e_t$ (mixed) | $\frac{1}{2}$ | $\log 2$ |
 | Product $|\uparrow\uparrow\rangle$ | $\frac{1}{2}(e_t + i\vec e_z)$ (pure) | $1$ | $0$ |
 
-The contrast is the operational mark of entanglement: **product states have pure reduced states; entangled states have mixed reduced states**. The more entangled the joint state, the more mixed the reduced state.
+The contrast is the operational mark of entanglement: product states have pure reduced states; entangled states have mixed reduced states. The more entangled the joint state, the more mixed the reduced state.
 
 ## What the Biquaternion Solution Illustrates
 
-**1. The reduced state is obtained by a partial scalar part.** The map $\mathrm{Sc}_2$ is linear from $\mathbb{B}\otimes\mathbb{B}$ to $\mathbb{B}$, with $\mathrm{Sc}_2(a\otimes b) = a\,\mathrm{Sc}(b)$, and the reduction is $2\,\mathrm{Sc}_2$. The factor $2$ is the trace of the discarded factor, so nothing beyond $\mathrm{Sc}$ and a count of levels is used.
+1. The reduced state is obtained by a partial scalar part. The map $\mathrm{Sc}_2$ is linear from $\mathbb{B}\otimes\mathbb{B}$ to $\mathbb{B}$, with $\mathrm{Sc}_2(a\otimes b) = a\,\mathrm{Sc}(b)$, and the reduction is $2\,\mathrm{Sc}_2$. The factor $2$ is the trace of the discarded factor, so nothing beyond $\mathrm{Sc}$ and a count of levels is used.
 
-**2. The reduced state of an entangled subsystem is mixed.** The biquaternion framework represents pure states as idempotents of $\mathbb{B}_{\Psi}$ and mixed states as general positive elements of unit weight. The reduced state $\frac{1}{2} e_t$ is not idempotent; it is a genuine mixed state, with $\vec s_{\Psi} = 0$.
+2. The reduced state of an entangled subsystem is mixed. The biquaternion framework represents pure states as idempotents of $\mathbb{B}_{\Psi}$ and mixed states as general positive elements of unit weight. The reduced state $\frac{1}{2} e_t$ is not idempotent; it is a genuine mixed state, with $\vec s_{\Psi} = 0$.
 
-**3. The entanglement is encoded in the tensor-product structure.** The singlet idempotent $\tilde\Pi_{\mathrm{id,singlet}}$ has non-trivial components in the tensor-product terms $\vec e_{\imath}\otimes \vec e_{\imath}$ with $k \in \{x,y,z\}$, and none of the form $\vec e_{\imath}\otimes e_t$. The entangled terms are scalar-free in the second factor, so they drop out of the partial trace, and only the $e_t\otimes e_t$ term survives, giving the maximally mixed reduced state. In a product state the terms $\vec e_{\imath}\otimes e_t$ are present, and they carry the pure reduced state.
+3. The entanglement is encoded in the tensor-product structure. The singlet idempotent $\tilde\Pi_{\mathrm{id,singlet}}$ has non-trivial components in the tensor-product terms $\vec e_{\imath}\otimes \vec e_{\imath}$ with $k \in \{x,y,z\}$, and none of the form $\vec e_{\imath}\otimes e_t$. The entangled terms are scalar-free in the second factor, so they drop out of the partial trace, and only the $e_t\otimes e_t$ term survives, giving the maximally mixed reduced state. In a product state the terms $\vec e_{\imath}\otimes e_t$ are present, and they carry the pure reduced state.
 
-**4. The purity and entropy are natural functions on $\mathbb{B}_{\Psi}$.** Both the purity $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,1}^2)$ and the entropy $-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,1}\log\tilde{Ϛ}_{\Psi,1})$ are expressed in terms of the scalar part on $\mathbb{B}$. The reduced state's mixedness is measured by these functions, and for the singlet the reduced state is maximally mixed.
+4. The purity and entropy are natural functions on $\mathbb{B}_{\Psi}$. Both the purity $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,1}^2)$ and the entropy $-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi,1}\log\tilde{Ϛ}_{\Psi,1})$ are expressed in terms of the scalar part on $\mathbb{B}$. The reduced state's mixedness is measured by these functions, and for the singlet the reduced state is maximally mixed.
 
-**5. The result agrees with the standard formulation.** The two formulations give the same reduced state — $\rho_1 = \frac{1}{2} I$ in the standard formulation and $\tilde{Ϛ}_{\Psi,1} = \frac{1}{2}e_t$ in the biquaternion formulation — the same purity $\frac{1}{2}$, and the same entropy $\log 2$. The biquaternion framework expresses these results through the algebra of $\mathbb{B}\otimes\mathbb{B}$ and the scalar part on $\mathbb{B}$.
+5. The result agrees with the standard formulation. The two formulations give the same reduced state — $\rho_1 = \frac{1}{2} I$ in the standard formulation and $\tilde{Ϛ}_{\Psi,1} = \frac{1}{2}e_t$ in the biquaternion formulation — the same purity $\frac{1}{2}$, and the same entropy $\log 2$. The biquaternion framework expresses these results through the algebra of $\mathbb{B}\otimes\mathbb{B}$ and the scalar part on $\mathbb{B}$.
 
 ## Comparison with Exercises: Measuring Spin Along an Arbitrary Direction, Spin Precession in a Magnetic Field, Successive Measurements of Spin and Two Spins in the Singlet State
 
@@ -292,8 +292,8 @@ The comparison with a product state — where the reduced state is pure — illu
 
 ## Further Reading
 
-- A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" *Physical Review* **47** (1935) 777–780, for the original EPR argument.
-- E. Schrödinger, "Discussion of probability relations between separated systems," *Mathematical Proceedings of the Cambridge Philosophical Society* **31** (1935) 555–563, for the original discussion of the reduced density matrix.
+- A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" *Physical Review* 47 (1935) 777–780, for the original EPR argument.
+- E. Schrödinger, "Discussion of probability relations between separated systems," *Mathematical Proceedings of the Cambridge Philosophical Society* 31 (1935) 555–563, for the original discussion of the reduced density matrix.
 - Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the standard treatment of reduced states and the partial trace.
 - J. J. Sakurai and Jim Napolitano, *Modern Quantum Mechanics* (Pearson, 2017), for the standard textbook treatment of the singlet state and the reduced density matrix.
 - The companion articles of this series: [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), [Spin-1/2 Quantum Physics in Biquaternionic Form](spin-1-2-quantum-physics-in-biquaternionic-form.html), [Exercise: Measuring Spin Along an Arbitrary Direction](exercise-measuring-spin-along-an-arbitrary-direction.html), [Exercise: Spin Precession in a Magnetic Field](exercise-spin-precession-in-a-magnetic-field.html), [Exercise: Successive Measurements of Spin](exercise-successive-measurements-of-spin.html), and [Exercise: Two Spins in the Singlet State](exercise-two-spins-in-the-singlet-state.html).

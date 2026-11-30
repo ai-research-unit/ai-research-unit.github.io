@@ -5,11 +5,11 @@
 
 ## Introduction
 
-**This category is derived from the Mathematical menu and inherits its order.** It takes the one hundred and fifty articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is thirty-three articles in twenty-three subsections. This introduction is the thirty-fourth entry and it is the index of the other thirty-three.
+This category is derived from the Mathematical menu and inherits its order. It takes the one hundred and fifty articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is thirty-three articles in twenty-three subsections. This introduction is the thirty-fourth entry and it is the index of the other thirty-three.
 
-**The direction of the derivation is the whole point.** An article list assembled from the physics side inherits the history of the physics. That history put the spin at the head of the algebra, among the modules, and it put the spectral reading in the same block. The mathematics places the spin at the end of the geometry, after the rotations and the Lorentz group, in a section of its own. A list built from the algebra first and corrected afterwards keeps the spin in the wrong place, and no amount of vocabulary repair moves it. A list built from the menu puts it where the mathematics puts it, by construction, and needs no correction.
+The direction of the derivation is the whole point. An article list assembled from the physics side inherits the history of the physics. That history put the spin at the head of the algebra, among the modules, and it put the spectral reading in the same block. The mathematics places the spin at the end of the geometry, after the rotations and the Lorentz group, in a section of its own. A list built from the algebra first and corrected afterwards keeps the spin in the wrong place, and no amount of vocabulary repair moves it. A list built from the menu puts it where the mathematics puts it, by construction, and needs no correction.
 
-**The compression is a little under five to one.** One hundred and fifty mathematics articles become thirty-three physics articles. The ratio is not a target. It is what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
+The compression is a little under five to one. One hundred and fifty mathematics articles become thirty-three physics articles. The ratio is not a target. It is what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
 
 | part | mathematics articles | physics articles |
 | --- | --- | --- |
@@ -21,7 +21,7 @@
 
 ## The Rule of Derivation
 
-**Five rules, and the last one is the load-bearing one.**
+Five rules, and the last one is the load-bearing one.
 
 | rule | statement |
 | --- | --- |
@@ -33,21 +33,21 @@
 
 **The two exceptions, named.** *The Spectral Strata* takes five entries and *The Remarkable Subspaces* takes three. The first is four regimes that a physicist names and uses: mass in motion, the rest frame, the light ray, the vacuum. Folding them into one article would put four dispersion relations in one file and lose the naming the rest of the menu relies on. The second is a state space — the split of the algebra into two geometries, the four-vector, and the state–observable–probability triple — and that triple is a reading the mathematics does not contain at all, because it is a reading and not a theorem.
 
-**Three companions sit beside an entry, and a companion is not an exception.** A companion reads a construction or a general statement that belongs to an entry but is not a section of the mathematics, so it takes no subsection of its own and changes no count of sections. There are three: the Fubini–Study geometry beside I.12, the operator chirality beside I.13, and the wave–particle duality beside III.2.
+Three companions sit beside an entry, and a companion is not an exception. A companion reads a construction or a general statement that belongs to an entry but is not a section of the mathematics, so it takes no subsection of its own and changes no count of sections. There are three: the Fubini–Study geometry beside I.12, the operator chirality beside I.13, and the wave–particle duality beside III.2.
 
-**Every other section takes one entry, and the entry reads all of its mathematics.** A section of eight mathematics articles does not become eight entries. It becomes one entry that states the section's result in brief, links the articles, and gives the readings. The reader who wants a proof follows the link; the reader who wants the meaning reads the entry.
+Every other section takes one entry, and the entry reads all of its mathematics. A section of eight mathematics articles does not become eight entries. It becomes one entry that states the section's result in brief, links the articles, and gives the readings. The reader who wants a proof follows the link; the reader who wants the meaning reads the entry.
 
 ## The Order Is the Order of the Mathematics
 
-**The mathematics orders its own category by dependency.** The algebra comes first because every later section is a structure on it. The four general products come after the element, because a product is a rule on elements. The forms and the norms come after the products, because a form is what a product preserves. The spectral strata come after the norms, because a stratum is a pair of conditions on two norms. The operators come after the forms, because an operator is what a form is invariant under. The topology, the analysis and the geometry come last, because each is a structure *on* the algebra.
+The mathematics orders its own category by dependency. The algebra comes first because every later section is a structure on it. The four general products come after the element, because a product is a rule on elements. The forms and the norms come after the products, because a form is what a product preserves. The spectral strata come after the norms, because a stratum is a pair of conditions on two norms. The operators come after the forms, because an operator is what a form is invariant under. The topology, the analysis and the geometry come last, because each is a structure *on* the algebra.
 
-**The spin comes last inside the geometry.** In the mathematics the carrier articles sit in *Geometry → Spin Geometry*, after the rotations, the Lorentz group, the unitary group and the Krein groups. That position is not an accident of filing. A spin is a weight of a representation of the rotation, and the rotation is a geometric object, so the spin cannot precede the rotation. Read from the algebra, the spin looks like a property of the module, which is why a physics list built from the algebra files it there.
+The spin comes last inside the geometry. In the mathematics the carrier articles sit in *Geometry → Spin Geometry*, after the rotations, the Lorentz group, the unitary group and the Krein groups. That position is not an accident of filing. A spin is a weight of a representation of the rotation, and the rotation is a geometric object, so the spin cannot precede the rotation. Read from the algebra, the spin looks like a property of the module, which is why a physics list built from the algebra files it there.
 
-**The same order now holds on this side.** The carriers and the three spins are IV.2 to IV.5, after IV.1, which is the rotations, the boosts and the groups. A reader arrives at the spin having read what a rotation is.
+The same order now holds on this side. The carriers and the three spins are IV.2 to IV.5, after IV.1, which is the rotations, the boosts and the groups. A reader arrives at the spin having read what a rotation is.
 
 ## The Form of an Article in This Category
 
-**Every article has four parts, in this order.**
+Every article has four parts, in this order.
 
 | part | content | provided by |
 | --- | --- | --- |
@@ -56,21 +56,21 @@
 | the interpretations | labelled physical interpretations of the result | this category |
 | the limits | what each interpretation does not claim | this category |
 
-**The source table is the contract.** It has two columns: *Mathematical Content*, which names the result in the terms the article uses, and *Source Mathematical Article*, which links the article that states and proves it. A row without a link is not allowed, because the reader must be able to open the proof of every item the article interprets. A result the corpus does not contain is named as missing and is not written as if it were proved.
+The source table is the contract. It has two columns: *Mathematical Content*, which names the result in the terms the article uses, and *Source Mathematical Article*, which links the article that states and proves it. A row without a link is not allowed, because the reader must be able to open the proof of every item the article interprets. A result the corpus does not contain is named as missing and is not written as if it were proved.
 
-**An interpretation is a sentence, not a metaphor.** It names a physical object, process or quantity and identifies it with the mathematical structure: *the norm is the interval*, *the minimal Hermitian idempotent is the pure state*, *the two-sided operator is the change of frame*. Several interpretations of one result are allowed, and they are distinguished by the sector, the regime or the question they answer. The label is the reader's protection: it says which reading is meant at that point.
+An interpretation is a sentence, not a metaphor. It names a physical object, process or quantity and identifies it with the mathematical structure: *the norm is the interval*, *the minimal Hermitian idempotent is the pure state*, *the two-sided operator is the change of frame*. Several interpretations of one result are allowed, and they are distinguished by the sector, the regime or the question they answer. The label is the reader's protection: it says which reading is meant at that point.
 
-**Every interpretation carries its boundary.** The boundary says what it does not claim: which object it does not identify, which regime it does not cover, which number it does not predict. The zero-divisor cone is the light cone on the material sector; on the informational sector its unit-weight slice is the boundary of the state space, and that boundary is the set of pure states. One set, two readings, two boundaries — and the article says which one it is using.
+Every interpretation carries its boundary. The boundary says what it does not claim: which object it does not identify, which regime it does not cover, which number it does not predict. The zero-divisor cone is the light cone on the material sector; on the informational sector its unit-weight slice is the boundary of the state space, and that boundary is the set of pure states. One set, two readings, two boundaries — and the article says which one it is using.
 
-**An interpretation does not derive the physics from the algebra.** It identifies which physical object the algebraic structure is. The dynamics belongs to the other physics categories of the corpus.
+An interpretation does not derive the physics from the algebra. It identifies which physical object the algebraic structure is. The dynamics belongs to the other physics categories of the corpus.
 
-**Five entries depart from the four-part form.** Two were taken whole from the archive — the two sectors and the group of invertibles — so they carry no source table and no readings, and their prose is the archive's. Three more predate the template — *Biquaternion Physical Interpretation of Operator Chirality*, *Wave–Particle Duality and the Fourier Transform* and *The Fubini–Study Geometry and the Biquaternion Norm* — and they state their results and link their sources in prose, without a source table and without labelled readings. The remaining twenty-seven follow the form exactly.
+Five entries depart from the four-part form. Two were taken whole from the archive — the two sectors and the group of invertibles — so they carry no source table and no readings, and their prose is the archive's. Three more predate the template — *Biquaternion Physical Interpretation of Operator Chirality*, *Wave–Particle Duality and the Fourier Transform* and *The Fubini–Study Geometry and the Biquaternion Norm* — and they state their results and link their sources in prose, without a source table and without labelled readings. The remaining twenty-seven follow the form exactly.
 
-**Labels are used where an entry is long enough to need them.** The thirteen algebra entries and the three analysis entries label every reading, with a letter after the subsection number (I.10.a, III.2.c); the carriers entry labels its readings in bold (IV.2.a); the three spin entries number theirs from one. A reader citing a spin reading cites the number, and a reader citing a companion cites a section.
+Labels are used where an entry is long enough to need them. The thirteen algebra entries and the three analysis entries label every reading, with a letter after the subsection number (I.10.a, III.2.c); the carriers entry labels its readings in bold (IV.2.a); the three spin entries number theirs from one. A reader citing a spin reading cites the number, and a reader citing a companion cites a section.
 
 ## The Structure of the Category
 
-**Twenty-three subsections in four parts.** The middle column gives the mathematics section the entry derives from and the number of articles in it.
+Twenty-three subsections in four parts. The middle column gives the mathematics section the entry derives from and the number of articles in it.
 
 ### Part I — The Algebra
 
@@ -90,9 +90,9 @@
 | I.12 | Remarkable Subspaces and the Forms, $2$ | The Two Sectors: The Hermitian Split and the Four Bridges; Four-Vectors and the Interval; States, Observables and the Born Weight; *The Fubini–Study Geometry and the Biquaternion Norm*, a companion |
 | I.13 | Operators, $29$ | The Operators of the Algebra; *Biquaternion Physical Interpretation of Operator Chirality*, a companion |
 
-**I.2 is two entries, I.10 is five and I.12 is four.** The two entries of I.2 split the section by display and not by size: the axis-free entry reads the frame that chooses no direction, and the companion reads the Peirce frame, the compression at size two and the gamma set, with the readings numbered continuously from I.2.a to I.2.q across the pair.  The partition entry states the three-level theorem — the partition of the algebra, the characterisation of each stratum by a geometric condition on an element, and the sectors as the strata particularised to the material closure — and then one entry to each regime. I.12 states the two sectors as two geometries, then the four-vector with its interval and its Lorentz action, then the state space with its observables and its Born weight, and the Fubini–Study entry alongside it reads the metric that the state space carries.
+I.2 is two entries, I.10 is five and I.12 is four. The two entries of I.2 split the section by display and not by size: the axis-free entry reads the frame that chooses no direction, and the companion reads the Peirce frame, the compression at size two and the gamma set, with the readings numbered continuously from I.2.a to I.2.q across the pair.  The partition entry states the three-level theorem — the partition of the algebra, the characterisation of each stratum by a geometric condition on an element, and the sectors as the strata particularised to the material closure — and then one entry to each regime. I.12 states the two sectors as two geometries, then the four-vector with its interval and its Lorentz action, then the state space with its observables and its Born weight, and the Fubini–Study entry alongside it reads the metric that the state space carries.
 
-**One of the four regime entries is filed elsewhere in the menu.** *The Rest Frame and the Exceptional Point* carries I.10.y to I.10.ah and is listed with the relativity articles, because its subject is a frame and a change of frame. It belongs to I.10 all the same, and the entry that precedes it, *Mass in Motion*, hands over to it by label.
+One of the four regime entries is filed elsewhere in the menu. *The Rest Frame and the Exceptional Point* carries I.10.y to I.10.ah and is listed with the relativity articles, because its subject is a frame and a change of frame. It belongs to I.10 all the same, and the entry that precedes it, *Mass in Motion*, hands over to it by label.
 
 ### Part II — The Topology
 
@@ -119,17 +119,17 @@
 | IV.5 | The Spin-One Anti-Hermitian Subspace, $4$ | Introduction to the Spin-One Anti-Hermitian Subspace |
 | IV.6 | Fractal Geometry, $10$ | The Quadratic Map and the Singular Sets |
 
-**IV.1 is filed with the relativity articles.** *The Rotations, the Boosts and the Groups* is the entry of the geometry section, and it is listed where a reader looks for a rotation. It opens the part all the same: the carriers of IV.2 come after it, because a spin is a weight of a representation of a rotation and cannot precede the rotation.
+IV.1 is filed with the relativity articles. *The Rotations, the Boosts and the Groups* is the entry of the geometry section, and it is listed where a reader looks for a rotation. It opens the part all the same: the carriers of IV.2 come after it, because a spin is a weight of a representation of a rotation and cannot precede the rotation.
 
-**The spin block is four entries for fourteen mathematics articles.** The mathematics needs fourteen because fourteen proofs. This category needs four because there are four things to say: what carries the spin, and then one entry to each spin. Inside a per-spin entry the four mathematics articles of that subsection become four readings — the subspace, the norm, the spectrum and the sectors — stated once each. That block is the test case of the whole compression, and it is the part of the category that the corpus has been missing.
+The spin block is four entries for fourteen mathematics articles. The mathematics needs fourteen because fourteen proofs. This category needs four because there are four things to say: what carries the spin, and then one entry to each spin. Inside a per-spin entry the four mathematics articles of that subsection become four readings — the subspace, the norm, the spectrum and the sectors — stated once each. That block is the test case of the whole compression, and it is the part of the category that the corpus has been missing.
 
-**A field is a function with values in the closure of its carrier.** That sentence is the one the other categories of the physics corpus need. The carrier is a nonzero real subspace that is invariant and irreducible under one of the algebra's own actions, and the action is part of the carrier, because the same subspace can be reducible for one action and irreducible for another. There are three of them: the centre, of real dimension two; the ideals, of real dimension four; and the material sector, of real dimension four. The closure is what a field takes values in, and its existence is what makes the weight of the carrier the spin of the field.
+A field is a function with values in the closure of its carrier. That sentence is the one the other categories of the physics corpus need. The carrier is a nonzero real subspace that is invariant and irreducible under one of the algebra's own actions, and the action is part of the carrier, because the same subspace can be reducible for one action and irreducible for another. There are three of them: the centre, of real dimension two; the ideals, of real dimension four; and the material sector, of real dimension four. The closure is what a field takes values in, and its existence is what makes the weight of the carrier the spin of the field.
 
 ## The Mathematical Corpus
 
-**This is the whole of the source corpus, in the order of the Mathematical menu.** One hundred and fifty articles of the *Biquaternions* category, each linked to its own page. The list is the map from every entry of this category to the articles it reads: an entry in Part I draws on the *Algebra* block, an entry in Part II on *Topology*, the entries of Part III on *Analysis*, and IV.1 and IV.6 on *Geometry*, while the spin entries IV.2 to IV.5 draw on the last subsection of the geometry.
+This is the whole of the source corpus, in the order of the Mathematical menu. One hundred and fifty articles of the *Biquaternions* category, each linked to its own page. The list is the map from every entry of this category to the articles it reads: an entry in Part I draws on the *Algebra* block, an entry in Part II on *Topology*, the entries of Part III on *Analysis*, and IV.1 and IV.6 on *Geometry*, while the spin entries IV.2 to IV.5 draw on the last subsection of the geometry.
 
-**The headings are the menu's headings, not this category's.** Where a menu section carries more articles than one entry can state, the entry names the ones it uses and links them at its own source table; the rest are here for the reader who wants the whole of a section before reading the entry.
+The headings are the menu's headings, not this category's. Where a menu section carries more articles than one entry can state, the entry names the ones it uses and links them at its own source table; the rest are here for the reader who wants the whole of a section before reading the entry.
 
 ### Algebra
 
@@ -367,21 +367,21 @@
 
 ## The Archive
 
-**The forty articles that the category carried before this derivation and that are not kept whole are kept, in a subsection named ARCHIVE.** Nothing is deleted. Each one is the source of the readings that the derived entries carry, and each is reachable from the menu, at the end of the category, under that heading.
+The forty articles that the category carried before this derivation and that are not kept whole are kept, in a subsection named ARCHIVE. Nothing is deleted. Each one is the source of the readings that the derived entries carry, and each is reachable from the menu, at the end of the category, under that heading.
 
-**The archive is not a second reading of the subject.** The derived entries above are the category. The archived articles are kept for two reasons: their readings are being carried over one at a time, and a reader who wants the older and longer treatment of one point can still find it. An archived article is retired once its readings have been carried into an entry and that entry has been checked against it.
+The archive is not a second reading of the subject. The derived entries above are the category. The archived articles are kept for two reasons: their readings are being carried over one at a time, and a reader who wants the older and longer treatment of one point can still find it. An archived article is retired once its readings have been carried into an entry and that entry has been checked against it.
 
-**Three articles are not archived, because they survive.** *The Two Sectors: The Hermitian Split and the Four Bridges* is taken unchanged as the first entry of I.12. *The Group of Invertibles, the Cone and the Orders* is taken unchanged as II.1. This introduction is rewritten in place, because its subject is unchanged and its content is the new structure.
+Three articles are not archived, because they survive. *The Two Sectors: The Hermitian Split and the Four Bridges* is taken unchanged as the first entry of I.12. *The Group of Invertibles, the Cone and the Orders* is taken unchanged as II.1. This introduction is rewritten in place, because its subject is unchanged and its content is the new structure.
 
 ## The Limits of the Category
 
-**The category owns no theorem.** Every result it reads is proved in a mathematics article, one click away, and the entry names the section it uses. Where an interpretation needs a result the mathematics does not contain, the interpretation is not written.
+The category owns no theorem. Every result it reads is proved in a mathematics article, one click away, and the entry names the section it uses. Where an interpretation needs a result the mathematics does not contain, the interpretation is not written.
 
-**The category predicts no number.** It identifies a physical object with an algebraic structure and leaves the dynamics, the constants and the comparison with experiment to the other physics categories. An identification that would need a measurement to be true is a claim of those categories, not of this one.
+The category predicts no number. It identifies a physical object with an algebraic structure and leaves the dynamics, the constants and the comparison with experiment to the other physics categories. An identification that would need a measurement to be true is a claim of those categories, not of this one.
 
 **The category is complete.** Every one of the thirty-three derived entries is written and sits in the folder, so no link in the menu is dead for want of an article. The writing did not follow the order of the menu; it followed the order of dependence — the vocabulary of the carrier and the norm first, then the spin block, then the algebra that the spin block cites — and the menu was filled in behind it.
 
-**The archive is not maintained.** A factual correction is made to a derived entry. An archived article that is found to be wrong is retired rather than repaired, unless its readings have not yet been carried, in which case the error is recorded in the entry that carries them.
+The archive is not maintained. A factual correction is made to a derived entry. An archived article that is found to be wrong is retired rather than repaired, unless its readings have not yet been carried, in which case the error is recorded in the entry that carries them.
 
 ## Summary of Notation
 

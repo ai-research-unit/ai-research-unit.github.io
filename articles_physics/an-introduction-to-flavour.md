@@ -9,7 +9,7 @@
 
 The classification of one generation is a closed list. Sixteen cells, one name per cell, one charge per row, and no room left for a question. The question arrives the moment a second copy is written beside the first, because the copy is identical in every column but one: the mass.
 
-**A warning before the reader starts, because the vocabulary is the weak sector's.** This model has a two-valued copy index and no generation label: **its sixteen fields are eight, counted twice, and the copy index is the weak-doublet slot.** The three-column table below is measured data and describes the weak sector below $M_{\mathrm{VR}}$; **what this article establishes is why no symmetry measurement could ever explain the columns, which is a statement about the group.**
+A warning before the reader starts, because the vocabulary is the weak sector's. This model has a two-valued copy index and no generation label: its sixteen fields are eight, counted twice, and the copy index is the weak-doublet slot. The three-column table below is measured data and describes the weak sector below $M_{\mathrm{VR}}$; what this article establishes is why no symmetry measurement could ever explain the columns, which is a statement about the group.
 
 This article is about that second copy and the third. It asks what distinguishes a generation from its neighbours, and it gets exactly three answers. Charge, the triplet index, weak isospin and $B-L$ are the same in all three columns, so they cannot distinguish anything. Mass differs, lifetime differs, and the decay pattern differs. Those three differences are the whole of flavour, and the first task is to show that they are not three independent things.
 
@@ -31,7 +31,7 @@ The distinction between the first two is the whole content of *The One Sharp Pre
 
 ## Why the Index Is Inert
 
-**The theorem first, and it is one line of algebra.** Let the fermions of one sector be the module $S$ of the symmetry group, and let a copy index of dimension $n$ multiply it:
+The theorem first, and it is one line of algebra. Let the fermions of one sector be the module $S$ of the symmetry group, and let a copy index of dimension $n$ multiply it:
 
 $$
 S\;\longrightarrow\;S\otimes\mathbb C^{n},
@@ -39,9 +39,9 @@ S\;\longrightarrow\;S\otimes\mathbb C^{n},
 \tilde Q\cdot(\Xi\otimes f)=(\tilde Q\cdot\Xi)\otimes f .
 $$
 
-**Every operator the model builds from the symmetry group is therefore $O\otimes\mathbb 1_{n}$**, and the operators that commute with the whole algebra are all of $M_{n}(\mathbb C)$. **The index factor is the commutant, and nothing in the algebra selects a direction inside it.**
+Every operator the model builds from the symmetry group is therefore $O\otimes\mathbb 1_{n}$, and the operators that commute with the whole algebra are all of $M_{n}(\mathbb C)$. The index factor is the commutant, and nothing in the algebra selects a direction inside it.
 
-**In this model $S$ is the sixteen and $n=2$.** The copy index is the weak-doublet slot, the algebra is $\mathfrak{su}(4)$, and
+In this model $S$ is the sixteen and $n=2$. The copy index is the weak-doublet slot, the algebra is $\mathfrak{su}(4)$, and
 
 $$
 Q\otimes\mathbb 1_{2}=\begin{pmatrix}q&0\\0&q\end{pmatrix},
@@ -49,19 +49,19 @@ Q\otimes\mathbb 1_{2}=\begin{pmatrix}q&0\\0&q\end{pmatrix},
 \bigl[X\otimes\mathbb 1_{2},\,\mathbb 1_{4}\otimes M\bigr]=0\ \ \text{for every }M .
 $$
 
-**The copy index carries a global $\mathrm{U}(2)$ that the sector cannot see**, which is the statement [the vertex article](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html) proves as a commutation relation.
+The copy index carries a global $\mathrm{U}(2)$ that the sector cannot see, which is the statement [the vertex article](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html) proves as a commutation relation.
 
-**Three consequences follow, and they organise everything else in this article.**
+Three consequences follow, and they organise everything else in this article.
 
-**No symmetry measurement distinguishes the two copies.** A charge measurement returns $q$ twice, and the copies are distinguished only by mass. **That is the structural fact the whole of flavour rests on**, and here it is visible in a $2\times2$ matrix.
+No symmetry measurement distinguishes the two copies. A charge measurement returns $q$ twice, and the copies are distinguished only by mass. That is the structural fact the whole of flavour rests on, and here it is visible in a $2\times2$ matrix.
 
-**No connection changes the index at tree level.** A connection vertex is $\mathbb 1_{n}$ on the index, so a vertex that joins two different sectors is the product of two different rotations, $X^{\dagger}Y$, and only a vertex that changes the sector can leave a misalignment. **In this model there is no such vertex at all**, because no generator carries $\alpha$; the misalignment exists only below $M_{\mathrm{VR}}$, where a charged current joins two doublet slots.
+No connection changes the index at tree level. A connection vertex is $\mathbb 1_{n}$ on the index, so a vertex that joins two different sectors is the product of two different rotations, $X^{\dagger}Y$, and only a vertex that changes the sector can leave a misalignment. In this model there is no such vertex at all, because no generator carries $\alpha$; the misalignment exists only below $M_{\mathrm{VR}}$, where a charged current joins two doublet slots.
 
-**The only free object in the sector is the Yukawa matrix.** Since no generator can distinguish the copies, the difference between them must sit where the algebra does not constrain — [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) is that place, and it holds two numbers.
+The only free object in the sector is the Yukawa matrix. Since no generator can distinguish the copies, the difference between them must sit where the algebra does not constrain — [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) is that place, and it holds two numbers.
 
-**What the lemma does not give, and the honest sentence.** The measured flavour data are a *three*-column table, and **this model has a two-valued index and no generation label**: the three columns describe the weak sector, and every number below is data. **The lemma is quoted because it is the reason no symmetry measurement can ever explain them**, not because it produces them.
+What the lemma does not give, and the honest sentence. The measured flavour data are a *three*-column table, and this model has a two-valued index and no generation label: the three columns describe the weak sector, and every number below is data. The lemma is quoted because it is the reason no symmetry measurement can ever explain them, not because it produces them.
 
-**The symbols to avoid, and why.** Writing $\mathbf{16}\otimes\mathbb C^{3}$ and multiplying a weak-isospin generator into the family space imports the weak sector: **the $\mathbf{16}$ is not a representation of $\mathfrak{su}(4)$, and no weak-isospin generator is one of the fifteen.** **The theorem survives the translation, and the symbols do not.**
+The symbols to avoid, and why. Writing $\mathbf{16}\otimes\mathbb C^{3}$ and multiplying a weak-isospin generator into the family space imports the weak sector: the $\mathbf{16}$ is not a representation of $\mathfrak{su}(4)$, and no weak-isospin generator is one of the fifteen. The theorem survives the translation, and the symbols do not.
 
 ## The Sixteen Rows
 
@@ -94,9 +94,9 @@ The name, mass and lifetime columns do not change between a row and its copies. 
 
 The same columns do not change between a chiral pair. Rows 2 and 10 carry one number twice, because a mass is a property of the Dirac particle and not of a chirality.
 
-So the sixteen rows carry four distinct masses per generation, and twelve distinct masses in the whole table: nine electrically charged fermion masses and three neutrino masses. **That is the entire flavour content of the measured table**, and it is what the three handles below have to explain. **This model supplies none of the twelve numbers**, and the one it does supply, $m_{\ell}=3m_{q}$, is wrong by a factor $27$ in [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html).
+So the sixteen rows carry four distinct masses per generation, and twelve distinct masses in the whole table: nine electrically charged fermion masses and three neutrino masses. That is the entire flavour content of the measured table, and it is what the three handles below have to explain. This model supplies none of the twelve numbers, and the one it does supply, $m_{\ell}=3m_{q}$, is wrong by a factor $27$ in [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html).
 
-**The rows name particles, and the masses are the particles'.** Charge conjugation does not add a row: the antiparticle of a field is a conjugate mode of that same field, with the same mass, the opposite $Q$, the opposite $B-L$ and the conjugate triplet index, and the charges are listed in [The Fermions of One Generation](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html), §*The Antiparticle Quantum Numbers*. So the sixteen rows are the whole of the matter and the antiparticles add no mass, no lifetime and no branching ratio. **Antiparticles are not a fourth handle.** They are the same three handles with the signs of the charges reversed, which is why they are mentioned here once and not tabulated twice.
+The rows name particles, and the masses are the particles'. Charge conjugation does not add a row: the antiparticle of a field is a conjugate mode of that same field, with the same mass, the opposite $Q$, the opposite $B-L$ and the conjugate triplet index, and the charges are listed in [The Fermions of One Generation](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html), §*The Antiparticle Quantum Numbers*. So the sixteen rows are the whole of the matter and the antiparticles add no mass, no lifetime and no branching ratio. **Antiparticles are not a fourth handle.** They are the same three handles with the signs of the charges reversed, which is why they are mentioned here once and not tabulated twice.
 
 The neutrino rows are the ones that are not numbers. A light neutrino mass is bounded and not measured, $m_\beta<8.02\times10^{-37}$ kg from tritium decay (the 2024 KATRIN limit) and $\sum m_{\xi_{\mathrm{neu}}}<2.14\times10^{-37}$ kg from cosmology, so the entries read stable and the oscillation is treated separately in *The One Exception: Oscillation*. The bound applies to the light eigenstates only. The right-handed row is the one that carries no bound at all: in the model's spectrum $\xi_{\mathrm{neu},R}$ is a symmetry singlet, its mass is not constrained by tritium decay, and the seesaw of *Mass: the Column the Model Does Not Compute* places it at a scale that is not written anywhere in this table.
 
@@ -259,7 +259,7 @@ No mixing angle and no phase is derived. Nine of the eighteen real parameters of
 
 Flavour-changing neutral currents of the neutral connections are absent at tree level. That is a prediction rather than a gap, and its test is the LEP table of *The One Sharp Prediction: Sameness*. A leptoquark exchange is not one of them: it carries a triplet index and charge, and the tree-level kaon channel is its business.
 
-One thing the model does not settle, kept separate from the four. The leptoquarks carry one coupling for every generation, so in the symmetry basis their vertex has no generation index. Whether that survives diagonalisation is a question about the Yukawa sector and not about the sector: this model has one Yukawa matrix, so its two sectors are aligned and no generation change exists at all, while a second matrix below $M_{\mathrm{VR}}$ would leave a mixing matrix the corpus does not write. **The model therefore cannot say whether charged-lepton flavour is violated, and it says so in [Lepton Flavour in the Primordial Model](lepton-flavour-in-the-primordial-model.html).** That is the opposite of the mass problem: the model cannot say why the masses differ, and it can say that the bosons do not care that they do.
+One thing the model does not settle, kept separate from the four. The leptoquarks carry one coupling for every generation, so in the symmetry basis their vertex has no generation index. Whether that survives diagonalisation is a question about the Yukawa sector and not about the sector: this model has one Yukawa matrix, so its two sectors are aligned and no generation change exists at all, while a second matrix below $M_{\mathrm{VR}}$ would leave a mixing matrix the corpus does not write. The model therefore cannot say whether charged-lepton flavour is violated, and it says so in [Lepton Flavour in the Primordial Model](lepton-flavour-in-the-primordial-model.html). That is the opposite of the mass problem: the model cannot say why the masses differ, and it can say that the bosons do not care that they do.
 
 ## Checks
 

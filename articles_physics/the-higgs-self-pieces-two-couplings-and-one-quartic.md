@@ -19,13 +19,13 @@ $$
 \boxed{\;g_{hhh}=\frac{3m_h^2}{v},\qquad g_{hhhh}=\frac{3m_h^2}{v^2},\qquad \frac{g_{hhhh}}{g_{hhh}}=\frac1v\;}
 $$
 
-**Why these are the two hardest pieces to test.** The cubic and quartic self-couplings enter no tree-level process that the measurements of the last decades have isolated, and their extraction needs double and triple Higgs production. They are in the list because the potential has degree four and the expansion is exhaustive, and their presence is a prediction of the form of the potential rather than of its parameters.
+Why these are the two hardest pieces to test. The cubic and quartic self-couplings enter no tree-level process that the measurements of the last decades have isolated, and their extraction needs double and triple Higgs production. They are in the list because the potential has degree four and the expansion is exhaustive, and their presence is a prediction of the form of the potential rather than of its parameters.
 
 **The standing.** The expansion is the one of [The Higgs Kinetic and Mass Pieces](the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.html), and the corpus's own couplings $g_{hhh}=3M_H^2/v$ and $g_{hhhh}=3M_H^2/v^2$ are printed in [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html).
 
 ## The Two Pieces
 
-**From one expansion, two rows.**
+From one expansion, two rows.
 
 $$
 V(v+h)=-\frac{\varpi_{\mathrm{cpl}}v^4}{4}+\frac{m_h^2}{2}h^2+\varpi_{\mathrm{cpl}}vh^3+\frac{\varpi_{\mathrm{cpl}}}{4}h^4 ,
@@ -51,7 +51,7 @@ so a measurement of one is a measurement of the other given $v$. This is the sel
 
 ## The Factorials
 
-**Lagrangian coefficients become vertex couplings through $n!$.**
+Lagrangian coefficients become vertex couplings through $n!$.
 
 $$
 g_{hhh}=3!\cdot\frac{m_h^2}{2v}=\frac{3m_h^2}{v},
@@ -59,17 +59,17 @@ g_{hhh}=3!\cdot\frac{m_h^2}{2v}=\frac{3m_h^2}{v},
 g_{hhhh}=4!\cdot\frac{m_h^2}{8v^2}=\frac{3m_h^2}{v^2}.
 $$
 
-**Why $3!=6$ and $4!=24$ and not something else.** The vertex for $n$ identical fields is $-i$ times the coefficient times $n!$, because the term is symmetric and the functional derivative can act on any of the $n$ legs. A reader who compares the two Lagrangian coefficients with the two vertex couplings and finds $1/2v$ against $3/v$ is comparing objects of two different kinds.
+Why $3!=6$ and $4!=24$ and not something else. The vertex for $n$ identical fields is $-i$ times the coefficient times $n!$, because the term is symmetric and the functional derivative can act on any of the $n$ legs. A reader who compares the two Lagrangian coefficients with the two vertex couplings and finds $1/2v$ against $3/v$ is comparing objects of two different kinds.
 
-**The corpus's convention is the vertex one.** The table of [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) prints $g_{hhh}=3M_H^2/v$, which is the vertex coupling; the Lagrangian coefficients above are the ones to use in a calculation that begins from $\mathcal{L}$.
+The corpus's convention is the vertex one. The table of [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) prints $g_{hhh}=3M_H^2/v$, which is the vertex coupling; the Lagrangian coefficients above are the ones to use in a calculation that begins from $\mathcal{L}$.
 
 ## Why There Is No $h^5$
 
-**The potential has degree four.** A term $(H^\dagger H)^{5/2}$ is not polynomial and not renormalisable, and no invariant of dimension four produces an $h^5$ upon expansion. The expansion of a degree-four potential stops at degree four, so the list stops there.
+The potential has degree four. A term $(H^\dagger H)^{5/2}$ is not polynomial and not renormalisable, and no invariant of dimension four produces an $h^5$ upon expansion. The expansion of a degree-four potential stops at degree four, so the list stops there.
 
 **The dimension count agrees.** $h^5$ has dimension five and needs a coefficient with dimension minus one. A theory with such a term is an effective theory with a scale in it, and the minimal model has no such scale in its Lagrangian; the only scale is $v$, which appears in the coefficients of dimension-four terms.
 
-**What the list would look like with it.** One more row, one more parameter, and a loss of renormalisability. The exclusion is the same kind as the exclusion of the neutrino mass in [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html), and the reason is the same: no dimension-four ancestor.
+What the list would look like with it. One more row, one more parameter, and a loss of renormalisability. The exclusion is the same kind as the exclusion of the neutrino mass in [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html), and the reason is the same: no dimension-four ancestor.
 
 ## Checks
 

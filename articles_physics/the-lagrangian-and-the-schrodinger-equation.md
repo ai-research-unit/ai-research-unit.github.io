@@ -21,17 +21,17 @@ The answer is short. One action has the equation as its Euler–Lagrange equatio
 
 Two boundaries are stated first, because both are ways of overclaiming.
 
-**This is the element-form variational principle.** The field is one element $\tilde\Xi$ of $\mathbb{B}$ and the variation is over that element. The *polar* variational principle, in which the eight parameters of the word are the variables, is the companion article *The Lagrangian and the Schrödinger Equation in Polar Variables*. It is genuinely different, because the word is nonlinear in the element, and the companion's action is not this action written in other letters.
+This is the element-form variational principle. The field is one element $\tilde\Xi$ of $\mathbb{B}$ and the variation is over that element. The *polar* variational principle, in which the eight parameters of the word are the variables, is the companion article *The Lagrangian and the Schrödinger Equation in Polar Variables*. It is genuinely different, because the word is nonlinear in the element, and the companion's action is not this action written in other letters.
 
-**Nothing here is new in the physics.** The action is the standard first-order action of a complex field, rewritten in the algebra. It predicts nothing the parent does not predict and solves nothing the parent does not solve. What it supplies is a compact statement of the equation, one derivation of the two currents, and a variational reading of the parent's two writings. The honest ledger is the subject of the sixth section.
+Nothing here is new in the physics. The action is the standard first-order action of a complex field, rewritten in the algebra. It predicts nothing the parent does not predict and solves nothing the parent does not solve. What it supplies is a compact statement of the equation, one derivation of the two currents, and a variational reading of the parent's two writings. The honest ledger is the subject of the sixth section.
 
-**The two settings are distinguished from the first line.** The parent has a constant-element setting, $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ fixed numbers, and an operator setting, $\tilde H_\Psi=\hat H\,e_t$ with $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The action below is written in both, but every result about a solution is a result of the constant setting, and no result is transferred from one setting to the other.
+The two settings are distinguished from the first line. The parent has a constant-element setting, $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ fixed numbers, and an operator setting, $\tilde H_\Psi=\hat H\,e_t$ with $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The action below is written in both, but every result about a solution is a result of the constant setting, and no result is transferred from one setting to the other.
 
 The formalism is that of *The Lagrangian and Hamiltonian Mechanics*, and the action principle is that of *The Non-Quantum Limit of the Action Principle and the Lagrangian*; this article applies the principle to the Schrödinger equation in its element form.
 
 ## Conventions
 
-**The conventions are restated here so that every sign below is checkable from this page alone.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace, the observables, and $\mathbb{B}_{\Phi}$ the anti-Hermitian one, the generators. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The variable is $r'_t=c\,t'$ throughout; where a formula is more familiar in $t'$, the substitution $\mathrm{d}r'_t=c\,\mathrm{d}t'$ and $i \frac{h}{2\pi}\,c\,\partial/\partial r'_t=i \frac{h}{2\pi}\,\partial/\partial t'$ is exact and is not repeated.
+The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace, the observables, and $\mathbb{B}_{\Phi}$ the anti-Hermitian one, the generators. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The variable is $r'_t=c\,t'$ throughout; where a formula is more familiar in $t'$, the substitution $\mathrm{d}r'_t=c\,\mathrm{d}t'$ and $i \frac{h}{2\pi}\,c\,\partial/\partial r'_t=i \frac{h}{2\pi}\,\partial/\partial t'$ is exact and is not repeated.
 
 ## The Action in Element Form
 
@@ -43,7 +43,7 @@ $$
 
 The choice of variable is the parent's, and the constant multiplying the derivative is $i \frac{h}{2\pi}\,c$. Four properties must be checked, and each is a line.
 
-**The kinetic term is Hermitian.**
+The kinetic term is Hermitian.
 
 Write the kinetic density as
 
@@ -60,7 +60,7 @@ $$
 
 so $T$ is Hermitian. The scalar part of a Hermitian element is real, because $\mathrm{Sc}(X)^{*}=\mathrm{Sc}(X^{*})=\mathrm{Sc}(X)$ when $X^{*}=X$. Hence $\mathrm{Sc}(T)$ is real.
 
-**The potential term is Hermitian.**
+The potential term is Hermitian.
 
 For $\tilde H_\Psi^{*}=\tilde H_\Psi$,
 
@@ -74,7 +74,7 @@ so the potential density is Hermitian and its scalar part is real. The hypothesi
 
 Both densities are Hermitian and the scalar part of a Hermitian element is real, so the integrand is a sum of two real numbers. The action is real.
 
-**The pairing is the Hermitian form.**
+The pairing is the Hermitian form.
 
 The bilinear in the action is the Hermitian form
 
@@ -118,9 +118,9 @@ $$
 i \frac{h}{2\pi}\,c\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi.
 $$
 
-**Why this is eight real equations and not four.** $\tilde\Xi$ has four complex coefficients, that is, eight real components, and $\mathbb{B}$ is a complex vector space of dimension four. The bracket $E=i \frac{h}{2\pi}\,c\,\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi$ is one element of $\mathbb{B}$, whose vanishing is four complex conditions, which are eight real conditions. The counting is the parent's and no new condition is added.
+Why this is eight real equations and not four. $\tilde\Xi$ has four complex coefficients, that is, eight real components, and $\mathbb{B}$ is a complex vector space of dimension four. The bracket $E=i \frac{h}{2\pi}\,c\,\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi$ is one element of $\mathbb{B}$, whose vanishing is four complex conditions, which are eight real conditions. The counting is the parent's and no new condition is added.
 
-**Why the variation of $\tilde\Xi$ is not needed.** Varying $\tilde\Xi$ and holding $\tilde\Xi^{*}$ fixed gives the conjugate statement, $\delta S=\int\mathrm{d}r'_t\,\mathrm{Sc}[(-i \frac{h}{2\pi}\,c\,\partial\tilde\Xi^{*}-\tilde\Xi^{*}\tilde H_\Psi)\delta\tilde\Xi]$, whose vanishing is the conjugate of the equation. Since the action is real, the two variations are conjugates and one of them carries the content. For a real trajectory variation, with $\delta\tilde\Xi^{*}=(\delta\tilde\Xi)^{*}$, the two halves combine into
+Why the variation of $\tilde\Xi$ is not needed. Varying $\tilde\Xi$ and holding $\tilde\Xi^{*}$ fixed gives the conjugate statement, $\delta S=\int\mathrm{d}r'_t\,\mathrm{Sc}[(-i \frac{h}{2\pi}\,c\,\partial\tilde\Xi^{*}-\tilde\Xi^{*}\tilde H_\Psi)\delta\tilde\Xi]$, whose vanishing is the conjugate of the equation. Since the action is real, the two variations are conjugates and one of them carries the content. For a real trajectory variation, with $\delta\tilde\Xi^{*}=(\delta\tilde\Xi)^{*}$, the two halves combine into
 
 $$
 \delta S=2\,\mathrm{Re}\int \mathrm{d}r'_t\;\mathrm{Sc}\bigl[\delta\tilde\Xi^{*}E\bigr],
@@ -128,7 +128,7 @@ $$
 
 a form the companion article uses, because there the parameters are real and the variation cannot be complexified.
 
-**Why the kinetic term is antisymmetrized.** The symmetric combination $\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)$ is complex. Its real part is a total derivative, $\mathrm{Re}\,\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)=\tfrac14\partial\rho$ with $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2\,\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})$, and its imaginary part is the whole of the kinetic Lagrangian. The antisymmetrization keeps the imaginary part and discards the total derivative, which is the same device as in the standard action $\int\bigl[(i\frac{h}{2\pi 2})(Ξ_{\mathrm{wfn}}^{*}\dotΞ_{\mathrm{wfn}}-\dotΞ_{\mathrm{wfn}}^{*}Ξ_{\mathrm{wfn}})-Ξ_{\mathrm{wfn}}^{*}\hat HΞ_{\mathrm{wfn}}\bigr]$. The companion uses the same identity once, in its kinetic term, and the identity is not repeated there.
+Why the kinetic term is antisymmetrized. The symmetric combination $\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)$ is complex. Its real part is a total derivative, $\mathrm{Re}\,\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)=\tfrac14\partial\rho$ with $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2\,\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})$, and its imaginary part is the whole of the kinetic Lagrangian. The antisymmetrization keeps the imaginary part and discards the total derivative, which is the same device as in the standard action $\int\bigl[(i\frac{h}{2\pi 2})(Ξ_{\mathrm{wfn}}^{*}\dotΞ_{\mathrm{wfn}}-\dotΞ_{\mathrm{wfn}}^{*}Ξ_{\mathrm{wfn}})-Ξ_{\mathrm{wfn}}^{*}\hat HΞ_{\mathrm{wfn}}\bigr]$. The companion uses the same identity once, in its kinetic term, and the identity is not repeated there.
 
 ### The Two Settings
 
@@ -144,7 +144,7 @@ The parent's two settings are different equations, and the variational principle
 
 The parent's two writings are not two actions. There is one real functional, and the two writings are two readings of it.
 
-**Reality forces the $i$ onto the derivative.** The kinetic density without the $i$ is
+Reality forces the $i$ onto the derivative. The kinetic density without the $i$ is
 
 $$
 \frac{h\,c}{4\pi}\bigl(\tilde\Xi^{*}\partial\tilde\Xi-(\partial\tilde\Xi^{*})\tilde\Xi\bigr),
@@ -152,7 +152,7 @@ $$
 
 and its conjugate is its negative, so it is anti-Hermitian and its scalar part is purely imaginary. A real action therefore needs the factor $i$ on the derivative, which is what the action carries. With the $i$ fixed there, the coupling must be Hermitian, that is, it must be $-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi$ with $\tilde H_\Psi^{*}=\tilde H_\Psi$. The variational principle therefore selects the observable writing as the one whose coupling is Hermitian, and it explains why: a real functional cannot carry an anti-Hermitian coupling.
 
-**The generator writing is the same functional.** Since $i$ is central and $i^{2}=-e_t$, the identity
+The generator writing is the same functional. Since $i$ is central and $i^{2}=-e_t$, the identity
 
 $$
 -\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi=-i\,\tilde\Xi^{*}(-i\tilde H_\Psi)\tilde\Xi,
@@ -180,23 +180,23 @@ $$
 
 and $i\vec e_y$ is Hermitian, so the generator $-\frac{2\pi \tilde Z\tilde H_\Psi}{h\,c}$ is Hermitian and not anti-Hermitian; the minus sign flips nothing, because $-1$ is real and conjugation is antilinear. The corresponding flow is not norm-preserving, and the parent's explicit computation gives the failure at $r'_t=\pi \frac{h}{2\pi}\,c/2$, where the accumulated factor is $\exp(-i\pi\vec e_y)=\cosh\pi\,e_t-i\sinh\pi\,\vec e_y$, which is not $e_t$. Here the root is anti-Hermitian and the action is still real; what fails is the flow.
 
-**Unitarity is the anti-Hermiticity read back.** The flow of the equation is $\tilde Q(r'_t)=\exp\bigl(-\frac{2\pi i\tilde H_\Psi r'_t}{h\,c}\bigr)=\exp(-i\theta_{\mathrm{evo}})(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi)$, and its $*$-unitarity is exactly the anti-Hermiticity of $-\frac{2\pi i\tilde H_\Psi}{h\,c}$. That anti-Hermiticity is the centrality computation above, so the conservation of the norm is the variational principle's reality statement seen from the flow side. The two are one fact about $i$.
+Unitarity is the anti-Hermiticity read back. The flow of the equation is $\tilde Q(r'_t)=\exp\bigl(-\frac{2\pi i\tilde H_\Psi r'_t}{h\,c}\bigr)=\exp(-i\theta_{\mathrm{evo}})(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi)$, and its $*$-unitarity is exactly the anti-Hermiticity of $-\frac{2\pi i\tilde H_\Psi}{h\,c}$. That anti-Hermiticity is the centrality computation above, so the conservation of the norm is the variational principle's reality statement seen from the flow side. The two are one fact about $i$.
 
 The angle is $\theta_{\mathrm{evo}}=\frac{2\pi h_t\,r'_t}{h\,c}$, the scalar part of the generator times the interval over $\frac{h}{2\pi}$; the vector part of the generator contributes the separate rotor angle $\theta=|\vec h_\Psi|\frac{2\pi \,r'_t}{h\,c}$. The generator is anti-Hermitian, not Hermitian, and the anti-Hermiticity is the whole content: a purely imaginary scalar part makes the phase a real angle, and a real vector part makes the rotor a unit rotor.
 
 ## The Constraints the Action Imposes: Unitarity Is a Condition on the Coefficients
 
-**The density carries one time derivative, so the momentum is the field's own adjoint.** The kinetic term is $\tfrac{i h c}{4\pi}\bigl(\tilde\Xi^{*}\partial_{r'_t}\tilde\Xi-(\partial_{r'_t}\tilde\Xi^{*})\tilde\Xi\bigr)$, and differentiating with respect to the rate gives $\pi=i \frac{h}{2\pi} c\,\tilde\Xi^{\natural}$. The map cannot be inverted for a rate, so the action imposes a primary constraint, and the bracket between the constraint and its partner does not vanish.
+The density carries one time derivative, so the momentum is the field's own adjoint. The kinetic term is $\tfrac{i h c}{4\pi}\bigl(\tilde\Xi^{*}\partial_{r'_t}\tilde\Xi-(\partial_{r'_t}\tilde\Xi^{*})\tilde\Xi\bigr)$, and differentiating with respect to the rate gives $\pi=i \frac{h}{2\pi} c\,\tilde\Xi^{\natural}$. The map cannot be inverted for a rate, so the action imposes a primary constraint, and the bracket between the constraint and its partner does not vanish.
 
-**What the action imposes is a condition on the display and not on the data.** Reality forces the $i$ onto the derivative, and the generator's anti-Hermiticity follows from that placement rather than from a restriction on the states. A reader who takes unitarity as a condition on admissible configurations has the implication backwards: **the coefficients are constrained and the solution space is not**.
+What the action imposes is a condition on the display and not on the data. Reality forces the $i$ onto the derivative, and the generator's anti-Hermiticity follows from that placement rather than from a restriction on the states. A reader who takes unitarity as a condition on admissible configurations has the implication backwards: the coefficients are constrained and the solution space is not.
 
-**The counterexample is the test of that reading.** Replacing $i$ by a non-central root of $-e_t$ produces a flow that is not unitary on the same states, which shows the constraint falls on the coefficient. That is why the structural consequence can call reality the weakest of its four requirements: it constrains the writing of the density and leaves the Hamiltonian's spectrum alone.
+The counterexample is the test of that reading. Replacing $i$ by a non-central root of $-e_t$ produces a flow that is not unitary on the same states, which shows the constraint falls on the coefficient. That is why the structural consequence can call reality the weakest of its four requirements: it constrains the writing of the density and leaves the Hamiltonian's spectrum alone.
 
-**What the section does not claim.** It does not build the Dirac bracket, and it does not claim the first-order pair is the whole of the canonical structure. The claim is narrower: one primary constraint per part, second class, arising from the first order and from no local symmetry.
+What the section does not claim. It does not build the Dirac bracket, and it does not claim the first-order pair is the whole of the canonical structure. The claim is narrower: one primary constraint per part, second class, arising from the first order and from no local symmetry.
 
 ## The Structural Consequence: Reality Is the Weakest of Four
 
-**The four requirements form a ladder, and only the strongest gives the theory.** The section above proves the four statements separately; this one states what their order is, because the order is the article's result.
+The four requirements form a ladder, and only the strongest gives the theory. The section above proves the four statements separately; this one states what their order is, because the order is the article's result.
 
 | Requirement | What it needs of the root $\tilde Z$ of $-e_t$ | What fails without it |
 |---|---|---|
@@ -207,7 +207,7 @@ The angle is $\theta_{\mathrm{evo}}=\frac{2\pi h_t\,r'_t}{h\,c}$, the scalar par
 
 **The hand check.** Take $\tilde Z=\vec e_z$ and $\tilde H_\Psi=i\vec e_x$. Then $\vec e_z(i\vec e_x)=i\vec e_y$, which is Hermitian, so the generator $-\frac{2\pi \vec e_z\tilde H_\Psi}{h\,c}$ is Hermitian and the flow it generates is not norm-preserving. The root is anti-Hermitian, so the action is real; the flow still fails, and it fails at $r'_t=\pi \frac{h}{2\pi} c/2$, where the accumulated factor is $\cosh\pi\,e_t-i\sinh\pi\,\vec e_y$. One counterexample separates the first row of the table from the other three.
 
-**What the ladder says about the action.** The factor $i$ sits on the derivative because reality alone already demands an anti-Hermitian root, and the factor is central because the other three requirements demand it. A non-central anti-Hermitian root would buy a real action and nothing else. That is why the action is written with $i$ and not with a general root, and the reason is a property of the algebra rather than a convention.
+What the ladder says about the action. The factor $i$ sits on the derivative because reality alone already demands an anti-Hermitian root, and the factor is central because the other three requirements demand it. A non-central anti-Hermitian root would buy a real action and nothing else. That is why the action is written with $i$ and not with a general root, and the reason is a property of the algebra rather than a convention.
 
 ## The Noether Currents
 
@@ -280,11 +280,11 @@ There is no spin current. The Schrödinger equation has no spin; the field carri
 
 **The distinction that matters.** The variational principle is integral in form and local in content. It is a functional on the whole trajectory, and its Euler–Lagrange equation is a local differential equation. It is therefore not opposed to the local equation; it is equivalent to it, and it is richer in what it delivers, because a symmetry of the functional delivers a current that the equation alone does not name.
 
-**One claim of the parent is sharpened.** The parent says the second writing is available because $i$ is central. The action says why that availability is not a convenience: a real functional needs the $i$ on the derivative and a Hermitian coupling, so the observable writing is the one the action is written in, and the generator writing is the same functional read with the switch. The centrality of $i$ is what makes the two readings coincide, and no non-central root does.
+One claim of the parent is sharpened. The parent says the second writing is available because $i$ is central. The action says why that availability is not a convenience: a real functional needs the $i$ on the derivative and a Hermitian coupling, so the observable writing is the one the action is written in, and the generator writing is the same functional read with the switch. The centrality of $i$ is what makes the two readings coincide, and no non-central root does.
 
 ## Open Questions
 
-**A potential with a vector part.** The action's reality needs only $\tilde H_\Psi^{*}=\tilde H_\Psi$, and the polar parent records that a Hamiltonian with $\vec h_\Psi\ne0$ carries a central field off the centre at once. The variational principle inherits the question in its own terms: whether the carrier's closure under the flow, and the reality of the action, survive a potential whose vector part is not aligned with a fixed axis. Nothing here settles it.
+A potential with a vector part. The action's reality needs only $\tilde H_\Psi^{*}=\tilde H_\Psi$, and the polar parent records that a Hamiltonian with $\vec h_\Psi\ne0$ carries a central field off the centre at once. The variational principle inherits the question in its own terms: whether the carrier's closure under the flow, and the reality of the action, survive a potential whose vector part is not aligned with a fixed axis. Nothing here settles it.
 
 ## Summary
 
@@ -340,4 +340,4 @@ The article adds a compact statement, one derivation of the two currents, and a 
 - P. A. M. Dirac, *The Principles of Quantum Mechanics* (Oxford, 1930), for the standard action and the standard variation.
 - J. J. Sakurai and Jim Napolitano, *Modern Quantum Mechanics* (Pearson, 2017), for the first-order Schrödinger action and its antisymmetrisation.
 - E. Noether, "Invariante Variationsprobleme," *Nachrichten der Gesellschaft der Wissenschaften zu Göttingen* (1918) 235–257, for the construction that produces the two currents.
-- Takehiko Takabayasi, "Relativistic hydrodynamics of the Dirac matter," *Progress of Theoretical Physics Supplement* **4** (1957) 1–80, §8, for the tensor formulation of the polar variational principle, which the companion article contrasts with the biquaternionic one.
+- Takehiko Takabayasi, "Relativistic hydrodynamics of the Dirac matter," *Progress of Theoretical Physics Supplement* 4 (1957) 1–80, §8, for the tensor formulation of the polar variational principle, which the companion article contrasts with the biquaternionic one.

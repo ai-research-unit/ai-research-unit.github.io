@@ -9,9 +9,9 @@ A **shock wave** is a discontinuity in a field or a medium that propagates throu
 
 The question naturally arises whether electromagnetic waves can form shocks. This article answers the question carefully, distinguishing three regimes:
 
-1. **Linear Maxwell in vacuum.** The equations are linear and the medium is non-dispersive. There are no shock electromagnetic waves in this regime. Smooth initial data produces smooth solutions for all time.
-2. **Nonlinear electromagnetic media.** In a medium whose permittivity or permeability depends on the field intensity, the equations become nonlinear, and shock formation is possible. This is established physics and is observed in certain optical and plasma systems.
-3. **Plasma electrodynamics.** In a plasma, the coupling of the electromagnetic field to the charged matter can produce nonlinear behavior. Shock-like electromagnetic structures are observed in astrophysical and laboratory plasmas.
+1. Linear Maxwell in vacuum. The equations are linear and the medium is non-dispersive. There are no shock electromagnetic waves in this regime. Smooth initial data produces smooth solutions for all time.
+2. Nonlinear electromagnetic media. In a medium whose permittivity or permeability depends on the field intensity, the equations become nonlinear, and shock formation is possible. This is established physics and is observed in certain optical and plasma systems.
+3. Plasma electrodynamics. In a plasma, the coupling of the electromagnetic field to the charged matter can produce nonlinear behavior. Shock-like electromagnetic structures are observed in astrophysical and laboratory plasmas.
 
 This article treats the three regimes. The first is the one relevant to the linear biquaternion Maxwell equations of the companion article; the other two require nonlinear or material extensions of those equations. The article is honest about which results are established and which are the subject of ongoing research.
 
@@ -41,9 +41,9 @@ $$
 
 This is a **linear, constant-coefficient, hyperbolic** equation. Two structural features follow.
 
-**Feature 1: The equation is linear.** If $\tilde{F}_1$ and $\tilde{F}_2$ are solutions, then any linear combination $\alpha\tilde{F}_1 + \beta\tilde{F}_2$ is also a solution. There is no mechanism for the solution to steepen or to form a discontinuity spontaneously.
+Feature 1: The equation is linear. If $\tilde{F}_1$ and $\tilde{F}_2$ are solutions, then any linear combination $\alpha\tilde{F}_1 + \beta\tilde{F}_2$ is also a solution. There is no mechanism for the solution to steepen or to form a discontinuity spontaneously.
 
-**Feature 2: The characteristics are the light cone.** The characteristic equation of the wave operator $\Box_\Phi$ is
+Feature 2: The characteristics are the light cone. The characteristic equation of the wave operator $\Box_\Phi$ is
 
 $$
 \left(\frac{\digamma_{\mathrm{wav},4}}{c_0}\right)^2 - \|\digamma_{\mathrm{wav}}\|^2 = 0,
@@ -53,7 +53,7 @@ i.e., $\digamma_{\mathrm{wav},4} = \pm c_0\|\digamma_{\mathrm{wav}}\|$. The char
 
 ### The Propagation of Smoothness
 
-In a linear hyperbolic equation, discontinuities in the initial data propagate along the characteristics without changing their structure. But **smooth initial data remains smooth for all time**. If the initial field $\tilde{F}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z, 0)$ is $C^\infty$, then so is $\tilde{F}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z, r'_t)$ for every $r'_t > 0$.
+In a linear hyperbolic equation, discontinuities in the initial data propagate along the characteristics without changing their structure. But smooth initial data remains smooth for all time. If the initial field $\tilde{F}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z, 0)$ is $C^\infty$, then so is $\tilde{F}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z, r'_t)$ for every $r'_t > 0$.
 
 The reason is that the solution operator is a Fourier multiplier: in the frequency domain, the solution is obtained by multiplying the initial data by a bounded function. The multiplier does not create new singularities; it only propagates the existing ones.
 
@@ -97,7 +97,7 @@ $$
 \boxed{\;\tilde U_{\mathrm n}\,[\tilde{F}]_S = 0\;}.
 $$
 
-**Consequence for a homogeneous medium.** In a homogeneous medium, the normal $\tilde U_{\mathrm n}$ is invertible for any **non-characteristic** surface. For such surfaces, the jump condition $\tilde U_{\mathrm n}[\tilde{F}]_S = 0$ forces the jump to vanish:
+Consequence for a homogeneous medium. In a homogeneous medium, the normal $\tilde U_{\mathrm n}$ is invertible for any **non-characteristic** surface. For such surfaces, the jump condition $\tilde U_{\mathrm n}[\tilde{F}]_S = 0$ forces the jump to vanish:
 
 $$
 [\tilde{F}]_S = 0 \qquad \text{(non-characteristic surface, homogeneous medium)}.
@@ -105,7 +105,7 @@ $$
 
 So a discontinuity cannot propagate on a non-characteristic surface; the field must be continuous across it.
 
-**Consequence for a characteristic surface.** If the surface is **characteristic** (the light cone, $\tilde U_{\mathrm n}\tilde U_{\mathrm n}^{\natural} = 0$), then $\tilde U_{\mathrm n}$ is $N$-degenerate, a zero divisor, and the jump condition has nontrivial solutions. This is the case of a propagating wave front, treated in the next subsection.
+Consequence for a characteristic surface. If the surface is **characteristic** (the light cone, $\tilde U_{\mathrm n}\tilde U_{\mathrm n}^{\natural} = 0$), then $\tilde U_{\mathrm n}$ is $N$-degenerate, a zero divisor, and the jump condition has nontrivial solutions. This is the case of a propagating wave front, treated in the next subsection.
 
 **Remark on material interfaces.** At a **material interface** (a surface across which the electromagnetic properties $\epsilon$ and $\mu$ jump), the field $\tilde{F}$ can jump even for a non-characteristic surface, because the constitutive relation $\tilde{F} = i\vec E - c\vec B$ itself involves quantities that jump. The boundary conditions at such an interface are the standard ones — $[\vec D]\cdot n = 0$ and $[\vec B]\cdot n = 0$, with the tangential components of $\vec E$ and $\vec H$ continuous — but these follow from the integral form of Maxwell's equations across the interface, not from the jump condition $\tilde U_{\mathrm n}[\tilde{F}]_S = 0$ in a homogeneous medium.
 
@@ -164,9 +164,9 @@ $$
 
 The two are not independent: each follows from the other together with transversality. Three corollaries make the geometry explicit.
 
-- **No surface charge.** Taking the inner product with $\vec u$ gives $([\tilde F]_{F_t},\vec u) = 0$, hence $([\vec E]_{F_t},\vec u) = 0$ and $([\vec H]_{F_t},\vec u) = 0$: the normal components are continuous across the front, and no surface charge sits on it.
-- **Transversality.** If the field ahead of the front vanishes, then $\vec E$, $\vec H$ and $\vec u$ are pairwise orthogonal: both jumps lie in the tangent plane of the front, and the Poynting vector is parallel to the wave vector. This is the sense in which the strong shocks of the field equation are transverse.
-- **Electric and magnetic jumps vanish together.** $[\vec E]_{F_t} = 0$ if and only if $[\vec H]_{F_t} = 0$; an electric discontinuity cannot occur without a magnetic one.
+- No surface charge. Taking the inner product with $\vec u$ gives $([\tilde F]_{F_t},\vec u) = 0$, hence $([\vec E]_{F_t},\vec u) = 0$ and $([\vec H]_{F_t},\vec u) = 0$: the normal components are continuous across the front, and no surface charge sits on it.
+- Transversality. If the field ahead of the front vanishes, then $\vec E$, $\vec H$ and $\vec u$ are pairwise orthogonal: both jumps lie in the tangent plane of the front, and the Poynting vector is parallel to the wave vector. This is the sense in which the strong shocks of the field equation are transverse.
+- Electric and magnetic jumps vanish together. $[\vec E]_{F_t} = 0$ if and only if $[\vec H]_{F_t} = 0$; an electric discontinuity cannot occur without a magnetic one.
 
 The energy carried across the front satisfies the jump relation
 
@@ -196,12 +196,12 @@ $$
 
 The second relation fixes the tangential jumps, and its inner product with $\vec m$ recovers the first, so the pair is consistent (checked numerically). The geometric conclusion is immediate:
 
-- **The shocks are generally not transverse.** Taking the inner product of the second relation with $\vec m$ gives $(\vec m, [\vec J]_{F_\tau}) = [\rho]_{F_\tau}$: the longitudinal part of the current jump equals the charge jump. A nonzero charge jump therefore puts a longitudinal component into $[\vec J]_{F_\tau}$.
-- **They are transverse exactly when the charge is continuous.** If $[\rho]_{F_\tau} = 0$, the pair reduces to $(\vec m,[\vec J]_{F_\tau}) = 0$ together with $[\vec J]_{F_\tau} = -i\,\vec m\times[\vec J]_{F_\tau}$, which is the transverse wave-front condition of the field.
+- The shocks are generally not transverse. Taking the inner product of the second relation with $\vec m$ gives $(\vec m, [\vec J]_{F_\tau}) = [\rho]_{F_\tau}$: the longitudinal part of the current jump equals the charge jump. A nonzero charge jump therefore puts a longitudinal component into $[\vec J]_{F_\tau}$.
+- They are transverse exactly when the charge is continuous. If $[\rho]_{F_\tau} = 0$, the pair reduces to $(\vec m,[\vec J]_{F_\tau}) = 0$ together with $[\vec J]_{F_\tau} = -i\,\vec m\times[\vec J]_{F_\tau}$, which is the transverse wave-front condition of the field.
 
 The contrast with the field is the point, and the source states it explicitly: strong field shocks are transverse, while the shocks of the charge–current field are not, unless the charge jump vanishes. The jump conditions and the roots are recorded here as the external programme's, in the same sense as the rest of *The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis*; the free system and the two relations above were recomputed, and the derivation from the distributional system is the source's.
 
-The field's own fronts acquire a longitudinal term once the programme restores its scalar field. Taking the field as the scalar $\alpha$ plus the vector part, the jump conditions gain a term fixed by the scalar jump, and the wave fronts are transverse **exactly when the scalar field is continuous**: $[\alpha]_{F_\tau} = 0$ recovers the transverse conditions above, while a non-zero $[\alpha]_{F_\tau}$ puts a longitudinal component into the field jump, the normal components of $[\vec E]$ and $[\vec H]$ being the jumps of the two real parts of $\alpha$. The conditions, and their interpretation as the programme's attraction–resistance field, are recorded in *The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis*; the classical case is the one above, with $\alpha$ absent.
+The field's own fronts acquire a longitudinal term once the programme restores its scalar field. Taking the field as the scalar $\alpha$ plus the vector part, the jump conditions gain a term fixed by the scalar jump, and the wave fronts are transverse exactly when the scalar field is continuous: $[\alpha]_{F_\tau} = 0$ recovers the transverse conditions above, while a non-zero $[\alpha]_{F_\tau}$ puts a longitudinal component into the field jump, the normal components of $[\vec E]$ and $[\vec H]$ being the jumps of the two real parts of $\alpha$. The conditions, and their interpretation as the programme's attraction–resistance field, are recorded in *The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis*; the classical case is the one above, with $\alpha$ absent.
 
 ## Shock Formation in Nonlinear Media
 
@@ -253,9 +253,9 @@ By the method of characteristics, the wave profile steepens and forms a **causti
 
 Shock electromagnetic waves in nonlinear media have been observed:
 
-- **Optical shocks** in Kerr media (Wan, Jia, Fleischer, *Nature Physics* 2007).
-- **Self-steepening** of ultrashort laser pulses (Ranka et al., *Optics Letters* 1988).
-- **Shock waves in semiconductor plasmas** (various authors).
+- Optical shocks in Kerr media (Wan, Jia, Fleischer, *Nature Physics* 2007).
+- Self-steepening of ultrashort laser pulses (Ranka et al., *Optics Letters* 1988).
+- Shock waves in semiconductor plasmas (various authors).
 
 These are established physical phenomena, and they are described by nonlinear extensions of Maxwell's equations. The biquaternion framework of the companion article does not describe them directly; it describes the linear limit of the same equations.
 
@@ -273,9 +273,9 @@ The key nonlinearity is the coupling of the field to the plasma current. The cur
 
 Shock electromagnetic waves in plasma take several forms:
 
-- **Collisionless shocks.** These occur in the solar wind and in astrophysical plasmas. The shock is maintained by plasma instabilities rather than by particle collisions.
-- **Relativistic shocks.** These occur in gamma-ray bursts and active galactic nuclei, where the shock speed is close to $c_0$.
-- **Electrostatic shocks.** These are localized electric field structures that propagate through a plasma, observed by satellites in the Earth's magnetosphere.
+- Collisionless shocks. These occur in the solar wind and in astrophysical plasmas. The shock is maintained by plasma instabilities rather than by particle collisions.
+- Relativistic shocks. These occur in gamma-ray bursts and active galactic nuclei, where the shock speed is close to $c_0$.
+- Electrostatic shocks. These are localized electric field structures that propagate through a plasma, observed by satellites in the Earth's magnetosphere.
 
 Each of these is an established phenomenon, with a substantial literature. The biquaternion framework can be used to describe the **electromagnetic** aspects of these shocks, but the **plasma dynamics** must be added separately.
 
@@ -367,27 +367,27 @@ In a shock wave, the kinetic energy of the incoming flow is partly converted int
 
 The dissipative mechanism depends on the medium:
 
-- In a **Kerr medium**, two-photon absorption and other nonlinear processes dissipate energy.
-- In a **plasma**, the dissipation is due to wave–particle interactions and to plasma instabilities.
-- In a **nonlinear dielectric**, the dissipation may be due to the finite response time of the medium.
+- In a Kerr medium, two-photon absorption and other nonlinear processes dissipate energy.
+- In a plasma, the dissipation is due to wave–particle interactions and to plasma instabilities.
+- In a nonlinear dielectric, the dissipation may be due to the finite response time of the medium.
 
 In each case, the dissipation is described by an effective absorption term in the constitutive relations, and the biquaternionic formulation can be extended to include it.
 
 ## Open Questions
 
-1. **The nonlinear biquaternionic Maxwell equation.** The biquaternion framework is linear in the field strength. What is the correct nonlinear extension, and what are its characteristic surfaces?
+1. The nonlinear biquaternionic Maxwell equation. The biquaternion framework is linear in the field strength. What is the correct nonlinear extension, and what are its characteristic surfaces?
 
-2. **The relation to the Rankine–Hugoniot conditions.** The jump conditions in the biquaternion framework have the same form as the Rankine–Hugoniot conditions of fluid dynamics. Is this a deep structural relation, or a formal analogy?
+2. The relation to the Rankine–Hugoniot conditions. The jump conditions in the biquaternion framework have the same form as the Rankine–Hugoniot conditions of fluid dynamics. Is this a deep structural relation, or a formal analogy?
 
-3. **The relation to the linear biquaternion Maxwell equation.** The linear equation is the vacuum limit of the nonlinear one. How does the shock structure of the nonlinear equation degenerate in the linear limit?
+3. The relation to the linear biquaternion Maxwell equation. The linear equation is the vacuum limit of the nonlinear one. How does the shock structure of the nonlinear equation degenerate in the linear limit?
 
-4. **The connection to solitons and other coherent structures.** In some nonlinear media, electromagnetic waves can form solitons rather than shocks. What is the relation between the two?
+4. The connection to solitons and other coherent structures. In some nonlinear media, electromagnetic waves can form solitons rather than shocks. What is the relation between the two?
 
-5. **The connection to plasma shocks.** The plasma case is more complex than the simple Kerr medium. Can the biquaternion framework be extended to the plasma case?
+5. The connection to plasma shocks. The plasma case is more complex than the simple Kerr medium. Can the biquaternion framework be extended to the plasma case?
 
-6. **The role of dispersion.** Dispersion regularizes shocks into wave trains and solitons. What is the dispersion relation of the biquaternion formulation, and how does it modify the shock structure?
+6. The role of dispersion. Dispersion regularizes shocks into wave trains and solitons. What is the dispersion relation of the biquaternion formulation, and how does it modify the shock structure?
 
-7. **The non-transverse shocks of the charge–current field.** The charge–current field of the electro-gravimagnetic programme has shocks whose longitudinal current jump equals the charge jump, so they are generally non-transverse. Does a physical charge–current distribution support such fronts, and what would they carry across?
+7. The non-transverse shocks of the charge–current field. The charge–current field of the electro-gravimagnetic programme has shocks whose longitudinal current jump equals the charge jump, so they are generally non-transverse. Does a physical charge–current distribution support such fronts, and what would they carry across?
 
 These are open questions, and they are the subject of ongoing research in nonlinear electrodynamics and plasma physics.
 
@@ -405,8 +405,8 @@ The treatment of shock electromagnetic waves in the biquaternion framework is th
 
 | Symbol | Meaning |
 |---|---|
-| $c = 1/\sqrt{\epsilon\mu}$ | **Speed of light in the medium** (local) |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | **Speed of light in vacuum** (global constant) |
+| $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium (local) |
+| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum (global constant) |
 | $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \sum_{\imath} \vec e_{\imath} \partial/\partial R_{\imath}$ | Biquaternionic gradient |
 | $\Box_\Phi = \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian |
 | $\tilde U_{\mathrm n}$ | Unit normal to the surface, $i\digamma_{\mathrm{wav},t} e_t + \vec u$ in the $i r'_t$ convention; the spatial case is the pure $\vec u$ |
@@ -421,15 +421,15 @@ The treatment of shock electromagnetic waves in the biquaternion framework is th
 
 ## Further Reading
 
-- R. Ranka, R. W. Schirmer, A. L. Gaeta, "Observation of pulse splitting in nonlinear dispersive media," *Physical Review Letters* **77** (1996) 3783–3786.
-- W. Wan, S. Jia, J. W. Fleischer, "Discrete solitons and soliton-induced dislocations in partially coherent photonic lattices," *Physical Review Letters* **98** (2007) 233901.
+- R. Ranka, R. W. Schirmer, A. L. Gaeta, "Observation of pulse splitting in nonlinear dispersive media," *Physical Review Letters* 77 (1996) 3783–3786.
+- W. Wan, S. Jia, J. W. Fleischer, "Discrete solitons and soliton-induced dislocations in partially coherent photonic lattices," *Physical Review Letters* 98 (2007) 233901.
 - L. A. Alexeyeva, "Hamiltonian Form of the Maxwell Equations and Its Generalized Solutions" (2001), for the distributional treatment of discontinuous solutions.
 - L. A. Alexeyeva, "One Biquaternion Model of the Electro-Gravimagnetic Field. Field Analogues of Newton's Laws" (2007), for the charge–current field, its first-order system and the non-transverse character of its shocks; see *The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis*.
 - L. A. Alexeyeva, "Maxwell Equations, Their Hamiltonian and Biquaternionic Forms and Properties of Their Solutions" (2016), for the biquaternionic formulation.
-- L. A. Alexeyeva, "Biquaternionic wave equations and the properties of their generalized solutions", *Differential Equations* **57** (5) (2021) 594–604, for the front condition $\{n_0 + i\vec u\}\circ[B]_F = 0$ of the biwave equation with a general constant structural coefficient and the transversality it implies; the composition lemma, the weighted kernel and the paper's sign discrepancy are recorded in *The Biquaternion D'Alembertian and Its Green's Functions*.
-- R. Z. Sagdeev, "Cooperative phenomena and shock waves in collisionless plasmas," *Reviews of Plasma Physics* **4** (1966) 23–91.
+- L. A. Alexeyeva, "Biquaternionic wave equations and the properties of their generalized solutions", *Differential Equations* 57 (5) (2021) 594–604, for the front condition $\{n_0 + i\vec u\}\circ[B]_F = 0$ of the biwave equation with a general constant structural coefficient and the transversality it implies; the composition lemma, the weighted kernel and the paper's sign discrepancy are recorded in *The Biquaternion D'Alembertian and Its Green's Functions*.
+- R. Z. Sagdeev, "Cooperative phenomena and shock waves in collisionless plasmas," *Reviews of Plasma Physics* 4 (1966) 23–91.
 - J. E. Allen, "Shock waves in plasmas," in *Encyclopedia of Physical Science and Technology* (Academic Press, 2001).
 - A. Jeffrey and T. Taniuti, *Non-Linear Wave Propagation* (Academic Press, 1964), for the general theory of nonlinear hyperbolic equations and shock formation.
 - G. B. Whitham, *Linear and Nonlinear Waves* (Wiley, 1974), for the general theory of shock waves and conservation laws.
-- G. Rousseaux and É. Guyon, "À propos d'une analogie entre la mécanique des fluides et l'électromagnétisme", *Bulletin de l'Union des Physiciens* **96** (2002), no. 841 (2), 125–134, for the induction equation, its identification with the Helmholtz vorticity equation, and the limits of the fluid–electromagnetism correspondence recorded in *Magnetohydrodynamics and the Fluid Correspondence*. An expository article in a teachers' journal, in French.
+- G. Rousseaux and É. Guyon, "À propos d'une analogie entre la mécanique des fluides et l'électromagnétisme", *Bulletin de l'Union des Physiciens* 96 (2002), no. 841 (2), 125–134, for the induction equation, its identification with the Helmholtz vorticity equation, and the limits of the fluid–electromagnetism correspondence recorded in *Magnetohydrodynamics and the Fluid Correspondence*. An expository article in a teachers' journal, in French.
 

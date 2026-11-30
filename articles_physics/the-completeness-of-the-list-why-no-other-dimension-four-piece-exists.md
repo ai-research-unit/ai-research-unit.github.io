@@ -13,13 +13,13 @@ $$
 \boxed{\;\text{admissible}=\{\text{in the list}\}\cup\{\text{total derivatives}\}\cup\{\text{removable by a field redefinition}\}\;}
 $$
 
-**Why the two conditions, not one.** The four conditions of the census rule — Lorentz scalar, residual invariance, dimension at most four, built from the mass eigenstates — admit candidates that are not in the Standard Model. Two are $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$ and $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}\tilde F_{\mu\nu}$: both are residual invariants of dimension five, so dimension already excludes them, but $hF\tilde F$ would be admitted at dimension three if the photon had a mass, and the point stands. The condition that removes this whole family is descent: every piece must be the image of a dimension-four invariant of the *unbroken* group. Residual invariance plus descent is the criterion; either alone is too weak.
+Why the two conditions, not one. The four conditions of the census rule — Lorentz scalar, residual invariance, dimension at most four, built from the mass eigenstates — admit candidates that are not in the Standard Model. Two are $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$ and $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}\tilde F_{\mu\nu}$: both are residual invariants of dimension five, so dimension already excludes them, but $hF\tilde F$ would be admitted at dimension three if the photon had a mass, and the point stands. The condition that removes this whole family is descent: every piece must be the image of a dimension-four invariant of the *unbroken* group. Residual invariance plus descent is the criterion; either alone is too weak.
 
-**What the article is not.** It is not a proof from first principles of the Standard Model's content. The content is an input, fixed elsewhere. What is proved is that, given the content, the list is exhausted.
+What the article is not. It is not a proof from first principles of the Standard Model's content. The content is an input, fixed elsewhere. What is proved is that, given the content, the list is exhausted.
 
 ## The Method
 
-**Two quantum numbers and one dimension.** Every candidate is classified by the number of fermion fields $n_F\in\{0,2,4\}$, by the number of derivatives $n_D\in\{0,1,2\}$, and by its mass dimension. With $[V_\mu]=1$, $[h]=1$, $[\tilde\Xi]=\tfrac32$ and $[\partial]=1$, the dimension is
+Two quantum numbers and one dimension. Every candidate is classified by the number of fermion fields $n_F\in\{0,2,4\}$, by the number of derivatives $n_D\in\{0,1,2\}$, and by its mass dimension. With $[V_\mu]=1$, $[h]=1$, $[\tilde\Xi]=\tfrac32$ and $[\partial]=1$, the dimension is
 
 $$
 [\mathcal{O}]=n_V+n_h+\tfrac32n_F+n_D ,
@@ -27,7 +27,7 @@ $$
 
 and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even and fixes how the spinor indices are contracted; gauge invariance fixes how the internal indices are contracted. What remains is the arithmetic of the table.
 
-**Why the classification cannot miss a term.** A monomial is determined by its field content and its derivative count. The table lists every field content with $n_F$ even and dimension at most four, so every monomial appears exactly once.
+Why the classification cannot miss a term. A monomial is determined by its field content and its derivative count. The table lists every field content with $n_F$ even and dimension at most four, so every monomial appears exactly once.
 
 ## The Bosonic Classes Without Derivatives
 
@@ -44,9 +44,9 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 | $h^2\sum_{\mu}\varepsilon_{\mu}V_{\mu}V_{\mu}$ | $4$ | $W$, $Z$ only | the two $hhVV$ pieces |
 | $\sum_{\mu}\varepsilon_{\mu}V_{\mu}V_{\mu}\sum_{\nu}\varepsilon_{\nu}V_{\nu}V_{\nu}$ | $4$ | $W$ only | four charged vectors; two of the four quartic structures |
 
-**The vector mass row is the one that needs care.** $\sum_{\mu}\varepsilon_{\mu}A_{\mu}A_{\mu}$ is forbidden because $A_\mu$ is a connection of the unbroken $U(1)_{\mathrm{em}}$, and a mass term for a connection is not invariant — the argument is one argument with four instantiations, stated in [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html). $\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}$ and $\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}$ are in the list only as the unitary-gauge image of the scalar kinetic term, which is the subject of [The Two Vector Masses](the-two-vector-masses-proca-as-the-representative-of-the-condensate.html). At the level of the unbroken group those two rows have no ancestor that is not the scalar kinetic term, and that is exactly what descent says.
+The vector mass row is the one that needs care. $\sum_{\mu}\varepsilon_{\mu}A_{\mu}A_{\mu}$ is forbidden because $A_\mu$ is a connection of the unbroken $U(1)_{\mathrm{em}}$, and a mass term for a connection is not invariant — the argument is one argument with four instantiations, stated in [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html). $\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}$ and $\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}$ are in the list only as the unitary-gauge image of the scalar kinetic term, which is the subject of [The Two Vector Masses](the-two-vector-masses-proca-as-the-representative-of-the-condensate.html). At the level of the unbroken group those two rows have no ancestor that is not the scalar kinetic term, and that is exactly what descent says.
 
-**The $V^4$ row and the counting convention.** With self-interactions folded into the curvatures, the four-vector structures are not separate rows; they are vertices. The row is listed here because the completeness question is asked of monomials, and the four monomials exist. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) writes them.
+The $V^4$ row and the counting convention. With self-interactions folded into the curvatures, the four-vector structures are not separate rows; they are vertices. The row is listed here because the completeness question is asked of monomials, and the four monomials exist. [The Gauge Self-Interactions](the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html) writes them.
 
 ## The Bosonic Classes With Two Derivatives
 
@@ -61,9 +61,9 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 | $h\,h\,V_\mu$ | $4$ | no | total derivative |
 | $h\,V_\mu V_\nu$ | $5$ | no | dimension; this is the loop-induced family of The Loop-Induced Pieces |
 
-**The mixed curvature row is a redundancy and not an absence.** Before the rotation, the neutral kinetic terms are $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{3,\mu\nu}W_{3,\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}B_{\mu\nu}B_{\mu\nu}$, and a term $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{3,\mu\nu}B_{\mu\nu}$ is forbidden by the product structure of the two factors. After the rotation to $A$ and $Z$ the same two pieces are diagonal, and a mixed term $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}F_{\mu\nu}$ would be a third. Its absence is the statement that the rotation was performed, not that a term was forbidden.
+The mixed curvature row is a redundancy and not an absence. Before the rotation, the neutral kinetic terms are $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{3,\mu\nu}W_{3,\mu\nu}-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}B_{\mu\nu}B_{\mu\nu}$, and a term $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{3,\mu\nu}B_{\mu\nu}$ is forbidden by the product structure of the two factors. After the rotation to $A$ and $Z$ the same two pieces are diagonal, and a mixed term $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}F_{\mu\nu}$ would be a third. Its absence is the statement that the rotation was performed, not that a term was forbidden.
 
-**The $h\partial h V$ row is the sharpest redundancy.** A term $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}h\,Z_{\mu}$ has dimension three and is a residual invariant, so the four conditions admit it. It is absent in unitary gauge because the Goldstone field it would mix with has been set to zero, and in a general gauge it is removed by the shift $Z_\mu\mapsto Z_\mu+\partial_\mu h$ at the cost of a shift in the $Z$ mass term. It is a redundancy, and the corpus's gauge-fixing article states where it goes.
+The $h\partial h V$ row is the sharpest redundancy. A term $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}h\,Z_{\mu}$ has dimension three and is a residual invariant, so the four conditions admit it. It is absent in unitary gauge because the Goldstone field it would mix with has been set to zero, and in a general gauge it is removed by the shift $Z_\mu\mapsto Z_\mu+\partial_\mu h$ at the cost of a shift in the $Z$ mass term. It is a redundancy, and the corpus's gauge-fixing article states where it goes.
 
 ## The Fermionic Classes
 
@@ -85,7 +85,7 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 
 ## The Exclusions, One at a Time
 
-**Five candidates that a reader will look for, and the answer for each.**
+Five candidates that a reader will look for, and the answer for each.
 
 | Candidate | Dimension | Why it is not in the list |
 |---|---|---|
@@ -95,13 +95,13 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 | $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$ | $5$ | dimension, and no ancestor; generated at one loop |
 | $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}\sigma_{\mu\nu}\tilde\Xi F_{\mu\nu}$ | $5$ | dimension; the anomalous moment is a loop effect |
 
-**The neutrino mass deserves its own paragraph, because the residual criterion admits it.** $\tfrac12m_\nu\bar\nu^c_L\nu_L$ carries no colour, no charge and dimension three. It is a perfectly good invariant of $SU(3)_c\times U(1)_{\mathrm{em}}$, and a list built on residual invariance alone would contain it. It is excluded because the broken-phase term has to come from somewhere: its only ancestor is the Weinberg operator $\frac{c_{ab}}{\Lambda}(L^T i\tau_2H)(L^T i\tau_2H)$, of dimension five, which is not in the symmetric-phase list either. The absence is therefore a statement about the unbroken theory. It is not a statement that neutrinos are massless in nature, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) says so.
+The neutrino mass deserves its own paragraph, because the residual criterion admits it. $\tfrac12m_\nu\bar\nu^c_L\nu_L$ carries no colour, no charge and dimension three. It is a perfectly good invariant of $SU(3)_c\times U(1)_{\mathrm{em}}$, and a list built on residual invariance alone would contain it. It is excluded because the broken-phase term has to come from somewhere: its only ancestor is the Weinberg operator $\frac{c_{ab}}{\Lambda}(L^T i\tau_2H)(L^T i\tau_2H)$, of dimension five, which is not in the symmetric-phase list either. The absence is therefore a statement about the unbroken theory. It is not a statement that neutrinos are massless in nature, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) says so.
 
-**$hF\tilde F$ is the exclusion that tests descent.** It is dimension three if written with a massless photon and a single $h$, it is CP-odd, and it is invariant under colour and electromagnetism. Nothing in the residual criterion removes it. What removes it is descent: the CP-odd dimension-four objects of the unbroken group are $\sum_{a}G_{a}\tilde G_{a}$, $W\tilde W$ and $B\tilde B$, and all three are total derivatives. There is no CP-odd dimension-four operator with an $h$ in it, so there is none below. The same argument covers $hZ\tilde F$ and $hZ\tilde Z$.
+$hF\tilde F$ is the exclusion that tests descent. It is dimension three if written with a massless photon and a single $h$, it is CP-odd, and it is invariant under colour and electromagnetism. Nothing in the residual criterion removes it. What removes it is descent: the CP-odd dimension-four objects of the unbroken group are $\sum_{a}G_{a}\tilde G_{a}$, $W\tilde W$ and $B\tilde B$, and all three are total derivatives. There is no CP-odd dimension-four operator with an $h$ in it, so there is none below. The same argument covers $hZ\tilde F$ and $hZ\tilde Z$.
 
 ## Three Ways a Term Leaves the List Without Being Forbidden
 
-**A candidate can be admissible and still not be a piece.** Three mechanisms do this, and keeping them apart from the exclusions is what makes the theorem precise.
+A candidate can be admissible and still not be a piece. Three mechanisms do this, and keeping them apart from the exclusions is what makes the theorem precise.
 
 | Mechanism | What it does | Example |
 |---|---|---|
@@ -109,9 +109,9 @@ and the condition is $[\mathcal{O}]\le4$. Lorentz invariance forces $n_F$ even a
 | field redefinition | moves the term into others without changing any observable | $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}Z_{\mu\nu}F_{\mu\nu}$ removed by the $\gamma$–$Z$ rotation |
 | equation of motion | vanishes on the free equations, so it can be removed order by order | $h\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}Z_{\mu}$ after the shift of $Z$ |
 
-**The total derivative class is where $\theta_{\mathrm{QCD}}$ lives.** $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ is a total derivative and contributes no vertex at any order in the tree expansion; its effect is entirely quantum and is the subject of [The Theta Parameter and Strong CP](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html). It is a parameter of the theory and not a piece of the list, which is why the count of parameters is nineteen and the count of pieces is forty-seven.
+The total derivative class is where $\theta_{\mathrm{QCD}}$ lives. $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ is a total derivative and contributes no vertex at any order in the tree expansion; its effect is entirely quantum and is the subject of [The Theta Parameter and Strong CP](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html). It is a parameter of the theory and not a piece of the list, which is why the count of parameters is nineteen and the count of pieces is forty-seven.
 
-**The distinction has a measurable consequence.** A forbidden term is absent at every order. A redundant term is present in intermediate steps and cancels in the answer. A total derivative is present in the Lagrangian and absent from every amplitude. Three different statements, and a reader who runs them together will think the $\theta$ term is forbidden, which it is not.
+The distinction has a measurable consequence. A forbidden term is absent at every order. A redundant term is present in intermediate steps and cancels in the answer. A total derivative is present in the Lagrangian and absent from every amplitude. Three different statements, and a reader who runs them together will think the $\theta$ term is forbidden, which it is not.
 
 ## Checks
 

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** The non-relativistic non-quantum scalar band is classical mechanics. **What apparatus does a classical particle have?**
+**The question.** The non-relativistic non-quantum scalar band is classical mechanics. What apparatus does a classical particle have?
 
 **The answer.**
 
@@ -13,37 +13,37 @@ $$
 \boxed{\;\text{an action, a Hamilton--Jacobi equation and a flow; no propagator, no path integral and no interference.}\;}
 $$
 
-**Two statements.** **The action is the classical functional, and its variation is the equation of motion**, so the apparatus-shaped object is the flow that the action generates. **And the action is not exponentiated into an amplitude**: the only place $e^{2\pi iS/h}$ appears in the band is the stationary-phase lemma that derives the classical path from a sum over histories, and that lemma is used to remove the sum, not to keep it.
+**Two statements.** The action is the classical functional, and its variation is the equation of motion, so the apparatus-shaped object is the flow that the action generates. And the action is not exponentiated into an amplitude: the only place $e^{2\pi iS/h}$ appears in the band is the stationary-phase lemma that derives the classical path from a sum over histories, and that lemma is used to remove the sum, not to keep it.
 
-**The scope.** Non-relativistic, non-quantum, spin-zero origin: the classical free particle, the harmonic oscillator, the central-force problem and the classical Coulomb problem. **The carrier is a worldline, not a field.**
+**The scope.** Non-relativistic, non-quantum, spin-zero origin: the classical free particle, the harmonic oscillator, the central-force problem and the classical Coulomb problem. The carrier is a worldline, not a field.
 
 **Position.** The apparatus article of the spin-zero block of *Biquaternion Universe Non Relativistic Non Quantum Approximation*. The content and the applications are the companion articles'; this one states why the apparatus slot is an action and a flow rather than a propagator.
 
-**The received letters, recorded once.** The literature writes the classical flow Φ with a t subscript; this article writes $\digamma_{\mathrm{evl},t}$.
+The received letters, recorded once. The literature writes the classical flow Φ with a t subscript; this article writes $\digamma_{\mathrm{evl},t}$.
 
 ## The Action and Its Variation
 
-**The classical action is**
+The classical action is
 
 $$
 S[q]=\int_{t_1}^{t_2}dt\;L(q,\dot q,t),
 $$
 
-**and its variation gives the Euler--Lagrange equation.** The action is a functional on paths, and the physical path is the stationary point; **that is the whole apparatus of the band.**
+and its variation gives the Euler--Lagrange equation. The action is a functional on paths, and the physical path is the stationary point; that is the whole apparatus of the band.
 
-**The Hamilton--Jacobi equation is the same statement in phase space.** With $p=\partial L/\partial\dot q$ and $H=p\dot q-L$, the action $S(q,t)$ satisfies
+The Hamilton--Jacobi equation is the same statement in phase space. With $p=\partial L/\partial\dot q$ and $H=p\dot q-L$, the action $S(q,t)$ satisfies
 
 $$
 \frac{\partial S}{\partial t}+H\left(q,\frac{\partial S}{\partial q},t\right)=0,
 $$
 
-**and the flow is $\dot q=\partial H/\partial p$.** The action is a generating function, not a phase.
+and the flow is $\dot q=\partial H/\partial p$. The action is a generating function, not a phase.
 
-**The action is not exponentiated into an amplitude.** A quantum apparatus uses $e^{2\pi iS/h}$ and sums over paths; the band uses the same phase once, in the stationary-phase lemma, and what the lemma leaves is the stationary path and its flow. **$h$ enters there as the inverse scale of the phase and nowhere in the equation of motion.**
+The action is not exponentiated into an amplitude. A quantum apparatus uses $e^{2\pi iS/h}$ and sums over paths; the band uses the same phase once, in the stationary-phase lemma, and what the lemma leaves is the stationary path and its flow. $h$ enters there as the inverse scale of the phase and nowhere in the equation of motion.
 
 ## The Flow as the Propagator-Shaped Object
 
-**The classical flow $\digamma_{\mathrm{evl},t}$ carries an initial point to a final point.** For a free particle,
+The classical flow $\digamma_{\mathrm{evl},t}$ carries an initial point to a final point. For a free particle,
 
 $$
 q(t)=q_0+v_0t,
@@ -51,17 +51,17 @@ q(t)=q_0+v_0t,
 v_0=\frac{q(t)-q_0}{t},
 $$
 
-**and for the harmonic oscillator the flow is a rotation in $(q,p)$.** The flow is the classical analogue of a propagator, and it is a map on phase space rather than a kernel on configuration space.
+and for the harmonic oscillator the flow is a rotation in $(q,p)$. The flow is the classical analogue of a propagator, and it is a map on phase space rather than a kernel on configuration space.
 
-**The Van Vleck determinant is the shadow of a quantum propagator.** The classical action's second variation,
+The Van Vleck determinant is the shadow of a quantum propagator. The classical action's second variation,
 
 $$
 \det\left(-\frac{\partial^{2}S}{\partial q\,\partial q'}\right),
 $$
 
-**is the factor that would appear in a semiclassical propagator**, but the band has no quantum propagator for it to correct. **It is a classical object**, and its singularities are caustics of the flow.
+is the factor that would appear in a semiclassical propagator, but the band has no quantum propagator for it to correct. **It is a classical object**, and its singularities are caustics of the flow.
 
-**The flow has no interference.** Two paths can reach the same point, and classically the stationary path is selected by the initial data; **there is no sum over the non-stationary ones**, so there is no interference term. **The absence of interference is the absence of a sum of amplitudes.**
+The flow has no interference. Two paths can reach the same point, and classically the stationary path is selected by the initial data; there is no sum over the non-stationary ones, so there is no interference term. The absence of interference is the absence of a sum of amplitudes.
 
 ## What the Apparatus Does Not Contain
 
@@ -69,19 +69,19 @@ $$
 
 **No path integral.** A path integral is a sum over histories with a phase; the band has a single stationary history and no sum.
 
-**No interference.** Two classical paths do not add amplitudes; **the superposition principle is a quantum statement**, and the band has no amplitudes to superpose.
+**No interference.** Two classical paths do not add amplitudes; the superposition principle is a quantum statement, and the band has no amplitudes to superpose.
 
-**No action quantum.** $h$ appears once, as the inverse scale of the phase in the stationary-phase derivation, and no equation of motion carries it; **the classical limit is not a limit here, it is the theory.**
+**No action quantum.** $h$ appears once, as the inverse scale of the phase in the stationary-phase derivation, and no equation of motion carries it; the classical limit is not a limit here, it is the theory.
 
-**No state space.** A classical particle has a phase-space point, not a wave function; **the band has no Hilbert space and no Born rule.**
+**No state space.** A classical particle has a phase-space point, not a wave function; the band has no Hilbert space and no Born rule.
 
 ## What the Band Does Supply
 
-**The action and the equations of motion.** The free particle, the oscillator, the central-force problem and the Coulomb problem. **The action is the band's central object**, and its variation is the equation of motion.
+The action and the equations of motion. The free particle, the oscillator, the central-force problem and the Coulomb problem. The action is the band's central object, and its variation is the equation of motion.
 
-**The Hamilton--Jacobi equation.** The generating function of the flow, with the action as its solution. **That is the band's nearest object to a propagator**, and it is a classical partial differential equation.
+**The Hamilton--Jacobi equation.** The generating function of the flow, with the action as its solution. That is the band's nearest object to a propagator, and it is a classical partial differential equation.
 
-**The symmetries and conservation laws.** The central-force problem's angular momentum, the Coulomb problem's hidden $\mathrm{SO}(4)$, and the Runge--Lenz vector. **They are classical consequences of the action**, and they do not need a quantum apparatus.
+The symmetries and conservation laws. The central-force problem's angular momentum, the Coulomb problem's hidden $\mathrm{SO}(4)$, and the Runge--Lenz vector. They are classical consequences of the action, and they do not need a quantum apparatus.
 
 ## Checks
 
@@ -95,7 +95,7 @@ $$
 
 ## Summary
 
-**Classical mechanics has an action, a Hamilton--Jacobi equation and a flow, and no quantum apparatus.** The action is not exponentiated, the flow is a map on phase space, and the Van Vleck determinant is a classical second variation. **There is no propagator, no path integral, no interference and no state space**, the phase appears only as the weight the stationary-phase lemma removes, and the band's nearest object to a propagator is the Hamilton--Jacobi generating function.
+Classical mechanics has an action, a Hamilton--Jacobi equation and a flow, and no quantum apparatus. The action is not exponentiated, the flow is a map on phase space, and the Van Vleck determinant is a classical second variation. There is no propagator, no path integral, no interference and no state space, the phase appears only as the weight the stationary-phase lemma removes, and the band's nearest object to a propagator is the Hamilton--Jacobi generating function.
 
 ## Summary of Notation
 

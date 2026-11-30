@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The tree-level action](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html) deletes no row and adds no vertex. **What is exact in its thermal state, what does the sixteen-mass spectrum do to the equation of state, and where does the $\alpha_{4}/\pi$ error enter a thermodynamic quantity?**
+**The question.** [The tree-level action](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html) deletes no row and adds no vertex. What is exact in its thermal state, what does the sixteen-mass spectrum do to the equation of state, and where does the $\alpha_{4}/\pi$ error enter a thermodynamic quantity?
 
 **The answer.**
 
@@ -13,9 +13,9 @@ $$
 \boxed{\;F(T)=T\sum_{i}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\ln\!\bigl(1\mp e^{-\beta\omega_{i}}\bigr),\qquad \frac{F}{V}=-p,\qquad p=\sum_{i}p_{i}(T,m_{i}),\qquad m_{15}=\mu_{\Xi},\quad m_{\mathrm{tr}}=\sqrt{\mu_{\Xi}+4\mu_{s}}.\;}
 $$
 
-**Three statements, and the first is the corner's whole thermal content.** The **free energy is a sum of free gases**, one per tree mass, because no interaction correction to the occupation exists at this order — the first such correction is the $\alpha_{4}/\pi$ the corner quotes. **The equation of state is the two-mass gas's**: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$. **The error is $\alpha_{4}/\pi$**, and it enters a thermodynamic quantity only through the four corrections the corner names and refuses.
+Three statements, and the first is the corner's whole thermal content. The free energy is a sum of free gases, one per tree mass, because no interaction correction to the occupation exists at this order — the first such correction is the $\alpha_{4}/\pi$ the corner quotes. The equation of state is the two-mass gas's: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$. **The error is $\alpha_{4}/\pi$**, and it enters a thermodynamic quantity only through the four corrections the corner names and refuses.
 
-**The article's thesis.** At tree level the closure is not approximate, it is **exact for the wrong theory**: the state is a gas of the tree spectrum, and every interaction effect — the running, the one-loop potential, the anomaly, the zero-point sum — is a non-row the corner declines. **The thermodynamics is therefore the place where that refusal is most visible**, because the zero-point sum is precisely the $T=0$ part of the free energy.
+**The article's thesis.** At tree level the closure is not approximate, it is **exact for the wrong theory**: the state is a gas of the tree spectrum, and every interaction effect — the running, the one-loop potential, the anomaly, the zero-point sum — is a non-row the corner declines. The thermodynamics is therefore the place where that refusal is most visible, because the zero-point sum is precisely the $T=0$ part of the free energy.
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree masses, sixteen massless Weyl fields, seventy-eight components. **The expansion parameter is $\alpha_{4}/\pi$**, $1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$.
 
@@ -23,43 +23,43 @@ $$
 
 ## The Free Energy of the Corner
 
-**One product, because a tree diagram is one line.**
+One product, because a tree diagram is one line.
 
 $$
 \ln Z=-\sum_{i}\frac{V}{2}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\,\beta\omega_{i}-V\sum_{i}\int\!\frac{\mathrm{d}^{3}p}{(2\pi)^{3}}\ln\!\bigl(1\mp e^{-\beta\omega_{i}}\bigr).
 $$
 
-**The first term is the zero-point sum and the corner refuses it**, which is [the action article](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html)'s "no vacuum energy" stated in the partition function. **The second term is the gas**, and it is the corner's whole state: no vertex corrects an occupation at this order.
+The first term is the zero-point sum and the corner refuses it, which is [the action article](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html)'s "no vacuum energy" stated in the partition function. **The second term is the gas**, and it is the corner's whole state: no vertex corrects an occupation at this order.
 
-**The display's sign is the corpus's convention, and it is worth naming because a reader will trip on it.** The boxed $F$ is a density, and it is negative: $F/V=-p$. That is not a slip in the logarithm. At vanishing chemical potential the Helmholtz free energy *is* the grand potential, and the corpus declares the identification in [the free-energy functional](the-free-energy-functional-at-finite-temperature.html): $\Omega_\beta=-p_{\mathrm{th}}V_0=\Gamma_\beta[\varrho_*]$. **So $p=-\partial F/\partial V$ holds with $F=-pV$, the sign is the Legendre transform's, and $s=\partial p/\partial T$ below is $s=-\partial^{2}F/\partial T\partial V$ written on the positive object.**
+The display's sign is the corpus's convention, and it is worth naming because a reader will trip on it. The boxed $F$ is a density, and it is negative: $F/V=-p$. That is not a slip in the logarithm. At vanishing chemical potential the Helmholtz free energy *is* the grand potential, and the corpus declares the identification in [the free-energy functional](the-free-energy-functional-at-finite-temperature.html): $\Omega_\beta=-p_{\mathrm{th}}V_0=\Gamma_\beta[\varrho_*]$. So $p=-\partial F/\partial V$ holds with $F=-pV$, the sign is the Legendre transform's, and $s=\partial p/\partial T$ below is $s=-\partial^{2}F/\partial T\partial V$ written on the positive object.
 
-**And the corner's free energy has no $T=0$ piece at all.** That is not a shortcut but the model's statement: **the phase's vacuum energy is not computed anywhere**, and a thermal calculation that begins at $T^{4}$ is the honest one. A reader who supplies the zero-point sum by hand has added the term the ledger declines.
+And the corner's free energy has no $T=0$ piece at all. That is not a shortcut but the model's statement: the phase's vacuum energy is not computed anywhere, and a thermal calculation that begins at $T^{4}$ is the honest one. A reader who supplies the zero-point sum by hand has added the term the ledger declines.
 
-**The pressure is a sum of one-dimensional integrals and the thermodynamics is otherwise standard.** $s=\partial p/\partial T$, $\varepsilon=T\partial p/\partial T-p$, and the trace
+The pressure is a sum of one-dimensional integrals and the thermodynamics is otherwise standard. $s=\partial p/\partial T$, $\varepsilon=T\partial p/\partial T-p$, and the trace
 
 $$
 \varepsilon-3p=\sum_{i}\frac{m_{i}^{2}}{2\pi^{2}}\int\!\mathrm{d}p\,\frac{p^{2}}{\omega_{i}}f_{i}\ \longrightarrow\ \text{the mass terms' contribution alone},\qquad f_{i}=\bigl(e^{\beta\omega_{i}}\mp1\bigr)^{-1},
 $$
 
-**which is the same sentence as the fluid slot's**: the trace is filled by masses, and the tree spectrum gives fifteen equal masses and one different.
+which is the same sentence as the fluid slot's: the trace is filled by masses, and the tree spectrum gives fifteen equal masses and one different.
 
 ## The Two-Mass Gas
 
-**The spectrum's $15+1$ split is the equation of state's only structure.**
+The spectrum's $15+1$ split is the equation of state's only structure.
 
-**At $T\gg M_X$** every mode is relativistic and
+At $T\gg M_X$ every mode is relativistic and
 
 $$
 p=\frac{\varepsilon}{3},\qquad \varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4},\qquad g_{*}=30+16+\tfrac78\cdot32=74 .
 $$
 
-**At $T\sim M_X$** the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$ decouple at different temperatures, so the equation of state has a **two-step crossover** and not one. **That is the thermodynamic shadow of the mass matrix's block structure**, and it is the only place the corner's spectrum is visible in a thermal quantity.
+At $T\sim M_X$ the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$ decouple at different temperatures, so the equation of state has a **two-step crossover** and not one. That is the thermodynamic shadow of the mass matrix's block structure, and it is the only place the corner's spectrum is visible in a thermal quantity.
 
-**At $T\lesssim M_{\mathrm{VR}}$** the band stops: below $M_{\mathrm{VR}}$ the group breaks and the spectrum is not this one. **The corner's equation of state therefore lives on a bounded interval of $T$**, and its two ends are the relativistic line and the crossover.
+At $T\lesssim M_{\mathrm{VR}}$ the band stops: below $M_{\mathrm{VR}}$ the group breaks and the spectrum is not this one. The corner's equation of state therefore lives on a bounded interval of $T$, and its two ends are the relativistic line and the crossover.
 
 ## Four Corrections That Are Not Rows
 
-**Each is named with its size, and none is a line of the Lagrangian.**
+Each is named with its size, and none is a line of the Lagrangian.
 
 | correction | what it changes | size |
 |---|---|---|
@@ -68,9 +68,9 @@ $$
 | the trace anomaly | the trace, which is otherwise the masses' | $O(\alpha_{4})$ |
 | the zero-point sum | the $T=0$ free energy | refused, not small |
 
-**The first three shift terms the closure already has**: a running coupling shifts a coefficient, a one-loop potential shifts $V$ and therefore the pressure, and an anomaly adds to a trace that the masses already fill. **The fourth adds a term the closure does not have**, which is why the corner's refusal of vacuum energy is the one that changes the shape of $F$ and not only its value.
+The first three shift terms the closure already has: a running coupling shifts a coefficient, a one-loop potential shifts $V$ and therefore the pressure, and an anomaly adds to a trace that the masses already fill. The fourth adds a term the closure does not have, which is why the corner's refusal of vacuum energy is the one that changes the shape of $F$ and not only its value.
 
-**The error's entry point is therefore precise.** A thermodynamic quantity computed here is exact for the tree gas and corrected at order $\alpha_{4}/\pi$ by the first three rows; **the fourth is not a correction but an absent term**, and no power of $\alpha_{4}$ recovers it.
+The error's entry point is therefore precise. A thermodynamic quantity computed here is exact for the tree gas and corrected at order $\alpha_{4}/\pi$ by the first three rows; the fourth is not a correction but an absent term, and no power of $\alpha_{4}$ recovers it.
 
 ## Checks
 
@@ -83,9 +83,9 @@ $$
 
 ## Summary
 
-**The tree-level thermal state is a gas of the tree spectrum, exact at the corner's order**, because no interaction correction to an occupation exists there. Its equation of state is the two-mass gas's — relativistic at high $T$, a two-step crossover at $T\sim M_X$ — and its trace is filled by the masses alone.
+The tree-level thermal state is a gas of the tree spectrum, exact at the corner's order, because no interaction correction to an occupation exists there. Its equation of state is the two-mass gas's — relativistic at high $T$, a two-step crossover at $T\sim M_X$ — and its trace is filled by the masses alone.
 
-**Three of the four corrections the corner declines would shift terms the closure already carries; the fourth, the zero-point sum, would add a term it does not have.** That asymmetry is the corner's thermodynamic signature: the tree gas is exact, and its vacuum is not computed.
+Three of the four corrections the corner declines would shift terms the closure already carries; the fourth, the zero-point sum, would add a term it does not have. That asymmetry is the corner's thermodynamic signature: the tree gas is exact, and its vacuum is not computed.
 
 ## Summary of Notation
 

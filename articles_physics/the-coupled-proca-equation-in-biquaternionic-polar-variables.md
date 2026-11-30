@@ -17,7 +17,7 @@ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd
 
 **The endpoint $2\pi$.** At $\theta_{\mathrm{axr}}=2\pi$ the rotor is $-e_t$, so the angle's range is closed at that point. Without the endpoint the word misses every element whose rotor factor is $-e_t$, the negative real axis $-\varrho e_t$ among them.
 
-**The word is not the free article's word, and the difference is the article's first point.** The free Proca field is real, its word has two factors and four parameters, and it splits into two branches according to the sign of the Minkowski square. The coupled field is complex, its square is not a sign, the branch split has nothing to split, and the word that replaces it has four factors and eight parameters. The two factors the free word had to drop — the central phase and the rotor — return with the charge, and §*The Word* proves that in the algebra rather than asserting it.
+The word is not the free article's word, and the difference is the article's first point. The free Proca field is real, its word has two factors and four parameters, and it splits into two branches according to the sign of the Minkowski square. The coupled field is complex, its square is not a sign, the branch split has nothing to split, and the word that replaces it has four factors and eight parameters. The two factors the free word had to drop — the central phase and the rotor — return with the charge, and §*The Word* proves that in the algebra rather than asserting it.
 
 **Three things are established.**
 
@@ -31,7 +31,7 @@ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd
 
 ## The Word
 
-**The free word had two factors.** The free article's result is
+The free word had two factors. The free article's result is
 
 $$
 \tilde A_\Phi=
@@ -43,13 +43,13 @@ $$
 
 with the rapidity signed on the spacelike branch and the axis locked to the direction of $\vec A$ there. Four parameters on each branch, and the two branches keyed to the sign of a real norm.
 
-**Why the free word had to drop the phase.** The central phase factor $e^{i\vartheta}$ maps the material sector off itself: $i$ times an anti-Hermitian element is Hermitian, so a phase-rotated material element is not a material element. The phase is therefore not available to a real field, and the free word's missing factor is missing for that reason and no other. The free article states the same fact as the absence of a central bracket in the logarithmic derivative.
+Why the free word had to drop the phase. The central phase factor $e^{i\vartheta}$ maps the material sector off itself: $i$ times an anti-Hermitian element is Hermitian, so a phase-rotated material element is not a material element. The phase is therefore not available to a real field, and the free word's missing factor is missing for that reason and no other. The free article states the same fact as the absence of a central bracket in the logarithmic derivative.
 
-**Why the free word had to drop the rotor's axis.** The real field's frame has one vector in it, the boost's, and the direction of $\vec A$ is that vector; the rotor has nothing left to rotate, so it collapses to the direction on one branch and to a sign on the other. The count is exact: four components, four parameters.
+Why the free word had to drop the rotor's axis. The real field's frame has one vector in it, the boost's, and the direction of $\vec A$ is that vector; the rotor has nothing left to rotate, so it collapses to the direction on one branch and to a sign on the other. The count is exact: four components, four parameters.
 
-**The coupled word restores both.** On the complex carrier the phase is available, because $\mathbb{B}$ is closed under multiplication by $i$; and the frame is a full unit rather than a boost, so the rotor keeps its axis. The count is exact again: eight real components, eight parameters. The two restorations are one restoration, and the statement of it is a norm computation.
+The coupled word restores both. On the complex carrier the phase is available, because $\mathbb{B}$ is closed under multiplication by $i$; and the frame is a full unit rather than a boost, so the rotor keeps its axis. The count is exact again: eight real components, eight parameters. The two restorations are one restoration, and the statement of it is a norm computation.
 
-**The norm of the word.** The quaternionic norm of the coupled word is the phase squared times the scale squared:
+The norm of the word. The quaternionic norm of the coupled word is the phase squared times the scale squared:
 
 $$
 \langle\tilde A\rangle_\natural=\tilde A\tilde A^{\natural}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}},
@@ -57,11 +57,11 @@ $$
 
 exactly, for every value of the other six parameters. The check is exact to machine precision on random draws. Two consequences follow and they are the article's structural core.
 
-**The N-regular set is $\varrho>0$ and nothing else.** The norm vanishes only at $\varrho=0$, so the chart's domain is the open half-line in $\varrho$ times the six angular parameters, and the zero-divisor cone is the boundary $\varrho=0$. The free article's cone was reached by a lightlike four-vector and it was a genuine boundary of the field; here it is the origin of the polar chart and only that.
+The N-regular set is $\varrho>0$ and nothing else. The norm vanishes only at $\varrho=0$, so the chart's domain is the open half-line in $\varrho$ times the six angular parameters, and the zero-divisor cone is the boundary $\varrho=0$. The free article's cone was reached by a lightlike four-vector and it was a genuine boundary of the field; here it is the origin of the polar chart and only that.
 
-**The phase is the argument of the norm, and that is why the charge exists.** For a real field the norm is real and its argument is a sign, which is the free article's $\varepsilon$. For a complex field the norm is a complex number of modulus $\varrho^{2}$ and its argument is $2\theta_{\mathrm{pha}}$, a continuous coordinate. The free field's discrete sign and the coupled field's continuous phase are the same slot of the same word, read on the two carriers; the charge is what that slot becomes when it can move continuously.
+The phase is the argument of the norm, and that is why the charge exists. For a real field the norm is real and its argument is a sign, which is the free article's $\varepsilon$. For a complex field the norm is a complex number of modulus $\varrho^{2}$ and its argument is $2\theta_{\mathrm{pha}}$, a continuous coordinate. The free field's discrete sign and the coupled field's continuous phase are the same slot of the same word, read on the two carriers; the charge is what that slot becomes when it can move continuously.
 
-**The two branches are gone and nothing replaces them.** The free article's branch split is the sign of the norm, and the coupled norm has no sign. There is no third word and no second chart: the four-factor word covers the whole N-regular set of $\mathbb{B}$, both the elements whose Minkowski square is positive and those whose square is negative and those whose square is neither, because the square is now a complex number and complex numbers have no sign.
+The two branches are gone and nothing replaces them. The free article's branch split is the sign of the norm, and the coupled norm has no sign. There is no third word and no second chart: the four-factor word covers the whole N-regular set of $\mathbb{B}$, both the elements whose Minkowski square is positive and those whose square is negative and those whose square is neither, because the square is now a complex number and complex numbers have no sign.
 
 ## The Covariant Logarithmic Derivative
 
@@ -78,7 +78,7 @@ $$
 
 The last written term is the frame's share, and the point of the display is that the connection's term is separable: it is one central scalar per component, added after the word has been differentiated, with no factor of $\tilde A$ or $\tilde A^{-1}$ attached to it. That separability is not an approximation. It follows from $\tilde A_\Phi$ having central scalar coefficients, which is the abelian case, and it fails the moment the connection's coefficients are elements rather than scalars.
 
-**The frame's share in the four-factor word.** Write $\tilde U$ for the boost and $\tilde u$ for the rotor, and $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$, $\rho_{\imath}=\tilde u^{-1}\partial_{\imath}\tilde u$. Then
+The frame's share in the four-factor word. Write $\tilde U$ for the boost and $\tilde u$ for the rotor, and $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$, $\rho_{\imath}=\tilde u^{-1}\partial_{\imath}\tilde u$. Then
 
 $$
 \tilde A^{-1}\partial_{\imath}\tilde A
@@ -88,9 +88,9 @@ $$
 
 The four terms have four different algebraic types: a real central scalar; a central imaginary number; a Hermitian vector conjugated by the rotor; a real vector part. Those are the four brackets of the polar corpus, and the word's four factors produce them one for one.
 
-**The connection touches two of the four.** The added term's temporal slot is $\frac{2\pi iϙ}{h}A_t=-\frac{2\pi ϙ}{h}a'_t$ for a material connection $A_t=i a'_t$, a *real* central number; its spatial slots are $\frac{2\pi iϙ}{h}A_{\imath}$, central imaginary numbers because $A_{\imath}$ is real. So in every slot the connection is central, real in the temporal one and imaginary in the spatial ones, and the central scalars are spanned by the scale bracket and the phase bracket. The connection therefore merges with those two and with nothing else. In particular it cannot produce a Hermitian vector, so it cannot reach the boost bracket, and it cannot produce a real vector part, so it cannot reach the rotor bracket.
+The connection touches two of the four. The added term's temporal slot is $\frac{2\pi iϙ}{h}A_t=-\frac{2\pi ϙ}{h}a'_t$ for a material connection $A_t=i a'_t$, a *real* central number; its spatial slots are $\frac{2\pi iϙ}{h}A_{\imath}$, central imaginary numbers because $A_{\imath}$ is real. So in every slot the connection is central, real in the temporal one and imaginary in the spatial ones, and the central scalars are spanned by the scale bracket and the phase bracket. The connection therefore merges with those two and with nothing else. In particular it cannot produce a Hermitian vector, so it cannot reach the boost bracket, and it cannot produce a real vector part, so it cannot reach the rotor bracket.
 
-**The physical reading of that type statement.** The connection shifts the four-momentum and does nothing else at this order. Slot by slot,
+The physical reading of that type statement. The connection shifts the four-momentum and does nothing else at this order. Slot by slot,
 
 $$
 \frac{h}{2\pi} c\,\kappa_t=E+ϙ c\,a'_t,
@@ -100,9 +100,9 @@ $$
 
 with $E=-\frac{h}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. The scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution and no relative sign can be chosen. That is the coupled Dirac article's statement in the bosonic case, and it holds here for the same reason: the connection is one element and its slots are the algebra's.
 
-**What the type statement does not say.** It does not say that the potential cannot affect the frame. It says that the potential cannot affect the frame *at the level of the logarithmic derivative*, that is, not through the additive term. The frame responds to the potential through the equation, because the equation relates the brackets to each other and a shift in one moves the others. The distinction is the difference between the coupling's location and its consequences, and the free Dirac polar article makes the same distinction for the spin.
+What the type statement does not say. It does not say that the potential cannot affect the frame. It says that the potential cannot affect the frame *at the level of the logarithmic derivative*, that is, not through the additive term. The frame responds to the potential through the equation, because the equation relates the brackets to each other and a shift in one moves the others. The distinction is the difference between the coupling's location and its consequences, and the free Dirac polar article makes the same distinction for the spin.
 
-**A warning about the types.** The central scalars of the temporal slot and of the spatial slots are not the same type: the temporal slot's share is real and the spatial slots' share is imaginary, because the material connection's temporal coefficient is imaginary and its spatial coefficients are real. A table that assigns the connection to "the central imaginary bracket" is therefore right for the spatial slots and wrong for the temporal one, and the article does not draw such a table.
+A warning about the types. The central scalars of the temporal slot and of the spatial slots are not the same type: the temporal slot's share is real and the spatial slots' share is imaginary, because the material connection's temporal coefficient is imaginary and its spatial coefficients are real. A table that assigns the connection to "the central imaginary bracket" is therefore right for the spatial slots and wrong for the temporal one, and the article does not draw such a table.
 
 ## The Local Transformation Is a Phase Translation
 
@@ -118,7 +118,7 @@ so the local transformation is the translation of $\theta_{\mathrm{pha}}$ by $\v
 
 **Why it is exact.** $\digamma_{\mathrm{cph}}$ is central, so it passes to the left through the whole word and multiplies the leftmost factor; and the leftmost factor is the phase factor, whose argument is additive. No other factor is touched, because no other factor carries a central scalar.
 
-**What it says about the connection.** For a pure-connection, $A_{\imath}=\partial_{\imath}\Lambda$, the added term is $\frac{2\pi iϙ}{h}\partial_{\imath}\Lambda$, so
+What it says about the connection. For a pure-connection, $A_{\imath}=\partial_{\imath}\Lambda$, the added term is $\frac{2\pi iϙ}{h}\partial_{\imath}\Lambda$, so
 
 $$
 i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+\frac{2\pi i\,ϙ}{h}A_{\imath}
@@ -127,9 +127,9 @@ $$
 
 and the whole effect of the potential is absorbed by a reparameterisation of one coordinate. That is the polar statement of local invariance, and it is a statement about the angle and not about the field.
 
-**The finite statement and its one caveat.** For a finite shift the translated angle may leave the interval $(-\pi/2,\pi/2]$, and then the word's first factor is no longer in the chart's normal form: $e^{i(\vartheta+\vartheta_{\mathrm{cph}})}$ with the sum outside the range is invertible whose real part is negative, and the chart's phase factor is the one with positive real part. The excess is absorbed by the other factors, and the chart is therefore not closed under the symmetry group as a chart, although the field is. The article states the infinitesimal identity as the exact statement and records the range as a property of the coordinates.
+The finite statement and its one caveat. For a finite shift the translated angle may leave the interval $(-\pi/2,\pi/2]$, and then the word's first factor is no longer in the chart's normal form: $e^{i(\vartheta+\vartheta_{\mathrm{cph}})}$ with the sum outside the range is invertible whose real part is negative, and the chart's phase factor is the one with positive real part. The excess is absorbed by the other factors, and the chart is therefore not closed under the symmetry group as a chart, although the field is. The article states the infinitesimal identity as the exact statement and records the range as a property of the coordinates.
 
-**The contrast with the element form.** In the element form the local transformation multiplies the field by a central unit and that is that. In the chart the same operation is the motion of one coordinate, and the coordinate is the argument of the norm. The two statements are the same statement, and the second is the reason the operation is called a phase transformation.
+The contrast with the element form. In the element form the local transformation multiplies the field by a central unit and that is that. In the chart the same operation is the motion of one coordinate, and the coordinate is the argument of the norm. The two statements are the same statement, and the second is the reason the operation is called a phase transformation.
 
 ## The Equation in the Chart
 
@@ -144,9 +144,9 @@ $$
 
 that is: the second-order operator becomes the first-order brackets contracted with the units as the field's own frame sees them, $\tilde A^{-1}e_{\imath}^{\natural}\tilde A$. The identity is exact and it is the chart's version of the element form's statement that the covariant derivatives are central: the invertibles are conjugated by the field, the derivatives are not.
 
-**What the frame conjugation does.** The four units conjugated by $\tilde A$ are the field's own tetrad. The contraction is therefore a contraction with a *field-dependent* frame, and that is the chart's real content: the equation is the free one written in the field's frame, with the connection shifted. The free article's two displays — one real equation for the modulus and one traceless equation for the frame — are the two halves of that contraction, and the coupling shifts both.
+What the frame conjugation does. The four units conjugated by $\tilde A$ are the field's own tetrad. The contraction is therefore a contraction with a *field-dependent* frame, and that is the chart's real content: the equation is the free one written in the field's frame, with the connection shifted. The free article's two displays — one real equation for the modulus and one traceless equation for the frame — are the two halves of that contraction, and the coupling shifts both.
 
-**The mass term in the chart.** The invariant length is a function of the scale and of the four frame angles, and the chart makes two facts about it exact.
+The mass term in the chart. The invariant length is a function of the scale and of the four frame angles, and the chart makes two facts about it exact.
 
 *The rotor is what costs.* With the rotor trivial the length is the square of the scale,
 
@@ -159,9 +159,9 @@ for every rapidity and every boost axis, to $10^{-14}$ over random draws. The re
 
 *The rapidity costs nothing when the two axes are collinear.* With the rotor engaged and its axis parallel or antiparallel to the boost's axis, the ratio $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})/\varrho^{2}$ is independent of the rapidity: it is $0.7648$ at rapidity $0$, $2$, and $5$ alike for $\theta_{\mathrm{axr}}=0.7$. With the axes perpendicular the same angle gives $0.7648$ at zero rapidity, $0.7010$ at rapidity $1$, and $0.4401$ at rapidity $2$.
 
-**What the chart does not give.** The general value is not displayed here as a closed expression in the six angles: it is the scalar part of a product of four units, and its interpolation between the two limits above is the frame's business rather than the scale's. What the chart does give is the division: the mass term is the one object in the action that sees the frame's non-Lorentz part, and it sees it only through the angle between the rotor's axis and the boost's.
+What the chart does not give. The general value is not displayed here as a closed expression in the six angles: it is the scalar part of a product of four units, and its interpolation between the two limits above is the frame's business rather than the scale's. What the chart does give is the division: the mass term is the one object in the action that sees the frame's non-Lorentz part, and it sees it only through the angle between the rotor's axis and the boost's.
 
-**The constraint in the chart.** The trace of the equation is the covariant Lorenz condition, and in the chart it is one real equation among the eight:
+The constraint in the chart. The trace of the equation is the covariant Lorenz condition, and in the chart it is one real equation among the eight:
 
 $$
 \mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=0,
@@ -189,9 +189,9 @@ which is the statement that the covariant divergence of the word vanishes. The e
 
 ## Open Questions
 
-**Whether the chart's mass-term formula has a closed form in all six angular parameters.** The article states the exact reduction to $\mathrm{Sc}(\tilde u^{-2}\tilde U^{-2})$ and the exact value $\varrho^{2}$ on the trivial-rotor slice. The general expression is a product of two unit elements' squares and it is not displayed; whether it factorises into a rapidity part and an angle part is not settled here.
+Whether the chart's mass-term formula has a closed form in all six angular parameters. The article states the exact reduction to $\mathrm{Sc}(\tilde u^{-2}\tilde U^{-2})$ and the exact value $\varrho^{2}$ on the trivial-rotor slice. The general expression is a product of two unit elements' squares and it is not displayed; whether it factorises into a rapidity part and an angle part is not settled here.
 
-**Whether the constraint is the whole constraint.** The trace of the equation is one real equation. Whether the traceless part of the equation, together with it, is equivalent to the four real equations of the element form in every configuration — and not merely on the Lorenz surface — is the chart's version of the free article's question about the two displays, and it is not answered here.
+Whether the constraint is the whole constraint. The trace of the equation is one real equation. Whether the traceless part of the equation, together with it, is equivalent to the four real equations of the element form in every configuration — and not merely on the Lorenz surface — is the chart's version of the free article's question about the two displays, and it is not answered here.
 
 **The operator setting.** The article treats a constant connection and a general field. The operator setting, in which the connection is a function and the field strength has curvature, is the variational companion's subject, and the chart's treatment of a general connection is not attempted.
 

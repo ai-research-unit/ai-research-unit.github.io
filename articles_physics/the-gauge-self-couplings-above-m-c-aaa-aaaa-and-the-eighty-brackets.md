@@ -14,11 +14,11 @@ $$
 80\ \text{nonzero brackets of } 105\ \text{pairs}.\;}
 $$
 
-**One coupling, three-point and four-point vertices, and no free parameter anywhere in the expansion.** The vertex strengths are the structure constants, and **the structure constants are the group's and not the author's.**
+One coupling, three-point and four-point vertices, and no free parameter anywhere in the expansion. The vertex strengths are the structure constants, and the structure constants are the group's and not the author's.
 
 ## The Expansion
 
-**The field strength is $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}]$, and squaring it gives three terms.**
+The field strength is $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}]$, and squaring it gives three terms.
 
 $$
 \tfrac14\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}
@@ -27,49 +27,49 @@ $$
 +\underbrace{\tfrac14g_{4}^{2}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\operatorname{tr}[A_{\imath},A_{\jmath}][A_{\imath},A_{\jmath}]}_{AAAA}.
 $$
 
-**The first term is the propagator and carries no coupling.** The second and third carry $g_{4}$ and $g_{4}^{2}$; **their ratio is fixed by the same number**, which is what "one coupling" means at the level of Feynman rules.
+The first term is the propagator and carries no coupling. The second and third carry $g_{4}$ and $g_{4}^{2}$; their ratio is fixed by the same number, which is what "one coupling" means at the level of Feynman rules.
 
-**The factor $\tfrac14$ is the canonical normalisation, and it needs its basis printed beside it.** In the basis $\operatorname{tr}(t_{a}t_{b})=\delta_{ab}$ — the census's $t_{a}$ scaled by $\sqrt2$ — the row is $\tfrac14\operatorname{tr}F^{2}=\tfrac14\sum_{a}F_{a}F_{a}$, and the coefficients above are the component-form ones. **In the census's own basis, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, the same row is $\tfrac12\operatorname{tr}F^{2}$, and a display that writes $\tfrac14$ against a trace there is half the canonical value.** [The free parts](the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling.html) fixes the number once and prints the factor of two between the two bases. **No vertex below depends on which of the two is used**, because every strength is read as a ratio: $1$, $g_{4}$ and $g_{4}^{2}$.
+The factor $\tfrac14$ is the canonical normalisation, and it needs its basis printed beside it. In the basis $\operatorname{tr}(t_{a}t_{b})=\delta_{ab}$ — the census's $t_{a}$ scaled by $\sqrt2$ — the row is $\tfrac14\operatorname{tr}F^{2}=\tfrac14\sum_{a}F_{a}F_{a}$, and the coefficients above are the component-form ones. In the census's own basis, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, the same row is $\tfrac12\operatorname{tr}F^{2}$, and a display that writes $\tfrac14$ against a trace there is half the canonical value. [The free parts](the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling.html) fixes the number once and prints the factor of two between the two bases. No vertex below depends on which of the two is used, because every strength is read as a ratio: $1$, $g_{4}$ and $g_{4}^{2}$.
 
 ## The Triple Vertex
 
-**Written with the structure constants showing.**
+Written with the structure constants showing.
 
 $$
 \mathcal{L}_{AAA}=\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}g_{4}f_{abc}\,\bigl(\partial_{\imath}A_{a,\jmath}\bigr)A_{b,\imath}A_{c,\jmath},
 $$
 
-**one Lorentz structure and fifteen generators.** The vertex is antisymmetric in all three legs, because $f_{abc}$ is totally antisymmetric and the derivative sits on one leg only.
+one Lorentz structure and fifteen generators. The vertex is antisymmetric in all three legs, because $f_{abc}$ is totally antisymmetric and the derivative sits on one leg only.
 
-**The count is the count of nonzero structure constants.** $\mathrm{SU}(4)$ has fifteen generators and $\binom{15}{2}=105$ pairs; **eighty of those pairs have a nonzero commutator and twenty-five commute.** The eighty are the triple vertices' content, **and the twenty-five are the Cartan directions plus the pairs whose commutator vanishes.**
+The count is the count of nonzero structure constants. $\mathrm{SU}(4)$ has fifteen generators and $\binom{15}{2}=105$ pairs; eighty of those pairs have a nonzero commutator and twenty-five commute. The eighty are the triple vertices' content, and the twenty-five are the Cartan directions plus the pairs whose commutator vanishes.
 
-**Eighty is a realisation count and not an operator count.** It is the number of distinct arrays the vertex can carry; **it is one Lorentz structure with eighty group components**, and a reader who read it as eighty independent couplings would be counting the group's dimension as the theory's freedom.
+Eighty is a realisation count and not an operator count. It is the number of distinct arrays the vertex can carry; it is one Lorentz structure with eighty group components, and a reader who read it as eighty independent couplings would be counting the group's dimension as the theory's freedom.
 
 ## The Quartic Vertex
 
-**One Lorentz structure, and the count is pairs of generators.**
+One Lorentz structure, and the count is pairs of generators.
 
 $$
 \mathcal{L}_{AAAA}=\tfrac14g_{4}^{2}f_{abe}f_{cde}\,\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}A_{a,\imath}A_{b,\jmath}A_{c,\imath}A_{d,\jmath},
 $$
 
-**with $f_{abe}f_{cde}$ symmetric under the exchange of the two pairs.** The number of distinct such contractions is the number of symmetric pairs,
+with $f_{abe}f_{cde}$ symmetric under the exchange of the two pairs. The number of distinct such contractions is the number of symmetric pairs,
 
 $$
 \frac{15\cdot16}{2}=120 .
 $$
 
-**One hundred and twenty is again a realisation count.** It is the component count in the expansion, **and it is not a hundred and twenty quartic couplings**; the coupling is $g_{4}^{2}$ and there is one of it.
+One hundred and twenty is again a realisation count. It is the component count in the expansion, and it is not a hundred and twenty quartic couplings; the coupling is $g_{4}^{2}$ and there is one of it.
 
-**The quartic is the triple vertex squared, and that is the group's statement.** In a non-abelian theory the four-point vertex exists because the three-point one does: **$[A,A]^{2}$ is the square of $[A,A]$**, and its strength is fixed once the triple's is. **An abelian theory has neither**, which is why QED's photon has no self-coupling and this connection does.
+The quartic is the triple vertex squared, and that is the group's statement. In a non-abelian theory the four-point vertex exists because the three-point one does: **$[A,A]^{2}$ is the square of $[A,A]$**, and its strength is fixed once the triple's is. **An abelian theory has neither**, which is why QED's photon has no self-coupling and this connection does.
 
 ## What Is Not There
 
-**No $d_{abc}$ term at dimension four.** A symmetric structure constant $d_{abc}$ could in principle appear, **but in $\mathrm{SU}(4)$ the totally symmetric invariant at dimension four is not available for the cubic**, and the trace $\operatorname{tr}\{t_{a},t_{b}\}t_{c}$ vanishes for $\mathrm{SU}(N)$ with $N\ge3$ in the fundamental.
+No $d_{abc}$ term at dimension four. A symmetric structure constant $d_{abc}$ could in principle appear, but in $\mathrm{SU}(4)$ the totally symmetric invariant at dimension four is not available for the cubic, and the trace $\operatorname{tr}\{t_{a},t_{b}\}t_{c}$ vanishes for $\mathrm{SU}(N)$ with $N\ge3$ in the fundamental.
 
-**No $F^{3}$ and no Pauli term.** Both are dimension five or six and **the census stops at four**; [the boundary article](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices them.
+No $F^{3}$ and no Pauli term. Both are dimension five or six and **the census stops at four**; [the boundary article](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) prices them.
 
-**No photon and no gluon.** Above $M_{\mathrm{VR}}$ there is one connection and no residual subgroup; **the eight gluons and the photon are what the restructuring leaves behind**, and [the force content](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) says which kernel produces which.
+No photon and no gluon. Above $M_{\mathrm{VR}}$ there is one connection and no residual subgroup; the eight gluons and the photon are what the restructuring leaves behind, and [the force content](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html) says which kernel produces which.
 
 ## The Vertex Count in One Place
 
@@ -79,15 +79,15 @@ $$
 | $f_{abc}\,\partial A\,A\,A$ | $AAA$ | $80$ components | $g_{4}$ |
 | $f_{abe}f_{cde}\,A^{4}$ | $AAAA$ | $120$ pairs | $g_{4}^{2}$ |
 
-**Three structures, two vertices, one coupling.** The row that carries them is row $1$, **and it is the row with the largest downstream vertex content in the whole census**: five of the seven vertex types in [the tally](the-audit-above-m-c-every-constant-against-every-piece.html) trace to $g_{4}$.
+Three structures, two vertices, one coupling. The row that carries them is row $1$, and it is the row with the largest downstream vertex content in the whole census: five of the seven vertex types in [the tally](the-audit-above-m-c-every-constant-against-every-piece.html) trace to $g_{4}$.
 
 ## Why This Is One Force
 
-**The triple and quartic vertices are not two interactions.** They are the two orders at which one field strength's square is nonlinear, **and their strengths are related by the same $g_{4}$**: the quartic is $g_{4}^{2}$ because the cubic is $g_{4}$ and the square of a bracket carries the square of the coupling.
+The triple and quartic vertices are not two interactions. They are the two orders at which one field strength's square is nonlinear, and their strengths are related by the same $g_{4}$: the quartic is $g_{4}^{2}$ because the cubic is $g_{4}$ and the square of a bracket carries the square of the coupling.
 
-**The relation is testable and is the theory's signature.** A model with independent triple and quartic couplings would have two numbers where this has one; **measuring their ratio tests whether the connection is a connection** — that is, whether it is a gauge field at all.
+The relation is testable and is the theory's signature. A model with independent triple and quartic couplings would have two numbers where this has one; measuring their ratio tests whether the connection is a connection — that is, whether it is a gauge field at all.
 
-**And the eighty is a property of $\mathrm{SU}(4)$.** A different group would give a different bracket count with the same structure, **so the eighty is the group's fingerprint at the triple vertex**, and [the counts article](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html) collects it with the others.
+And the eighty is a property of $\mathrm{SU}(4)$. A different group would give a different bracket count with the same structure, so the eighty is the group's fingerprint at the triple vertex, and [the counts article](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html) collects it with the others.
 
 ## Checks
 
@@ -101,11 +101,11 @@ $$
 
 ## Summary
 
-**One row, $\tfrac14\sum_{a}F_{a}F_{a}$, contains a propagator, a triple vertex and a quartic vertex, with couplings $1$, $g_{4}$ and $g_{4}^{2}$.** The triple vertex carries the eighty nonzero structure constants of a hundred and five pairs; **the quartic carries a hundred and twenty symmetric pairs.**
+One row, $\tfrac14\sum_{a}F_{a}F_{a}$, contains a propagator, a triple vertex and a quartic vertex, with couplings $1$, $g_{4}$ and $g_{4}^{2}$. The triple vertex carries the eighty nonzero structure constants of a hundred and five pairs; the quartic carries a hundred and twenty symmetric pairs.
 
-**Both counts are realisation counts and neither is a count of couplings.** There is one coupling, **and the quartic's strength is the cube's squared** — which is what makes the connection a gauge field rather than three unrelated interactions.
+Both counts are realisation counts and neither is a count of couplings. There is one coupling, and the quartic's strength is the cube's squared — which is what makes the connection a gauge field rather than three unrelated interactions.
 
-**The eighty is $\mathrm{SU}(4)$'s fingerprint, and the absence of a photon and a gluon above $M_{\mathrm{VR}}$ is the statement that no residual subgroup has formed yet.**
+The eighty is $\mathrm{SU}(4)$'s fingerprint, and the absence of a photon and a gluon above $M_{\mathrm{VR}}$ is the statement that no residual subgroup has formed yet.
 
 ## Summary of Notation
 

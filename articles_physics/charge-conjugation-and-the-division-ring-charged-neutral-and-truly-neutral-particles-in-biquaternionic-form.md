@@ -52,11 +52,11 @@ It is linear, it is an automorphism, and its square is the identity: the two fac
 
 An element is written $Q=Q_L+Q_R$. The part $Q_L$ is the part of value $L$, the minus one, and $Q_R$ the part of value $R$, the plus one. That is the whole definition, and the values are exactly two. Every element is a sum of one part of each, only the zero element has both parts zero, a product takes the value of its right factor, and left multiplication keeps the value.
 
-**The conjugation keeps the value.** The fixed product is a single spatial unit, and it changes the value on its own. The coefficient conjugation changes the value too, since it conjugates the frame's phase $i$ and leaves the direction $\vec e_z$ alone. The two changes cancel, so the conjugation carries an $L$ element to an $L$ element. The older reading took the fixed product's own exchange for a flip of the value; the flip is the fixed product's, and not the operation's.
+The conjugation keeps the value. The fixed product is a single spatial unit, and it changes the value on its own. The coefficient conjugation changes the value too, since it conjugates the frame's phase $i$ and leaves the direction $\vec e_z$ alone. The two changes cancel, so the conjugation carries an $L$ element to an $L$ element. The older reading took the fixed product's own exchange for a flip of the value; the flip is the fixed product's, and not the operation's.
 
-That is also the physics: $C$ carries a left-handed particle to a left-handed antiparticle, and it is $CP$ that exchanges the two values. The companion article composes the multiplier with a module conjugation of its own rather than with the coefficient conjugation, and the two forms differ only by right multiplication by a constant element — the chirality, $-i\vec e_z$ up to a scalar. Right multiplication by a constant is a symmetry of the free equation, so **the two accounts are the same operation written twice and not two operations**; the element form is the one used here, and no disagreement is being reported.
+That is also the physics: $C$ carries a left-handed particle to a left-handed antiparticle, and it is $CP$ that exchanges the two values. The companion article composes the multiplier with a module conjugation of its own rather than with the coefficient conjugation, and the two forms differ only by right multiplication by a constant element — the chirality, $-i\vec e_z$ up to a scalar. Right multiplication by a constant is a symmetry of the free equation, so the two accounts are the same operation written twice and not two operations; the element form is the one used here, and no disagreement is being reported.
 
-**What the operation does to a representation, which is the part the element form makes checkable.** Conjugation by a unit is inner and moves no representation; the coefficient conjugation is the outer part. On $\mathrm{SU}(2)$ complex conjugation is inner, since $\bar q=jqj^{-1}$ for a unit quaternion, so the doublet is its own conjugate. On $\mathrm{SU}(4)$ it is outer, so the quartet and its conjugate are distinct. Testing the element form on the carrier confirms both: conjugation by $e_y$ sends $e_x\mapsto-e_x$, $e_y\mapsto+e_y$, $e_z\mapsto-e_z$, a rotation by $\pi$ about $e_y$, and it preserves the two chirality blocks $\tfrac12(1\pm ie_z)$. That is the algebra's own statement of the trichotomy above: the charged case is the one whose carrier notices the conjugation, and the neutral case is the one whose carrier does not.
+What the operation does to a representation, which is the part the element form makes checkable. Conjugation by a unit is inner and moves no representation; the coefficient conjugation is the outer part. On $\mathrm{SU}(2)$ complex conjugation is inner, since $\bar q=jqj^{-1}$ for a unit quaternion, so the doublet is its own conjugate. On $\mathrm{SU}(4)$ it is outer, so the quartet and its conjugate are distinct. Testing the element form on the carrier confirms both: conjugation by $e_y$ sends $e_x\mapsto-e_x$, $e_y\mapsto+e_y$, $e_z\mapsto-e_z$, a rotation by $\pi$ about $e_y$, and it preserves the two chirality blocks $\tfrac12(1\pm ie_z)$. That is the algebra's own statement of the trichotomy above: the charged case is the one whose carrier notices the conjugation, and the neutral case is the one whose carrier does not.
 
 **The two squares.** The conjugation squares to the identity: the coefficient conjugation is applied twice and the multiplier is applied twice, and each pair returns its argument.
 
@@ -78,9 +78,9 @@ The classification is a theorem of the algebra literature and is transcribed her
 | $\mathbb{H}$ | a product of invertibles, not central | the particle is interchanged with a distinct partner |
 | $\mathbb{C}$ | a product of invertibles | the module is related to its conjugate |
 
-**One test decides the case: whether the fixed product is central.** When it is, the inner automorphism it defines is the identity, the conjugation is the coefficient conjugation alone, and it fixes every element pointwise. When it is not, the inner automorphism is genuine, and an element outside its fixed set is carried to a different one.
+One test decides the case: whether the fixed product is central. When it is, the inner automorphism it defines is the identity, the conjugation is the coefficient conjugation alone, and it fixes every element pointwise. When it is not, the inner automorphism is genuine, and an element outside its fixed set is carried to a different one.
 
-**The three rings are not three forms of one algebra.** The two real ones name subalgebras of the biquaternion algebra, and the complex one names the algebra itself read over $\mathbb{C}$.
+The three rings are not three forms of one algebra. The two real ones name subalgebras of the biquaternion algebra, and the complex one names the algebra itself read over $\mathbb{C}$.
 
 ### The Three Cases
 
@@ -94,7 +94,7 @@ The classification is a theorem of the algebra literature and is transcribed her
 
 The square of the operation is the identity on the algebra, and two signs are in circulation in the literature. The section separates what the division ring fixes from what the representation fixes.
 
-**What the division ring fixes.** Only the form of the fixed product: central, or not. It fixes no sign on a state. Over a real division ring the conjugation is the coefficient conjugation and its square is the identity for that reason; over the other two the square is the identity because the fixed product is used twice and its square is central. In neither case does the division ring supply a minus sign.
+What the division ring fixes. Only the form of the fixed product: central, or not. It fixes no sign on a state. Over a real division ring the conjugation is the coefficient conjugation and its square is the identity for that reason; over the other two the square is the identity because the fixed product is used twice and its square is central. In neither case does the division ring supply a minus sign.
 
 **The one-sided square.** The right multiplication by $e_x$ squares to minus the argument, because $e_x^2=-e_t$. A minus sign at the level of a single one-sided action therefore comes from the square of the unit, and it belongs to that reading and not to the division ring. The minus sign the older presentation reports on a single chiral half is a statement of this kind, and it is not restated here: the object that carries it is a Pauli array, and no array is an element of this algebra.
 
@@ -124,18 +124,18 @@ The physics uses the trichotomy, not the other way round. Three classes of parti
 
 The dictionary is coarse and it is adequate. It says what the division ring is for: a particle can be its own antiparticle exactly when the module that carries it does not notice the conjugation, and that is exactly the case of the real division ring.
 
-**The criterion is the division ring, not the reality of the Lorentz field.** The Dirac field of $\mathrm{Spin}^{+}(1,3)$ is quaternionic for the electron as much as for the neutron, so the field alone does not separate the classes. What separates them is the ring of scalars of the module that carries it. Two particles with the same kind of field can therefore sit in different classes, and two with different fields can sit in the same one; the class is a property of the module and not of the representation.
+The criterion is the division ring, not the reality of the Lorentz field. The Dirac field of $\mathrm{Spin}^{+}(1,3)$ is quaternionic for the electron as much as for the neutron, so the field alone does not separate the classes. What separates them is the ring of scalars of the module that carries it. Two particles with the same kind of field can therefore sit in different classes, and two with different fields can sit in the same one; the class is a property of the module and not of the representation.
 
-**The elimination is complete for fermions and carries no information for neutral bosons.** A Dirac field is neutral exactly when the conjugation is trivial on its module, and the division ring decides that. For a real boson field the conjugation acts on the field without acting on a charge, so the division-ring criterion returns the real ring and adds nothing to the statement that the field is real.
+The elimination is complete for fermions and carries no information for neutral bosons. A Dirac field is neutral exactly when the conjugation is trivial on its module, and the division ring decides that. For a real boson field the conjugation acts on the field without acting on a charge, so the division-ring criterion returns the real ring and adds nothing to the statement that the field is real.
 
 ## The Biquaternion Reading
 
 The biquaternion algebra has two readings, and the trichotomy uses both. Read over $\mathbb{C}$, its scalars are $\mathbb{C}$, so the division ring of the module is $\mathbb{C}$: the charged case, by the table itself. Read as a **real** algebra, it carries two real subalgebras of real dimension four, and they carry the other two cases.
 
-- **The coefficient conjugation** fixes the subspace of real coefficients, $\mathbb{B}_{H}$. That subspace is a division ring isomorphic to $\mathbb{H}$, so a module over it has $\mathbb{H}$ for division ring: the neutral case.
-- **The charge conjugation** fixes the elements whose time and $y$ coefficients are real and whose $x$ and $z$ coefficients are imaginary. That set is a real subalgebra of real dimension four; it is not a division ring, since the two nonzero elements $\tfrac12(e_t+i\vec e_x)$ and $\tfrac12(e_t-i\vec e_x)$ multiply to zero; and its scalars are $\mathbb{R}$: the truly neutral case.
+- The coefficient conjugation fixes the subspace of real coefficients, $\mathbb{B}_{H}$. That subspace is a division ring isomorphic to $\mathbb{H}$, so a module over it has $\mathbb{H}$ for division ring: the neutral case.
+- The charge conjugation fixes the elements whose time and $y$ coefficients are real and whose $x$ and $z$ coefficients are imaginary. That set is a real subalgebra of real dimension four; it is not a division ring, since the two nonzero elements $\tfrac12(e_t+i\vec e_x)$ and $\tfrac12(e_t-i\vec e_x)$ multiply to zero; and its scalars are $\mathbb{R}$: the truly neutral case.
 
-**The third subalgebra is read off the conjugation.** It is written here as a fixed set and not by naming its basis, because the conjugation is the datum the article is about and the subalgebra is what that datum leaves alone. The two real forms are the two conjugations the algebra carries, one for each.
+The third subalgebra is read off the conjugation. It is written here as a fixed set and not by naming its basis, because the conjugation is the datum the article is about and the subalgebra is what that datum leaves alone. The two real forms are the two conjugations the algebra carries, one for each.
 
 ### The Axis Is a Property of the Basis
 
@@ -150,9 +150,9 @@ That is the whole of the axis. The change from one display to the other is the c
 
 The three cases are realised by the choice of the module the field is valued in.
 
-- **Charged fields** are carried by the algebra itself, read over $\mathbb{C}$. Their conjugation is the conjugate-linear map of the first section, and it relates the field to its conjugate.
-- **Neutral fields** are carried by the real-quaternion subspace $\mathbb{B}_{H}$, which is a division ring. Their conjugation is the non-trivial exchange of a particle with a distinct partner.
-- **Truly neutral fields** are carried by the fixed set of the conjugation. On it the conjugation is the identity, and the field is its own antiparticle, with the sign $\pm1$ allowed as a parity.
+- Charged fields are carried by the algebra itself, read over $\mathbb{C}$. Their conjugation is the conjugate-linear map of the first section, and it relates the field to its conjugate.
+- Neutral fields are carried by the real-quaternion subspace $\mathbb{B}_{H}$, which is a division ring. Their conjugation is the non-trivial exchange of a particle with a distinct partner.
+- Truly neutral fields are carried by the fixed set of the conjugation. On it the conjugation is the identity, and the field is its own antiparticle, with the sign $\pm1$ allowed as a parity.
 
 The interpretation is not a derivation, and it adds no field content. Its value is that it locates the three charge classes in the same algebra: the complex algebra carries the charged case, and its two real subalgebras of real dimension four carry the two neutral cases. The photon article's finding that the free photon is a real, self-conjugate field is the case of the real division ring; the neutron article's finding that the neutron is neutral but distinguishable from the antineutron is the case of the quaternionic one.
 
@@ -162,32 +162,32 @@ The interpretation is not a derivation, and it adds no field content. Its value 
 
 Each statement below is a computation and not an analogy.
 
-- **The conjugation on the element.** $Q_{\mathrm c}=-e_y\bar Qe_y$ is conjugate-linear, preserves products, and squares to the identity.
-- **The multiplier and the values.** The two-sided product $-e_yQe_y$ reverses the value, the coefficient conjugation reverses it as well, and the conjugation, being the two together, keeps it.
-- **The two signs.** The one-sided form is the right multiplication by $e_x$ and its square is minus the argument; the two-sided product squares to the identity. The sign is the square of the unit.
-- **The two fixed sets.** The fixed set of the coefficient conjugation is the real-quaternion subspace $\mathbb{B}_{H}$; the fixed set of the conjugation is a real subalgebra of real dimension four that is not a division ring.
+- The conjugation on the element. $Q_{\mathrm c}=-e_y\bar Qe_y$ is conjugate-linear, preserves products, and squares to the identity.
+- The multiplier and the values. The two-sided product $-e_yQe_y$ reverses the value, the coefficient conjugation reverses it as well, and the conjugation, being the two together, keeps it.
+- The two signs. The one-sided form is the right multiplication by $e_x$ and its square is minus the argument; the two-sided product squares to the identity. The sign is the square of the unit.
+- The two fixed sets. The fixed set of the coefficient conjugation is the real-quaternion subspace $\mathbb{B}_{H}$; the fixed set of the conjugation is a real subalgebra of real dimension four that is not a division ring.
 
 ### Transcribed, not derived
 
-- **The classification theorem.** The form of the fixed product is governed by the division ring of the module, and the three division rings give the three cases. The theorem is the algebra literature's, and the article organises the charge classes by it.
-- **The physical identifications.** The assignments — charged for the complex ring, neutral for the quaternionic one, truly neutral for the real one — are the standard reading of the classification. Their translation into the framework's presentation is the present article's contribution; the physics itself is not.
-- **The biquaternion realisation.** That the algebra is complex with $\mathbb{B}_{C}$ for centre, and that it carries a real-quaternion subspace and a real subalgebra of real type, is the corpus's own structure. Reading the three classes through those subalgebras is the article's organisation, not a theorem the algebra forces.
+- The classification theorem. The form of the fixed product is governed by the division ring of the module, and the three division rings give the three cases. The theorem is the algebra literature's, and the article organises the charge classes by it.
+- The physical identifications. The assignments — charged for the complex ring, neutral for the quaternionic one, truly neutral for the real one — are the standard reading of the classification. Their translation into the framework's presentation is the present article's contribution; the physics itself is not.
+- The biquaternion realisation. That the algebra is complex with $\mathbb{B}_{C}$ for centre, and that it carries a real-quaternion subspace and a real subalgebra of real type, is the corpus's own structure. Reading the three classes through those subalgebras is the article's organisation, not a theorem the algebra forces.
 
 ### Gap, left visible
 
-- **The conjugation is not intrinsic.** The operation needs the fixed product, and the fixed product is fixed only up to a scalar. The construction therefore does not derive the existence of charge conjugation from the division ring; it uses the division ring to classify a conjugation that is put in by hand.
-- **No intrinsic form of the conjugation inside the algebra.** The conjugation is the coefficient conjugation composed with the multiplier, and the multiplier is outside the Hermitian sector. A reading in which the operation were intrinsic to the algebra would need an element that the algebra supplies, and there is none.
-- **The dictionary between classes and division rings is structural, not functorial.** It says that the modules over the three rings realise the three cases. It does not give a map from a given state to its division ring.
+- The conjugation is not intrinsic. The operation needs the fixed product, and the fixed product is fixed only up to a scalar. The construction therefore does not derive the existence of charge conjugation from the division ring; it uses the division ring to classify a conjugation that is put in by hand.
+- No intrinsic form of the conjugation inside the algebra. The conjugation is the coefficient conjugation composed with the multiplier, and the multiplier is outside the Hermitian sector. A reading in which the operation were intrinsic to the algebra would need an element that the algebra supplies, and there is none.
+- The dictionary between classes and division rings is structural, not functorial. It says that the modules over the three rings realise the three cases. It does not give a map from a given state to its division ring.
 
 ## Open Questions
 
-**Is the neutrality of a field always the statement that its module is fixed by one of the two conjugations?** The neutron's neutrality is the quaternionic ring, which here is the statement that the module is fixed by the coefficient conjugation. The photon's self-conjugacy is the real ring, the statement that it is fixed by the charge conjugation. Whether every neutral field is of one of the two kinds, or whether a third kind exists that the division-ring classification does not see, is not settled by the theorem.
+Is the neutrality of a field always the statement that its module is fixed by one of the two conjugations? The neutron's neutrality is the quaternionic ring, which here is the statement that the module is fixed by the coefficient conjugation. The photon's self-conjugacy is the real ring, the statement that it is fixed by the charge conjugation. Whether every neutral field is of one of the two kinds, or whether a third kind exists that the division-ring classification does not see, is not settled by the theorem.
 
-**The conjugation and massive neutral fermions.** A Majorana field is neutral but carries mass. In the framework, the mass term relates the two parts of the subscript, and the coefficient conjugation exchanges the two values. A Dirac mass and a Majorana mass are therefore distinguished by the shape of the term — linear against antilinear — and not by the parts it joins. The companion computation stops at the free field, and the massive case is not done.
+The conjugation and massive neutral fermions. A Majorana field is neutral but carries mass. In the framework, the mass term relates the two parts of the subscript, and the coefficient conjugation exchanges the two values. A Dirac mass and a Majorana mass are therefore distinguished by the shape of the term — linear against antilinear — and not by the parts it joins. The companion computation stops at the free field, and the massive case is not done.
 
-**The charge-conjugation parity of truly neutral particles.** The $\pi_{0}$ has $C=+1$ and the phi meson has $C=-1$ despite both being $Ϙ=0$. In the algebra the sign is a sign of the fixed set — the identity on the module up to $\pm1$ — and where such a sign comes from is open.
+The charge-conjugation parity of truly neutral particles. The $\pi_{0}$ has $C=+1$ and the phi meson has $C=-1$ despite both being $Ϙ=0$. In the algebra the sign is a sign of the fixed set — the identity on the module up to $\pm1$ — and where such a sign comes from is open.
 
-**The two squares in higher-spin fields.** A one-sided action squares to minus the argument and a two-sided one to the argument itself. The corpus's higher-spin fields live in tensor powers of the algebra. Whether the distinction survives the tensor power, or whether the sign changes with the spin, is a test: take the two squares on a two-fold tensor power and compare.
+The two squares in higher-spin fields. A one-sided action squares to minus the argument and a two-sided one to the argument itself. The corpus's higher-spin fields live in tensor powers of the algebra. Whether the distinction survives the tensor power, or whether the sign changes with the spin, is a test: take the two squares on a two-fold tensor power and compare.
 
 **Coupling to connections.** A connection adds a connection to the field, and the conjugated field is charged under the conjugated connection. In the real-division-ring case a connection and its conjugate are the same connection; in the other two they are not. The consequence for the classification is that a truly neutral field can carry no charge under a connection that its own conjugate does not share, which is a constraint on which fields can be truly neutral in a local theory. The constraint is known in the physics and is not derived here.
 
@@ -304,9 +304,9 @@ The biquaternion algebra read over $\mathbb{C}$ has $\mathbb{C}$ for scalars, so
 ## Further Reading
 
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
-- B. L. van der Waerden, *Group Theory and Quantum Mechanics* (Springer, 1974), and R. Brauer and H. Weyl, "Spinors in $n$ dimensions," *American Journal of Mathematics* **57** (1935) 425–449, for spinors over the division rings $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$.
-- M. F. Atiyah, R. Bott and A. Shapiro, "Clifford modules," *Topology* **3** (1964) 3–38, for the classification of real and complex Clifford algebras and their division rings.
+- B. L. van der Waerden, *Group Theory and Quantum Mechanics* (Springer, 1974), and R. Brauer and H. Weyl, "Spinors in $n$ dimensions," *American Journal of Mathematics* 57 (1935) 425–449, for spinors over the division rings $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$.
+- M. F. Atiyah, R. Bott and A. Shapiro, "Clifford modules," *Topology* 3 (1964) 3–38, for the classification of real and complex Clifford algebras and their division rings.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the intrinsic order-two maps and the pseudoautomorphism of a Clifford algebra.
-- P. K. Rashevskii, "The theory of spinors," *Uspekhi Matematicheskikh Nauk* **10** (1955) 3–110 (*American Mathematical Society Translations* (2) **6** (1957) 1–110), for the classification of the fundamental automorphisms.
-- V. V. Varlamov, "Spinor Structure and Internal Symmetries," *International Journal of Theoretical Physics* **54** (2015) 3533–3576 (arXiv:1409.1400), for the division-ring trichotomy of the charge-conjugation pseudoautomorphism and the charged, neutral and truly neutral classes.
+- P. K. Rashevskii, "The theory of spinors," *Uspekhi Matematicheskikh Nauk* 10 (1955) 3–110 (*American Mathematical Society Translations* (2) 6 (1957) 1–110), for the classification of the fundamental automorphisms.
+- V. V. Varlamov, "Spinor Structure and Internal Symmetries," *International Journal of Theoretical Physics* 54 (2015) 3533–3576 (arXiv:1409.1400), for the division-ring trichotomy of the charge-conjugation pseudoautomorphism and the charged, neutral and truly neutral classes.
 - Companion articles: [The CPT Theorem in Biquaternionic Form](the-cpt-theorem-in-biquaternionic-form.html); [The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form](the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form.html); [The Photon in Biquaternionic Form](the-photon-in-biquaternionic-form.html); [The Neutron in Biquaternionic Form](the-neutron-in-biquaternionic-form.html); [The Neutrino and Majorana Fermions in Biquaternionic Form](the-neutrino-and-majorana-fermions-in-biquaternionic-form.html); *Real Spinors and Reality Conditions on the Biquaternion Algebra with Hermitian Adjoint*; *Clifford Algebra Representation*; *The Brauer Wall Group and the Eightfold Way*.

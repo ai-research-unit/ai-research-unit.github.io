@@ -19,19 +19,19 @@ $$
 \boxed{\;\Bigl[\,hW^+W_{-}\,\Bigr]=\frac{2M_W^2}{v},\qquad \Bigl[\,hZZ\,\Bigr]=\frac{M_Z^2}{v},\qquad \frac{[hW^+W_{-}]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W\;}
 $$
 
-**Why the two coefficients look unequal in one reading and equal in the other.** This is the one place in the category where a normalisation convention creates an apparent physical discrepancy. Writing the $ZZ$ term with the conventional $\tfrac12$ puts a factor of two into the coupling, so both couplings read $2M_V^2/v$; writing it without the $\tfrac12$ takes the factor out, so the coefficients read $2$ and $1$. The corpus uses the first convention, and the section below separates the convention from the physics.
+Why the two coefficients look unequal in one reading and equal in the other. This is the one place in the category where a normalisation convention creates an apparent physical discrepancy. Writing the $ZZ$ term with the conventional $\tfrac12$ puts a factor of two into the coupling, so both couplings read $2M_V^2/v$; writing it without the $\tfrac12$ takes the factor out, so the coefficients read $2$ and $1$. The corpus uses the first convention, and the section below separates the convention from the physics.
 
 **The standing.** Both pieces are standard and the corpus's own table is [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html), which prints $g_{hWW}=2M_W^2/v$ and $g_{hZZ}=2M_Z^2/v$. This article derives both from one line and shows why the photon is absent.
 
 ## The One Line They Come From
 
-**The scalar kinetic term in the unitary chart.**
+The scalar kinetic term in the unitary chart.
 
 $$
 -\sum_\mu(D_\mu H)^\dagger(D_\mu H)\supset-\frac{(v+h)^2}{8}\Bigl[g^2(W_1^2+W_2^2)+(gW_3-g_{\mathrm Y}B)^2\Bigr] .
 $$
 
-**The linear level of the square.** Writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
+The linear level of the square. Writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
 
 $$
 -\frac{vh}{4}\Bigl[2g^2W_{+,\mu} W^{-\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
@@ -39,9 +39,9 @@ $$
 
 where $W_1^2+W_2^2=2W_{+}W_{-}$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.
 
-**Reading off the two couplings.** The charged piece is $-\frac{g^2v}{2}hW^+W_{-}$, so with the convention $\mathcal{L}\supset-g_{hWW}hW^+W_{-}$ the coupling is $g^2v/2$. The neutral piece is $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZ^2$, so with the convention $\mathcal{L}\supset-\frac12g_{hZZ}hZ^2$ the coupling is $\frac{(g^2+g_{\mathrm Y}^2)v}{2}$.
+Reading off the two couplings. The charged piece is $-\frac{g^2v}{2}hW^+W_{-}$, so with the convention $\mathcal{L}\supset-g_{hWW}hW^+W_{-}$ the coupling is $g^2v/2$. The neutral piece is $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZ^2$, so with the convention $\mathcal{L}\supset-\frac12g_{hZZ}hZ^2$ the coupling is $\frac{(g^2+g_{\mathrm Y}^2)v}{2}$.
 
-**Both are $2M_V^2/v$, and the arithmetic is one line each.**
+Both are $2M_V^2/v$, and the arithmetic is one line each.
 
 $$
 \frac{g^2v}{2}=2\,\frac{g^2v^2}{4v}=\frac{2M_W^2}{v},
@@ -51,9 +51,9 @@ $$
 
 ## The Convention That Creates the Appearance of a Discrepancy
 
-**Two ways of writing one vertex.** For a real field the vertex from $\frac12c\,hZ_\mu Z_\nu$ is $ic\,g_{\mu\nu}$, and the vertex from $c'\,hZ_\mu Z_\nu$ is $2ic'g_{\mu\nu}$. The same Lagrangian term therefore carries a coupling that differs by a factor of two between the two conventions.
+Two ways of writing one vertex. For a real field the vertex from $\frac12c\,hZ_\mu Z_\nu$ is $ic\,g_{\mu\nu}$, and the vertex from $c'\,hZ_\mu Z_\nu$ is $2ic'g_{\mu\nu}$. The same Lagrangian term therefore carries a coupling that differs by a factor of two between the two conventions.
 
-**The two normalisations, stated once and kept apart.**
+The two normalisations, stated once and kept apart.
 
 | Reading | $hW^+W_{-}$ | $hZZ$ |
 |---|---|---|
@@ -62,13 +62,13 @@ $$
 
 The charged row has no $\tfrac12$ because $W_{+}$ and $W_{-}$ are distinct fields, so the two ways of writing it coincide. The neutral row has one because $Z$ is its own conjugate, so the $\tfrac12$ convention and the coefficient convention differ by two.
 
-**Why the W's coefficient is twice the Z's.** In units of $M^2/v$ the two coefficients are $2$ and $1$. That is the factor of two this article's title names: it is not a discrepancy but the statement that the charged pair contributes two real fields to the square and the $Z$ contributes one.
+Why the W's coefficient is twice the Z's. In units of $M^2/v$ the two coefficients are $2$ and $1$. That is the factor of two this article's title names: it is not a discrepancy but the statement that the charged pair contributes two real fields to the square and the $Z$ contributes one.
 
-**The physical statement, in either reading.** The coefficients are $2M_W^2/v$ and $M_Z^2/v$; the $\tfrac12$-normalised couplings are twice each mass squared over $v$; and the two readings are the same Lagrangian.
+The physical statement, in either reading. The coefficients are $2M_W^2/v$ and $M_Z^2/v$; the $\tfrac12$-normalised couplings are twice each mass squared over $v$; and the two readings are the same Lagrangian.
 
 ## Why the Photon Does Not Appear
 
-**The charge of the vacuum is zero.** The combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$. The photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, and the mass matrix has $A$ as its null direction. A term $h\,A_\mu A_\mu$ would require the vacuum to carry charge, which it does not.
+The charge of the vacuum is zero. The combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$. The photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, and the mass matrix has $A$ as its null direction. A term $h\,A_\mu A_\mu$ would require the vacuum to carry charge, which it does not.
 
 **No $h\gamma Z$ either.** The neutral mass matrix is rank one: it is the outer product of one vector with itself. A rank-one matrix has no off-diagonal term between its eigenvector and its null direction, so the mixed piece is absent for the same reason that the photon mass is absent.
 
@@ -85,9 +85,9 @@ $$
 
 The first compares the coefficients in $\mathcal{L}$; the second compares the $\tfrac12$-normalised couplings. They differ by the factor of two of the neutral row, and each is $\rho\cos^2\theta_W$ with $\rho=1$ once the comparison is made at the same level.
 
-**Why the custodial relation appears twice.** The ratio of the couplings is the ratio of the masses squared, and the ratio of the masses is the statement $\rho=1$ of [Custodial Symmetry and the Rho Parameter](custodial-symmetry-and-the-rho-parameter.html). The two statements are one, seen on the mass pieces and on the couplings.
+Why the custodial relation appears twice. The ratio of the couplings is the ratio of the masses squared, and the ratio of the masses is the statement $\rho=1$ of [Custodial Symmetry and the Rho Parameter](custodial-symmetry-and-the-rho-parameter.html). The two statements are one, seen on the mass pieces and on the couplings.
 
-**What a deviation would mean.** A scalar multiplet with a different isospin would change both the ratio of the masses and the ratio of the couplings, and it would do so by the same factor. The measurement of the two $hVV$ couplings is therefore a second, independent measurement of $\rho$.
+What a deviation would mean. A scalar multiplet with a different isospin would change both the ratio of the masses and the ratio of the couplings, and it would do so by the same factor. The measurement of the two $hVV$ couplings is therefore a second, independent measurement of $\rho$.
 
 ## Checks
 

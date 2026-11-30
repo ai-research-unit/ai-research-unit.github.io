@@ -13,7 +13,7 @@ $$
 \tilde\Xi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
 $$
 
-**Why twelve and not nine.** Nine species have a mass and three do not. All twelve propagate. A list that gives a field a coupling to a current and no free term is not a Lagrangian, and the count of kinetic pieces is the count of fields and not the count of masses.
+Why twelve and not nine. Nine species have a mass and three do not. All twelve propagate. A list that gives a field a coupling to a current and no free term is not a Lagrangian, and the count of kinetic pieces is the count of fields and not the count of masses.
 
 **The answer.**
 
@@ -34,13 +34,13 @@ $$
 | $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $i\bar\ell\gamma_\mu\partial_\mu\ell$ |
 | $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $i\bar\nu_L\gamma_\mu\partial_\mu\nu_L$ |
 
-**The coefficient is one for all twelve.** This is the one place in the list where twelve rows share a coefficient, and the coefficient is fixed by the canonical anticommutator rather than measured. It is why the twelve can be written as one sum and still counted as twelve rows: [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts canonical terms, and a canonical term with unit coefficient is still a term.
+The coefficient is one for all twelve. This is the one place in the list where twelve rows share a coefficient, and the coefficient is fixed by the canonical anticommutator rather than measured. It is why the twelve can be written as one sum and still counted as twelve rows: [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts canonical terms, and a canonical term with unit coefficient is still a term.
 
-**The colour sum is inside one piece.** A quark kinetic term summed over three colours is one row, because the three colours share one coefficient and one mass. The same convention makes the six flavours of the up type one row and the six of the down type one row.
+The colour sum is inside one piece. A quark kinetic term summed over three colours is one row, because the three colours share one coefficient and one mass. The same convention makes the six flavours of the up type one row and the six of the down type one row.
 
 ## The Difference Between the Nine and the Three
 
-**The nine are Dirac, the three are Weyl.**
+The nine are Dirac, the three are Weyl.
 
 $$
 i\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f
@@ -50,7 +50,7 @@ $$
 
 **Why the difference.** A Dirac field has two chiral components and a mass term couples them. A neutrino in this content has one, because there is no right-handed neutrino to couple to. The kinetic term survives the loss of the second component; the mass term does not.
 
-**Why the difference is not a defect.** The kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group: $\nu_L$ has $Q=0$ and no colour, so $i\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\nu_L$ is invariant. It is the *mass* term that the content forbids, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows that the exclusion is a statement about the unbroken theory and not about this piece.
+Why the difference is not a defect. The kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group: $\nu_L$ has $Q=0$ and no colour, so $i\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\nu_L$ is invariant. It is the *mass* term that the content forbids, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows that the exclusion is a statement about the unbroken theory and not about this piece.
 
 **The projector is idempotent.** $\tfrac12(1-\gamma_5)$ squares to itself, so writing the Weyl piece with the projector twice would give the same term; the display uses it once, which is why the factor is $\tfrac12$ and not $\tfrac14$.
 
@@ -70,9 +70,9 @@ $$
 9\times2+3\times1=21 .
 $$
 
-**Why the currents matter here rather than in the interaction articles.** Each interaction piece of the list couples one of these currents to one connection: the photon to $j_V$ with the charge as coefficient, the gluon to the colour current, the $Z$ to a fixed combination of $j_V$ and $j_A$, and the $W$ to the left-handed charged current. The kinetic pieces are what make the currents conserved, and current conservation is what the Ward identities of the gauge sector need.
+Why the currents matter here rather than in the interaction articles. Each interaction piece of the list couples one of these currents to one connection: the photon to $j_V$ with the charge as coefficient, the gluon to the colour current, the $Z$ to a fixed combination of $j_V$ and $j_A$, and the $W$ to the left-handed charged current. The kinetic pieces are what make the currents conserved, and current conservation is what the Ward identities of the gauge sector need.
 
-**The axial current is not conserved by the mass.** $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
+The axial current is not conserved by the mass. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
 
 ## Why the Pieces Are Not Nine
 
@@ -80,7 +80,7 @@ $$
 
 **The counting argument.** The forty-seven is a count of the terms of one Lagrangian. A term that couples $\bar\nu$ to $e$ and $W$ is in the list, and a term that propagates $\nu$ is not; the second is required for the first to be usable. The asymmetry would also show up in the count of parameters: the three neutrino kinetic pieces carry no parameter, so deleting them would remove three rows and no constants, and the parameter map of [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) would be unchanged while the piece count fell to forty-six.
 
-**The one reading under which nine is correct.** If the census counted only pieces with free parameters, the neutrino kinetics, the photon kinetic, the gluon kinetic and the $W$ kinetic would all be excluded, and the count would be a count of parameters in disguise. The category does not use that convention, and it says so once in the census rule.
+The one reading under which nine is correct. If the census counted only pieces with free parameters, the neutrino kinetics, the photon kinetic, the gluon kinetic and the $W$ kinetic would all be excluded, and the count would be a count of parameters in disguise. The category does not use that convention, and it says so once in the census rule.
 
 ## Checks
 

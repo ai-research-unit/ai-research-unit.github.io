@@ -485,14 +485,14 @@ The biquaternionic formulation pays no such price, because it eliminates nothing
 **A fourth route: the matrix form, and what makes it work.** The arrays printed in this subsection are the object of the subsection: it reports an external display and compares that display with the element form of this article, so the arrays are shown and nothing of this article is computed with them. Daniel Henry Gottlieb writes the same system as a single **matrix** equation, in which the field is a $4 \times 4$ matrix and the divergence is a column of operators acting on it. In his units and conventions (the speed of light divided out, Heaviside–Lorentz, metric inertia $(-,+,+,+)$, $r'_t$ the time coordinate) the real anti-self-adjoint operator of the Lorentz law and its dual are
 
 $$
-F = \begin{pmatrix} 0 & \vec E^{\mathsf T} \ \vec E & -[\vec B]_\times \end{pmatrix}, \qquad
-F^* = \begin{pmatrix} 0 & -\vec B^{\mathsf T} \ -\vec B & -[\vec E]_\times \end{pmatrix},
+F = \begin{pmatrix} 0 & \vec E^{\mathsf T} \\ \vec E & -[\vec B]_\times \end{pmatrix}, \qquad
+F^* = \begin{pmatrix} 0 & -\vec B^{\mathsf T} \\ -\vec B & -[\vec E]_\times \end{pmatrix},
 $$
 
 with $[\vec a]_\times$ the matrix of $\vec w \mapsto \vec a \times \vec w$; the paper writes the lower-right block of $F$ as $\times\vec B$, whose action is $\vec w\mapsto\vec w\times\vec B = -[\vec B]_\times\vec w$, which is the same object. The complexification $cF := F - iF^*$ is the matrix of a single complex three-vector,
 
 $$
-cF = \begin{pmatrix} 0 & \vec N^{\mathsf T} \ \vec N & i[\vec N]_\times \end{pmatrix}, \qquad \vec N = \vec E + i\vec B,
+cF = \begin{pmatrix} 0 & \vec N^{\mathsf T} \\ \vec N & i[\vec N]_\times \end{pmatrix}, \qquad \vec N = \vec E + i\vec B,
 $$
 
 where $\vec N$ is the Riemann–Silberstein vector of *The Field-Strength Biquaternion* above, written with the constants carried, the fields in units of $\vec E$ and $\vec H$ in units of $\vec E/c$; the letter $\vec A$ is reserved in this article for the vector potential and is not used here.
@@ -500,9 +500,9 @@ where $\vec N$ is the Riemann–Silberstein vector of *The Field-Strength Biquat
 and with the operator column $(-\partial/\partial r'_t, \vec\nabla_\Phi)^{\mathsf T}$ read entry by entry against the matrix — each operator differentiating the matrix entry beside it — the four equations become the three statements
 
 $$
-F\begin{pmatrix} -\partial/\partial r'_t \ \vec\nabla_\Phi \end{pmatrix} = \begin{pmatrix} \rho \ \vec J \end{pmatrix}, \qquad
-F^*\begin{pmatrix} -\partial/\partial r'_t \ \vec\nabla_\Phi \end{pmatrix} = \begin{pmatrix} -\mathrm{div}\,\vec B \ \partial/\partial r'_t\vec B + \mathrm{rot}\,\vec E \end{pmatrix}, \qquad
-cF\begin{pmatrix} -\partial/\partial r'_t \ \vec\nabla_\Phi \end{pmatrix} = \begin{pmatrix} \rho \ \vec J \end{pmatrix}.
+F\begin{pmatrix} -\partial/\partial r'_t \\ \vec\nabla_\Phi \end{pmatrix} = \begin{pmatrix} \rho \\ \vec J \end{pmatrix}, \qquad
+F^*\begin{pmatrix} -\partial/\partial r'_t \\ \vec\nabla_\Phi \end{pmatrix} = \begin{pmatrix} -\mathrm{div}\,\vec B \\ \partial/\partial r'_t\vec B + \mathrm{rot}\,\vec E \end{pmatrix}, \qquad
+cF\begin{pmatrix} -\partial/\partial r'_t \\ \vec\nabla_\Phi \end{pmatrix} = \begin{pmatrix} \rho \\ \vec J \end{pmatrix}.
 $$
 
 The first holds identically, because it is the two definitions $\rho = \mathrm{div}\,\vec E$ and $\vec J = \mathrm{rot}\,\vec B - \partial/\partial r'_t\vec E$; the second vanishes exactly when the two homogeneous laws hold; so the third, the paper's one equation, holds exactly when the Maxwell system holds. Recomputing the three on fields built from potentials, $\vec B = \mathrm{rot}\,\vec A$ and $\vec E = -\partial/\partial r'_t\vec A - \vec\nabla_\Phi\xi_{\mathrm{scp}}$, gives agreement to $6 \times 10^{-17}$ for the first and the third and $1 \times 10^{-17}$ for the vanishing of the second, and on a field that violates the homogeneous laws the discrepancy in the third is exactly $i\left(\mathrm{div}\,\vec B,\; -(\partial/\partial r'_t\vec B + \mathrm{rot}\,\vec E)\right)$, so the equivalence is exact rather than numerical coincidence. The paper also records the version of the same equation for the four fields $\vec E, \vec B, \vec D, \vec H$, in which $\vec D + i\vec B$ occupies the vector slots: the shape of the matrix is unchanged, but the paper notes that the square of that matrix is no longer a multiple of the identity — as it is for the form above, where $cF^2 = \langle\vec N,\vec N\rangle I$ — and that this property singles out the first form among all matrices of the second. Both statements were checked: $cF^2 = \langle\vec N,\vec N\rangle I$ exactly, and the second form's square misses a multiple of the identity by at least $14$ over $100$ random pairs of vectors.
@@ -510,7 +510,7 @@ The first holds identically, because it is the two definitions $\rho = \mathrm{d
 **The dual form, and why it holds.** The equation has a dual in which the matrix carries the operators and the vector carries the field. With
 
 $$
-c\nabla := \begin{pmatrix} 0 & \vec\nabla_\Phi^{\mathsf T} \ \vec\nabla_\Phi & i[\vec\nabla_\Phi]_\times \end{pmatrix},
+c\nabla := \begin{pmatrix} 0 & \vec\nabla_\Phi^{\mathsf T} \\ \vec\nabla_\Phi & i[\vec\nabla_\Phi]_\times \end{pmatrix},
 $$
 
 the system reads $(\partial/\partial r'_t I - c\nabla)\left(0,\; -\overline{\vec E + i\vec B}\right)^{\mathsf T} = \left(\rho,\; \vec J\right)^{\mathsf T}$, again exactly equivalent, and the two forms are one construction seen from two sides: in the first the matrix is the field and the column the operators, in the second the matrix is the operators and the column the field. Recomputing this form on the same fields gives agreement to machine precision, with one caveat of transcription: the conjugate bar in the column is required. Without it the scalar row still gives $\rho$ and the vector rows are wrong, which is how the formula extracts from the source and is why it is not stated here without the bar.

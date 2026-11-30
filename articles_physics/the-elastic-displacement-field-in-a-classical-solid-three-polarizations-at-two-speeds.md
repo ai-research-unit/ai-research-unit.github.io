@@ -5,11 +5,11 @@
 
 ## Introduction
 
-The other sections of this subcategory classify classical effects by the spin of the carrier that produces them. The spin-zero effects are those of a structureless point: a central energy, a vector position, no internal direction. The spin-$\tfrac12$ effects are those of intrinsic magnetism, where the orientation is a rotor and not a direction. The other-spin effects are those of a quadrupole, where the object needed is a symmetric traceless tensor. This article supplies the missing case. **The configuration of a classical solid is a material vector, and the material vector is the spin-one carrier.** Its plane waves come in three polarizations, at two speeds, and the two speeds are fixed by the two Lamé moduli.
+The other sections of this subcategory classify classical effects by the spin of the carrier that produces them. The spin-zero effects are those of a structureless point: a central energy, a vector position, no internal direction. The spin-$\tfrac12$ effects are those of intrinsic magnetism, where the orientation is a rotor and not a direction. The other-spin effects are those of a quadrupole, where the object needed is a symmetric traceless tensor. This article supplies the missing case. The configuration of a classical solid is a material vector, and the material vector is the spin-one carrier. Its plane waves come in three polarizations, at two speeds, and the two speeds are fixed by the two Lamé moduli.
 
-The claim is not that a three-component field has three modes because it has three components. A three-component field can be constrained to two, as the Maxwell field is; it can be given a mass and keep three, as the Proca field does. What the article shows is that the elastic field takes the second route for a reason the algebra names: **the triad of polarization directions is a basis of the adjoint**, the three-dimensional representation that the algebra carries on its own vector part, and the split of that triad by the wavevector into one longitudinal and two transverse directions is the split of the adjoint by a unit vector.
+The claim is not that a three-component field has three modes because it has three components. A three-component field can be constrained to two, as the Maxwell field is; it can be given a mass and keep three, as the Proca field does. What the article shows is that the elastic field takes the second route for a reason the algebra names: the triad of polarization directions is a basis of the adjoint, the three-dimensional representation that the algebra carries on its own vector part, and the split of that triad by the wavevector into one longitudinal and two transverse directions is the split of the adjoint by a unit vector.
 
-The article also records an asymmetry that is easy to miss. The displacement is spin one, and yet the spin-one piece of its *gradient* is not a dynamical variable. The gradient of a vector splits into a dilatation, a local rotation and a shear, of dimension $1$, $3$ and $5$. The elastic energy of an isotropic solid contains the first and the third and not the second. **A rigid infinitesimal rotation costs no elastic energy, so the spin-one piece of the gradient is a gauge direction, while the spin-one field itself is the mode that propagates.** The two statements agree because the rotation that is gauged away is exactly the rotation that acts on the polarization triad.
+The article also records an asymmetry that is easy to miss. The displacement is spin one, and yet the spin-one piece of its *gradient* is not a dynamical variable. The gradient of a vector splits into a dilatation, a local rotation and a shear, of dimension $1$, $3$ and $5$. The elastic energy of an isotropic solid contains the first and the third and not the second. A rigid infinitesimal rotation costs no elastic energy, so the spin-one piece of the gradient is a gauge direction, while the spin-one field itself is the mode that propagates. The two statements agree because the rotation that is gauged away is exactly the rotation that acts on the polarization triad.
 
 The treatment is classical and non-quantum throughout, in the setting fixed by the companion article *The Central-Scalar Limit of Classical Mechanics in Biquaternionic Form*: time is carried by the central imaginary direction $ie_t$, positions and displacements are real pure quaternions in the material sector $\mathbb{B}_{\Phi}$, and the only bracket used is the Poisson bracket. No quantum constant appears anywhere in the article.
 
@@ -30,7 +30,7 @@ The scalar data are central, as they are everywhere in this subcategory. The mas
 
 ### Why the Vector Is Spin One
 
-A rotation acts on the algebra by the adjoint action $R_Q(\tilde X)=Q\tilde XQ^{*}$. On the vector part it acts by conjugation, it maps the three-dimensional space to itself, and it returns to the identity after $2\pi$: a material vector is a weight-one object. **The vector part of $\mathbb{B}_{\Phi}$ is the adjoint representation of the rotation algebra, and its real dimension is three.** The three directions $\vec e_{x},\vec e_{y},\vec e_{z}$ are the three states of the carrier, and the dimension is not an accident of three-dimensional space but the dimension of the representation the algebra carries.
+A rotation acts on the algebra by the adjoint action $R_Q(\tilde X)=Q\tilde XQ^{*}$. On the vector part it acts by conjugation, it maps the three-dimensional space to itself, and it returns to the identity after $2\pi$: a material vector is a weight-one object. The vector part of $\mathbb{B}_{\Phi}$ is the adjoint representation of the rotation algebra, and its real dimension is three. The three directions $\vec e_{x},\vec e_{y},\vec e_{z}$ are the three states of the carrier, and the dimension is not an accident of three-dimensional space but the dimension of the representation the algebra carries.
 
 This is the same identification that the article on integer-spin quantization makes for the polarization index of a massive vector field. The present article uses it in the classical, non-quantum limit, where the three states are the three directions in which a point of the solid can be displaced.
 
@@ -76,7 +76,7 @@ D\vec u+\vec u\,D=-2\theta\,e_t,
 D\vec u-\vec u\,D=2\,\nabla\times\vec u .
 $$
 
-The sum is a central scalar and the difference is a vector. **The algebra reaches the dilatation through its symmetric product and the local rotation through its antisymmetric product, and it reaches nothing else.** The shear is a symmetric traceless tensor, and a tensor of that kind is not an element of the algebra; it enters the theory through the invariant $\Sigma_{\imath\jmath}\Sigma_{\imath\jmath}$, which is a central scalar, and this is the reason the quadrupole belongs to the neighbouring section on other spins rather than to this one.
+The sum is a central scalar and the difference is a vector. The algebra reaches the dilatation through its symmetric product and the local rotation through its antisymmetric product, and it reaches nothing else. The shear is a symmetric traceless tensor, and a tensor of that kind is not an element of the algebra; it enters the theory through the invariant $\Sigma_{\imath\jmath}\Sigma_{\imath\jmath}$, which is a central scalar, and this is the reason the quadrupole belongs to the neighbouring section on other spins rather than to this one.
 
 The sector placement follows the same lines. The divergence lands on $e_t$ and is Hermitian, so the dilatation is informational; the curl lands on the vector directions and is anti-Hermitian, so the local rotation is material. A solid in motion therefore exchanges the two sectors through its gradient, in the manner of the harmonic oscillator of this subcategory.
 
@@ -93,7 +93,7 @@ $$
 
 with $K$ the bulk modulus. The cross term between $\Sigma$ and the trace vanishes because $\Sigma$ is traceless, and the local rotation does not appear at all.
 
-**The energy is the price of volume change plus the price of shape change at fixed volume.** The bulk modulus prices the spin-zero piece and the shear modulus prices the spin-two piece. The spin-one piece of the gradient is free: a body rotated as a whole stores no energy, and neither does an infinitesimal rotation added locally. That is the elastic statement of a gauge freedom, and it is why a continuum with nine gradient components per point has six dynamical ones.
+The energy is the price of volume change plus the price of shape change at fixed volume. The bulk modulus prices the spin-zero piece and the shear modulus prices the spin-two piece. The spin-one piece of the gradient is free: a body rotated as a whole stores no energy, and neither does an infinitesimal rotation added locally. That is the elastic statement of a gauge freedom, and it is why a continuum with nine gradient components per point has six dynamical ones.
 
 The stress is the derivative of the energy with respect to the strain, $\sigma_{\imath\jmath}=K\theta\,\delta_{\imath\jmath}+2\mu\Sigma_{\imath\jmath}$, and it inherits the same absence: no term carries $\Omega$.
 
@@ -122,7 +122,7 @@ $$
 \hat\epsilon=\sum_{\imath}\epsilon_{\imath}\vec e_{\imath},
 $$
 
-in the convention of the companion articles: $r'_t=c\,t'$ is the temporal length, $t'$ the clock written $t$ below, $\vec\nu$ the wave number vector and $\vec k=2\pi\vec\nu$ the angular wavevector, so that $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$. **The phase is central and the amplitude is material**: the frequency and the wavevector are central data, and the polarization is the only material direction the wave carries. Substitution gives
+in the convention of the companion articles: $r'_t=c\,t'$ is the temporal length, $t'$ the clock written $t$ below, $\vec\nu$ the wave number vector and $\vec k=2\pi\vec\nu$ the angular wavevector, so that $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$. The phase is central and the amplitude is material: the frequency and the wavevector are central data, and the polarization is the only material direction the wave carries. Substitution gives
 
 $$
 \rho\omega^{2}\hat\epsilon=\mu k^{2}\hat\epsilon+\bigl(K+\tfrac13\mu\bigr)\vec k\,(\vec k\cdot\hat\epsilon).
@@ -139,7 +139,7 @@ The transverse branch is doubly degenerate and the longitudinal branch is single
 
 ### The Triad Is the Adjoint
 
-The three directions $\{\hat k,\hat e_{1},\hat e_{2}\}$ form an orthonormal basis of the adjoint, with $\hat k$ the unit vector along the wavevector and $\hat e_{1},\hat e_{2}$ spanning the plane orthogonal to it. **The polarization triad of the elastic wave and the weight basis of the adjoint are the same triad.** The single direction along $\hat k$ is the direction picked out by the wavevector, and it is the direction named by the index $k$ in the construction of the weight basis.
+The three directions $\{\hat k,\hat e_{1},\hat e_{2}\}$ form an orthonormal basis of the adjoint, with $\hat k$ the unit vector along the wavevector and $\hat e_{1},\hat e_{2}$ spanning the plane orthogonal to it. The polarization triad of the elastic wave and the weight basis of the adjoint are the same triad. The single direction along $\hat k$ is the direction picked out by the wavevector, and it is the direction named by the index $k$ in the construction of the weight basis.
 
 The split $3=1+2$ is therefore the split of the adjoint by a unit vector, and it has a reading in terms of symmetry. The transverse pair is degenerate because the rotations about $\hat k$ leave the wavevector fixed: the two transverse states form a doublet of the stability group of $\hat k$, and the degeneracy of their speed is that symmetry and not a coincidence of the moduli. The longitudinal state is a singlet of the same group. This is exactly the pattern that the Proca triad shows, and the elastic solid reproduces it without a mass.
 
@@ -155,7 +155,7 @@ $$
 
 The ratio increases monotonically with $\nu$ over the stability range $-1<\nu\le\tfrac12$. At $\nu=\tfrac14$ it is $\sqrt3\approx1.73$, and $\nu=\tfrac14$ is the value a lattice of central forces gives, the value for which $\lambda=\mu$. At $\nu=0.3$, a typical metal, it is $1.87$. The measured ratio in steel is about $1.8$, and the order of magnitude is the prediction.
 
-Two consequences follow. First, **the ratio is bounded below and unbounded above**: it runs from $\sqrt{4/3}\approx1.15$ in the auxetic limit $\nu\to-1$, where the bulk modulus vanishes, to infinity as $\nu\to\tfrac12$. The longitudinal branch is always the faster one and the two branches never cross. Second, a measurement of the two speeds measures one number and one scale,
+Two consequences follow. First, the ratio is bounded below and unbounded above: it runs from $\sqrt{4/3}\approx1.15$ in the auxetic limit $\nu\to-1$, where the bulk modulus vanishes, to infinity as $\nu\to\tfrac12$. The longitudinal branch is always the faster one and the two branches never cross. Second, a measurement of the two speeds measures one number and one scale,
 
 $$
 \nu=\frac{c_{L}^{2}-2c_{T}^{2}}{2\bigl(c_{L}^{2}-c_{T}^{2}\bigr)},
@@ -169,7 +169,7 @@ so that the moduli are recoverable from the speeds but are not separately visibl
 
 The limit $\nu\to\tfrac12$ is the incompressible limit. The bulk modulus diverges, the longitudinal speed diverges with it, and the dilatation is driven to zero: the constraint $\nabla\cdot\vec u=0$ replaces the longitudinal branch.
 
-**This is the classical image of the mechanism that removes a polarization from a constrained field.** In the massless vector field the third polarization is removed by a constraint at every speed; here it is removed by being pushed beyond every speed the medium can carry. The two statements differ in the parameter that does the removing, a constraint or a modulus, and they agree in the structure: what remains is the pair transverse to the wavevector, and the adjoint is reduced to its two-dimensional quotient.
+This is the classical image of the mechanism that removes a polarization from a constrained field. In the massless vector field the third polarization is removed by a constraint at every speed; here it is removed by being pushed beyond every speed the medium can carry. The two statements differ in the parameter that does the removing, a constraint or a modulus, and they agree in the structure: what remains is the pair transverse to the wavevector, and the adjoint is reduced to its two-dimensional quotient.
 
 The honest qualification is that an incompressible solid does not lose a mode from its equations; it loses it from the acoustic window. At any finite frequency the third branch is present, with a wavelength short compared with the scales the incompressibility approximation resolves. The statement of the section is a statement about the limit, and the corpus records it as such.
 
@@ -177,9 +177,9 @@ The honest qualification is that an incompressible solid does not lose a mode fr
 
 The algebra supplies the whole representation theory of the problem. It supplies the identification of the displacement with the adjoint, hence the count of three polarizations. It supplies the decomposition of the gradient into $1\oplus3\oplus5$, which is what makes the statement that only two of the three pieces carry energy statable at all. It supplies the split $3=1+2$ by the wavevector, hence the existence of one longitudinal and two transverse branches. And it supplies the degeneracy of the transverse pair as the symmetry of the stability group. All of that is present before any modulus is named.
 
-The algebra supplies no number. The two speeds are two material constants, the bulk and shear moduli divided by the density, and the ratio of the speeds is a third combination of them. Nothing in $\mathbb{B}$ selects $\nu=\tfrac14$ over $\nu=0.3$; the central-force value is a property of a particular lattice and not of the algebra. **The pattern is the algebra's, and the numbers are the material's.**
+The algebra supplies no number. The two speeds are two material constants, the bulk and shear moduli divided by the density, and the ratio of the speeds is a third combination of them. Nothing in $\mathbb{B}$ selects $\nu=\tfrac14$ over $\nu=0.3$; the central-force value is a property of a particular lattice and not of the algebra. The pattern is the algebra's, and the numbers are the material's.
 
-The same division appears in the spin assignments of the subcategory. The dilatation is the content of the spin-zero section: a volume change is a central scalar and nothing else. The shear is the content of the section on other spins: it is the quadrupole of the strain, the symmetric traceless tensor that the algebra cannot hold as an element. The local rotation is spin one and is not a mode. The displacement is spin one and is the mode. **One carrier, one field, three polarizations, two speeds, and no free number in the counting.**
+The same division appears in the spin assignments of the subcategory. The dilatation is the content of the spin-zero section: a volume change is a central scalar and nothing else. The shear is the content of the section on other spins: it is the quadrupole of the strain, the symmetric traceless tensor that the algebra cannot hold as an element. The local rotation is spin one and is not a mode. The displacement is spin one and is the mode. One carrier, one field, three polarizations, two speeds, and no free number in the counting.
 
 ## Summary
 
@@ -234,9 +234,9 @@ The algebra supplies the count, the decomposition and the degeneracy; the materi
 
 ## Further Reading
 
-- A.-L. Cauchy, "Sur les équations qui expriment les conditions d'équilibre ou les lois du mouvement intérieur d'un corps solide, élastique ou non élastique," *Exercices de mathématiques* **3** (1828) 160–187, for the strain and the symmetric stress tensor.
+- A.-L. Cauchy, "Sur les équations qui expriment les conditions d'équilibre ou les lois du mouvement intérieur d'un corps solide, élastique ou non élastique," *Exercices de mathématiques* 3 (1828) 160–187, for the strain and the symmetric stress tensor.
 - G. Lamé, *Leçons sur la théorie mathématique de l'élasticité des corps solides* (Bachelier, 1852), for the two moduli and the equations of the isotropic solid.
-- S. D. Poisson, "Mémoire sur les équations générales de l'équilibre et du mouvement des corps solides élastiques," *Journal de l'École Polytechnique* **20** (1831) 1–174, for the ratio that bears his name and the molecular derivation of the moduli.
+- S. D. Poisson, "Mémoire sur les équations générales de l'équilibre et du mouvement des corps solides élastiques," *Journal de l'École Polytechnique* 20 (1831) 1–174, for the ratio that bears his name and the molecular derivation of the moduli.
 - A. E. H. Love, *A Treatise on the Mathematical Theory of Elasticity* (Cambridge, 1927), for the decomposition of the displacement gradient and the classical treatment of the two branches.
 - L. D. Landau and E. M. Lifshitz, *Theory of Elasticity* (Pergamon, 1986), for the elastic energy as a function of the two invariants of the strain and for the speeds $c_{T}$ and $c_{L}$.
 - K. Aki and P. G. Richards, *Quantitative Seismology* (University Science Books, 2002), for the measurement of the two speeds and the inversion for the Poisson ratio.

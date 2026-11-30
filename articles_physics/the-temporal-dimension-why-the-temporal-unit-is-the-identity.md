@@ -33,7 +33,7 @@ $$
 
 Multiplication by $e_t$ is the operation that does nothing. The temporal unit is the unit of the algebra in the strict sense: it is the neutral element of the product, and every other unit is a departure from it.
 
-**It is fixed by the quaternion, complex and Hermitian conjugations.** The quaternion, complex and Hermitian conjugations all leave $e_t$ alone,
+It is fixed by the quaternion, complex and Hermitian conjugations. The quaternion, complex and Hermitian conjugations all leave $e_t$ alone,
 
 $$
 e_t^{\natural} = \bar{e_t} = e_t^{*} = e_t ,
@@ -41,7 +41,7 @@ $$
 
 while each of the three vector units changes sign under the quaternion conjugation, $\vec e_{\imath}^{\natural} = -\vec e_{\imath}$. The temporal direction is the direction fixed by the quaternion, complex and Hermitian conjugations. Only the anti-Hermitian conjugation $\flat = -{}^{*}$ negates $e_t$, $e_t^{\flat} = -e_t$, while fixing the three vector units.
 
-**It is the direction the rotations fix and the boosts move.** The Lorentz action is rotor conjugation, $\tilde Q \mapsto \tilde U\tilde Q\tilde U^{*}$ for $\tilde U$ in the norm-one group $\mathbb{B}^\times_1 = \{\tilde U : \langle\tilde U\rangle_{\natural} = e_t\}$. A **rotation** is a unit real quaternion, an element of $Sp(1) \subset \mathbb{B}^\times_1$, and it fixes the temporal unit,
+It is the direction the rotations fix and the boosts move. The Lorentz action is rotor conjugation, $\tilde Q \mapsto \tilde U\tilde Q\tilde U^{*}$ for $\tilde U$ in the norm-one group $\mathbb{B}^\times_1 = \{\tilde U : \langle\tilde U\rangle_{\natural} = e_t\}$. A **rotation** is a unit real quaternion, an element of $Sp(1) \subset \mathbb{B}^\times_1$, and it fixes the temporal unit,
 
 $$
 \tilde u\,e_t\,\tilde u^{*} = e_t ,
@@ -55,7 +55,7 @@ $$
 
 which is Hermitian of unit biquaternion norm: the boost carries the unit out of the centre and into the informational sector. The temporal direction is therefore fixed by the rotations and moved by the boosts, and it is the axis the rotations share. The boost does not exchange $e_t$ for one of the vector units; it mixes the temporal direction with a spatial one, and that mixing is what makes the temporal direction a coordinate of the element rather than a parameter outside the algebra.
 
-The algebraic content of the three properties is one statement: **$e_t$ spans the real line in the centre of the algebra.** The centre of $\mathbb{B}$ is the complex plane
+The algebraic content of the three properties is one statement: $e_t$ spans the real line in the centre of the algebra. The centre of $\mathbb{B}$ is the complex plane
 
 $$
 \mathbb{B}_{C} = \mathrm{span}_{\mathbb{R}}\{e_t, ie_t\} = \{Q_t\,e_t : Q_t \in \mathbb{C}\},
@@ -67,11 +67,11 @@ which *Algebra and Element Conventions* calls the complex time sector and *The B
 
 Four consequences follow from the identification, and they are the article's algebraic content.
 
-**1. The scalar part of an element is its temporal coefficient.** For a general element $\tilde Q = Q_t e_t + Q_x\vec e_x + Q_y\vec e_y + Q_z\vec e_z$, the scalar part is $\mathrm{Sc}(\tilde Q) = Q_t$. Asking for the time coordinate of a biquaternion is asking for its scalar part; the two questions are the same. The three vector directions are the non-scalar part, and it is exactly the part the vector units generate.
+1. The scalar part of an element is its temporal coefficient. For a general element $\tilde Q = Q_t e_t + Q_x\vec e_x + Q_y\vec e_y + Q_z\vec e_z$, the scalar part is $\mathrm{Sc}(\tilde Q) = Q_t$. Asking for the time coordinate of a biquaternion is asking for its scalar part; the two questions are the same. The three vector directions are the non-scalar part, and it is exactly the part the vector units generate.
 
-**2. The temporal unit is the axis the rotations share and the direction the boosts mix.** The rotation part of the Lorentz group fixes $e_t$ and acts on the three vector units; the boost part moves $e_t$ into the informational sector, through the imaginary structure of the temporal coefficient. The Lorentz group therefore does not leave the temporal direction alone: the rotations fix it, and the boosts mix it with a chosen spatial one. No other unit of the basis is fixed by the rotations. Both facts are read off the same element $e_t = 1$: it is central, so a rotation cannot move it, and its complex coefficient is what a boost mixes.
+2. The temporal unit is the axis the rotations share and the direction the boosts mix. The rotation part of the Lorentz group fixes $e_t$ and acts on the three vector units; the boost part moves $e_t$ into the informational sector, through the imaginary structure of the temporal coefficient. The Lorentz group therefore does not leave the temporal direction alone: the rotations fix it, and the boosts mix it with a chosen spatial one. No other unit of the basis is fixed by the rotations. Both facts are read off the same element $e_t = 1$: it is central, so a rotation cannot move it, and its complex coefficient is what a boost mixes.
 
-**3. The temporal coefficient is not itself invariant; the norm is.** The Lorentz action preserves the biquaternion norm,
+3. The temporal coefficient is not itself invariant; the norm is. The Lorentz action preserves the biquaternion norm,
 
 $$
 \boxed{\;\bigl\langle \tilde U\tilde Q_3\tilde U^{*} \bigr\rangle_{\natural} = \langle \tilde Q_3\rangle_{\natural}\;},
@@ -79,7 +79,7 @@ $$
 
 so the invariant the action carries is the norm $\sum_{\imath} Q_{\imath}^2$ and not the temporal coefficient. A boost changes the temporal coefficient $Q_t$ by mixing it with the spatial ones, which is what a Lorentz transformation of a four-vector does. The temporal coordinate is a coordinate, and it transforms; the interval built from the four coefficients is what stays.
 
-**4. The signs are carried by the coefficients and not by the invertibles.** The biquaternion norm is
+4. The signs are carried by the coefficients and not by the invertibles. The biquaternion norm is
 
 $$
 \langle\tilde Q\rangle_{\natural} = \tilde Q\tilde Q^{\natural} = Q_t^2 + Q_x^2 + Q_y^2 + Q_z^2 ,
@@ -101,7 +101,7 @@ with $r'_t, r_x, r_y, r_z$ real. This is the $i r'_t$ dictionary of *Algebra and
 
 Two features of the placement carry the physical reading.
 
-**The imaginary unit on the time coordinate produces the signs.** The norm of the material element is
+The imaginary unit on the time coordinate produces the signs. The norm of the material element is
 
 $$
 \boxed{\;\langle\tilde Q_-\rangle_{\natural} = (i r'_t)^2 + r_x^2+r_y^2+r_z^2 = -{r'_{t}}^2 + r_x^2+r_y^2+r_z^2\;},
@@ -109,7 +109,7 @@ $$
 
 the Minkowski interval. The minus sign is not inserted into a metric: it is $i^2$, the square of the coefficient the time direction carries. In the framework the signs are algebraic, and it is the imaginary character of the temporal coefficient that carries it. This is the content of the $i r'_t$ convention that *Why Complexify Spacetime?* records: the geometry says *what* the interval is, and the placement of the $i$ says *why*.
 
-**The real part of the element is the spatial part.** The material element is imaginary in its scalar coefficient and real in its three vector coefficients. The real coordinates are the three spatial ones; the one imaginary coordinate is time.
+The real part of the element is the spatial part. The material element is imaginary in its scalar coefficient and real in its three vector coefficients. The real coordinates are the three spatial ones; the one imaginary coordinate is time.
 
 This is the mirror, in the material sector, of the statement that time is the scalar dimension. The material element is anti-Hermitian, so the conjugation forces its scalar coefficient to be imaginary and its three vector coefficients to be real. Read on the temporal coordinate, the sector condition requires that coefficient to be imaginary; the minus sign of the interval is its square.
 
@@ -169,31 +169,31 @@ The reading this article adds concerns the temporal coordinate of that record. T
 
 **Reading (the storage direction).** The real temporal coefficient $h_t$ of the informational sector is its **storage direction**: the direction along which the record of the sector is held. Information is stored in the informational time.
 
-The argument for the reading is the placement of the two signs, and it is short. A quantity can be ordered and compared only if it is real; the operations by which information is held and read — the positive cone, the trace, the comparison of the weight of a record — are operations on a real scalar. The informational time $h_t$ is real, and its contribution to every form of the sector is positive: it is the one direction that can be added up without cancellation, the one the positive cone includes on the same side as the state itself. The material time, by contrast, is imaginary, and its contribution to the material norm is negative; it is the direction that subtracts. The framework therefore places **the recoverable quantity on the real time and the irrecoverable one on the imaginary time**: the informational coordinate $h_t$ is the one a record can be built from, and the material coordinate $i r'_t$ is the one that only accumulates and passes.
+The argument for the reading is the placement of the two signs, and it is short. A quantity can be ordered and compared only if it is real; the operations by which information is held and read — the positive cone, the trace, the comparison of the weight of a record — are operations on a real scalar. The informational time $h_t$ is real, and its contribution to every form of the sector is positive: it is the one direction that can be added up without cancellation, the one the positive cone includes on the same side as the state itself. The material time, by contrast, is imaginary, and its contribution to the material norm is negative; it is the direction that subtracts. The framework therefore places the recoverable quantity on the real time and the irrecoverable one on the imaginary time: the informational coordinate $h_t$ is the one a record can be built from, and the material coordinate $i r'_t$ is the one that only accumulates and passes.
 
 Read in the two hands of the clock (*Relational Time from the Sector Exchange*), the statement is that the two times are the two projections of one central coordinate $Q_t=q_t + i r'_t$, and the exchange is a quarter turn that swaps which projection is real. The reading of this article says what the swap is worth physically: the quarter turn carries the record to the elapsed side, where it can no longer be held, and carries the elapsed time to the record side, where it appears as the phase of a state.
 
-**The record can be touched and recovered ($h_t$ real); the time cannot ($i r'_t$ imaginary).** The record is carried by the real coefficient $h_t$, and a real quantity can be added up, held and read back. The elapsed time is carried by the imaginary coefficient $i r'_t$, and an imaginary quantity cannot be held: it enters the norm negatively, it subtracts, and no operation of the algebra returns it. The asymmetry is the asymmetry of the two coefficients, and it completes the material reading of the earlier section: the same imaginary character that makes the material time measured and not touched makes it unrecoverable, while the real character of the informational time is what makes the record touchable and recoverable.
+The record can be touched and recovered ($h_t$ real); the time cannot ($i r'_t$ imaginary). The record is carried by the real coefficient $h_t$, and a real quantity can be added up, held and read back. The elapsed time is carried by the imaginary coefficient $i r'_t$, and an imaginary quantity cannot be held: it enters the norm negatively, it subtracts, and no operation of the algebra returns it. The asymmetry is the asymmetry of the two coefficients, and it completes the material reading of the earlier section: the same imaginary character that makes the material time measured and not touched makes it unrecoverable, while the real character of the informational time is what makes the record touchable and recoverable.
 
 The reading is offered as a physical interpretation of the algebraic placement, and not as a derivation of memory from the algebra. It is the same kind of step as the material reading of the imaginary coefficient: the mathematics fixes where the real and the imaginary coefficients sit, and the reading says what the placement is worth.
 
 ## What the Reading Does Not Claim
 
-**It does not claim that the informational sector is observed.** The physical realisation of $\mathbb{B}_{\Psi}$ as a sector of the world is the standing **hypothesis** of *Introduction to the Biquaternion Universe*, and this article inherits it. The mathematics of the sector is established; whether the world carries it as a distinct sector is not.
+It does not claim that the informational sector is observed. The physical realisation of $\mathbb{B}_{\Psi}$ as a sector of the world is the standing **hypothesis** of *Introduction to the Biquaternion Universe*, and this article inherits it. The mathematics of the sector is established; whether the world carries it as a distinct sector is not.
 
-**It does not claim that a memory is a coordinate.** The reading says that the temporal coefficient of the informational sector is the direction along which records are held; it does not identify a particular psychological or biological memory with the coordinate $h_t$, and it offers no dynamics by which a record is written or read. The informational sector has no specified dynamics beyond the quantum formalism itself, as the sector article states.
+It does not claim that a memory is a coordinate. The reading says that the temporal coefficient of the informational sector is the direction along which records are held; it does not identify a particular psychological or biological memory with the coordinate $h_t$, and it offers no dynamics by which a record is written or read. The informational sector has no specified dynamics beyond the quantum formalism itself, as the sector article states.
 
-**It does not claim an arrow of time.** The clock article's result is that the exchange supplies a reference and a period and neither an arrow nor a rate; the direction of the tick remains a choice of slice. The storage reading does not repair that: it places the record on the real time and the passage on the imaginary one, and it selects no direction of the passage.
+It does not claim an arrow of time. The clock article's result is that the exchange supplies a reference and a period and neither an arrow nor a rate; the direction of the tick remains a choice of slice. The storage reading does not repair that: it places the record on the real time and the passage on the imaginary one, and it selects no direction of the passage.
 
-**It does not claim that the material time is unreal.** The material time is a coordinate of the algebra, it enters the interval, and the framework's physics is written on it. Its being imaginary is a statement about its algebraic character and not about its existence, and the reading of *Why Complexify Spacetime?* — that the real slice is a projection of the complex structure — is unchanged.
+It does not claim that the material time is unreal. The material time is a coordinate of the algebra, it enters the interval, and the framework's physics is written on it. Its being imaginary is a statement about its algebraic character and not about its existence, and the reading of *Why Complexify Spacetime?* — that the real slice is a projection of the complex structure — is unchanged.
 
 ## Physical Readings
 
 The temporal dimension of the biquaternion framework reads in three ways, and the three readings are the three placements of one letter.
 
-- **The scalar-dimension reading.** $e_t = 1$ says that the temporal direction is the scalar direction: the identity of the algebra, the axis the rotations share and leave alone, the coefficient a boost mixes with space. Time is the direction along which an element is a number rather than a vector, and the framework's time is a scalar coordinate rather than one of four peers. The reading is the article's own and is the algebraic content of the base.
-- **The imaginary-coefficient reading.** On the material sector the temporal coefficient is $i r'_t$, and the imaginary unit is the source of the Lorentzian sign pattern and the mark of a coordinate that is measured but not touched. The reading is that of *Four-Vectors and the Interval* and is repeated here because the storage reading is its mirror. Boundary: the mathematics fixes the placement of the $i$; the reading of the placement as the difference between time and space is an interpretation.
-- **The storage reading.** On the informational sector the temporal coefficient is $h_t$, real, the single positive direction of the sector's biquaternion norm and a positive direction of its probability form, and the article reads it as the direction along which the sector's records are held: the record can be touched and recovered because $h_t$ is real, and the elapsed time cannot because $i r'_t$ is imaginary. Boundary: the reading inherits the informational-sector hypothesis, adds no dynamics, and does not claim an arrow.
+- The scalar-dimension reading. $e_t = 1$ says that the temporal direction is the scalar direction: the identity of the algebra, the axis the rotations share and leave alone, the coefficient a boost mixes with space. Time is the direction along which an element is a number rather than a vector, and the framework's time is a scalar coordinate rather than one of four peers. The reading is the article's own and is the algebraic content of the base.
+- The imaginary-coefficient reading. On the material sector the temporal coefficient is $i r'_t$, and the imaginary unit is the source of the Lorentzian sign pattern and the mark of a coordinate that is measured but not touched. The reading is that of *Four-Vectors and the Interval* and is repeated here because the storage reading is its mirror. Boundary: the mathematics fixes the placement of the $i$; the reading of the placement as the difference between time and space is an interpretation.
+- The storage reading. On the informational sector the temporal coefficient is $h_t$, real, the single positive direction of the sector's biquaternion norm and a positive direction of its probability form, and the article reads it as the direction along which the sector's records are held: the record can be touched and recovered because $h_t$ is real, and the elapsed time cannot because $i r'_t$ is imaginary. Boundary: the reading inherits the informational-sector hypothesis, adds no dynamics, and does not claim an arrow.
 
 The three readings are independent of one another and rest on one algebraic fact each: the three properties of $e_t$ among the basis units, the imaginary coefficient of the material element, and the real coefficient of the informational one.
 
@@ -231,5 +231,5 @@ All of the mathematics the article uses is verified: $e_t$ is the identity and c
 - Charles W. Misner, Kip S. Thorne, John A. Wheeler, *Gravitation* (Freeman, 1973), §2.3, for the history and the technical fate of $i r'_t$.
 - Roger Penrose, *The Road to Reality* (Knopf, 2004), Chapters 11 and 18, for the complex structure of spacetime and the place of time among the coordinates.
 - Cornelius Lanczos, *The Variational Principles of Mechanics* (Dover, 1970), for the reading of time as a parameter against a coordinate.
-- Rolf Landauer, "Irreversibility and Heat Generation in the Computing Process," *IBM Journal of Research and Development* **5** (1961) 183–191, for the physical reading of information as something stored and erased, the standing reference for any reading of a storage direction.
+- Rolf Landauer, "Irreversibility and Heat Generation in the Computing Process," *IBM Journal of Research and Development* 5 (1961) 183–191, for the physical reading of information as something stored and erased, the standing reference for any reading of a storage direction.
 - The corpus articles cited above: [Why Complexify Spacetime?](why-complexify-spacetime.html), [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html), [Four-Vectors and the Interval](four-vectors-and-the-interval.html), [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), [Relational Time from the Sector Exchange: The Material and Informational Clocks](relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html), and [The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), for the conventions, the two sector readings and the clock.

@@ -8,27 +8,27 @@
 **The question.** Seven weak vector fields stand below the restructuring under five names: three neutral, $W^3_L$, $W^3_R$ and $B'$, and two charged pairs, $W_{+,L}$ with $W_{-,L}$ and $W_{+,R}$ with $W_{-,R}$, each pair one complex field. Two
 vacua act on them. How many bosons survive, what are their masses, and is there any mixing?
 
-**The answer, in one line per half.** The neutral half is a $3\times3$ matrix of rank two, so it leaves one null direction — the photon — and two masses,
+The answer, in one line per half. The neutral half is a $3\times3$ matrix of rank two, so it leaves one null direction — the photon — and two masses,
 $\tfrac25g^2v^2$ and $\tfrac58g^2v_C^2$. The charged half is diagonal, because each of the two vacua carries one weak index and no field carries both:
 $M_W^2=\tfrac14g_L^2v^2$ and $M_{W_R}^2=\tfrac14g_R^2v_C^2$.
 
-**And the two halves are one article because they meet in one number.** $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$ is a ratio across the two blocks, and it is
-exactly $1$ at tree level for the same reason both blocks are simple: no scalar in the content carries both weak indices. **A mixing angle is what would
-break that, and the bidoublet that would supply one is computed in §*The Bidoublet Extension* and excluded by the measured $\rho$.**
+And the two halves are one article because they meet in one number. $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$ is a ratio across the two blocks, and it is
+exactly $1$ at tree level for the same reason both blocks are simple: no scalar in the content carries both weak indices. A mixing angle is what would
+break that, and the bidoublet that would supply one is computed in §*The Bidoublet Extension* and excluded by the measured $\rho$.
 
-**What this article is, and what it is not.** It is the weak half of [Classification of the
+What this article is, and what it is not. It is the weak half of [Classification of the
 Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), cut out so that the grid article stays
-about the grid. **It is not part of the model's connection content.** The model fixing conditions fifteen directions, all of them $\mathfrak{su}(4)$ (*The Mass Matrix of
+about the grid. It is not part of the model's connection content. The model fixing conditions fifteen directions, all of them $\mathfrak{su}(4)$ (*The Mass Matrix of
 the Fifteen Connections*); six of the seven fields here arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate (*Rank Five From Three*) and are counted
 from there down.
 
 ## What Arrives, and Why It Is Not in the Group
 
-**Above the restructuring there is one factor and no weak field.** The algebra is $\mathfrak{su}(4)$, of rank three and dimension fifteen. **Below it the
-weak sector is seven real vector fields, and six of them arrive**: the doublet index supplies two triples, $W_L$ and $W_R$, and the seventh is $B'$, the
-model's own fifteenth Cartan, which was there all along. **None of the six is a generator of the model; $B'$ is.**
+Above the restructuring there is one factor and no weak field. The algebra is $\mathfrak{su}(4)$, of rank three and dimension fifteen. Below it the
+weak sector is seven real vector fields, and six of them arrive: the doublet index supplies two triples, $W_L$ and $W_R$, and the seventh is $B'$, the
+model's own fifteenth Cartan, which was there all along. None of the six is a generator of the model; $B'$ is.
 
-**Three neutral, and why exactly three.** Neutral connections are those with $Q=0$: $W^3_L$, $W^3_R$, and the $\mathrm{SU}(4)$ Cartan direction that
+Three neutral, and why exactly three. Neutral connections are those with $Q=0$: $W^3_L$, $W^3_R$, and the $\mathrm{SU}(4)$ Cartan direction that
 survives the first breaking. The other two $\mathrm{SU}(4)$ Cartans, $T_{c,3}$ and $T_{c,8}$, are neutral but belong to the spatial block and never mix with anything,
 because the strong group is unbroken. So the mixing sector is exactly three fields:
 
@@ -40,8 +40,8 @@ All three are connections, and none of them is one of the scalar sector's neutra
 
 **Two charged.** $W_{+,L}$ and $W_{+,R}$, one complex field for each weak factor, four real components in all.
 
-**The dimension of the neutral sector.** It is three-dimensional from the first breaking onward, and it stays three-dimensional until the last. **Before
-that breaking it is one-dimensional**: the only neutral direction among the surviving Cartans is the corner $B'$, and the weak Cartans do not exist yet.
+The dimension of the neutral sector. It is three-dimensional from the first breaking onward, and it stays three-dimensional until the last. Before
+that breaking it is one-dimensional: the only neutral direction among the surviving Cartans is the corner $B'$, and the weak Cartans do not exist yet.
 
 ## The Neutral Matrix: Three Fields, Rank Two
 
@@ -64,14 +64,14 @@ $\operatorname{tr}(T^{15})^{2}=\tfrac12$ and hence $B-L=\sqrt{8/3}\,T^{15}$. So 
 $T^{15}=-\sqrt{3/8}$ — and $a_2$ is the lower component of the electroweak doublet $H$ — $T_{3L}=-\tfrac12$, $T_{3R}=0$, $B-L=+1$, hence
 $T^{15}=+\sqrt{3/8}$. Two annihilations fix the relative signs. Hypercharge is unbroken on the first vacuum, $Y=T_{3R}+\tfrac12(B-L)=0$, and both vacua
 must leave the photon massless, $Q=T_{3L}+T_{3R}+\tfrac12(B-L)$, which in this normalisation is the vector $(1,1,\sqrt{2/3})$: it gives
-$0+\tfrac12+\sqrt{2/3}\cdot(-\sqrt{3/8})=0$ on $a_1$ and $-\tfrac12+0+\sqrt{2/3}\cdot\sqrt{3/8}=0$ on $a_2$. **The two vectors are antiparallel in their
-$B-L$ components and parallel in nothing else, which is why they stay independent and the rank stays two.** Only the products $a_ia_i^{\mathsf T}$ enter
+$0+\tfrac12+\sqrt{2/3}\cdot(-\sqrt{3/8})=0$ on $a_1$ and $-\tfrac12+0+\sqrt{2/3}\cdot\sqrt{3/8}=0$ on $a_2$. The two vectors are antiparallel in their
+$B-L$ components and parallel in nothing else, which is why they stay independent and the rank stays two. Only the products $a_ia_i^{\mathsf T}$ enter
 $\mathcal M^2$, so the overall sign of each $a_i$ is free; the relative signs are not, and the two tests above are what fixes them.
 
 **The rank.** $\mathcal M^2$ is a sum of two rank-one matrices, so its rank is at most two, so it has at least one zero eigenvalue. It has exactly one,
 because $a_1$ and $a_2$ are independent: $a_1\cdot a_2=-\tfrac38v_Cv\ne0$ and they are not parallel. So there is one massless neutral and two massive,
-always, for any two independent neutral vacua. **A frame with two neutral vacua and no massless neutral would violate this, and that is the structural
-reason the photon is not optional.**
+always, for any two independent neutral vacua. A frame with two neutral vacua and no massless neutral would violate this, and that is the structural
+reason the photon is not optional.
 
 ## The Photon, Which Is a Mixture and Not a Factor
 
@@ -85,11 +85,11 @@ a_1\times a_2\ \propto\ \bigl(\sqrt{\tfrac38},\ \sqrt{\tfrac38},\ \tfrac12\bigr)
 A_{\imath}\ \propto\ W^3_{L\imath}+W^3_{R\imath}+\sqrt{\tfrac23}\,B'_{\imath} .
 $$
 
-The coefficients are $(1,\,1,\,\sqrt{2/3})$ up to an overall sign that no measurement can fix. **The third component is fixed by the normalisation of
-$T^{15}$ and by nothing dynamical.** It is the fifteenth Cartan's value on the unit line, and the same choice $\operatorname{tr}(T^{15})^2=\tfrac12$ is
+The coefficients are $(1,\,1,\,\sqrt{2/3})$ up to an overall sign that no measurement can fix. The third component is fixed by the normalisation of
+$T^{15}$ and by nothing dynamical. It is the fifteenth Cartan's value on the unit line, and the same choice $\operatorname{tr}(T^{15})^2=\tfrac12$ is
 what writes $B-L$ proportional to $(-1,\tfrac13,\tfrac13,\tfrac13)$.
 
-**Why it holds for any couplings.** The two vacua annihilate two different combinations of the three neutral generators, so the requirement that one
+Why it holds for any couplings. The two vacua annihilate two different combinations of the three neutral generators, so the requirement that one
 combination survives both gives one null direction. That is a rank statement about a sum of two rank-one matrices, so the mixing pattern is fixed and only
 the numerical size of each coefficient moves with the couplings.
 
@@ -124,13 +124,13 @@ entirely $M_{\mathrm{VR}}$'s, and the light neutral's comes entirely from $v$. T
 $\sqrt{(5/8)/(1/4)}=\sqrt{5/2}\simeq1.58$ at equal couplings; with the couplings split the squared ratio is $1+\tfrac32(g_4/g_R)^2$, which carries
 $g_4/g_R$ and is the coupling article's business.
 
-**What these two numbers are.** They are the vacuum's and not the couplings'. The coefficient is fixed by which component of which multiplet takes the vev,
+What these two numbers are. They are the vacuum's and not the couplings'. The coefficient is fixed by which component of which multiplet takes the vev,
 the normalisation of that vev is the scalar sector's business, and the overall size is the coupling article's.
 
 ## The Charged Block: Two Fields, Two Vacua, No Off-Diagonal
 
-**The fields and the vacua.** The charged block is spanned by $W_{+,L}$ and $W_{+,R}$. It is fed by two fields, each with one weak index: $H$ is a left
-doublet and a right singlet, and $Ξ$ is the reverse. **So each field gives a mass to its own pair and to nothing else**, and no operator connects $W_L$
+The fields and the vacua. The charged block is spanned by $W_{+,L}$ and $W_{+,R}$. It is fed by two fields, each with one weak index: $H$ is a left
+doublet and a right singlet, and $Ξ$ is the reverse. So each field gives a mass to its own pair and to nothing else, and no operator connects $W_L$
 to $W_R$ at tree level.
 
 **The two masses.** With $\langle H\rangle$ along the lower component and $\langleΞ\rangle$ along the lepton line of the right doublet,
@@ -147,14 +147,14 @@ $$
 \mathcal M^{2}_{\pm}=\frac14\begin{pmatrix}g_L^{2}v^{2}&0\\0&g_R^{2}v_C^{2}\end{pmatrix}.
 $$
 
-**The diagonality is not an assumption about the numbers; it is the statement that no scalar in the content carries both indices.** The two
+The diagonality is not an assumption about the numbers; it is the statement that no scalar in the content carries both indices. The two
 fields, the ten survivors and the reason no field carries both weak indices are [The Scalar
 Content](the-scalar-content-one-matrix-and-ten-survivors.html)'s.
 
 ## What the Two Halves Say Together
 
-**The physical $W$ is $W_L$, exactly.** The eigenvectors of a diagonal matrix are the unit vectors, so no admixture of $W_R$ survives in the light state at
-tree level. **The observed $W$ couples purely left-handedly, and this block says the same thing algebraically.**
+The physical $W$ is $W_L$, exactly. The eigenvectors of a diagonal matrix are the unit vectors, so no admixture of $W_R$ survives in the light state at
+tree level. The observed $W$ couples purely left-handedly, and this block says the same thing algebraically.
 
 **$\rho=1$ exactly.** $M_Z^{2}=\tfrac14\bigl(g_L^{2}+g_Y^{2}\bigr)v^{2}$ from the neutral half, so the ratio is $1$ at tree level with no correction to
 absorb:
@@ -163,23 +163,23 @@ $$
 \rho=\frac{M_{W}^{2}}{M_{Z}^{2}\cos^{2}\theta_W}=1 .
 $$
 
-**The departure from $1$ needs a scalar with both weak indices, and the measured value $1.00038\pm0.00020$ says the mixing is at most of order
-$10^{-4}$.** That is a statement about the content, not a tuning.
+The departure from $1$ needs a scalar with both weak indices, and the measured value $1.00038\pm0.00020$ says the mixing is at most of order
+$10^{-4}$. That is a statement about the content, not a tuning.
 
-**The two charged masses' ratio is the leptoquark ratio.** Because the sextet and the right pair are the two indices of one field at one scale,
+The two charged masses' ratio is the leptoquark ratio. Because the sextet and the right pair are the two indices of one field at one scale,
 
 $$
 \frac{M_X^{2}}{M_{W_R}^{2}}=\frac{2g_4^{2}}{g_R^{2}},
 $$
 
-with the $\sqrt2$ belonging to the group and the ratio free. **The ratio is a test of the arrival, not a prediction of a number.**
+with the $\sqrt2$ belonging to the group and the ratio free. The ratio is a test of the arrival, not a prediction of a number.
 
 ## The Bidoublet Extension
 
-**Why it is here, and what it is.** A scalar in $(\mathbf1,\mathbf2,\mathbf2)$ carries both weak indices, so its vacuum can mix the two charged pairs and
-move $\rho$. **The minimal content has no such field; the section is the ledger of what adding one would cost.**
+Why it is here, and what it is. A scalar in $(\mathbf1,\mathbf2,\mathbf2)$ carries both weak indices, so its vacuum can mix the two charged pairs and
+move $\rho$. The minimal content has no such field; the section is the ledger of what adding one would cost.
 
-**The vacuum and the two entries.** Let the bidoublet's vacuum be
+The vacuum and the two entries. Let the bidoublet's vacuum be
 
 $$
 \langle B\rangle=\begin{pmatrix}\kappa&0\\0&\kappa'\end{pmatrix},\qquad v^{2}=\kappa^{2}+\kappa'^{2},
@@ -204,58 +204,58 @@ $$
 \mathcal M^{2}_{\pm}=\frac14\begin{pmatrix}g_L^{2}v^{2}&\pm2g_Lg_R\kappa\kappa'\\ \pm2g_Lg_R\kappa\kappa'&g_R^{2}v^{2}\end{pmatrix}.
 $$
 
-**The sign of the off-diagonal is a convention and no eigenvalue depends on it.** It is the relative phase of $W_{+,L}$ and $W_{+,R}$, which a
+The sign of the off-diagonal is a convention and no eigenvalue depends on it. It is the relative phase of $W_{+,L}$ and $W_{+,R}$, which a
 redefinition removes.
 
-**The determinant, and why alignment is a bound.** For a $2\times2$ block $\begin{pmatrix}A&C\\C&B\end{pmatrix}$,
+The determinant, and why alignment is a bound. For a $2\times2$ block $\begin{pmatrix}A&C\\C&B\end{pmatrix}$,
 
 $$
 \det\mathcal M^{2}_{\pm}=\frac{g_L^{2}g_R^{2}}{16}\bigl[(v^{2})^{2}-4\kappa^{2}\kappa'^{2}\bigr]
 =\Bigl(\frac{g_Lg_R}{4}\Bigr)^{2}\bigl(\kappa^{2}-\kappa'^{2}\bigr)^{2}\ \ge 0 ,
 $$
 
-so the determinant vanishes exactly when $\kappa=\kappa'$ and the block is then rank one with null vector $(g_R,-g_L)$. **A massless charged boson is a
-physical catastrophe, so whatever the vacuum is, $\kappa\neq\kappa'$.**
+so the determinant vanishes exactly when $\kappa=\kappa'$ and the block is then rank one with null vector $(g_R,-g_L)$. A massless charged boson is a
+physical catastrophe, so whatever the vacuum is, $\kappa\neq\kappa'$.
 
-**The eigenvalues and the two physical states.** At equal couplings,
+The eigenvalues and the two physical states. At equal couplings,
 
 $$
 M^{2}_{\pm}=\tfrac14g^{2}v^{2}\bigl(1\mp\sin2\beta\bigr),\qquad \tan\beta=\frac{\kappa'}{\kappa},\qquad \kappa^{2}+\kappa'^{2}=v^{2},
 $$
 
-and the eigenvectors are $(1,1)/\sqrt2$ and $(1,-1)/\sqrt2$ at every $\beta$. **So the extension predicts a $W$ that is half $W_L$ and half $W_R$, with
-mixing angle $\pi/4$ at equal couplings and a splitting $\propto\sin2\beta$.**
+and the eigenvectors are $(1,1)/\sqrt2$ and $(1,-1)/\sqrt2$ at every $\beta$. So the extension predicts a $W$ that is half $W_L$ and half $W_R$, with
+mixing angle $\pi/4$ at equal couplings and a splitting $\propto\sin2\beta$.
 
-**And that is why the minimal content has none of it.** A half-right-handed $W$ is excluded by the charged-current couplings, and the same block moves
+And that is why the minimal content has none of it. A half-right-handed $W$ is excluded by the charged-current couplings, and the same block moves
 $\rho$:
 
 $$
 \rho=\frac{M_{W}^{2}}{M_{Z}^{2}\cos^{2}\theta_W}=1-\sin2\beta ,
 $$
 
-which at $\beta=0.1$ is $0.8013=1-\sin0.2$ against a measured $1.00038\pm0.00020$. **The measurement reads it as $\tan\beta=-(1.9\pm1.0)\times10^{-4}$: the
-mixing must vanish to four orders.** A bidoublet is therefore not a variant of the minimal content but a different model.
+which at $\beta=0.1$ is $0.8013=1-\sin0.2$ against a measured $1.00038\pm0.00020$. The measurement reads it as $\tan\beta=-(1.9\pm1.0)\times10^{-4}$: the
+mixing must vanish to four orders. A bidoublet is therefore not a variant of the minimal content but a different model.
 
 ## What the Extension Does Not Touch
 
-**The determinant identity, the alignment bound and the $\pi/4$ result are correct for the theory they describe.** They describe a theory with a
+The determinant identity, the alignment bound and the $\pi/4$ result are correct for the theory they describe. They describe a theory with a
 bidoublet; the corpus's content has none.
 
-**A second bidoublet changes nothing about that conclusion.** It adds more angles of the same excluded kind.
+A second bidoublet changes nothing about that conclusion. It adds more angles of the same excluded kind.
 
-**A $(\mathbf{15},\mathbf2,\mathbf2)$ bidoublet is a different model again.** Its components include octets, and a vacuum expectation value in them
+A $(\mathbf{15},\mathbf2,\mathbf2)$ bidoublet is a different model again. Its components include octets, and a vacuum expectation value in them
 breaks the strong group directly; then the spatial block is no longer zero and the model's two-block split is lost.
 
 ## What the Article Does Not Do
 
-**It does not fix a coupling.** $g_L$, $g_R$ and $g_Y$ are symbolic, and so is the matching that produces $g_Y$.
+It does not fix a coupling. $g_L$, $g_R$ and $g_Y$ are symbolic, and so is the matching that produces $g_Y$.
 
-**It does not compute the masses beyond tree level.** Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
+It does not compute the masses beyond tree level. Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
 
-**It does not derive the weak factors.** That they arrive with the doublet index rather than emerge from the breaking is [Rank Five From
+It does not derive the weak factors. That they arrive with the doublet index rather than emerge from the breaking is [Rank Five From
 Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s one postulate, and this article uses it.
 
-**It does not claim these seven vectors are generators of the model.** They are not: the fifteen are nine massless and six at $32v_C^2$, and every field
+It does not claim these seven vectors are generators of the model. They are not: the fifteen are nine massless and six at $32v_C^2$, and every field
 here is counted below the restructuring.
 
 ## The Checks
@@ -285,21 +285,21 @@ Eighteen recomputations, at tree level, with $v_C=10\,v$ where a numerical value
 
 ## Summary
 
-**Neutral: three fields, rank two, one null direction, two masses.** The rank is two because there are two vacua and each contributes one rank-one term.
+Neutral: three fields, rank two, one null direction, two masses. The rank is two because there are two vacua and each contributes one rank-one term.
 The null direction is the cross product of the two vacuum vectors, so its coefficients are fixed by the normalisation of the fifteenth Cartan and by
 nothing dynamical. The two masses are norms and overlaps of the same two vectors, $\tfrac25g^2v^2$ light and $\tfrac58g^2v_C^2$ heavy.
 
-**Charged: two fields, one weak index each, no off-diagonal.** $M_{W}^{2}=\tfrac14g_L^{2}v^{2}$ and $M_{W_R}^{2}=\tfrac14g_R^{2}v_C^{2}$, so the physical
+Charged: two fields, one weak index each, no off-diagonal. $M_{W}^{2}=\tfrac14g_L^{2}v^{2}$ and $M_{W_R}^{2}=\tfrac14g_R^{2}v_C^{2}$, so the physical
 $W$ is $W_L$ and $\rho=1$ exactly at tree level.
 
-**The two halves are joined by $\rho$.** It is a ratio across the two blocks, and it is $1$ for the single reason both blocks are simple: no scalar
+The two halves are joined by $\rho$. It is a ratio across the two blocks, and it is $1$ for the single reason both blocks are simple: no scalar
 carries both weak indices.
 
-**A mixing angle needs a bidoublet, and the bidoublet is excluded.** The extension's determinant is $(\tfrac14g_Lg_R)^{2}(\kappa^{2}-\kappa'^{2})^{2}$, its
-mixing is $\pi/4$ at equal couplings, and its $\rho=1-\sin2\beta$ is $0.8013$ at $\beta=0.1$ against $1.00038$ measured. **The extension is the ledger of
-content the model does not have.**
+A mixing angle needs a bidoublet, and the bidoublet is excluded. The extension's determinant is $(\tfrac14g_Lg_R)^{2}(\kappa^{2}-\kappa'^{2})^{2}$, its
+mixing is $\pi/4$ at equal couplings, and its $\rho=1-\sin2\beta$ is $0.8013$ at $\beta=0.1$ against $1.00038$ measured. The extension is the ledger of
+content the model does not have.
 
-**Seven vectors below the restructuring under five names, six of them arriving.** The fifteen are nine massless and six at $32v_C^{2}$; the weak sector is
+Seven vectors below the restructuring under five names, six of them arriving. The fifteen are nine massless and six at $32v_C^{2}$; the weak sector is
 what the doublet index supplies plus $B'$, counted from $M_{\mathrm{VR}}$ down.
 
 ## Summary of Notation

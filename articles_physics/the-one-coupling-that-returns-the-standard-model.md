@@ -19,9 +19,9 @@ $$
 
 **One thing.** It is worth separating from two things it does not mean.
 
-**1.1 A recovery, not a derivation.** Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
+1.1 A recovery, not a derivation. Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
 
-**1.2 It fixes no number by itself.** The equation has two unknowns, $g_R$ and $g_{B-L}$, against one measured $g_Y$, and one further relation above supplies the second: the normalisation
+1.2 It fixes no number by itself. The equation has two unknowns, $g_R$ and $g_{B-L}$, against one measured $g_Y$, and one further relation above supplies the second: the normalisation
 
 $$
 g_{B-L}^2=\tfrac38\,g_4^2\quad\text{at }M_{\mathrm{VR}} ,
@@ -41,7 +41,7 @@ $$
 g_3=g_4,\qquad g_{B-L}^2=\tfrac38g_4^2 .
 $$
 
-**2.2 At the same threshold, the second step.** Hypercharge is the combination $Y=T_{3R}+\tfrac12(B-L)$, so its field is a mixture and its coupling is the harmonic sum, with the coefficient $\tfrac12$ squared:
+2.2 At the same threshold, the second step. Hypercharge is the combination $Y=T_{3R}+\tfrac12(B-L)$, so its field is a mixture and its coupling is the harmonic sum, with the coefficient $\tfrac12$ squared:
 
 $$
 \frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2} .
@@ -71,7 +71,7 @@ $$
 \sin^2\theta_W(M_{U})=\frac{e^2}{g_L^2}=\frac38 .
 $$
 
-**2.4 The same sum from generators.** Write $Y=q\,T^{15}+t\,T_{3R}$ and read the coefficients off the charges. The expansion gives the identical sum, and it must: the first route uses the normalisation of a generator, the second uses its expansion, and a framework in which they disagreed would have a wrong normalisation somewhere.
+2.4 The same sum from generators. Write $Y=q\,T^{15}+t\,T_{3R}$ and read the coefficients off the charges. The expansion gives the identical sum, and it must: the first route uses the normalisation of a generator, the second uses its expansion, and a framework in which they disagreed would have a wrong normalisation somewhere.
 
 $$
 \frac{1}{g_Y^2}=\frac{q^2}{g_4^2}+\frac{1}{g_R^2}
@@ -84,13 +84,13 @@ The number $\tfrac38$ is not a measurement and not a guess. It is the trace norm
 
 **The scale is free.** The equation is imposed at a scale, and that single sentence is the limitation of the recovery; it is stated before the numbers.
 
-**3.1 Bounded below, unbounded above.** $K_L\to\mu e$ limits the leptoquark mass, and the leptoquark mass is set by the same vacuum that sets $M_X$:
+3.1 Bounded below, unbounded above. $K_L\to\mu e$ limits the leptoquark mass, and the leptoquark mass is set by the same vacuum that sets $M_X$:
 
 $$
 M_X^2=16\,g_4^2\,v_C^2 ,
 $$
 
-**one mass and one vacuum, and no second ratio to fix.** The $K_L\to\mu e$ bound is a bound on $M_X$, and $M_X$ is the sextet's mass: **no intermediate particle enters the translation of the bound, and none has to.**
+one mass and one vacuum, and no second ratio to fix. The $K_L\to\mu e$ bound is a bound on $M_X$, and $M_X$ is the sextet's mass: no intermediate particle enters the translation of the bound, and none has to.
 
 **3.2 The output moves.** Solving the matching equation at a chosen pair of scales gives
 
@@ -107,7 +107,7 @@ and the solution exists only while the bracket is positive. Two consequences fol
 
 ### The One Number a Coupling Produces
 
-**One contact with a measurement.** Above the $W_R$ floor, the model's single contact with data is $K_L\to\mu e$. The operator is $g_4^2/(2M_X^2)$ times $U_{de}U_{s\imath}^{*}$ times a hadronic matrix element, the rate scales as $M_X^{-4}$, and the coupling is fixed by the first matching relation $g_3=g_4$ at $M_{\mathrm{VR}}$:
+One contact with a measurement. Above the $W_R$ floor, the model's single contact with data is $K_L\to\mu e$. The operator is $g_4^2/(2M_X^2)$ times $U_{de}U_{s\imath}^{*}$ times a hadronic matrix element, the rate scales as $M_X^{-4}$, and the coupling is fixed by the first matching relation $g_3=g_4$ at $M_{\mathrm{VR}}$:
 
 $$
 g_4^2=4\pi\,\alpha_s(M_X),\qquad
@@ -139,7 +139,7 @@ The two scales are four decades apart, and no single scale is both. That is the 
 
 **4.2 Why it fails.** The condition ties a coupling that runs at $c_4=\tfrac{32}{3}$ to one that runs at $c_2=\tfrac{19}{6}$, and their difference accumulates. The failure is not a mistake in the arithmetic; it is the statement that the equality is not preserved by the matter content between the thresholds.
 
-**4.3 What the failure does not touch.** It destroys the prediction $\tfrac38$ and it does not touch the group, the sixteen, the charges, the anomalies, the boson count or the leptoquark content. Those are algebraic and they do not depend on any coupling value.
+4.3 What the failure does not touch. It destroys the prediction $\tfrac38$ and it does not touch the group, the sixteen, the charges, the anomalies, the boson count or the leptoquark content. Those are algebraic and they do not depend on any coupling value.
 
 ## The Extra-Scale Variant, and Why It Does Not Rescue It
 
@@ -161,9 +161,9 @@ $$
 g_L(M_{U})=g_R(M_{U})\iff g_L(M_{\mathrm{VR}})=g_R(M_{\mathrm{VR}}) .
 $$
 
-**5.3 What that means in words.** The extra scale moves the meeting of $g_4$ with $g_L$, because $c_4\ne c_2$. It does nothing to the meeting of $g_R$ with $g_L$, because parity makes their running identical. The extra running fixes exactly the half that was not the problem.
+5.3 What that means in words. The extra scale moves the meeting of $g_4$ with $g_L$, because $c_4\ne c_2$. It does nothing to the meeting of $g_R$ with $g_L$, because parity makes their running identical. The extra running fixes exactly the half that was not the problem.
 
-**5.4 What closing the gap would take.** Only breaking parity above $M_{\mathrm{VR}}$ lets the gap run, and the gap is $44.6$ in inverse-coupling units against $27$ e-folds to the strong-group meeting:
+5.4 What closing the gap would take. Only breaking parity above $M_{\mathrm{VR}}$ lets the gap run, and the gap is $44.6$ in inverse-coupling units against $27$ e-folds to the strong-group meeting:
 
 $$
 \Delta c_2\simeq2\pi\frac{44.6}{27}\simeq10 .
@@ -206,7 +206,7 @@ and that is a statement about the number of matrices, not about any value. One m
 
 The last column is where the scale enters, and it enters twice: once in the ratio "at $m_b$", and once in the phrase "once the running is included".
 
-**6.4 What the counting leaves standing.** The argument that the minimal scalar sector is insufficient does not depend on any of these numbers. One bidoublet gives one matrix for two sectors; the data do not show proportional spectra; therefore the sector needs a second matrix. The repair is a second bidoublet $(\mathbf1,\mathbf2,\mathbf2)$, or the singlet component of a $(\mathbf{15},\mathbf2,\mathbf2)$. What the arithmetic of *The Yukawa Sector: The Same Question* adds is the size of the miss, not the existence of it.
+6.4 What the counting leaves standing. The argument that the minimal scalar sector is insufficient does not depend on any of these numbers. One bidoublet gives one matrix for two sectors; the data do not show proportional spectra; therefore the sector needs a second matrix. The repair is a second bidoublet $(\mathbf1,\mathbf2,\mathbf2)$, or the singlet component of a $(\mathbf{15},\mathbf2,\mathbf2)$. What the arithmetic of *The Yukawa Sector: The Same Question* adds is the size of the miss, not the existence of it.
 
 **6.5 The quartic.** The scalar potential's quartic is a coupling with a value at a scale and a running like any other, and it belongs in the same place as these.
 

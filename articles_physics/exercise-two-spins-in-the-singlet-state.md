@@ -21,7 +21,7 @@ $$
 |\tilde{Ξ}_\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\downarrow\rangle - |\downarrow\uparrow\rangle\right).
 $$
 
-Particle 1 is measured along a direction $\vec u_a$ that makes an angle $\theta_a$ with the $z$-axis, and particle 2 is measured along a direction $\vec u_b$ that makes an angle $\theta_b$ with the $z$-axis. Both directions lie in the $xz$-plane. What is the **joint probability $p(+,+)$ of both outcomes being spin-up**?
+Particle 1 is measured along a direction $\vec u_a$ that makes an angle $\theta_a$ with the $z$-axis, and particle 2 is measured along a direction $\vec u_b$ that makes an angle $\theta_b$ with the $z$-axis. Both directions lie in the $xz$-plane. What is the joint probability $p(+,+)$ of both outcomes being spin-up?
 
 This is the canonical **EPR/Bell** exercise. It illustrates that the two particles are **entangled**: the joint state is not a product state, and the joint probabilities depend on the angle between the two measurement directions.
 
@@ -180,7 +180,7 @@ $$
 
 Both formulations give the same result, and both give the same limits.
 
-**Case $\vec u_a = \vec u_b$** (both measurements along the same direction, $\theta = 0$). Then
+Case $\vec u_a = \vec u_b$ (both measurements along the same direction, $\theta = 0$). Then
 
 $$
 p(+,+) = \frac{1}{4}(1 - 1) = 0.
@@ -188,7 +188,7 @@ $$
 
 The two outcomes with the **same sign** have probability $0$, and the two with **different signs** have probability $1/2$ each. Both particles are never found spin-up along the same direction: the singlet has perfectly anti-correlated spins along any common axis.
 
-**Case $\vec u_a = -\vec u_b$** (opposite directions, $\theta = \pi$). Then
+Case $\vec u_a = -\vec u_b$ (opposite directions, $\theta = \pi$). Then
 
 $$
 p(+,+) = \frac{1}{4}(1 - (-1)) = \frac{1}{2}.
@@ -196,7 +196,7 @@ $$
 
 The two outcomes with the **same sign** have probability $1/2$ each, and the two with **different signs** have probability $0$. This is the **opposite** of the previous case, and it is a direct consequence of the perfect anti-correlation along $\vec u_a$: the outcome "spin-up along $\vec u_b$" for particle 2 coincides with "spin-down along $\vec u_a$", so the two spins are found with the same sign label when measured in their respective directions.
 
-**Case $\vec u_a \perp \vec u_b$** (perpendicular directions, $\theta = \pi/2$). Then
+Case $\vec u_a \perp \vec u_b$ (perpendicular directions, $\theta = \pi/2$). Then
 
 $$
 p(+,+) = \frac{1}{4}(1 - 0) = \frac{1}{4}.
@@ -208,9 +208,9 @@ These agree with the physical expectation: the singlet state is perfectly anti-c
 
 ## What the Biquaternion Solution Illustrates
 
-**1. Entanglement as a non-product state.** The singlet state $\tilde\Pi_{\mathrm{id,singlet}}$ is an element of $\mathbb{B}\otimes\mathbb{B}$ that is **not** of the form $\tilde\Pi_{\mathrm{id},1}\otimes\tilde\Pi_{\mathrm{id},2}$ for any single-qubit idempotents $\tilde\Pi_{\mathrm{id},1}, \tilde\Pi_{\mathrm{id},2}$. This is the algebraic content of entanglement: the joint state is not a product of the two subsystems' states.
+1. Entanglement as a non-product state. The singlet state $\tilde\Pi_{\mathrm{id,singlet}}$ is an element of $\mathbb{B}\otimes\mathbb{B}$ that is **not** of the form $\tilde\Pi_{\mathrm{id},1}\otimes\tilde\Pi_{\mathrm{id},2}$ for any single-qubit idempotents $\tilde\Pi_{\mathrm{id},1}, \tilde\Pi_{\mathrm{id},2}$. This is the algebraic content of entanglement: the joint state is not a product of the two subsystems' states.
 
-**2. The contraction formula generalizes to two qubits.** The joint probability is
+2. The contraction formula generalizes to two qubits. The joint probability is
 
 $$
 p(+,+) = 4\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id,singlet}}\circ \tilde\Pi_{\mathrm{id},++}(\vec u_a,\vec u_b)\right),
@@ -218,11 +218,11 @@ $$
 
 the natural pairing between the joint state and the joint measurement operator. The contraction factorises over the two factors, $4\,\mathrm{Sc}(x\otimes y) = 2\,\mathrm{Sc}(x)\cdot 2\,\mathrm{Sc}(y)$.
 
-**3. The correlations arise from the tensor-product structure.** The single-qubit idempotents $\tilde\Pi_{\mathrm{id}}(\vec u_a)$ and $\tilde\Pi_{\mathrm{id}}(\vec u_b)$ are independent, but the joint state $\tilde\Pi_{\mathrm{id,singlet}}$ is entangled. The correlation $\vec u_a\cdot\vec u_b$ enters through the cross terms $\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath}$ in the singlet idempotent, which couple the two qubits.
+3. The correlations arise from the tensor-product structure. The single-qubit idempotents $\tilde\Pi_{\mathrm{id}}(\vec u_a)$ and $\tilde\Pi_{\mathrm{id}}(\vec u_b)$ are independent, but the joint state $\tilde\Pi_{\mathrm{id,singlet}}$ is entangled. The correlation $\vec u_a\cdot\vec u_b$ enters through the cross terms $\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath}$ in the singlet idempotent, which couple the two qubits.
 
-**4. The geometry enters through the algebra.** The angle $\theta$ enters through the scalar product $\vec u_a\cdot\vec u_b$, which appears in the contraction formula through the products $\vec e_{\jmath}\vec u_a$ and $\vec e_{\jmath}\vec u_b$. The Bloch sphere geometry of each qubit is thus combined into the joint probability through the algebra of $\mathbb{B}\otimes\mathbb{B}$.
+4. The geometry enters through the algebra. The angle $\theta$ enters through the scalar product $\vec u_a\cdot\vec u_b$, which appears in the contraction formula through the products $\vec e_{\jmath}\vec u_a$ and $\vec e_{\jmath}\vec u_b$. The Bloch sphere geometry of each qubit is thus combined into the joint probability through the algebra of $\mathbb{B}\otimes\mathbb{B}$.
 
-**5. The result agrees with the standard formulation.** This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, and the singlet idempotent corresponds exactly to the rank-one projector $|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_|$ under the isomorphism. But seeing the same result emerge from the algebra is a useful sanity check on the framework, and it illustrates the structural claim of the companion articles: **the kinematics of two qubits is contained in the tensor product $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$, with the Born rule given by the tensor-product contraction.**
+5. The result agrees with the standard formulation. This is not surprising, because the two formulations are the same mathematics in different notation: $\mathbb{B}\otimes\mathbb{B} \cong M_4(\mathbb{C})$, and the singlet idempotent corresponds exactly to the rank-one projector $|\tilde{Ξ}_\rangle\langle\tilde{Ξ}_|$ under the isomorphism. But seeing the same result emerge from the algebra is a useful sanity check on the framework, and it illustrates the structural claim of the companion articles: the kinematics of two qubits is contained in the tensor product $\mathbb{B}_{\Psi}\otimes\mathbb{B}_{\Psi}$, with the Born rule given by the tensor-product contraction.
 
 ## Comparison with Exercises: Measuring Spin Along an Arbitrary Direction, Spin Precession in a Magnetic Field and Successive Measurements of Spin
 
@@ -264,8 +264,8 @@ The two formulations agree, as they must. The biquaternion formulation makes exp
 
 ## Further Reading
 
-- A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" *Physical Review* **47** (1935) 777–780, for the original EPR argument.
-- J. S. Bell, "On the Einstein–Podolsky–Rosen paradox," *Physics* **1** (1964) 195–200, for the Bell inequalities and the singlet correlations.
+- A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?" *Physical Review* 47 (1935) 777–780, for the original EPR argument.
+- J. S. Bell, "On the Einstein–Podolsky–Rosen paradox," *Physics* 1 (1964) 195–200, for the Bell inequalities and the singlet correlations.
 - Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the standard treatment of entanglement and Bell states.
 - J. J. Sakurai and Jim Napolitano, *Modern Quantum Mechanics* (Pearson, 2017), for the standard textbook treatment of the singlet state.
 - The companion articles of this series: [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), [Spin-1/2 Quantum Physics in Biquaternionic Form](spin-1-2-quantum-physics-in-biquaternionic-form.html), [Exercise: Measuring Spin Along an Arbitrary Direction](exercise-measuring-spin-along-an-arbitrary-direction.html), [Exercise: Spin Precession in a Magnetic Field](exercise-spin-precession-in-a-magnetic-field.html), and [Exercise: Successive Measurements of Spin](exercise-successive-measurements-of-spin.html).

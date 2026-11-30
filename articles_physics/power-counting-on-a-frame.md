@@ -7,9 +7,9 @@
 
 **The question.** Which operators can sit in an action built from the frame, and how many of them are there? The answer is a list, and the list is short. This article writes it, verifies the one identity that trims it, and states what the trimming costs in unknown coefficients.
 
-**Why the question is worth a separate article.** The action article argues that the exact functional is missing and that its missing pieces are the frame-letter variation and the boundary term. That argument would be worth little if the functional's *ingredients* were also missing, because then the gap would be open-ended. They are not. Power counting is a finite procedure, and it terminates at a list that can be read off. So the gap has a shape and a size, and this article is where the size is computed.
+Why the question is worth a separate article. The action article argues that the exact functional is missing and that its missing pieces are the frame-letter variation and the boundary term. That argument would be worth little if the functional's *ingredients* were also missing, because then the gap would be open-ended. They are not. Power counting is a finite procedure, and it terminates at a list that can be read off. So the gap has a shape and a size, and this article is where the size is computed.
 
-**The premise, and it is the whole of the input.** The Gram matrix is the metric, and the metric is dimensionless in the units where it multiplies $dx_{\imath}dx_{\jmath}$ with the coordinate differentials carrying length. So the frame is dimensionless, $\partial_{\imath}$ carries one unit of dimension, and every operator's dimension is the number of derivatives it contains plus the dimensions of its fields. Nothing about the algebra enters that counting. This is the reason the counting is worth doing: it is the one part of the problem that does not depend on which letters the theory is written in.
+The premise, and it is the whole of the input. The Gram matrix is the metric, and the metric is dimensionless in the units where it multiplies $dx_{\imath}dx_{\jmath}$ with the coordinate differentials carrying length. So the frame is dimensionless, $\partial_{\imath}$ carries one unit of dimension, and every operator's dimension is the number of derivatives it contains plus the dimensions of its fields. Nothing about the algebra enters that counting. This is the reason the counting is worth doing: it is the one part of the problem that does not depend on which letters the theory is written in.
 
 ## The Menu at Dimension Four
 
@@ -33,7 +33,7 @@ An action is a sum of terms of dimension four, each multiplied by a coupling wit
 
 Thirteen entries, and the table is complete for this field content: the symmetries of the curvature tensor, the antisymmetry of the field strength, and the requirement that the term be a scalar exhaust the possibilities at each derivative order. Nothing in the algebra's multiplication table appears as a restriction, and nothing in it appears as a permission either — the list is the same list any framework would write.
 
-**The one entry that is not what it seems.** $R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}$ looks independent of the other two curvature squares, and in five or more dimensions it is. In four it is not, and the reason is the next section.
+The one entry that is not what it seems. $R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}$ looks independent of the other two curvature squares, and in five or more dimensions it is. In four it is not, and the reason is the next section.
 
 ## The Identity That Trims the List
 
@@ -55,7 +55,7 @@ $$
 \mathrm{GB}=R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}-4\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+R^{2}=C^{2}-2\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}+\tfrac{2}{3}R^{2}.
 $$
 
-**Both identities were verified exactly, not to a tolerance.** The metric chosen is the one family that carries all four invariants at once, Schwarzschild–de Sitter,
+Both identities were verified exactly, not to a tolerance. The metric chosen is the one family that carries all four invariants at once, Schwarzschild–de Sitter,
 
 $$
 ds^{2}=-f\,dt^{2}+\frac{dr^{2}}{f}+r^{2}d\theta^{2}+r^{2}\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2},\qquad f=1-\frac{2M}{r}+\frac{r^{2}}{L^{2}},
@@ -69,7 +69,7 @@ $$
 
 and substituting them makes both identities vanish identically: the first because $\frac{48M^{2}}{r^{6}}+\frac{24}{L^{4}}-\frac{72}{L^{4}}+\frac{48}{L^{4}}=\frac{48M^{2}}{r^{6}}$, the second because $-\frac{144}{L^{4}}+\frac{144}{L^{4}}=0$.
 
-**The two limiting cases are the two checks that were made before this one, and they are weaker.** With $M\to0$ the metric is de Sitter space, $C^{2}=0$ and the trace-free part vanishes because de Sitter is conformally flat; with $L\to\infty$ it is Schwarzschild, $R=0$ and $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=0$, and the whole of the Gauss–Bonnet density is the trace-free square $48M^{2}/r^{6}$. A check in either limit tests one identity against one vanishing invariant; the Schwarzschild–de Sitter computation tests both against four non-vanishing ones at once.
+The two limiting cases are the two checks that were made before this one, and they are weaker. With $M\to0$ the metric is de Sitter space, $C^{2}=0$ and the trace-free part vanishes because de Sitter is conformally flat; with $L\to\infty$ it is Schwarzschild, $R=0$ and $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}=0$, and the whole of the Gauss–Bonnet density is the trace-free square $48M^{2}/r^{6}$. A check in either limit tests one identity against one vanishing invariant; the Schwarzschild–de Sitter computation tests both against four non-vanishing ones at once.
 
 **What that trims.** The Gauss–Bonnet density is a total derivative in four dimensions — the Gauss–Bonnet theorem, quoted, not re-derived here — so of the three curvature squares only two combinations carry dynamics. The four-derivative gravitational menu is therefore
 
@@ -79,17 +79,17 @@ $$
 
 with $R_{\imath\jmath k l}\sum_{\imath,\jmath,k,l}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{k}\varepsilon_{l}R_{\imath\jmath k l}$ fixed by the total derivative and the Euler density. In five dimensions the count changes and the third entry returns; in four, two is the number.
 
-**Why the trim matters for the corpus.** A framework that can write two curvature squares and one topological density has written the whole four-derivative gravitational sector, with no gap. The gap is in the coefficients, and the coefficients are the next section.
+Why the trim matters for the corpus. A framework that can write two curvature squares and one topological density has written the whole four-derivative gravitational sector, with no gap. The gap is in the coefficients, and the coefficients are the next section.
 
 ## Why the Algebra Is Not Asked to Count
 
 The action article states the point and this one repeats it because the list above invites the opposite reading.
 
-**Derivative order is not an algebraic property.** No algebra counts derivatives: not the gauge group, not the Clifford algebra, not the tangent space. The order of a field equation is fixed by power counting, by the demand that the equation be second order, and by experiment. So the biquaternions are not being asked to do what groups cannot do, and the fact that they count nothing is a property of the method.
+Derivative order is not an algebraic property. No algebra counts derivatives: not the gauge group, not the Clifford algebra, not the tangent space. The order of a field equation is fixed by power counting, by the demand that the equation be second order, and by experiment. So the biquaternions are not being asked to do what groups cannot do, and the fact that they count nothing is a property of the method.
 
-**What they are asked to do, they can.** Every entry in the table is a product of frame bilinears and curvature two-forms, and the corpus writes both. The scalar kinetic term is the scalar sector's second-order variation; the gauge kinetic term is the field strength's square; the fermion kinetic term is the Dirac sector's own functional; the curvature squares are two curvatures multiplied, which the algebra's product does without comment. The one entry that needed work was $R$, and the trace of the squared Dirac operator supplies it.
+What they are asked to do, they can. Every entry in the table is a product of frame bilinears and curvature two-forms, and the corpus writes both. The scalar kinetic term is the scalar sector's second-order variation; the gauge kinetic term is the field strength's square; the fermion kinetic term is the Dirac sector's own functional; the curvature squares are two curvatures multiplied, which the algebra's product does without comment. The one entry that needed work was $R$, and the trace of the squared Dirac operator supplies it.
 
-**So the correct reading of the table is not a list of what is missing.** It is a list of what has to be matched by coefficients once the framework's own action is written, and the coefficients are a measurement problem rather than an algebraic one.
+So the correct reading of the table is not a list of what is missing. It is a list of what has to be matched by coefficients once the framework's own action is written, and the coefficients are a measurement problem rather than an algebraic one.
 
 ## What the Coefficients Cost
 
@@ -101,11 +101,11 @@ $$
 
 with three numbers that the corpus does not fix: $\Lambda$, $\alpha$, $\beta$.
 
-**One of them is calibrated.** The Newtonian limit fixes $16\pi G/c^{4}$ uniquely, and the article that does it records the coefficient as calibrated rather than chosen. That is the strongest kind of statement the corpus can make about a coupling, and it makes it exactly once.
+One of them is calibrated. The Newtonian limit fixes $16\pi G/c^{4}$ uniquely, and the article that does it records the coefficient as calibrated rather than chosen. That is the strongest kind of statement the corpus can make about a coupling, and it makes it exactly once.
 
-**Two are not, and the corpus's position should be stated plainly.** $\Lambda$ is measured and enters as an additive number; $\alpha$ and $\beta$ are either zero by fiat or measured, and no observation in the corpus's own articles constrains them. A framework in that position is in general relativity's position, which is a respectable position and not a derivation.
+Two are not, and the corpus's position should be stated plainly. $\Lambda$ is measured and enters as an additive number; $\alpha$ and $\beta$ are either zero by fiat or measured, and no observation in the corpus's own articles constrains them. A framework in that position is in general relativity's position, which is a respectable position and not a derivation.
 
-**The consequence for the claim that the action is "Einstein's".** If $\alpha=\beta=0$ the action is the Hilbert one, and the corpus's choice is a choice. Nothing in the framework selects it. The honest ledger entry is: the corpus writes the Hilbert action and does not derive the vanishing of the curvature squares.
+The consequence for the claim that the action is "Einstein's". If $\alpha=\beta=0$ the action is the Hilbert one, and the corpus's choice is a choice. Nothing in the framework selects it. The honest ledger entry is: the corpus writes the Hilbert action and does not derive the vanishing of the curvature squares.
 
 ## Observability, and Why the Corpus Can Postpone It
 
@@ -117,9 +117,9 @@ The curvature squares are suppressed relative to $R$ by two powers of the ratio 
 
 ## What Is Open
 
-**Three items, and they are small ones.** First, the count above is for the field content the corpus has; adding a right-handed neutrino, an axion, or a second doublet lengthens the table, and the lengthening is mechanical. Second, the suppression argument needs the matching calculation that connects $\alpha$ and $\beta$ at $M_{\mathrm{VR}}$ to their low-energy values, and the corpus has no matching. Third, the cosmological constant's value is measured and unexplained, which is the same position every framework occupies.
+Three items, and they are small ones. First, the count above is for the field content the corpus has; adding a right-handed neutrino, an axion, or a second doublet lengthens the table, and the lengthening is mechanical. Second, the suppression argument needs the matching calculation that connects $\alpha$ and $\beta$ at $M_{\mathrm{VR}}$ to their low-energy values, and the corpus has no matching. Third, the cosmological constant's value is measured and unexplained, which is the same position every framework occupies.
 
-**One item that is not small.** The frame-letter form of $R^{2}$ and $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}$ has the same defect as the frame-letter form of $R$: the two-derivative term's variation is owed, and the four-derivative terms' variations are owed twice over, because each curvature already carries two derivatives of the frame. If the exact functional is out of reach, the curvature squares are further out.
+One item that is not small. The frame-letter form of $R^{2}$ and $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}R_{\imath,\jmath} R_{\imath,\jmath}$ has the same defect as the frame-letter form of $R$: the two-derivative term's variation is owed, and the four-derivative terms' variations are owed twice over, because each curvature already carries two derivatives of the frame. If the exact functional is out of reach, the curvature squares are further out.
 
 ## Summary
 

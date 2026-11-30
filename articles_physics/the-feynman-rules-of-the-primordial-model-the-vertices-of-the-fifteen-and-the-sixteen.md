@@ -5,52 +5,52 @@
 
 ## Introduction
 
-**The group is one group, the coupling is one coupling, and the rules follow from three lines.** The fifteen are the generators of $\mathfrak{su}(4)$; the sixteen are two quartets and two antiquartets of Weyl fields; one covariant derivative couples them. **Everything below is transcription plus one integer rotation and one rescaling**, and the rescaling is the only place a convention can go wrong.
+The group is one group, the coupling is one coupling, and the rules follow from three lines. The fifteen are the generators of $\mathfrak{su}(4)$; the sixteen are two quartets and two antiquartets of Weyl fields; one covariant derivative couples them. Everything below is transcription plus one integer rotation and one rescaling, and the rescaling is the only place a convention can go wrong.
 
-**Four things carry the weight.**
+Four things carry the weight.
 
-- **The vertex list.** The fifteen fields against the sixteen fermions, read entry by entry off the printed arrays. **There are $60$ nonzero entries on the quartet half and $60$ on the conjugate half, so $120$ in all**, and the split is $48+12$ per half: twelve planes at two entries each and three frame directions at two, each counted with its two copies. **A printed list that takes $iD$ as a member gives $48+8+8=64$ instead, and $8$ of those belong to a sum of three arrays, not to a sixteenth.**
-- **The normalisation.** The printed arrays are not orthonormal in the trace. **All fifteen have $\operatorname{tr}(G^{\dagger}G)=2$ and three pairs among the diagonal are not orthogonal**, so a canonical kinetic term forces one integer rotation and one rescaling of the diagonal family; that is the whole of §*The Normalisation, Before Any Rule*. **The corner is not one of the fifteen**, and the $1/\sqrt6$ of an older basis belonged to a sum, not to a member.
-- **The two-index rule.** Every fermion–connection vertex is $X\otimes\mathbb 1_{2}$: an array on the quartet times the identity on the copy index. **A representative rotation cannot tell the two copies apart**, and that one bracket decides the shape of the whole table.
-- **One coupling, and no ratio.** $g_4$ stays symbolic. **The model has no second coupling, so it has no coupling ratio to fix and no matching problem to inherit.**
+- The vertex list. The fifteen fields against the sixteen fermions, read entry by entry off the printed arrays. There are $60$ nonzero entries on the quartet half and $60$ on the conjugate half, so $120$ in all, and the split is $48+12$ per half: twelve planes at two entries each and three frame directions at two, each counted with its two copies. A printed list that takes $iD$ as a member gives $48+8+8=64$ instead, and $8$ of those belong to a sum of three arrays, not to a sixteenth.
+- The normalisation. The printed arrays are not orthonormal in the trace. All fifteen have $\operatorname{tr}(G^{\dagger}G)=2$ and three pairs among the diagonal are not orthogonal, so a canonical kinetic term forces one integer rotation and one rescaling of the diagonal family; that is the whole of §*The Normalisation, Before Any Rule*. The corner is not one of the fifteen, and the $1/\sqrt6$ of an older basis belonged to a sum, not to a member.
+- The two-index rule. Every fermion–connection vertex is $X\otimes\mathbb 1_{2}$: an array on the quartet times the identity on the copy index. A representative rotation cannot tell the two copies apart, and that one bracket decides the shape of the whole table.
+- One coupling, and no ratio. $g_4$ stays symbolic. The model has no second coupling, so it has no coupling ratio to fix and no matching problem to inherit.
 
-**What the article does not do.** It does not derive a fermion action from the algebra: the fermion kinetic term uses the quartet's connection acting on the quartet carrier, and the claim that it does is imported, not proved. **The matrices are exact; the dynamical statement that a fermion propagates with them is the imported half**, and it is marked as such in every section where it is used.
+What the article does not do. It does not derive a fermion action from the algebra: the fermion kinetic term uses the quartet's connection acting on the quartet carrier, and the claim that it does is imported, not proved. The matrices are exact; the dynamical statement that a fermion propagates with them is the imported half, and it is marked as such in every section where it is used.
 
 ## The Frame These Tables Are Expressed In
 
-**The tables below were computed in the block-adapted diagonal basis**, one trace direction $iD$ and two differences $d_{2}$, $d_{3}$, and they are printed that way. **The declared basis of the diagonal is the symmetric frame**,
+The tables below were computed in the block-adapted diagonal basis, one trace direction $iD$ and two differences $d_{2}$, $d_{3}$, and they are printed that way. The declared basis of the diagonal is the symmetric frame,
 $$
 M_{j}=E_{jj}-E_{tt},\qquad G_{j}=iM_{j},\qquad iD=i\sum_{j}M_{j},
 $$
 which the permutation of $x,y,z$ permutes and whose sum is $D$; [The Symmetric Diagonal Frame](the-symmetric-diagonal-frame-of-the-fifteen.html) sets out the proof and the impossibility in $\mathfrak{su}(3)$.
 
-**Nothing in the twelve-plane block moves**, because the change touches only the three diagonal directions: $iD=T_{x}+T_{y}+T_{z}$, $d_{2}=\tfrac12(T_{x}-T_{y})$, $d_{3}=\tfrac12(T_{y}-T_{z})$, with $T_{j}=iM_{j}$, and the bracket is bilinear in each slot, so the diagonal rows of every table below are the same table in another basis. **The one number that changes form is the writing of the corner**: $B'$ is the sum of the three frame directions, not a sixteenth array, and the ratio $1/\sqrt6$ belongs to $D$ and not to a member of the basis, so it is untouched. **The normalisation of the diagonal family is**
+Nothing in the twelve-plane block moves, because the change touches only the three diagonal directions: $iD=T_{x}+T_{y}+T_{z}$, $d_{2}=\tfrac12(T_{x}-T_{y})$, $d_{3}=\tfrac12(T_{y}-T_{z})$, with $T_{j}=iM_{j}$, and the bracket is bilinear in each slot, so the diagonal rows of every table below are the same table in another basis. The one number that changes form is the writing of the corner: $B'$ is the sum of the three frame directions, not a sixteenth array, and the ratio $1/\sqrt6$ belongs to $D$ and not to a member of the basis, so it is untouched. The normalisation of the diagonal family is
 $$
 t_{j}=-\frac{A_{j}}{\sqrt8},\quad A_{j}=\sum_{k}M_{k}-2M_{j};\qquad t_{15}=-\frac{D}{\sqrt{24}},
 $$
-which replaces $t_{c_{3}}$ of the older passage and gives $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ on all fifteen, as [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) states it. **The rules, the multiplicities and the $120$ entries do not move.**
+which replaces $t_{c_{3}}$ of the older passage and gives $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ on all fifteen, as [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) states it. The rules, the multiplicities and the $120$ entries do not move.
 
 ## Conventions
 
 **The coordinates, stated once.** The derivative is $\partial/\partial R_{\imath}$, the metric is $\delta_{\imath\jmath}=(1,1,1,1)$, and every index is low: a contraction is a plain sum, $\sum_{\imath}X_{\imath}Y_{\imath}$, with no sign hidden in the metric.
 
-**The quartet index runs over $(t,x,y,z)$**, and the three spatial lines are $x,y,z$ under the names $r,g,b$ used in [the fermion classification](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). **The two namings are one convention**, and this article writes $x,y,z$ when it reads an array and $r,g,b$ when it names a particle.
+The quartet index runs over $(t,x,y,z)$, and the three spatial lines are $x,y,z$ under the names $r,g,b$ used in [the fermion classification](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). **The two namings are one convention**, and this article writes $x,y,z$ when it reads an array and $r,g,b$ when it names a particle.
 
-**The generators are anti-Hermitian and traceless, and the arrays are read by columns.** The printed matrices are the $G_{a}$ of [the construction article](construction-of-the-axf-matrices-of-the-fifteen-generators.html); a matrix unit $E_{\imath\jmath}$ has a $1$ in row $\imath$, column $\jmath$. **The generators the rules are written in are Hermitian**, $t_{a}=iG_{a}/\sqrt{2n_{a}}$ with $n_{a}=\operatorname{tr}(G_{a}^{\dagger}G_{a})$ equal to $2$ for the thirteen planes and diagonals and $12$ for the corner, the spatial diagonal $c_{3}=d_{2}-d_{3}$ being taken at its own norm $6$, so that $t_{a}^{\dagger}=t_{a}$ and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) fixes that passage once. **The printed arrays carry the anti-Hermitian convention and the $i$ that makes them Hermitian is one step, the trace-norm rescaling the other, and a vertex read off a printed array without both is wrong by the product.**
+The generators are anti-Hermitian and traceless, and the arrays are read by columns. The printed matrices are the $G_{a}$ of [the construction article](construction-of-the-axf-matrices-of-the-fifteen-generators.html); a matrix unit $E_{\imath\jmath}$ has a $1$ in row $\imath$, column $\jmath$. The generators the rules are written in are Hermitian, $t_{a}=iG_{a}/\sqrt{2n_{a}}$ with $n_{a}=\operatorname{tr}(G_{a}^{\dagger}G_{a})$ equal to $2$ for the thirteen planes and diagonals and $12$ for the corner, the spatial diagonal $c_{3}=d_{2}-d_{3}$ being taken at its own norm $6$, so that $t_{a}^{\dagger}=t_{a}$ and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) fixes that passage once. The printed arrays carry the anti-Hermitian convention and the $i$ that makes them Hermitian is one step, the trace-norm rescaling the other, and a vertex read off a printed array without both is wrong by the product.
 
-**The bookkeeping of the sixteen.** The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi_{i}$, and each comes in two copies labelled by an index the model does not representative. **Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.**
+The bookkeeping of the sixteen. The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi_{i}$, and each comes in two copies labelled by an index the model does not representative. Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.
 
 ## The Lagrangian the Rules Come From
 
-**One covariant derivative covers all fifteen fields.**
+One covariant derivative covers all fifteen fields.
 
 $$
 D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_{a} .
 $$
 
-**One sum, fifteen fields, one coupling.** The index $a$ is a name and not a frame slot. **The three sums and three couplings of the left–right frame are gone, and nothing is missing**: the factors they multiplied are not in this group.
+One sum, fifteen fields, one coupling. The index $a$ is a name and not a frame slot. The three sums and three couplings of the left–right frame are gone, and nothing is missing: the factors they multiplied are not in this group.
 
-**Four pieces, and the vertex budget is in the third column.**
+Four pieces, and the vertex budget is in the third column.
 
 $$
 \mathcal{L}=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
@@ -68,13 +68,13 @@ $$
 | $\mathcal{L}_{\mathrm{gf}}$, $\mathcal{L}_{\mathrm{gh}}$ | fifteen ghosts | ghost–connection |
 | $\mathcal{L}_{\mathrm{Yuk}}$ | fermions and $Ξ$ | Yukawa, one matrix in the family index |
 
-**The connection block is where the corpus is strongest and the fermion block is where it is thinnest**, and the rules inherit the asymmetry. **The three-connection vertices are exact**, computed from the bracket table; **the fermion–connection vertex is exact as a matrix and imported as a dynamical statement.**
+The connection block is where the corpus is strongest and the fermion block is where it is thinnest, and the rules inherit the asymmetry. **The three-connection vertices are exact**, computed from the bracket table; the fermion–connection vertex is exact as a matrix and imported as a dynamical statement.
 
-**The scalar is the Hermitian $4\times4$, and its size is the algebra's.** $\mathbf{15}\oplus\mathbf1$ is a traceless part of fifteen real entries plus a real trace: $15+1=16$ real components, and $\dim\mathrm{SU}(4)=15$ is where the fifteen comes from. The condensate is $\langleΞ\rangle=v\operatorname{diag}(-3,1,1,1)$, and $15-9=6$ of its components are eaten by the sextet. **The matrix index is not a choice**: $\bar\xiΞ\xi$ is a singlet only for $Ξ\in\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$, while $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$ has no $\bar{\mathbf4}$. The count is [the classification](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s, and [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census behind it.
+The scalar is the Hermitian $4\times4$, and its size is the algebra's. $\mathbf{15}\oplus\mathbf1$ is a traceless part of fifteen real entries plus a real trace: $15+1=16$ real components, and $\dim\mathrm{SU}(4)=15$ is where the fifteen comes from. The condensate is $\langleΞ\rangle=v\operatorname{diag}(-3,1,1,1)$, and $15-9=6$ of its components are eaten by the sextet. The matrix index is not a choice: $\bar\xiΞ\xi$ is a singlet only for $Ξ\in\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$, while $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$ has no $\bar{\mathbf4}$. The count is [the classification](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html)'s, and [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census behind it.
 
 ## The Normalisation, Before Any Rule
 
-**The printed arrays are anti-Hermitian, and in the declared frame all fifteen have the same trace norm.**
+The printed arrays are anti-Hermitian, and in the declared frame all fifteen have the same trace norm.
 
 | family | arrays | $\operatorname{tr}(G^{\dagger}G)$ | norm |
 | --- | --- | --- | --- |
@@ -82,31 +82,31 @@ $$
 | the three frame directions $iM_{x}$, $iM_{y}$, $iM_{z}$ | $3$ | $2$ | $\sqrt2$ |
 | the corner $iD=i(M_{x}+M_{y}+M_{z})$ | a sum, not a member | $12$ | $2\sqrt3$ |
 
-**Three pairs are not orthogonal, and they are the only three.** The Gram of the fifteen has exactly three nonzero off-diagonal entries, $\langle M_{j},M_{k}\rangle=1$ for $j\ne k$; every other pair is orthogonal. **So the printed fifteen are a basis and not an orthonormal frame**, and the Gram is positive definite with eigenvalues $2$ twelve times, $4$, $1$ and $1$, and determinant $2^{14}$.
+Three pairs are not orthogonal, and they are the only three. The Gram of the fifteen has exactly three nonzero off-diagonal entries, $\langle M_{j},M_{k}\rangle=1$ for $j\ne k$; every other pair is orthogonal. So the printed fifteen are a basis and not an orthonormal frame, and the Gram is positive definite with eigenvalues $2$ twelve times, $4$, $1$ and $1$, and determinant $2^{14}$.
 
-**The repair is one integer rotation, and then one rescaling.**
+The repair is one integer rotation, and then one rescaling.
 
 $$
 A_{j}=\sum_{k}M_{k}-2M_{j},\qquad \langle A_{j},A_{k}\rangle=4\delta_{jk},
 $$
 
-**so after the rotation the fifteen are orthogonal, with norm $2$ for the twelve planes and $4$ for the three $A_{j}$.** A canonical kinetic term $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ then fixes
+so after the rotation the fifteen are orthogonal, with norm $2$ for the twelve planes and $4$ for the three $A_{j}$. A canonical kinetic term $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ then fixes
 
 $$
 t_{a}=\frac{iG_{a}}{2}\ \ (12\ \text{planes}),\qquad
 t_{j}=\frac{i\,(iA_{j})}{\sqrt{8}}=-\frac{A_{j}}{\sqrt{8}}\ \ (3\ \text{diagonals}),
 $$
 
-so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071$. **That number is a consequence of the trace and not of the group**: $A_{j}$ has norm $4$ where a plane has $2$.
+so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071$. That number is a consequence of the trace and not of the group: $A_{j}$ has norm $4$ where a plane has $2$.
 
-**The corner carries none of it.** $B'$ is $D=M_{x}+M_{y}+M_{z}$, and its norm $12$ is the norm of a sum of three arrays of norm $2$. **In the frame the vacuum direction is not a basis vector**, so no generator carries a factor $1/\sqrt6$: that factor belonged to a basis that wrote a sum as a member. **Where $B'$ appears below it is as the combination of the three diagonal connections that the mass matrix singles out**, and its normalisation follows from the three rather than from a fourth array.
+The corner carries none of it. $B'$ is $D=M_{x}+M_{y}+M_{z}$, and its norm $12$ is the norm of a sum of three arrays of norm $2$. In the frame the vacuum direction is not a basis vector, so no generator carries a factor $1/\sqrt6$: that factor belonged to a basis that wrote a sum as a member. Where $B'$ appears below it is as the combination of the three diagonal connections that the mass matrix singles out, and its normalisation follows from the three rather than from a fourth array.
 
-**Why this matters for every rule below.** A vertex read off the printed array is off by the rescaling, and a cross section read off a vertex is off by its square. **Relative to the printed arrays the coefficient is $1/2$ for the planes and $1/\sqrt8=0.3536$ for the diagonal sibling**; relative to one another the two families stand as $1:\tfrac{1}{\sqrt2}$. **The entry counts are read in a basis and are therefore basis-dependent**: the fifteen give $30$ nonzero fermion entries per half, $60$ in all, while a printed list that includes $iD$ gives $32$ and $64$. **The selection rule — which pairs of lines a family joins — is what does not depend on the basis.**
+Why this matters for every rule below. A vertex read off the printed array is off by the rescaling, and a cross section read off a vertex is off by its square. Relative to the printed arrays the coefficient is $1/2$ for the planes and $1/\sqrt8=0.3536$ for the diagonal sibling; relative to one another the two families stand as $1:\tfrac{1}{\sqrt2}$. The entry counts are read in a basis and are therefore basis-dependent: the fifteen give $30$ nonzero fermion entries per half, $60$ in all, while a printed list that includes $iD$ gives $32$ and $64$. The selection rule — which pairs of lines a family joins — is what does not depend on the basis.
 
 
 ## Propagators
 
-**Fifteen massless vectors, sixteen massless fermions, sixteen massless scalars, fifteen massless ghosts, and no mixing anywhere.** Above VR the vacuum is $\Xi=0$, so no direction of the adjoint is distinguished, $D$ does not exist, and $m^{2}(X)=v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$ has nothing to act with: **every propagator in this section is the massless one, and the fifteen are degenerate.**
+Fifteen massless vectors, sixteen massless fermions, sixteen massless scalars, fifteen massless ghosts, and no mixing anywhere. Above VR the vacuum is $\Xi=0$, so no direction of the adjoint is distinguished, $D$ does not exist, and $m^{2}(X)=v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$ has nothing to act with: every propagator in this section is the massless one, and the fifteen are degenerate.
 
 | field | count | $m^{2}$ | propagator |
 | --- | --- | --- | --- |
@@ -115,29 +115,29 @@ so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071
 | the sixteen fermions | $16$ | $0$ | $i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} k_{\imath}/k^{2}$ per Weyl field |
 | $\Xi$'s sixteen components | $16$ | $0$ | $i/k^{2}$ per real component |
 
-**There is no mixing matrix to invert, and the reason is stronger here than below VR.** A four-factor propagator section would have to rotate four neutral fields and produce a photon and a $Z$; **here there is one factor, no rotation, and no mixing at all** — not because a mass matrix came out diagonal, but because there is no mass matrix.
+There is no mixing matrix to invert, and the reason is stronger here than below VR. A four-factor propagator section would have to rotate four neutral fields and produce a photon and a $Z$; here there is one factor, no rotation, and no mixing at all — not because a mass matrix came out diagonal, but because there is no mass matrix.
 
-**The degeneracy is the statement, and it is exact.** All fifteen sit at $k^{2}=0$ because the vacuum is symmetric: **a split here would be a vacuum in disguise.** The nine-and-six split at $32v^{2}$ is made by the condensate and belongs to [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html), in *Biquaternion Universe Vacuum Restructuring (VR)*; **no value in this section is below VR, and that article is where every mass in the corpus is computed.**
+The degeneracy is the statement, and it is exact. All fifteen sit at $k^{2}=0$ because the vacuum is symmetric: a split here would be a vacuum in disguise. The nine-and-six split at $32v^{2}$ is made by the condensate and belongs to [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html), in *Biquaternion Universe Vacuum Restructuring (VR)*; no value in this section is below VR, and that article is where every mass in the corpus is computed.
 
 ## The Vertex List
 
-**The vertex is $ig_{4}\gamma_{\imath}(t_{a})_{ij}$ for a fermion in the quartet, and $ig_{4}\gamma_{\imath}(-t_{a}^{\mathsf T})_{ij}$ for one in the conjugate.** The matrices $(t_{a})$ are the printed arrays up to the rescaling of the previous section. **The list is short because the group is one group**: fifteen fields, sixteen fermions, one table.
+The vertex is $ig_{4}\gamma_{\imath}(t_{a})_{ij}$ for a fermion in the quartet, and $ig_{4}\gamma_{\imath}(-t_{a}^{\mathsf T})_{ij}$ for one in the conjugate. The matrices $(t_{a})$ are the printed arrays up to the rescaling of the previous section. The list is short because the group is one group: fifteen fields, sixteen fermions, one table.
 
-**The count, and how it is built.**
+The count, and how it is built.
 
 | family | quartet entries per array | arrays | with the copy index |
 | --- | --- | --- | --- |
 | the twelve planes | $2$ | $12$ | $48$ |
 | the three frame directions | $2$ | $3$ | $12$ |
-| **the quartet half** | | | $\mathbf{60}$ |
-| **the conjugate half, $-t_{a}^{T}$** | the same | the same | $\mathbf{60}$ |
-| **total nonzero fermion–connection entries** | | | $\mathbf{120}$ |
+| the quartet half | | | $\mathbf{60}$ |
+| the conjugate half, $-t_{a}^{T}$ | the same | the same | $\mathbf{60}$ |
+| total nonzero fermion–connection entries | | | $\mathbf{120}$ |
 
-**A printed list that takes $iD$ as a member gives $48+8+8=64$ per half instead of $48+12$, and the difference is the whole of this table's dependence on a basis**: $iD$'s four entries sit on the same four diagonal cells that the three frame directions already occupy, two each. **The count of vertex positions therefore moves with the basis while the selection rule does not**, and the rule — which pairs of lines a family joins — is the statement below worth carrying.
+A printed list that takes $iD$ as a member gives $48+8+8=64$ per half instead of $48+12$, and the difference is the whole of this table's dependence on a basis: $iD$'s four entries sit on the same four diagonal cells that the three frame directions already occupy, two each. The count of vertex positions therefore moves with the basis while the selection rule does not, and the rule — which pairs of lines a family joins — is the statement below worth carrying.
 
-**The two-index rule, and it is one line.** Every vertex is $X\otimes\mathbb 1_{2}$ with $X$ an array on the quartet. **A representative rotation acts on the quartet index only, so it cannot change the copy label**, and the sixteen fermions therefore couple in two identical copies. **Nothing in the model distinguishes them**, and no rule below can.
+The two-index rule, and it is one line. Every vertex is $X\otimes\mathbb 1_{2}$ with $X$ an array on the quartet. A representative rotation acts on the quartet index only, so it cannot change the copy label, and the sixteen fermions therefore couple in two identical copies. **Nothing in the model distinguishes them**, and no rule below can.
 
-**What each family does to a fermion line.**
+What each family does to a fermion line.
 
 | family | the array | the lines it joins | the charge it carries |
 | --- | --- | --- | --- |
@@ -146,21 +146,21 @@ so the diagonal's coupling is weaker than a plane's by $2/\sqrt8=1/\sqrt2=0.7071
 | spatial-block diagonals | $2$ entries, spatial–spatial | quark to quark | a gluon below $M_{\mathrm{VR}}$, $B-L=0$ |
 | the corner $iD$ | $4$ entries, diagonal | lepton to lepton, quark to quark | $B-L=0$ |
 
-**The leptoquark vertex conserves $B-L$ exactly, and the arithmetic is one line.** The lepton line carries $B-L=-1$, the spatial line $+\tfrac13$, and the boson $-\tfrac43$: $-1=\tfrac13-\tfrac43$. **The charge is read off the commutator** $[iD,E_{ta}]=-4iE_{ta}$, so the boson's $D$-eigenvalue is $-4$ and its $B-L$ is $-4/3$ under $B-L=\tfrac13D$.
+The leptoquark vertex conserves $B-L$ exactly, and the arithmetic is one line. The lepton line carries $B-L=-1$, the spatial line $+\tfrac13$, and the boson $-\tfrac43$: $-1=\tfrac13-\tfrac43$. The charge is read off the commutator $[iD,E_{ta}]=-4iE_{ta}$, so the boson's $D$-eigenvalue is $-4$ and its $B-L$ is $-4/3$ under $B-L=\tfrac13D$.
 
-**The corner couples to every line and to none of them twice.** $iD$ is diagonal with entries $-3,1,1,1$, so it gives one vertex on each of the four lines and none off the diagonal. **That is why it is the direction the condensate can sit on**: a diagonal generator does not move a fermion between cells.
+The corner couples to every line and to none of them twice. $iD$ is diagonal with entries $-3,1,1,1$, so it gives one vertex on each of the four lines and none off the diagonal. That is why it is the direction the condensate can sit on: a diagonal generator does not move a fermion between cells.
 
 ## The Three-Connection Vertices
 
-**Every three-connection vertex is a structure constant, and the structure constants are the bracket table.**
+Every three-connection vertex is a structure constant, and the structure constants are the bracket table.
 
 $$
 \Gamma_{abc,\imath\jmath\ell}(k_{1},k_{2},k_{3})=g_{4}f_{abc}\bigl[(k_{1}-k_{2})_{\ell}G_{\imath\jmath}+(k_{2}-k_{3})_{\imath}G_{\jmath\ell}+(k_{3}-k_{1})_{\jmath}G_{\ell\imath}\bigr].
 $$
 
-**The count is exact, and the number of triples depends on the basis the brackets are read in.** Of the $\binom{15}{2}=105$ pairs, **$80$ have a nonzero bracket in either basis**. The number of distinct index triples is **$31$ in the printed basis and $29$ once $d_{2},d_{3}$ are rotated to $c_{2},c_{3}$**, because the rotation mixes the two spatial diagonals and lets two triples that were separate stand on one. **The rules are written in the orthonormal basis, so the vertex runs over $29$ triples**; the six brackets tabulated below are printed-basis values, and that is why $31$ is the number to expect from them.
+The count is exact, and the number of triples depends on the basis the brackets are read in. Of the $\binom{15}{2}=105$ pairs, $80$ have a nonzero bracket in either basis. The number of distinct index triples is $31$ in the printed basis and $29$ once $d_{2},d_{3}$ are rotated to $c_{2},c_{3}$, because the rotation mixes the two spatial diagonals and lets two triples that were separate stand on one. The rules are written in the orthonormal basis, so the vertex runs over $29$ triples; the six brackets tabulated below are printed-basis values, and that is why $31$ is the number to expect from them.
 
-**Six brackets, computed and printed.**
+Six brackets, computed and printed.
 
 | bracket | value |
 | --- | --- |
@@ -171,29 +171,29 @@ $$
 | $[iD,A_{ta}]$ | $-4iS_{ta}$ |
 | $[iD,iS_{ta}]$ | $-4iA_{ta}$ |
 
-**The last two are the grading, and they are the reason the sextet is a sextet.** $D$ does not commute with a plane carrying a $t$ index; it maps the real plane to the imaginary one and back, with the same factor $-4$. **So the six mixed planes form three two-dimensional blocks of definite $D$-charge**, and the whole sextet is heavy for one reason.
+The last two are the grading, and they are the reason the sextet is a sextet. $D$ does not commute with a plane carrying a $t$ index; it maps the real plane to the imaginary one and back, with the same factor $-4$. So the six mixed planes form three two-dimensional blocks of definite $D$-charge, and the whole sextet is heavy for one reason.
 
-**The four-connection vertex is the contact term $g_{4}^{2}f_{abc}f_{cde}$ and it is dense.** Every generator that appears in two triples contributes, and the count is not worth tabulating: **what matters is that it is fixed by the same $29$ triples and introduces no new number.**
+The four-connection vertex is the contact term $g_{4}^{2}f_{abc}f_{cde}$ and it is dense. Every generator that appears in two triples contributes, and the count is not worth tabulating: what matters is that it is fixed by the same $29$ triples and introduces no new number.
 
 ## Ghosts, Choice of Representative and the Scalar Vertices
 
-**One fixing parameter, because there is one group.** The Feynman–'t Hooft choice $\mathcal{L}_{\mathrm{gf}}=-\tfrac{1}{2\xi}\sum_{a}(\partial_{\imath}A_{a,\imath})^{2}$ gives fifteen ghosts, one per generator, **all fifteen massless above VR**, since no gauge direction carries a mass there. **A second fixing parameter would be a symptom of a second factor**, and the model has none. **The $\xi$-dependent masses the ghosts acquire below VR are RG's, not this section's**: they are $\xi\,32v^{2}$ on six and read in [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html).
+One fixing parameter, because there is one group. The Feynman–'t Hooft choice $\mathcal{L}_{\mathrm{gf}}=-\tfrac{1}{2\xi}\sum_{a}(\partial_{\imath}A_{a,\imath})^{2}$ gives fifteen ghosts, one per generator, **all fifteen massless above VR**, since no gauge direction carries a mass there. A second fixing parameter would be a symptom of a second factor, and the model has none. The $\xi$-dependent masses the ghosts acquire below VR are RG's, not this section's: they are $\xi\,32v^{2}$ on six and read in [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html).
 
-**The ghost–connection vertex is $g_{4}f_{abc}k_{\imath}$**, with the momentum on the outgoing ghost. **The count of nonzero vertices is again $29$ triples**, and the vanishing ones vanish for the same reason.
+The ghost–connection vertex is $g_{4}f_{abc}k_{\imath}$, with the momentum on the outgoing ghost. The count of nonzero vertices is again $29$ triples, and the vanishing ones vanish for the same reason.
 
-**The scalar vertices come from the kinetic term and the potential, and the model fixes neither coupling.** **The two-point vertex is the kinetic term alone above VR** — there is no mass matrix to restrict, since $\Xi=0$ is the vacuum — and the three-point vertex is $-2ig_{4}$ times $\operatorname{tr}(\partial_{\imath}Ξ[t_{a},Ξ])$, **with the $2$ from the commutator's two orderings and the $i$ from the covariant derivative** — a vertex quoted as $g_4$ times the commutator is off by that factor. **The potential $V(Ξ)$ is written with two quadratics and four quartics, and the model predicts none of them**: the two quadratics are $\mu_{\Xi}$ and $\mu_{s}$ and both are above-VR parameters. **The two quadratics that carry the trace shift no vector mass**, because the identity commutes with all fifteen generators.
+The scalar vertices come from the kinetic term and the potential, and the model fixes neither coupling. The two-point vertex is the kinetic term alone above VR — there is no mass matrix to restrict, since $\Xi=0$ is the vacuum — and the three-point vertex is $-2ig_{4}$ times $\operatorname{tr}(\partial_{\imath}Ξ[t_{a},Ξ])$, with the $2$ from the commutator's two orderings and the $i$ from the covariant derivative — a vertex quoted as $g_4$ times the commutator is off by that factor. The potential $V(Ξ)$ is written with two quadratics and four quartics, and the model predicts none of them: the two quadratics are $\mu_{\Xi}$ and $\mu_{s}$ and both are above-VR parameters. The two quadratics that carry the trace shift no vector mass, because the identity commutes with all fifteen generators.
 
-**Nothing is eaten above VR, and the count is sixteen.** Sixteen real components of $Ξ$ all propagate, because there is no condensate to absorb one into a longitudinal polarisation. **The $16=6+10$ split is VR's**, and a table that lists sixteen scalar propagators is right here and wrong below VR.
+Nothing is eaten above VR, and the count is sixteen. Sixteen real components of $Ξ$ all propagate, because there is no condensate to absorb one into a longitudinal polarisation. **The $16=6+10$ split is VR's**, and a table that lists sixteen scalar propagators is right here and wrong below VR.
 
 ## What the Rules Do Not Contain
 
-**No $W$, no $Z$, no photon.** The model has one unbroken $\mathrm{U}(1)$ and, below $M_{\mathrm{VR}}$, eight gluons; **the electroweak connections arrive at $M_{\mathrm{VR}}$, and so do their vertices.** A rule set that printed a $Wff$ vertex would be printing a vertex of a different Lagrangian.
+No $W$, no $Z$, no photon. The model has one unbroken $\mathrm{U}(1)$ and, below $M_{\mathrm{VR}}$, eight gluons; the electroweak connections arrive at $M_{\mathrm{VR}}$, and so do their vertices. A rule set that printed a $Wff$ vertex would be printing a vertex of a different Lagrangian.
 
-**No fermion masses and no mixing angles.** The sixteen Weyl fields are massless above VR; the Yukawa matrix that masses them is made by the condensate and is [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html), in *Biquaternion Universe Vacuum Restructuring (VR)*. **No CKM matrix and no PMNS matrix**: both need two factors and a second condensate.
+No fermion masses and no mixing angles. The sixteen Weyl fields are massless above VR; the Yukawa matrix that masses them is made by the condensate and is [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html), in *Biquaternion Universe Vacuum Restructuring (VR)*. No CKM matrix and no PMNS matrix: both need two factors and a second condensate.
 
-**No value for $g_{4}$ and no loop correction.** The coupling is symbolic throughout. **The rules are tree level**: a one-loop statement would need a regulator, a renormalisation scheme, and a counterterm Lagrangian, and none of the three is in the corpus.
+No value for $g_{4}$ and no loop correction. The coupling is symbolic throughout. **The rules are tree level**: a one-loop statement would need a regulator, a renormalisation scheme, and a counterterm Lagrangian, and none of the three is in the corpus.
 
-**No prediction from the algebra.** Every vertex here is a transcription. **The model's content is the group and the content, not the rules**, and the rules are the place where a transcription error would be invisible.
+No prediction from the algebra. Every vertex here is a transcription. The model's content is the group and the content, not the rules, and the rules are the place where a transcription error would be invisible.
 
 ## The Checks
 
@@ -215,11 +215,11 @@ $$
 
 ## Summary
 
-**One covariant derivative, one coupling, fifteen fields, sixteen fermions.** The fermion–connection vertex is $X\otimes\mathbb 1_{2}$ and has $120$ nonzero entries; the three-connection vertex is $f_{abc}$ with $29$ nonzero triples; the spectrum above VR is fifteen degenerate at $k^{2}=0$; and the scalar is a $4\times4$ Hermitian matrix with sixteen real components, **all sixteen propagating**, since no condensate eats one. **No copy index acts on the scalar**: the copy index is a fermion label, so it eats nothing.
+One covariant derivative, one coupling, fifteen fields, sixteen fermions. The fermion–connection vertex is $X\otimes\mathbb 1_{2}$ and has $120$ nonzero entries; the three-connection vertex is $f_{abc}$ with $29$ nonzero triples; the spectrum above VR is fifteen degenerate at $k^{2}=0$; and the scalar is a $4\times4$ Hermitian matrix with sixteen real components, **all sixteen propagating**, since no condensate eats one. No copy index acts on the scalar: the copy index is a fermion label, so it eats nothing.
 
-**The normalisation is the only place a convention can go wrong**, and it is fixed by two lengths: the corner is $\sqrt6$ longer than a plane and $c_{3}$ is $\sqrt3$ longer, so their couplings are $0.4082$ and $0.5774$ of a plane's after a canonical kinetic term.
+The normalisation is the only place a convention can go wrong, and it is fixed by two lengths: the corner is $\sqrt6$ longer than a plane and $c_{3}$ is $\sqrt3$ longer, so their couplings are $0.4082$ and $0.5774$ of a plane's after a canonical kinetic term.
 
-**What the rules do not contain is the low-energy list**, and it is short because the group is one group: no $W$, no $Z$, no photon, no mixing matrix, no coupling ratio, and no fermion mass without the condensate.
+What the rules do not contain is the low-energy list, and it is short because the group is one group: no $W$, no $Z$, no photon, no mixing matrix, no coupling ratio, and no fermion mass without the condensate.
 
 ## Summary of Notation
 

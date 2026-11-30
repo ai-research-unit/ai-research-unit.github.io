@@ -7,15 +7,15 @@
 
 Exponentiate a generator and the result is an element of the group. Whether that element is a **rotor** is a second question, and it has no answer until a real space and a form are named. This article names them, block by block, for the fifteen generators of the Primordial Model.
 
-**The answer, in three lines.** Three generators turn the carrier's three-space: their exponentials are rotors of ordinary space. Three turn the four-space of the quartet, mixing the lepton line with a spatial line: their exponentials are rotors of the quartet and not of space. Nine are not real matrices at all, so their exponentials move the real quartet off itself. And no generator of the fifteen has a Lorentz boost as its exponential, for a reason that fits in one line: a boost preserves the algebra's norm and is not unitary, and every element of the group is unitary.
+The answer, in three lines. Three generators turn the carrier's three-space: their exponentials are rotors of ordinary space. Three turn the four-space of the quartet, mixing the lepton line with a spatial line: their exponentials are rotors of the quartet and not of space. Nine are not real matrices at all, so their exponentials move the real quartet off itself. And no generator of the fifteen has a Lorentz boost as its exponential, for a reason that fits in one line: a boost preserves the algebra's norm and is not unitary, and every element of the group is unitary.
 
-**The two claims this article was written to test.**
+The two claims this article was written to test.
 
 The first is that exponentiated $\mathrm{SU}(4)$ generators are Lorentz rotors, because $\mathrm{SU}(4)\cong\mathrm{Spin}(6)$ and a spin group is a group of rotors. Half of that is true and the half that is true is not the half that matters. $\mathrm{SU}(4)$ is $\mathrm{Spin}(6)$, so every exponential is a rotor of a six-dimensional real space. That space is not spacetime and its form is definite, so the rotor is not a Lorentz rotor. §*Six Dimensions, and the Shape That Looks Like Lorentz* gives the count and the reason the shape is misleading.
 
-The second is that left and right multiplication by the imaginary units are the left and right spatial rotors. This one is close to true and the correction is exact. The six arrays $\{L_{e_a},R_{e_a}\}$ span $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen, and each triple is a group of rotors of the carrier's four-space. Neither is a group of rotors of three-space: a left rotor alone carries the time direction into a adjoint direction. The spatial rotors are the pairs in which the right parameter is the inverse of the left, and that pairing is the diagonal of $\mathrm{Spin}(4)$ and not either triple. §*The Six Real Planes, and the Rotors Inside Them* computes it, **and it states the one thing the old reading got wrong: a subalgebra of the fifteen is not a factor beside it.**
+The second is that left and right multiplication by the imaginary units are the left and right spatial rotors. This one is close to true and the correction is exact. The six arrays $\{L_{e_a},R_{e_a}\}$ span $\mathfrak{so}(4)$, a real six-dimensional subalgebra of the fifteen, and each triple is a group of rotors of the carrier's four-space. Neither is a group of rotors of three-space: a left rotor alone carries the time direction into a adjoint direction. The spatial rotors are the pairs in which the right parameter is the inverse of the left, and that pairing is the diagonal of $\mathrm{Spin}(4)$ and not either triple. §*The Six Real Planes, and the Rotors Inside Them* computes it, and it states the one thing the old reading got wrong: a subalgebra of the fifteen is not a factor beside it.
 
-**One correction of vocabulary at the start.** The question speaks of the fifteen roots of $\mathfrak{su}(4)$. The number fifteen is the dimension of the algebra, and the roots are twelve, with a Cartan of three. The roots are not generators of $\mathfrak{su}(4)$ at all: they are the $E_{jk}$ of $\mathfrak{sl}(4,\mathbb{C})$, they are not anti-Hermitian, and their exponentials are shears and not rotors. §*The Roots Are Outside the Algebra* settles the point, and it is the one place where the correction changes the answer rather than the wording.
+One correction of vocabulary at the start. The question speaks of the fifteen roots of $\mathfrak{su}(4)$. The number fifteen is the dimension of the algebra, and the roots are twelve, with a Cartan of three. The roots are not generators of $\mathfrak{su}(4)$ at all: they are the $E_{jk}$ of $\mathfrak{sl}(4,\mathbb{C})$, they are not anti-Hermitian, and their exponentials are shears and not rotors. §*The Roots Are Outside the Algebra* settles the point, and it is the one place where the correction changes the answer rather than the wording.
 
 ## What a Rotor Is, and What It Needs
 
@@ -23,7 +23,7 @@ A rotor is an element of a spin group, a single exponential of a generator, and 
 
 Two consequences follow, and the article rests on them.
 
-**A rotor is a pair, not an element.** The same group element is a rotor of one space and not of another. The element is an exponential in either case; the rotation is what needs the space.
+A rotor is a pair, not an element. The same group element is a rotor of one space and not of another. The element is an exponential in either case; the rotation is what needs the space.
 
 **Rotors are not transitive.** A rotor of a six-dimensional Euclidean space need not be a rotor of any four-dimensional subspace of it, and a rotor of a four-dimensional space need not fix a three-dimensional subspace.
 
@@ -71,11 +71,11 @@ a direct sum of real vector spaces of dimensions $\tfrac{n(n-1)}{2}$ and $\tfrac
 
 **Lemma.** Of the fifteen generators, exactly six have a real exponential, and they are the six of $\mathfrak{so}(4)$.
 
-**Proof.** A real matrix has a real exponential: the exponential series then has real terms. Conversely, if $\exp(\theta X)$ is real for every $\theta$, differentiating at $\theta=0$ gives $X=\frac{d}{d\theta}\exp(\theta X)\big|_{\theta=0}$ real. **So the real exponentials are exactly the real generators, six of them, and no generator outside $\mathfrak{so}(4)$ contributes one.** The other nine have complex exponentials, and a complex matrix carries the real quartet off itself.
+**Proof.** A real matrix has a real exponential: the exponential series then has real terms. Conversely, if $\exp(\theta X)$ is real for every $\theta$, differentiating at $\theta=0$ gives $X=\frac{d}{d\theta}\exp(\theta X)\big|_{\theta=0}$ real. So the real exponentials are exactly the real generators, six of them, and no generator outside $\mathfrak{so}(4)$ contributes one. The other nine have complex exponentials, and a complex matrix carries the real quartet off itself.
 
-**The split is a grading and not a sum of algebras.** The bracket takes $\mathfrak{so}(4)$ to itself, $i\,\mathrm{Sym}_0$ to $\mathfrak{so}(4)$, and mixes them in pairs. The pair is a symmetric pair, and the symmetric space is $\mathrm{SU}(4)/\mathrm{SO}(4)$. The reader who reads the sum as two ideals has asserted that $i\,\mathrm{Sym}_0$ is closed under the bracket, which it is not.
+The split is a grading and not a sum of algebras. The bracket takes $\mathfrak{so}(4)$ to itself, $i\,\mathrm{Sym}_0$ to $\mathfrak{so}(4)$, and mixes them in pairs. The pair is a symmetric pair, and the symmetric space is $\mathrm{SU}(4)/\mathrm{SO}(4)$. The reader who reads the sum as two ideals has asserted that $i\,\mathrm{Sym}_0$ is closed under the bracket, which it is not.
 
-**Counting in the frame's own cells.** The fifteen cells of the $4\times4$ grid fall into three blocks, and each block has one behaviour.
+Counting in the frame's own cells. The fifteen cells of the $4\times4$ grid fall into three blocks, and each block has one behaviour.
 
 | block | cells | generators | the exponential is |
 |---|---|---|---|
@@ -89,13 +89,13 @@ Six planes with two generators each, plus the three diagonal generators of the f
 
 The three real generators of the spatial planes are the only ones of the fifteen whose exponential is a rotation of the carrier's three-space.
 
-**They fix the lepton line.** With $A_{xy}=E_{xy}-E_{yx}$ and the order $(t,x,y,z)$,
+They fix the lepton line. With $A_{xy}=E_{xy}-E_{yx}$ and the order $(t,x,y,z)$,
 $$
 A_{xy}e_t=0,\qquad A_{xz}e_t=0,\qquad A_{yz}e_t=0 .
 $$
 This is the statement that the strong group fixes the lepton line, read on the generators rather than on the group: $\mathfrak{so}(3)\subset\mathfrak{su}(3)\subset\mathfrak{su}(4)$, and the three are the real-rotation part of the eight.
 
-**Their exponentials are rotors of three-space.** For every $\theta$,
+Their exponentials are rotors of three-space. For every $\theta$,
 $$
 \exp(\theta A_{xy})\,e_t=e_t,\qquad
 \exp(\theta A_{xy})\,e_z=e_z,\qquad
@@ -105,13 +105,13 @@ The exponential fixes the lepton line point by point, turns the three lines, and
 
 **What the check gives.** At $\theta=0.4$ the image of $e_x$ is $(0,\,0.9211,\,-0.3894,\,0)$, and $e_t$ and $e_z$ are fixed. At $\theta=1.2$ the image is $(0,\,0.3624,\,-0.9320,\,0)$. The angle is $\theta$ and not $2\theta$, because the rotation acts on the three spatial lines, which is a vector of $\mathfrak{so}(3)$ and not a spinor of it.
 
-**One caution about the word space.** The three-space turned here is $B_V$, the carrier's vector part. The corpus says in as many words that the physical quartet of the model is a formal copy of the carrier, and that the copy does not inherit the Lorentz action; §*What the Article Does Not Claim* quotes the theorem. So the rotor is a rotor of the carrier's three-space, and identifying that space with laboratory space is a further step that this frame does not take.
+One caution about the word space. The three-space turned here is $B_V$, the carrier's vector part. The corpus says in as many words that the physical quartet of the model is a formal copy of the carrier, and that the copy does not inherit the Lorentz action; §*What the Article Does Not Claim* quotes the theorem. So the rotor is a rotor of the carrier's three-space, and identifying that space with laboratory space is a further step that this frame does not take.
 
 ## The Three That Turn the Lepton Line into the Spatial Lines
 
 The mixed band of the grid — six cells, three planes, one plane for each adjoint direction with the lepton line — is where the shape of a boost appears. The appearance is exact and the identification fails, for a reason that is one sign.
 
-**The real generator of a mixed plane.** $A_{tx}=E_{tx}-E_{xt}$ is anti-Hermitian, real and traceless, so it is in $\mathfrak{su}(4)$. Its exponential is a rotation of the $t$–$x$ plane:
+The real generator of a mixed plane. $A_{tx}=E_{tx}-E_{xt}$ is anti-Hermitian, real and traceless, so it is in $\mathfrak{su}(4)$. Its exponential is a rotation of the $t$–$x$ plane:
 $$
 \exp(\theta A_{tx})\,e_t=\cos\theta\,e_t-\sin\theta\,e_x,\qquad
 \exp(\theta A_{tx})\,e_y=e_y,\qquad
@@ -121,20 +121,20 @@ The sign is the one of $A_{xy}$ and not a second convention: $A_{tx}$ carries th
 
 It is real and orthogonal, so it is a rotor of the quartet. It is not a boost: it preserves the Euclidean form and not the Minkowski form, and the boost of the same plane is the matrix with the plus, which is outside the algebra (*The Other Generator of the Same Plane*, below).
 
-**The other generator of the same plane.** The second cell of the plane is $iS_{tx}$ with $S_{tx}=E_{tx}+E_{xt}$, and it is in the algebra because $i$ times a real symmetric matrix is anti-Hermitian. The boost is the same matrix read with the other sign of the $i$:
+The other generator of the same plane. The second cell of the plane is $iS_{tx}$ with $S_{tx}=E_{tx}+E_{xt}$, and it is in the algebra because $i$ times a real symmetric matrix is anti-Hermitian. The boost is the same matrix read with the other sign of the $i$:
 $$
 K_{tx}=S_{tx}=-i\,(iS_{tx}).
 $$
 So the boost direction is a cell of the grid, and the boost itself is $-i$ times the cell. The cell is in the group; its exponential is unitary. The boost is Hermitian; its exponential is not unitary.
 
-**What the boost's exponential is.** At rapidity $\eta$,
+What the boost's exponential is. At rapidity $\eta$,
 $$
 \exp(\eta K_{tx})^{\mathsf T}\,\eta_{\mathrm{M}}\,\exp(\eta K_{tx})=\eta_{\mathrm{M}}\,,\qquad
 \eta_{\mathrm{M}}=\operatorname{diag}(1,-1,-1,-1),
 $$
 with eigenvalues $e^{\eta},e^{-\eta},1,1$. At $\eta=0.75$ the moduli are $0.4724$, $1$, $1$, $2.1170$, and $e^{\pm0.75}=0.4724$, $2.1170$. A real eigenvalue other than one is exactly what a unitary matrix cannot have.
 
-**Why the direction and not the boost is what the model keeps.** The six cells of the mixed band are the six leptoquarks, the only bosons of the frame that carry a triplet index and mix the lepton line, with $B-L=\pm\tfrac43$ and $Q=\pm\tfrac23$. In a Lorentzian reading those are the three boost planes with two generators apiece. The frame keeps the planes and drops the sign of the form, so the bosons are compact rotations of a plane through the lepton line and not boosts. That is a statement about the frame's form, and it is the reason the leptoquarks are massive vector bosons of a compact group rather than connections of a non-compact one.
+Why the direction and not the boost is what the model keeps. The six cells of the mixed band are the six leptoquarks, the only bosons of the frame that carry a triplet index and mix the lepton line, with $B-L=\pm\tfrac43$ and $Q=\pm\tfrac23$. In a Lorentzian reading those are the three boost planes with two generators apiece. The frame keeps the planes and drops the sign of the form, so the bosons are compact rotations of a plane through the lepton line and not boosts. That is a statement about the frame's form, and it is the reason the leptoquarks are massive vector bosons of a compact group rather than connections of a non-compact one.
 
 ## Why No Boost Is in the Group: Three Proofs
 
@@ -142,7 +142,7 @@ Three independent arguments, each one line, and each one checked.
 
 **First, the eigenvalues.** For $X\in\mathfrak{su}(4)$ the matrix $iX$ is Hermitian, so $X$ has purely imaginary eigenvalues and $\exp X$ has eigenvalues on the unit circle. A boost has the real eigenvalues $e^{\pm\eta}$. No choice of basis, no conjugation, no product of exponentials avoids this: a product of unit-modulus eigenvalues still has unit modulus.
 
-**Second, the trace of the square.** For $X\in\mathfrak{su}(4)$,
+Second, the trace of the square. For $X\in\mathfrak{su}(4)$,
 $$
 \operatorname{tr}X^{2}=-\operatorname{tr}(XX^{\dagger})=-\lVert X\rVert^{2}\le 0 .
 $$
@@ -150,13 +150,13 @@ For the boost, $\operatorname{tr}K_{tx}^{2}=+2$. The trace of the square is inva
 
 **Third, compactness.** $\mathrm{SU}(4)$ is compact, a closed subgroup of a compact group is compact, and $\mathrm{SO}^{+}(3,1)$ is not compact. A non-compact group cannot sit inside a compact one at any level: not as a closed subgroup, not as a subalgebra, not as the image of an exponential.
 
-**What the algebra of the Lorentz group does do.** The six matrices
+What the algebra of the Lorentz group does do. The six matrices
 $$
 \{A_{xy},A_{yz},A_{zx}\}\ \text{and}\ \{S_{tx},S_{ty},S_{tz}\}
 $$
 close under the bracket and form $\mathfrak{so}(3,1)$ acting on the quartet: the three rotations and the three boosts of four-dimensional Minkowski space. All fifteen brackets of the six land in the span; the commutator of two rotations is a rotation, of a rotation and a boost is a boost, of two boosts is a rotation. Of the six, three are anti-Hermitian and in $\mathfrak{su}(4)$; three are Hermitian and outside it. The trace of the square separates them, $-2$ against $+2$.
 
-That is the sharpest available form of the answer. **The Lorentz algebra is present in the frame's cells, and only half of it is present in the group.** The rotations survive exponentiation inside $\mathrm{SU}(4)$; the boosts need the $-i$, and the $-i$ takes them out.
+That is the sharpest available form of the answer. The Lorentz algebra is present in the frame's cells, and only half of it is present in the group. The rotations survive exponentiation inside $\mathrm{SU}(4)$; the boosts need the $-i$, and the $-i$ takes them out.
 
 ## The Roots Are Outside the Algebra
 
@@ -164,7 +164,7 @@ The question names the roots, so the roots get a section. The count is the first
 
 **The count.** $\mathfrak{su}(4)$ has rank three and twelve roots, not fifteen. Fifteen is the dimension, and $12+3=15$. The check computes the twelve as the nonzero eigenvalues of $\operatorname{ad}_{H}$ at a regular $H=\tfrac i2\operatorname{diag}(3,1,-1,-3)$: they are $\pm i,\pm2i,\pm3i$, each twice. The half is what puts the roots at unit spacing: $\operatorname{ad}_{H}$ multiplies $E_{jk}$ by $\tfrac i2(\lambda_j-\lambda_k)$, and the differences of $(3,1,-1,-3)$ are $2,4,6$ and their negatives.
 
-**The roots are not in the algebra.** A root vector is $E_{jk}$ with $j\neq k$. It is traceless and it is not anti-Hermitian, so it is not in $\mathfrak{su}(4)$. It is in $\mathfrak{sl}(4,\mathbb{C})$, and in the split form $\mathfrak{sl}(4,\mathbb{R})$. The compact generators of the same plane are the two combinations $E_{jk}-E_{kj}$ and $i(E_{jk}+E_{kj})$, and those are the cells of the grid.
+The roots are not in the algebra. A root vector is $E_{jk}$ with $j\neq k$. It is traceless and it is not anti-Hermitian, so it is not in $\mathfrak{su}(4)$. It is in $\mathfrak{sl}(4,\mathbb{C})$, and in the split form $\mathfrak{sl}(4,\mathbb{R})$. The compact generators of the same plane are the two combinations $E_{jk}-E_{kj}$ and $i(E_{jk}+E_{kj})$, and those are the cells of the grid.
 
 **Their exponentials are shears.** For a root vector,
 $$
@@ -184,9 +184,9 @@ $$
 $$
 which is $3$ spatial planes and $3$ planes through the lepton line. The dimension count is the grid's count of planes, and it is the reason the article could speak of six planes without choosing a basis.
 
-**What that does not buy.** The shape $3+3$ is the shape of the Lorentz algebra, rotations plus boosts, and this is exactly why the leptoquark directions are mistaken for boosts in a hurry. The form on the six-dimensional space is definite, because it is induced by the definite Hermitian form of the carrier. A Lorentzian six would be $\mathfrak{so}(1,5)$; a Lorentzian four inside it would be $\mathfrak{so}(3,1)$, and that is a different real form of a different complex algebra. The shape is a coincidence of dimensions and the signature is what decides.
+What that does not buy. The shape $3+3$ is the shape of the Lorentz algebra, rotations plus boosts, and this is exactly why the leptoquark directions are mistaken for boosts in a hurry. The form on the six-dimensional space is definite, because it is induced by the definite Hermitian form of the carrier. A Lorentzian six would be $\mathfrak{so}(1,5)$; a Lorentzian four inside it would be $\mathfrak{so}(3,1)$, and that is a different real form of a different complex algebra. The shape is a coincidence of dimensions and the signature is what decides.
 
-**The honest statement of the coincidence.** Three planes turn the three lines and three turn a plane through the lepton line. In the compact form the second three are Euclidean rotations. In a Lorentzian form the second three would be the boosts. The frame is the compact form, so they are rotations, and the word boost names a direction of the grid and not an element of the group.
+The honest statement of the coincidence. Three planes turn the three lines and three turn a plane through the lepton line. In the compact form the second three are Euclidean rotations. In a Lorentzian form the second three would be the boosts. The frame is the compact form, so they are rotations, and the word boost names a direction of the grid and not an element of the group.
 
 ## The Six Real Planes, and the Rotors Inside Them
 
@@ -196,15 +196,15 @@ $$
 \mathfrak k_R=\{R_{e_x},R_{e_y},R_{e_z}\},\qquad
 \operatorname{span}(\mathfrak k_L\cup\mathfrak k_R)=\mathfrak{so}(4),
 $$
-six matrices, anti-Hermitian and traceless, independent, spanning the six-dimensional space of real antisymmetric matrices. Every pair commutes across the two triples, $[L_{e_a},R_{e_b}]=0$, so the two triples are two commuting $\mathfrak{su}(2)$'s inside $\mathfrak{so}(4)$. This is $\mathrm{Spin}(4)\to\mathrm{SO}(4)$, and the exponentials are rotors of the carrier's four-space. **One correction of reading, and it is the whole of the model's change**: $\mathfrak{so}(4)$ is a subalgebra **of** $\mathfrak{su}(4)$ and not a pair of factors **beside** it, so no connection of this model is a left or a right rotor. The six arrays are combinations of the fifteen, and the three lines are what the fifteen contain.
+six matrices, anti-Hermitian and traceless, independent, spanning the six-dimensional space of real antisymmetric matrices. Every pair commutes across the two triples, $[L_{e_a},R_{e_b}]=0$, so the two triples are two commuting $\mathfrak{su}(2)$'s inside $\mathfrak{so}(4)$. This is $\mathrm{Spin}(4)\to\mathrm{SO}(4)$, and the exponentials are rotors of the carrier's four-space. One correction of reading, and it is the whole of the model's change: $\mathfrak{so}(4)$ is a subalgebra **of** $\mathfrak{su}(4)$ and not a pair of factors **beside** it, so no connection of this model is a left or a right rotor. The six arrays are combinations of the fifteen, and the three lines are what the fifteen contain.
 
-**A single factor is not a spatial rotor.** Take the left rotor $\exp(\theta L_{e_x})$ and apply it to the time direction:
+A single factor is not a spatial rotor. Take the left rotor $\exp(\theta L_{e_x})$ and apply it to the time direction:
 $$
 \exp(\theta L_{e_x})\,e_t=\cos\theta\,e_t+\sin\theta\,e_x .
 $$
 At $\theta=0.7$ the coefficients are $0.7648$ and $0.6442$, that is $\cos0.7$ and $\sin0.7$. The time direction has moved into a adjoint direction. A rotor that does this is a rotation of the four-space and not of three-space. The right factor alone does the same to $e_t$; the two differ only on the second plane each of them turns, $\{y,z\}$, where the right factor's angle carries the opposite sign.
 
-**The spatial rotors are the paired ones.** The two-sided action of the algebra is $X\mapsto uXu^{-1}$, which is left multiplication by $u$ and right multiplication by $u^{-1}$ together. That pairing fixes the time direction and turns the three lines:
+The spatial rotors are the paired ones. The two-sided action of the algebra is $X\mapsto uXu^{-1}$, which is left multiplication by $u$ and right multiplication by $u^{-1}$ together. That pairing fixes the time direction and turns the three lines:
 $$
 u=e^{\theta e_x}:\qquad
 e_t\mapsto e_t,\qquad
@@ -213,9 +213,9 @@ e_y\mapsto\cos2\theta\,e_y+\sin2\theta\,e_z .
 $$
 At $\theta=0.5$ the coefficients are $0.5403$ and $0.8415$, that is $\cos1$ and $\sin1$: the rotor turns space by twice its own angle, which is the corpus's half-angle statement read on the carrier. The spatial rotors are the pairs $(L_{u},R_{u^{-1}})$. That is the diagonal of $\mathrm{Spin}(4)$ in the convention $x\mapsto u_{1}xu_{2}^{-1}$, and it is not either factor and not their naive diagonal: the pair $(L_{u},R_{u})$, with equal parameters, sends $e_t$ to $u^{2}e_t=\cos2\theta\,e_t+\sin2\theta\,e_x$, which leaves the lepton line only at $\theta=\pi/2$, and then reverses it rather than fixing it.
 
-**So the second claim has a true form and a false form.** True: left and right multiplication are the two triples of rotors, each a group of rotors of the carrier's four-space, and together they generate the spatial rotors through the paired action. False: either factor alone is a group of spatial rotors. The pair is what turns space.
+So the second claim has a true form and a false form. True: left and right multiplication are the two triples of rotors, each a group of rotors of the carrier's four-space, and together they generate the spatial rotors through the paired action. False: either factor alone is a group of spatial rotors. The pair is what turns space.
 
-**And a local version would be a third thing.** If these six arrays were made local, their exponentials on an isospin doublet would be rotations of a two-state space, the Bloch ball. **That is a statement about a different model**: this one makes the local fifteen and nothing else, and the doublet action is written downstream, where the weak pair is an index and not a piece of the algebra.
+And a local version would be a third thing. If these six arrays were made local, their exponentials on an isospin doublet would be rotations of a two-state space, the Bloch ball. That is a statement about a different model: this one makes the local fifteen and nothing else, and the doublet action is written downstream, where the weak pair is an index and not a piece of the algebra.
 
 ## The Ledger of the Fifteen
 
@@ -230,7 +230,7 @@ At $\theta=0.5$ the coefficients are $0.5403$ and $0.8415$, that is $\cos1$ and 
 
 Fifteen entries, and one row that is not a generator. The last row is the article: the boost directions are named by cells of the grid and the boosts themselves are outside the algebra.
 
-**The four statements the ledger supports.**
+The four statements the ledger supports.
 
 - Three of the fifteen turn the carrier's three-space, and no others do.
 - Three more turn the four-space of the quartet, and each carries the lepton line into a spatial line, which is why the leptoquarks are the bosons of that block.
@@ -239,13 +239,13 @@ Fifteen entries, and one row that is not a generator. The last row is the articl
 
 ## What the Article Does Not Claim
 
-**It does not identify the carrier's space with spacetime.** The model's quartet is a formal copy. The proof is in [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), §*The Carrier Is a Copy*: if $\mathrm{SU}(4)$ acted on the same four dimensions as the Lorentz action, it would sit in that action's commutant, and the compact part of the commutant is $\mathfrak{su}(2)$ of dimension three, not fifteen. So a rotor of the carrier's three-space is a rotor of the carrier's three-space, and the identification of that space with laboratory space is a separate claim that this frame refuses.
+It does not identify the carrier's space with spacetime. The model's quartet is a formal copy. The proof is in [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), §*The Carrier Is a Copy*: if $\mathrm{SU}(4)$ acted on the same four dimensions as the Lorentz action, it would sit in that action's commutant, and the compact part of the commutant is $\mathfrak{su}(2)$ of dimension three, not fifteen. So a rotor of the carrier's three-space is a rotor of the carrier's three-space, and the identification of that space with laboratory space is a separate claim that this frame refuses.
 
-**It does not claim that the frame derives the Lorentz group.** The Lorentz group is derived in the corpus, as the automorphism group of the algebra's norm on the real slice. It is a different group on a different form, acting on a different module. The frame and the Lorentz group meet in the rotations of a four-dimensional Euclidean space, and that intersection is the theorem of §*The Two Forms on the Carrier*.
+It does not claim that the frame derives the Lorentz group. The Lorentz group is derived in the corpus, as the automorphism group of the algebra's norm on the real slice. It is a different group on a different form, acting on a different module. The frame and the Lorentz group meet in the rotations of a four-dimensional Euclidean space, and that intersection is the theorem of §*The Two Forms on the Carrier*.
 
-**It does not claim that the compact rotations of the model are physical rotations.** The eight gluons do not rotate apparatus. The three real eight generators turn the three lines, and whether the three lines is a direction of space is the open identification above. What is claimed is exact and smaller: which exponentials are real matrices, which are not, and which of them preserve which form.
+It does not claim that the compact rotations of the model are physical rotations. The eight gluons do not rotate apparatus. The three real eight generators turn the three lines, and whether the three lines is a direction of space is the open identification above. What is claimed is exact and smaller: which exponentials are real matrices, which are not, and which of them preserve which form.
 
-**It does not claim that no boost exists in the corpus.** The corpus has the boosts, in the split directions $K_{\imath}=\tfrac12 i\vec e_{\imath}$, Hermitian, with real rapidity, in [The Six Generators and Their Commutators](the-six-generators-and-their-commutators.html) and [The Two Casimirs of the Lorentz Algebra](the-two-casimirs-of-the-lorentz-algebra.html). What this article adds is that they are not in $\mathfrak{su}(4)$, and that the reason is a trace.
+It does not claim that no boost exists in the corpus. The corpus has the boosts, in the split directions $K_{\imath}=\tfrac12 i\vec e_{\imath}$, Hermitian, with real rapidity, in [The Six Generators and Their Commutators](the-six-generators-and-their-commutators.html) and [The Two Casimirs of the Lorentz Algebra](the-two-casimirs-of-the-lorentz-algebra.html). What this article adds is that they are not in $\mathfrak{su}(4)$, and that the reason is a trace.
 
 ## The Checks
 
@@ -282,7 +282,7 @@ Nine are not real matrices. They exponentiate to complex matrices that turn plan
 
 No exponential is a Lorentz boost. A boost preserves the algebra's norm and is not unitary; every element of the group is unitary; $\mathrm{SU}(4)$ and $\mathrm{SO}(4,\mathbb{C})$ meet exactly in $\mathrm{SO}(4)$. Three independent proofs, one sign, and a trace of the square that reads $-2$ against $+2$.
 
-Left and right multiplication are the two triples of rotors of the carrier's four-space, and they span the six real planes of $\mathfrak{so}(4)$ inside the fifteen. Neither triple is a group of spatial rotors; the spatial rotors are the pairs with the right parameter the inverse of the left, and that pairing is what turns the three lines and fixes the lepton line. **They are a subalgebra and not a factor**: nothing of this model is made local on them, and the weak pair below $M_{\mathrm{VR}}$ is an index that this algebra does not carry.
+Left and right multiplication are the two triples of rotors of the carrier's four-space, and they span the six real planes of $\mathfrak{so}(4)$ inside the fifteen. Neither triple is a group of spatial rotors; the spatial rotors are the pairs with the right parameter the inverse of the left, and that pairing is what turns the three lines and fixes the lepton line. They are a subalgebra and not a factor: nothing of this model is made local on them, and the weak pair below $M_{\mathrm{VR}}$ is an index that this algebra does not carry.
 
 The roots are twelve, not fifteen, they are outside $\mathfrak{su}(4)$, and their exponentials are shears.
 

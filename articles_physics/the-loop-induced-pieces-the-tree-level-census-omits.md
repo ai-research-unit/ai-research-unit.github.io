@@ -13,13 +13,13 @@ $$
 \boxed{\;\mathcal{L}_{\text{eff}}\supset\frac{\alpha}{8\pi v}c_\gamma\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}+\frac{\alpha_s}{12\pi v}\,h\,\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}+\frac{\alpha}{4\pi v}c_{Z\gamma}\,h\,\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} Z_{\mu\nu}\;}
 $$
 
-**Why dimension five is the whole story.** The criterion of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) admits operators of dimension at most four. A term $hFF$ has dimension five, because $h$ has dimension one and $FF$ has dimension four. It is therefore not admissible, and no amount of symmetry would make it so: the obstruction is the power of the field, not the invariance.
+Why dimension five is the whole story. The criterion of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) admits operators of dimension at most four. A term $hFF$ has dimension five, because $h$ has dimension one and $FF$ has dimension four. It is therefore not admissible, and no amount of symmetry would make it so: the obstruction is the power of the field, not the invariance.
 
 **The standing.** The three couplings are standard and their loop functions are standard. What this article adds is the statement of where they sit relative to the census: outside it, calculable from it, and carrying no constant of their own.
 
 ## Why They Cannot Be Rows
 
-**The three absences at tree level, each for its own reason.**
+The three absences at tree level, each for its own reason.
 
 | Coupling | Absent at tree level because | Present at one loop because |
 |---|---|---|
@@ -27,15 +27,15 @@ $$
 | $hgg$ | the gluon carries no electroweak quantum number | coloured particles run in the loop |
 | $hZ\gamma$ | the photon and the $Z$ are the two combinations of the neutral pair; the one that couples to $h$ is the $Z$ alone | the loop mixes the two neutral currents |
 
-**The first is a statement about the vacuum.** The $hVV$ rows come from $(v+h)^2$, and the combination that multiplies $h$ is the one with a vacuum expectation value. The photon is orthogonal to it, so no $hAA$ term appears at any order in the tree expansion. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) states the same fact from the scalar side.
+The first is a statement about the vacuum. The $hVV$ rows come from $(v+h)^2$, and the combination that multiplies $h$ is the one with a vacuum expectation value. The photon is orthogonal to it, so no $hAA$ term appears at any order in the tree expansion. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) states the same fact from the scalar side.
 
-**The second is a statement about colour.** The gluon couples to colour and to nothing else, so the tree-level scalar coupling cannot reach it: there is no $hg g$ vertex in the expansion of $|D_\mu H|^2$. At one loop the top quark, which carries both colour and a Yukawa coupling, connects the two.
+The second is a statement about colour. The gluon couples to colour and to nothing else, so the tree-level scalar coupling cannot reach it: there is no $hg g$ vertex in the expansion of $|D_\mu H|^2$. At one loop the top quark, which carries both colour and a Yukawa coupling, connects the two.
 
-**The third is a statement about the rotation.** $hZ\gamma$ would need the photon to couple to the scalar; it does not, at tree level. The loop generates it because the particles running inside carry both $Q$ and $T_3$, and the two couplings do not cancel in the $Z\gamma$ channel as they do in the $\gamma\gamma$ channel.
+The third is a statement about the rotation. $hZ\gamma$ would need the photon to couple to the scalar; it does not, at tree level. The loop generates it because the particles running inside carry both $Q$ and $T_3$, and the two couplings do not cancel in the $Z\gamma$ channel as they do in the $\gamma\gamma$ channel.
 
 ## What the Loops Give
 
-**The structure of the coefficients.** Each is a sum over the species that can run, weighted by the coupling to the scalar and by the charge relevant to the two external gauge fields:
+The structure of the coefficients. Each is a sum over the species that can run, weighted by the coupling to the scalar and by the charge relevant to the two external gauge fields:
 
 $$
 c_\gamma=\sum_f N_c Q_f^2\,A_{1/2}(\tau_f)+A_1(\tau_W),\qquad
@@ -44,7 +44,7 @@ $$
 
 where $\tau_i=4m_i^2/m_h^2$ and the $A$'s and $B$'s are the standard loop functions, equal to $\tfrac43$ and $7$ in the heavy-mass limit for the fermion and the $W$ respectively.
 
-**The $hgg$ coefficient is one number in the heavy-top limit.** Integrating out the top gives
+The $hgg$ coefficient is one number in the heavy-top limit. Integrating out the top gives
 
 $$
 \frac{\alpha_s}{12\pi v}\,h\,\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu},
@@ -52,17 +52,17 @@ $$
 
 the coefficient $1/12\pi$ being the top loop's residue in that limit. It is the coupling that makes gluon fusion the dominant production channel, and it is entirely a prediction of the top's Yukawa coupling, which is the mass row $m_t=y_tv/\sqrt2$.
 
-**Why no new constant appears.** Each coefficient is a function of $e$, $g$, $\sin\theta_W$, $v$ and the masses — all of them already in the eighteen and the nineteen. A measurement of $h\to\gamma\gamma$ therefore tests the list rather than extending it.
+Why no new constant appears. Each coefficient is a function of $e$, $g$, $\sin\theta_W$, $v$ and the masses — all of them already in the eighteen and the nineteen. A measurement of $h\to\gamma\gamma$ therefore tests the list rather than extending it.
 
-**Why the loops do not stop at one.** Two loops, three loops and higher generate operators of dimension six and beyond, with coefficients suppressed by further powers of $1/v$ or of a large mass. The census is a tree-level, dimension-four statement, and the tower above it is infinite. That is why the criterion is stated as a cut and not as a discovery procedure.
+Why the loops do not stop at one. Two loops, three loops and higher generate operators of dimension six and beyond, with coefficients suppressed by further powers of $1/v$ or of a large mass. The census is a tree-level, dimension-four statement, and the tower above it is infinite. That is why the criterion is stated as a cut and not as a discovery procedure.
 
 ## The Three in the Data
 
-**$h\to\gamma\gamma$ is the discovery channel.** The decay proceeds at one loop, and its rate was the first evidence that the scalar couples to the $W$ and to the top with the strengths the list assigns. A deviation would be a deviation in the rows, not in the coefficient structure.
+$h\to\gamma\gamma$ is the discovery channel. The decay proceeds at one loop, and its rate was the first evidence that the scalar couples to the $W$ and to the top with the strengths the list assigns. A deviation would be a deviation in the rows, not in the coefficient structure.
 
-**$h\to Z\gamma$ is measured and small.** Its rate is suppressed relative to $h\to\gamma\gamma$ by the loop functions and by the $Z$ coupling, and it is one of the places where the sign of the top's coupling can be checked.
+$h\to Z\gamma$ is measured and small. Its rate is suppressed relative to $h\to\gamma\gamma$ by the loop functions and by the $Z$ coupling, and it is one of the places where the sign of the top's coupling can be checked.
 
-**$h\to gg$ is not a decay of the physical Higgs at leading order in the same sense.** Below the $b\bar b$ threshold the gluonic width is small, but the same coefficient governs production, where it is the largest channel at the LHC. One coefficient, two observables.
+$h\to gg$ is not a decay of the physical Higgs at leading order in the same sense. Below the $b\bar b$ threshold the gluonic width is small, but the same coefficient governs production, where it is the largest channel at the LHC. One coefficient, two observables.
 
 ## Checks
 

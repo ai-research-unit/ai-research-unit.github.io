@@ -13,7 +13,7 @@ $$
 
 Fifteen generators: twelve that move one line into another and three traceless diagonal ones. One group and nothing beside it — no second factor, no strong group made local, no abelian direction of its own. The primordial force is not a group *and* something else; it is the smallest compact simple group large enough to hold the four lines of the carrier as one multiplet, and everything the block states is a count on its fifteen.
 
-**Why this is the rung and not an assumption.** A force, in this series, is a gauged generator; the ladder of the series is nested, and this is its fourth rung. The counts are $0,\,3,\,8,\,15$ for $\mathrm{SU}(1),\mathrm{SU}(2),\mathrm{SU}(3),\mathrm{SU}(4)$, and the increments are $3,\,5,\,7$. The primordial force is the rung at which the count is largest:
+Why this is the rung and not an assumption. A force, in this series, is a gauged generator; the ladder of the series is nested, and this is its fourth rung. The counts are $0,\,3,\,8,\,15$ for $\mathrm{SU}(1),\mathrm{SU}(2),\mathrm{SU}(3),\mathrm{SU}(4)$, and the increments are $3,\,5,\,7$. The primordial force is the rung at which the count is largest:
 $$
 \mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4),
 \qquad
@@ -21,7 +21,7 @@ $$
 $$
 What the category *gauges* is the fifteen, and the two rungs below it are the residues that survive when the vacuum picks a direction.
 
-**What "given the carrier" means, stated plainly at the outset.** The algebra derives the group *given* a formal copy of the carrier; it does not manufacture the carrier. The corpus's own sentence is that the algebra derives the group given the carrier, and the honesty of the article depends on keeping that qualifier. The group therefore has an **address** — it acts on a formal copy of the four-line carrier — and the algebra is not entered. §*Where the Group Lives* separates the two layers, because a reader who conflates them will find the block's other statements contradictory when they are not.
+What "given the carrier" means, stated plainly at the outset. The algebra derives the group *given* a formal copy of the carrier; it does not manufacture the carrier. The corpus's own sentence is that the algebra derives the group given the carrier, and the honesty of the article depends on keeping that qualifier. The group therefore has an **address** — it acts on a formal copy of the four-line carrier — and the algebra is not entered. §*Where the Group Lives* separates the two layers, because a reader who conflates them will find the block's other statements contradictory when they are not.
 
 - Companion article [*The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three*](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the group, the adjoint and the declaration that the algebra cannot make.
 - Companion article [*The Counts of the Fifteen*](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html), for the four distinct registers — sixteen cells, six pairs, twelve arrays, fifteen generators — and why none is the others.
@@ -32,39 +32,39 @@ What the category *gauges* is the fifteen, and the two rungs below it are the re
 
 ## Where the Group Lives
 
-**Definition (the group of the category).** The category's *group* is the internal group whose generators its connection carries,
+Definition (the group of the category). The category's *group* is the internal group whose generators its connection carries,
 $$
 \tilde A=\sum_{a}\tilde A_{a}T_{a},\qquad [T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c},\qquad a=1,\dots,15,
 $$
 with $g_4$ the single coupling. The *count* of the category is $\dim\mathfrak{g}=15$.
 
-**Proposition (the count is fifteen, and it is four cells minus the trace).** The group has fifteen generators: twelve that carry a pair of distinct lines into one another and three traceless diagonal ones.
+Proposition (the count is fifteen, and it is four cells minus the trace). The group has fifteen generators: twelve that carry a pair of distinct lines into one another and three traceless diagonal ones.
 
 *Proof.* A basis of $\mathfrak{su}(4)$ is the set of off-diagonal unit matrices $e_{ij}$ with $i\neq j$ and the traceless diagonal combinations. There are $4\cdot3=12$ ordered pairs $i\neq j$, and the diagonal space of $4\times4$ Hermitian matrices is four-dimensional, of which the traceless part is three-dimensional because the trace is removed. Hence $12+3=15=4^{2}-1$. The two counts are the same count under two registers — four diagonal cells, three diagonal generators — and the passage between them is exactly the removal of the trace. Verified by the dimension formula and by enumerating the basis.
 
-**Remark (one group, one grid, one copy).** The corpus's identity $16=1+15$ — sixteen cells, one trace, fifteen generators — is what replaces the older and wrong $24=16+4+4$. With one group there is one grid and one copy of the fifteen; the four that is missing twice in the older arithmetic is the two weak factors, and they are not in the model. This is the arithmetic form of the statement that the category has one group and not three.
+Remark (one group, one grid, one copy). The corpus's identity $16=1+15$ — sixteen cells, one trace, fifteen generators — is what replaces the older and wrong $24=16+4+4$. With one group there is one grid and one copy of the fifteen; the four that is missing twice in the older arithmetic is the two weak factors, and they are not in the model. This is the arithmetic form of the statement that the category has one group and not three.
 
-**Proposition (the two layers of the claim).** The group acts on a formal copy of the carrier and not inside the algebra: no generator is an element of $\mathbb{B}$, and every generator is an endomorphism of $\mathbb{B}$.
+Proposition (the two layers of the claim). The group acts on a formal copy of the carrier and not inside the algebra: no generator is an element of $\mathbb{B}$, and every generator is an endomorphism of $\mathbb{B}$.
 
 *Proof.* The generators $T_{a}$ are $4\times4$ matrices acting on the four-line carrier $\mathbb{C}^{4}$; $\mathbb{B}\cong M_2(\mathbb{C})$ is four *complex* dimensional and its elements act on a two-dimensional module, so a $4\times4$ generator cannot be an element of $\mathbb{B}$ acting on $\mathbb{B}$ by left multiplication. It is instead an endomorphism of the carrier, built from products of the algebra's units, and the group's containment is that of endomorphism algebras rather than of elements. This is the corpus's *Layer B*: the group has an address, the algebra is not entered. Verified by comparing the module dimensions, two for $\mathbb{B}$ and four for the carrier.
 
-**Remark (why the layer distinction is load-bearing).** The block's claim that the primordial force is "the algebra's own" and the block's claim that "no generator is an element of $\mathbb{B}$" are both true, and they are true in different layers. Layer A is the algebra's elements; Layer B is the endomorphisms of a formal copy of the carrier. A statement that mixes them is wrong even when both halves are right, and the mixing is the single most common error the block's own articles correct.
+Remark (why the layer distinction is load-bearing). The block's claim that the primordial force is "the algebra's own" and the block's claim that "no generator is an element of $\mathbb{B}$" are both true, and they are true in different layers. Layer A is the algebra's elements; Layer B is the endomorphisms of a formal copy of the carrier. A statement that mixes them is wrong even when both halves are right, and the mixing is the single most common error the block's own articles correct.
 
 ## What the Fifteen Act On
 
 **The four lines.** The carrier is the quartet $(t,x,y,z)$ — four lines of one multiplet. A line letter is a coordinate on the $4\times4$ table and not a charge: a sentence that names a line is physics only if it survives a relabelling of the four lines. The corpus's rule is to write *four lines* for $(t,x,y,z)$ and *twelve directions and three diagonal directions* for the fifteen.
 
-**The one thing the algebra cannot say.** Which of the four lines is the lepton. That is the whole of the declaration, and it is stated as a declaration because no theorem in the algebra fixes it. It adds no block to the fifteen and moves no eigenvalue; it is the one piece of the model that is a choice, and naming it as a choice is what keeps the rest a derivation.
+The one thing the algebra cannot say. Which of the four lines is the lepton. That is the whole of the declaration, and it is stated as a declaration because no theorem in the algebra fixes it. It adds no block to the fifteen and moves no eigenvalue; it is the one piece of the model that is a choice, and naming it as a choice is what keeps the rest a derivation.
 
-**The domain, stated before the proposition.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*. **The group written in this article exists above VR only**: below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this article's fifteen generators are not the gauge algebra any more. **There is no energy at which both hold.**
+The domain, stated before the proposition. $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*. The group written in this article exists above VR only: below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this article's fifteen generators are not the gauge algebra any more. There is no energy at which both hold.
 
-**Proposition (the unbroken phase, and the split below it).** Above $M_{\mathrm{VR}}$ all fifteen directions are massless and the group is $\mathrm{SU}(4)$ acting on the quartet. Below the restructuring the frame is fixed and the fifteen separate.
+Proposition (the unbroken phase, and the split below it). Above $M_{\mathrm{VR}}$ all fifteen directions are massless and the group is $\mathrm{SU}(4)$ acting on the quartet. Below the restructuring the frame is fixed and the fifteen separate.
 
-*Proof.* Above $M_{\mathrm{VR}}$ the vacuum is symmetric, so no direction of the adjoint is distinguished and the mass operator is proportional to the identity on the fifteen; hence every direction is massless. **The second half of the proposition is not a statement of this article.** Once a frame $D$ is fixed by a condensate, the adjoint decomposes, the diagonal frame's differences become the Cartan of the surviving octet while the sum becomes the abelian direction $B-L$, and the six directions that move the distinguished line acquire mass — **the count is then nine massless and six heavy, and that computation belongs to *Biquaternion Universe Vacuum Restructuring (VR)***, where it is verified by the decomposition of the adjoint under the surviving subgroup and by the spectrum of $\operatorname{ad}(iD)$. **Above VR there is no $D$, no decomposition and no split: fifteen and fifteen.**
+*Proof.* Above $M_{\mathrm{VR}}$ the vacuum is symmetric, so no direction of the adjoint is distinguished and the mass operator is proportional to the identity on the fifteen; hence every direction is massless. The second half of the proposition is not a statement of this article. Once a frame $D$ is fixed by a condensate, the adjoint decomposes, the diagonal frame's differences become the Cartan of the surviving octet while the sum becomes the abelian direction $B-L$, and the six directions that move the distinguished line acquire mass — the count is then nine massless and six heavy, and that computation belongs to *Biquaternion Universe Vacuum Restructuring (VR)*, where it is verified by the decomposition of the adjoint under the surviving subgroup and by the spectrum of $\operatorname{ad}(iD)$. Above VR there is no $D$, no decomposition and no split: fifteen and fifteen.
 
 ## The Rung Below, and the Rank Obstruction
 
-**Proposition (the strong rung is a stabiliser).** The strong group is the stabiliser of a line inside the primordial group,
+Proposition (the strong rung is a stabiliser). The strong group is the stabiliser of a line inside the primordial group,
 $$
 \mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t),
 \qquad \dim\mathfrak{su}(3)=8 .
@@ -76,7 +76,7 @@ $$
 
 *Proof.* The rank of $\mathfrak{su}(4)$ is three, and a maximal torus of a subalgebra lies in a maximal torus of the algebra, so the rank of every subalgebra is at most three; the endpoint requires rank $5$ — the three the kernel keeps, plus the two the weak factors bring on their own — and no chain of breakings reaches five from three, in any order, at any temperature, with any dynamics. The weak factors therefore arrive as an *index* on the condensate that breaks the group and not as fragments of it. Verified by the rank lemma applied to $\mathfrak{su}(4)$ and to the endpoint algebra.
 
-**Remark (what survives is $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$).** The kernel of the adjoint action of the vacuum on the fifteen is $\mathfrak{u}(3)$, so the degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and not into $\mathrm{SU}(3)$ alone. The extra direction is the sum of the three frame diagonals, and it is why the rank does not move in this step: $3\to3$, the same maximal torus, since every diagonal direction commutes with $D$. This is stated here because it is the precise sense in which the rung below is adjacent to this one; the abelian factor is a piece of *this* rung's bookkeeping and the strong article's concern.
+Remark (what survives is $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$). The kernel of the adjoint action of the vacuum on the fifteen is $\mathfrak{u}(3)$, so the degeneracy is into $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and not into $\mathrm{SU}(3)$ alone. The extra direction is the sum of the three frame diagonals, and it is why the rank does not move in this step: $3\to3$, the same maximal torus, since every diagonal direction commutes with $D$. This is stated here because it is the precise sense in which the rung below is adjacent to this one; the abelian factor is a piece of *this* rung's bookkeeping and the strong article's concern.
 
 ## What the Category Does Not Supply
 

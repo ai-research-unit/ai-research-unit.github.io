@@ -15,7 +15,7 @@ extend analytically to a strip of width $\beta$ in the complex time plane, and t
 
 The resulting question is whether $k_B$ is a scale of the same kind as $c$:
 
-> **Is $k_B$ a scale of the same kind as $c$?** The thermal circle has circumference $\frac{h\,c}{2\pi k_{B}\,T}$ in the material sector's units, and its direction is the algebraic imaginary-time direction. This makes $k_B$ look like $c$: a scale attached to an imaginary coordinate, without which that coordinate has no size. Whether that parallel can be made precise — whether there is a "local thermal structure" — is open.
+> Is $k_B$ a scale of the same kind as $c$? The thermal circle has circumference $\frac{h\,c}{2\pi k_{B}\,T}$ in the material sector's units, and its direction is the algebraic imaginary-time direction. This makes $k_B$ look like $c$: a scale attached to an imaginary coordinate, without which that coordinate has no size. Whether that parallel can be made precise — whether there is a "local thermal structure" — is open.
 
 This article answers that question. The answer has two halves, and they point in opposite directions. **Yes**: $k_B$ is a scale attached to the same fixed algebraic direction, of the same local character as $c$, and the parallel can be made precise as a *local thermal structure* on the field of states. **No**: it is not the same kind of scale as $c$, because $c$ is required by the algebra and $k_B$ is required by no algebraic structure. The framework's thermal scale is a scale of a state, not of the algebra, and that difference is the content of the interpretation.
 
@@ -29,21 +29,21 @@ Two ingredients of the local complex structure are used below, and it is worth s
 
 **The scale.** The one free number is $c$. It is what makes the statement "the temporal direction is imaginary" dimensionally meaningful, because $i r'_t$ is a length and $r'_t$ is a time. It is local, $c=c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ in an inhomogeneous medium, and the structure is global only in the limit in which $c$ is constant. The metric it induces is $g=\mathrm{diag}(-c^2,1,1,1)$.
 
-The formal shape to carry away is: **a fixed algebraic direction, plus one real positive scale attached to it locally**. The scale is real and positive so that it rescales the imaginary axis rather than rotating it; the structure is pointwise rather than holomorphic; and it requires a scale, since without one the statement "the temporal direction is imaginary" has no metric content.
+The formal shape to carry away is: a fixed algebraic direction, plus one real positive scale attached to it locally. The scale is real and positive so that it rescales the imaginary axis rather than rotating it; the structure is pointwise rather than holomorphic; and it requires a scale, since without one the statement "the temporal direction is imaginary" has no metric content.
 
 ## The Thermal Structure of the Same Direction
 
 The KMS condition is a statement about the *same* algebraic direction, and its scale is $\beta$. Three facts fix the parallel.
 
-**The direction is the algebraic one.** The KMS strip is a strip in the *complex* time plane, and the direction along which the correlation functions are continued is the imaginary one — the direction of $i r'_t$ in the material sector, spanned by the coefficient $i r'_t$ that is imaginary by construction (*The KMS Condition and the Biquaternion Framework*). The shift $r'_t\mapsto r'_t+i\beta$ moves the real parameter along that algebraic direction.
+The direction is the algebraic one. The KMS strip is a strip in the *complex* time plane, and the direction along which the correlation functions are continued is the imaginary one — the direction of $i r'_t$ in the material sector, spanned by the coefficient $i r'_t$ that is imaginary by construction (*The KMS Condition and the Biquaternion Framework*). The shift $r'_t\mapsto r'_t+i\beta$ moves the real parameter along that algebraic direction.
 
-**The period is $\beta$, and the length is $c\beta$.** The imaginary-time direction is compact with circumference $\beta$ *in the coordinate $r'_t$*, so the thermal circle has circumference $c\beta=\frac{h\,c}{2\pi k_{B}\,T}$ in the material sector's units. The identity
+The period is $\beta$, and the length is $c\beta$. The imaginary-time direction is compact with circumference $\beta$ *in the coordinate $r'_t$*, so the thermal circle has circumference $c\beta=\frac{h\,c}{2\pi k_{B}\,T}$ in the material sector's units. The identity
 $$
 \boxed{\;c\beta=\frac{h\,c}{2\pi k_{B}\,T}\;}
 $$
 is exact, and it was checked numerically for $T=2.725$, $300$ and $1000\,\mathrm{K}$: the ratio $(\frac{h\,c}{2\pi k_{B}\,T})/(\beta c)$ is $1$ to twelve decimal places. So the two scales multiply, and they are independent: $c$ comes from $\epsilon\mu$ and $\beta$ from $T$.
 
-**The same shape: a fixed direction with one real positive scale.** Here is the parallel in its sharp form. The thermal structure is *also* a fixed algebraic direction — the algebra's imaginary-time axis — with *one real positive scale attached to it locally*, namely $\beta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{h}{2\pi k_{B}\,T\,(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}$. It is pointwise: a temperature field is a field of local scales. It is global only in equilibrium, when $T$ is constant, exactly as the local complex structure is global only when $c$ is constant. And it requires a scale: without $k_B$ the statement "the imaginary time is periodic" has no period.
+The same shape: a fixed direction with one real positive scale. Here is the parallel in its sharp form. The thermal structure is *also* a fixed algebraic direction — the algebra's imaginary-time axis — with *one real positive scale attached to it locally*, namely $\beta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{h}{2\pi k_{B}\,T\,(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}$. It is pointwise: a temperature field is a field of local scales. It is global only in equilibrium, when $T$ is constant, exactly as the local complex structure is global only when $c$ is constant. And it requires a scale: without $k_B$ the statement "the imaginary time is periodic" has no period.
 
 ## The Parallel and the Disanalogy
 
@@ -61,13 +61,13 @@ The last row is the disanalogy, and it is decided by the role each constant play
 
 $k_B$ is not of that kind. The imaginary-time direction exists without it; the algebra's $i$ and the material sector's $i r'_t$ are there whether or not any temperature is defined. $k_B$ enters only when an **energy is compared with a temperature**, that is, only on a state. The corpus's own formulation is that "$k_B$ must appear for a temperature to be a time", and that the algebra cannot produce it, because a dimensionful constant is invertible conversion and not a statement about the algebra.
 
-The consequence is the honest verdict on the open question: **$k_B$ is a scale of the same kind as $c$ at the level of a scale attached to the algebraic imaginary-time direction, and not of the same kind at the level of the algebra.** The scale of the local complex structure is data of the algebra; the scale of the thermal structure is data of a state. A local thermal structure exists, and it is a structure on the *field of states*, not on the manifold: a pointwise period, not a pointwise metric.
+The consequence is the honest verdict on the open question: $k_B$ is a scale of the same kind as $c$ at the level of a scale attached to the algebraic imaginary-time direction, and not of the same kind at the level of the algebra. The scale of the local complex structure is data of the algebra; the scale of the thermal structure is data of a state. A local thermal structure exists, and it is a structure on the *field of states*, not on the manifold: a pointwise period, not a pointwise metric.
 
 ## The Local Thermal Structure
 
 That distinction has a checkable consequence, because the pointwise character of the thermal scale can be exhibited.
 
-**Tolman's law on the framework's metric.** In a static metric the local temperature satisfies $T\sqrt{-g_{tt}}=\text{const}$. With the framework's $g_{tt}=-c^2$ this reads
+Tolman's law on the framework's metric. In a static metric the local temperature satisfies $T\sqrt{-g_{tt}}=\text{const}$. With the framework's $g_{tt}=-c^2$ this reads
 $$
 \boxed{\;T\,c=\text{const},
 \qquad\text{so}\qquad
@@ -75,7 +75,7 @@ T\propto\frac{1}{c}\propto n\;}.
 $$
 The local temperature is inversely proportional to the local speed of light: where the medium is optically denser, the local temperature is higher. The relation was checked directly: with a reference $T_0=300\,\mathrm{K}$ at $c_1=1$, a point at $c_2=1.5$ carries $T=200\,\mathrm{K}$, and $Tc=300$ at both points. The pointwise character is the same as that of $c$: the temperature varies from point to point precisely as the local complex structure does, and the two variations are tied by the metric.
 
-**Two local temperatures of established physics.** The two temperatures the corpus already treats are local in exactly this sense. The **Unruh temperature** of an accelerated observer,
+Two local temperatures of established physics. The two temperatures the corpus already treats are local in exactly this sense. The **Unruh temperature** of an accelerated observer,
 $$
 T=\frac{h\,a}{4\pi \,\pi\,c\,k_{B}},
 $$
@@ -85,7 +85,7 @@ T_H=\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}},
 $$
 is fixed by the local surface gravity of the horizon. Both read the same scale $\frac{h}{2\pi k_{B}\,T}$ against the same algebraic imaginary-time direction, and both are owned elsewhere in the corpus (*Hawking Radiation in Biquaternionic Form*).
 
-**The thermal circle and the Matsubara direction.** The compactness of the imaginary-time direction with period $\beta$ is what makes the Fourier modes discrete: the bosonic Matsubara frequencies are $2\pi n/\beta$ and the fermionic ones $(2n+1)\pi/\beta$. The thermal structure's scale is therefore what the spectral structure of the imaginary-time direction is measured in (*The Matsubara Thermal Formalism in Biquaternionic Form*). This is the thermal analogue of the statement that $c$ is the scale the *spatial* spectral structure of the local complex structure is measured in.
+The thermal circle and the Matsubara direction. The compactness of the imaginary-time direction with period $\beta$ is what makes the Fourier modes discrete: the bosonic Matsubara frequencies are $2\pi n/\beta$ and the fermionic ones $(2n+1)\pi/\beta$. The thermal structure's scale is therefore what the spectral structure of the imaginary-time direction is measured in (*The Matsubara Thermal Formalism in Biquaternionic Form*). This is the thermal analogue of the statement that $c$ is the scale the *spatial* spectral structure of the local complex structure is measured in.
 
 ## The Thermal Structure and the Rotation
 
@@ -95,7 +95,7 @@ The thermal structure and the framework's Euclidean continuation are two reading
 
 Here $\theta_{\mathrm{cen}}$ is the central phase: it is the argument of a unit complex number, so it is real.
 
-**The alternative route, which needs no rotation.** The construction can stay in the material sector, because the direction is already imaginary there and the positivity is the Hermitian form's. The wave biquaternion is kept as $\tilde{P}_{\Phi,E} = i\omega_n e_t+\vec p\in\mathbb{B}_{\Phi}$, where the Hermitian form is $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*} = \mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*}) = \sum_{\imath} Q_{1\imath}\overline{Q_{2\imath}}$, and $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \omega_n^2+\vec p^2 = k_{\mathrm{eu}}^2 \ge 0$, where the biquaternion norm of the same element is indefinite; the two routes agree by the identity $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*} = \langle -\omega_n e_t+\vec p\rangle_{\natural}$ (*The Matsubara Thermal Formalism in Biquaternionic Form*). What the temperature fixes is then not a rotation but a period.
+The alternative route, which needs no rotation. The construction can stay in the material sector, because the direction is already imaginary there and the positivity is the Hermitian form's. The wave biquaternion is kept as $\tilde{P}_{\Phi,E} = i\omega_n e_t+\vec p\in\mathbb{B}_{\Phi}$, where the Hermitian form is $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*} = \mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*}) = \sum_{\imath} Q_{1\imath}\overline{Q_{2\imath}}$, and $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*} = \omega_n^2+\vec p^2 = k_{\mathrm{eu}}^2 \ge 0$, where the biquaternion norm of the same element is indefinite; the two routes agree by the identity $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*} = \langle -\omega_n e_t+\vec p\rangle_{\natural}$ (*The Matsubara Thermal Formalism in Biquaternionic Form*). What the temperature fixes is then not a rotation but a period.
 
 The interpretation is that the thermal structure is the **compactification** of the same algebraic direction that the local complex structure leaves open, and that the scale of the compactification is $\frac{h}{2\pi k_{B}\,T}$. In the medium, the sign of $\epsilon\mu$ decides whether the direction is Lorentzian or Euclidean (*The Effective Optical Metric of the Local Complex Structure*); in the state, the temperature decides the period. The two are independent, and they meet in one algebra.
 
@@ -111,7 +111,7 @@ The interpretation is that the thermal structure is the **compactification** of 
 
 ## Physical Readings
 
-The thermal scale reads as the **local complex structure's partner on the state side**. The algebra fixes the imaginary-time direction, the medium fixes its length through $c$, and the state fixes its period through $\beta=\frac{h}{2\pi k_{B}\,T}$: three data for one direction, one of them algebraic and two of them pointwise and physical. Read on the medium, the temperature is a field tied to the local light speed by Tolman's law, $T\propto1/c$, so a denser medium is locally hotter and the thermal and optical structures vary together (*The Effective Optical Metric of the Local Complex Structure*). Read on the state, the thermal scale is what the imaginary time's periodicity is measured in, so the Matsubara spectrum is the spectrum of the algebra's own imaginary direction read with the state's scale (*The Matsubara Thermal Formalism in Biquaternionic Form*). Read on the argument route, the imaginary time is not produced by a rotation but is the sector's own direction, so the temperature fixes a period rather than performing a rotation. Read on the class of scales, the interpretation is the sharp answer to the question: $k_B$ is a scale of the same kind as $c$ as a scale *attached to the imaginary-time direction*, and not of the same kind as $c$ as a scale *required by the algebra*, because the algebra states its quadratic form only with $c$ and states its imaginary direction with no help from $k_B$.
+The thermal scale reads as the local complex structure's partner on the state side. The algebra fixes the imaginary-time direction, the medium fixes its length through $c$, and the state fixes its period through $\beta=\frac{h}{2\pi k_{B}\,T}$: three data for one direction, one of them algebraic and two of them pointwise and physical. Read on the medium, the temperature is a field tied to the local light speed by Tolman's law, $T\propto1/c$, so a denser medium is locally hotter and the thermal and optical structures vary together (*The Effective Optical Metric of the Local Complex Structure*). Read on the state, the thermal scale is what the imaginary time's periodicity is measured in, so the Matsubara spectrum is the spectrum of the algebra's own imaginary direction read with the state's scale (*The Matsubara Thermal Formalism in Biquaternionic Form*). Read on the argument route, the imaginary time is not produced by a rotation but is the sector's own direction, so the temperature fixes a period rather than performing a rotation. Read on the class of scales, the interpretation is the sharp answer to the question: $k_B$ is a scale of the same kind as $c$ as a scale *attached to the imaginary-time direction*, and not of the same kind as $c$ as a scale *required by the algebra*, because the algebra states its quadratic form only with $c$ and states its imaginary direction with no help from $k_B$.
 
 ## Summary
 
@@ -140,9 +140,9 @@ The disanalogy is decided by the algebra's own requirement. The biquaternion nor
 
 ## Further Reading
 
-- R. Tolman, "On the weight of heat and thermal equilibrium in general relativity," *Physical Review* **35** (1930) 904–924, and R. Tolman and P. Ehrenfest, "Temperature equilibrium in a static gravitational field," *Physical Review* **36** (1930) 1791–1798, for the pointwise character of temperature in a static field.
-- W. G. Unruh, "Notes on black-hole evaporation," *Physical Review D* **14** (1976) 870–892, for the Unruh temperature.
-- S. W. Hawking, "Particle creation by black holes," *Communications in Mathematical Physics* **43** (1975) 199–220, for the Hawking temperature.
-- R. Haag, N. M. Hugenholtz, and M. Winnink, "On the equilibrium states in quantum statistical mechanics," *Communications in Mathematical Physics* **5** (1967) 215–236, for the KMS characterization of equilibrium.
+- R. Tolman, "On the weight of heat and thermal equilibrium in general relativity," *Physical Review* 35 (1930) 904–924, and R. Tolman and P. Ehrenfest, "Temperature equilibrium in a static gravitational field," *Physical Review* 36 (1930) 1791–1798, for the pointwise character of temperature in a static field.
+- W. G. Unruh, "Notes on black-hole evaporation," *Physical Review D* 14 (1976) 870–892, for the Unruh temperature.
+- S. W. Hawking, "Particle creation by black holes," *Communications in Mathematical Physics* 43 (1975) 199–220, for the Hawking temperature.
+- R. Haag, N. M. Hugenholtz, and M. Winnink, "On the equilibrium states in quantum statistical mechanics," *Communications in Mathematical Physics* 5 (1967) 215–236, for the KMS characterization of equilibrium.
 - M. Le Bellac, *Thermal Field Theory* (Cambridge, 1996), for the imaginary-time formalism and the Matsubara frequencies.
 - The companion articles: [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), §*Physical Units* (the placement of $c$ and $k_B$), [The Local Complex Structure and the Speed of Light](the-local-complex-structure-and-the-speed-of-light.html), [The Effective Optical Metric of the Local Complex Structure](the-effective-optical-metric-of-the-local-complex-structure.html), [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html), [The Matsubara Thermal Formalism in Biquaternionic Form](the-matsubara-thermal-formalism-in-biquaternionic-form.html), [Interpretation of the Wick Rotation in the Biquaternion Universe](interpretation-of-the-wick-rotation-in-the-biquaternion-universe.html), and [Hawking Radiation in Biquaternionic Form](hawking-radiation-in-biquaternionic-form.html).

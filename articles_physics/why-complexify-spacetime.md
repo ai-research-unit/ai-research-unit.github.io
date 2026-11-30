@@ -47,9 +47,9 @@ $$
 
 which is the ordinary Euclidean quadratic form in the four coordinates. Three consequences follow.
 
-**1. Lorentz transformations look like rotations.** A boost becomes a rotation in a plane mixing time and space, but with an **imaginary angle**. The mathematics of rotations — simpler than the mathematics of boosts — carries over almost unchanged. The Lorentz group $SO(3,1)$ is a real form of the complex rotation group $SO(4,\mathbb{C})$, and it acts on the variables $(Q_t, Q_x, Q_y, Q_z)$ through the complex rotations that preserve the Euclidean form.
+1. Lorentz transformations look like rotations. A boost becomes a rotation in a plane mixing time and space, but with an **imaginary angle**. The mathematics of rotations — simpler than the mathematics of boosts — carries over almost unchanged. The Lorentz group $SO(3,1)$ is a real form of the complex rotation group $SO(4,\mathbb{C})$, and it acts on the variables $(Q_t, Q_x, Q_y, Q_z)$ through the complex rotations that preserve the Euclidean form.
 
-**2. The wave equation becomes the Laplacian.** The d'Alembertian
+2. The wave equation becomes the Laplacian. The d'Alembertian
 
 $$
 \Box_\Phi = -\frac{1}{c_0^2}\frac{\partial^2}{\partial {r'_{t}}^2} + \Delta_\Phi
@@ -63,7 +63,7 @@ $$
 
 which is the ordinary Euclidean Laplacian in four dimensions. Maxwell's equations and the wave equation take their simplest possible form.
 
-**3. The sign pattern is algebraic, not postulated.** The minus sign in the time–time component arises from $i^2 = -1$. It is not an independent input; it is a consequence of the complex structure of the time coordinate. In the metric convention, the minus sign is put in by hand. In the $i r'_t$ convention, it is derived.
+3. The sign pattern is algebraic, not postulated. The minus sign in the time–time component arises from $i^2 = -1$. It is not an independent input; it is a consequence of the complex structure of the time coordinate. In the metric convention, the minus sign is put in by hand. In the $i r'_t$ convention, it is derived.
 
 ## What Was Lost — and Why the Loss Is Technical
 
@@ -73,7 +73,7 @@ The switch away from $i r'_t$ happened for good technical reasons, and it is wor
 
 **2. Quantum field theory.** The Wick rotation $r'_t \to -i\tau$ connects Lorentzian QFT to Euclidean statistical mechanics. In the modern formulation, this is understood as a deformation of the metric, not a change of coordinates. Writing $i r'_t$ makes the rotation look like a coordinate change, which obscures the fact that it is really a change in the causal structure.
 
-**3. Spinors and the Dirac equation.** The Dirac equation is naturally written in terms of a Lorentzian metric. The $i r'_t$ convention interacts awkwardly with the spinor formalism, because spinors transform under the Lorentz group in a way that depends on the sign pattern.
+3. Spinors and the Dirac equation. The Dirac equation is naturally written in terms of a Lorentzian metric. The $i r'_t$ convention interacts awkwardly with the spinor formalism, because spinors transform under the Lorentz group in a way that depends on the sign pattern.
 
 **4. Vectors and one-forms.** In differential geometry, tangent vectors and cotangent vectors are genuinely different objects. The $i r'_t$ convention lets you avoid distinguishing them, because the Euclidean-looking metric has no off-diagonal structure. This is a pedagogical simplification that becomes a liability in more advanced contexts.
 
@@ -101,7 +101,7 @@ What the exchange does not settle is whether the $i r'_t$ convention should be u
 
 ## What We Forgot
 
-The $i r'_t$ convention points toward something the metric convention hides: that **Minkowski space is a real slice of a complexified space**. The complex structure is not an accident of notation; it is a structural feature of the geometry.
+The $i r'_t$ convention points toward something the metric convention hides: that Minkowski space is a real slice of a complexified space. The complex structure is not an accident of notation; it is a structural feature of the geometry.
 
 This is the intuition that motivates the broader hypothesis this article explores: that the fundamental arena of physics is a complexified space whose coordinates are biquaternions. A point in this space is written
 
@@ -151,25 +151,25 @@ Beyond the historical and structural arguments, several independent lines of tho
 
 **Holography.** In AdS/CFT and related frameworks, the bulk geometry is dual to boundary information. The radial direction in the bulk is not just a spatial direction; it is a renormalization scale, along which moving corresponds to integrating out degrees of freedom. Geometry and information are dual descriptions of the same structure. If extra dimensions can be informational in holography, it is natural to ask whether the imaginary directions of a complexified spacetime could play an analogous role — not "extra space" in the ordinary sense, but directions carrying informational content. This is a structural analogy, not a derivation.
 
-**Other routes that also decline the postulate.** The program is not the only one to treat the Minkowski geometry as something to be explained rather than assumed. The survey by Kassandrov that is the source of this list — the companion of the paper behind the corpus's *The Algebrodynamical Programme* — separates the attempts by their first principle. One family keeps canonical Minkowski space and deforms it through an inserted parameter or an enlarged arena: a fundamental length and mass (Kadyshevsky), Euclidean time (Pestov), the Clifford space-time of Hestenes and Pavšič, a special six-dimensional geometry (Urusovskii). A second family sets out to **derive** the geometry from something more primitive: a theory of physical structures (Kulakov), binary geometrophysics (Vladimirov), a quaternionic theory of relativity (Yefremov), Finslerian anisotropic geometry (Bogoslovsky), the geometry of polynumbers (Pavlov), a metrical geometry built on a "World function" (Rylov) — and, in the same family, the algebrodynamics of Kassandrov himself. The complexification program of the present article belongs to the second family in its aim, since its sign pattern is derived and not postulated. This is a map of the neighbourhood, not a fourth argument of the same kind as the three above: the distinction the source draws is between a structure inserted into Minkowski space and a geometry the algebra supplies, and the source's own caution is worth keeping — these approaches "differ essentially one from another in the character of the first principle", so the list is a family resemblance and not an agreement.
+Other routes that also decline the postulate. The program is not the only one to treat the Minkowski geometry as something to be explained rather than assumed. The survey by Kassandrov that is the source of this list — the companion of the paper behind the corpus's *The Algebrodynamical Programme* — separates the attempts by their first principle. One family keeps canonical Minkowski space and deforms it through an inserted parameter or an enlarged arena: a fundamental length and mass (Kadyshevsky), Euclidean time (Pestov), the Clifford space-time of Hestenes and Pavšič, a special six-dimensional geometry (Urusovskii). A second family sets out to **derive** the geometry from something more primitive: a theory of physical structures (Kulakov), binary geometrophysics (Vladimirov), a quaternionic theory of relativity (Yefremov), Finslerian anisotropic geometry (Bogoslovsky), the geometry of polynumbers (Pavlov), a metrical geometry built on a "World function" (Rylov) — and, in the same family, the algebrodynamics of Kassandrov himself. The complexification program of the present article belongs to the second family in its aim, since its sign pattern is derived and not postulated. This is a map of the neighbourhood, not a fourth argument of the same kind as the three above: the distinction the source draws is between a structure inserted into Minkowski space and a geometry the algebra supplies, and the source's own caution is worth keeping — these approaches "differ essentially one from another in the character of the first principle", so the list is a family resemblance and not an agreement.
 
-**Where the derivation claim reaches farthest.** One of the sources just listed states the aim in a stronger form than a motivation. In the algebrodynamical programme of Kassandrov the primary equation is nonlinear, and its non-trivial solutions take their values on the **null divisors** of the algebra — the complex light cone. The programme argues that such null fields can exist only on a manifold of **indefinite** metric, so the pseudo-Euclidean structure is not merely obtained from the algebra but is a **necessary condition for a non-trivial field to exist at all**, which is the sharpest form the "the sign pattern is derived" family takes. The claim belongs to that programme, rests on its nonlinear primary equation, and is no derivation inside the corpus's linear framework; it is recorded in *The Algebrodynamical Programme* and is the counterpart, on the boundary of derivability, of that article's self-quantized charge.
+Where the derivation claim reaches farthest. One of the sources just listed states the aim in a stronger form than a motivation. In the algebrodynamical programme of Kassandrov the primary equation is nonlinear, and its non-trivial solutions take their values on the **null divisors** of the algebra — the complex light cone. The programme argues that such null fields can exist only on a manifold of **indefinite** metric, so the pseudo-Euclidean structure is not merely obtained from the algebra but is a necessary condition for a non-trivial field to exist at all, which is the sharpest form the "the sign pattern is derived" family takes. The claim belongs to that programme, rests on its nonlinear primary equation, and is no derivation inside the corpus's linear framework; it is recorded in *The Algebrodynamical Programme* and is the counterpart, on the boundary of derivability, of that article's self-quantized charge.
 
 ## What This Program Does Not Claim
 
 It is important to be clear about what this program does not claim:
 
-1. **It does not claim that real spacetime is wrong.** The real slice reproduces ordinary Minkowski space. All the successes of standard physics are preserved.
+1. It does not claim that real spacetime is wrong. The real slice reproduces ordinary Minkowski space. All the successes of standard physics are preserved.
 
-2. **It does not claim that the imaginary directions are observable in the ordinary sense.** Their effects would be indirect.
+2. It does not claim that the imaginary directions are observable in the ordinary sense. Their effects would be indirect.
 
-3. **It does not claim to have a complete theory.** The dynamics of the coupling between the material and informational sectors is not yet specified. The empirical predictions are not yet worked out.
+3. It does not claim to have a complete theory. The dynamics of the coupling between the material and informational sectors is not yet specified. The empirical predictions are not yet worked out.
 
-4. **It does not claim that complexification is the only way forward.** It is one direction among many. Its virtue is that it connects to existing structures — the $i r'_t$ convention, the Wick rotation, holography — rather than standing alone.
+4. It does not claim that complexification is the only way forward. It is one direction among many. Its virtue is that it connects to existing structures — the $i r'_t$ convention, the Wick rotation, holography — rather than standing alone.
 
 ## The Structural Intuition
 
-The core intuition is this: **the real slice is a projection, and the complex structure is what is being projected.** The metric convention sees the projection and takes it for the whole. The complexified convention asks what is being projected and why.
+The core intuition is this: the real slice is a projection, and the complex structure is what is being projected. The metric convention sees the projection and takes it for the whole. The complexified convention asks what is being projected and why.
 
 The metric convention tells you **what** the geometry is. The $i r'_t$ convention tells you **why**. And the "why" may be where the next physics lies.
 
@@ -181,8 +181,8 @@ Complexification can be read twice, and the two interpretations point in opposit
 
 The biquaternion is read as a **complexified event carrying a spinor**: one element is a complexified spacetime point together with the spinor data the Peirce carrier adds, so the framework's point is a complex event with an internal spinor rather than a real point with a separate spinor field. The interpretation is offered as an analogy and not an identification. Two further readings of complexification can be named.
 
-- **Sign-pattern-as-square interpretation.** The minus sign of the Lorentzian interval is the square of the central imaginary, so the sign pattern is an output of the complex structure rather than an axiom, and the interpretation is the algebraic content of the $i r'_t$ convention. Boundary: the interpretation fixes the sign and not the scale $c$, which is local.
-- **Local-complex-structure interpretation.** The phase is the algebra's fixed $i$, and what varies from point to point is the scale $c$ of the embedding, so the complex structure of the framework is local; a change of it moves the interval and the composition while the sesquilinear forms and the zero-divisor cone stay. Boundary: a change of the local complex structure is a change of the embedding, and it must not be merged with the central rotation or with the Wick rotation, which are fixed maps of the algebra.
+- Sign-pattern-as-square interpretation. The minus sign of the Lorentzian interval is the square of the central imaginary, so the sign pattern is an output of the complex structure rather than an axiom, and the interpretation is the algebraic content of the $i r'_t$ convention. Boundary: the interpretation fixes the sign and not the scale $c$, which is local.
+- Local-complex-structure interpretation. The phase is the algebra's fixed $i$, and what varies from point to point is the scale $c$ of the embedding, so the complex structure of the framework is local; a change of it moves the interval and the composition while the sesquilinear forms and the zero-divisor cone stay. Boundary: a change of the local complex structure is a change of the embedding, and it must not be merged with the central rotation or with the Wick rotation, which are fixed maps of the algebra.
 
 ## Summary
 
@@ -205,7 +205,7 @@ The program claims neither that real spacetime is wrong, nor that the imaginary 
 ## Further Reading
 
 - Hermann Minkowski, "Space and Time" (1908), reprinted in *The Principle of Relativity* (Dover).
-- A. Sommerfeld, "Über die Zusammensetzung der Geschwindigkeiten in der Relativitätstheorie," *Physikalische Zeitschrift* **10** (1909) 826–829, for the interpretation of a Lorentz transformation as a rotation by an imaginary angle, recorded in *The Debate, and What Is Not New in It*.
+- A. Sommerfeld, "Über die Zusammensetzung der Geschwindigkeiten in der Relativitätstheorie," *Physikalische Zeitschrift* 10 (1909) 826–829, for the interpretation of a Lorentz transformation as a rotation by an imaginary angle, recorded in *The Debate, and What Is Not New in It*.
 - I. Guzmán de Rojas, "By dismissing Minkowski's notation $x_4 = i r'_t$ are we not losing an essential aspect of space-time structure?", ResearchGate discussion (2013), for the exchange recorded in *The Debate, and What Is Not New in It*: the defence of $i r'_t$ through the Sommerfeld rotation and the claim that it reveals rather than hides the non-compactness of the Lorentz group, and the objections that the device does not generalise to curved space and invites a complexified $\mathbb{C}^4$. An informal thread with no identifier; cited as an instance of the debate, not as authority.
 - Charles W. Misner, Kip S. Thorne, John A. Wheeler, *Gravitation* (Freeman, 1973), §2.3 for the historical discussion of $i r'_t$.
 - Roger Penrose, *The Road to Reality* (Knopf, 2004), Chapters 18 and 33 for the complex structure of spacetime.
@@ -213,5 +213,5 @@ The program claims neither that real spacetime is wrong, nor that the imaginary 
 - Edward Witten, "Anti-de Sitter Space and Holography" (1998), for the geometric interpretation of information.
 - Vladimir V. Kassandrov, "Relativistic Algebra of Space-Time and Algebrodynamics" (2006), for a modern biquaternionic approach.
 - Vladimir V. Kassandrov, "Algebrodynamics over Complex Space and Phase Extension of the Minkowski Geometry", arXiv:0907.5425 [physics.gen-ph] (2009), for the survey of approaches that derive or deform the Minkowski geometry, from which the comparison in *Additional Motivations* is drawn.
-- Vladimir V. Kassandrov, "Biquaternion Electrodynamics and the Weyl–Cartan Geometry of Space-Time", *Gravitation & Cosmology* **1** (1995) 216, arXiv:gr-qc/0007027, for the sharpest form of the derivation claim recorded in *Where the derivation claim reaches farthest*: that non-trivial solutions of the algebrodynamical primary system take their values on the null divisors of the algebra, and that null fields exist only on manifolds of indefinite metric, so the Lorentzian sign pattern is a necessary condition of non-trivial dynamics rather than a postulate. Recorded in *The Algebrodynamical Programme*, cited as that programme's claim and not adopted here.
+- Vladimir V. Kassandrov, "Biquaternion Electrodynamics and the Weyl–Cartan Geometry of Space-Time", *Gravitation & Cosmology* 1 (1995) 216, arXiv:gr-qc/0007027, for the sharpest form of the derivation claim recorded in *Where the derivation claim reaches farthest*: that non-trivial solutions of the algebrodynamical primary system take their values on the null divisors of the algebra, and that null fields exist only on manifolds of indefinite metric, so the Lorentzian sign pattern is a necessary condition of non-trivial dynamics rather than a postulate. Recorded in *The Algebrodynamical Programme*, cited as that programme's claim and not adopted here.
 

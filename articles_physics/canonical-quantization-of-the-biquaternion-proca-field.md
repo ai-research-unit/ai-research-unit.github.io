@@ -175,7 +175,7 @@ $$
 so the constraint matrix is the nonsingular $2\times2$ matrix
 
 $$
-\mathcal{K}_{\mathrm{con}} = \begin{pmatrix} 0 & -\mu^2 \ \mu^2 & 0\end{pmatrix},
+\mathcal{K}_{\mathrm{con}} = \begin{pmatrix} 0 & -\mu^2 \\ \mu^2 & 0\end{pmatrix},
 \qquad \det\mathcal{K}_{\mathrm{con}} = \mu^4 \neq 0 ,
 $$
 
