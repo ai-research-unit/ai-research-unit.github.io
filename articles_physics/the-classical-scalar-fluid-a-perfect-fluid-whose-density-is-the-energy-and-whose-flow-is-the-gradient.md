@@ -34,10 +34,10 @@ $$
 
 $$
 T_{\imath\jmath}=\partial_{\imath}\xi\,\partial_{\jmath}\xi
--\eta_{\imath\jmath}\Bigl(\tfrac12(\partial\xi)^{2}+V\Bigr),
+-\eta_{\imath\jmath}\Bigl(\tfrac12(\partial\xi)^{2}-V\Bigr),
 $$
 
-**in the corpus's inertia $(+,-,-,-)$.** Contracting with the flow's direction gives the perfect-fluid form; **the identification requires the gradient to be timelike**, because only then is there a unit timelike $u$.
+**in the corpus's inertia $(+,-,-,-)$, so that $(\partial\xi)^{2}=\dot\xi^{2}-\lvert\nabla\xi\rvert^{2}$ in units $c=1$.** Contracting with the flow's direction gives the perfect-fluid form; **the identification requires the gradient to be timelike**, because only then is there a unit timelike $u$.
 
 **The two combinations.**
 
@@ -87,7 +87,7 @@ $$
 **The continuity equation is not a conservation of number.** There is no current $n u^{\imath}$ that is conserved: its divergence is
 
 $$
-\partial_{\imath}(n u^{\imath})=\Box_\Phi\xi=-4\pi^{2}\nu_m^{2}\xi-g\rho_{\mathrm{src}},
+\partial_{\imath}(n u^{\imath})=\Box_\Phi\xi=+4\pi^{2}\nu_m^{2}\xi-g\rho_{\mathrm{src}},
 $$
 
 **which vanishes only for the massless free field.** The fluid's "continuity" is the energy equation above, and **the density it carries is the energy and not a marker count**.
@@ -118,30 +118,21 @@ $$
 
 ## The Non-Quantum Limit
 
-**The quantum KG fluid's pair differs by one term.**
+**The complex scalar's chart is a different object, and the difference is the phase.** [The Klein–Gordon polar fluid](klein-gordon-fluid-equations-from-the-polar-action.html) has a phase, a velocity that is the phase's gradient, a conserved current $\rho_{\mathrm{num}}V$, and no pressure: its quantum term is a stress and not a pressure, and [the spin-zero fluid](the-spin-zero-fluid.html) states that absence as the rung's own result.
 
-$$
-\epsilon=\tfrac12 n^{2}+V+Q,\qquad
-p=\tfrac12 n^{2}-V-Q,
-\qquad
-Q=-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
-$$
+**The real scalar has none of these.** Its velocity is the field's gradient, its density is the energy, its current is not conserved, and its pressure is the potential's. **The classical band's scalar is real**, and the two fluids are not the same object; **the non-quantum limit removes the quantum potential and does not turn one into the other.**
 
-**with $Q$ the quantum potential.** The non-quantum band drops $Q$; **the classical pair is the quantum pair with $Q=0$**, and the flow is the same gradient. **The real scalar's chart has no phase at either rung**, so the limit changes the equation of state's value and not its structure.
-
-**The complex scalar's chart is different.** [The Klein–Gordon polar fluid](klein-gordon-fluid-equations-from-the-polar-action.html) has a phase, a velocity that is the phase's gradient, and a conserved current $\rho_{\mathrm{num}}V$. **The real scalar has none of these**: its velocity is the field's gradient, its density is the energy, and its current is not conserved. **The classical band's scalar is real**, and the two fluids are not the same object.
-
-**The corpus's quantum potential is a stress and not a pressure.** Its gradient is a divergence, and the classical band removes it; **the pressure that remains is the potential's, and it is the one the thermodynamics reads**.
+**The corpus's quantum potential is a stress and not a pressure.** Its divergence is minus the density times its gradient, and the classical band removes it; **the pressure that remains is the potential's, and it is the one the thermodynamics reads**.
 
 ## Their Solutions
 
-**Three configurations, and the first is the fluid's only homogeneous solution.**
+**Four configurations, and the first is the fluid's only homogeneous solution.**
 
 *The homogeneous rolling field.* $\xi=\xi(t)$, $\nabla\xi=0$. Then $n=\dot\xi$, $\epsilon=\tfrac12\dot\xi^{2}+V$, $p=\tfrac12\dot\xi^{2}-V$, and the field equation is $\ddot\xi+V'(\xi)=0$. **The fluid is at rest in the comoving frame, its flow is $u=e_{t}$, and its equation of state sweeps the interval as $\dot\xi$ falls.** This is the band's scalar condensate, and it is the fluid solution.
 
 *The static field.* $\xi=\xi(\vec r)$, $\dot\xi=0$. The gradient is spacelike, so there is no unit timelike $u$ and **the perfect-fluid reading is not available**; the stress is a pure pressure gradient and the configuration is the central scalar's Yukawa field. **The chart is defined only where the gradient is timelike**, and this configuration is outside it.
 
-*The massless plane wave.* $\xi=\xi_{0}\cos(k\cdot x)$ with $k^{2}=0$. The gradient is null everywhere, so $n^{2}=0$ and **the perfect-fluid chart is not defined**; the stress is a null dust with $\epsilon=p$ and $w=1$, and the wave is the chart's boundary.
+*The massless plane wave.* $\xi=\xi_{0}\cos(k\cdot x)$ with $k^{2}=0$. The gradient is null everywhere, so $n^{2}=0$ and **the perfect-fluid chart is not defined**; the stress is a null dust, $T_{\imath\jmath}\propto k_{\imath}k_{\jmath}$, which carries no rest frame and no pressure, and the wave is the chart's boundary.
 
 *The massive plane wave.* $k^{2}=m^{2}>0$: the gradient is timelike except on the nodes, where it vanishes; **the chart is defined patchwise** and the stress is a perfect fluid with $\epsilon$ and $p$ oscillating between the nodes.
 
@@ -156,6 +147,12 @@ $$
 5. The pressure depends on $\xi$ as well as $\epsilon$; the fluid is not barotropic.
 6. The static field has a spacelike gradient and no fluid reading; the massless plane wave is a null dust and the massive one is a patchwise perfect fluid.
 7. The non-quantum pair is the quantum pair with $Q=0$; the real scalar has no phase.
+
+## Open Questions
+
+**The static field's reading.** A spacelike gradient has no perfect-fluid chart. Whether a second chart — an elastic or an elliptic reading of the same stress — covers the static solution is not attempted.
+
+**The pressure's thermodynamics.** The equation of state is a surface. The Gibbs relation built on it belongs to the thermal slot, and its integrability is not tested here.
 
 ## Summary
 

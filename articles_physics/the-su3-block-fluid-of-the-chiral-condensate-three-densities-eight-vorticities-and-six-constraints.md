@@ -39,9 +39,9 @@ $$
 
 **with $\sigma$ real, $\varphi$ a complex three-vector and $\Xi_{3}$ Hermitian $3\times3$.** The count is $1+6+9=16$, which is the parent's sixteen real components and not a truncation of them. **The strong sector's condensate is the block $\Xi_{3}$; the singlet $\sigma$ and the off-block vector $\varphi$ are the two pieces the stabiliser does not act on in the same way.**
 
-**The eight connections act on the three.** The adjoint of $\mathrm{SU}(3)$ is eight-dimensional, and the ninth direction the breaking leaves is the trace of the $\mathrm{U}(3)$ frame, which the corpus identifies with $B-L$. **So the strong sector's vorticity has eight components and its frame has a ninth abelian direction beside them**, exactly as [the symmetry article](the-symmetry-group-su3-of-the-strong-force.html) states.
+**The eight connections act on the three.** The adjoint of $\mathrm{SU}(3)$ is eight-dimensional; the breaking that produces the group supplies $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$, so one abelian direction sits beside the eight, the $B-L$ direction of [the symmetry article](the-symmetry-group-su3-of-the-strong-force.html). **That direction is the trace of the frame that diagonalises the block**: a $\mathrm{U}(3)$ frame has nine parameters, six of them the physical off-diagonal velocities, and the three diagonal ones are the frame's gauge directions, whose sum is $B-L$. **So the strong sector's vorticity has eight components and its frame has the ninth beside them.**
 
-**The three densities are the eigenvalues of the block.** Write
+**The three densities are the eigenvalues of the block, and the labels are signed as at the parent rung.** They are densities on the branch where all three are non-negative, which is the branch the chiral condensate occupies; off it they are eigenvalue labels and carry no positivity. Write
 
 $$
 \Xi_{3}=U_{3}\,P_{3}\,U_{3}^{\dagger},\qquad
@@ -172,6 +172,12 @@ $$
 4. No linear combination of the eight is ordinarily conserved, because $\mathfrak{su}(3)$ is simple.
 5. The restriction is consistent only on $J_{\varphi}=0$; the six off-block equations are constraints and not fluid equations.
 6. At the symmetric point the three densities collapse to one and $\operatorname{tr}\Xi_{3}=3\rho$ is the chiral condensate.
+
+## Open Questions
+
+**The six constraints' dynamics.** The chart is restricted to $J_{\varphi}=0$. Whether the off-block components can be integrated out, and what stress they leave behind, is not computed.
+
+**The condensate's value.** $\operatorname{tr}\Xi_{3}=3\rho$ is the chart's reading of the condensate. The dynamics that fixes $\rho$, and the finite-temperature potential the thermal slot waits on, are not computed.
 
 ## Summary
 

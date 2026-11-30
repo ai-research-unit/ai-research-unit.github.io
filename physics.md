@@ -2075,13 +2075,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The quantum apparatus
 
-<!-- to write: *The Feynman Rules at $g_{4}=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to
-     Satisfy*. **Empty, and the count is trivial on purpose** — the vertex list keeps rows $6$–$11$ and loses
-     the five gauge types, so the apparatus is two vertices and five propagators. **The interesting part is the
-     one this category would have to argue**: the Slavnov–Taylor identities of the case are those of fifteen
-     commuting phase rotations, and they are not the $g_{4}\to0$ limit of the $\mathrm{SU}(4)$ identities,
-     because the structure constants that appear in them vanish identically rather than approximately. **A
-     reader who wants the general rules reads them in the band above**, where they are written for $g_{4}\neq0$. -->
+<a href="articles_physics/the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html">The Feynman Rules at $g_4=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to Satisfy</a>
+<!-- the count is trivial on purpose — the vertex list keeps the scalar quartic and the Yukawa and loses five of the seven vertex types (the two curvature, the fermion–connection and the two scalar–connection ones), with the ghost–connection vertex going as well, so the apparatus is two vertices and five propagator types (fifteen massless connections, fifteen free ghosts, sixteen massless Weyl fields, fifteen scalars at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$). **The interesting part is the one this category has to argue**: the Slavnov–Taylor identities of the case are those of fifteen commuting phase rotations, and they are not the $g_4\to0$ limit of the $\mathrm{SU}(4)$ identities, because the structure constants that appear in them vanish identically rather than approximately. -->
+
 
 ### The applications
 
@@ -2201,12 +2197,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The quantum apparatus
 
-<!-- to write: none, and the reason is the corner's own definition. **An apparatus is what a loop needs** — propagators,
-     vertices, symmetry factors, a fixing and ghosts — and the tree corner is the loop cut, so the machinery it would
-     print is [the band's](articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html)
-     unchanged: seven vertex types, sixteen propagators, one gauge parameter. **A corner that changes no vertex has no
-     apparatus of its own**, and an article here would be a copy with a footnote. What the corner does change is the
-     value of a loop, and that is the sections above. -->
+<a href="articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In</a>
+<!-- the corner at loop order zero, and the apparatus it does not have: seven vertex types, the sixteen-component scalar and the fifteen connections, and one gauge parameter are the band's unchanged, because the tree corner is the loop cut and an apparatus is what a loop needs. **The article records that no vertex moves** and that the only number the corner supplies is the error bar $\alpha_4/\pi$, which multiplies a loop and is not a Feynman rule. -->
+
 
 ### The applications
 
@@ -2259,12 +2252,12 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      $\varepsilon=1/(\gamma\beta)$, so this corner and the scalar non-relativistic band count one number twice. **Two of
      the corner's three products transfer** — the phase and the amplitude transport — and **the third has no carrier**:
      the sixteen Weyl fields are massless, so the spin is the helicity and there is no rest frame for the BMT equation.
-     **The eikonal survives as a formula and has no potential to apply to**, because the only background that gives a
-     connection a potential is one that breaks $\mathrm{SU}(4)$ — the restructuring's work, one category down — while a
-     uniform identity background commutes with all fifteen. **The exact island shrinks to the free theory**, since the
-     primordial quartic does not terminate the WKB series. **The apparatus and the applications are empty and each says
-     why**: a phase is an external leg and not a new vertex, and a phase shift needs a potential the phase does not have
-     above its own vacuum. -->
+     **The eikonal's potential is the scalar's own six-term potential**, so the phase shift is available wherever the
+     amplitude is; the connection's phase shift would need a background that breaks $\mathrm{SU}(4)$ — the
+     restructuring's work, one category down — while a uniform identity background commutes with all fifteen. **The exact
+     island is the Cartan's commuting wave in the connection sector**, while the primordial quartic does not terminate
+     the scalar's WKB series. **The apparatus adds one semiclassical propagator and one eikonal phase shift, while the
+     applications remain empty**: a phase is an external leg and not a new vertex, and the phase shift is not a diagram. -->
 
 ### The action
 
@@ -2279,7 +2272,8 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      not a momentum limit, so its error is the amplitude's second derivative against the phase's squared. **The gauge
      sector is exact and empty at once** — exact for a wave along one generator, because $[t_{a},t_{a}]=0$, and empty
      because a commuting wave has no self-interaction. **And the refusals are stated in place**: no spin product
-     (massless), no potential to apply to (no background breaks $\mathrm{SU}(4)$), no terminating WKB series (quartic). -->
+     (massless), no connection potential without a background that breaks $\mathrm{SU}(4)$ (the scalar's own potential is
+     present), no terminating WKB series (quartic). -->
 
 ### The field equation and its solutions
 
@@ -2299,12 +2293,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The quantum apparatus
 
-<!-- to write: none. **The corner's apparatus is the tree apparatus with one leg substituted**, since a phase
-     $e^{iS/\hbar}$ is an external wave and not a new vertex: the seven types, the sixteen propagators and the one gauge
-     parameter are [the band's](articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html)
-     and none of them moves. **The one object the corner would add is the semiclassical propagator**, with its Van Vleck
-     determinant, and above $M_{\mathrm{VR}}$ it has no potential to carry, because the only background that gives a
-     connection a potential is the restructuring's, one category down. -->
+<a href="articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html">The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift</a>
+<!-- the apparatus the corner adds: one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift, and no new vertex, ghost or gauge parameter. **Above $M_{\mathrm{VR}}$ the potential is the scalar's own six-term potential**, so the phase shift is nonzero and vanishes where the amplitude does; below $M_{\mathrm{VR}}$ it would be the condensate's. The exact island is the Cartan's commuting wave. -->
+
 
 ### The applications
 
@@ -2394,11 +2385,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The quantum apparatus
 
-<!-- to write: none. **The cut removes no vertex at dimension four**, so the rules are the band's unchanged; what it
-     removes is a set of operators that would appear as higher-dimension vertices with a $1/\Lambda$ each. **Printing
-     them is the tower's arithmetic and not the apparatus's**, and the one number the section could carry, the error
-     $(E/\Lambda)^{2}$, is [the action article's](articles_physics/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html),
-     with the honest admission that $\Lambda$ is not a parameter of the phase. -->
+<a href="articles_physics/the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-inverse-lambda.html">The Quantum Apparatus of the Truncated Theory: The Band's Vertices and the Tower's Missing $1/\Lambda$</a>
+<!-- the cut removes no vertex at dimension four, so the apparatus is the band's unchanged; **the operators above the ceiling would be vertices with a $1/\Lambda$ each**, and the tower's rules are not the truncated theory's. The one number the section cannot carry is $(E/\Lambda)^{2}$, because $\Lambda$ is not a parameter of the phase. -->
+
 
 ### The applications
 
@@ -2484,12 +2473,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The quantum apparatus
 
-<!-- to write: none. **The corner's apparatus is one saddle and one fluctuation operator**, and both are written in
-     [the gap equation](articles_physics/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html):
-     the saddle is the origin at every order in $1/N$, and the operator's self-energy takes two values,
-     $\delta m^{2}_{15}$ and $\delta m^{2}_{\mathrm{tr}}$, because $\mathrm{U}(4)$ survives the correction. **What a
-     section here would add is the propagator at the shifted masses**, a two-line substitution into the band's tree
-     propagators and not a structure. -->
+<a href="articles_physics/the-quantum-apparatus-of-the-mean-field-one-saddle-one-fluctuation-operator-and-the-propagator-at-shifted-masses.html">The Quantum Apparatus of the Mean Field: One Saddle, One Fluctuation Operator and the Propagator at Shifted Masses</a>
+<!-- one saddle and one fluctuation operator, both written in the gap equation; **the apparatus is the tree propagator with the two scalar masses shifted** by $\delta m^{2}_{\mathbf{15}}$ and $\delta m^{2}_{\mathbf{1}}$, and no new vertex or diagram. The saddle is the origin at every order in $1/N$, and the $15+1$ pattern survives the correction because $\mathrm{U}(4)$ does. -->
+
 
 ### The applications
 
@@ -2577,11 +2563,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The quantum apparatus
 
-<!-- to write: none, and the reason is a measure and a missing vertex. **A gas of instantons is a sum over sectors whose
-     measure is $\int d\rho/\rho^{5}$ with the running coupling at $1/\rho$**, so an apparatus would need the running,
-     which is the loop cut's and is refused here. **The other reason is dimensional**: there is no vertex with sixteen
-     legs at dimension four, so there is no diagram to draw. What the corpus does state is the diluteness parameter, and
-     it is [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). -->
+<a href="articles_physics/the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">The Quantum Apparatus of the Strong Field: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four</a>
+<!-- none, and the reasons are a measure and a missing vertex: **a gas of instantons needs $\int d\rho/\rho^{5}$ with the running at $1/\rho$**, which the loop cut refuses, and there is no sixteen-leg vertex at dimension four. The weight, the sixteen moduli and the angle that rotates away are not Feynman rules. -->
+
 
 ### The applications
 
@@ -3369,9 +3353,9 @@ and the tower above dimension four, which changes the value of the action and no
 
 ### The quantum apparatus
 
-<!-- to write: the loop apparatus of a broken phase. **Empty here, and stated elsewhere**: the fixing, the
-     $R_\xi$ conditions and the ghosts are counted in the census above, under *The content* at spin one,
-     and the one-loop potential in *The applications* is a potential and not an apparatus. -->
+<a href="articles_physics/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter</a>
+<!-- the loop apparatus of a broken phase, counted once: **five propagator types** (massive vector, photon, Goldstone, ghost, physical scalar), **four ghost pairs**, four gauge parameters or one common $\zeta$, and the Goldstone equivalence theorem. The fixing and the $R_\xi$ conditions are [*Fixing the Representative*](articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s; this section is the inventory, not a second derivation. -->
+
 
 ### The applications
 
@@ -4380,6 +4364,9 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The quantum apparatus
 
+<a href="articles_physics/the-quantum-apparatus-of-a-three-level-system-a-bloch-ball-no-field-equation-and-the-path-integral-that-cannot-be-written.html">The Quantum Apparatus of a Three-Level System: A Bloch Ball, No Field Equation and the Path Integral That Cannot Be Written</a>
+<!-- none: the band writes a state space, a generalized Bloch ball and a Born rule, and no field equation, propagator or path integral. **The qutrit obstruction denies the three-level dynamical module** that a coherent-state path integral on $\mathbb{CP}^{2}$ would need; the nearest objects are the Bloch ball, the condensate functional and the fluid's density without a flow. -->
+
 #### The applications
 
 <a href="articles_physics/spin-1-condensates-and-the-spinor-order-parameter-in-biquaternionic-form.html">Spin-1 Condensates and the Spinor Order Parameter in Biquaternionic Form</a>
@@ -4745,6 +4732,9 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The quantum apparatus
 
+<a href="articles_physics/the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop.html">The Quantum Apparatus of a Non-Quantum Vector Field: The Green's Function Without a Loop</a>
+<!-- none in the quantum sense: the mass term makes the Proca operator invertible, so **the apparatus is a classical Green's function with a Lorenz constraint and a Fourier decomposition with three polarisations**, and no Feynman propagator, ghost, loop or particle content. The real field has no phase, the non-quantum limit is patchwise and reads as a frame constraint, and the contour is a boundary condition. -->
+
 #### The applications
 
 #### The fluid's equations and their solutions
@@ -4785,6 +4775,9 @@ and the tower above dimension four, which changes the value of the action and no
 <!-- the parent's two displays confronted, the boxed constant-setting action being the operator-setting one with the gradients of $r$, $\theta_{\mathrm{rpd}}$ and $\theta_{\mathrm{axr}}$ deleted, so that the limit's ledger is printed rather than reconstructed; the type table as a prediction that the density and the spin are untouched at a point, confirmed by the equation route; seven momenta zero or fixed, two evolution equations and six constraints, with no multiplier because the parameterisation is exact -->
 
 #### The quantum apparatus
+
+<a href="articles_physics/the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea.html">The Quantum Apparatus of a Non-Quantum Spinor: A Classical Propagator and No Fermi Sea</a>
+<!-- none in the quantum sense: the Dirac operator is first order and its classical inverse is a matrix-valued Green's function, with the mass term fixing the transverse polarisation. **There is no Fermi sea, anticommutation, Grassmann path integral, fermion sign or loop**; Thomas precession and the BMT equation are the band's classical applications. -->
 
 #### The applications
 
@@ -4831,6 +4824,9 @@ and the tower above dimension four, which changes the value of the action and no
 <!-- the four blocks and their orders, with both interaction pieces — the current times the potential and the potential squared — of order zero, so that no part of the interaction is deleted; the quadratic piece required by boundedness below and by local invariance, which is why no truncation in powers of $q$ is this limit; the scale's variation the mechanical mass shell, the phase's the covariant transport unchanged; the truncated action $r^{2}\left[\left(\partial_{r'_{t}}S+q\varphi/c\right)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}c^{2}\right]$ degenerate in the scale, its content charged relativistic dust -->
 
 #### The quantum apparatus
+
+<a href="articles_physics/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust.html">The Quantum Apparatus of a Non-Quantum Scalar: The Green's Function of Irrotational Dust</a>
+<!-- none in the quantum sense: the Klein–Gordon operator is invertible and its classical Green's function is the apparatus-shaped object, while the non-quantum limit leaves a constrained eikonal flow whose content is irrotational dust. The word keeps a classical phase and an exact current; **there is no quantum phase, no Feynman propagator, no vacuum bubble and no loop.** -->
 
 #### The applications
 
@@ -4901,6 +4897,9 @@ and the tower above dimension four, which changes the value of the action and no
 
 #### The quantum apparatus
 
+<a href="articles_physics/the-quantum-apparatus-of-a-classical-elastic-solid-normal-modes-without-quanta.html">The Quantum Apparatus of a Classical Elastic Solid: Normal Modes Without Quanta</a>
+<!-- the elastic operator gives a normal-mode expansion with one longitudinal and two transverse branches at two speeds, and that is a classical spectral decomposition rather than a quantisation. **There is no phonon, propagator, path integral or action quantum**; the incompressible limit removes the third mode. -->
+
 #### The applications
 
 <a href="articles_physics/the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds.html">The Elastic Displacement Field in a Classical Solid: Three Polarizations at Two Speeds</a>
@@ -4930,6 +4929,9 @@ and the tower above dimension four, which changes the value of the action and no
 #### The field equation and its solutions
 
 #### The quantum apparatus
+
+<a href="articles_physics/the-quantum-apparatus-of-a-classical-magnetic-moment-precession-without-a-path-integral.html">The Quantum Apparatus of a Classical Magnetic Moment: Precession Without a Path Integral</a>
+<!-- none: the Larmor equation is an ODE for a vector, and its rotor solution is the apparatus-shaped object, not a path integral. **The moment is primitive and the density is absent**, so a spin path integral over a density is unavailable; $g=2$ is the rotor's double cover and the anomaly is a loop the band does not have. -->
 
 #### The applications
 
@@ -4965,6 +4967,9 @@ and the tower above dimension four, which changes the value of the action and no
 #### The field equation and its solutions
 
 #### The quantum apparatus
+
+<a href="articles_physics/the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude.html">The Quantum Apparatus of Classical Mechanics: The Action Without an Amplitude</a>
+<!-- the action is not exponentiated into an amplitude: classical mechanics has an action, a Hamilton–Jacobi equation and a flow, and the phase $e^{iS/\hbar}$ appears only in the stationary-phase lemma that derives the classical path from a sum over histories. **There is no propagator, path integral, interference or state space**, and $h$ enters nowhere in the equation of motion; the Van Vleck determinant is a classical second variation, and the Hamilton–Jacobi generating function is the nearest object to a propagator. -->
 
 #### The applications
 

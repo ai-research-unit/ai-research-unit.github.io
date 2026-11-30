@@ -148,6 +148,12 @@ $$
 6. The Hessian has rank three; the third polarisation is constrained.
 7. The non-quantum limit is patchwise and adds no fluid equation.
 
+## Open Questions
+
+**The spacelike branch.** As at the polar rung, the second branch has a negative mass term. Whether its fluid reading is the same read with the opposite pressure sign is not settled.
+
+**The constraint's fluid meaning.** The third polarisation is constrained rather than dynamical. Whether the fluid's incompressibility is the same statement or only its analogue is not settled.
+
 ## Summary
 
 **The classical spin-one fluid is the Proca chart read as a fluid: the field is the current, continuity is the Lorenz condition, the Euler equation is the transverse projection, and the equation of state is stiff and barotropic.** The flow has no baroclinic source and no guidance equation, because the chart has no phase.

@@ -87,6 +87,12 @@ $$
 5. Two states per species, $g_{\mathrm{sp}}=2$, $p=\tfrac23\epsilon$ at high $T$.
 6. The Larmor and Einstein–de Haas solutions are the band's; no fluid solution exists.
 
+## Open Questions
+
+**The continuum limit.** A density and a flow are the two missing objects. Whether they exist as the $h\to0$ limit of the Pauli fluid's bilinears is not settled here.
+
+**The thermal law.** The band's one thermal law is the moment's. Whether a gas of moments has a Gibbs relation is the thermal slot's question, and the slot states only the Curie law.
+
 ## Summary
 
 **The Galilean spin-$\tfrac12$ band supplies a moment and its precession, and it does not supply a density or a flow.** The absence is two objects wide, and the Larmor equation is a solution of the moment's equation and not of a fluid equation.

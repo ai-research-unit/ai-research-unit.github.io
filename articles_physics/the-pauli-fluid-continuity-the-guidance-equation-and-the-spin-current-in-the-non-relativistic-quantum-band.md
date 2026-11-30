@@ -98,15 +98,15 @@ $$
 =\frac{gq}{2m}\bigl(\vec s\times\vec B\bigr)_{i},
 $$
 
-**and the spin precesses at the Larmor frequency,
+**and the spin precesses at the Larmor frequency.**
 
 $$
 \frac{\mathrm{d}\vec s}{\mathrm{d}t}=\frac{gq}{2m}\,\vec s\times\vec B
 \quad\Longrightarrow\quad
-\omega_{L}=\frac{gqB}{2m},
+\omega_{L}=\frac{\lvert gq\rvert B}{2m},
 $$
 
-**which is the band's Larmor result with $g=2$ for the electron.** For a non-uniform spin density the spin current $\rho v_{i}s_{j}$ carries the polarisation with the flow; **its divergence adds the transport term**, and the conservation law is the spin's.
+**which is the band's Larmor result, with $g=2$ for the electron and the sense of the rotation fixed by the sign of $\gamma=gq/2m$.** For a non-uniform spin density the spin current $\rho v_{i}s_{j}$ carries the polarisation with the flow; **its divergence adds the transport term**, and the conservation law is the spin's.
 
 **The spin's equation is the rotor's.** The band's content writes the spin as an idempotent's expectation; **the fluid writes the same object as a density times a unit direction**, and the two agree wherever the spinor is a pure spin state. The precession is the rotor's conjugation, and the Larmor frequency is its angle's rate.
 
@@ -132,6 +132,12 @@ $$
 4. The spin precesses at $\omega_{L}=gqB/2m$; $g=2$ is the band's value.
 5. The quantum and spin stresses are not functions of the density alone; there is no equation of state.
 6. The band's action slot is empty; the fluid is read from the equation and not varied.
+
+## Open Questions
+
+**The spin current's form.** The spin's conservation law is written with the transport term. Whether a canonical spin current exists, and which of the known ambiguities the Pauli equation prefers, is not settled here.
+
+**The relativistic corrections.** The band has no spin–orbit term, because it has no action. The fluid reading of that term belongs to the Dirac rung.
 
 ## Summary
 

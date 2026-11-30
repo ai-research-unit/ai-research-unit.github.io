@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** [The band's fluid slot](../physics.html) is empty for spin one. **What does a non-relativistic three-component field supply toward a fluid, and which single object is missing?**
+**The question.** [The band's fluid slot](../physics.html) has a density and an order parameter for spin one, and no flow. **What does a non-relativistic three-component field supply toward a fluid, and which single object is missing?**
 
 **The answer.**
 
@@ -82,6 +82,12 @@ $$
 3. The spin density $\vec P=\psi^{\dagger}\vec S\psi$ is bounded by the density and saturates on the polar and ferromagnetic states.
 4. Three components, Bose statistics, $g=3$, $p=\tfrac23\varepsilon$ at high $T$.
 5. A uniform condensate has zero pressure and zero flow; a vortex needs the missing phase.
+
+## Open Questions
+
+**The action.** The band's action slot is empty. What a Galilean spin-one action would supply — a phase, a velocity and a sound speed — is not computed here.
+
+**The textures.** $\mathbb{CP}^{2}$ admits textures besides the two homogeneous ends. Whether any of them is stable without a phase gradient is not settled.
 
 ## Summary
 

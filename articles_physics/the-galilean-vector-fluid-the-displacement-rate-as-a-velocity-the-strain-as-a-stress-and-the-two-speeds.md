@@ -167,6 +167,12 @@ $$
 6. The elastic energy has a bulk and a shear term; the rotation is absent.
 7. The pressure is barotropic in $\theta$; the full stress is not a fluid's.
 
+## Open Questions
+
+**The shear's thermal reading.** The elastic stress carries a shear. Whether a Gibbs relation can carry it, or whether $\mu\to0$ is the only thermalizable case, is not settled.
+
+**The finite-strain theory.** The chart is linear elasticity. The fluid reading of the Lagrangian theory, where the strain is not additive, is not attempted.
+
 ## Summary
 
 **The Galilean vector carrier supplies a complete continuum: a density, a velocity, a stress, and three polarisations at two speeds.** The velocity is the displacement's rate, the stress is Hooke's law, and the pressure is the bulk modulus times the dilatation.

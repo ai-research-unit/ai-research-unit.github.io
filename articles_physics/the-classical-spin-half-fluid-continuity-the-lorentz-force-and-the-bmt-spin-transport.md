@@ -10,7 +10,7 @@ $$
 \boxed{\;\rho=\tilde\Xi^{\dagger}\tilde\Xi,\qquad \tilde J=\rho\tilde V,\qquad \partial_{\imath}(\rho V_{\imath})=0,\qquad \text{Lorentz force},\qquad \text{BMT precession}.\;}
 $$
 
-**Two statements, and the second is the band's mark.** The Dirac non-quantum limit produces **three transport laws**: continuity for the density, the Lorentz force for the velocity, and the Bargmann–Michel–Telegdi precession for the spin. **They are the fluid's equations**, and the spin is a transported polarisation, not a bilinear read off after the fact. **The pressure is the stress's isotropic part, fixed by the trace identity $p=\tfrac13(\epsilon-mc^{2}\Omega)$**, so the fluid has a one-line equation of state and a free shear; the thermal slot is the band's next article.
+**Two statements, and the second is the band's mark.** The Dirac non-quantum limit produces **three transport laws**: continuity for the density, the Lorentz force for the velocity, and the Bargmann–Michel–Telegdi precession for the spin. **They are the fluid's equations**, and the spin is a transported polarisation, not a bilinear read off after the fact. **The pressure is the stress's isotropic part, fixed by the trace identity $p=\tfrac13(\epsilon-mc^{2}\Omega)$**, so the pressure follows from the energy density and one bilinear and the shear stays free; there is no barotropic law, and the thermal slot is the band's next article.
 
 **The article's thesis.** The classical spin-half fluid is the Takabayasi fluid **with the order-two terms dropped**. The density, the current and the spin are exact in the parent and the limit does not touch them; the limit's order-one laws are the fluid's; the order-two quantum potential and the spin-dependent term are what the non-quantum band removes.
 
@@ -116,7 +116,7 @@ $$
 p=\tfrac13\bigl(\epsilon-mc^{2}\Omega\bigr),
 $$
 
-**so the equation of state is one line and it fixes the isotropic part once the energy density is known.** The deviatoric part is not fixed: **the shear is a function of the momentum's spread and not of the fluid's variables**, and that is the band's honest boundary.
+**so the isotropic part is fixed once the energy density is known, and the relation is a trace identity and not a barotropic law.** The deviatoric part is not fixed: **the shear is a function of the momentum's spread and not of the fluid's variables**, and that is the band's honest boundary.
 
 **The thermal article's reading is the same stress's.** [The classical spin-half thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html) says the band owns the magnetic moment and not its statistics; **the stress is the fluid's, and the occupation is the thermal article's**, and neither is a function of the other.
 
@@ -145,6 +145,12 @@ $$
 5. For $g=2$ the spin is transported as the velocity; for $g\neq2$ the Thomas term is the difference.
 6. The stress's trace is $mc^{2}\Omega$; the pressure is $\tfrac13(\epsilon-mc^{2}\Omega)$ and is not a function of the density alone.
 7. The fluid is not barotropic, unlike the spin-one rung; the shear is free.
+
+## Open Questions
+
+**The shear.** The deviatoric stress depends on the momentum's spread and not on the fluid's variables. Whether the classical band admits a closure for it is not known.
+
+**The parent's claim.** [The polar companion](spin-half-fluid-equations-from-the-dirac-polar-action.html) states that the spin-half rung has no independent acceleration law. Whether the order-one Lorentz force is that statement's limit or a separate equation is not settled here.
 
 ## Summary
 

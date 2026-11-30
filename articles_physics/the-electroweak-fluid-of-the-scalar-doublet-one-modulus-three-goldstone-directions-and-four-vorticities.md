@@ -95,7 +95,7 @@ $$
 
 **The Gauss law is the constraint.** The temporal components carry no $\partial_{t}^{2}$ of $A^{a}_{0},B_{0}$ because the four connections have no mass term at the tree level; **they fix the potentials from the charges.** After the breaking, one combination is the photon's Gauss law and the other three are the massive vectors' constraints.
 
-**Continuity is the phase's equation.** The phase direction's current is the hypercharge current; **its ordinary divergence vanishes because the hypercharge is abelian**, and its covariant divergence is the statement that the doublet's charge is conserved. The non-abelian part of the current is covariantly conserved and not ordinarily.
+**Continuity is the phase's equation.** The phase direction's current is the hypercharge current; **its ordinary divergence vanishes because the abelian field strength's divergence is identically zero**, and its covariant divergence is the statement that the doublet's charge is conserved. The non-abelian part of the current is covariantly conserved and not ordinarily.
 
 ## The Gauge Dependence, and What Is Physical
 
@@ -133,6 +133,12 @@ $$
 4. In unitary gauge the flow vanishes; the physical fluid is one density.
 5. The abelian limit's vortex has quantised vorticity $n$; the full sector's $Z$ vortex is not claimed.
 6. The four connections give four vorticities; the Gauss law is the temporal constraint.
+
+## Open Questions
+
+**A gauge-invariant flow.** The density is invariant and the flow is not. Whether a gauge-invariant velocity can be defined — by a Wilson line, or in a fixed gauge — is not attempted.
+
+**The finite-temperature potential.** The chart is exact and the pressure is the vacuum potential's derivative. The free energy at $T\neq0$, which is what the thermal slot needs, is not written.
 
 ## Summary
 
